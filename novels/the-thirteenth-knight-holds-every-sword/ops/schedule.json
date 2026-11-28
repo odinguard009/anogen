@@ -5,6 +5,9 @@
   "times": ["09:17", "21:43"],
   "command": "tulis bab berikutnya",
   "chapters_per_run": 1,
-  "arc_max_chapters": 50,
+  "arc_max_chapters": 60,
+  "arc_min_chapters": 25,
+  "novel_min_chapters": 600,
+  "novel_max_chapters": 1000,
   "task_id": null
 }

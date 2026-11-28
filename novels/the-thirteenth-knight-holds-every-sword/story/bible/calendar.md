@@ -27,19 +27,20 @@ PR = Pale Reckoning year. Months are the ordinary twelve (the story may say "the
 | 6 Across the Middle Sea | 251-300 | Jan to Aug PR 115 | | |
 | 7 The Void's Son | 301-350 | Sept PR 115 to Mar PR 116 | | |
 | 8 The Grey Sea | 351-400 | Apr to Dec PR 116 | | |
-| 9 Heaven Gate | 401-450 | PR 117 | | forgetting 420-445 |
-| 10 The Skyspine | 451-500 | PR 118 | | |
-| 11 The Ten Thrones | 501-550 | PR 119 | | |
-| 12 The Pale | 551-600 | PR 120 | | proposal 600 |
-| 13 Titanfall | 601-650 | PR 121 | | |
-| 14 The Ledger of Souls | 651-700 | PR 122 | | |
-| 15 The Void Road | 701-750 | PR 123 | | |
-| 16 Eden | 751-800 | PR 124 | | |
-| 17 Names Spoken Openly | 801-850 | PR 125 | | weddings 835-845 |
+| 9 Heaven Gate: The Vault | 401-425 | PR 117 | | entry 420; Dragon Sepiroth and mother truth 425 |
+| 10 Heaven Gate: The Trial | 426-450 | PR 117 | | trial 441-445; forgetting 420-445; confession 450 |
+| 11 The Skyspine | 451-500 | PR 118 | | |
+| 12 The Ten Thrones | 501-550 | PR 119 | | |
+| 13 The Pale | 551-600 | PR 120 | | proposal 600 |
+| 14 Titanfall | 601-650 | PR 121 | | confession 637 |
+| 15 The Ledger of Souls | 651-700 | PR 122 | | |
+| 16 The Void Road | 701-750 | PR 123 | | |
+| 17 Eden | 751-800 | PR 124 | | |
+| 18 Names Spoken Openly (trimmed) | 801-835 | PR 125 | | weddings 828/830/832; epilogue 835 |
 Eden is 20 at graduation and about 31 at the end. Later arcs may move inside their year; only the order and the year are fixed.
 
 ## Graduation rule (owner order 2026-11-26)
-Eden and his circle (Lysette, Rowan, Felix, Clara, Valerius, Seraphine) graduate at ch 200, 23% of the story, long before the halfway point (ch 425). Arcs 5-17 are post-academy: knights, postings, war, gods. No academy chapters after 200 except flashbacks and homecomings.
+Eden and his circle (Lysette, Rowan, Felix, Clara, Valerius, Seraphine) graduate at ch 200, 23% of the story, long before the halfway point (ch 425). Arcs 5-18 are post-academy: knights, postings, war, gods. No academy chapters after 200 except flashbacks and homecomings.
 
 ## Time-per-chapter rule
 Arc 1: about one day per chapter in the first half, then week by week on the Wall. A chapter that jumps more than a week opens with a one-line dateline in the narration ("Nine days before the Ball."). Writers never invent a date that conflicts with this table.

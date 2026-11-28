@@ -100,13 +100,14 @@ SUPERSEDED where it conflicts by story/bible/power-system.md (owner order 2026-1
 - Arc 6: desert, grass fire, grey city, mountain well.
 - Arc 7: courtroom, cathedral, blockade convoy.
 - Arc 8: ships, waves, reef, typhoon, mounted charge on a beach.
-- Arc 9: floating weapon racks, Vault halls of Kept Knights, sky.
-- Arc 10: terraces, thin air, condor drops, a well's depths (underwater).
-- Arc 11: dreams, sunlit cathedral, ritual circle of hosts.
-- Arc 12: seven fronts, polar night, ice cliffs, aerial on Mavra.
+- Arc 9: floating weapon racks, Vault halls of Kept Knights (short arc, 401-425).
+- Arc 10: the trial's relic halls and open sky (short arc, 426-450).
+- Arc 11: terraces, thin air, condor drops, a well's depths (underwater).
+- Arc 12: dreams, sunlit cathedral, ritual circle of hosts.
+- Arc 13: seven fronts, polar night, ice cliffs, aerial on Mavra.
 - Arcs 13-15: see arcs-4.md.
-- Arc 16: the Throne of Nothing, the Wound, inside a god.
-- Arc 17: festival grounds.
+- Arc 17: the Throne of Nothing, the Wound, inside a god.
+- Arc 18: festival grounds (trimmed arc, 801-835).
 
 
 ---

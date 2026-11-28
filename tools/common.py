@@ -46,6 +46,10 @@ DEFAULTS = {
     "context_pack_max_chars": "40000",
     "repeat_window": "5",
     "arc_default_max": "50",
+    "arc_min": "25",
+    "arc_max": "60",
+    "novel_min_chapters": "600",
+    "novel_max_chapters": "1000",
     "critic_span": "10",
 }
 

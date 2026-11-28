@@ -1,46 +1,59 @@
-# Series roadmap: 17 arcs, ~850 ch (max 1000; arcs adjustable). Detail: bible/arcs-1,1b,2,3,4
+# Series roadmap: 18 arcs, 835 chapters (owner order 2026-11-29)
 
-## REVISION (2026-11-27)
-- Mother's death reveal moved to ~ch 425 (Arc 9, 50% total). Hints only before.
-- Eden x Lysette confession moved to ~ch 637 (Arc 13, 75% total).
-- Graduation ball closes Arc 4 (~ch 200), megah.
+Bounds: MINIMUM 600 chapters, MAXIMUM 1000 chapters. Arcs are NO LONGER fixed at 50. Each arc is planned at 25-50 chapters (`arc_min: 25`, `arc_max: 60` in brief.md). Trim an arc when its beats drag or repeat; give the room to an arc that needs it, or insert a new arc at a natural anchor. Detail: bible/arcs-1, 1b, 2, 3, 4. Dates: bible/calendar.md (wins).
+
+## What changed on 2026-11-29
+- Arc 9 (Heaven Gate, 401-450) was doing two jobs. Split it at the mother-truth anchor: **Arc 9 The Vault (401-425)** and **Arc 10 The Trial (426-450)**. No plot chapter moved.
+- Old arcs 10-17 are renumbered +1 (Skyspine becomes 11, finale becomes 17, epilogue becomes 18). Their chapter numbers stay the same.
+- Old Arc 17 was 50 chapters of slice-of-life with only one fight. Trimmed to **35 chapters (801-835)**. Weddings and epilogue moved inside it: 828 / 830 / 832 / 835.
+- Total 835, inside 600-1000. No chapter file was written or edited; chapters 1-50 are complete and locked.
+
+## Revision anchors (still pinned)
+- Mother's death reveal: ch 425 (Arc 9, end of the new short arc). Hints only before.
+- Eden x Lysette confession: ch 637 (Arc 14). Full engagement at 600 stays.
+- Graduation ball closes Arc 4 at ch 200.
 - Invasion age 500-600 years; scale 3x Earth; population 80% Earth.
-- Battle system FFXIV-inspired; spirit contracts; black armor for 13 Knights + Tutor.
-- Job names proper/unik (Silent Assassin, Dragon Knight, etc.).
+- Battle system: FFXIV-inspired jobs + mana + per-job gauge; spirit contracts; black armor for the 13 Knights and the Tutor; job names unique.
 
+## Arc map
+| # | Chapters | Length | Title | Spine |
+|---|---|---|---|---|
+| 1 | 1-50 | 50 | The Rooftop | school + terror; written and locked |
+| 2 | 51-100 | 50 | Lanterns and Ledgers | who profits from the fear |
+| 3 | 101-150 | 50 | The Concord | thirteen nations at one table; Lysette learns the truth (140) |
+| 4 | 151-200 | 50 | Argentine | who Eden is when he stops hiding; graduation (200) |
+| 5 | 201-250 | 50 | The Teeth | hold the narrowest place; first titan |
+| 6 | 251-300 | 50 | Across the Middle Sea | take the south back; Void Host revealed (290) |
+| 7 | 301-350 | 50 | The Void's Son | tribunal, faith, embargo |
+| 8 | 351-400 | 50 | The Grey Sea | naval war; Nihl; Felix lost and found |
+| 9 | 401-425 | 25 | Heaven Gate: The Vault | entry, Vault floors 4-6, Dragon revealed, mother truth (425) |
+| 10 | 426-450 | 25 | Heaven Gate: The Trial | ten Sovereigns, trial by relics, confession (450) |
+| 11 | 451-500 | 50 | The Skyspine | dead continent, Wellspring, first green grass |
+| 12 | 501-550 | 50 | The Ten Thrones | gods in hosts; crusade ends |
+| 13 | 551-600 | 50 | The Pale | seven fronts; pole reached; proposal (600) |
+| 14 | 601-650 | 50 | Titanfall | retainer-led fronts; confession (637) |
+| 15 | 651-700 | 50 | The Ledger of Souls | who owns a person; Ledger burned (700) |
+| 16 | 701-750 | 50 | The Void Road | the Emperor's court; road to the Throne |
+| 17 | 751-800 | 50 | Eden | finale; Wound closed; the Door given up |
+| 18 | 801-835 | 35 | Names Spoken Openly | trimmed epilogue: festival, three weddings, greening Pale |
 
-1. 1-50 The Rooftop (school, terror): can Eden stay unseen once someone insists on seeing him?
-2. 51-100 Lanterns and Ledgers (economic, court): who profits from the fear?
-3. 101-150 The Concord (foreign politics): can thirteen nations share a table? Lysette learns the truth (140).
-4. 151-200 Argentine (coup): who is Eden when he stops hiding? Declares himself (160); mother's truth (175).
-5. 201-250 The Teeth (siege, first titan): can they hold the narrowest place on Elysmar?
-6. 251-300 Across the Middle Sea (campaign): can the south be taken back? The Void Host is Eden (290).
-7. 301-350 The Void's Son (tribunal, faith, embargo): saviour or cause?
-8. 351-400 The Grey Sea (naval): can the sea hold when the land cannot?
-9. 401-450 Heaven Gate (divine): what does Eden owe the dead who made him? Gods in hosts (430).
-10. 451-500 The Skyspine (campaign, greed): can a dead continent be given back?
-11. 501-550 The Ten Thrones (gods, hosts): what if gods want the world unmade?
-12. 551-600 The Pale (pole campaign): can every nation march together once?
-13. 601-650 Titanfall (world war, retainer-led fronts): what happens when the Wound answers back?
-14. 651-700 The Ledger of Souls (political-divine): who owns a person?
-15. 701-750 The Void Road (divine journey, retainers): what was the Emperor's court?
-16. 751-800 Eden (finale): what should end, be kept, and begin?
-17. 801-850 Names Spoken Openly (slice-of-life): three weddings.
+Short arcs are deliberate, not filler: 25 chapters each for the two Heaven Gate movements (the vault and the trial are different kinds of story), 35 for the epilogue (no second long slice-of-life arc). Future insertions go at arc boundaries (for example between 12 and 13) and must keep the total inside 600-1000.
 
 ## Rules
-- Time and graduation (owner order 2026-11-26): all dates are in bible/calendar.md (it wins). Eden and his circle graduate at ch 200 (26 June PR 114), 23% of the story; arcs 5-17 are post-academy. POV is close third person (profile.md). Labels are **[Name]**.
-- Enemy type changes each arc. Eden is overpowered; tension is path and price. Battles ~30% flex, 35% puzzle, 25% strained, 10% costly; 2-4 earned aura moments per arc. Main circle lives.
-- Every fight debuts a new trick; calm style grows into team command; armor ~every 10 ch; titans in war arcs.
-- Ten gods in mortal hosts; Eden carries Melchsee and Sepiroth. 39 twists, planted 10+ ch ahead.
-- A light comic chapter every 5-8 ch, never inside key emotional or tense scenes.
+- Time and graduation: all dates in bible/calendar.md (wins). Close third person (profile.md). Labels **[Name]**.
+- Enemy type changes each arc. Eden is overpowered; tension is path and price, never a fake last-second rescue.
+- Battles ~30% flex, 35% puzzle, 25% strained, 10% costly per arc; 2-4 earned aura moments per arc.
+- Every fight debuts a new trick; calm style grows into team command; armor about every 10 chapters; titans in war arcs.
+- Ten gods in mortal hosts; Eden carries Melchsee and Sepiroth. 39 twists planted at least 10 chapters ahead.
+- A light comic chapter every 5-8 chapters, never inside a key emotional or tense scene. Short arcs get fewer, not denser, light chapters.
 - Politics: stakes, clock, rule, traps. Human reactions; no slap-face loops.
-- Every arc ends with a Resolution and a Hook; threads fed every <=40 ch (threads.md).
+- Every arc ends with a Resolution and a Hook; threads fed every <=40 chapters (threads.md).
 
 ## Three couples (romance.md)
-- Eden and Lysette (aching slow-burn; handkerchief): roof dance (26), rupture (140), names (198), forgetting (420-445), confessions (450, 500), proposal (600), wedding (845).
-- Valerius and Ishani (banter rivals; the lamp): meet (115), clauses (520), dream war (550-585), wedding (840).
-- Felix and Seraphine (oblivious-earnest; "Eaten today?"): first laugh (147), lost at sea (382-397), confession (466), wedding (835).
+- Eden and Lysette: roof dance (26), rupture (140), names (198), forgetting (420-445), confessions (450, 500), full confession (637), proposal (600), wedding (832).
+- Valerius and Ishani: meet (115), clauses (520), dream war (550-585), wedding (830).
+- Felix and Seraphine: first laugh (147), lost at sea (382-397), confession (466), wedding (828).
 - Support: Rowan and Clara.
 
 ## Ending
-Ending, Keeping and Beginning (Eden and Lysette) close the Wound; Kaurveth ends through Kell; Valerius binds Vehra; Melchsee finishes. Eden gives up the Door, keeps the Gate: a man who is seen; the Pale greens.
+Ending, Keeping and Beginning close the Wound; Kaurveth ends through Kell; Valerius binds Vehra; Melchsee finishes. Eden gives up the Door, keeps the Gate: a man who is seen; the Pale greens. Epilogue on the roof garden (835).

@@ -1,5 +1,5 @@
 # Arc roadmap, part 3: battle mix and aura moments per arc
-Style stage per arc (combat-style.md): I arcs 1-2, II arcs 3-5, III arcs 6-7, IV arcs 8-9, V arcs 10-14, VI arcs 15-16 (arcs 13-15 detail: arcs-4.md).
+Style stage per arc (combat-style.md): I arcs 1-2, II arcs 3-5, III arcs 6-7, IV arcs 8-10 (the two short Heaven Gate arcs), V arcs 11-15, VI arcs 16-17 (arcs 14-16 detail: arcs-4.md).
 Tags: flex (easy, awe), puzzle (rules, terrain, timing), strained (he must truly try), costly (win with a real loss). Aim per arc about 30/35/25/10. Aura: rare, earned by hiding, always with reaction shots.
 
 ## Arc 1 (1-50)
@@ -34,28 +34,32 @@ Aura: 336 in court he answers a threat with silence until the accuser forgets hi
 Battles: raft boarding 356 flex; succession hunt on Kirana 370 puzzle; typhoon battle 382 costly (Felix lost); Nihl 395-400 strained.
 Aura: 398 he steps between Nihl and the legion; half a million soldiers turn their faceless heads to him (reaction: Kirana mutters a sailor's prayer).
 
-## Arc 9 (401-450)
-Battles: weapon-rack duels 412 puzzle; Valkyrie champions 428 strained; trial by ten relics 441-445 costly (memories).
-Aura: 425 the Dragon reveals itself as a Sovereign; some Valkyries kneel, Aethra pointedly does not. 444 Aethra's verdict breaks against his still face.
+## Arc 9 (401-425) The Vault
+Battles: weapon-rack duels 412 puzzle; the inner Vault passage 420-425 strained (memories paid).
+Aura: 425 the Dragon reveals itself as a Sovereign; some Valkyries kneel, Aethra pointedly does not.
 
-## Arc 10 (451-500)
+## Arc 10 (426-450) The Trial
+Battles: Valkyrie champions 428 strained; trial by ten relics 441-445 costly (memories).
+Aura: 444 Aethra's verdict breaks against his still face.
+
+## Arc 11 (451-500)
 Battles: condor drops 458 flex; Isthmus Company mercenaries 476 flex; Crown Well cleansing 488 puzzle; Thousand Mouths 496-500 strained.
 Aura: 477 he tells the Company's general "Leave"; the man does the arithmetic, withdraws, and files a written protest (reaction: Wayra's riders laugh for an hour).
 
-## Arc 11 (501-550)
+## Arc 12 (501-550)
 Battles: dream war 505-510 puzzle; Nihl's test 515 strained; shadowless cathedral 546-550 strained; Frost Hand succession hunt 532 flex.
 Aura: 520 Rowan's Ashkar and Eden face each other and the crusade's sun dims (reaction: the Luminarch sits down on the cathedral steps, an old man who has just lost his god's voice). 541 at Dragomira's death he closes her eyes; Volkhovar's guards lower spears.
 
-## Arc 12 (551-600)
+## Arc 13 (551-600)
 Battles: seven Hierarch fronts 561-584 (two flex, three puzzle, two strained); Valerius under Vehra 585 strained (he must hold back); polar night 595-600 costly (Frost fever).
 Aura: 560 the last four legions rise (reaction: eleven flags dip, Volkhovar's does not; Han's stone arm creaks as he salutes). 592 he and Lysette open the tenth floor and every host in the camp feels it.
 
-## Arc 16 (751-800)
+## Arc 17 (751-800)
 Battles: Vehra's threads 770 strained; Kaurveth's body 785-790 strained; finale 795 costly (the Door given up).
 Aura: 790 he speaks to the god of Want as an equal and the Hush goes still (reaction: Kell weeps without knowing why). 798 no aura, by design: the vow is quiet.
 
-## Arc 17 (801-850)
-Battles: leftover Husks at the festival 817 flex (one sweep, students cheer).
+## Arc 18 (801-835) trimmed
+Battles: leftover Husks at the festival 814 flex (one sweep, students cheer).
 Aura: 805 first lecture: three hundred students go silent before he says a word, then he falls asleep at the lectern (reaction: Lysette writes him up).
 
 
@@ -74,5 +78,5 @@ Romance per arc: romance.md (end).
 10: Raiments in thin air (Tolls come faster) 462; Ubrak the Silent Mountain 489-494, Thousandfold Knight debut; Rowan's Selu at noon 499; tricks 44-45.
 11: Throne-forms clash 510-530; Ilune in the dream war 507; tricks 46-47.
 12: Orrel 560 (showpiece, aura); Stonewarden 575; Last Light finished 575; Aster Garden 590; Lament titan 594-598; armored cavalry on Mavra 590; trick 48.
-16: Hollow Gate titan 782-786; Kaurveth's body 786-790; last Keep through Aster and Sevar 795-796; Aster hung on the roof trellis; trick 49.
-17: ceremonial Raiments at the weddings 835-845 (worn for one quiet minute, for joy); trick 50.
+17: Hollow Gate titan 782-786; Kaurveth's body 786-790; last Keep through Aster and Sevar 795-796; Aster hung on the roof trellis; trick 49.
+18: ceremonial Raiments at the weddings 828-832 (worn for one quiet minute, for joy); trick 50.

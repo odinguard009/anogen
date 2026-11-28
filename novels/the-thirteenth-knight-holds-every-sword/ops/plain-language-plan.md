@@ -141,3 +141,13 @@ Setting sudah dipasang, rencana sudah diperbarui. **Chapter 1–50 belum diubah.
 Scan 50 bab menemukan 213 penanda kalimat analogi/abstrak (like a 49, as if 64, the way 52, rectangle/knuckle/edge/grey-blue 15, dll.). 16 bab punya 5+ penanda. Memperbaiki satu per satu tidak praktis dan meninggalkan gaya campuran.
 
 Keputusan: seluruh arc 1 ditulis ulang dengan aturan baru (pilot ch 1,2,3,6,16 sudah selesai). Aturan anti-analogi ditambahkan ke profile.md, audience.md, quality-contract.md, writing-rules.md, dan tools/check_chapter.py audience_check agar tidak terulang.
+
+## Repo restructure 2026-11-29 (done, chapters untouched)
+
+The earlier plan failed because old style files were still active beside the new rules. Fixed:
+1. `story/style/style-pack.md` is the single style source, loaded first by context_pack.py.
+2. Old model scenes moved to `story/style/archive/`; profile.md no longer allows them.
+3. Old reference standard removed from plain-reading.md.
+4. Analogy wording removed from first-use.md, power-system.md, mechanics.md, outline/arc-1.md.
+5. banned.md tightened; prompts/roles point to style-pack.md.
+6. Chapters 1-50 are NOT rewritten in this order, per owner instruction. They will be rewritten only after the owner says "kerjakan" for chapters.

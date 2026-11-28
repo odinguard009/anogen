@@ -16,7 +16,7 @@ Add one line per first use as each chapter is written: `name | owner | first on 
 
 - Gate (summons Inead by name) | Eden | ch 3 | partly (cold thin line in the mind, then gold light in the hand) | yes (small ache behind the eyes while Inead is held)
 
-- Inead | Eden | ch 3 | yes (hand-and-a-half sword of gold light made solid, plain grey grip, shines like a low sun, rings softly when drawn, makes light honest: a Veil's face turns to glass and the grey body shows) | yes (needs some light; small drain)
+- Inead | Eden | ch 3 | yes (hand-and-a-half sword of gold light made solid, plain grey grip, gives off a plain gold light, rings softly when drawn, makes light honest: the grey body shows under the Veil's face) | yes (needs some light; small drain)
 
 - Veil tells (paper skin, fixed smile a beat late, flat unbreathing shadow that lags, layered stolen voices, cannot say the victim's middle name; grey shape in Inead's light; falls to grey dust) | Veils | ch 3 | yes | n/a
 
@@ -102,7 +102,7 @@ Note: Witness first use moved from planned ch 13 to ch 11 because the outline's 
 - Door in a thing's own shadow (knock on the hard shadow edge a hanging thing casts; the thing goes with its shadow; no splash, no crash) | Eden | ch 24 (chandelier), ch 34 (Choir node) | yes (2-3 sentences) | yes (needs a hard edge of light and dark)
 - [Dawnbreak] (gold light from both palms filling a space in one breath, bright as noon, hard edges, leaves cold and shaking) | Rowan | ch 34 | yes (4 sentences) | yes (one breath, then cold; Okoru warns against practice)
 
-- **[Crest Harness]** (school-issue drill armor: dark grey coat, steel plates at chest and shoulders, brass buckles, white crest on the left breast, plain steel helm with an eye bar) | Lance Nine, school issue | ch 11 | yes (3 sentences; buckles, helm last, first breath, first step) | yes (plates hang a half beat behind the body; weight in the knees)
+- **[Crest Harness]** (school-issue drill armor: dark grey coat, steel plates at chest and shoulders, brass buckles, white crest on the left breast, plain steel helm with an eye bar) | the group, school issue | ch 11 | yes (3 sentences; buckles, helm last, first breath, first step) | yes (plates hang a half beat behind the body; weight in the knees)
 - **[Drill Lance]** (ash shaft, blunted iron cap, old leather grip; paired with a plain oak drill shield, iron rim, wide forearm strap) | Eden, school issue | ch 11 | yes (2 sentences) | yes (blunted cap; the shield weighs more than the lance)
 
 
@@ -110,21 +110,21 @@ Note: Witness first use moved from planned ch 13 to ch 11 because the outline's 
 
 
 - Valerius's [Injunction] | Valerius | ch 16 | yes (sword dragged along floor, the words "This line is not crossed.", a waist-high pale wall thin as glass that pushes air cold; each wall costs one short breath) | yes (one breath per wall; walls can be pushed aside if placed in a hurry)
-- Eden's [Hinge] | Eden | ch 16 | yes (pivot on the front foot like a door on its iron; charge passes where he stood, lance butt into the joint behind the knee) | yes (needs the enemy to commit; leaves the front foot numb for one step)
+- Eden's [Hinge] | Eden | ch 16 | yes (pivot on the front foot; charge passes where he stood, lance butt into the joint behind the knee) | yes (needs the enemy to commit; leaves the front foot numb for one step)
 
 
 - Lysette's silver locket | Lysette | ch 21 | yes (small silver oval on a thin chain, shut, hairline scratch, one mended link; worn under the collar one day a year; she closes her hand over it when the Black Thirteen is named) | yes (stays shut; first opened ch 27)
 
 
-- Vesk's [Mott] | Vesk | ch 22 | yes (a dead Ember's shadow worn like a coat; Vesk's coat and eyes take the dead man's colour, his voice the dead man's voice) | yes (breaks if the real man speaks or the body is found; Vesk cannot laugh in it)
+- Vesk's [Mott] | Vesk | ch 22 | yes (a dead Ember's shadow worn over him; Vesk's coat and eyes take the dead man's colour, his voice the dead man's voice) | yes (breaks if the real man speaks or the body is found; Vesk cannot laugh in it)
 - Eden's [Draught] | Eden | ch 22 | yes ([Exa]'s point put through the exact narrow gap between collar and jaw, and between glove and wrist) | yes (one exact opening; stops a point at the throat)
 
 
 - Gorrath's [Knock and Answer] | Gorrath | ch 23 | yes (Gorrath's one voice comes out of thirteen separate shadows at once, each with a different tired or calm tone, answering a roll call) | yes (needs thirteen shadows and Gorrath's effort; the voices start counting wrongly when he is not careful, and he admits he is terrible at it)
 
 
-- Eden's [Lintel] | Eden | ch 25 | yes ([Exa] folded flat overhead like a door, with [Inead] drawn from under it in one motion; gold light makes grafts honest; one cut from the shield's edge) | yes (must take a blow on the shield first; needs the single motion)
-- Ilsabet's [Hrak] | Ilsabet Rorke | ch 25 | yes (grafted right arm swells grey from shoulder to fist and swings like a club; frost-white lines under the skin) | yes (each use spreads the grey farther up her neck; Eden cuts the wrist and she is spared)
+- Eden's [Lintel] | Eden | ch 25 | yes ([Exa] folded flat overhead, with [Inead] drawn from under it in one motion; gold light makes grafts honest; one cut from the shield's edge) | yes (must take a blow on the shield first; needs the single motion)
+- Ilsabet's [Hrak] | Ilsabet Rorke | ch 25 | yes (grafted right arm swells grey from shoulder to fist and swings like a heavy arm; frost-white lines under the skin) | yes (each use spreads the grey farther up her neck; Eden cuts the wrist and she is spared)
 
 
 - Class/job reading on the finals board | Eden | ch 27 | yes (the register line under his name: **[Knight]**, **[Black Lancer]**, read once from the board) | n/a (registered reading, one on-page line; never higher than eight on the Ladder)
@@ -135,7 +135,7 @@ Note: Witness first use moved from planned ch 13 to ch 11 because the outline's 
 - Ward-plate | Wall sergeant | ch 31 | yes (broad steel plate with a worn dent; ball slides off when aura is raised) | yes (heavy; useless if the wearer cannot move in it)
 
 
-- Okoru's [Tavu] | Okoru | ch 32 | yes (threads of force, thin and pale, from one hand; binds a climbing Husk's leg to a brass bracket like a knot) | yes (needs touch or a near thing; one arm, one knot at a time)
+- Okoru's [Tavu] | Okoru | ch 32 | yes (threads of force, thin and pale, from one hand; binds a climbing Husk's leg to a brass bracket with one twist) | yes (needs touch or a near thing; one arm, one knot at a time)
 
 
 - Rowan's [Dawnbreak] | Rowan | ch 34 | yes (gold light from both palms fills a space in one breath, bright as noon, no warmth, makes hard shadow edges and hard lines; leaves cold afterward) | yes (one breath, then cold in the face; Okoru tells him not to practice it yet)

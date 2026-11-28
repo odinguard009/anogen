@@ -120,3 +120,14 @@ Corrections after an advisor review of this change: the debts triage was re-chec
 - Conflicts resolved: old NAME LABELS rule (every use bracketed) changed to first-use label + plain phrase; old ch6/ch7 reference standard superseded by the 50-chapter study; prompts and roles got the new checklist.
 - Guard: tools/check_chapter.py audience_check added. brief.md plain_language_strict: false, so findings are WARNINGS until the owner orders the switch after the 1-50 rewrite.
 - No chapter file was edited in this change. validate 1-50 still reports 0 ERRORs.
+
+
+## 2026-11-29 — owner order: restructure story repo around one style source (no chapters produced)
+
+- Created `story/style/style-pack.md` as the single source of style. `tools/context_pack.py` loads it FIRST in the static pack.
+- Archived `story/style/model-scenes/old-chapter-001.md` and `old-chapter-002.md`; profile.md no longer permits them as models.
+- Removed the old 2026-11-26 reference standard from `engine/plain-reading.md`; the 50-chapter Holy Emperor study is now the only reference standard.
+- Rewrote analogy wording in `first-use.md`, `power-system.md`, `mechanics.md`, and `outline/arc-1.md` into plain "what you see" sentences (example: a Veil's face no longer "turns to glass").
+- Tightened `banned.md`: as if = 0, like a = 1, the way = 1, rectangle/knuckle/grey-blue/glass-face = 0.
+- Prompts and roles now point to style-pack.md as the only style sample.
+- No chapter was written or changed in this order. Chapters are expected to fail the tightened rules until they are rewritten; the owner will order that separately.

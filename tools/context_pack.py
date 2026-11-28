@@ -79,7 +79,7 @@ DROPPABLE = ("Extra:", "Retrieved memory", "Pacing")   # dropped whole, in this 
 CACHE = OPS / "ctx-cache.json"   # local only (gitignored): what the previous chapter's pack contained
 DIFFABLE = ("State", "Debts (open promises)", "Secrets")
 CACHE_TTL_SECONDS = 3 * 3600
-STATIC_SOURCES = [("style", "profile.md"), ("style", "banned.md"), ("outline", "series.md"),
+STATIC_SOURCES = [("style", "style-pack.md"), ("style", "profile.md"), ("style", "banned.md"), ("outline", "series.md"),
                   ("bible", "characters.md"), ("bible", "premise.md")]
 
 
@@ -262,6 +262,7 @@ def build(chapter=None, extra=(), peek=False, part="full", no_tail=False, increm
     if want_s:
         prof, style_omitted = style_for(read(STORY / "style" / "profile.md"), "\n".join(outline_lines(n, 5)), style)
         LAST["style_omitted"] = style_omitted
+        add("Style pack", read(STORY / "style" / "style-pack.md"), 6000)
         add("Style profile", prof, 20000)
         add("Banned phrases", read(STORY / "style" / "banned.md"), 2500)
     if want_d:

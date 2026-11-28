@@ -35,3 +35,6 @@ Before writing or judging any chapter, open `story/style/audience.md`, `story/bi
 - each power has one plain "what you see" sentence at first use, then its plain phrase; labels only on first use or in dialogue;
 - one name for one thing; check Thirteenth Vigil, Husk/Hushborn, handkerchief/scarf.
 Tool feedback is a WARNING while `brief.md plain_language_strict: false`; treat warnings as work to fix, not as permission to pad.
+
+## Style source (owner order 2026-11-29)
+Use `story/style/style-pack.md` as the ONLY style sample. Old first-person model scenes and old reference excerpts are archived; ignore them. Rewrite canon descriptions that still contain analogies into plain 'what you see' sentences before using them.

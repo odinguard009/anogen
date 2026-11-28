@@ -11,5 +11,18 @@
       "pacing_shape": "slow build to a sharp spike",
       "hook_type": "a small lie gets caught by the wrong person"
     }
+  },
+  {
+    "chapter": 2,
+    "picks": {
+      "opening_type": "a flat factual thought of the point-of-view character",
+      "scene_shape": "preparation then execution",
+      "tension_type": "outmatched opponent",
+      "emotional_tone": "quiet warmth",
+      "comic_device": "a running gag, lightly touched",
+      "conflict_type": "team fight with roles",
+      "pacing_shape": "fast start, slows into consequence",
+      "hook_type": "an action shown with no explanation"
+    }
   }
 ]

@@ -108,4 +108,10 @@
 - words: 2071
 - scores: tension 4, surprise 3, emotion 4, battle_clarity -, voice 4, freshness 4
 - notes: plain strict OK; war dream Seed; handkerchief planted
+- quota_note:
+
+### 2026-11-28 23:56 UTC (06:56 WIB) - tulis bab berikutnya - chapter 2 - ok
+- words: 2009
+- scores: tension 3, surprise 3, emotion 3, battle_clarity -, voice 4, freshness 3
+- notes: class/job and gauge shown plainly; surname links fixed
 - quota_note: 

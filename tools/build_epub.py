@@ -13,6 +13,8 @@ import re
 import sys
 import uuid
 import zipfile
+import shutil
+from pathlib import Path
 from xml.etree import ElementTree as ET
 from xml.sax.saxutils import escape
 
@@ -175,6 +177,18 @@ def validate(path):
                 sys.exit(f"INVALID EPUB: spine idref unknown: {ir.get('idref')}")
 
 
+def publish(p):
+    dest = settings().get("output_dir", "").strip()
+    if not dest:
+        return p
+    target = Path(dest).expanduser()
+    target.mkdir(parents=True, exist_ok=True)
+    out = target / p.name
+    shutil.copy2(p, out)
+    print("Published", out)
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     g = ap.add_mutually_exclusive_group(required=True)
@@ -197,6 +211,7 @@ def main():
         name = arc.get("name") or f"Arc {k}"
         p = build(list(range(arc["start"], arc["end"] + 1)), OUT / f"arc-{k}.epub", f"{title} - {name}", author)
         print("Built", p)
+        publish(p)
 
     if a.arc is not None:
         do_arc(a.arc)
@@ -205,7 +220,9 @@ def main():
         if not m:
             sys.exit("--range must look like 1-50")
         s, e = int(m.group(1)), int(m.group(2))
-        print("Built", build(list(range(s, e + 1)), OUT / f"chapters-{s}-{e}.epub", title, author))
+        made = build(list(range(s, e + 1)), OUT / f"chapters-{s}-{e}.epub", title, author)
+        print("Built", made)
+        publish(made)
     else:
         done = [k for k, v in arcs.items() if v["status"] == "complete"]
         if not done:

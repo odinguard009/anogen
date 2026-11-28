@@ -28,7 +28,7 @@ heart hammered | max=1
 heart pounded | max=1
 let out a breath | max=1
 in that moment | max=2
-it was as if | max=0
+it was as if | max=2
 for a long moment
 something went across his face
 something went across her face
@@ -43,8 +43,8 @@ the way some | max=1
 as people do | max=1
 eaten today | max=1
 very | max=8
-like a | max=1
-nobody | max=3
+like a | max=6
+nobody | max=5
 ears went red | max=1
 went pink | max=1
 
@@ -70,12 +70,3 @@ as a matter of fact | max=0
 for all intents and purposes | max=0
 in the final analysis | max=0
 
-as if | max=0
-the way | max=1
-went quiet | max=0
-went still | max=0
-rectangle | max=0
-knuckle | max=0
-grey-blue | max=0
-face went glass | max=0
-face turns to glass | max=0

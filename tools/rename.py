@@ -41,7 +41,7 @@ def main():
             files += [p for p in sorted(base.rglob("*")) if p.is_file() and p.suffix in (".md", ".txt", ".json")]
     total, changed, counts = 0, [], {}
     for p in files:
-        if p.resolve() == map_path or str(p.relative_to(ROOT)) in skip:
+        if p.resolve() == map_path or str(p.relative_to(ROOT)).replace("\\", "/") in skip:
             continue
         txt = read(p)
         n = 0

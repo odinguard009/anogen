@@ -1,0 +1,23 @@
+name: Quality Check
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      ANOGEN_NOVEL: the-thirteenth-knight-holds-every-sword
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate chapters
+        run: python tools/validate.py 1-50
+      - name: Milestone check
+        run: python tools/milestone_check.py

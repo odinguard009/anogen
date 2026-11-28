@@ -73,8 +73,8 @@
     "50": "475469d2994670a7"
   },
   "hold": {
-    "active": false,
-    "reason": ""
+    "active": true,
+    "reason": "Arc 1 rewrite pending owner order; do not produce chapters"
   },
   "quality_gate": {
     "strict": true,

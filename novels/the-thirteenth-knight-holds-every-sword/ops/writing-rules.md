@@ -63,7 +63,7 @@ No --force. No skipping. No "close enough." No exceptions.
 - No idiom that needs explaining. No mood metaphor: say what the person sees, does, or says.
 - Every new name, group, power and creature gets one plain sentence at first use (style/audience.md, bible/consistency-arc1.md).
 - Describe powers by visible object + movement + result + cost; then use the plain phrase, not the label.
-- `plain_language_strict` starts as false. Switch to true only after the 1-50 rewrite, on owner order.
+- `plain_language_strict` in brief.md is the ONLY switch for the new plain-language rules. It starts false; switch to true after the 1-50 rewrite, on owner order.
 
 ## Rule 16: No analogy descriptions
 Describe what the reader sees and what the character does. Ban: rectangle, knuckle, pale edge, clean edge, grey-blue, 'the way it...'. Keep the plain gap/light example in profile.md section 1.

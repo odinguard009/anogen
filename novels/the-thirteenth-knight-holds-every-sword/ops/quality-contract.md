@@ -30,7 +30,7 @@ Audience: minimum age 15, mostly non-native English speakers. Every chapter must
 - every special word and power has one plain 'what you see' sentence at first use, then a plain phrase (consistency-arc1.md section 6c);
 - no two names for one thing (Thirteenth Vigil, Husk/Hushborn, etc.).
 
-Enforcement is staged: brief.md `plain_language_strict: false` makes these WARNINGS while chapters 1-50 are still old. After the rewrite, set `plain_language_strict: true`; then violations become ERRORS. The owner orders the switch.
+ONE enforcement path: `tools/check_chapter.py` audience_check is controlled by `brief.md plain_language_strict`. While false it reports WARNINGS; after the owner orders the chapter rewrite it becomes true and the same findings become ERRORS. `banned.md` holds only the old, already-met limits.
 
 ## Rule 8: No analogy descriptions (owner order 2026-11-28)
 Do not describe a thing with rectangle, knuckle, pale/clean edge, grey-blue, or 'the way it...'. Write the action, the object, one visible detail, then the name. Tools/check_chapter.py audience_check warns now and errors after plain_language_strict is switched on.

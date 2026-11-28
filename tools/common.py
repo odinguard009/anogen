@@ -110,7 +110,7 @@ def write(path, text, backup=False):
         shutil.copyfile(p, p.with_name(p.name + ".bak"))
     tmp = p.with_name(f".{p.name}.tmp{os.getpid()}")
     try:
-        tmp.write_text(text, encoding="utf-8")
+        tmp.write_bytes(text.encode("utf-8"))
         os.replace(tmp, p)
     finally:
         if tmp.exists():

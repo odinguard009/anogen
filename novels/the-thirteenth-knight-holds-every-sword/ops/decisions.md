@@ -131,3 +131,13 @@ Corrections after an advisor review of this change: the debts triage was re-chec
 - Tightened `banned.md`: as if = 0, like a = 1, the way = 1, rectangle/knuckle/grey-blue/glass-face = 0.
 - Prompts and roles now point to style-pack.md as the only style sample.
 - No chapter was written or changed in this order. Chapters are expected to fail the tightened rules until they are rewritten; the owner will order that separately.
+
+
+## 2026-11-29 — full repo audit fixes
+
+- Removed the stale OWNER EXCEPTION from profile.md; style-pack.md is the only style sample.
+- Unified enforcement: banned.md holds only old limits; tools/check_chapter.py audience_check plus brief.md plain_language_strict is the single switch for the new plain-language rules. validate 1-50 is back to 0 ERROR.
+- Added `.github/workflows/quality-check.yml` with correct paths so CI actually runs validate and milestone_check.
+- Added `output_dir` to brief.md and build_epub.py now copies every built EPUB to `C:\Users\guardino.fahmi.EMTEKGROUP\Novel Output`.
+- HOLD set: arc 1 chapters are not to be produced until the owner gives a writing order.
+- Known unresolved: tools/test_tools.py still has 1 pre-existing fixture failure (ctx_compare golden State rebuild); the rename skip-list and canon_names failures were fixed by writing LF bytes and normalising path separators. The tests workflow may remain red on that one fixture failure.

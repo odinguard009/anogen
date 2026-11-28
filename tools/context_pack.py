@@ -270,14 +270,14 @@ def build(chapter=None, extra=(), peek=False, part="full", no_tail=False, increm
         if ep:
             add("Epigraph for this chapter (put it right under the title as a '> ' blockquote, one or two lines)", ep, 500)
     if want_s:
-        add("Series arc", read(STORY / "outline" / "series.md"), 3800)
+        add("Series arc", read(STORY / "outline" / "series.md"), 9000)
     if want_d:
         ol = outline_lines(n)
-        add("Outline for this and next chapters", "\n".join(ol) if ol else "NO OUTLINE for this chapter: Development Editor must plan the arc first.", 2500)
+        add("Outline for this and next chapters", "\n".join(ol) if ol else "NO OUTLINE for this chapter: Development Editor must plan the arc first.", 9000)
         add("Pacing (recent and upcoming)", "\n".join(pacing_lines(n)), 800)
         if retrieve:
             import memory_retrieve
-            add("Retrieved memory (deterministic: matches the outline names and chapter numbers; source file:line shown; the chapters are the source of truth)", memory_retrieve.retrieve(n), 4200)
+            add("Retrieved memory (deterministic: matches the outline names and chapter numbers; source file:line shown; the chapters are the source of truth)", memory_retrieve.retrieve(n, budget=9000), 12000)
         add("State", read(STORY / "bible" / "state.md"), 3500, diffable=True)
         debts = [ln for ln in read(STORY / "bible" / "debts.md").splitlines() if "[open]" in ln]
         debts, later = debts_due_soon(debts, n)
@@ -307,7 +307,7 @@ def build(chapter=None, extra=(), peek=False, part="full", no_tail=False, increm
                 LAST["extra_omitted"].append(e)
                 sections.append(f"## Extra: {e}\n[omitted: the outline lines for chapters {n}-{n + 4} show no fight, armor or power use. Run context_pack.py --style full (or name it without the '?') to load it.]")
                 continue
-            add(f"Extra: {e}", read(STORY / "bible" / f"{e}.md"), 9500)
+            add(f"Extra: {e}", read(STORY / "bible" / f"{e}.md"), 20000)
 
     sections, dup_removed = dedup_sections(sections)
     limit = budget or setting_int("context_pack_max_chars")

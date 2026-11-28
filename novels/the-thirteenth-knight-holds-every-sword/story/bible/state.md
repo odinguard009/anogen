@@ -1,30 +1,24 @@
-# State (as of end of ch 1, Mon 2 Nov PR 112). Full per-chapter log goes to summaries.md.
+# State (as of end of ch 2, Tue 3 Nov PR 112)
 
 ## Time and place
-- Mon 2 Nov PR 112, afternoon to after twelve. Old Observatory roof garden, Hallowcrest.
-- Tram bell below the wall. Grey cloud line over the south.
+- Tue 3 Nov. Hallowcrest: dorm, spell class, arms room, top stair.
 
 ## Eden Wren (18)
-- Rank 8, fifth-year. Slept through Spell Grammar at nine. Lysette gave him a spare Monday timetable.
-- Gave Lysette his mother's white handkerchief with a silver feather in one corner. She says she will wash it and bring it back.
-- War dream: banners, grey dust, a bell that rang with no hand on it. The dream stopped when she cried. Seed of his Form, not understood.
-- Found a black card with a broken crown and the word "Remember" on the stair door. Kept it in his coat with the timetable.
+- Rank 8. Has the spare Monday timetable in his coat and the black card with a broken crown.
+- Dream: Tutor's board with one unreadable word; Dragon complaining about rent; locked door with a silver hairpin in the keyhole.
+- Brandmeier asked for a ward with no subject; Eden gave six correct words and the room turned against him.
+- Class and job named by Okoru: **[Knight]**, **[Black Lancer]**. Gauge shown as a tight chest that goes loose when the move is spent.
+- Gave a plain answer to Valerius: "I am on a timetable." Valerius warned there will be no third ask.
 
 ## Lysette Hollen (18)
-- Rank 4, Committee vice-chair. Cried on the roof after Rowan invited Clara to the Lantern Ball.
-- Took the handkerchief "to wash". Knows Eden is in year five, rank eight, absent sixty-one times, and that he sleeps on the roof. Writes everything down.
-- Tends the roof garden; thyme grows in November.
+- Brought breakfast and a spare timetable. Wrote Eden's missed meals in her book. Told him "Thank you" was reported, not felt.
+- Keeps torn pink slips in a joke box via Seraphine. Wrote "Why does Valerius know him?"
 
-## Rowan Tallis (2)
-- Made a paper lantern that lit four seconds and burned. Lysette kept the burnt piece.
-- Wants Clara to wear a paper crown to the Lantern Ball. Told Eden about it.
-
-## Clara (3)
-- Invited to the Ball by Rowan. Not seen in this chapter.
-
-## Plants (do not explain yet)
-- Feather handkerchief; roof garden green out of season; war dream bell; broken crown card; gold paint on the roof stone.
-- The grey cloud line over the south.
+## Others
+- Rowan: made a lantern that lit four seconds; wants Clara to wear a paper crown.
+- Felix: asked "Eaten today?"; said Lysette keeps the torn slips.
+- Valerius: Crown Prince, sword with square guard, father knows Eden's name.
+- Okoru: saw Eden's hold and said nobody teaches it in year five. Bear-claw lines on his iron gauntlet.
 
 ## Next
-- Ch 2: Tue 3 Nov. Dream of the Tutor, the Dragon, a locked door with a silver hairpin. Lysette brings a timetable at dawn. Brandmeier calls on Eden. Valerius at the stairs.
+- Ch 3, Tue 3 Nov night: first silent Vigil job at the Solmarch telephone exchange. Umra armor-up; **[Exa]** tall shield; **[Inead]**; first Door; Veil with grey eyes; Vesk.

@@ -11,6 +11,10 @@ repeat_window: 5
 output_dir: C:\Users\guardino.fahmi.EMTEKGROUP\Novel Output
 plain_language_strict: false
 arc_default_max: 50
+arc_min: 25
+arc_max: 60
+novel_min_chapters: 600
+novel_max_chapters: 1000
 
 ## Genre and tone
 - Fantasy world that may imitate and modify ideas from existing works (owner order 2026-11-25).

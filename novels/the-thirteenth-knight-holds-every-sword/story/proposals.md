@@ -1,14 +1,16 @@
 # Proposals: keputusan untuk dikonfirmasi Odin (revisi 5: 850 bab, tiga pasangan, komedi, dewa, armor, titan)
 
+> UPDATE 2026-11-29: owner orders total now 600-1000; current plan 835 chapters, 18 arcs with variable lengths (25-50). Heaven Gate split into Arc 9 (401-425) and Arc 10 (426-450), so old arcs 10-17 are +1. Epilogue arc trimmed to 801-835; weddings 828/830/832, epilogue 835. The historical numbers below keep their original form; series.md wins.
+
 STATUS: DISETUJUI SEMUA oleh Odin (2026-11-24). Jangan dibuka lagi tanpa perintah eksplisit Odin. Usulan baru dari audit masuk ke story/proposals-audit.md.
 
 ## A. Struktur dan aturan
 1. **Panjang: 17 arc, sekitar 850 bab** (batas maksimal 1000; arc bisa disesuaikan). Supaya ada ruang tanpa memadatkan materi, saya menyisipkan tiga arc baru sebelum finale:
-   - Arc 13 Titanfall (ch 601-650): tiga titan baru, dan setiap retainer memimpin satu front bersama sebuah negara.
-   - Arc 14 The Ledger of Souls (ch 651-700): Belozerov menguasai Volkhovar lewat buku jiwa; Kell berkhianat, lalu berbalik.
-   - Arc 15 The Void Road (ch 701-750): perjalanan ke Void dan kisah masa lalu kesepuluh retainer; Tutor dan Naga akhirnya berdamai.
+   - Arc 14 Titanfall (ch 601-650): tiga titan baru (dulu Arc 13).
+   - Arc 15 The Ledger of Souls (ch 651-700): Belozerov menguasai Volkhovar lewat buku jiwa (dulu Arc 14).
+   - Arc 16 The Void Road (ch 701-750): perjalanan ke Void dan kisah masa lalu kesepuluh retainer (dulu Arc 15).
    
-   Finale pindah ke ch 751-800 dan epilog ke ch 801-850. Semua nomor bab di atas 600 sudah digeser +150 secara konsisten di seluruh file. Nomor bab 1-600 tidak berubah. Detail di bible/arcs-4.md.
+   Finale ch 751-800 (Arc 17) dan epilog ch 801-835 (Arc 18, dipangkas). Semua nomor bab di atas 600 sudah digeser +150 secara konsisten di seluruh file. Nomor bab 1-600 tidak berubah. Detail di bible/arcs-4.md dan outline/series.md.
 2. **Musuh berganti tiap arc:**
    - teror (1), ekonomi dan faksi istana (2), politik luar negeri (3), kudeta (4)
    - perang monster (5, 6, 8, 10, 12)
@@ -33,15 +35,15 @@ STATUS: DISETUJUI SEMUA oleh Odin (2026-11-24). Jangan dibuka lagi tanpa perinta
    - Ambrose Kell: Kaurveth, Want; tersembunyi
    - Lysette: Aurelune, Beginning
    
-   Rekomendasi: setuju. Ini menjelaskan peringkat negara: Volkhovar No. 1 karena Empress-nya host dewa. Catatan: Verandel diam-diam memegang banyak host; itulah pemicu krisis di arc 11.
+   Rekomendasi: setuju. Ini menjelaskan peringkat negara: Volkhovar No. 1 karena Empress-nya host dewa. Catatan: Verandel diam-diam memegang banyak host; itulah pemicu krisis di arc 12.
 8. **Twist pengganti:** "Tenet ketiga Eden" dihapus. Penutupnya sekarang Ending (Eden), Keeping (Naga), dan Beginning (Lysette) bersama-sama menutup Wound. Rekomendasi: setuju, karena romansa jadi inti klimaks.
 
 ## C. Karakter
 9. **Eden:** perpaduan orisinal dari analis dingin, "pemalas" yang menyembunyikan kekuatan, realis keras, dan pelindung yang meledak kalau orangnya disakiti. Tanda khas: kalau marah, ia jadi sopan dan sangat pelan lalu melepas sarung tangan kirinya. Detail di style/profile.md.
 10. **Tiga pasangan utama** (masing-masing satu pasangan, bukan harem; detail di bible/romance.md):
-    - **Eden dan Lysette:** pengakuan Lysette ch 450, pengakuan Eden dan ciuman pertama ch 500, lamaran ch 600, pernikahan ch 845.
-    - **Valerius dan Ishani:** pangeran kaku yang taat aturan bertemu gadis Saravant usil yang tak bisa tidur. Komplikasi tunggal: Ishani dijodohkan dengan pangeran Qianlu (ch 310-345). Valerius mengaku lewat proposal tertulis lengkap dengan pasal (ch 520). Ishani bertarung melawan Vehra di dalam mimpi Valerius (ch 550-585). Menikah ch 840.
-    - **Felix dan Seraphine:** cowok kalem yang serba lurus bertemu putri jahil. Seraphine bertekad membuat Felix tertawa, dan berhasil di ch 147. Felix hilang di laut (ch 382-397). Komplikasi tunggal: Felix merasa tak pantas setelah lengannya cacat. Felix mengaku ch 466, menikah ch 835.
+    - **Eden dan Lysette:** pengakuan Lysette ch 450, pengakuan Eden dan ciuman pertama ch 500, lamaran ch 600, pernikahan ch 832.
+    - **Valerius dan Ishani:** pangeran kaku yang taat aturan bertemu gadis Saravant usil yang tak bisa tidur. Komplikasi tunggal: Ishani dijodohkan dengan pangeran Qianlu (ch 310-345). Valerius mengaku lewat proposal tertulis lengkap dengan pasal (ch 520). Ishani bertarung melawan Vehra di dalam mimpi Valerius (ch 550-585). Menikah ch 830.
+    - **Felix dan Seraphine:** cowok kalem yang serba lurus bertemu putri jahil. Seraphine bertekad membuat Felix tertawa, dan berhasil di ch 147. Felix hilang di laut (ch 382-397). Komplikasi tunggal: Felix merasa tak pantas setelah lengannya cacat. Felix mengaku ch 466, menikah ch 828.
     - **Pendukung:** Rowan dan Clara.
 
     Rekomendasi: setuju. Kedua pasangan baru ini lawan sifat, dan keduanya menyatu dengan plot dewa dan perang.
@@ -145,7 +147,7 @@ STATUS: DISETUJUI SEMUA oleh Odin (2026-11-24). Jangan dibuka lagi tanpa perinta
 ## C6. Struktur arc dan kebijakan "dangle" (baru)
 27. **Setiap arc kini punya baris Resolution dan Hook.**
     - Resolution: pertanyaan arc terjawab, masalahnya selesai, dan ada payoff emosional.
-    - Hook: pembuka rasa penasaran untuk arc berikutnya. Contoh: arc 1 ditutup dengan "The Tailor sends regards to Liora's boy", arc 12 dengan Wound yang retak dan titan-titan yang bergerak ke utara.
+    - Hook: pembuka rasa penasaran untuk arc berikutnya. Contoh: arc 1 ditutup dengan "The Tailor sends regards to Liora's boy", arc 13 dengan Wound yang retak dan titan-titan yang bergerak ke utara.
     - arcs-1.md saya pecah menjadi arcs-1 (arc 1-4) dan arcs-1b (arc 5-7) agar tetap di bawah batas ukuran.
 28. **Kebijakan dangle** (bible/threads.md):
     - Setiap thread besar mendapat petunjuk atau perkembangan paling lama tiap 40 bab, dan jawaban parsial dalam sekitar 30-40 bab sejak dimunculkan.

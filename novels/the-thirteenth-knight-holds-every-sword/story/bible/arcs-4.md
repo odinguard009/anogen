@@ -1,7 +1,7 @@
-# Arc roadmap, part 4 (arcs 13-15, ch 601-750): room for titans, retainers, the Ledger and the Void ALL DATES: bible/calendar.md (wins).
+# Arc roadmap, part 4 (arcs 14-16, ch 601-750): room for titans, retainers, the Ledger and the Void ALL DATES: bible/calendar.md (wins). Arc numbers shifted +1 after the 2026-11-29 Heaven Gate split; chapter numbers unchanged.
 Same rules: Eden wins; tension is path and price; battle mix ~30/35/25/10; 2-4 aura moments; a light chapter every 5-8; every fight debuts a trick. Adjustable: these arcs can shrink or grow.
 
-## Arc 13 Titanfall (601-650) monster war on every continent, retainer-led fronts.
+## Arc 14 Titanfall (601-650) monster war on every continent, retainer-led fronts.
 Q: what happens when the Wound answers back? At the pole camp, Lament's fall cracks the Wound wider; three Titans and dozens of Colossi break north at once toward Kesharra, Vastlund and Jayavara. The coalition must split.
 Beats: the Ten Retainers each lead a front beside a nation (teamwork arc): Ombrevar with Volkhovar's Ice Legions, Kaedros with Han's Qianlu corps, Hald with Norhaven griffons, Oriane at Concord command, Sefa linking all fronts by shadow, Nihl at Eden's back. Gravemother rises under Jayavara (615-620, with Kirana); Cinderback burns the Endless Grass (628-632, Orduhan cavalry); the Weeping Crown walks on Norhaven (642-646). Felix commands scouts on three continents; Seraphine runs the Titan Accord as Speaker. Valerius, Vehra quiet inside him, holds the Teeth again.
 Battles: 607 flex (Colossus swept off a cliff by one door); 618 strained (Gravemother); 624 puzzle (two fronts at once via Sefa); 631 costly (Cinderback burns a refugee steppe city; Eden saves the people, not the city); 645 strained (Weeping Crown); others flex/puzzle by rhythm.
@@ -13,7 +13,7 @@ Win (646-650): every front holds because each retainer and host was placed by Ed
 Resolution: three titans fall, every front holds, the retainers become public heroes.
 Hook: Belozerov seizes Volkhovar with the Ledger of Souls.
 
-## Arc 14 The Ledger of Souls (651-700) political-divine thriller.
+## Arc 15 The Ledger of Souls (651-700) political-divine thriller.
 Q: who owns a person: a ledger, a god, or themselves? After Dragomira's death, spymaster Belozerov seizes Volkhovar with the Ledger of Souls: Vehra's threads still run through every name written in it, and with them he can puppet soldiers. Kell, host of Want, is courted by Kaurveth's whisper and by Belozerov's money.
 Beats: Belozerov's coup in Kremhold (655); Volkhovar's puppeted Ice Legions march on Qianlu (662); Valerius discovers Vehra's threads answer his Verdict too and must refuse to use them (670); Ishani's dream war across a whole army (675-680); Kell betrays the coalition's titan-route maps for a want he cannot name, then turns back (685, his choice); Eden enters Kremhold alone, unarmored, to burn the Ledger (690-695); Volkhovar's people read their own names aloud in the square (700).
 Battles: 658 puzzle (escape from a city where anyone could be a puppet); 668 flex (Eden stops a puppeted cavalry charge without hurting a rider); 684 costly (Kell's betrayal costs the Skyspine depot); 693 strained (Belozerov wearing Vehra's last threads like armor).
@@ -25,7 +25,7 @@ Win: names are spoken back to their owners. Cost: Valerius is scarred by Vehra; 
 Resolution: the Ledger burned, names returned, Kell turns back, Volkhovar chooses a regency council.
 Hook: to close the Wound from both sides Eden must walk the Void Road to the Throne of Nothing.
 
-## Arc 15 The Void Road (701-750) divine journey, the retainers' arc.
+## Arc 16 The Void Road (701-750) divine journey, the retainers' arc.
 Q: what was the Emperor's court before it slept in a boy? To close the Wound from both sides, Eden must reach the Throne of Nothing through the Void. Only the Ten know the road.
 Beats: each retainer's past in the Void (one or two chapters each, a ladder of memories); Nihl's history with Melchsee and the Iron King's test (710); the Tutor shows the Throne for the first time (720); the chains that hold Kaurveth's will in Kell, seen from the other side (728); Sepiroth and the Tutor finally speak face to face in the Void, a duel of words that becomes a truce (735, big comedy-drama); Lysette's Seedtime plants the first growing thing the Void has ever held (742); the Ten swear to Eden, not to Melchsee (748).
 Battles: 705 puzzle (fighting where there are no shadows because everything is shadow; doors need light, so Rowan's sun comes too); 716 strained (Kept Knights of the Void, the Emperor's former enemies); 731 flex (Ten Retainers, Open House rehearsal); 744 costly (Gorrath holds a collapsing road and is left asleep in the Void; woken in the finale).

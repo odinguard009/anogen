@@ -111,6 +111,26 @@ def check(lo, hi):
         if c >= 3:
             add("WARNING", "names", f"'{w}' appears {c} times in ch {lo}-{hi} but is not in canon_names.txt")
 
+    # arc length and novel total policy (owner order 2026-11-29, locked setting 21)
+    try:
+        amin, amax = setting_int("arc_min"), setting_int("arc_max")
+        nmin, nmax = setting_int("novel_min_chapters"), setting_int("novel_max_chapters")
+        arcs = [(int(a), int(s), int(e)) for a, s, e in re.findall(
+            r"(?m)^\|\s*(\d+)\s*\|\s*(\d+)-(\d+)\s*\|", read(STORY / "outline" / "series.md"))]
+        if arcs:
+            total = arcs[-1][2]
+            if not (nmin <= total <= nmax):
+                add("ERROR", "series.md", f"planned total {total} outside {nmin}-{nmax} chapters")
+            for a, s, e in arcs:
+                n = e - s + 1
+                if not (amin <= n <= amax):
+                    add("ERROR", "series.md", f"arc {a} has {n} chapters, outside {amin}-{amax}")
+            for (a, s, e), (a2, s2, e2) in zip(arcs, arcs[1:]):
+                if s2 != e + 1:
+                    add("ERROR", "series.md", f"gap between arc {a} (ends {e}) and arc {a2} (starts {s2})")
+    except (ValueError, KeyError, OSError):
+        add("WARNING", "series.md", "arc length policy could not be checked")
+
     # git / backup / context integrity
     add("INFO", "git", "work tree OK" if git_ok[0] else f"git problem: {git_ok[1]}")
     try:

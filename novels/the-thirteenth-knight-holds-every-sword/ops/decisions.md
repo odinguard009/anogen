@@ -148,3 +148,11 @@ Corrections after an advisor review of this change: the debts triage was re-chec
 - New canon files: `story/bible/additions-2026-11-29.md`, `gear.md`, `enemies.md`, `story/style/capitalization.md`. Updated: power-system, armor, tech, invaders, spirits, world, glossary, mechanics, consistency-arc1, first-use, writer-digest, canon_names, outline/arc-1, brief, style-pack, profile, writer/rewrite/self-review prompts.
 - Later owner correction in the same order: Lysette uses a PAIR OF SHORT GUNS **[Rill]**, not batons. Every active component changed; old chapter drafts still say baton and are stale — they will be rewritten under this rule when the HOLD is cleared.
 - HOLD remains active. No chapter file was written or edited in this change. `plain_language_strict` stays false until the owner orders it after the rewrite.
+
+## 2026-11-29 — owner order: flexible arc lengths, novel 600-1000 chapters (no chapters changed)
+
+- Owner: arcs need not be 50 chapters; trim dragging arcs, restructure to insert story, minimum 600 and maximum 1000 chapters total.
+- New canon: brief.md `arc_min: 25`, `arc_max: 60`, `novel_min_chapters: 600`, `novel_max_chapters: 1000`; locked setting 21 in AGENTS.md and engine/locked-settings.md; schedule.json updated. `tools/validate.py` now checks arc lengths and the total against series.md.
+- `story/outline/series.md` rewritten: 18 arcs, 835 chapters (was 17 x 50 = 850). Arc 9 split at the mother-truth anchor into Arc 9 The Vault (401-425) and Arc 10 The Trial (426-450); this inserts a clean structural boundary, not new filler. Old arcs 10-17 renumbered +1, their chapter numbers unchanged. Epilogue trimmed from 50 to 35 (Arc 18, 801-835); weddings moved to 828/830/832 and the last page to 835.
+- Updated in step: arcs-1b (unchanged), arcs-2, arcs-3, arcs-4, calendar, battle-craft, comedy, gods-hosts, politics, mother, reveal-ladder, romance, epigraphs, proposals, proposals-audit. All pinned anchors kept: graduation 200, mother truth 425, proposal 600, confession 637.
+- No chapter file written or edited. HOLD still active.

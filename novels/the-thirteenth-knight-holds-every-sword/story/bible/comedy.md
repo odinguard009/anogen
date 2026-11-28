@@ -2,7 +2,7 @@
 
 ## Rhythm
 - A light chapter (type: comic or slice-of-life) every 5-8 chapters, plus small jokes inside serious chapters. Never inside a key emotional or tense scene; a light chapter may follow a heavy one to let the reader breathe.
-- Each arc has 6-8 light chapters within its 50. Arc 17 (801-850) is a warm slice-of-life finale arc with three weddings.
+- Each 50-chapter arc has 6-8 light chapters; a 25-chapter arc has 3-4. Arc 18 (801-835) is a warm slice-of-life finale trimmed to 35, with three weddings.
 
 ## Recurring comic engines
 - The Argentine household: the Duke's disguises and ballads, Bertram and the Duke's tea war, Greta's ladle, Pim and Odessa's gossip intelligence.
@@ -19,4 +19,4 @@
 - Arc 4: 152, 164 (household after the reveal), 171, 181, 189.
 - Arcs 13-15: listed in arcs-4.md.
 - Arcs 5-16: field kitchens, ship life, Heaven Gate's bureaucracy of relics, Tawanqar condor flights, the hosts' council dinner (532), a coalition snowball fight at the pole (571).
-- Arc 17: alumni festival (805), the Duke "retires" for one day (812), cooking contest of three nations (820), the Pillars' farewell feast (828), three weddings (835, 840, 845), epilogue (850).
+- Arc 18: alumni festival (805), the Duke "retires" for one day (810), cooking contest of three nations (818), the Pillars' farewell feast (824), three weddings (828, 830, 832), epilogue (835).

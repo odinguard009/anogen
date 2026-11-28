@@ -42,12 +42,12 @@ Ch 666 | "A roof garden holds forty guests. Forty-one if one of them sleeps stan
 Ch 703 | "Pack light. The Void has no laundry." - Vesk, the Lantern-Eyed
 Ch 712 | "Even nothing gossips, if you listen." - Vesk, the Lantern-Eyed
 Ch 805 | "Lectures begin when the lecturer wakes." - Hallowcrest timetable footnote
-Ch 812 | "I have retired. I will be back after lunch." - Duke Aldous Argentine
-Ch 820 | "Three nations, one kitchen, no survivors among the pans." - Contest judges' report
-Ch 828 | "We were never asleep. We were waiting for a reason." - Toast of the Ten
+Ch 810 | "I have retired. I will be back after lunch." - Duke Aldous Argentine
+Ch 818 | "Three nations, one kitchen, no survivors among the pans." - Contest judges' report
+Ch 824 | "We were never asleep. We were waiting for a reason." - Toast of the Ten
 
-## Weddings and epilogue
-Ch 835 | "Have you eaten today?" - Question asked every day for the rest of it
-Ch 840 | "Clause one: stay." - Courtship proposal, amended in ink
-Ch 845 | "Washed, finally." - Note pinned to a handkerchief
-Ch 850 | "The roof was green again, and nobody looked up. That was fine. He was not hiding anymore." - Last page of a Hallowcrest yearbook
+## Weddings and epilogue (trimmed 2026-11-29)
+Ch 828 | "Have you eaten today?" - Question asked every day for the rest of it
+Ch 830 | "Clause one: stay." - Courtship proposal, amended in ink
+Ch 832 | "Washed, finally." - Note pinned to a handkerchief
+Ch 835 | "The roof was green again, and nobody looked up. That was fine. He was not hiding anymore." - Last page of a Hallowcrest yearbook

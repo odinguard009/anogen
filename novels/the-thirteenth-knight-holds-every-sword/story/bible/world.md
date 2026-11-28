@@ -4,7 +4,7 @@
 
 **Scale and people.** Elysmar is 3x Earth's surface. All distances, areas, lengths, heights, city sizes, and travel times are 3x Earth scale. Population is scaled to area but reduced by invasion, monsters, and Veils to 80% of Earth's population. Armies and crowds follow these numbers; never use Earth-scale crowds.
 
-**Era.** PR 112 feels like the 1990s: motor-cars, telephones, trams, mana-lamps, steam presses, concrete sewers, steel-frame buildings, elevators, radio, printed newspapers. Tech stays consistent; not loud, but coherent.
+**Era.** PR 112 feels like the 1990s: motor-cars, telephones, trams, mana-lamps, steam presses, concrete sewers, steel-frame buildings, elevators, radio, printed newspapers. Tech stays consistent; not loud, but coherent. This is LOCKED for every component (2026-11-29): no 1800s, no 1890s. "Meridian Age" is only an old name for the era of mana engines.
 
 **Mana.** The planet's life-current in rock veins and wells. People hold it in a core; capacity in Bells (1-7). Each person has one Tenet (ability): a theme from their deepest conviction, deepening in Tiers (Spark, Shape, Edge, Crown, Sovereign) only when that conviction is tested. Overdraw: mana-wither. The Refusal: Elysmar's mana slowly unmakes beings not born of it.
 
@@ -22,4 +22,8 @@
 
 **Politics.** Thirteen sovereign nations, each holding one of the thirteen surviving Crown Wells, plus Tawanqar (remnant observer). They will not unite: finite wells, northern profit from southern blood, old grudges, fear of Verandel's Void Host, and Veils sabotaging treaties. Ranking: 1 Volkhovar, 2 Verandel, 3 Qianlu, 4 Norhaven.
 
-**Inside threat.** The Ashen Crowns: terror network of the eleven conquered kingdoms' heirs, seeking revenge on House Aurenmark.
+**Inside threat.** The Ashen Crowns: terror network of the eleven conquered kingdoms' heirs, seeking revenge on House Aurenmark. Human enemies, monster invaders and general-class Hierarchs are in `enemies.md`.
+
+**Public order rule (2026-11-29).** The public knows the Pale, the Wall, the silence and "bad luck". It does not know that invaders wear human faces. Veil and graft reports go into sealed Form 13-B. Panic would empty food lines, start a run on the wells and hand the Ashen Crowns proof of the hidden Void Host. Newspapers write "lawlessness", never "Veil". This is why the Vigil works in one quiet room with no witnesses.
+
+**Grand scale without a tour (2026-11-29).** Elysmar is huge and the invasion is old, but a chapter shows ONE object and ONE reaction: a supply cart taking a minute to pass one gate, a veinline train crossing a continent in a day, a minister stopping his hand on a map, a silhouette on the horizon. Never a list of wonders, never a guidebook paragraph. At most one grand image per chapter, tied to what the character needs. Arc 1 slots: ch 1, 20, 28, 31, 34, 50 (additions-2026-11-29.md point 6).

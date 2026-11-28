@@ -16,7 +16,7 @@ At age 10 Liora's Valkyrie art Keeping sealed his Gate, his Door and his memory 
 ## Melsche Door (theme: "every ending is a doorway")
 - He cuts doors into shadows. What sleeps in the Void comes through, or the door's frame becomes a weapon.
 - Rule of edges: a door needs a shadow with a clear edge (light AND dark). Total darkness: no doors. Flat noon: tiny doors. Door size is capped by shadow size.
-- Dark lance (daily form): the door's frame drawn out as a short black lance (1.5 m, matte, faintly cold). "Close": it unfolds into a tall door-panel shield with an iron-ring knocker. "Open": lance again. At the academy he uses it only to block.
+- Dark lance (daily form): the door's frame drawn out as a short black lance (1.5 m, matte, faintly cold). One tap on the iron ring: it opens sideways into a TALL flat black shield with a raised ring on the front, the point above the top edge (IXA-style; not round). Another tap: lance again. At the academy he uses it only to block.
 - Summons step out of shadows. Soldiers cost a little mana a minute; Pillars a lot. A full legion needs a day to wake and a huge shadow (city at dusk, storm, eclipse).
 - The Emperor's law, kept by the Door: summoned knights never kill humans (they disarm, drive, wall off). Against Hushborn they kill freely. Eden learns why at ch 170.
 - Cost: the Frost. Deep use cools his feelings for hours. Warmth slowly undoes it.
@@ -48,7 +48,7 @@ Pearl-white, scales like stacked shields, molten-silver eyes. Lord of Heaven Gat
 The Emperor's last echo: a tall man with his face always turned away, at a board game on a white floor that ends in nothing. Trains Eden. Refuses his name. He wants Eden to live as Eden, not as him (reveal ch 400). He is not training a successor; he is finishing.
 
 ## Armor (details: armor.md; tricks: battle-craft.md)
-- The Knock: one knock on the door-shield's iron ring switches lance and shield; three knocks and a name open the Gate for a Raiment (holy armor from the Vault). Borrowers answer the third knock with their own middle name.
+- The tap: one tap on **[Exa]**'s iron ring switches lance and tall shield; three taps and a name open the Gate for a Raiment (holy armor from the Vault). Borrowers answer the third tap with their own middle name. The word "knock" stays only inside the label **[Knock and Answer]**.
 - Umra (Thirteenth Vigil armor) is drawn from his own shadow: no Tolls, costs Frost.
 - Raiments toll; the seventh Toll Keeps a wearer forever. Eden cannot be Kept (Void); at his seventh the Emperor's essence surfaces instead.
 - Eden's own armor is Aster, Liora's masterwork, sealed black until ch 175; it evolves in stages and spends her Keeps (armor.md, liora.md).

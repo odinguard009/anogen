@@ -16,7 +16,7 @@ Output format (max 6 lines): `REVIEW ch N: PASS | WARNING | NEEDS_REVISION` then
 
 ## Plain-language and consistency checklist (owner order 2026-11-28)
 
-Before writing or judging any chapter, open `story/style/audience.md`, `story/bible/consistency-arc1.md` (sections 6b and 6c) and `tools/check_chapter.py` audience_check. Check:
+Before writing or judging any chapter, open `story/style/audience.md`, `story/style/style-pack.md`, `story/style/capitalization.md`, `story/bible/consistency-arc1.md` (sections 6b and 6c), `story/bible/additions-2026-11-29.md`, `gear.md`, `enemies.md` and `tools/check_chapter.py` audience_check. Check:
 - audience is age 15+, mostly non-native English speakers: common words only, no idiom that needs explaining;
 - "group" for student teams, not "lance"; "a black opening" for Eden's power, "tap" for the trigger, "grey dust" for remains;
 - no mood metaphors (cold/shadow/thick air/frosted over as feeling shortcuts); say what people see, do and say;

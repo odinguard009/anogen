@@ -4,7 +4,7 @@ SUPERSEDED where it conflicts by story/bible/power-system.md (owner order 2026-1
 Feel: calm, minimal, unhurried, precise; reading the opponent; one-sided exchanges; composure that frightens. Original details only.
 
 ## Weapons in hand
-- Left: the dark lance, short (1.5 m), held at the hip, point forward. Closes into the door-shield (knocker ring outward) in one beat.
+- Left: the dark lance, short (1.5 m), held at the hip, point forward. One tap on the ring opens it into a TALL flat black shield (raised ring on the front) in one beat. Not round.
 - Right: Inead, drawn only for the final stroke: gold light, held low and back, one cut, then gone.
 - He never fights with both at full extension. One frames (the lintel), the other lights (the lamp).
 
@@ -20,10 +20,10 @@ Shield (close), lance (open), sword (light). In practice: block to read, open th
 He lowers both weapons and waits. The first exchange he only blocks, watching shoulders and shadows. The second exchange ends the fight. Veterans recognize it and stop smiling.
 
 ## Tells
-Slow blink before he finishes. One tap on the knocker ring when he decides. "Fine." before going serious. Polite and very quiet, glove off, when he is angry.
+Slow blink before he finishes. One tap on the ring at the lance end when he decides. "Fine." before going serious. Polite and very quiet, glove off, when he is angry.
 
 ## The forms (named; debut chapters)
-1. Latch: the shield catches a blade and locks it against the knocker ring (5).
+1. Latch: the tall shield catches a blade and locks it against the raised ring (5).
 2. Hinge: pivot past a charge; lance butt to a joint (16).
 3. Draught: lance through the narrow gap in a guard, like wind through a door (22).
 4. Lintel: shield overhead, Inead under it, one motion (25).

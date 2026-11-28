@@ -2,9 +2,11 @@
 
 **Era tech.** Motor-cars, telephones, trams, mana-lamps, steam presses, concrete sewers, steel-frame buildings, elevators, radio, printed newspapers, mana-engines, mana-stone batteries. At most 2 new tech terms per chapter.
 
+**Lysette's two guns (2026-11-29).** **[Rill]** is a pair of short Justiciar Seal mana-lock pistols with ward-sealed glass tubes. They fire short heavy slugs at short range, slow enough to pass aura. A fast blade inside five steps beats the draw, and a cracked tube misfires. The gun never decides a knight's fight; Witness places the shot. No batons anywhere in active canon.
+
 **Mana stone.** Renewable crystal: mined, rechargeable at wells. Used in engines, batteries, lamps, armor cores. Fuels industry and war.
 
-**Military armor and weapons by job.** Each job has a signature armor set and weapon. Armor is named; weapon is named. Cool, goosebump-inducing. Armor-up set pieces follow armor.md rules.
+**Military armor and weapons by job.** Each job has a signature armor set and weapon. Armor is named; weapon is named. Cool, goosebump-inducing. Armor-up set pieces follow armor.md rules. The named gear of the main circle and the one visible detail that belongs to each user are in `gear.md` (owner order 2026-11-29). Era is the 1990s feel in this file and in world.md; "Meridian Age" is only an old name for the era of mana engines, not a claim about technology level.
 
 - Paladin: heavy plate (white/silver), sword and shield, mana core in chest plate. Weapon: longsword + kite shield.
 - Warrior: heavy plate (red/iron), greataxe, mana core in back. Weapon: greataxe.
@@ -27,6 +29,6 @@
 - Star Reader: light armor (indigo robe), cards, mana core in deck. Weapon: cards.
 - Sage: light armor (cyan robe), nouliths, mana core in floating orbs. Weapon: nouliths.
 
-Eden special: black armor (Umra/Aster), dark lance + Inead sword, mana core in knocker ring. Spirit: black mechanical horse in matching black armor.
+Eden special: black armor (Umra/Aster), dark lance **[Exa]** that opens into a TALL shield + **[Inead]** sword, mana core in the ring at the lance end. Spirit: black mechanical horse in matching black armor.
 
 **Scale note.** All weapon lengths and armor weights scale to Elysmar's 3x size; humans are same size, gear is heavier/longer accordingly.

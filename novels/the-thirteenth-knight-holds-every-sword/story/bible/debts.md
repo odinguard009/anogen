@@ -12,7 +12,7 @@ Plants ch 1-60 (arc-1.md; twists-1/2.md).
 - [paid ch 24] Ashen card "Remember Thornmere" | planted: ch 7 | due: ch 24
 - [paid ch 18] Gray-coat Ember = Corwen, bag man | planted: ch 7 | due: ch 18
 - [open] Strent: no lamps, Liora's lullaby | planted: ch 8 | due: ch 50, 185
-- [open] Justiciar Seal seeks the hooded door-shield man | planted: ch 13, 27 | due: ch 72
+- [open] Justiciar Seal seeks the hooded man with the tall black shield | planted: ch 13, 27 | due: ch 72
 - [open] Ysolde's gray-sealed envelope | planted: ch 9 | due: ch 153
 - [open] Seraphine "You'd save me, right?"; Eden's file too clean | planted: ch 10 | due: ch 35, 145; 30
 - [open] Felix's middle name; two lunches | planted: ch 12 | due: ch 47; 106-108

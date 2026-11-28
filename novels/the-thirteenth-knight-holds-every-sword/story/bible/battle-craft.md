@@ -19,7 +19,7 @@ SUPERSEDED where it conflicts by story/bible/power-system.md (owner order 2026-1
 
 ## Signature tricks (debut chapter; one new per fight)
 1. Door in an awning's shade drops a target into the cellar below (3)
-2. Lance closes into a shield mid-thrust: the door slams on the blade (5)
+2. Lance opens into the tall shield mid-thrust: the raised ring catches the blade (5)
 3. Using an opponent's Rampart-style walls as his own cover (16)
 4. Vesk wears an enemy's shadow and gives false orders (22)
 5. Gorrath voices thirteen "agents" from thirteen shadows (23)

@@ -29,4 +29,4 @@ Before writing or judging any chapter, open `story/style/audience.md`, `story/bi
 Tool feedback is a WARNING while `brief.md plain_language_strict: false`; treat warnings as work to fix, not as permission to pad.
 
 ## Style source (owner order 2026-11-29)
-Use `story/style/style-pack.md` as the ONLY style sample. Old first-person model scenes and old reference excerpts are archived; ignore them. Rewrite canon descriptions that still contain analogies into plain 'what you see' sentences before using them.
+Use `story/style/style-pack.md` as the ONLY style sample. Read `story/style/capitalization.md` with it. Old first-person model scenes and old reference excerpts are archived; ignore them. Rewrite canon descriptions that still contain analogies into plain 'what you see' sentences before using them. Also read `story/bible/additions-2026-11-29.md`, `gear.md`, `enemies.md` and `spirits.md`: Exa opens into a TALL shield, Lysette uses TWO SHORT GUNS (never batons), the era is 1990s, invaders are secret and show a grey eye in clean light, and every main character gets Seed/Warrant beats before their Full Form.

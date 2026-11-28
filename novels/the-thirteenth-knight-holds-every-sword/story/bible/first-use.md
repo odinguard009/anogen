@@ -26,11 +26,11 @@ Add one line per first use as each chapter is written: `name | owner | first on 
 
 - Exa (dark lance; in public carried in a leather case on his back) | Eden | ch 3 | yes (short, a little longer than his arm, matte black, cold in the sun; drawn from his shadow) | yes (only as strong as his arms and breath: a copper bar on the ring numbs his arm)
 
-- Exa folded: door-shield (one knock on the iron ring-knocker) | Eden | ch 3 | yes (tray-sized, matte black, iron ring; folds with a ringing sound) | yes (only as strong as his arm and aura)
+- Exa opened: TALL shield (one tap on the iron ring at the end) | Eden | ch 3 | yes (flat black panel standing up, point above the top edge, raised ring on the front; opens with one clear sound). NOT round, NOT tray-sized | yes (only as strong as his grip and aura; slow heavy blows push him back)
 
 - Latch ([Latch]) | Eden | ch 5 | yes (ring catches the blade, he steers it; shield edge into the joint cracks the core) | yes (public move; needs the ring to catch)
 
-- Lysette's twin batons | Lysette | ch 4 | yes (short black sticks held close, left tilted higher; made for rooms and stairs, not fields) | yes (cannot reach past a long blade; one splits on the first stroke in ch 5)
+- Lysette's two guns / **[Rill]** | Lysette | ch 4 | yes (two short black mana-lock pistols in a flat belt case, pale grips, one notch on the left; held low, one in each hand) | yes (short range inside ten steps; slow to draw; one slug per gun before the gauge refills)
 
 - Drill-warden construct | Undercroft | ch 5 | yes (man-shaped grey stone, brass joints, wooden practice blade, glass core, red eyes) | n/a
 
@@ -71,6 +71,25 @@ Add one line per first use as each chapter is written: `name | owner | first on 
 - Lampwick | ch 49
 
 - Resonance Bell assessment on page | arc 2 (yearly assessment)
+
+## Planned first uses added 2026-11-29 (owner order)
+
+- Class and job in plain words, then job gauge | ch 2, 4, 6, 11, 31 | yes (one body-feeling sentence each, see additions-2026-11-29.md point 2) | yes (not a level or number)
+- Spirit contract: Okoru's bear mark | ch 4 | yes (three claw lines on the iron forearm, no glow) | n/a
+- **[Rill]** (Lysette's two short black guns, pale grips, one notch on the left grip) | ch 4 | planned | short range; slow to draw; one heavy slug per gun |
+- **[Oris]** (Rowan's spear, gold band under the head, warm before his light) | ch 6 | planned | the band makes him easy to see
+- **[Mora]** (Clara's green staff, brass cap worn on one side) | ch 6 | planned | must touch ground
+- Spirit contract: Felix's panther shows the exit in the maze | ch 11 | planned (one plain line about keeping a promise) | a lie or a hurt breaks the bond
+- **[Nera]** (Felix's dark bow, white string, grey feather at the grip) | ch 11 | planned | needs quiet; one arrow
+- **[Kest]** (Valerius's square-guard sword, crown seal on the pommel) | ch 16 | planned | one breath per wall
+- **[Liss]** (Seraphine's rapier, red thread at the guard) | ch 19 | planned | fails in honest light
+- **[Garr]** (Duke's axe, round dent like a coin) | ch 28 | planned | loud; leaves him open
+- **[Tuun]** (Okoru's iron forearm, claw lines) | ch 32 | planned | one arm, one knot
+- **[Nyn]** (Ysolde's indigo cards, one blank both sides) and **[Iri]** (Hildegard's three grey orbs) | ch 40 | planned | one reading a day / hum stops when sight goes
+- Grey-eye tell on a Veil in clean light | ch 3, 13, 36, 45 | planned | one breath only; sun and fire do not work
+- Black soldiers used to pin/disarm (not kill) | ch 3, 22, 23, 45-46, 50 | planned | mana each minute; light closes the exit
+- Form Seed / Warrant beats | ch 28, 35, 39, 46, 49, 50 | planned | no Full Form before its canon chapter; see power-system.md section 14
+- Hierarch Tharn silhouette / nest hint | ch 34, 45, 50 | planned | never fought face to face in arc 1 |
 
 
 
@@ -151,10 +170,10 @@ Note: Witness first use moved from planned ch 13 to ch 11 because the outline's 
 
 
 - Felix's [Osk] | Felix | ch 44 | yes (kneels, eyes shut, one arrow down the path Trail hears rather than the path the eye sees; needs total quiet — boot, cough or spoken word breaks it) | yes (one arrow only; no second shot)
-- [Thessa] | Dragon shows Eden in the dream ch 44; first loan on the page ch 47 | yes (round iron-faced shield, worn strap, lighter than it looks, covers chin to knee; small feather mark under the strap; it returns to the arm that holds it) | yes (needs three knocks and the borrower's middle name as answer; one borrower at a time)
+- [Thessa] | Dragon shows Eden in the dream ch 44; first loan on the page ch 47 | yes (round iron-faced shield, worn strap, lighter than it looks, covers chin to knee; small feather mark under the strap; it returns to the arm that holds it) | yes (needs three taps on the ring and the borrower's middle name as answer; one borrower at a time)
 
 
-- Lysette's [Citation] | Lysette | ch 45 | yes (ghost-light replay held over the snow showing where the Veil was hurt, one baton strike placed on the exact inch; headache at the temples) | yes (short duration; costs her a headache; needs a still place)
+- Lysette's [Citation] | Lysette | ch 45 | yes (ghost-light replay held over the snow showing where the Veil was hurt, one short heavy slug placed on the exact inch; headache at the temples) | yes (short duration; costs her a headache; needs a still place)
 
 
 - Rowan's [Ithe] | Rowan | ch 46 | yes (gold light up the arms and a short hard burst from the spear head; drives Hushborn back; leaves him cold and one hand not answering) | yes (one burst, then cold; he must be caught afterward)
@@ -171,5 +190,5 @@ Note: Witness first use moved from planned ch 13 to ch 11 because the outline's 
 - [Ithe] (gold burst from Rowan's spear head filling a space in one breath, bright as noon, hard shadows, leaves cold and hands not answering) | Rowan | ch 46 | yes (4 sentences) | yes (one burst, then cold)
 - [Wyl] (green line along a crack holding Hushborn back; every blow comes back into her face) | Clara | ch 46 | yes (4 sentences) | yes (she feels each blow, bleeds under the nose)
 - [Grask] (grafted arm swells grey until the coat splits, crushes; each use spreads grey up the neck) | Desmond Harrow | ch 48 | yes (4 sentences) | yes (spends him; grey reached the jaw)
-- [Citation] (ghost-light replay held over the snow showing where the Veil was hurt, one baton strike on the exact inch; headache) | Lysette | ch 45 and ch 49 | yes (4 sentences) | yes (short duration; needs a still place; her wrist shakes)
+- [Citation] (ghost-light replay held over the snow showing where the Veil was hurt, one short heavy slug on the exact inch; headache) | Lysette | ch 45 and ch 49 | yes (4 sentences) | yes (short duration; needs a still place; her wrist shakes)
 - [Lampwick] (Inead follows a seam its own light shows: a hairline where graft meets skin; needs light and a seam) | Eden | ch 49 | yes (4 sentences) | yes (no seam, no cut)

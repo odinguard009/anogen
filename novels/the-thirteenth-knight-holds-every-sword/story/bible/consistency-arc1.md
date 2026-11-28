@@ -23,7 +23,7 @@ A scan of chapters 1–50 found the same thing called by two names, and special 
 | Gun | **mana-lock musket** | "a gun with a small spell in a glass tube" | rifle (unless a pistol) |
 | Train | **veinline** | "a train on vein-steel rails" | train line (only after first use) |
 | Round shield | **Thessa** | "a round iron shield that comes back to its holder" | round shield (after first use) |
-| Black lance | **Exa** | "a black lance kept in a case on his back" | spear (unless deliberately plain) |
+| Black lance | **Exa** | "a black lance kept in a case on his back; one tap on its ring opens it into a TALL flat shield" | spear, door-shield, small shield, round shield for Exa |
 | Black sword | **Inead** | "a sword made of gold light" | blade (only in dialogue) |
 
 ## 3. People — first use must link given name and surname
@@ -78,14 +78,22 @@ Rule: write one plain sentence of what the reader can see at first use. After th
 |---|---|---|---|
 | **[Umra]** (Eden) | "Black plates covered his chest and arms, and the helmet had a narrow slit." | "the black plates" | cold, heavy joints |
 | **[Inead]** (Eden) | "A sword made of gold light stood in his hand." | "the gold sword" | light shows him; small ache behind the eyes |
-| **[Exa]** (Eden) | "A black lance hung at his back in a leather case. One tap on its ring folded it into a small black shield." | "the black lance", "the small shield" | only as strong as his arm |
+| **[Exa]** (Eden) | "A black lance hung at his back in a leather case. He tapped the ring at its end. The lance opened into a tall flat black shield with a raised iron ring on the front." | "the black lance", "the tall shield" | only as strong as his grip and aura; slow heavy blows push him back |
 | **[Door]** (Eden) | "He tapped the dark edge twice and a black opening appeared in the shadow." | "a black opening" | needs a sharp edge of light and dark |
 | **[Latch] / [Hinge] / [Draught]** | Show the hand movement and where the point goes; then name it once. | "the ring caught the blade", "he turned on his front foot", "the point went through the gap" | numb arm / numb foot / one exact opening |
 | **[Void Heir]** | "Under his name on the register stood a third line he had never seen." | "the third line" | never said aloud |
+| **[Rill]** (Lysette) | "Two short black guns lay in a flat case at her belt. Each had a pale grip, and the left grip had one notch. She took one in each hand and held them low." | "her two guns", "one gun" | short range; slow to draw; one slug per gun |
+| Lysette's **[Citation]** | "A ghost-light replay held over the snow showed where the Veil was hurt. She put one short heavy slug on that exact spot." | "the replay", "one shot" | needs a still place; headache; short range |
 | Valerius's **Verdict / [Injunction]** | "He drew a line on the stone and said one sentence. A pale wall stood where the line had been." | "the line", "the pale wall" | one short breath per wall |
 | Valerius's **aura** | "The snow flattened near his raised arm and the men beside him stepped back." | "his raised arm" | no numbers; show the effect |
 
-Never describe a power only by mood words such as "cold", "shadow", "thick air", "frosted over". Show the object, the movement, and the result.
+| **class / job / gauge** | "The school wrote him down as a knight. Today he worked as a Black Lancer. His chest tightened as the move filled, then went loose when he spent it." | "his class", "his job", "the tight feeling" | not a level or a number; one reading or one gauge line per chapter |
+| **grey eye** (Veil) | "The lamp was turned to full white. For one breath the woman's eyes were flat grey, then they looked normal again." | "the grey eyes" | only in clean light; sun and fire do not do it |
+| **spirit contract** | "The black panther stepped out of the shadow and put its head against his hand. He had given it a place he remembered; it gave him a path he could hear." | "the panther", "his spirit" | a lie or a hurt to an innocent makes it go quiet |
+| **Form / [Unbind]** | "A bell rang once, far away. For one breath the rule around him changed." | "his Form" | the Full Form needs the middle name spoken aloud; Warrant does not |
+| **black soldiers** (Eden) | "Three dark figures stood up out of the shadow. A white thread showed where a face should be. They made no sound." | "the dark figures", "the black soldiers" | mana each minute; never kill humans; strong light closes the exit |
+
+Never describe a power only by mood words such as "cold", "shadow", "thick air", "frosted over". Show the object, the movement, and the result. The 2026-11-29 additions (Exa's tall shield, job gauge, grey-eye tell, Form ladder, legion command, enemy layers, capitalization) are indexed in `additions-2026-11-29.md`; gear in `gear.md`; enemies in `enemies.md`; letters and grammar in `story/style/capitalization.md`.
 
 ## 6d. Rule for all future chapters
 

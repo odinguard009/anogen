@@ -36,6 +36,12 @@ arc_default_max: 50
 
 ## Battles
 - Detailed, exciting, varied. Different tactic, terrain and stake each time.
+- Eden commands shadow soldiers like a general (Holy Emperor-style structure); see power-system.md 15b. No human is killed by them.
+- Lysette fights with TWO SHORT GUNS, not batons (owner order 2026-11-29). **[Rill]** places a heavy slug where Witness showed the spot; the gun never decides the fight.
+- Exa opens into a TALL IXA-style shield, not a round one. Full index: story/bible/additions-2026-11-29.md; gear: story/bible/gear.md; enemies: story/bible/enemies.md; letters and grammar: story/style/capitalization.md.
+
+## Component update order (2026-11-29)
+- Owner ordered all outlines, world bibles and story components updated with eleven additions BEFORE chapter work. Chapter production remains blocked by HOLD. These settings apply when the rewrite is ordered.
 
 ## Open choices (fill in or say "bebas" so the Development Editor decides)
 - Premise / seed idea: Owner's idea, developed in story/bible/premise.md and story/outline/series.md (invaded 3x-Earth world, Hallowcrest academy, secret Thirteenth Vigil).

@@ -1,5 +1,7 @@
 # Usulan revisi: selera penamaan dan lapisan teknologi era 1800-an (menunggu persetujuan Odin)
 
+> SUPERSEDED 2026-11-29: era kanon adalah 1990-an di bumi, bukan 1800-an (world.md, tech.md, profile.md). Exa bukan perisai bundar: ia terbuka menjadi perisai TALL bergaya IXA. Lihat `story/bible/additions-2026-11-29.md`. Nama-nama yang sudah disetujui tetap berlaku.
+
 Status: USULAN. Belum ada kanon, bab, atau nama yang diubah. Perintah Odin (2026-11-25): penamaan lebih keren (contoh: Exa untuk Lance, Inead untuk pedang Eden; "The Mantle" jelek) dan dunia tidak 100% abad pertengahan (teknologi setara tahun 1800-an dengan sentuhan mana engineering).
 Catatan jujur: "Exa" dan "Inead" TIDAK ada di kanon sekarang. Saya anggap itu contoh selera dan usulan nama, bukan fakta cerita. Inead = pedang Eden, Exa = Lance Eden (lance yang berubah jadi perisai-pintu dengan satu ketukan, lihat armor.md "The summoning: the Knock"). Mohon koreksi kalau yang Odin maksud berbeda.
 

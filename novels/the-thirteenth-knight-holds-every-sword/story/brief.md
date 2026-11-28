@@ -6,10 +6,10 @@ title: The Thirteenth Knight Holds Every Sword
 author: Anogen
 chapter_words_min: 2000
 chapter_words_max: 3000
-context_pack_max_chars: 48000
+context_pack_max_chars: 90000
 repeat_window: 5
 output_dir: C:\Users\guardino.fahmi.EMTEKGROUP\Novel Output
-plain_language_strict: false
+plain_language_strict: true
 arc_default_max: 50
 arc_min: 25
 arc_max: 60

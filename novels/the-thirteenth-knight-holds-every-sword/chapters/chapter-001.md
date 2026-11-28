@@ -1,245 +1,242 @@
-# Chapter 1: Forty Minutes of Grass
+# Chapter 1: The Roof Garden
+> "Nobody looks up at a roof. That is why the wise sleep there." - Saying of the Hallowcrest groundskeepers
 
-Professor Brandmeier called the names twice in every grammar class. The first call came at the first bell and the second came forty minutes before the end.
+The roof garden was high above the school and a tram bell rang below the wall. One lamp made a line of light on the wet stone and Eden lay on his back between the herb beds and did not move.
 
-She thought students left in the middle of class and she was right. After the first call, Eden had eighty minutes before anyone knew he was gone. He took away the time for the stairs and that left seventy-six minutes.
+In the dream, banners went past without end and grey dust lay on them and men shouted in a language he did not know and a bell rang once. No hand touched it and the sound kept going after the banners were gone.
 
-The Old Observatory stood at the top of the school hill. There were five floors of stairs and a locked door at the end. Eden had cut the key himself two winters ago. The lock was old and made a small sound when it turned.
+A girl cried one step away.
 
-The roof was flat and wide. Someone had made a garden there and then stopped caring for it. An apple tree grew in a cracked barrel and three beds of herbs ran along the wall. A brass telescope stood on an iron stand and it had no eyepiece. Eden had looked for one once and found nothing.
+Eden opened his eyes and the sky was grey and the herb bed beside him was green, though it was the second day of November and the other gardens had gone brown. He counted two breaths before he sat up.
 
-There was grass on the roof and it was long enough to hide a hand.
+The girl had not seen him and she sat on the low wall with her back to him. Her hair was white down to her middle, with one thin braid across the top and small gold hoop in one ear and dark academy coat, white collar. One hand held a trowel point down and the other hand covered her eyes.
 
-It was the first week of November. In the court below, men raked red leaves into wet piles. On the roof the grass was green, and the apple tree still had all its leaves. Eden had seen this a month ago and he put the fact away. It was not his problem.
+She cried without sound and that was the odd part and her shoulders moved, and no sound came out.
 
-He lay down between the second herb bed and the wall. He put his gloves on his stomach and he was asleep before he finished deciding to sleep.
+Eden reached into his coat and he took out a white handkerchief and a silver feather was sewn into one corner and he held it out.
 
-The dream always began with the smell. Wet grey powder, the smell a town has after a fire and rain. Then the field came and it went on to every edge of the world. Black banners stood on black poles and there were thousands of them. Men waited in rows under each banner.
+She turned and her eyes were blue-violet, with dark skin under them and she looked at the cloth, then at his face and she did not take it.
 
-Nobody breathed and eden looked at the soldier beside him. The man's chest did not move and his eyes did not blink. Then Eden understood that his own chest did not move either.
+"Are you real?" she said.
 
-He tried to breathe and air came in and stopped behind his teeth. Each breath pulled more grey powder down. The banners pulled at a wind he could not feel. The whole field turned its head toward him at once. They were waiting for him to say a word and he did not know the word. His mouth was full.
+"Yes," Eden said.
 
-Something cried.
+"How long have you been there?"
 
-The sound was thin and sharp and angry and every banner went still.
+"Since before the bell."
 
-Air.
+She wiped her face with her sleeve, and the sleeve came away wet. "That is not an answer."
 
-Eden woke with air already in his lungs and that was the first wrong thing. Most days he woke grabbing at the grass, with the taste in his mouth for an hour. Today he felt cool grass on his cheek and he smelled crushed thyme.
+"It is the answer, because the bell came before you sat down." He kept the handkerchief out, and his arm did not move when the wind lifted the cloth.
 
-The second wrong thing sat one big step away.
+She took it. She looked at the feather, and her mouth moved once. "It is wet."
 
-A girl sat against the telescope stand with her knees up and her face in her arm. A red band circled her left sleeve, two fingers below the shoulder seam. The rules said to wear it there and almost nobody did. Her hair was long and white, almost silver, with one thin braid across the top of her head. A tin watering can stood by her shoe and dripped on the stone.
+"It is clean."
 
-She cried in short, hard bursts and between bursts she spoke into her sleeve.
+She put the trowel across her knees and the trowel had dirt on the blade and she pressed the handkerchief to her eyes and took her hand away after a moment and the crying stopped. Her mouth stayed open for one breath, and then she shut it and Eden did not say anything about it and he counted five seconds on the clock below the wall, because counting was easier than looking at her face.
 
-"Stupid. Stupid, stupid, stupid."
-
-Eden knew her and everyone in his year knew her. Lysette Hollen was fourth on the Ladder, the list that ranked every student by skill. She was also vice-chair of the Committee, the students who checked the rules. In her second year she had written a report about a boy who whistled on purpose.
-
-She had not seen him. Eden kept his mana small and still, and he had done it for so long that he did not think about it. People passed him in the halls and said sorry to the wall afterward.
-
-So he counted his choices and that was what he did.
-
-One, lie still and she would finish, water her plants, and leave. She would never know that he had watched her cry. That was probably the kind choice.
-
-Two, sit up and cough. She would be so ashamed that she would make him pay, with something small and official that lasted all year.
-
-There was no three, unless he counted the bushes four floors down. Eden lay still, because he was good at that.
-
-"Stupid," she said again, softer. "Stupid, stupid girl."
-
-Then she lifted her head and wiped her nose on her red band. She saw what she had done. Her mouth went crooked, and she began to cry harder. She looked at the band and began to cry harder.
-
-Eden's hand pulled the small cloth out of his pocket before he decided anything. That was not how he did things. The cloth was old and thin, with a small silver feather sewn crooked into one corner. His mother had made it while she argued with someone across the kitchen. He had never lent it to anyone and he only carried it.
-
-He held it out across the grass.
-
-For a second she did not see it, and then she did. She went from sitting to a crouch in one move. A garden trowel appeared in her fist, point down along her arm. Her eyes were red and her face was blotchy and she looked ready to strike him.
-
-"How long," she said, "have you been there?"
-
-"Since a bit after the first call."
-
-"That's an hour."
-
-"Fifty-two minutes. I slept for most of it."
-
-"Most."
-
-"I was awake for the last four."
-
-She stared at him. Eden stayed on his back and held up the cloth.
-
-"Put that away."
-
-"You have some on your armband."
-
-Her eyes dropped to her sleeve and her jaw moved once. She took the cloth by one corner, with two fingers. Then she turned her back to him and used it.
-
-Eden sat up slowly, so the trowel would stay where it was.
-
-* * *
-
-It took her a while. He looked at the apple tree to give her privacy and counted the leaves on the nearest branch. Eleven.
-
-When she turned around, her face was calm again. She had folded the cloth into a square and held it in both hands.
-
-"This roof is closed to students," she said.
-
-"Then we are both in trouble."
-
-"I'm here for Committee work."
-
-Eden looked at the watering can.
-
-"Don't look at that," she said.
-
-"I'm looking at the thyme."
-
-"The thyme is none of your business."
-
-"Is the thyme breaking a rule?"
-
-Two spots of colour came up on her cheeks and eden understood that she watered the beds herself. She had only the early morning and a few stolen hours for it. The mint had run along the wall and the sage stood knee high. There was dirt under her nails, and two nails were broken short.
-
-"Here is what happens," she said. "You saw nothing. I did not see you. You go down those stairs and never come back, and I don't report you for being in a closed building. That is kind of me. You should know it is kind."
-
-Eden had a paper in his desk. The woman who ran the school had signed it, and it said he needed rest. If he showed it to Lysette Hollen, she would ask what was wrong with a roof. Then she would ask why the woman who ran the school had signed for a boy with a boring record. Because she was who she was, she would find out.
-
-"I can do the first two," he said.
-
-"And the third?"
-
-"I sleep here."
-
-"You can sleep in your room like a normal person."
-
-"I tried. It's loud."
-
-"It's a stone tower."
-
-"The stone is loud."
-
-She opened her mouth and shut it again. Eden thought she could not tell if he was making fun of her. He was not. A boy on the floor above him played a wooden flute every night. It had eleven notes, and he played the ninth one wrong every time.
-
-"Fine," she said. "Do the first two. And if one word of this gets out, I will know it was you, because you are the only one who..." She stopped. "Before you start making up reasons."
-
-"I wasn't going to."
-
-"Everyone makes up reasons. It's what people do." She looked at the folded cloth instead of him, and her thumb found the feather and stayed there. "Rowan asked Clara to the Lantern Ball. At lunch, in the middle of the big hall, in front of the whole year. The Ball is the dance they hold in December. That's the whole reason. You don't have to invent one."
-
-"Do you know him?" she asked. "Rowan?"
-
-"From far away, like most people."
-
-"Then you know he's happy before breakfast. It should be against the law."
-
-"He says hello to the men who look after the grounds by name."
-
-"He does it standing up. He eats standing up too." She almost smiled, and then she remembered not to.
-
-"He made her a lantern," she said. "Out of paper, by himself. He's terrible at folding. He's terrible at anything with his hands unless it's a practice blade. It was all crooked, and everyone said aww, like it was a puppy."
-
-Her voice cracked, and she stopped and waited for it to pass.
-
-"Then he came to me after," she said. "And asked if I was going. With anyone. Because he's nice. He's nice to everybody, he has no idea. He never had any idea. And the stupid part is, I don't even..."
-
-She did not finish that one at all.
-
-Eden could have said that Rowan was an idiot and that there would be other dances. None of it would help her.
-
-"Did it light?" he said.
-
-She blinked. "What?"
-
-"The lantern. Did he make it light up?"
-
-"No," she said. "It caught fire. A little. On one side." Her mouth moved. "Clara put it out with her tea."
-
-Then she laughed, once, short and wet through her nose. She looked shocked at herself and pressed the back of her wrist to her mouth, and tried to push the laugh back in.
-
-Eden did not laugh. His hand went to his empty pocket and closed on nothing. He opened it again.
-
-"Don't tell anyone that part," she said.
-
-"Which part?"
-
-"Any of it. The tea. Especially the tea."
-
-She looked down at the cloth again, maybe for the first time, and ran her fingers along the edge.
-
-"This is good cloth."
-
-"It was my mother's."
-
-She went still, and Eden watched her think about it. Was.
-
-"Then why would you give it to some girl who was..." She waved her hand in a quick, angry circle at her own face.
-
-"You were using your armband."
-
-Her chin went up, and for a second he thought she would throw it at him. Instead she folded it smaller, with sharp corners, put it in her jacket pocket and buttoned the flap.
-
-"I'll wash it," she said. "And give it back."
-
-"It's fine. It's clean."
-
-"It is not clean. Not now." She picked up the watering can and found it empty, then put it down again, very proud. "I'll wash it."
-
-She walked to the door and turned halfway through it.
-
-"Not a word."
-
-"About the thyme?"
-
-She looked at him for a moment and then shut the door. Her steps went down the first stairs fast, slowed on the second set, and faded.
-
-* * *
-
-Downstairs, Brandmeier would be calling his name into a quiet room about now.
-
-Eden lay down again in the shade. Far below, a man who looked after the grounds shouted at a wheelbarrow. He closed his eyes and waited for the field. It did not come, and he could not sleep either, which annoyed him. He put his hand on his coat pocket. It was empty, and a minute later he checked again anyway.
-
-So she watered the beds. That explained the thyme and the sage, and why the mint had not taken over the wall. It did not explain the grass, because nobody waters grass until it looks like summer in November. It did not explain the apple tree either. He looked up from underneath and saw one white flower on the highest twig, small and silly and out of season.
-
-He was still looking at it when the stair door banged open.
-
-She was breathing hard, because she had gone down four floors and come back up. She held a thin black book with the Committee's mark on the cover in red, and she had a pencil.
-
-"I didn't get your name," she said.
-
-"No."
-
-"That wasn't a question."
-
-Eden thought about lying and she would find out by supper. He was starting to see that she was a person who found things out by supper.
+"My name is Lysette Hollen," she said. "You are in my garden."
 
 "Eden Wren."
 
-The pencil stopped in the air. "Wren," she said. "Wren? Eighth on the Ladder?"
+"Year five?"
 
-"Most terms."
+"Yes."
 
-"I have never seen you in my life."
+"Rank?"
 
-"You sit two rows in front of me in strategy class."
+"Eight."
 
-"I do not."
+She looked at his coat. It had no ribbon, no pin, no badge. "You do not look like rank eight."
 
-"Third seat from the window. You underline things with a ruler."
+"I sleep here."
 
-Her face changed a few times. She opened the book and ran her finger down a list until it stopped. She read one line twice.
+"That is not what rank means." She counted on her fingers, and the trowel moved with her hand. "Rank eight means you passed field work, you hold a line, and you wear a pin. You have no pin. You have sixty-one absences on the term sheet, and the sheet does not say roof." She said it like a rule from a book. Then she added, "What is that smell?"
 
-When she looked up, the crying girl was gone, and the person in her place had a pencil.
+"Thyme. You planted it."
 
-"Eden Wren," she said. "Sixty-one absences. Tomorrow, you come to class."
+"I know what I planted." She stood. She was a head shorter than him, but she stood so straight that the height did not matter. "You come here every day."
 
-"I have a paper."
+"Most days."
 
-"For a roof?"
+"Spell Grammar is at nine. It is now eleven. You missed it."
 
-"For rest."
+"I know."
 
-"Then rest in a chair, like the rest of us." She shut the book. "Tomorrow you attend class. I will see to it personally."
+She took a folded paper from her coat. She put it on the wall between them. "Monday timetable. Year five. I brought a spare in case you lost yours in forty minutes."
+
+Eden looked at the paper. The letters were small and neat. "I did not lose it."
+
+"Then you can tell me where it is."
+
+He did not answer and he looked past her at the roof edge and below it, a tram went along the street and a man sold papers at the corner. The school had three times the space of the old maps, and it still felt small from up here and he had never told anyone that.
+
+Lysette followed his look. "You count things."
+
+"No."
+
+"You looked at the tram. Then at the lamp. Then at my trowel. You count."
+
+"I look."
+
+"Looking and counting are not the same." She put the spare timetable closer to his hand. "Take it."
+
+He took it.
+
+A burnt piece of paper lay in a pot beside her, and a thin stick of wire still held its frame. It had been a lantern once, and the paper was folded and black at the edges, but the fold in the middle was still straight.
+
+"Did it light?" Eden asked.
+
+Lysette stopped. "What?"
+
+"The lantern. Did it light before it burned?"
+
+She picked up the burnt paper and turned it over. "Rowan made it in arts class. It lit for four seconds. Then it fell over." She put it back. "Why do you ask?"
+
+"He will ask you."
+
+"He will not. He asked Clara."
+
+Eden looked at the herb bed. "Clara."
+
+"You know her." It was not a question. Lysette folded her arms. "You know everyone. You say nothing. That is a trick."
+
+"I say things."
+
+"You said eight."
+
+"That is a thing."
+
+She made a small sound with her mouth and it was almost a laugh and then she stopped it and she picked up the trowel and pushed it into the soil. A green stem lifted where the blade went in and the plant had been dead two days ago and Eden had seen it that morning.
+
+"You grew that," he said.
+
+"All of it." She did not look at him. "The grounds man says nothing grows on a roof in November. I keep showing him."
+
+"It grows."
+
+"Thank you." She said it fast, like a line she had practised and then thrown away.
+
+A bell rang again below them. Not the tram. A school bell, small and far. Lysette straightened. "Eleven. I have Committee at twelve. You have nothing."
+
+"I have class."
+
+"No." She pointed at the timetable in his hand. "You have class tomorrow."
+
+He looked at the paper and it said Monday, 2 November and Spell Grammar, nine and he had slept through it.
+
+"I will see you there," she said.
+
+"I will try."
+
+"Try is not a time." She took the handkerchief off her eyes and folded it once. She started to put it in her pocket, then stopped. "I will wash this."
+
+"You do not need to."
+
+"You gave me a wet cloth. I will wash it and bring it back." She picked up her trowel and the burnt lantern. "Do not follow me down the stairs. I know the way."
+
+She went to the door and opened it and the stairwell light was yellow and she stepped in, then looked back.
+
+"Why do you sleep up here?"
+
+"Quiet."
+
+"It is not quiet. The tram runs all night."
+
+"I hear it."
+
+She held the door. "You hear everything."
+
+Eden did not answer and he watched the door close, and he listened to her boots go down four flights, because the stairs were stone and every step carried. Then the stairwell went quiet, and the tram bell came back.
+
+He sat down again and the spare timetable was in his hand and he put it in his coat and his stomach was cold. Lunch had been two hours ago and he counted the pulses at his wrist and twelve in six seconds and the war dream was gone. It had stopped when she cried and he had not noticed it stop until it was gone.
+
+The garden was still green and he put one hand on the stone beside an herb bed and the stone was warm, though the air was not and he left his hand there for three breaths.
+
+Below the wall, the tram bell rang a third time and far across the city, a grey line of cloud sat over the south. The cloud did not move and Eden looked at it for four seconds, then looked away.
+
+He took the handkerchief from his coat pocket by mistake and it was gone and he had given it away and his hand closed on air and then on the folded timetable.
+
+A present-tense thought came without words: she would come back and he did not know why he thought it and he put the timetable in his coat and lay down again.
+
+The roof smelled of thyme and a bee moved in the herb bed, though it was too cold for bees and Eden watched it for a while and then he shut his eyes.
+
+He did not dream.
+
+* * *
+
+The door opened again at ten past twelve and it was not Lysette and it was a boy with a red face and a loud coat and Rowan stood in the doorway with a paper crown in one hand.
+
+"You are the roof man," Rowan said.
+
+Eden sat up. "Yes."
+
+"Everyone says you sleep through everything."
+
+"Most things."
+
+Rowan came onto the roof. He moved fast and took up a lot of space. "I am looking for Clara. Have you seen her?"
+
+"No."
+
+"Lysette says she is here."
+
+"Lysette was here."
+
+Rowan looked at the herb beds, the burnt lantern, the wet stone. "You know her."
+
+"A little."
+
+"She wrote you up for absent from class. Then she took the slip back, and she tore it in half, and she put the pieces in her pocket." Rowan scratched his head until his hair stood up. "I do not understand girls. My sister says I will never understand them, and she is two years older, so she should know."
+
+Eden looked at the slip of paper in his own coat. "She keeps the pieces."
+
+"Yes." Rowan nodded hard. "Why?"
+
+"Proof."
+
+"What proof?"
+
+"That she tore it." Eden said it flat, and Rowan stared at him for three seconds before he laughed.
+
+Rowan held out the paper crown. It had gold paint on one side. "I made this for the Lantern Ball. Do you think Clara would wear it?"
+
+"Ask her."
+
+"I did. She laughed." Rowan looked down. "That is good, yes?"
+
+"Probably."
+
+"Probably is what Felix says." Rowan put the crown on the wall. "I invited her first. Then Lysette said I could not invite her without asking the Committee, and I said the Committee is not my mother, and she wrote me up." He stopped. "You are laughing."
+
+"I am not."
+
+"You moved your mouth." Rowan stared at him. "That is almost laughing."
+
+Eden looked at the crown. Gold paint had got on the wall. "She kept the lantern."
+
+"Which one?"
+
+"The burnt one."
+
+Rowan's face changed. "She kept it?" He picked up the burnt paper and held it in two hands. "It only lit for four seconds."
+
+"Four," Eden said.
+
+"Four." Rowan put the burnt paper down very carefully. "I will make another. A better one." He looked at the roof edge. "Tomorrow. In class. I will show you."
+
+"I am in class tomorrow."
+
+"Yes." Rowan grinned. "Lysette will make sure of it."
+
+He went back through the door and his boots were loud on the stairs.
+
+Eden stayed on the wall and the gold paint on the stone caught the last light and he put his hand over it so the rain would not wash it away. Then he took his hand back and it was not his mark to keep.
+
+At the stair door, a small piece of black card lay on the step and it had a broken crown on it and one word: Remember. Eden picked it up and he turned it over and nothing was written on the back and he put it in his coat beside the timetable.
+
+The tram bell rang once more and the grey line over the south had grown wider and Eden counted its edges, then stopped and he lay down and pulled his coat up to his chin.
+
+"Tomorrow," he said to no one.
+
+The roof garden was quiet except for the bee and the thyme kept growing in the cold, and the tram bell came again from the street below the wall, and the grey line over the south did not move while Eden counted four breaths and then put his hand over the gold paint on the stone.

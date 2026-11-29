@@ -658,3 +658,8 @@
 - Scores (1-10, honest for a self-review): plain_reading 6 (chapters lean on similes and gesture beats; some long sentences); battle_clarity 7 for ch 105 (card present, action clear), 6 for ch 102 (no fight).
 - Canon risks to check: Anna Lirenne (Rowan's mother's name, ch 108) is new; ch 110 implies Lysette may have sewn Thessa's gold thread in the south (outline payoff, not yet confirmed in text); ch 109 Ishani of Saravant.
 - Date conflict resolved in ops/decisions.md (Concord sitting one on 27 October, calendar wins).
+
+### 2026-11-29 22:46 UTC (05:46 WIB) - tulis bab berikutnya - chapter 111 - ok
+- words: 2113
+- scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 4, freshness 3
+- quota_note: 

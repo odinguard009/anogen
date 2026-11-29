@@ -1,10 +1,12 @@
-# State (after ch 70, Sat 4 Apr, Eden POV)
+# State (after ch 71, Sun 5 Apr, Eden POV)
 
 ## Now
-- The first raid is done from the back door: three crates went into the black gap under the threshold and into the river. The watchman (grey seam at the left wrist) is sitting in the dark in the yard, alive. Eden did not enter.
-- [Doorstep] is shown: a black opening in a threshold's shadow that takes what is on the floor.
-- The Seal's team (twelve men) went in through the front door with lamps. Beatrix Hollen, in dark grey, with a black folder, stopped on the threshold and looked across the quay at the wall where Eden and Lysette stood.
-- Lysette saw her mother. Eden has the sample stone, the parade route, his father's letter, and the card from Garrow in his coat.
+- The Seal took half the crates (eleven upstairs, the lantern-labelled cellar crates still partly there; Eden counted twenty-six in the cellar).
+- Tomas, a young Seal man, has a burned wrist from a split crate.
+- Beatrix Hollen said the crates were not on the Seal list. She touched the threshold with two fingers and left.
+- Dead Ember in a torn brown coat with a red rose, at the cellar's water door. A grey seam, neatly sewn wrist to shoulder with black thread. Eden has not touched it.
+- The watchman is still in the yard, alive, sitting under a blanket.
+- Lysette knows the cellar exists. She saw the grey dust on the Seal's wagon.
 
 ## Next
-- Ch 71 (Sun 5 Apr): the two raids collide. Eden hides in the dark while the Seal searches the floor. A crate bursts and burns a clerk's hand. Both teams leave with half the evidence; no one sees Eden. Hook: a dead Ember has a grey seam inside his arm.
+- Ch 72 (Mon 6 to Thu 9 Apr): look at the seam in the dead arm. It is not metal and not string; it moves when the lamp moves near it. Eden notes the fact and does not name it. Kell's stamp is on a crate. Hook: a reveal.

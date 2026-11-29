@@ -436,3 +436,8 @@
 - FINDING: sentence length is still above the target in most chapters (5-14 sentences over 25 words). The checker does not flag this; the critic score does. Owner decision: rewrite pass or accept.
 - FINDING: the plain-reading score is 5-6 across chapters 61-70; the engine threshold is 8. Same owner decision as arc 1.
 - Open threads: the sniper on the chapel roof (ch 66), Entrant 13 withdrawn (ch 59-60), who wrote One more (ch 65), the Seal man Garrow, the extra men on the quay (ch 69).
+
+### 2026-11-29 21:31 UTC (04:31 WIB) - tulis bab berikutnya - chapter 71 - ok
+- words: 2465
+- scores: tension 3, surprise 4, emotion 3, battle_clarity 7, voice 4, freshness 3
+- quota_note: 

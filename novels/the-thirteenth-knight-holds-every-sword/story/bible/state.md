@@ -1,10 +1,11 @@
-# State (after ch 54, Fri 12 Feb, Valerius POV)
+# State (after ch 55, Sat 13 Feb, Eden POV)
 
 ## Now
-- Seal spring hearing held. Ostrey (judge), Halberg (Archduke, war party, black-bar file), Beatrix Hollen (Lysette's mother; black folder; "she does not write what she has not decided").
-- Lanternhouse gave 100,000 to the schools' winter fund; director A. Kell. A pencil hook-mark beside its figure was rubbed out (Valerius saw it; the mark matches Eden's).
-- Valerius knows the parade (Founders' Day, 12 June) is being asked about by Halberg and his father. He will look at the route.
-- Valerius has asked Eden why he hides. Eden: "I do not want to be counted." Valerius: keep the scarf.
+- Eden has a Lanternhouse sample stone in his coat (amber, a slow hum, a grey seam when turned).
+- Ambrose Kell has WREN on a white card in a brass box. Kell knows Eden's bed and rank, and that Lysette is the vice-chair with a careful pencil.
+- Ninety-six stones on grey velvet in the showroom, each with a seam. A clerk from the gate writes down the lamps.
+- Kell offered Eden a job counting barges. Declined.
+- Lysette wants the stone checked for the Seal.
 
 ## Next
-- Ch 55 (Sat 13 Feb): Eden meets Ambrose Kell at the Lanternhouse showroom. A stone under a lamp shows a grey seam for one breath. Kell says "I always want one more" and offers Eden a job; Eden declines in six plain words. Kell writes Wren on a card.
+- Ch 56 (Sun 14 to Tue 16 Feb): a quiet Vigil job in the lamp-house district. A Veil in a night clerk's coat sells stones to an Ember cell; Inead's light shows the grey. The clerk dies in grey dust. His ledger has a name and a date: the night of the Silver Lists opening.

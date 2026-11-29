@@ -52,3 +52,6 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] Who sent the Choir node into the cistern (the wall's water); Okoru's warning about Dawnbreak in the wall | planted: ch 34 | due: ch 38-46
 - [open] Why Lysette's pen shook on Seraphine's yellow form (she hid it; Eden noticed) | planted: ch 35 | due: ch 40-50
 - [open] Ysolde wants the water form for the cistern node (Okoru: 'Let her climb the wall') | planted: ch 35 | due: ch 40-46
+- [open] Who wrote the second reading [Void Heir] on Eden's cadet card, in wet ink, and when | planted: ch 36 | due: ch 40-50
+- [open] The Veil that wore the sergeant's face: who sent it onto the Wall | planted: ch 36 | due: ch 40-48
+- [open] Soldier's spit: 'Thirteenth Vigil work. Like the Hollen boy.' (who knows the Hollen affair on the Wall) | planted: ch 36 | due: ch 38-46

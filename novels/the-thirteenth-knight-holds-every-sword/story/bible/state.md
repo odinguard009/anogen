@@ -1,10 +1,10 @@
 # State (restart 2026-11-29)
 
-## Now (after ch 35, Mon 11 Jan, Southern Wall, Eden POV)
-- Frozen bread, a ration lottery, and Form 13-B. Ysolde's courier was sent away; Ysolde will want the water form.
-- Seraphine swapped posts with [Switcheroo] (ten steps, shadow only). Okoru moved her name to the night list.
-- Seraphine told of a lodge with eleven people and one fire. Felix asked. Eden gave the count: eleven.
-- Lysette wrote Seraphine up on a yellow school form. Her pen shook.
+## Now (after ch 36, Wed 13 Jan, Southern Wall, Eden POV)
+- A Veil wore the face of the liked sergeant with the grey Ward-plate. Eden used Inead's gold light, bounced off the signal mirror, to expose it. It died as grey dust. Okoru noticed the sergeant breathed no fog.
+- Vesk smelled the Veil and said so only to Eden. Okoru said he should have said it at the gate.
+- A soldier spat: "Thirteenth Vigil work. Like the Hollen boy." Lysette heard. She says she did not check the sergeant because everyone liked him.
+- Eden's cadet card now has a second reading in wet ink: [Void Heir]. Eden turned it face down.
 
 ## Next
-- Ch 36 (Wed 13 Jan): find the Veil that Vesk smelled in the garrison. A well-liked sergeant wears the Veil. Eden uses the black opening's light bounced off a signal mirror to expose it. It dies in grey. Second reading on the page: [Void Heir] (the line changes when he draws on the Door). A veteran spits: "Thirteenth Vigil work. Like the Hollen boy." Lysette hears.
+- Ch 37 (Thu 14 Jan): Eden asks for the Vigil's PR 110 file through Ysolde's courier. Lysette goes silent. The file carries Eden's own confirm mark, but he cannot clearly remember the face. Felix sees him read it twice. Clara brings tea. Hook: the file's last page is missing.

@@ -57,3 +57,7 @@ hook: threat | open: Who wears the lamplighter's coat? | Whose gap is in the roo
 ## Ch 14 - Attendance
 Lysette declares war on Eden's sleep: a map with red crosses, runners with pear drops, warrants on the noticeboard, and a spyglass on the north roof. Felix plays double agent for bread. Seraphine raises a napkin that says "Nineteen" about Felix's red ears. Eden goes to the old kitchen garden behind the chapel and falls asleep on a stone beside Lysette's mint bed. Lysette, in grey gardening gloves, finds him. She has grown mint for the infirmary for a year, and she realises he has known for weeks.
 hook: reveal | open: How long has Eden known about the mint? | Why does Lysette keep the mint secret? | What did Felix's father do?
+
+## Ch 15 - The Lower City
+On Sunday Eden slips out by the river gate to scout the Embers' house on Tanner's Row. Lysette follows him and issues him a pass card. He takes the long way round so she will not see where he is going. The rose mark is painted on red cloth above the lane. At a bakery under a faded blue-and-gold sign, children who call him "Mister Roof" wait for him. He buys bread for them and does not eat any. Lysette signs the pass card as a truce: "It is not a pardon." At midnight the Dragon stops mid-complaint: "I promised someone."
+hook: question | open: Who did the Dragon promise? | Who paints the rose marks? | Why do the children expect Eden to keep his word?

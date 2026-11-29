@@ -8,3 +8,6 @@ Lysette Hollen brought Eden a spare timetable and a honey bun before dawn. In sp
 
 ## Ch 3 - The call list
 Eden read the exchange call list in Bell Lane: eight names crossed out, Rowan Tallis circled. With Vesk watching the corridor, he entered the closed switchroom and ended the Veil wearing the night supervisor. He opened a black opening in the floor, called [Umra], turned [Exa] into a tall shield, and used [Inead] in the one breath when the Veil's eyes went grey. One black soldier stood in the doorway and killed nobody. Vesk heard three tones and a faint fourth. Hook: Ysolde's Form 13-B note and the circled name go with Eden.
+
+## Ch 4 - Two short guns
+Seraphine teased Eden at lunch and said he had saved eleven children at the lodge in four minutes. In arms class Lysette used [Rill], two short black guns with a notch on the left grip, against Seraphine's rapier and won two touches to one. Rowan's spear cut Lysette's shoulder, and Eden moved after two seconds and logged his cold stomach as data. Okoru said the shield hold had been taught. Hook: Lysette says he is the calmest person she knows and that it is wrong.

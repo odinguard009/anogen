@@ -53,9 +53,9 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] Why Lysette's pen shook on Seraphine's yellow form (she hid it; Eden noticed) | planted: ch 35 | due: ch 40-50
 - [open] Ysolde wants the water form for the cistern node (Okoru: 'Let her climb the wall') | planted: ch 35 | due: ch 50-58 (extended: rolled over after the Mawgate arc)
 - [open] Who wrote the second reading [Void Heir] on Eden's cadet card, in wet ink, and when | planted: ch 36 | due: ch 40-50
-- [open] The Veil that wore the sergeant's face: who sent it onto the Wall | planted: ch 36 | due: ch 40-48
+- [open] The Veil that wore the sergeant's face: who sent it onto the Wall | planted: ch 36 | due: ch 50-58 (extended: rolled over after the Mawgate arc)
 - [open] Soldier's spit: 'Thirteenth Vigil work. Like the Hollen boy.' (who knows the Hollen affair on the Wall) | planted: ch 36 | due: ch 50-58 (extended: rolled over after the Mawgate arc)
-- [open] Who tore out PR 110 file pages after seventeen (clean, recent tear) | planted: ch 37 | due: ch 40-48
+- [open] Who tore out PR 110 file pages after seventeen (clean, recent tear) | planted: ch 37 | due: ch 50-58 (extended: rolled over after the Mawgate arc)
 - [open] Eden's grey tick on PR 110 page four: he cannot remember making it or the cadet's face | planted: ch 37 | due: ch 40-50
 - [open] The black cross near the iron hook on the frost-line map (page seven of PR 110 file) | planted: ch 37 | due: ch 40-50
 - [open] What Corentin Hollen did; who removed him from the Wall roll (Seal order, held a week) | planted: ch 38 | due: ch 40-50

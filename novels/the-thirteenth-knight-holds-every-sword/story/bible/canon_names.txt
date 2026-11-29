@@ -730,3 +730,8 @@ mana-lock
 veinline
 veinspear
 veinspears
+Ferrin (Madam Ferrin, second delegate, sugars; arc 3 ch 105)
+Haskel (Lord Haskel of Tanmere, old delegate, dies ch 105)
+Tanmere (a nation at the Concord, arc 3)
+Madam (title used for Volkhovar and Ferrin)
+October (month; the Concord sits 27 Oct)

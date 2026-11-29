@@ -2,7 +2,7 @@
 
 This file is the single source of truth for ANY AI that operates this repo (Claude, ChatGPT/Codex, Gemini, etc.). CLAUDE.md only points here. Read engine/sop.md and engine/PORTABILITY.md as well.
 
-Owner: Odin (Indonesian; not a coder). Talk to him in Indonesian: concise, direct, no flattery, no fabrication, phone-friendly. Stories are written in English at LEARNER LEVEL (see story/style/profile.md, section LEVEL). The owner never touches code: you run every command, commit and push.
+Owner: Odin (Indonesian; not a coder). Talk to him in Indonesian: concise, direct, no flattery, no fabrication, phone-friendly. Stories are written in English at LEARNER LEVEL (A1-A2). WRITING A CHAPTER? Read engine/WRITER-GUIDE.md first (one page for any AI), then story/style/style-pack.md (the locked style source). The owner never touches code: you run every command, commit and push.
 
 Words used here (LOCKED SETTING 13: agents are never spawned; the orchestrator performs each role itself): "agent" = the role being performed (a sequential stage of the one main session, never a separate AI run). "strong tier" / "standard tier" = informational labels from engine/models.json; the single main session uses its own model for every role. The "orchestrator" = the AI the owner talks to; it runs scripts, performs every role itself, commits and sends files.
 
@@ -11,7 +11,7 @@ Words used here (LOCKED SETTING 13: agents are never spawned; the orchestrator p
 2. Talk to the owner in Indonesian, short. Write stories in English at learner level. Never invent facts: if a tool or file does not say it, say you did not verify it.
 3. Never overwrite canon, never start sub-agents or parallel runs, never turn on the schedule, never lower the 2000-word minimum, never pad.
 4. Work one role at a time under `tools/lock.py`. After any chapter edit run `python3 tools/check_chapter.py <file>`; before committing run `python3 tools/validate.py 1-N` (ERROR = a rule is broken; fix it, do not argue). Commit and push with `python3 tools/save.py "msg" --trailer "..."` (use `git add -A` first for new files).
-4a. READING LEVEL (owner order 2026-11-26, permanent): before writing or judging any chapter, read story/style/style-pack.md (the one style source) and engine/plain-reading.md.
+4a. READING LEVEL (owner order 2026-11-26, permanent): before writing or judging any chapter, read engine/WRITER-GUIDE.md, story/style/style-pack.md (the one style source) and engine/plain-reading.md.
 5. Edited a chapter that the critic already reviewed? Re-review it and run `engine_state.py rereview N ...`. Otherwise the engine will block new writing.
 6. Finished? `python3 tools/test_tools.py` and `python3 tools/policy_check.py` must pass; report in 3-6 lines, naming what you did NOT verify.
 
@@ -35,7 +35,7 @@ Words used here (LOCKED SETTING 13: agents are never spawned; the orchestrator p
 - Engine (shared by all novels): tools/ (scripts, 0 tokens), roles/ (instructions per role), engine/ (sop.md, PORTABILITY.md, models.json, locked-settings.md, writer/critic/rewrite prompts, prices.json), templates/novel/ (empty starting folder for a new novel), docs/, tests/.
 - Each novel lives ONLY in `novels/<slug>/`: story/ (brief, style, bible, outline, inbox), chapters/ (chapter-NNN.md), ops/ (engine.json, schedule.json, run-log.md, scores.csv, decisions.md, blocked.md, rewrite-queue.md, usage.jsonl), out/ (EPUBs, reading page), archive/. `novels/ACTIVE` names the active novel.
 - PATH CONVENTION: in every prompt and role, `story/`, `chapters/`, `ops/` and `out/` mean the folders INSIDE THE ACTIVE NOVEL (`novels/<slug>/...`); `engine/`, `tools/`, `roles/` are engine files. All tools resolve this by themselves (`python3 tools/novel.py status` shows the active novel). At the start of each role stage, apply this: "Active novel folder: novels/<slug>/ (story/, chapters/, ops/, out/ are inside it). Read and write nothing in any other novel."
-- Style lives only in the novel's story/style/profile.md (swappable per novel). The engine is genre-neutral.
+- Style lives in the novel's story/style/style-pack.md (the one style source, locked) with canon craft rules in story/style/profile.md (swappable per novel). The engine is genre-neutral.
 - Novels never share canon, names, style or state. Never copy anything from one novel into another unless the owner orders it.
 
 ## Hard rules

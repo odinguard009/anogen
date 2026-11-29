@@ -1,3 +1,5 @@
+# (Writing a chapter with any AI: read engine/WRITER-GUIDE.md first.)
+
 # Running Anogen with another AI (owner's order 2026-11-25)
 
 The repo is self-contained: instructions (AGENTS.md), settings (engine/models.json, AGENTS.md LOCKED SETTINGS), state (ops/engine.json, story/), scripts (tools/, Python 3 standard library only). Any AI that can do the following can run it exactly as Claude does.

@@ -522,4 +522,10 @@
 - words: 2172
 - scores: tension 3, surprise 4, emotion 4, battle_clarity 8, voice 4, freshness 4
 - notes: flag shadow step; win called luck; Kell writes one more
+- quota_note:
+
+### 2026-11-29 06:50 UTC (13:50 WIB) - tulis bab berikutnya - chapter 62 - ok
+- words: 2067
+- scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 5, freshness 4
+- notes: Lysette POV; replay gap; crossed-out step; mother asks for notes
 - quota_note: 

@@ -107,7 +107,8 @@ def plain_check(num, body):
         linked = re.search(rf"\b{first}(?: [A-Z][a-z]+)* {last}\b", body)
         if not linked:
             found.append(f"plain: surname '{last}' is never linked to '{first}' in this chapter: write '{first} {last}' once")
-    # Readability grade (Flesch-Kincaid, approximate). For a low-level learner target, grade 6 is the ceiling.
+    # Readability grade (Flesch-Kincaid, approximate): a GUIDE only. A hard grade-6 ceiling pushed writers to chop sentences.
+    soft = []
     def _syllables(w):
         w = w.lower().strip(".,;:!?\"'()-")
         if not w:
@@ -122,9 +123,8 @@ def plain_check(num, body):
     if _words and _sents:
         _syll = sum(_syllables(w) for w in _words)
         _grade = 0.39 * (len(_words) / len(_sents)) + 11.8 * (_syll / len(_words)) - 15.59
-        if _grade > 6:
-            msg = f"plain: reading grade {_grade:.1f} is above 6 (low-level learner target): shorten sentences and use commoner words"
-            found.append(msg)
+        if _grade > 8:
+            soft.append(f"plain: reading grade {_grade:.1f} is high (guide only, owner order 2026-11-29): use commoner words; never fix it by cutting sentences")
     run = best = 0
     for para in body.split("\n\n"):
         if para.lstrip().startswith('"') and para.count('"') == 2 and len(para.split()) < 14:
@@ -133,7 +133,7 @@ def plain_check(num, body):
             run = 0
     if best >= 8:
         found.append(f"plain: a run of {best} bare short dialogue lines with no action or narration (max 7): show who speaks and what is meant")
-    return (found, []) if num <= 50 else ([], found)
+    return (soft + found, []) if num <= 50 else (soft, found)
 
 
 

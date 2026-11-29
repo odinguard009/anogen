@@ -96,9 +96,31 @@ def scan_models(path):
     return out
 
 
+def lock_problems(root):
+    """Style lock (locked setting 23): the style pack and the writer guide must match engine/style-lock.sha256."""
+    import hashlib
+    lock = root / "engine" / "style-lock.sha256"
+    if not lock.exists():
+        return []
+    out = []
+    for line in lock.read_text(encoding='utf-8').splitlines():
+        line = line.strip()
+        if not line or line.startswith('#'):
+            continue
+        digest, _, rel = line.partition('  ')
+        f = root / rel.strip()
+        if not f.is_file():
+            out.append(f"ERROR style lock: {rel.strip()} is missing")
+            continue
+        actual = hashlib.sha256(f.read_text(encoding='utf-8').replace(chr(13) + chr(10), chr(10)).encode('utf-8')).hexdigest()
+        if actual != digest:
+            out.append(f"ERROR style lock: {rel.strip()} changed without the owner's order (locked setting 23)")
+    return out
+
+
 def run(root):
     root = Path(root)
-    problems = []
+    problems = lock_problems(root)
     p = root / "engine" / "models.json"
     if p.exists():
         problems += scan_models(p)

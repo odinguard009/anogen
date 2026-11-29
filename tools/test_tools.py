@@ -1131,6 +1131,23 @@ def main():
     assert "23. STYLE PACK" in _ag, "AGENTS.md locked setting 23 must stay"
     print("  ok style pack lock")
 
+    # style lock: tampering with the locked files is detected; the reading-grade guard is never an ERROR
+    import policy_check as _pc, tempfile as _tf3, hashlib as _hl
+    _r = Path(_tf3.mkdtemp()); (_r / "engine").mkdir()
+    (_r / "a.md").write_text("locked text", encoding="utf-8")
+    (_r / "engine" / "style-lock.sha256").write_text(_hl.sha256(b"locked text").hexdigest() + "  a.md" + chr(10), encoding="utf-8")
+    assert _pc.lock_problems(_r) == [], "unchanged locked file passes"
+    (_r / "a.md").write_text("changed text", encoding="utf-8")
+    assert any("style lock" in x for x in _pc.lock_problems(_r)), "changed locked file is an ERROR"
+    assert not _pc.lock_problems(Path(_tf3.mkdtemp())), "no lock file = no check"
+    _hard = ("Notwithstanding considerable administrative complications, the extraordinarily sophisticated organisation " * 6 + "ended.")
+    _w, _e = _cc.plain_check(60, _hard)
+    assert not any("reading grade" in x for x in _e), "reading grade is never an ERROR"
+    print("  ok style lock tamper check and soft grade")
+    assert not [x for x in _pc.run(TOOLS.parent) if "style lock" in x], "the real repo style lock matches"
+    print("  ok real style lock matches")
+
+
 
 
     print("\nALL TESTS PASSED")

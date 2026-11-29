@@ -23,3 +23,6 @@ Eden tried to keep a seventh day of not sleeping while Rowan and Felix used spoo
 
 ## Ch 8 - The workshop stamp
 In the unlit Undercroft workshop Eden and Vesk traced grey dust from a Form 13-B stamped requisition. An Ember saboteur ran for the door but Gorrath's tower shield stopped him and Mirelle's [Sile] pinned his sleeve; Eden took his note and left him alive for the Justiciar Seal. Upstairs, Vice-headmaster Strent graded by moonlight and hummed four notes of Eden's mother's song. Eden stopped on the stair for one verse. Hook: Strent's hand has no bandage, while the saboteur's left hand did.
+
+## Ch 9 - A pile of paper
+Ysolde made Eden rewrite Form 13-B four times with "unknown" in the creature box. The king asked if he was eating and got "technically," then said Eden's mother used the same word. Ysolde kept an unopened envelope in the safe behind a white stag painting and approved Lysette shadowing Eden off campus. The new target was an Ember cell in a lower-city dye-house, with a note to watch the boy with the light. Hook: the king changed the note so Eden would know someone was watching Rowan.

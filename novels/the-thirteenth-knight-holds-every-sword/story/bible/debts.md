@@ -13,3 +13,5 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] Who taught Eden the shield (Okoru: "a dead woman") | planted: ch 6 | due: ch 39-46
 - [open] The black card "Remember Thornmere" (page forty of the grammar book) | planted: ch 7 | due: ch 8-16
 - [open] The doctor who wrote "roofs" (Lysette will find him) | planted: ch 7 | due: ch 14-22
+- [open] Who paid Corran (grey dust thief) | planted: ch 8 | due: ch 12-18
+- [open] Strent knows the lullaby and "Thornmere" | planted: ch 8 | due: ch 16-30 (Strent is the Tailor, reveal 185)

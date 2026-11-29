@@ -1,11 +1,12 @@
 # State (restart 2026-11-29)
 
-## Now (after ch 7, Mon 9 Nov)
-- Eden Wren (18), rank 8. Has a Committee warrant: to explain the medical note ("roofs") at four. Lysette wants the doctor's name. Eden does not know it (he remembers mint).
-- A black card with a dark red flower: "Remember Thornmere." Hidden at page forty in the Spell grammar book.
-- A thin man in grey gave the card. A young man with no badge watched and wrote in a notebook.
-- Felix suspects the man in grey. He will tell Lysette.
-- Rowan wants to be friends and offers bread. Clara's flowers grow under her bench.
+## Now (after ch 8, night of Mon 9 Nov)
+- Eden Wren (18). He pinned a thief, Corran, in a black gap at the workshop door. Felix holds the passage and does not trust the vice-headmaster.
+- Corran has grey stains on his boots and fingers. He says "somebody who pays better than the school" sent him. He will be taken to the Committee.
+- Stenn's signature on the delivery note is dated last week (Stenn died eleven months ago).
+- Vice-headmaster Halvard Strent: kind, tired, grades by moonlight, hums the lullaby Eden's mother sang. He knows the name Thornmere.
+- Eden has never told anyone that his mother sang.
+- The card "Remember Thornmere" is at page forty of the grammar book. The warrant hearing with Lysette is at four.
 
 ## Next
-- Ch 8: the Undercroft workshops at night. A saboteur Ember comes back for the grey dust. Strent grades by moonlight and hums the lullaby.
+- Ch 9: monthly debrief at the palace with Ysolde. Form 13-B comedy. The king asks if Eden eats. Ysolde gives Eden an old sealed envelope: "Orders you haven't earned."

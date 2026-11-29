@@ -29,3 +29,7 @@ hook: reveal | open: Who signed for Stenn? | Why does Rowan's light match the Li
 ## Ch 7 - The Medical Note
 Rowan sits on Eden's feet in the library and says he wants to be a friend. Lysette sends a warrant: Eden must explain his medical note, which only says "roofs". Lysette swears she will find the doctor. Felix tells Eden not to keep cards from strangers. In the lunch queue a thin man in grey gives Eden a black card with a dark red pressed flower: "Remember Thornmere." Eden hides it in his Spell grammar book at page forty. A young man with no badge watches and writes in his notebook.
 hook: threat | open: Who is the man in grey? | Who is the watching young man? | What is Thornmere?
+
+## Ch 8 - Moonlight
+The workshop under the old rooms has no lamps. Eden finds jars of grey dust and a delivery note signed "T. Stenn", dated last week. A student-thief named Corran takes three jars; Eden pins his sleeve in a thin black gap at the door frame, and Felix holds the passage. Vice-headmaster Halvard Strent arrives in moonlight, says lamps give him a headache, and hums a lullaby. Eden stops with one foot on the stair for the length of the verse. Strent says: "That is a Thornmere name... Your mother must have sung that to you too."
+hook: question | open: Who paid Corran? | Is Strent the one who signed for Stenn? | How does Strent know the lullaby?

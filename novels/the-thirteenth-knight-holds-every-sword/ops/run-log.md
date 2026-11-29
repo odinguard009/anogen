@@ -684,4 +684,10 @@
 - words: 2176
 - scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 5, freshness 4
 - notes: Lysette lets Rowan go; empty page carried into the room
+- quota_note:
+
+### 2026-11-29 07:33 UTC (14:33 WIB) - tulis bab berikutnya - chapter 86 - ok
+- words: 2247
+- scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 4, freshness 4
+- notes: parade begins; false Vigil cheered; first cart stops at third corner
 - quota_note: 

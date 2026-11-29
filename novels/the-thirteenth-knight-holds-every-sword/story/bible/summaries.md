@@ -33,3 +33,7 @@ hook: threat | open: Who is the man in grey? | Who is the watching young man? | 
 ## Ch 8 - Moonlight
 The workshop under the old rooms has no lamps. Eden finds jars of grey dust and a delivery note signed "T. Stenn", dated last week. A student-thief named Corran takes three jars; Eden pins his sleeve in a thin black gap at the door frame, and Felix holds the passage. Vice-headmaster Halvard Strent arrives in moonlight, says lamps give him a headache, and hums a lullaby. Eden stops with one foot on the stair for the length of the verse. Strent says: "That is a Thornmere name... Your mother must have sung that to you too."
 hook: question | open: Who paid Corran? | Is Strent the one who signed for Stenn? | How does Strent know the lullaby?
+
+## Ch 9 - The Debrief
+Eden reports to Ysolde Lisle at the palace. She makes him sign Form 13-B for a construct that is "not technically a Veil". She asks about Rowan Tallis's circled name and about Strent. Eden says he has nothing to report, and she asks for one page on Strent. King Theodric IV, ill and kind, asks if Eden eats, and says he dreams of boys on the Wall. Ysolde gives Eden a sealed envelope: "orders you haven't earned." She warns: the boy with the light, and an Ember cell that asks about one name.
+hook: threat | open: What is in the sealed envelope? | Which name are the Embers asking about? | What will Eden write about Strent?

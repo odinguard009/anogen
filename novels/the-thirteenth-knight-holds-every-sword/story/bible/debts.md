@@ -15,3 +15,6 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] The doctor who wrote "roofs" (Lysette will find him) | planted: ch 7 | due: ch 14-22
 - [open] Who paid Corran (grey dust thief) | planted: ch 8 | due: ch 12-18
 - [open] Strent knows the lullaby and "Thornmere" | planted: ch 8 | due: ch 16-30 (Strent is the Tailor, reveal 185)
+- [open] Sealed envelope from Ysolde ("orders you haven't earned") | planted: ch 9 | due: ch 30-40
+- [open] "Watch the boy with the light" (Ember cell question about one name) | planted: ch 9 | due: ch 20-30
+- [open] Strent one-page report (Ysolde asked) | planted: ch 9 | due: ch 10-12

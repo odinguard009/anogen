@@ -38,4 +38,9 @@
 ### 2026-11-29 14:29 UTC (21:29 WIB) - tulis bab berikutnya - chapter 8 - ok
 - words: 2026
 - scores: tension 4, surprise 4, emotion 4, battle_clarity 4, voice 4, freshness 4
+- quota_note:
+
+### 2026-11-29 14:30 UTC (21:30 WIB) - tulis bab berikutnya - chapter 9 - ok
+- words: 2022
+- scores: tension 4, surprise 4, emotion 4, battle_clarity 4, voice 4, freshness 4
 - quota_note: 

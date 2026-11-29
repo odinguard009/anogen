@@ -32,3 +32,6 @@ Lysette Hollen did Committee rounds and read her mother's letter about House Hol
 
 ## Ch 11 - The graded run
 Lance Nine, a group of five students, ran the Undercroft maze and placed third in eleven minutes forty with all five names out. Eden read the oiled wall shadows and let Lysette call the turns. Felix's [Nera] bow and his shadow panther showed the thin wall, and his gauge filled in quiet before he spoke the turn. A man in a staff coat watched Rowan from the gallery and wrote two lines. Hook: Lysette records the watcher and says Eden is better at telling her things before she asks.
+
+## Ch 12 - Perrin
+Felix told Eden his middle name was Perrin and that his father had ordered him to befriend Eden and learn what he was, but that he had stayed by choice. Eden said his own middle name was a promise to the dead and could not be spoken, and gave Felix bread instead. Lysette brought two lunches and wrote it all down, and Seraphine said Lysette was in love with Eden. Hook: a fresh notch on the hay-store padlock, written twice-underlined by Lysette.

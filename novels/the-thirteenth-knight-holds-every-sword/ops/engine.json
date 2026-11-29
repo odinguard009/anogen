@@ -5,7 +5,7 @@
       "end": 50,
       "name": "The Rooftop",
       "max": 50,
-      "status": "writing"
+      "status": "complete"
     },
     "2": {
       "start": 51,
@@ -24,8 +24,8 @@
     "status": "done",
     "stop_reason": "arc 1 fully written"
   },
-  "critic_through": 40,
-  "audit_through": 0,
+  "critic_through": 50,
+  "audit_through": 50,
   "reviewed": {
     "1": "f9457d4f94b26dd4",
     "2": "ac0b2a6b63a0bf22",
@@ -66,7 +66,17 @@
     "37": "8bbf8c0b84df5b1a",
     "38": "d0563a06f30169e5",
     "39": "b9592d4e1fee861a",
-    "40": "3af149e2c228f84c"
+    "40": "3af149e2c228f84c",
+    "41": "0f6664f2a801c262",
+    "42": "e899a4df57524ac4",
+    "43": "a543ec424814bfd3",
+    "44": "e062539f94da3430",
+    "45": "1b1750e6ab30a96d",
+    "46": "da6b5b40849fd219",
+    "47": "8933dd1e82223fc2",
+    "48": "28ea905f5b8d5aa8",
+    "49": "e77c5fa10dbb0087",
+    "50": "cdddcc9ddd3d80f5"
   },
   "hold": {
     "active": false,

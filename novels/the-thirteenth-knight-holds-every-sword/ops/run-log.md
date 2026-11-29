@@ -440,3 +440,10 @@
 - First-use check: [Osk] (44), [Ithe] and [Wyl] (46), [Thessa] (47), [Grask] (48), [Lampwick] (49) all have on-page look/body/effect/limit and plain first-use sentences. No new label promised in ch50.
 - AUDIT (merged into critic): debt and outline-label checks pass; archiving of summaries 1-40 already recorded; repeated A1 word-floor proposal not raised again. No rule gap found this arc.
 - Changes made: canon-keeper summaries for 41-50 added (verify had flagged them). No chapter body changed after this review. Known limit: same session wrote and judged; scripts plus cold read, not an independent reviewer.
+
+
+### Arc 1 release - 2026-11-29
+- arc-complete 1; build_epub.py --arc 1 built cumulative EPUB chapters 1-50; release_epub.py 1 published it.
+- Release URL: https://github.com/odinguard009/anogen/releases/tag/arc-1
+- Asset: ~/Novel Output\arc-1.epub
+- Verified by release_epub.py (gh release view returned the URL); downloadable as a GitHub Release asset.

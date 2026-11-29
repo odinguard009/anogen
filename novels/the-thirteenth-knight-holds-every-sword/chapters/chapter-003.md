@@ -44,7 +44,7 @@ Eden counted four voices and one mouth, and the mouth was half a beat late each 
 
 The Veil stood. Its shadow stayed flat on the floor for half a beat, then lifted in ribbons behind it. It ran at Eden with the copper bar.
 
-Eden drew the black lance from the case on his back. **Exa** was matte black and a little longer than his arm, with an iron ring at the end, and it was cold even through his glove. He tapped the ring once. The lance opened sideways into a tall flat shield with the point above the top edge and the ring standing out on the front. It was not round. It covered his chest and his left leg, and it was only as strong as his arm and his breath.
+Eden drew the black lance from the case on his back. **[Exa]** was matte black and a little longer than his arm, with an iron ring at the end, and it was cold even through his glove. He tapped the ring once. The lance opened sideways into a tall flat shield with the point above the top edge and the ring standing out on the front. It was not round. It covered his chest and his left leg, and it was only as strong as his arm and his breath.
 
 The copper bar hit the shield and stopped. The ring caught the bar and steered it down. The Veil pulled back, and Eden felt the jar in his wrist. A slow heavy blow would have pushed him over. This was only a bar.
 
@@ -66,7 +66,7 @@ He stepped forward. The black plates made no sound on the stone. The air pressed
 
 The Veil threw the copper bar aside and came at him with both hands. One grey hand went for the slit in his helm. Eden put the tall shield between them, and the grey fingers hit iron, and the ring caught the wrist. He turned his front foot and let the force pass where he had stood. Then he drew Inead from under his arm.
 
-Inead was a sword of gold light made solid, with a plain grey grip. It gave off a low gold light and rang one clear note when it left the sheath. The light was honest. The Veil's skin went flat grey for one breath, and its eyes went grey with it, and the grey body underneath showed in the gold. That was the tell. One breath, then the eyes would look normal again. Eden cut once through the core before the breath ended.
+**[Inead]** was a sword of gold light made solid, with a plain grey grip. It gave off a low gold light and rang one clear note when it left the sheath. The light was honest. The Veil's skin went flat grey for one breath, and its eyes went grey with it, and the grey body underneath showed in the gold. That was the tell. One breath, then the eyes would look normal again. Eden cut once through the core before the breath ended.
 
 The thing fell to grey dust on the switchboard floor. The last voice stopped while the grey dust was still moving.
 

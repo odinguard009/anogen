@@ -10,7 +10,7 @@ A student died on the Long Stair at six in the morning, and by eight the Committ
 
 Okoru put his one hand on the door frame. "A replay needs stillness. Half the school is on that stair."
 
-"I cleared it." Lysette took a small white stone from her pocket and set it on the newel post at the foot of the stairs. "Witness."
+"I cleared it." Lysette took a small white stone from her pocket and set it on the newel post at the foot of the stairs. "**[Witness]**."
 
 The stone gave off pale light, and the light stood in the air above the post in thin layers, and Eden could see the stair as it had been four hours earlier. A man in a dark coat walked up the steps with a lamp in his hand, and his shadow stayed flat on the stone while he moved. Then a second figure came out of the lamp-house door, and the two figures stood together for six seconds, and the second one opened a black opening in the wall beside the lamp-house and went into it. The replay thinned and stopped.
 

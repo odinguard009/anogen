@@ -800,3 +800,10 @@
 - Release URL: https://github.com/odinguard009/anogen/releases/tag/arc-2
 - Asset: ~/Novel Output\arc-2.epub
 - Verified by release_epub.py (gh release view returned the URL); downloadable as a GitHub Release asset.
+
+
+### Full review of chapters 1-100 and fixes - 2026-11-29 (critic role, same session)
+- validate.py 1-100 found 16 ERRORs and 2 WARNINGs: duplicate summaries for ch1-12 (active file still held copies already archived), outline label promises [Exa], [Inead], [Witness], [Citation] missing from ch3, 13, 45, and unknown capital names Founders/The.
+- Fixed: removed the 12 duplicate active summaries (archive copies retained); ch3 now uses **[Exa]** and **[Inead]** at first use; ch13 uses **[Witness]** in dialogue; ch45 now has a plain first use of **[Citation]** with its look, range and cost; four stray capital The typos corrected; Founders added to canon_names.txt.
+- Engine tool audit: test_tools.py golden fixture State/Debts/Secrets rebuild had a pre-existing failure. Root cause: ctx_compare read the cache AFTER the incremental pack overwrote it, and Windows CRLF in fixture memory files created phantom blank lines. Fixed ctx_compare (snapshot cache before pack B, normalize fixture files with newline=\n, decode pack bytes without universal-newline translation) and made context_pack.apply_diff tolerate blank lines inside hunks. Golden fixture and all its subchecks now PASS.
+- validate.py 1-100 now has 0 ERRORs and 0 WARNINGs once the fixed files are committed. No chapter body changed after this review except the seven named above; those need rereview before any further writing.

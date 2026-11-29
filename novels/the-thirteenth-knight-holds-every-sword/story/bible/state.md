@@ -1,11 +1,11 @@
-# State (after ch 91, Sun 14 Jun, morning, Eden POV)
+# State (after ch 92, Sun 14 Jun, evening, Ysolde POV)
 
 ## Now
-- Physician: the grey under the seam is living flesh; the vein moves; the blade is drawn back and wrapped. He wrote "bad graft" on two forms and will remember it every night.
-- Ledger page twelve: Volkhovar account three, second payment (21 April, duplicate): "graft stock, Lanternhouse lower yard. Two hundred. For the cellars." Signed A. Kell by the hand of R. Hale (a clerk who died last autumn). Witnessed H. Stenn (drill master, deceased).
-- Ysolde knows. She told them not to write it down until she says where to put it.
-- Kell is in Halberg's private rooms, drinking Halberg's wine.
-- Lysette's list: THE HUSH IS IN THE FLESH. THE NAME IS WREN.
+- The council heard Volkhovar's ledger line. Halberg claimed the firm became Volkhovar's partner "this morning" and demanded the full war budget tonight.
+- Ysolde knows Halberg's name appears in the peace fund and in the war party's relief requisition; she has not yet told the Seal.
+- The king asked Ysolde to bring him the second envelope tonight. She agreed.
+- Halberg wants Ysolde in his office at ten tomorrow with copies of every page.
+- Kell is still free; he is in Halberg's rooms.
 
 ## Next
-- Ch 92 (Sun 14 to Mon 15 Jun): Ysolde reads the ledger to the council. Halberg uses it to demand the war budget. The Compact is exposed; Kell is still free. The king asks Ysolde for the second envelope.
+- Ch 93 (Mon 15 to Tue 16 Jun): the public blame. Every paper says the Vigil saved the parade and caused the fear. Eden stays rank eight and says nothing in public. The Seal's emergency powers are written out. Hook: the Seal's powers are written out.

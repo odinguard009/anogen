@@ -242,4 +242,10 @@
 - words: 2000
 - scores: tension 3, surprise 3, emotion 4, battle_clarity -, voice 4, freshness 4
 - notes: locket; Black Thirteen rumour; decides to go
+- quota_note:
+
+### 2026-11-29 02:52 UTC (09:52 WIB) - tulis bab berikutnya - chapter 22 - ok
+- words: 2000
+- scores: tension 4, surprise 4, emotion 3, battle_clarity 8, voice 4, freshness 4
+- notes: Mott and Draught first uses; children saved; Crown has hall
 - quota_note: 

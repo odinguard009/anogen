@@ -847,4 +847,10 @@
 - words: 2100
 - scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 4, freshness 4
 - notes: poison and name in two piles; physician leaves grey unwritten; name spreads through school
+- quota_note:
+
+### 2026-11-29 10:02 UTC (17:02 WIB) - tulis bab berikutnya - chapter 107 - ok
+- words: 2368
+- scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 5, freshness 4
+- notes: Rowan's blood in a handbill; Okoru on name and payment; Valerius reads the printer's mark
 - quota_note: 

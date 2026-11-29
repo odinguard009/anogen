@@ -841,4 +841,10 @@
 - words: 2479
 - scores: tension 3, surprise 4, emotion 4, battle_clarity 8, voice 4, freshness 4
 - notes: delegate poisoned; Veil-rescue rule; Corentin memory; card names Thirteenth
+- quota_note:
+
+### 2026-11-29 09:59 UTC (16:59 WIB) - tulis bab berikutnya - chapter 106 - ok
+- words: 2100
+- scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 4, freshness 4
+- notes: poison and name in two piles; physician leaves grey unwritten; name spreads through school
 - quota_note: 

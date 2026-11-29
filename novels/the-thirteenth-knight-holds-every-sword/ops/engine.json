@@ -12,17 +12,17 @@
       "end": 100,
       "name": "Lanterns and Ledgers",
       "max": 50,
-      "status": "planned"
+      "status": "writing"
     }
   },
   "batch": {
     "mode": "arc",
     "target": 0,
-    "arc": 1,
+    "arc": 2,
     "max": 50,
-    "start_chapter": 1,
-    "status": "done",
-    "stop_reason": "arc 1 fully written"
+    "start_chapter": 51,
+    "status": "running",
+    "stop_reason": ""
   },
   "critic_through": 50,
   "audit_through": 50,

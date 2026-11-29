@@ -1,4 +1,4 @@
-# Arc roadmap, part 1 (arcs 1-4, ch 1-200; arcs 5-7 in arcs-1b.md). ALL DATES: bible/calendar.md (wins). POV: close third person (profile.md STYLE V3). Each arc: question, enemy, beats, tactics, win (how he earns it), cost, growth.
+# Arc roadmap, part 1 (arcs 1-4, ch 1-200; arcs 5-7 in arcs-1b.md). ALL DATES: bible/calendar.md (wins). POV: close third person (profile.md story/style/style-pack.md). Each arc: question, enemy, beats, tactics, win (how he earns it), cost, growth.
 Victory rule: Eden is overpowered and the reader trusts he will win. Tension comes from the path (what he must reveal, who he must protect, which rule he must keep) and the price, never from fake last-second rescues. He prepares, plans and strains; wins look hard-earned.
 
 ## Arc 1 The Rooftop (1-50) school + terror. Year 5 autumn and Winter Rotation, 2 Nov PR 112 to 1 Feb PR 113.

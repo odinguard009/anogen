@@ -1,3 +1,5 @@
+> NOTE (2026-11-29): this is the approved CANON record (people, places, powers, plot). Any item about prose style, sentence length, language level or chapter length is VOID: story/style/style-pack.md and engine/locked-settings.md win.
+
 # Proposals: keputusan untuk dikonfirmasi Odin (revisi 5: 850 bab, tiga pasangan, komedi, dewa, armor, titan)
 
 > UPDATE 2026-11-29: owner orders total now 600-1000; current plan 835 chapters, 18 arcs with variable lengths (25-50). Heaven Gate split into Arc 9 (401-425) and Arc 10 (426-450), so old arcs 10-17 are +1. Epilogue arc trimmed to 801-835; weddings 828/830/832, epilogue 835. The historical numbers below keep their original form; series.md wins.

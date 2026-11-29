@@ -52,7 +52,7 @@ He did it in the dark, in the corridor, with his feet set and his breath slow. E
 
 The shadow at his feet deepened for one beat, and then the armor was on him.
 
-It covered the whole of him at once. There was one flash of colour, and one hard sound like a bell struck once, and then he was armored from the boots to the helm. The black plate was cold and close and light. A faint gold line ran along each seam and round the edge of the helm, thin as a thread of wire. A narrow slit cut the helm for the eyes, and across the front, where a face should be, a single white thread ran from brow to chin.
+It covered the whole of him at once. There was one flash of colour, and one hard sound like a bell struck once, and then he was armored from the boots to the helm. The gold seams glowed faintly in the dark. The lamp above the corridor leaned toward him. The light seemed to step back. The black plate was cold and close and light. A faint gold line ran along each seam and round the edge of the helm, thin as a thread of wire. A narrow slit cut the helm for the eyes, and across the front, where a face should be, a single white thread ran from brow to chin.
 
 He stood up straight. The plates did not creak. They were so light that he almost forgot they were on.
 
@@ -68,7 +68,7 @@ It was a lance at first, black and narrow, with an iron ring at the far end. The
 
 The lance opened.
 
-It unfolded like a fan, or like a gate swinging wide. A flat black shield rose out of the shaft. It was tall, taller than his head, and the top point stood above the edge. A raised iron ring sat on the front of it, at the height of his heart.
+It unfolded like a fan, or like a gate swinging wide. A flat black shield rose out of the shaft. Its face was dark, faintly grained with gold. A thin gold ring spun once round its rim, then went still. It was tall, taller than his head, and the top point stood above the edge. A raised iron ring sat on the front of it, at the height of his heart.
 
 Eden held the shield in front of him. It was steady. It did not shake in his hands, because it was not heavy in the way that a normal shield was heavy. It was heavy only where he needed it.
 

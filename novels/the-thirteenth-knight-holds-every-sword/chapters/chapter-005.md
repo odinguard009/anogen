@@ -2,7 +2,7 @@
 
 The Undercroft was a maze of old stone rooms under the school. It smelled of damp and oil. The lamps hung low on iron hooks, and every few steps a passage turned, so a student could not see far ahead.
 
-Okoru had set the drill up himself. Five students stood at the south gate with their practice weapons. Eden was one of them. Felix Ashgrove stood beside him, with a short sword in one hand and a cup of water in the other.
+Okoru had set the drill up himself. Five students stood at the south gate with their practice weapons. Eden was one of them. Felix Ashgrove stood beside him, with a practice rifle slung across his back and a cup of water in one hand.
 
 "The drill is simple," Okoru said. He stood on a stone step above them, with his one hand resting on his pinned sleeve. "Four passages meet in a round room. One construct stands in the room. You find the centre, you hit the construct until its light goes out. Three minutes. Nobody dies."
 
@@ -86,7 +86,7 @@ He ran for the west passage. It was long and twisty. He could not see the room f
 
 Her guns were firing again. The construct's blade rang on the stone. There was a long scrape, and then another sharp shot.
 
-Eden reached the crossing. He turned left, then right, the way the maze wanted him to go. Rowan and Clara were coming from the west side. He saw them through a gap in the wall. Rowan had his spear. Clara had her hands up, glowing faintly green.
+Eden reached the crossing. He turned left, then right, the way the maze wanted him to go. Rowan and Clara were coming from the west side. He saw them through a gap in the wall. Rowan had his riot shield up. Clara had her hands up, glowing faintly green.
 
 "Wren!" Rowan shouted. "We cannot get through!"
 
@@ -150,7 +150,7 @@ The construct folded onto the stone, all four arms loose, and lay still.
 
 * * *
 
-Rowan came through the west arch at a run. His spear was held across his body, and his face was red and bright with worry.
+Rowan came through the west arch at a run. His shield was held across his body, and his face was red and bright with worry.
 
 "Lysette!" he shouted. "Are you cut?"
 
@@ -170,7 +170,7 @@ Clara came in behind him. She did not run. She walked straight to Lysette and lo
 
 "It is not all right," said Lysette. But she let Clara take one of her hands in both of hers, and she did not pull away.
 
-Rowan stood in the middle of the room, looking from one to the other. He did not say anything clever. He only put his spear down on the stone and sat beside it, heavily, with his big hands on his knees.
+Rowan stood in the middle of the room, looking from one to the other. He did not say anything clever. He only put his baton down on the stone and sat beside his shield, heavily, with his big hands on his knees.
 
 "I thought you were in trouble," he said. "I did not know what to do."
 

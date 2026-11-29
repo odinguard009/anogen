@@ -128,7 +128,7 @@ She sat still at the table, with the black book open in front of her, and she tr
 
 Somewhere in between, Rowan had gone out of her head entirely.
 
-She had spent all of last spring watching him. She had watched him laugh at the lunch table, and carry his spear across the yard, and give his bread away to the younger students without thinking. She had watched him look at Clara as if the sun had come up in her hair. She had been so sure, all that time, that what she felt was a kind of loss.
+She had spent all of last spring watching him. She had watched him laugh at the lunch table, and carry his shield across the yard, and give his bread away to the younger students without thinking. She had watched him look at Clara as if the sun had come up in her hair. She had been so sure, all that time, that what she felt was a kind of loss.
 
 Now she sat in the Committee room and could not find the loss at all.
 

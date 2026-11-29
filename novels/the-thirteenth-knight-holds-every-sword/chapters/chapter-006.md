@@ -22,7 +22,7 @@ Clara said nothing. She folded her hands and looked at the floor.
 
 Okoru did not smile. He looked at the board, and then at the group, one by one. He looked at Eden longest.
 
-"On paper," he said, "this is the strongest mix in the year. A front fighter. A heavy spear. A healer. A quiet scout. And a sword that thinks."
+"On paper," he said, "this is the strongest mix in the year. A front fighter with a shield. A heavy baton. A healer. A quiet scout with a rifle. And a sword that thinks."
 
 "Who is the sword?" Rowan asked loudly.
 

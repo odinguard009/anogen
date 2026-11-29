@@ -2,7 +2,7 @@
 
 The dream came back that night, but it was different.
 
-Eden was in the long grey hall again. The Tutor stood at a black board with a piece of chalk. He did not turn around. He never turned around. He wrote a number, then rubbed it out with his sleeve.
+Eden was in the long grey hall again. The Tutor stood at a black board with a piece of chalk. He wore black armor from crown to boots, plain plate with no face, and a thin white thread where a face should be. He did not turn around. He never turned around. He wrote a number, then rubbed it out with his sleeve.
 
 "Again," the Tutor said.
 

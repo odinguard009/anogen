@@ -64,7 +64,7 @@ The room laughed. Okoru did not.
 
 Eden stood at the edge of the floor. He was not surprised when Okoru said his name, and the pairing was read out: Wren against Rowan Tallis.
 
-Rowan came across the floor with a long practice spear over his shoulder. He grinned. He had sweat on his forehead already, and it was not yet ten in the morning.
+Rowan came across the floor with a round riot shield on one arm and a short steel baton in his other hand. The shield's thick glass rim caught the light, and a gold sun was sealed under the glass in its centre. He grinned. He had sweat on his forehead already, and it was not yet ten in the morning.
 
 "Wren!" he said. "We get to fight. Do not be afraid. I will go slowly."
 
@@ -72,17 +72,17 @@ Rowan came across the floor with a long practice spear over his shoulder. He gri
 
 "Exactly," said Rowan. "That is why I am so good."
 
-He lifted the spear and held it out. It was heavy wood with an iron tip, and it was a real weapon, not a toy. Eden took his own practice blade from the rack and turned to face him.
+He tapped the glass rim of the shield with the baton, and it rang like a bell. It was a real kit, not a toy. The glass was thick enough to stop a knife, and the steel was heavy. Eden took his own practice blade from the rack and turned to face him.
 
 Okoru's voice came across the hall. "Begin."
 
-Rowan came in with the spear.
+Rowan came in with the shield first.
 
-It was not a clever attack. It was a big, honest push from the shoulder, straight at Eden's chest. Eden did not try to be clever back. He turned his blade across his body and let the spear hit the flat of it. The shock went up his arm and into his shoulder.
+It was not a clever attack. It was a big, honest shove with the shield, straight at Eden's chest. Eden did not try to be clever back. He turned his blade across his body and let the shield hit the flat of it. The shock went up his arm and into his shoulder.
 
 He did not move his feet. He did not need to.
 
-Rowan pushed again, and again, a big cheerful rhythm, and each time Eden met the spear and turned it aside. He did not strike. He only blocked. He could hear Rowan laughing under his breath, the way a boy laughs when he is having a good time.
+Rowan pushed again, and again, a big cheerful rhythm, and each time Eden met the shield and turned it aside. He did not strike. He only blocked. He could hear Rowan laughing under his breath, the way a boy laughs when he is having a good time.
 
 "You are not attacking!" Rowan said.
 
@@ -92,9 +92,9 @@ Rowan pushed again, and again, a big cheerful rhythm, and each time Eden met the
 
 "You are doing it well."
 
-Rowan laughed so hard he almost dropped the spear.
+Rowan laughed so hard he almost dropped the baton.
 
-Eden liked Rowan's laugh. It was loud and easy, and it did not ask anything from him. He did not say so. He only kept his blade up and let the spear hit it again.
+Eden liked Rowan's laugh. It was loud and easy, and it did not ask anything from him. He did not say so. He only kept his blade up and let the shield hit it again.
 
 It was a good way to spend two minutes. Nobody was hurt, and nobody had to be clever.
 
@@ -106,21 +106,21 @@ Eden watched them over Rowan's shoulder. He could not look away for long, becaus
 
 Lysette had two short black guns in her hands. They were **[Rill]**, the old kind, with pale grips and a small notch cut into the left grip. The barrels were no longer than her forearm. Each one was loaded with a fat, dark slug.
 
-Seraphine had a rapier. It was thin and quick, and it caught the light when she moved.
+Seraphine had a compact black submachine gun, **[Liss]**, with a red thread wound round its grip. It was small and quick, and the thread caught the light when she moved.
 
-Lysette fired. The sound was flat and hard, and it made the bars of light shake in the windows. Seraphine was not where the slug went. She had already moved, and her blade came forward in a long, clean line.
+Lysette fired. The sound was flat and hard, and it made the bars of light shake in the windows. Seraphine was not where the slug went. She had already moved, and her gun came up in a quick burst of three.
 
 Lysette had to step back to draw her second gun. That was the problem with short guns. You had to make room to use them.
 
-The rapier closed the room in one stride.
+Seraphine closed the room in one stride, the gun held up at Lysette's collar.
 
-Eden saw it happen. He saw Lysette's face go tight and her shoulders go sharp, and he saw the point of the rapier stop an inch from her collar. Seraphine laughed. Lysette did not.
+Eden saw it happen. He saw Lysette's face go tight and her shoulders go sharp, and he saw the black muzzle stop an inch from her collar. Seraphine laughed. Lysette did not.
 
 "Stop," said Okoru, from the centre of the floor. "Both of you. Better. Lysette, the second gun again. Seraphine, you were slow to finish. Do it again."
 
 They did it again.
 
-Eden turned back to Rowan. The spear came at him, honest and heavy. He turned it aside.
+Eden turned back to Rowan. The shield came at him, honest and heavy. He turned it aside.
 
 * * *
 
@@ -128,9 +128,9 @@ The bout ended with a whistle.
 
 Eden lowered his blade. Rowan wiped his face with his sleeve and grinned. Then a third pair came onto the floor, and Okoru walked between the lines, and the sound of wood and iron filled the hall again.
 
-Lysette was standing near the wall. She had the two short guns holstered at her hips. Her coat was off, and her white shirt was damp at the shoulder.
+Lysette was standing near the wall. She had the two short guns in the holsters sewn inside her coat. Her coat was off, and her white shirt was damp at the shoulder.
 
-A spear tip had caught her there, in the second round, when Okoru had called for a change of partners. It was a small mark. It was a red line under the cloth, just above the collarbone.
+A practice baton had caught her there, in the second round, when Okoru had called for a change of partners. It was a small mark. It was a red line under the cloth, just above the collarbone.
 
 She was not holding it. She was not making a sound.
 
@@ -138,11 +138,11 @@ Eden looked at her shoulder for two seconds.
 
 His body reported it. The stomach went cold. The breath went out of him once, short and sharp. He noted all of it, the way he noted the number of steps to a door, and then he put it aside, because it was only data.
 
-He had not known the spear would hit her. He had not moved in time. He noted that too.
+He had not known the baton would hit her. He had not moved in time. He noted that too.
 
 Lysette looked up. She saw him watching. She did not look away.
 
-"You did not react," she said. Her voice was low, so the others could not hear. "The spear went into my shoulder, and you stood there and counted."
+"You did not react," she said. Her voice was low, so the others could not hear. "The baton went into my shoulder, and you stood there and counted."
 
 "I counted two seconds."
 
@@ -176,9 +176,9 @@ Lysette had her coat back on. She had buttoned it to the throat, over the should
 
 "No," said Lysette.
 
-"It is only a spear."
+"It is only a baton."
 
-"I know it is only a spear." Lysette drank from the cup. "I do not need a favour from the Dawn Boy's friend."
+"I know it is only a baton." Lysette drank from the cup. "I do not need a favour from the Dawn Boy's friend."
 
 Clara did not get angry. She only nodded, the way she nodded at everything, as if she already knew what was going to happen next. She looked at the stone floor under her feet.
 

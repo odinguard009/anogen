@@ -58,7 +58,7 @@ Lance One, the group ahead of them, went first. They moved like a machine. Brand
 
 Lance Nine, the group of five, went fourth.
 
-They went through the first arch in a clumsy knot. Rowan was in front with his spear held high. Clara came behind him, and Felix behind her, and Lysette in the middle with her guns drawn but her eyes on the paper in her hand.
+They went through the first arch in a clumsy knot. Rowan was in front with his riot shield held high. Clara came behind him, and Felix behind her, and Lysette in the middle with her guns drawn but her eyes on the paper in her hand.
 
 Eden walked at the back. He did not look at the walls. He looked at the lamps.
 
@@ -92,7 +92,7 @@ They went.
 
 The lamp went out as they reached the second room.
 
-It went out with a soft pop, and the dark dropped over the group like a cloth. For a moment nobody could see anything. Then Rowan's spear tip caught the faint light from the skylight, and the grey glint of it gave them a line of sight.
+It went out with a soft pop, and the dark dropped over the group like a cloth. For a moment nobody could see anything. Then the glass rim of Rowan's shield caught the faint light from the skylight, and the grey glint of it gave them a line of sight.
 
 "Hold," said Lysette.
 
@@ -116,15 +116,15 @@ Two drill figures stood at the end of the passage, in the next room. They were t
 
 Rowan crossed the line first.
 
-The first figure swung. Rowan put his spear across his body and took the blow on the shaft. The iron rang. He grunted, but he held his ground, and the second figure came round from the side.
+The first figure swung. Rowan put his shield across his body and took the blow on the glass. The iron rang. He grunted, but he held his ground, and the second figure came round from the side.
 
 "Left!" shouted Lysette. "Clara!"
 
-Clara was already moving. She stepped in beside Rowan and put her hand on his shoulder, and the green light flowed out of her fingers into his arm, and his grip on the spear tightened. He pushed. The figure rocked back on its heels.
+Clara was already moving. She stepped in beside Rowan and put her hand on his shoulder. The green light flowed out of her fingers into his arm. His grip on the baton tightened. He pushed. The figure rocked back on its heels.
 
 Lysette fired. One of her **[Rill]** guns, two slugs, into the joint of the arm that had swung at Rowan. The joint cracked. The arm hung loose.
 
-Felix went under the second figure's swing. He moved like a shadow, low and quick, and his short sword slid into the gap at the knee. The figure stumbled. It did not fall. But it turned away from Lysette, and that was enough.
+Felix went under the second figure's swing. He moved like a shadow, low and quick. His rifle barrel was pressed close to the knee, and one shot went into the gap. The figure stumbled. It did not fall. But it turned away from Lysette, and that was enough.
 
 Eden stood at the edge of the room. He did not step in. He had been told to be mediocre. He watched the figures and the lamp shadows, and he waited until the first figure's chest was turned toward the wall.
 
@@ -132,7 +132,7 @@ Then he moved, once, and his shield was not in his hand. He only put his palm on
 
 Lysette saw the wide swing. She said nothing about it. She fired again.
 
-The second figure fell with a crash. The first one stood with a loose arm and a cracked chest plate, and then Rowan drove his spear into the gap where the plate had split, and the figure sagged and went still.
+The second figure fell with a crash. The first one stood with a loose arm and a cracked chest plate, and then Rowan drove his baton into the gap where the plate had split, and the figure sagged and went still.
 
 "Clock," said Lysette, breathing hard.
 
@@ -168,7 +168,7 @@ Then somebody did.
 
 A man in a grey staff coat stood at the rail, just for a moment. He was looking down at the gate, at the crowd of students, and at one student in particular. He had a dark hat pulled low, and his face was in shadow, but Eden could see the angle of his head. It was turned toward Rowan.
 
-Rowan was at the water tap, laughing, with his spear on the ground and Clara's arm through his.
+Rowan was at the water tap, laughing, with his shield on the ground and Clara's arm through his.
 
 The man at the rail did not move. He watched the boy with the bright laugh. Then he lifted one hand, very slowly, and touched the brim of his hat.
 

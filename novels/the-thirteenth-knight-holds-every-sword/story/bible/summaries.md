@@ -179,3 +179,30 @@ The Seal's emergency powers are signed with thirty-one words and a four-word pen
 
 ## Ch 95 - The yes
 Lysette writes yes in the small box and leaves the larger box empty; her mother takes the envelope without asking what is under the book. She decides to tell the task force what she saw and not whose it was and carries the empty page toward the autumn. Hook: a name kept out of every box by two people in the same hall.
+
+## Ch 101 - The honor guard
+Year 6 begins with the circle posted as honor guard and the board still at rank eight. The Concord programme arrives with six weeks on it and an unlabelled crate beside the Committee table. Hook: Volkhovar is listed first.
+
+## Ch 102 - The stables
+Okoru walks the west hall twice with empty hands and Eden notes a bracket under the east window. Vesk smells a foreign hand in the palace stables. A valet asks after a rank; the guard list is posted with Eden at the back hall. Hook: a case with a brass corner that nobody signed for.
+
+## Ch 103 - The seating chart
+The Duke's letter leaves a gap where a sentence about Liora was removed; Ysolde's note puts Volkhovar opposite the Argentine seat. Lysette's finger stays on that line for four breaths and a second slip says seated. Hook: a chart arranged before anyone takes a chair.
+
+## Ch 104 - The delegation
+Four carriages arrive. Belozerov reads Valerius like a ledger; Theodora asks for a list of heretics before tea; an unlisted valet carries a brass-cornered case. Merrow knew the word before it was spoken. Hook: a case in a room nobody was told to guard.
+
+## Ch 105 - The cup
+A delegate dies by poison with a card naming the Thirteenth beside him. Eden learns the Veil-rescue rule from the dying man and knows he severed Corentin; he takes the grey-seamed servant into the tray's shadow unseen. Hook: the card says a name that was not in the room until a clerk wrote it.
+
+## Ch 106 - Two piles
+Ysolde files the poison and the name in separate piles so they never touch. The physician learns to leave the grey out of his report and the name spreads through the school by boys who repeat a story. Hook: two deaths in two offices and a boy who said nothing.
+
+## Ch 107 - The handbill
+A paid handbill prints Rowan's Lirenne blood larger than any other word. Rowan stops asking questions; Clara stands two feet closer without touching him; Lysette records the name without writing who paid. Okoru teaches a boy the difference between a name and a payment. Hook: a printer's mark on the back that no boy turns over.
+
+## Ch 108 - Willing
+A man in grey offers Rowan a house with a long table and a courtyard. Rowan asks who paid for the handbill and refuses; the man writes willing on a card. Valerius keeps the refusal out of his father's sheet. Hook: a house remembered by a refusal nobody filed.
+
+## Ch 109 - The first sitting
+The Concord opens with thirteen chairs a side and a gap at the far end. Eden counts four doors, two shutters and one lit bracket under the east window; the usher's keys make a sound Lysette writes down twice; Felix hears a servant stop at the back wall. Hook: a shut rear door and an empty seat waiting for a name no one in the room says.

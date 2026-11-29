@@ -14,7 +14,7 @@ Eden turned the paper so the stamp caught the light. The ink was fresh, and the 
 
 The Undercroft had been built before the school above it, and its passages ran under three streets, and the stone held the cold of all of them. Students thought of it as a place for drills and punishment, and Eden had spent four years learning which passages carried sound and which did not. The east passage carried nothing, which was why the workshop door had been chosen, and why nobody had heard the sack hit the floor.
 
-The Undercroft workshop had no lamps. Moonlight came through a high slit and lay on the floor in one thin bar, and the benches stood in rows with their tools locked away. Grey grey dust marked the floor in four places, and the marks led toward a door in the east wall. Eden knelt and touched the floor with one finger. The grey dust was cold and very fine, and it stuck to his glove.
+The Undercroft workshop had no lamps. Moonlight came through a high slit and lay on the floor in one thin bar, and the benches stood in rows with their tools locked away. Grey dust marked the floor in four places, and the marks led toward a door in the east wall. Eden knelt and touched the floor with one finger. The grey dust was cold and very fine, and it stuck to his glove.
 
 "Somebody carried the core this way," he said.
 

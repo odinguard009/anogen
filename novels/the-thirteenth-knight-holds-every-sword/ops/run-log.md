@@ -866,3 +866,7 @@
 - scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 4, freshness 4
 - notes: first sitting; empty chair; usher's keys; shut rear door; Feliz hears a servant stop
 - quota_note: 
+
+
+### Broken-text cleanup - 2026-11-29
+- User flagged a broken chapter. Full scan of chapters 1-109 found duplicated words: Grey grey (ch8), He he / She she (ch35, 36), the the (ch97), had had held (ch100), had had it (ch82), they had had (ch99), plus excess blank lines in 42 files. All cleaned; check_chapter --strict OK on every touched chapter.

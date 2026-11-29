@@ -1,3 +1,5 @@
 # Debts (open promises; new draft after the 2026-11-29 reset)
 
 Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as `[paid ch N]`. No open debt may lack a due number. Add a line here in the same commit as the chapter that plants it.
+- [open] Lysette keeps Eden's handkerchief (silver feather) "to wash it" | planted: ch 1 | due: ch 10-24
+- [open] The flowers and the dream go quiet near Lysette | planted: ch 1 | due: ch 20-30

@@ -5,7 +5,7 @@
       "end": 50,
       "name": "The Rooftop",
       "max": 50,
-      "status": "planned"
+      "status": "writing"
     },
     "2": {
       "start": 51,
@@ -23,12 +23,12 @@
     }
   },
   "batch": {
-    "mode": "none",
+    "mode": "arc",
     "target": 0,
-    "arc": null,
+    "arc": 1,
     "max": null,
-    "start_chapter": null,
-    "status": "idle",
+    "start_chapter": 1,
+    "status": "running",
     "stop_reason": ""
   },
   "critic_through": 0,

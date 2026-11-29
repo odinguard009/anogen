@@ -59,7 +59,7 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] Eden's grey tick on PR 110 page four: he cannot remember making it or the cadet's face | planted: ch 37 | due: ch 40-50
 - [open] The black cross near the iron hook on the frost-line map (page seven of PR 110 file) | planted: ch 37 | due: ch 40-50
 - [open] What Corentin Hollen did; who removed him from the Wall roll (Seal order, held a week) | planted: ch 38 | due: ch 40-50
-- [open] Felix's unfinished bell story: he promised to finish it next Saturday | planted: ch 38 | due: ch 42-43 (extended: the Saturday fire is 23 Jan, ch 43)
+- [paid ch 43] Felix's unfinished bell story (finished at the Saturday fire)
 - [open] The Mawgate: the old road under the east fence where Eden poured oil; how far it runs | planted: ch 39 | due: ch 41-46
 - [open] Who is Mirelle (she watches Eden's oil line and says 'Good') | planted: ch 39 | due: ch 42-50
 - [open] The one-armed man buried by the south gate who tied the bells with threads (Okoru's story) | planted: ch 39 | due: ch 50
@@ -71,3 +71,6 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] The grey mark under the red-eared conscript's skin (where the grey sat) | planted: ch 41 | due: ch 44-52
 - [open] Where Eden really goes at night (Lysette asked for the roof; he said the roof) | planted: ch 42 | due: ch 44-50
 - [open] Gorrath's thirteen voices (how the trick works, who it protects) | planted: ch 42 | due: ch 44-50
+
+- [open] The groundskeeper's shadow does not move with his breath (the Veil tell; Eden saw it at the fire) | planted: ch 43 | due: ch 44-46
+- [open] Felix checked the oil lines on the east fence and said nothing | planted: ch 43 | due: ch 46-50

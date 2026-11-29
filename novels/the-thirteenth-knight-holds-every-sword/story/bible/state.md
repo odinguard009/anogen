@@ -1,12 +1,13 @@
-# State (after ch 118, mid-December, Eden POV)
+# State (after ch 119, start of the holiday, Eden POV)
 
 ## Now
-- The Concord sits at Solmarch; the islands' delegate is due back mid-month.
-- Three of the Duke Argentine's twelve cups have a grey line under the glaze. The bill names the war party's chancery (Halberg's office) and is sealed by A. Kell, observer.
-- The Duke has drunk from them every morning since the first week. Greta has drunk from her own cup from home. The Duke now knows, and has said so to Eden. He has not yet said it to the table.
-- The merchant says the bill always goes to the office on the palace steps, and that the cork question belongs to the house.
-- Felix holds a warm silver disc (ch 99) and has a notebook of counts.
-- The Seal's officer and the steward are not told.
+- The first sitting of the Concord closed. The delegates went home with the Inquisitor's version: the Vigil is "of uncertain origin and questionable conduct" but useful as a symbol of order. Theodora will tell the Seal "what you have not said" and the Seal will write it down.
+- Ysolde's inquiry pile went to the Seal and was called a rumour; the war pile was voted in full. The third pile (with the Duke's note) is in her drawer.
+- The Duke will send the hound-cup to a man in the capital who knows stone. He credits Greta for the cup on the left.
+- The circle is back in the capital for the last weeks of term. Okoru went back earlier.
+- Lysette is on the capital platform; she has not looked at Rowan all term and turned away from him at the station.
+- Rowan asked Clara why. Clara told him to ask Eden.
+- Felix keeps the silver disc in his coat. Seraphine has four lines in her red notebook.
 
 ## Next
-- Ch 119 (Mon 15 to Fri 19 Dec): the first sitting ends. Delegates go home with a false account of who protects them. The circle returns to school for the last weeks. Hook: Rowan asks why Lysette has not looked at him all term (reversal). Check the outline line for ch 119.
+- Ch 120 (the outline puts it on Sat 15 Nov PR 113 in error; see ops/decisions.md): the exhibition duel with Han Shuzhen of Qianlu before the whole school; Eden holds rank eight. Re-date it to late December in the school ring (before the break ends) and check the outline line first.

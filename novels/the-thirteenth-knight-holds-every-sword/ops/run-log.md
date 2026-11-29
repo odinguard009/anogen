@@ -371,3 +371,9 @@
 - Battle clarity self-score: ch 32 = 8/10 (Choir silence, hand signs, [Tavu] knot and witness); ch 34 = 8/10 (cistern shadow and [Dawnbreak]); ch 36 = 8/10 (mirror light, grey eyes, witness veteran). No fail below 8. Other chapters '-'.
 - First-use check: Ward-plate/mana-lock, [Tavu], [Dawnbreak], [Switcheroo] all have on-page look/body/effect/limit and ledger entries. Seed/Warrant hints placed without an early Full Form.
 - No changes made. Known limit: same session wrote and judged; scripts plus cold text read, not an independent reviewer.
+
+### 2026-11-29 05:57 UTC (12:57 WIB) - tulis bab berikutnya - chapter 41 - ok
+- words: 2138
+- scores: tension 4, surprise 4, emotion 3, battle_clarity -, voice 4, freshness 4
+- notes: Mawgate print; warded gloves; reading blank
+- quota_note: 

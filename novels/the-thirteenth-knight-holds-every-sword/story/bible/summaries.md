@@ -81,3 +81,7 @@ hook: question | open: Who will Lysette take to the dance? | How did Eden know w
 ## Ch 20 - The War Council
 Valerius, in his own point of view, attends the war council. The map shows the Hush front bending round Verandel. A minister mentions a rumoured "Void Host" in the city. The king says there is no host "not one that we have been told about." Count Merrow, Valerius's old chess mentor, says to be patient and to worry about the dance instead. Valerius finds Eden's name on the dance guest list with "Escort: to be decided." He asks which hall the lanterns hang in. Merrow glances at the Wall, and says "the east hall, I believe." Valerius writes "lanterns" under Eden's name.
 hook: threat | open: Why did Merrow look at the Wall? | What is the Void Host? | Who wrote "Escort: to be decided"?
+
+## Ch 21 - The Locket
+Monday of invitation week. Seraphine asks Eden to the Ball "as a joke, mostly" and he says no. The Committee page marks his escort "to be decided". Lysette writes Seraphine up for a crooked collar and writes "unknown" for the reason. Two second-year boys ask Lysette and she refuses them. On the roof at night Lysette says she has no partner. She shows a closed silver locket she wears once a year, and tells how her brother came home from court and could not dance. She decides to go to the Ball "to prove I do not care." Eden: "You do care."
+hook: reversal | open: What is in the locket? | Who will Lysette go with? | Why is Eden's escort still undecided?

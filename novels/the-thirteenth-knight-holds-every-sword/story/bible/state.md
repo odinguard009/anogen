@@ -10,3 +10,7 @@
 
 ## Next
 - Ch 21 (Mon 7 Dec): Seraphine invites Eden "as a joke, mostly". Lysette writes Seraphine up for a crooked collar. On the roof Lysette admits she has no partner. The silver locket appears for the first time.
+
+## Chapter 21 (done, Mon 7 Dec)
+- Lysette is going to the Ball "to prove I do not care". She has the closed silver locket. Her brother once could not dance at the Ball.
+- Eden's escort is "to be decided" (the Committee's list). Seraphine asked him as a joke. Felix owes Seraphine a bun.

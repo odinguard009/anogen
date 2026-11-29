@@ -20,3 +20,6 @@ Okoru formed Lance Nine, a group of five students, and had each member say their
 
 ## Ch 7 - The nap record
 Eden tried to keep a seventh day of not sleeping while Rowan and Felix used spoons to catch him, and Lysette wrote warrants for all of it. In the lunch line a Cinder slipped him a black card with a pressed grey flower and the words Remember Thornmere, and a man in grey watched him keep it and wrote in a count book before leaving by the east door. Felix said the Cinders had marked him. Hook: Lysette adds a line to his notebook about the man in grey, and Eden writes one word: watched.
+
+## Ch 8 - The workshop stamp
+In the unlit Undercroft workshop Eden and Vesk traced grey dust from a Form 13-B stamped requisition. An Ember saboteur ran for the door but Gorrath's tower shield stopped him and Mirelle's [Sile] pinned his sleeve; Eden took his note and left him alive for the Justiciar Seal. Upstairs, Vice-headmaster Strent graded by moonlight and hummed four notes of Eden's mother's song. Eden stopped on the stair for one verse. Hook: Strent's hand has no bandage, while the saboteur's left hand did.

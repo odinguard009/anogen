@@ -144,4 +144,10 @@
 - words: 2000
 - scores: tension 2, surprise 3, emotion 2, battle_clarity -, voice 4, freshness 4
 - notes: comic day; black card and watcher planted
+- quota_note:
+
+### 2026-11-29 00:28 UTC (07:28 WIB) - tulis bab berikutnya - chapter 8 - ok
+- words: 2001
+- scores: tension 3, surprise 4, emotion 3, battle_clarity -, voice 4, freshness 4
+- notes: Sile first use; Strent lullaby and bandage plant
 - quota_note: 

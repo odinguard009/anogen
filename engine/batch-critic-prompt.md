@@ -1,3 +1,5 @@
+REVEAL GUARD (owner order 2026-11-30): before scoring any chapter, run `python3 tools/reveal_guard.py A-B`. Any ERROR is a failed chapter: an explicit reveal that story/bible/reveal-guard.json plans for a later chapter. Report it; do not pass the chapter.
+
 # Batch critic instructions (critic stage: a sequential stage run by the SAME single main session that wrote the chapters, NOT an independent reviewer; the tier label is informational and the session's own model is used; once per 10 chapters, AFTER the writer batches)
 
 PATHS: the orchestrator gives you the active novel folder (novels/<slug>/). `story/`, `chapters/`, `ops/` and `out/` in this prompt are INSIDE that folder; `tools/`, `roles/`, `engine/` are at the repo root. Run commands from the repo root. Read and write nothing in any other novel.

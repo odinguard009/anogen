@@ -97,3 +97,9 @@
 - calendar.md says the Concord sits 12 Oct to 20 Nov. Arc 3 text moved sitting one to 27 Oct (ch 101, ch 109). Ch 117-119 run the sittings into December; the outline's ch 119 says the first sitting ends mid-December.
 - Decision: the king's council extended the Concord after the poisonings (ch 111 onward). The Concord now ends about 19 December; arc 3 closes in December as the STATUS line says. Calendar.md should be updated by the owner if this is not wanted.
 - Outline lines ch 120-122 carry November dates (15-17 Nov PR 113) that come before ch 119 (December). Those lines are misdated. When the writer reaches them, the date is moved to after the sittings close (late December, school exhibition before the Christmas break), and this entry is updated.
+
+## 2026-11-30 Reveal ladder repair and re-release (owner order)
+- System fixed first: story/bible/reveal-guard.json, tools/reveal_guard.py (case-insensitive, paragraph level), validate.py runs it, writer and critic prompts require it. Grandfathered list emptied after the revision.
+- Revised chapters (explicit early reveals removed, hints kept): 58 (letter signed "A friend of your house"; "the Duke sent socks"), 91 ("The grey is not dead"), 92 (no "Hush in the flesh"; "dealings with a northern house"), 103 (the Duke's letter no longer calls himself father; "a man I once knew"; "the Duke" instead of "your father"), 106/107/108 (Rowan's blood is only "the north roll" and a Seal list; the birth and mother's name are only hinted), 115 (Liora's craft and her death no longer name the Vault or the gate).
+- Re-released: arc-1 (ch 4 and 10 lake hint, earlier this session), arc-2 (ch 58, 91, 92). Cumulative EPUB chapters-1-120 rebuilt. Arc 3 is not complete, so it has no release yet.
+- Summaries and debts that named the revealed facts were updated to the same wording.

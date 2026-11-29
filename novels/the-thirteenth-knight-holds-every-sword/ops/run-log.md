@@ -266,4 +266,10 @@
 - words: 2015
 - scores: tension 4, surprise 4, emotion 3, battle_clarity 8, voice 4, freshness 4
 - notes: Lintel first use; aura walk; Ilsabet spared; Lysette saw light
+- quota_note:
+
+### 2026-11-29 03:28 UTC (10:28 WIB) - tulis bab berikutnya - chapter 26 - ok
+- words: 2000
+- scores: tension 3, surprise 4, emotion 5, battle_clarity -, voice 5, freshness 5
+- notes: roof dance; washed handkerchief; no dream
 - quota_note: 

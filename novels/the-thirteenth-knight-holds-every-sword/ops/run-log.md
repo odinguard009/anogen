@@ -651,3 +651,10 @@
 - words: 2110
 - scores: tension 3, surprise 4, emotion 5, battle_clarity -, voice 4, freshness 3
 - quota_note: 
+
+### 2026-11-30 - critic pass chapters 101-110 (self-review by the same session; NOT independent)
+- Scope: chapters 101-110 written this session and checked by check_chapter --strict, singleton-word scan (no glitches found), doubled-word scan (none).
+- Fixes during drafting: ch 101 date and name trims; ch 102 names and triads; ch 103 "very" trims, June/July/Friday removed from body text; ch 104 six words line now exactly six ("There are none in my house."); ch 105 battle sentences shortened to ~14 words, Corentin beat rewritten (Eden did cut the rope on the Vigil's order, PR 110); ch 106 split long paragraph, days of the week removed; ch 107 triads and "very" trimmed; ch 108 paragraph split.
+- Scores (1-10, honest for a self-review): plain_reading 6 (chapters lean on similes and gesture beats; some long sentences); battle_clarity 7 for ch 105 (card present, action clear), 6 for ch 102 (no fight).
+- Canon risks to check: Anna Lirenne (Rowan's mother's name, ch 108) is new; ch 110 implies Lysette may have sewn Thessa's gold thread in the south (outline payoff, not yet confirmed in text); ch 109 Ishani of Saravant.
+- Date conflict resolved in ops/decisions.md (Concord sitting one on 27 October, calendar wins).

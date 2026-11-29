@@ -1,11 +1,12 @@
-# State (after ch 94, Wed 17 Jun, night, Eden POV)
+# State (after ch 95, Thu 18 Jun, evening, Lysette POV)
 
 ## Now
-- The king signed the emergency powers on Wednesday morning. The war budget passed that afternoon.
-- Lysette is named to the Task Force (starts Monday). Her mother will be there.
-- The peace party's conference at Solmarch (old hall by the river, first week of next month). Kell is an observer. Halberg's letter asks for "the cadet E. Wren, to guard the delegation."
-- Okoru: choose the back door (river wall); take Lysette to count the men at the back.
-- Ysolde: three doors at Solmarch, two on the Seal's plans. Eden has drawn three squares; the third is empty.
+- Lysette wrote her mother a letter that says yes (task force starts at nine on the first morning, north room of the lodge). She will bring the book.
+- Eden's report is plain and true; Lysette wrote beneath it: "Thank you, Wren. That is enough for the Seal. It is not enough for me."
+- The drawer in the Committee room holds the old letter, the invitation, the washed handkerchief, the brass device, and the black book. Locked.
+- The peace notice: Madam Volkhovar arrives on the twenty-ninth under Halberg's protection; the delegation at Solmarch on the second of the next month, requesting one cadet of the Vigil at the door. "Yes." in Kell's hand in pencil.
+- A faint ghost of a third door pressed into the notice's back.
+- Felix will stand on the hall steps and call the names of the men who come through the river gate.
 
 ## Next
-- Ch 95 (Thu 18 Jun): Lysette POV. She writes her mother a yes. Eden writes a report with no feeling words. Both put the unwritten things in the same place. Hook: the Concord's first delegate is announced.
+- Ch 96 (Fri 19 to Sat 20 Jun): a letter from Solmarch arrives at the school. Eden keeps the number of the fine (or the letter's date) with the other numbers. Hook: the letter asks for the Vigil's reply.

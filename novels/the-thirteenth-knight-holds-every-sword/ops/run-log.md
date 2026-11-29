@@ -419,3 +419,20 @@
 - words: 2051
 - scores: tension 3, surprise 4, emotion 3, battle_clarity 7, voice 4, freshness 3
 - quota_note: 
+
+### critic pass chapters 61-70 - 2026-11-30 - orchestrator inline (same session as the writer; NOT an independent reader)
+- Method: check_chapter --strict on all ten (OK), counts of 'very' and sentences over 25 words, name budget, rule-of-three chains; each chapter checked against its outline line and the state file.
+- Honest scores (1-5 for tension, surprise, emotion, voice, freshness; battle /10; plain /10):
+  - ch 61 battle 7: fight card in the flag-shadow; the Harrod bout clear. Plain 6: 9 sentences over 25 words.
+  - ch 62 plain 6: Lysette's Witness replay and the lodge; the gap in the light is clear.
+  - ch 63 battle 8: [Injunction] walls, the finger's width is clear. Plain 6.
+  - ch 64 plain 6: Rowan/Clara quarrel; Clara's green light is a new small use of her power, stated plainly.
+  - ch 65 plain 6: the crack closed in the barrel's shadow; the card is clear.
+  - ch 66 plain 6: the lodge interview and the chapel roof man; the sniper is left open.
+  - ch 67 plain 6: the final; Valerius's public rematch; the parade route.
+  - ch 68 plain 5: the ledgers are numbers-heavy; the reader must hold many sums. Honest weak point.
+  - ch 69 plain 6: the plan; some long dialogue.
+  - ch 70 battle 8: fight card and beats all visible; [Doorstep] first use described (edge, black gap, crates). Plain 6.
+- FINDING: sentence length is still above the target in most chapters (5-14 sentences over 25 words). The checker does not flag this; the critic score does. Owner decision: rewrite pass or accept.
+- FINDING: the plain-reading score is 5-6 across chapters 61-70; the engine threshold is 8. Same owner decision as arc 1.
+- Open threads: the sniper on the chapel roof (ch 66), Entrant 13 withdrawn (ch 59-60), who wrote One more (ch 65), the Seal man Garrow, the extra men on the quay (ch 69).

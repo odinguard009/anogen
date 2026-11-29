@@ -4,7 +4,7 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [paid ch 26] Lysette keeps Eden's handkerchief (silver feather) "to wash it" | planted: ch 1 | due: ch 30-40 (extended: the handkerchief comes back in the Seal sweep)
 - [open] The flowers and the dream go quiet near Lysette | planted: ch 1 | due: ch 60-100 (rolled)
 - [open] Valerius knows Eden is hiding; Lysette asks "Why does the Prince know him?" | planted: ch 2 | due: ch 60-100 (rolled)
-- [open] The locked door with the silver hairpin (dream) | planted: ch 2 | due: ch 60-70
+- [open] The locked door with the silver hairpin (dream) | planted: ch 2 | due: ch 80-100 (rolled)
 - [open] Who calls Year 5 families in their mothers' voices (Solmarch exchange list; Rowan circled) | planted: ch 3 | due: ch 60-100 (rolled)
 - [open] Okoru watches Eden too long after the arms class | planted: ch 4 | due: ch 60-100 (rolled)
 - [open] The grey dust in the construct core and the oiled north wall | planted: ch 5 | due: ch 60-100 (rolled)

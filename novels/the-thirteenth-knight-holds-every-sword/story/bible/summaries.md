@@ -5,3 +5,7 @@ Append one block per chapter: `## Ch N - Title`, 3-5 sentences (events, reveals,
 ## Ch 1 - The Roof Garden
 Eden wakes on the Observatory roof garden from the endless war dream and hears a girl crying. He holds out his mother's handkerchief, the silver feather in one corner. Lysette Hollen, vice-chair of the Discipline Committee, learns his name and sets him a timetable: "Tomorrow you attend class. I will see to it personally." She keeps the handkerchief "to wash it". Plant: the dream goes quiet near her and white flowers open in November.
 hook: threat | open: Why do the flowers bloom out of season? | Will Eden attend class? | Who is the war dream for?
+
+## Ch 2 - Timetable
+Eden dreams of the Tutor's blank board and a locked door with a silver hairpin in its keyhole. Lysette brings a spare timetable and counts his lost lessons. Brandmeier mocks him at assembly; Eden answers "Yes. I was on the roof." Felix asks "Eaten today?" and Eden says "Technically." Rowan and Clara come off the drill yard; Clara's grass goes green. At the top of the stairs Crown Prince Valerius Aurenmark says "So you have finally stopped hiding." Lysette writes: Why does the Prince know him?
+hook: question | open: Why does the Prince know Eden? | What is behind the locked door? | Why does Lysette keep her black book?

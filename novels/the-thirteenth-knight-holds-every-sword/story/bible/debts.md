@@ -3,3 +3,5 @@
 Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as `[paid ch N]`. No open debt may lack a due number. Add a line here in the same commit as the chapter that plants it.
 - [open] Lysette keeps Eden's handkerchief (silver feather) "to wash it" | planted: ch 1 | due: ch 10-24
 - [open] The flowers and the dream go quiet near Lysette | planted: ch 1 | due: ch 20-30
+- [open] Valerius knows Eden is hiding; Lysette asks "Why does the Prince know him?" | planted: ch 2 | due: ch 14-24
+- [open] The locked door with the silver hairpin (dream) | planted: ch 2 | due: ch 60-70

@@ -1,10 +1,12 @@
 # State (restart 2026-11-29)
 
-## Now (after ch 1)
-- Eden Wren (18), rank 8, Year 5. Hides on the Observatory roof. Attendance 6 of 26.
-- Lysette Hollen, vice-chair of the Discipline Committee, has his handkerchief (silver feather). She wants to wash it and return it.
-- The roof garden is green and white flowers open near Lysette. The dream goes quiet near her.
-- Rowan set a paper lantern on fire at the Committee table, then asked Clara to the Lantern Ball (Saturday, 12 Dec).
+## Now (after ch 2, Tue 3 Nov)
+- Eden Wren (18), rank 8, Year 5, sleeps on the Observatory roof. Attends class now, under Lysette's timetable.
+- Lysette Hollen, vice-chair of the Discipline Committee, keeps a black book of numbers and questions. She has Eden's handkerchief (silver feather).
+- Felix (Eden's friend, "Eaten today?") and Rowan and Clara (the circle, Year 5) know Eden only as a roof boy.
+- Brandmeier mocked Eden in assembly. The room dislikes him.
+- Crown Prince Valerius Aurenmark knows Eden's face. He asked whether he had "stopped hiding".
+- Clara's grass and the white flowers keep opening near the circle.
 
 ## Next
-- Ch 2: Lysette walks him to class (Tue 3 Nov). Felix, Brandmeier, Valerius at the top of the stairs.
+- Ch 3: the first Vigil job at night. The Veil copies voices over the telephone (Solmarch exchange).

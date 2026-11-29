@@ -209,7 +209,8 @@ def main():
             print(f"GATE: arc {k} is '{arc['status']}', not complete. EPUB not built.")
             sys.exit(2)
         name = arc.get("name") or f"Arc {k}"
-        p = build(list(range(arc["start"], arc["end"] + 1)), OUT / f"arc-{k}.epub", f"{title} - {name}", author)
+        # Owner order 2026-11-29: each arc EPUB is cumulative (all chapters from 1 through this arc's end).
+        p = build(list(range(1, arc["end"] + 1)), OUT / f"arc-{k}.epub", f"{title} - {name}", author)
         print("Built", p)
         publish(p)
 

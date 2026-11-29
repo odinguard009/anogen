@@ -106,7 +106,7 @@ Eden watched them over Rowan's shoulder. He could not look away for long, becaus
 
 Lysette had two short black guns in her hands. They were **[Rill]**, the old kind, with pale grips and a small notch cut into the left grip. The barrels were no longer than her forearm. Each one was loaded with a fat, dark slug.
 
-Seraphine had a compact black submachine gun, **[Liss]**, with a red thread wound round its grip. It was small and quick, and the thread caught the light when she moved.
+Seraphine had a compact black submachine gun, **[Liss]**, with a red thread wound round its grip. It had come out of a red lacquered hatbox at her feet, in a swap nobody had seen. It was small and quick, and the thread caught the light when she moved.
 
 Lysette fired. The sound was flat and hard, and it made the bars of light shake in the windows. Seraphine was not where the slug went. She had already moved, and her gun came up in a quick burst of three.
 

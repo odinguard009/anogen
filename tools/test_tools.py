@@ -1148,6 +1148,17 @@ def main():
     assert not [x for x in _pc.run(TOOLS.parent) if "style lock" in x], "the real repo style lock matches"
     print("  ok real style lock matches")
 
+    # hook rotation (locked setting 24)
+    import validate as _v
+    _ok = chr(10).join(['Ch 1 | goal: a | hook: x | htype: threat | pov: eden', 'Ch 2 | goal: a | hook: x | htype: threat | pov: eden', 'Ch 3 | goal: a | hook: x | htype: threat | pov: eden', 'Ch 4 | goal: a | hook: x | htype: reveal | pov: eden'])
+    assert _v.htype_problems(_ok) == [], 'three in a row is allowed'
+    _bad = chr(10).join(['Ch %d | goal: a | hook: x | htype: threat | pov: eden' % i for i in range(1, 5)])
+    assert any('4th hook' in x for x in _v.htype_problems(_bad)), 'four in a row is an ERROR'
+    assert any('not one of' in x for x in _v.htype_problems('Ch 9 | goal: a | hook: x | htype: boom | pov: eden')), 'unknown type is an ERROR'
+    assert _v.htype_problems('Ch 9 | goal: a | hook: x | pov: eden') == [], 'skeleton lines without htype are not checked'
+    print('  ok hook rotation check')
+
+
 
 
 

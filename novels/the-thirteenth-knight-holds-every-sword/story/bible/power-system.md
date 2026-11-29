@@ -1,6 +1,20 @@
 # Power system: the authoritative primer (owner orders 2026-11-25)
 This file wins over powers.md, mana.md, combat-style.md and battle-craft.md where they conflict. Tech: tech.md. Reveals: reveal-ladder.md. The planet-mind secret: mother.md.
 
+## Summary for writers (English; same content as the Indonesian summary below)
+1. Four layers, always in this order: MANA -> AURA -> TENET -> CLASS/JOB.
+2. MANA is fuel, stored in a core behind the breastbone. A Bell measures tank size only, not power or rank.
+3. AURA is an invisible pressure field around a trained knight. It turns away fast, light things (bullets) but not slow, heavy ones (crossbow bolts, axes, cannon shot). It also resists the Hush's panic and cold, and others can feel it. Ordinary people have almost none.
+4. TENET is one unique power per person, born from their deepest belief (Lysette's Witness, Valerius's Verdict). It is not a level.
+5. CLASS/JOB is a role the planet 'reads' when a person registers as a knight candidate. Class = kind of fighter; job = the role they work today. A job names trained skills. It is not a level. Only its owner (and a reader) sees the reading; royal records list only the registered job.
+6. Eden is registered as Black Lancer and White Swordsman (lance Exa, sword Inead). As a Black Knight his reading becomes Void Heir.
+7. Spells (ward, bolt, sigil) are learned mana patterns inside a job's skills. Relics and Raiment are borrowed gear with their own will and price (Tolls). Powers of the gods (Door, Gate, Throne) sit outside the stack.
+8. There is no level table. Fights are decided by matchup, ground, preparation, price and cleverness.
+9. Firearms exist, but a mana field ruins powder and triggers and aura turns bullets away, so knights still matter (see tech.md).
+10. The planet is conscious: Aiwa, mother of all beings including the Ten Gods. The registry is her. This is a big secret, revealed much later.
+11. Every power gets a first-use description (look, use, effect, limit). Signature attacks are written **[Name]** when they happen (max 1-2 per chapter). The peak awakening is UNBIND: rare, costly, not a rank (see section 14).
+12. 'Door' and 'Gate' are only names. Eden's real powers: (a) command of millions of shadow knights (the Sleeping Legion, the Void Emperor's power), (b) summoning any weapon in the Vault (the Dragon's power). See section 15.
+13. Armor is made against the Invaders (the Hush) so the wearer avoids their side effects: poison blood, silence, memory fog, cold. Armor-up is a big Garo-style scene with a time limit (Tolls). See section 16.
 ## Ringkasan untuk Odin
 1. Ada empat lapis, selalu urutannya sama: MANA -> AURA -> TENET -> CLASS/JOB.
 2. MANA = bahan bakar. Disimpan di "inti" di belakang tulang dada. Bell hanya mengukur besar tangki, bukan kekuatan, bukan peringkat.

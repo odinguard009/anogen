@@ -30,6 +30,26 @@ def chapter_numbers():
     return [n for n, _ in chapter_files()]
 
 
+HTYPES = {'question', 'threat', 'reveal', 'reversal'}
+
+
+def htype_problems(text, name='outline'):
+    """Hook-type rule (locked setting 24): htype must be one of four values; no run of 4 same types in a row."""
+    out, prev, run = [], None, 0
+    for line in text.splitlines():
+        m = re.match(r'Ch (\d+) .*?\| htype: (\w+)', line)
+        if not m:
+            prev, run = None, 0
+            continue
+        n, h = int(m.group(1)), m.group(2).lower()
+        if h not in HTYPES:
+            out.append(f'{name}: ch {n} htype {h!r} is not one of {sorted(HTYPES)}')
+        run = run + 1 if h == prev else 1
+        prev = h
+        if run >= 4:
+            out.append(f'{name}: ch {n} is the {run}th hook of type {h!r} in a row (max 3): rotate the hook type')
+    return out
+
 def check(lo, hi):
     R = []  # (level, where, message)
 
@@ -110,6 +130,10 @@ def check(lo, hi):
     for w, c in seen.most_common(12):
         if c >= 3:
             add("WARNING", "names", f"'{w}' appears {c} times in ch {lo}-{hi} but is not in canon_names.txt")
+
+    for f in sorted((STORY / 'outline').glob('arc-*.md')):
+        for msg in htype_problems(read(f), f.name):
+            add('ERROR', 'hooks', msg)
 
     # arc length and novel total policy (owner order 2026-11-29, locked setting 21)
     try:

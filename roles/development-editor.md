@@ -23,3 +23,6 @@ Goals: series arc, arc outlines, twists with early foreshadowing, romance beats,
 
 ## Content limits
 No sexual content, no ecchi, no harem. Pure slow-burn romance.
+
+## Outline lines must be scene-card ready (locked setting 24)
+Every chapter line in story/outline/arc-N.md has: date | goal | conflict | payoff | hook | htype (question, threat, reveal or reversal) | pov | type, plus `card:` for fights. Rotate htype (never the same as the last 3 chapters; no run of 4). Make each hook pay off within 1-2 chapters, keep about three story questions open, put at most 2 new labels and 2 new world terms in one chapter, and size each line for 2000-2500 words at A1-A2 level. A skeleton line (about 60 words, no htype) is not ready: expand it before a batch reaches it.

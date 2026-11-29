@@ -5,3 +5,4 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] The flowers and the dream go quiet near Lysette | planted: ch 1 | due: ch 20-30
 - [open] Valerius knows Eden is hiding; Lysette asks "Why does the Prince know him?" | planted: ch 2 | due: ch 14-24
 - [open] The locked door with the silver hairpin (dream) | planted: ch 2 | due: ch 60-70
+- [open] Who calls Year 5 families in their mothers' voices (Solmarch exchange list; Rowan circled) | planted: ch 3 | due: ch 9-20

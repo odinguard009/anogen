@@ -1,12 +1,11 @@
 # State (restart 2026-11-29)
 
-## Now (after ch 2, Tue 3 Nov)
-- Eden Wren (18), rank 8, Year 5, sleeps on the Observatory roof. Attends class now, under Lysette's timetable.
-- Lysette Hollen, vice-chair of the Discipline Committee, keeps a black book of numbers and questions. She has Eden's handkerchief (silver feather).
-- Felix (Eden's friend, "Eaten today?") and Rowan and Clara (the circle, Year 5) know Eden only as a roof boy.
-- Brandmeier mocked Eden in assembly. The room dislikes him.
-- Crown Prince Valerius Aurenmark knows Eden's face. He asked whether he had "stopped hiding".
-- Clara's grass and the white flowers keep opening near the circle.
+## Now (after ch 3, night of Tue 3 Nov)
+- Eden Wren (18), rank 8. Secret Thirteenth Vigil job done at the Solmarch exchange, Bell Lane.
+- Gear shown on page: [Umra] black armor (helm last), [Exa] tall flat shield (ring opens it), [Inead] gold sword (one note when drawn; shows a Veil's grey body).
+- A Veil copied the night supervisor's voice and called Year 5 families. Rowan Tallis is circled on the list.
+- Ysolde's note: Form 13-B is required for exchange incidents. Eden keeps the note.
+- Lysette has the handkerchief. Valerius knows Eden's face.
 
 ## Next
-- Ch 3: the first Vigil job at night. The Veil copies voices over the telephone (Solmarch exchange).
+- Ch 4: Seraphine teases Eden at lunch. Arms class with Lysette, Rowan, Clara. A stray spear tip hits Lysette's shoulder.

@@ -9,3 +9,7 @@ hook: threat | open: Why do the flowers bloom out of season? | Will Eden attend 
 ## Ch 2 - Timetable
 Eden dreams of the Tutor's blank board and a locked door with a silver hairpin in its keyhole. Lysette brings a spare timetable and counts his lost lessons. Brandmeier mocks him at assembly; Eden answers "Yes. I was on the roof." Felix asks "Eaten today?" and Eden says "Technically." Rowan and Clara come off the drill yard; Clara's grass goes green. At the top of the stairs Crown Prince Valerius Aurenmark says "So you have finally stopped hiding." Lysette writes: Why does the Prince know him?
 hook: question | open: Why does the Prince know Eden? | What is behind the locked door? | Why does Lysette keep her black book?
+
+## Ch 3 - The Night Supervisor
+At night a voice on the bakery telephone says "Your mother rang. Come to the exchange." Eden goes to the Solmarch exchange, hears the chord of the dead in the cables, and armors up in the black [Umra] plates, helm last. He opens the tall flat [Exa] shield and meets a Veil wearing the night supervisor. He makes a black gap in the switchboard shadow, pulls the lamp cord away from the Veil, and cuts it with [Inead]. The dying Veil says "You smell like the bottom of the world." The office list has Year 5 families, with Rowan Tallis circled. Ysolde's note demands Form 13-B.
+hook: reveal | open: Who called the families in their mothers' voices? | Who sent the Veil? | Why was Rowan circled?

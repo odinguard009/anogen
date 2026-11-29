@@ -297,3 +297,10 @@
 - scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 5, freshness 4
 - notes: Duke POV; bandit order; wrong name; helm hour
 - quota_note: 
+
+
+### critic pass ch 21-30 - 2026-11-29 - same session, not independent
+- verify_batch 21-30 OK; check_chapter --strict OK on all ten; prepass warnings only (repeated 5-grams, low dialogue share in quiet chapters, reading grade slightly above 6 in a few) for chapters 1-50.
+- Battle clarity self-score: ch 22 = 8/10 (dye works, soldier disarms, children safe, witness); ch 24 = 8/10 and ch 25 = 8/10 (atrium chandelier shadow and Lintel with forty hostages). No fail below 8. Other chapters '-'.
+- First-use check: [Mott], [Draught], [Knock and Answer], [Lintel], [Garr] all have on-page look/body/effect/limit plus ledger entries. No early reveal.
+- No changes made. Known limit: same session wrote and judged; scripts plus cold text read, not an independent reviewer.

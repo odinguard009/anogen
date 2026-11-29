@@ -1,11 +1,11 @@
 # State (restart 2026-11-29)
 
-## Now (after ch 25, Sat 12 Dec, past midnight)
-- The Atrium is retaken. Forty hostages are alive. Ilsabet Rorke's graft is broken; she is in Seal custody. Hrak, a girl with a knife, was sent home.
-- Eden used [Umra], [Exa] (as [Lintel] overhead) and [Inead] (from the Vault, by name).
-- Valerius saw the armor and the gold blade. Seraphine's hands stopped shaking. Felix saw Eden's shape.
-- Merrow walked out of the Atrium calmly. He did not look at the armor.
-- Lysette watched from the north door: "too much smoke, too little of him."
+## Now (after ch 26, Sun 13 Dec, dawn)
+- Lysette knows Eden was in the Atrium fight (she saw the shape with the shield). He said "No" to "Were you up here the whole time?" She will not ask where.
+- Eden and Lysette danced on the roof without music. Eden smiled for her; she said "There you are."
+- Eden slept without the war dream that night.
+- At dawn Eden found Lysette's grey glove in the apple tree, with the washed handkerchief inside. He kept the glove in his coat. He did not put it back.
+- The Seal has the Ashen Crowns, Ilsabet Rorke, and fourteen Embers. Merrow left quietly.
 
 ## Next
-- Ch 26: back on the roof past midnight. Lysette asks "Were you up here the whole time?" He says "No." Roof dance. Dawn: her gloves on the apple tree, and the washed handkerchief in one.
+- Ch 27: the Seal raid and Lysette's mother's task force (Justiciar Seal, Beatrix Hollen). Lysette is questioned about the roof shape.

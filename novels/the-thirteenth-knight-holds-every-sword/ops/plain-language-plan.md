@@ -1,3 +1,5 @@
+> SUPERSEDED (2026-11-29): this plan is history only. The ONE style source is story/style/style-pack.md (locked setting 23). Do not follow rules in this file.
+
 # Rencana Perbaikan Bahasa, Gaya, dan Konsistensi — Bab 1–50
 
 Tanggal: 28 Nov 2026
@@ -111,7 +113,7 @@ Semua poin sudah diberikan aturan kanoniknya di `consistency-arc1.md`.
 4. **Idiom hanya jika maknanya terlihat.** Kalau perlu diterjemahkan, hapus.
 5. **Satu ide per kalimat dan per giliran bicara.** Rata-rata 9–12 kata tetap dipertahankan, tetapi bukan target utama; yang utama adalah kata yang dimengerti.
 6. **Ulang kata yang sama untuk benda yang sama.** Jangan berganti sinonim agar terdengar sastra.
-7. **Tidak ada padding.** 2000–3000 kata tetap; penggantian kata harus memakai beats nyata.
+7. **Tidak ada padding.** 2000–2500 kata tetap; penggantian kata harus memakai beats nyata.
 8. **Guard diperbarui** (setelah disetujui): batas idiom, daftar kata berat, first-use gloss, dan daftar nama kanonik. Guard lama tidak dihapus.
 
 ## 6. Tahap kerja

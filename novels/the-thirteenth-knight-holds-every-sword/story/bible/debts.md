@@ -35,3 +35,6 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] Who will Lysette take to the dance (Seraphine asked) | planted: ch 19 | due: ch 30-40
 - [open] Valerius wrote "lanterns" under Eden's name; Merrow asked about the east hall | planted: ch 20 | due: ch 24-34
 - [open] "Escort: to be decided" on Eden's dance line (who wrote it) | planted: ch 20 | due: ch 30-40
+- [open] Who gave the wrong Ball night (man in grey staff coat with a hat-brim habit) | planted: ch 23 | due: ch 30-40
+- [open] The silver feather mark inside Eden's gauntlet (mother's mark) | planted: ch 23 | due: ch 30-45
+- [open] The Seal order to take Eden off the Ball | planted: ch 23 | due: ch 24-25

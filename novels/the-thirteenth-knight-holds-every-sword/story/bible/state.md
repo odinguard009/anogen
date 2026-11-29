@@ -19,3 +19,9 @@
 - The Ember cell at the dye-works is broken. The leader escaped by boat. The children are safe with the bakery woman.
 - Vesk (Void Knight, always in black armor) wears [Mott] to fake Embers. He told the cell to move "the stone" before the Ball.
 - The dying Ember: "You're late. The Crown already has the hall." (open question: which Crown).
+
+## Chapter 23 (done, Wed 9 Dec night)
+- Gorrath's voices took the second safehouse. Two Embers were allowed to run, to spread the story that the house was full of voices.
+- The ledger names Rowan Tallis and Seraphine as "guests to collect" on the wrong night. The wrong night came from a man in a grey staff coat who touches his hat brim.
+- Eden has a silver feather mark inside his left gauntlet cuff (his mother's mark, same as the handkerchief feather).
+- The Seal has ordered the Wren boy taken off the Ball.

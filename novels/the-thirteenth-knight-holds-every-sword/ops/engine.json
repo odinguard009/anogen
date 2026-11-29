@@ -28,8 +28,8 @@
     "arc": 1,
     "max": null,
     "start_chapter": 1,
-    "status": "running",
-    "stop_reason": ""
+    "status": "done",
+    "stop_reason": "arc 1 fully written"
   },
   "critic_through": 20,
   "audit_through": 0,

@@ -100,9 +100,7 @@ The voices spoke from the walls at once, in a low, comfortable hum. "You are lat
 
 Eden looked at the two guards on the floor. Their faces were grey. Their eyes were wide and empty, and they did not look at him. They looked at the walls, as if waiting for the voices to say something else.
 
-"Did you hurt them?" asked Eden.
-
-"Who gave you the wrong night?" asked Eden again, more quietly.
+"Who gave you the wrong night?" asked Eden, more quietly.
 
 "A man with a staff coat," said the voices, slowly, as if they were reading it from a page. "Grey, with a dark hat. He touches the brim when he has finished speaking. He does not stay to hear the answer."
 
@@ -111,6 +109,8 @@ Eden looked at the two guards on the floor. Their faces were grey. Their eyes we
 "He had a habit," said Gorrath. "That is all we are allowed to hear. The dead do not carry names into this house. Only habits."
 
 Eden thought about the gallery at the north gate, and the hand lifting to a hat brim, very slowly, in the dark.
+
+"Did you hurt them?" asked Eden, after a while.
 
 "No," said Gorrath, and the voices were gentle. "We are not allowed to hurt the living. We are only allowed to be heard."
 

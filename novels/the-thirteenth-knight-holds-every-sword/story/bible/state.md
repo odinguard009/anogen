@@ -1,10 +1,10 @@
 # State (restart 2026-11-29)
 
-## Now (after ch 45, Tue 26 Jan, Southern Wall, Eden POV)
-- The groundskeeper was a Veil. Lysette's [Citation] found the old wound under his left shoulder blade; Eden's gold light killed him. He fell to grey dust.
-- The old road under the east fence is a Mawgate. It tore open under the camp when the Veil died. Husks and grafted Embers came out in step.
-- The oil fire cut the barracks off from Eden. He stands on the wrong side of the fire.
-- A memory: the court stairs in PR 110. A man with Lysette's eyes lifted an open hand; Eden raised his blade. Eden has not told anyone.
+## Now (after ch 46, Wed 27 Jan, camp burning, Eden POV)
+- Forty people are on the kitchen step. Eden's black opening under the wagon's shadow swallowed the Husks in the north lane.
+- Rowan used [Ithe] and went cold. Clara used [Wyl] to hold him and turned the stones green for one second.
+- Valerius rode in on a black horse with a pale blue pennant and froze the burning gate for one breath. He stared at Eden and rode off.
+- Clara ran into the smoke for the red-eared conscript at the stable door. The first Husk reached them both. Outcome is open.
 
 ## Next
-- Ch 46 (Wed 27 Jan): get the people out of the camp while the Mawgate is open. Husks and Ashen Embers move together. Okoru is cut off. The group is the nearest unit. Eden must cross the fire. Valerius's Lance One arrives late. Keep it plain; [Ithe] is Rowan's gold burst from his baton, and [Wyl] is Clara's green line (use only if the outline needs them).
+- Ch 47 (Wed 27 Jan, night): hold the corridor to the barracks. Eden cannot be in two places; Felix can. Felix uses [Thessa] (the round shield that always returns to his arm). Clara is badly wounded shielding the conscript; she can close the wound and it costs her. Rowan holds beside her. Hook: Felix, holding the relic, sees the feather mark inside it.

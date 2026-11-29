@@ -78,4 +78,6 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] Whose hand mended Thessa's gold thread ('someone I know', the Dragon will not say) | planted: ch 44 | due: ch 52-60
 
 - [open] The Mawgate opened under the camp when the Veil died; the barracks are cut off by the fire | planted: ch 45 | due: ch 46-47
-- [open] The court stairs in PR 110: a man with Lysette's eyes and grey under his skin, Eden's blade, his confirm mark (Lysette does not know) | planted: ch 45 | due: ch 50-58
+- [open] The court stairs in PR 110: a man with Lysette's eyes and grey under his skin, Eden's blade, his confirm mark (Lysette does not know) | planted: ch 45 | due: ch 50-58- [open] Does Clara reach the red-eared conscript at the stable door (the first Husk reached them both) | planted: ch 46 | due: ch 47
+- [open] Rowan went cold after [Ithe]; Clara's [Wyl] held him | planted: ch 46 | due: ch 47-48
+- [open] Valerius on the black horse froze the burning gate and stared at Eden (why, and what he saw) | planted: ch 46 | due: ch 50-58

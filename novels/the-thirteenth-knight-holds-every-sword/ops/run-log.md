@@ -765,4 +765,10 @@
 - words: 2296
 - scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 5, freshness 4
 - notes: list with none; cards filed under other; Okoru's silent drill; Vesk warns of a face
+- quota_note:
+
+### 2026-11-29 08:38 UTC (15:38 WIB) - tulis bab berikutnya - chapter 98 - ok
+- words: 2019
+- scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 5, freshness 4
+- notes: Volkhovar money to two piles; boy named for Solmarch hall
 - quota_note: 

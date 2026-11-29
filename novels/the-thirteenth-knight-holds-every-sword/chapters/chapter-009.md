@@ -198,7 +198,7 @@ Eden looked at the envelope. Then he took it, and his fingers closed around it. 
 
 The guard at the top of the stairs watched her go. He did not look at Eden at all.
 
-Eden did not open the envelope. He walked back down the stairs past the footman, who was still polishing the rail, and past the long window with the roofs. He did not look at the Wall again. He had seen it enough for one day.
+He had not asked what was inside, and he would not ask until Ysolde said he could. It was the only rule he had ever been given that he liked.
 
 Eden put the envelope in his coat, against his chest, where the note from the exchange already was. He could feel the two papers together, one on top of the other, like a pair of stones in a pocket.
 

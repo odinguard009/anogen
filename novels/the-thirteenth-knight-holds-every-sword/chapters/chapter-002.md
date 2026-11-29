@@ -134,7 +134,7 @@ Lysette sat two rows in front of him. She had her black book open. She did not t
 
 * * *
 
-The circle came out of the drill yard at the same time as the first bell.
+The circle came out of the drill yard at the end of the morning.
 
 There were three of them. They were red-faced and wet with sweat. Their practice blades were dull with marks where they had been hit, and each one had a small silver ribbon pinned to the shoulder. The ribbon meant a posting. A real one. A summer on the Wall.
 

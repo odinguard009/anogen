@@ -146,7 +146,7 @@ He noticed it the way he noticed a clock stopping in another room. The banners w
 
 He had not felt the dream go quiet before. He did not know why it had happened now.
 
-Near Lysette's knee, a small white flower opened in the grass. Then another one. Eden saw them and did not say anything. Lysette did not look down. She was too busy holding her face still.
+Near Lysette's knee, the grass grew a deeper green. Eden saw it and did not say anything. Lysette did not look down. She was too busy holding her face still.
 
 "Is this where you come to sleep?" she asked.
 
@@ -194,7 +194,7 @@ She looked at the old brass telescope at the far end of the roof. It was green w
 
 "Somebody always checks," said Lysette. "It is just never the person who should."
 
-Eden did not answer. He looked at the flowers near her knee. They were still open, and they were still white, and they should have been dead for weeks.
+Eden did not answer. He looked at the grass near her knee. It was still green, and in November it should have been brown for weeks.
 
 * * *
 
@@ -212,7 +212,7 @@ She folded it into a neat square and put it inside her coat, against her chest, 
 
 "You did not ask mine until I gave it."
 
-"That is what I mean," she said. "You are the calmest person I have ever met. It is not a compliment."
+"That is what I mean," she said. "You are the least bothered person I have ever met. It is not a compliment."
 
 "I did not think it was."
 
@@ -240,4 +240,4 @@ From the edge of the roof he could see the Wall far to the south. It was a low g
 
 He looked at the grey line for a while. Then he went back to the flowers, because the wind was cold, and because it was still his roof.
 
-Behind him the flowers stayed open in the cold.
+Behind him the grass stayed green in the cold.

@@ -108,7 +108,7 @@ Lysette wrote *Rowan: hungry* in the book, and underlined it once. Then she look
 
 Clara looked up from her hands. "Someone must have signed for Stenn," she said. "A clerk, perhaps. Or the vice-headmaster."
 
-Eden said nothing. The name of the vice-headmaster had come into his mind, very quietly, with a lullaby behind it. He did not say the name aloud. He did not know yet whether he should.
+Eden said nothing. The name of the vice-headmaster had come into his mind, very quietly. He did not say the name aloud. He did not know yet whether he should.
 
 * * *
 

@@ -113,3 +113,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 
 ## Capital letters (short rule)
 Named gear, powers, techniques, jobs, classes and Forms are always **[Name]** in bold brackets, in narration and in dialogue. Common nouns stay lowercase: knight, job, class, gauge, mana, aura, group. Creature kinds keep capitals: Veil, Husk, Hushborn, Choir, Stalker, Mawgate, Hierarch. "Door" alone is never the power; write "a black opening" or Melsche Door. Tap is the movement; knock is only a real door or [Knock and Answer]. Full rules: story/style/capitalization.md.
+
+## Added 2026-11-29 (arc 1 production)
+- Cinder = a thin, hungry Ember runner. Cinders pass cards and leaflets for the Ashen Crowns.
+- Thornmere = an old place name. A black card with a pressed red flower and the words "Remember Thornmere" is a message from the Ashen side.

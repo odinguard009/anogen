@@ -64,7 +64,7 @@ The man looked at him. Eden could see him counting. Two exits, one door, one stu
 
 The man smiled and kept his hand inside his coat.
 
-"You are the boy from the roof," he said softly. "The Vigil boy. We were told about you."
+"You are the boy from the roof," he said softly.
 
 "Who told you?"
 
@@ -72,11 +72,11 @@ The man smiled and kept his hand inside his coat.
 
 Eden did not answer him. He moved his right hand, very slowly, and touched the door frame beside him. He could feel the wood there, rough under his fingers, and the cold line where the frame met the stone.
 
-He pressed. A thin black gap opened in the wood, no wider than a finger.
+There was a split in the wood of the frame, no wider than a finger. He pressed the frame shut on it.
 
-The man's coat sleeve was caught in it.
+The man's coat sleeve was caught in the split.
 
-It was not a door. It was not even a hole. It was a single thin place in the air, where the frame met the wall, and it closed on the cloth of the sleeve like a pair of pliers. The man's arm was pinned to the frame at the wrist. He hissed, surprised, and jerked back, but he could not pull free.
+The frame closed on the cloth of the sleeve like a pair of pliers. The man's arm was pinned to the frame at the wrist. He hissed, surprised, and jerked back, but he could not pull free.
 
 "Let go," said the man. "Let go, you freak."
 
@@ -144,7 +144,7 @@ Eden knew the voice. It was the voice from the staircase, on the first day of te
 
 "Vice-headmaster Halvard Strent," said Felix, from the doorway, in a voice that was almost a whisper.
 
-"Halvard," said the man, gently. "Please, just Halvard. We are all family here." He looked at the man pinned to the frame, and then at the broken jars on the floor. He sighed. "Oh dear, you have made a mess. And you have pinned Mr Corran to a door. That is very inventive, Wren."
+"Halvard," said the man, gently. "Please, just Halvard. We are all family here." He looked at the man pinned to the frame, and then at the broken jars on the floor. He sighed. "Oh dear, you have made a mess. And you have pinned Mr Corran to a door. That is neat work, Wren."
 
 "He was stealing," said Eden.
 

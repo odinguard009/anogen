@@ -1,14 +1,14 @@
 # Chapter 3: The Night Supervisor
 
-The telephone rang at eleven at night, in the room above the bakery on Bell Lane.
+The telephone rang at eleven at night, in the hall of the boys' dormitory.
 
-Eden did not own a telephone. The one in the bakery belonged to the baker, and the baker was asleep. Eden picked up the old black receiver from the shelf anyway. He had not put it there. It had been there when he came.
+Eden did not own a telephone. The one in the hall belonged to the school, and the porter was asleep in his chair. Eden picked up the receiver anyway, because it was ringing and nobody else would answer it.
 
 "Hello," he said.
 
 There was a click. Then a woman's voice came down the line, warm and tired.
 
-"Eden, sweetheart. Your mother rang. She says to come to the exchange."
+"Hello, dear. Your mother rang. She says to come to the exchange."
 
 His mother was dead. He had seen the grave. He stood very still and listened.
 
@@ -16,7 +16,7 @@ His mother was dead. He had seen the grave. He stood very still and listened.
 
 The line went dead.
 
-Eden put the receiver back on the shelf. He looked at it for a while. Then he took his coat from the hook, and he took the long leather case from under the bed, and he went down the stairs without a light.
+Eden put the receiver back on its hook. He looked at it for a while. Then he went up to his room, took his coat and the long leather case from under the bed, and went down the stairs without a light.
 
 * * *
 

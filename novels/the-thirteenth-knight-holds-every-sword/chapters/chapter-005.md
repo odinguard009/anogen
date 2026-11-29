@@ -128,9 +128,9 @@ The sound was a deep ring, like a bell struck with a hammer. The move had a name
 
 The construct's arm jerked. It pulled hard. Eden felt the force of it go up his arm and into his shoulder, and he held. He did not step back. He did not step forward either. He stood still and let the ring do its work.
 
-In the same moment he made a black opening in the shadow of the shield. It was small, the size of a hand, right at the joint where the blade met the iron arm. It was not a door. It was only a place where the blade could go and not come back.
+In the same moment he made a small gap in the shadow, behind the shield face, where no one could see it. It was the size of a hand, right at the joint where the blade met the iron arm. It was only a place where the blade could go and not come back.
 
-The blade slid into the black opening.
+The blade slid into the gap, behind the shield.
 
 It did not come out again. The construct's arm locked, with the blade held somewhere inside it, and the whole arm shook and stopped.
 
@@ -190,9 +190,9 @@ Lysette stood with her back to the wall. Her guns were still in her hands. She w
 
 "Yes."
 
-"And you made a hole in the air, and the blade went into it."
+"And the blade stopped, and I do not know why."
 
-"Yes."
+"The ring stopped it."
 
 "I did not need that," said Lysette.
 
@@ -216,7 +216,7 @@ Okoru came through the north arch. He had a lamp in his hand and his one good ey
 
 "We did it," said Eden.
 
-"No." Okoru looked at the grey dust in the core, and then at Eden's shield, and then at the place where the blade had gone into the black opening. "You did not do it by feel. The feel was wrong. You did it by the grey dust. Somebody put that grey dust in here on purpose."
+"No." Okoru looked at the grey dust in the core, and then at Eden's shield, and then at the place where the blade had gone into the joint. "You did not do it by feel. The feel was wrong. You did it by the grey dust. Somebody put that grey dust in here on purpose."
 
 He turned and looked at the north wall, at the oiled stone lid that had slid down to seal the passage.
 

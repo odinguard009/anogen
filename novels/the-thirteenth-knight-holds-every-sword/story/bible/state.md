@@ -1,12 +1,11 @@
 # State (restart 2026-11-29)
 
-## Now (after ch 13, Thu 19 to Fri 20 Nov)
-- Eden Wren (18). He killed a Veil on the Long Stair (lamp-house, eighth landing) with [Inead]. He left the brass cap on the floor.
-- Lysette Hollen used her [Witness] (ghost-light) in the lamp-house. The replay shows a black gap the height of a man, beside the bench. Lysette: "I will find out who opens the doors."
-- Okoru asked Eden if he saw anything. Eden said "a porter, and a lot of students".
-- The real lamplighter is alive. He does not remember the stair.
-- A pale square on the Committee wall above Lysette's desk: a frame was taken down recently.
-- Lysette now suspects the Vigil, and she will look at doors.
+## Now (after ch 14, weekend of 21 Nov)
+- Eden Wren (18). Lysette has warrants, runners and a spyglass watch on the roof. He is avoiding the roof.
+- Lysette grows mint and herbs for the infirmary behind the chapel (old kitchen garden). Only Eden knows she is there, and he has known for weeks.
+- Felix Ashgrove is a double agent for lunch (bread). Seraphine's napkin count on Felix's ears: nineteen.
+- Rowan Tallis wants to be a runner. Clara Belmont keeps him honest.
+- Lysette: "You are the most infuriating person I have ever met."
 
 ## Next
-- Ch 14 (comic special, Committee motto "An absence is a debt"). Keep Lysette's suspicion light. Do not give away Eden.
+- Ch 15: Sun 22 to Fri 27 Nov. The Thirteenth Vigil job on the north stakeout roof (the watchers with the spyglass). Keep it small and quiet.

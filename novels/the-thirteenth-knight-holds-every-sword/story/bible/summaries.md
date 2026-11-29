@@ -53,3 +53,7 @@ hook: reversal | open: Why does Lysette keep bringing lunch? | Who is the man in
 ## Ch 13 - The Lamplighter
 On the Long Stair, a Veil wearing the lamplighter's coat has killed a student in the lamp-house at the eighth landing. Eden draws [Inead] in the shadow of the hooks and cuts it; he leaves the brass cap on the floor. At dawn the real lamplighter, asleep on the river bench, says he does not remember climbing the stair. In the lamp-house Lysette plays back the ghost-light with her [Witness]: a black gap the height of a man, beside the bench. She tells Okoru it is a gap, not a drill fault. Lysette says quietly: "The Thirteenth Vigil was here. I will find out who opens the doors." Above her desk a pale square shows where a frame was taken down.
 hook: threat | open: Who wears the lamplighter's coat? | Whose gap is in the room? | Who took the frame from the Committee wall?
+
+## Ch 14 - Attendance
+Lysette declares war on Eden's sleep: a map with red crosses, runners with pear drops, warrants on the noticeboard, and a spyglass on the north roof. Felix plays double agent for bread. Seraphine raises a napkin that says "Nineteen" about Felix's red ears. Eden goes to the old kitchen garden behind the chapel and falls asleep on a stone beside Lysette's mint bed. Lysette, in grey gardening gloves, finds him. She has grown mint for the infirmary for a year, and she realises he has known for weeks.
+hook: reveal | open: How long has Eden known about the mint? | Why does Lysette keep the mint secret? | What did Felix's father do?

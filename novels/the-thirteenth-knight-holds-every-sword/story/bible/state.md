@@ -1,9 +1,10 @@
 # State (restart 2026-11-29)
 
-## Now (after ch 48, Thu 28 Jan, after midnight, Eden POV)
-- Halvard Strent is in the camp yard with the Seal's teachers, calm, unburnt. He told Eden: "Not every man who counts is standing where you can see him."
-- The Crown of Gallowmarch, Desmond Harrow, came through the burning gate singing. His grafted arm was swallowed by Eden's black opening under a tent's shadow. Harrow says "The Tailor sent me."
-- Harrow holds the red-eared conscript with a bread knife at his throat in the lane. He is counting "One." Lysette told Eden to count the knife.
+## Now (after ch 49, Thu 28 Jan, dawn, Eden POV)
+- Harrow is dead. He said "The Tailor is already counting you."
+- The red-eared conscript is free. Okoru told him he counted well.
+- Eden took off his glove, and his look stopped the knife. Felix saw and said nothing. Lysette wrote one line and did not show it.
+- Strent wrote in a black notebook: "The Crown is dead. Note the time."
 
 ## Next
-- Ch 49 (Thu 28 Jan, dawn): save the conscript without being seen and end Harrow. Lysette has [Witness] ready. Harrow shouts his own middle name to force an awakening; no bell rings. Felix sees a look stop the knife; Eden takes off his left glove. [Lampwick] (first use: Inead follows the seam its light shows; needs light and a seam).
+- Ch 50 (Fri 29 Jan to Mon 1 Feb): count the living (forty-one), bury the eleven dead, close the nest with iron and salt. The rider Valerius froze the hole shut. Lysette's replay showed a white light standing where Eden stood. Eden asks Lysette whether she would have liked his mother. Arc 1 ends here.

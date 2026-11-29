@@ -41,3 +41,7 @@ hook: threat | open: What is in the sealed envelope? | Which name are the Embers
 ## Ch 10 - The Margin
 Lysette keeps her Committee rules. Her file on Eden is "clean", too clean. A letter from her mother, Beatrix Hollen, warns her to act as if the shame of House Hollen is not there, and says the mother knows about the handkerchief. Seraphine asks if Eden would save her in a lake. He said "probably". Seraphine says she thinks he would not say probably at all. Lysette realises she has not thought of Rowan for an hour. She finds the handkerchief in her coat, still unwashed.
 hook: reversal | open: Who told the mother about the handkerchief? | Why is Eden's file clean? | What will Lysette do about the handkerchief?
+
+## Ch 11 - The Graded Run
+On Saturday Lance Nine (a group of five) runs Okoru's maze in the old rooms. Lance One, led by Brandmeier, is the favourite. Lysette cannot find the way. Eden reads the pillar's lamp shadow: it points west, to the third passage. Lysette announces it as her own plan. The lamp goes out, Eden stops Felix at a shifting panel, and Clara heals Rowan's arm while Lysette and Felix break two drill figures. They finish third. Brandmeier mocks Eden. A man in a grey staff coat watches Rowan from a gallery, touches his hat, and is gone.
+hook: threat | open: Who is the man in the staff coat? | Why does he watch Rowan? | Why did Okoru look at Eden longer?

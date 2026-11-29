@@ -140,3 +140,18 @@ Lysette POV. She writes her name in the smaller box and leaves the larger reason
 
 ## Ch 75 - The man on the roof
 Eden watches a grey-coated man with a long case on the warehouse roof; a porter names him Hald for coin. Hald watches the wrong guard four times and refuses to shoot. Lysette records the name and the lock from the roof. Hald follows a barge of twelve crates toward Solmarch along the bank. Hook: lamp stones going to the city where the parade will pass under new banners.
+
+## Ch 76 - The barge at night
+Eden and Vesk watch the barge cast off with twelve crates, a false bottom under the sixth that now rolls, and a Veil in its cabin; the two Seal names on the form are not on the boat. Okoru says a count with a space in it is a count a clerk cannot finish. Felix hears a rolled flag in the barge and writes banner under six. Hook: lamp stones and a flag going upriver to the parade city.
+
+## Ch 77 - The hats in the corridor
+A dull week of drills and Seraphine's hat swaps; the Compact sends new stones with grey grain and a bell rings once by itself after Okoru's four notes. Lysette notes that the school's list of students near the arena lamps has four names and not hers. A cellar stone cracks and sweats grey toward a crate of socks. Hook: the Compact man says the grey line is an old lamp mark.
+
+## Ch 78 - The cellar
+Eden takes the cracked stone into a black opening under a barrel before the grey reaches the wool socks; the grounds man finds an empty bracket and the master files a burnt edge as unknown person. Okoru says a stone told to crack in a place will crack there again unless the crate is removed. In the city Hald opens a Lanternhouse safe with a short grey bar and takes a ledger without taking the key. Hook: a guard who wrote nothing because he saw nothing.
+
+## Ch 79 - The bill of lading
+A bill on the shed wall has a third line in different ink with an Iron Faction clerk's name and a number. The porter and Felix's Trail both say the taken ledger went north; the barge is delayed at a lock for an hour somebody chose. Vesk says the three houses are pockets in the same coat with the Hush as the hand inside. Hook: a route learned from lines a clerk was told not to copy.
+
+## Ch 80 - The blank lock
+Hald opens a witness's lock and safe without taking the key and takes the copy of the bill, leaving the original. Lysette records three complaints about blank locks and a brass card. Okoru describes the room where the hearing will decide what the clerk saw. Grey calling cards thanking the Thirteenth Vigil appear across the city. Hook: a legend turned around by the firm that sells the light.

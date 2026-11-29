@@ -646,3 +646,12 @@
 - scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 4, freshness 4
 - notes: Hald opens blank lock; witness copy taken; fake Vigil cards
 - quota_note: 
+
+
+### critic pass ch 71-80 (with audit duty) - 2026-11-29 - same session, not independent
+- verify_batch 71-80 OK after canon-keeper summaries 71-80; check_chapter --strict OK on all ten (2109, 2103, 2092, 2129, 2103, 2115, 2105, 2064, 2134, 2080 words).
+- Checks: cross-chapter 6-gram collisions rewritten in ch71, 75, 76, 79 and 80; opening similarity flags resolved in ch70, 76 and 79; no ISSUE remains.
+- Battle clarity self-score: ch71 = 8/10 (two raids, stair shadow, grey burn, Seal witness); ch78 = 8/10 (barrel shadow, moving line, door, grounds man witness); ch61/63/70 earlier pass. No fail below 8.
+- First-use check: [Doorstep] (70) carried forward with limits shown; no new labelled first use in 71-80; [Resonance Bell] and [Thessa] carried forward from earlier chapters.
+- AUDIT: debts.md has no open promises; all type:battle outline lines through 80 carry fight cards (56, 61, 63, 70, 71, 78); no repeated A1 proposal; summaries archived in ten-chapter blocks.
+- Changes made: none to chapter bodies after this review. Known limit: same session wrote and judged; scripts plus cold read, not an independent reviewer.

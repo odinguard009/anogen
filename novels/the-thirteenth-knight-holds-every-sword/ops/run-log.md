@@ -601,3 +601,8 @@
 - Scores (1-10): plain_reading 6 (81-95 gesture repeats and similes: "like a sail", "like eggs in a basket", "a face like a baker's"); battle_clarity 8 for 86-88 (cards present in 87, 88), 6 for 89 (no card; the banner scene is clear through Eden's count).
 - Known weak spots for the owner: long dialogue-free stretches in 76-80; repeated phrases across chapters (see prepass); plain reading below 8 across arc 2.
 - Arc 2 is ready for arc-complete once the owner accepts the plain-reading score below 8 (or orders a rewrite pass).
+
+### 2026-11-29 22:31 UTC (05:31 WIB) - tulis bab berikutnya - chapter 101 - ok
+- words: 2041
+- scores: tension 2, surprise 3, emotion 3, battle_clarity -, voice 4, freshness 3
+- quota_note: 

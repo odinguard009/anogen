@@ -24,9 +24,20 @@
     "status": "running",
     "stop_reason": ""
   },
-  "critic_through": 0,
+  "critic_through": 10,
   "audit_through": 0,
-  "reviewed": {},
+  "reviewed": {
+    "1": "f9457d4f94b26dd4",
+    "2": "ac0b2a6b63a0bf22",
+    "3": "3f1ac10183efc999",
+    "4": "e1bb4997f92b0eac",
+    "5": "5ca914034a23fac1",
+    "6": "d21575671d1e1877",
+    "7": "b5b5d95ff2e3a019",
+    "8": "ac43c28f21f55817",
+    "9": "76173261c8c76c7a",
+    "10": "514a8f5ffefdf3a3"
+  },
   "hold": {
     "active": false,
     "reason": ""

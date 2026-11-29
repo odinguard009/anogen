@@ -125,3 +125,18 @@ Eden maps the warehouse: five lights, three doors, one path down to the cellar, 
 
 ## Ch 70 - The threshold
 **[Doorstep]** first use: a black opening in the door's threshold takes three stone crates without a sound; it needs a threshold, light behind it, and a shadow that holds. The watchman sees nothing. A Seal team led by Lysette's mother knocks at the front door and she puts a hand on the wall where the light stops for four breaths. Hook: a word written on a form as nothing.
+
+## Ch 71 - Two raids
+A Vigil raid and a Seal raid collide at the canal warehouse. Eden holds the dark under the stair while the Seal team sweeps the floor; a crate bursts and burns a clerk's boot. He takes a ledger and two stones out through the threshold unseen. Lysette's mother puts her hand on the wall where the light stops. Hook: a dead Ember in the alley has a grey seam inside his arm.
+
+## Ch 72 - The seam in the arm
+The seam on the dead arm moves when a lantern moves, matching the docker's mark on the wharf: the second fact has arrived. Vesk says the Hush pays in flesh and a Crowns house pays in promises. The physician and Seal clerk file the word wound and go home. A brass stamp on a crate under canvas matches a badge and a palace case. Hook: a circle with a line through it that nobody can read.
+
+## Ch 73 - The thin report
+Eden files a nine-line report with no grey, seam or door in it; the tenth line stays empty because opinions in palace reports must be defended. Ysolde reports the king asking again for the second envelope and says next time. The Seal gains rights to enter premises on an officer's suspicion. Lysette is asked to join the lantern-firm task force. Hook: a form with a larger box for the reason.
+
+## Ch 74 - The larger box
+Lysette POV. She writes her name in the smaller box and leaves the larger reason box empty; her mother's letter uses the word quiet about House Hollen. Seraphine gives her four breaths with a joke and Felix points out that an undecided form gets decided by someone else. A man with a long case opens a lock on the east roof without taking the guard's key. Hook: a key that no longer fits.
+
+## Ch 75 - The man on the roof
+Eden watches a grey-coated man with a long case on the warehouse roof; a porter names him Hald for coin. Hald watches the wrong guard four times and refuses to shoot. Lysette records the name and the lock from the roof. Hald follows a barge of twelve crates toward Solmarch along the bank. Hook: lamp stones going to the city where the parade will pass under new banners.

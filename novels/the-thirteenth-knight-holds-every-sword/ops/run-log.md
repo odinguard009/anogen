@@ -615,4 +615,10 @@
 - words: 2103
 - scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 4, freshness 4
 - notes: Hald named; refuses wrong shot; barge to Solmarch
+- quota_note:
+
+### 2026-11-29 07:14 UTC (14:14 WIB) - tulis bab berikutnya - chapter 76 - ok
+- words: 2112
+- scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 4, freshness 4
+- notes: barge leaves; Veil in cabin; rolled banner; false bottom rolls
 - quota_note: 

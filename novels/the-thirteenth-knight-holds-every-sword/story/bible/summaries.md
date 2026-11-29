@@ -37,3 +37,7 @@ hook: question | open: Who paid Corran? | Is Strent the one who signed for Stenn
 ## Ch 9 - The Debrief
 Eden reports to Ysolde Lisle at the palace. She makes him sign Form 13-B for a construct that is "not technically a Veil". She asks about Rowan Tallis's circled name and about Strent. Eden says he has nothing to report, and she asks for one page on Strent. King Theodric IV, ill and kind, asks if Eden eats, and says he dreams of boys on the Wall. Ysolde gives Eden a sealed envelope: "orders you haven't earned." She warns: the boy with the light, and an Ember cell that asks about one name.
 hook: threat | open: What is in the sealed envelope? | Which name are the Embers asking about? | What will Eden write about Strent?
+
+## Ch 10 - The Margin
+Lysette keeps her Committee rules. Her file on Eden is "clean", too clean. A letter from her mother, Beatrix Hollen, warns her to act as if the shame of House Hollen is not there, and says the mother knows about the handkerchief. Seraphine asks if Eden would save her in a lake. He said "probably". Seraphine says she thinks he would not say probably at all. Lysette realises she has not thought of Rowan for an hour. She finds the handkerchief in her coat, still unwashed.
+hook: reversal | open: Who told the mother about the handkerchief? | Why is Eden's file clean? | What will Lysette do about the handkerchief?

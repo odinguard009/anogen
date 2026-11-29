@@ -18,3 +18,5 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] Sealed envelope from Ysolde ("orders you haven't earned") | planted: ch 9 | due: ch 30-40
 - [open] "Watch the boy with the light" (Ember cell question about one name) | planted: ch 9 | due: ch 20-30
 - [open] Strent one-page report (Ysolde asked) | planted: ch 9 | due: ch 10-12
+- [open] Beatrix Hollen knows about the handkerchief (who told her?) | planted: ch 10 | due: ch 14-22
+- [open] Lysette's clean-file doubt about Eden | planted: ch 10 | due: ch 20-30

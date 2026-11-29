@@ -1,12 +1,11 @@
 # State (restart 2026-11-29)
 
-## Now (after ch 9, Thu 12 Nov)
-- Eden Wren (18). He has a sealed envelope from Ysolde (orders he has not earned). Not opened.
-- Ysolde Lisle, king's secretary, is his handler. She wants a one-page report on Strent by tomorrow.
-- King Theodric IV is ill and worried about boys on the Wall. He looked at the silver sword Tamu and did not touch it.
-- Warning from Ysolde: an Ember cell in the lower city asks about one name. "Watch the boy with the light."
-- Strent (vice-headmaster) has told the Committee he saw a lamp go out, when there was no lamp.
-- Form 13-B for the construct is unsigned until later.
+## Now (after ch 10, Fri 13 Nov)
+- Eden Wren (18). His Committee file is too clean (Lysette's note: "Clean file"). He is on time to lessons now (attendance rising).
+- Lysette Hollen: vice-chair. She has her mother's letter (Beatrix Hollen): stand still, do not make friends with boys in gardens, return the handkerchief. She has not washed the handkerchief and does not want to give it back.
+- Seraphine asked Eden if he would save her in a lake. He said "probably". She believes he would.
+- Rowan Tallis: Lysette has not thought of him for an hour. Her old feeling for him is gone.
+- Strent's one-page report is due to Ysolde. Sealed envelope from Ysolde still unopened.
 
 ## Next
-- Ch 10 (interlude, Lysette POV): she works on the Committee and tries to understand the boy on the roof. Her mother's letter about House Hollen's shame. Seraphine asks Eden "You'd save me, right?" Lysette finds the handkerchief in her pocket, unwashed.
+- Ch 11: the group's first graded field run in the old-room maze (Sat 14 to Mon 16 Nov). Eden reads lamp shadows to find the exit and lets Lysette announce it.

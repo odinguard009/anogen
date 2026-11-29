@@ -1,5 +1,7 @@
 # Chapter 1: The Roof Garden
 
+> "Nobody looks up at a roof. That is why the wise sleep there." - Saying of the Hallowcrest groundskeepers
+
 Eden woke to a sound that was not part of his dream.
 
 In the dream there was no sound at all. There was only ash, a thousand banners, and no air. He had lived in that war for a long time. It was always the same war.

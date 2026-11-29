@@ -1,10 +1,12 @@
 # State (restart 2026-11-29)
 
-## Now (after ch 38, Sat 16 Jan, Southern Wall, Eden POV)
-- Lysette told the group about her brother Corentin Hollen: loud, sang badly, went to the Wall at eighteen, came home colder each winter, was called a traitor, and was removed from the Wall roll.
-- Lysette said she will not kill the man who did it. She will make him tell her why.
-- Eden said nothing. Okoru said some men are named before they are guilty.
-- Eden still wears Lysette's grey scarf. He looks away first, all week.
+## Now (after ch 39, Sun 17 Jan, Southern Wall, Eden POV)
+- Eden poured a thin oil line along the camp's east fence. It runs under the fence to the old road, the way toward the Mawgate.
+- Mirelle saw it and said "Good."
+- Rowan and Clara now walk close together. Clara says Lysette is frightened for Eden, not angry.
+- Lysette told Eden at lunch she is good at waiting. Eden keeps looking away.
+- Okoru told of a one-armed man who tied the bells with threads in the cistern and is buried by the south gate.
+- Vesk says the Mawgate is closer than the maps say, under the oil line.
 
 ## Next
-- Ch 39 (Sun 17 Jan): Rowan asks Eden why Lysette hates him. Eden says "She doesn't." Clara understands and drifts closer to Rowan. Okoru tells the old story of a one-armed man who held the cistern with threads while the bells rang by themselves (Unbind hint). Eden lays the first oil line under the camp "for lamps". Hook: Vesk says in Eden's head the Mawgate is closer than the maps say.
+- Ch 40 (Mon 18 Jan): the arc is at its halfway point. Eden keeps the watch. Lysette begins to ask questions again. Felix finishes the bell story on Saturday (promise). Keep the pace plain.

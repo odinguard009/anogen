@@ -72,7 +72,7 @@ Eden did not move. He did not breathe. He held himself still in the black place 
 
 She looked for one breath. Then two.
 
-Then she turned away, and said, in a clear, cool voice that carried across the whole floor, "Lieutenant. These crates are not on the Seal list. Count them again, please. Eone."
+Then she turned away, and said, in a clear, cool voice that carried across the whole floor, "Lieutenant. These crates are not on the Seal list. Count them again, please."
 
 The men moved at once.
 

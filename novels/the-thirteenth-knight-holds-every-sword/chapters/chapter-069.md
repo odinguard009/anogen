@@ -22,7 +22,7 @@ Eden looked at the plan for a while.
 
 "Who does he count for?"
 
-"For the man who writes the notes," said Lysette. "The round hand. He has been in that office enight since February."
+"For the man who writes the notes," said Lysette. "The round hand. He has been in that office every night since February."
 
 * * *
 
@@ -38,7 +38,7 @@ Lysette wrote the steps on a fresh sheet, numbered, with a time beside each one.
 
 "Then no guns inside."
 
-"No guns inside." She made a small mark. "Second. The doors. Edoor on that quay has a threshold, and every threshold has a line of shadow under it, from the street lamp. You told me so yourself, on the stair in the lower city. A door needs an edge of light on one side and an edge of dark on the other."
+"No guns inside." She made a small mark. "Second. The doors. Every door on that quay has a threshold, and every threshold has a line of shadow under it, from the street lamp. You told me so yourself, on the stair in the lower city. A door needs an edge of light on one side and an edge of dark on the other."
 
 "Yes."
 

@@ -2,7 +2,7 @@
 
 The Lanternhouse showroom was on the corner of Silver Street, and it was the brightest building Eden had ever seen.
 
-It had a glass front. Behind the glass, there were twenty lamps on brass stands, and eone of them was lit. The light came out onto the pavement in a wide yellow square. People stood in it, smiling, the way people smile in a photograph.
+It had a glass front. Behind the glass, there were twenty lamps on brass stands, and one of them was lit. The light came out onto the pavement in a wide yellow square. People stood in it, smiling, the way people smile in a photograph.
 
 Eden stood outside the glass for a moment. He had a card in his coat. It was the card from the gate, the one with the gold lantern on it and the words *Free lamp-stone sample*.
 
@@ -16,7 +16,7 @@ He had been told what to do with it.
 
 Now Eden pushed open the door.
 
-A small bell rang above it. The sound was pleasant and clear. Inside, the air was warm and smelled of hot brass and clean paper, and somebody had put fresh flowers in a vase on etable.
+A small bell rang above it. The sound was pleasant and clear. Inside, the air was warm and smelled of hot brass and clean paper, and somebody had put fresh flowers in a vase on the table.
 
 * * *
 

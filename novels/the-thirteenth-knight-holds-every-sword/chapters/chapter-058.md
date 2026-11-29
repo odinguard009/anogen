@@ -2,9 +2,9 @@
 
 Two weeks passed after the bell, and nothing happened that the register could see.
 
-The lists were coming. Posters for them went up on ewall in the school, bright blue and gold, with a drawing of a knight's helm and the words *Come and see the best.* Students talked about nothing else. They practised their stances in the corridors and fell over each other on the stairs.
+The lists were coming. Posters for them went up on the wall in the school, bright blue and gold, with a drawing of a knight's helm and the words *Come and see the best.* Students talked about nothing else. They practised their stances in the corridors and fell over each other on the stairs.
 
-Eden went to class. He sat at the back. He answered when he was asked. He did not volunteer. Lysette wrote his hours in the black book, and ehour was correct.
+Eden went to class. He sat at the back. He answered when he was asked. He did not volunteer. Lysette wrote his hours in the black book, and the hour was correct.
 
 Then the third of March came.
 

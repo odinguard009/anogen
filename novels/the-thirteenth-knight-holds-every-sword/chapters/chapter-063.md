@@ -4,7 +4,7 @@ The senior ring was the largest in the arena. It had a wooden floor, not sand. A
 
 That afternoon, the stands were full.
 
-There were parents and students from eyear. Soldiers from the garrison stood at the back. Three men in dark suits sat together at the end of the north stands, with notebooks open on their knees.
+There were parents and students from every year. Soldiers from the garrison stood at the back. Three men in dark suits sat together at the end of the north stands, with notebooks open on their knees.
 
 Eden stood at the south end of the ring.
 

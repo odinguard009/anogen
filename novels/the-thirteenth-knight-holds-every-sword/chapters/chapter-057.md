@@ -1,6 +1,6 @@
 # Chapter 57: The Bell
 
-Espring, the school tested the Year Five students with a bell.
+In spring, the school tested the Year Five students with a bell.
 
 Nobody liked it. Nobody talked about it either. The test was in the old assessment hall, behind the chapel, and the students went in one at a time, and came out again quiet.
 

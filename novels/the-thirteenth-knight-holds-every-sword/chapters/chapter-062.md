@@ -2,7 +2,7 @@
 
 Lysette woke at six, as she always did, and lay still for a minute before she got up.
 
-She did not like waking. It meant the rules had started again. Dress, check the roster, count the stairs. She had counted them emorning since she was eight years old. Her mother had taught her to do it, in the big house on the hill, with a clock in one hand and a pencil in the other.
+She did not like waking. It meant the rules had started again. Dress, check the roster, count the stairs. She had counted them every morning since she was eight years old. Her mother had taught her to do it, in the big house on the hill, with a clock in one hand and a pencil in the other.
 
 This morning the list was shorter. There was no round in the Lists until the next day, and the Committee did not sit at weekends.
 

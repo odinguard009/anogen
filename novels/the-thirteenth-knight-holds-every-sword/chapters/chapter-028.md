@@ -2,7 +2,7 @@
 
 > "Silverfell serves dinner at seven, assassins at eight." - House Argentine staff saying
 
-The veinline train north left the capital at nine that morning, and Felix had not stopped talking since the platform.
+The north train north left the capital at nine that morning, and Felix had not stopped talking since the platform.
 
 "It hums," he said, for the third time, with his face pressed to the window. "Can you hear it? It hums in your teeth. Seraphine says trains make a noise like a cat being sat on, but I think it is a song."
 

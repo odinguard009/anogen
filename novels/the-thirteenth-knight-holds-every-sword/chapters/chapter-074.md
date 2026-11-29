@@ -46,7 +46,7 @@ She read it now.
 
 She put the letter down, flat on the desk.
 
-It was the same voice. The same small firm handwriting, that did not waver on a single downstroke. The same careful, reasonable tone, which made esentence sound like advice, and which was, Lysette had come to understand over many years, the most dangerous tone a person could use.
+It was the same voice. The same small firm handwriting, that did not waver on a single downstroke. The same careful, reasonable tone, which made a sentence sound like advice, and which was, Lysette had come to understand over many years, the most dangerous tone a person could use.
 
 *House Hollen does not run from a whisper. It stands still and waits for the whisper to go away.*
 

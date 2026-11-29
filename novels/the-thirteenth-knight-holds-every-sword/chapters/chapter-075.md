@@ -18,7 +18,7 @@ Sixty-three on the quay. Eight of them were Seal men, in dark coats, walking in 
 
 He had not counted the roofs.
 
-It was the first thing he had noticed, when he came up the stairs in the dark, and the last thing he would have expected a week ago. Eroof on the quay had a man on it.
+It was the first thing he had noticed, when he came up the stairs in the dark, and the last thing he would have expected a week ago. Every roof on the quay had a man on it.
 
 There were four.
 
@@ -86,7 +86,7 @@ He did not look at Eden. He looked at the shed.
 
 "Who is he?"
 
-"no one," said the porter. "That is what he is. no one. He does not have a name on the rolls, or a house, or a ring on his finger. He comes in on the morning tide from the north, and he goes out on the evening one, and in between he sits on a roof." The bright eyes narrowed. "I have seen him four times this spring. Four good men gone, on this quay, and the Seal never once asked me what I saw."
+"No one," said the porter. "That is what he is. No one. He does not have a name on the rolls, or a house, or a ring on his finger. He comes in on the morning tide from the north, and he goes out on the evening one, and in between he sits on a roof." The bright eyes narrowed. "I have seen him four times this spring. Four good men gone, on this quay, and the Seal never once asked me what I saw."
 
 "Did he shoot the guard on Saturday?"
 

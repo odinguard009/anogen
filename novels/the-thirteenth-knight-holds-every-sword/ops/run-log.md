@@ -114,4 +114,10 @@
 - words: 2009
 - scores: tension 3, surprise 3, emotion 3, battle_clarity -, voice 4, freshness 3
 - notes: class/job and gauge shown plainly; surname links fixed
+- quota_note:
+
+### 2026-11-29 00:01 UTC (07:01 WIB) - tulis bab berikutnya - chapter 3 - ok
+- words: 2001
+- scores: tension 4, surprise 4, emotion 3, battle_clarity 8, voice 4, freshness 4
+- notes: battle card and five beats; tall shield and grey-eye tell first used
 - quota_note: 

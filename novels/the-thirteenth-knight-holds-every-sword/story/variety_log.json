@@ -24,5 +24,31 @@
       "pacing_shape": "fast start, slows into consequence",
       "hook_type": "an action shown with no explanation"
     }
+  },
+  {
+    "chapter": 3,
+    "picks": {
+      "opening_type": "a document, notice or letter",
+      "scene_shape": "investigation that reveals a wrong assumption",
+      "tension_type": "resource shortage",
+      "emotional_tone": "irritation that hides worry",
+      "comic_device": "none this chapter",
+      "conflict_type": "hunt against a creature",
+      "pacing_shape": "fast dialogue sprint, then one slow paragraph",
+      "hook_type": "unexpected arrival"
+    }
+  },
+  {
+    "chapter": 3,
+    "picks": {
+      "opening_type": "a document, notice or letter",
+      "scene_shape": "investigation that reveals a wrong assumption",
+      "tension_type": "resource shortage",
+      "emotional_tone": "irritation that hides worry",
+      "comic_device": "none this chapter",
+      "conflict_type": "hunt against a creature",
+      "pacing_shape": "fast dialogue sprint, then one slow paragraph",
+      "hook_type": "unexpected arrival"
+    }
   }
 ]

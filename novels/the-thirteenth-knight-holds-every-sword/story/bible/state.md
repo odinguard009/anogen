@@ -1,12 +1,11 @@
-# State (after ch 71, Sun 5 Apr, Eden POV)
+# State (after ch 72, Mon 6 Apr, Eden POV)
 
 ## Now
-- The Seal took half the crates (eleven upstairs, the lantern-labelled cellar crates still partly there; Eden counted twenty-six in the cellar).
-- Tomas, a young Seal man, has a burned wrist from a split crate.
-- Beatrix Hollen said the crates were not on the Seal list. She touched the threshold with two fingers and left.
-- Dead Ember in a torn brown coat with a red rose, at the cellar's water door. A grey seam, neatly sewn wrist to shoulder with black thread. Eden has not touched it.
-- The watchman is still in the yard, alive, sitting under a blanket.
-- Lysette knows the cellar exists. She saw the grey dust on the Seal's wagon.
+- The dead Ember is in the infirmary's cold room. His grey seam (wrist to shoulder, black stitches of an expert) turns toward a lamp. Eden has not named it; Lysette wrote "Wren does not name it".
+- Vesk: Hush under the skin and in the split crate's wood. Lysette kept a plank from the crate Tomas touched: a round stamp with a brass lantern and "A.K." (Kell's mark, per Lysette).
+- Okoru: the sewing is a tailor's, from a teacher who was careful.
+- Tomas (young Seal man) has a bandaged hand; he says the grey "wanted my hand". Twenty-six crates in the cellar; the Lieutenant's report says that number is too many.
+- Lysette will meet Eden tomorrow in the Committee room with the good lamp to test the seam in light.
 
 ## Next
-- Ch 72 (Mon 6 to Thu 9 Apr): look at the seam in the dead arm. It is not metal and not string; it moves when the lamp moves near it. Eden notes the fact and does not name it. Kell's stamp is on a crate. Hook: a reveal.
+- Ch 73 (Fri 10 to Sun 12 Apr): report to Ysolde. The Seal has gained new rights. The king asks for the second envelope again. Ysolde files a thin report and keeps the seam out of it. Lysette's mother asks her to join a task force. (Hook: question.)

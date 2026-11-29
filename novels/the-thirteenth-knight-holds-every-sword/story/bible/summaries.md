@@ -155,3 +155,33 @@ A bill on the shed wall has a third line in different ink with an Iron Faction c
 
 ## Ch 80 - The blank lock
 Hald opens a witness's lock and safe without taking the key and takes the copy of the bill, leaving the original. Lysette records three complaints about blank locks and a brass card. Okoru describes the room where the hearing will decide what the clerk saw. Grey calling cards thanking the Thirteenth Vigil appear across the city. Hook: a legend turned around by the firm that sells the light.
+
+## Ch 86 - The first cart
+The parade begins under four Compact banners; a false figure in black steps from the second bracket and the crowd cheers it. The first cart stops at the dip in the third corner because a man with a brass card told the driver to wait. Eden measures the banner shadows from the roof and finds four breaths in the swing. Lysette writes the word other above the hour and keeps her empty page; her mother says a figure paid to be seen can be copied by anyone with a coat and white thread. Hook: drivers waiting for a card held at a man's chest.
+
+## Ch 87 - Six empty carts
+Eden empties six carts through black openings cut in banner shadows while the crowd cheers the false figure; each shadow gives four breaths and he uses three. The false sixth cart keeps its false bottom. Lysette records a light-shaped gap in her Witness replay and keeps it out of the form. Felix counts carts from the bridge and holds the number seven for the false-bottom cart. Hook: the brass card still at a man's chest.
+
+## Ch 88 - The cut rope
+The third banner's rope parts and its shadow meets the next banner's on the cobbles. Eden empties the last six carts through that opening, including the space under the sixth crate. Felix hears the rolling sound and keeps the number six. Lysette's replay shows the light-shaped gap moving along the carts and stopping at the false bottom; the dust hangs still while real dust keeps falling. Hook: the card has not yet been raised.
+
+## Ch 89 - The falling banner
+A second rope parts and the banner drops toward the front row. Eden cuts a door in its own moving shadow and takes the whole cloth into it; the crowd and a clerk file it as wind. Lysette's Witness shows a dark strip with a gap where the banner stood, matching the snow gap from January. Felix sees the shadow move ahead of the cloth and keeps the number six. Hook: the only question nobody asks is why that shadow was longer than the cloth.
+
+## Ch 90 - The fine
+The parade ends; the Compact is fined and pays it into the price of light, and the paper names the Thirteenth as saver of the parade. Ysolde files the report and keeps the second envelope unbrought in its safe. Okoru retells the thread-and-choice story for the fourth time that year. The account stays open in a boy's head, a girl's empty page and a grey scarf. Hook: the council will sit in the autumn and someone will say his mother's name.
+
+## Ch 81 - The other door
+Grey calling cards thank the Thirteenth appear across the city; a false door in a grain street burns a sack and the crowd thanks the Thirteenth for saving it. A clerk files the cause as unknown. Felix hears a door made by another hand. Lysette records seven statements under the word card. Eden decides to empty Kell's carts rather than fight the false name; the Seal announces a school sweep before the parade. Hook: a plan made without being seen doing it.
+
+## Ch 82 - The empty page
+Seal sweep questions Rowan and Seraphine and writes three names from four; Felix notes the list was prepared in advance. Lysette's mother puts a finger on the space in her book between the crossed-out word step and the word shadow. Seraphine's joke count is filed under irrelevant. Emergency powers for unmasking unlawful orders are announced. Hook: a page left empty until the person carrying it decides to fill it.
+
+## Ch 83 - Twelve banners
+Eden counts four brackets and twelve carts from the bridge; Felix hears a rolling sound under the sixth crate and says the false-bottom cart will stop at the third corner where the road dips. A Compact man checks a banner hem with a grey thread that moves in the light. Lysette reports the Seal list of students near arena lamps has four names and not hers. Hook: a letter asks for a place at the dinner without giving a name.
+
+## Ch 84 - The blank form
+Ysolde leaves a blank form face up between two piles and gives no advice; the king has asked for the second envelope twice. The Duke's letter remembers a birthday late and has a gap where a sentence about a mother was taken out. Lysette returns the grey scarf without a word and goes up the stair with an empty page in her book. Eden puts the scarf on and goes to bed with the number thirteen. Hook: the decision made without being written down.
+
+## Ch 85 - The garden
+Lysette POV. In the garden she tells Rowan that Clara has shielded him from attention; he says he would rather be liked by a crowd than hidden from one and goes to the west gate with his shield. She keeps the name that belongs in the empty box and decides to carry the empty page into the hearing. Felix crosses out the word garden on a card. Hook: the apple tree holds four breaths of a thing neither says again.

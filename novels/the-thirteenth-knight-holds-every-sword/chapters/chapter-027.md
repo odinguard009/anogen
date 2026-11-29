@@ -36,7 +36,7 @@ He read the year again in his head. It sat in the middle of his mind like a ston
 
 His stomach went cold. He noted it, the way he noted everything: a cold stomach, a pulse of eighty-eight in his wrist, the sudden stillness of his breath. He did not say anything about it.
 
-Felix found him by the notice board after breakfast, when the crowd had thinned and the chalk chalk powder was still in the air, with his hands in his pockets and his ears already pink.
+Felix found him by the notice board after breakfast, when the crowd had thinned and the chalk powder was still in the air, with his hands in his pockets and his ears already pink.
 
 "Did you read the bit about the lawless shadow?" he asked.
 

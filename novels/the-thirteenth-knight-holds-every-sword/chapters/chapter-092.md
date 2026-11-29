@@ -10,7 +10,7 @@ Ysolde understood why, when she came in.
 
 He was already seated at the centre of the table, in his dark blue coat with its three rows of silver buttons. He had a glass of red wine at his elbow and a thick grey file under his hand. He was smiling. His big red face was warm and pleased, the way a man's face is warm when he has been given exactly what he came for, and has not yet had to pay for it.
 
-"Ysolde Lisle," said Halberg, warmly. "Thank you for coming on a the day. I know how you hate to leave your desk."
+"Ysolde Lisle," said Halberg, warmly. "Thank you for coming on such a day. I know how you hate to leave your desk."
 
 "Your Grace," said Ysolde.
 

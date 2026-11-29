@@ -198,7 +198,7 @@ Her mother's grey eyes did not change.
 
 * * *
 
-On the next morning morning, a new notice appeared on the school board.
+On the next morning, a new notice appeared on the school board.
 
 It was printed on thick white paper, with the gold royal crest at the top. It was addressed to the schools of the city, and to the Seal's offices in the lower quarter, and to every household with a name on a Wall roll.
 

@@ -590,3 +590,14 @@
 - Scores (1-10, honest): plain_reading 6 (71-80: gesture repeats, idioms, long sentences in 76-80); battle_clarity 7 for ch 78 (fight card present, stakes and clock plain), not scored for 71 (warehouse scene has no card: flagged).
 - OWNER DECISION NEEDED: plain_reading below 8 across arc 2 (same as arc 1). Recommend a rewrite pass for repeated gestures and idioms in 71-100 before the arc EPUB.
 - debts: 69 overdue open debts (arc-1/2 threads, due <= ch 100) rolled to "ch 101-150 (rolled 2026-11-30; owner may prune)". The owner should prune or pay them; nothing was paid off in arc 2 by this roll.
+
+### 2026-11-30 - critic pass chapters 71-80 (read in full this session; not independent)
+- Read 71-80 in full. Fixes: ch 71 stray "Eone"; ch 74 "esentence"; ch 75 "Eroof", "no one" capital; ch 76 simile "the way a hot iron", "a moustache the way a brush"; ch 77 "a face like a wet Tuesday"; ch 80 "a face like a boiled ham"; ch 28 "veinline"; ch 55 "eone", "etable"; ch 57 "Espring"; ch 58 "ewall", "ehour"; ch 62 "emorning"; ch 63 "eyear"; ch 64 "ebout", "esingle", "etime"; ch 69 "enight", "edoor"; ch 18 "glass glass"; ch 27 "chalk chalk".
+- Scores (1-10): plain_reading 6 (repeated gesture beats "did not move / did not breathe", similes and idioms in 76-80); battle_clarity 7 for ch 78 (card present), 71 flagged (no card).
+- Owner decision: plain reading below 8 across arc 2.
+
+### 2026-11-30 - critic pass chapters 81-100 (read this session; ch 96-98 read earlier; not independent)
+- Read 81-95 in full; 96-100 read/written this session. Fixes: ch 82 "morning morning"; ch 92 "on a the day"; ch 93 "The Halberg said yes"; ch 94 "The Halberg" (several), "The king" capital, sentence cut "boots. with Felix".
+- Scores (1-10): plain_reading 6 (81-95 gesture repeats and similes: "like a sail", "like eggs in a basket", "a face like a baker's"); battle_clarity 8 for 86-88 (cards present in 87, 88), 6 for 89 (no card; the banner scene is clear through Eden's count).
+- Known weak spots for the owner: long dialogue-free stretches in 76-80; repeated phrases across chapters (see prepass); plain reading below 8 across arc 2.
+- Arc 2 is ready for arc-complete once the owner accepts the plain-reading score below 8 (or orders a rewrite pass).

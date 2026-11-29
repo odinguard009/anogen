@@ -138,9 +138,9 @@ He stood up. The man on the sacks went on breathing, slow and easy, and did not 
 
 Eden climbed the cellar steps into the cold night, and shut the trapdoor softly behind him, so that the man would wake to the same damp dark he had gone to sleep in, and walked back up the lower city alone, through the blue light of the new lamps. Somewhere ahead of him, very faint, a bell began to ring the hour.
 
-He did not count it. He was tired, and his hand ached under the new bandage, and the lamps of the old city slid past the window of the last tram, one after another, like beads on a string. He thought about the words on the paper. He thought about the man's rose, and the way the cellar light had fallen across his sleeping face. *The night of lights.* He thought about nine days, and a glass glass hall, and a boy who listened now, starting that very evening, and who would have to be watched on the night when the lamps were brightest.
+He did not count it. He was tired, and his hand ached under the new bandage, and the lamps of the old city slid past the window of the last tram, one after another, like beads on a string. He thought about the words on the paper. He thought about the man's rose, and the way the cellar light had fallen across his sleeping face. *The night of lights.* He thought about nine days, and a glass hall, and a boy who listened now, starting that very evening, and who would have to be watched on the night when the lamps were brightest.
 
-Back in the dormitory he sat on the bed with the grey envelope in one hand and the list in the other. Both were thin. Together they weighed more than he had expected.
+Back in the dormitory he sat on the bed with the grey envelope in one hand and the list in the other. Both were thin. Together they weighed more than he had expected. Rowan was asleep in the bunk above, snoring softly, with one arm hanging over the edge. Eden counted the snores twice to make sure he was not being watched by anyone else in the room.
 
 He wrote it all down in the report, that night, in plain order, with the times.
 

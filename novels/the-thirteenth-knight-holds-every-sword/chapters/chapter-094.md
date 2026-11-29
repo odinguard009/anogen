@@ -4,7 +4,7 @@ The king signed that morning, at nine, in the grey room behind the great hall.
 
 Eden did not see it. He was not allowed in the room. He read about it that afternoon, in the same newspaper that had called him a silent clerk, beside a long article about the price of coal.
 
-*The king, in his wisdom, has granted the emergency powers requested by the Seal in the interests of public safety. The war budget has been passed by the council in full, after a short debate. Halberg has thanked The king for his trust.*
+*The king, in his wisdom, has granted the emergency powers requested by the Seal in the interests of public safety. The war budget has been passed by the council in full, after a short debate. Halberg has thanked the king for his trust.*
 
 There was a photograph below the article.
 
@@ -56,7 +56,7 @@ The war budget passed the council that afternoon, without a single vote against.
 
 Halberg came out of the grey room at five, with his face flushed and his whiskers bristling and his big hands clasped behind his back. He was surrounded by a knot of ministers, all of whom were talking at once, and all of whom were smiling. The old man with the crumpled face was not among them. He had gone out of the side door, alone, very early, and had not come back.
 
-The Halberg stopped on the steps of the palace, and turned to the crowd.
+Halberg stopped on the steps of the palace, and turned to the crowd.
 
 There was a crowd. There was always a crowd, at the palace, in the afternoon. People stood at the railings with their hats in their hands and their children on their shoulders, watching the great doors open and shut.
 
@@ -88,7 +88,7 @@ He had heard. Everybody had heard. The news had come up the hill from the palace
 
 "Yes."
 
-"To stand at the door of an old hall, in front of the peace party, and the Volkhovar men, and the firm, and the Halberg's guards." The old man's one good eye was narrow. "Do you know what that is, Wren?"
+"To stand at the door of an old hall, in front of the peace party, and the Volkhovar men, and the firm, and Halberg's guards." The old man's one good eye was narrow. "Do you know what that is, Wren?"
 
 "A trap."
 
@@ -114,7 +114,7 @@ Eden heard the rest of it that evening, from Felix, who had been on the palace r
 
 "And who is going to chair it?"
 
-"Ambrose Kell," said Felix, dryly. "He has been invited as an observer. The firm is named in the letter, too. The firm is a *valued partner in the search for peace*, according to the letter. The Halberg wrote it himself, on his own paper, with his own pen."
+"Ambrose Kell," said Felix, dryly. "He has been invited as an observer. The firm is named in the letter, too. The firm is a *valued partner in the search for peace*, according to the letter. Halberg wrote it himself, on his own paper, with his own pen."
 
 Eden said nothing.
 
@@ -146,7 +146,7 @@ It said only one line, in her neat grey hand.
 
 *The old hall at Solmarch has three doors. Only two of them are on the Seal's plans.*
 
-Eden read it under the lamp in the dormitory. The room was quiet, and cold, and smelled of wet boots. with Felix snoring softly in the bed by the window, and the boy in the next bed turning over in his sleep with a murmur about bread. He read it twice. Then he took out his notebook and drew three small squares on a clean page, in a row, and wrote the word *Plans* beside the first two.
+Eden read it under the lamp in the dormitory. The room was quiet, and cold, and smelled of wet boots. With Felix snoring softly in the bed by the window, and the boy in the next bed turning over in his sleep with a murmur about bread. He read it twice. Then he took out his notebook and drew three small squares on a clean page, in a row, and wrote the word *Plans* beside the first two.
 
 He left the third square empty.
 

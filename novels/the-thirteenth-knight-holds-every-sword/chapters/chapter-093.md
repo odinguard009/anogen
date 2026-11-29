@@ -170,7 +170,7 @@ Lysette did not look surprised.
 
 "And Halberg?"
 
-"The Halberg said yes," said Lysette. "And then he went to his rooms, and drank a great deal of wine, and sent for Kell."
+"Halberg said yes," said Lysette. "And then he went to his rooms, and drank a great deal of wine, and sent for Kell."
 
 She picked up her pencil, and turned to a clean page at the back of her book, and wrote one line, very small.
 

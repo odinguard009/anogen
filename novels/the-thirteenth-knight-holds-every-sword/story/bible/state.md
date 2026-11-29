@@ -1,10 +1,10 @@
 # State (restart 2026-11-29)
 
-## Now (after ch 43, Sat 23 Jan, Southern Wall, Eden POV)
-- Clara healed a north-gate cadet's frostbitten fingers with gold light and paid with a nosebleed. Eden held the lamp. Rowan smothered her with blankets and cider. Clara said she is fine with Rowan never seeing her; Eden said that is not fine.
-- Felix sniffed the oil on the east fence and said nothing.
-- Felix finished the bell story at the Saturday fire.
-- The groundskeeper's breath made no cloud, and his shadow did not move. Lysette saw it and turned toward him.
+## Now (after ch 44, Sun 24 Jan, Southern Wall, Eden POV)
+- The Dragon in the grey hall showed Eden Thessa, a round iron shield with a gold thread mended across it. It would not say whose hand mended it.
+- Felix used [Osk] (silver eyes, a silver line along the path) to find hunters in the supply tunnels.
+- Three Ashen men in grey cloaks were hunting Rowan. Eden, Felix and Lysette stopped them. Lysette took hold of Eden's sleeve and kept it.
+- The tunnels under the south road are warm. Felix says the floor warms before a Mawgate opens.
 
 ## Next
-- Ch 44 (Sun 24 Jan): the dream training: the Dragon teaches Eden the shield Thessa in the Vault and will not say whose hand mended it. Awake, the group is sent into the dark supply tunnels. Felix uses [Osk] (first use). Lysette grabs Eden's sleeve in the dark. The tunnel floor is warm; Mawgates are warm before they open.
+- Ch 45 (Tue 26 Jan): expose the groundskeeper Veil before the Mawgate opens. The Veil is Hallowcrest's own and beloved; when it dies the Mawgate tears open under the camp. Lysette uses [Citation] (first use: a replay shows where the Veil was hurt; one short heavy slug on that exact spot; costs her a headache). A short past-tense memory: the court stairs in PR 110, a man with Lysette's eyes.

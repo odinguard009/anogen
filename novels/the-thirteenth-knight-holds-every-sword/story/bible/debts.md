@@ -74,3 +74,5 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 
 - [open] The groundskeeper's shadow does not move with his breath (the Veil tell; Eden saw it at the fire) | planted: ch 43 | due: ch 44-46
 - [open] Felix checked the oil lines on the east fence and said nothing | planted: ch 43 | due: ch 46-50
+- [open] Who sent the Ashen men after Rowan (grey cloaks, ash-grey arm bands) | planted: ch 44 | due: ch 46-52
+- [open] Whose hand mended Thessa's gold thread ('someone I know', the Dragon will not say) | planted: ch 44 | due: ch 52-60

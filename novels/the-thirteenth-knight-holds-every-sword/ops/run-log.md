@@ -364,3 +364,10 @@
 - scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 5, freshness 4
 - notes: Ysolde POV; Wendell file; unopened letter; missing boots
 - quota_note: 
+
+
+### critic pass ch 31-40 - 2026-11-29 - same session, not independent
+- verify_batch 31-40 OK; check_chapter --strict OK on all ten; prepass warnings only for chapters 1-50 (repeated short runs, low dialogue in interludes, reading grade slightly above target in a few).
+- Battle clarity self-score: ch 32 = 8/10 (Choir silence, hand signs, [Tavu] knot and witness); ch 34 = 8/10 (cistern shadow and [Dawnbreak]); ch 36 = 8/10 (mirror light, grey eyes, witness veteran). No fail below 8. Other chapters '-'.
+- First-use check: Ward-plate/mana-lock, [Tavu], [Dawnbreak], [Switcheroo] all have on-page look/body/effect/limit and ledger entries. Seed/Warrant hints placed without an early Full Form.
+- No changes made. Known limit: same session wrote and judged; scripts plus cold text read, not an independent reviewer.

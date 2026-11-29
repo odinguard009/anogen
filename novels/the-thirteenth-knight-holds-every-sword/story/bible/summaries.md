@@ -97,3 +97,7 @@ hook: threat | open: Who is the man in the grey staff coat? | Why did Eden's mot
 ## Ch 24 - The Lanterns
 The night of the Ball. The Seal has ordered Eden not to attend, so he stands on the glass roof above the Atrium. Lysette comes up in a plain grey gown and says Rowan asked her last year and she is glad for him and Clara. At the eleventh bell the lanterns die, and a chandelier on a long chain swings at Seraphine. Eden opens a black gap inside the chandelier's own shadow, and it vanishes; the chain crashes far from her. Fourteen Ashen Embers walk in. One shouts: "The Thornmere boy! Wren! Take him alive. He is ours. The card said so." Lysette says, "Thornmere... What card?"
 hook: reveal | open: What card did the Embers have? | Who sent the fourteen? | What will Lysette do now?
+
+## Ch 25 - Forty Throats
+Eden sends Lysette for the Seal guard, then walks down the iron ribs of the Atrium roof in [Umra], raising [Exa] flat overhead and drawing [Inead] beneath it, which is [Lintel]. Forty hostages sit in a ring on the marble. Ilsabet Rorke, the Crown of Kaldmark, sits on the stage with a frost-veined graft. Merrow sits among the hostages admiring the stitching of a wall hanging. The Embers see only a dark shape. Ilsabet's frost breaks on the shield. Eden stops the blade a finger from her throat. A girl named Hrak with a knife is sent home. The Seal guards arrive. Valerius sees the armor. Lysette watches from the north door.
+hook: reversal | open: Why did Merrow stay until the end? | What is Ilsabet's Crown plan? | Who does Lysette tell about the shield?

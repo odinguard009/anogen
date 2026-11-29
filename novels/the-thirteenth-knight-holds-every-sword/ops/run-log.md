@@ -118,4 +118,9 @@
 ### 2026-11-29 16:13 UTC (23:13 WIB) - tulis bab berikutnya - chapter 24 - ok
 - words: 2006
 - scores: tension 4, surprise 4, emotion 4, battle_clarity 5, voice 4, freshness 4
+- quota_note:
+
+### 2026-11-29 16:22 UTC (23:22 WIB) - tulis bab berikutnya - chapter 25 - ok
+- words: 2116
+- scores: tension 4, surprise 4, emotion 4, battle_clarity 5, voice 4, freshness 4
 - quota_note: 

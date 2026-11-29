@@ -333,4 +333,10 @@
 - words: 2427
 - scores: tension 3, surprise 4, emotion 3, battle_clarity -, voice 4, freshness 4
 - notes: Switcheroo and Warrant hint; lodge eleven men
+- quota_note:
+
+### 2026-11-29 05:41 UTC (12:41 WIB) - tulis bab berikutnya - chapter 36 - ok
+- words: 2069
+- scores: tension 4, surprise 4, emotion 3, battle_clarity 8, voice 4, freshness 4
+- notes: mirror light; grey eyes; Void Heir reading; Hollen boy accusation
 - quota_note: 

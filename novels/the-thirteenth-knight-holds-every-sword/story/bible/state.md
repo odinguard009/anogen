@@ -1,11 +1,11 @@
-# State (after ch 62, Sat 14 Mar, Lysette POV)
+# State (after ch 63, Mon 16 Mar, Eden POV)
 
 ## Now
-- Lysette has the [Witness] (plum-sized, three wheels). The replay of the junior ring shows a gap in the light where Eden stood, which fills with a clean white light. She did not write it.
-- Beatrix Hollen is at the lodge on the north road with a Seal team. She has read Lysette's pages (including "Clean file") and asks to see every note, including the blank page. Lysette agreed to bring the book at seven.
-- Round two of the junior ring (bout 21) was on Saturday at noon. Eden won; reported in passing only.
-- Quarterfinal against Valerius in the senior ring is Monday 16 March.
-- The handkerchief is washed and in a box in Lysette's drawer.
+- Eden lost the quarterfinal to Valerius by a finger's width (a touch to the body, point on the cloth over the left pocket). He chose the narrow loss.
+- Valerius thinks Eden let him win. He walked out. He still has his [Injunction] lines (drawn with his pale greatsword).
+- Ambrose Kell offered Rowan a Lanternhouse sponsorship for his shield (new rim, new boss). Rowan said yes. Clara did not look at him; her face went pale at the coat.
+- Lysette wrote through the whole bout. She has not shown what she wrote.
+- Eden's sample stone is in the left inside pocket of his coat.
 
 ## Next
-- Ch 63 (Mon 16 Mar): the quarterfinal. Eden must lose to protect his cover; Valerius will not accept a slow loss. Eden loses by a finger's width. Valerius is furious. Ambrose Kell offers Rowan a lamp-stone sponsorship (reversal).
+- Ch 64 (Tue 17 Mar): Rowan's bout. Rowan learns that Clara has been turning aside attention meant for him. They quarrel and do not settle it. Rowan stops thanking her out loud. Hook: a stone in the arena cracks and burns a boy's hand.

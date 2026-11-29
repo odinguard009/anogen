@@ -1,11 +1,11 @@
-# State (after ch 66, Sat 21 Mar, Eden POV)
+# State (after ch 67, Tue 24 Mar, Eden POV)
 
 ## Now
-- Eden was questioned at the Seal lodge by Mister (now Garrow) about the lamp. He keeps the sample stone; Garrow says it matches the one in the lamp.
-- Valerius won the semifinal cleanly against Brandmeier. He looked across at Eden.
-- Seraphine's swap moved a judge's chair and then the bell; she learned it moves more than hats.
-- A man on the chapel roof with a blued long rifle (not Nera; no known name) touched his hat brim toward the prince's bench, then vanished. A gargoyle is missing.
-- Eden is out of the Lists (lost the quarterfinal). He sits with the bench as the Committee's guest.
+- Valerius won the Lists final against Dane and has the silver cup. He publicly offered Eden a rematch; Eden refused: "I have already lost to him. By a finger's width." Valerius called him a coward. Eden said yes. The crowd turned cold.
+- The Founders' Day parade route (12 June, noon, on the quay) has a red spur to the warehouse by the old bridge. Margin note in Kell's hand: "Measured by our men this week. Twelve carts. One more."
+- Eden has the parade route folded inside his coat with the sample stone and his father's letter.
+- Rowan's shield has a Lanternhouse rim with a silver lantern. Clara will not look at it.
+- Seraphine saw the margin note and said she will not write it down yet.
 
 ## Next
-- Ch 67 (Tue 24 Mar): the final. Valerius wins and demands a rematch with Eden in public; Eden declines in public. The crowd turns against the quiet boy. Valerius walks off with the cup. Hook: Kell's men measure the Founders' Day parade route.
+- Ch 68 (Wed 25 to Sat 28 Mar): the ledgers after the Lists. Ysolde shows Kell's donations to both factions (the Iron Faction wants the war budget). Eden reads the numbers without asking. Hook: a Vigil order opens on Kell's warehouse.

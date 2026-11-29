@@ -1,11 +1,11 @@
-# State (after ch 60, Wed 11 Mar, Eden POV)
+# State (after ch 61, Fri 13 Mar, Eden POV)
 
 ## Now
-- Silver Lists day one (Tue 10 Mar): Eden won bout 14 quietly against Aubin (north side) by a touch to the shoulder in the banner's shadow. The judge wrote "touch". Aubin says it was luck.
-- Entrant 13, the masked entry, is "Withdrawn" in unsigned ink. Nobody has been masked in the Lists in living memory.
-- An envelope with a red crown-and-sword seal is addressed "Wren." Valerius has challenged Eden to the senior ring, quarterfinals, Monday 16 March.
-- Seraphine saw Eden look at Lysette; she closed her red notebook without writing.
-- Lysette sits on the judges' bench. She has not opened the envelope; she does not like red seals.
+- Eden won round one of the junior ring against Harrod (half point, sleeve). The judge called it "to Wren." Harrod's father sits on the Seal board.
+- Ambrose Kell watched from the east steps and wrote one word on a thick white card. Felix thinks he will write it again on a bigger card.
+- Okoru warned Eden: do not use the same shadow twice in one place.
+- Rowan lost his bout (tripped by his own shield). Clara went to the fountain.
+- Round two is set for tomorrow (bout 21). Quarterfinal against Valerius on Monday 16 March.
 
 ## Next
-- Ch 61 (Fri 13 Mar): first round of the junior ring tourney. Eden must win without being seen to move; the crowd's shadows shift with the flags. A door in a banner's shadow moves his feet one step; the judge calls it luck. Kell watches from the gallery and writes one more.
+- Ch 62 (Sat 14 Mar): interlude, Lysette POV. Her Witness replay shows a light-shaped gap where Eden stood (the Harrow room). Her mother's Seal team arrives in town. She shuts the book before writing the gap. Her mother asks to see her notes (threat).

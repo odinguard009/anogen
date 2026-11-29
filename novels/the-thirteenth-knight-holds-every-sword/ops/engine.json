@@ -31,7 +31,7 @@
     "status": "done",
     "stop_reason": "arc 1 fully written"
   },
-  "critic_through": 50,
+  "critic_through": 60,
   "audit_through": 50,
   "reviewed": {
     "1": "63bb49ea19fcd483",
@@ -83,7 +83,17 @@
     "47": "0db1a74f7ca94f9a",
     "48": "066dc90a70b56e5c",
     "49": "b4f326fa0defc157",
-    "50": "2e1b5eaa692bf289"
+    "50": "2e1b5eaa692bf289",
+    "51": "67ca74098755e498",
+    "52": "5d11268d08eb3e9b",
+    "53": "87646689c93003ff",
+    "54": "d81e2532096709a0",
+    "55": "5ff1c705859c0337",
+    "56": "6127ef2e750678a2",
+    "57": "b2e4f6f7d7dcb501",
+    "58": "3053cc6b4aaf6db1",
+    "59": "b40e459d804d9823",
+    "60": "87a9b1fabbf07ae7"
   },
   "hold": {
     "active": false,

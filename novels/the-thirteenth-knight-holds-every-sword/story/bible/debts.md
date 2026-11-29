@@ -13,7 +13,7 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] Who taught Eden the shield (Okoru: "a dead woman") | planted: ch 6 | due: ch 39-46
 - [open] The black card "Remember Thornmere" (page forty of the grammar book) | planted: ch 7 | due: ch 18-30 (extended: the Thornmere card runs on with the Ember plot)
 - [open] The doctor who wrote "roofs" (Lysette will find him) | planted: ch 7 | due: ch 14-22
-- [open] Who paid Corran (grey dust thief) | planted: ch 8 | due: ch 12-18
+- [open] Who paid Corran (grey dust thief) | planted: ch 8 | due: ch 19-30 (extended: the Lanternhouse card runs to the dance)
 - [open] Strent knows the lullaby and "Thornmere" | planted: ch 8 | due: ch 16-30 (Strent is the Tailor, reveal 185)
 - [open] Sealed envelope from Ysolde ("orders you haven't earned") | planted: ch 9 | due: ch 30-40
 - [open] "Watch the boy with the light" (Ember cell question about one name) | planted: ch 9 | due: ch 20-30

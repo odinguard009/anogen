@@ -859,4 +859,10 @@
 - words: 2369
 - scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 5, freshness 4
 - notes: Rowan refuses the house; card marked willing; Valerius keeps the refusal
+- quota_note:
+
+### 2026-11-29 10:16 UTC (17:16 WIB) - tulis bab berikutnya - chapter 109 - ok
+- words: 2256
+- scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 4, freshness 4
+- notes: first sitting; empty chair; usher's keys; shut rear door; Feliz hears a servant stop
 - quota_note: 

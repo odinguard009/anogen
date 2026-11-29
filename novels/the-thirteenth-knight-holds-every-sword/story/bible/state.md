@@ -1,11 +1,14 @@
-# State (after ch 99, Tue 23 Jun, Eden POV)
+# State (after ch 100, Fri 26 Jun, Eden POV; arc 2 closes here)
 
 ## Now
-- Finals are over. The term closed on Tue 23 June. Students are on their last day as students; from Wed 24 June the Vigil is "only the Vigil".
-- Rowan and Clara settled March: Rowan said sorry; Clara showed the old stove burn on her wrist and explained why she hid it. Rowan will try to stand beside her ("Then teach me").
-- Felix found a flat silver disc with a worn bird in the mud under the river wall after the parade. He keeps it; it is warm. Felix saw a gold light come off the river when the banner went down; Eden says he did not see one; Felix says he did not either.
-- Ysolde gave Eden a sealed cream envelope addressed "Cadet E. Wren. To be opened at Solmarch." She wrote it at someone's request and will not say what it means. Eden keeps it in his coat unopened.
-- The Chancellor's request still stands: Eden at the river-side back door at Solmarch on 2 July.
+- Arc 2 is closed. Cost: twelve carts emptied of stones (stones hidden, not handed to the Seal); one banner lost in the river; a clerk's hand burned; the Vigil blamed in every paper; the Seal has emergency powers (signed by the king on 17 June).
+- Nobody of the circle is lost: Rowan, Clara, Seraphine, Felix, Lysette, Eden (and Okoru) are all here.
+- Rowan and Clara are settled: Rowan stands beside Clara, not in front. Clara's wrist mark is an old stove burn from the spring.
+- Lysette is on the Seal's task force from the first morning after next week, north room, nine o'clock. She writes what she sees; the boy on the roof stays out of her list.
+- Felix keeps a warm silver disc with a worn bird on it, found under the river wall.
+- Ysolde's sealed envelope, "To be opened at Solmarch", is in Eden's coat unopened.
+- A white card with a round leaning hand reached the library step on 26 June: "Liora's boy. I knew her before you were born. Ask me at Solmarch." A word was rubbed out below it; it reads "One more". Eden has not answered.
+- The Concord delegation sits at Solmarch in the old hall on 2 July; Eden stands at the river-side back door by the Chancellor's office's order.
 
 ## Next
-- Ch 100 (Wed 24 to Fri 26 June, arc close): count what the arc cost; the Vigil is blamed in the papers; the Seal is armed; Lysette is on the task force; the stones are gone; the parade is saved; nobody of the circle is lost. Hook: the Concord sits at Solmarch and someone knows his mother's name (reveal).
+- Arc 3 (chapters 101-150) must be expanded from the real text before writing (STATUS line in story/outline/arc-3.md).

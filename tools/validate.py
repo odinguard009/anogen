@@ -119,6 +119,9 @@ def check(lo, hi):
         add("ERROR", f"debts.md:{i}", msg)
     for i, msg in d_warn:
         add("WARNING", f"debts.md:{i}", msg)
+    import reveal_guard
+    for level, where, msg in reveal_guard.check(lo, hi):
+        add(level, where, msg)
     known = canon_tokens()
     seen = Counter()
     for n, raw in texts.items():

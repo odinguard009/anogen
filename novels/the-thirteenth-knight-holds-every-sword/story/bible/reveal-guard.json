@@ -1,0 +1,99 @@
+{
+  "_about": "Machine-readable reveal ladder (owner order 2026-11-30). Each entry: a secret, the first chapter where its explicit form may appear (first_allowed, from secrets.md 'reveal planned'), regex patterns that match the EXPLICIT form only (hints are allowed earlier), and grandfathered chapters that already broke the ladder before this guard existed (WARNING only, owner decides). A new match before first_allowed is an ERROR in validate.py. Edit only on the owner's order.",
+  "entries": [
+    {
+      "id": "hush_flesh",
+      "secret": "Grey grafts are Hush flesh from the Tailor",
+      "first_allowed": 95,
+      "patterns": [
+        "The Hush in the flesh",
+        "grey is flesh",
+        "living flesh"
+      ],
+      "grandfathered": [
+        91,
+        92
+      ]
+    },
+    {
+      "id": "volkhovar_finances",
+      "secret": "Volkhovar finances the Lanternhouse Compact",
+      "first_allowed": 98,
+      "patterns": [
+        "has been a partner of the Volkhovar",
+        "Volkhovar[^\n]{0,200}(finances|pays for|paid for the grafts)"
+      ],
+      "grandfathered": [
+        92
+      ]
+    },
+    {
+      "id": "rowan_lirenne",
+      "secret": "Rowan is of the Lirenne blood (lost heir)",
+      "first_allowed": 110,
+      "patterns": [
+        "Lirenne blood",
+        "Rowan[^\n]{0,120}Lirenne"
+      ],
+      "grandfathered": [
+        106,
+        107
+      ]
+    },
+    {
+      "id": "liora_vault",
+      "secret": "Liora was a Valkyrie of the Vault; Eden opened the Gate and she sealed him",
+      "first_allowed": 175,
+      "patterns": [
+        "Liora[^\n]{0,200}(Vault|Valkyrie)",
+        "(Valkyrie|Vault gate)[^\n]{0,200}Liora"
+      ],
+      "grandfathered": [
+        115
+      ]
+    },
+    {
+      "id": "argentine_heir",
+      "secret": "Eden is the Argentine heir (the Duke is his father)",
+      "first_allowed": 160,
+      "patterns": [
+        "as your father was",
+        "\\*Your father,\\*",
+        "\\*Your father\\.\\*",
+        "\\*Aldous\\.\\*"
+      ],
+      "grandfathered": [
+        58,
+        103
+      ]
+    },
+    {
+      "id": "merrow_regent",
+      "secret": "Merrow is the Regent",
+      "first_allowed": 150,
+      "patterns": [
+        "\bRegent\b"
+      ],
+      "grandfathered": []
+    },
+    {
+      "id": "strent_tailor",
+      "secret": "Strent is the Tailor",
+      "first_allowed": 185,
+      "patterns": [
+        "Strent[^\n]{0,120}Tailor",
+        "Tailor[^\n]{0,120}Strent"
+      ],
+      "grandfathered": []
+    },
+    {
+      "id": "aiwa_planet",
+      "secret": "The planet is alive: Aiwa",
+      "first_allowed": 770,
+      "patterns": [
+        "\bAiwa\b"
+      ],
+      "grandfathered": []
+    }
+  ]
+}

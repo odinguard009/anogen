@@ -1,11 +1,11 @@
 # State (restart 2026-11-29)
 
-## Now (after ch 33, Thu 7 Jan, Southern Wall, Eden POV)
-- The Choir has gone. Rowan talks for an hour.
-- The king inspected the cadets. Ysolde asked about "the second envelope"; the king refused to answer on the Wall.
-- The king told only Cadet Wren: "Your mother would have hated the cold." Eden did not answer, as Okoru ordered.
-- Lysette gave Eden her long dark grey wool scarf. Eden wears it now. Rowan noticed.
-- Eden's mother has no name in the Wall records. Someone told the king about her.
+## Now (after ch 34, Sat 9 Jan, Southern Wall, Eden POV)
+- The Choir node in the wall's cistern is dead. Eden's black opening (plain phrase for his power) pulled the node into deep water. Sound came back all at once.
+- Rowan's light (Dawnbreak) filled the cistern for one breath. Okoru forbade him to use it in the wall again.
+- Eden's hand was steady afterward.
+- Felix now knows Eden opened a black hole in the stone. Eden gave him only the plain answer.
+- At dusk a tall dark shape stood behind the clouds on the southern horizon, turned once, and stopped.
 
 ## Next
-- Ch 34 (Sat 9 Jan): the Choir node in the wall's cistern. Dark water; the group on the steps behind Eden. Eden uses a black opening (the plain phrase for his Door power) to drop the node into deep water. Rowan's [Dawnbreak] light fills the cistern for one breath. Hook: a silhouette taller than the clouds moves on the southern horizon at dusk.
+- Ch 35 (Mon 11 Jan): comic week on the Wall. Frozen bread, a ration lottery, Ysolde's courier asking for Form 13-B for every Husk. Seraphine swaps posts with a snap and a wink (her [Switcheroo] power; first use). Lysette writes her up again. Hook: the form shakes in Lysette's hand.

@@ -61,3 +61,7 @@ hook: reveal | open: How long has Eden known about the mint? | Why does Lysette 
 ## Ch 15 - The Lower City
 On Sunday Eden slips out by the river gate to scout the Embers' house on Tanner's Row. Lysette follows him and issues him a pass card. He takes the long way round so she will not see where he is going. The rose mark is painted on red cloth above the lane. At a bakery under a faded blue-and-gold sign, children who call him "Mister Roof" wait for him. He buys bread for them and does not eat any. Lysette signs the pass card as a truce: "It is not a pardon." At midnight the Dragon stops mid-complaint: "I promised someone."
 hook: question | open: Who did the Dragon promise? | Who paints the rose marks? | Why do the children expect Eden to keep his word?
+
+## Ch 16 - The Ladder Duel
+Crown Prince Valerius Aurenmark calls a Ladder duel in front of the whole year. Lysette reads Valerius's record with Eden: "Do not lose badly. Do not win either." Felix and Rowan come as seconds, with bread. In the duel yard Valerius draws three walls with his greatsword: "This line is not crossed." He calls it [Injunction]. Eden is pressed toward the south bench, then uses the old [Hinge] pivot, hooks Valerius's elbow, and stops the blunt lance tip a finger from the knee as the bell rings. Okoru: "He stopped it." Valerius drops his sword. "Again. And this time try."
+hook: reversal | open: Why did Valerius want to see Eden fight? | Who taught Okoru the Hinge step? | What is Valerius's Verdict made of?

@@ -103,4 +103,9 @@
 ### 2026-11-29 15:47 UTC (22:47 WIB) - tulis bab berikutnya - chapter 21 - ok
 - words: 2002
 - scores: tension 4, surprise 4, emotion 4, battle_clarity 4, voice 4, freshness 4
+- quota_note:
+
+### 2026-11-29 15:49 UTC (22:49 WIB) - tulis bab berikutnya - chapter 22 - ok
+- words: 2009
+- scores: tension 4, surprise 4, emotion 4, battle_clarity 5, voice 4, freshness 4
 - quota_note: 

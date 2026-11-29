@@ -14,3 +14,8 @@
 ## Chapter 21 (done, Mon 7 Dec)
 - Lysette is going to the Ball "to prove I do not care". She has the closed silver locket. Her brother once could not dance at the Ball.
 - Eden's escort is "to be decided" (the Committee's list). Seraphine asked him as a joke. Felix owes Seraphine a bun.
+
+## Chapter 22 (done, Tue 8 Dec night)
+- The Ember cell at the dye-works is broken. The leader escaped by boat. The children are safe with the bakery woman.
+- Vesk (Void Knight, always in black armor) wears [Mott] to fake Embers. He told the cell to move "the stone" before the Ball.
+- The dying Ember: "You're late. The Crown already has the hall." (open question: which Crown).

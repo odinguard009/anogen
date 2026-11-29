@@ -38,3 +38,5 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] Who gave the wrong Ball night (man in grey staff coat with a hat-brim habit) | planted: ch 23 | due: ch 30-40
 - [open] The silver feather mark inside Eden's gauntlet (mother's mark) | planted: ch 23 | due: ch 30-45
 - [paid ch 24] The Seal order to take Eden off the Ball | planted: ch 23 | due: ch 24-25
+- [open] Who wrote the bandit orders and the academy letter (cream stock; grey wide-brim hat that Pim saw; man asked about the Duke's habits) | planted: ch 30 | due: ch 40-50
+- [open] The academy letter says 'late mother' but the Wren file has no mother's name (the blank line) | planted: ch 30 | due: ch 40-50

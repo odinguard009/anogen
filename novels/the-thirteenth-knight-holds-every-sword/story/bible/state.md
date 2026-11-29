@@ -1,10 +1,10 @@
-# State (after ch 85, Fri 12 Jun, 6 am, Lysette POV)
+# State (after ch 87, Fri 12 Jun, about 8 am, Eden POV)
 
 ## Now
-- Parade day, 12 June. Carts one to six went down the Grand Avenue on time. The seventh cart at the old theatre corner turned left into the river road (not on any map) and rolled into the gap between two warehouses. Its driver touched his cap at Lysette's window.
-- Lysette did not tell Rowan. She let him go to the gate with his shield and bread. Rowan thanked her: "Lysette. Thank you."
-- Rowan said his thank-you to Clara's bench in the garden; he has not yet said it to her face.
-- Eden is somewhere on the quay or on a roof (not yet shown). He was told to be in the shadows.
+- Carts one to six are emptied of their stones through black openings under banner shadows, which drain down the old drain line into the hollow and the river. Eden did it alone, with Vesk at the stair.
+- A fake agent in black with a brass card lit a match over the grey dust in cart three; Eden pulled the banner's shadow over the flame. The agent stumbled into the fountain rim. Men in black watch Eden now.
+- The seventh cart is stuck in the gap beside pole twelve, over the hollow. Its banner has a long folded thing inside (Felix's note: "banner inside, long and folded").
+- The figure on the glass hall roof touched its hat brim toward the annex roof.
 
 ## Next
-- Ch 86 (Fri 12 Jun, dawn to morning): the crowd fills the street. Banners swing. Eden waits on a roof with Inead shut. A fake Vigil figure appears and the crowd cheers it. Hook: the first cart stops where no cart should stop.
+- Ch 88 (morning, Fri 12 Jun): the last six carts. A banner rope is cut; Felix's trail confirms the false-bottom cart by sound; the last stones go into a shadow between two banners. Hook: Lysette begins a Witness replay in the street.

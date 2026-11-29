@@ -510,4 +510,9 @@
 ### 2026-11-29 21:50 UTC (04:50 WIB) - tulis bab berikutnya - chapter 85 - ok
 - words: 2027
 - scores: tension 3, surprise 4, emotion 3, battle_clarity -, voice 4, freshness 3
+- quota_note:
+
+### 2026-11-29 21:53 UTC (04:53 WIB) - tulis bab berikutnya - chapter 87 - ok
+- words: 2406
+- scores: tension 3, surprise 4, emotion 3, battle_clarity 8, voice 4, freshness 3
 - quota_note: 

@@ -230,3 +230,10 @@
 - scores: tension 3, surprise 4, emotion 2, battle_clarity -, voice 4, freshness 3
 - notes: war council; bent front; Merrow asks hall
 - quota_note: 
+
+
+### critic pass ch 11-20 - 2026-11-29 - same session, not independent
+- verify_batch 11-20 OK; all ten chapters pass check_chapter --strict; prepass read. Repeated 5-word runs and a few hard words (on paper, atrium) are WARNINGs for chapters 1-50 only.
+- Battle clarity self-score: ch 16 = 8/10, ch 17 = 8/10, ch 11 = 7/10 (graded maze uses one clear turn and witness). No fail below 8 on the two duels; other chapters '-'.
+- Plain language: no banned phrase, no bare dust, no capital Door in narration; [Rill], [Witness], [Injunction], [Hinge], [Kest], [Nera] all have on-page first-use descriptions. No early reveal.
+- No changes made. Known limit: same session wrote and judged; this is a text read plus scripts, not an independent reviewer.

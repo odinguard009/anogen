@@ -65,3 +65,33 @@ At dawn Harrow shouts his middle name to force an awakening and no bell rings. E
 
 ## Ch 50 - The count of the living
 The physician said dead at dawn but Harrow speaks at noon: "She stopped reading me. Hunger is a god. And the Tailor sends regards to Liora's boy." Four oil lines close the nest while dark figures hold the gap, and the camp counts forty living with Clara alive. Felix asks "Eaten today?" Lysette returns the scarf without answering her own replay. Hook: Eden wants one person to see him and is afraid of it, and someone in a palace knows his mother's name.
+
+## Ch 51 - The second envelope's shadow
+Eden returns to rank eight at Hallowcrest and files nine words about the Wall, leaving the dying raider's last words out. Ysolde's note says the second envelope is still in the safe and the letter still holds the key. Lysette silently returns the grey scarf on his desk. At evening muster the headmaster reads the Lanternhouse Compact's offer of cheap mana stones, and Okoru touches his three claw marks. Hook: the cheapest thing in the school has a price nobody has named.
+
+## Ch 52 - The grey seam
+Eden reads the stone contract and finds no box for who tested the stones; Okoru says a cheap thing costs twice. A Lanternhouse cart passes with a grey line in a stone case that moves, and Felix asks where the extra light comes from. Lysette reports that the Compact asked the Committee for a list of students near the Lists' lamps. A grey-coated child delivers leaflets saying the smiling man wants one more. Hook: Eden decides to stand at the showroom window on Saturday.
+
+## Ch 53 - The room at the end
+The group falls back into routine: Seraphine restarts the joke count, Rowan notices people making room for him, and Clara tells him she has been turning questions aside. The group runs the Wall formation in drill and the sergeant has no name for it. Lysette reports her mother's Seal hearing and a task force on the lantern firms. Hook: a form in the capital has a box for a girl who no longer knows where she stands.
+
+## Ch 54 - The war budget
+Valerius POV. Archduke Halberg argues for doubling the war budget; Merrow asks which hall the parade will pass and names the Lampwright Compact. The donor list shows Kell's donation larger than a duke's, with a second ink line under it. Valerius asks Eden why he hides and gets the old answer. Hook: Halberg tells him a suspicion without a form is a rumour.
+
+## Ch 55 - The smiling man
+At the Lanternhouse showroom Ambrose Kell smiles and says he wants one more; three stones show the same grey seam. He offers Eden a place that pays in stones and letters, with a card asking for a parent's name; Eden refuses in six words. A grey-coated man writes his name on a card across the street. Hook: Felix's card reads four, seam, one more.
+
+## Ch 56 - The night clerk
+Vigil in the lamp-house district: Eden ends a Veil wearing the night clerk with Inead's honest light and reads its ledger under the window shadow. Vesk reports three tones, not four. The ledger has Rowan's name beside the date the Lists open and a mark shaped like four. A barge with twelve crates waits at the wharf. Hook: the date is four days away.
+
+## Ch 57 - The fourth note
+The Resonance Bell assessment reads everyone at their rank. Eden gives a quarter-line and rank eight, then the dish gives a second faint note with no draft in the hall; the city master files it as notes taken. Lysette writes the hour and the word after. Okoru says a bell told to ring once can forget and remember when needed. Hook: the report goes to the palace with no column for the second note.
+
+## Ch 58 - Nineteen
+Eden turns nineteen without telling anyone. The Duke's letter remembers three days late and has a gap where a sentence was removed; six pairs of socks arrive. Lysette asks whether he was warm in the winter and he says yes. The Compact demonstrates stones in the cellar and the first shipment arrives early with a grey line in a crate. Hook: a father remembered late and stones arrived early.
+
+## Ch 59 - The false bottom
+On the wharf Eden and Vesk inspect a barge of twelve crates; Felix's Trail hears a space under the sixth the width of a loaf. A docker's sleeve shows a grey line in the arm that moves when he bends his fingers. Vesk says the Hush pays in promises. Lysette reports a masked Wren entered in the senior Lists and paid in coin. Hook: a name Eden did not give was entered for the Lists.
+
+## Ch 60 - The Lists open
+The Lists open under eight new lamps, two with moving grey lines until a Compact man turns them white. Rowan wins loudly; Eden wins quietly by stepping through a flag's shadow, and the judge calls it eagerness. Seraphine watches Eden look at Lysette. Valerius demands a quarterfinal bout with the masked entry and Eden refuses. Hook: Lysette learns the masked fee and the stone contract came from the same desk.

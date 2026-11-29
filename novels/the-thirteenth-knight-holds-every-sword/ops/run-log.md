@@ -507,3 +507,13 @@
 - scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 4, freshness 4
 - notes: Lists open; masked Wren entry; Seraphine sees the look; Valerius demands duel
 - quota_note: 
+
+
+### critic pass ch 51-60 (with audit duty) - 2026-11-29 - same session, not independent
+- verify_batch 51-60 OK after adding canon-keeper summaries 51-60; check_chapter --strict OK on all ten (2085, 2033, 2142, 2087, 2045, 2056, 2127, 2041, 2090, 2073 words).
+- First chapter 51+ where plain_check and battle_check findings become ERRORS: all ten pass grade <=6 and the one battle (ch56) carries a fight card in outline/arc-2.md.
+- prepass: long words are canon (Lanternhouse) or plain enough; stock 5-word runs are the fixed character tags (hands in coat, book under arm), not plot repeats. No ISSUE from check_chapter.
+- Battle clarity self-score: ch56 = 8/10 (window edge, naked lamp reach, Inead grey, one stroke, Vesk witness); ch60 = - (quiet win, no full fight card). No fail below 8.
+- First-use check: [Resonance Bell] (57) has plain look and limit; no label promised in 51-56, 58-60. [Thessa]/[Thessa] loan carried forward from ch47; Felix keeps the relic without asking.
+- AUDIT: debts.md has no open promises; outline-label check passes; arc-2 outline created and committed with ch61 fight card pending; no repeated A1 proposal.
+- Changes made: none to chapter bodies after this review. Known limit: same session wrote and judged; scripts plus cold read, not an independent reviewer.

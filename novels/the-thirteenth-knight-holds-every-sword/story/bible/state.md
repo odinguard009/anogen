@@ -1,11 +1,10 @@
 # State (restart 2026-11-29)
 
-## Now (after ch 37, Fri 15 Jan, Southern Wall, Eden POV)
-- Eden holds the Vigil file for PR 110. It names a nineteen-year-old of the Hollen house, a Wall cadet, held on a treason matter. The statement describes a grey coat on the frost, no face.
-- The grey tick on page four is Eden's own mark. He cannot remember making it.
-- Pages after seventeen have been torn out cleanly and recently. The courier's card reads: "Read it here. Count." Signed Y.
-- Lysette stood the watch beside Eden. She told him to stop looking at her hands and said he will ask one day.
-- Felix and Clara sat with him. Felix said Eden fights like a man who needs nobody.
+## Now (after ch 38, Sat 16 Jan, Southern Wall, Eden POV)
+- Lysette told the group about her brother Corentin Hollen: loud, sang badly, went to the Wall at eighteen, came home colder each winter, was called a traitor, and was removed from the Wall roll.
+- Lysette said she will not kill the man who did it. She will make him tell her why.
+- Eden said nothing. Okoru said some men are named before they are guilty.
+- Eden still wears Lysette's grey scarf. He looks away first, all week.
 
 ## Next
-- Ch 38 (Sat 16 Jan): a night fire with the group. Lysette tells Okoru and the group about Corentin (her brother): his laugh, the treason charge, how he came home colder his last year. Eden says nothing. Hook: Lysette says if she ever finds who did it she will make him tell her why.
+- Ch 39 (Sun 17 Jan): Rowan asks Eden why Lysette hates him. Eden says "She doesn't." Clara understands and drifts closer to Rowan. Okoru tells the old story of a one-armed man who held the cistern with threads while the bells rang by themselves (Unbind hint). Eden lays the first oil line under the camp "for lamps". Hook: Vesk says in Eden's head the Mawgate is closer than the maps say.

@@ -1,19 +1,21 @@
-# State (as of end of ch 7, Mon 9 Nov PR 112)
+# State (as of end of ch 8, Mon 9 Nov PR 112, night)
 
 ## Eden Wren (18)
-- Kept a nap record with six straight lines; added a seventh: "watched."
-- Cinder slipped a black card with a pressed grey flower and "Remember Thornmere" into his notebook. He kept it.
-- Man in grey coat with four buttons watched him from across the hall and wrote one line in a count book, then left by the east door. Felix said the Cinders marked him.
-- Lysette added a second line to his notebook: man in grey, east door, count book, four buttons.
+- Traced grey dust through the Undercroft workshops. Form 13-B stamp crooked, fresh, corner of B missing.
+- Used a small black opening to trap an Ember saboteur; Gorrath's tower shield and Mirelle's **[Sile]** pinned his sleeve. No kill.
+- Note found: "Remember. Store key. Tonight." Kept with the black card.
+- Strent grades by moonlight, apologises to essays, hummed Eden's mother's four notes. His hand has no bandage; saboteur's left hand did. Eden stopped on the stair for one verse.
+- Left his grey-marked glove with Strent, who returned it without asking.
 
-## Lysette Hollen (18)
-- Wrote warrants all day. Recorded "lying down" and "probably". Crossed a lantern without a handle off Seraphine's list. Asked who told Eden about Thornmere.
+## Vesk
+- Says clerk reads the box, not the words. Says certainty is a luxury. Warned Felix not to repeat the fourth Bell tone.
+
+## Felix Ashgrove
+- Heard three Bell tones and a fourth; keeping a list of things he is told not to say.
 
 ## Others
-- Rowan Tallis: spoon plan to catch Eden sleeping; hit the wall once once.
-- Felix Ashgrove: spare spoon; counted the card as a Cinder mark; said truth and honest are not the same.
-- Seraphine: Lantern Ball judge list; put Eden as ninth judge.
-- Oak: nap record, black card, man in grey, east door.
+- Gorrath: tower shield, gentle, does not speak, terrible liar. Mirelle: thin blade, silent.
+- Strent: "My mother sang it. I have never found the words again." Second line has a name he never said.
 
 ## Next
-- Ch 8: Mon 9 Nov night. Undercroft workshops; grey dust trace; Ember saboteur; Gorrath and Mirelle's [Sile]; Vice-headmaster Strent grades by moonlight and hums the lullaby.
+- Ch 9: Thu 12 Nov. Palace debrief with Ysolde; Form 13-B comedy; king asks if Eden eats; sealed envelope; Ember cell target and "watch the boy with the light."

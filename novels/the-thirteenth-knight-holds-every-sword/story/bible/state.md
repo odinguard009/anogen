@@ -25,3 +25,9 @@
 - The ledger names Rowan Tallis and Seraphine as "guests to collect" on the wrong night. The wrong night came from a man in a grey staff coat who touches his hat brim.
 - Eden has a silver feather mark inside his left gauntlet cuff (his mother's mark, same as the handkerchief feather).
 - The Seal has ordered the Wren boy taken off the Ball.
+
+## Chapter 24 (done, Sat 12 Dec, the Ball)
+- The Seal's order kept Eden off the floor; he watched from the glass roof.
+- The chandelier was turned aside by a black gap in its own shadow. Seraphine is safe. Felix gave her his coat.
+- Fourteen Ashen Embers came in. One named "the Thornmere boy, Wren". Lysette heard it and asked "What card?"
+- Lysette has not yet signed Eden's escort line. She says she will decide it properly, not on a balcony.

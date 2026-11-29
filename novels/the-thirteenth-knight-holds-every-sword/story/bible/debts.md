@@ -11,7 +11,7 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] Who signed for Drill Master Stenn after his death (clerk afraid) | planted: ch 6 | due: ch 16-28 (extended: the clerk and the signature come back with the Stenn plot)
 - [open] Rowan's light matches the Lirenne banner | planted: ch 6 | due: ch 40-60
 - [open] Who taught Eden the shield (Okoru: "a dead woman") | planted: ch 6 | due: ch 39-46
-- [open] The black card "Remember Thornmere" (page forty of the grammar book) | planted: ch 7 | due: ch 18-30 (extended: the Thornmere card runs on with the Ember plot)
+- [paid ch 24] The black card "Remember Thornmere" (page forty of the grammar book); the Embers name the card at the Ball
 - [open] The doctor who wrote "roofs" (Lysette will find him) | planted: ch 7 | due: ch 30-40 (extended: the doctor is found in the Seal sweep)
 - [open] Who paid Corran (grey dust thief) | planted: ch 8 | due: ch 19-30 (extended: the Lanternhouse card runs to the dance)
 - [open] Strent knows the lullaby and "Thornmere" | planted: ch 8 | due: ch 16-30 (Strent is the Tailor, reveal 185)

@@ -829,4 +829,10 @@
 - words: 2235
 - scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 4, freshness 4
 - notes: Duke's and Ysolde's letters; seating chart; slip with seated
+- quota_note:
+
+### 2026-11-29 09:46 UTC (16:46 WIB) - tulis bab berikutnya - chapter 104 - ok
+- words: 2623
+- scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 5, freshness 4
+- notes: delegation arrives; Belozerov reads Valerius; Theodora asks for heretics; unlisted valet
 - quota_note: 

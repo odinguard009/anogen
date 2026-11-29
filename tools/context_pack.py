@@ -270,7 +270,7 @@ def build(chapter=None, extra=(), peek=False, part="full", no_tail=False, increm
     if want_s:
         prof, style_omitted = style_for(read(STORY / "style" / "profile.md"), "\n".join(outline_lines(n, 5)), style)
         LAST["style_omitted"] = style_omitted
-        add("Style pack", read(STORY / "style" / "style-pack.md"), 6000)
+        add("Style pack", read(STORY / "style" / "style-pack.md"), 7500)
         add("Style profile", prof, 20000)
         add("Banned phrases", read(STORY / "style" / "banned.md"), 2500)
     if want_d:
@@ -295,7 +295,7 @@ def build(chapter=None, extra=(), peek=False, part="full", no_tail=False, increm
         sec = read(STORY / "bible" / "secrets.md").strip()
         add("Secrets", sec if len(sec) <= 2500 else "[older entries omitted]\n" + sec[-2500:], 2600, diffable=True)
     if want_s:
-        add("Characters", read(STORY / "bible" / "characters.md"), 4600)
+        add("Characters", read(STORY / "bible" / "characters.md"), 5200)
     if want_d:
         add("Last summaries", last_summaries(n), 3500)
         if not no_tail:

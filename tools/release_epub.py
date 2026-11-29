@@ -4,6 +4,7 @@
 Usage: release_epub.py K
 Requires: gh CLI authenticated, build_epub.py --arc K already run.
 """
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -26,7 +27,7 @@ def main():
     if arc.get("status") != "complete":
         sys.exit(f"arc {k} is not complete; release refused")
     conf = settings()
-    folder = Path(conf.get("output_dir", "").strip())
+    folder = Path(os.path.expanduser(conf.get("output_dir", "").strip()))
     if not folder:
         sys.exit("brief.md output_dir is empty")
     epub = folder / f"arc-{k}.epub"

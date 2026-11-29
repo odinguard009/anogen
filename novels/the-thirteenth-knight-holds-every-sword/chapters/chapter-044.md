@@ -92,7 +92,7 @@ He pointed one finger down the tunnel, into the bend, with great precision.
 
 A thin silver line appeared in the air along the path of his finger. It was not bright. It was only there, fine as a hair, running down through the dark like a thread through a needle's eye. It did not go to the walls. It went straight along the floor, into the black, and it was perfectly still.
 
-It was a path. Felix's **[Osk]** had heard something on it, and now the path was drawn.
+It was a path. Felix's **[Trail]** had heard something on it, and now the path was drawn.
 
 "Two," whispered Felix. "Three, maybe. Hunting. They have stopped listening for us."
 

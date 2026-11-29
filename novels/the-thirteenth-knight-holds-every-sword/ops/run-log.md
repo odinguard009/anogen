@@ -273,3 +273,31 @@
 - FINDING: every reviewed scene scores plain_reading 6 or 7 out of 10. The engine threshold is 8. Under engine/plain-reading.md these scenes FAIL the plain-reading gate. Owner decision needed: rewrite arc 1 for plain reading, or accept a lower threshold.
 - FINDING: battle clarity 7/10 in ch 11 and ch 16 (below 8). Same owner decision.
 - Audit (managing editor, due at ch 20): see story/proposals-audit.md.
+
+### critic pass arc 1 (chapters 31-50) - 2026-11-30 - orchestrator inline, same session as the writer
+- Method: read chapters 31-50 in full; prepass.py 31-50; check_chapter --strict OK on all 50.
+- Fixes: ch 44 'Felix's Trail' restored to canon sense name (mechanics: Trail = the pale line showing where boots passed); ch 48 repeated line removed (word count held with one real sentence); ch 36 double blank removed; ch 39 duplicate 'At midday' removed.
+- Honest scores (scale 1-5 for tension, surprise, emotion, voice, freshness; battle /10; plain /10):
+  - ch 31 battle 8: frost line, sergeant demo, Husk probe clear. plain 6. Husk first named with no one-line description (described later in the chapter).
+  - ch 32 battle 7: Tavu binding clear; Mirelle's strike is intentionally unseen. plain 6.
+  - ch 33 plain 6: king scene is talk-heavy; scarf beat clear. 'Your mother would have hated the cold' lands.
+  - ch 34 battle 8: fight card in narration, node killed by black opening, Dawnbreak labelled. plain 6.
+  - ch 35 plain 6: Switcheroo labelled; lottery and joke scenes clear.
+  - ch 36 battle 7: mirror/Inead kill; one line 'It breathed no fog' is unclear (not fixed). plain 6.
+  - ch 37 plain 6: PR 110 torn pages; clear.
+  - ch 38 plain 7: Lysette's brother story, clear and plain.
+  - ch 39 plain 6: oil and Okoru's story; two long sentences.
+  - ch 40 plain 5: average sentence 14.1 words, 13 sentences over 25 words; hard to read. Needs shortening.
+  - ch 41 plain 5: 14 sentences over 25 words; 'It was not. But nobody argued.' is unclear.
+  - ch 42 plain 6: thirteen voices scene clear; 'Eleven of the thirteen voices came from Rowan's side' is unclear.
+  - ch 43 plain 6: Clara heals; groundskeeper's shadow clear.
+  - ch 44 plain 6: Dragon dream and Osk/Trail sequence; labels present.
+  - ch 45 battle 6: groundskeeper kill; four or five actions in one scene; Citation, Inead, Osk labelled. Plain 6.
+  - ch 46 battle 6: Ithe, Wyl, Exa mechanics; three powers in one scene (over the rule of 3 active characters? not measured). Plain 6.
+  - ch 47 plain 6: Thessa mechanics; name 'Perrin' and feather mark set up.
+  - ch 48 battle 7: Grask named in narration; Harrow fight is clear. Plain 6.
+  - ch 49 battle 8: count sequence, Lampwick, arm split. Plain 6.
+  - ch 50 plain 6: Okoru counts; quiet close.
+- FINDING: every chapter 31-50 is below the plain_reading threshold of 8 (scores 5-6). Chapters 40 and 41 are the weakest (5/10).
+- FINDING: battle 6-7 in ch 36, 45, 46, 48. Below 8.
+- Gate status: critic pass recorded; plain and battle scores are below the engine threshold. Owner decision needed (see story/proposals-audit.md).

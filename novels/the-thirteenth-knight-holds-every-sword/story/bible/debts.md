@@ -2,7 +2,7 @@
 
 Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as `[paid ch N]`. No open debt may lack a due number. Add a line here in the same commit as the chapter that plants it.
 - [paid ch 26] Lysette keeps Eden's handkerchief (silver feather) "to wash it" | planted: ch 1 | due: ch 30-40 (extended: the handkerchief comes back in the Seal sweep)
-- [open] The flowers and the dream go quiet near Lysette | planted: ch 1 | due: ch 34-42 (extended: the flowers go quiet again at the Wall)
+- [open] The flowers and the dream go quiet near Lysette | planted: ch 1 | due: ch 50-58 (extended: the flowers go quiet again at the Wall)
 - [open] Valerius knows Eden is hiding; Lysette asks "Why does the Prince know him?" | planted: ch 2 | due: ch 38-46 (extended: Valerius asks why Eden hides again at the Seal raid)
 - [open] The locked door with the silver hairpin (dream) | planted: ch 2 | due: ch 60-70
 - [open] Who calls Year 5 families in their mothers' voices (Solmarch exchange list; Rowan circled) | planted: ch 3 | due: ch 36-44 (extended: the Year 5 calls return with the Seal raid)
@@ -45,7 +45,7 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [paid ch 32] The frost line reaches the iron hook: Okoru's call word 'Hook' (Eden taps the stone; Lysette moves) | planted: ch 31
 - [open] Mirelle struck a Husk unseen beside Eden; Eden wrote a name for Lysette, who did not answer | planted: ch 32 | due: ch 36-44
 - [open] The tall shape in the white fields counts the stones and goes away | planted: ch 32 | due: ch 40-50
-- [open] Who is moving under the Southern Wall (the Choir's hum has a shape) | planted: ch 32 | due: ch 34-42
+- [paid ch 34] Who is moving under the Southern Wall (the Choir's hum had a shape: the node in the cistern) | planted: ch 32
 - [open] Who told the king that Eden's mother would hate the cold (she has no name in the Wall records) | planted: ch 33 | due: ch 40-50
 - [open] The second envelope (Ysolde asks the king; he refuses on the Wall) | planted: ch 33 | due: ch 36-44
 - [open] The tall dark shape behind the southern clouds (turned once, then still) | planted: ch 34 | due: ch 40-50

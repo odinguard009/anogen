@@ -807,3 +807,8 @@
 - Fixed: removed the 12 duplicate active summaries (archive copies retained); ch3 now uses **[Exa]** and **[Inead]** at first use; ch13 uses **[Witness]** in dialogue; ch45 now has a plain first use of **[Citation]** with its look, range and cost; four stray capital The typos corrected; Founders added to canon_names.txt.
 - Engine tool audit: test_tools.py golden fixture State/Debts/Secrets rebuild had a pre-existing failure. Root cause: ctx_compare read the cache AFTER the incremental pack overwrote it, and Windows CRLF in fixture memory files created phantom blank lines. Fixed ctx_compare (snapshot cache before pack B, normalize fixture files with newline=\n, decode pack bytes without universal-newline translation) and made context_pack.apply_diff tolerate blank lines inside hunks. Golden fixture and all its subchecks now PASS.
 - validate.py 1-100 now has 0 ERRORs and 0 WARNINGs once the fixed files are committed. No chapter body changed after this review except the seven named above; those need rereview before any further writing.
+
+
+### Re-release after full review - 2026-11-29
+- Rebuilt and re-released both cumulative EPUBs with the seven corrected chapters: arc-1 https://github.com/odinguard009/anogen/releases/tag/arc-1 ; arc-2 https://github.com/odinguard009/anogen/releases/tag/arc-2 .
+- validate.py 1-100: 0 errors, 0 warnings; test_tools golden fixture now passes.

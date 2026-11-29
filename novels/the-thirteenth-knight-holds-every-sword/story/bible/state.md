@@ -1,12 +1,11 @@
 # State (restart 2026-11-29)
 
-## Now (after ch 40, Mon 18 Jan, Ysolde POV)
-- Eden's report to the Seal: pages 17 to 19 of the PR 110 file are missing and his mark is on page four.
-- Strent's academy letter's line "late mother" has no basis in the school file. Ysolde suspects someone erased the mother's name on purpose.
-- Liora's physician Wendell left the household the week she died. His file was mostly removed.
-- Liora's sealed envelope ("Ysolde") is in Ysolde's safe; she has not opened it.
-- The king refuses to open his second envelope: "Not on the Wall."
-- A groundskeeper's boots, wet with old oil, were found by the east fence. The bellwire brought the report to Ysolde after midnight.
+## Now (after ch 41, Thu 21 Jan, Southern Wall, Eden POV)
+- The old road runs under the east fence through a grey iron hatch, 41 steps from the fence. Eden marked the way back with oil.
+- A tunnel runs south under the fields, with pale grey patches on the walls. A grafted man (stitched arm, half-sewn mouth) hums the groundskeeper's song and says "the one who pours the oil."
+- The red-eared conscript's cuff went to bark from one drop of grey. A grey mark stays under his skin. Eden lost his own name for one heartbeat in the tunnel.
+- Lysette counted the same 41 steps and wrote it on her list.
+- A hobnailed boot print with pine oil on the sole leads deeper into the tunnel.
 
 ## Next
-- Ch 41 (Tue 19 to Thu 21 Jan): three nights of scouting the Mawgate route with Vesk. Eden maps the tunnel mouth under the camp and lays oil lines ahead of himself. Grafted humans in the tunnel. Sealed ward-plate gloves and hoods. A conscript's unsealed cuff goes grey from one drop of Husk blood. Hook: a hobnailed groundskeeper's boot print in the grey tunnel.
+- Ch 42 (Fri 22 Jan): comic. Gorrath covers Eden's absence at roll call; Lysette's attendance raid. Seraphine's snow-fort war. Felix's bell story is due (he promised). Hook: Lysette asks where Eden actually goes at night; he says "The roof." There is no roof.

@@ -67,3 +67,5 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] Liora's sealed envelope marked 'Ysolde' in the Seal safe (unopened) | planted: ch 40 | due: ch 50-60
 - [open] Physician Wendell: where he went after Liora's death (file mostly removed) | planted: ch 40 | due: ch 46-56
 - [open] The Duke asked the Seal in pencil to keep his son off every list | planted: ch 40 | due: ch 50
+- [open] The one who pours the oil (the grafted man's words; who walks the old road) | planted: ch 41 | due: ch 44-52
+- [open] The grey mark under the red-eared conscript's skin (where the grey sat) | planted: ch 41 | due: ch 44-52

@@ -198,4 +198,9 @@
 ### 2026-11-29 16:52 UTC (23:52 WIB) - tulis bab berikutnya - chapter 40 - ok
 - words: 1990
 - scores: tension 4, surprise 4, emotion 4, battle_clarity 4, voice 4, freshness 4
+- quota_note:
+
+### 2026-11-29 16:54 UTC (23:54 WIB) - tulis bab berikutnya - chapter 41 - ok
+- words: 2017
+- scores: tension 4, surprise 4, emotion 4, battle_clarity 4, voice 4, freshness 4
 - quota_note: 

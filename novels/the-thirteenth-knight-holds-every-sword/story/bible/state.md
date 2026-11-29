@@ -1,10 +1,11 @@
-# State (after ch 77, Fri 8 May, Eden POV)
+# State (after ch 78, Fri 8 May, Eden POV)
 
 ## Now
-- Seraphine's swap: works in the same light, short range, twice in a row without tiring. The swap of a teacher's hat moved the owner, not the hat.
-- Eden has thought of the glass hall in the lower city: many doors, many people in the same light. Felix noticed.
-- Okoru: "Be careful with the doors. They always remember who went through them."
-- School cellar: a cracked lamp stone in the old stores under the dining hall. A grey line is climbing the leg of a rack with a blue label stamped A.K. Kell's mark.
+- The school cellar's cracked lamp stone was folded into a black gap under the barrel's shadow and gone. The rack's A.K. label was warm after.
+- The school says the Thirteenth did it. The Seal wrote to ask why the school did not report the cellar. Garrow sat at the high table at lunch.
+- The Lanternhouse office safe by the gas works was opened in the night: one shot through the lock from the north roof; the door stayed shut; the papers and cards were taken. Felix heard it from a porter who was in the yard.
+- Okoru: "Things that breathe always come back. They only choose a different door."
+- Eden's sample stone has been warm since the cellar. He has not told anyone.
 
 ## Next
-- Ch 78 (Sat 9 to Thu 14 May): the cellar. Battle card: place = school cellar, barrel shadow, stair lamp, a crate of wool socks; foe = a cracked mana stone with a moving grey seam; stakes = no fire in the cellar, no witness sees a door; clock = the smell reaching the corridor. Eden shuts it in a door made in a barrel's shadow. The school says the Thirteenth did it. Hook: Hald opens a Lanternhouse safe with one shot.
+- Ch 79 (Sat 9 to Wed 20 May): the opened safe. Hald has taken a ledger and left the lock whole; Kell's men hunt the thief. Eden reads the route of the last cart from a porter's bill. Hook: the ledger names Volkhovar money.

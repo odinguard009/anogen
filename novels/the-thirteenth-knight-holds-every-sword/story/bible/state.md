@@ -1,10 +1,10 @@
 # State (restart 2026-11-29)
 
-## Now (after ch 44, Sun 24 Jan, Southern Wall, Eden POV)
-- The Dragon in the grey hall showed Eden Thessa, a round iron shield with a gold thread mended across it. It would not say whose hand mended it.
-- Felix used [Osk] (silver eyes, a silver line along the path) to find hunters in the supply tunnels.
-- Three Ashen men in grey cloaks were hunting Rowan. Eden, Felix and Lysette stopped them. Lysette took hold of Eden's sleeve and kept it.
-- The tunnels under the south road are warm. Felix says the floor warms before a Mawgate opens.
+## Now (after ch 45, Tue 26 Jan, Southern Wall, Eden POV)
+- The groundskeeper was a Veil. Lysette's [Citation] found the old wound under his left shoulder blade; Eden's gold light killed him. He fell to grey dust.
+- The old road under the east fence is a Mawgate. It tore open under the camp when the Veil died. Husks and grafted Embers came out in step.
+- The oil fire cut the barracks off from Eden. He stands on the wrong side of the fire.
+- A memory: the court stairs in PR 110. A man with Lysette's eyes lifted an open hand; Eden raised his blade. Eden has not told anyone.
 
 ## Next
-- Ch 45 (Tue 26 Jan): expose the groundskeeper Veil before the Mawgate opens. The Veil is Hallowcrest's own and beloved; when it dies the Mawgate tears open under the camp. Lysette uses [Citation] (first use: a replay shows where the Veil was hurt; one short heavy slug on that exact spot; costs her a headache). A short past-tense memory: the court stairs in PR 110, a man with Lysette's eyes.
+- Ch 46 (Wed 27 Jan): get the people out of the camp while the Mawgate is open. Husks and Ashen Embers move together. Okoru is cut off. The group is the nearest unit. Eden must cross the fire. Valerius's Lance One arrives late. Keep it plain; [Ithe] is Rowan's gold burst from his baton, and [Wyl] is Clara's green line (use only if the outline needs them).

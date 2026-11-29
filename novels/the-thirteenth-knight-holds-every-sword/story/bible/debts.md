@@ -23,8 +23,8 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] The man in the staff coat watching Rowan (touched his hat) | planted: ch 11 | due: ch 44-52 (extended: the staff-coat man returns with the Seal raid)
 - [open] Lysette keeps bringing Eden lunch ("Committee efficiency") | planted: ch 12 | due: ch 50-58 (extended: rolled over after the Mawgate arc)
 - [open] The black gap in the lamp-house ghost-light (Lysette will look for the door) | planted: ch 13 | due: ch 40-60 (reveal 140)
-- [open] Who wears the lamplighter's coat (Veil) and who gave the order | planted: ch 13 | due: ch 34-45 (extended: the Veil coat is traced in the Seal sweep)
-- [open] The pale square on the Committee wall (frame removed) | planted: ch 13 | due: ch 34-45 (extended: the frame is found in the Seal sweep)
+- [open] Who wears the lamplighter's coat (Veil) and who gave the order | planted: ch 13 | due: ch 50-58 (extended: rolled over after the Mawgate arc)
+- [open] The pale square on the Committee wall (frame removed) | planted: ch 13 | due: ch 50-58 (extended: rolled over after the Mawgate arc)
 - [open] The Dragon promised someone (who?) | planted: ch 15 | due: ch 44-52
 - [open] The rose mark (Embers) and the house on Tanner's Row | planted: ch 15 | due: ch 38-46 (extended: the rose house is found in the Seal raid)
 - [open] "My father knows who you are. So do I." (Valerius) | planted: ch 17 | due: ch 38-46 (extended: Valerius says the line again at the Seal raid)
@@ -36,7 +36,7 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] Valerius wrote "lanterns" under Eden's name; Merrow asked about the east hall | planted: ch 20 | due: ch 50-58 (extended: rolled over after the Mawgate arc)
 - [open] "Escort: to be decided" on Eden's dance line (who wrote it) | planted: ch 20 | due: ch 44-52
 - [open] Who gave the wrong Ball night (man in grey staff coat with a hat-brim habit) | planted: ch 23 | due: ch 44-52
-- [open] The silver feather mark inside Eden's gauntlet (mother's mark) | planted: ch 23 | due: ch 30-45
+- [open] The silver feather mark inside Eden's gauntlet (mother's mark) | planted: ch 23 | due: ch 50-58 (extended: rolled over after the Mawgate arc)
 - [paid ch 24] The Seal order to take Eden off the Ball | planted: ch 23 | due: ch 24-25
 - [open] Who wrote the bandit orders and the academy letter (cream stock; grey wide-brim hat that Pim saw; man asked about the Duke's habits) | planted: ch 30 | due: ch 40-50
 - [open] The academy letter says 'late mother' but the Wren file has no mother's name (the blank line) | planted: ch 30 | due: ch 40-50
@@ -63,7 +63,7 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] The Mawgate: the old road under the east fence where Eden poured oil; how far it runs | planted: ch 39 | due: ch 41-46
 - [open] Who is Mirelle (she watches Eden's oil line and says 'Good') | planted: ch 39 | due: ch 42-50
 - [open] The one-armed man buried by the south gate who tied the bells with threads (Okoru's story) | planted: ch 39 | due: ch 50
-- [open] Who wears the groundskeeper's boots (found wet with old oil by the east fence) | planted: ch 40 | due: ch 45-46
+- [paid ch 45] Who wears the groundskeeper's boots (the groundskeeper was a Veil; he burned the oil line)
 - [open] Liora's sealed envelope marked 'Ysolde' in the Seal safe (unopened) | planted: ch 40 | due: ch 50-60
 - [open] Physician Wendell: where he went after Liora's death (file mostly removed) | planted: ch 40 | due: ch 46-56
 - [open] The Duke asked the Seal in pencil to keep his son off every list | planted: ch 40 | due: ch 50
@@ -72,7 +72,10 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] Where Eden really goes at night (Lysette asked for the roof; he said the roof) | planted: ch 42 | due: ch 44-50
 - [open] Gorrath's thirteen voices (how the trick works, who it protects) | planted: ch 42 | due: ch 44-50
 
-- [open] The groundskeeper's shadow does not move with his breath (the Veil tell; Eden saw it at the fire) | planted: ch 43 | due: ch 44-46
+- [paid ch 45] The groundskeeper's shadow does not move with his breath (the Veil tell; Lysette saw it at the fire)
 - [open] Felix checked the oil lines on the east fence and said nothing | planted: ch 43 | due: ch 46-50
 - [open] Who sent the Ashen men after Rowan (grey cloaks, ash-grey arm bands) | planted: ch 44 | due: ch 46-52
 - [open] Whose hand mended Thessa's gold thread ('someone I know', the Dragon will not say) | planted: ch 44 | due: ch 52-60
+
+- [open] The Mawgate opened under the camp when the Veil died; the barracks are cut off by the fire | planted: ch 45 | due: ch 46-47
+- [open] The court stairs in PR 110: a man with Lysette's eyes and grey under his skin, Eden's blade, his confirm mark (Lysette does not know) | planted: ch 45 | due: ch 50-58

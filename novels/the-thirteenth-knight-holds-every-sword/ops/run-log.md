@@ -156,4 +156,10 @@
 - words: 2000
 - scores: tension 2, surprise 3, emotion 3, battle_clarity -, voice 4, freshness 3
 - notes: form comedy; king and envelope; Ysolde approves Lysette
+- quota_note:
+
+### 2026-11-29 00:39 UTC (07:39 WIB) - tulis bab berikutnya - chapter 10 - ok
+- words: 2000
+- scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 5, freshness 4
+- notes: Lysette POV; handkerchief left on roof; mother's letter
 - quota_note: 

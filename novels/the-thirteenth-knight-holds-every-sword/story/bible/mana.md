@@ -35,4 +35,4 @@ Registration: in Verandel, Tenets registered with the middle name at the order o
 
 **Job gauge (aura).** Each class/job has its own gauge mechanic on top of mana. All share mana; gauge builds/spends differ by job. See power-system.md.
 
-**Spirit bond.** Some knights bond with a spirit/beast (great spirit of Elysmar). Not all can. Bond gives sense, aid, mana sharing, unique skill. Eden's bond: black mechanical horse in black armor.
+**Spirit bond.** Some knights bond with a mechanical spirit beast (a fragment of the great spirit of Elysmar). Not all can. Bond gives sense and aid. Eden's bond: [Corvine], a black mechanical horse with a centaur mode (spirits.md).

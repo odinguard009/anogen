@@ -95,7 +95,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 | ash | what is left after a fire; never used for an enemy |
 | black plates | Umra, Eden's black armor |
 | gold sword | Inead, the sword of gold light |
-| black lance | Exa, carried in a case on his back; one tap on its ring folds it into a small black shield |
+| black lance | Exa, called up out of Eden's shadow; one tap on its ring opens it into a tall black shield (never a case) |
 | pale wall | Valerius's line made real by his spoken sentence; one short breath each |
 | tall shield | [Exa] opened out; flat, point above the top edge; NOT the round shield [Thessa] |
 | gauge | the build-and-spend feeling of a job on top of mana; not a level or a number | 
@@ -108,8 +108,8 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 | clean light | a mana-lamp at full white, a Bell ward's white light, or Inead's gold light |
 | Hierarch | a general-class Hushborn with a human-level mind and one theme; seven known |
 | Tharn | Hierarch behind the Mawgate nest; felt in ch 34, blocked in ch 50 |
-| spirit contract | a promise: a memory given, a sense received, broken by a lie or a hurt done to an innocent |
-| spirit mark | one small fixed shape on a bonded knight's armor; no glow, no speech |
+| spirit contract | a promise: a memory given, a sense received, broken by a lie or a hurt done to an innocent; the spirit beast is mechanical and called only when needed |
+| spirit form | a spirit beast's base form, mount, armor layer, or transform (vehicle or weapon); the beast is never human-shaped except [Corvine]'s centaur mode |
 
 ## Capital letters (short rule)
 Named gear, powers, techniques, jobs, classes and Forms are always **[Name]** in bold brackets, in narration and in dialogue. Common nouns stay lowercase: knight, job, class, gauge, mana, aura, group. Creature kinds keep capitals: Veil, Husk, Hushborn, Choir, Stalker, Mawgate, Hierarch. "Door" alone is never the power; write "a black opening" or Melsche Door. Tap is the movement; knock is only a real door or [Knock and Answer]. Full rules: story/style/capitalization.md.

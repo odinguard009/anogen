@@ -78,7 +78,7 @@ Slow blink before he finishes. One tap on the ring at the lance end when he deci
 ## REVISION NOTE (2026-11-27)
 - Era: 1990s feel; invasion 500-600 years; scale 3x Earth; population 80% of Earth.
 - Battle system: FFXIV-inspired jobs + mana + per-job aura/gauge. See tech.md for armor/weapons per job. Job list uses proper unique names (Silent Assassin, Dragon Knight, etc.).
-- Spirit contracts: main knights bond with spirits/beasts; great spirit origin. See spirits.md.
+- Spirit beasts: mechanical magical animals, called only when needed, never always present (spirits.md).
 - Mother truth delayed to ~ch 425; romance confession delayed to ~ch 637.
 - 13 Knights + Tutor wear black armor; armor labels always written.
 - Power reconfigured: Year 5 = active knight level. See characters.md for job assignments.

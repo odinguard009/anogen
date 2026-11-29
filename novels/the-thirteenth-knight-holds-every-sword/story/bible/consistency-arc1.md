@@ -23,7 +23,7 @@ A scan of chapters 1–50 found the same thing called by two names, and special 
 | Gun | **mana-lock musket** | "a gun with a small spell in a glass tube" | rifle (unless a pistol) |
 | Train | **veinline** | "a train on vein-steel rails" | train line (only after first use) |
 | Round shield | **Thessa** | "a round iron shield that comes back to its holder" | round shield (after first use) |
-| Black lance | **Exa** | "a black lance kept in a case on his back; one tap on its ring opens it into a TALL flat shield" | spear, door-shield, small shield, round shield for Exa |
+| Black lance | **Exa** | "he called the shield up out of his shadow; one tap on its ring opens it into a TALL flat shield" | spear, door-shield, small shield, round shield, case or sling for Exa |
 | Black sword | **Inead** | "a sword made of gold light" | blade (only in dialogue) |
 
 ## 3. People — first use must link given name and surname
@@ -89,7 +89,7 @@ Rule: write one plain sentence of what the reader can see at first use. After th
 
 | **class / job / gauge** | "The school wrote him down as a knight. Today he worked as a Black Lancer. His chest tightened as the move filled, then went loose when he spent it." | "his class", "his job", "the tight feeling" | not a level or a number; one reading or one gauge line per chapter |
 | **grey eye** (Veil) | "The lamp was turned to full white. For one breath the woman's eyes were flat grey, then they looked normal again." | "the grey eyes" | only in clean light; sun and fire do not do it |
-| **spirit contract** | "The black panther stepped out of the shadow and put its head against his hand. He had given it a place he remembered; it gave him a path he could hear." | "the panther", "his spirit" | a lie or a hurt to an innocent makes it go quiet |
+| **spirit beast** | "The mechanical panther came up out of the shadow, its plates cold and quiet. He gave it a place he remembered; it gave him a path he could hear." | "the panther", "his spirit beast" | called only when needed; a lie or a hurt to an innocent makes it go quiet |
 | **Form / [Unbind]** | "A bell rang once, far away. For one breath the rule around him changed." | "his Form" | the Full Form needs the middle name spoken aloud; Warrant does not |
 | **black soldiers** (Eden) | "Three dark figures stood up out of the shadow. A white thread showed where a face should be. They made no sound." | "the dark figures", "the black soldiers" | mana each minute; never kill humans; strong light closes the exit |
 

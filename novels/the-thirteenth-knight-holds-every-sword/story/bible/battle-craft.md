@@ -115,14 +115,14 @@ SUPERSEDED where it conflicts by story/bible/power-system.md (owner order 2026-1
 ## REVISION NOTE (2026-11-27)
 - Era: 1990s feel; invasion 500-600 years; scale 3x Earth; population 80% of Earth.
 - Battle system: FFXIV-inspired jobs + mana + per-job aura/gauge. See tech.md for armor/weapons per job. Job list uses proper unique names (Silent Assassin, Dragon Knight, etc.).
-- Spirit contracts: main knights bond with spirits/beasts; great spirit origin. See spirits.md.
+- Spirit beasts: mechanical magical animals, called only when needed, never always present (spirits.md).
 - Mother truth delayed to ~ch 425; romance confession delayed to ~ch 637.
 - 13 Knights + Tutor wear black armor; armor labels always written.
 - Power reconfigured: Year 5 = active knight level. See characters.md for job assignments.
 - Scale/population consistency required in all measurements.
 
 ## Battle rules: spirit contracts and Forms (owner check 2026-11-29)
-- **Spirit contract.** A bonded knight calls the bonded spirit or beast in battle. The spirit appears in one beat with the armor's flash (light or shadow), and its mark shows on the armor (armor.md). A spirit acts in clear, single actions (one hit, one block, one scout run); it tires and needs its bond's mana. It never wins a fight alone against a titan. Spirits are named in the chapter's battle card as "bond: [Spirit]" only when they take part. Canon spirits: spirits.md (Eden's black mechanical horse, Lysette's silver crane, and the rest listed there).
+- **Spirit contract.** A bonded knight calls a mechanical spirit beast only when the scene needs it (spirits.md). It may come alone, with the armor, or in a combined form. It is never always present, and it never appears only in titan fights. Its three uses are mount, armor layer, or transform (vehicle or weapon); Eden's [Corvine] also has a centaur mode. The style of the fight belongs to the knight, and the spirit follows it. A spirit acts in clear, single actions (one hit, one block, one scout run); it tires and needs its bond's mana. It never wins a fight alone against a titan. Spirits are named in the chapter's battle card as "bond: [Spirit]" only when they take part. Canon spirits: spirits.md (Eden's black mechanical horse, Lysette's silver crane, and the rest listed there).
 - **Form (the bankai-like awakening).** The Form is power-system.md section 14: Unbind, the full state, with its trigger test, bells, limit broken for one to five minutes, and the hollow days after. In battle it appears only on its canon date. The card must show the test first (the conviction under real cost, then the middle name spoken aloud), the bells, the one idea (table in power-system.md), and the hollow cost after the fight. Label: **[Unbind: Form name]** at the moment the name is spoken.
 - **Seed and Warrant (earlier stages).** Before a Form, a battle may show only a Seed (a small body or object reaction, no name) or a Warrant (the limit slips for one heartbeat, no bells). Arc 1 gives Seeds and Warrants to the circle; Full Forms are not in arc 1.
-- **Armor and weapons in battle.** Armor applies in one beat (armor.md). Weapons come out of Eden's shadow (gear.md). Every battle card names the corak of the gear it uses, at least once per fight.
+- **Armor and weapons in battle.** Armor applies in one beat (armor.md). Each user keeps their weapons in their own way (gear.md), and Eden's come out of his shadow. Every battle card names the corak of the gear it uses, at least once per fight.

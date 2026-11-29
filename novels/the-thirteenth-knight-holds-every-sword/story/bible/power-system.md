@@ -213,7 +213,7 @@ The registry cannot read beings it did not birth. Eden sees the Pillars' roles o
 | Eden | [Threshold] | a door closes on an attack | swallows it, can release it later | one attack at a time; Frost | ch 180 |
 | Lysette | [Citation] (legal joke) | one short heavy slug from one of her two guns, placed on the exact spot a replay showed was hurt | drops a bigger fighter | needs a replay first: headache; short range; one shot per gun before the gauge refills | ch 45 |
 | Rowan | [Ithe] | spear held high, a gold burst from the tip | burns Husks back, throws hard shadows | leaves him cold and easy to see | ch 46 |
-| Felix | [Osk] | kneels, eyes shut, one arrow down the path he hears | hits around a corner in the dark | one arrow, total quiet | ch 44 |
+| Felix | [Osk] | kneels, eyes shut, one rifle shot down the path he hears | hits around a corner in the dark | one shot, total quiet | ch 44 |
 | Valerius | [Injunction] (legal joke) | sword drags a line; "This line is not crossed." | a pale wall rises from the line | one breath per wall | ch 16 |
 | Seraphine | [Switcheroo] (her joke) | a snap of the fingers, a wink | swaps her place with someone within ten steps | small tank; fails in honest light | ch 35 |
 | Clara | [Wyl] | staff touches the ground; a green line runs out | Husks cannot cross the line | she feels each blow on it | ch 46 |
@@ -341,7 +341,7 @@ Year 5 top ten (the Ten) = line-knight standard already; the top five are at the
 | Clara (3) | 4 | line knight as healer: keeps six wounded alive in a fight | three Postings on a Wall hospital line; has lost patients |
 | Lysette (4) | 4 | line knight plus: aura 20 min; Witness gives her reads no line knight has; her two short guns place a heavy slug where a replay showed the joint | three Postings, all rear or escort duty (the third, summer PR 112, on a hospital-convoy line behind the Choir sector, at her own request after the Hollen shame); a convoy escort fight at 17 (Year 4) where she held a wagon with two soldiers down; has killed. Her weakness is not skill: she needs still time and a clean read |
 | Seraphine (6) | 3 | line knight in misdirection; small tank | three Postings; the lodge kidnapping at 12 (story) |
-| Felix (19 on the Ladder) | 3 | line knight with a bow: out-ranged anything he could see | his father is a scout-captain; three Postings as scout |
+| Felix (19 on the Ladder) | 3 | line knight with a rifle: out-ranged anything he could see | his father is a scout-captain; three Postings as scout |
 | Eden (8) | 3 rung (faint 4th hidden) | public: line knight, "average of the Ten". True: far past every row above, hidden on purpose (Bells 3 shown) | since age 12: Vigil kills |
 So the cast is competent on the page: they read a fight, take cover, work as a team, win ordinary fights alone. The Ladder is the Ten out of 400, not a joke.
 

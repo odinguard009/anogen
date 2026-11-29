@@ -8,7 +8,7 @@
 
 **Mana.** The planet's life-current in rock veins and wells. People hold it in a core; capacity in Bells (1-7). Each person has one Tenet (ability): a theme from their deepest conviction, deepening in Tiers (Spark, Shape, Edge, Crown, Sovereign) only when that conviction is tested. Overdraw: mana-wither. The Refusal: Elysmar's mana slowly unmakes beings not born of it.
 
-**Great Spirit.** The planet itself has a great spirit. It wants to help fight the invasion. It bonds with chosen knights (not all can bond). Bond gives sense, aid, mana sharing, and a unique skill. Eden's spirit is a black mechanical horse wearing black armor matching his (Garo-style).
+**Great Spirit.** The planet itself has a great spirit. It wants to help fight the invasion. It divided into mechanical beast-spirits, which bond with chosen knights (not all can bond). Bond gives sense, aid, and a small skill; the beast is called only when needed (spirits.md). Eden's spirit is a black mechanical horse wearing black armor matching his (Garo-style).
 
 **Names.** Verandel: given, hidden middle (soul-bound, used in oaths and relic loans), house. Public form: given + house. Telling your middle name is deep trust. A Veil cannot speak its victim's middle name.
 
@@ -27,3 +27,12 @@
 **Public order rule (2026-11-29).** The public knows the Pale, the Wall, the silence and "bad luck". It does not know that invaders wear human faces. Veil and graft reports go into sealed Form 13-B. Panic would empty food lines, start a run on the wells and hand the Ashen Crowns proof of the hidden Void Host. Newspapers write "lawlessness", never "Veil". This is why the Vigil works in one quiet room with no witnesses.
 
 **Grand scale without a tour (2026-11-29).** Elysmar is huge and the invasion is old, but a chapter shows ONE object and ONE reaction: a supply cart taking a minute to pass one gate, a veinline train crossing a continent in a day, a minister stopping his hand on a map, a silhouette on the horizon. Never a list of wonders, never a guidebook paragraph. At most one grand image per chapter, tied to what the character needs. Arc 1 slots: ch 1, 20, 28, 31, 34, 50 (additions-2026-11-29.md point 6).
+
+## Battle system: jobs, mana, gauge, spirits and Forms (world-bible summary, owner check 2026-11-29)
+- **Jobs.** Every knight and mage has one registered job with a unique name (Silent Assassin, Dragon Knight, Red Blade, Paladin, and the rest in tech.md). A job sets the armor shape, the weapon and where its mana core sits.
+- **Mana.** Shared power for everyone (mana.md). It is drawn from the planet's veins and held in a core. Mana is what loads guns, lights lamps, powers armor and feeds Frost and Tolls.
+- **Job gauge.** On top of shared mana, each job has its own gauge (power-system.md section "Job gauge"). It is not a level, a number or a bar. It builds in a different way for each job (a move, a stance, a shot) and is spent on a ready skill. On the page it is a body feeling only: the chest tightens as the gauge fills and goes loose when it is spent. A chapter never states the gauge as a figure.
+- **Aura.** The will made visible. Aura stops ordinary bullets and blades and is tiring; a fast light shot slides off it, a slow heavy slug gets through (Rill).
+- **Spirit beasts.** Every spirit beast is a mechanical magical animal, never human-shaped (one exception: Eden's [Corvine] has a centaur mode). A knight calls it only when needed; it may come alone, with the armor, or in a combined form. Its uses are mount, armor layer, or transform (vehicle or weapon). The fight style belongs to the knight. Canon spirits and their modes are in spirits.md.
+- **Forms (the awakening, bankai-like).** A Form is the rare peak state called Unbind on the page: the Tenet's one limit breaks for one to five minutes, bells ring, and the person is hollow for one to three days afterward (power-system.md section 14). Arc 1 shows only Seeds and Warrants of it.
+- **Storage of gear.** Every user keeps gear their own way (gear.md): Eden's gear lives in his void shadow; Felix's rifle rides inside his panther's shadow; Seraphine's gun lives in a red hatbox.

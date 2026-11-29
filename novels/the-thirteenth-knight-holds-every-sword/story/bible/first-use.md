@@ -43,14 +43,14 @@ Format: `name | owner | first on page ch N | described: yes/partly/no | limit sh
 ## Planned first uses added 2026-11-29 (owner order)
 
 - Class and job in plain words, then job gauge | ch 2, 4, 6, 11, 31 | yes (one body-feeling sentence each, see additions-2026-11-29.md point 2) | yes (not a level or number)
-- Spirit contract: Okoru's bear mark | ch 4 | yes (three claw lines on the iron forearm, no glow) | n/a
+- Spirit beast: Okoru's brass bear mark on the iron forearm | ch 4 | yes (three claw lines, seen only; the bear is mechanical and not called) | n/a
 - **[Rill]** (Lysette's two short black guns, pale grips, one notch on the left grip) | ch 4 | planned | short range; slow to draw; one heavy slug per gun |
-- **[Oris]** (Rowan's spear, gold band under the head, warm before his light) | ch 6 | planned | the band makes him easy to see
+- **[Oris]** (Rowan's steel baton, gold band near the grip, warm before his light) | ch 6 | planned | the band makes him easy to see
 - **[Mora]** (Clara's green staff, brass cap worn on one side) | ch 6 | planned | must touch ground
-- Spirit contract: Felix's panther shows the exit in the maze | ch 11 | planned (one plain line about keeping a promise) | a lie or a hurt breaks the bond
-- **[Nera]** (Felix's dark bow, white string, grey feather at the grip) | ch 11 | planned | needs quiet; one arrow
+- Spirit beast: Felix's mechanical panther [Murk] shows the exit in the maze | ch 11 | planned (called alone, one plain line about keeping a promise) | a lie or a hurt breaks the bond
+- **[Nera]** (Felix's mana-lock sniper rifle, dark steel, brass scope ring, grey feather tied to the bolt) | ch 5 | planned | needs quiet; one shot per breath
 - **[Kest]** (Valerius's square-guard sword, crown seal on the pommel) | ch 16 | planned | one breath per wall
-- **[Liss]** (Seraphine's rapier, red thread at the guard) | ch 19 | planned | fails in honest light
+- **[Liss]** (Seraphine's compact submachine gun, red thread round the grip) | ch 4 | planned | fails in honest light; the hatbox swap
 - **[Garr]** (Duke's axe, round dent like a coin) | ch 28 | planned | loud; leaves him open
 - **[Tuun]** (Okoru's iron forearm, claw lines) | ch 32 | planned | one arm, one knot
 - **[Nyn]** (Ysolde's indigo cards, one blank both sides) and **[Iri]** (Hildegard's three grey orbs) | ch 40 | planned | one reading a day / hum stops when sight goes

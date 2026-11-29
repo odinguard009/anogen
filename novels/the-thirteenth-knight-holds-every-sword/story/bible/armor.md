@@ -12,7 +12,7 @@
 
 **Shield shapes (must not be mixed).** **[Exa]** opens into a TALL flat black shield with the point above the top edge. **[Thessa]** is ROUND. Say the shape when the reader could mix them.
 
-**Spirit-bonded armor.** A bonded knight's armor may carry the spirit's mark or shape (e.g., Eden's black mechanical horse wears matching black armor). Show the bond mark on armor when relevant.
+**Spirit layer (spirits.md).** A bonded knight may call the spirit beast to fold over the body as an extra armor layer (spirit mode 2). The layer is put on in one beat, like the armor, and carries the spirit's own corak. The spirit is called only when needed; it is not always there.
 
 **Raiment.** Special named armor sets (Umra, Aster, etc.) are rare; public use only when canon allows. Each has a unique look and cost (Frost, Tolls).
 

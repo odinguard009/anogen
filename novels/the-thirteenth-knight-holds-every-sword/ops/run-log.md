@@ -132,4 +132,10 @@
 - words: 2004
 - scores: tension 4, surprise 4, emotion 3, battle_clarity 8, voice 4, freshness 4
 - notes: Latch first use; tall shield; grey dust in core
+- quota_note:
+
+### 2026-11-29 00:18 UTC (07:18 WIB) - tulis bab berikutnya - chapter 6 - ok
+- words: 2001
+- scores: tension 2, surprise 3, emotion 3, battle_clarity -, voice 4, freshness 3
+- notes: group formed; Oris and Mora first uses; jobs as work
 - quota_note: 

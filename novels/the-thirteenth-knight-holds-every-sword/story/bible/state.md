@@ -1,18 +1,19 @@
-# State (as of end of ch 5, Thu 5 Nov PR 112)
+# State (as of end of ch 6, Fri 6 Nov PR 112)
 
 ## Eden Wren (18)
-- Used **[Latch]** for the first time: Exa opened into the tall shield mid-thrust, ring caught the construct's blade, a black opening took blade and arm, shield edge cracked the shoulder joint.
-- Found the drill core packed with grey dust, limiter line newly inked, requisition signed by a dead master. Told Okoru: three things, not one.
-- Okoru: "Next time, check your partner before the shadow." Eden: "There was no next time."
+- Group formed: "Lance Nine, a group of five students" (Lysette, Rowan, Clara, Felix, Eden). Eden's work: hold and watch light.
+- **[Black Lancer]** named as his job; **[Knight]** his class.
+- Saw Rowan's **[Oris]** gold band warm before his light; noticed Clara's **[Mora]** green staff and lilies reviving two steps from her; saw the Lirenne fresco match Rowan's house.
+- Requisition signed after the master's death; store key ring has one new bright key. Gave facts to Okoru.
 
 ## Lysette Hollen (18)
-- Fought rigged construct alone for three minutes, broke both arms, heavy slugs could not crack doubled core plate. Boxed by oiled false wall. Still standing, sleeve cut, hands shaking.
-- "I didn't need that." / "I know." Wrote down three facts in her book. Says Eden counted before he moved.
+- Job described as clearing rooms and stairs. Writes what changes, not everything said. Corrected two turns in Felix's maze drawing.
 
 ## Others
-- Felix: saw Eden move before the bell; asked about danger of grey dust.
-- Rowan: would have gone west; Clara stopped him with two fingers on his arm.
-- Okoru: took the core in a paper bag, Form 13-B "strange machine", not a Veil or a drill.
+- Rowan Tallis: Vanguard work, takes first hit; mother's house Lirenne; spear Oris warms early.
+- Clara: Field Healer work; staff Mora; lilies lift near her; stopped Rowan with two fingers.
+- Felix Ashgrove: Tracker work; drew the maze on the lunch table.
+- Okoru: "Five people who know their part; that is all a group is." Locked the requisition.
 
 ## Next
-- Ch 6: Fri 6 Nov. Year 5 groups formed; **[Oris]** and **[Mora]**; jobs as work; requisition signed by dead master; Rowan's light and Lirenne fresco.
+- Ch 7: Mon 9 Nov. Comic day; black card "Remember Thornmere"; Ember watches Eden pocket it.

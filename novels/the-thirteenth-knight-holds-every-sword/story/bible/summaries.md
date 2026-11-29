@@ -14,3 +14,6 @@ Seraphine teased Eden at lunch and said he had saved eleven children at the lodg
 
 ## Ch 5 - The ring catches
 A rigged drill construct outclassed Lysette in the Undercroft circle: it broke both arms, her heavy slugs could not crack the doubled core plate, and an oiled false wall boxed her in. Eden used [Latch] for the first time, catching the blade on the tall shield's ring and shutting a black opening on it before cracking the shoulder joint. The core was packed with grey dust, the limiter line was newly inked, and the requisition carried a dead master's signature. Hook: Okoru tells Eden to check his partner before the shadow next time.
+
+## Ch 6 - A group of five
+Okoru formed Lance Nine, a group of five students, and had each member say their work: hold, find, heal, take the first hit, watch. Rowan's [Oris] gold band warmed in the chapel light beside the Lirenne fresco, and Clara's [Mora] staff revived wilted lilies two steps from her. The drill requisition was signed after the store master's death, and Eden saw a new bright key on Okoru's ring. Hook: the group is five people who know their part.

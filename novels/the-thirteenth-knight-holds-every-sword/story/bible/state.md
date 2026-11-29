@@ -1,11 +1,10 @@
-# State (after ch 72, Mon 6 Apr, Eden POV)
+# State (after ch 73, Sun 12 Apr, Eden POV)
 
 ## Now
-- The dead Ember is in the infirmary's cold room. His grey seam (wrist to shoulder, black stitches of an expert) turns toward a lamp. Eden has not named it; Lysette wrote "Wren does not name it".
-- Vesk: Hush under the skin and in the split crate's wood. Lysette kept a plank from the crate Tomas touched: a round stamp with a brass lantern and "A.K." (Kell's mark, per Lysette).
-- Okoru: the sewing is a tailor's, from a teacher who was careful.
-- Tomas (young Seal man) has a bandaged hand; he says the grey "wanted my hand". Twenty-six crates in the cellar; the Lieutenant's report says that number is too many.
-- Lysette will meet Eden tomorrow in the Committee room with the good lamp to test the seam in light.
+- The lamp test: the pencil copy did not move. Real seam (in the infirmary) is untested in light. Lysette expects it to turn toward light; unknown in window light.
+- The king came to Ysolde to ask for the second envelope. Ysolde refused. The king said he will "ask the boy". He said to Eden: "Your scarf is very warm. It suits you."
+- Ysolde's report leaves out the seam and the cellar. The Seal has new rights to search and hold suspects under the Vigil's name.
+- Beatrix Hollen asked Lysette to join the task force. Lysette's hand is on the brass device. Beatrix knows about the white light in Lysette's notes.
 
 ## Next
-- Ch 73 (Fri 10 to Sun 12 Apr): report to Ysolde. The Seal has gained new rights. The king asks for the second envelope again. Ysolde files a thin report and keeps the seam out of it. Lysette's mother asks her to join a task force. (Hook: question.)
+- Ch 74 (Mon 13 to Sat 18 Apr): interlude, Lysette POV. She considers the task force. Her mother's letter about duty and House Hollen's shame. She does not want to hunt the person she half sees. She files the invitation and does not answer it. Hook: Hald shoots a Lanternhouse guard from a roof and leaves the lock whole.

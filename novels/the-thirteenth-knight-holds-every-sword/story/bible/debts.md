@@ -2,7 +2,7 @@
 
 Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as `[paid ch N]`. No open debt may lack a due number. Add a line here in the same commit as the chapter that plants it.
 - [open] Lysette keeps Eden's handkerchief (silver feather) "to wash it" | planted: ch 1 | due: ch 30-40 (extended: the handkerchief comes back in the Seal sweep)
-- [open] The flowers and the dream go quiet near Lysette | planted: ch 1 | due: ch 20-30
+- [open] The flowers and the dream go quiet near Lysette | planted: ch 1 | due: ch 34-42 (extended: the flowers go quiet again at the Wall)
 - [open] Valerius knows Eden is hiding; Lysette asks "Why does the Prince know him?" | planted: ch 2 | due: ch 25-35 (extended: Valerius asks why Eden hides again at the Seal raid)
 - [open] The locked door with the silver hairpin (dream) | planted: ch 2 | due: ch 60-70
 - [open] Who calls Year 5 families in their mothers' voices (Solmarch exchange list; Rowan circled) | planted: ch 3 | due: ch 21-34 (extended: the dance plot carries on)
@@ -13,18 +13,18 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] Who taught Eden the shield (Okoru: "a dead woman") | planted: ch 6 | due: ch 39-46
 - [paid ch 24] The black card "Remember Thornmere" (page forty of the grammar book); the Embers name the card at the Ball
 - [open] The doctor who wrote "roofs" (Lysette will find him) | planted: ch 7 | due: ch 30-40 (extended: the doctor is found in the Seal sweep)
-- [open] Who paid Corran (grey dust thief) | planted: ch 8 | due: ch 19-30 (extended: the Lanternhouse card runs to the dance)
+- [open] Who paid Corran (grey dust thief) | planted: ch 8 | due: ch 34-44 (extended: Corran is traced through the Wall grey-dust supply)
 - [open] Strent knows the lullaby and "Thornmere" | planted: ch 8 | due: ch 16-30 (Strent is the Tailor, reveal 185)
 - [open] Sealed envelope from Ysolde ("orders you haven't earned") | planted: ch 9 | due: ch 30-40
-- [open] "Watch the boy with the light" (Ember cell question about one name) | planted: ch 9 | due: ch 20-30
+- [open] "Watch the boy with the light" (Ember cell question about one name) | planted: ch 9 | due: ch 34-44 (extended: the Ember question returns with the Wall spy)
 - [paid ch 12] Strent one-page report (Ysolde asked)
 - [open] Beatrix Hollen knows about the handkerchief (who told her?) | planted: ch 10 | due: ch 30-40 (extended: the mother learns more at the Seal raid)
-- [open] Lysette's clean-file doubt about Eden | planted: ch 10 | due: ch 20-30
+- [open] Lysette's clean-file doubt about Eden | planted: ch 10 | due: ch 34-44 (extended: her file check continues in the Seal sweep)
 - [open] The man in the staff coat watching Rowan (touched his hat) | planted: ch 11 | due: ch 30-40 (extended: the staff-coat man returns with the Seal raid)
-- [open] Lysette keeps bringing Eden lunch ("Committee efficiency") | planted: ch 12 | due: ch 20-30
+- [open] Lysette keeps bringing Eden lunch ("Committee efficiency") | planted: ch 12 | due: ch 34-44 (extended: the lunch habit ends with the Seal sweep)
 - [open] The black gap in the lamp-house ghost-light (Lysette will look for the door) | planted: ch 13 | due: ch 40-60 (reveal 140)
-- [open] Who wears the lamplighter's coat (Veil) and who gave the order | planted: ch 13 | due: ch 20-30
-- [open] The pale square on the Committee wall (frame removed) | planted: ch 13 | due: ch 20-30
+- [open] Who wears the lamplighter's coat (Veil) and who gave the order | planted: ch 13 | due: ch 34-45 (extended: the Veil coat is traced in the Seal sweep)
+- [open] The pale square on the Committee wall (frame removed) | planted: ch 13 | due: ch 34-45 (extended: the frame is found in the Seal sweep)
 - [open] The Dragon promised someone (who?) | planted: ch 15 | due: ch 30-40
 - [open] The rose mark (Embers) and the house on Tanner's Row | planted: ch 15 | due: ch 25-35
 - [open] "My father knows who you are. So do I." (Valerius) | planted: ch 17 | due: ch 25-35

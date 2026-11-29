@@ -1,11 +1,12 @@
 # State (restart 2026-11-29)
 
-## Now (after ch 28, Sat 19 Dec, Silverfell)
-- Eden and Felix are at Silverfell, the Duke's house on the lake, two days north.
-- Bandits tried the north pass. Bertram disarmed them with a spoon. Eden took a knife. The constable has the men.
-- The Duke started "Your mother had w—" and stopped. Greta's ladle fell. A bell rang once when the Duke laughed (a Seed of Unbind; no one knows why).
-- Felix saw the bell. He knows something is not ordinary. He asked "Which one is the act?" Eden said "Both."
-- Felix keeps the bread for Eden.
+## Now (after ch 29, Sun 20 Dec, Silverfell)
+- Eden told Felix a half-truth he can carry: the quiet side is real, and he learned it to stay alive.
+- The Duke talked about Liora on the lake and stopped. He admits he was not a good father. A pike was caught.
+- Bertram polishes the Sevar armor weekly and was never allowed to wear it. He carries a spoon, which the household uses instead of pistols.
+- Greta: Liora was always cold in the big rooms and warm in the kitchen.
+- The Tutor's dream: an empty crown with no centre. "Your move."
+- An academy letter came to the Duke. He sat in the chapel for an hour.
 
 ## Next
-- Ch 29: the Duke's study. Eden learns what his father was going to say. Bertram and the teaspoon are explained only through the household's love.
+- Ch 30: the Duke's interlude (Wed 23 Dec). He reads the bandit orders and a letter from Strent about Eden's absences. He asks Bertram for a horse.

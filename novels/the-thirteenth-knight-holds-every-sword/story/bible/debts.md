@@ -40,3 +40,6 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [paid ch 24] The Seal order to take Eden off the Ball | planted: ch 23 | due: ch 24-25
 - [open] Who wrote the bandit orders and the academy letter (cream stock; grey wide-brim hat that Pim saw; man asked about the Duke's habits) | planted: ch 30 | due: ch 40-50
 - [open] The academy letter says 'late mother' but the Wren file has no mother's name (the blank line) | planted: ch 30 | due: ch 40-50
+- [open] Who is 'she' in the old soldier's saying ('like she turned her back on it') | planted: ch 31 | due: ch 40-50
+- [open] Why the groundskeeper's children's song goes wrong (one line that never comes back down); Mirelle: most people do not hear it | planted: ch 31 | due: ch 40-50
+- [open] The frost line reaches the iron hook: Okoru's call word 'Hook' (Eden calls it) | planted: ch 31 | due: ch 32-36

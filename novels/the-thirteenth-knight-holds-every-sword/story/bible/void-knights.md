@@ -18,6 +18,9 @@
 - The Emperor gave himself to Eden (PR 93). The knights who stayed follow that choice.
 - Reveal order (reveal-ladder.md): the reader learns first that the knights are armored souls (Tutor, arc 1-2), then that Melchsee wears the same armor (arc 9-10), then why they stay (arc 16, the Void Road).
 
+## The Black Thirteen (public legend)
+The public knows the Black Thirteen only as a half-believed legend: thirteen black knights from the old war who come out of the dark when the Wall is in danger. Nobody can name them. The legend is the first thing a child hears about the Void Knights. Sightings in the lower city are blamed on the Thirteenth Vigil (Eden's secret group).
+
 ## The Ten and the Three
 - **Ten of the Thirteen serve Eden as the Ten Pillars:** Vesk, Gorrath, Mirelle, Hald, Sefa, Lysandre, Kaedros, Ombrevar, Oriane, Nihl. The Ten live in Eden's Door, and they never remove their armor.
 - **Three of the Thirteen have not yet answered Eden.** They stay in the Void until the Throne of Nothing (arc 16-17). The writer may use them as a late reveal, and they still wear black armor when they appear.

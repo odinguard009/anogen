@@ -45,7 +45,7 @@ Slow blink before he finishes. One tap on the ring at the lance end when he deci
 - X Vesk, the Lantern-Eyed (start): scout; wears shadows as disguises; knives; sarcastic gossip.
 - IX Gorrath, the Bastion (start): giant with a tower shield; gentle; terrible liar; does the Thirteenth Vigil's voices.
 - VIII Mirelle, the Quiet Blade (start): one long thin blade; almost never speaks; strikes in silence.
-- VII Hald, the Last Archer (80): greatbow; arrows into one shadow, out of another; grumpy, counts every arrow.
+- VII Hald, the Last Archer (80): a long mana-lock rifle he calls his bow; shots into one shadow, out of another; grumpy, counts every shot.
 - VI Sefa, the Cartographer of Doors (240): links shadows across distance with a folding chain-compass; chatty scholar.
 - V Lysandre, the Mender (300): hooked staff; heals wounds and the Frost; soft-spoken; lectures Eden about sleep.
 - IV Kaedros, the Siegebreaker (350): war hammer; loud battle-joy; adores walls because he can break them.
@@ -57,7 +57,7 @@ Slow blink before he finishes. One tap on the ring at the lance end when he deci
 - Knock and Answer: Eden knocks, Gorrath's shield answers from another shadow (decoy wall) (23).
 - Lantern and Lamp: Vesk marks a Veil, Inead reveals it (36).
 - Two Silences: Eden and Mirelle strike together inside a Choir's silence (32).
-- Long Door: Hald's arrow enters a shadow beside Eden and leaves behind the enemy (84).
+- Long Door: Hald's shot enters a shadow beside Eden and leaves behind the enemy (84).
 - Map and Step: Sefa links a city's shadows; Eden Doorsteps across it (242).
 - Warm Hand: Lysandre lifts the Frost mid-battle so Eden can keep fighting (302).
 - Breach and Hold: Kaedros breaks the wall, Eden holds the gap (352).

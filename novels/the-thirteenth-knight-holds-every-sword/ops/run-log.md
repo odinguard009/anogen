@@ -120,4 +120,10 @@
 - words: 2001
 - scores: tension 4, surprise 4, emotion 3, battle_clarity 8, voice 4, freshness 4
 - notes: battle card and five beats; tall shield and grey-eye tell first used
+- quota_note:
+
+### 2026-11-29 00:08 UTC (07:08 WIB) - tulis bab berikutnya - chapter 4 - ok
+- words: 2001
+- scores: tension 3, surprise 3, emotion 4, battle_clarity -, voice 4, freshness 4
+- notes: Rill first use; gauge by body; claw marks
 - quota_note: 

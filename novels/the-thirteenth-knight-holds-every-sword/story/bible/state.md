@@ -1,24 +1,19 @@
-# State (as of end of ch 3, Tue 3 Nov PR 112, 11:15)
-
-## Time and place
-- Tue 3 Nov night. Solmarch Central Telephone Exchange, Bell Lane. Switchboard room, east stair.
+# State (as of end of ch 4, Wed 4 Nov PR 112)
 
 ## Eden Wren (18)
-- First Thirteenth Vigil job of the new draft: ended the Veil in the switchroom with no witness.
-- Used **[Door]**, **[Umra]**, **[Exa]** tall shield, **[Inead]**, and one black soldier. Caller list and Ysolde's Form 13-B note taken.
-- Frost reached his fingers. Helm slit, white thread, narrow line of light.
-- Call list: eight crossed out, Rowan Tallis circled. Note demands Form 13-B before first bell.
-- Vesk: three tones and a faint fourth; the Dragon may have answered.
+- Rank 8. Lunch at south tables with Seraphine and Felix. Okoru named class **[Knight]** and job **[Black Lancer]** in ch 2; here the gauge is shown as a tight place that fills and empties.
+- Paired with Rowan in arms class; only blocked. Slid four inches on the wood. Cut Lysette's arm with a stray spear tip and moved after two seconds; logged stomach cold and pulse.
+- Seraphine says he saved eleven children at the lodge in four minutes. Okoru says the shield hold was taught, not felt. Eden said "from a book," which Okoru called a lie.
 
-## Vesk
-- Scout Pillar. Grey coat, lamp-yellow eyes. Told Eden the grey-eye tell and the middle-name test. Warned that public panic and the Ashen Crowns are why Veils stay secret.
+## Lysette Hollen (18)
+- Used **[Rill]**: two short black guns, pale grips, one notch on left grip. Two touches to one against Seraphine. Short range, slow draw, one slug per gun.
+- Cut on her shoulder from Rowan's spear; Eden put a cloth on it. Says everything is data to him. Says he looks at people and doors with the same face.
 
-## Veil (dead)
-- Wore night supervisor. Four voices, one mouth a beat late. Eyes grey for one breath in Inead's light. Died to grey dust saying "You smell like the bottom of the world."
-- Supervisor's middle name unknown.
-
-## Plants
-- Circled Rowan Tallis on the call list. Faint fourth tone. "Your mother sang that to you too." Supervisor's family unknown.
+## Others
+- Seraphine Aurenmark: told the lodge story as four minutes; stole Eden's bread.
+- Felix: "Eaten today?" / "Technically." Counts jokes on a card; joke twenty.
+- Okoru: three claw marks on his left iron gauntlet. Saw Eden's hold and said a person taught it.
+- Rowan: loud, posted ribbon, thought his spear did the cut. Clara has an older posting ribbon and a new practice-blade mark.
 
 ## Next
-- Ch 4: Wed 4 Nov. Lunch and arms class; **[Rill]** two short guns; Okoru's bear mark; gauge by body.
+- Ch 5: Thu 5 Nov. Undercroft drill, rigged construct, **[Latch]** first use, grey dust in core. Lysette's heavy slugs cannot crack doubled plate.

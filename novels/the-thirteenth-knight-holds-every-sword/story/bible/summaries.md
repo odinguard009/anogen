@@ -77,3 +77,7 @@ hook: question | open: Who is the night of lights for? | Who holds the Lanternho
 ## Ch 19 - The Bake
 Rowan volunteers Lance Nine to bake sweets for the dance in the east kitchen. Lysette inspects the kitchen: the coal store is too close to the flue. Clara bakes perfect bread; her soufflé falls. Seraphine has Felix whisk; the joke count reaches seventy-two. A spark from the flue ignites the coal; Eden says "Get down", opens the tall [Exa] shield in the doorway, and holds the blast. Nobody is hurt. Lysette writes "luck" in the report and says: "You knew where the wind would go." Seraphine asks Lysette who she will take to the dance.
 hook: question | open: Who will Lysette take to the dance? | How did Eden know where the wind would go? | Why did Seraphine see Eden look at Lysette?
+
+## Ch 20 - The War Council
+Valerius, in his own point of view, attends the war council. The map shows the Hush front bending round Verandel. A minister mentions a rumoured "Void Host" in the city. The king says there is no host "not one that we have been told about." Count Merrow, Valerius's old chess mentor, says to be patient and to worry about the dance instead. Valerius finds Eden's name on the dance guest list with "Escort: to be decided." He asks which hall the lanterns hang in. Merrow glances at the Wall, and says "the east hall, I believe." Valerius writes "lanterns" under Eden's name.
+hook: threat | open: Why did Merrow look at the Wall? | What is the Void Host? | Who wrote "Escort: to be decided"?

@@ -1,12 +1,12 @@
 # State (restart 2026-11-29)
 
-## Now (after ch 19, Fri 4 Dec)
-- Eden Wren (18). He opened [Exa] in the east kitchen blast; only Lysette saw it. Report: "luck".
-- Lysette Hollen knows Eden knew where the wind would go. She has not yet said so to anyone else.
-- Seraphine asked Lysette who she will go to the dance with. Lysette did not answer. Seraphine is sharp about Eden.
-- Rowan (cut on the wrist, from the blast) almost noticed the soot on Lysette's face.
-- The dance: about a week away (12 Dec).
-- Joke counts: Felix's ears and elbows (seventy-two).
+## Now (after ch 20, Sat 5 Dec)
+- Eden Wren (18). Named on the dance guest list (escort undecided), in the margin. Valerius has seen it.
+- Valerius Aurenmark, Crown Prince, has written "lanterns" under Eden's name. He asked Merrow which hall the lanterns hang in.
+- Count Merrow (old mentor, taught Valerius chess) answers: the east hall. He glanced at the Wall.
+- The king says there is no Void Host "that we have been told about".
+- The front bends round Verandel. The Hush avoids the city.
+- Dance on the twelfth; four hundred guests in the glass hall.
 
 ## Next
-- Ch 20: interlude, Valerius POV. The Crown Prince's office; Valerius's Verdict and his father's letter; he chooses to say nothing to the king about Eden.
+- Ch 21 (Mon 7 Dec): Seraphine invites Eden "as a joke, mostly". Lysette writes Seraphine up for a crooked collar. On the roof Lysette admits she has no partner. The silver locket appears for the first time.

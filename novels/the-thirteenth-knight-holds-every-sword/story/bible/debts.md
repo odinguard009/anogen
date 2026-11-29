@@ -33,3 +33,5 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] The night of lights (the Embers want Rowan alive) | planted: ch 18 | due: ch 25-40
 - [open] Lysette knows Eden knew where the wind would go (she has the blast report) | planted: ch 19 | due: ch 24-34
 - [open] Who will Lysette take to the dance (Seraphine asked) | planted: ch 19 | due: ch 30-40
+- [open] Valerius wrote "lanterns" under Eden's name; Merrow asked about the east hall | planted: ch 20 | due: ch 24-34
+- [open] "Escort: to be decided" on Eden's dance line (who wrote it) | planted: ch 20 | due: ch 30-40

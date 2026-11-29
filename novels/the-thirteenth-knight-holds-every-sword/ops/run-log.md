@@ -817,4 +817,46 @@
 - words: 2042
 - scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 4, freshness 4
 - notes: Year 6 honor guard; Concord programme; unlabelled crate
+- quota_note:
+
+### 2026-11-29 09:40 UTC (16:40 WIB) - tulis bab berikutnya - chapter 102 - ok
+- words: 2279
+- scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 4, freshness 4
+- notes: west hall walked twice; stable shadow; valet asks for rank eight; guard named
+- quota_note:
+
+### 2026-11-29 09:42 UTC (16:42 WIB) - tulis bab berikutnya - chapter 103 - ok
+- words: 2235
+- scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 4, freshness 4
+- notes: Duke's and Ysolde's letters; seating chart; slip with seated
+- quota_note:
+
+### 2026-11-29 09:46 UTC (16:46 WIB) - tulis bab berikutnya - chapter 104 - ok
+- words: 2623
+- scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 5, freshness 4
+- notes: delegation arrives; Belozerov reads Valerius; Theodora asks for heretics; unlisted valet
+- quota_note:
+
+### 2026-11-29 09:49 UTC (16:49 WIB) - tulis bab berikutnya - chapter 105 - ok
+- words: 2479
+- scores: tension 3, surprise 4, emotion 4, battle_clarity 8, voice 4, freshness 4
+- notes: delegate poisoned; Veil-rescue rule; Corentin memory; card names Thirteenth
+- quota_note:
+
+### 2026-11-29 09:59 UTC (16:59 WIB) - tulis bab berikutnya - chapter 106 - ok
+- words: 2100
+- scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 4, freshness 4
+- notes: poison and name in two piles; physician leaves grey unwritten; name spreads through school
+- quota_note:
+
+### 2026-11-29 10:02 UTC (17:02 WIB) - tulis bab berikutnya - chapter 107 - ok
+- words: 2368
+- scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 5, freshness 4
+- notes: Rowan's blood in a handbill; Okoru on name and payment; Valerius reads the printer's mark
+- quota_note:
+
+### 2026-11-29 10:05 UTC (17:05 WIB) - tulis bab berikutnya - chapter 108 - ok
+- words: 2369
+- scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 5, freshness 4
+- notes: Rowan refuses the house; card marked willing; Valerius keeps the refusal
 - quota_note: 

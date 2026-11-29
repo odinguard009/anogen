@@ -1,11 +1,11 @@
-# State (after ch 116, Fri 28 Nov evening, Eden POV)
+# State (after ch 117, end of the first week of December, Eden POV)
 
 ## Now
-- The Concord sits at Solmarch. The islands' delegate was taken up the hill on Tuesday under guard and then taken ill at the hotel on the day after. He is still at the hotel, under the Seal's physician.
-- A plain card reads "Second car. Dusk." Its sender is unknown.
-- Two guards in firm livery (altered to look like the Seal's) stand at the main door; one has a lantern badge turned inward.
-- The funicular cable bends at the seventh pylon over an old grave-stone. A car standing at the top at dusk throws its shadow over the old garden wall at the bend. The wall is not on the Seal's plan. A line runs from the wall toward the river.
-- Eden has told Okoru about the wall. Okoru told him to sleep.
+- The Concord still sits at Solmarch. The islands' delegate was ill and is due back mid-month.
+- Seraphine can swap cups and small baskets, and keeps a count in her notebook (four in a row on the second try). Felix says her swap is quick and bright.
+- Someone else is practising the swap in room twelve (the Tanmere room, first floor, at the hotel). The steward has written it down three times. It is slow; it goes round the tray twice first. A faint grey line is drawn across room twelve's threshold.
+- The steward has told Eden to warn Seraphine about the Tanmere cups.
+- Eden and Felix plan to watch room twelve.
 
 ## Next
-- Ch 117 (Mon 1 to Thu 4 Dec): the second car, at dusk. Decide how the delegate is moved and what Eden does with the shadow. Check the outline line for ch 117 in story/outline/arc-3.md before writing.
+- Ch 118 (Mon 8 to Fri 12 Dec): the hidden hand in the cup trade. A merchant sells cups that show a line under the glaze. Eden counts three such cups on the delegates' table. Hook: the merchant's bill names a house (reveal). Check the outline line for ch 118.

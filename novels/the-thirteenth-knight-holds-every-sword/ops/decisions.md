@@ -92,3 +92,8 @@
 - Arc 2 text (ch 95-98, 100) set the first Concord sitting at Solmarch on "the second of the next month" (2 July). story/bible/calendar.md (which wins) sets the Concord at Solmarch 12 Oct to 20 Nov, and arc 3 is built on autumn.
 - Decision (full auto, owner order 2026-11-30): calendar.md wins. Ch 101 states in one line that the July sitting was called off by the king's council and moved to October. The first delegate in the programme is Volkhovar. The 2 July date in earlier chapters is kept as the date of the first letter only.
 - Owner may overrule. Recorded here so the change is visible.
+
+## 2026-11-30 Concord length and arc 3 outline dates (full auto)
+- calendar.md says the Concord sits 12 Oct to 20 Nov. Arc 3 text moved sitting one to 27 Oct (ch 101, ch 109). Ch 117-119 run the sittings into December; the outline's ch 119 says the first sitting ends mid-December.
+- Decision: the king's council extended the Concord after the poisonings (ch 111 onward). The Concord now ends about 19 December; arc 3 closes in December as the STATUS line says. Calendar.md should be updated by the owner if this is not wanted.
+- Outline lines ch 120-122 carry November dates (15-17 Nov PR 113) that come before ch 119 (December). Those lines are misdated. When the writer reaches them, the date is moved to after the sittings close (late December, school exhibition before the Christmas break), and this entry is updated.

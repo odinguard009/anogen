@@ -1,11 +1,12 @@
 # State (restart 2026-11-29)
 
-## Now (after ch 12, Tue 17 Nov)
-- Eden Wren (18). He wrote the Strent report for Ysolde (five days late). He told her he had heard the tune in another house.
-- Felix Ashgrove gave his middle name Perrin (his mother's father, a sailor lost in the Grey Sea). Felix knows Eden has a middle name he cannot say.
-- Lysette Hollen brings Eden lunch: "Committee efficiency". She will not say why she cares.
-- Rowan Tallis and Clara Belmont are the circle. Rowan offered jam.
-- The man in the grey staff coat (ch 11) has not been seen again.
+## Now (after ch 13, Thu 19 to Fri 20 Nov)
+- Eden Wren (18). He killed a Veil on the Long Stair (lamp-house, eighth landing) with [Inead]. He left the brass cap on the floor.
+- Lysette Hollen used her [Witness] (ghost-light) in the lamp-house. The replay shows a black gap the height of a man, beside the bench. Lysette: "I will find out who opens the doors."
+- Okoru asked Eden if he saw anything. Eden said "a porter, and a lot of students".
+- The real lamplighter is alive. He does not remember the stair.
+- A pale square on the Committee wall above Lysette's desk: a frame was taken down recently.
+- Lysette now suspects the Vigil, and she will look at doors.
 
 ## Next
-- Ch 13: Thu 19 Nov. A quick Vigil job at the lamp-house. Lysette's Committee is called to the lamp-house the next morning. Her Witness replays ghost-light: a black gap shaped like a door. Eden watches how good she is.
+- Ch 14 (comic special, Committee motto "An absence is a debt"). Keep Lysette's suspicion light. Do not give away Eden.

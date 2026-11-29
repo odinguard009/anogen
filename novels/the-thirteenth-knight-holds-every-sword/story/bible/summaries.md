@@ -49,3 +49,7 @@ hook: threat | open: Who is the man in the staff coat? | Why does he watch Rowan
 ## Ch 12 - Perrin
 Eden writes his overdue one-page report for Ysolde: Strent, no lamp, the lullaby, "I have heard that tune before, in another house." At lunch Rowan offers jam. Behind the old stables Felix asks why Eden never lets anyone close. Felix gives Eden bread and his middle name, Perrin, the name of a sailor who drowned in the Grey Sea. Eden says he has a middle name too but cannot give it back. Lysette arrives with two lunches: "Committee efficiency... I am not losing track of you, Wren."
 hook: reversal | open: Why does Lysette keep bringing lunch? | Who is the man in the grey coat? | What did Felix's sailor father do in the Grey Sea?
+
+## Ch 13 - The Lamplighter
+On the Long Stair, a Veil wearing the lamplighter's coat has killed a student in the lamp-house at the eighth landing. Eden draws [Inead] in the shadow of the hooks and cuts it; he leaves the brass cap on the floor. At dawn the real lamplighter, asleep on the river bench, says he does not remember climbing the stair. In the lamp-house Lysette plays back the ghost-light with her [Witness]: a black gap the height of a man, beside the bench. She tells Okoru it is a gap, not a drill fault. Lysette says quietly: "The Thirteenth Vigil was here. I will find out who opens the doors." Above her desk a pale square shows where a frame was taken down.
+hook: threat | open: Who wears the lamplighter's coat? | Whose gap is in the room? | Who took the frame from the Committee wall?

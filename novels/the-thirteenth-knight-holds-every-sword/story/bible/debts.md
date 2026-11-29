@@ -22,3 +22,6 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] Lysette's clean-file doubt about Eden | planted: ch 10 | due: ch 20-30
 - [open] The man in the staff coat watching Rowan (touched his hat) | planted: ch 11 | due: ch 15-25
 - [open] Lysette keeps bringing Eden lunch ("Committee efficiency") | planted: ch 12 | due: ch 20-30
+- [open] The black gap in the lamp-house ghost-light (Lysette will look for the door) | planted: ch 13 | due: ch 40-60 (reveal 140)
+- [open] Who wears the lamplighter's coat (Veil) and who gave the order | planted: ch 13 | due: ch 20-30
+- [open] The pale square on the Committee wall (frame removed) | planted: ch 13 | due: ch 20-30

@@ -156,3 +156,11 @@ Corrections after an advisor review of this change: the debts triage was re-chec
 - `story/outline/series.md` rewritten: 18 arcs, 835 chapters (was 17 x 50 = 850). Arc 9 split at the mother-truth anchor into Arc 9 The Vault (401-425) and Arc 10 The Trial (426-450); this inserts a clean structural boundary, not new filler. Old arcs 10-17 renumbered +1, their chapter numbers unchanged. Epilogue trimmed from 50 to 35 (Arc 18, 801-835); weddings moved to 828/830/832 and the last page to 835.
 - Updated in step: arcs-1b (unchanged), arcs-2, arcs-3, arcs-4, calendar, battle-craft, comedy, gods-hosts, politics, mother, reveal-ladder, romance, epigraphs, proposals, proposals-audit. All pinned anchors kept: graduation 200, mother truth 425, proposal 600, confession 637.
 - No chapter file written or edited. HOLD still active.
+
+## 2026-11-29 — owner standing approval: automatic guards and EPUB release
+
+- Owner approves ALL locked settings and guards applied automatically, with no further per-action order: `check_chapter --strict`, 2000-word floor, critic every 10 chapters, arc-complete EPUB gate, and all other locked rules.
+- Explicitly approved in advance: at each arc end, run the critic, mark the arc complete, build and publish the cumulative EPUB (arc 1 = chapters 1-50 only; arc 2 = chapters 1-100) without waiting for a separate "rilis" order.
+- Important: this is approval to ENFORCE and run automatically, not to lower or skip hard limits. The 2000-word floor, arc-complete gate and critic cadence stay exactly as written unless the owner gives a new explicit numeric order.
+- Continue batches without stopping for dialog. If session capacity ends, commit and push; the next "lanjutkan" resumes from `ops/engine.json` with no repeated work.
+- CHAIN MODE added by owner in the same order: once a batch is running and HOLD is false, do not stop voluntarily. Keep writing, critiquing and releasing cumulative EPUBs until all ordered arcs are done. A host-forced turn end is not a stop: state on disk resumes automatically in the next session without a new order. HOLD, content limits and the STOP list still apply.

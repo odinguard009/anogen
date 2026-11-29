@@ -196,7 +196,7 @@ Lysette sat down across from him without asking. She put a small notebook beside
 
 "You climbed them slowly." She tapped the notebook. "I have counted. You are slower than you were on yesterday."
 
-"yesterday I was not on the stairs."
+"Yesterday I was not on the stairs."
 
 "Then you were in a different place, and you should tell me where." She picked up her spoon. She did not eat. She only looked at him, the way she looked at a timetable with one wrong line.
 

@@ -26,7 +26,7 @@ Then the gate fell in with a crash of sparks, and the Crown walked through.
 
 He was tall and thin, and he wore a long coat of dark red, torn at the hems and stained with soot. He walked with a slight limp, as if one foot had been broken long ago and set badly. His hair had once been black. Now it was grey at the temples and grey along the crown of his head, and the grey was spreading. His face was narrow and bright-eyed, and his lips moved constantly, singing the same flat, rising song that Eden had heard in the tunnel.
 
-His left arm was not his own. The song went up and down through his chest, grating like a saw through wet wood, and the teeth in Eden's jaw ached with every line of it.
+The song went up and down through his chest, grating like a saw through wet wood, and the teeth in Eden's jaw ached with every line of it. Eden had heard many voices in his life, and none like this one.
 
 His left arm was not his own.
 

@@ -128,7 +128,6 @@ Okoru said nothing to that. He nodded slowly, and stood up, and turned to the so
 
 "No," said Okoru. "I did not know. That is the worst part." He looked at the mirror. "Remember that. A thing that looks like a friend is harder to see than a thing that looks like a monster."
 
-
 "Sweep the yard," he said. "All of it. Then the mirror comes down, and no one goes near that roof until I say so."
 
 The soldiers began to move, with their heads down.

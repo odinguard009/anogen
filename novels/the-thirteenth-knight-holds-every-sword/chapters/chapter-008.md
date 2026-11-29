@@ -186,7 +186,7 @@ His kind eyes were very bright in the moonlight. He smiled, and it was a warm sm
 
 "Wren," he said. "That is a Thornmere name, is it not? Eden. Such an old-fashioned name."
 
-Eden said nothing. He did not trust his voice. Felix had stepped back from the door, and his sword point had dropped to the floor, and he was staring at Eden as if he had never seen him before.
+Eden said nothing. He did not trust his voice. Felix had stepped back from the door, and the point of his rifle had dropped to the floor, and he was staring at Eden as if he had never seen him before.
 
 "Your mother must have sung that to you too," said the vice-headmaster gently, and he turned away toward the stairs, humming softly to himself as he went.
 

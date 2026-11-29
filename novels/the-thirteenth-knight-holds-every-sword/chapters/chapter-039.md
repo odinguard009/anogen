@@ -106,7 +106,7 @@ Lysette waited. She waited the way she waited in the library, with her pencil in
 
 Felix, two seats down, coughed into his cup, and then was busy with his bread. Across from him, Rowan and Clara shared one stool and one loaf, and Rowan kept tearing off the largest piece and handing it to her, and she kept handing it back, and neither of them noticed the other tables watching.
 
-At midday, Okoru sat down at the long table in the mess hall, with a bowl of thin soup in front of him. The cadets sat round him, the way they did when he had something to say and did not want to say it twice.
+Soon after, Okoru sat down at the long table in the mess hall, with a bowl of thin soup in front of him. The cadets sat round him, the way they did when he had something to say and did not want to say it twice.
 
 He did not say much. He never did. Lysette went on eating beside him, and did not look at Eden once more.
 

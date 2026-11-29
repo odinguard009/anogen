@@ -96,8 +96,6 @@ It was not what Valerius had expected. He blinked. "I do not know, Father. I thi
 
 Valerius bowed, and went to the door. At the threshold he stopped and looked back, but the king had already closed his eyes, and his hand lay open on the arm of the chair, very still.
 
-
-
 * * *
 
 The walk to the palace that morning had been cold and clear. Valerius had come up the long avenue from the academy on foot, with his coat buttoned to the throat and his breath making small clouds in the air. The trams were full. The streets were full. People stood in the doorways of the old houses and looked at the sky, and some of them looked at him as he passed, and one or two bowed, and he nodded back to each of them.

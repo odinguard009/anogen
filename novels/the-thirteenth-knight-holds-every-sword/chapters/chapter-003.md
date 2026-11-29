@@ -16,7 +16,7 @@ His mother was dead. He had seen the grave. He stood very still and listened.
 
 The line went dead.
 
-Eden put the receiver back on its hook. He looked at it for a while. Then he went up to his room, took his coat and went down the stairs without a light. His gear of the shadow did not need a case. Exa lived in his shadow, and Inead waited in the Vault until he called it.
+Eden put the receiver back on its hook. He looked at it for a while. Then he went up to his room, took his coat and went down the stairs without a light. His shadow gear did not need a case. Exa lived in his shadow, and Inead waited in the Vault until he called it.
 
 * * *
 

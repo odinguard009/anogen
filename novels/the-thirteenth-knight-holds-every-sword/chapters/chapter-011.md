@@ -124,7 +124,7 @@ Clara was already moving. She stepped in beside Rowan and put her hand on his sh
 
 Lysette fired. One of her **[Rill]** guns, two slugs, into the joint of the arm that had swung at Rowan. The joint cracked. The arm hung loose.
 
-Felix put two fingers on the floor, beside his boot. The rifle came up under his hand from the dark, out of a pocket his panther kept in its own shadow, and not from his back. Beside him, at the edge of the shadow, a long shape with plates like a machine and pale, lit eyes turned its head toward the third passage. It had heard the path. Then it was gone, and only the rifle was in his hands.
+Felix put two fingers on the floor, beside his boot. The rifle came up under his hand out of the dark, from the shadow his spirit kept, and not from his back. That spirit was **[Murk]**, his shadow panther. It was a long, mechanical cat with metal plates and pale, lit eyes, and it stood at the edge of the shadow beside him. It turned its head toward the third passage. It had heard the path. Then it was gone, and only the rifle was in his hands.
 
 "I said I would keep the group together," Felix said quietly, to no one. "So I will."
 

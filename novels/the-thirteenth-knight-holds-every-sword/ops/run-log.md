@@ -249,3 +249,27 @@
 - words: 1994
 - scores: tension 4, surprise 4, emotion 4, battle_clarity 4, voice 4, freshness 4
 - quota_note: 
+
+
+### critic pass arc 1 re-review (ch 2-6, 8-11, 13, 16, 19-21, 30) - 2026-11-30 - reviewed by the orchestrator inline (same session that wrote the text)
+- Method: read every listed chapter in full, prepass.py, check_chapter --strict (all OK), word counts 2000-2600 (all 50 chapters).
+- Fixes: 'yesterday' capital (ch 2); 'gear of the shadow' phrase (ch 3); Felix's 'sword point' to 'rifle' (ch 8); [Murk] first-use label and look (ch 11); duplicate scene break removed (ch 16); extra blank lines removed (ch 20).
+- Honest scores (1-5 for tension/surprise/emotion/voice/freshness; battle /10; plain /10):
+  - ch 2: Fixed dialogue capital ('Yesterday'). Plain. Tension low; scene chain ok. Battle n/a.
+  - ch 3: Fixed 'gear of the shadow' phrase. Veil fight clear: bait, trap, one cut. Battle 8/10. Plain 6/10: many 25+ word sentences in the switchroom.
+  - ch 4: Arms class clear. Battle (drill pairs) 6/10: Okoru's rule stated; Lysette fight mechanics stated. Plain 6/10.
+  - ch 5: Construct fight clear: positions, Latch named, gap, two shots, finish. Battle 8/10. Plain 6/10.
+  - ch 6: Group reveal and grey-dust clues. Chapel light moment clear. Plain 6/10.
+  - ch 8: Fixed Felix's 'sword point' (he has a rifle, [Nera]). Confrontation clear. Battle 7/10. Plain 6/10.
+  - ch 9: Debrief. Dialogue-heavy; Ysolde clear. Plain 6/10. Tension 3.
+  - ch 10: Lysette POV; mostly interior. Plain 6/10; long paragraphs in the letter section.
+  - ch 11: Added label and one-line look for **[Murk]** (Felix's panther; first use was unnamed). Fixed garbled rifle sentence. Battle 7/10 after fix. Plain 6/10.
+  - ch 13: Lamp-house Veil fight clear. Witness scene clear. Battle 8/10. Plain 7/10.
+  - ch 16: Removed a duplicate scene break. Duel: rules stated, three walls, Hinge named, finish clear. Battle 7/10. Plain 6/10.
+  - ch 19: Kitchen explosion clear; Exa shield used plainly. Battle n/a (accident). Plain 6/10.
+  - ch 20: Removed extra blank lines. Council scene; Merrow's hint. Plain 6/10.
+  - ch 21: Invitations and roof scene. Locket clue. Plain 6/10.
+  - ch 30: Duke POV (Aldous). Helm and Liora clues. Plain 6/10: very long sentences in the portrait and stable scenes. Voice strong.
+- FINDING: every reviewed scene scores plain_reading 6 or 7 out of 10. The engine threshold is 8. Under engine/plain-reading.md these scenes FAIL the plain-reading gate. Owner decision needed: rewrite arc 1 for plain reading, or accept a lower threshold.
+- FINDING: battle clarity 7/10 in ch 11 and ch 16 (below 8). Same owner decision.
+- Audit (managing editor, due at ch 20): see story/proposals-audit.md.

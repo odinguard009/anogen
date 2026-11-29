@@ -639,4 +639,10 @@
 - words: 2134
 - scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 4, freshness 4
 - notes: bill third line; clerk's name; Hald north; barge delayed
+- quota_note:
+
+### 2026-11-29 07:20 UTC (14:20 WIB) - tulis bab berikutnya - chapter 80 - ok
+- words: 2080
+- scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 4, freshness 4
+- notes: Hald opens blank lock; witness copy taken; fake Vigil cards
 - quota_note: 

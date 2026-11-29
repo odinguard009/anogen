@@ -211,4 +211,10 @@
 - words: 2000
 - scores: tension 4, surprise 3, emotion 3, battle_clarity 8, voice 4, freshness 4
 - notes: second duel; timed loss; Valerius knows
+- quota_note:
+
+### 2026-11-29 01:51 UTC (08:51 WIB) - tulis bab berikutnya - chapter 18 - ok
+- words: 2000
+- scores: tension 3, surprise 3, emotion 3, battle_clarity -, voice 4, freshness 3
+- notes: Rowan watch; Ember in cellar; Ball in nine days
 - quota_note: 

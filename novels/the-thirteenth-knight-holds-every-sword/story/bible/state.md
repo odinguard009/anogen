@@ -1,12 +1,10 @@
-# State (after ch 53, Thu 11 Feb, Eden POV)
+# State (after ch 54, Fri 12 Feb, Valerius POV)
 
 ## Now
-- Rowan does not understand why people step aside for him (Clara: "they saw your light in the north lane"). He sits by the fountain.
-- Clara's bruised wrist is still yellow; she is hiding the cost of her healing.
-- Seraphine keeps Felix's joke count (49, then a star).
-- Lysette's mother, Beatrix Hollen, comes Friday (Fri 12 Feb, 10 o'clock) for the Seal spring hearing in the great hall. She has asked to see Lysette's notes. Lysette will show the blank page.
-- Eden still wears the grey scarf. Lysette looked at it and looked away.
-- Eden has watched the green Lanternhouse cart leave for the back road.
+- Seal spring hearing held. Ostrey (judge), Halberg (Archduke, war party, black-bar file), Beatrix Hollen (Lysette's mother; black folder; "she does not write what she has not decided").
+- Lanternhouse gave 100,000 to the schools' winter fund; director A. Kell. A pencil hook-mark beside its figure was rubbed out (Valerius saw it; the mark matches Eden's).
+- Valerius knows the parade (Founders' Day, 12 June) is being asked about by Halberg and his father. He will look at the route.
+- Valerius has asked Eden why he hides. Eden: "I do not want to be counted." Valerius: keep the scarf.
 
 ## Next
-- Ch 54 (Fri 12 Feb): interlude, Valerius POV. He attends the Seal spring hearing; Archduke Halberg speaks of necessity while Kell's name sits on the donor list. Valerius sees the bend in the ledger and says nothing. He asks Eden why he hides; Eden gives one short true answer. Halberg asks which hall the Founders' Day parade will pass.
+- Ch 55 (Sat 13 Feb): Eden meets Ambrose Kell at the Lanternhouse showroom. A stone under a lamp shows a grey seam for one breath. Kell says "I always want one more" and offers Eden a job; Eden declines in six plain words. Kell writes Wren on a card.

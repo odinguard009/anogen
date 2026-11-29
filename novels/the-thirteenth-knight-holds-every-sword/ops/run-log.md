@@ -534,4 +534,10 @@
 - words: 2092
 - scores: tension 3, surprise 4, emotion 4, battle_clarity 8, voice 4, freshness 4
 - notes: timed loss by a finger; Valerius furious; Kell offers Rowan
+- quota_note:
+
+### 2026-11-29 06:53 UTC (13:53 WIB) - tulis bab berikutnya - chapter 64 - ok
+- words: 2074
+- scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 4, freshness 4
+- notes: Rowan learns what Clara carries; arena stone burns hand
 - quota_note: 

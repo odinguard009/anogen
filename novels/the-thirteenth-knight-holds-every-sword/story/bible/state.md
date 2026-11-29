@@ -1,10 +1,10 @@
-# State (after ch 82, Sun 7 Jun, Lysette POV)
+# State (after ch 83, Mon 8 Jun, Eden POV)
 
 ## Now
-- The Seal has asked the king for six months of emergency powers (search without warrant, seven days' detention, closing any quay or school), signed by Halberg. A card asks the Vigil to attend the king's study on the third day from now.
-- Lysette's list has a faint outline of a standing boy in the back. She did not draw it. Her mother saw it and told her: "Keep the book locked. Garrow already knows what it is."
-- The Seal questioned Rowan and Seraphine. Lysette filed nothing about them. Rowan saw a man on the chapel roof and thought he was a gargoyle.
-- Eden's plan to empty the twelve parade carts is still on. Parade: 12 June, noon, on the quay.
+- Parade route on the Grand Avenue: twelve poles and banners, measured. Pole twelve, at the old theatre corner where the avenue meets the river road, is hollow under the stones (width of a hand, not stone).
+- Carts: four in the yard behind the Lanternhouse office, four at the gas works, four behind the old tram depot. The fourth cart from the left is listening back (false bottom).
+- Kell knows about the shadows. He said "I will see you on the twelfth... on the quay. In the shadows."
+- Lysette's plan has a ring around the last shadow before the river. Okoru: count the cloth, move with it.
 
 ## Next
-- Ch 83 (Mon 8 June): the parade route. Twelve carts, twelve banners, and one false bottom. Felix hears the last cart from the bridge. Eden maps every banner shadow that can hold a door. Hook: Kell says at dinner that he wants one more.
+- Ch 84 (Tue 9 Jun, eve of Founders' Day): Ysolde gives Eden a blank form and no advice. Lysette returns the grey scarf without a word; the question he asked on the step has no answer yet. Hook: the parade starts at dawn.

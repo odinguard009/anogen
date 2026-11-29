@@ -1,12 +1,10 @@
-# State (after ch 84, Wed 10 Jun, 4 am, Eden POV)
+# State (after ch 85, Fri 12 Jun, 6 am, Lysette POV)
 
 ## Now
-- Eden has a blank Form 13-B in his coat (Ysolde: "for whoever is left to sign it").
-- Lysette has the grey scarf inside her coat. She said: "It is not for the parade. It is for after."
-- Eden has no scarf. The cold at his throat is new.
-- The parade carts are rolling on the Grand Avenue at four. The fourth cart from the left still knocks from inside, waiting for the shadow.
-- Rowan will say thank you to Clara quietly tomorrow.
+- Parade day, 12 June. Carts one to six went down the Grand Avenue on time. The seventh cart at the old theatre corner turned left into the river road (not on any map) and rolled into the gap between two warehouses. Its driver touched his cap at Lysette's window.
+- Lysette did not tell Rowan. She let him go to the gate with his shield and bread. Rowan thanked her: "Lysette. Thank you."
+- Rowan said his thank-you to Clara's bench in the garden; he has not yet said it to her face.
+- Eden is somewhere on the quay or on a roof (not yet shown). He was told to be in the shadows.
 
 ## Next
-- Ch 85 (Wed 10 to Thu 11 Jun): Lysette finds Rowan in the school garden and decides not to tell him what she has seen. She lets him go without a speech. Hook: the first cart takes the wrong turning at dawn.
-- Note: the parade is Fri 12 June. Ch 85 covers the two days before it. Ch 86 is the dawn of Fri 12 June.
+- Ch 86 (Fri 12 Jun, dawn to morning): the crowd fills the street. Banners swing. Eden waits on a roof with Inead shut. A fake Vigil figure appears and the crowd cheers it. Hook: the first cart stops where no cart should stop.

@@ -759,4 +759,10 @@
 - words: 2353
 - scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 4, freshness 4
 - notes: Kell pays fine smiling; second number; letter from Solmarch
+- quota_note:
+
+### 2026-11-29 08:35 UTC (15:35 WIB) - tulis bab berikutnya - chapter 97 - ok
+- words: 2296
+- scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 5, freshness 4
+- notes: list with none; cards filed under other; Okoru's silent drill; Vesk warns of a face
 - quota_note: 

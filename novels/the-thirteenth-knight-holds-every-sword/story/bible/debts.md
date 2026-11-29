@@ -59,7 +59,7 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] Eden's grey tick on PR 110 page four: he cannot remember making it or the cadet's face | planted: ch 37 | due: ch 40-50
 - [open] The black cross near the iron hook on the frost-line map (page seven of PR 110 file) | planted: ch 37 | due: ch 40-50
 - [open] What Corentin Hollen did; who removed him from the Wall roll (Seal order, held a week) | planted: ch 38 | due: ch 40-50
-- [open] Felix's unfinished bell story: he promised to finish it next Saturday | planted: ch 38 | due: ch 40-41
+- [open] Felix's unfinished bell story: he promised to finish it next Saturday | planted: ch 38 | due: ch 42-43 (extended: the Saturday fire is 23 Jan, ch 43)
 - [open] The Mawgate: the old road under the east fence where Eden poured oil; how far it runs | planted: ch 39 | due: ch 41-46
 - [open] Who is Mirelle (she watches Eden's oil line and says 'Good') | planted: ch 39 | due: ch 42-50
 - [open] The one-armed man buried by the south gate who tied the bells with threads (Okoru's story) | planted: ch 39 | due: ch 50

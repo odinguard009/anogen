@@ -304,3 +304,9 @@
 - Battle clarity self-score: ch 22 = 8/10 (dye works, soldier disarms, children safe, witness); ch 24 = 8/10 and ch 25 = 8/10 (atrium chandelier shadow and Lintel with forty hostages). No fail below 8. Other chapters '-'.
 - First-use check: [Mott], [Draught], [Knock and Answer], [Lintel], [Garr] all have on-page look/body/effect/limit plus ledger entries. No early reveal.
 - No changes made. Known limit: same session wrote and judged; scripts plus cold text read, not an independent reviewer.
+
+### 2026-11-29 04:29 UTC (11:29 WIB) - tulis bab berikutnya - chapter 31 - ok
+- words: 2163
+- scores: tension 4, surprise 4, emotion 3, battle_clarity 8, voice 4, freshness 4
+- notes: Wall first sight; mana-lock and Ward-plate; birds silent
+- quota_note: 

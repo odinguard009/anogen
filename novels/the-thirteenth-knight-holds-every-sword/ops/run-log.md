@@ -708,3 +708,9 @@
 - words: 2109
 - scores: tension 3, surprise 4, emotion 5, battle_clarity -, voice 4, freshness 3
 - quota_note: 
+
+### 2026-11-30 - critic pass chapters 111-120 (self-review by the same session; NOT independent)
+- Scope: chapters 111-120, drafted this session. Checked by check_chapter --strict (all OK), singleton-word and doubled-word scans (no glitches found), long-paragraph and triad checks (fixed), battle card and action-length checks for 111? (111 is mystery), 120 (battle: fixed four long action sentences).
+- Scores (honest, self-review): plain_reading 6 (sentences still long in 116-118; gesture beats "for a while", "for a moment" recur); battle_clarity 7 for ch 105 and 120 (cards present, action clear); 6 for 116 (no card; the funicular scene is a watch, not a fight).
+- Canon risks: ch 110 mender now Liora (matches liora.md: Valkyrie smith, Dragon's friend); ch 115 Eden's fact about the rope and the Vault gate (new; owner should check it fits later canon); ch 118 merchant and war-party chancery as the cup source; ch 120 Han Shuzhen fights from shadows (new rule of his own).
+- Date changes: ch 120 is at the last Saturday before the holiday (outline line said 15 Nov PR 113); ch 121 needs the same re-date (see ops/decisions.md).

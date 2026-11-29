@@ -528,4 +528,10 @@
 - words: 2067
 - scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 5, freshness 4
 - notes: Lysette POV; replay gap; crossed-out step; mother asks for notes
+- quota_note:
+
+### 2026-11-29 06:52 UTC (13:52 WIB) - tulis bab berikutnya - chapter 63 - ok
+- words: 2092
+- scores: tension 3, surprise 4, emotion 4, battle_clarity 8, voice 4, freshness 4
+- notes: timed loss by a finger; Valerius furious; Kell offers Rowan
 - quota_note: 

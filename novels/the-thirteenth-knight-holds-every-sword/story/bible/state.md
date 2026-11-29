@@ -1,12 +1,11 @@
-# State (after ch 115, Sat 22 Nov, Eden POV)
+# State (after ch 116, Fri 28 Nov evening, Eden POV)
 
 ## Now
-- The Concord sits at Solmarch. Sittings continue; the cork was found on Thursday in a side room.
-- Ishani of Saravant has now told Eden the mender's name: Liora, a smith of the Vault. Liora died at the Vault gate with her hands on the metal; she did not finish the last thread that holds the rope.
-- Eden has a fact he cannot write: that Liora's rope was cut by his hand, on the night the Vault gate opened for him. He has not told anyone.
-- Ishani hums under the river door of the old hall. The humming stops when Eden touches the wood.
-- Vesk says Ishani sat at the Saravant table twenty years ago, kept notes at the first talks, left by the river door on the third day and was not seen again until now. The man with the brass lantern at the first table is on a list in Ysolde's drawer.
-- Okoru will watch the back of the room and the woman who watches it.
+- The Concord sits at Solmarch. The islands' delegate was taken up the hill on Tuesday under guard and then taken ill at the hotel on the day after. He is still at the hotel, under the Seal's physician.
+- A plain card reads "Second car. Dusk." Its sender is unknown.
+- Two guards in firm livery (altered to look like the Seal's) stand at the main door; one has a lantern badge turned inward.
+- The funicular cable bends at the seventh pylon over an old grave-stone. A car standing at the top at dusk throws its shadow over the old garden wall at the bend. The wall is not on the Seal's plan. A line runs from the wall toward the river.
+- Eden has told Okoru about the wall. Okoru told him to sleep.
 
 ## Next
-- Ch 116 (Tue 25 to Fri 28 Nov, Eden POV): the funicular line. A delegate is taken up the hill under guard; the cable shadow gives one edge. Eden notes where a door could be cut in a hall he does not control. Hook: a second guard wears a badge turned inward (question).
+- Ch 117 (Mon 1 to Thu 4 Dec): the second car, at dusk. Decide how the delegate is moved and what Eden does with the shadow. Check the outline line for ch 117 in story/outline/arc-3.md before writing.

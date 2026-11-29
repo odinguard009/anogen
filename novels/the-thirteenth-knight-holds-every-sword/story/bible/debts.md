@@ -5,7 +5,7 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] The flowers and the dream go quiet near Lysette | planted: ch 1 | due: ch 34-42 (extended: the flowers go quiet again at the Wall)
 - [open] Valerius knows Eden is hiding; Lysette asks "Why does the Prince know him?" | planted: ch 2 | due: ch 25-35 (extended: Valerius asks why Eden hides again at the Seal raid)
 - [open] The locked door with the silver hairpin (dream) | planted: ch 2 | due: ch 60-70
-- [open] Who calls Year 5 families in their mothers' voices (Solmarch exchange list; Rowan circled) | planted: ch 3 | due: ch 21-34 (extended: the dance plot carries on)
+- [open] Who calls Year 5 families in their mothers' voices (Solmarch exchange list; Rowan circled) | planted: ch 3 | due: ch 36-44 (extended: the Year 5 calls return with the Seal raid)
 - [open] Okoru watches Eden too long after the arms class | planted: ch 4 | due: ch 25-40
 - [open] The grey dust in the construct core and the oiled north wall | planted: ch 5 | due: ch 30-40 (extended: the grey dust supply links to the Ember cells, ch 22)
 - [open] Who signed for Drill Master Stenn after his death (clerk afraid) | planted: ch 6 | due: ch 40-50 (extended: the Stenn signature returns with the grey-dust supply plot)
@@ -31,9 +31,9 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [dropped] (orphan: the mystery was cut from ch 17/18 by review) The grey shape at the north gate (Valerius's shadow / unknown) | planted: ch 17 | due: ch 25-35
 - [dropped] (orphan: the mystery was cut from ch 17/18 by review) The Lanternhouse guest card on the dance list ("Guest of the king") | planted: ch 18 | due: ch 30-40
 - [open] The night of lights (the Embers want Rowan alive) | planted: ch 18 | due: ch 25-40
-- [open] Lysette knows Eden knew where the wind would go (she has the blast report) | planted: ch 19 | due: ch 24-34
+- [open] Lysette knows Eden knew where the wind would go (she has the blast report) | planted: ch 19 | due: ch 36-44 (extended: Lysette brings the blast report to the Wall)
 - [open] Who will Lysette take to the dance (Seraphine asked) | planted: ch 19 | due: ch 30-40
-- [open] Valerius wrote "lanterns" under Eden's name; Merrow asked about the east hall | planted: ch 20 | due: ch 24-34
+- [open] Valerius wrote "lanterns" under Eden's name; Merrow asked about the east hall | planted: ch 20 | due: ch 36-44 (extended: Merrow's east-hall question returns in the Seal raid)
 - [open] "Escort: to be decided" on Eden's dance line (who wrote it) | planted: ch 20 | due: ch 30-40
 - [open] Who gave the wrong Ball night (man in grey staff coat with a hat-brim habit) | planted: ch 23 | due: ch 30-40
 - [open] The silver feather mark inside Eden's gauntlet (mother's mark) | planted: ch 23 | due: ch 30-45

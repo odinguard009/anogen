@@ -118,7 +118,7 @@ Then the light went out, and the cistern was lamplit again, and it was only a co
 
 "What was that?" asked Felix, in a hoarse whisper.
 
-"My light," said Rowan. He was grinning. His face was pale with effort, and he kept rubbing his palm on his coat. "The old one. Dawnbreak. I have not used it since the spring."
+"My light," said Rowan. He was grinning. His face was pale with effort, and he kept rubbing his palm on his coat. "The old one. **[Dawnbreak]**. I have not used it since the spring."
 
 Okoru looked at him for a moment. "Do not use that light in the wall," he said. "It is bright enough to wake things."
 

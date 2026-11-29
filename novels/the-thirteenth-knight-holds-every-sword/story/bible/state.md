@@ -1,19 +1,18 @@
-# State (as of end of ch 4, Wed 4 Nov PR 112)
+# State (as of end of ch 5, Thu 5 Nov PR 112)
 
 ## Eden Wren (18)
-- Rank 8. Lunch at south tables with Seraphine and Felix. Okoru named class **[Knight]** and job **[Black Lancer]** in ch 2; here the gauge is shown as a tight place that fills and empties.
-- Paired with Rowan in arms class; only blocked. Slid four inches on the wood. Cut Lysette's arm with a stray spear tip and moved after two seconds; logged stomach cold and pulse.
-- Seraphine says he saved eleven children at the lodge in four minutes. Okoru says the shield hold was taught, not felt. Eden said "from a book," which Okoru called a lie.
+- Used **[Latch]** for the first time: Exa opened into the tall shield mid-thrust, ring caught the construct's blade, a black opening took blade and arm, shield edge cracked the shoulder joint.
+- Found the drill core packed with grey dust, limiter line newly inked, requisition signed by a dead master. Told Okoru: three things, not one.
+- Okoru: "Next time, check your partner before the shadow." Eden: "There was no next time."
 
 ## Lysette Hollen (18)
-- Used **[Rill]**: two short black guns, pale grips, one notch on left grip. Two touches to one against Seraphine. Short range, slow draw, one slug per gun.
-- Cut on her shoulder from Rowan's spear; Eden put a cloth on it. Says everything is data to him. Says he looks at people and doors with the same face.
+- Fought rigged construct alone for three minutes, broke both arms, heavy slugs could not crack doubled core plate. Boxed by oiled false wall. Still standing, sleeve cut, hands shaking.
+- "I didn't need that." / "I know." Wrote down three facts in her book. Says Eden counted before he moved.
 
 ## Others
-- Seraphine Aurenmark: told the lodge story as four minutes; stole Eden's bread.
-- Felix: "Eaten today?" / "Technically." Counts jokes on a card; joke twenty.
-- Okoru: three claw marks on his left iron gauntlet. Saw Eden's hold and said a person taught it.
-- Rowan: loud, posted ribbon, thought his spear did the cut. Clara has an older posting ribbon and a new practice-blade mark.
+- Felix: saw Eden move before the bell; asked about danger of grey dust.
+- Rowan: would have gone west; Clara stopped him with two fingers on his arm.
+- Okoru: took the core in a paper bag, Form 13-B "strange machine", not a Veil or a drill.
 
 ## Next
-- Ch 5: Thu 5 Nov. Undercroft drill, rigged construct, **[Latch]** first use, grey dust in core. Lysette's heavy slugs cannot crack doubled plate.
+- Ch 6: Fri 6 Nov. Year 5 groups formed; **[Oris]** and **[Mora]**; jobs as work; requisition signed by dead master; Rowan's light and Lirenne fresco.

@@ -11,3 +11,6 @@ Eden read the exchange call list in Bell Lane: eight names crossed out, Rowan Ta
 
 ## Ch 4 - Two short guns
 Seraphine teased Eden at lunch and said he had saved eleven children at the lodge in four minutes. In arms class Lysette used [Rill], two short black guns with a notch on the left grip, against Seraphine's rapier and won two touches to one. Rowan's spear cut Lysette's shoulder, and Eden moved after two seconds and logged his cold stomach as data. Okoru said the shield hold had been taught. Hook: Lysette says he is the calmest person she knows and that it is wrong.
+
+## Ch 5 - The ring catches
+A rigged drill construct outclassed Lysette in the Undercroft circle: it broke both arms, her heavy slugs could not crack the doubled core plate, and an oiled false wall boxed her in. Eden used [Latch] for the first time, catching the blade on the tall shield's ring and shutting a black opening on it before cracking the shoulder joint. The core was packed with grey dust, the limiter line was newly inked, and the requisition carried a dead master's signature. Hook: Okoru tells Eden to check his partner before the shadow next time.

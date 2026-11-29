@@ -223,4 +223,10 @@
 - words: 2000
 - scores: tension 2, surprise 2, emotion 3, battle_clarity -, voice 4, freshness 4
 - notes: kitchen comic; Liss raised; steam line
+- quota_note:
+
+### 2026-11-29 02:10 UTC (09:10 WIB) - tulis bab berikutnya - chapter 20 - ok
+- words: 2000
+- scores: tension 3, surprise 4, emotion 2, battle_clarity -, voice 4, freshness 3
+- notes: war council; bent front; Merrow asks hall
 - quota_note: 

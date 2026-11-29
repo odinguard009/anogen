@@ -2,15 +2,17 @@
 
 Rule: every named weapon and armor belongs to one user and has ONE visible detail that belongs to that user alone. First use: write one plain "what you see" sentence during the action, then the name in brackets, then the plain phrase after that. Do not describe gear with mood words. Do not add a gear name without adding it to `canon_names.txt` and `first-use.md`.
 
-Shape canon: **[Exa]** opens into a TALL black shield, not a round one. **[Thessa]** is the round shield. **[Inead]** is gold light with a plain grey grip. **[Umra]** is black plate with a narrow helm slit and a white thread where a face should be. Older wording "tray-sized door-shield" and "small black shield" for Exa is superseded.
+Shape canon: **[Exa]** opens into a TALL black shield, not a round one. **[Thessa]** is the round shield. **[Inead]** is a cluster of bright light that shines like a swarm of gold motes around a plain grey grip; against Eden's black armor it is the brightest thing on the field. **[Umra]** is black plate with a faint gold line along every seam and the edge of the helm, a narrow helm slit, and a white thread where a face should be.
+
+Summoning (owner order 2026-11-29): Eden's gear comes out of his shadow and goes back into it. Exa is a manifestation of his void power. No case, sling or bag. Older wording "tray-sized door-shield" and "small black shield" for Exa is superseded.
 
 ## Eden
 
 | Gear | One visible detail | How it is used | Limit / cost | Plain phrase after first use | First on page |
 |---|---|---|---|---|---|
-| **[Exa]** | Iron ring at the end; opens into a tall flat black shield with the point above the top edge | Tap the ring to open or close; the ring catches a blade; held overhead for [Lintel] | Grip and aura only; slow heavy blows push him back; opening takes one beat | "the black lance", "the tall shield" | ch 3 |
-| **[Inead]** | Plain grey grip; one clear note when drawn; gold light | One cut; the light makes a Veil's face show its grey body | Needs some light; small ache behind the eyes; light shows Eden too | "the gold sword" | ch 3 |
-| **[Umra]** | Black plate, narrow slit in the helm, white thread where a face should be | Drawn from his shadow; plates close boots, legs, chest, shoulders, gauntlets, helm last | Frost; anyone who sees it knows the Thirteenth Vigil | "the black plates" | ch 3 |
+| **[Exa]** | Iron ring at the end; opens out of Eden's shadow into a tall flat black shield with the point above the top edge; the iron of the ring is dull grey with a thin gold line round its rim; the shield's face is black with a faint gold grain | Tap the ring to open or close; the ring catches a blade; held overhead for [Lintel] | Grip and aura only; slow heavy blows push him back; opening takes one beat | "the black lance", "the tall shield" | ch 3 |
+| **[Inead]** | Plain grey grip; comes out of the shadow in one beat with one clear note; the blade is a cluster of bright gold light that shines like a swarm of motes, bright against the black armor | One cut; the light makes a Veil's face show its grey body | Needs some light; small ache behind the eyes; light shows Eden too | "the gold sword" | ch 3 |
+| **[Umra]** | Black plate with a faint gold line along every seam and the edge of the helm; narrow slit in the helm; a white thread where a face should be; comes over the body in one beat, Garo-style | Drawn from his shadow; plates close boots, legs, chest, shoulders, gauntlets, helm last | Frost; anyone who sees it knows the Thirteenth Vigil | "the black plates" | ch 3 |
 | **[Aster]** | His mother's work; silver line at every joint | Anti-invader Raiment; a rare loan | Seven Tolls; silence after use | "the silver-lined armor" | later arc |
 
 ## The circle

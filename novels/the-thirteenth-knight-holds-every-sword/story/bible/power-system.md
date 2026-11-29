@@ -14,7 +14,7 @@ This file wins over powers.md, mana.md, combat-style.md and battle-craft.md wher
 10. The planet is conscious: Aiwa, mother of all beings including the Ten Gods. The registry is her. This is a big secret, revealed much later.
 11. Every power gets a first-use description (look, use, effect, limit). Signature attacks are written **[Name]** when they happen (max 1-2 per chapter). The peak awakening is UNBIND: rare, costly, not a rank (see section 14).
 12. 'Door' and 'Gate' are only names. Eden's real powers: (a) command of millions of shadow knights (the Sleeping Legion, the Void Emperor's power), (b) summoning any weapon in the Vault (the Dragon's power). See section 15.
-13. Armor is made against the Invaders (the Hush) so the wearer avoids their side effects: poison blood, silence, memory fog, cold. Armor-up is a big Garo-style scene with a time limit (Tolls). See section 16.
+13. Armor is made against the Invaders (the Hush) so the wearer avoids their side effects: poison blood, silence, memory fog, cold. Armor applies at once, Garo-style, with a time limit (Tolls). See section 16.
 ## Ringkasan untuk Odin
 1. Ada empat lapis, selalu urutannya sama: MANA -> AURA -> TENET -> CLASS/JOB.
 2. MANA = bahan bakar. Disimpan di "inti" di belakang tulang dada. Bell hanya mengukur besar tangki, bukan kekuatan, bukan peringkat.
@@ -317,9 +317,8 @@ Rules: at most ONE new legion move per fight; first use gets a plain "what you s
 | Hierarch themes | each has one (burn, rust, fear...) | handled by the matching Raiment or ward-charge |
 - A knight in plain clothes who wins a fight with a Husk can still die in three days. This is why every knight owns ward-plate, why armor shortages are politics (tech.md: ward-plate is mana engineering, and the Hush follows big mana machines), and why Raiments matter.
 - Against HUMANS knights wear light guard kit. Full armor is for invaders and for show (aura moments). That keeps armor-ups special.
-**Armor-up scene (the Garo-style set piece; use for every Raiment and for Eden's armor).**
-1. The call: three taps on the ring and the middle name (armor.md). 2. The sign: a sound and a change in the light (the ring sounds once, far away; the shadow at his feet deepens). 3. The closing, in a fixed order: boots, legs, chest, shoulders, gauntlets, and the helm LAST, closing with a bell-note. 4. One unique detail per armor. 5. The clock: the Tolls are the time limit (calm: one toll in ten minutes; hard fight: one a minute; the seventh Keeps the wearer). 6. The cost lands afterwards.
-- Armor-up is a bold label moment: **[Armor name]** at the moment the helm closes (1-2 per chapter at most, with the other labelled attacks).
+**Armor-up (owner order 2026-11-29: instant, Garo-style; applies to every Raiment and to Eden's armor).** 1. The call: the name of the armor, spoken or thought. 2. The sign: one flash of its colour and one hard sound; the shadow at his feet deepens for one beat. 3. The armor covers the whole body in that same beat. No plate-by-plate sequence, no order of closing. 4. The corak shows at once: base colour, one gold or other accent pattern, one light or texture (armor.md). 5. The clock: the Tolls are the time limit (calm: one toll in ten minutes; hard fight: one a minute; the seventh Keeps the wearer). 6. The cost lands afterwards.
+- Armor-up is a bold label moment: **[Armor name]** at the moment it covers the body (1-2 per chapter at most, with the other labelled attacks).
 - Eden's own armor: Umra (soldier plate drawn from his shadow, silent, costs the Frost) and Aster (his mother's work) are his anti-invader plate; Inead and Exa are his weapons; the army fights beside him.
 - Ward-plate is the common tier (every knight): its seals wear out; each fight against invaders spends seal-charge; an armorer re-seals it. Plot use: an unsealed glove, a cracked seam, a stolen helm filter are the small disasters that make invaders frightening.
 

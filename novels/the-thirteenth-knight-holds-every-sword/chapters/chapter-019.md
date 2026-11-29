@@ -118,7 +118,7 @@ It came from the coal store in a single hard punch of noise and heat. The fire d
 
 Eden was already moving.
 
-He had seen the cloud start. He had seen the direction it would take, and the place where it would come through the open door into the room. He had no time to think about it. His hand went to his back, to the leather case under his coat, and the tall black shield, **[Exa]**, came out and opened with a single flick of his thumb on the ring.
+He had seen the cloud start. He had seen the direction it would take, and the place where it would come through the open door into the room. He had no time to think about it. He called the tall black shield, **[Exa]**, up out of his shadow, and it opened with a single flick of his thumb on the ring.
 
 He did not step in front of the cloud. He stepped beside it.
 
@@ -142,7 +142,7 @@ Nobody was hurt. Eden checked, quickly, by sight. There was a cut on Rowan's wri
 
 "Luck," said Eden.
 
-He said it to the room. He closed the shield with a click of the ring, and the black surface folded back into a long case that looked like nothing at all, and he put it under his coat.
+He said it to the room. He closed the shield with a click of the ring, and the black surface folded back down into his shadow, and it was gone.
 
 "It was luck," said Eden again. "The wind went the other way."
 

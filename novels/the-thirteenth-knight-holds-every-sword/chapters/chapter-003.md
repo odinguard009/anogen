@@ -16,7 +16,7 @@ His mother was dead. He had seen the grave. He stood very still and listened.
 
 The line went dead.
 
-Eden put the receiver back on its hook. He looked at it for a while. Then he went up to his room, took his coat and the long leather case from under the bed, and went down the stairs without a light.
+Eden put the receiver back on its hook. He looked at it for a while. Then he went up to his room, took his coat and went down the stairs without a light. His weapons did not need a case. They lived in his shadow.
 
 * * *
 
@@ -44,35 +44,27 @@ He went to the far end of the corridor and opened the switchroom door.
 
 * * *
 
-Before he went in, he put on the armor.
+Before he went in, he called the armor.
 
-He did this in the dark, in the corridor, by feel. It was a slow process, and it was meant to be slow. He had learned that a rushed armor-up leaves a gap, and a gap is where a Veil finds its way in.
+He did it in the dark, in the corridor, with his feet set and his breath slow. Eden did not need a case for it. The armor lived in his shadow, and it came up through the floor the way water comes up through sand.
 
-He opened the case. Black plate lay inside, folded in a way that looked like nothing at all. He lifted it out and began.
+"**[Umra]**," he said, under his breath.
 
-The **[Umra]** plates closed around him one at a time.
+The shadow at his feet deepened for one beat, and then the armor was on him.
 
-First the boots. They were cold, then they were tight, then they were part of his feet. He felt them lock with a small, precise click. Next the legs, from the knee to the hip. Then the chest, a single chest plate that closed like a door on a hinge. Then the shoulders, one pauldron and then the other.
+It covered the whole of him at once. There was one flash of colour, and one hard sound like a bell struck once, and then he was armored from the boots to the helm. The black plate was cold and close and light. A faint gold line ran along each seam and round the edge of the helm, thin as a thread of wire. A narrow slit cut the helm for the eyes, and across the front, where a face should be, a single white thread ran from brow to chin.
 
-The gauntlets came last on the arms. They slid over his hands and sealed at the wrist with a sound like a breath drawn in.
+He stood up straight. The plates did not creak. They were so light that he almost forgot they were on.
 
-He stood up straight. The plates moved with him. They did not creak. They were so light that he almost forgot they were on.
+He did not look down at himself. He had never once looked at that thread in a mirror, and he did not need to.
 
-Only the helm was left.
-
-He lifted it in both hands. It was black, with a narrow slit for the eyes. Across the front, where a face should be, a single white thread ran from brow to chin. He had never once looked at that thread in a mirror.
-
-He put the helm on.
-
-The world went quiet and narrow. The corridor was now a slit of light and dark. His breath sounded very loud inside the metal, and then it did not sound loud at all.
-
-He reached behind his back. The long case was still there, strapped to his shoulders. He took it off and held it in front of him, and he opened it.
+The world went quiet and narrow. The corridor became a slit of light and dark. His breath sounded very loud inside the metal, and then it did not sound loud at all.
 
 * * *
 
-**[Exa]** came out of its case in one long, clean movement.
+**[Exa]** came up out of his shadow in one long, clean movement.
 
-It was a lance at first, black and narrow, with an iron ring at the far end. Then Eden tapped the ring with his thumb.
+It was a lance at first, black and narrow, with an iron ring at the far end. The ring was dull grey iron with a thin gold line round its rim. Then Eden tapped the ring with his thumb.
 
 The lance opened.
 
@@ -142,7 +134,7 @@ The Veil's reach went with them. The copper bar fell out of its hand and rang on
 
 Eden drew the sword.
 
-**[Inead]** made one clear note when it left the sheath. It was a thin, high sound, like a finger on wet glass. Then the blade was out, and it was gold. It was not bright gold like a coin. It was a soft, steady light, as though a candle were burning inside the metal.
+**[Inead]** made one clear note when it left the sheath. It was a thin, high sound, like a finger on wet glass. Then the blade was out. It was not a blade of metal at all. It was a gathering of gold light, a swarm of small bright motes that shone and turned in the dark like a flock of sparks. Against the black plate of his arm it was the brightest thing in the corridor. Its grip was plain and grey, the only plain thing about it.
 
 The light touched the Veil's face.
 

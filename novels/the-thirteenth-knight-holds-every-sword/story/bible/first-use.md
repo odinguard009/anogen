@@ -90,7 +90,7 @@ Note: Witness first use moved from planned ch 13 to ch 11 because the outline's 
 
 
 ## Written first uses (arc 1 production, 2026-11-29)
-- Umra | ch 3 | described: yes (black plate, helm last, white thread) | limit shown: yes (cold; needs care)
+- Umra | ch 3 | described: yes (black plate, faint gold seams, white helm thread; armor applies in one beat) | limit shown: yes (cold; needs care)
 - Exa | ch 3 | described: yes (tall flat shield, raised ring) | limit shown: partly
 - Inead | ch 3 | described: yes (gold light, one note, shows grey body) | limit shown: partly (ache behind the eyes)
 - Rill | ch 4 | described: yes (two short black guns, pale grips, notch on left grip) | limit shown: yes (must step back to draw)

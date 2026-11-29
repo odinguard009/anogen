@@ -8,7 +8,7 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] Who calls Year 5 families in their mothers' voices (Solmarch exchange list; Rowan circled) | planted: ch 3 | due: ch 9-20
 - [open] Okoru watches Eden too long after the arms class | planted: ch 4 | due: ch 25-40
 - [open] The grey dust in the construct core and the oiled north wall | planted: ch 5 | due: ch 16-22 (extended: the answer comes with the Stenn requisition plot)
-- [open] Who signed for Drill Master Stenn after his death (clerk afraid) | planted: ch 6 | due: ch 9-15
+- [open] Who signed for Drill Master Stenn after his death (clerk afraid) | planted: ch 6 | due: ch 16-28 (extended: the clerk and the signature come back with the Stenn plot)
 - [open] Rowan's light matches the Lirenne banner | planted: ch 6 | due: ch 40-60
 - [open] Who taught Eden the shield (Okoru: "a dead woman") | planted: ch 6 | due: ch 39-46
 - [open] The black card "Remember Thornmere" (page forty of the grammar book) | planted: ch 7 | due: ch 8-16

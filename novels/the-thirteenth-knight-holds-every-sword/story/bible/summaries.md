@@ -69,3 +69,7 @@ hook: reversal | open: Why did Valerius want to see Eden fight? | Who taught Oko
 ## Ch 17 - A Finger's Width
 The rematch on Wednesday. Eden plans a narrow loss: he shows a small weakness, takes a clean touch on the shoulder, then steps in and stops the lance tip against Valerius's chest as the bell rings. The judges count it for Valerius. Valerius is furious: "You held back." He says: "My father knows who you are. So do I. Next time I will make you show them." Okoru: "Cleanly done." Lysette bandages Eden's knuckles too tightly and says she wrote down the width.
 hook: threat | open: Who is the grey shape at the north gate? | What does the king know? | Why does Lysette measure everything?
+
+## Ch 18 - The Boy Who Listened
+Ysolde's grey envelope orders Eden to watch Rowan without Rowan noticing. Rowan notices everything except danger. A thin Ember in a dark cap follows Rowan through the lower city. Eden opens a black gap in the shadow of the bakery wall and the Ember vanishes into it. Rowan listens for a full minute at the dance list. The name list on the noticeboard matches the Veil's call list. In a cellar on Tanner's Row, the Ember sleeps with a dark red rose tattooed on his hand. In his wallet is a list: "Rowan. Alive. The night of lights." Eden writes: "They want him alive."
+hook: question | open: Who is the night of lights for? | Who holds the Lanternhouse guest card? | Why do the Embers want Rowan alive?

@@ -1,12 +1,12 @@
 # State (restart 2026-11-29)
 
-## Now (after ch 17, Wed 25 Nov)
-- Eden Wren (18). He lost the second duel by a finger's width on purpose. Valerius knows he held back.
-- Valerius Aurenmark: "My father knows who you are. So do I. I have known for a year. Next time I will make you show them."
-- A grey shape in a staff-type coat at the north gate (the same man as in ch 11? unknown). Eden could not see the face.
-- Eden's right hand is bandaged by Lysette (tight). He has scraped knuckles.
-- Okoru said: "Keep the lance tip where you put it." He saw the touch.
-- Felix's Lysette glance count: thirty-four. Seraphine's count on Lysette: seventy-one.
+## Now (after ch 18, about 3 Dec)
+- Eden Wren (18). Ysolde's order: watch Rowan (report each evening). Eden's bandaged hand healed.
+- The dance is in nine days (12 of the month). The guest list matches the call list from the exchange.
+- Rowan listens now (he decided to try). He named a bird "Gerald". He buys rolls for the lower-city children.
+- The Ember with the rose tattoo is asleep in a cellar on Tanner's Row. His list: "Rowan. Alive. The night of lights."
+- Lysette re-bandaged Eden's hand: "Do you write about me?" "Only the times."
+- Valerius knows Eden held back. Okoru saw it.
 
 ## Next
-- Ch 18: Thu 26 Nov. A quiet chapter after the duel. Lysette asks for the bandage back. The Committee. Keep it short and plain.
+- Ch 19: Fri 4 Dec. Comic: the cooking club bake for the group before the dance. The east kitchen explodes (no one hurt); Eden opens the tall shield on the blast unseen. Seraphine asks Lysette who she is going with.

@@ -83,4 +83,9 @@
 ### 2026-11-29 14:44 UTC (21:44 WIB) - tulis bab berikutnya - chapter 17 - ok
 - words: 2008
 - scores: tension 4, surprise 4, emotion 4, battle_clarity 5, voice 4, freshness 4
+- quota_note:
+
+### 2026-11-29 14:45 UTC (21:45 WIB) - tulis bab berikutnya - chapter 18 - ok
+- words: 2007
+- scores: tension 4, surprise 4, emotion 4, battle_clarity 4, voice 4, freshness 4
 - quota_note: 

@@ -29,3 +29,5 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] The rose mark (Embers) and the house on Tanner's Row | planted: ch 15 | due: ch 25-35
 - [open] "My father knows who you are. So do I." (Valerius) | planted: ch 17 | due: ch 25-35
 - [open] The grey shape at the north gate (Valerius's shadow / unknown) | planted: ch 17 | due: ch 25-35
+- [open] The Lanternhouse guest card on the dance list ("Guest of the king") | planted: ch 18 | due: ch 30-40
+- [open] The night of lights (the Embers want Rowan alive) | planted: ch 18 | due: ch 25-40

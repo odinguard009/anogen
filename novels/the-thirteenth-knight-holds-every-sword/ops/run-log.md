@@ -290,4 +290,10 @@
 - words: 2092
 - scores: tension 2, surprise 3, emotion 4, battle_clarity -, voice 4, freshness 4
 - notes: lake; half-truth; crown with no centre
+- quota_note:
+
+### 2026-11-29 04:19 UTC (11:19 WIB) - tulis bab berikutnya - chapter 30 - ok
+- words: 2693
+- scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 5, freshness 4
+- notes: Duke POV; bandit order; wrong name; helm hour
 - quota_note: 

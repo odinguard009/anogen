@@ -108,6 +108,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 | clean light | a mana-lamp at full white, a Bell ward's white light, or Inead's gold light |
 | Hierarch | a general-class Hushborn with a human-level mind and one theme; seven known |
 | Tharn | Hierarch behind the Mawgate nest; felt in ch 34, blocked in ch 50 |
+| Void Knight | a soul (never living) of the Emperor of Void's circle or legions; always in black armor with no face; the armor never comes off (void-knights.md) |
 | spirit contract | a promise: a memory given, a sense received, broken by a lie or a hurt done to an innocent; the spirit beast is mechanical and called only when needed |
 | spirit form | a spirit beast's base form, mount, armor layer, or transform (vehicle or weapon); the beast is never human-shaped and has no centaur mode |
 

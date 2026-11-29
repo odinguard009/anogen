@@ -6,7 +6,7 @@ Before worlds, ten Sovereigns stood in the Tenfold Covenant: a tree of ten domai
 Names: the Emperor's true name is Melchsee. Mortals who heard it through the Iron King's rite wrote it down as "Melsche", which is why Eden's shadow power is called Melsche Door (Melchsee's Door, in the human mouth). The Tutor winces at the misspelling (comic beat; reveal of the true name ch 340). Mortals remember none of this; the Lumen faith remembers one god (Ashkar).
 
 ## The Ten (domain; what they made; where body and will are now)
-1. **Melchsee, the Emperor of Void.** Ending. Made the Void, the boundary that lets things finish. Body: the Void and the Throne of Nothing. Will: never bound; gave itself to unborn Eden (PR 93).
+1. **Melchsee, the Emperor of Void** (a soul of the Void; always in black armor; one of the Thirteen's circle, void-knights.md). Ending. Made the Void, the boundary that lets things finish. Body: the Void and the Throne of Nothing. Will: never bound; gave itself to unborn Eden (PR 93).
 2. **Sepiroth, the Dragon of Heaven's Vault.** Keeping. Made memory, Heaven Gate and the Vault; Valkyries are its knights. Will: bound to the Vault's gate, which passes down the Valkyrie gatekeepers; Liora held it, then Eden (at her death).
 3. **Myrrhen, the Wellmother.** Flow. Made life-current. Dissolved her body into Elysmar as mana so mortals could make (Tenets). The Refusal is her body's instinct. Will: bound in a mortal line (now Clara Belmont).
 4. **Kaelthos, the Forgefather.** Form. Made matter and bodies. Body: Halveren's Crownspine. Will: Han Shuzhen of Qianlu.

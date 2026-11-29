@@ -365,7 +365,7 @@ Eden's cover: he acts "good, tired, unambitious". He wins the way a Year 5 rank 
 - Battle system: FFXIV-inspired jobs + mana + per-job aura/gauge. See tech.md for armor/weapons per job. Job list uses proper unique names (Silent Assassin, Dragon Knight, etc.).
 - Spirit contracts: main knights bond with spirits/beasts; great spirit origin. See spirits.md.
 - Mother truth delayed to ~ch 425; romance confession delayed to ~ch 637.
-- 13 Knights + Tutor wear black armor; armor labels always written.
+- The Void Knights (the Thirteen, Melchsee, the Tutor, the Ten Pillars and every Sleeping Legion soldier) wear black armor always, including in sleep and dreams. They are souls, not living people (void-knights.md). Armor labels are always written.
 - Power reconfigured: Year 5 = active knight level. See characters.md for job assignments.
 - Owner additions 2026-11-29: Exa opens into a tall IXA-style shield (point 1); job gauge shown as a body feeling (point 2); legion command moves in 15b (point 10); Form growth ladder and four new Forms in 14 (point 8); grey-eye Veil tell and public secrecy (point 7). Full index: additions-2026-11-29.md.
 - Scale/population consistency required in all measurements.

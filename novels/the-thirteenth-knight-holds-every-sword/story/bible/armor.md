@@ -4,7 +4,7 @@
 
 **Corak (every armor and weapon, owner order 2026-11-29).** Every named armor and weapon has three written parts at first use, and the chapter keeps them every time it appears: (1) the BASE colour and material (for example black plate); (2) one ACCENT pattern in a second colour, plain and specific (for example a thin gold line along the seams and the edge of the helm); (3) one LIGHT or TEXTURE that sets it apart from the other gear of the same user (for example a cluster of light, a grain, a sheen). Describe the pattern once fully, then as a short phrase. Never describe gear with mood words.
 
-**Black armor rule.** Eden's 13 Knights and the Tutor wear black armor like Eden. Whenever armor is worn, called, or hit, show it. Always write the armor label/name when worn.
+**Black armor rule (owner order 2026-11-29).** The Void Knights wear black armor always: the Thirteen Knights of the Emperor of Void, Melchsee himself, the Tutor, the Ten Pillars and every Sleeping Legion soldier. They are souls, not living people, and the armor never comes off, not even in sleep or dreams (void-knights.md). Whenever armor is worn, called, or hit, show it. Always write the armor label/name when worn.
 
 **Per-class armor.** See tech.md for each job's armor set and weapon. Distinctive named gear and the one visible detail that belongs to each user are in `gear.md` (owner order 2026-11-29). Every armor and weapon gets that one detail at first use, then a plain phrase.
 

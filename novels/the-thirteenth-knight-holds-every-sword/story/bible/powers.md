@@ -30,6 +30,7 @@ At age 10 Liora's Valkyrie art Keeping sealed his Gate, his Door and his memory 
 - VII Hald, the Last Archer: ch 80. VI Sefa, Cartographer of Doors (long-range travel): ch 240. V Lysandre, the Mender (heals wounds and Frost): ch 300. IV Kaedros, the Siegebreaker: ch 350. III Ombrevar, Warden of the Deep Ranks (general): ch 380. II Oriane, the Herald (strategist; first to guess what Eden is): ch 410. I Nihl, the First: appears ch 390 calling Eden a usurper; his betrayal is a test (reveal ch 515); ally after.
 
 ### The Sleeping Legions (the "Void Host" the world fears)
+Every soldier is a Void Knight: a soul in black armor, never living (void-knights.md).
 Nine legions of one million knight-tier soldiers in dull black plate, a white thread where a face should be. They marched in PR 93 and the world never forgot. First Legion unlocked (he has never woken more than 40; first mass waking of 10,000 at ch 248). Second stirs ch 145, usable ch 200; Third-Fifth ch 290 (public reveal of the Void Host); Sixth-Ninth ch 560. Eden gives up the Door and the legions at the end (ch 795).
 
 ## Sepiroth Gate (theme: "nothing made is ever lost")

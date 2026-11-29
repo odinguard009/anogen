@@ -1,11 +1,10 @@
-# State (after ch 80, Thu 28 May, Eden POV)
+# State (after ch 81, Fri 5 Jun, Eden POV)
 
 ## Now
-- Corran, the cart nine driver, sits in cell three at the lodge. He is silent, grey on one wrist, and hums the children's tune. The cell door was found open one night with the lock whole and no key used; a fine grey film on the floor.
-- Lysette wrote the lock fact in her own hand and keeps it somewhere the Seal cannot reach.
-- Tomas works at the lodge as a clerk's boy. He is loyal to Eden.
-- Fake Vigil calling cards: small white, grey edges, a small black thirteen in a grey circle, "The Thirteenth Vigil will be held responsible." Posted on lamp posts, glass hall doors, church steps, school notice board. The mark is copied from memory.
-- Lysette's hand is on the brass device.
+- Hollis's grain store burned on the last night of May. A fake Vigil figure stood on the roof; a fake black opening with teeth spat out flour sacks. Eden's openings breathe; the copy does not.
+- The Seal clerk handed out sacks and matches for a "show". The lamp cart's driver touched his cap to Eden.
+- Eden's plan: empty the twelve parade carts in banner shadows, one cart's length at a time. Felix counts from the bridge. Lysette will not let him do it alone.
+- The Seal searched the school on Friday (six wagons). Garrow read "a cadet's name" and "the bed by the window". Lysette showed the blank list at the north window.
 
 ## Next
-- Ch 81 (Thu 28 May to Fri 5 Jun): someone opens black openings that are not Eden's; a grain store burns and the crowd thanks the Thirteenth. Eden decides to empty Kell's carts rather than fight the fakes. Hook: the Seal sweeps the school for the Vigil.
+- Ch 82 (Sat 6 to Sun 7 Jun): POV Lysette. The Seal sweep continues: Rowan and Seraphine are questioned; Lysette files nothing about them. Her mother sees a light-shaped gap in Lysette's notes. Hook: the Seal asks for emergency powers.

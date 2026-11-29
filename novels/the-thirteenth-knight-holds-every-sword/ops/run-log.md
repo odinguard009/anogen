@@ -577,3 +577,12 @@
 - scores: tension 3, surprise 4, emotion 4, battle_clarity 8, voice 4, freshness 4
 - notes: Doorstep first use; three crates; Seal at front door; Lysette's mother
 - quota_note: 
+
+
+### critic pass ch 61-70 (with audit duty) - 2026-11-29 - same session, not independent
+- verify_batch 61-70 OK after canon-keeper summaries 61-70; check_chapter --strict OK on all ten (2172, 2067, 2092, 2074, 2055, 2008, 2055, 2098, 2169, 2039 words).
+- prepass and checks: cross-chapter 6-gram collisions found and rewritten in ch61, 66, 67 and 70; opening of ch70 rewritten after similarity flag. No ISSUE remains.
+- Battle clarity self-score: ch61 = 8/10 (flag shadow step, judge's call, Kell witness); ch63 = 8/10 (finger-width loss with bell, Valerius witness); ch70 = 8/10 (threshold card, three crates, watchman, Seal witness, Doorstep limits shown). No fail below 8.
+- First-use check: [Doorstep] (70) has plain look (black opening in threshold shadow), need (threshold, light behind, shadow holds) and ledger entry. [Resonance Bell] (57) carried forward. No label promised in 61-69 or 71-75.
+- AUDIT: debts.md has no open promises; fight cards present on all type:battle lines 56, 61, 63, 70; no repeated A1 proposal; archive rotation of summaries continues at each ten chapters.
+- Changes made: none to chapter bodies after this review. Known limit: same session wrote and judged; scripts plus cold read, not an independent reviewer.

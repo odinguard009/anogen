@@ -1,11 +1,10 @@
-# State (after ch 97, Sat 27 Jun, Lysette POV)
+# State (after ch 98, Sun 28 Jun, Eden POV)
 
 ## Now
-- The task force is in the north room of the lodge. Lysette named the times, places and coats but no person she is not sure of. Her protected-persons line is blank.
-- Beatrix Hollen read the whole list and said: "You have written what you saw. And you have not written what you were afraid of."
-- A thin file labelled OTHER holds the fake Vigil calling cards ("Held pending").
-- Beatrix: the man who filed them has been watching the room from the garden since nine, with a cup of coffee in his hand (Kell).
-- Lysette's brass device is still locked in the drawer at the school.
+- The king read the Volkhovar ledger and asked whether the cellars were real. Ysolde said 26 counted, 200 more uncounted. The king: "That is what I was afraid of."
+- The council split: an inquiry (old minister) vs a war (Halberg). The king did not decide; he went to his study.
+- Ysolde filed the inquiry and the war in separate piles. The third (Kell's pencil line) is not filed: "It is a sentence."
+- The Chancellor's office has ordered Eden to stand alone at the back door on the river side, in full view of the river, until the delegation has passed through. Eden: "Tell him that the water is afraid of the Vigil."
 
 ## Next
-- Ch 98 (Sun 28 Jun): the Volkhovar ledger reaches the king. A minister says the money proves a foreign hand; Halberg says it proves a war. Ysolde files both readings in different piles. Hook: Eden is asked to guard the Concord delegation's back door (the Seal's list).
+- Ch 99 (Mon 29 Jun to Tue 30 Jun): the term closes. Rowan and Clara settle what they did not settle in March; Seraphine sees Eden look at Lysette once more; Felix keeps the relic and says nothing about the light. Hook: Ysolde puts an unopened letter in an envelope addressed to Eden.

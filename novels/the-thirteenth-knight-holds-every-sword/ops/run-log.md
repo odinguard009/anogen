@@ -753,4 +753,10 @@
 - words: 2019
 - scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 5, freshness 4
 - notes: yes in small box; name out of large box; empty page carried
+- quota_note:
+
+### 2026-11-29 08:26 UTC (15:26 WIB) - tulis bab berikutnya - chapter 96 - ok
+- words: 2353
+- scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 4, freshness 4
+- notes: Kell pays fine smiling; second number; letter from Solmarch
 - quota_note: 

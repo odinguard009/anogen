@@ -1,11 +1,11 @@
-# State (after ch 79, Wed 20 May, Eden POV)
+# State (after ch 80, Thu 28 May, Eden POV)
 
 ## Now
-- Eden has: bill of lading for cart nine (old quay to the lower city; a pencil line from the gas works to the old tram depot, where Eden watches); bottom half of a torn ledger page naming Volkhovar (account three; forty thousand on the ninth, a second payment on the twenty-first, "see page twelve"); the pencil note on the back ("Pay Volkhovar's men first. The Seal can wait.").
-- Lysette has the same letter-pull as the card in Tobin's pocket: Kell's secretary or someone who has learned to write like him.
-- Eden's scarf is folded inside his coat. The guards are looking for "a boy in a grey scarf".
-- The Seal posted a one-hundred-crown reward for the thief, "believed to be a student". Signed Garrow. "The Vigil will be held responsible."
-- Eden's theory: Hald's theft was a delivery meant to reach the school, not the Seal.
+- Corran, the cart nine driver, sits in cell three at the lodge. He is silent, grey on one wrist, and hums the children's tune. The cell door was found open one night with the lock whole and no key used; a fine grey film on the floor.
+- Lysette wrote the lock fact in her own hand and keeps it somewhere the Seal cannot reach.
+- Tomas works at the lodge as a clerk's boy. He is loyal to Eden.
+- Fake Vigil calling cards: small white, grey edges, a small black thirteen in a grey circle, "The Thirteenth Vigil will be held responsible." Posted on lamp posts, glass hall doors, church steps, school notice board. The mark is copied from memory.
+- Lysette's hand is on the brass device.
 
 ## Next
-- Ch 80 (Thu 21 to Wed 27 May): Hald is hired to open a witness's room and leaves the door unmarked; the witness will not speak. The blank lock is a fact Eden can use; Lysette writes it down. Hook: fake calling cards with the Vigil's mark appear across the city.
+- Ch 81 (Thu 28 May to Fri 5 Jun): someone opens black openings that are not Eden's; a grain store burns and the crowd thanks the Thirteenth. Eden decides to empty Kell's carts rather than fight the fakes. Hook: the Seal sweeps the school for the Vigil.

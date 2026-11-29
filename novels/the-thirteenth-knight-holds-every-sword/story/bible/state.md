@@ -1,10 +1,10 @@
-# State (after ch 74, Sat 18 Apr, Lysette POV)
+# State (after ch 75, Thu 23 Apr, Eden POV)
 
 ## Now
-- Lysette declined the Seal Task Force invitation. Her mother said nothing more after the lodge bell. The invitation is folded in the drawer with the old letter and the handkerchief.
-- Lysette has seen the figure in a grey coat, with a white light, in three replays (the Wall lane, the junior ring sand, and the Witness of Harrow's death). It is not a Veil or a man.
-- Eden: "Then do not hunt him. Count him."
-- Sniper killed a Lanternhouse guard on the old quay roof before dawn. One bullet under the breastbone; the lock whole; the key in the guard's pocket.
+- Hald: a sniper with a blued long rifle and a grey feather on the bolt. He works from roofs, shoots for pay, has no rolls entry. He has shot four good men this spring (porter's count). The Seal gave him a warrant to stay on the roofs.
+- The barge bound for Solmarch: black hull, grey tarp, name in white. Cargo: banners, lamps, stone for the palace fountain, and twelve blank-labelled crates. Under the tarp "One more."
+- Felix counts: Hald three shots (oil barrel, a horse). Four roofs in total.
+- Lysette's list has the barge. She said nothing aloud about "One more".
 
 ## Next
-- Ch 75 (Sun 19 to Thu 23 Apr): Eden sees the sniper (Hald) on a roof over the docks with a long gun; he aims at the wrong man and does not fire. Eden learns the name from a porter; Felix keeps the count. The docks hold a barge bound for Solmarch (hook: threat).
+- Ch 76 (Fri 24 to Wed 29 Apr): trace the barge. A Veil among the dockers; the stones sweat grey in the heat; the barge leaves at night. Eden counts twelve crates and one false bottom. Hook: the barge carries a parade banner.

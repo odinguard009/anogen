@@ -3,7 +3,7 @@
 Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as `[paid ch N]`. No open debt may lack a due number. Add a line here in the same commit as the chapter that plants it.
 - [open] Lysette keeps Eden's handkerchief (silver feather) "to wash it" | planted: ch 1 | due: ch 30-40 (extended: the handkerchief comes back in the Seal sweep)
 - [open] The flowers and the dream go quiet near Lysette | planted: ch 1 | due: ch 34-42 (extended: the flowers go quiet again at the Wall)
-- [open] Valerius knows Eden is hiding; Lysette asks "Why does the Prince know him?" | planted: ch 2 | due: ch 25-35 (extended: Valerius asks why Eden hides again at the Seal raid)
+- [open] Valerius knows Eden is hiding; Lysette asks "Why does the Prince know him?" | planted: ch 2 | due: ch 38-46 (extended: Valerius asks why Eden hides again at the Seal raid)
 - [open] The locked door with the silver hairpin (dream) | planted: ch 2 | due: ch 60-70
 - [open] Who calls Year 5 families in their mothers' voices (Solmarch exchange list; Rowan circled) | planted: ch 3 | due: ch 36-44 (extended: the Year 5 calls return with the Seal raid)
 - [open] Okoru watches Eden too long after the arms class | planted: ch 4 | due: ch 25-40
@@ -26,8 +26,8 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] Who wears the lamplighter's coat (Veil) and who gave the order | planted: ch 13 | due: ch 34-45 (extended: the Veil coat is traced in the Seal sweep)
 - [open] The pale square on the Committee wall (frame removed) | planted: ch 13 | due: ch 34-45 (extended: the frame is found in the Seal sweep)
 - [open] The Dragon promised someone (who?) | planted: ch 15 | due: ch 30-40
-- [open] The rose mark (Embers) and the house on Tanner's Row | planted: ch 15 | due: ch 25-35
-- [open] "My father knows who you are. So do I." (Valerius) | planted: ch 17 | due: ch 25-35
+- [open] The rose mark (Embers) and the house on Tanner's Row | planted: ch 15 | due: ch 38-46 (extended: the rose house is found in the Seal raid)
+- [open] "My father knows who you are. So do I." (Valerius) | planted: ch 17 | due: ch 38-46 (extended: Valerius says the line again at the Seal raid)
 - [dropped] (orphan: the mystery was cut from ch 17/18 by review) The grey shape at the north gate (Valerius's shadow / unknown) | planted: ch 17 | due: ch 25-35
 - [dropped] (orphan: the mystery was cut from ch 17/18 by review) The Lanternhouse guest card on the dance list ("Guest of the king") | planted: ch 18 | due: ch 30-40
 - [open] The night of lights (the Embers want Rowan alive) | planted: ch 18 | due: ch 25-40

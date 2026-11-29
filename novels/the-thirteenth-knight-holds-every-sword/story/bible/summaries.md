@@ -21,3 +21,7 @@ hook: question | open: Why does Okoru watch Eden? | Why does Seraphine stop teas
 ## Ch 5 - The Construct
 In the Undercroft drill Lysette goes in alone. The construct traps her against the wall, and a false stone seals the north passage. Eden shields her: his [Exa] shield catches the blade in its ring, he makes a small black opening at the joint, and Lysette and he break the construct. Lysette says "I did not need that." "I know." The core holds a doubled plate with grey dust packed between the sheets. Okoru says: someone put the dust there on purpose, and wanted the wall to close while they were inside.
 hook: reveal | open: Who put the grey dust in the core? | Who wanted the north wall shut? | Why did Okoru say "by the dust"?
+
+## Ch 6 - Lance Nine
+Okoru forms Lance Nine: Lysette, Rowan, Clara, Eden and Felix, a group of five students. Lysette must supervise Eden. In the chapel Rowan's light matches the gold sun on a Lirenne banner in a fresco; Clara's flowers grow under her bench. In the records office the requisition for the construct core is signed by Drill Master Stenn, who died eleven months ago.
+hook: reveal | open: Who signed for Stenn? | Why does Rowan's light match the Lirenne banner? | Who taught Eden to hold a shield?

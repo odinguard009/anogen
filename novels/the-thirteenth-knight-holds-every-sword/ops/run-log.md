@@ -163,3 +163,10 @@
 - scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 5, freshness 4
 - notes: Lysette POV; handkerchief left on roof; mother's letter
 - quota_note: 
+
+
+### critic pass ch 1-10 - 2026-11-29 - same session, not independent
+- verify_batch 1-10 OK; check_chapter strict OK on all ten; prepass read. Full plain reading self-test done per chapter during drafting.
+- Battle clarity self-score: ch 3 = 8/10 (switchroom positions, bait/ahead/turn/finish/witness all present); ch 5 = 8/10 (stone circle, false wall, ring catch, core grey dust, Okoru witness). Other chapters '-'.
+- Findings: repeated 5-word runs across chapters 7-10 (boots/four beats, not the same thing) and many sentences over 25 words are WARNINGs only for chapters 1-50; no plot or canon error, no banned phrase left, no unrevealed power early. Scores accepted. No changes made.
+- Known limit: the same session wrote and judged these chapters; this is a cold read of the text plus scripts, not an independent reviewer.

@@ -205,4 +205,10 @@
 - words: 2000
 - scores: tension 4, surprise 4, emotion 3, battle_clarity 8, voice 4, freshness 4
 - notes: Injunction and Hinge first uses; contour
+- quota_note:
+
+### 2026-11-29 01:41 UTC (08:41 WIB) - tulis bab berikutnya - chapter 17 - ok
+- words: 2000
+- scores: tension 4, surprise 3, emotion 3, battle_clarity 8, voice 4, freshness 4
+- notes: second duel; timed loss; Valerius knows
 - quota_note: 

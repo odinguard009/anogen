@@ -1,10 +1,10 @@
-# State (after ch 81, Fri 5 Jun, Eden POV)
+# State (after ch 82, Sun 7 Jun, Lysette POV)
 
 ## Now
-- Hollis's grain store burned on the last night of May. A fake Vigil figure stood on the roof; a fake black opening with teeth spat out flour sacks. Eden's openings breathe; the copy does not.
-- The Seal clerk handed out sacks and matches for a "show". The lamp cart's driver touched his cap to Eden.
-- Eden's plan: empty the twelve parade carts in banner shadows, one cart's length at a time. Felix counts from the bridge. Lysette will not let him do it alone.
-- The Seal searched the school on Friday (six wagons). Garrow read "a cadet's name" and "the bed by the window". Lysette showed the blank list at the north window.
+- The Seal has asked the king for six months of emergency powers (search without warrant, seven days' detention, closing any quay or school), signed by Halberg. A card asks the Vigil to attend the king's study on the third day from now.
+- Lysette's list has a faint outline of a standing boy in the back. She did not draw it. Her mother saw it and told her: "Keep the book locked. Garrow already knows what it is."
+- The Seal questioned Rowan and Seraphine. Lysette filed nothing about them. Rowan saw a man on the chapel roof and thought he was a gargoyle.
+- Eden's plan to empty the twelve parade carts is still on. Parade: 12 June, noon, on the quay.
 
 ## Next
-- Ch 82 (Sat 6 to Sun 7 Jun): POV Lysette. The Seal sweep continues: Rowan and Seraphine are questioned; Lysette files nothing about them. Her mother sees a light-shaped gap in Lysette's notes. Hook: the Seal asks for emergency powers.
+- Ch 83 (Mon 8 June): the parade route. Twelve carts, twelve banners, and one false bottom. Felix hears the last cart from the bridge. Eden maps every banner shadow that can hold a door. Hook: Kell says at dinner that he wants one more.

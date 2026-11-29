@@ -17,3 +17,7 @@ hook: reveal | open: Who called the families in their mothers' voices? | Who sen
 ## Ch 4 - Arms Class
 Princess Seraphine Aurenmark sits with Eden at lunch and teases him about the lake when he was twelve. Lysette leaves. In arms class under Okoru, Eden blocks Rowan Tallis's spear without striking. Lysette fights Seraphine with two short [Rill] guns and loses the step to the rapier. A spear tip cuts Lysette's shoulder; Eden counts two seconds. Lysette says he is never late for danger, and that he is the calmest person she knows. Okoru watches him for a long time. Clara heals the cut with green light; Lysette lets her, and the flowers open on the stone.
 hook: question | open: Why does Okoru watch Eden? | Why does Seraphine stop teasing when Lysette is hurt? | What does Clara's healing cost her?
+
+## Ch 5 - The Construct
+In the Undercroft drill Lysette goes in alone. The construct traps her against the wall, and a false stone seals the north passage. Eden shields her: his [Exa] shield catches the blade in its ring, he makes a small black opening at the joint, and Lysette and he break the construct. Lysette says "I did not need that." "I know." The core holds a doubled plate with grey dust packed between the sheets. Okoru says: someone put the dust there on purpose, and wanted the wall to close while they were inside.
+hook: reveal | open: Who put the grey dust in the core? | Who wanted the north wall shut? | Why did Okoru say "by the dust"?

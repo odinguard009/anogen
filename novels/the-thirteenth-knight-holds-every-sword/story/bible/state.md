@@ -1,13 +1,12 @@
 # State (restart 2026-11-29)
 
-## Now (after ch 4, Wed 4 Nov)
-- Eden Wren (18), rank 8. Attends arms with Okoru (one-armed instructor, sees through acts).
-- Seraphine Aurenmark (princess) teases Eden. She remembers the lake (he was 12). She has a rapier.
-- Lysette Hollen has a cut that Clara healed. She has two [Rill] guns. She says Eden is never late for danger.
-- Rowan Tallis (Lance Nine, a group of five students) is kind and loud. Clara Belmont is quiet and heals with green light. Her grass and white flowers keep opening.
-- Felix Ashgrove keeps asking "Eaten today?".
-- Okoru noticed Eden. He has not said anything yet.
-- Exchange list: Rowan Tallis is circled. The Veil is dead. Ysolde wants Form 13-B.
+## Now (after ch 5, Thu 5 Nov)
+- Eden Wren (18), rank 8. He used [Exa] and named the move [Latch] (catch the blade in the ring).
+- Lysette Hollen was nearly crushed. She is shaken and angry at herself. She let Clara hold her hand.
+- Rowan Tallis and Clara Belmont came through the maze. Rowan sat down and said "That is what friends do."
+- Felix Ashgrove has bread for the walk home.
+- Okoru has seen the construct, the grey dust, and the oiled stone lid. He knows someone rigged the drill.
+- Someone wanted the north wall to close on the student inside.
 
 ## Next
-- Ch 5: the Undercroft drill. A rigged training construct traps Lysette. Eden makes a [Latch] with his tall shield.
+- Ch 6: the Lance groups are formed. Lysette and Eden are placed together. Eden checks the construct requisitions. In the chapel corridor Rowan's light matches a fresco.

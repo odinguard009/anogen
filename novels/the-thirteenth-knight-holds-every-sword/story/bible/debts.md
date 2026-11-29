@@ -7,3 +7,4 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] The locked door with the silver hairpin (dream) | planted: ch 2 | due: ch 60-70
 - [open] Who calls Year 5 families in their mothers' voices (Solmarch exchange list; Rowan circled) | planted: ch 3 | due: ch 9-20
 - [open] Okoru watches Eden too long after the arms class | planted: ch 4 | due: ch 25-40
+- [open] The grey dust in the construct core and the oiled north wall | planted: ch 5 | due: ch 6-12

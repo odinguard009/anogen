@@ -655,3 +655,9 @@
 - First-use check: [Doorstep] (70) carried forward with limits shown; no new labelled first use in 71-80; [Resonance Bell] and [Thessa] carried forward from earlier chapters.
 - AUDIT: debts.md has no open promises; all type:battle outline lines through 80 carry fight cards (56, 61, 63, 70, 71, 78); no repeated A1 proposal; summaries archived in ten-chapter blocks.
 - Changes made: none to chapter bodies after this review. Known limit: same session wrote and judged; scripts plus cold read, not an independent reviewer.
+
+### 2026-11-29 07:24 UTC (14:24 WIB) - tulis bab berikutnya - chapter 81 - ok
+- words: 2218
+- scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 4, freshness 4
+- notes: false door in grain street; crowd thanks Thirteenth; decides to empty carts
+- quota_note: 

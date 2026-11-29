@@ -400,4 +400,10 @@
 - words: 2611
 - scores: tension 4, surprise 4, emotion 4, battle_clarity 8, voice 4, freshness 4
 - notes: grey-eye tell; Veil kill; Mawgate opens; camp evacuation
+- quota_note:
+
+### 2026-11-29 06:21 UTC (13:21 WIB) - tulis bab berikutnya - chapter 46 - ok
+- words: 2230
+- scores: tension 3, surprise 4, emotion 4, battle_clarity 8, voice 4, freshness 4
+- notes: wagon shadow hold; Ithe and Wyl first use; forty counted; grass and frost hints
 - quota_note: 

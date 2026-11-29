@@ -1,13 +1,12 @@
-# State (after ch 111, Thu 6 Nov evening, Eden POV)
+# State (after ch 112, Fri 13 Nov, Valerius POV)
 
 ## Now
-- The Concord is in its sittings at Solmarch (from 27 Oct). Theodora has ordered every cup tested by a Seal clerk in full view.
-- Second delegate Madam Ferrin was poisoned by a cup; she is alive in a sick room behind the kitchens. She says the cup with two sugars was a "gift from the house" given to her by a clerk with a lantern pin: "Volkhovar's."
-- Three cups had a grey streak in the glaze: Tanmere's, Ferrin's, and the cup in front of the empty chair at the head of the baize. The Seal physician wrote "Grey" in his private book, crossed it out, and wrote it a third time without crossing it out.
-- The physician was sent a letter from "Halberg's office, the chairman's clerk" to write "clean" and see nothing not in the spoon.
-- A clerk removed a fourth cup from the room while the physician was looking elsewhere. That clerk is unidentified.
-- Lysette: "Somebody is writing the grey for other people now." She wants the physician's own notebook.
-- Eden has not touched a cup and has no signature for one.
+- The Concord sits at Solmarch (from 27 Oct). Sittings continue.
+- Valerius lied to Belozerov: "No" when asked if he knows the rank-eight boy. The envoy's secretary wrote that the prince did not know him, and a pencilled note in the round hand says the same on the Inquisitor's notice.
+- Merrow knows about the lie. He wants to take the boy to the lodge quietly, tonight, with men in grey. Valerius refused twice: "He stays where he is." Merrow says the crown does supply rooms.
+- The river door is bolted from inside (two bolts). It was opened from inside at seven on the last day. Eden is in the hall counting; a Seal rifleman guards the outside.
+- The Inquisitor wants the name of the cadet of the Vigil read aloud at ten on the last day.
+- Valerius knows that Merrow's men will look for Eden tonight.
 
 ## Next
-- Ch 112 (Mon 10 to Fri 13 Nov): POV valerius. Belozerov asks about a boy at rank eight seen in the capital; Valerius lies for the first time about Eden and knows it; Merrow offers to handle the boy himself (threat).
+- Ch 113 (Mon 17 to Fri 21 Nov): the first delegate's name is read; Eden is taken; or he escapes through the river door. Check the outline line for ch 113 in story/outline/arc-3.md before writing. Keep Eden's POV.

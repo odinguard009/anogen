@@ -62,7 +62,7 @@ It did not speak at once. It only turned its pale eyes toward Eden, slowly, and 
 
 Then it said, in a low and tired voice:
 
-"A girl from the south sewed this. With a thread drawn from her own hair, and a needle that was older than the Wall. She sat up all night over it, in a room with no lamp, because she was afraid she would not finish before the Hush came up the road." The pale eyes closed. "She was right to be afraid. She finished."
+"A smith sewed this. A woman of the Vault, with a thread drawn from her own hair, and a needle that was older than the Wall. She sat up all night over it, in a room with no lamp, because she was afraid she would not finish before the Hush came up the road." The pale eyes closed. "She was right to be afraid. She finished."
 
 Ishani made a small sound, quiet, like a breath that had been held too long.
 
@@ -76,11 +76,7 @@ Then its head sank back down onto its forelegs, and it did not lift it again.
 
 Eden woke with the name in his mouth.
 
-He did not say it aloud. He did not even think it clearly. It was only there, on his tongue, like the taste of cold water after a long dream, and he lay still in the dark room over the stables, listening to the cable hum on the hill and his own heart beating under his ribs.
-
-The name was short. It had two syllables. It was not Ishani.
-
-He knew it. He had known it all his life, in a way he had never let himself look at. He had heard it in the replay on the old quay, in a voice that trembled slightly on the second syllable. He had seen it written at the top of a list in a small square hand, and underlined twice, in the back of a book that had a standing boy drawn in its last page.
+He did not say it aloud. He did not even think it clearly. It was only there, on his tongue, like the taste of cold water after a long dream. It had three syllables. It was not Ishani. It was the name the Dragon had never once been able to say without stopping.
 
 He did not say it.
 
@@ -176,12 +172,12 @@ She did not smile. She did not nod. She only held his gaze, steadily, for the sp
 
 Then she lowered her eyes again, and turned her head, and said something very quietly to the old man at her elbow.
 
-Eden did not write it down.
+Eden did not write it down. He looked for the gold line on his arm, out of habit, and it was not there. He looked anyway.
 
 He kept the number in his head, the way he kept all the numbers. He kept the sound of the bell, and the shape of the empty chair, and the warmth in the hand that held the shield in his dream, which was not there, and was still, somehow, there.
 
 And he kept the name, which he had not said aloud.
 
-*Lysette.*
+*Liora.*
 
-He did not look at her. She was at the library window, in the corridor outside the hall, with her list in her hand and her pencil moving across the page. He could see her profile through the glass. He could see that she had stopped writing, and was looking, very steadily, at nothing at all.
+He did not look toward the river door, or the woman in red. He only held the name, quietly, the way the Dragon had held its silence.

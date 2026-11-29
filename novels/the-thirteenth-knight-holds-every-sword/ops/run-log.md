@@ -181,4 +181,10 @@
 - words: 2000
 - scores: tension 2, surprise 4, emotion 4, battle_clarity -, voice 5, freshness 4
 - notes: Perrin given; bread as name; padlock plant
+- quota_note:
+
+### 2026-11-29 01:12 UTC (08:12 WIB) - tulis bab berikutnya - chapter 13 - ok
+- words: 2000
+- scores: tension 3, surprise 4, emotion 3, battle_clarity -, voice 4, freshness 4
+- notes: Witness first use; grey eyes; Perrin coincidence; pale square
 - quota_note: 

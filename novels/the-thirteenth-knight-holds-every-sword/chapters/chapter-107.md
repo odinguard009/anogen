@@ -8,7 +8,7 @@ He read it twice. Then he folded it once, along its crease, and put it in the po
 
 Rowan stepped forward.
 
-"You are removed from the Concord guard. Pending inquiry." Okoru did not soften it. He did not make it sound like anything but what it was. "The Seal has asked for a review of all cadets of the Lirenne line. Your name is on the first page of the request. The headmaster has agreed to it. I have not."
+"You are removed from the Concord guard. Pending inquiry." Okoru did not soften it. He did not make it sound like anything but what it was. "The Seal has asked for a review of all cadets on the north roll. Your name is on the first page of the request. The headmaster has agreed to it. I have not."
 
 Rowan's face went still.
 
@@ -46,7 +46,7 @@ Felix was at the wall beside him, with his hands in his pockets.
 
 "Yes."
 
-"I counted nine." Felix took one hand out of his pocket, and looked at it, and put it back. "I counted the boy who looked back twice. He is not a coward, Eden. He is only a boy who has been told by his father that the Lirenne are a defect, and he does not know what a defect looks like."
+"I counted nine." Felix took one hand out of his pocket, and looked at it, and put it back. "I counted the boy who looked back twice. He is not a coward, Eden. He is only a boy who has been told by his father that the north roll is a defect, and he does not know what a defect looks like."
 
 "Do you know?"
 
@@ -74,7 +74,7 @@ Rowan turned his head.
 
 "I heard."
 
-"The Seal has put me on a list. With the Lirenne." He swallowed. "I do not know what the Lirenne are, Clara. I have never met a single one. I think my mother was a baker's girl. She had flour in her hair. I think the list is wrong."
+"The Seal has put me on a list. With the north roll." He swallowed. "I do not know what the north roll is, Clara. I have never met a single one. I think my mother was a baker's girl. She had flour in her hair. I think the list is wrong."
 
 "I think so too," said Clara.
 
@@ -116,7 +116,7 @@ She had her list open. She had written the date at the top, and under it, in her
 
 "Good. Somebody has to." She did not look up. "Tell me what the Seal's list says, Wren. The whole of it. Not the headline."
 
-"It says Rowan is Lirenne through his mother. It says the Lirenne are a defect. It says the Concord should be told, when it names its guards."
+"It says Rowan is on the north roll through his mother. It says the north roll is a defect. It says the Concord should be told, when it names its guards."
 
 "And what does it not say?"
 
@@ -146,7 +146,7 @@ He stopped at the near end of the bridge, with his shield under one arm and his 
 
 The man in grey took a step toward him.
 
-"Cadet Tallis," he said. His voice was soft and pleasant. It carried easily over the water. "Or should I say, Rowan of the Lirenne. I hope I am not intruding."
+"Cadet Tallis," he said. His voice was soft and pleasant. It carried easily over the water. "Or should I say, Rowan of the north roll. I hope I am not intruding."
 
 "Yes," said Rowan.
 
@@ -156,7 +156,7 @@ Rowan's jaw tightened.
 
 "She was a baker's girl," he said.
 
-"Of course she was," said the man in grey, pleasantly. "That is what the Seal would like you to believe, and it is what the north side has been telling itself for twenty years. But you know better, don't you? You have felt it in your blood, when the lamps were lit on the parade. You have felt the banner come to you." He took another step. "The Lirenne house is not a defect, Rowan. It is a door that the Seal has shut. And there are people who would be very glad to open it for you, if you asked."
+"Of course she was," said the man in grey, pleasantly. "That is what the Seal would like you to believe, and it is what the north side has been telling itself for twenty years. But you know better, don't you? You have felt it in your blood, when the lamps were lit on the parade. You have felt the banner come to you." He took another step. "The north roll is not a defect, Rowan. It is a door that the Seal has shut. And there are people who would be very glad to open it for you, if you asked."
 
 Eden did not move from the steps.
 
@@ -168,7 +168,7 @@ The man in grey smiled.
 
 He reached into the breast of his coat, slowly. He took out a small white card, with a grey edge. He turned it over in his fingers, so that the back of it faced the lamp. Then he held it out, across the gap between them, at the full length of his arm.
 
-"A house that would welcome a Lirenne," he said gently. "With a seat at its table, and a name on its roll, and a shield that nobody would ever have to put down."
+"A house that would welcome a name from the north roll," he said gently. "With a seat at its table, and a name on its roll, and a shield that nobody would ever have to put down."
 
 Rowan did not take it.
 

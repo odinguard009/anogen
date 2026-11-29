@@ -136,7 +136,7 @@ It was short. The paper was cream-coloured and heavy, and the handwriting was la
 
 *Happy birthday.*
 
-*Your father.*
+*A friend of your house.*
 
 Eden read the letter twice.
 
@@ -158,11 +158,11 @@ It was not a question that needed an answer. She knew that, and he knew that. He
 
 Eden thought about it anyway.
 
-"Yes," he said. "Felix gave me a spoon. Rowan sang a song about bread. Seraphine made a cake, and it was made of bread too. And my father sent socks."
+"Yes," he said. "Felix gave me a spoon. Rowan sang a song about bread. Seraphine made a cake, and it was made of bread too. And the Duke sent socks."
 
 Lysette's pencil stopped.
 
-"Your father," she said.
+"The Duke," she said.
 
 "The Duke of the north house. Four pairs, in all." He looked at the socks on his knee. "The office sent the first pair in the autumn. The Duke sent the rest. This is the newest pair."
 

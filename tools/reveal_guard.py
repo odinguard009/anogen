@@ -29,7 +29,7 @@ def check(lo=None, hi=None):
     entries = []
     for e in load_entries():
         try:
-            pats = [re.compile(p) for p in e.get("patterns", [])]
+            pats = [re.compile(p, re.I) for p in e.get("patterns", [])]
         except re.error as ex:
             out.append(("ERROR", "reveal-guard.json", f"{e.get('id')}: bad regex: {ex}"))
             continue

@@ -54,7 +54,7 @@ It did not drop. It simply ceased, all at once, the way a sound stops when a doo
 
 Ishani's hand did not move from his chest.
 
-"Liora," she said again, quietly. "A smith of the Vault, with a laugh like a river in spring. She sewed a shield for a boy who was afraid of the dark, and she told him the thread was drawn from her own hair, so that he would never be afraid to hold it up." Her voice was steady, but her fingers had begun to tremble, very slightly, against the wool of his coat. "She told the Dragon she would finish it before the grey came up the road. And she did."
+"Liora," she said again, quietly. "A woman who worked metal, with a laugh like a river in spring. She sewed a shield for a boy who was afraid of the dark, and she told him the thread was drawn from her own hair, so that he would never be afraid to hold it up." Her voice was steady, but her fingers had begun to tremble, very slightly, against the wool of his coat. "She told the Dragon she would finish it before the grey came up the road. And she did."
 
 "She is dead," said Eden.
 
@@ -64,7 +64,7 @@ Ishani's hand did not move from his chest.
 
 Ishani's grey eyes filled, very slowly.
 
-"Because she did not finish the last thread," she said. "Not the one that holds the rope. She ran out of light, and out of time, and the grey came up the stair of the Vault, and she stood at the gate with her hands still on the metal, and she did not let go." She took her hand away from his chest, at last, and wiped her cheek with the back of her wrist, roughly, like a girl. "And the rope has been hanging ever since. Waiting for somebody to pick it up."
+"Because she did not finish the last thread," she said. "Not the one that holds the rope. She ran out of light, and out of time, and the grey came up the stair of her house, and she stood at the window with her hands still on the work, and she did not let go." She took her hand away from his chest, at last, and wiped her cheek with the back of her wrist, roughly, like a girl. "And the rope has been hanging ever since. Waiting for somebody to pick it up."
 
 The shapes in the rows did not move.
 
@@ -92,7 +92,7 @@ Liora had not died in the north.
 
 She had died at a window, with a needle in her hand and the grey on the road below, and she had not let go of the thread. That was the rope. That was the other end. Somebody had been holding it for twenty years, and it had not been Liora's hand that cut it.
 
-It had been his, on the night the Vault gate opened for him.
+It had been his hand, on a night he could not yet name.
 
 He did not know how he knew this. He only knew that it was true, in the same flat, plain way that he knew the number of steps on the old quay stair, and the time the Seal had come to the cellar door. It sat in his chest like a cold stone. It did not move. It had no name he could write in a report, and no line in any file, and no clerk who would ever sign for it.
 

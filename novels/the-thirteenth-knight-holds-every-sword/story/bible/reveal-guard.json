@@ -1,5 +1,5 @@
 {
-  "_about": "Machine-readable reveal ladder (owner order 2026-11-30). Each entry: a secret, the first chapter where its explicit form may appear (first_allowed, from secrets.md 'reveal planned'), regex patterns that match the EXPLICIT form only (hints are allowed earlier), and grandfathered chapters that already broke the ladder before this guard existed (WARNING only, owner decides). A new match before first_allowed is an ERROR in validate.py. Edit only on the owner's order.",
+  "_about": "Machine-readable reveal ladder (owner order 2026-11-30). Each entry: a secret, first_allowed (the first chapter where its EXPLICIT form may appear; from secrets.md 'reveal planned'), case-insensitive regex patterns for the explicit form (hints are allowed earlier), and grandfathered chapters (WARNING only, a temporary list that must be empty once the chapters are revised). A new match before first_allowed is an ERROR in validate.py. Edit only on the owner's order.",
   "entries": [
     {
       "id": "hush_flesh",
@@ -10,10 +10,7 @@
         "grey is flesh",
         "living flesh"
       ],
-      "grandfathered": [
-        91,
-        92
-      ]
+      "grandfathered": []
     },
     {
       "id": "volkhovar_finances",
@@ -23,9 +20,7 @@
         "has been a partner of the Volkhovar",
         "Volkhovar[^\n]{0,200}(finances|pays for|paid for the grafts)"
       ],
-      "grandfathered": [
-        92
-      ]
+      "grandfathered": []
     },
     {
       "id": "rowan_lirenne",
@@ -35,10 +30,7 @@
         "Lirenne blood",
         "Rowan[^\n]{0,120}Lirenne"
       ],
-      "grandfathered": [
-        106,
-        107
-      ]
+      "grandfathered": []
     },
     {
       "id": "liora_vault",
@@ -48,9 +40,7 @@
         "Liora[^\n]{0,200}(Vault|Valkyrie)",
         "(Valkyrie|Vault gate)[^\n]{0,200}Liora"
       ],
-      "grandfathered": [
-        115
-      ]
+      "grandfathered": []
     },
     {
       "id": "argentine_heir",
@@ -62,10 +52,7 @@
         "\\*Your father\\.\\*",
         "\\*Aldous\\.\\*"
       ],
-      "grandfathered": [
-        58,
-        103
-      ]
+      "grandfathered": []
     },
     {
       "id": "merrow_regent",
@@ -92,6 +79,47 @@
       "first_allowed": 770,
       "patterns": [
         "\bAiwa\b"
+      ],
+      "grandfathered": []
+    },
+    {
+      "id": "corentin_veil",
+      "secret": "Corentin Hollen was a Veil that Eden killed",
+      "first_allowed": 45,
+      "patterns": [
+        "Corentin[^\n]{0,200}Veil",
+        "Veil[^\n]{0,200}Corentin"
+      ],
+      "grandfathered": []
+    },
+    {
+      "id": "liora_letter_ysolde",
+      "secret": "Ysolde holds Liora's letter",
+      "first_allowed": 155,
+      "patterns": [
+        "Liora's (sealed )?letter",
+        "letter from Liora",
+        "Liora[^\n]{0,80}\bletter\b[^\n]{0,80}Ysolde"
+      ],
+      "grandfathered": []
+    },
+    {
+      "id": "lysette_feather",
+      "secret": "Liora's feather is in Lysette",
+      "first_allowed": 205,
+      "patterns": [
+        "Liora's feather",
+        "Liora[^\n]{0,60}feather"
+      ],
+      "grandfathered": []
+    },
+    {
+      "id": "void_host_in_eden",
+      "secret": "The Void Host sleeps in Eden",
+      "first_allowed": 290,
+      "patterns": [
+        "Void Host[^\n]{0,200}Eden",
+        "Eden[^\n]{0,200}Void Host"
       ],
       "grandfathered": []
     }

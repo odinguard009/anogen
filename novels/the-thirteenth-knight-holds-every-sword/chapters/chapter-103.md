@@ -32,7 +32,7 @@ It was written in large, black handwriting, with the ink pressed so hard into th
 
 *Eden,*
 
-*The tailor says you are the same size as your father was at nineteen. I said he was wrong. He said he would not be argued with. I said I would not be argued with either. So we have made them large, and you will grow into them, which is what boots are for.*
+*The tailor says you are the same size as a man I once knew at nineteen. I said he was wrong. He said he would not be argued with. I said I would not be argued with either. So we have made them large, and you will grow into them, which is what boots are for.*
 
 *Greta has stuffed the toes with socks. She says she will unstuff them the day you come home. She also says that you have not written to her, and that she is cross about the honey-rye, which is going stale in the tin on the kitchen dresser. Please write to Greta.*
 
@@ -42,9 +42,9 @@ It was written in large, black handwriting, with the ink pressed so hard into th
 
 *Do not write back in a hurry.*
 
-*Your father,*
+*Yours, in the old way,*
 
-*Aldous.*
+*A.*
 
 Under the name, there was a small drawing in the corner of the page. It was of a bear, badly done, standing on its hind legs, and wearing a pair of slippers.
 
@@ -78,7 +78,7 @@ Felix found him in the library at lunch, with the boots under one arm.
 
 He had carried them up the stairs one at a time, muttering, because he said that boots of that quality should not be carried by the ankle, like a dead rabbit. He set them down on the long oak table with great care, and sat across from Eden, and looked at the buckles, and then at Eden's face.
 
-"Are they from your father?"
+"Are they from the Duke?"
 
 "Yes."
 
@@ -124,7 +124,7 @@ She read it slowly, with her lips moving slightly, the way she read a replay tra
 
 "Yes."
 
-"In slippers," said Lysette. "I did not know you had a father with a sense of humour, Wren. It is upsetting."
+"In slippers," said Lysette. "I did not know the Duke had a sense of humour, Wren. It is upsetting."
 
 Eden put the note away.
 
@@ -166,7 +166,7 @@ Eden stood very still.
 
 Behind him, somebody whistled softly through his teeth.
 
-"Your dad is going to be at the Concord, Eden," said Felix. He had come up behind the crowd without a sound, and he was reading over Eden's shoulder with his cap pushed back. "And the Volkhovar woman is going to be sitting directly opposite him."
+"The Duke is going to be at the Concord, Eden," said Felix. He had come up behind the crowd without a sound, and he was reading over Eden's shoulder with his cap pushed back. "And the Volkhovar woman is going to be sitting directly opposite him."
 
 "Yes."
 

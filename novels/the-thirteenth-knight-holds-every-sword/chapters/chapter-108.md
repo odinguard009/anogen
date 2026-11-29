@@ -54,11 +54,11 @@ He stopped a few paces from the grey coat. He did not hold out his hand. He only
 
 The man smiled.
 
-"The house of Lirenne," he said, "is not a house any more. It is a name on a roll, in a chapel in the north, under a stone that the Seal has never been allowed to move. Its doors were shut in the last war. Its banner was taken down and burned. Its children were struck off the rolls, one by one, and sent to the lower city, to be raised by bakers and carters and washerwomen." He tilted his head. "But the roll is still there, Rowan. And so are the names."
+"The old northern house," he said, "is not a house any more. It is a name on a roll, in a chapel in the north, under a stone that the Seal has never been allowed to move. Its doors were shut in the last war. Its banner was taken down and burned. Its children were struck off the rolls, one by one, and sent to the lower city, to be raised by bakers and carters and washerwomen." He tilted his head. "But the roll is still there, Rowan. And so are the names."
 
 "And my mother's?"
 
-"Your mother's is the first one on the list," said the man, gently. "Anna Lirenne. Born in the old house. Married, when she was eighteen, to a man from the north side who sold bread. She gave birth to you in a room above his shop, in the winter, with the flour grey dust settling on the window glass." He paused. "She did not tell you because she was afraid of what the Seal would do. And she was right to be afraid."
+"Your mother may be on that roll, Rowan," said the man, gently. "I will not say more than that tonight. Ask yourself why a baker's girl was so careful about where she lived, and about the things she never once told you." He paused. "She did not tell you because she was afraid of what the Seal would do. And she was right to be afraid."
 
 Rowan did not speak.
 
@@ -66,7 +66,7 @@ He stood still, in the grey light, and Eden could see his throat move, once, as 
 
 "She was a baker's girl," he said, quietly.
 
-"She was a Lirenne girl who was given to a baker," said the man in grey, "so that the Seal would not look for her. That is a different thing, Rowan. You know it is." He took a small step closer. "And the house would welcome you back. With a seat at its table, at the Concord, beside the Duke of the Argentines. With a name that nobody on that steps could ever again call a defect. You would never have to stand at a gate and watch a boy step away from you. You would never have to hold a shield in your arms like a child."
+"If she is on that roll, she was given to a baker," said the man in grey, "so that the Seal would not look for her. That is a different thing, Rowan. You know it is." He took a small step closer. "And the house would welcome you back. With a seat at its table, at the Concord, beside the Duke of the Argentines. With a name that nobody on that steps could ever again call a defect. You would never have to stand at a gate and watch a boy step away from you. You would never have to hold a shield in your arms like a child."
 
 For a moment, Rowan's hand moved.
 
@@ -74,7 +74,7 @@ It rose, slightly, toward his coat, where the card was. Then it stopped, in the 
 
 "Why?" said Rowan, hoarsely. "Why would the house want me?"
 
-"Because a Lirenne boy with a shield is the best thing a house could ask for," said the man in grey. "He will stand where he is put. He will hold what he is given. He will go where he is sent, and he will not ask who is paying him, because he has never once been paid to ask." He smiled. "You are like your mother, Rowan. She was a good girl, too."
+"Because a boy from that roll with a shield is the best thing a house could ask for," said the man in grey. "He will stand where he is put. He will hold what he is given. He will go where he is sent, and he will not ask who is paying him, because he has never once been paid to ask." He smiled. "You are like your mother, Rowan. She was a good girl, too."
 
 * * *
 
@@ -156,7 +156,7 @@ On top of it, face up, was a small white card with a grey edge.
 
 Eden did not touch it. He stood at the end of the bed, still, and read it from where he stood.
 
-*ROWAN TALLIS, OF LIRENNE.*
+*ROWAN TALLIS, OF THE NORTH ROLL.*
 
 Below the name, in a round hand that leaned to the left, in a pencil so faint it had almost been rubbed out, somebody had written a single word.
 

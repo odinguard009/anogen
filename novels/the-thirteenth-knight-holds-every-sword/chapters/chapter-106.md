@@ -134,7 +134,7 @@ Eden came up beside him, and read it too.
 
 *A NOTICE TO THE CONCORD.*
 
-*The cadet Rowan, of the school in the capital, is of the Lirenne blood through his mother's house. The Lirenne house is a defect of the realm, struck from the rolls in the last war, and its children are not fit to bear arms for the crown.*
+*The cadet Rowan, of the school in the capital, is named on a Seal list of north-roll families. Those families are a defect of the realm, struck from the rolls in the last war, and their children are not fit to bear arms for the crown.*
 
 *The Concord is asked to note this when it names its guards.*
 
@@ -146,7 +146,7 @@ Rowan's face had gone white.
 
 Then red. Then white again.
 
-"My mother was not Lirenne," he said quietly. "She was a baker's girl from the north side. She had flour in her hair when she laughed. She told me so." He looked at the handbill, and then at his own hands, which were shaking. "I do not know what Lirenne is. I have never met anyone from it."
+"My mother was not on any roll," he said quietly. "She was a baker's girl from the north side. She had flour in her hair when she laughed. She told me so." He looked at the handbill, and then at his own hands, which were shaking. "I do not know what the north roll is. I have never met anyone from it."
 
 Clara had gone very still beside him.
 
@@ -190,7 +190,7 @@ At the library door, that evening, Lysette read the handbill twice, with her pen
 
 She wrote one line on her list, under the date, and underlined it.
 
-*Lirenne. Defect. Removed.*
+*North roll. Defect. Removed.*
 
 Then, after a moment, she wrote another, smaller, beneath it.
 

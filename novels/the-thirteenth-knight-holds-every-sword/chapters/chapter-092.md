@@ -46,7 +46,7 @@ A minister at the far end of the table, an old man with a bald head and a face l
 
 "Graft stock," he repeated. "What does that mean, Madam Lisle?"
 
-"It means living men, Minister," said Ysolde, without expression. "Or it means the stock that is grafted on to living men. The grey stone in the arm. The Hush in the flesh. It is written here in the purpose column, in the hand of the firm's director, who signed for it on the sixth of the month and had it witnessed by a drill master who died last autumn."
+"It means living men, Minister," said Ysolde, without expression. "Or it means the stock that is grafted on to living men. The grey stone in the arm, where no stone should be. It is written here in the purpose column, in the hand of the firm's director, who signed for it on the sixth of the month and had it witnessed by a drill master who died last autumn."
 
 Somebody gasped.
 
@@ -56,7 +56,7 @@ Another minister leaned forward, frowning. "Who is Volkhovar?"
 
 "And the firm?"
 
-"The firm," said Halberg, gravely, "has been a partner of the Volkhovar house for a year. I did not know it until this morning, when the Seal sent me these copies. I am shocked, gentlemen. I am deeply shocked."
+"The firm," said Halberg, gravely, "has had dealings with a northern house for a year. I did not know it until this morning, when the Seal sent me these copies. I am shocked, gentlemen. I am deeply shocked."
 
 He picked up his glass of wine, and drank.
 

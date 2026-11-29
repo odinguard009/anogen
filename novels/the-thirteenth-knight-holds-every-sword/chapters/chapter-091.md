@@ -62,7 +62,7 @@ So he kept them in his head instead.
 
 He laid them out, one by one, the way Lysette laid out her list.
 
-*The grey is flesh. It is not dead flesh. It has a vein. The vein moves.*
+*The grey is not dead. It has a vein. The vein moves.*
 
 *The seam is not thread. It turns toward light. It draws back from a blade. It comes back again.*
 

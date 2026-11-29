@@ -55,3 +55,6 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] Who wrote the second reading [Void Heir] on Eden's cadet card, in wet ink, and when | planted: ch 36 | due: ch 40-50
 - [open] The Veil that wore the sergeant's face: who sent it onto the Wall | planted: ch 36 | due: ch 40-48
 - [open] Soldier's spit: 'Thirteenth Vigil work. Like the Hollen boy.' (who knows the Hollen affair on the Wall) | planted: ch 36 | due: ch 38-46
+- [open] Who tore out PR 110 file pages after seventeen (clean, recent tear) | planted: ch 37 | due: ch 40-48
+- [open] Eden's grey tick on PR 110 page four: he cannot remember making it or the cadet's face | planted: ch 37 | due: ch 40-50
+- [open] The black cross near the iron hook on the frost-line map (page seven of PR 110 file) | planted: ch 37 | due: ch 40-50

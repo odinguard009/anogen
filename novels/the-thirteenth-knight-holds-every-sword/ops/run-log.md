@@ -586,3 +586,9 @@
 - First-use check: [Doorstep] (70) has plain look (black opening in threshold shadow), need (threshold, light behind, shadow holds) and ledger entry. [Resonance Bell] (57) carried forward. No label promised in 61-69 or 71-75.
 - AUDIT: debts.md has no open promises; fight cards present on all type:battle lines 56, 61, 63, 70; no repeated A1 proposal; archive rotation of summaries continues at each ten chapters.
 - Changes made: none to chapter bodies after this review. Known limit: same session wrote and judged; scripts plus cold read, not an independent reviewer.
+
+### 2026-11-29 07:07 UTC (14:07 WIB) - tulis bab berikutnya - chapter 71 - ok
+- words: 2109
+- scores: tension 3, surprise 4, emotion 4, battle_clarity 8, voice 4, freshness 4
+- notes: two raids collide; grey burn; dead Ember seam; ledger out
+- quota_note: 

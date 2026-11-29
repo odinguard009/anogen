@@ -431,3 +431,12 @@
 - scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 5, freshness 4
 - notes: Harrow's three sentences; nest closed; scarf returned; hook: Tailor knows Liora
 - quota_note: 
+
+
+### critic pass ch 41-50 (with audit duty) - 2026-11-29 - same session, not independent
+- verify_batch 41-50 OK after adding canon-keeper summaries 41-50; check_chapter --strict OK on all ten; check on 41-50 logged at 2000+ words each (2138, 2042, 2010, 2413, 2611, 2230, 2105, 2149, 2172, 2237).
+- prepass 41-50: long words (hallowcrest, groundskeeper) are canon names; one 25+ word sentence in ch41 is a plain recap; repeated short runs are stock dialogue tags, not plot repeats. No ISSUE from check_chapter.
+- Battle clarity self-score: ch45 = 8/10 (grey-eye tell, dark figures hold lane, slug, gate opens, witness), ch46 = 8/10 (wagon shadow, Ithe/Wyl, cook counts forty), ch48 = 8/10 (Grask, tent-shadow door, knife witness), ch49 = 8/10 (false call, look stops knife, Lampwick). No fail below 8. Other chapters '-'.
+- First-use check: [Osk] (44), [Ithe] and [Wyl] (46), [Thessa] (47), [Grask] (48), [Lampwick] (49) all have on-page look/body/effect/limit and plain first-use sentences. No new label promised in ch50.
+- AUDIT (merged into critic): debt and outline-label checks pass; archiving of summaries 1-40 already recorded; repeated A1 word-floor proposal not raised again. No rule gap found this arc.
+- Changes made: canon-keeper summaries for 41-50 added (verify had flagged them). No chapter body changed after this review. Known limit: same session wrote and judged; scripts plus cold read, not an independent reviewer.

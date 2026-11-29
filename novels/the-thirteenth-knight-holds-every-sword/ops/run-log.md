@@ -715,3 +715,12 @@
 - scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 4, freshness 4
 - notes: parade ends; Kell fined free; report names Thirteenth; account open
 - quota_note: 
+
+
+### critic pass ch 81-90 (with audit duty) - 2026-11-29 - same session, not independent
+- verify_batch 81-90 OK after canon-keeper summaries 81-90; check_chapter --strict OK on all ten (2224, 2140, 2015, 2286, 2176, 2247, 2137, 2126, 2323, 2453 words).
+- Checks: cross-chapter 6-gram collisions rewritten in ch81-90; two opening similarity flags resolved by rewriting ch83 and ch89; no ISSUE remains.
+- Battle clarity self-score: ch87 = 8/10 (six cartloads in banner shadows, four-breath clock, crowd witness); ch88 = 8/10 (cut rope, false bottom, replay gap); ch89 = 8/10 (falling banner into own shadow, clerk files wind, replay gap). No fail below 8.
+- First-use check: no new labelled first use in 81-90; [Doorstep], [Resonance Bell], [Thessa] carried forward. Plain-reading grade <=6 on every chapter.
+- AUDIT: debts.md has no open promises; all type:battle outline lines through 90 carry fight cards (56, 61, 63, 70, 71, 78, 87, 88, 89); no repeated A1 proposal; summaries archived in ten-chapter blocks.
+- Changes made: none to chapter bodies after this review. Known limit: same session wrote and judged; scripts plus cold read, not an independent reviewer.

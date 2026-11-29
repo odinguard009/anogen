@@ -73,3 +73,7 @@ hook: threat | open: Who is the grey shape at the north gate? | What does the ki
 ## Ch 18 - The Boy Who Listened
 Ysolde's grey envelope orders Eden to watch Rowan without Rowan noticing. Rowan notices everything except danger. A thin Ember in a dark cap follows Rowan through the lower city. Eden opens a black gap in the shadow of the bakery wall and the Ember vanishes into it. Rowan listens for a full minute at the dance list. The name list on the noticeboard matches the Veil's call list. In a cellar on Tanner's Row, the Ember sleeps with a dark red rose tattooed on his hand. In his wallet is a list: "Rowan. Alive. The night of lights." Eden writes: "They want him alive."
 hook: question | open: Who is the night of lights for? | Who holds the Lanternhouse guest card? | Why do the Embers want Rowan alive?
+
+## Ch 19 - The Bake
+Rowan volunteers Lance Nine to bake sweets for the dance in the east kitchen. Lysette inspects the kitchen: the coal store is too close to the flue. Clara bakes perfect bread; her soufflé falls. Seraphine has Felix whisk; the joke count reaches seventy-two. A spark from the flue ignites the coal; Eden says "Get down", opens the tall [Exa] shield in the doorway, and holds the blast. Nobody is hurt. Lysette writes "luck" in the report and says: "You knew where the wind would go." Seraphine asks Lysette who she will take to the dance.
+hook: question | open: Who will Lysette take to the dance? | How did Eden know where the wind would go? | Why did Seraphine see Eden look at Lysette?

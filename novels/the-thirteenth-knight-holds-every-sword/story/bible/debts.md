@@ -31,3 +31,5 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] The grey shape at the north gate (Valerius's shadow / unknown) | planted: ch 17 | due: ch 25-35
 - [open] The Lanternhouse guest card on the dance list ("Guest of the king") | planted: ch 18 | due: ch 30-40
 - [open] The night of lights (the Embers want Rowan alive) | planted: ch 18 | due: ch 25-40
+- [open] Lysette knows Eden knew where the wind would go (she has the blast report) | planted: ch 19 | due: ch 24-34
+- [open] Who will Lysette take to the dance (Seraphine asked) | planted: ch 19 | due: ch 30-40

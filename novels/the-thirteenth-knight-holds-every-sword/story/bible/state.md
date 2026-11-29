@@ -1,12 +1,12 @@
 # State (restart 2026-11-29)
 
-## Now (after ch 18, about 3 Dec)
-- Eden Wren (18). Ysolde's order: watch Rowan (report each evening). Eden's bandaged hand healed.
-- The dance is in nine days (12 of the month). The guest list matches the call list from the exchange.
-- Rowan listens now (he decided to try). He named a bird "Gerald". He buys rolls for the lower-city children.
-- The Ember with the rose tattoo is asleep in a cellar on Tanner's Row. His list: "Rowan. Alive. The night of lights."
-- Lysette re-bandaged Eden's hand: "Do you write about me?" "Only the times."
-- Valerius knows Eden held back. Okoru saw it.
+## Now (after ch 19, Fri 4 Dec)
+- Eden Wren (18). He opened [Exa] in the east kitchen blast; only Lysette saw it. Report: "luck".
+- Lysette Hollen knows Eden knew where the wind would go. She has not yet said so to anyone else.
+- Seraphine asked Lysette who she will go to the dance with. Lysette did not answer. Seraphine is sharp about Eden.
+- Rowan (cut on the wrist, from the blast) almost noticed the soot on Lysette's face.
+- The dance: about a week away (12 Dec).
+- Joke counts: Felix's ears and elbows (seventy-two).
 
 ## Next
-- Ch 19: Fri 4 Dec. Comic: the cooking club bake for the group before the dance. The east kitchen explodes (no one hurt); Eden opens the tall shield on the blast unseen. Seraphine asks Lysette who she is going with.
+- Ch 20: interlude, Valerius POV. The Crown Prince's office; Valerius's Verdict and his father's letter; he chooses to say nothing to the king about Eden.

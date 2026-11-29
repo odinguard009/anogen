@@ -26,3 +26,6 @@ In the unlit Undercroft workshop Eden and Vesk traced grey dust from a Form 13-B
 
 ## Ch 9 - A pile of paper
 Ysolde made Eden rewrite Form 13-B four times with "unknown" in the creature box. The king asked if he was eating and got "technically," then said Eden's mother used the same word. Ysolde kept an unopened envelope in the safe behind a white stag painting and approved Lysette shadowing Eden off campus. The new target was an Ember cell in a lower-city dye-house, with a note to watch the boy with the light. Hook: the king changed the note so Eden would know someone was watching Rowan.
+
+## Ch 10 - The handkerchief
+Lysette Hollen did Committee rounds and read her mother's letter about House Hollen being quiet at the Ball. Seraphine asked if she would save her and got "Probably," which she called a wall. Rowan admitted he thought she was angry about the Ball, and Lysette said she had been thinking about the handkerchief instead of him. Felix said he was on her side and that Eden had no one else. Hook: she left the unwashed handkerchief on the roof beside Eden's hand.

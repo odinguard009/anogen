@@ -187,4 +187,10 @@
 - words: 2000
 - scores: tension 3, surprise 4, emotion 3, battle_clarity -, voice 4, freshness 4
 - notes: Witness first use; grey eyes; Perrin coincidence; pale square
+- quota_note:
+
+### 2026-11-29 01:18 UTC (08:18 WIB) - tulis bab berikutnya - chapter 14 - ok
+- words: 2000
+- scores: tension 2, surprise 2, emotion 4, battle_clarity -, voice 4, freshness 3
+- notes: rota comedy; garden known; green cuff
 - quota_note: 

@@ -35,3 +35,33 @@ Lance Nine, a group of five students, ran the Undercroft maze and placed third i
 
 ## Ch 12 - Perrin
 Felix told Eden his middle name was Perrin and that his father had ordered him to befriend Eden and learn what he was, but that he had stayed by choice. Eden said his own middle name was a promise to the dead and could not be spoken, and gave Felix bread instead. Lysette brought two lunches and wrote it all down, and Seraphine said Lysette was in love with Eden. Hook: a fresh notch on the hay-store padlock, written twice-underlined by Lysette.
+
+## Ch 41 - The boot print
+For three nights Eden sleeps in camp by day and scouts the Mawgate route with Vesk by night. The living tunnel runs beneath the cook store and the ration shed; sealed ward-plate gloves and hoods are worn after a conscript's unsealed cuff rots grey from one drop of Husk blood. Deep in the grey Eden's reading blanks for one heartbeat. Hook: a hobnailed groundskeeper's boot print waits at the bend with a nail missing from the toe.
+
+## Ch 42 - Thirteen present
+Gorrath's thirteen shadow voices answer "present" at roll call for the absent Eden; Lysette checks the tents, finds a conscript who slept through it, and leaves the gap unfilled. Seraphine wages a snow-fort war against the cook's dog and Felix's cough nearly wins joke 101; Rowan sits with Clara under a blanket and stops asking questions. Hook: asked where he goes at night, Eden says "The roof" and there is no roof.
+
+## Ch 43 - The shadow that did not breathe
+On the night watch Clara heals a conscript's frostbite beyond her standing and pays for it; Rowan stays beside her and says nothing for six breaths. Eden tells Lysette "That's not fine" about Clara and the first warmth between them goes unwritten. Felix finds the third oil line damp. At dawn the groundskeeper hums four notes and his shadow lies flat on the stone while he moves. Hook: the second fact has arrived.
+
+## Ch 44 - A warm floor
+In the dream Vault the Dragon gives Eden a round shield with a feather mark under the strap and will not say whose hand mended it. In the dark supply tunnels Felix uses the first [Osk] to put one arrow down a path his Trail hears; Lysette grabs Eden's sleeve and neither mentions it. Ashen watchers follow Rowan above. Hook: the tunnel floor is warm before a gate opens.
+
+## Ch 45 - One breath of grey
+At the sixth bell the groundskeeper's full white lamp shows grey eyes for one breath; Lysette holds her shot until the exact spot is marked. Eden lights the oil lines laid days before, two dark figures hold the lane, and one heavy slug turns the Veil to grey dust. The gate under the cook store opens anyway and Husks and grafted Embers pour out together. Hook: the barracks sit beyond the fire.
+
+## Ch 46 - The north lane
+Eden holds a supply wagon still and taps its shadow to drop the Husk line into a black opening, clearing the north lane while Felix sends students south and the cook counts forty twice. At the west step Rowan's first **[Ithe]** spends gold and leaves him cold and Clara's first **[Wyl]** costs her a bleeding nose; grass greens at her knee for one second. Valerius's group arrives late and frost shows on his wall for one breath. Hook: Clara goes back for a conscript boy with a broken leg.
+
+## Ch 47 - The loan
+Eden lends the round shield to Felix; three taps on its ring make a low voice answer "Perrin" and Felix sees the feather stamped inside the strap. Felix's panther steps out of a false wall's shadow and shows the barracks door. Clara takes a Husk claw for Rowan, the wound edges grey from Husk blood, and closes it at a cost. Hook: Felix, holding the shield, says "Don't tell me. Just tell me what to do."
+
+## Ch 48 - The grey arm
+Strent is already organizing teachers when Eden reaches the burning tents. Harrow's grafted arm swells grey and **[Grask]** crushes a tent pole; the sweet-under-cold smell returns. Eden taps the falling tent's moving shadow and takes Harrow through it, but the grey hand comes back with the knife at the conscript boy's throat in plain view of Valerius's arriving group and Lysette's low gun. Hook: the knife stays where it is.
+
+## Ch 49 - The seam
+At dawn Harrow shouts his middle name to force an awakening and no bell rings. Eden's look stops the knife; he takes off his left glove and draws Inead, and **[Lampwick]** follows the seam where the graft met the man until the grey arm falls apart. Valerius and the clerk report only white light. Hook: Lysette's Witness replay shows the dust hanging still for one breath.
+
+## Ch 50 - The count of the living
+The physician said dead at dawn but Harrow speaks at noon: "She stopped reading me. Hunger is a god. And the Tailor sends regards to Liora's boy." Four oil lines close the nest while dark figures hold the gap, and the camp counts forty living with Clara alive. Felix asks "Eaten today?" Lysette returns the scarf without answering her own replay. Hook: Eden wants one person to see him and is afraid of it, and someone in a palace knows his mother's name.

@@ -126,4 +126,10 @@
 - words: 2001
 - scores: tension 3, surprise 3, emotion 4, battle_clarity -, voice 4, freshness 4
 - notes: Rill first use; gauge by body; claw marks
+- quota_note:
+
+### 2026-11-29 00:12 UTC (07:12 WIB) - tulis bab berikutnya - chapter 5 - ok
+- words: 2004
+- scores: tension 4, surprise 4, emotion 3, battle_clarity 8, voice 4, freshness 4
+- notes: Latch first use; tall shield; grey dust in core
 - quota_note: 

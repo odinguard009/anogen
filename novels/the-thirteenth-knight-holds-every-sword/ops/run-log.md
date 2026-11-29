@@ -345,4 +345,10 @@
 - words: 2043
 - scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 4, freshness 4
 - notes: PR 110 file; confirm mark; missing page
+- quota_note:
+
+### 2026-11-29 05:48 UTC (12:48 WIB) - tulis bab berikutnya - chapter 38 - ok
+- words: 2056
+- scores: tension 3, surprise 4, emotion 5, battle_clarity -, voice 5, freshness 4
+- notes: Corentin story; no reveal; looks away first
 - quota_note: 

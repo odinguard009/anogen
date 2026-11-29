@@ -812,3 +812,9 @@
 ### Re-release after full review - 2026-11-29
 - Rebuilt and re-released both cumulative EPUBs with the seven corrected chapters: arc-1 https://github.com/odinguard009/anogen/releases/tag/arc-1 ; arc-2 https://github.com/odinguard009/anogen/releases/tag/arc-2 .
 - validate.py 1-100: 0 errors, 0 warnings; test_tools golden fixture now passes.
+
+### 2026-11-29 09:36 UTC (16:36 WIB) - tulis bab berikutnya - chapter 101 - ok
+- words: 2042
+- scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 4, freshness 4
+- notes: Year 6 honor guard; Concord programme; unlabelled crate
+- quota_note: 

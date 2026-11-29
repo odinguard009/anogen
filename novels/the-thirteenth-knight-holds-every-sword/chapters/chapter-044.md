@@ -82,9 +82,9 @@ He did it slowly, with his knees touching the grey film, and his hands flat on t
 
 Eden saw his face change. It went smooth and still and very far away, as if Felix had gone somewhere inside himself and closed the door behind him. His lips did not move. He did not breathe, not in any way Eden could see.
 
-"Osk," whispered Felix, so softly that only Eden could hear.
+"**[Osk]**," whispered Felix, so softly that only Eden could hear.
 
-It was the name of his power. It was the name Felix had written in pencil on the back of his cadet card, beside the reading, in a small embarrassed hand. Eden had seen him do it once, in the barracks, and Felix had gone pink and hidden the card under his pillow.
+It was the name of his power, in bold brackets. It was the name Felix had written in pencil on the back of his cadet card, beside the reading, in a small embarrassed hand. Eden had seen him do it once, in the barracks, and Felix had gone pink and hidden the card under his pillow.
 
 Now Felix opened his eyes. They were not the same colour. They were silver, like the blade of a knife held to the lamp.
 

@@ -5,7 +5,7 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] The flowers and the dream go quiet near Lysette | planted: ch 1 | due: ch 50-58 (extended: the flowers go quiet again at the Wall)
 - [open] Valerius knows Eden is hiding; Lysette asks "Why does the Prince know him?" | planted: ch 2 | due: ch 38-46 (extended: Valerius asks why Eden hides again at the Seal raid)
 - [open] The locked door with the silver hairpin (dream) | planted: ch 2 | due: ch 60-70
-- [open] Who calls Year 5 families in their mothers' voices (Solmarch exchange list; Rowan circled) | planted: ch 3 | due: ch 36-44 (extended: the Year 5 calls return with the Seal raid)
+- [open] Who calls Year 5 families in their mothers' voices (Solmarch exchange list; Rowan circled) | planted: ch 3 | due: ch 50-58 (extended: rolled over after the Mawgate arc)
 - [open] Okoru watches Eden too long after the arms class | planted: ch 4 | due: ch 44-52
 - [open] The grey dust in the construct core and the oiled north wall | planted: ch 5 | due: ch 44-52 (extended: the grey dust supply links to the Ember cells, ch 22)
 - [open] Who signed for Drill Master Stenn after his death (clerk afraid) | planted: ch 6 | due: ch 40-50 (extended: the Stenn signature returns with the grey-dust supply plot)
@@ -13,15 +13,15 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] Who taught Eden the shield (Okoru: "a dead woman") | planted: ch 6 | due: ch 39-46
 - [paid ch 24] The black card "Remember Thornmere" (page forty of the grammar book); the Embers name the card at the Ball
 - [open] The doctor who wrote "roofs" (Lysette will find him) | planted: ch 7 | due: ch 44-52 (extended: the doctor is found in the Seal sweep)
-- [open] Who paid Corran (grey dust thief) | planted: ch 8 | due: ch 34-44 (extended: Corran is traced through the Wall grey-dust supply)
+- [open] Who paid Corran (grey dust thief) | planted: ch 8 | due: ch 50-58 (extended: rolled over after the Mawgate arc)
 - [open] Strent knows the lullaby and "Thornmere" | planted: ch 8 | due: ch 16-30 (Strent is the Tailor, reveal 185)
 - [open] Sealed envelope from Ysolde ("orders you haven't earned") | planted: ch 9 | due: ch 44-52
-- [open] "Watch the boy with the light" (Ember cell question about one name) | planted: ch 9 | due: ch 34-44 (extended: the Ember question returns with the Wall spy)
+- [open] "Watch the boy with the light" (Ember cell question about one name) | planted: ch 9 | due: ch 50-58 (extended: rolled over after the Mawgate arc)
 - [paid ch 12] Strent one-page report (Ysolde asked)
 - [open] Beatrix Hollen knows about the handkerchief (who told her?) | planted: ch 10 | due: ch 44-52 (extended: the mother learns more at the Seal raid)
-- [open] Lysette's clean-file doubt about Eden | planted: ch 10 | due: ch 34-44 (extended: her file check continues in the Seal sweep)
+- [open] Lysette's clean-file doubt about Eden | planted: ch 10 | due: ch 50-58 (extended: rolled over after the Mawgate arc)
 - [open] The man in the staff coat watching Rowan (touched his hat) | planted: ch 11 | due: ch 44-52 (extended: the staff-coat man returns with the Seal raid)
-- [open] Lysette keeps bringing Eden lunch ("Committee efficiency") | planted: ch 12 | due: ch 34-44 (extended: the lunch habit ends with the Seal sweep)
+- [open] Lysette keeps bringing Eden lunch ("Committee efficiency") | planted: ch 12 | due: ch 50-58 (extended: rolled over after the Mawgate arc)
 - [open] The black gap in the lamp-house ghost-light (Lysette will look for the door) | planted: ch 13 | due: ch 40-60 (reveal 140)
 - [open] Who wears the lamplighter's coat (Veil) and who gave the order | planted: ch 13 | due: ch 34-45 (extended: the Veil coat is traced in the Seal sweep)
 - [open] The pale square on the Committee wall (frame removed) | planted: ch 13 | due: ch 34-45 (extended: the frame is found in the Seal sweep)
@@ -31,9 +31,9 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [dropped] (orphan: the mystery was cut from ch 17/18 by review) The grey shape at the north gate (Valerius's shadow / unknown) | planted: ch 17 | due: ch 25-35
 - [dropped] (orphan: the mystery was cut from ch 17/18 by review) The Lanternhouse guest card on the dance list ("Guest of the king") | planted: ch 18 | due: ch 30-40
 - [open] The night of lights (the Embers want Rowan alive) | planted: ch 18 | due: ch 44-52
-- [open] Lysette knows Eden knew where the wind would go (she has the blast report) | planted: ch 19 | due: ch 36-44 (extended: Lysette brings the blast report to the Wall)
+- [open] Lysette knows Eden knew where the wind would go (she has the blast report) | planted: ch 19 | due: ch 50-58 (extended: rolled over after the Mawgate arc)
 - [open] Who will Lysette take to the dance (Seraphine asked) | planted: ch 19 | due: ch 44-52
-- [open] Valerius wrote "lanterns" under Eden's name; Merrow asked about the east hall | planted: ch 20 | due: ch 36-44 (extended: Merrow's east-hall question returns in the Seal raid)
+- [open] Valerius wrote "lanterns" under Eden's name; Merrow asked about the east hall | planted: ch 20 | due: ch 50-58 (extended: rolled over after the Mawgate arc)
 - [open] "Escort: to be decided" on Eden's dance line (who wrote it) | planted: ch 20 | due: ch 44-52
 - [open] Who gave the wrong Ball night (man in grey staff coat with a hat-brim habit) | planted: ch 23 | due: ch 44-52
 - [open] The silver feather mark inside Eden's gauntlet (mother's mark) | planted: ch 23 | due: ch 30-45
@@ -43,11 +43,11 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] Who is 'she' in the old soldier's saying ('like she turned her back on it') | planted: ch 31 | due: ch 40-50
 - [open] Why the groundskeeper's children's song goes wrong (one line that never comes back down); Mirelle: most people do not hear it | planted: ch 31 | due: ch 40-50
 - [paid ch 32] The frost line reaches the iron hook: Okoru's call word 'Hook' (Eden taps the stone; Lysette moves) | planted: ch 31
-- [open] Mirelle struck a Husk unseen beside Eden; Eden wrote a name for Lysette, who did not answer | planted: ch 32 | due: ch 36-44
+- [open] Mirelle struck a Husk unseen beside Eden; Eden wrote a name for Lysette, who did not answer | planted: ch 32 | due: ch 50-58 (extended: rolled over after the Mawgate arc)
 - [open] The tall shape in the white fields counts the stones and goes away | planted: ch 32 | due: ch 40-50
 - [paid ch 34] Who is moving under the Southern Wall (the Choir's hum had a shape: the node in the cistern) | planted: ch 32
 - [open] Who told the king that Eden's mother would hate the cold (she has no name in the Wall records) | planted: ch 33 | due: ch 40-50
-- [open] The second envelope (Ysolde asks the king; he refuses on the Wall) | planted: ch 33 | due: ch 36-44
+- [open] The second envelope (Ysolde asks the king; he refuses on the Wall) | planted: ch 33 | due: ch 50-58 (extended: rolled over after the Mawgate arc)
 - [open] The tall dark shape behind the southern clouds (turned once, then still) | planted: ch 34 | due: ch 40-50
 - [open] Who sent the Choir node into the cistern (the wall's water); Okoru's warning about Dawnbreak in the wall | planted: ch 34 | due: ch 38-46
 - [open] Why Lysette's pen shook on Seraphine's yellow form (she hid it; Eden noticed) | planted: ch 35 | due: ch 40-50
@@ -63,7 +63,7 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] The Mawgate: the old road under the east fence where Eden poured oil; how far it runs | planted: ch 39 | due: ch 41-46
 - [open] Who is Mirelle (she watches Eden's oil line and says 'Good') | planted: ch 39 | due: ch 42-50
 - [open] The one-armed man buried by the south gate who tied the bells with threads (Okoru's story) | planted: ch 39 | due: ch 50
-- [open] Who wears the groundskeeper's boots (found wet with old oil by the east fence) | planted: ch 40 | due: ch 41-44
+- [open] Who wears the groundskeeper's boots (found wet with old oil by the east fence) | planted: ch 40 | due: ch 45-46
 - [open] Liora's sealed envelope marked 'Ysolde' in the Seal safe (unopened) | planted: ch 40 | due: ch 50-60
 - [open] Physician Wendell: where he went after Liora's death (file mostly removed) | planted: ch 40 | due: ch 46-56
 - [open] The Duke asked the Seal in pencil to keep his son off every list | planted: ch 40 | due: ch 50

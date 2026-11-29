@@ -134,7 +134,7 @@ It was the office's own seal. Eden had seen it on the cards in Valerius's hand, 
 
 "What does it order?"
 
-"A Vigil inspection," said Ysolde flatly. "Of the Lanternhouse warehouse on the old quay. By the bridge. On the first Friday of April, after the lamps are lit and before the tide turns. Under the authority of the Vigil." She turned the folder round on the desk, so that the cover faced him. "They do not know who the Vigil is, Wren. They only know that the name is useful. So they have asked for it."
+"A Vigil inspection," said Ysolde flatly. "Of the Lanternhouse warehouse on the old quay. By the bridge. On the first Saturday of April, after the lamps are lit and before the tide turns. Under the authority of the Vigil." She turned the folder round on the desk, so that the cover faced him. "They do not know who the Vigil is, Wren. They only know that the name is useful. So they have asked for it."
 
 Eden looked at the folder.
 

@@ -1,10 +1,11 @@
-# State (after ch 68, Thu 26 Mar, Eden POV)
+# State (after ch 69, Fri 3 Apr, Eden POV)
 
 ## Now
-- Three ledgers read: Lanternhouse 100,000 (winter fund, 6 Mar); a second 40,000 to the war party's relief office, overwritten from 33; cart nine to the war party's warehouse on the old quay, signed by a dead clerk (Hale); Halberg's name in the peace-fund relief with twenty thousand twice from Lanternhouse.
-- Ysolde wrote one line on a sheet and put it in her coat. She did not say what the numbers are for.
-- A sealed Vigil order names "cadet E. Wren" as named agent for an inspection of the Lanternhouse warehouse on the old quay, the first Friday of April, after the lamps are lit.
-- Lysette holds the first page. She will read the bills of lading. She asked whether the king ever went inside.
+- The raid is set for Saturday 4 April, dusk to dawn, old quay. Plan: Eden at the doors (count of three); Felix listens; Okoru and two cadets on the cart road; Rowan and Clara at the gate; Lysette at the back door with the count (one finger go, two wait, three out).
+- Blind corners: north-east corner by the water (bent lamp arm), and the back wall between two windows (thick brick, no lamp). Lysette marked the back wall "[Doorstep]".
+- Four men inside (watchman in the yard, two at the front door, one in the office counting carts for the round hand).
+- Eight Seal men on the bridge with measuring wheels and brass rules. Garrow touched his hat brim to the library window. There are more men than the notice said.
+- Rowan's new shield rim has a silver lantern; Clara promised to hold the gate with him.
 
 ## Next
-- Ch 69 (Mon 30 Mar to Fri 3 Apr): plan the warehouse raid. Volatile stones cannot be fired at; doors need edges of light and dark; the Seal is also preparing. Eden maps the warehouse lamps and blind corners with Lysette. Hook: a Seal team is seen on the same street (reversal).
+- Ch 70 (Sat 4 Apr): the warehouse. Battle card: place = the back door's threshold, the river wall, a yard lamp inside, three crates on the floor; foe = a night watchman with a grey seam at the wrist; stakes = door stays quiet and no stone lit; clock = the yard lamp going out. First use of [Doorstep]: a black opening in the threshold's shadow takes three crates. Hook: Lysette's mother leads a Seal team through the front door.

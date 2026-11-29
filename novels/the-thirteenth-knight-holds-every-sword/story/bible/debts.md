@@ -3,14 +3,14 @@
 Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as `[paid ch N]`. No open debt may lack a due number. Add a line here in the same commit as the chapter that plants it.
 - [paid ch 26] Lysette keeps Eden's handkerchief (silver feather) "to wash it" | planted: ch 1 | due: ch 30-40 (extended: the handkerchief comes back in the Seal sweep)
 - [open] The flowers and the dream go quiet near Lysette | planted: ch 1 | due: ch 50-58 (extended: the flowers go quiet again at the Wall)
-- [open] Valerius knows Eden is hiding; Lysette asks "Why does the Prince know him?" | planted: ch 2 | due: ch 38-46 (extended: Valerius asks why Eden hides again at the Seal raid)
+- [open] Valerius knows Eden is hiding; Lysette asks "Why does the Prince know him?" | planted: ch 2 | due: ch 50-58 (extended: rolled over after the Mawgate arc)
 - [open] The locked door with the silver hairpin (dream) | planted: ch 2 | due: ch 60-70
 - [open] Who calls Year 5 families in their mothers' voices (Solmarch exchange list; Rowan circled) | planted: ch 3 | due: ch 50-58 (extended: rolled over after the Mawgate arc)
 - [open] Okoru watches Eden too long after the arms class | planted: ch 4 | due: ch 44-52
 - [open] The grey dust in the construct core and the oiled north wall | planted: ch 5 | due: ch 44-52 (extended: the grey dust supply links to the Ember cells, ch 22)
 - [open] Who signed for Drill Master Stenn after his death (clerk afraid) | planted: ch 6 | due: ch 40-50 (extended: the Stenn signature returns with the grey-dust supply plot)
 - [open] Rowan's light matches the Lirenne banner | planted: ch 6 | due: ch 40-60
-- [open] Who taught Eden the shield (Okoru: "a dead woman") | planted: ch 6 | due: ch 39-46
+- [open] Who taught Eden the shield (Okoru: "a dead woman") | planted: ch 6 | due: ch 50-58 (extended: rolled over after the Mawgate arc)
 - [paid ch 24] The black card "Remember Thornmere" (page forty of the grammar book); the Embers name the card at the Ball
 - [open] The doctor who wrote "roofs" (Lysette will find him) | planted: ch 7 | due: ch 44-52 (extended: the doctor is found in the Seal sweep)
 - [open] Who paid Corran (grey dust thief) | planted: ch 8 | due: ch 50-58 (extended: rolled over after the Mawgate arc)
@@ -26,8 +26,8 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] Who wears the lamplighter's coat (Veil) and who gave the order | planted: ch 13 | due: ch 50-58 (extended: rolled over after the Mawgate arc)
 - [open] The pale square on the Committee wall (frame removed) | planted: ch 13 | due: ch 50-58 (extended: rolled over after the Mawgate arc)
 - [open] The Dragon promised someone (who?) | planted: ch 15 | due: ch 44-52
-- [open] The rose mark (Embers) and the house on Tanner's Row | planted: ch 15 | due: ch 38-46 (extended: the rose house is found in the Seal raid)
-- [open] "My father knows who you are. So do I." (Valerius) | planted: ch 17 | due: ch 38-46 (extended: Valerius says the line again at the Seal raid)
+- [open] The rose mark (Embers) and the house on Tanner's Row | planted: ch 15 | due: ch 50-58 (extended: rolled over after the Mawgate arc)
+- [open] "My father knows who you are. So do I." (Valerius) | planted: ch 17 | due: ch 50-58 (extended: rolled over after the Mawgate arc)
 - [dropped] (orphan: the mystery was cut from ch 17/18 by review) The grey shape at the north gate (Valerius's shadow / unknown) | planted: ch 17 | due: ch 25-35
 - [dropped] (orphan: the mystery was cut from ch 17/18 by review) The Lanternhouse guest card on the dance list ("Guest of the king") | planted: ch 18 | due: ch 30-40
 - [open] The night of lights (the Embers want Rowan alive) | planted: ch 18 | due: ch 44-52
@@ -49,18 +49,18 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] Who told the king that Eden's mother would hate the cold (she has no name in the Wall records) | planted: ch 33 | due: ch 40-50
 - [open] The second envelope (Ysolde asks the king; he refuses on the Wall) | planted: ch 33 | due: ch 50-58 (extended: rolled over after the Mawgate arc)
 - [open] The tall dark shape behind the southern clouds (turned once, then still) | planted: ch 34 | due: ch 40-50
-- [open] Who sent the Choir node into the cistern (the wall's water); Okoru's warning about Dawnbreak in the wall | planted: ch 34 | due: ch 38-46
+- [open] Who sent the Choir node into the cistern (the wall's water); Okoru's warning about Dawnbreak in the wall | planted: ch 34 | due: ch 50-58 (extended: rolled over after the Mawgate arc)
 - [open] Why Lysette's pen shook on Seraphine's yellow form (she hid it; Eden noticed) | planted: ch 35 | due: ch 40-50
-- [open] Ysolde wants the water form for the cistern node (Okoru: 'Let her climb the wall') | planted: ch 35 | due: ch 40-46
+- [open] Ysolde wants the water form for the cistern node (Okoru: 'Let her climb the wall') | planted: ch 35 | due: ch 50-58 (extended: rolled over after the Mawgate arc)
 - [open] Who wrote the second reading [Void Heir] on Eden's cadet card, in wet ink, and when | planted: ch 36 | due: ch 40-50
 - [open] The Veil that wore the sergeant's face: who sent it onto the Wall | planted: ch 36 | due: ch 40-48
-- [open] Soldier's spit: 'Thirteenth Vigil work. Like the Hollen boy.' (who knows the Hollen affair on the Wall) | planted: ch 36 | due: ch 38-46
+- [open] Soldier's spit: 'Thirteenth Vigil work. Like the Hollen boy.' (who knows the Hollen affair on the Wall) | planted: ch 36 | due: ch 50-58 (extended: rolled over after the Mawgate arc)
 - [open] Who tore out PR 110 file pages after seventeen (clean, recent tear) | planted: ch 37 | due: ch 40-48
 - [open] Eden's grey tick on PR 110 page four: he cannot remember making it or the cadet's face | planted: ch 37 | due: ch 40-50
 - [open] The black cross near the iron hook on the frost-line map (page seven of PR 110 file) | planted: ch 37 | due: ch 40-50
 - [open] What Corentin Hollen did; who removed him from the Wall roll (Seal order, held a week) | planted: ch 38 | due: ch 40-50
 - [paid ch 43] Felix's unfinished bell story (finished at the Saturday fire)
-- [open] The Mawgate: the old road under the east fence where Eden poured oil; how far it runs | planted: ch 39 | due: ch 41-46
+- [paid ch 45] The Mawgate: the old road under the east fence where Eden poured oil (it opened under the camp in ch 45)
 - [open] Who is Mirelle (she watches Eden's oil line and says 'Good') | planted: ch 39 | due: ch 42-50
 - [open] The one-armed man buried by the south gate who tied the bells with threads (Okoru's story) | planted: ch 39 | due: ch 50
 - [paid ch 45] Who wears the groundskeeper's boots (the groundskeeper was a Veil; he burned the oil line)

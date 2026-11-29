@@ -83,3 +83,5 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] Valerius on the black horse froze the burning gate and stared at Eden (why, and what he saw) | planted: ch 46 | due: ch 50-58
 - [open] Who is Perrin (the name on Thessa's grip; the shield called Felix's name) | planted: ch 47 | due: ch 50-58
 - [open] The feather mark inside Thessa's rim and inside Eden's glove: whose mark, and why both | planted: ch 47 | due: ch 50-58
+- [open] Why did the Tailor send Harrow, and what is Strent to the Tailor (Strent: 'not every man who counts...') | planted: ch 48 | due: ch 50-58
+- [open] The grey man in the mess hall who knows about the stitches (Harrow's hint) | planted: ch 48 | due: ch 50-58

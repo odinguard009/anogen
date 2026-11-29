@@ -1,10 +1,9 @@
 # State (restart 2026-11-29)
 
-## Now (after ch 47, Wed 27 Jan, night, Eden POV)
-- Thessa is with Felix. It answered to the name "Perrin" on the grip and called Felix's name back. A silver feather mark sits inside its rim, the same mark as the one inside Eden's glove.
-- Clara took a Husk's blow for the red-eared conscript. Her wound's grey edges were closed with [Wyl] light. She has not woken.
-- Rowan holds the stable with a plain baton and says Clara's name.
-- The conscript is safe in the barracks with a cadet.
+## Now (after ch 48, Thu 28 Jan, after midnight, Eden POV)
+- Halvard Strent is in the camp yard with the Seal's teachers, calm, unburnt. He told Eden: "Not every man who counts is standing where you can see him."
+- The Crown of Gallowmarch, Desmond Harrow, came through the burning gate singing. His grafted arm was swallowed by Eden's black opening under a tent's shadow. Harrow says "The Tailor sent me."
+- Harrow holds the red-eared conscript with a bread knife at his throat in the lane. He is counting "One." Lysette told Eden to count the knife.
 
 ## Next
-- Ch 48 (Thu 28 Jan): hunt the grafted Crown leading the attack. Strent arrives first, somehow, organizing the teachers with calm. The Crown of Gallowmarch, Desmond Harrow, is fanatic and greying. Eden goes through fire and tents; a burning tent's collapsing shadow becomes a door. [Grask] (Harrow's grafted arm swells grey and grabs; each use greys him). Hook: Harrow has a knife at a conscript boy's throat in plain view.
+- Ch 49 (Thu 28 Jan, dawn): save the conscript without being seen and end Harrow. Lysette has [Witness] ready. Harrow shouts his own middle name to force an awakening; no bell rings. Felix sees a look stop the knife; Eden takes off his left glove. [Lampwick] (first use: Inead follows the seam its light shows; needs light and a seam).

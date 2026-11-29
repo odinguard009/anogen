@@ -17,3 +17,6 @@ A rigged drill construct outclassed Lysette in the Undercroft circle: it broke b
 
 ## Ch 6 - A group of five
 Okoru formed Lance Nine, a group of five students, and had each member say their work: hold, find, heal, take the first hit, watch. Rowan's [Oris] gold band warmed in the chapel light beside the Lirenne fresco, and Clara's [Mora] staff revived wilted lilies two steps from her. The drill requisition was signed after the store master's death, and Eden saw a new bright key on Okoru's ring. Hook: the group is five people who know their part.
+
+## Ch 7 - The nap record
+Eden tried to keep a seventh day of not sleeping while Rowan and Felix used spoons to catch him, and Lysette wrote warrants for all of it. In the lunch line a Cinder slipped him a black card with a pressed grey flower and the words Remember Thornmere, and a man in grey watched him keep it and wrote in a count book before leaving by the east door. Felix said the Cinders had marked him. Hook: Lysette adds a line to his notebook about the man in grey, and Eden writes one word: watched.

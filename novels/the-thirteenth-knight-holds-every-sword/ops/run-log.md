@@ -138,4 +138,10 @@
 - words: 2001
 - scores: tension 2, surprise 3, emotion 3, battle_clarity -, voice 4, freshness 3
 - notes: group formed; Oris and Mora first uses; jobs as work
+- quota_note:
+
+### 2026-11-29 00:23 UTC (07:23 WIB) - tulis bab berikutnya - chapter 7 - ok
+- words: 2000
+- scores: tension 2, surprise 3, emotion 2, battle_clarity -, voice 4, freshness 4
+- notes: comic day; black card and watcher planted
 - quota_note: 

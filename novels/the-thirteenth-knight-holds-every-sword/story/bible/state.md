@@ -1,19 +1,16 @@
-# State (as of end of ch 11, Mon 16 Nov PR 112)
+# State (as of end of ch 12, Tue 17 Nov PR 112)
 
 ## Eden Wren (18)
-- Group placed third in graded field run, eleven minutes forty, all five names out. Read wall shadows and oiled joints; did not explain.
-- Saw a staff-coat man in the gallery watching Rowan and writing two lines. Recorded by Lysette: staff coat, gallery, Rowan, two lines.
+- Felix gave his middle name Perrin, ordered by his father to befriend Eden and find out what he was; stayed by choice. Eden said his own middle name is a promise to the dead and cannot be spoken. Offered bread instead; both took it as a name.
+- Felix says Perrin is a door Eden may use. Eden said he would tell Felix if he is being used when he knows.
+- Seen: fresh notch on hay-store padlock hasp; Lysette wrote it down twice-underlined.
 
 ## Lysette Hollen (18)
-- Called the turns so the group followed her, not Eden. Wrote oil, the group's joint win, and the watcher line in her book. Says Eden is getting better at telling her things before she asks.
-
-## Felix Ashgrove (18)
-- First use of **[Nera]** (dark bow, white string, grey feather at grip). His shadow panther came out of the false wall and showed the thin wall; promise gave him a sense; gauge filled in quiet and went loose on the turn. Seraphine tied a ribbon on his bow case (joke forty-two).
+- Brought two lunches. Wrote that Felix's middle name was Perrin and that a meal without a time is a story. Said Eden's "for now" was the first thing that sounded like a promise. Left the bench without looking back.
 
 ## Others
-- Rowan Tallis: protected the rear, practised giving orders, watched by staff coat.
-- Clara: green line held a construct's feet; saw Eden's wall reading.
-- Crown Aurenmark: Lance One at the top of the board, eleven minutes.
+- Seraphine: took Felix's joke card, then gave it back; joke forty-four; told Eden Lysette is in love with him.
+- Felix: two squares on the card, third line "watched"; his father writes once a month and asks if Eden eats.
 
 ## Next
-- Ch 12: Tue 17 Nov. Lunch behind stables; Felix gives middle name Perrin with a bun; Eden cannot give his; Lysette arrives with two lunches.
+- Ch 13: Thu 19 Nov. Vigil job at the Long Stair lamp-house; Veil wearing lamplighter; Lysette's [Witness] replays a black gap; pale square on her desk wall.

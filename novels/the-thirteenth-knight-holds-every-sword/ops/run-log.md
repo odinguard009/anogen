@@ -260,4 +260,10 @@
 - words: 2000
 - scores: tension 4, surprise 4, emotion 3, battle_clarity 8, voice 4, freshness 4
 - notes: chandelier shadow door; fourteen Embers; Thornmere shout heard
+- quota_note:
+
+### 2026-11-29 03:21 UTC (10:21 WIB) - tulis bab berikutnya - chapter 25 - ok
+- words: 2015
+- scores: tension 4, surprise 4, emotion 3, battle_clarity 8, voice 4, freshness 4
+- notes: Lintel first use; aura walk; Ilsabet spared; Lysette saw light
 - quota_note: 

@@ -14,11 +14,11 @@ Eden looked at his bowl. It was soup, and it was grey, and it was hot.
 
 "You asked me to stop."
 
-"I asked you to stop saying it in front of the whole room." She smiled at him, quick and bright. "You were twelve when you pulled me out of the lake. You were very serious. You told me the water was too cold and I should not be silly."
+"I asked you to stop saying it in front of the whole room." She smiled at him, quick and bright. "You were twelve, and very serious, and you told me something about the water that I have never forgotten."
 
-"It was too cold."
+"Do not."
 
-"It was," she agreed. "I still think you were rude."
+"See? You still do not want me to say it." She stabbed a piece of potato. "I still think you were rude."
 
 At the next table, Lysette put her spoon down.
 

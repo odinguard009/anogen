@@ -118,7 +118,7 @@ Seraphine looked at her for a while, then nodded slowly, as if she had decided s
 
 She left before Lysette could answer.
 
-Lysette sat with her hands flat on the table after the door closed. She could still hear Seraphine's quick steps going down the stairs. She thought about the lake, and the cold water, and a boy of twelve who had said the water was too cold, and who had come in after her anyway, without a word. She had heard that story at the next table in the spring, and had not thought about it since. She did not know why it made her angry now.
+Lysette sat with her hands flat on the table after the door closed. She could still hear Seraphine's quick steps going down the stairs. She thought about the lake, and a boy of twelve who had said something about the water that nobody would repeat. She had heard a rumour about it at the next table in the spring, and had not believed it. She did not know why it made her angry now. Outside, the bell for the evening meal rang across the yard, and she picked up her pen, and put it down again.
 
 * * *
 

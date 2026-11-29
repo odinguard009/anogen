@@ -690,4 +690,10 @@
 - words: 2247
 - scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 4, freshness 4
 - notes: parade begins; false Vigil cheered; first cart stops at third corner
+- quota_note:
+
+### 2026-11-29 07:36 UTC (14:36 WIB) - tulis bab berikutnya - chapter 87 - ok
+- words: 2137
+- scores: tension 3, surprise 4, emotion 4, battle_clarity 8, voice 4, freshness 4
+- notes: six carts emptied in banner shadows; false figure cheered; seventh cart coming
 - quota_note: 

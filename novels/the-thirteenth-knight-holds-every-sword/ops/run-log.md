@@ -284,4 +284,10 @@
 - words: 2597
 - scores: tension 2, surprise 3, emotion 3, battle_clarity -, voice 4, freshness 3
 - notes: Silverfell; Garr first use; Bertram boots; bell Seed
+- quota_note:
+
+### 2026-11-29 04:07 UTC (11:07 WIB) - tulis bab berikutnya - chapter 29 - ok
+- words: 2092
+- scores: tension 2, surprise 3, emotion 4, battle_clarity -, voice 4, freshness 4
+- notes: lake; half-truth; crown with no centre
 - quota_note: 

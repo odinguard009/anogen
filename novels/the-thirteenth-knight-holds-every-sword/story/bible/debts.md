@@ -21,3 +21,4 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] Beatrix Hollen knows about the handkerchief (who told her?) | planted: ch 10 | due: ch 14-22
 - [open] Lysette's clean-file doubt about Eden | planted: ch 10 | due: ch 20-30
 - [open] The man in the staff coat watching Rowan (touched his hat) | planted: ch 11 | due: ch 15-25
+- [open] Lysette keeps bringing Eden lunch ("Committee efficiency") | planted: ch 12 | due: ch 20-30

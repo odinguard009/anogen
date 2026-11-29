@@ -1,10 +1,11 @@
 # State (restart 2026-11-29)
 
-## Now (after ch 11, Sat 14 Nov)
-- Lance Nine placed third in the graded run. Lysette is starting to trust Eden's reading of shadows. She still announces his plans as hers.
-- Brandmeier (Lance One) mocked Eden as "Roof-rat". Okoru looked at Eden longer than before.
-- A man in a grey staff coat watched Rowan from a gallery and touched his hat. He is unknown.
-- Rowan's light, Clara's healing and Felix's trail have started to work as one group.
+## Now (after ch 12, Tue 17 Nov)
+- Eden Wren (18). He wrote the Strent report for Ysolde (five days late). He told her he had heard the tune in another house.
+- Felix Ashgrove gave his middle name Perrin (his mother's father, a sailor lost in the Grey Sea). Felix knows Eden has a middle name he cannot say.
+- Lysette Hollen brings Eden lunch: "Committee efficiency". She will not say why she cares.
+- Rowan Tallis and Clara Belmont are the circle. Rowan offered jam.
+- The man in the grey staff coat (ch 11) has not been seen again.
 
 ## Next
-- Ch 12: Mon 16 Nov. Felix tells a story about his middle name. Felix gives his middle name Perrin over "Eaten today?"
+- Ch 13: Thu 19 Nov. A quick Vigil job at the lamp-house. Lysette's Committee is called to the lamp-house the next morning. Her Witness replays ghost-light: a black gap shaped like a door. Eden watches how good she is.

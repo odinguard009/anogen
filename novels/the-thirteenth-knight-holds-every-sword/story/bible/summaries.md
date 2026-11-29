@@ -45,3 +45,7 @@ hook: reversal | open: Who told the mother about the handkerchief? | Why is Eden
 ## Ch 11 - The Graded Run
 On Saturday Lance Nine (a group of five) runs Okoru's maze in the old rooms. Lance One, led by Brandmeier, is the favourite. Lysette cannot find the way. Eden reads the pillar's lamp shadow: it points west, to the third passage. Lysette announces it as her own plan. The lamp goes out, Eden stops Felix at a shifting panel, and Clara heals Rowan's arm while Lysette and Felix break two drill figures. They finish third. Brandmeier mocks Eden. A man in a grey staff coat watches Rowan from a gallery, touches his hat, and is gone.
 hook: threat | open: Who is the man in the staff coat? | Why does he watch Rowan? | Why did Okoru look at Eden longer?
+
+## Ch 12 - Perrin
+Eden writes his overdue one-page report for Ysolde: Strent, no lamp, the lullaby, "I have heard that tune before, in another house." At lunch Rowan offers jam. Behind the old stables Felix asks why Eden never lets anyone close. Felix gives Eden bread and his middle name, Perrin, the name of a sailor who drowned in the Grey Sea. Eden says he has a middle name too but cannot give it back. Lysette arrives with two lunches: "Committee efficiency... I am not losing track of you, Wren."
+hook: reversal | open: Why does Lysette keep bringing lunch? | Who is the man in the grey coat? | What did Felix's sailor father do in the Grey Sea?

@@ -24,7 +24,7 @@ Eden could see the hostages in the middle of the floor. They were sitting in a t
 
 On a raised stage at the far end, under a huge wall hanging of a white horse, a woman sat in a high chair.
 
-She was tall and thin, and her hair was pale silver. Her left arm, from the shoulder down, was not flesh. It was a graft. It was pale and smooth, and frost-veined lines ran through it, very faint, like cracks in ice. It lay on the arm of the chair without moving.
+She was tall and thin, and her hair was pale silver. Her left arm, from the shoulder down, was not flesh. It was a graft, **[Hrak]**, the Kaldmark frost-graft. It was pale and smooth, and frost-veined lines ran through it, very faint, like cracks in ice. It lay on the arm of the chair without moving.
 
 Ilsabet Rorke. The Crown of Kaldmark. Eden had seen her name on the list in the dye-works.
 
@@ -134,7 +134,7 @@ Ilsabet looked at the gold blade at her neck, and then at the armor, and then up
 
 Her eyes went to the smoke at the back of the stage. There was a small, grey figure there, a girl of about twelve, with a red ribbon in her hair and frost on her shoes. She had a knife in her hand, and she was staring at Eden with wide, frightened eyes.
 
-"Hrak," said Ilsabet, very softly. "Hrak, put it down."
+"Go," said Ilsabet, very softly. "Put it down."
 
 The girl did not move.
 

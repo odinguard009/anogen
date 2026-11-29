@@ -20,7 +20,7 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [paid ch 12] Strent one-page report (Ysolde asked)
 - [open] Beatrix Hollen knows about the handkerchief (who told her?) | planted: ch 10 | due: ch 30-40 (extended: the mother learns more at the Seal raid)
 - [open] Lysette's clean-file doubt about Eden | planted: ch 10 | due: ch 20-30
-- [open] The man in the staff coat watching Rowan (touched his hat) | planted: ch 11 | due: ch 15-25
+- [open] The man in the staff coat watching Rowan (touched his hat) | planted: ch 11 | due: ch 30-40 (extended: the staff-coat man returns with the Seal raid)
 - [open] Lysette keeps bringing Eden lunch ("Committee efficiency") | planted: ch 12 | due: ch 20-30
 - [open] The black gap in the lamp-house ghost-light (Lysette will look for the door) | planted: ch 13 | due: ch 40-60 (reveal 140)
 - [open] Who wears the lamplighter's coat (Veil) and who gave the order | planted: ch 13 | due: ch 20-30
@@ -37,4 +37,4 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] "Escort: to be decided" on Eden's dance line (who wrote it) | planted: ch 20 | due: ch 30-40
 - [open] Who gave the wrong Ball night (man in grey staff coat with a hat-brim habit) | planted: ch 23 | due: ch 30-40
 - [open] The silver feather mark inside Eden's gauntlet (mother's mark) | planted: ch 23 | due: ch 30-45
-- [open] The Seal order to take Eden off the Ball | planted: ch 23 | due: ch 24-25
+- [paid ch 24] The Seal order to take Eden off the Ball | planted: ch 23 | due: ch 24-25

@@ -69,3 +69,5 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] The Duke asked the Seal in pencil to keep his son off every list | planted: ch 40 | due: ch 50
 - [open] The one who pours the oil (the grafted man's words; who walks the old road) | planted: ch 41 | due: ch 44-52
 - [open] The grey mark under the red-eared conscript's skin (where the grey sat) | planted: ch 41 | due: ch 44-52
+- [open] Where Eden really goes at night (Lysette asked for the roof; he said the roof) | planted: ch 42 | due: ch 44-50
+- [open] Gorrath's thirteen voices (how the trick works, who it protects) | planted: ch 42 | due: ch 44-50

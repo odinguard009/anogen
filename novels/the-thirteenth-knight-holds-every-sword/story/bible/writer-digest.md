@@ -19,7 +19,7 @@ MANA (fuel) -> AURA (body field) -> TENET (one unique power) -> CLASS/JOB (regis
 ## Armor
 - Armor exists to fight Invaders (the Hush) without the victor's side effects: Husk blood rots flesh (sealed plate, double-sealed cuffs); Stalker venom steals voice and mana (closed gorget with a tuned ring); Choir silence stops orders (bellwire sigils); Veil dust fogs memory (salt-silk filter helm, visor sealed first); Pale ground drains mana (core greaves, ward-soles).
 - Against humans knights wear light guard kit; full armor is for invaders and big moments.
-- Armor-up (Garo style, instant): one flash of colour and one hard sound; the armor covers the whole body in that beat; the corak (base colour, accent pattern, light or texture) shows at once; the Tolls are the clock; the cost lands after. Bold label **[Armor name]** at the moment it covers the body. Weapons come out of Eden's shadow, never from a case.
+- Armor-up (Garo style, instant): one flash of colour and one hard sound; the armor covers the whole body in that beat; the corak (base colour, accent pattern, light or texture) shows at once; the Tolls are the clock; the cost lands after. Bold label **[Armor name]** at the moment it covers the body. Exa and Umra come from Eden's shadow; Inead from the Vault; never a case.
 - Ward-plate (common): seals wear out; unsealed glove or cracked seam = small disasters.
 
 ## Unbind (rare awakening; not a rank)

@@ -8,7 +8,7 @@
 
 **Mana.** The planet's life-current in rock veins and wells. People hold it in a core; capacity in Bells (1-7). Each person has one Tenet (ability): a theme from their deepest conviction, deepening in Tiers (Spark, Shape, Edge, Crown, Sovereign) only when that conviction is tested. Overdraw: mana-wither. The Refusal: Elysmar's mana slowly unmakes beings not born of it.
 
-**Great Spirit.** The planet itself has a great spirit. It wants to help fight the invasion. It divided into mechanical beast-spirits, which bond with chosen knights (not all can bond). Bond gives sense, aid, and a small skill; the beast is called only when needed (spirits.md). Eden's spirit is a black mechanical horse wearing black armor matching his (Garo-style).
+**Great Spirit.** The deep mana veins hold a great spirit (public view; the link to the planet's mind is secret until ch 770). It wants to help fight the invasion. It divided into mechanical beast-spirits, which bond with chosen knights (not all can bond). Bond gives sense, aid, and a small skill; the beast is called only when needed (spirits.md). Eden's spirit is a black mechanical horse wearing black armor matching his (Garo-style).
 
 **Names.** Verandel: given, hidden middle (soul-bound, used in oaths and relic loans), house. Public form: given + house. Telling your middle name is deep trust. A Veil cannot speak its victim's middle name.
 
@@ -35,4 +35,4 @@
 - **Aura.** The will made visible. Aura stops ordinary bullets and blades and is tiring; a fast light shot slides off it, a slow heavy slug gets through (Rill).
 - **Spirit beasts.** Every spirit beast is a mechanical magical animal, never human-shaped and with no centaur mode. Eden's [Corvine] has a mount form and an armor layer only. A knight calls it only when needed; it may come alone, with the armor, or in a combined form. Its uses are mount, armor layer, or transform (vehicle or weapon). The fight style belongs to the knight. Canon spirits and their modes are in spirits.md.
 - **Forms (the awakening, bankai-like).** A Form is the rare peak state called Unbind on the page: the Tenet's one limit breaks for one to five minutes, bells ring, and the person is hollow for one to three days afterward (power-system.md section 14). Arc 1 shows only Seeds and Warrants of it.
-- **Storage of gear.** Every user keeps gear their own way (gear.md): Eden's gear lives in his void shadow; Felix's rifle rides inside his panther's shadow; Seraphine's gun lives in a red hatbox.
+- **Storage of gear.** Four categories: the Void (Eden's Door), the Vault (Gate), the Stillwater (spirit beasts), and the user's own Tenet or plain physical storage (summoning-logic.md). Every user keeps gear their own way (gear.md): Eden's gear lives in his void shadow; Felix's rifle rides inside his panther's shadow; Seraphine's gun lives in a red hatbox.

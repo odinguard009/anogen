@@ -29,3 +29,8 @@ Full ladder with plants and misdirection: twists-1.md, twists-2.md. Near-term se
 - Valerius knows Eden is hiding and has known for a year (ch 17: "My father knows who you are. So do I."). He saw the lance stop a finger from his knee.
 - Lysette saw the shield (the Exa tall shield) open in the kitchen blast; she wrote "luck" (ch 19). She does not know the trick.
 - Okoru saw the Latch and the lance tip; he suspects, says "Keep the lance tip where you put it" (ch 17).
+
+## Where gear and spirits come from: three layers (summoning-logic.md)
+- Public: Raiments and relics come from "the Vault"; spirits come from the deep mana veins.
+- Eden believes: the Door and the Gate are a rare twin-Tenet of Argentine blood (powers.md); relics answer him because he learned their names in the dream Vault; spirit beasts are beasts of the deep veins.
+- True: the Void is the Emperor's boundary (ch 340, 425); the Gate is Sepiroth's (ch 425); the Stillwater is inside the living planet, Aiwa's body (ch 770). Never show the true layer in arc 2.

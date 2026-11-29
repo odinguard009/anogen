@@ -2,7 +2,7 @@
 
 Rule 1 (one detail and corak): every named weapon and armor belongs to one user and has ONE visible detail that belongs to that user alone, plus the CORAK (armor.md): base colour or material, one accent pattern, one light or texture. First use: one plain "what you see" sentence during the action, then the name in brackets, then the plain phrase after.
 
-Rule 2 (storage belongs to the user): every user keeps their gear in a way that fits who they are. No two users store gear the same way. The storage is shown on the page the first time the gear comes out, and does not change unless the chapter shows why.
+Rule 2 (storage belongs to the user; four categories in summoning-logic.md: Void, Vault, Stillwater, Tenet or physical): every user keeps their gear in a way that fits who they are. No two users store gear the same way. The storage is shown on the page the first time the gear comes out, and does not change unless the chapter shows why.
 
 Rule 3 (modern setting, 1990s feel):
 
@@ -12,19 +12,14 @@ Shape canon: **[Exa]** opens into a TALL black shield, not a round one. **[Thess
 
 ## Eden
 
-| Gear | Corak and one visible detail | Storage (how it comes and goes) | How it is used | Limit / cost | Plain phrase after first use | First on page |
-|---|---|---|---|---|---|---|
-| **[Exa]** | Dull grey iron ring with a thin gold line round its rim; shield face black with a faint gold grain; tall, point above the top edge | Lives in Eden's shadow. He calls it with one word and it rises out of the dark; it sinks back the same way. It is a manifestation of his void power, not a thing he carries | Tap the ring to open or close; the ring catches a blade; held overhead for [Lintel] | Grip and aura only; slow heavy blows push him back; opening takes one beat | "the tall shield" | ch 3 |
-| **[Inead]** | A swarm of bright gold motes that turns and shines in the dark, the brightest thing on the field against his black armor; plain grey grip | Lives in his shadow. It comes up in one beat with one clear note and goes back the same way | One cut; the light makes a Veil's face show its grey body | Needs some light; small ache behind the eyes; light shows Eden too | "the gold sword" | ch 3 |
-| **[Umra]** | Black plate with a faint gold line along every seam and the helm edge; narrow helm slit; white thread where a face should be | Lives in his shadow. Armor applies at once (armor.md), and the plates go back into the shadow the same way | Full armor, Garo-style; the Tolls are the clock | Frost; anyone who sees it knows the Thirteenth Vigil | "the black plates" | ch 3 |
-| **[Aster]** | Silver line at every joint on black plate; a mother's mark inside the helm | A Raiment kept in a house vault, never in the shadow; it can only be lent | Anti-invader Raiment; a rare loan | Seven Tolls; silence after use | "the silver-lined armor" | later arc |
+Realms (summoning-logic.md): Exa and Umra come from the Void behind his shadow (Door gear). Inead comes from the Vault through the Gate, as a line of gold light beside his hand. Aster is a Vault Raiment.
 
-**Eden's look and aura, at first use (plain words, owner order 2026-11-29):**
-- **[Umra]**: the gold seams flash once as the plates cover him, the air goes still, and the gold lines glow faintly in the dark like wire. Lamps lean a little toward him for one breath.
-- **[Exa]**: when it opens, a thin gold ring spins round the iron rim, and the shadow under the shield goes darker than the rest of the floor.
-- **[Inead]**: the gold motes turn round the blade in a slow ring, the air hums, and the light turns a Veil's face to glass.
-- **[Corvine]** (see spirits.md): its eyes light gold, its hoofprints stay as dark marks for one breath, and its armor layer folds over Eden's back with a sound like a bell.
-- **Eden in a fight**: the lamps dim a little around him. His black plate takes the light and gives back only the gold lines. Nobody mistakes him for a boy on a roof.
+| Gear | Corak and one visible detail | Where it comes from and how it goes back | How it is used | Limit / cost | Plain phrase after first use | First on page |
+|---|---|---|---|---|---|---|
+| **[Exa]** | Dull grey iron ring with a thin gold line round its rim; shield face black with a faint gold grain; tall, point above the top edge | The Void. Eden speaks its name in his shadow and it rises out of the dark; it sinks back the same way | Tap the ring to open or close; the ring catches a blade; held overhead for [Lintel] | Grip and aura only; slow heavy blows push him back; opening takes one beat | "the tall shield" | ch 3 |
+| **[Inead]** | A line of gold light beside his hand that opens into a blade of swarming gold motes; plain grey grip; brightest thing on the field against his black armor | The Vault, through the Gate. Its will answers him; it can refuse. It goes back into the Vault | One cut; the light makes a Veil's face show its grey body | Needs some light; small ache behind the eyes; light shows Eden too | "the gold sword" | ch 3 |
+| **[Umra]** | Black plate with a faint gold line along every seam and the helm edge; narrow helm slit; white thread where a face should be | The Void, Door gear. Speaks its name in his shadow; plates go back into the shadow the same way | Full armor, Garo-style; applies in one beat | Mana per minute and Frost (no Tolls: Umra is Door gear) | "the black plates" | ch 3 |
+| **[Aster]** | Silver line at every joint on black plate; a Vault mark inside the helm | The Vault. A Raiment: called by the Gate with Tolls; never in the shadow; it can only be lent | Anti-invader Raiment; a rare loan | Tolls; the seventh keeps the wearer; silence after use | "the silver-lined armor" | later arc |
 
 ## The circle (owner order 2026-11-29: each user's gear has its own storage and its own corak)
 

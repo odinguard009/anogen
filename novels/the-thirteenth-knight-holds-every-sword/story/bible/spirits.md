@@ -2,7 +2,7 @@
 
 ## The great spirit and the beasts
 
-**Great Spirit of Elysmar.** The planet itself has a great spirit. It wants to help end the invasion. It divided itself into mechanical beast-spirits, and each one bonds with a chosen knight (not all can bond). Bond requires conviction + mana depth (usually Bells 3+).
+**Great Spirit of Elysmar.** The deep mana veins hold a great spirit (public and Eden's view; its link to the planet's mind is secret until ch 770, mother.md). It wants to help end the invasion. It divided itself into mechanical beast-spirits, and each one bonds with a chosen knight (not all can bond). Bond requires conviction + mana depth (usually Bells 3+).
 
 **Every spirit beast is MECHANICAL and MAGICAL, and is an ANIMAL.** It is never human-shaped, and no mode of it is human-shaped. It has a plain animal body built from magical machinery: plate, joints, cables, a glowing core in the chest, and eyes of light. Its nature is shown in its name and its movement, not in speech.
 
@@ -25,7 +25,7 @@
 ## The contract (owner order 2026-11-29)
 
 A bond is a promise between a knight and one fragment of the great spirit. It is not a spell, not a level, and not a servant that obeys every order. Four plain terms, stated once at first use, never as a list in narration:
-- **What the knight gives:** one honest memory of a place, freely given and spoken aloud.
+- **What the knight gives:** one honest memory of a place, given once, at bonding, and spoken aloud.
 - **What the spirit gives:** one sense the knight did not have (a path heard, a light seen in the dark, a wound felt at a distance), plus a small aid in a fight.
 - **What breaks it:** the knight lies about the memory, or uses the gift to hurt an innocent person. The bond goes quiet; the beast does not attack.
 - **What it costs:** when the knight breaks it, the memory is gone for good. A kept bond costs nothing but attention.
@@ -45,9 +45,12 @@ A bond is a promise between a knight and one fragment of the great spirit. It is
 - **Ysolde Lisle: [Sensu]**, silver mechanical crane. Mode 1: sits on her desk; carries the card case. Mode 2: a paper-thin glider for the palace roofs. Mode 3: a card-thrower (the cards [Nyn] fly out in a line). Sense: a name read from far away. Aid: Star Reader reading.
 - **Ishani of Saravant: [Thalin]**, purple mechanical serpent. Mode 1: coils round her arm and wrist when still. Mode 2: a coiling sled for the sleepless nights. Mode 3: scale-layer armor over her shoulders. Sense: a dream heard across a camp. Aid: Summoner circle.
 
+## Where spirits rest: the Stillwater
+Spirit beasts rest in the Stillwater between calls (summoning-logic.md). A bonded knight calls one by speaking the bond word or touching the bond mark; a rift of light or shadow opens in a circle, and the beast steps through. The memory was paid once, at bonding. The beast stays while the bond holds mana, and goes back when the knight stops the call.
+
 ## Origin plot
 
-Reveal: the great spirit is the planet; the beasts are its fragments; they want to help fight the invasion. Ties to the mother and Aiwa secret later (mother.md). Bonds are introduced in arc 1 (Okoru's brass mark, Felix's panther) and grow through arcs 2 to 18. Mechanical nature is shown early, so the reveal of the great spirit feels earned.
+Reveal: the beasts are fragments of a spirit that is the planet's mind. Public and Eden: beasts of the deep veins. True link revealed at ch 770 (mother.md). Bonds are introduced in arc 1 (Okoru's brass mark, Felix's panther) and grow through arcs 2 to 18. Mechanical nature is shown early, so the reveal of the great spirit feels earned.
 
 ## Canon check (owner order 2026-11-29)
 

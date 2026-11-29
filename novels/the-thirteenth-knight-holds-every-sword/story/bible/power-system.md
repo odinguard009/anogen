@@ -96,7 +96,7 @@ Spells are learned mana patterns: a hand shape or drawn sign, a word, and mana. 
 A Choir's silence stops spoken words; hand-sign spells still work, slowly.
 
 ## 5. Gear and god powers (outside the stack)
-- Relics: holy weapons with a will, from the Vault. Holding one drains mana each second. A borrower taps the ring three times and answers with their middle name. "Knock" stays only inside the label [Knock and Answer] or when a character quotes the relic's old wording.
+- Relics: holy weapons with a will, from the Vault. Holding one drains mana each second (no Tolls). A borrower taps the ring three times and answers with their middle name. "Knock" stays only inside the label [Knock and Answer] or when a character quotes the relic's old wording.
 - Raiments: holy armor. Seven Tolls; the seventh Keeps the wearer forever (armor.md).
 - Ward-plate: order-issued plate with built-in wards. No Tolls, just weight.
 - God powers: Melsche Door, Sepiroth Gate, Valkyrie arts, Throne powers. They sit where a Tenet would sit but are not Tenets. They have their own prices.
@@ -133,7 +133,8 @@ Who wins is never settled by this list. A small tank used well beats a big tank 
 | Inead (sword) | relic via the Gate | hand-and-a-half sword of gold light made solid (owner order 2026-11-25), plain grey grip; gives off a plain gold light and rings softly when drawn, the loud opposite of Eden's black armor; makes light honest: illusions fail, Veils show grey | needs some light; cheap to hold, but still a small drain |
 | Sepiroth Gate | god power, Valkyrie birthright | summons ANY weapon or relic stored in the Sepiroth Vault (section 15); lends them by middle name | drain per second per relic; fever, nosebleed when overdrawn |
 | Raiments and Tolls | gear | holy armor, each with one power | Tolls add weight; seventh Toll Keeps (Eden: the Emperor surfaces) |
-| Umra / Aster | Door gear (Aster: Liora's work) | black plate rising from his shadow, silent | Frost; reads as Thirteenth Vigil to anyone who sees |
+| Umra | Door gear (the Void) | black plate rising from his shadow, silent, gold seams that flash once | mana per minute and Frost; reads as Thirteenth Vigil to anyone who sees |
+| Aster | Vault Raiment (Tolls; seventh keeps the wearer) | silver line at every joint, covers the body in one beat | Tolls; reads as Thirteenth Vigil to anyone who sees |
 | Ten Pillars | Door summons | each has own aura, skills and voice | drain per minute; big shadow for big summons; never kill humans |
 | Witness (Lysette) | Tenet | replays a place's last minutes as ghost-light | still place, time; headache at half a minute, nosebleed at five |
 | Dawnbreak (Rowan) | Tenet | gold light that burns Hushborn and throws hard shadows | drains warmth; makes him easy to see |
@@ -319,7 +320,7 @@ Rules: at most ONE new legion move per fight; first use gets a plain "what you s
 | Hierarch themes | each has one (burn, rust, fear...) | handled by the matching Raiment or ward-charge |
 - A knight in plain clothes who wins a fight with a Husk can still die in three days. This is why every knight owns ward-plate, why armor shortages are politics (tech.md: ward-plate is mana engineering, and the Hush follows big mana machines), and why Raiments matter.
 - Against HUMANS knights wear light guard kit. Full armor is for invaders and for show (aura moments). That keeps armor-ups special.
-**Armor-up (owner order 2026-11-29: instant, Garo-style; applies to every Raiment and to Eden's armor).** 1. The call: the name of the armor, spoken or thought. 2. The sign: one flash of its colour and one hard sound; the shadow at his feet deepens for one beat. 3. The armor covers the whole body in that same beat. No plate-by-plate sequence, no order of closing. 4. The corak shows at once: base colour, one gold or other accent pattern, one light or texture (armor.md). 5. The clock: the Tolls are the time limit (calm: one toll in ten minutes; hard fight: one a minute; the seventh Keeps the wearer). 6. The cost lands afterwards.
+**Armor-up (owner order 2026-11-29: instant, Garo-style; applies to every Raiment and to Eden's armor).** 1. The call: the name of the armor, spoken or thought. 2. The sign: one flash of its colour and one hard sound; the shadow at his feet deepens for one beat. 3. The armor covers the whole body in that same beat. No plate-by-plate sequence, no order of closing. 4. The corak shows at once: base colour, one gold or other accent pattern, one light or texture (armor.md). 5. The clock: Raiments (Aster, Rhael) use Tolls (calm: one toll in ten minutes; hard fight: one a minute; the seventh Keeps the wearer). Door gear (Umra) uses mana per minute and Frost. 6. The cost lands afterwards.
 - Armor-up is a bold label moment: **[Armor name]** at the moment it covers the body (1-2 per chapter at most, with the other labelled attacks).
 - Eden's own armor: Umra (soldier plate drawn from his shadow, silent, costs the Frost) and Aster (his mother's work) are his anti-invader plate; Inead and Exa are his weapons; the army fights beside him.
 - Ward-plate is the common tier (every knight): its seals wear out; each fight against invaders spends seal-charge; an armorer re-seals it. Plot use: an unsealed glove, a cracked seam, a stolen helm filter are the small disasters that make invaders frightening.

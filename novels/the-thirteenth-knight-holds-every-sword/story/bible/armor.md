@@ -8,7 +8,7 @@
 
 **Per-class armor.** See tech.md for each job's armor set and weapon. Distinctive named gear and the one visible detail that belongs to each user are in `gear.md` (owner order 2026-11-29). Every armor and weapon gets that one detail at first use, then a plain phrase.
 
-**Summoning from the shadow
+**Summoning (summoning-logic.md; owner order 2026-11-29).** Exa and Umra (Door gear) come up out of Eden's shadow in one beat. Inead (a Vault relic) opens as a line of gold light beside his hand. Aster (a Vault Raiment) is called by the Gate. Weapons and armor never come from a case, sling, box or bag.
 
 **Look and aura (owner order 2026-11-29).** Every armor, weapon, spirit beast, technique, ability and Unbind must look cool and carry AURA: a visible presence that others can see or feel. Aura is a faint light, a shimmer in the air, a hum, a cold pressure, a shadow that bends, a line of gold. Show the aura once at first use (1-2 plain sentences, what the eye sees and what the body feels) and keep a short sign of it every time after. Use simple English words: bright, dark, cold, gold line, flash, hum. Never cute, never clumsy. Eden's gear comes first: sharp, quiet, deadly, and beautiful in its black and gold. (owner order 2026-11-29).** Eden's weapons and armor are manifestations of his void power. They are not carried in cases, slings or bags. **[Exa]**, **[Inead]** and **[Umra]** come out of his shadow when called, in one beat, and return into it the same way. A chapter never shows a case, sling, box or bag for them.
 
@@ -16,7 +16,7 @@
 
 **Spirit layer (spirits.md).** A bonded knight may call the spirit beast to fold over the body as an extra armor layer (spirit mode 2). The layer is put on in one beat, like the armor, and carries the spirit's own corak. The spirit is called only when needed; it is not always there.
 
-**Raiment.** Special named armor sets (Umra, Aster, etc.) are rare; public use only when canon allows. Each has a unique look and cost (Frost, Tolls).
+**Raiment.** Vault armor sets (Aster, Rhael and others) are rare; public use only when canon allows. Each has a unique look and cost (Tolls; the seventh keeps the wearer). Door armor (Umra) is NOT a Raiment: its cost is mana per minute and Frost (summoning-logic.md).
 
 **Frost and Tolls.** After armor use: cold, Frost (mana drain), Tolls (heavy joints). Never numbers; describe as weight and cold.
 

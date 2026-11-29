@@ -16,7 +16,7 @@ A story that is **very easy and fast to read** (A1-A2 English; B1 is already too
 8. Open a scene with the situation in 1-2 sentences, then act. End a chapter on an action, an object or a line of dialogue.
 9. Named powers, weapons and jobs: **[Name]** in bold brackets, in narration and in speech. First use: 2-4 plain sentences of what the reader SEES.
 10. 2000-2500 words, no padding. No sex, no ecchi, no harem.
-11. Look and gear (owner order 2026-11-29): armor applies in one beat; every armor, weapon, spirit, technique and Unbind shows its look and aura once at first use in simple words; Eden's gear comes out of his shadow; Void Knights wear black armor always and are souls, not living people. Details: style-pack.md section 9.
+11. Look and gear (owner order 2026-11-29): armor applies in one beat; every armor, weapon, spirit, technique and Unbind shows its look and aura once at first use in simple words; Exa and Umra come out of Eden's shadow, Inead comes from the Vault (summoning-logic.md); Void Knights wear black armor always and are souls, not living people. Details: style-pack.md section 9.
 
 ## Before and after (same moment)
 BAD (long, flat, cut): `The yard was quiet at the. first bell and the cook. read the numbers because a cook who had fed forty students was trusted with the tally,.`

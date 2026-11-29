@@ -58,3 +58,9 @@ Ch 97 | date: Sat 20 June | goal: the task force's first list | conflict: Lysett
 Ch 98 | date: Sun 21 June | goal: the Volkhovar ledger goes to the king | conflict: a minister says the money proves a foreign hand; Halberg says it proves a war | payoff: Ysolde files both readings in different piles | hook: Eden is asked to guard the Concord delegation | htype: reversal | pov: eden | type: calm
 Ch 99 | date: Mon 22 to Tue 23 June | goal: the term closes | conflict: Rowan and Clara settle what they did not settle in March; Seraphine sees Eden look at Lysette once more | payoff: Felix keeps the relic and says nothing about the light | hook: Ysolde puts an unopened letter in an envelope addressed to Eden | htype: question | pov: eden | type: emotional
 Ch 100 | date: Wed 24 to Fri 26 June | goal: arc close. Count what the arc cost | conflict: the Vigil is blamed, the Seal is armed, and Lysette is on the task force | payoff: the stones are gone, the parade is saved, and nobody of the circle is lost | hook: the Concord sits at Solmarch and someone knows his mother's name | htype: reveal | pov: eden | type: emotional
+
+## Owner addition 2026-11-29: where the summoning logic lands (public and Eden layers only; see bible/summoning-logic.md)
+- Ch 57 (Resonance Bell assessment): one public line from a teacher: the holy weapons went into the Vault on the Night the Relics Vanished, and a few still answer a named borrower. Nothing more.
+- Ch 70 (Doorstep, first use): Eden opens a black gap in the threshold's shadow. The reader learns the door is his own shadow, not something bought.
+- Ch 88 (parade roof): the first RAIMENT loan, Rhael. Felix taps the ring three times and answers with his own middle name, low, to the armor alone (no crowd hears it). The Tolls clock is shown. Thessa is not used here (Thessa was lent in ch 47).
+- Ch 60 or 66: optional single Corvine call from Stillwater only if a beat needs it; log it in decisions.md.

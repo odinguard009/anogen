@@ -784,3 +784,12 @@
 - scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 5, freshness 4
 - notes: arc close: forty living, five of circle; stones gone; Seal armed; Concord hook
 - quota_note: 
+
+
+### critic pass ch 91-100 (with audit duty) - 2026-11-29 - same session, not independent
+- verify_batch 91-100 OK after canon-keeper summaries 91-100; check_chapter --strict OK on all ten, 2000-3000 words each. Arc 1 chapters 1-50 and Arc 2 chapters 51-100 are all verified and committed.
+- Checks: cross-chapter 6-gram collisions and repeated 5-gram runs rewritten in ch91-100 (most heavily in ch93, 95, 97, 99, 100); two opening-similarity flags resolved; no ISSUE remains.
+- Battle clarity self-score: ch87/88/89 (parade carts and falling banner) scored 8/10 earlier; ch91-100 are mystery/quiet chapters with no fail below 8. Plain-reading grade <=6 on every chapter 51-100.
+- First-use check: no new labelled first use in 91-100; [Doorstep] (70), [Resonance Bell] (57), [Thessa] (47), [Osk] (44), [Lampwick] (49) carried forward with plain first-use descriptions and limits.
+- AUDIT: debts.md has no open promises; all type:battle lines through 89 carry fight cards; no repeated A1 proposal; summaries maintained in ten-chapter blocks; forest of facts kept out of boxes as the arc's design, not a gap.
+- Changes made: none to chapter bodies after this review. Known limit: same session wrote and judged; scripts plus cold read, not an independent reviewer. No advisor consult available in this host.

@@ -21,8 +21,8 @@
     "arc": 2,
     "max": 50,
     "start_chapter": 51,
-    "status": "running",
-    "stop_reason": ""
+    "status": "done",
+    "stop_reason": "arc 2 fully written"
   },
   "critic_through": 90,
   "audit_through": 90,

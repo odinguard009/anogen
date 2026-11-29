@@ -185,3 +185,33 @@ Ysolde leaves a blank form face up between two piles and gives no advice; the ki
 
 ## Ch 85 - The garden
 Lysette POV. In the garden she tells Rowan that Clara has shielded him from attention; he says he would rather be liked by a crowd than hidden from one and goes to the west gate with his shield. She keeps the name that belongs in the empty box and decides to carry the empty page into the hearing. Felix crosses out the word garden on a card. Hook: the apple tree holds four breaths of a thing neither says again.
+
+## Ch 96 - One more
+Kell pays the fine smiling and says he wants one more boys like the one who refused his offer; a second number sits under the first in his ledger. A letter from Solmarch asks Eden to be in the hall when the first Volkhovar delegate arrives. Hook: a boy at rank eight named for a room he has no seat in.
+
+## Ch 97 - The first list
+Lysette writes none in the box for names on the task force's first list and leaves the other boxes empty; her mother does not ask her to move the book off the form. The grey cards thanking the Thirteenth go into the file marked other under a slip. Okoru drills silence for a hall with thirteen nations; Vesk warns that a Veil can wear a face the delegates cannot read. Hook: two papers in a pile and no name in a box.
+
+## Ch 98 - Two readings
+Ysolde reads one line of foreign money to the council; a minister calls it a foreign hand and Halberg calls it proof the city needs an army. She copies the line into two piles that go to two offices without ever joining them. A slip naming Eden for Solmarch goes to the king's desk. Hook: a boy asked to be in a hall by a letter he has told nobody about.
+
+## Ch 99 - The letter in the envelope
+Term closes with forty living and the rank board still at eight. Rowan says one true thing to Clara about physicians who cannot write grey; Seraphine looks at Eden for four breaths and leaves with no number on her card; Felix keeps a number without a joke. Hook: the letter from Solmarch stays in Eden's coat and the account stays open.
+
+## Ch 100 - The count at the end
+The cook counts forty with nobody missing and the board stays at eight. The city blames and thanks the Thirteenth in the same week; the Seal holds emergency powers and Lysette sits on the task force. Kell is fined and free; the stones are gone from the street and the grafts are known to be Hush flesh. Hook: the Concord sits at Solmarch in the autumn, an envelope waits in a safe, and someone who knew Liora will say her son's name in a room of thirteen.
+
+## Ch 91 - What was under the skin
+A physician cuts a dead Ember's arm and finds grey flesh with a vein that moves in a lantern's light, not metal and not string. Vesk names it Hush flesh paid for with a promise; Lysette writes unknown in her book and underlines the number four; the physician leaves his box empty and calls it the only honest thing he has written. Hook: a body kept unburied so someone can look twice.
+
+## Ch 92 - The foreign hand
+Ysolde lays the Iron Faction and Compact ledgers touching on the council table without naming either house; Halberg reads the foreign money as proof for a war budget, a minister as contracts for friends. The king asks for the second envelope twice and gets the word yes in a secretary's voice. The books go back on the desk touching at a corner. Hook: thirteen nations will sit at Solmarch in the autumn.
+
+## Ch 93 - The name in the paper
+Two papers from one press say the Thirteenth saved the parade and caused the fear, with the same lamp-stone advertisement on the back. Eden keeps them under his books and stays at rank eight. Lysette records the turned sentence and the Seal chief writes a number on the emergency form where a name would not fit. Hook: the public blames a name nobody has asked him about.
+
+## Ch 94 - The powers
+The Seal's emergency powers are signed with thirty-one words and a four-word penalty; Lysette is named to the task force in a box for relationship. The Concord at Solmarch is announced. Eden counts the words in the letter and keeps the numbers apart. Hook: a girl on the task force and a boy at rank eight named for the same autumn.
+
+## Ch 95 - The yes
+Lysette writes yes in the small box and leaves the larger box empty; her mother takes the envelope without asking what is under the book. She decides to tell the task force what she saw and not whose it was and carries the empty page toward the autumn. Hook: a name kept out of every box by two people in the same hall.

@@ -5,3 +5,6 @@ Eden slept through Spell Grammar on the Old Observatory roof garden. His war dre
 
 ## Ch 2 - A spare timetable
 Lysette Hollen brought Eden a spare timetable and a honey bun before dawn. In spell class he answered Brandmeier in six correct words and made the room dislike him. Okoru named his class and job and corrected his grip, and Eden showed a gauge as a tight chest that went loose. Felix said Lysette kept the torn attendance slips. Valerius met him on the stair and said his father knew Eden's name. Hook: Lysette writes "Why does Valerius know him?"
+
+## Ch 3 - The call list
+Eden read the exchange call list in Bell Lane: eight names crossed out, Rowan Tallis circled. With Vesk watching the corridor, he entered the closed switchroom and ended the Veil wearing the night supervisor. He opened a black opening in the floor, called [Umra], turned [Exa] into a tall shield, and used [Inead] in the one breath when the Veil's eyes went grey. One black soldier stood in the doorway and killed nobody. Vesk heard three tones and a faint fourth. Hook: Ysolde's Form 13-B note and the circled name go with Eden.

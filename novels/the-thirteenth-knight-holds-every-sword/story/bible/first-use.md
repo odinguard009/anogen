@@ -72,6 +72,15 @@ Add one line per first use as each chapter is written: `name | owner | first on 
 
 - Resonance Bell assessment on page | arc 2 (yearly assessment)
 
+## Written first uses (new draft, 2026-11-29)
+
+- **[Door]** | Eden | ch 3 | yes (two taps on a shadow edge, black opening in the floor, cables' shadows pushed in) | yes (needs light on one side and shade on the other)
+- **[Umra]** | Eden | ch 3 | yes (boots, greaves, thighs, chest, shoulders, gauntlets, helm last with one bell note; narrow slit, white thread) | yes (cold, heavy joints, Frost after)
+- **[Exa]** | Eden | ch 3 | yes (matte black lance, iron ring; opens sideways into a TALL flat shield with ring on front, point above top) | yes (only as strong as grip and aura)
+- **[Inead]** | Eden | ch 3 | yes (gold light made solid, plain grey grip, one clear note, honest light shows grey body; eyes go grey one breath) | yes (small drain; light shows Eden too)
+- One black soldier | Eden | ch 3 | yes (dark plate, white thread where a face should be, no sound, stands in doorway) | yes (never kills humans; returns to shadow)
+- Veil tells | Veil | ch 3 | yes (four voices one mouth, mouth a beat late, shadow lifts in ribbons, eyes grey one breath in gold light, dies to grey dust) | n/a
+
 ## Planned first uses added 2026-11-29 (owner order)
 
 - Class and job in plain words, then job gauge | ch 2, 4, 6, 11, 31 | yes (one body-feeling sentence each, see additions-2026-11-29.md point 2) | yes (not a level or number)

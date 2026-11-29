@@ -1,24 +1,24 @@
-# State (as of end of ch 2, Tue 3 Nov PR 112)
+# State (as of end of ch 3, Tue 3 Nov PR 112, 11:15)
 
 ## Time and place
-- Tue 3 Nov. Hallowcrest: dorm, spell class, arms room, top stair.
+- Tue 3 Nov night. Solmarch Central Telephone Exchange, Bell Lane. Switchboard room, east stair.
 
 ## Eden Wren (18)
-- Rank 8. Has the spare Monday timetable in his coat and the black card with a broken crown.
-- Dream: Tutor's board with one unreadable word; Dragon complaining about rent; locked door with a silver hairpin in the keyhole.
-- Brandmeier asked for a ward with no subject; Eden gave six correct words and the room turned against him.
-- Class and job named by Okoru: **[Knight]**, **[Black Lancer]**. Gauge shown as a tight chest that goes loose when the move is spent.
-- Gave a plain answer to Valerius: "I am on a timetable." Valerius warned there will be no third ask.
+- First Thirteenth Vigil job of the new draft: ended the Veil in the switchroom with no witness.
+- Used **[Door]**, **[Umra]**, **[Exa]** tall shield, **[Inead]**, and one black soldier. Caller list and Ysolde's Form 13-B note taken.
+- Frost reached his fingers. Helm slit, white thread, narrow line of light.
+- Call list: eight crossed out, Rowan Tallis circled. Note demands Form 13-B before first bell.
+- Vesk: three tones and a faint fourth; the Dragon may have answered.
 
-## Lysette Hollen (18)
-- Brought breakfast and a spare timetable. Wrote Eden's missed meals in her book. Told him "Thank you" was reported, not felt.
-- Keeps torn pink slips in a joke box via Seraphine. Wrote "Why does Valerius know him?"
+## Vesk
+- Scout Pillar. Grey coat, lamp-yellow eyes. Told Eden the grey-eye tell and the middle-name test. Warned that public panic and the Ashen Crowns are why Veils stay secret.
 
-## Others
-- Rowan: made a lantern that lit four seconds; wants Clara to wear a paper crown.
-- Felix: asked "Eaten today?"; said Lysette keeps the torn slips.
-- Valerius: Crown Prince, sword with square guard, father knows Eden's name.
-- Okoru: saw Eden's hold and said nobody teaches it in year five. Bear-claw lines on his iron gauntlet.
+## Veil (dead)
+- Wore night supervisor. Four voices, one mouth a beat late. Eyes grey for one breath in Inead's light. Died to grey dust saying "You smell like the bottom of the world."
+- Supervisor's middle name unknown.
+
+## Plants
+- Circled Rowan Tallis on the call list. Faint fourth tone. "Your mother sang that to you too." Supervisor's family unknown.
 
 ## Next
-- Ch 3, Tue 3 Nov night: first silent Vigil job at the Solmarch telephone exchange. Umra armor-up; **[Exa]** tall shield; **[Inead]**; first Door; Veil with grey eyes; Vesk.
+- Ch 4: Wed 4 Nov. Lunch and arms class; **[Rill]** two short guns; Okoru's bear mark; gauge by body.

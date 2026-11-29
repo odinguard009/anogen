@@ -1,10 +1,10 @@
-# State (after ch 75, Thu 23 Apr, Eden POV)
+# State (after ch 76, Wed 29 Apr, Eden POV)
 
 ## Now
-- Hald: a sniper with a blued long rifle and a grey feather on the bolt. He works from roofs, shoots for pay, has no rolls entry. He has shot four good men this spring (porter's count). The Seal gave him a warrant to stay on the roofs.
-- The barge bound for Solmarch: black hull, grey tarp, name in white. Cargo: banners, lamps, stone for the palace fountain, and twelve blank-labelled crates. Under the tarp "One more."
-- Felix counts: Hald three shots (oil barrel, a horse). Four roofs in total.
-- Lysette's list has the barge. She said nothing aloud about "One more".
+- The barge has left with twelve crates; one holds a long, thin, folded banner in a false bottom (Felix felt it). The stones sweat grey in heat; the wood warps where they touch.
+- The man on the bow: clean collar, oil-slicked hair, brass rule, a brass lantern pin. Pim says he smells of cold iron and wet ash, a Veil or wearing one. He made a host's gesture to Eden on the roof.
+- Lysette wrote "THE BANNER IS THE ROUTE." She plans to find whose banner it is tomorrow.
+- Pim's palm burned when he touched a crate; it is healing grey at the edges.
 
 ## Next
-- Ch 76 (Fri 24 to Wed 29 Apr): trace the barge. A Veil among the dockers; the stones sweat grey in the heat; the barge leaves at night. Eden counts twelve crates and one false bottom. Hook: the barge carries a parade banner.
+- Ch 77 (Thu 30 Apr to Fri 8 May): a quiet term week. Seraphine practises her swap on teachers' hats; the drills are dull and useful; the swap works twice in a row; Eden thinks of a hall with many doors. Hook: a stone in the school cellar cracks.

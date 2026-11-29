@@ -29,8 +29,10 @@ SECTIONS = ("State", "Debts (open promises)", "Secrets")
 
 def run(root, script, *args):
     env = dict(os.environ, ANOGEN_ROOT=str(root))
-    r = subprocess.run([sys.executable, str(TOOLS / script), *args], capture_output=True, text=True, env=env, cwd=root)
-    return r.returncode, r.stdout, r.stderr
+    r = subprocess.run([sys.executable, str(TOOLS / script), *args], capture_output=True, env=env, cwd=root)
+    def dec(b):
+        return b.decode("utf-8", "replace").replace("\r\n", "\n").replace("\r", "\n")
+    return r.returncode, dec(r.stdout), dec(r.stderr)
 
 
 TOP = r"(?:Engine state|Precheck:|Idea inbox|Epigraph|Outline for|Pacing|Retrieved memory|State|Debts|Secrets|Last summaries|End of previous chapter|Premise|Characters)"
@@ -60,7 +62,15 @@ def main():
     try:
         for n in CHAPTERS:
             for name in ("state", "debts", "secrets"):
-                shutil.copy(fx / "memory" / f"pack{n}" / f"{name}.md", root / "story/bible" / f"{name}.md")
+                src = fx / "memory" / f"pack{n}" / f"{name}.md"
+                # fixture snapshots use CRLF; normalize so make_diff and the captured
+                # pack (universal newlines) use the same line numbers
+                norm = src.read_text(encoding="utf-8").replace("\r\n", "\n").replace("\r", "\n")
+                (root / "story/bible" / f"{name}.md").write_text(norm, encoding="utf-8", newline="\n")
+            # Snapshot the cache BEFORE pack B overwrites it: the diff is made
+            # against the previous chapter's delivered sections.
+            prior_cache = (json.loads((root / "ops/ctx-cache.json").read_text(encoding="utf-8"))
+                           if n > FIRST and (root / "ops/ctx-cache.json").exists() else {})
             flags = ["--part", "delta", "--chapter", str(n)] + ([] if n == FIRST else ["--no-tail"])
             inc_flags = flags + ["--incremental"] + (["--batch-start"] if n == FIRST else [])
             rc_b, pack_b, err_b = run(root, "context_pack.py", *inc_flags)       # logs the variety draw, writes the cache
@@ -75,8 +85,16 @@ def main():
                 if key_b is None or title not in sa:
                     problems.append(f"ch {n}: section {title} missing")
                     continue
-                body = sb[key_b]
-                prev = rebuilt_prev.get(title)
+                # The pack separates top-level sections with blank lines; strip them
+                # before applying a diff so line numbers match the cached (stripped) text.
+                body = sb[key_b].strip("\n")
+                # The delta line numbers refer to exactly the cached section text
+                # that make_diff() used; read it from the cache the incremental
+                # pack just wrote instead of reconstructing it from rendered packs.
+                if n == FIRST:
+                    prev = rebuilt_prev.get(title)
+                else:
+                    prev = prior_cache.get("sections", {}).get(title)
                 if body.startswith("[unchanged"):
                     cur = prev
                 elif "CHANGED since" in key_b:

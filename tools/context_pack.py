@@ -143,14 +143,22 @@ def make_diff(old, new):
 
 
 def apply_diff(old, diff):
-    """Rebuild `new` from `old` and a make_diff() result (used by the fixture test to prove nothing is lost)."""
+    """Rebuild `new` from `old` and a make_diff() result (used by the fixture test to prove nothing is lost).
+
+    A hunk body may contain blank lines (difflib emits the blank lines that separate
+    entries in these packs), so take every line between two hunk headers rather than
+    relying on a regex that only accepts '-', '+' and '\\' at the start of a line.
+    """
     lines, out, i = (old.rstrip("\n") + "\n").splitlines(True), [], 0
-    for h in re.finditer(r"(?m)^@@ -(\d+)(?:,(\d+))? \+(\d+)(?:,(\d+))? @@\n((?:[-+\\].*\n?)*)", diff):
+    heads = list(re.finditer(r"(?m)^@@ -(\d+)(?:,(\d+))? \+(\d+)(?:,(\d+))? @@[^\n]*\n", diff))
+    for k, h in enumerate(heads):
         start = int(h.group(1)); cnt = int(h.group(2) if h.group(2) is not None else 1)
+        end = heads[k + 1].start() if k + 1 < len(heads) else len(diff)
+        body = diff[h.end():end]
         pos = start - 1 if cnt else start
         out += lines[i:pos]
         i = pos + cnt
-        out += [ln[1:] for ln in h.group(5).splitlines(True) if ln.startswith("+")]
+        out += [ln[1:] for ln in body.splitlines(True) if ln.startswith("+")]
     out += lines[i:]
     return "".join(out)
 

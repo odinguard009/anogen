@@ -1,12 +1,11 @@
-# State (after ch 59, Mon 9 Mar, Eden POV)
+# State (after ch 60, Wed 11 Mar, Eden POV)
 
 ## Now
-- The barge's seventh crate has a false bottom with a careful, listening thing in it. Felix's [Trail] found it. Mirelle says it is hungry.
-- Lanternhouse cart: four wheels, four brass plates, a clerk who writes.
-- Eden's route map: wharf to bridge to gas works to Silver Street, plus a drain line under the Year Five dormitory (unverified).
-- Silver Lists board: "Wren, E. Bout 14. Junior ring." and an added line "Entrant 13, masked. Wren." with no bout number.
-- Lysette has a line underlined twice: somebody put Eden in the Lists and has not decided when he will fight.
-- Mirelle has still said nothing about her blade.
+- Silver Lists day one (Tue 10 Mar): Eden won bout 14 quietly against Aubin (north side) by a touch to the shoulder in the banner's shadow. The judge wrote "touch". Aubin says it was luck.
+- Entrant 13, the masked entry, is "Withdrawn" in unsigned ink. Nobody has been masked in the Lists in living memory.
+- An envelope with a red crown-and-sword seal is addressed "Wren." Valerius has challenged Eden to the senior ring, quarterfinals, Monday 16 March.
+- Seraphine saw Eden look at Lysette; she closed her red notebook without writing.
+- Lysette sits on the judges' bench. She has not opened the envelope; she does not like red seals.
 
 ## Next
-- Ch 60 (Tue 10 to Thu 12 Mar): the Silver Lists open. Rowan wins loudly; Seraphine makes jokes; Lysette writes forms. Eden wins quietly by reading the crowd's banner shadows. Seraphine sees Eden look at Lysette. Hook: Valerius demands a duel.
+- Ch 61 (Fri 13 Mar): first round of the junior ring tourney. Eden must win without being seen to move; the crowd's shadows shift with the flags. A door in a banner's shadow moves his feet one step; the judge calls it luck. Kell watches from the gallery and writes one more.

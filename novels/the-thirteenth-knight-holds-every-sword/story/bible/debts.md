@@ -63,3 +63,7 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] The Mawgate: the old road under the east fence where Eden poured oil; how far it runs | planted: ch 39 | due: ch 41-46
 - [open] Who is Mirelle (she watches Eden's oil line and says 'Good') | planted: ch 39 | due: ch 42-50
 - [open] The one-armed man buried by the south gate who tied the bells with threads (Okoru's story) | planted: ch 39 | due: ch 50
+- [open] Who wears the groundskeeper's boots (found wet with old oil by the east fence) | planted: ch 40 | due: ch 41-44
+- [open] Liora's sealed envelope marked 'Ysolde' in the Seal safe (unopened) | planted: ch 40 | due: ch 50-60
+- [open] Physician Wendell: where he went after Liora's death (file mostly removed) | planted: ch 40 | due: ch 46-56
+- [open] The Duke asked the Seal in pencil to keep his son off every list | planted: ch 40 | due: ch 50

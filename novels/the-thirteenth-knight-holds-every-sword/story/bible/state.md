@@ -1,12 +1,12 @@
 # State (restart 2026-11-29)
 
-## Now (after ch 39, Sun 17 Jan, Southern Wall, Eden POV)
-- Eden poured a thin oil line along the camp's east fence. It runs under the fence to the old road, the way toward the Mawgate.
-- Mirelle saw it and said "Good."
-- Rowan and Clara now walk close together. Clara says Lysette is frightened for Eden, not angry.
-- Lysette told Eden at lunch she is good at waiting. Eden keeps looking away.
-- Okoru told of a one-armed man who tied the bells with threads in the cistern and is buried by the south gate.
-- Vesk says the Mawgate is closer than the maps say, under the oil line.
+## Now (after ch 40, Mon 18 Jan, Ysolde POV)
+- Eden's report to the Seal: pages 17 to 19 of the PR 110 file are missing and his mark is on page four.
+- Strent's academy letter's line "late mother" has no basis in the school file. Ysolde suspects someone erased the mother's name on purpose.
+- Liora's physician Wendell left the household the week she died. His file was mostly removed.
+- Liora's sealed envelope ("Ysolde") is in Ysolde's safe; she has not opened it.
+- The king refuses to open his second envelope: "Not on the Wall."
+- A groundskeeper's boots, wet with old oil, were found by the east fence. The bellwire brought the report to Ysolde after midnight.
 
 ## Next
-- Ch 40 (Mon 18 Jan): the arc is at its halfway point. Eden keeps the watch. Lysette begins to ask questions again. Felix finishes the bell story on Saturday (promise). Keep the pace plain.
+- Ch 41 (Tue 19 to Thu 21 Jan): three nights of scouting the Mawgate route with Vesk. Eden maps the tunnel mouth under the camp and lays oil lines ahead of himself. Grafted humans in the tunnel. Sealed ward-plate gloves and hoods. A conscript's unsealed cuff goes grey from one drop of Husk blood. Hook: a hobnailed groundskeeper's boot print in the grey tunnel.

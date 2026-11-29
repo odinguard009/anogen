@@ -1,12 +1,11 @@
-# State (after ch 93, Tue 16 Jun, Eden POV)
+# State (after ch 94, Wed 17 Jun, night, Eden POV)
 
 ## Now
-- Public blame: the papers call the Vigil the saviour and the cause of fear. A drawing calls Eden "THE SILENT CLERK."
-- The emergency powers are printed in full with Halberg's signature. The king's space is blank.
-- The king read the second envelope on Sunday night alone for three hours, then asked Halberg to bring the war budget to the council. Lysette wrote: "The king signed nothing."
-- Garrow told Eden: "That is the first true thing you have ever told me. I shall write it down."
-- Rowan thanked Clara at the fountain ("That was a good start").
-- Eden is still rank eight and says nothing in public.
+- The king signed the emergency powers on Wednesday morning. The war budget passed that afternoon.
+- Lysette is named to the Task Force (starts Monday). Her mother will be there.
+- The peace party's conference at Solmarch (old hall by the river, first week of next month). Kell is an observer. Halberg's letter asks for "the cadet E. Wren, to guard the delegation."
+- Okoru: choose the back door (river wall); take Lysette to count the men at the back.
+- Ysolde: three doors at Solmarch, two on the Seal's plans. Eden has drawn three squares; the third is empty.
 
 ## Next
-- Ch 94 (Wed 17 Jun): the king signs or refuses. Halberg's budget passes. Lysette is named to the task force. The Concord will meet at Solmarch. Hook: the Concord will meet at Solmarch.
+- Ch 95 (Thu 18 Jun): Lysette POV. She writes her mother a yes. Eden writes a report with no feeling words. Both put the unwritten things in the same place. Hook: the Concord's first delegate is announced.

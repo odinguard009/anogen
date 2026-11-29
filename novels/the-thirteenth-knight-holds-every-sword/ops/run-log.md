@@ -678,4 +678,10 @@
 - words: 2286
 - scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 5, freshness 4
 - notes: blank form; father's gap; scarf returned; decision made
+- quota_note:
+
+### 2026-11-29 07:32 UTC (14:32 WIB) - tulis bab berikutnya - chapter 85 - ok
+- words: 2176
+- scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 5, freshness 4
+- notes: Lysette lets Rowan go; empty page carried into the room
 - quota_note: 

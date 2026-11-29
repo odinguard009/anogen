@@ -3,6 +3,7 @@
 Input: the output of `python3 tools/context_pack.py` (read it once, do not re-read files it already contains).
 
 ## Steps
+0. Read engine/CRAFT-SKILLS.md (locked setting 24). Make a scene card first, draft scene by scene, then do four separate revision passes (structure, scene and dialogue, line, proofread and continuity). End on one rotated hook type.
 1. Beat sheet (in your head or 10 lines, not saved): scene list with an action checklist (what each side does, what it costs), who appears (names from the unused list or canon), where the hook lands, which debt gets touched, which variety constraints apply (opening_type, scene_shape, tension_type, emotional_tone, comic_device, conflict_type, pacing_shape, hook_type).
 2. Write the chapter to chapters/chapter-NNN.md. First line `# Chapter N: Title` (N = chapter number, example `# Chapter 1: Forty Minutes of Grass`). Scene breaks `* * *`. Length within chapter_words_min..max (setting in story/brief.md). Language: English.
 3. Follow story/style/profile.md, especially "Human feel": the owner wants prose that does not read as AI-written (uneven rhythm, specific odd details, subtext, no tidy closing lines, distinct speakers). The outline line for this chapter is the contract: deliver goal, conflict, payoff and hook.

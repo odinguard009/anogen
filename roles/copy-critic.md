@@ -8,6 +8,9 @@
 4. Output the scores line for log_run: `--scores "t,s,e,b,v,f"`.
 
 
+## Craft checks (locked setting 24, engine/CRAFT-SKILLS.md)
+- Does every scene turn (goal, obstacle, change)? Is the last 100 words one of the four hooks, and is it a different type from the last 3 chapters (see `hook:` tags)? Was every earlier hook paid within 1-2 chapters? Are about three story questions open? Judge the TEXT, not only the checker numbers.
+
 ## Style and plain-language checklist (owner order 2026-11-29)
 
 Before writing or judging any chapter, read `story/style/style-pack.md`: it is the ONLY style source and wins over every older file. Check:

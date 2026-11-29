@@ -29,3 +29,6 @@ Ysolde made Eden rewrite Form 13-B four times with "unknown" in the creature box
 
 ## Ch 10 - The handkerchief
 Lysette Hollen did Committee rounds and read her mother's letter about House Hollen being quiet at the Ball. Seraphine asked if she would save her and got "Probably," which she called a wall. Rowan admitted he thought she was angry about the Ball, and Lysette said she had been thinking about the handkerchief instead of him. Felix said he was on her side and that Eden had no one else. Hook: she left the unwashed handkerchief on the roof beside Eden's hand.
+
+## Ch 11 - The graded run
+Lance Nine, a group of five students, ran the Undercroft maze and placed third in eleven minutes forty with all five names out. Eden read the oiled wall shadows and let Lysette call the turns. Felix's [Nera] bow and his shadow panther showed the thin wall, and his gauge filled in quiet before he spoke the turn. A man in a staff coat watched Rowan from the gallery and wrote two lines. Hook: Lysette records the watcher and says Eden is better at telling her things before she asks.

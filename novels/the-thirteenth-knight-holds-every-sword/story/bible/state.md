@@ -1,14 +1,19 @@
-# State (as of end of ch 10, Fri 13 Nov PR 112)
-
-## Lysette Hollen (18)
-- POV chapter. Carried Eden's feather handkerchief eight days without washing it. Left it on the roof beside his hand; pocket now empty.
-- Mother's letter: House Hollen will be represented at the Ball; smile and say nothing about Thornmere; "a good name survived by being quiet," quiet underlined twice. Kept the torn envelope corner.
-- Seraphine asked "You'd save me, right?" Lysette said "Probably." Seraphine said that was a wall. Joke count on Felix reached forty-one; theory that Felix likes her.
-- Told Rowan Tallis she thought about the cloth instead of him; he will say sorry a third time tomorrow. Felix said he is on Lysette's side and Eden has no one else.
-- Wrote: "He is not mine yet," crossed out yet, wrote still, crossed out still, left no word at the end.
+# State (as of end of ch 11, Mon 16 Nov PR 112)
 
 ## Eden Wren (18)
-- Sleeping in the herb bed when Lysette came to the roof. Did not know she left the handkerchief.
+- Group placed third in graded field run, eleven minutes forty, all five names out. Read wall shadows and oiled joints; did not explain.
+- Saw a staff-coat man in the gallery watching Rowan and writing two lines. Recorded by Lysette: staff coat, gallery, Rowan, two lines.
+
+## Lysette Hollen (18)
+- Called the turns so the group followed her, not Eden. Wrote oil, the group's joint win, and the watcher line in her book. Says Eden is getting better at telling her things before she asks.
+
+## Felix Ashgrove (18)
+- First use of **[Nera]** (dark bow, white string, grey feather at grip). His shadow panther came out of the false wall and showed the thin wall; promise gave him a sense; gauge filled in quiet and went loose on the turn. Seraphine tied a ribbon on his bow case (joke forty-two).
+
+## Others
+- Rowan Tallis: protected the rear, practised giving orders, watched by staff coat.
+- Clara: green line held a construct's feet; saw Eden's wall reading.
+- Crown Aurenmark: Lance One at the top of the board, eleven minutes.
 
 ## Next
-- Ch 11: Sat 14 to Mon 16 Nov. Group's first graded field run in Undercroft maze; **[Nera]**, spirit panther, gauge; place third; Ember watches Rowan.
+- Ch 12: Tue 17 Nov. Lunch behind stables; Felix gives middle name Perrin with a bun; Eden cannot give his; Lysette arrives with two lunches.

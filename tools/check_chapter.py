@@ -137,26 +137,47 @@ def plain_check(num, body):
 
 
 
-def audience_check(num, body):
-    """Owner order 2026-11-28: plain language for a 15-year-old non-native reader.
+_ABBREV = {"mr", "mrs", "ms", "dr", "st", "vs", "etc", "no"}
+_REPEAT_OK = {"had", "that", "is", "very", "no", "so", "ha", "knock", "tick", "boom", "well", "bye", "yes", "now"}
+_NAMES = r"Rowan|Eden|Lysette|Felix|Valerius|Clara|Okoru|Seraphine|Harman"
 
-    Returns (warnings, errors). While brief.md plain_language_strict is false the
-    findings are WARNINGS, so the old chapters are not blocked before the rewrite.
-    When the owner flips it to true the same findings become ERRORS.
-    """
+
+def syntax_check(body, wc):
+    """Hard syntax guards (owner order 2026-11-29): sentences cut in the middle, stray words, huge paragraphs, no dialogue.
+    Returns a list of ISSUE strings. They catch the mechanical damage of chapters 33-109 that the old statistics missed."""
+    issues = []
+    cut = []
+    for m in re.finditer(r"(?<!\.)\b([A-Za-z]+)\.\s+([a-z]\w*)", body):
+        if m.group(1).lower() in _ABBREV:
+            continue
+        cut.append(m.group(1) + ". " + m.group(2))
+    if len(cut) >= 3:
+        issues.append(f"{len(cut)} sentences cut in the middle (period followed by a lowercase word), e.g. '{cut[0]}': write whole sentences")
+    stray = re.findall(r"(?:^|[.!?]\s+)(?:He|She|They)\s+(?:He|She|They|" + _NAMES + r")\b", body, re.M)
+    if stray:
+        issues.append(f"stray word at a sentence start x{len(stray)} (like 'He Rowan asked'): fix the sentence")
+    fn = r"(?:the|a|an|and|of|to|in|on|at|he|she|it|they|was|were)"
+    reps = [m.group(0) for m in re.finditer(r"\b(" + fn + r")\s+\1\b", body, re.I)]
+    reps += [m.group(0) for m in re.finditer(r"\b([A-Z][a-z]+) ([a-z]+)\b", body)
+             if m.group(1).lower() == m.group(2) and m.group(1).lower() not in _REPEAT_OK]
+    if reps:
+        issues.append(f"repeated word x{len(reps)}, e.g. '{reps[0]}': fix the sentence")
+    paras = [x for x in re.split(r"\n\s*\n", body) if x.strip()]
+    big = [len(words(x)) for x in paras if len(words(x)) > 120]
+    if big:
+        issues.append(f"{len(big)} paragraph(s) over 120 words (longest {max(big)}): split into short paragraphs of 1-2 sentences")
+    if wc > 500 and not any(re.search("[\"“]", x) for x in paras):
+        issues.append("no dialogue at all: add a real exchange")
+    return issues
+
+
+def audience_check(num, body):
+    """Plain word map for the audience (style-pack.md section 5). Style bans (as if, like a, mood shortcuts, analogy words)
+    were REMOVED 2026-11-29: they pushed writers into flat, chopped prose. Returns (warnings, errors)."""
     conf = settings()
     strict = str(conf.get("plain_language_strict", "false")).strip().lower() in ("1", "true", "yes")
     low = body.lower()
     found = []
-
-    narration = " ".join(para for para in body.split("\n\n") if not para.lstrip().startswith(chr(34)))
-    low_n = narration.lower()
-    asif = len(re.findall(r"\bas if\b", low_n))
-    if asif:
-        found.append(f"audience: 'as if' x{asif} (target 0): say what you see")
-    likea = len(re.findall(r"\blike a\b", low_n))
-    if likea > 1:
-        found.append(f"audience: 'like a' x{likea} (max 1): use one plain comparison or none")
 
     caps = len(re.findall(r"\bDoors?\b", body))
     labels = len(re.findall(r"\[Door\]", body))
@@ -179,24 +200,6 @@ def audience_check(num, body):
         if "group" not in near:
             found.append("audience: 'Lance Nine/One' without a plain 'group' gloss nearby: say 'a group of five students'")
             break
-
-    mood = len(re.findall(r"\bwent quiet\b|\bwent still\b|\bthe air was thick\b|\bfrosted over\b|\bcold air\b|\bshadow moved\b", low))
-    if mood > 2:
-        found.append(f"audience: mood shortcuts x{mood}: say what people see, do or say")
-
-    bad_desc = {
-        "rectangle": r"\brectangle\b",
-        "knuckle": r"\bknuckle\b",
-        "pale/clean edge": r"\b(?:pale|clean|hard|sharp) edge\b",
-        "grey-blue": r"\bgrey-blue\b",
-    }
-    for label, pat in bad_desc.items():
-        c = len(re.findall(pat, low))
-        if c:
-            found.append(f"audience: analogy word '{label}' x{c}: say what the reader sees and does")
-    the_way = len(re.findall(r"\bthe way\b", low))
-    if the_way > 1:
-        found.append(f"audience: 'the way' x{the_way} (max 1): write the action plainly")
     return ([], found) if strict else (found, [])
 
 
@@ -298,10 +301,8 @@ def main():
         mean = sum(sl) / len(sl)
         sd = (sum((x - mean) ** 2 for x in sl) / len(sl)) ** 0.5
         notes.append(f"sentence length mean {mean:.1f}, variation {sd / mean:.2f} (human prose usually > 0.45)")
-        if mean < 8.5:
-            issues.append(f"sentence length mean {mean:.1f} below 8.5 (target 9-12): join short sentences with and/but/because/when")
-        if mean > 13.5:
-            issues.append(f"sentence length mean {mean:.1f} above 13.5 (target 9-12): split long sentences")
+        if mean < 6 or mean > 16:
+            notes.append(f"WARNING sentence length mean {mean:.1f} is far from the usual 8-13 (guide only; never fix it by joining or cutting sentences mechanically)")
         short = sum(1 for x in sl if x <= 5) / len(sl)
         if sd / mean < 0.3 and short < 0.05:
             notes.append("rhythm is too even: add fragments and very short sentences")
@@ -316,12 +317,13 @@ def main():
             starts[w[0].lower()] = starts.get(w[0].lower(), 0) + 1
     if sl and starts:
         top, c = max(starts.items(), key=lambda kv: kv[1])
-        if c / len(sl) > 0.22 and c > 6:
-            issues.append(f"{c} sentences start with '{top}' ({c / len(sl):.0%}): vary openers")
+        if c / len(sl) > 0.30 and c > 8:
+            notes.append(f"WARNING {c} sentences start with '{top}' ({c / len(sl):.0%}): vary openers by hand, never with a script")
     triples = len(re.findall(r"\b\w+, \w+(?: \w+)?, and \w+", body))
     if triples > 6:
         issues.append(f"rule-of-three lists x{triples}: cut most of them")
 
+    issues += syntax_check(body, wc)
     bw, be = battle_check(int(mm.group(1)) if mm else None, body)
     pw, pe = plain_check(int(mm.group(1)) if mm else None, body)
     aw, ae = audience_check(int(mm.group(1)) if mm else None, body)

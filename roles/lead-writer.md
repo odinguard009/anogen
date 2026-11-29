@@ -14,15 +14,12 @@ Input: the output of `python3 tools/context_pack.py` (read it once, do not re-re
 7. If the outline is missing for this chapter, STOP and run the Development Editor first.
 
 
-## Plain-language and consistency checklist (owner order 2026-11-28)
+## Style and plain-language checklist (owner order 2026-11-29)
 
-Before writing or judging any chapter, open `story/style/audience.md`, `story/bible/consistency-arc1.md` (sections 6b and 6c) and `tools/check_chapter.py` audience_check. Check:
-- audience is age 15+, mostly non-native English speakers: common words only, no idiom that needs explaining;
-- "group" for student teams, not "lance"; "a black opening" for Eden's power, "tap" for the trigger, "grey dust" for remains;
-- no mood metaphors (cold/shadow/thick air/frosted over as feeling shortcuts); say what people see, do and say;
-- each power has one plain "what you see" sentence at first use, then its plain phrase; labels only on first use or in dialogue;
-- one name for one thing; check Thirteenth Vigil, Husk/Hushborn, handkerchief/scarf.
-Tool feedback is a WARNING while `brief.md plain_language_strict: false`; treat warnings as work to fix, not as permission to pad.
+Before writing or judging any chapter, read `story/style/style-pack.md`: it is the ONLY style source and wins over every older file. Check:
+- very simple English (A1-A2), short paragraphs (1-2 sentences), mostly 6-12 word sentences with some very short ones, sentences never cut in the middle;
+- a short plain narrator remark is allowed; feelings of other people show as clear body tells; Eden stays flat;
+- one name for one thing; plain word map and **[Name]** labels as in the style pack and `story/style/capitalization.md`;
+- each power or weapon has one plain 'what you see' sentence at first use (`story/bible/consistency-arc1.md` section 6c).
+Tool feedback: the syntax checks (cut sentences, stray words, huge paragraphs, no dialogue) are ERRORS; the rest are warnings. A clean checker does not prove a good chapter; read it once more.
 
-## Style source (owner order 2026-11-29)
-Use `story/style/style-pack.md` as the ONLY style sample. Old first-person model scenes and old reference excerpts are archived; ignore them. Rewrite canon descriptions that still contain analogies into plain 'what you see' sentences before using them.

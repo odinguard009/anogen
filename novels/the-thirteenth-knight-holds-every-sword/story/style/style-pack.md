@@ -1,41 +1,56 @@
-# Style pack — single source of style (owner order 2026-11-29)
+# Style pack: the ONE style source (LOCKED, owner order 2026-11-29, locked setting 23; replaces the old LEVEL / plain-reading style rules)
 
-Read this file before any other style file. It replaces the old model scenes and the old reference standard. If another file disagrees with this one, this file wins.
+Read this file before any other style file. If another file disagrees with this one, this file wins. Goal (owner): the story must be as easy and fast to read as *Holy Emperor's Grandson is a Necromancer* (pace and clarity reference ONLY; never copy its words, names or scenes). Language stays very simple (CEFR A1-A2): the owner finds B1 too hard.
 
-## Voice
-Close third person, past tense. The camera stays outside Eden's feelings. Write the plain voice of a learner's web novel: short statements, direct reactions, ordinary nouns repeated. Do not write literary or "clever" sentences.
+## 1. Voice
+- Close third person, past tense. The narrator is plain and may comment in ONE short sentence when it helps the reader ("It did not take a genius to see what he wanted."). No clever or literary sentences.
+- Eden stays flat and quiet (canon). His feelings are never narrated. The reader learns them from his small actions, objects, and what other people see and say about him. Other people show feeling openly with clear body tells.
+- Humor: dry lines in dialogue and a short narrator remark. No riddles.
 
-## The only way to describe a thing
-1. Say the action (what the hand/body does).
-2. Say the object (a real noun: gap, plate, cup, door, sword).
-3. Add ONE visible detail (size, colour, light, sound).
-4. Only then give the name or label.
+## 2. Paragraphs and rhythm (the main reason the reference reads fast)
+- Paragraphs are SHORT: 1-2 sentences, about 15-20 words on average. One reaction = one paragraph.
+- Sentences are mostly 6-12 words. Add very short ones (2-5 words) for impact. One longer sentence (up to 20 words) is fine to explain one idea. Never join many ideas with commas to make a giant sentence. Never cut a sentence in the middle.
+- A line of silence or a pause may be "..." on its own line.
+- Open a scene with the situation in 1-2 sentences (where, who, what is happening), then go to action or dialogue. No tour of the setting.
 
-Example:
-> He tapped the dark part of the wall twice with two fingers. A black gap appeared in the stone. It was as tall as Eden. A thin line of light lay on one side. Eden called that gap **[Door]**.
+## 3. Feelings and tells
+- Show a feeling with one clear body tell or action: mouth shut, eyes wide, a hand on a sword, a step back, a laugh that stopped. The reader should never have to guess who feels what.
+- A short narrator note may name a feeling for other people (not Eden): "Lysette was angry. Her pencil snapped."
 
-Never describe by analogy. Banned: *as if, like a, the way it..., rectangle, knuckle, pale edge, grey-blue, face went to glass, a shape/line/pool of...*
+## 4. Dialogue
+- One idea per line. Casual, direct, with attitude. Each speaker keeps a habit (Lysette: numbers and orders; Felix: the running joke; Valerius: few words).
+- Every line answers the line before it, or the narration says plainly that the person dodges.
+- Tags are mostly "said". Use a beat (an action) instead of an adverb.
+- Dialogue share is a guide only (about 20-40%). Never pad. A fight or a quiet scene may have less.
 
-## Plain word map
-- group, not lance, for a team of students (official name once with a gloss, then "the group").
-- a black opening, not Door, for Eden's power; tap, not knock, for the trigger.
-- grey dust for enemy remains; ash only for fire remains; dirt for floor dust.
-- a black lance that opens into a TALL black shield for Exa; a gold sword for Inead; black plates for Umra; two short guns for Lysette, never batons.
-- school head, grounds man, paid school place, doctor, lamp man.
+## 5. Words
+- Everyday words (about the 2,000 most common). If a hard word is needed, explain it in the same or next sentence, and add it to story/bible/glossary.md.
+- No idiom unless its meaning is clear in the same sentence. No slang that needs culture.
+- One thing, one name. Repeat the same plain word. Use the first name; a surname only after narration links it.
+- At most 12 capitalized names and terms per chapter; at most 2 new named people and 2 new world terms.
+- Comparisons: use few, and only simple ones the reader can see. A mood metaphor is not needed; show the action instead.
+- Plain word map: group (not lance) for a student team; a black opening (not Door) for Eden's power, "tap" for the trigger; grey dust for enemy remains, ash only for fire; school head, doctor, lamp man.
 
-## Power cards
-Every power gets one plain "what you see" sentence at first use, then a plain phrase. See `story/bible/consistency-arc1.md` section 6c. Cost is stated as what the body feels or what the move cannot do, never as a number.
+## 6. Powers, weapons, armor (canon rules stay)
+- Named weapons, powers, jobs, classes: **[Name]** in bold brackets, in narration and in dialogue (story/style/capitalization.md). After first use use the plain phrase from story/bible/consistency-arc1.md section 6c.
+- First use of a power or weapon: 2-4 plain sentences: what it looks like, what the body does, what it does to the target, its limit. Say what the reader SEES.
+- Armor-up and fights follow story/bible/armor.md and engine/battle-clarity.md.
 
-## Capital letters and grammar
-Read `story/style/capitalization.md` with this file. Named gear, powers, techniques, jobs, classes and Forms are always **[Name]** in bold brackets, in narration and in dialogue, with small words lower inside the brackets. Common nouns stay lowercase. Creature kinds keep their canon capitals. No semicolons, no em dashes, past tense, active voice.
+## 7. Chapter shape
+- 2000-2500 words, never padded. Real beats only. Scene breaks: `* * *`.
+- First line `# Chapter N: Title`. End on an action, an object, or a line of dialogue; no moral.
+- No sex, no ecchi, no harem (hard limit).
 
-## Sentence shape
-One idea per sentence. Mean 9-12 words. No sentence over 18 words. No idioms unless the meaning is in the same sentence. No stacked clauses, no semicolons, no em-dashes. Dialogue carries one idea per line.
+## 8. Hard syntax rules (the checker enforces these as ERRORS)
+- A sentence must not be cut in the middle: no period followed by a lowercase letter (except after "..." and abbreviations).
+- No stray word at the start of a sentence ("He Rowan asked", "At he said").
+- No paragraph over 120 words. No chapter without dialogue.
+- Read every chapter once more after the checker: a clean checker does not prove a good chapter.
 
-## Model beats (close third, plain voice)
-
-1. A room: "The switchroom was long and narrow. Copper cables ran across the ceiling. One lamp stood by the board. Eden counted three ways out."
-2. A fight: "The Husk swung. Eden put the tall shield in front of his chest. The wood hit the iron and stopped. He put the lance into the joint at its knee."
-3. A feeling shown plainly: "Lysette stopped talking. She looked at the cloth in her hands and did not let it go."
-
-These are the only style examples. Old first-person scenes and old chapter 6/7 excerpts are archived, not used.
+## Model beats (mine, level A1-A2)
+1. Room: "The switchroom was long and narrow. One lamp stood by the board. Eden counted three ways out."
+2. Fight: "The Husk swung. Eden put the tall shield up. Wood hit iron and stopped. He drove the lance into its knee."
+3. Feeling of another person: "Lysette stopped talking. She looked at the cloth in her hands. She did not let it go."
+4. Pause: "Harman read the page. Then he read it again."
+   "..."
+   "It will fail in three hours," he said.

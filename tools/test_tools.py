@@ -924,8 +924,8 @@ def main():
         check("context_pack summaries before chapter", "Summary three" in o)
 
         # check_chapter
-        talk = "\n\n".join('"' + filler(rng, 110, names).replace("\n", " ") + '"' for _ in range(7))
-        write(root / "chapters/chapter-004.md", "# Chapter 4: Four\n\n" + filler(rng, 1450, names) + "\n\n" + talk + "\n")
+        talk = "\n\n".join('"' + filler(rng, 90, names).replace("\n", " ") + '"' for _ in range(7))
+        write(root / "chapters/chapter-004.md", "# Chapter 4: Four\n\n" + filler(rng, 1600, names) + "\n\n" + talk + "\n")
         c, o = run(root, "check_chapter.py", "chapters/chapter-004.md")
         check("check_chapter clean", "SUMMARY: OK" in o, o)
         bad = "# Chapter 5: Five\n\nA testament to patience. " + "word " * 100 + "\n"
@@ -1106,6 +1106,32 @@ def main():
     _w, _e = _cc.plain_check(51, _body)
     assert _e and not _w, "ch 51 riddles = error"
     print("  ok plain_check phases")
+
+    # owner order 2026-11-29: syntax guards are ERRORS, old statistics are guides
+    NL = "\n"
+    _good = "The room was small. Eden counted two exits." + NL * 2 + '"Where is Rowan?" Felix asked.' + NL * 2 + "Nobody answered. The lamp burned low... and then it went out."
+    assert _cc.syntax_check(_good, 600) == [], "clean chapter text passes"
+    _cut = "The yard was empty at the. first bell and the board still. said eight and the cook. read the numbers." + NL * 2 + '"Go," he said.'
+    assert any("cut in the middle" in x for x in _cc.syntax_check(_cut, 600)), "cut sentences are an ERROR"
+    assert not _cc.syntax_check("Wait for it... and then go." + NL * 2 + '"Yes," she said. Mr. smith left.', 600), "ellipsis and abbreviations are not cuts"
+    assert any("stray word" in x for x in _cc.syntax_check("He Rowan asked the clerk." + NL * 2 + '"Hi."', 600)), "stray word"
+    assert any("repeated word" in x for x in _cc.syntax_check("He went to the the door and and left." + NL * 2 + '"Hi."', 600)), "repeated words"
+    assert any("over 120 words" in x for x in _cc.syntax_check(("word " * 130) + NL * 2 + '"Hi."', 600)), "huge paragraph"
+    assert any("no dialogue" in x for x in _cc.syntax_check("A short line of plain text." + NL * 2 + "Another line.", 600)), "no dialogue"
+    assert not _cc.syntax_check("had had it. no quote here", 100), "short text without dialogue is not flagged"
+    print("  ok syntax_check")
+    _w, _e = _cc.audience_check(10, "He said as if it were cold. It was like a lamp. The way he stood.")
+    assert (_w, _e) == ([], []), "old mood/analogy bans are removed"
+    print("  ok audience_check old bans removed")
+
+    # lock check: the style pack and the locked setting must not be silently removed
+    _sp = (TOOLS.parent / "novels" / "the-thirteenth-knight-holds-every-sword" / "story" / "style" / "style-pack.md").read_text(encoding="utf-8")
+    assert "LOCKED" in _sp and "## 8. Hard syntax rules" in _sp, "style-pack.md lock header and section 8 must stay"
+    _ag = (TOOLS.parent / "AGENTS.md").read_text(encoding="utf-8")
+    assert "23. STYLE PACK" in _ag, "AGENTS.md locked setting 23 must stay"
+    print("  ok style pack lock")
+
+
 
     print("\nALL TESTS PASSED")
 

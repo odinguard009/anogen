@@ -22,36 +22,7 @@ Critic `plain_reading` score: below 8/10 = FAIL, rewrite the scene.
 ## Guard (tools/check_chapter.py `plain_check`)
 Finds only: riddle replies (more than 1), surnames used before narration links them, runs of 8+ bare short dialogue lines. It cannot tell whether a scene makes sense; the self-test is the real check. WARNING for chapters 1-50, ERROR from chapter 51.
 
-## Reference standard (owner order 2026-11-28: SUPERSEDES the 2026-11-26 sample)
+## Style reference (owner order 2026-11-29)
+The language level, rhythm, paragraph shape, narrator remarks and word map are defined ONLY in `story/style/style-pack.md`. The owner's favourite web novel is the pace and clarity reference; its text is never quoted or copied in this repo. The older "Reference standard" excerpts, the "stricter rules for low-level learners" list (shorter chapters, mood-metaphor ban, analogy ban, 'no riddle replies' counts) and the audience_check mood/analogy rules are REMOVED: they produced chopped, flat prose. What stays in this file is rules 1-10 above (every line makes sense, jokes get a plain beat, one name per person, numbers add up, scenes open with purpose and end with a change).
 
-The owner ordered a wider style study: 50 chapters of *Holy Emperor's Grandson is a Necromancer* at NovelPhoenix. That novel is now the main style model for pace and clarity (observe, imitate, modify; never copy wording). The older ch 6/7 excerpts below are historical context only; do not use them as the target.
-
-What the 50-chapter study found:
-- The narrator speaks plainly and comments on what happens: short statements, then a direct reaction (*"Yup, being a gravekeeper is no picnic at all."*).
-- Every special thing is named in the same sentence: *"I was working as a Gravekeeper."* / *"the class I picked … became my current 'Profession'."*
-- Concrete nouns repeat: shovel, wagon, corpses, village, water, body, eyes, monastery. The reader never has to guess an abstract noun.
-- Comparisons are physical and immediate: *"My whole body felt heavy like a soaked sponge."* No layered metaphor for mood.
-- Skill names are listed flat: `[Resurrection of the Dead]`, `[Mind's Eye]`.
-- Dialogue is short, one idea per line, and often ends with a question or a blunt reaction.
-
-Apply to our close-third-person story: keep the plain voice and the immediate naming, but do not switch to first person. A sample beat in our voice: "The team had five students. They called it Lance Nine. It was a group, not a weapon. Eden stood at the back and read the ground."
-
-New rules on top of this section:
-1. No mood metaphor. Say what a person sees, does, or says. Words like cold, shadow, thick air, frosted over are facts only, never shortcuts for fear or tension.
-2. Group word is "group". Use the official name once with a gloss, then "the group".
-3. Power descriptions follow the cards in story/bible/consistency-arc1.md section 6c: what you see, what you do, what happens, what it costs. Use the plain phrase after first use.
-4. Doors, knocking, ash and dust follow the plain-word map in the same file section 6b.
-5. Tools/check_chapter.py audience_check gives WARNINGS now and ERRORS after the owner flips brief.md plain_language_strict to true.
-
-## Stricter rules for low-level learners (owner complaint, 2026-11-27)
-The owner (an Indonesian learner of English) said the repaired chapters were still hard. The rules above are the floor, not the ceiling. Apply these on top:
-
-1. TARGET A1-A2 WHEN THE OWNER SAYS "level rendah". If the owner complains of difficulty, lower the chapter_words target (story/brief.md) to 1200-1500 and aim at CEFR A1-A2, not A2-B1. Change only on the owner's order.
-2. NO RIDDLE REPLIES. Rule 2 already allows at most one per chapter; for chapters where the owner has asked for plain reading, use zero. Every reply answers the line before it in plain words; a dodge is named by narration in the same sentence ("She did not tell the truth. Eden did not know which part was false.").
-3. DEFINE EVERY SURNAME ON THE SAME LINE IT FIRST APPEARS. "Rowan Tallis" before any bare "Tallis", even in dialogue and in letters. The guard now treats a missing link as an ERROR from chapter 51 and as a WARNING before that; do not ship a chapter with the warning.
-4. MAXIMUM TWO CLAUSES PER SENTENCE. One main clause and one "and/but/because/when" clause. No "which/that/who" chains. Split anything longer.
-5. NO CULTURE-BOUND IDIOMS OR SARCASM THAT NEEDS A GUESS. "Probably" is fine; "It is the only one I have" is not, unless the next sentence says what "it" is.
-6. EVERY NEW WORD GETS A PLAIN GLOSS IN THE SAME OR NEXT SENTENCE. Prefer words a learner meets in the first 1000 of English. Avoid "requisition", "physician", "atrium" unless glossed.
-7. SHORTER CHAPTERS FOR LOW LEVEL. 1500-1800 words is easier to hold than 2000-2500. Change chapter_words_min/max in story/brief.md only on the owner's order.
-8. THE SELF-TEST IS MANDATORY. The writer must print `PLAIN ch N: PASS` with a score out of 10 before the chapter is saved; the critic must fail any chapter below 8/10 and rewrite the scene, not patch one line.
-9. THE GUARD IS AN ERROR FROM CHAPTER 51. `tools/check_chapter.py` now returns ERROR (exit 1 with --strict) for any plain_check finding at ch 51 and above. Treat a WARNING in ch 1-50 as if it were an error.
+Self-test per chapter: for each scene note who/where, what happens, what changed; paraphrase each exchange from its own words; check names and numbers. Critic `plain_reading` below 8/10 fails the scene.

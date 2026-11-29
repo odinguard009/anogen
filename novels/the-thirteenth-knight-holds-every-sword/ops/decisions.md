@@ -73,3 +73,4 @@
 - arc-3.md battle lines 120, 132, 146-149 got fight cards (a missing card is now an error from chapter 1).
 - tools/start.py no longer reports an error on a fresh start (no chapters yet). The Quality Check workflow validates only written chapters.
 - engine/style-lock.sha256 now also locks tools/check_chapter.py (changing it without the owner's order fails policy_check and CI).
+- 2026-11-29 production arc 1 (Haiku writer): ch 8 moved Sile (Mirelle) out of the chapter, outline marked "not used yet". Ch 2 introduced three named people (Brandmeier, Felix, Valerius) over the two-new-names guide; Felix and Valerius are needed for the hook. Rowan and Clara named in ch 1 (names allowed). Checker passed each chapter.

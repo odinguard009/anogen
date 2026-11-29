@@ -424,4 +424,10 @@
 - words: 2172
 - scores: tension 3, surprise 4, emotion 4, battle_clarity 8, voice 4, freshness 4
 - notes: false call, no bell; Lampwick; white light; replay dust still
+- quota_note:
+
+### 2026-11-29 06:26 UTC (13:26 WIB) - tulis bab berikutnya - chapter 50 - ok
+- words: 2237
+- scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 5, freshness 4
+- notes: Harrow's three sentences; nest closed; scarf returned; hook: Tailor knows Liora
 - quota_note: 

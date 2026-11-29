@@ -32,7 +32,7 @@
     "stop_reason": "arc 1 fully written"
   },
   "critic_through": 120,
-  "audit_through": 100,
+  "audit_through": 120,
   "reviewed": {
     "1": "63bb49ea19fcd483",
     "2": "d0dfbc6ce84cca08",

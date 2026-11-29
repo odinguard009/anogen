@@ -8,7 +8,9 @@
 
 **Per-class armor.** See tech.md for each job's armor set and weapon. Distinctive named gear and the one visible detail that belongs to each user are in `gear.md` (owner order 2026-11-29). Every armor and weapon gets that one detail at first use, then a plain phrase.
 
-**Summoning from the shadow (owner order 2026-11-29).** Eden's weapons and armor are manifestations of his void power. They are not carried in cases, slings or bags. **[Exa]**, **[Inead]** and **[Umra]** come out of his shadow when called, in one beat, and return into it the same way. A chapter never shows a case, sling, box or bag for them.
+**Summoning from the shadow
+
+**Look and aura (owner order 2026-11-29).** Every armor, weapon, spirit beast, technique, ability and Unbind must look cool and carry AURA: a visible presence that others can see or feel. Aura is a faint light, a shimmer in the air, a hum, a cold pressure, a shadow that bends, a line of gold. Show the aura once at first use (1-2 plain sentences, what the eye sees and what the body feels) and keep a short sign of it every time after. Use simple English words: bright, dark, cold, gold line, flash, hum. Never cute, never clumsy. Eden's gear comes first: sharp, quiet, deadly, and beautiful in its black and gold. (owner order 2026-11-29).** Eden's weapons and armor are manifestations of his void power. They are not carried in cases, slings or bags. **[Exa]**, **[Inead]** and **[Umra]** come out of his shadow when called, in one beat, and return into it the same way. A chapter never shows a case, sling, box or bag for them.
 
 **Shield shapes (must not be mixed).** **[Exa]** opens into a TALL flat black shield with the point above the top edge. **[Thessa]** is ROUND. Say the shape when the reader could mix them.
 

@@ -63,7 +63,7 @@ Lysette uses a PAIR OF SHORT GUNS, not batons (owner order 2026-11-29). **[Rill]
 
 ## 5. Spirit and magic-beast contracts
 
-See `story/bible/spirits.md`. A bond is a promise between a knight and a fragment of the planet's great spirit in an animal shape. It is not a spell and not a level. Terms: what the knight gives, what the spirit gives, what breaks it, what it costs. Spirit beasts are MECHANICAL magical animals (never human-shaped; one exception: Eden's horse has a centaur mode). A spirit is called only when needed, alone or with the armor, and it has a base form plus at most two transform modes (mount, armor layer, vehicle, or weapon). Not all knights can bond.
+See `story/bible/spirits.md`. A bond is a promise between a knight and a fragment of the planet's great spirit in an animal shape. It is not a spell and not a level. Terms: what the knight gives, what the spirit gives, what breaks it, what it costs. Spirit beasts are MECHANICAL magical animals (never human-shaped; no centaur mode). A spirit is called only when needed, alone or with the armor, and it has a base form plus at most two transform modes (mount, armor layer, vehicle, or weapon). Not all knights can bond.
 
 Arc 1 touch: ch 11 (Felix's mechanical panther [Murk] shows the exit in the maze; Felix says one plain line about keeping a promise), ch 4 (Okoru's brass bear mark on his one gauntlet, seen only), ch 47 (Felix's panther reacts when Thessa answers his middle name). No lecture. One or two sentences per chapter.
 

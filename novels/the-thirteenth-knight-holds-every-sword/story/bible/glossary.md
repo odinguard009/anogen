@@ -109,7 +109,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 | Hierarch | a general-class Hushborn with a human-level mind and one theme; seven known |
 | Tharn | Hierarch behind the Mawgate nest; felt in ch 34, blocked in ch 50 |
 | spirit contract | a promise: a memory given, a sense received, broken by a lie or a hurt done to an innocent; the spirit beast is mechanical and called only when needed |
-| spirit form | a spirit beast's base form, mount, armor layer, or transform (vehicle or weapon); the beast is never human-shaped except [Corvine]'s centaur mode |
+| spirit form | a spirit beast's base form, mount, armor layer, or transform (vehicle or weapon); the beast is never human-shaped and has no centaur mode |
 
 ## Capital letters (short rule)
 Named gear, powers, techniques, jobs, classes and Forms are always **[Name]** in bold brackets, in narration and in dialogue. Common nouns stay lowercase: knight, job, class, gauge, mana, aura, group. Creature kinds keep capitals: Veil, Husk, Hushborn, Choir, Stalker, Mawgate, Hierarch. "Door" alone is never the power; write "a black opening" or Melsche Door. Tap is the movement; knock is only a real door or [Knock and Answer]. Full rules: story/style/capitalization.md.

@@ -29,6 +29,6 @@
 - Star Reader: light armor (indigo robe), cards, mana core in deck. Weapon: cards.
 - Sage: light armor (cyan robe), nouliths, mana core in floating orbs. Weapon: nouliths.
 
-Eden special: black armor (Umra/Aster), dark lance **[Exa]** that opens into a TALL shield + **[Inead]** sword, mana core in the ring at the lance end. Spirit: [Corvine], a black mechanical horse (mount, armor layer, foreleg blades, and centaur mode; see spirits.md).
+Eden special: black armor (Umra/Aster), dark lance **[Exa]** that opens into a TALL shield + **[Inead]** sword, mana core in the ring at the lance end. Spirit: [Corvine], a black mechanical horse (mount and armor layer; see spirits.md).
 
 **Scale note.** All weapon lengths and armor weights scale to Elysmar's 3x size; humans are same size, gear is heavier/longer accordingly.

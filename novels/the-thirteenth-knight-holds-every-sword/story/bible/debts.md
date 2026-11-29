@@ -43,3 +43,6 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] Who is 'she' in the old soldier's saying ('like she turned her back on it') | planted: ch 31 | due: ch 40-50
 - [open] Why the groundskeeper's children's song goes wrong (one line that never comes back down); Mirelle: most people do not hear it | planted: ch 31 | due: ch 40-50
 - [open] The frost line reaches the iron hook: Okoru's call word 'Hook' (Eden calls it) | planted: ch 31 | due: ch 32-36
+- [open] Mirelle struck a Husk unseen beside Eden; Eden wrote a name for Lysette, who did not answer | planted: ch 32 | due: ch 36-44
+- [open] The tall shape in the white fields counts the stones and goes away | planted: ch 32 | due: ch 40-50
+- [open] Who is moving under the Southern Wall (the Choir's hum has a shape) | planted: ch 32 | due: ch 34-42

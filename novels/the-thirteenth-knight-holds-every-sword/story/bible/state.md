@@ -1,10 +1,10 @@
-# State (after ch 76, Wed 29 Apr, Eden POV)
+# State (after ch 77, Fri 8 May, Eden POV)
 
 ## Now
-- The barge has left with twelve crates; one holds a long, thin, folded banner in a false bottom (Felix felt it). The stones sweat grey in heat; the wood warps where they touch.
-- The man on the bow: clean collar, oil-slicked hair, brass rule, a brass lantern pin. Pim says he smells of cold iron and wet ash, a Veil or wearing one. He made a host's gesture to Eden on the roof.
-- Lysette wrote "THE BANNER IS THE ROUTE." She plans to find whose banner it is tomorrow.
-- Pim's palm burned when he touched a crate; it is healing grey at the edges.
+- Seraphine's swap: works in the same light, short range, twice in a row without tiring. The swap of a teacher's hat moved the owner, not the hat.
+- Eden has thought of the glass hall in the lower city: many doors, many people in the same light. Felix noticed.
+- Okoru: "Be careful with the doors. They always remember who went through them."
+- School cellar: a cracked lamp stone in the old stores under the dining hall. A grey line is climbing the leg of a rack with a blue label stamped A.K. Kell's mark.
 
 ## Next
-- Ch 77 (Thu 30 Apr to Fri 8 May): a quiet term week. Seraphine practises her swap on teachers' hats; the drills are dull and useful; the swap works twice in a row; Eden thinks of a hall with many doors. Hook: a stone in the school cellar cracks.
+- Ch 78 (Sat 9 to Thu 14 May): the cellar. Battle card: place = school cellar, barrel shadow, stair lamp, a crate of wool socks; foe = a cracked mana stone with a moving grey seam; stakes = no fire in the cellar, no witness sees a door; clock = the smell reaching the corridor. Eden shuts it in a door made in a barrel's shadow. The school says the Thirteenth did it. Hook: Hald opens a Lanternhouse safe with one shot.

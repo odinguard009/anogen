@@ -61,3 +61,9 @@
 - Owner: ignore the old chapters; produce new chapters from zero. `engine_state.py reset-draft --confirm --date 2026-11-29-restart2` archived chapters 1-109 to archive/superseded-2026-11-29-restart2/chapters; review state, scores and variety log cleared; arcs back to planned. Old summaries, state, first-use ledger and arc-1/arc-2 EPUBs copied or moved to the same archive folder (NOT canon). state.md, summaries.md and the first-use 'on the page' sections are now empty. Kept: bible, outline, style pack, canon_names, calendar, debts/threads/secrets plans.
 - Research (web, 2026-11-29): craft fundamentals, editing stages, web-novel hooks, long-series continuity, scene-sequel, graded-reader writing. Result: engine/CRAFT-SKILLS.md (15 skills, where each is used), scene card + four revision passes + hook rotation in the writer prompt, craft checks in the critic role, `hook:` tag in summaries. Hash-locked in engine/style-lock.sha256.
 - No batch started: engine idle, HOLD false. Chapter 1 waits for the owner's writer model (Haiku writer + Opus advisor planned) and a 3-chapter pilot the owner reads.
+
+## 2026-11-29 outline consistency pass (advisor consult)
+- Owner order: consult the advisor often for outlines and important decisions.
+- Rule written in outline/series.md: chapter NUMBERS follow outline/arc-N.md; WHAT HAPPENS follows the bible. Bible lines for arcs 2-3 (arcs-1.md, arcs-3.md) were moved to the outline numbers (Rowan let go 85, grafts 91, Volkhovar money 79/92, parade 86-89, arc 2 ends 26 June, Rowan's blood 106, Lists lost at 63).
+- Stale restart wording removed from series.md and arc-1.md; arc-14 ch 637 is an emotional chapter (no comedy); arc-9 "floors 1-3" removed (not in canon).
+- OPEN: tools/check_chapter.py gives only WARNINGS for battle and plain checks on chapters 1-50 (legacy leniency, lines 80 and 136). After the restart this weakens the guards for the new arc 1. Needs the owner's order to change (locked tool).

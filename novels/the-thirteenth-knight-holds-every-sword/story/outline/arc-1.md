@@ -1,4 +1,4 @@
-# Arc 1: The Rooftop (chapters 1-50; Year 5 autumn term and Winter Rotation, Mon 2 Nov PR 112 to Mon 1 Feb PR 113). Rewritten whole 2026-11-26 (owner replan). Dates: bible/calendar.md (wins). POV: close third person (profile.md sections 3-4). Old drafts of ch 1-10 are superseded; nothing here refers to them.
+# Arc 1: The Rooftop (chapters 1-50; Year 5 autumn term and Winter Rotation, Mon 2 Nov PR 112 to Mon 1 Feb PR 113). Rewritten whole 2026-11-26 (owner replan). Dates: bible/calendar.md (wins). POV: close third person (profile.md sections 3-4). Old drafts are archived and are not canon; nothing here refers to them. Every chapter is written fresh.
 
 Central question: can Eden stay unseen once someone insists on seeing him?
 Enemy: an Ashen Crowns cell (Embers, two grafted Crowns) fed by a Veil network; the Hush behind the Wall.
@@ -16,7 +16,7 @@ Load per chapter (2000-2500 words, A1-A2 words): at most 2 NEW labelled names an
 - Labels **[Name]** every time (profile.md section 6). First use in the same scene.
 - The Winter Rotation is a real step up from the summers: summers were rear and escort sectors with rows of veterans; the Rotation puts the group, as its own unit and for the first time, on a front battlement in Choir season. The new kit shown for the first time is shown on conscripts and sergeants; the circle watch it as veterans do.
 
-## Owner additions 2026-11-29: where each beat lands (rewrite only)
+## Owner additions 2026-11-29: where each beat lands (fresh draft: put each beat in the scene)
 
 Index and canon: `story/bible/additions-2026-11-29.md`, `gear.md`, `enemies.md`, `spirits.md`, `story/style/capitalization.md`. Each line below is ONE or TWO plain sentences inside an existing scene. Never a lecture, never a list. At most two new world concepts and at most two new labelled names per chapter. A gear name must already be in `gear.md` and `canon_names.txt`.
 
@@ -32,7 +32,7 @@ Index and canon: `story/bible/additions-2026-11-29.md`, `gear.md`, `enemies.md`,
 | 11 | **[Nera]**'s white string; Felix's panther steps out of a false wall's shadow and shows the exit; one plain line about keeping a promise; his chest tightens in quiet, then goes loose on one arrow. | 5, 2, 4 |
 | 13 | Lysette's replay holds the grey face a breath longer than the real face; she writes it as a fact, not a name. | 7 |
 | 16 | **[Kest]**'s square guard drags the line; one breath per wall. | 4 |
-| 19 | **[Liss]**'s red thread flips sides; **[Exa]** opens TALL to turn the oven blast (edit the old "door-shield" wording). | 4, 1 |
+| 19 | **[Liss]**'s red thread flips sides; **[Exa]** opens TALL to turn the oven blast (never "door-shield": the shield is tall and flat). | 4, 1 |
 | 20 | The war map has thirteen Crown Wells; Merrow touches the bent front and stops; he is the human obstacle with law, not a monster. | 6, 11 |
 | 22 | One dark figure takes a guard's blade and kneels; Vesk wears the shadow and gives false orders. No human is killed by the soldiers. | 10 |
 | 23 | Thirteen voices from thirteen shadows; the cell yields to an army that is not there. | 10 |

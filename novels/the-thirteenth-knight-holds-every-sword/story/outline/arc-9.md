@@ -11,7 +11,7 @@ Fixed anchors: 400-401 the Tutor's wish | 410 Oriane | 412 duels on floating wea
 
 Block 401-405 | Beat: the Tutor explains the call in plain words; the price is not named. Payoff: Eden decides to go; the circle cannot follow past the threshold.
 Block 406-410 | Beat: the road to Heaven Gate; Oriane the herald (410). Payoff: Oriane becomes a reliable guide.
-Block 411-415 | Beat: weapon-rack duels (412, puzzle): each rack tests one habit of his. Payoff: Floor 1-3 open.
+Block 411-415 | Beat: weapon-rack duels (412, puzzle): each rack tests one habit of his. Payoff: the first duel rack is cleared.
 Block 416-420 | Beat: the entry rule is shown: to pass, he gives a memory. He pays (420): the first small memories of Lysette go missing. Payoff: floor 4 opens. Cost: he counts what he lost instead of saying it.
 Block 421-425 | Beat: floors 5 and 6 (strained); the inner Vault; the Dragon shows itself as Sepiroth (425, aura: some Valkyries kneel, Aethra does not); the mother truth is confirmed. Payoff: the middle floors are his.
 

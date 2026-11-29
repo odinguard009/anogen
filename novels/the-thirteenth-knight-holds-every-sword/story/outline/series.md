@@ -6,7 +6,10 @@ Bounds: MINIMUM 600 chapters, MAXIMUM 1000 chapters. Arcs are NO LONGER fixed at
 - Arc 9 (Heaven Gate, 401-450) was doing two jobs. Split it at the mother-truth anchor: **Arc 9 The Vault (401-425)** and **Arc 10 The Trial (426-450)**. No plot chapter moved.
 - Old arcs 10-17 are renumbered +1 (Skyspine becomes 11, finale becomes 17, epilogue becomes 18). Their chapter numbers stay the same.
 - Old Arc 17 was 50 chapters of slice-of-life with only one fight. Trimmed to **35 chapters (801-835)**. Weddings and epilogue moved inside it: 828 / 830 / 832 / 835.
-- Total 835, inside 600-1000. No chapter file was written or edited; chapters 1-50 are complete and locked.
+- Total 835, inside 600-1000. No chapter file was written or edited. Restart (2026-11-29): the old chapters 1-109 are archived and are NOT canon; production starts again at chapter 1.
+
+## Precedence of numbers (2026-11-29)
+On CHAPTER NUMBERS, `outline/arc-N.md` wins over the bible (bible/arcs-*.md, first-use.md, reveal-ladder.md). On WHAT HAPPENS, the bible wins. If you find a mismatch, fix the bible line to the outline number and log it in ops/decisions.md. Pinned anchors listed below and in series.md always win over both.
 
 ## Revision anchors (still pinned)
 - Mother's death reveal: ch 425 (Arc 9, end of the new short arc). Hints only before.
@@ -18,7 +21,7 @@ Bounds: MINIMUM 600 chapters, MAXIMUM 1000 chapters. Arcs are NO LONGER fixed at
 ## Arc map
 | # | Chapters | Length | Title | Spine |
 |---|---|---|---|---|
-| 1 | 1-50 | 50 | The Rooftop | school + terror; written and locked |
+| 1 | 1-50 | 50 | The Rooftop | school + terror; to be written (restart 2026-11-29) |
 | 2 | 51-100 | 50 | Lanterns and Ledgers | who profits from the fear |
 | 3 | 101-150 | 50 | The Concord | thirteen nations at one table; Lysette learns the truth (140) |
 | 4 | 151-200 | 50 | Argentine | who Eden is when he stops hiding; graduation (200) |

@@ -46,3 +46,5 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] Mirelle struck a Husk unseen beside Eden; Eden wrote a name for Lysette, who did not answer | planted: ch 32 | due: ch 36-44
 - [open] The tall shape in the white fields counts the stones and goes away | planted: ch 32 | due: ch 40-50
 - [open] Who is moving under the Southern Wall (the Choir's hum has a shape) | planted: ch 32 | due: ch 34-42
+- [open] Who told the king that Eden's mother would hate the cold (she has no name in the Wall records) | planted: ch 33 | due: ch 40-50
+- [open] The second envelope (Ysolde asks the king; he refuses on the Wall) | planted: ch 33 | due: ch 36-44

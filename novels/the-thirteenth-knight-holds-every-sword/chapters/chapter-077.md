@@ -64,7 +64,7 @@ There was a name written on the inside of the band, in faded ink.
 
 "Whose is this?" asked Felix.
 
-"Mister Tavish's," said Seraphine. "He teaches Sums in the east wing. He has the grey hat and the grey umbrella and a face like a wet Tuesday." She beamed. "I did it on purpose. Do you think he will notice?"
+"Mister Tavish's," said Seraphine. "He teaches Sums in the east wing. He has the grey hat and the grey umbrella and a sad grey face." She beamed. "I did it on purpose. Do you think he will notice?"
 
 Felix put the hat down, gently, on the table.
 

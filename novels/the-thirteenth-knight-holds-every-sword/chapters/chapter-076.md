@@ -2,7 +2,7 @@
 
 The weather turned hot in the last week of April.
 
-It came all at once, one morning, with no wind and no cloud. The sun came up over the river the way a hot iron, and by ten o'clock the stones of the quay were warm to the touch. The tar on the wharf softened. The gulls sat on the bollards with their beaks open. The dockers stripped to their vests and worked slowly, with their sleeves rolled and their faces shining.
+It came all at once, one morning, with no wind and no cloud. The sun came up over the river and was hot at once, and by ten o'clock the stones of the quay were warm to the touch. The tar on the wharf softened. The gulls sat on the bollards with their beaks open. The dockers stripped to their vests and worked slowly, with their sleeves rolled and their faces shining.
 
 Eden had not expected the heat. He had expected cold, rain, and the grey light of the river. He had brought his coat, and it was too heavy, and he took it off and folded it on the roof of the tram depot.
 
@@ -32,7 +32,7 @@ It was the same as the lamp stones in the lower ring. Those had cracked in the c
 
 * * *
 
-The docker's name was Pim. He was a broad-shouldered man with a sunburned neck and a moustache the way a brush. He had worked on the quay for twenty years, and he did not like the barge.
+The docker's name was Pim. He was a broad-shouldered man with a sunburned neck and a thick brown moustache. He had worked on the quay for twenty years, and he did not like the barge.
 
 "It came up on the night tide," he said, sitting on an upturned crate in the shade of a warehouse wall. He had a tin mug of water in one hand. "Twelve crates in the hold, under a tarp. Labels blank. Nobody told us what was in them. We were told not to look."
 

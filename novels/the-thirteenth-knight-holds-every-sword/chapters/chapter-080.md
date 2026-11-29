@@ -58,7 +58,7 @@ Lysette did not look up at him.
 
 The cellar was colder than the lodge above.
 
-The stone walls sweated. The lamp on the wall guttered in a draught from somewhere below. The guard who met them at the top of the stair was a heavy, tired man with a bushy red beard and a face like a boiled ham. He looked at Lysette's letter, and then at Eden, and then at the bundle of papers under Eden's arm.
+The stone walls sweated. The lamp on the wall guttered in a draught from somewhere below. The guard who met them at the top of the stair was a heavy, tired man with a bushy red beard and a red, tired face. He looked at Lysette's letter, and then at Eden, and then at the bundle of papers under Eden's arm.
 
 "You are not on the list," he said.
 

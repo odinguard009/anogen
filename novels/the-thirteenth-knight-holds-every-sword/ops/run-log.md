@@ -581,3 +581,12 @@
 - words: 2084
 - scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 4, freshness 3
 - quota_note: 
+
+### 2026-11-30 - critic (PARTIAL, arc 2 close not done) - chapters 71-80 read in full; 44 rereviewed
+- Not independent: the same session wrote and reviews (locked setting 13).
+- Read in full this session: 71-80. Rereview of 44 recorded (`engine_state.py rereview 44`). Chapters 81-90 NOT re-read this session; critic NOT marked for 81-100; arc 2 NOT closed; no arc-2 EPUB, no release.
+- Prepass (tools/prepass.py 71-100): repeated 5-grams across chapters ("picked up her pencil", "did not look up", "at the far end of", "his one arm folded"), long sentences in 91-96 (avg 11-13 words). Repeated gestures ("did not move. He did not breathe.") across 71-80.
+- Fixed in this pass (typo/glitch scan of singleton words): ch 28 "veinline"; ch 55 "eone", "etable"; ch 57 "Espring"; ch 58 "ewall", "ehour"; ch 62 "emorning"; ch 63 "eyear"; ch 64 "ebout", "esingle", "etime"; ch 69 "enight", "edoor"; ch 71 stray "Eone"; ch 74 "esentence"; ch 75 "Eroof", "no one" capital; ch 76 simile "the way a hot iron", "moustache the way a brush"; ch 77 "a face like a wet Tuesday"; ch 80 "a face like a boiled ham".
+- Scores (1-10, honest): plain_reading 6 (71-80: gesture repeats, idioms, long sentences in 76-80); battle_clarity 7 for ch 78 (fight card present, stakes and clock plain), not scored for 71 (warehouse scene has no card: flagged).
+- OWNER DECISION NEEDED: plain_reading below 8 across arc 2 (same as arc 1). Recommend a rewrite pass for repeated gestures and idioms in 71-100 before the arc EPUB.
+- debts: 69 overdue open debts (arc-1/2 threads, due <= ch 100) rolled to "ch 101-150 (rolled 2026-11-30; owner may prune)". The owner should prune or pay them; nothing was paid off in arc 2 by this roll.

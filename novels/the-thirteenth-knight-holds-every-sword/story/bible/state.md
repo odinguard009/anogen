@@ -1,10 +1,10 @@
 # State (restart 2026-11-29)
 
-## Now (after ch 46, Wed 27 Jan, camp burning, Eden POV)
-- Forty people are on the kitchen step. Eden's black opening under the wagon's shadow swallowed the Husks in the north lane.
-- Rowan used [Ithe] and went cold. Clara used [Wyl] to hold him and turned the stones green for one second.
-- Valerius rode in on a black horse with a pale blue pennant and froze the burning gate for one breath. He stared at Eden and rode off.
-- Clara ran into the smoke for the red-eared conscript at the stable door. The first Husk reached them both. Outcome is open.
+## Now (after ch 47, Wed 27 Jan, night, Eden POV)
+- Thessa is with Felix. It answered to the name "Perrin" on the grip and called Felix's name back. A silver feather mark sits inside its rim, the same mark as the one inside Eden's glove.
+- Clara took a Husk's blow for the red-eared conscript. Her wound's grey edges were closed with [Wyl] light. She has not woken.
+- Rowan holds the stable with a plain baton and says Clara's name.
+- The conscript is safe in the barracks with a cadet.
 
 ## Next
-- Ch 47 (Wed 27 Jan, night): hold the corridor to the barracks. Eden cannot be in two places; Felix can. Felix uses [Thessa] (the round shield that always returns to his arm). Clara is badly wounded shielding the conscript; she can close the wound and it costs her. Rowan holds beside her. Hook: Felix, holding the relic, sees the feather mark inside it.
+- Ch 48 (Thu 28 Jan): hunt the grafted Crown leading the attack. Strent arrives first, somehow, organizing the teachers with calm. The Crown of Gallowmarch, Desmond Harrow, is fanatic and greying. Eden goes through fire and tents; a burning tent's collapsing shadow becomes a door. [Grask] (Harrow's grafted arm swells grey and grabs; each use greys him). Hook: Harrow has a knife at a conscript boy's throat in plain view.

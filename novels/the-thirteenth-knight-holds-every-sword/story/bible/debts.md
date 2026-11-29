@@ -79,5 +79,7 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 
 - [open] The Mawgate opened under the camp when the Veil died; the barracks are cut off by the fire | planted: ch 45 | due: ch 46-47
 - [open] The court stairs in PR 110: a man with Lysette's eyes and grey under his skin, Eden's blade, his confirm mark (Lysette does not know) | planted: ch 45 | due: ch 50-58- [open] Does Clara reach the red-eared conscript at the stable door (the first Husk reached them both) | planted: ch 46 | due: ch 47
-- [open] Rowan went cold after [Ithe]; Clara's [Wyl] held him | planted: ch 46 | due: ch 47-48
+- [open] Rowan went cold after [Ithe]; Clara's [Wyl] held him | planted: ch 46 | due: ch 48-50
 - [open] Valerius on the black horse froze the burning gate and stared at Eden (why, and what he saw) | planted: ch 46 | due: ch 50-58
+- [open] Who is Perrin (the name on Thessa's grip; the shield called Felix's name) | planted: ch 47 | due: ch 50-58
+- [open] The feather mark inside Thessa's rim and inside Eden's glove: whose mark, and why both | planted: ch 47 | due: ch 50-58

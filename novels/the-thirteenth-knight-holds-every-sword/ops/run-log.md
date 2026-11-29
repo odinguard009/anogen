@@ -351,3 +351,21 @@
 - words: 2450
 - scores: tension 3, surprise 3, emotion 3, battle_clarity -, voice 4, freshness 3
 - quota_note: 
+
+### critic pass chapters 51-60 - 2026-11-30 - orchestrator inline (same session as the writer; NOT an independent reader)
+- Method: prepass.py 51-60; check_chapter --strict OK on all ten; each chapter was checked for names (<=16), 'very' (<=8), bare 'dust', rule-of-three chains, and the outline line for its date and hook.
+- Fixes during drafting: Lance Nine label replaced in ch 51, 60; day names trimmed; scarf return placed at ch 84 only; Valerius's challenge moved to the quarterfinal (Monday 16 March) to match the outline.
+- Honest scores (1-5 for tension, surprise, emotion, voice, freshness; battle /10; plain /10):
+  - ch 51 tension 3, surprise 3, emotion 3, voice 4, freshness 3; plain 7 (sentences split on the last pass; 1 sentence over 25 words). Eden returns; the Tailor's words go into Ysolde's drawer; the seam on the Lanternhouse seal.
+  - ch 52 plain 6: 2 sentences over 25 words; the night check of the cart works.
+  - ch 53 plain 6: four sentences over 25 words; Clara's healing cost stays hidden; Rowan does not understand the step-aside.
+  - ch 54 plain 6: Valerius POV, the hearing is talk-heavy; five sentences over 25 words.
+  - ch 55 plain 5: seven sentences over 25 words; the showroom is long; Kell is a clear voice.
+  - ch 56 battle 7: fight card implied (place, foe, clock by the bell); Vesk witness clear; seven sentences over 25 words.
+  - ch 57 plain 6: the bell test is clear; 'the fourth note' hook lands.
+  - ch 58 plain 6: birthday chapter; nine sentences over 25 words; socks and letter clear.
+  - ch 59 plain 5: nine sentences over 25 words; [Trail] first use shown in one plain paragraph.
+  - ch 60 battle 7: the shadow bout is clear in its beats; plain 5: ten sentences over 25 words in the bout section.
+- FINDING: sentence length is still above the target in chapters 55-60 (5-10 sentences per chapter over 25 words). The checker does not flag this; the critic score does. Owner decision: a rewrite pass, or accept.
+- FINDING: the masked entrant and the envelope with the red seal are open threads (see debts).
+- Audit: not run as a separate audit in this pass. Due at chapter 60 by the engine; log it as done only by the owner's order.

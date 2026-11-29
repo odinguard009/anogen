@@ -9,7 +9,7 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] Okoru watches Eden too long after the arms class | planted: ch 4 | due: ch 60-100 (rolled)
 - [open] The grey dust in the construct core and the oiled north wall | planted: ch 5 | due: ch 60-100 (rolled)
 - [open] Who signed for Drill Master Stenn after his death (clerk afraid) | planted: ch 6 | due: ch 60-90 (carried from arc 1)
-- [open] Rowan's light matches the Lirenne banner | planted: ch 6 | due: ch 40-60
+- [open] Rowan's light matches the Lirenne banner | planted: ch 6 | due: ch 80-100 (rolled)
 - [open] Who taught Eden the shield (Okoru: "a dead woman") | planted: ch 6 | due: ch 60-100 (rolled)
 - [paid ch 24] The black card "Remember Thornmere" (page forty of the grammar book); the Embers name the card at the Ball
 - [open] The doctor who wrote "roofs" (Lysette will find him) | planted: ch 7 | due: ch 60-100 (rolled)
@@ -64,7 +64,7 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] Who is Mirelle (she watches Eden's oil line and says 'Good') | planted: ch 39 | due: ch 60-90 (carried from arc 1)
 - [open] The one-armed man buried by the south gate who tied the bells with threads (Okoru's story) | planted: ch 39 | due: ch 60-90 (carried from arc 1)
 - [paid ch 45] Who wears the groundskeeper's boots (the groundskeeper was a Veil; he burned the oil line)
-- [open] Liora's sealed envelope marked 'Ysolde' in the Seal safe (unopened) | planted: ch 40 | due: ch 50-60
+- [open] Liora's sealed envelope marked 'Ysolde' in the Seal safe (unopened) | planted: ch 40 | due: ch 80-100 (rolled)
 - [open] Physician Wendell: where he went after Liora's death (file mostly removed) | planted: ch 40 | due: ch 60-100 (rolled)
 - [open] The Duke asked the Seal in pencil to keep his son off every list | planted: ch 40 | due: ch 60-90 (carried from arc 1)
 - [open] The one who pours the oil (the grafted man's words; who walks the old road) | planted: ch 41 | due: ch 60-100 (rolled)
@@ -75,7 +75,7 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [paid ch 45] The groundskeeper's shadow does not move with his breath (the Veil tell; Lysette saw it at the fire)
 - [open] Felix checked the oil lines on the east fence and said nothing | planted: ch 43 | due: ch 60-90 (carried from arc 1)
 - [open] Who sent the Ashen men after Rowan (grey cloaks, ash-grey arm bands) | planted: ch 44 | due: ch 60-100 (rolled)
-- [open] Whose hand mended Thessa's gold thread ('someone I know', the Dragon will not say) | planted: ch 44 | due: ch 52-60
+- [open] Whose hand mended Thessa's gold thread ('someone I know', the Dragon will not say) | planted: ch 44 | due: ch 80-100 (rolled)
 
 - [paid ch 47] The Mawgate opened under the camp when the Veil died; the barracks were cut off by the fire (the corridor was held with Thessa) | planted: ch 45
 - [open] The court stairs in PR 110: a man with Lysette's eyes and grey under his skin, Eden's blade, his confirm mark (Lysette does not know) | planted: ch 45 | due: ch 60-100 (rolled)- [open] Does Clara reach the red-eared conscript at the stable door (the first Husk reached them both) | planted: ch 46 | due: ch 47

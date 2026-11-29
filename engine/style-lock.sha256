@@ -1,4 +1,5 @@
-# Style lock (locked settings 23 and 24). sha256 of each file with LF line endings. Update ONLY on the owner's explicit order.
+# Style lock (locked settings 23 and 24; check_chapter.py added 2026-11-29 so the guards cannot be loosened quietly). sha256 of each file with LF line endings. Update ONLY on the owner's explicit order.
 09914fc31a0eee66b5527327176158fe86616cd8882a480c04cf07f39e930847  novels/the-thirteenth-knight-holds-every-sword/story/style/style-pack.md
 a9414ce61c467c33b2be5e8f50eb4deecf6db6b9725629c83164de1cf16c0eda  engine/WRITER-GUIDE.md
 ec1699edf56cec0bd6679deb13a066b23f81e74500e232ed5c0648892f1aa5b6  engine/CRAFT-SKILLS.md
+e7f8104a3c2f70bcf613cdcb5d5fb75ce5c8603ceca4b393e45ba2dec4232d47  tools/check_chapter.py

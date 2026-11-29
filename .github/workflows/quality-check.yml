@@ -18,6 +18,6 @@ jobs:
         with:
           python-version: '3.12'
       - name: Validate chapters
-        run: python tools/validate.py 1-50
+        run: python tools/validate.py
       - name: Milestone check
         run: python tools/milestone_check.py

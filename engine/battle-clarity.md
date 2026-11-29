@@ -23,4 +23,4 @@ Show the setup, surprise with the result: never hide what the hero is doing; hid
 From the text alone, write the positions and the five beats in five lines. If a line cannot be written, the fight is not clear: rewrite it. Critic `battle_clarity` score: below 8/10 = FAIL, rewrite the scene.
 
 ## 5. Guard (tools/check_chapter.py `battle_check`)
-For chapters marked `type: battle` in the outline: action sentence mean > 14 words, more than 2 action sentences of 25+ words, more than 6 mentions of "Door", missing `card:` in the outline. WARNING for chapters 1-50 (arc 1 is being repaired); ERROR from chapter 51.
+For chapters marked `type: battle` in the outline: action sentence mean > 14 words, more than 2 action sentences of 25+ words, more than 6 mentions of "Door", missing `card:` in the outline. ERROR for every chapter (owner order 2026-11-29: production restarted).

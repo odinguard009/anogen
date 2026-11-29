@@ -67,3 +67,9 @@
 - Rule written in outline/series.md: chapter NUMBERS follow outline/arc-N.md; WHAT HAPPENS follows the bible. Bible lines for arcs 2-3 (arcs-1.md, arcs-3.md) were moved to the outline numbers (Rowan let go 85, grafts 91, Volkhovar money 79/92, parade 86-89, arc 2 ends 26 June, Rowan's blood 106, Lists lost at 63).
 - Stale restart wording removed from series.md and arc-1.md; arc-14 ch 637 is an emotional chapter (no comedy); arc-9 "floors 1-3" removed (not in canon).
 - OPEN: tools/check_chapter.py gives only WARNINGS for battle and plain checks on chapters 1-50 (legacy leniency, lines 80 and 136). After the restart this weakens the guards for the new arc 1. Needs the owner's order to change (locked tool).
+
+## 2026-11-29 guards for every chapter and final lock (owner order: fix and prepare everything, then lock)
+- tools/check_chapter.py: battle and plain checks are ERRORS for every chapter (no legacy leniency for ch 1-50). Rule text in AGENTS.md, engine/locked-settings.md (settings 18, 19), battle-clarity.md, plain-reading.md, batch-critic-prompt.md matches.
+- arc-3.md battle lines 120, 132, 146-149 got fight cards (a missing card is now an error from chapter 1).
+- tools/start.py no longer reports an error on a fresh start (no chapters yet). The Quality Check workflow validates only written chapters.
+- engine/style-lock.sha256 now also locks tools/check_chapter.py (changing it without the owner's order fails policy_check and CI).

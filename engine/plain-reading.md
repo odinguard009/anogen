@@ -20,7 +20,7 @@ Owner's complaint (ch 6 and 7): he could not understand the scenes; many sentenc
 Critic `plain_reading` score: below 8/10 = FAIL, rewrite the scene.
 
 ## Guard (tools/check_chapter.py `plain_check`)
-Finds only: riddle replies (more than 1), surnames used before narration links them, runs of 8+ bare short dialogue lines. It cannot tell whether a scene makes sense; the self-test is the real check. WARNING for chapters 1-50, ERROR from chapter 51.
+Finds only: riddle replies (more than 1), surnames used before narration links them, runs of 8+ bare short dialogue lines. It cannot tell whether a scene makes sense; the self-test is the real check. ERROR for every chapter (owner order 2026-11-29: production restarted).
 
 ## Style reference (owner order 2026-11-29)
 The language level, rhythm, paragraph shape, narrator remarks and word map are defined ONLY in `story/style/style-pack.md`. The owner's favourite web novel is the pace and clarity reference; its text is never quoted or copied in this repo. The older "Reference standard" excerpts, the "stricter rules for low-level learners" list (shorter chapters, mood-metaphor ban, analogy ban, 'no riddle replies' counts) and the audience_check mood/analogy rules are REMOVED: they produced chopped, flat prose. What stays in this file is rules 1-10 above (every line makes sense, jokes get a plain beat, one name per person, numbers add up, scenes open with purpose and end with a change).

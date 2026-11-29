@@ -237,3 +237,9 @@
 - Battle clarity self-score: ch 16 = 8/10, ch 17 = 8/10, ch 11 = 7/10 (graded maze uses one clear turn and witness). No fail below 8 on the two duels; other chapters '-'.
 - Plain language: no banned phrase, no bare dust, no capital Door in narration; [Rill], [Witness], [Injunction], [Hinge], [Kest], [Nera] all have on-page first-use descriptions. No early reveal.
 - No changes made. Known limit: same session wrote and judged; this is a text read plus scripts, not an independent reviewer.
+
+### 2026-11-29 02:21 UTC (09:21 WIB) - tulis bab berikutnya - chapter 21 - ok
+- words: 2000
+- scores: tension 3, surprise 3, emotion 4, battle_clarity -, voice 4, freshness 4
+- notes: locket; Black Thirteen rumour; decides to go
+- quota_note: 

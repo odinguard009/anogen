@@ -412,4 +412,10 @@
 - words: 2105
 - scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 5, freshness 4
 - notes: Thessa loan; Perrin answers; panther exit; Clara grey wound
+- quota_note:
+
+### 2026-11-29 06:24 UTC (13:24 WIB) - tulis bab berikutnya - chapter 48 - ok
+- words: 2149
+- scores: tension 3, surprise 4, emotion 4, battle_clarity 8, voice 4, freshness 4
+- notes: Grask first use; tent-shadow door; Strent arrives early; knife at boy
 - quota_note: 

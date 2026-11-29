@@ -621,4 +621,10 @@
 - words: 2112
 - scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 4, freshness 4
 - notes: barge leaves; Veil in cabin; rolled banner; false bottom rolls
+- quota_note:
+
+### 2026-11-29 07:15 UTC (14:15 WIB) - tulis bab berikutnya - chapter 77 - ok
+- words: 2105
+- scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 4, freshness 4
+- notes: dull drills; hat swaps; bell rings once; cellar stone cracks
 - quota_note: 

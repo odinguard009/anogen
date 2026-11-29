@@ -65,3 +65,7 @@ hook: question | open: Who did the Dragon promise? | Who paints the rose marks? 
 ## Ch 16 - The Ladder Duel
 Crown Prince Valerius Aurenmark calls a Ladder duel in front of the whole year. Lysette reads Valerius's record with Eden: "Do not lose badly. Do not win either." Felix and Rowan come as seconds, with bread. In the duel yard Valerius draws three walls with his greatsword: "This line is not crossed." He calls it [Injunction]. Eden is pressed toward the south bench, then uses the old [Hinge] pivot, hooks Valerius's elbow, and stops the blunt lance tip a finger from the knee as the bell rings. Okoru: "He stopped it." Valerius drops his sword. "Again. And this time try."
 hook: reversal | open: Why did Valerius want to see Eden fight? | Who taught Okoru the Hinge step? | What is Valerius's Verdict made of?
+
+## Ch 17 - A Finger's Width
+The rematch on Wednesday. Eden plans a narrow loss: he shows a small weakness, takes a clean touch on the shoulder, then steps in and stops the lance tip against Valerius's chest as the bell rings. The judges count it for Valerius. Valerius is furious: "You held back." He says: "My father knows who you are. So do I. Next time I will make you show them." Okoru: "Cleanly done." Lysette bandages Eden's knuckles too tightly and says she wrote down the width.
+hook: threat | open: Who is the grey shape at the north gate? | What does the king know? | Why does Lysette measure everything?

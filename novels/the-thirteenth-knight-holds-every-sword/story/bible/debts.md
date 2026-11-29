@@ -11,7 +11,7 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] Who signed for Drill Master Stenn after his death (clerk afraid) | planted: ch 6 | due: ch 16-28 (extended: the clerk and the signature come back with the Stenn plot)
 - [open] Rowan's light matches the Lirenne banner | planted: ch 6 | due: ch 40-60
 - [open] Who taught Eden the shield (Okoru: "a dead woman") | planted: ch 6 | due: ch 39-46
-- [open] The black card "Remember Thornmere" (page forty of the grammar book) | planted: ch 7 | due: ch 8-16
+- [open] The black card "Remember Thornmere" (page forty of the grammar book) | planted: ch 7 | due: ch 18-30 (extended: the Thornmere card runs on with the Ember plot)
 - [open] The doctor who wrote "roofs" (Lysette will find him) | planted: ch 7 | due: ch 14-22
 - [open] Who paid Corran (grey dust thief) | planted: ch 8 | due: ch 12-18
 - [open] Strent knows the lullaby and "Thornmere" | planted: ch 8 | due: ch 16-30 (Strent is the Tailor, reveal 185)
@@ -27,3 +27,5 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] The pale square on the Committee wall (frame removed) | planted: ch 13 | due: ch 20-30
 - [open] The Dragon promised someone (who?) | planted: ch 15 | due: ch 30-40
 - [open] The rose mark (Embers) and the house on Tanner's Row | planted: ch 15 | due: ch 25-35
+- [open] "My father knows who you are. So do I." (Valerius) | planted: ch 17 | due: ch 25-35
+- [open] The grey shape at the north gate (Valerius's shadow / unknown) | planted: ch 17 | due: ch 25-35

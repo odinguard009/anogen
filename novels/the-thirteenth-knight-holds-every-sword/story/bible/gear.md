@@ -19,6 +19,13 @@ Shape canon: **[Exa]** opens into a TALL black shield, not a round one. **[Thess
 | **[Umra]** | Black plate with a faint gold line along every seam and the helm edge; narrow helm slit; white thread where a face should be | Lives in his shadow. Armor applies at once (armor.md), and the plates go back into the shadow the same way | Full armor, Garo-style; the Tolls are the clock | Frost; anyone who sees it knows the Thirteenth Vigil | "the black plates" | ch 3 |
 | **[Aster]** | Silver line at every joint on black plate; a mother's mark inside the helm | A Raiment kept in a house vault, never in the shadow; it can only be lent | Anti-invader Raiment; a rare loan | Seven Tolls; silence after use | "the silver-lined armor" | later arc |
 
+**Eden's look and aura, at first use (plain words, owner order 2026-11-29):**
+- **[Umra]**: the gold seams flash once as the plates cover him, the air goes still, and the gold lines glow faintly in the dark like wire. Lamps lean a little toward him for one breath.
+- **[Exa]**: when it opens, a thin gold ring spins round the iron rim, and the shadow under the shield goes darker than the rest of the floor.
+- **[Inead]**: the gold motes turn round the blade in a slow ring, the air hums, and the light turns a Veil's face to glass.
+- **[Corvine]** (see spirits.md): its eyes light gold, its hoofprints stay as dark marks for one breath, and its armor layer folds over Eden's back with a sound like a bell.
+- **Eden in a fight**: the lamps dim a little around him. His black plate takes the light and gives back only the gold lines. Nobody mistakes him for a boy on a roof.
+
 ## The circle (owner order 2026-11-29: each user's gear has its own storage and its own corak)
 
 | User | Gear | Corak and one visible detail | Storage (how it comes and goes) | How it is used | Limit / cost | Plain phrase | First on page |

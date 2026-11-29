@@ -55,7 +55,7 @@ ACTION_RE = re.compile(r"\b(struck|swung|cut|drove|caught|stepped|knocked|opened
 def battle_check(num, body):
     """Battle clarity guard (locked setting 18). Returns (warnings, errors). Supporting guard only: it measures
     sentence length and crowding, not whether the fight is clear. The fight card in the outline is the real fix.
-    For chapters 1-50 findings are warnings; from chapter 51 on they are errors."""
+    Findings are errors for every chapter (owner order 2026-11-29: production restarted, no legacy leniency)."""
     if not num:
         return [], []
     outline = "\n".join(read(f) for f in sorted((STORY / "outline").glob("arc-*.md")))
@@ -77,7 +77,7 @@ def battle_check(num, body):
         found.append(f"battle: 'Door' appears {doors} times (max 6): say what the reader sees, not the word")
     if "card:" not in m.group(1):
         found.append("battle: the outline line has no 'card:' (fight card: place=...; foe=...; stakes=...; clock=...; beats=bait>ahead>turn>finish>witness; new=one mechanic)")
-    return (found, []) if num <= 50 else ([], found)
+    return ([], found)
 
 
 RIDDLES = ["that is not an answer", "it is the only one i have", "it is the only one", "that is not a reason", "that is not the same", "that is not the test", "that is not a good sum"]
@@ -85,7 +85,7 @@ RIDDLES = ["that is not an answer", "it is the only one i have", "it is the only
 
 def plain_check(num, body):
     """Plain Reading guard (locked setting 19). Supporting guard only: it finds riddle replies, unlinked surnames and
-    long runs of bare dialogue; it cannot tell whether a scene makes sense. WARNING for ch 1-50, ERROR from ch 51."""
+    long runs of bare dialogue; it cannot tell whether a scene makes sense. ERROR for every chapter (restart 2026-11-29)."""
     if not num:
         return [], []
     found = []
@@ -133,7 +133,7 @@ def plain_check(num, body):
             run = 0
     if best >= 8:
         found.append(f"plain: a run of {best} bare short dialogue lines with no action or narration (max 7): show who speaks and what is meant")
-    return (soft + found, []) if num <= 50 else (soft, found)
+    return (soft, found)
 
 
 

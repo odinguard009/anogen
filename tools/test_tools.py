@@ -872,7 +872,7 @@ def main():
               "## Ch 1 - One\nSummary one.\n\n## Ch 2 - Two\nSummary two.\n\n## Ch 3 - Three\nSummary three.\n")
         write(root / "story/outline/series.md", "Series arc text.")
         write(root / "story/outline/arc-1.md",
-              "Ch 4 | goal: a | conflict: b | payoff: c | hook: d | pov: first | type: battle\n"
+              "Ch 4 | goal: a | conflict: b | payoff: c | hook: d | pov: first | card: place=yard; foe=a guard; stakes=the gate; clock=the bell; beats=bait>ahead>turn>finish>witness; new=none | type: battle\n"
               "Ch 5 | goal: a | conflict: b | payoff: c | hook: d | pov: first | type: quiet\n")
         write(root / "story/outline/pacing.md", "Ch 3: tense\nCh 4: calm\n")
         write(root / "ops/engine.json", json.dumps({"arcs": {}, "batch": {
@@ -1079,7 +1079,7 @@ def main():
     if FAILS:
         print("\nFAILED:", ", ".join(FAILS))
         sys.exit(1)
-    # battle clarity guard (locked setting 18): warning for ch <= 50, error from ch 51
+    # battle clarity guard (locked setting 18): error for every chapter (restart 2026-11-29)
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     import check_chapter as _cc
     _long = ("He struck the arm and swung the lance and cut across the hall and caught the blade and " * 3 + "ran.")
@@ -1092,7 +1092,7 @@ def main():
     _old = _cc.STORY; _cc.STORY = _d
     try:
         _w, _e = _cc.battle_check(50, "Quiet text.")
-        assert _w and not _e, "ch 50 missing card = warning only"
+        assert _e and not _w, "ch 50 missing card = error"
         _w, _e = _cc.battle_check(51, "Quiet text.")
         assert _e and not _w, "ch 51 missing card = error"
     finally:
@@ -1102,7 +1102,7 @@ def main():
     assert (_w, _e) == ([], [])
     _body = "That is not an answer.\n\nIt is the only one I have.\n\nNarration."
     _w, _e = _cc.plain_check(50, _body)
-    assert _w and not _e, "ch 50 riddles = warning"
+    assert _e and not _w, "ch 50 riddles = error"
     _w, _e = _cc.plain_check(51, _body)
     assert _e and not _w, "ch 51 riddles = error"
     print("  ok plain_check phases")

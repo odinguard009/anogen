@@ -24,7 +24,7 @@ The office smelled of cold tea and wet wool, as it always did. The window was op
 
 She put the pen down.
 
-"So I have given the council both readings, and I have given them the same ledger." she said. "Which is what I was told to do."
+"So I have given the council both readings, and I have given them the same ledger," she said. "Which is what I was told to do."
 
 * * *
 
@@ -90,7 +90,7 @@ It was the smallest. It held only a few sheets, tied with a paper clip. Eden cou
 
 "Why not?"
 
-"Because it is not a fact," said Ysolde. "A fact can be checked. That is not a sentence anyone can check. It is only a voice." "It is a sentence. And a sentence like that does not belong in an inquiry, or in a war. It belongs in the drawer of the one man who wrote it, until he is ready to read it aloud himself."
+"Because it is not a fact," said Ysolde. "A fact can be checked. That is not a sentence anyone can check. It is only a voice. It is a sentence, and a sentence like that does not belong in an inquiry, or in a war. It belongs in the drawer of the one man who wrote it, until he is ready to read it aloud himself."
 
 Eden looked at the paper clip.
 
@@ -99,6 +99,14 @@ He thought of the round, neat hand on the back of the card in the boy's pocket. 
 "Kell," he said. He did not need to ask it as a question.
 
 "Yes." Ysolde closed the third pile carefully, and laid her hand flat on top of it. "He wrote it, Wren. He wrote it in the margin of his own ledger, in pencil, so that he could rub it out if anybody ever asked him what it meant. And he left it there, because he is a man who cannot resist a joke."
+
+"Why would he want me at the back door?" asked Eden.
+
+"Because Kell wants nothing from the front," said Ysolde. "The front is for Halberg and the old men. Kell only wants to see who goes to the back, and who looks at the water when they get there." She pulled the black tape tight and tied a knot. "He has been watching you since the lamp-house, Wren. That is why this line is in his hand, and why it is in my pile."
+
+"That is worse," said Eden.
+
+"Yes," said Ysolde. "I thought you would say so."
 
 * * *
 
@@ -126,7 +134,7 @@ It was a Seal officer, with his cap under his arm and a folded sheet of paper in
 
 The officer unfolded the sheet and cleared his throat.
 
-"The peace party delegation, in its first sitting at Solmarch on the second of the next month, requires an escort for its back door," he read. "The peace office has asked for a cadet of the Vigil to attend the door on the river side. The request has been approved by Halberg. The office's office has added one further condition."
+"The peace party delegation, in its first sitting at Solmarch on the second of the next month, requires an escort for its back door," he read. "The peace office has asked for a cadet of the Vigil to attend the door on the river side. The request has been approved by Halberg. The office has added one further condition."
 
 He looked up, very directly, at Eden.
 

@@ -568,6 +568,6 @@
 - quota_note:
 
 ### 2026-11-29 22:15 UTC (05:15 WIB) - tulis bab berikutnya - chapter 98 - ok
-- words: 2005
+- words: 2098
 - scores: tension 3, surprise 4, emotion 3, battle_clarity -, voice 4, freshness 3
 - quota_note: 

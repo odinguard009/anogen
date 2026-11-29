@@ -1,10 +1,10 @@
-# State (after ch 73, Sun 12 Apr, Eden POV)
+# State (after ch 74, Sat 18 Apr, Lysette POV)
 
 ## Now
-- The lamp test: the pencil copy did not move. Real seam (in the infirmary) is untested in light. Lysette expects it to turn toward light; unknown in window light.
-- The king came to Ysolde to ask for the second envelope. Ysolde refused. The king said he will "ask the boy". He said to Eden: "Your scarf is very warm. It suits you."
-- Ysolde's report leaves out the seam and the cellar. The Seal has new rights to search and hold suspects under the Vigil's name.
-- Beatrix Hollen asked Lysette to join the task force. Lysette's hand is on the brass device. Beatrix knows about the white light in Lysette's notes.
+- Lysette declined the Seal Task Force invitation. Her mother said nothing more after the lodge bell. The invitation is folded in the drawer with the old letter and the handkerchief.
+- Lysette has seen the figure in a grey coat, with a white light, in three replays (the Wall lane, the junior ring sand, and the Witness of Harrow's death). It is not a Veil or a man.
+- Eden: "Then do not hunt him. Count him."
+- Sniper killed a Lanternhouse guard on the old quay roof before dawn. One bullet under the breastbone; the lock whole; the key in the guard's pocket.
 
 ## Next
-- Ch 74 (Mon 13 to Sat 18 Apr): interlude, Lysette POV. She considers the task force. Her mother's letter about duty and House Hollen's shame. She does not want to hunt the person she half sees. She files the invitation and does not answer it. Hook: Hald shoots a Lanternhouse guard from a roof and leaves the lock whole.
+- Ch 75 (Sun 19 to Thu 23 Apr): Eden sees the sniper (Hald) on a roof over the docks with a long gun; he aims at the wrong man and does not fire. Eden learns the name from a porter; Felix keeps the count. The docks hold a barge bound for Solmarch (hook: threat).

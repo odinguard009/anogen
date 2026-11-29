@@ -46,7 +46,7 @@ The Embers looked at each other.
 
 The man with the scar hesitated.
 
-Vesk smiled, and the Ember's face did not move. Only the shadow under the lamp leaned forward, very slightly, toward the table.
+The Ember's mouth curved in a smile that was not his. Only the shadow under the lamp leaned forward, very slightly, toward the table.
 
 The four Embers began to gather.
 

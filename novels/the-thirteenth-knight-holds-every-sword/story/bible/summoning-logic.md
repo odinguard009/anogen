@@ -49,3 +49,13 @@ A bonded knight may also send a small item through Stillwater without calling th
 - **Exa** is Door gear.
 - **Felix's [Nera]** comes up through the carry-call from Stillwater.
 - **Ch 3** ("left the sheath", Inead from the shadow) and **ch 13** (Inead's motes from the shadow) are flagged for the later revision pass. Not edited here.
+
+## Timing of storage (advisor-checked 2026-11-29)
+- **Clara:** she carries [Mora] in her hand until her Green Line (ch 46). Only after that does the staff sink into stone. Chapters 1-45 show her carrying it.
+- **Seraphine:** in arc 1 she lifts [Liss] out of the red hatbox by hand, in plain sight. The Mischief swap becomes her storage only after Mischief's first use (ch 35), with practice at 60, 66 and 77.
+- **Felix:** [Nera] is carried on his back in arc 1 (ch 8). The carry-call from Stillwater first appears in ch 11, when the panther is introduced.
+- **Valerius:** [Kest] rises out of the line he draws at first use (ch 16), and goes back into it after.
+
+## The true layer of the feather (reveal ch 175)
+The silver feather stamped inside Eden's gauntlet cuff is the mark of his mother's Keeping. At age 10 Liora's Keeping sealed his Door (powers.md). The feather is the seal's mark, and it sits inside the gauntlet because the Umra plate is Door gear. Eden does not know this until ch 175; in arc 1 and 2 the reader sees only the mark.
+

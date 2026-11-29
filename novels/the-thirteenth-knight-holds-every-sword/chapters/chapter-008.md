@@ -92,7 +92,7 @@ The man's eyes went to it, and then back to Eden, and something in his face chan
 
 The door at the far end of the workshop opened.
 
-It was Felix, a **[Silent Assassin]**. He had come down the stairs behind Eden, quiet as a cat. He put two fingers on the floor, and a dark rifle, **[Nera]**, rose out of the shadow under his hand, with a scope ring of thin brass and one grey feather tied to the bolt. Now he stood in the doorway with the rifle held low across his hips and his feet braced across the frame. His face was pale in the moonlight, and very serious.
+It was Felix, a **[Silent Assassin]**. He had come down the stairs behind Eden, quiet as a cat. He had the rifle, **[Nera]**, slung across his back. It was dark steel, with a scope ring of thin brass and one grey feather tied to the bolt. Now he stood in the doorway with the rifle held low across his hips and his feet braced across the frame. His face was pale in the moonlight, and very serious.
 
 "I have the passage," Felix said. "Nobody comes in or out this way. Nobody."
 

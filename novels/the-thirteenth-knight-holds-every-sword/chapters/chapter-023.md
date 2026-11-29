@@ -68,7 +68,7 @@ It came from the shadow under the stairs. Then from the shadow beside the front 
 
 Thirteen voices, from thirteen shadows, in thirteen places. It was the sound of a hall full of people who were not there.
 
-**[Knock and Answer]**, Eden thought. Gorrath's label. The shadows answering one another, and the Embers trying to find who was speaking.
+**[Knock and Answer]**, Eden thought. The air in the hall hummed like a struck glass. Gorrath's label. The shadows answering one another, and the Embers trying to find who was speaking.
 
 The first guard dropped to his knees. He pointed his rifle at the wall, then at the ceiling, then at the open kitchen door, where Eden stood. His hands were shaking.
 

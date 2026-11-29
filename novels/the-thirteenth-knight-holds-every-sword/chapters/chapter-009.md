@@ -124,7 +124,7 @@ It was not a grand room. There was a fire in a small grate. There were books sta
 
 King Theodric IV sat in the chair with his feet on a stool. He was in his late forties, and he looked older than that. His hair was grey at the sides, and his eyes were kind and anxious, like a man who had been asked to carry something heavy and was afraid he would drop it.
 
-Beside his chair, on a small table, stood a long silver sword, **[Tamu]**, in a plain scabbard. Its hilt was worn smooth with use.
+Beside his chair, on a small table, stood a long silver sword, **[Tamu]**, in a plain scabbard. Its hilt was worn smooth with use, and a faint cold light ran along the edge of the scabbard, like a thin line of frost.
 
 "Eden," the king said, and smiled. "Come in, come in. Do not mind the mess. Ysolde does not let me tidy."
 

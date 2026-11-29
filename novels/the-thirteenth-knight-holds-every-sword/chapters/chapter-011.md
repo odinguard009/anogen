@@ -124,6 +124,10 @@ Clara was already moving. She stepped in beside Rowan and put her hand on his sh
 
 Lysette fired. One of her **[Rill]** guns, two slugs, into the joint of the arm that had swung at Rowan. The joint cracked. The arm hung loose.
 
+Felix put two fingers on the floor, beside his boot. The rifle came up under his hand from the dark, out of a pocket his panther kept in its own shadow, and not from his back. Beside him, at the edge of the shadow, a long shape with plates like a machine and pale, lit eyes turned its head toward the third passage. It had heard the path. Then it was gone, and only the rifle was in his hands.
+
+"I said I would keep the group together," Felix said quietly, to no one. "So I will."
+
 Felix went under the second figure's swing. He moved like a shadow, low and quick. His rifle barrel was pressed close to the knee, and one shot went into the gap. The figure stumbled. It did not fall. But it turned away from Lysette, and that was enough.
 
 Eden stood at the edge of the room. He did not step in. He had been told to be mediocre. He watched the figures and the lamp shadows, and he waited until the first figure's chest was turned toward the wall.

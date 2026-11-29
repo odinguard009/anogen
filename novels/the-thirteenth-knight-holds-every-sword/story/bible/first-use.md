@@ -48,9 +48,9 @@ Format: `name | owner | first on page ch N | described: yes/partly/no | limit sh
 - **[Oris]** (Rowan's steel baton, gold band near the grip, warm before his light) | ch 6 | planned | the band makes him easy to see
 - **[Mora]** (Clara's green staff, brass cap worn on one side) | ch 6 | planned | must touch ground
 - Spirit beast: Felix's mechanical panther [Murk] shows the exit in the maze | ch 11 | planned (called alone, one plain line about keeping a promise) | a lie or a hurt breaks the bond
-- **[Nera]** (Felix's mana-lock sniper rifle, dark steel, brass scope ring, grey feather tied to the bolt) | ch 5 | planned | needs quiet; one shot per breath
+- **[Nera]** (Felix's mana-lock sniper rifle, dark steel, brass scope ring, grey feather tied to the bolt) | ch 8 (carried on his back); carry-call from Stillwater in ch 11 | written | needs quiet; one shot per breath
 - **[Kest]** (Valerius's square-guard sword, crown seal on the pommel) | ch 16 | planned | one breath per wall
-- **[Liss]** (Seraphine's compact submachine gun, red thread round the grip) | ch 4 | planned | fails in honest light; the hatbox swap
+- **[Liss]** (Seraphine's compact submachine gun, red thread round the grip) | ch 4 | written | lifted from the hatbox by hand; the Mischief swap only after ch 35
 - **[Garr]** (Duke's axe, round dent like a coin) | ch 28 | planned | loud; leaves him open
 - **[Tuun]** (Okoru's iron forearm, claw lines) | ch 32 | planned | one arm, one knot
 - **[Nyn]** (Ysolde's indigo cards, one blank both sides) and **[Iri]** (Hildegard's three grey orbs) | ch 40 | planned | one reading a day / hum stops when sight goes
@@ -101,3 +101,13 @@ Note: Witness first use moved from planned ch 13 to ch 11 because the outline's 
 - Hinge | ch 16 | described: yes (Eden's own pivot step) | limit shown: partly
 - Tamu | ch 9 | described: partly (silver sword by the king's chair, worn hilt) | limit shown: no (not drawn)
 - Silent Assassin (Felix's job) | ch 6 and ch 8 | described: yes (quiet, short sword) | limit shown: no
+
+## Written first uses (arc 1 revision, 2026-11-29)
+- **[Sunward]** (Rowan's riot shield, gold sun under the glass) | ch 4 | written | corak yes, aura yes, storage: sleeve on his back
+- **[Oris]** (Rowan's riot baton, gold band warm before his light) | ch 4 | written | corak yes, aura yes, storage: belt loop
+- **[Kest]** (Valerius's greatsword, crown seal on the pommel) | ch 16 | written | rises out of the drawn line
+- **[Mott]** (Vesk's Ember shadow disguise) | ch 22 | written | breaks if the real man speaks
+- **[Draught]** (lance through a narrow gap) | ch 22 | written | aura: a drawn line of cold air
+- **[Knock and Answer]** (Gorrath's thirteen voices) | ch 23 | written | aura: the air hums like struck glass
+- **Tamu** (the king's silver sword) | ch 9 | written | aura: a cold light along the scabbard edge
+- **Umra, Exa, Inead** | ch 3 | written (Inead comes from the Vault; Exa from the shadow; Umra is Door gear)

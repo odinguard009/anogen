@@ -64,7 +64,7 @@ The room laughed. Okoru did not.
 
 Eden stood at the edge of the floor. He was not surprised when Okoru said his name, and the pairing was read out: Wren against Rowan Tallis.
 
-Rowan came across the floor with a round riot shield on one arm and a short steel baton in his other hand. The shield's thick glass rim caught the light, and a gold sun was sealed under the glass in its centre. He grinned. He had sweat on his forehead already, and it was not yet ten in the morning.
+Rowan came across the floor with a round riot shield, **[Sunward]**, on one arm and a short steel baton, **[Oris]**, in his other hand. The shield's thick glass rim caught the light, and a gold sun was sealed under the glass in its centre. The baton's gold band was warm under his fingers, and the shield had come off a leather sleeve on his back. He grinned. He had sweat on his forehead already, and it was not yet ten in the morning.
 
 "Wren!" he said. "We get to fight. Do not be afraid. I will go slowly."
 
@@ -104,9 +104,9 @@ On the far side of the hall, Lysette fought Seraphine.
 
 Eden watched them over Rowan's shoulder. He could not look away for long, because Rowan kept pushing, but he could see enough.
 
-Lysette had two short black guns in her hands. They were **[Rill]**, the old kind, with pale grips and a small notch cut into the left grip. The barrels were no longer than her forearm. Each one was loaded with a fat, dark slug.
+Lysette had two short black guns in her hands. Their black steel gave off a faint cold shimmer. They were **[Rill]**, the old kind, with pale grips and a small notch cut into the left grip. The barrels were no longer than her forearm. Each one was loaded with a fat, dark slug.
 
-Seraphine had a compact black submachine gun, **[Liss]**, with a red thread wound round its grip. It had come out of a red lacquered hatbox at her feet, in a swap nobody had seen. It was small and quick, and the thread caught the light when she moved.
+Seraphine had a compact black submachine gun, **[Liss]**, with a red thread wound round its grip. She lifted it out of a red lacquered hatbox at her feet, by hand, in plain sight of the room. It was small and quick, and the thread caught the light when she moved.
 
 Lysette fired. The sound was flat and hard, and it made the bars of light shake in the windows. Seraphine was not where the slug went. She had already moved, and her gun came up in a quick burst of three.
 

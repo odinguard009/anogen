@@ -16,7 +16,7 @@ His mother was dead. He had seen the grave. He stood very still and listened.
 
 The line went dead.
 
-Eden put the receiver back on its hook. He looked at it for a while. Then he went up to his room, took his coat and went down the stairs without a light. His weapons did not need a case. They lived in his shadow.
+Eden put the receiver back on its hook. He looked at it for a while. Then he went up to his room, took his coat and went down the stairs without a light. His gear of the shadow did not need a case. Exa lived in his shadow, and Inead waited in the Vault until he called it.
 
 * * *
 
@@ -134,7 +134,7 @@ The Veil's reach went with them. The copper bar fell out of its hand and rang on
 
 Eden drew the sword.
 
-**[Inead]** made one clear note when it left the sheath. It was a thin, high sound, like a finger on wet glass. Then the blade was out. It was not a blade of metal at all. It was a gathering of gold light, a swarm of small bright motes that shone and turned in the dark like a flock of sparks. Against the black plate of his arm it was the brightest thing in the corridor. Its grip was plain and grey, the only plain thing about it.
+He called **[Inead]** by its name, and a line of gold light came up out of the air beside his hand, with one clear note, like a finger on wet glass. It was not a blade of metal at all. It was a gathering of gold light, a swarm of small bright motes that shone and turned in the dark like a flock of sparks. Against the black plate of his arm it was the brightest thing in the corridor. Its grip was plain and grey, the only plain thing about it.
 
 The light touched the Veil's face.
 
@@ -144,7 +144,7 @@ He cut once.
 
 The blade went in under the ribs, clean and quick. The gold light flowed along the cut. The grey body split and fell apart, and it did not bleed. It only turned to grey dirt, and the grey dirt settled on the floor like ash after a fire.
 
-Inead's note faded to a hum. Eden felt the light go out of him, and the ache came behind his eyes. He lowered the sword.
+Inead's note faded to a hum. Eden felt the light go out of him, and the ache came behind his eyes. He let the blade go, and it went back into the Vault the way it had come, a line of gold light folding into the air. He lowered his hand.
 
 * * *
 

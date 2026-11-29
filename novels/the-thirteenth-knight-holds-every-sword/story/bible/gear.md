@@ -59,3 +59,5 @@ Plain first-use sentence for the beast: one sentence of what it looks like and w
 ## First-use plan
 
 Add one line per gear first use to `first-use.md` when the chapter is written. At most two new gear names per chapter. A gear name that appears on the page must already be in this file and in `canon_names.txt`.
+
+Timing rules (summoning-logic.md, 'Timing of storage'): Clara carries [Mora] by hand until ch 46; Seraphine lifts [Liss] out of the hatbox by hand until the Mischief swap after ch 35; Felix carries [Nera] on his back until the panther's carry-call in ch 11; Valerius's [Kest] rises out of his drawn line at first use (ch 16).

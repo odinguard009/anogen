@@ -102,7 +102,7 @@ He had brought a bag of sugared almonds. He was eating them, one at a time.
 
 Eden took his place at the south end. He held a practice lance in both hands. It was long and heavy, with a blunt wooden tip wrapped in leather. It had been used by a hundred students before him. The grip was worn smooth in two places.
 
-Valerius came out from the north end, slowly, with his own weapon over his shoulder.
+Valerius came out from the north end, slowly. He drew a long line in the earth with his heel, and his greatsword, **[Kest]**, rose out of the line and into his hands. It was pale wood with a steel edge, and its square guard had a small crown seal on the pommel.
 
 It was a greatsword, a long blade of pale wood with a steel edge set into it. It did not look heavy when he carried it. It did not look like anything at all, except the sword of a man who had decided the morning would go his way.
 
@@ -158,7 +158,7 @@ The sword was coming fast.
 
 Eden did not move back. He did not move forward either. He turned.
 
-It was a small motion, a pivot on his left heel, his own **[Hinge]**, the step he had worked out alone on the Wall drills, the way a door turns on its hinge when someone leans on the handle. His body went round the edge of the blade. The greatsword passed a finger's width from his ribs. It struck the stone bench behind him with a crack.
+It was a small motion, a pivot on his left heel, his own **[Hinge]**, and the air around his heel seemed to tighten for one breath, the step he had worked out alone on the Wall drills, the way a door turns on its hinge when someone leans on the handle. His body went round the edge of the blade. The greatsword passed a finger's width from his ribs. It struck the stone bench behind him with a crack.
 
 Eden's lance came up under Valerius's arm. It was not hard. It was just enough to hook the elbow and turn it.
 

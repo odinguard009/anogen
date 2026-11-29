@@ -48,7 +48,7 @@ He did not move toward the light. He moved toward the shadow.
 
 It was done quickly, and quietly, and there was nobody to see it.
 
-Eden stepped into the lamp-house, past the stove, into the place where the hook shadows lay thick on the floor. He drew **[Inead]** without a sound, and the gold motes came up out of his shadow and turned round the blade in one soft pulse. It touched the grey face of the Veil and turned it to glass.
+Eden stepped into the lamp-house, past the stove, into the place where the hook shadows lay thick on the floor. He called **[Inead]** by name without a sound, and the gold motes came up out of the air beside his hand and turned in one soft pulse. It touched the grey face of the Veil and turned it to glass.
 
 The brass pole fell and rang on the boards.
 

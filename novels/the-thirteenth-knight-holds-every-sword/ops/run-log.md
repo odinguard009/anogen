@@ -248,4 +248,10 @@
 - words: 2000
 - scores: tension 4, surprise 4, emotion 3, battle_clarity 8, voice 4, freshness 4
 - notes: Mott and Draught first uses; children saved; Crown has hall
+- quota_note:
+
+### 2026-11-29 03:03 UTC (10:03 WIB) - tulis bab berikutnya - chapter 23 - ok
+- words: 2000
+- scores: tension 4, surprise 4, emotion 3, battle_clarity 8, voice 4, freshness 4
+- notes: Knock and Answer; feather in gauntlet; wrong night
 - quota_note: 

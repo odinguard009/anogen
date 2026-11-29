@@ -124,7 +124,7 @@ Eden tapped the ring on the shield with his thumb.
 
 The shield opened. It rose from its sling in one clean movement, tall and flat and black, and it swung up into the path of the blade. The iron ring on its face caught the edge of the blade and held it.
 
-The sound was a deep ring, like a bell struck with a hammer. The move had a name now, and Okoru would give it one later: **[Latch]**. For this one moment it was only a catch.
+The sound was a deep ring, like a bell struck with a hammer. The move had a name now, the one Eden gave it in his own head: **[Latch]**. For this one moment it was only a catch.
 
 The construct's arm jerked. It pulled hard. Eden felt the force of it go up his arm and into his shoulder, and he held. He did not step back. He did not step forward either. He stood still and let the ring do its work.
 

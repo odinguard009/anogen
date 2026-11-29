@@ -5,7 +5,7 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] The flowers and the dream go quiet near Lysette | planted: ch 1 | due: ch 20-30
 - [open] Valerius knows Eden is hiding; Lysette asks "Why does the Prince know him?" | planted: ch 2 | due: ch 14-24
 - [open] The locked door with the silver hairpin (dream) | planted: ch 2 | due: ch 60-70
-- [open] Who calls Year 5 families in their mothers' voices (Solmarch exchange list; Rowan circled) | planted: ch 3 | due: ch 9-20
+- [open] Who calls Year 5 families in their mothers' voices (Solmarch exchange list; Rowan circled) | planted: ch 3 | due: ch 21-34 (extended: the dance plot carries on)
 - [open] Okoru watches Eden too long after the arms class | planted: ch 4 | due: ch 25-40
 - [open] The grey dust in the construct core and the oiled north wall | planted: ch 5 | due: ch 16-22 (extended: the answer comes with the Stenn requisition plot)
 - [open] Who signed for Drill Master Stenn after his death (clerk afraid) | planted: ch 6 | due: ch 16-28 (extended: the clerk and the signature come back with the Stenn plot)
@@ -28,8 +28,8 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] The Dragon promised someone (who?) | planted: ch 15 | due: ch 30-40
 - [open] The rose mark (Embers) and the house on Tanner's Row | planted: ch 15 | due: ch 25-35
 - [open] "My father knows who you are. So do I." (Valerius) | planted: ch 17 | due: ch 25-35
-- [open] The grey shape at the north gate (Valerius's shadow / unknown) | planted: ch 17 | due: ch 25-35
-- [open] The Lanternhouse guest card on the dance list ("Guest of the king") | planted: ch 18 | due: ch 30-40
+- [dropped] (orphan: the mystery was cut from ch 17/18 by review) The grey shape at the north gate (Valerius's shadow / unknown) | planted: ch 17 | due: ch 25-35
+- [dropped] (orphan: the mystery was cut from ch 17/18 by review) The Lanternhouse guest card on the dance list ("Guest of the king") | planted: ch 18 | due: ch 30-40
 - [open] The night of lights (the Embers want Rowan alive) | planted: ch 18 | due: ch 25-40
 - [open] Lysette knows Eden knew where the wind would go (she has the blast report) | planted: ch 19 | due: ch 24-34
 - [open] Who will Lysette take to the dance (Seraphine asked) | planted: ch 19 | due: ch 30-40

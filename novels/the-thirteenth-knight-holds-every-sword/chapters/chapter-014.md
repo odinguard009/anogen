@@ -106,11 +106,11 @@ Lysette did not look up. But when Felix passed Eden the second half of a bun und
 
 Across the hall, Seraphine was watching them from her window table. She raised her spoon and tapped it against her glass. Then she held up a napkin, and wrote a number on it in red pencil, very large, so the whole room could see.
 
-*Nineteen.*
+*Sixty-eight.*
 
 Felix looked over. His face went pink to the ears.
 
-"What is nineteen?" asked Lysette.
+"What is sixty-eight?" asked Lysette.
 
 "It is a joke," said Felix. "About my ears."
 
@@ -130,7 +130,7 @@ The old kitchen garden stood behind the chapel, between the wall and the bakery 
 
 It was lavender and rosemary and sage. There was a bed of mint, green and thick, which spread to the edges of the path. In the centre of the bed there was a flat stone with a small brass watering can beside it.
 
-Eden found the bed by accident. He had come through the garden gate to see the apple trees, and he had sat down on the stone at the end of the path, in the sun, because it was quiet and warm.
+Eden had found the bed in October, by accident. He had come through the garden gate to see the apple trees, and he had sat down on the stone at the end of the path, in the sun, because it was quiet and warm.
 
 Then he lay down on the grass beside the mint, and closed his eyes.
 
@@ -172,7 +172,7 @@ Then she laughed. It came out of her all at once, short and startled, the way Fe
 
 "You said I was calm."
 
-"I said you were wrong," said Lysette. "I did not say you were calm." She picked up her black book and held it against her chest, and looked at him for a while with her eyes very bright. "Stay on the stone. Do not move. I am going to find the rest of the weeds, and then you can tell me, in order, every single time you have lain on my mint since the autumn began."
+"I said you were wrong," said Lysette. "I did not say you were right to be so calm." She picked up her black book and held it against her chest, and looked at him for a while with her eyes very bright. "Stay on the stone. Do not move. I am going to find the rest of the weeds, and then you can tell me, in order, every single time you have lain on my mint since the autumn began."
 
 Eden stayed on the stone.
 

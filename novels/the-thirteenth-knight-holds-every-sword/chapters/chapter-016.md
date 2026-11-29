@@ -12,11 +12,11 @@ Eden stood at the back of the fifth-year benches. He did not look at the front. 
 
 "Why?" he asked.
 
-"Because I want to see you fight," said Valerius. "All of you. Not the roof. Not the shadows. You."
+"Because I want to see you fight," said Valerius. "All of you. Not the roof. Not the corridors. You."
 
 "I fight when it is needed."
 
-"Yes. I have read your reports." Valerius smiled a little. "They are very short."
+"Yes. I have read your test papers." Valerius smiled a little. "They are very short."
 
 Somebody laughed. It was Brandmeier, and it sounded nervous. Valerius did not look at him.
 
@@ -158,7 +158,7 @@ The sword was coming fast.
 
 Eden did not move back. He did not move forward either. He turned.
 
-It was a small motion, a pivot on his left heel, the old **[Hinge]** step that Okoru had drilled into them all term, the way a door turns on its hinge when someone leans on the handle. His body went round the edge of the blade. The greatsword passed a finger's width from his ribs. It struck the stone bench behind him with a crack.
+It was a small motion, a pivot on his left heel, his own **[Hinge]**, the step he had worked out alone on the Wall drills, the way a door turns on its hinge when someone leans on the handle. His body went round the edge of the blade. The greatsword passed a finger's width from his ribs. It struck the stone bench behind him with a crack.
 
 Eden's lance came up under Valerius's arm. It was not hard. It was just enough to hook the elbow and turn it.
 

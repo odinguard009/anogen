@@ -118,7 +118,7 @@ It came from the coal store in a single hard punch of noise and heat. The fire d
 
 Eden was already moving.
 
-He had seen the cloud start. He had seen the direction it would take, and the place where it would come through the open door into the room. He had no time to think about it. His hand went to his back, to the leather case under his coat, and the tall black shield came out and opened with a single flick of his thumb on the ring.
+He had seen the cloud start. He had seen the direction it would take, and the place where it would come through the open door into the room. He had no time to think about it. His hand went to his back, to the leather case under his coat, and the tall black shield, **[Exa]**, came out and opened with a single flick of his thumb on the ring.
 
 He did not step in front of the cloud. He stepped beside it.
 
@@ -188,4 +188,4 @@ Rowan closed his mouth. He looked at Eden, puzzled, and then shook his head and 
 
 Eden looked at Lysette's back, straight in the corridor, and at the biscuit in her hand that she had not eaten.
 
-He did not say anything. But he thought, for the first time that day, that the dance was going to be harder than he had expected.
+He did not say anything. But he thought, for the first time that day, that the Ball was going to be harder than he had expected.

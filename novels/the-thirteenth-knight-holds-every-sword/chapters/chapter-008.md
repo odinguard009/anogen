@@ -92,7 +92,7 @@ The man's eyes went to it, and then back to Eden, and something in his face chan
 
 The door at the far end of the workshop opened.
 
-It was Felix. He had come down the stairs behind Eden, quiet as a cat, and now he stood in the doorway with a short sword held low and his feet braced across the frame. His face was pale in the moonlight, and very serious.
+It was Felix, a **[Silent Assassin]**. He had come down the stairs behind Eden, quiet as a cat, and now he stood in the doorway with a short sword held low and his feet braced across the frame. His face was pale in the moonlight, and very serious.
 
 "I have the passage," Felix said. "Nobody comes in or out this way. Nobody."
 

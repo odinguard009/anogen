@@ -56,21 +56,19 @@ Lysette's face was white and sharp in the grey light. She looked past him, down 
 
 "Tanner's Row," she said quietly. "That is where you are going."
 
-"Yes."
+"No," said Eden. "I am going to buy bread."
 
-"Why?"
-
-"To count the windows," said Eden.
+"Then why did you take the long way?"
 
 She stared at him. Then she shook her head slowly, the way a person does when a sum is wrong in a way they did not expect. Behind her, a door opened a crack somewhere, then shut again, and a dog barked once at the sound.
 
-"You are going to look at a house full of Embers," she said, "alone, on a Sunday, with no backup, no warrant, and no pass. And you took the long way round so I would not see where you were going."
+"You are going to buy bread," she said, "in a street with a rose painted on every wall, alone, on a Sunday, with no backup and no pass. And you took the long way round so I would not see where you were going."
 
-"Yes."
+"I like the long way."
 
 "Because you did not want me to know."
 
-"Yes."
+"I like the long way," said Eden again.
 
 "Because you think I would get hurt."
 

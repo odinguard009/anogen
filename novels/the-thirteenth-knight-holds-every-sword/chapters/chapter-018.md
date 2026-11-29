@@ -6,7 +6,7 @@ Eden found it in his dormitory locker, under his spare shirt. The paper inside w
 
 *Watch Rowan. Do not let him know you are watching. He will notice everything except danger, so do not be dangerous. Report each evening. Y.*
 
-Lysette found him in the corridor on Monday, with the roll of white bandage under her arm again. She did not say good morning. She took his right hand, turned it palm up, and looked at the knuckles under the cloth.
+Lysette found him in the corridor that morning, with the roll of white bandage under her arm again. She did not say good morning. She took his right hand, turned it palm up, and looked at the knuckles under the cloth.
 
 "You have been using it," she said.
 
@@ -32,7 +32,7 @@ Rowan noticed everything.
 
 He noticed the new bandage on Eden's hand, and asked about it three times. He noticed that Clara had stopped sitting next to Felix at lunch, and asked Felix if he had done something wrong. He noticed that the library's third chair had a cushion on it now, and that a girl from the first year had been sitting in it, and he asked her if she wanted a bun. He noticed the bird on the sill of the drill yard window, and named it *Gerald*.
 
-He did not notice the man in the grey coat, or the goat that had been reported missing twice that week by the bakery woman, who had asked Eden to keep his eyes open for it. Eden had. He had not yet found the goat.
+He did not notice the man in the grey coat, 
 
 Eden watched for him, all that week, and he saw nothing. But one evening, when Rowan walked home from the chapel steps alone, Eden saw a figure step out of a doorway at the far end of the street and fall in behind him.
 
@@ -42,15 +42,15 @@ Eden stood in the shadow of the chapel wall and let them both go by.
 
 * * *
 
-The dance was in nine days.
+The Ball was in nine days.
 
-It was on everybody's lips now. The lantern dance would be held in the great glass hall, on the twelfth of the month. There would be music and lamps and a long supper table. Every student in the school had a card, and every card had a name on it. The Committee had printed the list in a pale green book, and Lysette had asked Eden to check his own name three times for spelling.
+It was on everybody's lips now. The lantern Ball would be held in the great glass hall, on the twelfth of the month. There would be music and lamps and a long supper table. Every student in the school had a card, and every card had a name on it. The Committee had printed the list in a pale green book, and Lysette had asked Eden to check his own name three times for spelling.
 
 One morning the list went up on the noticeboard by the library door.
 
-Eden read it at lunch. He did not stop to look at any names but one. He saw the names of year 5, one after another, in neat black type. He saw Rowan, with Clara beside him, and Felix, and Seraphine, and at the very bottom of the first page, a line he had seen before.
+Eden read it at lunch. He did not stop to look at any names but one. He saw the names of Year 5, one after another, in neat black type. He saw Rowan, with Clara beside him, and Felix, and Seraphine, and at the very bottom of the first page, a line he had seen before.
 
-*Guest of the king: a card from the lanternhouse. Escort: to be arranged.*
+*Guest of the king. Escort: to be arranged.*
 
 Then he noticed the other names, the ones that had been added by hand, in pencil, in the margin. He had seen those names before too.
 
@@ -58,7 +58,7 @@ They were the same as the list on the desk in the exchange, the night the Veil h
 
 Eden stood very still in front of the noticeboard.
 
-Behind him a voice said, cheerfully, "Wren! Are you reading the dance list? Are you going to ask someone? You should ask someone! Ask Clara. She will say yes if you ask nicely, and she will not even laugh at you."
+Behind him a voice said, cheerfully, "Wren! Are you reading the Ball list? Are you going to ask someone? You should ask someone! Ask Lysette! She will say no, but she will say it nicely, and that is almost the same thing."
 
 It was Rowan. He had a bun in one hand and a sticky smile on his face. He looked at the list, and then at Eden, and then he stopped smiling, very slightly, and tilted his head.
 
@@ -72,7 +72,7 @@ It was Rowan. He had a bun in one hand and a sticky smile on his face. He looked
 
 "That is good," said Rowan. "Then you can read the whole list out to me. I will be the one who listens." He beamed, and took a bite of his bun. "Clara says I should listen more. I think she is right. I am going to try it, Wren. Starting now."
 
-He stood beside Eden in front of the list and did not say another word for almost a minute. Eden could hear him breathing. It was slow and steady, and it made no sound at all, as if Rowan had truly decided to listen.
+He stood beside Eden in front of the list and did not say another word for almost a minute. Eden found that he was reading more slowly than he needed to, so that Rowan could keep up. It was the first time anyone had asked him to be patient with them. Eden could hear him breathing. It was slow and steady, and it made no sound at all, as if Rowan had truly decided to listen.
 
 * * *
 
@@ -146,4 +146,4 @@ He wrote it all down in the report, that night, in plain order, with the times.
 
 At the bottom of the page he wrote one more line, and he did not cross it out.
 
-*The dance is in nine days. They want him alive.*
+*The Ball is in nine days. They want him alive.*

@@ -98,7 +98,7 @@ Eden sat down on the edge of the old water trough. It was cold through his trous
 
 "It is the true one."
 
-"Yes, I know it is true. You are never anything but true, Eden. It is tiring." Felix looked at his hands. "I am asking because I think I have been close for a very long time, and you have never once said my name properly."
+"Yes, I know it is true. You are never anything but true, Eden. It is tiring." Felix looked at his hands. "I am asking because I think I have been close for years, and you have never once said my name properly."
 
 Eden looked up.
 

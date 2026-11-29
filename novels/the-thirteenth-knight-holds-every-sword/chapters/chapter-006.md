@@ -16,7 +16,7 @@ Rowan cheered loudly. Two students near him laughed.
 
 Clara said nothing. She folded her hands and looked at the floor.
 
-"Eden Wren. Rank eight." Okoru paused. The hall went quiet, because everybody had been waiting for this name. "And Felix Ashgrove. Rank nineteen."
+"Eden Wren. Rank eight." Okoru paused. The hall went quiet, because everybody had been waiting for this name. "And Felix Ashgrove. Rank nineteen. His job is **[Silent Assassin]**."
 
 "Rank nineteen is a good rank," said Felix, to the room. "It is the best rank for a man who does not want to be looked at."
 
@@ -30,7 +30,7 @@ Okoru did not smile. He looked at the board, and then at the group, one by one. 
 
 Lysette's head came round so fast that her braid swung.
 
-"Instructor," she said. "I am the vice-chair of the Discipline Committee. I do not supervise students in my own group."
+"Instructor," she said. "I am the vice-chair of the Committee. I do not supervise students in my own group."
 
 "You supervise everyone," said Okoru. "It is in your file. Your file is very long." He turned back to the board. "Lance Nine. Report to the old rooms at ten. Do not be late. I will know if you are late."
 

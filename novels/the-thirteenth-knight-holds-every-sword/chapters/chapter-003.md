@@ -52,7 +52,7 @@ He opened the case. Black plate lay inside, folded in a way that looked like not
 
 The **[Umra]** plates closed around him one at a time.
 
-First the boots. They were cold, then they were tight, then they were part of his feet. He felt them lock with a small, precise click. Next the legs, from the knee to the hip. Then the chest, a single breastplate that closed like a door on a hinge. Then the shoulders, one pauldron and then the other.
+First the boots. They were cold, then they were tight, then they were part of his feet. He felt them lock with a small, precise click. Next the legs, from the knee to the hip. Then the chest, a single chest plate that closed like a door on a hinge. Then the shoulders, one pauldron and then the other.
 
 The gauntlets came last on the arms. They slid over his hands and sealed at the wrist with a sound like a breath drawn in.
 
@@ -150,7 +150,7 @@ The grey skin turned to glass. Under the glass, the body was grey and cracked, l
 
 He cut once.
 
-The blade went in under the breastbone, clean and quick. The gold light flowed along the cut. The grey body split and fell apart, and it did not bleed. It only turned to grey dirt, and the grey dirt settled on the floor like ash after a fire.
+The blade went in under the ribs, clean and quick. The gold light flowed along the cut. The grey body split and fell apart, and it did not bleed. It only turned to grey dirt, and the grey dirt settled on the floor like ash after a fire.
 
 Inead's note faded to a hum. Eden felt the light go out of him, and the ache came behind his eyes. He lowered the sword.
 

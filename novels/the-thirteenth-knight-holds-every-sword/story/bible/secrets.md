@@ -26,3 +26,6 @@ Full ladder with plants and misdirection: twists-1.md, twists-2.md. Near-term se
 - Felix: saw the pinned sleeve and Strent's face; does not trust Strent; keeps quiet for Eden (ch 8).
 - Lysette: has a clean-file doubt about Eden (ch 10); has her mother's warning about the handkerchief.
 - Ysolde: holds sealed orders for Eden; asked for a one-page report on Strent (ch 9).
+- Valerius knows Eden is hiding and has known for a year (ch 17: "My father knows who you are. So do I."). He saw the lance stop a finger from his knee.
+- Lysette saw the shield (the Exa tall shield) open in the kitchen blast; she wrote "luck" (ch 19). She does not know the trick.
+- Okoru saw the Latch and the lance tip; he suspects, says "Keep the lance tip where you put it" (ch 17).

@@ -52,7 +52,7 @@ Eden stepped into the lamp-house, past the stove, into the place where the hook 
 
 The brass pole fell and rang on the boards.
 
-The Veil's body was grey beneath the glass, cracked like old plaster, and the light showed every crack. Eden cut once, under the breastbone, where the grey was thickest. The light ran along the cut. The body went to grey dirt, and the grey dirt settled on the floor beside the dead boy's hand.
+The Veil's body was grey beneath the glass, cracked like old plaster, and the light showed every crack. Eden cut once, under the ribs, where the grey was thickest. The light ran along the cut. The body went to grey dirt, and the grey dirt settled on the floor beside the dead boy's hand.
 
 Eden lowered the sword. He stood in the lamp-house and listened.
 
@@ -60,7 +60,7 @@ The stove ticked as it cooled. Down the stairs, a dog barked twice, and then sto
 
 The Veil's cap lay on the floor, empty.
 
-Eden left it where it lay. Then he knelt by the boy, and he closed the boy's eyes, and he left the room as he had come in, quiet and unseen.
+Eden left it where it lay. Then he knelt by the boy, and he closed the boy's eyes, and he left the room through a small black gap in the hook shadows, quiet and unseen.
 
 * * *
 

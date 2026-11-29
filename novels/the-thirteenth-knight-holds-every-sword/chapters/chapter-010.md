@@ -10,7 +10,7 @@ That Friday she was ten minutes behind the rule, and she did not like it.
 
 She had spent the morning at the east stairs with a clipboard and a pencil, writing names. Fourteen students had been late for the first bell. Eleven of them had given a reason. Three had only smiled. She had written down the smiles too, because a smile was also a reason, if you knew what it was for.
 
-On the way back she passed the notice board by the chapel door. Someone had pinned a new poster there overnight, a bright red sheet for the dance, with a drawing of a paper lantern on fire. Someone else had written under it, in pencil: *Rowan's lantern, again.* Lysette tore the sheet down and folded it into her clipboard. She did not want to see it again. She did not want to think about why she had torn it down, either.
+On the way back she passed the notice board by the chapel door. Someone had pinned a new poster there overnight, a bright red sheet for the Ball, with a drawing of a paper lantern on fire. Someone else had written under it, in pencil: *Rowan's lantern, again.* Lysette tore the sheet down and folded it into her clipboard. She did not want to see it again. She did not want to think about why she had torn it down, either.
 
 A first-year girl with ink on her cuffs had stopped her at the bottom of the stairs. She had wanted to ask if the Committee could change the times of the bells. Lysette had listened to the whole question. Then she had explained, in five short sentences, why bells could not be changed, and the girl had thanked her and gone away looking relieved, as if a weight had been lifted.
 
@@ -44,7 +44,7 @@ Lysette put the pencil down.
 
 * * *
 
-Her father had been a quiet man, who kept bees and never raised his voice. Lysette remembered him at the window of the study, the morning the whispers started in the Seal offices. He had not turned round. He had only said, *We will stand still, Lysette, and let them talk.* He had stood still for two years. Then one winter he had stopped standing at all.
+Her older brother's name had not been spoken at the dinner table since the whispers began. Lysette remembered the silence that followed, and her mother's hands flat on the cloth, and the way the room had learned to stand still around it.
 
 The letter came at noon.
 
@@ -54,9 +54,9 @@ The paper was thick and cream-coloured. The handwriting was small and firm. It w
 
 *Lysette.*
 
-*I hear from the dance committee that you have been seen in the old rooms with the boy from the roof, and that you were not, as I expected, in charge of him. You are the vice-chair. You are not a nurse.*
+*I hear from the Ball committee that you have been seen in the old rooms with the boy from the roof, and that you were not, as I expected, in charge of him. You are the vice-chair. You are not a nurse.*
 
-*Your father's name is still spoken in the justice offices, in a voice that asks about the Hollen shame. I have told them we will act as if it were not. It is the only thing we can do. House Hollen does not run from a whisper. It stands still and waits for the whisper to go away.*
+*Your brother's name is still spoken in the justice offices, in a voice that asks about the Hollen shame. I have told them we will act as if it were not. It is the only thing we can do. House Hollen does not run from a whisper. It stands still and waits for the whisper to go away.*
 
 *You will do the same. You will not make friends with boys who sleep in gardens. You will not give a stranger your handkerchief. I know about the handkerchief, Lysette. The page told me. Do not make me ask you for it back.*
 

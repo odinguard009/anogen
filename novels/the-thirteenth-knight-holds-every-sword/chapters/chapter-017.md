@@ -38,7 +38,7 @@ The bell rang.
 
 * * *
 
-Valerius came in hard.
+Valerius came in hard. His walls were gone, but his pressure was not, and the **[Injunction]** still hung in the air of his stance.
 
 He did not draw any lines this time. He did not need them. He walked straight toward Eden across the centre of the yard, and the greatsword came up in both hands, and the point went low, then high, then low again, in short, tight strokes.
 
@@ -102,7 +102,7 @@ The bell rang.
 
 It rang loud, clear, and final, and the judges' voices came over it at once.
 
-"Touch," called the first judge, sharp and certain. "Valerius. Wren's lance on the chest, the clean half-point. The bell is for the Crown Prince."
+"Touch," called the first judge, sharp and certain. "Valerius. The shoulder. The bell is for the Crown Prince."
 
 Valerius stood very still, with his sword lifted.
 
@@ -124,7 +124,7 @@ He said it in a low, flat voice, while the judges were still arguing about the p
 
 "Yes," said Eden.
 
-Valerius looked at him for a while, and then he looked away, across the yard, toward the north gate, where a tall grey shape stood in the shadow of the wall. Eden could not see the figure's face. He could only see the set of its shoulders, very straight and still.
+Valerius looked at him for a while, and then he looked away, across the yard, toward the north gate. Eden did not follow his gaze. He watched the bell instead, and counted its last slow swings. Nobody on the benches moved.
 
 Valerius's mouth went hard.
 
@@ -184,4 +184,4 @@ Eden looked down at his bandaged hand. The white cloth was tight across the knuc
 
 He thought about the bell's shadow lying across the chalk, and about a finger's width, and about the grey shape at the gate. He could not decide which of them he would have to explain first.
 
-Across the yard, the north gate was closed. The grey shape in the shadow of the wall was gone. Only the bell hung on its post, quiet now, with its shadow lying still across the chalk.
+Across the yard, the north gate was closed. Only the bell hung on its post, quiet now, with its shadow lying still across the chalk.

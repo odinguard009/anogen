@@ -96,3 +96,8 @@ Note: Witness first use moved from planned ch 13 to ch 11 because the outline's 
 - Rill | ch 4 | described: yes (two short black guns, pale grips, notch on left grip) | limit shown: yes (must step back to draw)
 - Latch | ch 5 | described: yes (the ring catches a blade) | limit shown: yes (only the ring is seen)
 - Sile | not used yet (outline ch 8 line marked)
+- Witness | ch 13 | described: yes (brass lens, three wheels, ghost-light replay) | limit shown: partly (replay only from time of death)
+- Injunction | ch 16 | described: yes (a drawn line becomes a pale wall; each ruling costs a breath) | limit shown: yes
+- Hinge | ch 16 | described: yes (Eden's own pivot step) | limit shown: partly
+- Tamu | ch 9 | described: partly (silver sword by the king's chair, worn hilt) | limit shown: no (not drawn)
+- Silent Assassin (Felix's job) | ch 6 and ch 8 | described: yes (quiet, short sword) | limit shown: no

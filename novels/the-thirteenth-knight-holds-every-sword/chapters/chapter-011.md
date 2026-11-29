@@ -122,7 +122,7 @@ The first figure swung. Rowan put his spear across his body and took the blow on
 
 Clara was already moving. She stepped in beside Rowan and put her hand on his shoulder, and the green light flowed out of her fingers into his arm, and his grip on the spear tightened. He pushed. The figure rocked back on its heels.
 
-Lysette fired. One short gun, two slugs, into the joint of the arm that had swung at Rowan. The joint cracked. The arm hung loose.
+Lysette fired. One of her **[Rill]** guns, two slugs, into the joint of the arm that had swung at Rowan. The joint cracked. The arm hung loose.
 
 Felix went under the second figure's swing. He moved like a shadow, low and quick, and his short sword slid into the gap at the knee. The figure stumbled. It did not fall. But it turned away from Lysette, and that was enough.
 
@@ -146,7 +146,7 @@ They reached the far gate at the same time as the last of the other groups came 
 
 Brandmeier looked at the group of five from Lance Nine. Then he looked at Eden.
 
-"Nice shadows, Roof-rat," he said.
+"Nice luck, Roof-rat," he said.
 
 Eden did not answer.
 

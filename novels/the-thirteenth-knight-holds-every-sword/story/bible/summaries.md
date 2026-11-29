@@ -95,3 +95,33 @@ On the wharf Eden and Vesk inspect a barge of twelve crates; Felix's Trail hears
 
 ## Ch 60 - The Lists open
 The Lists open under eight new lamps, two with moving grey lines until a Compact man turns them white. Rowan wins loudly; Eden wins quietly by stepping through a flag's shadow, and the judge calls it eagerness. Seraphine watches Eden look at Lysette. Valerius demands a quarterfinal bout with the masked entry and Eden refuses. Hook: Lysette learns the masked fee and the stone contract came from the same desk.
+
+## Ch 61 - The flag's shadow
+Eden wins his first-round bout by stepping through a flag's shadow; the judge calls it eagerness and the crowd sees nothing. Felix sees the step and keeps it on a card. Lysette records the hour and writes no word for the shadow. Kell watches from the gallery and writes one more on a card. Hook: a man who watched a pole and not a bout.
+
+## Ch 62 - The gap in the replay
+Lysette POV. Her Witness replays show a light-shaped gap where Eden stood and dust hanging still in the lamp-house yard; she writes neither shape. Rowan wins loudly and Clara gives him a cup before he asks. Seraphine tells her Eden has looked at her three times. Her mother's message asks to see her notes after the hearing. Hook: the notes are ready and missing the two shapes.
+
+## Ch 63 - A finger's width
+Eden loses the quarterfinal to Valerius by a finger's width to keep rank eight. Valerius is furious at a win given to him and says a boy who could lose by a finger could win by one. Lysette writes the word finger without underlining it. Kell offers Rowan a lamp-stone sponsorship on the rail; Rowan refuses it without picking up the card. Hook: a smile with no name on the card.
+
+## Ch 64 - What Clara carried
+Rowan wins his semifinal loudly and learns Clara has been clearing attention and questions away from him all term. They quarrel without giving either a win. A mana stone knocked from a bracket cracks and burns a third-year boy's hand; Clara closes the burn at a cost and Eden takes the stone into a shadow before a master can file it. Hook: nobody says the word grey in the ring.
+
+## Ch 65 - The name in the pocket
+The burned boy shows Eden a grey card with a pressed flower and four words thanking the Thirteenth Vigil, given out by a grey-coated man who smelled sweet under cold. Lysette writes the word printed and tells him to keep the card. Valerius says a school that bought cheap stones bought a burn. By supper the cards are pinned on beds and copied onto paper. Hook: the school thanks the Thirteenth for a thing done in the dark.
+
+## Ch 66 - Two judges' hats
+Seraphine's Mischief swap moves two judges' hats and buys four breaths in which Felix calls a turn and Rowan wins the semifinal. Valerius earns a clean win, and the masked entry wins the other semifinal without taking the cup. Lysette underlines the word shadow after hearing the Compact will supply the parade banners. A man with a long case on the gallery says he has seen enough light. Hook: a man who watched the empty ring.
+
+## Ch 67 - The final
+Valerius loses the final cleanly to the masked boy, who takes no cup. Eden refuses Valerius's third request for a private bout. Rowan walks to the infirmary with Clara at a two-foot gap. Lysette underlines shadow and records that two men measured the parade route with a cord and a brass measure. Hook: a firm that sells light needs to know where the shadows fall.
+
+## Ch 68 - Two piles of paper
+Ysolde shows Eden the Iron Faction and Compact ledgers with the same names and the same second ink line; she files a short report without house names and gives him an unsigned Vigil order for a warehouse on the south canal. Lysette records her mother's No with a second line under it. Hook: a job that begins in a palace office and ends in a boy's coat.
+
+## Ch 69 - The lamps in the warehouse
+Eden maps the warehouse: five lights, three doors, one path down to the cellar, and two men in the street with a glove pulled up at the wrist. Vesk counts six men paid in promises. Lysette's mother sends teachers to check the street after writing No on the form. Hook: a boy followed as far as the school gate and turned back because the gate has a name.
+
+## Ch 70 - The threshold
+**[Doorstep]** first use: a black opening in the door's threshold takes three stone crates without a sound; it needs a threshold, light behind it, and a shadow that holds. The watchman sees nothing. A Seal team led by Lysette's mother knocks at the front door and she puts a hand on the wall where the light stops for four breaths. Hook: a word written on a form as nothing.

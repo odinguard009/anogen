@@ -1,11 +1,12 @@
-# State (after ch 92, Sun 14 Jun, evening, Ysolde POV)
+# State (after ch 93, Tue 16 Jun, Eden POV)
 
 ## Now
-- The council heard Volkhovar's ledger line. Halberg claimed the firm became Volkhovar's partner "this morning" and demanded the full war budget tonight.
-- Ysolde knows Halberg's name appears in the peace fund and in the war party's relief requisition; she has not yet told the Seal.
-- The king asked Ysolde to bring him the second envelope tonight. She agreed.
-- Halberg wants Ysolde in his office at ten tomorrow with copies of every page.
-- Kell is still free; he is in Halberg's rooms.
+- Public blame: the papers call the Vigil the saviour and the cause of fear. A drawing calls Eden "THE SILENT CLERK."
+- The emergency powers are printed in full with Halberg's signature. The king's space is blank.
+- The king read the second envelope on Sunday night alone for three hours, then asked Halberg to bring the war budget to the council. Lysette wrote: "The king signed nothing."
+- Garrow told Eden: "That is the first true thing you have ever told me. I shall write it down."
+- Rowan thanked Clara at the fountain ("That was a good start").
+- Eden is still rank eight and says nothing in public.
 
 ## Next
-- Ch 93 (Mon 15 to Tue 16 Jun): the public blame. Every paper says the Vigil saved the parade and caused the fear. Eden stays rank eight and says nothing in public. The Seal's emergency powers are written out. Hook: the Seal's powers are written out.
+- Ch 94 (Wed 17 Jun): the king signs or refuses. Halberg's budget passes. Lysette is named to the task force. The Concord will meet at Solmarch. Hook: the Concord will meet at Solmarch.

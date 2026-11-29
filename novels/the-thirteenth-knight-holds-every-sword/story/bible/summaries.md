@@ -25,3 +25,7 @@ hook: reveal | open: Who put the grey dust in the core? | Who wanted the north w
 ## Ch 6 - Lance Nine
 Okoru forms Lance Nine: Lysette, Rowan, Clara, Eden and Felix, a group of five students. Lysette must supervise Eden. In the chapel Rowan's light matches the gold sun on a Lirenne banner in a fresco; Clara's flowers grow under her bench. In the records office the requisition for the construct core is signed by Drill Master Stenn, who died eleven months ago.
 hook: reveal | open: Who signed for Stenn? | Why does Rowan's light match the Lirenne banner? | Who taught Eden to hold a shield?
+
+## Ch 7 - The Medical Note
+Rowan sits on Eden's feet in the library and says he wants to be a friend. Lysette sends a warrant: Eden must explain his medical note, which only says "roofs". Lysette swears she will find the doctor. Felix tells Eden not to keep cards from strangers. In the lunch queue a thin man in grey gives Eden a black card with a dark red pressed flower: "Remember Thornmere." Eden hides it in his Spell grammar book at page forty. A young man with no badge watches and writes in his notebook.
+hook: threat | open: Who is the man in grey? | Who is the watching young man? | What is Thornmere?

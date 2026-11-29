@@ -12,7 +12,7 @@
       "end": 100,
       "name": "Lanterns and Ledgers",
       "max": 50,
-      "status": "writing"
+      "status": "complete"
     }
   },
   "batch": {
@@ -24,8 +24,8 @@
     "status": "done",
     "stop_reason": "arc 2 fully written"
   },
-  "critic_through": 90,
-  "audit_through": 90,
+  "critic_through": 100,
+  "audit_through": 100,
   "reviewed": {
     "1": "f9457d4f94b26dd4",
     "2": "ac0b2a6b63a0bf22",
@@ -116,7 +116,17 @@
     "87": "decf205c81864c0d",
     "88": "80022f8f95970b7c",
     "89": "7507d4c10995d9da",
-    "90": "34f346be416eeab8"
+    "90": "34f346be416eeab8",
+    "91": "e7a3495cfe74278e",
+    "92": "ea4ec0356a83297c",
+    "93": "ad6d6d9c46473b3c",
+    "94": "9c0ef5d30356869d",
+    "95": "31424d94fa7bea52",
+    "96": "08ac0c00aa2e7473",
+    "97": "33d507bba897fd16",
+    "98": "80bebb664c41363a",
+    "99": "d16827f91736ef8e",
+    "100": "e485d4d901409fbb"
   },
   "hold": {
     "active": false,

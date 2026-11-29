@@ -793,3 +793,10 @@
 - First-use check: no new labelled first use in 91-100; [Doorstep] (70), [Resonance Bell] (57), [Thessa] (47), [Osk] (44), [Lampwick] (49) carried forward with plain first-use descriptions and limits.
 - AUDIT: debts.md has no open promises; all type:battle lines through 89 carry fight cards; no repeated A1 proposal; summaries maintained in ten-chapter blocks; forest of facts kept out of boxes as the arc's design, not a gap.
 - Changes made: none to chapter bodies after this review. Known limit: same session wrote and judged; scripts plus cold read, not an independent reviewer. No advisor consult available in this host.
+
+
+### Arc 2 release - 2026-11-29
+- critic 91-100 and audit 100 marked; arc-complete 2; build_epub.py --arc 2 built cumulative EPUB chapters 1-100; release_epub.py 2 published it.
+- Release URL: https://github.com/odinguard009/anogen/releases/tag/arc-2
+- Asset: C:\Users\guardino.fahmi.EMTEKGROUP\Novel Output\arc-2.epub
+- Verified by release_epub.py (gh release view returned the URL); downloadable as a GitHub Release asset.

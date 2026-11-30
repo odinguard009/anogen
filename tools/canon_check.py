@@ -14,6 +14,7 @@ import re
 import sys
 
 from common import STORY, read
+import canon_dates
 
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
@@ -63,6 +64,7 @@ def check():
         text = read(STORY / fct["file"])
         if not re.search(fct["pattern"], text):
             out.append(("ERROR", fct["file"], f"pinned fact missing: {fct['what']}"))
+    out += canon_dates.check()
     return out
 
 

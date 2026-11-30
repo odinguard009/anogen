@@ -111,3 +111,11 @@
 - romance.md: rupture at 141 (outline); unspoken moments at 450 and 500 (no words of love).
 - Arc-3 romance lines 122-150 added to the outline. These sit on lines that decisions.md already calls misdated (November dates after December text). Provisional until the arc-3 re-date pass.
 - Context pack unblocked (2026-11-30): rolled threads not paid by the arc-3 outline moved from debts.md to threads.md (53 rows, keep plant chapters; owner may prune or assign a payoff). debts.md keeps 16 open rows. 'Last summaries' cap raised 3500 to 5600 in context_pack.py. context_pack --part delta --chapter 122 exits 0; test_tools.py passes (242 PASS). romance-plan.md is loaded per chapter (about 3100 characters).
+
+## 2026-11-30 Second Concord sitting in January (owner decision); weekday chain fixed
+- Owner chose: the first sitting ends at noon on 19 Dec PR 113 (ch 119, "just before the holiday break"); the second sitting runs in January PR 114 (ch 121 text: "the sealed hall will ask me ... in January"). The calendar.md Concord line and arc 3 row now say this (the old 12 Oct-20 Nov and 19-20 Nov hall seizure are retired).
+- Outline dates for ch 119-150 were re-planned in tools/canon_dates.py OVERRIDES: ch 120 Fri 17 Dec (school still in term), ch 121 Sat 18 Dec, ch 122 Silverfell 20-31 Dec, ch 123 lake 1-3 Jan, ch 124-150 one chapter per day 4-30 Jan PR 114 (duplicates removed).
+- Arc 4 starts 8 Feb PR 114 (spring term), not 4 Jan: the second sitting needs the January weeks. Arc 4 anchors (165 Eden turns 20 on 3 Mar PR 114; graduation 26 June) are unchanged.
+- Weekday chain: calendar.md anchors (Mon 2 Nov PR 112, Mon 4 Jan, Mon 1 Feb, Sat 12 Dec, Sat 12 June) fit calendar years 2026 (PR 112) and 2027 (PR 113). tools/canon_dates.py computes every outline weekday label from that chain and fails on a mismatch; `canon_dates.py --fix` rewrites them (103 outline date fields changed).
+- NOT YET DONE: chapter text 102-121 names weekdays ("on the Friday", "on the Tuesday morning"). Those may now disagree with the outline labels. Check each weekday word against the new outline date before any rewrite of those chapters.
+- Also open: calendar.md says the arc 3 Year 6 duel is ch 120 now (was 125); arc 1 row and series.md updated (arc 1 status "written and released").

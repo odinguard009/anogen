@@ -43,3 +43,21 @@ R7. Callbacks over new jokes: a running gag returns at most once every three cha
 R8. The reference novel is studied for rhythm only (short deadpan answers after a grand claim; a helper's comic side act; overreaction met with a flat line). Its words, names and scenes are never copied.
 
 Status (2026-11-30): rules R1 (validate WARNING, arcs 1-3), R2 (feel_check, WARNING), R3 (comedy-voices.json), and R5/R6 (prompts) are in place. The sweep over chapters 1-121 and the comedy field for arc 2 and 3 outlines are NOT done yet; they wait for the owner's order.
+
+## NATURAL HUMOUR (owner order 2026-11-30: never forced, never cringe)
+Test for every beat: would the character say this on that day, in that room, to that person? If the line exists only to be funny, cut it.
+- Humour comes from what a person would really notice or say: a small mismatch, a habit, a practical complaint, a misheard word, a tired remark.
+- One beat, plain words, then the scene moves on. No second joke on the same beat. No character explains his own joke.
+- Do not put the wit in narration as a clever line. Narration stays plain; the laugh is in dialogue or in a concrete detail.
+- No cute nicknames, no catchphrases, no "as a joke, mostly" set-ups, no characters trading quips in a row.
+- Never make a serious character a clown to get a laugh. Okoru is dry, Ysolde is exact, Valerius is tired; their lines are funny only because they are true to them.
+- Eden stays flat. Others react; he answers with one plain line, or none.
+- Density is the floor (R2), not a quota to fill. Two natural lines beat five strained ones.
+
+Examples (invented for this story; not from any reference novel):
+FORCED: "Do walls get tired?" asked Felix. "Ask the wall!" said Okoru, and everybody laughed for a long time.
+NATURAL: Felix leaned his shoulder on the stone and sighed. "This wall has been standing here since before my grandmother." Okoru did not look round. "Then it has earned a rest. Lift your elbow."
+FORCED: Seraphine: "I have a joke about a hat!" Felix: "Oh, no." Seraphine: "Why did the hat cross the road?" (three lines of set-up for a joke nobody wants)
+NATURAL: Seraphine: "My hat is missing a button." Felix: "It has never had one. That is what you said last year." She put the hat on anyway, a little crooked, and kept walking.
+FORCED: The Duke bellowed a ballad about a nap, and the whole staff applauded, and Greta laughed until she cried.
+NATURAL: The Duke began to sing. Greta put the ladle down on the table, very hard, and the song stopped halfway through a line.

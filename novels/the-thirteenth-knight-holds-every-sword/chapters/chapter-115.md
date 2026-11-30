@@ -118,6 +118,12 @@ On the Saturday, Vesk came to the drill yard.
 
 He did not come through the gate. He came over the wall at the north corner, in his black armour, without a sound, and dropped down onto the wet cobbles beside the water barrel. Okoru, who was standing at the far end with his stick under his arm, did not turn round. But he lifted his one hand, very slightly, to show that he had seen.
 
+"You came over the wall again," said Okoru, without turning round. "There is a gate, you know."
+
+"I dislike gates," said Vesk.
+
+"I dislike you," said Okoru. "It has never once stopped you coming."
+
 Eden was going through the stances alone, with his wooden sword.
 
 He stopped when he saw the faceless helm turn toward him.

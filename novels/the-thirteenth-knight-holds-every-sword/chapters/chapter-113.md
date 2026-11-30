@@ -6,7 +6,7 @@ Lysette Hollen sat at the foot of the long table, where she had sat in the summe
 
 Her mother sat by the window, with her black folder open on her knee.
 
-The five clerks were already in their chairs. They had their replay trays in front of them, each one wrapped in black cloth. They did not look up when Lysette came in. They only nodded, and went on arranging their pencils in a neat row.
+The five clerks were already in their chairs. They had their replay trays in front of them, each one wrapped in black cloth. They did not look up when Lysette came in. They only nodded, and went on arranging their pencils in a neat row. The youngest of them had a cold pastry in a paper bag under his register, and was eating it in small bites, very quietly, as if nobody could see.
 
 At the head of the table, a new man sat in Garrow's chair.
 

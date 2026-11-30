@@ -28,7 +28,7 @@ She had her invitation in one hand and a second card in the other, carefully hel
 
 "Did he win?"
 
-"No. You said no." She sighed happily. "He owes me a bun."
+"No. You said no." She sighed happily. "He owes me a pie."
 
 Felix had come up the corridor behind her with his hands in his pockets. His ears had gone red again. He did not look at Eden, and he did not look at Seraphine. He only looked at the ceiling.
 

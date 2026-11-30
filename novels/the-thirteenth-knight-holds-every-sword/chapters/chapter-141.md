@@ -6,11 +6,11 @@ By the twenty-seventh of January there were six of them at the table, most days.
 
 On the twenty-seventh, Lysette did not come in.
 
-Eden sat in his usual place, with his back to the wall and the window on his left. He saw the door open. He saw the cold light come in from the corridor, and the steam from the kitchen rise to meet it. He saw the empty space at the end of the bench, where Lysette always sat with her grey coat over the back of the chair and her book open beside her plate.
+Eden sat in his usual place, with his back to the wall and the window on his left. He saw the door open. He saw the cold light come in from the corridor, and the steam from the kitchen rise to meet it. He saw the empty place on the bench, where Lysette always sat with her grey coat over the back of the chair and her book open beside her plate.
 
 Then he saw her in the doorway, and she was not coming in.
 
-She stood with one hand on the frame. She was looking at him, across the length of the room, past Felix's shoulder and Clara's list and Rowan's bread crumbs. She did not look at the empty seat. She looked at Eden.
+She stood with one hand on the frame. She was looking at him, across the length of the room, past Felix's shoulder and Clara's list and Rowan's bread crumbs. She did not glance at the empty seat. She looked at Eden.
 
 "Come outside," said Lysette.
 
@@ -136,7 +136,7 @@ It was a whole loaf, still warm, with a slice cut out of one end and a knife lyi
 
 No one moved.
 
-Clara sat at the end of the bench with her list in front of her, untouched. Rowan was on the far side of the table, with his shield across his knees, looking at the loaf with a face of such miserable sympathy that it hurt to see. Seraphine had her red notebook shut under her hands, and she did not look up.
+Clara sat on the near side of the bench with her list in front of her, untouched. Rowan was on the far side of the table, with his shield across his knees, looking at the loaf with a face of such miserable sympathy that it hurt to see. Seraphine had her red notebook shut under her hands, and she did not look up.
 
 Felix waited. He held the loaf out to Eden, across the table, with a small crooked smile.
 
@@ -146,7 +146,7 @@ Eden took the knife, and cut a slice, and put it on his plate. He did not eat it
 
 No one else did either.
 
-They sat in silence, in the warm kitchen light, with the bread between them and the empty seat at the end of the bench, and the cold coming in under the door. No one picked up a slice. No one said a word. The loaf got colder, and then stiffer, and then grey at the edges, and still it sat on the table, untouched, because it was the only thing in the room that did not know what to say.
+They sat in silence, in the warm kitchen light, with the bread between them and the empty seat by the wall, and the cold coming in under the door. No one picked up a slice. No one said a word. The loaf got colder, and then stiffer, and then grey at the edges, and still it sat on the table, untouched, because it was the only thing in the room that did not know what to say.
 
 "Well," said Felix at last, and put the knife down.
 
@@ -154,7 +154,7 @@ They sat in silence, in the warm kitchen light, with the bread between them and 
 
 Valerius came to the long room the next morning, when the bread was stale and the bench was still empty.
 
-He came in quietly, with his hands behind his back and his coat open at the throat. He did not sit down. He stood in the doorway and looked at the scrubbed table, and the chairs, and the place at the end of the bench where Lysette's grey coat had hung for the last three months.
+He came in quietly, with his hands behind his back and his coat open at the throat. He did not sit down. He stood in the doorway and looked at the scrubbed table, and the chairs, and the place by the wall where Lysette's grey coat had hung for the last three months.
 
 Then he looked at Eden, who was at the window with a book he was not reading.
 
@@ -162,7 +162,7 @@ Then he looked at Eden, who was at the window with a book he was not reading.
 
 "Eating elsewhere," said Eden.
 
-"That is not an answer." Valerius came in and took the chair beside the table's end, the one Lysette had always sat in. He did not sit in it. He only put his hand on the back of it, lightly. "Why has the group stopped eating together, Eden? It was the only table in this academy where anyone told the truth before noon."
+"That is not an answer." Valerius came in and stopped beside the chair Lysette had always sat in. He did not sit in it. He only put his hand on the back of it, lightly. "Why has the group stopped eating together, Eden? It was the only table in this academy where anyone told the truth before noon."
 
 Eden said nothing.
 

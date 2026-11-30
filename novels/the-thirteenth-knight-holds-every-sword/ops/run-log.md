@@ -791,3 +791,9 @@
 - Canon fix (decided by the advisor check against secrets.md, twists-1 #1, orders.md, calendar.md): Corentin Hollen was a Veil that Eden killed. ch 140 now shows the light stepping off the wall before the grey gap falls; "Lirenne" removed from the report line; ch 141 answer is "Yes" (the rupture), not "No".
 - ch 132: the attack is "Its hand struck low" and "parried the next blow" (the "no blade" line stays).
 - ch 133: Lysette does not write the second word; the ending matches.
+
+## polish pass chapters 141-150 (2026-11-30, same session, read in full where edited)
+- Edited: ch 141 (answer changed to "Yes" for the Corentin canon; sense and tic fixes), ch 142 (one direction word). Read without change: 143, 144 (inserted beats checked), 145-150 drafts removed after review; no sense break found in 145-150 on this read except the earlier fixes listed for 144 and 150.
+- Canon: ch 140 and 141 aligned with Corentin Hollen as a Veil that Eden killed (advisor check against secrets.md, twists-1, orders.md, calendar.md).
+- Not done on purpose in this pass: sentence splitting (long sentences over 25 words in 141-150: 146 before and after this pass; no change); tic phrases remain in 122-150 (counted 2026-11-30: "did not look at" 29, "did not glance at" 17, "for a while" 21, "at the foot of the" 15, "the other end of the" 10, "at the far end of" 8, "in one hand and a" 12, "on the morning of the" 8). The pass created some replacement tics ("at the foot of the", "the other end of the"), so the next pass must cut these phrases rather than swap them.
+- Open: the full polish of tic phrases is NOT finished. Production of arc 4 is blocked until it is finished (owner's standing order).

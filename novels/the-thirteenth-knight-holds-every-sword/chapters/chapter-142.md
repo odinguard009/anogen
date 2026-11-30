@@ -164,7 +164,7 @@ Eden counted the steps back up the stairs, and then down again, to the hook. He 
 
 Then he turned round, and looked at the corridor behind him, the long one with the narrow windows.
 
-Seraphine was at the far end of it. She had stopped walking. She was standing still, with the red notebook under her arm and her back to the light, and she was looking at him.
+Seraphine was at the other end of it. She had stopped walking. She was standing still, with the red notebook under her arm and her back to the light, and she was looking at him.
 
 She had heard the steward. Of course she had.
 

@@ -142,12 +142,66 @@ def check(lo=None, hi=None):
     return rows, out
 
 
+TYPE_GENRES = {
+    "battle": {"action", "horror"},
+    "threat": {"action", "adventure"},
+    "calm": {"romance"},
+    "emotional": {"romance"},
+    "comic": {"comedy"},
+    "mystery": {"mystery"},
+    "reveal": {"mystery"},
+    "question": {"mystery"},
+    "twist": {"mystery"},
+    "reversal": {"mystery"},
+}
+
+
+def outline_genre_check(lo=None, hi=None):
+    """Outline windows (ten lines) must carry every genre, by type tag or by lexicon in the line."""
+    cfg = load()
+    genres = cfg.get("genres", {})
+    lines = []
+    for f in sorted(OUTLINE_DIR.glob("arc-*.md")):
+        for line in read(f).split(chr(10)):
+            m = re.match(r"^Ch (\d+) \|", line)
+            if m:
+                lines.append((int(m.group(1)), line))
+    out = []
+    window = int(cfg.get("window", 10))
+    for k in range(0, len(lines), window):
+        win = lines[k:k + window]
+        if not win:
+            continue
+        if lo is not None and win[-1][0] < lo:
+            continue
+        if hi is not None and win[0][0] > hi:
+            continue
+        seen = set()
+        for _, line in win:
+            tm = re.search(r"type: ([a-z]+)", line)
+            if tm:
+                seen |= TYPE_GENRES.get(tm.group(1), set())
+            for g in ("action", "adventure", "fantasy", "shounen", "horror"):
+                lex = genres.get(g, {}).get("lexicon", [])
+                if has_any(line, lex):
+                    seen.add(g)
+            if "romance:" in line:
+                seen.add("romance")
+            if "comedy:" in line:
+                seen.add("comedy")
+        missing = [g for g in ("action", "adventure", "fantasy", "comedy", "horror", "romance", "mystery", "shounen") if g not in seen]
+        if missing:
+            out.append(("WARNING", f"outline ch {win[0][0]}-{win[-1][0]}", "genres not planned in this window: " + ", ".join(missing)))
+    return out
+
+
 def main():
     lo = hi = None
     if len(sys.argv) > 1 and "-" in sys.argv[1]:
         a, b = sys.argv[1].split("-", 1)
         lo, hi = int(a), int(b)
     rows, out = check(lo, hi)
+    out = out + outline_genre_check(lo, hi)
     tally = {}
     for n, c, _, _ in rows:
         for g in ("action", "adventure", "fantasy", "shounen"):

@@ -61,6 +61,8 @@ OVERRIDES = {
 def year_for(n, pr, mo):
     if pr:
         return PRYEAR.get(int(pr))
+    if n >= 101:
+        return None  # PR is required from ch 101 on (no guessing)
     if n <= 50:
         return 2026 if mo in ("Nov", "Dec") else 2027
     if n >= 123 and mo == "Jan":
@@ -114,6 +116,9 @@ def check():
                 continue
             n = int(m.group(2))
             seg = m.group(3).strip()
+            if n >= 101 and "PR " not in seg:
+                out.append(("ERROR", f"outline ch {n}", f"date has no PR tag: '{seg}'"))
+                continue
             new = label(seg, n)
             if new is None:
                 out.append(("ERROR", f"outline ch {n}", f"date not parsable: '{seg}'"))
@@ -135,6 +140,8 @@ def fix():
                 continue
             n = int(m.group(2))
             seg = OVERRIDES.get(n, m.group(3).strip())
+            if n >= 101 and "PR " not in seg:
+                seg = seg + (" PR 114" if re.search(r"Jan", seg) else " PR 113")
             new = label(seg, n)
             if new is None:
                 continue

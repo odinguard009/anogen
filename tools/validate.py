@@ -136,6 +136,9 @@ def check(lo, hi):
     _gr, _gf = genre_check.check(lo, hi)
     for level, where, msg in _gf:
         add(level, where, msg)
+    import canon_check
+    for level, where, msg in canon_check.check():
+        add(level, where, msg)
     known = canon_tokens()
     seen = Counter()
     for n, raw in texts.items():

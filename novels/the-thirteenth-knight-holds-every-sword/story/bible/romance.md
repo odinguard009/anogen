@@ -1,7 +1,7 @@
 # Romance (pure slow-burn; no sexual content; no ecchi; no harem)
 
 ## Three couples
-- Eden and Lysette (aching slow-burn; handkerchief): roof dance (26), rupture (140), names (198), forgetting (420-445), confessions (450, 500), full confession (637, Arc 14), proposal (600), wedding (832, trimmed epilogue arc). Yearning throughout; pure feelings only.
+- Eden and Lysette (aching slow-burn; handkerchief): roof dance (26), rupture (141, outline), names (198), forgetting (420-445), unspoken moments (450, 500: no words of love; checked by reveal-guard), full confession (637, Arc 14), proposal (600), wedding (832, trimmed epilogue arc). Yearning throughout; pure feelings only.
 - Valerius and Ishani (banter rivals; the lamp): meet (131, moved from 115; see romance-plan.md), clauses (520), dream war (550-585), wedding (830).
 - Felix and Seraphine (oblivious-earnest; "Eaten today?"): first laugh (147), lost at sea (382-397), confession (466), wedding (828).
 - Support: Rowan and Clara.

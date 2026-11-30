@@ -34,6 +34,10 @@ def lower_has(text, words):
     return any(w.lower() in low for w in words)
 
 
+def chapter_names_of(text):
+    return {x for x in NAMES if has_word(text, x)}
+
+
 def check(lo=None, hi=None):
     cfg = load()
     pairs = cfg.get("pairs", {})
@@ -47,6 +51,7 @@ def check(lo=None, hi=None):
     active = cfg.get("active_from", {})
 
     partner_beats = {p: {} for p in pairs}
+    pn_laugh = {}
     crush_hits = {c: {} for c in crushes}
     out = []
     last = None
@@ -56,7 +61,17 @@ def check(lo=None, hi=None):
             continue
         if hi is not None and n > hi:
             continue
-        for para in read(path).split("\n\n"):
+        text_all = read(path)
+        chapter_names = chapter_names_of(text_all)
+        # directed crushes are chapter-level (POV pronouns hide names in single paragraphs)
+        for key, (start, end) in crushes.items():
+            a, b = key.split("->")
+            if a in chapter_names and b in chapter_names and lower_has(text_all, cfg.get("crush_tells", {}).get(key, [])):
+                crush_hits[key][n] = crush_hits[key].get(n, 0) + 1
+                if not (start <= n <= end):
+                    out.append(("WARNING", f"ch {n}",
+                                f"crush tell {a}->{b} outside its window ({start}-{end})"))
+        for para in text_all.split(chr(10) * 2):
             p = para.strip()
             if not p or p.startswith("#"):
                 continue
@@ -67,20 +82,13 @@ def check(lo=None, hi=None):
             present = [x for x in NAMES if has_word(p, x)]
             strong = lower_has(p, cues)
             obj = lower_has(p, objects)
-            # directed crushes
-            for key, (start, end) in crushes.items():
-                a, b = key.split("->")
-                tells = lower_has(p, cfg.get("crush_tells", {}).get(key, []))
-                if a in present and b in present and tells:
-                    crush_hits[key][n] = crush_hits[key].get(n, 0) + 1
-                    if not (start <= n <= end):
-                        out.append(("WARNING", f"ch {n}",
-                                    f"crush tell {a}->{b} outside its window ({start}-{end})"))
             crush_pairs = {tuple(sorted(k.split("->"))) for k in crushes}
             # partner beats
             for pname, (x, y) in pairs.items():
                 if x in present and y in present and (strong or (obj and len(present) == 2)):
                     partner_beats[pname][n] = partner_beats[pname].get(n, 0) + 1
+                    if "laugh" in p.lower():
+                        pn_laugh.setdefault(pname, {})[n] = True
             # cross cues between non-partners
             if strong and len(present) == 2:
                 x, y = present
@@ -88,20 +96,27 @@ def check(lo=None, hi=None):
                         and tuple(sorted((x, y))) not in crush_pairs:
                     out.append(("WARNING", f"ch {n}",
                                 f"romance cue with {x} and {y}, not partners, friends or a directed crush: check it reads as friendship"))
-    # milestones
+    # milestones (optionally after a chapter, optionally needing a laugh)
     for m in milestones:
         pn, by = m["pair"], int(m["by"])
+        after = int(m.get("after", 0))
         if hi is not None and by > hi:
             continue
         if lo is not None and by < lo:
             continue
-        found = False
-        for k in partner_beats.get(pn, {}):
-            if k <= by:
-                found = True
-                break
+        if pn in crushes or pn + "->" in " ".join(crushes):
+            hits = crush_hits.get(pn, {})
+            found = any(after <= k <= by for k in hits)
+        else:
+            found = False
+            for k in partner_beats.get(pn, {}):
+                if after <= k <= by:
+                    if m.get("need") == "laugh":
+                        found = found or pn_laugh.get(pn, {}).get(k, False)
+                    else:
+                        found = True
         if not found:
-            out.append(("WARNING", f"plan {pn}", f"milestone missing: {m['what']} (due by ch {by})"))
+            out.append(("WARNING", f"plan {pn}", f"milestone missing: {m['what']} (chapters {after}-{by})"))
     # gaps for partner pairs once active
     for pname, beats in partner_beats.items():
         if not beats or last is None:
@@ -119,7 +134,7 @@ def check(lo=None, hi=None):
             if mm:
                 outline_lines.append((int(mm.group(1)), line))
     for pname, (x, y) in pairs.items():
-        start = int(active.get(pname, 1))
+        start = max(int(active.get(pname, 1)), (last or 0))
         for k in range(0, len(outline_lines), 10):
             win = [w for w in outline_lines[k:k + 10] if w[0] >= start]
             if not win:

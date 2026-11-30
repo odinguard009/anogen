@@ -103,3 +103,11 @@
 - Revised chapters (explicit early reveals removed, hints kept): 58 (letter signed "A friend of your house"; "the Duke sent socks"), 91 ("The grey is not dead"), 92 (no "Hush in the flesh"; "dealings with a northern house"), 103 (the Duke's letter no longer calls himself father; "a man I once knew"; "the Duke" instead of "your father"), 106/107/108 (Rowan's blood is only "the north roll" and a Seal list; the birth and mother's name are only hinted), 115 (Liora's craft and her death no longer name the Vault or the gate).
 - Re-released: arc-1 (ch 4 and 10 lake hint, earlier this session), arc-2 (ch 58, 91, 92). Cumulative EPUB chapters-1-120 rebuilt. Arc 3 is not complete, so it has no release yet.
 - Summaries and debts that named the revealed facts were updated to the same wording.
+
+## 2026-11-30 Romance design (owner delegated to the assistant; the owner's words win where they speak)
+- Owner design recorded: Eden cannot feel at the start (seal: powers.md, Liora's Keeping; warmth loosens it); Lysette loves Rowan first, unreturned (characters.md); Seraphine's crush on Eden since the lake at twelve, refused gently, then she falls for Felix (characters.md); Felix loves Seraphine; Valerius loves Ishani (romance.md).
+- Plan file: story/bible/romance-plan.md (stages). Conflicts and retrofit: story/bible/romance-retrofit.md (not loaded by the context pack).
+- Decided (default, owner may overrule): Seraphine's refusal at ch 142 (outline; characters.md said 145). Valerius-Ishani first meeting at ch 131 (romance.md said 115). Lake account told in full after the refusal, ch 143. Proposal after the confession (637), not at 600. Owner must still confirm the pinned 'full engagement at 600' in series.md.
+- romance.md: rupture at 141 (outline); unspoken moments at 450 and 500 (no words of love).
+- Arc-3 romance lines 122-150 added to the outline. These sit on lines that decisions.md already calls misdated (November dates after December text). Provisional until the arc-3 re-date pass.
+- Context pack: romance-plan.md is loaded with the delta block (about 3100 characters). The pack still exits 4 because the Debts block overflows: 69 rolled debts from arc 1-2 are all due in the window. This blocks writing until the owner prunes debts or raises the cap. Not changed without the owner.

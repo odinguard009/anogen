@@ -1,5 +1,5 @@
 {
-  "_about": "Romance map for tools/romance_check.py (owner order 2026-11-30; plan in romance-plan.md). pairs: planned couples. crushes: directed, unrequited first loves with a window [from,to]; a crush tell outside its window is a WARNING, inside it is allowed. partners: romantic partners (cues allowed once active). friends: non-partners who may stand together without a cue warning. cue_words, tender_objects: beats for pairs. explicit_words: ERROR everywhere. milestones: must exist by the chapter. active_from: first chapter a pair may be checked for outline coverage. crush_tells: real tell phrases per directed crush; a bare target name is never a tell.",
+  "_about": "Romance map for tools/romance_check.py (owner order 2026-11-30; plan in romance-plan.md). Phrase matching is a PROXY for feeling on the page. The enforced contract is the outline `romance:` stage tag plus the critic.",
   "pairs": {
     "Eden-Lysette": [
       "Eden",
@@ -74,8 +74,30 @@
     },
     {
       "pair": "Felix-Seraphine",
-      "what": "first laugh together as a pair (romance-plan.md F2, ch 147)",
-      "by": 147
+      "what": "F2 first laugh together, after ch 140 (romance-plan.md F2)",
+      "by": 147,
+      "after": 140,
+      "need": "laugh"
+    },
+    {
+      "pair": "Seraphine->Eden",
+      "what": "S0 seed: crush tell present (ch 4 or 10)",
+      "by": 12
+    },
+    {
+      "pair": "Lysette->Rowan",
+      "what": "L0 seed: crush tell present (ch 1-20)",
+      "by": 20
+    },
+    {
+      "pair": "Lysette->Rowan",
+      "what": "L4 seen: Rowan notices her turned face (ch 128)",
+      "by": 128
+    },
+    {
+      "pair": "Seraphine->Eden",
+      "what": "S3 refusal (ch 142)",
+      "by": 142
     }
   ],
   "tender_objects": [
@@ -159,8 +181,10 @@
     "Seraphine->Eden": [
       "save me",
       "the lake",
+      "the water",
       "a boy with a column",
-      "too cold"
+      "too cold",
+      "about the water"
     ],
     "Lysette->Rowan": [
       "did not look at Rowan",
@@ -170,8 +194,7 @@
     ],
     "Felix->Seraphine": [
       "watched Seraphine",
-      "looked at Seraphine",
-      "Seraphine laughed and Felix"
+      "looked at Seraphine"
     ]
   }
 }

@@ -244,3 +244,37 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+FULLDAY = {"Monday": 0, "Tuesday": 1, "Wednesday": 2, "Thursday": 3, "Friday": 4, "Saturday": 5, "Sunday": 6}
+
+
+def weekday_text_warnings(max_chapter=None):
+    """Weekday words in chapter text must be in that chapter's outline dates (WARNING; rewrite the chapter or fix the date)."""
+    import datetime as _dt
+    from common import chapter_files as _cf
+    import canon_repair as _cr
+    dates = {}
+    for f in outline_files():
+        for line in read(f).split(chr(10)):
+            m = LINE.match(line)
+            if m:
+                dates[int(m.group(2))] = m.group(3).strip()
+    out = []
+    for n, path in _cf():
+        if max_chapter is not None and n > max_chapter:
+            continue
+        sp = _cr.parse_span(dates.get(n, ""), n)
+        if not sp:
+            continue
+        s, e, _ = sp
+        days = set()
+        d = s
+        while d <= e:
+            days.add(d.weekday())
+            d += _dt.timedelta(days=1)
+        words = set(re.findall(r"\b(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\b", read(path)))
+        bad = [w for w in sorted(words) if FULLDAY[w] not in days]
+        if bad:
+            out.append(("WARNING", f"ch {n}", f"text names {', '.join(bad)}; outline dates '{dates.get(n)}'"))
+    return out

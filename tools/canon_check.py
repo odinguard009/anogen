@@ -106,6 +106,7 @@ def check():
     out += canon_dates.weekend_warnings()
     out += canon_dates.row_check()
     out += milestone_check()
+    out += canon_dates.weekday_text_warnings(121)
     return out
 
 

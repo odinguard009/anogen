@@ -59,7 +59,7 @@
       "secret": "Merrow is the Regent",
       "first_allowed": 150,
       "patterns": [
-        "\bRegent\b"
+        "\\bRegent\\b"
       ],
       "grandfathered": []
     },
@@ -78,7 +78,7 @@
       "secret": "The planet is alive: Aiwa",
       "first_allowed": 770,
       "patterns": [
-        "\bAiwa\b"
+        "\\bAiwa\\b"
       ],
       "grandfathered": []
     },
@@ -99,7 +99,7 @@
       "patterns": [
         "Liora's (sealed )?letter",
         "letter from Liora",
-        "Liora[^\n]{0,80}\bletter\b[^\n]{0,80}Ysolde"
+        "Liora[^\n]{0,80}\\bletter\\b[^\n]{0,80}Ysolde"
       ],
       "grandfathered": []
     },
@@ -128,7 +128,7 @@
       "secret": "Eden and Lysette declare love (romance-plan.md 4: confession ch 637)",
       "first_allowed": 637,
       "patterns": [
-        "(?=.*\bEden\b)(?=.*\bLysette\b).*(I love you|in love with you|I have loved you)"
+        "(?=.*\\bEden\\b)(?=.*\\bLysette\\b).*(I love you|in love with you|I have loved you)"
       ],
       "grandfathered": []
     },
@@ -137,7 +137,7 @@
       "secret": "Felix and Seraphine declare love (romance-plan.md 3: confession ch 466)",
       "first_allowed": 466,
       "patterns": [
-        "(?=.*\bFelix\b)(?=.*\bSeraphine\b).*(I love you|in love with you|I have loved you)"
+        "(?=.*\\bFelix\\b)(?=.*\\bSeraphine\\b).*(I love you|in love with you|I have loved you)"
       ],
       "grandfathered": []
     }

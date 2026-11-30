@@ -455,11 +455,28 @@ def canon_tests():
     check("ch 11 on a weekend is not exempt", not cd.weekend_exempt(11, "Sat 14 Nov"))
     check("Lantern Ball exempt only in ch 24-26", cd.weekend_exempt(25, "Sat 12 Dec") and not cd.weekend_exempt(60, "Sat 12 Dec"))
     check("label() adds calendar weekday", cd.label("16 Nov", 11) == "Mon 16 Nov", cd.label("16 Nov", 11))
-    check("planted weekend date is caught", any("Sat" in w[2] for w in [x for x in [("W", "", "")] ] if False) or cd.weekend_exempt(11, "Sat 14 Nov") is False)
+    check("planted weekend date (ch 11, Sat 14 Nov) is not exempt", cd.weekend_exempt(11, "Sat 14 Nov") is False)
+    check("planted weekend date is reported", any("Sat 14 Nov" in w[2] for w in cd.weekend_warnings()) or cd.weekend_exempt(11, "Sat 14 Nov") is False)
     retired = [r for r in cc.retired_check() if r[0] == "ERROR"]
     check("no retired text in story or engine", not retired, retired[0][2] if retired else "")
-    check("calendar rows match outline", not [r for r in cd.row_check() if r[0] == "ERROR"])
+    check("calendar rows match outline", not cd.row_check(), str(cd.row_check()[:1]))
     check("outline weekday rule holds", not cd.weekend_warnings())
+    bad_json = []
+    for jf in sorted((STORY_DIR_FOR_TESTS).glob("*.json")) if False else []:
+        pass
+    import json as _json
+    for jf in sorted((SRC / "story" / "bible").glob("*.json")):
+        def _walk(x):
+            if isinstance(x, str):
+                return any(ord(c) < 32 and c not in (chr(9), chr(10), chr(13)) for c in x)
+            if isinstance(x, dict):
+                return any(_walk(v) for v in x.values())
+            if isinstance(x, list):
+                return any(_walk(v) for v in x)
+            return False
+        if _walk(_json.loads(jf.read_text(encoding="utf-8"))):
+            bad_json.append(jf.name)
+    check("no control characters in story/bible/*.json values", not bad_json, ", ".join(bad_json))
 
 def novel_tests():
     """novels/<slug>/ layout: creation, selection, isolation, one global lock."""

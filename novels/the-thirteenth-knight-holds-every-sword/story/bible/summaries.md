@@ -881,3 +881,16 @@ hook: reveal (the copy has learned the seventh beat from Lysette's book) | htype
 ## Ch 220 - tea on the night post
 Mon 28 Aug PR 114. Eden POV. Veteran sergeant Brannoch (south-east tower, nineteen years) leaves Eden alone on the post to see what he does. Eden counts the living and the dead and stops at 412. Lysette walks four hundred yards along the wall alone with a message from Brannoch: let the lamp girl walk the wall with the boy for one cup of tea. "You are not on your own." A dark tide moves on the plain; the bell hums; Eden takes the rope.
 hook: threat (a dark tide comes across the plain; the bell has been touched) | htype: threat | open: what comes across the plain?
+
+## Ch 221 - hold
+Thu 31 Aug PR 114. Eden POV. A routing company of about sixty grey-coated men runs up the south road, ahead of a faster Husk tide, straight at the post. Eden steps onto the road and says "Hold" in the plain flat voice of the stair. The word goes through the whole company; the men stop in one long line. The Husks break against them and spill away into the reeds. Eden walks the line and says the word to each man. An old soldier with a Seal band asks who he is, then lifts his lance. Lysette watches from the tower door. At dawn the company salutes Eden; he says he only stayed.
+hook: threat (the Husk tide is behind the company) | htype: threat | open: how far the word reaches; what the company will remember
+
+## Ch 222 - the wallbreakers
+Fri 1 Sep PR 114. Eden POV. At dawn the men who ran are ashamed and want to go home. Eden tells them running is what the tide wants. He admits he ran on his first night on the wall. "You came back." The sergeant re-forms the lines round the lamp. Okoru brings the goat, which is given a medal in the report. Clara's report has forty-one points; point five names the post Felix's Stair and the company the Wallbreakers, by vote of the men. Felix objects. A lance boy asks if Eden stopped the tide with a word; Eden says it is learned by standing. Rowan says names are earned afterwards. Felix's notebook reads "THE WALLBREAKERS (SAUSAGE DIVISION)".
+hook: reveal (the company name goes south in the king's post bag) | htype: reveal | open: will the name hold; the cistern has gone quiet
+
+## Ch 223 - the engine on the road
+Sat 2 Sep PR 114. Eden POV. Battle. A siege engine (a black frame, six oxen, eight picks, four torches, two hooks, a bell) comes up the middle road to the cracked middle gate. Eden states the fight card aloud. Eden stops the first torchman with one word under the shadow; the other three run into the dark. Felix spots the chain on the hub of the left wheel. Eden swings the sheathed Dawnbreak into the spokes; the spoke snaps and the loose chain whips an ox. The ram hits the wall, cracks the keystone, and the gate holds. The crew lays its picks on the road. First light shows over the sea, two hours early. A Seal letter arrives: the Wallbreakers are to be sent south to the river towns as witnesses at the trial of the men who sent the engine.
+hook: threat (the Seal sends the Wallbreakers south) | htype: threat | open: what waits in the river towns; who sent the engine
+

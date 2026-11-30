@@ -1,6 +1,6 @@
 # Chapter 223: The Engine on the Road
 
-The siege engine came up the middle road on Wednesday night, pulled by six oxen and guarded by eight men with picks.
+The siege engine came up the middle road on Saturday night, pulled by six oxen and guarded by eight men with picks.
 
 Eden saw it first from the top of the middle tower, through the glass of the old signal lamp. It was a long low frame of black timber, bound in iron. It had a squat arm at the front and a great spoked wheel at each side. The wheels were wrapped in chain. The arm was tipped with a plate of riveted steel, shaped like the jaw of a beast. It moved slowly. It creaked and groaned, and the sound carried up the stone of the Wall like the timbers of a ship in a storm.
 

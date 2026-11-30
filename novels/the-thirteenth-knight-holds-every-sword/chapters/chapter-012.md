@@ -128,7 +128,7 @@ Felix laughed, a short surprised sound, like a bird startled from a branch. He t
 
 Eden did not say anything.
 
-"Nobody uses it," Felix said. "My mother gave it to me. It was her father's name. He was a sailor who drowned in the Grey Sea before I was born, so my mother says it is a name for people who come back." He gave a small, dry smile. "I have never told anyone at school. I am telling you because you are the only person I know who will not make a joke about it."
+"Nobody uses it," Felix said. "My mother gave it to me. It was her father's name. He was a sailor who was lost at sea in the Grey Sea before I was born, so my mother says it is a name for people who come back." He gave a small, dry smile. "I have never told anyone at school. I am telling you because you are the only person I know who will not make a joke about it."
 
 "Thank you," said Eden.
 

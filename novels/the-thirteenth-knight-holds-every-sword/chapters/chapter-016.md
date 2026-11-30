@@ -28,7 +28,7 @@ Lysette, two seats along the row, had not moved. She sat straight with her black
 
 * * *
 
-Lysette found Eden in the library on Monday evening, at the end of the long table, with the duel rules open in front of him.
+Lysette found Eden in the library on Tuesday evening, at the end of the long table, with the duel rules open in front of him.
 
 "You are reading the rules," she said.
 

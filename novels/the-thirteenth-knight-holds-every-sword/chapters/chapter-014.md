@@ -44,7 +44,7 @@ It had warrants. There were four of them on the Committee noticeboard by lunch, 
 
 And it had a stakeout.
 
-Eden was summoned to the Committee room on the Wednesday afternoon to answer the warrants in person. He stood in front of Lysette's table with his hands behind his back, as she had asked, and waited while she read each one aloud in her clearest voice.
+Eden was summoned to the Committee room on the Monday afternoon to answer the warrants in person. He stood in front of Lysette's table with his hands behind his back, as she had asked, and waited while she read each one aloud in her clearest voice.
 
 "Absent from Spell Grammar, twice," she read. "Absent from arms, once, although you were in the yard for the whole of the period, standing at the wall. Absent from the Committee round, three times. Sleeping in a public corridor, once. Sleeping in a public corridor again, with your coat over your face, which is a method I have not seen since my first year."
 

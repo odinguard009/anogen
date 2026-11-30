@@ -76,7 +76,7 @@ Her mouth went flat. Then it went flatter. Then, for one second, her eyes flicke
 
 "That is correct."
 
-"It does not say *Thursday*. It does not say *drill*. It does not say *Spell Grammar*." She tapped the paper against her palm. "It says roofs. It is a very short note, Wren, and it is clever, and I am going to find out who wrote it."
+"It does not say *Monday*. It does not say *drill*. It does not say *Spell Grammar*." She tapped the paper against her palm. "It says roofs. It is a very short note, Wren, and it is clever, and I am going to find out who wrote it."
 
 "The doctor," said Eden.
 

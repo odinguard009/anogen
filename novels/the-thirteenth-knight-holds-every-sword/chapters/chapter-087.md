@@ -4,7 +4,7 @@ Eden went down the back stairs of the theatre annex in the time it took the crow
 
 He did not run. He moved the way Okoru had taught the cadets on the stair. His weight was low, and his feet found the edges of each step. Vesk was waiting at the foot of the stair, in the shadow of the door. The black helm turned toward him as he came down, slowly, and the faceless plate caught the light.
 
-"The seventh is in the gap," said Vesk. "The hollow is breathing under its wheels."
+"The seventh is in the gap," said Vesk. "The hollow is humming under its wheels."
 
 "I know."
 

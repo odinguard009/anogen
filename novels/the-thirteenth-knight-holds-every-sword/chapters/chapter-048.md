@@ -38,9 +38,9 @@ It was the arm of the grafted man, long and pale and mottled with grey, stitched
 
 "Dead at the gate," said Okoru. "The cart came in without him. Strent came with the teachers, and nobody saw him climb out of anything." He wiped his face with his sleeve, and it came away black. "Do not trust the cart. Do not trust the teachers, either, until they stop smiling."
 
-"He is grafted," said Eden.
+"He is changed," said Eden.
 
-"He is more than grafted," said Okoru. "Be careful. He does not feel pain. He only feels the song."
+"He is more than changed," said Okoru. "Be careful. He does not feel pain. He only feels the song."
 
 * * *
 

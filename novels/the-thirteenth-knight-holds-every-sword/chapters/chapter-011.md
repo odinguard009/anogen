@@ -1,6 +1,6 @@
 # Chapter 11: The Graded Run
 
-The graded run was on Saturday, at nine, in the old rooms.
+The graded run was on Monday, at nine, in the old rooms.
 
 Okoru stood at the entrance with a clipboard and a stopwatch on a cord. He had made the course himself, over three weeks, and he was proud of it, though he would never say so. The walls moved. The floors gave way in places. Some of the lamps were set to go out at random, and some of the corners were false, with a stone panel that slid aside when a student pressed it at the wrong moment.
 
@@ -138,7 +138,7 @@ Lysette saw the wide swing. She said nothing about it. She fired again.
 
 The second figure fell with a crash. The first one stood with a loose arm and a cracked chest plate, and then Rowan drove his baton into the gap where the plate had split, and the figure sagged and went still.
 
-"Clock," said Lysette, breathing hard.
+"Clock," said Lysette, panting hard.
 
 Okoru's voice came faintly from the far gate. "Lance Nine, the group, third. Two minutes behind Lance One. Move."
 

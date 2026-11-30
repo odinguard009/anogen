@@ -2,7 +2,7 @@
 
 Eden spoke to Lysette fast and low, with his back to the Embers and his eyes on the glass roof.
 
-"Go down the north stair. Find the Seal guard. Tell them the north door has fourteen grafted men and the Atrium has forty hostages. Tell them not to come through the front."
+"Go down the north stair. Find the Seal guard. Tell them the north door has fourteen armed men and the Atrium has forty hostages. Tell them not to come through the front."
 
 "Why not the front?"
 

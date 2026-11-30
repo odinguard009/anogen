@@ -1,6 +1,6 @@
 # Chapter 15: The Lower City
 
-On Sunday morning Eden left the school by the back gate, the one that nobody watched because it led only to the river.
+On Monday morning Eden left the school by the back gate, the one that nobody watched because it led only to the river.
 
 He had a plan. It was a simple plan. He would walk down to the lower city, look at the house on Tanner's Row where the Embers were said to meet, count the windows and the doors, and walk back up before the bells for lunch. He had done it once before, in the autumn, alone. Nothing had happened. Nobody had seen him.
 
@@ -14,7 +14,7 @@ The footsteps sped up too.
 
 Eden stopped at the corner of the coal yard wall, under a line of wet washing, and waited. A moment later Lysette Hollen came round the corner, out of breath, with her black book in one hand and a pass card in the other.
 
-"Off-campus pass," she said. "Required for any student leaving the grounds on a Sunday. Show it to me."
+"Off-campus pass," she said. "Required for any student leaving the grounds on a day off. Show it to me."
 
 "I do not have one."
 
@@ -22,7 +22,7 @@ Eden stopped at the corner of the coal yard wall, under a line of wet washing, a
 
 "You followed me."
 
-"I was walking to the bridge. You happened to be walking to the bridge." Her face was pink with the cold, and her breath made small white clouds. "Sign the card, Wren. Or I will have to write down why you are in a coal yard on a Sunday morning, and I do not think you will like the reason I write."
+"I was walking to the bridge. You happened to be walking to the bridge." Her face was pink with the cold, and her breath made small white clouds. "Sign the card, Wren. Or I will have to write down why you are in a coal yard on a day off, and I do not think you will like the reason I write."
 
 Eden looked at the card. Then he looked at her.
 
@@ -62,7 +62,7 @@ Lysette's face was white and sharp in the grey light. She looked past him, down 
 
 She stared at him. Then she shook her head slowly, the way a person does when a sum is wrong in a way they did not expect. Behind her, a door opened a crack somewhere, then shut again, and a dog barked once at the sound.
 
-"You are going to buy bread," she said, "in a street with a rose painted on every wall, alone, on a Sunday, with no backup and no pass. And you took the long way round so I would not see where you were going."
+"You are going to buy bread," she said, "in a street with a rose painted on every wall, alone, on a day off, with no backup and no pass. And you took the long way round so I would not see where you were going."
 
 "I like the long way."
 

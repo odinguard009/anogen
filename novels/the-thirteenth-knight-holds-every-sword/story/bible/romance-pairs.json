@@ -1,0 +1,150 @@
+{
+  "_about": "Romance map for tools/romance_check.py (owner order 2026-11-30). pairs: the planned couples (romance.md). cue_words: words that carry romantic feeling when they sit in a paragraph with a pair. cross_cues: romantic cue in a paragraph with a NON-partner pair is a WARNING (keeps Seraphine's teasing from reading as romance toward Eden). explicit_words: sexual content, ERROR everywhere (no sexual content rule). milestones: planned first appearances from romance.md that must exist in the outline by the given chapter (WARNING). explicit_words holds only sexual terms; 'naked' was removed because it is used in plain senses (naked eye). tender_objects: a shared small thing (scarf, lunch, handkerchief) counts as an object beat when it sits in a paragraph with a planned pair; cues alone are too rare for a slow burn. friends: non-partner pairs that may stand together without a romance warning. non_partner_flirt: lines a non-partner speaker should not say in romance terms; a hit is a WARNING.",
+  "pairs": {
+    "Eden-Lysette": [
+      "Eden",
+      "Lysette"
+    ],
+    "Rowan-Clara": [
+      "Rowan",
+      "Clara"
+    ],
+    "Felix-Seraphine": [
+      "Felix",
+      "Seraphine"
+    ],
+    "Valerius-Ishani": [
+      "Valerius",
+      "Ishani"
+    ]
+  },
+  "partners": {
+    "Eden": [
+      "Lysette"
+    ],
+    "Lysette": [
+      "Eden"
+    ],
+    "Rowan": [
+      "Clara"
+    ],
+    "Clara": [
+      "Rowan"
+    ],
+    "Felix": [
+      "Seraphine"
+    ],
+    "Seraphine": [
+      "Felix"
+    ],
+    "Valerius": [
+      "Ishani"
+    ],
+    "Ishani": [
+      "Valerius"
+    ]
+  },
+  "cue_words": [
+    "blush",
+    "blushed",
+    "cheeks went pink",
+    "cheeks had gone pink",
+    "went pink",
+    "hand in hers",
+    "held her hand",
+    "held his hand",
+    "smiled at her",
+    "smiled at him",
+    "her hand in his",
+    "his hand in hers"
+  ],
+  "explicit_words": [
+    "undress",
+    "bare skin",
+    "kiss",
+    "kissed",
+    "bedroom",
+    "in bed together"
+  ],
+  "milestones": [
+    {
+      "pair": "Valerius-Ishani",
+      "what": "first meeting on the page (romance.md: meet at 115)",
+      "by": 115
+    },
+    {
+      "pair": "Felix-Seraphine",
+      "what": "first laugh together as a pair (romance.md: 147)",
+      "by": 147
+    }
+  ],
+  "tender_objects": [
+    "scarf",
+    "handkerchief",
+    "lunch",
+    "sugared almonds",
+    "sleeve",
+    "coat",
+    "shield",
+    "bread",
+    "soup",
+    "the blank page",
+    "blank page",
+    "tea",
+    "cloak"
+  ],
+  "friends": {
+    "Lysette": [
+      "Rowan",
+      "Clara",
+      "Felix",
+      "Seraphine"
+    ],
+    "Rowan": [
+      "Lysette",
+      "Eden",
+      "Felix",
+      "Seraphine"
+    ],
+    "Clara": [
+      "Felix",
+      "Seraphine",
+      "Eden"
+    ],
+    "Felix": [
+      "Clara",
+      "Rowan",
+      "Eden",
+      "Lysette"
+    ],
+    "Seraphine": [
+      "Rowan",
+      "Clara",
+      "Lysette"
+    ],
+    "Eden": [
+      "Rowan",
+      "Felix",
+      "Clara",
+      "Seraphine"
+    ],
+    "Valerius": [
+      "Eden"
+    ],
+    "Ishani": [
+      "Eden"
+    ]
+  },
+  "non_partner_flirt": [
+    "I like a boy",
+    "save me",
+    "you would save me",
+    "a boy with a column"
+  ],
+  "active_from": {
+    "Eden-Lysette": 1,
+    "Rowan-Clara": 1,
+    "Felix-Seraphine": 1,
+    "Valerius-Ishani": 100
+  }
+}

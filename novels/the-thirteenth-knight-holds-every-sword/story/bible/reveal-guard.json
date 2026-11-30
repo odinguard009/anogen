@@ -122,6 +122,19 @@
         "Eden[^\n]{0,200}Void Host"
       ],
       "grandfathered": []
+    },
+    {
+      "id": "romance_confession",
+      "secret": "Eden and Lysette declare love (confession; romance.md: full confession ch 637, no declaration before 75% of the story)",
+      "first_allowed": 637,
+      "patterns": [
+        "I love you",
+        "in love with you",
+        "I love her",
+        "I love him",
+        "I have loved you"
+      ],
+      "grandfathered": []
     }
   ]
 }

@@ -70,7 +70,7 @@ He sat with his hands folded on his knees. He looked at Valerius across the floo
 
 The murmur grew.
 
-"Why not?" called somebody from the front row. It was Aubin, the north-side second-year, sitting with his yellow armband on his arm and a sour face. "You beat me. You beat the east-house boy. You are not afraid of the royal Prince, are you?"
+"Why not?" called somebody from the front row. It was a north-side second-year, sitting with his yellow armband on his arm and a sour face. "You beat me. You beat the east-house boy. You are not afraid of the royal Prince, are you?"
 
 "No," said Eden.
 

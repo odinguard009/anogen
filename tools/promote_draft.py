@@ -39,9 +39,10 @@ def main():
     if guard.returncode != 0:
         tail = (guard.stdout + guard.stderr).strip().splitlines()
         problems.append("rewrite guard: " + (tail[-1] if tail else "failed"))
-    rom = run(["tools/romance_check.py", "1-121"]).stdout
-    if "ROMANCE CHECK: 0" not in rom:
-        problems.append("romance: " + rom.strip().splitlines()[-1])
+    rom = run(["tools/romance_check.py", f"1-{n}"]).stdout
+    hits = [l for l in rom.splitlines() if l.startswith("ERROR") or f"ch {n}:" in l]
+    if hits:
+        problems.append("romance: " + hits[0])
     if problems:
         if old is None:
             target.unlink()

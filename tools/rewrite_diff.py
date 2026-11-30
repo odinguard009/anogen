@@ -35,12 +35,13 @@ def main():
     for lab in set(re.findall(r"\*\*\[[^\]]+\]\*\*", old)):
         if lab not in new:
             out.append(("ERROR", f"label {lab} lost"))
+    rewrite_mode = "--rewrite" in sys.argv
     accept_file = NOVEL / "ops" / "rewrite-accept" / f"ch-{int(n):03d}.txt"
     accepted = [a.strip() for a in accept_file.read_text(encoding="utf-8").split(chr(10)) if a.strip()] if accept_file.exists() else []
     for q in re.findall(r'"([^"' + chr(10) + ']{13,})"', old):
         if q not in new:
-            if any(a in q for a in accepted):
-                out.append(("INFO", f"spoken text changed on purpose (accepted): {q[:60]}"))
+            if any(a in q for a in accepted) or rewrite_mode:
+                out.append(("INFO", f"spoken text changed (accepted or full rewrite): {q[:60]}"))
             else:
                 out.append(("ERROR", f"spoken text lost: {q[:70]}"))
     debts = (STORY / "bible" / "debts.md").read_text(encoding="utf-8").split("\n")

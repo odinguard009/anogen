@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
-"""Romance check (owner order 2026-11-30): pair beats, cross cues, explicit words, planned milestones.
+"""Romance check, stage-aware (owner order 2026-11-30; plan in story/bible/romance-plan.md).
 
-Reads story/bible/romance-pairs.json. A pair beat is a paragraph where both names of a planned pair appear with a cue word.
-Checks:
-- explicit words anywhere: ERROR (no sexual content rule);
-- a romance cue in a paragraph with two characters who are not partners: WARNING (keeps teasing from reading as romance);
-- a planned milestone missing from the produced chapters: WARNING;
-- a ten-chapter window with no beat for a pair that is already on the page: WARNING.
-A proxy: it finds where feeling can be read, not whether the writing is good. Usage: romance_check.py [A-B]
+Reads story/bible/romance-pairs.json. Checks:
+- explicit words anywhere: ERROR (no sexual content);
+- directed crushes (crushes: "A->B": [from, to]): a tell (both names and a strong cue in one paragraph) outside its window: WARNING;
+- a strong cue with two characters who are neither partners nor friends and who are not a directed crush: WARNING;
+- a partner pair (pairs) with a gap of ten chapters after it becomes active: WARNING;
+- milestones (by chapter) missing from the produced chapters: WARNING;
+- an outline window of ten lines that does not name both members of an active pair: WARNING.
+A proxy: it finds where feeling can be read, not whether the writing is good. The critic judges the rest.
+Usage: romance_check.py [A-B]
 """
 import json
 import re
@@ -27,18 +29,25 @@ def has_word(text, w):
     return re.search(r"\b" + re.escape(w) + r"\b", text) is not None
 
 
+def lower_has(text, words):
+    low = text.lower()
+    return any(w.lower() in low for w in words)
+
+
 def check(lo=None, hi=None):
     cfg = load()
     pairs = cfg.get("pairs", {})
     partners = cfg.get("partners", {})
-    cues = [c.lower() for c in cfg.get("cue_words", [])]
-    objects = [o.lower() for o in cfg.get("tender_objects", [])]
+    friends = cfg.get("friends", {})
+    crushes = cfg.get("crushes", {})
+    cues = cfg.get("cue_words", [])
+    objects = cfg.get("tender_objects", [])
     explicit = cfg.get("explicit_words", [])
     milestones = cfg.get("milestones", [])
-    friends = cfg.get("friends", {})
-    flirts = [f.lower() for f in cfg.get("non_partner_flirt", [])]
-    beats = {p: {} for p in pairs}
-    first_seen = {}
+    active = cfg.get("active_from", {})
+
+    partner_beats = {p: {} for p in pairs}
+    crush_hits = {c: {} for c in crushes}
     out = []
     last = None
     for n, path in chapter_files():
@@ -55,48 +64,70 @@ def check(lo=None, hi=None):
                 if has_word(p, w):
                     out.append(("ERROR", f"ch {n}", f"explicit word '{w}' (no sexual content rule)"))
                     break
-            strong = any(c in p.lower() for c in cues)
-            obj = any(o in p.lower() for o in objects)
             present = [x for x in NAMES if has_word(p, x)]
-            for fl in flirts:
-                if fl in p.lower() and any(x in present for x in NAMES):
-                    out.append(("WARNING", f"ch {n}", f"romance-coded line '{fl}' from a character who is not a partner: check the speaker and the target"))
-                    break
-            if strong or obj:
-                for pname, (x, y) in pairs.items():
-                    if x in present and y in present and (len(present) == 2 or strong):
-                        beats[pname][n] = beats[pname].get(n, 0) + 1
-                        first_seen.setdefault(pname, n)
-            if strong and len(present) == 2 and present[1] not in partners.get(present[0], []) and present[1] not in friends.get(present[0], []):
-                out.append(("WARNING", f"ch {n}",
-                            f"romance cue with {present[0]} and {present[1]}, not partners: check it reads as friendship"))
+            strong = lower_has(p, cues)
+            obj = lower_has(p, objects)
+            # directed crushes
+            for key, (start, end) in crushes.items():
+                a, b = key.split("->")
+                tells = lower_has(p, cfg.get("crush_tells", {}).get(key, []))
+                if a in present and b in present and (strong or tells):
+                    crush_hits[key][n] = crush_hits[key].get(n, 0) + 1
+                    if not (start <= n <= end):
+                        out.append(("WARNING", f"ch {n}",
+                                    f"crush tell {a}->{b} outside its window ({start}-{end})"))
+            crush_pairs = {tuple(sorted(k.split("->"))) for k in crushes}
+            # partner beats
+            for pname, (x, y) in pairs.items():
+                if x in present and y in present and (strong or (obj and len(present) == 2)):
+                    partner_beats[pname][n] = partner_beats[pname].get(n, 0) + 1
+            # cross cues between non-partners
+            if strong and len(present) == 2:
+                x, y = present
+                if (y not in partners.get(x, [])) and (y not in friends.get(x, [])) \
+                        and tuple(sorted((x, y))) not in crush_pairs:
+                    out.append(("WARNING", f"ch {n}",
+                                f"romance cue with {x} and {y}, not partners, friends or a directed crush: check it reads as friendship"))
+    # milestones
+    for m in milestones:
+        pn, by = m["pair"], int(m["by"])
+        if hi is not None and by > hi:
+            continue
+        if lo is not None and by < lo:
+            continue
+        found = False
+        for k in partner_beats.get(pn, {}):
+            if k <= by:
+                found = True
+                break
+        if not found:
+            out.append(("WARNING", f"plan {pn}", f"milestone missing: {m['what']} (due by ch {by})"))
+    # gaps for partner pairs once active
+    for pname, beats in partner_beats.items():
+        if not beats or last is None:
+            continue
+        start = min(beats)
+        for k in range(start, last - 8):
+            if not any(k <= c < k + 10 for c in beats):
+                out.append(("WARNING", f"ch {k}-{k + 9}", f"no beat for {pname} in ten chapters"))
+                break
+    # outline coverage
     outline_lines = []
     for f in sorted((STORY / "outline").glob("arc-*.md")):
         for line in read(f).split(chr(10)):
             mm = re.match(r"^Ch (\d+) \|", line)
             if mm:
                 outline_lines.append((int(mm.group(1)), line))
-    active = cfg.get("active_from", {})
     for pname, (x, y) in pairs.items():
         start = int(active.get(pname, 1))
         for k in range(0, len(outline_lines), 10):
             win = [w for w in outline_lines[k:k + 10] if w[0] >= start]
             if not win:
                 continue
-            if win and not any(x in l and y in l for _, l in win):
-                out.append(("WARNING", f"outline ch {win[0][0]}-{win[-1][0]}", f"no outline line names both {x} and {y} in this window"))
-    for m in milestones:
-        pn, by = m["pair"], int(m["by"])
-        if (hi is None or by <= hi) and (lo is None or by >= lo) and not beats.get(pn):
-            out.append(("WARNING", f"plan {pn}", f"milestone missing: {m['what']} (due by ch {by}); no beat in produced chapters"))
-    for pname, b in beats.items():
-        if pname not in first_seen or last is None:
-            continue
-        for k in range(first_seen[pname], last - 8):
-            if not any(k <= c < k + 10 for c in b):
-                out.append(("WARNING", f"ch {k}-{k + 9}", f"no beat for {pname} in ten chapters"))
-                break
-    return beats, out
+            if not any(x in l and y in l for _, l in win):
+                out.append(("WARNING", f"outline ch {win[0][0]}-{win[-1][0]}",
+                            f"no outline line names both {x} and {y} in this window"))
+    return {"partner": partner_beats, "crush": crush_hits}, out
 
 
 def main():
@@ -105,8 +136,10 @@ def main():
         a, b = sys.argv[1].split("-", 1)
         lo, hi = int(a), int(b)
     beats, out = check(lo, hi)
-    for pname, b in beats.items():
+    for pname, b in beats["partner"].items():
         print(pname, "beat chapters:", sorted(b)[:40], "total", sum(b.values()))
+    for cname, b in beats["crush"].items():
+        print("crush", cname, "tell chapters:", sorted(b)[:40], "total", sum(b.values()))
     for level, where, msg in out:
         print(f"{level}: {where}: {msg}")
     print(f"ROMANCE CHECK: {len(out)} finding(s)")

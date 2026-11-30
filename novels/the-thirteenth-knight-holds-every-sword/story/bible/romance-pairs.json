@@ -1,5 +1,5 @@
 {
-  "_about": "Romance map for tools/romance_check.py (owner order 2026-11-30). pairs: the planned couples (romance.md). cue_words: words that carry romantic feeling when they sit in a paragraph with a pair. cross_cues: romantic cue in a paragraph with a NON-partner pair is a WARNING (keeps Seraphine's teasing from reading as romance toward Eden). explicit_words: sexual content, ERROR everywhere (no sexual content rule). milestones: planned first appearances from romance.md that must exist in the outline by the given chapter (WARNING). explicit_words holds only sexual terms; 'naked' was removed because it is used in plain senses (naked eye). tender_objects: a shared small thing (scarf, lunch, handkerchief) counts as an object beat when it sits in a paragraph with a planned pair; cues alone are too rare for a slow burn. friends: non-partner pairs that may stand together without a romance warning. non_partner_flirt: lines a non-partner speaker should not say in romance terms; a hit is a WARNING.",
+  "_about": "Romance map for tools/romance_check.py (owner order 2026-11-30; plan in romance-plan.md). pairs: planned couples. crushes: directed, unrequited first loves with a window [from,to]; a crush tell outside its window is a WARNING, inside it is allowed. partners: romantic partners (cues allowed once active). friends: non-partners who may stand together without a cue warning. cue_words, tender_objects: beats for pairs. explicit_words: ERROR everywhere. milestones: must exist by the chapter. active_from: first chapter a pair may be checked for outline coverage.",
   "pairs": {
     "Eden-Lysette": [
       "Eden",
@@ -69,12 +69,12 @@
   "milestones": [
     {
       "pair": "Valerius-Ishani",
-      "what": "first meeting on the page (romance.md: meet at 115)",
-      "by": 115
+      "what": "first meeting on the page (romance-plan.md V0, moved from 115 to 131)",
+      "by": 131
     },
     {
       "pair": "Felix-Seraphine",
-      "what": "first laugh together as a pair (romance.md: 147)",
+      "what": "first laugh together as a pair (romance-plan.md F2, ch 147)",
       "by": 147
     }
   ],
@@ -135,16 +135,38 @@
       "Eden"
     ]
   },
-  "non_partner_flirt": [
-    "I like a boy",
-    "save me",
-    "you would save me",
-    "a boy with a column"
-  ],
   "active_from": {
     "Eden-Lysette": 1,
     "Rowan-Clara": 1,
     "Felix-Seraphine": 1,
     "Valerius-Ishani": 100
+  },
+  "crushes": {
+    "Seraphine->Eden": [
+      1,
+      142
+    ],
+    "Lysette->Rowan": [
+      1,
+      128
+    ],
+    "Felix->Seraphine": [
+      1,
+      466
+    ]
+  },
+  "crush_tells": {
+    "Seraphine->Eden": [
+      "save me",
+      "the lake",
+      "a boy with a column",
+      "too cold"
+    ],
+    "Lysette->Rowan": [
+      "Rowan"
+    ],
+    "Felix->Seraphine": [
+      "Seraphine"
+    ]
   }
 }

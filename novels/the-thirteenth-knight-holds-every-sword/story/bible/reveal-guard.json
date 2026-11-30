@@ -124,15 +124,20 @@
       "grandfathered": []
     },
     {
-      "id": "romance_confession",
-      "secret": "Eden and Lysette declare love (confession; romance.md: full confession ch 637, no declaration before 75% of the story)",
+      "id": "romance_confession_eden_lysette",
+      "secret": "Eden and Lysette declare love (romance-plan.md 4: confession ch 637)",
       "first_allowed": 637,
       "patterns": [
-        "I love you",
-        "in love with you",
-        "I love her",
-        "I love him",
-        "I have loved you"
+        "(?=.*\bEden\b)(?=.*\bLysette\b).*(I love you|in love with you|I have loved you)"
+      ],
+      "grandfathered": []
+    },
+    {
+      "id": "romance_confession_felix_seraphine",
+      "secret": "Felix and Seraphine declare love (romance-plan.md 3: confession ch 466)",
+      "first_allowed": 466,
+      "patterns": [
+        "(?=.*\bFelix\b)(?=.*\bSeraphine\b).*(I love you|in love with you|I have loved you)"
       ],
       "grandfathered": []
     }

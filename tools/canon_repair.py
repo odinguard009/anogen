@@ -91,7 +91,7 @@ def run(apply=False):
                 continue
             new = repaired(seg, n, prev)
             def _nowd(x):
-                return re.sub(r"(Mon|Tue|Wed|Thu|Fri|Sat|Sun) ", "", x)
+                return re.sub(r"\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun) ", "", x)
             if new is not None and _nowd(new) != _nowd(seg):
                 changes.append((n, seg, new))
                 if apply:

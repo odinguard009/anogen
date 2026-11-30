@@ -865,3 +865,19 @@ hook: threat (the Choir sings the drum that the company drums) | htype: threat |
 ## Ch 216 - the silence at dusk
 Thu 24 Aug PR 114. Eden POV. The Choir goes silent; men lose their voices at their posts. Eden knocks on the doorframe of the old stair and asks the stone; the drum code returns from the foot of the stair (Clara's "one"). The silence cracks, post by post. A half-beat-late knock comes from the cistern under the west ring: a copy of the drum, learning the rhythm.
 hook: threat (a copy of the drum is under the west ring, learning them) | htype: threat | open: what is under the cistern? who is copying the drum?
+
+## Ch 217 - the cistern
+Fri 25 Aug PR 114. Eden POV. The dry cistern under the west ring: spiral stair (173 steps, odd count). A shaft with three knocking voices; a shape in a niche with a blank oval face. It speaks Clara's wrong count "Four hundred and twelve" and her voice; it says it is easy to copy and has a boy to learn from. It copies Eden's smile and voice and says "Now we have the rhythm." Clara's list: her number is 411; Rowan's is 412.
+hook: threat (the copy now keeps time; it has learned their rhythm) | htype: threat | open: what is the copy? who made it?
+
+## Ch 218 - the second post
+Sat 26 Aug PR 114. Eden POV. The second post on the west ring goes silent at midnight. The silence absorbs sound (a jar for thoughts). Eden breathes on the stone and asks; the knocks come back. Four men, a goat, a cold brazier. The men speak again; Tomas: "My name is Tomas. I am from the river towns. I hold this post." Clara writes the name and draws a box inside a box.
+hook: question (what does the silence want?) | htype: question | open: will the post hold? what is the silence?
+
+## Ch 219 - the seventh beat
+Sun 27 Aug PR 114. Eden POV. The copy under the west ring uses a seventh beat, soft, after the second knock. Clara finds it in Lysette's Committee book (age 12): a diagram of the drum with six beats and a seventh with a cat picture: the cat's beat, only for the lamp house. Lysette: the cat is dead; it was her joke; she told her father. Lysette will write to her mother (who has the drawer). The copy answers the seventh beat, perfectly.
+hook: reveal (the copy has learned the seventh beat from Lysette's book) | htype: reveal | open: who has been reading Lysette's book? what does Beatrix's drawer hold?
+
+## Ch 220 - tea on the night post
+Mon 28 Aug PR 114. Eden POV. Veteran sergeant Brannoch (south-east tower, nineteen years) leaves Eden alone on the post to see what he does. Eden counts the living and the dead and stops at 412. Lysette walks four hundred yards along the wall alone with a message from Brannoch: let the lamp girl walk the wall with the boy for one cup of tea. "You are not on your own." A dark tide moves on the plain; the bell hums; Eden takes the rope.
+hook: threat (a dark tide comes across the plain; the bell has been touched) | htype: threat | open: what comes across the plain?

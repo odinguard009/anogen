@@ -84,7 +84,7 @@ Clara unhooked the shield for him, very neatly. Rowan thanked her three times, w
 
 * * *
 
-Okoru had the circle in the yard at the back of the hotel on the Wednesday morning, before the first delegation came through the gate.
+Okoru had the circle in the yard at the back of the hotel on the Thursday morning, before the first delegation came through the gate.
 
 There were six of them. The yard was small and paved and walled on all sides, with stables down one edge and a row of high windows looking down on it from the kitchen. The stable doors were shut. A grey cat sat on the top of the water barrel and watched them with great contempt.
 

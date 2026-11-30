@@ -1,6 +1,6 @@
 # Chapter 113: The Empty Space
 
-The task force sat for the first time on the Monday, in the north room of the lodge, with the door shut and the curtains drawn back to let in the grey light off the frozen gardens.
+The task force sat for the first time on the Wednesday, in the north room of the lodge, with the door shut and the curtains drawn back to let in the grey light off the frozen gardens.
 
 Lysette Hollen sat at the foot of the long table, where she had sat in the summer. She had her list in front of her, and her pencil, and the black book with its faint outline in the corner of the last page. She had not brought the brass device. It was in the drawer of the Committee room, under the handkerchief, with the key in her coat.
 

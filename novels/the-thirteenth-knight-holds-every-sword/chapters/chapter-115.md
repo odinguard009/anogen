@@ -114,7 +114,7 @@ The humming stopped at once.
 
 Eden did not knock. He stood with his palm on the cold wood for the space of three breaths, and then he took it away, and went back up the steps without looking round.
 
-On the Saturday, Vesk came to the drill yard.
+On the Monday, Vesk came to the drill yard.
 
 He did not come through the gate. He came over the wall at the north corner, in his black armour, without a sound, and dropped down onto the wet cobbles beside the water barrel. Okoru, who was standing at the far end with his stick under his arm, did not turn round. But he lifted his one hand, very slightly, to show that he had seen.
 

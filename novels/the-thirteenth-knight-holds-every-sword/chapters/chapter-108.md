@@ -1,6 +1,6 @@
 # Chapter 108: The Card
 
-Rowan did not sleep on the Tuesday night.
+Rowan did not sleep on the Thursday night.
 
 Eden knew, because he was awake too. He lay on his bunk over the stables with his coat on and his boots beside the bed, and he listened to the grooms settle the horses in the yard below, and to the funicular cable humming up the hill in the dark. Across the room, in the other bed, Felix was not snoring. He was lying on his back with his eyes open, looking at the ceiling.
 
@@ -32,7 +32,7 @@ Felix was silent for a while.
 
 * * *
 
-On the Wednesday, Rowan went to the bridge.
+On the Friday morning, Rowan went to the bridge.
 
 He went alone, at four in the afternoon, when the light was going grey over the river and the drill yard was empty. He did not take his shield. He did not tell Clara. He told Felix, at the library door, in a voice so ordinary that Felix did not look up from his book until the boy had gone.
 

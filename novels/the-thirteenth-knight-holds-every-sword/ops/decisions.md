@@ -145,3 +145,13 @@
 ## 2026-11-30 Guard calibration (G6): horror mood list
 - Removed 'grafted', 'vein' and 'bone' from genre-guard.json horror_mood. They are world and plot words (Hush-grafted men, the vein-steel rails, the ribs and bones of the body), not dread words. The genre charter (genres.md) keeps horror out of dialogue; this change only stops canon terms being renamed to satisfy the check (plain-reading rule 9). Reviewed by the advisor (2026-11-30).
 - Reverted the renames in ch 25, 28 and 48 for the same reason. The horror cues that remain in ch 91, 92 and 98 are plot clues from the reveal ladder and are not changed by this decision.
+
+## 2026-11-30 PERMANENT owner setting: quality over speed
+- Owner order (Indonesian): "Bereskan dulu semuanya sebelum produksi bab berikutnya. Jika harus memilih keputusan, maka pilih keputusan yang berorientasi pada kualitas, ini adalah setting permanen."
+- Meaning: before writing any new chapter, clear every open item (debts, romance and genre gaps, weekday mismatches, critic re-reviews, summaries). When a decision is needed, choose the quality-oriented option: real scenes over checker tricks, real payoffs over relabelling, rewrite over patching when a card asks for new beats. Record every such choice here.
+
+## 2026-11-30 Quality decisions before chapter 122 (owner setting: quality over speed)
+- Merrow's threat (ch 112) is answered in ch 114 on the page: Merrow's men on the river steps find nothing (not a relabel).
+- 'Two lies' (ch 121): kept. The text supports two lies: to Belozerov (ch 112) and the claim before the Concord that the Vigil is a myth (ch 121). The line now says so.
+- Forward threads paid by outline (arc-3.md 'pays:' tags): second car (135), badge (137), Garth and the bridle courier (138, 150), room twelve (147), Han's question (150).
+- Weekday words in ch 102-121 corrected to the calendar (ch 102, 107, 108, 113-116, 120, 121).

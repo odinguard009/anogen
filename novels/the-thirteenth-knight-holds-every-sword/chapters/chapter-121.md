@@ -58,7 +58,7 @@ Valerius did not smile.
 
 Eden said nothing.
 
-"So I will ask you again," said Valerius quietly. "Not as the crown. As a man who has told two lies and is tired of the taste of them. What were you doing on the sand?"
+"So I will ask you again," said Valerius quietly. "Not as the crown. As a man who has told two lies in this city, one in the capital and one in the hall, and is tired of the taste of them. What were you doing on the sand?"
 
 Eden looked at him for a while.
 
@@ -170,7 +170,7 @@ She had written the hour.
 
 Not the time of the exhibition. Not the time of the draw. Not the time the sheet had been pinned to the board, or the time the prince had come in through the side door. She had written the hour at which Eden had given ground, and stepped into the light, and let the crowd see his back.
 
-Eleven fifteen, on the Saturday. Under the awning. Four cuts from the shadow.
+Eleven fifteen, on the Monday. Under the awning. Four cuts from the shadow.
 
 And beneath it, underlined once, the single word she had never once in all their months together written down about him.
 

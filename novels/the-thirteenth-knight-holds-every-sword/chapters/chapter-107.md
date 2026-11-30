@@ -1,6 +1,6 @@
 # Chapter 107: Standing Beside
 
-The list came to the drill yard on the Tuesday morning, in a grey envelope, and Okoru read it standing up.
+The list came to the drill yard on the Thursday morning, in a grey envelope, and Okoru read it standing up.
 
 He read it twice. Then he folded it once, along its crease, and put it in the pocket of his jacket, and looked across the yard at the six cadets of the honour guard, who were waiting by the wall with their shields on their arms and their faces tight.
 

@@ -1,6 +1,6 @@
 # Chapter 120: the exhibition ring
 
-The exhibition was held in the school ring on the last Saturday before the holiday, and the whole school came to watch.
+The exhibition was held in the school ring on the last Friday before the holiday, and the whole school came to watch.
 
 They sat on three sides of the ring, on the wooden benches that had been built for the spring races. The fourth side was the long wall of the drill hall, with the judges' table set against it under a striped awning. Okoru sat at the centre of the table with his stick across his knees. The headmaster sat at his left. A visitor sat at his right, in a long grey coat with silver frogging, and a face that did not move.
 

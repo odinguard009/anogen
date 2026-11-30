@@ -1,6 +1,6 @@
 # Chapter 116: the funicular line
 
-The delegate from the islands was taken up the hill on the Tuesday, under guard, in the funicular car that ran from the river to the hotel.
+The delegate from the islands was taken up the hill on the Thursday, under guard, in the funicular car that ran from the river to the hotel.
 
 Eden saw it from the old hall steps. He had come out to count the carriages that were leaving for the lunch break, and he saw the car stop at the bottom of the iron track, with its doors open and its brass rail polished bright. Two men in grey stepped in first. Then the delegate, a small grey-haired man with a cane and a red woollen scarf, who was helped in by a secretary. Then two more men, in plain brown coats, who stood at the back of the car with their hands folded in front of them.
 

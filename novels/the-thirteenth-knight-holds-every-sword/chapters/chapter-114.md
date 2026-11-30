@@ -10,6 +10,8 @@ They had looked at the stone for ten minutes, by the light of a single shaded la
 
 At ten o'clock, two men in grey coats had come down the river road with a lantern and stood on the steps for an hour, looking at the water.
 
+Eden knew them from the way they stood. Their backs were to the water and their hands were in their coats. They were Merrow's men, sent for the boy the hotel had described to the river. They did not know the river door was no longer a door anyone could open for them. At eleven they went back up the steps with nothing in their hands.
+
 They had found nothing. The door had been bolted. The rifleman had sworn to it.
 
 Eden knew this because the rifleman had told him, the next day, in a voice that was not quite steady, and then had asked whether the cadet of the Vigil ever slept.
@@ -140,7 +142,7 @@ The mark was a tiny brass lantern, with its light drawn as a single gold line.
 
 "Who sent this cup?" asked Eden.
 
-"Nobody sent it," said Okoru. "That is the point. It came up from the kitchens on a Tanmere tray, on Tuesday night, with the tea things for the morning. The cook says it was already on the tray when he picked it up. He says he did not see who put it there." The old man's jaw tightened. "He thought it was a spare for the Inquisitor's guards."
+"Nobody sent it," said Okoru. "That is the point. It came up from the kitchens on a Tanmere tray, on Thursday night, with the tea things for the morning. The cook says it was already on the tray when he picked it up. He says he did not see who put it there." The old man's jaw tightened. "He thought it was a spare for the Inquisitor's guards."
 
 Eden looked at the cork.
 

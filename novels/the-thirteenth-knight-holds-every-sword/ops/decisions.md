@@ -157,3 +157,10 @@
 - Weekday words in ch 102-121 corrected to the calendar (ch 102, 107, 108, 113-116, 120, 121).
 
 - Genre guard fix (quality): outline hook types (htype: question, reveal, threat) are genre evidence as well as type: tags. The check previously missed htype because of a word-boundary bug, so mystery windows looked empty when they were planned.
+
+## 2026-11-30 - arc 3 plain rewrite (ch 122-150) and gate notes
+- Chapters 122-150 were written in plain style through tools/promote_draft.py (each promoted, committed and pushed). Self-scored in ops/scores.csv and summarised in story/bible/summaries.md by the same session (no independent critic pass; say so in any report).
+- tools/promote_draft.py: the romance gate now runs over chapters 1..N (was hard-coded 1-121, which hid later chapters) and fails only on ERROR lines or findings for chapter N itself. Outline-window WARNINGs for later chapters still show in validate and romance_check.
+- Debts paid in text: second car (ch 135), badge turned inward (ch 137), Garth's receipt and the courier (ch 138), bridle courier taken (ch 150), Han's question asked and answered (ch 150). Unpaid threads re-dued to ch 151-200 (owner may prune).
+- OPEN, owner decision: reveal ladder says Merrow is the Regent from ch 150 (reveal-guard.json, bare pattern \bRegent\b), but outline ch 145-149 names the Regent and ch 149 reads Merrow's name as Regent. validate reports ERRORs for ch 144-149 until one of these is ordered: (A) keep ch 150 and reword ch 144-149; (B) move first_allowed to 149 and narrow the pattern to Merrow + Regent in one paragraph.
+- Chapter 133: the MOTHER line no longer contains the reveal words Liora/Valkyrie (reveal ladder for liora_vault at 175).

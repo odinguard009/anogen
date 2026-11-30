@@ -701,3 +701,43 @@ hook: threat (the last door opens only from the Gate's side) | htype: threat | o
 ## Ch 175 - valkyrie
 Mon 20 Mar PR 114. Eden POV. Ysolde reads the grey Vault file aloud: Liora, keeper of the Vault, of the Valkyries, sealed the Gate and held the stone against the Iron King's sons. Eden was born in the Argent house on the third day of spring, PR 94; at four he took a hairpin from his mother's hair and opened the Vault door in his sleep. Liora sealed the Gate by taking his shadow into her keeping and gave her strength to the lock until none was left. Her last line: "He is not a weapon. He is a boy who counts. Let him keep counting." Eden cries for the first time since he was ten. Ysolde comforts him and gives him her grey handkerchief. Felix gives him a roll. Rowan, Clara and the lamp found the forge door open, the brass lock cut from inside, the red cross smudged; the furnace lit; something under the floor moved.
 hook: threat (one hundred relics waking) | htype: threat | open: what is in the forge? who cut the lock from inside?
+
+## Ch 176 - the moving crates
+Tue 21 Mar PR 114. Eden POV. At the Glasshouse forge: two Seal guards under pins; a spear-thing and bell-crates rattle out to the street; Eden stops them with Exa; Lysette holds the lid shut; Felix's panther pins a guard with a pin in his neck. A name scratched by the furnace: Lysandre. Seventy crates still shut; the rest went by barge to the river house at the bend.
+hook: reveal (Lysandre's name in fresh scratch; the barges head for the river) | htype: reveal | open: where is Lysandre? what is in the river house?
+
+## Ch 177 - the festival that was not
+Wed 22 Mar PR 114. Eden POV. Crowds on the bridges; barges of glowing crates going to the Seal's river house at the bend; the sluice gate lets them through. Felix and Seraphine walk holding sleeves. Clara counts thirty-one vendors. Back at the forge the furnace is lit and the furnace door is burned with ENDOR, the Vault keeper's name; a tanner's widow saw two men pay in silver and heard a lullaby.
+hook: question (who is Endor? who relit the furnace?) | htype: question | open: what are the barges carrying?
+
+## Ch 178 - Dawnbreak
+Thu 23 Mar PR 114. Eden POV. The pale sword (Dawnbreak, Lirenne) lies in the forge ring and wakes for Rowan's hand; it knows his hand, not his name. Rowan refuses to claim it. Clara: hold it for the right person. Under the hilt, a grey circle with a line through it, polished almost away. Eden takes the blue-corded grip to hold it.
+hook: reveal (the grey circle marks the sword too) | htype: reveal | open: who marked the sword? who is the right heir?
+
+## Ch 179 - the threshold
+Fri 24 Mar PR 114. Eden POV. Armour reaches the Threshold stage in the forge heat: gold seams. Halberg's crossbow men (four, then seven) come through the yard. Bolts go into the gold at Eden's shoulders and vanish (the Threshold holds them). The panther pins a man. Eden's shield arm is not burned. A lamp breaks; a man is pushed into a barrel.
+hook: threat (Halberg's men know where the forge is) | htype: threat | open: where do the bolts go? who told the men?
+
+## Ch 180 - one sentence
+Mon 27 Mar PR 114. Eden POV. The Seal's inquiry: the deputy asks what Eden carries. Eden says one sentence: "Four men shot at me, and I did not stop them. They missed." The Ashen Crowns send a letter to meet at the old mill at Carrow, alone. Lysette answers with one word: NO. Plan for Saturday in daylight with Rowan, Clara, Felix and the panther. Rowan: "I complain quietly."
+hook: threat (the Crowns want the keeper's son; the plan is set) | htype: threat | open: who signed the Crowns' letter? what happens at Carrow?
+
+## Ch 181 - the neat hand
+Tue 28 Mar PR 114. Eden POV. In Valerius's study three letters in one neat hand: a copy of a Halberg order, a letter to the Ashen Crowns asking for the keeper's son, and an unsigned note: "The tailor has been paid. The lullaby has begun. The boy will walk into the lamps on the sixteenth of June." The hand is the king's private clerk, who wears a grey-circle ring. Ishani warns Eden about Valerius. The clerk on the stairs shows his ring.
+hook: reveal (the king's clerk writes for Halberg, the Crowns, and Merrow) | htype: reveal | open: who is the clerk? who sits behind him?
+
+## Ch 182 - the king's dog
+Mon 3 Apr PR 114. Eden POV. King Theodric IV in the west tower with a grey dog. He tells of the Iron King, who mended a map, and says Liora's sword Tamu has been kept in a cupboard for nineteen years. He gives Eden Tamu for one night: "whether it knows you." It is warm. The king will not open the second envelope: it was written to a boy and sealed by a woman who loved him. Eden says "Not yet."
+hook: reversal (the king gives Tamu away for one night; the envelope stays shut) | htype: reversal | open: what is in the second envelope? why is Tamu warm?
+
+## Ch 183 - thornmere
+Mon 10 Apr PR 114. Eden POV. The lullaby at the north gate is a roll call; the boy at the gate sings it from his mother. The army marching song (second verse) names Thornmere, Ostrevaal and the grey mill at Carrow. The third verse ends: "And the tailor sews the shroud, and the tailor sews it tight." The bell hook on the tannery road is full again with a grey-clapper bell. Okoru: "A march needs a drum. Who keeps the drum?"
+hook: question (who keeps the drum? what does the tailor's shop hold?) | htype: question | open: where is the boy at the gate?
+
+## Ch 184 - the shop with the bell
+Mon 17 Apr PR 114. Eden POV. The tailor's shop: empty, mirrors, drawers labelled Buttons, Thread, Silver, Thornmere. Under the counter a riding cloak with eleven brass pins, copied from the Duke's torn cloak. A tape measure with Eden's roll number. A voice behind the mirrors: "You already know." A figure seen in a mirror with no face.
+hook: reveal (the tailor is measuring Eden, and the voice knows the lullaby) | htype: reveal | open: who is the tailor? where is the boy?
+
+## Ch 185 - strent
+Mon 24 Apr PR 114. Eden POV. The tailor is Halvard Strent, former king's steward and tailor, who taught his son (the boy at the gate) the lullaby. Strent says Thornmere is a burned village north of the river; he wrote the first verse. He cuts the lining of Eden's coat and drops out a brass needle sewn in the seam. He says Eden was made a weapon by a man "in a room with a window onto the sea": Merrow or Merrow's grandfather. He leaves by the back door. His son is missing.
+hook: threat (the boy is missing; Merrow's grandfather or Merrow made the plan) | htype: threat | open: where is Strent's son? what does the sea-window room hold?

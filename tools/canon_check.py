@@ -40,7 +40,7 @@ def retired_check():
     """Text that was retired by an owner decision must not appear in the story bible, outline, or engine files."""
     cfg = json.loads(read(STORY / "bible" / "canon-facts.json", "{}") or "{}")
     out = []
-    roots = [STORY / "bible", STORY / "outline", STORY / "brief.md"]
+    roots = [STORY / "bible", STORY / "outline", STORY / "brief.md", STORY / "proposals.md"]
     files = []
     for r in roots:
         files += list(r.glob("*.md")) if r.is_dir() else [r]
@@ -53,6 +53,23 @@ def retired_check():
             for i, line in enumerate(read(f).split(chr(10)), 1):
                 if rx.search(line):
                     out.append(("ERROR", f"{f.name}:{i}", f"retired text '{pat}' (decision): {line.strip()[:90]}"))
+    return out
+
+
+def milestone_check():
+    """Milestone registry: every bible or outline line that gives a chapter for a named milestone must agree with the registry."""
+    cfg = json.loads(read(STORY / "bible" / "canon-facts.json", "{}") or "{}")
+    out = []
+    files = list((STORY / "bible").glob("*.md")) + list((STORY / "outline").glob("arc-*.md")) + [STORY / "outline" / "series.md"]
+    for ms in cfg.get("milestones", []):
+        rx = re.compile(ms["pattern"], re.I)
+        for f in files:
+            for i, line in enumerate(read(f).split(chr(10)), 1):
+                for m in rx.finditer(line):
+                    nums = [int(g) for g in m.groups() if g and g.isdigit()]
+                    for n in nums:
+                        if n != ms["chapter"] and n < 900:
+                            out.append(("ERROR", f"{f.name}:{i}", f"milestone '{ms['name']}' is ch {ms['chapter']} in the registry, text says {n}"))
     return out
 
 
@@ -86,6 +103,9 @@ def check():
             out.append(("ERROR", fct["file"], f"pinned fact missing: {fct['what']}"))
     out += canon_dates.check()
     out += retired_check()
+    out += canon_dates.weekend_warnings()
+    out += canon_dates.row_check()
+    out += milestone_check()
     return out
 
 

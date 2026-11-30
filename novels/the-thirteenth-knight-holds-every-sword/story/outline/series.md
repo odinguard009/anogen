@@ -53,8 +53,8 @@ Short arcs are deliberate, not filler: 25 chapters each for the two Heaven Gate 
 - Every arc ends with a Resolution and a Hook; threads fed every <=40 chapters (threads.md).
 
 ## Three couples (romance.md)
-- Eden and Lysette: roof dance (26), rupture (140), names (198), forgetting (420-445), confessions (450, 500), full confession (637), proposal (after 637), wedding (832).
-- Valerius and Ishani: meet (115), clauses (520), dream war (550-585), wedding (830).
+- Eden and Lysette: roof dance (26), rupture (141), names (198), forgetting (420-445), confessions (450, 500), full confession (637), proposal (after 637), wedding (832).
+- Valerius and Ishani: meet (131), clauses (520), dream war (550-585), wedding (830).
 - Felix and Seraphine: first laugh (147), lost at sea (382-397), confession (466), wedding (828).
 - Support: Rowan and Clara.
 

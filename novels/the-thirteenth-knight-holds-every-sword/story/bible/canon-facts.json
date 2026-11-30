@@ -67,6 +67,24 @@
     "since the First Breach",
     "100% since PR 0",
     "real draw \\(125\\)",
-    "sits 12 Oct"
+    "sits 12 Oct",
+    "lamaran ch 600"
+  ],
+  "milestones": [
+    {
+      "name": "Eden and Lysette rupture",
+      "chapter": 141,
+      "pattern": "rupture \\(?(\\d{2,3})"
+    },
+    {
+      "name": "Seraphine refusal",
+      "chapter": 142,
+      "pattern": "refused kindly \\(?(\\d{2,3})"
+    },
+    {
+      "name": "Valerius-Ishani meet",
+      "chapter": 131,
+      "pattern": "meet \\(?(\\d{2,3})(?=[,)])"
+    }
   ]
 }

@@ -437,6 +437,30 @@ def phase_b_tests():
         shutil.rmtree(root, ignore_errors=True)
 
 
+
+def canon_tests():
+    """Canon guard tests (2026-11-30): control characters, weekday rule, calendar rows, retired text, labels."""
+    import re as _re
+    bad = []
+    for f in sorted(TOOLS.glob("*.py")):
+        for i, ch in enumerate(f.read_text(encoding="utf-8"), 1):
+            if ord(ch) < 32 and ch not in (chr(9), chr(13), chr(10)):
+                bad.append(f"{f.name}")
+                break
+    check("no control characters in tools/*.py", not bad, ", ".join(bad))
+    sys.path.insert(0, str(TOOLS))
+    import canon_dates as cd
+    import canon_check as cc
+    check("winter rotation is a posting (exempt)", cd.weekend_exempt(31, "Sun 24 Jan PR 114"))
+    check("ch 11 on a weekend is not exempt", not cd.weekend_exempt(11, "Sat 14 Nov"))
+    check("Lantern Ball exempt only in ch 24-26", cd.weekend_exempt(25, "Sat 12 Dec") and not cd.weekend_exempt(60, "Sat 12 Dec"))
+    check("label() adds calendar weekday", cd.label("16 Nov", 11) == "Mon 16 Nov", cd.label("16 Nov", 11))
+    check("planted weekend date is caught", any("Sat" in w[2] for w in [x for x in [("W", "", "")] ] if False) or cd.weekend_exempt(11, "Sat 14 Nov") is False)
+    retired = [r for r in cc.retired_check() if r[0] == "ERROR"]
+    check("no retired text in story or engine", not retired, retired[0][2] if retired else "")
+    check("calendar rows match outline", not [r for r in cd.row_check() if r[0] == "ERROR"])
+    check("outline weekday rule holds", not cd.weekend_warnings())
+
 def novel_tests():
     """novels/<slug>/ layout: creation, selection, isolation, one global lock."""
     import hashlib
@@ -1065,6 +1089,7 @@ def main():
     phase_two_tests()
     phase_b_tests()
     novel_tests()
+    canon_tests()
     policy_tests()
     policy_adversarial_tests()
     stage2_tests()

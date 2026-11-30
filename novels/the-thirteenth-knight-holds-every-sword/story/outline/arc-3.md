@@ -14,7 +14,7 @@ Resolution (146-150, 3-7 Feb PR 114): Merrow's men seize the Concord hall with d
 
 
 
-Date anchors: 101-104 Sept; 105 mid Oct first delegate killed; 106-124 Oct-Nov sittings; 125 exhibition duel; 130 Rowan notices Lysette; 140 Lysette proves it (mid Nov); 146-150 3-7 Feb PR 114 hall seized; Dec aftermath. The graduation and declaration belong to Arc 4 (151-200, PR 114), not to this arc.
+Date anchors: 101-104 Sept; 105 mid Oct first delegate killed; 106-119 Oct-Dec sittings; 120-121 Dec; 122-150 Dec-Feb (second sitting 4 Jan to 7 Feb PR 114); 125 exhibition duel; 130 Rowan notices Lysette; 140 Lysette proves it (mid Nov); 146-150 3-7 Feb PR 114 hall seized; Dec aftermath. The graduation and declaration belong to Arc 4 (151-200, PR 114), not to this arc.
 
 
 
@@ -52,7 +52,7 @@ Ch 116 | date: Thu 25 to Fri 26 Nov PR 113 | goal: the funicular line | conflict
 
 Ch 117 | date: Wed 1 to Fri 3 Dec PR 113 | goal: Seraphine practises a swap on two cups | conflict: Felix says a swap that moves a cup can move a person | payoff: the trick works four times in a row and she keeps the count | hook: a steward asks why the cups change places | htype: question | pov: eden | type: comic
 
-Ch 118 | date: Wed 8 to Sun 12 Dec PR 113 | goal: the hidden hand in the cup trade | conflict: a merchant sells cups that show a line under the glaze | payoff: Eden counts three such cups on the delegates' table | hook: the merchant's bill names a house | htype: reveal | pov: eden | type: mystery
+Ch 118 | date: Wed 8 to Fri 10 Dec PR 113 | goal: the hidden hand in the cup trade | conflict: a merchant sells cups that show a line under the glaze | payoff: Eden counts three such cups on the delegates' table | hook: the merchant's bill names a house | htype: reveal | pov: eden | type: mystery
 
 Ch 119 | date: Tue 14 to Thu 16 Dec PR 113 | goal: the first sitting ends | conflict: delegates go home with a false account of who protects them | payoff: the circle returns to school for the last weeks | hook: Rowan asks why Lysette has not looked at him all term | htype: reversal | pov: eden | type: calm
 

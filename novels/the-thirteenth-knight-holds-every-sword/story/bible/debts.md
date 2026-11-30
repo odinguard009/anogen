@@ -33,7 +33,7 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] Physician Wendell: where he went after Liora's death (file mostly removed) | planted: ch 40 | due: ch 122-150 (re-dued 2026-11-30 from 101-150; owner may prune)
 - [open] Gorrath's thirteen voices (how the trick works, who it protects) | planted: ch 42 | due: ch 122-150 (re-dued 2026-11-30 from 100-130; owner may prune)
 - [open] Felix checked the oil lines on the east fence and said nothing | planted: ch 43 | due: ch 122-150 (re-dued 2026-11-30 from 100-130; owner may prune)
-- [open] Merrow's threat: his men will take Eden from the river steps 'tonight' (ch 112); never answered | planted: ch 112 | due: ch 145 (Merrow's men take the keys)
+- [open] Merrow's threat: his men will take Eden from the river steps 'tonight' (ch 112); never answered; the rewrite of 112-115 must answer it | planted: ch 112 | due: ch 145 (Merrow's men take the keys; the big payoff)
 - [open] The bridle with Volkhovar's oil and the man with no horse (ch 102); harness hook empty at ch 104 | planted: ch 102 | due: ch 150 (needs an outline payoff line)
 - [open] Room twelve in the Tanmere room: someone else practises the swap; steward wrote it three times (ch 117) | planted: ch 117 | due: ch 147 (needs an outline payoff line)
 - [open] The second car: card 'Second car. Dusk.', man in brown, badge turned inward (ch 116); ch 117 deflates it | planted: ch 116 | due: ch 135 (needs an outline payoff line)

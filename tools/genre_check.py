@@ -178,7 +178,7 @@ def outline_genre_check(lo=None, hi=None):
             continue
         seen = set()
         for _, line in win:
-            tm = re.search(r"type: ([a-z]+)", line)
+            tm = re.search(r"\btype: ([a-z]+)", line)
             if tm:
                 seen |= TYPE_GENRES.get(tm.group(1), set())
             for g in ("action", "adventure", "fantasy", "shounen", "horror"):

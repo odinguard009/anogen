@@ -136,8 +136,8 @@ WINTER_ROTATION = range(31, 51)  # arc 1 ch 31-50: the Winter Rotation on the Wa
 def weekend_exempt(n, seg):
     if re.search(r"\b(19|2\d|3[01]) Dec|\b[1-3] Jan\b", seg):
         return True  # holiday window (19 Dec to 3 Jan)
-    if re.search(r"\b12 Dec\b", seg):
-        return True  # Lantern Ball (Saturday 12 Dec, PR 112)
+    if re.search(r'\b12 Dec\b', seg) and 24 <= n <= 26:
+        return True  # Lantern Ball (Saturday 12 Dec, PR 112; ch 24-26 only)
     if re.search(r"\b12 Jun\b", seg) and 86 <= n <= 89:
         return True  # Founders' Day parade (Saturday 12 Jun, ch 86-89)
     return n in WINTER_ROTATION
@@ -172,12 +172,13 @@ def row_check():
         sp = parse_span_safe(seg, n)
         return sp
     for line in read(STORY / "bible" / "calendar.md").split(chr(10)):
-        m = re.match(r"^\|\s*(\d+) [^|]*\|\s*(\d+)-(\d+)\s*\|\s*([^|]+)\|", line)
+        m = re.match(r"^\|\s*(\d+) [^|]*\|\s*(\d+)-(\d+)\s*\|\s*([^|]+)\|\s*([^|]*)\|", line)
         if not m:
             continue
         a, bb = int(m.group(2)), int(m.group(3))
         if a not in dates or bb not in dates:
             continue
+        days_cell = m.group(5) if m.lastindex and m.lastindex >= 5 else ""
         row_tokens = re.findall(r"(\d{1,2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)", m.group(4))
         first = dates[a]
         last = dates[bb]
@@ -187,6 +188,11 @@ def row_check():
             fd = (int(row_tokens[0][0]), row_tokens[0][1])
             if fd != (fs[0].day, cd_mon(fs[0].month)):
                 out.append(("WARNING", f"calendar arc row {m.group(1)}", f"starts {fd[0]} {fd[1]}; outline ch {a} starts {fs[0].day} {cd_mon(fs[0].month)}"))
+        dm = re.match(r"^\s*(\d+)\s*$", days_cell)
+        if dm and fs and ls:
+            want = (ls[1] - fs[0]).days + 1
+            if int(dm.group(1)) != want:
+                out.append(("WARNING", f"calendar arc row {m.group(1)}", f"days says {dm.group(1)}; outline ch {a}-{bb} spans {want} days"))
         if ls and row_tokens:
             ld = (int(row_tokens[-1][0]), row_tokens[-1][1])
             if ld != (ls[1].day, cd_mon(ls[1].month)):

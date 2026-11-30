@@ -43,7 +43,7 @@ STATUS: DISETUJUI SEMUA oleh Odin (2026-11-24). Jangan dibuka lagi tanpa perinta
 ## C. Karakter
 9. **Eden:** perpaduan orisinal dari analis dingin, "pemalas" yang menyembunyikan kekuatan, realis keras, dan pelindung yang meledak kalau orangnya disakiti. Tanda khas: kalau marah, ia jadi sopan dan sangat pelan lalu melepas sarung tangan kirinya. Detail di style/profile.md.
 10. **Tiga pasangan utama** (masing-masing satu pasangan, bukan harem; detail di bible/romance.md):
-    - **Eden dan Lysette:** pengakuan Lysette ch 450, pengakuan Eden dan ciuman pertama ch 500, lamaran ch 600, pernikahan ch 832.
+    - **Eden dan Lysette:** pengakuan Lysette ch 450, pengakuan Eden dan ciuman pertama ch 500, lamaran ch 637 (keputusan pemilik 2026-11-30; sebelumnya 600), pernikahan ch 832.
     - **Valerius dan Ishani:** pangeran kaku yang taat aturan bertemu gadis Saravant usil yang tak bisa tidur. Komplikasi tunggal: Ishani dijodohkan dengan pangeran Qianlu (ch 310-345). Valerius mengaku lewat proposal tertulis lengkap dengan pasal (ch 520). Ishani bertarung melawan Vehra di dalam mimpi Valerius (ch 550-585). Menikah ch 830.
     - **Felix dan Seraphine:** cowok kalem yang serba lurus bertemu putri jahil. Seraphine bertekad membuat Felix tertawa, dan berhasil di ch 147. Felix hilang di laut (ch 382-397). Komplikasi tunggal: Felix merasa tak pantas setelah lengannya cacat. Felix mengaku ch 466, menikah ch 828.
     - **Pendukung:** Rowan dan Clara.

@@ -6,6 +6,12 @@ They sat on three sides of the ring, on the wooden benches that had been built f
 
 The visitor had come up from the south-west on the morning train. He was from Qianlu. He had asked, politely, through the headmaster's office, for one exhibition bout with the school's best cadet, and the headmaster had written back that the school's best cadet was rank eight, and the visitor wrote back that he would be honoured to fight rank eight.
 
+Felix had made a book on the bout from the front bench, using sugared almonds as stakes. He had three on the visitor and two on a draw, and none at all on rank eight, because, he said, nobody in their right mind would back a boy who counted his own footsteps. Seraphine had taken the other side of every wager, and was writing the odds in her red notebook with great satisfaction.
+
+"Rank eight is a bad price, Felix," she announced to the whole bench.
+
+"It is the only price I can afford," said Felix. "Eden, do not let him break your ribs. I have only four almonds left."
+
 Eden stood at the edge of the sand.
 
 He wore his plain grey practice coat. He had a wooden sword in his right hand and a light shield on his left arm, the old oak one with the dent in its rim. He did not have a helmet. He did not have a mask. The Seal had said he must not wear anything that would make the crowd think the Vigil had come to fight.

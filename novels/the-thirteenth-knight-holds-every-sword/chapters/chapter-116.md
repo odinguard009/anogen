@@ -30,6 +30,8 @@ The man who worked the winch at the foot of the track was old and bent, with a f
 
 "Lad," said the winch man, "there's no wind up there in summer. There's only what people leave lying about." He took a swig of his tea and looked up the track. "Ask the cable, if you want. It'll tell you what it's carrying."
 
+He held out the flask. It was tea, of a sort, and it tasted of tin and of something that had once been cabbage. Eden drank it anyway, because the man was watching.
+
 Okoru came to the steps at noon and stood beside him, leaning on his stick, with his one eye on the iron track.
 
 "Who told them to take him up?" he asked.

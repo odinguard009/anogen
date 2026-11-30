@@ -78,7 +78,7 @@ Eden inclined his head, as he had been told to do.
 
 "Fine morning for it," said the Duke, too loudly. He let his hand drop. He smiled again, at the room, at the chairman, at the bell. "Fine. Excellent. Shall we sit?"
 
-He went to his table, on the other side of the ring, opposite Volkhovar. He sat down heavily, with his back to the river wall.
+He went to his table, tucking a napkin into his collar as he went, like a bib. On the other side of the ring, opposite Volkhovar. He sat down heavily, with his back to the river wall.
 
 Behind him, a broad, round, grey-haired woman with a ladle in her hand and a woollen shawl over her shoulders came through the door and stopped, and looked straight across the hall at Eden with her chin up.
 
@@ -98,7 +98,7 @@ Nine thirty-six.
 
 The sitting began at ten.
 
-The chairman of the peace office was a tall, grave man with a long face and a voice like a church bell. He read the rules aloud, from a printed card, and every delegate listened with the same polite, bored attention. Then he rang the silver bell once, and the room went quiet, and the Inquisitor of the south rose from her table with the sheet of names in her hand.
+The chairman of the peace office was a tall, grave man with a long face and a voice like a church bell. He read the rules aloud, from a printed card, and every delegate listened with the same polite, bored attention. Then he rang the silver bell once. It rang again on its own, a thin, offended note, after he had set it down. A delegate from the islands laughed out loud. The chairman went red and glared at the bell, as if it had been rude to him. Then the room went quiet, and the Inquisitor of the south rose from her table with the sheet of names in her hand.
 
 She did not go to the centre of the ring. She stood at her own table, in her long grey gown, and she read.
 

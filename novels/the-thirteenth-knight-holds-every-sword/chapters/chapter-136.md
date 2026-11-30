@@ -1,6 +1,6 @@
 # Chapter 136: The Swap
 
-On the morning of the twentieth, Seraphine began to practise swapping things.
+On the twentieth, Seraphine began to practise swapping things.
 
 She did it in the small dining room off the library, with the door shut and the curtains half drawn. She had asked for the room at breakfast, in a voice that did not invite any questions. Then she had set out a long table, and a row of cups, and a steward's ring of keys, and she had waited for the others to come in.
 
@@ -32,7 +32,7 @@ Then she took her hand away, and the cup was not there.
 
 It was not on the table. It was not on the floor. It had not rolled under the curtains. For a moment Eden could not find it at all.
 
-Then he looked at the second cup, the one at the other end of the row, and saw that it had changed. It had the same chip on the rim, and the same clay colour, and the same faint crack down the side. It was in the same place.
+Then he looked at the second cup, the one at the row's far side, and saw that it had changed. It had the same chip on the rim, and the same clay colour, and the same faint crack down the side. It was in the same place.
 
 It was not the same cup.
 
@@ -74,11 +74,11 @@ Eden saw it. He did not look away.
 
 He counted the cups as well. There were five on the table, and he could not tell by sight which was the one she had first put down. That bothered him more than he expected. He had counted the lamps and the locks and the nails, and every one of them had stayed where it was put. A cup should have been the easiest thing in the room to keep still.
 
-Seraphine picked up a second cup, and turned it, and put it down again. She did not glance at Eden. She looked at Felix, and Felix looked back at her with the cup still in his hand, and for a moment the room was quiet except for the ticking of the clock on the wall.
+Seraphine picked up a second cup, and turned it, and put it down again. She kept her eyes off Eden. She looked at Felix, and Felix looked back at her with the cup still in his hand, and for a moment the room was quiet except for the ticking of the clock on the wall.
 
 "Again," said Seraphine.
 
-She did it again. Eden noticed that she did not look at the cups when she moved them. She looked at the person. Every time, she looked at the face in front of her, and the cup went wherever it needed to go.
+She did it again. Felix sighed, and his pencil scratched on the card. Eden noticed that she never watched the cups when she moved them. She looked at the person. Every time, she looked at the face in front of her, and the cup went wherever it needed to go.
 
 * * *
 
@@ -122,13 +122,13 @@ He had heard the noise from the yard, he said. He had heard the steward shouting
 
 "Then I will eat the tricks," said Okoru, and sat down at the table, and began to eat the sugared bread.
 
-Seraphine looked at him. Then, without warning, she reached out and swapped the cup in front of him with the cup at the other end of the row. It happened so quickly that Eden almost missed it. One hand. A small curve of the wrist. Four breaths.
+Seraphine looked at him. Then, without warning, she reached out and swapped the cup in front of him with the cup at the row's far side. It happened so quickly that Eden almost missed it. One hand. A small curve of the wrist. Four breaths.
 
 Okoru reached for his cup, picked it up, and drank.
 
 He stopped.
 
-He looked into the cup for a while, as if it had said something rude to him, and then he looked at the other cup, the chipped one, still sitting at the end of the row where it had been left.
+He looked into the cup a moment, as if it had said something rude to him, and then he looked at the other cup, the chipped one, still sitting at the end of the row where it had been left.
 
 "That is my cup," said Okoru, slowly.
 

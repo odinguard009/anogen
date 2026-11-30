@@ -20,7 +20,7 @@ By the time he reached the north gate, the square below had filled. It was not a
 
 Seraphine came up the stairs behind them. She had her red notebook under one arm and a scarf wound twice round her neck. She stopped on the top step and looked down at the square, and then at Felix.
 
-She did not say good morning. She looked at him for a while, the way she looked at a page she had not yet decided to trust.
+She did not say good morning. She studied him, the way she studied a page she had not yet decided to trust.
 
 "Forty-two," said Felix, to the square.
 
@@ -92,7 +92,7 @@ Eden looked up.
 
 "There is always a cat in an office," said Ysolde. "You have simply not looked under the cloths."
 
-Eden did not look under the cloths. He picked up the pen from the desk. He held it over the tenth line for a while, and the ink gathered on the nib and did not fall.
+Eden did not look under the cloths. He picked up the pen from the desk. He held it over the tenth line, and the ink gathered on the nib and did not fall.
 
 Then he set the pen down, very carefully, beside the paper, and left the tenth line empty.
 
@@ -102,7 +102,7 @@ Then he set the pen down, very carefully, beside the paper, and left the tenth l
 
 When Eden came back down to the square, the shouting had changed.
 
-Clara was waiting at the foot of the steps. She had a list in one hand, written on the back of a bakery bill, and a pencil in her teeth. Rowan stood beside her with his shield on his arm and a look of gloomy patience on his face.
+Clara was waiting on the steps. She had a list in one hand, written on the back of a bakery bill, and a pencil in her teeth. Rowan stood beside her with his shield on his arm and a look of gloomy patience on his face.
 
 "Four shops closed on the river road this morning," said Clara, taking the pencil out of her mouth. "The butcher, the two tailors, and the man who sells lamp oil. They put up their shutters and walked into the square with their hands in their pockets, like everybody else. Their wives are standing at the back now, looking very cross."
 

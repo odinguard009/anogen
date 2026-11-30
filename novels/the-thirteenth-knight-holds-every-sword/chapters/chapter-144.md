@@ -86,7 +86,7 @@ He thought about the young guard's face for the rest of the morning. He had seen
 
 At noon the young guard was gone.
 
-He had been replaced by a man with a grey beard, who stood at the north door with his hands clasped behind his back and his eyes fixed on the middle distance. He did not look at Eden. He did not look at anything. He only waited, like a post set firmly in the stone.
+He had been replaced by a man with a grey beard, who stood at the north door with his hands clasped behind his back and his eyes fixed on the middle distance. He ignored Eden. He ignored everything. He only waited, like a post set firmly in the stone.
 
 Eden counted the guards. Twelve.
 

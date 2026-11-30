@@ -1,6 +1,6 @@
 # Chapter 125: The Plan of the Hall
 
-The plan was pinned to a table in the academy library on the morning of the fifth of January. It was a large sheet of heavy paper, the colour of weak tea, with thin black lines drawn across it in careful ink.
+The plan was pinned to a table in the academy library on the fifth of January, in the morning. It was a large sheet of heavy paper, the colour of weak tea, with thin black lines drawn across it in careful ink.
 
 Eden had not slept much. He had lain awake in the dormitory with his eyes open, listening to the rain on the roof, and had counted the beams above his bed until the bell rang. There were twelve. He had been sure of that at three in the morning, and he was sure of it again now. It was the first thing he had been sure of since the Hall of Lamps.
 
@@ -88,7 +88,7 @@ Rowan came back with three cups of milk. He set them down one at a time, far awa
 
 The hall cellar was reached by a narrow stair behind the library. It went down under the whole building, into cold air that smelled of wet stone and old paper.
 
-They took a lamp. Lysette carried it. Rowan came after her with his shield on his back, and he kept touching the wall to see if it was still there. At the foot of the stair was a long low passage with arches of grey brick. A thin layer of grey dust lay across the floor. It was soft and cold, and every step left a clear print.
+They took a lamp. Lysette carried it. Rowan came after her with his shield on his back, and he kept touching the wall to see if it was still there. The stair ended in a long low passage with arches of grey brick. A thin layer of grey dust lay across the floor. It was soft and cold, and every step left a clear print.
 
 "No one comes down here," said Rowan, in a whisper. "I can tell. Look at the grey dust."
 
@@ -124,7 +124,7 @@ There were nineteen in the row beside the east wall. Then there were the lamps i
 
 "Because one of them is out," said Eden. "It was out yesterday too. I counted it in the gate, through the open door. It has no chain. It has no light."
 
-He pointed up through the hatch. The lamp he meant hung from a hook at the far end of the row, away from the others, in a patch of shadow where no banner hung. Under it, on the floor of the hall, stood a delegates' table with a dark green cloth.
+He pointed up through the hatch. The lamp he meant hung from a hook beyond the others, away from the others, in a patch of shadow where no banner hung. Under it, on the floor of the hall, stood a delegates' table with a dark green cloth.
 
 "The weakness is under that table," said Eden. "Not in the wall. Under the table where nobody puts a banner, because nobody looks there."
 
@@ -156,7 +156,7 @@ When she did, her face was calm. It was the calm she wore in the Hall of Lamps, 
 
 "Yes."
 
-"You have been reading that plan for an hour," said Lysette. She did not look at the window or the door. She only looked at him. "You counted the doors. You counted the lamps. You went down into the cellar and you counted the grey dust, I think. And then you found a square of wood nobody would ever look at."
+"You have been reading that plan for an hour," said Lysette. She ignored the window and the door. She only looked at him. "You counted the doors. You counted the lamps. You went down into the cellar and you counted the grey dust, I think. And then you found a square of wood nobody would ever look at."
 
 "Yes."
 

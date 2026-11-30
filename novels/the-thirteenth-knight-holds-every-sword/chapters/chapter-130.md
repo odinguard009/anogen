@@ -56,7 +56,7 @@ The usher took it between two fingers, as if it might bite him. He read it. His 
 
 Okoru, sitting on the bottom step with his hat in his lap, made a long, low sound of deep understanding. Clara coughed into her list. Rowan put his head down on the table and began to shake.
 
-The usher did not glance at any of them. He looked at the boy with the stiff face of a man who has been told a fact that does not fit his plan.
+The usher gave none of them a glance. He looked at the boy with the stiff face of a man who has been told a fact that does not fit his plan.
 
 "You were not in the hall last night," said the usher.
 
@@ -126,7 +126,7 @@ They counted together. The steward's hands shook a little as he went along the w
 
 Eden showed him. He put one finger on the edge of the first bolt. The brass was scratched, but only a little, in a neat even line, the way a thing is scratched when someone takes great care not to make a noise.
 
-The steward swallowed. He wiped his hand on his coat and did not look at the brass again.
+The steward swallowed. He wiped his hand on his coat and kept his face away from the brass.
 
 Eden looked back across the hall. Pell had sat down on the bottom step beside Okoru, and was eating a roll he had found in his pocket. He looked completely at ease, as if he had been arrested many times and found the experience restful.
 
@@ -144,7 +144,7 @@ It was a pass card. It was the same kind that every delegate and aide carried, p
 
 Seraphine turned the card over. Then she turned it back. Then she held it up to the window, and tilted it, and looked at the light that came through.
 
-"Seraphine," said Felix, from the other end of the table. He had stopped laughing. "What is it?"
+"Seraphine," said Felix, from across the table. He had stopped laughing. "What is it?"
 
 She did not answer him at once.
 

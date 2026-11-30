@@ -42,7 +42,7 @@ There was a veteran guard named Hald who had lost two fingers at the Okarune fro
 
 Eden noticed Tanner on the second day.
 
-He noticed him again on the third. Tanner was at the foot of the stairs when Eden came down from the upper floor. At dinner he stood with his back to the wall. He was in the hall when Eden went out to the stables in the morning.
+He noticed him again on the third. Tanner was on the stairs when Eden came down from the upper floor. At dinner he stood with his back to the wall. He was in the hall when Eden went out to the stables in the morning.
 
 He never looked at Eden. He did not need to.
 
@@ -212,7 +212,7 @@ Felix saw her smile. He stopped talking.
 
 "You are good at eating it. That is different."
 
-Felix went red. He picked up his fork and ate the pie in front of him, quickly, and did not glance at her again for almost a minute.
+Felix went red. He picked up his fork and ate the pie in front of him, quickly, and kept his eyes on his plate for almost a minute.
 
 Eden watched them from the end of the table. Then he looked down the length of the room, past the candles and the carved chairs and the Duke's cheerful, overloud laugh.
 

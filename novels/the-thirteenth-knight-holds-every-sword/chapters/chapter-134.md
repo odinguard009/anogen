@@ -76,7 +76,7 @@ Eden did not say anything.
 
 "Only stupid," said Felix. "I am sorry. Go on."
 
-Okoru came in from the yard at that moment, with his hat in one hand and a wet cabbage leaf stuck to his boot. He sat down beside Gorrath without asking and pushed his bowl across the table.
+Okoru came in from the yard at that moment, with his hat in his hand and a wet cabbage leaf stuck to his boot. He sat down beside Gorrath without asking and pushed his bowl across the table.
 
 "Count my porridge, old man," said Okoru. "I think there is a lump in it that is not supposed to be there."
 
@@ -88,11 +88,11 @@ Gorrath squinted into the bowl, moved the spoon a little, and grunted. "One lump
 
 "Very," said Okoru, and began to eat it.
 
-Gorrath watched him for a while. Then he said, to no one, "Fifty in the snow. And not one lump in the porridge that anyone can agree on." He shook his head, and took his spectacles off his forehead, and put them on the table, as if they had done something wrong.
+Gorrath watched him a moment. Then he said, to no one, "Fifty in the snow. And not one lump in the porridge that anyone can agree on." He shook his head, and took his spectacles off his forehead, and put them on the table, as if they had done something wrong.
 
 "I knew the count was off by one," said Gorrath, and went back to his porridge. I always know. It is the fifty that makes my teeth ache. It is far too round."
 
-Clara, at the other end of the bench, let out a short, surprised laugh.
+Clara, at the far side of the bench, let out a short, surprised laugh.
 
 Rowan, beside her, made a small noise and tried to hide it behind his cup. He failed. His shoulders shook, and a little tea went up his nose, and he had to put the cup down and cough into his sleeve.
 

@@ -50,7 +50,7 @@ Eden saw it when the ring turned. She had been on the far side, opposite him, th
 
 She stood nearer to Felix than she stood to Eden.
 
-She did not say why. She did not glance at Felix either. She only kept her eyes on the gate, and her step matched his, and when the ring turned again, she turned with it, so that the scarf brushed his sleeve.
+She did not say why. She gave Felix no look either. She only kept her eyes on the gate, and her step matched his, and when the ring turned again, she turned with it, so that the scarf brushed his sleeve.
 
 Felix noticed. Eden saw his mouth open, and then close, and then open again with a kind of helpless delight on his face that he did not try to hide.
 
@@ -66,7 +66,7 @@ Felix noticed. Eden saw his mouth open, and then close, and then open again with
 
 Felix walked straight. He did it with great dignity, and his ears went pink.
 
-Eden kept his eyes on the gate. He did not glance at Seraphine's scarf, or her notebook, or the place where her step had changed. He counted the spikes on the iron arch instead. There were nineteen. Two of them had been bent, and one had been sawn off at the tip and never filed.
+Eden kept his eyes on the gate. He kept his mind off Seraphine's scarf, or her notebook, or the place where her step had changed. He counted the spikes on the iron arch instead. There were nineteen. Two of them had been bent, and one had been sawn off at the tip and never filed.
 
 It was a neat way to think about something else. He did not feel it helped.
 
@@ -138,7 +138,7 @@ They were inside the hall. The ring broke up at last, in a loose straggle across
 
 "Two of you were a mistake. The third was a joke. I think the joke was the Chancellor's."
 
-Rowan lowered his hands. He looked at Eden with a kind of miserable hope. He lifted his shield off the floor and looked at it for a while, as if it might have something to say. "Do you really think so?"
+Rowan lowered his hands. He looked at Eden with a kind of miserable hope. He lifted his shield off the floor and looked at it, as if it might have something to say. "Do you really think so?"
 
 "No," said Eden. "I think someone in the lower city has a list of everyone who stands in a square, and they put us on it because we were in the ring."
 
@@ -160,9 +160,9 @@ Eden looked.
 
 The clerk was standing by the narrow table with his paper held up to the light. He had turned it over. He was counting something on the back, under his breath, with one finger.
 
-Then he looked up and caught Eden's eye across the hall. He did not look away at once. He held the look for a while, and his face was grey.
+Then he looked up and caught Eden's eye across the hall. He did not look away at once. He held the look, and his face was grey.
 
-He crossed the tiles quickly, past the pillars and the early delegates, and stopped in front of the steward who stood at the foot of the great stair with his baton under one arm.
+He crossed the tiles quickly, past the pillars and the early delegates, and stopped in front of the steward who stood by the great stair with his baton under one arm.
 
 They spoke low. Eden could not hear the words. He saw the steward's face go slack, and then sharp, and then very still.
 

@@ -4,7 +4,7 @@ At dawn on the seventh, the old hall opened its doors again. The guards at the n
 
 Eden stood at the back of the hall with Clara, and counted the chairs. There were thirteen. Twelve were filled. The thirteenth, by the balcony stair, held nothing but a single grey glove, which somebody had finally picked up and folded and laid on the cloth.
 
-The clerk with the damp collar came to the speaker's stand. He had a clean sheet of paper and a dry voice. He did not look at the delegates. He looked at the last line.
+The clerk with the damp collar came to the speaker's stand. He had a clean sheet of paper and a dry voice. He did not face the delegates. He looked at the last line.
 
 "The Regent of the Concord," he read, slowly, "by the Chancellor's seal alone: Meroff."
 
@@ -106,7 +106,7 @@ She did not turn round when he stopped beside her. She only moved her hand a lit
 
 "And?"
 
-"And I cannot," said Lysette. "I tried. I stood at the north door and I tried very hard. But you were still there, counting, at the foot of the stand, with the spear on the floor and the boy's arm in your hand. And you did not look at me once. You only looked at the room." Her voice went low. "That is the worst part. You did not need me to see you. You only needed me to be in the room."
+"And I cannot," said Lysette. "I tried. I stood at the north door and I tried very hard. But you were still there, counting, beside the stand, with the spear on the floor and the boy's arm in your hand. And you never once turned to me. You only looked at the room." Her voice went low. "That is the worst part. You did not need me to see you. You only needed me to be in the room."
 
 Eden did not answer.
 
@@ -168,7 +168,7 @@ It said only three lines, in Ysolde's neat black hand.
 
 Eden folded the paper carefully and put it in his inside pocket, beside the small book he used for counting.
 
-He stood on the stair for a while, in the cold dark, with the lamps of the academy burning below him and the river loud beyond the walls.
+He stood on the stair a moment, in the cold dark, with the lamps of the academy burning below him and the river loud beyond the walls.
 
 Then he counted the steps down anyway.
 

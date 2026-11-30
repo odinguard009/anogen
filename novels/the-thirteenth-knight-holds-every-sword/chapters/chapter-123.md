@@ -10,7 +10,7 @@ It was not a real boat. It was a flat wooden thing with a patched sail and two o
 
 "I have a wonderful hat. It is simply not here."
 
-Lysette laughed. She stood on the edge of the wooden planks in a thick grey coat, with a scarf wound twice round her neck. Her cheeks were pink from the cold. She did not glance at Eden when she laughed. She watched the water.
+Lysette laughed. She stood on the edge of the wooden planks in a thick grey coat, with a scarf wound twice round her neck. Her cheeks were pink from the cold. She laughed without turning to Eden. She watched the water.
 
 Greta had packed a basket with bread, cold sausage and a jar of pickled plums. The Duke carried it like a treasure.
 
@@ -18,7 +18,7 @@ They walked to the lake down the river road. It was a long road, flat and white 
 
 Eden pulled his gloves tighter. The frost bit through the wool anyway, and by the mill his fingers ached. He did not say so. Lysette had not complained once, and he did not want to be the one who did.
 
-Eden walked behind the Duke. Lysette walked beside Eden. Nobody spoke for a while.
+Eden walked behind the Duke. Lysette walked beside Eden. Nobody spoke again.
 
 Near the mill, Lysette spoke first.
 
@@ -54,7 +54,7 @@ Nobody had said anything about the count. Nobody had needed to.
 
 The jetty creaked under their boots. Someone had nailed a new board across the middle, and it was still pale and raw.
 
-The Duke's own boat was tied at the other end of the jetty. The Duke climbed in first. He did it badly. One foot went through the bottom of the boat with a loud crack, and he sat down hard on the seat with his leg in the water up to the knee.
+The Duke's own boat was tied to the last post of the jetty. The Duke climbed in first. He did it badly. One foot went through the bottom of the boat with a loud crack, and he sat down hard on the seat with his leg in the water up to the knee.
 
 "Ah," said the Duke.
 
@@ -76,7 +76,7 @@ Eden took the Duke's arm and pulled him up out of the boat, and Lysette knelt on
 
 They got into the second boat, the old grey one with the split oar. Eden rowed. Lysette sat in the middle with a rug over her knees. The Duke sat at the back with his wet foot wrapped in a blanket, and a fishing line in one hand.
 
-For a while the only sound was the oars in the water.
+The only sound was the oars in the water.
 
 * * *
 

@@ -1,6 +1,6 @@
 # Chapter 132: The Rule
 
-The tram stop at the bottom of River Street had one lamp post, one bench, and a bell on a black iron pole. On the morning of the fourteenth of January it was full of people who had not come for the tram.
+The tram stop at the bottom of River Street had one lamp post, one bench, and a bell on a black iron pole. On the fourteenth of January, early, it was full of people who had not come for the tram.
 
 Eden stood across the road, in the doorway of a shut bakery, and looked at them.
 

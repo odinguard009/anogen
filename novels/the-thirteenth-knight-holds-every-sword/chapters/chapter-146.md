@@ -30,7 +30,7 @@ Rowan had found it an hour ago, by walking into it.
 
 "I went home to the well," said Rowan. "It is nearly the same thing."
 
-Clara laughed in spite of herself. Then she put a hand over her mouth, as if the laugh belonged to someone else, and she did not take the hand away for a while.
+Clara laughed in spite of herself. Then she put a hand over her mouth, as if the laugh belonged to someone else, and she kept the hand there a moment.
 
 * * *
 
@@ -94,11 +94,11 @@ The stone was cold through his coat. It smelled of old rain and of the river, an
 
 * * *
 
-Seraphine came out of the kitchen door at the far end of the yard.
+Seraphine came out of the kitchen door at the yard's edge.
 
 She did not hurry. She walked along the cobbles with a tray in both hands. A clean white cloth covered it. She wore a plain grey apron and a cap pulled low on her forehead.
 
-She carried the tray as if it were heavy. She did not look at the guards. She did not look at the pillar where Eden stood.
+She carried the tray as if it were heavy. She ignored the guards. She ignored the pillar where Eden stood.
 
 The guard at the north door saw her. He dismissed her, the way guards dismiss anyone carrying food. He waved her through with the flat of his spear. Another guard turned his back.
 
@@ -156,13 +156,13 @@ It was only tea. It was bitter and lukewarm, and it tasted of the steward's worr
 
 The guard's mouth stayed open. The shout did not come.
 
-Behind Eden, at the far end of the yard, a thin, clear voice called out from the arch of the old well. It had the careless tone of a girl who had lost her way on a long walk.
+Behind Eden, across the yard, a thin, clear voice called out from the arch of the old well. It had the careless tone of a girl who had lost her way on a long walk.
 
 It was Lysette.
 
 The guards turned. Every head in the yard swung round at once, towards the well. The small grey figure stood there with her book held shut and her face perfectly calm.
 
-She did not look at Eden. She did not need to.
+She gave Eden no look. She did not need to. The tray rattled once in her hands, and then was still.
 
 "Excuse me," said Lysette, loudly, to the nearest guard. "I am looking for the kitchen door. I think I came in the wrong gate. Is this the Hall?"
 

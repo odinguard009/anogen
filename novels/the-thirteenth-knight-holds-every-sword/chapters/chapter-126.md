@@ -6,7 +6,7 @@ Eden sat near the end of the table. He had been told to sit there. The chair was
 
 He had climbed the stairs behind the clerk, counting the steps out of habit. There were forty-one. The stone was worn hollow in the middle, where many years of feet had taken the same path. He wondered who had counted them before him, and whether they had come out the same.
 
-Across from him sat the master of the council, a thin man with a long grey face and ink on his fingers. Beside the master sat a clerk with a pile of papers. At the other end of the table, with his back to the window, sat Prince Valerius.
+Across from him sat the master of the council, a thin man with a long grey face and ink on his fingers. Beside the master sat a clerk with a pile of papers. At the window end of the table, with his back to the glass, sat Prince Valerius.
 
 He was writing something. He did not look up when Eden came in.
 
@@ -24,7 +24,7 @@ He read the date first. He read the name of the gate, and the name of the street
 
 "The house named in this notice," said the clerk, "is the house of the grey banner. The claim is made in the name of the eldest daughter of that house. The claim is that the house has been hiding its true heir in the academy, under a false roll number, for the past eleven years."
 
-Lysette sat at the side of the table, between two empty chairs. Her hands were folded in her lap. She did not glance at Rowan.
+Lysette sat at the side of the table, between two empty chairs. Her hands were folded in her lap. Her eyes stayed on the table, away from Rowan.
 
 Rowan sat across from her, beside the grate, with his shield leaning on the wall. He was looking at the clerk. His face was careful and still.
 
@@ -84,7 +84,7 @@ The door at the back of the room opened. A boy came through it with a basket on 
 
 This was Wren. He worked in the academy kitchens, and he ran small errands for the council when they were too busy to walk. Everyone liked him. Nobody could remember ever seeing him sit down.
 
-"Bread, Master," said Wren. He set the basket on the end of the table, next to Valerius's elbow. He did not look at the prince. "Fresh this morning. The baker says the crust is the best it has been all winter, and he has been saying that for three months, so take it with salt."
+"Bread, Master," said Wren. He set the basket on the end of the table, next to Valerius's elbow. He did not turn to the prince. "Fresh this morning. The baker says the crust is the best it has been all winter, and he has been saying that for three months, so take it with salt."
 
 "Thank you, Wren," said the master. "Now. The notice names a name. The lower city says it belongs to you."
 
@@ -144,7 +144,7 @@ Lysette had gone out ahead of them, quickly, with her grey coat buttoned to the 
 
 Rowan had noticed too. Eden could tell from the way he kept his hand on the shield strap, tight, the way he did when he was trying not to say a thing.
 
-"She did not look at me," said Rowan quietly.
+"She will not turn her head to me," said Rowan quietly.
 
 "No," said Eden.
 
@@ -152,7 +152,7 @@ Rowan had noticed too. Eden could tell from the way he kept his hand on the shie
 
 "You are counting," said Eden. "I can see that."
 
-At the foot of the stairs, a runner came in from the yard with a small grey envelope in his hand. He was out of breath. He gave the envelope to the master without speaking, and the master broke it open on the stair and read it, and his face went very still.
+Down the stairs, a runner came in from the yard with a small grey envelope in his hand. He was out of breath. He gave the envelope to the master without speaking, and the master broke it open on the stair and read it, and his face went very still.
 
 Then he looked up at Eden, over the rail.
 

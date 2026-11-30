@@ -52,7 +52,7 @@ He had put down his glass and was leaning on his elbows, with his big hands fold
 
 "Ask it," said Valerius pleasantly. "Dinners are where foolish questions do the most good."
 
-Belozerov looked round the table. Most of the guests had stopped eating. Ishani, at the Saravant end, had put down her spoon. She did not look at Valerius. She looked at Belozerov's hands.
+Belozerov looked round the table. Most of the guests had stopped eating. Ishani, at the Saravant end, had put down her spoon. She gave Valerius no look. She watched Belozerov's hands.
 
 "In the lower city," said Belozerov, "they are talking about a boy."
 
@@ -66,7 +66,7 @@ The hall went quiet.
 
 It was not the sort of quiet that comes from shock. It was the quiet of people deciding, all at once, not to move. Somebody's knife scraped on a plate and then stopped. Somebody at the back cleared his throat and thought better of it.
 
-Valerius did not look at Lysette. He did not glance at the side table, or the window, or the narrow book lying open in the light of the candle there. He looked at Belozerov instead, and he let his face stay mild and interested, the way it was when a man was about to make a fool of himself in public and deserved to be allowed to finish.
+Valerius did not turn to Lysette. He kept away from the side table, or the window, or the narrow book lying open in the light of the candle there. He looked at Belozerov instead, and he let his face stay mild and interested, the way it was when a man was about to make a fool of himself in public and deserved to be allowed to finish.
 
 "A Valkyrie," said Valerius. "Mothers. Boys. The lower city has a great appetite for family stories this winter."
 
@@ -110,7 +110,7 @@ Belozerov's face went darker red. But he laughed too, a deep rolling laugh that 
 
 The dinner went on. The goose came, and the wine, and then a dark cherry pudding that the Saravant table declared was an insult to the river towns. Valerius ate his share. He talked to the men on either side of him about grain tolls and the price of salt. He made three of them laugh and one of them nervous. He watched the door every time a servant came in.
 
-He did not glance at the side table again, not directly.
+He kept his eyes off the side table again, mostly.
 
 But he saw Lysette's hand move.
 

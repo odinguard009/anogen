@@ -14,7 +14,7 @@ Clock: five minutes, and then the Regent's order.
 
 Beats: the bait first, then the rest in their proper order.
 
-A cup had spilled across the cloth near the urn. The brown stain crept slowly towards the speaker's papers, and no one had thought to stop it.
+A cup had spilled across the cloth near the urn, and a thin brown stream was creeping across the table. The brown stain crept slowly towards the speaker's papers, and no one had thought to stop it.
 
 He did not need to look at the card twice. He knew each beat already. The trouble was the order. The guards would not wait for him to be ready.
 
@@ -60,15 +60,15 @@ The nearest guard did not see him. The guard's eyes were on the speaker's stand,
 
 Turn, thought Eden. The guard is looking at the stand. Turn.
 
-He stepped into the shadow of the balcony stair.
+He stepped into the shadow of the balcony stair. The shadow was cool, and smelled of wet wool.
 
-The lamp above the stair was low. Its light fell in a long yellow slope across the stone. Eden stood in the dark at the foot of the slope, with his back to the wall, and counted the guard's steps.
+The lamp above the stair was low. Its light fell in a long yellow slope across the stone. Eden stood in the dark beneath the slope, with his back to the wall, and counted the guard's steps.
 
 One. Two. Three.
 
 On the fourth step, the shadow beside the balcony stair moved.
 
-It was not a guard's shadow. It was too still for that. It was the shape of a man, sitting at the foot of the stair, in a chair set back into the corner where the lamp did not reach. The chair had been empty when Eden came in. Now a man sat in it, quite calmly, with his hands folded over a grey case on his knees.
+It was not a guard's shadow. It was too still for that. It was the shape of a man, sitting below the stair, in a chair set back into the corner where the lamp did not reach. The chair had been empty when Eden came in. Now a man sat in it, quite calmly, with his hands folded over a grey case on his knees.
 
 He stood up.
 
@@ -130,7 +130,7 @@ He looked at the guard. He looked at the badge pinned to the man's coat, turned 
 
 "Then put the spear down," said Eden, "and go home. Nobody will ask you what you did in here. Nobody will write it down."
 
-The guard's hands shook. He looked at the Hall, at the delegates in their chairs, at the clerk in the doorway with her book shut against her chest. He looked at the man at the foot of the stair, who had not moved.
+The guard's hands shook. He looked at the Hall, at the delegates in their chairs, at the clerk in the doorway with her book shut against her chest. He looked at the man by the stair, who had not moved.
 
 Then he lowered the spear to the floor, very slowly, and let go of it.
 
@@ -152,7 +152,7 @@ The man in the dark coat had gone. The chair in the shadow was empty, and the gr
 
 Eden went towards the case, and stopped, and looked up.
 
-The gallery stair stood open at the far end of the balcony. Its iron door hung wide, and the cold air of the yard came drifting in through it, thin and bright. A pale grey coat flickered once, at the top of the steps, and was gone.
+The gallery stair stood open beyond the balcony. Its iron door hung wide, and the cold air of the yard came drifting in through it, thin and bright. A pale grey coat flickered once, at the top of the steps, and was gone.
 
 There was no guard on that door.
 
@@ -198,4 +198,4 @@ Felix came back round the urn, pushing it slowly, with his cap in his hand and h
 
 The clock ticked once more.
 
-Then the bell in the tower rang out over the roofs, a single long note, and the Regent's paper was unfolded at the front of the Hall, and the man reading it was not the one who had stood at the foot of the stair.
+Then the bell in the tower rang out over the roofs, a single long note, and the Regent's paper was unfolded at the front of the Hall, and the man reading it was not the one who had stood by the stair.

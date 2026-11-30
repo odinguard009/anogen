@@ -12,7 +12,7 @@ The room was cold. Someone had lit a small fire in the grate and then let it go 
 
 He shut it.
 
-For a while she did not say anything. She looked at the floor between them, at a crack in the boards shaped like a river, and her mouth moved once without sound. Then she lifted her chin.
+She said nothing at first. She looked at the floor between them, at a crack in the boards shaped like a river, and her mouth moved once without sound. Then she lifted her chin.
 
 "I am going to say something stupid," said Seraphine. "And then I am going to say something clever, to make up for it. And you are going to let me do both, because I have been practising for three days, and I have written it down, and I will not be able to do it again if you interrupt."
 

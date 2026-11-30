@@ -2,7 +2,7 @@
 
 The west corridor of the academy was long and narrow, with a row of tall windows on one side and a row of closed doors on the other. The doors were all painted the same pale green. Each one had a number in brass on the frame and a small slot beside it for papers. At the far end was the records office, where a clerk sat at a high desk and wrote down everything that passed him, including the weather.
 
-Eden walked down the corridor on the morning of the twenty-fifth of January with a stack of books under his arm. He was counting the doors. There were nineteen on the left, and eighteen on the right, because one of the right-hand doors had been turned into a cupboard for brooms.
+Eden walked down the corridor on the twenty-fifth of January with a stack of books under his arm. He was counting the doors. There were nineteen on the left, and eighteen on the right, because one of the right-hand doors had been turned into a cupboard for brooms.
 
 He heard Lysette's footsteps behind him before she spoke.
 
@@ -12,7 +12,7 @@ They were quick and light and very precise. She always walked as if she had a cl
 
 He stopped and turned round.
 
-She was standing in the middle of the corridor, with her grey coat buttoned to the throat and her book held against her chest. She did not come closer. She stood where the light from the nearest window fell across her shoes, and she looked at him for a while, the way she had looked at the plan of the hall, as if the answer might be written somewhere on his face if she waited long enough.
+She was standing in the middle of the corridor, with her grey coat buttoned to the throat and her book held against her chest. She did not come closer. She stood where the light from the nearest window fell across her shoes, and she studied him, the way she had looked at the plan of the hall, as if the answer might be written somewhere on his face if she waited long enough.
 
 "You told Felix you stood on the north side," she said. "In the snow. On the Wall. With your back to the stone."
 
@@ -38,7 +38,7 @@ Eden put the books down on the window ledge. He did it slowly, so that the clerk
 
 "Ask it," he said.
 
-Lysette took a breath. She did not glance at the clerk. She did not glance at the doors. She looked at Eden's coat, at the grey circle pinned to the left side, over his heart, and then up at his face.
+Lysette took a breath. She gave the clerk no look. She ignored the doors. She looked at Eden's coat, at the grey circle pinned to the left side, over his heart, and then up at his face.
 
 "The night my brother died," said Lysette, "were you on the Wall?"
 
@@ -82,7 +82,7 @@ Lysette closed her eyes for a moment. When she opened them again, something in h
 
 "No," said Lysette. "Do not say my name in that voice. Not here. Not while he is watching."
 
-Eden did not look at the clerk. He did not need to. He could hear the pen scratch once, lightly, and then stop again.
+Eden ignored the clerk. He did not need to. He could hear the pen scratch once, lightly, and then stop again.
 
 "Maybe is not an answer either," said Lysette. "Neither is yes. I have had both. I have had them in a letter, and in a dream, and in a line in your handwriting on the back of a plan. I know them so well I could recite them to the Chancellor." She drew a breath, very slowly, and let it out. "I wanted one word, Eden. One. Not for the Concord. For me."
 
@@ -146,7 +146,7 @@ Her desk, near the front by the window, stood empty. Her book was not on it. Her
 
 Clara noticed too. She leaned across the aisle, quietly, and whispered to Rowan, and Rowan turned his head.
 
-He did not say anything. He only looked at the empty desk for a while, and then at Eden, and then he turned back to the map. His shoulders were tight.
+He did not say anything. He only looked at the empty desk a moment, and then at Eden, and then he turned back to the map. His shoulders were tight.
 
 Eden counted the desks. There were twelve in the room, not counting the teacher's. Eleven had people at them. He counted the people. Eleven.
 
@@ -160,7 +160,7 @@ When the lesson ended, the others gathered their books and drifted out into the 
 
 He did not hear Seraphine come in. He only saw her, standing at the door, with her red notebook held against her coat and her face very pale.
 
-She did not glance at him. She looked at the empty desk.
+She gave him no look. She looked at the empty desk.
 
 Then she walked across the room, slowly, past the rickety chairs and the map of the river towns, and stopped beside the desk. She put one hand flat on the wood, in the faint ring where the cup had been, and held it there.
 

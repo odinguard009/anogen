@@ -74,7 +74,7 @@ Rowan was looking at Lysette's hair. She had a thin dark band tied round it, at 
 
 "I was careful."
 
-Then Lysette moved her head. She turned it back, slowly, towards the wall at the back of the yard, and her profile went still, and she did not glance at him at all.
+Then Lysette moved her head. She turned it back, slowly, towards the wall at the back of the yard, and her profile went still, and she gave him no look at all.
 
 Rowan saw it. Eden saw him see it. It was like watching a man walk into a door he had not seen, and realise only after his nose had hit the wood.
 
@@ -118,7 +118,7 @@ Clara said nothing. She put her hand on his arm, over the paint, and held it the
 
 "I looked a breath too late," said Rowan. "That is the same thing, when it is about her." He laughed, but it did not sound like a laugh. "Have I always been this slow, Clara?"
 
-Clara's hand tightened on his arm. She looked at him for a while, the way she looked at a list of names she was going to have to read aloud.
+Clara's hand tightened on his arm. She studied him, the way she studied a list of names she was going to have to read aloud.
 
 "Yes," she said. "Since you were nine, Rowan. You were slow when you fell off the wall at the orphanage. You were slow when you carried the soup. You were slow when your father came to the gate and you did not know whether to run to him or stay put, and you stood there with your mouth open until the gate was shut."
 
@@ -140,7 +140,7 @@ Rowan stood very still, holding his blade.
 
 * * *
 
-The sergeant called them back to the line at ten. Rowan took his place in the front rank without a word, and when the sergeant shouted at him to dress the line he dressed it, and then dressed it again, and did not glance at the arch again. He stood straight, his shield on his arm, and his face set and calm. When the drill began he moved on the count. He moved every time, a breath before anyone else. It was the best Eden had seen him move in weeks.
+The sergeant called them back to the line at ten. Rowan took his place in the front rank without a word, and when the sergeant shouted at him to dress the line he dressed it, and then dressed it again, and kept his eyes off the arch. He stood straight, his shield on his arm, and his face set and calm. When the drill began he moved on the count. He moved every time, a breath before anyone else. It was the best Eden had seen him move in weeks.
 
 Eden watched him from the end of the line. He saw Rowan's eyes flick once towards the arch, and then away.
 

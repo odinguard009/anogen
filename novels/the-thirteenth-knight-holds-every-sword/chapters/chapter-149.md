@@ -2,13 +2,13 @@
 
 The man who read the Regent's order was a clerk with a thin voice and a damp collar. He had been brought up from the Chancellor's office at dawn. He had not slept. He stood on the speaker's stand, under the clock, with the folded paper held in both hands, and his fingers were shaking so badly that the edges of the page rattled.
 
-Eden stood at the foot of the stand, to one side, where he could see the clerk's face and the great doors at the back of the room.
+Eden stood by the stand, to one side, where he could see the clerk's face and the great doors at the back of the room.
 
 Three guards had been put on the doors. Three grey coats, three spears, three badges turned in. They were not the men from the morning. Those had been taken away by the Seal, one by one, with their hands tied in front of them, and their faces were not yet known to anyone.
 
 The new guards were quiet. They were watching the clerk. They were watching the delegates. They were watching the boy in the dark coat who had walked to the front of the hall with his hands in his pockets, and stopped beside the stand, and waited.
 
-Eden did not look at him yet.
+Eden did not study him yet.
 
 He was counting the lamps.
 
@@ -42,7 +42,7 @@ Ishani stood up from the Saravant bench.
 
 She did not hurry. She picked up her closed book and tucked it under her arm, and her silver pin caught the lamplight. She walked round the end of the long table, past the delegates, past the river-town woman with her handkerchief and the stout man with his arms folded, and she came to stand beside the Prince.
 
-She did not look at him. She looked at the clerk.
+She gave him no look. She looked at the clerk.
 
 "Read the names on the second page," said Ishani clearly. "The clerk's copy. Not the paper you have been given. The copy with the red ink."
 
@@ -112,7 +112,7 @@ The guards cried out. They did not drop the spears. They stared at their own sha
 
 Eden stepped forward.
 
-He did not hurry. He went straight across the stone, with his hands open at his sides, and stopped at the foot of the speaker's stand. He looked up at the boy in the dark coat.
+He did not hurry. He went straight across the stone, with his hands open at his sides, and stopped beside the speaker's stand. He looked up at the boy in the dark coat.
 
 "You are not the Regent," said Eden quietly.
 

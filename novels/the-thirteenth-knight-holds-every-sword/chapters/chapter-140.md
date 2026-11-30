@@ -28,7 +28,7 @@ It was a quiet room. It had a narrow table, two chairs, a cold grate, and a pain
 
 She laid the replay on the table, with the brass wheel uppermost and the spindle wound full of paper. She set the stopwatch beside it. She opened her book to the seventh page.
 
-The blank square was still there in the centre. The smudged name was still under the crossing-out. She did not look at it.
+The blank square was still there in the centre. The smudged name was still under the crossing-out. She left it alone.
 
 Then she began to turn the wheel.
 

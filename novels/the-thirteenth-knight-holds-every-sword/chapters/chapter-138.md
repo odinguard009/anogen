@@ -14,7 +14,7 @@ Lysette had not argued. She had only waited for him to see the first strip come 
 
 * * *
 
-On the morning of the twenty-fourth of January she sat at the window of the library, with the replay open on the table in front of her and the book beside it.
+On the twenty-fourth of January she sat at the window of the library, with the replay open on the table in front of her and the book beside it.
 
 The book had seven pages of her own writing in it, all filled to the margins. Each page was for one hour in the Concord's second sitting, and one place in the academy, and one strip of paper from the replay. She had written the times in the top corner. She had written the names in the middle, in her small, careful hand. She had drawn lines between them, in pencil, to show what touched what.
 
@@ -118,7 +118,7 @@ It was not Seraphine's writing. It was the same red book, but someone had drawn 
 
 "He always sits on books," said Felix. "He thinks they are for him."
 
-Lysette did not smile. But she looked at the cat for a while, and then she laughed, once, very softly, the way you laugh when someone has said something true that you did not want to hear.
+Lysette did not smile. But she looked at the cat a moment, and then she laughed, once, very softly, the way you laugh when someone has said something true that you did not want to hear.
 
 "That is not your cat," she said.
 
@@ -136,7 +136,7 @@ Felix looked past her, at the row of posts, where a dark-haired boy in a torn co
 
 "He has been there an hour," said Felix. "Counting nails. He says there are eleven, and then he says there are eleven again, and then he looks at me as if I have stolen one."
 
-Lysette did not look at the yard. She looked at the notebook in Felix's hands, the red cover, the cat in the margin.
+Lysette ignored the yard. She looked at the notebook in Felix's hands, the red cover, the cat in the margin.
 
 "Felix," she said quietly. "When the snow came, that last night on the Wall. Where did he stand?"
 

@@ -122,7 +122,7 @@ Then Felix came round the corner of the library, at a run, with a paper bag in o
 
 He only walked over to her, and stood beside her, very close, and held out the bag.
 
-Seraphine looked at it for a while. Then, without a word, she took out a sugared almond, put it in her mouth, and began to laugh, in short hiccups, with her hand over her eyes.
+Seraphine studied it. Then, without a word, she took out a sugared almond, put it in her mouth, and began to laugh, in short hiccups, with her hand over her eyes.
 
 Felix did not laugh with her. He only stood at her shoulder, steady as a fence post, and waited until she had finished.
 

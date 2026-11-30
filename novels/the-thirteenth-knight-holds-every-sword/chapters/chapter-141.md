@@ -10,7 +10,7 @@ Eden sat in his usual place, with his back to the wall and the window on his lef
 
 Then he saw her in the doorway, and she was not coming in.
 
-She stood with one hand on the frame. She was looking at him, across the length of the room, past Felix's shoulder and Clara's list and Rowan's bread crumbs. She did not glance at the empty seat. She looked at Eden.
+She stood with one hand on the frame. She was looking at him, across the length of the room, past Felix's shoulder and Clara's list and Rowan's bread crumbs. She ignored the empty seat. She looked at Eden.
 
 "Come outside," said Lysette.
 
@@ -166,7 +166,7 @@ Then he looked at Eden, who was at the window with a book he was not reading.
 
 Eden said nothing.
 
-Valerius looked at him for a while, with the faint, interested patience of a man who had learned that silence was a kind of answer, and that it was often the one that mattered most.
+Valerius studied him, with the faint, interested patience of a man who had learned that silence was a kind of answer, and that it was often the one that mattered most.
 
 "Ah," said Valerius softly. "I see."
 

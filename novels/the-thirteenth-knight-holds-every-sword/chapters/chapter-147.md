@@ -8,7 +8,7 @@ The delegates were sitting down. Thirteen chairs. Twelve delegates. One glove on
 
 Eden counted them. He did it fast, with his eyes moving from face to face, and he did not like what he saw.
 
-Someone had dropped a spoon near the urn. It rang on the stone like a small bell, and every head in the room turned towards it, and then turned slowly back. The lamps above the table burned steady and yellow. Eden breathed slowly. He had learned that on the Wall: slow breath, slow hands, and a face that gave nothing away.
+Someone had dropped a spoon near the urn. It rang on the stone like a small bell, and every head in the room turned towards it, and then turned slowly back. The lamps above the table burned steady and yellow, and the clock ticked over the speaker's head. Eden breathed slowly. He had learned that on the Wall: slow breath, slow hands, and a face that gave nothing away.
 
 The delegates were not frightened, not yet. They were angry. They sat very straight, with their hands flat on the cloth, and their faces turned towards the front of the hall. There, a man in a dark coat stood beside the speaker's stand with a folded paper in his hand. He did not read it. He was waiting for someone.
 
@@ -144,11 +144,11 @@ It was Lysette.
 
 She had come in from the yard. She had not run. She stood in the open doorway, with her grey coat buttoned to the throat and her book held shut against her chest. The wind was behind her, and the cold light of the yard lay across the floor at her feet.
 
-She did not look at Eden. She looked at the guard with the grey beard.
+She gave Eden no look. She looked at the guard with the grey beard.
 
 "I will stand here," said Lysette quietly. "If you close this door, you will close it on me. Please, sir. Go and ask your Regent. He will tell you I am only a clerk who is late."
 
-The grey-bearded guard looked at her for a while. Then he looked past her, into the yard, and the courtyard was empty except for the posts and the well and the stone pillar where Eden had stood.
+The grey-bearded guard studied her. Then he looked past her, into the yard, and the courtyard was empty except for the posts and the well and the stone pillar where Eden had stood.
 
 He did not close the door.
 
@@ -162,7 +162,7 @@ She did it so smoothly that the guard did not see the moment it changed hands. H
 
 Eden stood in the middle of the hall, with the clock above him and the room full of tea and voices. Beside the table, the empty chair still held the grey glove. No one had moved it. No one had dared.
 
-Lysette did not look at him. She only lifted her chin, very slightly, the way she had in the corridor, when a line had been drawn and she was waiting to see what would be done about it.
+Lysette ignored him. She only lifted her chin, very slightly, the way she had in the corridor, when a line had been drawn and she was waiting to see what would be done about it.
 
 Five minutes.
 

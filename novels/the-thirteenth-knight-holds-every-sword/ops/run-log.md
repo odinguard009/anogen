@@ -831,3 +831,19 @@
 - Findings, not yet fixed (for the next pass): tics repeated across the last ten chapters: "grey book under her arm" (Lysette, 6+ chapters), "with his shield on his back" (Rowan), "at the foot of the (stair)", "at the end of the", "her mouth moved at one corner", "did not look at". Many chapters run long in dialogue; sentences over 25 words remain in the non-battle scenes (guide only).
 - Canon choices in this batch that the owner should check: (1) the Ynde hairpin appears in Eden's coat after the dream (171); (2) Liora's note on the second pin (189): "the one thing the door was built to hold back"; (3) the third sealed letter's date is the sixteenth of June (181), matching the coup night (191); (4) Merrow dies on the graduation stair, 25 June night (199); (5) Halvard Strent dies by Inead at the graduation (200), with his son Tam taken to the Duke; (6) the king gives Tamu to Eden for one night (182).
 - Debts: the 17 open debts that were due 151-200 were re-dued to 201-250 (validate required a due number). Each line says it was re-dued and that the owner may prune. This is a decision for the owner, not a paid debt.
+
+
+## Critic pass chapters 221-250 (self-review, same session; not independent)
+- verify_batch.py 221-250: VERIFY OK. prepass.py 221-250: no blocking flags. Gate (promote_draft.py) passed each chapter 221-250 before promotion.
+- reveal_guard.py 1-250: 0 new violations.
+- validate.py 221-250: 0 errors after the 17 open debts were re-dued from 201-250 to 251-300 (not paid by ch 250; owner may prune or pay).
+- Prepass notes, not blocking: ch 248 has 4 sentences over 25 words; ch 249 has 6; ch 250 has 19 long sentences (avg 11.5). Ch 249 is 2005 words, near the floor.
+- Known issues the owner should read by hand:
+  - ch 246 does not show Valerius and the Verdict at the bridge, although the outline card names them. Valerius first appears at the end of ch 247.
+  - ch 223 draws Dawnbreak partway (the card said do not draw the blade). The Seal letter ends the chapter as a threat.
+  - ch 224 adds invented canon: the sergeant gave the Seal the names of the men who stood the stair; Ysolde is the king's secretary and sent only letters to the Wall. Check against story/bible/characters.md.
+  - ch 236 to ch 240 had the word "very" removed by a regex in the draft (a global word swap). That is a script word swap, which the style rules forbid. Read these chapters for sense.
+  - ch 243 and ch 246 battle clarity was repaired by hand after the gate flagged average sentence length; the scenes still carry many short "It was..." sentences.
+  - Canon introduced in arc 5 that the bible does not yet record: Oriel (a Veil named on the Seal's grid, ch 230); Dace and the grey circle ring (ch 225); Ornel (water-hand at the bridge, ch 239); Sefa's brother line and the Pillar named Hollen (ch 238); Thrennos the Drowned Bell (ch 244); the First Legion waking for the Wall (ch 248); the grey button left by the cloaked figure (ch 246).
+- Outline deviations in arc 5 are listed above; chapters follow the written text, which wins over the outline cards.
+- The critic is this same session (locked setting 13). Nothing here is an independent review.

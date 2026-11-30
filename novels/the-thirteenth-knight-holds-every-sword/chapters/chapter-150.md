@@ -182,7 +182,7 @@ Forty-one. And at the bottom, waiting in the shadow of the gate, with her book s
 
 Eden looked at her. Then he looked at the lamp above the gate, and at the dark sky beyond it, where three days of cloud were gathering over the lower city like a grey coat drawn tight at the throat.
 
-"Liora's," said Eden quietly. "The one that was never opened."
+"The old box's," said Eden quietly. "The one that was never opened."
 
 Lysette did not move.
 

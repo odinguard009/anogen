@@ -24,7 +24,7 @@ He had a cup of hot chocolate in both hands and a plate of cold pie in front of 
 
 The Duke came into the glass room in a dressing gown of dark red silk, with his grey beard combed and his feet in enormous slippers. He had a newspaper under one arm and a face of great contentment.
 
-"Good morning, boys," he said. "The sun is out. The lake is frozen. Nobody has drowned in it since Tuesday, which is a record for the season. We are going to be merry."
+"Good morning, boys," he said. "The sun is out. The lake is frozen. Nobody has slipped on it since Tuesday, which is a record for the season. We are going to be merry."
 
 Greta came in behind him with a tray. She put it down without a word. Then she looked at Eden, and at the thin shadows under his eyes, and her mouth went firm.
 

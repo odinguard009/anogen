@@ -169,6 +169,17 @@
         "Sovereign Sepiroth"
       ],
       "grandfathered": []
+    },
+    {
+      "id": "mother_truth",
+      "secret": "Mother truth: the planet, Myrrhen through Clara (reveal ladder: ch 425)",
+      "first_allowed": 425,
+      "patterns": [
+        "Myrrhen through Clara",
+        "I am her eldest",
+        "mind of the planet"
+      ],
+      "grandfathered": []
     }
   ]
 }

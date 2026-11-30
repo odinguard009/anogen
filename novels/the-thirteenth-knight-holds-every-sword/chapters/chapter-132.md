@@ -74,7 +74,7 @@ Its face was the face of the man in the grey coat, thin and pale, with the brown
 
 Eden did not answer.
 
-The Veil came towards him across the yard, not hurrying. Its hands hung loose at its sides. It was holding nothing. It did not need to. It had the grey coat, and the man's body under it, and it knew exactly how far it could reach.
+The Veil came towards him across the yard, not hurrying. Its hands hung loose at its sides. It was holding no blade. It did not need one. It had the grey coat, and the man's body under it, and it knew exactly how far it could reach.
 
 "Give me the rule," said the Veil. "Just the one. Then I will let the man go home to his wife."
 
@@ -86,11 +86,11 @@ It lunged.
 
 * * *
 
-The attack was fast. It came low, under Eden's guard, aimed at his knees. He stepped back, and the Veil's hand caught the edge of his coat and tore a long strip of the cloth away.
+The attack was fast. The blade came low, under Eden's guard, aimed at his knees. He stepped back, and the Veil's hand caught the edge of his coat and tore a long strip of the cloth away.
 
 Ahead, Eden thought. It is ahead of me now.
 
-He did not strike. He could not strike. The man's body was in the way. Every blow would land on the grey coat, on the thin arm, on the face that belonged to someone's husband and someone's brother. The rule said it. The rule was not for Eden's comfort. It was the only thing that stopped a Veil from using the next body it found.
+He parried the next cut with his forearm. He could not strike back. The man's body was in the way. Every blow would land on the grey coat, on the thin arm, on the face that belonged to someone's husband and someone's brother. The rule said it. The rule was not for Eden's comfort. It was the only thing that stopped a Veil from using the next body it found.
 
 So he turned.
 

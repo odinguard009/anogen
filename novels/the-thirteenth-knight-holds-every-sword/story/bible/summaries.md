@@ -918,3 +918,15 @@ hook: reveal (the Veil wears Clara's face and speaks in a different voice) | hty
 Sun 10 Sep PR 114. Eden POV. Breakfast in the mess. Clara comes in as if nothing happened, corrects Felix's spoon, and asks the sergeant for tea. She asks the cook for a second cup and tells Felix to stop talking so she can think; he does. Eden reads her list: most names are crossed out in her hand, but two are struck through hard with a double line in another hand. One is a lance boy who died in the spring. The other is "Eden", number one, with the paper torn. Clara says it is all true and that she checked it twice. Rowan at the south stair says Clara asked how many steps the stair has and gave the wrong count. Eden walks with her on the east patrol; she says he did not whistle, and he says he wanted to see her face first.
 hook: threat (his name is struck from her list) | htype: threat | open: who is writing in the list; what Clara is counting
 
+## Ch 230 - shield and lance
+Mon 11 Sep PR 114. Eden POV. Four Seal observers and Dace (with a cup of the sergeant's tea) watch the drill. Eden makes no mistake in seven runs. The panther climbs onto the observers' bench and will not be moved; the observers leave early. Dace gives Eden the blank grid and says Eden is not a liar. In the margins: Felix, Rowan, Eden; then Clara; under her name, a second name, "Oriel", with "(Veil)" in brackets. Clara rubs the panther's ears and says something too quiet to hear.
+hook: reveal (the Seal's list names Oriel as a Veil) | htype: reveal | open: who is Oriel; why the Seal knows about Veils
+
+## Ch 231 - the carved stone
+Thu 14 Sep PR 114. Eden POV. The east Mawgate, closed forty years ago, breathes again. Foreman Brannoch (south-east tower, nineteen years) and four diggers close the plug in the third chamber. Grey ash slides when touched. The seal has thirteen rows of seven boxes; Eden reads them from the left and does not skip the empty boxes, as his old tutor taught him. The stones go in and the seal drops. A mark on the last row matches a page Eden has seen in a lamp house. A runner brings word of a second mouth under the sea wall to the south, and it is open.
+hook: threat (a second mouth is open under the sea wall) | htype: threat | open: who carved the seal; what the mark means
+
+## Ch 232 - four hours
+Fri 15 Sep PR 114. Eden POV. The seal's mortar needs four hours to set. Rowan holds the seal with his shield pressed to the stone; the sergeant had asked for him. Eden tells Rowan about the goat. A red-scarfed runner brings a flask from Lysette with a note: "Stop being brave in the mud." In the third hour Eden smells Ysolde's cabinet wax in the mortar, and the stone is warm. When it is set, Rowan says to tell the sergeant they held the stone.
+hook: reveal (Ysolde's wax is inside the Mawgate seal) | htype: reveal | open: who mixed the wax into the mortar; why the stone is warm
+

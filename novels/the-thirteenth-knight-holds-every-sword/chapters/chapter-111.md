@@ -124,7 +124,7 @@ The physician's pencil stopped.
 
 He lifted his head, slowly, and looked at Eden with pale, frightened eyes. Then he looked past him, at Lysette, and at the list, and his face went still.
 
-Eden put the tea on the table between them, and Lysette moved her cup to share the light.
+Eden put the tea on the table between them, and Lysette moved her cup closer to his, in the lamp light.
 
 "I did not see a streak," he said.
 

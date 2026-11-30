@@ -40,11 +40,11 @@ Six thirty-two. The sun was on the roofs now, and the chimney stacks threw long 
 
 * * *
 
+Seraphine stood on the school wall with a bag of sugared almonds. Felix had talked her into it, and she was already sorry, and already throwing them.
+
 At six forty, a cadet came up the annex stairs on his hands and knees, breathing hard, with a folded note in his teeth. Vesk took it from him at the bottom and passed it up without a word. Eden unfolded it against the chimney.
 
 It was in Felix's cramped pencil hand.
-
-Seraphine stood on the school wall with a bag of sugared almonds. Felix had talked her into it, and she was already sorry, and already throwing them.
 
 *SEVENTH CART. FALSE BOTTOM. BANNER INSIDE, LONG AND FOLDED. THE HORSES ARE LISTENING. DO NOT LET THEM BOLT. OKORU HAS THE RIVER ROAD SHUT.*
 

@@ -274,7 +274,13 @@ def weekday_text_warnings(max_chapter=None):
             days.add(d.weekday())
             d += _dt.timedelta(days=1)
         words = set(re.findall(r"\b(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\b", read(path)))
-        bad = [w for w in sorted(words) if FULLDAY[w] not in days]
+        accepted = set()
+        acc = STORY.parent / "ops" / "weekday-accepted.txt"
+        if acc.exists():
+            for line in acc.read_text(encoding="utf-8").split(chr(10)):
+                if line.startswith(f"{n} |"):
+                    accepted |= {x.strip() for x in line.split("|")[1].split(",")}
+        bad = [w for w in sorted(words) if FULLDAY[w] not in days and w not in accepted]
         if bad:
             out.append(("WARNING", f"ch {n}", f"text names {', '.join(bad)}; outline dates '{dates.get(n)}'"))
     return out

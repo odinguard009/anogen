@@ -22,11 +22,11 @@ He put the book back in his coat.
 
 The first delegation came through the main door at a quarter past nine.
 
-* * *
-
 At the north door of the hall, Rowan stood guard with his new shield. Clara stood beside him with the list of delegates.
 
 "Four names," Clara said. "Then the next four." Rowan counted under his breath and got it wrong. She made him count again. He got it right the second time, and he looked so pleased that she almost smiled.
+
+* * *
 
 It was Volkhovar.
 

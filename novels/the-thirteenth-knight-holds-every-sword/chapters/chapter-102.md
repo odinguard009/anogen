@@ -94,8 +94,6 @@ There were six of them. The yard was small and paved and walled on all sides, wi
 
 They stepped forward together. Rowan's shield came up. Clara's hand came to rest on the strap of his shield-arm, lightly. Seraphine's foot came down a half-beat late, and she made a small annoyed sound. Felix stepped with his palm already flat against the wall.
 
-Felix offered Seraphine the last of the bread, and she took it and shared it with him, which surprised them both.
-
 "Two," said Okoru.
 
 They stepped back.

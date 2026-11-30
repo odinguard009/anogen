@@ -110,7 +110,7 @@ Seraphine poured Felix a cup of tea from the hotel pot and told him he looked ti
 
 Lysette was waiting at the library door when Eden came in from the yard.
 
-Lysette set her cup down by Eden hand and said nothing about it, and he finished the tea for her.
+Lysette set her cup down by Eden's hand and said nothing about it, and he finished the tea for her.
 
 She had her list open. She had written the date at the top, and under it, in her small square hand, the single word *Eleven*. Beside it she had drawn a line, and then a second line, and then a third, carefully, so that they made a neat row of marks.
 

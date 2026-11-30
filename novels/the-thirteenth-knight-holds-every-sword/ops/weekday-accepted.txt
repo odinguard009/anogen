@@ -1,0 +1,17 @@
+# Weekday words that refer to another day of the story (past or future), reviewed 2026-11-30.
+# Format: chapter | weekday words accepted | reason. The weekday check skips only these words in that chapter.
+12 | Monday | past night, Monday 9 November (ch 7)
+19 | Sunday | a habit: 'every Sunday since I was eight'
+29 | Sunday | yesterday (Sunday 20 Dec), before the chapter's Monday
+38 | Saturday | a promise about next Saturday (future)
+39 | Friday | past: 'since Friday' (Lysette's silence)
+53 | Monday | past: Felix's jokes since Monday
+57 | Monday | past morning: the spring list change
+62 | Friday | past: where Eden stopped on Friday
+64 | Thursday, Friday, Monday | Seraphine's schedule: Thursday and Friday are future rounds; Monday is past
+66 | Wednesday, Saturday, Thursday | past events of the Lists week, told by Eden
+71 | Friday, Saturday | past: the latch (Friday) and the torn quay (Saturday)
+75 | Saturday | past: the quay shooting on Saturday night
+93 | Sunday | past: the safe opened on Sunday night
+96 | Monday | future deadline: the reply by Monday the twenty-second
+108 | Thursday | past night: Rowan did not sleep on Thursday

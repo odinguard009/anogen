@@ -735,3 +735,9 @@
 - Read every inserted passage in context (romance beats, narrator humour, arc 3 weekday fixes, Merrow answer in ch 114, the Rowan and Clara guard scene in ch 109). Moved three misplaced inserts to scene-true places (ch 86, 109, 102 removed). Fixed wording in 99, 107, 111.
 - Checks: validate 1-121 = 0 errors; romance check 0 for 1-121 (milestones for 131 and 140 are for chapters not yet written); genre check 0 for 1-150; strict syntax OK on changed chapters; debts 0.
 - Limit: this is a self-review. The 33 chapters the triage marked REWRITE were NOT fully rewritten in this pass; they received targeted fixes (see decisions.md). A full re-read of arc 3 by an independent reader is still required.
+
+## critic pass chapters 112-121 (2026-11-30; SELF-REVIEW, not independent)
+- Chapters 112-121 were rewritten in plain style (mean sentence about 10 words, was 15-16). Each was read in full in the draft and checked by the promotion gate (strict syntax, rewrite guard in full-rewrite mode, romance check).
+- Plot and dialogue kept from the earlier text. Story facts checked: Merrow's threat answered in 114; 'two lies' supported by 112 and 121; weekdays in 102-121 match the outline; Ysolde's, Ferrin's and Valerius's scenes keep their links.
+- Known residue for the next revision pass (prepass 5-word runs): repeated phrases 'at the far end of the', 'at the back of the', 'the far end of the', 'she did not look at'. Acceptable for now; to fix in a later pass without changing events.
+- Limit: this is a self-review. An independent reader has not read chapters 112-121.

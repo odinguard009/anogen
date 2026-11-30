@@ -124,3 +124,8 @@
 - Weekday rule: school weeks and sittings are Monday to Friday (calendar.md). Lantern Ball and Founders' Day are the only weekend school events. 59 outline lines still have weekend dates (list from canon_dates); their re-plan is the next outline task, before the rewrite.
 - Engagement (lamaran) at chapter 637 (owner). The old 600 pin in series.md is retired; the proposal in arc 13 is now "after 637".
 - Year numbers: PR (Pale Reckoning) is the in-story year count, not a real year. The 2026/2027/2028 values in tools/canon_dates.py are only a weekday helper so that the calendar's weekday anchors line up. They do not appear in the novel and should not be used in text.
+
+## 2026-11-30 Pale Reckoning explained; Breach moved to BR 550 (owner chose option 2)
+- PR = years since the Reckoning (PR 0): the year the Pale crossed onto human land and the king's council began the count. BR = years before it. The Breach (the Wound opens, the relics vanish) is BR 550, 500-600 years before PR 0, matching world.md and series.md.
+- Every PR 0 reference that meant the Breach was moved to BR 550 (timeline, gods, invaders, mana, powers, summoning-logic). Event years PR 1-112 are unchanged.
+- The story must explain PR. Not yet in chapter text (no chapter has the phrase). Plan: one plain line in ch 1 during the rewrite (noted in outline arc-1 Ch 1 line).

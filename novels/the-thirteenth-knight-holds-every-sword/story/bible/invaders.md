@@ -3,7 +3,7 @@ NOTE 2026-11-25: each invader's side effect on the victor and the armor feature 
 
 ## The Hush
 - Beneath the Void lies the Hush: sediment of everything the Void unmade but never finished erasing. Grey, soundless, starving remnants of dead worlds.
-- The Emperor of Void's throne pressed the Hush down. Over aeons he grew weary; his weight thinned. In PR 0 the floor cracked at Elysmar's south pole (the Wound), because Heaven Gate's nearness made Elysmar's sky "thin" there. The Hush rose: the First Breach.
+- The Emperor of Void's throne pressed the Hush down. Over aeons he grew weary; his weight thinned. In BR 550 (the Breach) the floor cracked at Elysmar's south pole (the Wound), because Heaven Gate's nearness made Elysmar's sky "thin" there. The Hush rose: the First Breach.
 - PR 93: the Iron King's summoning dragged the Emperor across, through the Hush. The channel tore the Wound wider. Since then the Hush moves several times faster. Okarune and Selvara fell in those 19 years.
 - Hushborn eat mana and sound. Where they feed, land turns grey (the Pale), rivers still, birds drop silent.
 

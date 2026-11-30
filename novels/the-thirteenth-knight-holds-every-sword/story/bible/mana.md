@@ -31,7 +31,7 @@ Registration: in Verandel, Tenets registered with the middle name at the order o
 
 **Knights and magic.** Knights do not need physical weapons. Many fight with Tenet forms, spells (structured mana patterns learned at the academy: wards, bolts, sigils of force) or both. Orders train specific spell schools.
 
-**Holy weapons (relics).** Before PR 0 every nation had relics, forged by saints, smiths and dragons over millennia. All vanished on the same night. Truth: the Vault, now inside Eden. Any relic seen in public would be a political earthquake.
+**Holy weapons (relics).** Before the Breach (BR 550) every nation had relics, forged by saints, smiths and dragons over millennia. All vanished on the same night. Truth: the Vault, now inside Eden. Any relic seen in public would be a political earthquake.
 
 **Job gauge (aura).** Each class/job has its own gauge mechanic on top of mana. All share mana; gauge builds/spends differ by job. See power-system.md.
 

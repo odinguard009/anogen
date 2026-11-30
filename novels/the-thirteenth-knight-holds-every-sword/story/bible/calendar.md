@@ -1,6 +1,6 @@
 # Master calendar (owner order 2026-11-26: one clear timeline). THIS FILE WINS over any date in another file.
 
-PR = Pale Reckoning year. Months are the ordinary twelve (the story may say "the second week of November"). Seven-day week. Hours are "bells" (first bell = 6 in the morning). Dates below are fixed anchors; chapters fit between them.
+PR = Pale Reckoning year (years since the Reckoning, PR 0). BR = years before it (the Breach is BR 500-600). Months are the ordinary twelve (the story may say "the second week of November"). Seven-day week. Hours are "bells" (first bell = 6 in the morning). Dates below are fixed anchors; chapters fit between them.
 
 ## School year (Hallowcrest)
 - Autumn term: 1 Sept to 19 Dec. Bell Assessment first week of Sept. Lantern Ball: Saturday 12 Dec PR 112 (Year 5; later years: the second Saturday of December) (the term's last big night). Finals 14-18 Dec.

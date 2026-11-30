@@ -24,7 +24,7 @@ After the Devouring and the long war, Vehra wove a treaty: every god's will is s
 After the Devouring, Melchsee wanted the eaten worlds' remnants ended (mercy); Sepiroth wanted them kept (memory). War across worlds. They coexist in Eden because they occupy different rooms of him: Melchsee's essence is the outer wall that wraps his soul against the Refusal; Sepiroth lives behind the Gate, a door inside. Eden's own soul is the hall between them. They can only reach each other through him (the source of their bickering, and of the dream geography: the Tutor's board at the edge of nothing, the Dragon at the Vault gate).
 
 ## Why the Breach
-Melchsee's weariness thinned the throne (PR 0); Kaurveth's body pushed up at the pole, where Heaven Gate's nearness thins the sky. Vehra, through Volkhovar's oracle line, gave the Iron King the Rite (PR 93) to drag Melchsee off his throne: with Ending gone and Keeping hidden, she could reweave the world without mortal will.
+Melchsee's weariness thinned the throne (BR 550, the Breach); Kaurveth's body pushed up at the pole, where Heaven Gate's nearness thins the sky. Vehra, through Volkhovar's oracle line, gave the Iron King the Rite (PR 93) to drag Melchsee off his throne: with Ending gone and Keeping hidden, she could reweave the world without mortal will.
 
 ## Why the Refusal rejects Valkyries and Void-born
 Mana is Myrrhen's body; it accepts only what she birthed. Valkyries and Void-born are foreign. Eden lives because Void wraps him (absence cannot be refused). At the end Myrrhen accepts him (ch 795).

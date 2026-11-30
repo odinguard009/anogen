@@ -15,6 +15,11 @@
       "file": "bible/romance.md",
       "what": "Eden-Lysette rupture at ch 141",
       "pattern": "rupture \\(141"
+    },
+    {
+      "file": "bible/timeline.md",
+      "what": "PR is years since the Reckoning; the Breach is BR 550",
+      "pattern": "years since the Reckoning"
     }
   ]
 }

@@ -6,7 +6,7 @@ Reference: Garo's Makai armor. Makai armor is kept in another realm, called by a
 - The Hush reads the mana veins of the world. It can find anything that lives or moves in them.
 - So the planet's defenders are kept OUT of the veins: in places the Hush cannot read.
 - The Void behind Melsche Door is the Emperor's boundary of ending. The registry cannot read beings it did not birth (power-system.md, registry line).
-- The Vault was emptied by the Dragon on the Night the Relics Vanished (PR 0), so holy weapons would not be taken by the Hush (powers.md, Sepiroth Gate).
+- The Vault was emptied by the Dragon on the Night the Relics Vanished (BR 550, the Breach), so holy weapons would not be taken by the Hush (powers.md, Sepiroth Gate).
 - Stillwater is the place where spirit beasts rest between calls. The Hush cannot read a sleeping beast.
 
 ## The three realms, plus two smaller categories

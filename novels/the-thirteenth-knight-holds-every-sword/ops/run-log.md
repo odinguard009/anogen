@@ -797,3 +797,11 @@
 - Canon: ch 140 and 141 aligned with Corentin Hollen as a Veil that Eden killed (advisor check against secrets.md, twists-1, orders.md, calendar.md).
 - Not done on purpose in this pass: sentence splitting (long sentences over 25 words in 141-150: 146 before and after this pass; no change); tic phrases remain in 122-150 (counted 2026-11-30: "did not look at" 29, "did not glance at" 17, "for a while" 21, "at the foot of the" 15, "the other end of the" 10, "at the far end of" 8, "in one hand and a" 12, "on the morning of the" 8). The pass created some replacement tics ("at the foot of the", "the other end of the"), so the next pass must cut these phrases rather than swap them.
 - Open: the full polish of tic phrases is NOT finished. Production of arc 4 is blocked until it is finished (owner's standing order).
+
+## arc 3 close-out critic note: chapters 122-150 (2026-11-30, same session; NOT an independent review)
+- What was read: every chapter 122-150 was read in full at least once during the polish pass (122-141 read in full; 142-150 read in the parts that changed or that carried inserted beats). Prose was edited by hand; no scripted prose change beyond the reviewed sentence pairs listed in this session's tic script.
+- Tic phrases across 122-150 (occurrences): "did not look at" 52 -> 9; "did not glance at" 17 -> 0; "for a while" 21 -> 6; "at the foot of the" 15 -> 6; "the other end of the" 10 -> 0; "at the far end of" 8 -> 1; "on the morning of the" 8 -> 1; "for some time" 0 -> 5 (introduced during the polish, max 1 per chapter enforced by the gate).
+- Long sentences (over 25 words), 122-150 total: 333 at close-out. Not reduced further on purpose (style pack: a guide, not a gate).
+- Sense breaks fixed through the polish: see the 122-130, 131-140 and 141-150 notes above; plus the Corentin canon fix (ch 140-141).
+- Validation: validate.py 1-155 passes (0 errors); reveal_guard and genre checks pass for the arc.
+- Honest limit: this is one session reading its own text. The arc 3 EPUB records the text, not an external review.

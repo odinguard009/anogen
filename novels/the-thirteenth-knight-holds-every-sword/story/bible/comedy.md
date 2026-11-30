@@ -28,3 +28,18 @@
 - A chorus of over-eager admirers, and the protagonist's grudging care for them. For us: the cadets and the boys at the gate, and Eden's counting of Rowan and Clara.
 - The lead's outburst is a human sound, not a joke: "Man... This is way too hard!" For us it goes to Rowan or Felix. Eden never does it.
 - Self-mocking names for effort ("revival training"). For us: Felix's names for his practice, Seraphine's hat drills.
+
+## PERMANENT RULES (owner order 2026-11-30: solve the flat-feel problem for good)
+Why it happened (audit of chapters 1-121 and the outlines): (1) no outline line carries a comedy plan (arc 2 and arc 3: 0 of 100 lines have `comedy:`); (2) the critic scored plain reading and battle only, never the smile; (3) nothing measured smile density, so the average (about 3 smile lines per chapter) went unnoticed; (4) the comedy plan above was never written into the outline lines the writer reads.
+
+Rules, each enforced by a tool or a prompt:
+R1. Every outline chapter line has a `comedy:` field naming who speaks the beat, the object or gag, and where in the scene. Use `comedy: none (tense chapter; dry aside after the danger only)` only for the battle, death and graft-horror chapters. Enforced by validate.py (WARNING per missing line, arc-1/2/3 files now; block-format outlines for arcs 4-18 must carry one comedy beat per block).
+R2. Density: a non-tense chapter has at least 6 smile lines (measured by tools/feel_check.py); tense chapters at least 3. Any six consecutive chapters together have at least 18. Enforced by feel_check.py through validate.py (WARNING below 3 per chapter, window below 3 total today; raise to the 6 and 18 targets after the sweep).
+R3. Comedy comes from the voices in story/bible/comedy-voices.json (canon characters only) and from the lexicon objects. Eden never has a comic voice; his line is one plain answer while others laugh. No new named jokes that the canon does not already hold (Duke's bear in slippers, Okoru's cat, Greta's ladle, Felix's almonds, Seraphine's hats, Rowan's bread).
+R4. A comic beat is one to four lines inside an existing scene. It never adds a scene unless the outline marks the chapter `type: comic`, and it never sits inside a tense or grief moment (the Vault, the Wound, the graft horror, Lysette's blank page, the Hush reveals, Rowan's refusal, the first sitting's Theodora question). It goes before or after the key beat.
+R5. Writer step: after drafting, run `python3 tools/feel_check.py N`. If the chapter is below its floor, add comic beats from R3 inside existing scenes, then re-run check_chapter.py and feel_check.py. Never pad.
+R6. Critic step: confirm the outline's `comedy:` beat is realized in the text, and count one smile line the critic can quote. A missing beat is a failed chapter until fixed.
+R7. Callbacks over new jokes: a running gag returns at most once every three chapters.
+R8. The reference novel is studied for rhythm only (short deadpan answers after a grand claim; a helper's comic side act; overreaction met with a flat line). Its words, names and scenes are never copied.
+
+Status (2026-11-30): rules R1 (validate WARNING, arcs 1-3), R2 (feel_check, WARNING), R3 (comedy-voices.json), and R5/R6 (prompts) are in place. The sweep over chapters 1-121 and the comedy field for arc 2 and 3 outlines are NOT done yet; they wait for the owner's order.

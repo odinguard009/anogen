@@ -122,6 +122,12 @@ def check(lo, hi):
     import reveal_guard
     for level, where, msg in reveal_guard.check(lo, hi):
         add(level, where, msg)
+    import feel_check
+    _rows, _fw = feel_check.check(lo, hi)
+    for level, where, msg in _fw:
+        add(level, where, msg)
+    for level, where, msg in outline_comedy_warnings(lo, hi):
+        add(level, where, msg)
     known = canon_tokens()
     seen = Counter()
     for n, raw in texts.items():
@@ -180,6 +186,24 @@ def check(lo, hi):
         add("INFO", "context", "no context cache (normal outside a batch)")
     return R, checked
 
+
+
+def outline_comedy_warnings(lo, hi):
+    """WARNING for every outline chapter line that carries no comedy beat (owner order 2026-11-30)."""
+    out = []
+    for f in sorted((STORY / "outline").glob("arc-*.md")):
+        for line in read(f).split(chr(10)):
+            m = re.match(r"^Ch (\d+) \|", line)
+            if not m:
+                continue
+            n = int(m.group(1))
+            if lo is not None and n < lo:
+                continue
+            if hi is not None and n > hi:
+                continue
+            if "comedy:" not in line:
+                out.append(("WARNING", f"outline ch {n}", "no comedy beat in the outline line (add 'comedy:' naming who, what, where; or 'comedy: none (tense chapter, dry aside after the danger only)')"))
+    return out
 
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]

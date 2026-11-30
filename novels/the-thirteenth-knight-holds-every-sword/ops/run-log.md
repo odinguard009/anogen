@@ -741,3 +741,11 @@
 - Plot and dialogue kept from the earlier text. Story facts checked: Merrow's threat answered in 114; 'two lies' supported by 112 and 121; weekdays in 102-121 match the outline; Ysolde's, Ferrin's and Valerius's scenes keep their links.
 - Known residue for the next revision pass (prepass 5-word runs): repeated phrases 'at the far end of the', 'at the back of the', 'the far end of the', 'she did not look at'. Acceptable for now; to fix in a later pass without changing events.
 - Limit: this is a self-review. An independent reader has not read chapters 112-121.
+
+## critic pass chapters 122-130 (2026-11-30, same session; self review, not independent)
+- Gates: verify_batch 122-130 OK; validate OK (0 errors); reveal_guard OK; prepass metrics read for every chapter.
+- Word counts 2000-2350; sentences average 9-12 words; dialogue share 4-40%.
+- Known weakness, recorded not fixed: repeated five-word runs across neighbouring chapters ("at the far end of", "she did not look at", "on the morning of the", "in one hand and a"). Polish pass needed later (not a blocker).
+- Battle chapters (132, 146, 147, 148, 149) pass the battle-clarity structure checks (card, bait, ahead, turn, finish, witness).
+- Plain reading: names kept under 16 per chapter; idioms checked by check_chapter.
+- Honest limit: the critic read the prepass and checks, not every line of prose again.

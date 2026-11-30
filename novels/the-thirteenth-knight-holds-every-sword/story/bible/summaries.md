@@ -841,3 +841,27 @@ hook: threat (the Veil wears Clara's face) | htype: threat | open: where is the 
 ## Ch 210 - the rotation
 Fri 14 Jul PR 114. Eden POV. Monthly armour rotation in the forge shed. Eden's Threshold stage plates hang in the air and go home on his word. A brass needle is found pushed under a knot of black silk in the throat collar, tied with a tailor's surgeon's knot; it was not there in March. Clara recognises the knot and says she knows who put it there. Inside the lining one word in faint ink: "Count."
 hook: reveal (a needle in Eden's collar, tied by a tailor's knot, and a word: Count) | htype: reveal | open: who put the needle in? what does Clara know?
+
+## Ch 211 - the king's courier
+Thu 17 Aug PR 114. Eden POV. The king's courier brings a sealed packet. The king's letter: he has read the Council's second paper; he will not decide for the Council; "the Argent blood is not a weapon"; the Council's kill-order is for Eden alone (red seal). Eden reads it aloud to the group on the stair. He replies: he will hold the Wall for the men on it, not for the king. Clara writes "Stand." Night: Rowan: "That is the first thing I have ever heard you say that did not sound like a sum."
+hook: threat (the Council's law says the king must kill Eden if the Void rises in his blood) | htype: threat | open: what does the Council's second paper say? will the Void rise?
+
+## Ch 212 - Felix is angry
+Fri 18 Aug PR 114. Eden POV. Felix wants to go home after reading the kill-order. He finds Eden on the wall. Felix reveals his father's letter: "Keep the boy in sight. Report what he eats." Seraphine: "You are the thing you did not report." Lysette, angry on Eden's behalf for the first time; their hands held together; four hundred yards and "zero" as the right number.
+hook: reveal (Felix's father set him to watch Eden) | htype: reveal | open: what does Felix's father want from Eden's name?
+
+## Ch 213 - the length of the Wall
+Sat 19 Aug PR 114. Eden POV. Eden walks the whole Wall alone from the sea gate to the old west gate, meeting sentries, the one-eyed harness mender, the onion woman (thirty-two onions). At the Thornmere stair he decides to stay. He lifts his palm to the lamp house; the lamp answers. The king's second letter comes at dusk: he will not give the order; he asks Eden to stay. Eden says he will stay.
+hook: reversal (the king asks Eden to stay; he will not give the order) | htype: reversal | open: what is in the Council's sealed order?
+
+## Ch 214 - the letter read aloud
+Sun 20 Aug PR 114. Eden POV. The sergeant reads the king's letter to four hundred men in the yard. Felix asks for the other letter; Eden stands on the mounting block and says the Council's kill-order exists, sealed for him, and he has not opened it. "I owe the Council the right to be disobeyed by somebody who knows what they are refusing." The sergeant: "a company." Lysette's note: "I shall not forgive you until Tuesday."
+hook: question (what does the Council's sealed order say?) | htype: question | open: when will Eden open the order?
+
+## Ch 215 - one plain sentence
+Mon 21 Aug PR 114. Eden POV. The company's oath, plain and without the king's name. The group says one sentence each in the stone room: Rowan ("Every hour, until I am dead"), Seraphine (names, right, even when inconvenient), Felix ("I will not leave anyone behind on the stair"), Clara ("I will count, and say so when the count is wrong"), Eden ("I will stay on the stair, and I will not decide for the others"). The stair gets the name "the post" (Rowan) / "Felix's Stair" (in Felix's notebook). The Choir begins to sing again, and the drum is copied from it.
+hook: threat (the Choir sings the drum that the company drums) | htype: threat | open: what is the Choir?
+
+## Ch 216 - the silence at dusk
+Thu 24 Aug PR 114. Eden POV. The Choir goes silent; men lose their voices at their posts. Eden knocks on the doorframe of the old stair and asks the stone; the drum code returns from the foot of the stair (Clara's "one"). The silence cracks, post by post. A half-beat-late knock comes from the cistern under the west ring: a copy of the drum, learning the rhythm.
+hook: threat (a copy of the drum is under the west ring, learning them) | htype: threat | open: what is under the cistern? who is copying the drum?

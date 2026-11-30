@@ -741,3 +741,63 @@ hook: reveal (the tailor is measuring Eden, and the voice knows the lullaby) | h
 ## Ch 185 - strent
 Mon 24 Apr PR 114. Eden POV. The tailor is Halvard Strent, former king's steward and tailor, who taught his son (the boy at the gate) the lullaby. Strent says Thornmere is a burned village north of the river; he wrote the first verse. He cuts the lining of Eden's coat and drops out a brass needle sewn in the seam. He says Eden was made a weapon by a man "in a room with a window onto the sea": Merrow or Merrow's grandfather. He leaves by the back door. His son is missing.
 hook: threat (the boy is missing; Merrow's grandfather or Merrow made the plan) | htype: threat | open: where is Strent's son? what does the sea-window room hold?
+
+## Ch 186 - positions
+Mon 12 Jun PR 114 (seven weeks after the shop). Eden POV. His shadow is slow after the pin was in his coat; Okoru: a pinned thing wakes like a bear. Lysette maps the palace lamps (switches in the cellar). Positions: Rowan on the north stair; Clara with the whistle at the garden wall; Seraphine with the names (three palace payroll names also on a tannery ledger; an unknown S with a stitch line); Eden in the east hall, 22 steps; Lysette by the windows with an unlisted ghost-light. The Duke brings a squashed bear cake.
+hook: threat (the graduation lamps will be cut; the unknown S) | htype: threat | open: who is the S? which clerks are paid?
+
+## Ch 187 - practice in the dark
+Tue 13 Jun PR 114. Eden POV. Night rehearsal of the east hall: lamps out one by one; Eden walks by the windows and down the 22 steps by sound; his shadow lifts at the twentieth step. A presence on the stair; Lysette's voice says it is not her. In the kitchen Lysette shows a note from a boy in a green coat: Count Merrow will attend the graduation dinner in the north hall on the sixteenth; he looks forward to meeting the heir.
+hook: threat (Merrow will watch the lamps go out) | htype: threat | open: who sent the note? what is on the north stair?
+
+## Ch 188 - the new captain
+Wed 14 Jun PR 114. Eden POV. The new palace guard captain Vosse (Iron Faction background, face like a locked gate) arrives. Valerius plans to swap him out; Quell vouches for an Argent household man. Quell reports Vosse's red-underlined doors (north stair, gallery, cellar switches, east hall, and the Justiciar's door at the top of the west stair). Greta: the lamps are to be cut at midnight on Friday the sixteenth.
+hook: threat (the palace lamps cut at midnight on the sixteenth) | htype: threat | open: who holds the Justiciar's door? who is behind Vosse?
+
+## Ch 189 - the ticket
+Thu 15 Jun PR 114. Eden POV. Ysolde gives Eden the brass key in an envelope with a ticket: "Eden. Not Wren. Not roll number." and, pencilled on the back, "Mine." The key opens the palace library's inner cabinet. The Justiciar's order: the inner room opens Friday at the sixth bell by the Justiciar's own hand. The librarian: a drawer with a second lock, the word "Second" cut in the brass. Inside: a brass pin, a silver hairpin bent again (Ynde), and a grey cloth with a feather. A note in Liora's hand: the second pin will open "the one thing the door was built to hold back."
+hook: reveal (Liora's note on the second pin) | htype: reveal | open: what does the second pin open? what will the Justiciar find?
+
+## Ch 190 - the last day
+Fri 16 Jun PR 114. Eden POV. The Duke insists on coming. Vosse's grey-banded guards at every stair; two extra lamps found in the walls. Lysette gives Eden back the green key on grey thread (from the iron box); she will hold the one lamp not on the list. Clara's list: eleven guards on the north stair, nine on the gallery, six at the cellar door. A clerk with a damp collar watches from under the gallery.
+hook: threat (the lamps go out at midnight) | htype: threat | open: who is the clerk with the damp collar?
+
+## Ch 191 - the lamps go out
+Fri 16 Jun PR 114 (midnight). Eden POV. The east hall lamps are cut one by one. Eden walks down the 22 steps by sound; three men with blades and a pin-gun man at the top; Rowan from the gallery door holds the third step; Exa becomes a shield and stops a blade; the pin-gun man is knocked down; a second man flees. The Duke sees his son walk out of the dark with a gold line on his shoulders.
+hook: threat (the north hall is still in danger) | htype: threat | open: where is the Tailor? who holds the north hall?
+
+## Ch 192 - the throne in the dark
+Sat 17 Jun PR 114 (after midnight). Eden POV. The north hall is cut dark again. The Duke shouts a false direction. A crossbow bolt stops in the air at Eden's word; the pin-binder at the throne holds the king's wrist. Eden stops the binder with Ynde (a locked wrist). The Duke's gold line flares; the binder is pushed to the step. The king: "My father would have done that." A small boy with a broom sings the last verse on the stair.
+hook: question (what does the boy mean: the tailor is finished measuring?) | htype: question | open: where is the Tailor? where is Merrow?
+
+## Ch 193 - the signal ladder
+Sat 17 Jun PR 114 (dawn). Eden POV. Felix finds a brass pin in the panther's harness. The Tailor is on the west signal platform. Felix calls the panther by name; it bites the pin free. Halvard Strent: Merrow came in by the cellar and wants to be seen. Strent leaves his son in the old chapel. "Did you love her?" "Everyone who sat in the king's chair loved her."
+hook: threat (Merrow is in the palace and coming up) | htype: threat | open: where is Merrow? where did Strent go?
+
+## Ch 194 - roll call
+Sun 18 Jun PR 114. Eden POV. The king counts the living: 211 on the palace guard roll; 18 not found. Merrow is not among the delegates; his chair is empty with the grey band folded over it and a brass pin under the cushion. Eden in the infirmary; Valerius and Ishani. Beatrix will read the record at the Council and asks for Eden on the floor.
+hook: question (where is Merrow?) | htype: question | open: where did Merrow go? what will the record say?
+
+## Ch 195 - the record
+Mon 19 Jun PR 114. Eden POV. The Justiciar reads the night aloud. Halberg withdraws his writ. At noon a needle-gun fires from the gallery at Eden; the Duke takes the pin in his left shoulder. The gunman: "The Count's lamp... the needle was for the boy's throat." Greta cuts the Duke's coat and takes the pin out; the Duke weeps: "It was meant for my boy."
+hook: reveal (the pin was meant for Eden, ordered by Merrow) | htype: reveal | open: where is Merrow? what will the Council do with Halberg?
+
+## Ch 196 - the hall of mirrors
+Tue 20 Jun PR 114. Eden POV. Under the palace an iron door with gold letters opens for Eden's hand; Inead wakes. The mirror hall shows hundreds of choices. Eden rejects the one where he walks the stair with Lysette because the lantern would not be left in his hand. The mirror shatters. The fourth mirror shows the Tutor's true face: a grey man with a scar who held the pen for the first signature in the Gate's book.
+hook: reveal (the first pen is the grey man; the Gate's price) | htype: reveal | open: who is the grey man's descendant? what is the price?
+
+## Ch 197 - the plan on a napkin
+Wed 21 Jun PR 114. Eden POV. Clara finds eleven pins set in the graduation stair rails, sealed with black wax and wired to the steps. Lysette: the rail is a clamp that locks on the wrist, ankle, or throat; only the tailor can open it. Seraphine's napkin map of the palace. Plan: Clara lifts the pins; Rowan at the gallery door; Lysette with the lamp in the east hall; Felix on the bottom step; Eden on the eleventh step. Merrow will send a clerk, then come down the north stair.
+hook: threat (Merrow will come down the north stair on the night) | htype: threat | open: will the plan hold? does the eleventh pin stay?
+
+## Ch 198 - middle names
+Thu 22 Jun PR 114. Eden POV. On the roof at dusk Eden says his middle name, Aster ("a small white star in a field of grass"). Lysette's middle name is Maren ("the one who stays until the tide turns"). Eden says he is frightened. Lysette: "Now we are even."
+hook: question (the stair on Sunday; will Lysette be at the top?) | htype: question | open: what will happen on Sunday?
+
+## Ch 199 - the graduation stair
+Sun 25 Jun PR 114 (night). Eden POV. Clara removes ten pins; the eleventh is locked to the tailor's key. Eden stands on the eleventh step. Merrow climbs from the cellar with a white glove and a leather case; he calls Rowan "the gate boy" and Eden his heir. On the eleventh step his foot triggers the locked pin. Eden strikes Merrow's shins with the lance; the clamps shut on his ankle, wrist, and throat. Merrow dies. "You wanted to be seen." "Now you are." The Duke: "Oh, you poor, stupid, lonely man."
+hook: threat (the tailor is measuring a new coat in a room with a window onto the sea) | htype: threat | open: where is the tailor? what is the new coat for?
+
+## Ch 200 - the last measure
+Mon 26 Jun PR 114 (graduation day). Eden POV. The graduates in blue coats; Felix's cap; the panther's blue ribbon. Halvard Strent brings his son Tam to the hall and holds him. "Let the boy go." Eden says "Ynde": Strent is locked in place; the boy runs to the Duke. Inead's gold light takes Strent: "Thornmere." A brass needle is left on the floor. The king: "That is the last measure." Postings: Felix to the southern wall; Seraphine to the Seal's record office; Lysette to the Justiciar's lamp office; Rowan to the north gate ("Stand."); Eden to the Rampart Host, first company, from 1 July. The king asks for the second envelope to be opened in Eden's presence; Ysolde brings it. Lysette: "Say it again." "Lysette."
+hook: reversal (the second envelope is opened before Eden) | htype: reversal | open: what does the second envelope say? who is the boy Tam? what did Merrow's lamp leave behind?

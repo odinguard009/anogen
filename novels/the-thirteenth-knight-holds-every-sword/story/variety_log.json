@@ -11,5 +11,18 @@
       "pacing_shape": "uneven: a racing run-on, then one-line fragments",
       "hook_type": "a countdown number changes"
     }
+  },
+  {
+    "chapter": 122,
+    "picks": {
+      "opening_type": "a direct question or order",
+      "scene_shape": "negotiation with hidden leverage",
+      "tension_type": "hidden information",
+      "emotional_tone": "restrained grief",
+      "comic_device": "a character failing at a small task",
+      "conflict_type": "losing fight with a costly exit",
+      "pacing_shape": "mosaic of short scenes",
+      "hook_type": "reveal that reframes the chapter"
+    }
   }
 ]

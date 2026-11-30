@@ -1,5 +1,5 @@
 {
-  "_about": "Romance map for tools/romance_check.py (owner order 2026-11-30; plan in romance-plan.md). pairs: planned couples. crushes: directed, unrequited first loves with a window [from,to]; a crush tell outside its window is a WARNING, inside it is allowed. partners: romantic partners (cues allowed once active). friends: non-partners who may stand together without a cue warning. cue_words, tender_objects: beats for pairs. explicit_words: ERROR everywhere. milestones: must exist by the chapter. active_from: first chapter a pair may be checked for outline coverage.",
+  "_about": "Romance map for tools/romance_check.py (owner order 2026-11-30; plan in romance-plan.md). pairs: planned couples. crushes: directed, unrequited first loves with a window [from,to]; a crush tell outside its window is a WARNING, inside it is allowed. partners: romantic partners (cues allowed once active). friends: non-partners who may stand together without a cue warning. cue_words, tender_objects: beats for pairs. explicit_words: ERROR everywhere. milestones: must exist by the chapter. active_from: first chapter a pair may be checked for outline coverage. crush_tells: real tell phrases per directed crush; a bare target name is never a tell.",
   "pairs": {
     "Eden-Lysette": [
       "Eden",
@@ -163,10 +163,15 @@
       "too cold"
     ],
     "Lysette->Rowan": [
-      "Rowan"
+      "did not look at Rowan",
+      "would not look at Rowan",
+      "looked away from Rowan",
+      "turned her face from Rowan"
     ],
     "Felix->Seraphine": [
-      "Seraphine"
+      "watched Seraphine",
+      "looked at Seraphine",
+      "Seraphine laughed and Felix"
     ]
   }
 }

@@ -26,3 +26,6 @@ No sexual content, no ecchi, no harem. Pure slow-burn romance.
 
 ## Outline lines must be scene-card ready (locked setting 24)
 Every chapter line in story/outline/arc-N.md has: date | goal | conflict | payoff | hook | htype (question, threat, reveal or reversal) | pov | type, plus `card:` for fights. Rotate htype (never the same as the last 3 chapters; no run of 4). Make each hook pay off within 1-2 chapters, keep about three story questions open, put at most 2 new labels and 2 new world terms in one chapter, and size each line for 2000-2500 words at A1-A2 level. A skeleton line (about 60 words, no htype) is not ready: expand it before a batch reaches it.
+
+
+ROMANCE (owner order 2026-11-30, permanent): every outline block (arcs 4-18) and every chapter line carries one romance stage per active pair, taken from story/bible/romance-plan.md (for example `romance: E3 Eden-Lysette, scarf`). Use the stage ladder; never invent a new pair without the owner's order. Run `python3 tools/romance_check.py` after each arc outline is written.

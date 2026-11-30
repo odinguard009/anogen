@@ -71,7 +71,7 @@ def check(lo=None, hi=None):
             for key, (start, end) in crushes.items():
                 a, b = key.split("->")
                 tells = lower_has(p, cfg.get("crush_tells", {}).get(key, []))
-                if a in present and b in present and (strong or tells):
+                if a in present and b in present and tells:
                     crush_hits[key][n] = crush_hits[key].get(n, 0) + 1
                     if not (start <= n <= end):
                         out.append(("WARNING", f"ch {n}",

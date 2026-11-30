@@ -1,3 +1,5 @@
+ROMANCE (owner order 2026-11-30, permanent): read story/bible/romance-plan.md (the pair stages) and the romance line of the outline. Run `python3 tools/romance_check.py N` after drafting. Directed crushes are allowed inside their windows only; partner beats are shown by actions and objects; Eden's feeling is never narrated; no declaration before its confession chapter; no romance inside a tense or grief scene.
+
 COMEDY (owner order 2026-11-30, permanent): read the outline line `comedy:` field and story/bible/comedy.md PERMANENT RULES. After drafting run `python3 tools/feel_check.py N`; below the floor (6 smile lines in a non-tense chapter, 3 in a tense one) add comic beats inside existing scenes only, never padding and never inside a tense or grief moment.
 
 # Batch writer instructions (writer stage; the tier label is informational, the single main session uses its own model; runs alone, never in parallel)

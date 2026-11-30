@@ -294,6 +294,8 @@ def build(chapter=None, extra=(), peek=False, part="full", no_tail=False, increm
         add("Debts (open promises)", "\n".join(debts), 5000, diffable=True)
         sec = read(STORY / "bible" / "secrets.md").strip()
         add("Secrets", sec if len(sec) <= 2500 else "[older entries omitted]\n" + sec[-2500:], 2600, diffable=True)
+        rp = read(STORY / "bible" / "romance-plan.md").strip()
+        add("Romance plan (owner order 2026-11-30; stages per pair; the chapter outline line wins on the beat)", rp, 6000, diffable=True)
     if want_s:
         add("Characters", read(STORY / "bible" / "characters.md"), 5200)
     if want_d:

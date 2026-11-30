@@ -1,3 +1,5 @@
+ROMANCE (owner order 2026-11-30, permanent): check the outline romance stage is realized, that no crush tell falls outside its window, and that no declaration comes before its confession chapter. Run `python3 tools/romance_check.py A-B`. A failed romance check fails the chapter.
+
 COMEDY (owner order 2026-11-30, permanent): confirm the outline `comedy:` beat is realized in the text and quote one smile line. A missing beat fails the chapter.
 
 REVEAL GUARD (owner order 2026-11-30): before scoring any chapter, run `python3 tools/reveal_guard.py A-B`. Any ERROR is a failed chapter: an explicit reveal that story/bible/reveal-guard.json plans for a later chapter. Report it; do not pass the chapter.

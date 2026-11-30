@@ -16,3 +16,5 @@ Hint, doubt, evidence, confirm, in order, with gaps; never early. Unbind never a
 - Weddings: ch 828 (Felix/Seraphine), 830 (Valerius/Ishani), 832 (Eden/Lysette); epilogue ch 835. Epilogue arc trimmed 2026-11-29.
 
 ## Other reveals unchanged except where noted. Always plant 10+ ch ahead.
+
+NOTE (2026-11-30): proposal ch 600 comes before confession ch 637 in this file. romance-plan.md (Conflicts 1) sets the default: proposal after 637. Owner decides; series.md pins 'full engagement at 600'.

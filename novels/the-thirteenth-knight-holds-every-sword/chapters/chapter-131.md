@@ -14,7 +14,7 @@ It was not the door they had been given. It was the one they had asked for. Clar
 
 He took a roll out of his coat, wrapped in a napkin, and broke it in half without looking at Eden. He held out one piece. Eden took it. It was still warm from the kitchen, and it tasted of butter and smoke, and for a moment it was the only thing in the morning that did what it was supposed to do.
 
-Clara stood on the other side of the door, facing the hall. She had her list folded in her palm and her eyes on the long table at the far end of the room. She did not look at Rowan. She had not looked at him since the morning, and Eden was almost sure she was doing it on purpose.
+Clara stood on the other side of the door, facing the hall. She had her list folded in her palm and her eyes on the long table at the far end of the room. She did not glance at Rowan. She had not looked at him since the morning, and Eden was almost sure she was doing it on purpose.
 
 "Thirteen names," said Clara quietly, to the door. "Thirteen chairs at the long table. Thirteen delegations. The order asked for an even number, and then the clerks found out that the Saravant table had been split in two, so now there are thirteen, and nobody is happy."
 
@@ -28,13 +28,13 @@ Eden had not written anything down.
 
 He had a small book in his coat, the same one he used for the lamps and the locks. He had opened it at the gate, and then closed it again, and put it away. He would not need it. The numbers were in his head, and they stayed there, lined up in a row, the way the lamps stood on their hooks.
 
-Nine lit lamps on the east wall. Four dark. Seven keys on the ring by the stair, four still there, three gone. Six doors on the far side of the hall, two open, four locked. Thirteen names at the long table, twelve chairs with a delegate in each, and one chair by the pillar with nobody in it.
+Nine lit lamps on the east wall. Four dark. Seven keys on the ring by the stair, four still there, three gone. Six doors on the other side of the hall, two open, four locked. Thirteen names at the long table, twelve chairs with a delegate in each, and one chair by the pillar with nobody in it.
 
 He said the numbers to himself, once each, under his breath.
 
 Across the hall, the long table was filling. Eden could see the brass plates catch the lamplight as the delegates sat down. Each plate had a name on it, and each name had a country behind it, and each country had a clerk at its shoulder with a pen and a ledger and a face like a folded letter.
 
-At the foot of the table, in the centre, sat a man with a long grey face and a small black hat that did not match his suit. He sat upright. He did not look at the other delegates. He looked at the north door.
+At the foot of the table, in the centre, sat a man with a long grey face and a small black hat that did not match his suit. He sat upright. He did not glance at the other delegates. He looked at the north door.
 
 "That is Merrow," said Rowan, very low.
 
@@ -54,11 +54,11 @@ The sitting began with the speaker and the bell, and then the harbour tolls, and
 
 Then the speaker paused, and a pale young man at the Saravant table stood up with a memo in his hand and began to read it aloud.
 
-Eden had not expected the memo to matter. It was about the price of copper rope in the river towns, and it was long, and it was dull. But at the far end of the Saravant table, a woman in dark blue turned her head slowly and looked at the pale young man with an expression of such calm disbelief that Eden almost laughed.
+Eden had not expected the memo to matter. It was about the price of copper rope in the river towns, and it was long, and it was dull. But at the other end of the Saravant table, a woman in dark blue turned her head slowly and looked at the pale young man with an expression of such calm disbelief that Eden almost laughed.
 
 Her dark hair was tied back with a thin silver pin. A closed book lay on the cloth in front of her. She did not open it.
 
-Eden knew her face. He had seen it across the council table, two days ago, on the morning of the notice. Ishani.
+Eden knew her face. He had seen it across the council table a week ago, on the morning of the notice. Ishani.
 
 Beside her, at the head of the Saravant bench, sat Prince Valerius. He had his chin on one hand and his eyes half closed, looking as bored as a man could look. When the pale young man stopped reading, Valerius lifted his head, took the memo gently out of the young man's fingers, and read the last line aloud himself.
 

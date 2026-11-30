@@ -10,7 +10,7 @@ Prince Valerius sat in the chair nearest the window, with his legs crossed and h
 
 Ishani sat across from him, with her closed book and her silver pin. Beside her sat the Saravant man who had read the memo about copper rope, now looking very serious. Beside him sat a thin woman from the river towns, with a cough that she tried to hide with her sleeve.
 
-At the far end of the table, Merrow sat in his small black hat. He was not wearing it. It lay on the elm in front of him, upside down, like a bowl for coins.
+At the far end of the table, Merrow sat with his small black hat in front of him. He was not wearing it. It lay on the elm, upside down, like a bowl for coins.
 
 The master of the council, the thin man with the long grey face and ink-stained fingers, stood at the head of the table. He had a single sheet of paper in his hand, and he was not reading it.
 
@@ -70,7 +70,7 @@ It went on for almost an hour.
 
 Each delegate, in turn, pointed at the man beside him. Each one swore, with his hand on the elm, that he had been innocent all along and had only been told the truth by someone else. A clerk was called in to read the seat list out loud, and then a second clerk to read the first one's corrections, and by the end neither of them could say what the list had said in the first place.
 
-Eden watched it happen. He did not say anything. He stood by the door and counted the chairs, and then the hands on the elm, and then the number of times each man glanced at the far end of the table.
+Eden watched it happen. He did not say anything. He stood by the door and counted the chairs, and then the hands on the elm, and then the number of times each man glanced at the other end of the table.
 
 Merrow did not look at anyone.
 
@@ -110,7 +110,7 @@ The master looked at the wall. The guards did not move.
 
 "Who is the private man?" asked the master quietly.
 
-Ishani did not answer. She turned her head, very slowly, towards the far end of the table.
+Ishani did not answer. She turned her head, very slowly, towards the other end of the table.
 
 Everybody followed her eyes.
 
@@ -122,7 +122,7 @@ Merrow sat in his chair, with his hands folded and his hat upside down on the el
 
 He stood up.
 
-It was done without haste. He took his hat from the table and turned it right way up, and settled it on his grey hair, with two fingers, carefully. He tucked a case under his left arm. It was small and black, with a brass catch, and he held it as a man holds a thing that has never once been out of his reach.
+It was done without haste. He looked at his hat for a moment, upside down on the elm, and left it where it lay. He tucked a case under his left arm. It was small and black, with a brass catch, and he held it as a man holds a thing that has never once been out of his reach.
 
 "The seats were sold by a clerk," said Merrow pleasantly. "That is true. I am sorry for it. The Concord has been badly served, and I have served it badly for the last few hours. I think the best thing I can do now is to save the council a little time."
 
@@ -148,7 +148,7 @@ Merrow smiled.
 
 He did not hurry. He never seemed to hurry, Eden thought, and that was the most frightening thing about him. Then he stepped aside, with a small bow, and the Concord guards at the wall moved to let him pass, and he went out through the Small Chamber door with his black case under his arm, and his footsteps went quickly away down the stone stair.
 
-Nobody followed him.
+Nobody followed him. The master of the council sat down heavily and asked for a glass of water. No one moved to fetch it.
 
 Eden stood at the door and counted the steps. Forty-one. He heard the outer doors open at the bottom of the building, and close. Then he heard the faint, uneven clatter of wheels on the river road, going away.
 

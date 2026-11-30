@@ -778,3 +778,10 @@
 - Sense breaks fixed: ch 125 seating-list block moved after the weakness exchange; ch 129 stray half-line after Seraphine's answer removed; ch 130 steward asks "Who could do that?" (was Eden); ch 136 stray quote join split and contradictory "ring back by lunch" line removed; ch 144 duplicate Pell answer merged.
 - Left on purpose: prepass 5-word runs that name places ("the hall of lamps") and the "did not look at" pattern where it is a character's habit.
 - Honest limit: the reading was by eye, not a second independent reader.
+
+## polish pass chapters 131-140 (2026-11-30, same session, read in full)
+- Method as for 122-130: copy to drafts, read in full, hand edits, promote_draft; no scripted prose changes.
+- Long sentences (over 25 words) across 131-140: before 134, after 134. Chapters with 5-word runs flagged: before 10, after 10.
+- Sense breaks fixed: ch 133 MOTHER line contradicted itself (now: the space above stays empty); ch 132 "his hat" that was the Veil's hat, and the coat/hat in the yard; ch 134 Gorrath's reply out of place, and a doubled reason at the end; ch 135 recall was set for tomorrow dawn, which clashed with ch 136 (now Friday 9:00 in the Small Chamber); ch 136 "ring back by lunch" contradicted the next line and Okoru's pencil; ch 137 Merrow's hat both on his head and on the table (now left on the table); ch 139 Seraphine's shadow read as a second person; ch 140 Eden told Felix / told Lysette (now Lysette).
+- Left on purpose: place phrases like "the far side" when they describe a room; the Corentin house name (Lirenne) is still unverified against the canon note on Rowan's banner.
+- Honest limit: read by eye; not a second independent reader.

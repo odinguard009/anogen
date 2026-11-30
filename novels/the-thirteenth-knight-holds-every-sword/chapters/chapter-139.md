@@ -24,7 +24,7 @@ She was standing in the middle of the corridor, with her grey coat buttoned to t
 
 "Then I need to ask you something else," said Lysette. "And I need you to answer it in one word. Yes or no. I do not have time for anything more."
 
-At the far end of the corridor, the clerk at the records desk lifted his head.
+At the end of the corridor, the clerk at the records desk lifted his head.
 
 Eden saw it. He saw the clerk's pen stop above his paper, and the clerk's eyes come up over his spectacles, and the small, careful way the clerk leaned forward on his stool. The clerk was not listening to them. He was watching.
 
@@ -38,7 +38,7 @@ Eden put the books down on the window ledge. He did it slowly, so that the clerk
 
 "Ask it," he said.
 
-Lysette took a breath. She did not look at the clerk. She did not look at the doors. She looked at Eden's coat, at the grey circle pinned to the left side, over his heart, and then up at his face.
+Lysette took a breath. She did not glance at the clerk. She did not glance at the doors. She looked at Eden's coat, at the grey circle pinned to the left side, over his heart, and then up at his face.
 
 "The night my brother died," said Lysette, "were you on the Wall?"
 
@@ -144,7 +144,7 @@ Lysette did not come.
 
 Her desk, near the front by the window, stood empty. Her book was not on it. Her pencil was not on it. There was only the faint pale ring where a cup had once been set down and forgotten, and a line of grey dust along the edge of the wood that nobody had yet wiped away.
 
-Clara noticed too. She leaned across the aisle, very quietly, and whispered to Rowan, and Rowan turned his head.
+Clara noticed too. She leaned across the aisle, quietly, and whispered to Rowan, and Rowan turned his head.
 
 He did not say anything. He only looked at the empty desk for a while, and then at Eden, and then he turned back to the map. His shoulders were tight.
 
@@ -160,7 +160,7 @@ When the lesson ended, the others gathered their books and drifted out into the 
 
 He did not hear Seraphine come in. He only saw her, standing at the door, with her red notebook held against her coat and her face very pale.
 
-She did not look at him. She looked at the empty desk.
+She did not glance at him. She looked at the empty desk.
 
 Then she walked across the room, slowly, past the rickety chairs and the map of the river towns, and stopped beside the desk. She put one hand flat on the wood, in the faint ring where the cup had been, and held it there.
 
@@ -176,9 +176,7 @@ Seraphine turned round. Her eyes went to the door of the room, which stood half 
 
 Eden followed her gaze.
 
-Someone was standing in the corridor, just outside the door, with their back against the wall. It was not Lysette. It was too small, and too neat, and too still.
-
-It was Seraphine's own shadow, cast by the afternoon light, stretching across the floor. She was not standing there. But she had been standing there a moment ago, and she had left her hand, and her shadow, and a card.
+Her shadow stretched across the floor from the doorway, long and thin in the afternoon light. Seraphine stood very still beside it, in the corridor, with her back against the wall.
 
 Eden saw the card in her fingers. It was grey and blank, with no number in the corner. She held it out to him without a word.
 
@@ -186,13 +184,13 @@ Eden saw the card in her fingers. It was grey and blank, with no number in the c
 
 He turned it over.
 
-There was nothing written on it. Only a pale grey ring, faint as the mark of a cup on wood, and inside the ring, in very small letters, the word *tomorrow*.
+There was nothing written on it. Only a pale grey ring, faint as the mark of a cup on wood, and inside the ring, in small letters, the word *tomorrow*.
 
 She was already walking out of the room.
 
 Eden got up from his seat and followed her into the corridor, and stopped.
 
-Seraphine was waiting for him at the far end, beside the window, with her back to the light and her hands folded over her notebook. She did not come towards him. She only lifted her chin, very slightly, towards the door of the records office.
+Seraphine was waiting for him at the end of the corridor, beside the window, with her back to the light and her hands folded over her notebook. She did not come towards him. She only lifted her chin, a little, towards the door of the records office.
 
 It was shut. There was a clerk on the other side of it, writing.
 

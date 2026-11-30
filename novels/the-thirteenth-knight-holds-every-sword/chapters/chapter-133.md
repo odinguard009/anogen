@@ -40,7 +40,7 @@ Valerius watched her for a moment over the rim of his glass. He had seen her wri
 
 * * *
 
-Belozerov sat on the far side of the table, across from the Saravant bench.
+Belozerov sat on the other side of the table, across from the Saravant bench.
 
 He was a large man with a red face and a laugh that filled the hall from wall to wall. He had been drinking dark red wine since the soup. He had told three stories about horses, one about a bishop, and one about his own grandmother, who had once outwitted a tax collector from the river towns by pretending to be deaf for eleven years. Nobody had been sure whether to believe the grandmother story. Belozerov was sure of it.
 
@@ -66,7 +66,7 @@ The hall went quiet.
 
 It was not the sort of quiet that comes from shock. It was the quiet of people deciding, all at once, not to move. Somebody's knife scraped on a plate and then stopped. Somebody at the back cleared his throat and thought better of it.
 
-Valerius did not look at Lysette. He did not look at the side table, or the window, or the narrow book lying open in the light of the candle there. He looked at Belozerov instead, and he let his face stay mild and interested, the way it was when a man was about to make a fool of himself in public and deserved to be allowed to finish.
+Valerius did not look at Lysette. He did not glance at the side table, or the window, or the narrow book lying open in the light of the candle there. He looked at Belozerov instead, and he let his face stay mild and interested, the way it was when a man was about to make a fool of himself in public and deserved to be allowed to finish.
 
 "A Valkyrie," said Valerius. "Mothers. Boys. The lower city has a great appetite for family stories this winter."
 
@@ -110,7 +110,7 @@ Belozerov's face went darker red. But he laughed too, a deep rolling laugh that 
 
 The dinner went on. The goose came, and the wine, and then a dark cherry pudding that the Saravant table declared was an insult to the river towns. Valerius ate his share. He talked to the men on either side of him about grain tolls and the price of salt. He made three of them laugh and one of them nervous. He watched the door every time a servant came in.
 
-He did not look at the side table again, not directly.
+He did not glance at the side table again, not directly.
 
 But he saw Lysette's hand move.
 
@@ -140,7 +140,7 @@ It was not a name at all. It was one plain word, written in capitals.
 
 It was MOTHER.
 
-And above it, in the blank space, where the second word should have gone, she had written nothing at all.
+And the space above it, which had been blank a moment before, was still empty. She had written only the one word.
 
 Valerius picked up his glass again, and drank, and laughed at something Belozerov said without hearing a word of it.
 

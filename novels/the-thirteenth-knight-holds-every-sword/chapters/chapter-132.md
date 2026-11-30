@@ -6,7 +6,7 @@ Eden stood across the road, in the doorway of a shut bakery, and looked at them.
 
 There were perhaps forty people. Some were porters with baskets. Some were women with children on their hips. There was an old man selling roasted nuts from a tin, and a boy with a stack of news sheets under his arm, shouting the same headline over and over. Nobody was shouting the name now. The name had gone quiet since the morning, the way a fever goes quiet before it comes back.
 
-Pell stood at the edge of the crowd, near the bench. He had a loaf of bread under one arm and a grin on his face that did not reach his eyes.
+Pell stood on the rim of the crowd, near the bench. He had a loaf of bread under one arm and a grin on his face that did not reach his eyes.
 
 "Eden," he called, across the road. "You still owe me a loaf!"
 
@@ -162,7 +162,7 @@ But they had seen a boy in a dark coat walk into an alley. And they had seen the
 
 It was enough. It was always going to be enough.
 
-Eden turned away from the crowd and went back into the yard, to find his torn coat and the brown hat by the barrel, and to pick up the one thing he had left behind. It was his hat too. He had not noticed until now that the crowd had seen him wearing it.
+Eden turned away from the crowd and went back into the yard. His torn coat hung on the broken cart, where it had caught on a nail. The brown hat lay by the barrel. He left it there, because the crowd had already seen the hat, and a hat that had been seen was not worth carrying.
 
 Pell came down the alley a moment later, wiping his eyes with the back of his hand.
 
@@ -172,7 +172,7 @@ Pell came down the alley a moment later, wiping his eyes with the back of his ha
 
 "No," said Eden. "I would like you to keep it, and to buy me one, in the kitchen, on Wednesday."
 
-Pell laughed, wet and shaky, and put the loaf down on the cart beside the man in the grey coat. "You are a terrible friend," he said. "You are the worst friend in the lower city."
+Pell laughed, wet and shaky, and put the loaf down on the cart beside the man in the grey coat, who was still coughing. "You are a terrible friend," he said. "You are the worst friend in the lower city."
 
 "I know," said Eden.
 

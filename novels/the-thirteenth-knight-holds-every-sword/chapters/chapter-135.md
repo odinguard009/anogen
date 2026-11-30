@@ -8,7 +8,7 @@ It was brass, as the steward had said, heavy and plain, with a green stone set i
 
 "Sold," said Ysolde.
 
-She stood at the far end of the table with her hands behind her back. She had come down from her office without her ink-stained cuffs, and she looked more tired than she had the day before. She did not look at the seal for long.
+She stood at the other end of the table with her hands behind her back. She had come down from her office without her ink-stained cuffs, and she looked more tired than she had the day before. She did not look at the seal for long.
 
 "Sold," she said again. "That is the word the clerk used in his note. He said the seal was not stolen. He said it was sold, to a man who wanted it badly enough to pay for it in a bad river. That is a very precise little phrase, Eden. It means someone wrote a receipt, and the receipt was burned, and the man who burned it knew his trade."
 
@@ -160,7 +160,7 @@ The bell went at eleven. It was not the ordinary bell for the sitting. It was a 
 
 Clara came running down the corridor from the Seal office, with her list in one hand and her hair coming loose.
 
-"Recalled," she gasped. "The Concord. The sitting is called for tomorrow, at dawn, in the Hall of Lamps. An emergency sitting, by order of the Chancellor's office."
+"Recalled," she gasped. "The Concord. The council is called for Friday, at nine, in the Small Chamber. An emergency sitting, by order of the Chancellor's office."
 
 "Why?" asked Felix, clutching the notebook to his chest.
 

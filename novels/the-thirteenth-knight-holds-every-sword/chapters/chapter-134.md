@@ -54,7 +54,7 @@ Eden did not want to think about the Wall. He thought about it anyway, lying sti
 
 At breakfast in the kitchen, Gorrath was in a bad mood.
 
-He sat at the end of the long bench with a bowl of porridge in front of him and a spoon in one fist. He was an old man, thin and tough as old rope, with a face like a walnut and a pair of spectacles pushed up on his forehead. He had come to the academy from the Wall, Clara said, and had never once been told what to do by anyone since.
+He sat at the head of the long bench with a bowl of porridge in front of him and a spoon in one fist. He was an old man, thin and tough as old rope, with a face like a walnut and a pair of spectacles pushed up on his forehead. He had come to the academy from the Wall, Clara said, and had never once been told what to do by anyone since.
 
 "Fifty," he said loudly, to the room.
 
@@ -90,7 +90,7 @@ Gorrath squinted into the bowl, moved the spoon a little, and grunted. "One lump
 
 Gorrath watched him for a while. Then he said, to no one, "Fifty in the snow. And not one lump in the porridge that anyone can agree on." He shook his head, and took his spectacles off his forehead, and put them on the table, as if they had done something wrong.
 
-"There is nothing to go on," said Gorrath, and went back to his porridge. "I knew the count was off by one. I always know. It is the fifty that makes my teeth ache. It is far too round."
+"I knew the count was off by one," said Gorrath, and went back to his porridge. I always know. It is the fifty that makes my teeth ache. It is far too round."
 
 Clara, at the other end of the bench, let out a short, surprised laugh.
 
@@ -170,4 +170,4 @@ And somewhere, in the lower city or the marsh provinces or the Hall itself, fort
 
 "Because a man who keeps his seal sewn into his coat does not lose it on a river road," said Eden. "Someone else put it there, so that we would look at it. And so that we would not look at the place where the seal was taken from."
 
-"Because the seal in the coat was not the marsh man's," said Eden. "I think it was lent."
+"Then the seal in the coat was not the marsh man's," said Eden. "I think it was lent."

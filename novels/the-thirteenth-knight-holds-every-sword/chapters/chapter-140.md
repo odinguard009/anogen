@@ -16,7 +16,7 @@ He gave it to her in the yard, still wrapped in his napkin, with his breakfast b
 
 "Yes," said Lysette.
 
-Rowan nodded slowly. He did not ask anything else. He held out his napkin, with the last of the bread in it, and when she shook her head he folded it neatly and put it back in his pocket.
+Rowan nodded slowly. He did not ask anything else. He had learned, in the past month, when a question was not his to ask. He held out his napkin, with the last of the bread in it, and when she shook her head he folded it neatly and put it back in his pocket.
 
 "Bring it back in one hour," he said. "And do not let Eden count the ticks. He will go mad."
 
@@ -96,7 +96,7 @@ She did not write anything for a long time.
 
 The stopwatch ticked on. Four minutes, thirteen seconds. Fourteen. She turned it off and set it down, and sat looking at the paper, with the grey and white strips lying across the table like a broken map.
 
-She had known for weeks. She had known since the snow in the yard, when Eden had told Felix about the stair and the lantern and the place he had stood, without once looking at the grey circle on his own coat. She had known since the corridor, when he had said *yes*, and then said it again, and then been unable to say anything else.
+She had known for weeks. She had known since the yard, when Eden had told her about the stair and the lantern and the place he had stood, without once looking at the grey circle on his own coat. She had known since the corridor, when he had said *yes*, and then said it again, and then been unable to say anything else.
 
 She had not wanted to know. That was the truth. She had wanted him to be a boy from the academy, with a broken pen and a bad habit of counting the nails, and nothing more.
 
@@ -116,7 +116,7 @@ She could tell Rowan. She could tell Clara, who would make a list of it. She cou
 
 She did not do any of those things.
 
-She sat very still, and let the silence fill the room, the way it filled the cellar under the Hall of Lamps, and the north corridor, and the long quiet space between two words that had been spoken and not yet answered.
+She sat very still, and let the silence fill the room. It was the same silence that filled the cellar under the Hall of Lamps, and the north corridor, and the long quiet space between two words that had been spoken and not yet answered.
 
 * * *
 

@@ -32,7 +32,7 @@ Then she took her hand away, and the cup was not there.
 
 It was not on the table. It was not on the floor. It had not rolled under the curtains. For a moment Eden could not find it at all.
 
-Then he looked at the second cup, the one at the far end of the row, and saw that it had changed. It had the same chip on the rim, and the same clay colour, and the same faint crack down the side. It was in the same place.
+Then he looked at the second cup, the one at the other end of the row, and saw that it had changed. It had the same chip on the rim, and the same clay colour, and the same faint crack down the side. It was in the same place.
 
 It was not the same cup.
 
@@ -74,7 +74,7 @@ Eden saw it. He did not look away.
 
 He counted the cups as well. There were five on the table, and he could not tell by sight which was the one she had first put down. That bothered him more than he expected. He had counted the lamps and the locks and the nails, and every one of them had stayed where it was put. A cup should have been the easiest thing in the room to keep still.
 
-Seraphine picked up a second cup, and turned it, and put it down again. She did not look at Eden. She looked at Felix, and Felix looked back at her with the cup still in his hand, and for a moment the room was quiet except for the ticking of the clock on the wall.
+Seraphine picked up a second cup, and turned it, and put it down again. She did not glance at Eden. She looked at Felix, and Felix looked back at her with the cup still in his hand, and for a moment the room was quiet except for the ticking of the clock on the wall.
 
 "Again," said Seraphine.
 
@@ -122,7 +122,7 @@ He had heard the noise from the yard, he said. He had heard the steward shouting
 
 "Then I will eat the tricks," said Okoru, and sat down at the table, and began to eat the sugared bread.
 
-Seraphine looked at him. Then, without warning, she reached out and swapped the cup in front of him with the cup at the far end of the row. It happened so quickly that Eden almost missed it. One hand. A small curve of the wrist. Four breaths.
+Seraphine looked at him. Then, without warning, she reached out and swapped the cup in front of him with the cup at the other end of the row. It happened so quickly that Eden almost missed it. One hand. A small curve of the wrist. Four breaths.
 
 Okoru reached for his cup, picked it up, and drank.
 
@@ -148,7 +148,7 @@ He picked up the cup again, sighed deeply, and drank the rest of it, slowly, to 
 
 * * *
 
-When Okoru had gone to look for the steward's pencil, and Clara had gone to find the Seal woman to tell her about the ring, the room was quiet again. The curtains moved in a draught from the window. The cups stood in a row at the end of the table, some clay and some brown, and nobody could say for certain which was which.
+When Okoru had gone to look for a clean spoon, and Clara had gone to find the Seal woman to tell her about the ring, the room was quiet again. The curtains moved in a draught from the window. The cups stood in a row at the end of the table, some clay and some brown, and nobody could say for certain which was which.
 
 Eden watched the two of them from the window. The steward's pencil was still in Clara's hand, and the sun had come out thin and pale over the yard, and for a short while the academy looked like any other place where people drank tea and argued about cups.
 

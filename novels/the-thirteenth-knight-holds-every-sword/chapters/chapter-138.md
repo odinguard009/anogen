@@ -74,7 +74,7 @@ Then she took out her small brass magnifying glass, the one she used for the mar
 
 The tail of the loop was the same.
 
-It was the same curl, at the same angle, with the same small hook at the end, where the hand had lifted off the page. She had seen it before. She had seen it on the leather bridle, at the bottom of the river steps, in the spring, where a courier had dropped it in a hurry and the mark had been stamped into the leather with the hand that held the reins.
+It was the same curl, at the same angle, with the same small hook at the end, where the hand had lifted off the page. She had seen it before. She had seen it on the leather bridle, at the bottom of the river steps, in the spring, where a courier had dropped it in a hurry. The mark had been pressed into the leather by the hand that held the reins.
 
 She had written that down, too. She had crossed it out, too.
 

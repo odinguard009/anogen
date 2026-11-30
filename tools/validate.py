@@ -128,6 +128,10 @@ def check(lo, hi):
         add(level, where, msg)
     for level, where, msg in outline_comedy_warnings(lo, hi):
         add(level, where, msg)
+    import romance_check
+    _rb, _rf = romance_check.check(lo, hi)
+    for level, where, msg in _rf:
+        add(level, where, msg)
     known = canon_tokens()
     seen = Counter()
     for n, raw in texts.items():

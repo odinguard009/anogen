@@ -1,46 +1,46 @@
 # Chapter 44: The Grey Hall
 
-That night Eden dreamed of the grey hall, and this time the Dragon was awake.
+That night Eden dreamed of the grey hall, and this time the Landlord was awake.
 
-The hall was as he remembered it. The floor was black stone, polished smooth. The high walls ran up into a dark that had no roof. The black board stood at one end, with its chalk marks, and the Tutor was not there. Only the Dragon sat in the middle of the floor, coiled, with its long grey head resting on its forelegs.
+The hall was as he remembered it. The floor was black stone, polished smooth. The high walls ran up into a dark that had no roof. The black board stood at one end, with its chalk marks, and the Tutor was not there. Only the Landlord sat in the middle of the floor. It was a vast, warm weight, filling the centre of the room like a banked fire.
 
 Its eyes were open. They were pale, like the eyes of the grafted man in the tunnel.
 
-"You came down the stair," said the Dragon. Its voice was not loud. It did not need to be. "Forty-one steps. Good. Most people count the wrong number."
+"You came down the stair," said the Landlord. Its voice was not loud. It did not need to be. "Forty-one steps. Good. Most people count the wrong number."
 
 Eden said nothing. He stood at the edge of the floor, where the stone was cold under his boots.
 
-"Come here," said the Dragon. "I have something to teach you, and I do not have long."
+"Come here," said the Landlord. "I have something to teach you, and I do not have long."
 
-Eden walked across the hall. The floor was wide. It took a long time to reach the middle, and the Dragon watched him the whole way, without moving its head.
+Eden walked across the hall. The floor was wide. It took a long time to reach the middle, and the Landlord watched him the whole way, without moving at all.
 
-On the stone beside its forelegs lay a shield.
+On the stone beside the warm weight lay a shield.
 
 It was round. It was dark grey, the colour of old iron, and it had a plain grip on the back. Its rim was thick and dented, and across the front, from one side to the other, ran a line of fine gold thread. The thread had been sewn in with great care. Each stitch was small and even and tight.
 
-"Thessa," said the Dragon. "It is the round one. You will need it on the bad days."
+"Thessa," said the Landlord. "It is the round one. You will need it on the bad days."
 
 Eden looked at the gold thread.
 
 "Who mended it?" he asked.
 
-The Dragon did not answer at once. Its pale eyes moved from the shield to his face, and stayed there.
+The Landlord did not answer at once. Its pale eyes moved from the shield to his face, and stayed there.
 
-"I will not tell you whose hand it was," said the Dragon at last. "Not tonight. You would not believe the name, and you would not like it if you did."
+"I will not tell you whose hand it was," said the Landlord at last. "Not tonight. You would not believe the name, and you would not like it if you did."
 
 "Is it someone I know?"
 
-"Yes," said the Dragon quietly. "Pick it up."
+"Yes," said the Landlord quietly. "Pick it up."
 
 Eden knelt, and put his hand on the grip. The iron was cold. But under the cold, very faint, he felt something warm move, like a pulse under a sleeping cat's fur. The gold thread shifted under his fingertips.
 
-"Hold it," said the Dragon. "Do not raise it. Only hold it. It will remember you, or it will not."
+"Hold it," said the Landlord. "Do not raise it. Only hold it. It will remember you, or it will not."
 
 He held it.
 
-The thread went warm. Then it went hot, a line of gold fire across the iron, and the hall lit up with it, and the Dragon's eyes went wide and bright. For one breath, Eden saw the walls clearly: old carvings on them, of shields and hands and bells, all of them broken, all of them mended with the same fine gold thread.
+The thread went warm. Then it went hot, a line of gold fire across the iron, and the hall lit up with it, and the Landlord's eyes went wide and bright. For one breath, Eden saw the walls clearly: old carvings on them, of shields and hands and bells, all of them broken, all of them mended with the same fine gold thread.
 
-Then the light went out. The shield was only cold iron in his hands, and the Dragon was lying down again with its head on its forelegs.
+Then the light went out. The shield was only cold iron in his hands, and the Landlord had settled back into the dark, its warmth slow and heavy.
 
 "Good," it said, quietly. "Now wake up. Your friends are waiting, and the floor is warm."
 

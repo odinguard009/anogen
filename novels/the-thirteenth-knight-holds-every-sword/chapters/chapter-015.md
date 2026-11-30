@@ -162,7 +162,7 @@ She handed it back.
 
 That night, Eden lay on his bed in the dormitory with the window open an inch, and listened to the bells of the old city ring the hours.
 
-At midnight the Dragon began to complain.
+At midnight the Landlord began to complain.
 
 It was the same as always. The Landlord's voice was deep and bored and cross, rolling through the dream like distant thunder. It complained about the draught. It complained about the noise of the Tutor's chalk on the board. It complained that the roof was leaking, and that the rent had gone up, and that nobody ever paid on time.
 
@@ -172,7 +172,7 @@ The silence was sudden and total. The grey hall in Eden's dream went very still.
 
 Eden stood in the middle of the hall. He could feel something enormous turning its head toward him, slowly, in the dark beyond the door with the silver hairpin in its keyhole.
 
-"I promised someone," said the Dragon at last.
+"I promised someone," said the Landlord at last.
 
 Its voice was quiet now, almost gentle, and it did not sound like a landlord at all.
 
@@ -184,6 +184,6 @@ When Eden woke, it was almost dawn. The window was still open an inch. The old c
 
 He lay still. He could hear the first carts going down to the river, and a gull crying on the chimney.
 
-He lay still for a long time and tried to remember who the Dragon had promised.
+He lay still for a long time and tried to remember who the Landlord had promised.
 
 He could not remember. But he found that he was thinking, very clearly, of a girl with grey gloves too big for her hands, and of a pass card with two names on the back of it, and of a small hand reaching out, palm up, waiting.

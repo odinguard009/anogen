@@ -10,7 +10,7 @@
 - The Rooftop Garden Club: grows from one member to a ridiculous club (Felix, Seraphine, later Ishani) arguing over tomatoes.
 - Seraphine's mission to make Felix laugh; Felix's literal answers.
 - Ishani's dream pranks on Valerius; his formal complaints and memos.
-- Dragon vs Tutor bickering through Eden; Gorrath's thirteen voices; Form 13-B; Brandmeier's terror; Han's grandfather jokes; Kirana's sailor bluntness; the cooking club's explosions.
+- Landlord vs Tutor bickering through Eden (the Landlord is only a voice on the page until ch 199); Gorrath's thirteen voices; Form 13-B; Brandmeier's terror; Han's grandfather jokes; Kirana's sailor bluntness; the cooking club's explosions.
 
 ## Planned light chapters (examples; fill the rest by rhythm)
 - Arc 1: 7, 14 (attendance raid), 19 (cooking club), 28 (Silverfell weekend), 35 (Wall rations), 42.

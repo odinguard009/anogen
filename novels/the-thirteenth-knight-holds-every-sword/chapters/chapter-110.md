@@ -2,19 +2,19 @@
 
 The dream came on the first night, in the room over the stables. Outside, the funicular cable hummed up the hill.
 
-Eden knew it before he opened his eyes. The floor was cold under his bare feet. The walls ran up into a dark that had no roof. There was no window and no door. There was no lamp. But he could see the black board at one end, with its chalk marks. He could see the long grey shape of the Dragon, coiled in the middle of the floor, with its head on its forelegs.
+Eden knew it before he opened his eyes. The floor was cold under his bare feet. The walls ran up into a dark that had no roof. There was no window and no door. There was no lamp. But he could see the black board at one end, with its chalk marks. He could see the vast, warm weight of the Landlord, settled in the middle of the floor.
 
 Its eyes were shut.
 
-"You came down the stair," said the Dragon, without opening them. "Forty-one steps. You counted them again. Good."
+"You came down the stair," said the Landlord, without opening them. "Forty-one steps. You counted them again. Good."
 
 "I did not come down any stair."
 
-"No," said the Dragon. "You never do. You are always standing in the middle of the floor, and I am always telling you where you are." It opened one pale eye. "Sit down, boy. The floor is cold, and you will need your strength."
+"No," said the Landlord. "You never do. You are always standing in the middle of the floor, and I am always telling you where you are." It opened one pale eye. "Sit down, boy. The floor is cold, and you will need your strength."
 
 Eden did not sit.
 
-He looked past the Dragon's tail, to the far wall. A figure stood there, still, in the shadow of the old carvings. He could see the red of a shawl. He could see the glint of a silver comb.
+He looked past the Landlord's bulk, to the far wall. A figure stood there, still, in the shadow of the old carvings. He could see the red of a shawl. He could see the glint of a silver comb.
 
 Ishani walked out into the light.
 
@@ -30,7 +30,7 @@ She stopped a few paces from him.
 
 "Why are you here?"
 
-"Because I was sent," said Ishani. "And because I am tired of being sent to sit beside men who will not look at me. I wanted to see the boy who counts. The one who was given a shield in a grey hall and told to hold it up." She glanced past him, toward the Dragon. "And I wanted to ask you one question, before the Dragon wakes up enough to answer it for you."
+"Because I was sent," said Ishani. "And because I am tired of being sent to sit beside men who will not look at me. I wanted to see the boy who counts. The one who was given a shield in a grey hall and told to hold it up." She glanced past him, toward the Landlord. "And I wanted to ask you one question, before the Landlord wakes up enough to answer it for you."
 
 "Ask."
 
@@ -54,9 +54,9 @@ It was warm.
 
 He could feel it under his fingers, faint and steady, like the pulse in a sleeping hand. He thought of the cold line under the stones of the old hall, running down toward the water. He thought of a grey hand on a black cuff, and a cup of tea, and an old man's whisper: *the one who holds the other end*.
 
-"Ask the Dragon," said Ishani.
+"Ask the Landlord," said Ishani.
 
-The Dragon's great grey head lifted from its forelegs.
+The warm weight in the middle of the floor stirred.
 
 It did not speak at once. It turned its pale eyes toward Eden, slowly. Then it looked toward the far wall. The carvings there showed shields and hands and bells. Every one was broken and mended with the same thin gold line.
 
@@ -68,15 +68,15 @@ Ishani made a small sound. It was quiet, like a breath held too long.
 
 "That is not my name," she said.
 
-"No," said the Dragon. "It is not."
+"No," said the Landlord. "It is not."
 
-Then its head sank back down onto its forelegs. It did not lift it again.
+Then the weight settled back into the stone. It did not stir again.
 
 * * *
 
 Eden woke with a name in his mouth.
 
-He did not say it aloud. He did not even think it clearly. It was only there, on his tongue, like the taste of cold water after a long dream. It had three syllables. It was not Ishani. It was a name the Dragon had never once been able to say without stopping.
+He did not say it aloud. He did not even think it clearly. It was only there, on his tongue, like the taste of cold water after a long dream. It had three syllables. It was not Ishani. It was a name the Landlord had never once been able to say without stopping.
 
 He did not say it. He did not even want to.
 
@@ -88,13 +88,13 @@ But he could feel the warmth of the gold thread, faint and far away, like a ligh
 
 The next morning, Okoru found him in the drill yard at dawn. Eden was going through the stances in the cold, with his wooden sword.
 
-"You look like a man who has been talking to a lizard," said the old man.
+"You look like a man who has been arguing with his landlord," said the old man.
 
-"It was not a lizard."
+"It was not a landlord."
 
 "Then it was a worse thing." Okoru leaned on his stick and watched Eden's feet. "Your guard is slipping on the left. Lift the elbow. What did you dream?"
 
-"A shield," said Eden. He lifted the elbow. "And a Dragon. And a woman from the south."
+"A shield," said Eden. He lifted the elbow. "And the Landlord. And a woman from the south."
 
 Okoru was silent for a while.
 
@@ -132,7 +132,7 @@ She sat down beside him without asking.
 
 "Of what?"
 
-He thought of the grey floor, and the black board, and the Dragon's pale eyes. He thought of a shield, and the gold thread warm under his fingers.
+He thought of the grey floor, and the black board, and the Landlord's pale eyes. He thought of a shield, and the gold thread warm under his fingers.
 
 "A shield," he said. "And a woman in a red shawl."
 
@@ -182,4 +182,4 @@ And he kept the name he had not said aloud.
 
 *Liora.*
 
-He did not look toward the river door, or the woman in red. He only held the name, quietly, the way the Dragon had held its silence.
+He did not look toward the river door, or the woman in red. He only held the name, quietly, the way the Landlord had held its silence.

@@ -36,7 +36,7 @@ Ch 108 | date: Fri 22 Oct PR 113 | goal: Rowan is tempted | conflict: the man in
 
 Ch 109 | date: Wed 27 to Fri 29 Oct PR 113 | goal: guard duty at the first sitting | conflict: thirteen nations at one table; Eden stands at the back | payoff: he counts delegates and exits and keeps both numbers | hook: Ishani looks at him as if she has seen him before | htype: reveal | pov: eden | type: calm | comedy: The first sitting's bell rings on its own, and the Duke's napkin looks like a bib.
 
-Ch 110 | date: Mon 1 to Fri 5 Nov PR 113 | goal: the dream visitor | conflict: Ishani drifts into the war dream and asks who mended the shield | payoff: he wakes with a name he did not say aloud | hook: the Dragon says one sentence about a girl from the south | htype: question | pov: eden | type: emotional | comedy: The dream visitor asks Eden if he is hungry, and the Dragon complains about the rent again.
+Ch 110 | date: Mon 1 to Fri 5 Nov PR 113 | goal: the dream visitor | conflict: Ishani drifts into the war dream and asks who mended the shield | payoff: he wakes with a name he did not say aloud | hook: the Landlord says one sentence about a girl from the south | htype: question | pov: eden | type: emotional | comedy: The dream visitor asks Eden if he is hungry, and the Dragon complains about the rent again.
 
 Ch 111 | date: Mon 8 to Tue 9 Nov PR 113 | goal: poison and counterpoison | conflict: a second delegate is sick; Theodora demands to test every cup | payoff: Eden reads the cup marks without touching a cup | hook: the physician writes grey and crosses it out | htype: reveal | pov: eden | type: mystery | comedy: The second delegate is sick and the cups are checked twice, and Felix counts them out loud for fun.
 

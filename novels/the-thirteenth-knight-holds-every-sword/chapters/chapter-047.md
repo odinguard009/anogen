@@ -46,7 +46,7 @@ He had come from the south, along the wall, and he had stopped there because the
 
 Eden had not seen the shield before. It was round and dark grey, the colour of old iron. Across its face ran a thin line of gold thread, mended with great care.
 
-It was **[Thessa]**. Eden knew it at once. He had held it in the grey hall, in the dream, and the Dragon had said it would be needed on the bad days.
+It was **[Thessa]**. Eden knew it at once. He had held it in the grey hall, in the dream, and the Landlord had said it would be needed on the bad days.
 
 It had been in the camp armory since before the Wall. Okoru had said so. Eden had gone looking for it that morning, in the hour before the fire, and he had not told anyone why.
 

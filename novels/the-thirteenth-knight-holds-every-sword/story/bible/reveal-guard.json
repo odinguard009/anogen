@@ -140,6 +140,34 @@
         "(?=.*\\bFelix\\b)(?=.*\\bSeraphine\\b).*(I love you|in love with you|I have loved you)"
       ],
       "grandfathered": []
+    },
+    {
+      "id": "dragon_word",
+      "secret": "The dream guardian is a dragon (the word itself; rumour from ch 200)",
+      "first_allowed": 200,
+      "patterns": [
+        "\\bdragons?\\b"
+      ],
+      "grandfathered": []
+    },
+    {
+      "id": "sepiroth_name",
+      "secret": "The dream guardian is named Sepiroth",
+      "first_allowed": 380,
+      "patterns": [
+        "\\bSepiroth\\b"
+      ],
+      "grandfathered": []
+    },
+    {
+      "id": "sepiroth_sovereign",
+      "secret": "Sepiroth is a Sovereign of Keeping (the dream guardian's true rank)",
+      "first_allowed": 425,
+      "patterns": [
+        "Sovereign of Keeping",
+        "Sovereign Sepiroth"
+      ],
+      "grandfathered": []
     }
   ]
 }

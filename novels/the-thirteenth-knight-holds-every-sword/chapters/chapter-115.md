@@ -8,7 +8,7 @@ Then the room went thin and grey around him. It was like paper held up to a lamp
 
 It was wide and flat and empty.
 
-The sky was the colour of ash. Far off, a line of dark hills lay under a low red glow. The wind came across the grass in long cold pulses. It smelled of smoke and wet iron. Eden knew this place. He had been here before, in the grey hall, when the Dragon made him walk to the edge of the floor and look down.
+The sky was the colour of ash. Far off, a line of dark hills lay under a low red glow. The wind came across the grass in long cold pulses. It smelled of smoke and wet iron. Eden knew this place. He had been here before, in the grey hall, when the Landlord made him walk to the edge of the floor and look down.
 
 There were no men on the field.
 
@@ -56,7 +56,7 @@ It did not drop. It stopped all at once, the way a sound stops when a door is sh
 
 Ishani's hand stayed on his chest.
 
-"Liora," she said again, quietly. "A woman who worked metal. She had a laugh like a river in spring. She sewed a shield for a boy who was afraid of the dark. She told him the thread was drawn from her own hair. Then he would never be afraid to hold it up." Her voice was steady. But her fingers had begun to tremble, very slightly, against the wool of his coat. "She told the Dragon she would finish it before the grey came up the road. And she did."
+"Liora," she said again, quietly. "A woman who worked metal. She had a laugh like a river in spring. She sewed a shield for a boy who was afraid of the dark. She told him the thread was drawn from her own hair. Then he would never be afraid to hold it up." Her voice was steady. But her fingers had begun to tremble, very slightly, against the wool of his coat. "She told the Landlord she would finish it before the grey came up the road. And she did."
 
 "She is dead," said Eden.
 

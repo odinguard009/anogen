@@ -172,7 +172,7 @@ That night Eden dreamed of the grey hall again.
 
 The Tutor was there at the black board, as always. He did not turn round. He wrote a number, rubbed it out with his sleeve, and wrote it again.
 
-Behind him, the Dragon was silent. The draught in the corners was very still.
+Behind him, the Landlord was silent. The draught in the corners was very still.
 
 "I once set a test for a king," said the Tutor, quietly. His voice was dry and tired, and it had the sound of a man who had lost a game he should have won. "He failed it. He thought the answer was a crown. It was not."
 

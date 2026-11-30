@@ -3,6 +3,7 @@
 20. Eden is not the Emperor reborn: the Emperor gave his whole essence to keep him alive and is ending inside him | plants: 2 (Tutor never says "you are me"), 111, 230, 300 | readers and Nihl assume reincarnation | ch 340
 21. The Tutor's only wish is for Eden to live as Eden | plants: 30 (flinch at "regret"), 220, 333 | Nihl claims the Tutor will take the body | ch 400
 22. The Dragon is Sepiroth, a creator Sovereign, guarding Eden by promise to Liora; the Bell's faint fourth tone (ch 3) was its voice | plants: 3, 15 ("I promised someone"), 200, 380 | a great beast bound to the Vault | ch 425
+    ON PAGE RULE (2026-11-30): until ch 199 the guardian is only 'the Landlord' (voice, warmth, weight); the word dragon first as a rumour at ch 200; the name Sepiroth at ch 380; Sovereign at ch 425 (reveal-ladder.md).
 23. Ten Sovereigns exist, sealed in mortal hosts by the Binding of Thrones; Han and Kirana carry gods | plants: 2 (ten squares per board side), 125 (Han: "you carry something old too"), 260, 370 | world-class Tenets | ch 430
 24. Kaurveth, the "monster king", is the tenth Sovereign (Want) | plants: 50 ("hunger is a god"), 290, 400 | a giant Hushborn | ch 440
 25. Vehra gave the Iron King the Rite through Volkhovar's oracle line | plants: 170 (Rite in Volkhovar script), 300, 360 | the Iron King's scholars found it | ch 455

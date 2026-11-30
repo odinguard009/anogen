@@ -17,6 +17,7 @@ Full ladder with plants and misdirection: twists-1.md, twists-2.md. Near-term se
 - King's kill-order | known by: king, Ysolde | reveal planned: ch 214
 - The Void Host sleeps in Eden | known by: king, Duke (suspect) | reveal planned: ch 290
 - Eden is not the Emperor; the Emperor gave himself | known by: the Tutor | reveal planned: ch 340
+- The dream guardian: on the page it is only 'the Landlord' (a voice, warmth, weight in the dark) until ch 199; the word dragon first appears as a rumour at ch 200; the name Sepiroth at ch 380; the Sovereign reveal at ch 425 (reveal-ladder.md, dream guardian rungs). True identity stays Sepiroth, Dragon of Heaven's Vault (gods.md).
 - Gods and hosts (gods-hosts.md): Sepiroth 425, Binding of Thrones 430, Kaurveth 440, Rite 455, Rowan 470, Clara 480, Ishani 505, Dragomira 530, Valerius 545, Kell 560, Lysette 580 | known by: Dragon, Tutor, each host partly | reveal planned: ch 425-580
 - The planet is alive: Aiwa, mother of all (and the registry) | known by: nobody (Dragon, Tutor suspect) | reveal planned: ch 770 (mother.md)
 

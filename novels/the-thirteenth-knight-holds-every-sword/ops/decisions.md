@@ -164,3 +164,11 @@
 - Debts paid in text: second car (ch 135), badge turned inward (ch 137), Garth's receipt and the courier (ch 138), bridle courier taken (ch 150), Han's question asked and answered (ch 150). Unpaid threads re-dued to ch 151-200 (owner may prune).
 - OPEN, owner decision: reveal ladder says Merrow is the Regent from ch 150 (reveal-guard.json, bare pattern \bRegent\b), but outline ch 145-149 names the Regent and ch 149 reads Merrow's name as Regent. validate reports ERRORs for ch 144-149 until one of these is ordered: (A) keep ch 150 and reword ch 144-149; (B) move first_allowed to 149 and narrow the pattern to Merrow + Regent in one paragraph.
 - Chapter 133: the MOTHER line no longer contains the reveal words Liora/Valkyrie (reveal ladder for liora_vault at 175).
+
+## 2026-11-30 - owner order: hide the dream guardian's dragon nature until the reveal ladder allows it
+- On the page the dream guardian is only 'the Landlord' (voice, warmth, weight in the dark) until ch 199. The word dragon first appears as a rumour at ch 200; the name Sepiroth at ch 380; the Sovereign reveal at ch 425 (reveal-ladder.md 'Dream guardian rungs'). True identity unchanged (gods.md, powers.md, twists-2 #22).
+- reveal-guard.json: entries dragon_word (200), sepiroth_name (380), sepiroth_sovereign (425).
+- Revised through promote_draft: ch 2, 15, 29, 44, 47, 110, 115 (dragon words and body words removed from the dream scenes; ch 110 Okoru's 'lizard' line became 'landlord').
+- Docs updated: arc-1 and arc-3 outline lines, pacing.md, comedy.md, secrets.md, twists-2.md, summaries for ch 15, 44, 110; ctx-cache.json deleted (it held the old secret text); rewrite cards for 2, 15, 44, 110 regenerated.
+- NOT done: the arc 1 EPUB and the 1-100 EPUB in out/ and the GitHub release still contain the old text; rebuild and re-upload needed.
+- Genre window warnings now listed by genre_check: ch 131-140 has no action cue; ch 122 has a horror cue in dialogue (both from the arc 3 rewrite, not from this change).

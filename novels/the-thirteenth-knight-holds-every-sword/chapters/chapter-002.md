@@ -8,9 +8,9 @@ Eden was in the long grey hall again. The Tutor stood at a black board with a pi
 
 Eden did not know what he was supposed to do again. He looked down. His hands were empty. He looked up, and the board was blank.
 
-Behind him a voice began to complain. It was a deep voice, bored and rich. The Dragon. The Dragon complained about everything. The noise. The cold. The rent.
+Behind him a voice began to complain. It was a deep voice, bored and rich. The Landlord. The Landlord complained about everything. The noise. The cold. The rent.
 
-"You are making my roof shake," the Dragon said. "Some of us are trying to sleep."
+"You are making my roof shake," the Landlord said. "Some of us are trying to sleep."
 
 "Sleep is not a thing you do here," the Tutor said, without turning round.
 

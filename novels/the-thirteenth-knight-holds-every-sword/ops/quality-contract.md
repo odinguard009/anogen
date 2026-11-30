@@ -5,5 +5,5 @@ Style source: `story/style/style-pack.md`. Process: `ops/writing-rules.md`.
 - Word count 2000-2500. Sentences are never cut in the middle. No stray words at sentence starts. No paragraph over 120 words. Dialogue present.
 - Plain word map and **[Name]** labels follow the style pack and `story/style/capitalization.md`.
 - No EPUB or release with a failing chapter; arc EPUB only when the arc is complete (build gate).
-- Milestones are checked by `tools/milestone_check.py` (locked; changes need the owner).
+- Milestones and reveals: `tools/reveal_guard.py` (reveal-guard.json) and `tools/romance_check.py`. `tools/milestone_check.py` was archived 2026-11-30 by owner order (stale rules: confession before 500, 'breast' matched breastplate, armour labels).
 - Rules change only on the owner's explicit order; log each change in `ops/decisions.md`.

@@ -19,5 +19,7 @@ jobs:
           python-version: '3.12'
       - name: Validate chapters
         run: python tools/validate.py
-      - name: Milestone check
-        run: python tools/milestone_check.py
+      - name: Reveal guard
+        run: python tools/reveal_guard.py
+      - name: Policy check
+        run: python tools/policy_check.py

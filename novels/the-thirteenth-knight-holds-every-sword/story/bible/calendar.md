@@ -29,10 +29,10 @@ PR = Pale Reckoning year (years since the Reckoning, PR 0). BR = years before it
 | 8 The Grey Sea | 351-400 | Apr to Dec PR 116 | | |
 | 9 Heaven Gate: The Vault | 401-425 | PR 117 | | entry 420; Dragon Sepiroth and mother truth 425 |
 | 10 Heaven Gate: The Trial | 426-450 | PR 117 | | trial 441-445; forgetting 420-445; confession 450 |
-| 11 The Skyspine | 451-500 | PR 118 | | |
+| 11 The Skyspine | 451-500 | PR 118 | | Lysette's confession 450 is in arc 10; Eden's confession and first kiss 500 |
 | 12 The Ten Thrones | 501-550 | PR 119 | | |
 | 13 The Pale | 551-600 | PR 120 | | proposal after 637 |
-| 14 Titanfall | 601-650 | PR 121 | | confession 637 |
+| 14 Titanfall | 601-650 | PR 121 | | engagement (lamaran) 637 |
 | 15 The Ledger of Souls | 651-700 | PR 122 | | |
 | 16 The Void Road | 701-750 | PR 123 | | |
 | 17 Eden | 751-800 | PR 124 | | |

@@ -129,3 +129,8 @@
 - PR = years since the Reckoning (PR 0): the year the Pale crossed onto human land and the king's council began the count. BR = years before it. The Breach (the Wound opens, the relics vanish) is BR 550, 500-600 years before PR 0, matching world.md and series.md.
 - Every PR 0 reference that meant the Breach was moved to BR 550 (timeline, gods, invaders, mana, powers, summoning-logic). Event years PR 1-112 are unchanged.
 - The story must explain PR. Not yet in chapter text (no chapter has the phrase). Plan: one plain line in ch 1 during the rewrite (noted in outline arc-1 Ch 1 line).
+
+## 2026-11-30 Romance: confessions at 450 and 500; engagement at 637 (owner answer)
+- Lysette confesses to Eden at ch 450 (outline arc 10). Eden confesses with his first kiss at ch 500 (outline arc 11).
+- Engagement (lamaran) at ch 637 (outline arc 14), after both confessions. The earlier 'full confession 637' is retired.
+- reveal-guard.json: the Eden-Lysette declaration guard now starts at 450. romance-pairs.json: 'kiss' and 'kissed' are no longer explicit words (a first kiss is allowed; the other explicit words stay banned).

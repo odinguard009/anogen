@@ -1,14 +1,14 @@
 # Romance (pure slow-burn; no sexual content; no ecchi; no harem)
 
 ## Three couples
-- Eden and Lysette (aching slow-burn; handkerchief): roof dance (26), rupture (141, outline), names (198), forgetting (420-445), unspoken moments (450, 500: no words of love; checked by reveal-guard), full confession (637, Arc 14), proposal (600), wedding (832, trimmed epilogue arc). Yearning throughout; pure feelings only.
+- Eden and Lysette (aching slow-burn; handkerchief): roof dance (26), rupture (141, outline), names (198), forgetting (420-445), confessions (Lysette 450; Eden and first kiss 500; checked by reveal-guard), engagement (637, Arc 14), proposal (600), wedding (832, trimmed epilogue arc). Yearning throughout; pure feelings only.
 - Valerius and Ishani (banter rivals; the lamp): meet (131, moved from 115; see romance-plan.md), clauses (520), dream war (550-585), wedding (830).
 - Felix and Seraphine (oblivious-earnest; "Eaten today?"): first laugh (147), lost at sea (382-397), confession (466), wedding (828).
 - Support: Rowan and Clara.
 
 ## Rules
 - Pure romance. No sexual content. No ecchi. No harem. Yearning early, climax later. Complications allowed.
-- Eden x Lysette: slow-burn + yearning; mutual confession only at >=75% total story (~ch 637). Before that: yearning, small moments, no declaration.
+- Eden x Lysette: slow-burn + yearning; confessions at 450 (Lysette) and 500 (Eden, first kiss); engagement (lamaran) at 637. Before 450: yearning, small moments, no declaration.
 - No lewd scenes or text. Romance is pure and genuine, not lust-driven.
 
 ## Graduation ball (Arc 4, ~ch 200)
@@ -21,10 +21,10 @@ RR1. Each pair has visible beats along its stage ladder (romance-plan.md). Gaps 
 RR2. Every outline window of ten lines names both members of each active pair (romance_check.py, WARNING).
 RR3. Directed crushes are checked by window, not forbidden: Seraphine -> Eden (ch 1-142), Lysette -> Rowan (ch 1-128), Felix -> Seraphine (ch 1-466), as romance-pairs.json "crushes". A tell outside its window is a WARNING.
 RR4. Milestones in romance-pairs.json are checked by chapter (Valerius-Ishani met by ch 131; Felix-Seraphine first laugh by ch 147).
-RR5. Confessions are per pair and need both names in the same paragraph (reveal-guard.json): Eden-Lysette not before ch 637; Felix-Seraphine not before ch 466. A declaration before its chapter is an ERROR.
+RR5. Confessions are per pair and need both names in the same paragraph (reveal-guard.json): Eden-Lysette not before ch 450 (Lysette) and 500 (Eden); Felix-Seraphine not before ch 466. A declaration before its chapter is an ERROR.
 RR6. No sexual content (romance_check.py explicit_words, ERROR).
 RR7. Eden's feelings are shown only through actions and objects (romance-plan.md section 4). The camera never enters his feeling. Others may say what they feel.
 RR8. A romance beat never sits inside a tense or grief scene (the Vault, the Wound, graft horror, the first sitting's Theodora question, Rowan's refusal). It goes before or after the key beat, as with comedy.
-RR9. Ordering: the proposal of Eden and Lysette comes after the confession (637). Decided by the owner 2026-11-30 (romance-plan.md).
+RR9. Ordering: the engagement (lamaran) of Eden and Lysette is at 637, after both confessions (450, 500). Decided by the owner 2026-11-30 (romance-plan.md).
 
 Status (2026-11-30): the plan is written; the checker is being made stage-aware; the chapters are NOT changed yet. The retrofit map is in romance-plan.md and waits for the owner's order.

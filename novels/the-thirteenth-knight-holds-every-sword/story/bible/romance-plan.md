@@ -33,7 +33,7 @@ Cause (powers.md): Liora's Keeping seal closes his feelings and that night's mem
 - E4 the name (110, 115): a name he does not say.
 - E5 rupture (141): asks if he killed her brother; he answers in one true line.
 - E6 crack (175; ball 198-200): "body data, not named feeling".
-- Confession (637). Proposal after 637 (romance-retrofit.md).
+- Confessions: Lysette at 450; Eden with his first kiss at 500 (owner decision 2026-11-30). Engagement (lamaran) at 637 (romance-retrofit.md).
 
 5. Valerius <-> Ishani (rivals, then partners)
 - V0 meet (131, moved from 115): she sits at the Saravant table; they spar over a memo.

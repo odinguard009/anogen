@@ -125,8 +125,8 @@
     },
     {
       "id": "romance_confession_eden_lysette",
-      "secret": "Eden and Lysette declare love (romance-plan.md 4: confession ch 637)",
-      "first_allowed": 637,
+      "secret": "Eden and Lysette declare love (Lysette at 450; Eden and first kiss at 500)",
+      "first_allowed": 450,
       "patterns": [
         "(?=.*\\bEden\\b)(?=.*\\bLysette\\b).*(I love you|in love with you|I have loved you)"
       ],

@@ -11,10 +11,10 @@ Hint, doubt, evidence, confirm, in order, with gaps; never early. Unbind never a
 
 ## Romance reveal rungs
 - Yearning throughout Arcs 1-12.
-- Confession: ch 637 (Arc 14 after the 2026-11-29 arc split, 75% total). (Moved from old 450/500.)
-- Proposal: ch 600 (keep; or adjust to after confession? Keep proposal at 600 as engagement hint, full confession at 637.)
+- Confessions: Lysette ch 450; Eden with first kiss ch 500 (owner decision 2026-11-30).
+- Engagement (lamaran): ch 637 (after both confessions).
 - Weddings: ch 828 (Felix/Seraphine), 830 (Valerius/Ishani), 832 (Eden/Lysette); epilogue ch 835. Epilogue arc trimmed 2026-11-29.
 
 ## Other reveals unchanged except where noted. Always plant 10+ ch ahead.
 
-NOTE (2026-11-30): the earlier proposal at ch 600 is retired. The proposal comes after the confession (637); romance-plan.md, Conflicts 1, was decided by the owner.
+NOTE (2026-11-30): the earlier proposal at ch 600 is retired. The engagement (lamaran) comes at 637, after both confessions (450, 500); romance-plan.md, Conflicts 1, was decided by the owner.

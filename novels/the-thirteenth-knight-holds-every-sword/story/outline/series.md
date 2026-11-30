@@ -13,7 +13,7 @@ On CHAPTER NUMBERS, `outline/arc-N.md` wins over the bible (bible/arcs-*.md, fir
 
 ## Revision anchors (still pinned)
 - Mother's death reveal: ch 425 (Arc 9, end of the new short arc). Hints only before.
-- Eden x Lysette confession: ch 637 (Arc 14). Engagement (lamaran) at 637 (owner decision 2026-11-30); the 600 proposal is retired.
+- Eden x Lysette: Lysette confesses at ch 450; Eden confesses with his first kiss at ch 500; engagement (lamaran) at 637 (owner decisions 2026-11-30). The 600 proposal is retired.
 - Graduation ball closes Arc 4 at ch 200.
 - Invasion age 500-600 years; scale 3x Earth; population 80% Earth.
 - Battle system: FFXIV-inspired jobs + mana + per-job gauge; spirit contracts; black armor for the 13 Knights and the Tutor; job names unique.
@@ -34,7 +34,7 @@ On CHAPTER NUMBERS, `outline/arc-N.md` wins over the bible (bible/arcs-*.md, fir
 | 11 | 451-500 | 50 | The Skyspine | dead continent, Wellspring, first green grass |
 | 12 | 501-550 | 50 | The Ten Thrones | gods in hosts; crusade ends |
 | 13 | 551-600 | 50 | The Pale | seven fronts; pole reached; proposal (after 637) |
-| 14 | 601-650 | 50 | Titanfall | retainer-led fronts; confession (637) |
+| 14 | 601-650 | 50 | Titanfall | retainer-led fronts; engagement (637) |
 | 15 | 651-700 | 50 | The Ledger of Souls | who owns a person; Ledger burned (700) |
 | 16 | 701-750 | 50 | The Void Road | the Emperor's court; road to the Throne |
 | 17 | 751-800 | 50 | Eden | finale; Wound closed; the Door given up |
@@ -53,7 +53,7 @@ Short arcs are deliberate, not filler: 25 chapters each for the two Heaven Gate 
 - Every arc ends with a Resolution and a Hook; threads fed every <=40 chapters (threads.md).
 
 ## Three couples (romance.md)
-- Eden and Lysette: roof dance (26), rupture (141), names (198), forgetting (420-445), confessions (450, 500), full confession (637), proposal (after 637), wedding (832).
+- Eden and Lysette: roof dance (26), rupture (141), names (198), forgetting (420-445), confessions (450 Lysette; 500 Eden with first kiss), engagement (637), wedding (832).
 - Valerius and Ishani: meet (131), clauses (520), dream war (550-585), wedding (830).
 - Felix and Seraphine: first laugh (147), lost at sea (382-397), confession (466), wedding (828).
 - Support: Rowan and Clara.

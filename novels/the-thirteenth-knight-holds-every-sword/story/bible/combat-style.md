@@ -79,7 +79,7 @@ Slow blink before he finishes. One tap on the ring at the lance end when he deci
 - Era: 1990s feel; invasion 500-600 years; scale 3x Earth; population 80% of Earth.
 - Battle system: FFXIV-inspired jobs + mana + per-job aura/gauge. See tech.md for armor/weapons per job. Job list uses proper unique names (Silent Assassin, Dragon Knight, etc.).
 - Spirit beasts: mechanical magical animals, called only when needed, never always present (spirits.md).
-- Mother truth delayed to ~ch 425; romance confession delayed to ~ch 637.
+- Mother truth delayed to ~ch 425; romance confessions at 450 (Lysette) and 500 (Eden, first kiss); engagement at 637.
 - The Void Knights (the Thirteen, Melchsee, the Tutor, the Ten Pillars and every Sleeping Legion soldier) wear black armor always, including in sleep and dreams. They are souls, not living people (void-knights.md). Armor labels are always written.
 - Power reconfigured: Year 5 = active knight level. See characters.md for job assignments.
 - Scale/population consistency required in all measurements.

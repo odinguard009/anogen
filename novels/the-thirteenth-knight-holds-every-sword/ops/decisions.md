@@ -134,3 +134,10 @@
 - Lysette confesses to Eden at ch 450 (outline arc 10). Eden confesses with his first kiss at ch 500 (outline arc 11).
 - Engagement (lamaran) at ch 637 (outline arc 14), after both confessions. The earlier 'full confession 637' is retired.
 - reveal-guard.json: the Eden-Lysette declaration guard now starts at 450. romance-pairs.json: 'kiss' and 'kissed' are no longer explicit words (a first kiss is allowed; the other explicit words stay banned).
+
+## 2026-11-30 Owner's rewrite order and the rule for revise or rewrite (locked setting 9)
+- Owner, verbatim (Indonesian): "Oke, merge dengan main github juga. Setelah itu putuskan untuk merivisi atau menulis kembali bab yang sudah ada. Pastikan kualitas terbaik. Kerjakan" and "Mungkin akan lebih romantis jija setelah adegan berciuman ada sedikit kata".
+- Earlier standing order (2026-11-30): "Jika sudah siap semua lanjut revisi semua bab dan rilis ulang ... Misal lebih baik jika menulis ulang semua bab maka tulis ulang semua bab."
+- Rule: a chapter is REWRITTEN in full when its rewrite card adds a new beat (a missing romance seed, a PR or Reckoning line, a genre gap, an audit flat passage). A chapter is REVISED in place when its card only asks for facts or a single line. Every rewrite or revision must pass tools/check_chapter.py --strict and tools/rewrite_diff.py N NEW OLD (no ERROR) before promotion.
+- Pilot (ch 1): the full draft was rejected by the advisor (it dropped the handkerchief payoff and made continuity errors). Ch 1 was REVISED in place instead: the PR explanation (past tense, close third), Lysette's glance at the stairs (romance L0 seed), and 'early November' (2 Nov is not the second week).
+- The kiss note: after the first kiss at ch 500, a few plain words between Eden and Lysette (owner note, 2026-11-30). Recorded in outline arc-11 block 496-500 and romance-plan.md E7.

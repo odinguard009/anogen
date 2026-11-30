@@ -1,6 +1,6 @@
 # Chapter 1: The Roof Garden
 
-> "Nobody looks up at a roof. That is why the wise sleep there." - Saying of the Hallowcrest groundskeepers
+> "Nobody looks up at a roof. That is why the wise sleep there." - Saying of the school groundskeepers
 
 Eden woke to a sound that was not part of his dream.
 
@@ -18,7 +18,7 @@ A girl sat on the stone edge of the garden, one step from his shoulder. She had 
 
 She did not know he was there. He could tell from the way she sat. A person who knew someone was close would have stopped by now.
 
-Far below, one tram bell rang on the street. The roof garden was green. It was the second week of November, and everything else in the city was brown.
+Far below, one tram bell rang on the street. The roof garden was green. It was early November, and everything else in the city was brown.
 
 Eden noticed that. He did not think about it.
 
@@ -124,7 +124,7 @@ She wrote something else in the black book. He did not try to read it. He though
 
 Below them the tram bell rang again. A boy shouted in the street. A cart wheel squeaked on wet stone.
 
-"Rowan did it," Lysette said. She was not talking to him, not exactly. She was looking at the grass. "He stood up at the Committee table this morning and set fire to his own lantern. A paper one. He did it to show the chairman how bright it was. The chairman was not impressed. The whole room smelled of burnt paper."
+"Rowan did it," Lysette said. She was not talking to him, not exactly. She was looking at the grass. "He stood up at the Discipline Committee table this morning and set fire to his own lantern. A paper one. He did it to show the chairman how bright it was. The chairman was not impressed. The whole room smelled of burnt paper."
 
 "Did it light?" Eden said.
 
@@ -133,6 +133,8 @@ She looked up.
 "The lantern," he said. "Did it light before it burned?"
 
 "It burned," she said. "That is what happened. It burned, and then he asked Clara to the Lantern Ball. In that order." Her voice shook once on the last word, then went steady again. "Rowan is kind. He thinks everyone is kind. He does not think about what other people hear."
+
+She glanced toward the stairs, as if he might come up them. Then she looked back at the grass.
 
 Eden said nothing. He did not know what to say to that. He waited, as he had learned to wait for other people to finish.
 
@@ -236,7 +238,9 @@ ROOF GARDEN CLOSED FOR PLANTING. KEEP OUT.
 
 He had walked past that sign for two terms. He had never once read it.
 
-From the edge of the roof he could see the Wall far to the south. It was a low grey line under the cloud, and beyond it the land was the colour of ash. Nobody needed to tell him what was out there. He had seen it in the dream.
+From the edge of the roof he could see the Wall far to the south. It was a low grey line under the cloud, and beyond it the land was the colour of ash.
+
+The school counted its years from the Reckoning. That was the year the grey Pale reached this land. This year is year 112 of that count. A child learned the number before the letters. Nobody in the city asked what it meant. Nobody needed to tell him what was out there. He had seen it in the dream.
 
 He looked at the grey line for a while. Then he went back to the flowers, because the wind was cold, and because it was still his roof.
 

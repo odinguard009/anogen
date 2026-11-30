@@ -29,3 +29,5 @@ Every chapter line in story/outline/arc-N.md has: date | goal | conflict | payof
 
 
 ROMANCE (owner order 2026-11-30, permanent): every outline block (arcs 4-18) and every chapter line carries one romance stage per active pair, taken from story/bible/romance-plan.md (for example `romance: E3 Eden-Lysette, scarf`). Use the stage ladder; never invent a new pair without the owner's order. Run `python3 tools/romance_check.py` after each arc outline is written.
+
+GENRES (owner decision 2026-11-30, binding): every arc outline must keep all eight genres in each window of ten chapters (story/bible/genres.md, genre-guard.json). Each outline line names its lead genre in `type:`. Horror is written only for battle and ambience.

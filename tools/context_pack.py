@@ -296,6 +296,8 @@ def build(chapter=None, extra=(), peek=False, part="full", no_tail=False, increm
         add("Secrets", sec if len(sec) <= 2500 else "[older entries omitted]\n" + sec[-2500:], 2600, diffable=True)
         rp = read(STORY / "bible" / "romance-plan.md").strip()
         add("Romance plan (owner order 2026-11-30; stages per pair; the chapter outline line wins on the beat)", rp, 6000, diffable=True)
+        gn = read(STORY / "bible" / "genres.md").strip()
+        add("Genres (owner decision 2026-11-30; binding)", gn, 3400, diffable=True)
     if want_s:
         add("Characters", read(STORY / "bible" / "characters.md"), 5200)
     if want_d:

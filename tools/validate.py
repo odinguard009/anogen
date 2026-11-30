@@ -132,6 +132,10 @@ def check(lo, hi):
     _rb, _rf = romance_check.check(lo, hi)
     for level, where, msg in _rf:
         add(level, where, msg)
+    import genre_check
+    _gr, _gf = genre_check.check(lo, hi)
+    for level, where, msg in _gf:
+        add(level, where, msg)
     known = canon_tokens()
     seen = Counter()
     for n, raw in texts.items():

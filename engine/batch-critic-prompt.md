@@ -1,3 +1,5 @@
+GENRES (owner decision 2026-11-30, binding): confirm the chapter leads with the genre its outline `type:` names, keeps horror in battle or ambience only, and ends with an open question (mystery). Run `python3 tools/genre_check.py A-B`. A horror cue in dialogue fails the chapter.
+
 ROMANCE (owner order 2026-11-30, permanent): check the outline romance stage is realized, that no crush tell falls outside its window, and that no declaration comes before its confession chapter. Run `python3 tools/romance_check.py A-B`. A failed romance check fails the chapter.
 
 COMEDY (owner order 2026-11-30, permanent): confirm the outline `comedy:` beat is realized in the text and quote one smile line. A missing beat fails the chapter.

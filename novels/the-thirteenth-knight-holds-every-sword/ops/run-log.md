@@ -724,3 +724,9 @@
 - Read the whole chapter once. Plain reading: each line answers the one before; the handkerchief take and the hook ('I will see to it personally') are intact. Scores: plain_reading 8, battle_clarity n/a, style 8.
 - Changes checked: PR explained once (close third, past tense) after the Wall line; Lysette's glance toward the stairs (romance L0 seed); 'early November'; epigraph and Discipline Committee kept.
 - Open: the chapter has no comedy beat (outline has none for ch 1: fine). First use of Eden's black opening not needed here.
+
+## Critic note, arcs 1-2 (2026-11-30 pass; SELF-REVIEW, not independent)
+- Re-reviewed every changed passage in context (list in the commit messages). Romance beats were placed only inside existing scenes where both characters already appear, or as a one-line gesture after a shared paragraph. Placements that were not scene-true were removed (ch 72, 73, 78, 84, 88, 90, 96).
+- Fixed in this pass: a broken sentence in ch 64 ('and etime the judge'), present in the older text; weekday words in the text that did not match the scene's days (ch 53, 60, 61, 64, 72, 83, 93); a plot-impossible weekday in ch 15 (now 'in lesson time').
+- Left open (not in this release): Felix-Seraphine window 68-77 has no scene where both are present; Eden-Lysette and Rowan-Clara gaps begin at ch 98 (arc 3). Horror-cue warnings remain in ch 91, 92 and 98 (plot clues from the reveal ladder).
+- Limit: this review did not read every line of arc 1-2 again. It checked the changed passages and the checkers' output.

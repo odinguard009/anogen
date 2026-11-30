@@ -86,11 +86,11 @@ It lunged.
 
 * * *
 
-The attack was fast. The blade came low, under Eden's guard, aimed at his knees. He stepped back, and the Veil's hand caught the edge of his coat and tore a long strip of the cloth away.
+The attack was fast. Its hand struck low, under Eden's guard, aimed at his knees. He stepped back, and the Veil's hand caught the edge of his coat and tore a long strip of the cloth away.
 
 Ahead, Eden thought. It is ahead of me now.
 
-He parried the next cut with his forearm. He could not strike back. The man's body was in the way. Every blow would land on the grey coat, on the thin arm, on the face that belonged to someone's husband and someone's brother. The rule said it. The rule was not for Eden's comfort. It was the only thing that stopped a Veil from using the next body it found.
+He parried the next blow with his forearm. He could not strike back. The man's body was in the way. Every blow would land on the grey coat, on the thin arm, on the face that belonged to someone's husband and someone's brother. The rule said it. The rule was not for Eden's comfort. It was the only thing that stopped a Veil from using the next body it found.
 
 So he turned.
 

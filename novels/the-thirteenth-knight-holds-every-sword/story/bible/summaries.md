@@ -559,11 +559,11 @@ Tue 25 Jan PR 114. Eden POV. In the west corridor Lysette asks: were you on the 
 hook: question (one word, and the clerk listening) | htype: question | open: what is the one true answer?
 
 ## Ch 140 - the light where he stood
-Wed 26 Jan PR 114. Lysette POV. Rowan lends a stopwatch. The replay shows Eden still and shining in the snow while a grey body falls a foot away. Corentin of the house of Lirenne. Lysette knows that he is the Thirteenth Vigil. She shuts the book and looks at him across the hall.
+Wed 26 Jan PR 114. Lysette POV. Rowan lends a stopwatch. The replay shows Eden still and shining in the snow while a grey body falls a foot away. Corentin Hollen (her brother). Lysette sees the light step off the wall and the grey gap fall in the same breath; she knows Eden killed the Veil wearing him, and she says nothing yet. She shuts the book and looks at him across the hall.
 hook: reveal (she knows) | htype: reveal | open: what will Lysette do with what she knows?
 
 ## Ch 141 - the short answer
-Thu 27 Jan PR 114. Eden POV. In the yard Lysette asks: did you kill him? Eden: "No. But I was four steps away, and I did not reach him in time." She asks if he counted; he did, four steps and three breaths. She leaves. Felix cuts a loaf nobody eats. Valerius asks why the group has stopped eating together.
+Thu 27 Jan PR 114. Eden POV. In the yard Lysette asks: did you kill him? Eden: "Yes." The Veil was wearing Corentin; Eden killed the Veil and was too late to stop the blade. She asks if he counted; he did, four steps and three breaths. She leaves. Felix cuts a loaf nobody eats. Valerius asks why the group has stopped eating together.
 hook: question (Valerius asks why the table is empty) | htype: question | open: what does the group do now?
 
 ## Ch 142 - the count of cards

@@ -58,13 +58,13 @@ It would not have been short.
 
 She had asked for one answer. She had asked for it in one breath. He had failed her once, in the corridor, with *yes* and then *maybe*, and then nothing.
 
-"No," said Eden.
+"Yes," said Eden.
 
 Lysette did not move. Her face did not change. She only stood, with her back to the cold stone, and waited.
 
 Eden kept his eyes on hers.
 
-"But I was four steps away," he said. His voice did not shake. It came out flat and plain, the way he had said the numbers in the Hall of Lamps, one at a time. "And I did not reach him in time."
+"The thing wearing him was a Veil," he said. His voice did not shake. It came out flat and plain, the way he had said the numbers in the Hall of Lamps, one at a time. "I killed the Veil. I was four steps away, and I was too late to stop the blade that was meant for him."
 
 The wind dropped. For one moment the yard was silent. Even the pigeon on the gate shifted its feet and was still.
 
@@ -78,7 +78,7 @@ When she opened her eyes, the steadiness had gone out of them. There was somethi
 
 "Yes."
 
-"I wanted you to say no," she said. "And you said no. And then you told me the rest of it anyway." She took her hands out of her pockets and let them hang at her sides. "Why?"
+"I wanted you to say no," she said. "And you said yes. And then you told me the rest of it anyway." She took her hands out of her pockets and let them hang at her sides. "Why?"
 
 "Because it is true," said Eden.
 

@@ -120,11 +120,11 @@ Then she stopped, and sat very still, with the pen lifted above the page.
 
 She was looking at the space above the word. It was blank. It was the width of two fingers, and it had no line through it, and nothing written in it yet. It was waiting for something else.
 
-She wrote it.
+She did not write it.
 
-She did not write it quickly. Valerius saw the pen touch the paper, and stop, and touch again. He saw her lips move, very slightly, without sound, as if she were trying the shape of a word in her mouth to see if it fitted.
+Valerius saw the pen touch the paper, and stop, and lift away again. He saw her lips move, without sound, as if she were trying the shape of a word in her mouth to see if it fitted. It did not fit. Her hand shook once, and she laid it flat on the page.
 
-When she had finished, she closed the book.
+Then she closed the book.
 
 She did not look up. She picked up her spoon and put it down again. She folded her hands on the cover of the book, one over the other, and sat with her back straight, looking at the candle.
 

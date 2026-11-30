@@ -66,13 +66,13 @@ She turned the wheel back, a notch at a time, and watched it happen again.
 
 The stair. The wall. The snow. The figure, standing where it had stood.
 
-The white light flared, in the same place, exactly as before. It did not move. It did not fade. It was the brightest thing on the whole strip, and it was a single small figure in a field of grey.
+The white light flared, in the same place, exactly as before. It did not fade. It was the brightest thing on the whole strip, and it was a single small figure in a field of grey.
 
 Lysette had seen other lights on the replay. She had seen the fires of the watch, and the lanterns on the stair, and the pale flat smear of a torch carried by a man who was running. Those lights moved. They flickered and dipped and drew long shadows across the snow. This one did not.
 
-It stood still and shone.
+Then, on the next notch, it stepped.
 
-She turned the wheel forward again. Four minutes, twelve seconds. The figure stood. The light held. Then, very faintly, at the edge of the paper, the grey of another mark began to creep in from the left, low down, where the stair came up onto the wall.
+The light moved one pace forward, off the wall and into the snow. It was very small, the length of a boot. Lysette turned the wheel forward again, slowly. Four minutes, twelve seconds. The light held where it had stepped. Then, very faintly, at the edge of the paper, the grey of another mark began to creep in from the left, low down, where the stair came up onto the wall.
 
 Lysette stopped the needle.
 
@@ -80,15 +80,15 @@ The mark was a grey gap. It was the shape of a body, but not standing. It was ly
 
 She knew the shape. She had known it since the day the Seal woman had read the report aloud in the Hall of Lamps, in a voice like a clerk reading a tax.
 
-*Corentin of the house of Lirenne. Fallen on the north wall, on the last watch of the old year.*
+*Corentin Hollen. Fallen on the north wall, on the last watch of the old year.*
 
-Her brother.
+Her brother. Lysette Hollen had not said his name aloud in two years.
 
 Lysette put the tip of one finger on the grey gap, very gently, the way she might touch the closed lid of a box. The paper was cool. It was only paper. But the mark had been made by a needle, which had been set by a wheel, which had been turned by her own hand, on the strength of a carpenter's memory and a watch-book in the Seal office.
 
 It was not a memory. It was not a story. It was the place where the light had been.
 
-And the light had stood with its back to the wall, four steps from the stair, a foot from the grey gap, and had not moved at all.
+And the light had stepped off the wall, once, a foot towards the grey gap. In the same breath the grey gap had fallen. Lysette had not needed the stopwatch to know that the two things had happened together.
 
 * * *
 

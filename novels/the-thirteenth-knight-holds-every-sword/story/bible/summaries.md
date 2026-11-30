@@ -942,3 +942,15 @@ hook: threat (the voice wants Eden to come down) | htype: threat | open: who is 
 Mon 18 Sep PR 114. Eden POV. A thin clerk brings the Seal's form: the Mawgate report as names, with times. Brannoch says the diggers' book is wrong. Eden writes four plain lines: the stair goes under the sea, seventy steps to a landing; the bell hums and was not touched; a voice said his name and told them to come back; the stair is open and the seal holds. He signs. Clara reads it and says the voice spoke his name as though it had already counted him. Felix draws a small grey cat with a blank tag. The same cat is on the back of the form. The panther sits at the clerk's feet and holds up a grey paw, as if it wants a signature.
 hook: reveal (the grey cat drawing is on the back of the Seal's form) | htype: reveal | open: who drew the cat; what the blank tag means
 
+## Ch 236 - the letter on the wall
+Thu 21 Sep PR 114. Eden POV. A letter in his father's hand comes for Felix; the carter has seen its outside. Felix reads it on the east tower wall. The letter says the friendship began as an order: a second letter, which Felix was not told about, asked him to watch Eden and report on his companions, Lysette and the sergeant. Felix walks to the broken battlement. Seraphine comes up, says she will not be clever, and sits close, holding his sleeve. Felix says he would have been Eden's friend anyway, and does not believe himself. Rowan says the question was only ever who would be bold enough to say it.
+hook: reveal (Felix's father sent a watcher through the gate) | htype: reveal | open: what else the father's clerk reported; how Felix will live with it
+
+## Ch 237 - stayed
+Fri 22 Sep PR 114. Eden POV. Felix does not speak to Eden for a day and a half. The panther puts a paw on Eden's knee. Clara slips Felix a note: "You are counted, Felix, and the total is correct." On the high signal post, Eden tells Felix plainly that he does not care why Felix started, only that he stayed. Felix says Eden kept him in the front line. He asks Eden to come meet the Sixth Pillar, Sefa, in the lower city. Eden promises not to make a speech, and keeps the promise.
+hook: question (will Eden come to meet the Sixth Pillar) | htype: question | open: what the Pillars are for
+
+## Ch 238 - bread for the pillars
+Sat 23 Sep PR 114. Eden POV. The bakery above the salt market. Sefa, sixty-one, grey-haired and floury, calls the bread terrible, and says it is hers. Eden admits he is lying to be polite; she laughs. The Pillars were ten in the old oath, but the Seal's book lists them as dead. Sefa refuses to be a pillar, but Felix asks for a bread oven in the watch house on the east wall; Sefa agrees on conditions (move the oven, sweep the stone, a bench for the goat). She says the Pillars were eleven. The eleventh was her mother's brother, who went into the Wall and still keeps time. Felix recalls the book from the cold room: eleven names, the last one "Hollen", with a line through it.
+hook: reveal (an eleventh Pillar named Hollen is in the Wall) | htype: reveal | open: who the Hollen Pillar is; whether Lysette's family has a link to the Wall
+

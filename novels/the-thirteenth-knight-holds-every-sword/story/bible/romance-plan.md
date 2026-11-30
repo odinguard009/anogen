@@ -90,3 +90,7 @@ Order of work (when the owner orders it): 1) owner decides the Conflicts; 2) ret
 
 ## Outline rule for arcs 4-18 (block outlines)
 Every block of five chapters carries one romance stage for each active pair in the block ("romance: E3 (Eden-Lysette, scarf)") and one comedy beat, so the plan survives the expansion into chapter lines.
+
+Additional retrofit items (advisor, 2026-11-30; proposal only):
+- Ch 10 (arc 1, released): Lysette is "angry" that people talk about the lake and Eden's rescue of Seraphine. Under the plan Lysette loves Rowan at this point, so the anger reads as jealousy over Eden, which contradicts L0. Retrofit: change the anger so it is at the rumour itself (the crowd talking about Seraphine), or move it to a line about Rowan. Release impact: arc 1 re-release.
+- Ch 119 (arc 3, not released): the passage "He knew exactly why she had not looked at Rowan... the same reason... the blank space" ties her avoidance to the blank page. It is also Eden's interiority, which breaks the camera rule (RR7). Clara's "Ask Eden" depends on it. Retrofit: one item. Keep Clara's line; rewrite the passage so Eden sees her hand move to her coat and does not explain it. Release impact: none yet (arc 3 not released).

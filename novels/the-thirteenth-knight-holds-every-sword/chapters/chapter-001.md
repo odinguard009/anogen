@@ -1,6 +1,6 @@
 # Chapter 1: The Roof Garden
 
-> "Nobody looks up at a roof. That is why the wise sleep there." - Saying of the school groundskeepers
+> "Nobody looks up at a roof. That is why the wise sleep there." - Saying of the Hallowcrest groundskeepers
 
 Eden woke to a sound that was not part of his dream.
 
@@ -238,9 +238,9 @@ ROOF GARDEN CLOSED FOR PLANTING. KEEP OUT.
 
 He had walked past that sign for two terms. He had never once read it.
 
-From the edge of the roof he could see the Wall far to the south. It was a low grey line under the cloud, and beyond it the land was the colour of ash.
+From the edge of the roof he could see the Wall far to the south. It was a low grey line under the cloud, and beyond it the land was the colour of ash. Nobody needed to tell him what was out there. He had seen it in the dream.
 
-The school counted its years from the Reckoning. That was the year the grey Pale reached this land. This year is year 112 of that count. A child learned the number before the letters. Nobody in the city asked what it meant. Nobody needed to tell him what was out there. He had seen it in the dream.
+The school counted its years from the Reckoning. That was the year the grey Pale reached this land. This year was PR 112, the number of years since then. Children learned the number before they learned their letters. Nobody in the city asked what it meant.
 
 He looked at the grey line for a while. Then he went back to the flowers, because the wind was cold, and because it was still his roof.
 

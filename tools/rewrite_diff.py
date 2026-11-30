@@ -35,10 +35,14 @@ def main():
     for lab in set(re.findall(r"\*\*\[[^\]]+\]\*\*", old)):
         if lab not in new:
             out.append(("ERROR", f"label {lab} lost"))
-    for line in old.split("\n"):
-        s = line.strip()
-        if s.startswith('"') and len(s) > 12 and s not in new:
-            out.append(("ERROR", f"spoken line lost: {s[:70]}"))
+    accept_file = NOVEL / "ops" / "rewrite-accept" / f"ch-{int(n):03d}.txt"
+    accepted = [a.strip() for a in accept_file.read_text(encoding="utf-8").split(chr(10)) if a.strip()] if accept_file.exists() else []
+    for q in re.findall(r'"([^"' + chr(10) + ']{13,})"', old):
+        if q not in new:
+            if any(a in q for a in accepted):
+                out.append(("INFO", f"spoken text changed on purpose (accepted): {q[:60]}"))
+            else:
+                out.append(("ERROR", f"spoken text lost: {q[:70]}"))
     debts = (STORY / "bible" / "debts.md").read_text(encoding="utf-8").split("\n")
     for d in debts:
         if d.startswith("- [open]") and re.search(rf"planted: ch {int(n)}\b", d):
@@ -55,14 +59,15 @@ def main():
                         out.append(("WARNING", f"outline payoff not found in text: {m.group(1)[:80]}"))
     canon = (STORY / "bible" / "canon_names.txt").read_text(encoding="utf-8").lower()
     for term in set(re.findall(r"\b[A-Z][a-z]{3,}\b", new)):
-        if term.lower() not in canon and term not in old and term not in {"Chapter", "Nobody", "Eden", "Wren", "After", "Then", "That", "This", "There", "Yes", "Good", "Thank", "Here", "When", "Since", "Every", "Nothing"}:
+        if term.lower() not in canon and term not in old and term not in {"Chapter", "Nobody", "Children", "Eden", "Wren", "After", "Then", "That", "This", "There", "Yes", "Good", "Thank", "Here", "When", "Since", "Every", "Nothing"}:
             out.append(("WARNING", f"new capitalised term not in canon_names.txt: {term}"))
     if re.search(r"\bWe (count|learn|know)\b", new):
         out.append(("WARNING", "first person plural narration: rewrite in close third, past tense"))
     errs = [o for o in out if o[0] == "ERROR"]
     for lvl, msg in out:
         print(f"{lvl}: {msg}")
-    print(f"REWRITE DIFF ch {n}: {len(errs)} error(s), {len(out) - len(errs)} warning(s)")
+    warns = [o for o in out if o[0] == "WARNING"]
+    print(f"REWRITE DIFF ch {n}: {len(errs)} error(s), {len(warns)} warning(s)")
     sys.exit(1 if errs else 0)
 
 

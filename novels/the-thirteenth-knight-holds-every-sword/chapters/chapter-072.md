@@ -1,6 +1,6 @@
 # Chapter 72: The Seam
 
-The dead man was brought up from the river on Monday morning, on a wooden board, under a grey blanket.
+The dead man was brought up from the river on Tuesday morning, on a wooden board, under a grey blanket.
 
 Okoru had ordered it. He had come down to the water himself, with two cadets and a stretcher, before the Seal wagon was back on the quay. He had looked at the body, and then at the rope, and then at Eden, and he had said only, "Cold room, in the infirmary. Nobody touches him but us."
 

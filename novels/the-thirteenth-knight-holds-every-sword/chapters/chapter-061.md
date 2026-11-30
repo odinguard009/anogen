@@ -1,6 +1,6 @@
 # Chapter 61: The Flags
 
-The first round of the junior ring was on Friday, at noon.
+The first round of the junior ring was on Saturday, at noon.
 
 The sun was high and thin. The wind came off the river in short hard gusts, and every banner on the stands cracked and swung. The flags were tied to long poles along the top of the arena. Their shadows fell across the sand, and when the wind moved them, the shadows moved too.
 

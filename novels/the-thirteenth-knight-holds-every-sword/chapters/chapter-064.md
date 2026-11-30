@@ -1,6 +1,6 @@
 # Chapter 64: Rowan's Bout
 
-On Tuesday morning, Seraphine came to the dormitory door with her red notebook and a face like a storm.
+On Wednesday morning, Seraphine came to the dormitory door with her red notebook and a face like a storm.
 
 She did not knock. She never did. She stood in the doorway, with the notebook held against her chest, and looked at the room until she found Eden on his bed.
 
@@ -28,7 +28,7 @@ Rowan lifted his head. His eyes were red at the rims. He looked at the notebook 
 
 "What is it?"
 
-"It is about you have had this week," said Seraphine, "and etime the judge looked away from you. Monday, the lower ring. Tuesday, the first round. Yesterday, the short bout against the south boy." She tapped each line with her pencil. "The judge looked away one time. Only one time, Rowan. At the exact moment you fell over, or dropped your shield, or walked into the fence."
+"It is about you have had this week," said Seraphine, "and etime the judge looked away from you. Thursday, the lower ring. Friday, the first round. Yesterday, the short bout against the south boy." She tapped each line with her pencil. "The judge looked away one time. Only one time, Rowan. At the exact moment you fell over, or dropped your shield, or walked into the fence."
 
 "The judges are not good," said Rowan, miserably.
 

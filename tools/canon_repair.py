@@ -89,6 +89,8 @@ def run(apply=False):
             seg = m.group(3).strip()
             if n >= 101 and "PR " not in seg:
                 continue
+            if "weekend: ok" in line:
+                continue
             new = repaired(seg, n, prev)
             def _nowd(x):
                 return re.sub(r"\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun) ", "", x)

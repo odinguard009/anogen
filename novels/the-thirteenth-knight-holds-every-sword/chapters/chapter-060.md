@@ -1,6 +1,6 @@
 # Chapter 60: The Silver Lists
 
-The Silver Lists opened on Tuesday, in the big arena behind the school.
+The Silver Lists opened on Wednesday, in the big arena behind the school.
 
 It was an old round stone bowl, built a hundred years ago for games. Wooden stands rose up in rings round the sand floor, three levels high. The stands were crowded. Parents sat in the front rows, with their coats on and their faces pink with cold. Students filled the back. Vendors walked the steps with trays of hot chestnuts.
 
@@ -252,7 +252,7 @@ He stood on the bottom step with his hands behind his back. His face was calm, a
 
 Eden did not answer.
 
-"So here is my offer," said Valerius. "I challenge you to the Lists. The senior ring, in the quarterfinals, on Monday, in front of the whole school." He smiled, very slightly. "Just you and me, and whatever you can show me that you have hidden so carefully."
+"So here is my offer," said Valerius. "I challenge you to the Lists. The senior ring, in the quarterfinals, on Friday, in front of the whole school." He smiled, very slightly. "Just you and me, and whatever you can show me that you have hidden so carefully."
 
 The hall was silent. Lysette, beside Eden, did not move at all.
 

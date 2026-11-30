@@ -1,6 +1,6 @@
 # Chapter 93: The Papers
 
-On Monday morning, every paper in the city had the same headline.
+On Tuesday morning, every paper in the city had the same headline.
 
 *THE THIRTEENTH SAVES THE PROCESSION.*
 

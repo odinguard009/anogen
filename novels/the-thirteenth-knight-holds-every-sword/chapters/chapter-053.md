@@ -180,7 +180,7 @@ He shut it.
 
 She sat for some time without writing. Then she took a letter from the drawer of her desk. It was folded in four, thick and cream-coloured, with a red seal on the back. She did not open it again. She only laid it flat on the table, under her hand.
 
-"My mother is coming to the school," said Lysette. "On Friday."
+"My mother is coming to the school," said Lysette. "On Thursday."
 
 Eden waited.
 
@@ -212,6 +212,6 @@ She shut the book, and put the letter inside her coat, and stood up. She did not
 
 Her eyes went to the grey scarf round his neck. They stayed there for one second. Then she looked away, at the cold radiator, as if it had said something rude.
 
-"Friday," she said. "Ten o'clock. Wear a clean collar, Wren. My mother notices collars."
+"Thursday," she said. "Ten o'clock. Wear a clean collar, Wren. My mother notices collars."
 
 Then she walked out, straight-backed, and left the door open behind her.

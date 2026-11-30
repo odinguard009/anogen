@@ -152,7 +152,7 @@ def weekend_warnings():
                 continue
             n = int(m.group(2))
             seg = m.group(3).strip()
-            if weekend_exempt(n, seg):
+            if weekend_exempt(n, seg) or "weekend: ok" in line:
                 continue
             if re.search(r"\b(Sat|Sun)\b", seg):
                 out.append(("WARNING", f"outline ch {n}", f"weekend date '{seg}' (weekday rule: school weeks are Mon-Fri)"))

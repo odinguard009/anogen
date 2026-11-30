@@ -1,6 +1,6 @@
 # Chapter 83: Twelve Banners
 
-On Monday morning, Eden walked the Founders' Day route from end to end, alone, before the city was awake.
+On Tuesday morning, Eden walked the Founders' Day route from end to end, alone, before the city was awake.
 
 He started at the palace gates, where the Grand Avenue began. The gates were tall and black, with gold spearheads on their tops, and the stone pillars on either side were carved with the old kings' faces. The street ran straight from there, wide and grey and clean, past the old theatres and the glass hall, down toward the river.
 

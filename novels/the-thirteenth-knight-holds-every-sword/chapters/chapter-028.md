@@ -8,7 +8,7 @@ The north train north left the capital at nine that morning, and Felix had not s
 
 "It is the mana in the rails," said Eden.
 
-"I know it is the mana. I am saying it is a song." Felix put his hand flat on the glass. "The rails are made of hard steel. They run under the whole north. You can feel the mana going along them, like a river under a floor. It is the most exciting thing I have ever been on, and I have been on a horse with a broken saddle."
+"I know it is the mana. I am saying it is a song." Felix put his hand flat on the glass. "The rails are made of vein-steel. They run under the whole north. You can feel the mana going along them, like a river under a floor. It is the most exciting thing I have ever been on, and I have been on a horse with a broken saddle."
 
 The carriage swayed. Outside, the fields rolled past, grey and brown under a low sky. Far to the south, the line of the Wall was a dark thread on the horizon.
 
@@ -22,7 +22,7 @@ Eden watched the thread until it was gone.
 
 "Yes."
 
-"I knew it," said Felix, delighted. "He looked at me on the platform as if he were counting my coins."
+"I knew it," said Felix, delighted. "He looked at me on the platform as if he were counting my bones."
 
 * * *
 

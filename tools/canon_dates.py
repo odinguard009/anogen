@@ -130,6 +130,25 @@ def check():
     return out
 
 
+def weekend_warnings():
+    holiday = re.compile(r"\b(19|2\d|3[01]) Dec|\b[1-3] Jan\b")
+    exception = re.compile(r"\b12 (Dec|Jun)\b")
+    weekend = re.compile(r"\b(Sat|Sun)\b")
+    out = []
+    for f in outline_files():
+        for line in read(f).split(chr(10)):
+            m = LINE.match(line)
+            if not m:
+                continue
+            n = int(m.group(2))
+            seg = m.group(3).strip()
+            if holiday.search(seg) or exception.search(seg):
+                continue  # holiday window; Lantern Ball and Founders' Day are the weekend exceptions
+            if weekend.search(seg):
+                out.append(("WARNING", f"outline ch {n}", f"weekend date '{seg}' (weekday rule: school weeks are Mon-Fri)"))
+    return out
+
+
 def fix():
     changed = 0
     for f in outline_files():
@@ -141,7 +160,7 @@ def fix():
             n = int(m.group(2))
             seg = OVERRIDES.get(n, m.group(3).strip())
             if n >= 101 and "PR " not in seg:
-                seg = seg + (" PR 114" if re.search(r"Jan", seg) else " PR 113")
+                seg = seg + (" PR 114" if re.search(r"\bJan\b", seg) else " PR 113")
             new = label(seg, n)
             if new is None:
                 continue
@@ -155,11 +174,12 @@ def fix():
 def main():
     if "--fix" in sys.argv:
         print(f"date fields rewritten: {fix()}")
-    res = check()
+    res = check() + weekend_warnings()
     for level, where, msg in res:
         print(f"{level}: {where}: {msg}")
-    print(f"DATE CHECK: {len(res)} error(s)")
-    sys.exit(1 if res else 0)
+    errs = sum(1 for r in res if r[0] == "ERROR")
+    print(f"DATE CHECK: {errs} error(s), {len(res) - errs} warning(s)")
+    sys.exit(1 if errs else 0)
 
 
 if __name__ == "__main__":

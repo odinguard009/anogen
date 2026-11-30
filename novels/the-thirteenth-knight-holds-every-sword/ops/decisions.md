@@ -119,3 +119,8 @@
 - Weekday chain: calendar.md anchors (Mon 2 Nov PR 112, Mon 4 Jan, Mon 1 Feb, Sat 12 Dec, Sat 12 June) fit calendar years 2026 (PR 112) and 2027 (PR 113). tools/canon_dates.py computes every outline weekday label from that chain and fails on a mismatch; `canon_dates.py --fix` rewrites them (103 outline date fields changed).
 - NOT YET DONE: chapter text 102-121 names weekdays ("on the Friday", "on the Tuesday morning"). Those may now disagree with the outline labels. Check each weekday word against the new outline date before any rewrite of those chapters.
 - Also open: calendar.md says the arc 3 Year 6 duel is ch 120 now (was 125); arc 1 row and series.md updated (arc 1 status "written and released").
+
+## 2026-11-30 Owner answers (after the advisor consult)
+- Weekday rule: school weeks and sittings are Monday to Friday (calendar.md). Lantern Ball and Founders' Day are the only weekend school events. 59 outline lines still have weekend dates (list from canon_dates); their re-plan is the next outline task, before the rewrite.
+- Engagement (lamaran) at chapter 637 (owner). The old 600 pin in series.md is retired; the proposal in arc 13 is now "after 637".
+- Year numbers: PR (Pale Reckoning) is the in-story year count, not a real year. The 2026/2027/2028 values in tools/canon_dates.py are only a weekday helper so that the calendar's weekday anchors line up. They do not appear in the novel and should not be used in text.

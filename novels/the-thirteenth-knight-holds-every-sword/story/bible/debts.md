@@ -2,86 +2,34 @@
 
 Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as `[paid ch N]`. No open debt may lack a due number. Add a line here in the same commit as the chapter that plants it.
 - [paid ch 26] Lysette keeps Eden's handkerchief (silver feather) "to wash it" | planted: ch 1 | due: ch 30-40 (extended: the handkerchief comes back in the Seal sweep)
-- [open] The flowers and the dream go quiet near Lysette | planted: ch 1 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] Valerius knows Eden is hiding; Lysette asks "Why does the Prince know him?" | planted: ch 2 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] The locked door with the silver hairpin (dream) | planted: ch 2 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] Who calls Year 5 families in their mothers' voices (Solmarch exchange list; Rowan circled) | planted: ch 3 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] Okoru watches Eden too long after the arms class | planted: ch 4 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] The grey dust in the construct core and the oiled north wall | planted: ch 5 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] Who signed for Drill Master Stenn after his death (clerk afraid) | planted: ch 6 | due: ch 100-130 (rolled)
-- [open] Rowan's light matches the Lirenne banner | planted: ch 6 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] Who taught Eden the shield (Okoru: "a dead woman") | planted: ch 6 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
 - [paid ch 24] The black card "Remember Thornmere" (page forty of the grammar book); the Embers name the card at the Ball
-- [open] The doctor who wrote "roofs" (Lysette will find him) | planted: ch 7 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] Who paid Corran (grey dust thief) | planted: ch 8 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] Strent knows the lullaby and "Thornmere" | planted: ch 8 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] Sealed envelope from Ysolde ("orders you haven't earned") | planted: ch 9 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] "Watch the boy with the light" (Ember cell question about one name) | planted: ch 9 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
 - [paid ch 12] Strent one-page report (Ysolde asked)
-- [open] Beatrix Hollen knows about the handkerchief (who told her?) | planted: ch 10 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] Lysette's clean-file doubt about Eden | planted: ch 10 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] The man in the staff coat watching Rowan (touched his hat) | planted: ch 11 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] Lysette keeps bringing Eden lunch ("Committee efficiency") | planted: ch 12 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] The black gap in the lamp-house ghost-light (Lysette will look for the door) | planted: ch 13 | due: ch 100-130 (rolled)
-- [open] Who wears the lamplighter's coat (Veil) and who gave the order | planted: ch 13 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] The pale square on the Committee wall (frame removed) | planted: ch 13 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] The Dragon promised someone (who?) | planted: ch 15 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] The rose mark (Embers) and the house on Tanner's Row | planted: ch 15 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] "My father knows who you are. So do I." (Valerius) | planted: ch 17 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
 - [dropped] (orphan: the mystery was cut from ch 17/18 by review) The grey shape at the north gate (Valerius's shadow / unknown) | planted: ch 17 | due: ch 25-35
 - [dropped] (orphan: the mystery was cut from ch 17/18 by review) The Lanternhouse guest card on the dance list ("Guest of the king") | planted: ch 18 | due: ch 30-40
-- [open] The night of lights (the Embers want Rowan alive) | planted: ch 18 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
+- [paid ch 24] The Seal order to take Eden off the Ball | planted: ch 23 | due: ch 24-25
+- [paid ch 32] The frost line reaches the iron hook: Okoru's call word 'Hook' (Eden taps the stone; Lysette moves) | planted: ch 31
+- [paid ch 34] Who is moving under the Southern Wall (the Choir's hum had a shape: the node in the cistern) | planted: ch 32
+- [paid ch 43] Felix's unfinished bell story (finished at the Saturday fire)
+- [paid ch 45] The Mawgate: the old road under the east fence where Eden poured oil (it opened under the camp in ch 45)
+- [paid ch 45] Who wears the groundskeeper's boots (the groundskeeper was a Veil; he burned the oil line)
+
+- [paid ch 45] The groundskeeper's shadow does not move with his breath (the Veil tell; Lysette saw it at the fire)
+
+- [paid ch 47] The Mawgate opened under the camp when the Veil died; the barracks were cut off by the fire (the corridor was held with Thessa) | planted: ch 45
+
+- [open] The flowers and the dream go quiet near Lysette | planted: ch 1 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
+- [open] Valerius knows Eden is hiding; Lysette asks "Why does the Prince know him?" | planted: ch 2 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
+- [open] Rowan's light matches the Lirenne banner | planted: ch 6 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
+- [open] Sealed envelope from Ysolde ("orders you haven't earned") | planted: ch 9 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
+- [open] The black gap in the lamp-house ghost-light (Lysette will look for the door) | planted: ch 13 | due: ch 100-130 (rolled)
+- [open] "My father knows who you are. So do I." (Valerius) | planted: ch 17 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
 - [open] Lysette knows Eden knew where the wind would go (she has the blast report) | planted: ch 19 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
 - [open] Who will Lysette take to the dance (Seraphine asked) | planted: ch 19 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
 - [open] Valerius wrote "lanterns" under Eden's name; Merrow asked about the east hall | planted: ch 20 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] "Escort: to be decided" on Eden's dance line (who wrote it) | planted: ch 20 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] Who gave the wrong Ball night (man in grey staff coat with a hat-brim habit) | planted: ch 23 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] The silver feather mark inside Eden's gauntlet (mother's mark) | planted: ch 23 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [paid ch 24] The Seal order to take Eden off the Ball | planted: ch 23 | due: ch 24-25
-- [open] Who wrote the bandit orders and the academy letter (cream stock; grey wide-brim hat that Pim saw; man asked about the Duke's habits) | planted: ch 30 | due: ch 100-130 (rolled)
-- [open] The academy letter says 'late mother' but the Wren file has no mother's name (the blank line) | planted: ch 30 | due: ch 100-130 (rolled)
-- [open] Who is 'she' in the old soldier's saying ('like she turned her back on it') | planted: ch 31 | due: ch 100-130 (rolled)
-- [open] Why the groundskeeper's children's song goes wrong (one line that never comes back down); Mirelle: most people do not hear it | planted: ch 31 | due: ch 100-130 (rolled)
-- [paid ch 32] The frost line reaches the iron hook: Okoru's call word 'Hook' (Eden taps the stone; Lysette moves) | planted: ch 31
 - [open] Mirelle struck a Husk unseen beside Eden; Eden wrote a name for Lysette, who did not answer | planted: ch 32 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] The tall shape in the white fields counts the stones and goes away | planted: ch 32 | due: ch 100-130 (rolled)
-- [paid ch 34] Who is moving under the Southern Wall (the Choir's hum had a shape: the node in the cistern) | planted: ch 32
-- [open] Who told the king that Eden's mother would hate the cold (she has no name in the Wall records) | planted: ch 33 | due: ch 100-130 (rolled)
 - [open] The second envelope (Ysolde asks the king; he refuses on the Wall) | planted: ch 33 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] The tall dark shape behind the southern clouds (turned once, then still) | planted: ch 34 | due: ch 100-130 (rolled)
-- [open] Who sent the Choir node into the cistern (the wall's water); Okoru's warning about Dawnbreak in the wall | planted: ch 34 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] Why Lysette's pen shook on Seraphine's yellow form (she hid it; Eden noticed) | planted: ch 35 | due: ch 100-130 (rolled)
-- [open] Ysolde wants the water form for the cistern node (Okoru: 'Let her climb the wall') | planted: ch 35 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] Who wrote the second reading [Void Heir] on Eden's cadet card, in wet ink, and when | planted: ch 36 | due: ch 100-130 (rolled)
-- [open] The Veil that wore the sergeant's face: who sent it onto the Wall | planted: ch 36 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
 - [open] Soldier's spit: 'Thirteenth Vigil work. Like the Hollen boy.' (who knows the Hollen affair on the Wall) | planted: ch 36 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] Who tore out PR 110 file pages after seventeen (clean, recent tear) | planted: ch 37 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] Eden's grey tick on PR 110 page four: he cannot remember making it or the cadet's face | planted: ch 37 | due: ch 100-130 (rolled)
-- [open] The black cross near the iron hook on the frost-line map (page seven of PR 110 file) | planted: ch 37 | due: ch 100-130 (rolled)
-- [open] What Corentin Hollen did; who removed him from the Wall roll (Seal order, held a week) | planted: ch 38 | due: ch 100-130 (rolled)
-- [paid ch 43] Felix's unfinished bell story (finished at the Saturday fire)
-- [paid ch 45] The Mawgate: the old road under the east fence where Eden poured oil (it opened under the camp in ch 45)
-- [open] Who is Mirelle (she watches Eden's oil line and says 'Good') | planted: ch 39 | due: ch 100-130 (rolled)
-- [open] The one-armed man buried by the south gate who tied the bells with threads (Okoru's story) | planted: ch 39 | due: ch 100-130 (rolled)
-- [paid ch 45] Who wears the groundskeeper's boots (the groundskeeper was a Veil; he burned the oil line)
 - [open] Liora's sealed envelope marked 'Ysolde' in the Seal safe (unopened) | planted: ch 40 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
 - [open] Physician Wendell: where he went after Liora's death (file mostly removed) | planted: ch 40 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] The Duke asked the Seal in pencil to keep his son off every list | planted: ch 40 | due: ch 100-130 (rolled)
-- [open] The one who pours the oil (the grafted man's words; who walks the old road) | planted: ch 41 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] The grey mark under the red-eared conscript's skin (where the grey sat) | planted: ch 41 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] Where Eden really goes at night (Lysette asked for the roof; he said the roof) | planted: ch 42 | due: ch 100-130 (rolled)
 - [open] Gorrath's thirteen voices (how the trick works, who it protects) | planted: ch 42 | due: ch 100-130 (rolled)
-
-- [paid ch 45] The groundskeeper's shadow does not move with his breath (the Veil tell; Lysette saw it at the fire)
 - [open] Felix checked the oil lines on the east fence and said nothing | planted: ch 43 | due: ch 100-130 (rolled)
-- [open] Who sent the Ashen men after Rowan (grey cloaks, ash-grey arm bands) | planted: ch 44 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] Whose hand mended Thessa's gold thread ('someone I know', the Dragon will not say) | planted: ch 44 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-
-- [paid ch 47] The Mawgate opened under the camp when the Veil died; the barracks were cut off by the fire (the corridor was held with Thessa) | planted: ch 45
-- [open] The court stairs in PR 110: a man with Lysette's eyes and grey under his skin, Eden's blade, his confirm mark (Lysette does not know) | planted: ch 45 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)- [open] Does Clara reach the red-eared conscript at the stable door (the first Husk reached them both) | planted: ch 46 | due: ch 47
-- [open] Rowan went cold after [Ithe]; Clara's [Wyl] held him | planted: ch 46 | due: ch 100-130 (rolled)
-- [open] Valerius on the black horse froze the burning gate and stared at Eden (why, and what he saw) | planted: ch 46 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] Who is Perrin (the name on Thessa's grip; the shield called Felix's name) | planted: ch 47 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] The feather mark inside Thessa's rim and inside Eden's glove: whose mark, and why both | planted: ch 47 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] Why did the Tailor send Harrow, and what is Strent to the Tailor (Strent: 'not every man who counts...') | planted: ch 48 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] The grey man in the mess hall who knows about the stitches (Harrow's hint) | planted: ch 48 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)

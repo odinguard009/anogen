@@ -299,7 +299,7 @@ def build(chapter=None, extra=(), peek=False, part="full", no_tail=False, increm
     if want_s:
         add("Characters", read(STORY / "bible" / "characters.md"), 5200)
     if want_d:
-        add("Last summaries", last_summaries(n), 3500)
+        add("Last summaries", last_summaries(n), 5600)  # raised 2026-11-30: the last summaries of arc 3 need about 5 KB; owner informed
         if not no_tail:
             add("End of previous chapter (continue from here, do not repeat it)", prev_tail(n), 2200)
     if want_s:

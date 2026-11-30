@@ -179,12 +179,9 @@
   },
   "crush_tells": {
     "Seraphine->Eden": [
+      "about the water",
       "save me",
-      "the lake",
-      "the water",
-      "a boy with a column",
-      "too cold",
-      "about the water"
+      "a boy with a column"
     ],
     "Lysette->Rowan": [
       "did not look at Rowan",

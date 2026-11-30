@@ -102,7 +102,7 @@ Eden looked at the grey circle on the copy. The line through it was straight. Th
 
 "Who has the keys now?" he asked quietly.
 
-"Merrow's men," said Ysolde. "Not the Regent's. Merrow is not the Regent, not yet. He has only been named, and that is a different thing. He will be named properly tomorrow, in the hall, if he can get a room full of people to agree with him."
+"Merrow's men," said Ysolde. "They hold the keys, and nothing else yet. The order names a title on a page. A title on a page can be argued with, and whoever wears it will need a full room to agree with him first."
 
 "And if they do not?"
 

@@ -62,9 +62,9 @@ It was a long list. Eden heard the names go by one after another, in the thin cr
 
 Eden counted them. Thirteen. Each name matched a chair.
 
-Then the clerk came to the last line, and stopped, and read it very softly.
+Then the clerk came to the last line, and stopped. The red ink under it had run in the damp, and his voice would not come.
 
-"The Regent of the Concord, by the Chancellor's seal and the Council's silence: Merrow."
+"The last line is not legible," he whispered. "The rest of the page is in order."
 
 A murmur ran along the delegates' table.
 
@@ -72,7 +72,7 @@ It was not a loud sound. It was the sound of thirteen people hearing a thing the
 
 "Merrow is not here," said the stout man loudly, to the room. "He left through the gallery an hour ago. My clerk saw him go."
 
-"Then he is not the Regent," said Ishani. "A Regent who runs away from his own reading is only a man in a hurry."
+"Then the last line is not read," said Ishani. "A reading that runs away from its own ending is only a man in a hurry."
 
 "He will come back."
 
@@ -188,10 +188,8 @@ She only lifted the book in her hands, very slightly, so that the cover caught t
 
 Eden held the look. He did not look away.
 
-Outside, the bell in the tower rang the last of the hour. Its long note hung over the academy, and the river, and the grey roofs of the lower city. And at the front of the Hall of Lamps, the clerk with the damp collar lifted his trembling paper, looked at the name at the bottom of the page, and said, in a whisper that carried to every corner of the room, "Meroff."
+Outside, the bell in the tower rang the last of the hour. Its long note hung over the academy, and the river, and the grey roofs of the lower city. And at the front of the Hall of Lamps, the clerk with the damp collar folded his trembling paper. He would not look at the last line.
 
-The room was silent.
+"The reading is adjourned," said Valerius, quite gently, from beside him. "Until Monday, in this hall, before the whole Concord. The last line will be read in full then, by a clerk who can spell it."
 
-"Merrow," said Valerius, quite gently, from beside him. "Two syllables. And a small sigh at the end."
-
-The clerk went red to the ears. "Merrow," he said, and read on.
+The clerk went red to the ears, and nodded, and did not argue.

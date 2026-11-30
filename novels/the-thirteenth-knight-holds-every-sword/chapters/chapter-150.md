@@ -1,6 +1,24 @@
 # Chapter 150: The Second Envelope
 
-The school year closed on the seventh of February, in the yard, in the rain.
+At dawn on the seventh, the old hall opened its doors again. The guards at the north door were not Merrow's men now. They wore plain grey, and their badges faced outward, so that anyone could read them.
+
+Eden stood at the back of the hall with Clara, and counted the chairs. There were thirteen. Twelve were filled. The thirteenth, by the balcony stair, held nothing but a single grey glove, which somebody had finally picked up and folded and laid on the cloth.
+
+The clerk with the damp collar came to the speaker's stand. He had a clean sheet of paper and a dry voice. He did not look at the delegates. He looked at the last line.
+
+"The Regent of the Concord," he read, slowly, "by the Chancellor's seal alone: Meroff."
+
+The hall was quiet.
+
+"Merrow," said Valerius, from the front bench. He did not stand. He only lifted one hand, and the whole room seemed to lean towards him. "Two syllables, friend. And a small sigh at the end."
+
+The clerk went red to the ears. "Merrow," he said. "Merrow, Regent of the Concord, named in the presence of the delegates and the Prince."
+
+Nobody cheered. Nobody moved to bow. The stout man from the eastern provinces folded his arms and unfolded them again, and then, very slowly, he stood up, and the river-town woman stood beside him, and then the rest of the table rose one at a time, not because they liked it, but because a name had been said aloud in a room where it could no longer be argued with.
+
+The woman in dark blue did not stand. She sat with her closed book on her knee, and watched the man with the grey glove, and did not smile.
+
+The school year closed on the seventh of this month, in the yard, in the rain.
 
 There was no feast. There was no band. The sergeant had wanted a parade, and the Seal had said no, and the Chancellor's office had not replied at all. So the students stood in their lines in the wet grey yard, with their cloaks pulled round them and their boots in the puddles, and a clerk read out the names of those who had passed.
 
@@ -18,7 +36,7 @@ The box was an old wooden crate with a broken lid. Someone had painted the word 
 
 * * *
 
-Han found Eden at the gate, after the names. He was a small, neat boy from the river towns, with a thin face and a habit of standing too close to people when he wanted something. He had been in the hall on the third of February, in the thirteenth chair, and he had not sat down once in four hours.
+Han found Eden at the gate, after the names. He was a small, neat boy from the river towns, with a thin face and a habit of standing too close to people when he wanted something. He had been in the hall on the third of this month, in the thirteenth chair, and he had not sat down once in four hours.
 
 "Eden," said Han. He stopped too close. "I have a question. I asked it before, in the autumn, and nobody answered. I have been thinking about it since."
 
@@ -40,7 +58,7 @@ Han blinked. "The one who sits on his hat?"
 
 "Yes," said Eden. "Today."
 
-Han considered this for a moment. Then he nodded, once, and looked across the yard to where Okoru stood by the wall, with his hat on the back of his head and his chestnut bag under one arm, eating the last of his breakfast with great contentment.
+Han considered this for a moment. Then he nodded, once, and looked across the yard to where the man in the green coat stood by the wall, with his hat on the back of his head and his chestnut bag under one arm, eating the last of his breakfast with great contentment.
 
 "Thank you," said Han. "I will ask him to teach me the cat."
 
@@ -80,7 +98,7 @@ She did not turn round when he stopped beside her. She only moved her hand a lit
 
 "Yes," said Eden.
 
-"I have known for a week. Since the replay. Since the yard, and the four steps, and the corridor." She watched the water slide beneath the bridge, very dark. "I am not going to say the name. I will not write it down. Not in the book, not on the card. I will not say it to Rowan, or to Clara, or to the Chancellor's clerk with his red ink."
+"I have known for a week. Since the replay. Since the yard, and the four steps, and the corridor." She watched the water slide beneath the bridge, very dark. "I am not going to say the name. I will not write it down. Not in the book, not on the card. I will not say it to Clara, or to the Chancellor's clerk with his red ink."
 
 "Thank you," said Eden quietly.
 
@@ -136,7 +154,7 @@ Felix had come up the steps. He stood beside them with his cap in his hand and h
 
 Ysolde's message came at nine that night.
 
-It was delivered by the boy from the bakery, Pell, who ran up the stairs of the east tower with a loaf under one arm and a folded paper in his teeth. He dropped the paper on the step at Eden's feet, bowed to the loaf, and ran back down again before anyone could ask him to stay.
+It was delivered by the boy from the bakery, who ran up the stairs of the east tower with a loaf under one arm and a folded paper in his teeth. He dropped the paper on the step at Eden's feet, bowed to the loaf, and ran back down again before anyone could ask him to stay.
 
 The paper was thick and cream-coloured, with a green thread knotted through the fold. Eden opened it on the stair.
 

@@ -172,3 +172,7 @@
 - Docs updated: arc-1 and arc-3 outline lines, pacing.md, comedy.md, secrets.md, twists-2.md, summaries for ch 15, 44, 110; ctx-cache.json deleted (it held the old secret text); rewrite cards for 2, 15, 44, 110 regenerated.
 - NOT done: the arc 1 EPUB and the 1-100 EPUB in out/ and the GitHub release still contain the old text; rebuild and re-upload needed.
 - Genre window warnings now listed by genre_check: ch 131-140 has no action cue; ch 122 has a horror cue in dialogue (both from the arc 3 rewrite, not from this change).
+
+## 2026-11-30 - owner decision: keep the narrowed Merrow guard
+- Owner answered "Pertahankan": reveal-guard.json merrow_regent matches only a paragraph that contains both Merrow and Regent (first_allowed 150). The office word "Regent" may appear earlier without Merrow in the same paragraph.
+- This is a calibration of a locked guard (setting 17), chosen by the owner on 2026-11-30.

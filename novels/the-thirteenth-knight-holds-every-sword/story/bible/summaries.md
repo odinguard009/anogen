@@ -930,3 +930,15 @@ hook: threat (a second mouth is open under the sea wall) | htype: threat | open:
 Fri 15 Sep PR 114. Eden POV. The seal's mortar needs four hours to set. Rowan holds the seal with his shield pressed to the stone; the sergeant had asked for him. Eden tells Rowan about the goat. A red-scarfed runner brings a flask from Lysette with a note: "Stop being brave in the mud." In the third hour Eden smells Ysolde's cabinet wax in the mortar, and the stone is warm. When it is set, Rowan says to tell the sergeant they held the stone.
 hook: reveal (Ysolde's wax is inside the Mawgate seal) | htype: reveal | open: who mixed the wax into the mortar; why the stone is warm
 
+## Ch 233 - seams
+Sat 16 Sep PR 114. Eden POV. The armour is rotated in the forge yard. Hesk, the crew chief, finds the plates' gold seams have lost their shape. Okoru names his breastplate Pim after an uncle. The panther sits on the helmets. Hesk runs his palm along the gold seam of Eden's left vambrace and finds it warm, and warmer on a second check. Eden says it has been waiting for somebody to ask. Hesk writes it in the forge book with a question mark. Clara says the seam likes air, and that Lysette's book says old steel must breathe before it remembers what it was made for.
+hook: question (the seam is warm and waiting) | htype: question | open: what the gold is waiting for
+
+## Ch 234 - the stair under the sea
+Sun 17 Sep PR 114. Eden POV. The second mouth under the sea wall is a stair cut down into the cliff. Eden, Brannoch, two diggers, the ginger boy Tobin and Felix (with the panther) go down. Felix jokes that fish cannot read the sign. At seventy steps there is a landing with a low archway and a green iron bell that hums. They turn back. Halfway up, the landing bell rings once, and a second bell rings far below the sea. A voice in a language Eden understands says his name and tells him to come down again when he is ready to answer. The panther walks back down towards the sound.
+hook: threat (the voice wants Eden to come down) | htype: threat | open: who is the voice; what is at the bottom
+
+## Ch 235 - four plain lines
+Mon 18 Sep PR 114. Eden POV. A thin clerk brings the Seal's form: the Mawgate report as names, with times. Brannoch says the diggers' book is wrong. Eden writes four plain lines: the stair goes under the sea, seventy steps to a landing; the bell hums and was not touched; a voice said his name and told them to come back; the stair is open and the seal holds. He signs. Clara reads it and says the voice spoke his name as though it had already counted him. Felix draws a small grey cat with a blank tag. The same cat is on the back of the form. The panther sits at the clerk's feet and holds up a grey paw, as if it wants a signature.
+hook: reveal (the grey cat drawing is on the back of the Seal's form) | htype: reveal | open: who drew the cat; what the blank tag means
+

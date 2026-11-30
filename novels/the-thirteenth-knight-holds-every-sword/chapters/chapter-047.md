@@ -42,8 +42,6 @@ The corridor was not empty. Grey shapes were coming along it from the north, slo
 
 Felix was standing in the middle of the corridor.
 
-Seraphine handed Felix a sugared almond from her pocket. He smiled at her, and she laughed.
-
 He had come from the south, along the wall, and he had stopped there because the fire had cut every other path. His face was streaked with soot, and his silver eyes were fierce and bright. He had a long cut over one eyebrow. He had nothing in his hands but his cap and a dented iron shield.
 
 Eden had not seen the shield before. It was round and dark grey, the colour of old iron. Across its face ran a thin line of gold thread, mended with great care.

@@ -601,3 +601,23 @@ hook: question (the Prince reads the rest himself) | htype: question | open: whi
 ## Ch 150 - the second envelope
 Mon 7 Feb PR 114. Eden POV. The school year closes in the rain: 109 names. Han asks who taught Eden to run; Eden says Okoru. A courier with a bridle is taken on the river steps. On the bridge Lysette says she knows what he is and will not write it down; knowing ends nothing. A pretender's second notice claims Eden as heir in three days; Felix: a pretender needs a bath. Ysolde's note: the second envelope has been asked for by name, to be opened in Eden's presence at noon tomorrow.
 hook: reveal (the second envelope, Liora's, is asked for by name) | htype: reveal | open: who asked for the envelope? what is in it?
+
+## Ch 151 - the gate step
+Thu 10 Feb PR 114, dawn to eight. Eden POV. Ysolde's noon meeting postponed until the claim is settled ("Stand where you can be seen"). A boy in a new grey cloak (eleven buttons, Okoru counts them) claims the house of Duke Argentine from the gate step. Eden asks the tailor's name; the boy cannot answer. The boy hums Strent's slow lullaby (ch 8, the vice-headmaster's tune). A man in a brown coat leaves the fountain; Clara follows and counts his steps. The bread woman returns a paper: a shop on Tanner's Row, "fitting for the Thirteenth". Lysette stays under the arch and does not come down.
+hook: threat (the lullaby; the brown coat walks off towards the tanning road) | htype: threat | open: who taught the boy the song? who paid for the cloak?
+
+## Ch 152 - the chalk mark
+Fri 11 Feb PR 114. Eden POV. The shop on Tanner's Row is shut; its bell hook is empty and the lock is new. A neighbour says the cutter left Wednesday night with two men and a cart, humming the same slow tune. In the back room, a cloak with eleven brass pins and a chalk mark (circle with a hooked line, the cutter's mark). A cold broth cup left half drunk. In the stove, a brown ledger; the last page: "Spring. One cloak, grey, fitted. Eleven pins. For the Thirteenth." and, in pencil, "Paid".
+hook: question (who paid for the cloak and wrote Paid?) | htype: question | open: where is the cutter? who wrote the word Paid?
+
+## Ch 153 - receipts
+Mon 14 Feb PR 114. Eden POV. Clara and Rowan examine the cloak: the weave is the riding-cloak cloth of the Duke's old hunt (the lake hunt, two summers ago); the seam is a mend. The Duke, in the library, admits he gave the torn riding cloak to a tailor on Tanner's Row years ago and never asked for a receipt. Eden asks who the boy on the gate was for; the Duke says "Ask Ysolde. She keeps the box." Greta brings rolls. Clara praises Rowan for holding the gate step; Rowan says he was only frightened of getting it wrong. Felix reports the cat sat on Ysolde's desk; the box has moved upstairs behind a card that says "not yet".
+hook: reversal (the box is no longer in the safe; Ysolde locked it upstairs) | htype: reversal | open: what is in the box? when will Ysolde open it?
+
+## Ch 154 - the pass
+Tue 15 Feb PR 114. Eden POV. At the eleventh bell, the Seal clerk gives Eden a pass: full name, roll number, the house of the guardian (the house of Duke Argentine), and the reason ("To see what was left for me"). The clerk makes three copies; Eden copies them without commas. Lysette waits at the foot of the stairs: she asks him to come alone tomorrow and says she does not want to know what is in the box. Ysolde, behind the locked door: "Tomorrow, Eden. Eleven bells."
+hook: question (tomorrow at eleven bells: will the box open?) | htype: question | open: what does the box hold? what will Lysette do?
+
+## Ch 155 - the letter
+Wed 16 Feb PR 114. Eden POV. At eleven bells Ysolde takes the pass and shows him the box: a plain dark box with a name burned into the lid in a steady hand. Inside, grey felt; a letter sealed in black wax with a red layer over the crack, addressed "Ysolde, the Seal's clerk, for opening when the boy comes"; and a note: "Do not open until the clock of the Duke Argentine is finished. Keep the grey felt. It remembers." Eden takes the letter and does not open it. The seal has a new crack: someone tried to open it. Lysette stands in the doorway and does not come in; she goes down the stairs. Clara on the landing: "Did you open it?" "No." Eden keeps the letter in his coat.
+hook: reveal (the letter is in his hand, unopened; a crack in the seal) | htype: reveal | open: who tried to open the seal? what does the letter say?

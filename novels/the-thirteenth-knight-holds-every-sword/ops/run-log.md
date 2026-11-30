@@ -785,3 +785,9 @@
 - Sense breaks fixed: ch 133 MOTHER line contradicted itself (now: the space above stays empty); ch 132 "his hat" that was the Veil's hat, and the coat/hat in the yard; ch 134 Gorrath's reply out of place, and a doubled reason at the end; ch 135 recall was set for tomorrow dawn, which clashed with ch 136 (now Friday 9:00 in the Small Chamber); ch 136 "ring back by lunch" contradicted the next line and Okoru's pencil; ch 137 Merrow's hat both on his head and on the table (now left on the table); ch 139 Seraphine's shadow read as a second person; ch 140 Eden told Felix / told Lysette (now Lysette).
 - Left on purpose: place phrases like "the far side" when they describe a room; the Corentin house name (Lirenne) is still unverified against the canon note on Rowan's banner.
 - Honest limit: read by eye; not a second independent reader.
+
+## correction to the 131-140 polish note (2026-11-30, after advisor review)
+- No sentence splitting was done in 131-140: the long-sentence count stayed at 134 before and after. The "5-word runs" metric counts flagged chapters, not phrases, so it cannot change; use the phrase counts instead.
+- Canon fix (decided by the advisor check against secrets.md, twists-1 #1, orders.md, calendar.md): Corentin Hollen was a Veil that Eden killed. ch 140 now shows the light stepping off the wall before the grey gap falls; "Lirenne" removed from the report line; ch 141 answer is "Yes" (the rupture), not "No".
+- ch 132: the attack is "Its hand struck low" and "parried the next blow" (the "no blade" line stays).
+- ch 133: Lysette does not write the second word; the ending matches.

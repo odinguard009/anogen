@@ -33,7 +33,7 @@ South of Halveren: Middle Sea, then Okarune. South-west: Ruhnmara. South-east: S
 
 ## Glaceren (Antarctica analog), south pole
 - Ice over black rock. Site of the Emperor's last duel with the Dragon Sepiroth and the First Breach (the Wound).
-- Invasion: 100% since PR 0. Nobody has returned from it.
+- Invasion: 100% since the Breach (BR 550). Nobody has returned from it.
 
 ## Oceans
 - Grey Gulf (Atlantic analog) between Halveren and Vastlund. Middle Sea (Mediterranean analog) between Halveren and Okarune. The Wide Water (Pacific analog) on the far side. The southern seas below about 45 degrees south are Pale (still, grey, silent).

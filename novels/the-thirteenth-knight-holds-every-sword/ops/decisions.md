@@ -114,7 +114,7 @@
 
 ## 2026-11-30 Second Concord sitting in January (owner decision); weekday chain fixed
 - Owner chose: the first sitting ends at noon on 16 Dec PR 113 (ch 119, "just before the holiday break"); the second sitting runs in January PR 114 (ch 121 text: "the sealed hall will ask me ... in January"). The calendar.md Concord line and arc 3 row now say this (the old 12 Oct-20 Nov and 19-20 Nov hall seizure are retired).
-- Outline dates for ch 119-150 were re-planned in tools/canon_dates.py OVERRIDES: ch 120 Fri 17 Dec (school still in term), ch 121 Sat 18 Dec, ch 122 Silverfell 20-31 Dec, ch 123 lake 1-3 Jan, ch 124-150 one chapter per day 4-30 Jan PR 114 (duplicates removed).
+- Outline dates for ch 119-150 were re-planned in tools/canon_dates.py OVERRIDES: ch 120 Fri 17 Dec (school still in term), ch 121 Sat 18 Dec, ch 122 Silverfell 20-31 Dec, ch 123 lake 1-3 Jan, ch 124-150 one chapter per school day 4 Jan to 7 Feb (later correction) PR 114 (duplicates removed).
 - Arc 4 starts 8 Feb PR 114 (spring term), not 4 Jan: the second sitting needs the January weeks. Arc 4 anchors (165 Eden turns 20 on 3 Mar PR 114; graduation 26 June) are unchanged.
 - Weekday chain: calendar.md anchors (Mon 2 Nov PR 112, Mon 4 Jan, Mon 1 Feb, Sat 12 Dec, Sat 12 June) fit calendar years 2026 (PR 112) and 2027 (PR 113). tools/canon_dates.py computes every outline weekday label from that chain and fails on a mismatch; `canon_dates.py --fix` rewrites them (103 outline date fields changed).
 - NOT YET DONE: chapter text 102-121 names weekdays ("on the Friday", "on the Tuesday morning"). Those may now disagree with the outline labels. Check each weekday word against the new outline date before any rewrite of those chapters.

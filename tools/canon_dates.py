@@ -20,41 +20,41 @@ PRYEAR = {112: 2026, 113: 2027, 114: 2028}
 TOKEN = re.compile(r"(?:(Mon|Tue|Wed|Thu|Fri|Sat|Sun) )?(\d{1,2})(?: (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec))?")
 LINE = re.compile(r"^(Ch (\d+) \| date: )([^|]+?)(\s*\|.*)$")
 
-# Planned dates for the first Concord sitting's end and the second sitting (owner decision 2026-11-30).
-# Plain day and month; weekdays and years are computed by fix().
+# Planned dates for ch 119-150 (owner decision 2026-11-30): the first sitting ends 16 Dec PR 113; the second sitting runs
+# 4 Jan to 7 Feb PR 114, one chapter per school day. Weekdays and years are computed by fix().
 OVERRIDES = {
     119: "14 to 16 Dec PR 113",
     120: "17 Dec PR 113",
-    121: "18 Dec PR 113",
+    121: "20 Dec PR 113",
     122: "20 to 31 Dec PR 113",
     123: "1 to 3 Jan PR 114",
     124: "4 Jan PR 114",
     125: "5 Jan PR 114",
     126: "6 Jan PR 114",
     127: "7 Jan PR 114",
-    128: "8 Jan PR 114",
-    129: "9 Jan PR 114",
-    130: "10 Jan PR 114",
-    131: "11 Jan PR 114",
-    132: "12 Jan PR 114",
-    133: "13 Jan PR 114",
-    134: "14 Jan PR 114",
-    135: "15 Jan PR 114",
-    136: "16 Jan PR 114",
-    137: "17 Jan PR 114",
-    138: "18 Jan PR 114",
-    139: "19 Jan PR 114",
-    140: "20 Jan PR 114",
-    141: "21 Jan PR 114",
-    142: "22 Jan PR 114",
-    143: "23 Jan PR 114",
-    144: "24 Jan PR 114",
-    145: "25 Jan PR 114",
-    146: "26 Jan PR 114",
-    147: "26 Jan PR 114",
-    148: "26 Jan PR 114",
-    149: "27 to 28 Jan PR 114",
-    150: "28 to 30 Jan PR 114",
+    128: "10 Jan PR 114",
+    129: "11 Jan PR 114",
+    130: "12 Jan PR 114",
+    131: "13 Jan PR 114",
+    132: "14 Jan PR 114",
+    133: "17 Jan PR 114",
+    134: "18 Jan PR 114",
+    135: "19 Jan PR 114",
+    136: "20 Jan PR 114",
+    137: "21 Jan PR 114",
+    138: "24 Jan PR 114",
+    139: "25 Jan PR 114",
+    140: "26 Jan PR 114",
+    141: "27 Jan PR 114",
+    142: "28 Jan PR 114",
+    143: "31 Jan PR 114",
+    144: "1 Feb PR 114",
+    145: "2 Feb PR 114",
+    146: "3 Feb PR 114",
+    147: "3 Feb PR 114",
+    148: "3 Feb PR 114",
+    149: "4 Feb PR 114",
+    150: "7 Feb PR 114",
 }
 
 
@@ -130,10 +130,20 @@ def check():
     return out
 
 
+WINTER_ROTATION = range(31, 51)  # arc 1 ch 31-50: the Winter Rotation on the Wall is a posting, not a school week
+
+
+def weekend_exempt(n, seg):
+    if re.search(r"\b(19|2\d|3[01]) Dec|\b[1-3] Jan\b", seg):
+        return True  # holiday window (19 Dec to 3 Jan)
+    if re.search(r"\b12 Dec\b", seg):
+        return True  # Lantern Ball (Saturday 12 Dec, PR 112)
+    if re.search(r"\b12 Jun\b", seg) and 86 <= n <= 89:
+        return True  # Founders' Day parade (Saturday 12 Jun, ch 86-89)
+    return n in WINTER_ROTATION
+
+
 def weekend_warnings():
-    holiday = re.compile(r"\b(19|2\d|3[01]) Dec|\b[1-3] Jan\b")
-    exception = re.compile(r"\b12 (Dec|Jun)\b")
-    weekend = re.compile(r"\b(Sat|Sun)\b")
     out = []
     for f in outline_files():
         for line in read(f).split(chr(10)):
@@ -142,11 +152,55 @@ def weekend_warnings():
                 continue
             n = int(m.group(2))
             seg = m.group(3).strip()
-            if holiday.search(seg) or exception.search(seg):
-                continue  # holiday window; Lantern Ball and Founders' Day are the weekend exceptions
-            if weekend.search(seg):
+            if weekend_exempt(n, seg):
+                continue
+            if re.search(r"\b(Sat|Sun)\b", seg):
                 out.append(("WARNING", f"outline ch {n}", f"weekend date '{seg}' (weekday rule: school weeks are Mon-Fri)"))
     return out
+
+
+def row_check():
+    """Calendar arc rows must start and end on the outline dates of their first and last chapters."""
+    out = []
+    dates = {}
+    for f in outline_files():
+        for line in read(f).split(chr(10)):
+            m = LINE.match(line)
+            if m:
+                dates[int(m.group(2))] = m.group(3).strip()
+    def span(seg, n):
+        sp = parse_span_safe(seg, n)
+        return sp
+    for line in read(STORY / "bible" / "calendar.md").split(chr(10)):
+        m = re.match(r"^\|\s*(\d+) [^|]*\|\s*(\d+)-(\d+)\s*\|\s*([^|]+)\|", line)
+        if not m:
+            continue
+        a, bb = int(m.group(2)), int(m.group(3))
+        if a not in dates or bb not in dates:
+            continue
+        row_tokens = re.findall(r"(\d{1,2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)", m.group(4))
+        first = dates[a]
+        last = dates[bb]
+        fs = span(first, a)
+        ls = span(last, bb)
+        if fs and row_tokens:
+            fd = (int(row_tokens[0][0]), row_tokens[0][1])
+            if fd != (fs[0].day, cd_mon(fs[0].month)):
+                out.append(("WARNING", f"calendar arc row {m.group(1)}", f"starts {fd[0]} {fd[1]}; outline ch {a} starts {fs[0].day} {cd_mon(fs[0].month)}"))
+        if ls and row_tokens:
+            ld = (int(row_tokens[-1][0]), row_tokens[-1][1])
+            if ld != (ls[1].day, cd_mon(ls[1].month)):
+                out.append(("WARNING", f"calendar arc row {m.group(1)}", f"ends {ld[0]} {ld[1]}; outline ch {bb} ends {ls[1].day} {cd_mon(ls[1].month)}"))
+    return out
+
+
+def cd_mon(m):
+    return MON[m - 1]
+
+
+def parse_span_safe(seg, n):
+    import canon_repair
+    return canon_repair.parse_span(seg, n)
 
 
 def fix():
@@ -174,7 +228,7 @@ def fix():
 def main():
     if "--fix" in sys.argv:
         print(f"date fields rewritten: {fix()}")
-    res = check() + weekend_warnings()
+    res = check() + weekend_warnings() + row_check()
     for level, where, msg in res:
         print(f"{level}: {where}: {msg}")
     errs = sum(1 for r in res if r[0] == "ERROR")

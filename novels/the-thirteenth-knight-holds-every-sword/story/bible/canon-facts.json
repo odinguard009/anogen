@@ -56,5 +56,17 @@
       "what": "Hush moves faster since PR 93 (invaders.md)",
       "pattern": "Since then the Hush"
     }
+  ],
+  "retired": [
+    "proposal (ch )?600\\b",
+    "full engagement at 600",
+    "12 Oct to 20 Nov",
+    "19-20 Nov",
+    "146-150 hall seized \\(19",
+    "142 years",
+    "since the First Breach",
+    "100% since PR 0",
+    "real draw \\(125\\)",
+    "sits 12 Oct"
   ]
 }

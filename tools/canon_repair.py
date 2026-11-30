@@ -57,8 +57,8 @@ def fmt(start, end, pr):
 def repaired(seg, n, prev_start):
     if HOLIDAY.search(seg):
         return None
-    if EXCEPT.search(seg) and (re.search(r"12 Dec", seg) or 86 <= n <= 89):
-        return None  # Lantern Ball (12 Dec) and the Founders' Day parade (ch 86-89, 12 Jun)
+    if cd.weekend_exempt(n, seg):
+        return None  # holiday, Lantern Ball, Founders' Day parade, Winter Rotation (see canon_dates.weekend_exempt)
     span = parse_span(seg, n)
     if span is None:
         return None
@@ -90,7 +90,9 @@ def run(apply=False):
             if n >= 101 and "PR " not in seg:
                 continue
             new = repaired(seg, n, prev)
-            if new is not None and new != seg:
+            def _nowd(x):
+                return re.sub(r"(Mon|Tue|Wed|Thu|Fri|Sat|Sun) ", "", x)
+            if new is not None and _nowd(new) != _nowd(seg):
                 changes.append((n, seg, new))
                 if apply:
                     lines[i] = m.group(1) + cd.label(new, n) + m.group(4)

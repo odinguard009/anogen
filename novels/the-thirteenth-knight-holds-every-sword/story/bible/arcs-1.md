@@ -9,7 +9,7 @@ Growth: Eden smiles at Lysette once (26). Felix: first relic. Lysette starts dou
 Resolution: the nest is destroyed, two of three students saved, the Ashen cell broken; Eden and Lysette become real friends (roof dance); Felix holds a relic and keeps the secret without asking.
 Hook: the dying Crown: "The Tailor sends regards to Liora's boy." Someone knows his mother's name.
 
-## Arc 2 Lanterns and Ledgers (51-100) economic + court. Year 5 spring, 8 Feb to 26 June PR 113 (Founders' Day parade 12 June, ch 86-89) (Eden turns 19 on 3 Mar, ch 58).
+## Arc 2 Lanterns and Ledgers (51-100) economic + court. Year 5 spring, 8 Feb to 25 June PR 113 (Founders' Day parade 12 June, ch 86-89) (Eden turns 19 on 3 Mar, ch 58).
 Q: who profits from the fear? Enemy: the Lanternhouse Compact (Ambrose Kell) selling unstable stones to the Ashen Crowns; the Iron Faction (Archduke Halberg) pushing a war budget.
 Beats: Ambrose Kell introduced, smiling, "I always want one more" (55); Silver Lists tourney (60-67; Eden "loses" in the quarterfinal to protect his cover, Valerius furious); a Thirteenth Vigil raid on a Lanternhouse warehouse collides with a Justiciar Seal raid led by Lysette's mother; Lysette lets Rowan go (85, quietly, in the garden); Hald unlocks (80); Doorstep (70); grafts are Hush flesh (91); Volkhovar money behind Lanternhouse (79 ledger named, 92 read to the council).
 Tactics: tourney duel reading crowd shadows; warehouse of volatile stones (no fire, doors only); rooftop sniper duel with Hald.

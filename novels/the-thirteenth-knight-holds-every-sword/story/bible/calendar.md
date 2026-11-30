@@ -7,7 +7,7 @@ PR = Pale Reckoning year (years since the Reckoning, PR 0). BR = years before it
 - Winter break: 19 Dec to 3 Jan. Year 5 only: the Winter Rotation on the Southern Wall, 4 Jan to 1 Feb (four weeks, live Hushborn, supervised).
 - Spring term: 8 Feb to 25 June. Silver Lists tourney in March. Founders' Day (the school's founding, PR 9): 12 June (a Saturday in PR 113), parade through Solmarch. Finals 21-25 June.
 - Summer: July and August. Every student serves a three-week Summer Posting on the Wall or an escort route in the summers before Years 3, 4 and 5 (PR 110, 111, 112), so each Year 5 student has three Postings behind them at ch 1. They are where the circle got real combat experience (power-system.md section 17). A fourth Posting follows Year 5 (summer PR 113, told in passing).
-- Year 6 autumn: 1 Sept. The Concord of Solmarch sits in two parts: the first sitting from 27 Oct to 16 Dec PR 113 (adjourned for the holiday at noon, ch 119); the second sitting from 4 to 30 Jan PR 114 in the sealed old hall (ch 124-150). Graduation Day: 26 June of Year 6 (PR 114); postings start 1 July.
+- Year 6 autumn: 1 Sept. The Concord of Solmarch sits in two parts: the first sitting from 27 Oct to 16 Dec PR 113 (adjourned for the holiday at noon, ch 119); the second sitting from 4 Jan to 7 Feb PR 114 in the sealed old hall (ch 124-150). Graduation Day: 26 June of Year 6 (PR 114); postings start 1 July.
 
 ## Eden
 - Born 3 March PR 94. Age 18 when the story opens (turned 18 on 3 March PR 112). Turns 19 on 3 March PR 113 (ch ~58). Turns 20 on 3 March PR 114 (ch ~165). Graduates at 20.
@@ -18,10 +18,10 @@ PR = Pale Reckoning year (years since the Reckoning, PR 0). BR = years before it
 ## Arc calendar (day anchors per chapter range)
 | Arc | Chapters | Dates | Days | Anchors |
 |---|---|---|---|---|
-| 1 The Rooftop | 1-50 | Mon 2 Nov PR 112 to Mon 1 Feb PR 113 | 92 | 1-3: Mon 2 and Tue 3 Nov (roof; first day; first Vigil night). 4-10: Wed 4 to Fri 13 Nov. 11-19: Sat 14 Nov to Fri 4 Dec. 20-23: Sat 5 to Wed 9 Dec. 24-26: the Ball, Sat 12 Dec. 27: Mon 14 to Fri 18 Dec (finals). 28-30: Sat 19 to Wed 23 Dec (Silverfell). 31-50: the Wall, Mon 4 Jan to Mon 1 Feb (31-35: 4-11 Jan; 36-40: 13-18 Jan; 41-45: 19-26 Jan; 46-50: 27 Jan to 1 Feb, the nest). The per-chapter dates in outline/arc-1.md follow this row |
-| 2 Lanterns and Ledgers | 51-100 | 8 Feb to 26 June PR 113 | 125 | 51-57 Feb; 58 Eden turns 19 (3 Mar); 60-68 Silver Lists (March); 69-95 April to May; 86-89 Founders' Day parade, 12 June; 90-100 aftermath to 26 June |
+| 1 The Rooftop | 1-50 | Mon 2 Nov PR 112 to Mon 1 Feb PR 113 | 92 | 1-3: Mon 2 and Tue 3 Nov (roof; first day; first Vigil night). 4-10: Wed 4 to Fri 13 Nov. 11-19: Mon 16 Nov to Fri 4 Dec. 20-23: Mon 7 to Wed 9 Dec. 24-26: the Ball, Sat 12 Dec. 27: Mon 14 to Fri 18 Dec (finals). 28-30: Sat 19 to Wed 23 Dec (Silverfell). 31-50: the Wall, Mon 4 Jan to Mon 1 Feb (31-35: 4-11 Jan; 36-40: 13-18 Jan; 41-45: 19-26 Jan; 46-50: 27 Jan to 1 Feb, the nest). The per-chapter dates in outline/arc-1.md follow this row |
+| 2 Lanterns and Ledgers | 51-100 | 8 Feb to 25 June PR 113 | 125 | 51-57 Feb; 58 Eden turns 19 (3 Mar); 60-68 Silver Lists (March); 69-95 April to May; 86-89 Founders' Day parade, 12 June; 90-100 aftermath to 25 June |
 | (summer) | n/a | July-Aug PR 113 | 62 | Summer Posting on the Wall (three weeks) and the Argentine household at Silverfell; told in passing in 101-102, never a full arc |
-| 3 The Concord | 101-150 | 1 Sept PR 113 to 30 Jan PR 114 | ~152 | Year 6 begins; 105 first delegate killed (mid Oct); 120 exhibition duel (17 Dec PR 113); 140 Lysette proves it (20 Jan PR 114); 146-148 hall seized (26 Jan PR 114); 150 arc close (30 Jan); Lantern Ball of Year 6 skipped by the plot |
+| 3 The Concord | 101-150 | 1 Sept PR 113 to 7 Feb PR 114 | ~160 | Year 6 begins; 105 first delegate killed (mid Oct); 120 exhibition duel (17 Dec PR 113); 140 Lysette proves it (26 Jan PR 114); 146-148 hall seized (3 Feb PR 114); 150 arc close (7 Feb PR 114); Lantern Ball of Year 6 skipped by the plot |
 | 4 Argentine | 151-200 | 8 Feb to 30 June PR 114 | ~144 | 155 the letter; 160 declaration; 165 Eden turns 20 (3 Mar); 176 seal breaks; 190-199 graduation coup, 24-26 June; 200 graduation 26 June, then 30 June |
 | 5 The Teeth | 201-250 | July to Dec PR 114 | ~180 | Graduates posted 1 July |
 | 6 Across the Middle Sea | 251-300 | Jan to Aug PR 115 | | |
@@ -31,7 +31,7 @@ PR = Pale Reckoning year (years since the Reckoning, PR 0). BR = years before it
 | 10 Heaven Gate: The Trial | 426-450 | PR 117 | | trial 441-445; forgetting 420-445; confession 450 |
 | 11 The Skyspine | 451-500 | PR 118 | | |
 | 12 The Ten Thrones | 501-550 | PR 119 | | |
-| 13 The Pale | 551-600 | PR 120 | | proposal 600 |
+| 13 The Pale | 551-600 | PR 120 | | proposal after 637 |
 | 14 Titanfall | 601-650 | PR 121 | | confession 637 |
 | 15 The Ledger of Souls | 651-700 | PR 122 | | |
 | 16 The Void Road | 701-750 | PR 123 | | |

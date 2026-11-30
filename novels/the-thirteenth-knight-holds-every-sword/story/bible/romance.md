@@ -25,6 +25,6 @@ RR5. Confessions are per pair and need both names in the same paragraph (reveal-
 RR6. No sexual content (romance_check.py explicit_words, ERROR).
 RR7. Eden's feelings are shown only through actions and objects (romance-plan.md section 4). The camera never enters his feeling. Others may say what they feel.
 RR8. A romance beat never sits inside a tense or grief scene (the Vault, the Wound, graft horror, the first sitting's Theodora question, Rowan's refusal). It goes before or after the key beat, as with comedy.
-RR9. Ordering: the proposal of Eden and Lysette comes after the confession (romance-plan.md, Conflicts 1). The owner must confirm before the pinned "full engagement at 600" in series.md is changed.
+RR9. Ordering: the proposal of Eden and Lysette comes after the confession (637). Decided by the owner 2026-11-30 (romance-plan.md).
 
 Status (2026-11-30): the plan is written; the checker is being made stage-aware; the chapters are NOT changed yet. The retrofit map is in romance-plan.md and waits for the owner's order.

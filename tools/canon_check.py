@@ -36,6 +36,26 @@ def outline_lines():
     return rows
 
 
+def retired_check():
+    """Text that was retired by an owner decision must not appear in the story bible, outline, or engine files."""
+    cfg = json.loads(read(STORY / "bible" / "canon-facts.json", "{}") or "{}")
+    out = []
+    roots = [STORY / "bible", STORY / "outline", STORY / "brief.md"]
+    files = []
+    for r in roots:
+        files += list(r.glob("*.md")) if r.is_dir() else [r]
+    engine = STORY.parents[2] / "engine"
+    if engine.is_dir():
+        files += list(engine.glob("*.md"))
+    for pat in cfg.get("retired", []):
+        rx = re.compile(pat, re.I)
+        for f in files:
+            for i, line in enumerate(read(f).split(chr(10)), 1):
+                if rx.search(line):
+                    out.append(("ERROR", f"{f.name}:{i}", f"retired text '{pat}' (decision): {line.strip()[:90]}"))
+    return out
+
+
 def check():
     out = []
     series = read(STORY / "outline" / "series.md")
@@ -65,6 +85,7 @@ def check():
         if not re.search(fct["pattern"], text):
             out.append(("ERROR", fct["file"], f"pinned fact missing: {fct['what']}"))
     out += canon_dates.check()
+    out += retired_check()
     return out
 
 

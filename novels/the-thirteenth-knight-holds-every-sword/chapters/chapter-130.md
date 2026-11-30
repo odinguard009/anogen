@@ -2,7 +2,7 @@
 
 The keys were still missing on the morning of the twelfth. The steward had searched the stair, the cabinets, the cloakroom and the bins by the kitchen door. He had found a glove, a broken chalk, and a half-eaten pear. He had not found three keys.
 
-"Someone has them," said the Seal woman, at breakfast. She was sitting at the far end of the long table in the hall, with her ledger open beside her plate. She did not eat. She turned the pages with one finger and did not look up.
+"Someone has them," said the Seal woman, at breakfast. She was sitting at the top of the long table in the hall, with her ledger open beside her plate. She did not eat. She turned the pages with one finger and did not raise her eyes.
 
 "Someone always has them," said Felix, through a mouthful of bread. "That is the whole point of keys."
 
@@ -56,7 +56,7 @@ The usher took it between two fingers, as if it might bite him. He read it. His 
 
 Okoru, sitting on the bottom step with his hat in his lap, made a long, low sound of deep understanding. Clara coughed into her list. Rowan put his head down on the table and began to shake.
 
-The usher did not look at any of them. He looked at the boy with the stiff face of a man who has been told a fact that does not fit his plan.
+The usher did not glance at any of them. He looked at the boy with the stiff face of a man who has been told a fact that does not fit his plan.
 
 "You were not in the hall last night," said the usher.
 
@@ -100,7 +100,7 @@ Eden did not laugh. He had gone back to the table, and sat down beside Seraphine
 
 Then Eden looked at the empty chairs along the wall.
 
-There were six doors on the far side of the hall. Four were locked. Two stood open, with a steward at each one.
+There were six doors on the other side of the hall. Four were locked. Two stood open, with a steward at each one.
 
 He counted them again, from the table, and then from the stair, and then from the doorway of the east store, when the steward let him look in. The store was narrow and dark and smelled of oil. The cabinets along the back wall had brass locks. Three of the locks were bright and new. The keyholes were clean.
 
@@ -116,7 +116,7 @@ The steward, standing at Eden's shoulder in the doorway, looked at the wall of c
 
 "Then count them with me," said Eden.
 
-They counted together. The steward's hands shook a little as he went along the wall. He was an honest man, Eden thought, and he did not like being made a fool of in front of a bird. The steward went left, and Eden went right, and they met at the end of the wall. Nine locks. Nine brass plates. Six of the cabinets had their doors shut and their bolts run home. Three had their doors shut and their bolts open, and their keyholes empty, and the wood around each lock was pale and fresh.
+They counted together. The steward's hands shook a little as he went along the wall. He was an honest man, Eden thought, and he did not like being made a fool of in front of a bird. The steward went left, and Eden went right. They met at the end of the wall. Nine locks. Nine brass plates. Six of the cabinets had their doors shut and their bolts run home. Three had their doors shut and their bolts open. Their keyholes were empty, and the wood around each lock was pale and fresh.
 
 "They were forced," said the steward.
 
@@ -130,7 +130,7 @@ The steward swallowed. He wiped his hand on his coat and did not look at the bra
 
 Eden looked back across the hall. Pell had sat down on the bottom step beside Okoru, and was eating a roll he had found in his pocket. He looked completely at ease, as if he had been arrested many times and found the experience restful.
 
-"Who could do that?" he asked.
+"Who could do that?" the steward asked.
 
 "A person who had every key on the ring," said Eden. "And who could count to seven without making a mistake."
 
@@ -144,7 +144,7 @@ It was a pass card. It was the same kind that every delegate and aide carried, p
 
 Seraphine turned the card over. Then she turned it back. Then she held it up to the window, and tilted it, and looked at the light that came through.
 
-"Seraphine," said Felix, from the far end of the table. He had stopped laughing. "What is it?"
+"Seraphine," said Felix, from the other end of the table. He had stopped laughing. "What is it?"
 
 She did not answer him at once.
 
@@ -154,7 +154,7 @@ Felix got up and came down the table. Eden got up too. Clara and Rowan turned ro
 
 Seraphine held out the card, flat on her palm. The paper was grey and clean. The seal was pressed firmly into the lower corner, where it should be. But the corner where the number always went was blank. It was as smooth as the day it had been cut.
 
-"I had it at breakfast," said Seraphine. "I checked it in my room this morning, before the sitting. I put it in my notebook at the front, and I have not let go of the notebook since." She looked at Felix. Then she looked at Eden. "It was numbered yesterday. I know it was. I read it myself at the gate."
+"I had it at breakfast," said Seraphine. "I checked it in my room this morning, before the sitting. I put it in my notebook at the front. I have not let go of the notebook since." She looked at Felix. Then she looked at Eden. "It was numbered yesterday. I know it was. I read it myself at the gate."
 
 Felix took the card very gently out of her hand, as if it might break. He turned it over. He held it up to the light.
 
@@ -170,7 +170,7 @@ Felix took the card very gently out of her hand, as if it might break. He turned
 
 "Or it was cut to be read only once," said Clara, from behind him. "By the person who needed to see it, and nobody else."
 
-Eden looked at the card in Felix's fingers. He thought of the three bright locks in the store, and the clean keyholes, and the careful line in the brass. He thought of a pigeon on a beam, and a boy who had come for bread, and the steward's face going slack.
+Eden looked at the card in Felix's fingers. He thought of the three bright locks in the store, and the clean keyholes. He thought of the careful line in the brass. He thought of a pigeon on a beam, and a boy who had come for bread, and the steward's face going slack.
 
 Every number in the hall had a place. Every place had a name. Eden had counted them all for a week, and each count had come out right, or at least close enough to fix.
 

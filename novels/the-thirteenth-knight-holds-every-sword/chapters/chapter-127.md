@@ -6,7 +6,7 @@ It came up the hill from the lower city, thin and far away, like a dog barking a
 
 He got up and dressed quickly. His hands were cold on the buttons.
 
-By the time he reached the north gate, the square below had filled. It was not a crowd of angry people. Eden saw that at once, and it made the back of his neck go tight. The people in the square were not angry. They were paid. He could see it in the way they stood, in rows, with their hands in their pockets and their faces bored, waiting for a signal that had not come yet.
+By the time he reached the north gate, the square below had filled. It was not a crowd of angry people. Eden saw that at once, and it made the back of his neck go tight. The people in the square were not angry. They were paid. He could see it in the way they stood. They stood in rows, with their hands in their pockets and their faces bored, waiting for a signal that had not come yet.
 
 "Good morning," said Felix, from behind him. "You look like a man who has been told a secret he did not want."
 
@@ -70,7 +70,7 @@ She turned the paper round and pushed it across the desk.
 
 Eden read it.
 
-The first line said that the academy had no student named in the notice. The second said that the academy had checked its roll three times, against the seals and the witness lists. The third said that the claimant's three witnesses had not been named in the academy's own records. The fourth line was about the boy from the bakery, and it was short, and it said only that the boy worked in the kitchens and was free to walk wherever he liked.
+The first line said that the academy had no student named in the notice. The second said that the academy had checked its roll three times, against the seals and the witness lists. The third said that the claimant's three witnesses had not been named in the academy's own records. The fourth line was about the boy from the bakery. It was short. It said only that the boy worked in the kitchens and was free to walk wherever he liked.
 
 Lines five to nine were about the rules of the Order Council. They were dry and careful. Each one closed a door.
 
@@ -102,7 +102,7 @@ Then he set the pen down, very carefully, beside the paper, and left the tenth l
 
 When Eden came back down to the square, the shouting had changed.
 
-Clara was waiting at the bottom of the steps. She had a list in one hand, written on the back of a bakery bill, and a pencil in her teeth. Rowan stood beside her with his shield on his arm and a look of gloomy patience on his face.
+Clara was waiting at the foot of the steps. She had a list in one hand, written on the back of a bakery bill, and a pencil in her teeth. Rowan stood beside her with his shield on his arm and a look of gloomy patience on his face.
 
 "Four shops closed on the river road this morning," said Clara, taking the pencil out of her mouth. "The butcher, the two tailors, and the man who sells lamp oil. They put up their shutters and walked into the square with their hands in their pockets, like everybody else. Their wives are standing at the back now, looking very cross."
 
@@ -122,7 +122,7 @@ It was slower. The paid voices had dropped into a steady beat, and the name went
 
 Eden stood on the top step and looked down at the crowd.
 
-He saw the same faces he had seen before, in rows, with their hands in their pockets. He saw a fat man selling pies at the edge of the square, who was not shouting at all. He saw a girl with a basket of apples, who looked up at the gate and then quickly down again.
+He saw the same faces he had seen before, in rows, with their hands in their pockets. He saw a fat man selling pies on the rim of the square, who was not shouting at all. He saw a girl with a basket of apples, who looked up at the gate and then quickly down again.
 
 Then he saw the two men at the front.
 
@@ -134,7 +134,7 @@ They faced the wearers' own chests. Anyone standing in front of the men could se
 
 Eden had seen one badge like that before.
 
-It had been on the Wall. It had been pinned to the coat of a man who was lying very still in the snow, with his eyes open, and nobody had turned it round for Eden to read. It had not been a Knight's badge, or a clerk's. It had been the same grey, and the same size, and the same careful way of being hidden.
+It had been on the Wall. It had been pinned to the coat of a man lying still in the snow, with his eyes open. Nobody had turned it round for Eden to read. It had not been a Knight's badge, or a clerk's. It had the same grey, the same size, and the same careful way of being hidden.
 
 The shouting went on. Two short. One long.
 
@@ -162,7 +162,7 @@ Felix let out a long breath. "Who do they work for?" he asked.
 
 Eden did not answer at once. He was counting. The men had not moved. Their badges were turned away from the square, from the gate, from him, and from every person in it who might have read the grey metal and understood it.
 
-He had counted two badges. He had counted two men. He had counted the shouts, and the lines, and the lamps in the cellar, and the steps on the stairs of the north gate, and each of those numbers had come out right in the end.
+He had counted two badges. He had counted two men. He had counted the shouts, the lines, the lamps in the cellar, and the steps on the stairs of the north gate. Each of those numbers had come out right in the end.
 
 This one did not.
 

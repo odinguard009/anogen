@@ -2,7 +2,7 @@
 
 On Monday the academy yard was wet and grey, and the practice posts had been painted again in the night. The paint was still tacky. Rowan had already got a line of it on his sleeve.
 
-The sergeant had come out at seven with a pot of paint in one hand and a bad temper in the other. He had ordered two students to the armoury for new practice blades, because the old ones had split, and then he had sent a third student after them because he did not trust the first two to come back. Nobody had seen the third student since. Clara said he was probably still in the armoury, arguing about the weight of a sword.
+The sergeant had come out at seven with a pot of paint in one hand and a bad temper in the other. He had ordered two students to the armoury for new practice blades, because the old ones had split. Then he had sent a third student after them, because he did not trust the first two to come back. Nobody had seen the third student since. Clara said he was probably still in the armoury, arguing about the weight of a sword.
 
 "It is supposed to be a shade of green," he said, holding up his arm. "The sergeant chose it. I think he was trying to make us sick."
 
@@ -14,7 +14,7 @@ The sergeant had come out at seven with a pot of paint in one hand and a bad tem
 
 "There is a little," said Rowan, squinting up at the cloud. "Look. There, behind the tower. I can see it thinking about coming out."
 
-Eden did not look up. He was standing at the edge of the yard with a wooden practice blade in one hand and his other hand flat on the nearest post. The post was cold and damp. He was counting the nails in its side. There were eleven, and two of them had been hammered in crooked, and one had been bent over and pushed back flat as if someone had changed their mind about it.
+Eden did not look up. He was standing at the rim of the yard with a wooden practice blade in one hand and his other hand flat on the nearest post. The post was cold and damp. He was counting the nails in its side. There were eleven, and two of them had been hammered in crooked, and one had been bent over and pushed back flat as if someone had changed their mind about it.
 
 He had counted the nails twice before he heard Rowan's voice again.
 
@@ -74,7 +74,7 @@ Rowan was looking at Lysette's hair. She had a thin dark band tied round it, at 
 
 "I was careful."
 
-Then Lysette moved her head. She turned it back, slowly, towards the wall at the back of the yard, and her profile went still, and she did not look at him at all.
+Then Lysette moved her head. She turned it back, slowly, towards the wall at the back of the yard, and her profile went still, and she did not glance at him at all.
 
 Rowan saw it. Eden saw him see it. It was like watching a man walk into a door he had not seen, and realise only after his nose had hit the wood.
 
@@ -126,7 +126,7 @@ Rowan's face went red.
 
 "So, yes," said Clara. "You have always been this slow. It is part of your charm. Nobody would want you any other way." She let go of his arm and picked the blade up off the post and handed it back to him, handle first. "But you are not stupid. Eden is not stupid either. He is only quiet. He saw it. He is pretending he did not."
 
-Eden, at the far post, did not look round.
+Eden, at the far post, did not turn round.
 
 He was counting the nails again. There were eleven. The bent one had not moved. The two crooked ones were still crooked, and the paint had dried a little on the wood, and across the yard the arch was empty, and Lysette had gone through it without looking back.
 
@@ -140,7 +140,7 @@ Rowan stood very still, holding his blade.
 
 * * *
 
-The sergeant called them back to the line at ten. Rowan took his place in the front rank without a word, and when the sergeant shouted at him to dress the line he dressed it, and then dressed it again, and did not look at the arch once more. He stood straight, his shield on his arm, his face set and calm, and when the drill began he moved on the count, every time, a breath before anyone else. It was the best Eden had seen him move in weeks.
+The sergeant called them back to the line at ten. Rowan took his place in the front rank without a word, and when the sergeant shouted at him to dress the line he dressed it, and then dressed it again, and did not glance at the arch again. He stood straight, his shield on his arm, and his face set and calm. When the drill began he moved on the count. He moved every time, a breath before anyone else. It was the best Eden had seen him move in weeks.
 
 Eden watched him from the end of the line. He saw Rowan's eyes flick once towards the arch, and then away.
 

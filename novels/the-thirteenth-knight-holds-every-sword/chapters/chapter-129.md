@@ -2,7 +2,7 @@
 
 The hall gate opened at half past seven on the eleventh of January, and the Seal was already waiting behind it.
 
-The Seal had checked every name at every sitting since the first one. Clara had explained this on the walk over, while Rowan complained about the cold. Every delegate, every aide, every clerk, every guest with a paper pass. A name on the list was a name that had been seen by a Seal officer with their own eyes. A name not on the list was simply not in the room, however loudly it argued.
+The Seal had checked every name at every sitting since the first one. Clara had explained this on the walk over, while Rowan complained about the cold. Every delegate, every aide, every clerk, and every guest with a paper pass was checked. A name on the list was a name that a Seal officer had seen with their own eyes. A name not on the list was simply not in the room, however loudly it argued.
 
 "That sounds very tidy," Eden had said.
 
@@ -46,11 +46,11 @@ Felix walked close beside him. He was not talking. For once, he was very quiet, 
 
 Seraphine had moved.
 
-Eden saw it when the ring turned. She had been on the far side, opposite him, the way the Wall square had put her. But somewhere between the yard and the gate, she had shifted, one step at a time, until she stood at Felix's right shoulder. Her scarf was wound twice round her neck. Her red notebook was pressed flat against her coat, under one arm.
+Eden saw it when the ring turned. She had been on the far side, opposite him, the way the Wall square had put her. But somewhere between the yard and the gate, she had shifted. She had moved one step at a time, until she stood at Felix's right shoulder. Her scarf was wound twice round her neck. Her red notebook was pressed flat against her coat, under one arm.
 
 She stood nearer to Felix than she stood to Eden.
 
-She did not say why. She did not look at Felix either. She only kept her eyes on the gate, and her step matched his, and when the ring turned again, she turned with it, so that the scarf brushed his sleeve.
+She did not say why. She did not glance at Felix either. She only kept her eyes on the gate, and her step matched his, and when the ring turned again, she turned with it, so that the scarf brushed his sleeve.
 
 Felix noticed. Eden saw his mouth open, and then close, and then open again with a kind of helpless delight on his face that he did not try to hide.
 
@@ -66,7 +66,7 @@ Felix noticed. Eden saw his mouth open, and then close, and then open again with
 
 Felix walked straight. He did it with great dignity, and his ears went pink.
 
-Eden kept his eyes on the gate. He did not look at Seraphine's scarf, or her notebook, or the place where her step had changed. He counted the spikes on the iron arch instead. There were nineteen. Two of them had been bent, and one had been sawn off at the tip and never filed.
+Eden kept his eyes on the gate. He did not glance at Seraphine's scarf, or her notebook, or the place where her step had changed. He counted the spikes on the iron arch instead. There were nineteen. Two of them had been bent, and one had been sawn off at the tip and never filed.
 
 It was a neat way to think about something else. He did not feel it helped.
 
@@ -104,7 +104,7 @@ Rowan looked back at them. Then he looked at the door, which was standing open b
 
 "Oh," said Rowan. "Well. I do hold the door, sometimes."
 
-Okoru made a small, delighted noise, like a man who has been waiting all morning for a joke and has finally been given one. Clara pressed her lips together so hard they went white. Felix began to laugh and could not stop, and had to hold on to the nearest pillar.
+Okoru made a small, delighted noise. He looked like a man who had waited all morning for a joke and had finally been given one. Clara pressed her lips together so hard they went white. Felix began to laugh and could not stop. He had to hold on to the nearest pillar.
 
 Seraphine did not laugh. She looked at the sweep list with narrowed eyes, then at the clerk, then at Eden.
 
@@ -122,7 +122,7 @@ Clara frowned at her own list, folded small in her palm. "Five?"
 
 Clara looked down at the list. Then she looked up at the clerk, who was still frowning at his paper, and her mouth went thin.
 
-"Yes," she said. "Yes, I think I can see which one." "And wanted to make sure the Seal saw him three times."
+"Yes," she said. "Yes, I think I can see which one."
 
 The Seal woman, behind her table, closed her ledger with a soft snap. "Seen," she said. "All four. Move along."
 
@@ -138,7 +138,7 @@ They were inside the hall. The ring broke up at last, in a loose straggle across
 
 "Two of you were a mistake. The third was a joke. I think the joke was the Chancellor's."
 
-Rowan lowered his hands. He looked at Eden with a kind of miserable hope. "Do you really think so?"
+Rowan lowered his hands. He looked at Eden with a kind of miserable hope. He lifted his shield off the floor and looked at it for a while, as if it might have something to say. "Do you really think so?"
 
 "No," said Eden. "I think someone in the lower city has a list of everyone who stands in a square, and they put us on it because we were in the ring."
 
@@ -170,11 +170,11 @@ The steward turned and looked straight at Eden.
 
 "Sir," he said, loud enough for the whole hall to hear. "The east store has been opened in the night. Three of the keys to the hall cabinets are gone. Nobody has signed for them since Friday, and the bolts were not forced."
 
-Eden walked across the tiles to the foot of the stair. He did not run. Running made people look.
+Eden walked across the tiles to the foot of the stair. He did not run. Running made people look. The hall was quiet except for the squeak of the steward's boots.
 
 "When did you last count the ring?" he asked.
 
-The steward looked at him as if he had asked the colour of the sky. "This morning, sir. At six. Seven keys. I counted them myself, with my own hand."
+The steward looked at him as if he had asked the colour of the sky. "This morning, sir. At six. Seven keys. I counted them myself, with my own hand." He held up that hand, as if the keys might still be in it.
 
 "And now?"
 

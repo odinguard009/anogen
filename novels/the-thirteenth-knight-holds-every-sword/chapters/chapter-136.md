@@ -98,7 +98,7 @@ The steward looked at the pencil in his hand. Then he looked at Seraphine, with 
 
 "Oh," said the steward. "Yes. Well. You are very polite, miss."
 
-He went out. The ring was back on his belt by lunch, Clara said later, and nobody ever saw him put it there. Clara followed him to the door, holding the ring up in the air and grinning, and then came back to the table, still grinning, and sat down beside Eden.
+He went out. Clara followed him to the door, holding the ring up in the air and grinning, and then came back to the table, still grinning, and sat down beside Eden.
 
 "She took the ring off him," whispered Clara. "On the stairs. I saw her do it. She was talking about the weather."
 
@@ -108,7 +108,9 @@ He went out. The ring was back on his belt by lunch, Clara said later, and nobod
 
 "No."
 
-"Nobody sees her take anything," said Clara, with deep satisfaction. "I have been watching her for a week, and I still cannot tell you how she did the ring. I only know it was in my pocket and then it was not." "That is why she is so frightening. Everyone is looking at her face."
+"Nobody sees her take anything," said Clara, with deep satisfaction. "I have been watching her for a week, and I still cannot tell you how she did the ring. I only know it was in my pocket and then it was not."
+
+"That is why she is so frightening," said Clara. "Everyone is looking at her face."
 
 * * *
 

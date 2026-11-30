@@ -22,7 +22,7 @@ He had a cup of hot chocolate in both hands and a plate of cold pie in front of 
 
 "I will," said Felix, with his mouth full. "And then you will beat me at chess, because you always do, and I will be cross for a week."
 
-The Duke came into the glass room in a dressing gown of dark red silk, with his grey beard combed and his feet in enormous slippers. He had a newspaper under one arm and a face of great contentment.
+The Duke came into the glass room in a dressing gown of dark red silk. His grey beard was combed, and his feet were in enormous slippers. He had a newspaper under one arm and a face of great contentment.
 
 "Good morning, boys," he said. "The sun is out. The lake is frozen. Nobody has slipped on it since Tuesday, which is a record for the season. We are going to be merry."
 
@@ -42,9 +42,9 @@ There was a veteran guard named Hald who had lost two fingers at the Okarune fro
 
 Eden noticed Tanner on the second day.
 
-He noticed him again on the third. Tanner was at the bottom of the stairs when Eden came down from the upper floor. He was at the end of the table at dinner, with his back to the wall. He was in the hall when Eden went out to the stables in the morning.
+He noticed him again on the third. Tanner was at the foot of the stairs when Eden came down from the upper floor. At dinner he stood with his back to the wall. He was in the hall when Eden went out to the stables in the morning.
 
-He did not look at Eden. He did not need to.
+He never looked at Eden. He did not need to.
 
 On the fourth evening, after dinner, the Duke stood up in the glass room with a glass of wine in one hand and his other hand over his heart.
 
@@ -196,7 +196,7 @@ On the last evening of the year, the house was full of candles. The cook had mad
 
 "It is still good," said Greta, to the room. "It is only old. Like the Duke."
 
-"I heard that, Greta," said the Duke, from the head of the table.
+"I heard that, Greta," said the Duke, from the top of the table.
 
 "You were meant to."
 
@@ -212,7 +212,7 @@ Felix saw her smile. He stopped talking.
 
 "You are good at eating it. That is different."
 
-Felix went red. He picked up his fork and ate the pie in front of him, quickly, and did not look at her again for almost a minute.
+Felix went red. He picked up his fork and ate the pie in front of him, quickly, and did not glance at her again for almost a minute.
 
 Eden watched them from the end of the table. Then he looked down the length of the room, past the candles and the carved chairs and the Duke's cheerful, overloud laugh.
 
@@ -226,7 +226,7 @@ Everybody cheered. The Duke stood up with his glass raised. Greta threw a napkin
 
 Eden did not cheer.
 
-He was looking at the door. Tanner had gone. The door stood open to the dark corridor, and the cold came in from the snow, and somewhere beyond it, faintly, a boot scraped on a stone floor and was still.
+He was looking at the door. Tanner had gone. The door stood open to the dark corridor. Cold came in from the snow. Somewhere beyond it, faintly, a boot scraped on a stone floor and was still.
 
 Eden put down his glass.
 

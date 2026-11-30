@@ -10,7 +10,7 @@ It was not a real boat. It was a flat wooden thing with a patched sail and two o
 
 "I have a wonderful hat. It is simply not here."
 
-Lysette laughed. She stood at the edge of the wooden planks in a thick grey coat, with a scarf wound twice round her neck. Her cheeks were pink from the cold. She did not look at Eden when she laughed. She looked at the water.
+Lysette laughed. She stood on the edge of the wooden planks in a thick grey coat, with a scarf wound twice round her neck. Her cheeks were pink from the cold. She did not glance at Eden when she laughed. She watched the water.
 
 Greta had packed a basket with bread, cold sausage and a jar of pickled plums. The Duke carried it like a treasure.
 
@@ -54,7 +54,7 @@ Nobody had said anything about the count. Nobody had needed to.
 
 The jetty creaked under their boots. Someone had nailed a new board across the middle, and it was still pale and raw.
 
-The Duke's own boat was tied at the far end of the jetty. The Duke climbed in first. He did it badly. One foot went through the bottom of the boat with a loud crack, and he sat down hard on the seat with his leg in the water up to the knee.
+The Duke's own boat was tied at the other end of the jetty. The Duke climbed in first. He did it badly. One foot went through the bottom of the boat with a loud crack, and he sat down hard on the seat with his leg in the water up to the knee.
 
 "Ah," said the Duke.
 
@@ -94,7 +94,7 @@ The Duke did not cast his line. He sat with it in his lap and looked at the wate
 
 Lysette looked up at him. Her face was still.
 
-Eden waited. He knew this shape of silence. It came before a name, or a story, or the start of something that could not be taken back. He had waited for it on the Wall, once, in the dark, with the snow blowing into his collar. Nothing had come then either.
+Eden waited. He knew this shape of silence. It came before a name, or a story, or the start of something that could not be taken back. He had waited for it on the Wall, once, in the dark. The snow had blown into his collar. Nothing had come then either.
 
 "Sir," said Eden. "You do not have to say it."
 
@@ -110,11 +110,11 @@ They fished in silence.
 
 * * *
 
-They caught three fish between them. The cold made their hands clumsy, and each fish slipped free at least once before it was landed. Two were small and one was big, with a belly the colour of old brass. The Duke caught the large one and shouted with delight. Then he dropped it back in the water, because it had looked at him, he said, in a way he did not like.
+They caught three fish between them. The cold made their hands clumsy. Each fish slipped free at least once before it was landed. Two were small. One was big, with a belly the colour of old brass. The Duke caught the large one and shouted with delight. Then he dropped it back in the water, because it had looked at him, he said, in a way he did not like.
 
 Lysette did not catch anything. She held her line with both hands and watched the cork. Twice she looked up at Eden, across the boat, and each time she looked away again quickly.
 
-Eden did not look at her.
+Eden kept his eyes on the water.
 
 Eden counted the boats instead, with Lysette beside him in her grey coat. There was the mill boat, far to the left, with one man in it, asleep. There was a small red boat near the reeds, with a girl and a dog. There was the Duke's boat at the far end, and his own boat beneath him, and Lysette's. He counted four. Then he counted again. Four.
 
@@ -128,7 +128,7 @@ Eden looked. The cork was moving. It bobbed up and down in the grey water, and t
 
 "Oh," said Lysette. "Oh, no. Oh, it is big."
 
-It was not big. It was the small one. Lysette pulled it in with great effort and held it up in the air, dripping and furious, with a look of such pure triumph on her face that the Duke burst out laughing and nearly fell off the back seat.
+It was not big. It was the small one. Lysette pulled it in with great effort. She held it up in the air, dripping and furious. Her face showed such pure triumph that the Duke burst out laughing and nearly fell off the back seat.
 
 "You see, boy," he said to Eden. "She counts better than you do."
 
@@ -136,7 +136,7 @@ It was not big. It was the small one. Lysette pulled it in with great effort and
 
 "Fish are numbers too," said Lysette. She dropped the fish back in the water. "Sorry, little one."
 
-Eden picked up his oars.
+Eden picked up his oars. The blades knocked softly in the rowlocks, and somewhere far behind them a dog barked once and then went quiet, as if it had remembered something important.
 
 He did not count the boats again.
 
@@ -154,7 +154,7 @@ At the jetty, the Duke climbed out first, with his wet boot in his hand. He stoo
 
 "In summer," said the Duke again, to nobody. Then he turned and walked up the road towards the mill with his boot swinging from one finger.
 
-Lysette stood beside Eden on the jetty. She was holding the empty fishing basket against her coat.
+Lysette stood beside Eden on the jetty. She was holding the empty fishing basket against her coat. Behind them the lake was turning from grey to black, and the first lamp came on in the mill window.
 
 "Eden," she said.
 
@@ -168,7 +168,9 @@ Lysette stood beside Eden on the jetty. She was holding the empty fishing basket
 
 "I know."
 
-She looked at him then. It was not a long look. It was the same look she had given him in the summer, in the middle of the lake, and it was just as quick. He held it for one breath. Then she turned and went after the Duke, up the road, into the failing light.
+She looked at him then. It was not a long look. It was the same look she had given him in the summer, in the middle of the lake, and it was just as quick. He held it for one breath.
+
+Then she turned and went after the Duke, up the road, into the failing light.
 
 * * *
 

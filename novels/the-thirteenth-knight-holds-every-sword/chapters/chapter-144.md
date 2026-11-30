@@ -14,7 +14,7 @@ Twelve guards in the Hall. Twelve on the doors.
 
 "Which boy?"
 
-"Pell is in the kitchen now, counting rolls. He says there are forty, and that the number is honest." Clara sipped her tea and made a face at it. "Pell," said Clara. "The loaf boy. He found a card in the bread basket, and he has been showing it to everyone in the kitchen as if it were a love letter."
+"Pell," said Clara, and made a face at her tea. "The loaf boy. He is in the kitchen now, counting rolls. He says there are forty, and that the number is honest. He found a card in the bread basket, and he has been showing it to everyone in the kitchen as if it were a love letter."
 
 Eden did not smile. He was looking at the north door.
 

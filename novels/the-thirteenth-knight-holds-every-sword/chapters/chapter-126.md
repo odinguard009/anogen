@@ -6,7 +6,7 @@ Eden sat near the end of the table. He had been told to sit there. The chair was
 
 He had climbed the stairs behind the clerk, counting the steps out of habit. There were forty-one. The stone was worn hollow in the middle, where many years of feet had taken the same path. He wondered who had counted them before him, and whether they had come out the same.
 
-Across from him sat the master of the council, a thin man with a long grey face and ink on his fingers. Beside the master sat a clerk with a pile of papers. At the far end of the table, with his back to the window, sat Prince Valerius.
+Across from him sat the master of the council, a thin man with a long grey face and ink on his fingers. Beside the master sat a clerk with a pile of papers. At the other end of the table, with his back to the window, sat Prince Valerius.
 
 He was writing something. He did not look up when Eden came in.
 
@@ -24,7 +24,7 @@ He read the date first. He read the name of the gate, and the name of the street
 
 "The house named in this notice," said the clerk, "is the house of the grey banner. The claim is made in the name of the eldest daughter of that house. The claim is that the house has been hiding its true heir in the academy, under a false roll number, for the past eleven years."
 
-Lysette sat at the side of the table, between two empty chairs. Her hands were folded in her lap. She did not look at Rowan.
+Lysette sat at the side of the table, between two empty chairs. Her hands were folded in her lap. She did not glance at Rowan.
 
 Rowan sat across from her, beside the grate, with his shield leaning on the wall. He was looking at the clerk. His face was careful and still.
 
@@ -34,7 +34,7 @@ Lysette kept her eyes on the paper in front of her. She did not lift them while 
 
 * * *
 
-The notice went on for almost a page. It named three witnesses in the lower city, each with a street and a trade. It said that the true heir had been seen at the north gate in a grey cloak, that the heir had been seen at the river wall with a boy, and that the heir answered, in the lower city, to a plainer name than the one written on the academy roll.
+The notice went on for almost a page. It named three witnesses in the lower city, each with a street and a trade. It said that the true heir had been seen at the north gate in a grey cloak. It said the heir had been seen at the river wall with a boy. And it said the heir answered, in the lower city, to a plainer name than the one written on the academy roll.
 
 The clerk did not say the plainer name. He stopped at the line where it should have been and turned the page over.
 
@@ -96,7 +96,7 @@ Wren looked at the basket. Then he looked at the master, and then at the window,
 
 Wren picked up a roll and turned it over in his hands, carefully, as if checking for stones. "I only answer to bread, sir," he said. "Everybody knows that. I answer to the baker, when he shouts. And I answer to the smell of the ovens when it is time to go to bed."
 
-Somebody at the far end of the table laughed. It was a short bark of a laugh, and it died at once.
+Somebody down the table laughed. It was a short bark of a laugh, and it died at once.
 
 "Answer the question," said the master, but he was smiling.
 
@@ -152,7 +152,7 @@ Rowan had noticed too. Eden could tell from the way he kept his hand on the shie
 
 "You are counting," said Eden. "I can see that."
 
-At the bottom of the stairs, a runner came in from the yard with a small grey envelope in his hand. He was out of breath. He gave the envelope to the master without speaking, and the master broke it open on the stair and read it, and his face went very still.
+At the foot of the stairs, a runner came in from the yard with a small grey envelope in his hand. He was out of breath. He gave the envelope to the master without speaking, and the master broke it open on the stair and read it, and his face went very still.
 
 Then he looked up at Eden, over the rail.
 

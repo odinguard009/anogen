@@ -34,7 +34,7 @@ Rowan arrived at the library at half past eight. He had a bun in one hand and a 
 
 "Yes," said Lysette.
 
-Rowan walked round the table to see it better. He tilted his head to the left. He tilted it to the right. Then he turned the whole sheet a half circle with two fingers, so that the balcony ran along the bottom, and the doors sat at the top, and the sixty squares looked like tables in a kitchen.
+Rowan walked round the table to see it better. He tilted his head to the left, then to the right. Then he turned the whole sheet a half circle with two fingers. The balcony ran along the bottom now, and the doors sat at the top. The sixty squares looked like tables in a kitchen.
 
 "Ah," said Rowan, very satisfied. "Now I see it. This is a map of a bakery. It is a bakery with a very serious oven."
 
@@ -64,7 +64,7 @@ Eden looked at the square. She was right. The little door was drawn in thin blac
 
 "Six," he said.
 
-"Six," said Lysette. She did not look at him for long. She picked up her pencil, wrote a small *6* beside the square, and put the pencil down again. Her grey coat had slipped off one shoulder while she leaned over the plan, and she pulled it back up without looking.
+"Six," said Lysette. She did not hold his eyes for long. She picked up her pencil, wrote a small *6* beside the square, and put the pencil down again. Her grey coat had slipped off one shoulder while she leaned over the plan, and she pulled it back up without looking.
 
 "You count very carefully," she said. "But you always stop one short. I have noticed it before."
 
@@ -88,13 +88,13 @@ Rowan came back with three cups of milk. He set them down one at a time, far awa
 
 The hall cellar was reached by a narrow stair behind the library. It went down under the whole building, into cold air that smelled of wet stone and old paper.
 
-They took a lamp. Lysette carried it. Rowan came after her with his shield on his back, and he kept touching the wall to see if it was still there. At the bottom of the stair was a long low passage with arches of grey brick. A thin layer of grey dust lay across the floor. It was soft and cold, and every step left a clear print.
+They took a lamp. Lysette carried it. Rowan came after her with his shield on his back, and he kept touching the wall to see if it was still there. At the foot of the stair was a long low passage with arches of grey brick. A thin layer of grey dust lay across the floor. It was soft and cold, and every step left a clear print.
 
 "No one comes down here," said Rowan, in a whisper. "I can tell. Look at the grey dust."
 
 "The grey dust is only grey," said Lysette. "That is all it tells you."
 
-The passage smelled of wet stone, and of something sweeter underneath, like apples left too long in a barrel. Lysette wrinkled her nose.
+The passage had the same wet-stone smell, and something sweeter under it, like apples left too long in a barrel. Lysette wrinkled her nose.
 
 "Someone keeps apples down here," she said.
 
@@ -118,14 +118,6 @@ There were nineteen in the row beside the east wall. Then there were the lamps i
 
 "Eden," said Lysette quietly. "What are you counting?"
 
-She had her own copy of the seating list folded in her sleeve. She drew it out now and held it against the wall, under the lamp. Row four was on it, and seat nine, and the name beside seat nine was his.
-
-"The row next to yours is the green cloth," she said slowly. "Row three, seat one. The north delegation. They have the cloth because they paid for it."
-
-"And the table under the lamp is theirs."
-
-"Yes," said Lysette. "So either the north delegation is very careless, or someone wanted that table to be the one nobody watched."
-
 "The lamps."
 
 "Why?"
@@ -138,9 +130,17 @@ He pointed up through the hatch. The lamp he meant hung from a hook at the far e
 
 Lysette held up the lamp. Its light went up through the hatch and touched the underside of the table, and the wood there was pale and newer than the rest. Someone had cut a small square out of it and fitted it back again. The edges of the square were still sharp.
 
+She had her own copy of the seating list folded in her sleeve. She drew it out now and held it against the wall, under the lamp. Row four was on it, and seat nine, and the name beside seat nine was his.
+
+"The row next to yours is the green cloth," she said slowly. "Row three, seat one. The north delegation. They have the cloth because they paid for it."
+
+"And the table under the lamp is theirs."
+
+"Yes," said Lysette. "So either the north delegation is very careless, or someone wanted that table to be the one nobody watched."
+
 Rowan leaned over the hatch. He was still holding his shield by its strap. "That is not a bakery," he said, in a much smaller voice.
 
-Eden stood still for a moment. The light from the hatch was thin and white. He thought about the scrape of a boot on the Duke's stone floor, and the bell that had rung once above the glass room, and the man on the balcony who had tilted his head. It was not one thing. It was many small things in a row, and each one was the kind of thing a careful person would ignore.
+Eden stood still for a moment. The light from the hatch was thin and white. He thought about the scrape of a boot on the Duke's stone floor. He thought about the bell that had rung once above the glass room, and the man on the balcony who had tilted his head. It was not one thing. It was many small things in a row, and each one was the kind of thing a careful person would ignore.
 
 * * *
 

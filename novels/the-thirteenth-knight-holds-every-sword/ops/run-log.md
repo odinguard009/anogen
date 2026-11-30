@@ -771,3 +771,10 @@
 - The notes were written from prepass metrics and checks. The prose was NOT reread line by line in this pass. Treat them as a metrics review only.
 - Open quality item (permanent setting: fix before continuing): repeated five-word runs across neighbouring chapters, measured 2026-11-30 in 122-150: "did not look at" 52 times, "the hall of lamps" 27, "the far end of the" 20, "at the far end of" 19, "for a while" 21, "she did not look at" 22, "in one hand and a" 13, "at the back of the" 13, "as if he had been" 10. A polish pass is required before arc 4 production.
 - Fixed in this pass: genre window 131-140 (ch 132 action words), ch 122 horror cue in dialogue, ch 150 names the envelope only as 'the old box's'.
+
+## polish pass chapters 122-130 (2026-11-30, same session, read in full)
+- Method: each chapter copied to ops/rewrite-drafts, read in full, hand edits, promote_draft. No scripted prose changes.
+- Prepass before/after saved in the scratchpad: 122-130 before = 72 long sentences; after = 60.
+- Sense breaks fixed: ch 125 seating-list block moved after the weakness exchange; ch 129 stray half-line after Seraphine's answer removed; ch 130 steward asks "Who could do that?" (was Eden); ch 136 stray quote join split and contradictory "ring back by lunch" line removed; ch 144 duplicate Pell answer merged.
+- Left on purpose: prepass 5-word runs that name places ("the hall of lamps") and the "did not look at" pattern where it is a character's habit.
+- Honest limit: the reading was by eye, not a second independent reader.

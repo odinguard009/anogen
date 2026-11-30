@@ -52,7 +52,7 @@ The delegates came in slowly. There were sixty seats on the main floor, and each
 
 He checked every name.
 
-He did it out loud. He read the name on the list, and then he looked up, and then he looked for the face. Each delegate had to say yes, and step forward, and hold up their hand to show the mark on the back of it. It was slow. The line stretched back across the yard and into the cold.
+He did it out loud. He read the name on the list, then looked up, then searched for the face. Each delegate had to say yes and step forward. Each one held up a hand to show the mark on the back of it. It was slow. The line stretched back across the yard and into the cold.
 
 "Okoru," read the chief usher.
 
@@ -98,7 +98,7 @@ When they reached the doors, the chief usher checked Eden's name too.
 
 "Yes," said Eden.
 
-The chief usher looked up. He did not look at Eden's face. He looked at his hand, which was held out, palm up. He turned it over and checked the mark there. It was a small grey circle, faint against the skin.
+The chief usher looked up. He did not lift his eyes to Eden's face. He looked at his hand, which was held out, palm up. He turned it over and checked the mark there. It was a small grey circle, faint against the skin.
 
 "Good," said the usher. He did not sound pleased. "Go on."
 
@@ -128,7 +128,7 @@ Above the far wall ran a long balcony. Two men stood there in dark coats, with t
 
 "No," said Eden.
 
-"Nobody knows them," said Okoru. "They came in before the sitting. Nobody let them in. Nobody stopped them either. Everybody is quite polite about it, and no one asks."
+"No one knows them," said Okoru. "They came in before the sitting. No one let them in, and no one stopped them either. Everybody is quite polite about it, and nobody asks."
 
 "Then someone let them in."
 
@@ -138,7 +138,7 @@ Above the far wall ran a long balcony. Two men stood there in dark coats, with t
 
 A grey-haired speaker went to the front of the hall at nine exactly. A clerk stood beside him and rang a small bell. The sound went round the stone walls and died.
 
-The speaker read the order of the day in a flat voice. He did not look up. He read about the harbour tolls, which had been argued for three sittings, and a dispute over grain from the river towns, and a question about the north road. Most of the delegates looked bored. Some of them wrote notes in their books. A man two rows in front of Eden yawned so widely that his neighbour yawned too.
+The speaker read the order of the day in a flat voice. He did not look up. He read about the harbour tolls, which had been argued for three sittings. He read about a dispute over grain from the river towns. Then he read a question about the north road. Most of the delegates looked bored. Some of them wrote notes in their books. A man two rows in front of Eden yawned so widely that his neighbour yawned too.
 
 Eden listened. He did not write anything.
 
@@ -172,7 +172,7 @@ The hall went quiet.
 
 Eden sat very still. His hands lay flat on his knees.
 
-He looked down at the floor of the hall. The stone was pale and smooth. The east wall ran beneath the balcony, not far from the doors. Eden knew that wall. He had counted the lamps on it an hour before, from the gate, through the open door.
+He looked down at the floor of the hall. The stone was pale and smooth. The east wall ran beneath the balcony, not far from the doors. Eden knew that wall. He had counted the lamps on it an hour before. He had done it from the gate, through the open door.
 
 Nine lit. Four dark. One bracket above them, with a lamp that had no chain, and no light at all.
 

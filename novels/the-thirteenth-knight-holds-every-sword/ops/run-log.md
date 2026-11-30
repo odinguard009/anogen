@@ -730,3 +730,8 @@
 - Fixed in this pass: a broken sentence in ch 64 ('and etime the judge'), present in the older text; weekday words in the text that did not match the scene's days (ch 53, 60, 61, 64, 72, 83, 93); a plot-impossible weekday in ch 15 (now 'in lesson time').
 - Left open (not in this release): Felix-Seraphine window 68-77 has no scene where both are present; Eden-Lysette and Rowan-Clara gaps begin at ch 98 (arc 3). Horror-cue warnings remain in ch 91, 92 and 98 (plot clues from the reveal ladder).
 - Limit: this review did not read every line of arc 1-2 again. It checked the changed passages and the checkers' output.
+
+## Critic note, quality pass before chapter 122 (2026-11-30; SELF-REVIEW, not independent)
+- Read every inserted passage in context (romance beats, narrator humour, arc 3 weekday fixes, Merrow answer in ch 114, the Rowan and Clara guard scene in ch 109). Moved three misplaced inserts to scene-true places (ch 86, 109, 102 removed). Fixed wording in 99, 107, 111.
+- Checks: validate 1-121 = 0 errors; romance check 0 for 1-121 (milestones for 131 and 140 are for chapters not yet written); genre check 0 for 1-150; strict syntax OK on changed chapters; debts 0.
+- Limit: this is a self-review. The 33 chapters the triage marked REWRITE were NOT fully rewritten in this pass; they received targeted fixes (see decisions.md). A full re-read of arc 3 by an independent reader is still required.

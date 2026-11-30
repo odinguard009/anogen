@@ -1,0 +1,20 @@
+{
+  "_about": "Pinned facts the bible files must state (tools/canon_check.py). A missing fact is an ERROR.",
+  "facts": [
+    {
+      "file": "bible/characters.md",
+      "what": "Seraphine refused by Eden at ch 142",
+      "pattern": "refused kindly \\(142"
+    },
+    {
+      "file": "bible/romance.md",
+      "what": "Valerius-Ishani first meeting at ch 131",
+      "pattern": "meet \\(131"
+    },
+    {
+      "file": "bible/romance.md",
+      "what": "Eden-Lysette rupture at ch 141",
+      "pattern": "rupture \\(141"
+    }
+  ]
+}

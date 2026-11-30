@@ -21,7 +21,7 @@ On CHAPTER NUMBERS, `outline/arc-N.md` wins over the bible (bible/arcs-*.md, fir
 ## Arc map
 | # | Chapters | Length | Title | Spine |
 |---|---|---|---|---|
-| 1 | 1-50 | 50 | The Rooftop | school + terror; to be written (restart 2026-11-29) |
+| 1 | 1-50 | 50 | The Rooftop | school + terror; written and released (arc-1 tag, chapters 1-50) |
 | 2 | 51-100 | 50 | Lanterns and Ledgers | who profits from the fear |
 | 3 | 101-150 | 50 | The Concord | thirteen nations at one table; Lysette learns the truth (140) |
 | 4 | 151-200 | 50 | Argentine | who Eden is when he stops hiding; graduation (200) |

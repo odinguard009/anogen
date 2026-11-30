@@ -17,7 +17,7 @@ Names: the Emperor's true name is Melchsee. Mortals who heard it through the Iro
 9. **Aurelune, the Gardener.** Beginning. Made the first garden; left a seed "for when an ending and a keeping agree". Will: Lysette Hollen (dormant).
 10. **Kaurveth, the Starving King.** Want. Made desire; his want became hunger and he devoured worlds (the Devouring). Body: imprisoned beneath the Void as the Hush, driven by Hierarchs. Will: bound in a mortal line, now Ambrose Kell. Body and will reunited on the empty throne = every world eaten.
 
-## The Binding of Thrones (about 3,000 years before PR)
+## The Binding of Thrones (about 3,000 years before the Breach)
 After the Devouring and the long war, Vehra wove a treaty: every god's will is sealed into a mortal soul on Elysmar (the world Myrrhen had made of herself) and passes on the host's death to a resonant mortal. Gods may act only through mortal hands and consent. A god inside a person is a **Throne**; the host is a **Throne-bearer**. Exceptions: Melchsee stayed free as the lid over the Hush; Sepiroth was bound to a gate, not a person. Vehra meant the Binding as a leash. She did not foresee mortals mastering their gods.
 
 ## Why Melchsee and Sepiroth are enemies, and why they share Eden

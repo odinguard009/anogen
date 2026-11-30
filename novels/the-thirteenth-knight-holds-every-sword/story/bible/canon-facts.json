@@ -20,6 +20,16 @@
       "file": "bible/timeline.md",
       "what": "PR is years since the Reckoning; the Breach is BR 550",
       "pattern": "years since the Reckoning"
+    },
+    {
+      "file": "bible/nations.md",
+      "what": "collapse counted from PR 0 (112 years by PR 112)",
+      "pattern": "after 112 years"
+    },
+    {
+      "file": "bible/gods.md",
+      "what": "Binding of Thrones dated from the Breach, not PR",
+      "pattern": "before the Breach"
     }
   ]
 }

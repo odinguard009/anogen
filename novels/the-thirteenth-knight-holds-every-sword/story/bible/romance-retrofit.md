@@ -2,7 +2,7 @@
 
 ## Conflicts (owner decisions; the default is recorded here)
 1. Proposal ch 600 (reveal-ladder.md; series.md says "full engagement at 600 stays") comes before the confession at 637. Default: the proposal moves after 637. The owner must confirm, since series.md calls 600 pinned.
-2. Seraphine's refusal: characters.md says ch 145; the outline says ch 142. Default: 142.
+2. Seraphine's refusal: characters.md now says 142 (aligned with the outline).
 3. Valerius-Ishani meet: romance.md says ch 115; ch 115 is now Eden's dream. Default: ch 131.
 4. Lysette's crush on Rowan is barely planted in arc 1. Default: the retrofit map adds the L0-L1 beats to chapters 5-26 (not yet done).
 

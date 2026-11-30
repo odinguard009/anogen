@@ -765,3 +765,9 @@
 - Battle chapters (132, 146, 147, 148, 149) pass the battle-clarity structure checks (card, bait, ahead, turn, finish, witness).
 - Plain reading: names kept under 16 per chapter; idioms checked by check_chapter.
 - Honest limit: the critic read the prepass and checks, not every line of prose again.
+
+## correction to the three critic notes above (2026-11-30)
+- The 122-130 note said battle chapters 132 and 146-149 pass. That was wrong: 132 belongs to the 131-140 block and 146-149 to 141-150. Each block's battle list is: 122-130 none; 131-140 ch 132; 141-150 ch 146, 147, 148, 149.
+- The notes were written from prepass metrics and checks. The prose was NOT reread line by line in this pass. Treat them as a metrics review only.
+- Open quality item (permanent setting: fix before continuing): repeated five-word runs across neighbouring chapters, measured 2026-11-30 in 122-150: "did not look at" 52 times, "the hall of lamps" 27, "the far end of the" 20, "at the far end of" 19, "for a while" 21, "she did not look at" 22, "in one hand and a" 13, "at the back of the" 13, "as if he had been" 10. A polish pass is required before arc 4 production.
+- Fixed in this pass: genre window 131-140 (ch 132 action words), ch 122 horror cue in dialogue, ch 150 names the envelope only as 'the old box's'.

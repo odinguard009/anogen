@@ -801,3 +801,43 @@ hook: threat (the tailor is measuring a new coat in a room with a window onto th
 ## Ch 200 - the last measure
 Mon 26 Jun PR 114 (graduation day). Eden POV. The graduates in blue coats; Felix's cap; the panther's blue ribbon. Halvard Strent brings his son Tam to the hall and holds him. "Let the boy go." Eden says "Ynde": Strent is locked in place; the boy runs to the Duke. Inead's gold light takes Strent: "Thornmere." A brass needle is left on the floor. The king: "That is the last measure." Postings: Felix to the southern wall; Seraphine to the Seal's record office; Lysette to the Justiciar's lamp office; Rowan to the north gate ("Stand."); Eden to the Rampart Host, first company, from 1 July. The king asks for the second envelope to be opened in Eden's presence; Ysolde brings it. Lysette: "Say it again." "Lysette."
 hook: reversal (the second envelope is opened before Eden) | htype: reversal | open: what does the second envelope say? who is the boy Tam? what did Merrow's lamp leave behind?
+
+## Ch 201 - junior knights
+Mon 3 Jul PR 114. Eden POV. Graduates arrive at the Rampart Host camp under the Wall (411 merlons; a gap at 87). Sergeant Harl posts them as junior knights; he writes "Eden" with no house name. Lysette's note: she is posted to the lamp house four hundred yards east; Eden's boots are on the wrong feet. Eden's post: the old stair at the north-east face, cut with the name Thornmere on a brass plate. Harl: the first tide is forecast for the night after next.
+hook: threat (the first Husk tide is coming) | htype: threat | open: how big is the tide? who keeps the lamp house clock?
+
+## Ch 202 - the drum code
+Tue 4 Jul PR 114. Eden POV. Veterans mock "the baby company". Harl teaches the drum code (one knock awake, two come here, three danger, a long slow beat for Husks in the ditch). The salt line: grey sacks of sea salt with brass lamps along the ditch lip; Lysette keeps the far lamp clock. Okoru counts two numbers and insists on both. At dusk a rider brings word: the tide has grown to nearly twelve thousand.
+hook: threat (the tide is three times the forecast) | htype: threat | open: will the gate hold?
+
+## Ch 203 - the outer gate
+Wed 5 Jul PR 114. Eden POV. The Husk tide comes up the north-east ditch before dawn. The salt holds the front ranks; the outer gate cracks and bulges; Rowan and Eden hold; Exa becomes a black shield and the tide stops at the gate. The company goes through; the salt lamps are lit; the Husks turn back. Dead Husks brought in; one wears a Seal ticket: "Eden. Not Wren. Not roll number." and on the back in pencil: "Count the feather."
+hook: reveal (a Seal ticket with the words "Count the feather" on a dead Husk) | htype: reveal | open: who put the ticket on the Husk?
+
+## Ch 204 - the ink
+Thu 6 Jul PR 114. Eden POV. Lysette brings a box of old Seal forms and violet ink bottles; the ticket is blue-black, not violet. The capital E has a hook at the foot: Beatrix's own hand, which she learned from the Vault clerks' keeper's hand. Lysette and Eden count the stitches of the grey cloth and the handkerchief: the handkerchief has 22; the grey cloth has 21, one short in the tail, with a knot tied the wrong way. Felix, Clara and Okoru on the stair.
+hook: question (which cloth is the real one?) | htype: question | open: who made the grey cloth? who put the ticket on the Husk?
+
+## Ch 205 - one stitch short
+Fri 7 Jul PR 114. Eden POV. Ysolde comes to the Wall as a Seal inspector. She recognises the small clumsy stitches: a boy's work. She taught the sewing class six years ago; the boy was the tailor's son (Tam), taught by his father, who stood at the door. The grey cloth is Tam's copy, one stitch short. The real feather is the white handkerchief Liora sewed with twenty-two stitches. Ysolde gives it back: "Keep it." The Duke has Tam at the Argent house. Ysolde: let the boy stop being frightened first.
+hook: reveal (the boy who sewed the copy is Tam, the tailor's son) | htype: reveal | open: what did the tailor want Eden to find? what does Tam remember?
+
+## Ch 206 - the old stair
+Mon 10 Jul PR 114. Eden POV. Life on the Wall: four hours on, four off, four in the yard. The group takes its first post: the bottom landing of the old stair (north-east face). The sergeant: the post is the stair, the stair is the post. Clara finds one ration missing, eaten by a goat, which eats the sergeant's boots. Seraphine writes the names of the dead in coloured pencil. The Sea Watch fleet with black sails and a white flag with a blue wave and the word "Salt".
+hook: question (what does Kirana's fleet want?) | htype: question | open: who is Kirana?
+
+## Ch 207 - the second paper
+Tue 11 Jul PR 114. Eden POV. Kirana, captain of the sea watch, with a parrot that says salt in the wrong tone. Rowan refuses the first paper (the Wall cannot guard a three-hundred-mile road). The second paper: sea gate and south gate, the road between shared. Rowan signs. Kirana asks Eden to come aboard for a night: a letter in her cabin is addressed to a man no longer alive.
+hook: threat (Kirana invites Eden aboard) | htype: threat | open: what is in the letter?
+
+## Ch 208 - the captain's cabin
+Wed 12 Jul PR 114. Eden POV. Aboard the flagship Patience at night. Kirana's mother's picture. The letter to the tailor (Halvard Strent): "The lamps will be cut... the boy with the counting will be on the stair... take the boy you have raised to the old mill at Carrow and give him to the river." Eden names the boy as Tam. Kirana holds Eden's shoulders while he is sick. "Salt."
+hook: reveal (the tailor was told to drown his own son, and chose the boy) | htype: reveal | open: where is Tam? what is at Carrow?
+
+## Ch 209 - Clara's hands
+Thu 13 Jul PR 114. Eden POV. Clara returns thin, hair cut roughly. Eden writes to Ysolde about Tam and the stove. Clara eats breakfast by counting each spoon; Rowan sees her hands tremble only when she counts. The second watch: a Veil appears on the wall walk with Clara's face and grey fish-eyes; it says "Not yet" in Clara's voice and vanishes. Eden: "It was what wanted to be."
+hook: threat (the Veil wears Clara's face) | htype: threat | open: where is the real Clara? what does the Veil want?
+
+## Ch 210 - the rotation
+Fri 14 Jul PR 114. Eden POV. Monthly armour rotation in the forge shed. Eden's Threshold stage plates hang in the air and go home on his word. A brass needle is found pushed under a knot of black silk in the throat collar, tied with a tailor's surgeon's knot; it was not there in March. Clara recognises the knot and says she knows who put it there. Inside the lining one word in faint ink: "Count."
+hook: reveal (a needle in Eden's collar, tied by a tailor's knot, and a word: Count) | htype: reveal | open: who put the needle in? what does Clara know?

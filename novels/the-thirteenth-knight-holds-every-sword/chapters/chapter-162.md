@@ -50,6 +50,8 @@ Rowan held.
 
 "Good," said Okoru again, and this time the yard did not laugh at all.
 
+Rowan's arm was shaking when the hour ended. Eden saw it. He saw Rowan hide it by turning the shield towards the sun, as if the light needed checking. Nobody else seemed to notice. Eden did not mention it either. Some things a person should be allowed to keep for one more hour.
+
 * * *
 
 They drilled for an hour. Okoru called the moves in a flat voice, and the lance line stepped and turned and thrust, and then stepped back again, and the cobbles grew slippery with the morning damp. Eden's arms ached. His shoulders ached. The grip, when he remembered it, held. When he forgot it, the point drifted, and Okoru's voice came across the yard like a stone thrown at a tin can.
@@ -66,13 +68,37 @@ Okoru came over to the post, and stood beside Rowan, and looked along the yard a
 
 "What?" said Rowan.
 
-"Fifty-three people who looked at you in the first hour. Thirty-one who looked at your shield. Nine who looked at Eden's hands." He tapped the side of his nose. "Eleven who looked at me, which is the number I am most worried about, because they are going to be standing in my lance line in two years and I have not decided yet whether to be nice to them."
+"Fifty-seven people who looked at you in the first hour. Thirty-one who looked at your shield. Nine who looked at Eden's hands." He tapped the side of his nose. "Eleven who looked at me, which is the number I am most worried about, because they are going to be standing in my lance line in two years and I have not decided yet whether to be nice to them."
 
 "Who are you telling?" asked Eden.
 
 "Nobody," said Okoru. "I like to count things out loud. It keeps the numbers honest."
 
+On the way off the cobbles, a small boy from the Year 5 line stopped in front of Eden. He had a bruise on his chin and a practice sword in his hand, and he was trying very hard not to look at the shield.
+
+"Is it true you can open a door with your shadow?" he asked.
+
+"No," said Eden. "Only one kind of door. And only when I can see the edge of it."
+
+"Oh." The boy thought about this. "Can you show me?"
+
+"Not today."
+
+"Tomorrow?"
+
+"Ask Okoru," said Eden. "He will say no, and it will take him an hour."
+
+The boy grinned, showing a gap where a tooth had been, and ran off to tell his friends. Okoru watched him go. He shook his head, but he did not say no at all.
+
 * * *
+
+Seraphine was waiting for them at the library steps, with her red notebook open on her knee. Felix saw it, and groaned.
+
+"I have sixty-two," said Seraphine. "Mine are better."
+
+"Mine are funnier."
+
+"Yours are louder," said Seraphine. "That is not the same thing."
 
 By the time the bell rang for lunch, the rule had been nailed to the gate.
 
@@ -95,6 +121,12 @@ Felix stood in front of the gate with his hands behind his back and read it thre
 "She wrote a notice," said Clara. "The love is in the pencil. It is always in the pencil with her. She cannot help it."
 
 Rowan had come out of the yard with his shield on his back. He read the notice from the far side of the gate, and went very still, and then turned, without a word, and went back across the cobbles to the kitchen steps, as if he needed to be somewhere else for a while.
+
+Later, when Eden found him there, Rowan only shrugged.
+
+"I was not brave," said Rowan. "I was only still."
+
+"In a yard, that is the same thing," said Eden.
 
 Clara watched him go. Then she looked at Eden.
 

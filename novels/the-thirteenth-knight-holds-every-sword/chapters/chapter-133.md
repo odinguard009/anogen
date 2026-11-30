@@ -136,7 +136,7 @@ He could not see the page now. The book was shut.
 
 But he could see the single word she had underlined twice, in careful capitals, before she closed it.
 
-It was not Liora. It was not Eden, and it was not Thirteenth, and it was not Valkyrie.
+It was not a name at all. It was one plain word, written in capitals.
 
 It was MOTHER.
 

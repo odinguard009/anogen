@@ -17,27 +17,27 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 
 - [paid ch 47] The Mawgate opened under the camp when the Veil died; the barracks were cut off by the fire (the corridor was held with Thessa) | planted: ch 45
 
-- [open] The flowers and the dream go quiet near Lysette | planted: ch 1 | due: ch 122-150 (re-dued 2026-11-30 from 101-150; owner may prune)
-- [open] Valerius knows Eden is hiding; Lysette asks "Why does the Prince know him?" | planted: ch 2 | due: ch 122-150 (re-dued 2026-11-30 from 101-150; owner may prune)
-- [open] Rowan's light matches the Lirenne banner | planted: ch 6 | due: ch 122-150 (re-dued 2026-11-30 from 101-150; owner may prune)
-- [open] Sealed envelope from Ysolde ("orders you haven't earned") | planted: ch 9 | due: ch 122-150 (re-dued 2026-11-30 from 101-150; owner may prune)
-- [open] The black gap in the lamp-house ghost-light (Lysette will look for the door) | planted: ch 13 | due: ch 122-150 (re-dued 2026-11-30 from 100-130; owner may prune)
-- [open] "My father knows who you are. So do I." (Valerius) | planted: ch 17 | due: ch 122-150 (re-dued 2026-11-30 from 101-150; owner may prune)
-- [open] Lysette knows Eden knew where the wind would go (she has the blast report) | planted: ch 19 | due: ch 122-150 (re-dued 2026-11-30 from 101-150; owner may prune)
-- [open] Who will Lysette take to the dance (Seraphine asked) | planted: ch 19 | due: ch 122-150 (re-dued 2026-11-30 from 101-150; owner may prune)
-- [open] Valerius wrote "lanterns" under Eden's name; Merrow asked about the east hall | planted: ch 20 | due: ch 122-150 (re-dued 2026-11-30 from 101-150; owner may prune)
-- [open] Mirelle struck a Husk unseen beside Eden; Eden wrote a name for Lysette, who did not answer | planted: ch 32 | due: ch 122-150 (re-dued 2026-11-30 from 101-150; owner may prune)
-- [open] The second envelope (Ysolde asks the king; he refuses on the Wall) | planted: ch 33 | due: ch 122-150 (re-dued 2026-11-30 from 101-150; owner may prune)
-- [open] Soldier's spit: 'Thirteenth Vigil work. Like the Hollen boy.' (who knows the Hollen affair on the Wall) | planted: ch 36 | due: ch 122-150 (re-dued 2026-11-30 from 101-150; owner may prune)
-- [open] Liora's sealed envelope marked 'Ysolde' in the Seal safe (unopened) | planted: ch 40 | due: ch 122-150 (re-dued 2026-11-30 from 101-150; owner may prune)
-- [open] Physician Wendell: where he went after Liora's death (file mostly removed) | planted: ch 40 | due: ch 122-150 (re-dued 2026-11-30 from 101-150; owner may prune)
-- [open] Gorrath's thirteen voices (how the trick works, who it protects) | planted: ch 42 | due: ch 122-150 (re-dued 2026-11-30 from 100-130; owner may prune)
-- [open] Felix checked the oil lines on the east fence and said nothing | planted: ch 43 | due: ch 122-150 (re-dued 2026-11-30 from 100-130; owner may prune)
+- [open] The flowers and the dream go quiet near Lysette | planted: ch 1 | due: ch 151-200 (re-dued 2026-12-01 from 122-150 or 147; not paid in arc 3; owner may prune)
+- [open] Valerius knows Eden is hiding; Lysette asks "Why does the Prince know him?" | planted: ch 2 | due: ch 151-200 (re-dued 2026-12-01 from 122-150 or 147; not paid in arc 3; owner may prune)
+- [open] Rowan's light matches the Lirenne banner | planted: ch 6 | due: ch 151-200 (re-dued 2026-12-01 from 122-150 or 147; not paid in arc 3; owner may prune)
+- [open] Sealed envelope from Ysolde ("orders you haven't earned") | planted: ch 9 | due: ch 151-200 (re-dued 2026-12-01 from 122-150 or 147; not paid in arc 3; owner may prune)
+- [open] The black gap in the lamp-house ghost-light (Lysette will look for the door) | planted: ch 13 | due: ch 151-200 (re-dued 2026-12-01 from 122-150 or 147; not paid in arc 3; owner may prune)
+- [open] "My father knows who you are. So do I." (Valerius) | planted: ch 17 | due: ch 151-200 (re-dued 2026-12-01 from 122-150 or 147; not paid in arc 3; owner may prune)
+- [open] Lysette knows Eden knew where the wind would go (she has the blast report) | planted: ch 19 | due: ch 151-200 (re-dued 2026-12-01 from 122-150 or 147; not paid in arc 3; owner may prune)
+- [open] Who will Lysette take to the dance (Seraphine asked) | planted: ch 19 | due: ch 151-200 (re-dued 2026-12-01 from 122-150 or 147; not paid in arc 3; owner may prune)
+- [open] Valerius wrote "lanterns" under Eden's name; Merrow asked about the east hall | planted: ch 20 | due: ch 151-200 (re-dued 2026-12-01 from 122-150 or 147; not paid in arc 3; owner may prune)
+- [open] Mirelle struck a Husk unseen beside Eden; Eden wrote a name for Lysette, who did not answer | planted: ch 32 | due: ch 151-200 (re-dued 2026-12-01 from 122-150 or 147; not paid in arc 3; owner may prune)
+- [open] The second envelope (Ysolde asks the king; he refuses on the Wall) | planted: ch 33 | due: ch 151-200 (re-dued 2026-12-01 from 122-150 or 147; not paid in arc 3; owner may prune)
+- [open] Soldier's spit: 'Thirteenth Vigil work. Like the Hollen boy.' (who knows the Hollen affair on the Wall) | planted: ch 36 | due: ch 151-200 (re-dued 2026-12-01 from 122-150 or 147; not paid in arc 3; owner may prune)
+- [open] Liora's sealed envelope marked 'Ysolde' in the Seal safe (unopened) | planted: ch 40 | due: ch 151-200 (re-dued 2026-12-01 from 122-150 or 147; not paid in arc 3; owner may prune)
+- [open] Physician Wendell: where he went after Liora's death (file mostly removed) | planted: ch 40 | due: ch 151-200 (re-dued 2026-12-01 from 122-150 or 147; not paid in arc 3; owner may prune)
+- [open] Gorrath's thirteen voices (how the trick works, who it protects) | planted: ch 42 | due: ch 151-200 (re-dued 2026-12-01 from 122-150 or 147; not paid in arc 3; owner may prune)
+- [open] Felix checked the oil lines on the east fence and said nothing | planted: ch 43 | due: ch 151-200 (re-dued 2026-12-01 from 122-150 or 147; not paid in arc 3; owner may prune)
 - [paid ch 114] Merrow's threat: his men come to the river steps 'tonight' (ch 112); they find nothing (ch 114) | planted: ch 112 | due: ch 145 (Merrow's men take the keys; the big payoff)
-- [open] The bridle with Volkhovar's oil and the man with no horse (ch 102); harness hook empty at ch 104 | planted: ch 102 | due: ch 150 (needs an outline payoff line)
-- [open] Room twelve in the Tanmere room: someone else practises the swap; steward wrote it three times (ch 117) | planted: ch 117 | due: ch 147 (needs an outline payoff line)
-- [open] The second car: card 'Second car. Dusk.', man in brown, badge turned inward (ch 116); ch 117 deflates it | planted: ch 116 | due: ch 135 (needs an outline payoff line)
-- [open] Badge turned inward (ch 116); mentioned again only at 119 | planted: ch 116 | due: ch 137 (needs an outline payoff line)
-- [open] Garth and the buyer of the poison bottles (receipt names no buyer) | planted: ch 106 | due: ch 138 (needs an outline payoff line)
+- [paid ch 150] The bridle with Volkhovar's oil and the man with no horse (ch 102); harness hook empty at ch 104 | planted: ch 102
+- [open] Room twelve in the Tanmere room: someone else practises the swap; steward wrote it three times (ch 117) | planted: ch 117 | due: ch 151-200 (re-dued 2026-12-01 from 122-150 or 147; not paid in arc 3; owner may prune)
+- [paid ch 135] The second car: card 'Second car. Dusk.', man in brown, badge turned inward (ch 116); ch 117 deflates it | planted: ch 116
+- [paid ch 137] Badge turned inward (ch 116); mentioned again only at 119 | planted: ch 116
+- [paid ch 138] Garth and the buyer of the poison bottles (receipt names no buyer) | planted: ch 106
 - [paid ch 121] Valerius's 'two lies': the lie to Belozerov (ch 112) and the Vigil-is-a-myth claim before the Concord (ch 121) | planted: ch 121 | due: ch 122
-- [open] Han's question 'Who taught you to give ground?' (ch 120): Han says he will ask again | planted: ch 120 | due: ch 150
+- [paid ch 150] Han's question 'Who taught you to give ground?' (ch 120): Han says he will ask again | planted: ch 120

@@ -485,3 +485,119 @@ hook: question (Han asks who taught him to give ground; he will ask again) | hty
 ## Ch 121 - the draw is read
 The day after the exhibition (holiday week; re-dated from the outline). Eden POV. The draw is pinned on the school hall board: "a draw, honourably contested"; judges Okoru and the headmaster; "Observed by the Crown, for the Concord's records." Valerius watched alone from the gallery over the drill-hall door. Noon, the library: Valerius: "You let him draw... That was not luck." Eden: "I was giving ground... A man who gives ground does not have to explain where he is standing." Valerius admits he has lied twice (once to Belozerov, once at the river door in his own mind): "Keep it." The Inquisitor's letter to the crown: the doors of the old hall will be sealed at the next sitting in January; every cadet at every door will be asked his name, his number, and where he was born. Eden thinks: "Where were you born?" Lysette has written the hour of the draw at the bottom of her list, underlined "Careful." She says she wants to write it all down and cannot put one true thing in either page. Drill yard: Clara working on a new round oak shield (no lantern, no gold); "the only shield in the school that somebody asked for." Rowan: "Where was Eden born?" Clara: "I do not know... Nobody has ever asked him. Not properly." Okoru at the drill-hall door: "You say the truth... but only the part of it that is yours to say... A refusal is a true thing... Then you give them the one answer that is yours."
 hook: threat (January: the doors sealed, and a question about birth in front of the whole room) | htype: threat | open: where was Eden born? What is the one answer that is his?
+
+## Ch 122 - year's end at Silverfell
+Mon 20 to Fri 31 Dec PR 113 (last week of the year). Eden POV. Felix promises Eden a skating lesson on the frozen lake; the Duke's card-game joke ("I am older than I look"); Tanner by the door, always near; the boathouse sledge; veteran guard Hald says Eden's light was on in the loft; Felix asks "Which one of us is the act?" and the Duke does not answer; a bell rings once. Midnight: a boot scrapes in the corridor; Eden goes after it.
+hook: question (Felix asks which one is the act; the Duke does not answer) | htype: question | open: who is Tanner? who rang the bell? why does the Duke go quiet?
+
+## Ch 123 - the lake road
+Sat 1 to Mon 3 Jan PR 114. Eden POV. The Duke rows a patched boat on the lake with Eden and Lysette; a boot goes through the bottom; summer memory: Eden counted the boats wrong while Lysette sat in the middle; the Duke tries to speak of Liora and cannot; they fish in silence and Lysette counts a fish. A Tutor's note: "The Tutor has moved a piece. It is not one of ours. Watch the north gate."
+hook: reveal (the Tutor's note) | htype: reveal | open: which piece? what the Duke could not say about Liora
+
+## Ch 124 - the second sitting
+Tue 4 Jan PR 114. Eden POV. A letter with black thread pinned to the academy gate moves the sitting forward. Clara finds Eden's seat: row four, seat nine, "Keep the back." The chief usher checks every name; Okoru is misread and sits on his hat. Clara buckles Rowan's shield strap. The hall plan is read in the Hall of Lamps: one bracket in the east wall is marked weak, in fresh ink. The balcony man smiles.
+hook: threat (a hall plan with one bracket marked weak) | htype: threat | open: who marked the plan? who sent the letter?
+
+## Ch 125 - the plan of the hall
+Wed 5 Jan PR 114. Eden POV. The library map room: Lysette has the third copy of the Concord plan. Rowan calls it a bakery. Six doors, not five. The hall cellar hatch shows a square of newer wood under the delegates' table where no banner hangs, and an unlit lamp above it. The green cloth belongs to the north delegation. Lysette: "Why are you reading a plan of the hall?"
+hook: threat (Lysette's question) | htype: threat | open: who cut the square under the table?
+
+## Ch 126 - the notice
+Thu 6 Jan PR 114. Eden POV. Order Council in the room above the north gate. A sealed notice from the lower city claims the eldest daughter of the grey banner has hidden her true heir in the academy. Valerius and Ishani share one look across the table. Lysette does not look at Rowan while the notice is read. The claimant's name is read aloud; Wren, the bread boy, says he only answers to bread. Eden says no. The clock: three days, the answer due at the north gate.
+hook: threat (the claimant's clock and the square) | htype: threat | open: who is the claimant? who signs with a circle and a line?
+
+## Ch 127 - the tenth line
+Fri 7 Jan PR 114. Eden POV. The clock starts at dawn. A paid crowd shouts the name in the square (two short beats, one long). Felix counts the shouts and Seraphine counts him counting. Ysolde writes a nine-line answer and leaves the tenth line blank "for the cat"; a new coin in the drawer bears a plain circle. Clara and Rowan report four shops closed for pay. Two shouters wear grey badges turned inward, as on the Wall.
+hook: reveal (badges turned inward, like the Wall) | htype: reveal | open: who pays the shouters? whose badge?
+
+## Ch 128 - too late
+Mon 10 Jan PR 114. Eden POV. Drill in the wet yard. Rowan notices Lysette's band straight and her face turned away, a breath too late; "Is it a new hat?" "No. It is my face." He asks if her frown is for him; she does not answer. Clara: Rowan has always been this slow, and Eden is only quiet.
+hook: question (Rowan asks Clara if he has always been this slow) | htype: question | open: what is Lysette's silence? (L4 stage)
+
+## Ch 129 - the circle at the gate
+Tue 11 Jan PR 114. Eden POV. The Seal checks every name at the hall gate. The group passes in a Wall formation and fills in no forms. Seraphine stands nearer Felix than Eden and does not say why. The sweep list has four names; three of them are Rowan. A steward reports the keys: seven counted at six, four on the ring now.
+hook: threat (three keys missing) | htype: threat | open: who took the keys? who wrote the sweep list?
+
+## Ch 130 - the boy who was not there
+Wed 12 Jan PR 114. Eden POV. The usher accuses Pell, a boy from the kitchen; the boy's pigeon, Mister Crumb, sits on a beam. The east store locks were opened with the right key and drawn back carefully. Eden counts nine locks, three open. Seraphine's pass card has no number in its corner.
+hook: reversal (Seraphine's card has no number) | htype: reversal | open: who touched Seraphine's notebook?
+
+## Ch 131 - thirteen names
+Thu 13 Jan PR 114. Eden POV. The second sitting opens. Rowan and Clara guard the north door together. Ishani and Valerius spar over a copper-rope memo in the west corridor (first meeting on the page). Merrow sits at the foot of the table; a cabbage sits in the chair of the marsh delegate. Merrow orders the north door, east door, balcony stair and cellar hatch sealed.
+hook: threat (Merrow's order to seal the doors) | htype: threat | open: who is the thirteenth name? why the cabbage?
+
+## Ch 132 - the rule
+Fri 14 Jan PR 114. Eden POV. Battle on River Street by the tram stop. A grey-coated man is possessed by a Veil; Eden follows it into a yard, keeps the rescue rule (no blade, no name, no light), and ends the Veil with one hand on its chest. The crowd sees him walk out and says the Thirteenth did it. Pell keeps his loaf; Eden says Pell owes him a loaf on Wednesday.
+hook: reversal (the crowd says the Thirteenth did it) | htype: reversal | open: who watched from the bakery roof?
+
+## Ch 133 - ranks, not mothers
+Mon 17 Jan PR 114. Valerius POV. The small hall dinner. Ishani warns him in the corridor. Belozerov asks about a boy whose mother was a Valkyrie; Valerius: "I track ranks, not mothers." Belozerov says Liara; Valerius corrects him to Liora. Lysette writes MOTHER in her book, underlines it, and leaves the next space blank.
+hook: reveal (MOTHER written in the margin) | htype: reveal | open: what goes in the blank space above it?
+
+## Ch 134 - fifty
+Tue 18 Jan PR 114. Eden POV. A dream: fifty knights asleep in rows in snow. Eden counts fifty and does not write it down. Gorrath at breakfast: forty-nine, he always said, fifty makes his teeth ache. The marsh delegate Vesk is found dead in the river with a seal sewn into his coat.
+hook: reveal (a delegate's seal on a body in the lower city) | htype: reveal | open: was the seal lent?
+
+## Ch 135 - the sold seal
+Wed 19 Jan PR 114. Eden POV. The brass seal on a white cloth; the marsh bird mark; Ysolde: every road from the seal leads to Merrow. The second car's card names Merrow's clerk and a box for the river road. Ysolde's tray of Things Not Said. The Concord is recalled to an emergency sitting by Merrow's note. Felix carries Seraphine's notebook and her scarf.
+hook: threat (emergency sitting called by Merrow's note) | htype: threat | open: where did the seal box go?
+
+## Ch 136 - the swap
+Thu 20 Jan PR 114. Eden POV. Seraphine practises swaps in the small dining room: four breaths, the chipped cup, Felix holds it. Okoru drinks the swapped cup and says he is poisoned by his own cup. Felix writes STREET on a card; a cup in the lower city had the word scratched on its base.
+hook: question (what street?) | htype: question | open: which street? what did Seraphine's swap cover?
+
+## Ch 137 - who sold the seats
+Fri 21 Jan PR 114. Eden POV. The Small Chamber council. Each delegate points at the man beside him. Ishani names the Concord guard firm's badges, turned inward, as Merrow's. Merrow stands, takes a black case under his arm, and leaves by the river road; his hat is left on the table.
+hook: reversal (Merrow leaves by the river road) | htype: reversal | open: where is Merrow going with the case?
+
+## Ch 138 - the seventh page
+Mon 24 Jan PR 114. Lysette POV. Her replay (brass wheel, paper strip) shows a white light where Eden stood on the Wall and a grey gap where Corentin fell. Garth's receipt is signed by the same courier as the bridle at the river steps (Volkhovar's man). Her seventh page has a blank square with Eden's name crossed out. She asks Felix where Eden stood in the snow; then she asks Eden himself.
+hook: question (where did you stand?) | htype: question | open: what did Eden see on the Wall?
+
+## Ch 139 - one word
+Tue 25 Jan PR 114. Eden POV. In the west corridor Lysette asks: were you on the Wall the night my brother died? Eden: "Yes." Then "Maybe." Then "I cannot." A clerk is watching. Seraphine waits at the door with a blank card that says tomorrow.
+hook: question (one word, and the clerk listening) | htype: question | open: what is the one true answer?
+
+## Ch 140 - the light where he stood
+Wed 26 Jan PR 114. Lysette POV. Rowan lends a stopwatch. The replay shows Eden still and shining in the snow while a grey body falls a foot away. Corentin of the house of Lirenne. Lysette knows that he is the Thirteenth Vigil. She shuts the book and looks at him across the hall.
+hook: reveal (she knows) | htype: reveal | open: what will Lysette do with what she knows?
+
+## Ch 141 - the short answer
+Thu 27 Jan PR 114. Eden POV. In the yard Lysette asks: did you kill him? Eden: "No. But I was four steps away, and I did not reach him in time." She asks if he counted; he did, four steps and three breaths. She leaves. Felix cuts a loaf nobody eats. Valerius asks why the group has stopped eating together.
+hook: question (Valerius asks why the table is empty) | htype: question | open: what does the group do now?
+
+## Ch 142 - the count of cards
+Fri 28 Jan PR 114. Eden POV. Seraphine confesses: she cut blank cards and wrote his name on the back; forty-one cards. Eden: "I cannot be what you are counting." She laughs once, sadly. The steward finds the hall keys gone from the hook; the ring's notebook gap is key-sized.
+hook: threat (hall keys gone; a gap in the notebook) | htype: threat | open: who took the keys?
+
+## Ch 143 - counting lies
+Mon 31 Jan PR 114. Valerius POV. In the east tower Valerius counts his lies on cards (ten left, nine right; one short, his own name). The Chief reports a river road south to Halberg and a name sold through a bank owned by Merrow. Valerius tells Eden the road and asks no help. In the garden Eden tells Seraphine plainly that the lake was hers; Felix finds her after.
+hook: reveal (Merrow on the road to Halberg) | htype: reveal | open: who in the high office copied the name?
+
+## Ch 144 - boarded
+Tue 1 Feb PR 114. Eden POV. The usher doubles the guards. The weak bracket is boarded over with new oak; a board is still a bracket. A young guard walks away down the river road. A note says the hall will be held at the next sitting. A grey glove lies on a chair with a shadowed figure behind it; Clara counts twelve delegates and one chair that is not on the list.
+hook: threat (someone in the room is not a delegate) | htype: threat | open: who sits in the shadowed chair?
+
+## Ch 145 - the Regent's order
+Wed 2 Feb PR 114. Eden POV. Five keys taken before dawn from the east store and cabinet room. A cream order on the north gate, sealed with the grey circle, names Merrow as Regent's keeping; the sitting of the sixth is cancelled. Ysolde files the wording so the clerk cannot cut it. A clerk writes a bad poem. Felix: the hall is closed and they are closing us out.
+hook: reversal (the hall is closed, and the delegates are being let in) | htype: reversal | open: who keeps the keys now?
+
+## Ch 146 - the closed hall
+Thu 3 Feb PR 114, noon to one. Eden POV. Battle. Card: Concord hall of lamps, delegates' table, two doors, gallery. Merrow's men at every door; bait at the east door; guards close on the room. Seraphine's tray with two swap cups; Eden drinks one and sets it down with the chip to the wall. Lysette calls out at the well and every guard turns. Seraphine and Eden walk in; the door shuts.
+hook: reveal (Eden is inside the hall; the door shuts behind him) | htype: reveal | open: eleven minutes on the clock; who is watching the room?
+
+## Ch 147 - eleven minutes
+Thu 3 Feb PR 114, inside the hall. Eden POV. Battle. The balcony guard counts heads and finds fourteen. Felix pushes a tea urn into the guard's path and claims to be "the tea list"; the guard counts thirteen and goes back up. Ishani, the stout delegate and the river-town woman sit still. Lysette stands in the north doorway and takes the door from the guard.
+hook: threat (five minutes left; the guard counts again) | htype: threat | open: who is the man in the dark coat on the balcony stair?
+
+## Ch 148 - the hall held
+Thu 3 Feb PR 114, final minutes. Eden POV. Battle. Eden disarms three guards one at a time; the third lowers his spear and goes home. A man in a dark coat stands up from the shadowed chair by the balcony stair and calls off the guards: "Let them sit. The Regent wants a list." Merrow has gone out by the unguarded gallery door.
+hook: reveal (Merrow left through the door nobody guarded) | htype: reveal | open: who is the man in the dark coat?
+
+## Ch 149 - the name read aloud
+Thu 3 Feb PR 114, the sitting bell. Eden POV. Battle. Valerius walks in with four men in brown coats. Ishani reads the second page of the list in red ink. The clerk reads "Merrow" as "Meroff"; Valerius corrects him. The dark-coated boy claims the Regent's reading; the lamps' shadows stand up and climb the spears; Eden turns his wrist and the boy is held. The boy says the Prince only paid for the name.
+hook: question (the Prince reads the rest himself) | htype: question | open: which chief sold the name?
+
+## Ch 150 - the second envelope
+Mon 7 Feb PR 114. Eden POV. The school year closes in the rain: 109 names. Han asks who taught Eden to run; Eden says Okoru. A courier with a bridle is taken on the river steps. On the bridge Lysette says she knows what he is and will not write it down; knowing ends nothing. A pretender's second notice claims Eden as heir in three days; Felix: a pretender needs a bath. Ysolde's note: the second envelope has been asked for by name, to be opened in Eden's presence at noon tomorrow.
+hook: reveal (the second envelope, Liora's, is asked for by name) | htype: reveal | open: who asked for the envelope? what is in it?

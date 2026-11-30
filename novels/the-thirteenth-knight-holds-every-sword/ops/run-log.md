@@ -719,3 +719,8 @@
 - words: 2183
 - scores: tension 3, surprise 4, emotion 4, battle_clarity -, voice 4, freshness 3
 - quota_note: 
+
+## Critic note, chapter 1 (re-review after the 2026-11-30 revision; self-review, not independent)
+- Read the whole chapter once. Plain reading: each line answers the one before; the handkerchief take and the hook ('I will see to it personally') are intact. Scores: plain_reading 8, battle_clarity n/a, style 8.
+- Changes checked: PR explained once (close third, past tense) after the Wall line; Lysette's glance toward the stairs (romance L0 seed); 'early November'; epigraph and Discipline Committee kept.
+- Open: the chapter has no comedy beat (outline has none for ch 1: fine). First use of Eden's black opening not needed here.

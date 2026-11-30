@@ -164,8 +164,6 @@ He did not sleep.
 
 He lay on his bunk, with his boots off and his coat under his head and the blank form folded against his chest. Around him the dormitory breathed in its sleep. Felix was snoring softly in the bed beside the window. Rowan murmured something in his dream about bread.
 
-Felix poured Seraphine a cup of soup. She blew on it and told him it was too hot.
-
 At four in the morning, Eden heard the wheels.
 
 They were far away, down the hill, toward the river. A slow, steady rumble on the cobbles, like the sound of a barrel rolling along a cellar floor. Then a second rumble, behind the first. Then a third.

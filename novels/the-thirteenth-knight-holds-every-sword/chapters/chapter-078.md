@@ -4,8 +4,6 @@ Eden did not call anybody down.
 
 He stood at the foot of the old stores with the brass lamp in one hand and the grey line climbing the rack beside him. He could hear Felix breathing on the stair above. He could hear the cook's ladle knocking against a pot in the kitchen, far off, and the girls laughing in the dining hall. None of them knew.
 
-Seraphine sat on Felix's coat so it would not blow away. He did not ask her to move.
-
 He made the fight card in his head, quickly and plainly.
 
 *Place: the old stores, under the dining hall. Stone floor. One stair. One lamp on the wall, and the barrels by the far door.*

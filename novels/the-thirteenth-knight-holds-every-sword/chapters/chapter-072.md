@@ -148,8 +148,6 @@ Okoru came into the room. He stopped beside the shelf and looked down at the gre
 
 Felix came up the corridor at that moment, with a heel of bread in one hand and his cap in the other. He stopped at the cold room door and looked at the shelf, and his silver eyes went very still. Then he looked at Eden.
 
-Seraphine stole the bread from Felix's plate. He pretended to be cross, and then he laughed.
-
 "Eaten today?" he asked, quietly.
 
 "Technically," said Eden.

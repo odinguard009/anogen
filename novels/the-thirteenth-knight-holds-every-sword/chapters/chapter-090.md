@@ -10,6 +10,8 @@ That was what the newspapers said, the next morning, in their bold black type. *
 
 Eden read it in the library, at the end of the long oak table. Lysette sat across from him with her list. Neither of them said anything for some time.
 
+Eden pushed the cup of tea across the table to Lysette. She did not look up, but she drank it.
+
 At two o'clock, though, the avenue was still full, and the sun was still high, and nothing had been decided yet.
 
 * * *
@@ -41,8 +43,6 @@ He did not need to.
 It was the fine.
 
 Felix explained it, when he came down to the quay with a bag of chestnuts and a face like a sunrise. He had heard it from the clerk at the Seal lodge, who had heard it from Garrow, who had given it to the newspapers with his own hand.
-
-Seraphine's shield was dented, and Felix tapped it straight with his knuckle. She smiled at him.
 
 "Two thousand crowns," said Felix, sitting on the bollard beside Eden and cracking a chestnut open with his thumb. "For obstructing the procession. For the lamps on the old quay, which were found to be faulty. For the stones in the lower ring, which the Seal has now impounded." He popped the chestnut into his mouth. "He pays it himself, today, in gold, on the palace steps. In front of everybody. The office says it is a gesture of goodwill from the Lanternhouse firm, and the Seal has accepted it, with gratitude."
 

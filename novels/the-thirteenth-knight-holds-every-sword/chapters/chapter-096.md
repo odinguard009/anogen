@@ -112,8 +112,6 @@ He read it slowly. He read it twice. Then he held it up to the window, and looke
 
 "Rowan is right more often than anybody gives him credit for," said Okoru. "Go and find Felix. He has been looking for you all morning, with a face like a dropped pie."
 
-Felix offered Seraphine his cloak. She laughed and took it, and he looked away at once.
-
 * * *
 
 Felix was on the bridge over the mill race, with his elbows on the rail and his chin on his hands.

@@ -28,7 +28,7 @@ Rowan lifted his head. His eyes were red at the rims. He looked at the notebook 
 
 "What is it?"
 
-"It is about you have had this week," said Seraphine, "and etime the judge looked away from you. Thursday, the lower ring. Friday, the first round. Yesterday, the short bout against the south boy." She tapped each line with her pencil. "The judge looked away one time. Only one time, Rowan. At the exact moment you fell over, or dropped your shield, or walked into the fence."
+"It is about the week you have had, and the time the judge looked away from you. Thursday, the lower ring. Friday, the first round. Yesterday, the short bout against the south boy." She tapped each line with her pencil. "The judge looked away one time. Only one time, Rowan. At the exact moment you fell over, or dropped your shield, or walked into the fence."
 
 "The judges are not good," said Rowan, miserably.
 

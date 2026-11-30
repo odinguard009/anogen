@@ -4,8 +4,6 @@ The eighth cart came down the avenue at eight twenty.
 
 Eden was waiting for it at the foot of pole eight. He had crossed the street behind the rope, between the feet of two stout men with a flag, and he knelt on the cobbles with one hand flat on the stones. The drain line was there, cold and steady under his palm. It ran away beneath the avenue, toward the river.
 
-Eden pushed the cup of tea across the table to Lysette. She did not look up, but she drank it.
-
 He waited for the swing.
 
 The banner above the cart rose slowly, catching the wind off the water. Its shadow moved across the cobbles toward him, long and black. It reached the edge of the crowd, paused, and began to come back.

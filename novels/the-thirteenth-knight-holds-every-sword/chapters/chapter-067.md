@@ -152,6 +152,8 @@ Eden read it twice.
 
 Seraphine came up behind him with her red notebook under her arm. She stood on her toes to read the sheet over his shoulder, and she made a small, pleased sound.
 
+Felix came up the stairs behind Seraphine and handed her a cup of tea from his flask. She took it and did not say thank you.
+
 "Oh, the parade!" she said. "Felix says there will be a band. Forty drummers, and one of them is only nine. We will watch from the school gate, all of us, and I will throw sugared almonds at the Prince, very politely." She looked at him. "Eden. Is something wrong?"
 
 "No."

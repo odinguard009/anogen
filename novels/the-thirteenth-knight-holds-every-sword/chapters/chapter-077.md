@@ -8,6 +8,8 @@ The school went back to its timetables.
 
 Lysette wrote the times on her list. Okoru ran the drills in the old hall under the chapel, with his one arm folded and his voice like a bell. Rowan practised his shield work in the yard every morning, and talked about it at breakfast, and nobody minded. Clara sat near the window at lunch, and Rowan sat across from her, and they did not talk about the sand or the lamps or the gold.
 
+Rowan carried Clara's shield to the gate. He smiled at her all the way there.
+
 Felix kept his notebook closed.
 
 And Seraphine began to practise.

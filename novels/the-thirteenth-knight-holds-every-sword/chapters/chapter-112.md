@@ -62,7 +62,7 @@ Valerius shut the book.
 
 "What do you want?"
 
-"Only to help," said Merrow. "The boy is a nuisance. He stands at doors. He counts things. He whispers to the Inquisitor's clerks. Now the Volkhovar envoy has his number in a notebook."
+"Only to help," said Merrow. "The boy is a nuisance. He stands at doors. He counts things. He talks quietly to the Inquisitor's clerks. Now the Volkhovar envoy has his number in a notebook."
 
 He unfolded his hands.
 

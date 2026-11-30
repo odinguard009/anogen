@@ -48,6 +48,8 @@ Lysette wrote the steps on a fresh sheet, numbered, with a time beside each one.
 
 "Three. And if the count is wrong, you will stand still and wait for the next one." She did not look up. "Felix will listen to the floor. He will tell you where the watchman is, and whether the men in the office are awake. Okoru will be on the quay with two cadets, and the cart road will be closed. Rowan will be at the gate with his new shield, and he will shout if anybody comes."
 
+Seraphine came in with a pot of tea and her red notebook. She set one cup in front of Felix without looking at him, and he smiled and did not say thank you.
+
 "Will he shout?"
 
 "He will shout," said Lysette, "because I have told him to, and because I am the vice-chair, and he is afraid of the list." She drew a line. "Clara will stay with him. She has asked to. She said she would hold the gate with her hands, if she had to, and nobody would see the light."

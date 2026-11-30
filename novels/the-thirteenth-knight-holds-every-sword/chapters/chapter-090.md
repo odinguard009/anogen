@@ -44,6 +44,8 @@ It was the fine.
 
 Felix explained it, when he came down to the quay with a bag of chestnuts and a face like a sunrise. He had heard it from the clerk at the Seal lodge, who had heard it from Garrow, who had given it to the newspapers with his own hand.
 
+Seraphine climbed down from the wall with an empty bag of sugared almonds, and Felix caught her at the bottom. She told him she had not been frightened, and he believed her, which was the kindest thing he could do.
+
 "Two thousand crowns," said Felix, sitting on the bollard beside Eden and cracking a chestnut open with his thumb. "For obstructing the procession. For the lamps on the old quay, which were found to be faulty. For the stones in the lower ring, which the Seal has now impounded." He popped the chestnut into his mouth. "He pays it himself, today, in gold, on the palace steps. In front of everybody. The office says it is a gesture of goodwill from the Lanternhouse firm, and the Seal has accepted it, with gratitude."
 
 "He is paying a fine," said Eden.

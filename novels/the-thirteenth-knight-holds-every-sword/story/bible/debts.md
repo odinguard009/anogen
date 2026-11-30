@@ -33,11 +33,11 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] Physician Wendell: where he went after Liora's death (file mostly removed) | planted: ch 40 | due: ch 122-150 (re-dued 2026-11-30 from 101-150; owner may prune)
 - [open] Gorrath's thirteen voices (how the trick works, who it protects) | planted: ch 42 | due: ch 122-150 (re-dued 2026-11-30 from 100-130; owner may prune)
 - [open] Felix checked the oil lines on the east fence and said nothing | planted: ch 43 | due: ch 122-150 (re-dued 2026-11-30 from 100-130; owner may prune)
-- [open] Merrow's threat: his men will take Eden from the river steps 'tonight' (ch 112); never answered; the rewrite of 112-115 must answer it | planted: ch 112 | due: ch 145 (Merrow's men take the keys; the big payoff)
+- [paid ch 114] Merrow's threat: his men come to the river steps 'tonight' (ch 112); they find nothing (ch 114) | planted: ch 112 | due: ch 145 (Merrow's men take the keys; the big payoff)
 - [open] The bridle with Volkhovar's oil and the man with no horse (ch 102); harness hook empty at ch 104 | planted: ch 102 | due: ch 150 (needs an outline payoff line)
 - [open] Room twelve in the Tanmere room: someone else practises the swap; steward wrote it three times (ch 117) | planted: ch 117 | due: ch 147 (needs an outline payoff line)
 - [open] The second car: card 'Second car. Dusk.', man in brown, badge turned inward (ch 116); ch 117 deflates it | planted: ch 116 | due: ch 135 (needs an outline payoff line)
 - [open] Badge turned inward (ch 116); mentioned again only at 119 | planted: ch 116 | due: ch 137 (needs an outline payoff line)
 - [open] Garth and the buyer of the poison bottles (receipt names no buyer) | planted: ch 106 | due: ch 138 (needs an outline payoff line)
-- [open] Valerius says 'two lies'; the text has one lie to Belozerov (ch 112). Fix the line or add the second lie | planted: ch 121 | due: ch 122
+- [paid ch 121] Valerius's 'two lies': the lie to Belozerov (ch 112) and the Vigil-is-a-myth claim before the Concord (ch 121) | planted: ch 121 | due: ch 122
 - [open] Han's question 'Who taught you to give ground?' (ch 120): Han says he will ask again | planted: ch 120 | due: ch 150

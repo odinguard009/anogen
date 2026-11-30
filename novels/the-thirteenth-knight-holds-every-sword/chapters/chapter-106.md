@@ -124,6 +124,8 @@ Rowan saw it first.
 
 He had been walking down to the old hall with his shield on his arm, and Clara beside him. Felix and Seraphine came behind them, with their hands in their pockets.
 
+Seraphine leaned over Felix's shoulder to read his notes, and he pretended not to notice how close she was, and the tea went cold between them.
+
 He stopped at the gate so suddenly that Clara walked into his back.
 
 "Oh," said Rowan.

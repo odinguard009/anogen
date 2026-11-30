@@ -4,6 +4,8 @@ The task force sat for the first time on the Wednesday, in the north room of the
 
 Lysette Hollen sat at the foot of the long table, where she had sat in the summer. She had her list in front of her, and her pencil, and the black book with its faint outline in the corner of the last page. She had not brought the brass device. It was in the drawer of the Committee room, under the handkerchief, with the key in her coat.
 
+Lysette slid a cup of tea across the table to Eden without looking up, and he drank it without a word.
+
 Her mother sat by the window, with her black folder open on her knee.
 
 The five clerks were already in their chairs. They had their replay trays in front of them, each one wrapped in black cloth. They did not look up when Lysette came in. They only nodded, and went on arranging their pencils in a neat row. The youngest of them had a cold pastry in a paper bag under his register, and was eating it in small bites, very quietly, as if nobody could see.

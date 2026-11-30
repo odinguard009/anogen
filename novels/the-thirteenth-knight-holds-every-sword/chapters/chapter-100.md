@@ -160,6 +160,8 @@ On the last day of June, Okoru called the circle to the drill hall. The sun came
 
 There were six of them. Eden counted them twice as they came in through the side door, wiping their boots on the mat. Rowan first, with his shield over his shoulder and his face already red. Clara behind him, with her sleeve pulled down. Seraphine with her hat in her hands and no cherries left. Felix with his cap on backwards and one hand in his coat pocket, over the place where the silver disc was. Lysette, last, with her list folded under her arm.
 
+Seraphine handed Felix a cup of tea from the hotel pot and told him to stop talking for one minute. He did, for almost half of it.
+
 Okoru stood at the far end of the hall, with his one arm folded and his stick under it.
 
 Felix tried to whistle, and it came out as a squeak. Seraphine laughed so hard she had to sit down on the bench. Okoru did not laugh. He pointed his stick at the wooden post in the middle of the floor and waited until Felix put his shoulder against it.

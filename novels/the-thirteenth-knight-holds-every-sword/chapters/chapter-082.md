@@ -74,6 +74,8 @@ She did not write it.
 
 Seraphine came through the door after a quarter of an hour.
 
+Felix came in with a loaf of bread under his arm and sat on the arm of Seraphine's chair. She moved her feet to make room for him, and did not complain.
+
 She had put on her best red coat and her red ribbon, and she walked into the library as if she owned it. She sat on the chair the officer pointed to, and crossed her legs, and folded her hands in her lap, and looked at Garrow with a bright, interested smile.
 
 "Good morning," she said. "I am so sorry. Is it about the bucket?"

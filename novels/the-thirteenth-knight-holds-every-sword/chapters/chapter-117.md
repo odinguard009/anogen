@@ -10,6 +10,8 @@ The islands' delegate was still ill, and the Seal's physician had said he would 
 
 So, on the first morning of the month, when Seraphine came into the common room with her red notebook under one arm and two empty teacups in her hands, Eden was almost glad of something to count that did not frighten him.
 
+Felix gave Seraphine his coat when the hall went cold, and she wore it over her gown without a word of thanks.
+
 "Watch," she said.
 
 "Oh no," said Felix, from the window seat.

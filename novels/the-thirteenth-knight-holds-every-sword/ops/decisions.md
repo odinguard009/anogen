@@ -155,3 +155,5 @@
 - 'Two lies' (ch 121): kept. The text supports two lies: to Belozerov (ch 112) and the claim before the Concord that the Vigil is a myth (ch 121). The line now says so.
 - Forward threads paid by outline (arc-3.md 'pays:' tags): second car (135), badge (137), Garth and the bridle courier (138, 150), room twelve (147), Han's question (150).
 - Weekday words in ch 102-121 corrected to the calendar (ch 102, 107, 108, 113-116, 120, 121).
+
+- Genre guard fix (quality): outline hook types (htype: question, reveal, threat) are genre evidence as well as type: tags. The check previously missed htype because of a word-boundary bug, so mystery windows looked empty when they were planned.

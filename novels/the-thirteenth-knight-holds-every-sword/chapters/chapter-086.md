@@ -44,6 +44,8 @@ At six forty, a cadet came up the annex stairs on his hands and knees, breathing
 
 It was in Felix's cramped pencil hand.
 
+Seraphine stood on the school wall with a bag of sugared almonds. Felix had talked her into it, and she was already sorry, and already throwing them.
+
 *SEVENTH CART. FALSE BOTTOM. BANNER INSIDE, LONG AND FOLDED. THE HORSES ARE LISTENING. DO NOT LET THEM BOLT. OKORU HAS THE RIVER ROAD SHUT.*
 
 Under it, smaller, Felix had written one more line.

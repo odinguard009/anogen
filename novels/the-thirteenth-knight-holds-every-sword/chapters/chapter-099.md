@@ -44,6 +44,8 @@ Clara looked at him for a while. Then she stood, left her basket on the step, an
 
 Eden watched from the top step, beside Seraphine. Lysette stood in the library doorway behind them with her list under her arm. She did not sit down. She looked at the fountain, then at Eden, then back at the fountain, the way a person looks at a clock they do not trust.
 
+Seraphine passed Felix the last of the sugared almonds from the bag. He ate them slowly, so she would have to watch him do it.
+
 Seraphine had a paper bag of cherries on her lap. She ate them one at a time and put the stones into her palm.
 
 "He is going to say sorry," said Seraphine. "Badly. With his whole face."

@@ -12,6 +12,8 @@ Rowan carried Clara's shield to the gate. He smiled at her all the way there.
 
 Felix kept his notebook closed.
 
+Seraphine walked past the bench with a plate of cold bread, and Felix took two pieces without asking. She let him, and then she took one back.
+
 And Seraphine began to practise.
 
 * * *

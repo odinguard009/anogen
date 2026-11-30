@@ -104,9 +104,13 @@ She put her own arms round his back, and held on, and closed her eyes.
 
 Nobody in the yard said a word. Felix looked at the sky. Seraphine took off her hat, and held it against her chest, and looked hard at the painted mark on the post. Okoru, at the drill hall door, turned round and went inside, and did not come out again until the bell.
 
+Seraphine poured Felix a cup of tea from the hotel pot and told him he looked tired. He said he was fine, and drank it anyway.
+
 * * *
 
 Lysette was waiting at the library door when Eden came in from the yard.
+
+Lysette set her cup down by Eden hand and said nothing about it, and he finished the tea for her.
 
 She had her list open. She had written the date at the top, and under it, in her small square hand, the single word *Eleven*. Beside it she had drawn a line, and then a second line, and then a third, carefully, so that they made a neat row of marks.
 

@@ -202,6 +202,8 @@ The envelope was thick and cream-coloured. It had a small gold lantern printed i
 
 Seraphine pushed through the crowd first. She took the envelope down from the board with two fingers. She lifted it the way she would lift a sweet from a dish. Then she opened it on the spot.
 
+Felix sat down beside Seraphine on the stone step and gave her half his bread. She took it, and told him it was stale.
+
 She read the first page to herself. Then she read it again, and her bright face went thoughtful.
 
 "Oh, listen to this," she said, loudly, to the whole hall. "Listen. *Lanternhouse is pleased to offer the school lamp-stones at one-third of the market price. The offer lasts five years.*" She turned the page. "*Our stones are stable, reliable and always enough.*"

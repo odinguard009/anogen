@@ -24,6 +24,10 @@ The first delegation came through the main door at a quarter past nine.
 
 * * *
 
+At the north door of the hall, Rowan stood guard with his new shield. Clara stood beside him with the list of delegates.
+
+"Four names," Clara said. "Then the next four." Rowan counted under his breath and got it wrong. She made him count again. He got it right the second time, and he looked so pleased that she almost smiled.
+
 It was Volkhovar.
 
 Eden knew the walk before he saw the face. It was long and unhurried, with the chin high and the shoulders squared, the walk of a woman who had been told all her life that doors would open for her. She wore a plain black dress with a high collar and a single brooch of dark grey stone. Her hair was pale and neat. Behind her came two men in dark coats, and a secretary carrying a box.

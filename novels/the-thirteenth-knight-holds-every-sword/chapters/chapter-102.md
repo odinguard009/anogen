@@ -4,6 +4,8 @@ The train to Solmarch left the capital at six in the morning, and it was cold in
 
 Eden sat by the window with his notebook open on his knee. Across from him, Lysette had her list and a flask of hot tea that she was not drinking. Felix was asleep against the wall with his cap pulled over his eyes. Okoru sat at the end of the bench with his stick between his knees and his one arm folded, and he had not spoken since the station.
 
+Lysette pushed her cup of tea toward Eden without a word, and he drank it for her.
+
 "You will count the doors," said Okoru, without opening his eyes. "All three of them. And then you will count the men who stand in front of each one."
 
 "Yes, sir."
@@ -91,6 +93,8 @@ There were six of them. The yard was small and paved and walled on all sides, wi
 "One," said Okoru.
 
 They stepped forward together. Rowan's shield came up. Clara's hand came to rest on the strap of his shield-arm, lightly. Seraphine's foot came down a half-beat late, and she made a small annoyed sound. Felix stepped with his palm already flat against the wall.
+
+Felix offered Seraphine the last of the bread, and she took it and shared it with him, which surprised them both.
 
 "Two," said Okoru.
 

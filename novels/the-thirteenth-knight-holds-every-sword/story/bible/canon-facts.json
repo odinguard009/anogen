@@ -30,6 +30,31 @@
       "file": "bible/gods.md",
       "what": "Binding of Thrones dated from the Breach, not PR",
       "pattern": "before the Breach"
+    },
+    {
+      "file": "bible/world.md",
+      "what": "invasion began 500-600 years ago (the Breach, BR 550)",
+      "pattern": "500-600 years ago"
+    },
+    {
+      "file": "bible/academy.md",
+      "what": "Hallowcrest founded PR 9",
+      "pattern": "Founded PR 9"
+    },
+    {
+      "file": "bible/liora.md",
+      "what": "Liora sealed her wings 21 years (PR 83 to PR 104)",
+      "pattern": "sealed her wings for 21 years"
+    },
+    {
+      "file": "bible/timeline.md",
+      "what": "Eden born 3 March PR 94",
+      "pattern": "born 3 March PR 94"
+    },
+    {
+      "file": "bible/invaders.md",
+      "what": "Hush moves faster since PR 93 (invaders.md)",
+      "pattern": "Since then the Hush"
     }
   ]
 }

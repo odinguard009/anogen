@@ -19,7 +19,7 @@ PR = Pale Reckoning year (years since the Reckoning, PR 0). BR = years before it
 | Arc | Chapters | Dates | Days | Anchors |
 |---|---|---|---|---|
 | 1 The Rooftop | 1-50 | Mon 2 Nov PR 112 to Mon 1 Feb PR 113 | 92 | 1-3: Mon 2 and Tue 3 Nov (roof; first day; first Vigil night). 4-10: Wed 4 to Fri 13 Nov. 11-19: Sat 14 Nov to Fri 4 Dec. 20-23: Sat 5 to Wed 9 Dec. 24-26: the Ball, Sat 12 Dec. 27: Mon 14 to Fri 18 Dec (finals). 28-30: Sat 19 to Wed 23 Dec (Silverfell). 31-50: the Wall, Mon 4 Jan to Mon 1 Feb (31-35: 4-11 Jan; 36-40: 13-18 Jan; 41-45: 19-26 Jan; 46-50: 27 Jan to 1 Feb, the nest). The per-chapter dates in outline/arc-1.md follow this row |
-| 2 Lanterns and Ledgers | 51-100 | 8 Feb to Sat 12 June PR 113 | 125 | 51-57 Feb; 58 Eden turns 19 (3 Mar); 60-68 Silver Lists (March); 69-95 April to May; 96-100 Founders' Day, 12 June |
+| 2 Lanterns and Ledgers | 51-100 | 8 Feb to 26 June PR 113 | 125 | 51-57 Feb; 58 Eden turns 19 (3 Mar); 60-68 Silver Lists (March); 69-95 April to May; 86-89 Founders' Day parade, 12 June; 90-100 aftermath to 26 June |
 | (summer) | n/a | July-Aug PR 113 | 62 | Summer Posting on the Wall (three weeks) and the Argentine household at Silverfell; told in passing in 101-102, never a full arc |
 | 3 The Concord | 101-150 | 1 Sept PR 113 to 30 Jan PR 114 | ~152 | Year 6 begins; 105 first delegate killed (mid Oct); 120 exhibition duel (17 Dec PR 113); 140 Lysette proves it (20 Jan PR 114); 146-148 hall seized (26 Jan PR 114); 150 arc close (30 Jan); Lantern Ball of Year 6 skipped by the plot |
 | 4 Argentine | 151-200 | 8 Feb to 30 June PR 114 | ~144 | 155 the letter; 160 declaration; 165 Eden turns 20 (3 Mar); 176 seal breaks; 190-199 graduation coup, 24-26 June; 200 graduation 26 June, then 30 June |

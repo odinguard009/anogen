@@ -24,6 +24,8 @@ Nobody mentioned it at breakfast.
 
 Felix was the first to see him. He looked up from his bowl, and his silver eyes went round the table, from Rowan to Clara to Lysette, and back to Eden. He said nothing. He only took a second spoon from the tray and put it, quietly, beside Eden's bowl.
 
+Rowan gave Clara his last bread roll. She smiled at him, and then she looked away quickly.
+
 "What is that for?" asked Eden.
 
 "Eating," said Felix. "You are nineteen. I am told you need two spoons now, for the extra years."

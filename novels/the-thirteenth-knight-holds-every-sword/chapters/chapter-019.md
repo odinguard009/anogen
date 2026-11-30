@@ -12,6 +12,8 @@ The cooking club had asked for the group's help, and Rowan had said yes before a
 
 Lysette had her hand over her eyes. "Get down from the bench, Rowan."
 
+Clara gave Rowan the last piece of bread. He smiled at her, and she pretended not to see.
+
 "Not until the bake is approved," said Rowan. "It is in the rules. The Committee says a group must have a project, and a project must have a plan. I have a plan. It has bread in it."
 
 "Get down from the bench," said Lysette, "or I will write you a warrant for standing on furniture."

@@ -4,6 +4,8 @@ Rowan talked for an hour on the first morning after the silence.
 
 He talked about the food. He talked about the bread, and the cold, and a dream he had about a goose. In the dream the goose had been very angry, and Rowan had been very afraid of it, and it had chased him down the Wall stair. He talked while he laced his boots, and while he washed his face in the basin, and while he stood in the doorway of the barracks looking at the grey sky. Nobody told him to stop. Felix just sat on his bunk. He grinned and let the words wash over him like warm water.
 
+Seraphine sat beside Felix on the bench. He smiled at her, and she told him he was a fool.
+
 "It is so loud," Rowan said happily. "Listen to me. I can hear myself. Clara, can you hear me?"
 
 "Yes," said Clara, from the corner. "Everyone can hear you."

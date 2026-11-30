@@ -2,6 +2,8 @@
 
 The Committee room had a new lamp on that day.
 
+Rowan gave Clara the last of his bread. She ate it, and she did not say thank you.
+
 It was brass, with a tall clear glass chimney and a round white shade. It had come from the Lanternhouse showroom, with a note from the Seal. The note said that it was a gift for the school, to light its inquiries. Lysette had read the note twice, and then she had put the lamp in the cupboard and locked the door.
 
 "It is not a gift," she had said. "It is a test. They want to see what we do with light."

@@ -10,6 +10,8 @@ Eden sat at the end of the judges' bench, against the wall, where he had sat the
 
 Rowan had come into the arena before him. His shield had a new rim now, bright and gold, with a small silver lantern set in its glass. He kept touching it, very lightly, as if he were not sure it was real. He showed it to every boy who passed.
 
+Rowan carried Clara's basket up the hill, and she let him. He smiled at her all the way to the gate.
+
 Clara sat two rows behind him with her hands in her lap. She had not looked at the shield once.
 
 Lysette sat beside him. She had her list on her knee and her pencil in her hand. She had not said a word since the first bell that morning.

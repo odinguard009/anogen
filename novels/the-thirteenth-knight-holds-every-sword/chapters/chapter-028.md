@@ -6,6 +6,8 @@ The north train north left the capital at nine that morning, and Felix had not s
 
 "It hums," he said, for the third time, with his face pressed to the window. "Can you hear it? It hums in your teeth. Seraphine says trains make a noise like a cat being sat on, but I think it is a song."
 
+Seraphine passed Felix a cup of tea. He smiled at her, and she laughed at him for smiling.
+
 "It is the mana in the rails," said Eden.
 
 "I know it is the mana. I am saying it is a song." Felix put his hand flat on the glass. "The rails are made of vein-steel. They run under the whole north. You can feel the mana going along them, like a river under a floor. It is the most exciting thing I have ever been on, and I have been on a horse with a broken saddle."

@@ -100,6 +100,8 @@ Her red notebook was tucked under her arm. Her red ribbon was tied in a bow.
 
 "She is going to do something," said Felix, from the other end of the bench. He had come up quietly, and sat down beside Eden without a word. "I can see it in her ribbon. Her ribbon is very tight when she is planning."
 
+Felix gave Seraphine his scarf when the wind came up. She wore it, and she said nothing about it.
+
 "What is she going to do?"
 
 "Something stupid," said Felix happily. "I have been praying about it all morning."

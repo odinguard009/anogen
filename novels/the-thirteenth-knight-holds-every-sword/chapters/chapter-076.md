@@ -158,6 +158,8 @@ Rowan looked at her, and then at Felix, and then, for once, he said nothing at a
 
 Lysette was waiting in the Committee room when they came back.
 
+Eden gave Lysette his coat, because the wind was cold. She took it and did not say thank you, but she did not give it back.
+
 The brass lamp was lit on the table. Her list was open beside it, and the pencil was already in her hand. She looked up as the door opened, and her eyes went from Eden's face to Felix's muddy knees, and then back again.
 
 "Twelve," said Eden.

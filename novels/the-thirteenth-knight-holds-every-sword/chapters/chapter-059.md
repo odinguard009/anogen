@@ -58,6 +58,8 @@ Eden did not move until the sound had gone.
 
 Felix came along the river road an hour later, with his hood up and his face in shadow.
 
+Felix made Seraphine laugh with one silly line over the tea. She tried not to, and failed.
+
 He had been sent for by Lysette. She had given him a short note, folded twice, and Eden had seen him read it in the library with a face of great seriousness and then put it inside his shirt. He did not explain what it said. He only stood at the edge of the lamp light and looked at the barge for a long time.
 
 "Twenty-two crates," said Felix.
@@ -158,7 +160,7 @@ Eden wrote the time in the margin of his own notebook.
 
 He drew a small line under the word *writes*.
 
-Then he drew the route. He did it carefully, from the wharf to the bridge, and from the bridge to the old gas works, and from the gas works to Silver Street. It was the same route as the cart from the school back road. He had walked it in his mind every night for a week.
+Then he drew the route. He did it carefully, from the wharf to the bridge, and from the bridge to the old gas works, and from the gas works to the market street. It was the same route as the cart from the school back road. He had walked it in his mind every night for a week.
 
 At the end of the line, he drew a small square. It was the Lanternhouse showroom, with its ninety-six stones.
 

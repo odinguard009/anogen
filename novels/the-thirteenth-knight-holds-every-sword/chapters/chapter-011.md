@@ -32,6 +32,8 @@ It did not go well from the start.
 
 "Then what do we do?" Rowan asked, and for once he sounded lost.
 
+Lysette did not look at Rowan. She looked at the map instead.
+
 Lysette did not answer. She was still writing. Her face had the sharp, cold look it wore when the answer was not yet on the page.
 
 Felix leaned close to Eden's shoulder. "Are you going to say something?"

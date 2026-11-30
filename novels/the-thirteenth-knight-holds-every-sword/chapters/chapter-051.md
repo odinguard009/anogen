@@ -98,6 +98,8 @@ The Committee room was at the top of the north tower.
 
 Lysette was already at her table under the big window. She did not look up when the door opened. Her list was squared on the wood in front of her, with a pencil laid across it at a neat right angle.
 
+Eden gave Lysette the list back. She took it without looking up, and she put it in her coat.
+
 Eden stood just inside the door.
 
 "Report," said Lysette, still writing.

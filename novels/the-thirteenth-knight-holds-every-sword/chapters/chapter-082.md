@@ -6,6 +6,8 @@ They had taken the long oak table at the far end, under the high windows. They h
 
 Lysette watched from the Committee room, through the small glass panel above the library door.
 
+Eden poured Lysette a cup of tea from the pot on the stove. She wrapped both hands round it and did not say thank you, but she drank it all.
+
 She had been given a chair in the corridor, beside the notice board, and a glass of water, and a polite instruction not to leave. She had accepted the chair. She had not accepted the instruction. Nobody had come to take it back.
 
 The first to be called was Rowan.

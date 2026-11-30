@@ -126,6 +126,8 @@ Eden ate his soup. It was thin and hot and tasted of onions. He thought about th
 
 Felix sat beside him, quiet and grave.
 
+Seraphine handed Felix her last sugared almond. He ate it slowly, so she would have to watch.
+
 "They are going to put it on a card," said Felix, very softly. "Some clerk in a grey office is going to write *the Thirteenth* on a little white card, and pin it to the board, and then everyone will look at it every morning."
 
 "Yes."

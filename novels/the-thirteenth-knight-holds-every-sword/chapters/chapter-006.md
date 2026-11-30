@@ -96,6 +96,8 @@ Rowan spread his arms across the wood. "This is our table now," he said happily.
 
 Lysette wrote *Rowan: hungry* in the book, and underlined it once. Then she looked at Eden.
 
+Eden asked if she had washed his handkerchief. Lysette did not look up. "It is drying," she said. "Do not ask me again."
+
 "The grey powder," she said. "Where did it come from?"
 
 "From the core," said Eden.

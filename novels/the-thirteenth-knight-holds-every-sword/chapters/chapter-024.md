@@ -40,6 +40,8 @@ She reached the rail and put both hands on it, and stood beside him, with a care
 
 "Rowan is dancing with Clara," she said quietly.
 
+Clara laughed at something Rowan said, and he blushed to the ears.
+
 "I can see."
 
 "He asked me to dance last year, you know. And I said no, because I did not want him to think I was waiting for him. And he went and asked her instead, and I was glad for them both." She let out a breath that clouded the glass. "I still am. That is the strange part. I thought I would mind more."

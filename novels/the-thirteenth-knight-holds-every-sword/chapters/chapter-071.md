@@ -12,6 +12,8 @@ He did not open it.
 
 He did not need to. The back door was not locked. Lysette had checked the latch on Friday, with her own hand, and written the time on her list.
 
+Eden held the lamp while Lysette checked the latch. She buttoned her coat against the wind. He held the lamp a little higher.
+
 He went through it the ordinary way.
 
 * * *

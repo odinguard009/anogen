@@ -6,6 +6,8 @@ She did it at breakfast, standing on the bench with a spoon in her hand, so that
 
 "Forty-eight," she announced. "Felix has told forty-eight jokes since Monday. Forty-seven of them were about bread."
 
+Seraphine told Felix to be quiet, and he smiled at her and was quiet for almost a minute.
+
 "That is not fair," said Felix, from the end of the bench.
 
 "It is fair. I am keeping score." She wrote a line in the notebook. "Forty-nine. He just said *technically* again. That does not count as a joke. It is a reflex."

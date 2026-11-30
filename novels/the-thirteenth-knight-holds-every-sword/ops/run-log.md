@@ -805,3 +805,12 @@
 - Sense breaks fixed through the polish: see the 122-130, 131-140 and 141-150 notes above; plus the Corentin canon fix (ch 140-141).
 - Validation: validate.py 1-155 passes (0 errors); reveal_guard and genre checks pass for the arc.
 - Honest limit: this is one session reading its own text. The arc 3 EPUB records the text, not an external review.
+
+## Critic pass chapters 151-160 (2026-11-30, self-review: same session wrote these chapters; not independent)
+- Checks run: verify_batch 151-160 = OK; prepass 151-160 (sentence lengths, 5-word runs, hard words).
+- Chapters 156-160 were written or repaired this session. 156: dialogue line about "eleven" fixed (a confused attribution), Greta beat added (length back to 2126 words). 157: summons chapter, names cut to the gate limit, Rowan's painted shield and Felix/Seraphine's "copy of a copy" clue added. 158: river road battle, card followed (place, positions, foe, stakes, clock; beats bait>ahead>turn>finish>witness; one mechanic only: heavy bolt beats aura). Okoru witness. 159: Beatrix Hollen (Justiciar, Lysette's mother); Lysette walks out in silence; threat about the letter. 160: declaration, Valerius says "Finally", Beatrix leaves silently, bell rings with no one at the rope.
+- Findings for the next pass (not fixed yet): repeated 5-word runs across the last 10 chapters ("the boy on the gate step", "at the bottom of the", "in the middle of the", "stood at the back of", "with his hat in his hand"). Tic habit "did not look at" still common. Ch 160 has many "the Council"/"the Seal" mentions and two rule-of-three lists. Ch 158 and 160 sentences over 25 words: 2 and 10.
+- Battle clarity (158): positions stated once in the card; five beats visible on the page. Self-score 4/5 (not independent).
+- Plain reading (159-160): names kept under the gate limit (16 distinct capitalised names); "Lysette Hollen" and "Duke Argentine" linked once each.
+- Reveal guard: 0 violations through ch 160. The declaration (ch 160) is the first place Eden's house name is spoken; argentine_heir lock is met at its planned chapter.
+- Owner decision needed later: debts re-dued to 151-200 are now overdue at ch 151 (validate WARNING). Owner may prune them.

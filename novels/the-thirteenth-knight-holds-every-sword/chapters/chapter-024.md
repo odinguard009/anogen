@@ -20,6 +20,8 @@ He did not see Lysette.
 
 * * *
 
+On the balcony a waiter had dropped a tray of sugared almonds, and the band played on over the noise.
+
 She came up the stair from the north wing at a quarter to eleven.
 
 He heard her before he saw her. Her heels were loud on the iron steps, quick and angry. Then the door to the roof opened, and she stood there with her hand on the frame.

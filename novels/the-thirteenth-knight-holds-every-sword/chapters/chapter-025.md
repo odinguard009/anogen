@@ -18,6 +18,8 @@ Eden turned to the glass.
 
 * * *
 
+A Seal guard had carried a bucket up for the fire, and then forgot it on the stairs.
+
 The roof of the Atrium was a lattice of iron ribs and glass panes, each as big as a table. Under it, the hall was full of smoke. The smoke came from the lanterns that had died, and from a thick grey cloud that had been thrown up when the first Ember fired his rifle into the ceiling. It hung over the marble in a low, slow curl.
 
 Eden could see the hostages in the middle of the floor. They were sitting in a tight ring, forty people in gowns and coats, with their hands on their heads. Some were crying. Some were very still. Around them, grey-cloth men stood with knives at the throats of the nearest.

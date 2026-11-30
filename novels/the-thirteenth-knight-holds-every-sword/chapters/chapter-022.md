@@ -20,6 +20,8 @@ The children were the trouble.
 
 * * *
 
+The Ember cook had a cat on his knee, and the cat was the only one in the dye-works not afraid of the Vigil.
+
 Vesk came out of the vats.
 
 He did not come out of the shadows. He came out of the wrong shadow: the dark patch under a vat that had been empty for years. He stepped into the light from the lamp, and one of the Embers at the door turned his head.

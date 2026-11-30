@@ -52,6 +52,8 @@ She was quiet for a while after that. Eden let her be quiet. The cold had gone i
 
 * * *
 
+Lysette's dress had soot on the hem, and it looked like a torn hat that had lost its ribbon.
+
 The band had begun again below. It was a slow waltz, soft and faint through the glass. Somebody on the floor laughed, a long way off, and then the sound of voices rose and fell in the warm air coming up through the roof vents.
 
 Lysette stood very still at the rail. Her shoulders were stiff under the grey gown.

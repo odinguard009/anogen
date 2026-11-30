@@ -6,6 +6,7 @@ Usage: bk.py N WORDS SCORES SUMMARY_FILE STATE_FILE
 - state.md: overwritten with STATE_FILE.
 - run log, commit and push through log_run.py and save.py; validate 1-N runs and prints errors.
 """
+import os
 import re
 import subprocess
 import sys
@@ -14,7 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 NOVEL = ROOT / "novels" / (ROOT / "novels" / "ACTIVE").read_text().strip()
 BIBLE = NOVEL / "story" / "bible"
-TRAILER = "Co-Authored-By: Claude Haiku 5.5 <noreply@anthropic.com>"
+TRAILER = os.environ.get("ANOGEN_TRAILER", "")  # the commit trailer lines the running session supplies; empty = none
 
 
 def replace_summary(text, n, block):

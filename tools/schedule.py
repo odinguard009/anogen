@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Schedule settings and the on/off switch (stored in ops/schedule.json).
 
-The file only records the wish. Claude (in chat) creates or deletes the actual scheduled task
+The file only records the wish. The host AI (in chat) creates or deletes the actual scheduled task
 when the owner says "hidupkan jadwal" / "matikan jadwal".
 
 Usage: schedule.py show | enable | disable | set KEY VALUE | set-task-id ID|none | cron
@@ -54,7 +54,7 @@ def main():
     elif cmd in ("enable", "disable"):
         d["enabled"] = cmd == "enable"
         save_json(PATH, d)
-        print("schedule enabled =", d["enabled"], "(Claude must create/delete the scheduled task accordingly)")
+        print("schedule enabled =", d["enabled"], "(the host AI must create or delete the scheduled task accordingly)")
     elif cmd == "set" and len(sys.argv) == 4:
         key = sys.argv[2]
         if key not in DEFAULT or key == "task_id":

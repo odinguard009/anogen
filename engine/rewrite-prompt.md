@@ -15,7 +15,7 @@ For each chapter N in your range, in order:
 6. Run `python3 tools/check_chapter.py chapters/chapter-NNN.md` and fix every ISSUE; also run `python3 tools/prepass.py N` and fix hard words and long sentences it lists (one easy idiom may stay). Then read your chapter once as a person who just learned English: if any sentence needs a second read, rewrite it.
 7. After each chapter: `python3 tools/save.py "style rewrite v3 chapter N" --trailer "<TRAILER>" (the commit trailer lines the orchestrator gave you)`.
 
-After the last chapter in your range: edit ops/rewrite-queue.md (mark your range DONE with the date), save with the same trailer, and report in max 6 lines: per chapter words, mean sentence length, dialogue %, distinct names; anything you could not keep identical to canon.
+After the last chapter in your range: log the rewrite in ops/decisions.md (one dated line for your range; the queue file was archived 2026-11-30), save with the same trailer, and report in max 6 lines: per chapter words, mean sentence length, dialogue %, distinct names; anything you could not keep identical to canon.
 
 
 ## Style and plain-language checklist (owner order 2026-11-29)

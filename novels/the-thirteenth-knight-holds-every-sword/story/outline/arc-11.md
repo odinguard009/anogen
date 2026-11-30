@@ -18,7 +18,7 @@ Block 476-480 | Beat: mercenaries (476, flex); "Leave" (477, aura); Clara is pul
 Block 481-485 | Beat: Clara's cost; she feels every wound she heals. Payoff: the circle learns how to share her load.
 Block 486-490 | Beat: Crown Well cleansing (488, puzzle: a chain of relics); Ubrak the Silent Mountain (489-494). Payoff: the first Well is clean.
 Block 491-495 | Beat: Thousandfold Knight in action; mana is learned to be Myrrhen's body (495). Payoff: the war has a new meaning.
-Block 496-500 | Beat: the Thousand Mouths swallows sound; Eden's drum-code from arc 1 and Rowan's sun break it on schedule (strained); first green grass (498); Eden laughs aloud (499); confession and first kiss (500). Cost: Rowan is marked.
+Block 496-500 | Beat: the Thousand Mouths swallows sound; Eden's drum-code from arc 1 and Rowan's sun break it on schedule (strained); first green grass (498); Eden laughs aloud (499); confession and first kiss (500). Cost: Rowan is marked. | owner note 2026-11-30: after the first kiss at 500, a few plain words between Eden and Lysette (not a speech; one or two short lines that answer each other, make it more romantic)
 
 Battle mix (aim): flex 458, 476; puzzle 488; strained 496-500.
 Aura: 477.

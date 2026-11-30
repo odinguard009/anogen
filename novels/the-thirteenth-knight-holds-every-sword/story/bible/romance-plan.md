@@ -32,6 +32,7 @@ Cause (powers.md): Liora's Keeping seal closes his feelings and that night's mem
 - E3 the scarf (84): she keeps it on her left side; he does not reach for it.
 - E4 the name (110, 115): a name he does not say.
 - E5 rupture (141): asks if he killed her brother; he answers in one true line.
+- E7 first kiss (500): owner note 2026-11-30: after the kiss, a few plain words between them (one or two short lines that answer each other).
 - E6 crack (175; ball 198-200): "body data, not named feeling".
 - Confessions: Lysette at 450; Eden with his first kiss at 500 (owner decision 2026-11-30). Engagement (lamaran) at 637 (romance-retrofit.md).
 

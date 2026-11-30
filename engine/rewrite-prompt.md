@@ -27,3 +27,10 @@ Before writing or judging any chapter, read `story/style/style-pack.md`: it is t
 - each power or weapon has one plain 'what you see' sentence at first use (`story/bible/consistency-arc1.md` section 6c).
 Tool feedback: the syntax checks (cut sentences, stray words, huge paragraphs, no dialogue) are ERRORS; the rest are warnings. A clean checker does not prove a good chapter; read it once more.
 
+
+## Owner updates 2026-11-30 (apply to every rewrite; these override older notes)
+- PR is the in-story year count: PR = years since the Reckoning (PR 0). BR = years before it; the Breach is BR 550. Never write real-world years (no 2026, 2027). Explain PR once in plain words in chapter 1 (see the card).
+- Weekdays: school weeks and sittings are Monday to Friday. Lantern Ball (Saturday 12 Dec, ch 24-26) and the Founders' Day parade (Saturday 12 June, ch 86-89) are the weekend exceptions. The holiday (19 Dec to 3 Jan) and the Winter Rotation (ch 31-50) may fall on any day. The outline date is the truth; if the card gives a date, use the weekday of that date.
+- Romance schedule: Lysette confesses to Eden at ch 450. Eden confesses with his first kiss at ch 500, and after the kiss there are a few plain words between them (one or two short lines that answer each other). The engagement (lamaran) is at ch 637. Before 450, no declaration.
+- Use the rewrite card in ops/rewrite-cards/ch-NNN.md for every chapter: its items must appear in the chapter, or the card must say why they cannot.
+- Canon checks (tools/canon_check.py) and the reveal guard must pass after each chapter.

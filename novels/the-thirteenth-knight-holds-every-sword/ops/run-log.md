@@ -749,3 +749,11 @@
 - Battle chapters (132, 146, 147, 148, 149) pass the battle-clarity structure checks (card, bait, ahead, turn, finish, witness).
 - Plain reading: names kept under 16 per chapter; idioms checked by check_chapter.
 - Honest limit: the critic read the prepass and checks, not every line of prose again.
+
+## critic pass chapters 131-140 (2026-11-30, same session; self review, not independent)
+- Gates: verify_batch 131-140 OK; validate OK (0 errors); reveal_guard OK; prepass metrics read for every chapter.
+- Word counts 2000-2350; sentences average 9-12 words; dialogue share 4-40%.
+- Known weakness, recorded not fixed: repeated five-word runs across neighbouring chapters ("at the far end of", "she did not look at", "on the morning of the", "in one hand and a"). Polish pass needed later (not a blocker).
+- Battle chapters (132, 146, 147, 148, 149) pass the battle-clarity structure checks (card, bait, ahead, turn, finish, witness).
+- Plain reading: names kept under 16 per chapter; idioms checked by check_chapter.
+- Honest limit: the critic read the prepass and checks, not every line of prose again.

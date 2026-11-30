@@ -146,7 +146,11 @@ Merrow found him in the upstairs corridor, a little before ten, with a glass of 
 
 "Which way is the wrong way?"
 
-"Any way that you have not chosen yourself, Highness," said Merrow, and smiled, and went off down the corridor, humming very softly under his breath.
+"Any way that you have not chosen yourself, Highness," said Merrow, with a smile.
+
+"Do you ever stop smiling?" asked Valerius.
+
+"Only when I sleep, Highness. It frightens the maids." He went off down the corridor, humming softly under his breath.
 
 The trunks came up in the evening, on the service stair.
 

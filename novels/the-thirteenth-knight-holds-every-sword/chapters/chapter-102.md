@@ -76,6 +76,14 @@ Eden wrote it down.
 
 * * *
 
+At six the next morning, the cable test began with a bang and a long shriek. Rowan had decided to see for himself how the funicular car worked, and had got one arm of his shield stuck in the door. He stood in the open car with the shield wedged sideways and a face of polite surprise.
+
+The tester was a sour man with a face like a boot. He sighed. "Halberg's men do not like to be asked," he said, "and they like being stuck even less."
+
+Clara unhooked the shield for him, very neatly. Rowan thanked her three times, which was the number he always thanked people when he was embarrassed, and then he thanked the boot-faced man too, for luck.
+
+* * *
+
 Okoru had the circle in the yard at the back of the hotel on the Wednesday morning, before the first delegation came through the gate.
 
 There were six of them. The yard was small and paved and walled on all sides, with stables down one edge and a row of high windows looking down on it from the kitchen. The stable doors were shut. A grey cat sat on the top of the water barrel and watched them with great contempt.

@@ -138,6 +138,10 @@ Then Rowan lifted his shield a finger's width higher, and Clara stepped half a p
 
 "Because on the twenty-seventh, the first delegate will come through it," said Okoru, "and every one of you will be standing in the wrong place, looking at the wrong thing, unless you learn to find the right one before the first cart turns in." He turned back toward the drill hall. "Walls do not wander, boy. They know where the door is."
 
+"Do walls get tired?" asked Felix, under his breath.
+
+"Ask the one you are leaning on," said Okoru, and went back into the drill hall.
+
 * * *
 
 They walked to the gate at noon.

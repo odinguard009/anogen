@@ -60,7 +60,7 @@ Eden let go of the iron.
 
 He did not laugh. He thought about laughing, for a moment, and then he thought about the eleven hairs on the nose of a horse that Okoru would certainly count, if he ever got near enough to it, and that made him stop. Then he went back to the desk and folded the letter along its old creases, very carefully, and put it in his coat. The paper was warm from his hands, and it did not feel as heavy as it had before he read it.
 
-He did not put the black wax in his pocket. He left it where it had fallen on the desk, in a neat round lump, beside the broken red seal. He thought about that for a while, and decided that the wax could stay where it was. It had done its work, and it did not need to be carried anywhere.
+He did not put the black wax in his pocket. He left it where it had fallen on the desk, in a neat round lump, beside the broken red seal. He thought about that, and decided that the wax could stay where it was. It had done its work, and it did not need to be carried anywhere.
 
 It was done now. The seal was open. The letter had been read.
 
@@ -71,6 +71,10 @@ Before he went down the stairs, he took a sheet of paper from the drawer, and wr
 *Tomorrow. The library. Bring Clara and Rowan, and bring nothing else.*
 
 He folded it, and gave it to the first clerk he met on the stairs, and asked him to take it to the room with the cut number on the door.
+
+On the second landing he met Greta coming up with a basket of rolls on her hip. She looked at his face and did not ask him anything. She only gave him a roll, still warm, and said, "Eat that before you go and frighten somebody." He ate it on the stairs. It tasted of butter and of the kitchen, and of nothing else at all, and for the length of the roll he did not think about the letter.
+
+At the bottom she caught his sleeve. "The grey horse has been kicking the stable door since noon," said Greta. "Whoever he is, he is in a hurry." Eden thanked her. She shrugged, the way she always did when she had said more than she meant to, and went on up the stairs with her basket.
 
 Then he went down the tower, one step at a time, and listened all the way for the sound of a horse.
 
@@ -96,7 +100,9 @@ Clara let out a breath that was almost a laugh. "Did it hurt?"
 
 "I was passing," said Okoru with dignity. "The stable boy says there is a grey horse in the far stall, with a white star and a temper, and that a man from the south paid a year's oats for it on Sunday, in gold, and did not give his name. I went to look. I counted its nose hairs. There are eleven."
 
-"Eleven is a bad number for a horse," said Clara. "Eleven is also the number of people who have ever told me the truth in this school," said Eden, and Clara looked at him sharply. She did not answer it. She only held the lamp a little higher, so that he could see the path to the gate.
+"Eleven is a bad number for a horse," said Clara.
+
+Eden did not answer her. Clara looked at him sharply, and then she only held the lamp a little higher, so that he could see the path to the gate.
 
 "Eleven is a bad number for everything," said Okoru. "That is why I trust it." He bit the chestnut in half, thoughtfully. "The horse is not the point, boy. The point is that someone has been paying for your breakfast since spring. You should be insulted, and then you should be grateful, and then you should eat something. In that order."
 

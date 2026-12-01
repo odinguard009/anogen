@@ -1,6 +1,6 @@
 # Arc 9: Heaven Gate, The Vault (chapters 401-425; a short arc by design). Dates: bible/calendar.md (wins).
 
-> STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 8 exists as real text and before ch 401 (locked setting 24). The Vault is a different kind of story (a place with rules and a price), so keep each floor to one plain rule the reader can say in one sentence. Style: style-pack.md only.
+> STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 8 exists as real text and before ch 401 (rule E7). The Vault is a different kind of story (a place with rules and a price), so keep each floor to one plain rule the reader can say in one sentence. Style: style-pack.md only.
 
 Central question: what does Eden owe the dead who made him?
 Enemy: the gate itself and Sepiroth's court, who call him an abomination.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Setting audit: one cross-repo check that a setting is really ready (owner order 2026-12-01, locked setting 34).
+"""Setting audit: one cross-repo check that a setting is really ready (owner order 2026-12-01, rule E6).
 
 WHY: settings collided more than three times because (a) every owner order was written as prose in several
 files, (b) the old guard list (canon-facts.json "retired") was a separate hand-written list that did not carry
@@ -13,8 +13,8 @@ WHAT IT DOES (read-only, standard library):
    rule files themselves, .git, caches). Not only bible/outline.
 3. A line may mention a retired term only if the same line says why (marker words such as retired, never,
    forbidden, analog, replaces, old name). Anything else is an ERROR.
-4. Engine consistency: every locked setting number in AGENTS.md exists in engine/locked-settings.md and the
-   reverse; every pinned numeric milestone in canon-facts.json is not contradicted (canon_check does that).
+4. Engine consistency: AGENTS.md holds factory rules E1-E11 and the novel has its NOVEL.md; every pinned numeric
+   milestone in canon-facts.json is not contradicted (canon_check does that).
 5. `--stamp` writes ops/setting-audit.json (result plus a hash of all scanned files). start.py and validate.py
    show whether the stamp is current. A report that says "settings ready" is void without a current PASS stamp.
 Usage: setting_audit.py [--stamp] [--quiet]   Exit 1 on any ERROR."""
@@ -30,12 +30,20 @@ SKIP_NAMES = {"world-lock.json", "world-lock.md", "run-log.md", "decisions.md", 
               "usage.jsonl", "scores.csv", "setting-audit.json", "engine.json", "lock.json", "proposals-audit.md",
               "summaries.md", "canon-facts.json", "setting_audit.py", "world_check.py", "canon_check.py",
               "test_tools.py", "canon_dates.py", "canon_repair.py", "knowledge.md", "INDEX.md",
-              "locked-settings.md", "schedule.json", "ctx-cache.json"}
+              "schedule.json", "ctx-cache.json"}
 TEXT_EXT = {".md", ".json", ".txt", ".py", ".yml", ".yaml", ".csv"}
 # A line that names a retired term is fine when it also says it is retired or explains the mapping.
 MENTION_OK = re.compile(r"retired|never (write|use|on the page)|forbidden|banned|not allowed|analog|replaces?\b|replaced|old name|"
-                        r"was:|->|=>|→|map note|instead of|no longer|legacy|rename|writer note|hand cart|"
-                        r"3x Earth|three times Earth|not Earth|NOT Earth|Earth's", re.I)
+                        r"was:|->|=>|→|map note|instead of|no longer|legacy|rename|writer note", re.I)
+_EXTRA = None
+
+
+def mention_ok(line):
+    global _EXTRA
+    if _EXTRA is None:
+        extra = json.loads(read(STORY / "world-lock.json", "{}") or "{}").get("audit", {}).get("mention_ok_extra", "")
+        _EXTRA = re.compile(extra, re.I) if extra else re.compile(r"(?!)")
+    return bool(MENTION_OK.search(line) or _EXTRA.search(line))
 
 
 def live_files():
@@ -60,34 +68,34 @@ def rules():
     facts = json.loads(read(STORY / "bible" / "canon-facts.json", "{}") or "{}")
     terms = []  # (regex, why)
     for k, v in lock.get("retired_names", {}).items():
-        if k == "Seal":
-            terms.append((r"\bSeals?\b(?! (of|on|that|in|from|with|the) )(?=[^a-z]|$)", f"retired 'Seal' -> {v}"))
+        custom = lock.get("audit", {}).get("retired_name_patterns", {}).get(k)
+        if custom:
+            terms.append((custom, f"retired '{k}' -> {v}"))
             continue
         terms.append((r"\b" + re.escape(k) + r"\b", f"retired name '{k}' -> {v}"))
     for w in lock.get("forbidden_words", []):
-        if w in ("Earth", "America", "American", "Asia", "Asian", "Africa", "African", "Europe", "European", "China", "Chinese"):
+        if w in lock.get("audit", {}).get("real_world_skip", []):
             continue  # real-world words are handled by the explicit pattern below
         terms.append((r"\b" + w + r"\b", f"era word '{w}' (world-lock section 2)"))
     for m in lock.get("banned_monster_names", []):
         # whole words only; "the Ash" must not hit "the Ashen Crowns", "the Grey" must not hit a named place such as "the Grey Sea"
         terms.append((r"\b" + re.escape(m) + r"\b(?!en)(?! [A-Z])", f"banned monster name '{m}' -> {lock.get('monster_main_name', 'the fixed kind names')} kinds"))
-    terms.append((r"\b(China|Chinese|Europe|European|Africa|African|America|American|Asian?)\b", "real-world place name (never on the page)"))
-    terms.append((r"\b(18\d0s|19[0-79]0s)\b", "wrong era number (the world is 1980s plus mana)"))
+    aud = lock.get("audit", {})
+    if aud.get("real_world_re"):
+        terms.append((aud["real_world_re"], "real-world place name (never on the page)"))
+    if aud.get("era_numbers_re"):
+        terms.append((aud["era_numbers_re"], aud.get("era_numbers_note", "wrong era number")))
     for pat in facts.get("retired", []):
         terms.append((pat, f"retired decision text '{pat}'"))
     extra = lock.get("audit", {})
     for pat, why in extra.get("extra_terms", {}).items():
         terms.append((pat, why))
-    return [(re.compile(p, 0 if p.startswith("\\bSeal") else re.I if k_i(p) else 0), why) for p, why in terms]
+    return [(re.compile(p, re.I if k_i(p) else 0), why) for p, why in terms]
 
 
 def k_i(p):
     # names are case-sensitive; decision texts are case-insensitive
     return not re.search(r"[A-Z]", p.replace("\\b", "").replace("\\", ""))
-
-
-def setting_numbers(text):
-    return set(int(n) for n in re.findall(r"(?<![\w.])(\d{2})\. (?=[A-Z][A-Z' ]{5,}[A-Z])", text) if int(n) >= 13)
 
 
 def check():
@@ -100,15 +108,47 @@ def check():
                 continue
             for rx, why in res:
                 m = rx.search(line)
-                if m and not MENTION_OK.search(line):
+                if m and not mention_ok(line):
                     out.append(("ERROR", f"{rel}:{i}", f"{why}: ...{line[max(0, m.start()-30):m.end()+30].strip()}..."))
-    # locked settings must match between AGENTS.md and engine/locked-settings.md
-    a = setting_numbers(read(REPO / "AGENTS.md"))
-    b = setting_numbers(read(REPO / "engine" / "locked-settings.md"))
-    for n in sorted(a - b):
-        out.append(("ERROR", "engine/locked-settings.md", f"locked setting {n} is in AGENTS.md but not here"))
-    for n in sorted(b - a):
-        out.append(("ERROR", "AGENTS.md", f"locked setting {n} is in engine/locked-settings.md but not here"))
+    # factory rules E1..E11 must all be in AGENTS.md; the active novel must have its own NOVEL.md
+    ag = read(REPO / "AGENTS.md")
+    for n in range(1, 12) if ag else ():
+        if not re.search(rf"(?m)^- E{n}\. ", ag):
+            out.append(("ERROR", "AGENTS.md", f"factory rule E{n} is missing"))
+    if ROOT != REPO and not (ROOT / "NOVEL.md").is_file():
+        out.append(("ERROR", f"{ROOT.name}/NOVEL.md", "the novel has no NOVEL.md (its own locked rules)"))
+    out += factory_leaks()
+    return out
+
+
+def factory_leaks():
+    """The factory (tools, engine, roles, templates, AGENTS.md, CLAUDE.md) must name no novel's canon: cast names and the
+    main enemy name of EVERY novel in novels/ may not appear there (so one engine can serve many novels)."""
+    out = []
+    novels = REPO / "novels"
+    words = set()
+    for d in sorted(novels.glob("*/story/world-lock.json")) if novels.is_dir() else []:
+        try:
+            cfg = json.loads(read(d, "{}") or "{}")
+        except ValueError:
+            continue
+        for w in list(cfg.get("cast", [])) + [cfg.get("monster_main_name", "")] + list(cfg.get("factory_banned", [])):
+            if w and len(w) >= 4:
+                words.add(w)
+    if not words:
+        return out
+    rx = re.compile(r"\b(" + "|".join(re.escape(w) for w in sorted(words)) + r")\b")
+    roots = [REPO / "AGENTS.md", REPO / "CLAUDE.md", REPO / "engine", REPO / "roles", REPO / "templates", REPO / "tools", REPO / "docs"]
+    for r in roots:
+        for p in ([r] if r.is_file() else sorted(r.rglob("*"))):
+            if not p.is_file() or p.suffix not in (".md", ".json", ".py", ".txt") or p.name in ("test_tools.py", "setting_audit.py"):
+                continue
+            if "__pycache__" in p.parts:
+                continue
+            for i, line in enumerate(read(p).split("\n"), 1):
+                m = rx.search(line)
+                if m:
+                    out.append(("ERROR", f"{p.relative_to(REPO)}:{i}", f"factory file names novel canon '{m.group(1)}': move it to the novel"))
     return out
 
 

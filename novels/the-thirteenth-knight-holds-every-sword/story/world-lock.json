@@ -113,5 +113,30 @@
  "surname_exempt": [
   "Eden",
   "Okoru"
- ]
+ ],
+ "label_caps": {
+  "Door": 6
+ },
+ "audit": {
+  "era_numbers_re": "\\b(18\\d0s|19[0-79]0s)\\b",
+  "era_numbers_note": "wrong era number (the world is 1980s plus mana)",
+  "real_world_re": "\\b(China|Chinese|Europe|European|Africa|African|America|American|Asian?)\\b",
+  "real_world_skip": [
+   "Earth",
+   "America",
+   "American",
+   "Asia",
+   "Asian",
+   "Africa",
+   "African",
+   "Europe",
+   "European",
+   "China",
+   "Chinese"
+  ],
+  "retired_name_patterns": {
+   "Seal": "\\bSeals?\\b(?! (of|on|that|in|from|with|the) )(?=[^a-z]|$)"
+  },
+  "mention_ok_extra": "hand cart|3x Earth|three times Earth|not Earth|NOT Earth|Earth's"
+ }
 }

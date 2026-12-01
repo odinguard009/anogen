@@ -15,6 +15,7 @@ import re
 import sys
 from pathlib import Path
 
+from common import novel_cfg
 from common import REPO as ROOT, ROOT as NOVEL  # the active novel (honours --novel and ANOGEN_NOVEL)
 STORY = NOVEL / "story"
 STOP = set("the and that with from this they them have been were what when which their there about into over under down only just very also then than said says".split())
@@ -59,7 +60,7 @@ def main():
                         out.append(("WARNING", f"outline payoff not found in text: {m.group(1)[:80]}"))
     canon = (STORY / "bible" / "canon_names.txt").read_text(encoding="utf-8").lower()
     for term in set(re.findall(r"\b[A-Z][a-z]{3,}\b", new)):
-        if term.lower() not in canon and term not in old and term not in {"Chapter", "Nobody", "Children", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday", "Eden", "Wren", "After", "Then", "That", "This", "There", "Yes", "Good", "Thank", "Here", "When", "Since", "Every", "Nothing"}:
+        if term.lower() not in canon and term not in old and term not in {"Chapter", "Nobody", "Children", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday", "After", "Then", "That", "This", "There", "Yes", "Good", "Thank", "Here", "When", "Since", "Every", "Nothing"} | set(novel_cfg().get("cast", [])):
             out.append(("WARNING", f"new capitalised term not in canon_names.txt: {term}"))
     if re.search(r"\bWe (count|learn|know)\b", new):
         out.append(("WARNING", "first person plural narration: rewrite in close third, past tense"))

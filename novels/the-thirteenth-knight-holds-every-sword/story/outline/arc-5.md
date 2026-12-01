@@ -1,6 +1,6 @@
 # Arc 5: The Teeth (chapters 201-250; first posting of the graduates). Dates: bible/calendar.md (wins). (arcs 5-7 section).
 
-> STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines (date | goal | conflict | payoff | hook | htype | pov | type, `card:` for fights) after arc 4 exists as real text and before ch 201. Never write from a block alone (locked setting 24). Style: style-pack.md only.
+> STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines (date | goal | conflict | payoff | hook | htype | pov | type, `card:` for fights) after arc 4 exists as real text and before ch 201. Never write from a block alone (rule E7). Style: style-pack.md only.
 
 Central question: can they hold the narrowest place on Elysmar?
 Enemy: the Hierarch the Tidewright, who drains the strait to make a land bridge; Choir silence; Mawgates under the Wall.

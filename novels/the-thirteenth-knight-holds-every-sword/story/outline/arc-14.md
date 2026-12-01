@@ -1,6 +1,6 @@
 # Arc 14: Titanfall (chapters 601-650). Dates: bible/calendar.md (wins).
 
-> STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 13 exists as real text and before ch 601 (locked setting 24). Several fronts at once: each chapter stays in ONE place with one viewpoint; cut between fronts only at scene breaks. Style: style-pack.md only.
+> STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 13 exists as real text and before ch 601 (rule E7). Several fronts at once: each chapter stays in ONE place with one viewpoint; cut between fronts only at scene breaks. Style: style-pack.md only.
 
 Central question: what happens when the Wound answers back?
 Enemy: three Titans and dozens of Colossi breaking north at once toward Kesharra, Vastlund and Jayavara.

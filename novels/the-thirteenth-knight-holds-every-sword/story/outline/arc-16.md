@@ -1,6 +1,6 @@
 # Arc 16: The Void Road (chapters 701-750). Dates: bible/calendar.md (wins).
 
-> STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 15 exists as real text and before ch 701 (locked setting 24). The Void is strange, so every chapter gets ONE plain picture the reader can see (a road, a door, a table) and one rule. The retainers' memories are told through speakers and objects, not a lecture. Style: style-pack.md only.
+> STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 15 exists as real text and before ch 701 (rule E7). The Void is strange, so every chapter gets ONE plain picture the reader can see (a road, a door, a table) and one rule. The retainers' memories are told through speakers and objects, not a lecture. Style: style-pack.md only.
 
 Central question: what was the Emperor's court before it slept in a boy?
 Enemy: the Void itself (no shadows because everything is shadow); the Emperor's former enemies, the Kept Knights of the Void; the clock of Kaurveth's waking.

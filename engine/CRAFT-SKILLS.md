@@ -1,4 +1,4 @@
-# Senior novelist skills (owner order 2026-11-29; locked setting 24)
+# Senior novelist skills (owner order 2026-11-29; rule E7)
 
 Profile: a fiction novelist with 20 years of experience, writing a serial web novel for readers with simple English. This file lists the skills of that job and says exactly WHERE each skill is used in Anogen. It does not change the voice or the numbers: those are in `story/style/style-pack.md` (locked). Written in my own words from a web study (sources at the end).
 
@@ -7,7 +7,7 @@ Profile: a fiction novelist with 20 years of experience, writing a serial web no
 2. **Structure at three sizes.** Series (anchors), arc (central question, resolution, hook), chapter (setup about 200 words, one escalation, a hook in the last 50-150 words).
 3. **Scene craft.** Every scene has a goal, an obstacle and a turn. At the end something has changed. If nothing changed, cut or merge the scene. Scene (action) is followed by sequel (the reaction, the decision).
 4. **Character design.** Want, fear, habit, a way of speaking, a limit. Characters act from their own logic; most people are calm and ordinary, a few are eccentric on purpose.
-5. **Point-of-view control.** One viewpoint per scene; the narrator distance stays steady. Eden is seen from outside.
+5. **Point-of-view control.** One viewpoint per scene; the narrator distance stays steady. If the novel's NOVEL.md says so, the protagonist is seen from outside.
 6. **Dialogue craft.** Every line reveals character, moves the plot or creates tension. Voices differ. In this project meaning stays plain: no riddles.
 7. **Description by selection.** Choose one to three details that tell the reader what to feel. Never list a room. Reveal the world through action, not lectures.
 8. **Pacing and rhythm.** Alternate intensity and breath. Use summary to speed up and a full scene to slow down. Vary sentence length (see style pack).

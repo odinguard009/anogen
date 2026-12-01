@@ -17,7 +17,7 @@ Minds: Veils (scouts) < Hierarchs (generals, seven) < Kaurveth. Bodies: Husks < 
 - Doors under a titan's feet into deep water or the sky shadow of a cliff; doors inside its own shadow to move whole regiments onto its back.
 - Threshold swallows a titan's silence-breath and releases it at its own Choirs.
 - Relic loans to siege crews (a veinspear battery armed with relic bolts), the Thousandfold Knight (armor.md), and allied hosts: Han's walls, Kirana's tides, Rowan's sun for hard shadows.
-- Rule: never the same method twice (battle-craft.md tricks 51-58).
+- Rule: never the same method twice (engine/battle.md tricks 51-58).
 
 ## Named Colossi and Titans (set pieces)
 1. **Thrennos, the Drowned Bell** (Colossus, sea): a bell-shaped shell that rings silence; the Tidewright rides it. The Teeth, ch 244-249. Glimpsed on the horizon during the Winter Rotation, ch 34.

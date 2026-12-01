@@ -964,7 +964,7 @@ def main():
     assert "LOCKED" in _sp and "## 8. Hard syntax rules" in _sp, "style-pack.md lock header and section 8 must stay"
     assert (TOOLS.parent / "engine" / "CRAFT-SKILLS.md").is_file(), "engine/CRAFT-SKILLS.md must stay"
     _ag = (TOOLS.parent / "AGENTS.md").read_text(encoding="utf-8")
-    assert "23. STYLE PACK" in _ag and "24. SENIOR NOVELIST" in _ag, "AGENTS.md locked settings 23 and 24 must stay"
+    assert "- E7. STYLE" in _ag and "CRAFT-SKILLS" in _ag, "AGENTS.md rule E7 (style lock) must stay"
     print("  ok style pack lock")
 
     # style lock: tampering with the locked files is detected; the reading-grade guard is never an ERROR

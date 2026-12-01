@@ -235,7 +235,7 @@ def settings():
     return d
 
 
-WORDS_MIN_FLOOR = 2000  # owner order 2026-11-26, locked setting 16: never lower, whatever a brief says
+WORDS_MIN_FLOOR = 2000  # owner order 2026-11-26, rule E4: never lower, whatever a brief says
 
 
 def setting_int(key):

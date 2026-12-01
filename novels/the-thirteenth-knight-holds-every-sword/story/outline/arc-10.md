@@ -1,6 +1,6 @@
 # Arc 10: Heaven Gate, The Trial (chapters 426-450; a short arc by design). Dates: bible/calendar.md (wins).
 
-> STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 9 exists as real text and before ch 426 (locked setting 24). The trial is argued in short plain claims, not riddles. Style: style-pack.md only.
+> STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 9 exists as real text and before ch 426 (rule E7). The trial is argued in short plain claims, not riddles. Style: style-pack.md only.
 
 Central question: can he stay himself when his own blood says no?
 Enemy: Valkyrie Marshal Aethra and Sepiroth's court.

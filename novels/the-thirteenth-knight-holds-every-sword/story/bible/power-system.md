@@ -1,5 +1,5 @@
 # Power system: the authoritative primer (owner orders 2026-11-25)
-This file is the ONE power file: rules for everyone (sections 1-14, 16-19), Eden's powers (15) and his combat style (20). It wins over battle-craft.md where they conflict. Tech: tech.md. Reveals: reveal-ladder.md. The planet-mind secret: mother.md.
+This file is the ONE power file: rules for everyone (sections 1-14, 16-19), Eden's powers (15) and his combat style (20). It wins over engine/battle.md where they conflict. Tech: tech.md. Reveals: reveal-ladder.md. The planet-mind secret: mother.md.
 
 ## Summary for writers (English; same content as the Indonesian summary below)
 1. Four layers, always in this order: MANA -> AURA -> TENET -> CLASS/JOB.
@@ -354,7 +354,7 @@ Pearl-white, scales like stacked shields, molten-silver eyes. Lord of Heaven Gat
 ### 15i. The Tutor
 The Emperor's last echo: a tall man with his face always turned away, at a board game on a white floor that ends in nothing. Trains Eden. Refuses his name. He wants Eden to live as Eden, not as him (reveal ch 400). He is not training a successor; he is finishing.
 
-### 15j. Taps, Raiments and Eden's armor (details: armor.md; tricks: battle-craft.md)
+### 15j. Taps, Raiments and Eden's armor (details: armor.md; tricks: engine/battle.md)
 - The tap: one tap on **[Exa]**'s iron ring switches lance and tall shield; three taps and a name open the Gate for a Raiment (holy armor from the Vault). Borrowers answer the third tap with their own middle name. The word "knock" stays only inside the label **[Knock and Answer]**.
 - Umra (Thirteenth Vigil armor) is drawn from his own shadow: no Tolls, costs Frost.
 - Raiments toll; the seventh Toll Keeps a wearer forever. Eden cannot be Kept (Void); at his seventh the Emperor's essence surfaces instead.
@@ -441,7 +441,7 @@ Slow blink before he finishes. One tap on the ring at the lance end when he deci
 8. Open House: every retainer, every loan, one coordinated moment (596).
 9. Last Light: with Liora's finished sword, the only form he never repeats (786).
 
-### Style progression (each stage adds variety; battle-craft.md rules still apply)
+### Style progression (each stage adds variety; engine/battle.md rules still apply)
 - Stage I, Lintel and Lamp (1-100): solo, forms 1-6. Retainers only in secret roles: Vesk scouts, Gorrath decoys, Mirelle stands in. First loan to Felix (47).
 - Stage II, Door and Retinue (101-250): Doorstep (70) and Hald (80) bring range; first open team combos; Threshold (180); Aster's stages; legion squads; Sefa (240) brings long distance.
 - Stage III, Armory (251-350): relic swapping and lending; the Armory of a Thousand Names (280). Without Inead (260-330) he fights with the lance and borrowed relics, which forces new forms. Lysandre (300), Kaedros (350).

@@ -1,6 +1,6 @@
 # Arc 8: The Grey Sea (chapters 351-400). Dates: bible/calendar.md (wins).
 
-> STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 7 exists as real text and before ch 351 (locked setting 24). Style: style-pack.md only.
+> STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 7 exists as real text and before ch 351 (rule E7). Style: style-pack.md only.
 
 Central question: can the sea hold when the land cannot?
 Enemy: the Hush raft-fleets from Ruhnmara; Volkhovar and the Isthmus Company trying to buy or seize Admiral Kirana (host of Thalos); Nihl.

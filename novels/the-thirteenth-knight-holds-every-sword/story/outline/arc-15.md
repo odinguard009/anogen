@@ -1,6 +1,6 @@
 # Arc 15: The Ledger of Souls (chapters 651-700). Dates: bible/calendar.md (wins).
 
-> STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 14 exists as real text and before ch 651 (locked setting 24). A thriller in plain words: one clear question per chapter (who is a puppet?). Style: style-pack.md only.
+> STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 14 exists as real text and before ch 651 (rule E7). A thriller in plain words: one clear question per chapter (who is a puppet?). Style: style-pack.md only.
 
 Central question: who owns a person: a ledger, a god, or themselves?
 Enemy: Belozerov, who seized Volkhovar with the Ledger of Souls; Vehra's threads through every written name; Kaurveth's whisper at Kell.

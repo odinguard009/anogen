@@ -5,7 +5,7 @@ Enemy: an Ashen Crowns cell (Embers, two grafted Crowns) fed by a Veil network; 
 RESOLUTION (ch 50): the Mawgate nest under the Wall is destroyed and the camp saved (Clara badly wounded, nobody of the group lost); the Ashen cell that hit the Ball is broken, Desmond Harrow dead, Ilsabet Rorke spared and gone; Eden is still officially rank 8 and unseen by the academy, but not by Lysette (her Witness saw white light where he stood) or Felix (who keeps the secret without asking). Eden and Lysette are real friends (roof dance 26, scarf 33); Felix holds his first relic.
 HOOK (into arc 2): dying grey, the Crown of Gallowmarch says "The Tailor sends regards to Liora's boy." Someone knows his mother's name. Arc 2 develops this within ch 51-55.
 
-## Scene-card fields (owner order 2026-11-29, locked setting 24; engine/CRAFT-SKILLS.md)
+## Scene-card fields (owner order 2026-11-29, rule E7; engine/CRAFT-SKILLS.md)
 Each chapter line has: date | goal | conflict | payoff | hook | htype | pov | type (and `card:` for battles). `htype` is the hook type of the LAST 100 words: question, threat, reveal or reversal. The writer may change it in the scene card if the text needs it, but never uses the same type as the last 3 chapters, and no run of 4 same types may stand in this file (`validate.py` checks it). Each chapter should pay off the previous hook within 1-2 chapters and keep about three story questions open.
 Load per chapter (2000-2500 words, A1-A2 words): at most 2 NEW labelled names and 2 new world terms; a long line here is a menu, not a quota: the writer may move a secondary beat to the next chapter and log it in `ops/decisions.md`.
 

@@ -53,7 +53,7 @@ ACTION_RE = re.compile(r"\b(struck|swung|cut|drove|caught|stepped|knocked|opened
 
 
 def battle_check(num, body):
-    """Battle clarity guard (locked setting 18). Returns (warnings, errors). Supporting guard only: it measures
+    """Battle clarity guard (rule E7). Returns (warnings, errors). Supporting guard only: it measures
     sentence length and crowding, not whether the fight is clear. The fight card in the outline is the real fix.
     Findings are errors for every chapter (owner order 2026-11-29: production restarted, no legacy leniency)."""
     if not num:
@@ -72,12 +72,13 @@ def battle_check(num, body):
         longs = sum(1 for x in sl if x >= 25)
         if longs > 2:
             found.append(f"battle: {longs} action sentences of 25+ words (max 2)")
-    doors = len(re.findall(r"\bDoors?\b", body))
-    if doors > 6:
-        found.append(f"battle: 'Door' appears {doors} times (max 6): say what the reader sees, not the word")
+    for label, cap in (_CFG.get("label_caps") or {}).items():  # novel rule (world-lock.json): a power label may not be overused in a fight chapter
+        hits = len(re.findall(r"\b" + re.escape(label) + r"s?\b", body))
+        if hits > cap:
+            found.append(f"battle: '{label}' appears {hits} times (max {cap}): say what the reader sees, not the word")
     if "card:" not in m.group(1):
         found.append("battle: the outline line has no 'card:' (fight card: place=...; foe=...; stakes=...; clock=...; beats=bait>ahead>turn>finish>witness; new=one mechanic)")
-    # engine/battle-craft.md (locked setting 25, owner order 2026-12-01): length, phases and cost.
+    # engine/battle.md part 2 (owner order 2026-12-01): length, phases and cost.
     # ERROR for every chapter (new draft restarts at chapter 1, owner order 2026-12-01).
     long_found = []
     action_words = sum(len(words(p)) for p in ap)
@@ -94,7 +95,7 @@ RIDDLES = ["that is not an answer", "it is the only one i have", "it is the only
 
 
 def plain_check(num, body):
-    """Plain Reading guard (locked setting 19). Supporting guard only: it finds riddle replies, unlinked surnames and
+    """Plain Reading guard (rule E7). Supporting guard only: it finds riddle replies, unlinked surnames and
     long runs of bare dialogue; it cannot tell whether a scene makes sense. ERROR for every chapter (restart 2026-11-29)."""
     if not num:
         return [], []
@@ -167,7 +168,7 @@ def syntax_check(body, wc):
         issues.append(f"{len(cut)} sentences cut in the middle (period followed by a lowercase word), e.g. '{cut[0]}': write whole sentences")
     stray = re.findall(r"(?:^|[.!?]\s+)(?:He|She|They)\s+(?:He|She|They|" + _NAMES + r")\b", body, re.M)
     if stray:
-        issues.append(f"stray word at a sentence start x{len(stray)} (like 'He Rowan asked'): fix the sentence")
+        issues.append(f"stray word at a sentence start x{len(stray)} (like 'He Mara asked'): fix the sentence")
     fn = r"(?:the|a|an|and|of|to|in|on|at|he|she|it|they|was|were)"
     reps = [m.group(0) for m in re.finditer(r"\b(" + fn + r")\s+\1\b", body, re.I)]
     reps += [m.group(0) for m in re.finditer(r"\b([A-Z][a-z]+) ([a-z]+)\b", body)

@@ -11,12 +11,12 @@ A story that is **very easy and fast to read** (A1-A2 English; B1 is already too
 3. NEVER cut a sentence in the middle. NEVER put a period inside a sentence. Never fix length by splitting with a script.
 4. Everyday words only. Explain a new word in the same sentence. No idioms.
 5. The narrator may add ONE short plain remark ("Nobody believed him."). No clever or poetic lines.
-6. Other people show feelings with clear body tells (mouth shut, hand on sword, a step back). Eden stays flat: never write what Eden feels; show what he does and what others see.
+6. Other people show feelings with clear body tells (mouth shut, hand on sword, a step back). If the novel's NOVEL.md marks the protagonist as flat, never write what he feels; show what he does and what others see.
 7. Dialogue: one idea per line, casual, answers the line before it, no riddles. Every chapter has real dialogue.
 8. Open a scene with the situation in 1-2 sentences, then act. End a chapter on an action, an object or a line of dialogue.
 9. Named powers, weapons and jobs: **[Name]** in bold brackets, in narration and in speech. First use: 2-4 plain sentences of what the reader SEES.
 10. 2000-2500 words, no padding. No sex, no ecchi, no harem.
-11. Look and gear (owner order 2026-11-29): armor applies in one beat; every armor, weapon, spirit, technique and Unbind shows its look and aura once at first use in simple words; Exa and Umra come out of Eden's shadow, Inead comes from the Vault (summoning-logic.md); Void Knights wear black armor always and are souls, not living people. Details: style-pack.md section 9.
+11. Look and gear: every armor, weapon, power and technique shows its look once at first use in simple words. The novel's style pack lists its own gear rules.
 
 ## Before and after (same moment)
 BAD (long, flat, cut): `The yard was quiet at the. first bell and the cook. read the numbers because a cook who had fed forty students was trusted with the tally,.`
@@ -27,10 +27,10 @@ GOOD:
 >
 > "Forty," he said. "Nobody is missing."
 >
-> The boys clapped. Eden counted the claps. He stopped at four.
+> The boys clapped. Ben counted the claps. He stopped at four.
 
-BAD (feeling told about Eden): `Eden felt a deep sadness as he remembered his mother.`
-GOOD: `Eden looked at the cup in his hand. He did not drink. Felix put a hand on the table and said nothing.`
+BAD (feeling told about a flat protagonist): `Ben felt a deep sadness as he remembered his mother.`
+GOOD: `Ben looked at the cup in his hand. He did not drink. Mara put a hand on the table and said nothing.`
 
 ## Steps for one chapter
 1. Run `python3 tools/start.py`. If it says HOLD, write nothing.
@@ -41,12 +41,12 @@ GOOD: `Eden looked at the cup in his hand. He did not drink. Felix put a hand on
 6. Update the story files the role files list (state, summaries, debts), then `python3 tools/save.py "chapter N: Title" --trailer "<your model name>"`.
 
 ## The checker (what it enforces)
-ERRORS (must fix): word count outside 2000-2500; a sentence cut in the middle (period then lowercase); stray word at a sentence start ("He Rowan asked"); a repeated function word ("the the"); a paragraph over 120 words; no dialogue; banned phrases; repeated 5-grams.
+ERRORS (must fix): word count outside 2000-2500; a sentence cut in the middle (period then lowercase); stray word at a sentence start ("He Mara asked"); a repeated function word ("the the"); a paragraph over 120 words; no dialogue; banned phrases; repeated 5-grams.
 Warnings (guides only): sentence-length mean, opener repetition, dialogue share.
 
 ## Mistakes that already ruined 77 chapters (do not repeat)
 - Writing a short draft, then padding it with filler paragraphs to reach 2000 words. Add one real beat instead.
-- Using a script to cut long sentences or to swap opening words. It produced "on the. muster board" and "He Rowan asked".
+- Using a script to cut long sentences or to swap opening words. It produced "on the. muster board" and "He Mara asked".
 - Repeating the same gesture or phrase ("hands in his coat" 90 times). Use a different small detail each time.
 - Grading your own chapter high. The critic stage must read the text, not the numbers.
 - Starting a batch when HOLD is on, or running more than one writer at a time (one lock for all).

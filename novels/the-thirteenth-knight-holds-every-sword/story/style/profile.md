@@ -57,7 +57,7 @@ The first time a named character uses a weapon, armor, relic or ability on the p
 - LOOK AND AURA (owner order 2026-11-29): every armor, weapon, spirit beast, technique, ability and Unbind looks cool and carries visible aura (light, shimmer, hum, pressure). Show it once at first use in simple words, then a short sign. Eden's gear comes first. whenever armor is worn, called or hit, show it. ARMOR-UP is instant (owner order 2026-11-29, Garo armor): one flash, one sound, the whole body armored in one beat, with its corak (base colour, accent pattern, light or texture) shown at once. Weapons and Eden's armor come out of his shadow; never a case. Then the weight and changed movement, which part takes the hit, the cost after (cold, Frost, the Tolls as heavy joints, never numbers). Armor-ups are aura moments: show how people nearby react. No Raiment in public unless canon says so.
 
 ## 10. BATTLES AND AURA
-- Fights: setup (where, who, the plan in one line), then 3-5 clear beats in order (who moves, what it does, what it costs), then the result. Geography easy to draw. Terrain and preparation decide fights. Every fight shows one new, creative use of his power (battle-craft.md); never just a bigger weapon.
+- Fights: setup (where, who, the plan in one line), then 3-5 clear beats in order (who moves, what it does, what it costs), then the result. Geography easy to draw. Terrain and preparation decide fights. Every fight shows one new, creative use of his power (engine/battle.md); never just a bigger weapon.
 - Per arc roughly 30% flex, 35% puzzle, 25% strained, 10% costly. Aura moments are rare (2-4 per arc), earned by earlier hiding, and always have reaction shots (who goes silent, who kneels, what a veteran's hands do). Never narrate aura in adjectives alone.
 - The circle fights at its true standing (power-system.md section 17): competent, working as a team, beaten only by out-of-spec threats, traps or by choice.
 - No humiliate-and-reveal loops (at most once per arc, never the same shape). Politics: stakes, clock and rule stated once; every scene changes the situation (intrigue-craft.md).
@@ -76,5 +76,5 @@ Minimum age 15, mostly non-native English speakers, including readers with few E
 - FIGURATIVE LANGUAGE: only easy (A2) comparisons of two common visible things; no idioms, no mood metaphors; at most 10% of the sentences of a chapter may contain one (world_check counts it). See style-pack.md section 5.
 - DIALOGUE FIRST, DESCRIPTION KEPT: explanations, plans, rules and backstory are spoken by characters; place, time, light, objects and bodies stay in narration (style-pack.md sections 2 and 4).
 - TITLES: one to three words, never starting with The/A/An, never repeated, safe to print. ERROR from chapter 251.
-- BATTLES: engine/battle-craft.md (owner order 2026-12-01: a battle is a set piece with phases, a turn and a cost; never a short summary).
+- BATTLES: engine/battle.md (owner order 2026-12-01: a battle is a set piece with phases, a turn and a cost; never a short summary).
 

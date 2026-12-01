@@ -1,6 +1,6 @@
 # Arc 18: Names Spoken Openly (chapters 801-835; trimmed epilogue). Dates: bible/calendar.md (wins).
 
-> STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 17 exists as real text and before ch 801 (locked setting 24). This arc is warm and funny, with one gentle thread (the duchies' parliament and the Pillars' farewell). No fake danger. Every chapter still needs a goal, an obstacle and a turn, even a small one (a cake, a speech, a lost ring). Style: style-pack.md only.
+> STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 17 exists as real text and before ch 801 (rule E7). This arc is warm and funny, with one gentle thread (the duchies' parliament and the Pillars' farewell). No fake danger. Every chapter still needs a goal, an obstacle and a turn, even a small one (a cake, a speech, a lost ring). Style: style-pack.md only.
 
 Central question: what do people do with a world they kept?
 Enemy: none. Small obstacles only: nerves, pride, a cooking contest, an old rule.

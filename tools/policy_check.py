@@ -97,7 +97,7 @@ def scan_models(path):
 
 
 def lock_problems(root):
-    """Style lock (locked setting 23): the style pack and the writer guide must match engine/style-lock.sha256."""
+    """Style lock (rule E7): the style pack and the writer guide must match engine/style-lock.sha256."""
     import hashlib
     locks = [root / "engine" / "style-lock.sha256"] + sorted(root.glob("novels/*/style-lock.sha256"))
     out = []
@@ -116,7 +116,7 @@ def lock_problems(root):
             continue
         actual = hashlib.sha256(f.read_text(encoding='utf-8').replace(chr(13) + chr(10), chr(10)).encode('utf-8')).hexdigest()
         if actual != digest:
-            out.append(f"ERROR style lock: {rel.strip()} changed without the owner's order (locked setting 23)")
+            out.append(f"ERROR style lock: {rel.strip()} changed without the owner's order (rule E7)")
     return out
 
 

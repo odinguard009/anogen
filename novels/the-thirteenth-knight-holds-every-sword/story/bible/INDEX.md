@@ -6,7 +6,7 @@ If two files disagree, the one named here wins; `story/world-lock.md` wins over 
 | Who knows Eden's identities | `knowledge.md` | secrets.md (reveal list), reveal-ladder.md, reveal-guard.json (phrases) |
 | Dates and calendar | `calendar.md` | timeline.md is the history of the world, not the school year |
 | Powers: rules for everyone (mana, aura, Tenet, class and job, battle rules, mana in the world, fight cheat sheet) | `power-system.md` (sections 1-19) | |
-| Eden's own powers (Door, Gate) and his combat style | `power-system.md section 15` | power-system.md sections 15-16 give the same rules in short; battle-craft.md is the list of planned battles |
+| Eden's own powers (Door, Gate) and his combat style | `power-system.md section 15` | power-system.md sections 15-16 give the same rules in short; engine/battle.md is the list of planned battles |
 | Gear and weapons | `gear.md`, `tech.md`, `armor.md` | spirits.md for beasts |
 | People | `characters.md`, `cast-combat-1.md`, `cast-combat-2.md`, `argentine.md`, `liora.md`, `mother.md` | |
 | Arc plans | `../outline/series.md` (arc map) and `../outline/arc-N.md` (one file per arc) | the only arc plans; the old bible roadmaps arcs-1..4 were merged into them and deleted |

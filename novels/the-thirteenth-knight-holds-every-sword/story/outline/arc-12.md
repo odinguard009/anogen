@@ -1,6 +1,6 @@
 # Arc 12: The Ten Thrones (chapters 501-550). Dates: bible/calendar.md (wins).
 
-> STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 11 exists as real text and before ch 501 (locked setting 24). Style: style-pack.md only.
+> STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 11 exists as real text and before ch 501 (rule E7). Style: style-pack.md only.
 
 Central question: what if the gods themselves want the world unmade?
 Enemy: Vehra through Dragomira; the Aurelis crusade ("free Ashkar" means kill Rowan); the Volkhovar succession hunts.

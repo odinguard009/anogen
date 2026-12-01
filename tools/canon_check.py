@@ -6,7 +6,7 @@ Checks, all read-only:
 - outline date fields: the same date string repeated on more than five consecutive chapter lines (a dead date);
 - outline date order: a chapter whose month precedes the previous chapter's month within the same arc (a backward jump);
 - Concord dates: calendar.md and ops/decisions.md must agree on the sitting dates (pinned fact).
-- pinned facts in story/bible/canon-facts.json: each fact's regex must appear in its file (for example Seraphine's refusal at 142).
+- pinned facts in story/bible/canon-facts.json: each fact's regex must appear in its file (for example a named character's refusal at a fixed chapter).
 Usage: canon_check.py  (prints findings; exit 1 on any ERROR)
 """
 import json

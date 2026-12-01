@@ -1,5 +1,35 @@
-# Battle Craft: make fights long enough, clear, and a climax (locked setting 29; owner order 2026-12-01; every novel)
-Owner's complaint: battles are too short and anticlimactic. This file adds LENGTH, PHASES and COST on top of the Battle Clarity Contract (engine/battle-clarity.md, which still governs clarity: fight card, 3 active characters, one new mechanic, plain action sentences). Where the two disagree on length, this file wins.
+# Battle rules (engine rule B1; owner orders 2026-11-26 and 2026-12-01; applies to every novel)
+Fights must be clear, long enough and a climax. Part 1 is the clarity contract, part 2 is the craft (length, phases, cost). Where they disagree on length, part 2 wins. Novel-specific words (power names, a label cap) live in the novel's `story/world-lock.json` and NOVEL.md, never here.
+
+# PART 1. CLARITY
+Owner's complaint: fights are confusing and do not feel cool. Cause: no map, mechanics explained late, long action sentences, too many actors, no visible peak. This contract is the permanent fix. The scripts are only a supporting guard (they count sentence length and crowding; they cannot tell if a fight is clear). The fight card is the real fix.
+
+## 1. Fight card (before the action, 3-4 plain sentences, in narration or in the writer's notes and obvious on the page)
+- PLACE and POSITIONS: where everyone stands (left/right/behind, step distances), light and shadow.
+- OPPONENT: what it is and what it can do.
+- STAKES: what is lost if the hero fails.
+- CLOCK: how long, or what is about to happen.
+The outline line of every battle chapter carries `card: place=...; foe=...; stakes=...; clock=...; beats=bait>ahead>turn>finish>witness; new=one mechanic`.
+
+## 2. Beat order (mandatory)
+bait (the hero lets the enemy see a weakness or a plan) -> enemy ahead (the enemy looks like it is winning) -> hero turns it (the setup the reader SAW pays off) -> clear finishing move (one picture) -> witness reaction (someone sees, flinches or says one line).
+Show the setup, surprise with the result: never hide what the hero is doing; hide only what it will cost the enemy.
+
+## 3. Limits
+- At most 3 active characters per scene; others are named only to be placed (behind the wall).
+- At most 1 new mechanic per scene, stated plainly at or before use as: what is seen, what happens, what follows (see the novel's power rules).
+- Action sentences: one action each, about 12 words, never over 25.
+- Never "something happened out of sight": the reader sees the cause of every result.
+- Cool comes from a distinctive object or sound, a confident enemy, and witness reactions. The hero stays flat.
+
+## 4. Self-test (writer; the advisor may repeat it)
+From the text alone, write the positions and the five beats in five lines. If a line cannot be written, the fight is not clear: rewrite it. Self-score below 8/10 = FAIL, rewrite the scene.
+
+## 5. Guard (tools/check_chapter.py `battle_check`)
+For chapters marked `type: battle` in the outline: action sentence mean > 14 words, more than 2 action sentences of 25+ words, more than the label cap in world-lock.json (`label_caps`) of a named power label, missing `card:` in the outline. ERROR for every chapter (owner order 2026-11-29: production restarted).
+
+# PART 2. CRAFT (length, phases, cost)
+Owner's complaint: battles are too short and anticlimactic. Part 2 adds LENGTH, PHASES and COST on top of part 1.
 
 HONEST NOTE ON SOURCES: the five samples below were analysed from the AI's memory of the works, not by watching them again (an AI here cannot watch video). They are structural patterns, not quotations. Do not copy scenes; use the shape. The owner may replace a sample by naming another.
 
@@ -34,4 +64,4 @@ Use these phases in order. Each phase is at least one real paragraph of action.
 
 ## 5. Checks
 - `tools/check_chapter.py` `battle_check` (every chapter): action words below 900, fewer than 5 exchanges, missing `phases=` or `cost=` in the outline card.
-- The critic's `battle_clarity` score below 8/10 fails the scene; an anticlimax (no turn, no cost, a finish under 120 words) is an automatic FAIL.
+- A `battle_clarity` self-score below 8/10 fails the scene; an anticlimax (no turn, no cost, a finish under 120 words) is an automatic FAIL.

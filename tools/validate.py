@@ -34,7 +34,7 @@ HTYPES = {'question', 'threat', 'reveal', 'reversal'}
 
 
 def htype_problems(text, name='outline'):
-    """Hook-type rule (locked setting 24): htype must be one of four values; no run of 4 same types in a row."""
+    """Hook-type rule (rule E7): htype must be one of four values; no run of 4 same types in a row."""
     out, prev, run = [], None, 0
     for line in text.splitlines():
         m = re.match(r'Ch (\d+) .*?\| htype: (\w+)', line)
@@ -161,7 +161,7 @@ def check(lo, hi):
         for msg in htype_problems(read(f), f.name):
             add('ERROR', 'hooks', msg)
 
-    # arc length and novel total policy (owner order 2026-11-29, locked setting 21)
+    # arc length and novel total policy (owner order 2026-11-29, NOVEL.md N8)
     try:
         amin, amax = setting_int("arc_min"), setting_int("arc_max")
         nmin, nmax = setting_int("novel_min_chapters"), setting_int("novel_max_chapters")

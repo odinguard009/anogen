@@ -1,4 +1,4 @@
-# Style pack: the ONE style source (LOCKED, owner order 2026-11-29, locked setting 23; replaces the old LEVEL / plain-reading style rules)
+# Style pack: the ONE style source (LOCKED, owner order 2026-11-29, rule E7; replaces the old LEVEL / plain-reading style rules)
 
 Read this file before any other style file. If another file disagrees with this one, this file wins. Goal (owner): the story must be as easy and fast to read as *Holy Emperor's Grandson is a Necromancer* (pace and clarity reference ONLY; never copy its words, names or scenes). Language stays very simple (CEFR A1-A2): the owner finds B1 too hard.
 
@@ -35,7 +35,7 @@ Read this file before any other style file. If another file disagrees with this 
 ## 6. Powers, weapons, armor (canon rules stay)
 - Named weapons, powers, jobs, classes: **[Name]** in bold brackets, in narration and in dialogue (story/style/capitalization.md). After first use use the plain phrase from story/bible/consistency-arc1.md section 6c.
 - First use of a power or weapon: 2-4 plain sentences: what it looks like, what the body does, what it does to the target, its limit. Say what the reader SEES.
-- Armor-up and fights follow story/bible/armor.md and engine/battle-clarity.md.
+- Armor-up and fights follow story/bible/armor.md and engine/battle.md.
 
 ## 7. Chapter shape
 - 2000-2500 words, never padded. Real beats only. Scene breaks: `* * *`.

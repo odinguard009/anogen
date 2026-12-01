@@ -1,6 +1,6 @@
 # Arc 13: The Pale (chapters 551-600). Dates: bible/calendar.md (wins).
 
-> STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 12 exists as real text and before ch 551 (locked setting 24). Seven fronts, seven tactics: each front gets ONE plain rule the reader can say in a sentence. Style: style-pack.md only.
+> STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 12 exists as real text and before ch 551 (rule E7). Seven fronts, seven tactics: each front gets ONE plain rule the reader can say in a sentence. Style: style-pack.md only.
 
 Central question: can every nation march together once?
 Enemy: Kaurveth's seven Hierarchs; Vehra pulling Valerius.

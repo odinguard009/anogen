@@ -896,6 +896,19 @@ def encoding_and_debt_tests():
     check("debts window keeps near debts and counts far ones", len(keep) == 1 and later == 2)
 
 
+def setting_audit_tests():
+    """setting_audit.py (locked setting 34): a retired name, era word or wrong era number in ANY live file is an ERROR."""
+    root = mkroot()
+    shutil.copy(SRC / "story/world-lock.json", root / "story/world-lock.json")
+    write(root / "story/bible/ok.md", "The police use a truck. Old name Seal is retired -> police.\n")
+    c, o = run(root, "setting_audit.py")
+    check("setting_audit passes clean files and explained mentions", c == 0 and "0 error(s)" in o, o)
+    write(root / "story/bible/bad.md", "The Seal sent a carriage in the 1890s.\n")
+    write(root / "roles/x.md", "Use the Crownguard.\n")
+    c, o = run(root, "setting_audit.py")
+    check("setting_audit ERROR outside bible too (roles, 1890s, retired names)", c == 1 and "bad.md" in o and "roles/x.md" in o and "1890s" in o, o)
+
+
 def world_lock_tests():
     """world_check.py (locked settings 27-28): era words, retired names and title rules."""
     root = mkroot()
@@ -1146,6 +1159,7 @@ def main():
     encoding_and_debt_tests()
     words_floor_test()
     world_lock_tests()
+    setting_audit_tests()
     debts_parser_test()
     start_tool_test()
     if FAILS:

@@ -6,7 +6,7 @@ SUPERSEDED where it conflicts by story/bible/power-system.md (owner order 2026-1
 - Eden is overpowered; fights stay exciting because of HOW he wins. Every fight introduces at least one new application (list below; never repeat a trick as the centrepiece).
 - Banned default: "summon a bigger weapon". Escalating raw power is the last answer, never the first.
 - Use power by theme and constraint: doors need edges; relics have wills and odd properties; loans need middle names; Raiments toll.
-- Prefer the odd property over damage: a candle that never goes out beats a sword that cuts harder.
+- Prefer the odd property over damage: a lamp that never goes out beats a sword that cuts harder.
 - Terrain and environment first: light, shadow, water, crowds, height, weather.
 - Turn the enemy's strength against them: their wall is his cover, their drain is his flood.
 - Combos with allies: lend a relic for a pairing (Verdict plus a wall-armor, Witness plus honest light).
@@ -30,12 +30,12 @@ SUPERSEDED where it conflicts by story/bible/power-system.md (owner order 2026-1
 10. First loan: Thessa to Felix to hold a corridor (47)
 11. Mutebell, a minor relic that silences his own steps (62)
 12. Losing on purpose by making the opponent fall to his own momentum (66)
-13. Doorstep chain through moving carriages (70)
+13. Doorstep chain through moving train cars (70)
 14. Leaking a false Thirteenth Vigil schedule to flush a mole (77)
-15. The Tallow Saint's Candle, a relic flame that never goes out: guaranteed edges in the dark (79)
+15. The Tallow Saint's Flame, a relic flame that never goes out: guaranteed edges in the dark (79)
 16. Lying flat at noon to shrink his shadow in a sniper duel; Hald's shots enter one shadow and exit another (84)
 17. The Glassmonger's Lens: seeing through walls along shadows (88)
-18. Hopping through parade banner shadows to empty bomb carts (98)
+18. Hopping through parade banner shadows to empty bomb trucks (98)
 19. The Wayfinder's Thread: never lost in a maze (101)
 20. Mirelle, masked, fights in his place while he is seen elsewhere (106)
 21. The lance laid across a gap as a door-frame bridge (110)

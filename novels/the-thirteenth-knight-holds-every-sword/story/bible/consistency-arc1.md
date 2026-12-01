@@ -22,7 +22,7 @@ A scan of chapters 1–50 found the same thing called by two names, and special 
 | Silence creature | **Choir** | "a thing under the wall that takes all sound" | choir (lowercase = singers) |
 | Gate under the camp | **Mawgate** | "a gate under the ground" | Maw Gate |
 | Armor plate | **Ward-plate** | "a steel plate that turns a bullet aside" | ward plate |
-| Gun | **mana-lock musket** | "a gun with a small spell in a glass tube" | rifle (unless a pistol) |
+| Gun | **mana-lock rifle** | "a gun with a small spell in a glass tube" | rifle (unless a pistol) |
 | Train | **veinline** | "a train on vein-steel rails" | train line (only after first use) |
 | Round shield | **Thessa** | "a round iron shield that comes back to its holder" | round shield (after first use) |
 | Black lance | **Exa** | "he called the shield up out of his shadow; one tap on its ring opens it into a TALL flat shield" | spear, door-shield, small shield, round shield, case or sling for Exa |

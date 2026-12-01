@@ -11,7 +11,7 @@
 
 ## Scene patterns
 - The Count: votes counted aloud, faces watched; a vote flips for a human reason.
-- The Clock: a bell, a moon, a ration count, a train of carts.
+- The Clock: a bell, a moon, a ration count, a line of trucks.
 - The Clause: a treaty line read twice; the second reading changes everything.
 - The Cutout Chain: messages through three hands; the hero follows the chain one link per scene.
 - The Ledger: a book of debts or names; whoever holds it holds people.
@@ -26,7 +26,7 @@
 2. 72 Two raids collide: Thirteenth Vigil and Crown Police hit the same warehouse; Lysette's mother leads one.
 3. 77 Canary trap: false Thirteenth Vigil schedules leaked to four suspects.
 4. 82 Order Council war-budget vote: seven of twelve masters by the noon bell; Halberg buys two, Ostwald's sudden proxy flips one.
-5. 96-100 Parade carts: a train of twelve carts, one bomb; the clock is the parade route.
+5. 96-100 Parade trucks: a line of twelve trucks, one bomb; the clock is the parade route.
 6. 105 A delegate's murder framed on the Thirteenth Vigil; 48 hours before the Assembly session.
 7. 112 Seat-lapse clause: a nation absent three sessions loses its seat; Volkhovar delays Mansakar's ship.
 8. 117 Poison banquet: seven courses as the timer.

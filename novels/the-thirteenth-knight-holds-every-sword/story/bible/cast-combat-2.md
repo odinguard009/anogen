@@ -13,7 +13,7 @@ Half-blind; fights by sound with a bronze staff-bell. Every strike rings; she he
 One-armed; Stitch binds wounds, ropes, and enemy limbs. Wrestler's patience. Spotlight: 33 teaches the Lance to fight in silence; 296 in his homeland's highlands with Prince Dawit.
 
 ## Ysolde Lisle
-Never fights in public; two throwing quills and an eye for exits. Spotlight: 192 escorts the king through servants' passages in the dark coup.
+Never fights in public; two throwing needles and an eye for exits. Spotlight: 192 escorts the king through servants' passages in the dark coup.
 
 ## Bertram Quell and Greta Vos
 Bertram: teaspoon, garrotte, and silence; a door opens and someone is simply gone. Greta: ladle and shield-captain's footwork; holds kitchens like keeps. Spotlight: 163 kitchen ambush; 661 the household "invades" the capital.

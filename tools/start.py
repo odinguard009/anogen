@@ -57,6 +57,8 @@ def main():
     errs = [ln for ln in out.splitlines() if ln.startswith("ERROR")]
     for ln in errs[:8]:
         print("  ", ln[:200])
+    rc, out = run("setting_audit.py", "--quiet", "--stamp")
+    print("setting audit:", out.splitlines()[-1] if out else "?", "(settings are NOT ready while this shows errors)" if rc else "(PASS: settings are consistent across live files)")
     rc, out = run("debts.py")
     print(out.splitlines()[-1] if out else "debts: ?")
     try:

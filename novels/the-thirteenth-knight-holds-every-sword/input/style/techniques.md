@@ -56,9 +56,9 @@ Format: `name | owner | first on page ch N | described: yes/partly/no | limit sh
 - **[Oris]** (Rowan's short steel sword, gold band near the grip, warm before his light) | ch 6 | planned | the band makes him easy to see
 - **[Mora]** (Clara's green staff, brass cap worn on one side) | ch 6 | planned | must touch ground
 - Spirit beast: Felix's mechanical panther [Murk] shows the exit in the maze | ch 11 | planned (called alone, one plain line about keeping a promise) | a lie or a hurt breaks the bond
-- **[Nera]** (Felix's mana-lock sniper rifle, dark steel, brass scope ring, grey feather tied to the bolt) | ch 8 (carried on his back); carry-call from Stillwater in ch 11 | written | needs quiet; one shot per breath
+- **[Nera]** (Felix's mana-lock sniper rifle, dark steel, brass scope ring, grey feather tied to the bolt) | ch 8 (carried on his back); carry-call from Stillwater in ch 11 | planned | needs quiet; one shot per breath
 - **[Kest]** (Valerius's square-guard sword, crown seal on the pommel) | ch 16 | planned | one breath per wall
-- **[Liss]** (Seraphine's compact submachine gun, red thread round the grip) | ch 4 | written | lifted from the hatbox by hand; the Mischief swap only after ch 35
+- **[Liss]** (Seraphine's compact submachine gun, red thread round the grip) | ch 4 | planned | lifted from the hatbox by hand; the Mischief swap only after ch 35
 - **[Garr]** (Duke's axe, a round dent the size of a coin) | ch 28 | planned | loud; leaves him open
 - **[Tuun]** (Okoru's iron forearm, claw lines) | ch 32 | planned | one arm, one knot
 - **[Nyn]** (Ysolde's indigo cards, one blank both sides) and **[Iri]** (Hildegard's three grey orbs) | ch 40 | planned | one reading a day / hum stops when sight goes
@@ -97,7 +97,7 @@ Note: Witness first use moved from planned ch 13 to ch 11 because the outline's 
 (none yet)
 
 
-#### Written first uses (arc 1 production, 2026-11-29)
+#### First uses planned from the archived first draft (NOT on the page; the new draft restarts at chapter 1)
 - Umra | ch 3 | described: yes (black plate, faint gold seams, white helm thread; armor applies in one beat) | limit shown: yes (cold; needs care)
 - Exa | ch 3 | described: yes (tall flat shield, raised ring) | limit shown: partly
 - Inead | ch 3 | described: yes (gold light, one note, shows grey body) | limit shown: partly (ache behind the eyes)
@@ -110,14 +110,14 @@ Note: Witness first use moved from planned ch 13 to ch 11 because the outline's 
 - Tamu | ch 9 | described: partly (silver sword by the king's chair, worn hilt) | limit shown: no (not drawn)
 - Marksman (Felix's job, rifle [Nera]) | ch 6 and ch 8 | described: yes (scope, bolt feather, one shot per breath) | limit shown: no
 
-#### Written first uses (arc 1 revision, 2026-11-29)
-- **[Sunward]** (Rowan's riot shield, gold sun under the glass) | ch 4 | written | corak yes, aura yes, storage: sleeve on his back
+#### First uses planned, revision of the archived draft (NOT on the page)
+- **[Sunward]** (Rowan's riot shield, gold sun under the glass) | ch 4 | planned | corak yes, aura yes, storage: sleeve on his back
 - **[Oris]** (Rowan's short sword, gold band warm before his light) | ch 6 | planned | corak yes, aura yes, storage: sheath on the belt
-- **[Kest]** (Valerius's greatsword, crown seal on the pommel) | ch 16 | written | rises out of the drawn line
-- **[Mott]** (Vesk's Ember shadow disguise) | ch 22 | written | breaks if the real man speaks
-- **[Cold Gust]** (lance through a narrow gap) | ch 22 | written | aura: a drawn line of cold air
-- **[Name Answer]** (Gorrath's thirteen voices) | ch 23 | written | aura: the air hums like struck glass
-- **Tamu** (the king's silver sword) | ch 9 | written | aura: a cold light along the scabbard edge
+- **[Kest]** (Valerius's greatsword, crown seal on the pommel) | ch 16 | planned | rises out of the drawn line
+- **[Mott]** (Vesk's Ember shadow disguise) | ch 22 | planned | breaks if the real man speaks
+- **[Cold Gust]** (lance through a narrow gap) | ch 22 | planned | aura: a drawn line of cold air
+- **[Name Answer]** (Gorrath's thirteen voices) | ch 23 | planned | aura: the air hums like struck glass
+- **Tamu** (the king's silver sword) | ch 9 | planned | aura: a cold light along the scabbard edge
 - **Umra, Exa, Inead** | ch 3 | written (Inead comes from the Vault; Exa from the shadow; Umra is Door gear)
 
 
@@ -184,7 +184,7 @@ Note: Witness first use moved from planned ch 13 to ch 11 because the outline's 
 
 #### Rhythm
 - A light chapter (type: comic or slice-of-life) every 5-8 chapters, plus small jokes inside serious chapters. Never inside a key emotional or tense scene; a light chapter may follow a heavy one to let the reader breathe.
-- Each 50-chapter arc has 6-8 light chapters; a 25-chapter arc has 3-4. Arc 18 (801-835) is a warm slice-of-life finale trimmed to 35, with three weddings.
+- Each 50-chapter arc has 6-8 light chapters; a 25-chapter arc has 3-4. Arc 18 (801-835) is a warm slice-of-life finale trimmed to 35, with four weddings.
 
 #### Recurring comic engines
 - The Argentine household: the Duke's disguises and ballads, Bertram and the Duke's tea war, Greta's ladle, Pim and Odessa's gossip intelligence.
@@ -201,7 +201,7 @@ Note: Witness first use moved from planned ch 13 to ch 11 because the outline's 
 - Arc 4: 152, 164 (household after the reveal), 171, 181, 189.
 - Arcs 13-15: see outline/arc-13.md to arc-15.md.
 - Arcs 5-16: field kitchens, ship life, Heaven Gate's bureaucracy of relics, Tawanqar condor flights, the hosts' council dinner (532), a coalition snowball fight at the pole (571).
-- Arc 18: alumni festival (805), the Duke "retires" for one day (810), cooking contest of three nations (818), the Pillars' farewell feast (824), three weddings (828, 830, 832), epilogue (835).
+- Arc 18: alumni festival (805), the Duke "retires" for one day (810), cooking contest of three nations (818), the Pillars' farewell feast (824), four weddings (828, 830 for two couples, 832), epilogue (835).
 
 #### Study notes from the reference novel (owner upload, 2026-11-30; patterns only, nothing copied)
 - Dry reversal lines that cut an assumption: a short "No, wrong." after a question the reader half-expects to be answered. Use for Felix, Seraphine, Okoru, Merrow.
@@ -224,7 +224,7 @@ R6. Critic step: confirm the outline's `comedy:` beat is realized in the text, a
 R7. Callbacks over new jokes: a running gag returns at most once every three chapters.
 R8. The reference novel is studied for rhythm only (short deadpan answers after a grand claim; a helper's comic side act; overreaction met with a flat line). Its words, names and scenes are never copied.
 
-Status (2026-11-30): rules R1 (validate WARNING, arcs 1-3), R2 (feel_check, WARNING), R3 (input/modules/genres/comedy-voices.json), and R5/R6 (prompts) are in place. The sweep over chapters 1-121 and the comedy field for arc 2 and 3 outlines are NOT done yet; they wait for the owner's order.
+Status (2026-11-30): rules R1 (validate WARNING, arcs 1-3), R2 (feel_check, WARNING), R3 (input/modules/genres/comedy-voices.json), and R5/R6 (prompts) are in place. Update 2026-12-01: the old chapters are archived, so there is no sweep; every outline line of arcs 1-5 now carries a `comedy:` field (arcs 6-18 are blocks and get theirs when the Planner expands them).
 
 #### NATURAL HUMOUR (owner order 2026-11-30: never forced, never cringe)
 Test for every beat: would the character say this on that day, in that room, to that person? If the line exists only to be funny, cut it.

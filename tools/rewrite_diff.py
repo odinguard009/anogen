@@ -15,8 +15,7 @@ import re
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
-NOVEL = ROOT / "novels" / (ROOT / "novels" / "ACTIVE").read_text().strip()
+from common import REPO as ROOT, ROOT as NOVEL  # the active novel (honours --novel and ANOGEN_NOVEL)
 STORY = NOVEL / "story"
 STOP = set("the and that with from this they them have been were what when which their there about into over under down only just very also then than said says".split())
 

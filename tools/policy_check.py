@@ -99,11 +99,13 @@ def scan_models(path):
 def lock_problems(root):
     """Style lock (locked setting 23): the style pack and the writer guide must match engine/style-lock.sha256."""
     import hashlib
-    lock = root / "engine" / "style-lock.sha256"
-    if not lock.exists():
-        return []
+    locks = [root / "engine" / "style-lock.sha256"] + sorted(root.glob("novels/*/style-lock.sha256"))
     out = []
-    for line in lock.read_text(encoding='utf-8').splitlines():
+    lines = []
+    for lock in locks:
+        if lock.exists():
+            lines += lock.read_text(encoding='utf-8').splitlines()
+    for line in lines:
         line = line.strip()
         if not line or line.startswith('#'):
             continue

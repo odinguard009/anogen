@@ -21,6 +21,11 @@ def _resolve():
     ANOGEN_ROOT (tests, scratch copies) wins and keeps the old flat layout: everything under that folder.
     Otherwise: ANOGEN_NOVEL, then novels/ACTIVE; a repo with no novels/ folder keeps the old flat layout.
     """
+    if "--novel" in sys.argv:  # any tool: `--novel <slug>` selects the novel for this run (also passed to child tools)
+        i = sys.argv.index("--novel")
+        if i + 1 < len(sys.argv):
+            os.environ["ANOGEN_NOVEL"] = sys.argv[i + 1]
+            del sys.argv[i:i + 2]
     env = os.environ.get("ANOGEN_ROOT")
     if env:
         r = Path(env)
@@ -35,7 +40,9 @@ def _resolve():
         return repo, novels / "_none", engine, novels, "no active novel: run `python3 tools/novel.py use <slug>` (see `novel.py list`)"
     if not SLUG_RE.match(slug) or not (novels / slug).is_dir():
         return repo, novels / "_none", engine, novels, f"novel '{slug}' not found in novels/ (see `novel.py list`)"
-    return repo, novels / slug, engine, novels, ""
+    # lock scope: "global" (default, one agent across all novels) or "novel" (ANOGEN_LOCK_SCOPE=novel: one lock per novel)
+    lock_dir = novels / slug / "ops" if os.environ.get("ANOGEN_LOCK_SCOPE") == "novel" else novels
+    return repo, novels / slug, engine, lock_dir, ""
 
 
 DEFAULTS = {

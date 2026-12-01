@@ -10,8 +10,7 @@ import re
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
-NOVEL = ROOT / "novels" / (ROOT / "novels" / "ACTIVE").read_text().strip()
+from common import REPO as ROOT, ROOT as NOVEL  # the active novel (honours --novel and ANOGEN_NOVEL)
 STORY = NOVEL / "story"
 OPS = NOVEL / "ops"
 OUT = OPS / "rewrite-cards"

@@ -9,18 +9,20 @@ Kind: FACT | Owns: special rules of the world (magic, technology, law, sport or 
 
 **Era tech (owner order 2026-12-01).** The 1980s plus mana engineering. Allowed: cars, buses, trucks, trams, trains on veinline rail, telephones and exchanges, radio, television, tape recorders, typewriters, calculators, elevators, concrete and steel buildings, mana lamps, mana batteries, mana engines, mana-lock guns, a few mana-fuelled aircraft and helicopters. Mana-engineering inventions the AI may add (max 2 new tech terms per chapter): veinline (mana rail), mana stone (fuel and battery), ward glass (bulletproof glass), bellwire (alarm line). Forbidden: carriages, wagons, bandits on roads, muskets, quills, candles and gas lamps as ordinary light.
 
-**Lysette's two guns (2026-11-29).** **[Rill]** is a pair of short Crown Police mana-lock pistols with ward-sealed glass tubes. They fire short heavy slugs at short range, slow enough to pass aura. A fast blade inside five steps beats the draw, and a cracked tube misfires. The gun never decides a knight's fight; Witness places the shot. No batons anywhere in active canon.
+**Lysette's two guns (2026-11-29).** **[Rill]** (left pistol) and **[Tesk]** (right pistol) are a pair of short Crown Police mana-lock pistols with ward-sealed glass tubes; each gun has its own name. They fire short heavy slugs at short range, slow enough to pass aura. A fast blade inside five steps beats the draw, and a cracked tube misfires. The gun never decides a knight's fight; Witness places the shot. No batons anywhere in active canon.
 
 **Mana stone.** Renewable crystal: mined, rechargeable at wells. Used in engines, batteries, lamps, armor cores. Fuels industry and war.
 
 **Military armor and weapons by job.** Each job has a signature armor set and weapon. Armor is named; weapon is named. Cool, goosebump-inducing. Armor-up set pieces follow bible/equipment.md rules. The named gear of the main circle and the one visible detail that belongs to each user are in `bible/equipment.md` (owner order 2026-11-29). Era is the 1980s level plus mana engineering in this file and in world.md; "Meridian Age" is only an old name for the era of mana engines, not a claim about technology level.
 
-- Paladin: heavy plate (white/silver), riot baton and riot shield, mana core in the chest plate (owner order 2026-11-29: a modern riot kit replaces the longsword and kite shield). Weapon: riot baton [Oris] and riot shield [Sunward] (Rowan).
+- Paladin: heavy plate (white/silver), longsword and riot shield, mana core in the chest plate. Weapon: longsword (King Theodric's [Tamu]) and riot shield. (2026-12-01: Rowan's riot baton moved to the Vanguard job below.)
+- Vanguard (Rowan): medium plate (red steel, gold trim at the collar), short sword, riot shield, mana core in the shield boss. Weapon: short sword [Oris] (gold band near the grip) and riot shield [Sunward]. (Rowan).
 - Warrior: heavy plate (red/iron), greataxe, mana core in back. Weapon: greataxe.
 - Dark Knight: black heavy plate, greatsword, mana core in helm. Weapon: greatsword.
 - Gunbreaker: medium plate (gunmetal), gunblade, mana core in barrel. Weapon: gunblade.
 - Dragon Knight: medium plate (blue/steel), lance, mana core in lance tip. Weapon: lance.
-- Silent Assassin: light armor (dark leather), mana-lock sniper rifle, mana core in the scope ring. Weapon: sniper rifle (owner order 2026-11-29: Felix's weapon is a sniper rifle, not daggers). Storage: his panther carries it in its shadow.
+- Silent Assassin: light armor (dark leather), short sword, mana core in the hilt. Weapon: short sword. Held by Bertram Quell (former Argent assassin-knight) and by no Year 5 student. (2026-12-01: moved off Felix, whose rifle job is Marksman below.)
+- Marksman (Ranger class; Felix): light leather armor (dark green), mana-lock sniper rifle [Nera], mana core in the scope ring. Weapon: sniper rifle. Storage: his panther carries it in its shadow.
 - Blade Dancer: light armor (red silk/steel), katana, mana core in blade. Weapon: katana.
 - Reaper: medium plate (purple), scythe, mana core in blade. Weapon: scythe.
 - Iron Fist: light armor (cloth/iron), fists, mana core in knuckles. Weapon: gauntlets.
@@ -31,7 +33,8 @@ Kind: FACT | Owns: special rules of the world (magic, technology, law, sport or 
 - Summoner: light armor (purple robe), arcane focus, mana core in focus. Weapon: grimoire.
 - Red Blade: light armor (red/white), compact mana-lock submachine gun, mana core in the magazine. Weapon: submachine gun [Liss] (owner order 2026-11-29: replaces the rapier). Storage: a red hatbox; the Mischief swap moves it.
 - Mind Eater: light armor (grey robe), learned spells, mana core in brain-band. Weapon: focus.
-- White Mage: light armor (white robe), cane, mana core in cane. Weapon: cane.
+- White Mage: light armor (white robe), cane, mana core in cane. Weapon: cane. (Not Lysette's job; no current holder.)
+- Inquisitor (Lysette; Knight class): light Crown Police coat with mana-lock plate under the lapels, two short mana-lock pistols [Rill] and [Tesk], mana core in the pistol grips. Weapon: two pistols, one name each.
 - Scholar: light armor (green robe), book, mana core in book. Weapon: book.
 - Star Reader: light armor (indigo robe), cards, mana core in deck. Weapon: cards.
 - Sage: light armor (cyan robe), nouliths, mana core in floating orbs. Weapon: nouliths.
@@ -216,7 +219,7 @@ Who wins is never settled by this list. A small tank used well beats a big tank 
 | Eden | Knight: Black Lancer, White Swordsman | as Eden Wren: Knight, Black Lancer; as the Thirteenth Vigil: Void Heir |
 | Lysette | Knight: Inquisitor | same; a hidden line wakes at ch 580 |
 | Rowan | Knight: Vanguard | same; a hidden line wakes at ch 470 |
-| Felix | Ranger: Archer, Tracker | same |
+| Felix | Ranger: Marksman, Tracker | same |
 | Valerius | Knight: Duelist, Commander | same |
 | Seraphine | Duelist: Fencer, Trickster | same |
 | Clara | Mender: Field Healer | same; a hidden line wakes at ch 480 |

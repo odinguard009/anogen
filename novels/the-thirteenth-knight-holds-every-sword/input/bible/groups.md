@@ -4,8 +4,13 @@ Kind: FACT | Owns: organizations and opposing parties | Not here: single charact
 
 ## Overview
 
-unused
+**The Knight Order of Verandel** is the body of sworn knights that serves the Crown directly. It reports to the king alone, and not to the ministers. Its thirteen knight orders each take their oath to the king at their own installation and are called up together only by royal writ.
 
+- **Twelve knight orders are public.** Each is attached to one state body of the same job (the army, the navy, the courts, the treasury, the police, and so on). The state body runs the work; the knight order supplies the sworn knights, who carry the king's authority into that work. Public knowledge: the names and the jobs in the list below.
+- **One knight order is secret.** The Thirteenth Vigil works alone, without a state body, under the king's own seal. Few believe it exists; the public treats it as an urban legend ("the Black Thirteen").
+- **Why knights and not only officials:** a knight can hold a gate, arrest a lord, audit a tax office or walk into a Veil's room, and the oath gives the act the king's weight. A clerk cannot.
+- **Entry:** most knights come from Hallowcrest (see world.md, Institutions), where qualified graduates take the oath at graduation. Others rise from the ranks of the state bodies; a knight order may admit a sworn squire when the king signs the writ.
+- Each knight order has one hereditary or appointed master, one motto, one emblem and one livery colour. The duty of each is the reason it exists; if a duty moves to another order, the king's writ says so.
 
 ## Groups
 
@@ -14,18 +19,18 @@ unused
 
 Twelve public services, each about 2,000-6,000 knights plus staff. OWNER ORDER 2026-12-01: every service carries the plain Earth name of its job (Crown Police, Royal Guard, Navy, and so on; table in input/rules/world-lock.md section 4) so the reader understands it at once. The old fantasy names are retired. The color is only livery (cloak lining and sash), never the name. Masters sit on the Order Council under the king. Knights fight with weapons, spells, Tenets or any mix. The orders, the academy and the Southern Wall are why Verandel ranks second in the world.
 
-1. **Royal Guard** (silver). The Royal Knight Order: guards the crown, the capital and the Assembly. Hereditary master: House Argentine (now Duke Aldous Argentine). Style: disciplined formations, ward-lances. Secret: in PR 93 its master Aldous and the then-prince turned the order against the Iron King.
-2. **Wall Army** (red). Holds the Southern Wall on the Teeth. Master: Lord Marshal Gideon Valdis. Style: force walls, heavy infantry. Rivalry: despises the Crown Police's "desk knights".
-3. **Navy** (blue). Navy and strait patrol, vein-keel warships. Master: Admiral Rosalind Mereaux. Style: water and wind spells.
-4. **Rangers** (green). Rangers of forests and frontier marches; scouts the Pale's edge. Master: Warden Fennick Ashgrove (Felix's father). Style: traps, camouflage wards.
-5. **Crown Police** (gold). Internal law, investigation, treason trials. Master: Commissioner Beatrix Hollen (Lysette's mother); her house still carries the shame of her son Corentin's execution as a traitor. Style: truth-wards, binding seals. Rivalry: obsessed with exposing the Thirteenth Vigil.
-6. **Mage Corps** (violet). Mage corps; guards and studies the Crown Well under Solmarch. Master: Archmage Cyprian Vey. Style: high spellcraft, siege magic.
-7. **Medical Corps** (ivory). Healers, battle medics and wardens of the sick. Master: Mother Superior Agnete Rosk. The Duchess Liora volunteered in its infirmaries (where she saved the infant Lysette, PR 94). Style: healing, sealing, purification.
-8. **Air Cavalry** (storm-grey). Cavalry and griffon riders; rapid response. Master: Captain-General Matthias Kord. Style: speed charges, wind-lances.
-9. **Supply Corps** (amber). Logistics, refugee camps, well engineering, roads. Master: Steward Helene Varga. Style: utility magic, fortification wards. Quietly the most important order.
-10. **Training Command** (bronze). Academy wardens and instructors; recruit training; guards Hallowcrest. Master: Headmistress Dame Hildegard Ostwald. Tesfane Okoru teaches under it.
-11. **Intelligence Service** (indigo). Foreign intelligence and diplomacy; spies abroad. Master: Count Lucan Merrow. Rivalry: jealous of the Thirteenth Vigil. Secret: Merrow is the Regent of the Ashen Crowns (reveal ch 150).
-12. **Engineer Corps** (umber brown). Siege engineers, sappers, mana-arms forges, tunnels under the Wall. Master: Forgemaster Brann Okafor-Dunst (half Mansakar). Style: earth spells, engines.
+1. **Royal Guard** (silver). Duty for the Crown: guards the king, the palace and the Assembly; the throne's own protection. The Royal Knight Order: guards the crown, the capital and the Assembly. Hereditary master: House Argentine (now Duke Aldous Argentine). Style: disciplined formations, ward-lances. Secret: in PR 93 its master Aldous and the then-prince turned the order against the Iron King.
+2. **Wall Army** (red). Duty for the Crown: military support. Knights of this order hold the Southern Wall beside the army. Holds the Southern Wall on the Teeth. Master: Lord Marshal Gideon Valdis. Style: force walls, heavy infantry. Rivalry: despises the Crown Police's "desk knights".
+3. **Navy** (blue). Duty for the Crown: military support at sea; protects the strait and the trade lanes. Navy and strait patrol, vein-keel warships. Master: Admiral Rosalind Mereaux. Style: water and wind spells.
+4. **Rangers** (green). Duty for the Crown: military support on the frontier; scouts, border watch and the Pale's edge. Rangers of forests and frontier marches; scouts the Pale's edge. Master: Warden Fennick Ashgrove (Felix's father). Style: traps, camouflage wards.
+5. **Crown Police** (gold). Duty for the Crown: judiciary. Investigation, arrests, prosecution and treason trials. Courts of the realm sit on their findings. Internal law, investigation, treason trials. Master: Commissioner Beatrix Hollen (Lysette's mother); her house still carries the shame of her son Corentin's execution as a traitor. Style: truth-wards, binding seals. Rivalry: obsessed with exposing the Thirteenth Vigil.
+6. **Mage Corps** (violet). Duty for the Crown: the mana grid. Keeps the Crown Well, licenses mages and checks mana works for safety. Mage corps; guards and studies the Crown Well under Solmarch. Master: Archmage Cyprian Vey. Style: high spellcraft, siege magic.
+7. **Medical Corps** (ivory). Duty for the Crown: public health and battle medicine; hospitals, plague and wound care. Healers, battle medics and wardens of the sick. Master: Mother Superior Agnete Rosk. The Duchess Liora volunteered in its infirmaries (where she saved the infant Lysette, PR 94). Style: healing, sealing, purification.
+8. **Air Cavalry** (storm-grey). Duty for the Crown: military support in the air and rapid response; griffon couriers for the king's writs. Cavalry and griffon riders; rapid response. Master: Captain-General Matthias Kord. Style: speed charges, wind-lances.
+9. **Supply Corps** (amber). Duty for the Crown: taxation and supply. Collects the grain and mana tithes, runs the roads, the camps and the wells. Logistics, refugee camps, well engineering, roads. Master: Steward Helene Varga. Style: utility magic, fortification wards. Quietly the most important order.
+10. **Training Command** (bronze). Duty for the Crown: training of knights and of Hallowcrest; teaches the oath and the Tenet discipline. Academy wardens and instructors; recruit training; guards Hallowcrest. Master: Headmistress Dame Hildegard Ostwald. Tesfane Okoru teaches under it.
+11. **Intelligence Service** (indigo). Duty for the Crown: foreign intelligence, and the audit of officials for corruption. Its knights may examine any treasury or ministry on the king's writ. Foreign intelligence and diplomacy; spies abroad. Master: Count Lucan Merrow. Rivalry: jealous of the Thirteenth Vigil. Secret: Merrow is the Regent of the Ashen Crowns (reveal ch 150).
+12. **Engineer Corps** (umber brown). Duty for the Crown: public works, walls, tunnels and mana-arms forges; the state's engineers. Siege engineers, sappers, mana-arms forges, tunnels under the Wall. Master: Forgemaster Brann Okafor-Dunst (half Mansakar). Style: earth spells, engines.
 
 13. **Thirteenth Vigil** (black). Officially founded PR 107 by royal writ; members unknown; records sealed by the king. Duty: hunt Veils who wear human faces, by any means, including nobles and officers. Executions are announced as "treason". Public belief: a half-believed legend of 13 masked agents ("the Black Thirteen"), assassins above the law, told in taverns and never seen (owner order 2026-11-25: almost no ordinary person has seen the black armor; there are no crowds shouting its name); abroad, many assume it is the remnant of the Void Host. Feared by almost every other order; hated by the Crown Police.
 - Reality: Eden alone, plus his Pillars and shadow-soldiers posing as masked agents (Gorrath does the voices, Vesk does disguises). Black mask, plain black coat, no insignia.

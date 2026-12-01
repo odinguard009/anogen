@@ -25,7 +25,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Tenet.** Void Heir: the Door (Void) and the Gate (Vault). Public reading: a rare twin-Tenet of Argentine blood.
 - **Skills.** Shield Catch (catch a blade on the shield ring; limit: needs a shield in hand). Shadow Swing (a pivot on the front foot; the charge passes and the lance butt hits a joint; limit: the enemy must commit to the charge). Cold Gust (the lance goes through a narrow gap in a guard, a line of cold air behind the point; limit: one exact opening). Shadow Step and Shadow Lock (step through a shadow; limit: only to a shadow he has marked).
 - **Signature.** **[Seam Cut]** (Inead follows the seam its light shows; needs light and a seam).
-- **Unbind.** **[Unbind: Evrin]**, chapter 330. Conviction: a Veil is answered by name, not by silence; he says his middle name aloud as a vow. Effect for 1-5 minutes: the Vacuss Door has no limit on soldiers (all shadows he can see) and a Vault weapon can go into every soldier's hand (the Gate has no time limit at any time, so what exactly Evrin breaks waits for the owner: proposals.md P2). Visible sign: every bell in the Academy rings once; the black plate runs gold along the seams. After-state: the Tenet is hollow for one to three days. Permanent loss: the memory of his mother's voice reading him to sleep. Plants: 300 (the middle name heard in the dream), 318 (the Gate's cost named).
+- **Unbind.** **[Unbind: Evrin]**, chapter 330. Conviction: a Veil is answered by name, not by silence; he says his middle name aloud as a vow. Effect for 1-5 minutes: the Vacuss Door has no limit on soldiers (all shadows he can see) and a Vault weapon can go into every soldier's hand (the Gate has no time limit at any time, Evrin lifts the soldier limit: owner decision P2=A, 2026-12-01; before 330 the Door and Gate stay bounded as in systems.md section 15k and decisions.md P13). Visible sign: every bell in the Academy rings once; the black plate runs gold along the seams. After-state: the Tenet is hollow for one to three days. Permanent loss: the memory of his mother's voice reading him to sleep. Plants: 300 (the middle name heard in the dream), 318 (the Gate's cost named).
 - **Spirit.** **[Corvine]**, black mechanical horse. Modes: (1) mount, rideable, calm; (2) armor layer of black barding. Mode 3 none (canon). Sense: a path heard in the dark. Aid: a short charge that a crowd cannot stop.
 - **First on page.** ch 1 (Corvine is not yet seen). Hidden line: Void Heir, reveal ch 175 (Gate), ch 590 (Evrin).
 
@@ -338,10 +338,10 @@ Owner order 2026-12-01: each Pillar is a general-class commander with its own ab
 | IV | Kaedros, the Siegebreaker | Knight, Breaker | [Breaker Black] | hammer (proposed) | 350 | 2,500 breakers |
 | III | Ombrevar, Warden of the Deep Ranks | Commander, General | [Deep Rank] | greatsword (proposed) | 380 | 4,000 deep-rank troops |
 | II | Oriane, the Herald | Commander, Herald | [Herald Black] | banner staff (proposed) | 410 | 1,500 herald companies |
-| I | Nihl, the First | Void Knight (Eden's mirror) | [First Void] | Void blade (proposed) | 390 as rival, joins after the test (515) | 3,000 First Companies |
-| XI | Oreth, the Gatewarden | Warden, Gatewarden (proposed) | [Gate Black] | gate-bar (proposed) | unopened (arc 16-17) | 1,200 gate wardens |
-| XII | Idrun, the Bell-keeper | Mender, Bell-keeper (proposed) | [Bell Black] | bell-staff (proposed) | unopened (arc 16-17) | 700 bell guards |
-| XIII | Sabbe, the Last Ending | Commander, Last Ending (proposed) | [Last Ending] | long black blade (proposed) | unopened (Throne of Nothing) | 2,000 last-ending troops |
+| I | Nihl, the First | Void Knight (Eden's mirror) | [Nihra] | Void blade (proposed) | 390 as rival, joins after the test (515) | 3,000 First Companies |
+| XI | Oreth, the Gatewarden | Warden, Gatewarden (proposed) | [Gate Black] | gate-bar (proposed) | opens 735 (arc 16) | 1,200 gate wardens |
+| XII | Idrun, the Bell-keeper | Mender, Bell-keeper (proposed) | [Bell Black] | bell-staff (proposed) | opens 745 (arc 16) | 700 bell guards |
+| XIII | Sabbe, the Last Ending | Commander, Last Ending (proposed) | [Last Ending] | long black blade (proposed) | opens 760 (arc 17, the Throne of Nothing) | 2,000 last-ending troops |
 
 Melsche, the Emperor of Void, is the lord of the Pillars and is not counted among the thirteen (creatures.md).
 
@@ -354,7 +354,7 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 
 ### Nihl, First Pillar (Void Knight; Eden's mirror)
 - **Class and job.** None registered. True reading: Void Knight (systems.md).
-- **Armor.** **[First Void]** (proposed): black Void armor covering the whole body; never comes off.
+- **Armor.** **[Nihra]** (proposed; named in equipment.md): black Void armor covering the whole body; never comes off.
 - **Weapons.** A Void blade (proposed; the armor never comes off).
 - **Tenet.** The Void's first gift (proposed).
 - **Skills.** Mirror (copies Eden's stance once; limit: one fight).

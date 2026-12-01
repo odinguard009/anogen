@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Outline date checker and fixer (owner decision 2026-11-30: second Concord sitting runs in January PR 114).
 
-Calendar rule (story/bible/calendar.md wins): PR 112 Nov-Dec is calendar year 2026, PR 113 is 2027, PR 114 is 2028.
+Calendar rule (input/bible/timeline.md wins): PR year = calendar year - 2026 + 112 (PR 112 Nov-Dec is 2026, PR 113 is 2027, PR 114 is 2028, PR 115 is 2029, up to PR 125 = 2039).
 Arc 1 Nov-Dec is PR 112; arc 1 Jan-Feb and arcs 2-3 Sep-Dec are PR 113 (2027); arc 3 January after the first sitting is PR 114 (2028).
 - check(): every weekday word in an outline date field must match the calendar weekday for that date (WARNING-free: ERROR).
 - fix(): applies OVERRIDES (planned dates for chapters 119-150) and rewrites every weekday label from the calendar.
@@ -16,7 +16,7 @@ from common import STORY, read
 WD = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
 MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 MI = {m: i + 1 for i, m in enumerate(MON)}
-PRYEAR = {112: 2026, 113: 2027, 114: 2028}
+PRYEAR = {pr: 2026 + pr - 112 for pr in range(112, 126)}  # PR 115 = 2029 ... PR 125 = 2039 (bible/timeline.md)
 TOKEN = re.compile(r"(?:(Mon|Tue|Wed|Thu|Fri|Sat|Sun) )?(\d{1,2})(?: (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec))?")
 LINE = re.compile(r"^(Ch (\d+) \| date: )([^|]+?)(\s*\|.*)$")
 

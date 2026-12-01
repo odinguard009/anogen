@@ -4,7 +4,7 @@ Kind: FACT | Owns: hidden truths (what is true but not yet known) | Not here: wh
 
 ## Hidden truths
 
-- A middle name links a person to the planet's mind (Aiwa) and gives one planetary power; Veils cannot speak anyone's middle name | known by: the Dragon, the Tutor, the Mother (not revealed) | reveal planned: hints ch 49, 120, 200; explicit ch 300 (systems.md 15l; reveal-guard middle_name_planet)
+- A middle name links a person to the planet's mind (Aiwa) and gives one planetary power; Veils cannot speak anyone's middle name | known by: the Dragon, the Tutor, the Mother (not revealed) | reveal planned: hints ch 47, 120, 200; explicit ch 300 (systems.md 15l; reveal-guard middle_name_planet)
 
 
 Full ladder with plants and misdirection: input/outline/reveals.md, input/outline/reveals.md. Near-term secrets:

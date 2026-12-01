@@ -385,7 +385,7 @@ At age 10 Liora's Valkyrie art Keeping sealed his Gate, his Door and his memory 
 - Public reading (what people believe until the reveal ladder allows more): a middle name is a family custom and a vow.
 - Hidden truth (reveal_guard entry middle_name_planet, explicit only from chapter 300): a middle name is the thread that links a person to the planet's mind (Aiwa). Through it a person gets one unique power from the planet. That is why the Unbind is a middle name spoken aloud, and why a relic answers a middle name.
 - Veils cannot speak anyone's middle name, even when they are told it (owner order 2026-12-01). The planet's gift is out of their reach. This is why a Veil wears a face and a voice but never the name (creatures.md, Veil tells).
-- Hints, in order: ch 49 (Felix's middle name Perrin is spoken to a relic at the loan, and the planet answers only the owner), ch 120 (the Duke refuses to say a name at the table), ch 200 (Lysette says the full name to Eden; he feels nothing that he can name). Explicit explanation: ch 300 at the earliest. Veils and grafted men cannot speak anyone's middle name; Harrow in ch 49 has no name-power.
+- Hints, in order: ch 47 (Felix's middle name Perrin is spoken to a relic at the loan, and the planet answers only the owner), ch 120 (the Duke refuses to say a name at the table), ch 200 (Lysette says the full name to Eden; he feels nothing that he can name). Explicit explanation: ch 300 at the earliest. Veils and grafted men cannot speak anyone's middle name; Harrow in ch 49 has no name-power.
 - Rule for the page: nobody states the planet link before ch 300. A character may say "the middle name is sacred" at any time.
 
 ##### 15f. The Sleeping Legions (the "Void Host" the world fears)

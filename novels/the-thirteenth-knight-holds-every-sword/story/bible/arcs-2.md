@@ -41,7 +41,7 @@ Q: what if the gods themselves want the world unmade? Enemy: Vehra through Drago
 Beats: Ishani hosts Niveth (505); Nihl's betrayal was a test (515), he joins; Ashkar, through Rowan, denounces the Luminarch's false oracle (520); Dragomira is Vehra's host (530); Dragomira refuses Vehra's last order and dies (540); Vehra jumps to Valerius (545); a council of eight hosts at Solmarch.
 Tactics: a war inside dreams (Ishani's domain); a sunlit cathedral without shadows (Eden fights without doors); Han's mountain versus Vehra's threads.
 Win (546-550): the crusade's sun leaves no shadows; Eden plants doors in the shadows of the crusaders' own banners (Valerius' joke, ch 330). Cost: the Tutor fades further; Valerius now carries Vehra.
-Growth: Seraphine becomes Concord Speaker; Valerius starts his inner war.
+Growth: Seraphine becomes Assembly Speaker; Valerius starts his inner war.
 Resolution: the crusade ends, Ashkar speaks for himself, Dragomira's last free act, Nihl's test passed and he joins.
 Hook: Vehra now lives in Valerius; the coalition must march on the Pale with a friend who carries the enemy.
 

@@ -1,10 +1,10 @@
 # Hushborn by size, and the titan wars (reference)
 
-## Size classes (Concord field terms)
-1. **Veil class** (human size): Veils, Stalkers. Fought by: detection (Inead, middle-name oaths), Thirteenth Vigil, Justiciar Seal.
+## Size classes (Assembly field terms)
+1. **Veil class** (human size): Veils, Stalkers. Fought by: detection (Inead, middle-name oaths), Thirteenth Vigil, Crown Police.
 2. **Husk class** (dog to horse): Husks, small Choirs. Fought by: shield lines, crossbows, Ward-plate squads of five (Lances), fire.
-3. **Ravager class** (elephant to house): armoured brutes that smash walls; large Choirs. Fought by: Rampart Host force walls, Sapper Forge ballistae ("veinspears"), Galewing lance charges at the joints.
-4. **Wallbreaker class** (castle size, 30-60 m): siege beasts and living Mawgates. Fought by: mines and counter-tunnels (Sapper Forge), Wellspire siege spells, concentrated veinspear batteries, orders working together.
+3. **Ravager class** (elephant to house): armoured brutes that smash walls; large Choirs. Fought by: Wall Army force walls, Engineer Corps ballistae ("veinspears"), Air Cavalry lance charges at the joints.
+4. **Wallbreaker class** (castle size, 30-60 m): siege beasts and living Mawgates. Fought by: mines and counter-tunnels (Engineer Corps), Mage Corps siege spells, concentrated veinspear batteries, orders working together.
 5. **Colossus class** (100-200 m): walking or swimming kaiju-scale bodies that change a battle by existing; they carry Husk swarms like fleas and silence for kilometres. Fought by: coalitions, terrain (straits, mountains, deep water), god-hosts, Eden.
 6. **Titan class** (300 m and more): mountain-walkers, named, each a piece of Kaurveth's body grown independent. Nine known. Fought by: whole fronts.
 7. **Sovereign scale**: Kaurveth's body itself (finale).
@@ -33,7 +33,7 @@ Minds: Veils (scouts) < Hierarchs (generals, seven) < Kaurveth. Bodies: Husks < 
 Colossus skirmishes also at 223 (a Wallbreaker at the Teeth), 296 (Ashen Highlands), 365 (sea), 470 (Skyspine), 566 and 578 (polar fronts).
 
 ## Politics of titans
-- Command: the Titan Accord (Concord, ch 268) fights over who commands joint forces when a titan crosses borders; Volkhovar refuses to put the Ice Legions under anyone.
+- Command: the Titan Accord (Assembly, ch 268) fights over who commands joint forces when a titan crosses borders; Volkhovar refuses to put the Ice Legions under anyone.
 - Cost-sharing: who pays for veinspears and griffons; Ezharan bargains its Sandneck for shared costs (arc 6).
 - Titan-bone trade: Hush flesh from dead giants is worth fortunes (grafts, research). The Lanternhouse and Volkhovar race to buy corpses; Eden burns them, which makes enemies (ch 290, 389).
 - Blame: nations accuse each other of letting titans pass their coasts toward rivals.

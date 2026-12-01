@@ -18,7 +18,7 @@
 - PR 93: Gerulf, 60, performs the Rite of the Far Door (text obtained from a Volkhovar oracle; truly Vehra's gift) in the sunken chapel of Grauvale to summon a weapon for three continents. The Emperor of Void answers, dragged through the Hush; the Wound tears wider. The Emperor's Void Host marches; nations flee; nobody dies, though nobody notices that until later. Inside Verandel people fear him more than the Hush.
 - PR 93, winter: the Emperor's test ends. Theodric, Aldous and Liora (pregnant) turn on the Iron King. The Emperor intervenes, fights the three, acknowledges them, and kills Gerulf: "I have never killed a human on this world. Until now." He says he is empty, that endless life stole his purpose. Seeing Liora's child will be unmade by the Refusal, he pours all his essence and power into the unborn child: "Perhaps this is what I came for." He vanishes. Theodric is crowned. The public is told the Iron King died of a fever; the Void Host was "disbanded".
 - PR 94: Eden Aster Argentine is born. Theodric frees Skarnheim and Aurelis. Liora, at an Ivory infirmary, saves an infant girl dying of Pale fever with one of her feathers: Lysette Hollen.
-- PR 93-112: with the Wound wider, Okarune and Selvara fall. Volkhovar's Empress Dragomira (crowned PR 97) begins the Ledger of Souls. Tawanqar loses its Crown Well PR 101. The Concord of Solmarch meets yearly, never unites.
+- PR 93-112: with the Wound wider, Okarune and Selvara fall. Volkhovar's Empress Dragomira (crowned PR 97) begins the Ledger of Souls. Tawanqar loses its Crown Well PR 101. The Assembly of Nations meets yearly, never unites.
 
 ## Eden's life
 - PR 99 (5): genius shows: reads adult texts, talks a panicked horse calm, asks why grown-ups lie to be kind.

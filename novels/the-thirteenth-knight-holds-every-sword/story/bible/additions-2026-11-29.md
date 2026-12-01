@@ -45,13 +45,13 @@ Arc 1 slots (add one line to each chapter beat, no more):
 - ch 27: the first reading on the board, **[Knight]**, **[Black Lancer]** (already canon).
 - ch 31: mana Bell, aura and the gun on the Wall (already canon); the sergeant explains the gauge in one line while loading.
 
-## 3. The world keeps the 1990s-Earth feel everywhere
+## 3. The world keeps the 1980s level plus mana engineering everywhere (SUPERSEDED in detail by story/world-lock.md, 2026-12-01: the world is not Earth)
 
-Canon: PR 112 feels like the 1990s on Earth. Motor-cars, telephones, trams, mana-lamps, steam presses, concrete sewers, steel-frame buildings, elevators, radio and printed newspapers. The planet is three times Earth's size; distances, areas, travel times and crowd sizes are three times Earth scale; population is 80% of Earth's after the invasion. Invasion: 500-600 years, 30% of the south is Pale.
+Canon: PR 112 feels like the 1980s level plus mana engineering. Motor-cars, telephones, trams, mana-lamps, steam presses, concrete sewers, steel-frame buildings, elevators, radio and printed newspapers. The planet is three times Earth's size; distances, areas, travel times and crowd sizes are three times Earth scale; population is 80% of Earth's after the invasion. Invasion: 500-600 years, 30% of the south is Pale.
 
-Drift found and fixed: `story/style/profile.md` said "late 1890s" in section 8. It now says 1990s. The historical log `ops/decisions.md` keeps its old line as history; the newer order wins. The old proposal `proposals-revision-names-tech.md` is marked superseded on era.
+Drift found and fixed: `story/style/profile.md` said "late 1890s" in section 8. It now says 1980s. The historical log `ops/decisions.md` keeps its old line as history; the newer order wins. The old proposal `proposals-revision-names-tech.md` is marked superseded on era.
 
-Every component (outline, bible, style, ops, prompts) must use 1990s, never 1800s/1890s. "Meridian Age" stays only as an old name for the era of mana engines, not as a claim about technology level.
+Every component (outline, bible, style, ops, prompts) must use 1980s, never 1800s/1890s. "Meridian Age" stays only as an old name for the era of mana engines, not as a claim about technology level.
 
 ## 4. Every armor and weapon has one visible trait tied to its user
 
@@ -83,7 +83,7 @@ Do not add a new world concept in the same paragraph as an awe beat.
 
 ## 7. The invaders are not public news; how people spot them
 
-Public knowledge: the Pale, the Wall, the silence and "bad luck". The Crown Register, the Justiciar Seal, the orders and the Vigil keep Veil and graft reports under Form 13-B. Reason in world: open panic would empty the food lines, start a run on the wells and give the Ashen Crowns proof that the crown hides the Void Host. The papers blame "lawlessness", never Veils (ch 27 stays that way).
+Public knowledge: the Pale, the Wall, the silence and "bad luck". The Crown Register, the Crown Police, the orders and the Vigil keep Veil and graft reports under Form 13-B. Reason in world: open panic would empty the food lines, start a run on the wells and give the Ashen Crowns proof that the crown hides the Void Host. The papers blame "lawlessness", never Veils (ch 27 stays that way).
 
 Two ways to know a Veil, both plain:
 1. **The middle-name test.** A Veil cannot say the victim's middle name. This is canon already.

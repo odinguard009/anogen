@@ -1,5 +1,6 @@
 # Story brief (LOCKED - owner order 2026-11-27)
 # All settings locked. No rule may be waived without owner approval.
+# WORLD LOCK (owner order 2026-12-01): story/world-lock.md wins over every other story file. Elysmar is not Earth; tech 1980s plus mana engineering; plain Earth names for institutions; chapter titles 1-3 words without The/A/An and never repeated.
 
 ## Machine settings
 title: The Thirteenth Knight Holds Every Sword
@@ -50,4 +51,4 @@ novel_max_chapters: 1000
 ## Open choices (fill in or say "bebas" so the Development Editor decides)
 - Premise / seed idea: Owner's idea, developed in story/bible/premise.md and story/outline/series.md (invaded 3x-Earth world, Hallowcrest academy, secret Thirteenth Vigil).
 - Protagonist name and background: Eden Aster Argentine, 18, public name Eden Wren (mother's cover surname); Year 5 rooftop sleeper, always rank 7-9; hidden Argentine heir; sole member of the Thirteenth Vigil; half-Valkyrie kept alive by the Emperor of Void's essence; holds Melsche Door and Sepiroth Gate.
-- Core world hook: Elysmar, mirrored-Earth world 3x larger; the Hush has eaten 30% from the south pole; the Iron King's summoning of the Emperor of Void still shapes politics; 13 nations fight over the last Crown Wells; the Ashen Crowns wage terror; Veils wear human faces.
+- Core world hook: Elysmar, a planet that is NOT Earth, with land and sea laid out like Earth's and three times larger; the Hush has eaten 30% from the south pole; the Iron King's summoning of the Emperor of Void still shapes politics; 13 nations fight over the last Crown Wells; the Ashen Crowns wage terror; Veils wear human faces.

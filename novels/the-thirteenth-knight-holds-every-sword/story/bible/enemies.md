@@ -11,7 +11,7 @@ There are three enemy layers. They work together, but the reader must never mix 
 | Ilsabet Rorke, Crown of Kaldmark | "A tall woman with a grey arm raised an ice axe; white lines ran under her skin." | A graft that hits harder than a student can block; forty throats at the Ball. | Each use spreads grey up her neck; Eden cuts the wrist and spares her | ch 25 |
 | Desmond Harrow, Crown of Gallowmarch | "A man in a burnt coat swelled his right arm until the seam split." | A crushing grab in the middle of a fire; a knife at a boy's throat. | Each use greys him more; a Door can trap the arm; no seam, no Lampwick cut | ch 48-50 |
 | The Embers and Cinders | "A black card with a broken crown lay on the lunch tray." | Cells in the lower city, safehouses, grafted soldiers, hostages who must not be hurt. | They need secrecy and a supply of grafts; Vesk wears their shadows and gives false orders | ch 7, 22, 23, 45 |
-| Court figures (Halberg, Belozerov, Dragomira) | One line each in their first scene, never a list | Votes, trade rules and hostage law in later arcs | Each needs the Concord to stay lawful | arc 3+ |
+| Court figures (Halberg, Belozerov, Dragomira) | One line each in their first scene, never a list | Votes, trade rules and hostage law in later arcs | Each needs the Assembly to stay lawful | arc 3+ |
 
 ## Layer 2: the monster invader
 

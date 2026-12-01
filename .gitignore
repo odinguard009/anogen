@@ -8,3 +8,6 @@ novels/lock.json
 novels/.lock.guard
 novels/*/ops/memory.sqlite*
 novels/*/ops/context-log.jsonl
+
+# stray folder created by build_epub.py from a Windows output path (not part of the project)
+C:*

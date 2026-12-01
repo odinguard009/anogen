@@ -76,7 +76,7 @@ At the Bell Assessment the year a person turns 14 (and again each year), they la
 - CLASS: what kind of fighter or person the planet reads you as. One class. It changes only at a life turn. Examples: Knight, Ranger, Mender, Duelist, Warden, Commander. Rare classes exist that registrars only hear of in stories.
 - JOB: the role you act in now. One to three. A job names your learned skills (forms, spells, drills) and gives each skill one clear limit. A new skill comes from training plus a real test, never from a number going up.
 - The live reading can change mid-scene when the role changes (Eden is the example).
-- VISIBILITY: only the owner sees their own reading. Other characters see only what the owner declares. The Crown Register, the kingdom's record office, writes down the declared jobs, checked against the Bell's tones by a Justiciar Seal clerk. The Register is sealed like Tenet records: only the order master or the king's office may open it. Boards post ranks, never jobs. The reader sees a reading only through the POV owner.
+- VISIBILITY: only the owner sees their own reading. Other characters see only what the owner declares. The Crown Register, the kingdom's record office, writes down the declared jobs, checked against the Bell's tones by a Crown Police clerk. The Register is sealed like Tenet records: only the order master or the king's office may open it. Boards post ranks, never jobs. The reader sees a reading only through the POV owner.
 - NOT: levels, stats, a hit-point bar, or a ranking. Two people with the same job can fight in opposite ways.
 
 ### On the page (format)
@@ -102,7 +102,7 @@ A Choir's silence stops spoken words; hand-sign spells still work, slowly.
 - God powers: Melsche Door, Sepiroth Gate, Valkyrie arts, Throne powers. They sit where a Tenet would sit but are not Tenets. They have their own prices.
 
 ## 5b. One example: all layers in one moment
-A Rampart Host knight holds a gate on the Wall. Six steps away, an Ember fires a pistol. She breathes in and raises her aura (a large spend of mana): the ball slides off her shoulder plate, and her hand stings. A second man lifts a crossbow, and she knows aura will not stop a bolt. Her job is Warden; its skill is a door-sized ward, and she casts it in two breaths (SPELL, a sprint of mana). The bolt cracks against it. Then her TENET, Shield, makes the ward hold its place while she steps out from behind it. Her reading never shows; the man only sees a tired woman who will not move.
+A Wall Army knight holds a gate on the Wall. Six steps away, an Ember fires a pistol. She breathes in and raises her aura (a large spend of mana): the ball slides off her shoulder plate, and her hand stings. A second man lifts a crossbow, and she knows aura will not stop a bolt. Her job is Warden; its skill is a door-sized ward, and she casts it in two breaths (SPELL, a sprint of mana). The bolt cracks against it. Then her TENET, Shield, makes the ward hold its place while she steps out from behind it. Her reading never shows; the man only sees a tired woman who will not move.
 
 ## 6. What trained people can do (no levels; for imagination)
 - Ordinary person: no aura. A bullet, bolt or sword kills them. Household spells at most (warm a cup, light a lamp-stone).
@@ -362,7 +362,7 @@ Eden's cover: he acts "good, tired, unambitious". He wins the way a Year 5 rank 
 ---
 
 ## REVISION NOTE (2026-11-27)
-- Era: 1990s feel; invasion 500-600 years; scale 3x Earth; population 80% of Earth.
+- Era: 1980s level plus mana engineering; invasion 500-600 years; scale 3x Earth; population 80% of Earth.
 - Battle system: FFXIV-inspired jobs + mana + per-job aura/gauge. See tech.md for armor/weapons per job. Job list uses proper unique names (Silent Assassin, Dragon Knight, etc.).
 - Spirit contracts: main knights bond with spirits/beasts; great spirit origin. See spirits.md.
 - Mother truth delayed to ~ch 425; romance confessions at 450 (Lysette) and 500 (Eden, first kiss); engagement at 637.

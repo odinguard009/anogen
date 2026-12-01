@@ -1,1 +1,6 @@
-{"Argent Order": "Crownguard", "Crimson Rampart": "Rampart Host", "Azure Tide": "Tidewatch", "Verdant Thorn": "Thornwardens", "Golden Seal": "Justiciar Seal", "Violet Lantern": "Wellspire", "Ivory Order": "Mercyhold", "Grey Gale": "Galewing", "Amber Hearth": "Hearthwrights", "Bronze Bell": "Bellwardens", "Indigo Veil": "Cipher Court", "Umber Anvil": "Sapper Forge", "Black Order": "Thirteenth Vigil"}
+{"_note": "Rename pass for chapters 1-250 (world-lock.md section 8). Run only on the owner's order: python3 tools/rename.py (dry run), read the report, then --apply, then fix by hand: 'a Seal' (one officer) -> 'a police officer', 'two Seal men' -> 'two police officers'.",
+ "_skip": ["story/rename-map.json", "story/world-lock.md", "story/world-lock.json"],
+ "Justiciar Seal": "Crown Police", "Lady Justiciar": "Commissioner", "the Seal": "the police", "The Seal": "The police",
+ "Crownguard": "Royal Guard", "Rampart Host": "Wall Army", "Tidewatch": "Navy", "Thornwardens": "Rangers", "Wellspire": "Mage Corps",
+ "Mercyhold": "Medical Corps", "Galewing": "Air Cavalry", "Hearthwrights": "Supply Corps", "Bellwardens": "Training Command",
+ "Cipher Court": "Intelligence Service", "Sapper Forge": "Engineer Corps", "Concord of Solmarch": "Assembly of Nations", "Concord": "Assembly"}

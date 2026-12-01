@@ -8,16 +8,16 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 - Vice-chair = the second in command of the Committee.
 - Prefect = a student who helps the teachers.
 - Cadet = a student on the Wall.
-- Justiciar Seal = the school's police-like office.
-- Concord = the meeting of nations.
+- Crown Police = the kingdom's police. It investigates crimes, arrests people and handles treason cases.
+- Assembly = the meeting of nations.
 
 ## Places
-- Wall = the long stone wall that holds the grey country back.
+- Wall = the long stone wall that holds the Pale back. The Pale is the dead grey land the Hush has eaten.
 - Undercroft = the stone rooms under the school.
 - Observatory = the old tower with the roof garden.
 - Exchange = the telephone exchange (Bell Lane).
 - Atrium = the glass hall where the Ball is held.
-- Silverfell = the Duke's house in the north.
+- Silverfell = the palace of the Argentine family, on a lake two days north of the capital. It is a place, not a family name.
 - Mawgate = the hole under the camp where grey things come from.
 - Cistern = a deep stone tank of water under the Wall.
 
@@ -26,8 +26,15 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 - Mana = the power in a spell.
 - Tenet = a person's signature power (Witness, Trail, Stitch, Verdict).
 - Door = Eden's shadow door; needs a sharp edge of light and dark.
-- Husk = a dead grey thing that keeps moving.
-- Veil = a creature that wears a dead person's face and voice.
+- Hushborn = the main name of every creature from the Hush (the dimension under the Void). Its kinds:
+- Husk = a grey, mindless Hushborn that swarms.
+- Stalker = a thin grey Hushborn that lies flat and ambushes.
+- Choir = a swollen Hushborn that takes all sound from a place.
+- Hierarch = a Hushborn general with a human mind.
+- Mawgate = a living tunnel that lets Hushborn come up under a camp (a place, not a creature).
+- Grey dust = what dead Hushborn and a Veil's victims turn into. Never "ash".
+- Ashen Crowns = a human terror group, not monsters.
+- Veil = a Hushborn that drinks a person's shadow and wears their face and voice.
 - Crown = a grafted Ember leader.
 - Ember = a soldier of the Ashen Crowns.
 - Cinder = a new recruit of the Ashen Crowns.

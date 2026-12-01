@@ -1,0 +1,22 @@
+{
+  "enforce_from": 251,
+  "forbidden_words": [
+    "carriages?", "coach(es)?", "wagons?", "carts?", "bandits?", "muskets?", "quills?",
+    "candles?", "candlelight", "gas ?lamps?", "lamplighters?", "horse-drawn", "stagecoach",
+    "China", "Chinese", "Europe", "European", "Africa", "African", "America", "American", "Asia", "Asian", "Earth"
+  ],
+  "forbidden_note": "Era: 1980s level plus mana engineering (world-lock.md section 2). Horses only as animals. 'cart' is allowed only as hand cart, tea cart or shopping cart: write 'hand cart' and the checker will pass it.",
+  "allowed_phrases": ["hand cart", "tea cart", "luggage cart", "supply cart", "train carriage", "railway carriage", "carriages? of the train", "third carriage", "second carriage", "first carriage", "last carriage"],
+  "retired_names": {
+    "Justiciar Seal": "Crown Police", "the Seal": "the police", "Seal": "police",
+    "Crownguard": "Royal Guard", "Rampart Host": "Wall Army", "Tidewatch": "Navy",
+    "Thornwardens": "Rangers", "Wellspire": "Mage Corps", "Mercyhold": "Medical Corps",
+    "Galewing": "Air Cavalry", "Hearthwrights": "Supply Corps", "Bellwardens": "Training Command",
+    "Cipher Court": "Intelligence Service", "Sapper Forge": "Engineer Corps", "Concord": "Assembly",
+    "Duke of Silverfell": "Duke Argentine"
+  },
+  "monster_main_name": "Hushborn",
+  "banned_monster_names": ["the Grey", "the grey ones", "grey ones", "the Ash", "ash creatures"],
+  "title": {"min_words": 1, "max_words": 3, "banned_first_words": ["the", "a", "an"], "no_repeat": true},
+  "figurative": {"per_1000_warn": 2.0, "patterns": ["\\blike an?\\b", "\\bas if\\b", "\\bas though\\b"]}
+}

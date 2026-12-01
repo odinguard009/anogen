@@ -1,6 +1,8 @@
 NOTE 2026-11-25: each invader's side effect on the victor and the armor feature that blocks it are in power-system.md section 16.
 # Invaders: the Hushborn (reference)
 
+NAMING (owner order 2026-12-01; story/world-lock.md section 3): the main name is **Hushborn**. The kinds are Husk, Stalker, Choir, Veil, Hierarch, plus the Mawgate (a tunnel, not a creature). The dead land is the Pale. "Grey" is only a colour. A dead Hushborn or a victim becomes grey dust, never ash. In a chapter, say Hushborn first and the kind second.
+
 ## The Hush
 - Beneath the Void lies the Hush: sediment of everything the Void unmade but never finished erasing. Grey, soundless, starving remnants of dead worlds.
 - The Emperor of Void's throne pressed the Hush down. Over aeons he grew weary; his weight thinned. In BR 550 (the Breach) the floor cracked at Elysmar's south pole (the Wound), because Heaven Gate's nearness made Elysmar's sky "thin" there. The Hush rose: the First Breach.
@@ -38,4 +40,4 @@ A Veil looks right at first and wrong the longer you watch. Skin like paper; one
 
 ## Public silence (owner order 2026-11-29)
 
-The public knows the Pale, the Wall, the silence and "bad luck". It does NOT know that things wear human faces. Veil and graft reports go into Form 13-B, sealed by the Crown Register and the Justiciar Seal. Open panic would empty the food lines, start a run on the wells, and give the Ashen Crowns proof that the crown hides the Void Host. Newspapers write "lawlessness" (ch 27), never "Veil". A character who says "Veil" in a crowded room creates a problem, not a solution. In a scene, one of the two tells does the work: the middle name a Veil cannot say, or the grey eye in clean light.
+The public knows the Pale, the Wall, the silence and "bad luck". It does NOT know that things wear human faces. Veil and graft reports go into Form 13-B, sealed by the Crown Register and the Crown Police. Open panic would empty the food lines, start a run on the wells, and give the Ashen Crowns proof that the crown hides the Void Host. Newspapers write "lawlessness" (ch 27), never "Veil". A character who says "Veil" in a crowded room creates a problem, not a solution. In a scene, one of the two tells does the work: the middle name a Veil cannot say, or the grey eye in clean light.

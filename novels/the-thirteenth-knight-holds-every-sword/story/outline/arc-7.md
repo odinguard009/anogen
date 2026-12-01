@@ -3,7 +3,7 @@
 > STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 6 exists as real text and before ch 301 (locked setting 24). Court scenes stay plain: every argument is one clear claim and one clear answer, no riddles. Style: style-pack.md only.
 
 Central question: is Eden a saviour or the cause?
-Enemy: the Concord tribunal (Halberg as witness), the Aurelis Inquisition, the Volkhovar embargo and its propaganda.
+Enemy: the Assembly tribunal (Halberg as witness), the Aurelis Inquisition, the Volkhovar embargo and its propaganda.
 RESOLUTION (ch 350): the tribunal is won by evidence, not force; Inead returns; the king refuses to hand Eden over; Melchsee's gift and name are known. Cost: Verandel is isolated and Eden's name is feared.
 HOOK (into arc 8): Hush raft-fleets launch from Ruhnmara; in Eden's shadow a voice he has never heard calls him a usurper (Nihl) (htype: threat).
 
@@ -13,7 +13,7 @@ Block 301-305 | Beat: the summons to Solmarch; the world's fear. Payoff: the cir
 Block 306-310 | Beat: the embargo starts; the Wall is short of food. Payoff: Eden asks Theodora to investigate fairly (310).
 Block 311-315 | Beat: the cathedral assassins (312, flex); Theodora starts her work. Payoff: she finds that "the Void's Son" is a rumour with a paid author.
 Block 316-320 | Beat: Seraphine takes up his defence as envoy; Halberg prepares his witnesses. Payoff: a list of who gains from the fear.
-Block 321-325 | Beat: the embargo convoy (322, puzzle). Payoff: the Wall eats; the Concord sees who broke the embargo.
+Block 321-325 | Beat: the embargo convoy (322, puzzle). Payoff: the Wall eats; the Assembly sees who broke the embargo.
 Block 326-330 | Beat: Valerius refuses his father's kill-order (330); Eden confesses in open court the rule he broke at ch 260. Payoff: Inead returns.
 Block 331-335 | Beat: Halberg's witnesses speak; Vael to Seraphine. Payoff: each claim is answered with one plain fact.
 Block 336-340 | Beat: Eden's silence answers a threat (336); the Emperor-gave-himself truth (340). Payoff: the court hears that Eden is not the Emperor.

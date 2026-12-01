@@ -6,7 +6,7 @@
 - **The Lanternhouse Compact**: cartel of Verandel and Norhaven merchant houses that controls processed mana-stone (lanterns, wards, weapons). Front man: Ambrose Kell, smiling arms dealer who sells unstable mana stones to anyone. Secret financier: Volkhovar (reveal ch 98). Want: monopoly on the Crown Wells' output; war is profitable. Kell secretly hosts Kaurveth's will (reveal ch 560).
 - **Volkhovar Empire**: Empress Dragomira (cold, brilliant, devout to "the Weaver of Fate"); spymaster Count Arkady Belozerov (Frost Hand). Want: Verandel weakened, the Void Host's secret, the relics, and a world ledger of souls. Dragomira hosts Vehra (reveal ch 530); dies refusing Vehra's last order (ch 540).
 - **Aurelis See**: Luminarch Severus (vow name), sincere zealot; Inquisitor Sister Theodora, kinder and smarter. Want: relics returned to the faith; the "Void's Son" judged. Becomes Ashkar's crusade (arc 12), then an ally.
-- **Norhaven Confederation**: Chancellor Grady Owen Marsh, populist, wants Concord leadership; the Isthmus Company (corporate faction) grabs liberated Crown Wells (arc 11).
+- **Norhaven Confederation**: Chancellor Grady Owen Marsh, populist, wants Assembly leadership; the Isthmus Company (corporate faction) grabs liberated Crown Wells (arc 11).
 - **Shahdom of Ezharan**: Shah Kaveh, proud and cornered; withholds Sandneck supply to bargain for well rights (arc 6), then keeps his word at great cost.
 - **Qianlu Dynasty**: patient; Minister Shen Ruolan plays all sides; useful neutral.
 - **Akizane, Jayavara, Mansakar, Tawanqar**: allies with prices (arc 6, 8, 11).
@@ -17,11 +17,11 @@ Finite Crown Wells; northern profit from southern blood; fear of Verandel's Void
 ## Enemy type per arc (each arc a different kind of enemy)
 1. Terror cell + Veil (ch 1-50).
 2. Economic + court: Lanternhouse Compact, Iron Faction (51-100).
-3. Foreign political: Volkhovar and Aurelis at the Concord; Merrow (101-150).
+3. Foreign political: Volkhovar and Aurelis at the Assembly; Merrow (101-150).
 4. Internal coup: Iron Faction + Ashen Crowns + the Tailor (151-200).
 5. Military monster: Hushborn siege of the Teeth, Hierarch the Tidewright (201-250).
 6. Monster campaign + ally politics: Okarune, Ezharan's bargain, Hierarch the Ashen Choir (251-300).
-7. Legal, religious, economic: the Concord tribunal, Aurelis Inquisition, Volkhovar embargo, propaganda "the Void's Son" (301-350).
+7. Legal, religious, economic: the Assembly tribunal, Aurelis Inquisition, Volkhovar embargo, propaganda "the Void's Son" (301-350).
 8. Naval monster war + Volkhovar sabotage + Nihl (351-400).
 9. Divine: the Vault, the Dragon's court, the mother truth (401-425, short).
 10. Divine trial: Valkyrie Marshal Aethra, trial by ten relics (426-450, short).

@@ -7,11 +7,11 @@ Battles: telephone-exchange Veil hunt 3 flex (silent, closed building); rigged c
 Aura: 25 he walks through the Ball's broken glass and the grafted Embers step back without knowing why (reaction: Seraphine's hand stops shaking). 49 a single look at the dying Crown stops a hostage knife (reaction: Felix sees, says nothing, asks "Eaten today?" the next morning).
 
 ## Arc 2 (51-100)
-Battles: tourney rounds 60-62 flex (he "loses" on purpose in 63, puzzle); warehouse of volatile stones 70-71 puzzle (Seal raid collides, costly: public blame); school cellar stone 78 puzzle; Hald watches from roofs 74-80 (no duel); parade carts 87-89 puzzle.
+Battles: tourney rounds 60-62 flex (he "loses" on purpose in 63, puzzle); warehouse of volatile stones 70-71 puzzle (police raid collides, costly: public blame); school cellar stone 78 puzzle; Hald watches from roofs 74-80 (no duel); parade trucks 87-89 puzzle.
 Aura: 63 he lowers his lance in the quarterfinal and the arena's seasoned scouts go quiet (reaction: Okoru stops chewing). 83 at Kell's dinner he says one quiet sentence and a hired duelist resigns on the spot.
 
 ## Arc 3 (101-150)
-Battles: delegate assassination chase 105 puzzle; poison night 117 puzzle; Han Shuzhen exhibition 125 strained (draw); funicular duel 136 flex; Concord hall 146-150 flex executed quietly; Lysette's discovery 140 costly (trust).
+Battles: delegate assassination chase 105 puzzle; poison night 117 puzzle; Han Shuzhen exhibition 125 strained (draw); funicular duel 136 flex; Assembly hall 146-150 flex executed quietly; Lysette's discovery 140 costly (trust).
 Aura: 125 the Jade General bows first after the draw (reaction: some delegations clap politely, Dragomira's envoy writes something down, Seraphine whispers "show-off"). 149 Eden walks into the hostage hall and the lamps' shadows stand up; Merrow's men weigh it and most lower their weapons; one does not and is simply disarmed (reaction: a Volkhovar aide, shaken, starts counting shadows on the wall).
 
 ## Arc 4 (151-200)
@@ -67,7 +67,7 @@ Romance per arc: romance.md (end).
 
 ## Armor scenes and new tricks per arc (armor.md, battle-craft.md)
 1: Umra mask 3, full 23 (Aster sealed; feather mark plant); Duke's helm hour 30; titan silhouette 34; Gryle 25; Ward-plate drills 31; tricks 1-10.
-2: Lantern rigs 70-71; Umra vs Justiciar Seal Ward-plate 71; Rhael lent to Felix 88 (first Raiment loan, armor-up on a parade roof); tricks 11-18.
+2: Lantern rigs 70-71; Umra vs Crown Police Ward-plate 71; Rhael lent to Felix 88 (first Raiment loan, armor-up on a parade roof); tricks 11-18.
 3: Han's jade Throne-form 125; Umra in the summit 131; tricks 19-23.
 4: Aster's seal cracks 175-176 (Glasshouse Forge found); the Duke in Sevar 193-194 (flex showpiece, aura); Aster Argent Dawn 199 (first public armor); tricks 24-28.
 5: Wallbreaker 223; Thrennos the Drowned Bell 244-249 (Colossus) with Greyborn Carapace 245; Karum to Valerius 247; Mavra 248; armor rotations on the Wall every ~10 ch (210, 220, 233); tricks 29-34.

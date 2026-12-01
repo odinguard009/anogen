@@ -14,7 +14,7 @@ Format: `name | owner | first on page ch N | described: yes/partly/no | limit sh
 
 - Aura as a word and a knight's aura stopping a bullet | ch 31 (Wall drill: a sergeant shows recruits a pistol ball sliding off)
 
-- First gun on the page (mana-lock musket on the Wall) | ch 31
+- First gun on the page (mana-lock rifle on the Wall) | ch 31
 
 - Ward-plate | ch 31
 

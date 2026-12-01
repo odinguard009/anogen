@@ -10,7 +10,7 @@
 26. Rowan hosts Ashkar; Dawnbreak was the god asleep | plants: 6, 110, 400 | a rare Tenet | ch 470
 27. Clara hosts Myrrhen; that is why the Tailor took her | plants: 6 (wilted flowers revive near her), 47, 228, 262 | she was taken at random | ch 480
 28. Mana is Myrrhen's body; the Refusal protects her children | plants: 3 (the Bell hums like a woman), 180, 350 | mana is a natural force | ch 495
-29. Ishani, the sleepy Saravant girl from the Concord, hosts Niveth and has walked Eden's dreams for years | plants: 115, 230, 410 | a harmless odd delegate | ch 505
+29. Ishani, the sleepy Saravant girl from the Assembly, hosts Niveth and has walked Eden's dreams for years | plants: 115, 230, 410 | a harmless odd delegate | ch 505
 30. Nihl's betrayal was a test, as the Emperor once tested the Iron King | plants: 390, 430, 480 | Nihl wants the throne | ch 515
 31. The Luminarch's "Ashkar" oracle was Vehra wearing a god's voice | plants: 310, 455, 500 | the faith is a fraud or Ashkar is cruel | ch 520
 32. Empress Dragomira hosts Vehra; the Ledger of Souls feeds Vehra's threads | plants: 106, 120 (envoy studies Valerius), 310, 450 | plain imperial greed | ch 530

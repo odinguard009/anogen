@@ -4,7 +4,7 @@ Rule 1 (one detail and corak): every named weapon and armor belongs to one user 
 
 Rule 2 (storage belongs to the user; four categories in summoning-logic.md: Void, Vault, Stillwater, Tenet or physical): every user keeps their gear in a way that fits who they are. No two users store gear the same way. The storage is shown on the page the first time the gear comes out, and does not change unless the chapter shows why.
 
-Rule 3 (modern setting, 1990s feel):
+Rule 3 (modern setting, 1980s level plus mana engineering):
 
 **Rule 4 (look and aura, owner order 2026-11-29).** Every armor, weapon, spirit beast, technique, ability and Unbind must look cool and carry AURA: a visible presence that others can see or feel. Aura is a faint light, a shimmer in the air, a hum, a cold pressure, a shadow that bends, a line of gold. Show the aura once at first use (1-2 plain sentences, what the eye sees and what the body feels) and keep a short sign of it every time after. Use simple English words: bright, dark, cold, gold line, flash, hum. Never cute, never clumsy. Eden's gear comes first: sharp, quiet, deadly, and beautiful in its black and gold. weapons are modern where the job allows it (mana-lock guns, a rifle, a riot shield and baton, a submachine gun). Traditional blades and bows stay only where a character's canon needs them (Valerius's greatsword, Okoru's iron, the Duke's axe, Eden's lance).
 

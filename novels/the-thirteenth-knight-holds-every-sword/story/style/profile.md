@@ -44,7 +44,7 @@ STYLE SOURCE: story/style/style-pack.md is the only style sample. The old first-
 
 ## 6. NAME LABELS: **[Name]** (owner order 2026-11-26; permanent)
 - Every NAMED weapon, ability, technique, signature or ultimate move, job and class is written in bold square brackets EVERY time it is named, in narration, in dialogue and in an on-page reading: **[Inead]**, **[Exa]**, **[Lintel]**, **[Witness]**, **[Black Lancer]**, **[Unbind: Evrin]**. Nameless things stay plain ("a sword", "a spell").
-- Class and job words are bracketed only when they mean the registered class or a reading: "his class, **[Black Lancer]**", "the reading said **[Knight]**". The ordinary noun stays plain: "a knight", "the Rampart Host's knights", "an archer".
+- Class and job words are bracketed only when they mean the registered class or a reading: "his class, **[Black Lancer]**", "the reading said **[Knight]**". The ordinary noun stays plain: "a knight", "the Wall Army's knights", "an archer".
 - In spoken dialogue the name is ALSO written **[Name]** (owner order 2026-11-26): "Draw **[Inead]**," Lysette said. The same holds when a character names a job, class or ultimate aloud. Ordinary nouns stay plain.
 - First use: the first-use description (look, body, effect, limit) in the SAME scene, written as what the reader SEES. After first use, use the plain phrase from the power card in story/bible/consistency-arc1.md section 6c ("the black plates", "a black opening", "the gold sword"), not the label in every sentence. The label stays in dialogue when a character says the name. At most 2 NEW labelled names per chapter. Owners and names: power-system.md section 13; first uses: first-use.md.
 
@@ -52,7 +52,7 @@ STYLE SOURCE: story/style/style-pack.md is the only style sample. The old first-
 The first time a named character uses a weapon, armor, relic or ability on the page, describe it in 2-4 plain sentences INSIDE the action: (1) what it looks like, (2) how the body uses it, (3) what it does to the target or space, (4) its limit or cost. Later uses add only what is new. Check story/bible/first-use.md before writing a use; add the line after a first use.
 
 ## 8. CANON FOLLOWED EXACTLY
-- Aura, mana, Tenet, class/job and spell words: story/bible/power-system.md (one word, one meaning; no ranks; standing of the circle: section 17). Tech: tech.md (1990s Earth feel: motor-cars, telephones, trams, mana-lamps, steam presses; at most 2 new tech terms per chapter; a gun never decides a knight's fight — Lysette's two short guns only place the shot Witness found). Capital letters and grammar: story/style/capitalization.md. Owner additions: story/bible/additions-2026-11-29.md. Dates: calendar.md (it wins). Reveals: reveal-ladder.md (hint, doubt, evidence, confirm, in order, with gaps; never early). Unbind never appears without earlier hints. Lysette's look: characters.md.
+- Aura, mana, Tenet, class/job and spell words: story/bible/power-system.md (one word, one meaning; no ranks; standing of the circle: section 17). Tech: tech.md (1980s level plus mana engineering: motor-cars, telephones, trams, mana-lamps, steam presses; at most 2 new tech terms per chapter; a gun never decides a knight's fight — Lysette's two short guns only place the shot Witness found). Capital letters and grammar: story/style/capitalization.md. Owner additions: story/bible/additions-2026-11-29.md. Dates: calendar.md (it wins). Reveals: reveal-ladder.md (hint, doubt, evidence, confirm, in order, with gaps; never early). Unbind never appears without earlier hints. Lysette's look: characters.md.
 
 ## 9. SCENE FEEL AND ARMOR (permanent)
 - Pick each scene's mood in 2-3 words (tense, warm, sad, funny, cold, quiet-before-trouble) and let place, light, sound, sentence speed, verbs and hands carry it. One scene, one main mood; a change needs a clear turn. Tense: short fast sentences, close small details. Warm or sad: slower, objects, pauses. Funny: timing and a straight face. Cold: what is missing. Comedy never breaks a serious scene.
@@ -73,3 +73,11 @@ The first time a named character uses a weapon, armor, relic or ability on the p
 
 ## 12. READER MODEL
 Minimum age 15, mostly non-native English speakers, including readers with few English resources. Read story/style/style-pack.md and audience.md before drafting. Feel references (pace and clarity only, never copy wording): the owner's favourite web novel (see style-pack.md; the main style model), The Academy's Weapon Replicator, Mahouka, Bleach, Dandadan, Garo (armor scenes).
+
+## 13. WORLD LOCK, SCENE SETTING AND TITLES (owner order 2026-12-01; permanent; unlocked and rewritten by the owner's standing permission)
+- story/world-lock.md WINS over every other file: Elysmar is not Earth; tech is the 1980s plus mana engineering; the enemy is "Hushborn" with fixed kind names; every institution uses its plain Earth name (Crown Police, Royal Guard, Navy...); Silverfell is only a place, Argentine only the family. `tools/world_check.py` enforces it (ERROR from chapter 251).
+- SCENE SETTING: in the first 3 sentences of every scene say where, when (day or hour), light or weather, and who. Every chapter has one scale cue (a distance, a travel time, a crowd, a map). A second big image is allowed; the old limit of one is lifted. Buildings, rooms, objects and clothes get one plain concrete detail each at first sight (size, material, colour, position).
+- NO FIGURATIVE LANGUAGE: no mood metaphors, no similes that need thought, no idioms. A comparison is allowed only when both things are common and the meaning is said ("as tall as a door"). More than 2 of "like a / as if / as though" per 1000 words is a WARNING.
+- TITLES: one to three words, never starting with The/A/An, never repeated, safe to print. ERROR from chapter 251.
+- BATTLES: engine/battle-craft.md (owner order 2026-12-01: a battle is a set piece with phases, a turn and a cost; never a short summary).
+

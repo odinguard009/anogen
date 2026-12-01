@@ -24,7 +24,7 @@
 13. Who is the Tutor / Emperor in Eden | 2 | 29, 60 Tutor names the Iron King, 95, 111, 145, 170 the summoning truth, 205, 230, 260, 300 | 340 (name and gift), 400 (wish) | ok, fed every ~35
 14. Dragon's promise | 15 | 47 refuses to talk about the feather mark, 88, 120, 160, 200, 240, 280, 330, 380 | 425 | ok, a dream beat every ~40
 15. Liora's armor (Aster) | 23 | 47, 120 | 175 | ok
-16. The Duke's grief in the armor | 30 | 85 disguise visit ends with him quiet in the carriage, 120, 164, 200 | 251 | ok
+16. The Duke's grief in the armor | 30 | 85 disguise visit ends with him quiet in the car, 120, 164, 200 | 251 | ok
 17. Gods and hosts | 125 Han: "something old" | 170, 205, 260, 300, 340, 370, 400 | 430 | ok
 18. Kaurveth is a god | 50 "hunger is a god" | 95, 130, 170, 210, 250, 290, 330, 370, 400 (Hierarch lines) | 440 | ok
 19. Who gave the Iron King the Rite | 170 | 200, 230 Volkhovar script, 260, 300, 330, 360, 410 | 455 | ok
@@ -63,7 +63,7 @@ Arc 1: Tutor feed at 29, Rowan's question at 39; Felix's middle name is Perrin. 
 - [open] Lysette's clean-file doubt about Eden | planted: ch 10 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
 - [open] The man in the staff coat watching Rowan (touched his hat) | planted: ch 11 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
 - [open] Lysette keeps bringing Eden lunch ("Committee efficiency") | planted: ch 12 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] Who wears the lamplighter's coat (Veil) and who gave the order | planted: ch 13 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
+- [open] Who wears the lamp technician's coat (Veil) and who gave the order | planted: ch 13 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
 - [open] The pale square on the Committee wall (frame removed) | planted: ch 13 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
 - [open] The Dragon promised someone (who?) | planted: ch 15 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
 - [open] The rose mark (Embers) and the house on Tanner's Row | planted: ch 15 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
@@ -71,7 +71,7 @@ Arc 1: Tutor feed at 29, Rowan's question at 39; Felix's middle name is Perrin. 
 - [open] "Escort: to be decided" on Eden's dance line (who wrote it) | planted: ch 20 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
 - [open] Who gave the wrong Ball night (man in grey staff coat with a hat-brim habit) | planted: ch 23 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
 - [open] The silver feather mark inside Eden's gauntlet (mother's mark) | planted: ch 23 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
-- [open] Who wrote the bandit orders and the academy letter (cream stock; grey wide-brim hat that Pim saw; man asked about the Duke's habits) | planted: ch 30 | due: ch 100-130 (rolled)
+- [open] Who wrote the roadblock orders and the academy letter (cream stock; grey wide-brim hat that Pim saw; man asked about the Duke's habits) | planted: ch 30 | due: ch 100-130 (rolled)
 - [open] The academy letter says 'late mother' but the Wren file has no mother's name (the blank line) | planted: ch 30 | due: ch 100-130 (rolled)
 - [open] Who is 'she' in the old soldier's saying ('like she turned her back on it') | planted: ch 31 | due: ch 100-130 (rolled)
 - [open] Why the groundskeeper's children's song goes wrong (one line that never comes back down); Mirelle: most people do not hear it | planted: ch 31 | due: ch 100-130 (rolled)
@@ -86,10 +86,10 @@ Arc 1: Tutor feed at 29, Rowan's question at 39; Felix's middle name is Perrin. 
 - [open] Who tore out PR 110 file pages after seventeen (clean, recent tear) | planted: ch 37 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
 - [open] Eden's grey tick on PR 110 page four: he cannot remember making it or the cadet's face | planted: ch 37 | due: ch 100-130 (rolled)
 - [open] The black cross near the iron hook on the frost-line map (page seven of PR 110 file) | planted: ch 37 | due: ch 100-130 (rolled)
-- [open] What Corentin Hollen did; who removed him from the Wall roll (Seal order, held a week) | planted: ch 38 | due: ch 100-130 (rolled)
+- [open] What Corentin Hollen did; who removed him from the Wall roll (police order, held a week) | planted: ch 38 | due: ch 100-130 (rolled)
 - [open] Who is Mirelle (she watches Eden's oil line and says 'Good') | planted: ch 39 | due: ch 100-130 (rolled)
 - [open] The one-armed man buried by the south gate who tied the bells with threads (Okoru's story) | planted: ch 39 | due: ch 100-130 (rolled)
-- [open] The Duke asked the Seal in pencil to keep his son off every list | planted: ch 40 | due: ch 100-130 (rolled)
+- [open] The Duke asked the police in pencil to keep his son off every list | planted: ch 40 | due: ch 100-130 (rolled)
 - [open] The one who pours the oil (the grafted man's words; who walks the old road) | planted: ch 41 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
 - [open] The grey mark under the red-eared conscript's skin (where the grey sat) | planted: ch 41 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
 - [open] Where Eden really goes at night (Lysette asked for the roof; he said the roof) | planted: ch 42 | due: ch 100-130 (rolled)

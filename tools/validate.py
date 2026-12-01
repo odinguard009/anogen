@@ -139,6 +139,9 @@ def check(lo, hi):
     import canon_check
     for level, where, msg in canon_check.check():
         add(level, where, msg)
+    import world_check
+    for level, where, msg in world_check.check(lo, hi):
+        add(level, where, msg)
     known = canon_tokens()
     seen = Counter()
     for n, raw in texts.items():

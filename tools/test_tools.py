@@ -896,6 +896,26 @@ def encoding_and_debt_tests():
     check("debts window keeps near debts and counts far ones", len(keep) == 1 and later == 2)
 
 
+def world_lock_tests():
+    """world_check.py (locked settings 27-28): era words, retired names and title rules."""
+    root = mkroot()
+    shutil.copy(SRC / "story/world-lock.json", root / "story/world-lock.json")
+    clean = "Iron Gate"
+    body = "Mara drove the truck to the gate. The police checked the pass. " * 5
+    write(root / "chapters/chapter-251.md", f"# Chapter 251: {clean}\n\n{body}\n")
+    c, o = run(root, "world_check.py", "251-251")
+    check("world_check passes a clean new chapter", c == 0 and "0 error(s)" in o, o)
+    bad = "A carriage and bandits stopped the Justiciar Seal at the Concord. " * 3
+    write(root / "chapters/chapter-251.md", f"# Chapter 251: The Long Road Home\n\n{bad}\n")
+    c, o = run(root, "world_check.py", "251-251")
+    check("world_check ERROR on era words, retired names and bad title", c == 1 and "carriage" in o and "Justiciar Seal" in o and "starts with 'The'" in o, o)
+    write(root / "chapters/chapter-100.md", f"# Chapter 100: The Old Title\n\n{bad}\n")
+    write(root / "chapters/chapter-251.md", f"# Chapter 251: {clean}\n\n{body}\n")
+    c, o = run(root, "world_check.py", "100-251")
+    check("world_check only WARNs for old chapters", c == 0 and "WARNING" in o, o)
+    shutil.rmtree(root, ignore_errors=True)
+
+
 def main():
     root = Path(tempfile.mkdtemp(prefix="anogen-test-"))
     try:
@@ -1116,6 +1136,7 @@ def main():
     stage6_tests()
     encoding_and_debt_tests()
     words_floor_test()
+    world_lock_tests()
     debts_parser_test()
     start_tool_test()
     if FAILS:

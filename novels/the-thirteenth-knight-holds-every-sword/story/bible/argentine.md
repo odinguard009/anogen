@@ -1,6 +1,6 @@
 # House Argentine (reference)
 
-Ducal house, hereditary masters of the Crownguard (Royal Knight Order), closest to the crown for centuries. Seat: Silverfell, a grey-stone palace on a lake two days north of Solmarch; town house in Solmarch's Crown Quarter. Silver-grey hair and grey eyes run in the line.
+Ducal house, hereditary masters of the Royal Guard (Royal Knight Order), closest to the crown for centuries. Seat: Silverfell, a grey-stone palace on a lake two days north of Solmarch; town house in Solmarch's Crown Quarter. Silver-grey hair and grey eyes run in the line.
 
 ## Comic surface, chilling depth
 The household is loud, warm and ridiculous, and every adult in it could end a regiment. Comedy and menace live in the same scene: the staff bicker about napkin folds while quietly disposing of six assassins between soup and fish.
@@ -29,7 +29,7 @@ During the graduation coup the Iron Faction's elite and three grafted Crowns sto
 
 ## Hidden habit: inside the armor
 After every battle, alone, the Duke closes himself in Sevar, helm down, and sits. Liora folded Keeps for him into it: her humming, her laugh, once his name. He holds the inside of the left gauntlet, where her feather is stamped, and weeps where no one can see, then comes out loud and cheerful. He spends a Keep only on the worst nights; he is rationing her.
-- Beat 1, ch 30 (Duke interlude): after the Silverfell bandit scuffle he "checks the fit" of the helm in the chapel and stays an hour. Only humming is heard.
+- Beat 1, ch 30 (Duke interlude): after the Silverfell roadblock scuffle he "checks the fit" of the helm in the chapel and stays an hour. Only humming is heard.
 - Beat 2, ch 164: Pim asks why the helm's padding is always damp. Bertram, polishing it: "Condensation." He says it gently.
 - Beat 3, ch 200: after the coup Eden sees his father walk into the armory and not come out; he almost follows, doesn't.
 - Release, ch 251: on the far side of the Middle Sea, Eden enters his father's tent and finds him in the armor, shoulders shaking. The Duke opens the helm and, without a word, puts it on his son's head. A Keep plays: "Aldous, you fool. Come home and eat something." Eden laughs, and then cannot stop crying, and does not know which one it is. The Duke holds his gauntlet over Eden's. Neither says anything for a long time. After that, Eden asks "Eaten today?" too.

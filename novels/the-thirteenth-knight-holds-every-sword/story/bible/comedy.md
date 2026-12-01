@@ -23,7 +23,7 @@
 
 ## Study notes from the reference novel (owner upload, 2026-11-30; patterns only, nothing copied)
 - Dry reversal lines that cut an assumption: a short "No, wrong." after a question the reader half-expects to be answered. Use for Felix, Seraphine, Okoru, Merrow.
-- Set up a grand claim, then drop it on something plain: "a weapon that is the best and the worst". Use in the Seal's or the Duke's grand speeches, then a plain answer.
+- Set up a grand claim, then drop it on something plain: "a weapon that is the best and the worst". Use in the police's or the Duke's grand speeches, then a plain answer.
 - A helper with a comic side act (a rotund creature that entertains children; a sidekick who scratches its head). For us: the Duke's bear in slippers, Okoru's cat on the water barrel, Greta's ladle.
 - A chorus of over-eager admirers, and the protagonist's grudging care for them. For us: the cadets and the boys at the gate, and Eden's counting of Rowan and Clara.
 - The lead's outburst is a human sound, not a joke: "Man... This is way too hard!" For us it goes to Rowan or Felix. Eden never does it.

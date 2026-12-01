@@ -1,12 +1,12 @@
 # Debts (open promises; new draft after the 2026-11-29 reset)
 
 Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as `[paid ch N]`. No open debt may lack a due number. Add a line here in the same commit as the chapter that plants it.
-- [paid ch 26] Lysette keeps Eden's handkerchief (silver feather) "to wash it" | planted: ch 1 | due: ch 30-40 (extended: the handkerchief comes back in the Seal sweep)
+- [paid ch 26] Lysette keeps Eden's handkerchief (silver feather) "to wash it" | planted: ch 1 | due: ch 30-40 (extended: the handkerchief comes back in the police sweep)
 - [paid ch 24] The black card "Remember Thornmere" (page forty of the grammar book); the Embers name the card at the Ball
 - [paid ch 12] Strent one-page report (Ysolde asked)
 - [dropped] (orphan: the mystery was cut from ch 17/18 by review) The grey shape at the north gate (Valerius's shadow / unknown) | planted: ch 17 | due: ch 25-35
 - [dropped] (orphan: the mystery was cut from ch 17/18 by review) The Lanternhouse guest card on the dance list ("Guest of the king") | planted: ch 18 | due: ch 30-40
-- [paid ch 24] The Seal order to take Eden off the Ball | planted: ch 23 | due: ch 24-25
+- [paid ch 24] The police order to take Eden off the Ball | planted: ch 23 | due: ch 24-25
 - [paid ch 32] The frost line reaches the iron hook: Okoru's call word 'Hook' (Eden taps the stone; Lysette moves) | planted: ch 31
 - [paid ch 34] Who is moving under the Southern Wall (the Choir's hum had a shape: the node in the cistern) | planted: ch 32
 - [paid ch 43] Felix's unfinished bell story (finished at the Saturday fire)
@@ -29,7 +29,7 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [open] Mirelle struck a Husk unseen beside Eden; Eden wrote a name for Lysette, who did not answer | planted: ch 32 | due: ch 251-300 (re-dued 2026-11-30 from 201-250, not paid by ch 250; owner may prune)
 - [open] The second envelope (Ysolde asks the king; he refuses on the Wall) | planted: ch 33 | due: ch 251-300 (re-dued 2026-11-30 from 201-250, not paid by ch 250; owner may prune)
 - [open] Soldier's spit: 'Thirteenth Vigil work. Like the Hollen boy.' (who knows the Hollen affair on the Wall) | planted: ch 36 | due: ch 251-300 (re-dued 2026-11-30 from 201-250, not paid by ch 250; owner may prune)
-- [open] Liora's sealed envelope marked 'Ysolde' in the Seal safe (unopened) | planted: ch 40 | due: ch 251-300 (re-dued 2026-11-30 from 201-250, not paid by ch 250; owner may prune)
+- [open] Liora's sealed envelope marked 'Ysolde' in the police safe (unopened) | planted: ch 40 | due: ch 251-300 (re-dued 2026-11-30 from 201-250, not paid by ch 250; owner may prune)
 - [open] Physician Wendell: where he went after Liora's death (file mostly removed) | planted: ch 40 | due: ch 251-300 (re-dued 2026-11-30 from 201-250, not paid by ch 250; owner may prune)
 - [open] Gorrath's thirteen voices (how the trick works, who it protects) | planted: ch 42 | due: ch 251-300 (re-dued 2026-11-30 from 201-250, not paid by ch 250; owner may prune)
 - [open] Felix checked the oil lines on the east fence and said nothing | planted: ch 43 | due: ch 251-300 (re-dued 2026-11-30 from 201-250, not paid by ch 250; owner may prune)
@@ -39,5 +39,5 @@ Format: `- [open] what was planted | planted: ch N | due: ch Y-Z`. Mark paid as 
 - [paid ch 135] The second car: card 'Second car. Dusk.', man in brown, badge turned inward (ch 116); ch 117 deflates it | planted: ch 116
 - [paid ch 137] Badge turned inward (ch 116); mentioned again only at 119 | planted: ch 116
 - [paid ch 138] Garth and the buyer of the poison bottles (receipt names no buyer) | planted: ch 106
-- [paid ch 121] Valerius's 'two lies': the lie to Belozerov (ch 112) and the Vigil-is-a-myth claim before the Concord (ch 121) | planted: ch 121 | due: ch 122
+- [paid ch 121] Valerius's 'two lies': the lie to Belozerov (ch 112) and the Vigil-is-a-myth claim before the Assembly (ch 121) | planted: ch 121 | due: ch 122
 - [paid ch 150] Han's question 'Who taught you to give ground?' (ch 120): Han says he will ask again | planted: ch 120

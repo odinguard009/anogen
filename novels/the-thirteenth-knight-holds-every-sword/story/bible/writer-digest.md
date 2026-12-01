@@ -34,7 +34,7 @@ Checklist per fight: positions and light; each aura's job and what gets through;
 - Enemy layers: human (Ashen Crowns, Merrow, Strent, Ilsabet, Harrow), monster (Hushborn), general (Hierarchs; Tharn is the arc 1 Nest-Keeper). Key figures in `enemies.md`.
 - Spirit contract: a memory given, a sense received, broken by a lie or a hurt to an innocent. One small spirit mark on the armor. `spirits.md`.
 - Every named weapon/armor has ONE visible detail tied to its user. `gear.md`. Capital letters and grammar: `story/style/capitalization.md`.
-- Era is 1990s Earth feel in EVERY component. No 1800s/1890s. Show scale with one object and one reaction, never a tour.
+- Era is 1980s level plus mana engineering in EVERY component. No 1800s/1890s. Show scale with one object and one reaction, never a tour.
 
 ## Word rules
 Bell (grade) = tank size only ("three Bells"); bell (time) = hour, lower case; aura = body field ("raise", "drop"); edge = line between light and dark (lower case); Crown = a Well or an Ashen Crown leader, never a stage; reading = the registry line, italic, rare.

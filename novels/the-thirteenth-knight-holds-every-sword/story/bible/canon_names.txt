@@ -63,7 +63,7 @@ Bell Assessment
 Bell Lane
 Bell Warden
 Bells
-Bellwardens
+Training Command
 Belmont
 Belozerov
 Bertram
@@ -92,7 +92,7 @@ Choirs
 Cinder
 Cinderback
 Cinders
-Cipher Court
+Intelligence Service
 Citation
 Clara
 Clara Belmont
@@ -101,9 +101,9 @@ Code of the Ladder
 Colossi
 Colossus
 Commonwealth of Brennoch
-Concord
-Concord Speaker
-Concord of Solmarch
+Assembly
+Assembly Speaker
+Assembly of Nations
 Corentin
 Corentin Hollen
 Corporal
@@ -123,7 +123,7 @@ Crown of Lirenne
 Crown of Morvanne
 Crown of Nothing
 Crown of Thornmere
-Crownguard
+Royal Guard
 Crownspine
 Curtain Call
 Cyprian
@@ -206,7 +206,7 @@ Frost
 Frost Hand
 Frostplate
 Frostreach
-Galewing
+Air Cavalry
 Gallowmarch
 Garden Club
 Gardener
@@ -252,7 +252,7 @@ Han Shuzhen
 Harrow
 Hartenfels
 Headmistress
-Hearthwrights
+Supply Corps
 Heaven Gate
 Hedwig
 Helene
@@ -307,7 +307,7 @@ Jarldom of Skarnheim
 Jayavara
 Jayavara Maritime League
 Josselin Vane
-Justiciar Seal
+Crown Police
 Kaede
 Kaedros
 Kaelthos
@@ -340,7 +340,7 @@ Kord
 Kremhold
 Ladder
 Lady
-Lady Justiciar
+Commissioner
 Lament
 Lampwick
 Lance
@@ -409,7 +409,7 @@ Melsche
 Melsche Door
 Mender
 Mending
-Mercyhold
+Medical Corps
 Mereaux
 Meridian Age
 Merrow
@@ -493,7 +493,7 @@ Quillwright Lane
 Raiment
 Raiments
 Rajmandala of Saravant
-Rampart Host
+Wall Army
 Ratu
 Ravager
 Ravager class
@@ -526,7 +526,7 @@ Ruhnmaran Union
 Ruun
 Sandneck
 Sapa
-Sapper Forge
+Engineer Corps
 Saravant
 Saravant delegate
 Sarnhold
@@ -617,7 +617,7 @@ Theodric
 Thessa
 Thirteenth Vigil
 Thornmere
-Thornwardens
+Rangers
 Thousand Mouths
 Thousandfold Knight
 Thrennos
@@ -631,7 +631,7 @@ Thrones
 Thursday
 Tide
 Tidecall
-Tidewatch
+Navy
 Tidewright
 Tirra
 Tisk
@@ -701,7 +701,7 @@ Wednesday
 Weeping Crown
 Well Wars
 Wellmother
-Wellspire
+Mage Corps
 Wellspring
 Wendell
 White Swordsman

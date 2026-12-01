@@ -23,7 +23,7 @@ On CHAPTER NUMBERS, `outline/arc-N.md` wins over the bible (bible/arcs-*.md, fir
 |---|---|---|---|---|
 | 1 | 1-50 | 50 | The Rooftop | school + terror; written and released (arc-1 tag, chapters 1-50) |
 | 2 | 51-100 | 50 | Lanterns and Ledgers | who profits from the fear |
-| 3 | 101-150 | 50 | The Concord | thirteen nations at one table; Lysette learns the truth (140) |
+| 3 | 101-150 | 50 | The Assembly | thirteen nations at one table; Lysette learns the truth (140) |
 | 4 | 151-200 | 50 | Argentine | who Eden is when he stops hiding; graduation (200) |
 | 5 | 201-250 | 50 | The Teeth | hold the narrowest place; first titan |
 | 6 | 251-300 | 50 | Across the Middle Sea | take the south back; Void Host revealed (290) |

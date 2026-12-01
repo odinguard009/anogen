@@ -16,11 +16,19 @@ Across the yard, in the long hall with the tall windows, his class had started S
 
 He was asleep, and the dream had come back.
 
-Smoke stood from the ground to the sky. A thousand banners hung in it, and not one of them moved. There was no air. He ran with his mouth open and nothing came in. His legs were slow. His chest was tight.
+It was always the same field. It was flat and grey, and it had no end. The sky was the colour of rust, and smoke stood in it from the ground to the clouds, in tall columns.
+
+Banners hung in the smoke. There were so many that Eden began to count them, because counting was what he did. At four hundred he lost the number. Every banner had a different sign. He knew some from his school books, and some he had never seen. Every banner was torn, and not one of them moved. There was no wind.
+
+There was no air, either. He ran with his mouth open, and nothing came in. His legs were slow. Under his boots the grey earth cracked like dry bread. Beside him, in long rows, people lay with their faces turned to the sky. He could not stop to see if they were alive. He had to reach the nearest banner and pull it down. He did not know why. He only knew that while the banners stood, the field went on.
+
+His chest was tight. The smoke came closer.
 
 Then, very far off and very small, a girl began to cry.
 
-The smoke thinned when she cried. The banners went grey, then clear, then gone. Air came in.
+The smoke thinned when she cried. The nearest column leaned and broke. The banners went grey, then clear, then gone, one after another, all the way to the edge of the field. Air came in, cool and sweet.
+
+At his feet, in the cracked earth, one green blade of grass pushed up.
 
 Eden opened his eyes.
 

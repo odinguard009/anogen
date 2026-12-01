@@ -51,8 +51,9 @@ Format: `name | owner | first on page ch N | described: yes/partly/no | limit sh
 
 - Class and job in plain words, then job gauge | ch 2, 4, 6, 11, 31 | yes (one body-feeling sentence each, see index.md point 2) | yes (not a level or number)
 - Spirit beast: Okoru's brass bear mark on the iron forearm | ch 4 | yes (three claw lines, seen only; the bear is mechanical and not called) | n/a
-- **[Rill]** (Lysette's two short black guns, pale grips, one notch on the left grip) | ch 4 | planned | short range; slow to draw; one heavy slug per gun |
-- **[Oris]** (Rowan's steel baton, gold band near the grip, warm before his light) | ch 6 | planned | the band makes him easy to see
+- **[Rill]** (Lysette's left short black gun, pale grip, one notch on the left grip) | ch 4 | planned | short range; slow to draw; one heavy slug per gun
+- **[Tesk]** (Lysette's right short black gun, pale grip, no notch) | ch 4 | planned | the same limit as [Rill]; the two guns are fired one after the other, never together
+- **[Oris]** (Rowan's short steel sword, gold band near the grip, warm before his light) | ch 6 | planned | the band makes him easy to see
 - **[Mora]** (Clara's green staff, brass cap worn on one side) | ch 6 | planned | must touch ground
 - Spirit beast: Felix's mechanical panther [Murk] shows the exit in the maze | ch 11 | planned (called alone, one plain line about keeping a promise) | a lie or a hurt breaks the bond
 - **[Nera]** (Felix's mana-lock sniper rifle, dark steel, brass scope ring, grey feather tied to the bolt) | ch 8 (carried on his back); carry-call from Stillwater in ch 11 | written | needs quiet; one shot per breath
@@ -107,11 +108,11 @@ Note: Witness first use moved from planned ch 13 to ch 11 because the outline's 
 - Injunction | ch 16 | described: yes (a drawn line becomes a pale wall; each ruling costs a breath) | limit shown: yes
 - Hinge | ch 16 | described: yes (Eden's own pivot step) | limit shown: partly
 - Tamu | ch 9 | described: partly (silver sword by the king's chair, worn hilt) | limit shown: no (not drawn)
-- Silent Assassin (Felix's job) | ch 6 and ch 8 | described: yes (quiet, short sword) | limit shown: no
+- Marksman (Felix's job, rifle [Nera]) | ch 6 and ch 8 | described: yes (scope, bolt feather, one shot per breath) | limit shown: no
 
 #### Written first uses (arc 1 revision, 2026-11-29)
 - **[Sunward]** (Rowan's riot shield, gold sun under the glass) | ch 4 | written | corak yes, aura yes, storage: sleeve on his back
-- **[Oris]** (Rowan's riot baton, gold band warm before his light) | ch 4 | written | corak yes, aura yes, storage: belt loop
+- **[Oris]** (Rowan's short sword, gold band warm before his light) | ch 6 | planned | corak yes, aura yes, storage: sheath on the belt
 - **[Kest]** (Valerius's greatsword, crown seal on the pommel) | ch 16 | written | rises out of the drawn line
 - **[Mott]** (Vesk's Ember shadow disguise) | ch 22 | written | breaks if the real man speaks
 - **[Draught]** (lance through a narrow gap) | ch 22 | written | aura: a drawn line of cold air

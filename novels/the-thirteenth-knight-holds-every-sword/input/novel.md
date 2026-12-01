@@ -30,7 +30,7 @@ Minimum reader age 15; most readers are not native English speakers. CEFR A1-A2 
 Arcs are 25-50 chapters (hard cap 60); the book is 600-1000 chapters; current plan: `input/outline/series.md`, 18 arcs / 835 chapters. Trim a dragging arc, restructure or insert at natural anchors, keep the total in range.
 
 ## N9. Romance and genres (owner decisions 2026-11-30)
-Pure slow-burn romance; every outline block and chapter line carries one romance stage per active pair from `input/modules/romance/romance-plan.md` (never a new pair without the owner's order). All eight genres appear in every window of ten chapters (`input/modules/genres/genres.md`, `input/modules/genres/genre-guard.json`). Horror only for battle and ambience. Run `romance_check.py` after each arc outline.
+Slow-burn romance, pairs follow the story: four couples (Eden-Lysette, Felix-Seraphine, Valerius-Ishani, Rowan-Clara; owner order 2026-12-01). A fifth pair needs its own stage plan in `input/modules/romance/romance-plan.md` and the owner's order. Every outline block and chapter line carries one romance stage per active pair. All eight genres appear in every window of ten chapters (`input/modules/genres/genres.md`, `input/modules/genres/genre-guard.json`). Horror only for battle and ambience. Run `romance_check.py` after each arc outline.
 
 ## N10. Battles in this novel
 Battle scenes follow `engine/battle.md` plus this novel's power rules `input/bible/systems.md` (section 19 cheat sheet, section 20 Eden's combat style). The label **Door** appears at most 6 times in a battle chapter (`label_caps` in world-lock.json).

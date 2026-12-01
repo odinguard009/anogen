@@ -252,6 +252,19 @@
    "title": "Groups"
   },
   {
+   "path": "input/bible/kits.md",
+   "kind": "FACT",
+   "owns": "the complete combat kit of each of the 50 main people (job, class, armor, weapons, Tenet, skills, Unbind, spirit)",
+   "not_here": "personality and look -> characters.md; fight scenes -> combat.md; the rules of Tenet, Unbind and jobs -> systems.md",
+   "h2": [
+    "Rules for kits",
+    "The circle and the Year 5 Lances",
+    "Household, state and the knight order masters",
+    "Pillars, gods, and enemies and allies"
+   ],
+   "title": "Kits"
+  },
+  {
    "path": "input/bible/relationships.md",
    "kind": "FACT",
    "owns": "bonds that exist at the start: family, history, rivalries",

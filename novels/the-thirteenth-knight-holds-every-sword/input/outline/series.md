@@ -53,11 +53,11 @@ Short arcs are deliberate, not filler: 25 chapters each for the two Heaven Gate 
 - Politics: stakes, clock, rule, traps. Human reactions; no slap-face loops.
 - Every arc ends with a Resolution and a Hook; threads fed every <=40 chapters (process/records/threads.md).
 
-## Three couples (bible/relationships.md)
+## Four couples (bible/relationships.md; owner order 2026-12-01)
 - Eden and Lysette: roof dance (26), rupture (141), names (198), forgetting (420-445), confessions (450 Lysette; 500 Eden with first kiss), engagement (637), wedding (832).
 - Valerius and Ishani: meet (131), clauses (520), dream war (550-585), wedding (830).
 - Felix and Seraphine: first laugh (147), lost at sea (382-397), confession (466), wedding (828).
-- Support: Rowan and Clara.
+- Rowan and Clara: Ball dance (26), the Veil takes Clara (228), pulled back (498-500), confession (500), wedding (830).
 
 ## Ending
 Ending, Keeping and Beginning close the Wound; Kaurveth ends through Kell; Valerius binds Vehra; Melchsee finishes. Eden gives up the Door, keeps the Gate: a man who is seen; the Pale greens. Epilogue on the roof garden (835).

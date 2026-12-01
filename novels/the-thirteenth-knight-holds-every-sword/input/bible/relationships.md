@@ -7,11 +7,11 @@ Kind: FACT | Owns: bonds that exist at the start: family, history, rivalries | N
 
 ### Romance (pure slow-burn; no sexual content; no ecchi; no harem)
 
-#### Three couples
+#### Four couples (owner order 2026-12-01: pairs follow the story, not a fixed count; four is what the plot supports. A fifth pair needs its own stage plan and owner order.)
 - Eden and Lysette (aching slow-burn; handkerchief): roof dance (26), rupture (141, outline), names (198), forgetting (420-445), confessions (Lysette 450; Eden and first kiss 500; checked by reveal-guard), engagement (637, Arc 14), proposal (600), wedding (832, trimmed epilogue arc). Yearning throughout; pure feelings only.
 - Valerius and Ishani (banter rivals; the lamp): meet (131, moved from 115; see input/modules/romance/romance-plan.md), clauses (520), dream war (550-585), wedding (830).
 - Felix and Seraphine (oblivious-earnest; "Eaten today?"): first laugh (147), lost at sea (382-397), confession (466), wedding (828).
-- Support: Rowan and Clara.
+- Rowan and Clara (steady and kind; the Lantern Ball invitation, ch 1): Ball dance (26); the Veil takes her shadow and the Hush holds her (228, Kaurveth's Veil); she is pulled back (498-500, arc 11); confession (500); wedding (830, arc 18). Lysette's love for Rowan is the unrequited thread that runs beside it (RR3).
 
 #### Rules
 - Pure romance. No sexual content. No ecchi. No harem. Yearning early, climax later. Complications allowed.

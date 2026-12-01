@@ -360,3 +360,13 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - Ishani is sleepless (kits.md): every nap in the outline lines is a fake nap; her only true sleep is at 312.
 - Romance: romance-pairs.json "Valerius-Ishani" active_from moved from 100 to 131 (V0 meeting was moved to 131 by the owner on 2026-11-30, so the pre-131 windows were wrong). A sweep added one small beat to every 10-chapter window that named no pair member, only in calm or comic lines; romance_check outline windows are now clean. The 6 remaining romance_check findings are milestone checks that read written chapter text (only chapter 1 exists).
 - Threads and knowledge ledgers (process/records) now cover chapters up to 425 (threads 37-47, knowledge S3-S6).
+
+## 2026-12-01 Romance sweep fix, cleanups and P14
+- Romance sweep: the canned beats (shield tape, folded note, shared roll, "he rules, she fakes a nap") were replaced chapter by chapter with distinct, place-fitting beats in arcs 6-9. No beats at 415 and 424 (Eden alone inside the Vault); 418 holds the last parting at the threshold.
+- Remaining romance_check warnings: 3 outline-window warnings for ch 421-425 (the five last chapters are Eden alone in the Vault, no calm scene can hold the circle's pairs; the check was not weakened) and 6 plan-milestone checks that read written chapter text (only ch 1 exists).
+- Clara's cell: travels with the army to ch 304, stays at the Wall in Ostwald's wards from 305 (arc 7 ch 305; knowledge S5; threads 20).
+- P14: Nihl wakes the half Legion through [Nihra] (arc 8 ch 394; proposals P14).
+- Plant moved: Eden hears his middle name in the Well's echo at ch 300 (was 299 in the dream), matching the reveal guard (middle_name_planet from 300).
+- Deleted from process/records/threads.md: 54 rolled items (planted in archived chapters 2-48, no planting text in the live plan); ch 6's dead-master requisition is kept as thread 48. Deleted from knowledge.md: the obsolete "Reactions" line.
+- arc-4: "Justiciar" became "Commissioner" (3 lines); the ch 160 card no longer names Aethra. combat.md: Felix's "shooting arm" became "shooting shoulder is ruined (382)".
+- glossary.md: 7 names added (Selu, Lume, Ennu, Nihra, Frostplate, Grey Shepherd, Kept Knights). Arc 5 ch 214 (Auda): cost clause added (hollow, morning grey for good).

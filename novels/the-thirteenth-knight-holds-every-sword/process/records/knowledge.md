@@ -31,7 +31,7 @@ Old chapters are archived; these are the traps they fell into. Each is a rule un
 - Duke 205, Lysette 214, Clara 226, Rowan 230, Felix 238, Ostwald 255, Valerius 262, Okoru 276, Ishani 312, Seraphine 318, Ysolde 322, Eden 330, King 343. From then on enemies may use the name and relics may be lent to the person.
 
 ## S5. Clara is a Veil
-- 228-261: Eden alone knows (he tells no one); the reader may suspect. 262: the camp sees it. From 263 the squad, Ostwald, Theodora (311) and the Assembly know she is held alive to be saved.
+- 228-261: Eden alone knows (he tells no one); the reader may suspect. 262: the camp sees it. From 263 the squad, Ostwald, Theodora (311) and the Assembly know she is held alive to be saved. Her cell travels with the army to 304, then stays at the Wall (Ostwald) from 305.
 
 ## S6. The dune pass (ch 260)
 - Eden alone, then Clara-Veil, then Halberg's clerk (324), then open court (330). Valerius learns at 324, the circle at 330. Inead is silent 260-330.

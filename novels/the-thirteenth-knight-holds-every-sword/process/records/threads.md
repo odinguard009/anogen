@@ -29,7 +29,7 @@ Kind: LEDGER | Owns: story threads with chapter opened, due arc and status | Not
 17. Gods and hosts | 125 Han: "something old" | 170, 205, 260, 300, 340, 370, 400 | 430 | ok
 18. Kaurveth is a god | 50 "hunger is a god" | 95, 130, 170, 210, 250, 290, 330, 370, 400 (Hierarch lines) | 440 | ok
 19. Who gave the Iron King the Rite | 170 | 200, 230 Volkhovar script, 260, 300, 330, 360, 410 | 455 | ok
-20. Clara (replaced, host) | 6 (healing) | 47, 120 a dead tree revives, 226 Unbind, 228-229, 252-261 small signs inside the squad, 262 caught inside the camp, 263 Rowan at the cell door, 273 forty names on her cell wall (one is Eden's), 304, 360 Rowan's letter, 405 Rowan's night-watch, 440, 470 | 480 | ok
+20. Clara (replaced, host) | 6 (healing) | 47, 120 a dead tree revives, 226 Unbind, 228-229, 252-261 small signs inside the squad, 262 caught inside the camp, 263 Rowan at the cell door (cell travels with the army), 273 forty names on her cell wall (one is Eden's), 304, 305 cell left at the Wall, 360 Rowan's letter, 405 Rowan's night-watch, 440, 470 | 480 | ok
 21. Ishani's secret | 115 | 124, 150, 190 letter, 230 fake nap, 264, 299 door drawn in a fake nap, 312 first true sleep (Unbind), 338, 380, 410, 450 | 505 | ok
 22. Kell's want | 55 | 98, 130, 170, 210, 250, 290, 330, 370, 410, 450, 490, 530 (Kell recurs as dealer) | 560; turn 685 | ok
 23. Lysette's dormant god | 1 (garden) | 54, 120, 205, 260, 300, 350, 400, 425, 470, 520 | 580 | ok
@@ -64,3 +64,4 @@ Arc 1: Tutor feed at 29, Rowan's question at 39; Felix's middle name is Perrin. 
 45. Felix's ruined shooting shoulder | 397, 400 | 626 holds a pass with his off hand | 650 | ok
 46. Clara's forty names (cell wall) | 273 | 304, 360 | 480 | ok
 47. Volkhovar mint on the cathedral blades and Frostplate | 313 | 370 | 430 (Volkhovar's moves) and 662 | ok
+48. Construct requisition signed by a master dead a year (ch 6 hook) | 6 | 40 | 110 (owner decides who signed) | open

@@ -276,7 +276,7 @@ def main():
                     issues.append(f"{label} too similar to chapter {prevs[-1][0]} ({r:.2f})")
 
     canon = canon_tokens()
-    if canon:
+    if canon and story_language() != "de":
         unk = {}
         for s in sentences(body):
             toks = words(s)
@@ -301,14 +301,14 @@ def main():
     if share < 0.25 and wc > 500:
         notes.append(f"WARNING dialogue share {share:.0%} below the 25-40% guide (warning only, owner order 2026-11-26): do not pad; add a real exchange only if the scene needs it")
     names = set(re.findall(r"(?<=[a-z,;:] )[A-Z][a-z]+(?: [A-Z][a-z]+)*", body))
-    if len(names) > 16:
+    if len(names) > 16 and story_language() != "de":   # German capitalizes every noun, so capitals do not mean names there
         issues.append(f"{len(names)} distinct capitalized names/terms (max 16, target 12): cut background names, see CLARITY AND PICTURE")
     glued = re.findall(r"\b[a-z]{2,}[A-Z][a-z]+\b|\b[a-z]{3,}\d+\b", re.sub(r"\*\*\[[^\]]*\]\*\*", "", body))
     if glued:
         issues.append("glued words or typos (missing space?): " + ", ".join(sorted(set(glued))[:6]))
     dash = (raw.count("—") + raw.count("--")) * 1000 / max(wc, 1)
     notes.append(f"em-dashes per 1000 words: {dash:.1f}")
-    if dash > 12:
+    if dash > 12 and EN:   # Spanish, Indonesian and others open dialogue with a dash
         issues.append(f"em-dash overuse ({dash:.1f}/1000 words)")
 
     # AI-tell heuristics

@@ -43,15 +43,19 @@ def check(name, cond, detail=""):
 VOCAB = ("river stone lantern copper winter orchard harbor ledger falcon marsh timber glass ember ridge "
          "thunder candle mirror anchor saddle canyon whisper cinder meadow bridge compass hammer velvet "
          "lantern forge tide bramble quarry signal weaver shadow granite harvest pilgrim furnace").split()
+VOCAB_ID = ("sungai batu lentera tembaga musim kebun pelabuhan buku elang rawa kayu kaca bara bukit guntur lilin cermin jangkar pelana ngarai bisikan "
+            "abu padang jembatan kompas palu beludru tempa pasang semak tambang isyarat penenun bayangan granit panen peziarah tungku jalan kabut pagar menara atap").split()
+VERBS_ID = "membawa memecah mengikuti mengukur menyeberang mengangkat mengubur melukis menghitung menukar membuka".split()
 VERBS = "carried broke followed measured crossed lifted buried painted counted traded opened".split()
 
 
-def filler(rng, words, names):
+def filler(rng, words, names, vocab=None, verbs=None):
+    vocab, verbs = vocab or VOCAB, verbs or VERBS
     out, count = [], 0
     while count < words:
         n = rng.randint(8, 16)
-        s = [rng.choice(VOCAB) for _ in range(n)]
-        s[1] = rng.choice(VERBS)
+        s = [rng.choice(vocab) for _ in range(n)]
+        s[1] = rng.choice(verbs)
         if rng.random() < 0.3:
             s[2] = rng.choice(names)
         sent = " ".join(s).capitalize() + "."
@@ -469,6 +473,21 @@ def language_export_tests():
         check("language: unknown output format is refused", c != 0 and "unknown output format" in o, o)
         c, o = go("tools/novel.py", "set", "output_formats", "docx,txt", "--novel", "idn")
         check("language: set output_formats rewrites the setting in place", c == 0 and "output_formats: docx,txt" in (repo / "novels/idn/story/brief.md").read_text(encoding="utf-8"), o)
+        # a non-English novel through the whole chapter line: gate -> bk -> commit
+        go("tools/novel.py", "new", "idg", "--title", "Kisah Gerbang", "--language", "id")
+        rng = random.Random(5)
+        names = ["Mara", "Ben", "Anna"]
+        talk = "\n\n".join('"' + filler(rng, 90, names, VOCAB_ID, VERBS_ID).replace("\n", " ") + '"' for _ in range(7))
+        (repo / "novels/idg/ops/rewrite-drafts").mkdir(parents=True, exist_ok=True)
+        (repo / "novels/idg/ops/rewrite-drafts/ch-001.md").write_text("# Bab 1: Pintu Besi\n\n" + filler(rng, 1600, names, VOCAB_ID, VERBS_ID) + "\n\n" + talk + "\n", encoding="utf-8")
+        write(repo / "novels/idg/story/outline/arc-1.md", "Ch 1 | goal: a | conflict: b | payoff: c | hook: d | htype: question | pov: mara | type: quiet\n")
+        c, o = go("tools/gate.py", "1", "--novel", "idg")
+        check("language: gate passes an Indonesian first chapter end to end", c == 0 and "RESULT: PASS" in o and (repo / "novels/idg/chapters/chapter-001.md").exists(), o)
+        (repo / "sum.md").write_text("## Ch 1 - Pintu Besi\nMara tiba di gerbang.\nhook: question | open: siapa berbohong | debts: none | knows: nobody | first-use: none\n", encoding="utf-8")
+        (repo / "st.md").write_text("# State\nMara di gerbang.\n", encoding="utf-8")
+        c, o = go("tools/bk.py", "1", "sum.md", "st.md", "--trailer", "Co-Authored-By: T <t@t.t>", "--novel", "idg")
+        log = subprocess.run(["git", "log", "--format=%B", "-1"], cwd=repo, capture_output=True, text=True).stdout
+        check("language: bk records and commits the Indonesian chapter", c == 0 and "Pintu Besi" in log, o + log)
         c, o = go("tools/novel.py", "set", "output_formats", "txt,md,html,rtf,docx,epub", "--novel", "idn")
         nov = repo / "novels/idn"
         ch1 = "# Bab 1: Pintu Besi\n\nMara tiba di gerbang. *Dingin* sekali, katanya. **[Mara]** menatap \u00c9mile \u2014 \u201cKau datang?\u201d\n\n* * *\n\nBen menjawab pelan: \u201cYa, na\u00efve sekali.\u201d\n"
@@ -492,7 +511,7 @@ def language_export_tests():
         check("export: md keeps emphasis", "*Dingin*" in (out / "arc-1.md").read_text(encoding="utf-8"))
         check("export: html has the story language", 'lang="id"' in (out / "arc-1.html").read_text(encoding="utf-8"))
         rtf = (out / "arc-1.rtf").read_bytes()
-        check("export: rtf is ASCII with unicode escapes", rtf.startswith(b"{\\rtf") and b"\\u201" in rtf or b"\\u8220" in rtf, str(rtf[:200]))
+        check("export: rtf is ASCII with unicode escapes", rtf.startswith(b"{\\rtf") and b"\\u8220?" in rtf, str(rtf[:200]))
         epub_x = zipfile.ZipFile(out / "arc-1.epub").read("OEBPS/package.opf").decode("utf-8") if "OEBPS/package.opf" in zipfile.ZipFile(out / "arc-1.epub").namelist() else " ".join(zipfile.ZipFile(out / "arc-1.epub").read(n).decode("utf-8", "ignore") for n in zipfile.ZipFile(out / "arc-1.epub").namelist() if n.endswith(".opf"))
         check("export: epub language follows the story language", "<dc:language>id</dc:language>" in epub_x, epub_x[:200])
         try:
@@ -509,6 +528,17 @@ def language_export_tests():
                 check("export: pdf text matches the chapter", "Mara tiba di gerbang" in pt and "Bab 2: Lorong" in pt, pt[:200])
         else:
             print("SKIP export: LibreOffice not installed; pdf, doc, odt not tested")
+        go("tools/novel.py", "new", "deu", "--title", "Geschichte", "--language", "de")
+        nouns = "Haus Baum Tisch Fenster Brot Wasser Stein Pferd Wagen Brunnen Mauer Turm Feld Wald Fluss Berg Dorf Kerze Messer Brief".split()
+        german = "# Kapitel 1: Das Tor\n\n" + " ".join(f"der alte {n} stand dort." for n in nouns) + "\n"
+        (repo / "novels/deu/chapters").mkdir(parents=True, exist_ok=True)
+        (repo / "novels/deu/chapters/chapter-001.md").write_text(german, encoding="utf-8")
+        c, o = go("tools/check_chapter.py", "novels/deu/chapters/chapter-001.md", "--novel", "deu")
+        check("language: German nouns are not counted as names", "distinct capitalized names" not in o and "first line must be" not in o, o)
+        (repo / "novels/deu/story/brief.md").write_text((repo / "novels/deu/story/brief.md").read_text(encoding="utf-8").replace("story_language: de", "story_language: en").replace("chapter_word: Kapitel", "chapter_word: Chapter"), encoding="utf-8")
+        (repo / "novels/deu/chapters/chapter-001.md").write_text(german.replace("Kapitel", "Chapter"), encoding="utf-8")
+        c, o = go("tools/check_chapter.py", "novels/deu/chapters/chapter-001.md", "--novel", "deu")
+        check("language: the same capitals are flagged for an English novel", "distinct capitalized names" in o, o)
         c, o = go("tools/novel.py", "chat-language", "English")
         check("language: owner chat language is a factory-level setting", c == 0 and "English" in (repo / "engine/owner.json").read_text(encoding="utf-8"), o)
     finally:

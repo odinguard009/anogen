@@ -389,6 +389,9 @@ def main():
                 path, err = None, str(e.code)
             bad = err or (verify(path, fmt) if path else "not built")
             print(f"{'FAIL' if bad else 'OK'}: {fmt} arc {k}" + (f": {bad}" if bad else f" -> {path}"))
+            if not bad and fmt != "epub" and st.get("output_dir", "").strip():   # same copy-out the EPUB does (build_epub.publish)
+                import build_epub
+                build_epub.publish(path)
             code = code or (1 if bad else 0)
     sys.exit(code)
 

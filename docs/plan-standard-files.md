@@ -69,7 +69,7 @@ Setiap slot diuji dengan novel bayangan 'misteri sekolah tanpa sihir': semuanya 
 | novel.md | RULE | aturan terkunci tingkat novel (N1-N11) | fakta dunia -> bible; gaya -> style-pack | N1-N11: judul bab, baca polos, batas arc |
 | brief.md | ORDER | permintaan awal dan batas arc dan buku | ide baru -> inbox.md | seed novel, batas arc dan buku |
 | inbox.md | ORDER | antrean ide dan belokan arah dari Anda | hasil yang sudah diproses -> rumahnya | ide: ..., belokkan arah: ... |
-| modules.json | CONFIG | alat dan slot pilihan yang dipesan, pengaturan konteks | prosa apa pun | modul genres dan romance |
+| modules.json | CONFIG | alat dan slot pilihan yang dipesan, pengaturan konteks, DAN pengaturan produksi (story_language, chapter_word, output_formats, batas kata) yang sekarang ada di blok Machine settings brief.md dan pindah ke sini pada fase F1 | prosa apa pun | modul genres dan romance; blok Machine settings |
 | rules/world-lock.json (+ world-lock.md turunan) | RULE | istilah dan nama yang boleh dan dilarang, daftar tokoh untuk penjaga | penjelasan dunia -> world.md | nama dan istilah yang dilarang |
 | rules/canon-facts.json | RULE | fakta terpaku dengan pola dan berkas rujukannya | teks fakta itu sendiri -> rumahnya | kalender, pangkat tetap |
 | rules/reveal-guard.json | RULE | bab paling awal sebuah rahasia boleh muncul | isi rahasia -> secrets.md | satu rahasia, bab paling awal |
@@ -131,7 +131,8 @@ Slot pabrik (akar repo), susunan tetap:
 | tools/optional/ | alat pesanan: genre_check, genre_advisor, romance_check, feel_check |
 | tools/release/ | rilis: build_epub, release_epub, build_reading_page |
 | tools/common.py | satu-satunya tempat jalur dan pembantu |
-| engine/ | aturan mesin: writer-guide, craft-skills, plain-reading, battle, models.json, style-lock.sha256, layout.json (baru) |
+| tools/release/ | tambahan: export.py (format output pesanan novel), chapter_model.py (satu pengurai markdown) |
+| engine/ | aturan mesin: writer-guide, craft-skills, plain-reading, battle, models.json, style-lock.sha256, layout.json (baru); owner.json = CONFIG tingkat pabrik (bahasa chat pemilik) |
 | roles/ | dua peran: planner.md, writer.md |
 | templates/novel/ | kerangka novel kosong dari layout.json, setiap berkas sudah berisi header kontrak |
 | docs/ tests/ .github/ | decisions.md (log pabrik), STANDARD.md, tes, CI |
@@ -239,4 +240,5 @@ Struktur dipindah sebelum isi, isi sebelum penegakan, jadi alat tetap jalan di s
 - Keputusan C: bab, EPUB, halaman baca dipisah subfolder di output/ (tabel 8): setuju?
 - Keputusan D: slot pilihan (creatures, combat, equipment, modul) hanya ada jika dipesan (usulan saya), atau selalu ada walau kosong?
 - Keputusan E: schedule.json dan schedule.py dihapus: setuju?
+- Catatan bahasa dan format (perintah 2026-12-01, sudah dikerjakan): bahasa cerita, kata judul bab, dan format output adalah pengaturan per novel; bahasa chat tingkat pabrik. Hanya aksara Latin yang didukung.
 - Keputusan F: decisions.md mulai diaudit dan teks canon di dalamnya dipindah ke berkas rumahnya: setuju?

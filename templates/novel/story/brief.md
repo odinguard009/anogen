@@ -3,6 +3,9 @@
 ## Machine settings
 title: {{TITLE}}
 author: Anogen
+story_language: {{LANGUAGE}}
+chapter_word: {{CHAPTER_WORD}}
+output_formats: {{FORMATS}}
 chapter_words_min: 2000
 chapter_words_max: 2500
 context_pack_max_chars: 48000

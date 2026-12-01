@@ -18,7 +18,7 @@ from pathlib import Path
 from xml.etree import ElementTree as ET
 from xml.sax.saxutils import escape
 
-from common import OUT, chapter_path, load_json, OPS, read, settings
+from common import OUT, OPS, chapter_path, chapter_word, load_json, read, settings, story_language
 
 CSS = """body{font-family:serif;line-height:1.5;margin:0 4%}
 h1{text-align:center;margin:1.5em 0 1em;font-size:1.4em}
@@ -31,65 +31,35 @@ blockquote.epigraph p{margin:0 0 .3em}
 """
 
 
-def inline(s):
-    s = escape(s)
-    s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
-    s = re.sub(r"__(.+?)__", r"<strong>\1</strong>", s)
-    s = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])", r"<em>\1</em>", s)
-    s = re.sub(r"(?<![\w_])_(?!\s)(.+?)(?<!\s)_(?![\w_])", r"<em>\1</em>", s)
-    return s
+import chapter_model
 
 
-BREAK = re.compile(r"^\s*(?:(?:\*\s*){3,}|-{3,}|_{3,})\s*$")
+def inline(runs):
+    out = []
+    for t, bold, ital in runs:
+        t = escape(t)
+        if ital:
+            t = f"<em>{t}</em>"
+        if bold:
+            t = f"<strong>{t}</strong>"
+        out.append(t)
+    return "".join(out)
 
 
-def md_to_xhtml(md, fallback_title):
-    lines = md.splitlines()
-    title, i = fallback_title, 0
-    while i < len(lines) and not lines[i].strip():
-        i += 1
-    if i < len(lines) and lines[i].lstrip().startswith("#"):
-        title = lines[i].lstrip("#").strip().replace("*", "").replace("_", " ").strip() or fallback_title
-        i += 1
-    body, buf = [], []
-
-    def flush():
-        if buf:
-            txt = " ".join(x.strip() for x in buf)
-            if txt.startswith("#"):
-                body.append("<h2>" + escape(txt.lstrip("#").strip().replace("*", "")) + "</h2>")
-            else:
-                h = "<p>" + inline(txt) + "</p>"
-                try:
-                    ET.fromstring("<r>" + h + "</r>")
-                except ET.ParseError:
-                    h = "<p>" + escape(txt.replace("*", "")) + "</p>"
-                body.append(h)
-            buf.clear()
-
-    quote = []
-    for ln in lines[i:]:
-        if ln.lstrip().startswith(">"):
-            flush()
-            quote.append(ln.lstrip()[1:].strip())
-            continue
-        if quote:
-            body.append('<blockquote class="epigraph">' + "".join(
-                "<p>" + inline(q) + "</p>" for q in quote if q) + "</blockquote>")
-            quote = []
-        if BREAK.match(ln):
-            flush()
+def md_to_xhtml(md, fallback_title, lang="en"):
+    title, blocks = chapter_model.parse(md, fallback_title)
+    body = []
+    for b in blocks:
+        if b[0] == "p":
+            body.append("<p>" + inline(b[1]) + "</p>")
+        elif b[0] == "brk":
             body.append('<p class="brk">* * *</p>')
-        elif not ln.strip():
-            flush()
+        elif b[0] == "h2":
+            body.append("<h2>" + escape(b[1]) + "</h2>")
         else:
-            buf.append(ln)
-    if quote:
-        body.append('<blockquote class="epigraph">' + "".join(
-            "<p>" + inline(q) + "</p>" for q in quote if q) + "</blockquote>")
-    flush()
+            body.append('<blockquote class="epigraph">' + "".join("<p>" + inline(q) + "</p>" for q in b[1]) + "</blockquote>")
     xhtml = ('<?xml version="1.0" encoding="utf-8"?>\n'
-             '<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="en">'
+             f'<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="{lang}">'
              f"<head><title>{escape(title)}</title>"
              '<link rel="stylesheet" type="text/css" href="style.css"/></head><body>'
              f"<h1>{escape(title)}</h1>\n" + "\n".join(body) + "</body></html>")
@@ -102,7 +72,7 @@ def build(numbers, out_path, book_title, author):
         p = chapter_path(n)
         if not p.exists():
             sys.exit(f"missing chapter file: {p.name}")
-        t, x = md_to_xhtml(read(p), f"Chapter {n}")
+        t, x = md_to_xhtml(read(p), f"{chapter_word()} {n}", story_language())
         chapters.append((n, t, x))
 
     uid = "urn:uuid:" + str(uuid.uuid5(uuid.NAMESPACE_URL, f"anogen/{book_title}/{numbers[0]}-{numbers[-1]}"))
@@ -124,7 +94,7 @@ def build(numbers, out_path, book_title, author):
            '<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="bookid">'
            '<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">'
            f'<dc:identifier id="bookid">{uid}</dc:identifier><dc:title>{escape(book_title)}</dc:title>'
-           f'<dc:creator>{escape(author)}</dc:creator><dc:language>en</dc:language>'
+           f'<dc:creator>{escape(author)}</dc:creator><dc:language>{story_language()}</dc:language>'
            f'<meta property="dcterms:modified">{now}</meta></metadata>'
            f'<manifest>{"".join(manifest)}</manifest><spine toc="ncx">{"".join(spine)}</spine></package>')
     nav = ('<?xml version="1.0" encoding="utf-8"?>\n'

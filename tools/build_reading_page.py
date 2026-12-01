@@ -8,7 +8,7 @@ import argparse
 import html
 import re
 
-from common import ROOT, chapter_files, read, settings
+from common import ROOT, chapter_files, read, settings, story_language
 
 
 def main():
@@ -44,7 +44,7 @@ def main():
         toc.append('<li><a href="#c%d">%s</a></li>' % (n, html.escape(title)))
         parts.append('<section id="c%d"><h2>%s</h2>%s</section>' % (n, html.escape(title), "".join(out)))
     title = html.escape(settings().get("title", "Reading page"))
-    doc = ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
+    doc = ('<!DOCTYPE html><html lang="' + story_language() + '"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
            f"<title>{title} - Reading Page</title><style>body{{max-width:40rem;margin:0 auto;padding:1rem;font:18px/1.7 Georgia,serif;color:#222;background:#fbfaf6}}"
            "@media(prefers-color-scheme:dark){body{color:#ddd;background:#16161a}a{color:#9bc}}h2{margin-top:3rem;font-size:1.3rem}p{margin:.8em 0}"
            ".br{text-align:center;opacity:.6}blockquote{font-style:italic;opacity:.8;margin:1em 0;padding-left:1em;border-left:3px solid #8884}</style></head><body>"

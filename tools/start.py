@@ -45,6 +45,13 @@ def main():
     except Exception:
         pass
     print("hold:", "YES - write nothing; only the owner clears it (see AGENTS.md)" if hold else "no")
+    try:
+        from common import settings
+        owner = json.loads((REPO / "engine" / "owner.json").read_text(encoding="utf-8")).get("chat_language", "Indonesian")
+        st = settings()
+        print(f"language: story={st.get('story_language', 'en')} (heading word '{st.get('chapter_word', 'Chapter')}'), chat with owner={owner} | output formats: {st.get('output_formats', 'epub')}")
+    except Exception as e:
+        print("language: ? (", e, ")")
     for k in ("next_chapter", "writer_range", "reason"):
         if k in nx:
             print(f"{k}: {nx[k]}")

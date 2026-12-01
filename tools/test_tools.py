@@ -379,15 +379,15 @@ def novel_tests():
     check("novel: list with no novels is not an error", rc == 0, o)
     rc, o = nrun("status.py")
     check("novel: tools refuse to run with no active novel (clear message)", rc != 0 and "no active novel" in o, o)
-    rc, o = nrun("novel.py", "new", "alpha-saga", "--title", "Alpha Saga")
+    rc, o = nrun("novel.py", "new", "alpha-saga", "--title", "Alpha Saga", "--language", "en")
     check("novel: new creates folder from template and activates it", rc == 0 and (repo / "novels/alpha-saga/story/brief.md").exists()
           and (repo / "novels/active").read_text().strip() == "alpha-saga", o)
     check("novel: title written into brief", "title: Alpha Saga" in (repo / "novels/alpha-saga/story/brief.md").read_text())
-    rc, o = nrun("novel.py", "new", "alpha-saga", "--title", "again")
+    rc, o = nrun("novel.py", "new", "alpha-saga", "--title", "again", "--language", "en")
     check("novel: new refuses an existing slug", rc != 0, o)
-    rc, o = nrun("novel.py", "new", "Bad Slug", "--title", "x")
+    rc, o = nrun("novel.py", "new", "Bad Slug", "--title", "x", "--language", "en")
     check("novel: new refuses an invalid slug", rc != 0, o)
-    rc, o = nrun("novel.py", "new", "beta-tale", "--title", "Beta Tale")
+    rc, o = nrun("novel.py", "new", "beta-tale", "--title", "Beta Tale", "--language", "en")
     check("novel: second novel created", rc == 0 and (repo / "novels/beta-tale/ops/scores.csv").exists(), o)
     a_before = snap("alpha-saga")
     rc, o = nrun("inbox.py", "add", "idea for beta")
@@ -400,10 +400,10 @@ def novel_tests():
     check("novel: use refuses an unknown novel", rc != 0, o)
     rc, o = nrun("novel.py", "use", "alpha-saga")
     check("novel: use switches the active novel", rc == 0 and (repo / "novels/active").read_text().strip() == "alpha-saga", o)
-    rc, o = nrun("novel.py", "new", "gamma", "--title", "Gamma", "--style-from", "missing")
+    rc, o = nrun("novel.py", "new", "gamma", "--title", "Gamma", "--language", "en", "--style-from", "missing")
     check("novel: --style-from an unknown novel is refused and creates nothing", rc != 0 and not (repo / "novels/gamma").exists(), o)
     (repo / "novels/alpha-saga/story/style/profile.md").write_text("# custom style\n")
-    rc, o = nrun("novel.py", "new", "delta", "--title", "Delta", "--style-from", "alpha-saga")
+    rc, o = nrun("novel.py", "new", "delta", "--title", "Delta", "--language", "en", "--style-from", "alpha-saga")
     check("novel: --style-from copies the profile", rc == 0 and (repo / "novels/delta/story/style/profile.md").read_text() == "# custom style\n", o)
     G = {"ANOGEN_LOCK_SCOPE": "global"}
     rc, o = nrun("lock.py", "acquire", "write", "--owner", "w", novel="alpha-saga", extra_env=G)
@@ -445,6 +445,76 @@ def novel_tests():
     shutil.rmtree(repo, ignore_errors=True)
 
 
+def language_export_tests():
+    """Story language and output formats are per-novel settings (owner order 2026-12-01)."""
+    repo = Path(tempfile.mkdtemp(prefix="anogen-lang-"))
+    for d in ("tools", "engine", "templates", "roles"):
+        shutil.copytree(TOOLS.parent / d, repo / d, ignore=shutil.ignore_patterns("__pycache__"))
+    (repo / "novels").mkdir()
+    env = {k: v for k, v in os.environ.items() if k not in ("ANOGEN_ROOT", "ANOGEN_NOVEL", "ANOGEN_LOCK_SCOPE")}
+
+    def go(*a):
+        r = subprocess.run([PY, *a], capture_output=True, text=True, cwd=repo, env=env)
+        return r.returncode, r.stdout + r.stderr
+    try:
+        subprocess.run(["git", "init", "-q"], cwd=repo)
+        c, o = go("tools/novel.py", "new", "nopex", "--title", "X", "--language", "ja")
+        check("language: a non-Latin story language is refused, not passed silently", c != 0 and "not supported" in o, o)
+        c, o = go("tools/novel.py", "new", "nolang", "--title", "X")
+        check("language: a new novel must state its story language (no silent default)", c != 0, o)
+        c, o = go("tools/novel.py", "new", "idn", "--title", "Kisah Uji", "--language", "id", "--formats", "txt,md,html,rtf,docx,epub")
+        brief = (repo / "novels/idn/story/brief.md").read_text(encoding="utf-8")
+        check("language: new novel records language, heading word and formats", c == 0 and "story_language: id" in brief and "chapter_word: Bab" in brief and "output_formats: txt,md,html,rtf,docx,epub" in brief, o + brief[:300])
+        c, o = go("tools/novel.py", "set", "output_formats", "pdf,xyz", "--novel", "idn")
+        check("language: unknown output format is refused", c != 0 and "unknown output format" in o, o)
+        c, o = go("tools/novel.py", "set", "output_formats", "docx,txt", "--novel", "idn")
+        check("language: set output_formats rewrites the setting in place", c == 0 and "output_formats: docx,txt" in (repo / "novels/idn/story/brief.md").read_text(encoding="utf-8"), o)
+        c, o = go("tools/novel.py", "set", "output_formats", "txt,md,html,rtf,docx,epub", "--novel", "idn")
+        nov = repo / "novels/idn"
+        ch1 = "# Bab 1: Pintu Besi\n\nMara tiba di gerbang. *Dingin* sekali, katanya. **[Mara]** menatap \u00c9mile \u2014 \u201cKau datang?\u201d\n\n* * *\n\nBen menjawab pelan: \u201cYa, na\u00efve sekali.\u201d\n"
+        ch2 = "# Bab 2: Lorong\n\n> Epigraf satu\n\nCerita berlanjut di lorong.\n"
+        (nov / "chapters/chapter-001.md").write_text(ch1, encoding="utf-8")
+        (nov / "chapters/chapter-002.md").write_text(ch2, encoding="utf-8")
+        c, o = go("tools/check_chapter.py", "novels/idn/chapters/chapter-001.md", "--novel", "idn")
+        check("language: heading with the novel's own chapter word passes; English-only checks are skipped", "first line must be" not in o and "English-only checks" in o, o)
+        (nov / "chapters/chapter-003.md").write_text("# Chapter 3: Wrong Word\n\nx\n", encoding="utf-8")
+        c, o = go("tools/check_chapter.py", "novels/idn/chapters/chapter-003.md", "--novel", "idn")
+        check("language: the English heading word is wrong for a novel that chose Bab", "first line must be '# Bab N: Title'" in o, o)
+        (nov / "chapters/chapter-003.md").unlink()
+        go("tools/engine_state.py", "arc-plan", "1", "--start", "1", "--end", "2", "--name", "Awal", "--max", "50", "--novel", "idn")
+        c, o = go("tools/export.py", "--arc", "1", "--novel", "idn")
+        check("export: an arc that is not complete is not built (E9 gate)", c == 2 and "GATE" in o, o)
+        c, o = go("tools/export.py", "--arc", "1", "--force", "--novel", "idn")
+        check("export: every ordered format builds and re-opens", c == 0 and o.count("OK:") == 6, o)
+        out = nov / "out"
+        txt = (out / "arc-1.txt").read_text(encoding="utf-8")
+        check("export: txt keeps accented text and scene break", "\u00c9mile" in txt and "* * *" in txt and "BAB 2: LORONG" in txt, txt)
+        check("export: md keeps emphasis", "*Dingin*" in (out / "arc-1.md").read_text(encoding="utf-8"))
+        check("export: html has the story language", 'lang="id"' in (out / "arc-1.html").read_text(encoding="utf-8"))
+        rtf = (out / "arc-1.rtf").read_bytes()
+        check("export: rtf is ASCII with unicode escapes", rtf.startswith(b"{\\rtf") and b"\\u201" in rtf or b"\\u8220" in rtf, str(rtf[:200]))
+        epub_x = zipfile.ZipFile(out / "arc-1.epub").read("OEBPS/package.opf").decode("utf-8") if "OEBPS/package.opf" in zipfile.ZipFile(out / "arc-1.epub").namelist() else " ".join(zipfile.ZipFile(out / "arc-1.epub").read(n).decode("utf-8", "ignore") for n in zipfile.ZipFile(out / "arc-1.epub").namelist() if n.endswith(".opf"))
+        check("export: epub language follows the story language", "<dc:language>id</dc:language>" in epub_x, epub_x[:200])
+        try:
+            import docx as _docx
+            paras = [p.text for p in _docx.Document(str(out / "arc-1.docx")).paragraphs]
+            check("export: docx opens in python-docx with the chapter text", any("Mara tiba" in p for p in paras) and "Bab 2: Lorong" in paras, str(paras[:6]))
+        except ImportError:
+            print("SKIP export: python-docx not installed; docx checked by zip and XML parse only")
+        if shutil.which("soffice") or shutil.which("libreoffice"):
+            c, o = go("tools/export.py", "--arc", "1", "--force", "--formats", "pdf,doc,odt", "--novel", "idn")
+            check("export: pdf, doc and odt build through LibreOffice", c == 0 and o.count("OK:") == 3, o)
+            if shutil.which("pdftotext"):
+                pt = subprocess.run(["pdftotext", str(out / "arc-1.pdf"), "-"], capture_output=True, text=True).stdout
+                check("export: pdf text matches the chapter", "Mara tiba di gerbang" in pt and "Bab 2: Lorong" in pt, pt[:200])
+        else:
+            print("SKIP export: LibreOffice not installed; pdf, doc, odt not tested")
+        c, o = go("tools/novel.py", "chat-language", "English")
+        check("language: owner chat language is a factory-level setting", c == 0 and "English" in (repo / "engine/owner.json").read_text(encoding="utf-8"), o)
+    finally:
+        shutil.rmtree(repo, ignore_errors=True)
+
+
 def factory_flow_tests():
     """The main product line in a temp factory with a brand-new novel: draft -> gate.py -> bk.py -> committed (owner order 2026-12-01)."""
     repo = Path(tempfile.mkdtemp(prefix="anogen-flow-"))
@@ -460,7 +530,7 @@ def factory_flow_tests():
         subprocess.run(["git", "init", "-q"], cwd=repo)
         subprocess.run(["git", "config", "user.email", "t@t.t"], cwd=repo)
         subprocess.run(["git", "config", "user.name", "t"], cwd=repo)
-        go("tools/novel.py", "new", "gamma", "--title", "Gamma Tale")
+        go("tools/novel.py", "new", "gamma", "--title", "Gamma Tale", "--language", "en")
         nov = repo / "novels/gamma"
         names = ["Mara", "Ben", "Anna"]
         rng = random.Random(3)
@@ -964,6 +1034,7 @@ def main():
     phase_b_tests()
     novel_tests()
     factory_flow_tests()
+    language_export_tests()
     canon_tests()
     policy_tests()
     policy_adversarial_tests()

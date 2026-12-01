@@ -8,7 +8,7 @@ import re
 import sys
 from pathlib import Path
 
-from common import (STORY, TOOLS, body_text, canon_tokens, chapter_files, clean_body, heading_issue,
+from common import (story_language, STORY, TOOLS, body_text, canon_tokens, chapter_files, clean_body, heading_issue,
                      novel_cfg, read, sentences, setting_int, settings, words)
 
 STOP = set("""a an the and or but if then so of to in on at by for with from as is are was were be been being
@@ -238,8 +238,11 @@ def main():
     if hi_:
         issues.append(hi_)
 
+    EN = story_language() == "en"   # English-specific checks run only for English; the others are language-neutral
+    if not EN:
+        notes.append(f"story language '{story_language()}': English-only checks (banned phrases, syntax, AI-tell, reading level, plain reading, battle craft) are skipped; the novel's style pack carries them")
     low = body.lower()
-    for phrase, mx in load_banned():
+    for phrase, mx in (load_banned() if EN else []):
         c = len(re.findall(r"\b" + re.escape(phrase) + r"\b", low))
         if c > mx:
             issues.append(f"banned phrase '{phrase}' x{c}" + (f" (max {mx})" if mx else ""))
@@ -321,7 +324,7 @@ def main():
             notes.append("rhythm is too even: add fragments and very short sentences")
     contrast = len(re.findall(r"\b(?:wasn't|weren't|isn't|aren't|not)\b[^.!?\n]{0,50}\b(?:but|just)\b", body, re.I)) \
         + len(re.findall(r"(?:wasn't|weren't|isn't|didn't)[^.!?\n]{0,40}[.!?]\s+It (?:was|is)\b", body, re.I))
-    if contrast > 3:
+    if EN and contrast > 3:
         issues.append(f"'not X but Y' contrast pattern x{contrast} (AI tell)")
     starts = {}
     for x in sentences(body):
@@ -333,13 +336,14 @@ def main():
         if c / len(sl) > 0.30 and c > 8:
             notes.append(f"WARNING {c} sentences start with '{top}' ({c / len(sl):.0%}): vary openers by hand, never with a script")
     triples = len(re.findall(r"\b\w+, \w+(?: \w+)?, and \w+", body))
-    if triples > 6:
+    if EN and triples > 6:
         issues.append(f"rule-of-three lists x{triples}: cut most of them")
 
-    issues += syntax_check(body, wc)
-    bw, be = battle_check(int(mm.group(1)) if mm else None, body)
-    pw, pe = plain_check(int(mm.group(1)) if mm else None, body)
-    aw, ae = audience_check(int(mm.group(1)) if mm else None, body)
+    if EN:
+        issues += syntax_check(body, wc)
+    bw, be = battle_check(int(mm.group(1)) if mm else None, body) if EN else ([], [])
+    pw, pe = plain_check(int(mm.group(1)) if mm else None, body) if EN else ([], [])
+    aw, ae = audience_check(int(mm.group(1)) if mm else None, body) if EN else ([], [])
     notes += ["WARNING " + x for x in bw + pw + aw]
     issues += be + pe + ae
     print(f"Words: {wc} (target {lo}-{hi})")

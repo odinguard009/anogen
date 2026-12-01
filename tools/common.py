@@ -57,7 +57,15 @@ DEFAULTS = {
     "arc_max": "60",
     "novel_min_chapters": "600",
     "novel_max_chapters": "1000",
+    "story_language": "en",       # language the chapters are written in (owner's choice per novel; Latin-script codes only, see LATIN_LANGS)
+    "chapter_word": "Chapter",    # the word in the chapter heading: "# Chapter 1: Title" (for example "Bab" for Indonesian)
+    "output_formats": "epub",     # what the novel orders as output: epub, txt, md, html, rtf, docx, odt, doc, pdf
 }
+# Languages whose script this engine can count words in (Latin letters). Others are refused, not passed silently.
+LATIN_LANGS = {"en": "English", "id": "Indonesian", "ms": "Malay", "es": "Spanish", "fr": "French", "de": "German",
+               "it": "Italian", "pt": "Portuguese", "nl": "Dutch", "tr": "Turkish", "pl": "Polish", "sv": "Swedish",
+               "da": "Danish", "no": "Norwegian", "fi": "Finnish", "cs": "Czech", "ro": "Romanian", "tl": "Filipino"}
+OUTPUT_FORMATS = ("epub", "txt", "md", "html", "rtf", "docx", "odt", "doc", "pdf")
 
 _CH_RE = re.compile(r"^chapter-(\d+)\.md$")
 WORD_RE = re.compile(r"[A-Za-z0-9À-ɏ]+(?:['’\-][A-Za-z0-9À-ɏ]+)*")
@@ -170,17 +178,27 @@ def next_chapter_number():
     return n
 
 
-HEADING_RE = re.compile(r"^#\s+Chapter\s+(\d+):\s+\S.*$")
+def story_language():
+    return settings().get("story_language", "en").strip().lower()
+
+
+def chapter_word():
+    return settings().get("chapter_word", "Chapter").strip() or "Chapter"
+
+
+def heading_re():
+    return re.compile(r"^#\s+" + re.escape(chapter_word()) + r"\s+(\d+):\s+\S.*$")
 
 
 def heading_issue(text, n=None):
     """'' if the first non-empty line is `# Chapter N: Title` (N = n when given), else the reason (owner order 2026-11-25)."""
     first = next((ln.strip() for ln in text.splitlines() if ln.strip()), "")
-    m = HEADING_RE.match(first)
+    m = heading_re().match(first)
+    cw = chapter_word()
     if not m:
-        return "first line must be '# Chapter N: Title' (example: # Chapter 1: Forty Minutes of Grass)"
+        return f"first line must be '# {cw} N: Title' (example: # {cw} 1: Forty Minutes of Grass)"
     if n is not None and int(m.group(1)) != n:
-        return f"heading says Chapter {m.group(1)} but the file is chapter {n}"
+        return f"heading says {cw} {m.group(1)} but the file is chapter {n}"
     return ""
 
 

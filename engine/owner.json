@@ -1,0 +1,4 @@
+{
+ "_about": "Language the AI uses when talking to the owner (factory level, one value for every novel). Change: python3 tools/novel.py chat-language NAME",
+ "chat_language": "Indonesian"
+}

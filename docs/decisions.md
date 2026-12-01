@@ -23,3 +23,11 @@ A change to tools/, engine/, roles/, templates/ or AGENTS.md is logged here; a c
 
 ## 2026-12-01 lowercase names (owner order)
 - Every file and folder name is lowercase (readme.md, novel.md, index.md, engine/writer-guide.md, engine/craft-skills.md, docs/story_memory_engine.md, novels/active). Exceptions: AGENTS.md and CLAUDE.md, because AI tools look for exactly those names. Enforced by setting_audit name_case(). Style locks re-hashed.
+
+## 2026-12-01 language and output formats are per-novel settings (owner order)
+- Owner order: Indonesian input / English output must not be permanent; output formats beyond EPUB (pdf, docx, doc, txt and other text formats) follow the owner's choice.
+- brief.md Machine settings gain `story_language`, `chapter_word`, `output_formats` (set with `novel.py set`; `novel.py new` now REQUIRES `--language`, no silent default; the first novel is set explicitly to `en`/`Chapter`). Chat language is factory level: `engine/owner.json`, `novel.py chat-language`.
+- Supported story languages: Latin-script only (common.LATIN_LANGS); other scripts are refused until a tool counts them.
+- check_chapter.py (hash-locked, edited on the owner's order): English-only checks run only for `en`; output for English chapters is byte-identical (10 archived chapters compared before/after). engine/writer-guide.md notes that it is written for English. Style locks re-hashed.
+- New tools: chapter_model.py (one markdown parser for every format; build_epub.py now renders from it), export.py (txt, md, html, rtf, docx stdlib; odt, doc, pdf via LibreOffice, pdf fallback reportlab + DejaVu), release_epub.py uploads every ordered format. A non-English novel gets fewer automatic checks.
+- Plan note: the Machine settings block of brief.md (language, formats, limits) moves to the CONFIG file (modules.json) in phase F1 of docs/plan-standard-files.md.

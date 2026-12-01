@@ -1,6 +1,6 @@
 # Writer guide: how any AI writes a chapter (one page, vendor-neutral)
 
-For ANY AI (Claude, GPT, Gemini, DeepSeek, Haiku, small or large). Read this page first, then `story/style/style-pack.md` (the locked style source). If a file disagrees with the style pack, the style pack wins. The owner is Indonesian and not a coder; chat to him in short Indonesian. The story itself is in English.
+For ANY AI (Claude, GPT, Gemini, DeepSeek, Haiku, small or large). Read this page first, then `story/style/style-pack.md` (the locked style source). If a file disagrees with the style pack, the style pack wins. The owner is not a coder; chat to him in his chat language (engine/owner.json), short. The story is written in the novel's story language (brief.md `story_language`); this guide is written for English, and for another language you apply the same craft principles in that language (the English word lists and checks do not apply).
 
 ## What the owner wants
 A story that is **very easy and fast to read** (A1-A2 English; B1 is already too hard), with the pace of a popular web novel: short paragraphs, clear reactions, no puzzles. Exciting plot, simple language.

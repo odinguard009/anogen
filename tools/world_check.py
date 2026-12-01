@@ -11,7 +11,7 @@ import json
 import re
 import sys
 
-from common import STORY, chapter_files, read
+from common import STORY, chapter_files, chapter_word, read
 
 LOCK = STORY / "world-lock.json"
 
@@ -63,7 +63,7 @@ def check(lo=None, hi=None):
         if found:
             top = ", ".join(f"{k} x{v}" for k, v in sorted(found.items(), key=lambda kv: -kv[1])[:6])
             out.append((lvl, f"ch {n}", f"world lock: forbidden or retired words: {top}"))
-        tm = re.match(r"#\s*Chapter\s+\d+:\s*(.+)", first)
+        tm = re.match(r"#\s*" + re.escape(chapter_word()) + r"\s+\d+:\s*(.+)", first)
         if tm and tcfg:
             title = tm.group(1).strip()
             words = title.split()

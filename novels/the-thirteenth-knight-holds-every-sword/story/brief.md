@@ -5,6 +5,9 @@
 ## Machine settings
 title: The Thirteenth Knight Holds Every Sword
 author: Anogen
+story_language: en
+chapter_word: Chapter
+output_formats: epub
 chapter_words_min: 2000
 chapter_words_max: 2500
 context_pack_max_chars: 90000

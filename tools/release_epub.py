@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Publish the cumulative arc EPUB as a downloadable GitHub Release asset.
+"""Publish the cumulative arc files (every format the novel ordered) as downloadable GitHub Release assets.
 
 Usage: release_epub.py K
-Requires: gh CLI authenticated, build_epub.py --arc K already run.
+Requires: gh CLI authenticated, export.py --arc K already run (build_epub.py alone makes only the EPUB).
 """
 import os
 import subprocess
@@ -30,21 +30,24 @@ def main():
     folder = Path(os.path.expanduser(conf.get("output_dir", "").strip()))
     if not folder:
         sys.exit("brief.md output_dir is empty")
-    epub = folder / f"arc-{k}.epub"
-    if not epub.exists():
-        sys.exit(f"missing EPUB: {epub}")
+    ordered = [x.strip() for x in conf.get("output_formats", "epub").split(",") if x.strip()]
+    files = [folder / f"arc-{k}.{x}" for x in ordered]
+    missing = [str(f) for f in files if not f.exists()]
+    if missing:
+        sys.exit("missing output file(s), run export.py first: " + ", ".join(missing))
     tag = f"arc-{k}"
     title = f"{conf.get('title', 'Novel')} - {arc.get('name') or f'Arc {k}'}"
-    notes = (f"Cumulative EPUB, chapters 1-{arc['end']} (Arc {k}: "
+    notes = (f"Cumulative {', '.join(ordered)}, chapters 1-{arc['end']} (Arc {k}: "
              f"{arc.get('name') or k}). Includes all earlier arcs.")
     view = run(["gh", "release", "view", tag], check=False)
     if view.returncode == 0:
-        run(["gh", "release", "upload", tag, str(epub), "--clobber"])
+        run(["gh", "release", "upload", tag, *map(str, files), "--clobber"])
     else:
-        run(["gh", "release", "create", tag, str(epub), "--title", title, "--notes", notes])
+        run(["gh", "release", "create", tag, *map(str, files), "--title", title, "--notes", notes])
     url = run(["gh", "release", "view", tag, "--json", "url", "--jq", ".url"]).stdout.strip()
     print(f"RELEASED {tag}: {url}")
-    print(f"ASSET: {epub}")
+    for f in files:
+        print(f"ASSET: {f}")
 
 
 if __name__ == "__main__":

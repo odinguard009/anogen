@@ -382,3 +382,9 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 
 ## 2026-12-01 Owner approved all proposals (P1-P17)
 - Owner: "saya setujui semua proposal, atur saja agar cerita berkualitas". P1-P17 are canon. Quality choice made for the last open romance windows: ch 424 now carries the three pairs as spoken memory at the Vault door (Eden answers who he is without his friends), so the last window names every pair without putting absent people in the scene. romance_check: 6 findings left, all plan milestones that read written chapter text (only ch 1 exists).
+
+## 2026-12-01 Nations in 1980 logic (owner's third setting order)
+- bible/world.md: new subsection "The world in 1980 logic" (pattern, the fixed Assembly count, 14 nation entries with a plot rule each, logic checks). Verandel untouched.
+- Plot hole found and fixed: Assembly votes of 14-9, 14-10 and 9-24 were impossible (13 voting nations). Ch 301, 341 and 349 now use counts out of 13.
+- Ch 290 "the shore is ash" changed to "burnt black" (the word ash is reserved for the Ashen Crowns).
+- Checked: the Sandneck bargain (arc 6), the Volkhovar embargo (arc 7), the Isthmus Company (arcs 8, 11), Orduhan cavalry (arc 14) fit the new pattern. Not verified: arcs 10-18 lines were scanned by nation name only, not read in full.

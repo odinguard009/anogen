@@ -29,3 +29,7 @@ P12. THE UNBIND CHAPTERS (new 2026-12-01). Your order pins the Unbind of 13 main
 - Plot edits made for this order (all small): ch 94 (the cabinet drafts, the king signs), ch 160 (the Commissioner attends as head of the police), ch 301 (the king's order to the Marshal is a direct order, not through the Defence Minister), ch 306 (the Prime Minister cannot open the harbours; only the king's writ can).
 
 ## OWNER APPROVAL (2026-12-01): "saya setujui semua proposal" - P1-P17 are approved. They are canon now; no veto is pending. Any later change needs a new owner order.
+
+## NEW ORDER 2026-12-01 (third): culture and politics of the nations follow the 1980 world. APPLIED by the assistant; the owner may veto
+- P18. Every nation except Verandel (already set) now has a 1980-pattern entry in bible/world.md ("The world in 1980 logic"): money, blocs, daily life, and a plot rule. Government forms are unchanged. Mana is treated as the world's oil (price shocks, embargoes, well grabs). Volkhovar leads a command-economy bloc and Norhaven a market bloc; Verandel, Qianlu, Saravant, Skarnheim and the Aurelis See are outside both and courted by both.
+- P19. THE ASSEMBLY COUNT. The old outline had votes of 14-9, 14-10 and 9-24, which cannot happen: only 13 nations hold a Crown Well, one vote each, Tawanqar is a non-voting observer. Fixed to ch 301 "eight to five", ch 341 "seven to six", ch 349 "four for, nine against". Any vote in the story is a count out of 13.

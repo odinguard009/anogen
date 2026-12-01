@@ -97,7 +97,7 @@ Mana rises from the planet's deep core through veins of rock and pools in wells.
 #### 2. AURA: the body field
 Analogy: aura is the heat-shimmer over a summer road, but it pushes back.
 A trained core leaks mana outward as a thin field one hand deep around the body. The knight "raises" it with one deep breath and a tightening of the chest, and "drops" it by breathing out slowly. Raised, it does five plain things:
-1. Turns aside small fast things: bullets, sling stones, thrown knives. They slide off like rain off oiled cloth.
+1. Turns aside small fast things: bullets, sling stones, thrown knives. They slide off the coat, and the coat takes no harm.
 2. Dulls blades: an untrained person's sword cuts the coat, then stops like it hit a wet sack. A trained knight pushes their own aura into their blade and cuts through.
 3. Makes the body strong and quick: longer jumps, harder blows, falls that do not break bones.
 4. Holds back panic, fear-magic and the Hush's cold.
@@ -187,7 +187,7 @@ Who wins is never settled by this list. A small tank used well beats a big tank 
 | Ten Pillars | Door summons | each has own aura, skills and voice | drain per minute; big shadow for big summons; never kill humans |
 | Witness (Lysette) | Tenet | replays a place's last minutes as ghost-light | still place, time; headache at half a minute, nosebleed at five |
 | Dawnbreak (Rowan) | Tenet | gold light that burns Hushborn and throws hard shadows | drains warmth; makes him easy to see |
-| Trail (Felix) | Tenet | he hears and feels the path people walked, like old footsteps; no glow | needs quiet; crowds blur it |
+| Trail (Felix) | Tenet | he hears and feels the path people walked; no glow | needs quiet; crowds blur it |
 | Verdict (Valerius) | Tenet | a spoken ruling becomes a pale wall of force | one breath per ruling; can be baited into ruling too much |
 | Mischief (Seraphine) | Tenet | small illusions; swaps places with someone within about ten steps | small tank; fails in honest light |
 | Stitch (Okoru) | Tenet | binds wounds, ropes and enemy limbs with threads of force | needs touch or a rope; one arm |
@@ -256,7 +256,7 @@ The registry cannot read beings it did not birth. Eden sees the Pillars' roles o
 | Person | Attack | Look and body | Effect | Limit or cost | First shown |
 |---|---|---|---|---|---|
 | Eden | [Shield Catch] (technique) | black lance opens into the tall shield mid-thrust | traps the blade on the iron ring | only against a blade | ch 5 |
-| Eden | [Shadow Swing] (technique) | pivot on the front foot like a door | the charge passes; lance butt to a joint | needs the enemy to commit | ch 16 |
+| Eden | [Shadow Swing] (technique) | pivot on the front foot | the charge passes; lance butt to a joint | needs the enemy to commit | ch 16 |
 | Eden | [Cold Gust] (technique) | lance through a narrow gap in a guard | stops a point at the throat | one exact opening | ch 22 |
 | Eden | [Lintel] (signature 1) | tall shield flat overhead, Inead drawn under it in one motion | ends the fight in one cut | must take the blow on the shield first | ch 25 |
 | Eden | [Seam Cut] (signature 2) | Inead follows the seam its light shows | splits grafts, joints, illusions | needs light and a seam | ch 49 |
@@ -305,7 +305,7 @@ What it is: for a few minutes, a person's Tenet may break the ONE limit it norma
 
 **Look and aura of techniques and Unbind (owner order 2026-11-29).** Every armor, weapon, spirit beast, technique, ability and Unbind must look cool and carry AURA: a visible presence that others can see or feel. Aura is a faint light, a shimmer in the air, a hum, a cold pressure, a shadow that bends, a line of gold. Show the aura once at first use (1-2 plain sentences, what the eye sees and what the body feels) and keep a short sign of it every time after. Use simple English words: bright, dark, cold, gold line, flash, hum. Never cute, never clumsy. Eden's gear comes first: sharp, quiet, deadly, and beautiful in its black and gold. For Unbind: the bells, the cold, the stopped dust and the shimmer of the aura are the look; show them in plain words at the first Unbind on the page. for every main character (owner order 2026-11-29)
 The plain word for the state is **Form**. This is our own name for the "domain / bankai" slot; never use those words on the page. Every main character gets development through this ladder:
-- **Seed**: a small object or body reaction before the power is understood (a bell rings once, a lamp flickers backward, grass revives). No name spoken, no bells from the heart of it.
+- **Seed**: a small object or body reaction before the power is understood (a bell rings once, a lamp flickers backward, grass revives). No name spoken, no bells ring from it.
 - **Warrant**: the Tenet's one limit slips for ONE heartbeat. No middle name spoken, no full ring of bells, one small thing paid. The character does not yet know what happened.
 - **Full Form**: the middle name is said aloud as a vow, bells ring, the limit breaks for one to five minutes, then the Tenet is hollow for one to three days. Label **[Unbind: Form name]**.
 Arc 1 gives Seeds and Warrants to the whole circle; Full Forms stay on their canon dates below. A Warrant never heals death, never undo the past, and never replaces the later Full Form.
@@ -377,8 +377,8 @@ At age 10 Liora's Valkyrie art Keeping sealed his Gate, his Door and his memory 
 - Almost everyone has a middle name. Many never speak it. It is the most sacred part of a person.
 - Public reading (what people believe until the reveal ladder allows more): a middle name is a family custom and a vow.
 - Hidden truth (reveal_guard entry middle_name_planet, explicit only from chapter 300): a middle name is the thread that links a person to the planet's mind (Aiwa). Through it a person gets one unique power from the planet. That is why the Unbind is a middle name spoken aloud, and why a relic answers a middle name.
-- Veils cannot speak a victim's middle name, even when they are told it. The planet's gift is out of their reach. This is why a Veil wears a face and a voice but never the name (creatures.md, Veil tells).
-- Hints, in order: ch 49 (Harrow shouts his own middle name, and the Veil-like fear that follows), ch 120 (the Duke refuses to say a name at the table), ch 200 (Lysette says the full name to Eden; he feels nothing that he can name). Explicit explanation: ch 300 at the earliest.
+- Veils cannot speak anyone's middle name, even when they are told it (owner order 2026-12-01). The planet's gift is out of their reach. This is why a Veil wears a face and a voice but never the name (creatures.md, Veil tells).
+- Hints, in order: ch 49 (Felix's middle name Perrin is spoken to a relic at the loan, and the planet answers only the owner), ch 120 (the Duke refuses to say a name at the table), ch 200 (Lysette says the full name to Eden; he feels nothing that he can name). Explicit explanation: ch 300 at the earliest. Veils and grafted men cannot speak anyone's middle name; Harrow in ch 49 has no name-power.
 - Rule for the page: nobody states the planet link before ch 300. A character may say "the middle name is sacred" at any time.
 
 ##### 15f. The Sleeping Legions (the "Void Host" the world fears)
@@ -390,7 +390,7 @@ Owner order 2026-12-01: the Emperor Melchsee is the lord above the Pillars. Each
 - To call a relic, Eden must have met it in the dream Vault and learned its name. Relics have wills. The Dragon opens the gate.
 - Lending: to a person whose middle name he knows, if the relic consents. Ends when he lets go or the borrower betrays the relic's ideal (it returns and burns them). Each loan is a steady drain.
 - Cost: core drain per second held; fever and nosebleeds when overdrawn.
-- Inead, the Honest Blade (daily relic): hand-and-a-half sword of gold light made solid, plain grey grip. It shines like a low sun and rings softly when drawn (owner order 2026-11-25: the loud opposite of his dull black armor), so he draws it only for the last stroke. It makes light honest. Illusions fail, Veils show grey form, mana constructs and Grey Grafts split at their seams. Cheap to hold (it chose him). Public assumes a Tenet-made weapon.
+- Inead, the Honest Blade (daily relic): hand-and-a-half sword of gold light made solid, plain grey grip. It shines bright gold and rings softly when drawn (owner order 2026-11-25: the loud opposite of his dull black armor), so he draws it only for the last stroke. It shows what is real in light. Illusions fail, Veils show grey form, mana constructs and Grey Grafts split at their seams. Cheap to hold (it chose him). Public assumes a Tenet-made weapon.
 - Ladder: start, Inead + 6 minor relics. First loan ch 47 (Thessa, round shield, to Felix; law: it always returns to its bearer's arm, which saves Felix at sea, ch 397). Ch 120: twelve relics. Ch 176: seal breaks, 100 relics. Ch 260-330: Inead refuses him after he kills without confirmation. Ch 280: Armory of a Thousand Names (mass loans). Vault floors (ten, one per Sovereign's seal): 1-3 by ch 200, 4-6 ch 420-445, 7-9 by ch 560, 10 ch 590 (see bible/creatures.md).
 
 ##### 15h. The Dragon Sepiroth
@@ -462,8 +462,8 @@ Eden's cover: he acts "good, tired, unambitious". He wins the way a Year 5 rank 
 - He never fights with both at full extension. One frames (the lintel), the other lights (the lamp).
 
 ##### Stance and footwork
-- Swallow Stance: side-on, weight on the back foot, lance angled like a half-open door. He looks bored.
-- Half-pace steps only. He pivots on the lead foot like a door on a hinge, so attacks pass the space he was in.
+- Swallow Stance: side-on, weight on the back foot, lance held at an angle. He looks bored.
+- Half-pace steps only. He pivots on the lead foot, so attacks pass the space he was in.
 - He lets the opponent come. He rarely takes the first step.
 
 ##### Rhythm: Close, Open, Light
@@ -478,7 +478,7 @@ Slow blink before he finishes. One tap on the ring at the lance end when he deci
 ##### The forms (named; debut chapters)
 1. Shield Catch: the tall shield catches a blade and locks it against the raised ring (5).
 2. Shadow Swing: pivot past a charge; lance butt to a joint (16).
-3. Cold Gust: lance through the narrow gap in a guard, like wind through a door (22).
+3. Cold Gust: lance through the narrow gap in a guard (22).
 4. Lintel: shield overhead, Inead under it, one motion (25).
 5. Seam Cut: Inead follows the seam its light reveals (armor joints, grafts, illusions) (49).
 6. Shadow Lock: lance planted; the line holds against a charge (66).
@@ -502,7 +502,7 @@ Slow blink before he finishes. One tap on the ring at the lance end when he deci
 - VI Sefa, the Cartographer of Doors (240): links shadows across distance with a folding chain-compass; chatty scholar.
 - V Lysandre, the Mender (300): hooked staff; heals wounds and the Frost; soft-spoken; lectures Eden about sleep.
 - IV Kaedros, the Siegebreaker (350): war hammer; loud battle-joy; adores walls because he can break them.
-- III Ombrevar, Warden of the Deep Ranks (380): general; terse; moves a legion like a hand.
+- III Ombrevar, Warden of the Deep Ranks (380): general; terse; moves a legion with small hand signs.
 - II Oriane, the Herald (410): banner-spear; strategist; sardonic noblewoman; first to guess who Eden is.
 - I Nihl, the First (foe 390, ally 515): fights in Eden's own style, mirrored and darker; strongest of the ten.
 

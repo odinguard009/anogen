@@ -804,7 +804,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 - [Trail] = Felix sees the path anything has taken.
 - [Stitch] = Okoru binds wounds and limbs with threads.
 - [Injunction] = Valerius's sword drags a line that becomes a wall.
-- [Shadow Swing] = Eden's pivot on the front foot like a door.
+- [Shadow Swing] = Eden's pivot on the front foot.
 - [Lintel] = shield flat overhead, Inead drawn under it in one cut.
 - [Seam Cut] = Inead follows a seam its light shows.
 - [Switcheroo] = Seraphine swaps her place with a target.

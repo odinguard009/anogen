@@ -98,7 +98,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 ### Ishani of Saravant
 - **Class and job.** Registered: Summoner (arcane). True reading: Niveth's host (Sleepwalker). (systems.md)
 - **Armor.** **[Violet Lull]** (proposed): light purple robe covering the whole body, applied at once with a hum from the stone at her collar.
-- **Weapons.** No blade. **[Veth]**: a purple stone with a mark like an open eye on a silver chain, worn inside her collar (holds a summoning circle steady). A silver stylus she draws with.
+- **Weapons.** No blade. **[Veth]**: a purple stone with a mark shaped like an eye on a silver chain, worn inside her collar (holds a summoning circle steady). A silver stylus she draws with.
 - **Tenet.** Niveth (dreams): she puts people to sleep within sight and reshapes dreams. Limit: she cannot sleep herself.
 - **Skills.** Lullaby Line (a row of soldiers asleep standing; limit: sight-line only). Paper Door (a door drawn in a dream that opens for real; limit: needs the sleeper's dream). Duck Storm (comic).
 - **Signature.** **[Paper Door]**.
@@ -155,9 +155,9 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 ### Duke Aldous Argentine
 - **Class and job.** Registered: Knight; Warrior (heavy plate red and iron, greataxe; the Royal Guard's hereditary master).
 - **Armor.** **[Sevar]** (canon: the Duke's armor, characters.md): silver plate with lake-blue enamel and feather veins, covers the whole body; the bear head on its chest carries [Grisk]'s layer.
-- **Weapons.** **[Garr]**: an axe head with one round dent like a coin, the dent always facing him. Hangs on a hook in his study.
+- **Weapons.** **[Garr]**: an axe head with one round dent the size of a coin, the dent always facing him. Hangs on a hook in his study.
 - **Sevar** is the Duke's armor (characters.md, creatures.md). Settled 2026-12-01.
-- **Tenet.** None on record. Sevar's silver is the power he uses in a fight (kind of Sevar to be confirmed; see Weapons).
+- **Tenet.** None on record. Sevar's silver is the power he uses in a fight (Sevar is his armor; see Armor).
 - **Skills.** Warrior's charge (one charge; limit: he must not stop). Sevar's hush (sentence all who fight him; limit: one hall, one count of nine bells).
 - **Signature.** **[Durn]** — the Unbind; signature is the charge.
 - **Unbind.** **[Unbind: Durn]**, chapter 205. Conviction: he laughs at the end and means it. Effect: Sevar opens fully; every knight in a hall is sentenced at once, and nothing he strikes is cut below the hilt. Visible sign: nine bells ring in order. After-state: hollow 1-3 days. Permanent loss: his laugh loses its sound. Plants: 150 (the laugh with no sound), 190 (the grief in Sevar).
@@ -325,9 +325,9 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 Rule: every Unbind is hinted at least ten chapters before (plant column) and the visible sign appears in the scene. After-state for all: the Tenet is hollow for one to three days. Two Unbinds never share a chapter.
 
 ### Pillar table: the Thirteen Pillars of Void (owner order 2026-12-01)
-Owner order 2026-12-01: each Pillar is a general-class commander with its own ability, and each commands its own specialist subordinates (the column "Subordinates", proposed by the assistant; owner to confirm). The Emperor, Melchsee, stands ABOVE the Pillars as their lord (the same position as the Monarch above the commanders in the Solo Leveling reference the owner gave); he is not one of the thirteen. At the start Eden commands three opened Pillars and their subordinates: Vesk 1,200 + Gorrath 3,000 + Mirelle 800 = 5,000. Each Pillar he opens adds its own subordinates. Every Pillar and every subordinate wears black Void armor always.
+Owner order 2026-12-01: each Pillar is a general-class commander with its own ability, and each commands its own specialist subordinates (the column "Subordinates"; the numbers are the assistant's proposal, confirmed by the owner on 2026-12-01). The Emperor, Melchsee, stands ABOVE the Pillars as their lord (the same position as the Monarch above the commanders in the Solo Leveling reference the owner gave); he is not one of the thirteen. At the start Eden commands three opened Pillars and their subordinates: Vesk 1,200 + Gorrath 3,000 + Mirelle 800 = 5,000. Each Pillar he opens adds its own subordinates. Every Pillar and every subordinate wears black Void armor always.
 
-| No. | Name | Role | Armor | Weapon | Opened (chapter) | Subordinates (proposed) |
+| No. | Name | Role | Armor | Weapon | Opened (chapter) | Subordinates (owner confirmed 2026-12-01) |
 |---|---|---|---|---|---|---|
 | X | Vesk, the Lantern-Eyed | Scout, Infiltrator | [Lantern Shade] | knife (proposed) | start | 1,200 scouts (Lantern Watch) |
 | IX | Gorrath, the Bastion | Warden, Bulwark | [Bastion Plate] | great shield (proposed) | start | 3,000 bastion guards |

@@ -73,13 +73,13 @@ After every battle, alone, the Duke closes himself in Sevar, helm down, and sits
 #### Who she was
 - A Valkyrie of Heaven Gate and the Vault's gatekeeper: the host of Sepiroth, the Dragon of Heaven's Vault, before Eden. Sepiroth's will is bound to the Vault's gate, and the gate passes down the Valkyrie gatekeepers. Eden had partial access by blood (that is how he opened it at 10); at her death Sepiroth passed to him fully.
 - The greatest smith who ever lived. In the Vault she spent centuries on the Mending: repairing nearly every broken holy weapon kept there. Relics trust Eden because they remember her hands.
-- She and the Dragon were old friends who argued like a married couple about everything except metal. She called it "old lizard". It called her "the only thief I ever let in". It still cannot say her name without stopping.
+- She and the Dragon were old friends who argued about everything except metal. She called it "old lizard". It called her "the only thief I ever let in". It still cannot say her name without stopping.
 - On Elysmar (PR 83-104) she forged for the two men who would face the Iron King and the Emperor: her works let Aldous and Theodric stand even against a god in PR 93.
 
 #### Her craft: Keepforging
 - Materials: starsteel (sky-iron that fell from Heaven Gate), vein-stone from Elysmar's wells, her own moulted feathers, and memory.
 - Technique: Keepforging. With each fold of the metal she folds in a Keep: a moment of her voice, a hum, a sentence, held by her Keeping art. A Keep plays when the right person wears or holds the work under the right condition. Spending a work's stored light spends its Keeps; a spent Keep is gone forever.
-- Signature (maker's marks): a tiny feather stamped inside the left gauntlet or under the grip; four notes of her lullaby engraved where only the wearer's skin touches; a hair-thin silver vein running like a feather's shaft through every plate.
+- Signature (maker's marks): a tiny feather stamped inside the left gauntlet or under the grip; four notes of her lullaby engraved where only the wearer's skin touches; a thin silver line running through every plate.
 - Her works do not Toll and never Keep their wearers: she made them to keep people alive, not to keep them. Their cost is the stored light (and the Keeps that go with it).
 
 #### Named works (appearance)

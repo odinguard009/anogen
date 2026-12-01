@@ -59,7 +59,7 @@ Format: `name | owner | first on page ch N | described: yes/partly/no | limit sh
 - **[Nera]** (Felix's mana-lock sniper rifle, dark steel, brass scope ring, grey feather tied to the bolt) | ch 8 (carried on his back); carry-call from Stillwater in ch 11 | written | needs quiet; one shot per breath
 - **[Kest]** (Valerius's square-guard sword, crown seal on the pommel) | ch 16 | planned | one breath per wall
 - **[Liss]** (Seraphine's compact submachine gun, red thread round the grip) | ch 4 | written | lifted from the hatbox by hand; the Mischief swap only after ch 35
-- **[Garr]** (Duke's axe, round dent like a coin) | ch 28 | planned | loud; leaves him open
+- **[Garr]** (Duke's axe, a round dent the size of a coin) | ch 28 | planned | loud; leaves him open
 - **[Tuun]** (Okoru's iron forearm, claw lines) | ch 32 | planned | one arm, one knot
 - **[Nyn]** (Ysolde's indigo cards, one blank both sides) and **[Iri]** (Hildegard's three grey orbs) | ch 40 | planned | one reading a day / hum stops when sight goes
 - Grey-eye tell on a Veil in clean light | ch 3, 13, 36, 45 | planned | one breath only; sun and fire do not work

@@ -30,7 +30,7 @@ Full ladder with plants and misdirection: input/outline/reveals.md. Near-term se
 - Gods and hosts (bible/creatures.md): Sepiroth 425, Binding of Thrones 430, Kaurveth 440, Rite 455, Rowan 470, Clara 480, Ishani 505, Dragomira 530, Valerius 545, Kell 560, Lysette 580 | known by: Dragon, Tutor, each host partly | reveal planned: ch 425-580
 - The planet is alive: Aiwa, mother of all (and the registry) | known by: nobody (Dragon, Tutor suspect) | reveal planned: ch 770 (bible/characters.md)
 
-#### Who suspects what (after ch 10, 2026-11-29)
+#### Who suspects what (PLAN for ch 6-19 of the restart; outline/arc-1.md wins on chapter numbers; the live state is kept in process/records/knowledge.md)
 - Okoru: has seen Eden's shield and his calm; asked who taught him the shield (ch 6). Suspects, says nothing.
 - Strent: knows the lullaby and the name Thornmere; met Eden in the moonlight (ch 8). Suspects.
 - Felix: saw the pinned sleeve and Strent's face; does not trust Strent; keeps quiet for Eden (ch 8).

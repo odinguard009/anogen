@@ -51,6 +51,7 @@ Short arcs are deliberate, not filler: 25 chapters each for the two Heaven Gate 
 - Ten gods in mortal hosts; Eden carries Melsche and Sepiroth. 39 twists planted at least 10 chapters ahead.
 - A light comic chapter every 5-8 chapters, never inside a key emotional or tense scene. Short arcs get fewer, not denser, light chapters.
 - Politics: stakes, clock, rule, traps. Human reactions; no slap-face loops.
+- Horror (grey dust, the grafted, the dead, cold) lives only in battle chapters and scene-setting narration, never in dialogue or comic chapters (modules/genres/genres.md).
 - Every arc ends with a Resolution and a Hook; threads fed every <=40 chapters (process/records/threads.md).
 
 ## Four couples (bible/relationships.md; owner order 2026-12-01)

@@ -75,7 +75,7 @@ On the page: none yet. Planned first appearances of labelled attacks from the ou
 
 Planned: [Tavu] ch 32, [Switcheroo] ch 35, [Osk] ch 44, [Citation] ch 45, [Ithe] ch 46, [Wyl] ch 46, [Grask] ch 48, [Lampwick] ch 49; later ones in bible/systems.md.
 
-Unbind (none on page; first: Lysette's Auda ch 141, Duke's Durn ch 193, Valerius's Esk ch 194, Clara's Ressa ch 226, Rowan's Tirra ch 230, Felix's Vant ch 238, Eden's Evrin ch 590).
+Unbind: main people only, chapters 205-343, one each (bible/kits.md, section "Unbind and the Pillars", owner order 2026-12-01). The first on-page Unbind is the Duke's Durn at ch 205.
 
 
 - Rowan's light (gold glow in his palms, apple-sized, warms the air and pushes shadows; comes with an open look) | Rowan | ch 6 | yes | no (no limit yet)

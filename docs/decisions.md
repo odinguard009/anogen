@@ -74,3 +74,9 @@ A change to tools/, engine/, roles/, templates/ or AGENTS.md is logged here; a c
 ## 2026-12-01 layout: one new kit file (owner order: complete the story assets)
 - engine/layout.json: new FACT file input/bible/kits.md (four H2 sections) so that every main person's combat kit has one home. Template regenerated with layout_check --init; the layout check passes for the template and the novel. Test suite still passes (ALL TESTS PASSED).
 - The novel's decisions are in its own process/decisions.md (not here, because factory files must not name a novel's people).
+
+## 2026-12-01 owner orders 5-9 (factory side)
+- capitalization.md (style file, not hash-locked): names are one to three words (the one-word rule withdrawn).
+- engine/battle.md: new section 5, named techniques and battles of two or three chapters (not hash-locked).
+- engine/layout.json: kits.md now has five H2 sections (new "Unbind and the Pillars").
+- tools unchanged; checks: test_tools, setting_audit, canon_check and layout_check pass. The label guard tool is not built yet (logged in the novel's decisions).

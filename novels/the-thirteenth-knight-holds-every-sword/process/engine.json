@@ -37,20 +37,17 @@
     }
   },
   "batch": {
-    "mode": "none",
-    "target": 0,
+    "mode": "n",
+    "target": 1,
     "arc": null,
     "max": null,
-    "start_chapter": null,
-    "status": "idle",
-    "stop_reason": ""
+    "start_chapter": 1,
+    "status": "done",
+    "stop_reason": "batch complete (1/1)"
   },
-  "critic_through": 0,
-  "audit_through": 0,
-  "reviewed": {},
   "hold": {
-    "active": true,
-    "reason": "Settings update in progress. New draft from chapter 1 only on the owner's explicit writing order (owner 2026-12-01)."
+    "active": false,
+    "reason": ""
   },
   "quality_gate": {
     "strict": true,

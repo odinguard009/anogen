@@ -21,7 +21,7 @@ LAYOUT = json.loads((REPO / "engine" / "layout.json").read_text(encoding="utf-8"
 FILES = {f["path"]: f for f in LAYOUT["files"]}
 DIRS = {d["path"]: d["kind"] for d in LAYOUT["dirs"]}
 # files that are allowed without a contract (tool-owned or free-form); patterns are relative to the novel folder
-EXTRA = [r"input/style/style-lock\.sha256", r"input/outline/arc-\d+\.md", r"input/research/.*", r"process/engine\.json",
+EXTRA = [r"input/style/style-lock\.sha256", r"input/outline/arc-\d+\.md", r"input/research/.*", r"process/engine\.json(\.bak)?",
          r"process/records/(variety-log\.json|audit\.json|reading-page-url\.txt|arc-digest-\d+\.md|archive/.*)", r"process/drafts/.*",
          r"process/cache/.*", r"process/checks/[a-z0-9_]+\.py", r"output/.*", r".*/\.gitkeep"]
 ORDERED_BY_MODULE = {"genres", "romance"}

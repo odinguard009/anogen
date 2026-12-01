@@ -629,11 +629,11 @@ Mana is the planet's fuel. It rises from the deep core through **veins** of rock
 | Rockets, satellites | None | Propellant is powder-like and mana fouls it; no one has a clean fuel. Radio runs on bellwire relays and towers instead of satellites |
 | Telephone and exchange | Telephone exchange and handset; calls run on bellwire | n/a |
 | Telegraph, pager, mail | **Bellwire** is the long wire that carries alarms and news; ordinary post by truck and train | n/a |
-| Radio, television | Radio and television run on mana tubes; the signal is short range and clear only under a relay; near a Choir (it takes all sound) radio and phones go silent | The Choir's silence is why orders in a fight go by **bellwire sigils** on the plate (resonance), not by radio (systems.md section 16) |
+| Radio, television | Radio sets and television sets are in most town homes (small grey screens, aerial on the roof); they run on mana tubes; the signal is short range and clear only near a relay tower, so villages have radio only; near a Choir (it takes all sound) radio and phones go silent | The Choir's silence is why orders in a fight go by **bellwire sigils** on the plate (resonance), not by radio (systems.md section 16) |
 | Tape recorder, record player | Tape recorders, record players on mana motors | n/a |
 | Typewriter, printing press | Typewriters, mana presses, newspapers | n/a |
 | Calculator, computer | Calculators and mechanical-tube accounting machines (the Ministry of Finance and Supply's "ledger engines") | No microchips: a mana field fouls etched circuits, so machines stay at the level of valves, relays and punched tape. No networks, no screens that think |
-| Camera, film | Mana-plate prints (grey, slow, a long exposure) | Mana fogs fast film |
+| Camera, film | Ordinary cameras and prints in towns (black and white common, colour film rare and costly); newspapers print photographs | Colour film and flash fail within a few hundred paces of a well or vein: mana fogs the emulsion. So the best photographs are taken far from the wells, and a photograph taken in a wellhouse is grey |
 | Plastics, light chemistry | Resin, rubber and glass from the veinline towns; steel, concrete, brass | n/a |
 | Nuclear power and weapons | None | The physics was never found, and no one needed it: mana already supplies cheap power, and the worst thing a state can do with a stone is overcharge it |
 | Firearms | Rifles, pistols and submachine guns exist as **mana-lock** weapons (a charged stone fires the slug); short heavy slugs pass aura | See section 4 |
@@ -644,6 +644,18 @@ Mana is the planet's fuel. It rises from the deep core through **veins** of rock
 | Factories and mass production | Mana-driven factories on the veins; assembly lines for trucks, plate and mana lamps | n/a |
 | Computers in war, radar, guided missiles | None | Same reason as microchips and powder; fine guidance fails under mana; bellwire sigils and watchers are the "radar" |
 | Birth control, public health, schools | Schools by law (Education); the mana orb test at 14 (systems.md) | n/a |
+
+#### 3b. Old things that are still in use, and why (so nothing looks left behind)
+| Old thing | Why it is still used in PR 112 |
+|---|---|
+| Swords, shields, lances, axes | Aura turns a fast light slug but not a slow heavy blade; a knight's blade works where a rifle does not (systems.md aura rules). Knights carry mana-lock rifles AND blades |
+| Crossbows (Aurelis crossbow-mage legions) | A bolt is slow and heavy and passes aura, and needs no powder, so it works inside a mana field; a mage charges the bolt |
+| Horses, mules, riding peoples (Mansakar, Tawanqar riders) | Where no veinline runs (highlands, steppe) a charge costs more than fodder, and mountain goat tracks stop trucks. Horses are never the army's transport on roads with veinline |
+| Griffon couriers for the king's writs (Air Cavalry) | A writ is a sealed paper that must not be copied; bellwire can be read at every relay and is cut by a Choir. A griffon crosses the Pale, where no vein road runs, faster than a truck |
+| Siege engines at the Wall | Mana-engine siege tractors and ram-trucks (wheeled, heavy, slow) are the Ashen Crowns' answer to ward walls; the Wall's wards are built to stop them |
+| Heralds, banners, horns | Ceremony and the Valkyrie court (Heaven Gate, outside Verandel's era); in the field, bellwire sigils and radio carry orders |
+| Letters, sealed orders, ink | Paper cannot be tapped; the king's writ must be paper |
+| Torches, oil lamps | Not used; mana lamps are the light (no one lights a fire for light) |
 
 #### 4. Why guns and cannon have not ended the Hushborn war [required; concrete]
 1. **Powder fails near mana.** Anywhere a vein or well is near, powder misfires; guns are mana-lock (a stone fires the slug) and cost a stone per shot.

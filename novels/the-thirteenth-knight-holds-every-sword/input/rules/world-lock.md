@@ -76,7 +76,7 @@ The old fantasy name (left) is retired. Use the plain name (right). The reader s
 | Order of the Deep | Mage Corps | Ministry of Mana and Public Works |
 | Order of the Anvil | Engineer Corps | Ministry of Mana and Public Works |
 | Thirteenth Vigil | none | none (the king's seal only) |
-- [design] Dual hats: by old custom the Master of an order is also the head of the body it sits in (Lord Marshal Valdis, Commissioner Hollen, Admiral Mereaux). The king appoints him to both posts. In a chapter the speaker acts as one or the other, never both at once, and the text says which chain he stands in. Odin may split the posts by saying so (proposals P15).
+- [design] The title says the chain: Lord Marshal, Admiral, Commissioner, Warden, Archmage, Mother Superior, Captain-General, Steward, Headmistress and Forgemaster head a STATE BODY (answer to a Minister). A Master heads a KNIGHT ORDER (answers to the king). They are different people. One exception: Duke Aldous Argentine is hereditary Master of the Order of the Throne and head of the Royal Guard, because that body sits in the king's own Household Office and has no Minister. Count Lucan Merrow is Master of the Order of the Key. The other masters are unnamed until they first appear (proposals P15).
 - [design] The Prime Minister is named by the king from the top three of the Merit Roll; ministers are named by the Prime Minister from the Merit Roll; a minister is removed by a two-thirds vote of the Merit Board or by the king's writ (proposals P16).
 - Every plot line that moves an order, a body, a minister or the king must say which chain gives the order. Orders from the king reach a body directly; the Minister is told after.
 

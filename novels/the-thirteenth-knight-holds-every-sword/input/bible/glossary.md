@@ -831,10 +831,10 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 #### Tech
 - Veinline = the line of mana under the ground that a train runs on.
 - Vein-steel = the rails that carry the veinline.
-- Bellwire = wire that carries news by ringing bells.
-- Steam press = a machine that prints many papers fast.
-- Motor-car = an early car.
-- Telephone exchange = the place where calls are connected by hand.
+- Bellwire = the long wire that carries alarms and news between towns; operators read it at each end, like a telegraph line, and it rings a bell at the end of the line.
+- Mana press = a machine that prints many papers fast (a 1980s rotary press run by a mana engine).
+- Car = a mana-engine car; it runs a day on one charge.
+- Telephone exchange = the building where calls are routed; dial telephones work in towns, and operators still connect long distance calls.
 
 #### Other
 - Thirteenth Vigil = the secret group that kills Veils; a half-believed legend.

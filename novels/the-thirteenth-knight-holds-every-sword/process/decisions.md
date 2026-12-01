@@ -401,3 +401,9 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 
 ## 2026-12-01 Chapter 1 canon fix (owner order: "Turuti canon")
 - output/chapters/chapter-001.md: "two hundred years" -> "four hundred years" for Hallowcrest (bible: founded BR 288, about 400 years ago). One word changed; word count effect none.
+
+## 2026-12-01 Audit round 2 (owner standing order: act without asking)
+- Owner: "Turuti canon"; ch 1 fixed (see above). P8 note on ch 3 closed: systems.md pins mana orb tones as the tank-size device tone; no change needed.
+- Read arcs 1-5 line by line (ch 1-250). Fixed: ch 57 orb reading now three notes and a faint fourth (canon: three tones shown, hidden fourth); ch 81 duplicate htype removed; ch 84 "eve of Founders' Day" was two days early (parade is Sat 12 Jun), now "two days before", hook "in three days"; ch 90 stray "camp's forty-one" (Wall camp, ch 46) removed from the parade payoff; ch 94 Lysette is listed for the task force but answers in ch 95; ch 123 no longer repeats ch 29's payoff and hook; ch 126 "an Council" typo; ch 149 "learns which chief betrayed him" repeated ch 143, reworded; ch 188 "Argent household" -> "Argentine household"; ch 185 Strent is the vice-headmaster (was "old steward of the king's household", against the bible); ch 240 drain forecast "two weeks" (ch 245 drain is 9 Oct, 14 days later).
+- Reveal-guard scan of all outline lines 1-425 against reveal-guard.json: 0 hits.
+- Not read line by line: arcs 6-18 (only structural scans and the earlier targeted edits).

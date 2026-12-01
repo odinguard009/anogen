@@ -82,3 +82,6 @@ A change to tools/, engine/, roles/, templates/ or AGENTS.md is logged here; a c
 - tools unchanged; checks: test_tools, setting_audit, canon_check and layout_check pass. The label guard tool is not built yet (logged in the novel's decisions).
 
 - 2026-12-01 (second order, the-thirteenth-knight): tools/context_pack.py world-lock section cap 11000 -> 14000 chars because the novel's world-lock.md grew (section 4b, two chains). No other tool change. tools/context_pack.py is not hash-locked.
+
+## 2026-12-01 Permanent owner order: act without asking
+Owner: "selalu melakukan hal yang perlu seperti verifikasi total, cek dan lain-lain tanpa bertanya pendapat saya. Perintah ini permanen." Added to AGENTS.md E10. Questions remain only for the owner's own decisions (reveals, canon, direction).

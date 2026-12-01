@@ -4,6 +4,8 @@ Kind: FACT | Owns: hidden truths (what is true but not yet known) | Not here: wh
 
 ## Hidden truths
 
+- A middle name links a person to the planet's mind (Aiwa) and gives one planetary power; Veils cannot speak a victim's middle name | known by: the Dragon, the Tutor, the Mother (not revealed) | reveal planned: hints ch 49, 120, 200; explicit ch 300 (systems.md 15l; reveal-guard middle_name_planet)
+
 
 Full ladder with plants and misdirection: input/outline/reveals.md, input/outline/reveals.md. Near-term secrets:
 - Corentin Hollen was a Veil; Eden killed it | known by: Eden (face only), Ysolde | reveal planned: ch 36 (Thirteenth Vigil link), 45 (reader), 140 (Lysette)
@@ -36,7 +38,7 @@ Full ladder with plants and misdirection: input/outline/reveals.md, input/outlin
 - Ysolde: holds sealed orders for Eden; asked for a one-page report on Strent (ch 9).
 - Valerius knows Eden is hiding strength (ch 17: "My father knows who you are. So do I." is an open question in process/records/knowledge.md: it must not mean Argentine or Vigil). He saw the lance stop a finger from his knee.
 - Lysette saw the shield (the Exa tall shield) open in the kitchen blast; she wrote "luck" (ch 19). She does not know the trick.
-- Okoru saw the Latch and the lance tip; he suspects, says "Keep the lance tip where you put it" (ch 17).
+- Okoru saw the Shield Catch and the lance tip; he suspects, says "Keep the lance tip where you put it" (ch 17).
 
 #### Where gear and spirits come from: three layers (bible/systems.md)
 - Public: Raiments and relics come from "the Vault"; spirits come from the deep mana veins.

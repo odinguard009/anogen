@@ -23,8 +23,8 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Armor.** **[Umra]** (Void, Door gear: black plate with a gold seam line and a narrow helm slit; covers the whole body at once; drawn from his own shadow, costs Frost, no Tolls). **[Aster]** (Vault Raiment, lent only through the Gate, costs Tolls; not used in public).
 - **Weapons.** **[Exa]**: dark lance that opens into a TALL black shield with the point above the top edge (Void). **[Inead]**: a line of gold light beside his hand that opens into a blade of swarming gold motes (Vault, through the Gate). **[Lintel]**: the tall shield held flat overhead (Eden's shield form, ch 25).
 - **Tenet.** Void Heir: the Door (Void) and the Gate (Vault). Public reading: a rare twin-Tenet of Argentine blood.
-- **Skills.** Latch (catch a blade on the shield ring; limit: needs a shield in hand). Hinge (a door cut in a shadow; limit: needs a shadow). Draught (a cold rush of air; limit: one breath). Doorstep and Doorstop (step through a shadow; limit: only to a shadow he has marked).
-- **Signature.** **[Lampwick]** (Inead follows the seam its light shows; needs light and a seam).
+- **Skills.** Shield Catch (catch a blade on the shield ring; limit: needs a shield in hand). Shadow Swing (a door cut in a shadow; limit: needs a shadow). Cold Gust (a cold rush of air; limit: one breath). Shadow Step and Shadow Lock (step through a shadow; limit: only to a shadow he has marked).
+- **Signature.** **[Seam Cut]** (Inead follows the seam its light shows; needs light and a seam).
 - **Unbind.** **[Unbind: Evrin]**, chapter 330. Conviction: a Veil is answered by name, not by silence; he says his middle name aloud as a vow. Effect for 1-5 minutes: the Vacuss Door has no limit on soldiers (all shadows he can see); the Sepiroth Gate has no five-minute limit and a Vault weapon can go into every soldier's hand. Visible sign: every bell in the Academy rings once; the black plate runs gold along the seams. After-state: the Tenet is hollow for one to three days. Permanent loss: the memory of his mother's voice reading him to sleep. Plants: 300 (the middle name heard in the dream), 318 (the Gate's cost named).
 - **Spirit.** **[Corvine]**, black mechanical horse. Modes: (1) mount, rideable, calm; (2) armor layer of black barding. Aid: a wound felt at a distance. Mode 3 none (canon).
 - **First on page.** ch 1 (Corvine is not yet seen). Hidden line: Void Heir, reveal ch 175 (Gate), ch 590 (Evrin).
@@ -325,23 +325,23 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 Rule: every Unbind is hinted at least ten chapters before (plant column) and the visible sign appears in the scene. After-state for all: the Tenet is hollow for one to three days. Two Unbinds never share a chapter.
 
 ### Pillar table: the Thirteen Pillars of Void (owner order 2026-12-01)
-Eden commands 100 soldiers and three Pillars at the start (Vesk, Gorrath, Mirelle). Each Pillar he opens adds 100 soldiers (proposed; owner to confirm). Every Pillar wears black Void armor always.
+Owner order 2026-12-01: each Pillar is a general-class commander with its own ability, and each commands its own specialist subordinates (the column "Subordinates", proposed by the assistant; owner to confirm). The Emperor, Melchsee, stands ABOVE the Pillars as their lord (the same position as the Monarch above the commanders in the Solo Leveling reference the owner gave); he is not one of the thirteen. At the start Eden commands three opened Pillars and their subordinates: Vesk 1,200 + Gorrath 3,000 + Mirelle 800 = 5,000. Each Pillar he opens adds its own subordinates. Every Pillar and every subordinate wears black Void armor always.
 
-| No. | Name | Role | Armor | Weapon | Opened (chapter) | Soldiers after opening |
+| No. | Name | Role | Armor | Weapon | Opened (chapter) | Subordinates (proposed) |
 |---|---|---|---|---|---|---|
-| X | Vesk, the Lantern-Eyed | Scout, Infiltrator | [Lantern Shade] | knife (proposed) | start | 100 base + 100 |
-| IX | Gorrath, the Bastion | Warden, Bulwark | [Bastion Plate] | great shield (proposed) | start | +100 |
-| VIII | Mirelle, the Quiet Blade | Duelist, Silent Blade | [Silent Plate] | thin blade (proposed) | start | +100 |
-| VII | Hald, the Last Archer | Ranger, Archer | [Last Shadow] | the long rifle he calls his bow | 80 | +100 |
-| VI | Sefa, Cartographer of Doors | Pathfinder, Doorwright | [Door Road] | a door-map | 240 | +100 |
-| V | Lysandre, the Mender | Mender, Frost-healer | [Frost Mend] | none (the healing hand) | 300 | +100 |
-| IV | Kaedros, the Siegebreaker | Knight, Breaker | [Breaker Black] | hammer (proposed) | 350 | +100 |
-| III | Ombrevar, Warden of the Deep Ranks | Commander, General | [Deep Rank] | greatsword (proposed) | 380 | +100 |
-| II | Oriane, the Herald | Commander, Herald | [Herald Black] | banner staff (proposed) | 410 | +100 |
-| I | Nihl, the First | Void Knight (Eden's mirror) | [First Void] | Void blade (proposed) | 390 as rival, joins after the test (515) | +100 |
-| XI | Oreth, the Gatewarden | Warden, Gatewarden (proposed) | [Gate Black] | gate-bar (proposed) | unopened (arc 16-17) | +100 |
-| XII | Idrun, the Bell-keeper | Mender, Bell-keeper (proposed) | [Bell Black] | bell-staff (proposed) | unopened (arc 16-17) | +100 |
-| XIII | Sabbe, the Last Ending | Commander, Last Ending (proposed) | [Last Ending] | long black blade (proposed) | unopened (Throne of Nothing) | +100 |
+| X | Vesk, the Lantern-Eyed | Scout, Infiltrator | [Lantern Shade] | knife (proposed) | start | 1,200 scouts (Lantern Watch) |
+| IX | Gorrath, the Bastion | Warden, Bulwark | [Bastion Plate] | great shield (proposed) | start | 3,000 bastion guards |
+| VIII | Mirelle, the Quiet Blade | Duelist, Silent Blade | [Silent Plate] | thin blade (proposed) | start | 800 silent blades |
+| VII | Hald, the Last Archer | Ranger, Archer | [Last Shadow] | the long rifle he calls his bow | 80 | 1,000 marksmen |
+| VI | Sefa, Cartographer of Doors | Pathfinder, Doorwright | [Door Road] | a door-map | 240 | 900 road wardens |
+| V | Lysandre, the Mender | Mender, Frost-healer | [Frost Mend] | none (the healing hand) | 300 | 600 frost menders |
+| IV | Kaedros, the Siegebreaker | Knight, Breaker | [Breaker Black] | hammer (proposed) | 350 | 2,500 breakers |
+| III | Ombrevar, Warden of the Deep Ranks | Commander, General | [Deep Rank] | greatsword (proposed) | 380 | 4,000 deep-rank troops |
+| II | Oriane, the Herald | Commander, Herald | [Herald Black] | banner staff (proposed) | 410 | 1,500 herald companies |
+| I | Nihl, the First | Void Knight (Eden's mirror) | [First Void] | Void blade (proposed) | 390 as rival, joins after the test (515) | 3,000 First Companies |
+| XI | Oreth, the Gatewarden | Warden, Gatewarden (proposed) | [Gate Black] | gate-bar (proposed) | unopened (arc 16-17) | 1,200 gate wardens |
+| XII | Idrun, the Bell-keeper | Mender, Bell-keeper (proposed) | [Bell Black] | bell-staff (proposed) | unopened (arc 16-17) | 700 bell guards |
+| XIII | Sabbe, the Last Ending | Commander, Last Ending (proposed) | [Last Ending] | long black blade (proposed) | unopened (Throne of Nothing) | 2,000 last-ending troops |
 
 Melchsee, the Emperor of Void, is the lord of the Pillars and is not counted among the thirteen (creatures.md).
 

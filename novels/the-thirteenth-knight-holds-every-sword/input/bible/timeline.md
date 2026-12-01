@@ -7,12 +7,12 @@ Kind: FACT | Owns: calendar rules and fixed dated events | Not here: chapter pla
 
 ### Master calendar (owner order 2026-11-26: one clear timeline). THIS FILE WINS over any date in another file.
 
-PR = Pale Reckoning year (years since the Reckoning, PR 0). BR = years before it (the Breach is BR 500-600). Months are the ordinary twelve (the story may say "the second week of November"). Seven-day week. Hours are "bells" (first bell = 6 in the morning). Dates below are fixed anchors; chapters fit between them.
+PR = Pale Reckoning year (years since the Reckoning, PR 0). BR = years before it (the Breach is BR 550, more than 600 years ago). Months are the ordinary twelve (the story may say "the second week of November"). Seven-day week. Hours are "bells" (first bell = 6 in the morning). Dates below are fixed anchors; chapters fit between them.
 
 #### School year (Hallowcrest)
 - Autumn term: 1 Sept to 19 Dec. Bell Assessment first week of Sept. Lantern Ball: Saturday 12 Dec PR 112 (Year 5; later years: the second Saturday of December) (the term's last big night). Finals 14-18 Dec.
 - Winter break: 19 Dec to 3 Jan. Year 5 only: the Winter Rotation on the Southern Wall, 4 Jan to 1 Feb (four weeks, live Hushborn, supervised).
-- Spring term: 8 Feb to 25 June. Silver Lists tourney in March. Founders' Day (the school's founding, PR 9): 12 June (a Saturday in PR 113), parade through Solmarch. Finals 21-25 June.
+- Spring term: 8 Feb to 25 June. Silver Lists tourney in March. Founders' Day (the school's founding, BR 288, about 400 years ago): 12 June (a Saturday in PR 113), parade through Solmarch. Finals 21-25 June.
 - Summer: July and August. Every student serves a three-week Summer Posting on the Wall or an escort route in the summers before Years 3, 4 and 5 (PR 110, 111, 112), so each Year 5 student has three Postings behind them at ch 1. They are where the circle got real combat experience (bible/systems.md section 17). A fourth Posting follows Year 5 (summer PR 113, told in passing).
 - Year 6 autumn: 1 Sept. The Assembly of Nations sits in two parts: the first sitting from 27 Oct to 16 Dec PR 113 (adjourned for the holiday at noon, ch 119); the second sitting from 4 Jan to 7 Feb PR 114 in the sealed old hall (ch 124-150). Graduation Day: 26 June of Year 6 (PR 114); postings start 1 July.
 
@@ -71,7 +71,7 @@ Arc 1: about one day per chapter in the first half, then week by week on the Wal
 - BR 550 (the Breach): the weary Emperor's throne thins; the Hush cracks Elysmar's pole (the Wound). The Dragon pulls every relic into the Vault (Night the Relics Vanished).
 - PR 0 (the Reckoning): the Pale crosses the southern fronts onto human land; the king's council starts the count. Valkyries begin gleaning on the southern fronts.
 - PR 0-61: Glaceren, then Ruhnmara fall (slow era).
-- PR 9: Hallowcrest founded by the then-king.
+- BR 288: Hallowcrest founded by the then-king, after the first victory over the Hushborn (about 400 years ago).
 - PR 40: the Tailor first recorded.
 - PR 53: Gerulf Aurenmark crowned at 20. Starts wars at once.
 - PR 53-68: Gerulf conquers all Halveren (eleven kingdoms made duchies; Skarnheim and Aurelis occupied). Becomes the Iron King. At 35 he plans to invade other continents despite the Hush.

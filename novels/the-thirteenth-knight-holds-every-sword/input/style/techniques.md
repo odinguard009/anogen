@@ -39,7 +39,7 @@ Format: `name | owner | first on page ch N | described: yes/partly/no | limit sh
 
 - Thessa (loan to Felix) | ch 47
 
-- Lampwick | ch 49
+- Seam Cut | ch 49
 
 - Resonance Bell assessment on page | arc 2 (yearly assessment)
 
@@ -71,9 +71,9 @@ Format: `name | owner | first on page ch N | described: yes/partly/no | limit sh
 
 #### Signature attacks and Unbind (labels: bible/systems.md section 13-14)
 
-On the page: none yet. Planned first appearances of labelled attacks from the outline: [Injunction] ch 16, [Hinge] ch 16, [Mott] ch 22, [Draught] ch 22, [Lintel] ch 25, [Hrak] ch 25, [Brunn] ch 8 (label from arc 2).
+On the page: none yet. Planned first appearances of labelled attacks from the outline: [Injunction] ch 16, [Shadow Swing] ch 16, [Mott] ch 22, [Cold Gust] ch 22, [Lintel] ch 25, [Hrak] ch 25, [Brunn] ch 8 (label from arc 2).
 
-Planned: [Tavu] ch 32, [Switcheroo] ch 35, [Osk] ch 44, [Citation] ch 45, [Ithe] ch 46, [Wyl] ch 46, [Grask] ch 48, [Lampwick] ch 49; later ones in bible/systems.md.
+Planned: [Tavu] ch 32, [Switcheroo] ch 35, [Osk] ch 44, [Citation] ch 45, [Ithe] ch 46, [Wyl] ch 46, [Grask] ch 48, [Seam Cut] ch 49; later ones in bible/systems.md.
 
 Unbind: main people only, chapters 205-343, one each (bible/kits.md, section "Unbind and the Pillars", owner order 2026-12-01). The first on-page Unbind is the Duke's Durn at ch 205.
 
@@ -102,11 +102,11 @@ Note: Witness first use moved from planned ch 13 to ch 11 because the outline's 
 - Exa | ch 3 | described: yes (tall flat shield, raised ring) | limit shown: partly
 - Inead | ch 3 | described: yes (gold light, one note, shows grey body) | limit shown: partly (ache behind the eyes)
 - Rill | ch 4 | described: yes (two short black guns, pale grips, notch on left grip) | limit shown: yes (must step back to draw)
-- Latch | ch 5 | described: yes (the ring catches a blade) | limit shown: yes (only the ring is seen)
+- Shield Catch | ch 5 | described: yes (the ring catches a blade) | limit shown: yes (only the ring is seen)
 - Sile | not used yet (outline ch 8 line marked)
 - Witness | ch 13 | described: yes (brass lens, three wheels, ghost-light replay) | limit shown: partly (replay only from time of death)
 - Injunction | ch 16 | described: yes (a drawn line becomes a pale wall; each ruling costs a breath) | limit shown: yes
-- Hinge | ch 16 | described: yes (Eden's own pivot step) | limit shown: partly
+- Shadow Swing | ch 16 | described: yes (Eden's own pivot step) | limit shown: partly
 - Tamu | ch 9 | described: partly (silver sword by the king's chair, worn hilt) | limit shown: no (not drawn)
 - Marksman (Felix's job, rifle [Nera]) | ch 6 and ch 8 | described: yes (scope, bolt feather, one shot per breath) | limit shown: no
 
@@ -115,8 +115,8 @@ Note: Witness first use moved from planned ch 13 to ch 11 because the outline's 
 - **[Oris]** (Rowan's short sword, gold band warm before his light) | ch 6 | planned | corak yes, aura yes, storage: sheath on the belt
 - **[Kest]** (Valerius's greatsword, crown seal on the pommel) | ch 16 | written | rises out of the drawn line
 - **[Mott]** (Vesk's Ember shadow disguise) | ch 22 | written | breaks if the real man speaks
-- **[Draught]** (lance through a narrow gap) | ch 22 | written | aura: a drawn line of cold air
-- **[Knock and Answer]** (Gorrath's thirteen voices) | ch 23 | written | aura: the air hums like struck glass
+- **[Cold Gust]** (lance through a narrow gap) | ch 22 | written | aura: a drawn line of cold air
+- **[Name Answer]** (Gorrath's thirteen voices) | ch 23 | written | aura: the air hums like struck glass
 - **Tamu** (the king's silver sword) | ch 9 | written | aura: a cold light along the scabbard edge
 - **Umra, Exa, Inead** | ch 3 | written (Inead comes from the Vault; Exa from the shadow; Umra is Door gear)
 

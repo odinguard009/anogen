@@ -132,14 +132,14 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Devouring
 - Dietrich
 - Discipline Committee
-- Doorstep
-- Doorstop
+- Shadow Step
+- Shadow Lock
 - Dormant
 - Dragomira
 - Dragon
 - Dragon Sepiroth
 - Dragon of Heaven's Vault
-- Draught
+- Cold Gust
 - Dreamer
 - Drowned Bell
 - Druk
@@ -256,7 +256,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - High Jarl
 - Highness
 - Hildegard
-- Hinge
+- Shadow Swing
 - Hob
 - Hollen
 - Hollow Gate
@@ -324,8 +324,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - King Theodric IV
 - Kingdom of Verandel
 - Kirana
-- Knock
-- Knock and Answer
+- Name Answer
 - Kolv
 - Konrad Halberg
 - Kord
@@ -334,7 +333,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Lady
 - Commissioner
 - Lament
-- Lampwick
+- Seam Cut
 - Lance
 - Lance Fourteen
 - Lance Nine
@@ -352,7 +351,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Lanterns and Ledgers
 - Last Archer
 - Last Light
-- Latch
+- Shield Catch
 - Ledger of Souls
 - Ledger of Wrongs
 - Lindqvelle
@@ -398,7 +397,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Mawgates
 - Melchsee
 - Melsche
-- Melsche Door
+- Vacuss Door
 - Mender
 - Mending
 - Medical Corps
@@ -613,9 +612,9 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Thousand Mouths
 - Thousandfold Knight
 - Thrennos
-- Threshold
+- Shadow Swallow
 - Throne
-- Throne Door
+- Dusk Throne
 - Throne of Nothing
 - Throne-bearer
 - Throne-bearers
@@ -794,10 +793,10 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 - Ward = a spell that guards a place, made of words.
 - Ward-plate = steel plate that stops a ball when aura is raised.
 - Mana-lock = the spell in a gun that fires the ball.
-- Melsche Door = the name people use for Eden's shadow power.
+- Vacuss Door = the name people use for Eden's shadow power.
 
 #### Attacks and moves
-- [Latch] = lance opens into the tall shield to catch and steer a blade on the raised ring.
+- [Shield Catch] = lance opens into the tall shield to catch and steer a blade on the raised ring.
 - [Exa] = black lance that opens into a TALL black shield; not round.
 - [Inead] = gold sword that shows a Veil's grey body.
 - [Dawnbreak] = Rowan's gold light that burns Husks.
@@ -805,13 +804,13 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 - [Trail] = Felix sees the path anything has taken.
 - [Stitch] = Okoru binds wounds and limbs with threads.
 - [Injunction] = Valerius's sword drags a line that becomes a wall.
-- [Hinge] = Eden's pivot on the front foot like a door.
+- [Shadow Swing] = Eden's pivot on the front foot like a door.
 - [Lintel] = shield flat overhead, Inead drawn under it in one cut.
-- [Lampwick] = Inead follows a seam its light shows.
+- [Seam Cut] = Inead follows a seam its light shows.
 - [Switcheroo] = Seraphine swaps her place with a target.
 - [Grask] = a grafted arm swells grey and grabs.
 - [Hrak] = a grafted arm swells grey and grabs (Ilsabet's).
-- [Knock and Answer] = Gorrath's thirteen voices from thirteen shadows.
+- [Name Answer] = Gorrath's thirteen voices from thirteen shadows.
 - [Tavu] = Okoru's threads bind a limb.
 - [Osk] = Felix's silent arrow down a path he hears.
 - [Citation] = Lysette fires one short heavy slug at the exact spot a replay showed was hurt.
@@ -819,7 +818,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 - [Ithe] = Rowan's gold burst from the spear tip.
 - [Wyl] = Clara's green line Husks cannot cross.
 - [Mott] = Vesk wearing another man's shadow.
-- [Draught] = lance through a narrow gap in a guard.
+- [Cold Gust] = lance through a narrow gap in a guard.
 
 #### Tech
 - Veinline = the line of mana under the ground that a train runs on.
@@ -865,7 +864,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 | clean light | a mana-lamp at full white, a Bell ward's white light, or Inead's gold light |
 | Hierarch | a general-class Hushborn with a human-level mind and one theme; seven known |
 | Tharn | Hierarch behind the Mawgate nest; felt in ch 34, blocked in ch 50 |
-| the Void | the Emperor's boundary behind Melsche Door, reached from Eden's shadow; holds Door gear and the Void Knights (bible/systems.md) |
+| the Void | the Emperor's boundary behind Vacuss Door, reached from Eden's shadow; holds Door gear and the Void Knights (bible/systems.md) |
 | the Vault | Sepiroth's Gate vault of holy weapons and Raiments; called by the Gate (bible/systems.md) |
 | the Stillwater | where great-spirit beasts rest between calls; called by a bond memory (bible/systems.md) |
 | Void Knight | a soul (never living) of the Emperor of Void's circle or legions; always in black armor with no face; the armor never comes off (bible/creatures.md) |
@@ -873,7 +872,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 | spirit form | a spirit beast's base form, mount, armor layer, or transform (vehicle or weapon); the beast is never human-shaped and has no centaur mode |
 
 #### Capital letters (short rule)
-Named gear, powers, techniques, jobs, classes and Forms are always **[Name]** in bold brackets, in narration and in dialogue. Common nouns stay lowercase: knight, job, class, gauge, mana, aura, group. Creature kinds keep capitals: Veil, Husk, Hushborn, Choir, Stalker, Mawgate, Hierarch. "Door" alone is never the power; write "a black opening" or Melsche Door. Tap is the movement; knock is only a real door or [Knock and Answer]. Full rules: input/style/capitalization.md.
+Named gear, powers, techniques, jobs, classes and Forms are always **[Name]** in bold brackets, in narration and in dialogue. Common nouns stay lowercase: knight, job, class, gauge, mana, aura, group. Creature kinds keep capitals: Veil, Husk, Hushborn, Choir, Stalker, Mawgate, Hierarch. "Door" alone is never the power; write "a black opening" or Vacuss Door. Tap is the movement; knock is only a real door or [Name Answer]. Full rules: input/style/capitalization.md.
 
 #### Added 2026-11-29 (arc 1 production)
 - Cinder = a thin, hungry Ember runner. Cinders pass cards and leaflets for the Ashen Crowns.
@@ -953,7 +952,7 @@ Rule: write one plain sentence of what the reader can see at first use. After th
 | **[Inead]** (Eden) | "A sword made of gold light stood in his hand." | "the gold sword" | light shows him; small ache behind the eyes |
 | **[Exa]** (Eden) | "A black lance hung at his back in a leather case. He tapped the ring at its end. The lance opened into a tall flat black shield with a raised iron ring on the front." | "the black lance", "the tall shield" | only as strong as his grip and aura; slow heavy blows push him back |
 | **[Door]** (Eden) | "He tapped the dark edge twice and a black opening appeared in the shadow." | "a black opening" | needs a sharp edge of light and dark |
-| **[Latch] / [Hinge] / [Draught]** | Show the hand movement and where the point goes; then name it once. | "the ring caught the blade", "he turned on his front foot", "the point went through the gap" | numb arm / numb foot / one exact opening |
+| **[Shield Catch] / [Shadow Swing] / [Cold Gust]** | Show the hand movement and where the point goes; then name it once. | "the ring caught the blade", "he turned on his front foot", "the point went through the gap" | numb arm / numb foot / one exact opening |
 | **[Void Heir]** | "Under his name on the register stood a third line he had never seen." | "the third line" | never said aloud |
 | **[Rill]** (Lysette) | "Two short black guns lay in a flat case at her belt. Each had a pale grip, and the left grip had one notch. She took one in each hand and held them low." | "her two guns", "one gun" | short range; slow to draw; one slug per gun |
 | Lysette's **[Citation]** | "A ghost-light replay held over the snow showed where the Veil was hurt. She put one short heavy slug on that exact spot." | "the replay", "one shot" | needs a still place; headache; short range |

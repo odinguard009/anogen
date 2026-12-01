@@ -11,7 +11,7 @@ Start a sentence with a capital. Use small letters for everything else unless a 
 
 Every named weapon, armor, relic, ability, technique, signature move, job, class, Unbind Form and spirit is written **[Name]** in bold square brackets, in narration, in dialogue and in an on-page reading.
 
-**[Inead]**, **[Exa]**, **[Thessa]**, **[Umra]**, **[Latch]**, **[Lintel]**, **[Witness]**, **[Black Lancer]**, **[Knight]**, **[Void Heir]**, **[Unbind: Evrin]**, **[Knock and Answer]**.
+**[Inead]**, **[Exa]**, **[Thessa]**, **[Umra]**, **[Shield Catch]**, **[Lintel]**, **[Witness]**, **[Black Lancer]**, **[Knight]**, **[Void Heir]**, **[Unbind: Evrin]**, **[Name Answer]**.
 
 Inside the brackets use title case with small words lower: capitalise the first word, the last word, nouns, verbs, adjectives and adverbs. Lowercase articles (a, an, the), short prepositions (at, by, for, in, of, on, to, up) and conjunctions (and, or) unless they are the first or last word. After a colon, start with a capital: **[Unbind: Evrin]**.
 
@@ -31,8 +31,8 @@ Veil, Husk, Hushborn, Choir, Stalker, Mawgate, Hierarch, Ashen Crown, Cinder, Em
 
 - A real door is "door", lowercase: "He opened the door."
 - Eden's power is a black opening. On first use: **[Door]** with the plain sentence. After that: "a black opening". Never "Door" on its own in narration.
-- The full proper name is **Melsche Door**. **Sepiroth Gate** is the other proper name. "Gate" alone is only the short name of that power, never an ordinary gate.
-- "Tap" is the movement that starts a power. "Knock" is only for a real door, or inside the name **[Knock and Answer]**, or when a character quotes the relic's old wording.
+- The full proper name is **Vacuss Door**. **Sepiroth Gate** is the other proper name. "Gate" alone is only the short name of that power, never an ordinary gate.
+- "Tap" is the movement that starts a power. "Knock" is only for a real door, or when a character quotes the relic's old wording. No power or name uses the word "knock".
 
 ## 6. Gear names and labels
 
@@ -58,8 +58,8 @@ Write a hyphen only where canon has one: Ward-plate, mana-lock, mana-stone, vein
 1. Every named thing in brackets, in narration and in dialogue.
 2. Title case inside brackets, small words lower.
 3. Common nouns lowercase; creature kinds capital.
-4. "Door" only in **[Door]** or Melsche Door; black opening everywhere else.
-5. "Tap" for the power, "knock" only for a real door or [Knock and Answer].
+4. "Door" only in **[Door]** or Vacuss Door; black opening everywhere else.
+5. "Tap" for the power, "knock" only for a real door.
 6. Gear names match `bible/equipment.md`; no new spelling.
 7. Sentence case, past tense, agreement, its/it's, then/than.
 8. No semicolon, em dash or double negative.

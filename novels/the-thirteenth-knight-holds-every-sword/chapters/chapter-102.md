@@ -1,8 +1,211 @@
-# Chapter 102: The Stables
+# Chapter 102: Three Doors
 
-The second week had to be spent learning the palace before the palace. was full of delegates, so Okoru took the group through the west gate. at the first bell and made them walk the same halls twice, once. with their shields up and once with their hands empty, and he said. a guard who could move in a hall without a shield was a. guard who knew where the doors were, which was how a master turned. a corridor into a drill and made six students walk it until they. stopped looking at the walls, and Rowan asked why the second walk had. no shields and Okoru said a person who could not find a door. with empty hands would not find one with a shield in the way,. and Rowan took that in for four steps and then walked the hall. a third time with his hands out, and Clara walked beside him without. comment because a boy who needed four steps to understand a thing was. a boy she had been walking beside for four years and had stopped. counting, and Felix took a card from his pocket and wrote the number. of doors in the west hall on it and crossed out the number. because a count of doors in a palace was a count a clerk. would want to see and a count a clerk could use against a. boy who had been in the wrong hall, and Lysette wrote the hour. in her book and underlined nothing because the group had been given a. duty and a duty was a thing a form had a box for. and a form was a thing a Committee officer had to fill before. a master asked for it, and Eden walked at the back with his. hands in his coat and his head down and counted what he could. see without letting the counting show on his face, which were three doors,. two windows, one staircase down and a bracket under the east window where. the lamp made a hard line on the stone, and he kept the. bracket in his head because a line where light stopped was a line. a person could use if they ever needed a door in a hall. they did not control, and he had learned that in a cistern and. a warehouse and a street of banners and had not once been asked. to explain where he had learned it, and the group came out of. the west hall into the yard where the horses were being led to. the stable block and the morning smoke lay low over the stone, and. Vesk spoke from the shadow under the stable stair with his hands in. his pockets and his grey coat buttoned to the throat, and he said. a foreign hand had been in the stables since the week before because. a man who had never worked with horses did not walk past a. stall without looking at the shoes of the animal in it, and Eden. asked what the man had wanted, and Vesk said a man who looked. at shoes in a palace stable was a man who wanted to know. who came to the palace at night and in what carriage, and he. said the Hush paid in promises and a Crowns house paid in coin. but a foreign hand paid in both and kept a third pocket for. the man who opened doors, which was how a Pillar named the shape. of a thing without using a word that a clerk could put on. a form, and Eden kept the three pockets in his head beside the. bracket under the east window because both were things a person could see. from a shadow if they had been trained to look at the ground. and the light, and he had been trained by a man in a. showroom who smiled after his words stopped and by a master with one. arm who tapped a table twice and left the rest of the lesson. for the student to find, and he had got good at finding the. rest of the lesson, and the group went back to the hall for. the afternoon exercises with the west hall walked twice in their heads and. the stable shadow holding a fact that nobody had written down, and a. master came out with a list of the doors the honor guard would. be posted to during the sitting and read the list out because a. master with a list read it whether the boys had asked for it. or not, and the list sent Rowan to the main entrance, Clara to the infirmary, Felix to the lower post, Lysette to the Committee side and Eden to the rear corridor where the letter from. the palace had said he should be, and the boys went out talking. about which door was the best one to stand at and Eden walked. behind them without joining because a boy who said which door he wanted. was a boy who would be asked why he wanted that one, and. he had learned to keep his answers in his coat where no master. would think to look, and the afternoon bell ended the exercises and the. group went to the step outside the hut with the last of the. light going off the Wall to the south, and Felix sat down with. his card out and said the west hall had four doors when Okoru. had made them count three and asked which of them had been counting. the bracket under the window, and nobody answered because a count with a. bracket in it was a count that changed depending on what a person. needed a door for, and Seraphine came past with a count on her. hand and said the second joke of the year had been told by. a master who thought the students had not heard it, and Felix wrote. the number two on his card and crossed it out because a joke. told twice by a master was a rule and a rule was a. thing a boy could not turn into a joke without being asked to. explain it, and the group sat with their shoulders almost touching while the. yard went quiet and the lamps came on in rows, and the plain. change in that day was small and he kept it whole: a hall. had been walked twice with empty hands, a bracket under a window had. a hard line where the lamp stopped, and a man who had never. worked with horses had been looking at the shoes of the animals in. a palace stable, and none of those things had been written on a. form that a clerk would carry into a sitting where thirteen nations sat. at a table, and the boy who had seen them kept them in. his head and said nothing, and the summer posting that had been told. in passing in the spring had left a habit in the group that. the first week of the year had brought back without anybody naming it,. and they went in when the bell rang with the habit still between. them and the six weeks still counting down in the part of Eden's. head where numbers were kept apart and never added, and the night came. down over the school and the palace across the river kept its lamps. lit in the west hall where a bracket under a window made a. line on the stone that no guard had been posted to watch.
+The train to Solmarch left the capital at six in the morning. It was cold in the third carriage.
 
+Eden sat by the window with his notebook open on his knee. Across from him, Lysette had her list and a flask of hot tea. She was not drinking it. Felix was asleep against the wall with his cap pulled over his eyes. Okoru sat at the end of the bench with his stick between his knees and his one arm folded. He had not spoken since the station.
 
-A valet in a foreign coat came to the school gate at the. second bell with a slip in his hand and asked the porter whether. a boy at rank eight was among the honor guard, and the porter. said the school kept its own lists and a valet who wanted a. name should take the proper form to the palace office, and the valet. said he had taken the proper form to the palace office and had. been told the school kept its own lists, which was how a question. went around in a circle until it reached a boy who had not. been asked whether he wanted to be found, and Eden stood at the. end of the corridor with his hands in his coat and listened to. the porter send the valet away with the same sentence twice, and the. valet wrote something on his slip before he went and the porter did. not look at what he wrote because a porter who read a slip. that had been handed to him would be a porter who had to. explain why he had read it, and Lysette came past with her book. under her arm and asked the porter what the valet had wanted, and. the porter said a rank and she wrote the word rank above a. line in her book and underlined neither, and she said a foreign house. that asked for a rank before the sitting had begun was a house. that had already decided who it expected to find in the hall, and. Eden did not answer because an answer to that sentence would have been. a sentence about the letter in his coat and the seat the letter. had asked him to take, and he had kept the letter out of. every conversation since it arrived and was not going to spend it in. a corridor where a valet had just been sent away with a slip. in his hand, and the two of them went their separate ways down. the corridor with the same fact kept in two different places and no. clerk joining them, and the valet went back across the river with the. name of the rank written on his slip and no name of a. house on the outside of it, which was how a question about a. boy travelled from a palace office to a school gate and back again. without anybody writing the boy's name on a form that the boy would. ever be asked to sign.
+Lysette pushed her cup of tea toward Eden without a word. He drank it for her.
 
-Ysolde's courier came to the hall at the fourth bell with a flat. case and a note for the headmaster and a second note that he. handed to Eden himself because the secretary had told him to give the. second note to the boy and not to a master, and the note. had one line on it in a small hand that said the Concord. would ask every house to name its guard before the first sitting and. that a house that did not name one would be given one, and. Eden read the line twice and put it in his coat with the. stub of a pencil and the letter from Solmarch, and he asked the. courier whether the secretary had said anything else, and the courier said she. had said the same thing twice and that a secretary who said a. thing twice wanted it read twice, which was how a note arrived at. a school in the second week of a year with no order in. it and no refusal either, and the headmaster read his own note at. the door and said the school would name its guard before the sitting. and that the list would be posted on the board by the gate,. and the boys went out to look at the board because a list. posted on a board was a list every boy could read and a. list every boy would argue about, and the list had the same five. names in the same order the group had stood in at the gate. that morning, and the guard went to four different posts and the rear corridor fell to the quietest name on the list, and a boy in the. third year said rank eight was a strange name for a guard and. a master said the board had named him and the board was the. school's business, and the argument went on until the bell rang because a. boy who had been given a place on a board was a boy. the other boys wanted to ask about, and Eden went to the back. of the hall with his hands in his coat and his head down. and his scarf at his throat and did not join the argument, because. a person who defended the number on a board was a person who. had to say why the number mattered to him, and he had learned over. four years to take the place the board gave him and never. to explain why it mattered, and the five names stayed on the board through the afternoon. with the rain beginning to spot the chalk and the porter putting a. bucket under the drip where the roof had leaked since the summer, and. the guard was named and the sitting was still six weeks away and. the bracket under the east window still had no guard posted to it. and no form with a box for the line where the lamp stopped,. and that was how the second week of the last year closed with. a list on a board and a valet's slip across the river and. a line of light under a window that nobody in the palace had. thought to write down, and the boy who had seen all three kept. them apart in his head and went to the drill with the others. when the yard called them, and he said nothing about the bracket and. nothing about the valet and nothing about the note, and that was enough.
+"You will count the doors," said Okoru, without opening his eyes. "All three of them. Then you will count the men who stand in front of each one."
+
+"Yes, sir."
+
+"And then you will tell me which one you do not like."
+
+Eden looked at the fields going past the glass. They were pale and wet. Mist lay in the hollows. The hedges had their first yellow leaves.
+
+"The river one," he said.
+
+Okoru opened one eye.
+
+"Good," he said, and closed it again. "I do not like it either."
+
+Lysette set her tea down, untouched. "The task force has rooms in the lodgings on the hill," she said quietly. "My mother is in one of them. She asked me to bring the book."
+
+"Will you?"
+
+"I have brought it," said Lysette. "I have not said I will open it."
+
+* * *
+
+The old hall at Solmarch stood at the edge of the water. Its back was to the river. Its front faced a long stone square. It was grey and square, and it had been built a hundred years before the city had a name. Its roof was steep and slate. Its windows were tall and narrow. Most of them had been bricked up long ago.
+
+Three doors faced the square.
+
+The first was the main door. It was wide and tall, with a flight of stone steps and an iron rail on each side. It had been painted green once. Most of the paint was gone.
+
+The second door was on the left, under a stone arch. It was smaller. A bronze plate beside it said *Cadets' Entrance* in faded letters.
+
+The third door was not on the plan.
+
+Eden found it by walking round the hall, slowly, with his hands in his coat and his notebook closed. It was on the river side. It stood behind a short wall of old brick, at the foot of a flight of worn steps that went down to the water. The steps were green with weed. The door at the top was made of black oak. It was very plain. It had an iron ring instead of a handle.
+
+There was no lock on it.
+
+"It was walled up in the war," said a voice behind him.
+
+It was Lysette. She had come round the wall from the square. Her list was under her arm. Her face was pink from the cold wind off the river.
+
+"Ysolde's drawing has it as a store," she said. "The Seal's drawing has it as nothing at all. But the brick is newer than the wall around it." She bent and touched the mortar with one finger. "Somebody has taken it down, Wren. And put it back again, not quite the same."
+
+Eden knelt by the steps. He put his palm flat on the wet stone.
+
+It was cold. The cold ran down into the river. Under it, very faint, was a thin line. It was like the drain under the avenue.
+
+"It goes to the water," said Eden.
+
+"Yes," said Lysette quietly. "I thought it would."
+
+* * *
+
+They walked back to the square together. They passed the statue of the old count. Then they climbed the hill to the lodgings where the delegations would sleep.
+
+The lodgings were in a tall white hotel at the top of the town. It had a row of balconies and a glass roof over the dining room. A funicular railway climbed to it from the river. It ran on a steep iron track. Two wooden cars went up and down on a cable. A Seal clerk stood at the bottom of the track with a clipboard.
+
+"Name?" he said, when Eden came up to him.
+
+"Wren. Cadet. The door at the old hall."
+
+The clerk checked his list. He made a small tick.
+
+"Your room is on the third floor, at the back, over the stables," he said. "Volkhovar is on the first floor, at the front. You will not go up the front stairs. You will use the service stair at the end of the kitchen corridor. It comes out in the yard." He looked past Eden at the funicular cars. "The cable is tested every morning at six. Do not ride it before the test."
+
+"Who tests it?"
+
+"Halberg's men," said the clerk. "They do not like to be asked."
+
+Eden wrote it down.
+
+* * *
+
+At six the next morning, the cable test began with a bang and a long shriek.
+
+Rowan had decided to see for himself how the funicular car worked. He had got one arm of his shield stuck in the door. He stood in the open car with the shield wedged sideways. His face showed polite surprise.
+
+The tester was a sour man with a face like a boot. He sighed. "Halberg's men do not like to be asked," he said. "And they like being stuck even less."
+
+Clara unhooked the shield for him, very neatly. Rowan thanked her three times. That was the number he always thanked people when he was embarrassed. Then he thanked the boot-faced man too, for luck.
+
+* * *
+
+On the Thursday morning, Okoru had the circle in the yard at the back of the hotel. They were there before the first delegation came through the gate.
+
+There were six of them. The yard was small and paved. It was walled on all sides. Stables ran down one edge. A row of high kitchen windows looked down on it. The stable doors were shut. A grey cat sat on top of the water barrel and watched them with great contempt.
+
+"One," said Okoru.
+
+They stepped forward together. Rowan's shield came up. Clara's hand rested on the strap of his shield-arm, lightly. Seraphine's foot came down half a beat late, and she made a small annoyed sound. Felix stepped with his palm already flat against the wall.
+
+"Two," said Okoru.
+
+They stepped back.
+
+"Again."
+
+They did it again, and again. On the seventh time, Okoru lifted his stick and pointed it at Felix.
+
+"You are looking at the wall," he said. "Stop looking at the wall. The wall does not move."
+
+"I am listening to it, sir."
+
+"Then listen with your feet." The stick swung round to Seraphine. "And you. You are counting your hat. Stop counting your hat. When one of you steps, all of you step. Not when you have finished thinking about it. When the man beside you moves."
+
+Seraphine looked at her hat. She put it on, and set her jaw.
+
+"Again," said Okoru.
+
+Seraphine muttered that the hat was a good hat. Felix said that it was. Rowan said it was the best hat in Solmarch. Okoru ignored all three of them.
+
+It took them until noon to do it properly. At the end of the morning they stood in a line, shoulder to shoulder. Okoru tapped the paving once with his stick. They all stepped forward at the same moment. The sound on the stone was a single hard click, like a lock turning.
+
+Okoru nodded.
+
+"Now," he said, "the shadows."
+
+* * *
+
+That evening the circle ate supper in the back room of a bakery by the square. The hotel dining room was full of Seal men. Nobody wanted to sit near them.
+
+Rowan had a second roll on his plate. He was not eating it.
+
+"A man came up the hill with no horse," he said. "Vesk told me. He touched the bridle, and went away." He frowned at the roll. "What if he comes back? What if he comes back for Eden?"
+
+"Then he will find the door is shut," said Clara.
+
+"What door?"
+
+"Any door," said Clara. She took the roll from his plate and broke it in half. She gave him the larger piece. "Eat that. You are no good to anybody when you are frightened."
+
+Rowan ate it. Clara watched him do it, and did not look away. Felix pretended very hard to be reading the menu.
+
+* * *
+
+Vesk was waiting at the stable door when Eden came round the back of the yard at two o'clock.
+
+The faceless black helm was turned toward the horses. The horses stood in their stalls with their heads low. They stamped and blew. Vesk did not look round. He lifted one black gauntlet slowly. He pointed at the nearest harness, which hung on a hook by the door.
+
+It was a good leather bridle. It was polished and new, with silver fittings and a dark blue browband.
+
+"Smell it," said Vesk.
+
+Eden leaned close.
+
+There was oil on the leather. It was thick and sweet, with a bitter note under it, like burnt sugar. He had smelled something like it on the wharf in the lower city. It had been on the hands of the men who unloaded the barges.
+
+"It is not ours," said Eden.
+
+"It is the Volkhovar oil," said Vesk. "From the north-east. They use it on the harness of their carriages, to keep the leather soft in the cold." The helm tilted. "And on the chains of their cellars, to keep the hinges from ringing. I have smelled it on a chain before. Under the old quay."
+
+Eden looked at the bridle.
+
+"Whose is it?"
+
+"Not Madam Volkhovar's," said Vesk. "Her carriage came in this morning, under a Seal guard. Its harness is clean. This bridle belongs to a man who came up the hill on foot last night. He had a bag over his shoulder and no horse. The grooms say he went straight to the stable and asked which hook was empty." The gauntlet dropped. "They told him. Then he went away again. He did not come back to the yard."
+
+"Did he see the bridle?"
+
+"He touched it," said Vesk. "On his way out."
+
+* * *
+
+The valet came to the hotel on the Friday. He carried a leather case under one arm. He wore a green coat with silver buttons.
+
+Eden saw him from the service stair. The valet was young, thin, and neat. His hair was brushed flat. His shoes were very polished. He walked into the kitchen yard as if he owned it. He stopped beside the Seal clerk, who sat by the water barrel with his clipboard on his knee.
+
+"I am looking for a cadet," said the valet pleasantly. "The one who keeps the door at the old hall."
+
+The clerk looked up.
+
+"Which one?"
+
+"The one at rank eight," said the valet, and smiled. "The lady was very particular about that number. She said she had been told it by a gentleman. She said she would know the boy by it, the way one knows a good horse by its colour."
+
+The clerk ran his finger down his list. He found the place. He stopped.
+
+"Wren," he said. "Rank eight. Third floor, at the back."
+
+"Thank you," said the valet.
+
+He took a small black notebook and a silver pencil from his coat. He wrote something in the book. Eden could not see what it was. He could see only the shape of the number, very neat, at the top of a clean page.
+
+*8.*
+
+Then the valet put the notebook away. He smiled at the clerk once more. He walked out through the gate and down the hill toward the funicular. He was humming a tune under his breath.
+
+It was not a children's song.
+
+It was a march, bright and cheerful, and out of tune.
+
+Eden stood on the stair with his hand on the cold iron rail. He did not move until the valet had gone. Then he went up to his room over the stables. He took out his notebook. He drew three small doors on a clean page.
+
+Beside the first he wrote *main*.
+
+Beside the second he wrote *cadets*.
+
+Beside the third, the river door, he wrote nothing at all.
+
+Then he sat down on the bed and wrote one more line under the three.
+
+*He knows the number. He knows the room. He does not know the name yet.*
+
+He looked at it for a long time. Then he closed the book. He listened to the grooms shouting in the yard, and the grey horses stamping in their stalls. Somewhere far below, the funicular cable began to hum.

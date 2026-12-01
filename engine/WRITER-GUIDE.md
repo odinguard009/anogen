@@ -1,0 +1,55 @@
+# Writer guide: how any AI writes a chapter (one page, vendor-neutral)
+
+For ANY AI (Claude, GPT, Gemini, DeepSeek, Haiku, small or large). Read this page first, then `story/style/style-pack.md` (the locked style source). If a file disagrees with the style pack, the style pack wins. The owner is Indonesian and not a coder; chat to him in short Indonesian. The story itself is in English.
+
+## What the owner wants
+A story that is **very easy and fast to read** (A1-A2 English; B1 is already too hard), with the pace of a popular web novel: short paragraphs, clear reactions, no puzzles. Exciting plot, simple language.
+
+## The 10 rules (full text: style-pack.md)
+1. Paragraphs: 1-2 sentences. One reaction = one paragraph.
+2. Sentences: mostly 6-12 words. Add very short ones (2-5 words) for impact. One longer sentence (up to 20 words) may explain one idea.
+3. NEVER cut a sentence in the middle. NEVER put a period inside a sentence. Never fix length by splitting with a script.
+4. Everyday words only. Explain a new word in the same sentence. No idioms.
+5. The narrator may add ONE short plain remark ("Nobody believed him."). No clever or poetic lines.
+6. Other people show feelings with clear body tells (mouth shut, hand on sword, a step back). Eden stays flat: never write what Eden feels; show what he does and what others see.
+7. Dialogue: one idea per line, casual, answers the line before it, no riddles. Every chapter has real dialogue.
+8. Open a scene with the situation in 1-2 sentences, then act. End a chapter on an action, an object or a line of dialogue.
+9. Named powers, weapons and jobs: **[Name]** in bold brackets, in narration and in speech. First use: 2-4 plain sentences of what the reader SEES.
+10. 2000-2500 words, no padding. No sex, no ecchi, no harem.
+11. Look and gear (owner order 2026-11-29): armor applies in one beat; every armor, weapon, spirit, technique and Unbind shows its look and aura once at first use in simple words; Exa and Umra come out of Eden's shadow, Inead comes from the Vault (summoning-logic.md); Void Knights wear black armor always and are souls, not living people. Details: style-pack.md section 9.
+
+## Before and after (same moment)
+BAD (long, flat, cut): `The yard was quiet at the. first bell and the cook. read the numbers because a cook who had fed forty students was trusted with the tally,.`
+GOOD:
+> The yard was quiet at first bell.
+>
+> The cook came out with a sheet of numbers. He read them slowly.
+>
+> "Forty," he said. "Nobody is missing."
+>
+> The boys clapped. Eden counted the claps. He stopped at four.
+
+BAD (feeling told about Eden): `Eden felt a deep sadness as he remembered his mother.`
+GOOD: `Eden looked at the cup in his hand. He did not drink. Felix put a hand on the table and said nothing.`
+
+## Steps for one chapter
+1. Run `python3 tools/start.py`. If it says HOLD, write nothing.
+2. Read: the outline line for this chapter, `story/bible/state.md`, the last chapter's ending, `style-pack.md`. Do not invent canon; names come from `story/bible/canon_names.txt`.
+3. Write the chapter to `chapters/chapter-NNN.md`. First line `# Chapter N: Title`. Scene break: `* * *`.
+4. Run `python3 tools/check_chapter.py chapters/chapter-NNN.md --strict`. Fix every ISSUE by REWRITING the text by hand.
+5. READ the chapter once from the top. Does every line make sense? Is it easy to read? A clean checker is not proof.
+6. Update the story files the role files list (state, summaries, debts), then `python3 tools/save.py "chapter N: Title" --trailer "<your model name>"`.
+
+## The checker (what it enforces)
+ERRORS (must fix): word count outside 2000-2500; a sentence cut in the middle (period then lowercase); stray word at a sentence start ("He Rowan asked"); a repeated function word ("the the"); a paragraph over 120 words; no dialogue; banned phrases; repeated 5-grams.
+Warnings (guides only): sentence-length mean, opener repetition, dialogue share.
+
+## Mistakes that already ruined 77 chapters (do not repeat)
+- Writing a short draft, then padding it with filler paragraphs to reach 2000 words. Add one real beat instead.
+- Using a script to cut long sentences or to swap opening words. It produced "on the. muster board" and "He Rowan asked".
+- Repeating the same gesture or phrase ("hands in his coat" 90 times). Use a different small detail each time.
+- Grading your own chapter high. The critic stage must read the text, not the numbers.
+- Starting a batch when HOLD is on, or running more than one writer at a time (one lock for all).
+
+## Small-model tip
+Write the chapter in 6-10 short scenes of 200-300 words. For each scene: one place, one goal, one change. Re-read each scene before the next. If unsure about canon, ask the advisor or leave a note in `ops/blocked.md`; never guess.

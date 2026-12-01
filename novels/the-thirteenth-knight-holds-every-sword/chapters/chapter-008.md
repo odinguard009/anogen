@@ -1,151 +1,197 @@
-# Chapter 8: The Workshop Stamp
+# Chapter 8: Moonlight
 
-The requisition form had a Form 13-B stamp in the corner, and the stamp was the only thing on the paper that Eden had not expected. He held it under the lamp in the Undercroft passage while Vesk stood behind him with his hands in his pockets.
+The workshops under the old rooms had no lamps.
 
-"Thirteen-B is for strange things," Vesk said. "Not for drills."
+The students said it was because of the fire rules. The teachers said it was because of the damp. Eden thought it was because someone had taken the lamps away on purpose, and had not wanted anyone to notice.
 
-"It says strange machine."
+He went down the stairs at ten past eleven, with no light in his hand. He knew the stairs by feel. He had counted them on the first day, and there were thirty-one, with a broken step at number nineteen.
 
-"It says that because Okoru wrote it." Vesk stepped into the dark. "The clerk reads the box and sends a form back. Nobody reads the words."
+At the bottom, the air was cold and smelled of oil and wet stone.
 
-Eden turned the paper so the stamp caught the light. The ink was fresh, and the stamp had been pressed crooked, and one corner of the B was missing. "Who stamps these?"
+Eden stopped. He listened.
 
-"A clerk who has never been below ground." Vesk's voice came from the shadow. "Come on. The grey dust trail goes east."
+Somewhere far off, water dripped into a bucket. Nothing else moved. Then there was a soft scrape, like a chair being pushed across a wooden floor, and it came from the workshop at the end of the corridor.
 
-The Undercroft had been built before the school above it, and its passages ran under three streets, and the stone held the cold of all of them. Students thought of it as a place for drills and punishment, and Eden had spent four years learning which passages carried sound and which did not. The east passage carried nothing, which was why the workshop door had been chosen, and why nobody had heard the sack hit the floor.
+Eden walked toward it.
 
-The Undercroft workshop had no lamps. Moonlight came through a high slit and lay on the floor in one thin bar, and the benches stood in rows with their tools locked away. Grey grey dust marked the floor in four places, and the marks led toward a door in the east wall. Eden knelt and touched the floor with one finger. The grey dust was cold and very fine, and it stuck to his glove.
+* * *
 
-"Somebody carried the core this way," he said.
+The workshop was a long room full of benches. It had once been used for making clockwork and small tools. Now it was used for storage, and the storage was in a mess.
 
-"Or somebody swept it." Vesk stepped into the moonlight. "Your choice."
+Eden stood in the doorway and let his eyes adjust.
 
-A man came out of the east door with a sack under his arm. He wore the grey coat of a workshop assistant and had a bandage on one hand, and he moved fast when he saw them. He did not shout, because the Undercroft was full of sleeping students and the rule was silence.
+There was a little moonlight coming through the high window. It made pale stripes on the floor. The benches were covered in boxes, and most of the boxes were open. On one of the benches, a row of small glass jars stood in a line. Each jar held a few spoons of something grey.
 
-Eden put one hand on the wall and tapped the shadow twice. A black opening appeared in the stone where the light stopped, and it was only wide enough for a person. The man ran at it because it was the shorter way out, and a tall figure stepped out of the shadow on the other side.
+Eden walked along the bench without touching the jars.
 
-Gorrath held the passage door with a tower shield planted on the stone. He was a big man with a gentle face, and he was a terrible liar, and he did not speak at all. The runner hit the shield and bounced back two steps, and Mirelle came out of the next shadow with one long thin blade and put it through the man's sleeve. **[Sile]** pinned his cuff to the wood of the door, and the man stopped because pulling would tear the cloth and leave a mark.
+The grey stuff moved in the jars when he passed. It was slow, and very faint, like breath under a cloth.
 
-Eden shut the black opening. The sack fell on the floor and burst, and grey dust spread across the stone in a flat line.
+At the end of the bench there was a stool, pushed back at an angle. On the stool sat a clipboard, with a sheet of paper pinned to it. The paper was a delivery note. It listed the jars, and the date, and a signature at the bottom.
 
-Vesk went through the man's pockets and took a key and a folded note. "Ember," he said. "Lower city cell. He came for the rest of the grey dust."
+Eden tilted the paper toward the moonlight.
 
-The man looked at the grey dust on the floor and said nothing. Mirelle took her blade back without a sound, and Gorrath moved the shield one inch so the man could breathe.
+The signature was small and neat. It was in dark blue ink.
 
-"Do not kill him," Eden said. "We do not know who paid him."
+*T. Stenn.*
 
-Gorrath nodded, and the shield stayed where it was. Vesk took the man's belt and tied his hands to the door handle, and the man stopped struggling because the belt was tight and the blade had been close enough to his arm.
+The date was last week.
 
-Eden picked up the folded note. It had four words: Remember. Store key. Tonight. The word tonight was underlined twice. He put it in his coat with the black card from lunch, and the two papers touched, and he separated them because they smelled different.
+Eden looked at the signature for a while. He did not like it. A dead man's name on a live delivery was a thing that could not be right, and he had learned to notice things that were not right. He put the sheet back exactly as it had been, with the corner turned in the same direction.
 
-Vesk read the note over his shoulder. "They know the store."
+Then he heard the second sound.
 
-"They know the master is dead."
+It was a small click, like a catch being lifted. It came from behind the big wooden cabinet at the back of the room.
 
-"That is not the same thing." Vesk looked at the bound man. "He will say nothing, and the clerk will send a form, and in a month someone will still be carrying grey dust out of here."
+Eden moved back into the shadow of the nearest bench, and waited.
 
-Eden did not answer. He looked at the high slit where the moonlight came in, because the light had a hard line on the floor, and hard lines made openings, and he was thinking about how much of the school was built on shadow. A bell rang somewhere above them, and the sound came down the stone in three beats.
+* * *
 
-Vesk held the key up to the moonlight. "One key opens the store and this door. That is a mistake someone will notice."
+A man came out from behind the cabinet.
 
-"Not tonight."
+He was not tall. He wore a student's dark coat, too big in the shoulders, with the collar turned up. He had a canvas bag over one arm, and he moved quickly, looking at the jars.
 
-"Tomorrow, then." Vesk put the key in his own pocket. "Do you want me to leave it?"
+He went straight to the bench. He picked up the jars one by one and put them in the bag. He did not hurry, but he did not stop either. His hands were pale and quick. When the moonlight touched them, Eden could see grey stains on the fingers, as if he had been handling dirt for a long time.
 
-"No." Eden looked at the bound man. Gorrath had planted the shield two steps away so the man could lean on the stone, and Mirelle stood in the next shadow with her thin blade down, and neither of them had asked what to do with a prisoner. "He goes to the Justiciar Seal with the form."
+Eden let him take three jars.
 
-"He will say a black opening took him." Vesk said it flat. "They will write that down and send a clerk."
+Then he stepped out of the shadow.
 
-"Let them."
+The man spun round. His face was narrow and dark, with eyes that flicked to the door at once. He did not shout. He reached into his coat.
 
-Felix came down the stair with his bow in one hand and a lantern in the other, and he stopped when he saw the grey dust on the floor. "I heard a Bell tone," he said. "Three and a fourth."
+"Put the bag down," said Eden.
 
-"There was no Bell," Eden said.
+The man looked at him. Eden could see him counting. Two exits, one door, one student, no lamp.
 
-"I heard it."
+The man smiled and kept his hand inside his coat.
 
-Vesk looked at the ceiling. "Tell no one you heard it."
+"You are the boy from the roof," he said softly.
 
-Felix looked at Vesk for a moment, then at Eden. "That is the second time tonight someone has told me not to say what I heard." He put the lantern on a bench and backed into the shadow. "I am keeping a list."
+"Who told you?"
 
-"Keep it quiet," Eden said.
+"Somebody who pays better than the school." The man took a step back, toward the cabinet. "You will not stop me, Wren. There is nothing here worth a fight."
 
-"I am quiet." Felix was already gone, and the lantern light showed only the grey dust in four places on the floor.
+Eden did not answer him. He moved his right hand, very slowly, and touched the door frame beside him. He could feel the wood there, rough under his fingers, and the cold line where the frame met the stone.
 
-They left the man tied to the door and went up the east stair. At the top, a lamp burned in an empty classroom, and Vice-headmaster Halvard Strent sat at a desk with papers in front of him and no lamp on his own desk. He graded by moonlight from the window, and he apologised to a stack of essays before he turned a page.
+There was a split in the wood of the frame, no wider than a finger. He pressed the frame shut on it.
 
-"Mr Wren," Strent said. "You are out after curfew."
+The man's coat sleeve was caught in the split.
 
-"The workshop door was open."
+The frame closed on the cloth of the sleeve like a pair of pliers. The man's arm was pinned to the frame at the wrist. He hissed, surprised, and jerked back, but he could not pull free.
 
-"It is always open." Strent smiled and apologised to the essay in his hand. "I keep telling them to lock it. They nod and forget." He wrote a small mark in the margin and looked up again. "Is anyone hurt?"
+"Let go," said the man. "Let go, you freak."
 
-"No."
+"Who sent you?"
 
-"Good." He put the essay down and hummed four notes under his breath, and his hand moved with the rhythm of the pen.
+"I will not tell you."
 
-Eden stopped with one foot on the stair. The notes were from a song his mother had sung, and he had not heard them since she died, and his body reported the fact before he had decided what to do with it. He counted the four notes and the pause after them, and he kept his foot on the step for the length of one verse.
+"Then I will wait," said Eden.
 
-Strent did not look up. "Do you know the song?"
+He waited. The man struggled. The canvas bag fell to the floor and three jars broke, with small wet sounds, and the grey stuff spilled out across the boards.
 
-"No."
+The man's eyes went to it, and then back to Eden, and something in his face changed.
 
-"Pity." Strent hummed the next four notes and wrote another mark. "My mother sang it. I have never found the words again."
+The door at the far end of the workshop opened.
 
-"Your hand has no bandage," Eden said.
+It was Felix, a **[Silent Assassin]**. He had come down the stairs behind Eden, quiet as a cat. He had the rifle, **[Nera]**, slung across his back. It was dark steel, with a scope ring of thin brass and one grey feather tied to the bolt. Now he stood in the doorway with the rifle held low across his hips and his feet braced across the frame. His face was pale in the moonlight, and very serious.
 
-Strent looked at his own hand and then back at the essay. "No."
+"I have the passage," Felix said. "Nobody comes in or out this way. Nobody."
 
-"The man below had one."
+"Good," said Eden.
 
-"I am sure he had a reason." Strent apologised to the paper and turned a page. "People have reasons."
+He did not kill the man. He had not been asked to, and there was no proof yet that the man had done anything worse than steal jars. He held the black gap closed, and the sleeve stayed pinned, and he kept his voice level.
 
-"You know his reason?"
+"You will tell the Committee tomorrow who gave you the bag," said Eden. "You will say the name, and the date, and the place."
 
-"I know that he is a person with a reason." Strent's pen stopped for one beat. "That is all I know, and it is enough for tonight."
+"You cannot make me."
 
-Eden took the next step. "Which words are missing?"
+"No," agreed Eden. "But the Committee can."
 
-"The second line." Strent's pen stopped, then started again. "She used to say the third word was a name, but she never said whose." He apologised to the paper and put it in a pile. "You may go. I will write a note for the workshop door. Another form for the pile."
+Eden looked at the man's boots while he spoke. They were wet at the toe, and there was grey on the leather, the same colour as the grey dust in the jars. He noted it. A man who walked through that stuff could not hide where he had walked. That was a fact the Committee could use.
 
-Vesk was already in the corridor. Eden followed him past the classroom, and the hum went on behind them for four more notes and then stopped. The corridor smelled of lamp oil and wet stone, and the moonlight from the slit below reached only the first three steps.
+The man spat on the floor, close to the spilled grey stuff. Then he went very still, because a new light had come into the room.
 
-"Strent never stands under lamps," Vesk said.
+* * *
 
-"He grades by moonlight."
+Felix did not move from the doorway. He kept his voice low. "Eden, why are we still here? We have him. We should call the guard."
 
-"He apologises to paper and hums old songs." Vesk looked at Eden's face for one second. "That is three things."
+"The guard is on the far side of the old rooms," said Eden. "It takes four minutes to walk there. He would be gone in three."
 
-"I counted two."
+"Then we should run."
 
-"You counted the hum." Vesk stepped into the dark. "Count it again later."
+"We have the passage. He cannot leave by the stairs." Eden kept his eyes on the man's sleeve. "And we have the jars."
 
-Eden stopped at the stair well and looked back through the classroom door. Strent had gone back to his essays, and the lamp on the desk burned beside him, and his own desk stayed in the moonlight, and the pen moved steadily across the page. The hand that held the pen had no bandage, and the bandage on the saboteur had been on his left hand, and Eden had not noticed which hand Strent used until that moment.
+"The jars are broken."
 
-Strent's voice came from the classroom. "Wren."
+"Some of them are not," said Eden.
 
-Eden stopped on the step.
+Felix looked at the grey stuff spilled across the boards. It had stopped moving. It lay there like wet sand in the cold light, and Felix did not look at it for long.
 
-"You left your glove on the stair," Strent said. "The one with the grey mark." He held it up between two fingers without standing. "I am not asking. I am telling you that you left it."
+"I do not like the dark in here," Felix said quietly. "I never have. The vice-headmaster does not like lamps, and nobody asks him why. Does that not seem odd to you?"
 
-Eden went back and took it. "Thank you."
+"Yes," said Eden.
 
-"You said that like a word from a list." Strent smiled and apologised to the essay. "My mother used to say that too." He hummed two notes and stopped. "No. That is not the line."
+"Good," said Felix. "I thought it was only me."
 
-Eden put the glove in his pocket and walked out before Strent could hum the rest. The corridor behind him went quiet after four notes, and the silence came back in the order the notes had been in, and he counted it without meaning to.
+It was not a lamp. It was moonlight, a long silver beam that came through the high window and fell across the benches.
 
-Vesk's voice came from the dark. "Come."
+Someone had stepped into that beam.
 
-Eden went. On the way down he wrote nothing in his book, because the book was in his coat and his hands were full with the two papers, and the grey dust on his glove was still there, and he did not want to touch the pages with it.
+He was a tall, thin man in a long black coat. He had grey hair that was neat and white at the temples, and a face that was kind and tired and a little apologetic, as if he were sorry to be in the way. He carried a small brown book in one hand and a pencil in the other. He did not carry a lamp.
 
-Vesk came up beside him on the landing. "You are counting the notes again."
+"Oh, dear," he said mildly. "Is somebody hurt?"
 
-"I am counting the pauses."
+Eden knew the voice. It was the voice from the staircase, on the first day of term, when the vice-headmaster had smiled at the new students and told them that the school was like a family.
 
-"That is worse." Vesk put one hand on the wall and looked down the stair. "If a man hums a song you know and says his mother sang it, there are two answers. One is that many mothers sing the same song. The other is not that."
+"Vice-headmaster Halvard Strent," said Felix, from the doorway, in a voice that was almost a whisper.
 
-"The other is not certain."
+"Halvard," said the man, gently. "Please, just Halvard. We are all family here." He looked at the man pinned to the frame, and then at the broken jars on the floor. He sighed. "Oh dear, you have made a mess. And you have pinned Mr Corran to a door. That is neat work, Wren."
 
-"Certainty is a luxury." Vesk turned into the shadow. "Sleep on it."
+"He was stealing," said Eden.
 
-At the bottom of the stair, he stopped again and looked at his glove. The grey dust had a shape in it: four thin lines where his fingers had been. He put the glove in his pocket without brushing it, and he did not tell Vesk why, because the shape of four fingers in grey dust was a thing he wanted to keep for one more night before he gave it a name, and the stair well held the sound of his own steps going down in four flat beats, and the fourth one came after he had already reached the door and shut it softly and locked it behind him.
+"Yes. I can see that." Strent looked at the spilled grey stuff, and his face stayed kind. "Lamps give me a headache, you know. That is why I never bring one. I can see perfectly well in the moon. Can you?"
+
+"Yes," said Eden.
+
+"Good." Strent smiled. "I was grading papers in the east tower. I saw a light go out in this room, and I thought: that is wrong. Lamps do not go out by themselves."
+
+He had seen no light go out. There had been no lamp.
+
+Eden did not say so.
+
+Strent took a step closer, into the cold beam of moonlight, and he began, very softly, to hum.
+
+* * *
+
+It was a lullaby.
+
+Eden knew it at once. It was a slow tune in a low key, with a turn in the middle that dropped and rose again, like a boat on water. He had heard it in a room a long time ago, with a candle burning, and a woman's voice above him, singing quietly so he would sleep.
+
+He had never told anyone about that voice.
+
+His right foot was on the first step of the stair. He had moved it there without meaning to, the way a man steps back from a cliff. He stood with one foot up and his weight on the other, and he did not move any further.
+
+Strent sang the first verse. He sang it softly, looking at the broken jars and not at Eden at all.
+
+Eden stood still for the length of the verse.
+
+He noticed that he had stopped breathing. He noticed the cold in his stomach. He noted both of them, as he noted everything. He did not think about why.
+
+Behind the vice-headmaster the workshop lay quiet. The benches were grey with shadow. The jars stood in their neat row, the ones that had not broken, and the grey stuff inside them had begun to move again, very slowly, toward the glass.
+
+He watched the man's face while Strent sang. The man did not look at the vice-headmaster. He looked at the floor, as if the floor had said something to him that he did not want to hear again.
+
+When the verse ended, Strent looked up.
+
+His kind eyes were very bright in the moonlight. He smiled, and it was a warm smile, as if he were pleased to see a friend.
+
+"Wren," he said. "That is a Thornmere name, is it not? Eden. Such an old-fashioned name."
+
+Eden said nothing. He did not trust his voice. Felix had stepped back from the door, and the point of his rifle had dropped to the floor, and he was staring at Eden as if he had never seen him before.
+
+"Your mother must have sung that to you too," said the vice-headmaster gently, and he turned away toward the stairs, humming softly to himself as he went.
+
+Behind Eden, Felix made a small sound in his throat.
+
+Eden kept his foot on the stair. He kept his hand on the black gap in the air, holding the sleeve of the man in grey. He did not lower it.
+
+He had never told anyone that his mother sang. Not once, in all the years since.

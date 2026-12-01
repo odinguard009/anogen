@@ -1,9 +1,259 @@
 # Chapter 88: The Cut Rope
 
-The rope on the third banner parted while the crowd was still shouting. at the second bracket, and the cloth swung out over the cobbles and. came back with a sound that made three people in the front row. step backward, and a man in a grey coat at the fourth corner. put a brass card down from his chest to his waist because a. signal given before the carts were ready was a signal that would be. wasted, and he looked along the street for the man who had cut. the rope and saw nobody, which was how a thing got broken in. a street full of people without anybody being able to say who had. broken it, and Eden watched the rope end swing from the roof with. his hands tucked into his coat and his head low and counted the parts he had brought down from the roof. Six carts still stood loaded between the third. bracket and the palace square, and the two banners on either side of. the cut rope had shadows that met on the wet stones when the. wind came off the river, and the foe was the man at the. fourth corner waiting with the card down, and the stakes were six loads. of volatile stones and a crowd that must not see a fire, and. the clock was the card going up again, and he put the four. things in a row because a person who had taken six loads out. of six carts already knew the measure of a shadow between two banners. and did not need to measure it a second time in front of. four hundred people, and he had cut the opening in that meeting of. shadows on the third swing of the cloth and now it lay flat. under the rope end, a black strip on the cobbles that no one. in the front row was looking at because they were still looking at. the banner that had nearly struck them, which was how a person used. the four breaths a crowd spent on something else to do the thing. the crowd had been paid not to notice.
+The eighth cart came down the avenue at eight twenty.
 
-Felix called one word from the bridge and it carried over the water. because the morning was still and the street had gone quiet after the. rope broke, and the word was sixth and he meant the sixth crate. on the seventh cart, because a false bottom left a rolling sound in. a path and the sound had come down the bridge into his head. while his whole body was still, and he held up three fingers and. then one because there were six carts left and the last of them. was the one that mattered, and he said afterwards that he had known. which cart held the space because a barge with a false bottom made. the same note in water that a cart with a false bottom made. in stone and he had heard both that spring, and he wrote nothing. on the card in his hand because a number written down at the. wrong moment was a number that a clerk could ask a boy to. explain, and he kept the number in his head with the relic closed. round his fingers because a thing given to a person in a yard. in January was a thing a person held when the thing it was. for began to happen, and he had held it through a warehouse and. a cellar and a barge and now a street where the sixth crate. of the seventh cart was about to be lifted by somebody who could. not be seen from the square, and he kept his eyes on the. man at the fourth corner instead of on the carts because a brass. card was a thing a person could see moving and a rolling sound. under a crate was a thing a person could only hear, and a. thing seen was a thing a person could warn about in one word,. which was how a boy on a bridge kept two kinds of watch. at once without leaving the rail, and he did not say the word. light or the word roof or the name of the person on the. roof, because the square was full of men who had been paid to. carry cards with a name on them and a name spoken twice in. a square became a name on a card before the second cart had. passed.
+Eden was waiting for it at the foot of pole eight. He had crossed the street behind the rope, between the feet of two stout men with a flag, and he knelt on the cobbles with one hand flat on the stones. The drain line was there, cold and steady under his palm. It ran away beneath the avenue, toward the river.
 
-Eden took the first of the six loads out while the rope end. swung back, and the black strip under it took the brass-rimmed stones without. a sound and held until the cloth came up again, and he took. the second load on the next swing and the third on the swing. after that, and the carts stood in a line with their canvases tied. at the corners and their drivers on the boards looking at the broken. banner because a driver who had been told to watch for a signal. watched whatever changed in the street, and a change in a banner was. a change a driver could report without mentioning a cart, and the fourth. load went in on the fourth swing and the fifth on the fifth,. and the sixth cart had a false bottom under its sixth crate with. a space the width of a loaf, and he lifted the false bottom. with one hand kept inside his coat and took the small flat thing. out of the space and put it through the black strip, and the. strip took it and shut when the cloth swung away, and the driver. of that cart got down and put his hand on a wheel because. a man who had been paid to sit on a board needed something. to do with his hands when the signal had not come, and he. did not lift a corner of his own canvas because a driver who looked under. his own cover would have to tell the man with the brass card why he. had wanted to see what was beneath it, and the six carts stood empty with the stones. in the dark below the cobbles and the black strip gone back to. being a shadow where the two banners' darkness met, and no smoke had. gone up and no person in the street had turned toward the line. of carts, which was how six loads were taken out of a parade. in front of a crowd that had been paid to look at a. different place, and Eden kept his hand on the warm stone of the. roof parapet for four breaths after the last load had gone because a. plan that had finished wanted a person to stay still for a moment. before they decided what to do with the rest of the morning, and. he had learned that from a cistern in January where the sound came. back late and a person who moved too soon missed the answer, and. the answer on this roof was a man with a brass card who. had kept it low, and he had kept it low because. the drivers had not moved and the crowd was still looking at the. broken banner, and a signal given to drivers who did not move was. a signal a man with a card would not give until he knew. why they had not moved, and that was the next four breaths of. the plan, which were not written on any card in any pocket and. were not written on the roof where the wind could have carried the. words into the square.
+He waited for the swing.
 
-Lysette stood at the Committee table in the square with her palm flat. on the Witness stone and the grey face of it turned down, and. the replay came up in the grey dust between the cobbles at the. edge of the square where the carts stood, and the first thing it. showed was the light-shaped gap with no face in it that she had. seen in snow in January and had kept out of her book for. six months, and the gap stood at the broken banner and moved along. the line of six carts and stopped at the sixth cart with the. false bottom, and it held there for four breaths while the grey dust. fell through it and went on falling when the gap was gone, and. she took her hand off the stone and shut her book because a. light-shaped gap that moved along a line of carts was a shape that. would have to be joined to a boy with a scarf before she. could put it in a form, and the page in her book had. been empty for four days and she had decided in the garden that. it would go into the room and speak for itself, and now the. page had a shape in it that she had not written and that. no clerk could read, and she wrote the hour above the empty space. and underlined nothing, and her mother came up beside her with the case. under her arm and asked whether the Witness had shown a light, and. Lysette said it had shown a gap in the grey dust where a person. had stood and that the form had a column for what a person. saw and no column for where they had stood, and her mother. said the column for what a person saw was the only one that. counted in a hearing, and she wrote a line on her own sheet. about a figure at the broken banner and did not ask about the. carts, and Lysette kept the book shut under her arm because the empty. page had acquired a shape that no form in the square had a. box for, and a shape that stayed out of a form was a. shape a person could still carry into a room where other people would. have to agree about what it meant, and the square went on with. its shouting while six carts with empty decks lined the kerb, their drivers waiting. for the card to rise from the man's waist, and neither. woman said anything about the carts because a Committee officer and her mother. had both been trained to write what they saw and neither of them. had seen the carts being emptied, and a thing that nobody saw was. a thing that stayed out of a form, which was how a shape. got carried into a hearing without ever being written on a page, and. the page stayed empty and the shape stayed in the grey dust of. the square and the card stayed at the man's waist while the crowd. went on shouting at a figure that was not there, one thing changed. in that part of the morning and he held on to it: a rope had parted under a banner, six cartloads of stones had. gone into a shadow between two cloths with no fire and no sound,. and a Witness replay had shown a light-shaped gap moving along the carts. and stopping at the one with a false bottom, and the girl who. had seen it shut the book and looked at the street where the. boy who had made the gap lay on a roof with his hands. tucked into his coat and his head down, and neither of them said. the name the crowd was shouting, because a name said at the wrong. moment reached the wrong person before the plan had finished, and the plan. had finished under six canvases where no clerk had thought to look and. no witness had been paid to stand, and in the square a woman. with Lysette's jaw carried an empty page toward a room where her mother. would sit at a table and ask her what she had seen, and. the page said what it said without a word written on it, and. that was the only honest thing the morning had given her, and she. held the book under her arm with her band straight and her face. set while the card at the fourth corner waited to be raised and. the drivers sat on their boards with their hands in their pockets and. the stones lay in the dark under the cobbles where the banners had. put them, and nobody in the square had thought to look at the. gutter where the gutter had always been, which was how a thing got. carried out of a parade in front of four hundred people who would. tell a clerk afterwards that nothing unusual had happened in the street at. all.
+The banner above the cart rose slowly, catching the wind off the water. Its shadow moved across the cobbles toward him, long and black. It reached the edge of the crowd, paused, and began to come back.
+
+Eden counted. One. Two. Three.
+
+He pushed.
+
+The black opening came up beside his knee. The straw in the cart's bed sank into it. The stones went after the straw, one after another, down the dark throat of the drain. Nobody on the pavement saw. A woman with a basket of roses laughed at something her friend had said. A small boy waved a paper lantern at the horses.
+
+The eighth cart was empty in less than a minute.
+
+Eden lifted his palm, and the opening shut.
+
+"Eight," he said quietly.
+
+He stood up and looked along the avenue.
+
+The ninth cart was at pole nine, by the bookshop on the corner. The tenth was further on, at the end of the wide stone square where the crowd was thickest. The eleventh and twelfth were still behind the glass hall, waiting their turn at the gate.
+
+Eden turned his head toward the fourth corner of the square.
+
+A man was standing there.
+
+* * *
+
+He was not in black.
+
+He wore the dark blue coat of a Seal clerk, with a silver whistle on a chain round his neck and a notebook in his hand. He looked like any other official standing at a corner, watching the crowd with a bored and careful face.
+
+But he was not watching the crowd.
+
+He was watching the rope.
+
+The rope was the thick grey cord that held up the banner for the ninth cart. It ran from the top of pole nine across the street, high over the heads of the crowd, and tied at the far end to an iron ring on the wall of a tailor's shop. From where Eden knelt, he could see it sag a little in the middle, under the weight of the cloth.
+
+The clerk lifted his hand.
+
+Eden saw the glint of a blade in it. Small and thin. A knife from a pocket, the kind used to cut string.
+
+*Foe*, thought Eden. *Not a Seal man. A man with a knife, and a clerk's coat, and a reason to be standing at that corner.*
+
+The clerk stepped toward the wall.
+
+Eden did not wait for the swing.
+
+He pressed his palm into the stones and felt for the edge of a shadow. But the shadow of the banner was on the far side of the street, and it had not yet come back. He had only the edge of the tailor's shop, and the thin shade under its awning, and the clean grey line of the wall.
+
+He pulled.
+
+The black opening came up in the shade of the awning, small and quick, the size of a dinner plate.
+
+The clerk's hand reached the rope.
+
+The knife flashed.
+
+The grey cord parted with a sharp, bright crack, the way a whip. The end of it leapt away from the iron ring and flew out over the crowd, unravelling as it went. The banner on pole nine dropped.
+
+It fell like a sheet off a line, all at once, swinging down toward the front of the crowd. The gold lantern on its cloth caught the sun. Its shadow raced across the cobbles, black and wide, straight toward the children on the front rail.
+
+Somebody screamed.
+
+The crowd surged back. Women pulled their children up. Men shouted. The rope barrier bent under the sudden press of bodies, and two boys fell over, and a basket of roses went flying across the street in a shower of pink petals.
+
+The banner kept falling.
+
+* * *
+
+Eden was already moving.
+
+He did not stand. He went forward on his knees, across the cobbles, into the path of the falling shadow. He put his palm flat on the stones in front of him, and felt the drain line jump under his hand, hard and bright, like a fish on a line.
+
+He called the edge.
+
+He found it. The falling banner's shadow was racing toward him across the street, and in the middle of it, between the banner's hem and the cobbles, there was a gap. It was small. It was narrow. It was the space between two shadows, where the falling cloth had not yet touched the ground.
+
+He pushed his hand into the gap.
+
+The black opening rose up, under the falling cloth.
+
+It was not large. It did not need to be. It only needed to take the weight of the banner, for one breath, and then let it go.
+
+The gold cloth fell into the dark.
+
+It dropped through the black circle without a sound. It was there, and then it was not. Its shadow wavered on the stones, and then folded in on itself, and was gone, and the cobbles were bare and sunlit and clean.
+
+The crowd did not see it.
+
+They saw only the rope end, lying in the street. They saw the empty pole, and the broken cord, and the clerk standing still at the corner with his knife in his hand. They saw the banner fall to the street, and stop, and lie there, crumpled on the stones.
+
+It had stopped. It had not reached the children.
+
+But it was not on the cobbles.
+
+It was not anywhere at all.
+
+* * *
+
+The clerk turned round slowly.
+
+He looked at the crowd, and at the empty pole, and at the broken rope. He looked at his knife. Then he looked down at the cobbles, where the shadow of the banner had been, and at the small black circle that was closing, quietly, beneath the sunlight.
+
+His face went pale.
+
+He raised his whistle to his lips.
+
+Eden lifted his palm from the stones and called the gold. It came up beside his hand, out of the Vault, humming softly. He did not raise it as a blade. He only let its light fall across the clerk's chest, cool and bright, and held it there.
+
+The clerk froze.
+
+He did not blow the whistle. His eyes were fixed on the thin gold line. He could not see where it came from. He could only see it touch his coat, and then his throat, and then the silver whistle on its chain.
+
+"Put it down," said Eden, quietly.
+
+He did not know whether the clerk could hear him over the crowd.
+
+The clerk could.
+
+He lowered the whistle, slowly, and let it fall back against his chest. His knife clattered on the cobbles. His hands opened, one after the other, and rose up, very high, in the sunlight.
+
+Two men in plain coats came running out of the crowd from behind him. They had been waiting by the tailor's door. One of them had a short brass tube in his hand. The other had a black card on a cord.
+
+They saw the clerk with his hands up, and the gold line on his throat, and the grey cord lying in the street.
+
+Then they saw the boy kneeling on the cobbles, with the light in his hand.
+
+The man with the brass tube lifted it.
+
+Eden did not move.
+
+Then a long, sharp sound came down from the roof of the bookshop. The brass tube jerked out of the man's hand and spun across the stones. He gasped. He clutched his wrist. He looked up at the roofs, and his face was white with fear.
+
+Eden did not look up. He did not need to.
+
+He knew who had fired.
+
+He knew the sound of a rifle with a blued barrel. He knew a bullet from that roof did not miss. Not unless the man who fired it had decided to miss.
+
+The man with the black card dropped it.
+
+He turned and ran.
+
+The clerk did not run. He stood with his hands raised and the gold light on his throat, and he did not look at the roofs, or at the crowd, or at Eden. He only stared down at the cobbles, where the dark shadow of the tailor's awning lay across the stones. He began, very softly, to hum.
+
+It was the children's tune. The one that went up and never came back down.
+
+* * *
+
+The tenth cart was waiting at the far end of the square.
+
+Its banner hung high and straight above it, untouched. Its shadow lay across the stones like a bar of black iron. The crowd was cheering again, loudly, as if the fallen banner had been a joke, and the falling rope a bit of cleverness on the part of the Seal.
+
+Eden stood up.
+
+He was shaking a little. His palm was raw where it had touched the stones. His coat was damp with the grey dust that had risen from the drain line, and his throat was dry as paper.
+
+He went to the tenth cart.
+
+He took the same road as before. He knelt. He found the drain. He waited for the swing, and then he moved. The straw went down. The stones went after it, one by one.
+
+"Ten," said Eden.
+
+The eleventh cart followed.
+
+He emptied it in silence. His face was blank and his hands were steady. The crowd cheered, the band played, and the women with the roses picked up the pink petals from the cobbles. Nobody looked at the boy kneeling in the shade of the banner. Nobody looked at the black openings. Nobody saw the clerk with the grey cord at his feet, humming softly to himself. Nobody saw the two men in plain coats, taken away by Seal guards with their heads down.
+
+"Eleven," said Eden.
+
+* * *
+
+Felix's voice came through the stone, faint and frightened.
+
+Eden had not heard him come. But the drain line under his palm shivered, very suddenly, as if somebody had struck the wall of a cellar with a hammer. And then he heard it, clear and close, coming up from the river road.
+
+*Seventh. The false bottom. It is listening again. It knows I am here.*
+
+Eden closed his eyes.
+
+He saw the gap beside pole twelve. He saw the seventh cart, waiting in the shadow of the theatre annex, with its banner hanging over it and its grey horses standing still. He saw the iron ring at the foot of the pole, shivering on the cobbles.
+
+*Long and thin and folded*, Felix had said. *Like a cloth. Like a banner.*
+
+Eden opened his eyes.
+
+"Twelve," he said quietly. "The last one. Then the seventh."
+
+He did not look at the banner of the twelfth cart. He looked at the shadow between pole eleven and pole twelve. The two banners hung almost touching. The gap between their hems was a narrow black slot on the sunlit stones.
+
+He knelt there, and put his hand down.
+
+He felt the drain line.
+
+He felt the faint, far-off ache of the hollow under the theatre corner, breathing slowly in and out, waiting.
+
+He waited for the swing.
+
+It came. The two banners swayed together, pulled by the same breeze. The gap between them closed and opened, closed and opened, like a pair of lips.
+
+*One*, thought Eden. *Two. Three.*
+
+He pushed.
+
+The black opening came up in the gap, flat and sharp, and the last of the straw went down, and the last of the stones went after it.
+
+Twenty-two.
+
+Twenty-three.
+
+The cart was empty.
+
+Eden's palm came up from the stones. The black gap shut behind it with a soft click. The two banners drifted apart in the breeze, and the sunlight fell across the cobbles, bright and clean.
+
+He stood up slowly, and turned toward the seventh cart.
+
+And then a voice came across the street, clear and cool and carrying, from the top of the north steps by the old theatre.
+
+"Eden."
+
+It was Lysette.
+
+She stood alone at the top of the steps, with her grey coat buttoned to the throat and her list in her left hand. Her right hand was pressed flat against the left side of her coat, over the brass device. Her face was very white. Her grey eyes were fixed on the street.
+
+She had seen it all.
+
+"Wait," said Lysette. "I am going to look at the cart."
+
+She lifted the brass device from her coat.
+
+It caught the sun, and shone, small and bright in her hand. Then she turned the first wheel, carefully, and the faint pale light came out of the lens, and fell across the cobbles at her feet.
+
+The street began to play itself back.
+
+It was like watching a dim picture on the ground. The crowd, faint and grey. The banners, folded and unfolded. The cart with its grey horses. The gap between the two banners, and the boy kneeling in the shade, with his palm flat on the stones and his face turned up toward the light.
+
+Lysette's pencil was already moving.
+
+She did not look up. She did not look at the crowd. She only watched the light. She wrote fast, in small square letters: the time, the place, and the shape of the thing she saw in the lens.
+
+Then she stopped.
+
+Her hand went still on the page.
+
+In the replay, in the middle of the street, where the boy had knelt, there was a gap in the light. It was exactly the shape of a standing boy. And the light was beginning, very slowly, to fill it.
+
+Lysette lifted her eyes from the brass. She looked straight down the street, toward the seventh cart, the iron ring, and the shadow beneath pole twelve. The hollow was waiting there.
+
+"Wren," she whispered, so quietly that only the stones could hear.
+
+"Did you see it?"
+
+"Yes," said Eden.
+
+Lysette turned the wheel again, one notch further, and the white light in the lens grew brighter, and steadier, and began to hum, faintly.

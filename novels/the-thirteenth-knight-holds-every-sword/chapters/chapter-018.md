@@ -1,111 +1,149 @@
-# Chapter 18: The Boy With the Light
+# Chapter 18: The Boy Who Listened
 
-Ysolde gave the order on a slip of paper with no heading and one sentence: watch Rowan without Rowan noticing. Eden read it in the palace corridor while a clerk carried a stack of forms past him. He folded it into his coat with the black card and the note about the bakery.
+The order came in a plain grey envelope, one afternoon, with no seal.
 
-"Why Rowan?" he asked.
+Eden found it in his dormitory locker, under his spare shirt. The paper inside was thin and white, and the handwriting was Ysolde's. It was short, like all her notes.
 
-"Because someone wrote watch the boy with the light, and there is only one boy in this school who carries his own light." Ysolde shut the drawer in her desk and put the key in her sleeve. "You will not follow him through the hall. He sees everything in the hall."
+*Watch Rowan. Do not let him know you are watching. He will notice everything except danger, so do not be dangerous. Report each evening. Y.*
 
-"Where, then?"
+Lysette found him in the corridor that morning, with the roll of white bandage under her arm again. She did not say good morning. She took his right hand, turned it palm up, and looked at the knuckles under the cloth.
 
-"The lower city. He goes there on Thursdays to buy paper for his lanterns." Ysolde looked at him over her glasses. "And do not let him see you."
+"You have been using it," she said.
 
-Ysolde kept talking while she worked, because a person who filed papers could say things without looking up and call it a conversation. She said the Lantern Ball had four hundred guests and a hundred lamps and one band, and that Valerius had asked for a guard list and she had given him one. That Lysette had asked for the same list and she had given her a shorter one, and that the difference between the two lists was the whole problem of the palace in one sheet of paper. Eden counted the sentences and did not answer any of them because none had been asked as a question.
+"It is a hand."
 
-Eden went on Thursday at four, which was an hour before Rowan usually left. He took the west gate because the guard changed at three. Rain had wet the lower city since morning. The mana-lamps came on early in the narrow streets. A man in a grey coat walked three streets behind him and stopped whenever Eden stopped. Eden did not look at the man because he was watching Rowan, who came out of a stationery shop with a roll of paper under his arm and a loaf in his hand and talked to the shopkeeper for four minutes about the price of wire.
+"It is a hand with a cut across it that I bandaged badly, because I was angry." She unwound the cloth, slowly, and checked the skin beneath. It was healing well. She did not say so. She only nodded, once, and wound a new strip round, loosely this time. "There. Now it will not hurt when you write."
 
-Rowan noticed everything except danger. He noticed the colour of the paper, the price of wire, the loaf going stale. The fact that a girl across the street had new boots. But he did not notice the man in grey who crossed behind him twice. Eden counted the man's steps and kept them in his head.
+"I am not writing much."
 
-The stationery shop had three shelves of paper and a wire reel hanging from the ceiling. Rowan touched everything he asked about, and the shopkeeper kept moving the loaf out of reach of his hands. Eden stood outside under a lamp that did not work and watched the man in grey cross the street twice, and the man's coat was the same grey as the coat in the bakery memory. That was either a coincidence or a uniform, and Eden had learned to treat both as facts until one of them paid off.
+"You are writing a great deal. I have seen your reports." She tied the knot with care. "Do you write about me?"
 
-At the canal bridge the man in grey came close enough to touch Rowan's sleeve. Eden stepped into an unlit lane between two warehouses and opened a black opening in the shadow of a wall. The shadow had a hard line where a lamp on the bridge ended. The opening was wide enough for one person, and he made it in two taps. The man turned because he heard the sound of the shadow closing. Eden put one hand on his shoulder and pushed him into the dark. The man went in feet first and did not shout because the opening took the sound with him, and Eden shut it on the empty lane.
+"Only the times," said Eden.
 
-He did not look where it led. A black opening was a road, and roads had ends he did not show people. The man would wake in a cellar behind the exchange with no memory of the walk. Eden counted ten breaths to make sure the lane stayed empty, then stepped out and walked toward Rowan, who had turned round because the paper had slipped from under his arm.
+Lysette's mouth moved at one corner. "That is worse," she said, and walked away.
 
-"Did you hear something?" Rowan asked.
+Eden read it twice. Then he folded it and put it in the book of grammar, at page forty, beside the black card with the red flower.
 
-"A door," Eden said.
+He thought about the words *notice everything except danger*. He thought that Ysolde had chosen them carefully, and that she was probably right. He had never known her to choose a word by accident.
 
-"Where?"
+* * *
 
-"Behind us."
+Rowan noticed everything.
 
-Rowan looked at the lane, then at Eden, and grinned. "You are always opening things." He picked up his paper and held out the loaf. "Hungry?"
+He noticed the new bandage on Eden's hand, and asked about it three times. He noticed that Clara had stopped sitting next to Felix at lunch, and asked Felix if he had done something wrong. He noticed that the library's third chair had a cushion on it now, and that a girl from the first year had been sitting in it, and he asked her if she wanted a bun. He noticed the bird on the sill of the drill yard window, and named it *Gerald*.
 
-"Technically."
+He did not notice the man in the grey coat, 
 
-Rowan handed him half the loaf and talked the whole way back about wire. Eden listened and counted the replies that Rowan did not need. He noted that the man in grey had not followed them because the man was asleep in a cellar that nobody would find before morning.
+Eden watched for him, all that week, and he saw nothing. But one evening, when Rowan walked home from the chapel steps alone, Eden saw a figure step out of a doorway at the far end of the street and fall in behind him.
 
-At the palace, Ysolde read his note about the grey coat and the two crossings and the cellar. She put it in a drawer that had no label. "Alive?"
+The figure was thin and quick. It wore a dark cap, and a cloth scarf pulled up to the nose, and it did not look back.
 
-"Yes."
+Eden stood in the shadow of the chapel wall and let them both go by.
 
-"Where?"
+* * *
 
-"In the dark."
+The Ball was in nine days.
 
-"Good." She took out the exchange call list and put it beside his note. "Compare these."
+It was on everybody's lips now. The lantern Ball would be held in the great glass hall, on the twelfth of the month. There would be music and lamps and a long supper table. Every student in the school had a card, and every card had a name on it. The Committee had printed the list in a pale green book, and Lysette had asked Eden to check his own name three times for spelling.
 
-Eden looked at the circled name on the call list and at the line about the boy with the light in Ysolde's order. He saw what he had seen the night before without knowing he had seen it: the exchange list was the Ball guest list. The circled name was a guest, and the Ember who watched Rowan had been choosing which guest to take.
+One morning the list went up on the noticeboard by the library door.
 
-"The Ball," he said.
+Eden read it at lunch. He did not stop to look at any names but one. He saw the names of Year 5, one after another, in neat black type. He saw Rowan, with Clara beside him, and Felix, and Seraphine, and at the very bottom of the first page, a line he had seen before.
 
-"In nine days." Ysolde put both papers in the drawer and locked it. "You will attend, because Lysette will drag you if you do not, and Valerius will be there with his council guards, and Seraphine will be there with her jokes, and Rowan will be there with the light someone wants." She turned the key. "Keep them all alive."
+*Guest of the king. Escort: to be arranged.*
 
-"All four?"
+Then he noticed the other names, the ones that had been added by hand, in pencil, in the margin. He had seen those names before too.
 
-"All four, and the king's secretary, and the Duke if he comes, which he will, because he reads the same invitation as everyone else." Ysolde put a clean sheet on the pile and wrote on it without looking. "I want a list of who stands where at eleven. Not a story. A list."
+They were the same as the list on the desk in the exchange, the night the Veil had called the families. Every name was the same.
 
-"You will get it."
+Eden stood very still in front of the noticeboard.
 
-"You always say that." She wrote for four seconds and stopped. "Say it like you mean it."
+Behind him a voice said, cheerfully, "Wren! Are you reading the Ball list? Are you going to ask someone? You should ask someone! Ask Lysette! She will say no, but she will say it nicely, and that is almost the same thing."
 
-Eden looked at her hands on the paper. They were steady and there was ink on the second finger of the right hand. She had not wiped it off because a person who wrote all day kept the ink as a record of work. "I will bring the list."
+It was Rowan. He had a bun in one hand and a sticky smile on his face. He looked at the list, and then at Eden, and then he stopped smiling, very slightly, and tilted his head.
 
-"Better." Ysolde put the paper in the drawer and shut it. "Go before I think of another question."
+"Why are you looking like that?" he asked. "You look like a closed door."
 
-"Will you tell the king?"
+"I am reading," said Eden.
 
-"The king already knows." Ysolde took the key out of the lock and put it back in her sleeve. "He asked me to bring a second envelope and I did not. That is the same conversation in a different room."
+"Oh." Rowan thought about this. Then he patted Eden on the shoulder with the hand that had the bun in it. "Well, you read very well. I am not good at reading. Lysette says I skip the long words. Do you skip long words?"
 
-Ysolde called after him from the door of the office. "Wren."
+"No."
 
-He stopped on the carpet with his hand on the frame.
+"That is good," said Rowan. "Then you can read the whole list out to me. I will be the one who listens." He beamed, and took a bite of his bun. "Clara says I should listen more. I think she is right. I am going to try it, Wren. Starting now."
 
-"Do not tell Lysette about the grey coat until she asks." She kept her eyes on the drawer. "She will ask, and when she does the answer will be evidence. If you tell her first it becomes a secret, and secrets make her angry."
+He stood beside Eden in front of the list and did not say another word for almost a minute. Eden found that he was reading more slowly than he needed to, so that Rowan could keep up. It was the first time anyone had asked him to be patient with them. Eden could hear him breathing. It was slow and steady, and it made no sound at all, as if Rowan had truly decided to listen.
 
-"Is that a rule?"
+* * *
 
-"No." Ysolde shut the drawer. "It is a kindness, and I will deny writing it down."
+Later that week, the Ember came for Rowan.
 
-Eden went back to the academy in the rain. The roof garden was empty, and the trowel remained in the bed with its handle aimed at the stair. The green stem had grown two new leaves while he had been in the lower city. He stood over it for four breaths and did not touch it. Then he sat on the wall with his coat up to his chin and watched the sky over the south, where a grey line lay along the horizon and did not move.
+It was in the lower city, at dusk. Eden had followed Rowan there on his own time, after the chapel bell, because the note had said *report each evening*, and the lower city was the only place Rowan went without his friends. He went to buy bread for the children at the blue-and-gold bakery. He always did. He had told Eden so himself, a few days before, in the middle of an unrelated story about a goat.
 
-A bell rang twice in the west yard and the lamps came on in rows, and a prefect went past with a lantern and called curfew in a voice that had been used all week. Eden waited on the wall until the sound went down the stairs and out of the building. The roof smelled of wet thyme, and the grey line over the south was still where it had been at four. He counted the minutes between the two bells because a thing that did not move was easier to count than a thing that did.
+The street was narrow and full of shadows. The lamps had not yet been lit. Rowan walked quickly, with his hands in his coat pockets and his head bent against the wind.
 
-Rowan came up the stair with his roll of paper and half a loaf, and he sat beside Eden without asking. He said that the lanterns for the Ball needed wire and he had bought too little wire. Eden said the shop on Bell Lane sold wire by the span. Rowan said that was useful information and asked how Eden knew, and Eden said he had walked past it. Rowan said that Eden walked past everything and noticed more than anyone. He said it as a joke because Rowan said most things as jokes. Eden did not tell him that somebody had tried to take him that afternoon.
+Behind him, the thin figure in the dark cap walked faster.
 
-"Lysette will want to know about the paper," Rowan said.
+Eden did not follow them down the street. He turned into a lane on the left, a short unlit passage between two warehouses, and he went along it in the dark, counting his steps. At the end he came out behind the bakery wall, in a small yard full of empty crates.
 
-"She will see it."
+He stood in the yard and waited.
 
-"She writes everything down." Rowan broke the loaf and gave Eden a piece. The bread was still warm from the shop. "She wrote me up for a crooked collar yesterday and then crossed it out. I do not know what that means."
+He heard the footsteps first. Then Rowan's voice, low and friendly. "Excuse me? Sorry, are you lost?"
 
-"It means she changed her mind."
+The thin figure answered. It was a man's voice, soft and rough. "Looking for a boy with a light. Big lad. Lots of hair. Talks too much."
 
-"About the collar?"
+"Oh, that is me," said Rowan, delighted. "Well, I am not lost. I am going to the bakery. Would you like a roll? They have very good rolls."
 
-"About many things."
+The footsteps stopped.
 
-Felix came up behind Rowan with a card in his hand and gave it to Eden. Eden read it and gave it back. "Joke twenty-six," Felix said. "You did not laugh."
+Eden moved.
 
-"I did not know it was a joke."
+He did not run. He walked across the crates to the wall, and he put his hand flat against the rough brick, where a thin strip of shadow lay between the wall and the nearest post. He pressed, very lightly, and felt the shadow give under his palm, the way water gives under a stone.
 
-"That is why it is twenty-six." Felix put the card away and sat on the wall with his knees drawn up. "Seraphine says I keep cards so I can prove I was there."
+A black opening appeared in the shadow of the wall. It was the size of a door, but it was not a door. It was only a place in the dark where a man could step, and not come out again.
 
-"Were you?"
+The thin figure in the dark cap turned round, startled, at the sound of the crates shifting. He saw Eden standing at the wall, in the middle of the yard, with his hand on the brick.
 
-"Every time." Felix looked at the south. "I was in the lane too, but I did not see the man go in, so I cannot write that part."
+He opened his mouth to shout.
 
-Rowan took that in and looked at the grey line over the south. He said that the weather was strange for November. Eden said it was not weather, and Rowan asked what it was. Eden said he did not know yet, which was true. Rowan said that was the first honest thing he had said all week and he would write it down in his own book if he had one. He did not have one, so he said he would remember it instead.
+He did not finish the word. The shadow behind him took him, quickly and quietly, the way a tide takes a child's sandcastle. One moment he was standing there in the yard, and the next he was gone into the dark, and the opening closed with a soft sound, like a breath being let out.
 
-A tram bell sounded under the wall, and a lamp came on in the west yard. The grey line over the south held its place. Eden counted the seconds between the lamp and the bell. He had a number for it by the time Rowan went down the stair. He kept the number because it might matter at the Ball. He did not say why it might matter, because Rowan would ask and Rowan noticed everything except danger. "Nine days," Rowan said from the stair, and Eden said "Nine," and Rowan went down with his paper under his arm and his loaf in his hand. The grey line held the south while the lamp in the west yard made one short circle of light on the stone and went out, and Eden wrote the number of seconds in his head where no one could read it and kept it for the eleventh bell, and the roof went quiet with three people on it and one grey line over the south that did not move in the whole time he watched, and he counted the breaths until the trowel in the bed cast a shadow across the path and told him the hour, and then the light went out and he went down after curfew and nobody stopped him on the stair that night and locks himself in.
+Rowan turned round, bewildered. He looked at the yard. He looked at the crates.
+
+"Wren?" he called. "Is that you? I thought I heard somebody talking."
+
+"It is me," said Eden, from the shadow of the warehouse. He did not step into the light. "Go and buy your rolls, Rowan. I will be right behind you."
+
+"Oh good!" said Rowan, and he went off down the street whistling, with his hands back in his pockets, and he did not look round once.
+
+* * *
+
+Eden found the Ember later, in an empty cellar under a shop on Tanner's Row.
+
+It was asleep. It lay on a pile of sacks in the corner, with the dark cap over its face and its scarf pulled down. It was breathing slowly. There was no one else in the cellar, no door, and no window. Eden had made sure of that before he opened the way down.
+
+The cellar smelled of damp sacking and old coal. A single line of light came down from a grate high in the wall, and it fell across the sacks in a thin white bar. Eden stood in the bar of light for a moment, looking at the man's face, and then he stepped out of it.
+
+He knelt beside it and took the cap off.
+
+It was not a Veil. It was a man, thin and grey-cheeked, with a scar across his chin and a rose tattooed on the back of his left hand. The rose was dark red, with its petals folded in. Eden looked at it for a while.
+
+He took the man's wallet from his coat and opened it. There was a single piece of paper inside, folded in four. It was a copy of a list. The list had one line on it, handwritten in careful blue ink.
+
+*Rowan. Alive. The night of lights.*
+
+Eden folded the paper and put it in his own coat, beside Ysolde's grey envelope.
+
+He stood up. The man on the sacks went on breathing, slow and easy, and did not wake.
+
+Eden climbed the cellar steps into the cold night, and shut the trapdoor softly behind him, so that the man would wake to the same damp dark he had gone to sleep in, and walked back up the lower city alone, through the blue light of the new lamps. Somewhere ahead of him, very faint, a bell began to ring the hour.
+
+He did not count it. He was tired, and his hand ached under the new bandage, and the lamps of the old city slid past the window of the last tram, one after another, like beads on a string. He thought about the words on the paper. He thought about the man's rose, and the way the cellar light had fallen across his sleeping face. *The night of lights.* He thought about nine days, and a glass hall, and a boy who listened now, starting that very evening, and who would have to be watched on the night when the lamps were brightest.
+
+Back in the dormitory he sat on the bed with the grey envelope in one hand and the list in the other. Both were thin. Together they weighed more than he had expected. Rowan was asleep in the bunk above, snoring softly, with one arm hanging over the edge. Eden counted the snores twice to make sure he was not being watched by anyone else in the room.
+
+He wrote it all down in the report, that night, in plain order, with the times.
+
+At the bottom of the page he wrote one more line, and he did not cross it out.
+
+*The Ball is in nine days. They want him alive.*

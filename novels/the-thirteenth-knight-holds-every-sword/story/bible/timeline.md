@@ -1,12 +1,13 @@
-# Timeline (reference). PR = Pale Reckoning (years since the First Breach). Story opens autumn PR 112.
+# Timeline (reference). PR = Pale Reckoning: years since the Reckoning (PR 0, the year the Pale crossed onto human land and the king's council began the count). BR = years before the Reckoning (the Breach is about BR 550, 500-600 years before PR 0). Story opens autumn PR 112.
 
 ## Before the Breach
-- Before worlds: the Ten Sovereigns of the Sepiroth make worlds together. Kaurveth (Want) devours worlds and is cast beneath the Void; Melchsee (Ending) sits on the throne as the lid. Myrrhen dissolves into Elysmar as mana. Melchsee and Sepiroth war over the remnants. About 3,000 years before PR: Vehra's Binding of Thrones seals the gods' wills into mortal hosts on Elysmar, passing on death; Melchsee stays free as the lid; Sepiroth is bound to the Vault's gate (gods.md, gods-hosts.md).
+- Before worlds: the Ten Sovereigns of the Sepiroth make worlds together. Kaurveth (Want) devours worlds and is cast beneath the Void; Melchsee (Ending) sits on the throne as the lid. Myrrhen dissolves into Elysmar as mana. Melchsee and Sepiroth war over the remnants. About 3,000 years before the Breach: Vehra's Binding of Thrones seals the gods' wills into mortal hosts on Elysmar, passing on death; Melchsee stays free as the lid; Sepiroth is bound to the Vault's gate (gods.md, gods-hosts.md).
 - Ages ago: the Emperor of Void rules the Void from the Throne of Nothing; Ten Pillars and nine sleeping legions serve him; beneath him lies the Hush. The Dragon Sepiroth rules Heaven Gate and keeps the Vault; its Valkyries glean holy weapons from dying worlds. Dragon and Emperor: enemies for ten thousand years.
 - Halveren is a patchwork of realms: Verandel (House Aurenmark) and eleven other kingdoms, plus Skarnheim and the Aurelis See. House Argentine has served the Aurenmark crown for centuries.
 
 ## Breach and conquest
-- PR 0: the weary Emperor's throne thins; the Hush cracks Elysmar's pole (the Wound). The Dragon pulls every relic into the Vault (Night the Relics Vanished). Valkyries begin gleaning on the southern fronts.
+- BR 550 (the Breach): the weary Emperor's throne thins; the Hush cracks Elysmar's pole (the Wound). The Dragon pulls every relic into the Vault (Night the Relics Vanished).
+- PR 0 (the Reckoning): the Pale crosses the southern fronts onto human land; the king's council starts the count. Valkyries begin gleaning on the southern fronts.
 - PR 0-61: Glaceren, then Ruhnmara fall (slow era).
 - PR 9: Hallowcrest founded by the then-king.
 - PR 40: the Tailor first recorded.

@@ -30,6 +30,26 @@ def chapter_numbers():
     return [n for n, _ in chapter_files()]
 
 
+HTYPES = {'question', 'threat', 'reveal', 'reversal'}
+
+
+def htype_problems(text, name='outline'):
+    """Hook-type rule (locked setting 24): htype must be one of four values; no run of 4 same types in a row."""
+    out, prev, run = [], None, 0
+    for line in text.splitlines():
+        m = re.match(r'Ch (\d+) .*?\| htype: (\w+)', line)
+        if not m:
+            prev, run = None, 0
+            continue
+        n, h = int(m.group(1)), m.group(2).lower()
+        if h not in HTYPES:
+            out.append(f'{name}: ch {n} htype {h!r} is not one of {sorted(HTYPES)}')
+        run = run + 1 if h == prev else 1
+        prev = h
+        if run >= 4:
+            out.append(f'{name}: ch {n} is the {run}th hook of type {h!r} in a row (max 3): rotate the hook type')
+    return out
+
 def check(lo, hi):
     R = []  # (level, where, message)
 
@@ -99,6 +119,26 @@ def check(lo, hi):
         add("ERROR", f"debts.md:{i}", msg)
     for i, msg in d_warn:
         add("WARNING", f"debts.md:{i}", msg)
+    import reveal_guard
+    for level, where, msg in reveal_guard.check(lo, hi):
+        add(level, where, msg)
+    import feel_check
+    _rows, _fw = feel_check.check(lo, hi)
+    for level, where, msg in _fw:
+        add(level, where, msg)
+    for level, where, msg in outline_comedy_warnings(lo, hi):
+        add(level, where, msg)
+    import romance_check
+    _rb, _rf = romance_check.check(lo, hi)
+    for level, where, msg in _rf:
+        add(level, where, msg)
+    import genre_check
+    _gr, _gf = genre_check.check(lo, hi)
+    for level, where, msg in _gf:
+        add(level, where, msg)
+    import canon_check
+    for level, where, msg in canon_check.check():
+        add(level, where, msg)
     known = canon_tokens()
     seen = Counter()
     for n, raw in texts.items():
@@ -110,6 +150,10 @@ def check(lo, hi):
     for w, c in seen.most_common(12):
         if c >= 3:
             add("WARNING", "names", f"'{w}' appears {c} times in ch {lo}-{hi} but is not in canon_names.txt")
+
+    for f in sorted((STORY / 'outline').glob('arc-*.md')):
+        for msg in htype_problems(read(f), f.name):
+            add('ERROR', 'hooks', msg)
 
     # arc length and novel total policy (owner order 2026-11-29, locked setting 21)
     try:
@@ -153,6 +197,24 @@ def check(lo, hi):
         add("INFO", "context", "no context cache (normal outside a batch)")
     return R, checked
 
+
+
+def outline_comedy_warnings(lo, hi):
+    """WARNING for every outline chapter line that carries no comedy beat (owner order 2026-11-30)."""
+    out = []
+    for f in sorted((STORY / "outline").glob("arc-*.md")):
+        for line in read(f).split(chr(10)):
+            m = re.match(r"^Ch (\d+) \|", line)
+            if not m:
+                continue
+            n = int(m.group(1))
+            if lo is not None and n < lo:
+                continue
+            if hi is not None and n > hi:
+                continue
+            if "comedy:" not in line:
+                out.append(("WARNING", f"outline ch {n}", "no comedy beat in the outline line (add 'comedy:' naming who, what, where; or 'comedy: none (tense chapter, dry aside after the danger only)')"))
+    return out
 
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]

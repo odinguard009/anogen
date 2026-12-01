@@ -1,29 +1,175 @@
-# Chapter 46: The North Lane
+# Chapter 46: Forty
 
-The camp had forty people in it and Eden had to get. them out without being seen. He stood at the kitchen step and looked at the yard. The step was on the west. and the side gate was in the south wall. The main gate burned in the north-east. A supply wagon stood in the north lane with one wheel in. a rut. Husks came up through a crack under the cook store in the. middle of the yard. and grey-coated Ember raiders ran between them. Their muskets smoked and failed in the mana haze off the fire. Two dark figures in black plate held the south end of the. lane and did not move.
+The fire did not stay on the east fence for long.
 
-Eden counted what he could see. Forty people. and three burning oil lines. One wagon. and two dark figures. The gate under the stone widened. and warmth came up through his boot into his leg. He put one hand on the wagon wheel and held it still. The wheel stopped in the rut. Its shadow lay long across the lane because the fire was behind. it. The shadow ended in a straight line where the firelight stopped. Eden tapped the shadow twice with two fingers. A black opening appeared under the wagon. It went down into the dark below the stone. The wagon stayed where it was. and the shadow stayed where it was. The opening waited and held no light.
+It ran along the oil lines like a river finding a path. It went under the old stones, up the dry wood of the stores, and into the stable behind the kitchen. Within the hour, smoke rose from every side of the camp, thick and black, and the lamps were lost in it.
 
-Lysette came up on his left with a gun low at her. hip. "North lane," he said. "The wagon." She looked at the shadow. Then she looked at his hand on the wheel. She wrote nothing and put the book under her arm. She had learned to write later when the thing had already happened. The cook came off the step with a ladle in his hand. and a dozen students behind him. and eden pointed at the south gate with two fingers. The cook moved them south without asking why. A student asked what was going on. The cook said bread. A cook with a ladle had only one answer ready and it. was safer than the true one.
+Eden stood on the cold side of the wall with the Mawgate tearing open under his boots, and he did the only thing he could think of.
 
-A Husk came up through the crack with grey flesh sliding over. the musket ball in its chest. An Ember raider behind it fired into the haze and the ball. went wide and struck a barrel. and the barrel burst and the oil in it caught. A new line of fire ran across the yard. The raider drew a blade and came on. Eden kept his hand on the wheel. The wheel creaked. and the shadow held. He did not look at the raider because a person who watched. a foe could not also watch a shadow, and the shadow was. the thing that would get forty people out. He tapped the shadow a third time and made the opening wider. The lane under the wagon went dark from the wagon to the step.
+He ran.
 
-Felix came down from the ration shed with his bow in its. case and stopped beside the wheel. He looked at the opening and then at Eden's hand. He did not ask. He put one hand on the nearest student's shoulder and turned the. boy toward the south gate. and the boy went. Felix turned the next one. He worked without a word because a boy who had heard his. name said back in the dark had learned that quiet kept people. alive. He counted each student he sent and held the number in his. head. When the last one moved he came back to the wheel and. stood where Eden stood and said nothing at all. That was his answer to the opening and it was a good. one.
+He ran along the outside of the east fence, in the frost and the steam, until he reached the place where the wall gave way to the old north lane. He could see the camp from there, through the smoke. The main gate was burning, high and gold, and the north lane ran straight down from the gate to the kitchen step. The kitchen step was the last clear stone in the yard.
 
-The Husks came up the north lane at the step. Ten of them. and then twelve. The dark figures in black plate moved into the lane ahead of. them and made a wall that the Husks had to go through. The figures did not strike. and they only stood. A Husk tried to go around the west edge and found a. black opening where the step had been and went into it feet. first. and another followed. The rest came on in a line because a line was the. only thing they knew, and the line led under the wagon. Eden took his hand off the wheel and put it on the. shadow itself. He pressed down once. The opening took the whole line. The sound of feet stopped in the middle of a step. The lane was empty from the wagon to the step and the. fire went on burning on both sides of it.
+On the north lane, a supply wagon stood on its side, with its wheels still turning in the mud.
 
-The cook stood on the south path and counted the students into. the gate. He counted to forty and stopped. Then he counted again because a man who had lived through nine. winters on a wall did not trust the first count of anything. He got forty again. He said the number out loud. Lysette wrote it in her book with the hour under it and. underlined both. The two dark figures came back up the lane and stood beside. the wheel with their white thread faces turned toward the crack in. the yard. They had not killed a person. That was the law they kept even in a burning camp and. Eden had not asked them to break it.
+And behind it, the Husks were coming.
 
-The step at the west end had its own fight and Eden. reached it after the lane was clear. A Husk had got between the students and the kitchen wall and. Rowan was in front of it with his shield low and his. spear back. The thing reached with two grey arms. Rowan pushed the shield edge into its shoulder and the arm slid. off the wood. He brought the spear point up under the jaw where grey skin. met the neck. Gold came out of the spear tip in a short burst and. the Husk fell back against the wall and stopped moving. **[Ithe]** was the word Rowan said when Felix asked later. The gold had gone out of him and left him cold. He sat down on the step after one use and put his. hands between his knees because the cold came up through his chest. and his fingers would not close. Clara put one hand on his arm and told him to breathe. He did. The cold stayed. That was the cost and he paid it without complaining because a. boy who spent gold had to sit down somewhere.
+* * *
 
-Clara planted her staff in the stone joint beside the step and. the green line ran out of the brass cap and into the. crack where a second Husk was coming through. The line touched the grey flesh and the Husk stopped where it. was. Clara felt the blow in her own face and turned her head. a little. The line held. A third Husk came over the low wall behind the first and. the green line went up and took it in the throat. Clara's nose began to bleed and she wiped it with the back. of her hand and kept the line where it was. **[Wyl]** was the name Felix wrote on his card when she said. it. One line, one blow felt, and a cost that stayed in her. face. She had used it four times that morning and each time the. green came back slower. The grass in the joint at her knee went green for one. second where nothing had grown all winter. Then it went grey again. Eden saw it and said nothing because a thing that happened for. one second was a thing a person could doubt later, and he. wanted doubt on his side.
+There were forty people in the yard.
 
-More Husks came over the wall and Rowan stood up with his. spear again even though the cold was still in him. He put the butt into the stone and held the point steady. Clara pulled the green line back and sent it into the joint. Lysette came behind them with one gun up and a clear shot. into the grey throat of the nearest one. The slug went in and the thing dropped on the step. She stepped over it and put the second slug into the next. one and the step was clear for four breaths. Four breaths was enough for the last students to run past them. toward the south gate. Rowan did not cheer. Clara did not speak. They stood in the places they had been put and watched the. wall where the next one would come from, because a wall that. had given up three foes usually had a fourth ready, and the. group had learned not to look away after three.
+Eden had counted them through the smoke, in the glimpses the wind gave him. Cooks and clerks, and the wives of two sergeants, and three children who had been asleep in the infirmary. A grey-haired officer with a bandaged arm. The young clerk from the Seal office, who had come up with the cart from the capital and had not gone home. They were all crowded on the kitchen step, pressed against the wall, with the fire on one side and the wagon lane on the other.
 
-Valerius came in from the east with Lance One, the group above. ours, behind him and a pale wall in front of him. He was late and he was furious. The wall went up between his group and the fire and held. for ten steps. Frost grew on its face for one breath and then went away. He saw the camp burning behind it and stopped for four beats. with his jaw set and his hand still on the wall. Then he shouted an order and the group behind him spread out. along the south path and took the students from the cook's hands. He did not look at Eden. Eden stood at the step with his hood down and his hands. in his pockets and his shoulders round, which was the shape of. a boy at rank eight who had been told to stay out of sight and had managed it in front of a fire,. and Valerius went past him twice without seeing him, which was how. a cover held when a person had spent the whole morning practising. it.
+The Ashen men were in the yard too.
 
-Okoru was cut off at the north end behind a line of. fire and the two dark figures went to him without being asked. and stood on either side of him while he came down the. lane with his one arm under his coat and his stick in. his hand. He came through without a scratch and stopped at the step and. looked at the empty lane and then at Eden. He said one word. "Good." Then he looked at the grass in the joint where it. had been green and said a second word. "Late." Eden did not ask what was late. Okoru tapped his stick on the stone twice and went to the. south gate to count the students himself, because a man who had. held a thread around a Husk's wrist knew that the first count. of a thing was the one that would be wrong, and the. cook's forty had already been counted twice and Okoru made it a. third.
+They came out of the smoke in twos and threes, in their grey cloaks with the ash-grey bands on their arms. They carried muskets. The muskets were fouled with the fire's haze, and they fired in fits and starts, with a wet cough and a shower of sparks. But they fired at the step.
 
-The yard kept burning. The gate under the cook store kept widening and the grey light. came up through the crack in slow lines that moved across the. stone. The oil lines burned down to dark cord and the line at. the seam where the third cord had been wet stayed dark and. gave no edge at all. Eden looked at that dark line and kept it for the rest. of the fight, because a line that gave no edge was a. fact that would have to be used before the night was over. and he had no dry cord left to lay. He took the scarf from under his coat and put it round. his neck where the smoke was thinnest and went after the others. toward the south gate. The cook had counted forty. The cook had counted twice. The group had got them out. That was one change in a day full of things that did. not change, and Eden held on to it because it was the. only count that had ended as he wanted.
+They fired at the people on the step.
 
-Clara sat down on the step again before she reached the gate. She had been holding the green line in the joint and the. cost had caught up with her in the middle of the last. blow. Her hands shook and she put the staff across her knees to. keep it still. Rowan came back and knelt beside her with his spear stuck in. the stone. He asked if she could walk and she said yes and did. not stand up. He waited. She stood up after four breaths and took two steps and stopped. A conscript boy had been left behind the kitchen wall with a. broken leg and no one had seen him in the count. Clara pointed at the boy and started back toward the yard. Rowan caught her sleeve and told her he would go. She took her sleeve out of his hand and went anyway because. the green line belonged to her and a broken leg was a. thing she could close, and she had already paid for four blows. that morning and one more would not change the number in her. head. Eden watched her go back into the smoke with her staff in. her hand and her shoulders straight, and the scarf stayed round his. neck and the count of forty stayed wrong by one, and the. grey light from the gate came up behind her and made a. straight line on the stone where she had been sitting.
+Eden heard Lysette's voice above the roar of the fire. She was on the kitchen step, shouting names, her list in her hand. "Keep close! Keep the children low! Hold the wall, do not move until I say!"
+
+She was shielding a small girl with her own body, and her face was grey with smoke.
+
+Okoru was on the north side of the yard, and he was cut off. Eden could see him through the haze, a tall figure in the glare of the burning gate, with the Husks moving round him like the sea round a rock. He had his one arm up, and he was shouting orders, and the orders could not reach the step.
+
+The wagon began to roll.
+
+It was big and heavy, and the Husks had got their long grey hands on its back. They were pushing it. Slowly at first, and then faster, down the north lane toward the kitchen step, with the wheels screaming in the mud. Behind it came a flood of grey, low and quick, and the ground shook under them.
+
+Eden knew what would happen when the wagon reached the step. He could see the people crowded there, and the children, and the clerk with his hands over his head.
+
+He stepped out into the lane.
+
+* * *
+
+"Eden!"
+
+Rowan came running out of the smoke at his left, with a baton in one hand. It was a plain wooden baton, the sort the drill masters carried, but a band of gold had been bound round its middle, and the gold was catching the firelight. His face was black with soot, and he was shouting at the top of his voice.
+
+Clara ran behind him. Her auburn hair had come loose from its pins, and she had one hand pressed hard to her side, where her coat was torn and dark. She did not seem to notice. She was looking at the Husks.
+
+"Stop the wagon!" Rowan roared. "We will hold them! Tell me where to stand!"
+
+"There," said Eden, and pointed at the kitchen step. "Between the wagon and the people. Do not let them through."
+
+Rowan did not hesitate. He ran down the lane, straight at the Husks, with the baton held high. The gold band flared.
+
+He struck the first Husk on the top of its head. It was **[Ithe]**, the gold light of the drill masters.
+
+It was not a loud blow. But the gold burst out of the baton like the first light of morning. It went through the Husk in a bright ring, and the grey body split down the middle, and the light kept going, spilling out across the cobbles in a fan of warm, clean gold.
+
+The next Husk screamed, and fell back.
+
+Rowan staggered, and then stopped, and swayed on his feet. His face went white. He shivered from his shoulders to his fingers. The baton slipped in his hand.
+
+"Cold," he gasped, in a small voice, as if he were surprised. "So cold, all of a sudden."
+
+Clara reached him in three strides. She did not hold him up. She only put her hand flat against his chest, over his heart, and held it there.
+
+"I have you," she said. "Stay with me. Breathe."
+
+Her other hand was on the cobbles. Eden saw it, out of the corner of his eye. Under her fingers, a thin, pale green line ran out across the stones. It was the colour of new grass in the spring. It was **[Wyl]**, and it went wherever she was hurt. It did not stop at her hand. It spread, and it wrapped round her knees, and the stones under her began to turn green. Fresh blades of grass pushed up through the black soot, bright and soft, and then the green faded, and only the cobbles were left.
+
+Clara's breath caught. She did not look down.
+
+"There," she whispered, to Rowan's face. "Do you feel that? It is only the blow. I felt it for you. Every one."
+
+Rowan blinked, and then grinned, weakly, and tried to lift the baton again.
+
+* * *
+
+The wagon was almost at the step.
+
+Eden stepped in front of it.
+
+It came at him fast, its great wooden side rolling, with the Husks pushing from behind. The wheels were loud. The grey tide was a yard behind it, reaching for the back of the wagon with long, stiff arms. He could see the clerk's face on the step, white and frightened, looking straight at him.
+
+He did not raise his arms. He did not draw **[Inead]**. He only looked at the shadow of the wagon, lying dark and long across the lane in the firelight.
+
+It was a shadow with edges. Wheels and wood and a torn canvas flap, all of it sharp and black on the cobbles. It was a good shadow. It was the kind of shadow a door could be made from.
+
+Eden pressed his palm to the stone of the lane.
+
+The black opening came up out of the shadow, round and cold, the size of a cartwheel. It did not swallow the wagon. It swallowed the dark under the wagon, the thick black space between the wheels and the stones, and it opened there, in the lane, under the Husks' feet.
+
+The wagon stopped dead.
+
+It did not roll over him. It came to a halt, as if it had struck a wall, and the wheels locked, and the great body of it shuddered. The Husks at the back were still pushing. They went on pushing, and the wagon did not move at all. Then their feet went into the black hole under the lane.
+
+They did not fall far. They were pulled down, into the dark beneath the stones, with long grey arms stretched out and no sound at all. The hole closed over them with a soft, wet click, like a lid on a box.
+
+One Husk was left at the front. It was pinned against the back of the wagon, its arms still reaching. Eden looked at it, and it looked back at him, with no face at all, only a smooth grey plate where a face should be.
+
+Eden lowered his hand.
+
+The black opening shut. The Husk fell backward, silent, and did not get up.
+
+The north lane was empty.
+
+* * *
+
+"Forty," said the cook.
+
+He stood on the kitchen step with a ladle still in his hand, and his face was black with soot, and his eyes were wide. He was counting. He had been counting since the first shout, under his breath, with his finger in the air.
+
+"Forty," he said again. "Forty, all of them. The girl by the wall. The old sergeant. The clerk." He looked at Eden, down the lane, through the smoke. "How in the name of the stove did you do that?"
+
+Eden did not answer.
+
+Felix came running up the lane behind him, breathless, his silver eyes bright and wild. He had a long bruise down one cheek and a torn sleeve. He stopped dead at the sight of the empty lane, and the black stones where the Husks had been, and the wagon standing still.
+
+He did not say anything.
+
+He only looked at Eden, and then at the hole in the stones, which was already fading, and then back at Eden. Then he took a long, careful breath, and let it out slowly.
+
+"Good," he said quietly. "Now the gate."
+
+* * *
+
+The gate was burning.
+
+It stood at the north-east corner, a tall black frame with its timbers gone gold and red. The fire had eaten through the bolts. The iron was glowing at the hinges. Through the smoke, Eden could see figures moving on the far side, grey shapes and black ones, and the flash of muskets.
+
+Then a horse came through the smoke.
+
+It was a huge black horse, and it came fast, its hooves striking sparks from the cobbles. Its rider sat straight and tall in dark armor, with a long lance held upright in one gauntleted hand. The lance had a pale blue pennant on its tip. The rider's face was hidden by a closed helm.
+
+The horse reared at the gate, and the rider lowered the lance.
+
+Eden heard a crack, like ice breaking on a lake.
+
+Frost spread from the rider's lance across the burning gate. It climbed the blackened timbers, and froze the flames where they stood, and for one breath the whole gate was white and silent, glittering under the smoke. The Husks on the far side stopped moving. The muskets fell silent. Every Ashen man in the yard turned his head toward the gate and stood still.
+
+Then the frost cracked, and fell away in a glittering rain, and the fire roared up again.
+
+The rider turned the black horse in a tight circle, and looked across the yard.
+
+Eden saw the helm turn. He felt the stare on his face, cold and very sharp. It lasted for a single heartbeat. Then the rider wheeled the horse round, and rode back into the smoke, and was gone.
+
+"Valerius," said Rowan, in a dazed voice, from beside the step. "That was the Lance. He came late. He is going to be furious."
+
+"Yes," said Eden.
+
+* * *
+
+The last of the Husks were coming round the burning stable.
+
+Clara saw them first. She was standing by the kitchen step, with Rowan leaning on her shoulder, and her face was white and streaked with soot. She looked up at the sound of running feet, and her eyes went wide.
+
+"The boy," she said. "Eden. The conscript, the one with the red ears. He is still by the stable door."
+
+Eden looked. He saw the thin figure in the smoke, crouched behind a fallen beam, with his arm bleeding and his face white.
+
+Clara was already running.
+
+"Clara!" shouted Rowan. He tried to follow her, and his legs gave way, and he fell to his knees on the cobbles. "Clara, come back! Clara!"
+
+She did not stop. She ran into the smoke, straight toward the stable, with the green line flickering out from her heels across the scorched stones. She did not look back once.
+
+Eden moved after her.
+
+The stone under his boots was hot. The air was thick and bitter. Ahead, through the haze, the grey shapes of the Husks turned toward the running girl, and their long arms came up.
+
+He saw Clara reach the boy. He saw her drop to her knees beside him, and put her arms round his shoulders.
+
+He saw the first Husk reach them both.

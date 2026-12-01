@@ -41,7 +41,7 @@ Arc 1 slots (add one line to each chapter beat, no more):
 - ch 2: the timetable and the arms room; Okoru names a class and a job in two short lines while correcting a grip.
 - ch 4: arms class; the gauge is shown by what the body does, not by a number.
 - ch 6: forming the group; jobs are named as work ("who holds, who finds, who heals").
-- ch 11: the graded run; Felix's gauge fills in quiet, then spends on one arrow.
+- ch 11: the graded run; Felix's gauge fills in quiet, then spends on one rifle shot.
 - ch 27: the first reading on the board, **[Knight]**, **[Black Lancer]** (already canon).
 - ch 31: mana Bell, aura and the gun on the Wall (already canon); the sergeant explains the gauge in one line while loading.
 
@@ -63,9 +63,9 @@ Lysette uses a PAIR OF SHORT GUNS, not batons (owner order 2026-11-29). **[Rill]
 
 ## 5. Spirit and magic-beast contracts
 
-See `story/bible/spirits.md`. A bond is a promise between a knight and a fragment of the planet's great spirit in an animal shape. It is not a spell and not a level. Terms: what the knight gives, what the spirit gives, what breaks it, what it costs. A mark of the spirit sits on the knight's armor. Not all knights can bond.
+See `story/bible/spirits.md`. A bond is a promise between a knight and a fragment of the planet's great spirit in an animal shape. It is not a spell and not a level. Terms: what the knight gives, what the spirit gives, what breaks it, what it costs. Spirit beasts are MECHANICAL magical animals (never human-shaped; no centaur mode). A spirit is called only when needed, alone or with the armor, and it has a base form plus at most two transform modes (mount, armor layer, vehicle, or weapon). Not all knights can bond.
 
-Arc 1 touch: ch 11 (Felix's panther shows the exit in the maze; Felix says one plain line about keeping a promise), ch 4 (Okoru's bear mark on his one gauntlet, seen only), ch 47 (Felix's panther reacts when Thessa answers his middle name). No lecture. One or two sentences per chapter.
+Arc 1 touch: ch 11 (Felix's mechanical panther [Murk] shows the exit in the maze; Felix says one plain line about keeping a promise), ch 4 (Okoru's brass bear mark on his one gauntlet, seen only), ch 47 (Felix's panther reacts when Thessa answers his middle name). No lecture. One or two sentences per chapter.
 
 ## 6. Grand world, shown without a tour
 

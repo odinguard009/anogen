@@ -1,197 +1,241 @@
-# Chapter 6: A group of five
+# Chapter 6: Lance Nine
 
-Friday began with rain on the chapel roof, and the year five students stood in the west hall with their coats wet at the shoulders. Okoru wrote five names on the board and drew a line under each one in red chalk.
+That morning Okoru read out the groups.
 
-"Lance Nine," he said, "a group of five students. Lysette, Rowan, Clara, Felix, Eden." He turned. "You are the mix I wanted. strongest on paper in the year, after Lance One, the group above you."
+The names went up on the board in the drill hall. Each group was five students. Each group had a number, and each number had a list of strengths written beside it, in neat chalk. The board was the first thing every student looked at when they came in. Most of them looked at it for a long time.
 
-Felix looked at the board and counted the names. "Why nine?"
+"Lance Nine, a group of five students," Okoru read. "Lysette Hollen. Rank four."
 
-"Because there are eight groups above you and you are the ninth." Okoru put the chalk down. "The number is a place on a list. It is not a spear and it is not a job."
+Lysette did not move. She only lifted her chin, as if she had expected to be first.
 
-A girl behind Eden laughed at that, and Okoru looked at her until she stopped.
+"Rowan Tallis. Rank two."
 
-"Jobs," Okoru said. "Say what you do. Hollen?"
+Rowan cheered loudly. Two students near him laughed.
 
-"Rooms and stairs," Lysette said. "I hold a door or I clear one."
+"Clara Belmont. Rank three."
 
-"Good." Okoru pointed at Rowan. "You."
+Clara said nothing. She folded her hands and looked at the floor.
 
-Rowan stood straighter. "I take the first hit."
+"Eden Wren. Rank eight." Okoru paused. The hall went quiet, because everybody had been waiting for this name. "And Felix Ashgrove. Rank nineteen. His job is **[Silent Assassin]**."
 
-"Belmont."
+"Rank nineteen is a good rank," said Felix, to the room. "It is the best rank for a man who does not want to be looked at."
 
-Clara put one hand on her staff. "I keep people alive."
+Okoru did not smile. He looked at the board, and then at the group, one by one. He looked at Eden longest.
 
-"Ashgrove."
+"On paper," he said, "this is the strongest mix in the year. A front fighter with a shield. A heavy baton. A healer. A quiet scout with a rifle. And a sword that thinks."
 
-"Find the path." Felix said it quietly, and Okoru nodded because he had heard it.
+"Who is the sword?" Rowan asked loudly.
 
-"Wren."
+"Wren," said Okoru. "Lysette, you will supervise him."
 
-Eden looked at the board. The school register called him a knight, and that was his class. Today he worked as **[Black Lancer]**, and that was his job, the work he did with a lance. He said only, "I hold and I watch."
+Lysette's head came round so fast that her braid swung.
 
-"You say less than the others."
+"Instructor," she said. "I am the vice-chair of the Committee. I do not supervise students in my own group."
 
-"Yes."
+"You supervise everyone," said Okoru. "It is in your file. Your file is very long." He turned back to the board. "Lance Nine. Report to the old rooms at ten. Do not be late. I will know if you are late."
 
-"Less is not the same as empty," Okoru said. "Say the work, not the rank. What does holding mean?"
+The group began to break up. Felix bent close to Eden's ear.
 
-"It means I stand where the wall is thin."
+"Lance Nine," Felix whispered. "We are a team of five. We are the most dangerous five people in the school. We are also the hungriest."
 
-"And watching?"
+"Technically," said Eden.
 
-"It means I know which way the light falls before I move."
+"Technically," Felix agreed sadly.
 
-Lysette wrote that down. "He watches light."
+* * *
 
-"Many people watch light," Okoru said. "Few can use it."
+Lysette caught up with Eden at the corridor door.
 
-Rowan put his hand up. "What is my work if I take the first hit?"
+She did not touch him. She stood in front of him, so that he had to stop, and she held her black book against her coat with both hands.
 
-"You make the other person come to you." Okoru drew an arrow on the board. "Clara keeps them alive. Felix finds where they are. Lysette opens and closes the way. Eden decides when the shape changes."
+"You will sit where I can see you," she said.
 
-Felix looked at the arrow. "So we are one shape."
+"In the hall?"
 
-"Five people who know their part," Okoru said. "That is all a group is."
+"In the hall, in the old rooms, at the table in the library. Wherever the group sits. You will sit with your back to the wall and your face to the room, and I will be across from you." She opened the book. "I need to see your hands."
 
-Okoru did not correct him. He drew a circle around the five names and wrote one word above it: group. "Who holds, who finds, who heals," he said. "Know it before you move. A group that asks during a fight is a crowd."
+"My hands are on my lap."
 
-Lysette Hollen wrote it in her black book. Rowan tried to read her writing and failed, and she turned the book away from him without looking up.
+"I need to see them there," said Lysette. "That is different."
 
-The group went to the chapel corridor for weapons practice. The corridor had a stone floor, three tall windows, and a fresco on the north wall that showed a square tower in a golden field. Rowan stopped in front of it because the light from the west window fell across the painted tower and made it bright.
+Eden showed her his hands. She looked at them for three seconds, then wrote something down.
 
-"That is my mother's house," he said. "Lirenne. The tall one."
+"Good," she said. "Now tell me about the construct."
 
-Clara looked at the fresco, then at Rowan's face. "You never said."
+"It was rigged."
 
-"I did not know it mattered." Rowan took up his spear, and the gold band under the spear head caught the same light as the painted tower, and he did not notice.
+"I know it was rigged. Okoru told the whole room last night. I want to know what you saw." She looked up. Her face was calm and cold, the way it had been on the roof. "You did not talk about it yesterday. You only walked out of the old rooms with that grey powder on your sleeve and said nothing."
 
-Eden noticed. **[Oris]** was Rowan's spear, with a plain wood shaft and a gold band below the head, and the band turned warm before his light came. It gave him away a half-second early, which was fine when a boy wanted to be seen and bad when he wanted to hide. Eden filed that away with the other facts he kept and did not say.
+"I did not know what to say."
 
-Clara set **[Mora]** on the stone. The staff was green wood with a brass cap worn flat on one side, and the cap tapped the floor before the green line came, and the line only went where the wood had touched. She sat on the step with her staff across her knees, and two wilted lilies in a pot beside her lifted their heads while they were still talking.
+"That is not a reason," said Lysette. "That is a feeling. I do not write feelings down."
 
-Lysette saw the lilies. "You did that."
+Eden thought about that. "The oil was on the hinge at the start," he said. "I saw it. I did not know what it was for."
 
-"I sat down." Clara looked at the flowers and seemed surprised by them. "They do that near me."
+Lysette wrote it down. Her pencil moved fast, and she did not look up until the line was finished.
 
-"Near you means two steps," Lysette said, and wrote it down.
+"Thank you," she said. "That is a fact I can use."
 
-"Two steps from the staff or two steps from the person?" Felix asked.
+* * *
 
-Clara thought about it. "From me."
+The library had long oak tables and a smell of old paper. Lance Nine, the group, took the table by the far window, because it was the only table that had no one else at it.
 
-"Then stand one step away from the man who is bleeding," Lysette said. "Not two."
+Rowan spread his arms across the wood. "This is our table now," he said happily. "We are a group. We have a table."
 
-Rowan looked at his own hands. "I bled last week and you stood three steps away."
+"We have a timetable," said Lysette, sitting down opposite Eden. She did not sit next to him. She put the black book on the wood between them, and opened it.
 
-"You were not bleeding badly."
+"What do we do with a table?" asked Felix.
 
-"That is not the same as not bleeding."
+"We plan," said Lysette. "We write down what we know and what we do not know."
 
-Clara put her staff down and touched his sleeve with two fingers. "Stand where you are," she said. "You are close enough."
+"I know that Rowan is hungry," said Felix.
 
-Rowan stood where he was, and the gold band on his spear warmed against the wall, and he did not ask again.
+"That is not useful."
 
-Rowan put his spear against the fresco wall and run his hand over the gold band. It was warm. "Why do you look at my spear?"
+"It is useful to Rowan," said Clara, quietly, and Rowan beamed at her.
 
-"Because it tells me what you will do before you do it."
+Lysette wrote *Rowan: hungry* in the book, and underlined it once. Then she looked at Eden.
 
-Rowan grinned. "Then you will beat me in a fight."
+Eden asked if she had washed his handkerchief. Lysette did not look up. "It is drying," she said. "Do not ask me again."
 
-"Probably."
+"The grey powder," she said. "Where did it come from?"
 
-"That is Felix's word."
+"From the core," said Eden.
 
-"It is an honest word."
+"That is not a place. That is a fact about the place." She tapped the pencil on the page. "Where did the core come from?"
 
-Felix Ashgrove came along the corridor with his bow case on his back. He stopped beside Eden and looked at the group and counted it. "Five names and one circle."
+"From the requisition."
 
-"Yes."
+"And the requisition came from a dead man," said Lysette. She looked at the window, where the light fell on the table in long pale bars. "I want to know who is alive in that office."
 
-"Lance One, the group above us, has five too."
+Clara looked up from her hands. "Someone must have signed for Stenn," she said. "A clerk, perhaps. Or the vice-headmaster."
 
-"Yes."
+Eden said nothing. The name of the vice-headmaster had come into his mind, very quietly. He did not say the name aloud. He did not know yet whether he should.
 
-"Why are we nine?"
+* * *
 
-"Because there are eight above us." Eden said it flat, and Felix nodded, and neither of them said the obvious thing, which was that rank nine was where Eden always landed and he had never tried to land higher.
+The chapel was the oldest building in the school. Its roof was low, and its windows were tall and coloured, and the sun came through them in pieces. Students used it as a short cut between the drill hall and the dining room, because nobody prayed in it anymore.
 
-Okoru called them back to the board. The requisition for the broken drill lay on his desk with a signature at the bottom. Eden read the name and stopped.
+Rowan walked through it with his arms swinging. Clara walked beside him. Eden and Felix walked behind them, and Lysette walked a little behind them all, with her book in her coat.
 
-"Who signed it?" Felix asked.
+The corridor was narrow. It had a long fresco painted on one wall, faded with age. It showed a line of tall riders on white horses, with a gold banner above them. The banner had a sun on it.
 
-"A master of stores," Okoru said. "He died last winter on the veinline."
+Rowan stopped in front of the fresco.
 
-Lysette came up beside Eden. "Then who signed this?"
+He did not mean to stop. Eden saw that. He simply stopped, the way a man stops when he hears his own name called from far away. He looked up at the gold banner, and his face went soft and open.
 
-"Somebody who writes very well." Eden turned the paper so she could read the date. It was two weeks after the funeral. "And somebody who had the store key."
+Then the light changed.
 
-Okoru took the paper back and locked it in his desk. "That is the king's secretary's problem now. Form 13-B says strange machine, not a stolen face. I wrote it myself."
+It came out of Rowan. It was not much. It was a faint warm glow along his arms and his shoulders, and it was the exact same gold as the sun on the banner. For a moment the riders on the wall looked brighter, as if they had been lit from the front.
 
-Lysette shut her book. "You left out the grey dust."
+"Rowan," said Clara softly.
 
-"I left out nothing." Okoru's one arm rested on the desk, and the claw marks on his iron forearm caught the window light. "The form has one box for what you saw. If I write what I think, the clerk will send it back and I will have to write it again. Write what you saw, Hollen. It is the only way they read."
+Rowan blinked. The glow went out. He turned around with a bright smile, as if nothing had happened.
 
-"I saw grey dust in a core that should not have had any."
+"Did you see that?" he said. "The sun is shining on the wall. It is very pretty."
 
-"Then write that." Okoru looked at Eden. "Wren, you saw the shadow before you saw her. Write that too, if you like."
+"It is a painting," said Felix.
 
-Eden did not answer. He looked at the locked desk and counted three keys on the ring, one of which was new and bright.
+"Then it is a very good painting." Rowan turned back to the fresco. He touched the gold sun with one finger, very gently. "It looks like home, does it not? I do not remember home. But it looks like it."
 
-The rain stopped while they walked to lunch. Rowan went ahead with Clara, still talking about the fresco, and he said that his mother had owned half the painted fields before the Iron King took them, and Clara said that a field in a picture was still a field. Lysette walked behind them with her book shut and her red band straight, and she did not write down anything about Rowan's mother, which Eden noticed.
+Eden looked at the sun on the banner. He noted the colour. He noted that Rowan's finger was shaking very slightly.
 
-"Are you not writing that?" he asked.
+Lysette had stopped too. She was staring at the fresco, and her face had the same look it had had in the old rooms, when the sum came out wrong.
 
-"It is not a fact."
+"Lirenne," she said quietly, to nobody. "That is a Lirenne banner."
 
-"It is a fact that he said it."
+Nobody answered her.
 
-"I do not write down everything people say." She opened the book and showed him the page. It had three columns and one row of numbers. "I write what changes."
+* * *
 
-Eden looked at the numbers. "Third place."
+They sat down in the chapel for five minutes before the bell, because Clara wanted to rest her legs. There was a stone bench along the back wall. She sat down on it, and she closed her eyes.
 
-"Second if Rowan stops talking in the field run."
+Eden saw the flowers first.
 
-Felix came between them with his bow case over one shoulder. "He will not stop talking."
+They grew up through the cracks in the floor, under the bench. They were small and white and very thin, with pale green stems. A few days ago they had been dead. The stone had been bare and cold. Now they were opening, one after another, around Clara's feet.
 
-"No," Lysette said. "But he will run faster while he does it." Rowan went ahead with Clara and talked about the fresco, and Clara let him talk, and every few steps she put one hand on his sleeve to slow him down. Lysette walked behind with her book against her chest, and Felix walked beside Eden with his hands in his pockets.
+Felix saw them too. He said nothing. He took out his bread, broke it in half, and set one half on the bench beside Clara, very carefully.
 
-"She keeps looking at you," Felix said.
+"For your legs," he said.
 
-"Who?"
+"Thank you, Felix." Clara opened her eyes and smiled at him. Then she looked down at the flowers and her smile went small and unsure. "I do not do that on purpose."
 
-"You know who."
+"I know," said Felix. "I have noticed."
 
-Eden looked at the corridor ahead. Lysette's white hair ended at the middle of her back, and one thin braid crossed the top of her head, and she held the book with both hands. "She is checking the group."
+"Everybody has noticed," said Clara.
 
-"She is checking you."
+"Yes," said Felix, who did not look embarrassed at all. "That is why it is a good thing to be kind about."
 
-"Same thing."
+* * *
 
-Felix made a small sound in his throat. "It is not the same thing."
+Okoru found Eden alone at the drill hall door, after the others had gone.
 
-At the lunch door, Rowan turned back and held it open. "Nine," he said, and grinned at Eden. "We are going to win the field run."
+"Wren," he said.
 
-"Third," Eden said.
+"Instructor."
 
-"Third is winning for us."
+"Who taught you to hold a shield like that?"
 
-Lysette came through the door behind them. "Second," she said. "I have read the times."
+Eden thought about the question. He did not know the answer in a way he could say aloud. He knew the weight of the shield, and the angle of the ring, and how the shadow lay on the floor. He had never been taught those things. He had only known them.
 
-Rowan stared at her. "You read the times?"
+"Nobody," he said.
 
-"I read everything." She walked past him into the hall, and the red band on her sleeve brushed his arm as she went, and he stood still for two seconds before he followed.
+Okoru nodded slowly, as if that were the answer he had expected and did not like.
 
-Eden took the last seat at the end of the bench. The group filled in around him, five people and one circle, and nobody asked him to move. Rowan talked through the field run with his hands, and Felix drew the maze on the table with a wet finger, and Clara corrected the drawing in two places without looking up from her bread. Lysette wrote the corrections in her book, and Rowan asked her why she wrote down a drawing on a table, and she said that a wrong turn written down was a right turn later. He laughed at that, and she let him, and the red band on her sleeve stayed straight while the rest of them leaned in. He counted the plates on the table, then the cups, then the windows. Ten plates, ten cups, three windows. A group was a thing you could count, and it was also a thing you could lose, and he had learned that both sentences were true.
+"I was taught by a woman who did not believe in names," the old man said. "She said a shield is a shield. It does not need a word. Then she gave everything she knew to a boy who would not stop asking questions."
 
-Okoru came past the bench with the locked requisition under his arm and stopped beside Eden. "One more thing," he said. "The group is called Nine because of a list. When someone says the name, you answer together. Not one of you answers for all five."
+"Who was she?"
 
-"Why?"
+"Dead," said Okoru. "Like most of the people who know how to do things properly." He looked at the drill hall, empty now, with the light coming down in bars. "Go and eat, Wren. You have a face like a closed door."
 
-"Because a crowd has one voice and a group has five." Okoru tapped the table once with his stick, and the cups jumped, and he walked away before anyone could ask him to explain it.
+Eden went. He did not look back. But he could feel the old man watching him all the way down the corridor.
 
-Rowan looked at the cups. "He does that on purpose."
+* * *
 
-"Yes," Lysette said, and wrote it down.
+In the afternoon Eden went alone to the quartermaster's records office.
 
-Outside, the rain had left the yard bright. The chapel fresco caught the light through the west window, and the gold band on Rowan's spear warmed beside it, and nobody in the hall noticed except Eden, who counted the seconds between the warmth and the light and made it four, then three, and then stopped because the afternoon bell had rung twice and the group was already moving toward the door, five people who knew their part and one shape that the drawing on the table had got wrong in two places, and Felix was still carrying the wet mark on his finger, and he wiped it on his coat and kept walking with the others down the wet hall.
+It was a small room at the back of the old rooms, behind a wooden counter. A thin clerk sat at a desk stacked with boxes. He did not look up when Eden came in.
+
+"Requisition for the drill construct," Eden said. "The number is on the card in the old rooms. The one that broke."
+
+The clerk looked up then, with a tired face. "That one is closed. It was used last week."
+
+"I would like to see the form."
+
+"Are you Committee?"
+
+"No," said Eden.
+
+"Then you cannot see the form."
+
+Eden waited. He did not say anything else. He had learned that if he was quiet long enough, most people would fill the silence themselves.
+
+The clerk sighed. He opened a drawer. He took out a long grey folder, and he slid it across the counter with one finger.
+
+"Do not lose it," he said. "I have to sign it out to you, and it is a nuisance."
+
+Eden opened the folder.
+
+The form was a standard drill requisition. It listed the construct by number. It listed its parts. It listed the core plate, double, with a note in the margin that said *reinforced, special order*.
+
+At the bottom of the page there was a signature. It was small and neat, in dark blue ink.
+
+The name beside it was typed. Eden read it twice.
+
+*Drill Stenn.*
+
+Under the typed name there was a date. It was almost a year old.
+
+Eden turned to the back of the folder. There was a second sheet, clipped behind the first. It was a note from the school's records, dated last spring.
+
+*Drill Stenn died on duty in the south tower. His classes are transferred. His requisitions are to be reviewed.*
+
+The requisition for the core plate was dated after his death.
+
+Eden sat still at the counter. Then he looked up at the clerk.
+
+"Who signed the core plate?" he asked quietly. "This month, or last month."
+
+The clerk did not answer. He looked at the signature for a while, and then he looked at the door, as if he expected someone to come through it.
+
+"Stenn did," he said, low. "But Stenn has been dead for eleven months."

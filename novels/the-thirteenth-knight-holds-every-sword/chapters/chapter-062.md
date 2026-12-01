@@ -1,22 +1,195 @@
-# Chapter 62: The Gap in the Replay
+# Chapter 62: The Witness
 
-Lysette Hollen sat at the Committee table with her book flat under her hand. and watched the arena because watching the arena was a thing a vice-chair. could do without writing a form about it. The second day of the Lists had begun with the usual noise and. the usual grey dust, and the students on the bench were the same students. she had watched for four years, and Rowan was in the senior ring. with his shield low and his face turned toward the crowd, which was. a thing he had done since he was thirteen and had never once. done on the Wall. She noted that and put it in the column where she kept the. things she did not yet understand, and she looked at the place on. the bench where Eden had sat through the morning with his hands in. his coat and his shoulders low, and she made herself look away before. the looking became a thing somebody else could follow.
+Lysette woke at six, as she always did, and lay still for a minute before she got up.
 
-She had brought her Witness stone because a Committee vice-chair who watched a. tournament with a stone in her pocket was a person who was prepared. for an incident, and the stone lay flat against her palm with its. grey face down. The gap in her replay had been there since the Wall, a black. space in the snow where a figure had stood and given white light,. and it had grown a second shape in the lamp-house yard where a. dying Veil's grey dust had hung still for one breath, and Lysette had written. both things in the same column and had not joined them with a. word. A fact written down was a fact a clerk could see, but a. fact joined to another fact was a fact she would have to defend. in a room where her mother might be sitting, and she had spent. the whole winter learning the difference between writing a thing and saying it. out loud.
+She did not like waking. It meant the rules had started again. Dress, check the roster, count the stairs. She had counted them every morning since she was eight years old. Her mother had taught her to do it, in the big house on the hill, with a clock in one hand and a pencil in the other.
 
-Eden's bout came in the middle of the day and she kept her. eyes on his boots rather than his hands because hands told a person. what a fighter wanted and boots told a person where they had been. He gave ground four times and the other boy came on, and the. flag above the north pole moved in the wind and the shadow under. it broke across the sand, and the crowd made a sound that rose. and fell with the swings. Then there was a half step that the crowd did not see and. that she saw in the sand rather than in the air, because the. mark under the flag pole changed from a boot print to no boot. print in the space of one breath, and the other boy's shield hit. the pole and rang once. Lysette wrote the hour in her book and wrote the word step under. it and crossed the word out before the judge had called the bout,. because a crossed-out word was a word that had been considered and not. used, and a word that had not been used could not be read. by her mother if her mother asked to see the notes at supper.
+This morning the list was shorter. There was no round in the Lists until the next day, and the Committee did not sit at weekends.
 
-She put her hand flat on the Witness stone under the table and. let the replay come up in the grey dust of the sand at. the north edge of the ring, and the light-shaped gap stood where Eden. had stood with a blade that gave off white light and no face. inside it that a person could name. The replay held for four breaths. A boy in the row behind her asked his neighbour whether the quiet. one had moved at all, and the neighbour said the judge's board said. one, and Lysette kept her hand flat and let the replay go, and. she did not write the second shape in her book because a shape. that stood where a boy had stood was a shape that belonged in. a different column from the hours and the warrants and the attendance marks,. and she did not have a name for that column yet. Her mother had taught her that a form with no name on the. top went into the pile for things unstated, and that a thing unstated. was a thing no one could be asked about in a hearing, and. she had spent four years filing her life into the wrong boxes because. the right boxes did not exist.
+She got up anyway.
 
-A messenger in the Seal's grey coat came through the gate at the. afternoon bell and went up to the judges' table with a flat case,. and the herald stopped reading the next pair while the messenger spoke to. the head judge. Lysette saw her mother's card on the case because a card with her. mother's hand on it was a card she had known since she was. nine, and the head judge wrote a line in his book and handed. the case back, and the messenger went to the Committee table where Lysette. sat. He said the spring hearing had been moved forward and that the Seal's. task force on the lantern firms would sit after it, and that Lady. Hollen had asked for a report from the Committee officer who had been. watching the Lists. He put a slip on the table beside her book and waited, and. Lysette read the slip and wrote the hour under it and said she. would send the report before supper, and the messenger went away with his. case under his arm. She did not tell him that the report would have no second shape. in it and no white light and no word step, and she did. not tell him because a report was a thing a person wrote before. they were asked and a thing a person spoke after they were asked,. and she had not yet decided which of the two she was going. to give.
+She dressed in the grey wool skirt and the white blouse, and buttoned the collar to the throat. She put the red band on her left sleeve. She did not look in the mirror. She knew what she would see. A straight back, a pale face, and a set mouth that had been told to stop smiling.
 
-Rowan won his second bout by a spear butt into the shield strap. and came off the line with his face open and happy, and the. crowd clapped the way a crowd clapped for a boy they had decided. to like, and Clara was at the rail with a cup in her. hand and gave it to him before he asked, and Lysette watched the. cup go from one hand to the other and wrote one line in. her book. She wrote that Rowan had not looked at the north pole once all. day, and she wrote that Clara had been watching the pole instead, and. she put the two lines in the same column and left them there. because a fact about who watched a thing was a fact that changed. shape while a person wrote it, and she had learned that from her. mother's letters about a house that pretended a thing was not there. She shut the book and kept her hand over it while the next. bout went on, because a book left open at a Committee table was. a book a passing clerk would read when he came to collect the. forms, and the line about the pole was not a line she wanted. collected yet.
+Then she took the small brass device out of the drawer.
 
-Seraphine came past with a count written on her hand and stopped at. the table with her hip against the edge. She said the joke count had gone up by nine during the bouts. and that a joke told in a ring did not count because a. person could not hear it over the crowd, which was a rule she. had invented that morning and applied to only her own jokes, and Lysette. said that was an efficient rule and Seraphine said efficiency was a thing. she had learned from watching Lysette, which was the closest she ever came. to saying a kind thing without putting a joke on top of it. Then Seraphine said, more quietly, that she had seen Eden look at Lysette. three times that day and that the third look had been when Lysette. had stood up from the Committee table, and Lysette said she had been. standing up to write a line, and Seraphine said a line was a. thing a person wrote and a look was a thing a person gave,. and she went back to the bench with her count on her hand. and no joke left to tell, which was how a person gave a. true thing and then walked away before the person who had heard it. could ask them to take it back.
+It was the **[Witness]**. It was the size of a plum, with three small wheels on its side and a thin silver wire wound round its middle. Its lens was clean. She had polished it the night before, for the second time that week.
 
-Felix came to the table at the end of the day with his. card in his hand and put it down beside her book without a. word, and Lysette read what was on it. There was a square and the number one and the word step and. a line drawn through the word, which was the same crossing-out she had. done in her own book two hours before, and she looked at him. and he said he had crossed it out because a step was a. thing a person could take and a thing a person could be accused. of, and she said that was exactly why she had crossed hers out,. and he said two people who crossed out the same word had either. agreed on a rule or agreed to keep the same secret, and she. asked which one he thought it was, and he said he had not. decided yet and took the card back and put it in his pocket,. which was how a person kept a question alive without making the other. person answer it where a clerk could hear.
+She did not turn it on.
 
-At supper her mother's message came in a sealed envelope with a single. line: please bring your notes to the small room after the hearing. Lysette read it twice and put it in her book between the page. with the hour and the page with the crossed-out word, and she shut. the book and held it under her arm while the hall filled with. students talking about the bouts and the masked entry and the boy who. had won in a step nobody had seen. Rowan was loud at the next table and Clara was quiet beside him. and Felix was counting something on a card and Seraphine was telling a. joke that had been crossed out before it was finished, and Eden sat. two seats from the door with his hands in his coat and his. shoulders low and his scarf under his collar, and Lysette watched him for. four breaths and then looked down at her book where the notes were. already in order and already missing the two shapes she would not put. into a form. One thing changed in that day and she kept it without a word:. her mother had asked to see the notes, and the notes were ready,. and the one thing in them that mattered was a crossed-out word sitting. in a column with no name on the top where a clerk would. not look and her mother would.
+She put it in her coat, on the left side, where the handkerchief had been all winter. The handkerchief was in her drawer now, folded and washed, in a box of its own. She had washed it on the third day of the month, in the old laundry, in cold water, and she had not known why she was doing it until she saw the stain come out.
 
+* * *
 
-The hall emptied slowly and the benches kept their marks in the sawdust where boots had shuffled through four hours of bouts, and Lysette stayed at the Committee table until the last clerk had taken the forms away and the grey dust on the sand had settled into the lines that the next morning would brush out. She put the Witness stone flat on the table and did not use it again, because a replay that had been used twice in one day was a replay that began to feel like an answer and it was not an answer, and she had learned that from a year of writing hours in a book and underlining the ones that meant nothing on their own. A boy from the second year came to the table to ask whether the Committee would be taking names for the next round and she said the herald took names and the Committee took forms, and he said those sounded like the same thing, and she said they were the same thing to a boy who had never had to fill in either, and he went away with his card in his hand and a face that showed he would ask somebody else, which was how she ended a conversation without being unkind about it.
+The arena was empty at seven.
+
+The banners hung still, because there was no wind. The sand had been raked smooth by the groundsmen, and the chalk lines looked fresh and white against it. The benches were bare. Somewhere in the stands a single pigeon walked up and down, looking for crumbs.
+
+Lysette stood at the top of the east steps, where the man in grey had stood the day before.
+
+She looked down at the junior ring.
+
+She could see the north flag pole from here, and the black bar of its shadow on the sand. She could see the place where the east-house boy had stood, and the place where Eden had stood with his heel on the chalk. She could see the scuffed mark on the sand where his wooden blade had touched the ground.
+
+It was the scuff that she wanted.
+
+She went down the steps. She stepped over the rope. She walked to the chalk line, where Eden had stopped on Friday with his back to the fence, and she stood exactly where he had stood.
+
+Then she took out the **[Witness]**, and turned the first wheel.
+
+* * *
+
+The brass gave a faint hum.
+
+A pale light came out of the lens, and fell across the sand, and began to play itself back.
+
+It was like watching a dim picture on the ground. The sand was white in the sunlight. The stands were full, faint and grey, with people's faces turned toward the ring. The east-house boy walked out in the middle, with his staff high. The announcer's mouth moved.
+
+Then the north flag swung.
+
+Lysette saw the shadow slide across the sand. She saw the boy in grey step into it, quickly, and out again, and then into it, and the staff pass over his shoulder. She saw his wooden blade come down along the sleeve of the boy's arm, flat and light.
+
+It was all there. It was exactly as it had been.
+
+She turned the second wheel.
+
+The replay slowed. The light in the lens grew steadier. The pale figures on the sand froze in their places, one by one, like figures in a painting, and the shadow of the flag stopped moving.
+
+Lysette looked at the place where Eden had stood.
+
+There was a gap in the light.
+
+It was small and clean, and it was exactly the shape of a standing boy. Its edges were sharp. Nothing was in it. The sand inside the shape was not white, and it was not grey. It was simply not there, as if the light had been cut out with a knife, and the place where the boy had stood was empty.
+
+Then, slowly, the gap began to fill with a pale, steady glow.
+
+It was not gold. It was not silver. It was a clean white light, the same light she had seen at the Wall, in the lane, on the cobbles where Harrow had died. It stood in the shape of a boy. It did not move. It only waited there, in the middle of the replay, for a breath, and then another.
+
+Lysette's hand began to shake.
+
+She tightened her grip on the brass. The pencil in her other hand was already moving toward the page. She had the list open against her chest. She could feel the words forming behind her teeth, the way a sum forms when you know the answer and do not want it.
+
+*White light. Standing where the boy stands. Alone.*
+
+Her pencil touched the paper.
+
+She stopped.
+
+She did not move. The light in the lens hung steady over the sand, and the pigeon walked along the bench behind her, and somewhere far off a groundsman whistled and then stopped.
+
+Then Lysette lifted the pencil off the page.
+
+She turned the third wheel, carefully, the other way. The light in the lens dimmed. The gap in the sand closed, slowly, like a door being drawn shut. The figures on the sand began to move again, and the east-house boy's staff came down, and Eden's blade touched the sleeve, and the whole ring went back to a pale, dim, empty ghost of a morning.
+
+She switched it off.
+
+The sand was bright and empty in the sunlight. The pigeon had flown.
+
+Lysette shut the list. She did not write the line. She put the list under her arm and the brass in her coat and walked back across the chalk, straight, and did not look at the place where the gap had been.
+
+* * *
+
+The message came at eleven.
+
+It was carried to the Committee room by a boy in a grey Seal coat, who did not look at her face. He put the envelope on the table, and stood back, and waited with his hands at his sides.
+
+It was cream-coloured and thick, with a red seal on the back. It had been folded once, very precisely.
+
+Lysette did not pick it up at once.
+
+She knew the handwriting before she opened it. It was small and firm, and it did not waver on a single downstroke. It was the same hand that had written her a letter at noon, in the autumn, about a handkerchief.
+
+*Lysette.*
+
+*I am at the lodge on the north road. I arrived this morning with the team. You will know by now what the team is for.*
+
+*I have read your monthly pages. I have read every one. I have noticed that the last three are shorter than the others, and that the last one has nothing written on it at all.*
+
+*I do not want to be told that you are well. I know you are not. I want to see your notes, in your own hand, in the lodge parlour, at seven tonight. Bring the book.*
+
+*Do not bring the Wren boy. I will know if you do.*
+
+*Your mother,*
+
+*Beatrix.*
+
+Lysette read it twice.
+
+Then she folded it into four, very carefully, and held it against her chest with both arms, the way she had held her list on the Wall, when the frost was coming up the hook.
+
+The boy in the grey coat was still waiting.
+
+"Is there a reply?" he asked, very politely.
+
+Lysette looked at the blank page on her table. She looked at the empty pencil lines at the top, where she had written the date and then stopped. She thought about the white light, standing alone in the middle of a replay, waiting.
+
+"Tell her yes," said Lysette quietly. "Tell her I will bring the book."
+
+The boy bowed, and left.
+
+Lysette sat at her table for some time, with the letter in her lap and the brass device in her coat. Then she took out her list, and turned to a clean page, and wrote one line at the top, in her small square hand.
+
+*Seven o'clock. The lodge. Mother asks for the notes.*
+
+She underlined nothing.
+
+She shut the book, and sat with both hands flat on its cover, the way a person sits when they have made a decision and have not yet decided whether it was the right one.
+
+Outside the window, the Wall was a grey line under a white sky, and the banners in the arena were still.
+
+* * *
+
+The lodge stood at the top of the north road, behind a tall iron gate. It had a grey stone front and a black door, and a row of small windows that were all lit.
+
+Lysette Hollen walked up the hill at ten to seven. She did not hurry. She counted the steps, as she always did, and there were forty-four of them from the gate to the door.
+
+A man in a dark coat opened the door before she knocked. He did not give his name. He only stood aside and said, "Madam is in the parlour, Miss Hollen. She asked that you wipe your feet."
+
+Lysette wiped her feet.
+
+The parlour was warm and very small. A fire burned in a tiled grate. There were two chairs, one on each side of the hearth, and a low table between them with a silver tray. On the tray stood a teapot and two cups. Only one of the cups had been used.
+
+Her mother was sitting in the chair by the window.
+
+She did not stand up. She did not turn her head when the door closed. She had a black folder on her knee, closed, and she was looking at the fire.
+
+"Sit," said Beatrix Hollen. "You have walked up the hill too fast. Your collar is damp at the back."
+
+Lysette sat, on the other chair, with her back straight and her list on her knee.
+
+"Your pages," said her mother.
+
+Lysette opened the list and held it out.
+
+Beatrix did not take it. She held out one hand, palm up, and waited. Lysette put the book into it. Her mother opened the cover, turned three pages, and began to read.
+
+She read slowly. She moved her lips very slightly on the numbers. Her finger stopped beside one line, and stayed there.
+
+"*Wren, Eden. On time. Reason: none needed.*"
+
+"Yes," said Lysette.
+
+"You wrote that about a boy at the back of a room."
+
+"Yes."
+
+"Hm." Beatrix turned another page. "And this one. *Clean file.* Underlined." She looked up, for the first time. Her grey eyes were cool and very clear, exactly the colour of Lysette's own. "Who taught you to underline a thing that is not finished, Lysette?"
+
+"You did," said Lysette quietly.
+
+Her mother said nothing for a while. Then she turned to the last pages of the book.
+
+She stopped at the blank one.
+
+She did not say anything about it at first. She only laid her hand flat on the paper, the way a woman lays her hand on a sleeping child, and left it there.
+
+"Your brother also kept a blank page," said Beatrix. "In the last spring. He kept it in his coat, and he would take it out at dinner and look at it, and nobody was allowed to ask him what was on it."
+
+"I did not know that."
+
+"No. You were not told." Beatrix took her hand away. She closed the book, very gently, and held it on her knee beside the black folder. "I want to see your notes, Lysette. All of them. The ones that are written, and the one that is not. In your own hand, in front of me, tonight."
+
+Lysette did not move.
+
+The fire cracked in the grate. Outside, a carriage went down the north road, slowly, with its lamps lit.
+
+"Show me," said her mother, very quietly. "Then I will decide what you have decided."

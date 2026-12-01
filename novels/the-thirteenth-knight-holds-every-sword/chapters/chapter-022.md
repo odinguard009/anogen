@@ -1,103 +1,205 @@
-# Chapter 22: The Dye Works
+# Chapter 22: The Dye-Works
 
-Vesk counted the windows in the broken face of the dye works and said there were six. Eden counted five. They agreed to use five because one hole was only a board gone loose and not a window at all. A dog barked twice in the lane and stopped. The smell of hot indigo came over the wall and made the night taste of iron.
+The dye-works stood at the bottom of Tanner's Row, beside the river. It had six big vats and a long wooden gallery along one wall. Its smell got into the back of the throat and stayed there for days.
 
-The dye works closed at nine and the vats still steamed at eleven. The smell of hot indigo came out through the broken windows into the lane. Eden stood across the lane with Vesk at his shoulder. The cell inside had six men, a table of papers. A side room where refugee children slept on sacks behind a bolted door.
+On Tuesday night the vats were empty. The river was loud outside the windows. In the back room, under a single lamp, the leaders of the Ember cell were counting money and arguing about the Ball.
 
-Vesk wore an Ember's shadow. He stepped into the gutter dark and came out with the dead man's grey coat and lamp-yellow eyes gone brown, and his voice changed with his face. **[Mott]**. The trick held only while the real man stayed silent. The real man was tied in a cellar three streets away with a gag in his mouth and no memory of the walk.
+Eden stood on the gallery in the dark and watched them through a crack in the floor.
 
-"Shift change in ten," Vesk said in the Ember's voice. "The guard at the side door believes me."
+He was in full armor. **[Umra]** had come over him in one flash of colour and one hard sound, as always. The gold seams on the black plate gave off a faint glow in the dark. He had pulled his coat over the chest to hide them. His lance was in his hand, the black shaft of **[Exa]** with its iron ring cold under his thumb.
 
-"Then give the order."
+Below him, in the side room, twelve children slept on sacks under a grey blanket. Their coats were too big for them. One of them had a cough.
 
-Vesk held out the borrowed coat and said, "Look at me. Do I look like a man who belongs here?"
+Eden looked at the children for a while. Then he looked at the back room again.
 
-"You look like a dead man walking," Eden said.
+Four Embers. Two with knives. One with a short rifle leaning on the wall. One at the door with a lamp. Eden had counted them twice from the roof of the tram depot, and he counted them again now.
 
-"Then I will fit in." Vesk went in through the side door and the guard let him pass. Eden came behind in the shadow of a cart and tapped the wall twice. A black opening appeared where a lamp on the corner ended. He stepped through it into the dye works and shut it behind him. One dark soldier rose out of the shadow by the vats, in black plate with a white thread where a face should be. It stood where Eden put it and made no sound.
+The cell was armed. The children were not part of it.
 
-Vesk came back and said, "They believe me. The guard at the door thinks I am Pell, who died last month."
+The children were the trouble.
 
-"Can he say your name?"
+* * *
 
-"He cannot say Pell's middle name, but he has never been asked it." Vesk looked at the vats. "One of them has grey under his jaw. That is a graft, not a cold."
+The Ember cook had a cat on his knee, and the cat was the only one in the dye-works not afraid of the Vigil.
 
-"Yes."
+Vesk came out of the vats.
 
-"Do not let him touch the children."
+He did not come out of the shadows. He came out of the wrong shadow: the dark patch under a vat that had been empty for years. He stepped into the light from the lamp, and one of the Embers at the door turned his head.
 
-Eden counted the steps to the side room and noted that the bolt could be opened from inside but not from outside, which meant the children had locked themselves in because they knew what the men would do. He put that fact with the others and went on.
+"Hey," said the man. "You're late."
 
-The cell's leaders sat at the table with a lamp between them. One of them had grey veins running up his neck into his jaw. Eden counted six men and one child's cough from the side room. He made his plan around the cough because the children had to live.
+Vesk was not late. He was wearing an Ember's shadow.
 
-Vesk spoke in the Ember's voice and told the men to move the papers and bring the prisoners to the back. The men obeyed because a man in the right coat with the right voice did not need to explain. One of them went to the side room and put his hand on the bolt. The dark soldier stepped out of the vat shadow and took the man's blade from his hand and knelt. The man turned because he heard the movement and saw nothing but a shape that went back into the dark. He did not shout. The soldier kept the blade and stayed on one knee. It would not strike a human because that was the law set in the Emperor's gift.
+It was a grey cloak of dark, cut to the shape of a runner's coat. A cap was pulled low, and a red rose was stitched on the sleeve. The cloak moved when Vesk moved, and the shadow under the lamp moved with it, as if it had grown there. Anyone looking straight at him saw an Ember. Anyone looking at the shadow saw the same thing twice.
 
-Eden went table by table. **[Draught]**. He put Exa's point through the exact gap between a collar and a jaw on the first man. The man went down without a sound because the point stopped him before he could breathe. The second man rose and reached for a pistol. The point went through the gap between glove and wrist, and the pistol fell into a vat. The third had grey veins and turned too fast. Eden took the blow on the tall shield's ring and drove the shield edge into the open joint at his shoulder, and the man dropped.
+**[Mott]**, Eden thought. The disguise that breaks when the real man speaks.
 
-"Papers to the back," Vesk said in the dead man's voice, and the men moved the papers.
-"Prisoners to the cart," he said, and nobody went to the cart because there was no cart in the room.
-" bolt the side door," he said, and a man stood up and bolted it from the outside, which was what Eden had wanted, because a bolt on the outside could be drawn from the inside by a child with a knife.
+Vesk's voice came from the Ember's mouth, rough and bored. "The Crown says move the stone tonight. All of it. Before the Ball."
 
-Vesk kept talking in the dead Ember's voice while it happened. The remaining men kept obeying because the voice was still giving orders and the table was still lit. By the time the voice stopped there were four men on the floor and two tied to their chairs with their own belts. The children in the side room had gone quiet because the cough had stopped and nobody had screamed.
+The Embers looked at each other.
 
-Eden opened the side room and looked at the six children on the sacks. He counted them twice because the lamp made two shadows on the wall and he wanted the number to be true. The oldest girl held a younger one and stared at the dark plate in the corner. Eden put the lance back into its case so she would see a boy in a plain coat instead. He backed out of the room and shut the door without locking it because the Justiciar Seal would come through it.
+"Tonight?" said the one with the rifle.
 
-"Six children," Eden said to Vesk. "Not five."
+"Tonight," said the false Ember. "The Crown has been waiting a week."
 
-"I counted five."
+"The Crown is not here," said the leader at the table, slowly. He was a broad man with a scar at his mouth and a ring on each finger. He stood up. He looked at the false runner with narrowed eyes. "We have had no word from the Crown in three days."
 
-"The sixth is under the sack by the far wall."
+"Then you have had bad messages," said Vesk, through the rough voice. "Move the stone, or the Seal will move it for you."
 
-"Then six." Vesk took a length of cord from his pocket and put it on the table. "Tie the ones on the floor. I will watch the door."
+The man with the scar hesitated.
 
-Eden tied two men and left two because there was no cord for them, and he put the tied men facing the wall so they could not see the children's door, and the untied ones were too busy breathing through broken noses to look at anything. Vesk stood at the side door in the dead man's coat and listened to the lane.
+The Ember's mouth curved in a smile that was not his. Only the shadow under the lamp leaned forward, very slightly, toward the table.
 
-The grey-veined man on the floor moved, and Eden crouched and put one hand on the floor near his face. The smell came up: cold and hollow, with something underneath that he had smelled in the exchange when the Veil died. Veil grey dust. Not the grey dust on the floor of the dye works and not the grey dust from the stone step. He had learned the difference in a room with four dead voices. His body knew it before he named it.
+The four Embers began to gather.
 
-A man at the table laughed. It was a low laugh and it came from one of the tied men who had not been unconscious at all. He looked at Eden with blood on his lip and said, "You're late. The Crown already has the hall."
+* * *
 
-Eden did not answer. He took the papers from the table and put them into a black opening in the shadow under the vat. He shut it, and the room lost its orders. Vesk came out of the Ember's shadow and the grey coat fell off his shoulders into a puddle of indigo water. He was small again with lamp-yellow eyes and a face that belonged to nobody in the room.
+Eden moved on the gallery.
 
-"Ask him the name," Vesk said.
+He did not jump. He stepped off the edge of the boards. He dropped a short distance to the stone floor, into the strip of dark between two vats. The armor took the landing without a sound. He did not wait for it to settle.
 
-Eden looked at the tied man. "Which hall?"
+The first Ember at the door was turning, his lamp swinging, his mouth opening to shout.
 
-"The glass atrium." The man grinned. "You found that out already."
+Eden's lance went in through the gap between the door frame and the wall.
 
-"Which night?"
+**[Draught]**.
 
-"The night of lights." The man spat blood onto the floor and looked past Eden toward the door where the dark soldier had gone. "You are not alone in this room."
+It was one thrust, straight and fast, through a space no wider than a man's shoulder. The black tip of the lance went through the gap like a drawn line of cold air. It stopped a finger's width from the Ember's throat. The Ember froze. The lamp hit the floor and went out.
 
-Eden turned. The soldier was still on one knee by the vats with the taken blade across its thigh. Its white thread face had no expression, and it had not moved since the man had been tied. Eden let it go back into the shadow and shut the dark. The room had only six children behind a door and six men on the floor and a lamp burning low on the table.
+Eden pulled the lance back through the gap. It made no sound at all.
 
-Vesk found the key to the side room in the dead guard's pocket and unlocked the door. He told the oldest girl to take the children out by the lane and keep to the wall. She took the younger one's hand and led them out without looking at Eden, because he had put the case back on his back and the black plates had come up between them without any sound at all.
+Inside the room, the false runner turned his head toward the door. The shadow beneath him stretched, and Vesk's voice came out of the Ember's mouth, sharp now and quick. "Who is there? Hold the stone! Hold it!"
 
-The oldest girl came back to the door with the younger one still in her hand and said, "Are the men gone?"
+The Embers did not hold. They ran.
 
-"Yes."
+They ran toward the side room, where the children slept.
 
-"Will they come back?"
+Eden moved after them.
 
-"Not tonight."
+* * *
 
-"That is not forever." She looked at the white thread where Eden's face should have been and did not ask what it was, because children who live above ovens learn which questions to keep. "Thank you."
+The rifle man reached the side room first. He had the short rifle up, and he was pointing it at the sacks on the floor.
 
-Eden took the case off his back and held it at his side so she could see his face, and she looked at it for two seconds and decided it was a boy's face and ran back to the others. He watched her go down the lane with six children in a line and counted them again because the sixth was easy to lose.
+Eden came through the door behind him. He did not shout. He did not need to.
 
-At the corner, the Justiciar Seal bell rang twice in the distance, and Vesk was gone into the gutter shadow. Eden stood under the dead lamp with the smell of Veil grey dust on his glove. He put the glove in his pocket because he did not want the children to see what was on it. He walked toward the academy with the words already in his head: the Crown already has the hall.
+The rifle man heard him and turned, and the barrel swung toward the door. Eden was already past the frame. The lance came up, low, under the rifle's stock, and the tip touched the man's wrist. The rifle clattered on the boards. The man stepped back, his mouth open, and his foot caught a sack. A child sat up with a scream.
 
-Vesk came out of an alley three streets later and walked beside him for six steps without being asked. "You did not kill anyone," he said.
+"Quiet," said Eden. He said it in the flat voice he used for fights.
 
-"Your man was already dead."
+The child did not stop screaming. The other children woke. The cough started again, somewhere under the blanket.
 
-"I meant the cell."
+The rifle man was on his knees, holding his wrist, staring at the black armor in front of him. He had gone grey in the face.
 
-"The soldiers do not kill humans."
+"Stay there," said Eden. "Do not move."
 
-"That is the law." Vesk looked at the gutter. "It is also why no one believes the stories about you."
+The man did not move.
 
-"Let them not believe."
+Eden turned, and the two Embers with knives came round the vat at the same moment. One went low, aiming at his legs. The other came high, with a long blade held at shoulder height.
 
-"Careful." Vesk stopped at the corner. "A person nobody believes can walk into a hall and take it, and no one will write it down." He went back into the shadow and was gone before Eden had counted four steps.
+The gold seams on Eden's armor flashed once in the dark.
 
-By the time he reached the gate the words had become a fact. The fact had a clock on it, and the clock was nine days long. He wrote the words on the invitation with the stub of pencil, and under them he wrote the word grey, and under that he drew one short line because a line was the only thing he could put on paper without giving it a name. Lysette would ask about the line, and he would tell her it was a mark, and she would write mark in her book and underline it, and the answer would become evidence by the time the Ball arrived. He put the invitation in his coat with the black card and the bakery note and the slip about the boy with the light, and the papers lay flat against his ribs and counted as a weight he could carry. Five papers. One line. Nine days. He kept the numbers in the order they had come. He did not add them. He did not lose them. He went up the last flight without looking at the rail, and the yard bell rang once behind him, and the roof was dark when he reached it, and the herb bed was the only green thing in the whole school too.
+He did not block the low blow. He let his knee drop and turned on it, so the knife slid past the greave with a rasp. He caught the wrist of the high attacker with his left gauntlet and pulled him forward, off balance, into the lance's path. The lance went under the Ember's ribs in one short, clean move. Not deep. Enough.
+
+The man folded without a word.
+
+The other Ember with the knife swung wildly. Eden stepped inside the arc and drove his shoulder into the man's chest. The Ember hit the vat and slid down it, and his knife clattered across the stone.
+
+Two left. The leader with the scar, and the one by the back door.
+
+Eden looked up.
+
+* * *
+
+The leader had reached the back door. He had his hand on the latch.
+
+Vesk stood in the middle of the back room. The false Ember was still there, cap low, rose stitched on the sleeve. But now the shadow under the lamp was not an Ember's shadow. It was a long, thin, dark shape. It had a face that was not a face. It bent toward the leader like a servant waiting for an order.
+
+"Open it," said Vesk, in the Ember's voice. "Go on. Out the back. They will not follow."
+
+The leader opened the door.
+
+Behind it was the river, and a narrow stone landing, and a boat tied to a ring in the wall.
+
+The leader stepped out onto the landing.
+
+Eden went after him, through the room, past the broken lamp and the scattered money. He did not run. He walked, quick and steady.
+
+On the landing the leader turned round, and his face was white.
+
+"Who are you?" he said. "What are you?"
+
+Eden did not answer. He lifted the lance.
+
+The leader raised his hands. "Wait. Wait. I can tell you where the stone is. I can give you the Crown's name."
+
+"You have no Crown," said Eden.
+
+"Then I can give you the name of the man who pays us!"
+
+Eden's lance went forward. The leader fell back into the boat's shadow, and the boat rocked on the water. The leader sat down hard, and the lance stopped an inch from his chest.
+
+"Name," said Eden.
+
+The leader's mouth worked. Then he shook his head. "No."
+
+Eden did not press. He lowered the lance, and turned his back, and walked up the landing toward the back room.
+
+Behind him, the leader began to shout.
+
+Then the river took the sound, and the boat drifted slowly out from the wall, and nobody came to help him.
+
+* * *
+
+When Eden came back through the room, the shadow under the lamp had stopped moving.
+
+Vesk stepped out of it.
+
+He was in full black armor, the plate dull and close, with no face and a white thread where a face should be. The Ember's cloak was gone. The Void Knight stood among the broken jars and the scattered coins as if he had always been there, and he did not look at the dying man on the boards.
+
+"Your timing was rude," said Vesk. His voice was dry and amused, and it came from nowhere in particular. "I was enjoying the Embers. They were so eager to be told what to do."
+
+"You gave the wrong order," said Eden.
+
+"I gave the right order to the wrong man." Vesk tilted his head, and the white thread caught the lamplight. "Four of them were going to run to the children anyway. I only made the running look like someone else's idea."
+
+Eden looked at the dying Ember. He did not answer.
+
+"You are angry," said Vesk. "It is very dull. Keep it for the Ball. They will need it there."
+
+He turned and walked back into the vats' shadow, and was gone.
+
+The lamp was still broken on the floor.
+
+The false Ember was gone. In his place, on the boards by the vats, lay one of the leaders, the first one, the man with the knife. He was dying. His coat was open. Under the cloth, along his arm, grey veins showed in the lamplight. They were thin and dark. They moved very slowly, as if something under the skin were breathing.
+
+Eden knelt beside him.
+
+He knew the smell. It was the smell of Veil grey dirt: dry, cold, sharp as a struck match. He had smelled it in the switchroom, and on the Long Stair, and in the lamp-house.
+
+The man's eyes opened. They were brown and wet, and they looked straight at Eden's helm.
+
+"Not a man," the Ember whispered. "Not a Vigil man."
+
+"Who gave you the stone?" asked Eden.
+
+The Ember laughed. It was a thin, wet sound, and it hurt him, because his face twisted.
+
+"You're late," he said. "The Crown already has the hall."
+
+Then his eyes closed. The grey veins stopped moving. The room was silent, except for the river and a child crying softly in the side room.
+
+Eden stayed on his knees for a long time.
+
+Then he stood up and went into the side room. He stood in front of the sacks in black armor, with no face. He waited until the youngest child stopped crying and looked up at him.
+
+"Go to sleep," said Eden quietly. "I will take you home in the morning."
+
+The child did not sleep. But the cough stopped, and nobody screamed again.
+
+He carried them out in two trips, the smallest on his back under his coat, and the others holding the sleeve of the armor. At the end of Tanner's Row, under the blue-and-gold sign of the bakery, a grey-haired woman was waiting with a lamp in her hand.
+
+"You kept your word," she said, and her voice shook.
+
+"Yes," said Eden.
+
+She looked at the armor, at the gold seams glowing faintly in the dark, and at the lance in his hand. She did not ask what he was. She only took the youngest child from his back, and held her close, and went inside without another word.

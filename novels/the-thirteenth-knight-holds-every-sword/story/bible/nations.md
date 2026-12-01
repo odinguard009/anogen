@@ -1,6 +1,6 @@
 # Nations of Elysmar (reference)
 
-Why thirteen: a nation that can field knights must hold a Crown Well. Thirteen Crown Wells remain north of the Pale, and after 142 years of collapse and annexation, every surviving sovereign power holds exactly one (Volkhovar's is the largest). Small states without wells were absorbed or became vassals. The Concord table at Solmarch has 20 seats; 7 are draped in grey for nations the Pale ate (including the Ruhnmaran Union).
+Why thirteen: a nation that can field knights must hold a Crown Well. Thirteen Crown Wells remain north of the Pale, and after 112 years of collapse and annexation (since PR 0), every surviving sovereign power holds exactly one (Volkhovar's is the largest). Small states without wells were absorbed or became vassals. The Concord table at Solmarch has 20 seats; 7 are draped in grey for nations the Pale ate (including the Ruhnmaran Union).
 
 Strength order: 1 Volkhovar, 2 Verandel, 3 Qianlu, 4 Norhaven, 5 Saravant, 6 Ezharan, 7 Akizane, 8 Orduhan, 9 Brennoch, 10 Jayavara, 11 Skarnheim, 12 Aurelis See (weak army, huge influence), 13 Mansakar (remnant). Tawanqar unranked (observer, no Crown Well).
 

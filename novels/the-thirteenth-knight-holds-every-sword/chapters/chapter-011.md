@@ -1,137 +1,197 @@
 # Chapter 11: The Graded Run
 
-The maze had two entrances and one exit, and the exit was behind a wall that moved every four minutes. Eden stood at the south entrance with four other people and a numbered card in his hand, and he read the card twice because the instructions were shorter than the trick.
+The graded run was on Monday, at nine, in the old rooms.
 
-"Field run one," the clerk said. "Five marks. Bring them all out. Third group starts when the bell rings."
+Okoru stood at the entrance with a clipboard and a stopwatch on a cord. He had made the course himself, over three weeks, and he was proud of it, though he would never say so. The walls moved. The floors gave way in places. Some of the lamps were set to go out at random, and some of the corners were false, with a stone panel that slid aside when a student pressed it at the wrong moment.
 
-Lysette took the card and read the marks aloud. "One, keep the line. Two, no broken wards. Three, finish under twelve minutes. Four, bring all five names back." She stopped. "There is no fifth mark."
+"Five groups," Okoru said. "Each group has one run through the maze. The clock starts when the first student crosses the line. It stops when the last one reaches the far gate. Anyone who touches a wall that is not a wall will have their time doubled." He looked along the row of students. "Nobody dies. I have already written that down twice."
 
-"There is a fifth line," Eden said. He pointed at the bottom of the card. The line said: the group that leaves a person behind is marked zero.
+The students laughed. Okoru did not.
 
-Rowan stretched his neck. "We will not leave anyone."
+Lance One, another group of five students, stood at the front of the line. They had won every graded run that term. Their leader was Brandmeier, the tall senior with the clever face, and he stood with his arms folded and his shoulders loose, as if the course were a joke someone had told him.
 
-Felix checked his bow string once and put the bow in its case. "I cannot shoot in there. The passages are too narrow."
+"Lance Nine, a group of five students," said Okoru. "You are fourth in the line. Be quick. Be careful. Be together."
 
-"Then find the exits," Lysette said.
+"We are always together," said Rowan, loudly.
 
-"I find paths." Felix looked at her. "That is my job."
+"Yes," said Okoru. "That is what worries me."
 
-"Find one and I will call it an exit." Lysette opened her black book and wrote the four marks and the fifth line, and she wrote Eden's sentence under the fifth line because it was the only part of the card that mattered.
+* * *
 
-The bell rang. The group went in, and the clerk's voice followed them with the time, and the time began at zero in a small brass box on the wall. Lysette called the marks again from habit, and Rowan said "yes" to each one, and Felix counted four steps to the first corner without looking at his feet. Eden took the fifth step and waited for the wall behind him to finish moving, because a wall that had stopped making noise was a wall he could read.
+The group gathered in a circle by the wall, out of the way of the others.
 
-Clara caught up with him. "You look at walls."
+It did not go well from the start.
 
-"I look at where the light stops."
+"We go left," said Rowan. He had a map he had drawn himself on the back of a bread wrapper, and he held it up proudly. It had a large, round sun in one corner. "Left is the short way. I can feel it."
 
-"That is the same thing in a maze." She kept her staff low and her voice quiet. "Rowan thinks we are here to win."
+"Left is the wall that slides," said Clara, quietly. She was looking at the floor. "I saw the stone move on the way in, when Okoru tested it. It is shallow there."
 
-"We are here to bring five names back."
+"Then we go right."
 
-"I know." She looked at him for one second. "You said it before I asked."
+"Right is the lamp that goes out," said Lysette. She had her black book open on her palm and her pencil ready, and she was writing very fast. "Okoru said the lamps are set to fail in the right-hand passage. We cannot see the walls in the dark. We would be blind for twelve seconds, and the timer does not stop for the dark."
 
-The first passage smelled of wet stone, and a lamp above the door threw a hard square of light on the floor. Eden stopped under it and looked at where the light ended. The maze had false walls that slid on oiled rails, and a wall that moved made a new shadow when it closed, and the shadow told him which way the wall had gone. He did not say any of that. He said, "Left."
+"Then what do we do?" Rowan asked, and for once he sounded lost.
 
-"Left," Lysette repeated, and she said it loud enough for the others to hear, and the group turned left because she had said it, not because Eden had.
+Lysette did not look at Rowan. She looked at the map instead.
 
-Clara walked second with her staff down, and Rowan took the rear with his spear low, and Felix went ahead with his hand on the wall. They passed a construct in a niche. It was a practice figure at year-five spec, with a limiter tag and a wooden blade, and Rowan knocked its arm aside and went on. Lysette checked the tag. "Proper limiter," she said. "This one is a drill."
+Lysette did not answer. She was still writing. Her face had the sharp, cold look it wore when the answer was not yet on the page.
 
-"Good," Eden said.
+Felix leaned close to Eden's shoulder. "Are you going to say something?"
 
-"A good drill is still a fight," she said, and wrote it down.
+"No," said Eden.
 
-"Left," Rowan said from the back, and then he said it again because he liked the sound of giving an order. "Left, everyone."
+"Why not?"
 
-"We went left already," Lysette said. "Keep the line."
+"Because they have not asked me."
 
-"I know. I was practising."
+Felix raised his eyebrows. "Eden. That is the least helpful sentence you have ever said."
 
-"Practise later." She turned and put one hand on the wall to feel the oil on the stone. "This wall moved recently."
+"It is true," said Eden.
 
-Eden put his hand beside hers. The wall was warm on one side and cold on the other, and a thin line of oil ran down the joint. "It will move again."
+"That is what makes it so unhelpful."
 
-"How do you know?"
+Eden stood and watched the others argue. He did not join in. He had been told to be mediocre in this course, and it was harder than he had expected. Every part of his mind wanted to see the maze the way it really was. He held that part still, and he waited.
 
-"Because the oil is fresh and the joint is clean." He took his hand back. "It is a drill wall. They oil them when they want them to move."
+* * *
 
-Lysette wrote one word in her book: oil. "That is a fact."
+Okoru's whistle sounded at the line.
 
-They came to a crossing where four passages met, and two of the false walls were closing. A construct stood in the north passage with its blade up, and the east passage ended in a wall that was still moving, and the west passage was dark. Rowan put his shield toward the construct. "I take it."
+Lance One, the group ahead of them, went first. They moved like a machine. Brandmeier took the front and called the turns, and his group followed him through the first arch without a single wasted step. The stone panel in the first corridor slid aside for a second, then sealed again, and Brandmeier's men were already past it.
 
-"No," Eden said. "It will push you into the wall."
+Lance Nine, the group of five, went fourth.
 
-"Then what?"
+They went through the first arch in a clumsy knot. Rowan was in front with his riot shield held high. Clara came behind him, and Felix behind her, and Lysette in the middle with her guns drawn but her eyes on the paper in her hand.
 
-"Wait."
+Eden walked at the back. He did not look at the walls. He looked at the lamps.
 
-Rowan waited, and the north wall slid shut behind the construct, and the construct's shadow jumped onto the new stone, and Eden saw the edge of it move. "East," he said. Lysette called east, and the group turned, and the moving wall finished its travel behind them with a sound like a cart on rails.
+Each lamp hung from an iron hook above the passage. Each one threw a shadow across the floor. The shadows were long and thin in the morning light that came down through the old skylights. Eden watched them as the group walked. He saw how each shadow pointed. He saw the pillar in the second room, and the way its shadow lay across the floor in a long dark bar.
 
-Felix stopped at the next corner and shut his eyes. He had a narrow face and one grey feather tied into the string of his **[Nera]** bow, and the bow was dark wood with a white string, and it made no sound when he moved it. He stood still for six breaths. A black panther stepped out of the false wall's shadow and put its head against his hand, and then it walked down the west passage and turned left at the end.
+The bar pointed west.
 
-Felix opened his eyes. "West, then left."
+The gate at the far end of the course was to the west. Everybody knew that. The map on the wall said so. But the map did not say which passage would take them there, because the course was built to hide its own shape.
 
-"You saw a path," Lysette said.
+The shadow did.
 
-"I heard it." Felix showed her the card in his palm. On it he had drawn one square for the promise and a second square for the path. "I gave it a place to walk, and it showed me where the wall is thin. A promise works that way. Give it something and it gives you a sense."
+Eden stepped up beside Lysette and said quietly, so the others could not hear, "The pillar shadow points west. The third passage on the right. Not the first."
 
-"A spirit," Clara said. "You bonded one."
+Lysette did not look at him. She looked at the floor, where the bar lay across the stone, and her pencil stopped moving.
 
-"All of us did." Felix looked at his hand, and the panther was gone into the wall. "Mine is quiet." He walked west, and the others followed because the passage was there and the wall was thin, and the tight feeling in his chest filled while he listened and went loose when he spoke the turn.
+"Show me," she said.
 
-The panther walked ahead of Felix down the west passage and stopped at a crack in the stone, and Felix put one hand on the crack and said "left" in a low voice, and the group turned before the wall behind them began to close. The construct in the west passage came at Rowan with its wooden blade, and Rowan put his shield into it and pushed, and Clara touched his boot with her staff and the green line ran along the floor and held the construct's feet. Lysette put one slug into the joint at its elbow, and the arm came loose, and the group went past while the construct was still falling.
+He showed her.
 
-"Good," Eden said.
+She followed the shadow with her eyes for three long seconds. Then she closed the book, and she took a breath, and she turned to the group.
 
-"That was all of us," Lysette said, and she wrote it in the book because she wanted the sentence to be true.
+"Right," said Lysette. "Third passage. Not the first. The lamp in the second room will go out in five seconds. Clara, stay between Rowan and me. Felix, take the back. Rowan, do not run."
 
-They found the exit behind a wall that had moved twice, and they came out with all five names and four marks, and the clerk wrote third place on the board. Lance One, the group above us, was already there with a ribbon and a crowd around them.
+"I never run," said Rowan.
 
-Third, Eden had said. Third was what he wanted.
+"You run in every direction at once," said Lysette. "It is not the same thing. Go."
 
-Rowan grinned at the board. "I told you."
+They went.
 
-Lysette wrote the time in her book. "Eleven minutes and forty seconds. Twelve was the limit." She looked at Eden. "You read the walls."
+* * *
 
-"I read the light."
+The lamp went out as they reached the second room.
 
-"That is the same thing here."
+It went out with a soft pop, and the dark dropped over the group like a cloth. For a moment nobody could see anything. Then the glass rim of Rowan's shield caught the faint light from the skylight, and the grey glint of it gave them a line of sight.
 
-Felix stood beside the door with his bow case on his back, and he looked at the spot where the panther had gone. "It will not come back until I ask."
+"Hold," said Lysette.
 
-"Then ask when it matters," Eden said.
+They held. Nobody ran. Eden could hear their breathing in the dark, quick and close. He did not need to see. He counted the steps to the third passage, which he had already counted from the shadow, and he put his hand out to Felix's sleeve and stopped him one step short of the edge.
 
-A man in a staff coat stood in the gallery above the maze with his hands on the rail. He wore the grey coat of the academy staff, and he was watching Rowan and writing in a small book. Eden saw him because the gallery light fell on the man's hands and not on his face, and he counted four fingers on the hand that held the pen. The man looked down at Rowan once, then wrote another line, and was gone when Eden looked again.
+"Wall," said Eden.
 
-"Somebody watched us," Eden said.
+Felix's hand went out. It touched stone. A panel shifted under it, a finger's width, and went still.
 
-"Who?" Lysette asked.
+"Good," said Lysette, close by. "Now the passage. Clara, lead."
 
-"Staff coat. Gallery. Wrote two lines."
+Clara went forward with her hands glowing faintly green, just enough to light the next three steps. The stone on either side of her was smooth and grey. There was no panel in the floor. The air smelled of cold grey dirt and oil. Eden noted the smell, and the cool draft behind it, and nothing else.
 
-"About Rowan?" Felix asked.
+The lamp came back on behind them with a flicker.
 
-Eden did not answer. He looked at the board where third place was written in neat numbers, and he looked at the gallery where the light still showed a square of rail, and he kept the man's hands in his mind with the four fingers and the small book.
+They were in the third passage.
 
-Lysette shut her book. "Then we write it down." She wrote a line and underlined it: staff coat, gallery, Rowan, two lines. She showed it to Eden. "Is that what you saw?"
+* * *
 
-"Yes."
+Two drill figures stood at the end of the passage, in the next room. They were the standard Year 5 model, tall and iron, with leather joints and a single blunt arm on each side. They did not have a rigged core. They did not have doubled plates. They were only heavy, and slow, and they had been set to swing when a student crossed a painted line on the floor.
 
-"Good." She put the book under her arm. "You are getting better at telling me things."
+Rowan crossed the line first.
 
-"I am not."
+The first figure swung. Rowan put his shield across his body and took the blow on the glass. The iron rang. He grunted, but he held his ground, and the second figure came round from the side.
 
-"You told me before I asked." She walked toward the hall with the group, and Rowan followed with Clara, and Felix walked beside Eden with a card in his hand.
+"Left!" shouted Lysette. "Clara!"
 
-Felix showed him the card. It had two squares, and under them he had written a third: watched.
+Clara was already moving. She stepped in beside Rowan and put her hand on his shoulder. The green light flowed out of her fingers into his arm. His grip on the baton tightened. He pushed. The figure rocked back on its heels.
 
-"Seraphine would like that," Eden said.
+Lysette fired. One of her **[Rill]** guns, two slugs, into the joint of the arm that had swung at Rowan. The joint cracked. The arm hung loose.
 
-"She would say it is a joke." Felix put the card away. "It is not a joke."
+Felix put two fingers on the floor, beside his boot. The rifle came up under his hand out of the dark, from the shadow his spirit kept, and not from his back. That spirit was **[Murk]**, his shadow panther. It was a long, mechanical cat with metal plates and pale, lit eyes, and it stood at the edge of the shadow beside him. It turned its head toward the third passage. It had heard the path. Then it was gone, and only the rifle was in his hands.
 
-The clerk came round with a clipboard and asked Lysette to sign for the five names, and she signed and wrote the time beside it, and the clerk said a third place was a good result for a group that had never run together. Rowan said they had run together before in drills, and the clerk said drills did not count, and Rowan asked why, and the clerk said a drill had no clock that mattered, and Rowan said this clock had mattered very much, and the clerk wrote something on his clipboard that made Lysette look away.
+"I said I would keep the group together," Felix said quietly, to no one. "So I will."
 
-Seraphine came over with a ribbon in her hand and put it on Felix's bow case, because a scout with a ribbon was funny, and Felix looked at it for two seconds and left it there, which Seraphine said was joke forty-two, and Felix said it was not a joke, and she said that was also joke forty-two.
+Felix went under the second figure's swing. He moved like a shadow, low and quick. His rifle barrel was pressed close to the knee, and one shot went into the gap. The figure stumbled. It did not fall. But it turned away from Lysette, and that was enough.
 
-The hall was loud with the other groups. Lance One stood at the front with Crown Aurenmark at the centre, and Seraphine waved at Eden from beside him, and the headmaster's clerk called the next run. The board had twelve names on it in two columns, and Lance One was at the top with eleven minutes, and the second group had eleven minutes and ten seconds, and the third line was still blank because the clerk had not written it yet. Lysette watched his pen and said that third was eleven minutes and forty, and the clerk wrote it exactly as she said, and Rowan said that a written third was better than a spoken one, and Eden looked at the gallery where the staff-coat man had stood and saw only the square of light on the empty rail.
+Eden stood at the edge of the room. He did not step in. He had been told to be mediocre. He watched the figures and the lamp shadows, and he waited until the first figure's chest was turned toward the wall.
 
-Eden took his place at the back of the group and counted the marks on his card again. Four marks and one line, and the line was still the only one that mattered. The staff-coat man was gone, and the gallery rail held one square of light, and Eden put both facts away without saying which one he would use, and the card in his pocket still had one line at the bottom that nobody had marked zero, and the clock in the passage kept running after the group had left it behind, and the clerk wiped the board for the next run and went back to his clipboard quietly.
+Then he moved, once, and his shield was not in his hand. He only put his palm on the painted line, to stop anyone else from crossing it, and the figure's swing went wide and hit the stone.
+
+Lysette saw the wide swing. She said nothing about it. She fired again.
+
+The second figure fell with a crash. The first one stood with a loose arm and a cracked chest plate, and then Rowan drove his baton into the gap where the plate had split, and the figure sagged and went still.
+
+"Clock," said Lysette, panting hard.
+
+Okoru's voice came faintly from the far gate. "Lance Nine, the group, third. Two minutes behind Lance One. Move."
+
+They moved.
+
+* * *
+
+They reached the far gate at the same time as the last of the other groups came through the arch behind them. Lance One was already waiting on the far side, in a neat row, with their arms folded.
+
+Brandmeier looked at the group of five from Lance Nine. Then he looked at Eden.
+
+"Nice luck, Roof-rat," he said.
+
+Eden did not answer.
+
+Okoru walked slowly along the row with the stopwatch in his one hand. He read the time. He nodded. He did not smile.
+
+"Third," he said, to the group. "Behind the group that is Lance One. Ahead of everyone else. You were late at the second room, and you were slow at the panel. You were not together until the third passage. Then you were together."
+
+Rowan grinned hugely. "We were together!"
+
+"Yes," said Okoru. "Do not get used to it."
+
+But he looked at Eden once more before he turned away, and this time the look lasted a little longer than the others had.
+
+* * *
+
+Eden stood at the back of the gate, where the crowd thinned. He looked up at the stone gallery that ran along the top of the far wall. It was empty, dark, and shadowed. Nobody stood on it for the lamps to show.
+
+Then somebody did.
+
+A man in a grey staff coat stood at the rail, just for a moment. He was looking down at the gate, at the crowd of students, and at one student in particular. He had a dark hat pulled low, and his face was in shadow, but Eden could see the angle of his head. It was turned toward Rowan.
+
+Rowan was at the water tap, laughing, with his shield on the ground and Clara's arm through his.
+
+The man at the rail did not move. He watched the boy with the bright laugh. Then he lifted one hand, very slowly, and touched the brim of his hat.
+
+Eden looked at the place where he had been.
+
+The gallery was empty. The rail was bare. There was no sound of footsteps on the stone, and no movement in the dark.
+
+Eden turned his head to Lysette, who had come up beside him with her black book in her hand. She was looking at the gallery too.
+
+"Did you see someone up there?" she asked quietly.
+
+"Yes," said Eden.
+
+"Who?"
+
+"Somebody who wanted Rowan to know he was being watched," said Eden. "Or somebody who wanted us to think so."
+
+Lysette wrote it down. She did not look up from the page until the line was finished.
+
+Across the gate, Rowan had put his arm round Clara's shoulders and was singing a loud, cheerful song about bread. The sound rang off the old stone walls, and nobody in the crowd looked up at the gallery at all.

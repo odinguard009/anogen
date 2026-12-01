@@ -1,6 +1,209 @@
-# Chapter 106: Two Piles
+# Chapter 106: two piles
 
-The morning after the death had to be spent putting the report in. the right pile, because a Palace that filed a poison in the same. pile as a name would have a cabinet full of answers that nobody. had asked for, and Ysolde sat at her desk with the physician's slip. on the blotter and the clerk's card beside it and the sealed case. behind the painting of the white stag, and she read the slip twice. and put it in the pile that went to the apothecary and put. the card in the pile that went to the king's desk, and the. two piles sat on opposite corners of the desk with the case between. them, and a clerk who came in to collect the morning forms asked. whether the two papers should go together because they were about the same. death, and Ysolde said a poison and a name were two different things. and that the office had two boxes for them, and the clerk wrote. the word separate on his board because a clerk who was told two. things were different wrote down that they were different and did not ask. why, which was how a death in an antechamber was split into two. papers that would never touch unless somebody carried them into the same room,. and the king's case stayed on the blotter with its wax whole and. the second envelope inside it, and the king had asked for it twice. in the spring and had not asked for it in the week of. the delegation because a king with thirteen nations in his hall had other. questions, and she had kept the envelope where he could see it and. had never once moved it, because an envelope in a safe was an. envelope a king would eventually order brought and an envelope on a blotter. was an envelope a king could ask for and forget he had asked,. and she had been managing that small difference for twelve years and had. never written it down, and the physician came to the office door with. his case in his hand and asked whether the word grey on his. slip had been copied into the report, and Ysolde said the report had. a box for the injury and no box for the colour and that. the colour had been left where it was, and the physician said a. colour left out of a report was a colour a physician could stop. seeing, which was how a man who had looked under the skin of. a dead delegate learned to leave what he had seen in the room. where he had seen it, and he went away down the corridor with. his case under his arm and his shoulders round, and she wrote the. word physician on the back of the slip and crossed it out because. a physician who had been told to leave a thing alone was a. physician whose name should not be written on the paper that contained it,. and the clerk took the two piles away in two cases and carried. one to the apothecary and one to the king's office and did not. join them on how, which was how a death went into two. offices in one morning without either office knowing what the other had been. told, and Eden sat at the back of the hall with his hands. in his coat and his head down and the wool at his throat. and listened to the boys around him repeat the name from the card. and give it the weight of a person who had stood. in the room, and a boy in the third row said the Thirteenth. had saved the school once and another boy said the Thirteenth had caused. the fear that the Compact sold light against, and the two of them. argued how boys do about a story they had read. in a paper, and Felix wrote the number two on his card under. the word stories and crossed out the word joke because two stories about. the same name were a story a boy could not turn into a. joke without being asked where he had heard the first one, and he. said to Eden that the name on the card had been written by. a clerk who had not seen the servant go into the shadow, and. Eden said a clerk who wrote what he had been told was a. clerk the office could use, and Felix said a clerk who wrote what. he had been told was a clerk whose form would be believed by. a minister who had not been in the room either, which was how. a boy with a card explained a palace without using any of the. words a palace would have used for itself, and Eden kept the rule. from the dying man's mouth in his head beside the memory of the. court stairs and his own mark and the missing sheet and did not. join the four things, because a row joined at the back of a. hall was a row that would come out of his mouth as a. story and a story about those four things would reach a girl with. a book before it reached the boy who needed to say it, and. the bell rang for the second lesson and the master set an exercise. on the Ladder and asked Eden for an answer because a boy at. rank eight who answered in the expected answer was a boy the master. liked to use when the lower years were slow, and Eden gave the. answer in the expected answer and put his hands back in his pockets and watched the chalk line on the desk until the. master moved on, and the lower years went back to their books and. the name from the card went on moving through the school in the. way a name moves through a school, from boys who had heard it. to boys who had not and back again with a new detail added. at each turn, and by the second bell a boy in the first. year was telling another boy that the Thirteenth had been seen in the. antechamber by the king himself, which was a detail nobody in the antechamber. had seen and a detail the clerk on the gate wrote on his. board because a clerk wrote the details that boys told him and did. not decide which ones were true, and the porter took the board away. at the end of the break and the name went across the river. with it, and the palace across the river put the name in a. pile with a heading that had been chosen by a minister who had. not been in the room, and the girl with the book sat at. the Committee table with her palm on the Witness stone and the grey. grey dust of the floor holding a thin shape of a servant at a. wall and a boy at the back of a room, and she wrote. the hour in her book under the line about the room and underlined neither, and. the boy whose shape was in the grey dust sat two rows back. with. his hands tucked into his coat and his chin low and the scarf. folded under his collar and said nothing, and one thing changed in that. morning and he held on to it: a poison went into one. pile and a name went into another, a physician learned to leave a. colour where he had seen it, and a name that had been written. by a clerk in an antechamber was repeated by a boy in the. first year as a thing the king had seen, and none of the. four things had been written on the same form, which was how a. death stayed two deaths in two offices while a boy at rank eight. sat in a hall and wrote the expected answer and waited for the. next question, and the next question came at the third bell when a. master asked the class what a person owed to a country that had. given him a place, and Eden said a person owed the place he. had been given and the master said that was a short answer for. a long question and Eden said it was the only one he had,. and the class went quiet for a short pause because a boy at rank. eight who answered a master in six words was a boy the class. had learned to watch without understanding, and the master moved on and the. boy put his hands back in his pockets and waited for the bell. with the two piles in his head and the name in the air. and the rule in his mouth and said nothing about any of them,. and that was enough.
+Ysolde came up the river road that afternoon, by the train. She carried a leather case. Her face was like a closed book.
 
+She did not stop at the hotel. She walked straight from the station to the old hall. She went through the main door, past the Seal guard at the bottom of the steps. She went into the small room behind the green-painted door, where the Seal kept its papers for the Concord. She had asked for Eden to meet her there at four.
 
-Okoru took the group out to the yard after the second lesson because. a hall full of officials was a hall a boy could learn about. from the outside, and he made them walk the north wall with their. shields up and their eyes on the stone joints, and he said a. joint in a wall was a place where a person could put a. thread if they had been taught and a place where a person could. see a shadow if they had learned to look, and Rowan asked whether. the palace hall had joints like that, and Okoru said every hall had. joints and the difference was whether a person had been told where they. were, and he tapped the stone twice with his stick and went to. the shed, leaving the group to put their shields back in the order. they had taken them, and Felix stayed behind with his card out and. wrote the number of joints he had counted and crossed it out because. a count of joints in a wall was a count a master could. use to find out which boy had been looking at the wall for. four breaths, and Seraphine came past with a count on her hand and. said the fourth joke of the year had been a master who told. the lower years that a wall was a thing with no secrets, and. Felix wrote the number four on his card and crossed it out because. a joke told by a master about walls was a joke that would. become a rule by the end of the week, and the two of. them went in with their numbers crossed out and their standing close together,. and the yard went quiet with the rain stopping over the stone and. the Wall keeping its grey line to the south where a shape had. once stood taller than the clouds and moved once and been still, and. the boy who had walked the wall kept the joints in his head. beside the two piles in the palace office and the card with the. name of the Thirteenth and the rule from a dying mouth, and he. did not join them because a row joined in a yard was a. row a master could hear if he said it out loud, and he. was not going to say it where a porter with a board could. carry it across the river before the sitting opened, and the bell rang. and the group went in with the habit of the Wall still between. them and the six weeks still counting down in a corner of Eden's. head where numbers were kept apart and never summed, and the master began. the exercise and the day went on with the ordinary sound of chalk. on a board while the name from the card travelled through the school. and across the river in the porter's board and into a pile in. a palace office that had a heading chosen by a minister who had. not been in the room where the death happened, and the boy at. rank eight answered when his turn came in the six words the master. expected and put his hands back in his pockets with the two piles. in his head and the rule in his mouth and the card in. his pocket, and he had no intention of answering the next question aloud,. The boy went up the stair with his hands in his pockets and the letter under his coat and said nothing about the card or the rule or the two piles in the palace.
+He was early. He always was.
+
+She sat at the long table when he came in. The lamp was lit. The room was cold. Two piles of paper lay in front of her, one on each side of the lamp. Each pile was tied with black tape. Each was small, neat, and still.
+
+"Sit down, Wren," said Ysolde, without looking up. "Do not touch anything. I am still deciding."
+
+He sat.
+
+"You were in the antechamber that morning," said Ysolde. "At the outer door. You stopped a cup, and you did not stop a cup, and the old man from the north is dead. Tell me what you saw. Plainly. In order."
+
+Eden told her.
+
+He told her about the tray, and the silver teapot, and the drop from the glass bottle. He told her about the grey hand, and the black cuff, and the dead servant's stitches at the throat. He gave her the times. He told her that the second cup had been reached for by the second delegate. The second delegate had come through the inner door at the wrong moment. She was alive. That afternoon she had asked the Seal guard for two sugars in her tea, loudly.
+
+He did not tell her about the rope.
+
+Ysolde wrote as he spoke. Her pen moved steadily across the page. She did not look up once. When he finished she set the pen down and looked at him over her spectacles.
+
+"And the rest?" she said.
+
+"That is all."
+
+"No, Wren. It is not all." She folded her hands. "You have a rule in your face. I have seen it since you came through the door. It is the same look you wore in the cellar, when the grey line went under the rack."
+
+Eden said nothing.
+
+Ysolde waited.
+
+He thought of the old man's grip on his arm. He thought of the cold fingers, and the whisper. *The rope rule. The one who holds the other end is the one who dies.* He thought of a stone courtyard in the autumn, when they were sixteen. There had been a rope on a post, and a black opening under the stones. He had made that opening himself, on the Vigil's order.
+
+He did not say it.
+
+"It is a rule the old people in the north know," said Eden. "A dying man told me. I have not checked it."
+
+Ysolde's pen stopped.
+
+"Then you will check it," she said quietly. "And you will tell me when you have. Not before." She picked up the pen again. "But the rule does not go in either pile. Not yet. Keep it where you keep the others."
+
+* * *
+
+The piles were the first thing she showed him.
+
+She untied the first one and laid the papers out in a row. There were four. The first was the Seal's report on the antechamber, in its neat grey type.
+
+The second was a sheet from a chemist's shop in the old man's own country. It had a stamped label and a list of ingredients. One ingredient had been underlined in red ink.
+
+The third was a photograph of the bottle. A clerk had taken it with a small brass camera. The bottle lay on a white cloth.
+
+The fourth was a receipt for three glass bottles. The buyer's name was not written down. It was paid in cash, at a shop on the river road, in the middle of the month.
+
+"That is the poison," said Ysolde. "Filed under the Seal's own heading. *Murder by a foreign agent*. It will go to the Inquisitor. She will read it aloud at the first sitting. She will look pleased with herself while she does it."
+
+"And the second pile?"
+
+She untied that one too.
+
+It held only one sheet. It was the white card from the clerk's case, with its grey edge, its black capitals, and its single pencil word. Ysolde had had it copied in the Seal's office that morning, in a clean round hand. The copy lay beside the original.
+
+*THE THIRTEENTH.*
+
+*Yes.*
+
+"That is the other pile," said Ysolde. "It has no heading. I have not decided where it goes."
+
+"Why not?"
+
+"Because the card is not a fact," said Ysolde. "It is a sentence. A sentence like that can be filed under *Thirteenth*. The Inquisitor will read it aloud as proof. The Seal will print it on its posters by next week." She looked at the single line of pencil. "Or it can be filed under *Yes*. That is a person's answer to a question nobody asked in writing."
+
+Eden looked at the card for a long time.
+
+"Who wrote it?" he said.
+
+"A clerk of the Seal's junior office," said Ysolde. "A boy of nineteen, with a cough and a neat hand. He wrote it because he was told to write what was seen." She tapped the edge of the copy. "He wrote the word *Yes* because somebody gave him the pencil."
+
+"Who gave it to him?"
+
+"Nobody he remembers," said Ysolde. "He says it was already on the tray."
+
+* * *
+
+The next morning the Inquisitor read the poison report aloud. She read it in the hotel's great dining room, at ten o'clock. The delegates of twelve nations sat at their tables. A row of Seal officers sat with their notebooks open.
+
+Eden stood at the back of the room, at the door, with his hands behind his back.
+
+Theodora read in a clear, cold voice. She did not raise it. She read the word *poison*, and the word *foreign*, and the name of the chemist's shop. She did not read the rope rule. She did not read the old man's name, except once, as a line in a list of the dead.
+
+Then she read the card.
+
+*THE THIRTEENTH.*
+
+She held it up to the light. The room could see the grey edge, the black capitals, and the small pencil word beneath.
+
+"The Vigil," said Theodora, "has left its mark on the murder of a delegate of the Concord, before the Concord has even sat. It has done so in writing." She laid the card on the table. "It is the duty of this house to ask what the Vigil is. I will ask it at the first sitting, in front of every delegate. I will expect a true answer."
+
+Murmurs ran round the tables.
+
+At the far end, a man in a grey coat leaned back in his chair. He wore a small brass lantern on his lapel. He smiled, and lifted a cup of coffee toward the Inquisitor, politely.
+
+It was the man from the palace steps.
+
+Eden did not move from the door. He saw the coffee cup. He saw the smile, which did not reach the man's eyes. He saw that the Inquisitor did not look at the man with the coffee at all.
+
+At the Duke's table, across the room, the old Duke sat with a napkin tucked under his chin. His big hands were folded on the cloth. He looked at the back of the room, slowly, from one face to the next. He looked the way he looked at a column of figures he did not like.
+
+His gaze reached the door.
+
+It stopped on Eden.
+
+Then the Duke picked up his fork and went back to his breakfast. He did not look again.
+
+* * *
+
+Two days later, the handbill appeared.
+
+It was pasted to the wall of the hotel gate, at the top of the river road. It was there in the grey light before the first carriages came. It was printed on thin white paper, with no crest. It had been pasted so neatly that the corners were straight.
+
+Rowan saw it first.
+
+He had been walking down to the old hall with his shield on his arm and Clara beside him. Felix and Seraphine came behind them, with their hands in their pockets.
+
+He stopped at the gate so suddenly that Clara walked into his back.
+
+"Oh," said Rowan.
+
+He did not say anything else. He stood in front of the wall and read.
+
+Eden came up beside him and read it too.
+
+*A NOTICE TO THE CONCORD.*
+
+*The cadet Rowan, of the school in the capital, is named on a Seal list of north-roll families. Those families are a defect of the realm. They were struck from the rolls in the last war. Their children are not fit to bear arms for the crown.*
+
+*The Concord is asked to note this when it names its guards.*
+
+*A friend of order.*
+
+Below the text, somebody had pinned a small white card with a grey edge. It had a black thirteen inside a circle, badly drawn. A brass pin went through the very centre of the thirteen.
+
+Rowan's face had gone white.
+
+Then red. Then white again.
+
+"My mother was not on any roll," he said quietly. "She was a baker's girl from the north side. She had flour in her hair when she laughed. She told me so." He looked at the handbill, and then at his own hands, which were shaking. "I do not know what the north roll is. I have never met anyone from it."
+
+Clara had gone very still beside him.
+
+Felix turned slowly and looked back up the road, toward the carriages. Seraphine's hand had gone to her hat. She held it tight.
+
+Behind them, a group of cadets from the north side had stopped on the path. They were looking at the handbill. Then they were looking at Rowan. One of them took a step back, very carefully. Then another. The whole group had moved a pace away from the gate, and nobody said a word.
+
+Rowan saw it.
+
+Eden saw him see it.
+
+It was a small thing. A step, and then a step. These were boys who had eaten bread with Rowan at the back of the drill hall. They had laughed at his jokes. They had carried his shield on the stairs when his arm was tired.
+
+Rowan's mouth opened. Then it closed.
+
+He turned slowly. He leaned his shield against the wall, and stood up straight beside it, with his hands at his sides. He did not look at the boys who had stepped back.
+
+He looked at Clara.
+
+"I am sorry," he said, very quietly. "I did not know. I did not think it would be written anywhere."
+
+Clara did not answer at once.
+
+She put out her hand, and took his, and held it. She held it in the middle of the road, in front of the gate, in front of the handbill and the cadets and the thin grey light.
+
+"Then we will find out what it means," she said. "Together. And we will not step back."
+
+Rowan stared at her.
+
+Then he nodded, once, very hard. He did not let go of her hand.
+
+* * *
+
+At the library door, that evening, Lysette read the handbill twice, with her pencil in her hand.
+
+"It is from the Seal's own printer," she said. "The paper is the same. The type is the same. And the card is the same card as the one in the clerk's case." She looked up. "Somebody wants the Concord to see Rowan as a defect, Wren. And they want the defect to be seen by Rowan's own friends."
+
+"Why?"
+
+"Because a defect can be removed," said Lysette quietly. "That is the whole purpose of the word."
+
+She wrote one line on her list, under the date, and underlined it.
+
+*North roll. Defect. Removed.*
+
+Then, after a moment, she wrote another line beneath it, smaller.
+
+*Who has been paid to say his mother's name?*
+
+Eden looked at the words for a while.
+
+He thought about the rope, and the courtyard, and a boy who had stepped back from a gate. He thought about a man in grey who had lifted a coffee cup to the Inquisitor. He thought about a Duke who had looked at him over his breakfast, and then not again.
+
+He thought about the card, with its word in pencil. *Yes.*
+
+He said nothing.
+
+Lysette did not ask him to.
+
+She closed the book very gently. She laid her hand flat on its cover. She sat looking at the lamp for some time. She sat the way a woman sits when she has heard a name she has been trying not to hear all her life.

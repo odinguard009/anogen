@@ -1,41 +1,229 @@
-# Chapter 32: The Silence on the Wall
+# Chapter 32: The Choir's Silence
 
-The silence began before dawn and stayed after the bell. No one on the group's stretch of the wall spoke because a voice in a Choir season was a thing that gave away a position. A sergeant had drilled the hand signs into them for four days in the yard before he let them take a wall.
+The Choir came in the night.
 
-A bird called at the east end and stopped. Another bird did not call. In sergeant had said that four signs were enough for a wall and that a fifth sign was a sign you used when you had already made a mistake. At group had practised until their hands hurt in the yard and then had been made to practise again in the dark. Felix had drawn all five signs on a card and kept the card in the pocket nearest his bow because a card in the other pocket was a card he would lose.
+Eden woke because the room was too quiet. There was no snoring. There were no boots on the boards and no wind on the shutters. Rowan slept with his mouth open, and no sound came out of it. Felix had one hand on his chest, and his lips moved, but Eden heard nothing at all.
 
-Okoru stood at the centre of the stretch with his one arm raised and his left iron forearm catch the lamp light. Three claw marks ran across the iron where the bear mark had been cut. His orders were made with the flat of his hand: stop, hold, close, pass. One five signs had been written in the drill book with small drawings that Felix had copied onto a card and kept in his pocket because he was the only one who could not see the sergeant from the left parapet.
+He got up and went to the window. The frost lay white on the stone outside. The lamps still burned, but their flames did not crack or spit as they should have.
 
-Eden stood at the left parapet with Exa in its case and his hands free. Lysette stood on his right with her two guns in the flat case at her belt and her book under her arm. She had learned the signs well enough that she read them before the others and said them with her hands without looking at Okoru, which was how she had always read timetables, fast and before anyone asked.
+Okoru stood in the doorway. He pressed one finger to his lips. Then he drew his flat hand through the air, once, from left to right.
 
-The Choir was under the wall. They could not see it, and the not seeing was the hard part, because a thing under stone had no shadow in the daylight and no edge for a black opening. Eden had checked the wall three times for a hard line where light stopped and found only frost on the stone, and frost was not an edge he could use. He put that fact away and watched the parapet stones instead, because a stone that moved gave a man a place to put his hands.
+Stay.
 
-A Husk climbed over the north parapet at the first bell. It came over the edge with six joints and no sound at all. Rowan put his shield into it before anyone signed, and the thing struck wood and slid back. Mirelle came out of a shadow beside the stair with one long thin blade and put it through the joint at the Husk's shoulder. By thing went down without a cry because the silence had taken the cry before it left the body. She was gone back into the shadow before Rowan had finished the push.
+* * *
 
-Okoru signed close. Lysette saw it and signed it down the line before anyone else. This group drew in one step so that five people held a space that had been made for eight. Felix put an arrow on the string without firing because an arrow in a silence was a sound when it left and a sound when it landed, and he saved it by not shooting.
+Lysette wrote the rule on her list and held it up for them to read.
 
-Two more Husks came over the north edge and one came over the south where no one had been watching. That sergeant's stick hit the stone once, which was the sign for hold, and the group held. Clara put her staff down and a green line ran along the parapet between the Husks and the conscripts behind them. Inside Husks stepped onto the line and stopped because the line was ground that would not let them cross. Every blow that landed on it came back into her face and she kept her eyes open and her hands steady.
+CHOIR. NO VOICE. NO SPELL.
 
-Eden watched the third Husk reach for the south parapet where a conscript stood with a practice blade and no ward left in his coat. He drew Exa from the case and tapped the ring once and the lance opened into the tall flat shield with the raised ring on the front. He put the shield edge under the Husk's reaching arm and pushed the arm back over the stone. Low Husk fell into the mist on the far side without a sound. Grey conscript kept his blade up and did not know how his arm had been saved.
+"The air takes the words," she wrote underneath, in small neat letters. "Do not try."
 
-The fourth Husk was larger and came up the stair from inside the wall. Okoru signed pass and then hold and then pass again because the thing had changed direction. Lysette read the second pass a half beat before the others and signed it to Felix, who moved two steps left and drew his bow and did not shoot because the line behind the Husk held three conscripts with no warding on their coats. A shot would have gone through the Husk into them. He lowered the bow and put the card with the five signs back in his pocket. His chest tightened while he waited and went loose when he chose not to spend the shot.
+Eden had heard the word in class. He had never seen a Choir. He had read that it came once a year, in the cold months, and that it lasted until the wind turned. The book did not say what it was like to stand in one.
 
-Okoru went forward with his one arm, and Mirelle came out of the stair shadow behind the Husk. Eden shut the black opening he had cut in the Husk's own shadow under the stair and the thing went into the dark up to its waist and stopped where it stood, and Mirelle put her thin blade into the joint at its neck and it went down on the stone without a sound. Five silence kept its hold on the wall and did not break.
+Now he knew. It was like talking into a pillow. His own breath came out, but nothing went with it.
 
-**[Tavu]** came after the fourth Husk was down, because there was a fifth one still hanging by one hand from the north parapet where no blade could reach it and no arrow could pass without crossing two soldiers. Okoru raised his left arm with the three claw marks on the iron and signed hold to everyone. No pale threads came out of the iron fingers and went across the stone in one line and tied the Husk's hanging wrist to a brass bracket on the parapet. A Husk could not climb and could not drop because the thread held it in one place and one knot at a time. Okoru's arm shook once after the knot closed and then went still, and his jaw set. He did not sign anything else for four breaths because the thread had cost him something he did not spend on ordinary fights.
+Rowan tried it at once. He opened his mouth and said something loud. Nothing came out but a puff of white air. He stared at Eden in pure surprise. He tried again and got the same result. Clara put a hand over his mouth. She shook her head gently.
 
-After the fourth Husk was down, Rowan held up two fingers and pointed at the parapet and then at himself, which was his way of asking whether he had done well. Okoru looked at him for three seconds and gave the sign for hold, which was not praise and not blame. Rowan took it as praise because he wanted to. Clara put two fingers on his arm and took them away. He stopped smiling, which was what she had meant. Lysette wrote one line in her book with no sound while the silence still held. In pen made a small scratch that went four steps and died. She shut the book after the third word because a fourth word was a risk she did not need to take.
+* * *
 
-The wall held. At green line held. One conscripts on the stretch kept their positions with blades up and no sound. By Husk on the parapet hung from the brass bracket until the sun rose enough for a sergeant from the next stretch to come with a crossbow and finish it, and by then the fifth Husk had stopped moving and the silence had gone on for eleven minutes without a bell.
+Okoru took them to the parapet at first light. He did not speak. He did not need to.
 
-When it ended it ended in a rush, as it always did: a bird called from the parapet, then another, then six at once. A man somewhere down the wall swore because he had not known he had been holding his breath. This cook fire sent up a thin line of smoke that had been held flat in the mana field and now went up straight. Rowan let out a sound that was almost a shout and turned it into a cough. Lysette wrote the eleven minutes in her book and underlined the number eleven twice.
+Felix wrote on his paper as they climbed the stair. He held it out to Eden.
 
-The Choir was not dead. They knew that because the mist under the wall had moved during the silence in a direction that had no wind behind it. It had moved toward the cistern at the west end instead of away from it. Okoru looked at the west end and signed one thing to Eden with his flat hand: under. Eden looked at the grey stone and at the hard line where a lamp at the stair threw light onto the battlement. He had his answer before he moved, because a thing under the wall could still be reached by a shadow on top of it if the shadow had an edge. That lamp had given him one all along. He signed under to Okoru with his flat hand. Okoru signed back wait. Eden waited because a plan made in a silence was a plan that kept. Inside sergeant came along the stretch with his clipboard and wrote eleven minutes under the group's name. He said the stretch had held. He said it once because a sergeant who praised a group twice made them think the next one would be easy. Rowan said thank you with his voice for the first time in eleven minutes and the words came out rough. Low sergeant told him to drink water and not talk for a minute yet.
+WHAT DOES A CHOIR SING?
 
-Felix put the card with five signs back in his pocket and drew a sixth sign on the back in the dark with the stub of a pencil. He showed it to Lysette. She said it was not one of the five. He said he knew. She wrote the shape in her book under the word sixth. She underlined sixth once, then crossed it out. A clerk would ask what it meant. Grey answer was wait until somebody tells you. Five register had no box for that. Rowan drank water. Clara sat on the step with her staff across her knees and looked at the green line on the stone until it faded. No fading took four breaths and she counted them without meaning to. When the line was gone she stood and picked up the staff and said the word ready, which was the first ordinary word anyone on the stretch had said in eleven minutes and the best one.
+Eden took the pencil and wrote one word under it.
 
-Eden kept his hand on the battlement. He looked at the west end. A cistern lay under the stone. In mist had gone there when the silence ended. A thing that moved toward water in a silence wanted the water or what was in it. Either answer gave him a place to stand above it. He did not say that. He kept it with the seven and the five and the eleven and the four. He let the others talk. They had earned the right to make noise about ordinary things, and they did, loudly, about water and socks and the cold and whether the tape on Rowan's shield had come off. Nobody asked him what he had seen in the mist. No bird called for a while after that. Then one did. Then another. At wall kept its place. One mist kept its place. Five groups on five stretches went back to being ordinary. By sergeant wrote eleven minutes in a book. A clerk would file it. This clerk had never stood on a wall in a Choir season. He would not know what the number cost. He wrote it down anyway. He always did. A page turned. A lamp went out in the office. That office was far from the wall. It was warm there. It was cold here. Rowan asked for more water. Felix gave him the cup. Clara took the cup first. She had felt every blow on the green line and her mouth was dry. Rowan waited without complaining, which was new. She gave the cup back. He drank and said nothing about the wait, which was newer. Lysette wrote both facts in her book. She underlined neither. A boy who waited was a fact that would not stay. She had learned that from watching him for two years. She put the book under her arm. She looked at the west end. She said nothing about it. Felix counted the birds. He got six. He stopped at seven because the seventh was silent. Okoru signed hold one more time and put his arm down. Inside three claw marks on the iron caught the light and went away as he turned. Eden kept his hand on the stone. He kept the number seven. He kept the number eleven. He kept the hard line from the lamp. He had no use for any of them yet. He kept all three because a fact kept was a fact that could be spent later when a wall needed it. He put the lance back in its case. He tapped the ring once. Low tall shield shut into a black lance and went into the case on his back. He did not look at the mist while he did it. A person who watched the mist too long began to see shapes in it, and shapes were not facts. A bird called from the north parapet. Another answered from the south. Two birds made a sound that was almost a conversation and then stopped. Felix wrote the number of calls on a card and put it in his pocket with the five signs and the sixth. Grey card had three numbers on it now and no words, which was what he liked about it. Five sun came up over the east and touched the frost on the battlement. No frost kept the marks of five pairs of boots where the group had held for eleven minutes without a sound. A marks stayed after the boots moved away. Eden looked at them once and then looked at the west end where the cistern waited under the stone.
+NOTHING.
 
-The sergeant sent them to the huts for an hour of sleep before the next watch, and they went because an order was an order and nobody argued with him in the morning. In huts had stone beds and wool blankets that smelled of smoke. Rowan fell asleep with his boots on. Clara took them off and put them beside the bed. He did not wake. She told Eden she had done it because a boy who slept in boots in a Choir season would not be ready to run. Eden said that was true and useful. She said thank you and went to her own bed, which was the third thing she had said that day that was not a number.
+Felix read it. He frowned. Then he nodded slowly and put the paper in his pocket.
 
-Felix lay on his bed and read the card with the three numbers and no words. He turned it over and read the five signs on the back. At sixth sign was still there under them, drawn in the dark with a stub of pencil. He put the card under his pillow and slept with one hand on his bow case, a habit he had learned in the lower city and had not lost on the Wall. Nobody teased him for it. Five people had held a stretch for eleven minutes in a silence with no birds, and that was enough to leave a man his habits. He slept. It was quiet in the hut. A boot dropped on the floor and nobody woke. A man turned over and the bed legs scraped once and stopped. A lamp went out at the end of the row and no one lit it again. Eden lay with his hands over his coat. He kept the hard line of the lamp in his head. A line in the head did not need light to find. A thing under the wall could not take it away while he slept. He slept without a dream. No bell rang. No bird called in the hut. Five pairs of boots dried under five beds. One frost marks on the battlement filled with new frost while they slept. By wall kept its count of minutes and its count of dead things. It kept its count of the ones held by one knot at a time. This hut had four walls and one window. There was no lock on the door. A lock was a thing a Husk could not open and a man could. That sergeant said that twice. Felix wrote it on the back of the card under the five signs and the sixth. He put the card under his pillow. Eden did not wake. He had spent the eleven minutes in a way that left nothing over for small sounds. Inside wall outside kept the frost marks and the mist and the hard line of the lamp. All three waited for the next watch. No one touched them. One bird called and stopped. Another did not answer. A boot shifted and was still. Rowan breathed through his mouth and slept. Felix kept his hand on the case. Clara's staff lay across her knees. Lysette's book was shut under her arm. Eden's hand was flat on the stone. Low wall kept the count of five and eleven and one knot, and none of the counters were awake. He slept. Grey cold held. Five stone held. A hand closed in a dream and opened. A bird called once and was gone. A lamp burned low and stayed low. No one counted it.
+He showed them the signs with his hands.
+
+A flat hand, held up: hold.
+
+A closed fist: stop.
+
+Two fingers, pointed to the left: move left.
+
+Two taps on the stone: enemy below.
+
+Eden practised them with his palm against the cold stone. His fingers were stiff, and the first tap came out too light. Okoru shook his head once and tapped the stone harder, to show him. Eden tried again. It was better.
+
+Lysette did the signs once, quick and clean, and Okoru nodded at her. She did not look at her list.
+
+Felix tried next. Okoru made him sign move left, and Felix signed it with great care, and then stepped right. He bumped straight into Eden's shoulder. Okoru did not laugh. He only pointed at the stone and held up two fingers. He waited until Felix got it right.
+
+Under the wall, something hummed.
+
+It was low. It had no tune. It came up through Eden's boots and sat in his teeth, like the sound of many people breathing with their mouths shut. The soldiers on the parapet did not look down. They looked at the frost and at the far white fields, and they did not move their lips.
+
+Felix, two places along, looked at Eden with wide eyes, and then at the stone under his feet.
+
+Eden did not look down either.
+
+* * *
+
+At noon, the bread came up the stair in a basket.
+
+Nobody spoke to take it. A soldier put a loaf on each stone and passed a folded paper with it. Okoru's rule was on every paper, in the same blunt hand: EAT. KEEP YOUR HANDS ON THE STONE.
+
+Felix read his paper. He turned it over and took out a pencil. He held it up.
+
+BREAD: STILL NO.
+
+Lysette took the pencil from him without a word. She wrote underneath, in neat letters: BREAD IS NOT THE POINT.
+
+Felix read it. Then he laughed without a sound, his whole body shaking, and tried to hide his face behind the loaf.
+
+Eden took the pencil last. He wrote one word.
+
+GOOD.
+
+* * *
+
+The frost moved in the afternoon.
+
+Eden saw it first. The thin white line ran along the top of the wall, past the tall stone, and up to the iron hook beside him. It touched the hook and stopped.
+
+Clara stood behind Rowan at the rail. She put her hand flat on his back and left it there. Rowan breathed out. He did not look round.
+
+Far out on the white fields, a tall shape stood still. It was bigger than the Husks. It did not run. Its head turned toward the wall, and then away, as if it were counting the stones. Nobody on the wall pointed at it.
+
+He had been told what to do. Call it. Say one word.
+
+He could not say a word.
+
+He put his palm flat on the stone and tapped twice, hard, the way Okoru had shown him.
+
+Okoru turned his head. His face went still, then tight. He lifted his fist.
+
+Stop, and then look.
+
+Eden looked. Below the south tower, the white frost had broken. Shapes were coming out of it. They were thin and fast, not slow and wrapped like the Husk from the day before. Their long arms hung down to their knees. They did not walk toward the wall. They ran at it and stopped. Then they ran again.
+
+The first one reached the foot of the ladder.
+
+It began to climb.
+
+* * *
+
+Okoru did not move at once. He waited with his fist still raised, and his eyes on the ladder.
+
+The Husk came up one rung. Then two. Then three. Its long fingers gripped the wood, and its head turned left and right, as if it were listening for a voice that was not there.
+
+Eden kept his hand on the stone.
+
+A second Husk came out of the frost and hit the foot of the ladder. It began to climb too.
+
+Okoru waited until the first one was almost at the top. Then he flattened his right hand against the parapet and pressed.
+
+A thread came out of his palm.
+
+It was almost clear, like a spider line in frost. It ran along the stone, fast and thin, and it glowed a faint white wherever it touched something. It reached the ladder and went round the climbing Husk's leg and pulled tight.
+
+The Husk jerked. It could not pull free. The leg was tied to the parapet, and the thread held it there, hanging off the ladder by one arm.
+
+This was **[Tavu]**. It was a binding. It needed touch. The thread could only reach what Okoru's hand had touched first, and only as far as the stone would carry it.
+
+Eden had never seen it used. Now he saw the thread shake, very slightly, under the strain, and hold.
+
+Lysette moved.
+
+She went down two rungs of the ladder without a sound. Her knife was short and plain, with no gold on it. She reached the bound Husk and cut once, low, across the back of its neck.
+
+The Husk went still. Its arms hung loose. The thread around its leg went dark and faded out. The body slid a little on the wood and stopped. Okoru let go of the stone.
+
+The second Husk was already at the top of the ladder.
+
+Eden did not have time to tap. He saw the arm come up over the edge of the parapet, long and grey, reaching for the stone beside his boots.
+
+Then the Husk fell back.
+
+It went over the edge in one clean movement, and its wrist was cut through with a thin line of red. There had been no sound. There had been no voice. Nobody on the wall had moved toward the ladder.
+
+Mirelle stood beside Eden with her blade bare in her hand. Her face showed nothing. She wiped the blade once on her sleeve and put it away.
+
+Eden had not seen her move.
+
+Eden looked at Mirelle.
+
+He turned his flat hand palm up. It was the only sign he had not been taught, so he made it up. He meant it as a question. Where did you learn that?
+
+Mirelle did not answer with a sign. She looked at him, cool and quiet. Then she made the sign for stop, a closed fist, and walked back along the wall to her own place. She did not look back.
+
+* * *
+
+Lysette came back up the ladder, and she stopped at the top.
+
+She looked at Eden. Then she lifted two fingers and pointed them left.
+
+She had already moved. He realised it only after he saw her face. When he had tapped twice, she had turned, before he had even finished the second tap. She had read the hook and the frost at once, and she had gone where he would need her.
+
+Eden lifted his fist. Stop.
+
+Lysette nodded, once.
+
+Then she tore a page from her list, folded it small, and pressed it into Eden's hand.
+
+YOUR SECOND TAP WAS LATE. NEXT TIME, FASTER.
+
+Okoru did not smile. He walked down the line, slow and steady, and checked each soldier's hands. He did not stop until he came to Eden, and then he stopped for a moment and looked at his palm, which still rested on the stone.
+
+He pressed two fingers against Eden's wrist. Then he lifted them away.
+
+Good.
+
+Eden lifted his palm again and turned it up, the question sign. Okoru looked at it for a moment. Then he pressed his own palm flat against Eden's. He held it there until Eden understood. Later.
+
+* * *
+
+That evening, Lysette wrote the count on her list. She turned it so Eden could read it.
+
+HOOK: 1 (EDEN).
+TAVU: 1 (OKORU).
+HUSKS: 2 (LYSETTE 1, UNSEEN 1).
+
+She underlined the last line twice. Eden looked at it. Then he looked at the empty ladder and said nothing.
+
+Eden took the pencil and wrote one word under it.
+
+WHO?
+
+Lysette looked at the word. She wrote back, quickly: NOT YOU. NOT ME. NOT OKORU.
+
+Eden wrote another name. He did not need to write it twice. Lysette saw it. She folded the list shut and did not answer him at all.
+
+The man with the leather patch came along the wall. He pressed two fingers to the stone and tapped once, a question. Eden tapped once back. The man nodded and went on.
+
+Then the sergeant with the grey plate came past. He did not stop. He touched Eden's shoulder with two fingers, once, the way a man checks a door he has already locked, and walked on.
+
+* * *
+
+The last light went out of the sky.
+
+The soldiers stayed at the rail. Nobody spoke, because nobody could. The lamps burned on, silent. The frost crept on along the top of the wall, past the hook now, and into the cold dark of the south tower.
+
+Under the stone, the hum began again.
+
+It was slower this time. It was lower this time. It had a shape, a long rising pull that went down and came back. Eden felt it in the soles of his feet and in the bones of his jaw. Rowan's hand was on the rail, and it was steady. Felix's face had gone very white.
+
+Felix took out his paper again. He wrote in big letters and held it up.
+
+DO YOU HEAR IT?
+
+Eden wrote one word under it. YES.
+
+Felix read it. He pressed his hand flat to his chest, as if to hold something in. Then he wrote one more word and held it up.
+
+GOOD.
+
+Okoru looked down over the parapet, for the first time all day.
+
+Then he lifted a flat hand, and held it still.
+
+Hold.
+
+Eden put his palm back on the stone and kept it there.
+
+The Choir was not dead. It had only gone quiet. Now it was moving under the wall, and every stone of the Southern Wall could feel it walking.

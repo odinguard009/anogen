@@ -1,7 +1,203 @@
-# Chapter 89: The Falling Banner
+# Chapter 89: The Seventh Banner
 
-The rope gave way just as the crowd turned to look at the. empty bracket. The banner came down at an angle, the lower hem dragging across the. heads in the first row, and a woman with a loaf under her. arm stepped back into the man behind her and both of them sat. down hard on the cobbles. A brass card went up at the fourth corner and stayed up for. four breaths, then came down because the drivers on the carts had not. moved and a signal no driver obeyed was a signal a man in a. grey coat would not give a second time in front of a clerk. with a board. From the roof Eden saw the whole fall in the strip of shadow. that ran before the falling cloth, a long black wedge moving over the. stones faster than a person could follow with their eyes, and he put. two fingers against the parapet at the spot where that wedge passed beneath. his hand and tapped twice. A black opening tore in the moving dark and took the banner in. one pull, hem first and then the pole and the rope ends, and. the cobbles under the first row were bare stone again with a square. of lamp light lying across them where the cloth had been, and the. two people on the ground looked up at nothing and the man behind. them said the wind had done it, which was a thing a person. said when a thing had happened too fast for them to have seen. how, and four hundred people said the same thing to a clerk who. came through the crowd with a board, and the clerk wrote the word. wind because he had been sent to write what people told him and. not to work out what they had missed, which was how a cloth. got taken out of a street in front of a whole parade and. filed in a ward office as weather, and Eden watched the clerk write. it from the roof with his hands in his coat and his head. low and did not correct him, because a person who corrected a clerk. in a square where men carried cards was a person who would be. asked how they had known the wind had not taken it, and he. had no answer to that question that did not involve a roof and. a tap on a shadow and a door no form had a box. for.
+At midday, the seventh cart moved.
 
-Felix saw the cloth go from the bridge because he had been watching. the shadow and not the banner, and afterwards he said the shadow had. moved ahead of the cloth by a step and a half, which was. a thing a person could see if they had spent four years watching. paths instead of objects, and he wrote the number six on the card. in his pocket under the word second because this was the second rope. that had parted and the second shadow that had opened that morning, and. he kept the card in his pocket with the relic closed round his. fingers because the relic was a thing he kept close whenever a door opened, and. he had kept it close in a warehouse, a cellar and on a barge. and now on a street where a cloth disappeared into a gap in. its own shadow, and he said one sentence aloud, which. was that a thing that went into a shadow came out somewhere and. the somewhere was worth counting, and he counted the carts from the first. to the twelfth as they stood along the kerb with their canvases tied. and their drivers waiting, and got twelve because twelve was a number that. had followed him from a wharf through a bill of lading to a. parade, and he did not say the number out loud in the square. because a number spoken twice in a street where men carried cards was. a number that would reach a man with a brass card before it. reached the person who needed it, and he had learned that in the. spring when a count of crates had gone from a wharf to a. warehouse in less time than a boy could walk the distance, and he. kept the twelve in his head with the six and the four and. the one that had not been written down anywhere, and when Rowan came. off the line at the yard gate with his shield low and asked. Felix what he had seen, Felix said a shadow moving faster than its. cloth, which was a true thing and a short one and the only. kind of answer a boy could give before a crowd came in, and. Rowan took it in for four breaths and went to find Clara at. the infirmary step without asking a second question, which was another thing he. had learned to do in the spring, and Felix watched him go and. put the card away because a joke about a boy who had stopped. asking questions was a joke he would have to tell afterwards if the. day ended quietly, and the day had not ended quietly yet, and the. card stayed in his pocket with the number six on it and no. words about what had taken the banner, which was how a person kept. a thing that had been seen by holding it where a clerk would. not think to look when he came round with his board.
+Eden was on his knees by the drain line, under the shadow of pole eleven, when he felt it. The cold thread in the stones jerked under his palm, once, hard. Then it began to pulse, slowly, the way a sleeper's chest rises and falls.
 
-Lysette stood at the Committee table with the Witness stone held flat and. her hand over its grey face. The replay rose in the grey dust at the edge of the square where. the carts stood, and it showed the strip of dark that had run. before the falling cloth, and in that strip there was a gap with. no shape inside it and no light coming from it, and the gap. moved as the shadow had moved and stopped at the place where the. banner had been, and then went away while the grey dust went on falling. through the space where it had been, which was a thing she had. seen in a snow-filled yard in January when a different kind of light. had made a different kind of gap, and she had written neither of. them in any book she had ever shown her mother, and now the. second one sat in the grey dust of a parade square with a clerk. writing the word wind ten steps away, and she took her hand off. the stone and shut her book before the replay could show anything else,. because a person who kept looking at a replay began to want an. answer from it and an answer taken from a replay was a thing. no person in a hearing would believe unless they had seen the same. thing themselves, and she had seen it twice and the only other person. who had seen it was on a roof above the street and would. not say so in a room where her mother sat at a table,. and she wrote the hour in her book above the empty space and. underlined neither, and her mother came up with the case under her arm. and asked what the Witness had shown, and Lysette said a dark strip. moving before a falling cloth with a gap in it that the grey dust. fell through, and her mother wrote the word anomaly on her sheet because. a clerk wrote the word that fitted the box and the box in. this form was labelled observations not explained, and she said a gap in. grey dust was a thing a hearing would want described and not a thing. a hearing would want named, which was how a mother in the Seal. told her daughter that she did not need a name for the space. in the book in order to take the book into a room where. other people sat, and Lysette held the book shut under her arm with. her band straight and her face set, and the empty space in the. middle of the page went on being empty while the square went on. shouting at an empty bracket and the clerk went on filing the word. wind and the man with the brass card went back into the crowd. where no one could tell which of the men in grey coats had raised. it, and the boy who had made the gap was on a roof. with his hands in his coat and his head down, and neither of. the two women in the square knew exactly where he was but both. of them had written about the space he had left, and the space. was going to have to be enough because the name that would have. filled it was a name the Compact had paid men to carry through. the city on grey cards, and a name carried by a man with. a card was a name that reached the wrong people before it reached. the right person, and she was not going to be the person who. sent it there, and she held the book shut and went to the. table where her mother was writing and sat down with her band straight. and said nothing more about the strip of dark or the gap in. it, and the square went on with its ordinary noise and its ordinary. light, and the twelve carts stood along the kerb with their empty decks. under their canvases while the drivers sat on their boards and waited for. a signal that had been given and withdrawn in the space of four. breaths, and no one in the square looked under a single canvas and no one. asked why the second rope had parted when the first had been cut. in the same place four minutes before, and the clerk with the board. wrote the word wind in box after box until the form was full. and he could go home, and the word went into a pile in. a ward office where no form had a box for a shadow that. had moved faster than the cloth that made it, which was how the. whole morning went into the city's records as a piece of weather and. a missing banner and twelve carts that had been stopped for no reason. anyone could write down, and the boy who had emptied those carts and. taken that banner went down from the roof to the yard with his. scarf at his throat and his hands in his coat and said nothing. to anyone about what he had done, and Felix met him on the. step with the card in his pocket and the relic on his arm. and said the number six, and Eden said the number six back, and. that was the whole account of the morning that passed between them, and. it was enough because a number said between two people who had both. seen the same thing was a number that stayed true without being written,. and they sat on the step with their shoulders touching while the evening. bell struck and the square began to empty and the men with long. poles came to take the remaining banners down and folded them over their. arms in the order they had been hung, and the cobbles lay plain. under the lamps with the gutter at the kerb where the gutter had. always been, and a steward swept the grey dust into the gutter and went. inside with his broom over his shoulder and no word about the missing. cloth, and the plain change in the day was small and he kept. it whole: a second rope had parted and a banner had gone into. a gap cut in its own moving shadow, a clerk had filed the. word wind, and a Witness replay had shown a dark strip with a. gap in it where a person had stood in the snow in January,. and the gap had gone away while the grey dust kept falling, and the. girl who had watched it kept the page in her book empty and. the boy who had made it kept the number six in his head,. and neither of them wrote the other's name anywhere, and the light went. on burning white over a square where nothing unusual had happened, and the. account stayed open in a boy's head and a girl's book and a. piece of grey wool, and the city went on buying light at the. old price without ever asking why the shadow under the third bracket had. been longer than the cloth that had hung from it, which was the. only question that mattered and the only one no one thought to ask, and. the boy who could have answered it sat on the step with his. hands tucked into his coat and his head down and the wool at his. throat and the number six in his head where no clerk would look. for it, and he said nothing and let the others go, and that. was how a parade ended and the last four chapters of the arc. began, with the account still open and the name still unwritten and the. clerk still filing the word wind and the book still shut in a. square where the lamps burned white and the cobbles lay plain and the. grey dust went on falling through the place where the banner had been, and. no one in the city knew that a shadow had taken it, and no one. asked, and the boy at the gate counted the people coming through until. the bell rang, and he got forty, and he let them go, and. he said nothing, and that was enough, and the arc went on.
+The hollow was waking.
+
+He lifted his head.
+
+The seventh cart had come out of the gap beside the theatre annex. Its grey horses walked slowly, with their heads down and their harness ringing. The driver sat straight on his seat, with his reins in one hand and his cap pulled low. He did not look at the crowd. He looked at the banner above him.
+
+It was not the banner Eden had seen on the roof.
+
+It was longer. Much longer. It had been folded many times. It was tied with a thick cord. It hung from the pole in a heavy black roll. The cart rolled forward into the open street. Two men climbed up on its back. They began to work at the cord with their knives.
+
+The crowd began to murmur.
+
+"What is it?" somebody asked, in the front row. "Is it another flag?"
+
+"It is the Vigil," said somebody else, excitedly. "Look at the black. It is the Vigil's own banner!"
+
+The cord snapped.
+
+* * *
+
+The banner unrolled.
+
+It came down the pole in one long, slow sweep, the way a curtain drawn back in a theatre. The black cloth fell across the cart and over the side. It spread out across the road toward the crowd. It was heavier than any of the others. Its hem struck the cobbles with a deep, flat sound.
+
+The crowd went silent.
+
+Then they saw the mark.
+
+It was a black thirteen, as tall as a man, inside a grey circle. The thirteen was painted in thick, uneven strokes, as if by a clumsy hand. The circle was not quite round. But the crowd knew what it was, and a long, low groan went up from the front rows, and then a shout.
+
+*The Thirteenth! The Thirteenth! The Thirteenth!*
+
+The men on the cart began to wave their arms.
+
+The banner shifted in the breeze. Its top edge lifted from the pole, and its lower edge sagged. It swung out over the front rail. The children stood there on their fathers' shoulders. The whole length of it began to fall.
+
+Eden saw it come.
+
+He saw the black cloth tilt, and drop, and hang out over the heads of the crowd, heavy, wide. He saw the children's faces turn up toward it. They were pale and round and open-mouthed. A woman pulled a little girl back by the arm. A man in a top hat threw up his hands.
+
+The cloth was coming down.
+
+It would cover the front rail. It would cover the children. It would fall across the faces of two hundred people. Then the crowd would scream. A stampede in a narrow street would crush anyone too slow to move.
+
+Eden was already running.
+
+* * *
+
+He did not go to the banner. He could not reach it in time. It was twenty paces away. The children were only three paces from the cloth's edge.
+
+He went to the shadow.
+
+The sun was higher now, and it had moved. The shadow of the falling banner was not lying across the cobbles where it should have been. It was sliding. It was moving fast, toward the front rail. It was black and wide, and it ran ahead of the cloth itself, the way a shadow runs ahead of a cloud.
+
+It was a moving shadow.
+
+Eden had never worked with one before.
+
+He had worked with shadows that stood still. Under a door. Under a barrel. Under the lip of a stair. But this one was alive. It was racing across the street like a wave. With every breath it moved a little further. Its edge was sharp, fast, and dangerous.
+
+Eden dropped to one knee in the middle of the road.
+
+He put his palm on the stones.
+
+He could not feel the drain line. It was too far away. He could only feel the heat of the cobbles under his hand. He could hear the rush of the crowd behind him, and the steady drumming of his own heart.
+
+He reached out with his mind.
+
+He felt for the edge of the moving shadow, the way he had felt for the edge of the lamp post's gap. It was fast. It was slipping. He could not hold it. He could only catch it.
+
+*Now*, he thought.
+
+He pressed.
+
+* * *
+
+The black opening rose up in the road, directly under the path of the falling banner.
+
+It was not flat, and it was not round. It was thin and quick and sharp at the edges, the way a crack in a sheet of glass. It opened for one breath. Then it closed, and opened again. Each time, it was a little wider.
+
+The falling cloth struck the stones.
+
+It hit the crack. It hung there for a moment. Its top edge still clung to the pole. Its lower edge flapped over the road, half in the light and half in the black.
+
+Then the crack drank it.
+
+The banner did not tear. It did not crumple. It simply folded down into the thin black line, the way a letter folds into an envelope, and was gone.
+
+The shadow went with it.
+
+The moving shadow slowed. It wavered, then came to rest across the cobbles at the front of the crowd, a few feet short of the rope. It lay there, quiet and still, a single black bar in the bright noon light.
+
+Then it was only a shadow.
+
+The crowd did not see the black opening.
+
+They saw only light. The sun came down on the road, clean and bright. There was no cloth on the children's heads. There was no black thirteen in the street, and no falling wall of silk. The children were pulled back, yelling, by their parents. Some were laughing. Some were crying.
+
+Nobody had been hurt.
+
+The banner was gone.
+
+A small girl on the rail, the one who had nearly been covered, stared at the empty air above her. "Did the Thirteenth catch it?" she asked her father, in a clear, delighted voice. Her father did not answer. He only lifted her down, very gently, and held her close.
+
+The men on the cart stood with their arms still raised, staring at the empty pole. Their faces were white. One of them looked down at the road where the cloth had fallen. Then he looked up, slowly, at the roofs. Then at the crowd. Then at the boy kneeling in the middle of the street, with his palm flat on the stones and his face turned up toward the sun.
+
+Eden did not move.
+
+He held the crack open a moment longer, thin, under the stones. He felt the heavy cloth sliding down through the dark. It passed the walls of the old drain, heading for the hollow. The hollow was opening to take it.
+
+Then he let it go.
+
+The crack closed. The sun was warm on his back. He did not know how long he had knelt there.
+
+* * *
+
+"Eden!"
+
+It was Felix. He came running down the road from the bridge, with his coat flapping and his silver eyes wide and wet. He skidded to a halt beside Eden and went down on his knees on the cobbles, panting.
+
+"It went into the hollow," said Felix hoarsely. "I heard it. Under the stones. Like a sheet being pulled through a tube. It went all the way down toward the water." He gulped in air. "And it was not alone. There was something inside the folds. Something hard. Something that clicked."
+
+"What clicked?"
+
+"A key," said Felix. "Or a lock. I do not know. But it clicked twice, and then it was quiet." He wiped his face with a grimy hand. "Eden, I think it was a name. I heard somebody say it, down in the water, as the cloth went under."
+
+"Whose name?"
+
+Felix shook his head.
+
+"I could not hear it properly," he said. "But it was short. It had a hook at the end."
+
+* * *
+
+The seventh cart stood in the road, empty. On the far platform by the glass hall, Garrow lowered his handkerchief and wrote one line in his notebook.
+
+Its banner was gone from its pole, and its pole was bare and bright in the sunlight. Its grey horses were trembling, hard, their flanks shivering and their eyes rolling white. The driver had climbed down from his seat. He stood beside the front wheel, with his cap in his hands, and he was looking down at the cobbles.
+
+At the iron ring set in the stones beside the wheel.
+
+It was still.
+
+But there was grey dust round its base, fine, in a perfect circle, and the stones inside the circle were darker than the stones outside it, as if they had been wet, and had dried.
+
+The driver lifted his head.
+
+He looked at Eden, across the road, for a while. His face was tired and grey, and frightened.
+
+Then he touched the brim of his cap, slowly.
+
+He did not smile. He only nodded, once, the way a man nods to a debt that has been paid. Then he turned and climbed back on to his seat. He took up his reins. The grey horses lifted their heads, and the cart rolled slowly out of the road and into the empty lane beside the theatre. It was gone.
+
+Eden knelt on the cobbles, and let out his breath.
+
+His hands were shaking. His palm was raw. There was grey dust on his coat. His throat was so dry he could hardly swallow.
+
+He had counted the banner.
+
+He had taken it. He had put it into the hollow. The hollow had taken it down to the water. The crowd would never know it had been there at all.
+
+Except one.
+
+* * *
+
+Lysette was still at the top of the north steps.
+
+She had not moved. Her list was open in her left hand. The brass device was in her right, and its white light was still shining into the street below. Her face was pale and fixed. Her lips were moving very slightly, as if she were counting.
+
+The replay was still running.
+
+Eden could see it from the road. A faint, dim picture, lying on the cobbles beside her feet, like a picture drawn on the air. The street, grey and faint. The banner falling, folded and silent, into the black crack. The shadow, sliding to a stop.
+
+And the boy, kneeling in the middle of the road, with his palm on the stones.
+
+In the replay, the boy's shape was not solid.
+
+There was a gap in the light, exactly where he knelt. It was the shape of a standing boy, sharp and clean. And inside the gap, very faint, something was beginning to glow.
+
+Lysette's pencil moved across the page, very fast.
+
+Then it stopped.
+
+She lifted her head, and looked down the road, straight at Eden, with her grey eyes wide and clear and deeply afraid.
+
+"Wren," she said, very quietly. "The grey dust."
+
+"What grey dust?"
+
+"In the replay." Her hand, holding the brass, was perfectly steady. "The grey. It was falling. When the banner went down into the hole. It was falling in the air, like snow. And then it stopped."
+
+"Stopped where?"
+
+Lysette looked at the picture on the cobbles.
+
+"In the air," said Lysette. "All around you. Hanging there. Not falling. Not moving at all."
+
+She turned the wheel of the brass, one notch further, and the white light in the lens began, very slowly, to brighten, and the grey specks of grey dust hanging in the replay, round the kneeling boy, trembled, and did not fall.

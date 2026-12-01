@@ -270,7 +270,7 @@ def build(chapter=None, extra=(), peek=False, part="full", no_tail=False, increm
     if want_s:
         prof, style_omitted = style_for(read(STORY / "style" / "profile.md"), "\n".join(outline_lines(n, 5)), style)
         LAST["style_omitted"] = style_omitted
-        add("Style pack", read(STORY / "style" / "style-pack.md"), 6000)
+        add("Style pack", read(STORY / "style" / "style-pack.md"), 7500)
         add("Style profile", prof, 20000)
         add("Banned phrases", read(STORY / "style" / "banned.md"), 2500)
     if want_d:
@@ -294,10 +294,14 @@ def build(chapter=None, extra=(), peek=False, part="full", no_tail=False, increm
         add("Debts (open promises)", "\n".join(debts), 5000, diffable=True)
         sec = read(STORY / "bible" / "secrets.md").strip()
         add("Secrets", sec if len(sec) <= 2500 else "[older entries omitted]\n" + sec[-2500:], 2600, diffable=True)
+        rp = read(STORY / "bible" / "romance-plan.md").strip()
+        add("Romance plan (owner order 2026-11-30; stages per pair; the chapter outline line wins on the beat)", rp, 6000, diffable=True)
+        gn = read(STORY / "bible" / "genres.md").strip()
+        add("Genres (owner decision 2026-11-30; binding)", gn, 3400, diffable=True)
     if want_s:
-        add("Characters", read(STORY / "bible" / "characters.md"), 4600)
+        add("Characters", read(STORY / "bible" / "characters.md"), 5200)
     if want_d:
-        add("Last summaries", last_summaries(n), 3500)
+        add("Last summaries", last_summaries(n), 5600)  # raised 2026-11-30: the last summaries of arc 3 need about 5 KB; owner informed
         if not no_tail:
             add("End of previous chapter (continue from here, do not repeat it)", prev_tail(n), 2200)
     if want_s:

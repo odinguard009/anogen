@@ -1,21 +1,189 @@
-# Chapter 56: The Night Clerk
+# Chapter 56: The Lamp-House Clerk
 
-The lamp-house district had to be entered without a sound because the building. that sold light also employed a man who sold something else after dark,. and Eden had been sent to end the second trade before the Lists. began. He stood in the lane at the back with his hood down and. his hands in his coat and counted what he could see. The lamp-house had one door on the lane and a window above it. with a lamp in it, and the lamp made a hard line on. the stone where the window ended, and the edge ran down to a. crack in the step. The clerk was inside at a desk with a ledger open under his. hand, and an Ember in a grey coat stood at the stair with. his back to the door. The clock was the night bell, which would ring in four minutes when. the shift changed, and a man who sold stones to a cell would. be gone before the bell if he heard a boot on the stone. Eden put the plan in his head in three lines and said none. of them out loud, because a plan said in a lane was a. plan that travelled through a window.
+The lamp-house district lay on the river side of the city, where the old gas works had been. Nobody lived there except clerks, night workers and the cats.
 
-He went in through the window shadow. He put one hand on the edge where the lamp stopped and tapped. twice, and a black opening appeared in the dark under the sill, and. he stepped into it up to his shoulder and came out behind the. desk where the clerk sat writing. The clerk's hand stopped for one beat and then went on, because a. Veil hears a plan before it hears a foot and had been ready. for a man at the door, not a man at the desk. Eden kept his own hands in his coat and looked at the ledger. while the clerk wrote. The ledger had a column for crates and a column for names and. a third column that had no heading, and the third column held a. date in four places, and the date was the day the Lists opened. He counted the four marks and put them in his head beside the. date, and the clerk turned his head toward the lamp cord on the. wall, which was the move Vesk had warned about in three earlier jobs,. and Eden was ready for it this time.
+Eden came down Carver Lane at ten that night, with his coat buttoned and his hood up. The lane was narrow and wet. The houses leaned in across it, so that their upper windows nearly touched. Only one window was lit.
 
-The clerk reached for the cord. Eden caught his wrist with one hand and drew Inead with the other,. and the gold light came up the blade and filled the room in. one breath, and the clerk's paper skin showed the grey body under the. face in the same way a stone showed a seam when a lamp. moved across it. The eyes went flat grey and stayed grey for two breaths instead of. one, because this Veil had worn a clerk for a long time and. had grown used to the face. Eden counted the two breaths and struck once at the place where the. grey met the neck, and the grey came apart into grey dust that. fell on the ledger and on the floor beside the desk, and the. body that had been a man folded down without a sound and was. only a coat with a badge on it. The lamp cord swung once where the hand had reached for it and. stopped, and the light went back to the window and left the edge. on the stone where it had been, which was how a room went. back to being ordinary after a thing had ended in it.
+It was on the ground floor of a brick office with a brass sign. The sign said *Lamp Stores, Night Accounts*. The window was small, with a green blind half down, and behind it a lamp burned on a desk.
 
-The Ember at the stair turned when the grey dust fell, and he. drew a short blade and came down two steps, and Eden put one. hand on the shadow of the desk where it lay on the floor. and tapped twice. A black opening took the Ember to his waist, and Eden shut it. on the rest, and the grey dust of him fell on the stair. and the blade rang once on the stone and was still. Eden did not look at either drift of grey dust because a person who. looked at the end of a thing was a person who could not. watch the door, and Vesk was at the door with his hands in. his pockets and his lamp-yellow eyes gone brown in the shadow, and Vesk. said three tones, not four, and Eden counted the three in his head. because the fourth had been missing since the exchange in the autumn and. had never come back.
+Eden stopped at the mouth of the lane.
 
-Vesk came to the desk and smelled the air above the grey dust. and said the sweet-under-cold smell would stay in the room for a week. and that the masters who worked there by day would think a lamp. had burned too hot, which was how a Veil died in a building. where nobody knew it had been living. Eden took the ledger and put it under his coat, and he did. not take the coat with the badge on it because a coat left. in a room was a thing a clerk could file and a coat. taken away was a thing a clerk would have to ask about. Vesk said the cell would miss its clerk in the morning and would. send a boy with a note before the shift changed, and Eden said. the boy would not be sent to the right address because the cell. would be watching the wrong door, which was the part of the job. he had planned before he had come in, and Vesk said nothing for. four breaths and then went out through the window shadow with his grey. coat gone into the lane, which was his way of saying the plan. had been good enough.
+He did not go in. He stood still in the shadow of a doorway, with his back to the wall, and he looked.
 
-Eden read the ledger in the alley two streets away with his back. to a wall and the book held low under his coat. The fourth column had four dates, and each date had a name in. the second column beside it, and three of the names were clerks in. other houses in the district, and the fourth was Rowan. Eden read the name twice and then a third time because a name. read twice was a fact and a name read three times was a. thing a person had to decide what to do with. The date beside it was the opening night of the Lists, which was. four days away, and there was a mark in the first column beside. the name that was the shape of the number four, and he did. not know whether it meant four crates or four stones or four people,. and he kept the three possibilities side by side in his head because. a number with no word beside it was a number he could not. spend yet. He shut the ledger and put it in his coat with the stub. of a pencil and the card from the showroom, and he stood in. the alley with his shoulders low and his hands in his coat and. the back of the wall cold through his shirt, and he did not. go back toward the school for four breaths because a person who ran. to school with a name in their pocket was a person who would. be asked why they had been in the lamp-house district at night.
+There was a man at the desk. He was thin, and grey at the temples, and he wore a dark green coat with black buttons. He had a ledger open in front of him. He was writing in it slowly, with a steel pen, and every few lines he stopped and looked up at the blind, as if he were listening for something on the other side.
 
-He went the long way home through the river road instead, with the. lamp-house behind him and the water on his left, and a barge was. tied at the wharf with its canvas down and a lantern at its. stern. The barge had twelve crates on deck, and one of the crates had. a corner where the canvas did not cover it, and the corner showed. a pale stone with a grey line across it that moved when the. barge moved in the water, which was the same mark he had seen. on three stones in a showroom in the morning and one stone in. a cart on Tuesday. He counted twelve and added them to the four in the ledger and. the one more on the card and the four words on the leaflet,. and he stopped before he made a row of them because a row. made a thing look finished and the barge was still tied to the. wharf with a rope that had not been untied. A docker on the wharf looked at him for four breaths and went. back to coiling a line, and Eden walked on with his hands in. his coat and his shoulders low, and the docker did not follow, which. was how a person learned whether a tail had been set before they. reached a street they could not leave.
+He was the night clerk. Eden could see the pen-stains on his cuffs.
 
-At the school gate Felix was sitting on the step with a card. in his hand and a bun in his pocket, and he said he. had been waiting for an hour because a person who came back from. a job with a new fact needed somewhere to put it before morning. Eden sat two steps below him and took the ledger out and showed. him the line with Rowan's name on it, and Felix read it once. and put one hand over his own mouth and took it away, and. he wrote one word on the card and turned it around. The word was date. Eden said the date was the opening of the Lists, and Felix said. a name beside a date was a plan, and Eden said it was. a line in a ledger, and Felix said those were the same thing. in a shop and different things in a fight, and he shut the. card in his pocket because a plan written on a card was a. plan a person could not pretend not to have seen. He asked Eden whether Rowan knew, and Eden said no, and Felix said. that was good and bad at the same time, and Eden asked how. a thing could be both, and Felix said good because Rowan would not. change how he fought and bad because Rowan would not know why people. watched him at the Lists, which was an answer that took the two. parts of a thing and kept them both, and Eden kept it for. the next four days without writing it down.
+He was also wrong.
 
-Lysette was at the end of the corridor when they came in with. the ledger under Eden's coat, and she looked at the two of them. on the step and then at the hour on her own book and. wrote nothing. She said a courier had come from the Committee office with a list. of students who would be near the arena lamps during the Lists, and. that Rowan's name was first on it and Eden's was not on it. at all, which was a fact that had two shapes and she had. brought it to him because he was the person who would notice both. Eden said nothing for four breaths and then asked her who had signed. the list, and she said the secretary of the Compact had signed it. and that the form had a box for safety and a box for. the date, and the date was the opening night. She shut the book and went up the corridor with her red band. straight, and she did not ask why he had been out at night. and he did not tell her, and the two facts sat in the. corridor after she had gone with nobody joining them, which was how the. group kept a thing alive between two people without ever putting it on. a form.
+Eden could not have said how he knew. The man's breathing was too even. He did not blink when the lamp flickered. His hand was steady on the pen, too steady, the way a hand is steady when it does not need to hold anything warm. And when the clerk turned his head toward the window, the lamp's light fell across his neck.
 
-The plain change in the night was small and Eden kept it whole:. a Veil in a lamp-house had been ended quietly, and a name on. a page had acquired a date beside it, and the date was four. days away. He went to his bed with the ledger under his coat and the. scarf folded at the foot of it, and he counted four breaths before. he slept and got twelve pulses in six seconds, which was the same. number as always and therefore told him nothing except that the night had. ended and the Lists had not yet begun.
+There was no shadow under his chin.
+
+Eden kept still.
+
+* * *
+
+Across the lane, a second man stood at the foot of a stone stair.
+
+He wore a rough brown coat and a flat cap. He had a rose pinned to his lapel, made of red cloth, the mark of the Embers. He was smoking a short pipe, very slowly, and he looked up and down the lane every few breaths.
+
+Eden had seen that rose before. He had seen it on a card in a lunch queue, and on a notice board by the chapel.
+
+The man on the stair was waiting for the clerk.
+
+Eden looked at the clock on the far wall of the office. He could see it through the gap in the blind. Its hands said twenty minutes past ten.
+
+*The clerk is waiting too*, Eden thought. *Not for the Ember. For something else.*
+
+He looked up.
+
+On the roof of the brick office, a dark shape crouched against the sky. It was very still. It was tall and thin, and its head was turned down the lane toward the window. Its outline was almost lost against the slates.
+
+Vesk did not move. He did not need to.
+
+Eden lifted his hand, very slightly, to show that he had seen him.
+
+The shape on the roof lowered its head once, and was still.
+
+* * *
+
+The bell in the church tower at the top of the lane rang the half hour.
+
+It rang three times, and then a fourth, faint and late, as if it came from much further away than the tower. The clerk looked up from his ledger at the fourth note. His pen stopped.
+
+Then he stood up.
+
+He walked to the window in four long steps. He reached up and took hold of the cord that hung beside the blind. He did not pull it. He only held it, with his fingers loose round the cloth, and turned his head toward the lane.
+
+Eden moved.
+
+He crossed the lane in six steps. He did not run. He kept his back to the shadows of the houses and his feet on the dry stones, and he stopped beside the brick wall of the office, under the window's edge. The blind hid him from the room. The lamp light did not reach the wall.
+
+He put two fingers on the window ledge, flat, and tapped once.
+
+The sound was very small. It was the sound of a finger on wood.
+
+The clerk's head turned toward it.
+
+*Bait*, thought Eden. *Now he thinks the window is open.*
+
+The clerk's hand tightened on the cord.
+
+Then the clerk pulled it.
+
+* * *
+
+The blind rattled up. The window swung open, and the clerk leaned out into the cold air with his mouth open, as if he meant to shout.
+
+Eden had already stepped out from the wall.
+
+He called the gold by its name. He did not raise his voice. It was the smallest breath, the sound a man makes when he sees the thing he expected.
+
+"**[Inead]**," he said.
+
+The gold came up out of the Vault beside his hand. It was a line of light, humming. It rose in a single thin stroke, and then spread into a shape: a short bright blade of motes, swarming and gold, with a plain grey grip.
+
+Eden put the light against the window. The glass was cold under the gold. He did not look away from the clerk.
+
+It did not strike the clerk. It struck the air in front of his face.
+
+The gold light went across the clerk's cheek, and the clerk's face went flat and grey, like the surface of a wet slate. The skin split at the jaw. Under it there was no blood. There was a grey mass, cracked and soft, like old clay that had been left out in the rain. A seam ran down the middle of the throat, black and straight, and the light found it and followed it.
+
+The clerk opened his mouth. No sound came out. Only grey dust, pale and fine, that fell from his lips and hung in the lamp light like smoke.
+
+*Grey*, thought Eden. *The Veil is wearing the clerk, and the clerk is dying under it.*
+
+He did not stop to think about that. There would be time for thinking later, in the dormitory, with the window shut.
+
+The man on the stair had seen the light. He threw his pipe into the gutter and came across the lane at a run, with a short knife in one hand. He was shouting something. His voice was cracked.
+
+Eden turned.
+
+He did not step back. He let the man come, two long strides, three. The knife came up under his ribs, fast and low.
+
+Eden turned his hip and let the blade slide past. He caught the Ember's wrist. The knife rang on the stones.
+
+Then Vesk dropped from the roof.
+
+He landed on the cobbles between them without a sound. His black helm turned toward the Ember. He did not draw a weapon. He only stood there, still, with his shoulders square, and the Ember stopped dead, staring at the faceless plate of the helm as if he had walked into a wall in the dark.
+
+"No," said Vesk, in his flat breathless voice. "Not tonight."
+
+The Ember made a small, high sound. He sat down on the wet cobbles, suddenly, and did not get up. Eden looked at his wrists. There was no seam on them. He was only a frightened man with a knife.
+
+* * *
+
+The clerk was still at the window.
+
+His face was grey from the jaw to the brow. The gold light had cut him through the centre, and he stood with his hands on the sill, swaying, as if he did not know that he had been cut at all.
+
+Eden raised the sword.
+
+It was one clean stroke. He did not need a second. He brought the gold across the clerk's neck, under the jaw, where the black seam ran down into the collar. The light followed the line.
+
+The clerk did not fall at once. He stood there for a breath, two breaths, while the grey poured out of him into the air.
+
+Then the grey dust filled the window frame, and the clerk's body collapsed inward over the sill, as soft as wet paper. The green coat slid to the floor. Pale grey dust settled on the ledger, the lamp, the cold steel pen, and the brass clock on the wall.
+
+The clock hands stopped at twenty-eight minutes past ten. Nobody had wound the clock for a long time. It had only stopped when the clerk did.
+
+Eden lowered the sword. The gold went back into the Vault, folding in on itself, until only a thin line of light was left beside his palm.
+
+He did not move for a moment.
+
+The lane was silent. The church bell did not ring again. The Ember sat on the cobbles with his hands over his face, rocking slowly, and did not look up.
+
+From the roof, Vesk spoke quietly into the dark.
+
+"Three," said Vesk.
+
+Eden looked up.
+
+"Three tones," said Vesk. "Not four. The fourth one came from the river. Somebody wanted you to hear it and count." The faceless helm turned toward the office window. "The bell is not the tower's, Eden. It is a bell that wants you to think it is."
+
+"Did the Ember see your face?" asked Eden.
+
+"He saw a helm," said Vesk. "A helm is enough for an Ember. It is not enough for the Seal."
+
+Eden stood in the lane with the cold wind in his face, and he thought about the four bells in the switchroom, on his first night of the Vigil, and the fourth one that had come from further away than the building.
+
+He did not say anything. He only noted it. He put the notebook back in his coat. His fingers were steady when he did it. Outside, a cat walked along the top of the wall, and did not look down at him.
+
+* * *
+
+The ledger was on the desk, in the grey dust.
+
+Eden went round the side of the office and in through the back door, which was not locked. The room smelled of lamp oil and cold wax. He brushed the grey dust off the book with the edge of his glove, very carefully, and opened it on the desk under the lamp.
+
+It was a long list of lamp-stones. Dates and weights, and sums of money. Each line had a buyer's name beside it, or a number, and most of the names were plain: *Plain names, most of them.*
+
+One name was not a name at all.
+
+It was a small drawing in the margin, in black ink, of a single leaf. It was the leaf of a rowan tree, five points, with a tiny red berry at the stem. It had been drawn beside four separate purchases, and each time the clerk had written the same figure beside it. A very large figure.
+
+Eden turned the page.
+
+On the last sheet, the clerk had written one line in a neat, cramped hand. It was dated for the coming week.
+
+*Tuesday, 10 March. The night the Silver Lists open. Deliver to the leaf.*
+
+Eden read it twice. Then he took out his notebook and copied the line word for word, with the date, and the leaf, and the figure.
+
+Behind him, at the back door, a soft step sounded on the stones. He did not turn round.
+
+"Is it the same leaf?" asked Lysette's voice, very quietly.
+
+Eden looked down at the ledger.
+
+"Yes," he said.
+
+Lysette came into the room. She had her list tucked under one arm and a torch shaded in one hand. She looked at the grey dust on the floor, and the broken clock, and the thin green coat, for one long breath.
+
+Then she set the torch down on the desk, and opened the list, and began to write.
+
+"The Silver Lists open on Tuesday," she said, not looking up. "I have a seat on the judges' bench. I have had it since the new year."
+
+"I know."
+
+"Then you will sit beside me," said Lysette, "and you will count the leaves."

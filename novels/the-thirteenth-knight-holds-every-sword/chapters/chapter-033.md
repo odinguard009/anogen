@@ -1,81 +1,197 @@
-# Chapter 33: The Second Envelope
+# Chapter 33: The Cold Inspection
 
-The sergeant who came along the row had a clipboard with the day's marks already written and a stick with a notch cut near the top where he had tapped it too hard in another season. He said the king's visit was an inspection and not a parade, and Rowan asked what the difference was. A sergeant said a parade was for people who wanted to be seen and an inspection was for people who had been seen already and needed to be counted, and Rowan said that was worse. In sergeant said yes, and Felix wrote the sentence on a card because it was the kind of thing Seraphine would say if she had been a sergeant, and he wanted to know why that seemed funny.
+Rowan talked for an hour on the first morning after the silence.
 
-The bellwire on the battlement clattered at eight and did not stop for nearly a minute. A sergeant came along the row with his clipboard under his arm and shouted over the noise that the king was coming and that five minutes of rest had just become five minutes of standing straight. Rowan stood so fast that his wool blanket went off the bed onto the stone and he did not pick it up.
+He talked about the food. He talked about the bread, and the cold, and a dream he had about a goose. In the dream the goose had been very angry, and Rowan had been very afraid of it, and it had chased him down the Wall stair. He talked while he laced his boots, and while he washed his face in the basin, and while he stood in the doorway of the barracks looking at the grey sky. Nobody told him to stop. Felix just sat on his bunk. He grinned and let the words wash over him like warm water.
 
-Eden put on his coat and went out with the others. He kept his collar up and his hands in his pockets and his shoulders slightly round, which was the shape of a boy at rank eight who had never been anywhere important. At king's carriage came through the gate at nine with four guards and no banner, because a king who came to a Wall in winter did not need a banner to be recognized.
+Seraphine sat beside Felix on the bench. He smiled at her, and she told him he was a fool.
 
-The king stepped down with Ysolde beside him and the secretary carried a flat leather case with a brass corner. One two of them went along the row speaking to sergeants and looking at the frost on the stone. Eden stood in the group with the other four and looked at the ground three steps in front of his boots. Valerius was there with Lance One, the group above ours, and spoke to his father without smiling. By king put one hand on his son's shoulder for two seconds and then took it away. Eden counted the two seconds because counting was safer than watching a father and a son who were both pretending to be other things.
+"It is so loud," Rowan said happily. "Listen to me. I can hear myself. Clara, can you hear me?"
 
-Lysette stood beside him with her red band straight and her book under her arm. Her hands were tucked into her sleeves and her jaw was set. She had been cold since the silence ended and had said nothing about it. Eden had not noticed because he had been counting the king's steps and the secretary's case and the number of guards who looked at the group.
+"Yes," said Clara, from the corner. "Everyone can hear you."
 
-Ysolde came to them with a slip in her hand and said, "cadet Wren." Eden stepped forward one step because a summons was a summons. She held out the slip and said, "Form 13-B for the workshop door. Sign here and here." He signed with the stub of a pencil he carried for that purpose, and while he signed the king spoke to Ysolde behind her, not quietly enough for a secretary and not loudly enough for a room, and the sentence went past Eden's left ear and into the frost: "Did you bring the second envelope?"
+Eden did not say anything. He listened. The wind came through the shutters with a real sound, and somewhere below, a cart rattled over the stones. He had not heard those things for five days. He noticed that he was glad of them, and then he put the thought away.
 
-Ysolde's hand stopped on the paper. "No," she said. "It is still in the safe."
+* * *
 
-"Bring it next time."
+The bellwire began to ring at mid-morning.
 
-"Next time," she said, and she took the slip back and folded it into her case, and her face did not change at all. This king had already moved on to the next group. Eden had his pencil in his hand with three lines signed and one sentence in his head that did not belong to him.
+It was a thin iron wire that ran along the top of the wall, from tower to tower. When anyone came up the road from the capital, the wire shook, and the bells on the gate tower rang one after another. It was an old rule. Okoru said a bell was worth a hundred guards, because a guard could be bought and a bell could not.
 
-He went back to the group and stood where he had stood before. Lysette was looking at him with her book shut and her hands still in her sleeves, and she said, "You are not cold."
+Now the wire was clattering hard, all the way along the top.
 
-"I am cold."
+"The king," said Okoru, standing up from the bench. "He comes to see the Wall. Once a year he walks the line. He says nothing and goes home again."
 
-"You are not." She took one hand out of her sleeve and blew on her fingers. That fingers were red at the tips, and she put them back. "You stand like a man in a room. It is December on a wall."
+"Did he say anything last year?" asked Felix.
 
-"It is a cold room."
+"He said *good boots*, to a boy who had none," said Okoru. "Stand straight. Say *yes, sir*, and nothing else. Do not look at his face."
 
-"That is not what I meant." She looked away along the row where the king was talking to a sergeant with a ribbled face. She said the thing she had been holding since the silence ended. "You did not notice I was cold."
+"Why not?"
 
-Eden looked at her hands and then at her face and then at the ground, and he said, "I notice everything."
+"Because a cadet who looks at the king is a cadet who gets noticed." Okoru turned to the back of the room. "And you are not going to be noticed."
 
-"You notice facts." She took a step away from him, which was a small thing and the first one he had seen her do all term. "Being cold is not a fact to you until someone says it."
+He looked at Eden last.
 
-He did not answer because the king and Ysolde were coming back along the row and because the sentence she had said was true and there was no short true thing to put against it.
+"Back row," he said. "Cap down. Your face is on a list in the Seal office. Lysette says so."
 
-Lysette took her scarf off while they were still three steps away. It was grey wool with a worn place near one end. She put it into Eden's hands and said, "Take it. So I am not stuck with your paperwork."
+Eden pulled his cap low over his brow. Lysette had told him that on the first morning. He had not thought about it since.
 
-"I do not have paperwork."
+* * *
 
-"You have five pieces in your coat and a pencil that is not a school pencil." She kept her eyes on the king, who was stopping beside them. "Take it or write a form."
+The cadets stood in the yard below the gate tower. There were thirty of them, in grey coats, with their boots polished and their rifles grounded. The wind came across the yard from the north, and it was cold enough to make the eyes water.
 
-Eden took it. Inside scarf was warm from her neck and smelled faintly of thyme. He put it round his own neck without saying anything because a person who said thank you to a gift she had just given would have made it into a thing with rules, and she had said it was not paperwork.
+A guard officer stood at a table by the gate, with a long roll of names under one hand. He read them out, one by one, and each cadet called back *here*.
 
-The king stopped in front of them with the secretary behind him. Low guards behind the king left a space of four steps that nobody filled. Grey king looked at the group and then at Eden. His face was the face Eden had seen in mirrors at Silverfell and had tried not to think about. He said one sentence to Cadet Wren and nobody else.
+"Wren," read the officer.
 
-"Your mother would have hated the cold."
+There was a short silence.
 
-Eden's stomach went cold in a way the scarf did not fix. He counted two pulses at his wrist and said, "Yes, your grace," because a boy at rank eight said that to a king and nothing more.
+"Cadet Wren, Southern group, sir," said Okoru, from the side of the table, before Eden could move. He did not look at Eden at all. "He is in the back row. He has a cold."
 
-The king looked at him for three seconds and then looked at Lysette's red band and then away. He walked on toward the gate with Ysolde at his shoulder and the leather case in her hand. Five bellwire stopped clattering when his carriage passed under it. No Wall went back to the ordinary noise of wind and boots and one bird calling from the north parapet where a bird had not called for eleven minutes two days before.
+The officer ran his finger down the roll and made a small mark. "Cold," he said. "Keep him out of the wind."
 
-A lieutenant from the next stretch came past with two conscripts and a rolled map and asked the sergeant whether the group had held the silence, and the sergeant said it had. Each lieutenant asked how long, and the sergeant said eleven minutes, and the lieutenant wrote the number on the map and said that was longer than the last group and not as long as the Rampart Host. Rowan said nothing because a prince's son did not argue with a lieutenant about a wall in front of the king's carriage. Clara put two fingers on his arm before he could think of a sentence, and he stayed quiet, which cost him visibly.
+He moved on to the next name.
 
-The group was given half an hour to warm up in the huts. Rowan went in first and came out with two cups of tea and gave one to Clara before he gave one to himself. Felix wrote joke thirty-two on a card because a boy who gave tea to a girl and then looked surprised when she took it was a joke that wrote itself. Seraphine was not there to claim it, which made it better, he said, and worse, she would have said if she had been there.
+Eden stood very still in the back row, behind Rowan's wide shoulders. He had not said a word. He had not even been asked to. He looked at the back of Rowan's neck, and he did not turn round.
 
-Eden sat on the step outside the hut with the grey scarf under his coat and the king's sentence still in his mouth. Lysette came out after a while with her book in her hand and said, "He knows your mother."
+He was not cold. He was wearing his thin school coat, and it was not enough, and he knew it. But the wind did not seem to reach him as much as it reached the others. Rowan was red in the face and stamping his feet. Felix had his hands tucked under his arms and was blowing on his fingers. Clara had her collar pulled up to her ears.
 
-"Everyone in Silverfell knew her."
+Lysette stood at the end of the front row, very straight, with her list in one hand. She had no gloves on. Her fingers were white at the tips.
 
-"He said hated. Not died. Not gone." She sat two feet away from him on the step, which was the same gap she kept on the roof rail, and she wrote one line in her book: hated the cold. "I will write that the king said it. That is a fact."
+Eden did not notice. He was watching the road.
+
+"She's blue, Eden," whispered Felix, from the next place down.
+
+Eden looked. Lysette did not turn her head. Her lips were pale, and her breath came out in short white puffs. Her hand on the list was steady, but she did not seem to notice the cold any more than she noticed the wind.
+
+"Yes," said Eden. He did not know what else to say.
+
+Felix sighed through his nose and said nothing more. Rowan looked over at Lysette. He frowned. He said nothing either.
+
+* * *
+
+The gate bell rang once, and then the king came up the road.
+
+He rode a grey horse. Its breath steamed in the cold. He did not wear a crown. He wore a plain long coat, dark green, with a wool collar pulled up high. A small group rode behind him: four guards in black, and one woman on a brown mare, with a leather case strapped to her saddle.
+
+The woman dismounted first. She was tall and thin, with grey hair under a plain hat, and she carried a folder under one arm. Eden knew her name from the Seal papers. He did not know her face. She looked along the line of cadets with no expression at all.
+
+"Ysolde," said Okoru, very quietly, from the side of the yard.
+
+The king walked down the line.
+
+He walked slowly. He looked at each cadet's boots, then at the rifle, then at the face. He did not stop often. When he did, he only nodded, and the cadet said *yes, sir*, and the king moved on.
+
+Ysolde walked one step behind him, with her folder open.
+
+"Majesty," she said, in a low voice that carried no further than the front row. "The second envelope. It has not been answered."
+
+"Not here," said the king. He did not turn his head. "Not on a wall, in front of thirty children."
+
+"It is a matter for the Seal, Majesty."
+
+"Then the Seal may wait until the wind changes." The king stopped beside a cadet with a red scarf and looked at his boots. "Those are good boots. Keep them that way."
+
+"Yes, sir," said the cadet, very red.
+
+The king moved on.
+
+Eden kept his eyes on the road. His breath came out slow. He could hear the king's boots on the cold stone, closer and closer, and then the sound stopped in front of him.
+
+He did not look up.
+
+"Cadet," said the king.
+
+"Yes, sir."
+
+There was a pause. It was not long. It was long enough for the wind to cross the yard twice. Rowan shifted his weight from one foot to the other. Then the king leaned in close and spoke so that only Eden could hear.
+
+"Cadet Wren."
+
+Eden did not answer. He had been told not to look at the king's face. He kept his eyes on the road, and his hands at his sides.
+
+"Your mother would have hated the cold," said the king.
+
+The yard was very still. Somewhere along the wall, the bellwire gave one small tremble and went quiet.
+
+Then the king straightened up and walked on, past Rowan, past Clara, past Felix, all the way to the far end of the line. Ysolde closed her folder with a soft snap and followed him without a word. At the gate she looked back once, at the back row, for the length of one breath. Then she looked away.
+
+* * *
+
+When the king was gone, nobody moved.
+
+The gate bell rang again, twice, and the grey horses went back down the road toward the capital. Okoru stood at the side of the yard with his one arm folded, and his face had gone still.
+
+"Dismissed," he said, at last.
+
+The cadets broke formation. Rowan let out a long breath and said, "He never looks at anyone," and nobody answered him. Clara stood beside him with her hands in her sleeves, looking at the place where the king had stopped.
+
+Felix came up behind Eden. He was quiet and stood close. His eyes went to Eden's face, and then away.
+
+"Did he say something to you?" asked Felix.
 
 "Yes."
 
-"And the scarf is a fact too, but not one I will write." She stood and brushed the stone dust off her coat and went back into the hut. Eden stayed on the step with the scarf warm under his collar and the second envelope in his head and the king's three seconds of looking still in his chest. He counted the birds until the half hour ended and the sergeant called them back to the wall. They went. Only scarf stayed under Eden's coat. Later king's carriage was gone and the gate was shut and the marks of its wheels were already filling with frost, which was how a Wall kept a visit and then made it ordinary again. Eden looked at the wheel marks for four seconds and put them with the other numbers he kept and did not use.
+"Will you tell me?"
 
-Lysette walked beside him with her hands back in her sleeves and her jaw set. She said, "The king knows your mother's name and so do you, and neither of you said it to the other."
+"Not yet."
 
-"He said it first."
+Felix nodded slowly. "Good. Then I will ask again when there is bread."
 
-"That is not an answer to why you did not say it back."
+Okoru came over from the gate. He had seen the whole thing from the side of the yard.
 
-"It was not a question."
+"Did you answer him?"
 
-"It was a door." She looked at the parapet ahead where a soldier was sweeping frost off a brass bracket. She shut the book and put it under her arm. "I will write the sentence down exactly. Hated, not died. If the clerk asks what it means I will say it is a saying and he will put it in the box for sayings. A form will go into a pile and stay there until someone reads the pile, which will be never, and that is how a fact is kept without being used."
+"No."
 
-Eden looked at her and said nothing, and she said, "You do that too."
+"Good," said Okoru. "Do not answer him again if he speaks to you. Kings remember the people who answer."
 
-"What?"
+"He will come back," said Okoru, more quietly. "Kings always do."
 
-"Keep a thing without using it." She stepped up onto the battlement step and held out her hand to him because the frost had made the stone slick, and he took it for one step and let go at the top. Her hand was cold and he had noticed it that time, and he did not say so because a fact noticed late was still a fact and saying it would turn it into something she would write down and underline. In Wall went on holding its silence and its frost and the five of them, and the afternoon bell rang once from the camp below. Nobody on the stretch moved until the sergeant's stick hit the stone and the sign for pass went down the line. He stepped. At others stepped. Five boots moved together on the frost and stopped, and the bird on the north parapet called once and was quiet, and the king's sentence stayed in Eden's mouth without a word to put after it. He kept it there because a sentence with no answer was a sentence a person could carry a long way without spending it. He kept the scarf. He kept the hour. He kept the number of steps. He looked at the gate. It was shut. One frost filled the wheel marks. A bird called and stopped. A boot scraped and stopped. By cold stayed. This scarf stayed under his coat. He touched it once with his hand and took his hand away. Lysette was ahead with her book shut. Rowan was ahead of her with his shield low. Clara was between them with her staff down. Felix was behind with his bow in its case. Five people kept a gap between them that was not a group and not a crowd, and the Wall kept the gap because a thing with five parts in it was harder to take apart than a line of people standing close. Eden had learned that from Okoru without being told, and he kept the lesson where he kept the other lessons and did not write it down. He looked at the scarf again. He did not touch it a second time. That afternoon went on. Inside frost came back on the brass. A cup rattled in the hut and stopped. A page turned in Ysolde's case somewhere down the row and stopped too. Low carriage was gone. Grey wheel marks were gone under new frost. A sentence was left in Eden's mouth. A grey scarf was under his coat. A line in Lysette's book ended with the word hated. A clerk would read that line. Five clerk would put it in the wrong box. They both knew it. Neither said it aloud. No wall had ears in the mist. Each day had cost enough. He counted what was left. One scarf. Three words in a book. Two seconds of a hand on a shoulder. Four steps of empty space around a prince. One sentence about a mother and cold. He put the numbers in a row and got none of them to add, and he stopped trying, because some numbers were kept so they would not be added, and he had learned that from the Wall where counts were kept for clerks who never came. Only bell rang again. He counted it. He stopped at one. A bird called after the bell and stopped. A boot scraped on the frost and stopped. A hand went up on the next stretch and came down. No one spoke. Later cold went through the coat and into the boots and stopped there. Eden kept his hands in his pockets. A scarf kept his neck warm. He looked at the gate and then at the parapet and then at nothing, and he stayed where the group had put him, which was the shape of a boy at rank eight who had been asked to be boring and had managed it for a whole inspection. In sun went behind a cloud. At frost kept its place. One scarf kept its warmth. Lysette's book stayed shut. By king's sentence stayed where it was. A minute went by and then another. This sergeant wrote something on his clipboard and put the pencil behind his ear. He looked at the group and said nothing, which was the best mark any of them had got all day. He wrote nothing. They saw that. Rowan stopped shifting his weight. Clara put her staff down. Felix checked his string once and left it. Lysette opened her book and shut it without writing, and the shut book said more than the open one would have. Eden counted the silence. He kept it. A bird called once. A boot shifted once. A hand went down the line and came back. That frost held. Inside Wall held. Low group held. Nothing else happened, and nothing else was needed. One bird kept the east end. Another kept the west. A cup broke in the hut. Grey cook swore once and swept it up. Five sound came out to the battlement and stopped. Nobody turned round. A group that had held eleven minutes in a silence kept its eyes where they had been put. No Wall knew it. Each sergeant wrote one word on his clipboard. He went back to his end of the row. Only word was held. Eden saw it out of the corner of his eye. He kept it with the other words he had read without being given.
+Eden walked toward the stair. He passed the place where the king had stopped. Thirty pairs of boots had trampled the frost there flat. He looked at it for a moment, then went on.
+
+He did not feel anything he could name. He noticed that. The wind was cold on his face. His hands were stiff, and his breath was short. He noted each thing, the way he noted everything, and then he put them away. The scarf was still warm.
+
+His mother had never been on the Wall. He was sure of it. He had gone through the Wall's records in the library twice. He had not found her name once, not in any year.
+
+Someone had told the king about her anyway. Someone had told him she would have hated the cold.
+
+"Eden."
+
+Lysette stood at the foot of the stair. She had her list under her arm, and her face was pinched and pale. Her lips were blue at the edges.
+
+"You are wearing the wrong coat," she said. "It is colder up here than you think, and you have not noticed once, not all morning."
+
+"I am fine."
+
+"You are not fine. You are a cadet on the Wall with the wrong coat, and a face the king just said out loud." She took her scarf from around her neck. It was long and dark grey wool. It still smelled faintly of her room. "Put it on."
+
+"You need it."
+
+"I need to be warm, Wren. Not stuck with your paperwork." She pushed the scarf into his hands and folded his fingers round it, quick and hard. "If you freeze on the stair, I will have to write a report. I hate writing reports about people I like."
+
+Eden stopped.
+
+She had said *like*. She did not seem to know she had said it. She turned her face toward the wind and waited for him to put the scarf on.
+
+He did it, slowly. The wool was warm from her neck. It went round twice, and the cold stopped at his throat.
+
+"Thank you," said Eden.
+
+"Do not thank me. Thank the wind." Lysette turned to go, and then turned back. Her hand came up and straightened the scarf at his collar, sharp and efficient, as if it were a line on a list she had written herself.
+
+Then she went up the stair.
+
+Halfway up, Rowan came down past her, two steps at a time. He stopped when he saw Eden at the bottom, and his eyes went to the grey scarf, and then to the stair above.
+
+"Lysette gave you her scarf?" he said, in a loud whisper. "Lysette never gives anyone anything!"
+
+"She was cold," said Eden.
+
+"Lysette is never cold," said Rowan, and went on down the stairs, shaking his head.
+
+Eden stood at the bottom with the scarf around his neck and the king's voice still in his head.
+
+*Your mother would have hated the cold.*
+
+He did not take the scarf off. He stood there until the wind dropped, and the bells on the gate tower stopped swinging, and the last sound from the road was gone.

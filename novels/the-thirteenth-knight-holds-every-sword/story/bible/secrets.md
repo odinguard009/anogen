@@ -17,5 +17,21 @@ Full ladder with plants and misdirection: twists-1.md, twists-2.md. Near-term se
 - King's kill-order | known by: king, Ysolde | reveal planned: ch 214
 - The Void Host sleeps in Eden | known by: king, Duke (suspect) | reveal planned: ch 290
 - Eden is not the Emperor; the Emperor gave himself | known by: the Tutor | reveal planned: ch 340
+- The dream guardian: on the page it is only 'the Landlord' (a voice, warmth, weight in the dark) until ch 199; the word dragon first appears as a rumour at ch 200; the name Sepiroth at ch 380; the Sovereign reveal at ch 425 (reveal-ladder.md, dream guardian rungs). True identity stays Sepiroth, Dragon of Heaven's Vault (gods.md).
 - Gods and hosts (gods-hosts.md): Sepiroth 425, Binding of Thrones 430, Kaurveth 440, Rite 455, Rowan 470, Clara 480, Ishani 505, Dragomira 530, Valerius 545, Kell 560, Lysette 580 | known by: Dragon, Tutor, each host partly | reveal planned: ch 425-580
 - The planet is alive: Aiwa, mother of all (and the registry) | known by: nobody (Dragon, Tutor suspect) | reveal planned: ch 770 (mother.md)
+
+## Who suspects what (after ch 10, 2026-11-29)
+- Okoru: has seen Eden's shield and his calm; asked who taught him the shield (ch 6). Suspects, says nothing.
+- Strent: knows the lullaby and the name Thornmere; met Eden in the moonlight (ch 8). Suspects.
+- Felix: saw the pinned sleeve and Strent's face; does not trust Strent; keeps quiet for Eden (ch 8).
+- Lysette: has a clean-file doubt about Eden (ch 10); has her mother's warning about the handkerchief.
+- Ysolde: holds sealed orders for Eden; asked for a one-page report on Strent (ch 9).
+- Valerius knows Eden is hiding and has known for a year (ch 17: "My father knows who you are. So do I."). He saw the lance stop a finger from his knee.
+- Lysette saw the shield (the Exa tall shield) open in the kitchen blast; she wrote "luck" (ch 19). She does not know the trick.
+- Okoru saw the Latch and the lance tip; he suspects, says "Keep the lance tip where you put it" (ch 17).
+
+## Where gear and spirits come from: three layers (summoning-logic.md)
+- Public: Raiments and relics come from "the Vault"; spirits come from the deep mana veins.
+- Eden believes: the Door and the Gate are a rare twin-Tenet of Argentine blood (powers.md); relics answer him because he learned their names in the dream Vault; spirit beasts are beasts of the deep veins.
+- True: the Void is the Emperor's boundary (ch 340, 425); the Gate is Sepiroth's (ch 425); the Stillwater is inside the living planet, Aiwa's body (ch 770). Never show the true layer in arc 2.

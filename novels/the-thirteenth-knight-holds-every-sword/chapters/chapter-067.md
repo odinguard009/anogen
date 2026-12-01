@@ -1,20 +1,191 @@
-# Chapter 67: The Final
+# Chapter 67: The Cup
 
-The final had to be watched without Eden being drawn into it, so. he sat at the end of the students' bench with his hands in. his coat and his shoulders low and counted the things that had been. left in the ring overnight. Two flag poles. Eight lamps, all burning white. One chalk line drawn again in the morning because the brooms had taken. the old one away. The masked boy stood at the north chalk with his face turned toward. the judges and his hands at his sides, and Valerius stood at the. south chalk with his sword in his hand and his jaw set, and. the crowd filled the stands in four minutes because a prince against a. mask was a thing people had come early to see. Eden put the two fighters and the eight lamps in a row in. his head and kept them there because a final was a thing a. person could watch without wanting a part of it only if they had. counted it first.
+The final of the Lists was on that day, at four o'clock, in the senior ring.
 
-Valerius began as he had begun the semifinal, with two steps and a. stop, and the masked boy did not take the bait and stood with. his blade low and his face still turned toward the judges, and the. crowd made a sound that went up and down while the two of. them waited. On the fourth exchange Valerius took a half step forward and brought his. point down at the boy's collar, and the boy moved his head out. of the line by an inch and put his own blade at Valerius's. sleeve, and the judge's bell rang for the boy, and the crowd went. quiet for four breaths because a touch at the sleeve from a masked. boy who had not moved his feet was a touch nobody could explain. from the top row, and then Valerius laughed once and stepped back and. shook his head, and the herald called the result for the mask with. a line of dashes, and the crowd clapped because a mask winning a. final was a story a crowd could take home and tell. Valerius left the line with his blade down and his face closed. and no anger in his face now, because a prince who had been. beaten by a better touch in a fair bout had somewhere to put. the loss, and he had learned in the quarterfinal what it felt like. to be given a win he had not earned, and he would rather. lose cleanly than be given another one.
+The cup was on a stand at the north end of the floor. It was silver, tall and thin, with a blue ribbon tied round its foot. A small brass plate on its base said the name of every winner since the Lists began. The last line was blank.
 
-The masked boy came off the line before the herald had finished and. went through the gate with his blade case under his arm, and a. steward who went after him with the cup for the winner came back. with the cup in his own hand and said the masked boy had. left without it, which was a thing a boy in a mask did. when a cup came with a name on it that he did not. want written down, and the headmaster said the cup would be held for. him by the Committee and the crowd clapped again because a mask that. would not take a cup was a mask that made a better story. than one that would. Lysette set down the hour with the word dashes beneath it and underlined. neither, and she wrote a second line beside it that said the fee. had been paid at the desk which had taken the stone contract, and. she put the two lines in the same column and left them there. without joining them, because a column with two lines and no joining word. was a column a clerk could read without being told what to think,. and a person who joined the lines would have been telling the clerk. what to think, which was a thing she had been trained not to. do and had wanted to do all term.
+The stands were packed. Students stood in the aisles. Parents had brought flasks of cider and blankets. The Seal men were in their places at the end of the north stands, with their notebooks open. Garrow was among them. He was smiling again.
 
-Valerius came up to Eden at the rail after the bout with the. cup still in the steward's hand behind him and his sword case under. his arm, and he said the masked boy had moved his head by. an inch and that a head moved by an inch was a head. that had been told where the point would go, and Eden said the. boy had watched the point, and Valerius said a boy who watched a. point and moved an inch had been taught to do it by someone,. and Eden said everyone had been taught something, which was a true sentence. that did not answer the question, and Valerius knew it and said so. with four words and then asked him again to fight a bout in. the senior ring, not for the school and not for a cup but. for the two of them in a yard with no judges and no. crowd, and Eden said no because a bout with no judges was a. bout with no bell to stop it and a boy at rank eight. did not fight in yards with no bell, and Valerius said a boy. at rank eight had spent the whole term doing things no rank-eight boy. did, and Eden said a rank was a thing on a board and. he was still on the board at eight, and Valerius went away with. the cup in his hand because a prince who had been refused twice. in two days had heard enough for a week, and the crowd watched. him go because the crowd watched a prince even when he was walking. away from a bench, and Eden sat where he had been sitting with. his hands in his coat and his shoulders low and his scarf under. his collar and no mark on him that said he had been asked. to fight.
+Eden sat at the end of the judges' bench, against the wall, where he had sat the day before.
 
-Felix came up and said the prince had asked for a fight and. that a fight asked for twice was a fight someone intended to have,. and Eden said a prince asking for a thing twice was a prince. doing what princes did, and Felix said a prince asking twice after being. given a win he had not earned was a prince trying to pay. a debt he did not know he owed, which was a sentence with. three parts and all of them plain, and Eden kept it because it. put a shape to Valerius that he had been carrying without a name. since December. Seraphine came past with her count on her hand and said the joke. about the quiet boy refusing a prince had reached one hundred and thirty-six. and was now a serious joke, and Felix said a serious joke was. one that had been told too often, and she said she had told. this one only four times and he had told it himself twice, and. he put a square on a card and said nothing because a joke. counted by the person who had told it was a joke that belonged. to both of them, which was how a thing got shared without anybody. writing whose it was.
+Rowan had come into the arena before him. His shield had a new rim now, bright and gold, with a small silver lantern set in its glass. He kept touching it, very lightly, as if he were not sure it was real. He showed it to every boy who passed.
 
-Clara came off the rail with her staff in her hand and Rowan. came behind her with his spear over his shoulder and his face still. open from the morning's quarrel, and neither of them spoke to the other. for four steps, and then Rowan said he would walk to the gate. with her if she was going, and she said she was going to. the infirmary to look at the boy's hand and he could walk there. if he wanted, and he walked, and Eden watched them go out with. a space of two feet between their shoulders that was closer than the. space they had kept in February, and he put the two feet in. his head beside the inch the masked boy had moved and the finger's. width he had given Valerius in the quarterfinal, and he stopped there because. a row of distances was a row that could be measured and he. did not want to measure what was between Rowan and Clara, which was. a thing that belonged to them and not to the back of a. bench.
+Rowan carried Clara's basket up the hill, and she let him. He smiled at her all the way to the gate.
 
-Okoru was at the fence with his stick across his knees and he. had watched the final and the refusal and the two feet between Rowan. and Clara, and he said a boy who could refuse a prince twice. in two days was a boy who had learned to spend words carefully,. and Eden said he had learned it from Okoru, and Okoru said that. was not true and that Eden had learned it in a palace corridor. from a woman who kept papers in piles, and he tapped the fence. twice and went to the store yard, which was how a master gave. a lesson and took the credit for it away before the student could. put it in a form. Lysette came down from the Committee table at the end of the day. with her book under her arm and said a letter had come from. the Compact about the Founders' Day parade and that the firm would supply. the banners as well as the lamps because a banner was a thing. people looked at and a thing people looked at was a thing a. firm could put a mark on, and Eden said a banner had a. shadow, and she looked at him for four breaths and wrote the word. shadow in her book and underlined it once, and she went away with. her red band straight because a person who wrote a word and underlined. it had decided to use it later and today was not later.
+Clara sat two rows behind him with her hands in her lap. She had not looked at the shield once.
 
-Two men in grey coats came into the yard at the end of. the day with a long cord and a small brass measure and began. to walk the route the parade would take through the street, stopping at. each corner to measure how far a banner would hang from the lamp. brackets, and a steward asked them what they were doing and one of. them said they were measuring for the banners and that a banner that. hung too low in a street was a banner that caught on a. cart, which was a plain answer and the steward went away satisfied. Eden stood at the school gate with his hands in his coat and. watched the two men measure the street from the first corner to the. second and from the second to the third, and he counted four corners. before the light went off the street and the men went away with. their cord and their brass measure, and he put the four corners in. his head beside the eight lamps and the two hats and the inch. at the collar and the finger's width at the sleeve, and he stopped. adding them up because a sum made a thing look settled and the. parade was still three months away. The plain change in the day was small and he kept it whole:. a prince had won nothing and lost cleanly, a masked boy had taken. no cup, a girl had underlined the word shadow, and two men with. a cord had measured the street where the banners would hang in three. months, and nobody in the yard had thought to ask why a firm. that sold light needed to know where the shadows would fall.
+Lysette sat beside him. She had her list on her knee and her pencil in her hand. She had not said a word since the first bell that morning.
 
+The final was against a sixth-year named Dane, a tall, quiet boy with a pale face and a heavy shield. He had won every round with the same plain blows. He had not once looked at the crowd.
 
-The yard emptied into the street with the last of the light and the two men in grey coats were gone from the corner before the students reached it, and the cord they had stretched between the brackets had left a small mark on the stone where it had been pulled tight, and a steward came out with a broom and swept the mark away because a mark on a street was a mark somebody would ask about, and a steward who had worked at a school for eleven years knew that a mark nobody had made on purpose was the kind of mark that grew a story by supper, and he swept it into the gutter with the sawdust from the ring and went back inside with the broom over his shoulder and no word spoken to anybody about the men with the cord.
+Valerius came out at the start of the afternoon.
+
+The stands rose to their feet.
+
+He did not wave. He did not smile. He walked to the chalk line with the pale greatsword over one shoulder, and he stood there, looking at Dane, until the judge rang the bell.
+
+* * *
+
+It took four calls.
+
+Dane came in with the shield up, low and steady, the way he had come in against everyone else. He pushed. Valerius let him push. He stepped aside, once, twice, and each time the shield passed a finger's width from his shoulder.
+
+Then Valerius stopped stepping aside.
+
+He met the next push with his own shoulder, and the greatsword came round in a flat, hard arc that struck the shield's rim with a sound like a church bell. Dane's arm went back. His feet slid on the wood.
+
+"A half point," said the judge. "To Valerius. Sleeve."
+
+Dane recovered, and came again.
+
+The second call was a feint. The third was a clean cut to the thigh, which the judge called a touch to the limb, and then the fourth was a thrust that went straight into the centre of Dane's chest and stopped there, very lightly, with the point resting on his jacket.
+
+"Touch," said the judge, quite firmly. "To the body. Point and bout to Valerius."
+
+The stands erupted.
+
+Valerius lowered the sword. He stood in the centre of the floor for a moment, breathing evenly, and then he walked to the north stand, to the stand with the silver cup, and lifted it in one hand.
+
+The crowd roared louder.
+
+He held the cup over his head, and turned slowly on the spot, so that every part of the arena could see it. Then he lowered it, and turned, and looked across the floor to the judges' bench.
+
+To the end of the bench, against the wall.
+
+* * *
+
+"Wren," said Valerius.
+
+His voice was not loud. He did not need it to be. The arena had gone so quiet that the words carried to the back row.
+
+"I have a rematch to offer," said the prince. "Now, in front of everyone who has come to see the Lists." He set the cup down on the stand, very carefully, with its blue ribbon hanging straight. "You will not sit on that bench for the rest of the year and call yourself a guest of the Committee. You will stand on this floor, and you will fight me properly, with no finger's width and no touch to the sleeve."
+
+The crowd began to murmur.
+
+Eden did not stand up.
+
+He sat with his hands folded on his knees. He looked at Valerius across the floor, and he did not look away. He noted the cup, and the ribbon, and the grey dust on the boards near the north stand, where the cup's base had scraped.
+
+"No," said Eden.
+
+The murmur grew.
+
+"Why not?" called somebody from the front row. It was a north-side second-year, sitting with his yellow armband on his arm and a sour face. "You beat me. You beat the east-house boy. You are not afraid of the royal Prince, are you?"
+
+"No," said Eden.
+
+"Then what?"
+
+Eden looked at him. He did not raise his voice.
+
+"I have already lost to him," said Eden. "By a finger's width. It was enough."
+
+There was a silence. Then somebody laughed, unkindly, from the back of the north stands. The laugh spread. It was not cruel, not quite. But it had an edge to it, and people turned their heads to see who had laughed, and then turned back to look at the boy on the bench.
+
+Valerius did not laugh.
+
+He looked at Eden for a while across the wooden floor. His face was pale and cold and very still.
+
+"You are a coward, Wren," he said.
+
+It was said quietly. It was said plainly, as a fact. And the crowd heard it.
+
+"Yes," said Eden.
+
+The word fell into the silence like a stone into a well. Nobody spoke. The Seal men wrote something down. Felix, at the top of the stairs, made a low sound of pure despair.
+
+Valerius turned on his heel, and walked back toward the north end of the floor. He did not pick up the cup. He left it on its stand, with the blue ribbon straight and its brass plate bright.
+
+* * *
+
+The crowd did not cheer him as he left.
+
+They did not boo him either. They only watched him go, and then they turned and looked at the bench, at the boy in the grey coat with his hands folded on his knees.
+
+Eden could feel it on his skin. It was not hatred. It was something colder and less certain. It was the look people give a person who has refused a thing they wanted, and who has not explained why.
+
+He had seen it before. He had seen it in the lunch hall, and on the stairs, and across the library, every time he had sat at the back of a room and not spoken.
+
+It was the feeling of being counted, and found to be strange.
+
+He did not look at the faces. He looked at the cup.
+
+Lysette leaned sideways, very slightly, so that her shoulder almost touched his.
+
+"You were right to say no," she said quietly. "It was the only thing you could say that the Seal would write down as sensible."
+
+"It is not sensible. It is only true."
+
+"I know. That is why they will not believe it." She turned a page on her list. "Go to the dormitory, Wren. Now, before the judges give out the prize. There will be a lot of noise."
+
+Eden stood up. He went down the east steps, one at a time, past the empty benches.
+
+Behind him, the crowd began to thin. A few students looked back at him, and then away, the way people look at a stranger who has done something they cannot name.
+
+Lysette did not come down. Through the rail he could see her at the bench, writing her form in small square letters. She did not look up once.
+
+At the foot of the steps, Okoru was waiting with his one arm folded. Eden took the long way round, by the chapel, so that he did not pass the north stands.
+
+"You sat," said the old man.
+
+"Yes."
+
+"Good. You did not stand up to shout at the prince, and you did not walk off the floor in a temper." Okoru looked at the empty cup on its stand, far across the arena. "That is the hardest thing a man can do in a crowd. Most of them never learn it."
+
+"He called me a coward."
+
+"He did. He was wrong. He did not know what a coward was." Okoru turned, slowly. "Go and eat, Wren. You have a face like a locked gate, and it is cold on the stairs."
+
+"Will you come?"
+
+"Later," said Lysette. "I have to sign the form."
+
+* * *
+
+The parade route was pinned to the notice board that evening.
+
+It was a long printed sheet, with a map on the back, and the route was drawn in thick red ink. It began at the gates of the palace and ran down the main avenue, past the old theatres and the glass hall, and then turned left at the river and came back along the quay to the old bridge.
+
+The parade would pass the school on the quay, at noon, on the twelfth of June. The school had never been on the route before.
+
+Eden read it twice.
+
+Seraphine came up behind him with her red notebook under her arm. She stood on her toes to read the sheet over his shoulder, and she made a small, pleased sound.
+
+Felix came up the stairs behind Seraphine and handed her a cup of tea from his flask. She took it and did not say thank you.
+
+"Oh, the parade!" she said. "Felix says there will be a band. Forty drummers, and one of them is only nine. We will watch from the school gate, all of us, and I will throw sugared almonds at the Prince, very politely." She looked at him. "Eden. Is something wrong?"
+
+"No."
+
+"You are a terrible liar. Felix says so, and Felix is never wrong about faces." She tapped the margin with her pencil, not quite touching the ink. "Who wrote that?"
+
+"I do not know," said Eden.
+
+Seraphine looked at him for a while. Then she closed her notebook, quietly, the way she had the week before.
+
+"I will not write it down," she said. "Not yet."
+
+He did not need to read it a third time. The note in the margin did not change. He had seen the same route in the old map in the library, drawn by an earlier clerk in faded brown ink, and he had seen the same line marked in pencil on a copy in the Seal file. He had seen the lines of the Lanternhouse carts, too, with their brass wheels.
+
+The new route was not the old one. It had been changed in one place only.
+
+On the quay, by the old bridge, a short red line ran out from the parade path and stopped at the water's edge, beside a small square drawn in black ink.
+
+The square was a warehouse.
+
+Eden knew the warehouse. He had watched a barge tie up beside it, in the first week of March, with twenty-two crates under a grey tarp.
+
+He stood at the board for a while. Then he looked down, along the bottom of the sheet, where the printer had left a small margin.
+
+Somebody had written a note in the margin, in neat ink, in a round hand that leaned to the left at the end of every word.
+
+*Measured by our men this week. Twelve carts. One more.*
+
+Eden did not move.
+
+Behind him, in the hall, the bell rang for dinner. He heard the students begin to move, and talk, and laugh, and stamp their boots on the stone.
+
+He did not turn round. The cup on its stand would still be standing there in the morning, with its last line blank.
+
+He took out his notebook, and copied the note word for word, with the date and the hour. Then he folded the parade route very carefully along its old creases, and put it inside his coat, beside the sample stone and his father's letter, and walked out of the hall without anyone seeing him go.

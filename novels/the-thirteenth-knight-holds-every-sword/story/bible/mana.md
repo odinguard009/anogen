@@ -31,8 +31,8 @@ Registration: in Verandel, Tenets registered with the middle name at the order o
 
 **Knights and magic.** Knights do not need physical weapons. Many fight with Tenet forms, spells (structured mana patterns learned at the academy: wards, bolts, sigils of force) or both. Orders train specific spell schools.
 
-**Holy weapons (relics).** Before PR 0 every nation had relics, forged by saints, smiths and dragons over millennia. All vanished on the same night. Truth: the Vault, now inside Eden. Any relic seen in public would be a political earthquake.
+**Holy weapons (relics).** Before the Breach (BR 550) every nation had relics, forged by saints, smiths and dragons over millennia. All vanished on the same night. Truth: the Vault, now inside Eden. Any relic seen in public would be a political earthquake.
 
 **Job gauge (aura).** Each class/job has its own gauge mechanic on top of mana. All share mana; gauge builds/spends differ by job. See power-system.md.
 
-**Spirit bond.** Some knights bond with a spirit/beast (great spirit of Elysmar). Not all can. Bond gives sense, aid, mana sharing, unique skill. Eden's bond: black mechanical horse in black armor.
+**Spirit bond.** Some knights bond with a mechanical spirit beast (a fragment of the great spirit of Elysmar). Not all can. Bond gives sense and aid. Eden's bond: [Corvine], a black mechanical horse that is his mount and armor layer (spirits.md).

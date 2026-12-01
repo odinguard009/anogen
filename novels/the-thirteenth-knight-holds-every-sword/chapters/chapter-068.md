@@ -1,22 +1,173 @@
-# Chapter 68: Two Piles of Paper
+# Chapter 68: The Ledgers
 
-The ledgers had to be read before the Lists were forgotten, so Eden. went to the palace at the first bell with a courier who carried. a slip for Ysolde and sat in the outer office while a clerk. took the slip through a door that closed behind him. The office smelled of cold paper and the banked fire from the night. before, and the clerk who had been copying forms since six did not. look up because a boy with a courier's slip was a boy who. would be dealt with by somebody else, and Eden sat with his hands. in his coat and his shoulders low and counted what he could see. Two piles on the clerk's desk. One door with a brass plate. One case with the king's seal on it lying flat beside the blotter. The sealed case was the second envelope because there was only one case. in the office with that mark and the couriers who brought it never. took it away, and Eden looked at it for four breaths and then. at the floor because a person who looked at an envelope for too. long in a palace office was a person who would be asked why. they wanted it opened.
+Ysolde's office smelled of cold tea and wet wool.
 
-Ysolde came out with the slip in her hand and did not ask. him to sit because the outer office had one chair and she had. given it to the clerk years ago and never taken it back. She said she had read his report on the lamp-house and that the. column with no heading in the clerk's ledger had interested her, which was. a thing she would not have said in the corridor at school and. said in the office because the office had walls and a door with. a brass plate. Eden said the column had dates in it and one of the dates. had a name beside it, and Ysolde said a date with a name. beside it was a plan and a date without a name was a. debt, and she put the slip face down on the desk and brought. two ledgers out of the cabinet behind her, one bound in red and. one bound in grey, and set them side by side with the red. one nearest him, which was how a secretary showed a boy which pile. she wanted him to read first.
+She had three ledgers open on the desk. They were thick and bound in dark green cloth, and each one had a paper label on its spine, written in her neat grey hand. The labels said *winter fund. stores. relief.*
 
-The red ledger was the Iron Faction's subscription book and the grey one. was the Lanternhouse Compact's donor list, and both had the same fifteen names. in different hands, and the same sums appeared in both books with the. same small second line of ink under them where a number had been. changed after it was copied. Eden read down the red list and then down the grey one and. said nothing for four breaths while Ysolde stood with her hands on the. desk and waited, which was how she let a person find a thing. without telling them where it was, because a thing found by a person. was a thing they could defend and a thing pointed at was a. thing they would have to take on trust. He put one finger on the name Kell in the red book and. then on the same name in the grey book and took his finger. away because a finger left on a name was a finger a clerk. would see when he came to collect the ledgers. Ysolde said the same hand had written both entries and that the hand. belonged to a clerk in the Iron Faction office who also did work. for the Compact, and Eden said a clerk who did work for two. houses was a clerk who would be paid by whichever house asked first,. and she said that was why the second line of ink was in. both books, and she wrote a line on the back of the slip. and crossed it out and wrote the same line again underneath, which was. how she made sure the line would be read twice.
+She did not look up when Eden came in.
 
-Eden asked whether the king had seen the ledgers, and Ysolde said the. king had seen a short report that had the donations in a single. column with no house names because a king who was given two houses. on one page would have to choose between them before he was ready,. and Eden said a short report was a report with the middle taken. out, and Ysolde said a report with the middle taken out was the. only kind that reached a king who had been away at a Wall. and had come back to a cabinet where every minister wanted a piece. of him, and she put the red ledger back in the cabinet and. left the grey one on the desk because a ledger left out was. a ledger a person could be seen looking at, and a ledger put. away was a ledger nobody could be asked about. She said a Vigil order had come that morning for a warehouse on. the south canal with a Lanternhouse seal on the door, and that the. order had been written by nobody in particular and delivered by a courier. who would not give a name, which was how a job arrived at. the palace without a form that anyone had to sign, and Eden took. the slip because a job with no name on it was a job. that could be done without anybody writing what he had done afterwards.
+"Sit," she said. "Do not touch anything. The pages are in the wrong order, and I have only just put them right."
 
-The courier who had brought him was waiting in the street with his. case under his arm and asked whether the secretary had given him anything. to carry back, and Eden said no, and the courier said that was. a good day for a courier because a case with nothing in it. weighed less on a long walk, and he went away down the palace. steps with the case flat against his coat and no question asked about. the two ledgers, which was how a king's office moved a piece of. paper from one room to another without the person carrying it learning what. was on it. Eden stood at the top of the steps for four breaths with the. slip in his coat and the card with one more on it and. the stub of a pencil, and he looked down at the street where. the banners for Founders' Day would hang in three months and the shops. along the route had already begun to put out their small grey flags,. and he counted seven flags before he went down the steps because seven. was a number he had no use for yet and kept anyway.
+Eden sat.
 
-Okoru was at the gate when Eden came back with his hands in. his coat and his shoulders low, and he asked whether the two books. had been the same in the middle, and Eden said they had, and. Okoru said a person who sold stones to one house and took money. from another was a person who had sold the same thing twice, and. Eden asked what the thing was, and Okoru said it was the right. to make a crowd believe something, which was an answer that named no. stone and no crate and sat in the gate with both of them. for four breaths before Okoru tapped the stone with his stick and went. to the yard, which was how a master gave a lesson that had. no form and could not be collected by a clerk.
+It was the day after the contest. The school had been quiet since the final. People walked the corridors more carefully than usual, and did not look at the north stairs. Nobody had come to the north stairs, either, since that night. It was as if the whole school had agreed to leave an empty space on the step, the way the palace had left a space round the prince.
 
-Lysette came through the gate from the Committee office with her book under. her arm and her red band straight and stopped when she saw the. slip in Eden's hand. She said a letter had come to the Committee from the Iron Faction. asking whether the Seal intended to inspect the Lanternhouse warehouse on the canal,. and that her mother had written no on the form and then written. a second line under it in a different ink, which was the same. mark he had seen in the two ledgers half an hour before, and. Eden said a no with a second line under it was a no. that had been written by somebody else, and she wrote the hour in. her book and underlined it once because a fact with a second fact. standing beside it was a fact she could use later, and she said. she had put the form in the pile for things unstated, and he. said a pile for things unstated was a pile a clerk never opened,. and she said that was why her mother had put it there, which. was how a daughter learned something about her mother from a second line. of ink on a form and did not say what she had learned. out loud.
+"You called me," said Eden.
 
+"I sent for you," said Ysolde. "There is a difference. I do not call people. I send for them, and they come, and then I tell them what I want." She turned a page with one finger. "I want you to read these."
 
-The clerk in the outer office came in with the evening forms when. the light in the window went grey and put them in two piles. on the corner of the desk, and Ysolde took the top sheet from. each pile and read the dates without moving her lips, and she said. the palace had been receiving the same report from two houses for three. weeks and that a report received twice was a report somebody wanted to. be believed, and Eden said a report received twice was also a report. somebody wanted to be filed, and she said those were the same thing. in a palace and different things in a court, which was a sentence. with two parts and both were plain, and she put the sheets back. in their piles with the corners aligned because a pile with uneven corners. was a pile a clerk would straighten and a clerk who straightened a. pile read the top sheet while he did it.
+"Why?"
 
-Felix was waiting on the step outside the school gate with a card. in his hand and a bun in his pocket, and he said the. courier who had taken Eden to the palace had come back by the. river road and stopped at the Lanternhouse showroom before returning his case to. the office, and Eden asked how he had known, and Felix said a. courier who walked a road twice in one day left a mark in. the wet stone at the corner and there had been two marks there. instead of one, and Eden said that was a thing a person could. see, and Felix said it was a thing a person could see who. had been trained to look at the ground, which was how a Trail. held a fact without saying what it meant, and he gave Eden the. bun because it had been carried all the way from the school and. a person who had walked to a palace and back had earned a. thing to eat, and Eden took it and ate it on the step. with his hands in his coat and his shoulders low, and the two. of them went in together without saying which of them had been watching. whom that day.
+"Because you cannot help it," said Ysolde. "And because I am tired, and my eyes are not what they were. Read them to me, Wren. Do not tell me what they mean. Only tell me what they say."
 
-At the end of the day the yard was quiet and the last. of the lists' boards had been taken down and stacked against the wall. with the sawdust still in the lines where the brooms had pushed it,. and Eden stood at the gate with the slip from Ysolde in his. coat and the grey flag of a shop across the street moving in. the wind, and he counted the days to the Founders' Day parade in. his head and got a number he did not write down because a. number written on a page was a number that could be read by. a clerk who had no idea what it counted, and a number in. a head was a number a person could take into a warehouse on. a canal at night and use when the doors had been checked, which. was what he was going to do because a job with no name. on it was a job a person could accept without giving anybody a. chance to refuse it for them. The plain change in the day was small and he kept it whole:. two ledgers had the same names in the middle, a secretary had crossed. out a line and written it again, and a warehouse on the south. canal had acquired a Vigil order with nobody's name on it, which was. how a job began in a palace office and ended in a boy's. coat without anybody in between having to say what it was for.
+* * *
+
+The first ledger was the schools' winter fund.
+
+Eden read the top line. It was a list of names and sums. The names were schools, and the sums were in neat black figures, one under another, down the page.
+
+He read them without speaking.
+
+Ysolde did not interrupt him. She sat with her hands flat on the desk and her grey eyes half shut, and she listened the way she listened to the king, which was carefully, and without any sign of what she thought.
+
+"The first school, four hundred and twelve," said Eden. "Others, two hundred and six, and one hundred and eighty. Lanternhouse, one hundred thousand, in the spring, from an account in the name of A. Kell." He turned the page. "The sum was paid on the sixth. It was entered in pencil, and then inked over. The pencil is still under the ink on the left margin."
+
+"Yes," said Ysolde. "I know. Go on."
+
+"Lanternhouse, forty thousand, last month, to the war party's relief office. The payee is marked *for the north wall*."
+
+"And?"
+
+"And the same sum was paid on the sixth, to the same office, in a different hand." Eden looked at the page. "It is written in a neat, round hand that leans to the left at the end of each word."
+
+Ysolde opened her eyes.
+
+She looked at him for a long time without saying anything. Then she reached across the desk, and turned the ledger round, so that she could see the page herself.
+
+"Let me see," she said quietly.
+
+Eden put his finger on the margin, beside the second sum. It was faint. Under the ink there was a second number, pressed into the paper, the shape of a figure three with its top bent down.
+
+"It is thirty-three thousand," said Eden. "Written through. Somebody wrote it and then wrote over it. Then they wrote forty over that."
+
+"Why would they do that?"
+
+"Because the first number was a mistake," said Eden. "Or because the second was not meant to be seen."
+
+* * *
+
+The second ledger was the Seal stores.
+
+It was thinner. It held the lists of food and fuel and iron sent to the Wall, season by season, with the names of the carts that carried them. Each cart had a number. Each number had a name beside it, in the margin, in the same round hand.
+
+Eden read the names.
+
+"Number four, Lanternhouse, to the south gate. Number six, Lanternhouse, to the lamp store in the lower city. Number nine, Lanternhouse, to the war party's warehouse on the old quay." He stopped. "The quay is by the bridge."
+
+Ysolde did not move.
+
+"The same warehouse," said Eden, "that the barge went to a month ago. Twenty-two crates. The seventh crate from the stern had a false bottom."
+
+"I know what the barge carried, Wren."
+
+"Yes." He turned the page. "Number nine was signed for by a clerk called Hale. The signature is the same as on the lamp store bill. Hale is dead. His name is on a Seal funeral list from last autumn."
+
+Ysolde said nothing for some time.
+
+Then she took out a pen and wrote a single line on a blank sheet of paper. She did it slowly, with her head bent, and her hand was perfectly steady. When she had finished, she folded the paper in half, and put it in the inside pocket of her coat.
+
+"You are reading my numbers," said Ysolde.
+
+"You asked me to."
+
+"I asked you to tell me what they say." She looked up. "I did not ask you to tell me what they are for."
+
+"I did not say what they are for."
+
+"No. You did not." She sighed, and leaned back in her chair. "That is the worst thing about you, Wren. You never say what a thing is for. You only let the numbers do it."
+
+* * *
+
+The third ledger was the peace party relief.
+
+It was not a school fund. It was a list of people. Each name had a sum beside it, and a small mark in the margin, a plain black cross. The relief fund was a charity for the families of men who had died at the front. Its office was in the lower city, and its treasurer was a grey-haired widow with a bad cough.
+
+Eden read down the list.
+
+Then he stopped.
+
+"Lanternhouse," he said. "Twice. Once in March. Once in April."
+
+"Go on."
+
+"Each time was twenty thousand. It was paid into the relief fund under a name I do not know." He looked up. "The name is Halberg."
+
+"Halberg," said Ysolde, without expression.
+
+The receipts were signed by the widow with the cough, one for each sum. Her letters were shaky and careful. Under every name she had written *thank you*, in ink that had not been pressed through by anybody. Eden read each line twice, and then he read them again, to be sure she had meant it.
+
+"Halberg's name is in the relief fund. He gave the money. Lanternhouse gave it to him, and he gave it back, to the widows, under his own name." Eden turned the page. "He does not want the peace party to end. He wants it to look as if it is paying for the war."
+
+Ysolde's mouth tightened slightly.
+
+"The war party wants a war budget," she said quietly. "The peace party wants peace. And a firm called Lanternhouse pays both of them, in the same month, and nobody has noticed, because the figures are in different ledgers under different labels." She tapped the spine of the green book with one finger. "Both sides want stone, Wren. Both sides want light in their lamps and money in their pockets. And Lanternhouse has been generous to both of them."
+
+"Lanternhouse," said Eden.
+
+"Yes. Lanternhouse." She looked at him very sharply. "You do not say the word *firm* often. You keep saying the name on the sign. Why?"
+
+"Because it is a name on a sign," said Eden. "The other word is only what they call themselves."
+
+Ysolde looked at him for a moment longer. Then she laughed, very softly, without any amusement at all.
+
+"Yes," she said. "I suppose it is."
+
+* * *
+
+That evening, Ysolde sent for him again.
+
+The office was dark, except for one small lamp on the desk. The three ledgers were gone. In their place there was a single thick grey folder, sealed with red wax and tied with black string.
+
+It was the office's own seal. Eden had seen it on the cards in Valerius's hand, and on the envelope at the contest, and on the back of the bellwire message that Lysette had shown him at the Committee door.
+
+"It came up from the office this afternoon," said Ysolde. She did not touch it. "It is an order. It has been signed by the state office and by Halberg, and by a man whose name I am not allowed to write down."
+
+"What does it order?"
+
+"A Vigil inspection," said Ysolde flatly. "Of the Lanternhouse warehouse on the old quay. By the bridge. On the first Saturday of April, after the lamps are lit and before the tide turns. Under the authority of the Vigil." She turned the folder round on the desk, so that the cover faced him. "They do not know who the Vigil is, Wren. They only know that the name is useful. So they have asked for it."
+
+Eden looked at the folder.
+
+He did not touch it. He read the cover upside down, in the lamplight, the way he had read the ledgers.
+
+*For the attention of the Thirteenth Vigil, by the hand of the Seal. Warehouse, old quay. Named agent: cadet E. Wren.*
+
+He read it twice.
+
+"Why my name?" he asked.
+
+Ysolde took a long breath, and let it out slowly.
+
+"Because somebody on the board has been reading the contest," she said. "And because somebody has been reading your reports. And because a clerk in a grey office was very pleased with himself on the day of the contest, when the card came back from the lamp-house. He said that Wren was the only cadet in the school who could find a false bottom in a crate without opening it." She folded her hands on the desk. "I told him that was an accident. He did not believe me."
+
+"Will I go?"
+
+"You will go," said Ysolde, "because the order has your name on it, and because if you do not go, somebody else will go in your place, and they will not count the crates. And because I am not going to be the one who tells the state office that the Vigil refused a warehouse." She looked at him over the lamp. "But you will go with Lysette. She has asked to see the stock. She has asked to see the bills of lading, and the cart numbers, and the pencil marks under the ink. She has said she will not let you walk in alone."
+
+"Did she say that?"
+
+"She said it to me at four o'clock, in this room, in exactly those words." Ysolde's mouth moved, very slightly, at the corner. "Then she asked me whether the king had ever been inside the warehouse. I said I did not know. She said she would find out."
+
+Eden picked up the folder.
+
+It was heavy. He turned it over once in his hands. The string was tied in a bow that did not match the seal.
+
+Behind him, Ysolde sat in the dark, with her hands folded. She did not say another word. The lamp on her desk burned on, low and yellow, and did not flicker once.
+
+He went out into the corridor. The lamps were lit along the walls, one by one, the way they were every night. He counted them as he walked. There were thirty-one, and one of them was flickering at the far end, where the stairs went down to the cellar.
+
+At the end of the corridor, by the window, Lysette was waiting. The rain had started on the glass behind her, thin and steady.
+
+She had her list under her arm. She did not say good evening. She only looked at the folder in his hands, and at his face, and then she held out her own hand, palm up, the way Ysolde had held out hers in the room at the top of the north tower, on the first morning of the term.
+
+"Give it to me," said Lysette quietly. "I will read the first page. You will read the rest."

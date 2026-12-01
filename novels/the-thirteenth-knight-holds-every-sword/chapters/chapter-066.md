@@ -1,25 +1,219 @@
-# Chapter 66: Two Judges' Hats
+# Chapter 66: The Lodge and the Hats
 
-The semifinal had to go on with the ordinary noise of a tournament. and nothing in the ring that could be traced to a prank, so. Seraphine spent the morning before it working on a swap that moved two. hats from one judge's head to another's without either judge seeing who had. moved them. She had been practising since the start of term, first with books on. a bench, then with a master's hat in the corridor, and twice with. a judge's hat during a bout that had been stopped for a loose. strap, and both times she had got away with it because a person. who saw a hat move looked at the head and not at the. hands that had done it. Felix said a swap that could move a hat could move a person,. and she said a swap that could move a person was a swap. a person should not tell a Committee officer about, and he wrote joke. one hundred and thirty on a card and gave it to her because. she had said the sentence first and he had only agreed with it,. which was how a joke got a owner without anybody arguing about who. had made it.
+The lodge was cold that morning.
 
-The plan for the day was simple and Seraphine said it out loud. to the three of them before the first bout because a trick said. before it was used was a trick that could be used without a. second explanation in the middle of a ring. She would stand near the judges' rail with a card in her hand. and a count written on it, and when the count reached a number. she had chosen she would swap the two hats, and the judges would. stop writing for four breaths because a man who found a hat on. the wrong head always checked the hat before the paper, and in those. four breaths Felix would call a turn to Rowan that the judges would. not mark as a turn, and Eden would be two steps from a. flag shadow that he had already measured with his eye. Felix said the plan had three parts and one owner and that was. too many owners for a plan, and Seraphine said a plan with one. owner was a plan nobody would remember when it mattered, and Rowan said. he only needed to know when to turn, and they all agreed on. that because it was the only part of the plan any of them. would have to use.
+The fire in the grate had been lit, but it had not caught properly. It sent out a thin grey smoke and little heat. Eden sat on a hard wooden chair in the middle of a bare room with a table in front of him and a window behind.
 
-The semifinal began with Valerius against a boy from the fifth year who. fought with a long reach and kept the chalk line between them, and. the crowd clapped because a prince with a clean style was a thing. people had paid to see. Valerius took two steps and stopped and waited, which was a thing he. had learned to do in the autumn and had used ever since, and. the other boy came onto the line and found the point waiting for. him and stopped too, and the two of them stood with their blades. up for four breaths while the crowd made the sound a crowd makes. when it is deciding whether to be patient, and then Valerius moved first. and the boy moved after him, and the bout went through four exchanges. without a touch because a prince who had been given a win he. had not earned in the quarterfinal was a prince who would not give. another one away.
+The man from the Seal sat on the other side of the table. He had his hands folded on a file. He was still smiling.
 
-Seraphine stood at the rail with her card in her hand and her. count going up by ones in the corner where she kept the jokes. nobody had claimed, and when Valerius made his third exchange she swapped the. two hats. The swap made no sound and it made no light, and the two. judges stopped writing and put their hands to their heads at the same. moment and looked at each other, and the crowd went quiet for four. breaths because a judge with a hat on the wrong head was a. thing a crowd had not paid to see, and Felix called one word. from the bench and Rowan turned a half step on the sand that. the judges did not write down because their pens were still in the. air, and Eden stepped into the flag shadow at the north end and. came out one step to the east with his hands in his coat. and his shoulders low, and the four breaths ended with the judges putting. their hats back where they had been and one of them writing a. line on his board that did not match the bout anyone had watched,. which was how a trick with two hats gave a bout to a. prince who had already won it once.
+"Thank you for coming, Cadet Wren," he said. "Would you like tea?"
 
-Valerius took the next exchange with a point at the other boy's collar. and the bell rang and the herald called the semifinal for him, and. the crowd clapped loudly because a win with a touch at the collar. was a win a crowd could see from the top row, and neither. judge said anything about the four breaths they had lost because a judge. who admitted he had lost four breaths in a semifinal was a judge. who would be asked why, and Valerius came off the line with his. blade lowered and his jaw set and no grin at all, which was. what a prince looked like when he had earned a win and had. not been allowed to see how he had earned it. Seraphine put the card in her pocket with her count on it and. said to Felix that the hats had been a small thing to move. for a large thing to happen, and Felix said a hat was a. small thing and a bout was a large thing and the two were. not the same in a form, and she said that was why she. had not written it down, and he wrote the number one hundred and. thirty-one on a card and gave it to her without a word, which. was how he paid a joke back when the joke had been useful.
+"No, thank you."
 
-The other semifinal went to the masked entry with a line of dashes. on the board and no house spoken, and the boy in the mask. was a thin person in a grey coat who kept his face turned. toward the judges and never toward the crowd, and he won with a. blade at the sleeve in three exchanges and went off the line before. the herald had finished calling the result, and Lysette wrote the hour and. the word dashes in her book and underlined both, because a bout won. in three exchanges by a person who would not turn his face toward. a crowd was a fact with a second fact standing beside it and. the second fact was the fee paid at the same desk as the. stone contract, which she had already written in another column and had not. yet joined to anything. Eden stood at the bench with his blade case across his knees and. watched the masked boy go through the gate without looking back, and he. did not write the word Wren in his head next to the word. dashes because a name joined to a line of dashes was a name. he would have to defend in a room where he had no seat,. and he kept the two things in separate places where they could wait. without needing him to do anything about them.
+"Good. The tea here is dreadful." He opened the file. "I am Garrow. I am not a policeman. I am a clerk with a long memory. Do you understand the difference?"
 
-Rowan crossed the yard with his spear at his side and asked whether the. hats had really been swapped by Seraphine, and Felix said they had, and. Rowan asked whether a judge could tell, and Felix said a judge had. not, and Rowan said that was a very good trick and he would. have liked to see it done, and Seraphine said that was why she. had done it where he could not see it, which was a true. thing and also the point of the trick, and Rowan took four steps. to work that out and then went to find Clara because there was. a girl who had been sitting at the rail with a cup in. her hand and he had been thinking about her since the morning in. a way he had not thought about her in the yard, and he. had decided that a person who had held a cup for him all. term was a person worth finding after a semifinal, which was a thing. he would not have said out loud to anyone but Felix and he. did not even say it to Felix, and Felix watched him go and. wrote nothing on his card because a joke about Rowan and Clara was. a joke that had become serious and serious jokes were the ones he. kept in his pocket with no number on them.
+"Yes," said Eden.
 
-A Compact man in a grey coat worked at the east lamp, turning a key inside the bracket after the last bout. The lamp kept its white light and he set a mark in a small book.
+"Good. Then we will be quite comfortable." Garrow turned a page. "On Wednesday, at ten past eleven in the morning, you were standing by the lamp post in the lower ring. Is that correct?"
 
-At the top of the gallery above the judges a man in a. grey coat with a long case across his back leaned on the rail. and watched the empty ring for four breaths after everyone had gone, and. he had a face that was ordinary in the way a face was. ordinary when a person had decided not to remember it, and he put. one hand on the rail and tapped it once with a gloved finger. and went up the stair without a sound, and a steward who came. to take the flags down asked him whether he had enjoyed the day. and the man said he had seen enough light, which was a thing. a man might say about a tournament and a thing a man might. say about a room he had been paid to look at from a. roof, and the steward did not ask him what he meant because a. steward who asked questions of a man with a long case was a. steward who would be answered, and the man went out into the street. with the case on his back and the light of the arena going. out behind him one lamp at a time. The plain change in the day was small and Eden kept it whole:. two hats had moved and won a semifinal for a prince who had. earned it, a masked boy would fight him in the final, and a. man with a long case had watched the empty ring and said he. had seen enough light, and nobody in the hall had thought to ask. him what light he meant.
+"Yes."
 
+"Why were you standing there?"
 
-The steward took the flags down one at a time and folded them over his arm in the order they had been hung, which was a thing a steward did because a flag folded in the wrong order took twice as long to hang the next day, and he went off toward the store with the flags over his arm and the last lamp going out above him, and the ring lay empty with the chalk line still drawn down the middle and the sawdust in small piles against the wall where the brooms had pushed it, and nothing in the ring said what four breaths of two wrong hats had done to a semifinal that the judges had written down in their own hands.
+"A boy had burned his hand."
 
+"And why did you go to him?"
 
-The hall went out in sections after the last lamp was turned and the students went down the stair in groups that kept their own noise, and Eden went with them, hands in his coat, scarf under his collar. He let the day end with two things sitting side by side and not joined. A pair of hats had moved a bout. A man with a long case had said he had seen enough light.
+"Because he was hurt."
+
+Garrow nodded, as if this were a perfectly reasonable answer. He wrote something down in a small black notebook.
+
+"Did you know the stone would crack?"
+
+"No."
+
+"Did you see the crack before it happened?"
+
+"I saw a grey line in the amber," said Eden. "I did not know what it was."
+
+"A grey line." Garrow's pencil paused. "Where?"
+
+"In the third stone from the left. Under the lamp."
+
+"And you looked at it for how long?"
+
+"Two breaths."
+
+Garrow smiled. He wrote down *two breaths*, and underlined it.
+
+"Two breaths is a long time for a cadet to look at a lamp," he said pleasantly. "Most people look at a lamp for half a breath, and then they look at their feet. Do you look at your feet, Cadet Wren?"
+
+"Sometimes."
+
+"Hm." Garrow leaned back in his chair. "Now. Lanternhouse has written to the Seal this morning. They are upset. They say the stone was sound when it left their showroom, and that somebody must have interfered with it in the lower ring. They have asked us to find out who." He tapped the file. "They also say you have been to their showroom. Last Saturday. And that you were given a sample."
+
+"Yes."
+
+"May I see it?"
+
+Eden took the sample stone out of his coat, and put it on the table.
+
+It was amber, warm from his pocket. It hummed, faintly, like a bee in a jar. Garrow did not touch it. He leaned forward and looked at it for a while, with his head on one side, the way a man looks at a fish in a shop window.
+
+"Ah," said Garrow softly. "Yes. It is the same."
+
+"The same as what?"
+
+"As the one in the lamp." He sat back. "You may keep it, Cadet. It is a gift from the firm. We do not want it back." He smiled again. "Please tell your friend, the vice-chair, that I was interested in her list."
+
+Eden picked up the stone and put it back in his coat.
+
+"She will be interested to hear that," he said.
+
+"Oh, I think she knows," said Garrow. "She has always been so clever with her pencil."
+
+* * *
+
+Two days later the semifinals were held in the senior ring.
+
+The stands were fuller than before. Word had spread through the school that the prince would fight, and that the boy who had lost to him by a finger's width would sit on the judges' bench for the rest of the day, as an honoured guest of the Committee. Nobody had asked the Committee about that. It had simply happened.
+
+Eden sat at the end of the bench, between Lysette and the wall.
+
+She did not look at him. She had her list open on her knee and her pencil moving in short, sharp lines. She had not spoken to him since Thursday. When he had come into the arena that morning, she had only moved one shoulder, a fraction, to make room.
+
+"You are not supposed to be here," she said, without looking up.
+
+"I was asked to sit with the bench."
+
+"By whom?"
+
+"The Committee."
+
+"The Committee," said Lysette, "is me." She turned a page. "Sit still, Wren. Your face is doing the thing again."
+
+On the far side of the judges' platform, Seraphine was standing with two of the judges.
+
+She was talking brightly. One judge was a tall old man with a white beard. The other was a thin woman with spectacles on a chain. They were both listening with polite, slightly bored expressions, and Seraphine was waving her hands about, and telling a story that seemed to involve a goose.
+
+Her red notebook was tucked under her arm. Her red ribbon was tied in a bow.
+
+"She is going to do something," said Felix, from the other end of the bench. He had come up quietly, and sat down beside Eden without a word. "I can see it in her ribbon. Her ribbon is very tight when she is planning."
+
+Felix gave Seraphine his scarf when the wind came up. She wore it, and she said nothing about it.
+
+"What is she going to do?"
+
+"Something stupid," said Felix happily. "I have been praying about it all morning."
+
+* * *
+
+The first semifinal was Brandmeier against Valerius.
+
+Brandmeier came out first. He was tall and smiling, with his clever face and his loud confident walk, and he had his sword on his shoulder as if he were going to a picnic. He bowed to the stands. The stands cheered, because Brandmeier was always popular, and he was always the one who laughed the loudest.
+
+Valerius came out second.
+
+He did not bow. He walked to the chalk line in the centre of the floor, and drew the pale greatsword across the wood, once, straight and clean. He did not draw any walls. He did not need to.
+
+"Begin," said the judge.
+
+Brandmeier came in with a jest on his lips, and his sword high, and he did not finish the jest.
+
+It took three calls.
+
+Valerius did not look at the stands. He did not look at Brandmeier's face. He moved with the cold, exact, unhurried precision of a man who had been trained since he was nine years old by a patient teacher with a book of rules. He blocked the first cut at the centre of the shield. He stepped inside the second, and let Brandmeier's sword run past his shoulder, and touched the sleeve with the flat of his blade.
+
+Half a point.
+
+The third call came fast. Valerius feinted high, then low, and when Brandmeier's guard dropped, the greatsword came round in a clean, fast arc and stopped a finger's width from the centre of his chest.
+
+"Touch," said the judge. "To the body. Point to Valerius. Bout to the prince."
+
+Brandmeier stood still. Then he laughed, weakly, and lowered his sword.
+
+"Well," he said, to nobody. "That was quick."
+
+The crowd applauded. It was polite applause, and somewhat surprised.
+
+Valerius did not look pleased. He looked at the point of his sword, and then at the crowd, and then he turned his head, just slightly, and looked across the arena at the end of the bench where Eden was sitting.
+
+Eden did not move.
+
+Valerius held his gaze for one breath. Then he turned away, toward the chalk line, and walked back off the floor.
+
+* * *
+
+Seraphine's bout was the last of the afternoon. She was not in the semifinal. She was in a practice bout, between two second-years, against a boy with a long wooden lance.
+
+It was not a serious bout. It was for the crowd.
+
+Seraphine walked on to the floor, in her red coat, and bowed to the judges, and then, with a great show of innocence, she lifted her hand to the north side of the bench, where the two judges sat with their backs to the wall.
+
+Her red coat shimmered.
+
+Then the tall old judge with the white beard was sitting in the thin woman's chair, with his spectacles on his nose and a confused look on his face. And the thin woman was sitting in his, with her spectacles pushed up on her forehead, and her face was turning very slowly pink.
+
+The crowd roared.
+
+"Oh!" said the old judge. "Oh, dear. This is most irregular."
+
+"Is it my turn?" asked the thin woman, in a voice that was clearly not her own.
+
+Seraphine laughed, delightedly, and pointed at the bell on the table. "Ring it! Ring it, Judge! Begin!"
+
+The thin woman picked up the brass bell, which had also been moved, and rang it, and the lance-boy stared at her in utter confusion.
+
+Seraphine was already gone from the floor.
+
+She had stepped into the shadow of the judges' bench, and out of it again, on the far side. There was a small dark ripple on the boards, and a soft sound, like cloth being shaken out. Then she was standing at the lance-boy's back, with a finger on his shoulder, and he turned round and said "What?" in a bewildered voice, and the whole arena began to laugh.
+
+"Touch," said the judge, who had recovered his seat. "To the shoulder. Point to Seraphine."
+
+"That was not fair," said the lance-boy, outraged.
+
+"I did not cheat," said Seraphine, quite truthfully. "I only moved the judges."
+
+She bowed to the stands. The stands cheered wildly. Seraphine was grinning, and she looked very pleased with herself, until she saw something on the judges' bench that made her face change.
+
+The thin woman had picked up the bell again. She was trying to put it down. But the bell would not leave her hand. Its brass rim had caught on her cuff, and was tugging at her sleeve, as if it had a mind of its own. She pulled, and it pulled back, and she gave a small, startled cry.
+
+Then the bell came free, all at once, and flew across the bench, and landed in the old judge's lap.
+
+It rang once, loudly.
+
+The judge went white.
+
+Seraphine stood still on the floor, in her red coat, and looked at the bell.
+
+Lysette did not look up from her list. But her pencil stopped.
+
+"It can move more than hats," said Felix, very softly, beside Eden. He sounded almost sorry for her. "She has just found out."
+
+* * *
+
+The sniper was seen at dusk.
+
+Eden saw him first, because he was looking for something else. He had gone out of the arena by the north gate, to walk back to the school through the cold, and he had stopped at the bottom of the chapel steps to look up at the roof.
+
+The chapel roof was steep and grey. A row of stone gargoyles stood along its ridge, black against the last of the light.
+
+One of them was not a gargoyle.
+
+It was a man, lying flat along the roof's edge, with his chin on a stone and his body in the shadow of a chimney. He was wearing a dark coat. Beside him, resting on the slates, was a long rifle, with a thin brass scope and a grey feather tied to the bolt.
+
+Eden knew the rifle. He had seen it once before, on the other side of a dark wall, in a tunnel under the south road.
+
+It was not **[Nera]**. Nera was in the armory, under lock and key. This rifle was older, and its barrel was blued, and it had no name he knew.
+
+The man on the roof turned his head.
+
+He looked down, across the chapel courtyard, at the north gate, and the people walking through it. His face was hidden in the shadow. But Eden could see the angle of his head, and the brim of a dark hat, and the way it was tilted, slightly, toward the bench where Valerius had sat that afternoon.
+
+Then he lifted one hand, and touched the brim of the hat.
+
+And he was gone.
+
+Eden stood at the bottom of the chapel steps, with the cold wind in his face, and he counted the gargoyles on the ridge. There were eleven.
+
+There had been twelve that morning.

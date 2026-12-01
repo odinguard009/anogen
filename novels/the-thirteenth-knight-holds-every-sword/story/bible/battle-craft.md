@@ -33,7 +33,7 @@ SUPERSEDED where it conflicts by story/bible/power-system.md (owner order 2026-1
 13. Doorstep chain through moving carriages (70)
 14. Leaking a false Thirteenth Vigil schedule to flush a mole (77)
 15. The Tallow Saint's Candle, a relic flame that never goes out: guaranteed edges in the dark (79)
-16. Lying flat at noon to shrink his shadow in a sniper duel; Hald's arrows enter one shadow and exit another (84)
+16. Lying flat at noon to shrink his shadow in a sniper duel; Hald's shots enter one shadow and exit another (84)
 17. The Glassmonger's Lens: seeing through walls along shadows (88)
 18. Hopping through parade banner shadows to empty bomb carts (98)
 19. The Wayfinder's Thread: never lost in a maze (101)
@@ -115,8 +115,16 @@ SUPERSEDED where it conflicts by story/bible/power-system.md (owner order 2026-1
 ## REVISION NOTE (2026-11-27)
 - Era: 1990s feel; invasion 500-600 years; scale 3x Earth; population 80% of Earth.
 - Battle system: FFXIV-inspired jobs + mana + per-job aura/gauge. See tech.md for armor/weapons per job. Job list uses proper unique names (Silent Assassin, Dragon Knight, etc.).
-- Spirit contracts: main knights bond with spirits/beasts; great spirit origin. See spirits.md.
-- Mother truth delayed to ~ch 425; romance confession delayed to ~ch 637.
-- 13 Knights + Tutor wear black armor; armor labels always written.
+- Spirit beasts: mechanical magical animals, called only when needed, never always present (spirits.md).
+- Mother truth delayed to ~ch 425; romance confessions at 450 (Lysette) and 500 (Eden, first kiss); engagement at 637.
+- The Void Knights (the Thirteen, Melchsee, the Tutor, the Ten Pillars and every Sleeping Legion soldier) wear black armor always, including in sleep and dreams. They are souls, not living people (void-knights.md). Armor labels are always written.
 - Power reconfigured: Year 5 = active knight level. See characters.md for job assignments.
 - Scale/population consistency required in all measurements.
+
+## Battle rules: spirit contracts and Forms
+
+**Look and aura in battle (owner order 2026-11-29).** Every armor, weapon, spirit beast, technique, ability and Unbind must look cool and carry AURA: a visible presence that others can see or feel. Aura is a faint light, a shimmer in the air, a hum, a cold pressure, a shadow that bends, a line of gold. Show the aura once at first use (1-2 plain sentences, what the eye sees and what the body feels) and keep a short sign of it every time after. Use simple English words: bright, dark, cold, gold line, flash, hum. Never cute, never clumsy. Eden's gear comes first: sharp, quiet, deadly, and beautiful in its black and gold. (owner check 2026-11-29)
+- **Spirit contract.** A bonded knight calls a mechanical spirit beast only when the scene needs it (spirits.md). It may come alone, with the armor, or in a combined form. It is never always present, and it never appears only in titan fights. Its uses are mount, armor layer, or transform (vehicle or weapon). No spirit has a human-shaped mode. The style of the fight belongs to the knight, and the spirit follows it. A spirit acts in clear, single actions (one hit, one block, one scout run); it tires and needs its bond's mana. It never wins a fight alone against a titan. Spirits are named in the chapter's battle card as "bond: [Spirit]" only when they take part. Canon spirits: spirits.md (Eden's black mechanical horse, Lysette's silver crane, and the rest listed there).
+- **Form (the bankai-like awakening).** The Form is power-system.md section 14: Unbind, the full state, with its trigger test, bells, limit broken for one to five minutes, and the hollow days after. In battle it appears only on its canon date. The card must show the test first (the conviction under real cost, then the middle name spoken aloud), the bells, the one idea (table in power-system.md), and the hollow cost after the fight. Label: **[Unbind: Form name]** at the moment the name is spoken.
+- **Seed and Warrant (earlier stages).** Before a Form, a battle may show only a Seed (a small body or object reaction, no name) or a Warrant (the limit slips for one heartbeat, no bells). Arc 1 gives Seeds and Warrants to the circle; Full Forms are not in arc 1.
+- **Armor and weapons in battle.** Armor applies in one beat (armor.md). Each user keeps their weapons in their own way (gear.md). Exa and Umra come from Eden's shadow; Inead from the Vault. Every battle card names the corak of the gear it uses, at least once per fight.

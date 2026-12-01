@@ -1,187 +1,207 @@
-# Chapter 9: A pile of paper
+# Chapter 9: The Debrief
 
-Form 13-B had nine boxes, and none of them had a box for a machine with a dead master's signature. Ysolde put the form on her desk and read it twice without moving her face.
+The palace was too big for one boy, and Eden had never once been comfortable in it.
 
-"You have written strange machine," she said.
+He went up the back stairs that day, at four in the afternoon, as he did every month. The stairs were narrow and stone, and they smelled of wax and old wool. A guard stood at the top. He had a grey beard and a dark blue coat, and he checked Eden's name against a list without looking at his face.
 
-"It is a strange machine."
+"The secretary is waiting," the guard said. "Second door on the left. Do not touch the lamps. The king has a cold."
 
-"It is a training construct with a cut limiter and a doubled core plate, and the core was packed with grey dust." Ysolde turned the paper so Eden could see box six. "Box six asks for the creature type."
+"I will not touch them," said Eden.
 
-"I wrote not technically a stolen face."
+"Good lad," said the guard, and let him go.
 
-"I can see that." She took a pen from the stand and drew one line through the sentence. "The clerk will send this back."
+* * *
 
-"Then I will write it again."
+Ysolde Lisle had a small office at the end of the corridor. It had one window, a desk, two chairs, and a filing cabinet with a broken drawer that she kept shut with a book. There was a cup of tea on the desk. It had gone cold, and she had not drunk it.
 
-"You will write it four times." Ysolde put the pen down. "That is how forms work. Somebody high up wants a pile of paper so they can say they looked."
+She did not stand up when Eden came in.
 
-Eden sat in the king's secretary's office with his coat on his knees. The office had a tall window, a desk of dark wood, and a safe behind a painting of a white stag. Rain tapped the glass in a steady rhythm, and a bellwire on the wall clicked every few minutes with news from somewhere else in the palace.
+"You are late," she said.
 
-Ysolde was thirty-eight with grey hair tied at the back and a way of saying things that made them sound final. She took the exchange call list from Eden's coat and read it, then put it beside the Form 13-B.
+"It is four o'clock."
 
-"Nine names, eight crossed out, one circled," she said. "You have circled Rowan Tallis twice."
+"It is four o'clock and two minutes. That is late." She picked up a grey folder and held it out without looking up. "Sign. Here. And here. And on the back, where it says *witness*, sign again, because you were the witness, and I do not want to be the witness of your witness."
 
-"It was circled when I found it."
+Eden took the pen. He read the first page before he signed it. He always read the first page.
 
-"Of course it was." She opened a drawer and took out a fresh form. "Write it again. Box six: unknown. Box seven: no witness. Box eight: report filed by Cadet Wren, who was not at the scene." She looked at him over the paper. "That last one is a lie. Write it anyway."
+It was a Form 13-B. It was the same form he had seen in the exchange office, with the same neat heading and the same thin lines. It was for a report on an incident involving a construct. The construct was named as *the drill construct, number nine, Undercroft*. The incident was described as *a training accident involving a non-standard component*.
 
-"Why?"
+Under the description, somebody had written in pencil: *not technically a Veil*.
 
-"Because the truth puts you in a room with twelve ministers, and you are still at school." Ysolde pushed the form across the desk. "I file the lies that keep people out of rooms."
+"Who wrote that?" Eden asked.
 
-Eden took the pen and wrote. He wrote slowly so the words stayed, and Ysolde watched the pen without comment, and the bellwire clicked twice while he worked.
+"I did," said Ysolde.
 
-"Box three," Ysolde said. "You left it empty."
+"It is not a Veil."
 
-"There was no time."
+"No. It is not a Veil." She took the folder back from him and tapped the pencil note with one finger. "It is a construct. Constructs are not Veil. Therefore they do not need Form 13-B for Veil. Therefore they need Form 13-B for constructs, which is a different form, and which I have not yet found, because somebody lost it in a cupboard in the spring." She sighed. "I am writing one. It will be very boring. You will sign it later."
 
-"There is always time for a time." She took the form back and wrote the hour in the box herself. "Eleven forty. I know because the wire clicked. If you leave a box empty, a clerk fills it with whatever he had for breakfast."
+"Yes," said Eden.
 
-"Does anyone read it?"
+"Say it plainly. It is not a joke."
 
-"Nobody reads it and everybody keeps it." Ysolde put the form in a pile and pushed the pile flat with her palm. "That is how a secret stays secret. Not by hiding. By burying it under paper." She pushed another paper across. "Box four."
+"I was not joking."
 
-Eden wrote the hour again. "Why do you keep the old ones?"
+"No," said Ysolde, looking at him for the first time. Her face was pale and clever and very tired. "I know you were not. That is what worries me."
 
-"Because people ask what happened and a pile is an answer." Ysolde took a second form and held it ready. "Write creature type again. Unknown."
+* * *
 
-"Unknown is not a creature."
+She opened a second folder. This one was thinner.
 
-"Unknown is the only creature the Crown Register will accept before lunch." She put the pen back in his hand. "Write it."
+"The exchange," she said. "The call list. Year Five families."
 
-The office had a third chair that nobody used, and a cloak stand with one wet coat on it, and a small clock that ran two minutes fast. Ysolde had arranged the room so a visitor had to cross the whole carpet to reach her desk, and Eden had crossed it once and noted that the carpet was worn in a line from the door, which meant many people had crossed it before him. The bellwire clicked again while he counted the nails in the floorboards, and Ysolde did not look up, and the wet coat on the stand dripped once onto the stone.
+"It was a list of names," said Eden. "Every name was from the school. Somebody called them in their mothers' voices."
 
-The king came in while he was on box nine He was forty-nine and wore a plain coat with no medal on it, and he had a tired face that Eden had seen in mirrors in the north house and chosen not to think about. He went to the window and looked out at the rain.
-
-"Is the boy eating?" he asked Ysolde.
-
-Eden kept writing.
-
-"You are asking about him while he is in the room," Ysolde said.
-
-"I know." The king turned. "Eden. Are you eating?"
+"Somebody did." Ysolde did not look at the page. "Rowan Tallis. Your report says the name was circled in red."
 
 "Yes."
 
-"Lunch?"
+"Why?"
 
-"Technically."
+"I do not know."
 
-Ysolde's mouth moved once, and she looked at the ceiling. The king smiled a little, and the smile did not stay. "Your mother used to say the same thing when she was allowed one word."
+"You did not ask anyone," said Ysolde. It was not a question.
 
-Eden finished box nine and put the pen down. He had not said his mother's name, and the king had, and the rain kept tapping the glass and the bellwire clicked twice while nobody spoke.
+"No," said Eden. "I did not want anyone to know I had seen it."
 
-Ysolde took the form and put it in a stack. "The exchange report will go to the Justiciar Seal."
+She put the folder down. "Eden. This is the first time in three months that you have said that to me, and I am choosing to take it as a good sign. Go on."
 
-"Will they ask about the grey dust?"
+"There is nothing else," said Eden. "The Veil copied a night supervisor. The night supervisor was not in the building. The list was on the desk. The name was circled. That is all."
 
-"They will ask about box six and I will send them the same answer." Ysolde pressed the stack flat again. "By the fourth form they will be angry, and by the fifth they will file it." She looked at Eden. "Anger is cheaper than a meeting."
+"That is not all," said Ysolde quietly. "The name is a boy you sit next to at lunch. He is loud and he is honest and he cannot keep a secret for an hour. Somebody circled his name because they wanted to know what he was going to do."
 
-"Is that a rule?"
+"He does not know what he is going to do," said Eden. "He is hungry."
 
-"It is the only rule this office has." Ysolde took another form from the drawer and put it on the pile. "Write the date again. They like the date."
+Ysolde laughed. It was a short, dry sound. It surprised her as much as it surprised him.
 
-Eden wrote the date. The pen made a small sound on the paper, and he counted three clicks of the bellwire before he finished the line.
+"Yes," she said. "I suppose that is true of most boys."
 
-"Why do you work here?" he asked.
+* * *
 
-"Because someone has to keep the piles in order." Ysolde put a clip on the stack. "And because I knew your mother." She said it and went on working, and she did not say anything else about it, and Eden did not ask.
+"And Halvard Strent," she said.
 
-"Lysette will be on the task force," the king said.
+Eden had been waiting for that. He had not decided what he would say.
 
-"She is already on it." Ysolde shut the drawer. "She wrote me three requests this week. I denied two."
+"The vice-headmaster was in the old rooms that night," said Ysolde. "He was grading papers in the east tower. A student named Corran was caught in the workshop with three jars of grey dust. The Committee has the jars. The Committee has the student. The Committee has a delivery note signed by a drill master who is eleven months dead." She tapped the desk. "And the vice-headmaster has told the Committee that he saw a lamp go out, though there was no lamp."
 
-"Why deny them?"
+"That is what he said."
 
-"Because the third was correct." Ysolde moved a stack of papers two inches to the left. "She wants the workshop requisition and the exchange call list in the same file. I gave her the requisition."
+"Yes. And what did you see?"
 
-The king looked at Eden. "Will she find it?"
+Eden thought about the moonlight. The silver beam across the benches. The thin man in the long black coat, with no lamp in his hand.
 
-"Yes," Eden said.
+"Nothing to report," he said.
 
-"Then why give it to her?"
+Ysolde did not move. Her eyes stayed on his face for a long time.
 
-"Because she will find it anyway."
+"Nothing to report," she repeated.
 
-The king laughed once, quietly, and sat on the edge of the desk. "That is the most honest answer I have had from this family in ten years." He looked at the window again. "The Concord meets next month. Verandel will be asked why its schools hide strange machines."
+"He was kind," said Eden. "He said the school was a family. He said the lamps gave him a headache."
 
-"We will say it was a drill," Ysolde said.
+"Do they?"
 
-"There will be a question about grey dust."
+"I do not know."
 
-"Then we will say the stores are old."
+"You do not know," said Ysolde. "You are a very precise young man, Eden. You have written me forty pages about one shadow in a switchroom. You have one sentence about the vice-headmaster."
 
-The king rubbed one hand over his face and stopped. "Your father would have had a better lie."
+"He did not do anything wrong that I saw."
 
-"My father is in Silverfell."
+"Nothing and not doing anything wrong are different," said Ysolde. She looked down at her cold tea and pushed it an inch away. "Write it down. Tomorrow. One page. Everything he said, in order. I do not care if it sounds foolish."
 
-"He is." The king stood and went back to the window. "Tell him I said the lie needs work."
+"Yes," said Eden.
 
-Eden did not say that he would. He looked at the painting of the white stag behind the safe, and he counted four thin antler lines on the painted chest, and he put that fact with the others he did not say.
+"Say it plainly, then."
 
-The king asked about the weather, and Ysolde said it was raining, and he said he had noticed. Eden counted four beats of rain on the glass between each sentence, and he wondered why the king had come into a room to look out of a window and ask about a boy's lunch, and he put the wonder away because it was not a fact.
+* * *
 
-"The school sends a list of absences each week," Ysolde said. "Eden Wren is on it with sixty-one marks."
+The walk to the king's study went up three flights and past a long window. Through it Eden could see the roofs of the old city, grey and close together, and beyond them the line of the Wall, low under the clouds. Smoke rose from a few chimneys. A bell rang somewhere far off, then stopped.
 
-"Sixty-one," the king said. "That is a lot of mornings."
+On the landing a footman was polishing a brass rail. He did not look up. He moved his cloth along the rail in long, even strokes, and he hummed under his breath. It was not the lullaby. It was a march, cheerful and out of tune. Eden walked past him and noted the tune, and the cloth, and the way the footman's hands never stopped.
 
-"He sleeps on a roof."
+The king's study was on the next floor, behind a plain oak door.
 
-"A roof is not a classroom."
+It was not a grand room. There was a fire in a small grate. There were books stacked on every chair, and a painting of a horse above the mantel. A large chair by the fire had a blanket over its back and a pair of worn slippers beside it.
 
-"No," Ysolde said. "But he is on the Ladder at eight." She turned a page in her own book. "I have stopped asking why."
+King Theodric IV sat in the chair with his feet on a stool. He was in his late forties, and he looked older than that. His hair was grey at the sides, and his eyes were kind and anxious, like a man who had been asked to carry something heavy and was afraid he would drop it.
 
-The king looked at Eden. "Have you stopped?"
+Beside his chair, on a small table, stood a long silver sword, **[Tamu]**, in a plain scabbard. Its hilt was worn smooth with use, and a faint cold light ran along the edge of the scabbard, like a thin line of frost.
 
-"Yes," Eden said, and that was a lie, and Ysolde wrote something in her book that he did not try to read.
+"Eden," the king said, and smiled. "Come in, come in. Do not mind the mess. Ysolde does not let me tidy."
 
-Ysolde reached behind the painting and took out an old envelope. The wax seal was broken once and pressed again, and the paper had gone yellow at the edges. She held it for one second and put it back in the safe without opening it.
+"Sire."
 
-"Orders you haven't earned," she said, and turned the key.
+"Oh, do not be formal. Sit. Take the big chair." The king waved at a stack of books. "No, take the other one. The big one is mine."
 
-The king did not look at the safe. "Some orders are earned by waiting."
+Eden took the other one.
 
-"Some are earned by dying." Ysolde shut the safe and the painting went back over it. "We have enough of those."
+The king studied him over the top of a cup of tea. He had a small, pleasant face, and he looked tired.
 
-A bellwire clicked three times, and Ysolde went to the wall and took a slip of paper from a slot. She read it and held it out to Eden.
+"Are you eating?" the king asked.
 
-"New target," she said. "An Ember cell in the lower city, working out of a dye-house. They are moving unstable mana stones and grafted men."
+"Yes."
 
-Eden read the slip. It had one address and one sentence: watch the boy with the light.
+"Are you sure? You look thin."
 
-"Which boy?" he asked.
+"I eat bread."
 
-Ysolde and the king looked at each other, and the look lasted one beat too long. "Rowan Tallis," Ysolde said. "He has been asking questions about his family."
+"Bread is not a meal, my boy." The king shook his head sadly. "Ysolde, is he eating?"
 
-Eden folded the slip. "I can watch him."
+"He eats bread," said Ysolde, from the doorway. She had come in quietly and was leaning against the frame with her folders under one arm.
 
-"You will watch the circle," Ysolde said. "Not the boy alone. There is a difference and I will write both down."
+"It is different," said the king.
 
-"Who chose the words?"
+"No, Your Majesty," said Ysolde. "That is what I have been telling him for three months."
 
-"I did." Ysolde put the second slip on the desk. "The first copy said watch the light. The king changed it."
+The king sighed. He set down his cup. He looked at Eden with a long, worried face.
 
-Eden looked at the king, who was still looking out of the window. "Why?"
+"I have dreams about the Wall," he said. "I hope you know that. I see the grey coming up over the stones, and I see boys standing on the parapet with no one to tell them when to stop. And then I see you. On a roof."
 
-"You would have known it was about you." Ysolde touched the slip with one finger. "He wanted you to know."
+"I like roofs," said Eden.
 
-The king turned from the window. "I wanted you to know that somebody is watching him, and that I know somebody is watching him." He put his hands behind his back. "That is all."
+"Yes," said the king softly. "I know you do."
 
-"It is not all," Ysolde said.
+He sneezed then, a small embarrassed sneeze, and reached for a handkerchief. He found one in his sleeve. It was white, with a blue border, and it was not as clean as he wanted it to be.
 
-"No." The king said it quietly. "It is what I can say."
+"Ysolde," he said, through the cloth. "Is there a list of who is sick this week?"
 
-"You will not be alone." Ysolde took a second slip from the drawer. "Lysette filed a request to shadow you off campus on Committee business. I approved it."
+"There is always a list, Your Majesty," said Ysolde from the doorway. "You are on the top of it."
 
-"No."
+"Good," said the king, pleased. "Then I shall be the first to get better."
 
-"Yes." Ysolde sat down and folded her hands. "You will take her with you or you will take nobody, and if you take nobody I will know why."
+His eyes went to the silver sword on the table, and stayed there a moment too long. He did not touch it. He only looked, the way a man looks at a letter he has been meaning to answer for years.
 
-The king looked out at the rain. "Let her come. She is good at finding things."
+* * *
 
-Eden put the folded slip in his coat. He had been about to say that Lysette would see too much, and he stopped himself, because that was exactly the reason Ysolde had written the second slip. "I will take her."
+When Eden stood to go, Ysolde was waiting for him in the corridor.
 
-"Good." Ysolde picked up the next form. "Now write box six again. Unknown."
+She did not say anything at first. She only walked beside him down the long stone hall, her heels clicking on the floor. At the top of the back stairs, where the guard stood, she stopped and turned.
 
-Eden wrote it. The ink went down slowly, and the word looked smaller each time he wrote it, and he counted four forms in the stack before he left the office. The king was still at the window, and the white stag on the painting watched the room with its painted eyes, and the bellwire clicked once more after Eden shut the door, and the office went on filing the same answer into the same box, four times, until someone in a higher room decided that five was enough and sent the pile back down with a new stamp on the top sheet and a note in the margin that said answer unchanged, which was the fourth time they had written it and the fifth would come tomorrow.
+She took a folded envelope from inside her folder. It was old and thick, and the paper had gone soft at the edges, like cloth that has been washed too many times. The seal was dark red wax with no crest on it.
+
+She held it out to him, and she did not let go right away.
+
+"These are orders," she said quietly. "They are sealed. They are for you, and nobody else, and they are not to be opened until I say so."
+
+"What do they say?"
+
+"That you have not earned them yet," said Ysolde.
+
+Eden looked at the envelope. Then he took it, and his fingers closed around it. It was heavier than paper should be.
+
+"Why now?"
+
+"Because the boy with the light is in the old rooms," she said. "And because the Ember cells in the lower city have a new target, and I want you to understand what it is before you go there." She lowered her voice. "They have been asking about the school. They have been asking about one name in particular, and it is not yours."
+
+"Whose name?"
+
+"Watch the boy with the light," said Ysolde. Then she turned on her heel and went back down the corridor toward her office, and she did not look round.
+
+The guard at the top of the stairs watched her go. He did not look at Eden at all.
+
+He had not asked what was inside, and he would not ask until Ysolde said he could. It was the only rule he had ever been given that he liked.
+
+Eden put the envelope in his coat, against his chest, where the note from the exchange already was. He could feel the two papers together, one on top of the other, like a pair of stones in a pocket.
+
+Behind him, far below in the old city, a bell began to ring.
+
+He did not count it. He only listened.

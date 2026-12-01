@@ -1,16 +1,12 @@
-# State (as of end of ch 12, Tue 17 Nov PR 112)
+# State (after ch 121, holiday week, Eden POV)
 
-## Eden Wren (18)
-- Felix gave his middle name Perrin, ordered by his father to befriend Eden and find out what he was; stayed by choice. Eden said his own middle name is a promise to the dead and cannot be spoken. Offered bread instead; both took it as a name.
-- Felix says Perrin is a door Eden may use. Eden said he would tell Felix if he is being used when he knows.
-- Seen: fresh notch on hay-store padlock hasp; Lysette wrote it down twice-underlined.
-
-## Lysette Hollen (18)
-- Brought two lunches. Wrote that Felix's middle name was Perrin and that a meal without a time is a story. Said Eden's "for now" was the first thing that sounded like a promise. Left the bench without looking back.
-
-## Others
-- Seraphine: took Felix's joke card, then gave it back; joke forty-four; told Eden Lysette is in love with him.
-- Felix: two squares on the card, third line "watched"; his father writes once a month and asks if Eden eats.
+## Now
+- The exhibition draw is on the school board: "a draw, honourably contested." The judges: Okoru and the headmaster. The Crown observed from the gallery.
+- Valerius knows it was not luck. He asked for the truth. Eden gave him the one answer that is his: giving ground does not explain where a man stands. Valerius said "Keep it."
+- The Inquisitor writes to the crown: the old hall's doors will be sealed at the next sitting in January; every cadet at every door will be asked his name, number and birthplace in front of the whole room.
+- Lysette wrote the hour of the draw and underlined "Careful." She turned the list face down.
+- Clara is making a new round oak shield for Eden. Clara does not know where Eden was born.
+- Okoru: refusal is a true thing; the answer that is Eden's own is the one to give.
 
 ## Next
-- Ch 13: Thu 19 Nov. Vigil job at the Long Stair lamp-house; Veil wearing lamplighter; Lysette's [Witness] replays a black gap; pale square on her desk wall.
+- Ch 122 (outline: the year's end at Silverfell; Duke's comedy hides a veteran guard who knew Eden's nights; Felix asks which one is the act; a bell rings when the Duke laughs). Check the outline line first, re-date to the holiday week.

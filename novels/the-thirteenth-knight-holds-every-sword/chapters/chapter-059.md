@@ -1,20 +1,211 @@
 # Chapter 59: The False Bottom
 
-The barge had to be looked at before it left the wharf, so. Eden went down to the river with Vesk in the evening when the. dockers had gone to their supper and the cranes stood still above the. wet boards. He counted what he could see from the end of the wharf. One barge tied with two ropes. Twelve crates under a canvas. A lantern at the stern that burned with a common yellow light and. gave no hard line anywhere on the deck. Two crates at the far end sat higher than the others, and the. canvas over them had a fold that had been tied down in a. hurry, and a thin grey line ran along the fold and stopped where. the rope bit into it, and the line was the same mark he. had seen on a stone in a showroom and a stone in a. cellar and a stone in a lamp-house ledger column with no heading. Vesk sniffed the air above the barge from the shadow of a coil. of rope and said the sweet-under-cold smell was there but thin, and that. a smell which was thin on a barge was a smell that had. been packed inside something, and Eden kept the sentence because it had two. parts and both were plain.
+The barge stayed at the river wharf for four days.
 
-Eden went onto the barge at the second bell with his hands in. his coat and his shoulders low, and he walked the deck in four. lengths because a person who walked a deck once saw what they wanted. and a person who walked it four times saw what was there. The first length took him past the twelve crates and he counted them. again and got twelve. The second length took him past the stern lantern where the yellow light. made a clean round place on the boards and everything outside that place. was dark, and he noted the round place because a door needed an. edge and the lantern gave one where the light stopped. The third length took him to the two crates at the far end. where the canvas fold had been tied, and he put one hand on. the fold and felt the grey line under the cloth move when he. pressed it, which a mark on a stone should not do. The fourth length took him back to the ropes, and he stood there. for four breaths with the river moving under his boots and the dark. water on his left, and he did not untie anything because a barge. watched by nobody on a quiet evening was a barge that someone would. come back to before morning, and a person who untied a rope on. a barge that was being watched was a person who had told the. watcher that the barge had been looked at.
+It did not unload. Nobody came to take the crates off it. The men at the bow sat on the rail in the cold and smoked, and the man at the stern kept his hands in his pockets and watched the water. At night a single lamp burned on the deck, low and yellow, and then it went out.
 
-Felix came down the wharf with his bow case on his back and. his card in his hand and stopped under the crane at the word. he had been given, which was one word and the word was listen. He shut his eyes and put one hand on a crate and kept. his whole head still, and his Trail found the path through the boards. and the rope and the water below, and he said one sentence after. four breaths. There is a space under the sixth crate. It is not a crate space. Eden asked how big the space was, and Felix opened his eyes and. held his hands apart about the width of a loaf and said that. was the sound of it, which was a way of measuring a thing. he could not see and a plain way to say it. He put a square on his card and wrote the number six under. it and gave the card to Eden, and he did not say what. the space was for because a person who said what a thing was. for before they had seen it was a person who would be wrong. in front of a witness, and Felix had learned to be right in. front of witnesses by keeping his mouth shut until the thing had shown. itself.
+Eden watched it from the warehouse roofs across the river. He had a blanket over his shoulders and the grey socks on his feet. He did not sleep much.
 
-A docker came back early from his supper with a sack over his. shoulder and stopped on the plank when he saw the two of them. on the deck. He was a thick man with a grey coat and a badge that. had been turned inward so the brass did not show, and he asked. what they were doing on a barge that belonged to the Compact, and. Eden said they were looking at the ropes because a rope had come. loose, and the docker looked at the ropes and said none had come. loose, and Eden said that was good, and the docker stood for four. breaths with the sack on his shoulder and then came onto the deck. to check the ropes himself, which was how a man showed that he. did not believe an answer without saying the word for it. When he bent at the stern lantern his sleeve went back from his. forearm and the lamplight showed a seam in the skin where it joined. the hand, a thin dark line that moved when he moved his fingers,. and the line was the same shape as the grey line in the. stone and the same shape as the mark Okoru had described in a. man who had been promised something, and Eden looked at it for one. breath and then at the boards beside the docker's boot, and he did. not say what he had seen because a docker with a seam in. his arm was a fact that needed a second fact before it could. be used in front of a witness, and he had already seen the. second fact under the sixth crate and did not want to spend both. of them in one sentence on a wharf.
+That night, Vesk came up the iron ladder behind him.
 
-The docker straightened and pulled his sleeve down and asked again what they. wanted, and Eden said a rope had come loose and now it had. not, and that they were going, and Felix put his bow case over. his shoulder and stepped toward the plank, and the docker stepped aside because. two students from the school on a barge at night were a thing. a docker could report without touching, and he went to the stern with. his sack and his inward badge and sat down facing the water. Eden and Felix went off the plank and along the wharf with the. crane between them and the barge behind them, and Felix said the docker's. arm had a line in it and that he had seen it too,. and Eden said yes, and Felix said the line had moved, and Eden. said yes again, and Felix wrote one word on his card and put. it away without showing it, which was how the two of them agreed. on a fact without putting a name on it that either of them. would have to explain later. They walked the long way back through the lower street where the lamps. were old and yellow and gave no edges at all, and neither of. them said the word seam out loud until they had passed the last. wharf gate.
+Eden did not turn round. He had heard the faint creak of the black armor on the rungs, and the soft scrape of a helm against the brick.
 
-Vesk was at the school gate when they came back with his grey. coat gone into the shadow of the wall and his lamp-yellow eyes gone. brown. He said the Hush did not care which road a thing came by. and that a barge with twelve crates and a false bottom under the. sixth was a road with a hidden length, and Eden asked whether the. docker with the seam had been promised something, and Vesk said a person. with a seam had been paid in advance and would collect when the. thing inside them was needed, and he said the promise was the cheapest. coin a Crowns house had because a man who had been promised a. second life would carry a crate through a fire without asking what was. in it. Eden asked how many men on the wharf had seams, and Vesk said. he had smelled three and seen one and that the other two would. be in the morning shift, and he went back into the shadow with. his hands in his pockets before Eden could ask him how he had. counted them, which was how a Pillar gave a number and left the. counting to the person who had asked for it.
+"The barge is not empty," said Vesk.
 
-Lysette was at the end of the corridor with a sheet in her. hand when Eden came in from the gate with the river cold on. his boots. She said the Lists had published the entry list that afternoon and that. there were four names from the school in the senior round and one. name in the junior round that did not belong to any house, and. she held out the sheet so that he could read it. The name was Wren and there was a mark beside it that meant. masked, and the entry had been paid in coin at the desk an. hour before the list was printed. Eden read the line twice and then gave the sheet back without saying. anything, and Lysette said she had written the hour and the word masked. in her book and that the form had a box for a name. and a box for a fee and no box for a question about. who had paid it, and she put the sheet in her book and. shut it. She asked him whether he had entered the Lists, and he said no,. and she said that was what she had expected and that the person. who had entered him had known he would say no, which was a. sentence with two parts and both were true, and neither of them said. the name of the person who might have done it because there was. no name yet that would fit into the gap.
+"I know. I counted."
 
-At the evening bell the headmaster read out the notice about the arena. lamps being fitted the next week and said the Compact had sent a. man to check the fitting, and a master at the back asked whether. the stones had been tested at the works, and the headmaster said the. Compact had sealed every crate and that the seal was the test, which. was the same answer Okoru had called a mark on a thing nobody. had looked at. Eden sat at the back with his hands in his coat and his. boots dry under the bench and the card with the number six in. his pocket beside the card with one more on it and the letter. with a gap in it and the stub of a pencil, and he. did not add the numbers up because a sum would have made the numbers look settled, and the barge still lay under its two ropes at the wharf with nobody having untied them. The plain change in the night was small and he kept it whole:. a false bottom had been heard under the sixth crate, a docker's arm. had a line that moved, and a name he had not given had. been entered in the Lists and paid for in coin by somebody who. knew he would deny it.
+"Twenty-two."
 
+"Yes."
 
-Eden lay down with his boots on the floor and the socks from Silverfell folded at the foot of the bed and the letter with the gap in it under his coat. He counted the lengths of the barge in his head and got four, and he counted the crates and got twelve, and he counted the sixth crate twice because that was the one with a space under it that had the width of a loaf, and the three counts sat in a row that did not add up to anything he could tell a master, a clerk, or a girl with a book who had already written the word masked under an hour and underlined it once. The river went on moving outside the school and the wharf went on holding the barge with its two ropes, and the docker with the inward badge sat facing the water with a sleeve pulled down over a line that moved when he bent his fingers, and Eden stopped counting when the evening bell had finished and went to sleep with the card in his pocket and the number six still on it.
+"Good." The helm turned, very slowly, toward the wharf. "The wind is from the south tonight. It brings the river to us, and the river brings the Hush. I can smell it from here. Cold iron and wet ash."
+
+"Is it on the barge?"
+
+"It is under the barge," said Vesk. "Walk with me. I will show you where it sleeps."
+
+* * *
+
+They went down the back stairs of the warehouse, and along a narrow lane of wet stone between two blank walls. The lane came out on the river road, under a row of iron lamps. The lamps were lit. Their light was white and hard, and it made a bright, clean circle on the cobbles.
+
+A docker sat on a bollard at the edge of the circle, with a pipe in his mouth and a rope coil at his feet.
+
+He was big and slow, with a broad face and bare forearms. He wore a leather apron, black with tar. His sleeves were rolled up, and when he moved his hand to knock out his pipe, the light caught his wrist.
+
+There was a seam there.
+
+It was thin and grey, and it ran from the edge of his palm up under the sleeve, straight as a ruler. It was not a scar. It was not a burn. It was a line that had been sewn, very neatly, and then left to heal over the stitches.
+
+The docker did not notice Eden in the shadows. He picked at the grey seam with two fingers, idly, the way a man picks at a splinter.
+
+Eden looked at Vesk.
+
+"He is not a Veil," said Vesk quietly. "He is a man with a graft. Some of the dockers have them. They pay for the stone, and the stone pays them back in strength for the heavy work. It is cheap. It is also very slow to kill."
+
+"Is it the same grey?"
+
+"It is the same grey."
+
+The docker finished with his pipe. He stood up, stretched his back, and walked away toward the barge with the rope over one shoulder, whistling a tune that went up and never came down.
+
+Eden did not move until the sound had gone.
+
+"The stone is in the men," he said. "Not only in the crates."
+
+"Yes," said Vesk. "That is what Lanternhouse does. It buys the hands first. Then it buys the rest."
+
+* * *
+
+Felix came along the river road an hour later, with his hood up and his face in shadow.
+
+Felix made Seraphine laugh with one silly line over the tea. She tried not to, and failed.
+
+He had been sent for by Lysette. She had given him a short note, folded twice, and Eden had seen him read it in the library with a face of great seriousness and then put it inside his shirt. He did not explain what it said. He only stood at the edge of the lamp light and looked at the barge for a long time.
+
+"Twenty-two crates," said Felix.
+
+"Yes."
+
+"One of them is lying."
+
+Eden turned his head.
+
+Felix was not looking at Eden. He was looking at the wharf, where the rope had been drawn tight across the deck. His silver eyes were narrow and calm. He had taken off his gloves, and his bare hand was flat against the cold stone of the quay wall.
+
+"Felix," said Eden.
+
+"Be quiet. I am listening."
+
+He closed his eyes.
+
+Eden watched his face change. It went smooth and still, as it had in the tunnel under the south road. His breathing slowed until Eden could not see it at all.
+
+"**[Trail]**," whispered Felix.
+
+A thin pale line came out of his palm, very faint, like frost on a window. It ran along the quay wall, and down the stone steps to the water, and across the wet boards of the barge's gangplank. Eden could see it only because he knew where to look.
+
+It went along the deck, between the rows of crates, past the stern, and down.
+
+It stopped.
+
+It did not stop at the end of the deck. It went under the planks. It went down through the wood and into the dark, where the hull sat in the river, and there it turned sharply and ran along a hollow space that should not have been there.
+
+"There," said Felix softly. "The seventh crate from the stern. The bottom is false. There is a space underneath, the length of my arm. Something is walking in it."
+
+"What is walking?"
+
+"I do not know," said Felix. "It is not heavy. It is careful. It stops when I listen and goes on when I stop." He opened his eyes. His face was pale, and sweat stood on his lip. "It has been there all week. It is listening too."
+
+The pale line faded out of the air, very slowly, and was gone.
+
+Felix put his gloves back on, one finger at a time. His hands were not quite steady.
+
+"I did not like that," he said. "It listened back."
+
+"What is it for?" asked Eden.
+
+"I do not know that either," said Felix. "Something that wants to know what is in the crates. And who is counting."
+
+* * *
+
+Mirelle was standing on the stone steps above the wharf, when Eden came up them.
+
+He had not heard her come. She was simply there, in the dark at the top of the steps, with her blade sheathed on her back and her hands folded inside her sleeves. Her hood was up. Her face was in shadow, and it was turned toward the barge.
+
+She did not look at him.
+
+"It smells," said Mirelle.
+
+Eden stopped on the step below her.
+
+"The Hush," said Mirelle. "The cold iron. The wet ash. It is in the wood of the barge, and it is under the wharf, and it is in the air over the river." She breathed in very slowly, through her nose. "It is like the cistern. The bottom of the water, before the Choir wakes."
+
+"Can you smell the Choir?"
+
+"No," said Mirelle. "I can only smell what it leaves."
+
+"Do you know what the thing in the crate is?" asked Eden.
+
+"No," said Mirelle. "I only know that it is hungry."
+
+She turned her head then, and looked at him for a single breath. Her eyes were pale and cool in the lamp light, the way they had been on the Wall, on the morning of the first Husk.
+
+"Did you hear Felix's thread?" she asked.
+
+"Yes."
+
+"Good," said Mirelle. "Then you know there is a thing in the crate."
+
+She turned away and went down the steps toward the water, and she did not say anything else. Eden watched her walk along the edge of the quay, quiet and sure, until the dark took her.
+
+He did not follow.
+
+He noticed that she had not said anything about her blade. He had not asked. He had been waiting, for a month, for her to say one word about the blade she had carried on the Wall.
+
+She had not.
+
+* * *
+
+The next morning, Eden counted the crates again, from the warehouse roof, with the sun coming up behind the wharf.
+
+He counted them by their shape, and their rope, and the tarp over each row. He counted the brass plates on their sides. He counted the wheels of the cart that came down from the Lanternhouse warehouses and backed up to the barge's gangplank, with two clerks walking beside it.
+
+The cart had four wheels. Each one had a brass plate on its rim.
+
+The clerks walked to the front of the cart and looked at the crates. Then they looked at each other. Then the first clerk, the thinner one, took out a small notebook and wrote something in it, and the second clerk nodded.
+
+Eden wrote the time in the margin of his own notebook.
+
+*Morning. 07:40. Cart from Lanternhouse. Four wheels, four plates. Two clerks. The thin one writes. The other one nods.*
+
+He drew a small line under the word *writes*.
+
+Then he drew the route. He did it carefully, from the wharf to the bridge, and from the bridge to the old gas works, and from the gas works to the market street. It was the same route as the cart from the school back road. He had walked it in his mind every night for a week.
+
+At the end of the line, he drew a small square. It was the Lanternhouse showroom, with its ninety-six stones.
+
+Eden looked at the square for some time.
+
+Then he drew a second line, from the wharf directly north, along the river wall, to the bottom of the school hill. It was not a road. It was a line of old drains and cellars, and it ran straight under the back gardens of the Year Five dormitory.
+
+He did not know whether it was there. He would have to find out.
+
+* * *
+
+The notice board in the school hall was covered in blue and gold.
+
+The Lists had posted the entry rolls the week before. Each student's name was printed on a card, pinned under the heading of their year, with the number of their bout in a small square beside it. The judges' names were at the top, in larger type.
+
+Eden stood in front of the board that evening, with his coat open and the grey scarf round his neck. He read his own line first.
+
+*Fifth years. Wren, E. Bout 14. Junior ring.*
+
+It was correct. Rank eight, in the Junior Ring. He would fight in the second week, against a second-year from the north side, and he would lose, and he had already decided how.
+
+He read the rest of the card.
+
+Under his name, in a smaller type, there was a second line. It had been added after the rolls were printed. The ink was a different colour, and the letters were pressed a little too hard into the card.
+
+*Entrant 13, masked. Wren.*
+
+Eden read it twice.
+
+He did not touch the card. He looked at the small square beside the second line, where the bout number should have been. It was empty. There was no number there at all.
+
+Behind him, someone stopped walking.
+
+He turned his head, very slightly. It was Lysette. She had her list under her arm and her coat buttoned to the throat, and she was looking at the board with a face that had gone perfectly still.
+
+She had seen the card before him. He could tell from the way she was standing.
+
+"Entrant thirteen," said Lysette quietly. "Masked."
+
+"Yes."
+
+"Nobody has been masked in the Lists in living memory." She took a step closer to the board, and did not touch it. "Somebody has put your name on a list that you did not sign, Wren. In ink that did not come from this school."
+
+Eden looked at the empty square.
+
+"The bout number is missing," he said.
+
+"I know it is missing." Lysette took out her pencil. She wrote one line on the list, quickly, and underlined it twice. "That is what worries me the most. Somebody has put you in the Lists, and they have not yet decided when you will fight."

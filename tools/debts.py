@@ -19,7 +19,10 @@ LINE = re.compile(r"^\s*-\s*\[(\w+)([^\]]*)\]\s*(.*)$")
 
 def due_numbers(text):
     m = re.search(r"due:\s*([^|]*)", text)
-    return [int(x) for x in re.findall(r"\d+", m.group(1))] if m else []
+    if m:  # notes in parentheses (dates, 'rolled', 'from 100-130') are not due numbers
+        m = re.match(r"(.*?)(\(|$)", m.group(1) + " ")
+        return [int(x) for x in re.findall(r"\d+", m.group(1))] if m else []
+    return []
 
 
 def parse(path=None):

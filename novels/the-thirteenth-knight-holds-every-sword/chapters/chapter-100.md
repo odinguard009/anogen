@@ -1,3 +1,221 @@
-# Chapter 100: The Count at the End
+# Chapter 100: The Count
 
-The last count of the arc was taken in the yard at the. first bell with the crates stacked by the gate and the board still. saying eight in chalk that the rain had not reached, and the group. stood in its usual order with Rowan at the front and Clara beside. him and Felix at the end with his card and the relic held. inside his glove and Lysette at the Committee side with her book under. her arm and Eden two seats back with his hands in his coat. and the wool at his throat, and the cook came out with a. sheet of numbers because a cook who had fed forty students through a. fire in the winter was a cook the headmaster trusted with the final tally,. and the cook read the numbers out in a voice that did not. change when he came to the one that mattered, which was forty, and. forty had been the number in the camp and the number at the. parade gate and the number in the yard all spring, and the cook. said no one had been lost and the headmaster wrote the number on the. end-of-term board under the ranks where a master could see it, and the. boys clapped because a number with nobody missing in it was a number. a crowd understood, and Eden counted the claps and stopped at four because. four was the number of breaths a banner shadow gave and the number. of notes Okoru hummed and the number of strokes the bell had made. in the spring before the drills began, and he kept the four apart from. six, twelve and forty in a head that refused to. total them, and a total would have made the. term look finished and it was not finished, because the Concord would sit. in the autumn and an envelope would be brought out of a safe. and a name would be said by a person who had known her,. and he had a season to get through before that and a letter. in his coat that had not been shown to anybody, and the clapping. ended and the yard went back to its ordinary noise of crates being. stacked and a steward sweeping the step where the students had stood, and. the grey line over the south stayed where it had stayed all term. and the Wall kept its cold under the morning, and the group went. in to the last assembly with the same five people it had been. in the start of the year, which was a thing the cook's count made plain without anybody. saying it out loud, and Lysette wrote the hour in her book and. underlined nothing, and her book had an empty page in the middle with. the word autumn above it and no name anywhere in it, and she. had been named to the Seal task force in a box for relationship. and had written none in the box for names on another form in. the same week, and the two acts sat together in her head without. a clerk having joined them, and she had decided what to say in. the room when it came, which was what she had seen and not. whose it was, and the boy whose it was had been named for. a hall in Solmarch in a letter from the palace and had told. nobody, and the two of them went into the hall for the last. assembly with a silence between them that had started on a roof in. the first week of term and had not been put into words since,. and the headmaster read the list of the prizes and the names on. it and the ranks that would be printed in the autumn paper, and. a boy in the third row said the Thirteenth Vigil had been seen. in the capital and another boy said the Thirteenth had caused the fear. the paper had thanked it for ending, and the two of them argued. in the way boys argued about a thing they had only read, and. a master told them to be quiet because the headmaster was still reading,. and the headmaster went on reading with his voice flat and his collar. up, and Eden sat at the back with his head down and did. not correct either boy, because a person who corrected a story in a. hall full of students was a person who would be asked to explain. where he had stood when the story happened, and he had stood in. a street with twelve carts and in a warehouse with a threshold door. and in a cellar under a school, and none of those places had. a line on the form the headmaster held, and the form went on. with its list of names and ranks and the number eight stayed at. the bottom where it had been since the start of the year, and the news of the. fines and the emergency powers and the foreign money went round the school. in the ordinary way that news goes round a school, by boys who. had read a paper telling boys who had not, and by the end. of the morning every student in the year knew that the Compact had. been fined and that the fine was in the price of the light. and that the Seal had powers it had not had in the winter,. and no one in the year knew that a physician in the infirmary had. cut open a dead man's arm and found a vein that moved in. the light, and the physician had written the word unknown in a box. and crossed it out and left the box empty, and the girl who. had written the word unknown in her own book kept it under her. arm with her band straight and her face set, and she had seen. a gap in snow in the winter and a strip of dark moving before. a falling cloth in the early summer and had joined the two in the column. of her book without putting a word between them, and the column would. go into the Seal's room in the autumn with an empty page and. an hour above it, and she would tell the room what her eyes had recorded and. leave the owner unnamed, and the boy whose it was sat two. rows behind her with the letter from Solmarch in his coat and the. short pencil and a card with one more on it, and he. had kept the letter from Felix and from Okoru and from Vesk and. from the girl with the book, and he kept it now through the. last assembly and the last bell and the walk out through the gate. where the rank eight board stood in the wet yard with the chalk. running down it in a thin grey line that stopped before his name,. and he looked at the board for four breaths and then went out. through the gate with the others and did not look back, and the. count of the living was forty and the count of the circle was. five and the count of the stones in the dark under the cobbles. was twelve and the count of the dark figures who had held a. lane in a burning camp was four, and he kept his figures apart. because adding them would have made the term look settled and it was. not settled, and the name that had been spoken by a dying man. in a tent had not yet been spoken in a room where thirteen. people sat at a table, and that room was waiting in Solmarch with. a hall full of delegates and an envelope with its wax whole and. a secretary who had had held two piles on opposite corners of a desk for years and had. made them touch once and split them again the same afternoon, and the. boy who had read both piles would be somewhere in that hall because. a letter had asked him to be, and he had not told anybody. and was not going to, and the city kept buying its light at. a price that included a fine and money from abroad, and the firm kept. smiling in its showroom with a smaller figure written beneath a larger one in the. firm's book, and the cards with a pressed grey flower. still sat under a slip marked other in a file in the Seal. office where a chief with a brass card would find them in the. morning and put them beside a report that began with the word wind,. and the joining would go into the autumn like a seed put in. dark ground where nobody watched it until the season turned, and the girl. with the book had been named to the task force that would ask. for the seed, and the boy with the letter had been named for. the hall where the delegate from Volkhovar would arrive, and neither had told. the other, and the arc ended with the two of them walking out. of the gate in the same order they had walked into it in. the start of the year with a silence between them that belonged to both of them and. a name kept out of every box that either of them had filled,. and the southern horizon kept its grey line where a huge shape had appeared. once in the winter and never moved again,. and the lamps came on in the yard in rows and went off. in rows and the grass at the root of the apple tree stayed. green out of season under a sky that had begun to turn toward. autumn, and the cook's forty went into the board and the secretary's two. piles went into two cases and the physician's empty box went into a. file marked other and the girl's empty page went under her arm and. the boy's letter went deeper into his coat, and none of those things. had been joined by a clerk before the bell rang for the last. time that term, and the child in a grey coat who had said. the smiling man wanted one more had been right about the number and. wrong about the price, because the price had been paid by the city. and the fine had been paid by the firm and the two numbers. had sat in the same ledger with one under the other where a. boy had read them on a pavement and kept them in his head. where no form had a box, and that was how the arc was. counted at the end, with forty living and five of the circle and. twelve crates in the dark and four figures who had held a lane. and one name that no one had written down and a hall in Solmarch. waiting in the autumn for a delegate whose country's face nobody at the. school had learned to read, and the boy who had learned to count. before he learned to read went through the gate with his hands in. his coat and his head down and the wool at his throat and. the numbers in a row that never added up, and he did not. add them, and the girl two rows behind him held the book shut. under her arm and the empty page in the middle of it and. wrote nothing, and the group went on into the summer with the debt still. unsettled and the fear held flat where no one could see it,. and the city kept buying light, and the fine stayed in the price,. and the seal stayed whole on the envelope in the safe, and the. key stayed folded in the letter that had not been opened for ten. years, and the name stayed unspoken until the room with thirteen people sat. at a table in Solmarch and a person who had known her said. the name aloud, and until then the boy kept his figures apart and. the letter in his coat and the card in his pocket and said. nothing, and that was enough, and the arc was over.
+On the first morning after the term closed, Lysette put a clean sheet of paper on the long table in the library. She drew three lines down the middle.
+
+"Gone," she said, and wrote the word at the top of the first column. "Saved." She wrote the second. "Blamed." She wrote the third.
+
+Eden sat across from her with his coat still on. The notebook was in the inside pocket. So was the envelope, which he had not opened.
+
+"Why three columns?" he asked.
+
+"Because there are three kinds of cost," said Lysette. "And you have only ever counted one."
+
+"Which one?"
+
+"The one that goes out of the door on a cart." She tapped the first column with her pencil. "Start with that. Tell me what is gone."
+
+Eden started.
+
+"Twelve carts," he said. "Every stone in the carts went into the hollow, or into the shadow under the banners. The Seal has none of them. Kell has none of them."
+
+"And the banner?"
+
+"One banner. In the river, under the iron ring."
+
+"And the clerk with the burned hand," said Lysette, writing. "The one who cut the rope."
+
+"He was not burned by us. A crate went off in the warehouse."
+
+"Then he is on the list anyway. I put everybody on the list." She wrote *clerk, hand* in her small square letters. "What else?"
+
+Eden thought about it.
+
+"A grey rope," he said at last. "Two shields with holes in them. Rowan's second-best boots."
+
+"Those are not costs."
+
+"Rowan thinks they are."
+
+Lysette did not smile, but her pencil moved in a way that might have been the start of one.
+
+The library door opened. Ysolde came in, in her grey office coat, with a folder under her arm. She did not sit down.
+
+"The Seal wants the list for its file," she said. "Yours, Lysette. All of it."
+
+"It is my list," said Lysette.
+
+"I know whose it is."
+
+"Then the Seal can ask me for it." Lysette did not look up from her paper. "I will give it to them when they ask the right question."
+
+Ysolde's mouth moved, very slightly. "That is what I told them you would say." She turned to go, then stopped at the door. "Keep it safe. And keep your pencil sharp. The Seal does not like a clerk who cannot rub a line out."
+
+She went out.
+
+Lysette picked up her pencil and looked at the point of it, as if she were checking that it was still sharp.
+
+* * *
+
+"Saved," she said. "Now you."
+
+"The front rail," said Eden. "The children on their fathers' shoulders. The palace steps. The men at the lamp posts."
+
+"Who else?"
+
+"The camp men. The ones the Seal pulled from the quay."
+
+"Who else?"
+
+Eden looked at her list.
+
+"The crowd," he said. "The whole street. It went home."
+
+"Good." Lysette wrote *the street went home*, and underlined it once. "That is the first thing you have said today that I did not have to ask you for twice."
+
+She turned to the third column.
+
+"Blamed," she said. "I will do this one myself, because you will say the wrong thing."
+
+She read it from the newspaper on the table beside her. It was the morning paper, folded to the page with the Seal's notice. The headline said that the Vigil had nearly caused a massacre on the Founders' Day route, and had been saved from it only by the vigilance of the Seal. Below it, a smaller line said that the leader of the Vigil, known as Wren, remained at large.
+
+"The king signed the powers," said Lysette, and wrote it. "The Seal may search any house without a warrant now. It may hold a man for seven days. It may close any road it likes. And every paper in the city says it was the Vigil who made it necessary." She put the pencil down. "They will not thank us for the parade, Wren."
+
+"They were never going to."
+
+"No. But I wanted to write it down, so that you would stop waiting for them to."
+
+Eden looked at the third column. It was the longest of the three.
+
+"Write the one we lost," he said.
+
+Lysette looked up sharply. "There is nothing to write. Nobody of the circle is lost."
+
+"Then write that."
+
+She was quiet for a moment. Then she wrote, very small, in the empty space under *Gone*: *Nobody of the circle.*
+
+She put a line under it, and then she tapped the sheet once with her finger, the way she tapped a replay tray when a clerk had got it wrong.
+
+"That," said Lysette, "is the number I was counting, Wren. I did not know it until you asked me to write it."
+
+* * *
+
+Rowan was on the steps of the lodge that afternoon, carrying Clara's basket.
+
+He did not walk in front of her. He did not walk behind her, either. He walked beside her, with the basket on one arm and his shield on his back, and he kept his pace slow so that she did not have to hurry.
+
+Seraphine watched them from the bench under the chestnut tree. She had a bag of cherries again. She did not offer one to Eden.
+
+"Look at him," she said. "He carries that basket like a shield."
+
+"He is learning," said Eden.
+
+"He is learning very slowly. He has dropped the bread twice." Seraphine spat a stone neatly into her palm. "But she has stopped looking at the gate when he talks, so I think it is going well."
+
+Clara reached the bottom of the steps. She took the basket from Rowan's arm, and said something Eden did not hear. Rowan went red to the ears and laughed, and then he stood still, quite straight, beside her, and waited for her to go on.
+
+"Beside," said Seraphine, with great satisfaction. "There. You see? It only took a summer."
+
+Felix came down the steps a moment later, with his hand closed in his coat pocket. He sat on the step beside Eden and did not take the hand out.
+
+"It is still warm," said Felix.
+
+Eden said nothing. Felix nodded, as if that had been the answer he wanted.
+
+* * *
+
+Lysette found him in the courtyard that evening, by the gate post, where he had been standing for some time.
+
+"The task force starts next week," she said. "On the first morning, at nine. In the north room of the lodge, with the long table and the eight chairs."
+
+"I know."
+
+"I will sit at the foot of the table. I will have my list, and my pencil, and the black book." She stopped. "I will not have the device. It stays in the drawer, under the handkerchief, with the key in my coat."
+
+"Good."
+
+"Do you know what I will write?"
+
+"What you see," said Eden.
+
+"Yes." She looked at the gate, where the Seal's grey coats came and went all day now. "And what I see is men in grey coats, Wren. Men with lamps. Men who will be told to go into the houses and look under the floors. I will write every house. I will write every floor." She pulled her coat tighter at the throat. "And I will not write the boy on the roof. Not unless they ask me the right question, and I have not heard the right question yet."
+
+"They will ask."
+
+"They will," said Lysette quietly. "That is what frightens me. They are not stupid. They are only in a hurry."
+
+"Your mother," said Eden.
+
+"She has the seat by the window. She has read every page of my list, twice." Lysette's hand tightened on her folder. "She has not said what she thinks of it. She only says thank you, now. I do not know what to do with that."
+
+"You do not have to know."
+
+"I know. I am learning to live with not knowing." She looked at the gate again. "It is very uncomfortable. I do not recommend it."
+
+She went back inside before he could answer.
+
+* * *
+
+On the last day of June, Okoru called the circle to the drill hall. The sun came in low through the high windows, and the grey specks of stone hung gold in the light.
+
+There were six of them. Eden counted them twice as they came in through the side door, wiping their boots on the mat. Rowan first, with his shield over his shoulder and his face already red. Clara behind him, with her sleeve pulled down. Seraphine with her hat in her hands and no cherries left. Felix with his cap on backwards and one hand in his coat pocket, over the place where the silver disc was. Lysette, last, with her list folded under her arm.
+
+Seraphine handed Felix a cup of tea from the hotel pot and told him to stop talking for one minute. He did, for almost half of it.
+
+Okoru stood at the far end of the hall, with his one arm folded and his stick under it.
+
+Felix tried to whistle, and it came out as a squeak. Seraphine laughed so hard she had to sit down on the bench. Okoru did not laugh. He pointed his stick at the wooden post in the middle of the floor and waited until Felix put his shoulder against it.
+
+"Again," said Okoru.
+
+Felix pushed. The post did not move. He pushed a second time, and a third, and on the third it creaked.
+
+"Good," said Okoru. "Now you know the post. Next week you will learn to stand still after you push. That is harder."
+
+"The store clerk came this morning," he said. "He counted the empty crates on the quay. Twelve. Nobody else has been near them." He turned and looked at each face in turn. "You are all here."
+
+"We are all here," said Rowan, very solemnly.
+
+"Good," said Okoru. "Then I have one thing to say, and I will say it once." He leaned on the stick. "You did a stupid thing, all six of you, and you did it in front of the whole city, and you did it well. Do not let it go to your head. The Seal is still counting, and so is the man in the grey coat who wants the stones back. Count your own people every morning, and do not stop."
+
+"Yes, sir," said Rowan.
+
+"And Rowan."
+
+"Sir?"
+
+"Stand beside her, boy. I have seen it. It is the only thing I have ever been proud of you for."
+
+Rowan said nothing at all. Clara looked at the floor, and smiled at it.
+
+Seraphine said she had something in her eye. It was not true, and everybody knew it was not true. She ate the last cherry to prove that her eyes were fine.
+
+* * *
+
+That night a small white card lay on the library step.
+
+Eden had come out for air. The lamp was still burning behind him on the long table, and the street beyond the gate was quiet for once, with no carts and no crowd. Only the wind moved the leaves on the chestnut tree.
+
+Eden found it when he came out, just as he was about to go back in. It had been pushed under the door. Its edges were grey, and not quite straight, and it had no name on the front.
+
+He turned it over.
+
+There was a single line in pencil, in a round hand that leaned to the left.
+
+*Liora's boy. I knew her before you were born. Ask me at Solmarch.*
+
+Below it, very small, a single word had been added, and then rubbed out, so that only the pale ghost of it was left on the card.
+
+*One more.*
+
+Eden stood on the step for a long time. The street was empty. The lamp posts hummed faintly, the way they did when the wind came up the river.
+
+He had heard the name once before, from a dying man, in the cold. *Regards to Liora's boy.* He had carried it for a whole year, unopened, like a letter in his coat.
+
+Now someone who had known her was waiting in the Solmarch hall, with a seat at the peace table and a pencil in his hand.
+
+He did not write back. He had no pencil in his hand, and no paper in his pocket. Writing back was the thing the card wanted, so he kept his hands still and read the line once more.
+
+He put the card in his coat, beside the envelope.
+
+Then he went back inside, and did not turn the lamp off.

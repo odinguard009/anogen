@@ -1,19 +1,219 @@
-# Chapter 53: The Room at the End
+# Chapter 53: Clara's Hands
 
-The third week of term had to feel like the weeks before the. Wall, so the group went back to its places in the hall without. being told. Rowan sat where the light from the high window fell on his book. because he liked to read with warm hands. Clara sat beside him with her staff under the bench and her sleeve. loose where her arm had been closed. Felix sat at the end of the row with a square card and. a pencil and made a mark for each joke that Seraphine sent across. the room. Eden sat where he always sat, two seats from the door and one. from the wall, with his hands in his coat and his shoulders low,. and nobody at the school had noticed that the seat had been empty. for a month and was now taken again. Lysette came in last with her red band straight and took the desk. in the row behind them, which was where she had sat since the. autumn and which was close enough to hear Rowan if he spoke and. far enough from Eden that she would have to lean to do it. She did not lean.
+On Wednesday, Seraphine started counting again.
 
-Seraphine came in with a joke count written on her hand and told. Felix that he had lost one hundred and nine jokes by being posted. on a Wall and that the school had not improved in his absence. Felix said the school had improved by being quieter, and Seraphine said a. joke had been told in the corridor that morning that was so old. it had been told before the winter, and Felix wrote the number one. hundred and ten on his card and crossed out the one hundred and. nine, which was the correct way to keep a count that someone else. had changed. She looked over his shoulder at the card and said that a crossed-out. number was a number that had been used, and he said it was. a number that had been corrected, and she said those were the same. thing in a game and different things in a shop, and he put. the card in his pocket because a joke that turned into a lesson. was a joke that had gone the wrong way. Eden watched the exchange without smiling because the camera stayed outside him and. reported only that Felix's hand had moved once and that Seraphine's ink had. a small mark on her thumb where she had counted on it.
+She did it at breakfast, standing on the bench with a spoon in her hand, so that the whole dining hall could see her. She had a small red notebook open on the table. Her pencil was already moving.
 
-The morning exercises were on the rank exercise, and Brandmeier set a problem. with three parts and asked Rowan for the first answer because Rowan was. rank two and Brandmeier liked an answer that could be heard from the. back. Rowan gave it in one sentence and too loudly, and the class turned. to look, and a boy in the second row made room on his. bench without being asked, which was a thing that had not happened to. Rowan before the Wall and happened twice that morning. Rowan looked at the boy and then at Clara and then at his. book, and he did not understand why the boy had moved, and he. put his hand up to ask Brandmeier a question about the second part. instead, which was how he hid the fact that he did not understand. it. Clara wrote the answer to the second part on the back of her. page and pushed it across the bench with two fingers, and Rowan read. it and wrote it in his own hand and did not say thank. you, which was how a thing got passed between them without the rest. of the room seeing it as a thing to talk about.
+"Forty-eight," she announced. "Felix has told forty-eight jokes since Monday. Forty-seven of them were about bread."
 
-At the mid-morning break the group went to the yard because the sun. had come out for the first time in weeks and a person who. had been on a Wall in January went outside when the sun was. out. Rowan took his shield off the rack and put it against the step. and sat on it. Two students from the third year came past and stopped a little short. of him, and one of them said good morning to Clara and not. to Rowan, and the other one waited for Rowan to finish his drink. before asking him about the Wall, which was a thing nobody had done. in the autumn when they had simply asked him anything at any time. Rowan answered the question in four sentences and the two students went away,. and Rowan said to Clara that people had become polite over the winter,. and Clara said they had not, and he asked what had changed, and. she said she had been standing between him and the questions, and he. said he did not need her to do that, and she said she. knew, and the argument stopped there because neither of them could think of. a next sentence that was true and short. Eden sat two steps below them with a bun in his hand and. let the argument go past him without joining it, which was how a. person kept a seat at the end of a group without taking a. place in it.
+Seraphine told Felix to be quiet, and he smiled at her and was quiet for almost a minute.
 
-Clara's arm was out of the sling but the sleeve still hung loose,. and when she lifted her cup with that hand the cup shook once. and she put the other hand over it before anyone could see. Eden saw it and said nothing. Lysette saw it from her place on the step above and wrote a. line in her book, and she wrote the word cost under it and. underlined it twice, and she did not ask Clara about it because a. question asked in the yard with two third years nearby was a question. that would be answered with a lie that everybody would then have to. keep. Rowan went to fetch more tea and Clara sat alone for four breaths. with her staff across her knees, and Eden came up from his step. and sat beside her for the length of a pause and then went. back down, and neither of them said anything, and the small shape they. made on the step was gone before Rowan came back with the cup. Lysette watched the small shape and wrote another line in her book and. did not underline it, which was how she kept a thing that she. did not yet have a word for.
+"That is not fair," said Felix, from the end of the bench.
 
-The afternoon drill put the group together again in the yard with three. other students from the year, and Eden took the back of the column. because the back of a column was a place a person could stand. without being given orders. The drill was a simple one with a marked line and two turns,. and the group took the turns in the order they had used on. the Wall, which was Felix at the front reading the path, Rowan and. Clara at the middle keeping the space, Lysette on the right watching the. line, and Eden at the back watching the ground behind them. The sergeant who ran the drill had not been on the Wall and. did not know the order, and he said it was the strangest formation. he had seen from a year five group and asked who had taught. it. Okoru, who was standing at the fence with his one arm under his. coat, said nobody had taught it and that the group had put it. together itself, which was true, and the sergeant wrote nothing on his board. because a formation that worked did not need a name. The group ran the drill twice and nothing went wrong, and the third. time a student from the other group stepped into the wrong space and. Felix called out one word and the whole column turned around it, and. the sergeant stopped writing and watched, and then he wrote one line on. his board and went on, which was how a group showed what it. had learned without anybody giving a speech about it.
+"It is fair. I am keeping score." She wrote a line in the notebook. "Forty-nine. He just said *technically* again. That does not count as a joke. It is a reflex."
 
-Seraphine came to the bench at lunch with a card of her own. and put it face down beside Felix's bun. She said the joke count had reached one hundred and twelve and that. the last joke had been told by a master without the master knowing. it was a joke, which made it Counted, and Felix said a joke. told by a master was a rule and not a joke, and she. said that was joke one hundred and thirteen and he had just told. it for her. He wrote the number on the card and passed it back and she. put it in her pocket without looking at it, which was how she. kept a joke that had been given to her by the person she. had meant to give it to. Then she turned to Eden and asked him a question that had nothing. to do with jokes. She asked whether he had noticed that Lysette had stopped asking Rowan where. he had been. Eden said he had noticed that she wrote more in her book, and. Seraphine said that was a different thing and that he had changed the. question to make it safe, and he said it was the only answer. he had, and she said that was what people said when the answer. was sitting in front of them. She walked away with her card in her pocket and Felix looked at. Eden for four breaths and then went back to counting the crumbs on. the bench, which was how he let a person know that he had. heard the question too without making them answer it twice.
+"It is a good reflex," said Felix, with dignity.
 
-Okoru was at the fence after the drill with his stick across his. knees and a small slip of paper in his hand that he had. taken from the notice board. He read the line about the Seal hearing twice and said that a. hearing was a room where people said things they had already written down,. and Eden asked whether that made the room useful, and Okoru said a. room was useful if the person who had written the thing was forced. to hear it said out loud, which was a sentence Eden kept because. it had two parts and both were plain. Okoru put the slip back on the board with two fingers and said. that the Compact had put its name on three notices in the hall. that week and that a firm which wanted the school to buy its. stones also wanted the school to look at its notices, and he tapped. the board once with his stick and went to the drill yard. Eden took the slip from the board after he had gone and read. the date of the hearing and put it in his head beside the. number four from the cart and the one more on the card, and. he did not write any of them on paper because a row of. numbers on a page was a thing a clerk could file under other. and a row of numbers in a head was a thing that waited. until it was needed.
+Rowan laughed so hard he spilled his tea.
 
-At the end of the drill Lysette came up to Eden at the. fence and stood two feet away with her book under her arm. She said a letter had come from the Justiciar Seal about a hearing. in the spring and that her mother would be in the capital for. it. Eden said he remembered the Seal from the warehouse. She said that was not what she had come to say, and then. she did not say it for four breaths, and he waited because a. person who wrote everything down sometimes had to find the place in the. book before they could speak. She said her mother had asked whether Lysette wanted a place on the. task force that would look into the lantern firms. Eden asked whether she wanted it. Lysette looked at the fence and then at the ground and then at. the yard where Rowan was laughing at something Clara had said. She said she did not know yet, and that the form had a. box for family connection and a box for conflicts of interest and no. box for the thing she had seen on the Wall, and she shut. the book and went away with her red band straight. Eden stayed at the fence with his hands in his coat and his. shoulders low. The plain change in the day was small and he kept it whole:. the group had run as five people who knew where each other stood,. and a form in the capital now had a box for a girl. who had stopped knowing where she stood at all.
+Lysette did not look up from her list. She was eating her porridge with small, careful movements, the way she did everything. But Eden saw the corner of her mouth move, once, slightly, and then go flat again.
+
+"Get off the bench, Seraphine," she said. "You are standing on the bread."
+
+"The bread is not a seat, Lysette."
+
+"Get off the bench," said Lysette, "or I will count the bench."
+
+Seraphine climbed down. She did not look hurt. She only sat beside Felix and pushed her notebook across the table at him, so that he could see the number.
+
+"Forty-nine," she said. "You are slipping, Felix."
+
+"I am resting," said Felix. "Like a stone."
+
+Seraphine wrote a number in the notebook anyway, with a small star beside it. She said the star meant the joke had been the best of the week. Felix refused to say what the joke had been.
+
+* * *
+
+The corridor after breakfast was full of students.
+
+They pushed through the doors from the dining hall, and up the stairs, and along the wide stone hall to the lecture rooms. The noise was loud and easy. Nobody was in a hurry. The bell had not gone yet.
+
+Then Rowan came out of the doors at the end.
+
+He was walking with Felix, talking about the bread again, with his arms wide. He did not look where he was going. He did not need to. The crowd moved aside for him.
+
+It happened all at once.
+
+A group of second-years on the left stepped back against the wall. A girl with a satchel moved round the far side of a pillar. Two boys at the top of the stairs turned and went the other way, quickly, without a word. A teacher with a pile of books stopped at the door and waited, as if he had been told to.
+
+Nobody said anything. Nobody looked at Rowan's face. They simply made a space, a clear path a little wider than a man's shoulders, and Rowan walked down the middle of it with the bread in his hands.
+
+He did not notice.
+
+He was talking about the wind on the Wall. He was laughing at his own joke. He walked straight through the space, and the people on either side of it kept their eyes on the floor.
+
+Eden stood at the foot of the stairs and watched them.
+
+Felix had stopped talking. He looked at the second-years against the wall, and then at Eden. His silver eyes were calm and steady.
+
+"Did you see that?" asked Felix, quietly.
+
+"Yes."
+
+"They are doing it for him."
+
+"Yes."
+
+"He has not done anything to them," said Felix. "He has not even noticed them. He is only walking."
+
+"That is why," said Eden.
+
+Felix thought about it. Then he nodded, slowly, and went on up the stairs without saying anything more.
+
+* * *
+
+Eden went to the library at noon. Through the tall window he saw the green cart leave the school by the back road. The tarp was tied tight. The man walked at the horses' heads, as before. A boy from the kitchen ran out with a bucket of water for the horses. The man thanked him politely and sent him back inside.
+
+He counted the wheels as they turned. Four. He wrote the time in the margin of his book. Then he sat for a while with the pencil in his hand, because there was nothing else to write yet.
+
+Clara was at the water fountain by the library, with her books under one arm.
+
+She had a bruise on her wrist. It was yellow at the edges, and it was not healing quickly. She held her hand still against her coat, the way a person does when it hurts to bend it.
+
+Rowan came round the corner at a run.
+
+"Clara!" he said. "Give me those. You are going to drop them. You always drop things when you are tired."
+
+"I am not tired."
+
+"You are a bit tired." He took the books from under her arm before she could stop him, and held them in both of his, against his chest, like a boy holding a stack of bread. "There. Now you have nothing to carry. You can drink your water in peace."
+
+Clara looked at the books in his arms. She did not reach out for them.
+
+"Put them down, Rowan," she said.
+
+"Why? They are very heavy. They are full of dull things about the old kings."
+
+"Because I want you to put them down and listen to me."
+
+He put them down on the edge of the fountain, quite carefully, with the spines facing the same way. Then he stood up straight, with his big hands at his sides, and looked at her with his open, eager face.
+
+"I am listening," said Rowan.
+
+Clara took a breath. She turned the bruised wrist over, so that he could see the yellow edge of the mark.
+
+"When you walk down the corridor," she said, "people move out of your way."
+
+"Oh, yes, they do! They are very polite. I think they like the bread."
+
+"They are not moving because of the bread."
+
+"Then why?"
+
+She was quiet for a moment. She looked down at the stone floor, where a thin line of green grass had pushed up between two tiles. It was only a few blades. Clara did not seem to notice it.
+
+"Because they saw your light," said Clara. "In the north lane. When the gold came out of the baton. They saw it go through the Husk, and they saw what it did. Everyone in the yard saw it." She pressed her wrist against her coat. "They are afraid of it, Rowan. That is why they step aside."
+
+Rowan frowned. He looked at the fountain, and then at her wrist, and then at the books on the stone.
+
+"But I am the kind one," he said.
+
+"Yes."
+
+"I am the one who brings the bread. Felix says I am the only person in the year who would share a blanket."
+
+"I know."
+
+"Then why are they afraid of me? I did not hurt anybody. I only hit a Husk."
+
+Clara smiled, very softly, and it was not a happy smile.
+
+"That is the part that is hard to explain," she said. "They are not afraid of what you did. They are afraid of what you could do. And you are still kind. That is what frightens them most."
+
+Rowan stood still. He opened his mouth, and then closed it again.
+
+He did not understand. Eden could see that from the stairs. Rowan's face was puzzled and sad and very sincere, and he kept looking at Clara as if she were speaking a language he had only half learned.
+
+"I do not think I understand," said Rowan at last.
+
+"I know," said Clara. "You do not have to yet."
+
+She picked up her books from the edge of the fountain, all three of them, and held them in her good arm. She did not let Rowan take them again.
+
+"Thank you for carrying them," she said. "It was kind. I mean that."
+
+"You are cross with me."
+
+"No," said Clara. "I am tired of pretending my hand is fine."
+
+She walked off toward the library with the books in her arm. Rowan watched her go. He did not follow her. Eden saw him check his own hands, one after the other, as if he expected to find something on them. He stood by the fountain, very still, and the grass between the tiles stayed where it was.
+
+Then he sat down on the stone edge, heavily, and put his face in his hands.
+
+Eden did not go to him. He did not need to. Felix was already on his way down the stairs, with his bag over one shoulder and his face set in a way that meant he would sit beside Rowan without saying a word.
+
+* * *
+
+At dinner, Rowan sat down beside Eden for the first time in a week. He did not talk for a whole minute, which was a record.
+
+"Wren," he said at last. "Do people step aside for you?"
+
+"No."
+
+"They should," said Rowan, very seriously. "You are much more frightening than I am. You have the face."
+
+"What face?"
+
+"The one you are making now."
+
+Eden ate his bread. He did not change his face.
+
+"Hm," said Rowan. "That is what I mean."
+
+The Committee room was cold on Thursday morning.
+
+The radiator under the big window had gone out in the night. Lysette sat at her table with her coat buttoned to the throat, and a thin cup of tea going cold at her elbow. Her list was open on the wood. Her pencil was not moving.
+
+She did not look up when Eden came in.
+
+"Shut the door," she said. "The draught is getting into my numbers."
+
+He shut it.
+
+She sat for some time without writing. Then she took a letter from the drawer of her desk. It was folded in four, thick and cream-coloured, with a red seal on the back. She did not open it again. She only laid it flat on the table, under her hand.
+
+"My mother is coming to the school," said Lysette. "On Thursday."
+
+Eden waited.
+
+"There is a spring hearing for the Seal committee, in the great hall. Every school in the city sends a witness. Every family with a name on a Seal list sends a parent." Her voice was flat and exact. "My mother is on the list. She has been on it for three years. She has never once come to the school."
+
+"Why now?"
+
+"Because I am the vice-chair." Lysette pressed her hand down on the letter. "And because somebody at the Seal has asked her to look at my notes."
+
+She did not say which notes. She did not need to.
+
+Eden looked at the blank page on her table, the one she had not filled since the Wall. He could see the pencil lines still faint at the top, where she had written the date and then stopped.
+
+"What will you do?" he asked.
+
+Lysette looked up at last. Her grey eyes were tired, but they were very steady.
+
+"I will give her the page," she said. "The one with nothing on it. I will show her that I have written down exactly what I saw, and that I have not yet decided what it means."
+
+"Will she believe you?"
+
+"No," said Lysette. "She has never believed me once in my life. That is why I am going to make sure she cannot ask me a question I cannot answer."
+
+"Are you afraid?" asked Eden.
+
+"Yes," said Lysette. "I have been afraid of her since I was seven. It does not change how I write."
+
+She shut the book, and put the letter inside her coat, and stood up. She did not look at the window. She did not look at the blank page.
+
+Her eyes went to the grey scarf round his neck. They stayed there for one second. Then she looked away, at the cold radiator, as if it had said something rude.
+
+"Thursday," she said. "Ten o'clock. Wear a clean collar, Wren. My mother notices collars."
+
+Then she walked out, straight-backed, and left the door open behind her.

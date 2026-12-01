@@ -1,64 +1,177 @@
-# Chapter 28: Silverfell Serves Dinner
+# Chapter 28: Silverfell
+
 > "Silverfell serves dinner at seven, assassins at eight." - House Argentine staff saying
 
-The veinline train left Solmarch at six and took the whole morning to cross one continent. Felix sat by the window with his hands on his knees and watched the grey south slowly turn to brown fields and then to wet green hills. He asked Eden how far a train could go in a day when the rails ran on mana under the ground. Eden said a continent, and Felix wrote that on a card because a plain answer was rarer than a joke.
+The north train north left the capital at nine that morning, and Felix had not stopped talking since the platform.
 
-The engine had a hum that went through the floor and into the teeth, and the rails were vein-steel. The conductor walked the carriage with a lamp and apologised for the hum every time he passed. At noon the train stopped at a station with three platforms and a clock that ran fast. A carriage from Silverfell waited outside with a driver who wore the Argentine colours and did not look surprised to see Eden.
+"It hums," he said, for the third time, with his face pressed to the window. "Can you hear it? It hums in your teeth. Seraphine says trains make a noise like a cat being sat on, but I think it is a song."
 
-Silverfell had a stone gate, a long drive. A house with more windows than Eden counted on the first visit and fewer on the second, because he had learned to count only the lit ones. The household came out onto the steps: the Duke in a coat with a tear in the sleeve he had not noticed, Bertram the butler with a silver tray held at exactly the height of his own chest, Greta the cook with a ladle in one hand, and four cousins who shouted Eden's name before he was out of the carriage.
+Seraphine passed Felix a cup of tea. He smiled at her, and she laughed at him for smiling.
 
-"Count the windows," the driver said as they came up the drive.
-"Why?" Felix asked.
-"Because the Duke adds a new one each time he wins at cards and paints over one when he loses."
-"Then the house tells the truth."
-"No." The driver held the door. "It tells the Duke."
+"It is the mana in the rails," said Eden.
 
-Felix stood very still on the step with his bow case over his shoulder. The noise went around him in three rings. He put one hand on the case because people who were loud made him want to check his string.
+"I know it is the mana. I am saying it is a song." Felix put his hand flat on the glass. "The rails are made of vein-steel. They run under the whole north. You can feel the mana going along them, like a river under a floor. It is the most exciting thing I have ever been on, and I have been on a horse with a broken saddle."
 
-"Soup," the Duke said, and everyone went in.
+The carriage swayed. Outside, the fields rolled past, grey and brown under a low sky. Far to the south, the line of the Wall was a dark thread on the horizon.
 
-Dinner was at seven because the Duke had said seven and Greta had said half past and the Duke had lost. The table had twelve places set for nine people. The Duke sat at the head with a napkin tucked into his collar because he had forgotten again. **[Garr]** stood in the corner by the fireplace with its axe head resting on the stone. The axe had one round dent the size of a coin in the blade. The dent always faced the Duke because he had put it there when he was eighteen and could not file it out without telling Greta.
+Eden watched the thread until it was gone.
 
-Bertram poured soup with one hand and kept the other behind his back. His boots were muddy at the hem, though he had been in the house since four. Eden looked at the boots for two seconds and did not say anything because a butler who had been outside at dawn was a fact that would keep.
+"Your household," said Felix, turning round. "What is it like? I have only met your father once, and he cried at my sleeve."
 
-A cousin asked Felix why he had not eaten his bread, and Felix said he was eating it slowly. The cousin said bread did not improve by being looked at, and Felix said neither did a question. The cousin laughed and told the table that the quiet one was funny. Felix wrote joke thirty-one on a card because he had not meant it as a joke and because Seraphine was not there to claim it. The Duke asked what the number was and Felix said thirty-one and the Duke said that was a bad number and Felix said it was the only one he had. The Duke laughed again, and the mantel bell stayed quiet.
+"He cries often."
 
-Two men stopped the carriage road between the soup and the fish. They had a grey coat with a broken crown on it and a pistol between them. They asked for money and the boy with the dark hair. Duke Aldous Argentine put his spoon down and stood, and Bertram went to the door with the tray still in his hand, and Greta said, "Sit down, Aldous, the fish is done."
+"And the butler? Bertram? Is he really a former assassin?"
 
-The Duke sat down.
+"Yes."
 
-Bertram spoke to the men in a voice so polite that Felix turned to look at him. He offered them the carriage and a warm coat and asked which of them had taken the road from the north because the mud on their boots was the same mud as on his own. The man with the pistol hesitated because a butler who knew the road should not have been standing on it. The pistol misfired twice near Bertram's coat, and Bertram did not blink. He smiled at the third attempt and said that the man's powder was damp, which was a kindness and also a threat. The two men went away down the drive with their broken crown card left on the step.
+"I knew it," said Felix, delighted. "He looked at me on the platform as if he were counting my bones."
 
-"Eight," the Duke said, and picked up his spoon. "That was eight minutes."
+* * *
 
-"Seven," Bertram said from the door.
+Silverfell stood on a grey stone rise above a lake, two days north of Solmarch by road and a little less by rail. The house was large, old, and loud. It had seven chimneys, four towers, and a long slate roof that ran for two hundred steps. The lake below was dark and cold, and the wind came off it smelling of pine and wet earth.
 
-"Seven then." The Duke laughed, and a small bell on the mantel rang once by itself while he laughed, and everyone at the table heard it. The Duke stopped laughing and looked at the bell as if it were a guest who had arrived early.
+The carriage was waiting at the station. So was Greta Vos.
 
-Greta dropped her ladle into the pot, and the sound went through the room. The Duke said, "Your mother had w-" and stopped. The ladle stayed in the pot with its handle sticking out. Nobody at the table moved for four seconds. The Duke took a piece of bread and said the weather had been warm in the north, which was not what he had been going to say, and Bertram poured wine and the conversation went on around the gap.
+She stood on the platform in a black apron, with a silver ladle in one hand. She was small and round, with her hair pinned up under a white cap, and she looked at Felix as though he were a sack of flour that had not yet been weighed.
 
-Felix watched all of it with his hands on the table. He did not laugh at the Duke's bell or at the two bandits or at the cousin who put a whole onion in his pocket for later, because a household this loud was a thing he had never sat inside. He was counting how many people could speak at once before anyone noticed he had stopped eating.
+"You are thin," she said to him.
 
-Greta brought the fish in a covered dish and set it down hard enough to make the cups jump. She said the fish had been caught in the north and the Duke had caught nothing all week and would not hear the end of it. The Duke said he had caught a pike as long as his arm, and Bertram said the pike had been in the market that morning with a price tag. The Duke said a price tag did not make it not a pike, and Greta said it did if you were the one paying. The table agreed with Greta because she had cooked the fish.
+"I am a student," said Felix.
 
-The tea war started after dinner in the long room with the grey sofas, where three aunts argued about whether the Duke's tea was strong enough and the Duke said it was stronger than him and Greta said that was true in more ways than one. A cousin put four sugars in a cup and called it a insult to the leaves. Felix drank his tea plain and wrote joke thirty on a card because somebody had said a joke without knowing it. The Duke laughed at his own joke twice, which made it worse, and the mantel bell stayed quiet.
+"Students are thin. That is why they are wrong about everything." Greta turned to Eden, and her face softened all at once. "Young master," she said, and reached up to pat his cheek with a floury hand. "Honey-rye. I baked it at five this morning. Don't tell your father. He eats it all if you let him."
 
-At night Felix stood at the window of the room he had been given and looked out at the drive where the bandits' carriage tracks still showed in the mud. Eden came in with a candle and put it on the table because the corridor lamp had gone out.
+"I will not tell him."
 
-"Your family is very loud," Felix said. "You are very quiet. Which one is the act?"
+"Good boy." She patted his cheek again, firmly, and turned away. "Get in the carriage. The road is bad. Bertram says there were bandits on the north bend last week, and he has been very quiet about it, which means he is cross."
 
-Eden sat on the edge of the bed. "Both."
+* * *
 
-"That is not an answer."
+The carriage road ran north along the lake, through a narrow pass between two wooded hills. It was a good road. It had stone bridges and milestones, and at the top of the pass there was a little wooden shelter where the carters stopped for tea.
 
-"It is the only one I have." He looked at the drive outside where the mud had dried in two lines. He thought of Bertram's boots at four in the morning and the bandit's pistol misfiring twice near a man who had not flinched. He put those two facts together without saying what they made. "They were expecting us on this road."
+The bandits were waiting there.
 
-"Yes." Felix turned from the window. "They knew who you were, and they still sent two men with damp powder."
+There were six of them. They had cloth masks and short knives, and two of them had old rifles. They stood in a line across the road, and the lead man raised his hand.
 
-"Two men are cheaper than an explanation."
+"Stop," he called. "Get out, all of you. We want the purse and the horses."
 
-Felix wrote that on a card and read it back. He said it was the best thing Eden had said all week and also the worst, and Eden said nothing. The candle burned down without either of them noticing until the room went dark and the house went quiet in the way a loud house goes quiet, all at once. Felix put the candle on the floor and lay on his coat with his bow case under his head. He listened to four floors of silence and tried to count the gaps between them. A door shut somewhere below. A dog barked twice in the yard and stopped. A clock on the landing struck nine and ran two beats fast. He wrote the three sounds on a card with no numbers because numbers would have made them into a joke and he wanted to keep them plain.
+Bertram Quell stopped the carriage.
 
-Eden sat with his back to the window and looked at the drive. The mud had dried in two lines where the bandits' carriage had turned. A third line crossed them where Bertram's boots had gone out at four. The three lines met at the gate and went no further. He put the two facts together again and got the same answer: someone at Silverfell had known the road. Someone in the lower city had known the hour. The person who joined them had chosen two men with damp powder because there was no one else to send. He did not write it down. He said, "The carriage road is watched," and Felix said, "By whom?" and Eden said, "By people who clean boots," and Felix wrote that on a card and put it under his head with the other one because it was the kind of answer he would want to read again in the morning.
+He climbed down from the box without any hurry. He was a tall, thin man in a grey coat, with white hair cut very short and a face like a closed book. He wore white gloves, and he took them off, one finger at a time, and folded them neatly over his arm.
 
-The candle went out. The clock ran another beat fast. The house kept its silence until the first bell, and neither of them heard it because they had been awake since six and the continent they had crossed in a day was still moving behind their eyes. Felix woke at seven. Eden was already up. They went down to breakfast. Greta served bread and honey. Bertram poured tea. The Duke said the fish had been better yesterday. Greta told him to eat his bread. The bell on the mantel stayed quiet. Felix counted the windows and got eleven, and he wrote the number on a card and gave it to Eden, who put it in his coat with the other papers and took the carriage back to the veinline train. Felix carried his bow case. His boots were clean. Eden's boots were not. A cousin waved from the step until the house hid her. Greta shouted something about soup. Bertram shut the door. Five windows were lit. One was not. A dog barked once in the yard. The driver clicked his tongue. Grey dust lifted off the road behind them. Felix watched it go. He put one hand on his case and kept it there. He counted the posts again and got seven. He counted the windows and got eleven. He put both numbers on one card and gave it to no one. A wind came off the fields and moved the hair across his face. He did not brush it back. His hands stayed on the case. An old song went through the carriage walls and stopped. A cup rattled in its saucer and stopped. Grey fields went past. Brown fields went past. Green fields went past. Nothing in them moved except one white bird that flew south and kept flying. He watched it until the glass went dark. "Are we there?" Felix asked. "Soon," Eden said. "How soon?" "Four stops." "That is not a time." "It is the time the conductor uses." Felix wrote that on a card and read it twice and put it away. "I will ask him," he said. "He will apologise," Eden said. "Then I will have an answer." A bell rang in the next carriage. A door shut at the end of the train. Someone coughed twice and stopped. The lamp over their seat went out and came back. Neither of them looked up. A queue formed at the door. A woman held a child who had fallen asleep. An old man counted his tickets twice. A guard walked the aisle with his hands behind his back. He looked at Felix's bow case and moved on. Felix kept his hand over the clasp. Outside, the last field went by and the first roof of Solmarch showed grey against the rain. Felix put the card back in his pocket. He took his hand off the case. He read the station name twice. He said it under his breath. It was the right one. Eden carried the papers in his coat. They said nothing on the drive. Mud had dried in two lines and a third line crossed them and went to the gate. A bird moved in the hedge. A wheel slipped on the wet stone. The driver clicked his tongue once and the horse went on. Felix counted six fence posts and stopped at seven because the seventh had a broken top and was not a post any more. He wrote post on a card and then crossed it out and wrote nothing, because a broken thing was not a joke and not a record and he did not know what to call it. Eden looked at the card and said nothing. He kept the number seven. He kept the broken post. He kept the third line of mud. None of them went in a book, and all of them went in his head where the other numbers lived. The train came into the station with its hum and its apology and took them back across the continent they had crossed the day before. Felix slept. His bow case was under his head. Eden watched a lamp come on in a field. He put his hand over the card in his pocket. He kept the seven under his fingers. The conductor came through with his lamp. He said Solmarch next. The train slowed. The sound went through the floor. It went into Eden's teeth. He kept his hand on the card. He opened it. Seven. He shut it. Grey fields moved past the glass. A cow stood in one field. It did not look up. A child waved from a gate. Eden raised two fingers. That was all the answer he had. The child kept waving. The gate went away. He saw a white house by the track. A dog ran at the fence and turned back. A lamp went out in the field. Felix woke and asked if they were there yet. Eden said not yet and held the card flat against his knee until the train reached the platform and the doors opened onto the cold term air. He stepped down. Felix followed. The card stayed in his hand. The hum stayed in his teeth.
+"Good morning," said Bertram. "It is a cold road for a day such as this."
+
+The lead bandit did not know what to say. He looked at Bertram's gloves, and his hands, and his face.
+
+"Get out," he said again, more slowly.
+
+"Of course," said Bertram. "But first you should know that the horses are not ours. They belong to the Duke. He is particular about them, and about the people who take them."
+
+One of the rifle men raised his gun.
+
+Bertram moved.
+
+It was not fast. It did not need to be. He took one step forward, and then another, and his hand went into his coat and came out holding a spoon. It was an ordinary silver teaspoon, with a bent handle. He flicked it once, very lightly, toward the rifle man.
+
+The rifle jerked out of the man's hands. It spun through the air and landed in the grass at the side of the road, and the man staggered, clutching his wrist.
+
+"Nobody else need hurt themselves," said Bertram gently.
+
+The other rifle man fired.
+
+The shot cracked across the road. It went wide and hit the stone bridge rail with a flat sound. Bertram did not even turn his head.
+
+The gun misfired. It made a small, wet click, and no bullet came out. The man stared at it in horror, and fired again, and it clicked again, and then the whole cylinder came apart in his hands with a puff of grey smoke.
+
+"That was unlucky," said Bertram, sounding sorry for him.
+
+Then Eden got out of the carriage.
+
+* * *
+
+He did not draw anything. He did not need to. He walked round the carriage in plain school clothes and stopped at the edge of the road, with his hands at his sides, and the bandits turned to look at him.
+
+They saw a tall, quiet boy with dark hair and a closed face. They saw nothing else.
+
+"Who are you?" asked the lead man.
+
+"The young master," said Bertram, from behind him, in a voice that was almost fond.
+
+The lead man laughed, nervously. Then he lifted his knife.
+
+Eden stepped forward and took the knife out of his hand. He did it smoothly, the way a man takes a pen from a child, and turned the blade so the flat rested against the bandit's wrist. The man sat down in the grass with a grunt, holding his arm.
+
+The other four looked at each other. Then they threw their knives on the road and ran back the way they had come, over the hill, without a backward glance.
+
+The rifle man in the grass was still holding his wrist. Bertram stooped and picked up the first rifle, and checked it, and handed it to Eden with a small nod.
+
+"Shall I take them to the constable?" asked Bertram. He said it as though the question were an afterthought, and the men in the grass did not answer him.
+
+"Yes," said Eden.
+
+
+"Of course, young master."
+
+* * *
+
+The Duke met them at the door of the great hall with his arms open wide. He was a big, loud, cheerful man with a red beard and a voice that carried to the far end of the lake. He wore a dressing gown over his shirt, and slippers on his feet, and there was a napkin tucked into his collar.
+
+"My boy!" he roared. "My boy! Come here and let me hug you! You've grown! You've got thin! Greta, he's thin! Look at his cheeks!"
+
+Eden allowed himself to be hugged. It was a long hug, and it smelled of soap and roast meat, and the Duke's arms were strong.
+
+Then the Duke held him at arm's length and looked at his face, and his eyes went strangely soft.
+
+"Your mother used to have that look," he said, very quietly.
+
+Then he stopped.
+
+His mouth opened, and something in his face shifted. His eyes went past Eden's shoulder to the window, and the lake, and the dark pines on the far hill, and he swallowed.
+
+"Your mother had w—" he began, and stopped again. He laughed, too loudly, and clapped Eden on the back. "Well! Never mind that. Come and eat!"
+
+At the far end of the hall, Greta Vos was standing still at the kitchen door. The silver ladle in her hand had slipped. It was on the floor, and it rang once against the stone, a small bright sound.
+
+Eden looked at it. He thought of the Duke's face, the way it had gone soft and then closed, like a door in a wind.
+
+Then the Duke laughed, a great rolling laugh that filled the whole hall, and somewhere in the high dark rafters a bell rang once, very clear, though there was no bell there.
+
+Felix, standing behind Eden with his mouth open, went very pale.
+
+"Did you hear that?" he whispered.
+
+"Yes," said Eden.
+
+Felix did not say anything else. He picked up the silver ladle from the stone floor and gave it back to Greta, who took it without a word and went into the kitchen, and the great hall went back to its noise and its roast smells, as if nothing at all had happened. "But give them their coats first. It is cold."
+
+* * *
+
+At supper there was a tea war. It began over the blue pot and ended over the good china, and it was conducted entirely by Greta Vos and the Duke, with Pim and Odessa, the junior maids, acting as messengers. Pim said the Duke had hidden the leaves in his boot. Odessa said Greta had put a pinch of salt in the sugar bowl on purpose. Greta said nothing at all and poured Felix a third cup, and the Duke went red to the ears and laughed so hard he had to put his napkin over his face.
+
+"Tea is a matter of honour," announced the Duke, from behind the napkin. "Greta, you cheat."
+
+"I do not cheat. I brew," said Greta. "There is a difference, and I am not giving you the kettle back."
+
+Felix, who had been trying very hard to keep a straight face, gave up and laughed out loud. Eden watched the two of them argue over the teapot, and found, to his surprise, that the corner of his mouth had moved.
+
+That night, Felix stood at the window of the guest room, looking out at the dark lake. He had been quiet at supper, after the tea war. He had eaten three helpings of honey-rye and said nothing at all about the bandits, or the bell, or Bertram's spoon.
+
+Eden sat on the bed, unlacing his boots.
+The house settled slowly around them. Somewhere below, a door closed, and Pim and Odessa giggled on the back stair, and a clock struck eleven in the great hall with a deep voice that seemed to belong to the house itself.
+
+"Your family is loud," said Felix at last, without turning round. "All of them. Loud and warm and always shouting about bread."
+
+"Yes."
+
+"And you are quiet. You are the quietest person I have ever known. You were quiet on the road, and you were quiet when the bandits came, and you were quiet when your father looked at you as if you were someone else." Felix turned, and his face was serious, and not joking at all. "So tell me, Eden. Which one is the act?"
+
+Eden looked at his boots for a while.
+
+He did not know how to answer. The honest answer was not short, and it was not kind, and he was not sure Felix was ready for it.
+
+"Both," he said.
+
+Felix waited. Then he nodded slowly, as if that were the answer he had expected, and turned back to the window.
+
+"Good," he said quietly. "Then I'll keep the bread for you."
+
+Eden finished unlacing his boots. He did not sleep for some time. Outside, the wind moved over the lake, and the old house creaked its way through the night, the way a family does when it is glad to have its guests, and a little afraid of what they might find out.

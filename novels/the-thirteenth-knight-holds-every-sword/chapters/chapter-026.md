@@ -1,103 +1,173 @@
-# Chapter 26: On Purpose
+# Chapter 26: Roof Dance
 
-The Justiciar Seal took statements from the waiters and from the band and from four guests who had seen a dark shape near the stage, and none of the four could agree on the shape, so the clerk wrote dark shape and drew a line through it and wrote smoke instead. A guard asked the bandleader if the fourth note had been in the song, and the bandleader said it had not. The guard wrote that down because a wrong note was a fact he could put in a box. By the time the last guest left, the hall had forty lines of report and no line that said what had happened on the stage.
+It was past midnight when Lysette climbed the stair again.
 
-The band had started again after the hall was counted, and from the roof it sounded like three notes played by people who had forgotten the fourth. Eden sat on the rail with his coat up to his chin and his left hand in his pocket. The cold had gone from his fingers but the place where the gauntlet had been still felt covered.
+Eden was still on the roof. He had not moved from the rail since the Seal guards had carried the last Embers down to the carriages. The Atrium below was quiet now. The band had stopped. The lanterns had been relit, one by one, by men on ladders, and their gold light lay on the marble again, though the smoke still hung in the high corners of the glass dome.
 
-Lysette came through the iron door and shut it behind her. She stood in the doorway for four breaths before she walked to the rail. She kept a gap of two feet between them on the narrow rail and because she had sat there before the Ball with a question in her mouth that she had not asked. Below them the guests were leaving in lines. The Justiciar Seal guards were writing in books. A man in a plain coat by the wall hanging was saying something to a clerk and then not saying it.
+He heard her boots on the iron steps. They were slower this time, and not quite steady.
 
-"Forty out," she said. "Thirty-nine alive when we started. Nobody lost after the count."
+She stepped out through the door and stood there with her hand on the frame, as she had before. Her grey gown was smudged with soot at the hem. There was a long streak of ash across one cheek, and her hair had come down from its pins on one side. She had lost one of her gloves. The bare hand she kept against her chest was red with cold.
 
-"Good."
+She did not come straight to him.
 
-"That is not the word people use when forty people are nearly killed."
+She stood in the doorway, looking at the frost on the glass, and she was breathing hard. Her hand on the door frame was white at the knuckles.
 
-"It is the word I have."
+"Lysette," said Eden.
 
-Lysette took the white handkerchief from her pocket and put it on the stone between them, and the cloth had been washed and folded. The silver feather in the corner had been pressed flat under something heavy so it lay straight. "I washed it on Thursday," she said. "It came clean. The brown mark was my thumb, not the cloth."
+"Don't," she said. "Don't say anything yet."
 
-Eden looked at the handkerchief and did not take it. "You kept the feather."
+He did not say anything.
 
-"You gave the cloth with the feather on it."
+She came out along the walkway, carefully, and stopped at the rail, a little way off from him. The same careful space as before. Then she let go of the rail and pressed her bare hand flat against her chest, where the locket lay under the grey silk, and held it there.
 
-"I gave you a cloth."
+"I was on the north stair," she said. "With the Seal officer. He kept saying 'stay back, miss' and I kept saying 'I am the vice-chair of the Committee,' and he kept not caring. And then the smoke came up through the stair door." She swallowed. "And I could not see anything. Anything at all."
 
-"That is what you keep saying." She put one hand on the stone beside the cloth and looked down at the hall. "A cloth with a feather is a cloth with a feather. It is not a secret and it is not a promise. But I kept it for eight days, and you let me. That is a kind of answer even if you will not write it down."
+"I know."
 
-The band played the three notes and stopped. Someone below laughed and then the laugh went away. The roof had only the sound of the wind in the apple tree at the far end where Lysette had left her gloves weeks ago.
+"You don't know." Her voice was very low and very sharp. "I was looking at the glass roof, the whole time. Every second. And there was smoke, and frost, and a noise like a bell. And I could see a shape. Dark, tall. With a shield over its head." She looked at him then, straight, her eyes bright. "It was you."
 
-"Your hand is shaking," she said.
+Eden said nothing.
 
-"It is cold."
-
-"It is not cold on this roof. The lamp is warm." She put two fingers on the back of his hand and left them there for two seconds. "You came down from the stage and up this stair and you did not touch the rail once, and your hands are shaking."
-
-"I used the shield."
-
-"You took a blow on the shield." Lysette took her fingers back. "Valerius told the guard that the man in black took a blow on Exa's ring and walked out of a hall with forty hostages. He did not say who the man was. He wrote it in a report and gave it to the king's man."
-
-Eden looked at the hall below. "Then it is in a report."
-
-"It is in a pile." Lysette shut her book. "That is how secrets stay secret. Not by hiding. By burying them under paper. Ysolde taught me that."
+Lysette took a breath. It shook on the way in.
 
 "Were you up here the whole time?" she asked.
 
-Eden looked at the rail and at the hall and at her hands. He gave the one answer that was short and true and did not open the door. "No."
+The question was simple. It had only one answer that was true and one that was safe. He had told her the truth about roofs before. He did not want to lie to her now.
 
-She waited for the rest. None came. She took it, because she had taken it before in the lamp-house and in the corridor and on the stair. She put the handkerchief back in her pocket because he had not reached for it. She said, "Then you were somewhere I cannot ask about."
+"No," said Eden.
+
+She did not move. She only looked at him, and the bright look in her eyes did not change. But the hand on her chest tightened, the fingers closing on the silk over the locket, and she let out a slow breath through her nose.
+
+"No," she repeated quietly.
+
+"No."
+
+"Thank you for not lying," said Lysette. "I would have known. You are the worst liar I have ever met, Wren. You are always too precise."
 
 "Yes."
 
-"Fine." She stood and held out both hands. " Dance with me."
+"Good." She turned her face back to the glass. "Then I will not ask where."
 
-"We are on a roof."
+She was quiet for a while after that. Eden let her be quiet. The cold had gone into both of them now, and neither of them moved toward the stair.
 
-"You are on my foot already." She took one of his hands and put it on her shoulder and kept the other hand in her own. She moved one step to the left, and his boot went over her shoe because he had not moved fast enough. "You're on my foot."
+* * *
 
-"On purpose."
+Lysette's dress had soot on the hem, and it looked like a torn hat that had lost its ribbon.
 
-"No." She laughed once through her nose. "You are terrible at this."
+The band had begun again below. It was a slow waltz, soft and faint through the glass. Somebody on the floor laughed, a long way off, and then the sound of voices rose and fell in the warm air coming up through the roof vents.
 
-"I have never danced."
+Lysette stood very still at the rail. Her shoulders were stiff under the grey gown.
 
-"I know." She moved them in a small circle on the stone with the rail at their backs. She counted under her breath because counting was what she did when a thing had no rules she could write down. She got to four and started again at one. The band below played the fourth note by mistake and then corrected it. Lysette said the band had done that once at the dress rehearsal too. Eden said he had heard it, and she said of course he had heard it because he heard everything.
+"I had a dance planned," she said. "Did you know? Seraphine arranged it. A second-year boy named Hollis, who sounded very keen and very frightened. I was going to say yes to him, just to prove I could." Her mouth twitched. "Then I didn't. I did not want to dance with someone who was frightened of me."
 
-"Left," she said, and moved him left. "You are counting my steps."
+"You did not dance tonight."
 
-"One, two, three."
+"No. I climbed the stair instead." She tilted her head to the sky. "And now I am standing on a roof in a dress with soot on it, talking to a boy who says *no* when I ask a question. I think it is the most honest evening I have had since September."
 
-"Stop counting and listen." She played the three notes under her breath and waited for the fourth, and the fourth did not come. She said the band had done that at the rehearsal and the bandleader had said it was a mistake and the Duke had said it was a new arrangement, and both had written it down differently, and that was why the Duke was the Duke and the bandleader was the bandleader. Eden said nothing and moved when she moved. Her shoe came over his again twice, and neither of them said on purpose a second time.
+Eden looked at the band through the glass. He could see the floor below, the couples turning slowly under the lamps. The lamps threw their light across the marble in long gold bars, and the crowd moved between the bars like people walking through a warm field. Felix was dancing with Seraphine near the north wall, very carefully, and she was laughing at him with her head thrown back. Rowan was dancing with Clara. He had stepped on her foot twice already, and she had not minded at all.
 
-The circle came round under the apple tree and stopped there. The gloves were still on the lowest branch where she had left them. The handkerchief was in her pocket, and the hall below was emptying into the night. Lysette put her head against his shoulder for three seconds because the dance had turned that way and she did not lift it. Eden looked over her hair at the grey line over the south and counted the seconds until she moved away.
+"Would you dance with me?" Eden asked.
 
-"Thank you," she said.
+Lysette went completely still.
 
-"You said that like a word from a list."
+"On the roof," said Eden. "Here. There is no one to see."
 
-"Then I will say it wrong on purpose next time." She stepped back and took her gloves from the branch and put them on. The left glove had a small green stain on the thumb from the herb bed. She did not try to rub it out. "I am going down before they send another Committee search party."
+She turned slowly to look at him. Her face was pale and sharp in the cold light, and something moved behind her eyes, quick and startled and unwilling.
 
-"They will ask why you are on the roof."
+"You do not dance," she said.
 
-"I will write that I was checking the roof." She picked up the burnt lantern frame that Rowan had left there and held it by the wire. "That is a record, not a story."
+"I have never tried."
 
-Rowan came up the stair before she reached it with his hair standing up and his coat missing one button, and he stopped when he saw them on the rail and said, "There you are."
+"That is not an answer."
 
-"Here," Lysette said.
+"It is the true one."
 
-"The Duke is looking for a girl in a dark gown."
+For a moment she only stared at him. Then she made a small sound that was almost a laugh, and shook her head, and put her bare hand out, palm up, the way she had held it out for the pass card and the bandage roll.
 
-"He has four daughters and two nieces."
+Eden took her hand.
 
-"Yes." Rowan looked at the handkerchief in her pocket and then at Eden's hands, and he decided not to ask, which was a new thing for him and cost him visibly. "Clara is in the hall with the wounded from the kitchens. She says the frost on the glass will be gone by morning and she wants to know who cut it."
+It was cold, and it was very steady now. He put his other hand at her waist, very carefully, and she set her other hand on his shoulder. Neither of them knew where to look.
 
-"Tell her a lamp did."
+There was no music on the roof. There was only the faint waltz through the glass below, and the soft creak of iron in the frost.
 
-"I did." Rowan grinned. "She said only one person on this roof tells jokes that badly." He went back down, and his boots made four beats on the stone, and Lysette waited until they were gone.
+They began to move anyway. A step, a turn, another step. Eden had watched other people do it for years from the edge of rooms, and he did not know how it went. He only followed the rhythm of the music he could hear through the glass, and kept his feet close to hers.
 
-She went down the iron door and the stair took her in four beats. Eden stood under the apple tree with the place on his shoulder still marked by where her head had been. He put his hand there for one second and took it away because it was data and data did not need to be held.
+"You're on my foot," said Lysette, after the third turn.
 
-He lay down on the wall with his coat up to his chin. The war dream did not come. The banners did not come, and the bell did not ring, and the locked door with the silver hairpin stayed shut somewhere he did not visit. He slept with no dream for the first time since he could remember. When he woke it was past midnight and the band had gone home and the roof was quiet except for the bee that lived in the thyme and was asleep too.
+"On purpose," said Eden.
 
-On the stone beside the wall lay the handkerchief, washed and folded with the feather pressed flat. A pair of gloves on the apple tree with a green thumb. He had not put either there. He looked at the cloth for four seconds and then at the gloves and then at the stair door. He took neither, because a thing left on a roof was a thing the roof kept until the person who left it came back for it. He had learned that from Lysette without being told.
+"Liar."
 
-He went to the east rail and looked down at the hall where the hundred lanterns had gone out and the east lamps still burned in two long lines. The grey line over the south was where it had been all term. He counted the lamps until he had a number he could keep. Then he wrote nothing in any book because the only books he had were in other people's pockets. Below the rail, the kitchen door opened and closed three times and a woman's voice called a count of cups, and a man answered with a different number, and they argued until the count matched, which took six calls. Eden listened to the numbers because the numbers were ordinary, and ordinary things were easier to hold than a cloth on a stone. He took the count of cups into his head and added the four lamps and the two lines of east light and the one grey line over the south. The total had no meaning and he kept it anyway. When the kitchen door shut for the last time he put his hand on the stone where the handkerchief had been and left it there until the stone came warm, and then he turned over and slept. The trowel stayed in the herb bed. The gloves stayed on the branch. The handkerchief stayed on the stone. The roof kept all three until morning, and the bee in the thyme kept its own small count of the hours. When the first bell rang at six the bee was gone and the handkerchief was gone from the stone and the gloves were gone from the branch and Eden was still asleep with his coat up to his chin, and nobody on the roof could say which of the three had been taken first. He found the trowel still in the bed when he woke, and he left it there, because a tool in the ground was a tool that belonged to the garden and not to him, and gardens were things other people kept, and he watered nothing and went down to class quietly again too now.
+"You are the only person I have ever told the truth to, on a roof," said Eden. "I would not start lying now."
+
+Lysette looked up at him. Her face softened, all at once, in a way he had never seen before. It was not a smile, quite. But it was near one.
+
+And Eden smiled.
+
+It was small. It came and went quickly, like a light going on in another room. He did not decide to do it. It simply happened, and he felt it on his face, warm and unfamiliar, and then it was gone.
+
+Lysette saw it. Her hand on his shoulder went still.
+
+"Oh," she said softly. "There you are."
+
+They turned again, slowly, under the glass.
+
+* * *
+
+The dance ended when the band stopped, somewhere before the second hour. Lysette stepped back from him, and smoothed her grey gown with both hands, and looked at the soot on the hem as if it had personally offended her.
+
+"I have to go down," she said. "The Seal will want my report. And Okoru will want to know why I lost a glove."
+
+"Where did you lose it?"
+
+"On the north stair." She tucked her bare hand into her sleeve. "It doesn't matter. It was an old pair."
+
+She went to the door, and stopped there with her hand on the frame, as she had done twice before.
+
+"Wren," she said, without looking back. "Get some sleep. You look like a boy who has been awake for a week."
+
+"I have not slept properly for a while."
+
+"I know," said Lysette. "That is why I am telling you."
+
+He listened to the bell fade over the roofs. Somewhere, a cart was already rolling toward the morning market, and the first baker was lighting his ovens. The old city was waking up, one ordinary sound at a time. It was a comfort he had not expected, and he did not try to name it.
+
+The door shut softly behind her. Her steps went down the stair, quick and steady, until they were gone.
+
+Below, the Atrium was emptying. The carriages of the guests moved slowly out through the gate, their lamps swaying in the frost. The Seal officers stood in a row by the north doors, writing. Eden watched the carriages until the last one turned into the lane, and then he watched the empty glass for a while longer.
+
+* * *
+
+* * *
+
+Eden did not go to the dormitory straight away. He went back to the roof, to the cold stone by the telescope with its missing lens cap, and he sat there with his back against the wall until the sky over the old city turned from black to grey.
+
+He thought about the dance. He thought about her hand on his shoulder, and about the way her breath had come short when he smiled. He thought about the Seal officer's voice on the north stair, and about the sound of Lysette's shoes on the iron, quick and steady, going down. He thought about the glass roof, and the frost, and the Embers climbing the stair, and the card they had talked about. He could not find a plain fact in any of it that he wanted to write down. He wrote nothing down that night. For the first time since the autumn, he did not feel that he had to.
+
+He slept, after a while, on the cold stone. It was not a long sleep. But when the war came, it did not come. There were no banners, no ash on his tongue, no endless grey field. There was only the sound of a waltz through glass, and a voice saying *there you are*, quiet and surprised.
+
+When he woke, the sun was on his face, and the war had not come back.
+
+At dawn Eden came down from the roof and walked through the old kitchen garden behind the chapel, because it was on the way, and because the apple trees there had dropped their last leaves.
+
+He saw the glove first.
+
+It was grey, too large for a girl's hand, and it hung from a low branch of the nearest tree, the fingers curled loose in the frost. It was caught on a twig, and it moved a little in the cold morning air.
+
+Eden stopped.
+
+Then he saw the second glove, lying on the path below, neatly folded.
+
+He looked at the path for a while.
+
+Then he saw the glove on the branch was not empty. Something was caught in its fingers, soft and white, folded small and tucked in against the palm.
+
+Eden reached up carefully, and took the glove down from the tree, and shook it. The handkerchief fell into his hand.
+
+It was the same one. He would have known it anywhere. The feather was still in the corner, but it was brighter now, and the linen smelled of soap and frost, and it had been washed, as she had promised, three times over.
+
+Eden stood in the cold garden with the handkerchief in one hand and the glove in the other, and he did not move for a while. A blackbird landed on the chapel wall above him, looked down with one bright eye, and flew off again without a sound. Somewhere beyond the wall, the first carts were rattling toward the river.
+
+Then he folded the handkerchief again, carefully, and put it back into the grey glove, and tucked the glove inside his coat, against his chest, on the left side.
+
+He did not put it back on the tree.

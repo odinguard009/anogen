@@ -1,3 +1,235 @@
-# Chapter 99: The Letter in the Envelope
+# Chapter 99: The Last Paper
 
-The term closed with the ordinary sounds of a school packing itself away,. and the group sat on the step outside the hut with their crates. and their cards and the last of the light going off the Wall. to the south, and Rowan had his shield against the step and his. spear in the grass and his hand near Clara's sleeve without touching it,. which was a thing he had been doing since the garden and had. not yet named, and Clara had her arm out of the sling and. her sleeve loose where the wound had been closed and her staff across. her knees, and she said the physicians in the capital would look at. the grey edge when they came back in the autumn and that she. would let them, and Rowan said a physician who wrote the word grey. would be asked to explain it, and Clara said a physician who could. not write a thing had no business closing a wound that had it,. which was a sentence with two parts and both were true and neither. of them argued about it afterwards, because a person who had carried a. shield for another person all term had earned the right to say one. true thing without being asked to defend it, and Felix wrote the number. of the sentence on his card and crossed out the word joke because. a true thing said between Rowan and Clara was not a thing a. joker could spend, and Seraphine came past the step with her count written. on her hand and stopped to look at them sitting there with the. space of a hand between their shoulders, and she said the joke count. had reached one hundred and sixty and that the best joke of the. term had been the one nobody had told, which was how she said. a thing about two people without saying what the thing was, and she. looked at Eden as she said it, not at Rowan or Clara, and. she looked at him for four breaths and then went up the stair. with her card in her pocket and no number written on it, and. Felix watched her go and said nothing because a jest directed at someone who would not smile had to stay where it fell, and Eden sat with his hands in. his coat and his head down and the wool at his throat and. did not look at anyone, because a person who had been looked at. by Seraphine and by Lysette in the same week was a person who. had two questions waiting in two different places and no answer that would. fit either one, and he had been carrying such questions since the roof. in the start of the year and had got very good at leaving. them where they were,. and the group went on with the ordinary noise of a last afternoon. with no drill and no lesson and no form to fill, and the. sky over the south held its grey line and the Wall kept its. cold and the grass by the apple tree stayed green out of season,. and the two worlds sat side by side in the yard where the. group had stood in a column for four years and had learned to. hold a stretch of stone without speaking, and a master came out with. a list of the names for the end-of-term board and read them out. because a master with a list read it whether anybody had asked for. it or not, and the board said eight at the bottom where it. had said eight in the start of the year and had said eight. in the rain and. in the frost and had been rewritten four times without the number changing,. and Rowan was two and Clara three and Lysette four and Felix nineteen. and the numbers sat in a column with the same gaps between them. that they had had at the start of the year, which was how. a board made a thing look unchanged while everything around it had moved,. and the group went up to the hall for the last bell and. took their places with the other students and listened to the headmaster say. that the spring term had been a good one and that the Seal. would be present at the gate in the autumn and that all students. were expected to cooperate, which was a word the headmaster used when he. did not want to say powers, and the boys went out talking about. the Concord and the Volkhovar envoy and the girl from the third year. who had heard that the Thirteenth Vigil had been seen in the capital,. and a boy said the Thirteenth had been seen by a clerk who. had been paid to see it and another boy said the clerk had. been paid by the Compact and a third boy said the Compact had. been fined and the fine was in the price of the light, and. Eden walked behind them with his hands in his coat and his head. down and his scarf under his collar and did not correct any of. it, because a person who corrected a story in a school corridor was. a person who would be asked to say where he had been when. the story happened, and he had been in a street with banners and. in a warehouse on a canal and in a cellar under a school,. and none of those places had a box on the form the headmaster. had read, and the corridor emptied and the yard emptied and the lamps. came on one row at a time and the Wall kept its grey. line where it had kept it since the start of the year, and. he went to the. step where Felix sat with the card in his pocket and the round. shield on his arm and the relic held inside his glove, and Felix. said one hundred and sixty-one was a joke that had been. told without words that afternoon and that he had written it down because. a joke that had been told without words was a joke that would. need to be remembered by somebody who had not heard it, which was. how a boy who kept a secret without asking kept the account of. the secret in a card that nobody else could read, and Eden said. that count was a number and Felix said all. numbers were numbers and that some of them were also jokes, which was. a true thing and a short one and the only kind of answer. they had ever traded, and they sat with their shoulders touching until the. bell rang for the evening and the last of the light went off. the south, and the afternoon gave the group three small things that. none of them wrote down, and each of them kept the one that. belonged to it. Rowan kept the sentence he had said to Clara about a physician who. could not write a thing having no business closing a wound that had. it, and he said it again to himself on the walk to the. hall because a person who had been given one true sentence in four. years wanted to make sure it stayed true, and Clara kept the way. his hand had rested near her sleeve without touching it, and she did. not put a word on that because a word would have made the. hand move away, and Felix kept that count on a card with no. words beside it because a joke that had been told without words was. a joke that needed a number if it was going to survive the. holidays, and Seraphine kept a blank card in her pocket with no number. at all because a joke that had been aimed at someone who. would not laugh was a joke that had to be left where it. landed, and she had been learning that all term without ever writing it. down, and Lysette kept an hour in her book above a page with. nothing under it and underlined neither, because a page left empty had said. more that year than any page she had filled, and Eden kept the. letter from Solmarch in his coat and the stub of a pencil beside. it and the card with one more and the square of paper with. the third line of the bill, and he kept the numbers in a. part of his head where they did not touch each other, because adding. them would have made the season look planned and it was not arranged,. and it would not be arranged until a hall in Solmarch was full. of delegates and an envelope had been carried out of a safe with. its seal whole and someone who had known his mother said the name. that had been kept out of a file for ten years, and he. had a season to get through before that and a last chapter of. this arc to finish, and he had been getting through seasons since the. start of the year by keeping the important things out of forms and. the numbers out of sums, and he was not going to change the. method now with the board outside saying eight for the last time that. year, and the group went to their beds with the term finished and. the autumn waiting and the rank eight board still standing in the wet. yard where the rain could reach it, and the boy at the back. of the line slept without the war dream for the fourth month running. and did not ask why the dream had gone quiet, because a quiet. thing was a thing a person could carry without explaining and he had. been carrying such things since he was twelve, and the girl two rooms. away slept with her hand on the empty page and her band straight,. and the boy with the relic slept with his fingers closed round it. because a thing given in a yard in the winter was a thing. held when the room it was for began to happen, and the Wall. kept its grey line to the south where a shape taller than the. clouds had once moved once and been still, and the lamps came on. in the yard and went off in rows and the grass at the. root of the tree kept its green out of season under a sky. that had begun to turn toward autumn, and the city went on buying. light at a price that held a fine the firm had paid and. foreign money it had taken, and the compact smile stayed ready in the. showroom where three stones showed a grey line that moved when the light. moved, and the boy who had counted those stones slept with the letter. under his coat and the wool at his throat and the number six. in his head, and nobody in the school knew that a secret note. written by a secretary on the back of a form had ordered him. to be present in a hall when a man from Volkhovar arrived, and. the note sat in a pile in the palace office where a king. would read it in the morning and ask again for an envelope that. had not moved from a blotter all season, and the white stag on. the wall watched the office with painted eyes and said nothing about the. letter in the safe or the silver key folded in it, and the. girl with the book had been named to a task force that would. sit in the autumn and ask her what she had seen, and she. had decided what to say without saying whose it was, and the boy. whose it was had been named for a hall he had never seen,. and neither of them had told the other, and the two of them. went into the last chapter of the arc with the same thing kept. out of the same kind of box, and that was enough.
+The last paper of the term was on tactics.
+
+It was set in the great hall, with forty desks in rows and the tall windows open to the yard. Eden sat at the third desk from the back. He had a pencil, a ruler and a clean sheet of plain paper. The clock on the far wall said nine.
+
+The question was simple. A bridge is held by thirty men. Ten carts come from the north, fast, with a banner on each one. What do you do?
+
+Eden read it twice. He did not write anything for a while. He looked at the river in his head, and the bridge, and the wooden rail on the north side where a cart could not turn.
+
+Then he wrote. He wrote eleven lines and counted them twice. He drew one small box for the water, and left the other side of the bridge empty, and wrote *no* beside it.
+
+A boy in the front row groaned loudly. The teacher looked up.
+
+At twenty to ten Eden stood, walked the length of the hall, and gave his paper to the teacher at the door. The teacher read the first line and raised his eyebrows.
+
+"Short," he said.
+
+"Yes, sir."
+
+"Good," said the teacher, and he sounded surprised.
+
+Okoru was waiting in the corridor, with his one arm folded and his stick under it. He did not ask what Eden had written. He only looked at Eden's hands, which were empty, and grunted.
+
+"Eleven lines," said Okoru.
+
+"You counted them?"
+
+"I counted the boys who came out before you. No boy came out after you." He turned toward the drill hall. "Come and eat. The cook has made a pie that is nearly the right colour."
+
+* * *
+
+The east steps were full at noon. The term was over for most of the students, so they sat on the warm stone with bread and apples, and no one stood up straight.
+
+Rowan came down from the gate with his shield under one arm. He stopped in front of Clara, who sat on the bottom step with a book closed on her knee.
+
+"Clara," he said. "Walk with me to the fountain."
+
+"Why?"
+
+"Because I want to say something where no one can hear it. The steps are too loud." He looked at the shield, and then at her. "Please."
+
+Clara looked at him for a while. Then she stood, left her basket on the step, and went with him.
+
+Eden watched from the top step, beside Seraphine. Lysette stood in the library doorway behind them with her list under her arm. She did not sit down. She looked at the fountain, then at Eden, then back at the fountain, the way a person looks at a clock they do not trust.
+
+Seraphine passed Felix a sugared almond from her pocket. He ate it slowly, so she would have to watch him do it.
+
+Seraphine had a paper bag of cherries on her lap. She ate them one at a time and put the stones into her palm.
+
+"He is going to say sorry," said Seraphine. "Badly. With his whole face."
+
+"Yes."
+
+"And Clara is going to say it was not all his fault."
+
+"Yes."
+
+"Then they will both be sad, and then they will both be happy, and it will take the whole afternoon." She dropped a stone into the grass. "It is a very slow way to be friends."
+
+"It is the only way they know."
+
+"Yes," said Seraphine. For once she did not make a joke.
+
+* * *
+
+Eden went down the steps and stood by the gate post. It was close enough to hear, and far enough not to be in the way.
+
+At the fountain Rowan held his shield against his chest with both hands, the way a boy holds a book he has not read.
+
+"I stood in the wrong place," he said. "In the spring. At the sand. I walked into the fence because I wanted you to watch me. You watched me, and you were not happy, and I told everybody it was a good fall."
+
+Clara did not answer. She looked at the water.
+
+"You told me," said Rowan. "On the steps, with the basket. You said you were tired of standing in the wrong place. I heard you. I did not understand you." His ears went red. "I think I do now. You stood where I could not see you, for a whole year, because I was too busy being brave."
+
+"Yes," said Clara quietly.
+
+"I am sorry."
+
+"I know."
+
+"Is that all you are going to say?"
+
+Clara pulled her left sleeve up to the elbow.
+
+On the inside of her wrist there was a faint brown mark, the size of a finger. Rowan saw it. His eyes went wide. He took one step back, and his shield knocked against the rim of the fountain with a loud clang.
+
+"That is not the Hush," said Clara. "Do not make that face. Your whole face is thinking it."
+
+"Then what is it?"
+
+"The kitchen stove. The big black one by the bread." She turned her wrist to the light. "In the spring. I took the iron pan by the handle and did not let go fast enough. It was red for two weeks. Now it is only brown. It hurts when the cloth rubs it, so I wear the sleeve down."
+
+"You did not say anything for three months."
+
+"No."
+
+"Why not?"
+
+"Because you were busy being brave," said Clara. "Every time I opened my mouth, you were standing in front of me, telling me how proud I should be of you."
+
+Rowan laughed. It came out wet and surprised, and he put his hand over his face.
+
+"I would have," he said through his fingers. "I would have dropped the shield in the fountain."
+
+"Yes."
+
+"Does it still hurt?"
+
+"Sometimes. Put the shield down, Rowan. Please."
+
+He put it on the stone. Then he sat on the fountain rim with his hands between his knees. After a long pause, Clara sat beside him. She was not close. She was close enough that their shoulders nearly touched.
+
+"Stand beside me," she said. "That is all I ever wanted. Not in front. Not behind. Beside."
+
+"I can do beside," said Rowan. "I am quite good at beside."
+
+"You are very bad at beside."
+
+"Then teach me."
+
+Clara did not answer. But she did not get up, either.
+
+Eden turned and walked back up the steps. He did not look at the fountain again. It was theirs now.
+
+* * *
+
+That afternoon Eden walked down to the mill race, where the water ran fast and brown under the wooden bridge.
+
+Felix was on the bridge with his elbows on the rail. He did not turn round.
+
+"You are walking like a man with a notebook in his coat," said Felix.
+
+"I have a notebook in my coat."
+
+"Then come and look at this." Felix held out his hand, palm up.
+
+On his palm was a flat silver disc, the size of a coin. One side had a bird on it, worn almost smooth. The other side had a thin ring, scratched many times, as if by a thumbnail.
+
+"Where did you get that?" asked Eden.
+
+"From the mud. Under the river wall, by the iron ring, after the parade, when the banner went down. It was lying in the grey dust like a coin somebody dropped and did not come back for." Felix turned it over. "No one else saw it. Everybody was looking at the front."
+
+"The Seal will want it."
+
+"The Seal wants everything. It wants my boots, and my gloves, and the buttons off my good coat." Felix closed his hand. "This one I am keeping."
+
+"Why?"
+
+"Because I found it. And because it is warm." He looked at his fist. "It is cold everywhere else in this city, Eden. The river is cold. The stones are cold. The bridge is cold through my boots. And this is warm in my hand, as if somebody has just put it down."
+
+Eden said nothing.
+
+He thought of the parade: the banner folding down into the black crack, and the shadow stopping short of the rope. He thought of the river, and of a thin light that had come up off the water, pale and gold, for the length of one breath. No one in the street had seen it. Eden had seen it, and had not written it down.
+
+"You made a light," said Felix quietly. "At the parade. When the banner went into the water, the river went gold for a second. Under the bridge. I saw it from the stones."
+
+"I did not see a light."
+
+Felix nodded slowly, as if Eden had given him the right answer on a test.
+
+"Good," he said. "Then I did not see one either."
+
+He put the disc into the inside pocket of his coat and buttoned the pocket shut. He rested his elbows on the rail again. He did not say anything else about the light. He did not look at the notebook in Eden's coat, though Eden knew he had seen the shape of it.
+
+"The term is over," said Felix after a while. "Did you know? Finished. Shut. No more bells, no more lists, no more Okoru shouting about our feet."
+
+"I know."
+
+"Then tomorrow we are nobody's students," said Felix, and grinned, very briefly. "We are only the Vigil. Which is worse."
+
+* * *
+
+That evening the library was nearly empty. The lamps were lit, the tables were bare, and the last clerk had gone home with a basket of wet umbrellas.
+
+Lysette sat at the end of the long table with her list open. She had not written anything new on it since the morning. Her pencil lay across the page, unused.
+
+Ysolde came in at eight.
+
+She did not sit down. She stood at the end of the table in her grey office coat, with the lamp on one side of her face. In her hand was an envelope.
+
+It was thick and cream-coloured, with no crest. There was one line on the front, in a small, neat hand. *Cadet E. Wren. To be opened at Solmarch.* The wax on the back was black and plain, and pressed flat.
+
+Ysolde set the envelope on the table in front of Eden and took her hand away.
+
+Eden did not touch it.
+
+"Who wrote it?" he asked.
+
+"I did," said Ysolde.
+
+Lysette looked up. Her pencil stopped on the list.
+
+"Then why does it say Solmarch?"
+
+"Because that is where it will be needed." Ysolde folded her hands in front of her coat. "And because the man who asked me to write it will not be at Solmarch to ask me what I meant."
+
+"What did you mean?"
+
+"That is the question," said Ysolde. "I have not decided the answer yet."
+
+Lysette made a small sound, not quite a laugh. Ysolde ignored it.
+
+"Do not open it before the second of next month," she said. "Do not show it to Halberg. Do not show it to the girl with the list."
+
+"Lysette is sitting here."
+
+"Yes, Wren. I can see her. She has been listening since I came through the door." For the first time that day, Ysolde's mouth moved, very slightly, in something close to a smile. "If you open it early, they will know. The man who sent me will know, and he will know who told you. Then the first people he sends to the water will be the people sitting across from you."
+
+Lysette put her pencil down, carefully, beside the blank square at the bottom of her list.
+
+"Ma'am," she said. "Who is the man?"
+
+"Good night, Lysette," said Ysolde, and went out.
+
+The door closed softly behind her.
+
+Eden looked at the envelope for a long time. The lamp was warm on the back of his hand. Across the table, Lysette did not say anything, and did not write anything, and did not take her eyes off the envelope.
+
+Lysette wrote one word on her list, *Solmarch*, and underlined it twice.
+
+"You will not open it," she said.
+
+"No."
+
+"You want to."
+
+"Yes," said Eden. He did not say it any louder than that.
+
+He picked it up. It was heavier than it looked.
+
+He put it inside his coat, with the others, where the pocket was already full. It made the coat hang differently on one side.
+
+He did not open it.

@@ -1,15 +1,191 @@
-# Chapter 84: The Blank Form
+# Chapter 84: The Eve
 
-The eve of the parade had to be spent with nothing in the. hands that a clerk could read, so Eden went to the palace at. the sixth bell and sat in the outer office while Ysolde finished a. pile of forms that had to be signed before the council met in. the morning, and he counted what he could see. One case with the king's seal on the blotter. One pile for the morning. One pile for the filed. One blank form lying face up between the two piles with no writing. on it at all, and the blank form had a box for the. date and a box for the name of a person and a third. box that had no heading, which was the box Ysolde had left empty. in every report she had sent about the Wall and the warehouse and. the dead man with the grey arm, and Eden looked at the empty. third box for four breaths because a box with no heading was a. box a person could fill with anything they wanted and a box a. clerk could not say was wrong afterwards, which was how a secretary kept. a thing safe without ever writing the thing itself.
+On the evening before Founders' Day, Ysolde gave Eden a blank form.
 
-Ysolde came out with a pen in her hand and the pile for. the morning under her arm and put the pen down on the desk. where the blank form lay, and she said his report on the carters. would go into the filed pile in the morning and that the king. would be told that the Compact had been fined and the city was. quiet, which was a true sentence and not the whole truth and the. kind of sentence a secretary used when the whole truth would have needed. a third box, and Eden said a report with an empty third box. was a report a clerk would fill in if he found it on. a desk overnight, and she said that was why the blank form was. face up and the filed pile was on top of it, because a. clerk who came in to collect the morning pile would take the morning. pile and leave the blank form where it was, and a clerk who. came in to look for a thing nobody had asked for would find. nothing but a form with no headings, and she said that was all. the advice she had for him, which was how a secretary gave advice. without giving an order and made it impossible for a boy to say. afterwards that he had been told what to do, and he took the. pen from the desk and put it back in its stand because a. pen taken from a secretary's desk was a pen that would be missed. when the morning pile was signed, and she watched his hand go back. and said nothing, which was how a woman who had kept papers in. piles for twelve years let a boy make a choice that she had. already made for herself in the same room four years before.
+She did it in her office, with the door shut and the lamp lit. She did not look up from her desk when he came in. She only pushed a single sheet of thick grey paper across the wood, with one finger, the way she had pushed the report on the warehouse.
 
-She said the king had asked for the second envelope twice in one. week and that the second time he had not said next time but. had said bring it when the council is out, which was a sentence. with a date in it and a room in it and no envelope. in the hand of the person who would have to bring it, and. Eden said a king who named a room was a king who had. decided the time, and Ysolde said a king who decided a time was. a king who would keep it, and she put the pile for the. morning under her arm and stood at the brass door with her hand. on it for four breaths, and she said the safe in the inner. office still held a letter with a silver key inside and that the. letter had been unopened for ten years, and Eden said a letter unopened. for ten years was a letter whose contents belonged to the person who. had written it, and she said that was what she had told herself. every winter and that the person who had written it had been dead. for ten years and the boy it had been written to had slept. on a roof for most of them, and she went through the brass. door with the pile under her arm and left him alone with the. blank form and the case on the blotter, and he did not touch. the case because a boy who touched a sealed case the day before. a parade would be a boy who had been asked about it by. the time the parade was over, and he went out through the outer. office with his hands in his coat and his shoulders low and the. blank form still face up between the two piles where a clerk would. find it in the morning and file it under other because there was. nothing written on it to make him do anything else.
+It had a heading in neat black type. *Form 13-B. Incident report.* Beneath the heading there were four blank lines, and a box for the date, and a box for the time, and a box for a signature.
 
-The courier who had brought him was waiting at the palace steps with. his case flat against his coat, and he said he had been asked. to carry a parcel to the school and would Eden take it because. a courier who carried a parcel to a school gate was a courier. who did not have to wait while a master signed for it, and. Eden took the parcel and read the slip. It said six pairs of wool socks and one letter with a Duke's. seal on it, and the letter had two lines in his father's hand:. the boots on the estate were too big and the socks were a. plain kind, which was the same two lines he had written for the. birthday in the spring, and the third line where a father would have. put a sentence about a mother had been taken out before the wax. was put on, and a small space sat between the second line and. the seal where a person could see that a pen had stopped and. been lifted, and Eden folded the letter into his coat with the stub. of a pencil and the square of paper with the third line of. the bill on it and the card with one more on it and. the note from Ysolde, and all of them sat together without order because. a row that added up was a row a person could spend once,. and he had a parade to spend it on in thirteen hours, and. he went down the steps with the parcel under his arm and the. courier went away with an empty case that weighed less going down than. it had coming up, which was how the palace moved a thing from. one house to another without either person carrying it knowing what the other. had written on the slip.
+Nothing else was filled in.
 
-Lysette was on the school step when he came back with the parcel. under his arm, and she stood two feet away with her book shut. under her arm and her red band straight and held out the grey. scarf, and she did not put it into his hands but held it. between them so that he had to take it if he wanted it,. and he took one end and she let go of the other and. neither of them said a word about why it had been on her. neck in the spring or why it was being given back on the. night before a parade, and the wool was warm from her hand and. had a small crease in the middle where it had been folded for. four days, and he put it round his neck over his coat because. a person who put a returned thing in a pocket was a person. who had decided what it was and a person who wore it had. not decided anything yet, and she watched him put it on and wrote. the hour in her book and underlined nothing, and she said the second. sweep would be at the gate at dawn and that the officers had. been told to look for unlawful orders, which was a phrase a form. had used and a person had not, and he said a form that. looked for an order would find one in a room where somebody had. written the word rank on a board, and she said the board said. eight and that was the only rank a sweep would find unless somebody. wrote a different number on it, which was how a Committee officer told. a boy that a form could not read what was inside a person. and that she had not written what was inside him into any of. her boxes, and he did not thank her for that either because a. thank you would have made the silence between them into a thing with. rules, and she shut the book and went up the stair with her. band straight because she had a page with an empty space in it. and thirteen hours in which to decide whether to fill it, and the. empty space went up the stair with her and the scarf went round. his neck with him and neither of them said the thing that had. been between them since the Wall, which was how a question stayed a. question until the person who had asked it decided they no longer needed. the answer.
+"What is it for?" asked Eden.
 
-Okoru was at the fence with one arm under his coat and his. stick under his arm and he had watched the scarf go from her. hand to his neck without turning his head, and he said a thing. returned the night before a fight was a thing the person returning it. wanted carried into the fight, and Eden said a scarf was not a. thing a person carried into a fight, and Okoru said a shield was. not a thing a person carried into a fight either until somebody put. it in their hand, which was how a master turned a piece of. grey wool into a thing with a weight and left the boy to. decide whether he would carry it, and he tapped the fence twice with. his stick and went to the yard, and Eden stood on the step. with the scarf at his throat and the parcel in his hand and. the blank form in his coat and the number thirteen in his head,. and he did not add them up because a total would have made. the day look finished and the day had not yet begun, and he. had learned from Okoru and from Okoru's grandfather in a story told every. winter that a thing could be held with a thread if the person. holding it had chosen the same thing twice with a price attached, and. he had chosen the street with the banners and the carts with the. stones and the crowd with the cards, and the price had not yet. been named but he had carried it since the Wall without asking anybody. to name it for him, which was how a boy at rank eight. made a plan for a parade without putting a single word on a. form or a card or a page in a book that anyone else. would read.
+"It is for whoever is left to sign it," said Ysolde.
 
-At the evening bell the yard went quiet and the last light went. off the Wall to the south, and the students went to their beds. early because the parade began at dawn and a sweep would be at. the gate before the first bell, and Felix came up the step with. a card in his hand and said the number had reached one hundred. and fifty-one and that the last joke had been about a boy who. wore his scarf in summer, and Eden said it was not summer, and. Felix said a joke was a joke because it was nearly true and. not because it was true, and he put the card away without writing. the number on it because a joke about a person who was about. to walk into a street full of banners was a joke that might. need to be told afterwards when the street had emptied, and he went. to his bed with the card in his pocket and the relic on. his arm and no word about the light he had seen in the. snow in January, and the plain change in that night was small and. Eden kept it whole: a blank form lay face up between two piles. in a palace office, a letter from a father had a space where. a sentence about a mother had been taken out, a girl had returned. a scarf without a word and had gone up the stair with an. empty page in her book, and a boy had put the scarf round. his neck over his coat and gone to his bed with the number. thirteen in his head and the decision already made, which was how a. day got ready for a parade by leaving every important thing unwritten and. carrying it instead, and nobody in the school had thought to ask why. the quietest boy in the year had slept with his scarf on and. his hands under the blanket and the stub of a pencil in his. coat where a clerk would not look if he came through the gate. at dawn with a form that had a box for unlawful orders and. no box for the thing a person had decided in the dark before. morning.
+She said it quite calmly. She picked up her pen, and dipped it, and went on writing a letter that had nothing to do with him. The scratch of the nib on the paper was loud in the small room.
+
+Eden looked at the form for some time.
+
+"Do you want me to fill it in?" he asked.
+
+"No." Ysolde did not look up. "I do not want you to fill anything in. I want you to read it, and then fold it, and put it in your coat, and take it with you tomorrow. And when you have decided what it is for, you may sign it, or you may tear it up, or you may leave it in a drawer for a clerk to find in twenty years." She blotted the letter. "That is all."
+
+"That is not advice."
+
+"No," said Ysolde. "I do not give advice on the eve of a parade. It only makes people nervous."
+
+Eden folded the form, once, and put it inside his coat, beside the sample stone and the torn page from the ledger and the Duke's letter. He could feel the stiff edge of the paper against his ribs.
+
+"Thank you," he said.
+
+"Do not thank me," said Ysolde, still writing. "Thank the Seal. They printed the box."
+
+He was at the door when she spoke again, quietly, without raising her head.
+
+"Wren."
+
+He stopped.
+
+"There is a card on the board in the hall," said Ysolde. "A new one, pinned under the notice about the king's study. It says the Vigil is required to attend on the third day after the parade, and that the attendance will be recorded." She dipped her pen again. "I have not put it there. I want you to know that before you read it."
+
+"Who did?"
+
+"Somebody who thinks the Vigil has a face," said Ysolde. "Go to bed, Wren. You look like the stone in a lamp."
+
+* * *
+
+In the yard, Rowan was sitting on the low wall by the drill hall, polishing his shield with an old cloth. The new rim caught the last of the sun and flashed gold. He rubbed at the little silver lantern in its centre, slowly, as if it might come off.
+
+Clara was sitting beside him, with her hands in her lap.
+
+"I have been thinking," said Rowan, not looking up.
+
+"Do not," said Clara.
+
+"I have been thinking about the fountain," said Rowan, rubbing harder. "And the judges. And the sand. And the thing you said at the east steps, about standing in the wrong place." He stopped rubbing. "I am going to say thank you tomorrow. Quietly. Just to you. The way you asked me to be careful."
+
+Clara was silent for a moment.
+
+"That would be a start," she said at last.
+
+"It is a small start."
+
+"Yes," said Clara. "That is why it might work."
+
+Rowan looked at her then. His face was serious, and a little pink, and his eyes were not laughing at all. He held out the shield to her, carefully, with both hands, so that she could see her own reflection in the polished gold.
+
+"You can see yourself in it," he said. "Look. It is a good shield, Clara. It is only a shield, but it is a good one."
+
+Clara looked into the gold. Her reflection was small and pale and still.
+
+She did not smile. But she put out one hand, slowly, and touched the rim, just beside the silver lantern, and left her fingers there for a moment.
+
+"Thank you," she said, quite softly.
+
+Rowan went red to the roots of his hair, and did not say a word, which for once was the right thing.
+
+* * *
+
+Lysette was in the garden.
+
+She was sitting on the old stone bench under the bare apple trees, where her mother had sat in the spring with the black folder open on her knee. The evening was warm and still. The light was going gold over the wall, and the river below was a sheet of copper, and the buds on the branches above her head were just beginning to open into pale green.
+
+She had her list in her lap. It was closed.
+
+She did not look up when he came down the path. She only moved her shoulder, a little, to make room on the bench.
+
+Eden stood in front of her.
+
+He did not sit. He stood with his hands in his coat, and the wind moved the grass at his feet, and he waited. He had learned to wait for her, the way she waited for numbers to come right.
+
+She looked up at last.
+
+Her face was pale. Her grey eyes were steady, and tired, and they did not look at his face. They went to his throat, where the scarf was wound round twice, grey and soft and faintly marked with the smoke from the grain store and the mud of the old quay.
+
+She had not asked for it back since the Wall.
+
+She had not asked for anything.
+
+Lysette stood up.
+
+She did it slowly, the way she did everything now. She set the list down on the bench beside her. She stepped in front of him, close enough that he could smell the cold soap she used, and the paper from her desk, and the faint, sharp scent of the brass device in her coat.
+
+She lifted her hands.
+
+She did not speak. She did not say his name, or the time, or a fact about a number. She only took the two loose ends of the scarf between her fingers, and began, carefully, to unwind it.
+
+Eden did not move.
+
+She drew the wool away from his throat, slowly, one turn at a time. The air came cold on his neck. She folded the scarf over her arm, once, and then again, neatly, the way she folded the pages of her list.
+
+Then she put it inside her own coat, on the left side, beside the brass device and the folded invitation from the lodge.
+
+She did not look at him.
+
+She did not say *thank you*, or *do not thank me*. She did not say *you will need it on the stair*. She only stood there, with her hand flat on her coat, over the place where the wool was hidden, and waited.
+
+Eden felt the cold on his throat, and he did not reach for the scarf.
+
+After a while, Lysette picked up her list from the bench, and held it against her chest with both arms.
+
+"It is not for the parade," she said quietly. "It is for after."
+
+"After what?"
+
+"I do not know," said Lysette. "That is why it is for after."
+
+She turned, and walked back up the garden path toward the school, straight-backed, and did not look round. At the top of the path, under the arch of the side door, she stopped for one breath, with her hand on the frame.
+
+Then she went in.
+
+* * *
+
+Eden did not go to the dormitory.
+
+He went to the north stairs, and sat on the top step, under the tall window, where the lamps of the Long Stair were just visible in the distance, a line of soft gold points going up the hill in the dusk.
+
+It was the same step.
+
+It was the same place where, in the autumn, he had sat with the cold stone under his trousers and the old brass telescope beside him, and had heard her say *nobody has asked me to the Ball*. The same place where, on the Wall, in the spring, she had stood at the tall stone with her hands on the rail and asked him a question he had not known how to answer.
+
+*Do you think you would have liked her?*
+
+He had asked it of her, that night, at the stone. She had not known who he meant. She had only looked at him, steady and grey and patient, until he understood that she did not need to know.
+
+*I think I would have liked to meet her, Wren.*
+
+He had not asked her again.
+
+He sat on the step now, with his hands folded on his knees and the empty place at his throat, and he thought about the question. He thought about it the way he thought about everything, slowly, from every side, looking for the edges.
+
+He did not know the answer.
+
+He did not know what his mother had been like. He had a letter in his coat that said *your feet will be cold*, and a sum of four pairs of socks, and a blank line on a family page. He had a voice in the dark, singing a lullaby in a room with a candle, and a grey scarf that smelled of a girl's room. He had never once been able to picture the face.
+
+He did not know whether Lysette would have liked her.
+
+He only knew that Lysette had taken the scarf back, tonight, and had not said why, and that it was the first thing she had asked of him since the Wall.
+
+He sat on the step until the lamps on the Long Stair began to go out, one by one, and the river turned black, and the night wind came up over the wall and touched his bare neck, cold.
+
+* * *
+
+He did not sleep.
+
+He lay on his bunk, with his boots off and his coat under his head and the blank form folded against his chest. Around him the dormitory breathed in its sleep. Felix was snoring softly in the bed beside the window. Rowan murmured something in his dream about bread.
+
+At four in the morning, Eden heard the wheels.
+
+They were far away, down the hill, toward the river. A slow, steady rumble on the cobbles, like the sound of a barrel rolling along a cellar floor. Then a second rumble, behind the first. Then a third.
+
+He lay still and listened.
+
+Under the rumble there was a faint creak, of iron on iron, and a soft, hollow knocking, like a fist on a barrel from the inside.
+
+Felix's eyes opened in the dark, beside the window.
+
+"They have started," whispered Felix. "The carts. The first two are on the Grand Avenue already, and the horses are nervous, and one of the drivers is singing." He turned his head on the pillow. "Eden. Do you hear the knock?"
+
+"Yes."
+
+"It is the fourth cart from the left," said Felix. "Still. It is waiting for the shadow."
+
+Eden got up.
+
+He put on his coat, and buttoned it to the throat, and felt for the stiff edge of the blank form inside, and the cold place at his neck where the scarf had been. He did not look for the scarf. He did not need it.
+
+The window was grey. The first light was coming up behind the palace, over the roofs of the old city, and it lay pale across the glass. Somewhere far below, a bell began to ring, slowly, once, and then a second time, from the direction of the river.
+
+Founders' Day had begun.
+
+The parade would start at dawn.

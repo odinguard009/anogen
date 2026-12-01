@@ -1,8 +1,191 @@
-# Chapter 103: The Seating Chart
+# Chapter 103: Letters from home
 
-The third week was spent reading the two letters that had come from. home, because a boy who carried a letter in his coat and had. not opened the second one by breakfast would be a boy who opened. it in a corridor where somebody could see his face, and Eden sat. on the step outside the hut at the first bell with the Duke's. letter on his knee and Ysolde's note folded beside it and the scarf. at his throat, and the Duke Argentine's letter said the boots on the. estate. had been too big for a boy who had come back from a. Wall and that a new pair had been made with the measurement taken. from an old pair that the household had kept for nine years, and. the line had a joke in it about a boy who grew without. telling his father and the joke sat in the middle of the page. where a sentence about Liora had been taken out before the wax was. put on, and the space was small but a person who had been. reading forms since he was twelve could see where the pen had stopped,. and he folded the letter along the fold that the Duke had made. and put it in his coat with the stub of a pencil, and. he had not answered it because a letter that asked a question without. writing the question was a letter a boy could leave on a step. for four weeks without being rude, and Ysolde's note had one line on. a scrap of paper with the corner torn off where it had been. pulled from a form, and the line said that the Concord's seating chart. put the Volkhovar delegation opposite the Argentine seat and that a secretary who. had held two piles on a desk for years had let their corners. meet once. at a council table and had split them again the same afternoon, and. the line did not say what the two piles had been about and. did not say what a boy at rank eight was expected to do. about a chart, and he read it twice and put it with the. other papers where no master would ask to see them, and the two. letters sat in the same pocket with the stub of a pencil and. the card that said one more and the letter from Solmarch that asked. him to be somewhere in a hall, and none of them were joined. because a row of papers on a desk was a row a clerk. could file and a row of papers in a coat was a row. a boy could carry into a room where no clerk had thought to. look, and the morning bell rang and the yard filled with boys who. had been told that the seating chart for the honor guard would be. posted at the palace gate and that every boy would be expected to. know where he stood, and Rowan came up the step with his shield. under his arm and asked Eden whether a boy at rank eight got. a chair at the sitting or a place behind one, and Eden said. the chart would say and Rowan said the chart always said, which was. a true thing and a short one and the only kind of sentence. that survived a yard full of boys who wanted an answer that could. be repeated, and Clara came past with her staff in her hand and. her sleeve loose where the grey-edged wound had been closed and said Rowan. had been asking the same question since breakfast and she had told him. twice that the chart would say, and Rowan said a person who asked. a question twice was a person who wanted an answer and Clara said. a person who asked a question three times was a person who would. get a form, and he stopped asking because a form was a thing. the Committee had a box for and a box was a thing a. boy could not argue with in a yard, and Felix sat down with. a card in his hand and wrote the number two under the word. letters because a boy who carried two letters from home and had answered. neither was a boy who had a reason for each one, and he. said a reason with no words was still a reason and a card. with two on it was a card that kept both without joining them,. which was how the boy who kept secrets without asking learned to count. them, and Seraphine came past with a count on her hand and said. the third joke of the year had been made by the headmaster without. the headmaster knowing and that a joke made by a headmaster was a. joke a boy had to write down before it was lost, and Felix. wrote the number three on his card and crossed it out because a. joke told by a headmaster in the first month of a year was. a joke that would become a rule by the second month, and Lysette. came into the yard with a folded sheet in her hand and her. band straight and stopped at the chart nailed to the palace notice board. that a porter had carried over at the bell, and she read the. chart with her finger on the line that put Volkhovar opposite Argentine and. kept her finger there for four breaths, and Eden stood at the end. of the corridor with his hands in his coat and watched the finger. and did not move closer, because a boy who stood beside a girl. while she read a chart of houses was a boy who would be. asked which line he was reading, and he was reading the same line. she was reading and had been reading it since the note came, and. neither of them said the word opposite out loud because a word said. in a yard was a word a porter could carry across the river. before the bell, and the porter took the chart back to the palace. at the end of the break and put it in a case with. a brass corner, and the case went across the river with a guard. who walked beside it and looked at no one, and the sitting was. still three weeks away and the chart had already decided who would sit. opposite whom, which was how a room was arranged before the people in. it had taken their places, and the bell rang for the afternoon and. the group went to the exercises in the formation it had walked in. the west hall, and the formation had a gap at the back that. no master had named and that every one of the five had learned. to keep without being told, and Eden stood in the gap with his. hands in his coat and his head down and the wool at his. throat and counted the three weeks until the sitting and got twenty-one, and. he put the twenty-one with the six and the four and the eight. in the part of his head where numbers were kept apart, and a. total would have made the chart look settled and it was not settled,. and it would not be settled until a hall was full of delegates. and an envelope had been brought from a safe and a name had. been spoken by somebody who had known his mother, and he had a. letter in his coat that asked him to be somewhere in that hall. and had not told anybody about it, and one thing changed in that. day and he held on to it: two letters from home sat. in one coat with their questions unwritten, a chart on a board put. one house opposite another, and a girl with a book kept her finger. on the line for four breaths while a boy at the back of. the yard kept the same line in his head without saying a word,. and the yard emptied for the last exercise of the day with the. rain beginning to spot the chalk on the rank board by the gate,. and the eight at the bottom stayed where it was and the three. weeks went on counting down in a part of Eden's head that never. added anything up, and he went to the hall with the others and. took his seat two rows from the door and did not look at. the empty chair that the chart had put opposite the Argentine name, because. a boy who looked at an empty chair too long was a boy. who would wonder who would sit in it, and he already knew the. answer and was not going to say it where a porter could hear. him.
+The post came to the school at nine. It came in a grey canvas bag, and the bag was heavier than usual.
 
+The boy who carried it was the same thin boy who had brought the peace office's letter in the summer. He was not frightened now. He was only tired. He dropped the bag on the table in the hall with a thump. "Eden Wren, two letters, one parcel," he said. "The parcel is wet. I am sorry about that. It has been raining on the north road since the chapel bell."
 
-Okoru found him on the step after the exercises and stood beside him. with his stick under his arm and one arm held inside his coat,. and he said a chart was a thing a person could read without. asking anybody and that was why houses spent so much time arranging the. chairs, because a chair put opposite another chair said more than a minister. could say in an hour, and Eden asked whether a seat opposite a. house was a threat or an invitation, and Okoru said a seat was. a seat and the person sitting in it decided which one it was,. which was how a master answered a question without choosing either of the. answers the boy had offered, and he tapped the step twice with his. stick and went to the store where the shields were kept, leaving the. chart in Eden's head with the two meanings still sitting on it, and. a boy in the lower year came past with a practice blade over. his shoulder and asked whether the Volkhovar seats would have guards from the. school, and Okoru said the school would send five names to the palace. and the palace would decide which doors they stood at, and the boy. said a guard who stood at a door was a guard who could. not see the chair behind him, and Okoru stopped walking for four breaths. and then said the boy had learned something in one morning that most. masters learned too late, and he did not say which of the five. names he thought would be standing at the wrong door, and the boy. went away with his practice blade over his shoulder and a face that. showed he had been told he was right without having been told what. he was right about, which was how a lesson travelled from a master. to a boy in the time it took to walk from the step. to the store, and the afternoon went on with the ordinary scraping of. shields on stone and the rain stopping over the yard and starting again. over the palace across the river.
+"Thank you," said Eden.
 
-At the gate after the last bell the porter showed Lysette the case. with the brass corner that the chart had gone into and said the. palace had sent a second case an hour later with a slip that. named no house and no date, and she asked what the slip had. said and the porter said it had said one word and that he. had been told to hand it to the Committee officer on duty and. to nobody else, and he gave her a folded slip with the word. seated written on it in a hand she did not recognise, and she. wrote the word in her book above the empty page and underlined neither,. and she asked the porter whether the word had been written before the. chart went out or after, and the porter said a porter who carried. a case knew the order of the cases and this one had gone. out after, which was how a word arrived at a school after a. chart and made the chart look like a plan that somebody had checked. twice, and she took the slip under her arm with the book and. went up the stair with her band straight and her face set, and. the boy who had waited down the passage with his hands in his. pockets moved away before she turned, because a boy who was still standing. in a corridor when a Committee officer turned round was a boy who. would be asked what he had been waiting for, and he had been. waiting for the word on the slip without knowing what the word was. and was not going to say so in a corridor where the porter. was still locking the gate, and the gate shut with a sound that. went across the yard and stopped, and the two cases went across the. river in the cart that took the palace laundry twice a week, and. nobody in the cart knew that one of them held a chart and. the other held a word that would change how the chart was read. in the morning, and the boy followed the others into the hall and. sat two rows back with the figures in his head and the letters. in his coat and the chart in his head and said nothing, and. that was enough.
+"Do you know who sent it?"
+
+"Yes."
+
+"Good," said the boy. "Because the man at the post office said it came with a note that said *boots, do not sit on them*. He wanted to know if it was a joke." He shifted from foot to foot. "It is not a joke, is it?"
+
+"No," said Eden.
+
+The boy looked disappointed, and went away.
+
+* * *
+
+The parcel held a pair of black leather boots.
+
+They were beautiful. They had a high, soft shaft and a thick sole. There was a brass buckle at each ankle. A small crest was pressed into the inside of each heel. It was a black hound standing on a silver bar. Eden had seen that crest once before, on a door in the Duke's house, in the rain.
+
+He did not touch them for some time.
+
+Then he took one out, and turned it over, and tried it against his own foot. It went in easily. Too easily. There was a gap at the heel, two fingers wide. The toe sat far from the end of his toes.
+
+A folded note was tucked into the top of the left boot.
+
+It was written in large black handwriting. The ink had been pressed so hard that it came through to the back. The words sloped uphill, as if the writer had been in a hurry to reach the bottom.
+
+*Eden,*
+
+*The tailor says you are the same size as a man I once knew at nineteen. I said he was wrong. He said he would not be argued with. I said I would not be argued with either. So we have made them large. You will grow into them. That is what boots are for.*
+
+*Greta has stuffed the toes with socks. She says she will unstuff them the day you come home. She also says you have not written to her. She is cross about the honey-rye, which is going stale in the tin on the kitchen dresser. Please write to Greta.*
+
+*I am not allowed to say where the parade was on the day of the parade. The Seal has asked the papers not to. But I was in the crowd, at the back, with my hat down. I saw the banner go. I did not know what I was seeing. I am still not sure.*
+
+*I am proud of you. I have not said so, because you do not like it when I say so in front of people. I am saying it on paper, which you cannot stop me doing.*
+
+*Do not write back in a hurry.*
+
+*Yours, in the old way,*
+
+*A.*
+
+In the corner of the page there was a small drawing. It was a bear, badly done, standing on its hind legs. It wore a pair of slippers.
+
+Eden folded the note along its old crease and put it inside his coat.
+
+Then he looked at the boots again. He looked at the gap at the heel. He looked at the socks stuffed in the toes. He saw now that they were the grey wool socks Greta Vos had knitted for him the winter he was twelve.
+
+He did not laugh.
+
+He put the boots under the table, side by side, and went on with his morning.
+
+* * *
+
+The second letter was short.
+
+It was written on plain white paper, in a neat grey hand. Eden had seen that hand on a hundred notes in the last year. There was no crest. There was no greeting. There was one line, with a date under it, and the initial *Y*.
+
+*Your name is not in the file for the first sitting. I took it out myself, with my own pen, and I have put it in the drawer under my desk. It will stay there. Do not ask me why yet. You will know the reason when you are standing in the room.*
+
+Eden read it twice.
+
+He thought about the Seal's list in the library, with its neat black columns. He thought about the card on the notice board, with its badly drawn thirteen. He thought about the words *one cadet of the Vigil, to stand at the door*, in the peace party's cream notice.
+
+A file was a list of names. A name taken out of a file was a name somebody did not want the Seal to count.
+
+He folded Ysolde's note in half and put it inside his coat. The Duke's letter was already there, and the sample stone, and the blank form, and the torn page from the ledger. The pocket was getting full.
+
+* * *
+
+Felix found him in the library at lunch, with the boots under one arm.
+
+He had carried them up the stairs one at a time, muttering. He said boots of that quality should not be carried by the ankle, like a dead rabbit. He set them on the long oak table with great care. He sat across from Eden. He looked at the buckles, and then at Eden's face.
+
+"Are they from the Duke?"
+
+"Yes."
+
+"They are fine," said Felix. "The leather is soft. I can smell the oil from here." He picked up the left boot and turned it to the lamp. "Are you going to wear them?"
+
+"In a year."
+
+"In a year, when they fit," said Felix. "Yes. That is sensible." He put the boot down. "And what does the note say? I am not asking as a spy. I am asking as a friend who has eaten your almonds."
+
+Eden looked at the boots for a while.
+
+"He says he saw the banner go," said Eden. "On the day of the parade. From the back of the crowd, with his hat down."
+
+Felix was silent.
+
+"He was there," he said quietly. "In the crowd. And he did not know what he was seeing."
+
+"He says he is still not sure."
+
+"Well." Felix picked up a sugared almond and turned it in his fingers. He did that when he was thinking too hard. "I am not sure either. But I know what I saw. I was on the bridge, looking for a door in the water." He put the almond in his mouth. "Did he say anything else?"
+
+"He said not to write back in a hurry."
+
+"Then do not," said Felix, with his mouth full. "I am good at not writing back. It is one of my few talents."
+
+Eden did not answer. He was thinking about the bear in slippers, in the corner of the page.
+
+* * *
+
+Lysette had not said anything about either letter.
+
+She had watched Eden read them, from across the room. Her list was open. Her pencil rested on the page. She had not moved. But when he came to the desk after lunch with the Duke's note in his hand, she set her pencil down and held out her palm.
+
+He gave her the note.
+
+She read it slowly, with her lips moving a little, the way she read a replay tray. She stopped at the line about the honey-rye. She did not smile. But something in her face softened, briefly, and then went still again.
+
+"He is afraid for you," she said.
+
+"Yes."
+
+"He writes like a man who has been told not to write at all." She handed the note back. "And he has drawn a bear."
+
+"Yes."
+
+"In slippers," said Lysette. "I did not know the Duke had a sense of humour, Wren. It is upsetting."
+
+Eden put the note away.
+
+"Ysolde's letter," said Lysette.
+
+He stopped.
+
+"I can read your face," said Lysette, without looking up. "I have been doing it since June. Ysolde has taken something out of a file. She has not told you what. She has told you only that you will know the reason in the room." She picked up her pencil again. "That is Ysolde's way of saying she is frightened. She does not like to say so on paper."
+
+"Then what should I do?"
+
+"Nothing," said Lysette. "Not yet. Keep the letter in your coat. Do not answer it. Ysolde will know if you answer it, and she will be disappointed." She wrote one line on her list, very small. "And do not sit with your back to the door, when the first sitting comes. I know you will want to. I am telling you not to."
+
+* * *
+
+At the end of that week, the seating plan for the Concord was posted on the board in the great hall.
+
+It had come up the north road by the evening post. It came in a flat cream envelope with the peace party's grey seal. A clerk pinned it up himself, with four brass tacks. Then he stood back and waited for the students to gather round. He waited the way a man waits to watch a dog eat its dinner.
+
+They gathered.
+
+It was a single sheet, ruled in fine black lines. The old hall was drawn in plan at the top. Thirteen tables stood in a circle round a long central table. Each one was labelled with a delegation's name and a small crest. The names were printed in clean, dull type.
+
+Eden went to the board and stood in front of it.
+
+He read the plan from the top left corner, and round the circle, the way he read a list of carts. He found the peace office's chair, at the head. He found Halberg's, beside it. He found the Seal's table, by the main door.
+
+He found Volkhovar.
+
+It was on the far side of the central table, facing the river door. The chair beside it was empty. Its name was printed in very neat type. Its crest was a plain black anchor.
+
+Then he moved his eyes across the room, to the table directly opposite.
+
+It was the table for the Argentine house. Its crest was a black hound on a silver bar. It was the same crest he had seen on the inside of a pair of boots that morning. Beside it, in small clean print, were the names of two delegates.
+
+*Duke Aldous Argentine. Guest: Greta Vos, housekeeper.*
+
+Eden stood very still.
+
+Behind him, somebody whistled softly through his teeth.
+
+"The Duke is going to be at the Concord, Eden," said Felix. He had come up behind the crowd without a sound. He read over Eden's shoulder with his cap pushed back. "And the Volkhovar woman is going to be sitting directly opposite him."
+
+"Yes."
+
+"With the river door between them."
+
+"Yes."
+
+"And Greta Vos is going to be there with a ladle in her hand," said Felix, in a small voice. "I think I might be sick."
+
+Eden did not answer.
+
+He was looking at a gap in the plan. It was on the river side of the old hall. A small square had been drawn there in pencil, with nothing inside it. Somebody had left it blank on purpose. The line round it was very fine, and the corners were very square.
+
+He took out his notebook. He drew the same small square on a clean page, and left it empty.
+
+Then he looked up. Lysette stood at the far end of the hall, by the library door. She was not looking at the plan. She was looking at him.
+
+She did not say anything.
+
+But she lifted her pencil, very slowly. She wrote one word in her list. Then she held the page up, so he could read it across the hall.
+
+*Opposite.*

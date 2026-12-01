@@ -1,8 +1,177 @@
-# Chapter 45: One breath of grey
+# Chapter 45: The Wrong Side of the Fire
 
-The grounds man stood among the camp huts at the. sixth bell with a lamp in one hand and a sack of. socks over the other shoulder, and he had been in the supply stores. for nine years and had handed out wool to four generations of. students, and nobody in the camp had ever looked at his shadow. because a person looks at a face and at a hand and. at the socks, and Eden stood behind the cook store with his. hood down and his gloves sealed and watched the shadow lie flat. on the stone while the man bent to pick up a sock. that had fallen out of the sack, and the shadow stayed flat. when he straightened, and it stayed flat when he turned toward the. lamp, and it did not lift in ribbons because the thing was. calm, and calm was enough, because a man's shadow moves with his. breath whether he is calm or not, and this one did not. move at all, and the second fact had arrived exactly where Vesk. had said it would, in the dark behind a man who apologised. to socks, and Eden kept his hand on the case and did. not reach for the lance because a blade in front of four. hundred people was a blade that would be written about and this. had to end without a story, and the lamp was full white. and that was the light the tell needed, and the tell was. the one thing he had learned in the switchroom and the lamp. house and the garrison yard, where a full white lamp or a. gold sword made a Veil's eyes go flat grey for one breath. and then look normal again, and one breath was all a person. got if they were watching the eyes and not the coat, and. he was watching the eyes, and the grounds man turned toward a. conscript who had asked him for a pair and smiled with his. mouth a beat after his face had finished smiling, and the eyes. went grey for one breath, flat and without a colour that belonged. to a person, and then they went brown again, and the conscript. took the socks and thanked him and walked away, and the grey. stayed in Eden's head as a fact that had just been used. and had not yet been spent, and behind the man the stone. floor near the cook store had begun to give off warmth in. a line that ran from the crack under the board to the. ration shed where the third cord lay damp and would not. light, and the gate had chosen that hour and that place because. the thing wearing the grounds man had felt the same warmth and. had come to stand over it, and the two facts stood together. in the camp and did not need a third, and the clock. was the moment the grounds man walked toward the cook store where. the first and second oil lines lay dry under their boards and. the third line lay wet under a seam and would not make. an edge, and Eden had five minutes of oil that would burn. and a Veil who had to die before the floor under it. opened, and he had decided both things before the bell finished ringing. because a plan made before a bell stopped was a plan that. did not have to be made in the noise after it.
+Okoru called the group into the mess hall on Tuesday evening, and he did not sit down.
 
-Lysette came up on his left with her two guns in the. case at her belt and her book shut under her arm, and. she had seen the grey eye because she had been watching the. man's face to count the gap between his smile and his mouth,. and she said, "One breath," and Eden said, "One breath," and she. opened her case and took out a gun and held it low. at her hip and her chest tightened and went loose as the. shot filled and she chose not to spend it yet, because a. slug fired in a camp full of students was a slug that. went where the body was not, and the body was a grounds. man standing in a crowd, and Lysette wrote one word in her. book without looking down and the word was wait, and she underlined. it once, and the man turned toward them because a Veil hears. a plan before a person says it, or because a girl who. writes everything down is a girl who looks at a person in. a way that makes the thing inside him want to know what. has been written, and he said good morning, miss, with his mouth. moving after the words, and she said good morning back with her. voice flat and her hand near the case, and she put one. foot behind the other so that the crowd of students between them. would not have to move, and Eden counted the distance in steps. and got six, and six steps was within reach of a. short gun and within reach of a blade and inside the. range of a thing that could open a gate under a cook. store and let the Hush into a camp of sleeping people, and. he chose the gate first because a gate that opened was a. fact nobody could put back into a form, and he sent one. dark figure into shadow beneath the first oil board and another. into shadow beneath the second, and the two soldiers in black. plate with white threads where faces should be stood on the lane. between the cook store and the ration shed and made a wall. that the students could not see through because the lamp light stopped. at their boots, and they made no sound and they carried no. blades drawn, because the Emperor's law was that they never killed a. human and a Veil wearing a man's face was a human to. the law even when the eyes had gone grey, and the two. figures held the lane so that the Husk coming out of the. floor would have to go through them or go around, and going. around meant crossing the oil lines which Eden was about to light,. and the plan had three parts and all three had been said. before he moved, which was how the circle had been taught to. fight, show the setup and surprise with the result, and the result. was about to be a fire.
+"The groundskeeper is a Veil," he said.
 
-He lit the first oil line by tapping the shadow at its. end twice and putting a small flame to the cord, and the. cord took the fire in a straight line along the floor under. the cook store and made an edge of light and dark where. the stone had been only dark before, and the second line caught. from the first and went toward the ration shed, and the third. line under the seam did not catch because it was wet and. stayed a dark line on the stone where the Hush would come. through, and the grounds man felt the fire behind him and turned. with a speed that no nine-year store man had ever used, and. his shadow lifted off the stone in grey ribbons because he was. angry and because the thing inside him had stopped pretending to be. calm, and the grey form showed under the coat in the full. lamp light with many joints and no face that belonged to a. person, and the students nearest him began to stand and a few. of them made sounds that were not words, and Lysette set the flat grey stone in her palm, and the replay it threw into the grey dust showed one thin bright line at the side of the neck where the grey met the coat. **[Citation]** was the name of that line. It showed where a thing had been hurt, and it worked only if the slug was slow and heavy enough to reach the mark, and the replay left her head tight for four breaths afterward,
-and Lysette put the. first slug into the exact place where grey skin met the coat. at the side of the neck where the replay would have shown. a wound if there had been a wound to show, and it. went in because the distance was six steps and the slug was. slow and heavy and passed the aura of the thing inside the. coat, and the Veil fell to grey dust on the floor stone between. the two dark figures, and the grey dust spread in a ring. that stopped at the boot of the nearest student, and the shadow. ribbons went down with the body and lay flat and still on. the stone, and the grounds man's sack of socks fell beside the. grey dust and four socks rolled out into the fire line and. burned without anyone reaching for them, and the man who had apologised. to socks for nine years was gone from the camp in four. seconds and the thing that had worn him was grey dust on. the stone, and the students who had liked him stood in a. half circle around the grey dust with their mouths open and no. words in them, and someone said his name once and the name. went into the smoke and did not come back, and the stone. under the cook store cracked with the warmth that had been building. all night and the gate opened anyway because a gate does not. close when the thing wearing a man's face dies, it opens when. its hour comes, and the hour had come at the sixth bell. with the oil lines burning and the camp full of people who. had not yet understood what the grey dust at their boots meant,. and the first Husk bodies came up through the crack under the cook. store with grey flesh closing over the lead from the conscripts' pistols. and the dark figures holding the lane with their shadows and their. silence, and the Ember men came through the other side of the. camp where the third cord lay wet and dark and gave. no edge at all, and they came in grey coats with broken. crowns on their cards and their grafts showing under their sleeves, and. the two enemies met among the camp huts where the. students had been standing a moment before, and the barracks were on. beyond the fire, and the fires were on the. wrong side of the barracks, and the whole camp had four minutes. before the third line could be dried and a fifth fact was. already walking through the gate in the shape of a general who. did not need a face to give orders, and Eden saw the. shape behind the Husk bodies and did not name it because saying the name early warned the thing before the plan was ready, and he looked at the grey dust at his. boots and at the two black figures holding the lane and at. the smoke going up between the barracks and the fire, and he. gave the order to fall back with one short word and a. hand sign, and the circle moved as five people who had practised. the signs until their hands hurt, and the camp kept its noise. and its smoke and its wrong side of the fire while the. gate under the cook store widened and the grey light came up. through the stone. "Fall back," Lysette said to the students nearest her, and they went. because she had a red band and a voice that had been. used in four years of official rounds, and she did not say. why they were falling back because a why in the middle of. a fire was a why that cost four seconds, and four seconds. was what the camp had, and Rowan put his shield into the. first Husk that came through the crack and felt the grey close. over the wood, and he pushed the shield edge into the joint. at its shoulder and the thing went down with the wood still. stuck in it, and he let the shield go because it was. a practice shield and the thing had taken it, and he drew. his spear and put the point into the next one at the. neck where grey skin met the coat, and Clara's green line ran. along the step behind him and held the third one on the. far side while each blow came back into her face, and she. sat down after the fourth blow with her staff still planted and. her nose bleeding under the lamp light, and Lysette put one slug. into a grafted Ember who had come through the wet line and. another into the man behind him who was reaching for a student,. and the first Ember fell and the second went down on one. knee with his grey arm hanging and his coat burning where the. oil line had caught his sleeve, and he did not get up,. and Felix put one arrow into a shadow under the ration shed. where a Husk had been about to climb and the arrow went. in without a sound and the shadow went down with it, and. he did not shoot a second time because one arrow was the. rule and the rule had kept them alive for eleven minutes in. a silence, and Eden went through the smoke with the tall shield. flat in front of him and Inead still shut and the two. black soldiers ahead of him holding the lane that the students were. running down, and the grey light from the gate came up behind. them and made hard lines across the floor where the oil had. burned and the lines were doors if he needed one, and he. did not use them yet because a door that opened in front. of four hundred people was a door that would be written about. in a form with no box for it, and he had spent. enough facts that week without giving the clerk a new box, and. he got the students out of the cook store row and onto. the step where the barracks door stood open and the Duke's wool. socks were burning in a pile by the fire, and someone counted. forty and someone else counted forty-one and the two numbers stood in. the smoke waiting for the morning to decide which one was right,. and Eden turned back toward the gate with the shield up and. the two dark figures still holding the lane and the general's shape. coming through the crack with a slow step that made the stone. underneath it warm again, and he tapped the shadow under the fallen. sack twice and took the grey dust of the grounds man with. him into the dark opening and shut it, because a thing that. had worn a friend for nine years was a thing that should. not lie on a stone where students could see what a man. became, and the grey dust went where the socks had gone and the. camp kept only the smell of oil and hot stone and the. line of grey coming up through the crack, and the barracks were. on beyond the fire and there were forty people. on the other side who needed a wall between them and the. gate, and he had four minutes of oil and one shield and. a sword that made honest light, and he had a plan that. began with the third line, which was wet, and he was already. moving toward it when the bell rang for the seventh and the. Hush came through in a wave that carried the sound of a. name he did not know how to say, and he did not. say it because giving the thing a name early would have told it what was coming, and the plan was. ready now, and the name would wait.
+Nobody spoke. The cook, at the far end with a ladle in his hand, put the ladle down very quietly on the counter.
+
+Lysette stood at the end of the long table. She had her list open in front of her, and she did not look at the page. "It has no breath in the cold," she said. "I saw it at the fire. Its shadow does not move with its body. It hums out of tune, and the tune is a children's song that goes up and never comes down." She paused. "It is wearing a man, and the man is loved on this Wall. Everyone says so."
+
+"Kill it," said Rowan at once. "Kill it tonight!"
+
+"No," said Okoru.
+
+Rowan's mouth stayed open. Clara pulled his sleeve.
+
+"Felix," said Okoru. "Tell them."
+
+Felix stood up from his bench. He looked pale, and his silver eyes were quiet. "The floor under the south road is warm," he said. "It is warm under the camp, too. Under the east fence most of all. If the Veil dies, the thing under the floor will open." He spread his hands flat on the table. "A Mawgate, when it opens, does not open a little. It tears."
+
+"How much?" asked Clara, very softly.
+
+"Enough to put a road through this camp," said Felix. "And every Husk in the north can walk down it."
+
+Silence fell over the hall.
+
+"So we find the wound first," said Lysette. She turned the list round on the table, so they could all see it. Under the heading she had written one word, and underlined it twice.
+
+*Citation.*
+
+"My power shows what has been hurt," she said. "It runs a replay of the last wound on a thing, the way a clerk reads back a page. If the Veil has a wound that never healed, I can find it, and mark the place." She swallowed. "It costs me. I have a headache for a day after. But it will not make the thing die by itself."
+
+"And then?" asked Eden.
+
+Lysette looked at him. For the first time since the fire, her grey eyes were steady and clear.
+
+"Then we shoot it in the one place it cannot heal," she said. "And we pray the floor stays shut."
+
+* * *
+
+The plan was simple. Eden thought it was too simple.
+
+They would wait for the groundskeeper to come out at night, as he always did, with his broom and his humming. They would not stop him. They would let him walk the camp, along the east fence, past the old hatch. Eden would be on the fence line with the oil can. And Lysette would be at the foot of the tall stone, with her eyes on the old man's back.
+
+Nobody mentioned the Husks. They did not need to. Felix had said it already.
+
+At midnight, the frost was thick on the fence. The lamps in the camp were turned down low. The soldiers were at their posts, their faces pale in the dark, and their rifles were loaded with the blue mana-lock rounds. The cook had shut his kitchen door and gone to bed.
+
+Eden knelt by the first seam with the lantern shuttered down to a slit.
+
+The oil line ran away from his knees, along the stones, into the dark. He had laid it himself, a little at a time, over four days. It was thin and dark and it smelled of pine. It went all the way under the fence and down to the hatch.
+
+He heard the humming before he saw the man.
+
+It was soft and flat, and it went up where it should have gone down. It came along the path from the store hut, slow and easy, the way a man walks when he has nowhere he needs to be.
+
+The groundskeeper stopped by the east fence, leaning on his broom. He looked down at the frost, and then at the oil line, and smiled.
+
+"Good boy," he said kindly, to nobody. "Good boy. You kept the path open."
+
+He took a small brass box from his coat pocket. He opened it. Inside was a match.
+
+Eden did not move. He had told himself he would not move until Lysette moved. But his hand had already tightened on the lantern.
+
+The groundskeeper struck the match on the stone of the fence.
+
+* * *
+
+The flame ran along the oil like a living thing.
+
+It did not roar. It went down the seam in a thin bright line. It was faster than a man could run. The frost on the stones turned gold, then orange, then black. The line crossed the fence. The fence did not burn, but the oil under it did. The ground beneath the camp began to glow with a dull red heat.
+
+Then the hatch opened.
+
+It opened from below, with a grinding iron shriek. A cloud of grey dust came up out of the earth. It was thick and choking. It hung over the fence like a wall. Under the grey dust, something moved.
+
+Husks came out first.
+
+They came in a long grey tide, low and fast. Behind them came the grafted ones. Eden saw a man with a stitched arm. He saw a woman with a wet black seam across her throat. He saw a boy whose face was half grey. They were not running. They were walking, in step, toward the camp, and they were humming. The same tune. The same flat, rising line.
+
+"Now," said Okoru, from the far end of the wall, in a hard, clear voice.
+
+The soldiers opened fire.
+
+The blue rounds went out in one flat volley. The mana-locks sang. Husks fell in the frost. Grey dust blew up in clouds. But the grafted ones did not fall. They walked on through the shots, stiff and steady.
+
+Eden stood up from the fence, with the lantern in one hand and the oil can in the other.
+
+He saw the groundskeeper at the edge of the fire, still smiling.
+
+The old man lifted his broom, as if in greeting. Then he turned and walked back toward the store hut, slowly, humming. The fire ran along the oil behind him. The Husks flowed past him as if he were a post in a river.
+
+Eden's first thought was to follow.
+
+His second was the fire. It was between him and the store hut now. It was moving toward the barracks, low and fast. It licked along the old stones under the frost. The barracks were on the other side of it.
+
+* * *
+
+"Left!" shouted Lysette. "Eden! The stone!"
+
+She was at the tall stone, where he had told her she would be. Her lamp was up, and her list was in her other hand, and her face was white and set. She was not looking at the Husks. She was looking at the groundskeeper's back, through the smoke, as he walked away from them into the dark.
+
+Felix came running along the wall, his silver eyes wide and blazing. He dropped to one knee in the frost. He laid his palm flat on the stone. The silver line shot out across the fire like a blade of moonlight. It cut through the smoke. The grafted ones on the nearest stair stopped dead, their feet caught in the thin silver thread.
+
+"**[Osk]**," he gasped. "Hold them, Eden. I cannot hold them for long."
+
+Eden did not answer. He was already moving toward the fence, and the smoke, and the groundskeeper's back.
+
+Lysette lifted her hand.
+
+"**[Citation]**," she said, very clearly.
+
+The light came out of her palm. It was not gold, and it was not silver. It was a clean, cold white. It went out through the smoke in a narrow beam and fell on the groundskeeper's back.
+
+The old man's coat seemed to tremble. For one breath, Eden saw the shape under it, the true shape of the grey beneath the brown wool. The shoulders were wrong. The spine was wrong. And low on the left side, under the shoulder blade, there was a small dark wound that had never healed. It was a crescent of grey, sunk deep into the skin, and it had not closed in a long time.
+
+"There," said Lysette, through her teeth. "There! The left side! Under the blade!"
+
+The beam held. Her face went grey with the effort. A thin line of blood ran from one nostril, and she did not wipe it away. She kept her hand up. The cold white light stayed fixed on the mark. Her eyes went glassy with pain.
+
+"Eden," she whispered. "Now. I cannot hold it long."
+
+Eden lifted his hand.
+
+The light came out of the Vault, a thin gold line beside his palm. It was not a blade yet. It was only the shine of **[Inead]**, humming softly in the smoke. It cast a clear, bright glow on the old man's shoulder.
+
+In the glow, the grey under the brown coat stirred.
+
+* * *
+
+He had been on the court stairs once, in the autumn, in PR 110.
+
+It was night, and the stone steps were wet, and a man was coming down them slowly. He had Lysette's eyes. They were grey and steady, and they looked at Eden without any fear at all. The man's face had a thin grey shadow under the skin, the same colour as the frost on the rail. He did not say anything. He lifted one hand and held it open, palm out, as if to show there was no weapon in it.
+
+Eden had raised his blade.
+
+He had seen the grey. He had been certain of it. He had made the mark on the page afterwards. It was a short stroke with a little hook at the end, in his own hand.
+
+He did not remember the face after that. He only remembered the stairs.
+
+* * *
+
+The grey in the groundskeeper's shoulder moved, and Lysette's beam caught it, and held.
+
+"Finish it," she gasped. "Eden, finish it, before I lose it!"
+
+Eden stepped forward through the smoke. He did not raise **[Inead]** as a blade. He pressed the gold line against the old man's back, low, beside the grey crescent. He pressed it the way a clerk presses a seal into wax.
+
+The light went in.
+
+The groundskeeper stopped humming.
+
+He turned his head slowly. For one heartbeat his face was a man's face, kindly and worn, with white hair and soft blue eyes. Then the skin along his jaw went thin, and then translucent, and then a flat dull grey. His smile did not change at all.
+
+"Good boy," he whispered, almost fondly.
+
+Then he fell apart in one slow piece, like wet sand sliding down a bank. The grey dust of him blew away across the frost. The brown coat settled on the stones, empty.
+
+For a moment, nothing moved.
+
+Then, under the camp, the ground gave a long low groan.
+
+* * *
+
+The heat under the frost surged up through the stones like a tide.
+
+The fence cracked. A line of black split across the old road. The earth beneath it sagged and tore. A roar came up out of the hole, louder than any Choir. The grafted ones on the stair turned toward it in one movement, and began to run.
+
+"The floor!" shouted Felix, from the stone. His voice was raw. "It is opening! Eden, it is opening!"
+
+Eden turned to the fence.
+
+The fire had made a wall along the east side of the camp. It stood between the open ground and the barracks, tall and red. The frost had melted into steam all round it. He could see the barracks roof over the flames. He could see the cadets' windows, and the shapes of men running in the smoke.
+
+He could not see the bridge to them. The fire had cut the road.
+
+He stood on the wrong side of the wall. The Mawgate was tearing open under his feet. The barracks were on the far side of the fire.

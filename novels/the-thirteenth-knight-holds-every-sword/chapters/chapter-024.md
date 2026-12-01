@@ -1,107 +1,171 @@
-# Chapter 24: The Eleventh Bell
+# Chapter 24: The Lanterns
 
-The roof above the glass atrium had a rail at the east edge and a small iron door that stuck in its frame. Eden sat on the rail with his coat up to his chin and the band below him playing a song that had three notes and used them all evening. The Lantern Ball had four hundred guests and a hundred lanterns and one band that played badly, and from the roof it looked like a box of light with people moving inside it.
+On the night of the Ball, Eden was on the roof.
 
-The band had played since seven and had used the same three notes in the same order for two hours. A waiter had spilled a cup of punch on the east steps and nobody had wiped it up. The sticky patch shone when people crossed it. Four hundred guests made a noise that stayed at one level, because a room with four hundred people in it did not get louder, it just kept the same sound and changed which voices were in it.
+The Seal order had come the day before, and it had been clear. He was not to attend. He was not to stand on the Atrium floor, or near the doors, or at any window with a view of the dancing. He was to stay at the school, under the eye of the Committee, until the Ball was over.
 
-Lysette came through the iron door in a dark gown with a white collar and a thin braid across her head. She had her white hair loose over one shoulder and a gold hoop in one ear. She sat two feet away from him because the rail was narrow. She had been crying again. Rowan was below with Clara, and the dance had gone the way everyone had known it would.
+He had not argued. He had only asked whether the roof counted as school grounds.
 
-"Did it light?" Eden asked.
+It did. So he was there.
 
-"Which?"
+From the roof of the Atrium he could see the whole glass hall below. It was a huge dome of iron and glass. Under it four hundred people moved in slow circles, their gowns and coats bright under the lanterns. The band played a waltz. The lanterns hung in long rows from the iron ribs of the roof. Dozens of them, each one a warm gold point in the dark. Their light fell on the marble floor and made it shine like water.
 
-"Your brother's lantern. The paper one."
+Eden stood at the rail on the glass ridge, a little above the lamps, in plain school clothes. The cold came off the glass and went into his coat.
 
-"It is not my brother's." Lysette wiped her eyes with one finger and looked at the floor below. "Rowan made it."
+Down on the floor, he could see Rowan. He was dancing with Clara, very carefully, with his big hands held a little too far apart. Clara was laughing at something he had said. Her auburn hair shone under the lamps.
 
-"I know."
+He could see Felix as well, near the north edge, with Seraphine. She was wearing a red gown and a red ribbon, and she was waving her hand at a crowd of older students. Felix was standing very straight beside her, as if he were guarding her from the music.
 
-"Then why ask?"
+He did not see Lysette.
 
-"Because you kept it."
+* * *
 
-Lysette put one hand on the rail and did not look at him. "I kept it to wash. That is what I said."
+On the balcony a waiter had dropped a tray of sugared almonds, and the band played on over the noise.
 
-"You said it eight days ago."
+She came up the stair from the north wing at a quarter to eleven.
 
-"I know what day it is." She stood and turned her cuff so the white showed. "A girl who keeps a cloth for eight days without washing it is not keeping it to wash."
+He heard her before he saw her. Her heels were loud on the iron steps, quick and angry. Then the door to the roof opened, and she stood there with her hand on the frame.
 
-"Then why?"
+She wore a grey gown. It was very plain, with long sleeves and a high white collar, and it did not match the bright dresses below. Her platinum hair had been pinned up at the back. One thin braid crossed the top of her head, the way it always did. She had no ribbon and no flowers, and her face was white with cold, and very tight.
 
-"Because it has a feather on it." She said it as if that were a full answer, and after four seconds she added, "And because a boy who gives a cloth and then sits on a roof for four years is a boy who does not know what he gave."
+"You are not supposed to be here," she said.
 
-Eden looked at the band below and counted the notes because counting was easier than answering a sentence that had two true parts and one part he could not touch. "I know what I gave."
+"I am on the school grounds."
 
-"Then say it."
+"Yes. I checked the map." She came out onto the roof, carefully, along the walkway between the glass ridges. Her shoes slipped once on the frost. She did not stop. "I came up to tell you that I have been dancing with a second-year boy for nine minutes. I have counted every one of them."
 
-"I cannot."
+"Was he good?"
 
-"Then I will keep the cloth." Lysette sat down with her gown spread over the stone and her hands in her lap. The band used its three notes again, and the lights below came up through the glass in long shapes that crossed her white collar and went away.
+"He was polite," said Lysette. "He kept his eyes shut. I think he was afraid I would step on him."
 
-Eden did not answer. The band played the three notes again, and a woman below laughed at something. The lamp light came up through the glass in long shapes that moved when people passed under them.
+She reached the rail and put both hands on it, and stood beside him, with a careful space between them. Below, the band changed tune. The waltz slowed. The lanterns swung very slightly on their chains, though there was no wind.
 
-The chandelier hung fifteen steps below over the centre of the hall. Seraphine and Felix stood under its north edge where the lamps on the east wall threw its shadow onto the roof glass. Eden had been watching that shadow since eight because a thing hanging in light had a shadow on the surface under it. A shadow big enough for a chandelier was a door if he needed one. **[Lintel]** was not used yet. He had told himself that on the stair.
+"Rowan is dancing with Clara," she said quietly.
 
-Lysette held the rail with both hands and said, "I came up because it is quiet."
+Clara laughed at something Rowan said, and he blushed to the ears.
 
-"It is not quiet."
+"I can see."
 
-"You know what I mean."
+"He asked me to dance last year, you know. And I said no, because I did not want him to think I was waiting for him. And he went and asked her instead, and I was glad for them both." She let out a breath that clouded the glass. "I still am. That is the strange part. I thought I would mind more."
 
-The eleventh bell rang.
+"You mind," said Eden.
 
-All hundred lanterns went out at once, and the hall below went dark except for the lamps on the east wall. The chandelier began to swing because a chain had been cut or a rope had been pulled. Its shadow on the roof glass slid north toward Seraphine and Felix. Eden put one hand on the iron rail and tapped the shadow twice with two fingers. A black opening appeared in the glass where the light stopped, and the chandelier's shadow went into it. The iron body went with the shadow, and the chain end swung over an empty floor with a sound that the band covered.
+"Yes," said Lysette. "A little. Not the way I thought."
 
-Lysette stood up. "What did you do?"
+They stood in silence for a while. Eden could hear the band below, and the soft talk of the crowd, and under it the faint creak of the iron ribs in the cold.
 
-"Moved a light."
-
-"You moved the chandelier."
-
-"I moved its shadow." Eden shut the black opening. The glass was ordinary glass again, and nobody below had looked up. "Sit down. There are fourteen of them."
-
-A voice below said the eleventh bell had been rung by the committee and not by the band, and another voice said the lanterns always went out at eleven. A third voice said they did not, and the three voices came up through the glass in that order and stopped when the west doors opened. Fourteen people in grey coats had come through the west doors of the atrium with black cards in their hands and broken crowns stamped on them. They moved to the four doors of the hall without shouting. The band played on because the band had been told to play until the twelfth bell. A man at the centre held up a lamp and said something Eden could not hear through the glass, and the guests began to stand.
-
-Lysette took out one of her two guns and held it down at her side. Her chest tightened as the shot filled and went loose when she decided not to spend it, because a gun at a rail over four hundred people was not a answer to anything. "They will take the twins," she said.
-
-"The plan says Rowan and Seraphine."
-
-"That is what you found."
+Then Lysette said, without looking at him, "Is it true that you cannot come down?"
 
 "Yes."
 
-"Then I am going down." Lysette put the gun back in its case and opened the iron door. She stopped at the top of the stair and looked back at him. "Are you coming?"
+"Because of the Seal?"
 
-"No."
+"Yes."
 
-"Why not?"
+"And because of me." Her voice was flat. "Because if you came down, the Committee would ask why you were dancing, and the Seal would ask why you were in the Atrium, and I would have to write the answer down."
 
-"I am not in the room."
+"Yes," said Eden.
 
-"That is not a reason."
+"Well," said Lysette, "I am not going to write this one."
 
-"It is the whole reason." Eden put one hand on the rail. "If they see me, the Duke's guards and the council men and your Committee all look at the same man, and the man in the grey coat who shouted my name finds out which one he was shouting at."
+She was quiet for a moment. Then she took a folded paper from inside her sleeve and looked at it without opening it.
 
-Lysette looked at him for three seconds and then down at the hall. "You think they are here for you."
+"Your escort line is still empty on the list," she said. "*To be decided.* I have had the list in my drawer for a week. I have not signed it."
 
-"I think they are here for a name."
+"I know."
 
-"That is the same thing." She shut her case and held it against her chest. "Then I will go down under my own name and see who asks me for a different one."
+"I am not going to sign it yet," said Lysette. "I want to decide it properly. Not in a hurry, on a balcony, with the band playing."
 
-"Lysette."
+"You do not have to decide it tonight."
 
-"Do not say it." She went down the stair.
+"No," said Lysette. "But I like knowing I could."
 
-"You always say no." She went down the stair with her gown held up in one hand. The sound of her boots came back up four flights in four beats. Eden stayed on the rail with the empty chain swinging below him and the grey line over the south still in its place.
+* * *
 
-A voice came through the open doors below, loud enough to reach the roof because the hall had no ceiling above the atrium. "Where is the Thornmere boy?" an Ember shouted. "Wren! The card said Wren."
+At eleven, the clock struck.
 
-Eden looked at the iron door. Lysette was on the middle landing and had stopped. The shout had reached her before it reached him because she was closer. She stood still for three seconds with one hand on the rail and her face turned up toward the roof. She did not look up. She looked at the place where the chandelier had been. Then at the west doors where the grey coats were. Then down at her own hand on the rail.
+It was the great bell of the old city. It rang over the roofs in long deep strokes. The band stopped on the last note, and four hundred people looked up at the lanterns in the same breath.
 
-Eden did not move. A person who stayed on a roof while a hall was seized below was a person nobody could place in the room. That was the cover he had kept for four years. He meant to keep it for one more night. He counted the people in grey coats as they spread to the doors: fourteen, then thirteen, then fourteen again because one had gone into the kitchen passage. He put the numbers in his head with the others.
+On the first stroke, the lanterns along the north ribs went out.
 
-The iron door stood open and the cold came up the stair and met the warm air from the hall in a line halfway up the second flight. Eden watched that line because it was a place where two things met and did not mix, and he had learned to trust such places. A glass panel below showed the top of Lysette's braid moving through the crowd, then the white collar, then the red band, then nothing as the guests closed around her. He counted the seconds until her head came back into view and it did not. He counted to ten and stopped because a person who kept counting after ten was a person waiting, and he had no reason to wait.
+Not all at once. One after another, with a soft pop, each one dying in a small puff of smoke. The dark spread down the rows like a wave. Someone in the crowd laughed, then stopped. A woman screamed, high and thin, and the sound rang off the glass.
 
-Below, Lysette went down the last flight and out of the stair door into the hall. Her red band went with her into the crowd. Eden watched her from the rail until the glass filled with people and he could not see her gown any more. The band stopped in the middle of its three-note song. The silence came up through the glass in a thin line, and then the Ember's voice again: "Thornmere. Wren. He is here."
+On the second stroke, the lanterns along the south ribs died too.
 
-Eden put his hand back on the rail and waited because a door opening in a shadow needed a hard line of light. The lanterns had all gone out, and the lamps on the east wall were the only light left in the hall, and they threw hard lines across the glass. He counted the seconds until the twelfth bell because the twelfth bell was when the band had been told to stop. The men in grey had chosen that bell for a reason. He wanted to know what the reason was before he moved. The twelfth bell came while he was counting, and the band stopped for good. The silence went up through the glass with one voice in it, and the voice was Lysette Hollen telling the guests to sit down and keep their hands where they could see them. The hall obeyed her because she was a Hollen with a red band and a voice that had been used in four years of Committee rounds. Eden put both hands on the rail and watched the east lamps throw hard lines across the glass. He chose one line and held it in his mind and waited for a man in grey to walk into it. A waiter came out of the kitchen passage with a tray and stopped when he saw a grey coat blocking the door. The tray went down on the floor with a sound that made three guests turn, and the grey coat turned with them, and the hard line of lamp light lay across his chest. Eden put two fingers on the glass and tapped the shadow at the man's feet once, and the black opening took the shadow and then the man because a person stands where his shadow stands. The hall kept its noise and its four hundred guests and lost one grey coat with no one but Eden seeing where it went. Thirteen grey coats were left in the hall, and four doors were watched, and forty hostages sat with their hands on tables where Lysette could count them. The man who had shouted for the Thornmere boy was still shouting somewhere on the west side, and his voice came up through the glass in three words and then stopped, and Eden counted the thirteen coats again and kept the number and waited there still.
+Eden was already moving. He was at the edge of the glass ridge, looking down through the dark. The Atrium was full of shadows now. They were long and thin, pulled across the marble by the few lamps still burning on the east wall.
+
+Below him, under the great iron chandelier at the centre of the hall, Felix had seen something. He had grabbed Seraphine's arm and pulled her back toward the north wall, away from the middle of the floor. His face was pale and fixed on the ceiling.
+
+The chandelier was moving.
+
+It was enormous. It was a ring of iron and glass as wide as a carriage, hung on a chain as thick as a man's wrist. The chain ran up into the dark of the roof. The chandelier swung on it. It was slow at first, then faster. Its shadow swept across the marble floor like a scythe.
+
+"Lysette," said Eden. "Stay here."
+
+"No," said Lysette, and her hand closed on his sleeve.
+
+He looked at her hand. Then at the chandelier.
+
+"Stay here," he said again, very quietly. "Please."
+
+She let go.
+
+* * *
+
+Eden thought, in the space of one breath, about the glass roof, the iron ribs, and the shadows that the lanterns had cast before they died. The shadows were the only thing in the hall that could still be used.
+
+He did not jump. He went down over the north ridge, along the iron frame, in four quick steps. At the lowest rib he stopped, hanging by one hand above the drop. The chandelier's chain was thirty steps below him, running up into the roof. Its link was loose at the top, and the second link was already sliding.
+
+Seraphine was under it. She had pulled away from Felix, and she was looking up, her red gown bright in the shadows. Her face was white. Felix was half a step behind her, reaching, and he could not reach.
+
+The chandelier swung toward her.
+
+Eden let go of the rib. He did not fall well, and he did not mean to.
+
+He fell three steps, then caught the iron frame with one hand and held. He did not look down. He looked at the shadow the chandelier threw across the marble. It was long and dark, sharp at its edge, right at the spot where Seraphine stood.
+
+He reached out with his mind, the way he reached for a door.
+
+There was a shadow in the shadow. Under the swinging edge of the chandelier, a deeper dark lay like a pool. It was the shadow of the iron itself, and it had an edge, sharp and clear, with light on one side and dark on the other.
+
+He made the door there.
+
+It was not a door. It was a black gap inside the shadow of the chandelier, opened from within, the size of a man's arm and as thin as a blade. It was not Eden's to hold. It was the chandelier's own shadow, and he only made it fold.
+
+The chandelier's great swinging edge went into the gap.
+
+It did not stop. The shadow took it, the way a tide takes a child's sandcastle. The iron ring of the chandelier slid into the black space and vanished. The heavy chain went slack over the marble. The chain end swung in a wide arc. It was heavy and loud. It crashed to the floor a long way from Seraphine's feet.
+
+The crash rang off the glass like a gong.
+
+Then there was silence. A child was crying somewhere near the stair, and somebody was shouting for the Seal. Above the noise, the lamps on the east wall gave one last steady glow.
+
+* * *
+
+Seraphine was standing exactly where she had been, and for a moment she did not seem to know which way to face. Felix was the first to move. He took off his own coat and wrapped it round her bare shoulders without a word, and the joke count, for once, stayed silent.
+
+Seraphine was standing exactly where she had been. Her hands were over her mouth. Felix had both arms round her, and was saying something into her hair, very fast.
+
+Eden let go of the iron frame. He dropped to the lower walkway. The cold of the glass went through his coat like a blade. Then he moved on to the glass roof of the east gallery, where the lamps still burned. He stood there in the dim light with the cold air on his face, and looked down.
+
+Fourteen men were walking in through the north doors. Eden counted them twice, the way he counted everything, and the number stayed fourteen.
+
+They wore dark coats, and they carried knives and short rifles. Each of them had a grey cloth tied round the left wrist, and their faces were blank and quiet. They walked across the marble in an even line, and the crowd parted for them without knowing why.
+
+Ashen Crowns. The cell that had been in the dye-works, and the ones from the safehouse, and others Eden had not yet counted. The guests stood frozen. The band did not play. The lanterns were dead.
+
+Then one of the Embers at the front raised his head and looked up at the glass roof, where Eden stood alone.
+
+He smiled.
+
+"There," he shouted, in a loud, rough voice that carried through the whole hall. "The Thornmere boy! Wren! Take him alive. He is ours. The card said so."
+
+The Atrium went silent.
+
+Eden did not move. **[Exa]** stayed in his shadow, and he did not call it yet. He did not need to. Below, the Embers turned, all fourteen of them, and began to climb the stairs.
+
+Behind him, on the iron walkway above the rail, someone had come out onto the roof. The wind off the glass pulled at a grey skirt, and the sound of a clasp being snapped shut came quietly from the stair. He did not turn round. He knew the sound of the boots, and the quick, cold breath, and the faint rustle of a grey gown.
+
+He heard Lysette say, quietly, to herself, "Thornmere."
+
+And then, in a clear, sharp voice, the one she used for the Committee: "What card?"

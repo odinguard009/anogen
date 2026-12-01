@@ -1,19 +1,219 @@
-# Chapter 70: The Threshold
+# Chapter 70: Doorstep
 
-At the ninth bell the yard lamp would go out and the warehouse would have one lamp less. Eden stood at the street corner with his hands in his coat and watched the square of light from the corner lamp end at the warehouse wall, because a light that stopped at a wall left an edge and an edge was the thing he needed before he touched a stone crate. He counted what the plan had given him: a threshold with a strip of dark along its foot, a watchman with a grey seam at his wrist, three crates that must not meet a spark, and four minutes until the yard lamp died. He kept the four things in a row in his head because a room full of volatile stones was a room a person lost the moment they struck a match, and he had come without a match of any kind.
+At dusk on Saturday, the old quay was dark and wet.
 
-The street door was shut but not locked because a man who came. back at the ninth bell with a book was a man the watchman. would let in, and Eden put one hand on the door's lower edge. and pushed it open four inches, which was enough to see the strip. of shadow at the threshold and not enough to let the yard lamp. fall on his coat. The shadow lay there as thin as a boot strap and it moved. a little when the wind came off the canal, and he put two. fingers against the strip and tapped twice, and a black opening appeared in. the threshold where the shadow had been, no bigger than a crate's face. and flat on the stone, and it held because the street lamp behind. him made the square of light that gave it an edge. He had cut the shadow at the door's foot and the opening took. the first crate whole, and the second went after it and the third. went after the second with a sound like cloth on stone, and the. three crates were gone from the floor inside and lying in the dark. under the threshold where no lamp could touch them. **[Doorstep]** was the name he gave that kind of opening. It needed a threshold and a light behind it, and it held only. as long as the shadow held, and he kept the three limits in. the order they had come because a door with limits was a door. a person could shut when they had used it.
+The river ran high and black under the bridge. The iron lamps at the corners of the warehouse had been lit, one by one, by a man from the Seal, and they threw hard white circles on the stones. Between the circles there were long stretches of shadow.
 
-The watchman turned toward the yard lamp when the third crate moved. He had been sitting on a stool with his coat up to his. neck and a brass badge turned inward, and he got up with one. hand on the lamp bracket and the other hand pulling his glove up. at the wrist, and the grey seam showed for one breath under the. lamp and went back under the leather, and he said a word that. was not a name because a man who had been promised something had. forgotten the name of the person who had promised it, and he came. toward the door with his hand still at his wrist. Eden put one hand on the strip of shadow at the threshold and. pressed down once, and the black opening shut on the three crates and. the strip of dark on the stone was a strip of dark again. with nothing under it, and the watchman came to within two steps and. stopped because a man who had walked toward a threshold that was empty. found nothing to walk toward, and the yard lamp went out at the. ninth bell behind him and left the yard dark with one square of. street light falling on the cobbles outside the door, and the watchman stood. in the dark with his hand at his wrist and did not follow,. which was how a door closed before a witness could decide what he. had seen.
+Eden lay in one of those stretches.
 
-Eden went through the square of street light and back to the corner. with his hands in his coat and his shoulders low, and a Seal. team came through the street from the other direction with a grey-coated clerk. at its head and a woman in a dark coat two steps behind. her, and the clerk knocked on the front door of the warehouse three. times with a wooden board that he held in his hand, and the. woman put one hand on the wall where the street lamp's square ended. and looked at the strip of shadow at the threshold for four breaths,. and Eden stood at the corner with his back against the lamp post. and his hands in his coat and watched a Committee officer look at. the place where a door had been and decide that the place was. a shadow because a shadow was a thing a form had no box. for. The woman was Lysette's mother, and she wore her hair in the same. plain way Lysette wore hers and had the same set to her jaw,. and she turned from the wall and said something to the clerk that. Eden could not hear, and the clerk wrote it on his board because. a clerk who carried a board wrote down what he was told even. when he had not been told a word, which was how a Seal. raid began with a knock that any person in the street could hear. and ended with a form that nobody in the street would ever read.
+He was on the river wall, behind a row of wooden casks, with his back against cold brick. The water slapped below him, black and quick. The tide was turning. He could feel it through the stones, a slow pull, the way a rope pulls when someone on the other end has begun to walk away.
 
-Eden went away down the canal road with the lamp post behind him. and the Seal team still at the door, and he counted what he. had spent. One opening. Three crates. One watchman who had seen nothing. Two limits of the door that had been shown and one that had. been kept, which was the one about the shadow holding only while the. light held behind it, and he had kept that one because a person. who spent all three limits of a new door in one night was. a person who would have nothing left to think about the next time. they needed it, and he had a next time coming in three months. on a street with banners hanging from the brackets, which was a thing. a boy in a school coat was not supposed to know and a. thing he now carried in the same pocket as the stub of a. pencil and the card with one more on it.
+He had counted the steps from the bridge to this wall. Two hundred and six. He had counted the men on the quay as they came down the hill, one by one, in the last of the light. Eight at the bridge. Three at the front door. Two in the yard. One in the office, with the lamp lit and his face at the glass.
 
-Felix was on the canal bridge when Eden came back with his hands. in his coat and his shoulders low and the scarf under his collar,. and Felix said his Trail had heard the Seal team coming from two. streets away and that was why he had stayed on the bridge rather. than go down to the door, because a boy who stood near a. door when a Seal team came through the street was a boy who. would be written on a form, and Eden said the opening had held. for three crates and Felix said three crates were a number a person. could count and a door was a thing a person could not, and. he wrote the number three on his card and put a square around. it, which was how he kept a thing that had been done in. a shadow by someone who would not say he had done it. He said a woman in a dark coat had put her hand on. the wall at the corner where the street light ended, and Eden asked. whether she had held it there for four breaths, and Felix said she. had, and Eden said four breaths was a long time for a woman. who had come to open a door that had already been opened, and. Felix said it was a short time for a woman who knew what. a door's edge looked like, and he put the card away because a. sentence said twice on a canal bridge was a sentence that would start. to look like an answer, and neither of them wanted this answer yet.
+Twelve in all.
 
-Lysette was at the school gate in the morning with her book under. her arm and her red band straight, and she said her mother's team. had found three crates missing from the warehouse and that the watchman had. told the clerk he had seen a strip of dark at the threshold. that moved when the wind came off the canal, and Eden asked whether. her mother had written that on the form, and she said her mother. had written nothing and that the clerk had put the word nothing in. the box for observation, which was a word a clerk used when the. person who had given the statement was not to be believed and the. clerk did not want to say so, and she set the hour in her book under the word nothing with one line beneath it. She asked him whether he had been at the canal the night before,. and he said he had been in bed because a boy who had. walked a bridge at dusk was a boy who had earned an early. night, and she said he had answered the question before she had finished. asking it, which was a thing he did when the answer had been. ready too long, and she closed the book and took the stair without turning, her band square on her coat, because a person who heard an answer that. had been ready too long could either challenge it in a corridor or. keep it for a room where there were other people sitting, and she. had not yet decided which room she wanted.
+The notice had said four.
 
-Okoru was at the fence with his one arm under his coat and. his stick in his hand and he had heard the gate exchange without. appearing to listen, and he said a woman who put her hand on. a wall for four breaths was a woman looking for the place where. a light stopped, and Eden asked whether that made her dangerous, and Okoru. said a woman who knew where a light stopped was dangerous to a. person who used shadows and useful to a person who needed a wall. held, and he tapped the fence twice with his stick and stopped talking,. which was how a master put two true things next to each other. and left the student to decide which one they would carry into the. next four weeks, and Eden carried both because he had a habit of. carrying both when the two things came from Okoru, and he had learned. that carrying both was how a person kept a thing from turning into. a single answer too early.
+Eden noted the number. He did not say it aloud. Lysette knew it already. He had seen her write it on her list, and underline it twice, at the back of the library, before they left.
 
-The day ended with the third crates gone from the warehouse and no. mark on the street that a clerk could write about, and Eden sat. on the step outside the hut with the scarf under his coat and. his hands in his pockets and the number three in his head beside. the number six from the barge and the number four from the lamps. in the arena and the number five from the men in the street,. and he did not add them up because a sum would have made. a thing look settled and a settled thing was a thing a person. stopped watching, and he had four weeks before a street full of banners. would need every number he had kept, so he let them sit where. they were, and the plain change in that night was small and he. kept it whole: an opening in a threshold had taken three crates without. a sound, a woman with Lysette's jaw had put her hand on the. wall where the light stopped for four breaths, and a boy who had. been sent for a book had come back through the gate at the. end of the night with nothing in his hands but a card in. his pocket and a stub of a pencil and a word that said. one more, and nobody in the school had thought to ask him what. the book was about.
+* * *
+
+The fight card was simple. He had made it at the table, in the library, with the plan spread under his hands.
+
+*Place: the back door of the warehouse, the river wall, one threshold, one yard lamp inside. Three crates on the floor by the door.*
+
+*Foe: one night watchman, in the yard. He has a grey seam at his left wrist.*
+
+*Stakes: the door stays quiet. No stone is lit. No fire, no shot, no witness at the front.*
+
+*Clock: the yard lamp. When it goes out, the watchman will turn to the dark, and then he will see the door.*
+
+He had written the beats under it, in order.
+
+*Bait: I check the shadow under the door.*
+
+*Ahead: the watchman comes to the lamp.*
+
+*Turn: a black opening takes the three crates.*
+
+*Finish: the opening shuts. The yard goes dark.*
+
+*Witness: the men at the front door.*
+
+He had not written a sixth line.
+
+* * *
+
+The count came through the dark.
+
+It came from the water side, from a thin figure at the end of the back wall, where the boats were tied. Lysette did not call it. She lifted one hand, slowly, into the lamp light from the corner, and held up a single finger.
+
+*Go.*
+
+Eden stood up.
+
+He did not hurry. He stepped over the top of the cask, and came down on the stones of the yard wall, and walked to the back door of the warehouse. It was a plain wooden door, painted grey, with an iron latch. The threshold was a flat stone block, worn smooth by a hundred years of boots.
+
+The lamp above the door was dead. Someone had put it out on purpose.
+
+There was only one shadow here.
+
+It lay under the door, thick and black, where the stone block met the wood. It was the kind of shadow that does not move with the lamps. It sat there, quiet and patient, like water in a deep well.
+
+Eden stood over it.
+
+He did not step on it. He did not touch the latch. He bent down, slowly, and laid one palm flat on the stone of the threshold, and he felt for the edge.
+
+It was there.
+
+It was a thin cold line, right where the stone met the door. The shadow ended there, sharp and clean, like the edge of a blade. On the other side of it, the light from the yard lamp came under the door in a thin yellow strip.
+
+*An edge of light, and an edge of dark*, thought Eden. *The door is the place where they meet.*
+
+He pressed his palm down.
+
+* * *
+
+Inside, the yard lamp hung on a hook above three wooden crates.
+
+Eden could see the strip of light under the door shift, slightly, as someone walked past it. A man's boots, heavy and slow, on bare boards. They stopped. They came back. Then they went on, toward the front of the building, and stopped again, and came back to the lamp.
+
+Felix had said there would be one man in the yard.
+
+Felix's voice came faintly through the wall, from somewhere to the left, where he was crouched in the dark with his palm against the bricks. He could not be heard. But Eden knew what he would be saying, softly, to the stone.
+
+*One man. Walking to the lamp. Left wrist, grey, under the cuff.*
+
+The boots came to the door.
+
+They stopped, a foot from the threshold. Eden could hear the man breathing. It was short and irregular, the breath of someone who has been awake too long and has been told there is nothing to be afraid of.
+
+The man looked at the door.
+
+Then he looked at the lamp above his head. It had begun to flicker. The wick was low, and the glass was smoky, and the yellow light was dimming, bit by bit, the way a candle does when the wax runs out.
+
+*Clock*, thought Eden.
+
+The lamp went out.
+
+* * *
+
+The yard went black.
+
+The strip of light under the door vanished. The boots scraped on the boards, once, and the man swore under his breath, a short rough word, and his hand slapped against the wall, searching.
+
+He found the lamp switch.
+
+Nothing happened. The lamp was out and cold. He swore again, louder, and turned his head toward the sound of the door, because it was the only thing in the room that was not dark.
+
+He came toward it.
+
+Eden felt him come. He felt the man's weight shift on the boards, and the rough hand feel along the planks of the door, looking for the latch. The grey seam at the man's wrist was close now. It was on the other side of a thin sheet of wood, and Eden could feel it, cold and wrong, like a splinter in his own palm.
+
+*Ahead*, thought Eden.
+
+He called the threshold.
+
+He did not say a name aloud. He did not raise his voice. He only pressed his palm down harder on the stone, and let the shadow under the door come up through his fingers, the way water comes up through sand.
+
+"**[Doorstep]**," he said, softly.
+
+The shadow under the door opened.
+
+It was not large. It was a flat black gap, the size of a crate lid, cut right into the stone of the threshold. It did not reflect the light. It did not reflect anything. It only lay there, perfectly still, in the grey stone, like a hole that had always been there and had only now been noticed.
+
+Then the first crate moved.
+
+It slid. It did not scrape. It went across the boards inside the warehouse, slowly and smoothly, toward the door, and it went under the door, through the thin strip of dark, and into the black gap on the threshold. It went as if the floor had tilted. It went as if it had always meant to go there.
+
+The second crate followed.
+
+The third came last. It was the largest of the three. It turned once, slightly, as it slid, and then it went into the black gap and was gone.
+
+Inside the yard, the man stopped.
+
+He had felt the boards move under his feet. He had heard the soft, dragging whisper of wood on wood. He stood in the pitch dark with his hand flat on the door and his mouth open, and he did not breathe at all.
+
+Then the grey seam at his wrist went cold.
+
+He saw it, too. Eden knew he did. The man lifted his left hand, slowly, toward his own face, and turned his wrist to the place where the light should have been. There was no light. There was only the thin, faint line of grey, running up under his cuff, like a crack in the glass of a lamp.
+
+He did not scream.
+
+He only sat down, on the boards, very suddenly, the way a man sits when his legs have stopped taking his weight.
+
+* * *
+
+"Finish," whispered Eden.
+
+He lifted his palm from the stone.
+
+The black gap in the threshold closed. It did not slam. It did not snap. It simply drew back into the grey stone, the way a tide draws back from a beach, and it was gone. The shadow under the door was only a shadow again, thick and black and ordinary, lying flat against the wood.
+
+The yard was dark.
+
+Eden stood on the threshold, with the river wind on his neck, and listened.
+
+Inside, the man was breathing very fast. He was not moving. Felix's voice came through the wall again, very faintly, a single soft word.
+
+*Still.*
+
+Eden did not go in.
+
+He had not been told to. He had not been asked to kill anyone, and he had not decided to, and the rule he kept for himself was very plain. He did not kill a man without knowing who he was. He did not know this man. He only knew that the man had a grey seam under his cuff, and that the seam had been cold when the crates went.
+
+He stepped back, off the threshold, onto the wet stones of the yard wall.
+
+He counted his steps to the river. Eleven. He counted them again to be sure.
+
+At the end of the wall, Lysette's hand came up into the lamp light from the corner, and held up three fingers.
+
+*Out.*
+
+* * *
+
+He went back the way he had come.
+
+He went over the wall, and down the slope of the old stones, and along the edge of the water, where the boats were tied. He did not run. He moved the way Okoru had taught the cadets to move on the stair, with his weight low and his breath slow.
+
+Lysette was waiting by the boats.
+
+She did not say anything. She only looked at him, in the dark, with the river sliding past her boots and her list pressed flat against her chest. Her face was pale. Her lips were shut tight.
+
+"Three crates," she said at last.
+
+"Yes."
+
+"Where?"
+
+"The river," said Eden. "They are under the water by the back door. They will not be found tonight."
+
+Lysette was silent for a moment.
+
+"And the man?"
+
+"Sitting on the floor," said Eden. "With his wrist in the dark."
+
+Lysette closed her eyes for one second, and opened them again.
+
+"Good," she said quietly. "Then the front door is next."
+
+She turned her head, and looked up the slope, toward the quay, where the lamps burned in their white circles and the men from the Seal stood in a line by the bridge.
+
+Eden looked where she was looking.
+
+The front door of the warehouse had been opened.
+
+There was light inside it now, a bright, hard, white light, from a row of lamps that had been carried in from the quay. Men were walking through the doorway, two at a time, with their coats buttoned and their hats pulled low. Their boots rang on the stone of the threshold.
+
+The last figure through the door was a woman.
+
+She was tall and thin, in a dark grey coat, with a plain hat on her grey hair and a black folder under one arm. She did not hurry. She stopped on the threshold, at the exact place where the stone met the wood, and she looked up at the building as if she had been counting its windows for years.
+
+Then she turned her head, very slowly, and looked straight across the quay, toward the river, toward the boats and the dark wall where two figures stood very still.
+
+Lysette did not move.
+
+Her face had gone white, and then very still, the way it did when a number came out wrong on a page she had already written.
+
+"Mother," said Lysette, so quietly that only Eden could hear.

@@ -1,8 +1,185 @@
-# Chapter 101: The Honor Guard
+# Chapter 101: The First Morning
 
-The first day of Year 6 had to begin with a formation the. school could see, so the group stood at the gate in the order. it had used on the Wall with Rowan leading the line, Clara half. a step behind him, Felix bringing up the rear with a card in. one hand and his glove closed over the relic, and Lysette stood on. the Committee side with her. book under her arm and her band straight, and Eden stood two steps. back with his hands in his coat and his head down and the. grey wool at his throat, which was the place a letter from the. palace had asked him to stand when the Concord came, and the rank. board by the gate still said eight at the bottom in chalk that. the summer rain had washed and the masters had rewritten before the bell,. and a boy in the lower year asked whether rank eight counted as. an honor guard and a master said the board made the count and. not the boy, which was how a school answered a question about a. person by pointing at a piece of chalk, and Eden had spent four. years learning to stand where the board put him without giving the masters. a reason to move him, and the morning went on with the ordinary. noise of a new term and the smell of wet stone under the. gate where the summer posting had left its mark, and a courier came. through with a flat case that had the seal of the palace on. the flap and handed a programme to the headmaster and a second copy. to Lysette because a Committee vice-chair got a copy of everything that came. through the gate in the first week, and the headmaster read the first. line of the programme out loud because a headmaster with a programme read. the first line whether anybody wanted to hear it or not, and the. line said that the Concord of Solmarch would open its first sitting in. six weeks and that the school's honor guard would be present at every. door, which was a sentence with a number in it and a duty. in it and no word for what the duty would cost, and the. boys clapped because a duty with a number in it sounded countable, and. Felix wrote the number six on his card. and crossed out the word joke because a duty that lasted six weeks. was not a joke a boy could spend twice, and Lysette read the. same line from her copy and wrote the hour in her book and. underlined neither, and she had a form in her coat from the task. force she had been named to in the spring with a box for. names and a box for the source and a third box with no. heading, and the third box was still empty and would stay empty until. a room asked her for it, and she had decided what to say. in that room without saying whose it was, and the boy whose name. would have filled the box stood two steps behind her with his scarf. at his throat and the letter from Solmarch in his coat, and neither. of them had told the other what was in the paper they carried,. and the two papers sat in two coats in the same yard with. the same silence between them that had started on a roof in the. first month of the fifth year, and the group broke formation when the. bell rang and went to the hall with the other students and took. its old places, and a master set an exercise on the Ladder and. asked Rowan for the first answer because Rowan was two and a year. had not changed the habit, and Rowan gave it in one sentence and. too loudly and the class turned to look at him the way a. class looks at a boy who has come back from a summer posting. with a story they have not heard yet, and Rowan did not tell. the story because Clara put two fingers on his sleeve when he opened. his mouth and he had learned in the spring that a hand on. his sleeve from Clara was a hand worth obeying, and the master wrote. the number two on his board and went on to the next name,. and Eden gave a correct answer in six words when his turn came. and the room went quiet for four breaths because a boy at rank. eight who answered in six correct words was a boy the room had. learned to watch without understanding why, and he put his hands back in. his coat and looked at the floor three steps in front of his. boots until the master moved on, and the first day of the last. year of school went on with the same sounds as the first day. of any year and the same number eight at the bottom of the. board, and at the mid-morning break a porter came into the yard with. a crate of new exercise books and a second crate with no label. on it that he set beside the Committee table, and Lysette asked what. was in the unlabelled crate and the porter said the palace had sent. it and that a porter who carried a crate to a school put. it where he was told and asked what was in it only if. the label told him to, which was how a parcel arrived at a. school in the first week of a year without anybody being able to. say who had packed it, and the plain change in that morning was. small and he kept it whole: a board said eight, a programme said. six weeks, a crate with no label sat beside a girl with a. book and a boy kept a letter in his coat and said nothing. about any of it, and the yard emptied for the first lesson of. the last year with the gate still open and the grey line of. the south holding its place over the Wall where the honor guard would. stand in six weeks, and he went to his seat at the back. of the hall and put his books on the bench and waited for. the master to begin, and the six weeks sat in his head with. the number eight and the number four and the number six from the. cart in the canal, and he did not add them because a total. would have made the year look finished and it had only just started,. and it would not be finished until a hall in Solmarch was full. of delegates and an envelope had been carried out of a safe and. a name had been said in a room where thirteen people sat at. a table, and he was going to be somewhere in that room because. a letter had asked him to be, and he had not told anybody. and was not going to, and the master began the lesson and the. year began with the ordinary sound of chalk on a board.
+The school bell rang for the new term at seven o'clock. Nobody was late.
 
+Eden stood at the gate with the others. It was cool and bright. The summer had been long and hot. The three weeks on the escort route had left him brown on the back of the neck and tired in the legs. He had walked the same road every day, with a Seal guard on each side and a notebook in his coat. He had counted the carts, the cobbles, and the lamps. Nothing had happened. He was not sure if that was good.
 
-Okoru kept them in the yard after the break because a new year. was a good time to learn the thing the old year had taught. and then forgotten, and he made them run the Wall turns without a. word from anyone, which was a thing the three who had stood on. the Wall in January did in silence and the two who had not. took four beats to match, and he stopped them when they had it. and said a guard that moved without a signal was a guard that. could be trusted in a room where nobody could speak, which was how. a master gave the same lesson he had given in the spring and. in the winter and made it feel new, and Rowan asked whether the. Concord hall would be such a room, and Okoru said a hall with. thirteen nations in it was a room where nobody could speak and everybody. could hear, and he tapped the yard stone twice with his stick and. went to the fence with his one arm held under his coat, leaving. the group to put their shields away in the order they had taken. them up, which was how a lesson ended without anybody writing a number. on a card, and Felix stood at the shed with his card out. and said the number of times Okoru had told that story was a. number he had stopped counting at thirty because a count that went past. thirty was a count a boy could not spend on a joke, and. Seraphine came past with a count written on her hand and said the. first joke of the year had been told before breakfast by a master. who did not know he had told it, and Felix wrote the number. one on his card and crossed it out because a joke told by. a master belonged to the master and a boy who kept it would. have to explain where he had heard it, which was how the joke. book began again in the first week of the last year, and the. two of them went into the hall with their places kept and their. numbers kept apart.
+Now the gate was open. The new cadets were coming up the hill in their clean grey coats.
 
-The crate with no label stood beside the Committee table through the first. lesson and the second, and when the masters went to their dinner a. porter came back with a small brass key and opened it in front. of Lysette because a porter who had been told to deliver a crate. to a Committee officer opened it in front of that officer and not. behind her, which was a thing she had learned from her mother about. rooms that pretended a thing had never happened, and the crate held a. stack of plain folders with no names on the outside and a folded. sheet of linen with a grey thread running along one edge, and the. porter said the palace had sent the linen with the folders and that. he had been told to put it on the Committee table and not. in the store, which was how a piece of cloth arrived at a. school in the first week of a year with nobody to say what. it was for, and Lysette held the linen up to the window where. the light came through it and the thread moved when she moved the. cloth, and she wrote the hour in her book and wrote the word. thread under it and underlined neither, and she folded the linen back into. the crate and put the folders on top of it because a thing. left face up on a Committee table was a thing a passing clerk. would read when he came to collect the forms, and she took the. book under her arm and went to the stair with her band straight. and her face set, and the boy who had watched the crate from. the end of the corridor went the other way before she turned, because. a boy at rank eight who stood too long beside an unlabelled crate. was a boy who would be asked why he wanted to know what. was in it, and he had no short true answer to that question. and had learned to keep such answers in his coat with the stub. of a pencil and the letter from Solmarch where nobody thought to look,. and the corridor went quiet after both of them had gone with the. empty crate still beside the Committee table and the folders stacked in it. with the grey thread folded underneath, and the bell rang for the afternoon. and the yard called the lower years to their drill with the ordinary. noise of boots on wet stone, and the new year went on holding. its ordinary shape while the things that would break it sat in two. coats and a crate with no label, and neither of them had been. written on any form that a clerk would read before the sitting began.
+"They look smaller," said Felix.
+
+"They are the same size."
+
+"They look smaller, Eden. That is the sixth-year effect. You stop being small the moment you wear the old coat." Felix had grown two fingers taller over the summer. He kept touching the top of his head to check. "Also, my cap is on backwards. Do not tell me. I know."
+
+Rowan came down the path with his shield on his back and a loaf of bread under one arm. Clara walked beside him. She was not holding his arm. But she was close enough to take it if she wanted to. Rowan had noticed. He kept looking at her sideways, and then looking away fast.
+
+Seraphine came last. She had her red notebook open, and she read it as she walked, with her lips moving.
+
+"I have a new joke," she said, without looking up.
+
+"Good," said Felix.
+
+"It is about a hat."
+
+"Oh, no."
+
+"Why did the hat cross the road?" asked Seraphine.
+
+"I do not want to know," said Felix.
+
+"Because it was on the wrong hook."
+
+Rowan laughed so hard he dropped his bread. Clara did not laugh. But she smiled at the road for a long time.
+
+Lysette came out of the side door of the old clerk's room. Her grey coat was buttoned to the throat. The red band was on her sleeve. Her list was under her arm. She stopped beside Eden. She looked at the gate, and then at the paper in her other hand. For a moment she said nothing.
+
+"Well?" said Eden.
+
+"The Seal sent the form," said Lysette. "For the task force. It came last week, with my name already typed on it. There is a line at the bottom for my signature." She turned the paper so he could read it. "I have not signed it."
+
+Eden read the top line.
+
+*Task force, the Vigil. Witness and clerk. Term of service: the sixth year.*
+
+"Are you going to sign it?" he asked.
+
+"Yes," said Lysette. "On the first morning of the week, in the north room, at nine. Not before."
+
+"Why then?"
+
+"Because my mother says the Seal reads a signature more kindly on the first morning of a week," said Lysette dryly. "She has been right about the Seal for twenty years. I see no reason to argue now."
+
+* * *
+
+The programme for the Concord came up the north road at half past seven.
+
+It came in a grey cart. Two Seal guards sat on the bench. A clerk rode in the back with a box on his knees. He climbed down at the gate and walked straight to the headmaster's office. A young teacher carried the box in behind him. The teacher looked as if he had been told it might explode.
+
+The headmaster sent for Okoru.
+
+Okoru sent for the circle.
+
+They stood in a row in the drill hall. The windows were open. The cool morning came in off the river. The old man walked slowly along the line. He stopped at each of them and looked them up and down. He looked the way a farmer looks at his sheep before the market.
+
+"You are the honour guard," said Okoru. "The school has been asked to give six cadets for the opening of the Concord. Four of them will stand at the doors of the hall, in plain uniform, and check names. Two will stand in the corridor behind the delegates. Nobody will look at them. They will do nothing except be there." He stopped in front of Eden. "You are the first of the four."
+
+"Yes, sir."
+
+"You are rank eight," said Okoru. "That has not changed since the summer. The Seal has been asked to recognise it. The Seal has said no."
+
+"Then why am I first?"
+
+"Because the Seal asked for you by name," said Okoru flatly. "The headmaster said he would not give the Seal a boy who had been sent for. So he sent the list. The list says you were chosen by the peace party, under the king's seal, to keep the peace." He looked at Rowan. "And you are not going to stand in front of him, boy. I have seen what you do when you stand in front of people."
+
+Rowan went red.
+
+"I will stand beside him," he said.
+
+"Good," said Okoru. "Beside is a new word for you. Try not to hit the door frame with it."
+
+* * *
+
+The programme was printed on heavy cream paper. The peace party's grey seal was in one corner. The king's gold crest was above the title. It was four pages long. The first three pages were full of times, rooms, and rules. The last page was a list.
+
+Okoru read it out. He stood at the front of the drill hall with his stick under his arm.
+
+"The Concord of Solmarch," he said. "Sitting one, the twenty-seventh. The old hall by the river, with the three doors. Thirteen delegations, each with its own table and guard. Each delegation will be introduced at the door by a cadet of the Vigil." He lifted the page to the light. "The king moved the sitting from the summer. The council asked for more time. Some of you heard the rumour. It was true. The king was not ready to put his enemies in one room while his own city was still afraid."
+
+"Who is first?" asked Seraphine.
+
+Okoru looked at the list.
+
+"Volkhovar," he said.
+
+The drill hall went very quiet.
+
+"The north-east house," said Felix, after a moment. "The one on the tarp. Its name is on page twelve."
+
+"Yes."
+
+"And they are coming first, so everybody can see them enter," said Lysette, from the end of the row. "Before the peace party has sat down. Before the envoy has his tea. Before anyone has had time to think about the cellars."
+
+"Yes," said Okoru. "That is what the list is for."
+
+He folded the paper and tucked it under his arm.
+
+"The delegate for Volkhovar is not a man," he said. "It is a woman. Madam Volkhovar. She is under Halberg's protection. The Seal has already given her a room in the palace, facing the river." He looked at Eden. "She will ask for you at the door, Wren. Expect it."
+
+"Why would she ask for me?"
+
+"Because she will want to know what the boy with the list has written about her house," said Okoru. "And because the Seal has told her he is a clerk who counts everything. She has decided to see what he counts first."
+
+* * *
+
+After the drill, the circle went out into the yard.
+
+It was empty. The sun was warm on the stones. The benches under the chestnut trees were wet with dew. At the far end of the yard stood a wooden post. It had a painted mark at chest height, where the cadets practised their guard.
+
+Okoru had taught them to fall into a line there that morning. It was the first time since the summer.
+
+"Again," he had said from the step, when they came out in a straggle. "Again. You are a wall, not a crowd. Walls do not wander."
+
+They did it again now, without him.
+
+Rowan took the left end of the line, with his shield on his arm and his feet apart. Clara stood beside him, so close their elbows nearly touched. Seraphine stood next, with her hat in her hand and her notebook tucked into her belt. Felix took the fourth place. He put his hand flat against the stone of the wall behind him. He looked at the grey mortar between the bricks with a faint frown.
+
+Lysette stood at the end, with her list under her arm. She did not stand straight. But she did not lean either.
+
+Eden stood in the middle.
+
+For a moment nobody moved.
+
+Then Rowan lifted his shield a finger's width higher. Clara stepped half a pace left to cover the gap. Seraphine laughed softly under her breath. Felix pressed his palm harder against the wall. The line held.
+
+"Good," said Okoru from the step. He did not sound surprised. "Now do it at the gate."
+
+"Why the gate?" asked Felix.
+
+"Because on the twenty-seventh the first delegate will come through it," said Okoru. "Every one of you will be standing in the wrong place, looking at the wrong thing, unless you learn to find the right one before the first cart turns in." He turned back toward the drill hall. "Walls do not wander, boy. They know where the door is."
+
+"Do walls get tired?" asked Felix, under his breath.
+
+"Ask the one you are leaning on," said Okoru, and went back into the drill hall.
+
+* * *
+
+They walked to the gate at noon.
+
+The Seal's grey wagons were parked along the road outside. The guards stood at their wheels with their hands behind their backs. They did not look at the school. They looked at the road, and the hill, and the trees beyond the wall. They looked the way men look when they are waiting for something they have been told will come.
+
+Garrow was not among them.
+
+Eden had looked for him from the library window, and from the top of the north stairs. He had not seen him since the spring. That was when the school had been searched, and nothing had been found but a cook's ladle and a box of old cards. But Garrow's notebook had not gone away. Eden could feel it, the way he could feel the cold at his throat in the mornings, where the scarf had been.
+
+They stopped at the gate.
+
+Felix looked at the road. Then he looked at the wagons. Then he looked at Eden.
+
+"Do you know what I keep thinking?" he said quietly.
+
+"No."
+
+"That the Volkhovar woman is coming up that road in a fortnight," said Felix. "In a black carriage, under Halberg's wing. She is going to look out of the window at the school, and the gate, and the wall. And she is going to see one boy in grey standing in the middle of six, with his hands at his sides." He turned his silver eyes on Eden. "And she will know that he is the one she has to count."
+
+"Then she will count six," said Eden.
+
+"Six, with you in the middle," said Felix. "Yes. That is what I am afraid of."
+
+Lysette opened her list and took out her pencil. She wrote one line.
+
+She did not show it to anybody. But when Eden looked over her shoulder, he could read the words. They were small and square, in the pale early light.
+
+*Volkhovar first. Twenty-seventh. Six in the wall. Wren in the middle.*
+
+Under it she had drawn a box, and left it empty.
+
+Clara walked up beside Rowan on the path. "You did well at the drill," she said.
+
+"I did not hit the door frame," said Rowan. "Once. Only once."
+
+"That is well."
+
+"I know," said Rowan. He took her arm very carefully, as if it might be taken back.
+
+The bell began to ring for the next lesson. The circle turned from the gate and went up the path toward the old hall. They went in a line, and nobody had to tell them to.

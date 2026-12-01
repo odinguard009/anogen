@@ -1,8 +1,215 @@
 # Chapter 105: The Cup
 
-The first delegate died before the first sitting with a cup beside his. hand and a grey line under the skin of his neck, and the. palace put a card on the body with the name of the Thirteenth. Vigil written on it before the physician had finished looking, which was how. a death in a palace became an answer to a question nobody in. the room had asked yet, and Eden stood in the antechamber with his. hands in his coat and his head down and counted what the card. in his head had given him. The place was the antechamber with the dead man at the table and. a tray of cups beside his elbow and two guards at the door. who had been told to let nobody in and had let the physician. in and the clerk in and the boy at the back of the. hall in because a boy with a school coat was a boy nobody. counted as a person in a room full of officials, and the foe. was the servant who had carried the tray and was still standing by. the wall with his hands folded and a grey seam moving under the. skin of his wrist, and the stakes were the rule the dying man. had been trying to say and a boy who must not be seen. taking it, and the clock was the tray reaching a second delegate who. had just come through the door with his own cup in his hand,. and Eden put the four things in a row because a servant who. had been paid to carry a poisoned cup was a servant who would. be defended by the people who had liked him for nine years and. a boy who ended him in front of a clerk would be named. on the clerk's card before the sitting began, and the grey line in. the dead man's neck moved when the lamp moved across the table, and. the physician saw it and wrote the word wound on his slip because. a physician who wrote the other word in a palace antechamber would be. asked by three offices where he had learned it, and the dying man. had been a delegate from a small country with no army and no. clerk of his own, and he had said one sentence in a voice. that came from under the table before his eyes stopped moving, and the. sentence was a rule about Veils that Eden had never been told in. a room and had learned from the dead man's mouth in the only. way a person could learn it, which was too late for the man. who said it and early enough for the boy who heard it, and. the rule was that a Veil could not be ended while it wore. a face that another person loved, because the love would hold the body. together and the thing inside would be defended by the people who had. loved the face, and a knight who took that face away in front. of a crowd would be fighting the crowd as well as the thing,. and Eden had spent four years ending Veils in quiet rooms where nobody. loved the face and had thought the rule was his own caution, and. now a dying man had said it in a palace antechamber and he. knew that the rule had a name and a history and a cost,. and the cost came back to him in the form of a memory. of court stairs in a year when he was sixteen and a man. with Lysette's eyes had stood on them with grey under his face, and. Eden's blade had gone into the grey and his mark had gone on. the confirmation sheet afterwards, and he had never once asked whether the mark. was right because a boy who made a mark without seeing the grey. was a boy who would have to explain it to a secretary who. kept papers in piles, and the face on the stairs had been taken. out of his memory somewhere between that night and the file in the. palace, and the file had a missing last page and the page might. have held the face and might have held something else, and he kept. both possibilities side by side and stopped trying to choose between them, because. a choice made in an antechamber with a clerk writing on a card. was a choice that would be read back to him in a room. where he had no seat, and the servant by the wall reached for. the second delegate's cup with one hand and pulled his sleeve down over. the seam at the wrist with the other, and the second delegate turned. toward him because a servant who reached for a cup in a room. where a man had just died was a servant who would be told. to stop, and the guard at the door put his hand on his. sword and did not draw it because a guard who drew a sword. in a palace antechamber was a guard who would have to explain the. blood on it to a minister, and Eden put two fingers on the. shadow of the tray where it lay across the table and tapped twice,. and a black opening appeared under the tray in the dark between the. cups, flat and wide enough for a man's chest, and the servant went. into it up to his waist with his hand still on the second. cup and his sleeve still pulled down, and Eden shut the opening on. the rest and the grey dust of the thing fell on the carpet. where the clerk had been standing a moment before, and the clerk wrote. the word sudden on his card because a man who vanished from a. room while a boy stood near the table was a man the clerk. could not describe any other way, and the second delegate took his cup. back and sat down without drinking from it because a cup that a. dying man had reached for was a cup a delegate did not want. in his hand, and the physician covered the dead man's face with a. cloth and went out with his case under his arm and no word. about the grey line in the neck, and the boy at the back. of the room went out through the door with the guards and the. clerk and the second delegate all facing the table, and nobody turned to. look at the place where the tray's shadow had been, which was how. a servant who had been paid to carry a poisoned cup was taken. out of a palace without a form being written about him and a. rule about Veils was carried out of the same room in a boy's. head where no clerk could read it, and the card with the name. of the Thirteenth was still on the body when the minister came in. and read it and said the name out loud to the room, and. the room repeated it because a room that had seen a man die. wanted a name to put on the death and the card had supplied. one before anybody had asked, and Eden stood in the corridor with his. hands in his coat and his head down and the wool at his. throat and listened to the name travel from the antechamber into the palace. and out through the gate to the boys in the yard who would. hear it by the bell, and he had not been in the room. when the card was written and had no way to remove it without. being seen doing it, and he had learned that a name spoken by. a crowd was a name that stayed spoken until somebody gave the crowd. a different one, and he had no different one to give them yet,. and the rule from the dying man's mouth sat in his head with. the memory of the court stairs and the confirm mark and the missing. page, and the three things stood in a row and he did not. join them, because a row joined in a corridor was a row a. clerk could copy onto a form and a form was a thing that. would travel faster than a boy could walk, and the bell rang for. the afternoon and the corridor filled with officials going toward the anthem where. the first sitting would open, and the boy at the back of the. hall went to his seat with the numbers in his head and the. card in his coat and the rule in his mouth and said nothing. about any of them, and that was enough.
+On the sixteenth of October, the old delegate from Tanmere asked for a cup of tea, and the tea killed him.
 
+Eden had been at the door of the east antechamber since seven. It was a small room at the back of the hotel, with a tall window on the garden and a long table laid with white cloth. Each delegate took tea there before the sitting, and then walked through the inner door into the corridor that led to the hall. The Seal had asked for a cadet at the outer door to check names. Eden was the cadet.
 
-Vesk spoke from the shadow of the palace stair while the officials went. toward the anthem and the ministers repeated the name from the card, and. he said the rule the dying man had given was the oldest rule. in the trade because a Veil that wore a beloved face was a. Veil that had already won half the fight before a blade was drawn,. and Eden asked whether the rule had been written down anywhere a person. could read it, and Vesk said it was written in the faces of. the people who defended the thing and in the reports of the men. who had tried to end one in a room full of friends, and. he said a knight who forgot it would find himself fighting nine years. of good memory with one sword, which was how a Pillar gave a. rule a weight and left the boy to decide which side of it. he had been standing on for four years, and Eden said he had. ended Veils in quiet rooms and had thought the quiet was his own. caution, and Vesk said a caution learned from the rule was a caution. that would hold and a caution learned from a room was a caution. that would break the next time the room was full, and he went. back into the shadow with his hands in his pockets before Eden could. ask about the man on the court stairs, because a Pillar who named. a face that a boy had lost would be a Pillar who had. taken something the boy was still trying to find, and the stair went. quiet after him with the grey dust of the dead servant still on. the carpet in the antechamber and the card with the name of the. Thirteenth still on the body, and the boy who had heard the rule. from a dying mouth kept it where he kept the card in his. coat and the letter from Solmarch and the stub of a pencil, and. none of the four things had been written on a form that a. clerk would carry into the sitting, and that was why they were still. true when the ministers sat down at the table with the empty chair. opposite the Volkhovar seats and asked who had killed the delegate, and no. one in the room could answer without reading the card, and the card. said a name that had not been in the room until a clerk. wrote it there.
+He had checked eleven names. He had checked the Tanmere delegate's name at a quarter past eight, when Lord Haskel came up the corridor on a stick, with two secretaries and a grey cat's-fur collar on his coat. The old man had nodded at Eden, kindly, the way a grandfather nods at a boy who is standing guard in the cold.
 
-Lysette stood at the Committee side of the anthem with her palm flat. on the Witness stone and her book shut under her arm, and the. replay came up in the grey dust of the floor between the tables,. a thin shape of a servant at a wall with one hand on. his sleeve and a second shape of a boy at the back of. the room with his hands in his coat, and the two shapes did. not touch and the gap between them held for four breaths, and she. took her hand off the stone and wrote the hour in her book. under the word antechamber and underlined neither, and her mother came past with. her case under her arm and asked whether the witness had shown a. light, and Lysette said it had shown a servant and a boy standing. four steps apart and that the form had a box for what a. person saw and no box for what a person thought about the space. between them, and her mother said the space between two people was the. only part of a witness statement that a hearing usually wanted to hear,. which was how a mother in the Seal told her daughter that the. empty part of the page would be read as a sentence whether she. wrote it or not, and Lysette put her hand over the empty page. because a page held shut was a page the wind could not turn. and a clerk could not copy without asking, and she had been carrying. that page since the garden in the spring and had decided that it. would say what she had seen and not whose it was, and the. boy whose shape had stood four steps from the servant in her replay. was sitting two rows from the door with his hands in his coat. and his head down and the wool at his throat, and he had. not looked at her once since the name went around the room, because. a boy who looked at a girl with a book after her Witness. had shown a gap between a servant and a boy was a boy. who would have to say what he had been doing in the antechamber,. and he had been taking a rule out of that room that no. form had a box for and had no intention of putting it back. where a clerk could find it, and the anthem went on with its. quiet talk of procedure while the first delegate lay under a cloth in. the antechamber with a card on his chest that named the Thirteenth Vigil,. and the two of them sat in the same hall with the same. silence between them and the same space in the middle of a page. that neither of them had filled, and the bell rang for the first. sitting and the ministers took their places with the card still in their. hands and the empty chair still opposite the Volkhovar seats, and the boy. at the back of the hall wrote six correct words when his name. was called and put his hands back in his pockets and waited for. the next question, and he had one now that no master had asked. him aloud and no form would let him answer, which was whether he. had killed the man on the court stairs, and he kept the question. where he kept the rule and the card and the letter and said. nothing, and that was enough.
+"You are the one who counts," Lord Haskel had said.
+
+"Yes, my lord."
+
+"Good. Somebody should."
+
+Now it was twenty to nine. The old man sat in the chair nearest the window, with his stick across his knees and a little silver tray at his elbow. The tray held a teapot, a jug of milk, a sugar bowl, and one white cup on a saucer, full and steaming.
+
+A servant stood beside the table, in a white jacket with black cuffs.
+
+Eden had seen him come in, half an hour before. He was thin and quiet, with his hair cropped close and his face turned down. He had carried the tray in from the kitchen corridor and set it down, and he had not looked at the delegates once.
+
+He was looking at them now.
+
+* * *
+
+Eden made the card in his head. He did not take out the notebook. He did not need the paper.
+
+*Place: east antechamber. One table, one window, one inner door, one outer door. Me at the outer door.*
+
+*Foe: the servant. He is not a servant. He is a Veil, wearing a servant's jacket. His left hand is wrong. The black cuff is too stiff.*
+
+*Stakes: the cup on the tray. The old man has not yet drunk. The second delegate, Madam Ferrin, is due at the inner door in four minutes, and she always takes two sugars.*
+
+*Clock: four minutes.*
+
+*Rule: keep the room unseen. Three people in it who count. Nothing that burns.*
+
+The servant lifted the teapot.
+
+He poured the tea into the old man's cup, slowly, and the steam rose up round the old man's face. The old man smiled and said something Eden did not hear. The servant bent his head. He put the pot back on the tray.
+
+Then he took a small glass bottle from the pocket of his jacket, and held it over the cup, and tipped it.
+
+A single drop fell into the tea.
+
+Eden saw it. Nobody else in the room did. The secretaries were at the far window, talking. The old man was looking at the garden. The guard by the inner door was yawning.
+
+Eden moved.
+
+* * *
+
+He did not call the gold. He did not need it yet. He crossed the carpet in four steps. He moved the way Okoru had taught the cadets. His palm came down flat on the edge of the table, by the tray.
+
+The shadow of the tray lay across the white cloth, thin and black.
+
+It was too small to be a door.
+
+Eden pressed anyway.
+
+The black opening came up under the tray's shadow, the size of a saucer. The silver tray dipped, slightly, toward it. The cup rocked on its saucer. The tea slopped over the rim. The surface trembled. The poison spread through it in a thin, dark swirl.
+
+The servant's hand moved.
+
+It came out from the cuff, fast. It was not a servant's hand. It was grey at the knuckles, and the fingers were too long, and the nails were black. It reached for the cup, to take it away. The old man's own hand came up, slowly, toward the saucer. He was thirsty.
+
+"Lord Haskel," said Eden, quite loudly. "Do not drink that."
+
+The old man looked up.
+
+He saw the cadet at the table, and the servant's grey hand, and the shining black hole under the silver tray. He did not understand what he was looking at. But he did not drink. He pulled his hand back, fast, and his stick clattered on the floor.
+
+The servant's hand closed on the cup.
+
+Then the second delegate came through the inner door, bright and talkative, with her two secretaries behind her. "Oh, Haskel, you have started without me," said Madam Ferrin, and she stepped forward, toward the table, reaching for the second cup on the tray.
+
+The clock had run out.
+
+* * *
+
+Eden called the gold.
+
+It came up out of the Vault beside his hand, quiet and steady and warm. It was not a blade. He did not raise it as a weapon. He only let it fall, clear and bright, straight into the servant's face. Every person in the room could see what stood there.
+
+The face was not a face.
+
+It was a mask of grey skin, stretched over a shape that was taller than a man and thinner. The eyes were black, round, and still. Under the jacket, the shoulders had bent forward like the frame of a broken chair.
+
+The gold light caught the grey skin and made it shine.
+
+The servant hissed. It dropped the cup. The cup shattered on the tray. Tea ran across the silver in a dark sheet. The black opening drank it down in one gulp.
+
+The Veil turned, fast, toward the window.
+
+Eden moved with it. He had one clean stroke, and he took it. He did not swing his arm. He pressed his palm against the grey wrist as it came round. The black opening rose under the wrist. It was a thin, sharp crack, the length of a finger.
+
+It closed on the wrist. It did not cut through. It held.
+
+The Veil screamed, high and thin.
+
+Eden pushed the crack deeper. The gold light ran down his arm and into the grey skin. The Veil's whole body went rigid, like a bow pulled too far. It went down on one knee on the carpet. Its black eyes rolled. Its jacket split down the back with a sound like tearing paper.
+
+Then it was only a man's shape, lying on the carpet, with the grey draining out of its face in streaks.
+
+It was a dead servant. It had been a dead servant for a week. Eden could see that now, in the gold light, with the stitches showing at the throat.
+
+Madam Ferrin screamed.
+
+Her secretaries screamed with her. The guard by the inner door came running, rifle up, face white. He stopped in the doorway. He looked at the grey thing on the carpet, and then at the cadet.
+
+"Stay where you are," said Eden.
+
+The guard did not move.
+
+* * *
+
+Lord Haskel was on his knees on the carpet.
+
+He had fallen when he pulled back his hand. He was breathing hard, in short wet gasps. He had dropped his stick, and his face was grey, and his lips were moving.
+
+Eden knelt beside him.
+
+"Do not touch the cup," said the old man hoarsely. "The rest of the tea. Do not let them touch it. It is in the saucer."
+
+"I will not."
+
+"Good." The old man's eyes were watering. He looked at the dead servant on the carpet, and his face twisted. "The Veil does not drink. It only carries. It keeps the cup for the one who wants it dead. If the cup is cut away, the rider falls. That is the rule. My father told me. The old people in the north know it."
+
+"What rule?"
+
+"The rope rule." Lord Haskel gripped Eden's arm, hard. His fingers were cold. "The Veil is a rope, boy. The one who holds the other end is the one who dies, when the rope is cut. And you cut it. Just now. With your hand on the table."
+
+Eden did not move.
+
+He thought of a cold morning in October, in the stone courtyard, in the autumn of PR 110. He thought of a rope on a post, and a boy called Corentin standing under it, and a black opening under the stones that Eden had made himself, on the Vigil's order, because the Vigil had said the man was guilty.
+
+*Corentin Hollen.*
+
+He had cut that rope.
+
+Nobody had told him there was a rule. Nobody had told him that the thing holding the other end would die with it.
+
+"Who was holding the other end?" asked Eden quietly.
+
+Lord Haskel's eyes closed. His grip loosened on Eden's arm.
+
+"Somebody who was not in the room," he whispered. "Somebody who wanted the cup to go to the second chair. That is all I know. I was only the first to be asked." His breath caught. "Madam Ferrin always takes two sugars. Everybody knows. It is the only thing about her anyone can be certain of."
+
+Then he was still.
+
+* * *
+
+The clerk came in at a run, with a leather case under his arm and his cap in his hand. He was young and frightened, and he stopped at the edge of the carpet, and looked at the dead servant, and then at the old man lying with his eyes closed, and then at the broken cup.
+
+He opened his case.
+
+He took out a plain white card, with a grey edge. He took out a pencil. He wrote on the card, quickly and neatly, in capital letters, and then he laid it on the silver tray beside the dead servant's hand.
+
+Eden could read it from where he knelt.
+
+*THE THIRTEENTH.*
+
+Below it, very small, in a round hand that leaned to the left, somebody had added one word, in the clerk's own pencil.
+
+*Yes.*
+
+The clerk looked up, and saw Eden watching him, and went red to the roots of his hair.
+
+"I was told to write what was seen," he said, in a thin, defensive voice. "It is the procedure. The Seal's office has a box for it."
+
+"Then write the rest," said Eden.
+
+"What rest?"
+
+"The cup," said Eden. "The drop. The hand. The cuff. The second chair." He stood up, and wiped his palm on his coat, and felt the grey dust under the nails. "And the time. Write the time, and the name of the man who sent the tray."
+
+The clerk stared at him.
+
+Then, slowly, he took the card off the silver tray, and turned it over, and wrote on the back of it, in a steady hand, every word that Eden had said.
+
+* * *
+
+Lysette Hollen was in the corridor when the guards brought the stretcher out.
+
+She had come up from the hall at the sound of the scream, with her list under her arm and the brass device in her coat. She stood with her back against the wall, and her face very pale, and she did not look at the stretcher. She looked at Eden.
+
+"Did you see it?" she said quietly.
+
+"Yes."
+
+"The drop."
+
+"Yes."
+
+She took out the brass device, and turned the first wheel, and the faint pale light came out of the lens and fell across the carpet, where the grey dust still lay in a thin ring round the place where the servant had died.
+
+The replay began.
+
+It showed the antechamber, faint and grey. The old man in his chair. The tray. The servant's hand, pouring. The drop, falling. And then the boy at the outer door, crossing the carpet in four steps, and his palm coming down flat on the table.
+
+Lysette turned the wheel one notch further.
+
+The replay slowed. It showed the black opening, faint and round, rising under the tray. It showed the grey hand. It showed the gold light, falling across a face.
+
+Lysette stopped.
+
+Her pencil stopped too.
+
+In the replay, in the middle of the grey light, where the servant's face should have been, there was nothing at all. There was a clean white space, the size and shape of a man's head. There was no skin, no eyes, no mask. There was only a gap in the light, very sharp, very clean, and the outline of a standing figure at its edges, and the glow beginning, very slowly, to fill it.
+
+Eden looked at the gap.
+
+He did not say anything.
+
+Lysette lifted her eyes from the lens, slowly, and looked at him across the corridor, with her grey eyes wide and very clear and deeply afraid.
+
+"Wren," she said, very quietly. "The face is missing."

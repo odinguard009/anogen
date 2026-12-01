@@ -1,20 +1,191 @@
-# Chapter 54: The War Budget
+# Chapter 54: The Ledger
 
-Valerius went to the council room because the Iron Faction had called a. hearing on the war budget and a prince who did not attend a. hearing was a prince people would speak about afterwards. He sat at the end of the table with his notebook shut and. his gloves on, and he counted the people in the room before the. speaking began. Nine ministers. Two clerks. Archduke Halberg at the head with a pile of papers in front of. him. Merrow in the chair on the left, turning a pen between his fingers. without writing anything. The king's place was empty because the king had gone to the Wall. in the winter and had not come back to the capital yet, and. the room felt smaller for it. Valerius had been told by his father once that a room without the. king was a room where everyone spoke louder than they needed to, and. he found that true that morning.
+> "A ledger does not lie. The man who writes it does." - An old adviser, to a young prince
 
-Halberg spoke for eleven minutes without taking a breath that could be heard. He said the Southern Wall had been tested in January and had held,. and that holding a Wall was not the same as being safe behind. one. He said the Hush had been seen south of the Wall by soldiers. who had no reason to lie and that a nation that waited for. a second winter of raids was a nation that had already chosen to. lose the third. He said the budget for the coming year had to be doubled, and. the room went through the ordinary motions of a hearing: one minister asked. where the money would come from, another asked whether the Concord would object,. and a third asked nothing and wrote on a blank page because he. had not made up his mind. Valerius listened to the numbers and heard the shape under them, which was. that a larger budget meant more contracts, and more contracts meant more firms. with friends in the room, and more firms with friends in the room. meant a war that would be fought by other people with money that. came from people who had not been asked.
+The great hall of the Seal was built for speeches, and nobody in it had ever been brave enough to whisper.
 
-Merrow spoke after Halberg and did not disagree with him. He said the Iron Faction's figures were careful and that patience had its. own cost, which was the kind of sentence Valerius had heard from him. in the summer and had never been able to argue with because it. was true in both directions. He asked which hall the Founders' Day parade would pass through and whether. the firm supplying the new lamps for the street had been checked by. the city, and Halberg said the Lamplighter Compact had supplied the city for. years and that a check was a form that took a month and. the parade was in four. Valerius wrote the word checked in his notebook and underlined it once, and. he wrote the name of the firm under it because Merrow had said. it without looking at his papers, which was how a mentor told a. student that a thing was worth noticing without saying that it was worth. noticing.
+Valerius sat in the second row of the public gallery, with his hands folded on his knee. Below him, the floor was black and white tiles, polished until they reflected the tall windows. Long tables had been set out in a horseshoe. Clerks sat behind them with ink and paper. At the centre, in a high chair, sat the chair of the spring hearing.
 
-At the mid-morning pause Valerius stood in the corridor with a clerk who. carried the donor list for the Iron Faction. The clerk read the list out because that was his job and because. nobody in the room had asked him to do anything else. There were seven names. The sixth was Ambrose Kell of the Lanternhouse Compact, with a sum next. to it that was larger than the sum beside the name of a. duke who owned three counties. Valerius asked the clerk whether the Compact had also supplied the school, and. the clerk said it had, and Valerius asked when, and the clerk said. the week before, and he went back into the room with the list. in his hand because a clerk who had answered two questions was a. clerk who would soon be asked a third by somebody else. Valerius stayed in the corridor for four breaths with his gloves in his. hand and the word checked in his notebook, and he did not say. what he thought out loud because a prince who said a thing in. a corridor had to stand behind it in a room, and he had. not yet decided whether this thing was an accusation or only a number. on a page.
+It was a woman named Ostrey, a thin, careful judge with grey hair pinned tight. She had not looked up once since the session opened.
 
-Eden came through the corridor on his way from a lesson with a. book under his arm and his hands in his coat, and Valerius stopped. him because the corridor was wide and there was no reason not to. stop him. Valerius asked why he hid. It was the same question he had asked on the stairs in the. autumn and the same answer was waiting, but the Wall had happened between. the two questions and Valerius wanted to know whether the answer had changed. Eden said it was a timetable, which was the old answer, and Valerius. said a timetable was a thing a boy used when a master asked. him where he had been, and that it was not an answer to. a man who had watched a boy at rank eight stand in front. of a burning camp and then read a rank board the next morning. and then read a rank board the next morning without a word about. it. Eden looked at the floor for four breaths and said he was at. rank eight because the board said rank eight, and Valerius said the board. was a piece of chalk, and Eden said a piece of chalk was. what the school used to decide who stood where, which was a plain. answer and a true one and not the one Valerius had wanted. Valerius let him go because a prince who kept asking a question that. was not answered became a prince who was asking it for the sound. of his own voice, and he had been warned about that by Merrow. in the summer. Eden went down the corridor without looking back, and Valerius watched the back. of his coat until it turned the corner, and he noted that the. boy had not walked fast, which was a thing a person did when. they had nothing to hide from the person watching them and everything to. hide from everybody else.
+Valerius watched the room. It was what he had been taught to do.
 
-The hearing resumed and Halberg asked for a vote on the first reading. of the budget. The ministers voted in order and the clerk wrote the numbers down, and. the vote went the way Valerius had known it would go from the. moment he had seen the donor list. A minister who had asked where the money came from voted for the. budget and then asked whether the money was already in the bank, and. Halberg said a nation that waited for money to be in the bank. before it built an army was a nation that would build its army. too late, and the minister sat down. Valerius wrote none of this in his notebook. He drew a line from the word checked to the word Kell and. then drew a second line from Kell to the name of the firm. Merrow had spoken, and the three names sat in a row on the. page and did not need a fourth. He shut the notebook because a page left open on a council table. was a page a clerk would read when he came to collect it,. and he had learned at the council in the autumn that a prince. who wrote down a thing before he had decided what to do with. it was a prince who had given the thing to the wrong person.
+The schools sent their witnesses to the front benches. Each witness had a card, and each card had a name. The headmasters sat close together and did not speak to one another. The parents sat further back. Most of them were in good coats. Some of them were not.
 
-At the end of the hearing Merrow came up beside him in the. corridor and asked whether he had enjoyed the speech. Valerius said he had not and that the numbers had been chosen before. the speaking began, and Merrow said of course they had, and that was. why the speech had been given, and Valerius asked what the speech had. been for if the numbers were already chosen, and Merrow said it had. been for the people who would read the report and see that a. careful man had asked where the money came from, and that those people. were not in this room. Valerius understood that and did not like understanding it, and he said so,. and Merrow said a prince who liked everything he understood in a council. would be a prince who had learned nothing in it, and he went. away with his pen still between his fingers and no writing on his. page. Valerius stood at the window of the corridor with his notebook under his. arm and looked down at the street where the lamplighters would hang the. banners for Founders' Day in three months, and he turned the page in. his head back to the word checked and the name Kell and the. larger sum, and he put the three things in a row and let. them stay there without adding them up, which was how a person kept. a fact that was not yet an accusation.
+Near the end of the front bench sat a woman in a plain grey dress, with a Seal ribbon pinned to her collar. She was thin and very upright. She held a black folder on her knees, and she had not opened it.
 
-Halberg came past him on his way out with his pile of papers. under one arm and stopped at two steps. He asked Valerius whether the school had received its new stones yet, and. Valerius said it had, and Halberg said that was good, because a school. that taught with old lamps taught in the dark, and the young needed. light. He said the Compact was a firm of decent men who had supplied. the city for years and that a suspicion without a form was a. rumour, and Valerius said a rumour was a thing the city had a. great many of, and Halberg said a wise prince knew which rumours to. put in a form and which to leave in the street, and he. went out through the door with his papers under his arm and a. nod that was not a bow. Valerius stayed at the window with his gloves in his hand. The plain change in the day was small and he kept it whole:. the budget would pass, the school had bought its stones, and a prince. who had asked why another person hid had gone away with a new. question he had not asked out loud, which was who had decided that. the cheapest light in the capital was worth more than a check.
+Her name was on the card in front of her. *Beatrix Hollen. Parent of a Wall cadet. House Hollen.*
 
+Valerius looked at her for a while.
 
-The clerk came back after the vote with the donor list in his. hand and asked Valerius whether he wanted a copy of the first reading. Valerius said yes, and the clerk wrote a slip and handed it over. with the list still open at the seventh name, and Valerius saw that. the sum beside Kell's name had a second line under it in a. different ink, which was a thing a clerk did when a number had. been changed after the list was copied. He asked the clerk when the second line had been put there, and. the clerk said he did not know and that the list had come. from the Iron Faction office already written, and Valerius thanked him and put. the paper in his notebook without folding it, because a folded paper was. a paper a person had decided to keep and he had not decided. yet. He asked the clerk whether anyone else had asked for a copy that. morning, and the clerk said a secretary from the palace had asked for. one an hour before the hearing and had taken it away in a. case, and Valerius wrote the hour on the back of his own copy. and underlined it twice. A secretary from the palace who asked for a donor list an hour. before a hearing was a secretary who already knew which name on it. would matter, and Valerius had spent enough years in council rooms to know. that a person who knew a name before a hearing was a person. who had been told it by someone who had been in the room. earlier. He put the notebook under his arm and went out to the stair. where the street lay below with its bare banner poles, and he stood. there and counted the poles until the count was the same going left. as going right, and he went back inside with the number in his. head and no word spoken about any of it.
+He had seen her before, at a dance, two years ago. She had worn grey then too. She had stood by a pillar, not dancing, and watched her daughter cross the hall with the same straight back she had now. Nobody had introduced them. He had asked Merrow afterwards, and Merrow had only smiled and said that the Hollen house did not like to be looked at.
+
+* * *
+
+The hearing was about the spring stores.
+
+It was not interesting, and the gallery knew it. Men read out numbers. Clerks read them back. A junior officer from the Wall stood up and said that the bread was frozen in the cellars, and that the Seal had been asked three times for new ovens. The judge wrote something down and said nothing.
+
+Then the doors at the back of the hall opened, and Halberg came in.
+
+The room changed at once.
+
+He was a big man, heavy in the chest and broad in the shoulders, with a red face and white whiskers trimmed close. He wore a dark blue coat with three rows of silver buttons. He walked to the centre table without hurrying. The clerks stood up. Two of the headmasters bowed. Halberg did not look at either of them.
+
+"Ostrey," he said pleasantly. "Please. Carry on. I have come only to listen."
+
+He sat down at the end of the horseshoe. He had a silver pen in his hand, and a thick grey file under his elbow.
+
+Valerius leaned forward, very slightly.
+
+He knew that file. He had seen the cover in his father's study, in the autumn, when the war party first asked for the war budget. It was marked with the war party's own mark, a black bar across a white shield. Inside, Halberg had written every reason the north should be armed, in a hard, square hand.
+
+The clerk read the stores report again. Halberg listened with his eyes half shut.
+
+Then he opened the file.
+
+"Necessity," he said, to the room. He did not raise his voice. He did not need to. "That is the word. We all know it. The grey is at the front line. The grey is in the south. The grey walks down the old roads in the north, in the dark, and our boys stand on the Wall with frozen bread." He turned a page. "The king has been generous. The king has been patient. I say he has been too patient, and I say so with respect."
+
+Somebody in the gallery murmured agreement.
+
+Halberg turned another page.
+
+It was a list. Valerius could see it from the gallery, because the clerk beside Halberg had turned the pages to face the room. It was a list of donors to the schools' winter fund. Each name had a sum beside it, in neat black figures.
+
+One name was near the top.
+
+*Lanternhouse. Director, A. Kell. Contribution: one hundred thousand.*
+
+Valerius did not move.
+
+Halberg tapped the line with his silver pen, twice, quite gently.
+
+"Lanternhouse has been kind to our schools," he said. "Generous. It offers stone at a fair price, and asks nothing in return, and does not complain when the Seal takes its time. I think we should thank them." He smiled, and the room smiled with him. "And I think we should ask ourselves what a firm that cares so much for children can want in return. Nothing, I suspect. The best men always want nothing."
+
+The judge wrote something down.
+
+Valerius looked at the clerk who sat behind the donor list. The clerk was young, and his hands were pale, and he kept his eyes on his papers. He had not looked up once since Halberg opened the file.
+
+Valerius looked at the figures again.
+
+Then he saw it.
+
+It was a small thing. A bend in the ink. The column of sums ran down the page in straight, careful lines, one below another, and every line was clean. But beside the Lanternhouse figure, very faint, someone had written a small mark in pencil and then rubbed it out. The paper there was thinner. The ink had gone through.
+
+It was the shape of a short stroke, with a little hook at the end.
+
+Valerius had seen a mark like it once before. It had been in the margin of a guest list, beside a boy's name. *Wren, E. Rank 8.*
+
+He sat back in his seat.
+
+He said nothing.
+
+* * *
+
+Beatrix Hollen was called at noon.
+
+She stood up in one smooth movement and walked to the witness table without looking at anyone. She sat. She opened the black folder, and laid it on the wood, and placed one hand flat on top of it.
+
+"Madam Hollen," said Ostrey. "You have a daughter at the Wall."
+
+"I have a daughter on the Wall roll," said Beatrix Hollen. Her voice was clear and cool. "She is a cadet. She is in her first year of service. She is also the vice-chair of the school board, and she writes very good reports."
+
+"You have seen her reports?"
+
+"I have seen every page," said Beatrix. "She sends them to me in the post, on the first day of each month, with a seal she has never once let me break." She tapped the folder. "I am told that some of her pages are empty. I am told that she has an empty page on the Wall, and that she has written nothing on it for a week."
+
+A murmur ran through the gallery. Halberg looked up from his file.
+
+"Is that true?" asked Ostrey.
+
+Beatrix did not answer at once. She looked at her hand on the black folder, and then at the great windows above the tiles.
+
+"My daughter does not write what she has not decided," she said at last. "That is how she was raised. That is how I raised her. If her page is empty, it is because she has seen something she will not name until she is sure."
+
+"Sure of what?"
+
+"Of what it means," said Beatrix Hollen quietly. "She is very careful with meaning, Judge. More careful than most of this room."
+
+Halberg laughed, softly, and wrote something on his file.
+
+Valerius did not laugh. He was watching Beatrix's hand. He thought of a girl on the north stairs, writing one word at a time on her list, straight-backed and not looking up. Her mother had the same back. He did not know whether that made the room easier to watch or harder. It had not moved from the folder. But the knuckles were white, and very still, the way a hand goes when it is holding something that might slip.
+
+* * *
+
+He found Eden in the east corridor after the hearing, by the window that looked down on the old courtyard.
+
+The boy was standing alone. He had his hands in his coat and a grey scarf round his neck. He was looking down at the courtyard, where the stone was still wet from a morning shower, and where two clerks were carrying a box between them, very carefully.
+
+Valerius stopped a few steps away.
+
+Eden did not turn round. "Your Highness."
+
+"Wren." Valerius came to the window and stood beside him, with a careful space between them. "You knew she would be there."
+
+"Yes."
+
+"Did you tell her?"
+
+"No."
+
+"Did Lysette Hollen?"
+
+"No," said Eden. "She told her mother about the page. That is all." Valerius nodded slowly. He had expected nothing else.
+
+Valerius looked down at the courtyard. The clerks had reached the far door, and one of them had nearly dropped his end of the box. Eden's eyes followed them, exactly, the way they followed everything.
+
+"I saw the bend in the ledger," said Valerius quietly.
+
+Eden did not move.
+
+"Beside the Lanternhouse figure," said Valerius. "Someone rubbed out a mark. It was a mark like the one on my guest list. The one beside your name."
+
+"Yes."
+
+"You wrote it?"
+
+"I did not write it," said Eden. "I saw it."
+
+Valerius was silent for some time. Below them, a bell rang once for the end of the hearing, and then stopped. The wind moved the scarf at Eden's neck, a little, and it did not seem to bother him.
+
+"Why do you hide?" asked Valerius at last.
+
+It was not what he had meant to say. He had meant to ask about the ledger. But the words had come out plain and tired, and he found he did not want to take them back.
+
+Eden thought about it. He always thought about things, before he answered. Valerius had noticed that the first week of school, and had hated it, and had later come to rely on it.
+
+"Because if I stand where people can see me," said Eden, "they will start counting me."
+
+Valerius looked at the side of his face.
+
+"And?"
+
+"And I do not want to be counted," said Eden. "Not by them. Not by you."
+
+It was a short answer. It was true. Valerius could tell that it was true, the way he could tell when a clerk was reading a figure he had not checked.
+
+He did not answer.
+
+He stood at the window with his hands behind his back and looked down at the courtyard until the clerks had gone through the far door, and the box was gone, and the wet stones were empty.
+
+"My father asked me this morning which hall the Founders' Day parade will pass," said Valerius at last. "On the twelfth of June. He asked it the way he asks about the weather."
+
+"What did you say?"
+
+"I said I would look at the route." Valerius turned from the window. "Halberg asked the same question at the hearing, quite pleasantly, while he was talking about Lanternhouse. I did not like the way he said it."
+
+Eden said nothing.
+
+"I do not think it was a question about the parade," said Valerius. "I think he was counting something. I think he wanted to see if I would count it too."
+
+He began to walk away down the corridor. At the corner, he stopped.
+
+"Wren," he said, without turning round. "The scarf is not regulation."
+
+"No."
+
+"Keep it anyway," said Valerius. "Nobody else in this building would have the nerve."
+
+He went round the corner, and his steps faded away down the stone stairs.
+
+Eden stood alone at the window for a long time after that, with his hand at his throat, touching the grey wool, and the courtyard stones dried slowly in the thin spring light.

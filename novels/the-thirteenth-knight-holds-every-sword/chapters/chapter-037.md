@@ -1,49 +1,197 @@
-# Chapter 37: The Missing Page
+# Chapter 37: PR 110
 
-Okoru had said the night before that a file was a kind. of armor because it covered a fact in layers and kept the. weather off it, and when Eden had asked what weather did to. a fact, Okoru had said it made the fact grow a second. meaning and then the clerk filed both and the truth went missing,. and Rowan had asked why anyone would do that, and Okoru had. said because a truth with two meanings could be used by either. side, and Felix had written that on a card because it sounded. like a rule the Duke would use at dinner, and Lysette had. underlined it once and said it was the clearest thing Okoru had. said all term, which made Okoru stop chewing for three seconds and. then start again, and the store room door had been open all. the time and anyone could have heard, and Eden had noted that. too, because a room with an open door was a room where. a person could be overheard without anyone meaning to listen.
+Eden asked for the file on Thursday morning.
 
-The courier from the king's secretary came to the garrison at seven. with a flat leather case and a paper slip for Eden, and. the slip said only that the file was ready and that the. last page would be sent when the seal office had found it,. and Eden read the slip twice because a sentence that mentioned a. missing thing was a sentence that told him where to look, and. he put it in his coat with the other papers and did. not tell anyone, and the courier said the secretary wanted a receipt. signed by noon, and Eden signed it with the stub of a. pencil and handed it back, and the courier put the receipt in. the case and walked away without asking what the file was, which. was how a king's office handled a secret, by never putting the. question on paper.
+He did not ask Okoru. He did not ask Lysette. He wrote the request on a plain card in his best hand, and he gave it to the courier from Ysolde's office when the courier came up the road on his thin grey pony.
 
-He went to the store room behind the muster hall at nine. because it was the only place on the Wall where a man. could read a file without a soldier looking over his shoulder, and. the file lay on the table under a fold of grey cloth,. and it had twelve sheets and a sealed corner with a mark. that matched the one in his own hand, and the mark was. a short line crossed by a shorter one, and Eden had put. that mark on confirmations since he was twelve and had never once. put it on a face he had not seen turn grey, and. he looked at the mark for six breaths and then at the. name at the top of the sheet, which was Corentin Hollen, and. the room went smaller around him because a name on paper was. a thing a person could hold and a face in memory was. a thing that kept moving away.
+The card said one line. *Please send the Vigil file for PR 110. The Hollen matter. For the cadet on the south wall.*
 
-He could not remember the face. He remembered the room with the copper cable, and the voices stopping. one by one, and the shape of the grey under the skin. at the throat, and the mark he had put on the confirmation. afterwards, but the face that went with the name had been taken. out of him somewhere between that night and this morning, and he. turned the page and looked at the next one to see whether. the face was printed there, and it was not, and he counted. the pulses at his wrist and got twelve in six seconds, which. was the same number as always and therefore useful, and he shut. the file and opened it again and looked at the mark a. third time, because a mark made by his own hand was the. only fact in the room he could trust, and even that fact. had a gap in it where a face should have been.
+The courier read it twice. He looked at Eden's face, and then at the cadet's grey scarf, and then back at the card.
 
-Felix came in with two buns and sat on the crate by. the door, and he said "Eaten today?" and Eden said "Technically," and. Felix put a bun on the table beside the file and looked. at the corner mark without reading the name, and he said, "You. have read that twice.".
+"That is a closed file, cadet," he said.
 
-"Three times."
+"Yes."
 
-"Three then." Felix broke his bun in half and ate one half,. and he watched Eden's hands rather than his face because he had. learned in two years that Eden's hands told the truth sooner, and. the hands were still and the left one was on the file. corner where the mark was, and Felix said, "You never ask anyone. for help.".
+"The Seal does not open closed files for cadets."
 
-"I ask for things."
+"Then ask Ysolde," said Eden. "She is the one who sent the envelope."
 
-"That is not help." Felix put the other half of the bun. down. "Rowan would have asked four people by now. Clara would have asked one and got tea. Seraphine would have told a joke and made someone else ask for. her." He stopped and looked at the file. "You just read it again."
+The courier went red, and then white, and took the card without another word. He rode away fast, down the road, with the card in his case and his face set hard. At the bend, he looked back once at the gate, as if he wanted to say something. Then he rode on.
 
-"It is my mark."
+Eden went back to the stair. He did not look round.
 
-"Then you already know what it says."
+* * *
 
-Eden did not answer because that was the mistake in the sentence,. and Felix saw that he had made it and wrote joke thirty-three. on a card and put it away without saying the number aloud,. which was a kindness and also a record, and he ate the. second half of his bun and went to find Clara because he. had been sent to bring her tea and had forgotten, and he. left the bun on the crate for Eden to eat or not. eat, which was how Felix gave things to people who did not. ask.
+Lysette had been silent since the garrison.
 
-Lysette Hollen was outside the store room with her Committee book in. her hand and her red band straight, and she had been standing. there for four minutes because the Lance had told her to keep. an eye on the new group during the free hour and she. had chosen Eden because he was the one who went missing when. nobody was looking, and she said nothing when he came out, and. she wrote the hour in her book and underlined it once, and. he said, "You were watching the door.".
+It was not a new kind of silence. She still wrote on her list. She still counted the watch and called the names, and when Okoru gave an order she repeated it back in a clear, flat voice. But she did not sit at the long table in the barracks. She did not look up when Felix talked. She ate her bread standing at the window, with her back to the room.
 
-"I was watching the corridor."
+When Eden passed her in the corridor, she moved to one side without a word.
 
-"That is the door."
+He noticed that. He noticed the way she held her list, pressed against her chest, as if it might be taken away. He noted it all, and kept walking.
 
-"Then you were in it." She shut the book and looked past. him at the store room table where the file lay under the. grey cloth, and she said, "Someone in the Lance asked me to. stay with you on the watch tonight. Rowan said you go quiet when a Veil has been near."
+Okoru noticed too. He stopped Eden at the foot of the stair that afternoon, with his one arm folded across his chest.
 
-"Who asked?"
+"You asked for the Hollen file," said Okoru.
 
-"Clara." Lysette said it and then she said, "No. I did." She held the book against her coat with both hands. and did not look at the file on the table. "I am not asking what is in it. I am telling you that if you go out tonight you will. not go alone.".
+"Yes."
 
-Eden looked at her hands and then at the corridor and then. at the ground, and he said, "You will write it down.".
+"Why?"
 
-"Everything." She walked down the corridor with her book under her arm. and her red band straight, and she stopped at the stair and. did not turn round, and she said, "I wrote down that you. read paper twice and that you never ask for help. Both are true. Neither says why, and I am not going to guess." Then she. went down the stair, and the sound of her boots came back. up in four beats, and Eden stood in the corridor with the. file in his hand and the bun on the crate behind him. and a sentence she had not guessed still hanging in the air. where she had left it, and he did not go after her. because a person who said why in a corridor would have to. say where and when, and he had no words for either that. were both true and safe.
+Eden thought about the answer. The honest answer was not short.
 
-Clara came with tea in a tin cup and put it on. the crate beside the bun, and she said the cup was sweet. because she had used honey from the Duke's last parcel, and she. said she had saved it for Rowan and then decided Eden needed. it more, and he took it because she had put it there. and because the tea was hot and his hands were cold, and. she sat on the other crate with her staff across her knees. and did not ask about the file, and the two of them. sat in the store room with the grey cloth over the table. and the missing last page in the courier's slip, and Eden drank. the tea and counted the heat going down into his fingers and. did not look at the file again, because three times was enough. and a fourth time would be a person hoping for an answer. that paper did not keep.
+"Because my mark is on it," he said.
 
-The watch began at eight and Eden went out with the group. because Lysette had told him he would not go alone and he. had not said no. He kept his hands in his pockets and his shoulders round and. his eyes on the frost three steps ahead. The Wall had its ordinary sounds of boots and a bucket and. one bird that called from the north parapet where a bird had. been silent two weeks before. Lysette walked on his right with her book shut and her red. band straight. She asked him once whether the file had made him quieter. He said he was always quiet. She said that was not what she had asked. She did not ask again because a question asked twice on a. Wall was a question that needed an answer loud enough for the. mist to hear, and she had learned that from her mother's letters. about a house that pretended a thing had not happened,. and she had spent a whole term learning how a family could. say nothing in a room full of people.
+Okoru was quiet for a moment. He looked up the stair toward the room where Lysette was writing, and his jaw moved, once, as if he had bitten something hard.
 
-Valerius came along the stretch with Lance One, the group above ours,. behind him. He asked the sergeant about the signal mirror and the name the. veteran had spoken in the yard. The sergeant said the mirror had been an order from the Wall. and the name had been a story from a man with too. many ribbons. Valerius said stories from men with ribbons were the ones that reached. kings. The sergeant said that was why kings asked for files. Valerius looked at Eden for two seconds as he passed and did. not stop. Eden kept his face still and his eyes three steps ahead. Lysette wrote an hour in her book and underlined it once. The word beneath the line was prince but she did not write. that either because a word like that on a form would have. gone to the king's office before the ink was dry, and she. kept it where she kept the torn corner of the warrant and. the word hated from another corridor, which was a place in the. book where no clerk ever looked because the pages had no words. on them and a clerk only read what had been written.
+"Then you should read it," he said at last. "Here, on the wall, in the light. Not in a bunk with the door shut. A file that comes to a cadet from Ysolde's office is never just paper. It is a message, and someone wants to see who reads it."
 
-At dusk the courier came back with a second slip and no. page, and he said the seal office could not find the last. sheet and asked whether the file could be closed without it, and. Eden said it could not, and the courier asked why, and Eden. said because a file without its last page was a door with. no end, and the courier wrote that down on the slip because. a clerk wrote everything that was said to him, and he went. away, and the missing page stayed missing, and Eden kept the fact. in the place where he kept the other facts that had a. hole in the middle where a face or a name or a. page should have been. He kept the hour. He kept the name. He kept the missing page where the last sheet should have been, and he went off the watch with the others when the bell rang, and the file stayed in the store room under the grey cloth with its own mark on the corner and no face inside it that he could bring back.
+"Ysolde," said Eden.
+
+"Ysolde," said Okoru. He turned away. "And you will stay with Lysette on her watch tonight. She will not ask you. You will do it anyway."
+
+* * *
+
+That night, Eden stood the watch at the north stair, beside Lysette Hollen.
+
+The frost was thin, and the lamps were low. Lysette stood at the rail with her list pressed flat under her hand. She did not look at him when he came up. She only moved her shoulder, a fraction, to make room.
+
+For an hour neither of them spoke. The wind came across the fields from the north. Somewhere along the wall, a soldier coughed, and then went quiet, and the sound of his boots faded away toward the tower.
+
+"Do not ask me," said Lysette, at last, without turning round.
+
+"I was not going to ask."
+
+"You were going to ask me with your face. You have been doing it since the garrison." She tapped the list once with a finger. "It is very loud."
+
+Eden said nothing.
+
+"I am not angry with you," said Lysette.
+
+"I know."
+
+"Good. Then stop looking at my hands."
+
+Eden looked away from her hands. He looked at the frost instead. But he had already seen them. They were steady on the paper, and very white at the knuckles, and the list was bent in the middle where she had held it too hard for too long.
+
+"Those words," said Lysette quietly. "The Vigil. The Hollen name. Other people use them when they want me to stop walking."
+
+"I will not ask you about it."
+
+"Thank you." She was silent again for a moment. Then she said, in a voice so low he almost missed it, "You will, Wren. One day. When you have read enough to be sure you want to know."
+
+She did not say anything else. They stood the rest of the watch side by side, at the careful distance, and the wind moved over the rail between them.
+
+* * *
+
+The file came up the road the next afternoon, in a brown envelope with a red Seal ribbon round it.
+
+It was thick. The courier did not hand it to Eden. He handed it to Okoru, who handed it to Eden without opening it.
+
+"Read it in the open," said Okoru. "I want to see your face."
+
+Eden sat down on the top step of the gate tower, with the wind at his back and the file on his knees. He untied the ribbon. A small white card had been tucked under it. It had three words in neat ink.
+
+*Read it here. Count.*
+
+It was signed with a single letter, *Y*. He put the card in his pocket and opened the cover.
+
+The first page was a list of names. The second page was a copy of a Seal order, dated in the autumn of PR 110. It was stamped, and signed, and it said that a young man of the Hollen house, aged nineteen, a Wall cadet, was to be held for questioning about a matter of treason.
+
+Eden read it once. Then he read the name again.
+
+The third page was a statement from a Seal officer. It described a cold night at the Wall. It described a grey coat, and a voice in the dark, and a cadet who had gone out on the frost and not come back until morning.
+
+It did not describe a face.
+
+The fourth page had a small grey tick in the corner, a neat mark in pale ink, the way a clerk marks a page he has checked.
+
+Eden looked at the tick for a while.
+
+It was his. He knew his own mark. It was a short, sharp stroke with a little hook at the end, the same as the one on every card and every report he had ever signed in the Seal office. He had made it with his own hand. He could feel the shape of it in his fingers, the way you feel a step you have walked down a thousand times.
+
+But he could not remember making it.
+
+He could remember the grey coat. He could remember the cold. He could not, however hard he tried, remember the face of the cadet on the frost. He searched for it the way he searched for a number in a list, carefully, one line at a time. There was only the grey, and then nothing.
+
+He never made a mark without seeing the grey first. That was the rule. He had kept it since the first Veil he ever stood in front of.
+
+He turned back to the statement and read it again.
+
+* * *
+
+Felix had come up the stair behind him, quietly, and was standing a few steps down.
+
+He had a bowl of soup in his hands, and he did not offer it. He only watched Eden read, and when Eden turned the page back, for the second time, Felix's face changed.
+
+"You have read that twice," said Felix.
+
+"Yes."
+
+"You have not blinked once either. I am counting." Felix put the bowl down on the step. "Eden, what is it?"
+
+"My mark."
+
+Felix did not say anything for a while. He looked at the file, and then at Eden's hands, which were flat and steady on the page. Then he sat down, slowly, on the step beside him, close enough that their shoulders nearly touched.
+
+"You do not ask anyone for help," said Felix. "Do you know that? You never once asked me to hold a rope, or carry a bag, or read a sign. Even on the Choir night, when you could not speak, you just went and did the thing alone." He picked up his bowl again and stirred it with a spoon. "Who was the cadet on the frost?" asked Felix, after a while.
+
+"I do not know."
+
+Felix looked at him. "That is the first time you have said that to anyone."
+
+"It is the true answer."
+
+"Yes. I can see that." Felix sighed. "You fight like a man who needs nobody. It is very impressive. It is also very tiring to watch."
+
+"I do not need help."
+
+"Everybody needs help. That is a fact." Felix held out the bowl. "Eat this. It is warm, and you have been sitting in the wind for an hour. I made it myself."
+
+"You did not."
+
+"No. Greta made it. I carried it up the stair very carefully, which is harder than it sounds."
+
+Eden looked at the soup.
+
+He did not take it. But he did not move away, either, and after a moment Felix nodded and went on stirring.
+
+* * *
+
+Clara found them at dusk, when the light was going out of the fields. She came up the stair with a tin pot of tea and three cups hung on her fingers, and she did not say anything at first. She only sat down beside Felix and poured.
+
+"Drink," she said to Eden. She put a cup in his hand before he could refuse it. "You look like the wall has been standing on you."
+
+"I am fine."
+
+"You are not fine. You are sitting in the cold with a file on your knees, and your face has been the same for an hour." She looked at the page. "Is that the Hollen file?"
+
+"Yes."
+
+"Oh." Clara's voice went soft. She did not ask anything else. She only leaned against the stone and looked out over the wall at the dark fields, and waited.
+
+Eden drank the tea. It was hot and too sweet, and it tasted of the tin. Felix watched him finish every drop. Clara took the empty cup and set it on the step.
+
+"Thank you," he said.
+
+"Do not thank me. Thank Felix. He made me come up." Clara smiled, a little sadly. "He said you looked like a cadet about to do something stupid. He thinks you are going to fall off this stair one day, and he wants someone there to catch you."
+
+Felix said nothing. He only went red, and looked very hard at his soup.
+
+Eden turned the page.
+
+The fifth page was another copy of the order. The sixth was a list of the cadets on the night watch, with a line through three of the names. The seventh was a map of the south wall, with a small black cross drawn on the frost line, close to the iron hook.
+
+Then came the eighteenth, and the nineteenth.
+
+Then there was nothing.
+
+Eden put the file down on the step. He sat and looked at the empty wall for a while. Then he picked the file up again.
+
+The file ended at page seventeen. Eden turned the last page over, and then turned it back, and then looked at the edge of the paper where it had been torn from the binding. The tear was clean. It was not old. The paper was still white and sharp at the break, as if someone had pulled the page out only that morning.
+
+He counted the pages from the front, one by one, as the card had told him to. Seventeen. He counted again to be sure.
+
+He ran his thumb along the torn edge, once, slowly. Then he ran it again, to be sure.
+
+There was no mark on it at all.

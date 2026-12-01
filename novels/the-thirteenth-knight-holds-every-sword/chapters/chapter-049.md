@@ -1,24 +1,177 @@
-# Chapter 49: The Seam
+# Chapter 49: Dawn Count
 
-Dawn gave snow and the group had to watch a knife without letting. the Crown know they were watching it. Eden stood at the left with his hands open and his coat torn. at the shoulder. Harrow stood ten steps ahead with the boy in front of him and. the blade at the boy's jaw. The group crouched behind a low wall on the left: Rowan with his. spear in the snow, Clara with her staff across her knees, Lysette with. a gun low and her book shut, Felix with his bow case across. his back and a round shield on his arm. Valerius and his group held a pale wall on the right, and the. wall had stopped at the burnt glass and gone no further. The clock was the knife and the snow had begun to melt where. the boy's blood fell on it.
+"Two," said Harrow.
 
-Eden counted what he saw. One boy. One knife. One grey arm. Four breaths between the Crown's words. He kept his hands open and his voice flat and asked a question. he did not need answered. "What do you want?" Harrow told him again. He wanted the names of the boy's people. Eden let the answer come because a man who talked did not cut. Behind Harrow the sky went from grey to white and the bell on. the mess step stood with its clapper still.
+The count went out across the yard, thin and clear, through the smoke. The teachers on the far side of the well flinched. The cadets on the kitchen step went still. Nobody moved toward the knife.
 
-Harrow shouted his own middle name. "Emmerich!" The word went across the snow and hit the low wall and. came back. Nothing answered it. The bell on the mess step made no sound. A conscript who had been half asleep behind the wall sat up and. looked at the bell because a name shouted at dawn in a camp. was a thing that should have rung something, and when nothing rang he. lay down again. Harrow shouted it a second time and the grey in his neck jumped. but the bell stayed where it was. Eden counted the silence. He put one fact in the place where he kept the facts that. cost something: a false call got no answer from a bell. He did not know whether a bell would ring for him. He had never asked and he was not going to ask in front. of Valerius. The thought stayed flat and he put it down.
+Eden did not move either. He stood against the stable wall, and he counted with him, under his breath.
 
-Felix saw the look before anyone else did. Eden let his eyes rest on Harrow's hand where the knife met the. jaw, and the knife stopped. It did not drop. It simply stopped moving with the rest of the arm, and the boy's. throat kept its thin red line and no more. Eden's look had stopped the blade. That was all anyone could see from the low wall. Felix looked from the knife to Eden's face and back again, and he. said nothing, and he put his thumb on the feather inside the strap. of his shield and kept it there. He had seen a thing he could not explain and a person who. could not explain a thing kept quiet about it until the person who. had done it gave the words, and Eden had not given the words,. so Felix held them in with the rest of the things he carried. without asking about.
+*Two.*
 
-The boy made a small sound and Harrow turned his face toward him. to make him stop. That turn gave Eden the four breaths he needed. He went polite and quiet, which was what he did when the plan. had to be made again in front of people, and he took off. his left glove finger by finger and put it into his coat pocket. The air touched the back of his hand and went cold on it. He drew Inead. Gold light came up the blade and lay across the snow in a. long strip that reached Harrow's boots. The grey arm turned toward the light as grey always did, and the. light showed a seam where the graft met the man, a thin dark. line running from the wrist up under the shoulder. The seam was the thing the light could follow. **[Lampwick]** was the name Eden gave it in his head. The light went into the seam and ran along it in a straight. line, and the grey arm came apart along the line from wrist to. shoulder and dropped on the snow in two pieces that kept their shape. for one breath and then went to grey dust that the wind took. south.
+The red-eared conscript made a small sound in his throat. His eyes were wide and wet, and he was trying very hard not to cry. The blade lay flat against his skin, just under the jaw. A thin line of red had started where the edge touched him, no wider than a hair.
 
-Harrow made a sound that was half a word and fell forward onto. his hands with his knife hand empty. The boy stepped out from under him and ran three steps and then. stopped because his legs had stopped taking orders, and Lysette came over the. low wall and put one hand on his shoulder and turned him away. from the snow and walked him toward the south path where the cook. was standing with a ladle in his hand and both eyes wide. She did not look at the knife on the ground. She looked at the grey dust on the snow and at the place. where the light had been, and she wrote nothing yet because a fact. seen out of the corner of an eye was a fact that changed. shape when you wrote it down, and she had learned to wait four. breaths before putting a shape on paper.
+"Stay quiet," said Harrow, to the boy, kindly. "You are doing so well. Such a brave little counter."
 
-Valerius had seen only white light. He said so afterwards to the clerk who came to take the morning. report, and he said it again to the sergeant, and both of them. wrote white light on their forms because a white light was a thing. a form had a box for and a dark shape inside a white. light was a thing no form had a box for. He told them the wall had held for ten steps and then stopped. at burnt glass and that the Crown had fallen without a blow from. any of his group, which was true, and he left out the part. where Eden had stood in the light with his hands open, because a. prince who wrote that part would have had to explain why a boy. at rank eight had been standing there at all. The group behind him stayed where it had been put with its blades. out and its faces toward the snow, and the teachers behind Halvard Strent. did the same, and nobody in the camp claimed the light as theirs,. which was how a cover held in front of forty people who had. all seen something they could not name.
+The grey light was coming up behind the smoke. Over the south tower, the first sun touched the frost on the wall and turned it briefly to fire. It was not day yet. It was the colour of dishwater. It lay over the burning lane, pale and flat. The fire looked small against it.
 
-Okoru came down the south path with his stick in his hand and. stopped beside Harrow's body and looked at the two pieces of grey arm. for six breaths. He did not touch them. He said one sentence about grafts and another about men who let a. thing into their arm and then called it their own, and he said. them to the snow and not to anyone in particular, and then he. turned to Eden and said, "You took your glove off." Eden said nothing. Okoru looked at the bare hand and then at the sword and then. at the seam where the grey dust had settled, and he put two. fingers on his own arm where the three claw marks were, and he. left them there while he walked back up the path, which was his. way of saying that a thing done in front of a whole camp. would come back around, and Eden kept that sentence with the others, without. answering it and without writing it down.
+"Three," said Harrow.
 
-The snow kept falling on the grey dust until the wind moved it. into a line along the south edge of the gap. The boy was sitting on the step of the barracks with a blanket. round his shoulders and the cook's ladle propped against his knee, and the. cook kept asking him whether he wanted bread and the boy kept saying. yes because a boy who had just had a knife at his throat. could say yes to bread for an hour without anyone thinking it strange. Clara sat beside him with her staff across her knees and her arm. in a sling made from a strip of a burned tent, and she. had closed her own wound and paid for it and would not move. for four breaths, and Rowan stood behind her with his spear in the. snow and his shield low, holding the space where the next thing would. come from even though nothing was coming. The four of them made a small shape in the snow that the. rest of the camp walked around, and Eden stood outside that shape with. his glove back on and his hands in his coat and his shoulders. low, and he did not go into it because a person who had. been seen standing in white light was a person who had to let. the shape close without him for a while.
+* * *
 
-Lysette went down on her knees in the snow where the light had. been. She opened her book and took out her Witness stone and held it. flat in her palm, and the replay came up in the grey dust. in front of her, a thin shape of a man standing where Eden. had stood with a blade that gave white light. The replay held the shape for four breaths. Then the grey dust in the replay stopped falling. It hung in the air in a line where the wind had been. moving it, and it stayed there while the real snow went on falling. through it and the real wind went on moving the loose grey dust. along the south edge of the gap. Lysette looked at the hanging grey dust and did not write anything. She shut her hand over the stone and the replay went away and. the grey dust in the air fell the rest of the distance to. the ground and no one had stopped it, but she had seen it. stop for one breath, and she wrote the hour and the word still. in her book and underlined the word twice, and she kept the book. shut under her arm while she stood up out of the snow and. looked across the gap at the place where the light had come from,. where there was now only a boy with a blanket and a cook. with a ladle and a wall that had stopped at burnt glass and. a Crown lying face down with an empty knife hand and no grey. arm at all.
+Lysette was at the edge of the kitchen step.
 
+She had not come any closer. Her list was in one hand. Her other hand was flat against the cold brick of the step, as if she were holding herself steady. Her face was white. But her eyes were clear and grey, and they did not leave Harrow for one instant.
 
-A physician came out from the infirmary tent with a case in one. hand and knelt beside the body in the snow. He turned Harrow over and put two fingers on the man's neck and. kept them there for four breaths. The grey had gone up into the face now and showed under the. skin in a set of lines that moved in the daylight, and the. physician drew his hand back from the neck and wiped it on his. coat before he stood up. He said the word dead to the clerk who had followed him out,. and the clerk wrote it on a form with a box for the. dead and a box for the hour and a box for the place,. and the boxes were filled in a neat hand that did not change. when the clerk looked at the two pieces of grey arm lying on. the snow beside the body. The cook's dog came past and sniffed at the grey dust and went. away without barking, and a conscript on the south path asked the physician. whether the bells would be rung, and the physician said the bells were. rung by the chapel clerk and the chapel clerk was in the barracks. with the students, and the conscript said nothing more because a question about. bells in a camp where a man had shouted his own name and. got no answer was a question that had already been answered once that. morning. Eden heard it from where he stood and put the second answer beside. the first in the column where the unboxed facts went: no bell for. Harrow, and no bell when he had drawn the light either, because he. had listened for it through four breaths of snow and heard only the. wind. He did not know what a bell would mean if it rang for. a person. He had been told once that every bell on a wall had rung. by itself for a man with one arm, and he had never found. out whether that story was true or whether Okoru had made it better. each winter, and he kept both possibilities where they were and stopped trying. to choose between them, because a story that could be two things at. once was a story that would keep until he needed it.
+"Witness," she said quietly, so that only Eden could hear.
+
+Eden saw her eyes change. They did not glow. They simply went very sharp, the way a clerk's eyes go sharp when he finds the one mistake in a column of numbers. She was looking at the Crown. She was looking at the grey shape of him, and at the seams where the black thread ran across the grafted arm.
+
+"His name is false," said Lysette, in the same low voice. "The middle one. Aldric. It is a borrowed name. He took it from a dead man in the north. He has said it for so long that it sits in his mouth like a coin."
+
+Eden looked at Harrow.
+
+Harrow was smiling, and counting, and his grey arm was twitching at his side.
+
+"Four," he said.
+
+Then he threw back his head and shouted.
+
+"I am Desmond Aldric Harrow!" His voice rang off the stable walls like a trumpet. "Crown of Gallowmarch! Let the bells ring for me! Let the old bells wake and sing!"
+
+The yard waited.
+
+Nothing rang.
+
+There was no bell in the rafters, and no bell in the tower, and no bell on the gate. There was only the crackle of the fire. There was the soft hiss of the burning stable roof, and the thin whimper of the conscript trying not to breathe.
+
+Harrow stared upward, his mouth open, as if he were waiting for a voice from the sky.
+
+"Ring," he whispered. "Ring for me. You must."
+
+Eden noted it. He noted that no bell had rung. He noted, too, that he did not know whether one would ring for him, if he tried. Nobody had ever tested it. He had never once tried to make a bell ring, and he did not know what the answer would be.
+
+He did not say any of that aloud.
+
+* * *
+
+Harrow's face changed.
+
+The smile slipped. The bright, narrow eyes went flat and angry, and the grey arm jerked, and the knife pressed in harder against the boy's throat. A bead of blood ran down under the blade.
+
+"Five," snapped Harrow. "Five, and then six, and then—"
+
+Eden stepped away from the wall.
+
+He did it slowly, with both hands empty and open at his sides. He moved one foot, and then the other, across the wet cobbles. His face was calm. His voice was low and polite. He spoke the way a boy speaks to a teacher who has lost his place in a sum.
+
+"Good morning," said Eden.
+
+Harrow blinked at him.
+
+"You are holding a boy who has done nothing to you," said Eden. "He is cold, and he is frightened, and he is not going to sing. That is all. Let him go, and then count with me. Six. Seven."
+
+"Who are you," said Harrow, in a thin, puzzled voice, "to tell me how to count?"
+
+"Eden Wren," said Eden. "I am the one who counts."
+
+Then he took off his left glove.
+
+He did it without hurry, one finger at a time, and dropped the black leather on the cobbles. Beneath it his hand was pale in the grey light. A faint silver line ran from the wrist to the knuckle. Inside the wrist, where the glove had pressed for so long, the small feather mark showed clearly in the skin.
+
+He looked at Harrow.
+
+He did not raise his voice. He did not shout. He only looked at the Crown, steady and still and quiet. It was the way a man looks at a thing he has already decided to finish.
+
+Harrow's hand shook.
+
+The knife trembled against the boy's throat. Harrow's song, which had been half under his breath all along, stopped in the middle of a note. His bright eyes went wide, then narrow. Then he could not hold the look at all. He dropped his gaze to the cobbles.
+
+Felix saw it. Eden knew he had. Felix was standing in the corridor mouth, with Thessa's gold thread shining on his arm, and his silver eyes went very wide. He opened his mouth. Then he shut it again, and said nothing at all.
+
+"Eight," whispered Eden.
+
+Harrow made a small, hurt sound, like a dog that has been struck.
+
+* * *
+
+The gold came out of the Vault beside Eden's hand.
+
+It was **[Inead]**. It came as a line of light, humming, and it ran along the cobbles toward the Crown in a clean, bright stripe. It did not strike at him. It only found the seams. It ran up the grey arm, fast. It went straight along the black thread where the stitches held the grafted skin to Harrow's body.
+
+**[Lampwick]**, Eden thought, in the flat, clear voice that was his own. *Inead follows the seam its light can see. It needs light, and it needs a seam. Here are both.*
+
+The light ran along the stitches and hissed. It was bright, and it hissed, and the black thread glowed gold where it passed.
+
+The grafted arm split.
+
+It came apart at the wrist. Then it came apart at the elbow, and then at the shoulder. Each seam opened in turn with a soft, wet pop. The grey skin peeled back. The black thread snapped like wire. The arm fell away from the Crown's body and hit the cobbles with a heavy, flat sound, and it lay there, twitching.
+
+Harrow screamed.
+
+The knife flew from his hand. It skidded across the stones and stopped against the cook's wheel. The conscript fell forward, free, onto his hands and knees, and sobbed once, very loudly, and then was quiet.
+
+Okoru came across the lane from the north side, through the thinning smoke. He did not hurry. The fire had burned the cuff of his one sleeve, and he did not seem to notice. He walked past the dead Crown without a glance, and went down on one knee beside the conscript, and put his one hand on the boy's shoulder.
+
+"You counted," said Okoru gruffly. "Good."
+
+The boy nodded, still shaking, and did not look up.
+
+Felix was already moving. He came across the yard in three long strides, with Thessa high on his arm. He planted himself in front of the boy and stood there like a gate.
+
+Harrow did not get up.
+
+He lay on the wet cobbles, half turned. His one good arm was pressed to his chest. His grey face was turned up to the sky. The grey had spread over him now. It was a thin, dull sheen across his cheeks and throat and the bald patch at the crown of his head. His breath came in short wet gasps. His eyes were still open.
+
+They found Eden.
+
+"Wren," whispered Harrow. His voice was thin and cracked, the singing gone out of it entirely. "You count so well. Do you know that?"
+
+Eden knelt beside him, and stayed out of reach.
+
+"I was counting the knife," said Eden.
+
+Harrow laughed, faintly. It turned into a cough, and the cough turned to a rattle. "Yes," he said. "You would." He turned his head slowly. It was the great effort of a man who has very little left. He looked past Eden and past the burning stable, toward the dark roofline of the barracks. The first grey light was catching the tiles.
+
+"The Tailor is already counting you," whispered Harrow.
+
+Then his eyes went blank, and the grey rose over his face like frost, and he did not say anything else. The grey on his throat stopped spreading. The breath in the conscript's chest, behind Felix's shield, slowed and steadied.
+
+Down the lane, the grafted ones stopped humming. One by one, they lowered their arms. They sat down in the ash where they stood, stiff and patient, as if someone had finally told them the walk was over.
+
+Across the yard, by the well, Halvard Strent took a small black notebook from his coat. He wrote something in it, neatly, in a single line. Then he closed the book and said to the teacher beside him, in his calm, pleasant voice, "The Crown is dead. Note the time."
+
+From the stable, Rowan's voice rose, cracked and fierce. "Eden! Is the boy safe?"
+
+"Yes," called Eden, without turning round.
+
+Behind Rowan, very faintly, Clara's eyes opened. She looked at the smoke, and at Rowan's face, and her lips moved. "Did he count?" she whispered.
+
+"He counted," said Rowan, and started to cry, loudly, without any shame at all. Clara smiled, and closed her eyes again, and slept.
+
+Eden stayed where he was, on his knees on the wet stones. He did not look at the barracks roof. He did not need to. He could feel the sun coming up behind it. The grey light was spreading across the yard. Every face on the kitchen step had turned toward him.
+
+Felix came up beside him, breathing hard. He stood with Thessa hanging at his side, its gold thread still faintly warm. He looked at Eden's left hand, and then away quickly, as if he had been caught looking at a letter.
+
+"You did not look at him the way you look at a sum," said Felix quietly.
+
+"No."
+
+"I saw it. I will not tell anyone."
+
+"Thank you."
+
+"Do not thank me," said Felix. "Thank the bread."
+
+Okoru came up behind them. He looked at the notebook in Strent's hand, and then at the dead Crown on the stones.
+
+"What does he write?" asked Eden, very quietly.
+
+"Times," said Okoru. "He writes down the times, and nothing else. I have seen him do it for thirty years."
+
+Eden looked at the old man's face, which was calm and pleasant in the first light, and did not look away until Strent did. The smoke drifted between them, and then thinned away over the wall. Somewhere behind the kitchen, a child started to cry, and a woman began to hush her.
+
+Lysette came across the yard last, with her list tucked under her arm, and her hair pinned back with a black clip that had come loose twice. She stopped a careful distance away, and her eyes went to Eden's wrist, to the pale place under the glove where the feather had shown. She looked at it for one breath. Then she wrote a single line on her list, and folded the page, and did not show him what she had written.
+
+He reached down and picked up his glove from the cobbles.
+
+Then he put it back on, slowly, one finger at a time, and stood up.

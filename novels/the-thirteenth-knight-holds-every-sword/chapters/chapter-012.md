@@ -1,155 +1,203 @@
 # Chapter 12: Perrin
 
-The stable yard had one bench behind the hay store, and the bench was the only place at school where nobody came to look for anyone. Eden sat there at noon with a piece of bread and the folded card from Seraphine in his coat. Felix came round the hay store with two buns in a paper bag and sat down beside him without asking if the seat was taken.
+On Tuesday morning Eden wrote the report for Ysolde. He was five days late, and he knew it.
+
+He wrote it in the library, at the end of a long table, before the first bell. He had promised one page. He wrote it as he would have written a list of drill times, with the facts first and nothing else.
+
+*Vice-headmaster Halvard Strent. Night of Monday 9 November. The old rooms, the workshop, no lamps.*
+
+*He arrived in moonlight. He carried a book and a pencil. He did not carry a lamp. He said lamps give him a headache.*
+
+*He said he saw a light go out. There was no lamp.*
+
+*He hummed a tune. It is a lullaby. It has a turn in the middle that drops and rises again.*
+
+Eden stopped there. He read the line twice. Then he wrote one more sentence, and he did not cross it out.
+
+*I have heard that tune before, in another house.*
+
+He did not write about the mother. He did not write about the step, or the one verse, or the moment he had stopped breathing. Those were not facts that Ysolde could use. They were only things that had happened to him, and he had learned that it was better to keep those in his own book.
+
+He folded the page and put it in an envelope. He wrote *Ysolde* on the front, in plain capitals, and he left it in her tray at the palace post-office before the bell.
+
+Then he went to class.
+
+* * *
+
+Felix met him in the corridor outside the library, with a bird book under one arm and a bun in his other hand.
+
+"A goldfinch," Felix said, opening the book at a page with a red face on it. "It is a bird that eats thistles. It is small and brave. It sings while it is flying, which nobody believes until they see it."
+
+"Why are you telling me?"
+
+"Because I think you are a goldfinch," said Felix. He bit the bun. "You are small, you are quiet, and you sing when nobody is listening. Seraphine says I am a pigeon. She says I just sit on things and make a noise. Her joke count is at sixty-seven now, and she has started putting little drawings beside the numbers."
+
+"Of what?"
+
+"Of me, being a pigeon." Felix turned the page. "I think they are quite good."
+
+They walked on together along the corridor. A window at the end of it was open, and cold air came in, and it smelled of wet leaves and coal smoke. Felix went quiet for a few steps, the way he did when he was thinking about something he did not want to say.
+
+"Eden," he said at last. "The man by the pillars. In the queue."
+
+"Yes."
+
+"Have you seen him again?"
+
+"No," said Eden.
+
+"Good," said Felix, and he did not say anything else about it.
+
+Rowan was at the door of the dining hall when they came past. He had a loaf under one arm and a jam pot in his other hand, and he was already halfway through a story about a dog.
+
+"Wren!" he shouted. "Felix! Are you coming to eat? Clara says I may not share the jam, but I have decided to share it anyway."
+
+"We are going to the stables," said Felix.
+
+"The stables?" Rowan looked hurt. "Why would anyone eat in the stables? The horses are gone. They took the horses."
+
+"We are not eating with horses," said Felix. "We are eating with the wall."
+
+Rowan thought about this seriously. Then he nodded, as if it were a perfectly good reason, and pushed the jam pot toward Eden.
+
+"Take the jam, then," he said. "You look like you need something sweet. Clara says you are too quiet and I am too loud, and that we should both be more like a pot of soup."
+
+Clara had come up behind him. She was carrying two cups of tea and looking at the floor. She said nothing, but when Eden took the jam, she looked up for a moment and gave him a small, careful smile.
+
+Then the bell rang, and Rowan was gone into the crowd with the loaf under his arm, shouting about the dog.
+
+On Tuesday, Felix did not talk at lunch.
+
+That had never happened before. Eden had sat across from Felix Ashgrove for two weeks, and Felix had talked the whole time. He talked about birds, and about the bread, and about Seraphine's napkin, which now had sixty-three numbers on it. He talked when there was nothing to say and when there was everything. Eden had learned to listen to only half of it.
+
+Today Felix sat with his tray untouched and his hands flat on the table.
+
+"Eden," he said. "Come with me."
+
+Eden looked at the tray. "I have not eaten."
+
+"Then bring the bread."
+
+* * *
+
+The stables were behind the east wing, past the drill yard and the old well. Nobody went there at lunch. The horses had been sold years ago, and the stone yard was used now for storing broken chairs. A few weeds grew between the cobbles, and the wall was warm where the sun had been on it.
+
+Felix sat down on an upturned crate, and pulled his coat tight. He looked young in the thin light. The bread smelled good in the cold air, and neither of them said so. Somewhere over the wall a crow complained about the weather.
+
+"I want to ask you something," he said.
+
+"Ask."
+
+"Why do you never let anybody close?"
+
+Eden sat down on the edge of the old water trough. It was cold through his trousers. He thought about the question, and he found that he did not have a short answer.
+
+"I do not know," he said.
+
+"That is not an answer."
+
+"It is the true one."
+
+"Yes, I know it is true. You are never anything but true, Eden. It is tiring." Felix looked at his hands. "I am asking because I think I have been close for years, and you have never once said my name properly."
+
+Eden looked up.
+
+"I have said it," he said.
+
+"You say *Felix* when you want me to stop talking. You say it when you want me to fetch something. You have never said it like it means something." Felix's voice was steady. "I do not mind. I just want you to know that I have noticed."
+
+The wind moved the weeds between the stones. Somewhere on the far side of the yard a door banged shut, and then it was quiet again.
+
+Eden said nothing for a while.
+
+Then he took the bread out of his coat pocket, the small square loaf he had brought from the tray, and he held it out.
+
+Felix did not take it at once.
+
+"What?" he said.
+
+"You asked if I had eaten," said Eden.
+
+Felix laughed, a short surprised sound, like a bird startled from a branch. He took the bread. He tore it in half and gave one piece back.
 
 "Eaten today?" Felix said.
 
-"Technically."
+"Technically," said Eden.
 
-Felix gave him a bun. "That means yes."
+"Good," said Felix. He ate the bread slowly, looking at the wall. Then he said, without looking round, in a quieter voice, "My middle name is Perrin."
 
-"It means I ate something."
+Eden did not say anything.
 
-"That is yes." Felix tore his own bun in half and ate one half, and put the other half on the bench between them. "My father says a person who skips meals is either poor or hiding something. You are not poor."
+"Nobody uses it," Felix said. "My mother gave it to me. It was her father's name. He was a sailor who was lost in the Grey Sea before I was born, so my mother says it is a name for people who come back." He gave a small, dry smile. "I have never told anyone at school. I am telling you because you are the only person I know who will not make a joke about it."
 
-"I sleep."
+"Thank you," said Eden.
 
-"You sleep after lunch, not before." Felix put his hands on his knees and looked at the stable door. "Can I ask you something?"
+"Do not thank me. It is only a name." Felix looked at him at last. His face was open and young and a little embarrassed. "Now you have to give me yours back."
 
-"You just did."
+Eden looked at the bread in his hand.
 
-"That was not the question." Felix took a breath and let it out. "Why do you never let anyone close?"
+He had a middle name too. He could not say it in this yard, or in this school, or to anyone who might repeat it. He had not said it aloud since he was ten years old.
 
-Eden looked at the bench. A wood knot in the second plank had been worn smooth by other people's hands, and he put his thumb on it because it was there. "I do not know how."
+He could not give it back.
 
-"Nobody knows how. People do it anyway."
+"I cannot," said Eden.
 
-"Most people learn when they are small." Eden bit the bun. "I learned something else."
+Felix raised his eyebrows. "You cannot?"
 
-Felix waited. Felix sat with his hands flat on his knees for three breaths before he spoke again. "My father wrote it in a letter to my mother before he sent me here," he said. "He said the boy was born to a great house and kept to himself, and that if I became his friend I would learn which one was true." He stopped and picked a piece of hay off his sleeve. "I have been here two years and I still do not know."
+"I have one. I cannot say it. It is not mine to give."
 
-"Both are true."
+"Oh," said Felix. He thought about this. Then he nodded slowly, as if it were a sensible answer, which it was. "That is a shame. But it is an honest shame. I can live with an honest shame."
 
-"That is what I came to ask you." Felix looked at the stable door. "You do not act like a ghost. You act like a person who has counted how many ways there are out of a room."
+"I am sorry," said Eden.
 
-"Counting is what I do."
+"Do not be sorry. Just be honest with me, next time, when you can." Felix grinned suddenly, the old way. "That is the same thing as a middle name, I think. It is just a harder one to say."
 
-"My father said that too." Felix put the hay on the bench. "He said you would be polite and hard to hold. He did not say you would share bread." He ate the bit of bun in his hand and wiped his fingers on his coat. "That is the part I did not write down."
+Eden looked at him for a while, and then he nodded.
 
-The yard had a smell of hay and wet leather, and a horse moved in the stall behind them and put its nose over the door. "Was it your mother?"
+It was enough for Felix. He could see that it was enough. He leaned back against the warm wall and closed his eyes, and he smiled at the sun, and he did not ask for anything more.
 
-"Yes."
+* * *
 
-"Was she a knight?"
+Lysette came round the corner of the stables with two lunches in her hands.
 
-"She made things."
+She stopped when she saw them. Her face did not change, but her grip tightened on the paper bags, and the bags crinkled.
 
-Felix nodded twice, and then he said the thing he had come to say. "My middle name is Perrin." He said it plainly, with no ceremony, and he put one hand on the bench between them. "My father gave it to me the year you came to school. He told me to become friends with you and find out what you were."
+"Committee efficiency," she said.
 
-Eden stopped chewing. "You were ordered."
+Felix opened one eye. "Lysette. You found us."
 
-"Yes."
+"You are both in the stable yard at lunch, sitting on a crate and a trough, with bread, and you have not been to class all morning." She walked toward them, very straight, and put one bag down beside Eden on the trough. "You skip meals. You skip classes. You skip the drill and the Committee and your reports. I am not losing track of you, Wren."
 
-"And you stayed."
+"I did not know you were looking for me," said Eden.
 
-"Yes." Felix looked at his own hand. "Because you never asked me anything. That was the strange part. I was ready to lie and you never made me."
+"I was not looking for you." She put the second bag down on the crate beside Felix, and she did not look at either of them. She looked at the far wall, where the weeds grew between the stones. "I was looking at the list. Your name was missing from the roll."
 
-"Would you have lied?"
+"It is not missing. It is here," said Felix, pointing at himself.
 
-"At first, yes." Felix picked up the second half of his bun. "Now I would say I was ordered and then I stayed, which is the true version." He took a bite. "You can tell me yours."
+"That is not your name, Ashgrove. That is a bird."
 
-"I do not have one."
+Felix laughed out loud. Lysette did not smile, but the corner of her mouth moved a little before she made it stop.
 
-"Everyone has one."
+Eden looked at the paper bag beside him. It was warm. It smelled of butter and cheese and something sweet. He did not open it yet.
 
-Eden looked at the stable door. The horse had gone back inside, and the yard was quiet except for a bellwire clicking somewhere in the west wing. "My middle name is a promise to people who are dead," he said. "If I say it, I owe them something."
+"Eat," said Lysette, still to the wall. "It is not poisoned. I checked."
 
-"Then do not say it." Felix put the rest of his bun on the bench. "I only wanted you to know I gave you something. You do not have to give it back."
+"You checked?" asked Eden.
 
-Eden took the bread from his coat and put it beside Felix's bun on the plank. It was not a name, and both of them knew it, and Felix smiled a little and took it, and neither of them asked what it stood for.
+"I checked the baker's list. I have it in the book." She turned her back and began to walk away, toward the east wing and the drill yard, with her braid swinging over her shoulder. At the corner she stopped. She did not turn round. "Eat both of them, Wren. Do not give one to the bird."
 
-The horse in the stall put its nose over the door again and blew warm air onto the bench, and Felix held out one hand and let it smell his sleeve, and the horse took a piece of hay from his cuff and chewed it, which Felix said was joke forty-five because Seraphine had not been there to claim it.
+Felix made a choking sound. He held up his hand, and he was laughing so hard he could not speak.
 
-A bell rang in the west wing, and Lysette came round the hay store with two wrapped lunches in her hands and her black book under her arm. She stopped when she saw them, then came on and put one lunch in front of Eden without looking at him.
+Eden picked up the second paper bag. He held it for a moment in his hand, and he felt its warmth through the paper, and he did not know what he was supposed to feel about it.
 
-"Committee efficiency," she said. "You skip meals and you skip class. I am not losing track of you."
+He ate the bread.
 
-Felix looked at the two lunches and lifted his eyebrows at Eden, and Eden did not look back.
+Lysette was gone when he looked up again. Only the sound of her boots on the cobbles stayed in the air, quick and sharp, going away.
 
-"I am eating," Eden said.
+Felix wiped his eyes with the heel of his hand. "Eden," he said, still laughing. "You have a column."
 
-"You are holding bread." Lysette unfolded her own lunch and took one piece of apple. "Holding is not eating." She sat on the end of the bench with her book on her knees, and she ate the apple in four bites and wrote one line while she chewed. "Felix Ashgrove. Middle name Perrin. You gave it to him."
+"I know," said Eden.
 
-Felix looked at her. "How do you know?"
+"Two columns now," said Felix. "She brought you two lunches."
 
-"You told me in year two." Lysette wrote another line. "I write everything."
-
-"Do you write your own?"
-
-"No." She put the apple core on the wrapper. "Mine is not interesting."
-
-Seraphine's voice came from the yard gate. "That is where you are wrong." She came over with a folded notice and put it on the bench, and she looked at the two lunches and smiled at no one in particular. "Interesting is a matter of who is asking."
-
-Lysette shut her book. "What do you want?"
-
-"To know whether Felix is still counting jokes." Seraphine sat on the bench beside him and held out her hand. "Give me the card."
-
-Felix took out a card and gave it to her. Seraphine read it and counted the squares aloud, and when she got to forty-three she stopped and looked at him. "You gave me away to the number?"
-
-"It is a number."
-
-"You wrote watched under it."
-
-"It is what happened."
-
-Seraphine folded the card and put it in her own sleeve. "Then it is mine now." She stood and walked two steps, and Felix did not follow, and she turned back with the card in her hand. "No. It is yours." She put it back on the bench. "That was joke forty-four. You did not laugh, so it worked."
-
-Lysette wrote that down. "You gave the joke away and then said it was a joke."
-
-"I did." Seraphine looked at her. "You will write that too."
-
-"I already did."
-
-Lysette sat down again because she had forgotten to write the time on the lunch line, and she wrote it while she ate the last piece of apple, and she said that a meal without a time was a story, and Felix asked what a meal with a time was, and she said evidence, and Felix said he preferred bread, and she said bread was evidence if you wrote it down. Eden listened to all of it and did not write anything, and Lysette looked at his empty hands and said that one day he would have to keep a record too.
-
-The yard went quiet for a moment. A cart went past on the road beyond the wall, and the sound of its wheels came over the stone in six beats, and Eden counted them because counting was easy.
-
-Felix put the card back in his pocket. "Perrin," he said again, to no one, and then he looked at Eden. "You can use it if you need to."
-
-Eden took the bread from the bench and finished it. "I will remember."
-
-"Remember is not use."
-
-"For now," Eden said.
-
-Lysette looked up from her book. "That is the first thing you have said that sounds like a promise." She put the book under her arm and stood, and she took the two empty wrappers with her because the Committee did not leave paper in a yard. "I have rounds. Come to class tomorrow. Both of you." She walked toward the gate, and the red band on her sleeve stayed straight, and she did not look back at the bench.
-
-Seraphine watched her go. "She is in love with you," she said to Eden.
-
-Eden folded nothing. He had no paper left in his hand. "No."
-
-"Yes." Seraphine picked up her notice and went the other way, and Felix sat still on the bench with his hands on his knees, and he did not say that Seraphine was right because that was not his place to say.
-
-Felix stayed on the bench and said that if Eden ever needed the name he could have it back, and Eden said a name was not a thing you gave back, and Felix asked what it was then, and Eden said a door. Felix wrote that on a card and looked at it for three seconds. "Then I gave you a door," he said. "My father will be pleased. He wanted you to trust me."
-
-"Does he still write to you?"
-
-"Once a month." Felix put the card in his pocket. "He asks if you eat. I tell him you do. That is our joke."
-
-"Not a joke."
-
-"Yes." Felix stood and picked up the two wrappers from the bench. "But he laughs." He carried them to the bin by the gate and came back with his hands empty. "You should tell me if I am being used," he said. "I would rather know."
-
-"I will tell you when I know."
-
-"That is the second promise." Felix held out his hand and Eden shook it once, and the handshake was short and dry and over before Seraphine could come back and call it a joke.
-
-Eden stood and brushed crumbs off his coat. The hay store door had a small padlock with a notch cut in the hasp, and he had noticed it when he sat down and had not looked at it since. He checked it now because his hands were free, and the notch was fresh, and the hasp had been filed on one side.
-
-Felix followed his eyes. "What is it?"
-
-"A lock that someone opened."
-
-"Should we tell someone?"
-
-"Lysette is already telling someone." Eden put the black card and the folded notice in his coat and walked toward the gate, and Felix came with him, and the bench behind them held four crumbs in a straight line on the second plank, and the padlock on the hay store still had a fresh notch in its hasp, and Lysette wrote both things down when she came past on her rounds, because a person who wrote everything did not need to be told that a lock had been opened, and she put the time beside both lines and underlined the one about the hasp twice, which was how she marked a thing that would matter later, and the yard gate shut behind her with four flat beats that Eden counted because he had nothing else to count going back to class, and Felix walked beside him carrying a card with two squares and a third line that said watched, and the card stayed in his pocket up every step of the stair and into the hall where the class was already waiting and the bell had rung too.
+Eden looked at the corner where she had disappeared. He could still hear her boots on the cobbles, faint and going away.

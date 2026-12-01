@@ -1,8 +1,205 @@
-# Chapter 104: The Delegation
+# Chapter 104: Six words
 
-The delegation came across the river at the first bell in four carriages. with a guard on each box and a flag on the leading carriage. that no boy at the school could name, and the group stood at. the palace gate in the order the list had given and watched the. carriages come through with the wet stone steaming under the wheels, and Valerius. stood at the main entrance with his sword case under his arm and. his gloves on because a prince who received a foreign delegation without gloves. was a prince his father would hear about by supper, and he counted. the carriages and the guards and the flags and kept the numbers in. the part of his head where a prince kept things he did not. say aloud, and the first man out of the leading carriage was Belozerov,. who wore a grey coat with a high collar and carried a ledger. in one hand, and he did not look at the palace or at. the guards or at the boys, he looked at Valerius with the patience. of a man reading a page and then wrote something in his ledger,. which was how a visitor made it plain that he had come to. read a person rather than a building, and Valerius said good morning in. six words and Belozerov answered in six words and wrote again, and the. clerk beside the gate wrote both sentences on his board because a clerk. who stood at a gate wrote what was said at the gate and. did not decide which parts mattered, and the second carriage held Inquisitor Theodora. in a dark coat with a white band at the collar and a. stack of papers held flat against her chest, and she asked the head. usher for a list of heretics in the school before she had asked. for a room or a cup of tea, and the head usher said. the school kept a list of boys and not a list of heretics,. and she said every school kept both lists and that the difference was. only in the heading, which was how a visitor answered a question by. renaming the thing she had asked for, and Valerius felt the answer go. past him without moving a muscle because a prince who reacted to an. inquisitor in the first minute of a visit was a prince who would. be tested in the second, and Merrow came out of the palace door. at that moment with a smile that had been ready before the carriages. arrived and said the delegates would be shown their rooms before the inspection,. and he put one hand on the usher's sleeve for four breaths and. took it away, and Valerius watched the hand and the sleeve and noted. that his mentor had known the word heretics before the inquisitor had said. it, which was a fact he kept where he kept the other facts. about rooms he had not been told about, and the four delegations went. inside with their clerks and their ledgers and their flags rolled under their. arms, and the boys at the gate were dismissed to the yard with. an order not to speak to any delegate and not to look at. a flag for longer than four breaths, and Rowan asked Felix whether a. flag could be a question and Felix said a flag could be a. question if somebody had paid for the answer, and Rowan took four steps. to work that out and then went to find Clara at the infirmary. step because a boy who had been told not to look at a. flag was a boy who wanted to tell somebody what he had almost. seen, and Felix stayed at the gate with his card in his hand. and wrote the number four under the word flags and crossed it out. because a count of flags at a gate was a count a clerk. could use to find out which boys had been looking, which was how. a boy who kept secrets learned to cross out a number before anybody. asked why he had written it, and Lysette came past with her book. under her arm and her band straight and stopped beside the case with. the brass corner that the porter had set by the gate, and she. asked the porter whether the case had come across with the delegates, and. the porter said it had come in the leading carriage and had been. carried off it by a valet who was not in the palace list,. and she wrote the word valet above the hour in her book and. underlined neither, because a valet who carried a case that had not been. listed was a valet whose name would be written on a form if. a clerk ever thought to ask for it, and a clerk at a. gate wrote down names and did not ask why a name had been. left out, which was how a thing arrived in a palace in a. case that nobody had signed for and stayed in a room that nobody. had been told to guard, and Eden stood at the back of the. group with his hands in his coat and his head down and his. scarf at his throat and listened to the porter describe the valet as. a man who had asked after a rank before he had asked after. a room, and he did not move and did not speak because a. boy at rank eight who showed an interest in a valet was a. boy who would be found by the valet before the end of the. day, and he had been keeping himself out of such conversations since the. first week of term and had got very good at it, and the. morning went on with the ordinary sounds of a palace taking in guests. and a school trying to pretend that the guests had not arrived, and. the headmaster read a notice at the hall door saying that the school. would cooperate with the visiting offices and that any boy asked for a. statement was to send the statement to a master first, and a boy. at the back asked whether an inquisitor was a visiting office and the. master said an inquisitor was a visitor and a visitor was a person. a boy should answer politely, which was how a school told forty boys. to be careful without using the word careful, and the bell rang for. the first lesson and the group went to its seats with the four. carriages still in the yard and the flags rolled under the arms of. men who had been told not to open them before the sitting, and. one thing changed in that morning and he held on to it:. a man had read Valerius like a page and written in a ledger,. a woman had asked for a list of heretics before a cup of. tea, a valet had carried a case that nobody had signed for, and. a guard at the main entrance had learned that his mentor knew a. word before it was spoken, and none of those things had been written. on a form that a clerk would file under the heading the inquisitor. wanted, and the boy at the back of the hall put the numbers. in his head and did not add them, because a total would have. made the visit look ordinary and it was not ordinary, and it would. not be ordinary until the sitting opened and thirteen nations sat at a. table with one seat empty opposite the Volkhovar delegation, and the empty seat. was a thing a boy could look at from the back of a. hall without anybody thinking he wanted to sit in it, and he looked. at it for four breaths and then looked at his book and waited. for the master to begin.
+The delegations came up the river road on the first evening of the week. They came in a long line of black carriages. Valerius stood at the top of the hotel steps to meet them.
 
+He had been standing there for an hour. His boots were tight. His collar was too high. The wind came up the steps off the water and found every gap in his cloak. He did not move. A crown prince does not shift from foot to foot on a hotel step, in front of thirteen nations, however cold it is.
 
-Valerius walked the palace corridor after the visitors had been shown their rooms. and found Merrow standing at the window with his hands behind his back. and a face that had no surprise in it, and he said the. Volkhovar envoy had asked for a private hour with the prince and that. he had been told to give the prince the request and not an. answer, which was how a mentor put a request in a room where. the prince would have to decide what to do with it, and Valerius. asked why the envoy had wanted the hour, and Merrow said a man. who carried a ledger into a room wanted to write in it and. a man who wanted to write in a ledger wanted a page that. no clerk had seen, and Valerius said a prince who gave a private. hour to a foreign envoy would be asked by his father what the. page had said, and Merrow said a prince who had been taught by. him would know what to tell his father, which was how a mentor. let a student hear the shape of a loyalty without naming whose loyalty. it was, and Valerius stood at the window beside him for four breaths. and then went to the council room where his father's clerk had left. a stack of papers with the morning's numbers on them, and the numbers. did not change when he read them twice, and he put them back. in the same order because a prince who rearranged a pile of papers. was a prince who had to explain which paper he had been looking. for, and he went back to the gate with the request in his. head and no answer in his mouth, and Belozerov's valet passed him on. the stair with a case under his arm and a badge turned inward. on his sleeve, and the valet said good morning in the voice of. a man who had been told to speak first to anyone who might. remember him, and Valerius said good morning back and counted four steps before. he looked at the case, and the case had a brass corner that. caught the light from the stair window and held it for four breaths,. and he had seen that corner in a palace office and on a. showroom counter and in a yard where a clerk had written the word. other above a pile of grey cards, and he kept the sight where. he kept the other sights that had no box on a form, and. he did not stop the valet because a prince who stopped a foreign. valet on a palace stair in the first hour of a visit was. a prince who would be asked what he had expected to find in. the case, and he had no answer to that question that he wanted. to give in a corridor where Merrow might still be standing at the. window, and the valet went down the stair with the case held flat. and the badge turned inward and no clerk wrote his name on anything,. which was how a thing went through a palace in the first hour. of a visit without anybody being able to say who had brought it. or where it would be put, and the prince who saw it went. back to his post at the main entrance with his gloves on and. his jaw set and said nothing about it to the boys at the. gate, and a boy who had been told by a master to answer. a visitor politely was a boy who did not need a prince to. tell him the same thing twice.
+Behind him the hall was lit. The lamps had been polished. The long tables were laid with white cloth. The Seal guards stood along the walls with their hands behind their backs. Somewhere in the corridor a clerk was counting out name cards, quickly, under his breath.
 
-The head usher came to the school side of the gate at the. end of the morning with a sheet of names and asked the porter. whether a valet had signed for a case in the first carriage, and. the porter read the sheet with his finger on the line where the. first carriage had been unloaded and said the valet's name was not there. because the name had been left for the palace office to fill in. later, and the usher said a name left for later was a name. that would be filled in by a clerk who had not been on. the gate, and the porter said a clerk who had not been on. the gate wrote what the sheet told him to write, which was how. a name went missing in the first hour of a visit without anybody. being able to say who had taken it off the sheet, and Lysette. stood at the end of the corridor with her book under her arm. and her band straight and wrote the hour and the word later under. it and underlined neither, and she asked the usher whether the office had. asked for the case to be opened, and the usher said the office. had asked that the case be put in the room beside the Committee. table and that nobody had asked for it to be opened, which was. how a case arrived beside a Committee table and stayed unopened in a. palace where an inquisitor had asked for a list before a cup of. tea, and the usher went back across the river with his sheet under. his arm and the porter shut the gate and went back to his. bucket, and the yard went on with the ordinary noise of the first. lesson and the boys who had been told not to look at flags. kept their eyes on their books, and Eden sat two rows from the. door with his hands tucked into his coat, his chin lowered and the. scarf warm under his collar as he listened to the gate shut without. turning round, and a boy who had been told not to look at. the gate when it shut was a boy who could still hear the. sound of it, and he kept the sound with the other things he. had heard that morning and did not write any of them down, and. the master began the exercise and the first day of the visit went. on in the school with the same sounds as any other day while. the palace across the river held an envoy with a ledger, an inquisitor. with a list, a valet with a brass-cornered case and a prince who. had seen the corner three times in one year without once asking what. it meant, and the boy at the back of the hall wrote six. correct words when his turn came and put his hands back in his. pockets and watched the chalk grey dust settle on the bench until the. master. moved on, and the master moved on to the next name, and the. first day of the visit went out with the light from the hall. windows and the four carriages still in the yard, and the flag on. the leading carriage stayed rolled under the arm of a man who had. been told not to open it before the sitting, and the boy at. rank eight wrote his six words and waited for the bell with the. numbers in his head where they had sat since the chart came across. the river, and he did not look at the empty chair that the. chart had put opposite the Volkhovar seats, because a boy who studied an. empty chair too long was a boy who would start imagining who would. sit there, and he had stopped imagining things about that chair in the. spring when a letter came from the palace and had not started again,. not in a hall where the porter was still locking the gate.
+"They are punctual," said Merrow, at his elbow.
+
+Merrow was the head of the crown's intelligence office. He was a small man, neat and grey. He had a soft voice and a notebook in his breast pocket that he never took out in company. He had served Valerius's father for twenty years. On the day he was given the office, he told Valerius that he could be trusted to be useful, and never to be liked.
+
+"They are afraid," said Valerius.
+
+"Of course they are. It is a sensible thing to be." Merrow smiled. "The Volkhovar carriage is the third. Do you want to meet it, or shall I?"
+
+"I will meet it."
+
+"Good," said Merrow. "He will be expecting you to."
+
+* * *
+
+The first carriage stopped at the foot of the steps. A tall man got down from it. He moved slowly, as if he were climbing out of a deep hole.
+
+He was perhaps fifty. He wore a dark grey coat, buttoned high. He had a fur hat that was far too warm for the evening. His face was long and pale and very still. His small pale blue eyes were set close together. They moved over the steps, the lamps, the guards, and the crown prince, one after another. They moved with the slow care of a man reading a page for mistakes.
+
+"Envoy Belozerov," said the clerk at the door, reading from a card.
+
+"Your Highness," said Belozerov.
+
+He came up the steps one at a time. At the top he stopped and bowed, precisely, from the waist. Then he straightened and looked at Valerius for a while, with his head a little to one side.
+
+It was not a rude look. It was the look of a man who had been told a ledger was in order, and had come to check the figures himself.
+
+"You are taller than your portrait," said Belozerov at last.
+
+"Thank you."
+
+"It was not a compliment." The envoy's voice was soft and cool. His accent was north-eastern, flattened at the ends of the words. "The portrait was painted by a man who wanted you to look young. You do not look young, Highness. You look like a man who has been counting the stairs."
+
+"I have been standing on them for an hour," said Valerius. "It gives a man time to count."
+
+Belozerov's pale eyes narrowed a little.
+
+"And what did you count?" he asked.
+
+Valerius thought about the answer.
+
+"Eleven steps," he said. "Thirteen carriages. And one boy at the gate who has not moved since six o'clock."
+
+Belozerov's gaze moved slowly past Valerius's shoulder. It moved toward the gate at the foot of the road. Eden was there. He stood at the edge of the light in plain grey uniform. No weapon was visible. His hands were at his sides. He had been there since noon. He had not spoken to anyone.
+
+"The cadet of the Vigil," said Belozerov.
+
+"Yes."
+
+"He is smaller than I was told."
+
+"He is exactly the size he is," said Valerius.
+
+The envoy looked at him a moment longer. Then he smiled thinly. He went past him into the hall without another word. His clerks began to carry the cases up the stairs, one at a time, counting each one aloud.
+
+Merrow, at Valerius's elbow, let out a small, pleased breath.
+
+"He likes you," said Merrow softly. "That is bad news for him."
+
+* * *
+
+Valerius went down the steps himself, into the wind. He stopped in front of the boy at the gate.
+
+"You have been standing here since noon," said Valerius.
+
+"Yes, Highness."
+
+"Do you want a chair?"
+
+"No, Highness."
+
+"Do you want a cup of tea? The kitchen is making a great deal of it."
+
+Eden looked at him steadily. He did not look away. He did not look at the carriages behind the prince.
+
+"No, Highness. Thank you," he said. "I would like the lamps on the river side kept lit tonight."
+
+Valerius was surprised, and did not hide it. "They are lit."
+
+"Yes," said Eden. "I checked them at six, and at seven, and at eight. I will check them again at midnight."
+
+Valerius looked past him, down the road to the river. The water was black and quick under the old bridge. The lamps along the bank made a thin gold line on its surface. Nothing else moved on it at all.
+
+"Then count them, boy," he said quietly. "I think you are the only one here who will."
+
+He went back up the steps.
+
+* * *
+
+The Inquisitor from the south arrived last. She came in a closed black coach with its blinds drawn.
+
+Her name was Theodora. She had come from the south with a train of nine clerks, and four guards in white. Two of the guards carried a long wooden box up the steps between them. They carried it carefully, without looking at anyone. Theodora was tall and thin. Her ash-coloured hair was pinned tightly. She wore a long grey gown that buttoned to the chin. She carried no notebook. She carried a small silver bell, which she did not ring.
+
+She stopped in front of Valerius. She did not bow.
+
+"Prince," she said. "I have been told that the Concord is to be held in good faith."
+
+"It is."
+
+"Then I will need a list."
+
+"A list of what?"
+
+"Of heretics," said Theodora calmly. "Of every person in this town, and in this hall, and in the lower quarter, who has been seen to speak well of the Hush. Of the men who sold the grey to the firms. Of the men who wear the black thirteen on their coats." She turned the silver bell in her fingers, slowly. "I will read the names aloud at the first sitting. It will save a great deal of trouble later."
+
+Valerius was silent for a moment.
+
+Behind her, the guards in white had gone very still. The clerks had stopped whispering. The wind moved the lamp flames along the steps. The light slid across the Inquisitor's grey gown and her pale, tight face.
+
+"You will need a very long list," said Valerius.
+
+"I will need a true one."
+
+"There are none in my house," said Valerius.
+
+He did not raise his voice. He said it the way a man reads a line from a ledger he has checked twice.
+
+Six words.
+
+Theodora's eyes did not change. But she lifted the silver bell an inch from her palm and held it there, thoughtfully, as if weighing it.
+
+Then she lowered it.
+
+"We shall see," she said.
+
+She turned and went into the hall. Her guards went after her, carrying the long box between them. The white-coated men at the door did not look at Valerius at all.
+
+Merrow came up beside him and looked at the empty steps.
+
+"Six words," said Merrow. "I counted them too. You are learning, Highness."
+
+Valerius did not answer. But at the far end of the road, by the gate, the boy in grey lifted his head. He looked up the steps at the prince. He did not look away.
+
+* * *
+
+Merrow found him in the upstairs corridor, a little before ten. He had a glass of wine in one hand. His notebook was still in his pocket.
+
+"The lady is on the front floor," said Merrow pleasantly. "I have put her opposite the Duke, for courtesy. The Duke is a sentimental man. He likes to see a pretty face at breakfast." He sipped his wine. "Her maid will want her trunk brought up tonight. Do not let the porters go the wrong way."
+
+"Which way is the wrong way?"
+
+"Any way you have not chosen yourself, Highness," said Merrow, with a smile.
+
+"Do you ever stop smiling?" asked Valerius.
+
+"Only when I sleep, Highness. It frightens the maids." He went off down the corridor, humming softly.
+
+The trunks came up that evening, by the service stair.
+
+Valerius was not meant to see them. He stood on the landing above the kitchen corridor, on his way to his own rooms. He heard the porters coming up from the yard. They were quiet men, heavy and slow. They carried a brass-bound trunk between them on a wooden pole. The Volkhovar anchor was stamped on its lid in black. A red wax seal crossed its straps.
+
+They stopped on the landing to rest their arms.
+
+"Which room?" said one.
+
+"Seven," said the other. He wiped his forehead on his sleeve. "On the first floor, at the front. The lady's maid said so."
+
+"That is the Argentine floor."
+
+"Is it?"
+
+"Yes. The old Duke Argentine has the room opposite. His housekeeper has the one beside it." The first porter shifted his grip on the pole. "I carried their bags up this afternoon. Big woman. Ladle in the bag. She told me to be careful of the china."
+
+The second porter looked at the trunk.
+
+"Then it is the wrong room," he said.
+
+The first porter laughed. "Everybody in the hotel says the Duke can smell bad china from across the yard. He sends it back twice a week."
+
+"Mr Merrow's man said it was right," said the first porter. "He stood at the foot of the stair and told us. He said the Madam would be very angry if her trunk went anywhere else."
+
+"Did he say why?"
+
+"No. He just smiled."
+
+They picked up the pole and went on up the stairs. The trunk swayed between them. Its red seal caught the lamplight. At the top of the flight they turned left, toward the front of the hotel, toward the door marked seven.
+
+Valerius stood on the landing and looked down the stairs.
+
+He thought about Merrow's voice, saying *he likes you*. He thought about the Inquisitor's list. He thought about a boy in grey at the gate, who had not moved since six. He thought about thirteen carriages, eleven steps, and six words.
+
+Later, in his rooms, a letter from the king lay on the desk. It had one line, in the king's tired hand. *Trust the count, not the list.* Valerius read it twice and burned it in the stove.
+
+He thought about his father, who had trusted Merrow for twenty years. His father had never once asked Merrow where the money went.
+
+Then Valerius went down the back stairs, very quietly, toward the yard.
+
+The porters' footsteps had faded above him. Somewhere on the first floor a door opened and closed. A woman's voice said something in a language Valerius did not know.
+
+He did not go up.
+
+He stood in the cold yard, under the stable lamp, with his hands in his cloak. He watched the window of the room over the stables. The boy in grey had been given a bed there for the week. The light was on. He could see the shape of a figure at the glass, very still, looking down into the yard.
+
+It was looking at the stable door.
+
+Valerius followed its gaze and saw what it saw.
+
+The wooden hook beside the door was empty. The harness that had hung there that morning was gone.

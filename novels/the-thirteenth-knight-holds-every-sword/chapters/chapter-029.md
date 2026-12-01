@@ -1,81 +1,193 @@
-# Chapter 29: The Crown With No Centre
+# Chapter 29: The Lake
 
-Felix asked again in the morning while they walked down to the lake with the Duke. Eden had promised himself he would answer something true. The path went between two hedges and then opened onto grey water with a boat tied at the stone step. The Duke carried two rods and a basket and wore a coat with the tear still in the sleeve.
+Felix did not ask again on Sunday, but he watched Eden all day, the way a man watches a kettle he knows will boil.
 
-"Which one is the act?" Felix asked.
+They walked along the shore before breakfast. The lake was grey and still, with a skin of mist on it that moved very slowly in the cold. A heron stood in the shallows on one leg. Felix stopped to look at it, and said, without turning round, "Which one is the act, Eden?"
 
-Eden walked four steps before he answered because the truth had to be shaped so it would fit in a mouth that could not say everything. "Neither," he said. "The house is loud because they are happy. I am quiet because I am listening to them."
+Eden thought about it for three steps.
 
-"That is not the same as an answer."
+"Neither is the whole truth," he said. "The quiet one is real. But I did not learn it for the reason you think. I learned it because it was the only thing that kept me alive when I was young. The loud one is real too. It is only the part I let them see."
 
-"It is the same as the one I have."
+Felix said nothing for a while.
 
-Felix looked at the lake and accepted it, which was how he accepted most things, by looking away and changing the subject. "My father says you watch doors," he said.
+"That is not the answer I wanted," he said at last.
 
-"I watch exits."
+"I know."
 
-"He says that is worse." Felix put one hand on the boat's rope. "He says a person who watches exits is a person who expects to leave."
+"It is the one I can live with, though." Felix bent and picked up a flat stone, and turned it over in his fingers. "A half-truth I can carry. I don't need the whole thing today. I only need to know there is a whole thing."
 
-Eden did not answer because the Duke was coming down the step with the rods. The Duke had heard enough to know they were talking about him without knowing what they had said.
+"There is."
 
-Bertram rowed them out and then went back to the house with the basket, because a butler who stayed in a boat was a butler who was not pouring tea. The Duke said he would row and Eden said he could. Felix said he had never rowed and would be useless, and the Duke said useless was a word his mother had used about oars and not people. He said it and then stopped because he had not meant to say her name.
+"Good." Felix skipped the stone across the water. It touched three times and sank. "Then I'll keep the bread."
 
-"Your mother," Felix said.
+* * *
 
-"Yes." The Duke put one oar in the water. "She said a boat was a room with no walls and you had to bring your own."
+The Duke found Eden at the boathouse after breakfast. He was in a heavy wool coat and a battered hat, and he held two fishing rods in his big hands, and he did not look like a man who knew how to speak gently.
 
-"Did she like the lake?"
+"Come on," he said. "The pike are biting. Greta says if we come back without one she will serve us boiled cabbage for a week."
 
-"She liked the part where the fish were late." The Duke pulled once and the boat moved out from the step. "She said a late fish was a fish worth waiting for, and I said a late fish was a fish that had forgotten us, and she said that was the same thing said by two people, one happy and one not."
+"I can row," said Eden.
 
-Felix wrote that on a card and looked at it for four seconds and put it away without giving it to anyone. The Duke pulled the oars and did not look at either of them.
+"Of course you can row. You can do everything." The Duke handed him a rod with a sigh. "Your mother couldn't row. She sank the boat on her first try and laughed so hard she couldn't get out of the water."
 
-The boat had a seam that let in a finger of water. The Duke sat at the stern and rowed them to the middle of the lake where the grey water had no sound except the oars. He handed Eden a rod and showed him how to hold it with two fingers and not grip it. Eden held it as he was shown, and the line went out and lay still.
+He stopped.
 
-They fished for an hour and caught nothing, and the Duke did not say anything about it. Felix caught a small fish and put it back because it was too young. The Duke said that was a good decision and Felix said it was not a decision, it was a rule. The Duke said rules were decisions somebody else had made. Felix wrote that on a card because it was the kind of sentence Seraphine would use and he wanted to know why.
+He stood at the edge of the boathouse with the second rod in his hand, looking at the lake, and his big face went quiet. Eden waited.
 
-Near the end of the morning the Duke put his rod down and looked at the far bank where a line of bare trees stood against the grey sky. "Your mother used to sit here and complain about the fish," he said.
+"She laughed a lot," said the Duke. "I used to think that was the best thing about her."
 
-Eden kept his eyes on the line. "She did not fish."
+Eden did not say anything. He took the oars down from the wall, and carried them to the little wooden boat tied at the steps, and set them in the rowlocks. His hands were steady. He noted that.
 
-"She sat with the rod and complained that the fish were late." The Duke moved one hand on the oar and stopped. "She said the fish were like people. Always arriving after you needed them." He stopped and looked at the water and did not say the rest, whatever it was, and the boat went on drifting with one oar in the water and the other in his hand.
+The Duke followed him, slowly, and stepped into the stern, and sat down with a grunt. The boat tipped a little, then settled.
 
-Eden counted the rings where the oar had touched the lake and got five before they spread out and became one ring. He did not say that he remembered the same sentence from a room with a copper bar and four dead voices, because a saying repeated by a stranger was a coincidence until someone proved otherwise. He had learned not to spend a fact before it was proved.
+"Row, boy," said the Duke. "Before I lose my nerve."
 
-The Duke took a breath and said, "Your mother had w-" and stopped again. He put his hand over his face and moved it away. The boat rocked once because he had moved too fast. "Weather," he said. "I was going to say weather."
+* * *
 
-"It is cold," Eden said.
+They rowed out into the middle of the lake, where the water was dark and deep and the mist lay like wool on the surface. The shore was a grey line behind them. The house was a shape on its rise, small and far, with a thread of smoke coming up from one of its chimneys.
 
-"It is December." The Duke laughed once, and looked at the lake, and began to row back to the stone step. The two rods lay across the seats with their lines dragging in the water behind them. Nobody pulled them in until the boat touched the stone.
+Eden shipped the oars and let the boat drift.
 
-They ate bread and cheese on the step, and Greta's honey went on the bread and the Duke took the largest piece and gave it to Felix when he thought nobody was looking. Eden saw it and said nothing, and Felix saw it and said thank you. The Duke said the honey was from last year and not worth thanking. Felix said old honey was still honey, and the Duke looked at him for three seconds and then laughed, which made the mantel bell at the house ring once although the house was a field away. Eden counted the seconds between the laugh and the bell and got four.
+The Duke baited his hook with a worm from a tin, very carefully, and dropped the line over the side. He did not speak. Eden baited his own, and dropped it too, and the two lines went down into the cold dark water side by side.
 
-At night the dream came with the Tutor's board. The board had one word on it that Eden could not read when he woke. The Dragon stood behind the Tutor complaining about the rent and then stopped in the middle of a sentence to say, "I once set a test for a king. He failed it. Do not fail yours."
+For a long time, nothing happened.
 
-"Which king?" Eden asked in the dream.
+The mist moved. A bird called once from the far shore. The Duke sat with his elbows on his knees and his hat pulled down over his eyes, and his rod hung loosely from one hand.
 
-The Tutor turned the board round, and on the back was a picture of a door with a silver hairpin in the keyhole, and the hairpin turned once by itself. The Tutor moved a piece across the board that Eden had never seen before: a crown with no centre, with four points and an empty place where the fifth should have been.
+Eden watched the float.
 
-"Whose crown?" Eden asked.
+He did not think about his mother. He did not think about the bell in the rafters, or the spoon, or the bandits on the pass. He only watched the small red float on the water, and the faint ripples round it, and the way the light changed on the lake as the sun came through the cloud.
 
-The Tutor did not answer. The Dragon said something about the rent and stopped, and the dream went quiet. Eden woke with the four points of the crown still in his head and the empty place in the middle where a fifth point should have been. He lay on the bed with the card in his coat under his head and did not sleep again.
+After nearly an hour, the Duke spoke.
 
-At breakfast the Duke asked if the fish had been late again and Felix said the fish had been early and he had missed them. The Duke said that was a joke and Felix said it was a fact, and Greta said a fact was a joke that had not been explained, and Bertram poured tea and said nothing because he had been up since four and had already explained the fish to the baker. The baker had not believed him, and he had written the hour on a slate and left it there for the next person who asked.
+"You know," he said, quietly, without lifting his head, "I wasn't always a good father."
 
-In the morning he drew the crown on the back of the invitation with the stub of a pencil: four points and an empty centre, and under it he wrote the word king and then crossed it out because a king was not a thing he could ask about yet. Felix came in with two buns and sat on the bed.
+Eden said nothing.
 
-"Eaten today?" he asked.
+"I was loud. I was away. I was happy to be called the great Argent knight, and I let your mother carry the rest of it. She was the one who sat up with you when you couldn't sleep. She was the one who knew what to say." His voice went very rough. "And then she was gone, and I was the one left with the boat."
 
-"Technically."
+Eden's rod twitched. He did not move to take it.
 
-Felix looked at the drawing and read the crossed-out word. "Which king?"
+The Duke's hand came up, slowly, and wiped his eyes with the back of his wrist.
 
-"I do not know."
+"Anyway," he said, in a much louder voice. "There's a fish on your line, boy. Pull, before it gets away."
 
-"Then why write it?"
+Eden pulled. The rod bent. A pike came up out of the dark water in a silver rush, long and angry, and the Duke leaned forward with a roar and caught it in the net, and they both sat there laughing at the thing flapping in the bottom of the boat.
 
-"So I remember not to know." Eden folded the invitation and put it in his coat with the other papers. Felix ate his bun and did not ask again, because a person who said they did not know a thing was a person who would say so when they did.
+Neither of them said anything more about the mother. But the Duke rowed back to the shore, and Eden did not take the oars from him, and at the boathouse steps the Duke put a heavy hand on his shoulder and left it there a moment before he let go.
 
-Downstairs the Duke was at the table with the tear in his sleeve and a cup of tea gone cold. He said the lake had been quiet and the fish had been late, and Greta said the fish had been late because the Duke had talked to them. The Duke said a man was allowed to talk to fish, and Bertram poured more tea and said nothing about the cold cup, which was the most polite thing anyone had done all morning. Felix asked Eden if the crown in the dream had been the Duke's. Eden said he did not know. Felix asked if it had been the king's. Eden said he did not know that either. Felix said a person who did not know two things was a person who had drawn the wrong picture, and Eden said the picture was right and the knowing would come later. Felix wrote that on a card and gave it to Eden, who put it in his coat with the invitation and the black card and the slip about the boy with the light and the paper with four points and an empty centre.
+* * *
 
-He counted the papers in his coat and got six. He counted the points on the drawn crown and got four. He counted the empty centre as one more because an empty place was still a place. He got five, and five was the number the Bell rang at a Kindling and the number of fingers on a hand and the number of tones he had heard in the switchroom on the night the dead voices stopped. He did not write the five on the paper. He kept it in the place where he kept numbers that cost something, and he went down to the carriage with Felix and the Duke following. The house did not say goodbye all at once because a house that loud said it in three parts and then shut the door on the fourth. Felix counted the parts. He got three. He looked back and got four because a window had closed after the door. He put both numbers on one card and gave it to no one. The carriage went down the drive. The gate opened. A dog barked from the yard and stopped. The veinline station came into view with its clock running fast and its conductor already apologising to a woman who had not asked him anything. Eden kept six papers in his coat and five in his head and four points on a piece of paper with an empty place in the middle, and all of them were still there when the train took him back to school. He wrote nothing on the journey. Felix slept. Eden kept his hand in his coat. Grey fields went by. A lamp came on in one of them. He noted it. He did not keep it. Another field had a white gate. A horse stood still beside it. A child in a red coat ran once and vanished behind a wall. Felix turned over in his sleep and put one hand on the case. Eden watched the glass until it showed his own face instead of the fields. He looked away. His face stayed in the glass for four seconds after he moved. He blinked. The face went. He kept the six papers in his coat and the crown in his head and said nothing until the station came and the conductor apologised again. He stepped down. Felix followed. Both were quiet. The card with four points stayed in the coat. The empty centre stayed in the head. A bell rang once at the gate. Neither of them counted it. Eden walked up the stair. Felix went to his room. A door shut on the second floor. A lamp went out on the third. Someone laughed in a room they passed and then was quiet. He kept his hand in his coat all the way to the roof.
+At noon Felix found him in the library. It was a long dim room lined with books that smelled of grey dust and leather, and a fire burned at the far end, low and red. Felix had a book open on his knee, a fat volume about birds of the northern lakes, and he was not reading it.
+
+"The bell," he said, without preamble. "Last night, when the Duke laughed. You heard it."
+
+"Yes."
+
+"I did not imagine it. I want you to know that. Nobody else at the table looked up." Felix turned a page without looking at the words. "Greta dropped her ladle. The Duke went on laughing like a horse. And there was a bell in the rafters, Eden. There is no bell in this house. I have walked every room of it twice this week, looking."
+
+"I know."
+
+"Do you know what it was?"
+
+Eden looked at the fire. He thought of the grey hall, and the empty crown on the board, and the old word the Tutor had never once explained. He thought about the Duke's face going soft and then closing like a door.
+
+"A small thing that happens when a person is close to something true," said Eden. "That is all I know for certain."
+
+Felix put the bird book down on the table, carefully, as though it might bite.
+
+"You know a lot of things for certain," he said. "I have noticed that too."
+
+* * *
+
+In the afternoon, Eden went down to the armory.
+
+It was a long stone room under the east tower, cold and dim, with a row of stands along each wall. Each stand held a suit of plate or a helm or a shield, polished until it shone. Most of them were painted in the silver and lake-blue of House Argent. At the far end, on its own stand under a single lamp, stood a great blue-and-silver armor with a crest of wings across the breastplate. Its visor was closed. Its gauntlets rested on the stand like hands waiting to be shaken.
+
+Sevar. Eden had seen it in a picture, once. He had never seen it close.
+
+Bertram was there, at a bench near the door, polishing a helm with a soft cloth. He did not look up. He was humming under his breath, a tune with no beginning and no end, and his hands moved in small, neat circles over the metal.
+
+"Young master," he said.
+
+"Bertram."
+
+"You have come to look at the armor." Bertram set the helm down. There was a faint wet stain on its inner padding, and he touched it with one finger, frowning. "Damp again. I shall have to speak to Greta about the fire. She says the cold is good for the lungs."
+
+"Do you think it is good for the lungs?"
+
+"I think it is good for my temper," said Bertram, and his mouth twitched. "Would you like to see what I did with the spoon?"
+
+"I saw."
+
+"Ah. But you did not see the spoon itself." Bertram opened his hand. The silver teaspoon lay in his palm, bright and bent at the handle. "I carry it because the Duke's father carried a pistol, and his father before him. Nobody in this house has ever used a pistol well, young master. But every one of us can use a spoon when it matters."
+
+Eden looked at the spoon for a while. Then he looked at the great armor under its lamp.
+
+"Did you ever wear that?" he asked.
+
+"No," said Bertram, quietly. "I was never allowed. Only the Duke, and only in Sevar, and only for the honour of the house." He turned back to the helm. "But I polish it every week. That is my duty. Someone in this house should always be ready to wear it, even if they never do."
+
+Eden did not answer. The humming started again, very soft, and Bertram's cloth went round the helm in small, neat circles.
+
+* * *
+
+At dusk the kitchen was the warmest room in the house.
+
+Greta Vos had three ovens going and a pot of soup the size of a barrel on the range. Pim and Odessa sat on the table, swinging their legs and passing each other a bowl of sugar, and whispering in the particular way of people who had been told a secret and were trying hard not to tell it.
+
+"The Duke has a letter," said Odessa.
+
+"He does not," said Pim.
+
+"He does. It came with the afternoon post, and he took it into the chapel and sat in there for an hour with the door shut."
+
+"Hm," said Greta, from the range. "Get off my table, girls, before I put you in the soup."
+
+They jumped down, giggling, and fled up the back stair. Greta watched them go, shaking her head, and then turned and looked at Eden with her floury hands on her hips.
+
+"Sit," she said. "You're thin. I'll give you the heel of the loaf, and you'll eat it while I talk to you about your father."
+
+"I would rather hear about the soup."
+
+"The soup is boiling. It doesn't need talking to." Greta cut the loaf in two with one swift stroke and buttered both halves. "He was in the chapel for an hour, young master. He does that when something frightens him. Bertram says he is checking the fit of his helm. I say he is praying. Either way, he comes out looking like a man who has been told a bad price for a horse."
+
+Eden ate the bread. It was warm and sweet and tasted of honey and rye.
+
+"Thank you, Greta."
+
+"Don't thank me." She put the second half on a plate beside him and turned back to her soup. "Thank the baker. He's the one who has to get up at four." She stirred the pot for a while, then said, without turning round, "Your mother used to sit in that chair. Every winter. She was always cold."
+
+Eden did not look up.
+
+"She was never cold in the kitchen," said Greta. "Only in the big rooms. The house was too big for her, she used to say. She liked the warm places best."
+
+Then she stopped, and put the ladle down, and wiped her hands on her apron.
+
+"There," she said briskly. "Now eat your bread and don't tell your father I was sentimental."
+
+* * *
+
+That night Eden dreamed of the grey hall again.
+
+The Tutor was there at the black board, as always. He did not turn round. He wrote a number, rubbed it out with his sleeve, and wrote it again.
+
+Behind him, the Landlord was silent. The draught in the corners was very still.
+
+"I once set a test for a king," said the Tutor, quietly. His voice was dry and tired, and it had the sound of a man who had lost a game he should have won. "He failed it. He thought the answer was a crown. It was not."
+
+"What was it?"
+
+"Do not fail yours," said the Tutor, and he set down the chalk.
+
+He turned at last, a little, so that Eden could see the side of his face. There was no face there at all. There was only the black plate, dull and close, and a thin white thread where a face should be. The Tutor's armor did not move when he breathed, because he did not breathe.
+
+He lifted a small piece from the board. It was a carved figure, grey and smooth. Eden had never seen it before.
+
+It was a crown, but the top was open. There was no centre. It was a ring of carved points, each one sharp, with a hollow in the middle that went down and down into the wood.
+
+The Tutor set it on the board.
+
+"Your move," he said.
+
+Eden woke with the taste of lake water in his mouth, and the image of an empty crown still burning behind his eyes.

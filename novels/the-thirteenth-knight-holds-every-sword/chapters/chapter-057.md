@@ -1,22 +1,201 @@
-# Chapter 57: The Fourth Note
+# Chapter 57: The Bell
 
-The assessment had to give the school a true reading and Eden had. to give it an ordinary one, so he stood at the back of. the hall with his hands in his coat while the masters set the. brass dish on its stand. **[Resonance Bell]** was the name of it. It was a flat brass dish on three short legs with a small. hammer under the rim, and when a student put a hand on the. dish the hammer struck once and a note came out of the metal. and a thin line of light ran round the edge and stopped, and. the note was the reading and the line was the length of it. A master from the city had come to take the readings because an. in-house master was said to be too kind, and he had a book. with a column for the note and a column for the line and. no column for what a person did with the reading afterwards. Eden counted the columns and put the number two in his head because. a book with no third column was a book that had decided the. reading was the whole of a person, which was a thing he had. been living against for most of his life.
+In spring, the school tested the Year Five students with a bell.
 
-Rowan went first because he was rank two and the city master asked. for the top of the list first. Rowan put his hand on the dish and the hammer struck and a. clear note went out over the hall and the line of light ran. right round the rim and stopped at the place where his. hand was, which was a long line and a loud note and exactly. what a boy at rank two should give. The master wrote the number down and said nothing and Rowan came away. with his hand still half open because he had expected the dish to. feel warm and it had felt cold. Clara went next and gave a softer note with a line that stopped. two thirds round, and the master wrote that down too,. and she put her staff against the stand while she waited because a. person who had been on a Wall in January leaned on things when. nobody was looking. Lysette was fourth and her note was short and hard and the line. went round once and stopped where it started, and the master wrote the. number four in his book and looked up at her red band for. half a beat before he wrote it. She came back to the row with her book shut and her face. set, and she wrote the hour in her book and underlined it once,. which was what she did when a thing had been read by somebody. else and put in a column.
+Nobody liked it. Nobody talked about it either. The test was in the old assessment hall, behind the chapel, and the students went in one at a time, and came out again quiet.
 
-Felix was nineteenth and gave a note so thin that a master at. the back asked whether the hammer had struck at all, and the city. master said it had and wrote the number nineteen in the column, and. Felix took his hand off the dish and put it in his pocket. and looked at Eden from the end of the row, which was how. he asked a question without opening his mouth. Eden had been nineteenth in his head because he always knew where people. stood,. and he kept his face still and his hands in his coat and. waited for his own name. The master called it at the end of the list because rank eight. was near the bottom, and Eden went up to the stand with his. hands out and his shoulders low and his coat hanging open, which was. the shape of a boy who had nothing to hide and had spent. years practising it in mirrors.
+Eden had not been tested in the spring before. He had come to the school in the autumn, when the Year Five list was already full. The Committee had written his name on the spring list in pencil, and then, on Monday morning, the pencil mark had been rubbed out and written again in ink.
 
-He put his hand on the dish. The hammer struck once. One note came out of the metal, thin and low, and a line. of light ran round the rim and stopped at a quarter, which was. exactly where a boy at rank eight should stop. Eden took his hand away and stepped back with the others, and the. master wrote eight in his book and was about to call the next. name when the dish gave a second note. It was so faint that the master at the back asked whether a. student behind him had touched it, and the students behind said no, and. the master put his hand on the dish himself and got nothing at. all, and he wrote the number eight again in a different ink under. the first one. Eden stood in the row with his hands in his coat and counted. four breaths at his wrist and got twelve pulses in six seconds, which. was the number he always got and which told him nothing, and he. did not look at the dish a second time because a person who. looked at a thing that had given a second note was a person. who wanted it to give a third.
+*Wren, E. Assessment: Wednesday, 17 February. Ten o'clock. Hall B.*
 
-The city master read the lines from his book at the end of. the assessment and said the school's readings were ordinary this year and that. the Bell work had held through a hard winter, and the masters clapped. because a. master from the city had said a thing was ordinary and that was. good news in a school that had lost a term to a Wall. The master turned to the back row and asked whether anyone in the. class had heard a second note, and the hall went through the ordinary. silence of people deciding whether to say what they had heard. A boy in the third year said he had heard something after Rowan's. reading, and another boy said he had heard it after everybody's reading, and. the master wrote both in his book because a reading that could not. be placed was a reading that went in a column for notes taken,. and he said a draft in the hall was a common cause of. a dish singing twice. Eden had been standing near the door and there was no draft by. the door, and he kept that fact where he kept the others and. did not say it out loud, because a person who corrected a master. in front of a whole hall was a person who would be asked. to explain how they had known there was no draft.
+"Ten o'clock," said Lysette, when she saw it on the board. "Good. You will be early. You are always early for things that frighten you."
 
-Lysette came up to him after the assessment with her book open and. her pen in her hand. She said she had heard the second note and that she had written. the hour and the word after in the same line, and she showed. him the line, which was a fact written down and not a guess. Eden said a draft in a hall was a common thing, and she. said she had been standing beside the door where the draft was not,. and he said nothing to that because it was true and short and. there was no safe answer to put after it. She shut the book and put it under her arm and looked at. the brass dish on the stand where the city master was putting the. cover over it, and she said the dish had given the same note. to nobody else in the hall, and Eden said the dish had given. a note to everybody, and she said that was not what she had. said and she went away with her red band straight, which was how. she left a fact in the space between two people without making either. of them pick it up.
+"It does not frighten me."
 
-Okoru was at the door with his one arm under his coat and. his stick in his hand, and he had heard the whole assessment from. the corridor because a master who had once held a cistern with threads. was allowed to stand where he liked. He said a bell that rang twice for one hand and once for. another was a bell that had been told to ring once and had. forgotten, and Eden asked who had told it, and Okoru said the person. who had made it, which was an answer that named no one, and. then he said that a thing which forgot what it had been told. usually remembered it again when it was needed, which was a second answer. that had two parts and both were plain. He tapped his stick on the stone twice and went to the yard,. and Eden kept the two sentences in the order Okoru had said them. because an order was a thing a person could carry into a fight. without having to think about it, and he had a fight in four. days and a name in a ledger and a date on a card. and the second note of a Bell in a hall where there had. been no draft.
+"Then you will be early for things that bore you," said Lysette, and wrote it down.
 
-At the evening muster the headmaster said the assessment had gone well and. that the city master would send the report to the palace in the. morning, and that any student with a question about their reading could ask. their house master before the end of the week. Eden did not ask. A report that went to the palace would have a column for the. note and a column for the line and no column for the second. note in the back row by the door where there was no draft,. and a boy who asked a question about that would have put the. second note into a form before he knew what it meant. He went out to the yard after the muster with the scarf under. his coat and his hands in his pockets, and the grass by the. apple tree was green in the cold, and he stood over it for. four breaths and counted the blades that had not been there in the. winter, and he stopped at seven because seven was a number he had. no use for yet. The plain change in the day was small and he kept it whole:. the school had read him at rank eight and written it in a. book, and the brass dish had given a second note that nobody in. the hall had a column for, and the book would go to the. palace in the morning with the column empty and nobody to fill it.
+* * *
 
+The assessment hall was round, with a high domed roof and a floor of grey stone. There were no windows. Light came from a ring of lamps set into the walls, and the lamps were turned low, so that the room seemed to hold its breath.
 
-The city master stayed after the hall emptied to lock the dish in. its case, and Eden was at the back of the room putting a. bench back in its place when the master asked him whether he had. ever seen a dish give a second note before. Eden said he had not, which was true, and the master said the. city had seen it twice in ten years and both times the dish. had been set near an open window, and he looked at the window. behind Eden which was shut and had been shut since the first bell. Eden said nothing, and the master put the case under his arm and. said a school with old walls was a school with strange drafts, and. he went out through the door, and the line of light in the. brass dish went out with the cover, which was how a man put. a thing away without deciding what it had meant.
+In the centre of the floor stood a stand of dark wood. On the stand, held in a brass cradle, was the bell.
 
-Felix came back for his card at the end of the corridor and. said he had written the number two beside the word note, and that. he had not written the word fourth because three people in the hall. had heard something and only one of them was Eden, and Eden said. that was a good way to count, and Felix said it was a. way to count that let a person keep the number without using it,. and he put the card away. Rowan came past with his hand still half open and asked the two. of them whether a Bell could ring for a person who was not. touching it, and Felix said a Bell could not, and Rowan said that. was what he had thought, and he went on toward the yard with. his spear over his shoulder and no further question, which was how a. boy who was rank two let a thing go that he did not. understand because he had been taught that not every puzzle was his to. carry. Eden watched him go and put the question in his own pocket instead,. where the card with one more and the card with two beside a. word note were already sitting, and he went out to the yard with. the others and took his place in the line for the evening muster. without being asked twice.
+It was the **[Resonance Bell]**.
+
+It was the size of a melon, and it was made of pale grey metal, polished smooth. Its lip was thin and sharp, and a line of tiny silver letters ran round its rim. It had no clapper. Instead, a thin glass disk sat in the top of the dome, and a fine wire ran from the disk down into the brass cradle, where it was wound round a copper coil.
+
+Eden stood still and looked at it.
+
+The bell did not do anything. It only sat in its cradle, cold and silent. The lamp light lay on it in a soft yellow ring, and the silver letters caught the light, one by one.
+
+Then Eden saw the faint shimmer across the surface of the metal. It was barely there, like the heat rising off a road in summer. It ran slowly round the rim, and then slowed, and stopped at the place where the letters began.
+
+The bell was waiting for a hand.
+
+The assessor standing beside it turned to Eden with a small, polite nod.
+
+"Wren," he said. "Good morning. I am Assessor Dunmore. You may touch the rim. Lightly, please. Do not ring it. Just rest your hand on the metal, and let it read you."
+
+Dunmore was a narrow old man with a white moustache and a clipboard. He had a cough that came and went, like a door that did not close properly. He had a stub of pencil behind one ear, and his spectacles were pushed up on his forehead. He smelled of camphor and cold coffee.
+
+Eden stepped forward.
+
+* * *
+
+He took off his left glove.
+
+He did it slowly, one finger at a time. The silver thread across the knuckles caught the lamp light. Beneath the glove, his hand was pale, and the feather mark showed faintly inside the wrist.
+
+Dunmore did not look at it. He had been told not to.
+
+Eden laid his palm flat on the rim of the bell.
+
+The metal was cold. It was colder than the hall, colder than the stone under his boots, and it felt smooth and dead against his skin. For one breath, nothing happened.
+
+Then the bell spoke.
+
+It did not ring. It made a single note, clear and high and sweet, like a glass rubbed round the edge. The note filled the round room. It went up into the dome and came back down, and the lamps flickered once, all round the wall.
+
+Dunmore's pencil stopped.
+
+The note faded. It went out slowly, the way a bell does, and the silver letters on the rim glowed faintly, one after another, from the start of the line to the end.
+
+Then came the second note.
+
+It was much fainter. It was so faint that Eden almost missed it. It was a thin, low hum underneath the first, like the sound of someone breathing softly in another room. It lasted for half a breath, and then it was gone.
+
+Dunmore wrote something on his clipboard.
+
+"One," he said, to himself. "One strong note. One faint note under it." He looked up. "Thank you, Wren. You may take your hand away."
+
+Eden lifted his palm from the metal.
+
+The glow on the rim faded out, letter by letter. The shimmer stopped moving. The bell sat in its cradle, cold and silent, as if it had never done anything at all.
+
+Eden put his glove back on. The silver thread was warm from his hand.
+
+"Is that all?" he asked.
+
+"That is all," said Dunmore. "The bell reads what you are, Wren. It does not read what you do with it. That is a matter for the Committee." He tapped the clipboard with his pencil. "Your reading will be sent to the register. Rank eight, as before. I see no reason to change it."
+
+"Thank you."
+
+"Do not thank me. I am only the man with the bell." Dunmore peered at him over his spectacles, briefly, and then looked away. "You are a very quiet reading, Wren. Most of them are much louder. That is not a complaint."
+
+* * *
+
+Lysette was waiting outside the hall, with her list under her arm and a pen in her hand.
+
+She had watched the whole thing through the small round window in the door. Her face had not changed. But her pen was already moving on the page when Eden came out, and it did not stop until he stood in front of her.
+
+"Ten past ten," she said. "You took two minutes and fourteen seconds with your hand on the metal. Dunmore did not look at the clock once. He only looked at his pencil."
+
+"Yes."
+
+"He was writing one word. I could see it through the glass." She tilted her head. "Did it say one?"
+
+"Yes."
+
+"And the faint note?"
+
+Eden did not answer at once.
+
+Lysette looked up. Her grey eyes were steady and clear.
+
+"There was a faint note," she said. "I heard it through the door. I heard the bell hum under the first one. It was very quiet. It was like a second voice." She shut the list with a small, sharp snap. "Dunmore heard it too. He wrote *one* on the clipboard, and then he wrote something under it, and then he scratched it out. Do you know what he wrote, Wren?"
+
+"No."
+
+"I think he wrote *two*," said Lysette, "and then he decided that two was too much for the register."
+
+She turned and looked at the round door of the hall.
+
+"Two is a number the Committee does not like," she said quietly. "It means somebody is hiding something behind a face."
+
+"I am not hiding anything."
+
+"I know you are not," said Lysette. "That is what makes it so interesting."
+
+She wrote one line on her list, and underlined it, and then she wrote the hour beside it, very neatly, the way she wrote every time that mattered.
+
+*Wednesday. 10:12. Resonance Bell: one, and one faint. Wren did not move.*
+
+* * *
+
+Rowan was not as calm as Lysette.
+
+He had been waiting on the steps of the chapel for an hour, with his arms round his knees and his face pressed between them. He leapt up the moment Eden came out, almost knocking over a second-year with a satchel.
+
+"Wren! How was it? Did the bell ring? Did it sing? Did it shout at you? Clara says it does not shout, but I think she is only being kind to the bell."
+
+"It sang," said Eden.
+
+"Sang! What did it sing?"
+
+"One note."
+
+Rowan stared at him. "Only one?"
+
+"One strong, one faint."
+
+"Oh, Wren." Rowan put both hands on his heart, very dramatically. "That is the most sensible thing anybody has ever sung in this school. It is beautiful. It is like a good loaf."
+
+Clara came out of the chapel behind him. She was carrying a basket of books, and she had a faint bruise on the back of her hand, yellow at the edges. She looked at Eden, and then at the bruise, and then she put the basket down and rubbed the back of her hand against her coat.
+
+"Is it your turn tomorrow, Rowan?" she asked quietly.
+
+"Tomorrow! Yes! I am going to ring it so hard the glass comes down. Everybody will have to run."
+
+"You will not ring it," said Clara. "You will only touch the rim. Like Eden did."
+
+"But I want to ring it."
+
+"I know," said Clara. "That is why I am asking you to be careful." She picked up the basket again, and this time she held it with both hands, and did not look at Rowan's face. "Please, Rowan. Just be careful, for once."
+
+Rowan looked at her, puzzled, and then at Eden, and then back at her, and his big cheerful face went slowly sober.
+
+"All right," he said. "I will be careful. For you."
+
+Clara smiled, very faintly, and walked away down the chapel steps.
+
+* * *
+
+On Friday, the assessor's list came back to the Committee room.
+
+It was a single sheet of thick paper, typed in neat black letters. Lysette had it on her desk when Eden came in. She did not say anything. She turned the sheet round so that he could read it, and then she sat back and waited.
+
+*Year Five. Resonance readings. Summary.*
+
+It was a long list. Most of the names had two lines beside them, one for the strong note and one for the faint. A few had only one. Rowan had three, because he had rung the bell after all, and the glass had cracked along one side. Seraphine had four, and a note in red ink that said *the bell tried to sing a tune*.
+
+Eden found his own line.
+
+*Wren, E. Strong: one. Faint: one. Rank: eight.*
+
+Below it, in a different ink, someone had added a line in pencil. The handwriting was small and very neat.
+
+*Fourth note, unheard. Recorded by the assessor. Not for the register.*
+
+Eden looked at it for a long time.
+
+Lysette watched him read it. She did not speak. Her pen was still in her hand, and she did not write anything at all.
+
+"Dunmore did not write that on the sheet," she said at last. "He wrote it on the back. It was on the back of the clipboard. I saw him do it."
+
+"He did not say anything about a fourth note."
+
+"No. He did not say anything at all." She set the pen down, very gently, on the blank page. "He wrote it, and then he looked at you through the glass, and then he put the clipboard in his coat. That is what a man does when he does not want to be asked a question twice."
+
+"Did you write the fourth note?" asked Eden.
+
+"No," said Lysette. "I wrote the hour. The hour is the only thing I am allowed to write about a bell."
+
+Eden put his finger on the pencil line.
+
+It was cold under his fingertip. Not the cold of paper. The cold of metal.
+
+Lysette looked at his hand, and at the faint pale mark inside his wrist, where his glove had come loose for a moment.
+
+She did not say anything about that either. She did not need to. He could see her thinking it.
+
+She picked up her pen again, and wrote one line at the bottom of her list, and this time she did not underline it. She only wrote the date beside it, and the hour, very carefully, in the same square hand she used for everything that was true.

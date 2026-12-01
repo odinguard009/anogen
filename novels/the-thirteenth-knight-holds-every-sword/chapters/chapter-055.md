@@ -1,21 +1,163 @@
-# Chapter 55: The Smiling Man
+# Chapter 55: The Showroom
 
-The showroom had to be visited before the stones were fitted, so Eden. went on Saturday morning with Felix and stood outside the glass with his. hands in his coat and his shoulders low. The windows were brighter than the street because every lamp in the room. was a Lanternhouse stone set in a brass ring, and the light came. off the glass in hard squares on the wet stones outside. Felix looked at the squares for four breaths and said the light in. there did not flicker like the school lamps, and Eden said a stone. that did not flicker was either well made or made to hide something,. and Felix said those were the same thing in a shop and different. things in a dark room, which was a sentence Eden kept because Felix. had been saying things like that since December and they were usually true. The door had a bell on it that rang once when they went. in, and a man in a grey coat came forward with both hands. out and a smile that had been ready before they arrived.
+The Lanternhouse showroom was on the corner of Silver Street, and it was the brightest building Eden had ever seen.
 
-Ambrose Kell was a small man with a round face and a habit. of looking at a person's hands before their eyes. He said good morning and asked what they were looking for, and Eden. said they were looking at stones for the school, and Kell said the. school had already bought them and that the two of them must be. from the school that had signed the letter, which was a fast piece. of guessing and not a trick, because a boy in a school coat. in a showroom on a Saturday morning was a boy from a school. that had signed a letter. He showed them a stone in a brass ring and turned it so. the light caught the cut faces, and the stone gave a white light. that had no colour in it at all. He said the secret was the cut and not the stone, and that. a good cut made a small stone do the work of a big. one, and Eden looked at the edge where the brass met the stone. and saw a line that ran across the face of it and stopped. before the rim, and the line was grey in the white light and. moved when Kell turned the stone, which a mark on a stone should. not do.
+It had a glass front. Behind the glass, there were twenty lamps on brass stands, and one of them was lit. The light came out onto the pavement in a wide yellow square. People stood in it, smiling, the way people smile in a photograph.
 
-Kell saw him looking. He did not stop smiling and he did not turn the stone away. He said a cut had a grain in it and a grain moved. when the light moved, and that was how a buyer could tell a. real cut from a false one, and he asked Eden whether he had. ever cut a stone, and Eden said no, and Kell said that was. a pity because a boy who had cut a stone would know what. he was looking at. Eden said a boy who had not cut one could still look, and. Kell laughed at that with his mouth open and his eyes the same. as before, and he put the stone back in its ring and took. another one from the tray, and the second one had the same grey. line in the same place, and the third one too. Three stones in a row with the same mark and the same smile. and the same answer about grain, and Eden counted them because a count. of three was a thing a person could hold against a man who. said a thing was an accident.
+Eden stood outside the glass for a moment. He had a card in his coat. It was the card from the gate, the one with the gold lantern on it and the words *Free lamp-stone sample*.
 
-Felix asked a plain question. He asked how much light a stone gave if the cut was a. good one, and Kell said four times a common stone, and Felix asked. where the extra light came from, and Kell said it came from the. cut, and Felix said a cut could not make light out of nothing,. and Kell said it could if the stone was cut the way his. firm cut it, and he said it with the same smile and the. same hands spread out, and the sentence had no more in it than. the first one. Felix put a square card on the counter and wrote one number on. it and turned it so Kell could see, and Kell looked at the. number and said he did not know what it meant, and Felix said. it was the number of questions he had asked and the number of. answers he had been given, and that the two were the same, which. was true and not a joke, and Kell said that was a very. good joke and turned away to a shelf behind him, which was how. a man ended a conversation he had decided was finished.
+He had been told what to do with it.
 
-Eden stayed at the counter while Felix went to the door to look. at the street. Kell came back with a thin card in his hand and said he. liked boys who asked plain questions, and that the Compact had a place. for a boy who could read a ledger and keep his mouth shut. about what he read. Eden asked what the place paid, and Kell said it paid in stones. and in letters of recommendation from men who mattered, and Eden asked whether. it paid in coin, and Kell said everything paid in coin somewhere and. that a boy who asked about coin had been taught by a careful. person, and he put the card on the counter and pushed it half. an inch across the wood. Eden looked at the card without picking it up. It had a line for a name and a line for a house. and a line for the name of a parent, and the third line. was the one a boy filled in when a firm wanted to know. who had taught him, and Eden did not write on it because a. name put on a card in a showroom was a name that went. into a drawer that a person could not open without permission. He said no in six correct words and put his hands back in. his coat, and Kell said nothing for four breaths and then smiled again. and said that was a pity and that the offer would stay open,. because an open offer was a thing a man could leave on a. table without ever taking it back.
+"You will go as a student," Lysette had said, that morning, in the Committee room, with the door shut. "You will have a card, and you will ask for a sample, and you will say thank you. You will not look at the seam. You will not ask about the seam. You will not count anything in the room." She had pressed the card flat between two fingers. "The Seal wants to know what the stone is made of. The Seal cannot send a clerk, because a clerk would be asked to leave. A boy with a card will be asked to stay."
 
-Felix came back from the door with his bow case under his arm. and said a grey-coated man had crossed the street twice and written something. on a card both times, and Kell said the streets near the showroom. were busy and that men with cards were clerks like any other, and. Felix said a clerk wrote on a form and this man wrote on. a card, and Kell said a card was a small form and the. two were the same thing in the city, which was the second time. that morning that he had made two different things sound the same by. calling them by one name. Eden counted the two moments and kept them side by side, because a. person who made a cut into a grain and a card into a. form was a person who used words to make things sit still, and. things that were made to sit still often had something under them that. moved. The bell on the door rang once as they went out, and Kell. called after them that he always wanted one more question from a boy. who asked such good ones, and he said it in a voice that. was warm and loud enough for the street, and the grey-coated man across. the road wrote a third line on his card before Eden had reached. the corner.
+"Why would they ask me to stay?"
 
+"Because you are polite," Lysette had said. "It is annoying. Nobody ever asks a polite boy to leave."
 
+Now Eden pushed open the door.
 
-A woman with a grey badge came to the counter while they were. still there and put a tray of small stones down in front of. Kell. She said the morning batch had come from the works and that three. of the stones had been marked by the cutter because the grain ran. the wrong way. Kell thanked her and put the three marked stones at the back of. the tray with two fingers and turned the tray so the others were. nearest the light, and the woman went away without saying anything else. Eden watched where the three stones went and counted the distance from the. back of the tray to the edge of the counter, which was four. finger widths, and he kept the number because a thing moved four finger. widths away from a buyer was a thing the buyer had been meant. not to see. Kell said the marked stones would go to the city lamps where a. strong light was not needed, and Felix asked whether a grain that ran. the wrong way in a school lamp would run the wrong way in. a street lamp, and Kell said a street lamp was a different thing,. and Felix said it was the same stone, and Kell said a stone. was whatever the buyer wanted it to be, which was a smile with. no words in it and Felix wrote the number four on his card. a second time.
+A small bell rang above it. The sound was pleasant and clear. Inside, the air was warm and smelled of hot brass and clean paper, and somebody had put fresh flowers in a vase on the table.
 
-Lysette came past the showroom on her way to the Committee office with. her book under her arm and stopped at the glass for four breaths. before she came in. She said she had seen the grey-coated man across the street and had. read the card in his hand because he had held it up to. the light, and that the card had the word Wren on it and. a date from the week before. Kell said a man with a card in the street could be writing. about the weather, and Lysette said a man who wrote the weather on. a card outside a lamp shop was a man who would be filed. under strange occurrences, and she wrote that in her own book and underlined. it once. She did not ask Eden why his name was on a man's card,. and he did not tell her, and the three of them stood in. the bright room with the stones giving white light and no colour anywhere,. and Kell went on smiling at them with his hands spread out on. the counter, and the bell on the door rang once when Lysette went. out because she had a form to file and a date to put. under a word that was not a weather word.
+* * *
 
-They walked back toward the school along the river road with the showroom. behind them and the square of bright light fading off the wet stones. Felix took out his card and showed Eden what he had written. There were three lines on it. The first was the number four. The second was the word seam. The third was one more, and there was a small mark after it. that was the shape of a name with the middle taken out. Eden looked at the card for four breaths and said nothing, and Felix. put it back in his pocket because a card that had been shown. was a card that had been given and a person who had been. given a thing did not have to say thank you for it. A barge went past on the river with its tarpaulin tied down at. the corners, and the tarpaulin had a grey line where it folded that. moved in the wind, and Eden counted the crates on the deck and. got twelve, and he put the twelve with the four and the seam. and the one more in the same row in his head, and he. did not add them up because a sum made a thing look finished. and nothing about the showroom was finished. The plain change in the day was small and he kept it whole:. he had looked at three stones with the same grey line in them,. and a smiling man had offered him a place in a firm that. sold them, and the offer was still lying on a counter in a. showroom where nobody had thought to sweep the cards into the bin at. the end of the day.
+A young woman in a grey uniform came round the counter at once.
+
+She had a lantern pin on her collar. She had a wide, bright smile, and her hair was pinned up in a neat roll. "Welcome to Lanternhouse," she said warmly. "Are you here for a demonstration?"
+
+"A sample," said Eden. He held up the card.
+
+"Oh, wonderful! Our free samples are popular this week." She took the card from him and turned it over, once, and then smiled again. "Would you like the grand tour first? Mister Kell likes to show people the lamps himself."
+
+"No, thank you."
+
+"Oh." The smile did not change. "Well. Come this way anyway. It is no trouble at all."
+
+She led him through the room.
+
+The lamps were arranged in rows, on tall brass stands, with white shades round their glass. Each lamp had a small plate at its base, with a number and a price. Under each one, on a cushion of grey velvet, there sat a single stone.
+
+The stones were the size of a plum. They were smooth and dark, and they glowed faintly from the inside, a soft amber colour, like tea held up to the light.
+
+Eden looked at them. He did not stop walking.
+
+He counted them. Twelve rows, eight stands each. Ninety-six stones. Every one was the same size, and every one glowed the same colour.
+
+Every one had a thin grey line running through the amber, from one side to the other.
+
+He did not stop. He did not look at the line for more than a breath.
+
+By the far window stood one of the three men from the gate. He had a notebook open in his hand, and he was writing in it, slowly, and he did not look up when Eden passed. He wrote down the lamps, one by one. Eden could tell from the way his pencil moved. He kept his eyes on the young woman's back, and on the bright yellow square of light at the far end of the room, and on the neat roll of her hair.
+
+* * *
+
+At the end of the room there was a door with a brass plate on it. The plate said *Director*.
+
+The young woman knocked twice, lightly.
+
+"Mister Kell," she said, through the wood. "A student has come for a sample. He has a card."
+
+"Ah!" said a voice inside. It was warm and easy and a little amused. "A student! Show him in, Marla. Show him in at once."
+
+The door opened.
+
+The room behind it was smaller than the showroom, and quieter. It had one wide window, with a view of the river, and a desk with nothing on it except a single brass lamp. The lamp was lit. Its light fell on a stone that sat in the middle of the desk, on a square of black cloth.
+
+Ambrose Kell stood up from behind the desk.
+
+He was not tall. He was round and soft, with silver hair cut short, and a pink, cheerful face like a baker's. He wore a grey coat of fine wool. There was a small brass lantern on his lapel, the same as the pins at the gate.
+
+His hands were very clean. They were soft and pale, and he held them together in front of him, the way a host holds his hands at a party.
+
+"Wren," he said.
+
+Eden stopped in the doorway.
+
+"Please," said Kell, with a warm laugh. "Do not look so surprised. I read the cards. Everyone who takes one of our cards is written down somewhere. It is only good manners." He came round the desk. "Eden Wren. Rank eight. Lives in the Year Five dormitory, bed by the window, which is very cold in winter. Is it cold?"
+
+"Yes," said Eden.
+
+"Yes. I thought so." Kell beamed. Behind him, the brass lamp hummed on the desk, a low note that did not change. "Sit down, Eden. You look as if you have been standing in the cold for a week."
+
+Eden did not sit down. He stood where he could see the door, and the lamp, and the box on the corner of the desk.
+
+Kell did not seem to mind. He went to the desk, and picked up the stone from its square of black cloth, and held it up to the lamp.
+
+"Look at that," said Kell softly. "Isn't it lovely?"
+
+Eden looked at it.
+
+The stone was amber, bright and clear. The lamp shone through it. For one breath, as Kell turned it, a thin grey line came across the amber, from one side to the other, straight as a ruler.
+
+Then Kell tilted the stone again, and the line was gone.
+
+Eden did not blink. He had seen it. He would have seen it if he had been asleep.
+
+"Beautiful, is it not?" said Kell. "Stable. Reliable. Always enough." He put the stone back on the cloth, very gently. "I always want one more, you know. People find that strange. They think a man who has ninety-six stones should want nothing else. But a stone is never enough. Not for a firm like ours. We are always building."
+
+"What are you building?" asked Eden.
+
+Kell looked pleased.
+
+"Oh, lamps," he said. "Lamps and light and warm rooms. The city needs light, Eden. Halberg says so. The Seal says so. Even the Crown, I think, would say so if anyone asked him. We are only the people who make it." He spread his soft hands. "And I need someone who can count."
+
+* * *
+
+He came round the desk and stood close to Eden. He smelled of lavender water and warm brass.
+
+"I have been reading your reports," said Kell. "The school's reports, I mean. Your name is in one of them. Someone at the Seal wrote that you were very quiet in a fire, and very steady in a room full of smoke. Someone else wrote that you can tell the weight of a crate by looking at the cords." He smiled. "I need that. Here, in the stores, in the warehouses by the river. I need a man who can look at a barge and tell me what it is carrying."
+
+"I am a student," said Eden.
+
+"Yes, yes. For now." Kell waved a hand. "A student's wages are very small. I can pay you three times what the Seal pays a clerk. You would have a room of your own, with a window that does not face the cold." He leaned a little closer. "You would never be asked to stand on a wall in the frost. You would never have to call a word to the stone. You would only count."
+
+Eden thought about it.
+
+He did not need long. He did not like the offer, and he did not like the room, and he did not like the stone on its black cloth, with its grey line that came and went. But he thought about the three clerks at the gate, and the man who checked the wheels at night, and the brass plate under his palm.
+
+He thought about the seam on the cart.
+
+"No," said Eden. "I am on a timetable."
+
+Kell stared at him for a moment. Then he laughed, delightedly, and clapped his soft hands together once.
+
+"Oh, I like you," he said. "I really do. Most people would have said yes just to be polite."
+
+"I am polite," said Eden.
+
+"Yes. That is what I like." Kell turned back to his desk. He opened a drawer and took out a small white card, very thick, with a gold edge. He uncapped a black pen. "I will write your name down, Eden. Just so we know where you are. People are always so forgetful."
+
+He wrote on the card, quickly, in a neat round hand. Eden could not see the words. He could see only the pen, moving across the white.
+
+Kell blew on the ink. Then he held the card up to the lamp, so that the light came through the thick paper, and read it to himself with a small satisfied nod.
+
+"There," he said. "Wren."
+
+He put the card into a brass box on the corner of the desk. The lid closed with a soft, expensive click.
+
+"Now," said Kell. "The sample. You may take one stone home with you. Free of charge, as promised. Marla will wrap it." He picked up the lamp from the desk, and the stone on its black cloth, and carried both toward the door. "Keep it on your windowsill. Let it see the sun. It will tell you everything you want to know."
+
+"Thank you," said Eden.
+
+"Oh, do not thank me," said Kell cheerfully. "Thank the firm. It is much more reliable than I am."
+
+He held out the stone.
+
+Eden took it. It was warm in his palm, and heavier than it looked. The amber glow was steady. He could feel something very faint in it, a slow hum, like a bee sleeping in a jar.
+
+He did not look at the grey line. He did not look at Kell's face. He put the stone in his coat, next to the grey scarf and the notebook and the card from the gate, and he turned to go.
+
+"Eden," said Kell, behind him.
+
+Eden stopped in the doorway.
+
+"Tell the vice-chair I said hello," said Kell, softly. "Lysette Hollen. She has such a careful pencil."
+
+Eden did not turn round.
+
+He walked out through the showroom, past the ninety-six amber stones on their grey velvet, past the young woman with the neat roll of hair, who smiled at him, and past the three men in grey coats who stood near the door. None of the men looked up as he passed.
+
+The small bell rang above the door. Behind it, the young woman called out a thank you to someone in the back room. The cold air of Silver Street hit his face.
+
+Eden stood on the pavement for some time, in the yellow square of light from the glass, and he counted his steps back to the school. He counted the cards in his head, too. Forty-one at the gate. Ninety-six stones inside. One card with his name on it, in a brass box.
+
+They were the same as they had been that morning. He did not know why he had expected them to be different.

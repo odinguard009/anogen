@@ -1,17 +1,175 @@
-# Chapter 79: The Bill of Lading
+# Chapter 79: The Porter's Bill
 
-A bill of lading hung on the shed wall with a brass nail through its corner. Eden stood under the crane at the first bell with his hands in his coat and read its three lines twice, because a clerk who pinned a bill to a wall copied the destination and the date. The third line was left for somebody who knew which line to read., and the third line held a name that was not a house and a number that was not a crate count. He kept the name and the number in his head because a thing written on a wall was a thing a person could look at without asking a clerk to open a file, and he had spent the whole term learning which lines a clerk had been told not to copy.
+The porter's name was Hobb.
 
-A porter came off the gangway with a sack of rope on his. shoulder and Eden asked him whether he had seen a man with a. long case at the first bell, and the porter said he had seen. a man with a case who had paid him for a name and. had gone up the outside stair of the store, and Eden asked whether. the man had come back down with anything under his coat, and the. porter said he had come down with his case on his back and. one hand held against his coat, which was how a man carried a. flat thing without letting it swing, and Eden gave him a coin from. the Duke's letter money because a porter who had been paid once in. coin would be paid again by someone else and a second payment was. a thing a porter remembered more clearly than the first, and the porter. put the coin in his boot and said the man had gone toward. the veinline station and had taken the morning train north, which was how. a route got from a wharf to a city without anybody writing down. that a man with a case had been seen leaving the district, and. Eden kept north in his head beside the morning train and the flat. thing under the coat and the number on the third line of the. bill, and he stopped there because a man who took a ledger north. was a man who had somewhere to deliver it and a thing delivered. was a thing that would be read by somebody whose name might be. on the same bill, and he was not going to join those two. facts until he had read the bill twice.
+Eden learned it the week after the safe was opened, when he went back down to the quay with his coat buttoned and his hands in his pockets. The sun was hot again, and the stones were warm underfoot. Hobb was sitting on the same upturned crate, in the same patch of shade, with the same pipe. He did not look surprised to see Eden. He only moved over on the crate, to make room, and offered him the tin mug.
 
-Felix came across the wharf with his bow case on his back and. a card in his hand and said his Trail had heard the barge's. path in the water from the rope mark to the main channel and. that it still carried the sound of something rolling under the sixth crate,. which was a thing a person could hear in the water for a. day after a barge had passed because a false bottom left a sound. in a path the way a boot left a mark in wet stone,. and Eden asked whether the sound had gone north or south, and Felix. shut his eyes for four breaths with one hand on the crane chain. and said north, and he wrote an arrow on his card and crossed. out the word guess because he had not guessed, and he put the. card away because a direction written on a card in a wharf district. was a direction that would be useful when the barge came back and. useful again when somebody asked which road the stones had taken, and he. said a sound that rolled in a barge path was a sound a. clerk could not hear because a clerk stood on a wharf and not. in the water, which was how a Trail held a thing that the. forms of a city would never be given.
+"It is tea," said Hobb. "Not much. It is cold."
 
-Lysette came down the shed steps with her book under her arm and. her red band straight and stopped at the bill pinned to the wall,. and she read the three lines and said the third line had been. added in a different ink from the first two and that the name. on it was a clerk's name from the Iron Faction office, which was. the same hand that had written the second ink line under the donations. in Ysolde's two ledgers, and Eden said a hand that changed a number. on a ledger and wrote a name on a bill was a hand. that had been paid by one house to do the work of another,. and she wrote the hour in her book and wrote the words same. hand under it and underlined both once, and she said her mother's task. force had asked for the barge's bills and that the form had a. box for the destination and no box for the third line, and Eden. said a box left off a form was a box the person who. wrote the form had already decided not to fill, and she said that. was why she had copied the third line into her book instead of. onto the form, which was how a Committee officer kept a fact that. the form did not have room for, and she shut the book and. went up the shed steps with her red band straight because a clerk. with a board was coming out of the office and a clerk with. a board read what was written on a wall and nothing else.
+Eden took the mug and drank. He had not expected Hobb to be kind, and he noted it, because it was a fact he had not counted before. It was bitter and cold, and it tasted of tin.
 
-The clerk came out with his board under his arm and stopped at. the bill and wrote the destination and the date on a slip, and. he did not write the third line because a bill pinned to a. shed wall was a thing a clerk copied only where the form told. him to copy it, and he went back into the office with the. slip and the board, and Eden watched him go and counted the steps. from the shed to the office and got six, and he put six. in his head beside the twelve crates and the sixth crate and the. number on the third line of the bill, and he stopped adding because. a row added too early was a row that made a thing look. finished and the barge had not yet reached the city where the parade. would pass, and he went along the wharf with his hands in his. coat and his shoulders low and his scarf under his collar and the. square of paper with the third line copied on it in his pocket,. and a grey-coated man who had been standing at the end of the. shed walked off toward the street when Eden turned, which was how a. person learned that a wharf with three porters and a clerk and a. bill on a wall had a fourth person in it who was not. there to unload anything, and he did not follow the man because a. person who followed a man in a grey coat through a dock street. was a person who would be looked at through a case, and he. had already seen what a case could do from a roof.
+"Lanternhouse is in a state," said Hobb, watching the river. "The clerks have been running up and down the stairs since dawn. The manager has not slept. They have had Seal men in the office all week, and now they have their own men, too." He spat neatly into the gutter. "Guards in grey coats with black bands on their arms. They stop the carts at the bridge, and they look under the tarps, and they ask the dockers if they have seen a boy."
 
-Okoru stood at the gate from the land side, the stick resting across his knees and one arm held inside his coat and he had watched the grey-coated man. walk off without turning his head, and he said a house that paid. a clerk to change a number and a porter to give a name. was a house that had learned which one of its people could be. bought twice, and Eden asked which house that was, and Okoru said a. house with a badge on a sleeve and a key in its pocket. and a mark stamped into its brass, which was an answer that named. the thing without giving the clerk a word he could put on a. form, and he tapped the gate stone twice with his stick and went. up the street, which was how a master gave the shape of a. house and left the boy with the bill in his pocket to decide. when he would say the name out loud, and Eden stayed at the. gate with the number six in his head and the square of paper. in his coat and the word north from the porter and the word. north from Felix's Trail, and two norths from two places were a fact. with a second fact standing beside it and he could use it now,. but he did not spend it yet because a fact spent in a. school corridor was a fact that would come back as a form and. a fact kept until the street with banners was a fact that could. be spent once in the right place, and the right place was three. days upriver by barge and two by train and twenty-one days from the. first of June.
+"A boy?"
 
-Vesk came out of the shadow under the gate at the fifth bell. and said the ledger taken from the safe would be read by somebody. who had paid for it and that the person who had paid for. it would be the person whose name was on the third line of. the bill, because a man who changed a number on a ledger and. wrote a name on a carriage bill was a man who had taken. the money from one pocket and put it in another, and he said. the Iron Faction and the Compact and the Crowns houses were three pockets. in the same coat and the Hush was the hand inside it, which. was a sentence with a shape Eden kept because it said what Ysolde's. two ledgers had shown without using the word donation or the word bribe. or any word a clerk could write on a form, and he asked. Vesk whether the money had come from across the sea, and Vesk said. a pocket in a coat could be filled from anywhere and that a. house with a badge and a key would take a coin from a. foreign hand and call it a subscription, and he went back into the. shadow before Eden could ask which foreign hand, which was how a Pillar. gave the shape of an answer and left the boy to find the. name on a ledger in a city three days upriver, and Eden put. the word foreign in his head beside the word north and the number. six and the name of the clerk from the Iron Faction office, and. he stopped there because a row of four things was a row a. person could carry into a room with a table where other people would. have to agree with what they saw, and he had not found the. room yet.
+"A boy in a grey scarf." Hobb did not look at Eden's neck. "They have been asking all week. They say he was in the showroom, and in the lower ring, and at the gas works. They say he has a bad face and a long memory." He chuckled, dryly. "They do not know what he looks like. They only know what he did."
 
-At the evening bell the bill was still pinned to the shed wall. with the brass nail through its corner and the third line showing in. the different ink under the date, and a new slip had been added. beside it that said the barge had been delayed at the first lock. and would not reach the city before the end of the week, and. Eden stood under the crane with his hands in his coat and his. shoulders low and read the slip four times because a delay at a. lock was a delay a barge could choose and a barge that chose. a delay was a barge whose cargo was expected at a particular hour,. and he put the hour in his head beside the twenty-one days and. the number twelve and the space under the sixth crate, and he went. up the street toward the school with the square of paper in his. pocket and the stub of a pencil and the card with one more. on it, and the plain change in the day was small and he. kept it whole: a safe had been opened without a key by a. man who took a ledger north, a bill on a shed wall had. a third line in a different ink with a clerk's name and a. number on it, and a barge delayed at a lock was expected in. the city at an hour somebody had chosen, and all of those things. sat in a square of paper in a boy's coat with no form. anywhere in the district that had a box for the word north or. the word foreign or the word hour, and that was how a route. got learned by a person who was not supposed to know it, by. reading the lines that a clerk had been told not to copy.
+Eden took the scarf off.
+
+He did it slowly, and folded it, and put it inside his coat, against the sample stone. Hobb watched him do it, with his bright blue eyes narrowed, and said nothing.
+
+"That will help," said Hobb, after a while.
+
+"Yes," said Eden.
+
+Hobb puffed on his pipe for a time, looking at the river.
+
+"The manager of that office gave a man a crown last week," he said, "to carry a box across the bridge. The man came back with his face white, and he would not say what was in the box, only that it was heavy and it did not like the light." Hobb took the pipe out of his mouth. "I do not drink with men who carry boxes like that, son. But I will tell you what I told the clerks. Kell is always very kind to the people who keep his secrets."
+
+* * *
+
+The bin was behind the Lanternhouse office, in a narrow alley that smelled of paper and damp.
+
+It was a large iron drum with a lid. Hobb emptied it once a week, into a cart, and the cart went to the furnace at the gas works. He did not usually look in it. He told Eden so, very firmly, in the alley, with his arms folded.
+
+"Waste is waste," said Hobb. "A man who looks at waste finds things he does not want to know. Like a bill from a drunk, or a letter from his wife." He looked at the drum. "But the clerks threw out a lot of paper that night. They were in a hurry. The man who came to take it away was drunk, and he left it at the bottom of the drum. Then it rained."
+
+Eden lifted the lid.
+
+The drum was half full of sodden grey paper. Most of it was ruined. The ink had run into long blue streaks, and the pages had stuck together in clumps, like wet bread.
+
+He reached in, and took out the first sheet that would come free.
+
+It was a bill of lading. It was printed on thin buff paper, with the Lanternhouse lantern in the top corner, and a list of cargo in neat black type. Each line had a number, a weight, and a destination.
+
+Eden read it twice.
+
+*Cart nine. Four wheels. Brass plates. Driver: a man named on the sheet. Departed the warehouse on the old quay, the 22nd, at eleven at night. Route: bridge, gas works, the lower city. Destination: the lamp store.*
+
+He read the route again.
+
+Then he looked at the words *gas works*, and at the small pencil mark beside them, very faint, where somebody had drawn a line from the gas works to a square on the map.
+
+It was not the lamp store. It was the old tram depot, where Eden had sat with a blanket on his shoulders, watching the quay.
+
+"Hobb," said Eden, very quietly.
+
+"I did not see anything," said the porter from the mouth of the alley. "I was looking at the cat."
+
+* * *
+
+The next sheet was torn.
+
+It was the bottom half of a page from a ledger, a long narrow book with green cloth on its spine. The top half had gone, in the rain, or in a fire, or in somebody's hand. Only the bottom was left, and its ink had run in one long blue wave down the middle.
+
+But the lines below the wave were clear.
+
+Eden held the page up to the light from the alley mouth, and read.
+
+*Volkhovar. Account three. Contribution, forty thousand, received on the ninth. For the north wall.*
+
+Beneath it, in a different hand, somebody had written a figure, and then drawn a line through it, and then written it again, a little larger.
+
+*Volkhovar. Account three. Second payment, received on the twenty-first. Duplicate, see page twelve.*
+
+Eden lowered the page.
+
+Volkhovar.
+
+He had heard the name once before. He could not remember where. It had been in the library, on a list of foreign houses that had sent letters to the Seal in the winter. The list had been long, and dull, and he had not paid it much attention.
+
+He turned the page over.
+
+On the back, in the same round, leaning hand, somebody had written a single line in pencil. It was very faint, and it had been smudged by a wet thumb.
+
+*Pay Volkhovar's men first. The Seal can wait.*
+
+Eden folded the page very carefully, and put it inside his coat, next to the sample stone and the scarf he had just taken off.
+
+* * *
+
+Lysette was waiting for him in the library, at the far end of the long oak table.
+
+She had the lamp lit. She had her list open, and a clean sheet of paper beside it, and a black pen in her hand. She looked up when he came in, and her grey eyes went to the place on his neck where the scarf had been.
+
+She did not say anything about it.
+
+"Show me," she said.
+
+He took out the bill of lading, and laid it flat on the table, and then the torn page from the ledger.
+
+Lysette read them both without speaking. Her pen moved, very fast, writing each line as she read it. When she came to the words *Volkhovar*, the pen stopped for a moment. Then it went on.
+
+When she came to the pencil line on the back of the ledger page, she turned it over, and read the words twice, and then she looked up.
+
+"Pay Volkhovar's men first," she said quietly. "The Seal can wait."
+
+"Yes."
+
+"That is not a clerk's handwriting, Wren. It is a man's, who is used to being obeyed." She turned the page round, so that the faint pencil faced him. "And it is the same hand as the round one that wrote *One more* on the card in Tobin's pocket. Only it is not rounded. Somebody has tried to disguise it, and has forgotten to lean the letters."
+
+Eden looked at the words.
+
+They were faint. They were smudged. But at the end of each word, the last letter was pulled slightly to the left, as if the pen had been in a hurry to leave the page.
+
+"Kell," he said.
+
+"Kell's secretary," said Lysette. "Or somebody who has learned to write like him." She laid the page down. "Either way, the money is not his. It is Volkhovar's. And Kell has been handing it out to the Iron Faction and the peace fund and the Seal's own relief office, under three different names, so that nobody will ever add up the sums."
+
+"Hald took the ledger."
+
+"Hald took the box," said Lysette. "The ledger was in the drum. Somebody threw it away, because they did not need the page. Somebody who was in a hurry, and did not expect anybody to read a waste bin." She looked at the torn page, and her mouth tightened. "Or somebody who wanted us to read it, and did not want to be the one who handed it over."
+
+Eden did not answer.
+
+He thought about the porter's pipe, and the drunk man in the alley, and the rain that had fallen on the bin that night. He thought about the lock on the safe, still shut in the morning, with the key in the desk drawer.
+
+He thought about a man on a roof, who did not shoot the wrong target, and who was paid by the one who had just stopped paying.
+
+"It was not a thief," said Eden. "It was a delivery."
+
+Lysette looked up sharply.
+
+"A delivery," she repeated.
+
+"Hald opened the safe," said Eden, "and took the papers out. And then he left them in the bin, where the porter would find them, and the Seal would not look." He put his finger on the torn page. "Somebody wanted us to find Volkhovar's name. Not the Seal. Us."
+
+"Why?"
+
+"Because we will not give it to the Seal," said Eden. "And they know that."
+
+* * *
+
+On Wednesday evening, the Seal posted a notice on the board in the school hall.
+
+It was printed on thick white paper, with the black crest in the corner. It said that a reward of one hundred crowns was offered for information leading to the arrest of the thief who had broken into the Lanternhouse office by the gas works. It said that the thief was believed to be a student of the school. It said that any student with knowledge of the matter should report it at once to the Seal lodge on the north road.
+
+It was signed by Garrow.
+
+Under the signature, in smaller print, there was a single line.
+
+*The Vigil will be held responsible.*
+
+Eden read the notice twice. He did not touch it.
+
+Behind him, in the hall, students were pushing and shouting, as they always did when there was a notice. Somebody laughed. Somebody else said loudly that a hundred crowns was more than his father earned in a year.
+
+Felix came up beside him, with his hands in his pockets and his silver eyes very grave.
+
+"They are paying the school to hunt you," he said quietly.
+
+"Yes."
+
+"Well, that is terrible." Felix looked at the notice for a while. "Half the boys in this hall would sell their mothers for a hundred crowns."
+
+"Most of them would not."
+
+"No," said Felix, after a pause. "But the half that would are the ones who sit at the back of the room, and never say anything, and know where everybody is." He turned away, toward the stairs. "Be careful, Eden. The walls have ears in this school, and they have been well paid."
+
+Eden stayed by the board for some time.
+
+He copied the notice word for word into his notebook, with the date and the hour. Then he wrote the name at the bottom of the page, and drew a line under it, the way Lysette would have done.
+
+*Volkhovar. Pay Volkhovar's men first.*
+
+Then he went up to the library, where a lamp was still burning at the far end of the long table, and where Lysette was waiting for him, with her pen in her hand and the torn page under her palm.

@@ -1,25 +1,183 @@
-# Chapter 47: The Loan
+# Chapter 47: Thessa
 
-The corridor to the barracks had to hold for four minutes. Eden stood at its north end with the fire behind him and the. dark ahead. He could not stand at both ends. Felix could stand at one of them and Eden could stand at the. other, but Felix had never held a shield in a fight and the. corridor had Husks in it. The plan had to be said before it was used. Eden said it in one breath. "I take the front. You take the back. If I call, you answer." Felix asked what he would call. Eden said he would tap three times. Felix looked at the shield in Eden's hand and put out his own.
+The first Husk did not reach them.
 
-**[Thessa]** was round and iron-faced with a worn strap and a small ring. on its front. It was lighter than it looked. Eden had carried it since the dream but had not used it in. a fight. He held it out and tapped the ring once with one finger. Nothing happened. He tapped it twice. Still nothing. He tapped it a third time and a low voice came out of. the metal and said one word. "Perrin." Felix stopped moving. His mouth opened and shut. "That is my middle name," he said. Eden did not say who had told the shield that name. He did not know. He put the strap into Felix's hand and let go. The shield stayed where Felix held it and did not pull back toward. its owner. A round shield had been lent and the loan had been answered.
+Eden saw it stop, a yard from the stable door, with one long grey arm raised over Clara's back. Its head turned toward him. Then it turned away, toward the north lane, as if something had called it. It went back into the smoke, slow and stiff, and did not come out again.
 
-Felix turned it over. Inside the strap, in the leather where a hand would not usually look,. there was a small feather stamped with three cuts in it. He put his thumb on the cuts and held it there for four. breaths. "Something said my name back," he said. Eden said nothing because a name said by a piece of metal was. a fact with no second fact beside it and he did not want. to spend it yet. He kept the feather in the same row as the feather in his. gauntlet and the feather on the handkerchief Lysette had washed, and he did. not join the three into a shape until the third one had arrived. on its own, which it had, in Felix's hand, in a dark corridor,. while Husks came down it in a line.
+Clara did not look up. She had both arms round the conscript's shoulders, and her face was pressed against his hair. Blood ran down her side, dark and steady, through the torn coat.
 
-The first Husk came at Eden from the south with its grey arms. out. He put one hand on the wall shadow at the corner and tapped. twice. A black opening appeared where the wall met the floor and the Husk. went into it up to its chest. Eden shut the opening on the rest and the grey body came apart. into grey dust that fell on the stone without a sound. The second Husk came over the first and he tapped the same corner. again and took it too. Two openings. Two Husks. Four breaths. The corridor floor kept its grey dust and the dark at its end. kept its line, and Eden stood between the two with his hands tucked. into his coat and his shoulders low, which was how a quiet student. stood in a burning camp without being looked at twice. He did not look back at Felix. A person who looked back in a corridor with a shield in someone. else's hand would have made the other person wonder where the real shield. was.
+"Eden," she said. Her voice was thin. "I cannot stand up. Can you help him up?"
 
-Felix stood at the south end with Thessa on his arm and his. bow in its case across his back. A Husk came at him out of a side door and he put. the round shield into its chest and pushed. The shield took the blow and rang once. He had expected the arm to go numb. It did not. The shield took the weight and gave it back into the floor under. his boots, and he pushed again and the Husk went down against the. door frame. He put an arrow into the next one because one arrow was the. rule and the rule had kept him alive through a winter, and the. next one went down with the arrow in its grey throat and did. not get up. The shield came back to his arm after the blow, which was a. thing a shield should not do, and he looked at it for two. breaths and then at Eden down the corridor. Eden had not turned round. Felix put his thumb on the feather inside the strap and kept it. there.
+He knelt beside her and took the boy's good arm. The conscript was shaking. His red ears had gone white.
 
-A false wall in the corridor on the east side had a seam. that ran from floor to ceiling with no handle and no hinge. Nothing had come through it all winter. A black shape stepped out of the seam at the bottom where the. shadow of the wall lay on the stone, and the shape had four. legs and a long tail and no sound at all, and it walked. past Felix's boots and stopped at the door of the barracks and looked. back at him. It was Felix's panther, the one that lived in the quiet places his. Trail could hear, and it had come out of a false wall's shadow. to show the exit. Felix knew the shape and did not say its name because a thing. said in a burning camp was a thing that other people would look. for afterwards. He put one hand on the door and pushed it open. The barracks room beyond had three rows of empty beds and a window. facing south. The panther went into the room and sat under a bed and waited.
+"It is all right," Eden said. "We are going to the barracks."
 
-"Now," Eden said from the north end. His voice carried because the corridor had no sound in it except the. fire. "Three taps and your name." Felix tapped the ring three times with his. finger. The low voice came out of the metal again and said "Perrin" again,. and this time Felix answered it because the rule had been said before. the move and the move had been made. "Here," he said. The shield stayed on his arm. The corridor between them had no one left in it. The grey dust lay in two small drifts where the two Husks had. come apart, and the two dark figures in black plate stood at the. far end with their faces turned toward the sound of the voice and. made no move to follow it. The loan had worked and the voice had answered and nobody had been. in two places at once, which was the whole of the plan and. the reason it had been said out loud before it started.
+"The barracks are on fire," whispered the boy.
 
-Clara had stayed at the step when the others moved into the corridor. Rowan was beside her with his spear in the stone and his shield. low, and a Husk had come over the low wall at the west. end and gone straight for him because the boy with the spear was. the loudest thing in the yard. Clara put the green line across the space between them and took the. blow on her own arm. The Husk's claw went through her sleeve and into the flesh above her. elbow and the edges of the cut turned grey where the Husk blood. touched them. Rowan put his spear point into the thing's throat and pushed it back. over the wall. It fell on the other side and did not get up. Clara looked at her arm. The grey stayed at the edges of the wound and did not move. inward. She put the brass cap of her staff against the cut and the. green line went in and closed it from the sides, and her face. went tight for four breaths and then let go. She sat down on the step because her legs had stopped taking orders. and she had spent the green line faster than it came back.
+"Yes."
 
-Rowan knelt beside her and put one hand on the floor so that. she could use his arm if she needed it. He did not tell her to stand up. He held the spear ready with the other hand and watched the wall. where the next Husk would come from, and he said one short sentence. about the wall and then stopped talking, which was a thing he had. learned in the last two weeks by losing arguments to her. Clara put her arm across her knees and kept the grey edge in. the corner of her eye. She had closed the wound and the cost had been paid, and she. knew the exact number it had cost because she had been keeping the. number all winter, and the number was higher than the one she had. told Okoru. She did not say the number out loud because a number said out. loud became a thing other people had to carry, and Rowan had enough. to carry with the cold still in his hands from the gold he. had spent at the step.
+"Then we are going the wrong way."
 
-Eden came back down the corridor when the door of the barracks was. open and the panther was gone under a bed. Felix was holding Thessa with both hands and looking at the feather inside. the strap. "Don't tell me," he said before Eden could speak. "Just tell me what to do." Eden told him to keep the shield. and walk behind the students and to tap the ring only if a. Husk came within two steps. Felix repeated the three orders in the same words, which was how he. kept a thing he did not understand, by saying it back exactly. He put Thessa's strap over his forearm and took his bow case off. his shoulder and held it in his left hand, and the shield stayed. on his arm without pulling, and the two of them stood in the. corridor for four breaths with the grey dust on the floor between them. and the voice of the shield still in the metal and not spoken. again.
+Eden lifted him to his feet. "Yes," he said. "We are."
 
-Lysette came through from the yard with her book under her arm and. her gun low, and she stopped at the two drifts of grey dust. and looked from one to the other and then at Felix's shield. She wrote an hour and the word loan in her book and underlined. the word twice. She asked Felix whether the shield had answered him. Felix said yes. She asked what it had said. Felix said it had said his name. She wrote the word name under the word loan and shut the book. because a thing that said a person's middle name out of a piece. of metal was a thing that belonged in the same column as the. king's second envelope and the feather in the gauntlet and the boots that. had gone missing from the store, and none of those had a box. in any form she had ever filed, and she had learned to keep. the unboxed things together where she could see them. She did not ask Eden where the shield had come from. He had not told her and she had not asked, and the silence. between them had become a thing with its own shape that both of. them walked around without naming.
+Behind them the north lane was still smoking. The wagon stood where it had stopped, its wheels bent under it, and the stones round it were black and cracked. Somewhere in the smoke, a horse screamed once, and then was quiet. Eden did not look for it. He had only the boy's weight on his arm, and the stable door ahead.
 
-The four minutes ended with the last students in the barracks and the. door shut and the corridor empty of everything but grey dust. Eden stood at the north end with his hands in his pockets. The fire in the yard went on burning behind him and the gate. under the cook store sent its grey light up through the crack in. slow lines, and the dark figures held the lane so that nothing came. up it while the door was being shut. He kept the count in his head. One shield lent. One voice heard. One feather seen. One wound closed with grey at its edges. Four facts in four minutes and none of them added up, and he. had stopped trying to add them up an hour before because a sum. made a thing look finished and none of these things were finished. Felix came up beside him with the shield still on his arm and. said "Something said my name back" a second time, and Eden said "Yes". because it was true and short, and the two of them stood with. their shoulders touching and the corridor holding between them and the door, and. the panther waited under a bed in the barracks room with its tail. over its paws and no sound at all.
+* * *
+
+The corridor to the barracks ran between the old stores and the east wall. It was a narrow stone passage, not much wider than a man's shoulders, and at its far end the barracks door stood open. Through it came the sound of men shouting, and the crack of muskets, and the high thin wail of someone calling a name over and over.
+
+Cadets were trapped inside. Eden could hear them.
+
+At the barracks door, a cadet with a bloody cloth round his head took the conscript from Eden's arm. He looked at Eden's face through the smoke, and his eyes went wide.
+
+"Wren?" he asked. "Is it really you?"
+
+"Yes."
+
+"We thought you were on the wrong side of the fire."
+
+"I was," said Eden, and turned back to the corridor.
+
+The corridor was not empty. Grey shapes were coming along it from the north, slow and steady, with their arms out. Behind them, the Ashen men moved in the smoke with their blades ready. The passage was choked with them.
+
+Felix was standing in the middle of the corridor.
+
+He had come from the south, along the wall, and he had stopped there because the fire had cut every other path. His face was streaked with soot, and his silver eyes were fierce and bright. He had a long cut over one eyebrow. He had nothing in his hands but his cap and a dented iron shield.
+
+Eden had not seen the shield before. It was round and dark grey, the colour of old iron. Across its face ran a thin line of gold thread, mended with great care.
+
+It was **[Thessa]**. Eden knew it at once. He had held it in the grey hall, in the dream, and the Landlord had said it would be needed on the bad days.
+
+It had been in the camp armory since before the Wall. Okoru had said so. Eden had gone looking for it that morning, in the hour before the fire, and he had not told anyone why.
+
+"Eden!" Felix's voice cracked with relief. "Thank the stove! I cannot hold this corridor, not for long. There are too many, and they keep getting up."
+
+Eden crossed the stones and took the boy's shoulder, and put the conscript into the arms of the nearest cadet, who had come running out of the barracks door. Then he turned back to Felix and held out his hand.
+
+"Take it," said Eden.
+
+Felix looked at the shield in his own hands. Then he looked at Eden.
+
+"Is it yours?"
+
+"No."
+
+"Then why are you giving it to me?"
+
+"Because I have to go back to the stable," said Eden. "And you can hold a door."
+
+Felix swallowed. He glanced down the corridor, at the grey shapes coming closer, and his face went hard.
+
+"Right," he said. "Right. Go. I will hold it."
+
+"Eden." Felix did not turn round. His voice was steady now. "Come back for your shield, when this is over."
+
+"It is yours now."
+
+"Then I will give it back," said Felix, "when you have a shield that you like better."
+
+Eden went. He did not look back down the corridor. Felix's shield struck again, and again, each blow ringing off the stone walls like a bell, and each time the grey shapes were pushed back a step, and then another.
+
+Eden did not look back. Far off, past the burning lane, a voice rose above the roar of the fire. It was Lysette's voice, counting the children on the step, one by one. Then it stopped, and she called out the total, and the number carried over the smoke like a bell. "Forty."
+
+Okoru's voice answered from the north side. It was only one word, and Eden could not hear it. He heard the shield ring against a grey skull behind him, and then another, and he kept running.
+
+* * *
+
+The shield went into Felix's hands as if it had been waiting for him.
+
+Eden saw the change at once. Felix's shoulders dropped, and his stance widened, and his silver eyes went steady. The grey iron went warm, and the gold thread across its face glowed faintly, like a line of sunlight on water.
+
+The first Husk reached the corridor mouth and swung at him.
+
+Felix did not step back. He lifted the shield, and the blow struck the face of it with a flat, heavy ring. The shield did not give. The Husk's arm bent back on itself, and the grey body staggered, and the shield swung round on its own, very quickly, and struck the thing square on the head.
+
+The Husk went down.
+
+The shield came back to Felix's arm. It did not fall from his grip, or tumble through the air. It slid home along his forearm, the way a glove settles on a hand, and the grip fitted itself to his palm.
+
+Felix stared at it.
+
+"Oh," he said, very quietly. "Oh, that is strange."
+
+Then he looked at the rim, and frowned. There was a sound from inside the iron, a dull, hollow knock, like a fist on a barrel from the inside.
+
+Knock. Knock. Knock.
+
+Felix stood very still.
+
+Then he knocked back, three times, with the edge of his blade on the iron rim. The sound rang out along the corridor, clear and bright.
+
+On the grip, half worn away, someone had cut a name in small, old letters. Felix had not noticed it before. He tilted the shield to the light, and read it aloud, in a careful, uncertain voice.
+
+"Perrin."
+
+The shield went hot in his hand.
+
+Inside the iron, a voice said, clear as a bell in a cold room, "Felix."
+
+Felix nearly dropped it.
+
+"Something said my name back," he whispered. He turned the shield over, very slowly, to look at the inside of the rim. And there, pressed small into the iron, was a silver mark. It was the shape of a feather, a single curving quill with a fine line through its heart.
+
+Eden had seen that mark before. It was pressed into the inside of his own glove, under the stitched silver thread, where no one else would ever look.
+
+Felix looked up from the mark, and then across the corridor, through the smoke, at Eden's face.
+
+He did not say anything. He only held the shield a little tighter, and set his feet, and turned back to face the grey tide.
+
+"Go," he said. "Now. I have the door."
+
+* * *
+
+The stable was a wreck.
+
+Its roof had fallen in at one corner, and the beams were burning in long red lines across the straw. The horses had gone. The smoke was so thick that Eden could barely see his own boots. It rolled over the stable roof in slow grey waves.
+
+He found Clara by the wall, where she had dragged herself, and Rowan knelt beside her.
+
+Rowan had a plain wooden baton in one hand and no gold on it at all. He had not used the gold since the north lane. He had been shaking, Eden could tell, from the moment he saw her lying there. But he was not letting go. He had one knee in the straw and his body between Clara and the smoke, and every time a grey shape came out of the haze, he swung the baton at it, hard and clumsy, and shouted at it to go away.
+
+The shapes did not go away. But they did not come closer, either.
+
+"Eden!" Rowan's face was wet with sweat. "She stopped the Husk with her own side! She put herself in front of him and it caught her here!" He pointed at the blood-dark wound beneath Clara's ribs.
+
+Eden looked at it.
+
+The edges of the cut were grey. Not all of them. Only a thin rim along each lip, the colour of old ash, spreading outward in a slow, creeping line. The grey had got into the blood. Eden could see it, moving under the skin.
+
+"It is Husk blood," said Clara, in a whisper. She was smiling up at him, and her lips were white. "I can close it. I always can. But it takes everything out of me. I did it once before, and I could not stand for a whole day."
+
+"Then do not do it," said Rowan fiercely.
+
+"If I do not, the grey gets into the rest of me," said Clara. "Rowan, please. Hold the baton."
+
+She lifted her right hand, shaking. The gold did not come. Instead, a pale green light rose from her palm, soft and steady, the colour of spring grass. It spread across the wound. The grey edges shivered, and began to pull back, slowly, like a tide going out.
+
+Clara gasped. Her eyes rolled, and she went limp in Rowan's arms, and the green light stayed where it was, holding the wound closed while the grey drained away.
+
+"Clara!" Rowan's voice broke. "Clara, stay with me!"
+
+The green light faded slowly from Clara's side. The wound was closed. There was only a thin pale scar, and the ash-grey edges had gone. She did not open her eyes.
+
+Eden knelt beside them and put his hand on her forehead. It was cold and damp with sweat. She was breathing, but only just.
+
+"She is alive," said Eden.
+
+"I know she is!" Rowan shouted, into the smoke. "I can hear her! I am holding her! Do not tell me she is not!"
+
+He swung the baton at a grey shape that had come too close. It struck the shape on the shoulder, and the shape fell back into the smoke, and did not come again.
+
+"Did you see her hands?" Rowan asked, quite suddenly, without looking up. "They were green. Green, Eden. I have never seen anything like it."
+
+"Yes," said Eden.
+
+"She never told me." His voice went small. "She never tells me anything that matters."
+
+Rowan knelt there, holding Clara in his arms, with his face wet and fierce, and did not move. He said her name again, very low, as if it were a rope he was tying off. He did not look at Eden. He only held her, and kept the baton up, and watched the smoke.
+
+Eden stood up.
+
+Eden breathed in the bitter smoke, and felt the heat on his face, and turned back to the stable door. Behind him, through the haze at the corridor mouth, he heard a single bell ring, very faint and clear, from somewhere under the burning roof.
+
+It was the sound of Felix knocking three times on a shield, and the shield answering him back.

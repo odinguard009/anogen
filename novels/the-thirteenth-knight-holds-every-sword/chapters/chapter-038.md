@@ -1,21 +1,141 @@
-# Chapter 38: A night fire
+# Chapter 38: The Fire in the Yard
 
-A week began with Eden looking away first in every conversation that. had Lysette in it, and he did not do it on purpose,. or he did it as a person closes a door without. deciding to because the room behind it had become cold, and on. Monday he looked at the muster board while she spoke, and on. Tuesday he checked his bootlace, and on Wednesday he counted the birds. on the parapet and got four and then five because one had. moved, and Felix noticed on Thursday and wrote joke thirty-six on a. card and put it in the mess tin where Seraphine would find. it if she came back from the east stretch, and she was. not back until Friday, and by then the joke number had moved. on and the card in the tin was an old one, which. was how jokes survived on a Wall, by arriving after the moment. they were about and still being true.
+On Saturdays the Wall lit a fire in the yard.
 
-The fire was built in the stone ring behind the huts with. a mana stone at the bottom and three flat rocks around it,. and the students sat on crates in a half circle with their. boots toward the heat and their collars up against the cold coming. from the south, and Rowan put another stone on and the fire. went from orange to blue and then back to orange, and Clara. said that meant the stone was old and Rowan said it meant. he knew how to build a fire, and Felix wrote joke thirty-four. on a card and put it between the cracks of his crate. because if Seraphine was not there to claim a joke then the. crate could have it, and nobody argued with that because a crate. that held a joke was a crate nobody wanted to sit on. and there were plenty of other crates.
+It was an old iron pit, black with soot, set in the middle of the cobbles. The cook brought a sack of dry wood up from the store, and a pot of hot cider, and a box of cups that did not match. For one night, the soldiers did not have to stand the rail. They could sit on the bench and warm their hands and talk.
 
-The group had been quiet since the garrison yard where a veteran. said the name of the Thirteenth Vigil in front of Lysette and. then walked away, and she had not written the sentence down and. had not spoken about it for two days, and the fire was. the first place with enough light for a person to say something. without a form being involved, and Rowan talked about the Lantern Ball. and the wire he still needed, and Clara told him the wire. was in the supply hut and he could get it in the. morning, and he said the morning was a long way off, and. she said the night was even longer and he should go to. sleep, and he went quiet which was what she had meant, and. Felix counted four exchanges and wrote the number on the back of. the joke card because four was a number that meant a conversation. had happened and he wanted to remember that conversations had happened even. when the subject of them was ordinary.
+Okoru allowed it once a week. He said a fire was worth more than a drill, because a tired man who had been warm was a man who came back.
 
-Lysette Hollen sat on the other side of the fire with her. hands around a tin cup and her white hair caught by the. light on one side, and she looked at the fire for a. while and then at Eden, and she said, "My brother laughed at. the dinner table." She said it without a lead-in and without asking. whether anyone wanted to hear it, because a story told around a. fire did not need permission and because she had been holding it. for two days and the hold had begun to hurt, and Rowan. stopped talking about wire and Clara touched his sleeve with two fingers. and he stopped moving too, and Felix put his card away because. a card in the hand during a story was a card that. would be read instead of the face, and Eden looked at his. own cup and kept his face still because a person who felt. little did not have to pretend not to feel, and the camera. stayed outside him and saw his thumb move once on the tin. and then stop.
+Eden sat on the end of the long bench, with his back to the wall and his hands round a cup. Lysette's grey scarf was round his neck. He had not taken it off since the stair.
 
-"He used to laugh until my mother told him to be quiet,". Lysette said. "Then he would laugh with his mouth shut, which was worse." She. turned the cup in her hands and did not drink. "He went to court and came home colder each year. The last year he could not dance. My mother wrote that House Hollen would pretend it was not." She. stopped and put the cup on the stone between her boots. "They called it treason. I was thirteen. I believed the word because it was the only one they gave. me.".
+Felix sat beside him, with his boots toward the fire and his cider going cold. Rowan sat on the other side of the pit, telling the cook a long story about the goose. Clara sat next to Rowan, and laughed in the right places, and watched the flames. Mirelle was at the far end of the bench, in shadow. She had a blade across her knees and did not look up.
 
-Rowan said something under his breath that Clara told him not to. say again, and he did not say it again, and Felix wrote. one word on a card and crossed it out because a word. that made a story worse was a word that did not belong. on a card, and Clara put another mana stone on the fire. and the light went blue for four breaths and then back to. orange, and in the orange Lysette's face was the same as it. had been in the grey morning and in the palace corridor and. in the yard where the veteran spat, and the fire did not. change her and the fire did not make her say what she. was not saying, which was the name of the person who had. killed her brother and the question of whether Eden knew it, and. she did not ask either because she had promised herself she would. not ask around a fire where people might answer without thinking, and. a thoughtless answer at a fire was an answer that could not. be taken back, and she had learned that from a house that. pretended a thing had not happened.
+Lysette sat at the corner of the bench, nearest the fire. She had her list in her lap and a cup in her hand. She had not written anything for an hour.
 
-Eden said nothing. He had learned the rule of confirm before he was twelve: no. mark without grey, no grey without a face seen, and the mark. in the file was his and he had put it on a. name he could not remember, and he had spent three nights turning. the sheet over without making the face come back, and he told. himself the same thing he had told himself in the store room,. which was that he always confirmed and that the mark was therefore. right, and the sentence had no warmth in it and did not. prove anything, and he knew it did not prove anything, and he. kept it anyway because a rule was a thing a person could. hold when memory would not stay still, and the file had a. missing last page and that page might have held the face and. might have held something else, and he did not say any of. this because a person who said it at a fire would have. to say why he had not said it at the palace, and. the palace had asked for the second envelope and the envelope had. stayed in the safe, and both silences were his and neither was. a fact he could put on a page for someone else to. read.
+* * *
 
-Felix asked Lysette whether she wanted more tea and she said no,. and Rowan asked if the fire was hot enough and Clara said. it was hot enough for a boy who would not put his. boots nearer, and he moved his boots nearer and grinned, and the. group went on with ordinary sentences because a story around a fire. did not end with a speech and because the thing that needed. to be said was not said by anybody, and Lysette stood up. at last and brushed the stone dust off her coat and took. her cup to the wash barrel, and returning she. stopped behind Eden's crate and said one sentence with her face turned. toward the fire so that nobody else could read it, and the. sentence was for him and for no one else, and the fire. went on burning with its ordinary sound and the south kept its. grey line and the group kept its half circle with a gap. where Lysette had stood, and Eden's thumb was still and the cup. in his hand had gone cold.
+"Tell a story," said Rowan, loud, to the whole yard. "Somebody. Anybody. Felix, you have one about a bell."
 
-"Okoru was not at the fire because a man who had held. a thread around a Husk's wrist was a man who slept when. he could, and Gorrath complained from the coal store in a voice. that came into Eden's head with the low sound of stone on. stone, and he said a fire without a mender was a fire. with no reason to be warm, and Eden said nothing back because. a complaint heard in the head was a complaint that had already. been answered by somebody else, and Gorrath stopped after three sentences and. went quiet, which was the only gift the big man gave without. being asked, and the fire went on with its ordinary sound and. the group went on with its ordinary half circle and the sentence. that had been said behind a crate stayed behind the crate where. it had been spoken and did not travel to the muster board. or the file or the page that was missing from the file,. and Eden kept his thumb still on the cold tin and did. not write anything anywhere, because a promise made by someone else was. a thing a person could carry without owning it, and he had. spent eighteen years learning the difference between carrying and owning, and the. cup in his hand was cold and the fire was out and. the night was not over yet.
+"Do not tell the goose again," said the cook from the pot. "I have heard the goose three times this week."
 
-If I ever find the one who did it," she said, "I. won't kill him. I'll make him tell me why." She walked back to her crate. and sat down and picked up her book and wrote one line. and shut it, and Rowan asked what she had written and she. said nothing, and Felix wrote joke thirty-five on the card and passed. it to Rowan to hold, and Rowan held it like a thing. that might bite, which made Clara laugh once into her cup, and. the fire burned down to a red stone and then to grey,. and nobody put another one on, because a fire that had carried. a story did not need to be kept alive after the story. stopped, and the cold came back into the half circle one step. at a time and Eden felt it in his hands before he. felt it anywhere else, and he counted the steps and stopped at. four because four was the number of notes in the song the. grounds man hummed and the number of seconds between a laugh and. a bell no clapper could ring, and he kept the four with. the other numbers where nothing was added up, and the group went. to their beds with the fire gone out and the sentence still. in the air behind the crates where a person could find it. in the morning if they knew where to look. He went to his bed without another sentence. The crates kept their places in a half circle with the gap where she had been, and the wash barrel kept the cup she had set beside it, and the fire stone went grey in the ring with no one to put a hand on it, and the cold came into the space where the heat had been one step at a time and kept coming until the morning bell, and the south held its line under the dark and the bird on the north parapet called once at nothing and was quiet, and Eden lay with his hands over the blanket and his thumb still and the sentence he had not answered sitting where it had been spoken, which was behind a crate where a person could go back to it in daylight if they wanted to, and he did not go back because some sentences were kept by the person who said them and not by the person who heard them, and he had learned that from Lysette without ever writing it down or saying thank you for the lesson, and the week went on after him with its ordinary names and its ordinary hours and its small count of things nobody added up.
+"The goose is my friend," said Rowan, with dignity, and the cook laughed and filled his cup from the pot.
+
+"I have a bad one about a bell," said Felix. "It is not finished."
+
+"Finish it!"
+
+"It is not finished because I do not know how it ends," said Felix, and the soldiers laughed, and somebody threw a piece of bread at him.
+
+Okoru sat at the very edge of the light. He had a cup in his one hand. He did not drink from it. The cook brought him a second cup, and he took it, and set it down beside the first.
+
+The fire cracked. A spark flew up and went out against the dark.
+
+Lysette put her cup down on the cobbles.
+
+"I had a brother," she said.
+
+It was not loud. It was not a voice for the whole yard. But the yard went quiet at once, the way a room goes quiet when someone has dropped a plate and nobody knows yet if it broke. Rowan stopped in the middle of the goose. Clara turned her head. Felix did not move at all.
+
+Lysette Hollen did not look at any of them. She looked into the fire.
+
+"His name was Corentin Hollen," she said. "He was two years older than me. He was loud. Not like Rowan. He was loud in the way a dog is loud when it is glad to see you. He sang in the kitchen. He sang very badly. Our mother used to put her hands over her ears and laugh at him until she had to sit down."
+
+She stopped. Her hand, on the cobbles beside the cup, closed into a fist and then opened again, slowly, one finger at a time.
+
+"He went to the Wall as a cadet when he was eighteen," said Lysette. "He was good at it. He wrote me long letters about the frost. He said it sparkled like sugar in the morning. He said the men were kind, and that the bread was terrible, and that he had found a dog that followed him everywhere. He sent a painting of himself, and he laughed in the letter about how stiff he looked." She swallowed. "That is the one in my locket. He sent it from here."
+
+"What colour was his coat in the picture?" asked Felix, very softly.
+
+"Blue," said Lysette. "The Wall blue. He hated it. He said it made him look like a dish of cold custard." For a moment, something moved at the corner of her mouth. Then it was gone.
+
+Felix looked across the fire at Eden. He did not say anything. He only looked, and then looked away.
+
+Eden did not move. He looked at the flames.
+
+* * *
+
+"He came home colder each time," said Lysette. Her voice stayed quite steady. "The first winter, he was thin, and he laughed less, but he still sang. The second winter, he stopped singing. He sat by the stove in our kitchen and he kept his coat on indoors, even in the summer. My mother asked him what was wrong. He said the cold had become too quiet."
+
+Okoru turned his cup slowly in his hand.
+
+"In the last spring, the Seal sent for him," said Lysette. "They said he had spoken to the wrong people about a matter on the Wall. They said the word *treason*, very carefully, in a letter with a red seal on it. They did not say what he had done. They never once said what he had done." She looked at her hands. "He was gone a week. Then he came home, and he did not come home the same way. He went to his room and he did not come out again for three days. On the fourth day, the Seal came back and asked us to sign a paper. My mother signed it. I did not."
+
+"What did the paper say?" asked Rowan, very quietly. It was the first time all night that he had spoken without shouting.
+
+"It said my brother had been removed from the Wall roll," said Lysette. "Removed. As if he had never been on it." Her mouth twisted. "He was not dead. Not then. They only took his name away, and his coat, and his letters, and gave my mother a single ribbon to put on the door."
+
+Clara put a hand over her mouth.
+
+Eden watched the fire. A piece of wood split in the pit, and a shower of sparks went up into the dark, and then fell.
+
+He did not say anything.
+
+He did not know what he would say. He had a mark on a file, in the shape of his own hand, and a grey coat on a frost he could not see clearly. He had a card with a line in wet ink, and a sergeant who had turned to grey dust in the yard. He had no words that would fit into the space the fire had left in the air. So he kept his mouth shut, and he kept his hands round his cup, and he kept his eyes on the flames, which was the only thing he could do without lying.
+
+Across the fire, Lysette turned her head and looked at him.
+
+She did not ask. She only looked, steady and grey and patient, in the way she looked at a number that had come out wrong on a page.
+
+Eden looked back at the fire. Somewhere far off, a dog barked once, and then stopped.
+
+* * *
+
+"They say he was a traitor," said Lysette, after a while. She had picked up her cup again, though it must have been cold. "Corentin Hollen, of the Wall roll. A traitor who spoke to the wrong men. The Seal does not need to say more than that. Everybody on the Wall knows the words."
+
+"Some men are named before they are guilty," said Okoru quietly.
+
+It was the first thing he had said in an hour. Lysette turned to look at him, and her face did not change.
+
+"Yes," she said. "I think that is what they did to him."
+
+Rowan stared at her across the fire. "I did not know you had a brother," he said, in a small voice.
+
+"You never asked," said Lysette. "You never ask anybody anything. You only talk."
+
+Rowan opened his mouth, and then shut it again, and looked at his cider.
+
+Felix leaned forward, very slowly, and set his own cup on the cobbles. He did not look at Eden now. He looked at the fire, and at Lysette's hands, and at the old iron pit with its soot and its hot coals.
+
+"Lysette," he said gently. "Thank you for telling us. Next Saturday I will finish the bell story. All of it."
+
+"Please do," said Lysette. "I would like to hear how it ends."
+
+"Good," said Felix. "I will need a month." He grinned for the first time that night, a small, tired grin, and Lysette almost smiled back.
+
+"Do not thank me," said Lysette. "I did not tell you for thanks. I told you so that one of you would know. In case something happened to me on the Wall, and nobody remembered that he had a name."
+
+Rowan wiped his face with the back of his hand, and then pretended he had only been cold.
+
+Mirelle had come down the bench in the shadow without a sound. She set a cup of hot cider on the cobbles, close to Lysette's hand, and went back to her place. No one saw her do it except Eden.
+
+Clara reached across and took Lysette's hand, the one that had been a fist, and held it. Lysette let her. She did not look at her. She only sat very still, with her fingers loose in Clara's, and stared into the coals.
+
+* * *
+
+The fire burned down slowly.
+
+The soldiers went back to the barracks one by one, quiet and careful, with their cups in their hands. The cook banked the pit with ash, and the light went low and red. Then he came back with a broom and began to sweep the cobbles, slowly, one stroke at a time, so that nobody had to step over the sparks. Okoru stood, at last, and rubbed his one hand across his face. He stopped at the edge of the light.
+
+"Sleep, cadets," he said. "The Wall does not care how tired you are." Then he walked away into the dark toward the tower without saying good night.
+
+Mirelle had gone already. Her place on the bench was empty, and the blade had gone with her. She did not come back to the bench, and no one called her.
+
+Felix stayed. So did Rowan, and Clara, and Lysette, who had not moved from her corner. Clara said she would bring the tea in the morning, and no one argued with her. Eden stayed too. He did not know why. He only sat with his back to the wall and the cold cup in his hand, and listened to the last sparks ticking in the ash.
+
+Lysette stood up.
+
+She stood for a moment at the edge of the pit, looking down at the red coals. The grey scarf was not round her neck any more; it was round his, and she had not asked for it back. She picked up her list from the bench, and held it against her chest with both arms.
+
+"If I ever find the man who did it," she said quietly, to the fire, "I will not kill him."
+
+No one answered. The coals ticked.
+
+"I will make him tell me why."
+
+She turned away and walked toward the stair. Her steps were steady on the cobbles. At the door, she stopped, and looked back once across the dark yard, at the bench, and at the boy in the grey coat who sat there with her scarf round his neck.
+
+She did not say anything else. She did not need to.
+
+He touched the end of the grey scarf once, with two fingers, and then let it go.
+
+For the next week, whenever she looked at him across the long table in the barracks, Eden was the one who looked away first.

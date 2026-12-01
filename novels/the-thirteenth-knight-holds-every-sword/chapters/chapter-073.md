@@ -1,20 +1,189 @@
-# Chapter 73: The Thin Report
+# Chapter 73: The Good Lamp
 
-The report had to be thin enough to be filed and true enough. to be used later, so Eden wrote nine lines in the palace outer. office while the clerk copied the morning's forms at the desk by the. door, and he kept the tenth line empty because a tenth line was. where a person wrote what they thought a thing meant and he did. not want a clerk to read his thinking. The nine lines said that a warehouse on the south canal had been. searched by two parties, that three crates had been removed by persons unknown,. that a clerk had been burned on the boot by a mana stone. that had cracked, that a dead man with an old wound had been. taken away in a cart, and that a brass stamp had been seen. on a crate under a canvas, and none of the nine lines used. the word grey or the word seam or the word door, which was. how a report kept the things a clerk would need without giving them. the names that would make him ask who had told the boy who. had written it.
+The Committee room had a new lamp on that day.
 
-Ysolde came out with the report in her hand and read it standing. at the desk with the clerk copying beside her, and she said nine. lines was a good number for a report that had to be filed. before the king asked for it, and Eden said ten lines would have. been better if the tenth had been safe, and she said a tenth. line was never safe in an office where the king's case lay on. the blotter with its seal unbroken, and she put the report in the. case with the other forms and took the case through the brass door,. and the clerk at the desk did not look up because a secretary. who carried a case through a door was a secretary doing the work. of the morning and a boy who had written nine lines was a. boy who had been given a pen to keep him quiet. Eden sat on the hard chair with his hands in his coat and. his shoulders low and counted the forms in the clerk's out-tray and got. fourteen, and he put fourteen in his head beside the other numbers he. had kept because a number counted in a palace office was a number. a clerk would never write down and that made it useful in a. way a number on a form was not.
+It was brass, with a tall clear glass chimney and a round white shade. It had come from the Lanternhouse showroom, with a note from the Seal. The note said that it was a gift for the school, to light its inquiries. Lysette had read the note twice, and then she had put the lamp in the cupboard and locked the door.
 
-The king's case lay on the blotter while she was through the door. and it lay there with its seal whole, and Eden looked at it. for four breaths and then at the window where the palace yard showed. grey under the morning, and he did not touch the case because a. boy who touched a sealed case in the king's office was a boy. who would have to explain which of the two seals he had wanted. to break, and the case was the second envelope because a courier had. brought it the week before and taken nothing away, and the letter inside. a safe in the same building had a silver key folded in it. and nobody had opened either of them for ten years, which was a. row of facts Eden kept in his head without joining because a row. joined in a palace office was a row that would come back as. an order before the end of the week.
+"It is not a gift," she had said. "It is a test. They want to see what we do with light."
 
-Ysolde came back with a fresh slip in her hand and said the. king had asked again for the second envelope while she was in the. room with the report, and that she had said next time, and that. the king had said next time in the same voice he had used. at the Wall in January, which was a way a king asked for. a thing without ordering a secretary to bring it, and Eden said next. time was a phrase a secretary could write on a form and a. king could forget by supper, and Ysolde said a king never forgot a. phrase he had used twice and that was why the envelope still sat. in the safe with the wax unbroken, and she wrote the hour on. the back of the slip and crossed it out and wrote the hour. again underneath, which was how she made a thing look written twice when. it had only been said twice, and the clerk at the desk took. the slip when she had finished and put it in the out-tray with. the other fourteen forms, and Eden counted fifteen in the tray as the. clerk went out with them, which was a number that had changed while. he had been watching and was therefore a number he could use.
+On the next day, she took the lamp out again.
 
-She said the Seal had been given new rights after the warehouse incident. and that her own office had received a copy of the order that. morning, and Eden asked what rights, and she said the Seal could now. enter a premises on a suspicion written by an officer without waiting for. a magistrate to sign it, and that a suspicion written by an officer. was a suspicion a clerk could file in four minutes, which was a. plain way to say that a room could be entered faster than before,. and she said her daughter's office had been asked to name an officer. for a task force on the lantern firms and that the form had. a box for the name of a person recommended and a box for. the reason, and the second box was larger than the first, which was. how a form showed which answer the office wanted to read. Eden said a person named on a form became a person who could. be sent into a room on a suspicion, and Ysolde said a person. named on a form became a person who could not refuse the room,. and she shut the file she had been holding and put it in. the cabinet behind her because a file left open on a desk was. a file a clerk would read while he looked for the next form,. and the file had the word Wendell on the top sheet and no. date on the page where the dismissal had been written, and Eden saw. the word for four breaths and said nothing because a physician dismissed without. a date was a fact that had not yet found the fact that. would stand beside it, and he was learning to leave such facts where. they were instead of pulling them into a row too early.
+She set it on the table under the big window, and lit it, and turned the wick up slowly, until the white light filled the room from wall to wall. Then she put the grey seam beside it.
 
-The clerk came back from the king's office with the report in his. hand and said the king had read the nine lines and asked why. there was no tenth, and Ysolde said the tenth line was for the. writer's opinion and that a boy who wrote an opinion in a palace. report was a boy who would be asked to defend it, and the. clerk said the king had wanted an opinion and would send for one. if the secretary did not provide it, and Ysolde said the king could. send for it in the morning because the boy had gone back to. school, and she took the report from the clerk and put it in. the filed pile with a slip that said received and no further note,. and the clerk went out with his board under his arm because a. clerk who had been told a thing had heard it and a clerk. who had heard it would write it down somewhere that was not a. form, which was how a king's office kept a record of a thing. it had decided not to record, and Eden watched the filed pile grow. by one sheet and kept the number fifteen in his head because it. had been fourteen and then fifteen in the space of four breaths and. that was a change he could see with his own eyes.
+It was not the seam itself. It was a copy she had drawn, carefully, in pencil, on a sheet of thick paper, from the notes Eden had given her. But it was close. The lines were straight and the stitches were small and even.
 
-Okoru was at the palace gate with his stick in his hand and. his one arm under his coat when Eden came out with his hands. in his coat and his shoulders low, and he said a report with. nine lines would be read by nine people and a report with ten. lines would be read by one, and Eden asked which was better, and. Okoru said nine was better if you wanted a thing filed and one. was better if you wanted a thing stopped, and Eden said he wanted. the thing filed, and Okoru said that was why he had written nine. lines, and he tapped the palace stone twice with his stick and went. down the street without another word, which was how a master agreed with. a student by repeating the number they had chosen and leaving them to. work out that it had been the right one.
+Eden stood by the door with his hands in his coat.
 
-Lysette was on the school step when Eden came back with the afternoon. light going grey over the yard, and she held a form in her. hand and said her mother had asked her to accept a place on. the task force that would look into the lantern firms, and that the. box for the reason was larger than the box for the name and. she had been told to fill both before supper, and Eden asked whether. she wanted it, and she looked at the yard and then at the. form and then at the ground, and she said the task force would. have a room where she would be asked to say what she had. seen at the warehouse and what she had seen in the arena and. what she had seen in the palace corridor where a king asked for. an envelope, and that all three things had the same shape in her. book and none of them had a word she could put in the. larger box, and Eden said a larger box was a box a person. could leave empty if they wrote enough in the smaller one, and she. said a smaller box with a name in it was a box that. could be used to find the person whose name was in it, which. was how a Committee officer explained to a boy why she had not. yet written her own name on a form that would put her in. a room where other people could ask her questions. She folded the form into her book and shut it and went up. the stair with her red band straight, and he stood on the step. with the number fifteen in his head and the word Wendell on a. sheet in a cabinet behind a brass door and the second envelope on. a blotter with its seal whole, and none of the three things had. been written into the nine lines he had filed that morning, and that. was how a report stayed thin enough to be true and empty enough. to be safe. The plain change in the day was small and he kept it whole:. a nine-line report went into a filed pile, a tenth line stayed empty. because an opinion in a palace report had to be defended by a. boy at rank eight, and a girl with Lysette's jaw was asked to. write her name in a box that would put her in a room. where she would have to say what she had seen, and she had. taken the form home without filling it.
+"Move the lamp," said Lysette.
 
+He moved it.
 
-The clerk left the palace with fourteen forms in his case and came back with fifteen because the slip about the king's envelope had been added to the pile while he was in the king's office, and he counted them twice on the step because a clerk who lost a form wrote a form about losing it. That was a day's work he did not want to spend on a Tuesday., and he took them all away in the case with the brass corner which he kept polished with his sleeve as he walked. The palace yard went on holding its grey light and its ordinary noise after he had gone., and the boy who had written nine lines went down the same steps with no case in his hand and nothing in his coat but a pencil stub and a card with one more on it and the number fifteen in his head where no clerk would look for it.
+He did not touch the lamp with his hands. He used a short wooden rule, the kind the cadets used for measuring rifle barrels. He laid the rule flat on the table, and he pushed the brass base of the lamp along it, slowly, a finger's width at a time.
+
+The pencil seam on the paper did not move.
+
+"It is only a drawing," said Lysette.
+
+"Yes."
+
+"Then do it with the real one."
+
+"It is in the infirmary," said Eden. "Under a blanket. Okoru has the key."
+
+Lysette set her pencil down on the table, beside the paper, carefully, so that it did not roll.
+
+"Then tell me what you would expect," she said. "Now. Before we do anything else. Tell me what you think will happen when I bring the real arm up here."
+
+Eden thought about it.
+
+"It will turn toward the light," he said. "The way it did in the cold room. It will follow the lamp, and it will stop when the lamp stops."
+
+"And if I put the lamp in the dark?"
+
+"It will stop turning. Maybe it will go still."
+
+"And if I put it in the window?"
+
+Eden looked at the big window, where the afternoon sun came in across the grey roofs.
+
+"I do not know," he said.
+
+Lysette looked at him for a moment. Then she picked up her pencil, and wrote, slowly, in her small square hand.
+
+*Expected: turns to light. Unknown: window.*
+
+She underlined the second part.
+
+* * *
+
+On the next morning, Eden went to Ysolde's office, as he had been told to.
+
+The corridor outside was empty. A single lamp burned at the far end, and a grey cat sat under the window, washing its paw in a thin stripe of sun. Eden stopped beside it. The cat looked at him, and went on washing.
+
+The door of the office was open a crack.
+
+He could hear voices inside. One was Ysolde's, flat and tired. The other was lower, and it was a man's, and it was carefully polite in the way that only important men are polite when they are not pleased.
+
+"I have told you, Your Majesty," Ysolde was saying. "The envelope is not in this building."
+
+"I did not ask whether it was in this building," said the man. "I asked whether you had fetched it."
+
+"No. I have not."
+
+"Then fetch it now."
+
+"No, Majesty. Not on the Wall. Not in the spring. Not for your sake, and not for mine."
+
+There was a long silence.
+
+Eden stood still beside the cat. He did not move closer to the crack in the door. He did not need to. The voice on the other side was tired and kind and afraid, and it did not sound like the voice of a king giving an order.
+
+It sounded like a man asking a favour he already knew he would not get.
+
+"Very well," said the king, at last. "Then I will ask the boy."
+
+Eden's breath stopped.
+
+"The boy has been asked enough," said Ysolde quietly.
+
+"Has he?" The king's voice softened. "I wonder, Ysolde. I wonder whether he has been asked anything at all. Nobody has ever asked him what he wants. Only what he counts."
+
+The door opened wider, and the king came out.
+
+He was a small man in a long grey coat, with a plain muffler at his throat and a face that was thin, anxious and gentle. He did not look like a king. He looked like a clerk who had been given the wrong desk. He saw Eden standing by the cat, and stopped.
+
+For a moment, neither of them spoke.
+
+Then the king smiled, sadly, and nodded.
+
+"Cadet Wren," he said. "Your scarf is very warm. It suits you."
+
+He walked away down the corridor, slowly, with his hands in his pockets. He did not look back. At the far end, the young guard who had been at the stair on the first day of term fell into step beside him, and they went down the stairs together, and the lamp at the bottom flickered as they passed.
+
+Ysolde was standing in the doorway.
+
+She had her grey folder in one hand. Her face was pale and tight, and there was a small red mark on her cheek where she had pressed her palm against the frame. She did not seem to notice it.
+
+"Come in, Wren," she said. "Quickly, before he changes his mind and comes back up the stairs."
+
+* * *
+
+The office was dim, and smelled of cold tea.
+
+Ysolde sat behind her desk and opened the folder. She took out a single sheet of paper, very thin, and laid it flat in front of her. It was the report on the warehouse. Eden could see the typed lines from across the desk. There were not many of them.
+
+"The Seal has new rights," said Ysolde, without looking up. "As of this morning. They may search any building in the lower city on the word of a named clerk. They may hold a suspect for seven days without a magistrate. They may close a quay. They may do all of it under the name of the Thirteenth Vigil, which does not exist, and which therefore cannot be asked to appear in court to say that it did not do anything."
+
+"And the report?"
+
+"The report says that a warehouse on the old quay was inspected by the Seal, under the Vigil's authority, on the night of the fourth of April. It says that twenty-six crates of mana-stone were found, and that they were impounded. It says that one junior officer was burned by a faulty stone, and that the fault has been traced to a batch supplied by a private firm." She turned the paper a fraction. "It does not say how many crates were found the second time. It does not say who counted them."
+
+"And the seam?"
+
+Ysolde looked up.
+
+Her grey eyes were steady, and very tired.
+
+"The seam is not in the report," she said. "I have left it out. Lysette has asked me to, and I have agreed. We do not yet know what it is, Wren. A thing that cannot be named cannot be filed. It can only be kept." She folded her hands. "Tell me what it did, in the cold room. Exactly what it did. Not what you think."
+
+Eden told her.
+
+He told her about the lamp, and the pale line of the seam, and the way it had bent toward the flame like a plant toward a window. He told her about the fine pale fibres under the grey, and the stitches of the tailor, each one the same length, each pulled to the same tension.
+
+He did not say the word *alive*. He gave her the time as well. She wrote it down without looking at the clock on the wall. She did not ask him where he had been at night. She did not need to. The ledger had already told her.
+
+Ysolde listened to the whole thing without moving. When he had finished, she sat for some time with her eyes on the thin sheet of paper.
+
+"Thank you," she said at last. "That will do."
+
+"Is that all?"
+
+"For now." She picked up her pen, and wrote one short line at the bottom of the report, and blotted it. Then she pushed the sheet across the desk toward him. "Read it. Tell me if I have left anything out."
+
+Eden read it.
+
+It was short and clean. It had the time, and the place, and the number of crates, and the injury, and the name of the firm. It did not have the grey, or the lamp, or the seam.
+
+"You have left out the cellar," said Eden.
+
+"Yes," said Ysolde. "Because the cellar is not on any map the Seal has been given. And because I would like to be the first person in this building to find out why."
+
+* * *
+
+Two days later, Lysette's mother came up the north road again, in a black carriage, with the lamps lit.
+
+Eden saw it from the chapel steps. He saw the carriage stop at the school gate, and a woman in dark grey step down from it, very straight, with a folder under her arm. He did not see her face at that distance. But he knew the way she stood, with her chin up and her weight on both feet, as if the ground had been put there to hold her.
+
+She did not go to the front door.
+
+She walked round the side of the building, along the path by the library, to the small garden where the old stone bench stood under the bare apple trees. Lysette Hollen was sitting on the bench.
+
+Eden could not hear what they said.
+
+He saw Lysette's back, straight and still. He saw her mother sit down beside her, not too close, and open the folder on her knee. He saw her mother's hand move across a sheet of paper, and stop, and tap a line twice.
+
+He saw Lysette's head turn, very slowly, toward the library window.
+
+Then he saw her hand go to her coat, on the left side, where the brass device was, and where the handkerchief had been all winter. Her fingers closed over the shape of it, and held on.
+
+Her mother said something else.
+
+Lysette did not answer at once. The apple trees moved in a thin wind. A single bird landed on the stone rim of the bench and looked at the two women, and flew off again.
+
+When Lysette finally spoke, her voice was low, and it carried, just far enough.
+
+"You want me on the task force," she said.
+
+"Yes," said her mother, quite calmly. "You are the only person in this school who can read a replay, and the only one the Seal will not think to suspect. They think you are a clerk with a pencil. I have told them you are much more than that."
+
+"And if I say no?"
+
+Her mother closed the folder, very slowly.
+
+"Then you will have to explain to me," said Beatrix Hollen, "why there is a white light in your notes, Lysette. And why you have written it down, and then crossed it out, and then written it again."
+
+Lysette's hand tightened on the brass.
+
+She did not answer. She sat very still on the cold stone bench, with the apple trees moving above her and her mother's black folder open on her knee, and she did not look at the library window again.
+
+Eden turned away from the chapel steps, and went inside, and did not ask her anything at all. Behind him, the bird came back to the rim of the bench, and sat there, watching the two of them, as if it had been asked to keep count.

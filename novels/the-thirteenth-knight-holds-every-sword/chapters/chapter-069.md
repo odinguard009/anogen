@@ -1,19 +1,181 @@
-# Chapter 69: The Lamps in the Warehouse
+# Chapter 69: The Plan
 
-The warehouse had to be entered without fire because a crate that sweated. grey went up if a spark touched it, so Eden spent the day. before the raid counting the light instead of counting the doors. He stood on the canal bridge at the first bell with his hands. in his coat and his shoulders low and counted what the card in. his head had given him. The warehouse sat on the south bank with one street door and one. water door, a yard between them, and three windows high up under the. eaves that were shuttered from the inside. A lamp burned in the yard and two lamps burned inside the building. behind the shutters, and the street lamp at the corner gave a hard. square of light on the cobbles that ended at the warehouse wall, which. was the edge he would need if a door had to be cut. quickly. He put the five light sources in a row and kept them there. because a room with volatile stones was a room where a person who. lit a match had already lost the room, and a person who made. a door did not need a match.
+The library was empty at eleven at night.
 
-Vesk came out of the shadow under the bridge at the second bell. with his grey coat buttoned to the throat and his lamp-yellow eyes gone. brown in the dark, and he said the warehouse had been used by. the Compact for nine years and that the men who worked there were. paid in coin and in promises, and that a man who had been. paid in a promise would open a door for the thing inside him. without knowing he was doing it, and Eden asked how many had promises,. and Vesk said he had smelled four in the yard that morning and. two more in the street, and he said the smell stayed in a. person's coat after they went home, which was why a man with a. grey line under his sleeve was a man a clerk could not file. without naming what he smelled like, and Eden kept the six in his. head because a number with a smell attached was a number a person. could spend, and six men who might open a door inside a warehouse. full of stones was a number that changed the plan.
+The lamps were turned low. The long oak tables were bare, except for one, at the far end by the window, where Lysette had spread out a sheet of thick paper and pinned its corners with four heavy books.
 
-Felix came along the bridge with his bow case on his back and. a card in his hand and said his Trail had heard three paths. inside the building and one of them went down, which was a thing. a person could hear through a wall if they had his kind of. quiet and had practised it for four years, and Eden asked where the. path went down to, and Felix said toward the water and under the. yard, and Vesk said a path that went down under a warehouse was. a path to the cellar where the crates would be kept, and he. said a cellar with no lamp was a cellar where a door would. have to be cut in a shadow the size of a hand, which. was a limit a person could work with if they had measured the. shadow before they went in, and Eden asked whether the cellar had a. shadow at all, and Vesk said a cellar with a lamp in the. stair had a shadow under every crate and a cellar with no lamp. had none, and he went back under the bridge before Eden could ask. which kind this was, which was how a Pillar gave the shape of. a problem and left the counting to the person who had asked for. it.
+It was a plan of the old quay.
 
-Okoru was at the yard gate when Eden went back at the afternoon. bell with a piece of charcoal and a square of paper, and he. watched the warehouse for four breaths and said a building that kept its. shutters closed in daylight was a building that wanted a person to look. at the street instead of the windows, and Eden drew the street door. and the water door and the yard lamp and the three shutters on. the paper and put a small mark where the street lamp's square of. light ended at the wall, and Okoru put two fingers on the mark. and said a shadow that sat on a wall was a shadow a. person could take hold of and a shadow that sat inside a room. was a shadow a person had to bring with them, and Eden said. he had brought one in his pocket because a boy who carried a. case on his back had somewhere to keep a dark thing, and Okoru. tapped the paper twice with one finger and said that was the answer. he had been waiting for, which was how a master let a student. find a thing before he told them what it was.
+She had drawn it herself, from the bills of lading, with a ruler and a fine black pen. The warehouse was a long rectangle at the water's edge, with a yard on its south side and a single iron gate. The front door faced the quay. The back door faced the river. There were lamps on iron arms at each corner, and a small square lamp above the yard gate, and the pencil marks on the bills had been copied onto the plan in tiny red dots.
 
-Lysette came through the gate with a form in her hand and stopped. beside them at the wall, and she said the Committee had received an. anonymous letter that named the warehouse and asked whether the Seal intended to. search it, and that her mother had written no on the form and. sent two teachers to check the street instead, and Eden said a no. written by a person who then sent teachers was a no that had. been written for the record, and she wrote the hour in her book. and underlined it once, and she said the form had a box for. the address and a box for the date and no box for what. the teachers were supposed to look at, and Okoru said a teacher sent. to look at a street was a teacher who would see whatever the. person who sent them wanted seen, and Lysette shut the book because a. fact said out loud in front of a master who had been on. the Wall was a fact that would come back to her in a. form with a box she had not written herself, and she went up. the street to the corner where the lamp gave its hard square of. light and stood there for four breaths looking at the warehouse wall, which. was how a Committee officer checked a thing without putting a question on. paper.
+"Forty-one dots," said Lysette. "Each one is a crate that has left this building in the last month. Each one went to a Lanternhouse cart. And each one, Wren, has a seam drawn on its lid, in the same grey pencil that Ysolde uses for a wrong figure."
 
-Eden went back to the bridge at dusk with the square of paper. in his coat and drew a fourth line on it where the water. door opened onto the canal, and he put a mark at the corner. where the street lamp's light ended and another mark at the yard lamp. where its light ended, and he counted the marks and got two, and. he counted the doors and got three, which meant one door had no. edge at all and would have to be opened by hand, and he. sat on the bridge parapet with his boots against the stone and his. hands in his coat and looked at the shutters until the light went. out behind them, and the canal went on moving under him and the. two lamps went on burning, and he waited for the yard lamp to. go out at the ninth bell because a dark yard with one lamp. was a different room from a yard with two and he needed to. know which one he was going into, and at the ninth bell the. yard lamp went out and the three shutters stayed dark and the street. lamp at the corner kept its square of light on the cobbles, and. he put the fourth line and the two marks in his head and. went back to the school with his hands in his coat and his. shoulders low and the paper folded in his pocket with the stub of. a pencil, and neither of the two men on the street corner followed. him because a boy who walked away from a warehouse at the ninth. bell was a boy who had been sent for a book and had. taken long enough about it to be ordinary.
+Eden looked at the plan for a while.
 
-At the school gate Felix was sitting on the step with a card. in his hand and he said he had counted four men near the. warehouse since the afternoon and that two of them had gone into the. building and two had stayed in the street, and Eden said the two. in the street had followed him from the corner, and Felix said they. had followed him as far as the school gate and then turned back. because a person who followed a student into a school gate was a. person a master would ask about, and he wrote the number four on. his card and added the word seam under it because one of the. two men in the street had pulled his glove up at the wrist. when he had stopped to look at the shop window, and Eden said. a glove pulled up at the wrist was a glove hiding something, and. Felix said a glove hiding something was a glove a person could remember. and a thing under it was a thing a person could not yet. name, and he put the card in his pocket with the other cards,. which was how a person kept two facts in the same place without. joining them into a conclusion that would have to be said out loud.
+"Where are the blind corners?"
 
-Lysette came up the step with her book shut and said the teachers. her mother had sent had reported nothing unusual, which was a report that. could have been written before they left the office, and Eden said a. report written before a thing was looked at was a report that would. stay true no matter what was found, and she said that was why. her mother had sent it, and she wrote the hour under the word. nothing in her book and underlined nothing twice, and she asked him whether. he had been near the canal that day, and he said he had. walked the bridge because the river road was shorter, and she said the. river road was not shorter and that he had said the first thing. that came into his head, which was a thing he did when he. did not want to lie and could not yet tell the truth, and. she shut the book and went up the stair with her red band. straight because a person who asked a question in a school gate got. the answer the person had decided to give and asking a second question. would have made the first one a challenge, and she had learned from. her mother that a challenge in a corridor became a statement in a. room where other people were sitting, and she was not ready for the. room.
+"There." She touched the paper with her pencil. "The north-east corner, by the water. The lamp does not reach it, because the arm was bent in a storm and no one has straightened it. And the back wall, between the two windows, where the brick is thicker. The Seal drew that part in ink. They did not draw the shadows."
 
-At the evening bell the plan sat in Eden's head in four lines. and he said none of them out loud because a plan said twice. was a plan that could be heard by a man with a card. in his pocket, and the four lines were the street lamp's square on. the cobbles, the yard lamp that went out at the ninth bell, the. cellar path that went down under the yard, and the water door that. had no edge and would have to be opened by hand, and he. added a fifth line when he thought of the two men who stayed. in the street because a man who stayed in a street after a. boy had gone through a gate was a man who would still be. there when the boy came back, and he would have to come back. through the school gate at the end of the night as a boy. who had been sent for a book and had finally found it, which. was how a cover was kept even after the job was done, and. he went to his bed with the paper in his coat and the. scarf at the foot of it and counted four breaths before he slept,. and the number five sat in his head with the other numbers that. did not yet add up, and he let it sit there because a. number that sat still was a number a person could still spend when. the door had a shadow on it and a crate had a seam. in it and a man in the street had a glove pulled up. at the wrist. The plain change in the day was small and he kept it whole:. the warehouse had five lights and three doors and one path going down,. a No had been written on a form by a woman who sent. teachers anyway, and a boy who had walked the bridge at dusk had. been followed as far as the gate and turned back because the gate. had a name on it, which was how a person learned where a. cover began and ended without anybody telling him where to stand.
+"Are there men inside?"
+
+"At least four," said Lysette. "A night watchman in the yard, two at the front door, and one in the office. The office has a window onto the quay. He sits by it, with a lamp, and he counts the carts."
+
+"Who does he count for?"
+
+"For the man who writes the notes," said Lysette. "The round hand. He has been in that office every night since February."
+
+* * *
+
+They worked through the plan in the order it would happen.
+
+Lysette wrote the steps on a fresh sheet, numbered, with a time beside each one. Eden said what he could see. He did not guess. When he did not know a thing, he said so, and Lysette wrote *unknown* in the margin, and underlined it once.
+
+"First," said Lysette. "no one fires at the stone."
+
+"Why?"
+
+"Because the stone burns when it is hit." She tapped the page. "The Seal's report on the lamp post says so. A round through an amber stone opens the seam, and the seam heats the iron, and the iron holds the heat for a minute after. If there are crates of it in a room, and a rifle goes off in that room, the whole warehouse will light up like a lamp."
+
+"Then no guns inside."
+
+"No guns inside." She made a small mark. "Second. The doors. Every door on that quay has a threshold, and every threshold has a line of shadow under it, from the street lamp. You told me so yourself, on the stair in the lower city. A door needs an edge of light on one side and an edge of dark on the other."
+
+"Yes."
+
+"Then the doors are yours," said Lysette. "All of them. You will stand at the threshold, and you will find the edge, and you will not step through it until I count three."
+
+"Three."
+
+"Three. And if the count is wrong, you will stand still and wait for the next one." She did not look up. "Felix will listen to the floor. He will tell you where the watchman is, and whether the men in the office are awake. Okoru will be on the quay with two cadets, and the cart road will be closed. Rowan will be at the gate with his new shield, and he will shout if anybody comes."
+
+Seraphine came in with a pot of tea and her red notebook. She set one cup in front of Felix without looking at him, and he smiled and did not say thank you.
+
+"Will he shout?"
+
+"He will shout," said Lysette, "because I have told him to, and because I am the vice-chair, and he is afraid of the list." She drew a line. "Clara will stay with him. She has asked to. She said she would hold the gate with her hands, if she had to, and nobody would see the light."
+
+Eden said nothing about that.
+
+"Third," said Lysette. "The count. I will be on the water side, by the back door, with the watch. I will say three numbers, and each number has a sign. One finger for go. Two for wait. Three fingers for out."
+
+"Out how?"
+
+"Out the way you came in." She looked up then, and her grey eyes were clear and steady. "Every route has a way back, Wren. You will count the steps to it, and you will say them to me, and then you will go."
+
+* * *
+
+They were interrupted at midnight.
+
+Felix came through the library door without knocking. He had his hood up and his boots in his hand, and his feet were wet from the frost on the path. He did not sit down. He went straight to the window, and stood with his palm flat against the cold glass, and listened.
+
+"There are men on the quay," said Felix quietly.
+
+Lysette stood up slowly.
+
+"How many?"
+
+"Four. Maybe five." Felix closed his eyes. His palm pressed harder on the glass. "They are walking. Slowly, in a line, from the bridge to the warehouse. They are not carrying lamps. They are carrying something that clicks."
+
+"What?"
+
+"Notebooks," said Felix. He opened his eyes. "Or measuring wheels. Like the ones the men use for roads. One of them has a long brass rule under his arm, and he is tapping it on the stones as he walks. Click. Click. He is counting the paving."
+
+Eden went to the window and looked out.
+
+The school was dark below. Somewhere in the dormitory block, a door banged once and was still. The path ran down the hill toward the river, grey in the moonlight, and the old quay lay at the bottom of it, a long black line of stone and iron. The warehouse was a darker shape beside the water.
+
+He could see the men.
+
+They were walking along the quay, in a loose line, with their coats buttoned and their hats pulled low. One of them carried a lantern, unlit. Another had his hand on the brass rule under his arm, and his head down, counting. The third was writing in a small notebook, stopping every few steps to make a mark.
+
+They stopped outside the warehouse front door.
+
+The man with the notebook looked up at the lamp on the iron arm. Then he looked at the corner of the building, at the place where the arm had been bent by the storm, and wrote something down.
+
+Then he looked up at the window of the school.
+
+He could not have seen them. The room was too dark, and the glass was too cold with frost. But he stood in the moonlight, still, and looked straight at the library.
+
+Then he touched the brim of his hat.
+
+Lysette's breath went out of her in one short, sharp sound.
+
+"Garrow," she said.
+
+"Yes."
+
+"He is not from the office. He is from the Seal." She pulled her coat tight at the throat. "They are walking the quay. They are measuring the lamps. They have been told to do it before we do."
+
+Felix took his palm off the glass. The cold had left a faint white print on the pane, the shape of a hand.
+
+"They are going to be on that quay on Saturday," said Felix. "All of them. And we are going to be on it too. At the same time, in the same dark, with the same plan." He put his boots on the floor, carefully. "That is not a plan, Lysette. That is a meeting."
+
+"Then we will have to be quieter than they are," said Lysette.
+
+"We will be as quiet as the water," said Felix. "Which is not very quiet, if you have ever stood on a quay in the rain."
+
+"Nobody is that quiet."
+
+"I am," said Eden.
+
+They both turned and looked at him.
+
+He was still standing by the window, with his hands in his coat. He was not looking at the quay any more. He was looking at the plan on the table, at the bent lamp arm and the blind corner, and at the thick brick between the two windows at the back.
+
+"The Seal will watch the front," said Eden. "They always do. They will look at the big door, because it is the door a clerk would use. Garrow will stand there and count."
+
+"And?"
+
+"And the back is where the water is," said Eden. "The river wall is old. The brick is thicker there. There is no lamp. Nobody measures a wall they can not see."
+
+Lysette looked at the plan for a while.
+
+Then she took her pencil, slowly, and drew a small square on the back wall, between the two windows. Beside it she wrote a single word.
+
+**[Doorstep]**.
+
+"What is it?" asked Felix.
+
+"A place where the shadow is thicker than the light," said Eden, "and a door can be made from it."
+
+* * *
+
+On Friday morning, the Seal sent a notice to every student in the school.
+
+It was printed on thick white paper, with the black crest in the corner. It said that the old quay would be closed to the public on Saturday night, from dusk until dawn, for an inspection by the authorities. It said that the lamps on the quay would be checked. It said that anyone found near the warehouse would be stopped.
+
+Clara read it first. She brought it to the cook's window, where the boys were waiting for their breakfast, and she read it aloud in a steady voice, without any expression at all.
+
+"*By order of the Seal, under the authority of the Thirteenth Vigil,*" she read. "That is us, I think. They have put our name on the bottom."
+
+"Is that good?" asked Rowan, from the bench.
+
+"No," said Clara.
+
+Rowan looked at his shield, which was propped against the wall beside him. The new rim caught the morning light and flashed gold. He had been polishing it all week. He touched the little silver lantern at its centre, very gently, with one finger.
+
+"Clara," he said, not loudly. "Will you hold the gate with me on Saturday?"
+
+Clara did not answer at once.
+
+"Yes," she said at last. "I said I would."
+
+"Good," said Rowan. He smiled at her, a small, uncertain smile, and she looked at him for a moment, and then she looked away.
+
+Felix put his spoon down.
+
+"Eden," he said, very softly. "Did you see the Seal men this morning?"
+
+"No."
+
+"They are at the bridge. All of them. Eight men, with the rules and the wheels. They are not walking now. They are standing still, looking at the warehouse. Like dogs at a door they have been told is locked." He picked his spoon up again, and looked at the soup. The soup had gone cold while he talked, and he did not seem to mind. "I am sure they are very good at it."
+
+"They are measuring the quay."
+
+"Yes," said Felix. "And they measured the same quay last night, too. And I think they will be measuring it on Saturday, while we are standing on it."
+
+Eden ate his bread. It was hard, and he chewed it slowly. Across the table, Rowan was tapping his new rim with a spoon, and no one told him to stop.
+
+He did not say anything. But he was counting the men he could see from the window, and the carts that were not yet at the quay, and the steps from the bridge to the back door of the warehouse, and he found, at the end of the count, that the numbers did not quite add up.
+
+There were more men than the notice had said.

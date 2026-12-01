@@ -4,7 +4,7 @@ NEUTRAL STARTING POINT. Nothing here is decided yet: the owner brainstorms first
 Chapter heading format (engine rule, all novels): `# Chapter N: Title`.
 
 ## LEVEL
-- (open: reading level of the English)
+- (open: reading level of the English; for a new novel create story/style/style-pack.md from the Anogen engine's locked pack or the owner's own, and read engine/WRITER-GUIDE.md)
 
 ## CLARITY AND PICTURE
 - (open)

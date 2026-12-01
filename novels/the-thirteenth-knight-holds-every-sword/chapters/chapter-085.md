@@ -1,13 +1,185 @@
-# Chapter 85: The Garden
+# Chapter 85: The Garden Before Dawn
 
-Lysette went to the garden before the sweep because a person who had. a page to fill would find a better answer among plants than in. a hall where a clerk was writing names, and the garden lay behind. the old herb house with a low wall on the south side and. an apple tree that had been there since the school was founded, and. the grass at its foot was green in the cold and had been. green since November when nothing else in the yard had been, and she. stood at the gate of the garden for four breaths with her book. under her arm and her band straight and watched the grass because a. thing that grew out of season was a thing a person could look. at without deciding what it meant, which was how she had spent the. whole term looking at the things she was not ready to write down.
+Lysette did not sleep at all.
 
-Rowan came through the herb house door with his spear in his hand. and his shield under his arm and stopped when he saw her, and. he said he had been looking for Clara and had been told she. was in the infirmary and that the infirmary was closed to students before. a parade because the physician had been called to the street, which was. a long answer to a short question and a thing he would not. have given six months before, and Lysette said Clara had gone to help. the cook with the bread for the parade and would be at the. west gate at dawn, and Rowan said that was where he had been. going, and he stood with his shield under his arm and his face. open and did not go, which was how a boy let a person. know that he had found the thing he was looking for and was. not going to ask whether it was all right to stay, and Lysette. moved two steps along the path and left the space by the gate. where he had been standing because a person who moved first in a. garden was a person who had decided where the other person would stand,. and she had learned that from a mother who moved people through rooms. with two fingers and a sentence that had no question in it, and. she was not going to use her mother's gesture in a garden where. the only persons were a boy with a spear and a girl with. a book, and she stopped at the apple tree instead and put one. hand on the bark where the grass grew green at the root.
+She lay on her narrow bed in the Committee quarters, with her coat folded at the foot of it and her list under the pillow, and she counted the strikes of the clock in the hall. Three. Four. The room was cold. The window was a grey square, and beyond it the first pale light was coming up behind the palace, slowly, the way it did on the morning of a parade.
 
-He came and stood beside her at the tree with his shield set. against the trunk and his spear in the grass, and he said the. tree had been there for a hundred years and that the cooks used. the apples in the autumn for a cake that the whole school got. a slice of, which was a fact about a tree and a cake. and not a thing he wanted to ask her, and she said the. tree had flowered twice in the winter before she came to the school. and that the gardeners had written it in a book that nobody had. ever shown her, which was a fact about a tree and a book. and not a thing she wanted to tell him, and they stood with. the tree between their shoulders and the green grass at their boots and. neither of them asked the other why they had come to the garden. before dawn, which was how two people kept a thing in the space. between them without either of them putting a word on it that would. have made the other person look away, and she had spent the spring. learning that a thing said too early became a thing the other person. had to carry, and she had been carrying this thing since the roof. in December and was not going to put it in Rowan's hands three. hours before a street full of banners, because a boy who was told. something before a fight would fight with the thing in his head and. not with the spear in his hand, and she had watched him fight. in the Lists and knew which one of those he needed.
+She had written the time of every cart.
 
-Rowan said Clara had told him in the Lists that she had been. turning attention away from him since the autumn and that he had been. angry about it for four days and had not known what to do. with the anger because it was not the kind a person could put. a blade through, and Lysette said a person who had been shielded from. attention for four years might not know what to do with a crowd. when it finally looked at him, and he said the crowd had looked. at him in the Lists and he had liked it, and she said. a crowd that liked a person was a crowd that would decide what. the person was before the person had decided it for themselves, which was. how a Committee officer said a thing she had seen her mother do. to a room full of ministers, and Rowan took four steps along the. path and came back with his jaw set and said he would rather. be liked by a crowd than hidden from one, which was a true. thing and a young thing and not the same as the thing she. was thinking about, and she said that was why he would be good. in the street and why he would not see what was in it,. and he asked what was in it and she looked at the green. grass at the root of the tree and did not answer, because an. answer to that question would have been the name of a boy who. had stood in white light in the snow and a girl who had. watched him from a wall and then carried the shape of him in. a book with empty pages, and Rowan was the last person in the. school who should have heard that name from her before he walked into. a street where other people were paying to have the name spoken, and. he asked the question a second time and she said nothing a second. time, and he took that as an answer of a kind and went. back to his shield under the tree because a boy who was loved. by a crowd was a boy who could accept that some questions in. a garden were not for him, and she had not known he could. do that until that morning, and she put it in the column in. her book without a word under it because a fact about what a. person could do was a fact that changed shape while a person wrote. it, and she had learned to wait until it had stopped moving.
+She had written the number of every banner, and the number of every pole, and the shadow of every pole at every hour from six until noon. She had written the names of the men who would stand under each banner. She had written the names of the men who would stand on each roof. She had drawn a ring round the old theatre corner, where the avenue turned to the river, and under it, in her smallest letters, she had written one word.
 
-The sweep bell rang from the gate and the garden gate stood open. to the yard where a clerk in a grey coat was writing names. on a sheet for the students coming through, and Rowan picked up his. shield and spear and said he would go to the west gate and. that he would stand where Clara could see him, and Lysette said she. would go to the Committee table and that she had a form with. an empty box in her book that she had not filled in four. days, and he said a box left empty for four days was a. box that would be filled by somebody else if it went to a. hearing, and she said that was what she had been thinking about since. the sweep, and he said then she knew what she had to do,. which was how a boy with a spear and a shield gave a. girl with a book an answer she had been walking around for a. week, and she said she did know and that she had known since. the night before and that knowing a thing was not the same as. being able to put it in a box her mother would read, and. Rowan said her mother would read it whether or not she put a. word in it because a mother who put her finger on a space. in a book was a mother who had already read the space, which. was the second true thing he had said that morning and the one. that made her stop moving, and she stood at the tree with her. hand on the bark and her book under her arm and her band. straight, and she let him go out through the garden gate without another. word and without telling him which name was in the empty box, which. was how a girl let a boy go, by giving him the thing. he needed to walk into a crowd and keeping the thing she needed. to walk into a room, and neither of them said afterwards that the. garden had held four breaths of a thing that would not be said. again before the parade, because a thing said twice became a story and. a story in a street where the Compact had paid people to carry. cards was a story that would come back to the wrong person before. the first cart reached the third corner.
+*Hollow.*
 
-Felix came to the garden gate after Rowan had gone with a card. held out and said a boy with a shield under his arm and. a girl with a book under hers had just passed him in the. yard and that neither of them had spoken, which was a thing a. person could see and a thing a person did not need to explain,. and he put the card against the tree trunk so that the wind. would not take it and wrote the word garden on it and crossed. it out because a thing written on a card was a thing that. could be handed to a clerk by accident and a garden was a. place where two people had stood without saying what they had come to. say, and Lysette took the card from the trunk and gave it back. to him and said a crossed-out word on a card was a word. that had been used once and could be used again if somebody asked,. and Felix said nobody would ask because a person who had been given. a crossed-out word knew that the person who had crossed it out wanted. it kept, and he went down the path with the card in his. pocket and the relic on his arm and no question about the look. on her face, and she stayed at the apple tree for four breaths. after he had gone because a person who had let one person go. in a garden might need a moment before letting another person into a. room, and the grass at the root was green out of season and. had been green since November, and she put her hand on it and. then took her hand away and went toward the hall with her book. under her arm and her band straight, and the plain change in that. morning was small and she kept it whole: a boy had been told. what he needed for a crowd and had gone to it with his. shield under his arm, a girl had kept the name that belonged in. the empty box and had gone toward a table where her mother would. sit, and an apple tree had held the two of them for four. breaths in a garden where the grass was green out of season and. nobody had written anything down, which was how a person let someone go. without giving them a thing they would have to carry in front of. four hundred people, and how a person kept a page empty until the. moment came when the empty page was the only honest thing she had,. and she had decided in the garden that she would take the empty. page into the room and let her mother read the space if that. was what the form required, because a space left by a person who. had seen a thing was a space that said more than a name. written by a person who had not been there, and her mother had. put her finger on that space in a corridor and had not told. her to fill it, which was how a mother who had been in. the Seal for twenty years had given her daughter four days to decide. what the silence on a page was worth, and the sweep bell rang. a second time from the gate and the garden gate stood open with. no one in it, and the grass at the root of the tree. went on being green in the cold where nobody was standing to look. at it.
+She had not written what it was.
+
+She did not know what it was. She knew only what Eden had seen on the cobbles, and what Felix had heard through the stone, and what her own heart had felt when she closed her eyes and thought of the grey shape she had seen in the replay, standing alone in the middle of a lane with a clean white light.
+
+She got up.
+
+She dressed in the dark. She put on the grey wool skirt and the white blouse and the red band on her sleeve. She did not put on the scarf. It was in her coat, folded neatly on the left side, where the brass device lay against her ribs.
+
+She went out into the corridor.
+
+* * *
+
+The school garden was grey and wet at five in the morning.
+
+The frost had gone from the grass, but the air was cold, and the paths were slick with dew. The apple trees stood in their rows along the wall, bare and black, with the first green buds just showing at the tips of their branches. The old stone bench was at the far end, under the trees, where it had always been.
+
+Somebody was sitting on it.
+
+Lysette stopped at the edge of the lawn.
+
+It was Rowan.
+
+He was sitting straight, with his shield across his knees and his big hands resting on its gold rim. He was not singing. He was not talking. He was staring at the grass in front of him, hard, the way a boy stares at a sum he has been told he must get right.
+
+He had not seen her.
+
+She stood in the shadow of the wall and watched him for some time.
+
+He had his lips moving. He was saying something, quietly, over and over, the way a child rehearses a poem for a teacher. He stopped. He frowned. He began again.
+
+"Thank you," said Rowan, to the grass. "Thank you. For the bread."
+
+He stopped again.
+
+"No," he said. "That is not it. That is the bread thing. She does not want the bread thing."
+
+He took a breath, and looked at the shield in his lap, and touched the little silver lantern at its centre.
+
+"Thank you," said Rowan, softly, "for standing in the wrong place."
+
+Lysette's breath caught in her throat.
+
+She had heard him say it. She had heard Clara say it, on the east steps, with the basket on her arm and her face gone pale and tired. *Standing in the wrong place.* She had not known Rowan had heard it too. She had not known he had kept it, the way a boy keeps a stone he has found on the beach and does not want anybody to take.
+
+She stepped out from the shadow of the wall.
+
+Rowan jumped up so fast that his shield clanged on the stone bench and fell over on the grass.
+
+"Lysette!" He went red from his collar to his ears. "I was not doing anything! I was only practising! It is for Clara! It is a private thing, it is not for the list!"
+
+"I know," said Lysette quietly.
+
+She came across the lawn, and bent down, and picked up his shield from the wet grass, and held it out to him with both hands.
+
+He took it. He looked at her face. He did not know what he saw there. But he stopped looking red, and his big open face went still, and then, quite slowly, troubled.
+
+"You look like you have been awake all night," he said.
+
+"Yes."
+
+"Are you frightened?"
+
+She did not answer at once.
+
+She looked at the apple trees, and the grey wall, and the first pale light lying across the top of the north tower. She thought of the list in her coat, with its ring round the hollow, and its time beside every shadow.
+
+She thought of the scarf, folded on the left side of her coat, against the brass.
+
+She thought of what she had seen in the replay of the junior ring. The gap in the light, exactly the shape of a standing boy. The white glow that had filled it, slowly, while she held her breath.
+
+She could tell him.
+
+She could say the word *hollow*, and the word *cart*, and the word *tomorrow*, and she could watch his face change, and his big hands tighten on the shield, and his voice go high and frightened the way it had when the frost came up the wall. She could say *Stay at the gate. Do not go near the old theatre. Do not look at the shadows. Keep Clara with you, and keep your shield up, and do not do anything brave.*
+
+She could say all of it.
+
+And then he would go to the gate anyway, with his shield on his arm and his chin up, because he was Rowan, and because the thing she had told him was a thing that somebody he loved might need. He would be frightened and brave at once, and he would stand in the wrong place, and he would never once think to be careful for himself.
+
+Lysette looked at him.
+
+"Yes," she said. "A little."
+
+"Then let me carry the bread," said Rowan. "That helps. Felix says so."
+
+"Carry the shield," said Lysette.
+
+"The shield is for the crowd. The bread is for the people who fall over."
+
+"Then carry both," said Lysette, and something in her chest loosened slightly, like a knot that has been pulled too tight for too long. "And do not walk into the fence."
+
+Rowan laughed, a short surprised sound, and then he stopped laughing, and looked at her seriously.
+
+"Lysette," he said. "Thank you."
+
+It was not a speech. It was only two words, and he did not look away while he said them.
+
+She waited for the rest of it. For the warning. For the list, and the hollow, and the shadows, and the thing she had decided she would not say.
+
+Rowan did not say anything else.
+
+He only nodded, once, to himself, the way he nodded when he had finished a sum and was pleased with the answer. Then he picked up the bread that was lying on the bench beside him, wrapped in a cloth, and tucked it under his arm, and walked off down the garden path toward the gate, with his shield on his other arm and his shoulders straight.
+
+He did not look back.
+
+Lysette stood in the wet grass under the apple trees, and watched him go, and did not call out.
+
+She had not told him.
+
+She had let him go without a speech, and without a list, and without a single fact that might have made him stay. And the thing she felt, standing there with the cold coming up through her boots, was not relief. It was not guilt, either, though she had expected it to be.
+
+It was something small and hard and quiet, like the first note of a bell that has not yet decided whether to ring.
+
+* * *
+
+At six, the first grey light was on the Grand Avenue.
+
+Lysette stood at the big window of the Committee room, at the top of the north tower, with her list in one hand and the brass lamp off on the table behind her. The room was cold. The glass was white with frost at the corners. But the view was clear, and from here she could see the whole length of the avenue, from the palace gates at its head to the bridge at its foot.
+
+The crowds had begun to gather.
+
+They lined both sides of the street, three and four deep, behind rope barriers and wooden stands. They carried flags and paper lanterns and flasks of hot tea. Children sat on their parents' shoulders. Somewhere, a band was tuning its instruments, a long wavering sound, like a flock of birds waking up.
+
+And down the middle of the avenue, the carts were moving.
+
+Lysette counted them as they came.
+
+The first cart rolled out from the gates, drawn by two grey horses, its brass wheels catching the early sun. It had a banner on its pole, blue and gold, folded tight. Its driver sat straight in his seat, with his reins held loosely and his face turned toward the crowd.
+
+Lysette watched it come down the avenue. She checked it against her list.
+
+Pole one. Shadow short. Banner folded. Cart one, on time.
+
+The second cart followed. Then the third. Then the fourth, which was slower than the others, and rolled a little unevenly on its wheels, as if something inside it were pressing against the boards.
+
+Pole four. Shadow long. Banner folded. Cart four, slow.
+
+She did not look at the fourth cart for long.
+
+She looked at the fifth, and the sixth, and then, as the sun came up over the palace roofs and laid its first hard gold light across the avenue, she looked at the seventh, and frowned.
+
+The seventh cart had reached the old theatre corner.
+
+It was supposed to go straight on, down the broad stone road to the bridge. It was supposed to pass under the banner on pole twelve, and turn at the river wall, and keep to the middle of the street, where the crowds were thickest and the Seal men stood in their pairs.
+
+It did not go straight on.
+
+The driver pulled the reins hard. The grey horses veered, and their hooves rang on the cobbles, and the cart swung sharply to the left, into the narrow river road that nobody had shown on any map. It rolled down the slope, fast and jolting, toward the quay, toward the dark gap between two warehouses where no cart should ever have gone.
+
+The crowd began to shout.
+
+Lysette did not move.
+
+She saw the driver's face, small and pale, turned back over his shoulder toward the avenue. He was looking up. He was not looking at the crowd, or the banners, or the Seal men at the corners.
+
+He was looking up at the north tower.
+
+At the big window.
+
+At her.
+
+He lifted one hand from the reins, slowly, and touched the brim of his cap.
+
+Then the cart went down the river road, out of sight, into the grey shadow of the warehouses, and the shouting in the crowd rose and fell like the sea, and the band began, quite suddenly, to play.
+
+Lysette stood at the window with her list pressed to her chest, and her heart beating fast and hard against the brass device under her coat.
+
+*The seventh cart takes the wrong turning*, she wrote, in small square letters, carefully, with her hand perfectly steady.
+
+*It turns where no cart should turn.*
+
+She underlined it twice.
+
+Then she turned from the window, and picked up her coat, and went down the tower stairs two at a time, toward the gate, and the river, and the one boy in the city who had been told to stand in the wrong place.

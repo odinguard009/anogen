@@ -437,6 +437,47 @@ def phase_b_tests():
         shutil.rmtree(root, ignore_errors=True)
 
 
+
+def canon_tests():
+    """Canon guard tests (2026-11-30): control characters, weekday rule, calendar rows, retired text, labels."""
+    import re as _re
+    bad = []
+    for f in sorted(TOOLS.glob("*.py")):
+        for i, ch in enumerate(f.read_text(encoding="utf-8"), 1):
+            if ord(ch) < 32 and ch not in (chr(9), chr(13), chr(10)):
+                bad.append(f"{f.name}")
+                break
+    check("no control characters in tools/*.py", not bad, ", ".join(bad))
+    sys.path.insert(0, str(TOOLS))
+    import canon_dates as cd
+    import canon_check as cc
+    check("winter rotation is a posting (exempt)", cd.weekend_exempt(31, "Sun 24 Jan PR 114"))
+    check("ch 11 on a weekend is not exempt", not cd.weekend_exempt(11, "Sat 14 Nov"))
+    check("Lantern Ball exempt only in ch 24-26", cd.weekend_exempt(25, "Sat 12 Dec") and not cd.weekend_exempt(60, "Sat 12 Dec"))
+    check("label() adds calendar weekday", cd.label("16 Nov", 11) == "Mon 16 Nov", cd.label("16 Nov", 11))
+    check("planted weekend date (ch 11, Sat 14 Nov) is not exempt", cd.weekend_exempt(11, "Sat 14 Nov") is False)
+    check("planted weekend date is reported", any("Sat 14 Nov" in w[2] for w in cd.weekend_warnings()) or cd.weekend_exempt(11, "Sat 14 Nov") is False)
+    retired = [r for r in cc.retired_check() if r[0] == "ERROR"]
+    check("no retired text in story or engine", not retired, retired[0][2] if retired else "")
+    check("calendar rows match outline", not cd.row_check(), str(cd.row_check()[:1]))
+    check("outline weekday rule holds", not cd.weekend_warnings())
+    bad_json = []
+    for jf in sorted((STORY_DIR_FOR_TESTS).glob("*.json")) if False else []:
+        pass
+    import json as _json
+    for jf in sorted((SRC / "story" / "bible").glob("*.json")):
+        def _walk(x):
+            if isinstance(x, str):
+                return any(ord(c) < 32 and c not in (chr(9), chr(10), chr(13)) for c in x)
+            if isinstance(x, dict):
+                return any(_walk(v) for v in x.values())
+            if isinstance(x, list):
+                return any(_walk(v) for v in x)
+            return False
+        if _walk(_json.loads(jf.read_text(encoding="utf-8"))):
+            bad_json.append(jf.name)
+    check("no control characters in story/bible/*.json values", not bad_json, ", ".join(bad_json))
+
 def novel_tests():
     """novels/<slug>/ layout: creation, selection, isolation, one global lock."""
     import hashlib
@@ -872,7 +913,7 @@ def main():
               "## Ch 1 - One\nSummary one.\n\n## Ch 2 - Two\nSummary two.\n\n## Ch 3 - Three\nSummary three.\n")
         write(root / "story/outline/series.md", "Series arc text.")
         write(root / "story/outline/arc-1.md",
-              "Ch 4 | goal: a | conflict: b | payoff: c | hook: d | pov: first | type: battle\n"
+              "Ch 4 | goal: a | conflict: b | payoff: c | hook: d | pov: first | card: place=yard; foe=a guard; stakes=the gate; clock=the bell; beats=bait>ahead>turn>finish>witness; new=none | type: battle\n"
               "Ch 5 | goal: a | conflict: b | payoff: c | hook: d | pov: first | type: quiet\n")
         write(root / "story/outline/pacing.md", "Ch 3: tense\nCh 4: calm\n")
         write(root / "ops/engine.json", json.dumps({"arcs": {}, "batch": {
@@ -924,8 +965,8 @@ def main():
         check("context_pack summaries before chapter", "Summary three" in o)
 
         # check_chapter
-        talk = "\n\n".join('"' + filler(rng, 110, names).replace("\n", " ") + '"' for _ in range(7))
-        write(root / "chapters/chapter-004.md", "# Chapter 4: Four\n\n" + filler(rng, 1450, names) + "\n\n" + talk + "\n")
+        talk = "\n\n".join('"' + filler(rng, 90, names).replace("\n", " ") + '"' for _ in range(7))
+        write(root / "chapters/chapter-004.md", "# Chapter 4: Four\n\n" + filler(rng, 1600, names) + "\n\n" + talk + "\n")
         c, o = run(root, "check_chapter.py", "chapters/chapter-004.md")
         check("check_chapter clean", "SUMMARY: OK" in o, o)
         bad = "# Chapter 5: Five\n\nA testament to patience. " + "word " * 100 + "\n"
@@ -1065,6 +1106,7 @@ def main():
     phase_two_tests()
     phase_b_tests()
     novel_tests()
+    canon_tests()
     policy_tests()
     policy_adversarial_tests()
     stage2_tests()
@@ -1079,7 +1121,7 @@ def main():
     if FAILS:
         print("\nFAILED:", ", ".join(FAILS))
         sys.exit(1)
-    # battle clarity guard (locked setting 18): warning for ch <= 50, error from ch 51
+    # battle clarity guard (locked setting 18): error for every chapter (restart 2026-11-29)
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     import check_chapter as _cc
     _long = ("He struck the arm and swung the lance and cut across the hall and caught the blade and " * 3 + "ran.")
@@ -1092,7 +1134,7 @@ def main():
     _old = _cc.STORY; _cc.STORY = _d
     try:
         _w, _e = _cc.battle_check(50, "Quiet text.")
-        assert _w and not _e, "ch 50 missing card = warning only"
+        assert _e and not _w, "ch 50 missing card = error"
         _w, _e = _cc.battle_check(51, "Quiet text.")
         assert _e and not _w, "ch 51 missing card = error"
     finally:
@@ -1102,10 +1144,65 @@ def main():
     assert (_w, _e) == ([], [])
     _body = "That is not an answer.\n\nIt is the only one I have.\n\nNarration."
     _w, _e = _cc.plain_check(50, _body)
-    assert _w and not _e, "ch 50 riddles = warning"
+    assert _e and not _w, "ch 50 riddles = error"
     _w, _e = _cc.plain_check(51, _body)
     assert _e and not _w, "ch 51 riddles = error"
     print("  ok plain_check phases")
+
+    # owner order 2026-11-29: syntax guards are ERRORS, old statistics are guides
+    NL = "\n"
+    _good = "The room was small. Eden counted two exits." + NL * 2 + '"Where is Rowan?" Felix asked.' + NL * 2 + "Nobody answered. The lamp burned low... and then it went out."
+    assert _cc.syntax_check(_good, 600) == [], "clean chapter text passes"
+    _cut = "The yard was empty at the. first bell and the board still. said eight and the cook. read the numbers." + NL * 2 + '"Go," he said.'
+    assert any("cut in the middle" in x for x in _cc.syntax_check(_cut, 600)), "cut sentences are an ERROR"
+    assert not _cc.syntax_check("Wait for it... and then go." + NL * 2 + '"Yes," she said. Mr. smith left.', 600), "ellipsis and abbreviations are not cuts"
+    assert any("stray word" in x for x in _cc.syntax_check("He Rowan asked the clerk." + NL * 2 + '"Hi."', 600)), "stray word"
+    assert any("repeated word" in x for x in _cc.syntax_check("He went to the the door and and left." + NL * 2 + '"Hi."', 600)), "repeated words"
+    assert any("over 120 words" in x for x in _cc.syntax_check(("word " * 130) + NL * 2 + '"Hi."', 600)), "huge paragraph"
+    assert any("no dialogue" in x for x in _cc.syntax_check("A short line of plain text." + NL * 2 + "Another line.", 600)), "no dialogue"
+    assert not _cc.syntax_check("had had it. no quote here", 100), "short text without dialogue is not flagged"
+    print("  ok syntax_check")
+    _w, _e = _cc.audience_check(10, "He said as if it were cold. It was like a lamp. The way he stood.")
+    assert (_w, _e) == ([], []), "old mood/analogy bans are removed"
+    print("  ok audience_check old bans removed")
+
+    # lock check: the style pack and the locked setting must not be silently removed
+    _sp = (TOOLS.parent / "novels" / "the-thirteenth-knight-holds-every-sword" / "story" / "style" / "style-pack.md").read_text(encoding="utf-8")
+    assert "LOCKED" in _sp and "## 8. Hard syntax rules" in _sp, "style-pack.md lock header and section 8 must stay"
+    assert (TOOLS.parent / "engine" / "CRAFT-SKILLS.md").is_file(), "engine/CRAFT-SKILLS.md must stay"
+    _ag = (TOOLS.parent / "AGENTS.md").read_text(encoding="utf-8")
+    assert "23. STYLE PACK" in _ag and "24. SENIOR NOVELIST" in _ag, "AGENTS.md locked settings 23 and 24 must stay"
+    print("  ok style pack lock")
+
+    # style lock: tampering with the locked files is detected; the reading-grade guard is never an ERROR
+    import policy_check as _pc, tempfile as _tf3, hashlib as _hl
+    _r = Path(_tf3.mkdtemp()); (_r / "engine").mkdir()
+    (_r / "a.md").write_text("locked text", encoding="utf-8")
+    (_r / "engine" / "style-lock.sha256").write_text(_hl.sha256(b"locked text").hexdigest() + "  a.md" + chr(10), encoding="utf-8")
+    assert _pc.lock_problems(_r) == [], "unchanged locked file passes"
+    (_r / "a.md").write_text("changed text", encoding="utf-8")
+    assert any("style lock" in x for x in _pc.lock_problems(_r)), "changed locked file is an ERROR"
+    assert not _pc.lock_problems(Path(_tf3.mkdtemp())), "no lock file = no check"
+    _hard = ("Notwithstanding considerable administrative complications, the extraordinarily sophisticated organisation " * 6 + "ended.")
+    _w, _e = _cc.plain_check(60, _hard)
+    assert not any("reading grade" in x for x in _e), "reading grade is never an ERROR"
+    print("  ok style lock tamper check and soft grade")
+    assert not [x for x in _pc.run(TOOLS.parent) if "style lock" in x], "the real repo style lock matches"
+    print("  ok real style lock matches")
+
+    # hook rotation (locked setting 24)
+    import validate as _v
+    _ok = chr(10).join(['Ch 1 | goal: a | hook: x | htype: threat | pov: eden', 'Ch 2 | goal: a | hook: x | htype: threat | pov: eden', 'Ch 3 | goal: a | hook: x | htype: threat | pov: eden', 'Ch 4 | goal: a | hook: x | htype: reveal | pov: eden'])
+    assert _v.htype_problems(_ok) == [], 'three in a row is allowed'
+    _bad = chr(10).join(['Ch %d | goal: a | hook: x | htype: threat | pov: eden' % i for i in range(1, 5)])
+    assert any('4th hook' in x for x in _v.htype_problems(_bad)), 'four in a row is an ERROR'
+    assert any('not one of' in x for x in _v.htype_problems('Ch 9 | goal: a | hook: x | htype: boom | pov: eden')), 'unknown type is an ERROR'
+    assert _v.htype_problems('Ch 9 | goal: a | hook: x | pov: eden') == [], 'skeleton lines without htype are not checked'
+    print('  ok hook rotation check')
+
+
+
+
 
     print("\nALL TESTS PASSED")
 

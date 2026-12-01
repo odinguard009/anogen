@@ -1,95 +1,193 @@
-# Chapter 19: Joke Forty-One
+# Chapter 19: The Bake
 
-The cooking club took the east kitchen on Friday afternoon because the Ball was nine days away and Rowan had volunteered the group before anyone could stop him. He said a lantern needed a cook, and Clara said a lantern needed wire, and Rowan said both. Lysette wrote attendance in her book because volunteering for a club was not the same as attending class.
+> "The cooking club regrets nothing. The east kitchen regrets everything." - Hallowcrest incident report
 
-Seraphine arrived with a basket of small tins and a ribbon in her hair. Felix came behind her with a bag of flour on his shoulder and a card in his hand. "Joke nineteen," he said, and Seraphine said nineteen was bad luck and he should start at twenty, and he said the number was the joke. She took the flour from his shoulder and carried it herself because the bag was heavier than it looked.
+The cooking club had asked for the group's help, and Rowan had said yes before anyone could stop him.
 
-Eden stood at the door with a list of supplies in his hand that Rowan had given him and that he had not agreed to hold. He read it twice. "There is no wire on the list."
+"We will make the sweets for the Ball," he announced at breakfast, standing on his bench, with a spoon in one hand like a sword. "All of them! For Lance Nine! The whole group will bake together. It will be a brilliant team-building exercise. Clara says so. I asked her, and she said *mm*, which is the same as yes."
 
-"No wire," Rowan said. "Clara said wire and I said both and then I forgot the wire."
+"Clara did not say yes," said Felix, from the next table.
 
-Clara put her staff in the corner and rolled up her sleeves. "I will fix the wire later."
+"She did not say no," said Rowan, delighted. "That is a yes in the old way."
 
-"You cannot fix wire with a staff," Lysette said.
+Lysette had her hand over her eyes. "Get down from the bench, Rowan."
 
-"She can fix more than wire," Eden said. He put the list on the table because that was where lists went. Seraphine looked at him for two seconds and then looked away because he had said something kind in a room full of people who would notice.
+Clara gave Rowan the last piece of bread. He smiled at her, and she pretended not to see.
 
-The club had six tins, two bowls, one wooden spoon with a crack in it. A cookbook that had been written for a kitchen with a different oven. Rowan put the tins in a row and counted them twice. Seraphine turned the cracked spoon over and said a crack in a spoon was a sign of character. Felix wrote that down as joke twenty, and Seraphine said she had been saving twenty for something better. Felix said the crack had used it first.
+"Not until the bake is approved," said Rowan. "It is in the rules. The Committee says a group must have a project, and a project must have a plan. I have a plan. It has bread in it."
 
-Clara arrived late with flour on her skirt and a ribbon on her staff. She took the cracked spoon and held it up to the light, and said that a crack in a wooden spoon was where the cook's hand learned to stop, which was not the same as character. Seraphine said that was joke twenty-one, and Clara said she had not been joking. The two of them looked at each other for three seconds before Clara laughed.
+"Get down from the bench," said Lysette, "or I will write you a warrant for standing on furniture."
 
-The oven was old and ran on a mana stone the size of a loaf. The club's instructor had left them alone with it because sixth-years were trusted with fire and fifth-years were not. Somebody had left a note saying do not turn the stone past the second mark. Rowan turned it to the fourth mark because the recipe said hot.
+Rowan got down. He looked pleased about it.
 
-The recipe said hot for a soufflé, and the cookbook had been written for a different oven in a different kitchen. The tins were too shallow and the flour was too wet and the eggs were from the lower city and small. Clara tried to heal a burn on Rowan's thumb. The skin closed and then opened again because she had not been paying attention. She put her hand on the table and held it there until the shaking stopped. Lysette inspected the kitchen with a form because that was what she did when a room had too many people in it. She wrote east kitchen, year five, open flame, and then wrote six names in a column. When she got to Eden's name she stopped and asked him why he was holding a list that belonged to Rowan. He said Rowan had given it to him. She wrote that down too because a person holding a list was a person who could be blamed for it.
+* * *
 
-Felix came over with the flour bag and put it on the table. The bag fell over and spilled a white line across the wood. Seraphine drew a crown in the flour with one finger. Lysette wrote flour on the floor in the form and then crossed it out because the kitchen floor was not a rule matter. Felix said the crown was joke twenty-two, and Seraphine said it was the same crown as on the black card and she did not want to think about that before lunch.
+The east kitchen was a long stone room at the back of the dining hall. It had six iron ovens in a row, each one as tall as a man, and a row of tables down the centre covered in flour and dirty bowls. A notice on the far wall said KITCHEN CLOSED FOR REPAIR, and under it someone had written, in small careful letters, *Repair pending since the spring.*
 
-"East kitchen, year five, open flame," she said, writing. "Who turned the stone?"
+The cooking club's president was a senior with a fork stuck in her hair. She met them at the door with a clipboard that had more crossings-out than writing on it.
 
-"I did," Rowan said.
+"You are the Lance," she said. "The one with the Committee officer."
 
-"Did you read the note?"
+"I am the Committee officer," said Lysette, stepping forward with her own clipboard. "I am here to inspect the kitchen before any food is made. Fire exits. Gas valves. Electric wires, if there are any. Storage of flour. Oven temperatures."
 
-"I read a four." He held up four fingers and then put them down. "The recipe said hot."
+"There is no gas," said the president. "There is coal. And the ovens are all right."
 
-Seraphine tipped a tin into the oven and shut the door. The door did not latch because the hinge had a coin under it from a previous term. The tin slid, and the batter hit the hot stone. The steam went up in one white sheet. Eden saw the stone's light jump to the fifth mark and he saw the oven door begin to swing open. He did not think about it because he had already moved.
+"Then you will show me the coal."
 
-He tapped Exa's ring once and the lance opened into a tall flat shield with the raised ring on the front. He put it in front of the oven door and pushed the door shut with the shield edge. The heat went into the iron and stopped. The kitchen filled with the smell of burnt sugar. Nobody in the room had seen the shield because Lysette was writing and Seraphine had her back to him and Rowan was looking at his thumb and Clara was looking at her hands.
+The president sighed, and led the way to a small iron door at the back of the room. Lysette looked into the coal store with a torch, and wrote something very fast on her form.
 
-"What happened?" Rowan asked.
+"The coal is too close to the flue," she said.
 
-"The door swung," Eden said, and he tapped the ring once and the tall shield folded into a black lance. He put the lance in its case on the table where a knife should have been, and nobody noticed that either.
+"It has always been too close to the flue."
 
-Lysette looked up from her form. "You stopped it."
+"Then it has always been a fire risk," said Lysette, not unkindly, but without any give at all. "Move it, or I will mark this kitchen unsafe."
 
-"My shield did."
+The president looked at her for a while, then picked up a shovel and began to move the coal.
 
-"You were holding the shield." She wrote another line and underlined it once. "I saw the steam stop in the air."
+Eden stood at the end of the room, by the fire door, and watched the flue. It ran up the wall in a thick black pipe, and at the top it bent sharply to the left. Its metal was hot. He could see the heat shimmer above it. He noted that, and did not say anything about it, because nobody had asked him.
 
-"It was the door."
+* * *
 
-"It was you." She said it flat and went back to the form. Eden did not answer because answering would have made it a fact in the room and the room had too many people in it already.
+Clara took the first oven.
 
-Rowan took the cookbook and read the next step aloud, and the next step said fold. Nobody in the room knew what fold meant with a wooden spoon that had a crack, and Seraphine said it meant to be gentle. Lysette said it meant to move the spoon one way and not the other. Clara said it meant to stop when the batter looked like a soft hill. Rowan said all three sounded the same to him and put the spoon in the bowl.
+She did it with great calm. She tied her auburn hair up in a knot, pulled a clean apron over her blouse, and stood still in front of the oven door while everyone else argued about the recipe. Then she said, quite clearly, "I will do the bread, if no one minds."
 
-The soufflé was dead. Seraphine opened the oven after four minutes and took out a flat burnt pancake in a tin. She held it up and said joke forty-one, which was the number she had been saving for something important. Felix looked at it for two seconds and wrote the number on a card.
+"You can do bread?" asked Rowan, astonished.
 
-"That is not a joke," Felix said. "That is food."
+"I have made bread every Sunday since I was eight," said Clara. "My aunt taught me. She said that bread is the one thing you can make that always comes out right, if you do not rush it."
 
-"It is both." Seraphine put the burnt pancake on a plate and broke a piece off and ate it, and made a face. Felix wrote joke forty-two on the card because the face had been better than the pancake.
+She did not rush it. The dough rose slowly under her hands. The oven warmed. The smell of fresh bread began to drift through the room, warm and yeasty and golden, and even the president stopped arguing to sniff the air.
 
-Clara healed Rowan's thumb properly this time and took a cup of tea from the shelf. She sat on the step by the door with her staff across her knees. Rowan sat beside her and asked if she wanted to go to the Ball with him. She said yes before he had finished the question. He went red and stood up too fast and knocked a spoon off the table. The spoon hit the floor and made a sound that everybody in the kitchen heard.
+"Perfect," said Clara softly, and smiled at the loaf.
 
-Lysette put the spoon back on the table and looked at Rowan. "You asked her."
+Felix came in at that moment, dragged through the door by Seraphine. She had one hand tight on his sleeve and a dusting of flour already on her nose.
 
-"I did."
+"We are going to make soufflés," Seraphine announced to the room. "Everyone must help. Felix will whisk. Felix is good at whisking. He has arms like a pigeon."
 
-"Again?"
+"I am not a pigeon," said Felix, with dignity, looking at the bowl she shoved into his hands.
 
-"Once." Rowan put one hand on his hair. "She said yes."
+"You are a pigeon," said Seraphine. "You just sit on things and make a noise. Now whisk."
 
-"I heard." Lysette shut the form and put it in her book. She did not write the sentence about Rowan and Clara because it was not a rule breaking and the form had no box for a boy going red. She looked at Eden instead and found him putting the lance case back on his back.
+Felix whisked. He did it badly, with his elbows out, and white foam flew up over the edge of the bowl and landed on Seraphine's hair. She shrieked with delight and put a finger into the bowl and flicked the foam back at him.
 
-"Where are you going?"
+"Seventy-two!" she cried. "Seventy-two, Felix! That is a joke about your elbows!"
 
-"Away."
+"You are cheating," said Felix, with foam on his nose.
 
-"The kitchen is a mess."
+"I am a princess. I cannot cheat. It is against the rules of the court." She looked at him sideways, with her eyes bright. "Keep whisking. I want the soufflés to rise."
 
-"You are better at forms than I am." Eden went to the door. Seraphine stepped in front of it with a burnt tin in her hand and a smile that had nothing behind it.
+Felix whisked, and blushed, and did not say another word.
 
-Felix counted the plates on the table and said there were six and six people and one plate was broken. Lysette said a seventh plate meant a seventh person and she would not have it, and Rowan said a seventh plate was lucky. Clara said a seventh plate was more washing, and Seraphine put the burnt pancake on the seventh plate and said that settled it. Felix wrote down that the seventh plate had been settled and gave the card to Seraphine, and she put it in her sleeve without reading it.
+* * *
 
-"Who did you invite to the Ball?" she asked Lysette over her shoulder.
+Clara's soufflé came out of the oven flat.
 
-Lysette had the form in her hand and her pen still in it, and she did not look up. "Nobody."
+She looked at it in dismay. It was a grey, sad disc on the baking tray, with a single crack running across the top like a dry river.
 
-"Nobody is not an answer." Seraphine put the tin on the table and waited. The kitchen went quiet except for the oven cooling and Felix writing on his card.
+"It did not rise," she said quietly. "I did it right. I did everything right."
 
-Lysette wrote one word in her book and shut it. "I am deciding."
+"It is only a soufflé," said Felix, peering at it over her shoulder. "It is not your fault. It is the oven."
 
-"Then decide quickly." Seraphine went back to the tins. Felix took the card from the table and put it in his pocket. Eden walked out of the kitchen with the burnt-sugar smell on his coat and the tall shield's cold still in his hand.
+"The oven is fine," said Lysette, from the end of the room. She was writing on her form again. "The coal is too close to the flue. It is heating the wall. The heat is coming in sideways, so the air in the oven is not even."
 
-The hall outside the kitchen had a high window at the east end. The light came through it in one long bar that lay across the floor at Eden's feet. He stopped in that bar because a thing lit from one side had an edge. An edge was a road, and he did not take the road because there were too many people in the hall. He counted four students crossing the light and two prefects with clipboards and one clock that ran fast. Then he walked out of the bar and into the ordinary dark of the corridor.
+"Well, that is the flue's fault," said Rowan, trying to help. "Nobody does anything about the flue. It is always there, on the wall, sulking." He patted the pipe with one hand, hard. "Bad flue. Stop it."
 
-At the door he stopped and looked back. Lysette was still at the table with the form in front of her and the pen in her hand. The line she had written about the steam stopping in the air was still there. There was a second line under it that he could not read from the door. He counted the two lines and went out into the hall. The bell for evening class rang once behind him, and joke forty-one stayed in the east kitchen with the burnt pancake on its plate. The plate stayed on the table until the prefect came to clean it and wrote burnt offering on the club sheet, which Seraphine said was joke forty-three and the best one yet. Felix wrote it down on the back of a card and gave it to her. She kept it because he had given it to her and not because it was a joke. The evening bell rang twice, and the kitchen went quiet with one burnt plate and one form that had a line about steam stopping in the air and a second line under it with a name that no one had written in a lesson book, and the prefect took the form away to the office where forms like that were kept.
+The flue made a low, deep noise, like an animal clearing its throat.
+
+Eden looked up.
+
+He saw the pipe at the top of the wall. He saw the place where it bent sharply to the left. He saw a thin, dark line of soot creeping across the join, and the faint grey shimmer of heat around it.
+
+He saw the spark.
+
+It was small. It was the size of a grain of sand, and it came out of the join and hung in the air for a moment, bright and orange, like a star that had lost its way.
+
+"Get down," said Eden.
+
+He did not shout it. He said it in the flat, calm voice he used for fights, and it carried across the kitchen in a way that made everyone stop talking.
+
+Lysette looked up from her form. She saw his face. She dropped her pencil and ran.
+
+Rowan was still patting the flue. Clara was reaching for the bread. Felix had his hand on Seraphine's arm, and Seraphine was laughing.
+
+The spark reached the coal.
+
+* * *
+
+The explosion was not large, but it was loud.
+
+It came from the coal store in a single hard punch of noise and heat. The fire door blew open. A black cloud came out of it, rolling across the floor, thick with soot and hot air and flying grit. The flue above it cracked, and a shower of brick powder fell onto the tables.
+
+Eden was already moving.
+
+He had seen the cloud start. He had seen the direction it would take, and the place where it would come through the open door into the room. He had no time to think about it. He called the tall black shield, **[Exa]**, up out of his shadow, and it opened with a single flick of his thumb on the ring.
+
+He did not step in front of the cloud. He stepped beside it.
+
+The shield went up in the doorway, tall and flat and black, and the force of the blast hit it square.
+
+It did not move. It did not even shake. The hot wind and the soot came up against its face, and then they were pushed sideways, around the edges, up toward the ceiling, and away from the tables. Behind the shield, the room was filled with a roaring, hot, grey-black wind. In front of it, the air was almost calm.
+
+Eden held the shield for three seconds. Then four. Then the wind dropped, all at once, and the cloud thinned into a slow drift of soot falling like black snow.
+
+He lowered the shield.
+
+When he looked round, the room was full of coughing people. Clara had her apron over her face, and Rowan was on his knees with flour in his hair, roaring with laughter at something nobody else had noticed. Felix was on the floor under a table, holding Seraphine against his chest. Seraphine was not laughing now. Her hands were white and shaking on his coat.
+
+Most of the room had been looking at the coal door, or down at the floor, or at their own hands. Only Lysette had seen the shield.
+
+Lysette stood at the far end of the room, by the coal door, with her form still in one hand. Her face was black with soot. Her braid had come undone, and a grey smear ran across one cheek. She was staring at the shield.
+
+Nobody was hurt. Eden checked, quickly, by sight. There was a cut on Rowan's wrist, no deeper than a scratch. There was a bruise coming up on Felix's shoulder. Everything else was covered in grey soot.
+
+"Oh my goodness," said the cooking club president, from behind a table. She was holding a tray of ruined cakes against her chest. "Oh my goodness, the coal. The flue. The whole wall."
+
+"Luck," said Eden.
+
+He said it to the room. He closed the shield with a click of the ring, and the black surface folded back down into his shadow, and it was gone.
+
+"It was luck," said Eden again. "The wind went the other way."
+
+Nobody argued. The president was too busy weeping over her cakes. Rowan thought it was the best thing he had ever seen, and said so loudly. Seraphine said nothing at all, but she looked at Eden for a while before she turned away and began to brush the soot from Felix's coat.
+
+* * *
+
+It was an hour before the Committee had finished writing the report.
+
+Lysette wrote it in the corridor, with her back to the wall and her black book open on her knee. She had changed her apron, and washed her face, and tied her hair back up. Her hands were steady. Her voice was flat and calm.
+
+"Cause: coal stored too close to a flue. Flue overheated. Spark ignited coal powder in the store," she read aloud, without looking up. "Injuries: one scratch, one bruise. Property: six cakes, one flue, one wall. Intervention: unknown."
+
+"Unknown," said Eden.
+
+"I cannot write *a boy with a shield*," said Lysette, still writing. "The president would faint. And the Discipline Committee does not have a box for shields." She paused. "I wrote *luck*."
+
+"That is what I said."
+
+"I know what you said. I heard you." She finished the line and closed the book with a snap. Then she looked up, and her face was smudged with soot again, though she had not touched it. "It was not luck, Wren. You knew where the wind would go before it went there."
+
+Eden said nothing.
+
+Seraphine came up the corridor at that moment, with Felix trailing behind her, both of them carrying a tray of biscuits that had survived the blast in one piece. Seraphine's face was pink and cheerful now. Her eyes were red at the rims.
+
+"Lysette," she said sweetly. "I have been thinking."
+
+"Oh no," said Felix, under his breath.
+
+"I have been thinking," said Seraphine, "about the Ball. It is in a week. And I was wondering, since everyone is going, who you are going to take. Now that the Ball is so close, and you have been so very busy, and you have been looking at Eden for ever such a long time." She offered Lysette a biscuit. "Who are you going to go with?"
+
+Lysette took the biscuit. She held it still between two fingers.
+
+She did not answer.
+
+Across the corridor, Rowan had come out of the east kitchen with a flour-white face and a bandage on his wrist, and he was staring at the grey smear on Lysette's cheek with his head on one side. He opened his mouth.
+
+"Lysette," he began. "You have a little—"
+
+"I know what I have," said Lysette sharply, and turned away.
+
+Rowan closed his mouth. He looked at Eden, puzzled, and then shook his head and went back into the kitchen to find the cakes.
+
+Eden looked at Lysette's back, straight in the corridor, and at the biscuit in her hand that she had not eaten.
+
+He did not say anything. But he thought, for the first time that day, that the Ball was going to be harder than he had expected.

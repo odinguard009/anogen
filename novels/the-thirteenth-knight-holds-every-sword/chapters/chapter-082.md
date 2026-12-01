@@ -1,18 +1,227 @@
-# Chapter 82: The Empty Page
+# Chapter 82: A Pale Outline
 
-The sweep began at the first bell with two Seal officers at the. gate and a clerk who wrote a name on a sheet for every. student who passed through it, and Lysette stood at the end of the. corridor with her book under her arm and watched her mother direct the. officers with two fingers and a sentence that had no question in it,. which was how a person who had been in the Seal for twenty. years moved a room without raising her voice, and Lysette had learned the. gesture at nine and had spent four years trying not to use it. herself. The form on the clerk's board had a box for the name and. a box for the house and a box for the time of arrival. and no box for what the officer wanted to know, and the students. went through the gate in pairs and gave their names because a student. who refused a form was a student whose house master would be called,. and the officers wrote nothing down except the names because a form with. no box for a question was a form a clerk could not ask. from, which was how a sweep got the appearance of an attendance check. and the use of a search, and Lysette wrote the hour in her. book and underlined it once because a thing that had two uses was. a thing she wanted to remember with a mark under it.
+The Seal questioned the students one at a time, in the library, with the doors shut.
 
-Rowan was questioned at the third bell because he had been near the. arena lamps during the Lists and his name was first on the Committee. list, and he answered the officer in four short sentences because he had. been taught by Clara in the yard that a person who gave a. long answer to a short question would be asked a second question, and. the officer asked him whether he had seen a light in the arena. that he could not explain, and Rowan said he had seen lamps and. a flag and a boy who had won a bout by moving his. feet, which was a true answer and a safe one and not the. one the officer had wanted, and the officer wrote the word no on. his sheet because a clerk wrote the answer that fit the box and. the box had only room for yes and no, and Rowan came out. of the room with his face open and his jaw set and his. hand on his spear, which was how a boy who had been asked. a question about something he had not seen came out of a room. looking like he had been asked a question about something he had. seen, and Lysette watched him go down the corridor and wrote one line. in her book about the set of his jaw and crossed it out. before she had finished writing it, because a line about a person's face. was a line a clerk would say was not a fact and she. had been trained to write facts, and she had also been trained to. cross out the lines that were not facts and leave the crossing visible,. which was how a book kept a thing without giving it a name.
+They had taken the long oak table at the far end, under the high windows. They had put a clean white cloth on it, and a glass of water, and a row of sharp pencils laid out in a line like surgical instruments. A clerk sat at one end with a register. An officer sat at the other, with a folder open in front of him. Garrow did not sit at all. He stood by the window, with his notebook in his hand, and watched each face as it came through the door.
 
-Seraphine was questioned after him because her name was on the same list. from the spring and because a master had told the officer that a. count had been written on her hand for four years and a person. who kept a count might have kept another one, and the officer asked. her what the count was for, and she said it was for jokes. and that the number one hundred and forty-four had been reached that week. and that a joke counted was a joke that had been told, which. was a true answer and a safe one and also a joke, and. the officer wrote the number on his sheet because a clerk wrote down. a number even when he did not know what it counted, and Seraphine. came out with her hand held up where the count was written and. said to Lysette that a Seal officer who wrote a joke count on. a form was a Seal officer who would be asked by his chief. what a joke count was doing on a form, and Lysette said the. officer would write the word irrelevant beside it and file it, and Seraphine. said an irrelevant number was a number that had been written down anyway,. which was how a joke survived a sweep, by being filed in the. wrong box where nobody would look for it twice.
+Lysette watched from the Committee room, through the small glass panel above the library door.
 
-Felix was not questioned because he was rank nineteen and the list had. only four names, and he stood at the end of the corridor with. his hands in his pockets and a card in his hand and watched. the officers write the names of other people, and when Lysette came past. he said the sweep would have taken four names and written down three. because a person who asked a question about a light in an arena. had already been told the answer before they asked it, and she asked. who had told him that, and he said a clerk on the gate. had said the list was prepared in the autumn and that a list. prepared in the autumn was a list a person could answer in advance. if they had heard the question before, which was how Felix gave a. thing to Lysette that she had already known and had not wanted to. write down, and she took the card from his hand and read the. three names on it and gave it back because a card with names. on it was a card that would become a form if she kept. it, and he put it in his pocket and said a card given. back was a card that had not been read, and she said that. was what she had wanted, which was how two people agreed not to. have seen the same thing.
+Eden poured Lysette a cup of tea from the pot on the stove. She wrapped both hands round it and did not say thank you, but she drank it all.
 
-Her mother came up the corridor at the fifth bell with the clerk's. sheet in her hand and a face that had not changed since the. gate, and she asked Lysette for her notes on the Lists because a. task force that had been given a form with an empty box would. look for a book with a full one, and Lysette gave her the. book because a daughter who refused her mother a book in a school. corridor would be a daughter who would be asked about the book in. a room where other people were sitting, and her mother turned the pages. standing there with the sheet under her arm and stopped at the hour. where the word step had been crossed out and at the later hour. where the word shadow sat under a line, and she put one finger. on the space between the two lines and kept it there for four. breaths, and Lysette watched the finger and saw that it was the same. finger her mother used to point at a line on a form when. a thing had been written in the wrong box, and her mother said. a space between two lines was a space a person had left because. they did not yet know what joined them, and Lysette said it was. a space a person had left because the two lines did not join,. and her mother said a person who wrote two lines that did not. join was a person who had decided not to join them, which was. the first thing either of them had said all term that was not. about a form, and Lysette did not answer because an answer to that. sentence would have been a sentence about a boy who had stood in. white light in a snow-filled yard, and she was not going to say. his name in a corridor where the clerk from the gate was coming. up the stair with a fresh sheet, and her mother shut the book. and gave it back and said the task force would need a written. statement before the hearing, which was how a mother asked a daughter for. the one thing she did not want to give and then gave her. four days to find a way to give it, and Lysette took the. book with her band straight and her face set and wrote nothing on. the walk back to the hall.
+She had been given a chair in the corridor, beside the notice board, and a glass of water, and a polite instruction not to leave. She had accepted the chair. She had not accepted the instruction. Nobody had come to take it back.
 
-Okoru was at the fence with his stick in his hand and one. arm held inside his coat and he had watched the mother and daughter. at the corridor without looking at them directly, and he said a mother. who put her finger on a space in a book was a mother. who wanted the space filled by the person who had left it, and. Lysette said a space left empty was a space a person could keep. empty if they wrote enough around it, and Okoru said a space surrounded. by words was a space that would be read as a word by. the next person who looked at the page, which was how a master. told a girl that her column of hours and crossed-out words would speak. for her whether she wanted them to or not, and she shut the. book and held it under her arm because a book held shut was. a book whose pages could not be turned by a clerk coming up. the stair, and she went into the hall with her band straight and. her face set and the empty page in the middle of the book. waiting for a sentence she had not yet decided to write, which was. how a person kept a thing by leaving a space where it would. have gone and then carrying the space around for four days.
+The first to be called was Rowan.
 
-At the end of the sweep the clerk took the sheets from the. gate and the officers went down the street toward the ward office with. their boards under their arms, and a notice was pinned to the hall. door that said the Seal would conduct a second sweep before Founders' Day. and that emergency powers for the unmasking of unlawful orders had been granted. by the council that morning, which was a sentence with three words in. it that Lysette had been trained to file in three different boxes and. had never once seen in the same line before, and she read the. notice twice and wrote the hour in her book above the empty page. and underlined it once, and she stood at the hall door with the. book under her arm and her red band straight while the students went. past her talking about the second sweep and the cup that had not. been given to the masked boy and the cards in the lower city,. and the plain change in that day was small and she kept it. whole: a sweep had written three names from four, a joke count had. been filed under irrelevant, her mother had put a finger on the space. between a crossed-out word and a word under a line, and a council. had given the Seal the power to unmask an order that had kept. a boy at rank eight for four years, and she had left the. page empty and taken the book away with her, which was how a. girl who wrote everything down kept the one thing that mattered by not. writing it and then carrying the empty place where it should have been. into a room where other people would ask her to fill it.
+* * *
 
+He came through the door with his shield on his arm, because nobody had told him to leave it outside. His face was pink and anxious. His hair was standing up at the back, the way it did when he had been running his hands through it.
 
-The clerk who had taken the names at the gate came up the. hall stair with a fresh sheet and asked Lysette whether the Committee wanted. a copy of the three names, and she said the Committee had its. own list and had had it since the autumn, and the clerk wrote. the word declined on his sheet because a clerk who was told no. wrote down the no and went away with a sheet that said the. same thing as the one he already had, and he went down the. stair with the sheet held flat against his board, and the corridor kept. its ordinary smell of cold paper and wet boots after he had gone. He had written the word declined and gone down the stair., and Lysette. stood at the door with her book under her arm and watched the. empty page stay empty while the next bell was struck in the yard. below, which was how a person kept a space for four days by. doing nothing to it and knowing that the doing nothing was itself a. thing somebody would ask about.
+"Sir," he said to the officer, politely. "Is it about the beds? Because I did not touch anybody's bed. I was only sitting on mine."
+
+"Sit down, please, Rowan Tallis."
+
+Rowan sat down, heavily, on the wooden chair. His shield clanged against the table leg.
+
+The officer opened the folder. "On the night of the twenty-second of the month, where were you?"
+
+"In bed," said Rowan. "Snoring, I am told."
+
+"Between midnight and two?"
+
+"Yes. Except for the part where I went to the water fountain, because I was thirsty." He frowned, trying to remember. "And then I came back and went to bed again. My friend was asleep in the girls' wing. I know, because I asked the house mother in the morning if she had had a good night, and she said she had, and that was that."
+
+The officer wrote this down.
+
+"Do you know a man called Corran?"
+
+Rowan looked up. For a moment, his face went still. Then it crumpled, slightly, at the mouth.
+
+"No," he said. "I know a baker in the lower city. He gives you the end pieces for free if you ask nicely. But I do not know anybody who drives a cart."
+
+"Do you know a man called Hald?"
+
+"No."
+
+"Are you sure?"
+
+Rowan's hands tightened on the edge of the table. He looked at the glass of water, and then at the window, where Garrow stood with his notebook, still.
+
+"I am sure I do not know him," said Rowan, slowly. "But I think he may have been on the roof of the chapel. I saw a man there, once, when I was walking back from the fountain. He had a long thing on his back, and he was looking at the heir's bench, and I thought he was a gargoyle. My friend says I always think people are gargoyles." He stopped. "I did not tell anybody. I thought it was rude to say."
+
+The officer's pencil stopped.
+
+"Thank you, Rowan Tallis," he said. "That will be all."
+
+Rowan stood up. He looked, for one moment, at the door to the corridor, where Lysette sat with her list on her knee.
+
+Then he went out, and he did not look back at the window.
+
+* * *
+
+Lysette did not write it down.
+
+She sat still in the corridor chair, with the list open on her lap and the pencil in her hand, and she did not move the pencil at all. Rowan had given the Seal a true answer about the fountain, and a true answer about the bakery, and a true answer about the gargoyle. He had not given them my friend's name, or Felix's, or hers.
+
+The Committee had a rule. It was an old rule, written in the first year of the school, and it was in the handbook in a small black font.
+
+*The Committee records what is seen, and not what is feared.*
+
+Rowan had seen a man on a roof. He had not been afraid of him. He had only thought him rude.
+
+She did not write it.
+
+* * *
+
+Seraphine came through the door after a quarter of an hour.
+
+Felix came in with a loaf of bread under his arm and sat on the arm of Seraphine's chair. She moved her feet to make room for him, and did not complain.
+
+She had put on her best red coat and her red ribbon, and she walked into the library as if she owned it. She sat on the chair the officer pointed to, and crossed her legs, and folded her hands in her lap, and looked at Garrow with a bright, interested smile.
+
+"Good morning," she said. "I am so sorry. Is it about the bucket?"
+
+"The bucket?" said the officer.
+
+"Yes. The one that moved." Seraphine's eyes widened innocently. "On that day, in the yard. It went to the cook's stool, and then the stool went to a first-year, and the first-year went to the window, and then everybody was shouting and the cook dropped his ladle." She shook her head. "It was alarming, and I am sorry. But I did not do it on purpose. Not the window part."
+
+The officer looked at the clerk. The clerk looked at his register.
+
+"Ma'am," said the officer slowly. "We are not interested in buckets."
+
+"Oh, good," said Seraphine. "I am not interested in them either, really. They are heavy and they smell of soap." She leaned forward. "What are you interested in?"
+
+Garrow, at the window, turned a page in his notebook.
+
+Seraphine's smile did not change. But her eyes, briefly, went to the window, and to the notebook, and to the small neat mark that Garrow made in the margin of the page. Then they came back to the officer.
+
+"I am interested in the contest," she said. "And in the heir. And in who is paying for the new lamps." She tipped her head. "Do you know, nobody will tell me. Everybody says it is a secret, and then they look at their shoes."
+
+The officer closed his folder.
+
+"That will be all."
+
+"Are you sure?" said Seraphine. "I have a whole list."
+
+"Thank you," said the officer, firmly.
+
+Seraphine rose, with great dignity, and smoothed her coat. At the door she turned, and looked back at the window, and her eyes met Garrow's over the top of his notebook.
+
+She did not smile.
+
+She only said, quite clearly, "The stool was not mine, sir. I only borrowed it."
+
+Then she went out.
+
+* * *
+
+Lysette was called last, in the late afternoon.
+
+The officer did not ask her about the buckets, or the bench, or the blank page in her book. He asked her, politely, whether she had any statement to make about the younger students named in the Seal's register.
+
+"No," said Lysette.
+
+"No statement at all?"
+
+"The Committee records what is seen," said Lysette, "and not what is feared. I have seen nothing that is not already written in my list. I have feared nothing that I am prepared to write down." She set her pencil on the table, precisely, beside the glass of water. "If you would like my list, you may read it. You may not take it out of the room."
+
+The officer looked at Garrow.
+
+Garrow did not look up from his notebook. He only said, quite pleasantly, "Let her read it herself. She has a very good hand."
+
+The officer did not argue.
+
+Lysette stood, and walked to the window, and opened her list on the sill, and let them read it, line by line, in her small square letters. It was the same list she had shown the Committee for a month. It said the date, and the hour, and the number of crates, and the number of cards, and the names of the people who had walked past her desk and not looked at her.
+
+It did not say *Rowan*, or *Seraphine*, or *my friend*.
+
+It did not say *Eden*, except as a time.
+
+When the officer had finished reading, he closed the book, and handed it back.
+
+"You have been very thorough, Lysette," he said.
+
+"I was taught to be," said Lysette.
+
+* * *
+
+Her mother came to the school at dusk, alone, in a plain grey coat, with the black folder under one arm.
+
+She did not send a message. She did not wait at the gate. She walked up the path by the library, and in through the side door of the Committee room, and she shut the door behind her and sat down, without asking, in the chair by the window.
+
+She did not look at the lamp.
+
+"Your list," said her mother.
+
+Lysette gave it to her.
+
+Her mother opened it, and turned the pages slowly, with one finger. She read each line with her lips moving very slightly. She did not hurry. She stopped once, at a line about the bakery on the lower city, and tapped it, and went on.
+
+Then she came to the back of the book, to the page where Lysette had written the date of the first contest, and nothing under it.
+
+Her finger stopped.
+
+There was a pale grey mark on the paper.
+
+It was very faint. It had been made with a pencil, and then rubbed with the side of a thumb, so that the lines had softened and spread. But it was there. It was a rough outline, drawn lightly, with no detail inside it.
+
+It was the shape of a standing boy.
+
+It was exactly as tall as a boy's hand reaching up. It was exactly as wide as a boy's shoulders. And its edges were sharp, very clean, the way the gap in the light had been sharp, on the sand, in the replay.
+
+Lysette had not drawn it.
+
+She had not known it was there until this moment. She had been looking at the blank page, every day, for a month. She had seen nothing on it but the date.
+
+"Lysette," said her mother quietly.
+
+"I did not draw it."
+
+"No," said her mother. "I do not suppose you did." She laid one finger on the pale outline, very lightly, as if she were touching a sleeping child's cheek. "It is the shape of a light, is it not? A light that stood in the middle of a replay, after the boy had gone."
+
+Lysette did not answer.
+
+"You wrote it down," said her mother. "Then you crossed it out. Then you wrote it again, very small, in the corner, where nobody would look. And then you pressed too hard, Lysette, the way you always did when you were seven, and it came through the paper."
+
+She closed the book.
+
+"I am not going to ask you what it is," said her mother. "I am going to ask you one question, and you are going to answer it with a plain yes or a plain no." She folded her hands on the black folder. "Is the boy from the roof the one who stands in the light?"
+
+Lysette looked at the lamp.
+
+It was lit. It was steady. It threw its white circle across the table, over the list and the pencil and the pale grey outline in the corner of the blank page.
+
+"I do not know," said Lysette.
+
+Her mother's grey eyes did not change.
+
+"That is not a yes," said her mother. "And it is not a no. It is the first honest thing you have said to me in three years." She stood up, and smoothed her coat, and tucked the folder under her arm. "Keep the book. Keep it locked. And do not show that page to anybody in the Seal, not even Garrow."
+
+"Why?"
+
+"Because Garrow already knows what it is," said her mother. "And he has been waiting for you to be the one who says so."
+
+* * *
+
+On the next morning, a new notice appeared on the school board.
+
+It was printed on thick white paper, with the gold royal crest at the top. It was addressed to the schools of the city, and to the Seal's offices in the lower quarter, and to every household with a name on a Wall roll.
+
+It said that the Seal had requested, in the name of public safety, the grant of emergency powers over the lower city and the schools of the capital, for a period of six months. It said that the powers would include the right to search any building without warrant, to detain any student for seven days without charge, and to close any quay, road or school on the authority of the Thirteenth Vigil.
+
+It said that the request had been placed before the king.
+
+It was signed by Halberg.
+
+Lysette read it twice, standing by the board in her grey coat, with her list under her arm.
+
+Behind her, at the far end of the hall, somebody had pinned a small white card beside the notice. It had a grey edge, and a black thirteen inside a grey circle, very badly drawn.
+
+*The Vigil is requested to attend the king's study on the third day.*
+
+Lysette did not touch it.
+
+She took out her pencil, and wrote the date, and the hour, and the words *emergency powers* at the bottom of a clean page. Then she looked for a long time at the small square of pale grey pencil in the corner of her old book, which she had not yet been able to rub out, and which was the shape of a boy standing in the light.
+
+The king had been asked to sign.
+
+She knew, from the way Garrow had looked at her across the library, that he would.

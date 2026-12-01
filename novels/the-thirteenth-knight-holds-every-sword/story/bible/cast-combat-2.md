@@ -19,7 +19,7 @@ Never fights in public; two throwing quills and an eye for exits. Spotlight: 192
 Bertram: teaspoon, garrotte, and silence; a door opens and someone is simply gone. Greta: ladle and shield-captain's footwork; holds kitchens like keeps. Spotlight: 163 kitchen ambush; 661 the household "invades" the capital.
 
 ## The Tutor (Melchsee's echo)
-Never fights Eden for real; spars on the board's edge with a single shadow-cane, showing the form Eden needs next. Rhythm of a chess master. Spotlight: 720 shows Eden the Throne by fighting him one last time.
+A soul of the Void, always in black armor (void-knights.md). Never fights Eden for real; spars on the board's edge with a single shadow-cane, showing the form Eden needs next. Rhythm of a chess master. Spotlight: 720 shows Eden the Throne by fighting him one last time.
 
 ## Ten retainers: see combat-style.md. Gorrath (tower shield, voices) gets spotlights at 23, 622 and 744 (holds a collapsing road alone).
 

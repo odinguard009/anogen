@@ -16,12 +16,12 @@ This file is a setting, not a chapter edit. It applies to every future chapter u
 3. Do not use a literary comparison that only works in English. A comparison must name two things the reader can see.
 4. Do not use a rare word to be elegant. Use the plain word, even if the sentence is less "beautiful".
 5. Every special word (job, group, place, ability, title, creature) gets one plain sentence of explanation at first use. If the word could be mistaken for something else, say what it is NOT. Example: "Lance Nine, a group of five students, not a weapon."
-6. One idea per sentence. Prefer 8–13 words. A sentence over 18 words must be split.
+6. One idea per sentence. Mostly 6-12 words, with some very short ones. A sentence up to about 20 words is fine to explain one idea; never cut a sentence in the middle or chain many ideas with commas.
 7. Dialogue carries one idea per line, with a plain tag: "he said", she asked", "Eden said".
 8. Repeat the same plain word for the same thing. Do not swap synonyms to avoid repetition.
 8b. When a canon word is harder than an everyday word, use the everyday word in narration. Example: write **group**, not *lance*, for a team of students. Keep the canon word only as a name on first use, with a plain explanation.
-8d. Describe by seeing and doing, not by analogy. No *rectangle*, *knuckle*, *pale/clean edge*, *grey-blue*, or *the way it...* for a thing. Write the action, the object, one visible detail, then the name.
-8c. Do not describe a mood with a comparison. Say what a person sees, does, or says. Example: not "the air was thick with waiting", but "the men stopped talking and looked at the gate."
+8d. Describe a thing by what the reader sees and what the character does, then give the name.
+8c. Prefer a clear body tell or action to a mood comparison ("the men stopped talking and looked at the gate"). A short plain narrator remark is allowed.
 9. No slang that needs cultural background. No wordplay that needs English grammar knowledge.
 10. Keep the story exciting. Simple language does not mean a simple plot.
 

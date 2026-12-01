@@ -1,10 +1,19 @@
 # Academy
+# Days
+# Garrison
+# Lances
+# Months
+# Months (calendar.md)
+# Names added in ch 6
 # Nations
 # Orders
+# Owner additions 2026-11-29 (gear, Forms, enemy)
 # Owner orders 2026-11-25 (power system, tech, planet-mind, attacks, Unbind)
 # People
 # Places
 # Powers, relics, concepts
+# Titles
+# Titles and offices
 Abdication
 Admiral
 Aethra
@@ -14,19 +23,15 @@ Aiwa
 Akizane
 Akizane Imperial Isles
 Alaric Dunmore
-Bell Lane
-Solmarch Central Telephone Exchange
 Aldous
 Aldric
 Aldric Argentine
 Ama
-Hearthwrights
 Ambrose
 Ambrose Kell
 Archduke
 Archmage
 Argent Dawn
-Crownguard
 Argentine
 Arkady
 Arkady Belozerov
@@ -47,7 +52,6 @@ Aurelis See
 Aurelune
 Aurenmark
 Awakened
-Tidewatch
 Back-Trail
 Bastien Ardenne
 Bastion
@@ -56,15 +60,16 @@ Beatrix Hollen
 Beginning
 Bell
 Bell Assessment
+Bell Lane
 Bell Warden
 Bells
+Bellwardens
 Belmont
 Belozerov
 Bertram
 Bertram Quell
 Binding of Thrones
 Black Lancer
-Thirteenth Vigil
 Black Thirteen
 Blue Hour
 Bodil
@@ -74,7 +79,6 @@ Brann Okafor-Dunst
 Breach
 Brennoch
 Brisa
-Bellwardens
 Brunn
 Bursar
 Candlewick
@@ -88,6 +92,7 @@ Choirs
 Cinder
 Cinderback
 Cinders
+Cipher Court
 Citation
 Clara
 Clara Belmont
@@ -102,9 +107,9 @@ Concord of Solmarch
 Corentin
 Corentin Hollen
 Corporal
+Corran
 Corwen
 Court in Session
-Rampart Host
 Crossing
 Crown
 Crown Prince
@@ -118,6 +123,7 @@ Crown of Lirenne
 Crown of Morvanne
 Crown of Nothing
 Crown of Thornmere
+Crownguard
 Crownspine
 Curtain Call
 Cyprian
@@ -128,6 +134,7 @@ Dawit
 Dawn Boy
 Dawn Hand
 Dawnbreak
+December
 Desmond
 Desmond Harrow
 Devouring
@@ -151,11 +158,11 @@ Duke Aldous Argentine
 Dunmore
 Durn
 Duskwater Dyeworks
-Inead
 Eden
 Eden Aster Argentine
 Eden Wren
 Edge
+Edric
 Eleven Crowns
 Elysmar
 Ember
@@ -171,6 +178,7 @@ Enthroned
 Eschenbach
 Esk
 Evrin
+Exa
 Eyra
 Ezharan
 Fate-Empress
@@ -190,17 +198,21 @@ Florian Eschenbach
 Forgefather
 Forgemaster
 Form 13-B
+Founders
 Founders' Day
 Founding Lantern Night
+Friday
 Frost
 Frost Hand
 Frostplate
 Frostreach
+Galewing
 Gallowmarch
 Garden Club
 Gardener
 Gardeners
 Gardeners' Gate
+Garr
 Gatewing
 Gerulf
 Gerulf Aurenmark
@@ -211,7 +223,6 @@ Gisela Morvaine
 Glaceren
 Glasshouse Forge
 Glassmonger's Lens
-Justiciar Seal
 Gorrath
 Grady
 Grady Owen Marsh
@@ -222,7 +233,6 @@ Great Gathering
 Green Line
 Greta
 Greta Vos
-Galewing
 Grey Graft
 Grey Grafts
 Grey Gulf
@@ -242,6 +252,7 @@ Han Shuzhen
 Harrow
 Hartenfels
 Headmistress
+Hearthwrights
 Heaven Gate
 Hedwig
 Helene
@@ -275,11 +286,12 @@ Ilsabet Rorke
 Ilse Brandmeier
 Ilune
 Imbri
-Cipher Court
+Inead
 Injunction
 Inquiry
 Inquisitor
 Inspector Rochefort
+Iri
 Iron Faction
 Iron King
 Ishani
@@ -288,14 +300,14 @@ Isra
 Isthmus Company
 Isthmus Line
 Ithe
-Mercyhold
-Exa
 Jade General
 Jade Throne
+January
 Jarldom of Skarnheim
 Jayavara
 Jayavara Maritime League
 Josselin Vane
+Justiciar Seal
 Kaede
 Kaedros
 Kaelthos
@@ -313,6 +325,7 @@ Kept
 Kept Knight
 Kept Knights
 Kesharra
+Kest
 Khagan
 Kindling
 King
@@ -333,6 +346,7 @@ Lampwick
 Lance
 Lance Fourteen
 Lance Nine
+Lance One
 Lances
 Landlord
 Lantern Ball
@@ -356,6 +370,7 @@ Liora
 Liora Argentine
 Lirenne
 Lisle
+Liss
 Living Mountain
 Long Court
 Long Shadow
@@ -382,6 +397,7 @@ Maren
 Margery
 Marsh
 Masquerade
+Master Sorn
 Mathilde Lindqvelle
 Matthias
 Matthias Kord
@@ -393,24 +409,33 @@ Melsche
 Melsche Door
 Mender
 Mending
+Mercyhold
 Mereaux
 Meridian Age
 Merrow
 Middle Sea
+Minister
 Mirelle
 Mischief
 Mistress Brisa
+Mistress Ulrike
+Monday
 Moot
+Mora
 Morvaine
 Morvanne
 Mother Superior
 Mott
 Mourning
+Mr
 Mutebell
 Myrrhen
 Named Raiment
 Names Spoken Openly
 Narrow Ice
+Nell
+Nera
+Nest-Keeper
 Night the Relics Vanished
 Nihl
 Nihra
@@ -419,6 +444,8 @@ Niveth
 Noonbringer
 Norhaven
 Norhaven Confederation
+November
+Nyn
 Odessa
 Odile
 Okafor-Dunst
@@ -427,14 +454,17 @@ Okoru
 Old Biscuit
 Old Observatory
 Ombrevar
+One
 Open House
 Order Council
 Orduhan
 Orduhan Khaganate
 Oriane
+Oris
 Orm
 Orrel
 Oru
+Orun
 Osk
 Ossuary Reef
 Ostermark
@@ -463,6 +493,7 @@ Quillwright Lane
 Raiment
 Raiments
 Rajmandala of Saravant
+Rampart Host
 Ratu
 Ravager
 Ravager class
@@ -476,6 +507,7 @@ Renaud
 Resonance Bell
 Ressa
 Rhael
+Rill
 Rinn
 Rite of the Far Door
 Rochefort
@@ -494,9 +526,11 @@ Ruhnmaran Union
 Ruun
 Sandneck
 Sapa
+Sapper Forge
 Saravant
 Saravant delegate
 Sarnhold
+Saturday
 Seedtime
 Sefa
 Selu
@@ -505,6 +539,7 @@ Sentence
 Sepiroth
 Sepiroth Gate
 Sepiroth Vault
+September
 Seraphine
 Seraphine Aurenmark
 Sevar
@@ -527,7 +562,9 @@ Sleepwalk
 Sleepwalker
 Snare Line
 Solmarch
+Solmarch Central Telephone Exchange
 Sorn
+Sorya
 Southern Wall
 Sovereign
 Sovereign Raiment
@@ -538,12 +575,17 @@ Stalker
 Stalkers
 Starsteel
 Starving King
+Stenn
 Steward Council
+Stillwater
 Stirring
 Stitch
 Stonewarden
+Storems
 Strategy
 Strent
+Sunday
+Sunward
 Sunward Gilt
 Sunward Guard
 Switcheroo
@@ -567,12 +609,15 @@ Tesfane Okoru
 Testimony
 Teth
 Thalos
+Tharn
 The Bishop
 Theobald
 Theodora
 Theodric
 Thessa
+Thirteenth Vigil
 Thornmere
+Thornwardens
 Thousand Mouths
 Thousandfold Knight
 Thrennos
@@ -583,8 +628,10 @@ Throne of Nothing
 Throne-bearer
 Throne-bearers
 Thrones
+Thursday
 Tide
 Tidecall
+Tidewatch
 Tidewright
 Tirra
 Tisk
@@ -598,10 +645,12 @@ Tortoise
 Trail
 Tsukishiro
 Tsukishiro Kaede
+Tuesday
 Tutor
+Tuun
 Twentieth Rule
 Ubrak
-Sapper Forge
+Ulrike
 Umra
 Unbind
 Uncle
@@ -618,18 +667,20 @@ Vane
 Vant
 Varga
 Vastlund
+Vault
 Vaun
 Vehra
 Veil
 Veil class
 Veils
 Verandel
-Thornwardens
 Verdict
+Vesha
 Vesk
+Veth
 Vey
-Wellspire
 Vire
+Void
 Void Heir
 Void Host
 Void Road
@@ -639,15 +690,18 @@ Volkhovar Empire
 Vos
 Wallbreaker
 Wallbreakers
+War Minister
 Ward-plate
 Warden
 Warden of the Deep Ranks
 Wayfinder's Thread
 Wayra
 Weaver
+Wednesday
 Weeping Crown
 Well Wars
 Wellmother
+Wellspire
 Wellspring
 Wendell
 White Swordsman
@@ -676,61 +730,25 @@ mana-lock
 veinline
 veinspear
 veinspears
-Ulrike
-Mistress Ulrike
-
-# Months (calendar.md)
-November
-
-# Names added in ch 6
-Master Sorn
-Sorn
-
-# Titles
-Mr
-
-# Lances
-Lance One
-One
-
-# Days
-Monday
-Tuesday
-Wednesday
-Thursday
-Friday
-Saturday
-Sunday
-
-# Titles and offices
-War Minister
-Minister
-
-# Garrison
-Storems
-
-# Months
-September
-December
-January
-Edric
-
-# Owner additions 2026-11-29 (gear, Forms, enemy)
-Rill
-Oris
-Nera
-Kest
-Liss
-Mora
-Tuun
-Garr
-Nyn
-Iri
-Veth
-Sorya
-Nell
-Vesha
-Orun
-Tharn
-Nest-Keeper
-Founders
+Ferrin
+Haskel
+Tanmere
+Madam
+October
+BR (years before the Reckoning)
+Garrow
+Tomas
+Harrod
+Tobin
+Hobb
+Ostrey
+Carver
+Cadet
+Grand Avenue
+Atrium
+Tanner
+Dane
+Majesty (title)
+Miss (title)
+Roof Garden
+Your Majesty

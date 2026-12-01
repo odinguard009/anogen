@@ -1,11 +1,173 @@
-# Chapter 86: The First Cart
+# Chapter 86: The Figure on the Roof
 
-The parade began at dawn with the street full of people who had. come to see the light, and Eden stood on the roof of the. old herb house with his hands in his coat and his shoulders low. and counted what he could see from the edge. Four banners hung from four brackets along the west street, and each banner. had a hem with a grey thread in it that moved when the. wind moved, and the lamps beneath them burned white and hard in the. morning, and the banners threw long shadows across the cobbles that ended at. the kerb where the gutter began, and he counted the space between the. second bracket and the third and got twelve cart lengths, which was a. number he had carried from a bill on a wharf and a crate. under a canvas and a barge with a false bottom, and he put. it with the four breaths a swinging banner gave a person and the. third corner where the road dipped and the rolling thing would settle, and. he stopped adding because a total would have made the day look finished. and the day had only just begun, and he had spent thirteen days. keeping the parts apart and was not going to join them before the. first cart stopped.
+Eden was on the roof of the old theatre annex by six o'clock.
 
-The crowd filled the street from the west gate to the palace square. in the space of four bells, and the Seal officers stood at the. gates with their forms and their boards and wrote a name for each. person who came through, and the sweep at the school had written three. names from four and the sweep at the gates wrote a name for. everyone, which was how a form got a crowd in it without anybody. asking the crowd what it wanted, and a man in a grey coat. stood at the second bracket with a bundle of cards under his arm. and gave one to every person who stopped to look up at the. banner, and the cards had a pressed grey flower on them and four. words thanking the Thirteenth Vigil for the light, and the people who took. them read the words and looked up at the banner again because a. person who had been given a card in a street was a person. who wanted the thing on the card to be true, and by the. third bell a boy in the front row had begun to shout the. name and four other boys had joined him, which was how a crowd. made a name loud enough that the person who had paid for the. cards did not have to say it himself, and a figure in a. black coat with a white thread at the helm stepped out from the. shadow of the second bracket and raised one hand to the crowd, and. the crowd cheered because a person who wore a legend was a person. a crowd could see, and the figure went back into the shadow after. four breaths and the crowd went on cheering at the place where it. had been, which was how a false thing got a body and a. body got a cheer and a cheer got carried into the morning paper. by a clerk who had been given a card and had not been. paid to write anything, and Eden watched the figure from the roof with. his hands in his coat and did not move because a person who. stepped into a street to correct a false legend was a person who. would be seen doing it by four hundred people and a clerk with. a form, and he had a different thing to do with the street. before the morning was over, and it did not involve being looked at.
+It was a long, low building with a slate roof and a row of tall chimneys at its ridge. It stood at the corner where the Grand Avenue met the river road, directly across the street from pole twelve. From its gutter he could see the whole corner, the banner on its pole, the iron ring at its foot, and the square black shadow that lay across the cobbles below.
 
-The first cart came through the west gate at the fourth bell with. a driver who sat straight on his board and a canvas tied down. at the corners, and it went past the first bracket and the second. and stopped at the third corner where the road dipped, which was where. Felix had said a rolling thing would settle, and the driver got down. and looked at a wheel and then at the crowd and then at. the wheel again, which was how a man showed that he had been. told to stop somewhere without knowing why he had been told, and a. woman in the crowd asked him whether the cart had broken and he. said the wheel was sound and he had been told to wait for. the signal, and the woman asked what signal and he said a man. with a brass card had given him one and he had been told. to wait until it was held up, and the woman said a man. with a brass card was a man who wanted something, and the driver. said he wanted the parade to go on because a driver who stopped. a cart in a parade was a driver who would be asked to. move it by somebody with a form, and he climbed back onto his. board and sat with the card in his hand where the crowd could. not see it, which was how a cart got stopped in the right. place for the wrong reason and nobody in the street thought to look. under the canvas at the sixth crate, and Eden watched the driver's hand. on the card from the roof and counted the minutes until the second. cart came through the gate, and he got four because the carts had. been sent four minutes apart, and four minutes was the space he needed. if the doors in the banner shadows held when the wind moved, and. he had measured the swing of two banners from the roof with his. eye and knew that a shadow which swung gave a person four breaths. and took four breaths to come back, and he had one breath to. cut and three to push a cartload through, which was a tight count. and not a guess because he had been counting breaths since he was. twelve and had learned the number of them in a cistern and a. warehouse and a cellar where the light had been put down by somebody. else, and on this street the light had been put down by the. firm that sold it and the banners had been hung by the same. hand, and he had been given the edges without having to ask for. them, which was how a person used a thing that had been prepared. for him by an enemy without thanking the enemy for it.
+He lay flat on the wet slates, behind the third chimney, with his coat buttoned and his hood up. Beside him, a length of white cord lay coiled on the tiles. In his pocket, the notebook. In his coat, the blank form and the torn ledger page and the sample stone, which was warm.
 
-Lysette stood at the Committee table in the palace square with her book. under her arm and her band straight, and she watched the false figure. in the black coat go back into the bracket's shadow and wrote the. hour in her book and wrote the word false above it and crossed. out the word false because a word crossed out was a word a. person had considered and not used, and she wrote the word other underneath. because a figure in a black coat that was not the person she. had seen in the snow was a figure that belonged to the man. with the brass card and not to the boy with the scarf, and. she had a page in the book with an empty box above it. where her mother would sit at the hearing, and she had decided among the apple trees that the empty page would go into the room and. say what it said, and her mother came up beside her. at the fifth bell with the case under her arm and looked at. the square where the figure had been and asked whether her daughter had. seen a light, and Lysette said she had seen a shadow with a. white thread in it and that the form had a box for what. a person saw and not a box for what a person thought, and. her mother said a box for what a person saw was the only. box that mattered in a hearing, which was how a mother told her. daughter that she did not need the name in the empty page to. be spoken in order for the page to be read, and Lysette put. one hand over the empty part of the page because a page held. shut was a page the wind could not turn, and she stood with. her band straight while the crowd cheered the false figure again and the. second cart came through the west gate, and she did not write the. word name anywhere on the page, and her mother went back to the. table without asking her to, which was how a hearing got ready for. a person who was not going to be in it, because the boy. it would have been about was on a roof above the west street. with his hands in his coat and his shoulders low and the grey. scarf under his collar, and neither of the two women in the square. knew where he was but both of them had written about the space. he had left, and the space was going to be filled by a. cart before the morning was over, which was how a person made a. plan that used the boxes other people had prepared for him without ever. putting his name inside one.
+He did not have the scarf. Lysette had it, folded inside her coat, and he had not asked her for it back.
 
-Felix stood on the bridge with his bow case on his back and. the relic on his arm and a card in his hand and listened. with his whole head still to the street where the carts were coming,. and he counted the wheels of the second cart and the third and. the fourth and wrote the numbers down in the corner of the card. where he kept the things he would say back later, and he said. to no one in particular that the sixth cart had a false bottom. and the sixth cart was the one that would stop at the third. corner, which was a thing a person could know from a sound in. a barge path and a dip in a road and the look of. a driver holding a card, and he put the card in his pocket. and crossed his fingers on the relic's ring because a person who had. been given a thing he did not understand had to hold it when. the thing it was for began to happen, and he had seen white. light in a snow-filled yard in January and had kept it in his. pocket for six months without asking where it came from, and he had. learned that a thing kept without asking was a thing that could be. used when the person who had given it needed it most, and he. had been right about the barge and the banner and the cart, and. he was going to be right about the last cart when it came. through the gate, which was how a boy who kept a secret held. it ready for the person who had given it to him, and the. crowd went on cheering the false figure at the bracket while the real. figure stood on a roof with his hands in his coat and counted. the breaths between the banners, one thing changed in that morning and he held on to it: a parade had begun under four banners. hung by the firm that sold the stones, a false legend had stepped. out of a shadow and been cheered by four hundred people, and the. first cart had stopped at the third corner because a man with a. brass card had told it to wait for a signal, and nobody in. the street had thought to look at the space between the cobbles and. the canvas or at the roof where a boy stood counting the breaths. in a shadow that swung with the wind, which was how a thing. got carried into the middle of a crowd in plain sight of the. people who would later say they had seen nothing unusual, and a boy. at rank eight had been given the edges of the doors by the. same hand that had prepared the carts, and he had not said thank. you for them and he was not going to, because a gift from. an enemy was a thing a person could use without accepting it, and. he had been using such gifts since the Wall with a scarf at. his throat and a pencil stub in his coat and a card in. his pocket that said one more, and on that morning the one more. was going to be a cartload of stones taken out of the street. before the signal was given, and the count was four minutes and four. breaths and a dip in the road at the third corner, and he. had spent thirteen days getting the numbers right and had not written any. of them on a form, which was how a person kept a plan. that a clerk could not file and a crowd could not see, by. carrying it in his head from roof to shadow to cart and back. again while the banners swung above him and the lamps burned white in. the morning and the false figure took another cheer from the street below.
+The cold at his throat had become a habit. He noticed it when he breathed, and then he let it go.
+
+Below him, Vesk was on the stair.
+
+Eden could not see him. But he could hear the faint creak of black armour on the wooden steps, as the faceless figure took up its place at the bottom, in the shadow of the annex door. It did not speak. It only breathed, slow and steady, through the gap in its helm.
+
+On the far side of the avenue, the crowd was filling the street.
+
+* * *
+
+It came in waves.
+
+First the children, small and noisy, pushing to the front of the rope barriers with their faces pressed against the wood. Then their parents, with flasks of hot tea and paper lanterns and blankets for the cold. Then the students from the schools in the upper city, in their blue and grey, arm in arm, laughing and shouting. Then the merchants, in good coats, with their wives on their arms and their hats held in their hands.
+
+The band struck up at the palace end of the avenue, a bright brass tune that rang out over the roofs. The crowd cheered it. Somebody threw a flower. Somebody else threw a whole loaf of bread, and it landed in the street with a soft thump, and a boy ran out to pick it up, and a Seal man in a dark coat shouted at him and sent him back.
+
+Eden watched it all from the gutter.
+
+He counted the rope barriers. Forty-two, from the palace gates to the bridge. He counted the wooden stands, which were three tiers high and built along both sides of the avenue, with flags tied to every pole. He counted the Seal men at the corners. Eight on the left side, eight on the right. Two to a corner, each pair with a notebook and a silver whistle hung round the neck.
+
+He counted the roofs. He counted them twice, the second time against the list in his head, the way Lysette would have wanted it done.
+
+There were three that he could see with the naked eye, and perhaps a fourth behind the glass hall. Each had a figure on it, crouched behind a chimney or lying flat on the slates, and each had a long thin shape resting beside it. He did not look at them for long. He had already decided where they would be.
+
+At the far end of the avenue, by the glass hall, a wooden platform had been built, draped with blue and gold, and in its centre a single chair stood waiting. Beside the chair stood Garrow, with his notebook under one arm and a clean white handkerchief in his hand. He was looking up at the sky, and at the sun, which had just cleared the palace roofs.
+
+Eden noted the time.
+
+Six thirty-two. The sun was on the roofs now, and the chimney stacks threw long blue shadows across the slates. Somewhere below, a dog barked twice and was quiet.
+
+* * *
+
+Seraphine stood on the school wall with a bag of sugared almonds. Felix had talked her into it, and she was already sorry, and already throwing them.
+
+At six forty, a cadet came up the annex stairs on his hands and knees, breathing hard, with a folded note in his teeth. Vesk took it from him at the bottom and passed it up without a word. Eden unfolded it against the chimney.
+
+It was in Felix's cramped pencil hand.
+
+*SEVENTH CART. FALSE BOTTOM. BANNER INSIDE, LONG AND FOLDED. THE HORSES ARE LISTENING. DO NOT LET THEM BOLT. OKORU HAS THE RIVER ROAD SHUT.*
+
+Under it, smaller, Felix had written one more line.
+
+*I am counting.*
+
+Eden folded the note and put it in his coat, with the others.
+
+Below him, Vesk spoke very quietly, to the stair.
+
+"The cloth is wet," said Vesk. "Under the banners. There is Hush in the weave of the lantern. It has been sewn in, Wren. Every one of them."
+
+Eden did not answer. He had already seen the thread, glinting faint and grey in the sun along the hems of the nearest banner.
+
+The banners began to move at seven.
+
+It was not the wind. The morning was still, and the air over the avenue was cool and clear. It was the carts. They came down from the palace gates at a slow walk, one behind another, each drawn by a pair of grey horses with brass harness and white plumes between their ears.
+
+Each cart carried a pole.
+
+Each pole held a banner, folded tight and bound with a cord. And as each cart rolled under a pole, the banner above it began to unfold, slowly, in the warm rising sun, until its blue cloth and gold lantern hung out over the street like a sail.
+
+The shadows came with them.
+
+Eden watched them come.
+
+The first cart passed under pole one, and the shadow of its banner slid across the cobbles toward the crowd, long and dark and sharp at the edges, and the crowd cheered. The second cart passed under pole two. The third. Each shadow lay across the stones, one after another, a row of black bars cutting through the bright morning, and each one moved slightly as the banner above it swayed in the breeze.
+
+Eden did not look at the crowd.
+
+He looked at the shadows.
+
+He saw where each one fell, and how far it reached, and whether its edge was sharp or soft. He saw which cobbles it covered, and which it left bare. He saw that the shadow of pole five ran straight into a gap in the rope barrier, where a family of four had pushed through to see better, and he noted the gap, and the family, and the time.
+
+The seventh cart came out of the palace gates at seven fifteen.
+
+It was the slowest of them all. Its wheels rolled unevenly on the stones, and its grey horses walked with their heads low. Its banner unfolded above it, blue and gold, and its shadow lay across the avenue like a bar of iron.
+
+Eden did not look at the seventh cart.
+
+He looked at the eighth.
+
+* * *
+
+The figure appeared at seven thirty.
+
+It came from the roof of the glass hall, on the far side of the avenue, from behind a row of stone chimneys. It stood up suddenly, and the crowd saw it at once, and the whole street went quiet, as if someone had put a hand over its mouth.
+
+It was tall.
+
+It was dressed in a long black coat, which fell to its knees and moved slightly in the breeze. Its face was hidden in the shadow of a wide black hat. On its chest, pinned to the coat, was a small badge: a black thirteen, inside a grey circle, badly drawn.
+
+Its left arm was held stiffly at its side.
+
+It raised its right arm, slowly, high over its head.
+
+The crowd roared.
+
+It was not a cheer. It was a sound that came up out of the street like a wave hitting a wall, sudden and loud and full of joy. The children screamed. The merchants threw their hats in the air. The students began to chant, in the same rhythm as before, in the same loud, eager voice.
+
+*The Thirteenth! The Thirteenth! The Thirteenth!*
+
+Eden lay on the slates and did not move.
+
+He looked at the figure, and at its arm, and at the badge on its coat. He looked at the way it stood, and the way it turned its head from side to side, slowly, to let every part of the crowd see it.
+
+It was not a copy of a person.
+
+It was a copy of an idea of a person.
+
+It stood too straight, and it moved too carefully, the way an actor moves on a stage when he has been told how the audience will want him to look. It had learned the shape of the Vigil from a story. It had not learned the shape of a man.
+
+Then, slowly, the figure lowered its arm.
+
+It turned its head toward pole twelve, at the corner of the theatre annex. Toward the river road. Toward the roof where Eden lay.
+
+The black hat tipped, slightly, in his direction.
+
+The crowd went silent again.
+
+Eden did not breathe.
+
+Across the avenue, on the far side of the glass hall, Garrow lifted his white handkerchief to his face, and wiped his mouth, very delicately, and put it away again.
+
+He did not look at the figure. He looked at Eden.
+
+* * *
+
+The bell at the palace gate rang once, deep and slow.
+
+The carts stopped moving.
+
+Every cart in the avenue came to a halt at the same moment, as if a hand had closed on the reins of all twelve horses together. The grey horses tossed their heads and stamped, and their harness rang, and the banners above them hung still and straight in the windless air.
+
+The crowd murmured. Children began to cry. Somebody laughed nervously and said, "Is it the Prince? Is it coming?"
+
+It was not the Prince.
+
+It was the seventh cart.
+
+Eden saw it from the roof. He saw the grey horses on the seventh cart rear up, one after the other, in their traces. He saw the driver lean back, hard, with both hands on the reins. He saw the cart swing sharply to the left, away from the line, toward the river road, toward the narrow gap between the theatre annex and the warehouse wall.
+
+It rolled into the gap.
+
+Its wheels rang on the cobbles. Its banner snapped and swayed above it. Its shadow slid across the wall of the annex, black and sharp, and stopped.
+
+It stopped exactly under pole twelve.
+
+Eden felt the cold in his chest, very sudden, very sharp, like a wind coming through an open door.
+
+The cart had stopped where no cart should stop.
+
+And the driver, who had been looking down into the shadow of the pole, lifted his head, very slowly, and looked straight across the street at the roof of the theatre annex.
+
+He touched the brim of his cap.
+
+Then he looked up at the banner above him, and at the black shadow lying beneath it on the stones, and at the iron ring set into the cobbles, which had begun, very faintly, to shiver.
+
+Eden lay on the wet slates with the sun on his back and the cold in his throat, and he did not move.
+
+He had the white cord in one hand. He had the gold in the Vault, shut and silent, waiting. He had his count, and his time, and his twelve banners.
+
+He had one cart standing in the wrong place, and eleven more coming down the hill behind it, each with its horses and its banner and its count.
+
+And somewhere under the stones of the old theatre corner, very faint, a hollow was breathing in and out, like something asleep that had just been woken up by the sound of the bell.

@@ -1,17 +1,193 @@
 # Chapter 80: The Blank Lock
 
-The witness had to be found before the Compact found him, so Eden. went up the veinline train to the city at the sixth bell with. his hands in his coat and his shoulders low and a square of. paper in his pocket with the third line of the bill copied on. it, and he sat by the window with the rails humming under the. floor and the grey country going past in long strips, and he counted. what he knew. A clerk's name in a different ink. A ledger taken from a safe without a key. A man with a case who went north on the morning train. A barge delayed at a lock for an hour somebody had chosen. Four facts in a row and none of them joined, and he kept. them separate because a row joined too early made a person stop looking. at the parts, and the parts were where the answer would be if. the answer was anywhere, and he had learned that in a palace office. where two piles of paper sat on a desk and never touched each. other but said the same thing in two hands.
+Tomas came to the school gate on Thursday, with his bandaged hand held against his chest.
 
-The witness was a store clerk who had worked the Lanternhouse warehouse on. the canal for eleven years and had been asked to give a statement. to the Seal about a crate that had cracked and burned a boy's. hand at the Lists, and he had given the statement and then gone. home to a room above a shop where he kept his papers in. a small safe with a brass lock, and Vesk said the clerk had. been paid once in coin and once in a promise and that a. man paid twice by two houses was a man who would be visited. by somebody with a key that was not a key, and Eden asked. how a man with a short grey bar could open a lock that. had a key hanging on its hook, and Vesk said the bar went. into the lock and made the lock remember a different key than the. one it had been given, which was a plain way to say what. the bar did and did not say what made it work, and Eden. kept the sentence because it gave the shape of the thing and left. the working of it in the dark where it belonged, and a thing. whose working sat in the dark was a thing a clerk could not. copy onto a form even if he saw the door standing open.
+He had been discharged from the infirmary the week before. The hand had healed on the outside, a shiny pink patch from the knuckles to the wrist, and it would never be quite straight again. He had been given a job at the Seal lodge, as a clerk's boy, carrying files up and down the stairs. He did not like the job. He said so, at the gate, in a loud whisper.
 
-Eden stood in the street below the shop at the eighth bell with. his hands in his coat and watched the upstairs window, and the window. had a small brass lock on the inside of the shutter and a. strip of light where the lamp inside met the dark street, and a. man in a grey coat came along the pavement with a case under. his arm and stopped under the lamp for four breaths to look at. the strip of light, and Eden did not follow him up the stair. because a man who followed a man with a case up a narrow. stair was a man who would be looked at through the case, and. he waited in the street with his shoulders low and his scarf under. his collar and counted the beats between the man going in and a. sound coming down the stair, and the sound was a small click that. was not a shot and not a door being forced, and it travelled. down through the open window into the street where a person could hear. it and not know what it had been, which was how a lock. got opened in a room above a shop without anybody in the street. turning to look at the window.
+"It is all paper," said Tomas. "And the stairs are steep. And the men do not talk to me, Eden, not once. They only look at my hand, and then they look away."
 
-The man came down the stair in four minutes with the case under. his arm and one hand held against his coat in the way a. man held a flat thing that must not swing, and he went along. the pavement toward the veinline station at a walk that was not a. chase and not a stroll, and Eden stayed in the street for four. breaths after he had gone and then went up the stair to the. clerk's room because a room after a man with a case had left. it was a room that would say what the man had come for,. and the door was shut with the lock showing no mark and the. key still on its hook inside where the clerk had left it, and. the small safe by the desk stood open with the same blank look. on its door that a safe has when the thing inside it has. been taken by somebody who did not need to open it, and the. clerk sat at the desk with his hands on the papers in front. of him and his face turned toward the window, and he said an. official had come for the statement and had taken the copy that the. Compact had given him the week before, and he said the official had. been very polite and had shown a card with a brass seal on. it, which was how a clerk explained a safe that had opened without. a key to a boy who had not asked him whether it had. opened without a key.
+"Why are you here?"
 
-Eden asked what had been on the card, and the clerk said a. circle with a line through it and a letter in the middle, which. was the mark Eden had felt under his thumb on the brass rim. of the crate under the canvas, and he asked whether the official had. taken anything else, and the clerk said the official had taken a copy. of the bill of lading from the desk and had left the original. in the safe where it had been, which was a thing a man. did when he wanted the paper that said where a thing had gone. and did not want the paper that said where it had come from,. and Eden put the circle and the bill and the clerk's copy in. a row in his head and stopped there because a row joined too. early was a row that made a person stop looking at the parts,. and he left the clerk's room with the door shut behind him and. the key still on its hook and no mark on the lock that. a Seal clerk would have been able to write down, which was how. a room got robbed in the middle of the morning and stayed a. room where a clerk had been very polite to an official with a. card.
+Tomas glanced over his shoulder, at the empty road.
 
-Lysette came out of the veinline station with her book under her arm. and her red band straight and said the Seal had received three complaints. that morning from shopkeepers whose locks had been opened without a mark and. from a witness who said an official with a brass card had taken. his papers, and that the form had a box for the complaint and. a box for the officer sent and no box for the word official,. and Eden said a box left out of a form was a box. the person who wrote the form had decided not to fill, and she. wrote the hour and the word brass in her book and underlined neither,. and she said the witness had described a man with a grey coat. and a case and a face that was ordinary with an ordinariness that came from a person who had decided not to be remembered, and. Eden said the man had taken the copy of the bill and not. the original, and she said a man who took the copy and left. the original was a man who wanted the route and not the source,. which was how a Committee officer said the same thing Vesk had said. in a street without using the word Compact or the word Crowns or. the word Hush, and neither of them said which of those three had. sent the man with the case because saying any one of them would. have made the other two sit in the room where they were still. deciding what to do, and they had both learned that a thing kept. unsaid was a thing that could still be used when the right room. was found.
+"Because of the cell," he whispered.
 
-Okoru was at the station gate with his stick under his arm and. one arm held inside his coat and he had heard the station clerk. reading the complaints to a porter while he waited, and he said a. lock that opened without a mark was a lock that would be opened. again and a witness whose papers had been taken would be a witness. who said nothing at the hearing, and Eden asked which hearing, and Okoru. said the spring hearing where a secretary from the palace and a lady. from the Seal and a man from the Iron Faction would sit at. a table and ask a store clerk what he had seen in a. warehouse, and the clerk would say what the official with the brass card. had told him to say because a man who had been paid twice. wanted to keep both payments, and he tapped the station stone twice with. his stick and went back toward the school, which was how a master. gave the shape of a room where the facts would be decided and. left the boy to decide whether he would be in it, and Eden. stayed at the gate with the square of paper in his pocket and. the word north on it and the circle with a line through it. in his head and the number six from the crate and the number. twelve from the barge, and he put them in a row and did. not add them because a sum would have made a thing look finished. and the parade was still twenty days away, and he had learned to. keep a thing unfinished when the cost of finishing it was a room. where he had no seat.
+* * *
 
-At the end of the day grey calling cards began to appear in. the lower city in the pockets of men who had been paid to. hand them out, and each card had a pressed grey flower on it. and four words that named the Thirteenth Vigil and thanked it for saving. the city from the fear of light, and a boy who took one. from a man in a grey coat at the station took it home. and put it above his bed where his father would see it at. supper, which was how a false name got carried into a house by. a person who had been paid in coin and had not been asked. to think about what the words meant, and a steward who found a. card pinned to the school notice board took it down and put it. in the pile for things unstated because a steward who had worked at. a school for eleven years knew that a card with no box on. it was a card that would become a form if he left it. where a master could see it, and he went home with his hands. in his pockets and said nothing to anybody, and Eden kept to the corridor end with his hands tucked into his coat and his head down, watching the notice board where the card had been and the. empty space where a notice would go in the morning, and the plain. change in the day was small and he kept it whole: a man. with a short grey bar had opened a safe and a lock without. taking a key, a witness had given a copy of a bill to. an official with a brass card, and grey cards had begun to appear. in the pockets and on the walls of the city thanking the Thirteenth. Vigil for things it had not done, and nobody in the school had. thought to ask why a name that the papers called lawlessness had suddenly. acquired a crowd of people who wanted to thank it, which was how. a legend got turned around in a city where the firm that sold. the light also paid for the words that people read about it.
+The lodge had a cellar, and the cellar had a row of cells.
+
+There were five of them, in a stone passage that smelled of damp and carbolic. Each one had an iron door with a small square grille at eye height, and a heavy lock set into the wood below the grille. The locks were old and black and solid. The keys were kept in a box on the wall of the guard room, and the guard room was locked at night.
+
+"Cell three," said Tomas. "That is where they put the driver."
+
+"Which driver?"
+
+"The one from the cart. Nine. The one who signed the bill at the lamp store." Tomas shifted his bandaged hand, carefully. "The Seal picked him up on the Monday, on the quay, after the safe was opened. He had been drinking. He had a grey mark on his wrist, like the Lanternhouse men. They brought him in a cart with a cloth over his face. He has not spoken since."
+
+"Not at all?"
+
+"Not a word. He sits on the bench with his hands in his lap, and he stares at the grille. When the guard brings him bread, he holds it, and he does not eat it." Tomas looked down at his boots. "And on Wednesday night, the door was open."
+
+Eden said nothing.
+
+"Open," repeated Tomas. "The lock was whole. Not broken. Not scratched. The key was still in the guard room box, on its hook, and the guard swears on his mother that nobody came near it. But the door was standing wide, and the driver was sitting on the bench, with his hands in his lap, looking at the grille, the way he always does." He swallowed. "And the cell was empty of anybody else. But the floor was covered in grey, Eden. Fresh grey. Like a little fall of snow."
+
+"Who opened it?"
+
+"Nobody knows," said Tomas. "That is what they are saying. They say it is impossible."
+
+* * *
+
+Lysette came to the lodge with her list on Friday morning, in the grey Committee coat with the red band on the sleeve.
+
+She went as a clerk. She had a letter from the school head, with the school crest in the corner, instructing her to take a written statement from a witness in the lodge cellar, for the Committee's records. The letter was signed, and sealed, and it was perfectly correct. Nobody at the gate had questioned it.
+
+Eden went with her.
+
+He went as a boy with a bundle of school papers under one arm, and his hair brushed flat, and no scarf at all. He kept his eyes down. He did not look at the men in grey coats who stood at the foot of the lodge steps, or at the man with the notebook who sat in the window of the upstairs office, watching the road.
+
+It was Garrow.
+
+He did not wave. He did not smile. But he watched them come up the steps, and he turned a page in his notebook, neatly, and wrote something down.
+
+Lysette did not look up at him.
+
+"Keep walking," she murmured. "He has already counted us."
+
+* * *
+
+The cellar was colder than the lodge above.
+
+The stone walls sweated. The lamp on the wall guttered in a draught from somewhere below. The guard who met them at the top of the stair was a heavy, tired man with a bushy red beard and a red, tired face. He looked at Lysette's letter, and then at Eden, and then at the bundle of papers under Eden's arm.
+
+"You are not on the list," he said.
+
+"He is my clerk's boy," said Lysette, in her clear Committee voice. "He carries the files."
+
+The guard looked at Eden's hands. Then he looked at the bandaged hand of the boy behind him, which was Tomas, who had come down the stair without being asked and was standing straight, with his chin up.
+
+"He is not my boy," said Tomas stiffly. "He is the one who was burned."
+
+The guard grunted, and stood back.
+
+They went down the passage.
+
+The cells were quiet. Four of them had iron doors, closed and locked, with their grilles shut. The fifth, at the end of the row, had its door standing wide open, and inside it, on a low wooden bench, a man sat with his hands in his lap.
+
+He was thin, and grey in the face, with a stubble of beard and a torn brown coat. He was not looking at the door. He was looking at the grille, the small square of iron above his head, where a thin line of light came through from the passage.
+
+He did not turn when they came in.
+
+His hands were on his knees. The left one had a thick grey mark round the wrist, like a band of dried paint. It was perfectly still.
+
+"Corran," said Lysette quietly.
+
+The man did not answer.
+
+"Corran, my name is Lysette Hollen. I am a clerk of the Committee. I have come to take your statement." She did not come closer. She only stood in the doorway with her pencil in one hand and her list against her chest. "You signed the bill of lading for cart nine. You drove the cart from the old quay to the lower city, on the night of the twenty-second. I need you to tell me who was on the bridge with you."
+
+Corran lifted his head slowly.
+
+He looked at Lysette. He looked at Eden. Then he looked past them, at the empty passage, and his lips moved.
+
+No sound came out.
+
+Then he looked down at his own hands, and at the grey band round his wrist, and he began, quietly, to hum.
+
+It was a flat, rising, wandering tune. It went up in one line and came back down, and then went up again. It was the same tune Eden had heard in the tunnel under the east fence, and in the store hut, and on the stair of the Lanternhouse warehouse.
+
+Lysette's pencil stopped.
+
+"He will not speak," said Tomas, behind them, in a low voice. "I told you, Eden. Not a word. Only that."
+
+* * *
+
+Eden went to the cell door.
+
+He did not go in. He stood on the threshold, and looked at the lock.
+
+It was a heavy iron box, set into the thick wood of the door below the grille. It had a keyhole, and a brass plate with the number three engraved on it, and the marks of old scratches round the edges where a thousand keys had been turned.
+
+There were no marks on it now.
+
+The lock was perfectly whole. The metal was clean and untouched. There was no scrape on the keyhole, no bent pin, no sign of a pick or a wire. The brass plate was bright and smooth. Nothing had been forced.
+
+Eden crouched down, and looked closely at the floor.
+
+There was grey on the flags, in a fine, even film, the colour of dry ash. It ran from the door to the bench, in a thin line, and then it stopped. It had not spread. It had not been dragged. It had only settled there, neatly, the way grey dust settles on a shelf when nobody has come into a room for some time.
+
+But it had come in through the door.
+
+He looked up at the lock again.
+
+"Lysette," he said.
+
+She came to the door, and stood beside him. She did not look at the bench. She looked at the lock.
+
+"It is blank," said Eden.
+
+"Blank?"
+
+"Whole. Not picked. Not broken." He touched the edge of the brass plate with one finger, lightly. "A key does not leave a face like that. Either somebody had a key and turned it so gently that the tumblers did not catch, or somebody did not need one."
+
+Eden thought of a man on a roof, who did not leave a mess for the clerks. He did not say the name aloud.
+
+Lysette was silent.
+
+Then she took out her pencil, and bent over her list, and wrote, slowly and clearly, in her small square letters.
+
+*Cell three. Lock whole. No key used. Grey on floor. Corran silent. Hums the children's tune.*
+
+She underlined *no key used* twice.
+
+"That is a fact," said Lysette quietly. "The Seal cannot argue with a lock."
+
+"No."
+
+"And the Seal will not like it." She looked at the grey film on the floor, and then at the man on the bench, who had stopped humming and was staring at his own hands again. "They will say the guard is lying. They will say the door was never locked. They will say the driver is mad, and the grey is only ash from the furnace."
+
+"Yes."
+
+"Then we will write it down in our own hand," said Lysette. "And we will keep the paper somewhere that a Seal clerk cannot reach."
+
+* * *
+
+On Wednesday, the cards began to appear.
+
+They were small and white, and they were thick, with a grey edge. They were pinned to lamp posts on the Grand Avenue, and tucked under the doors of the glass hall, and left on the steps of three churches and the old theatre. Each one bore the same mark, printed in dull black ink in the centre of the card.
+
+It was a small black thirteen, inside a grey circle.
+
+Under it, in small neat letters, was a line of text.
+
+*The Thirteenth Vigil will be held responsible.*
+
+Eden found one on the school notice board on Thursday morning. It had been pinned beside the reward notice, with a brass tack through its centre. Somebody had written, in pencil, in the margin, a single word.
+
+*Yes.*
+
+Felix came up behind him, eating an apple, and stopped dead.
+
+"Oh, no," said Felix, through a mouthful of apple. "Oh, no, no, no. They have printed us."
+
+"Yes."
+
+"They have printed us on a card, Eden. With a number on it. And an outline of a circle, which is very badly drawn." He stared at the card in horror. "Do you know how many of these there are?"
+
+Eden did not answer.
+
+He was looking at the mark.
+
+It was not quite right. The thirteen was too thin, and the circle too round. The lines did not have the careful, uneven edge of a real Vigil seal, which had been cut by hand, years ago, by a man who had been told never to make it perfect.
+
+Somebody had copied it from memory.
+
+He took out his notebook, and wrote the words, and the date, and the one line beneath them.
+
+*Fake cards, thirteen, grey circle. Somebody who has seen the real one, once, and wants us to be blamed for the copy.*
+
+Then, slowly, he turned round, and looked across the hall to the library door, where Lysette was standing with her list under her arm.
+
+She was looking at the card too.
+
+Her face had gone still. And she did not say a word, but her hand moved, very slightly, to the left side of her coat, where the brass device lay against her ribs. Her fingers closed round it, and held on, the way they had held on by the old bench under the apple trees.

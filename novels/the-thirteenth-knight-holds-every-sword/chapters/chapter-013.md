@@ -1,127 +1,163 @@
-# Chapter 13: The Lamp House
+# Chapter 13: The Lamplighter
 
-The Long Stair had one hundred and eleven steps and one lamp on every tenth post, and the grounds men polished the brass at the bottom every Monday whether or not anyone had died on it. Lysette had walked it three times that term and had never counted the steps until the morning a student died on it, and then she counted them twice because counting was what she did when a fact needed to be true.
+The Long Stair ran from the river gate up to the top of the old city. It had three hundred steps and a lamp at every landing. The lamps were lit each evening by a man with a long brass pole, and they were put out each morning by the same man, and the whole city set its clocks by his round.
 
-A student died on the Long Stair at six in the morning, and by eight the Committee had closed the stair and put a notice on the door. Lysette Hollen read the notice twice and went to find Okoru, and Eden followed because Okoru told him to.
+On Thursday night the lamplighter did not come.
 
-"You are certain?" Okoru asked.
+Eden knew this before he reached the stair. He had watched the street from the roof of the tram depot for an hour, and nobody had climbed the steps with a pole. The lamps stayed dark, one after another, as the bells rang the hours. The third bell rang. Then the fourth lamp on the stair flickered, very faintly, as if something inside it had changed its mind.
 
-"The night man found him at the bottom," Lysette said. "He fell from the lamp-house landing. There was no one else on the stair after ten." She opened her book. "I want a replay."
+It was lit again, and a figure stood below it.
 
-Okoru put his one hand on the door frame. "A replay needs stillness. Half the school is on that stair."
+Eden went up the stairs in the dark, without a light, and counted the landings.
 
-"I cleared it." Lysette took a small white stone from her pocket and set it on the newel post at the foot of the stairs. "**[Witness]**."
+* * *
 
-The stone gave off pale light, and the light stood in the air above the post in thin layers, and Eden could see the stair as it had been four hours earlier. A man in a dark coat walked up the steps with a lamp in his hand, and his shadow stayed flat on the stone while he moved. Then a second figure came out of the lamp-house door, and the two figures stood together for six seconds, and the second one opened a black opening in the wall beside the lamp-house and went into it. The replay thinned and stopped.
+The lamp-house sat at the eighth landing, a small square building with a tin roof and a single round window. Inside, there was a bench, a stove, and a row of brass hooks on the wall, where the lamplighter's coats and poles were kept. The stove was cold. The coats were on their hooks, all but one.
 
-Lysette wrote without looking up. "One figure in black. One black gap in the wall. Time of death between one and two." She turned to Okoru. "The lamplighter has worked here nine years. Where is he now?"
+The figure stood in the middle of the room with its back to the door.
 
-Okoru sent a prefect to the lamp-house, and the prefect came back pale with a lamp in his hand. "He is inside," he said. "He says he has been there all night."
+It wore the lamplighter's long grey coat, and its brass cap was pulled low over the face. It was holding the long pole in both hands, the way a man holds a pole when he is about to light a lamp. Its hands were thin and grey. There was no sound from it at all.
 
-Lysette went up the stair with the prefect, and Eden went behind them, and Okoru brought up the rear with his stick under his arm. The lamp-house door had a brass latch and a pane of dirty glass, and the lamplighter stood at a table inside with both hands flat on it. He was a small man with a grey coat and a fixed smile, and his eyes were brown when Eden looked at them in the ordinary lamp light.
+Eden stood in the doorway and waited.
 
-"Miss Hollen," the lamplighter said. "Terrible business."
+In the corner, on the floor, a boy lay curled on his side. He was a student, from the cut of his coat. His eyes were open. His face had a grey look to it, as though a light had been turned off under the skin.
 
-"How did you find him?" Lysette asked.
+Eden did not look at him for long. He had seen enough of those faces to know what they meant.
 
-"The night man found him at the bottom of the Long Stair." The lamplighter kept his hands flat on the table. "He called me and I came down. I had been up here since ten."
+"Good evening," said the lamplighter, without turning round.
 
-"You lit the lamps?"
+It had the old man's voice, cracked and cheerful. Eden knew the voice was not the old man's. The old man was asleep in a bed near the river. Eden had seen him that afternoon, on the bench by the gate, with a bag of sweets in his lap.
 
-"All of them. There are eleven on that stair and I lit every one." He smiled and said, "A stair is safe when the lamps are lit."
+"You are not the lamplighter," said Eden.
 
-Lysette wrote that down. "What time did you last see him?"
+"No," agreed the Veil. It turned, slowly, and the brass cap tipped up. Beneath it was a grey, smooth face with no eyes at all, only two dark holes. "But the lamps are lit, are they not? The city can see its way. That is what matters."
 
-"The boy? At nine. He came up to ask about a lantern for the Ball." The lamplighter's mouth moved again after the words stopped. "He was a polite boy."
+"The boy is dead."
 
-"He was dead by two."
+"He was very curious. He wanted to see the light go out." The Veil smiled, and its mouth was too wide. "Do you want to see it too?"
 
-"Then someone did it." The lamplighter looked at her with his brown eyes. "I am only a lamp man."
+Eden said nothing.
 
-"You were here all night?"
+The Veil lifted the pole. The brass end of it began to glow, faint and yellow, the way a lamp glows just before it takes the flame. In the dark room, the glow spread across the walls, and the shadows of the hooks stretched long and thin.
 
-"Yes." His mouth moved after the words stopped, and his smile stayed in one place. "I came at ten and lit the stair lamps. I did not leave."
+Eden watched the shadows. They were all pointing in one direction, toward the Veil.
 
-"Did you know the boy?"
+He did not move toward the light. He moved toward the shadow.
 
-"His name was Perrin." The lamplighter said it easily, and Lysette wrote it down, and Eden's hand went still inside his coat.
+* * *
 
-Felix's middle name was Perrin, and the day before he had given it to him on a bench behind the hay store. The dead boy's name was the same word, and that was either a coincidence or a message, and Eden put both possibilities away without choosing.
+It was done quickly, and quietly, and there was nobody to see it.
 
-Lysette put her hand flat on the lamplighter's table. "What is your middle name?"
+Eden stepped into the lamp-house, past the stove, into the place where the hook shadows lay thick on the floor. He called **[Inead]** by name without a sound, and the gold motes came up out of the air beside his hand and turned in one soft pulse. It touched the grey face of the Veil and turned it to glass.
 
-The lamplighter's smile stayed. "Arthur."
+The brass pole fell and rang on the boards.
 
-"That is not it." Lysette turned her stone in her fingers, and the pale light came back in a thin line across the table. In the replay, the lamplighter's face held still for one breath longer than the real face had, and the eyes in the replay went grey, and then they went brown again.
+The Veil's body was grey beneath the glass, cracked like old plaster, and the light showed every crack. Eden cut once, under the ribs, where the grey was thickest. The light ran along the cut. The body went to grey dirt, and the grey dirt settled on the floor beside the dead boy's hand.
 
-Eden saw it from the door. One breath, and the face behind it showed through. He tapped Exa's ring in his coat once, but he did not draw, because Lysette was running the replay and Okoru was watching her and the room had too many people for a blade.
+Eden lowered the sword. He stood in the lamp-house and listened.
 
-"You are certain?" Okoru said.
+The stove ticked as it cooled. Down the stairs, a dog barked twice, and then stopped. The lamps on the landing outside the window burned steady and yellow.
 
-"I am certain." Lysette took one of her two guns from the case and held it low, and her chest tightened as the shot filled and went loose as she decided not to spend it. She put the gun back. "We take him alive if we can."
+The Veil's cap lay on the floor, empty.
 
-The lamplighter moved fast for a small man. He put the lamp over the table and tipped it, and hot oil ran across the wood toward Lysette's book. She stepped back and put one heavy slug into the lamp's brass foot, and the lamp went over on the stone floor, and the oil stopped short of the book. The lamplighter ran for the door, and Gorrath's tower shield came down in the passage outside, and the man hit it and sat down hard on the stone.
+Eden left it where it lay. Then he knelt by the boy, and he closed the boy's eyes, and he left the room through a small black gap in the hook shadows, quiet and unseen.
 
-Mirelle came out of the shadow behind the lamp-house with her thin blade and put it through the man's sleeve, pinning it to his coat, and he stopped struggling because the blade was close to his hand. Eden opened a black opening in the shadow under the table and pushed the spilled oil into it, and the floor was clear again.
+* * *
 
-Okoru looked at the table and at the oil on the floor. "No fire," he said. "Good."
+Eden walked down the Long Stair before dawn, step by step, in the grey light. At the river gate an old man sat on the bench with a paper bag of sweets in his lap. He wore a brown coat and a flat cap, and his hands were thin and spotted and quite steady.
 
-Lysette took out a length of cord and tied the lamplighter's hands, and her hands were steady because she was doing a job she had done before. "I want to ask him one more thing."
+He looked up when Eden passed.
 
-"Ask."
+"Did the lamps stay lit, son?" he asked.
 
-"What is the boy's middle name?"
+"Yes," said Eden.
 
-The lamplighter looked at her with his brown eyes. "Perrin," he said.
+"Good. Good." The old man nodded and smiled, and offered the bag. "Have one. I always have one at the end of the night. My wife says it is bad for the teeth."
 
-Lysette wrote it down. Then she looked at Eden, because he had moved at the sound of the word and she had seen it. "Why did you react?"
+Eden took a sweet. It was sticky and sour and tasted of lemon.
 
-"Nothing."
+"I was asleep, you know," said the old man, looking out at the water. "All night long. I do not remember the stair at all. Isn't that strange? I have walked it for forty years, and last night I could not tell you whether I had climbed it or not."
 
-"That is twice." She shut the book. "Perrin is a common name in the lower city." She said it for Okoru, and she looked at Eden while she said it, and Eden did not answer because there was no answer that was both true and safe.
+"It is strange," said Eden.
 
-Felix came up the stair with his bow in his hand and stopped at the door. "I heard the path," he said. "Someone came up this stair at one and went down at two, and the steps in between were the lamplighter's own, because they stopped at every lamp."
+"Yes." The old man folded the top of the paper bag over, neatly, twice. "I hope somebody else is looking after the lamps. I am getting too old for the steps."
 
-"Then there were two people," Lysette said.
+Eden thanked him and walked on. He did not look back at the bench. He only put the lemon sweet in his mouth and felt it melt, slow and sharp, all the way to the river.
 
-"One was walking and one was not." Felix looked at the lamplighter. "The one that stopped at the lamps is a person. The other one left no steps at all."
+* * *
 
-Okoru took the lamplighter by the collar and led him out, and the prefect went for the Justiciar Seal, and the lamp-house emptied until only Lysette and Eden stood in the room with the tipped lamp and the pale stone on the table. The stone had gone dark, and the replay was over.
+In the morning the lamp-house was full of people.
 
-"I saw the grey eyes," Eden said.
+A porter stood at the door with his hands on his hips. Two teachers stood behind him, one of them pale and shaking, and a long crowd of students pushed behind them, trying to see. The Committee had been called. There was a red band on every arm that came through the door, and the first arm to come through belonged to Lysette Hollen.
 
-"So did I."
+She did not look at the crowd. She did not look at the porter. She went straight to the body on the floor, knelt down beside it, and opened her black book.
 
-"For one breath."
+"Wren," she said, without looking up. "You will stand at the door. Do not come in until I say."
 
-"One breath is enough if you are looking." Lysette picked up the stone and put it in her pocket. "I wrote it as a fact. Not a name. If I write a name, the clerk asks which name and I have to lie."
+Eden stood at the door.
 
-"Good."
+He had been sent for at seven. He did not know who had sent for him, only that the message had come to his dormitory with the Committee's seal on it. He had come as fast as he could. He had not been asked why he was late, and he had not offered a reason.
 
-"You said good." She looked at the wall above her desk in the corner of the lamp-house, where a pale square of plaster showed where a notice had been pinned and removed. "Why did they take that down?"
+Lysette took something from her coat.
 
-"I do not know."
+It was small and round, made of dark brass, with a thin glass lens set in the top. It had three little wheels on the side, and a cord of fine silver wire wound around its middle. She held it up to the light from the window, turned one wheel slowly, and set the lens against the boy's cheek.
 
-She touched the square with two fingers and wrote its size in her book, and then she wrote: pale square, wall above desk, removed. "You open doors in shadows," she said, without turning. "I do not know how you do it and I am not asking tonight. But the black gap in my replay was in a wall, and I will find walls with gaps in them until I understand."
+"**[Witness]**," she said quietly, to the air. "Ghost-light. Last night, from the time of death."
 
-Eden looked at the square on the wall and at the girl who was writing about it, and he counted the seconds she kept her hand on the plaster. "You will not like what you find."
+The brass gave a faint hum. A pale light came out of the lens and fell across the floor, and then, very slowly, the room began to play itself back.
 
-"I know." Lysette shut the book and took the two guns from the case and hooked it to her belt. "But I will write it down." She walked to the door, then stopped. "The Thirteenth Vigil was here. I will find out who opens the doors." She said it to the empty room, and she went down the stair without waiting to see if he followed.
+It was like watching a dim picture on a wall. The stove was lit. The lamp was lit. A grey figure stood in the middle of the room with a brass pole. Then the light in the lens changed, and the figure was not grey any more, but black, and it bent its head toward the boy on the floor.
 
-Eden stayed for four breaths. The lamp-house smelled of hot oil and wet stone, and the pale square on the wall was the only light thing in the room. He put one hand on the table where the oil had been, and the wood was still warm, and he left the hand there until the warmth went away.
+Then there was a gap in the air.
 
-Lysette came out of the lamp-house with her book shut and stood on the landing where the replay stone had stood. "One more thing," she said. "The grey eyes lasted one breath. If I had blinked I would have missed it, and then I would have written that he was a man with a grey coat who lit eleven lamps."
+It stood beside the bench. It was a black shape, the height of a man and the width of a doorway, and it hung in the room like a hole cut out of the light. The stove's glow did not reach into it. The lamp's glow went around it. Nothing came out of it, and nothing went in.
 
-"Would that have been wrong?"
+Lysette turned the wheel one notch further. The gap grew very slightly brighter at the edges, and then it closed, and the figure went back to being grey.
 
-"It would have been true and wrong." She pointed at the stair. "A true fact in the wrong place is a lie with clean hands. I will write both the coat and the eyes."
+She switched the Witness off.
 
-Felix wrote it on a card and gave it to her. "Two lines," he said. "One for each."
+The room was quiet. Every person at the door was looking at her, and nobody spoke.
 
-Lysette took the card and put it in her book without looking at it, and she said that Felix Ashgrove was sometimes useful, and he said that was joke one and she said it was not a joke, and they stood on the landing with the long stair going down below them in eleven separate pools of lamp light.
+"That is not a Veil's door," said a teacher at the back, in a thin voice.
 
-On the stair, Okoru was waiting with the prisoner. "Well?"
+"It is a gap," said Lysette. "There is a difference. I am recording it as a gap."
 
-"Veil," Eden said. "Dead by witnesses, not by me."
+She opened her black book and wrote, very fast and neat, the time of death, the position of the body, the shape of the gap, and the shape of the hat on the floor. She did not look up while she wrote.
 
-Okoru looked at him for one second. "Good." He turned the lamplighter toward the stair, and the claw marks on his iron forearm caught the lamp light once, and the three of them went down in order: Okoru, the prisoner, and Eden with his hands in his coat and the word Perrin in his mouth, unspoken. The stair lamps had been lit by the dead man's hands and by the thing that wore him, and Eden touched each post as he passed and counted eleven, and at the bottom he found that one of the posts was warm while the others were cold, and he did not say which one it was, and the answer walked down the stair in front of him with a grey coat and a fixed smile and hands that had lit eleven lamps for a dead man, and Eden kept walking behind it down all eleven flights and counted the posts again one two.
+Okoru came through the crowd at the door. He moved quickly for an old man with one arm. He stopped beside Eden, and looked down at Lysette's book, and then at the boy on the floor, and then at the empty brass cap on the table where the porter had put it.
+
+Lysette stood up.
+
+"Instructor," she said, quietly enough that only the four of them could hear. "I have the whole night on the Witness. The lamplighter was a Veil. It died here. There is a gap in the room where the Veil was standing, and it is not from any drill, and it is not from the school."
+
+Okoru did not answer her at once. He was looking at Eden.
+
+"Wren," he said. "You were at the door."
+
+"Yes," said Eden.
+
+"Did you see anything?"
+
+"I saw a porter," said Eden, "and a lot of students."
+
+Okoru's one good eye narrowed slightly. He said nothing more. He only turned back to Lysette and nodded, and she closed the book and put the Witness away in her coat.
+
+"Good," said Lysette, to the room, in her clear Committee voice. "The Committee will take the body to the infirmary. Nobody touches the stove. Nobody touches the cap. We will write the report ourselves."
+
+Then, very softly, so that only Eden could hear, she said, "The Thirteenth Vigil was here. I will find out who opens the doors."
+
+She did not look at him when she said it.
+
+* * *
+
+That evening, Eden went up to the Committee room with a note for Lysette from the infirmary. It was the boy's name, and a time of death, and a short line that said the physician would not sign until morning.
+
+Lysette was not there. Her desk stood empty under the big window, with her papers squared into a neat pile, and the black book sat at the top of the pile, closed.
+
+The window was dark. Above the desk, on the bare plaster wall, there was a pale square.
+
+It was the size of a small picture, and it was cleaner than the wall around it. The paint there had not faded like the rest. Somebody had taken a frame down from that place, very recently, and had not been able to put it back.
+
+Eden looked at the square for a while.
+
+Then he laid the note on the top of the black book, and went back down the stairs, past the window at the landing, where the lamps on the Long Stair were just beginning to come on, one by one, as the lamplighter's pole was carried through the streets by somebody else.

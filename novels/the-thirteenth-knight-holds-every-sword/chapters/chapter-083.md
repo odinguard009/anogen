@@ -1,15 +1,205 @@
 # Chapter 83: Twelve Banners
 
-The parade route had to be counted before the parade because a cart. that stopped in the wrong place was a cart that could be emptied. in the dark and not in front of a crowd, and Eden stood. on the canal bridge at the first bell with his hands in his. coat and his shoulders low and counted what the notice in the hall. had given him. The main street ran from the west gate to the palace square with. four corners where the banners would hang from brackets, and the Compact had. been given the contract for the banners as well as the lamps, which. was a thing a clerk would have written under two different boxes in. two different offices and would not have thought to join, and Eden joined. them because he had seen the same second ink line in two ledgers. and the same circle stamped in brass on a crate and a badge,. and a person who sold a light and hung a banner above a. street was a person who decided where the light stopped and where the. shadow began, which was the only thing that mattered to a person who. needed an edge to open a door. He put four brackets and twelve carts in a row in his head. and did not write either number down because a number on paper in. the week before a parade was a number that would be read by. a clerk who had been given emergency powers to ask about it.
+On Tuesday morning, Eden walked the Founders' Day route from end to end, alone, before the city was awake.
 
-Felix came onto the bridge with the bow case across his back and. a card held between his fingers and shut his eyes with one hand. on the rail, and he said the last cart had a sound in. it that the other eleven did not have, which was a rolling sound. from a false bottom that turned when the cart turned, and Eden asked. where it would stop, and Felix said the false-bottom cart would stop at. the third corner because the road there had a dip that made a. rolling thing settle, and he wrote the number three on his card with. a square around it and held it up so Eden could see, and. Eden said a cart that stopped where a rolling thing settled was a. cart that had been told where to stop, and Felix said a cart. told where to stop was a cart whose driver had been told by. somebody with a brass card, and he put the card away because a. sentence said twice on a bridge within sight of the palace square was. a sentence that would travel through the town before the cart reached the. third corner, and neither of them wanted the driver to know that the. sound under his sixth crate had been heard by somebody who could hear. it from water, which was how a Trail kept a fact by not. saying it in a place where it could be carried back to the. man who wanted it hidden.
+He started at the palace gates, where the Grand Avenue began. The gates were tall and black, with gold spearheads on their tops, and the stone pillars on either side were carved with the old kings' faces. The street ran straight from there, wide and grey and clean, past the old theatres and the glass hall, down toward the river.
 
-Okoru stood at the end of the bridge with the stick laid across his. knees and one arm kept under his coat as he watched the. two men with the brass measure walk the route in the spring and. had seen where they had stopped at each bracket, and he said a. banner hung over a street made a shadow that moved when the wind. moved and a shadow that moved was a shadow a person had to. catch at the right breath, and Eden said the door needed the shadow. to hold still for four taps, and Okoru said a banner that swung. in the wind gave a person four breaths and no more, which was. how a master gave the limit of a thing and left the boy. to count the breaths on the day, and he tapped the bridge stone. twice with his stick and went up the street, and Eden stayed with. the four brackets in his head and the four breaths in his head. and the third corner where the cart with the rolling sound would stop,. and he put them together in a row and stopped there because a. row joined early became an answer and an answer stopped a person checking. the parts, and the parts had a man with a case and a clerk. with a second ink line and a crowd with a card in its. pocket, and none of those had been written on a form that a. clerk would read before the parade.
+The sun was not yet up. The street lamps were still lit.
 
-Lysette came along the bridge with the book held under her arm and. her band straight, and she said the task force had asked the school for. the names of students who had been near the arena lamps and that. the sweep had written down three names from four, and that her mother. had taken the sheet away in a case with a brass corner, and. Eden said a case with a brass corner was a case a clerk. could recognise across a room, and she wrote the hour in her book. and put the word brass under it and underlined neither, and she said. the second sweep would happen on the morning of the parade and that. an officer would stand at each gate with a form that had a. box for unlawful orders and a box for persons unknown, and he said. a person who had been at rank eight for four years was a. person who would fit in the second box, and she said that was. why she had left the larger box on her own form empty for. four days, which was how a Committee officer told a boy that she. had been given four days to write the name of someone she did. not want to write and had not used any of them, and he. did not thank her because a thank you would have turned the silence. into a thing with rules, and she went on across the bridge with. her band straight because a person who had taken four days not to. write a word would not be stopped on a bridge by a boy. who had heard about it, and she had a form to file that. would go into a pile where no clerk would read it before the. parade was over.
+Eden walked slowly, with a length of white cord coiled in one hand and a notebook in his pocket. He did not stop at the theatres. He did not stop at the glass hall, where men in white aprons were already scrubbing the steps. He looked at the poles.
 
-At the second bell a man in a grey coat came down the. west street with a folded banner across his shoulders and a brass badge. turned inward on his sleeve, and he stopped under the first bracket and. held the banner up to the light to check the hem, and the. hem had a line of grey thread running along it that moved when. he moved the cloth, which was a thing a person could see from. a bridge if they had been looking at seams all term and had. learned which marks moved with light and which marks stayed still, and Eden. kept the grey thread in his head beside the grey seam in the. dead man's arm and the grey line in the cracked stone and the. grey line in the brass-rimmed crate, and he did not write any of. them down because a person who wrote four grey lines in one week. would be a person a clerk could ask about, and a person with. emergency powers could ask about a thing without waiting for a magistrate to. agree, and the man under the bracket finished checking the hem and went. on toward the second bracket with the banner over his shoulder, and the. cloth trailed a shadow on the cobbles that ended at the kerb where. the gutter began, and the shadow was the length of a cart and. it moved when the wind moved, and Eden measured it with his eye. and got four breaths before it swung back, which was enough if he. had already cut the door and only had to push the stones through. it when the cart stopped, and he had learned that from a threshold. in a warehouse yard and a barrel in a school cellar where the. light had been put down for him by somebody else, and on the. parade street the light had been put down by a firm that sold. it, which was a thing a person could use without thanking them for. it.
+There were twelve of them.
 
-Vesk came out of the shadow under the bridge at the fifth bell. with his grey coat buttoned to the throat and said a banner that. had a grey thread in its hem was a banner that had been. made in the same room as the stones, and that a crowd which. stood under a thing made in the same room as a crate of. stones was a crowd that had been invited to stand where the seam. would be brightest, and Eden asked what the seam was for, and Vesk. said a seam was a road and a road was a thing a. person could use in either direction, and he said the Hush paid in. promises and the Compact paid in coin and both of them needed a. crowd in the street when the road was opened, because a crowd that. saw a road opened would tell another crowd what it had seen and. the thing that owned the road would be defended by people who had. never met it, which was how a Pillar gave the shape of a. day that was coming and left the boy to decide which of the. two roads he would use, and Eden kept both because he had been. carrying both since the Wall and had stopped choosing before the facts had. arrived, and the facts had arrived now, with a brass card in a. crowd's pocket and a banner with a grey thread and a cart with. a false bottom that would stop at the third corner, and he still. did not add them up because a sum would have made the day. look finished and it had not yet begun.
+They stood at intervals along the Grand Avenue, one every two hundred paces, on iron bases set into the cobbles. Each pole was taller than a man. Each had a cross-bar at the top, and from the cross-bar, folded tight, hung a banner. The banners were blue and gold, with the silver lantern in their centres, and they were still wrapped in their cords.
 
-At the evening bell the Duke's carriage was seen at the palace gate. and a courier came to the school with a letter for the headmaster. that said the Founders' Day dinner would be held in the old hall. and that a placed setting had been asked for by a guest whose. name was not given, and a master at the back of the hall. asked who the guest was and the headmaster said the letter had a. seal and a seal was a name on a form, which was how. a person at a school answered a question by pointing at a piece. of wax, and Eden sat at the back with his hands in his coat pockets and his head down and the wool at his throat. He counted the days until Founders' Day and got thirteen, and he put thirteen in. his head beside the twelve carts and the four brackets and the third. corner and the four breaths, and he stopped there because a row that. added up was a row a person could spend once and a row. that sat still was a row a person could spend when the carts. were in the street and the crowd was looking at the banners, and. he had thirteen days to keep the row still, and one thing changed. in that day and he held on to it: a grey thread. ran along the hem of a banner, a false-bottom cart would stop where. the road dipped at the third corner, a Seal form had a box. for persons unknown, and a sealed letter had asked for a place at. the dinner without giving a name, which was how a day got ready. for a parade by putting four things in a street where nobody had. been told to look at them, and a boy at rank eight had. counted all four from a bridge where a person with a form would. not have thought to stand.
+Eden stopped at the first pole.
+
+He looked at its base, and at the cobbles around it, and at the angle of the lamp on its iron arm above the street. Then he took out the cord and laid it along the stones, from the foot of the pole to the edge of the pavement.
+
+He measured the shadow.
+
+It would be long in the morning. The sun would rise behind the palace, in the east, and the pole would throw its shadow westward, down the avenue, across the cobbles, nearly to the middle of the road. At noon the shadow would shrink. By the time the parade reached the glass hall, it would be a short black bar at the foot of the pole, sharp and dark, no longer than a cart's length.
+
+He noted the time of each shadow. He noted its width. He noted the stones it covered.
+
+Then he walked on to the second pole.
+
+* * *
+
+By seven o'clock, he had walked the whole avenue.
+
+He had counted the poles, and the lamps, and the iron rings set into the pavement at the foot of each one, which had been put there for the banners' guy-ropes. He had counted the shadows at three different hours, and written each number in his notebook, in small plain figures, with a line under the ones that did not change.
+
+Eleven of the shadows moved as he expected.
+
+The twelfth did not.
+
+It was the pole at the corner of the old theatre, where the Grand Avenue met the road down to the river. Its banner hung from the cross-bar, folded tight. The lamp above it was lit. The shadow lay across the pavement exactly as the other shadows did, long and black in the morning light.
+
+But when Eden laid the white cord along it, the cord would not lie flat.
+
+It lifted at the middle, slightly, the way a sheet lifts when there is a draught beneath it. He knelt, and put his palm on the stones beside the cord.
+
+The cobbles were cold.
+
+Under the cold, faint, there was a line. It ran from the foot of the pole, under the pavement, toward the river. It was the width of a man's hand, and it was not stone.
+
+Eden did not call anything. He only took out his notebook, and wrote the number of the pole, and the time, and one word.
+
+*Hollow.*
+
+Then he stood up, and looked down the avenue toward the river, toward the quay, and the long grey line of the old bridge.
+
+He thought of the barge, with its twelve crates, and its false bottom.
+
+He thought of the cellar under the old quay, and the lamp posts painted with the lantern, and the sacks of flour bursting on the cobbles in front of the grain store.
+
+He thought of the twelve carts that would come down the Grand Avenue on the twelfth of June, each one drawn by two grey horses, each one with a brass plate on its wheel and a banner on its pole.
+
+Twelve banners.
+
+Twelve shadows.
+
+One hollow under the twelfth.
+
+* * *
+
+Felix was waiting for him at the old bridge, at eight, with his hands in his pockets and his silver eyes narrowed against the sun.
+
+He had come down from the school before breakfast, with a cup of cold tea and a notebook full of pencil marks. He did not look as if he had slept. But he had the look he wore when he was listening hard to something far away.
+
+"Carts," said Felix, before Eden could speak. "I have been listening since five. There are four in the yard behind the Lanternhouse office, and two more coming down from the gas works. They are all empty, except one, which has something heavy in its bottom, and a banner rolled on its pole." He tapped his ear. "It is the fourth from the left. It is not heavy. It is careful."
+
+"Which one is the false bottom?"
+
+"I do not know yet." Felix frowned. "But it is not the one you think. It is not the one with the bent wheel. That one is only a cart. This one is listening back."
+
+Eden looked along the quay.
+
+The yard behind the Lanternhouse office was a square of wet cobbles, walled on three sides by high brick and open to the river on the fourth. Four carts stood in a row inside it, with their shafts down and their brass wheels gleaming. Each one had a tarp tied tight over its load. Each one had a pole lashed along its side, and a banner folded on the pole.
+
+"Twelve," said Felix. "There will be twelve, on the day. Four here. Four at the gas works. Four in the lower city, behind the old tram depot."
+
+"The depot," said Eden.
+
+"Yes." Felix's voice dropped. "I did not want to say it."
+
+* * *
+
+Lysette came down to the bridge at nine, with her list and a flat roll of paper under her arm.
+
+She unrolled it on the stone parapet, and pinned its corners with four pebbles from the riverbank. It was a plan of the Grand Avenue, drawn in fine black ink, with every pole marked as a small square and every shadow marked as a thin dark line. Beside each line she had written a time.
+
+Eden looked at it for a long time.
+
+"You have been up since four," he said.
+
+"I have been up since the Seal came to the school," said Lysette. "Garrow sent a copy of the route to the headmaster on the day before. He wanted to know which of the staff would be needed for the crowd." She set her pencil on the paper, precisely. "I have drawn his copy as it should be, Wren. With the shadows. He did not think to ask where the sun would be."
+
+"Then the Seal does not know about the shadows."
+
+"No," said Lysette. "But they know about the carts. They have counted every one." She looked along the quay. "And they have not counted the banners, because nobody thinks a banner is a thing that moves."
+
+Eden put his finger on the square at the corner of the old theatre, where his notebook said *hollow*.
+
+"This one," he said.
+
+Lysette looked at it.
+
+"Yes," she said quietly. "I thought it would be this one. It is the last shadow before the river. The crowd is thickest there, and the banners are lowest, and the carts have to turn." She drew a small ring round the square with her pencil. "If somebody wanted to hide something, they would hide it where a turning cart could not be seen from the front."
+
+"And if somebody wanted to empty it?"
+
+"Then they would need a door," said Lysette, "that opens under a banner, and shuts before the bell."
+
+* * *
+
+Okoru came down the bridge steps at ten, with his one arm folded and a stick in his good hand.
+
+He did not look at the plan. He looked at the water, and then at the far end of the quay, where the carts stood in their yard, and then at Eden's notebook.
+
+"You have counted the banners," he said.
+
+"Yes."
+
+"Not the crowd."
+
+"No."
+
+"Good." Okoru's one good eye was narrow. "The crowd does not matter. The crowd will cheer whatever the Seal tells it to cheer. A banner is only cloth, Wren. But cloth can hide anything, if you let it fall at the right time." He leaned on his stick. "Do not count the people on the pavement. Count the cloth. And when the cloth moves, move with it."
+
+"And the hollow?"
+
+"Leave it to the stone," said Okoru. "The stone has been waiting a long time to be asked."
+
+* * *
+
+The Founders' Day dinner was held at the school that evening.
+
+It was a tradition. The headmaster invited the members of the city council, and the senior officers of the Seal, and a few favoured guests from the merchant houses, and they sat at the high table in the dining hall with the school's silver laid out in front of them. The students sat at the long tables below, and watched, and were not allowed to talk to the guests.
+
+Eden sat at the end of the bench, with his back to the wall.
+
+Lysette was across from him. She did not look at the high table. She ate her soup slowly, and her pencil lay beside her bowl, and her list was closed under her hand.
+
+Felix sat beside Eden with his chin on his fists, looking at the guests with the bored, careful expression of a boy who has been told to be a credit to the house.
+
+Rowan was not there. He had been given the evening off, by the headmaster, for good behaviour. He had spent the afternoon polishing his shield in the yard, and singing a song about a bread roll that went up a hill, and Clara had sat on the wall beside him and not sung at all.
+
+At the high table, the guests were laughing.
+
+Garrow sat at the headmaster's right hand. He had his notebook beside his plate, closed. He was eating his fish with small, neat movements and listening to a fat man in a red waistcoat, who was talking loudly about the price of coal.
+
+Beside Garrow, in a chair that had been brought from the staff room for the occasion, sat Ambrose Kell.
+
+He wore a grey coat of fine wool, and the small brass lantern on his lapel caught the light of the candles. His soft pink hands were folded on the cloth. He was smiling. He was listening very attentively to the headmaster's wife, who was describing her roses.
+
+Then his eyes moved.
+
+They went slowly down the length of the hall, past the tables and the students and the candles, to the end of the bench by the wall.
+
+They stopped on Eden.
+
+Kell's smile widened, slightly. He lifted his glass of wine, a little way, the way a man lifts a glass to a friend across a crowded room.
+
+Then he turned to the headmaster's wife, and said something that made her laugh, and then he turned back, and called down the hall, in his warm, easy, carrying voice, so that the whole hall could hear.
+
+"Eden, dear! Are you enjoying your fish?"
+
+The students turned round.
+
+Eden did not move.
+
+"I hope so," said Kell, pleasantly. "Because I want you to remember something, for the parade. I always want one more, you know. Everybody says it is a strange thing for a man in my position to say. But a stone is never enough, and a banner is never enough, and a school is never full." He raised his glass again. "So tell me, Eden. Are you one more?"
+
+The hall was quiet.
+
+Felix's hand, on the bench beside Eden, closed slowly into a fist.
+
+Lysette did not look up from her soup. But her pencil, beside the bowl, rolled very slowly across the cloth, and came to rest against the edge of her closed list, and stopped there.
+
+Eden looked at Kell across the candlelit room.
+
+He noted the glass, and the brass lantern, and the soft clean hands. He noted the small, neat smile, and the way Garrow beside him had stopped eating, and was watching Eden's face with polite, unhurried interest.
+
+He noted that Kell had asked a question, in front of the whole school, that could not be answered without giving something away.
+
+"No," said Eden, quite plainly.
+
+Kell laughed, delightedly, and clapped his soft hands together once.
+
+"Oh, I do love you," he said. "Truly I do. I will see you on the twelfth, then, Eden. On the quay. In the shadows."
+
+He turned back to the headmaster's wife.
+
+Beside Eden, Felix let out a long, shaking breath, and unclenched his fist, and looked at the bones on his plate as if he had never seen fish before.
+
+"He knows," whispered Felix. "Eden. He knows about the shadows."
+
+"Yes," said Eden.
+
+"Then what do we do?"
+
+Eden picked up his spoon, and went on eating his soup, which had gone cold.
+
+"We count the cloth," he said.

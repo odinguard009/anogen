@@ -1,20 +1,165 @@
 # Chapter 75: The Man on the Roof
 
-The man on the roof had to be seen before he was approached,. because a person who walked up to a man with a long case. on a roof was a person who would be looked at through whatever. the case held, and Eden spent the morning on the canal bridge with. his hands in his coat and his shoulders low, counting the roofline of. the warehouse district from the east end toward the docks. The east roof was empty. The next roof had a chimney with no smoke and a stretch of. wet slate that held the morning light in a thin strip, and a. man in a grey coat lay on the strip with a long case. beside him and his face turned toward the wharf below, and he did. not move for four breaths and then moved only his head, which was. the way a person watched a place rather than a person. Eden counted one man, one case, one strip of light, and no sound,. and he put the four things in a row in his head because. a man who lay on a roof with a case and watched a. wharf was a man whose work was done before he fired, and the. thing to find was where he had already been.
+The docks at the lower end of the river were loud from dawn to dusk.
 
-Felix came up the bridge with his bow case over his shoulder and. his card in his hand and said he had heard a sound on. the roof that was a lock being turned without a key, which was. a thing his Trail had carried across the water because a lock had. a path and a sound that went down it, and Eden asked whether. the man had come up the roof from the warehouse side or the. street side, and Felix closed his eyes for four breaths with one hand. on the bridge rail and said the street side because the path on. that side had a loose slate that had shifted when a boot had. gone over it, and Eden said a man who came up from the. street with a case was a man who had left by the street. with a case and would do it again when the job was finished,. and Felix wrote the word street on his card and put it away. because a place named on a card was a place a person could. watch later without having to stand on the roof where the man lay,. which was how a Trail held a thing that another person would have. had to put in a report.
+Cranes swung over the water on iron arms. Carts rattled along the quay, two and three at a time, with their wheels striking the stones. Men shouted to each other across the wharves. Gulls screamed over the mud. The whole place smelled of tar, fish and wet rope.
 
-A porter came along the wharf with a sack of rope on his. shoulder and stopped under the strip of light where the man lay, and. Eden heard the man say a name from the roof in a voice. that carried down because the wind was off the water, and the porter. looked up and said a name back and went on with his sack,. and when he had gone Eden went down to the wharf and asked. the porter who had been on the roof, and the porter said a. man who had paid him in coin to point out a guard who. walked the east yard at the fourth bell, and Eden asked whether the. man had given a name, and the porter said the man had given. one and that it was Hald, and that a man who gave a. name to a porter was a man who expected the porter to use. it if he was asked by somebody with a badge, which was how. a name got from a roof to a wharf without anybody climbing down. to say it twice. Eden kept the name in his head and did not write it on. paper because a name written on paper in a district where Seal clerks. asked porters questions was a name that would be in a form by. supper, and a name in a head was a name a person could. say in the right room when the right room had been found.
+Eden watched it from the roof of the tram depot.
 
-Vesk came out of the shadow under the warehouse wall at the fifth. bell with his grey coat buttoned to the throat and said a man. who opened locks from roofs was a man hired by someone who did. not want a door marked, and Eden asked who would hire such a. man, and Vesk said a house that sold light and paid a man. to open a witness's room would be a house that wanted to know. what the witness had written before the witness knew they had written it,. and he said the Hush paid in promises and a Crowns house paid. in coin but both of them had the same habit of sending one. person to do a thing that four people would have had to explain,. and Eden put the name Hald beside the coin and the roof and. the case in the row in his head, and he did not join. the row yet because a row joined too early was a row that. pointed at a house without a second fact standing beside the first, and. he had learned since the winter that a fact with a second fact. was a fact a person could use in a room where other people. sat and agreed.
+He had been there since before dawn. He had a blanket round his shoulders and a flask of cold tea in his pocket, and the grey socks on his feet, and his back against a chimney stack that was warm from the boiler below. He had a clear view of the whole quay, from the Thirteenth Bridge to the customs shed at the far end.
 
-At the sixth bell a guard came out of the warehouse yard with. a lantern in his hand and walked the east wall at the pace. a man walked when he had done it for nine years and did. not need to look at the ground, and the man on the roof. moved his case so that its long side lay along the strip of. wet slate and its end pointed down at the wharf, and Eden stood. on the bridge with his hands in his coat and watched the guard. walk under the line the case pointed along, and the guard was not. the man the porter had been paid to point out because that man. walked the west yard and wore a badge turned inward, and the man. on the roof moved his head four times and did not fire, which. was how a person with a long case showed that he had come. to watch a man and not to shoot him, and the guard went. back inside with his lantern and the case on the roof went back. to lying along the slate with its end no longer pointing at the. wharf, and Eden counted the four head movements in his head because a. man who declined a shot four times was a man who had been. told to take something from the room and not a man who had. been told to end a person, and a room entered without a mark. was a room a boy with a ledger would want to know about.
+He had counted the carts. He counted them twice, because the first count had been interrupted by a cough from the stairs.
 
-Lysette came along the wharf with her book under her arm and her. red band straight and stopped beside the porter who had been paid in. coin, and she asked him the same question Eden had asked and wrote. the answer in her book, and she wrote the name Hald under the. hour and underlined it once, which was how she marked a fact that. had just found a second fact because the man with the case had. been on the roof of the warehouse where a lock had opened and. he had now refused a shot at a guard who was the wrong. man, and she said to Eden that a man who would not shoot. the wrong man was a man who had been given a right one,. and he said the right one would be inside a room with a. lock that did not need a key, and she said a room with. a lock like that was a room the Committee would want to see. before the man with the case got there, and they stood with the. canal between them and the roof above them and neither of them moved. toward the warehouse because a person who walked toward a warehouse when a. man with a case lay on the roof was a person who would. be watched from the roof, and they had both learned that watching worked. best when the watcher did not know they were watched.
+Forty-one before breakfast. Nine of them had Lanternhouse plates on their rims.
 
-Okoru was at the bridge end with his one arm under his coat. and his stick in his hand and he had watched the case move. on the roof without looking at it directly, and he said a man. who opened locks was a man who would be paid again and a. man who would not shoot the wrong man was a man who had. been hired by someone who knew the right man's name, and Eden said. the Compact knew the names of the clerks in its warehouses, and Okoru. said a house that knew its clerks' names was a house that could. tell a man with a case which room to open, and he tapped. the bridge stone twice with his stick and went back up the street,. which was how a master gave the shape of a thing and left. the boy on the bridge to find the room that fit it, and. Eden stayed with his hands in his coat and his shoulders low and. the name Hald in his head beside the brass stamp and the grey. seam and the card with one more on it, and none of them. added up to a house he could name in a room where people. would agree with him, so he left them sitting where they were.
+He had counted the men.
 
-At the evening bell the man on the roof got up and put. the case over his shoulder and went down the street side of the. warehouse where Felix had heard the loose slate shift, and a barge pulled. away from the wharf with its canvas tied at the corners and a. lantern at the stern, and the man on the street stood for four. breaths with the case on his shoulder and watched the barge go out. toward the river road that led to Solmarch, and then he went after. it at a walk that was not fast enough to be a chase. and not slow enough to be a stroll, which was how a man. followed a barge without the barge knowing it was followed, and Eden stood. on the bridge with the name Hald in his head and the barge. going out under the bridge with twelve crates under a canvas and one. false bottom under the sixth crate, and he had seen the same barge. a month before with the same canvas tied in the same hurry, and. one thing changed in that day and he held on to it:. a name had been given by a porter in exchange for coin, a. man with a case had refused four shots at the wrong guard, and. a barge with twelve crates had gone out on the river toward Solmarch. with a man who opened locks walking along the bank behind it, and. nobody on the wharf had thought to ask why a barge of lamp. stones was going to the city where the Founders' Day parade would pass. under new banners in three months.
+Sixty-three on the quay. Eight of them were Seal men, in dark coats, walking in pairs. They were not measuring anything today. They were only standing, looking, and writing in notebooks.
 
+He had not counted the roofs.
 
-The porter went back to his sack of rope after Lysette had written. the name and stood for four breaths looking at the strip of wet. slate where the man had lain, and he said a man who paid. a porter in coin for a name was a man who expected to. be told the same name a second time by somebody with a badge,. and Lysette said a name told to somebody with a badge was a. name that went into a form, and the porter said he had worked. the wharf for eleven years and had never once seen a form that. helped a porter, which was how a man who had given a name. for coin made sure that he would not be asked to give it. again in a room where his employer could hear him, and he went. off along the wharf with the rope sack on his shoulder and his. badge turned inward where the brass did not show, and the slate on. the roof kept its strip of light until the sun went behind the. warehouse and the strip went away and the roof was only a roof. again with no mark on it that a steward would have thought to. sweep.
+It was the first thing he had noticed, when he came up the stairs in the dark, and the last thing he would have expected a week ago. Every roof on the quay had a man on it.
+
+There were four.
+
+They were not moving. They were lying flat on the slates, or crouched behind chimneys, with their faces turned toward the water. Their coats were dark. Their hats were low. And each of them had something long and thin beside him, resting on the tiles.
+
+Eden did not move.
+
+* * *
+
+The one on the customs shed was the closest.
+
+He was at the far end of the quay, on the ridge of the long low roof, where the shed's tin sheets came together in a rusty seam. He lay on his belly with one arm stretched out in front of him, and his head bent low over a rifle.
+
+It was an old rifle. The barrel was blued and long, and it had a brass scope set into a ring of dark steel. A grey feather was tied to the bolt. Eden could see it from the depot, a small pale speck against the dark tin, moving slightly in the wind.
+
+The man did not move his head.
+
+He was watching the quay below him, carefully. His breathing was slow and even. Eden could see his shoulders rise and fall, once, and then again, the way a man breathes when he has decided that he has all the time in the world.
+
+Below the roof, a clerk walked along the quay.
+
+He was thin and young, in a grey coat and a bowler hat, with a leather case under his arm. He was walking from the Lanternhouse office to the warehouse on the old quay, and he was reading a paper as he walked, and he was not looking at the water.
+
+The rifle moved.
+
+It moved slowly, an inch at a time, following the clerk's path along the stones. The brass scope steadied. The man's cheek went down on the stock, and his finger came to rest on the trigger guard, and the whole long length of the rifle went still.
+
+Eden held his breath.
+
+*Now*, he thought.
+
+The clerk stepped over a coil of rope and kept walking.
+
+The rifle followed him.
+
+Then, slightly, the barrel shifted. It swung away from the clerk, by a hand's width, toward a second figure further down the quay. This one was a Seal man in a dark coat, standing at the corner of the warehouse with his hands in his pockets, talking to another man.
+
+The Seal man turned his head.
+
+The rifle stayed on him for one breath.
+
+Then it lifted.
+
+The man on the roof raised his head from the stock, and lay back on the slates, and his hand came away from the trigger. He did not fire. He lay there, looking down at the quay with his face in shadow, for a long time.
+
+Then he began to laugh.
+
+Eden could not hear it. He could only see the man's shoulders shake, softly, against the tin. It went on for some time. And then, quite deliberately, the man sat up, and tucked the rifle under his arm, and slid backward off the ridge of the shed roof, out of sight.
+
+The clerk reached the warehouse door and went in.
+
+The Seal man at the corner did not look up. He had not seen a thing, and he did not want to.
+
+* * *
+
+"That is Hald," said a voice behind him.
+
+Eden turned.
+
+An old porter was standing in the doorway of the depot's back stair, with a sack of coal over one shoulder and a pipe in his mouth. He was small and bent, with a face like a walnut and bright blue eyes. He had a cap pulled low on his head, and a dirty canvas apron, and the smell of smoke and horses.
+
+He did not look at Eden. He looked at the shed.
+
+"Hald," he said again, around the pipe. "He shoots for whoever pays. Never misses, they say. Only once, and that was a dog on the Thirteenth Bridge. A dog that barked at him." He shifted the coal on his shoulder. "He did not like the dog. He did not like the bark, either."
+
+"Who is he?"
+
+"No one," said the porter. "That is what he is. No one. He does not have a name on the rolls, or a house, or a ring on his finger. He comes in on the morning tide from the north, and he goes out on the evening one, and in between he sits on a roof." The bright eyes narrowed. "I have seen him four times this spring. Four good men gone, on this quay, and the Seal never once asked me what I saw."
+
+"Did he shoot the guard on Saturday?"
+
+"Oh, yes," said the porter cheerfully. "Clean as a hymn. Right under the breastbone. The guard never knew what hit him." He took the pipe out of his mouth and looked at it. "But Hald did not touch the lock. He never does. He says it is bad manners to leave a mess for the clerks."
+
+Eden looked back at the customs shed.
+
+The roof was empty now. The grey feather was gone. The tin sheets were quiet in the sun, and the rusty seam at the top caught the light, and nothing moved along it.
+
+"Why did he not shoot the Seal man?" asked Eden.
+
+The porter laughed, quietly, a dry wheezing sound.
+
+"Because the Seal man is paying him to be quiet," he said. "And the clerk is paying him to be loud. And the man at the warehouse door is the one who pays the most." He spat, neatly, over the edge of the roof. "Hald does not shoot the wrong man, son. He only shoots the one who has just stopped paying."
+
+* * *
+
+Felix was waiting at the bottom of the depot stairs, with a notebook in his coat and his silver eyes very bright in the morning light.
+
+He had been counting too.
+
+"Four roofs," said Felix, before Eden could speak. "Four rifles. Hald on the customs shed, and three others. I could not see the other three properly, because the sun was in my face and I did not want to be seen looking. But I heard them." He tapped his ear. "They breathe differently. One of them coughs when he is afraid."
+
+"How many shots?"
+
+"None." Felix's mouth tightened. "Not this morning. But I counted three on Thursday, from the same roof, and two of them went into a barrel of oil on the wharf. The third one hit a horse." He looked at the notebook. "I have written it down. Hald, three. The horse, one. The horse did not write anything."
+
+"You are keeping count."
+
+"Somebody has to," said Felix. "You are too busy being quiet, and Lysette is too busy being furious. And Rowan keeps thinking the horse was his fault." He turned a page. "It was not. It was the horse's fault. It was standing in the wrong place."
+
+Eden looked at the page.
+
+Felix had drawn a small square for each shot, and a line through it, and a small cross beside the square for each roof. He had drawn them in pencil, faint, so that no one else would notice the page. The crosses made a neat row across the bottom of the page. There were four of them.
+
+"Felix," said Eden. "Where is the barge?"
+
+Felix's face went still.
+
+"At the end of the wharf," he said. "The long one, with the black hull and the grey tarp. It came up on the night tide. Nobody has unloaded it. The men on the bow have been painting something on the side of the hull since dawn." He lowered his voice. "It is a name, Eden. Painted in white. I could read it from the bridge."
+
+"What does it say?"
+
+Felix looked at the notebook, and then at Eden. His voice had gone flat, the way it did when he was afraid of being laughed at for being right. Then he closed it carefully and put it in his coat.
+
+"*Solmarch*," he said quietly. "It is bound for Solmarch. For the Founders' Day parade. The clerk on the gangplank told one of the dockers that the cargo is for the procession. Banners, lamps, and the new stone for the fountain on the palace square." He swallowed. "And twelve crates that are not for anything. Their labels are blank."
+
+* * *
+
+On Thursday, Lysette came down to the quay herself.
+
+She came alone, with her list under her arm and her coat buttoned to the throat. She walked along the wharf with her chin up, past the cranes and the carts and the men who stopped their work to watch her go by. Nobody spoke to her. Nobody needed to. The red band on her sleeve did the talking.
+
+She stopped beside Eden, at the edge of the quay.
+
+She did not look at the water, or at the barge, or at the men on its bow. She looked at her own shoes for a moment, as if counting the stones between them. She looked up, very slowly, at the rooftops along the wharf. Her face went white, and then very still.
+
+"Four," she said quietly.
+
+"Yes."
+
+"I counted them from the Committee window at seven this morning. I did not believe my own sum." She opened her list. "Four rifles, and one of them is Hald, and the Seal has known his name since February. They have given him a warrant to stay on the roofs." She wrote something down. "They have not given him a warrant to shoot."
+
+"He did not shoot anybody this morning."
+
+"No," said Lysette. "He did not. That is the worst thing about him."
+
+She turned to look at the barge.
+
+The name was still there, painted in white on the black hull, clear in the sun. *Solmarch.* Under it, in smaller letters, someone had painted a single line, and then covered most of it with a grey tarp that had been tied down tight.
+
+Lysette read it anyway. Eden saw her lips move. She had read the whole street that morning, from the depot roof to the warehouse door, and she had written each line of it on her list before breakfast.
+
+*One more.*
+
+She did not write it down. She only closed her list quietly, and held it against her chest, and stood on the edge of the quay in the morning light with the cranes swinging over her head and the river sliding past, black and cold, under the hull of a barge bound for the capital.

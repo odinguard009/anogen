@@ -1,3 +1,233 @@
-# Chapter 96: One More
+# Chapter 96: The Reply
 
-The fine was paid on a Friday morning in the showroom with the. bright windows and the brass rings and the three stones with grey lines. that Eden had counted in the spring, and he stood on the pavement. outside with his hands in his coat and his head down and watched. Ambrose Kell come out with a small ledger under his arm and a. smile that had been ready before the door opened, and a clerk from. the ward office followed him with a receipt in his hand and read. the amount out because a clerk who carried a receipt read the amount. out whether anybody wanted to hear it or not, and the amount was. a number with four digits and a second number under it in a. different ink that the clerk did not read because the second number was. the one the firm had paid into the price of the stones and. not the one it had paid to the city, and Eden counted the. digits in his head and kept them there because a number said on. a pavement was a number a clerk could write down and a number. in a head was a number a person could use later in a. room where a receipt would not be allowed, and he had been keeping. such numbers since the first cart came through the school gate in the second month. and had got good at it, and Kell turned from the clerk to. the street and saw the boy on the pavement and did not look. surprised, because a man who had given out cards with a pressed grey. flower all term was a man who had been expecting someone to stand. outside his showroom and look at him, and he said good morning in. the voice he had used in the showroom in the second month and asked whether. the boy wanted to come in and look at the new cut, which. was an invitation and not a question, and Eden said no in six. correct words because a boy at rank eight accepted no invitations from men. who paid fines into the price of light and kept a second number. under the first in a ledger with a brass corner, and Kell smiled. at the six words and said a boy who could refuse an offer. was a boy who had been taught by somebody careful, and he said. he always wanted one more of such boys because a careful boy was. a boy a firm could use, and he went back into the showroom. with the ledger under his arm and the clerk followed him with the. receipt and the door shut behind them and the brass rings caught the. light and threw it onto the pavement where Eden stood, and he stepped. out of the square of light because a person who stood in a. firm's light in front of a firm's door was a person the firm. could say it had seen, and the bell on the door rang once. when the clerk went in and stopped, and the pavement went back to. being an ordinary pavement with a gutter at the kerb and the usual. grey dust that the wind had blown along it from the parade, and. he put the number of the fine in his head beside the number. of the second ink line and the number of crates and the number. of the banner that had gone into a moving shadow, and he stopped. there because a total would have made the day look finished and the. Concord had not yet sat, and the council had adjourned until the autumn,. and there were five chapters left in the arc and a room waiting. in Solmarch where thirteen nations would put their names on a table and. ask who had sold the stones that had burned a boy's hand at. the Lists, and the answer was in a ledger under a man's arm. in a showroom with bright windows, and the boy who had read the. two ledgers in a palace office had seen the same second ink line. in both of them and had kept the sight in his head where. no clerk could file it, and he walked away from the showroom with. his hands in his coat and his head down and his scarf under. his collar and did not look back at the brass rings or the. grey lines in the stones or the smile that had stayed after the. words had stopped, which was the tell Vesk had taught him in the. first week of term and had used on Veils in a telephone exchange. and a garrison yard and a camp full of soldiers who had liked. the man who wore one, and a smile that stayed after the words. stopped was a smile a person could count on being false, and he. had been counting false smiles since November and had got very good at. it, and the number of the fine stayed in his head with the. other numbers because a number kept was a number a person could spend. when the right room arrived, and he had a season to wait and. five chapters to get through before the room arrived, and the city went. on buying light with the fine in the price, and the firm went. on smiling in its showroom, and the second ink line went on sitting. under the first number in the ledger with a brass corner where a. clerk had written it and nobody had asked why, which was how a. punishment got paid without the person who had earned it ever feeling it,. and the boy who knew it walked back toward the school with his. hands in his coat and his head down, and the clerk in the. ward office put the receipt in a pile with the other receipts for. the week and wrote the amount on a sheet that went into the. file for penalties, and the sheet had a box for the amount and. a box for the date and no box for the second number under. the first, and the clerk copied the first number because the receipt had. the first number on it and a clerk copied what was on the. paper in his hand, and the second number stayed in the ledger in. the showroom where the brass rings threw squares of white onto the stones outside, and the boy who had seen both numbers put them in. his head without adding them, because a total made a thing look finished. and this thing would not be finished until the council sat in the. autumn and the Concord sat at Solmarch and thirteen nations asked why a. firm that sold light had paid a man with a long case to. open a safe without taking the key, and the answer was in a. case with a brass corner and a ledger with a second ink line. and a card with one more written on it, and the boy had. carried the card since the second week of term and had not spent. it yet, and he was not going to spend it on a pavement. outside a showroom where the man who had paid the fine would see. him spend it and know who had been watching, and he had learned. in the spring that a thing spent too early was a thing that. came back to the person who had paid for it, and he kept. the card in his coat with the stub of a pencil and the. note from the secretary and the square of paper with the third line. of the bill copied onto it, and all of it sat together in. one pocket without order because a row of papers on a desk was. a row a clerk could file and a row of papers in a. coat was a row a boy could carry into a room where no. clerk had thought to look, and he had spent the whole arc keeping. things out of files and had got very good at it, and the. fine was paid and the fine was in the price and the price. was paid by the city and the city bought the light and the. light showed the grey line in the stone and the stone was sold. by a man who smiled after his words stopped, and the boy who. had seen all of it walked back to the school with the number. in his head and said nothing to anybody, and at the gate a. courier from the palace gave him a letter with the seal of the. king's office on it and said it had come from Solmarch and that. the secretary had told him to give it to the boy himself and. not to a master, and Eden took it because a courier who had. been told to give a letter to a boy was a courier who. would say so to anybody who asked, and the letter had one line. in the secretary's small hand and the line said that the Concord would. sit in the autumn and that the first delegate to arrive would be. a man from Volkhovar and that the king wanted a boy at rank. eight to be somewhere in the hall when it happened, which was a. request and not an order and a request written by a woman who. had kept two piles on a desk for years and had made the books touch at a corner in front of the council, and he read the line twice and. put the letter with the rest of his papers and went in. through the gate with his hands tucked into his coat, head lowered, the grey wool at his neck, and the number of the fine sat. in his head with the number six and the number four and the. numbers he had carried since the second month, and he did not add them up. because a sum would have made the thing look finished and it was. not finished, and it would not be finished until the hall at Solmarch. was full of delegates and the envelope had been brought from the safe. and a name had been spoken by somebody who had known his mother,. and he had five chapters to wait and a season to get through,. and the city went on buying light, and the firm went on smiling,. and the fine went on sitting in the price where the clerk had. put it, and the boy went on keeping the numbers in his head. where no form had a box for them, and that was how the. day ended with a fine paid and a letter from Solmarch and a. boy at rank eight who had been asked, in a line on the. back of a letter, to be somewhere in a hall when the first. delegate from Volkhovar arrived, and he had no intention of being anywhere else. when that happened, because he had been waiting for the room since November. and had spent four years learning to stand at the back of one. without being seen, and the room in Solmarch would be larger than any. room he had ever stood in and would have thirteen nations in it. and a table with more piles on it than a palace office had. ever held, and he would stand at the back of that room with. his hands in his coat and his head down and his scarf at. his throat and the numbers in his head, and he would say nothing,. and that was what the letter asked for and that was what he. would do, and one thing changed in that day and he held on to it: a fine with four digits sat in the price. of the light, a second number sat under it in a ledger in. a showroom with bright windows, and a letter from Solmarch asked a boy. at rank eight to be in a hall in the autumn when a. man from Volkhovar arrived, and the boy put the letter in his coat. with the other papers and went to the drill with the others and. took his place at the back of the column, and the column turned. and the bell rang and the yard emptied, and the city went on. buying light with the fine in the price, and the firm kept its. showroom open until the lamps came on, and the boy kept the numbers. in his head and the card in his pocket and said nothing, and. that was enough, and the arc went on toward its last four chapters. with the account still open and the fear still flat where no one. could see it, and the letter from Solmarch stayed in his coat with. the stub of a pencil and the card that said one more, and. the number of the fine stayed in his head where no clerk could. file it, and he went to his bed with the scarf folded at. the foot of it and the letter under his coat and the number. in his head, and he counted four breaths before he slept and got. twelve pulses in six seconds, which was the number he always got and. therefore told him nothing except that the day had ended the way he. had wanted it to end, and the letter from Solmarch waited in his. coat until the morning and the morning waited until the autumn, and the. boy slept through the waiting because a person who had waited since November. had learned to sleep through the parts of a wait that could not. be spent yet, and the Wall kept its grey line to the south. and the lamps came on in the yard one row at a time,. and the boy slept, and the city bought light, and the fine stayed. in the price, and the arc went on.
+The letter from Solmarch came on the day, by a rider on a grey horse.
+
+He came up the north road at noon, through the rain. He did not stop at the gate. He rode straight to the school's side door, where the post was sorted, and he handed the envelope to the first boy he saw, and turned his horse round, and rode back down the hill without waiting for a reply.
+
+The boy brought it to the library.
+
+He was thin and frightened, and his hands were shaking. He put the envelope on the table in front of Eden, and stepped back, and did not sit down.
+
+"It has the peace seal on it," said the boy. "The grey one. My father says the people who carry it are important, and you must not keep them waiting."
+
+"Thank you," said Eden.
+
+The boy looked at him as though he had been told something he did not understand. Then he bowed, rather awkwardly, and went out.
+
+* * *
+
+The envelope was thick and cream-coloured. The seal was the grey wax of the peace office, with a small olive branch pressed into it. The address was written in a neat, careful clerk's hand.
+
+*To the Vigil, by the hand of the cadet E. Wren, the school. For the attention of the delegation.*
+
+Eden turned it over.
+
+The seal had been broken. It had been broken cleanly, with a silver knife, and then pressed closed again, with a little less wax than before. The gap was small, but it was there. Anybody who looked closely would see it.
+
+Lysette came in from the corridor with her list under her arm, and stopped beside the table.
+
+"Open it," she said.
+
+"You open it."
+
+"No." She sat down across from him, with her back straight and her pencil in her hand. "It is addressed to the Vigil, Wren. You are the Vigil, as far as the peace office is concerned. And I am a witness. I will watch you read it, and I will write down what your face does, and nothing else."
+
+Eden slid the knife under the flap.
+
+The letter inside was a single sheet, folded once. It was printed on the same cream paper, in the same neat type, with the same olive branch at the top.
+
+*Cadet Wren,*
+
+*The delegation of the peace party, in its first sitting at Solmarch, requests your presence at the door of the old hall, on the second day of the next month, from eight in the morning until the close of the sitting.*
+
+*Your duty will be simple. You will stand at the door, in plain uniform, with no weapon visible. You will receive the delegates as they arrive, and you will check their names against the list. You will not speak unless spoken to. You will not leave your post.*
+
+*For your protection, and for the protection of the delegates, the Vigil is asked to make a written reply by Monday, the twenty-second, through the Seal's office on the north road.*
+
+*Your reply is expected to confirm that the Vigil will attend, and that it will abide by the terms of this request.*
+
+*With the peace office's compliments,*
+
+*A. Kell, observer.*
+
+Eden read it twice.
+
+Then he turned the page over, carefully, and looked at the back.
+
+There was a single line in pencil, small, in a round, leaning hand.
+
+*One more.*
+
+* * *
+
+Lysette did not say anything for some time.
+
+She sat with her pencil resting on her list, and her eyes on the small pencil line at the bottom of the page. Then she reached across the table, slowly, and touched the edge of the paper with one finger, the way she had touched her mother's folder in the lodge parlour.
+
+"He signed it," she said quietly. "As an observer. As though he were a neutral man, in a neutral room, with no interest at all in the stone."
+
+"Yes."
+
+"And he wrote the line on the back." She tapped the pencil. "So that you would know it was his. He could not help himself, Wren. He wants you to see that he is still pleased with the joke."
+
+"Yes."
+
+"Do you want to reply?"
+
+Eden looked at the letter.
+
+He thought about the old hall at Solmarch, with its three doors, and the two that were marked on the plans, and the one that was not. He thought about the Volkhovar woman, arriving on the twenty-ninth, under Halberg's protection, to sit at a table with the man who had bought her cellars.
+
+He thought about Okoru's voice in the drill hall, flat and certain. *Choose the back one.*
+
+He thought about the empty square he had drawn in his notebook.
+
+"Yes," said Eden. "We reply."
+
+"What will you say?"
+
+"That the Vigil will attend," said Eden. "And that it will stand at the door."
+
+Lysette looked up sharply.
+
+"That is all?"
+
+"That is all the letter asks," said Eden. "It asks for a confirmation. It does not say where I must stand, or how long, or what I must do when I get there." He folded the letter, neatly, along its old crease. "A man who writes only what he is asked, Lysette, has told the other side nothing they can use."
+
+"And if they ask again?"
+
+"Then I will answer them again," said Eden, "and I will still not say anything they can use."
+
+Okoru read the reply at the drill hall door, in the grey light of the afternoon, with his one arm folded and his stick under it.
+
+He read it slowly. He read it twice. Then he held it up to the window, and looked for the watermark, and grunted.
+
+"Lamps on the river side," he said. "Good."
+
+"Why good?"
+
+"Because a lamp on the river side throws its light on the water," said Okoru, "and the water throws it back on the men at the back of the room. Men who stand at the back of a room do not like to be lit from below. It makes them nervous." He handed the letter back. "You are a clever boy, Wren. Do not let it go to your head. Clever boys have a habit of standing in the wrong place for the right reasons."
+
+"Rowan said that."
+
+"Rowan is right more often than anybody gives him credit for," said Okoru. "Go and find Felix. He has been looking for you all morning, with a face like a dropped pie."
+
+* * *
+
+Felix was on the bridge over the mill race, with his elbows on the rail and his chin on his hands.
+
+He did not turn round when Eden came up beside him. He only said, to the water, "Is it the doorway?"
+
+"Yes."
+
+"Three doors?"
+
+"Two on the plans. One that is not."
+
+"And which one is not on the plans?"
+
+"The one that is hidden," said Eden. "On the river side. Behind the stone steps, where the old boats used to come in. Ysolde says the Seal lost the drawing in the war."
+
+Felix was silent for a long time.
+
+Then he lifted his head, and his silver eyes were very bright in the grey light.
+
+"Then the Concord is going to walk in through the front," he said slowly, "in their fine coats, past the men with the lists, and nobody will look at the water. And the Volkhovar woman is going to sit at the table with Kell, and smile at the Halberg, and nobody will look at the water. And you will stand in the doorway, Eden, in your plain grey coat, and every man in the room will look at you." He turned his head, and looked at Eden fully, for the first time. "And nobody will look at the river at all."
+
+"That is the plan," said Eden.
+
+"Yes," said Felix. "I know. I am only saying it out loud, so that somebody else has heard it. It is the most frightening plan I have ever heard, and I have listened to a princess explain the rules of a bread roll."
+
+* * *
+
+Lysette did not say much that evening.
+
+She sat in the library with the lamp lit and her list open, and she read the peace office's letter for the third time, very slowly, as if she were looking for a word that had been left out.
+
+"The Vigil will attend," she said at last. "And the Vigil will stand at the door. And the Vigil asks for lamps on the river side."
+
+"Yes."
+
+"Do you know what they will hear, when they read that? The peace office, and the Halberg, and the Volkhovar woman?" She set her pencil down. "They will hear a boy who has decided to be seen, Wren. A boy who wants the light on his face. They will think you have made yourself a target, and they will be glad of it."
+
+"They will be wrong."
+
+"Yes," said Lysette. "But they will still be glad. And the gladness is what will bring them to the river side, to look at the lamps, and to lean over the rail to see their own reflections in the water." She looked up. "That is the part you have not counted, is it not?"
+
+Eden looked at the lamp.
+
+He had counted the men at the doors. He had counted the lamps, and the steps, and the boats on the river wall. He had counted the minutes between the bells, and the number of paces from the water to the hall.
+
+He had not counted the faces of the men who would look down into the river.
+
+"No," said Eden. "I have not."
+
+"Then count them," said Lysette quietly. "Tomorrow. And the day after. Every one. And write them in pencil, so that you can rub them out when they are wrong."
+
+* * *
+
+He wrote the reply that afternoon, in pencil, on a single sheet of plain paper.
+
+It was four lines long.
+
+*The Vigil will attend the delegation at Solmarch, on the second day of the next month, from eight o'clock in the morning. The Vigil will stand at the door. The Vigil asks that the lamps be kept lit on the river side, so that all who come in can see their own names.*
+
+He signed it with a single letter. *E.*
+
+Then he sat back in his chair, and looked at the last line, and frowned.
+
+Lysette leaned across to read it, very quietly, and her mouth moved as she read.
+
+"You asked for the lamps," she said. "On the river side."
+
+"Yes."
+
+"Why the river side?"
+
+"Because the water is quiet there," said Eden, "and nobody looks at the water when the lamps are bright. They look at the door."
+
+Lysette was silent for a moment.
+
+Then she picked up her pencil, and wrote, very small, beneath the signature. It was not a reply. It was not a fact that anyone outside the library could read.
+
+*River side. Lamps lit. Water quiet.*
+
+She underlined the last word.
+
+* * *
+
+The reply went up the north road the next morning, in the hands of the same thin, frightened boy, who was given a shilling by the Seal clerk at the gate and told to hurry.
+
+The day after, a second letter came.
+
+It came by the same rider, on the same grey horse, and it was carried to the library by the same boy, who now looked less frightened and more curious. He put the envelope down beside Eden's plate at breakfast, and did not wait for an answer.
+
+It was not from the peace office.
+
+It was from the palace, on paper so thick it crackled when Eden touched it. The seal was the royal crest, gold on red, and it had been pressed by a hand that was not steady.
+
+*Cadet Wren,*
+
+*You will attend the Solmarch delegation at the royal request. You will stand at the door. You will not be seen to act unless the king asks it of you.*
+
+*The king has been advised that you are a boy of unusual ability. The king wishes you to know that it is grateful for your service, and that it does not forget a face.*
+
+*Do not disappoint us.*
+
+It was not signed.
+
+Eden folded it, and put it inside his coat, with the others: the sample stone, the blank form, the torn ledger page, the note from Ysolde, and the peace office's letter with its single pencil line on the back.
+
+Lysette was across the table, watching him over the top of her list.
+
+"It is the king's hand," she said quietly. "Not Halberg's. I know it from the schoolboard letters. He writes his sevens with a little curl at the top, the way his father did."
+
+"Yes."
+
+"He is asking you to stand in the doorway."
+
+"He is asking me not to fail him," said Eden.
+
+Lysette set her pencil down, very gently, on the page.
+
+"Then he is more afraid than I thought," she said.

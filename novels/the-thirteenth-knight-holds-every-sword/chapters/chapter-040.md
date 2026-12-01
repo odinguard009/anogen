@@ -1,21 +1,137 @@
-# Chapter 40: The Box for the Dead
-> "Every form has a box for the dead. I have never once been allowed to leave it empty." - Ysolde. Lisle, office note.
+# Chapter 40: Ysolde's Office
 
-The office was cold at midnight because the fire had been banked. at nine and Ysolde worked with her collar up and a grey. shawl over her shoulders, and the desk had three piles on it:. the reports that had been filed, the reports that would be filed. in the morning, and the one envelope that had been sitting untouched. in the middle of the desk since the king asked for it. at the Wall, and she had looked at the envelope twice and. moved it neither time, because an envelope that stayed in a safe. was a thing a king could ask for and a secretary could. be ordered to bring, while an envelope on a desk was a. thing that had been opened, whether or not the wax was broken,. and she had not yet decided whose fault that would be.
+At midnight, the Seal's upper room was the only lit window on the lamp street.
 
-Eden's report on the PR 110 file lay on the top of. the middle pile and said three things in his small hand: the. confirm mark was his, the face was not in his memory, and. the last page was missing, and the sentences had no feeling words. in them and no explanations, which was how he wrote everything and. why she had stopped asking him to explain, and she read the. three lines once and then again because a report that said a. face was missing was a report that needed a second report with. the face in it, and she put it in the filed pile. with a slip that said received and no further note, and the. filed pile grew by one sheet and the day grew older by. four minutes, and the second envelope stayed in the middle of the. desk with its wax unbroken and the king's name on the outside. in a hand she knew better than her own.
+The clerks had gone home at nine. A young one had left a plate of cold eggs on the corner of her desk at eight, with a note that said *eat these, ma'am, or I will know*. She had not eaten them. She had looked at them for a while, which she never did with food, and then put the note in her drawer.
 
-The Duke's letter was newer and thicker and had a smear of. wax on the flap where he had pressed it with a thumb. that had a cut on it, and he wrote that the academy. letter about Eden's absences had been signed by Halvard Strent and that. Strent had asked after the boy's late mother in a line that. the Wren file did not have, and the Duke had underlined the. word late twice and written beneath it, I never told the school,. and then had crossed that out and written instead, ask the physician,. which was a sentence that made Ysolde put the letter down and. take her hand off it for four seconds, because a Duke who. wrote ask the physician in a letter to the king's secretary was. a Duke who had just remembered a name that had been kept. out of a file for ten years, and the name came to. her without being written and she said it under her breath, Aubrec. Wendell, and the office held the name for a moment and then. gave it back to the dark.
+Ysolde did not mind the cold. She had worked in the room for twenty years, and she knew the draught in the corners and the sound the radiator made when it gave up for the night. She had a cup of tea that had gone cold an hour ago. She drank it anyway.
 
-She went to the cabinet against the west wall and pulled out. the old file of the Duchess's physician with the broken spine and. the yellowed sheets, and the first page said Wendell, Aubrec, court physician,. appointed PR 99, and the last page said dismissed, without a date. and without a reason, and someone had written a ninth sheet number. in the margin and then cut the margin away so that only. a small piece of the nine remained, and a tenth sheet had. never been there at all, and she held the file in both. hands and read the word dismissed for four breaths because a physician. who vanished the week a Duchess died of a fever that no. physician could name was a physician the court had needed to dismiss. in writing, and the writing had been done by someone who had. taken out the reason and left the word behind, which was how. a court made a thing look finished when it was not.
+She had been a young clerk herself, once, in this same room. She had learned then that the Seal did not keep its secrets in the big rooms. It kept them in small boxes, in quiet corners, and it was the job of the clerks to know which box held which thing.
 
-The safe stood behind the painting of the white stag and took. two turns of the wheel to open, and inside lay Liora's letter. with her mother's hand on the outside and a small silver key. folded into the paper, and Ysolde put her hand on the letter. and did not open it, because a letter that had been sealed. for ten years was a letter whose contents belonged to the person. who had written it and the person it had been written to,. and the second person was dead and the first had been dead. longer, and a secretary who opened such a letter in the middle. of the night would learn something she could not unlearn before morning,. and there were forms for the morning and the forms had boxes. for the dead and she had never once been allowed to leave. one empty, but there was no box for a letter that had. been left for a boy who slept on a roof, and she. shut the safe and turned the wheel twice and put the painting. back, and the white stag watched the room with its painted eyes. and did not say anything about the silver key inside.
+On the desk in front of her lay three papers. She had read each of them twice.
 
-A courier came to the office door with a bundle of wool. socks and a form 13-B slip that said additional winter issue, cadet,. and Ysolde took the socks and counted them and said six when. there should have been five, and the courier said the sixth was. from the secretary's own stores and no one had asked her to. send it, and she said that was not a thing a clerk. wrote down, and he said he had not written it down, and. she signed the slip and told him to go, and he went,. and she put the bundle under her arm with the pair she. had taken from her own drawer that morning, which made seven, and. she had not counted the seventh because a secretary who counted every. sock would never get to the end of a winter, and she. left the office through the palace corridor with the socks under her. arm and the Duke's letter in her pocket and the king's second. envelope still on the desk where she had refused to move it,. and the corridor lamps went out in pairs behind her, and the. palace held its own kind of quiet, which was different from the. Wall's quiet because the palace quiet had servants in it and the. Wall quiet had stone.
+The first was a report from the Wall. It had come up the road that afternoon, on a grey pony, in a case with a broken lock. It was written in a small, careful hand, and it was signed with a single name, *Wren*, and nothing else.
 
-The bellwire on her desk rang once after she had gone, and. the clerk on the night shift took the slip from the slot. and read it and took it to the king's office, and the. slip said, in the flat hand of a Wall clerk who had. no time for stories, camp stores report a missing groundskeeper's boots, and. nothing else, and the clerk put it in the tray with the. other slips of the night and did not think about it because. a missing pair of boots was a thing the stores replaced with. a form, and the form had a box for lost property and. a box for the dead and no box for a man who. hummed four notes and had been standing in a camp where a. Veil had worn a groundskeeper's face for nine years, and the slip. stayed in the tray until morning with the other ordinary slips, and. the boots stayed missing under a stone step on the Wall with. the frost coming into them one grain at a time, and Ysolde. was already in bed with the shawl still round her shoulders and. the letter in the safe unopened and the silver key in it. waiting for a boy who had not yet been told that his. mother had left him a key at all. The clerk came back at one with a fresh cup and asked. whether the king's envelope should go in the morning tray. "It stays here," Ysolde said. "Until he asks again." The clerk looked at the envelope and then. at her hands and went away, and she put one hand on. the envelope and took it away because a thing touched twice was. a thing that had been thought about twice, and she had thought. about it enough for one night.
+*The Vigil file for PR 110 was received on the fifteenth. Pages seventeen to nineteen are missing. The tear is recent. Page four bears a mark in my hand. I do not remember making it. I have not asked anyone to tell me.*
 
-At two she wrote a slip for the Duke and put ask. the physician on it in her own hand, then crossed it out. and wrote instead, see me in the morning, and she folded the. slip and sealed it with a dot of wax and left it. on the pile for the morning clerk, and the wax took four. seconds to set and she counted them because counting was what she. did when a decision had been made and the cost of it. had not yet arrived, and the cost arrived in the form of. a bellwire message from the Wall which said that the camp stores. had lost a groundskeeper's boots, and she read the slip once and. put it in the dead pile because a missing pair of boots. in a camp where a Veil had been killed under a stone. step was a thing that had the shape of a death even. if the form had no box for it, and she had never. been allowed to leave the dead box empty, and she filled it. with a line that said missing and a date and no name,. which was the only honest thing the office could file at two. in the morning.
+Ysolde put the report down and looked at the last sentence for a while.
 
-A secretary who worked at night learned that a kingdom was held. together by paper and by the people who chose which pile a. paper went into, and Ysolde had held the piles for twelve years. and knew the weight of each one, and the filed pile was. heavy and the morning pile was light and the dead pile was. the lightest of all because the dead did not write back, and. she had filed the physician and the boy's report and the missing. boots and the Duke's letter with the word late underlined twice, and. each sheet had gone into a pile without a name written on. the top where a name should have been, and that was the. whole work of the palace and nobody thanked her for it, which. was fine because thanks were a thing that went in the morning. pile and got lost there, and she took the shawl tighter round. her shoulders and went to the window where the palace yard lay. grey under the lamps, and seven socks were in the bundle on. her chair and one of them was hers and none of them. had a name on them, which was how winter issue was done. and how a boy on a roof got a pair he had. not asked for, and she let the yard hold its grey for. four breaths and then went to bed with the key still in. the letter in the safe and the letter still unopened and the. second envelope still on the desk with the wax whole and the. king's question still in the air where he had left it at. the Wall, and the palace held all of it until morning because. a palace could hold things that a Wall had to let go,. and that was the difference between the two places and the reason. she had stayed in the palace for twelve years without ever asking. for a posting south. He wrote no report on that. She wrote none either. The forms were full enough as they were.
- "Morning," the clerk said at the door. "Morning," she said back. He took the piles and left the envelope. She watched the door shut. One lamp went out in the yard. Another stayed. Seven socks. Two envelopes. Three piles. One letter unopened. One key inside it. A boy on a roof with a grey scarf under his coat and a file in his head with a missing page, and a king who had asked for an envelope and would ask again, and a clerk who would bring it next time because a king always got what he asked for in the end, and Ysolde had known that from the first winter she had spent in the office and had never once written it down because some truths were kept by the person who had to carry them and not by the forms that other people read. She put her hand on the envelope and left it there for one breath. Then she took it away and went home.
+She had read the boy's reports before. They were always short, and they were always exact. This was the first one that had made her put her cup down and sit still.
+
+Then she picked up the second paper.
+
+* * *
+
+It was a copy of an academy letter, sent north in the winter to the Duke of the north. The original had gone to the Duke. Ysolde had the copy because the Seal copied everything, and because she had asked for it. The Duke had written back to the Seal in the spring, in pencil, asking that his son's name be kept off every list. He had written it the way a man writes when he is afraid of his own pen.
+
+The letter was courteous. It was about a boy named Eden Wren, and his absences in the autumn. It was signed by the vice-headmaster, Halvard Strent.
+
+One line sat in the middle of the last paragraph, like a splinter in a finger.
+
+*We are concerned for the boy's welfare, which we understand has been affected by the loss of his late mother.*
+
+Ysolde read it again.
+
+The academy's file on the boy had no mother's name. Ysolde wondered whether the clerk who had ruled that blank line was still alive, and whether anyone had ever asked him why he had left it empty. She knew that. She had seen it herself, in the spring, when the Seal first asked the school for records. The family page had a blank space where a parent should be, neatly ruled, and nothing in it.
+
+Strent could not have known the mother was dead, unless someone had told him so, and nobody had. Or someone had told him, and had made sure the name was never written down.
+
+She put the copy in a red folder and set it aside.
+
+* * *
+
+The third paper was a list.
+
+It was written by a clerk two years ago, in the old Seal archive, and it had been filed under a heading she did not like to look at too closely. *Household of Duke Argentine's wife, Liora: medical attendants, last year.*
+
+There were four names on the list. Ysolde read each of them slowly, the way she read a sum she did not trust.
+
+Three were doctors whose careers had gone on, in the ordinary way. The fourth was a physician named Wendell. Beside his name, in the clerk's neat hand, was one line.
+
+*Left the household the week of the Duchess's death. Address unknown.*
+
+Ysolde ran her finger down the margin. There was no note of a search. There was no note of a report, or a funeral, or a letter sent after him. Ysolde thought about the Duchess's hands, which had been cold and very steady, on the day they met. She thought about how a man who had attended those hands might have been frightened of what he saw in them. Wendell had simply stopped existing, the week the Duchess had died in the north, and nobody had asked where he had gone.
+
+She opened the drawer of the desk and took out the old file on Wendell. It was thin. It had been thinner, once, before someone had taken out most of it.
+
+She read the one page that remained. It said that Wendell was known to the royal. It said that he had once been asked to keep his opinions about the Duchess's health to himself.
+
+Ysolde closed the file, very slowly.
+
+* * *
+
+The safe in the corner of the room was a small iron box, old and heavy, with a dial that had not turned for a decade.
+
+She knelt in front of it, in her good grey skirt, and turned the dial with her fingertips. It clicked, and clicked again, and the door swung open.
+
+Inside, on the bottom shelf, lay a single envelope.
+
+It was sealed, in black wax, and the wax had cracked along one edge. Across the front, in a hand she knew very well, someone had written a single word.
+
+*Ysolde.*
+
+She had met the Duchess only once, in a stone hall in the north, on a grey afternoon. The Duchess had laughed at the Seal guard who tried to take her coat, and had handed the coat to him anyway, with a grin, and told him to hang it up properly. Ysolde had thought at the time that it was the most honest laugh she had ever heard in a palace.
+
+She did not touch the envelope.
+
+She had been told, many years ago, that this envelope was not hers to open. It had been given to her by a man she had never liked, on the night the Duchess was buried, with a request she had never been able to refuse. She had kept it safe ever since. She had never read it. She did not intend to start tonight, with the Wall in front of her and a boy's careful handwriting on the desk.
+
+She closed the safe door, and turned the dial, and it clicked.
+
+Then she stood up, and went back to the desk, and took out a fresh form.
+
+* * *
+
+The king had sent a second envelope last month. It had come to the Seal by the usual road, sealed in red, and the message inside had been short.
+
+*Not yet. Do not fetch it. Not on the Wall.*
+
+Ysolde had not fetched it. She had not wanted to fetch it. She had sat in the king's study with his second envelope on the table between them, and she had watched his face while he refused to open it, and she had understood, very clearly, that he was afraid.
+
+The king had been a young man when the Duchess died. He had stood at her grave in the rain, and he had not cried, and afterwards he had asked Ysolde one question only. *Was it quick?* Ysolde had said yes. It had not been true, and she had seen by his face that he knew it was not.
+
+She did not think a king should be afraid of a sealed letter. But she did not think she should ask him why.
+
+She thought about the king's face, and about how thin his hands had looked over the table. She wrote a short note in the margin of the cadet's report. *The king is not ready. Do not ask him again.*
+
+Then she took the red folder with Strent's copy in it, and wrote on the front of it, in pencil, the words *Hold until spring*.
+
+* * *
+
+The form on her desk was the usual one.
+
+She filled it in slowly. *Form 13-B: one pair of grey wool socks, heavy weave, for the cadet on the south wall. Reason: the north wind. Name: Wren, Eden. Signed: y.*
+
+She looked at the form for a moment. Then she added one line in the margin, in her own neat hand.
+
+*Do not let him wear the thin coat again.*
+
+She thought, briefly, of the cadet's hands on the page of the Vigil file, which the courier had described as flat and steady. Steady hands were a good thing on a wall. She had seen steady hands go wrong in the Seal, too, when a man had read something he should not have read.
+
+She sealed the envelope slowly, pressing the wax with her thumb until the edge was smooth. Then she rang the small brass bell on the corner of the desk, and a boy in a grey coat came up the stairs two at a time.
+
+"The south wall," said Ysolde, and handed him the envelope and a second sealed case for the officer on watch. "By the first post. Tell them it is urgent. Tell them I said so."
+
+"Yes, ma'am."
+
+He was gone before she could say anything else. She heard his boots on the stair, quick and light, and then the street door, and then nothing but the wind on the glass. Ysolde stood a while longer, watching the empty street, before she turned back to the desk.
+
+On the wall behind her hung a map of the north. It was old and yellowed, and the Wall ran across it like a black scar. Someone had drawn small crosses along the southern edge in red ink, years ago, and nobody had ever rubbed them out.
+
+She sat back in her chair and listened to the old building settle around her. By dawn, the courier would be on the north road. By noon, the boy would have his socks. Outside the window, the lamp street was dark and empty, and the first frost was on the glass. Beyond the rooftops, the river ran black under the bridges, carrying nothing but cold.
+
+The young clerk came back at half past twelve with a grey blanket over one arm. She did not say anything. She only put it on the back of Ysolde's chair and went away again, quickly, before Ysolde could thank her.
+
+Ysolde ate one of the cold eggs, standing up, and found that it tasted of nothing at all. Then she went back to the window and stood there for a while, thinking about a boy's careful handwriting, and the blank line on a family page, and a pair of grey socks that she had not yet packed.
+
+It was past one when the bellwire spoke.
+
+It was a thin, distant hum, as much felt as heard, the signal that came along the Seal's own line from the Wall. Ysolde stood up and went to the window and listened, and then a small brass bell on the windowsill began to ring, softly, once, and then again, the way a message comes when someone at the other end is trying very hard to be calm.
+
+She went to the sill, and picked up the slip of paper that the bell had dropped there, and read it under the lamp.
+
+*Camp stores report a missing groundskeeper's boots. Found by the east fence. Wet. Old oil on the soles.*
+
+Ysolde read it once.
+
+Then she read it again, and folded it in half, and put it in her pocket, and did not reach for the bell.

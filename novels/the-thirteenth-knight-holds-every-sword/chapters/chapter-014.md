@@ -1,137 +1,179 @@
-# Chapter 14: The Herb Bed
+# Chapter 14: Attendance
 
-Saturday began with a warrant for sleeping through the first bell. Eden accepted it because Lysette held it out with two fingers and did not blink. He took the paper and put it in his coat with the other warrants. She wrote a line in her book and said that seven warrants in one week was a record she would have to report.
+> "An absence is a debt. Debts are collected." - Discipline Committee motto, unofficial
 
-"It is Saturday," he said.
+At the start of the week, Lysette Hollen had declared war on Eden's sleep.
 
-"That is why I wrote it in the book." She put the book under her arm and walked backwards down the stair for two steps because she was still looking at him, and then she turned and went properly.
+She did not say so. She only began to appear. She appeared at the library door at seven in the morning, with a clipboard. She appeared at the bottom of the north stairs at nine, and at the top of the chapel steps at eleven, and at the far end of the drill yard at half past one, always walking straight toward him with her black book open and her pencil already moving.
 
-Rowan was waiting at the bottom with a piece of chalk and a plan. "I have a system," he said. "We take turns watching the roof. If he sleeps, the watcher throws this chalk at the herb bed and I come up with the spoon."
+"You are late," she said, on the first morning.
 
-"That is not a system," Felix said. "That is three people doing one job badly."
+"I am early."
 
-"It is a rota." Rowan wrote seven lines on the wall with the chalk, one for each day, and put his name on two of them and Felix's name on two and Lysette's on three. "There."
+"You are early to the wrong room." She turned the clipboard round. There was a diagram on it, drawn in neat blue lines. It was a map of the school, and there were small red crosses scattered across it, and each cross had a name written beside it. Eden's name was on the roof. "I have a list of your places, Wren. The roof. The stable yard. The library, in the third chair from the window, which is the only chair with a cushion. I am going to be in all of them."
 
-Lysette looked at the lines. "Why do I have three?"
+"That is a lot of places."
 
-"Because you are the one who cares."
+"It is a lot of work," said Lysette. "And I am very good at it."
 
-"I care about the rule." She crossed out one of her lines and gave it to Eden. He took the chalk and wrote his own name on it, which made Rowan stare at him for three seconds.
+* * *
 
-"You cannot watch yourself," Rowan said.
+Rowan had heard about the campaign by lunch. He came across the dining hall with his tray held high and sat down beside Eden with a thump.
 
-"Then he loses," Felix said, and wrote joke nineteen on a card, and Seraphine came past and read it over his shoulder and said that nineteen was a bad number and he should start again at twenty. Felix said the number was the joke and she could not change it.
+"I want to be a warrant too," he announced. "Can I have one? I will pin it to my shirt. Clara says I cannot have a warrant, because I am too honest to be a criminal."
 
-The rota failed first because Rowan wrote his own name on three lines and Felix's on two and Lysette's on two, and Lysette said that was four, and Rowan said four was a lucky number, and Felix asked which god said so, and Rowan said he did not know but it sounded true. The rota failed second because Rowan threw chalk at a bird on the wall and said it was a drill, and Felix wrote down that the bird had won. The rota failed third because Lysette wrote two warrants for the same hour and crossed one out, and the cross was so heavy it tore the paper. The rota failed fourth because Eden slept through all of it, and the chalk lay on the step where Rowan had dropped it, and nobody had thrown it.
+"You are not a criminal," said Eden.
 
-By noon the rota had failed in four ways. Rowan had thrown chalk at a bird, Felix had accounted for one nap that had not happened, Lysette had written two warrants for the same hour. Eden had slept through all of it in the herb bed with his coat over his face. He woke because something touched his boot.
+"No, but I could be a runner," said Rowan, happily. "I could follow you round with a notebook. I would be very good at it. I would tell Lysette everything you said, and then tell you everything she said, so you would know what she knew."
 
-It was Lysette's trowel, point down, pushing the toe of his boot sideways so it did not crush a thyme plant. She was crouched beside the bed with one knee on the wet stone and her white hair falling over her shoulder, and she had not made a sound.
+"That would not help me."
 
-"You have been here since eleven," she said.
+"It would help you be friends with everybody," said Rowan. He looked at Eden with complete sincerity. "That is what helps most, I think."
 
-"Eleven forty."
-
-"You moved at ten past." She put the trowel in the soil and stood. "I came up three times and you did not move, and then you moved your boot so you would not crush the thyme." She looked at the plant, then at him. "You know I planted that."
-
-"Yes."
-
-"You have known for weeks."
-
-"Yes."
-
-"Why did you not say?"
-
-"You did not ask."
-
-Lysette put one hand on her hip and held the trowel in the other, and for four seconds she did not say anything. The roof had only the sound of a bee in the thyme and a tram bell four streets below. "That is not an answer," she said. "That is a door with no handle."
-
-Eden sat up. The coat slid off his face onto the stone, and he put it beside him without looking at her. "I come here because nobody looks up."
-
-"But I look up."
-
-"Yes."
-
-"You knew that too."
-
-"Yes."
-
-Lysette Hollen wrote something in her book and crossed it out and wrote it again. Eden watched the pen because watching the pen was easier than watching her face. "I am going to keep gardening here," she said. "If you keep sleeping here, I will keep moving your boot. That is the arrangement."
-
-"All right."
-
-"That is not an argument."
-
-"I agree."
-
-"Do not agree." She put the trowel into the soil and turned a small spade of earth over the root of a dead plant. The green stem lifted where the earth had been. Eden looked at it for two seconds. "I know you did that," he said.
-
-"All of it."
-
-"How?"
-
-"I do not know." She wiped her glove on her coat and left a green smear on the white cuff. "My mother says Hollen women have always grown things. My grandmother grew oranges in a courtyard in the middle of winter." She looked at the plant. "I did not believe her until I was eight."
-
-Rowan came through the door with chalk on his hands and a spoon in his pocket. "Did he sleep?"
-
-"Yes," Lysette said.
-
-"How long?"
-
-"From eleven forty to twelve past."
-
-"That is forty minutes." Rowan wrote it on the door frame with the chalk. Felix came up behind him and wiped it off with his sleeve. "That is not the wall," Felix said. "You are marking the wrong place."
-
-"It is a record."
-
-"It is a mess." Felix looked at the herb bed and at Lysette and at Eden and said nothing else, which Felix never did when there was something to say. Seraphine came up with a basket of paper lantern frames and put it down on the stone.
-
-"I need three people to hold these while I count them," she said. "If I count them alone I will lose two and blame Felix."
-
-"I am here," Felix said.
-
-"You are always here." Seraphine handed him a frame and looked at the green smear on Lysette's cuff. "What happened to your cuff?"
-
-"Thyme."
-
-"It is not thyme." Seraphine held the frame up to the light, and the green smear showed against the white cloth. She said nothing about it because Lysette was looking at her, and she put the frame back in the basket with the others.
-
-Lysette washed her cuff in the rain barrel and it did not come clean. She wrote cuff, green, unknown in the book and underlined unknown twice. Rowan tried to read it and she turned the book away, and Felix said that two underlinings meant it would matter later, and Seraphine said it was joke twenty and wrote it on a card. Felix said that a joke written on a card stopped being a joke and became evidence, and Seraphine said that was also joke twenty.
-
-Lysette came back with a second cup of water and set it on the stone beside the thyme, and she said that a plant which grew in November needed more water than a plant which grew in May. Eden said the plant had grown in October too, and she said she knew that and had written it down, and he asked if she wrote down everything, and she said everything except her own feelings, because those changed before she could find the word for them. He did not ask what the green smear on her cuff was, and she thanked him with her eyes on the plant. The thank you sounded like the one from the roof eight days ago, which meant she had meant it this time.
-
-The afternoon went on with the lantern frames. Eden held eleven of them while Seraphine counted, and he noted that two had bent ribs and one had a loose wire. He said nothing until she asked him why he was looking at the third frame.
-
-"The wire is loose," he said.
-
-"Yes." Seraphine turned it. "Do you know how to fix it?"
-
-"No."
-
-"Neither do I." She put it in the basket and walked away, and Felix took the basket from Eden's hands and followed her with it. Rowan stayed on the roof with the spoon and the chalk and asked Eden if he thought Lysette liked the thyme, and Eden said she had planted it, and Rowan said that was not what he had asked.
-
-Seraphine sat on the wall with the basket in her lap and counted the frames again. She counted eleven, then twelve, and put the extra one back in the basket because it had come from nowhere and she did not trust it. Felix said that a frame appearing was joke twenty-one, and Seraphine wrote it down and said the joke had been better when it was evidence, and Felix said that was the point of a joke. She said no, the point of a joke was to see whether he would laugh, and he did not, and she wrote twenty-two on the card because he had not.
-
-Lysette was at the far end of the roof with her trowel and her book and a cup of water for the plants. She had not looked up since the cuff, but Eden had seen her write four lines in the book. One of them had his name in it, because he had watched the shape of the word.
-
-Rowan put the spoon in his pocket. "I will ask her tomorrow."
-
-"Do not."
+Clara, at the end of the table, looked up from her soup. "Rowan, you cannot be a runner for both sides."
 
 "Why not?"
 
-"She will write it down."
+"Because you cannot keep a secret from anybody," Clara said, and smiled at him, gently. He beamed back at her as though she had given him a medal.
 
-"Then I will know." Rowan went down the stair, and the spoon made no sound in his pocket. Eden stayed with the three empty lantern frames in his hands and the green smear on Lysette's cuff still showing from the rain barrel.
+By the middle of the week the campaign had grown.
 
-The light went grey over the south while they worked, and the tram bell below the wall came at four-minute intervals, and Eden counted the intervals until he had a small row of numbers in his head and then threw them away because numbers he had no use for were worse than silence. Lysette watered the thyme with the cup and spilled half of it on the stone, and she wiped the stone with her sleeve and left a green streak there too, and she said that a roof with one green streak looked better than a roof with none, and Seraphine said that was joke twenty-three and Felix wrote it down on the back of a lantern frame.
+It had runners. Two first-years from the Committee's junior desk followed Eden at a distance all morning, pretending to study a map of the old rooms. They stopped when he stopped. They walked when he walked. One of them had a notebook, and the other had a bag of pear drops, and they swapped the sweets every time Eden looked at them.
 
-At dusk she came past him with the trowel point down, and she stopped at the herb bed and did not look at him. She said, "You have known about the garden for weeks and you never told anyone."
+It had warrants. There were four of them on the Committee noticeboard by lunch, pinned up in a neat row, with his name spelled correctly each time. The last one had a small pencilled note at the bottom: *Repeat offender. Do not let him sit down.*
 
-"Yes."
+And it had a stakeout.
+
+Eden was summoned to the Committee room on the Monday afternoon to answer the warrants in person. He stood in front of Lysette's table with his hands behind his back, as she had asked, and waited while she read each one aloud in her clearest voice.
+
+"Absent from Spell Grammar, twice," she read. "Absent from arms, once, although you were in the yard for the whole of the period, standing at the wall. Absent from the Committee round, three times. Sleeping in a public corridor, once. Sleeping in a public corridor again, with your coat over your face, which is a method I have not seen since my first year."
+
+"It was a good coat."
+
+"It was a very good coat," said Lysette. "That is not a defence." She turned the page. "The doctor's note. Still roofs."
+
+"Still roofs," said Eden.
+
+Two first-years at the back of the room tried not to laugh, and failed. Lysette did not look up.
+
+"Stand still, Wren," she said. "Do not sway. You sway when you are bored. You are bored now."
+
+"I am standing."
+
+"You are rocking on your heels, the way you do in Spell class when the teacher says the word *integral*." She wrote a line in the book. "Stop it. This is a formal warning, and it is being recorded."
+
+Eden stopped rocking.
+
+It was the most ridiculous thing that had happened to him in weeks, and he could not decide whether he was going to laugh or not. He kept his face still. Lysette looked up from the book, very briefly, and her mouth twitched once at one corner before she wrote something else and looked down again.
+
+Felix Ashgrove found it first. He came into the dining hall with a face of great seriousness and sat down across from Eden with a plate of cold potatoes.
+
+"There are two boys on the north roof," he said quietly. "With a spyglass. They are pointing it at the Observatory."
 
 "Why?"
 
-"You did not want anyone to know."
+"Because you go up there, and Lysette has decided that the roof is her responsibility now." Felix bit a potato. "She has a diagram. It has arrows on it. One of the arrows says *Eden, probably asleep.*"
 
-Lysette put the trowel into the soil and stood very still for three breaths. Then she went down the stair without saying anything, and the trowel stayed in the herb bed with its handle pointing at the door. Eden looked at the handle for a while. Then he took the chalk from the step and wrote nothing with it, because there was nothing yet that could be written, and the trowel stayed in the herb bed until Monday with its handle pointing at the door and its blade buried in the green stem and its handle warm from the afternoon sun. "Tomorrow," Rowan said from the stair, and Eden said "Tomorrow," and neither of them said what it was they were agreeing to, and the word stayed on the roof with the trowel and the green stem and the empty lantern frames and the chalk on the step again too.
+"Probably asleep," said Eden. "That is correct."
+
+"It is always correct," said Felix. "That is what makes it so annoying."
+
+* * *
+
+That day, Felix became a double agent.
+
+He did it quite openly. He sat with Lysette at the lunch table, and he told her everything Eden had said that morning, in order, with the times. Then, when she had written it all down, he leaned across to Eden and whispered, "I am only doing it for the bread."
+
+"You are working for the Committee," said Eden.
+
+"I am working for the bread," said Felix. "The Committee has the better bread."
+
+Lysette did not look up. But when Felix passed Eden the second half of a bun under the table, she said, without turning her head, "I see that, Ashgrove."
+
+"See what?"
+
+"The bun." She wrote a line in her book. "It is a transfer of food to a student who has not eaten this week. It is recorded."
+
+"It is recorded?" said Felix, delighted. "Eden, I am a criminal now."
+
+"You have always been a criminal," said Eden. "You once stole a fork."
+
+"That was a long time ago. I was seven. The fork was in a cake." Felix turned to Lysette with his most innocent face. "Is a cake a meal?"
+
+"A cake is a dessert," said Lysette.
+
+"Then I am dessert," said Felix, and he sat back, pleased with himself, and did not explain.
+
+Across the hall, Seraphine was watching them from her window table. She raised her spoon and tapped it against her glass. Then she held up a napkin, and wrote a number on it in red pencil, very large, so the whole room could see.
+
+*Sixty-eight.*
+
+Felix looked over. His face went pink to the ears.
+
+"What is sixty-eight?" asked Lysette.
+
+"It is a joke," said Felix. "About my ears."
+
+"Your ears are red," said Lysette, not unkindly. "I can see that from here."
+
+"Yes," said Felix, miserably. "I am aware."
+
+* * *
+
+By the end of the week, the campaign had changed shape. It was no longer about warrants. It was about the roof.
+
+Eden had not been on the roof all week. He had kept away from it for the first time since the autumn, because the north stakeout was real and the spyglass was real, and because the Committee had sent a porter up the north stair twice in one morning to check the lock.
+
+So that weekend he went to a different place.
+
+The old kitchen garden stood behind the chapel, between the wall and the bakery yard. It had been left to grow wild for years. There were rows of cabbages gone to seed, and a few old apple trees, and in the far corner, under the warm stone wall, a bed of herbs that had been carefully tended by someone who did not want anyone else to notice.
+
+It was lavender and rosemary and sage. There was a bed of mint, green and thick, which spread to the edges of the path. In the centre of the bed there was a flat stone with a small brass watering can beside it.
+
+Eden had found the bed in October, by accident. He had come through the garden gate to see the apple trees, and he had sat down on the stone at the end of the path, in the sun, because it was quiet and warm.
+
+Then he lay down on the grass beside the mint, and closed his eyes.
+
+He did not mean to sleep. He only meant to rest. But the sun was on his face, and the mint smelled sharp and clean, and the wall at his back was warm, and for the first time that week nobody was counting him.
+
+He slept for twenty minutes.
+
+When he woke, the sun had moved a hand's width across the sky. There was a small shadow over his face. He opened his eyes slowly.
+
+Lysette was kneeling on the path beside the herb bed. She had a pair of gardening gloves on, grey and too big for her hands. She was pulling weeds from between the rosemary bushes, with her black book on the stone beside her and a pencil tucked behind one ear.
+
+She did not look round.
+
+"You are asleep in my mint," she said.
+
+"It was a good place."
+
+"It is the only place in the school with mint." She pulled out another weed and laid it neatly on the path. "I grow it for the infirmary. For the boys who get headaches. I have been growing it for a year, and nobody knows that, and nobody comes here, because it is behind the chapel, and nobody goes behind the chapel."
+
+"I did."
+
+"Yes." She sat back on her heels. Her face was sun-warm and cross and a little tired, and there was earth on her cheek. "You did. You have been coming here at weekends, haven't you? Since the autumn began. I can tell from the grass."
+
+Eden said nothing.
+
+"I did not know it was you," said Lysette quietly. "I thought it was a porter. Or a cat. I found a flattened patch on the stone, every week, and I thought someone had been sitting on it to eat lunch." She looked at him, very straight. "I was wrong."
+
+"Yes," said Eden.
+
+"You have known for weeks," said Lysette, "that I was growing mint behind the chapel. You have known it every time you sat down on that stone. And you never once told anybody."
+
+"Nobody asked me," said Eden.
+
+Lysette stared at him.
+
+Then she laughed. It came out of her all at once, short and startled, the way Felix's laugh came, and she covered her mouth with a grey glove and shook her head.
+
+"Oh, Wren," she said, behind her hand. "You are the most infuriating person I have ever met."
+
+"You said I was calm."
+
+"I said you were wrong," said Lysette. "I did not say you were right to be so calm." She picked up her black book and held it against her chest, and looked at him for a while with her eyes very bright. "Stay on the stone. Do not move. I am going to find the rest of the weeds, and then you can tell me, in order, every single time you have lain on my mint since the autumn began."
+
+Eden stayed on the stone.
+
+He did not tell her. He only watched her work, between the rosemary and the sage, with the sun on her hair and the grey gloves too big for her hands. He noted all of it. He did not know what to do with the feeling that came after, which was warm, and slow, and very much like being caught.

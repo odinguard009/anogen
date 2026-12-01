@@ -1,8 +1,191 @@
-# Chapter 93: The Name in the Paper
+# Chapter 93: The Papers
 
-The morning paper said the Thirteenth Vigil had saved the Founders' Day parade. and the evening paper said the Thirteenth Vigil had put the fear into. the city in the first place, and both papers had been printed by. the same press with the same type and the same advertisement for cheap. lamp stones on the back page, which was a thing a person could. notice if they had been reading the small print on forms all term. and had learned which name a firm put where, and Eden sat at. the back of the study hall with the two papers on the bench. beside him and read the same sentence in both of them, because a. sentence printed twice with the words turned around was a sentence a crowd. could believe without having to decide which one was true, and a crowd. that did not decide was a crowd that would buy more light, and. he kept that thought where he kept the others that had no box. and did not write it down, because a boy at rank eight who. wrote a thing about the papers in a school exercise book was a. boy whose house master would be asked to send the book to the. Committee, and the Committee had emergency powers now and would send it to. the Seal, and the Seal had a form with a box for unlawful. orders and no box for a sentence a boy had thought while reading. a paper, and he had been thinking such sentences since November and had. never yet written one in a book that anyone else could open, and. that was why the rank board still said eight and why the papers. could print his name without ever having asked him whether it was his,. and he had no wish to correct them because a correction in a. paper was a correction that reached the man who had paid for the. cards before it reached the boy who had emptied the carts, and he. had learned that in the grain street in the spring when a crowd. had thanked a name for a fire it had not caused, and the. thank you had gone into the paper by supper and into a form. by morning, and the form had been filed under other because a clerk. had no box for a name that a crowd had agreed to say,. and the boy who had not caused the fire had gone back to. school and taken his seat at the back of the hall, which was. how a legend got used in a city without the person it belonged. to being asked, and he had been letting it happen since the Wall. and had got used to the shape of it, which was a thing. a person should never get used to and a thing he had not. yet found a way to stop, because stopping it meant stepping into a. square where men carried cards and saying a name that would be on. a card by noon, and he had a plan for a room in. the autumn where the name would be said by somebody else, and he. was not going to spend that plan in a school hall in June. where the only witnesses were boys who would tell a master and a. master who would tell a clerk, and the two papers sat on the. bench beside him with the advertisements on the back page and the same. sentence turned around in their leading columns, and he put them under his. books because a paper left face up on a bench was a paper. a passing master would read and remember, and he had learned to keep. things under other things since the first week of term, when Lysette had. written a warrant on a folded slip and put her book over it. before the sergeant came past, and he had watched her do it without. asking why, and she had done the same thing with the empty page. in the square and the crossed-out word in the book, and the habit. had travelled from her bench to his coat and into the notes he. carried from the palace, and the papers under his books stayed where they. were until the bell rang, and he went out with the others without. saying a word about what he had read, and the rank board outside. the hall still said eight in chalk that the morning's damp had begun. to run, and the number ran down the board in a thin grey. line that stopped before it reached his name, which was a thing a. person could look at for four breaths and decide meant nothing, and he. decided it meant nothing and went to the drill, because a number that. ran in the rain was a number a clerk would rewrite by supper. and a boy who watched it too long was a boy who would. be late for the drill, and the sergeant would write a mark on. a board and the mark would go to the house master and the. house master would write a line to the Committee and the Committee had. emergency powers, and he had no wish to give the Seal a form. with his name on it that had not been asked for, and he. took his place at the back of the column with his hands tucked into. his coat and his head down and the wool at his throar, and. the drill went on, and the papers stayed under his books, and the. advertisement on the back page stayed in the hall where a master might. find it if he cleared the bench at the end of the day,. and the advertisement was for stones that a firm had sold with a. fine included in the price and a seam that moved when the light. moved, and the boy at the back of the column had seen three. such stones in a showroom and one in a cellar and one in. a crate under a canvas, and he had put five more into a. black opening under a barrel and twelve into the dark under a street,. and none of that was written in any paper that morning, and the. papers said the Thirteenth had saved the parade and the Thirteenth had caused. the fear, and both sentences were printed under the same headline in type. that the same press had set, and a boy who had been at. the parade and had emptied the carts could read both sentences and know. that neither one was wholly a lie, which was the worst kind of. sentence to read about yourself, because a lie you could deny and a. half truth you had to carry until somebody asked you to explain which. half was yours, and he had been carrying half truths since he was. twelve and had got very good at not explaining them, and the drill. went on and the bell rang and the column turned and he took. his place in it and did not look at the board where the. chalk had run, because a number running in rain was a number that. would be there again tomorrow and a boy who watched it today would. still be rank eight tomorrow, and rank eight was where he needed to. be when the council sat in the autumn and the envelope was brought. from the safe and a name was spoken in a room where thirteen. people sat at a table, He would hear about the council from a. note on the back of a form, crossed out and written again so. that he would read it twice, and he would keep the note in. his coat with the stub of a pencil and the card that said. one more, and he would not put the name in any book because. putting a name on paper let a clerk send it to the wrong. room before the right person saw it, and the right one was him,. and he had been the right one since he was sixteen on the. court stairs, and the face from that night had gone missing from his. memory somewhere between the stairs and the file in the palace, and the. file had a last page gone, and he kept both possibilities side by. side without choosing, because a choice made too early had to be defended. in a room where he had no seat, and he was not going. to claim one before the envelope came from the safe with its wax. whole, and the king asked for it again in a voice the secretary. had heard all spring, and the secretary gave the same answer she had given in the spring, and the safe. stayed shut.
+On Tuesday morning, every paper in the city had the same headline.
 
-The boy who. knew how the false thing had been joined to the true one lay. on his bed with his scarf folded at the foot of it and. said nothing. The account stayed open until the autumn, and the papers went into the. pile for old papers where a clerk filed them under other, and the. advertisement for cheap light stayed legible on the back page where the damp. had not reached it, and the boy at rank eight kept the number. four in his head and the fear flat where no one could see. it, and the chalk board still said eight when the morning came, and. he took his place at the back of the column and said nothing,. and that was how the public blame began and the arc moved toward. its last seven chapters with the name turned around in two papers from. one press and a fine included in the price of the light.
+*THE THIRTEENTH SAVES THE PROCESSION.*
 
+Eden read it at the noticeboard in the school hall, with a crowd of students pressing round him, all shouting and laughing and pointing at the black print. Somebody had pinned the Seal's own notice beside it, with its gold crest and its neat, careful lines.
 
-Lysette read the same two papers at the Committee table and put them. side by side with her book over them so that a passing clerk. would see only the book, and she wrote the hour in the book. and under it the words saved and caused, and she underlined neither word. because a word underlined was a word a person had decided to use. and she had not decided which of the two the paper wanted her. to use, and her mother came past with a case under her arm. and asked what the papers said, and Lysette said the morning paper said. one thing and the evening paper said the other and that both had. been printed by the same press, and her mother said a press that. printed both things in one week was a press that had been paid. by somebody who wanted both things believed, which was a sentence with three. parts and all of them plain, and she wrote nothing on her own. sheet because a secretary who wrote what a paper said in a council. week was a secretary who would be asked to say which paper she. believed, and she had been in the Seal for twenty years and had. learned to answer a question about papers with a question about forms, and. she asked her daughter whether the Committee had received a complaint about a. banner that had gone missing from the third bracket during the parade, and. Lysette said the Committee had received one complaint about the wind and that. the form had a box for the weather and no box for a. cloth that had been there in the morning and was not there at. night, and her mother said a cloth that vanished in a crowd was. a cloth that would be mentioned in a report by somebody who had. not seen it vanish, and she went to the table where the Seal. chief was reading the emergency form with the box for unlawful orders in. the top corner, and the form had been filled in by a clerk. who had written the word person in the box for persons unknown, and. a person was a word the form had room for and a boy. was a word it did not, and the chief read the form twice. and asked the clerk whether the person had been named, and the clerk. said the person had not been named and that the form had been. sent by the school with three names on a list prepared in the. autumn, and the chief wrote a number on the top of the form. because a number was a thing a form had a box for and. a name was a thing the form would have to be sent back. for, and he sent the form to the pile that went to the. school in the morning, and Lysette watched the clerk put it there and. wrote the hour in her book and underlined it once, and she did. not write the word person anywhere because a word written in her book. became a word her mother would read when she asked to see the. notes, and her mother had asked to see the notes once in a. corridor and had put her finger on the space between two lines and. had not told her to fill it, and she had carried the space. with her since, through a sweep and a garden and a parade, and. it sat in the middle of the page where an empty page should. have been, and the two papers lay over it with their leading columns. turned around and their advertisement for cheap stones legible on the back, and. she put her hand on the book and kept it there while the. chief went up the stair with the emergency form under his arm and. the clerk went back to his desk and the corridor went on with. its ordinary noise of boots and forms and the small sound of a. pencil making a mark in a box that had been made for a. different kind of person, and the girl with the book stood at the. table with her band straight and her face set and said nothing, and. that was how the public blame got put into a form with a. number in it and no name, and the boy who would be named. by the number was sitting at the back of a hall with two. papers under his books and a rank eight board outside in the rain,. and neither of them had been asked what they thought about the two. papers from one press, and neither of them said it, and the number. went into the pile that went to the school in the morning, and. the paper went into the pile for old papers, and the advertisement stayed. legible on the back page where the damp had not reached it, and. the city kept buying its light, with the fine built into the price. and the foreign money in the books and a banner that had vanished into a moving shadow,. and nobody had thought to ask who had taken the banner, and the. clerk in the Seal office had written a number in a box and. gone home, and the chief had read the form twice and filed it,. and the girl had kept the page empty and carried it into the. evening, and the boy had kept the papers under his books and carried. the number four in his head, That was how the public blame got. carried into the last seven chapters of the arc: two papers from one. press, a form filled with a number where a name would not fit,. and a book kept shut in a Committee office with an empty page. where the important line should have been, and the boy at the back. of the hall kept the papers under his books and the number four. in his head, and the girl at the table kept her hand over. the empty page, and neither of them said what they had seen, and. the account stayed open until the room arrived where thirteen people would sit. at a table and ask who had said the name kept out of. a file for ten years, and the envelope stayed in the safe with. its wax whole, and the boy stayed at rank eight, and that was. enough.
+*The Vigil was responsible for the disorder on the avenue, and for the deaths of no one, by the grace of the Seal. The Vigil is a danger to the public and its leader remains at large.*
+
+The headline was on the left. The notice was on the right. Between them, somebody had drawn a black thirteen in a grey circle, neatly, in pencil.
+
+"They cannot both be true," said a first-year, frowning.
+
+"They can," said Felix, behind him. He was eating an apple, and he did not look up. "That is the whole point of a newspaper."
+
+* * *
+
+The papers said more than that.
+
+They said the Vigil had lit the grain store on the corner, to show the lower city its power. They said the Vigil had stolen the lamp-stones from the school cellar, and taken the Lanternhouse safe, and carried the papers away in a cart with a banner on it. They said the Vigil had a leader called Wren, who was young and quiet and had a face like a closed door, and who could walk through a crowd without being seen.
+
+They did not say he had saved anyone.
+
+They said he had frightened everyone.
+
+"Read this one," said Seraphine, sitting on the window seat in the common room with the newspaper spread across her knees. She had her red notebook open beside her, and her pencil was not moving. "It has a drawing."
+
+It was a drawing of a boy in a grey coat, standing in a street with his back to a wall. His face was blank. His hands were empty. Behind him, small, a black shape hung over the cobbles like a cloud.
+
+*THE SILENT CLERK*, said the caption. *Does he count the dead?*
+
+Seraphine looked up at Eden. Her bright face was pale.
+
+"That is you," she said.
+
+"Yes."
+
+"They have made you a monster."
+
+"No," said Eden. "They have made me a clerk."
+
+Seraphine stared at him for a while. Then she closed the newspaper, firmly, and folded it in half, and pushed it off the window seat on to the floor.
+
+"I hate it," she said.
+
+"Yes."
+
+"I want to write something about it," said Seraphine, "and I cannot think of a single joke that would make it better."
+
+"Then do not write a joke. Write what happened, in the order it happened."
+
+"No," said Seraphine, and she picked up her pencil, and wrote one line in her red notebook, and did not show him what it said. She did not need to. He could see that it was short.
+
+* * *
+
+Garrow found Eden in the north corridor, after the morning bell, when the stone floor was empty and the windows were full of grey light.
+
+He did not stop him. He only fell into step beside him, with his notebook in one hand and his hat in the other, as if they had been going to the same lecture.
+
+"You have been quiet, Wren," said Garrow pleasantly.
+
+"Yes."
+
+"That is wise. Silence is the best cover a clerk can have. Nobody ever questions a man who says nothing." He turned a page in his notebook without looking at it. "I have counted the words you have spoken to me. Forty-one, on the lodge steps, and in the library, and in the cellar. Forty-one is a strange number for a boy who counts everything."
+
+Eden did not answer.
+
+"I think you would make an excellent clerk," said Garrow kindly. "The Seal has need of boys like you. Careful. Precise. Boys who never tell a story they cannot prove." He stopped at the window and looked out at the drill yard, where the cadets were marching in their grey coats. "Tell me one thing, Wren. Did you see the banner fall?"
+
+"Yes."
+
+"And where did it go?"
+
+"Into the river," said Eden.
+
+Garrow smiled.
+
+"Thank you," he said. "That is the first true thing you have ever told me. I shall write it down."
+
+He walked away down the corridor, humming softly under his breath. It was not a children's song. It was a march, cheerful and out of tune.
+
+* * *
+
+At lunch, the hall was loud and crowded and interested.
+
+People stared at Eden as he came in. They stared at the back of his coat, and the cuffs of his gloves, and the place at his throat where the grey scarf should have been. Some of them whispered. Some of them looked away quickly, the way people do when they have been caught staring at a boy who might be dangerous.
+
+A girl at the next table, a fourth-year with a plait down her back, put her spoon down very loudly and said, to the whole room, "He should not be allowed to sit with us."
+
+Eden did not look up.
+
+He ate his soup. It was hot and thin and tasted of onions. Across the hall, somebody dropped a spoon, and the sound rang off the stone like a small bell. He chewed his bread slowly, and he kept his face blank, and he did not say a single word.
+
+Across the hall, Rowan stood up.
+
+He did it all at once, with a clatter of benches and a scrape of his boots on the stone. His face was red and furious and very determined. He took two steps toward the fourth-year's table, with his shield on his arm, and stopped.
+
+"He is my friend," said Rowan.
+
+His voice was not loud. It did not need to be. The whole hall went quiet at once.
+
+"He pulled a boy out of a burning lane," said Rowan. "He stood in front of a wagon. He closed a door under a barrel so that a stone would not burn the straw, and nobody thanked him for it, not once, and he did not ask them to." He swallowed. "I saw him do it. I was there. So you can say what you like about the Vigil. But you cannot say that about him, because it is not true, and I was there, and I know."
+
+The fourth-year stared at him, open-mouthed.
+
+Rowan turned round, very slowly, and looked at Eden across the hall.
+
+Then he went red, and sat down, and picked up his spoon, and started to eat his soup with great concentration.
+
+Nobody said anything else at that table.
+
+Later that afternoon, Eden passed the water fountain by the library.
+
+Rowan was standing there alone, with his shield propped against the stone and his face very red. He was holding a tin cup in both hands, and he was looking at it as if it might answer him.
+
+Clara came round the corner with a basket of books. She stopped when she saw him.
+
+"Clara," said Rowan. He did not look up. "Thank you."
+
+Clara did not move.
+
+"Thank you for standing in the wrong place," said Rowan, very quietly, to the cup. "I know what it cost. I know it was me you were covering, and I did not understand it, and I should have. I am going to be careful now. For you. I promise."
+
+For a while, Clara said nothing at all.
+
+Then she set the basket down on the edge of the fountain, gently, and went to stand beside him, close enough that their shoulders touched.
+
+"That was a good start," she said softly.
+
+Rowan lifted his head. His eyes were wet, and he did not try to hide it.
+
+Clara sat at the end of Rowan's bench, with her hands in her lap. She did not look at him. But her cheeks had gone pink, and her mouth had softened, and she was smiling, very slightly, at the table in front of her.
+
+* * *
+
+The next day, the Seal's emergency powers were printed in full.
+
+They came in a thick grey document, eight pages long, with the king's seal at the top and Halberg's signature at the bottom. The king had not signed it. There was a blank space beside his name, where the ink had not yet been put.
+
+Lysette read the whole thing in the library, twice. Her pencil was in her hand, and her face was perfectly still.
+
+Then she set it on the table and turned it round, so that Eden could read the last paragraph.
+
+*In the interests of public safety, the Seal shall hold the authority to search any building in the lower city and any school of the capital without warrant. Any student may be detained for seven days without charge. Any quay, road or square may be closed for the duration of an inspection. The Vigil, being an unlawful body, shall be presumed responsible for all disorder within these bounds, until it is shown otherwise.*
+
+"Until it is shown otherwise," said Lysette quietly. "That is the sentence they want. Not *if*. Not *when*. Until. It means that nobody has to prove anything. It only has to be written down."
+
+"And the blank space?"
+
+"The king has not signed."
+
+"Then he will."
+
+Lysette looked at him for a while.
+
+"Yes," she said. "He will. He has been asked by his own Halberg, in front of his own council, and he has been given the war budget as a bribe for his good name. And he is afraid, Wren. I have seen him in the corridors. He is so afraid that he cannot sleep."
+
+Eden said nothing. He had nothing useful to add.
+
+He thought about the king in the grey room, with his hands folded and his grey eyes wet, asking Ysolde for the second envelope.
+
+He thought about the envelope in the iron safe, with its black wax cracked along one edge, and the name written across the front in a hand Ysolde knew very well.
+
+"Ysolde has the envelope," he said.
+
+Lysette did not look surprised.
+
+"I know," she said. "She took it out of the safe on Sunday night. She carried it to the palace in her folder, and she came back without it." She paused. "She told me the king had read it in his study, alone, and that he did not come out for three hours. Then he sent for Halberg, and asked him to put his signature on the emergency powers, and to bring the war budget to the council in the morning."
+
+"And Halberg?"
+
+"Halberg said yes," said Lysette. "And then he went to his rooms, and drank a great deal of wine, and sent for Kell."
+
+She picked up her pencil, and turned to a clean page at the back of her book, and wrote one line, very small.
+
+*Sunday night. The envelope left the safe. The king read it. The king signed nothing.*
+
+She underlined the last three words, once.
+
+"He is not going to sign," said Lysette quietly. "Not the powers. Not yet. Whatever was in that envelope, Wren, it has made him afraid of Halberg. And a frightened king is the most dangerous thing in any city. He cannot choose the right thing when he is afraid. He can only choose the thing that makes the fear stop."
+
+Eden looked at her list.
+
+*The king signed nothing.*
+
+It was true. It was a fact. It was written in her own square hand, in the back of a book she kept locked in her coat.
+
+But the blank space beside the king's name was still there, on the grey document, waiting for the ink.
+
+And somewhere in the palace, on a table in a room with a fire and a painting of a horse, a Seal clerk was already writing the number of days a student might be held without charge.

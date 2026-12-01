@@ -1,3 +1,167 @@
-# Chapter 98: Two Readings
+# Chapter 98: Two Piles
 
-Ysolde put the ledger with the second ink line in front of the. king and the minister at the left of the table read the line. out because a minister who could read a number in a ledger was. a minister who wanted the room to know he had read it, and. he said the money in the grey book had come from Volkhovar and. that a foreign hand in a city's lamp contract was a hand that. would be in the city's watch contract by winter, and Halberg said the. same money proved a different thing, which was that a nation which bought. its light from a firm that took foreign coin was a nation that. needed its own army before the firm decided who the army fought, and. Ysolde stood at the end of the table with her shawl over her. shoulders and her hands still and wrote neither sentence on her sheet, because. a secretary who wrote what a minister said in a council was a. secretary who would be asked to read it back, and she had learned. to let two ministers argue until they had said what they wanted and. then to file the numbers they had both been arguing about, and the. numbers sat on the clerk's form in two boxes that did not touch,. and the two readings sat in her head in two places that did. not touch either, and she kept them there because a pile joined too. early was a pile a clerk could use against a house before the. house had been asked, and the king looked at the ledger for four. breaths and then at the two ministers and said nothing, which was how. a king let a council finish a thing without taking a side in. it, and the council went on with its argument about the budget until. the clerk's form was full and the adjournment was called, and Ysolde took. the ledger back to the office and made two copies of the second. line, one for the pile that went to the war office and one. for the pile that went to the king's own desk, and the two. piles sat on opposite corners of the desk with the sealed case between. them, and she had been keeping papers in piles for twelve years and. had never yet put two opinions in the same one, because a pile. with two opinions in it was a pile a person could quote from. both sides and a secretary whose piles could be quoted from both sides. was a secretary who would be asked which side she was on, and. she was on neither side, and she had made that plain by writing. no opinion at all in any of the twelve years, and the clerk. who came in to collect the morning's forms took the war copy and. the king's copy at the same time and asked whether they should go. in the same case, and she said they should go in two cases,. and the clerk wrote the word two on his board because a clerk. who was told a number wrote the number and went away with two. cases under his arm, and the office went quiet after he had gone. with the sealed case still on the blotter and the second envelope still. inside it with its wax whole, and she put her hand on the. case and left it there for four breaths and then took her hand. away, because a thing touched twice was a thing a person had thought. about twice and she had thought about the envelope enough for one week,. and a courier came to the door with a letter from the school. that had the headmaster's mark on the flap and a slip inside that. named a boy at rank eight, and the slip said the boy had. been asked to be present in the hall at Solmarch when the first. delegate from Volkhovar arrived, and the courier said the headmaster had sent it. because a letter from the palace had asked for a boy to be. there and a headmaster who received such a letter sent a slip to. the palace so that the palace would know the school had read it,. which was how a request got answered without anybody writing the word yes. on a form that the boy would ever see, and Ysolde read the. slip once and put it in the pile for the king's desk and. wrote a line on the back of it in her small hand and. crossed out the first word and wrote it again underneath, and the line. said that the boy would be in the hall whether the council wanted. him there or not, and she sealed the slip with a dot of. wax and gave it back to the courier, and the courier put it. in his case and went out through the brass door with his case. flat against his coat and no question asked, which was how a secretary. told a king that a boy would be somewhere without writing the boy's. name on the form the king would read, and she sat down at. the desk with the two empty corners where the copies had been and. the case on the blotter and the safe behind the painting of the. white stag, and the letter in the safe had been unopened for ten. years and had a silver key folded in the paper and the key. had not turned in a lock in all that time, and the second. envelope on the blotter had a seal that had been broken twice by. other people and pressed back into shape by nobody at all, and the. king had asked for it three times that season and had been given. the word next time in a voice she had used since the Wall,. and next time had come each time and gone without the envelope moving. from the blotter, and she had kept it on the blotter where he. could see it because an envelope a king could see was an envelope. a king could ask for again and an envelope in a safe was. an envelope a king would eventually order brought, and she had been keeping. things where they could be seen for twelve years and had never once. been caught by it, and the two copies of the second ink line. went into two piles on opposite corners of other desks where other clerks. would file them under different headings, and the headings had been chosen by. people who had not read the line and did not know that the. same line had been copied twice, and that was how a fact got. split into two facts without anybody lying about either one, and the boy. whose name was on the slip in the king's pile was standing at. the back of a school hall with a short pencil in. his pocket and the chalk number eight on a board in the wet. yard, and he. had been asked to be present in a hall in Solmarch by a. letter that had come through the headmaster and not through a master he. could question, and he had kept the letter in his coat since it. arrived and had not shown it to anyone, not to Felix with his. cards and the relic, not to Lysette with her book and the empty. page, not to Okoru with his stick and his story about a thread. and a choice and a price, and not to Vesk who spoke from. shadows and knew the shape of a foreign hand, and he had kept. it because a letter that asked a boy to be somewhere was a. letter that would be read by other people if the boy showed it. to one of them, and a boy who showed such a letter to. one person would be asked by that person why he had not shown. it to the others, and he had no short true answer to that. question, and he had been giving short true answers to boys and masters. and clerks for four years and had run out of the ones that. also worked with girls who wrote everything down, and the letter stayed in. his coat with the stub of a pencil and the card that said. one more and the square of paper with the third line of the. bill on it, and all of them sat together without order because a. row of papers in a coat was a row a clerk could not. file and a row of papers on a desk was a row a. clerk could split into two piles and send to two offices, and he. had spent the arc learning the difference between the two kinds of row. and had got very good at it, and the plain change in that. day was small and he kept it whole: a king's secretary had copied. one line of ink into two piles and sent them to two offices,. a headmaster had sent a slip naming a boy who had not been. asked whether he wanted to be named, and a boy at rank eight. had a letter in his coat that asked him to stand in a. hall in Solmarch in the autumn when the first delegate from Volkhovar arrived,. and he had not told anybody about it, and he did not add. the number two from the copies to the number six in his head. or the number twelve or the number forty, because a total would have. made the autumn look arranged and it was not arranged, and it would. not be arranged until the hall was full and the envelope had been. carried into the room and a name had been spoken by someone who. had known his mother, and until then he kept the letter in his. coat and the numbers apart and the fear flat where no one could. see it, and the clerk who carried the two copies across the. palace yard walked them to two different doors and handed one to a. man in a war office coat and one to a man in the. king's household, and both men wrote the hour on the back of their. copy because a clerk who received a paper wrote the hour whether or. not he had been asked to, and the two hours were the same. and the two copies were the same and the two piles they went. into would never be joined, which was a thing Ysolde had arranged without. ever writing the word join on a form, and she sat at her. desk with the sealed case on the blotter and the two empty corners. where the copies had been and her shawl pulled tight because the office. was cold even in the spring, and she had kept two piles apart. for twelve years and had made them touch once in a council room. and had split them again the same afternoon, and a secretary who could. both join and split a pile was a secretary the king kept near. him, and the king had asked for the envelope three times that season. and would ask again when the council sat, and she would say next. time in the same voice and the envelope would stay on the blotter. where he could see it, and the boy whose name was on the. slip in the other pile would be in the hall at Solmarch whether. the council wanted him there or not, because a boy who had been. asked by a letter from the palace went where he was asked, and. he had not told anyone about the letter and was not going to,. and that was how the two readings of one line of ink were. carried into the autumn in two piles that never touched, while the boy. who had read the line kept it in his head where no clerk. could split it.
+Ysolde's office had two tables that morning, and every paper in the city was on one of them.
+
+She had pushed the desk against the far wall to make room. The green ledger lay open at page twelve, under a brass weight, where the light from the window fell across the two Volkhovar lines. Beside it were three piles of copies, each one tied with black tape. The first pile was thick. The second was thinner. The third was only a few sheets, held together with a single paper clip.
+
+Eden stood in the doorway and looked at them. He had walked up the stairs slowly, counting every step, and he was still counting.
+
+"Sit down," said Ysolde, without looking up. "Do not touch anything yet. I am not finished deciding where things belong."
+
+He sat.
+
+The office smelled of cold tea and wet wool, as it always did. The window was open a crack. A thin wind came in off the river, carrying the smell of mud and cut grass from the gardens below. Somewhere in the corridor a clerk was whistling, badly, a march that went up and never came down.
+
+"The king read the ledger yesterday," said Ysolde. "At four o'clock, in the grey room, with the council waiting in the anteroom. He read it for two hours. Then he sent for me."
+
+"What did he say?"
+
+"He asked me whether the cellars were real." Ysolde's pen moved across the page in front of her, slowly, making a small neat tick beside a line. "I told him that I had counted the crates myself, from the top of the stairs, in the dark. He asked me how many. I told him twenty-six. And then I told him that there were two hundred more that nobody had counted at all."
+
+"And he believed you?"
+
+"He looked at me," said Ysolde, "the way a man looks at a letter he has been expecting for a long time. And then he said, *Thank you, Madam Lisle. That is what I was afraid of.*"
+
+She put the pen down.
+
+"So I have given the council both readings, and I have given them the same ledger," she said. "Which is what I was told to do."
+
+* * *
+
+The council had met at noon, in the long grey room, with the doors shut.
+
+Ysolde had not been in the room. She had been in the anteroom, with a clerk's stool and a clipboard, and the door had been left open a crack so that she could hear. She had heard all of it. She described it now, in her flat, careful voice, as if she were reading the minutes of a meeting that had been held in another country.
+
+The old minister with the crumpled face had spoken first.
+
+"The ledger proves a foreign hand," he had said. "The Volkhovar house is a northern firm, with a history of trade in grey stone and a poor reputation for its dealings with the peace party. Its money has come into this city through the Lanternhouse firm. Its stock has been grafted into men in our own cellars. That is a crime against the crown, and it should be treated as an act of hostile power." He had leaned forward, earnestly. "We must have an inquiry. We must find the men who signed the purpose column. We must put them on trial, in public, before the whole city."
+
+There had been a murmur of agreement.
+
+Then Halberg had stood up.
+
+"It proves a war," Halberg had said.
+
+His voice had been warm and calm and certain. He had not raised it. He had not needed to.
+
+"It proves that the enemy is not only at the peace party line," said Halberg, "but in the heart of our lower city. It proves that they are buying our people, one cellar at a time, to build an army under our noses. It proves that every day we wait for an inquiry is a day they spend digging deeper." He had spread his big hands on the table. "The war budget was passed, gentlemen. The garrisons are funded. The steel is ordered. The new ovens are being built. What we need now is not a trial. It is an enemy, and the will to meet it."
+
+Some of the ministers had nodded.
+
+The old man had shaken his head, slowly.
+
+"And the enemy," he had said quietly, "has been paying for the Lanternhouse lamps, Halberg. In gold. On the palace steps. To your own table."
+
+The room had gone very still.
+
+Halberg had smiled warmly, and sat down. He did not look at the old man again.
+
+* * *
+
+"And the king?" asked Eden. He had been thinking about the king since the bell, and he had not yet found a shape for the thought.
+
+Ysolde looked at the three piles on the table. Then she looked at Eden, as if she were checking that he was still sitting where she had left him.
+
+"The king said nothing," she said. "He sat with his hands folded, and listened to both of them, and at the end he stood up and said that he would consider the matter overnight. And then he went upstairs to his study, and he did not come down for dinner."
+
+"Did he sign anything?"
+
+"No." Ysolde's mouth tightened. "He has not signed the emergency powers. The blank space is still blank. The war budget is in the council's hands, not his. And the inquiry has not been called." She looked at the first pile. "He is afraid of both of them, Wren. He is afraid of the old man, because the old man is right. And he is afraid of Halberg, because Halberg has his own signature on the papers that bought the cellars."
+
+"Then what happens now?"
+
+"Now," said Ysolde, "I file them."
+
+She reached out, and touched the first pile, very lightly, with the flat of her hand.
+
+"This is the inquiry," she said. "Everything about the cellars, the grafts, the purpose column, the Volkhovar payments, the cart nine bill of lading, and the signature of a dead clerk. It is for the old man. It is for the magistrates. It is for anybody who wants to put a name on a crime."
+
+She moved her hand to the second pile.
+
+"This is the war," she said. "The budget, the steel, the ovens, the garrisons. Halberg's letters to the north. The war party's requisitions. The peace party fund, with its *thank you* under every line, and Halberg's name at the top." Her voice did not change. "It is for the council. It is for Halberg. It is for whoever wants an enemy, and has already decided where to find one."
+
+Then she looked at the third pile.
+
+It was the smallest. It held only a few sheets, tied with a paper clip. Eden could see the top page. It was the copy of a single line, in a round, leaning hand.
+
+*Pay Volkhovar's men first. The Seal can wait.*
+
+"And this," said Ysolde quietly, "is the one I will not file at all."
+
+"Why not?"
+
+"Because it is not a fact," said Ysolde. "A fact can be checked. That is not a sentence anyone can check. It is only a voice. It is a sentence, and a sentence like that does not belong in an inquiry, or in a war. It belongs in the drawer of the one man who wrote it, until he is ready to read it aloud himself."
+
+Eden looked at the paper clip.
+
+He thought of the round, neat hand on the back of the card in the boy's pocket. He thought of the same hand on the bottom of the peace office's letter, and the single pencil line beside the word *Observer*.
+
+"Kell," he said. He did not need to ask it as a question.
+
+"Yes." Ysolde closed the third pile carefully, and laid her hand flat on top of it. "He wrote it, Wren. He wrote it in the margin of his own ledger, in pencil, so that he could rub it out if anybody ever asked him what it meant. And he left it there, because he is a man who cannot resist a joke."
+
+"Why would he want me at the back door?" asked Eden.
+
+"Because Kell wants nothing from the front," said Ysolde. "The front is for Halberg and the old men. Kell only wants to see who goes to the back, and who looks at the water when they get there." She pulled the black tape tight and tied a knot. "He has been watching you since the lamp-house, Wren. That is why this line is in his hand, and why it is in my pile."
+
+"That is worse," said Eden.
+
+"Yes," said Ysolde. "I thought you would say so."
+
+* * *
+
+The clerk in the corridor had stopped whistling.
+
+Ysolde heard it first. She lifted her head and listened. Then Eden heard it too: the sound of footsteps coming up the stairs. Two men. Heavy boots, on bare stone, in no particular hurry.
+
+Ysolde began to tie the first pile with black tape.
+
+She did it quickly and neatly, without looking at the door. When she had finished, she slid the first pile to the left of the desk. The second pile she moved to the right. The third she left on the blotter, under her hand.
+
+"Do not stand up," she said quietly. "Whoever it is will want to see you sitting."
+
+The footsteps stopped outside the door.
+
+It was not Garrow. Eden knew that at once, from the way the boots had come up the stairs. Garrow walked like a man in a church. These men walked like soldiers.
+
+The door opened.
+
+It was a Seal officer, with his cap under his arm and a folded sheet of paper in his hand. Behind him stood a second man, older, in a dark grey coat with a red band on the sleeve. He had a small silver whistle round his neck, and a face that was perfectly blank.
+
+"Ysolde Lisle," said the officer. "The office's compliments. We have been asked to bring you a request."
+
+"Read it," said Ysolde. She did not sit up straighter, and she did not look at the paper. She only waited, the way she had waited through twenty years of officers.
+
+The officer unfolded the sheet and cleared his throat.
+
+"The peace party delegation, in its first sitting at Solmarch on the second of the next month, requires an escort for its back door," he read. "The peace office has asked for a cadet of the Vigil to attend the door on the river side. The request has been approved by Halberg. The office has added one further condition."
+
+He looked up, very directly, at Eden.
+
+"The cadet E. Wren will stand at the back door," said the officer, "alone, in full view of the river. And he will not leave his post until the delegation has passed through it."
+
+Eden did not move. He kept his hands on his knees, where they could be seen.
+
+"Why?" asked Ysolde, quite calmly.
+
+The officer folded the paper again, very neatly.
+
+"Because Halberg believes," he said, "that the Vigil is afraid of the water."
+
+The room was silent.
+
+Eden sat in his chair, with his hands on his knees, and looked at the man in the doorway. The room smelled of tea and damp wool. Somewhere below them, a cart rattled over the cobbles and stopped.
+
+He thought of the river wall, in the dark, and the iron ring at the foot of the old steps, and the thin cold line of the drain beneath the stones. He thought of the hollow under the theatre corner, breathing in and out. It had taken a banner and a cart and had not given either back.
+
+He thought of the third door, which was not on the plans. He thought of how many people in that room would look at the front door, and how few would look at the water.
+
+"Tell Halberg," said Eden quietly, "that the Vigil is not afraid of the water."
+
+The officer's eyes narrowed.
+
+"Tell him," said Eden, "that the water is afraid of the Vigil."
+
+Behind the officer, the older man with the red band on his sleeve took out his silver whistle, and turned it over in his fingers, slowly, and did not blow it.
+
+Ysolde's hand stayed flat on the third pile, over the single line in pencil, and she did not look up.

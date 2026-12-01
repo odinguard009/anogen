@@ -1,8 +1,193 @@
-# Chapter 107: The Handbill
+# Chapter 107: Standing Beside
 
-The handbill was nailed to the school gate before the first bell with. a drawing of a boy under a banner and the word Lirenne printed. larger than any other word on the page, and a crowd of lower. years stood reading it with their backs to the yard while Rowan came. through the gate with his shield over his shoulder and his practice blade. in his other hand, and the crowd parted for a person it had. been reading about, but nobody. said good morning and nobody asked him about the drill, and Rowan stopped. in front of the notice and read the six lines printed under the. drawing because a boy who had been named in a handbill was a. boy who needed to know what the handbill said before he asked anybody. else, and the lines said that the Lirenne blood had been hidden for. a reason and that a house which had hidden it had something to. hide, and the last line said the name of a boy without writing. the name of the person who had paid for the paper, which was. how a thing was said in public without anybody being able to be. asked about it, and Rowan read the lines twice and took the shield. off his shoulder and went to the yard without speaking, and the lower. years followed him with their eyes and went back to the notice when. he had passed, and Clara was standing by the infirmary step with her. staff in her hand and her sleeve loose where the grey-edged wound had. closed, and she saw his jaw set before he reached her and said. nothing about the paper, because a boy who had just read his own. name in a handbill was a boy who would answer the first question. with a short answer and the second question with nothing, and she had. learned that in the spring when he had asked her why she wrote. his warrants and then crossed them out, and she put her staff against. the step and moved two feet closer to him without touching him, and. he said the handbill had said his mother's house had hidden something, and. she said every house hid something and that the difference was who had. paid for the paper, which was a true answer and a short one. and the only kind of sentence that stayed true when a crowd was. listening, and he took that in for four steps and then said he. had not asked her to defend him, and she said she was not. defending him and that she was standing on the step where she always. stood, which was how a girl who had been shielding a boy from. attention all year told him that shielding him was not the same as. answering for him, and he stood beside her with his shield low and. his practice blade in the grass and looked at the notice on the. gate where the lower years were still reading the six lines, and a. master came out of the hall with a board under his arm and. told the lower years to leave the gate because a handbill with no. name on it was a handbill the school would not discuss in a. yard, and the boys went to their lesson and the notice stayed nailed. to the gate with the drawing of the boy under the banner, and. the master took his board back into the hall without removing the notice,. which was how a school told forty boys that a thing was not. to be discussed while leaving it in plain sight where every boy would. discuss it at dinner, and Felix came across the yard with his card. in his hand and wrote the word handbill on it and crossed out. the word joke because a paper with a drawing of a boy on. it was a paper a boy who kept secrets could not turn into. a laugh without being asked to explain the drawing, and he said to. Rowan that a handbill with no name at the bottom was a handbill. somebody had paid for in coin or in a promise and that a. house which paid for a name in public usually wanted something done with. the name afterwards, and Rowan said he had not done anything with it. and Felix said that was the answer a person gave when he had. not yet decided what to do, and Rowan did not argue because a. boy who had just been named in public was a boy who had. stopped arguing about small things, and Seraphine came past with a count on. her hand and stopped in front of the notice and read it once. and said the fifth joke of the year had been written by the. person who had paid for the paper, and Felix wrote the number five. on his card and crossed it out because a joke that came from. a paid handbill was a joke a boy could not keep without also. keeping the bill, and she walked on with her count on her hand. and her shoulders square and did not look at Rowan again, which was. how a girl who had made a hundred jokes about a boy who. would not laugh left the one joke that mattered where it had been. said, and Lysette Hollen came out of the hall with her book under. her. arm and her band straight and stopped at the notice with her finger. on the line that named Rowan, and she kept her finger there for. four breaths and then wrote the hour in her book under the word. handbill and underlined neither, and her mother had once written a line about. House Hollen in a letter and had used the word quiet to describe. what the house did with a thing that had happened, and Lysette had. spent four years learning that quiet was a thing a house did with. a name before somebody else paid to say it out loud, and she. put the book under her arm and went to the Committee table without. asking Rowan whether he wanted her to do anything about the paper, because. a girl who asked a boy whether he wanted help with a handbill. was a girl who would have to decide what to do when the. boy said no, and she had already decided what she would do if. the paper came to a form, which was to write what she had. seen and leave the name of the person who had paid out of. the box, and the boy whose name was on the paper stood on. the infirmary step with his shield low and his blade in the grass. and his jaw set and said nothing else all morning, and the plain. change in that day was small and he kept it whole: a handbill. had printed the name of a house larger than any other word, a. boy who had been read about in a yard had stopped asking questions,. a girl on a step had stood two feet closer without touching him,. and a girl with a book had put her finger on a line. about a name and then written an hour without underlining it, and none. of those four things had been written on the same form, which was. how a name paid for in public went through a school in four. different directions without anybody being able to say who had paid for it,. and the bell rang for the midday meal and the group went in. with the notice still on the gate and the crowd at the door. talking about what the handbill had not said, and Rowan walked between Clara. and Felix with his shield under his arm and his eyes on the. stone in front of his boots, and he did not look at the. notice again when he passed it going out, because a boy. who looked at a handbill twice was a boy who had begun to. believe the part of it that had been paid for, and he had. been taught by a master with one arm to move with his shield. up and his eyes forward, and he moved that way through the gate. with the printed name behind him and the two people beside him who. had not asked him to explain it, and that was enough.
+The list came to the drill yard on the Thursday morning. It came in a grey envelope. Okoru read it standing up.
 
+He read it twice. Then he folded it once, along its crease, and put it in the pocket of his jacket. He looked across the yard at the six cadets of the honour guard. They were waiting by the wall with their shields on their arms and their faces tight.
 
-Okoru kept Rowan after the drill because a boy who had been named. in a handbill was a boy who needed to learn the difference between. a name a person had earned and a name a person had been. given, and he made Rowan run the spear forms twice with no shield. and once with the shield low, and he said a shield held low. was a shield a boy could still see over, and Rowan asked whether. the handbill had been right about his mother, and Okoru said a handbill. that named a house without naming the person who had paid for it. was a handbill that wanted the reader to argue about the house instead. of the payment, which was how a master answered a question by turning. it toward the person who had asked it, and Rowan took four steps. down the yard and came back and said he would not answer the. handbill with his shield, and Okoru said a shield was a thing a. boy carried to keep other people from being hurt and not a thing. he carried to answer a paper, and he tapped the yard stone twice. with his stick and went to the shed with his one arm held. under his coat, leaving Rowan with the practice blade in the grass and. the shield against the step, and the boy stood there for four breaths. with the drawing on the gate still behind him and the words Okoru. had said still in front of him, and he put the shield back. on his shoulder and went over to the infirmary step where Clara was. because a boy who had been told the difference between a name and. a payment was a boy who wanted to tell somebody he had understood. it without making a speech about it, and he said one sentence to. her about the shield and she said she had heard him and went. on folding linen with the hand that had been closed, which was how. a boy told a girl he had understood something without asking her to. praise him for it, and the linen in her hand had a grey. line at one edge that had been there since the List river and. had not washed out in three seasons, and she folded it so the. line was inside and put it in the basket where the physician would. find it in the morning and write the word old on a form. because a physician who wrote the other word would be asked where he. had learned it, and Rowan went back to the yard with his shield. on his shoulder and his jaw less set than it had been at. the gate, and the group went in to the midday meal with the. handbill still nailed outside and the boy who had been named in it. sitting between two people who had not asked him to explain it.
+"Rowan Tallis," said Okoru.
 
-Valerius saw the handbill on his way from the council room to the. gate and stopped his clerk before the boy could take it down, and. he read the six lines twice with his gloves on and asked the. clerk whether the paper had a printer's mark on the back, and the. clerk turned it over and said the mark was a circle with a. line through it and a letter in the middle, and Valerius said a. mark like that had been on a card in a grain street and. in a ledger in a showroom and on a crate in a warehouse. on the canal, and the clerk wrote the word recurring on his board. because a clerk who heard a prince say a thing twice wrote it. down under the heading that had been prepared for it, and Valerius handed. the handbill back and told the clerk to leave it on the gate. because a paper that had been paid for by a house with a. mark was a paper that would lead somebody to the house if it. was left where the boys could keep talking about it, which was how. a prince used a handbill as a road without telling the boys at. the gate that they were walking on it, and he went back across. the river with his gloves on and his jaw set and one more. fact in the pile he kept for his father, and the clerk stayed. at the gate with the paper against his board and wrote the word. observed under the hour when the lower years came out and read it. again, and the handbill went on doing the work it had been paid. to do while the person who had paid for it remained a mark. with a line through it on the back of a sheet that any. boy could turn over if he thought to look, and the boy at. rank eight who had been named in the six lines went into the. hall for the afternoon lesson without turning the paper over, because a boy. who looked at the back of a handbill was a boy who would. want to know who had paid for it and a boy who wanted. to know that was a boy who would start asking the wrong people,. and he had been learning since the Wall that the back of a. thing was where the answer usually waited, and he was not ready to. look at it yet, and the bell rang and the lesson began and. the name on the gate stayed in the yard with nobody to remove. it and nobody to say who had put it there, and that was. enough.
+Rowan stepped forward.
+
+"You are removed from the Concord guard. Pending inquiry." Okoru did not soften it. He did not make it sound like anything but what it was. "The Seal has asked for a review of all cadets on the north roll. Your name is on the first page of the request. The headmaster has agreed to it. I have not."
+
+Rowan's face went still.
+
+"Yes, sir," he said.
+
+"Do not say yes to me, boy. I did not ask you a question." Okoru's one good eye narrowed. "I am telling you that a clerk in an office has decided what your mother was. He did not ask her. The office is wrong. And I am telling you that you are not going to shout about it in my yard."
+
+"No, sir."
+
+"Good. Then take your shield off the wall. Go and stand at the gate, where the Seal can see you. Do not look at any of them."
+
+Rowan did not move.
+
+He looked down at the shield on his arm. The gold rim caught the light. The little silver lantern at its centre had been polished so often that it looked almost new. He had polished it himself, every morning, for two months. Clara had once said that a shield that was not cared for would not care for you in return.
+
+He unbuckled the strap.
+
+He did not put the shield on the wall. He held it against his chest with both arms. He held it the way a boy holds a book he has been told to give back. He did not say a word.
+
+* * *
+
+The other cadets had not come to the yard that morning.
+
+They had come up the path in twos and threes, as always. They stopped at the gate and looked at the handbill on the wall. Then they went round the yard by the far side, without quite looking at the honour guard. Some were from the north side. Some were from the lower city. Some had eaten bread with Rowan at the back of the drill hall in June. They had laughed at his jokes. They had once helped him carry his shield up the stairs.
+
+Eden watched them go.
+
+He did not write their names down. He did not need to. He could see each face, and where it turned, and how long it stayed turned away. He saw one boy look back, once, over his shoulder. Then he looked away again, quickly, with his cheeks red.
+
+Eden noted the number. Eleven.
+
+Felix stood at the wall beside him, with his hands in his pockets.
+
+"Eleven," said Felix quietly. "Did you count them too?"
+
+"Yes."
+
+"I counted nine." Felix took one hand out of his pocket. He looked at it, and put it back. "I counted the boy who looked back twice. He is not a coward, Eden. He is only a boy who has been told by his father that the north roll is a defect. He does not know what a defect looks like."
+
+"Do you know?"
+
+"No," said Felix. "That is what frightens me. Nobody does. They only know it is a word that makes people step away."
+
+* * *
+
+Clara crossed the yard at ten.
+
+She did not hurry. She walked straight across the wet stones, past the wall and the post and the painted mark where the cadets practised their guard. Her grey coat was buttoned to the throat. Her sleeve was pulled down over the brown mark on her wrist. She stopped in front of Rowan, who was still standing by the gate with the shield in his arms.
+
+She did not say anything at first.
+
+She only looked at him for a while, with her calm grey eyes. She looked the way she looked at a sum on a page she had already checked.
+
+Then she walked round him, and stood at his left side, beside the shield. She stood close enough that their elbows touched.
+
+Rowan turned his head.
+
+"Clara," he said. His voice was rough.
+
+"I am here," said Clara.
+
+"They have taken me off the guard."
+
+"I heard."
+
+"The Seal has put me on a list. With the north roll." He swallowed. "I do not know what the north roll is, Clara. I have never met a single one. I think my mother was a baker's girl. She had flour in her hair. I think the list is wrong."
+
+"I think so too," said Clara.
+
+"Then why does everybody look at me as if I am going to fall over?"
+
+"Because they do not know you," said Clara. "And they are afraid of anybody they do not know. That is all it is, Rowan. It is a small thing, and it is stupid, and it will not last."
+
+He looked down at her.
+
+She was not smiling. She was not frowning either. She stood beside him, quiet and steady, with her face turned toward the empty yard.
+
+"What are you going to do?" asked Rowan.
+
+Clara did not answer at once.
+
+Eden saw her shoulders move. He saw her hand, under the sleeve, close into a fist. Then it opened again, slowly, as if she had decided not to hold anything at all.
+
+"I am not going to ask you what you are going to do," said Clara. "I am only going to stand here until you have decided. And then I will stand beside you while you do it. Whatever it is."
+
+Rowan stared at her.
+
+Then his face crumpled. It crumpled the way a boy's face does when he has braced for a blow that did not come. He put the shield down against the gate post, carefully, so it did not clatter. He turned, and put his arms round Clara. He held her gently, as though she might break.
+
+She did not push him away.
+
+She put her own arms round his back and held on. She closed her eyes.
+
+Nobody in the yard said a word. Felix looked at the sky. Seraphine took off her hat and held it against her chest. She looked hard at the painted mark on the post. Okoru, at the drill hall door, turned round and went inside. He did not come out again until the bell.
+
+Later, Seraphine poured Felix a cup of tea from the hotel pot and told him he looked tired. He said he was fine, and drank it anyway.
+
+* * *
+
+Lysette was waiting at the library door when Eden came in from the yard.
+
+She had her list open. She had written the date at the top. Under it, in her small square hand, she had written the single word *Eleven*. Beside the word she had drawn a line, and then a second line, and then a third. She had drawn them carefully, so they made a neat row of marks.
+
+"You counted them," she said.
+
+"Yes."
+
+"Good. Somebody has to." She did not look up. "Tell me what the Seal's list says, Wren. The whole of it. Not the headline."
+
+"It says Rowan is on the north roll through his mother. It says the north roll is a defect. It says the Concord should be told when it names its guards."
+
+"And what does it not say?"
+
+Eden thought.
+
+"Who wrote it," he said.
+
+"Yes." Lysette set her pencil down. "The handbill was printed on the Seal's own paper. The card was the Seal's card. And the list Okoru was given this morning has a clerk's signature at the bottom. It is in the same round hand as the pencil on the back of the Thirteenth card." She looked at him at last. "It is not the whole Seal, Wren. Somebody inside it has been paid to write Rowan's mother's name on a list."
+
+"Who?"
+
+"I do not know. Not yet." She picked up her pencil again. "But I know what they want. They want the boy who holds his shield to let go of it. They want everyone to see it fall."
+
+"And if he does not?"
+
+"Then they will try something else," said Lysette quietly. "Something with a man in it."
+
+* * *
+
+The man was waiting on the old bridge that evening. Rowan had walked down to the river, to be alone.
+
+Eden saw him from the steps of the hall. The man stood at the far end of the bridge, under the lamp, with his back to the water. He wore a long grey coat, buttoned high. He had a grey hat with a narrow brim. He had no crest and no lantern on his lapel. He held his hands together in front of him, the way a man holds a letter he has not yet decided to deliver.
+
+Rowan had seen him too.
+
+He stopped at the near end of the bridge. His shield was under one arm and his shoulders were very straight. He did not walk forward. He did not walk back.
+
+The man in grey took a step toward him.
+
+"Cadet Tallis," he said. His voice was soft and pleasant. It carried easily over the water. "Or should I say, Rowan of the north roll. I hope I am not intruding."
+
+"Yes," said Rowan.
+
+"You are. I am sorry." The man smiled, very kindly. "I only wanted to speak to you about your mother."
+
+Rowan's jaw tightened.
+
+"She was a baker's girl," he said.
+
+"Of course she was," said the man in grey pleasantly. "That is what the Seal would like you to believe. It is also what the north side has told itself for twenty years. But you know better, don't you? You have felt it in your blood, when the lamps were lit on the parade. You have felt the banner come to you." He took another step. "The north roll is not a defect, Rowan. It is a door the Seal has shut. And there are people who would be very glad to open it for you, if you asked."
+
+Eden did not move from the steps.
+
+He could see Rowan's face in the lamplight, pale and tight. He could see the knuckles of Rowan's right hand, white on the strap of the shield. He could see the man's hands, folded in front of him. They were perfectly still.
+
+"Who?" said Rowan.
+
+The man in grey smiled.
+
+He reached into the breast of his coat, slowly. He took out a small white card with a grey edge. He turned it over in his fingers, so the back faced the lamp. Then he held it out across the gap between them, at the full length of his arm.
+
+"A house that would welcome a name from the north roll," he said gently. "With a seat at its table, and a name on its roll. And a shield that nobody would ever have to put down."
+
+Rowan did not take it.
+
+He did not move at all.
+
+The man in grey waited, patiently, with the card held out. His soft voice carried over the water and up the steps to where Eden stood.
+
+"Think about it, Rowan," he said. "You do not have to answer tonight. But I think you will want to, once you have stood on the steps of the old hall, in front of the Concord. I think you will feel the whole room look at you, the way those boys looked at you this morning."
+
+He tucked the card back into his coat.
+
+Then he turned, unhurried. He walked away along the bridge, under the lamps, into the dark. He did not look back at the boy with the shield. He did not look at Eden.
+
+But at the far end of the bridge, where the road turned up toward the hill, he paused. He lifted two fingers to the brim of his grey hat. Then he went on.
+
+Rowan stood at the near end of the bridge with the shield under his arm. He stood there for a long time.
+
+Then Clara came down the steps from the hall. She came quietly. She stood beside him, and did not ask what the man had said.
+
+She only took his free hand, and held it, and waited.

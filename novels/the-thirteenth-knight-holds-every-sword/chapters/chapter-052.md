@@ -1,22 +1,219 @@
-# Chapter 52: The Grey Seam
+# Chapter 52: The Cart
 
-The contract had to be read before the masters signed it, so Eden. stood under the notice board at the first bell and read every line. of the Compact's offer. The price was half the winter price. The stones would arrive before the end of the month. The form had a box for the number of crates and a box. for the date and no box for who had tested them, and Eden. read the two boxes twice because a form that left out a question. was a form that had already decided the answer. Rowan came up behind him and said half price was good news, and. Eden said it was a price, and Rowan asked what the difference was,. and Eden said a price was a thing you paid and good news. was a thing you kept, and Rowan thought about that for four steps. and said he would rather have the news, which was why he was. rank two and Eden was rank eight.
+On Tuesday, the cart came up the back road to the school.
 
-Okoru came past with his stick under his arm and stopped when he. saw the paper. He read it once and put two fingers on the edge of it. and took them away. He said a cheap thing was cheap twice, once when a person bought. it and once when a person stood near it at the end. Eden asked who stood near a lamp stone when it ended, and Okoru. said the person who had lit it, which was an answer that did. not name anyone and named everyone in the hall. He said a stone that gave more light than it should had to. take light from somewhere, and he tapped the board twice with his stick,. not hard, and went to the drill yard without saying anything else. Eden watched him go and counted four steps before the masters came out. of their door, and he took the form number from the bottom of. the notice and put it in his head, because a number written on. a form was a number a clerk could lose and a number in. a head was a number a person could use later in a room. where no clerk was standing.
+Eden saw it from the library window. He was sitting at the end of the long oak table, with a book of old maps open in front of him. He had been pretending to read it for twenty minutes.
 
-The first cart came through the gate at the second bell. It was a flat cart with four wheels and a canvas cover tied. down at the corners, and the driver wore the grey coat of the. Compact with a small brass badge on the sleeve. Eden stood at the side of the yard with his hands in his. coat and counted what he could see. Four wheels. Two straps. One driver. One stone case under the canvas with a corner showing. The case was the size of a loaf and the corner that showed. had a line in it that ran across the surface and stopped at. the edge, and the line was grey where the rest of the case. was pale, and it moved when the cart moved over a stone in. the yard, which a mark on a case should not do. He wrote the hour and the number four in his head and did. not write them on paper because a person who wrote down every cart. that came through a school gate became a person other people watched, and. he had spent the whole winter being a person nobody watched.
+The cart was big and painted dark green. It had a gold lantern on the side, and the paint was new. Two grey horses pulled it, slowly, and a man in a long coat walked at their heads.
 
-Felix came and stood beside him with a bun in his hand and. looked at the cart without turning his head, which was how Felix looked. at a thing he did not want the thing to know he had. seen. He asked one question. "If light comes out of that stone, what goes in?" Eden did not. answer for four breaths because the question had a short answer and a. long one and the short one was a guess. He said he did not know. Felix ate half the bun and said that was a better answer than. the masters had given the bell that morning, and he put the other. half in his pocket for later, and the two of them stood with. their shoulders almost touching while the cart went under the arch and out. of the yard and the grey line in the stone case went with. it. Felix took a square card from his pocket and wrote a line on. it and did not show it to Eden, which was how he kept. a thing he might need to say back later.
+On top of the cart there was a tarp. It was tied down tight with cord.
 
-Lysette came across the yard with a form in her hand and stopped. where the cart had been. She looked at the wheel marks in the wet stone and then at. Eden. She said the Compact had sent a letter to the Committee office as. well as the school, and that the letter asked for a list of. students who would be near the lamps during the Lists. Eden asked why a lamp firm wanted a list of students, and she. said the form had a box for safety, and she wrote the word. safety in her book and underlined it once, and the underlined word sat. in the column where she kept the things that had a box and. no meaning. She did not ask him what he had seen in the cart. She put two fingers on the edge of her own sleeve where the. red band was and said the Lists were in four weeks, and he. said he knew, and she said that was not the same as being. ready, and she went to the muster door with her book under her. arm, which was how she gave a warning without spending a whole sentence. on it.
+Eden looked at the tarp. Then he looked at the cord, and the knots, and the place where the cloth had pulled loose at one corner.
 
-A child in a grey coat came through the gate in the afternoon. with a bundle of leaflets under one arm and a face that had. been at the school for three years without anyone learning its name. The child put a leaflet in Eden's hand and said one sentence. "One more. That is what he says." Eden asked who he was, and the child. said the smiling man at the stand, and then said that the man. always asked for one more crate, one more lamp, one more name, and. that the child had written three names that morning and they had all. been names of students. Eden asked whether the child had written his name, and the child looked. at the leaflet in his hand and said no, and went away to. the next bench before Eden could ask a second question, which was how. a message got delivered in a school yard without anybody being seen to. deliver it. The leaflet had a picture of a lamp stone on it with a. bright star drawn round it and four small words underneath. Cheaper light. Longer nights. Eden read the four words twice and put the leaflet in his coat. beside Felix's card with one more on it and the note from Ysolde. and the stub of a pencil, and all three pieces of paper sat. together in the same pocket without touching, which was how a thing began. to be a pattern without anybody saying that it was one.
+Under the loose corner there was a line of grey.
 
-At the evening bell the headmaster announced that the first batch of stones. would be fitted in the school lamps on the Saturday before the Lists. and that a master from the Compact would come to show the students. how to handle them. A master at the back asked whether the stones had been tested at. the works, and the headmaster said the Compact had a seal on every. crate and that was the test, and the masters went out talking about. the saving. Okoru was at the door with his stick in his hand and he. said one sentence to no one in particular. A seal is a mark a man puts on a thing when he. wants it to be trusted, and a mark is easy to put on. a thing that has not been looked at. Eden heard it and put it beside the grey line in the stone. case and the four words on the leaflet and the child's three names,. and he did not try to join them into a row yet because. a row made a thing look finished and this thing had only just. begun.
+It was very thin. It ran across the wooden slats in a straight seam, like a crack in a plate. It was there for one breath, when the wind lifted the cloth, and then the cloth fell back.
 
+Eden picked up his pencil. He wrote the time in the margin of the map.
 
-Rowan and Clara came off the drill yard at the third bell with snow on their boots and a practice mark on Rowan's shield. Rowan wanted to know whether the new stones would make the yard lamps bright enough for a night drill, and Clara said a night drill in spring was a thing the upper years invented to make the lower years tired, and he said he would be an upper year next term, and she said that was exactly the problem. Eden stood beside them and said nothing, and Rowan asked him whose side he was on, and Eden said the side of the person who had to carry the lamp, which was a true answer and not the one Rowan wanted. Clara laughed once and then stopped because her arm had been closed since the Wall and laughing pulled at it, and Rowan saw her hand go to the sleeve and stopped talking about the drill, and the three of them stood in the yard with the practice mark on the shield and the wet stone under their boots and no more said about lamps, which was how a group kept a thing between its own members without writing a form about it.
+*Tuesday. Eleven forty. Green cart. Two grey horses. Lantern on the side.*
 
-Vesk spoke from the shadow of the wood store at the fourth bell while Eden was putting his books away. He said the new stones had a smell that a person could only notice if they had stood near a Veil, and that the smell was sweet under cold and stayed in the clothes after a person went home, and Eden asked whether the smell meant the stone was a Veil, and Vesk said no, a stone was a stone and a Veil was a thing that wore a person, and the two of them only smelled the same because they had both been near the Hush. He said the Hush did not care which road a thing came by, and that a cheap road was the one it liked best, and he went back into the shadow with his hands in his pockets and his grey coat gone into the dark before Eden could ask a second question. Eden put the last book on the shelf and counted four breaths in the empty room, and the smell Vesk had named was not in the room at all, and he kept the fact anyway because Vesk had said it from a shadow and Vesk did not speak from shadows for nothing.
+Then he counted the wheels.
 
-Eden went out to the apple tree after the bell because it was. the only place in the school where the grass stayed green in the. cold and he had found that a fact he could see with his. own eyes was easier to keep than a fact on a form. He stood under the tree with the scarf under his coat and took. out the card with one more on it and the leaflet with four. words, and he put them together in his hand and read them once. One more. Cheaper light. Longer nights. Three sentences from three places in one day, and none of them said. what the grey line in the case had said, which was that the. light in the new stones came from somewhere that did not want to. be looked at. He put the papers back in his coat and went inside with the. others. The plain change in the day was small and he kept it whole:. the school had bought a box of stones that nobody had tested, and. he now had a reason to stand in front of the showroom window. on Saturday and look at them, and a reason was a thing a. person could use without explaining it to a master, a clerk, or a. girl who wrote everything down.
+There were four. Each one had a thick iron rim, and each rim had a small brass plate riveted to the spokes. The plates were the same shape as the seal on the Lanternhouse letter.
+
+He wrote that down too.
+
+* * *
+
+Okoru found him in the drill hall at two.
+
+The hall was empty. The sun came through the high windows in bars, and the sanded floor was pale in the light. Okoru stood at the centre of it with his one arm folded, looking at nothing.
+
+"You were at the library window," said Okoru.
+
+"Yes."
+
+"You counted the wheels."
+
+"Four."
+
+Okoru nodded slowly. He did not seem surprised. He looked across the empty hall at the wall, where the old practice blades hung on their hooks.
+
+"The Compact is not a school," said Okoru. "It is not a charity. It is a firm, and it sells stone. When a firm offers cheap stone, the stone costs something somewhere else. Always. Somebody pays." He turned his head. "Do you know who usually pays?"
+
+"The people who live near the stone."
+
+"The people who live near the stone," said Okoru. "Good. You listened, once, in class."
+
+"I always listen in class."
+
+"You listen in class. That is different." Okoru walked slowly across the floor. His boots made no sound on the sand. "A cheap stone is a stone that has not been checked. Somebody did not check it. Somebody did not want the Seal to check it. That is what cheap means."
+
+"Lysette said the same."
+
+"Lysette is right. She usually is. It is very tiring." He stopped in front of Eden, close enough that Eden could see the grey in his beard. "What did the seam look like?"
+
+Eden told him.
+
+He told him about the thin line under the tarp, and the straight edge, and how it had caught the light for one breath. He did not add anything. He did not guess.
+
+Okoru listened to the whole thing. Then he looked at the window, for a long time.
+
+"That is not a crack," he said at last. "A crack is not straight. A crack goes where the stone wants it to go."
+
+"Then what is it?"
+
+"It is a seam," said Okoru. "Somebody sewed it. Somebody sewed it with care, and then they put a lantern on the side, so that nobody would look at the seam." He unfolded his arm. "Keep your eyes on the wheels, Wren. The wheels are honest. The seam is not."
+
+* * *
+
+Felix was waiting for Eden at the bottom of the drill hall stairs.
+
+He had a bag of sugared almonds in one hand. He was eating them slowly, one at a time, and he had clearly been eating them for some while. There was a small pile of empty paper in his coat pocket.
+
+"You had a meeting," said Felix.
+
+"Yes."
+
+"With the old man with one arm."
+
+"Yes."
+
+"He does not like me," said Felix. "He thinks I talk too much. He is right. He is very wise and I talk too much, and I am not going to change." He held out the bag. "Almond?"
+
+Eden took one.
+
+They walked out into the yard. The cook was sweeping the steps. The grey horses had gone round the back of the kitchen. The green cart stood by the stable door, with the tarp still tied down.
+
+Felix stopped at the edge of the yard. He did not look at the cart. He looked at the cobbles, the way he looked at the floor when he was listening.
+
+"Eden," he said quietly. "The grey line. On the tarp."
+
+"Yes."
+
+"Is the grey a colour?" Felix popped another almond into his mouth. "Or is it a crack?"
+
+Eden looked at the cart. "Okoru says it is a seam."
+
+"Okoru says a lot of things. He is always right, and it is always very annoying." Felix chewed for a moment. "But I asked you. Is it a colour?"
+
+"It is grey," said Eden. "It is the grey of the powder in the core. It is the grey of the Husks. It is the same grey."
+
+Felix was quiet. He chewed slowly, and he looked at the cart for a while.
+
+"Then the stone is not just cheap," he said. "The stone is wearing a coat."
+
+"Yes."
+
+"I do not like coats that hide things," said Felix. He threw the empty paper into the bin by the kitchen door. "They make me want to look under them."
+
+Rowan had asked him about the cart at lunch, Felix said. Rowan wanted to know why a cart needed a lantern painted on its side.
+
+"I told him it was for light," said Felix. "He said that was the most sensible thing anybody had said all week. Then he fell off the bench."
+
+* * *
+
+The leaflets came in the afternoon.
+
+A man in a grey coat stood at the school gate with a stack of stiff white cards. He was not a student and he was not a teacher. He had a lantern pin on his lapel, and he smiled at everybody who came through the gate.
+
+"Lanternhouse Compact," he said pleasantly, to each one. "Free lamp-stone sample. One card, one stone, one lamp. Light for your room tonight."
+
+Most students took a card. Some of them laughed at the picture on the front, which was a bright gold lantern in a dark room. Some of them put the card in their pocket and forgot it.
+
+Seraphine took two. She held one up to the light and read the small print aloud.
+
+"*Our stones are always enough,*" she read. "*Our firm always wants one more.*" She tipped her head. "That is a strange thing to print on a sample card."
+
+"Is it?" asked the man with the pin.
+
+"Yes," said Seraphine, very sweetly. "Because most firms want one more of *money*. Yours wants one more of something else. What is it?"
+
+The man smiled. It was a wide smile, and it did not reach his eyes.
+
+"Stone, miss," he said. "We want one more stone."
+
+Seraphine laughed, and put the card in her pocket. "Oh, of course," she said. "Silly me."
+
+But she did not walk away. She stood at the gate, with the second card in her hand, and she watched the man's face while he handed out the rest. Her smile had gone small.
+
+Eden stood on the other side of the gate, with his bag over one shoulder.
+
+He had counted the cards. Forty-one of them had gone out in the time it took to read one.
+
+He did not know why that number mattered. He wrote it down anyway, in the back of the notebook, under the time and the wheels.
+
+Then he looked at the man's lapel.
+
+The lantern pin was made of brass. It had a small round stamp in the centre. In the stamp, very faint, there was a thin grey line. It ran from one edge to the other.
+
+It was a seam.
+
+Eden put the notebook in his coat and walked through the gate. He did not look back at the man. He did not need to. He could feel the stare on his back. It was the way he felt a wall at night. The man's eyes stopped on him, and stayed there for one full second.
+
+Then they moved on to the next student.
+
+* * *
+
+Lysette was waiting by the library door when he came back in.
+
+She had her list open. She did not look up.
+
+"Forty-one," she said.
+
+"Cards," said Eden.
+
+"I know it was cards. I counted too." She wrote something small in the margin. "I counted the pins. Thirty-eight of the men at the gate had a lantern on the lapel. Three did not. Those three watched the cart the whole time."
+
+"Who are they?"
+
+"Clerks," said Lysette. "Clerks do not stand at gates in the cold for free." She tapped the page with her pencil. "The Committee cannot act on a seam, Wren. A seam is not an offence. It is a line on a card."
+
+"I know."
+
+"Good. Then do not go near that cart tonight." She shut the book. "You will go near it anyway. I can see it in your coat."
+
+Eden did not answer.
+
+She looked at him over the top of the list. For one moment her face was not the Committee face at all. It was tired and careful, like the face of someone who had not slept well since the Wall.
+
+"You are wearing my scarf in a school corridor," she said. "Do you know what people will say?"
+
+"No."
+
+"Neither do I," said Lysette. "That is what worries me."
+
+She turned and walked toward the stairs. The scarf stayed round his neck, grey and soft. He did not take it off.
+
+That night, Eden stood at the window of the dormitory, with the lamp turned low.
+
+Below him, the yard was dark. The green cart was still by the stable. Someone had taken the horses away, and the tarp was still tied down, over the slats, with the cord in its knots.
+
+He watched the cart for a while.
+
+Then a light came on at the far end of the yard, behind the cart. It was a small lantern, held up by a man in a grey coat. The man walked round the cart once, slowly, checking the wheels.
+
+He stopped at the back. He lifted the tarp with one hand, and looked under it.
+
+Then he put the cloth down, and tied the cord again, and went away into the dark.
+
+Eden did not move from the window. He counted the seconds. He counted to two hundred, and then the lantern came back, and the man came back with it, and he walked round the cart a second time, slower than before.
+
+He did not lift the tarp this time.
+
+He stopped by the front wheel, and put one hand on the brass plate. He held it there, the way a man holds a warm stone to his palm.
+
+Then he took his hand away, and looked up at the school.
+
+For a moment, Eden thought the man was looking at his window.
+
+Then the man turned round, and walked back toward the gate, and the lantern went out.
+
+Eden stood at the window until the yard was dark. Then he wrote one line in the notebook, under the others.
+
+*Tuesday. Night. The man checks the wheels. He does not check the seam. He knows where it is.*
+
+He read the line twice.
+
+Then he took off the grey scarf and folded it on the chair, and lay down on the bed in his clothes, and did not sleep until late.

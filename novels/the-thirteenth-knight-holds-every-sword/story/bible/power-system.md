@@ -1,6 +1,20 @@
 # Power system: the authoritative primer (owner orders 2026-11-25)
 This file wins over powers.md, mana.md, combat-style.md and battle-craft.md where they conflict. Tech: tech.md. Reveals: reveal-ladder.md. The planet-mind secret: mother.md.
 
+## Summary for writers (English; same content as the Indonesian summary below)
+1. Four layers, always in this order: MANA -> AURA -> TENET -> CLASS/JOB.
+2. MANA is fuel, stored in a core behind the breastbone. A Bell measures tank size only, not power or rank.
+3. AURA is an invisible pressure field around a trained knight. It turns away fast, light things (bullets) but not slow, heavy ones (crossbow bolts, axes, cannon shot). It also resists the Hush's panic and cold, and others can feel it. Ordinary people have almost none.
+4. TENET is one unique power per person, born from their deepest belief (Lysette's Witness, Valerius's Verdict). It is not a level.
+5. CLASS/JOB is a role the planet 'reads' when a person registers as a knight candidate. Class = kind of fighter; job = the role they work today. A job names trained skills. It is not a level. Only its owner (and a reader) sees the reading; royal records list only the registered job.
+6. Eden is registered as Black Lancer and White Swordsman (lance Exa, sword Inead). As a Black Knight his reading becomes Void Heir.
+7. Spells (ward, bolt, sigil) are learned mana patterns inside a job's skills. Relics and Raiment are borrowed gear with their own will and price (Tolls). Powers of the gods (Door, Gate, Throne) sit outside the stack.
+8. There is no level table. Fights are decided by matchup, ground, preparation, price and cleverness.
+9. Firearms exist, but a mana field ruins powder and triggers and aura turns bullets away, so knights still matter (see tech.md).
+10. The planet is conscious: Aiwa, mother of all beings including the Ten Gods. The registry is her. This is a big secret, revealed much later.
+11. Every power gets a first-use description (look, use, effect, limit). Signature attacks are written **[Name]** when they happen (max 1-2 per chapter). The peak awakening is UNBIND: rare, costly, not a rank (see section 14).
+12. 'Door' and 'Gate' are only names. Eden's real powers: (a) command of millions of shadow knights (the Sleeping Legion, the Void Emperor's power), (b) summoning any weapon in the Vault (the Dragon's power). See section 15.
+13. Armor is made against the Invaders (the Hush) so the wearer avoids their side effects: poison blood, silence, memory fog, cold. Armor applies at once, Garo-style, with a time limit (Tolls). See section 16.
 ## Ringkasan untuk Odin
 1. Ada empat lapis, selalu urutannya sama: MANA -> AURA -> TENET -> CLASS/JOB.
 2. MANA = bahan bakar. Disimpan di "inti" di belakang tulang dada. Bell hanya mengukur besar tangki, bukan kekuatan, bukan peringkat.
@@ -82,7 +96,7 @@ Spells are learned mana patterns: a hand shape or drawn sign, a word, and mana. 
 A Choir's silence stops spoken words; hand-sign spells still work, slowly.
 
 ## 5. Gear and god powers (outside the stack)
-- Relics: holy weapons with a will, from the Vault. Holding one drains mana each second. A borrower taps the ring three times and answers with their middle name. "Knock" stays only inside the label [Knock and Answer] or when a character quotes the relic's old wording.
+- Relics: holy weapons with a will, from the Vault. Holding one drains mana each second (no Tolls). A borrower taps the ring three times and answers with their middle name. "Knock" stays only inside the label [Knock and Answer] or when a character quotes the relic's old wording.
 - Raiments: holy armor. Seven Tolls; the seventh Keeps the wearer forever (armor.md).
 - Ward-plate: order-issued plate with built-in wards. No Tolls, just weight.
 - God powers: Melsche Door, Sepiroth Gate, Valkyrie arts, Throne powers. They sit where a Tenet would sit but are not Tenets. They have their own prices.
@@ -119,7 +133,8 @@ Who wins is never settled by this list. A small tank used well beats a big tank 
 | Inead (sword) | relic via the Gate | hand-and-a-half sword of gold light made solid (owner order 2026-11-25), plain grey grip; gives off a plain gold light and rings softly when drawn, the loud opposite of Eden's black armor; makes light honest: illusions fail, Veils show grey | needs some light; cheap to hold, but still a small drain |
 | Sepiroth Gate | god power, Valkyrie birthright | summons ANY weapon or relic stored in the Sepiroth Vault (section 15); lends them by middle name | drain per second per relic; fever, nosebleed when overdrawn |
 | Raiments and Tolls | gear | holy armor, each with one power | Tolls add weight; seventh Toll Keeps (Eden: the Emperor surfaces) |
-| Umra / Aster | Door gear (Aster: Liora's work) | black plate rising from his shadow, silent | Frost; reads as Thirteenth Vigil to anyone who sees |
+| Umra | Door gear (the Void) | black plate rising from his shadow, silent, gold seams that flash once | mana per minute and Frost; reads as Thirteenth Vigil to anyone who sees |
+| Aster | Vault Raiment (Tolls; seventh keeps the wearer) | silver line at every joint, covers the body in one beat | Tolls; reads as Thirteenth Vigil to anyone who sees |
 | Ten Pillars | Door summons | each has own aura, skills and voice | drain per minute; big shadow for big summons; never kill humans |
 | Witness (Lysette) | Tenet | replays a place's last minutes as ghost-light | still place, time; headache at half a minute, nosebleed at five |
 | Dawnbreak (Rowan) | Tenet | gold light that burns Hushborn and throws hard shadows | drains warmth; makes him easy to see |
@@ -199,7 +214,7 @@ The registry cannot read beings it did not birth. Eden sees the Pillars' roles o
 | Eden | [Threshold] | a door closes on an attack | swallows it, can release it later | one attack at a time; Frost | ch 180 |
 | Lysette | [Citation] (legal joke) | one short heavy slug from one of her two guns, placed on the exact spot a replay showed was hurt | drops a bigger fighter | needs a replay first: headache; short range; one shot per gun before the gauge refills | ch 45 |
 | Rowan | [Ithe] | spear held high, a gold burst from the tip | burns Husks back, throws hard shadows | leaves him cold and easy to see | ch 46 |
-| Felix | [Osk] | kneels, eyes shut, one arrow down the path he hears | hits around a corner in the dark | one arrow, total quiet | ch 44 |
+| Felix | [Osk] | kneels, eyes shut, one rifle shot down the path he hears | hits around a corner in the dark | one shot, total quiet | ch 44 |
 | Valerius | [Injunction] (legal joke) | sword drags a line; "This line is not crossed." | a pale wall rises from the line | one breath per wall | ch 16 |
 | Seraphine | [Switcheroo] (her joke) | a snap of the fingers, a wink | swaps her place with someone within ten steps | small tank; fails in honest light | ch 35 |
 | Clara | [Wyl] | staff touches the ground; a green line runs out | Husks cannot cross the line | she feels each blow on it | ch 46 |
@@ -237,7 +252,9 @@ What it is: for a few minutes, a person's Tenet may break the ONE limit it norma
 - SOCIAL: a public Unbind is news on the bellwire within the hour. The person's middle name is now public (relics can be lent to them; enemies can use the name). Nations count Unbind-holders like fortresses.
 - On the page: bold label **[Unbind: Form name]** when it begins; first use gets the full first-use description and heavy earlier hints.
 
-### Growth ladder for every main character (owner order 2026-11-29)
+### Growth ladder
+
+**Look and aura of techniques and Unbind (owner order 2026-11-29).** Every armor, weapon, spirit beast, technique, ability and Unbind must look cool and carry AURA: a visible presence that others can see or feel. Aura is a faint light, a shimmer in the air, a hum, a cold pressure, a shadow that bends, a line of gold. Show the aura once at first use (1-2 plain sentences, what the eye sees and what the body feels) and keep a short sign of it every time after. Use simple English words: bright, dark, cold, gold line, flash, hum. Never cute, never clumsy. Eden's gear comes first: sharp, quiet, deadly, and beautiful in its black and gold. For Unbind: the bells, the cold, the stopped dust and the shimmer of the aura are the look; show them in plain words at the first Unbind on the page. for every main character (owner order 2026-11-29)
 The plain word for the state is **Form**. This is our own name for the "domain / bankai" slot; never use those words on the page. Every main character gets development through this ladder:
 - **Seed**: a small object or body reaction before the power is understood (a bell rings once, a candle flickers backward, grass revives). No name spoken, no bells from the heart of it.
 - **Warrant**: the Tenet's one limit slips for ONE heartbeat. No middle name spoken, no full ring of bells, one small thing paid. The character does not yet know what happened.
@@ -303,9 +320,8 @@ Rules: at most ONE new legion move per fight; first use gets a plain "what you s
 | Hierarch themes | each has one (burn, rust, fear...) | handled by the matching Raiment or ward-charge |
 - A knight in plain clothes who wins a fight with a Husk can still die in three days. This is why every knight owns ward-plate, why armor shortages are politics (tech.md: ward-plate is mana engineering, and the Hush follows big mana machines), and why Raiments matter.
 - Against HUMANS knights wear light guard kit. Full armor is for invaders and for show (aura moments). That keeps armor-ups special.
-**Armor-up scene (the Garo-style set piece; use for every Raiment and for Eden's armor).**
-1. The call: three taps on the ring and the middle name (armor.md). 2. The sign: a sound and a change in the light (the ring sounds once, far away; the shadow at his feet deepens). 3. The closing, in a fixed order: boots, legs, chest, shoulders, gauntlets, and the helm LAST, closing with a bell-note. 4. One unique detail per armor. 5. The clock: the Tolls are the time limit (calm: one toll in ten minutes; hard fight: one a minute; the seventh Keeps the wearer). 6. The cost lands afterwards.
-- Armor-up is a bold label moment: **[Armor name]** at the moment the helm closes (1-2 per chapter at most, with the other labelled attacks).
+**Armor-up (owner order 2026-11-29: instant, Garo-style; applies to every Raiment and to Eden's armor).** 1. The call: the name of the armor, spoken or thought. 2. The sign: one flash of its colour and one hard sound; the shadow at his feet deepens for one beat. 3. The armor covers the whole body in that same beat. No plate-by-plate sequence, no order of closing. 4. The corak shows at once: base colour, one gold or other accent pattern, one light or texture (armor.md). 5. The clock: Raiments (Aster, Rhael) use Tolls (calm: one toll in ten minutes; hard fight: one a minute; the seventh Keeps the wearer). Door gear (Umra) uses mana per minute and Frost. 6. The cost lands afterwards.
+- Armor-up is a bold label moment: **[Armor name]** at the moment it covers the body (1-2 per chapter at most, with the other labelled attacks).
 - Eden's own armor: Umra (soldier plate drawn from his shadow, silent, costs the Frost) and Aster (his mother's work) are his anti-invader plate; Inead and Exa are his weapons; the army fights beside him.
 - Ward-plate is the common tier (every knight): its seals wear out; each fight against invaders spends seal-charge; an armorer re-seals it. Plot use: an unsealed glove, a cracked seam, a stolen helm filter are the small disasters that make invaders frightening.
 
@@ -328,7 +344,7 @@ Year 5 top ten (the Ten) = line-knight standard already; the top five are at the
 | Clara (3) | 4 | line knight as healer: keeps six wounded alive in a fight | three Postings on a Wall hospital line; has lost patients |
 | Lysette (4) | 4 | line knight plus: aura 20 min; Witness gives her reads no line knight has; her two short guns place a heavy slug where a replay showed the joint | three Postings, all rear or escort duty (the third, summer PR 112, on a hospital-convoy line behind the Choir sector, at her own request after the Hollen shame); a convoy escort fight at 17 (Year 4) where she held a wagon with two soldiers down; has killed. Her weakness is not skill: she needs still time and a clean read |
 | Seraphine (6) | 3 | line knight in misdirection; small tank | three Postings; the lodge kidnapping at 12 (story) |
-| Felix (19 on the Ladder) | 3 | line knight with a bow: out-ranged anything he could see | his father is a scout-captain; three Postings as scout |
+| Felix (19 on the Ladder) | 3 | line knight with a rifle: out-ranged anything he could see | his father is a scout-captain; three Postings as scout |
 | Eden (8) | 3 rung (faint 4th hidden) | public: line knight, "average of the Ten". True: far past every row above, hidden on purpose (Bells 3 shown) | since age 12: Vigil kills |
 So the cast is competent on the page: they read a fight, take cover, work as a team, win ordinary fights alone. The Ladder is the Ten out of 400, not a joke.
 
@@ -349,8 +365,8 @@ Eden's cover: he acts "good, tired, unambitious". He wins the way a Year 5 rank 
 - Era: 1990s feel; invasion 500-600 years; scale 3x Earth; population 80% of Earth.
 - Battle system: FFXIV-inspired jobs + mana + per-job aura/gauge. See tech.md for armor/weapons per job. Job list uses proper unique names (Silent Assassin, Dragon Knight, etc.).
 - Spirit contracts: main knights bond with spirits/beasts; great spirit origin. See spirits.md.
-- Mother truth delayed to ~ch 425; romance confession delayed to ~ch 637.
-- 13 Knights + Tutor wear black armor; armor labels always written.
+- Mother truth delayed to ~ch 425; romance confessions at 450 (Lysette) and 500 (Eden, first kiss); engagement at 637.
+- The Void Knights (the Thirteen, Melchsee, the Tutor, the Ten Pillars and every Sleeping Legion soldier) wear black armor always, including in sleep and dreams. They are souls, not living people (void-knights.md). Armor labels are always written.
 - Power reconfigured: Year 5 = active knight level. See characters.md for job assignments.
 - Owner additions 2026-11-29: Exa opens into a tall IXA-style shield (point 1); job gauge shown as a body feeling (point 2); legion command moves in 15b (point 10); Form growth ladder and four new Forms in 14 (point 8); grey-eye Veil tell and public secrecy (point 7). Full index: additions-2026-11-29.md.
 - Scale/population consistency required in all measurements.

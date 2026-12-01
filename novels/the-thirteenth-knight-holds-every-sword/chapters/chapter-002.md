@@ -1,193 +1,247 @@
-# Chapter 2: A spare timetable
+# Chapter 2: Timetable
 
-Eden had been awake since four, and the day had not started well. The dream had come back before the bell, and he had counted the seconds until it ended.
+The dream came back that night, but it was different.
 
-The Tutor stood at a board in the dream, and the board had one word written on it, but Eden could never read the word when he woke. Behind the Tutor, the Dragon complained about the rent and never said its own name, so Eden had given it a rude name in his head and would not say that one aloud. A door stood at the back of the room with a silver hairpin in the keyhole, and the hairpin did not move when the Tutor spoke.
+Eden was in the long grey hall again. The Tutor stood at a black board with a piece of chalk. He wore black armor from crown to boots, plain plate with no face, and a thin white thread where a face should be. He did not turn around. He never turned around. He wrote a number, then rubbed it out with his sleeve.
 
-Eden woke with the hairpin still in his mind. He put on his coat, took the spare timetable from the pocket, and compared it with his own. They were the same paper, the same small print, the same forty minutes.
+"Again," the Tutor said.
 
-Lysette Hollen knocked at six.
+Eden did not know what he was supposed to do again. He looked down. His hands were empty. He looked up, and the board was blank.
 
-"I brought a spare," she said through the door, "in case you lost yours in forty minutes, which you did not, because you were staring at it when I came up the stairs."
+Behind him a voice began to complain. It was a deep voice, bored and rich. The Landlord. The Landlord complained about everything. The noise. The cold. The rent.
 
-"I was looking at it."
+"You are making my roof shake," the Landlord said. "Some of us are trying to sleep."
 
-"You were staring." She held out a roll of paper and a bun wrapped in cloth. "Breakfast. Committee rule, because you skip meals and you skip class, and I am not losing track of you."
+"Sleep is not a thing you do here," the Tutor said, without turning round.
 
-Eden took both. "Thank you."
+At the end of the hall there was a door. It was made of old dark wood. In the keyhole sat a thin silver hairpin, bent at the top.
 
-"You said that wrong."
+Eden looked at the door for a long time. He did not touch it. He knew he would not be allowed to touch it yet.
 
-"Said what wrong?"
+Then the alarm clock in his real room began to ring, and the hall went away.
 
-"Thank you." She looked past him into the room. "You say it like a word from a list."
+* * *
 
-"I am thanking you."
+Lysette knocked on his dormitory door at six.
 
-"No, you are reporting that you were thanked." She pointed at the bun. "Eat it before nine. Honey goes hard."
+She did not knock twice. She knocked once, hard, the way someone knocks when they already know the answer will be late.
 
-"It has not gone hard."
+Eden opened the door. He was dressed. He had been dressed for ten minutes, and he had been sitting on the bed and looking at the ceiling for most of them.
 
-"It will by nine, because you will hold it in your hand for fifty minutes and forget to bite it." She held out her black book. "Write this down. Breakfast at six. Class at nine. Lunch at twelve. You skipped all three yesterday."
+"Good morning," Lysette said.
 
-"I ate at two."
+"Good morning."
 
-"You ate half a bun at two. That is not lunch. That is evidence." She waited until he wrote it, then took the book back. "Why do you write so slowly?"
+She looked him up and down. Her coat was buttoned to the top. Her white collar was perfectly straight. There was a red band on her left sleeve, and it had a black stripe across it.
 
-"So the words stay."
+"You have your timetable," she said.
 
-"That is not how words work." Then she turned and walked down the stair, and her boots made the same four beats as yesterday.
+"You gave it to me yesterday."
 
-Eden ate the bun on the way to the academy. The paper had honey on it. He counted thirteen steps to the landing and twenty-two to the door, and he did not miss one.
+"I know I gave it to you. I am asking whether you have it." She held out a second copy. It was folded in the same neat square as the first.
 
-Spell class began at nine. Brandmeier stood at the front with a pointer and a long face, and he had already written the day's question on the board. Eden sat in the last row with his coat on, because nobody had told him to take it off.
+"I have it," Eden said.
 
-"Wren," Brandmeier said. "A ward with no subject. Finish it."
+"You have lost it, I expect." She put the second copy into his coat pocket with two fingers, carefully, as if she did not want to touch him more than she needed to. "This is a spare. In case you lose yours in forty minutes."
 
-The room went still, and twenty pairs of eyes turned, and Eden put his hand flat on the desk because that was where the answer began.
+"I will not lose it in forty minutes."
 
-"A ward with no subject, sir," he said.
+"You lost the last one in twenty," said Lysette. "I have a note."
 
-Brandmeier blinked. "And?"
+She turned and walked down the corridor. After a moment Eden followed her. He did not say anything. He thought it was probably the most organised thing anybody had ever done for him.
 
-"That is all. A ward needs someone to hold it."
+* * *
 
-A boy two rows ahead made a sound, and Brandmeier's mouth tightened. "Six words," he said. "Six correct words. Sit down."
+The morning assembly was in the old hall with the high windows. Four hundred students stood in rows by year and by rank. The fifth years stood at the front, near the stage.
 
-Eden sat down. "There were six."
+Eden stood at the back of the fifth years, where he always stood. Lysette stood beside him, because the group stood where it could see.
 
-"Six words are not six tones, Wren. A ward has a caster and a subject and a shape, and you left all three out."
+Then a voice said his name.
 
-"I gave what you asked for."
+"Eden Wren."
 
-"I asked for the answer, not a clever short version." Brandmeier tapped the board twice. "The class will note the difference."
+It was Brandmeier. He was a tall senior with a clever face and a loud laugh, and he was standing at the end of the row. He smiled at the room. The room smiled back, because it was easier than not smiling.
 
-The class did note it. Eden heard three pens start at once, and he kept his hands on the desk. He had counted the words, and there were six. The boy ahead turned round and stared, and Eden looked at the board instead. The answer was still there, and it was still correct, and the room hated it. He had learned early that a correct answer in the wrong mouth made people angry. He kept his face still and wrote the date in his book.
+"Our famous rank eight," Brandmeier said. "The roof-rat. The boy who sleeps through the year and still beats us on the board. Would you like to tell us how you do it?"
 
-At ten, the class moved to the arms room. Okoru stood in the middle of the floor with one arm and a stick, and he wore a grey coat with the sleeves cut short so the left arm ended at the elbow. Three claw lines were cut into the iron of his left gauntlet. Eden saw them and looked away, because starring was rude.
+The room laughed.
 
-"Pair up," Okoru said. "Lysette. Seraphine."
+Eden did not look at him. He looked at the window above the stage. It was grey, and a pigeon sat on the sill.
 
-Lysette and Seraphine went to the centre mat. Seraphine's rapier was thin and quick, and Lysette's two short guns lay in a flat case at her belt, and she did not take them out. She moved first, and the rapier came close, and she stepped back to draw. That gave Seraphine the space she wanted, and the thin blade stopped a hand from Lysette's coat. Lysette caught it on the floor of the mat and pushed it aside with her boot. Two touches each. Okoru called the draw.
+"Wren," said Brandmeier. "Answer the question."
 
-"Belmont. Wren."
+There had been no question. Eden noticed that. He did not say it. He waited, the way he waited for a fact to finish arriving.
 
-Clara was not there. Rowan came forward instead with a practice shield on one arm and a spear in the other hand, and his spear had a strip of white tape on the shaft where he had cut himself that morning.
+"Yes," he said. "I was on the roof."
 
-"Hold it here," Okoru said to Eden, and he tapped Eden's wrist with the stick. "Not there. Here."
+It was six words. The room went quiet for one second, then it laughed harder, and Brandmeier's smile became a little stiff at one corner.
 
-Eden moved his hand. The school wrote him down as a knight, and that was his class, the kind of fighter it said he was. Today he worked as a Black Lancer, and that was his job, the work he did with a lance. Okoru knew both lines, of course, because the masters saw the register, but he never said them when the class was listening.
+"Ha," Brandmeier said. "Very clever."
 
-His chest tightened as the move filled, then went loose when he spent it. There was no number in it. It was only a tight place behind the ribs and then nothing, and he had learned to listen for it because it told him when a move was ready.
+"Thank you."
 
-Rowan pushed. The spear came straight and honest, and Eden put the shield in front of it and let the force go through his arm into his feet. He did not strike back. Rowan was strong, and the spear was heavy, and Eden's job said he could hold, so he held.
+The laugh turned against Eden, the way laughs do. He could hear it in the back of the hall. Some of the fifth years were looking at him now. They did not like him. He had expected that.
 
-"You are not trying," Rowan said.
+Lysette did not laugh. She wrote one word in her black book, very small, and closed it.
 
-"I am blocking."
+* * *
 
-"Blocking is trying."
+After the assembly the corridor was full of noise. Students pushed past each other toward the dining hall. Someone dropped a tray. Someone else shouted for a friend who was not there.
 
-"Not hard."
+Eden walked slowly. He did not like crowds. He liked a corridor with only one person in it, but this was not that kind of day.
 
-Rowan laughed, and the sound carried across the arms room. "You are strange."
+A boy fell into step beside him. He was thin and calm, with dark hair cut very short and an ink stain on one finger.
 
-Lysette was watching from the side mat with her two guns still in the case and her black book open. She wrote one line, then shut the book.
+"Eaten today?" the boy asked.
 
-Felix came in from the corridor with a bun in his hand and sat on the bench beside Eden. "Eaten today?"
+"Technically," said Eden.
 
-"Technically."
+"Technically," the boy agreed, as if this were a good answer. "That is my name for you now. Technically Wren. It is better than the roof boy."
 
-Felix nodded and bit the bun. He had a narrow face and a quiet way of sitting that made people forget he was there, and Eden had never once forgotten it. "Brandmeier called on you."
+"Felix," said Lysette, from behind them.
+
+"I am only being friendly." Felix looked at Eden. "She is angry with you. It is in her shoulders."
+
+"It is in my schedule," said Lysette.
+
+"It is in your shoulders," said Felix, cheerfully. "I am not wrong about shoulders."
+
+Eden did not say anything. He thought it was a good sign that Felix talked so much. Felix did not talk to people he did not like. He only talked to people he was waiting to know better.
+
+* * *
+
+The first lesson was Spell Grammar. It was in a small room with a black board and a broken clock.
+
+The teacher was a thin woman with ink on her cuffs. She did not ask who was late. She only looked at the door every time it opened, as if she were counting.
+
+"Wren," she said, when he sat at the back. "You are the one with the roof."
 
 "Yes."
 
-"Six words."
+"Then you know that a spell is a sentence." She wrote three words on the board. Each word was a piece of a spell. "Tell me which word is the verb."
 
-"Five, then one more."
+Eden looked at the board. He did not like guessing. He looked at the words for a while, and then he said the answer. It was the middle word.
 
-Felix chewed. "He wanted you to fail."
+The teacher nodded once. "Correct. Now tell me why."
 
-"He wanted the room to agree with him."
+"A verb is the action," Eden said. "Without the action, the spell is only a name."
 
-"That is worse." Felix looked at Lysette. "She wrote you up twice this week and tore both slips up."
+The room was quiet. Someone at the front laughed under his breath, then stopped.
 
-"She keeps the pieces."
+"Good," said the teacher. She did not smile. She wrote the next three words on the board and moved on. Eden did not know whether that was praise. He thought it was probably the best he would get in this room.
 
-"I know." Felix put the bun down. "She gave the pieces to Seraphine, and Seraphine put them in a joke box." He paused. "That is not a good sign."
+Lysette sat two rows in front of him. She had her black book open. She did not turn around. But her pencil moved, and when the bell rang she wrote one more line before she closed the book.
 
-"What is a joke box?"
+* * *
 
-"A box where she puts things she thinks are funny. She has nine things in it. I counted." Felix picked the bun up again. "She has never put a torn slip in before."
+The circle came out of the drill yard at the end of the morning.
 
-"She did not put it in to be funny."
+There were three of them. They were red-faced and wet with sweat. Their practice blades were dull with marks where they had been hit, and each one had a small silver ribbon pinned to the shoulder. The ribbon meant a posting. A real one. A summer on the Wall.
 
-"Then why?"
+Rowan came first. He was big and open-faced, with light brown hair that stood up at the back. He saw Eden and waved with his whole arm.
 
-"To keep it."
+"Wren!" he shouted. "You are alive. Lysette said you might be dead."
 
-Felix chewed on that. "That is also not a good sign." He looked at the mat where Rowan was trying to hold Clara's staff with his shield. "Rowan will ask you about her tonight."
+"I was on the roof," said Eden.
 
-"About Clara?"
+"Did you have breakfast?"
 
-"No. About Lysette." Felix said it quietly, and he did not look at Eden when he said it. "He asks everyone. He asked me, and I told him I do not understand girls, which was true, and he wrote it down."
+"Technically."
 
-Eden watched the mat. Rowan had moved on to Clara, who had come in late with her staff and a green ribbon on her sleeve. She laughed at something Rowan said, and her hands went to the staff, and she let him win the first exchange because he needed it. Rowan did not notice. Clara noticed everything.
+Rowan laughed, a big cheerful sound. "That is brilliant. I am going to use that. Clara, did you hear that?"
 
-The circle was not a joke. Lysette had a red band on her sleeve from the Committee, Rowan and Clara each wore a posting ribbon, Felix had a scout's knot on his belt, and Seraphine wore a gold pin for the top ten. Eden wore nothing. That was how he wanted it, and it was also why Okoru kept looking at him.
+Clara came up beside him. She was slim and quiet, with auburn hair pulled back in a plain knot. She had a bruise on her cheek, half healed. She looked at Eden for a while, then looked at the grass near her feet.
 
-"Wren," Okoru said. "Again."
+Where she had stood, the grass was green. Small white flowers were opening at the edge of the path.
 
-Eden raised the shield. His chest tightened and went loose, and he held Rowan's second push without moving his feet.
+Eden saw them. He did not say anything about it.
 
-"That hold," Okoru said. "Nobody teaches that in year five."
+"Hello, Eden," Clara said softly.
 
-"I learned it."
+"Hello," said Eden.
 
-"From whom?"
+Lysette was watching the three of them. Her face did not change. Her hand had gone to the red band on her sleeve and was holding it, very still.
 
-"Someone."
+"Rowan," she said. "Your ribbon is crooked."
 
-Okoru did not smile. He hit the floor with his stick once, and the class ended.
+"Oh, is it?" Rowan looked down. "Clara, is it crooked?"
 
-At noon, the stairwell filled with people going down, and Eden went up because the roof was quieter. He reached the top landing and stopped.
+"Yes," said Clara.
 
-Crown Prince Valerius Aurenmark stood there with his back to him. The space around the prince was empty, and no one came through it, and two officers at the far end left when he looked at them. He wore the academy coat with a silver thread at the collar, and his sword had a square guard, and his hands were still.
+"Fix it for me, then."
 
-"Eden Wren," Valerius said. He did not turn round at once. He let the silence do the work. Then he turned. "You two know each other?"
+Lysette did not move. Clara did not move. Rowan looked from one to the other, and his smile became a little uncertain.
 
-Lysette was on the stair below with her book in her hand. "No."
+"I will fix it," Eden said.
 
-"Yes," Eden said.
+He stepped forward and pushed the silver ribbon straight with one finger. It took him two seconds. Rowan grinned at him.
 
-Valerius looked from one to the other. "So you have finally stopped hiding?"
+"Thanks, Wren. You are a good friend."
 
-"I am on a timetable."
+Eden stepped back. Lysette had turned away and was walking toward the stairs. Felix made a small, pleased noise and went after her.
 
-"Pity." Valerius said it flat, and it cost something. He let the word sit.
+* * *
 
-"Why do you ask?" Eden said.
+Lunch was in the long dining hall under the glass roof. The tables were full. The bread was hard, and the soup was grey, but it was hot.
 
-"Because my father knows your name, and you do not know mine."
+Eden took a bowl and a piece of bread. He sat at the end of a bench, where the wall was behind him. That was his habit.
 
-"I know it."
+Lysette sat down across from him without asking. She put a small notebook beside her plate. On the first page there was a column of numbers.
 
-"You know the name on the board." Valerius turned fully. "That is not knowing." He looked at Lysette, then back. "You fight like a man who has been taught by masters, and you sit in the last row like a boy who has not. Pick one."
+"What is that?" Eden asked.
 
-"I am on a timetable."
+"Your lunch," she said. "Two hundred and forty calories, roughly. You need more than that to climb stairs."
 
-"That is the second time you have hidden behind a piece of paper." Valerius took one step down, and the officers took one step down after him. "The third time I will not ask." Then he went down the stair, and the officers followed at a distance of four steps.
+"I climb stairs."
 
-Lysette came up the last two steps and opened her book. She wrote one line and held it where Eden could not read it. Then she turned the page, and he saw the first half of the sentence.
+"You climbed them slowly." She tapped the notebook. "I have counted. You are slower than you were on yesterday."
 
-Why does Valerius know him?
+"Yesterday I was not on the stairs."
 
-She shut the book. "Lunch," she said. "You have four minutes. I am giving you three."
+"Then you were in a different place, and you should tell me where." She picked up her spoon. She did not eat. She only looked at him, the way she looked at a timetable with one wrong line.
 
-"You said four."
+Eden ate the bread. It was hard, and he chewed it slowly, because he was not hungry and did not want to argue.
 
-"I changed my mind."
+Across the hall Rowan waved at them with a whole bread roll. Clara sat beside him and did not wave. She looked at the window instead, where the light was falling on the grass.
 
-She went down, and Eden stood on the landing with the spare timetable in his coat and the taste of honey still in his mouth. The stairwell smelled of wet coats and lamp oil. Somewhere below, a tram bell rang, and the sound came up the stone stairs in three beats.
+"Your friend is loud," Eden said.
 
-He counted them anyway, because four beats meant the stair was stone and stone meant the west wing, and the west wing was where the masters kept the register that said what he was.
+"He is not my friend," said Lysette. "He is in my group. That is different."
+
+"He waved at you."
+
+"He waves at everybody," she said. She wrote one more number in her notebook, and did not look up again.
+
+* * *
+
+The main stairs went up to the second floor. At the top of them, the Crown Prince Valerius Aurenmark was standing with his hands behind his back.
+
+He did not move when the students passed him. They moved around him. Nobody had told them to. They simply knew where he was standing and went around it.
+
+He had gold-brown hair and a straight, calm face. He wore the dark blue of the royal guard under his academy coat, and there was a silver ring on one finger. His eyes were grey. They were looking at Eden.
+
+Eden stopped on the third step.
+
+"You two know each other?" said Felix, very quietly, from behind him.
+
+"No," said Lysette.
+
+"Yes," said Eden.
+
+The young man at the top of the stairs smiled. It was a small smile, and it did not reach his eyes.
+
+"Eden Wren," he said. "So you have finally stopped hiding."
+
+"I am on a timetable," said Eden.
+
+"Pity," said Valerius. "I was looking forward to the hiding."
+
+He turned and walked away down the corridor. The students moved aside for him again, without being asked.
+
+Lysette had stopped beside Eden. She was looking at the empty corridor. Her hand was in her coat, on the left side, where she had put the handkerchief.
+
+She took out the black book. She opened it and wrote one line. She did not show him.
+
+He could see the shape of the words, upside down. It was a question.
+
+*Why does the Prince know him?*

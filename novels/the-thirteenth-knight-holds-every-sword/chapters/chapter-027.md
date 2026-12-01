@@ -1,65 +1,182 @@
-# Chapter 27: Three Tones
+# Chapter 27: The Board
 
-The morning paper came off the steam press at six and said the Lantern Ball had been a night of lawlessness by an unknown order that called itself the Thirteenth Vigil. The paper had four hundred words and used fourteen of them on the word lawless. Eden read the front page twice because a printed thing lasted longer than a spoken one and he wanted to know exactly how a lie was built.
+The morning paper arrived at breakfast, still warm from the steam press.
 
-Lysette Hollen read the same paper at the Committee table and folded it away when she reached a column about the Hollen affair of the old year, which gave no detail except the year and the word closed. She put the paper in her book and shut the book on it. She did not look at Eden while she did it. He looked at the year twice because it was a number he already knew and it had changed shape in print.
+It was a city paper, and it had a black headline across the top of the front page. Someone had sent a copy to every table in the dining hall. The students passed them along, reading aloud to each other in low, excited voices.
 
-His stomach went cold. Lunch had been yesterday. He counted the pulses at his wrist, twelve in six seconds, and wrote neither fact in any book because there was no book of his own in the school.
+*LAWLESS SHADOW IN THE ATRIUM. VIGIL BLAMED FOR BALL CHAOS.*
 
-Okoru read the paper in the arms room and put it on the floor and stepped on it with his one good boot. He said that a story written by a clerk was still a story. He said it to the wall because there was nobody in the room. He looked at Eden for three seconds and said nothing more. The claw marks on his iron arm caught the window light.
+Eden read the first paragraph. It said that a masked figure had been seen on the glass roof during the attack. It said the figure was known to the city as part of the Thirteenth Vigil, a group the Crown called "a rumour". It said the Seal would investigate the lawlessness of the Vigil, and the question of what had been done in the Atrium that night.
 
-Valerius walked past him in the hall with his jaw set and did not speak. The space around him stayed empty for four steps behind him. Eden noted that a prince who would not speak was a prince who had decided what to say to someone else first.
+Nobody had written the word *Eden*. Nobody had written the word *school*.
 
-A first-year asked Eden at breakfast why the paper said the order had killed nobody, and Eden said he did not know. The first-year said the paper had also said the order had stolen a hundred lanterns. Eden said it had not stolen any. The first-year asked how he knew, and Eden said he had counted the lanterns before and after. The first-year wrote that down as a joke because he thought all of Eden's sentences were jokes. Felix heard it and said, "Joke twenty-eight," and put it on a card. Seraphine took the card and read it and said it was not a joke and gave it back. Felix said that was also a joke, and the card went into his pocket with twenty-seven others.
+He folded the paper and set it down.
 
-Finals ran for five days in the upper hall. The board at the west end posted ranks each evening at six. Eden took the exams in the ordinary way, answered what he knew, left nothing blank, and came out at eight again, which was where he had been since the first term. Nobody in the hall looked twice at the number because eight was where they expected him.
+Across the table, Felix was reading the same article with his lips moving. He looked up.
 
-The exam hall had six windows on the north side and a clock that ran two minutes fast. Eden sat under the clock for five days because the seat had a clear view of the door and of the master's desk. A person who watched a door learned which masters looked up when a paper was finished. On the fourth day a boy behind him cheated from a folded sleeve and the master did not see it. Eden did not write it down because a cheating boy was not a thing that needed a report. He had learned that from Lysette without being told.
+"They don't know it's you," said Felix quietly.
 
-On Friday the board went up with the full list. A cluster of students read it aloud from the top: Valerius one, Rowan two, Clara three, Lysette four, a gap, Seraphine six, a gap, Wren eight. Eden stood at the back and looked at his own name and at the small line of text under it that nobody else could see, because the reading came only to the owner and appeared in his head as one bold line. **[Knight]**. **[Black Lancer]**. It was the first time the reading had come on a board. It stayed for four breaths and then went. Eden did not say it aloud because a reading spoken aloud was an oath in this kingdom and oaths had prices.
+"They know there was a shape."
 
-Clara came up from the lower hall with a bandage on her thumb and a cup of tea. She said the finals had been easy except for the theory paper. Rowan said the theory paper had been hard on purpose. Clara said Rowan had passed because she had told him three answers on the stair. Rowan said that was not cheating because she had told him the answers before the exam and not during it. Lysette said the rule said nothing about before or during and wrote both names in her book. Clara took the book and looked at the line and laughed, which made Rowan go red again.
+"A shape is not a name." Felix tapped the paper. "And they wrote that the Vigil is a rumour. That's almost a kind thing for them to say."
 
-Lysette stood beside him with her book in her hand and her gold hoop catching the lamp light, and she said, "Eight."
+Lysette sat at the end of the table, straight, with her own copy open in front of her. She had not eaten. She had read the whole paper once, quickly, and her pencil lay on the cloth beside it.
 
-"Yes."
+She turned the page.
 
-"You always land on eight."
+Eden saw the small column there. It had no headline. It was a short, grey block of type, the sort of thing nobody reads twice.
 
-"It is a quiet number."
+*The Seal reminds the public that the Hollen affair of PR 110 has not been closed. Witnesses from that inquiry may be called again. The matter is one of conscience and of family honour.*
 
-"It is not quiet. It is a choice." She wrote the number in her book and underlined it once, and then she closed the book because finals were over and the roof was waiting.
+Lysette's hand moved, very slowly, and folded the paper once, then again, then put it under her arm. Her face did not change at all.
 
-They went up after dark. The apple tree at the far end had new green buds on three branches, though it was December. The bee was gone, and the stone where the handkerchief had been was clean. Lysette sat on the wall with her collar open and took the silver locket out from under it. This time she pressed the small catch and the oval came open.
+But Eden saw her pencil roll, slightly, toward the edge of the table, and stop.
 
-Inside was a face painted very small: a young man with white hair and a straight nose and a mouth that had been smiling when the picture was made. He had Lysette's eyes, with the same dark skin under them. A thin gold hoop in one ear that matched the one in hers.
+He read the year again in his head. It sat in the middle of his mind like a stone in a stream, and the water went round it. *PR 110.* He had not thought about that year in a long time. It was the year before the summer postings. It was the year, he knew, when a lot of things had gone quiet in the Seal offices.
 
-"Corentin," she said. "He was twenty when they took him." She held the open locket where Eden could see it and kept her hand under it so it would not shake. "He came home from court and could not dance. That is what I remember. Not the reason they gave."
+His stomach went cold. He noted it, the way he noted everything: a cold stomach, a pulse of eighty-eight in his wrist, the sudden stillness of his breath. He did not say anything about it.
 
-Eden looked at the painted face for eleven seconds, because the apple tree behind it had been looked at for eleven seconds once before and the number was in his head. He did not say why he was counting. The painted young man had a straight nose and a smile that sat in the picture and did not move. Eden could not match him to a face he had seen in a room with a dead supervisor's voice. That was a fact he put with the others and did not use.
+Felix found him by the notice board after breakfast, when the crowd had thinned and the chalk powder was still in the air, with his hands in his pockets and his ears already pink.
 
-"He laughed at the dinner table," Lysette said. "My mother told him to be quiet and he laughed with his mouth shut, which was worse." She shut the locket and put it back under her collar and touched the mended link once. "I wanted to know why. Now the paper says closed and gives me the year."
-
-"PR 110."
-
-"You read it twice."
+"Did you read the bit about the lawless shadow?" he asked.
 
 "Yes."
 
-"That is what you do when a number matters." She put her book on the wall between them and did not write anything. The band from the Ball had been paid and gone and the roof had only the tram bell four streets below and the sound of the wind in the apple buds.
+"I think it is wrong," said Felix, carefully. "A shadow is not lawless. A shadow is just a place where the light is not. I have been thinking about it all night. Seraphine says I think too much at breakfast."
 
-A clerk came up the stair with a folded notice and held it out to Lysette. She took it and read it once and gave it back to him with no expression. The clerk said the Justiciar Seal had opened an inquiry into the unknown knight of the Ball night and would take statements the next day. He wrote the hour in his book and went down.
+"She is right."
 
-The roof garden had three green buds on the apple tree and a fourth that had come out after the Ball. Lysette counted them while she held the locket. She said a tree that grew in December was a tree that did not know the rules. Eden said it knew the rules and ignored them. She said that was the same thing as not knowing and wrote it in her book. Then crossed it out because she could not decide which of them was right. She left the page blank for the next time she came up.
+"She usually is. It is annoying." Felix looked at the board, and then at Eden. "Anyway. The Seal will want names. They will want to know who was on the stair, and who was on the roof, and who was in the lane behind the Atrium. I just wanted you to know that I will not say anything. Not even if they put a bun in front of me."
 
-When he was gone Lysette said, "They are looking for a man in black."
+"Thank you."
+
+"You are welcome. Do not thank me, thank the bun."
+
+He walked away down the corridor with his hands in his pockets, whistling a tune that was not quite in time with anything.
+
+Lysette stood up. She picked up her tray.
+
+"Breakfast is over," she said, to the table, clearly. And she walked out of the hall without looking back.
+
+* * *
+
+The finals themselves had been hard. Eden had sat the grammar paper early in the week, in the small room with the broken clock, and had written a verb in the margin of every line, because the teacher had asked him to. On the arms paper he had blocked every strike the examiner threw at him, and had not once raised his own blade. The examiner had written *excellent restraint* on the sheet and underlined it twice. Eden thought that was a little too much. He had only been careful.
+
+Valerius did not speak to him that week.
+
+He passed Eden in the corridor one afternoon and looked straight through him, as if he were a pillar. The next day, at the drill yard, he stood on the far side of the yard with his sword resting on his shoulder and watched the whole group come past without once turning his head. Eden saw Okoru watching him from the wall, chewing a sugared almond, with a thoughtful look.
+
+Later that week, Valerius came to the library and sat down at the far end of the long table, where Eden was reading. He did not look up. He turned a page of his own book and read, quietly, for half an hour, until the bell rang.
+
+When he stood up, he said, without looking at Eden, "The finals are tomorrow."
 
 "Yes."
 
-"Are you worried?"
+"You will be on the board." Valerius closed his book. "Eighth, or lower."
 
-"No."
+"Eighth," said Eden.
 
-"Why not?"
+"Good." Valerius walked away down the long room, his steps very even on the wood. At the door he stopped, and looked back once. "I still want to see you fight properly."
 
-"Because they are looking in the wrong room." Eden looked at the east lamp and at the grey line over the south. The answer was true and useful and cost nothing, and he did not explain it. Lysette wrote one line in her book and underlined it twice. She said that an answer with no worry in it was the hardest kind to write down. She shut the book and went down the stair. Eden stayed on the wall until the lamp below went out. The paper was still in Lysette's book with the column folded inward. The column had one line about an unnamed order and one line about a closed case. The two lines sat on the page without touching, which was how a clerk made a story that looked like facts. Eden had read the front page twice and the column once and the board once. He had kept the number eight and the two bracketed lines and the year. He put all four in one row in his head because they belonged to the same day. The trowel stayed in the herb bed and the green buds stayed on the apple tree and the bee stayed gone. The roof held the cold until the first bell. When the bell came he went down with the others and took his place at the back of the class where a boy at rank eight was expected to sit. He opened his book. He wrote the date. He did not write the year twice, because a printed year was a thing you could keep in your head and take out when Lysette asked for it. She would ask before the week was over. She would write the answer in a book that other people read over her shoulder. He kept eight in the number place and the bracketed lines in the word place and the year in the place where he kept things that cost something. He sat through the lesson with his hands flat on the desk and his coat buttoned to the chin. Felix came in late and sat beside him. "Eaten today?" he asked. "Technically," Eden said. Felix wrote a square on a card and put it away. "Joke twenty-nine," he said. "It was not a joke," Eden said. "I know," Felix said. "That is why I wrote it down." Eden looked at the board at the back of the room where last week's rank was still written in chalk. Eight. He counted the letters in his name and got four. He had the number eight and the number four and the number of the year and he kept them in three places. The master began the lesson and the class went quiet. He wrote the date again. He drew one line under it. He did not look at the window. Felix counted six words on the board and wrote them down because six was a number he liked. The master called the first name and the class answered. Eden answered when his name came and not before, and the master went on to the next name. The eight stayed on the board where everyone could see it. He kept his eyes on his book. He waited.
+"I know."
+
+"Then keep your rank," said Valerius, and went out.
+
+* * *
+
+The finals were held in the great hall at the end of the week. The results were posted on a board at the far end, a long black panel covered in white chalk, and every student in the school crowded round it before the bell.
+
+The board listed the year in order. Rank one at the top. Rank two below him. Down the panel, in neat white letters, each name stood beside its number and its registered reading.
+
+Valerius: 1. *Dark Knight.*
+
+Rowan: 2. *Paladin.*
+
+Lysette Hollen: 4. *Discipline. Witness.*
+
+Eden Wren was eighth.
+
+Beside his name, in the same white chalk, someone had written a reading. It was not the usual short form. It had two words, and both were in brackets, the way the Crown wrote a reading it had checked.
+
+**[Knight]**, it said. **[Black Lancer]**.
+
+Eden looked at it for a while.
+
+The students around him did not notice. A few glanced at the board, read his rank, and turned back to their friends. But Okoru, standing by the wall with his one arm folded, looked at the chalk, and then at Eden, and then at the chalk again, and said nothing.
+
+The reading was correct. It was the one thing about the board that was quite plain. It was the reading the school had given him on his first day, and it had never once been written in public. The chalk had been written by someone who knew it.
+
+Eden walked away from the board with his face still.
+
+Rowan came past the board at a run, shouting for Clara, and read the chalk with his mouth open. Then he turned round and threw both arms in the air.
+
+"Second!" he shouted, to nobody. "I am second! Clara, did you see? Second is almost first!"
+
+Clara came up beside him, her auburn hair pinned tight, and read the board carefully from top to bottom. Then she smiled at him, the small tired smile she gave everything, and took his arm.
+
+"Second is wonderful," she said. "Now let us go and eat before you tell everyone else."
+
+
+Lysette found him at the door. She was pale. She did not say anything about the board, or the reading, or the word *Knight*.
+
+"Eighth," she said quietly. "You kept it."
+
+"Yes."
+
+"Good." Her eyes went to the board, and back. "Someone wanted you to see that. I don't know who."
+
+He did not answer. He looked past her, at the board, at the white chalk, and at the empty space beside his own name where nothing else had been written. He thought about who would know the reading, and who would dare to chalk it in public. The list of names was short. He did not like any of the answers. Behind him, the bell for the next lesson rang, and the crowd began to drift toward the doors. Eden stayed a moment longer in front of the board, reading his own name in chalk, until the last of the students had gone out and only Okoru was left by the wall, slowly finishing an almond.
+
+* * *
+
+That night the wind came up off the river and rattled the glass in the telescope's old frame. Eden heard it from the stair, and he knew before he reached the top that she was there.
+
+That night Lysette came up to the roof again. She did not bring her black book.
+
+She was wearing her coat over the grey gown, and her hair was down, and she had a small silver chain in her hand. She sat on the low wall by the telescope. Eden sat at the other end, with the careful space between them.
+
+For a long time she did not say anything.
+
+Then she held out her hand, and let the locket swing on its chain, and it caught the light from the lamps below.
+
+"I told you I open it once a year," she said. "I was going to wait until spring."
+
+"You do not have to."
+
+"I know." Her thumb moved over the worn metal. "But the Seal paper said my family's name, and I thought, if I am going to be asked about it, I should know what it is I am hiding."
+
+She pressed the edge of the locket with her thumb, and it opened.
+
+Inside, under a thin glass, was a small painted face. It was a young man, perhaps nineteen, with dark hair and pale grey eyes, and a thin mouth that was almost smiling. He had Lysette's straight nose. He had her way of holding his head, very upright, as though he were about to answer a question nobody else had heard.
+
+"That is my brother," said Lysette. Her voice was steady, but very quiet. "He was painted the year before he went to the Wall. He sent it home with a letter. My mother kept it in her drawer, and when she died, I took it, and I have never once let anyone see it."
+
+Eden looked at the face.
+
+He did not know it. He was almost certain he had never seen it before. But something in the grey eyes made him feel cold, very suddenly, all the way down.
+
+He turned his head away.
+
+He looked at the apple tree in the garden below, the one behind the chapel, black against the frost. He counted. One. Two. Three. He kept counting, slowly, not looking at the locket or the face or her, until he had reached eleven.
+
+Then he looked back.
+
+Lysette had closed the locket. Her eyes were on him, steady.
+
+"You looked away," she said.
+
+"Yes."
+
+"Why?"
+
+"Because I was counting," said Eden.
+
+Lysette was quiet for a moment. Then she nodded slowly, as though he had given her a precise answer to an imprecise question.
+
+"Eleven," she said.
+
+"Yes."
+
+She closed her hand over the locket, and held it tight, and did not ask him anything else.
+
+The wind moved across the roof. Below them the old city lay quiet under its lamps, and the Seal's paper lay folded somewhere in a drawer, with its grey column and its year. Neither of them said anything more about it. They sat until the cold drove them down the stair, one after the other, with the locket shut between them like a question they had both agreed to leave for another night.

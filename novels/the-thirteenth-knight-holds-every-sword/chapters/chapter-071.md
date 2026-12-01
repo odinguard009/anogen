@@ -1,20 +1,241 @@
-# Chapter 71: Two Raids
+# Chapter 71: Half the Evidence
 
-The warehouse had two doors and two sets of feet on them in. the same minute, so Eden stayed in the dark under the cellar stair. and counted what the card in his head had given him. The place was the warehouse floor with the cellar stair behind him and. the street door ahead where a Seal clerk had knocked three times with. a wooden board. The foe was not the men who had come to search but the. dark itself and a watchman with a grey seam at the wrist who. could open a road for the thing he carried without knowing he was. doing it. The stakes were the evidence in three crates and a boy who must. not be seen, and the clock was the search reaching the cellar where. he stood. He put the four things in a row and kept them there because. a person who was caught between two raids had only one thing worth. spending and that was the silence he had brought with him.
+Eden went back to the threshold after the Seal men had gone inside.
 
-The Seal team came in with a lamp on a pole and the. grey-coated clerk holding the board in front of him, and the woman in. the dark coat came after them with her hand on the wall where. the yard lamp had gone out, and the watchman stood up from his. stool and said he had been alone all night, which was a statement. a man made when he wanted the person asking questions to finish quickly,. and the clerk wrote it on his board because a statement given was. a statement written. The lamp on the pole threw a circle of light across the floor. and left everything under the stair in dark, and Eden pressed his back. into the stone and let the circle come closer by inches until it. stopped at a crate two steps away, and the woman said the crates. had been moved since the afternoon and the watchman said a man moved. crates at night because that was when a warehouse was quiet, which was. a true sentence and a useless one, and the clerk wrote it down. because a clerk who had been given a sentence wrote it before deciding. whether it was useful.
+He did not go in through the front. He went along the river wall in the dark. The water was loud below him. He came to the grey back door from the side. The shadow under the door was still there. It had not moved.
 
-A crate burst at the end of that sentence. It did not burst with a bang but with a sound like a. wet cloth torn in two, and the grey line in the stone of. the crate ran out across the floor in four directions and touched the. boot of the clerk who had written down the watchman's words, and the. clerk made a sound that was a breath pulled in through the teeth. and dropped the board, and the grey line stopped where his boot had. been because a mana stone's seam burns what it touches and stops when. it has burned, and the woman in the dark coat pulled the clerk. back by his coat and told him to sit down on the threshold. where the light was, which was how a person in charge of a. room dealt with a thing that had happened in it before anybody decided. what to call it. The watchman had gone white under the lamp because the burst had come. from a crate he had been paid to watch and the thing inside. him had known before he did, and he put his hand on his. wrist where the seam was and stood with his mouth open, and Eden. looked at the hand for one breath and kept what he saw for. later because a seam shown in front of a Seal team was a. seam the Seal would write on a form and a seam the person. who had paid for it would hear about by morning, and the man. had been paid in a promise and had not yet collected it.
+He crouched and laid his palm on the stone.
 
-The team went to the threshold with the clerk and the lamp stayed. where it had been thrown, and the circle of light on the floor. gave Eden the four steps he needed. He put one hand on the shadow of the cellar stair where it. lay on the stone and tapped twice, and a black opening appeared under. the stair and took the ledger he had found in the first crate. and two small stones from the second, and he shut the opening and. went up through the dark behind the woman in the dark coat while. the team was busy with the clerk's boot, and he came out through. the street door with his hands tucked into his coat, his head down, and the grey scarf at his throat and nobody at the door to stop. him because the men who had been in the street at the corner. had gone to the other end of the warehouse when Seal team arrived,. which was how two raids in one building left a gap between them. that a boy could walk through without being seen. He went down the canal road at a walk and not a run. because a boy who ran from a warehouse at night was a boy. a watchman would remember and a boy who walked was a boy a. watchman would forget before he had finished describing him to a clerk, and. by the time the Seal team came out to ask the street for. a description, the street had only a lamp and a square of light. on the cobbles and no boy in it.
+The edge was thinner now. It had been torn open once, on Saturday, and had not yet healed. He could feel where the gap had been. It was a faint warm place in the cold, like the spot on a bench where someone has just stood up.
 
-Felix was on the bridge with his bow case across his back and. his card in his hand and he said the warehouse had made two. sounds that a person could hear from the water and one of them. had been a crate tearing, and Eden said the other had been a. clerk's boot leaving the floor, and Felix said a sound made by a. boot was a sound a person could explain in a form and a. sound made by a crate was a sound a person could not, and. he wrote the number two on his card and put a square around. it because two sounds heard from a bridge were two sounds nobody at. the warehouse had known were heard, and Eden took the ledger out of. his coat and let Felix see the column with no heading where the. dates sat in a row, and Felix said a column with no heading. was a column a clerk could not file and that was why it. had been left blank, which was how a person explained a form by. looking at what it had not been given.
+He did not open it.
 
-Lysette came over the bridge from the Committee side at the morning bell. with her book under her arm, and she said the Seal party led by her mother had come out with three crates unaccounted for in the warehouse and a clerk with a. grey burn on his boot, and that the report had a box for. the burn and a box for the crates and no box for the. word grey, and Eden asked what her mother had written in the box. for the crates, and she said her mother had written removed by persons. unknown, which was a phrase a clerk used when the person who had. removed a thing was not going to be named in a room where. other people were sitting, and she wrote the hour and the word unknown. in her book and underlined neither because a word underlined was a word. a person had decided to use and she had not decided whether unknown. was the same as the boy standing on the bridge beside her. She asked him whether the words removed by persons unknown had been written. before her mother had seen the missing crates, and he said a report. written before a thing was seen was a report that stayed true whatever. happened, and she said that was what she had thought and she had. wanted to hear somebody else say it, and she shut the book and. kept it under her arm because a thing said on a bridge by. two people was a thing that belonged to the bridge until one of. them carried it into a room, and neither of them was ready to. carry it.
+He did not need to. The back door was not locked. Lysette had checked the latch on Friday, with her own hand, and written the time on her list.
 
-Okoru was at the school gate when they came in and he had. been told about the grey burn by a clerk who had come to. the gate to deliver a form, and he said a burn with a. grey edge was a burn that would not close the way a common. burn closed, and Clara said she had closed such a burn in the. Lists and the edge had stayed grey at the corners for two days,. and Okoru said a burn that kept its grey edge was a burn. that had been given by something the body did not know how to. take, and he looked at Eden's hands in his coat and then away. because a person who looked too long at a boy who had been. near a grey burn was a person who would be asked why. Eden kept his hands where they were and said nothing, and Okoru tapped. the gate twice with his stick and went to the yard, which was. how a master let a thing sit between two people without putting a. name on it that would have to be filed.
+Eden held the lamp while Lysette checked the latch. She buttoned her coat against the wind. He held the lamp a little higher.
 
-At the end of the day a dead Ember was found in the. alley behind the warehouse with a grey seam running up the inside of. his arm from the wrist to the shoulder, and the physician who came. out from the infirmary turned the hand over twice and would not write. what he had seen, and a Seal clerk who came past with his. board asked whether the man had been killed by the Thirteenth Vigil and. the physician said a man with a grey arm had killed himself by. being near a stone and that was all he would put on a. form, and he went back inside with his case in his hand and. his coat held tight around his neck because a physician who wrote down. the word grey in a warehouse district would be asked by three offices. in one morning where he had learned it, and he had learned it. from a boy who had been burned in a school ring and from. a Wall surgeon who had closed a wound with grey edges in January,. and neither of those was a thing a physician wanted to explain to. a Seal clerk with a board. Eden stood at the end of the alley with his hands in his. coat and looked at the seam in the dead man's arm for four. breaths and then went away with the others, and he did not write. the seam down in any book because a seam on a dead arm. was a fact that had not yet found the fact that would stand. beside it, and he had learned to wait for the second fact in. a战场 where nothing was said out loud. The plain change in the day was small and he kept it whole:. two raids had taken half the evidence each, a clerk had a grey. burn on his boot, and a dead man in an alley had a. grey line inside his arm that a physician would not put on a. form, and a boy who had been in the dark under the stair. had come out through the street door with a ledger in his coat. and no description on any clerk's board.
+He went through it the ordinary way.
 
+* * *
 
-The clerk with the burned boot sat on the threshold until a carriage came for him and held the boot up so that nobody would step on it, and a boy from the warehouse came out with a bucket of water and was told by the woman in the dark coat to leave the water where it was because water on a grey burn was a thing she had seen once and did not want to see again, and the boy put the bucket down on the cobbles and went back inside with his hands in his pockets, and the clerk wrote down that the water had been refused because a clerk who had been told to leave a thing alone wrote down that he had been told, which was how a form got a line that meant nothing to the person who would read it in the morning and a great deal to the person who had said it.
+Inside, the warehouse was full of light and noise.
+
+The Seal men had carried in four lamps on iron stands. They stood at the corners of the floor, hissing and bright, and they threw hard white circles across the boards. Between the circles, the shadows were black and sharp and deep.
+
+Eden stood in one of those shadows, under the stair that went down to the cellar, and he did not breathe.
+
+There were twelve men on the floor. Some of them were searching the crates along the east wall, pulling the lids off with iron bars. Some were writing in notebooks. They sounded bored. They had been told to be thorough, and they did not believe there was anything to find. Two were at the front door, with their backs to the quay.
+
+The watchman was not in the yard. He was sitting on the floor by the back wall, where Eden had left him. Somebody had put a blanket round his shoulders. He was staring at his left wrist, with his mouth open, and he did not look up.
+
+Nobody had moved him.
+
+Eden looked at the crates.
+
+There were eleven along the east wall. Their lids had been pried loose. Inside each one, there was a bed of straw, and in the straw, small dark stones, the size of plums, set in neat rows. They did not glow. They were dull and grey, with a thin pale line running through each one like a vein of ice.
+
+One of the Seal men lifted a stone out of a crate and held it up to the lamp.
+
+"Grey," he said, to the man beside him. "Look at that. It is grey all the way through."
+
+"It is a fault," said the man beside him. "They all have a fault. That is why the Seal is here."
+
+"Put the lid back," he said. "Nobody touches the rest."
+
+* * *
+
+Lysette Hollen came in through the back door at a quarter past ten.
+
+She did not come in with the count. She came in alone, from the river, with her coat buttoned to the throat and a torch shaded in one hand. She stood in the doorway. She looked at the light and the men. Then she turned her head toward the stair.
+
+She did not look at Eden.
+
+She looked at the place on the floor, under the stair, where the shadow was blackest, and she lifted one finger.
+
+Eden shook his head.
+
+Lysette's mouth tightened. She lifted her finger again. She pointed at the cellar door, then at her own eyes, then at the door again. The meaning was plain. *The cellar. There is something down there. Go and count it.*
+
+He nodded once.
+
+Then he saw the woman in grey.
+
+She had come round the end of the crates from the front of the warehouse. She had the black folder under one arm and a small lamp in her other hand. She walked slowly, looking at each crate in turn. She looked like a woman at a market, sent to check the stalls.
+
+Beatrix Hollen stopped by the crate nearest the back door.
+
+She looked into it for some time. She did not touch the stones. She only looked at the straw, and at the pale lines, and at the small square label nailed to the wood, with its neat black figures.
+
+Then she looked up, and across the floor, and her eyes went slowly to the stair.
+
+They stopped on the shadow.
+
+Eden did not move. He did not breathe. He held himself still in the black place under the stair, with his hands by his sides and his face blank, and he let her look.
+
+She looked for one breath. Then two.
+
+Then she turned away, and said, in a clear, cool voice that carried across the whole floor, "Lieutenant. These crates are not on the Seal list. Count them again, please."
+
+The men moved at once.
+
+* * *
+
+The cellar stair was narrow and steep, and it went down into the dark under the quay.
+
+Eden went down it one step at a time.
+
+He counted them under his breath. Nine. Ten. The walls were wet, and the air was cold and smelled of river mud and old oil. At the bottom, the cellar was low and long and black, with a single lamp hanging from a hook at the far end.
+
+It was not lit.
+
+He stood still at the foot of the stair and waited for his eyes to adjust.
+
+There were more crates here. They were stacked against the walls, three high. They were older than the ones upstairs. Their wood was grey and split. Their lids were nailed down. Their labels were not neat. They were written in a hurry, in a round, leaning hand. Some had been crossed out and written again.
+
+*Lantern. Lantern. Lantern.*
+
+Eden counted them. Twenty-six.
+
+Then he looked at the floor.
+
+There was a long, pale, wet stain across the stone, leading toward the back of the cellar, where the wall met the river. It had been wiped, but not well. It was the shape of a heavy object that had been dragged, and it had left a faint grey dust behind it, in the cracks between the flags.
+
+Eden knelt, and touched the grey dust with one finger.
+
+It was cold. It moved slightly under his skin, like something alive that did not want to be disturbed.
+
+"Who is there?"
+
+The voice came from the stair.
+
+Eden did not turn his head. He did not stand up. He kept one hand on the cold stone. He let the dark close round him, the way it had on the Wall, and in the switchroom, and under the hatch on the old road.
+
+A torch swung round the bottom of the stair.
+
+It was held by a young Seal man, pale and frightened, with his coat unbuttoned and his notebook under one arm. He had come down the steps too fast, and his breath was loud in the narrow space. He swept the light across the crates, and then across the wet stain on the floor, and then back again.
+
+It did not reach the corner where Eden knelt.
+
+"Lieutenant!" the young man called, up the stair. His voice cracked. "There is another room down here! It is full of boxes!"
+
+"Then count them, Tomas," called a voice from above.
+
+Tomas came two steps closer. He lifted his torch.
+
+Eden saw the grey dust on the stone, and the pale stain leading back toward the river wall. He saw the young man's boot step into it.
+
+"Oh," said Tomas, quite softly, and looked down.
+
+* * *
+
+The crate burst on the fourth step up.
+
+It was one of the old ones, from the back of the stack. Nobody had touched it. It had been standing at the bottom of the pile with its lid nailed down and its label crossed out. But when Tomas stepped past it, on his way back toward the light, something inside it moved.
+
+The lid split with a hard, sharp crack.
+
+A cloud of grey dust came out, thick and fast, and a stone shot out after it. It was the size of a plum, and it was pale and hot, and its vein of ice had split wide open down the middle. It hit the stair wall with a flat bang and fell, and landed on Tomas's wrist, where his coat sleeve had ridden up.
+
+Tomas screamed.
+
+The stone burned through the cloth. Eden saw the smoke rise. He saw the young man's hand jerk back. The grey dust settled on his fingers. The skin under it turned red, then white, then a dull, speckled grey.
+
+The torch fell.
+
+It rolled down the stair and went out.
+
+Then the cellar was black, and the only light came from the top of the stair, where the lamps were still burning, and the men were shouting.
+
+"Tomas! Tomas, what happened?"
+
+"It burned me!" Tomas was sobbing, hoarse and wild. "It burned my hand! Lieutenant, it is in my hand!"
+
+"Get up here. Now. Leave the crates."
+
+Eden did not move.
+
+The grey dust was on the stair, in a thin grey drift, and it was moving. It moved very slowly, in a line, up the steps toward the light, the way a tide moves up a beach at night. It was looking for something.
+
+It found Tomas's boot, stopped, and began to climb.
+
+Eden stood up.
+
+He did not call the threshold. He did not need it. He stepped down into the grey dust, onto the bottom stair. He laid one palm against the wall and felt the shape of the shadow there. It was the shadow of the stair itself. It was black and angular and deep. It ran up the wall and across the ceiling.
+
+It was a good shadow. It was the kind that a door could be made from.
+
+He pushed.
+
+The black gap opened in the stair wall, the size of a hand. It did not swallow the grey dust. It swallowed the light.
+
+The grey line on the steps went dark.
+
+It did not stop. It only lost its way, the way a river loses its way when a dam is built across it. It spread out in the black, turned, and turned again, and began to crawl back down the stair toward the cellar floor.
+
+Eden took his hand away.
+
+The gap in the wall closed.
+
+Above him, the Seal men were pulling Tomas up the steps, one at a time, with his hand held out in front of him, sobbing. Their torches swung and flickered. They did not look down the stair. They did not see the thin grey drift. They did not see the dark corner at the bottom, or the boy in the grey coat with his back to the wall.
+
+Eden listened to them go.
+
+Then he went back to the cellar floor, and knelt, and counted the lanterns again. Twenty-six. He wrote the number in his head, in plain figures, the way Lysette would have wanted it.
+
+He had taken nothing out of the cellar yet.
+
+He had been counting it.
+
+* * *
+
+He left the way he had come in, through the back door, along the wet stones of the river wall.
+
+The Seal men had taken half the crates from the warehouse floor. Two of them were on the quay now, being loaded into a grey wagon. Lysette was standing beside the wagon, with her list in her hand, writing the numbers down. Her mother was beside her, talking quietly, with the black folder open.
+
+Neither of them looked toward the river.
+
+Eden stopped in the shadow of the last cask.
+
+He watched the wagon fill. He watched the men carry the crates up the ramp, two at a time. He counted them. Then he counted the men who walked behind the wagon, with their torches lit.
+
+Half, he thought. They had taken half.
+
+The other half was still in the cellar. It was still stacked against the wall, under the grey dust, with its labels crossed out and rewritten in a round, leaning hand.
+
+*Lantern. Lantern. Lantern.*
+
+Nobody had counted those but him.
+
+He did not move until the wagon had gone up the hill, with its lamps swinging and its wheels rattling on the stones. Then he came out from behind the cask, and walked to the river wall, and stood with his palm flat against the cold brick.
+
+Behind him, in the warehouse, the lamps were going out, one by one.
+
+The last one was at the back door.
+
+It flickered, and went dark, and in the dark a single pale figure came out of the doorway and stood on the threshold. It was a tall, thin woman with grey hair pinned under a plain hat. She had a black folder under one arm.
+
+She stood at the edge of the stone, where the shadow met the light.
+
+She did not look at the river. She looked down at her own boots. Then she bent and touched the threshold with two fingers, lightly, like someone checking a door they had just closed.
+
+Then she straightened, and walked away up the hill, and did not look back.
+
+Eden stood on the river wall until the quay was empty.
+
+Then he turned, and went down the slope to the cellar's second door, the one that opened on to the water. It was unlocked. Someone had left a rope tied to the iron ring, and the rope went down into the black water and did not come back up.
+
+Beside the rope, half in the river, lay a man in a torn brown coat.
+
+Eden knelt on the wet stones and turned him over.
+
+He was an Ember. He had a rose of red cloth pinned to his lapel, the same as the man on the stair in Carver Lane. His face was pale and calm, with a thin grey shadow under the skin. He had been dead for some hours.
+
+His left sleeve had been cut open at the elbow, cleanly, with a blade.
+
+Inside the sleeve, under the skin, there was a seam.
+
+It was grey and straight. It ran from the wrist to the shoulder, neatly stitched with black thread, the way a tailor sews a coat lining. It had been sewn very carefully. It had been sewn by someone who had done it many times before.
+
+Eden looked at it for a long time, and did not touch it.
+
+Above him, on the quay, a bell began to ring, very slowly, from the direction of the Lanternhouse warehouses. It rang once, and then again, the way a bell rings when someone is waiting for an answer that has not yet come.

@@ -1,187 +1,223 @@
-# Chapter 5: The Ring Catches
+# Chapter 5: The Construct
 
-The drill sheet said thirty per cent and the time box said three minutes. Eden held the sheet while Okoru read it aloud to the group, and he noted that the ink on the limiter line was newer than the rest.
+The Undercroft was a maze of old stone rooms under the school. It smelled of damp and oil. The lamps hung low on iron hooks, and every few steps a passage turned, so a student could not see far ahead.
 
-"Construct five," Okoru said. "Lysette Hollen. Alone in the circle. Three minutes. Everyone else stays on the marks."
+Okoru had set the drill up himself. Five students stood at the south gate with their practice weapons. Eden was one of them. Felix Ashgrove stood beside him, with a practice rifle slung across his back and a cup of water in one hand.
 
-Felix looked at the sheet over Eden's shoulder. "Why does a drill need a dead master's signature?"
+"The drill is simple," Okoru said. He stood on a stone step above them, with his one hand resting on his pinned sleeve. "Four passages meet in a round room. One construct stands in the room. You find the centre, you hit the construct until its light goes out. Three minutes. Nobody dies."
 
-"It does not." Eden folded the sheet once. "Somebody copied it."
+"What if it does not go out?" Felix asked.
 
-"Who?"
+"Then you are very unlucky, and you run." Okoru looked down at him. "Mr Ashgrove, you may take your water to the wall."
 
-"Someone with the store key."
+Felix took his water to the wall.
 
-Felix put his bow case on the ground and sat on it. "You have known since breakfast."
+Felix leaned close. "Eaten today?"
 
-"I knew when the sheet came out."
+"Not yet," said Eden.
 
-Lysette came past with her two guns in the flat case. "What are you two talking about?"
+"Then you will be very hungry after this." Felix drank from his cup. "I have bread in my bag. It is for the walk home. You may have half."
 
-"Nothing."
+"Thank you."
 
-"You moved your mouth." She slotted the case onto her belt. "That is the second time this week. Say it or stop doing it."
+"Do not thank me. Thank the bread," said Felix. He looked at the dark passage and his voice went quieter. "I do not like the sound it makes."
 
-Eden gave her the sheet. She read the limiter line and held the paper still for two seconds. "The ink is new."
+Eden listened. The grinding went on, slow and patient, like a wheel turning somewhere deep in stone.
 
-"Yes."
+Eden looked at the south passage. It was dark and narrow, and the stones were wet. Somewhere ahead, past the turns, a low grinding sound was coming. It was the sound of something heavy turning on a slow hinge.
 
-"Then I will fight it as it is written, and not as it is labelled." She walked into the circle, and her boots made four beats on the stone. "Three minutes is a long time."
+Lysette was the first to go in. She had asked for that. She had said she did not need a group to walk her to the middle of a room.
 
-"For you?" Felix asked.
+She went north, alone, and the dark closed behind her.
 
-"For anyone." She did not turn round. "For me it is exactly enough."
+* * *
 
-A stone circle lay at the crossing of four passages. A false wall of fresh oiled stone sat above the north passage, and the north wall was three steps behind where Lysette would stand. Rowan and Clara waited west across the maze, and Felix stood at the south gate with his bow in a cloth case. Eden stood beside him with the black lance case on his back.
+The drill began with a bell.
 
-Lysette took her two guns from the flat case and set her black book on the wall. "Three minutes," she said.
+Eden heard it from the south gate. It was a low bell, and it rang three times. Then he heard the sound of boots on stone, fast and sure. It was Lysette, moving through the maze.
 
-"Three," Okoru said, and hit the starting bell.
+He could not see her. He could only hear. The sound of her boots came into the round room, and then the sound of the two short guns, one shot, then another. Flat and hard. The lamp hanging over the crossing shook on its hook.
 
-The construct came out of the east passage. It was man-shaped grey stone with brass joints, a glass core in the chest, and a wooden practice blade in one hand. Its label said thirty per cent, but it moved at twice that speed, and Eden saw it in the first step because he had watched two of these drills from the roof.
+Okoru stood on his step and watched a small mirror on a pole. It showed the round room, from above. Eden could see the reflection from the gate.
 
-Lysette did not back away. She stepped into the circle and fired one slug at the elbow joint, and the brass bent, and the arm hung loose. The construct kept the blade in the hanging arm and swung from the shoulder. Lysette ducked and put the second gun into the other elbow, and the second arm came away at the joint. The core plate did not move.
+In the mirror, Lysette stood in the middle of the room. She was alone. The construct was in front of her.
 
-"Two arms," Felix said under his breath.
+It was a tall drill figure made of iron and leather. It had four arms. Two of them were hanging loose and broken. Lysette had made them that way. She had fired into the joints, twice, and each shot had made a neat black hole.
 
-"She has broken both arms," Eden said.
+The construct staggered. It swung a long blade at her with its one good arm.
 
-"That is what I said." Felix put one hand on his bow case. "Why is it still moving?"
+Lysette stepped back and fired. The slug hit the chest plate. It made a dull sound and left a dent.
 
-"The core is in the chest."
+Then the construct stopped moving.
 
-"Then hit the chest."
+Eden frowned. He did not know why he frowned. The construct was simply standing still, with its blade up, in the middle of the room.
 
-"She did." Eden watched the slug fall from the doubled plate. "The plate is wrong."
+"Three minutes," said Okoru quietly, to no one. He did not look away from the mirror.
 
-Lysette heard him. "I saw it." She fired the last slug and it flattened on the brass. "It is plated twice. There is no drill plate here."
+* * *
 
-Okoru called from the gate. "Two minutes."
+The construct moved again.
 
-"I need three," Lysette said.
+It moved very fast. One moment it was still, and the next moment it was across the room, and its blade came down on Lysette's guard. She got her gun up. The blade hit the barrel and bent it, and the gun went off into the wall.
 
-"You have three by the sheet."
+Lysette stumbled back. Her heel hit the stone wall of the room.
 
-"Then the sheet is wrong too."
+She was boxed in. There was the wall behind her, and the construct in front, and the blade across her chest.
 
-The construct still had its blade, and it came on with the hanging arm, and Lysette had nowhere to go because the false wall had begun to slide across the north passage. She put one gun against the core plate and fired, and the slug flattened on the doubled brass. The chest plate held. She went under the blade and caught the wrist with her empty hand, and the construct pushed her toward the north wall, and the oiled wall sealed behind her, and she was boxed in with a stone arm coming down. Her book lay outside the circle on the wall.
+Eden saw it in the mirror. He saw her face. It did not show fear. It showed a sharp, cold calculation, the look of someone who was doing a sum and getting the wrong answer.
 
-Eden checked the light. The wall behind the construct held a hard square of shadow from a lamp in the west passage, and the shadow was big enough for one person, and it had a clean line where the light stopped. That was all he needed. A black opening needed that line, and the lamp gave it to him.
+The wall at the back of the room was not the wall it had been. Above the north passage, a false stone had slid down with a low grinding sound. It was oiled, very smooth. It sealed the north passage like a lid.
 
-He ran eight steps and drew **[Exa]** from the case. The black lance was cold in his glove, and he tapped the iron ring once as he thrust. The lance opened sideways into a tall flat shield with the raised ring on the front, and the point stood above the top edge. The construct's blade came down onto the ring while the shield was still opening.
+Eden had seen the oil on the hinge at the start. He had noted it. He had not known what it was for.
 
-**[Latch]** caught the blade on the ring. Eden steered it down and shut a black opening in the wall's square shadow on the steel, and the blade went into the dark with the arm behind it. The construct lurched. Eden put the shield edge into the open shoulder joint and drove it up, and the joint cracked, and the core went dead. The body fell on the stone and lay still.
+"Okoru," said Felix, from the wall. His voice was thin and high. "The north side is shut."
 
-The false wall stopped moving. Okoru rang the bell at three.
+"I see it," said Okoru.
 
-Lysette stood against the wall with her two guns down and her hands shaking. A grey line showed where the brass plate had struck her coat. "I didn't need that," she said.
+"She cannot get out."
+
+"Nobody gets out until three minutes," said Okoru. "That is the rule."
+
+Eden was already moving.
+
+* * *
+
+He ran for the west passage. It was long and twisty. He could not see the room from there, and he could not see Lysette. He could only hear her now.
+
+Her guns were firing again. The construct's blade rang on the stone. There was a long scrape, and then another sharp shot.
+
+Eden reached the crossing. He turned left, then right, the way the maze wanted him to go. Rowan and Clara were coming from the west side. He saw them through a gap in the wall. Rowan had his riot shield up. Clara had her hands up, glowing faintly green.
+
+"Wren!" Rowan shouted. "We cannot get through!"
+
+"Go round," said Eden.
+
+"Round where?"
+
+"Round the oil."
+
+Rowan did not understand. Clara did. She looked at Eden for a moment, and then she nodded, and she pulled Rowan back toward the other passage.
+
+Eden kept going.
+
+At the last corner he stopped. The round room was ahead, through an arch of old stone. He could see the north wall, sealed. He could see the construct. He could see Lysette's shoulder, pressed hard against the wall, and her guns held low at her hips.
+
+He could see the blade.
+
+It was coming down.
+
+Eden called the tall black shield, **[Exa]**, up out of his shadow. He did not tap it open yet. He stepped through the arch, into the room.
+
+* * *
+
+"Lysette," he said.
+
+She turned her head. Her face was pale, and there was a line of sweat on her forehead, but her eyes were clear.
+
+"I am not in need of you," she said.
 
 "I know."
 
-"That is all you say?"
+The blade came down across the room.
 
-"You were holding it."
+Eden tapped the ring on the shield with his thumb.
 
-"I had two arms broken and a wall behind me." She looked at the construct, then at the shield in Eden's hand. "I was not holding it."
+The shield opened. It rose out of the shadow in one clean movement, tall and flat and black, and it swung up into the path of the blade. The iron ring on its face caught the edge of the blade and held it.
 
-One tap on the ring shut the tall shield into a black lance, and Eden slid the lance into the case on his back. "The core was plated twice."
+The sound was a deep ring, like a bell struck with a hammer. The move had a name now, the one Eden gave it in his own head: **[Latch]**. For this one moment it was only a catch.
 
-"I saw the plate." She picked up her book from the wall and opened it, and the page stayed still because she held it with both hands. "I had no slug left."
+The construct's arm jerked. It pulled hard. Eden felt the force of it go up his arm and into his shoulder, and he held. He did not step back. He did not step forward either. He stood still and let the ring do its work.
 
-Felix came up from the south gate. He looked at the construct and counted the broken arms. "Two," he said. "You did two."
+In the same moment he made a small gap in the shadow, behind the shield face, where no one could see it. It was the size of a hand, right at the joint where the blade met the iron arm. It was only a place where the blade could go and not come back.
 
-"She did two," Eden said. "I took the third."
+The blade slid into the gap, behind the shield.
 
-Felix looked at Eden's hands. "You moved before the bell."
+It did not come out again. The construct's arm locked, with the blade held somewhere inside it, and the whole arm shook and stopped.
 
-"The bell was late."
+"Now," Eden said.
 
-"It was not late." Felix turned to Lysette. "He moved before the bell."
+Lysette did not need to be told twice.
 
-Lysette shut her book. "I know."
+She fired both guns at once. Two slugs, two loud shots, into the open shoulder joint, right where the iron had split under the blade. The joint cracked. A grey cloud came out of the gap.
 
-Okoru came into the circle with his stick in his hand, and he knelt by the construct and opened the broken core plate with one finger. Grey dust lay inside, packed tight around a small brass spring. He did not say anything for three breaths, and the stone dust on the floor stuck to his glove.
+Eden lifted the shield edge. He brought it down across the cracked shoulder, hard and flat. The iron edge met the joint and broke it open the rest of the way.
 
-"Who signed the requisition?" Lysette asked.
+Something inside the construct made a low sound, like a long breath going out.
 
-"A master who died last year," Okoru said. He stood and wiped his glove on his coat, but the grey dust did not come off. "This was not a drill."
+The light in the round room flickered and went out.
 
-Rowan and Clara came round the false wall. Clara saw the cut on Lysette's coat and put her staff down, and a green line ran along the stone where her hand touched it. "Sit," she said.
+The construct folded onto the stone, all four arms loose, and lay still.
 
-"I am standing."
+* * *
 
-"You are bleeding."
+Rowan came through the west arch at a run. His shield was held across his body, and his face was red and bright with worry.
 
-"It is a coat."
+"Lysette!" he shouted. "Are you cut?"
 
-Clara looked at Eden. "Is it a coat?"
+"No," said Lysette.
 
-Eden looked at the red line on the sleeve. He had seen it two minutes ago, and he had not moved then, and Lysette was standing now, which meant it was not a serious cut. "It is a coat," he said.
+"Are you sure? You look cut."
 
-Lysette made a sound in her nose. "Both of you."
+"I am not cut, Rowan. I am tired."
 
-Okoru lifted the construct's core out with two fingers and put it in a paper bag, and he folded the bag shut. "Form 13-B," he said. "Not a Veil. Not a drill. Write it as a strange machine and say the core was packed with grey dust."
+Clara came in behind him. She did not run. She walked straight to Lysette and looked at her shoulder, and at her hands, and then at the grey dust on the floor.
 
-Felix's hand went to his bow case. "Who would pack a drill with that?"
+"You are shaking," Clara said softly.
 
-"Someone who had access to the stores," Eden said. "And a dead man's signature."
+"I know I am shaking."
 
-Felix knelt by the paper bag. "Is it dangerous?"
+"It is all right to shake."
 
-"Grey dust is dangerous if you breathe it." Okoru held the bag shut. "Nobody breathes it. Nobody opens this until the Justiciar Seal sends someone."
+"It is not all right," said Lysette. But she let Clara take one of her hands in both of hers, and she did not pull away.
 
-Lysette wrote that down too. "Will they send someone tonight?"
+Rowan stood in the middle of the room, looking from one to the other. He did not say anything clever. He only put his baton down on the stone and sat beside his shield, heavily, with his big hands on his knees.
 
-"They will send a form." Okoru put the bag under his arm. "Then a clerk. Then, in a month, a person."
+"I thought you were in trouble," he said. "I did not know what to do."
 
-"That is not a fast answer."
+"You came," said Lysette, quietly.
 
-"It is the honest one." Okoru looked at the false wall, which had stopped halfway across the north passage. "The wall was oiled yesterday. Somebody planned for her to be boxed in."
+"Of course I came." Rowan looked up. He smiled at her, a little lost. "That is what friends do, Lysette. They come."
 
-Lysette looked at the wall, and then at her two guns, and she shut the book. "I noticed the oil."
+Lysette did not answer him. She looked at the broken construct instead. But her hand stayed in Clara's, and her face softened, just for a moment.
 
-"I know you did."
+* * *
 
-Felix stood up from the bow case. "You both knew before she went in."
+For a while nobody spoke.
 
-"She went in anyway," Eden said. "That is why she is standing."
+Lysette stood with her back to the wall. Her guns were still in her hands. She was breathing hard, and her chest moved up and down in short, sharp pulls. She did not look at the construct. She looked at Eden.
 
-Felix looked at the construct on the floor. "If the wall had closed one step sooner?"
-
-"It did not."
-
-"That is not an answer."
-
-"No." Eden took the sheet from Lysette's hand and folded it along the limiter line. "The core was packed. The wall was oiled. The signature was copied. Three things, not one." He gave the sheet back. "Write all three."
-
-Lysette wrote them while she held the paper against the wall, and her handwriting went small at the end, and she crossed out one word and wrote it again. "You counted three things."
+"You shut your shield on its blade," she said.
 
 "Yes."
 
-"You counted before you moved."
+"And the blade stopped, and I do not know why."
 
-"The light was there before I moved." Eden looked at the lamp in the west passage. It was still swinging a little, and its square of shadow still lay on the wall. "I used what was there."
+"The ring stopped it."
 
-"That is the first true thing you have said to me." She put the book under her arm and walked toward the north passage, and she did not turn back when Felix asked her if she wanted the bag carried.
+"I did not need that," said Lysette.
 
-Okoru carried the bag himself. He walked past Eden and stopped once. "Next time, check your partner before the shadow."
+Her hands were shaking. Eden could see them. The guns rattled very slightly against her hips, and she tried to hold them still.
 
-"There was no next time."
+"I know," said Eden.
 
-"There is always a next time." Okoru went through the passage, and the claw marks on his iron arm caught the light once, and the sound of his stick died away at the turn.
+She let out a long breath. Then she looked at the broken construct and her face went tight again, the way it did when a sum was wrong.
 
-Lysette wrote it in her book while her hands were still shaking, and she wrote the word grey twice because the first one came out wrong. Then she tore the page out and gave it to Okoru, and she kept her eyes on the wall while he took the empty bag.
+"Why is there grey dust in its core?" she said.
 
-Rowan came round the wall with his practice spear low and his forehead wet, and he looked at the fallen construct and counted its broken arms before he spoke. "I would have gone in from the west," he said. "The west passage was open."
+Eden went to look.
 
-"It was open because the false wall was moving east," Eden said. "By the time you got there it would have closed."
+The construct's chest plate had split open at the seam. Inside, where the core should have been, there was a thick plate of dark metal. The plate had been doubled, with a second sheet riveted over the first. Between the two sheets, packed tight, there was grey dust.
 
-Rowan took that in and nodded once, and Clara touched his arm with two fingers, which was how she told him to stop talking. The passage smelled of hot stone and oil. Eden counted nine steps to the south gate and put the lance case back on his back. The grey dust in the bag was very still, and he had seen grey dust move once in a room with four dead voices, and this grey dust did not move at all.
+It was not iron grey dust. It was not sand. It was a fine, soft grey powder, and it moved very slightly when the lamp light touched it, the way a living thing moves in its sleep.
 
-"Wren," Okoru said from the gate. "Why did you check the shadow before you checked her?"
+Okoru came through the north arch. He had a lamp in his hand and his one good eye narrowed. He looked at the construct for a long time. He did not touch it.
 
-Eden buckled the case. "The shadow was the way in."
+"Three minutes," he said at last. His voice was very quiet. "You did it in two and a half."
 
-"That is not what I asked."
+"We did it," said Eden.
 
-"There was no other way." Eden walked past him toward the gate, and the three claw marks on the instructor's iron forearm caught the lamp light, and Okoru let him go without asking a third time.
+"No." Okoru looked at the grey dust in the core, and then at Eden's shield, and then at the place where the blade had gone into the joint. "You did not do it by feel. The feel was wrong. You did it by the grey dust. Somebody put that grey dust in here on purpose."
+
+He turned and looked at the north wall, at the oiled stone lid that had slid down to seal the passage.
+
+"And somebody wanted that wall to close," said Okoru. "When you were inside."

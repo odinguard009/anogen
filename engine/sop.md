@@ -10,7 +10,7 @@ CHAIN MODE (owner order 2026-11-29): while HOLD is false and a batch is running,
 Standing approval 2026-11-29: all locked settings and guards apply AUTOMATICALLY with no further per-action order. At each arc end, run the critic, `arc-complete`, `build_epub.py --arc K` (CUMULATIVE: chapters 1 through that arc's end) and `release_epub.py K` to publish the EPUB as a downloadable GitHub Release asset with tag `arc-K` (arc 1 = chapters 1-50, arc 2 = chapters 1-100), without waiting for a release order. Verify the release URL and record it in `ops/run-log.md`. Do NOT lower or bypass the hard limits (2000-word floor, arc-complete EPUB gate, critic per 10) unless the owner gives an explicit new numeric order. Continue batches without dialog; if capacity ends, commit and push, and resume with "lanjutkan".
 
 ## 0b. HOLD (owner order 2026-11-26)
-If `engine_state.py next` reports `hold: true` (or ops/blocked.md starts with a HOLD section), do not write, rewrite, critique or plan chapters, and do not add a range to ops/rewrite-queue.md. This also stops the "never end with a question" rule: report the hold in 3 lines and end the turn. Only the owner clears it.
+If `engine_state.py next` reports `hold: true` (or ops/blocked.md starts with a HOLD section), do not write, rewrite, critique or plan chapters, and do not add a range to ops/decisions.md (rewrite orders). This also stops the "never end with a question" rule: report the hold in 3 lines and end the turn. Only the owner clears it.
 
 ## 1. Golden rules
 1. Do not ask the owner anything unless a case in section 4 (STOP list) applies. For every other doubt: pick the default in section 3, log it in ops/decisions.md (one line: date, doubt, choice), continue.
@@ -20,7 +20,7 @@ If `engine_state.py next` reports `hold: true` (or ops/blocked.md starts with a 
 
 ## 2. Standard loop (every command)
 1. `engine_state.py batch-resume` (or batch-start for a new batch), `lock.py status`, `precheck.py`, `engine_state.py next`.
-2. Run the Production flow in CLAUDE.md: dev editor if needed -> writer(5) -> writer(5) -> verify_batch -> critic over those 10 (+ audit) -> save -> next batch. Repeat while `continue` is true.
+2. Run the Production flow in AGENTS.md: dev editor if needed -> writer(5) -> writer(5) -> verify_batch -> critic over those 10 (+ audit) -> save -> next batch. Repeat while `continue` is true.
 3. After each agent: release its lock, verify with `git status -sb`, `git log`, `check_chapter.py` on its chapters. Fix mechanical failures by giving the same agent range a retry once; if it still fails, log it in ops/blocked.md and move on.
 4. After each batch: publish/update the reading page (section 5). Commit and push everything (`tools/save.py`).
 5. Stop only when `continue` is false, a quota/limit is hit, or a STOP-list case happens. Then report.
@@ -32,7 +32,7 @@ If `engine_state.py next` reports `hold: true` (or ops/blocked.md starts with a 
 - Owner idea ("ide: ..."): `inbox.py add`, one-line confirmation, it is developed at the next planning.
 - Agent report says "short chapter", "quiet ending", "debt dropped from cap": log in ops/decisions.md; the next critic/audit handles it. No question to the owner.
 - The critic runs once per 10 chapters (owner order 2026-11-25); never skip it silently. If quota is short, run the critic first and the writer later.
-- Readability targets (checker values): average sentence 8-13 words, dialogue 25-35% in normal chapters, words 2000-2500.
+- Readability targets (guides only, never padded): average sentence about 8-13 words with some very short ones, dialogue about 20-40%, words 2000-2500. Hard checks are syntax errors (see story/style/style-pack.md section 8).
 - Quota hit or agent died: `batch-stop --reason`, commit what exists, report; resume later with "lanjutkan".
 
 ## 4. STOP list (the only reasons to ask the owner)
@@ -52,6 +52,6 @@ If `engine_state.py next` reports `hold: true` (or ops/blocked.md starts with a 
 
 ## 7. Session hygiene
 - NO per-session batch limit (owner order 2026-11-25, replaces the earlier two-batch rule). Run to completion with no dialog; report once at the end. If quota hits or the chat grows too long, commit, push, `batch-stop`, and report.
-- Token discipline in CLAUDE.md applies. If the conversation grows long, finish the current chapter, commit, push, and tell the owner to say "lanjutkan" in a fresh chat (state lives in ops/engine.json).
+- Token discipline in AGENTS.md applies. If the conversation grows long, finish the current chapter, commit, push, and tell the owner to say "lanjutkan" in a fresh chat (state lives in ops/engine.json).
 - SAVING TOKENS (owner order 2026-11-25): (a) never re-read a file already read in this session unless it changed; (b) the writer reads story/bible/writer-digest.md instead of long bible files (keep it in sync with power-system.md); (c) run `tools/archive.py` at every audit; (d) when the conversation grows long, finish the current chapter, commit, push, and tell the owner to say "lanjutkan" in a new chat (state lives in ops/engine.json); (e) mechanical jobs (rename, format, bookkeeping) are done with tools/ scripts, not by rewriting text.
 - Keep ops/decisions.md and ops/blocked.md short; the managing editor trims them at each audit.

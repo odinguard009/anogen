@@ -1,13 +1,209 @@
-# Chapter 42: Thirteen Present
+# Chapter 42: Present
 
-The roll call began at six in the morning with the sergeant. standing at the cook fire and a clipboard in his hand, and. he called the names of the five groups on the stretch and. the names of the stores and the cooks and the two clerks,. and every name answered except Eden's, and before the sergeant could write. a mark Gorrath answered from a tent on the left with a. tired voice that said present, and then another voice from a tent. on the right said present, and then eleven more voices from eleven. places around the camp said present in tones that were different enough. to sound like thirteen different boys who had all just woken up,. and the sergeant wrote present against Eden's name and moved on because. a sergeant with a clipboard had no time to argue with thirteen. witnesses, and Lysette stood at the back of the roll with her. book open and her pen in her hand and her red band. straight, and she had heard the thirteen voices and had written the. number thirteen in the margin and had not yet decided what to. do with it.
+At dawn on Friday, the roll call went wrong in a loud way.
 
-Gorrath was not in any of the thirteen tents, and his real. voice came from a shadow under the coal store where Eden had. left him with a short order, and the big man had been. practising the trick since the dye works and had got better at. it in a way that was hard to explain and easy to. hear, because each voice had its own tiredness and one of them. had a cough at the end that Gorrath had added without being. asked, and he told Eden afterwards in a low voice that the. cough was for the boy in the third tent who coughed every. morning and that a roll call without that cough would be a. roll call somebody noticed, and Eden said that was clever, and Gorrath. said it was not clever, it was careful, and he said careful. was the only thing he had that did not need a blade,. and then he went back into the shadow because a knight with. a tower shield was a thing that did not belong in a. camp at dawn, and the thirteen voices went quiet one by one. and the camp went on with its boots and its bread and. nothing more was said about it, which was the whole point of. the trick and the reason Gorrath was good at it.
+The officer stood in the middle of the yard with his list in one hand and a cup of tea in the other. He was a round, cheerful man, who had been on the Wall for thirty years and had never once been late for a parade. He read the names out in order, in a voice like a bell.
 
-Lysette waited until the sergeant had gone to the wall and then. walked the row of thirteen tents with her book in her hand,. and she asked a boy in the third tent whether he had. answered present that morning and he said yes, and she asked him. what word he had said before the name and he said there. had not been a word before the name, and she wrote a. line and shut the book and walked on, and in the seventh. tent she asked the same question and got the same answer, and. in the eleventh tent she found a conscript who had been asleep. through the whole roll and had not said anything at all, and. she stood over him for four seconds and wrote a second line. and underlined it once, and then she stopped walking because the camp. had been awake for an hour and a half and she had. been awake since the fourth bell and the cold had gone through. her coat into her knees, and she was too tired to catch. a trick that had already been told to her in writing, and. she went back to the hut with the two lines in her. book and no third line, which was the first time that term. she had left a gap in a record and not filled it. before the bell, and she sat on her bed with her boots. still on and shut her eyes for six breaths, and she did. not write anything about the cough in the third tent, which was. the one bit of the trick that would have undone it, and. the gap stayed in the book where a clerk would have put. a question mark if a clerk had ever read it, which he. would not, because the book went under her arm and not into. a pile and only she turned its pages.
+"Felix."
 
-Seraphine had built a snow fort behind the ration shed with a. wall up to her waist and a second wall up to her. knee and a barrel lid for a door, and she declared war. on the cook's dog at eight and drafted Felix as the enemy. because he was the only person in camp who would not laugh. at a declaration of war, and he said he had been drafted. into somebody else's joke four times that week and this one was. the fifth, and she said five was her lucky number and he. said four had been her lucky number on Monday, and she said. that was before she knew him, and he wrote joke one hundred. and one on a card and held it where she could see. it, and she said it was not good enough, and he coughed. once because the cold had gone into his throat during the night. watch, and she said that was joke one hundred and one and. much better, and he wrote the number on the card and crossed. out the first one, and the cook's dog went around the fort. twice and sat down on the snow wall and did not bark,. which Seraphine said was a surrender and Felix said was a dog. sitting on snow, and the argument went on until Rowan came past. with his shield and asked which side he was on, and both. of them told him to go away, and he went away and. told Clara about it, and Clara said he had been lucky to. be sent away twice in one morning, and he asked why, and. she said because both of them had been about to make him. do something cold, and he said he liked the cold, and she. said that was not the point, and he stood beside her for. four breaths and decided not to ask what the point was, which. was new.
+"Present," said Felix, from the front row, and yawned.
 
-The two of them sat under a blanket on the step of. the hut at midday because the cook fire had gone low and. the wind had come off the north, and Rowan had his arm. along the back of the step and his legs stretched out and. his boots near the heat, and Clara sat close enough that her. shoulder touched his coat and did not move away, and the other. students went past and looked and said nothing because a boy who. went red when a girl sat beside him was a boy who. did not need help from anyone, and Rowan looked at each of. them and said nothing back because he did not understand why they. were staring and he had learned by then that asking was worse. than not asking, and Felix wrote joke one hundred and two on. a card and gave it to Lysette, who read it and said. it was not a joke and gave it back, and he said. that was also a joke and she said it was not and. wrote one line in her book about a boy who had finally. learned to stop asking questions, and she underlined the word finally twice. and shut the book, and Rowan went red again because he had. heard her say it and did not know what it meant, and. Clara put two fingers on his arm and left them there and. looked at the fire, and he stopped talking and the step held. them both with the blanket up to their shoulders and the wind. going past behind them, and Eden watched all of it from the. coal store where Gorrath's shadow had been and then went back to. his chair before anyone could ask him what he had been doing. there, and the chair was warm from his own coat and the. snow fort held and the dog sat on the wall and the. roll call book in Lysette's pocket had a gap in it that. nobody filled all day.
+"Rowan."
 
-At dusk she found him by the ration shed with the lantern. light behind her and her book under her arm, and she said,. "Where do you actually go at night?" and he said, "The roof,". and she stood with her pen in her hand and her face. turned toward the dark above the huts, and there was no roof. above the huts, and the snow from Seraphine's fort came off the. shed wall in a small slide and stopped at her boot, and. she looked down at it and then back at him, and he. did not correct the answer because a correction would have been a. second fact and a second fact would have needed a third, and. she wrote the word roof in her book and underlined it once,. and the line stayed there with nothing under it and nothing above. it, and the camp went on with its evening noise around them. and the thirteen voices were gone and only one boy had answered. present that morning and everyone had believed it, which was the whole. trick and the whole problem and the thing she had written in. the margin and could not yet use. "Thirteen," she said to herself at the end of the roll, and. the number stayed in her head while she checked the tents, and. it stayed after she had stopped checking, and it was the number. Gorrath had used at the dye works when the cell had surrendered. to an army that was not there, and she had written that. one down too and underlined it and still had not used it,. and a number that appeared twice in two different places was a. number that had begun to mean something whether or not she knew. what it meant, and she put both lines in the same column. in her book and wrote a question mark in the margin, which. was the first question mark she had made all term and the. only one she did not cross out before the bell, and the. gap between the two lines sat there with its question mark like. a small door she had drawn on the page without opening it,. and she had learned from the king's secretary that a fact filed. next to another fact often said more than either said alone, which. was why the palace kept its papers in piles and not in. one long row, and she kept her two lines in one column. because a column was a pile with a edge and no lid,. and nothing could get out of it that she had not put. there herself, and the dog came past with snow on its back. and sat down beside her boot, and she said nothing to the. dog because a dog did not answer to a form and that. was one less thing to write down, and the snow on the. shed wall went on sliding in small pieces until the fort had. a new wall where the old one had been and Seraphine came. out to look at it with her hands on her hips and. said the war had moved overnight and Felix said that was what. happened to wars, and she said it was what happened to snow,. and he said that was also true, and she gave him joke. one hundred and three for saying it and he took it because. she had given it to him and not because it was good,. and the two of them went back to the fire with the. dog between them and the card in his pocket and the fort. behind them, and the camp held its ordinary noise until the bell. rang and the Wall took the light away from the huts one. row at a time.
+"Present!" Rowan's voice cracked halfway through, and Clara, beside him, pinched his arm.
+
+"Clara."
+
+"Present."
+
+"Lysette."
+
+"Present," said Lysette, who was standing at the officer's elbow with her own list, and did not look up.
+
+"Eden Wren."
+
+There was a short silence.
+
+Eden was not in the yard. He had come off the watch an hour before dawn, and he had gone straight to the bench under the cook's window, and he had lain down there under his coat. Everybody knew that. The cook had seen him. Felix had seen him. The officer had seen him too, and he looked round the yard now with a faint frown, as though he were trying to remember where he had left his tea.
+
+"Wren?" said the officer again.
+
+"Present," said a voice.
+
+It came from behind him. It came from the row of tents at the back of the yard, where the cadets slept in their rough canvas huts. It was a low, flat voice, a bit hoarse, and it was perfectly calm.
+
+"Present," said another voice, from the second tent. It was higher, and sounded younger. It was almost a boy's voice.
+
+"Present," said a third, from the far corner. It was deep and slow, like an old man talking in his sleep.
+
+"Present," said the fourth. And the fifth, and the sixth, and the rest, one after another, from every tent in the row, until the air over the yard was full of Eden Wren answering for himself in thirteen different voices.
+
+Nobody moved.
+
+Then the officer put his tea down carefully on the nearest step, and turned slowly to look at the tents.
+
+"Well," he said, in a small, uncertain voice. "That is a lot of Wrens."
+
+Okoru came down the tower steps at that moment, with his one arm folded and his face like stone. He looked at the tents. He looked at the thirteen voices, which had gone suddenly silent. Then he looked at the officer's tea, cooling on the step.
+
+"Officer," he said. "Drink your tea. The Wren boy is asleep. Let him stay asleep."
+
+"But there are thirteen of him, sir."
+
+"Yes," said Okoru. "Count them again tomorrow."
+
+* * *
+
+Eden was not in any tent. He was not in the yard. He was on the bench under the cook's window, fast asleep, with his coat pulled over his face.
+
+Inside his head, something laughed. It was a deep, lazy, pleased sort of laugh, and it did not seem to be in any hurry to stop.
+
+*Gorrath*, thought Eden, faintly, from the bottom of a long dream. *Do not do that.*
+
+The laugh went on.
+
+* * *
+
+Lysette did not believe in voices from tents. She believed in lists.
+
+First she stopped at the cook's window. "Has Wren eaten?" she asked.
+
+"He is on the bench, dreaming about bread," said the cook. "He has eaten three slices in his sleep. I heard him chewing."
+
+Lysette wrote that down too. Then she went on, with her list under her arm, toward the tents.
+
+She went to the first hut with a lamp in one hand and her pencil in the other. She pushed back the flap and looked in. There were six cots, all made. One cadet slept in each of them with his mouth open. None of them was Eden.
+
+"Present," said the voice in the cot nearest the door, without opening its eyes.
+
+Lysette wrote something down.
+
+She went to the second hut. Then the third. She counted the cots in each one, and the boots under each one, and the coats hung on each peg. In the fourth hut, she found a single grey coat folded neatly over the foot of an empty bunk, and she stood over it for a moment with the lamp held high.
+
+It was Eden's coat. She knew it at once.
+
+She bent down and picked up the cloth, and under it there was a pillow, stuffed with straw and tied with string, and a small wooden spoon, and a sheet of paper on which somebody had drawn, in neat black ink, a tiny picture of a bell.
+
+Lysette looked at the bell for a while.
+
+Then she looked at the voices, which were still answering from the tents, one at a time now, as if they were taking turns. *Present. Present. Present.* They all had the same little breath between the words. They all paused in the same place, a half-beat before the last syllable, the way a person does when they are trying not to laugh.
+
+Lysette straightened up.
+
+"Thirteen," she said, quite quietly, to the empty hut. "Thirteen people who all breathe the same."
+
+Then she sighed, and pushed the coat back onto the bunk, and wrote in her list, in small neat letters: *Wren. Present. (??)*
+
+After a moment's thought, she crossed out the question marks, and added, *too tired to chase*.
+
+* * *
+
+Seraphine had built a fort out of frozen bread.
+
+She had been building it since breakfast. It stood at the corner of the yard, where the snow from the night had drifted up against the wall in a long white bank. The bread was the grey, rock-hard loaves from the lottery, and she had stacked them into four neat towers, with a flag made from a red ribbon on top of each.
+
+"It is a fortress," she said to anyone who would listen. "It is the Fortress of Joy. Nobody may pass."
+
+"It is a sad fort," said Felix, who had come out to watch from the step, with his hands in his pockets. "It is made of bread. Nobody will ever be hungry enough to attack it."
+
+"That is because you have not seen what I will do with the bread." Seraphine turned to him with a wicked grin. "Felix. Joke one hundred and one."
+
+Felix groaned. "Not that one."
+
+"That one."
+
+"Fine." He cleared his throat, and folded his arms, and looked solemn. "Why did the bread go to the cold wall?"
+
+"Why?"
+
+"Because it heard the Husks were coming, and it wanted to be *toast* by the time they got there."
+
+Seraphine stared at him. Then she burst out laughing, so hard she had to sit down in the snow, and Felix, who had been trying hard to keep a straight face, went red. Then he started to laugh too. He laughed and coughed and laughed again. Then he choked on a crumb of his own bread, and had to be thumped on the back by Rowan, who was passing with a bucket.
+
+Behind them, the bench under the cook's window creaked. A coat slid off a sleeping face. A snowball flew out of the yard, low and fast, straight at the back of Felix's head.
+
+Eden caught it without opening his eyes. He turned it once in his fingers, pressed it flat, and put it in his coat pocket. Then he pulled the coat back over his face and went back to sleep.
+
+Seraphine stared at the bench with her mouth open.
+
+"That was not fair," she said. "He is supposed to be asleep."
+
+"He is asleep," said Felix, still wheezing. "That is why he is so good at it."
+
+"You see?" said Seraphine, wiping her eyes. "Joke one hundred and one. It is lethal."
+
+"It is a crime," gasped Felix, and wiped his face. "You should be arrested for it."
+
+Seraphine threw a last crumb at him from the snow. He caught it in his mouth, and that set him off again.
+
+* * *
+
+Rowan had a blanket.
+
+He had found it in the store hut, and it was thick and grey and smelled of old smoke, and he was proud of it. He had carried it out into the yard with both arms, and then he had seen Clara sitting by herself on the bench by the well, with her shoulders hunched and her hands tucked under her arms, and he had walked straight over.
+
+"You are cold," he said.
+
+"I am fine."
+
+"You are shivering. You look like a little bird." Rowan shook out the blanket with a snap. "Come here. Lysette says you must not sit in the frost."
+
+Clara laughed, a little helplessly. But she moved over on the bench, and Rowan sat down beside her, and pulled the blanket round both of them. It was big enough for two. Their shoulders touched, under the wool.
+
+Across the yard, several cadets stopped what they were doing and stared. Clara leaned close to Rowan's ear and whispered something. He turned red to the roots of his hair.
+
+"You are the first boy on this Wall who ever shared a blanket without being asked," Clara whispered, "and they are all jealous."
+
+Rowan looked up. He frowned. "Why are they looking at us?"
+
+"I do not know," said Clara, and she was smiling into the blanket, and she did not move away.
+
+The officer came over to look at the fort, carrying his tea. He studied the four towers of bread for a moment, and then he took one loaf from the top of the nearest tower, and tucked it under his arm.
+
+"For the Husks," he said solemnly. "I shall keep it in my office. It is the hardest thing on the Wall, and they will need something to think about."
+
+"It is the Fortress of Joy," said Seraphine, outraged.
+
+"Then it will be in good hands," said the officer, and walked away whistling.
+
+Rowan looked at Clara as if he had only just noticed her face. Then he looked away again. He pulled the blanket higher.
+
+"It is only a blanket," said Rowan, to the staring yard, in a loud, puzzled voice. "We are cold. People are allowed to be cold. Why is everyone looking at me as though I have grown a second head?"
+
+Felix, from the step, said nothing at all. But he laughed again, quietly, and then turned to look at the fort.
+
+* * *
+
+At dusk, Lysette found Eden on the south parapet.
+
+He was standing by the tall stone, with his hands on the cold rail and his face toward the dark fields. The lamps burned behind him, low and gold. He had his coat on, and her grey scarf round his neck. The lamps behind him flickered in the wind.
+
+She came up beside him and stood at the careful distance, with her list pressed to her chest.
+
+"You were not in the tent this morning," she said.
+
+"No."
+
+"Eleven of the thirteen voices came from Rowan's side of the yard, and I think Gorrath is proud of himself." She paused. "I did not ask about that. I will not ask about that."
+
+Eden said nothing.
+
+"But I want to know one thing," said Lysette. "And you will answer it. Not with a face. With words."
+
+"Yes."
+
+"Where do you actually go at night, Wren?"
+
+He looked out at the fields, and the black line of the road under the frost, and the place where the old hatch lay under the ground, forty-one steps from the fence.
+
+"The roof," said Eden.
+
+Lysette looked at him for a moment. Then she turned her head, very slowly, and looked up at the sky above the wall, where the first stars were coming out over the dark.
+
+"There is no roof on the Wall," she said quietly. "There is only stone and frost and the sky. You know that. I have counted every tower."
+
+Eden did not answer.
+
+Lysette looked back at him, and the lamplight caught the grey of her eyes, and she did not blink.
+
+"Then tell me where the roof is," she said. "Because I would very much like to see it."

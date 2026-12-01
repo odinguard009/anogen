@@ -1,20 +1,195 @@
-# Chapter 76: The Barge at Night
+# Chapter 76: Twelve Crates
 
-The barge had to be traced before it reached Solmarch because a cart. of stones under a parade banner was a thing a person could stop. at the wharf and not in a street full of people, and Eden. went down to the river at the sixth bell with Vesk in the. shadow of the crane and his hands in his coat and counted what. he could see. The barge was tied at the far wharf with a new rope over. the old mark on the stone, and the twelve crates sat under a. canvas that had been tied down at the corners in a hurry, and. the sixth crate sat half an inch higher than its neighbours, which was. where Felix's Trail had heard the space under it and where a person. could see the false bottom if they knew where to look. A lantern burned at the stern with a common yellow light, and a. docker in a grey coat stood on the deck with his sleeve pulled. down at the wrist and his face turned toward the street where a. man with a long case had been seen an hour before, and Eden. put the number twelve and the sixth crate and the inward badge in. a row in his head because a barge that left at night with. a false bottom was a barge that wanted somebody to count the crates. on deck and not the space under them.
+The weather turned hot in the last week of April.
 
-Vesk sniffed the air above the water from under the crane and said. the stones were sweating because the night had turned warm and a grey. seam sweated when the air was close, and he said a Veil had. walked the deck that afternoon and would be on the barge when it. left because a Veil who had worn a docker for nine years would. not be sent to carry crates and then left behind to ask questions,. and Eden asked how he knew the man on deck had a seam,. and Vesk said a man who pulled his sleeve down when the night. was warm was a man who had something under the sleeve and a. man who did it twice in four breaths was a man who had. been told not to show it, and he said the Hush paid in. promises and a Veil paid in a face that people liked, and both. of them sent a person who would be defended by the people who. had liked them, and Eden kept the two sentences because they put a. shape to the man on deck without giving him a name that a. clerk could write down, and a shape held better than a name when. the person who had it was still walking on his own legs.
+It came all at once, one morning, with no wind and no cloud. The sun came up over the river and was hot at once, and by ten o'clock the stones of the quay were warm to the touch. The tar on the wharf softened. The gulls sat on the bollards with their beaks open. The dockers stripped to their vests and worked slowly, with their sleeves rolled and their faces shining.
 
-Felix came along the wharf with his bow case on his back and. stopped at the old mark in the stone where the rope had been,. and he shut his eyes with one hand on the wharf edge and. said the false bottom under the sixth crate had a sound in it. now that it had not had in the morning, and Eden asked what. sound, and Felix said it was the sound of something rolling when the. barge moved, and he said a thing that rolled under a crate was. a thing that had been put there to be counted at the other. end and not to be seen on the water, and he wrote the. number six on his card with two lines under it because a thing. heard twice was a thing a person could act on and a thing. heard once was a thing a person could only write down, and he. put the card away because a person who said a thing twice on. a wharf where a docker with a sleeve pulled down was standing would. have been asked by the docker to say it a third time, and. neither of them wanted to say it in front of that man.
+Eden had not expected the heat. He had expected cold, rain, and the grey light of the river. He had brought his coat, and it was too heavy, and he took it off and folded it on the roof of the tram depot.
 
-Lysette came through the wharf gate with her book under her arm and. a form in her hand and said the Committee had been told that. a barge of school lamp stones was going upriver to the city for. the Founders' Day parade, and that the form had a box for the. destination and a box for the seal and no box for what the. stones would be used for when they got there, and Eden said a. box left out of a form was a question a clerk had decided. not to ask, and she wrote the hour and the word destination in. her book and underlined neither, and she said her mother's office had received. a request from the Compact for a Seal guard on the barge and. that the request had been granted with two names written in the box. for officers, and Eden asked whether those officers would be on the barge. when it left, and she said they would be on it at the. wharf and off it before the first lock, which was how a guard. got put on a paper without being put on a boat, and she. shut the book because a Committee officer who wrote down that a guard. had been removed from a barge before it left would be asked by. her mother who had told her to write it, and the answer was. a boy standing on a wharf with his hands in his coat.
+Under it, his shirt was damp at the back.
 
-The barge cast off at the ninth bell with no shout and no. one waving, and the docker on deck took the rope and coiled it. and went inside the small cabin at the stern, and the lantern at. the stern kept its yellow light on the water behind the boat, and. Eden stood at the end of the wharf with his hands in his. coat and watched the barge go out into the dark with twelve crates. on deck and a space under the sixth and a man with a. sleeve pulled down at the wrist going into a cabin where a Veil. would be able to speak in the voice of someone the dockers had. known for nine years, and he counted the strokes of the water against. the wharf after the barge had passed and got four before the sound. was gone, and he put the four in his head beside the twelve. and the six and the two names on the Seal form because a. number counted at the end of a thing was a number a person. could use when the thing came back, and this barge had come back. once already from the first trip to the city with the same canvas. tied in the same hurry and had gone out again with the same. false bottom, which was how a road got made that a person could. learn by watching it twice.
+The stones were different in the heat.
 
-Vesk went back under the crane with his grey coat gone into the. dark and said a barge that went upriver with a Veil on it. would come back with a new docker because a Veil that had been. seen by a wharf crew was a Veil that had to be replaced. or defended, and that the crew at the other end would defend it. because people defended the face they had liked for nine years, which was. the thing every Veil counted on and the thing that had made the. garrison yard and the lamp-house and the camp so hard to end, and. Eden said a face that was liked was a face a person could. not touch in front of other people, and Vesk said that was why. the shops sold light and the Compact sold banners, because a crowd that. liked a thing would look at the light and not at the hand. that held the knife, and he went away with his hands in his. pockets before Eden could ask him what he meant by the knife, which. was how a Pillar gave a warning that had two meanings and left. the student to decide which one would be needed, and Eden carried both. because he had been carrying both since the Wall and had stopped trying. to choose before the facts had arrived.
+He saw it first on the wharf, at the foot of the barge's gangplank, where a stack of old grey blocks had been waiting for a cart since the morning. They were ordinary stones. They had been cut from the river quarry and left to dry in the sun. But the sun was too strong now, and the stones were sweating.
 
-Okoru was at the wharf gate with his stick in his hand and. his one arm under his coat and he had watched the barge go. out without looking at it directly, and he said a thing carried in. a false bottom was a thing the person carrying it wanted counted at. the other end, and Eden said the count was twelve on deck and. one space under the sixth, and Okoru said a count with a space. in it was a count a clerk could not finish and that was. why the space was there, and he tapped the gate stone twice and. went up the street, which was how a master named the shape of. a thing and left the boy to find where the count would be. taken up again, and Eden stayed at the wharf with the water going. past and the last of the yellow lantern light gone round the bend,. and he put the shape of the space under the sixth crate in. his head beside the shape of the circle stamped in brass and the. shape of the seam in the dead man's arm, and he stopped there. because three shapes were enough for one night and a fourth would have. to come from the city where the barge was going, and the city. was three days upriver by barge and two by veinline train, which was. a difference a person could use if they knew which road the stones. would take.
+It was not water.
 
-At the school gate Felix was waiting with a card in his hand. and said he had written the word banner under the number six because. a porter at the wharf had told him the barge carried a rolled. flag in the cabin, and that the flag was for the Founders' Day. parade and would be hung from a bracket on the main street, and. Eden said a banner hung over a street made a shadow and a. shadow was an edge, and Felix said an edge was a thing a. person could use and a thing a person could be seen using, and. he put the card away with the square around the number six because. a card that said banner and shadow in the same place was a. card that would have to be burned before it reached a clerk, and. neither of them burned it because a thing kept was a thing a. person could still decide to spend, and they went in through the gate. with the river behind them and the number of days to the parade. counting down in a part of Eden's head that he had stopped trying. to empty, and the plain change in the night was small and he. kept it whole: a barge with twelve crates and a space under the. sixth had gone upriver with a Veil in its cabin and two Seal. names on a form that would not be on the boat, and a. rolled banner lay in the cabin with the stones, and nobody at the. wharf had thought to ask why a firm that sold light needed to. send a flag upriver with its crates, which was how a thing got. carried into a parade in plain sight of the people who would later. say they had seen nothing unusual.
+It was a fine grey film, thin as breath, that rose from the cracks in the stone and gathered in small beads along the edges. It ran down the sides of the blocks slowly, like syrup on a hot plate. When it reached the wood of the gangplank, it sank in, and the wood darkened, and the grain twisted in a faint, sick curl.
 
+A docker stepped on the gangplank with his boots.
 
-The wharf went quiet after the barge had rounded the bend and the crane stood with its chain hanging still above the wet boards, and a second docker came out of the shed with a broom and swept the old rope mark into the water because a mark on a wharf would be measured by somebody. Somebody would come looking for the barge.'s road, and he swept it away without being told to because a man who had worked a wharf for twenty years swept away what he did not want to explain. He did it without looking at the water., and the night went on with the river moving under the boards and the mud of a dozen barges that had gone up that road before it. Nobody had kept a count of them., and Eden went up the street with his hands in his coat and the number six still in his head where it had sat since the false bottom had first been heard under the crate on the earlier trip.
+He stopped. He looked down at the wood under his feet, and then at his own soles. There was grey on them, a thin smear, the colour of wet ash.
+
+"Oh, that is disgusting," he said, to nobody, and scraped his boots on the edge of the stone.
+
+Eden noted it.
+
+He noted the grey beads on the blocks, and the way they ran toward the barge's hull, and the way the hull's black paint had gone dull and mottled in patches the size of a hand.
+
+He noted that the sweat did not come from the cargo in the hold. It came from the stones on the wharf.
+
+It was the same as the lamp stones in the lower ring. Those had cracked in the cold. These were only sweating in the heat.
+
+* * *
+
+The docker's name was Pim. He was a broad-shouldered man with a sunburned neck and a thick brown moustache. He had worked on the quay for twenty years, and he did not like the barge.
+
+"It came up on the night tide," he said, sitting on an upturned crate in the shade of a warehouse wall. He had a tin mug of water in one hand. "Twelve crates in the hold, under a tarp. Labels blank. Nobody told us what was in them. We were told not to look."
+
+"Did you look?"
+
+Pim laughed, a short, unhappy sound.
+
+"I looked on Tuesday," he said. "When the foreman was at his dinner. I put my hand under the tarp, on the second crate from the bow. There was a sound inside it, like a bee in a jar. Then the wood went warm under my palm." He drank from his mug. "I took my hand away quick. My palm has been itching since."
+
+Eden looked at the palm.
+
+It was red across the centre, and faintly grey at the edges, the way a burn looks when it has started to heal.
+
+"Show me the crates," said Eden.
+
+"I cannot."
+
+"Why not?"
+
+Pim looked toward the barge. A man was standing on the bow, in a dark jacket, with a long brass rule under one arm. He was not a docker. He wore a clean collar and his hair was slicked flat with oil. He was looking at the quay, slowly, from one end to the other, the way a man looks at a field he has been told to plough.
+
+"Him," said Pim quietly. "He is a Veil, or he is wearing one. I smelled it on Monday, when he came off the Lanternhouse cart. Cold iron and wet ash, like the cellar in the old quay. The other dockers smell it too. They will not work near him."
+
+Eden looked at the man on the bow.
+
+The brass rule came down on the deck, once. The sound rang across the water, clear and sharp.
+
+The man on the bow did not turn his head. But his free hand moved, slightly, to the lapel of his jacket, where a small brass lantern was pinned. He touched it, the way a man touches a good-luck charm.
+
+Then he looked up, straight across the quay, at the warehouse wall.
+
+At the shade where Eden and Pim sat.
+
+Eden did not move.
+
+The man on the bow smiled, politely, and went back to counting the deck planks with his rule.
+
+"There," said Pim, low. "You see? He always does that. He looks at the shade, and then he goes back to the planks, like he has already made his sum."
+
+* * *
+
+Felix found a way down into the hold.
+
+He did it on the Wednesday, at dusk, when the foreman had gone home and the men on the bow had gone to the tavern at the top of the quay. He went down the back of the barge on a rope ladder, with his boots muffled in sacking and his silver eyes narrowed, and Eden stood on the wharf above him and held the rope.
+
+"Twelve," Felix whispered, from somewhere below. "I can hear them. Twelve crates, in two rows, six and six. They are not heavy. They are only careful."
+
+"What do they sound like?"
+
+"Like something that has been asleep a long time, and does not want to wake up." Felix's voice shook slightly. "One of them is moving. The second from the stern. It is turning in its straw, slowly, like a child that has been told to be still."
+
+"Can you see the bottom?"
+
+"I am trying."
+
+There was a long silence.
+
+Then Felix made a small, sharp sound, half a gasp and half a laugh.
+
+"Oh," he said. "Oh, that is clever. That is so clever I could cry. It is the same as the seventh crate on the first barge. The bottom is false." His voice dropped to a whisper. "There is a space under it. A hollow, the length of my arm, and it runs right under the keel. Something is hidden in it. Something small, and flat, and wrapped up."
+
+"What is it?"
+
+"I cannot reach it," said Felix. "The wood is too thick, and the thing is too deep. But I can feel the shape." He was quiet for a moment. "It is long, Eden. Long and thin, and folded. Like a cloth. Like a banner."
+
+Eden held the rope a little tighter.
+
+Up on the bow of the barge, the lantern on the man's lapel caught the last of the light, and flashed once, briefly, gold.
+
+* * *
+
+The barge left at midnight.
+
+Eden watched it go from the roof of the tram depot, with the blanket round his shoulders and the cold tea in his hand. The night was warm and still. A thin mist lay on the river. The barge slid out from the wharf with no lamps lit, its black hull barely visible against the black water, and two men on its stern poled it slowly out into the current.
+
+The tarp was gone from the deck. Eden could see the crates clearly now, in their two neat rows.
+
+Twelve.
+
+He counted them three times.
+
+Then he saw the bow.
+
+The man with the brass rule stood there, with the lantern on his lapel dark, and he was not looking at the water. He was looking up, at the rooftops along the river wall, one by one, the way a man checks a row of windows before he leaves a house.
+
+He stopped at the tram depot.
+
+Eden did not move. He did not breathe. He held still in the shadow of the chimney stack, with his folded coat under his hand and the warm stone at his back.
+
+The man on the bow lifted his arm.
+
+He pointed, deliberately, at the roof where Eden was standing. Then he turned his hand, slowly, palm up, in a gesture that was almost friendly. It was the gesture of a host showing a guest to a chair.
+
+Then he lowered his arm, and turned away, and went back to the planks.
+
+The barge slid into the mist, and was gone.
+
+Eden stood on the roof with the blanket falling from his shoulders, and looked at the empty river.
+
+Behind him, a voice said, quietly, "Did he see you?"
+
+It was Felix. He had come up the depot stairs without a sound, and he was standing in the door with his boots in his hand and the sacking still tied round them. He was grey with river mud from the knees down.
+
+"Yes," said Eden.
+
+"Good," said Felix. He sat down heavily on the top step, and began to unwrap his boots, one at a time. "Then we know he can count, too. That is the thing I was afraid of."
+
+* * *
+
+At supper, Rowan looked at Felix's boots, which were drying by the stove, and then at the grey crust still clinging to the sacking.
+
+"Why is the mud grey?" he asked. "Mud is brown. I have been told so by three separate teachers."
+
+"It is a new kind of mud," said Felix, with dignity.
+
+"I would like to see some."
+
+"You will not," said Clara, from the end of the bench.
+
+She had moved her plate further from the window. She did not look at the boots. She looked at her bread, and cut it into smaller pieces, very neatly, and did not eat any of them.
+
+Rowan looked at her, and then at Felix, and then, for once, he said nothing at all.
+
+Lysette was waiting in the Committee room when they came back.
+
+Eden gave Lysette his coat, because the wind was cold. She took it and did not say thank you, but she did not give it back.
+
+The brass lamp was lit on the table. Her list was open beside it, and the pencil was already in her hand. She looked up as the door opened, and her eyes went from Eden's face to Felix's muddy knees, and then back again.
+
+"Twelve," said Eden.
+
+"And one false bottom," said Felix, sitting down on the window ledge. "Long and thin and folded. Like a banner."
+
+Lysette did not say anything for a moment. Then she wrote the numbers down, slowly, in her small square hand. *Twelve crates. One false bottom. Long, thin, folded.*
+
+"A banner," she said.
+
+"Yes."
+
+"For the parade."
+
+"Yes."
+
+Lysette set her pencil down on the table. Her hand was perfectly steady. But she did not pick the pencil up again.
+
+"Then they are not carrying stone for the fountain," she said quietly. "Or lamps. Or anything they told the dockers about. They are carrying something that will be unfolded in the street on the twelfth of June, in front of the whole city, while the Crown Prince walks under it." She looked at the lamp on the table. "And somebody has already painted the name of the ship on its hull, so that nobody will look at the tarp."
+
+Eden looked at the lamp too.
+
+The flame was steady. It did not flicker. But when he moved his head, slightly, the light fell across the list on the table, and the words on the page seemed to shift and tremble, the way the stones had shifted in the heat on the wharf.
+
+He did not say so.
+
+Lysette turned her list over, and wrote one final line on the back of the page, in capitals.
+
+*THE BANNER IS THE ROUTE.*
+
+Then she looked up, and her grey eyes were clear, and cold.
+
+"Tomorrow," she said, "we go and find out whose banner it is."

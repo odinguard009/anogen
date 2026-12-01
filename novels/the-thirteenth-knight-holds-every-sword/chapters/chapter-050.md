@@ -1,21 +1,163 @@
-# Chapter 50: The Count of the Living
+# Chapter 50: The Count
 
-The morning after had to be spent counting the living and closing the. nest. The camp had forty students and five of the circle and two dark. figures and a cook and a physician and a clerk, and the count. had to be done in the open so the clerk could put a. number on a form and the number would be right. Eden stood on the kitchen step with his hands in his coat and. watched the cook count the students into the muster row. Rowan held his spear at the step. Clara sat beside him with her arm in a strip of burned tent. and her staff across her knees, and she was alive, which was the. only fact of the morning Eden had needed before he let the rest. of the facts come in. Felix stood next to her with a round shield on his arm and. his bow case on his back. Lysette stood at the end of the row with her book shut and. her Witness stone in her pocket, and she had written nothing since dawn.
+On Friday morning, Okoru counted the living.
 
-The physician had said dead at dawn. Harrow spoke at noon. The clerk had carried him into the infirmary tent on a board because. a form with a box for the dead still needed a body under. a roof, and the body had come back to the middle of the. sentence with grey in the throat and a voice that used the same. depth it had used at the knife. He asked for Eden by name. He did not ask for the prince or the sergeant or the physician. who had called him dead. He asked for Wren, and he said it twice, and the second time. he said it in the voice of someone who had expected that name. to come to him without being called. Eden went into the tent because a dying man who asked for a. boy by name was a thing a form had no box for and. a boy had to go and stand in front of it. He stood at the head of the board with his hands in his. coat. Harrow looked at him with eyes that had grey at the corners and. no grey in the middle, and he said three sentences with the grey. coming up his neck between each of them.
+He did it in the yard, in the thin grey light, with the smoke still hanging low over the broken gate. He walked slowly from one group to the next, with his one arm folded and his face set. He stopped at each person and looked at them, and then he moved on, and he did not say a word until he reached the end.
 
-"She stopped reading me." Harrow stopped and took in air that made a. small sound in his throat. Eden did not ask who she was. He had a fair idea and he kept it where he kept the. facts that cost something, and he let the next sentence come because a. dying man had only three and the third was the one that mattered. "Hunger is a god." The grey came up under the skin of his. face and made the lines move. "And the Tailor sends regards to Liora's boy."
+Then he turned round and looked at the wall.
 
-Eden did not move. The tent had the smell of burned cloth and the sweet-under-cold smell that. had followed the Veils all term, and the two smells sat together in. the thin light under the canvas and neither went away. He counted four breaths at his wrist and got twelve pulses in six. seconds, which was the number he always got and which therefore told him. nothing, and he let his hands stay in his coat because a person. who showed a fist in front of a dying Crown would have given. the Crown a shape to carry out of the room. Harrow said the name again. Liora. He said it and fitted the name into the sentence where a boy's. name should have been, and he died on the last sound of it. with his eyes still on Eden's coat and not on his face, and. the clerk who had written dead at dawn wrote dead again at noon. in the same neat hand and put the form in the pile with. the other forms where nobody would read the three sentences or the name.
+"Forty," he said. "On the step. Forty-one, with the boy from the north gate, who came back for his cap." He paused. "Eleven of ours are dead. Two more will not see the spring. The stores are gone, and the stable, and the north lane. The Mawgate is shut." His voice did not change at all. "We are still on the Wall."
 
-Eden left the tent with the three sentences in his head and the. handkerchief in his pocket and the scarf under his coat, and he did. not say the name Liora out loud all the way across the yard. because a name said in a camp where Lysette had a Witness stone. in her pocket was a name that would end up in her book. by supper. Lysette was at the end of the muster row with her book open. and her pen in her hand, and she looked at him as he. crossed the yard, and she did not ask what the dying man had. said. She wrote an hour in the book and underlined it once and shut. the book, and her face stayed where it had been since dawn, which. was set and quiet and turned slightly away from him. He had seen that face before in a palace corridor when a king. had asked for an envelope, and he knew she had seen something in. her replay that she had not yet put into words, and he knew. that asking her what she had seen would have made her say it. before she was ready, and he had spent the whole term learning to. leave a thing where it was until its owner moved it, so he. walked past her to the kitchen step and stood there with his shoulders. low and his hands in his coat.
+Felix, at the back of the crowd, muttered that he had counted forty-one bowls of soup already, and that was the true number that mattered. Nobody argued with him.
 
-The nest had to be closed before the next bell. Okoru put two dark figures at the north end of the crack under. the cook store and two at the south end, and the four of. them stood in a short line with their black plate shut and their. white threads showing where faces should have been, and they held the lane. in silence while the oil lines were laid again. Eden had kept the dry cord in a sack by the well and. he laid four lengths along the cracks where the stone had been warm. all winter, from the cook store to the cistern step and from the. step to the ration shed and from the shed to the well and. from the well back under the main gate, and he pressed each length. into the grey dust at the joints so it would not move, and. he put a board and a stone over each one. Felix went down the line behind him with his bow in its case. and the round shield on his arm, and he tapped each board once. to check that the cord underneath was dry, and he said the number. of each length out loud so that Eden could write it in his. head without looking, which was how a loan got paid back without either. person calling it a loan.
+Nobody cheered. There was too much smoke for that. But somebody on the step began to cry, quietly, and a child laughed at the crying, and then the whole step seemed to let out a breath at once.
 
-Eden lit the first length by tapping its shadow twice and putting a. flame to the cord, and the fire ran along the floor in a. straight line and made an edge where the stone had been dark before. The second length caught from the first. The third caught from the second. The fourth caught at the well and ran back under the main gate,. and the four lines closed a square around the crack under the cook. store with the dark figures holding the one gap that the fire could. not reach. The grey light came up through the crack once and went back down. because the gate had been given an hour and the hour had been. spent, and the warm place under the stone went cold under Eden's boot. and stayed cold, and the grey dust on the floor stopped moving on. its own. Okoru tapped his stick twice on the stone and the four dark figures. came out of the square and stood behind him with their plates shut,. and they had not killed a person in the making of it, which. was the law they kept and the reason the camp had let them. stand in its yard for two days without a form being written about. them. Eden counted the lengths. Four. He counted the figures. Four. He counted the living in the muster row. Forty. The nest was closed and the camp was saved and the numbers had. end at last, and he let them sit in a row in his. head for four breaths before he went back to the step, because a. row that added up was a thing he did not get very often. and he wanted to keep it a moment longer.
+Eden stood at the back of the crowd and counted the faces. He did not need to. He had counted them already, in the night. He did it again anyway, because the number was the thing he could hold on to.
 
-Felix came up the step with the round shield on his arm and. a tin cup in his other hand and sat down beside Clara. He held the cup out. "Eaten today?" Clara took it and drank and gave it back, and she. put her staff down beside her and leaned her shoulder against his without. saying anything about it, and Felix looked at her arm in its strip. of burned tent and then away because a person who stared at a. wound made the person with the wound hold it differently. Rowan came over with his spear stuck in the snow between them and. sat on his heels in front of the step, and he said the. camp had got through the night and the cook had counted forty twice. and Okoru had counted forty a third time, and he said it again. because he wanted to hear it said, and Clara told him he could. say it once more and then he had to go and find his. own breakfast, and he went, and the three of them sat in the. small shape in the snow that the rest of the camp walked around,. and nobody asked Felix where the shield had come from and nobody asked. Clara about her arm and nobody asked Rowan why he had been cold. at the step the day before, which was how the group kept a. thing it did not want to write down.
+Forty-one.
 
-By the third day the snow had gone from the yard and the. forms had been filled and the infirmary tent had been taken down and. the muster row had been counted so many times that the clerk had. stopped writing the number and had written camp stable instead, which was the. only box left on the form. The students went back to the wall in pairs and the cook went. back to his fire and the dark figures were gone from the yard. with no form recording when they had left, which was how a cover. held after a fight, by the people who had seen it deciding not. to mention it again. Lysette came to the step in the afternoon with her book under her. arm and the grey scarf round her own neck, and she stood two. feet from Eden with her face turned toward the south where the grey. line still lay over the wall, and she held out the scarf but. did not give it back. He looked at her hands and then at the scarf and then at. the wall. He asked her a question he did not need the answer to because. he wanted her to say something in the space where the thing she. had seen in her replay was sitting, and he kept one end of. the scarf in his own hand while he asked it. "Do you still write everything down?"
+The cook had lit one of his stoves in the corner of the kitchen. It was the only stove that had not been lost to the fire, and it was small and black and smoked badly. He had a pot of thin soup going on top of it, and he was ladling it out into every cup and bowl the camp had left.
 
-She held the other end of the scarf and did not answer for. four breaths. The wind went past the step and took the smoke from the cook. fire south, and the wall held its grey line, and the two of. them stood with a piece of grey wool stretched between them that had. been her mother's or her brother's or only a scarf from a drawer,. and neither of them said what the replay had shown, and neither of. them said the name from the tent, and the question stayed where it. had been asked without an answer, which was how Eden asked most of. the questions he did not need answered and how Lysette left most of. the answers she was not ready to give. She put the scarf round her own neck and took her hand off. it and went down the step with her book shut under her arm,. and he kept his hand out for four breaths after she had gone. and then put it back in his coat. The camp went on with its ordinary noise behind them and the line. of grey stayed where it had been on the horizon, and someone in. a palace office was keeping an envelope in a safe for a king. who would ask for it again, and someone else in a safe in. a palace had left a letter unopened with a silver key inside it,. and Eden stood on the step with the question still in his mouth. and the answer still in her book, and for the first time in. eighteen years he wanted one person to see him standing there, and he. was afraid of it and he had no word for it, so he. counted the breaths until the bell rang and went down to the wall. with the others and did not look back at the step where she. had been.
+"Eat," he said to each one, very firmly. "You are not dead yet, and I will not have it said that I let you starve."
+
+Felix took his bowl and sat down on the step beside Eden. He ate the soup in silence, slowly, with both hands round the cup. When he had finished, he sighed, and looked at the empty bowl, and then at the cook.
+
+"That was good," said Felix. "It tasted of the end of a bad night."
+
+"It tasted of onions," said the cook. "Go away."
+
+* * *
+
+The Mawgate had been closed by the rider.
+
+Valerius had come back at first light. He rode through the north gate on the black horse, with the pale blue pennant snapping on the lance, and he did not stop at the gate or the fire. He rode straight to the old hatch under the east fence, where the earth had split open. He lowered the lance.
+
+Frost came out of the lance-head, and it spread across the broken stones like a white hand, and the hole began to close. It closed slowly, with a groan of ice and iron, until there was only a long white scar on the old road, glittering in the sun.
+
+Then Valerius turned the horse round, and looked across the yard.
+
+He did not look at Eden for long. Only for a breath. But Eden saw his face under the helm, and it was not angry any more. It was tired, and still, and it did not seem to expect an answer.
+
+Then the rider rode away again, toward the capital. The black horse steamed in the cold, and did not look back once, and did not say a word to anyone.
+
+"He is going to report," said Rowan, from the step. He had been sitting beside Clara's blanket all morning, holding her hand. "He is going to say he saved us. He is going to say it very loudly."
+
+"He did save us," said Clara.
+
+She was awake. She had been awake since the sun came over the tower, and she was pale, with dark shadows under her eyes. But she was smiling, and her hand was in Rowan's, and her colour was coming back a little at a time.
+
+Rowan had not let go of it since dawn.
+
+"Your hands were green," he said suddenly, to Clara, in a small voice. "In the lane. I keep thinking about it."
+
+"I know," said Clara.
+
+"You never told me."
+
+"I was going to."
+
+"You are not fine," said Rowan fiercely. "You are never fine. You say it every time, and I do not believe you, and I am not going to believe you ever again."
+
+Clara laughed, very tiredly, and squeezed his hand. "Then do not believe me," she said. "Believe the blanket."
+
+* * *
+
+Before the nest was finished, they buried the dead.
+
+They did it behind the chapel, in the frozen kitchen garden, where the apple trees stood bare and black against the sky. There were eleven of them. Okoru knew every name, and he said each one aloud, slowly, as the boys laid the bodies down. One of them was the cadet who had stood at the gate on the first day. One was the man with the bandaged arm who had sung badly on the watch. Eden carried one of them, a thin boy with a cap still pulled down over his ears, and laid him in the grey earth as gently as he could.
+
+Lysette stood at the back with her list open, writing each name in neat black letters, so the Wall roll would have them. She did not look up while she wrote. Her pencil did not shake once.
+
+Nobody wept at the graves. They were too tired for it. But Rowan stood at the end of the row for a long time, with Clara leaning on his arm, and he kept his head bowed, and he did not say a single word.
+
+The nest was not finished until noon.
+
+Okoru did it himself. He took the last six cadets who could still stand, and they went down the stairs to the empty stores, and they filled the old hatch with salt and iron nails and the broken shards of the cook's ovens. It was dull, heavy work. Nobody spoke while they did it. The grey dust had settled everywhere, and it coated their hands and their faces.
+
+Okoru handed Eden the last nail. It was cold and heavy in his palm. Eden set it against the iron and drove it home with the flat of his hand, and the hatch rang once, like a bell that had been struck and then forgotten.
+
+When the last nail was driven home, Okoru stood back and looked at the hatch.
+
+"Good," he said. "Now we wait for the Seal to come and ask us why."
+
+Halvard Strent came down the steps just then, with his coat buttoned and his notebook in his pocket. He stopped beside Okoru and nodded pleasantly, as if they had met at a school dinner.
+
+"Wren," he said. "How did you know the Crown would walk down the lane at that hour?"
+
+"I counted," said Eden.
+
+"Yes. I suppose you did." Strent smiled, and took out the notebook, and wrote a single neat line. "You are good at counting, Wren. It will be useful to people who want to know how much you can hold."
+
+He put the notebook away, and went back up the steps, humming very softly under his breath. Okoru watched him go, and said nothing, and his one hand closed slowly into a fist.
+
+Then he looked round at Eden, who had come down the steps behind him without being asked.
+
+"You went under the wall," said Okoru.
+
+"Yes."
+
+"You went down the old road, forty-one steps, every night for a week, with an oil can and a lantern." He tilted his head. "You knew what was under the floor."
+
+"Yes."
+
+Okoru looked at the hatch again, and then at his own fist, which was still closed.
+
+"Good," said Okoru again, more softly. "Then you know what it costs to know it. Do not forget that."
+
+He walked away up the steps without waiting for an answer.
+
+* * *
+
+Lysette found him at the tall stone that afternoon.
+
+The frost had come back along the top of the wall, thin and white, but it did not reach the iron hook any more. Nothing reached the hook. The birds had come back to the battlement, a small grey row of them, puffed up in the cold, and they chirped quietly among the stones. Eden watched them for a while. None of them looked toward the south. The sun was warm on the stones, for the first time in a week.
+
+She had her list in her hand. She did not open it.
+
+"I used Citation on Harrow," she said. "Before he died. While you were still kneeling there, with your glove off."
+
+Eden said nothing.
+
+"I wanted to see where the grey had got into him. It is what the power does. It replays the last moment on a thing, the way a clerk reads back a page." She turned the list over in her fingers. "I wanted the wound. I got the wound. And then the replay kept going, because the replay always keeps going, a little while after the thing is dead."
+
+"What did it show?" asked Eden.
+
+Lysette looked at the frost on the stone, and then at him.
+
+"A light," she said quietly. "Standing where you stood, Wren. Not a lamp. Not gold, and not silver. A clean white light, with nothing holding it up. It was standing in the middle of the lane, all by itself, for a little while after you left."
+
+Eden looked at the birds.
+
+"It was only a replay," he said.
+
+"Yes," said Lysette. "That is what I told myself too." She did not look away. "I have not written it down. I have not told Okoru. I will not, until I know what it is."
+
+She waited.
+
+Eden did not answer.
+
+After a while, Lysette nodded, slowly, as if he had given her exactly the answer she had expected, and no more.
+
+"Felix asked me this morning if you had eaten," she said, in a much lighter voice. "He said you look like a man who forgets bread. I told him you were not the only one."
+
+"I have eaten."
+
+"Good. Then you can answer one more thing." She folded the list, very carefully, and held it against her chest with both arms. "Someone at the Seal knows your mother's name, Wren. The one that is not on any roll. I know that because I saw the look on the clerk's face when the courier read out the cadet card."
+
+Eden did not move.
+
+He stood at the tall stone with his hands on the cold rail and his face toward the white fields, and he felt the wind on his neck, and the grey scarf round it, which still smelled faintly of her room. He had never once thought of anyone looking at him as a person to be known. Only as a name on a list, or a mark on a page, or a boy with a shadow that could open a door.
+
+He did not know what it would be like to be seen by one person, all the way through.
+
+He was afraid of it. He noted that, and did not look at it, and it stayed there anyway.
+
+"Lysette," he said. "Do you think you would have liked her?"
+
+Lysette was silent for a while. She did not know who he meant, and he did not tell her. She only looked at him, steady and grey and patient, until he understood that she did not need to know.
+
+"I think," she said at last, very quietly, "that I would have liked to meet her, Wren. And I think that is a much more honest answer than any you could have given me."
+
+He held the scarf a little tighter.
+
+She did not take it back.

@@ -1,203 +1,211 @@
-# Chapter 4: Two Short Guns
+# Chapter 4: Arms Class
 
-Lunch began at twelve, and the south tables were full by eleven fifty-nine. Eden sat at the end of a bench with his back to the wall, because that gave him three ways out and one door he did not have to watch.
+Princess Seraphine Aurenmark, of the Crown Aurenmark family, found Eden at lunch on Wednesday.
 
-A girl dropped into the seat opposite him. "The sleeper came to lunch," Seraphine said. She had red hair tied back with a ribbon and a gold pin on her collar, and she smiled at him with her whole face. "I told them you were a story. They did not believe me."
+She did not sit down at his table. She stood beside it, with a full plate in one hand and a silver fork in the other. She wore the blue academy coat with the gold buttons undone, and her red hair was tied back with a ribbon that did not match.
 
-Eden put his spoon down. "They were right."
+"The sleeper came to lunch," she said. "Everyone, look. He has a bowl."
 
-"Cruel." She stole a piece of his bread. "Old friend, and you say cruel."
+Eden looked at his bowl. It was soup, and it was grey, and it was hot.
 
-"I do not know you."
+"Hello, Seraphine," he said.
 
-"That is what old friends say when they want to be difficult." Seraphine put the bread on her own plate. "You are on the Ladder at eight. You never eat in the hall. You sleep on a roof. Everybody has a story about you and none of them agree."
+"You remember my name." She sat down beside him without asking. Her plate went on the table with a clatter. "That is progress. Last year you called me Your Highness, every time, like a clerk."
 
-"Which one is yours?"
+"You asked me to stop."
 
-"Mine is the best one." She grinned. "Mine says you counted the children at the lodge and gave one of them your glove."
+"I asked you to stop saying it in front of the whole room." She smiled at him, quick and bright. "You were twelve, and very serious, and you told me something about the water that I have never forgotten."
 
-Eden ate. He did not say that there had been eleven children and no glove, because she had her own story and other people liked it.
+"Do not."
 
-"Where did you get the bread?" he asked.
+"See? You still do not want me to say it." She stabbed a piece of potato. "I still think you were rude."
 
-"From you."
+At the next table, Lysette put her spoon down.
 
-"Then you owe me a piece."
+She did it quietly. She did not look up. But Eden saw her back go straight, the way it did when the Committee was about to read out a name.
 
-"You just said you did not know me."
+"Your Highness," Lysette said. "You are sitting in the seat of a first-year."
 
-"I know the bread."
+"Am I?" Seraphine looked at the bench. Then she looked at Lysette, and her smile got a little wider. "Oh, Lysette. You are so cross today. Is it the timetable?"
 
-Seraphine Aurenmark laughed, and the sound drew two looks from the next table. Lysette Hollen arrived with a tray and stood still for half a second too long. She put the tray down hard enough that the cups moved. "Aurenmark."
+"It is a question of seats."
 
-"Hollen." Seraphine smiled at her too. "Sit. We were just remembering."
+"It is always a question of seats with you." Seraphine turned back to Eden. "She has been writing you into her little book all week. Did you know? I saw it. Your name has a column."
 
-"There is nothing to remember. He is in my year."
+"It has a column," Eden agreed.
 
-"Everyone in our year remembers him." Seraphine turned back. "He saved me when I was twelve. I fell into a cellar at the lodge and he counted eleven of us out in four minutes." She held up four fingers. "Four minutes."
+"Good." Seraphine stabbed a piece of potato with her fork. "I like a boy with a column. It means somebody is paying attention to him."
 
-Eden ate his bread. He did not say anything, because there was nothing in the sentence that needed a answer.
+Lysette stood up. She did not say anything. She picked up her tray and walked away, down the length of the hall, and her boots made a sharp sound on the stone.
 
-Seraphine looked at Lysette. "You dislike that."
+Seraphine watched her go. Then she looked at Eden, and for once her bright face was not teasing.
 
-"I dislike theatrical stories at lunch."
+"Did I do something?" she asked.
 
-"It is not a story. It happened." Seraphine put her elbows on the table. "Ask him."
+"No," said Eden. "She has an arms class."
 
-Lysette looked at Eden. "Did it happen?"
+"That is not an answer."
 
-"Yes."
+"It is a fact," Eden said. "You are not wrong about the column."
 
-"Four minutes?"
+Felix sat at the far end of the bench with a book open beside his bowl. He had heard every word. He did not look up. He only turned a page and said, to the book, "Eaten today?"
 
-"Eleven people. Four minutes." Eden said the numbers flat, and Lysette's mouth tightened because he had said them from a timetable.
+"Technically," said Eden.
 
-Felix sat down beside him with a bun. "Eaten today?"
+* * *
 
-"Technically."
+Arms class was in the old drill hall under the chapel. The floor was sanded wood, worn pale in the middle. The windows were high and narrow, and the light came down in thin bars.
 
-Felix bit the bun and asked nothing else. He had a quiet face and kept his hands on the table, and Lysette looked at him for a moment and she stayed beside him for three seconds. Then the bell rang and the lunch ended.
+Tesfane Okoru stood at the centre of the floor. He was an old instructor with one arm, and the empty sleeve of his shirt was pinned up neatly at the shoulder. He had a grey beard and very still eyes. He did not shout. He never needed to.
 
-Okoru's arms class started at one. The room had a wood floor, three mats, and a rack of practice weapons at the west wall. A narrow window showed the yard outside, where Rowan and Clara were coming from a drill with practice-blade marks on their coats and posting ribbons on their sleeves. Lysette still had her red band.
+"Pairs," he said. "Two minutes each. Stop when I say stop. Do not kill your partner. I have already written the forms for the last time."
 
-Okoru stood in the middle with his stick under his arm. His left iron gauntlet carried three claw marks, and the rest of that arm ended at the elbow. He had never explained the lines, and Eden had never asked.
+The room laughed. Okoru did not.
 
-"Pairs," Okoru said. "Hollen. Crown Aurenmark."
+Eden stood at the edge of the floor. He was not surprised when Okoru said his name, and the pairing was read out: Wren against Rowan Tallis.
 
-Lysette took a flat black case from her belt and set it on the mat. She opened it. Two short guns lay inside with pale grips, and the left grip had one notch cut into it. **[Rill]**. She took one in each hand and held them low at her hips.
+Rowan came across the floor with a round riot shield, **[Sunward]**, on one arm and a short steel baton, **[Oris]**, in his other hand. The shield's thick glass rim caught the light, and a gold sun was sealed under the glass in its centre. The baton's gold band was warm under his fingers, and the shield had come off a leather sleeve on his back. He grinned. He had sweat on his forehead already, and it was not yet ten in the morning.
 
-"Short guns," Okoru said. "Made for rooms and stairs. Leave the field to the spear."
+"Wren!" he said. "We get to fight. Do not be afraid. I will go slowly."
 
-"Why two?" Felix asked from the bench.
+"You always go slowly," said Eden.
 
-"Because one gun is a door you can only open once." Okoru pointed at the notch. "She counts the shots with that mark. When the left one is spent she steps back and uses the right. If she has to fire both before she knows where the enemy stands, she has already lost."
+"Exactly," said Rowan. "That is why I am so good."
 
-Seraphine lifted her rapier. "She cannot reach me."
+He tapped the glass rim of the shield with the baton, and it rang like a bell. It was a real kit, not a toy. The glass was thick enough to stop a knife, and the steel was heavy. Eden took his own practice blade from the rack and turned to face him.
 
-"She does not need to reach you." Okoru tapped the floor with his stick. "She needs one clear line and one breath. You give her three steps and a laugh. Go."
+Okoru's voice came across the hall. "Begin."
 
-Seraphine drew her rapier with a bright sound. She moved first, fast and light, and Lysette stepped back to draw, and the rapier got within a hand of her coat. Lysette stepped in again and put one heavy slug into the brass button on Seraphine's cuff. The slug was slow, and Seraphine saw it coming, and it still went through the cuff because it was heavy enough to pass a raised arm.
+Rowan came in with the shield first.
 
-"One touch each," Okoru said. "Again."
+It was not a clever attack. It was a big, honest shove with the shield, straight at Eden's chest. Eden did not try to be clever back. He turned his blade across his body and let the shield hit the flat of it. The shock went up his arm and into his shoulder.
 
-The second exchange was faster. Seraphine laughed at something and the laugh cost her a step, and Lysette put the second gun on the exact place where the rapier hand had been. Seraphine lowered her blade.
+He did not move his feet. He did not need to.
 
-"Two touches to one," Lysette said.
+Rowan pushed again, and again, a big cheerful rhythm, and each time Eden met the shield and turned it aside. He did not strike. He only blocked. He could hear Rowan laughing under his breath, the way a boy laughs when he is having a good time.
 
-"You counted my laugh."
+"You are not attacking!" Rowan said.
 
-"It was there."
+"No," said Eden.
 
-"A laugh is not a target."
+"Why not?"
 
-"It was a target when you gave it to me." Seraphine lowered her rapier and looked at the notch on the gun. "Does the mark mean you have fired once?"
+"You are doing it well."
 
-"Yes."
+Rowan laughed so hard he almost dropped the baton.
 
-"Then I gave you a touch for nothing."
+Eden liked Rowan's laugh. It was loud and easy, and it did not ask anything from him. He did not say so. He only kept his blade up and let the shield hit it again.
 
-"You gave me a touch for one shot." Lysette put the first gun back in the case and kept the second in her hand. "That is a fair trade."
+It was a good way to spend two minutes. Nobody was hurt, and nobody had to be clever.
 
-"You gave it to me."
+* * *
 
-Eden watched the notch on the left grip. One shot used, one left, and a tight place filled behind her ribs when she raised the gun and emptied when she spent the shot. It was not a number in a book. It was a tight place and then nothing, and it told the reader what she could do next.
+On the far side of the hall, Lysette fought Seraphine.
 
-"Belmont. Wren."
+Eden watched them over Rowan's shoulder. He could not look away for long, because Rowan kept pushing, but he could see enough.
 
-Clara came forward with her staff, but Rowan stepped in front of her with a practice spear. "I will take him," he said. He was loud enough for the whole room. "You had the drill this morning."
+Lysette had two short black guns in her hands. Their black steel gave off a faint cold shimmer. They were **[Rill]**, the old kind, with pale grips and a small notch cut into the left grip. The barrels were no longer than her forearm. Each one was loaded with a fat, dark slug.
 
-Clara looked at him for one second, then gave him the staff and went to the side mat. Rowan put the spear point at Eden's chest.
+Seraphine had a compact black submachine gun, **[Liss]**, with a red thread wound round its grip. She lifted it out of a red lacquered hatbox at her feet, by hand, in plain sight of the room. It was small and quick, and the thread caught the light when she moved.
 
-"Hold," Okoru said.
+Lysette fired. The sound was flat and hard, and it made the bars of light shake in the windows. Seraphine was not where the slug went. She had already moved, and her gun came up in a quick burst of three.
 
-Eden put the shield up. The tight place in his chest filled before the block and emptied as he spent it. Rowan's spear was heavy and honest, and Eden's job was to hold, so he held. He did not strike back. His boots slid four inches on the wood and stopped.
+Lysette had to step back to draw her second gun. That was the problem with short guns. You had to make room to use them.
 
-"You are doing it again," Rowan said.
+Seraphine closed the room in one stride, the gun held up at Lysette's collar.
 
-"Blocking."
+Eden saw it happen. He saw Lysette's face go tight and her shoulders go sharp, and he saw the black muzzle stop an inch from her collar. Seraphine laughed. Lysette did not.
 
-"Blocking without hitting is not a fight."
+"Stop," said Okoru, from the centre of the floor. "Both of you. Better. Lysette, the second gun again. Seraphine, you were slow to finish. Do it again."
 
-"It is today."
+They did it again.
 
-A grin spread over Rowan's face. "You are strange." He pushed harder, and the spear tip skipped off Eden's shield and went wide, and it caught Lysette's shoulder from the other mat.
+Eden turned back to Rowan. The shield came at him, honest and heavy. He turned it aside.
 
-Lysette made one small sound. A line of red opened on her sleeve and began to run down. Eden's stomach went cold. Lunch had been ninety minutes ago, and he counted two seconds between seeing the cut and moving, and he logged both facts because logging was easier than the other thing. He had a clean cloth in his coat and put it on the cut before anyone else moved.
+* * *
 
-"Sit," he said.
+The bout ended with a whistle.
 
-"I am fine."
+Eden lowered his blade. Rowan wiped his face with his sleeve and grinned. Then a third pair came onto the floor, and Okoru walked between the lines, and the sound of wood and iron filled the hall again.
 
-"You are bleeding."
+Lysette was standing near the wall. She had the two short guns in the holsters sewn inside her coat. Her coat was off, and her white shirt was damp at the shoulder.
 
-"That is not the same thing."
+A practice baton had caught her there, in the second round, when Okoru had called for a change of partners. It was a small mark. It was a red line under the cloth, just above the collarbone.
 
-He held the cloth there and did not argue. Her hands shook once, and she made them still. Okoru came over and looked at the shield in Eden's other hand, and he looked at Eden's grip on it, and he did not smile.
+She was not holding it. She was not making a sound.
 
-"That hold," Okoru said. "Not by feel. Somebody taught you."
+Eden looked at her shoulder for two seconds.
 
-"I learned."
+His body reported it. The stomach went cold. The breath went out of him once, short and sharp. He noted all of it, the way he noted the number of steps to a door, and then he put it aside, because it was only data.
 
-"From whom?"
+He had not known the baton would hit her. He had not moved in time. He noted that too.
 
-"From a book."
+Lysette looked up. She saw him watching. She did not look away.
 
-"That is a lie." Okoru said it without anger. "Books do not teach that angle. A person put your hand there."
+"You did not react," she said. Her voice was low, so the others could not hear. "The baton went into my shoulder, and you stood there and counted."
 
-"My mother."
+"I counted two seconds."
 
-"Which one?"
+"You are late to everything. A cup falling, a joke, a name you should remember. Two seconds late, every time." She pulled her shirt straight. "Except danger. You are never late for danger."
 
-Eden did not answer, and Okoru did not press. He walked back to the centre of the room, and the claw marks on his iron forearm caught the window light as he went.
+"Danger is simple," said Eden.
 
-"That was a real cut," Rowan said from the other mat. "My spear did that."
+"Nothing is simple about you," said Lysette. She stood up straighter. "You are the calmest person I know. I think that is wrong."
 
-"Yes."
+She turned and walked toward the door.
 
-"You moved before the bell."
+Eden watched her go. He did not follow. He stood on the sanded floor and felt the cold in his stomach slowly fade.
 
-"I moved after."
+From the centre of the hall, Tesfane Okoru was looking at him.
 
-"Two seconds is after." Rowan looked at the red line on Lysette's sleeve. "I would have moved in half a second."
+The old instructor did not look away when Eden met his eyes. He did not smile, or frown, or speak. He only looked for a long time, with his one good hand resting on the pinned sleeve, as if he were reading a page that had been written in a language he knew very well.
 
-"I know."
+Then he turned his head and called the next pair.
 
-Rowan took that as praise and grinned, which was not what Eden had meant. Lysette held the cloth to her arm and watched both of them, and the black book stayed shut under her other hand.
+Eden picked up his practice blade, and went back to the wall, and waited for his turn.
 
-Eden looked at Lysette's sleeve. The red line had stopped at the cloth. He had reacted two seconds late to the cut, but he had reacted to Rowan's spear before it left the shield. She had seen that, because she was watching him now with her black book shut under her arm.
+Clara found them by the water fountain after class.
 
-"Cold stomach," she said. "Two seconds. You count your body."
+Lysette had her coat back on. She had buttoned it to the throat, over the shoulder, so the red line did not show. She was filling a cup from the tap with one hand and holding the other arm very still.
 
-"It is data."
+"You are bleeding through your shirt," Clara said.
 
-"You call it data so you do not have to call it something else."
+"I am not."
 
-Eden did not answer. He folded the cloth once and gave it back to her, and she took it without looking, and the red line on her sleeve had stopped where his hand had been for two full seconds.
+"You are a little." Clara stood close, not too close, with her hands folded in front of her. Her auburn hair was coming loose from its knot. "Let me look. I can close it in a minute. It will not even scar."
 
-"Cold stomach," Lysette said from the side of the mat. She had come back with the cloth in her hand and her guns in the case, and she did not ask him what he had felt. "Two seconds. You count that too."
+"No," said Lysette.
 
-"It is data."
+"It is only a baton."
 
-"Everything is data to you."
+"I know it is only a baton." Lysette drank from the cup. "I do not need a favour from the Dawn Boy's friend."
 
-"No."
+Clara did not get angry. She only nodded, the way she nodded at everything, as if she already knew what was going to happen next. She looked at the stone floor under her feet.
 
-"Then say one thing that is not." She waited, and the room went on with its drill behind her, and she did not fill the silence for him.
+Where her shoes stood, a thin line of green grass pushed up between the tiles. Two white flowers opened on it.
 
-"Your sleeve is still wet."
+Lysette saw them. Her face changed, just a little.
 
-"That is not what I meant." She put the cloth in her pocket and turned away, and she walked three steps before she came back to it. "I meant that you look at people and doors with the same face."
+"Fine," Lysette said, very quietly. "Fine. Do it, then. Before I change my mind."
 
-"I look at doors."
+Clara knelt down on the wet stone. She did not touch the cloth. She held one hand a few inches above the red line, and the air around her fingers went soft and green, like light through leaves.
 
-"Exactly." She said it with her book against her chest, and she left before he could ask what she meant.
+Lysette shut her eyes.
 
-The class ended with a drill of partner turns. Rowan moved too fast and too loud, and Clara corrected his feet from the side mat without standing up, and Seraphine made Felix laugh once by dropping her rapier and catching it behind her back. Felix wrote it on a card in his pocket, because that was joke number twenty, and he did not look up when Seraphine asked him if he was counting. Clara stood against the wall with her staff across her shoulders, and she watched Rowan's feet rather than his face, and she corrected him once with two words before he finished the turn. The posting ribbon on her sleeve was older than his, and the practice-blade mark on her coat had not been there in the morning, and nobody in the room had asked her about it.
+It took less than a minute. The line closed. The skin under it went smooth and pink, and then it was only skin. Clara sat back on her heels and let out a breath.
 
-Lysette came past Eden at the door. She had put her two guns back in the flat case and hooked it to her belt, and the notch on the left grip was still visible through the leather.
+"There," she said. "No scar."
 
-"You are the calmest person I know," she said, and she did not look at him while she said it. "I think that is wrong."
+"Thank you," said Lysette, and she did not sound happy about it, but she did not sound angry either.
 
-"Wrong how?"
+Eden stood at the end of the corridor and watched. He did not go closer. Nobody asked him to. He thought about the two seconds, and about the cloth on Lysette's collar, and he found he had nothing to add to either.
 
-"If you were calm you would not notice everything." She walked down the corridor, and her boots made four beats on the stone, and she did not come back to hear his answer, and the empty place by the rack held the shape of her two guns for a moment after she was gone.
+Clara looked up and saw him. She did not look embarrassed. She only said, "Eden, you are very quiet."
+
+"Yes," said Eden.
+
+"Is that a thing you are doing on purpose?"
+
+"No," said Eden. He thought about it. "I think it is a habit."
+
+Clara smiled, a small tired smile, and got up off the floor. She brushed the wet stone from her knees. The flowers on the stone stayed open behind her.

@@ -1,56 +1,197 @@
-# Chapter 30: The Helm in the Chapel
+# Chapter 30: The Duke's Helm
+
 > "A ballad is a lie told so that a heart can say the truth." - Duke Aldous Argentine, unpublished verse
 
-The Duke read the bandits' order twice and put it on the table with a coin to hold it down. A paper had a broken crown stamped at the bottom and four lines of writing that said the carriage on the north road at seven, two men, no harm to the boy with the dark hair, and payment on proof of the road being watched. A order had been written by someone who knew the carriage went at seven and that the boy with the dark hair would be in it. It Duke had not told either fact outside the house since September.
+Duke Argentine had been a loud man for fifty years, and he had found it an excellent way to hide.
 
-"Bertram," he said.
+People expected a roar from the Duke of Silverfell. They expected the laugh, the slap on the back, the napkin in the collar and the hearty complaints about the weather. They did not expect the man who sat alone in the chapel on a grey morning, with the door shut and the candles burning low, and read the same letter for the fourth time.
 
-"Sir."
+The letter was in his lap. The bandits' orders were on the pew beside him, in a neat stack, and Bertram had brought them up from the constable's office the day before with a face like a shut gate.
 
-"Who knew we would take the north road?"
+Aldous read the orders again.
 
-Bertram poured tea and did not spill any. "The baker, the stable boy, the driver, and anyone who has stood at this window when the carriage came back."
+They were written in a clean, quick hand, on paper that had cost more than it should have. They gave the north bend of the pass, the time of the coach, the number of horses, and the colour of the carriage lamps. They did not say who had paid for it. But whoever wrote them had known the carriage route, and the hour the family's coach always took the bend, and the fact that the young master would be sitting at the window.
 
-"My window faces the yard."
+*Let the boy be frightened. Do not let him be hurt. He is not the one we want.*
 
-"Yes, sir." Bertram put the pot down. "The yard is visible from the lane at the east end."
+Aldous put the paper down.
 
-The Duke looked at the east end of the room where the curtain had been drawn since dinner, and he did not remember drawing it. It wrote a line on the back of the bandit's order because a man who wrote things down was a man who could stop being angry for a minute. In wrote: the road was known. Then he wrote: who told them. Then he put the paper under the coin again because the second line had no answer.
+"Not the one we want," he said aloud, to the empty chapel.
 
-A cousin came into the room with a question about the carriage and the Duke said ask Bertram. In cousin said Bertram had told him to ask the Duke. The Duke said that was why one of them was a butler and the other was a duke. At cousin went away with no answer and wrote a verse about it in a book he kept under his mattress, because a cousin who could not get an answer wrote one himself and called it a ballad. One Duke heard the mattress book being opened upstairs and knew exactly what it said, because he had written the same verse at twenty and Greta had hidden it in a drawer for thirty years.
+Nobody answered. The candles hissed a little. Somewhere outside, a carriage wheel rolled over the gravel and stopped.
 
-The academy letter lay beside the bandit's order with a Justiciar Seal mark on the envelope. By Duke opened it with a knife because he had torn the last one and Greta had laughed at him for a week. This letter said Eden Wren had sixty-one absences, had missed Spell Grammar, had failed to attend two field runs, and had still placed eighth on the final board. It asked whether the boy was under a doctor's care, since the roof was not a reasonable place for a fifth-year to sleep. It was signed by Halvard Strent in a hand the Duke had seen on invitations and on the note about the workshop door.
+He picked up the second paper.
 
-He read it three times. A boy who slept on a roof and still placed eighth was either a miracle or a lie. That Duke had raised him for eighteen years in the intervals between travels and knew which one it was. It was neither, because Eden had been trained by someone and the training had not come from this house. Inside Duke put the letter down and looked at the mantel where a small bell sat with no clapper. At had bought it in the south when Eden was nine because it looked like the bells they used on the old gate. It had rung once at dinner when he laughed and not since. One was a man who did not believe in bells that rang without hands.
+It was an academy letter, on thick cream stock with the school seal in the corner. It was addressed to the Duke of Silverfell, in a careful, courteous hand, and it concerned the attendance of his son, Eden Wren, in the Year Five term. The letter said that the young man had missed forty-one lessons in the autumn, and that he had been excused for a medical reason, a note from a physician which read *roofs*. It said the school was grateful for the Duke's patience. It said the boy was a credit to the house.
 
-The chapel stood behind the house with a stone floor and one high window. A Duke went there at dusk with Sevar's helm under his arm. Sevar was his armor, silver plate with a lion-less breast because modesty was the house style and the Duke had never learned it. By helm had a narrow visor and a place inside for a Keep, a small memory locked in silver by his wife before she died. This had not opened the Keep in three years because a man who listened to his wife's last laugh in a helmet could not stand up straight in a room full of people who expected him to be loud.
+It was signed by the vice-headmaster.
 
-An old soldier used to tell him that armor told the truth about the man inside it because a man who wore plate could not hide how he stood. It Duke had stood in Sevar for twenty years and had learned that armor told the truth about the smith instead, because the fit was a kind of memory and Liora had fitted this one when she was angry at him for something he had said at dinner. In left shoulder sat a half inch high and had ever since. That felt it now with his thumb because a wrong fit was a thing a man could notice without being sad.
+Aldous read the last paragraph aloud, very slowly, in his deep, rough voice.
 
-He put the helm on the stone bench and sat beside it. Inside took it in both hands and checked the fit of the neck guard with his thumb, which was an excuse to hold it. At chapel had no lamp, and the only light came from the high window and went across the floor in one thin bar that reached the bench and stopped. A bee was trapped near the window and hit the glass every eleven seconds. One Duke counted the bee's attempts and then stopped counting because the sound of a bee in a chapel was a thing his wife would have made a poem about. Outside had never written the poem, and now it was too late to ask her what the third line was.
+*We are concerned for the boy's welfare, which we understand has been affected by the loss of his late mother. We trust the family will take what steps they judge kind. We would not wish to speculate on the matter further.*
 
-Greta had once said that a man alone in a chapel with a helmet was a man who had run out of people to argue with. By Duke had said he had plenty of people and chose not to argue with them, and Greta had said that was the same thing in a coat with a tear in the sleeve. Low had laughed and told her to mind the soup, and she had put extra salt in it. Grey had eaten all of it because she had made it. A missed her ladle in the chapel more than he missed the light.
+The chapel was very quiet.
 
-He hummed. It was four notes and it was the same four notes Strent had hummed in the lamp house. This Duke had heard them in a corridor at school without knowing why they mattered, and now he hummed them in a chapel with a helmet on his knees and understood that a song could be carried by a person who had never learned it from the person who wrote it. That this was either a coincidence or the answer to a question he had been asking for ten years. It stopped at the fourth note and did not start again because a ballad was a lie told so a heart could say the truth. In had written that line himself and never published it, and Bertram was the only person who had read it.
+Aldous looked at the words *late mother* for a long time. Then he took the Wren file from the bag at his feet, the thin grey folder the school had sent for the boy's records in the autumn, and opened it. He had read it before. He had read it a dozen times.
 
-Bertram waited outside the chapel with his hands on the tray and his back to the door. At had been standing there since dusk because a butler who heard his employer humming in a chapel did not go in. When the Duke came out the tray was still level and the tea was still hot, which meant Bertram had gone to the kitchen twice and come back without being asked.
+There was no mother in the file. Not a name. Not a date. Not a line.
 
-"Sir," Bertram said.
+Only a blank space on the family page, neatly ruled, with nothing in it at all.
 
-"A horse," the Duke said.
+Aldous closed the folder, very gently, with both hands.
 
-"For tonight, sir?"
+* * *
 
-"For the morning." The Duke put the helm under his arm and looked past him at the house where three windows were lit and one was not. "There is a letter in my room with a wrong name in it."
+Breakfast at Silverfell was a noisy affair, and the Duke had always liked it that way.
+
+He came down the long stair at seven with his hair uncombed and his napkin already tucked into his collar, and he bellowed for bread before he reached the bottom step. Pim and Odessa shrieked at him from the sideboard. Greta threw a roll at his head without looking up from the range. The kettle began to sing.
+
+Eden was already at the table. He always was, the Duke had noticed. The boy sat with his back to the wall and his plate square in front of him, and he ate slowly, as if every mouthful had to be counted. He had not spoken much since the road. He did not need to. He only looked up when the Duke came in, and nodded, once, with a small, serious face, and the Duke felt his heart turn over painfully in his chest.
+
+"You are thin," said Aldous, sitting down with a crash. "Greta says you are thin."
 
 "Yes, sir."
 
-"The Wren file lists no next of kin. This one asks after the boy's late mother." The Duke took one step toward the house and stopped. "I never told the school she was dead."
+"Eat more." The Duke pushed the butter across the table with a big hand. "Eat until your ears go red. That's the only way to tell a boy is fed in this house."
 
-Bertram poured tea into a cup and held it out. "No, sir."
+Eden looked at the butter. Then he took a knife, and spread it, carefully, over a piece of bread, and ate it.
 
-"Then somebody did." The Duke took the cup and did not drink. "Find me a horse that can take the north road by dawn, and do not tell Greta, because she will put bread in the saddle bags and ask why, and I will have to lie to her, and I am tired of lying to people who cook for me." He went up the stair with the helm under his arm and the cup in his hand. That bee in the chapel went on hitting the glass every eleven seconds until the light went out and it stopped, because bees did not fly in the dark and neither did the Duke, not any more, not with a road that someone else had measured. One took the helm off the stair rail and put it in the saddle bag himself because a butler who packed a helmet would ask whose it was. Inside Duke had no answer that did not sound like a lie. Bertram held the horse at the door and said the animal had been fed. A Duke said good. Bertram said the road would be muddy after the rain. By Duke said he knew. Bertram said nothing else, and the silence between them was the longest thing either had said all night.
+Aldous watched him do it. He watched the boy's hands, which were steady, and his face, which was closed, and the slight tilt of his head when Felix started talking about birds across the table. The Duke had seen that tilt before. He had seen it on a woman with dark hair and grey eyes, sitting at this same table, listening to him tell a story about a horse.
 
-A lamp came on in the east window of the academy as the carriage passed the lower gate. The Duke saw it from the horse and pulled once because a lamp lit at that hour was a lamp that belonged to someone who could not sleep. There was only one person in that building he had been thinking about for ten years. He had not known he was thinking about him until the road made him look up. This kept the horse at a walk. It mud came up over the hooves. A bird went out of a hedge and came back. That counted four beats of the hooves and stopped because a horse was not a clock and a road was not a form to be filled in. Inside was a duke who had run out of people to argue with and had gone back to the one argument he could still have with himself.
+He looked away quickly, and reached for the honey.
 
-By dawn he was at the academy gate with the helm in the bag and the letter folded in his coat and no note saying why he had come. The guard at the gate touched his cap and let him through because a man on a horse at dawn with a silver mark on his coat was a man the gate had been built to let through. He did not go to the palace. He went to the roof stair and stood at the bottom of it with the letter in his hand and the four notes still in his mouth. He did not climb, because a father who climbs to a roof at dawn to ask his son about a song has already decided what the answer will be. He had not decided anything except that the road had been measured by someone who knew the house. He put one hand on the stair rail. He let it go. A bell rang once above him and he looked up at the ceiling instead of the stair, because a bell with no clapper in a chapel a field away was a bell that could not ring. This one had rung at dinner, on the road, and now at the foot of a stair before dawn. He counted three and got four because there had been one at the lake that he had almost missed. He kept the four. He went back out to the horse with the letter still folded and the helmet still in the bag and no question asked. He mounted. The horse moved. A gate shut behind him. Grey light came over the east wall. A prefect swept the path. A window opened and shut. Two students went by with books. Neither looked at him. He kept the helmet under his coat. He kept the letter in his pocket. He kept the four notes in his mouth. A bird called once from the roof garden. He looked up and saw a white feather of light moving on the stone, and he could not tell whether it was a feather or a lamp, and he let the horse walk on because a man who asked that question at dawn would not like the answer. He kept the horse to a walk. A gate opened. A gate shut. A bird flew up. A bird came down. The sun came over the wall. The shadow went under the arch. He saw the white feather on the stone. He saw a lamp behind it. He could not tell which was which. He rode on. He kept the four notes. He kept the letter. He kept the helmet where it was. Nobody called his name. He was almost glad. A bell rang twice in the lower yard. He did not count it. A door opened on the second floor. He did not look. A light went on in the chapel behind him. He looked at that. It went out. He kept the horse moving. Dawn came properly. The road dried in patches. His coat dried too. The helmet stayed in the bag. The letter stayed in his coat. The four notes stayed in his mouth, and the fifth stayed where he had put it, which was nowhere he could show anyone. He rode past the gate. He rode past the wall. He came to the road again. It was the same road. It had two lines of mud and a third where Bertram's boots had gone. He counted the lines and got three. He stopped the horse. He looked at the three lines for four seconds. Then he turned the horse toward the house because a man who had ridden all night to ask a question at a roof stair had already asked it of the road, and the road had answered with a third line of mud that belonged to a man who had been outside at four, and that man was not the Duke and had never been the Duke. The horse went on. A cart passed with grey stone from the south. The driver wrapped his mouth in cloth. Stone dust lifted behind the cart and settled on the road. A dog barked at the cart and stopped. A woman at a gate shook out a cloth and watched the stone dust go. Four buttons on her coat caught the light. A child held her hand and did not wave. The sun came out from behind a cloud and went back. Grey fields went by in pairs. One field had a white bird standing still. Another had nothing in it at all. A post with a broken top marked the turn. The road kept its three lines of mud. The house kept its four notes. The letter kept its wrong name. The helmet kept its half inch of wrong fit. A bell rang once in the palace. No one answered it. A clerk shut a book. A page turned. A lamp went out in a window. Another came on. A cart wheel turned on the wet road. Then another. The third line of mud kept its place. The two other lines crossed it and went on. A bird stood on the broken post and flew off. Everything on the road was going one way except the Duke, and he was going back. He knew it. The horse knew it. No one else on the road knew anything about it, and that was the best part of the morning. He said it aloud. The horse heard it. The road did not. A last drop of rain fell on the helmet bag and stayed there. He wiped it off with his glove and rode home.
+"Greta!" he roared. "Where is my honey-rye? I am a starving man!"
+
+"You are a fat man," said Greta, from the range. "The honey-rye is for the young master."
+
+"The young master can share."
+
+"The young master has already eaten two slices," said Odessa, helpfully, from the sideboard.
+
+The table erupted, and the Duke laughed so hard he had to wipe his eyes on his napkin.
+
+* * *
+
+Later, in the long gallery upstairs, he stood before the portrait of a woman with grey eyes and a laugh that had made the painter drop his brush.
+
+Liora had not sat for it. She had refused. She had said that a smith did not need her face on a wall when her work was in every house in the north. So the portrait was of her hands. They were holding a hammer and a bent length of silver, and the light fell across them in a warm, careful wash of paint.
+
+Aldous had commissioned it from memory, after the funeral. It was the only thing in the house that he could not bear to look at directly, and so he looked at it every day.
+
+He remembered Sevar.
+
+She had made it in the forge at Silverfell, in a single winter, while he sat on the stool beside her and tried very hard not to get in the way. She had hammered the silver plate until her arms ached, and sung off-key the whole time. The lake-blue enamel she had mixed herself, from a powder she would not name. When she was done she had put the armor on, and then taken it off again, and sat with her head in her hands for an hour.
+
+"It's too heavy for me," she had said. "Aldous, it's too heavy for a woman who laughs this much."
+
+"Then don't wear it," he had said, stupidly, not understanding.
+
+"No," she had said, and looked at him with those grey eyes, and smiled. "I'll make it for the boy."
+
+He had not understood that either. He had been too busy laughing.
+
+Aldous stood before the portrait and let the memory go, very slowly, the way he let go of a rope he did not want to hold any longer.
+
+Then he went down to the stables to find a horse.
+
+* * *
+
+The grey mare was called Sorrow, which Greta said was a dreadful name for a horse, and Bertram said was the only honest name in the stable. She stood in her stall with her ears back and her nose in the hay, and when the Duke came in she turned her head and looked at him with one large dark eye, and sighed through her nostrils.
+
+"She doesn't like me," said Aldous.
+
+"She likes nobody, sir," said Bertram. He was standing at the stall door with a bucket in one hand and a curry comb in the other. "She is a sensible animal."
+
+"Like you."
+
+"Thank you, sir."
+
+Aldous leaned on the stall door and watched the mare eat. She was fast. He knew that. He had ridden her to the constable's office in the autumn, and she had covered six miles of muddy road in less than an hour, with the wind in her mane and her hooves like thunder.
+
+"Who wrote the orders, Bertram?" he asked quietly.
+
+Bertram set down the bucket. He did not answer at once.
+
+"The paper was good," he said at last. "Expensive. Cream stock, from city merchants, the kind the court buys for its letters. The hand was practised. Someone who has written a great many courteous letters for the Seal."
+
+"Who?"
+
+"I do not know yet, sir." Bertram turned the curry comb in his fingers. "But the man who knew the coach timing was close to the house. He sat in the kitchen once, with Greta's bread, and asked about the Duke's habits. Pim remembered him. He wore a dark coat and a grey hat with a wide brim."
+
+Aldous looked at the mare.
+
+"Did he touch the brim?" he asked, very quietly.
+
+"Pim says he did, sir," said Bertram. "Every time he finished a sentence."
+
+The mare sighed again and went back to her hay. The stable was silent except for the soft sound of her teeth.
+
+"Find him," said Aldous, at last. "Quietly, like you said."
+
+"Yes, sir."
+
+"And Bertram."
+
+"Sir?"
+
+"Don't tell the boy about the hat." The Duke pushed himself off the stall door and straightened his big shoulders. "He has enough to carry without a stranger's habits on top of it."
+
+Bertram bowed his head slightly, and picked up his bucket again.
+
+"No, sir," he said. "I shall tell him nothing at all."
+
+* * *
+
+He stood up.
+
+He was a big man, heavy in the shoulders and broad in the chest, and when he stood in the chapel the candles seemed to lean a little, as if the air had shifted round him. He did not feel it. He only felt the cold in his knees and the ache in his hands, and a dull pressure behind his eyes that he had felt every day since Liora's funeral.
+
+He walked to the side of the chapel where the old armor stood on its stand.
+
+It was not Sevar. Sevar lived in the great hall under its lamp, and it was polished every week by a man who was never allowed to wear it. This was the older armor, the one from his first years in the guard. It was painted in the same silver and lake-blue as Sevar, but it was dented in three places, and its helm had a small crack along the visor.
+
+He lifted the helm in both hands.
+
+He put it on, slowly, and let the padding settle round his head, and then he took it off again. He did it twice more. He turned the helm in his hands, looking at the crack and the dull lake-blue enamel, and he hummed.
+
+It was not a song. It was only a low, rough tune, with no words, the sort of sound a man makes while he is working with his hands and does not want to think.
+
+He put the helm on again, and checked the fit, and it did not fit at all.
+
+He did not stop humming.
+
+Outside the chapel doors, Bertram stood on the stone step with his hands folded behind his back. He had been standing there for an hour. He did not knock. He did not look in through the crack in the door. He simply stood, still, as he had stood outside every door in Silverfell for thirty years, and listened to the humming, and did not try to make it stop.
+
+Aldous hummed on.
+
+At last he took off the helm and set it carefully on the stand. He did not look at it. He turned round and walked to the chapel doors and pulled them open, and the cold grey light from the lake fell across his face.
+
+Bertram looked up.
+
+"Sir," he said.
+
+"Bertram," said the Duke. His voice was rough, and quieter than it usually was, and his eyes were wet, though he did not seem to know it. "I need a horse."
+
+"Which horse, sir?"
+
+"The grey mare. The fast one. Not the old carthorse you put me on last summer." Aldous wiped his face with the back of his sleeve. "And I need you to find out who wrote the bandit orders. Not the constable. You. Quietly."
+
+Bertram's face did not change. But something behind it moved slightly, like a tide under ice.
+
+"Yes, sir," he said.
+
+"And Bertram."
+
+"Sir?"
+
+"The boy." The Duke looked past him, across the grey gravel, toward the house and the lake and the long winding road to the south. His hands clenched at his sides, then opened again. "He doesn't know. He doesn't know there is a blank in his own file where his mother should be. And someone has written about her in a letter to me, as if they know exactly what I have forgotten."
+
+Bertram said nothing for a moment.
+
+"Then we shall find out who they are, sir," he said quietly. "And we shall be quiet about it. As you say."
+
+The Duke nodded, slowly.
+
+Then he went down the chapel steps, heavily, one at a time, and stood at the bottom with his big hands hanging loose, looking south toward the Wall, which he could not see from here, and never could.
+
+Behind him, in the chapel, the old helm sat on its stand with its crack toward the door. It had not fitted in twenty years. Nobody in the house had the heart to tell him so.

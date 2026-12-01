@@ -1,3 +1,5 @@
+# (Writing a chapter with any AI: read engine/WRITER-GUIDE.md first.)
+
 # Running Anogen with another AI (owner's order 2026-11-25)
 
 The repo is self-contained: instructions (AGENTS.md), settings (engine/models.json, AGENTS.md LOCKED SETTINGS), state (ops/engine.json, story/), scripts (tools/, Python 3 standard library only). Any AI that can do the following can run it exactly as Claude does.
@@ -24,7 +26,7 @@ The repo is self-contained: instructions (AGENTS.md), settings (engine/models.js
 0. Run `python3 tools/start.py` first (it shows the HOLD state, due work, validation errors and the NEXT step).
 1. `git pull`; `python3 tools/status.py`; `python3 tools/engine_state.py next`.
 2. Read ops/blocked.md and ops/decisions.md.
-3. Run one batch; compare chapter quality with the previous chapters (style: story/style/profile.md LEVEL).
+3. Run one batch; compare chapter quality with the previous chapters (style: story/style/style-pack.md, locked).
 4. If quality drops, tell the owner which role is weak (do not silently change locked settings).
 
 ## Entry files, capabilities and self-check (owner order 2026-11-26: any AI can be the brain)

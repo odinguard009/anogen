@@ -1,75 +1,193 @@
-# Chapter 25: The Lintel
+# Chapter 25: Forty Throats
 
-The glass atrium had a lattice of iron bars holding the roof panes. Every bar threw a thin shadow across the floor where the east lamps still burned. Eden came in through the roof lattice using the shadows between the bars and never touched a pane. Below him forty students and guests sat at the long tables with their hands on the wood, and fourteen grey coats watched the four doors. A tall woman in a frost-veined gown stood on the stage with an ice axe in one hand.
+Eden spoke to Lysette fast and low, with his back to the Embers and his eyes on the glass roof.
 
-Ilsabet Rorke had a right arm that was not an arm any more. The grey had come up from her wrist to her shoulder in white lines. Her fingers were twice the size of a woman's fingers. When she moved them the coat seam at her shoulder pulled tight. **[Hrak]**. She lifted the axe and the grey arm swelled until the seam split. A guest at the nearest table made a sound in her throat and put her hand over her mouth.
+"Go down the north stair. Find the Seal guard. Tell them the north door has fourteen grafted men and the Atrium has forty hostages. Tell them not to come through the front."
 
-A man in grey at the south door said the hall was held and no one was to leave. A guest asked why, and the man did not answer because he had no answer that would keep the room calm. Lysette's voice came from the north door saying names in a flat count. The guests who heard their names stood up. The grey coats watched the doors instead of the tables because that was what they had been told to watch.
+"Why not the front?"
 
-Eden stayed in the lattice shadow and counted the hostages. Forty. Two of them were students from the Ten. One was Valerius at the west table with his sword across his knees and his jaw set because he had been ordered not to stand until the king's signal. A man in a plain coat at the back of the hall was looking at an old wall hanging and ignoring the room.
+"Because the front has a knife at every throat," said Eden. "And because they will see the door before they see the hall."
 
-That man was Merrow, and he had known the plan before the plan had been written.
+Lysette stared at him. Her face was white, and her hand was still on the rail. Below, the Embers reached the stair and began to climb.
 
-Lysette came through the north door with two Justiciar guards and stopped at the edge of the light. She did not run to the tables because a run would have made one person into forty. She looked at the white marks on Ilsabet's arm and at the knives at the hostages' throats. She wrote one line in her book with her left hand while her right hand stayed near her case.
+"Go," said Eden.
 
-"How many?" the guard beside her asked.
+She went. She did not run. She went quickly and straight, the way she walked the Committee corridors, and her grey gown caught the lamp light at the stair door, then was gone.
 
-"Forty."
+Eden turned to the glass.
 
-"Are they all students?"
+* * *
 
-"Some are guests." Lysette wrote the number in her book. "One is missing from the first table and I have not found him."
+A Seal guard had carried a bucket up for the fire, and then forgot it on the stairs.
 
-"Forty," she said again to the nearest guard. "One missing. Count again."
+The roof of the Atrium was a lattice of iron ribs and glass panes, each as big as a table. Under it, the hall was full of smoke. The smoke came from the lanterns that had died, and from a thick grey cloud that had been thrown up when the first Ember fired his rifle into the ceiling. It hung over the marble in a low, slow curl.
 
-Eden came down through the lattice shadow onto the stage behind Ilsabet. The black plates rose from his shadow as he moved: boots, legs, chest, shoulders, gauntlets. The helm last with one bell note that the band would have covered if the band had still been playing. The narrow slit showed the hall, and a white thread ran where his face should have been. His aura pressed out one hand deep around him so that the top of the table cloth flat where it had been wrinkled. A grey coat three steps away stopped turning because he felt something he could not see.
+Eden could see the hostages in the middle of the floor. They were sitting in a tight ring, forty people in gowns and coats, with their hands on their heads. Some were crying. Some were very still. Around them, grey-cloth men stood with knives at the throats of the nearest.
 
-He took the first blow on the shield. **[Exa]** opened into the tall flat black shield with the raised ring on the front, and Ilsabet's ice axe came down onto the ring and stuck there for one beat. Eden steered it aside with a turn of his wrist and let the force go through his arm into the stone floor. A slow heavy blow would have pushed him over. This was neither, and he held.
+On a raised stage at the far end, under a huge wall hanging of a white horse, a woman sat in a high chair.
 
-Then he did the move he had kept for ch fifty and had not used yet in the hall. **[Lintel]**. He put the tall shield flat overhead with one hand and drew **[Inead]** from under it in the same motion. The gold light rang one clear note and made the grafts honest: the grey lines on Ilsabet's arm showed where they met the skin. The men beside her stepped back because their own faces looked wrong in that light. One cut from the shield's edge, and the ice axe went out of her hand. The grey arm dropped to her side, and she stood upright and alive because Eden cut the wrist and not the neck.
+She was tall and thin, and her hair was pale silver. Her left arm, from the shoulder down, was not flesh. It was a graft, **[Hrak]**, the Kaldmark frost-graft. It was pale and smooth, and frost-veined lines ran through it, very faint, like cracks in ice. It lay on the arm of the chair without moving.
 
-The hall saw only a dark shape with a gold line under it. The smoke from a broken lamp went up between the tables and the stage. Nobody in the forty could say what they had seen. Seraphine's hand, which had been shaking on the table, stopped. She kept it still after the light was gone.
+Ilsabet Rorke. The Crown of Kaldmark. Eden had seen her name on the list in the dye-works.
 
-Eden walked through the broken glass on the stage edge. The grey coats backed away without knowing why. His aura did the work that a blade would have done in a different room. He shut Inead and folded the tall shield into the lance with one tap. The black opening in the lattice took the axe and the two blades nearest the stage and held them where no hand could reach them.
+Near the stage, among the hostages, a man in a dark coat sat calmly with his hands folded. He was looking up at the wall hanging, as if he admired the stitching. Eden knew the shape of his head. Merrow.
 
-Merrow did not look up from the wall hanging. He put one finger on the painted border and said something in a low voice to the man beside him. The man wrote it down, and neither of them looked at the stage where the Crown of Kaldmark had been disarmed in one motion and left standing.
+Eden looked at the lattice. The smoke was thick under it. The shadows were broken and wide, and there were gaps in the glass where the frames had cracked.
 
-Clara was at the third table with her staff across her knees and a green line along the floor at her feet. Rowan was beside her with his spear low and his shield forward, and neither had stood because the king's signal had not come. Clara had told Rowan twice to wait and he had waited because she had put two fingers on his arm.
+He stepped onto the iron rib.
 
-Valerius had stood. The king's signal had come from the west door in the form of a guard with a white ribbon. The prince drew his sword and put three of the grey coats against the wall with the flat of it while keeping their throats away from the tables. He did not look at the dark shape on the stage because a prince who looked at a thing he could not explain would give it away.
+* * *
 
-The hostages began to move when Lysette called the first table by name. They got up with their hands still in the air and went toward the north door where she stood counting. The grey coats did not stop them because their own leaders were on the floor or in the dark or kneeling with their hands behind their heads. It took four minutes to get forty people out of the hall, and nobody ran, and nobody was cut.
+He called the armor first.
 
-At the north door, Lysette held the frame with one hand and watched the last table empty. She saw the dark shape cross the smoke where a man should have crossed it. She saw the gold line go out under a shield that had been flat overhead. She wrote one word in her book and then another and underlined neither, because a guard was standing beside her and the book had become a thing people read over her shoulder.
+**[Umra]** came over him in one flash of colour and one hard sound. The black plate covered him from boots to helm, and the gold seams glowed faintly in the smoke. The white thread across the helm was the only thing he could see of himself, and he did not look down.
 
-Eden went back through the lattice shadow while the hall was still full of people and noise. The cold had reached his fingers through the gauntlets. The Frost came after the way it always did: first the hands, then the jaw, then the feeling that the room was further away than it was. He dismissed the armor in the upper corridor where no one stood. The black plates went into his shadow without sound. He was a boy in a plain coat again with a bandage on his left hand and a gold light still in his eyes that he blinked twice to clear.
+Then he called the shield. **[Exa]** rose out of his shadow, black and tall, and he lifted it in both hands.
 
-Seraphine was at the east table with her hand flat on a glass. When the gold light went out she turned to Felix and said, "You saw it."
+He held it flat above his head, edge to edge, the way the old drill had taught him. The point of the shield sat well above his helm. The iron ring turned once, slowly, and a thin gold line ran round its rim.
 
-"I saw light."
+Then the gold came up beside his right hand.
 
-"You saw a man in black under it."
+**[Inead]** was called by name. It came out of the air as a line of light, and then it was a blade made of swarming gold motes. It turned in the smoke like sparks in a wind. Its grip was plain and grey.
 
-"I saw light and a shape." Felix put one hand over his eyes and took it away because the hall still had bright spots in it. "If I write shape, your brother will ask me what shape, and I will have to lie or draw it, and I cannot draw."
+He drew it under the shield, close to the iron, so the blade lay flat beneath the top edge.
 
-"Then write light." Seraphine put her own hand over the same glass and left it there. "That is what the clerk will accept."
+**[Lintel]**.
 
-Valerius came past them with his sword sheathed and three grey coats behind him under guard. He stopped at the stair and looked up at the roof where the lattice still held its shadows. He said one word to the guard beside him: "atrium." The guard wrote it on a slip. The slip went into a pile that would reach the king before morning.
+The name came into his mind with the shape of the stance. Shield high, blade low, one line from the shield's top to the blade's point. It was a drill stance. It was the shape of a wall with a sword hidden inside it.
 
-At the top of the stair he met Lysette coming up with the last of the hostages behind her. She stopped four steps below him with her book in her hand and her face turned toward the smoke that still came through the atrium roof.
+He stepped off the rib, through the broken glass.
 
-"Were you up here the whole time?" she asked.
+* * *
 
-Eden looked at the guard behind her and at the forty people going down the stair and at her hands on the book. He said the only true short sentence that would not give him away. "No."
+The glass cut nothing. The armor took it, a little sound, like a finger on a window. He landed on the marble with the shield still flat overhead.
 
-"Where were you?"
+The smoke closed round him. Nobody looked up at once.
 
-"The roof."
+Then a hostage at the edge of the ring saw the dark shape standing on the floor, tall and still, with a gold glint at its right hand. The woman's mouth opened, and no sound came out.
 
-"All night?"
+"There," said a voice from the nearest Ember. "What is that?"
 
-"Most of it."
+The Embers turned. Their knives came up, and the nearest one lifted his rifle.
 
-Lysette wrote nothing and shut the book, and the guard behind her asked if she needed help with it, and she said no, and he stepped back. She looked at Eden's left hand where the bandage showed under the cuff, and at the smoke still coming through the glass. She put the question she had kept for four years back into her pocket with the locket and the handkerchief she had not washed.
+Eden moved.
 
-She took it. She did not follow him into the corridor. She did not ask the second question that was in her face. She went down the last four steps with her red band straight and her book shut, while Eden stood under the east lamp with the Frost in his fingers and the word no still in the air between them. The corridor smelled of smoke and hot glass. The east lamp made one circle of yellow on the stone. He stood in it until his fingers came back. When they did he took the handkerchief from his pocket by mistake and found only the invitation and the black card and the slip with the wrong night. He put them back in the order he had carried them since the dye works. Card. Note. Plan. Invitation. He said the words under his breath and counted them on four fingers. The fingers were warm again, which meant the Frost had gone as quickly as it had come. He made a note of that too because a thing that came and went was easier to plan around than a thing that stayed. The plan was the last because it was the one that mattered least if Lysette was right about being seen. He had decided she was right about most things by the time the hall below had emptied. A prefect came along the corridor and asked if the Ball was over. Eden said it was, and the prefect said the Duke wanted the east door locked. Eden said he would lock it. The prefect said thank you. Eden said nothing. The prefect went away satisfied because a boy in a plain coat with a bandage on his hand was a boy a prefect could believe. He locked the door. He counted the bolts. Four. He went up. Nobody stopped him again. Quiet came up the stair. Dark held the roof. He counted four breaths. He slept.
+He did not charge. He walked, steady and quiet, across the smoke toward the ring. The shield stayed flat overhead, and the blade stayed under it. He did not show the Embers his face, because he had none to show.
+
+The first Ember fired.
+
+The slug hit the shield. It rang like a bell struck with a hammer, and the sound went round the whole hall. The Ember stumbled back, his rifle hanging, and his face was white.
+
+The second Ember lunged with his knife. Eden turned the shield edge toward him. The knife slid off the iron ring and clattered on the marble. Before the man could move, the gold blade came out from under the shield in one short line, and the Ember fell without a cry.
+
+Eden did not look at him.
+
+He stepped over the body and into the ring of hostages. He moved between them slowly, the shield raised, the blade low, the smoke curling round his plate.
+
+* * *
+
+The Embers at the four doors saw him now. They shouted to each other, high and sharp.
+
+"The Vigil! It is the Vigil!"
+
+"No, it is a shadow. It is only smoke!"
+
+Eden did not answer them. He walked toward the stage.
+
+Ilsabet Rorke stood up from her chair. She was smiling, and her silver hair moved in the smoke. Her graft lifted from the chair arm, and the frost-veined lines on it glowed faint and cold.
+
+"You are not a student," she said. Her voice was calm and clear. "I can see your Tenet on you, Vigil. A thin gold line, and a black plate that drinks the light."
+
+Eden said nothing.
+
+"Do you know what I am?" said Ilsabet. "I am the last of the Kaldmark crowns. Your king took my father's land. My graft is what his war gave me." She lifted the pale arm. "It is cold, and it does not hurt, and it is stronger than anything you own."
+
+The graft flashed.
+
+A wave of frost came off it, across the marble. It spread fast, in a white crust, and it reached the edge of the ring of hostages. Two of them cried out. The frost crawled up the legs of the nearest chair.
+
+Eden stepped forward through the frost, and the armor held. The cold did not reach his plate. It only ran off the gold seams and hissed on the marble.
+
+Ilsabet's eyes narrowed. She threw the arm out, and the frost came at him like a white wave.
+
+He lifted the shield flat, and the frost broke on the iron ring.
+
+It was not a block. The frost fell away in pieces, like broken glass, and the gold line on the shield rim went bright for one breath. Ilsabet's face changed.
+
+"You are holding back," she said.
+
+"Yes," said Eden.
+
+He lowered the shield one hand's width. The blade came out from under it, low and fast, and the flat of the gold motes touched the edge of the graft.
+
+The graft cracked. Frost burst out of it in a spray of white. Ilsabet staggered back against the chair, her face white with pain, and the pale arm hung from her shoulder, broken and smoking.
+
+The Embers behind her shouted and raised their rifles.
+
+Eden stopped the blade a finger's width from her throat.
+
+"Stop," he said.
+
+* * *
+
+Silence came into the hall. It came slowly, from the back, moving forward through the smoke like a tide. The Embers at the doors did not move. The hostages did not move. Even the frost on the floor seemed to stop hissing.
+
+Ilsabet looked at the gold blade at her neck, and then at the armor, and then up at the shield held flat overhead. She did not speak.
+
+Her eyes went to the smoke at the back of the stage. There was a small, grey figure there, a girl of about twelve, with a red ribbon in her hair and frost on her shoes. She had a knife in her hand, and she was staring at Eden with wide, frightened eyes.
+
+"Go," said Ilsabet, very softly. "Put it down."
+
+The girl did not move.
+
+Eden looked at the girl. He did not lower his blade from Ilsabet's throat. He only turned his head, a little, toward the girl with the knife, and the gold line on the shield rim went dim.
+
+"Go home," said Eden quietly. "Now."
+
+The girl dropped the knife. It rang on the marble and skidded across the floor. She ran, crying, through the smoke, and was gone down a side stair.
+
+Ilsabet made a small sound in her throat. It might have been a laugh.
+
+"You spared her," she said.
+
+"Yes."
+
+"Why?"
+
+"Because she was holding a knife she did not want to hold," said Eden. He lowered the blade, slowly, and stepped back. "That is not the same as being your enemy."
+
+Ilsabet looked at him for a long time. Then she sat down, very slowly, on the edge of the stage, and put her broken arm in her lap.
+
+* * *
+
+From the roof above, a whistle rang out, sharp and clear.
+
+The north doors burst open. Seal guards poured through, with lamps and rifles and white-cloth armbands, and the Embers at the four doors turned and ran. Some of them were caught on the stair. Some of them dropped their rifles and put their hands on their heads.
+
+In the middle of the floor, the hostages began to stand up. They moved slowly, stiffly, looking round at the smoke and the frost and the dark shape with the gold blade standing by the stage.
+
+Seraphine stood near the back of the ring. Her red gown was smeared with soot, and her hands were pressed together under her chin. They were shaking. Then, as Eden watched, the shaking stopped, and her hands went still, and she looked straight across the hall at him.
+
+Felix stood beside her. He was not looking at the Seal guards. He was looking at Eden, with his eyes very wide and his mouth open a little, as if he had seen a ghost in a painting.
+
+Valerius came through the crowd from the north stair, sword in hand, with three officers behind him. He stopped when he saw the dark armor by the stage. He did not raise his blade. He looked at the shield held flat overhead and the gold blade under it, and his mouth went tight.
+
+"Wren," he said.
+
+Eden did not answer. He lowered the shield at last, and it folded back into his shadow, and the gold blade went after it, a line of light sinking into the air.
+
+Then only the armor was left, dark and quiet, in the smoke.
+
+Near the door, a grey-haired man in a dark coat was walking out with the other hostages. He turned, once, at the wall hanging of the white horse, and looked up at the stitching with a small, satisfied nod. Merrow did not look at the armor. He did not look at Eden at all.
+
+* * *
+
+Eden went back up the rib. He did it the way he had come, one step at a time, through the cold glass and the broken lattice. Behind him the Atrium was loud with voices, and the Seal guards were calling for medics.
+
+At the top, on the roof, he stopped and looked down once more.
+
+Lysette was at the north door, with a Seal officer's hand on her arm and her face turned toward the smoke. She was looking up. She did not call out. She did not wave. She only stood there in her grey gown, with the lamp light on her, and watched the glass roof, the iron ribs, the place where the armor had been.
+
+She had seen too much smoke, and too little of him.
+
+Eden turned away, and the armor folded back into his shadow, and he was only a boy in school clothes standing on a roof in the cold.

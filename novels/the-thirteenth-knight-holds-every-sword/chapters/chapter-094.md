@@ -1,5 +1,153 @@
-# Chapter 94: The Powers
+# Chapter 94: Blank Ink
 
-The emergency powers were signed at the fourth bell by a clerk who. had brought the form from the Seal office in a case with a. brass corner, and the headmaster read the letter out in the hall with. his collar up and his voice flat because a master who read a. letter about powers was a master who had decided not to show what. he thought of it, and the letter said the Seal could now enter. any premises on a written suspicion and could require any student to give. an account of their movements in the week before Founders' Day, and that. a refusal would be recorded on a form with a box for non-compliance,. and a boy at the back asked what non-compliance meant and a master. said it meant not doing what you were told, which was a plain. answer and the one the form wanted, and Eden sat with his hands. in his coat and his head down and counted the words in the. letter as the headmaster read them, and he got thirty-one words for the. powers and four words for the penalty and put the two numbers side. by side in his head, because a number of words was a thing. a person could count without writing it down and a form with two. boxes was a form a clerk could file without asking what the boxes. meant, and he had learned to read forms by counting the boxes since. he was twelve, when a secretary had made him rewrite a 13-B four. times with the word unknown in the creature box, and the creature box. had been the one that mattered then and the non-compliance box was the. one that mattered now, and both boxes had been put on paper by. people who had not been in the room where the thing had happened,. which was how a power got made in a city where the people. who wrote the forms never had to stand in the places the forms. described, and the letter went into the pile for notices on the hall. table and the boys went out to the yard with the ordinary noise. of a drill waiting for them, and the rank board outside had been. rewritten in fresh chalk after the rain and still said eight, and the. eight stood in a straight line that the damp had not touched yet,. and he looked at it for four breaths and went to the drill. because a boy who stood looking at a board too long was a. boy a sergeant would tell to move, and a boy told to move. by a sergeant was a boy whose name went on the next form,. and he had no wish to be on a form that had the. word non-compliance in it, and he took his place at the back of. the column with his hands tucked into his coat, and the drill began.
+The king signed that morning, at nine, in the grey room behind the great hall.
 
-Lysette Hollen stood at the Committee table with the notice in her hand and. her band straight and read the line that named the officers for the. task force, and her name was on it in her mother's hand, which. was a hand she had known since she was nine and had learned. to recognise on forms before she could read the words, and the line. said that Lady Hollen had recommended her daughter for duties connected with the. unmasking of unlawful orders, and the form had a box for the recommendation. and a box for the relationship and no box for what the daughter. thought about being named, and she wrote the hour in her book and. underlined neither, and her mother came up beside her with the case under. her arm and said the task force would sit in the autumn after. the council adjourned and that the first sitting would be about a banner. that had gone missing from a parade and a fire in a grain. street, which were two things that had happened in front of four hundred. people and had been filed by a clerk as wind and by another. clerk as unknown, and Lysette said a task force that began with two. boxes marked wind and unknown was a task force that would spend its. first sitting asking who had written the boxes, and her mother said a. task force that asked who had written a box was a task force. that would find a person, which was how a mother in the Seal. told her daughter that the empty boxes in the files would be read. by people who wanted a name to put in them, and Lysette held. the book shut under her arm because the empty page in the middle. of it was the only thing she had that did not have a. box and did not want one, and she had carried it through a. sweep and a garden and a parade and a hearing that had not. yet happened, and she had made up her mind by the apple tree that the empty page. would say what it said, and now the Seal had written her name on. a form that would require her to speak about the empty page in. a room where her mother sat at a table, and she said she. would serve because a daughter who refused a form her mother had written. was a daughter who would be asked why she had refused it, and. she had no short true answer to that question that did not involve. a boy who had stood in white light in a snow-filled yard, and. her mother said thank you in the voice she used for forms, and. the two of them stood at the table with the notice between them. and the case under the mother's arm and the book under the daughter's. arm, and neither of them said what the first sitting of the task. force would be for, which was how a mother and a daughter agreed. to be in the same room without saying what they would say when. they got there, and the girl went back to the bench with her. band straight and her face set and wrote the word autumn above the. empty page, and the word stayed there with nothing under it, and she. underlined nothing, and the notice stayed on the Committee table where a clerk. would collect it at the end of the day and file it under. appointments, and appointments was a box that had a name in it and. no box for what the name would be asked to do, and she. had been living inside such boxes all term and had learned to leave. the important part in the space between them, and the space went with. her into the evening where the lamps came on in the yard and. the Wall kept its grey line to the south and the apple tree. by the hut had no leaves yet but the grass at its root. was green out of season, and she passed the tree on her way. to the hall and did not stop, because a girl who stopped at. an apple tree in the week before the council adjourned was a girl. who would remember what she had decided there and might change it, and. she had decided and did not want to change it, and the empty. page would go into the room and say what it said and she. would not put a name in it that the Compact had already paid. men to carry through the city on grey cards, and the forms went. into their boxes and the boxes went into their piles and the piles. went into the files where a chief with a brass card would read. them in the morning and choose which ones to send to the school,. and the school would read them at the bell and send a copy. to a house master and the house master would put it on a. desk where a boy at rank eight could see it without wanting to,. and the boy had learned to see a form coming before it arrived. by watching the clerks and the boxes and the number of words in. a letter, and he had been watching since November and had got good. at it, and he had not once been wrong about a form that. was going to carry his name in the box marked other, and the. name in the box marked other was a name the public had decided. was true and the boy had never been asked to confirm or deny,. and he had kept it that way by staying at rank eight and. by keeping his hands in his coat and his head down and his. scarf at his throat where a girl had put it without a word. and taken it back without a word and he had worn anyway, and. the scarf went with him into the hall where the headmaster had already. gone and the notice lay in the pile for appointments and the rank. board outside still said eight in chalk that the damp had not yet. reached, and he took his seat at the back and put his books. on the bench and sat with his shoulders low while the evening bell. struck and the yard emptied and the city went on with its ordinary. noise and its ordinary price for light, and the hook of the day. was small and plain and he kept it whole: the powers had been. signed with thirty-one words and a four-word penalty, a girl had been named. in a box for relationship with no box for what she thought, and. the Concord had been named in a letter from Solmarch as the place. where thirteen nations would sit at a table in the autumn, and the. boy who had no seat at that table had been at rank eight. since November and would still be at rank eight when it happened, and. he had been preparing for it by keeping every important thing out of. a form, and he was not going to start putting things into forms. now, with six chapters left and the envelope still in the safe and. the name still unspoken and the account still open, and the fear stayed. flat where no one could see it, and the number four sat alongside six, twelve and forty. in a head that had kept sums apart since November, and he did not add them because a total would have made. the thing look settled and it was not settled, and it would not. be settled until a room with thirteen people sat at a table and. asked who had put the grey line under the skin of a dead. man's arm and who had paid the clerk to change a number in. two ledgers that had touched on a desk in a palace office, and. the answer to both questions was in books that had been kept apart. for twelve years and had finally been made to touch in front of. thirteen people who had all looked at the table and none of whom. had moved the books, and the boy who had read both books while the clerks were looking. the other way and held what he found in his memory where no. form could put it, and that was how the thing was carried. to the last six chapters of the arc, with the powers signed and. the girl named and the Concord announced and the boy still unseen, and. the city still buying light, and the fine still in the price, and. the books still touching on a desk in the palace office where a. secretary had made them touch without ever writing the word join, and the. clerk who found them in the morning would put them in one pile. because a pile that touched at the corner was a pile a clerk. could not tell apart, and that was the whole of the day, and. it was enough, and the arc went on.
+Eden did not see it. He was not allowed in the room. He read about it that afternoon, in the same newspaper that had called him a silent clerk, beside a long article about the price of coal.
+
+*The king, in his wisdom, has granted the emergency powers requested by the Seal in the interests of public safety. The war budget has been passed by the council in full, after a short debate. Halberg has thanked the king for his trust.*
+
+There was a photograph below the article.
+
+It showed the king on the palace steps, in his long grey coat, with his muffler at his throat and his hands in his pockets. He was not smiling. He was looking past the camera, at something on the far side of the square, and his face was thin and pale and tired.
+
+Eden looked at it for some time. The king did not look like a man who had signed anything. He looked like a man who had been asked to carry a heavy box up a long stair, and had been told the box was empty.
+
+Then he folded the paper, and put it in the bin by the library door, and went to find Lysette.
+
+* * *
+
+She was in the Committee room, with the door open and the lamp off.
+
+She had a letter on her desk, in a thick cream envelope with a red seal. The seal was the Seal's own, and it had been broken very neatly, with a silver knife. The letter was short. Eden could see the single line at the top from the doorway.
+
+*Lysette. You will serve.*
+
+Lysette did not look up.
+
+"I have been named to the task force," she said. "This morning. By a clerk in the palace, who read my name off a list, and asked whether I would like to be addressed as Miss or as vice-chair." She laid the letter flat on the desk, and smoothed it with her hand. "I said I would prefer to be addressed as a witness."
+
+"Did he write it down?"
+
+"He wrote *Miss*," said Lysette. "I did not correct him."
+
+She finally looked up. Her face was calm and very pale, and there was a faint red line on her cheek, where she had pressed her fingers too hard against the brass device.
+
+"My mother was in the palace," she said. "In the anteroom, with Halberg's wife. She did not come to see me. She only sent a note, to say that the task force would begin on the first day of the week, and that I was to bring the book."
+
+"Will you?"
+
+"Yes," said Lysette.
+
+Eden said nothing. He had seen her face when the letter came, and it had not been the face of a woman who was pleased.
+
+She picked up her pencil and turned it over, very slowly, in her fingers.
+
+"Do not look at me like that, Wren," she said quietly. "I am not going to hunt anybody. I am going to sit in a room with the Seal's best clerks and read their replays, and I am going to write down exactly what they show me, and nothing else. That is all the task force has asked. That is all I have ever done."
+
+"And the white light?"
+
+Lysette's pencil stopped.
+
+"I have not written it," she said. She looked at the empty page for a moment, and then at her own hands. They were steady. They had been steady all week, and she did not trust them. "I will not write it until the task force asks me the right question. And they will not know the right question, because they do not know there is a boy standing in it."
+
+* * *
+
+The war budget passed the council that afternoon, without a single vote against.
+
+Halberg came out of the grey room at five, with his face flushed and his whiskers bristling and his big hands clasped behind his back. He was surrounded by a knot of ministers, all of whom were talking at once, and all of whom were smiling. The old man with the crumpled face was not among them. He had gone out of the side door, alone, very early, and had not come back.
+
+Halberg stopped on the steps of the palace, and turned to the crowd.
+
+There was a crowd. There was always a crowd, at the palace, in the afternoon. People stood at the railings with their hats in their hands and their children on their shoulders, watching the great doors open and shut.
+
+"My friends!" said Halberg, in his warm, carrying voice. "The king has heard us! The council has heard us! And the city, my friends, will now be safe!"
+
+The crowd cheered.
+
+It was not a loud cheer. It was thin and uncertain, as if people were not yet sure whether they had been told something good or something frightening. But it rose, and fell, and rose again, and the band on the far side of the square struck up a brisk march.
+
+Halberg lifted both hands. He smiled. He looked, for a moment, almost kind.
+
+Then his eyes moved along the railings, slowly, face by face, the way a man counts a crowd for a purpose he has not yet told it.
+
+They stopped on a figure at the far corner, by the lamp post.
+
+It was a man in a grey coat, with a small brass lantern on his lapel and a face like a baker's. He was holding a cup of coffee in both soft hands, and he was smiling up at Halberg with great warmth.
+
+Halberg raised his hand, very slightly, in greeting.
+
+Kell raised his cup.
+
+* * *
+
+Okoru was waiting for them at the drill hall door, with his one arm folded and his stick leaning against the frame.
+
+He had heard. Everybody had heard. The news had come up the hill from the palace with the evening post, and the whole school had read it by supper, and it had gone round the school like a cold draught under every door.
+
+"They have asked for you by name," said Okoru.
+
+"Yes."
+
+"To stand at the door of an old hall, in front of the peace party, and the Volkhovar men, and the firm, and Halberg's guards." The old man's one good eye was narrow. "Do you know what that is, Wren?"
+
+"A trap."
+
+"It is the oldest trick there is," said Okoru. "You put the thing you fear in the place where everybody can see it. Then they all look at it, and not at what is happening behind it." He unfolded his arm, slowly. "They want the Vigil standing in the doorway, so that every man in that room can point at the boy in grey and say, *there, that is the danger*. And while they are all pointing, somebody will walk round the back."
+
+"Then I will not stand in the doorway."
+
+"You will," said Okoru flatly. "Because if you refuse, they will send the letter to the Seal, and the Seal will say the Vigil is a coward, and the king will sign the rest of the powers before the end of the week. You cannot refuse, Wren. You can only choose the door."
+
+Eden said nothing for a while. The cold of the drill hall seemed to have settled in his bones.
+
+"Choose the back one," said Okoru. "Go in through the river wall, the way the water goes. Let them look at the front for as long as they like." He picked up his stick. "And take the girl with the list. She will count the men at the back for you, and she will not be frightened of the dark."
+
+* * *
+
+Eden heard the rest of it that evening, from Felix, who had been on the palace railings with a bag of chestnuts and a face of perfect innocence.
+
+"The peace party has asked for a meeting," said Felix, cracking a nut with his thumb. "At Solmarch. In the old hall, by the river, where the peace treaty was signed twenty years ago. It is to be a conference on the stones."
+
+"Which stones?"
+
+"All of them," said Felix. "The Volkhovar stones, and the firm stones, and the grey stones in the lower city, and the ones in the cellars under the old quay." He popped the chestnut into his mouth. "The peace party wants the Seal to stop the grafts. The war party wants the Seal to arm the cadets. And the Volkhovar house wants the peace party to sign a treaty that says the stone is only a lamp."
+
+"And who is going to chair it?"
+
+"Ambrose Kell," said Felix, dryly. "He has been invited as an observer. The firm is named in the letter, too. The firm is a *valued partner in the search for peace*, according to the letter. Halberg wrote it himself, on his own paper, with his own pen."
+
+Eden said nothing.
+
+He was thinking about the many things the page could not say. Who had signed it. Where the cellars were. Why a clerk who had died last autumn had put his name to a bill for stone. He was thinking about the page from the ledger, torn and smudged, with its last line in pencil. *Pay Volkhovar's men first. The Seal can wait.*
+
+He was thinking about the soft hands of Kell, which had never once held a tool, and about Kell's soft hands, round a cup of coffee, and the way he had raised it to Halberg on the palace steps.
+
+He was thinking about a meeting in an old hall, by a river, where two sides who wanted the same stone would sit across a table from each other, and shake hands, and sign their names.
+
+"When is it?" he asked. His voice came out flat and steady, the way it did when he was reading a list.
+
+"The first week of the next month," said Felix. "At Solmarch. Under the royal seal, with the king's blessing, and Halberg's personal guarantee." He looked up, and his silver eyes were very grave. "They are going to be sitting in one room, Eden. All of them. And they have asked the Seal to send an escort."
+
+"Who?"
+
+Felix turned the chestnut shell over in his fingers, slowly.
+
+"The Vigil," he said. "They have asked for the Vigil. By name. Your name, Eden, is written in the letter. *The cadet E. Wren, to guard the delegation, and to keep the peace.*"
+
+The chestnut shell snapped in his fingers. Felix looked at the pieces for a while, as if they might be able to tell him something.
+
+"The peace party will meet at Solmarch," said Felix quietly. "And they want the boy who counts to stand at the door."
+
+* * *
+
+That night, Ysolde sent a note by the post boy, folded very small and sealed with plain black wax.
+
+It said only one line, in her neat grey hand.
+
+*The old hall at Solmarch has three doors. Only two of them are on the Seal's plans.*
+
+Eden read it under the lamp in the dormitory. The room was quiet, and cold, and smelled of wet boots. With Felix snoring softly in the bed by the window, and the boy in the next bed turning over in his sleep with a murmur about bread. He read it twice. Then he took out his notebook and drew three small squares on a clean page, in a row, and wrote the word *Plans* beside the first two.
+
+He left the third square empty.
+
+Then he folded the note and put it inside his coat, with the sample stone and the blank form and the torn page from the ledger. He lay back on the bed and looked at the ceiling until the lamp went out, and the dark came down over the room like a lid.

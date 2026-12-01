@@ -9,7 +9,7 @@ Use this before writing any fight. One line per mechanic: what the reader SEES, 
 | Inead | A gold sword of plain light, one clear note when drawn | Veil faces turn to glass and the grey body shows; one cut ends a Veil | Light shows him; an ache behind the eyes |
 | Lintel | Shield held flat overhead, Inead drawn from under it in one move | One cut from cover; must take a blow on the shield first | Needs a first blow and a roof of cover |
 | Lampwick | Inead's light shows a thin seam | The blade follows the seam | Needs light and a seam |
-| Osk (Felix) | One arrow, total quiet | A single silent shot | One arrow |
+| Osk (Felix) | One shot, total quiet | A single silent rifle shot down the path he hears | One shot per breath |
 | Citation / Witness (Lysette) | Ghost-light replay of a past moment; one of her two guns comes up | One short heavy slug goes on the exact spot the replay showed | Needs a still place; headache; short range; one slug per gun before the gauge refills |
 | Ithe (Rowan) | Gold burst from the spear tip | Burns Husks back, throws hard shadows | Leaves him cold; makes him easy to see |
 | Wyl (Clara) | A green line along a crack | Blows come back into her | She feels each blow |

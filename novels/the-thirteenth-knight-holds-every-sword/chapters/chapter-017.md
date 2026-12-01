@@ -1,109 +1,187 @@
-# Chapter 17: One Finger
+# Chapter 17: A Finger's Width
 
-Valerius sent a note to the yard before the duel with one sentence in his own hand: first touch, no courtesy. The clerk read it aloud and the crowd understood that the prince had asked for a real fight. Okoru looked at the note for three seconds and put it in his coat without saying what he thought of it, and his jaw worked once because he had stopped chewing too early the day before and had regretted it.
+At breakfast Felix was in a bad mood.
 
-The second day of the duel began with the same chalk line and a different crowd, because a loss that looked decided was worth watching twice. Valerius stood five steps north with **[Kest]** in his hand. Eden waited south of the mark with the lance case across his back and his left hand still wrapped in Lysette's cloth.
+"Seraphine has started a new count," he said, pushing his porridge around the bowl. "On Lysette. She says Lysette is hiding a secret, and the count is how many times Lysette has looked at you this week."
 
-"First touch," the clerk said again, and the judges wrote the hour. The crowd went quiet because they had come to see a prince take his answer back.
+"What is the number?"
 
-Eden had spent the night with the bandage on his hand and the duel in his head. He had woken before the bell with the exact touch already placed, the way a person knows where a door frame will be before he puts his hand on it. He had not told Lysette, and she had not asked. That was the kind of quiet between them that was beginning to have a shape.
+"Seventy-one." Felix put down his spoon. "Seventy-one, Eden. I have been counting Lysette's glances for two days, and I have only got to thirty-four, and I am a good counter. Seraphine is cheating."
 
-The clerk read the hour aloud and the judges copied it. The crowd settled into the particular quiet of people who have bought a place to see something decided. A vendor sold honey cakes at the west rail. The sound of his coins was louder than the fighters until the master at the north table lifted one hand. Lysette stood where she had stood yesterday with her book closed, and Rowan stood beside Felix with a strip of chalk on his sleeve from helping mark the line. Seraphine sat on the rail with her legs swinging and her eyes on Valerius rather than Eden.
+"Why would she cheat?"
 
-Valerius did not wait for the bell this time. He came across the line on the first beat with the square guard low and the point at Eden's coat. Eden gave ground three steps and put the tall shield between them. The ring caught the blade and steered it into the empty air over the judges' table. The master at the table put his hand over his papers, and Valerius saw it and did not smile.
+"Because she is a princess and she always wins," said Felix gloomily. He picked up the spoon again. "Good luck today. I will be on the bench. I will be very quiet, and I will not count anything at all."
 
-"You used the wall yesterday," Valerius said. "Today use yourself."
+The second duel was on Wednesday, at the same hour, in the same yard.
 
-One tap on the ring opened the lance into a tall flat shield, and Eden kept it low. "I am."
+The chalk lines had been raked smooth. The bell hung on its post at the north end, and it was polished so that it shone. Okoru sat on the west bench with his bag of almonds, and two judges sat beside him, and Lysette sat at the far end of the bench with her black book open on her knee.
 
-Valerius dragged his blade once and spoke the ruling. A thin pale wall stood between them, thinner than yesterday's third wall because he had spent less breath on it. Eden stepped into it with his shoulder and felt it give. He went through with half a step of force, and the wall broke behind him. The crowd made a sound and Valerius drew a second line at once, and Eden went around it instead of through. The two of them were suddenly close enough that the square guard touched the ring.
+She did not look at Eden when he came out. She looked at the bell.
 
-It was not a blade fight. Two people measured each other with steel and a wrapped hand, and neither wanted blood. The judges had written first touch in large letters because a duel without blood still had to end somewhere.
+Valerius was already on the earth. He stood at the north end with his greatsword resting on his shoulder, the way a soldier rests a spear on a long march. He did not look tired. He looked as if he had slept well for the first time in a month.
 
-The prince attacked from the left. Eden yielded to the right. Six steps of chalk lay behind him. He counted those steps and saw that the prince had changed his footwork: on the first day the prince had moved in straight lines because a ruling made straight lines. Today he moved in short arcs because he had learned that Eden turned away from a charge. Eden had noticed that too, and he had decided what to do with it before the bell, and now he did it.
+"Wren," he said. "You are standing differently."
 
-He showed a small weakness. He let the shield hand drop one inch, and his left side opened. Valerius took the opening because he was honest and because a prince who waited too long would look afraid. The blade came in fast and straight at the open place. Eden turned on his front foot and let it pass where his ribs had been. He put the butt of Exa into the joint behind the prince's knee with his right hand. **[Hinge]**. The prince's leg stopped for half a beat, and Eden stepped past him. The crowd saw the move because it was plain, and Okoru stopped chewing on the west bench before the bell.
+"I am standing the same."
 
-The judges did not call it. A duel needed a touch, and a stopped knee was not a touched body. The sheet had no box for a joint held half a beat. Valerius knew it too, because he came again without resting the leg. Rowan said under his breath that the prince was stronger than yesterday, and Felix wrote that down as a fact rather than a joke.
+"No. You are standing like a man who has decided something." Valerius lowered the sword point to the earth. "Good. Let us see what it is."
 
-It still was not enough. Eden needed the touch to land at a specific moment, and Valerius was still moving. The judges' bell was in the clerk's hand waiting for a signal from the north table. Eden let the prince recover and come again, and this time he did not turn away. He put the shield across his chest and took the blow on the ring. His bandaged hand went numb from the fingers upward. He counted two breaths through the numbness because counting was easier than the other thing.
+Eden took his place at the south end and lifted the practice lance. It was the same lance as before. The wooden tip was wrapped in worn leather, and the grip was smooth in the same two places.
 
-The prince forced him back to the southern mark, and the blade neared his sleeve. Eden let it come closer than he wanted because the bell had to ring on the exact touch. One finger's width. He had said it the night before, and he had meant it, and now he had to make it true before the crowd who wanted a prince to win.
+He thought about the touch.
 
-The bell sounded with one finger of space left between steel and cloth.
+He had to lose. He had to lose cleanly, with the bell ringing on a touch that the judges would count without argument, and he had to do it without letting anybody see him choose it. If he lost too early, the judges would see a boy who gave up. If he lost too late, they would see a boy who had fought well and been caught by luck. Both of those would bring questions.
 
-The yard went quiet in a way that a yard did not usually go quiet. Then it broke into the sound of people standing up and not knowing whether to cheer. The judges wrote it down, and the master at the north table called the point. Valerius brought his blade down and stared at the gap.
+The touch had to come at the right moment. It had to be a finger's width from the truth.
 
-"You did it again," he said.
+The bell rang.
 
-"I lost."
+* * *
 
-"You lost on purpose." Valerius's mouth was tight. The crown seal on the pommel caught the light as his hand shook once. "Yesterday I thought it was contempt. Today I know it is worse."
+Valerius came in hard. His walls were gone, but his pressure was not, and the **[Injunction]** still hung in the air of his stance.
 
-"What is worse?"
+He did not draw any lines this time. He did not need them. He walked straight toward Eden across the centre of the yard, and the greatsword came up in both hands, and the point went low, then high, then low again, in short, tight strokes.
 
-"You could beat me and you choose not to." Valerius sheathed the blade, and the small sound carried. "A man cannot accept that kind of loss. You shut a door in his face."
+Eden met the first stroke with the lance. The second stroke he turned aside. The third hit the wooden shaft and sent a jolt up through his wrists.
 
-Eden tapped the ring once. The tall shield shut into a black lance and went into its case. His left hand was still numb and the cloth Lysette had tied was damp where his wrist had sweated. He did not touch the bandage because the numbness was data and data did not need a audience.
+He gave ground.
 
-Rowan stepped into the ring and stared. "You let him touch you."
+He let his heel slip on the earth. He let his shoulder lift a little too high. He let his breath come short. It was not a lie, exactly. It was a small weakness, placed carefully, the way a man leaves a door unlocked to see who will come through it.
 
-"Yes."
+Valerius saw it. Eden could tell from the way his eyes narrowed.
 
-"On purpose?"
+"Good," said Valerius quietly, from the middle of the yard. "Now I will show you what I can do."
 
-"Yes."
+The sword came round in a wide, clean arc.
 
-"That is stupid." Rowan said it loudly, and then he saw Valerius's face on the north steps and lowered his voice. "That is very stupid."
+* * *
 
-Felix drew a square on a card. "Twenty-five."
+It was honest. That was the worst thing about it.
 
-"It is not a joke," Seraphine said from the rail. She looked at the north steps where Valerius had gone with eleven people following him. "He knows."
+Valerius did not feint. He did not try to trick Eden into a wrong step. He simply came forward with the full weight of a trained duellist behind every stroke, and each stroke was exactly where it should be to take a touch.
 
-"Knows what?" Rowan asked.
+Eden could not hide from it. He could only move, and turn, and wait.
 
-"That Eden could take him." Seraphine folded her arms. "That is why he is angry."
+He pivoted on his left heel, the way he had before. The sword passed close, close enough to stir the cloth of his sleeve. Valerius followed the turn at once, and his sword came back around fast, and the flat of it struck Eden's lance so hard that the wooden shaft bent in his grip.
 
-Rowan thought about that for four steps. "If I could beat someone and did not, would that be kind?"
+The lance shivered. It did not break.
 
-"No," Lysette said from the bench. "It would be a theft."
+Eden stepped back, one pace, two. His back was nearly to the stone bench. He could see the judges' faces, pale and still in the morning light. He could see Okoru, with an almond halfway to his mouth.
 
-Felix looked at her. "You said a word I do not know."
+He could see Lysette.
 
-"It means taking something without asking." She put one hand over the bandage in her lap. "He took Valerius's choice."
+She was leaning forward on the bench with her pencil stopped above the page. Her face was white. She was not writing.
 
-Seraphine came down from the rail and stood beside them. "That is the most honest thing anyone has said about him today." She looked at Eden. "Are you going to tell me why you did it?"
+Eden looked away from her.
 
-"No."
+He had a finger's width to find.
 
-"Good." She turned away. "I dislike answers that sound like lessons."
+* * *
 
-The clerk came past with the sheet of rulings and asked Lysette to sign as a witness, and she signed without reading because she had watched the whole thing and did not need the paper to remember it. She wrote the time under her name because a record without a time was a story, and the clerk took the sheet away to the north table where the judges were already arguing about the wording of the third ruling.
+Valerius struck again. The greatsword came down at an angle, aimed at Eden's shoulder, where a judge would count a clean touch.
 
-Lysette crossed the yard with her book open and her pen ready. She stopped in front of Eden and looked at the bandage instead of his face. "Sit."
+Eden let it land.
 
-"I am standing."
+He did not block it. He did not move away. He let his shoulder take the flat of the blade, and he let his body rock with the blow. The impact went through him like a hammer blow, and his breath went out of his chest in one hard rush.
 
-"I am not asking." She indicated the bench, and he obeyed. She took his bandaged hand and unwound the cloth and looked at the fingers. The fingers were pale and did not move when she told them to. She wrapped it again, tighter this time, and she did not say anything about the tightness. He did not say anything about it either.
+It was not a deep touch. It was barely a touch at all. But it was clear, and it was real, and it would be counted.
 
-The prince returned before the crowd had gone. He stood three steps away with his hands behind his back. He looked at Lysette's hands on Eden's wrist, and then at Eden.
+The judges' heads came up together.
 
-He said his father knew Eden's name and that he would force the answer next time.
+Valerius's sword stopped in midair, a hand's width from Eden's shoulder. He had seen it too. He had seen the touch land, and he knew exactly what it meant.
 
-Eden looked at the north steps where the eleven people had waited. "There will not be a next time."
+Eden did not look at him. He looked at the bell.
 
-"That is not your choice." Valerius turned and went up the steps. The eleven people followed him at four steps, and the yard broke into noise after he was gone.
+It was still swinging, very slightly, on its post at the north end. The clapper had not moved yet.
 
-Lysette tied off the bandage and tucked the book away. "He will ask again."
+Eden counted. Once. Twice. The bell's shadow lay across the earth in a long pale bar.
 
-"I know."
+He stepped forward, one pace, toward the centre of the yard, and held the lance out. He did it smoothly, with the last of his breath. The wooden tip came to rest, lightly, against the front of Valerius's chest.
 
-"You said that yesterday."
+The bell rang.
 
-"Yesterday was a different question." Eden studied the earth where the last sweep had left a white mark. "Today he asked who taught me."
+It rang loud, clear, and final, and the judges' voices came over it at once.
 
-"What will you tell him?"
+"Touch," called the first judge, sharp and certain. "Valerius. The shoulder. The bell is for the Crown Prince."
 
-On the walk back to the hall, Rowan asked why he had not taken the win, and Eden said there had been no win to take, and Rowan said a finger's width was not a loss, and Felix said the judges had written touch and that was a loss in the only language that mattered. Seraphine said the judges wrote what they were told to write, and Felix asked who told them, and she said the crown told them, and Rowan said that was not an answer, and she said it was the only answer that kept her brother from looking stupid, and nobody spoke for six steps.
+Valerius stood very still, with his sword lifted.
 
-"Nothing." Eden got up and put on his coat. The bandage pulled at his wrist. He noted the pull as data and put it with the other data he filed away. "A book taught me," he said, and Lysette wrote it down. She underlined book twice because she knew a lie when she heard one and she was going to keep it anyway, and the book went under her arm with the page still open to the line about the book. Eden walked beside her with his wrapped hand in his pocket and the number eleven in his head and the word contempt still in the air behind them, and the hall door shut with four flat beats, and Eden counted them because the counting had started in the morning and he had not found a reason to stop, and the bandage on his hand held while he counted, and the bell for afternoon class rang once and then again for the second time in the hall.
+Then he looked down at the wooden tip against his chest, and his face went red, and then white, and then very hard.
+
+* * *
+
+"You held back," said Valerius.
+
+He said it in a low, flat voice, while the judges were still arguing about the points. The yard was loud with the sound of the crowd standing up on the benches above. Nobody could hear them except the people close by.
+
+"No," said Eden.
+
+"You did." Valerius stepped closer, until the greatsword's point was resting on the earth between them. His grey eyes were bright and furious. "You let me think you were weak. You let me strike. You put your own shoulder into my sword so I could see the touch, and then you stood there and let the bell decide."
+
+"You won the second point," said Eden. "You took the first."
+
+"I know what I took." Valerius's jaw was tight. "And I know that a finger's width is the only thing that stopped me winning this entire duel. You waited for it. You planned it. I can see that you planned it."
+
+"Yes," said Eden.
+
+Valerius looked at him for a while, and then he looked away, across the yard, toward the north gate. Eden did not follow his gaze. He watched the bell instead, and counted its last slow swings. Nobody on the benches moved.
+
+Valerius's mouth went hard.
+
+"My father knows who you are," he said, very low. "So do I. I have known for a year."
+
+Eden said nothing.
+
+"Next time," said Valerius, "I will make you show them."
+
+He turned and walked away across the earth toward the north end of the yard. He did not look back. The crowd on the benches parted to let him through, and somebody began to clap, uncertainly, and then stopped, as if they had thought better of it.
+
+* * *
+
+Okoru came down from the west bench as the crowd began to leave. He stopped beside Eden and offered him the paper bag of almonds. Eden shook his head. Okoru took one himself and bit it in half.
+
+"Cleanly done," the old man said. He did not say what he meant by it. He only looked at the bandage, and at the chalk on Eden's sleeve, and then at the north gate. "Keep the lance tip where you put it, Wren. The next man who sees that will not be so polite."
+
+He walked away with the bag under his one arm, and did not look back.
+
+Lysette came across the yard with a roll of white bandage under her arm.
+
+She had her Committee face on. It was cold and tidy. She stopped in front of Eden and held out her hand, palm up, the way she had held it out for the pass card.
+
+"Give me your hand," she said.
+
+"It is not hurt."
+
+"Your knuckles are bleeding. You gripped the lance too hard. I saw it from the bench." She took his hand before he could argue, and turned it over, and looked at the red marks across his fingers. "Idiot," she said, very softly.
+
+"It is only a scrape."
+
+"It is a scrape that you chose." She began to wind the bandage round his hand, tight and quick. She pulled it too hard, and he felt it, and she did not stop. "You did not have to let him hit you. You did not have to make him so angry."
+
+"I had to lose," said Eden. "Cleanly."
+
+"I know you had to lose. I was there. I wrote it down." Her voice was sharp, and her hands were not steady. "I wrote down the time, and the touch, and the exact width of your lance tip from his chest. Do you know how hard it is to write a finger's width, Wren? I had to measure it against my own pencil."
+
+Eden looked at her bent head. Her braid had come loose from its pin, and a strand of platinum hair had fallen across her cheek.
+
+"You did well," he said. He said it plainly, the way he said things he meant.
+
+"I did not do anything."
+
+"You wrote it down."
+
+"That is what I do." She tied off the bandage with a short, hard knot. She still did not look up. "It is not the same as doing something. It is only remembering."
+
+She held his hand for a moment longer than she needed to. Then she let go, quickly, and stepped back, and put the bandage roll under her arm again.
+
+"Go and wash," she said. "You smell of earth and chalk. The Committee does not allow boys who look like that to walk the corridors."
+
+"Is that a rule?"
+
+"It is now," said Lysette, and she turned on her heel and walked away across the yard, with her black book clasped tight against her coat.
+
+Eden looked down at his bandaged hand. The white cloth was tight across the knuckles. It hurt a little, which was honest.
+
+He thought about the bell's shadow lying across the chalk, and about a finger's width, and about the grey shape at the gate. He could not decide which of them he would have to explain first.
+
+Across the yard, the north gate was closed. Only the bell hung on its post, quiet now, with its shadow lying still across the chalk.

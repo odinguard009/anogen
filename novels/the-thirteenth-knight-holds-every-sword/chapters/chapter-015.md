@@ -1,125 +1,189 @@
-# Chapter 15: The Bakery
+# Chapter 15: The Lower City
 
-Sunday was the day Eden went into the lower city. He took the west gate because the guard there changed at three and never counted anyone twice. He wore a plain coat with no school pin and carried no case. The black lance stayed in the shadow of an alley where it would not be seen.
+On Monday morning Eden left the school by the back gate, the one that nobody watched because it led only to the river.
 
-Lysette waited at the gate with her Committee book in her hand. "You are going out," she said.
+He had a plan. It was a simple plan. He would walk down to the lower city, look at the house on Tanner's Row where the Embers were said to meet, count the windows and the doors, and walk back up before the bells for lunch. He had done it once before, in the autumn, alone. Nothing had happened. Nobody had seen him.
 
-"I am going for a walk."
+He reached the river path and turned left, toward the old bridge.
 
-"Off campus."
+He had gone perhaps two hundred steps when he heard the footsteps behind him. They were quick and light, and they stopped each time he stopped. He did not turn round.
+
+He turned left again, into the lane between the coal yards, and walked faster.
+
+The footsteps sped up too.
+
+Eden stopped at the corner of the coal yard wall, under a line of wet washing, and waited. A moment later Lysette Hollen came round the corner, out of breath, with her black book in one hand and a pass card in the other.
+
+"Off-campus pass," she said. "Required for any student leaving the grounds in lesson time. Show it to me."
+
+"I do not have one."
+
+"Then you are in breach of the Committee's regulations." She held up the card. It had the school seal in one corner and a blank line for a name. "I am issuing you one. You will sign it."
+
+"You followed me."
+
+"I was walking to the bridge. You happened to be walking to the bridge." Her face was pink with the cold, and her breath made small white clouds. "Sign the card, Wren. Or I will have to write down why you are in a coal yard in lesson time, and I do not think you will like the reason I write."
+
+Eden looked at the card. Then he looked at her.
+
+"Go home, Lysette," he said.
+
+She did not move. Her chin came up, the way it always did when someone told her what to do.
+
+"No," she said.
+
+* * *
+
+They walked down into the lower city together.
+
+The lower city smelled of tar and river mud. Its streets were narrow and crooked, and every wall was covered in old paint and new chalk. Some of the chalk was children's drawings of boats and dogs. Some of it was a small red rose, drawn quickly, with its petals folded in. Eden walked past each rose without looking at it. He had learned that people who looked at a mark too long were the ones the mark was for.
+
+Eden walked in front. He did not take the short way. He went along the river wall for a long stretch, then up a steep set of stone steps, then down a lane so narrow that two people had to turn sideways to pass. He stopped twice to look at nothing. He stopped once at a shut window and looked at his own reflection in the dirty glass until he was sure she had stopped too.
+
+Lysette did not complain. She kept her distance, three steps behind, and she wrote in her book while they walked. Once she laughed, very quietly, at something he had not heard.
+
+"Why are we going the long way?" she asked at last.
+
+"There are people in this part of the city," said Eden, "who will look at you wrong."
+
+"I am a Committee officer. I have a pass."
+
+"They do not care about the pass."
+
+She stopped walking. He stopped too, and turned round.
+
+Lysette's face was white and sharp in the grey light. She looked past him, down the lane toward the rooftops, where a line of red cloth hung between two chimneys like a flag. There was a rose stitched into the cloth, dark red and old. She had seen it before. He could tell from the way her mouth tightened.
+
+"Tanner's Row," she said quietly. "That is where you are going."
+
+"No," said Eden. "I am going to buy bread."
+
+"Then why did you take the long way?"
+
+She stared at him. Then she shook her head slowly, the way a person does when a sum is wrong in a way they did not expect. Behind her, a door opened a crack somewhere, then shut again, and a dog barked once at the sound.
+
+"You are going to buy bread," she said, "in a street with a rose painted on every wall, alone, in lesson time, with no backup and no pass. And you took the long way round so I would not see where you were going."
+
+"I like the long way."
+
+"Because you did not want me to know."
+
+"I like the long way," said Eden again.
+
+"Because you think I would get hurt."
+
+Eden did not answer that. He did not need to. She saw his face, and something in her own face went very still, like a bird that has heard a cat.
+
+"You are an idiot, Wren," she said at last, very softly. "A cold, clever, careful idiot. Come on. Show me the windows. I will count the doors."
+
+* * *
+
+They did not go to Tanner's Row.
+
+Eden led her the other way, down a sloping street where the houses leaned together and the washing hung low. He did not explain. He only walked, and she followed him, and at last they came to a small brick building at the corner, with a bakery sign painted over the door in blue and gold. The paint was faded, but the shop was warm. A line of children stood at the open door, waiting for bread.
+
+The moment Eden stepped into the lane, the children turned.
+
+"Mister Roof!" shouted the smallest one, a girl of about six with a runny nose and a red scarf. "Mister Roof is here!"
+
+"Mister Roof!" shouted the boy beside her, bigger, with a torn cap. "Mister Roof, you said you would bring the sweets!"
+
+Eden stopped. He did not look at Lysette. He looked at the children, and he said, in a voice that was quieter than he had expected, "I did not say that."
+
+"You did!" said the girl, outraged. "You said it last time, when you gave us the crusts!"
+
+"That was not a promise."
+
+"It was a promise," said the boy with the cap. "You said you always keep your word, and then you ran away before we could ask you the question."
+
+Lysette had come to stand at Eden's shoulder. She looked from the children to Eden and back again, with her black book held tightly in both hands.
+
+"What question?" she asked.
+
+"Whether he was coming back," said the girl.
+
+Eden said nothing. The children looked up at him, all of them, with their red noses and their bright, hungry faces. Behind them the bakery door swung open, and a warm smell rolled out into the cold street. Somebody inside was singing a slow, cheerful song in a language Eden did not speak.
+
+He went up to the counter.
+
+The baker was a broad, grey-haired woman with flour on her arms and a suspicious face. She looked at Lysette's red band, and her mouth went thin. Then she looked at Eden, and her expression changed, very slightly, and softened.
+
+"You again," she said. "I thought you had gone for good."
+
+"No," said Eden.
+
+He bought a loaf of brown bread and four rolls. He paid for them with coins from his coat, and he counted them out carefully on the counter. He did not take the bread. He handed the paper bag across to the girl in the red scarf, and she took it in both arms as if it were made of gold.
+
+"For the children," said Eden to the baker. "All of them."
+
+The baker nodded slowly. Her eyes went to Lysette, and then back to Eden's face, and she said nothing more.
+
+* * *
+
+Lysette did not speak until they were out of the bakery lane, walking back up the sloping street with the sun coming through a gap in the clouds.
+
+"You paid for bread," she said, "that you did not eat."
 
 "Yes."
 
-"I am coming." She wrote something in the book and shut it. "Committee business. I am checking the lower city wards."
+"I saw your hands. You did not touch it. You only counted the coins." Her voice was flat, careful, the voice she used when she was taking notes. "You have never once in your life bought something for yourself in front of me."
 
-"You will see things you should not see."
+"I buy bread for myself."
 
-"Then I will write them down." She walked beside him through the gate before he could say anything else. The guard touched his cap to her red band and did not look at Eden at all.
+"Not in front of me," said Lysette. "I would have seen."
 
-The lower city smelled of wet brick and bread. The streets were narrower here, three times the old maps but crowded enough that a person could disappear in twelve steps, and the mana-lamps hung low over the doors. Lysette kept two steps behind him and pretended to read her book. Eden knew she was watching his hands because she had done it in the maze.
+Eden thought about that. He did not know if it was true. He did not know whether it mattered.
 
-He did not go to the Ember cell first. He went to a bakery on a corner where the ovens ran all day and the windows were fogged with steam. When he pushed the door a bell rang once and six children looked up from a table at the back.
+"They know my name," he said, after a while.
 
-"Eden," one of them said, and then all of them said it. The smallest one slid off the bench and came to him with flour on her hands.
+"Who does?"
 
-"Is it Sunday?" she asked.
+"The children. I came here in October. I bought bread for them, once, and told them to keep it. They have been waiting for me to come back ever since." He looked up at the grey sky. "I did not know they would remember. I did not think about it."
 
-"Yes."
+"You never think about it," said Lysette quietly. "That is the trouble with you, Wren. You do things for people, and you never think about it, so nobody ever knows what it costs."
 
-"Then you are late." She took his hand and pulled him to the counter. The baker, a wide woman with her sleeves rolled to the elbows, put a loaf on the board in front of him without asking.
+They walked on in silence for a few steps. A tram went by at the top of the hill, bell ringing. Its wheels sparked on the rails.
 
-"He pays on Sunday," she said to Lysette, who had stopped just inside the door. "You must be the one who writes things down."
+Then Lysette stopped, and held out her hand, palm up.
 
-"I am." Lysette held out her hand and the baker took it. The flour on her fingers came off on Lysette's palm, and Lysette looked at it instead of wiping it away.
+"Give me the pass card," she said.
 
-"Six children live above the ovens," the baker said. "Their mothers work the night shift at the cloth mills. He pays for the bread and never eats it." She put a second loaf on the board. "Today he looked tired, so I added honey."
+Eden gave it to her. She took her pen out, signed her own name on the back of it, and then wrote, very carefully, under the blank line, *Eden Wren. Permitted to walk the lower city in the company of a Committee officer.*
 
-Lysette looked at the baker and then at Eden. "How long has he done this?"
+She handed it back.
 
-"Two years," the baker said. "Since the mills closed the night shift and the mothers started working the early one. He came in one Sunday with a coin and said six loaves, and I said six loaves was too many for one boy, and he said he was not eating them." She wiped the counter with her forearm and left a clean streak in the flour. "I asked no more after that. A person who gives bread to children does not need questions."
+"That is a truce," she said. "It is not a pardon. Do not confuse them."
 
-Lysette looked at Eden. "You pay for bread you do not eat."
+"I will not."
 
-"The children are hungry."
+"Good." She put the pen away, and her mouth twitched at one corner. "And next time you want to count windows, you will tell me first. Or I will come and count them for you, and I will be much more annoying about it."
 
-"That is not what I asked."
+* * *
 
-"It is the answer."
+That night, Eden lay on his bed in the dormitory with the window open an inch, and listened to the bells of the old city ring the hours.
 
-She wrote it down, and the smallest girl leaned on the counter to watch the pen, and asked if the book was a spell, and Lysette said no, it was a record. The girl said a record was a spell that only worked on paper, and Lysette said that was a very good description and wrote it down too.
+At midnight the Landlord began to complain.
 
-Eden paid with a coin from his coat and left the loaves on the counter. The baker wrapped two small pieces in cloth for the children to carry, and she did not tell him to come back next Sunday because she knew he would. Lysette watched all of it with her book open and her pen still, and outside the bakery she said, "You are not the boy I thought you were."
+It was the same as always. The Landlord's voice was deep and bored and cross, rolling through the dream like distant thunder. It complained about the draught. It complained about the noise of the Tutor's chalk on the board. It complained that the roof was leaking, and that the rent had gone up, and that nobody ever paid on time.
 
-"Which boy did you think I was?"
+Then, in the middle of a sentence, it stopped.
 
-"One who skips class because he does not care." She looked at the bakery window where six children were eating the bread he had paid for. "You care so much you have to hide it in a different street."
+The silence was sudden and total. The grey hall in Eden's dream went very still. The Tutor's chalk stopped scratching. Even the cold draught in the corners seemed to hold its breath.
 
-Eden walked on. "Do not write that."
+Eden stood in the middle of the hall. He could feel something enormous turning its head toward him, slowly, in the dark beyond the door with the silver hairpin in its keyhole.
 
-"I already did."
+"I promised someone," said the Landlord at last.
 
-"Cross it out."
+Its voice was quiet now, almost gentle, and it did not sound like a landlord at all.
 
-"No." Lysette put the book under her arm. "I will keep it until you tell me why you hide it."
+"Who?" asked Eden, in the dream.
 
-They walked past the cloth mills where the early shift was letting out, and women in grey coats came into the street with their sleeves wet to the elbow and their hands wrapped in cloth, and Lysette counted seven of them before she noticed she was counting and stopped. One woman dropped a bundle and Eden picked it up and handed it back before she had turned round, and she said thank you to the space where he had been, and Lysette wrote that down as a fact about him and not about the woman.
+There was no answer. There was only the long, heavy silence, and the faint sound of a bell very far away, ringing a note that was not quite a fourth above the last.
 
-The Ember cell had a room above a dye shop three streets east. The door had a new lock with oil on the hinge. Eden stopped in the shadow of the next building and put two fingers on the wall. Lysette stopped beside him and did not ask what he was doing. He waited for the shift change, and when two men came out and went east he went up the stair with Lysette behind him. He opened the door without a sound because he had tapped the shadow under the latch twice while climbing the stair.
+When Eden woke, it was almost dawn. The window was still open an inch. The old city was grey and cold below.
 
-The room held four men and a table of papers. One of them had grey veins running up his neck, and Eden counted them before he moved. He did not use a blade because there were children in the next room and a wall between them that was thin. He did not want the man with grey veins to turn and see Lysette standing in the door. He opened a black opening in the shadow behind the first man and pushed the man into it feet first. He shut it, and the man was gone without a sound. The second man swore and reached for a pistol. Lysette put one heavy slug into his wrist, and his hand went down. The third and fourth men looked at the grey-veined man, who had not moved. Eden saw why: the veins were not a graft on skin, they were the skin, and the man had been turned from the inside for months.
+He lay still. He could hear the first carts going down to the river, and a gull crying on the chimney.
 
-"That one is not a man," Lysette said.
+He lay still for a long time and tried to remember who the Landlord had promised.
 
-"He was."
-
-Eden opened a black opening under the table and took the papers into it. He shut it before anyone could see where they went. The grey-veined man moved then, and his hand closed on the table edge and crushed it. His eyes were grey without any clean light at all, because there was nothing left of the eyes to change.
-
-Lysette stepped back into the door. "Do not let him reach the children."
-
-Eden put the tall shield between them and took the blow on the ring. The force went through his arm into the wall and cracked the plaster behind him. He did not strike. He opened a black opening in the man's own shadow as it fell across the floor, and the grey body went into it up to the waist. He shut the opening on the rest, and the thing stopped because it had nowhere to stand. Lysette fired the last slug into the seam at its neck where grey met coat. The body went down on the boards and lay still.
-
-The smallest girl came to the door with a piece of bread in her hand and held it out to Lysette, because a person with a book was a person who might be hungry, and Lysette took it and thanked her and put it in her pocket instead of eating it, and the girl seemed to understand, because children who live over ovens know that bread can be saved. She went back to the table and the others made room for her, and the baker turned a tray of loaves out of the oven with a clatter that made everyone look up and smile.
-
-The room was quiet after that. Eden closed the black opening and the two men he had taken were not in the room. Lysette reloaded with hands that were steady because she had done this before. "Are they dead?"
-
-"No."
-
-"Where are they?"
-
-"In the dark."
-
-"Good." She looked at the grey body on the floor. "This one is dead."
-
-"Yes."
-
-"I will write it as an Ember with grey veins, not a Veil." She wrote it while she said it. "If I write Veil the clerk sends a form and the wrong people come."
-
-"Write what you saw."
-
-"You keep saying that." She shut the book. "I am beginning to think it is the only thing you know."
-
-Eden folded the tall shield back into the lance with one tap and put it in the case, and his wrist hurt where the force had gone through it. He did not say anything about the pain because it was data and data did not need an audience.
-
-Walking back through the lower city the sky went dark early, and the mana-lamps came on one by one along the street. Lysette walked beside him with her hand near her case and her book under her arm. She stopped at the bakery window and looked at the six children eating honey bread under the steam.
-
-"Why did you not tell me about them?"
-
-"You did not ask."
-
-"That is the third time." She put her hand on the window and wiped the steam with her sleeve. "The fourth time I will not ask either."
-
-Eden stopped walking. "I wanted them to be a place I went alone."
-
-"Now you know why that is not possible."
-
-"Yes."
-
-They went on. Lysette stopped on the bridge over the canal and looked down at the water where the mana-lamps made three lines of yellow, and she said that she had been angry at him all afternoon and could not say why, and Eden said she had seen the children and the room above the dye shop and the bread, and she said that was a reason to be angry, and he said it was a reason to be many things. She threw a stone into the canal and watched the rings move, and she said the stone had been a mistake and the rings were not, and he said nothing because there was nothing that needed saying.
-
-At the west gate the guard touched his cap again, and Lysette wrote the time in her book, and Eden said nothing. When they reached the school he went up the roof first and she went to her room. The dream came at midnight with the Tutor's board and the locked door and the silver hairpin, and the Dragon was complaining about rent when it stopped in the middle of a sentence.
-
-"I promised someone," it said.
-
-Eden counted four breaths in the dark. "Who?"
-
-The Dragon did not answer, and the hairpin in the keyhole turned once by itself. The dream went quiet enough that he woke before the bell, and the trowel was still in the herb bed with its handle pointing at the door and its blade buried in the green stem, and he looked at it for four breaths before going down, and the word Perrin stayed in his mouth where it had been since the lamp-house, and the dream did not come back, and he slept until the first bell for once and woke hungry and went down the stair to class there.
+He could not remember. But he found that he was thinking, very clearly, of a girl with grey gloves too big for her hands, and of a pass card with two names on the back of it, and of a small hand reaching out, palm up, waiting.

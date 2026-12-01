@@ -1,22 +1,139 @@
-# Chapter 48: The Grey Arm
+# Chapter 48: The Crown
 
-The Crown leading the attack stood in the burning tents and Eden had. to reach him before the boy died. He put the plan into four short lines and said it once, because. a plan said twice in a fire was a plan that would be. heard by the wrong person. The tents stood in three rows with a gap between the second and. third. Harrow was in that gap with a conscript boy on his left and. a knife in his right hand. The arm on his other side was not an arm any more. It had swollen grey inside the sleeve and the sleeve had split from. cuff to shoulder. The grey flesh closed on a tent pole and bent the pole in. two. "**[Grask]**," Harrow said, and the word came out with the smell he had. known in the lamp house and the garrison yard and the dye works,. sweet under cold. Halvard Strent stood in the yard with teachers moving under his hands, sending. them from one task to the next with a calm that had no. hurry in it. He had arrived before anyone had called him. Nobody in the camp could say when he had come. Smoke went low across the ground and hid the feet of the tents.
+Halvard Strent was already in the yard when Eden came out of the stable.
 
-Eden counted what the card gave him. Place: the gap in the second row. Foe: Desmond Harrow, grafted, grey arm. Stakes: the boy. Clock: the tent would fall in four breaths. He went in under the smoke with his hood down and his hands. tucked into his coat. A Husk came at him from behind a guy rope and he put. one hand on the rope's shadow and tapped twice. A black opening took the thing to its waist and he shut it. on the rest. Grey dust fell on the sand and the rope burned through where the. thing had been and the tent above it began to lean. That was the clock starting. Four breaths, he thought, and began to count them.
+He stood at the head of a line of teachers, on the ash-covered cobbles by the well, in a long dark coat that was not even singed. The teachers had come up from the capital with the Seal's cart, and they were pale and sweating, and most of them were holding some kind of weapon they did not know how to use. Strent was not holding anything. He had his hands folded behind his back, and he was speaking to them in a low, calm voice, the way a headmaster speaks to a class that has seen a fire.
 
-Harrow saw him before he reached the gap. The grey arm moved first and the man moved after it. It went out across the space between them and closed on Eden's shoulder. with a grip that had no fingers in it he could feel. The grey flesh tightened and the breath went out of Eden's chest in. one push. He counted one. The grip lifted him half a step off the ground and turned him. so that he faced the boy, and Harrow said something about the bottom. of the world in a voice that came from the right place and. the wrong depth. The smell came with the words. Eden put his free hand on the shadow of the leaning tent where. it lay across the sand and tapped twice. Nothing happened. The tent had not fallen yet and its shadow was still a tent's. shadow and not a door. He counted two. The grip tightened again and his coat tore at the shoulder.
+"Four to the east fence," he was saying. "Two to the kitchen step. Dr. Vail, you will stay with the children. Do not look at the smoke. Look at the person in front of you."
 
-Harrow came closer with the knife still at the boy's throat. The boy had stopped struggling because the grey arm had hold of his. coat and the knife had hold of his neck and there was no. room left in him for either. His eyes were on Strent across the yard, and Strent was looking at. him with the same calm he had used to send the teachers to. their tasks, which was a thing Eden noted and filed without understanding, because. a man who could organize a burning camp in four minutes was a. man who had known the fire was coming. Harrow said the boy's name. It was a common enough name and Eden had heard it at the. roll that morning. The grey arm tightened once more and the boy made a sound that. was air going out under a door, and Eden counted three.
+"Sir," said one of the teachers, shaking. "How did you get here so fast?"
 
-The tent went over. It did not fall slowly. One guy rope burned through and the whole frame came down at once,. and its shadow moved with it across the sand in one long sweep. Eden tapped the moving shadow twice as it passed under his hand and. a black opening opened in it where the tent had been, wide and. flat and black. The grey arm kept its grip and the whole of Harrow went into. the opening feet first because a thing stands where its shadow stands, and. the canvas came down on top of the opening and the sand went. up in a grey cloud. Eden came out of the grip with his coat torn and his breath. coming back in two pulls. He counted four. The space to the boy was clear for four breaths and he took. them. He went through the cloud with his hands out and found the boy. standing where he had been left, with his coat torn at the back. and his hands up in front of his face. Eden put one hand on the boy's shoulder and turned him away from. the fire and pushed him toward the south path where the cook was. waving a ladle above his head. The boy ran. Eden did not look at him after the first step because a person. who watched a child run was a person who could not watch the. shadow behind him, and the shadow behind him had just put a man. through a door and would put him back.
+"I walked," said Strent, and smiled.
 
-The canvas moved. Eden had expected the opening to close when the tent settled, because an. opening that had been cut in a moving shadow had no right to. stay open once the shadow stopped moving, and he had counted on that. as the end of the fight. The canvas moved again and a grey hand came out from under it. with the knife still in it. Harrow came out after the hand with his coat burning along one side. and his grey arm wider than before. Each use of the arm had greyed him further and the grey had. reached his neck now and gone up under the skin of his face,. so that the face that had been a man's face at the roll. call that morning was a man's face with a grey shape under it. that showed when the light moved. He came out of the canvas without hurrying and put the knife back. where it had been, on the throat of the boy, who had not. got away after all because the south path had doubled back on itself. in the smoke and run him into the second row and into the. arms of the thing that had been chasing him. The boy stood still again. The knife went against the skin under his jaw and a thin line. of blood showed there.
+Eden stopped at the edge of the yard, with the smoke in his throat. He had seen Strent in the classroom, at the front of the room, with his chalk and his sad, polite voice. He had not seen him calm in a fire. There was something wrong with that calm, and Eden could not yet say what it was.
 
-Eden went polite and quiet, which was what he did when a plan. had failed and he needed four more breaths to make another one. He put his hands where Harrow could see them and stepped into the. light of the burning tent so that the Crown could count him as. one unarmed boy and not a thing in black plate behind the smoke. He asked Harrow what he wanted, and he asked it in the flat. voice he used for masters and kings and people who could write a. form about him, because a plainly asked question bought time and time was. the only thing the card had not given him. Harrow told him. He wanted the name of the boy's mother, and then the name of. the boy's father, and then the name of the house that had sent. the boy to this wall, and he said each question with the knife. still at the throat and the grey arm hanging at his side like. a tool that had been put down between jobs. Eden did not answer any of them. He let the questions come because a man who was asking three questions. was a man who was not using the knife for four breaths, and. four breaths was what he needed to find the next shadow. There was none under the boy. There was none under Harrow's boots where the sand was bright with the. fire. There was one behind Harrow, where a line of fire had burned along. the ground and left a dark strip between the second and third rows,. and it was narrow and it moved when the wind moved, and it. would not hold a door for long.
+Strent turned his head. For a moment his eyes met Eden's across the ash. They were grey and mild and very attentive. Then he looked away, back to the teachers, as if Eden were only another cadet in the smoke.
 
-Strent came through the smoke from the yard with two teachers behind him. and stopped at ten steps. He did not shout. He said Harrow's name in the same voice he had used to send. the teachers to their tasks, in the voice he used for a student. who had turned up late to a class, and he said that the. boys were to be released and that the matter would be dealt with. by the proper office. Harrow laughed at that and the laugh turned into a cough that brought. grey up into his mouth, and he wiped it on his sleeve with. the arm that was not his. Strent did not move closer. He put one hand up and the teachers stopped where they were, and. he stood with his coat straight and his hands quiet while the knife. stayed at the boy's throat. It was the calmest thing in the burning camp and Eden noted it. as a fact and put it beside the other fact, that Strent had. been there before anyone had called him, and he kept both in the. column where the unboxed things went and did not try to join them. yet.
+"Wren," said Strent, without turning round. His voice was soft and pleasant. "Keep your head down. Not every man who counts is standing where you can see him."
 
-Valerius came in from the south with Lance One behind him, a group. of senior students, and a pale wall ahead of it. The wall stopped at the strip of dark ground because a wall needed. stone under it and the sand there had burned to glass. Valerius saw the knife at the boy's throat and saw Harrow's grey arm. and saw Eden standing in the light with his hands open, and he. made a sound that was not a word and took one step forward. with his sword up. The teachers behind Strent drew their blades. Lysette came past them with a gun low and her face set and. stopped when she saw the knife, because a slug at six steps would. have gone through the boy before it reached the Crown, and she had. learned to count the cost of a shot before she spent it. She wrote one word in her book. Wait. The word went under the hour and she underlined it once, and the. pencil stayed in her hand and the gun stayed low, and the camp. held its smoke and its fire and its thin line of blood under. the boy's jaw while the Lance came to a stop behind its wall. and the Crown with the grey arm stood in the gap between the. second and third rows and looked at all of them with a face. that had half turned to grey.
+* * *
 
+The Crown came up the north road an hour after midnight.
 
-Eden kept his hands where they were and counted the seconds between Harrow's. breaths. The count went four, five, six. Each breath moved the grey up the Crown's neck by a little, and. each movement made the face under the skin less like a face a. teacher would have spoken to at morning roll, and the teachers behind Strent. stopped looking at the boy and started looking at the arm instead. A teacher who had taught Eden grammar in the autumn term put one. hand over his mouth and took it away again. The cook's ladle went down from above his head and the cook stood. with it at his side in the south path, with forty students behind. him who had been counted and recounted and were now being counted a. third time by a man with one arm and a stick, and the. third count had come out forty as well, which was the only number. in the camp that had stayed still all morning. Eden put that number beside the knife and beside the grey arm and. beside the fact that Strent had been there before anyone called him, and. none of them sat together in a row, and he stopped trying to. make them sit. The smoke came low across the gap again and hid the boy's boots. and the knife went on doing its work without a sound, and the. Crown waited for an answer to a question he had asked four breaths. earlier and would not ask again, because a fanatic who had come this. far did not need to repeat a question when the answer was written. on the face of the boy in front of him.
+Eden did not see him come. He heard the singing first, a thin, high, cracked sound, as if a man were trying to sing in a cold church. It came from beyond the burning gate, and it did not stop. The Husks in the lane turned toward it as one body, and went quiet, and waited.
+
+Then the gate fell in with a crash of sparks, and the Crown walked through.
+
+He was tall and thin, and he wore a long coat of dark red, torn at the hems and stained with soot. He walked with a slight limp, as if one foot had been broken long ago and set badly. His hair had once been black. Now it was grey at the temples and grey along the crown of his head, and the grey was spreading. His face was narrow and bright-eyed, and his lips moved constantly, singing the same flat, rising song that Eden had heard in the tunnel.
+
+The song went up and down through his chest, grating like a saw through wet wood, and the teeth in Eden's jaw ached with every line of it. Eden had heard many voices in his life, and none like this one.
+
+His left arm was not his own.
+
+It was the arm of the grafted man, long and pale and mottled with grey, stitched at the wrist with coarse black thread. It hung at his side as if it did not belong there, and every few steps its fingers twitched.
+
+"Harrow," said a voice at Eden's shoulder. It was Okoru's. He had come up from the north side, through the smoke, and his face was black and his one arm hung at his side. "Desmond Harrow. Crown of Gallowmarch, the old one. He was thrown out of the north for what he did to the grafting houses. He came here to wait for the fire."
+
+"Where is the Seal officer?" asked Eden, low.
+
+"Dead at the gate," said Okoru. "The cart came in without him. Strent came with the teachers, and nobody saw him climb out of anything." He wiped his face with his sleeve, and it came away black. "Do not trust the cart. Do not trust the teachers, either, until they stop smiling."
+
+"He is grafted," said Eden.
+
+"He is more than grafted," said Okoru. "Be careful. He does not feel pain. He only feels the song."
+
+* * *
+
+Harrow saw Eden at once.
+
+He stopped in the middle of the burning lane, and turned his bright narrow face toward the stable, and his song broke off in the middle of a line. He tilted his head, like a bird.
+
+Eden had come round the far side of the stable while the Crown spoke, through the smoke and the tangled ropes of the fallen tent. The canvas was hot under his palm, and the stones beneath it were hotter. He kept low. He kept his breathing even, the way Okoru had taught the cadets to breathe on the stair.
+
+"You," he said, pleasantly. "You are the one who keeps the old road open."
+
+Eden said nothing.
+
+"I know you," said Harrow. "I saw you in the tunnel, by the fire, with your little oil can. You poured the path for us, did you not? Very kind. We have been walking down it for a week, and you never once stopped to say hello."
+
+"Who sent you?" asked Eden.
+
+Harrow laughed. The sound was high and cracked, like the singing. "The Tailor sent me," he said. "The Tailor sends everyone. Ask the grey man in the mess hall. He will tell you about the stitches." He lifted his grafted arm. The fingers spread, and the grey skin rippled, and a low, wet sound came out of the seams. "Now come here, boy. I have been waiting a long time to meet the one who counts."
+
+The grafted arm swelled.
+
+It grew thicker in a single breath, pushing against the torn sleeve. The grey spread up from the wrist into the shoulder and down into the chest, dark and mottled, like a bruise spreading under skin. Then the fingers closed, and Harrow took one step forward, and the air between them shook.
+
+**[Grask]**, Okoru had called it, in the mess hall, when he had told them about the Crown's power. It was a crushing grab. It reached out across the air and closed on whatever it found, and it did not let go until the thing was broken.
+
+Eden raised his hand.
+
+He did not reach for the Vault. He did not need the gold yet. He only pressed his palm against the cobbles at his feet, and felt the heat rising through the stones, and found the shadow of the burning tent behind him.
+
+The tent had been pitched beside the stable, a big canvas thing, now collapsing in the fire. Its shadow lay across the lane, black and sagging, its ropes hanging loose like the lines of a broken web.
+
+Eden pushed.
+
+The black opening rose up out of the shadow, round and cold, the size of a dinner table. It did not swallow the Crown. It swallowed the grey arm.
+
+Harrow screamed.
+
+It was not a loud sound. It was thin and high and furious, and the grafted arm jerked backward into the black circle like a fish on a line. The grey skin tore at the seams, and black thread snapped, and the crushing grip closed on nothing at all.
+
+The opening held. Harrow pulled, and pulled, with his face white and twisted and his eyes blazing. The arm did not come free.
+
+Then the burning tent fell, all at once, in a rush of sparks and canvas, and its shadow tore loose from the cobbles, and the black opening shut like a jaw.
+
+Harrow staggered. He stared down at his grafted arm, which hung limp at his side again, pale and mottled and bleeding black from the torn seams.
+
+"Oh," he said, in a small, surprised voice. "That was rude."
+
+* * *
+
+He did not stay down.
+
+He came on through the smoke with his good arm raised and his face twisted, and he sang again, louder, the same flat rising line. Now it had words. They were old and soft and horrible, and they made the teeth ache in Eden's jaw.
+
+The Husks in the lane came up behind him, low and fast.
+
+Eden backed slowly toward the stable wall, and his heel found a loose stone, and he steadied himself against the cold brick. He had no shield, and no blade in his hand. He did not need one yet, he decided. He could see Lysette at the kitchen step, behind the smoke, shouting something at the cadets. He could see Felix at the corridor mouth, holding the round iron shield up with both hands, and Thessa's gold thread glowing bright in the dark. Rowan was still kneeling by the stable, with Clara in his arms. He had not moved.
+
+Harrow reached the wall. Smoke curled between them, and Eden was close enough to smell him.
+
+He did not strike at once. He only reached out with the grafted arm, and the grey fingers spread again, and the air over the stones began to shimmer.
+
+Eden felt it then, the smell. It came up through the smoke from a wet cellar, sweet and rotten and deep. It was the smell of the tunnel. It was the smell of the bottom of the world.
+
+Something moved under the cobbles.
+
+It was not a Husk. It was a shadow, long and thin, sliding out from under the stable wall and across the lane toward Harrow's feet. It did not come from any object. It came from the stones themselves, from the heat, from the place where the old road ran.
+
+Harrow looked down, and laughed, and lifted his good arm high.
+
+He had a knife in his hand.
+
+It was a plain, long knife, the kind a cook uses to cut bread. He was not holding it toward Eden. He was holding it toward the side of the lane, where a small thin figure stood by the cook's cart.
+
+It was the red-eared conscript.
+
+The boy had come out of the barracks with a cadet's rifle in one hand and a bloody cloth round his arm. He had not seen the knife. He was looking at Clara, through the smoke, where she lay in Rowan's arms. His face was white with horror, and his lips were moving, saying something over and over that no one could hear.
+
+Harrow moved. He was fast. He caught the boy by the collar, and yanked him back against his own chest, and laid the blade flat against the boy's throat, in plain view of the whole burning yard.
+
+"Now," said Harrow, smiling, "we will see who really counts."
+
+He began to count aloud, slowly, as if he were a teacher with a class. "One."
+
+Across the lane, Lysette's voice came low and clear through the smoke. "Wren. Count with him. Count the knife."
+
+Felix saw it from the corridor mouth. He shouted something, and the shield came up hard against the nearest Husk, and then he was still, with his silver eyes fixed on the blade.
+
+Lysette saw it from the kitchen step. She did not shout. She lifted her list in one hand, and took a single step forward, and then stopped.
+
+The yard went silent.
+
+Every cadet on the kitchen step turned. Every Husk in the lane froze. Somewhere behind the stable, the cook dropped a pot, and the clang of it rang out and died away. Even the fire seemed to hold its breath.
+
+Okoru stood at the edge of the light, with his one arm hanging and his face like stone. He did not move toward the blade. He could not reach it in time, and he knew it, and Eden saw him know it.
+
+Eden stood against the wall with his hands empty and his face still. He looked at the blade. He counted the steps between his feet and the cook's cart, and found there were nine. The knife shone bright in the firelight, an inch from the boy's throat.

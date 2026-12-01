@@ -1,20 +1,211 @@
 # Chapter 58: Nineteen
 
-The third of the third month was a date the school kept in its calendar. and nobody kept in the hall, so Eden went through the day without. telling anyone that he had turned nineteen. He had noticed it at the first bell when he counted the years. in his head and got the same number the calendar would have given,. and he had put the number in his coat with the other numbers. and gone to the lesson like any other morning. A birthday at Hallowcrest was a thing the lower years made loud with. paper chains and a cake from the kitchen, and a birthday in the. Wren household had been a thing his father remembered three days late with. a letter that had the wrong year on the envelope, and Eden had. learned at fourteen that the quietest way to spend a date was to. let it pass without giving anyone a chance to mark it. Rowan would have made a noise about it if he had known, and. Clara would have made a tea, and Lysette would have written the date. in her book and underlined it, and Eden had decided before breakfast that. he would rather have none of those things and the ordinary day that. went with them.
+Two weeks passed after the bell, and nothing happened that the register could see.
 
-The ordinary day began with Brandmeier setting a written exercise on the Ladder. and taking two marks off Felix for an answer that was correct but. written in the wrong hand, and Felix said the right hand had not. been specified, and Brandmeier said the right hand had been specified in the. first lesson of the year and that a person who had been absent. for a month might have missed it, and the class went quiet because. a master who mentioned a month meant a Wall and a Wall meant. something no one in the room had been allowed to talk about since the second month. Felix wrote the number nineteen on the back of his card and put. it under the count of jokes, and Seraphine saw him do it and. asked what the number was for, and he said it was a number. that had come into his head and that he had not yet decided. whether to use it, and she said that was a good answer for. a day when nobody had asked a question worth answering, and he kept. the card where she could not see it after that.
+The lists were coming. Posters for them went up on the wall in the school, bright blue and gold, with a drawing of a knight's helm and the words *Come and see the best.* Students talked about nothing else. They practised their stances in the corridors and fell over each other on the stairs.
 
-A courier came at the mid-morning break with a flat parcel from Silverfell. and a short letter in the same hand as the socks Ysolde had. sent in the winter. The parcel held six pairs of wool socks and a small square of. cloth with a feather stitched in one corner that Eden did not remember. from any household box, and the letter had three lines. The first said the Duke had counted the years and got nineteen and. was sorry it had taken him until the post of the fourth. The second said the boots on the estate were too big for a. boy who had been on a Wall and that the socks were a. plain kind. The third said nothing about the mother and had a space where a. sentence had been taken out before the wax was put on, and Eden. read the space twice because a letter with a gap in it was. a letter that had been written and then corrected by somebody who had. decided the gap was safer than the sentence. He folded the letter into his coat with the stub of a pencil. and the card with one more on it and the note from Ysolde,. and he put the six pairs of socks in his bag under the. bench and did not count them out loud, because a boy with six. new pairs of socks was a boy other boys would ask about and. a boy who had turned nineteen was a boy nobody had asked about. all day.
+Eden went to class. He sat at the back. He answered when he was asked. He did not volunteer. Lysette wrote his hours in the black book, and the hour was correct.
 
-Felix came and sat on the bench with a bun in his hand. and said the number on his card was a birthday because he had. seen it in the school calendar and because a person who wrote a. number and hid it was a person who wanted it noticed, and Eden. said it was a number like any other, and Felix said numbers were. not like any other when they were written on a card and kept. under a joke count, which was how he said a thing without making. the other person answer it. He put the bun on the bench between them and took out his. own card and wrote the number nineteen under the word note and put. a line through it because it had been given, and he said the. line meant the number had been spoken out loud once and could not. be used again as a surprise, and Eden said that was a rule. he had made up, and Felix said all rules were made up by. somebody and the useful ones were the ones people kept, which was a. sentence Eden put in the row where the unboxed facts went because it. had two parts and both were true. The bun stayed on the bench until the bell and neither of them. ate it, which was how two people sat together without turning a thing. into a ceremony.
+Then the third of March came.
 
-Lysette came past at the end of the break with her book under. her arm and stopped two feet from the bench. She said she had seen the courier from Silverfell and that her mother's. letter from the Seal had arrived the same morning, and Eden said that. was two letters from two houses and not the same thing, and she. said she knew that and had said it to see what he would. answer, which was a plain kind of trap and she had set it. without smiling. Then she asked him a question he did not need the answer to. She asked whether he had been warm in the winter, and he looked. at her hands and then at the ground and then at the wall. behind her, and he said yes, and she wrote the hour in her. book and underlined it once and put the book under her arm and. went to the next lesson, and the answer stayed where it had been. given with nothing under it and nothing over it, which was how she. asked the questions she did not want answered in front of the whole. hall and how he answered them without saying a thing he would have. to take back.
+Eden woke at six, in the cold dormitory, with the grey light on the ceiling. He lay still for a while and listened to the other boys breathing. Somebody snored. Somebody else turned over and swore quietly in his sleep.
 
-The afternoon lesson was in the cellar stores because the masters had decided. the new mana stones should be handled where the lamps were old, and. a man from the Compact in a grey coat with a brass badge. showed the class how to fit a stone into a bracket and turn. the ring until the light came. He turned the ring on the first stone and the light came white. and hard, and he turned the ring on the second stone and the. light came white and hard, and on the third stone the light came. with a grey line across it that moved when he turned the ring,. and the man said that was the grain and that a grain was. a mark of a good cut and the class should not be alarmed. by it, and he wrote nothing on his board because a demonstration was. a thing a master did with his hands and not with forms. Eden stood at the back with his hands in his coat and counted. the three stones and the one grey line, and he put the one. with the three from the showroom and the four from the ledger and. the twelve on the barge, and he stopped before he wrote the numbers. down because a row of numbers on a page was a row a. clerk could file and a row in a head was a row that. waited.
+He did not get up at once.
 
-After the lesson the man from the Compact went out through the yard. with his case under his arm, and a cart with a canvas cover. came through the gate behind him and stopped at the store door, and. the driver said the first shipment for the school had come early because. the works had finished it before the end of the month. A master went out to sign for it and the driver lifted a. corner of the canvas and showed the crates inside, and Eden stood at. the cellar step with his hands in his coat and counted what he. could see. Six crates. Four straps. One grey-coated driver. One brass badge. A corner on the third crate where the canvas had worn through and. a grey line showed in the pale stone under it, and the line. moved when the crate shifted on the cart, which a mark on a. stone should not do. He wrote the hour in his head and did not write it on. paper, and he went back up the stair with the other students while. the crates came in through the cellar door, and no one in the yard asked the driver why the shipment was early and the driver did not. volunteer it, which was how a thing arrived without a question being asked. about it and stayed arrived for the rest of the term.
+It was his birthday. He knew it because the school calendar had it marked, in small print, between the date of the bell test and the start of the lists. The calendar had also marked the date of the dance, and the night the Wall had frozen. It had not marked anything else about him.
 
-Okoru was on the cellar step when Eden came up with the others. and he was looking at the door where the crates had gone in. He said a delivery that came early was a delivery that had somewhere. else to be, and Eden said the driver had said the works had. finished it early, and Okoru said a works that finished early had finished. something else late, and he put two fingers on the edge of the. cellar door and left them there for four breaths, and the two words. in his sentence sat together without a joining word and both were plain. Eden asked whether a grain in a stone could be seen by a. person who had not been trained, and Okoru said a person who had. not been trained could see a mark and a person who had been. trained could see what it cost, and he tapped the step twice with. his stick and went to the drill yard, which was how he gave. an answer that was useful and left the rest of the lesson for. a person to find on their own.
+He was nineteen.
 
-At the evening muster the headmaster read out the date of the Lists. and said that the arena lamps would be fitted with the new stones. the day before the first round and that the school expected a good. showing from all four Lances, and the masters clapped and the students went. out talking about the tournament, and nobody said the word birthday in the. hall all day, which was how a date passed without anybody giving Eden. a reason to tell them what it meant. He went out to the apple tree with the socks in his bag. and the letter in his coat and the scarf under his coat, and. the grass by the tree was green out of season and had been. green since the cold month, and he stood over it for four breaths and counted. nine blades, which was a number he had no use for yet and. kept anyway. The plain change in the day was small and he kept it whole:. he had turned nineteen without telling anyone, a father had remembered three days. late with a gap in a letter, and the first shipment of grey-seamed. stones had come early and sat in the cellar under the school with. nobody having asked why it was there.
- He put the socks under the bench and went to the bell with the others, and the date stayed where it had been put, which was in a letter with a gap in it and in a number on a card under a joke count and nowhere else in the school.
+He noted it, the way he noted the time, and then he got up and dressed.
+
+* * *
+
+Nobody mentioned it at breakfast.
+
+Felix was the first to see him. He looked up from his bowl, and his silver eyes went round the table, from Rowan to Clara to Lysette, and back to Eden. He said nothing. He only took a second spoon from the tray and put it, quietly, beside Eden's bowl.
+
+Rowan gave Clara his last bread roll. She smiled at him, and then she looked away quickly.
+
+"What is that for?" asked Eden.
+
+"Eating," said Felix. "You are nineteen. I am told you need two spoons now, for the extra years."
+
+"That is not true."
+
+"It is true enough for a birthday." Felix went back to his porridge. "Do not thank me. Thank the spoon."
+
+Rowan had heard. He was on his feet at once, with his bench creaking under him.
+
+"Wren is nineteen today!" he roared, so that the whole hall turned round. "Everybody, sing!"
+
+"No," said Eden.
+
+"Too late! I have started!"
+
+He began to sing, loudly and badly, a song about a bread roll that went up a hill. Three second-years joined in, out of kindness. A cook in the kitchen door clapped his hands in time, and then stopped, because the song had no time at all.
+
+Eden sat still, with his spoon in his hand.
+
+Clara was watching him. She did not sing. She only smiled, very gently, across the table, and when the song ended she nodded once, as if she had been waiting for it to be over.
+
+"Many happy returns, Eden," she said quietly.
+
+"Thank you."
+
+"Do not thank me," said Clara. "I did not do anything. Only Rowan did."
+
+"Rowan sang," said Eden.
+
+"Rowan always sings," said Clara, and smiled again, and her hand, on the table, stayed very still.
+
+* * *
+
+Seraphine's cake arrived at eleven.
+
+It was carried into the Year Five common room by two first-years, one at each end of a wooden board, with a look of great concentration on both faces. It was grey. It was dense and flat, and it sat on the board like a stone. On top, in red icing that had run in three places, someone had written the word *happy* and then run out of room.
+
+"Oh, it is beautiful," said Seraphine, from the window seat. She had her chin on her hands and a look of enormous satisfaction. "I made it myself. Entirely. The cooks were not allowed to touch it."
+
+"What is it made of?" asked Felix.
+
+"Love," said Seraphine.
+
+"It is made of bread," said Felix, stepping closer and tapping the top of the cake with one finger. It made a small, solid sound. "It is technically bread."
+
+"It is a cake, Felix."
+
+"It is a cake that has been left out in the frost. I can tell by the weight." He looked up. "Eden, I think this is the hardest thing I have ever been given. Harder than the Wall. Harder than the frozen loaf."
+
+Eden looked at the cake for some time.
+
+"Thank you," he said.
+
+Seraphine clapped her hands, delighted. "He said *thank you*! Did you hear that? He is being polite to my cake. Eat it, Eden. Eat it at once, before it knocks someone out."
+
+Eden cut a slice. It was dense and sweet and very heavy. He ate it, slowly, because it was there in front of him and it would have been rude not to.
+
+It was not good. He did not say so.
+
+Felix watched him chew. "You are a very polite person," he said at last, with great sadness. "It is a terrible quality. It makes you eat everything."
+
+* * *
+
+At noon, Okoru found him in the yard.
+
+The old man was standing by the drill hall door with his one arm folded. He held a small paper bag in his hand. He did not hold it out. He only waited, with the bag between two fingers, until Eden came close enough to take it.
+
+Inside there were sugared almonds, pale pink and white.
+
+"You are nineteen," said Okoru.
+
+"Yes."
+
+"I was nineteen once. It was a bad year. I lost the first arm that spring, in the north, before the wall was finished." He did not look at the empty sleeve. "I thought a man who counts well would not need birthdays. I was wrong about that. He needs them more."
+
+Eden held the bag and said nothing.
+
+"Eat one," said Okoru. "It is an order, and I do not give many." "Then give the rest to the cook. He will tell you they are too sweet. Let him."
+
+Eden ate one. It was sweet, and then it was not, and it left a clean taste at the back of his mouth.
+
+Okoru watched him chew, with his one good eye narrowed, the way he watched a cadet fire a rifle for the first time.
+
+"Good," he said. "Now go and do your sums. You look like a man who has been counting all morning."
+
+Eden put the bag in his coat, beside the stone and the letter. It rustled when he walked. Nobody in the yard asked what it was.
+
+* * *
+
+The post came at two, in a grey bag, carried up the main stairs by a boy in a grey coat.
+
+There was one parcel for Eden.
+
+It was small and square, wrapped in plain brown paper and tied with a single loop of string. The label was typed. It said *Eden Wren. Year Five.* The postmark was from the north.
+
+He untied the string and opened the paper.
+
+Inside there was a pair of socks. They were thick and grey, in a heavy wool, with a neat red thread knitted round the top. They were new. They had been folded very carefully, the way someone folds a thing they have decided to send.
+
+Under the socks there was a letter.
+
+It was short. The paper was cream-coloured and heavy, and the handwriting was large and rough, as if the writer had pressed hard on the pen and had not wanted to look up.
+
+*Eden,*
+
+*Your feet will be cold. They are always cold in the north, and the south is no better.*
+
+*The grey socks were made by the housekeeper. She says you are too thin. I say the same.*
+
+*Happy birthday.*
+
+*A friend of your house.*
+
+Eden read the letter twice.
+
+Then he folded it, and put it in the inside pocket of his coat, beside the sample stone and the card from Lanternhouse, which was still there, still with his name on it.
+
+He did not put the socks on. He held them in his hands for a moment, and felt the wool, which was soft and warm, from the sun through the window.
+
+* * *
+
+Lysette found him in the library, at the end of the long table, with the socks folded on his knee.
+
+She had a list in one hand and a pencil in the other. She sat down across from him, and did not look at the socks. She looked at his face.
+
+"Did anyone wish you a happy birthday?" she asked.
+
+She said it in her usual flat, clear voice. It was the voice she used for timetables and for the number of steps to a door.
+
+It was not a question that needed an answer. She knew that, and he knew that. He could see her waiting for him to see it.
+
+Eden thought about it anyway.
+
+"Yes," he said. "Felix gave me a spoon. Rowan sang a song about bread. Seraphine made a cake, and it was made of bread too. And the Duke sent socks."
+
+Lysette's pencil stopped.
+
+"The Duke," she said.
+
+"The Duke of the north house. Four pairs, in all." He looked at the socks on his knee. "The office sent the first pair in the autumn. The Duke sent the rest. This is the newest pair."
+
+Lysette was silent.
+
+Then she wrote the answer in the black book. Eden could see the words upside down, in her small square hand. *Birthday. Spoon, song, cake, socks. Four pairs. Father.*
+
+She did not underline anything.
+
+She looked at the word *father* for a long time, with her pencil resting above the page. Then she closed the book, very gently, and sat with her hands flat on its cover.
+
+"I am glad," said Lysette, quite quietly. "That somebody remembered."
+
+"It was a letter," said Eden. "It was short."
+
+"Short is not the same as nothing," said Lysette. "I know that better than anyone."
+
+She stood up, and put the list under her arm. She did not look back at him as she went to the door. But she stopped there, with her hand on the frame, and said without turning round: "Wear the socks tonight, Wren. It is cold on the stair."
+
+* * *
+
+The barge came up the river at dusk, on the evening tide.
+
+Eden saw it from the top of the old tram depot, where he had gone alone to look at the water. It was long and flat and black, with no lights on its deck, and it moved very slowly, with the current pushing it toward the river gate. Two men stood at its bow with long poles. A third stood at the stern, with his hands in his pockets, and he did not look at the water at all.
+
+There were crates on the deck. Dozens of them, roped in tight rows under a grey tarp.
+
+Eden counted them as the barge passed under the bridge. Twenty-two. He counted again. Twenty-two.
+
+At the back of the barge, the tarp had slipped in the wind. Under the loose corner, one crate had a small brass plate fixed to its side. It caught the last light from the sky for one breath, the way a seam does.
+
+The plate had the shape of a lantern on it.
+
+Eden stood on the roof and watched the barge reach the river gate, and tie up at the wharf, and wait in the dark. Nobody came to meet it. Nobody lit a lamp.
+
+Then, very faintly, from somewhere across the water, Eden heard a bell.
+
+It was a single note. It was not the school's bell, and it was not the tower's. It came from the direction of the warehouses by the river, and it was ringing, slowly and patiently, the way a bell rings when someone is calling for a stone to be lifted.
+
+Eden put his hand inside his coat, and touched the sample stone. It was warm, and it hummed.
+
+He did not count the bell. He listened to it until it stopped.
+
+Then he went down the stairs of the tram depot in the dark, one step at a time, and put on the grey socks before he went out into the cold.

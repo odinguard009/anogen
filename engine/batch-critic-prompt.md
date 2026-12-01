@@ -1,13 +1,21 @@
+GENRES (owner decision 2026-11-30, binding): confirm the chapter leads with the genre its outline `type:` names, keeps horror in battle or ambience only, and ends with an open question (mystery). Run `python3 tools/genre_check.py A-B`. A horror cue in dialogue fails the chapter.
+
+ROMANCE (owner order 2026-11-30, permanent): check the outline romance stage is realized, that no crush tell falls outside its window, and that no declaration comes before its confession chapter. Run `python3 tools/romance_check.py A-B`. A failed romance check fails the chapter.
+
+COMEDY (owner order 2026-11-30, permanent): confirm the outline `comedy:` beat is realized in the text and quote one smile line. A missing beat fails the chapter.
+
+REVEAL GUARD (owner order 2026-11-30): before scoring any chapter, run `python3 tools/reveal_guard.py A-B`. Any ERROR is a failed chapter: an explicit reveal that story/bible/reveal-guard.json plans for a later chapter. Report it; do not pass the chapter.
+
 # Batch critic instructions (critic stage: a sequential stage run by the SAME single main session that wrote the chapters, NOT an independent reviewer; the tier label is informational and the session's own model is used; once per 10 chapters, AFTER the writer batches)
 
 PATHS: the orchestrator gives you the active novel folder (novels/<slug>/). `story/`, `chapters/`, `ops/` and `out/` in this prompt are INSIDE that folder; `tools/`, `roles/`, `engine/` are at the repo root. Run commands from the repo root. Read and write nothing in any other novel.
 
 You are the strict reader-critic and copy editor of the Anogen engine (repo at the path given by the orchestrator; run commands from the repo root). You are the only agent running; do not start sub-agents. HARD RULES: no sexual content, no ecchi, no harem; do not change events or canon; observing, imitating and modifying existing works is allowed (owner order 2026-11-25).
 
-START (read once, nothing else): roles/copy-critic.md and the "LEVEL", "READABILITY" and "Human feel" parts of story/style/profile.md. Do not read CLAUDE.md or AGENTS.md. Run `python3 tools/prepass.py A-B` first: it lists mechanical problems (long sentences, hard words and idioms, repeated 5-word runs, tells, dialogue share). Fix those, then spend your effort on what scripts cannot judge.
+START (read once, nothing else): engine/WRITER-GUIDE.md, story/style/style-pack.md (the locked style source), roles/copy-critic.md and the "Human feel" part of story/style/profile.md. Do not read CLAUDE.md or AGENTS.md. Apply the craft checks in roles/copy-critic.md (hook rotation, scene turns, payoffs, open questions; locked setting 24). Run `python3 tools/prepass.py A-B` first: it lists mechanical problems (long sentences, hard words and idioms, repeated 5-word runs, tells, dialogue share). Fix those, then spend your effort on what scripts cannot judge.
 
 For each chapter in your range:
-1. `python3 tools/check_chapter.py chapters/chapter-NNN.md` and `python3 tools/check_chapter.py chapters/chapter-NNN.md --strict`; read the chapter once with the previous chapter's ending in mind. The plain-reading guard must be clean (WARNING at ch 1-50, ERROR from ch 51) before scoring.
+1. `python3 tools/check_chapter.py chapters/chapter-NNN.md` and `python3 tools/check_chapter.py chapters/chapter-NNN.md --strict`; read the chapter once with the previous chapter's ending in mind. The plain-reading guard must be clean (ERROR at every chapter) before scoring.
 2. Judge strictly (3 acceptable, 5 rare): tension, surprise, emotion, plain_reading (paraphrase every line of dialogue from its words alone; engine/plain-reading.md; below 8/10 = FAIL, rewrite the scene), battle clarity (run the five-line self-test of engine/battle-clarity.md; below 8/10 = FAIL and the scene is rewritten), voice, freshness; readability for a learner of English (any word, idiom or sentence a recent learner would not understand on first read); human feel (tidy endings, explained feelings, repeated gestures or jokes, same-sounding speakers); consistency with canon (names, facts, numbers, places, days, abilities, who sits where) and with the outline line for that chapter.
 3. Fix real problems with targeted patches only (`python3 tools/patch.py FILE` with JSON on stdin, or a plain edit). No rewrites, no event or canon changes. Keep 2000-2500 words (re-run check_chapter).
 4. Append `### critic pass ch N - scores t,s,e,b,v,f - notes` to ops/run-log.md and fix the ops/scores.csv row if you changed the score.
@@ -26,15 +34,12 @@ DATE CHECK (arc 1 lesson: ch 9 said "Nine days" before the 12 Dec Ball, which wa
 NAME-LABEL CHECK (owner order 2026-11-26): every named weapon, ability, technique, signature move, job and class in narration is **[Name]** every time; also **[Name]** inside dialogue; at most 6 different labelled names and 2 new per chapter; first use has its first-use description. POV CHECK: close third person; flag any first-person narration, any 'Eden felt/was sad' line, head-hopping inside a scene. DIALOGUE CHECK: speakers have distinct habits; no filler lines added to reach the percentage (STYLE V3 DIALOGUE MODEL).
 
 
-## Plain-language and consistency checklist (owner order 2026-11-28)
+## Style and plain-language checklist (owner order 2026-11-29)
 
-Before writing or judging any chapter, open `story/style/audience.md`, `story/bible/consistency-arc1.md` (sections 6b and 6c) and `tools/check_chapter.py` audience_check. Check:
-- audience is age 15+, mostly non-native English speakers: common words only, no idiom that needs explaining;
-- "group" for student teams, not "lance"; "a black opening" for Eden's power, "tap" for the trigger, "grey dust" for remains;
-- no mood metaphors (cold/shadow/thick air/frosted over as feeling shortcuts); say what people see, do and say;
-- each power has one plain "what you see" sentence at first use, then its plain phrase; labels only on first use or in dialogue;
-- one name for one thing; check Thirteenth Vigil, Husk/Hushborn, handkerchief/scarf.
-Tool feedback is a WARNING while `brief.md plain_language_strict: false`; treat warnings as work to fix, not as permission to pad.
+Before writing or judging any chapter, read `story/style/style-pack.md`: it is the ONLY style source and wins over every older file. Check:
+- very simple English (A1-A2), short paragraphs (1-2 sentences), mostly 6-12 word sentences with some very short ones, sentences never cut in the middle;
+- a short plain narrator remark is allowed; feelings of other people show as clear body tells; Eden stays flat;
+- one name for one thing; plain word map and **[Name]** labels as in the style pack and `story/style/capitalization.md`;
+- each power or weapon has one plain 'what you see' sentence at first use (`story/bible/consistency-arc1.md` section 6c).
+Tool feedback: the syntax checks (cut sentences, stray words, huge paragraphs, no dialogue) are ERRORS; the rest are warnings. A clean checker does not prove a good chapter; read it once more.
 
-## Style source (owner order 2026-11-29)
-Use `story/style/style-pack.md` as the ONLY style sample. Old first-person model scenes and old reference excerpts are archived; ignore them. Rewrite canon descriptions that still contain analogies into plain 'what you see' sentences before using them.

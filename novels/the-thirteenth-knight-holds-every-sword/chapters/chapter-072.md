@@ -1,19 +1,207 @@
-# Chapter 72: The Seam in the Arm
+# Chapter 72: The Seam
 
-The dead man's arm had to be looked at before the body went. into the ground, so Eden went back to the alley at the first. bell with the lantern from the school shed and a glove on his. left hand, and he crouched beside the body for four breaths before he. touched anything. The alley had a high wall on one side and the warehouse yard. door on the other, and the grey dust on the stone had been. swept into a line by the morning wind, and the dead Ember lay. with his coat open and his arm out along the wall where the. physician had turned it over, and the seam ran up the inside of. the forearm from the wrist to the elbow where the sleeve covered the. rest. Eden held the lantern low and moved it an inch to the left. and watched the seam move with the light, and he moved it an. inch back and the seam went back, which was a thing a mark. on cloth did not do and a thing a mark on metal did. not do, and he put the two facts side by side in his. head without giving either of them a name because a name given too. early was a name a clerk would write on a form and the. form would go to a office where nobody had seen the arm.
+The dead man was brought up from the river on Tuesday morning, on a wooden board, under a grey blanket.
 
-Vesk came out of the shadow at the alley mouth with his hands. in his pockets and his grey coat buttoned to the throat, and he. said the seam was a road that had been paid for and that. the road had been taken by the man before he knew he was. taking it, and Eden asked what had been paid, and Vesk said a. second life or a strong arm or a name that had been taken. from a person and given to another, which were three things a Crowns. house could promise without spending a coin, and he said the Hush paid. in flesh because flesh was the only thing it had, and Eden kept. the sentence because it said what the arm was without saying the word. that would make a physician stop writing, and he did not repeat it. to anyone because a thing said by Vesk in an alley belonged in. the alley until it had been seen twice by the same person, and. he had now seen it twice, once in a docker's arm on the. wharf and once on a dead man in an alley, and the two. seams had moved with the light in the same way, which was the. second fact standing beside the first and the thing he had been waiting. for since February.
+Okoru had ordered it. He had come down to the water himself, with two cadets and a stretcher, before the Seal wagon was back on the quay. He had looked at the body, and then at the rope, and then at Eden, and he had said only, "Cold room, in the infirmary. Nobody touches him but us."
 
-He put the lantern on the stone beside the body and took out. the stub of a pencil and a square of paper, and he drew. the outline of the arm and a line inside it from wrist to. elbow and put a small mark at the elbow where the line went. under the sleeve, and he did not write a word under the drawing. because a drawing with no word on it was a drawing a clerk. could call a sketch of a wound and file under injuries observed, while. a drawing with the word seam under it was a drawing that would. be asked about by people who had not seen the arm, and he. put the paper in his coat with the other papers that had no. words on them, which was how a person kept a thing that had. found its second fact without spending it in front of a witness who. would have to repeat it.
+So the body lay in the cold room at the back of the infirmary, on a stone shelf, with a lamp on a hook above it.
 
-Lysette came down the alley with her book under her arm and her. red band straight and stopped at four steps from the body, and she. looked at the seam through the lantern light and then at Eden's hands. and then at the drawing in his coat which she had seen him. put away, and she said her mother's clerk had written the word wound. on his form and that the physician had said the wound was old. and not connected to the death, which was a sentence a physician wrote. when he wanted the form to close and the arm to stay in. the ground, and Eden said an old wound with a line in it. that moved with the light was a wound a physician had not looked. at closely, and she wrote the hour in her book and wrote the. word moved under it and underlined the word once, and she did not. write the word seam because she had been trained to write what a. person said and what a person saw and not what a person thought. a thing was, and the arm had only been seen, which was how. a Committee officer kept a fact that would be useful in a room. where someone else would have to say the word first.
+Lysette stood at the foot of the shelf with her list open. She had written the time of death. She had written the position of the body, and the wound on the sleeve, and the rose of red cloth on the lapel, which she had lifted with the tip of her pencil and then put down again without a word.
 
-A Seal clerk came to the alley door with his board and asked. whether the body had been examined by the infirmary, and Lysette said it. had, and the clerk said the form had a box for the finding. and he would take the answer now because the body was to be. moved at the eighth bell, and she said the finding was wound, old,. and the clerk wrote it and went away with his board under his. arm, and neither of them said the line had moved when the lantern. moved, which was how two people who had seen the same thing put. a smaller thing on a form because the larger thing needed a room. with a table and people who could be asked to agree with it,. and the body was carried out at the eighth bell in a plain. cart with a canvas over it and the arm went under the canvas. with the seam still moving when the light from the warehouse caught it. through a gap in the cloth, and Eden watched the cart go down. the canal road with his hands in his coat and his shoulders low. and the drawing in his pocket with no word on it, and he. counted the bumps in the road under the cart wheels and stopped at. seven because seven was a number he had no use for yet.
+She had not written anything about the seam.
 
-Okoru was at the alley mouth with his one arm under his coat. and his stick in his hand and he had watched the cart go. out, and he said a body with a grey line in its arm. was a body that had been used before it died, and Eden asked. what had used it, and Okoru said the person who had promised it. something, which was the same answer Vesk had given in different words and. both of them had been in a room with a grey core in. another year, and Eden put the two answers side by side because two. people who used different words for the same thing had either learned it. from the same room or learned it from the same enemy, and both. were facts he could carry, and he carried them into the morning drill. without saying which one he thought was right, which was how a person. kept two answers alive until the third fact arrived to choose between them.
+"You may look," she said. "Then you will tell me what you see, and I will write it down."
 
-The third fact arrived in the afternoon on a crate that the Seal. team had left in the warehouse yard with a canvas over it because. they had not been able to move it before the cart came for. the body, and a dock boy who had been paid to watch the. yard lifted a corner of the canvas to look for a bottle and. showed Eden the corner of a mana stone under it with a square. stamp pressed into the brass rim, and the stamp was a small circle. with a line through it and a letter in the middle that Eden. had seen on the brass badge of a grey-coated man in a showroom. and on the case in the king's office, and he put one hand. on the brass rim and felt the stamp with his thumb for four. breaths and then took his hand away because a stamp pressed into brass. was a thing a person could remember without writing it down and a. thing a clerk could copy onto a form if he ever needed to,. and he asked the dock boy what the man with the badge had. looked like and the boy said grey coat and a smile that stayed. after the words had stopped, which was the same description the burned boy. in the infirmary had given and the same one Lysette had written in. her book and underlined, and Eden kept the three descriptions in a row. and did not add them up because a sum would have told him. what he already suspected and a suspicion was a thing a person could. not act on until it had been seen in a room where other. people sat and agreed with what they saw.
+Eden stepped closer to the shelf.
 
-Lysette came to the yard gate at the end of the day with. her book shut and said her mother had asked for a written account. of what the Seal team had found in the warehouse, and that she. had written three lines and left the fourth line empty because the fourth. line was the one where a person wrote what they thought a thing. meant, and Eden said an empty fourth line was a line a clerk. would fill in for her if she left it on a desk overnight,. and she said she would take the book home with her and keep. the fourth line empty until she had decided what to put in it,. and she shut the book and went up the street with her red. band straight and the empty line in the book where no clerk would. see it, and he watched her go and put the drawing of the. arm in his coat beside the card with one more and the stub. of a pencil and the letter with a gap in it, and all. of them sat together without order because a row that added up was. a row that made a person stop looking at the parts, and he. had been looking at the parts of this thing since the first cart. came through the school gate and was not going to stop now.
+The cold room smelled of damp stone and carbolic soap. The air was still. The Ember's face was calm and pale, with the grey shadow under the skin, and his eyes were half open, as if he had been about to say something and had changed his mind.
 
-At the evening bell the yard went quiet and the dock boy went. home with his bottle and the canvas over the crate went on moving. in the wind from the canal, and Eden stood at the gate with. his hands in his coat and his shoulders low and his scarf under. his collar and watched the brass stamp under the canvas catch the last. of the light, and he put the mark of the circle and the. line in his head beside the drawing of the arm with no word. under it and the three descriptions that all said grey coat and a. smile, and he kept them where they were because the day had given. him three facts that stood in a row and not one of them. had been written on a form that a clerk would read, and that. was how a thing stayed useful, by being kept out of the boxes. where other people put the things they wanted to be finished. The plain change in the day was small and he kept it whole:. a seam on a dead arm had moved with the light twice, a. physician and a clerk had written the word wound and gone home, and. a stamp pressed into brass under a canvas had matched a badge and. a case and a smile that three people had described in the same. words, and nobody in the yard had thought to ask what the circle. with a line through it stood for, which was how a mark got. to be read by a person who had been looking at it all. term without ever having been told what it meant.
+Eden looked at the arm.
+
+The sleeve had been cut away at the elbow, cleanly, with a blade. The skin above the cut was pale and whole. But from the wrist, all the way up the inside of the forearm, to where the shoulder joined the body, there ran a line.
+
+It was grey, and straight, and it had been stitched closed with black thread, in tiny even stitches, the way a good tailor closes the lining of a coat.
+
+"Well?" said Lysette.
+
+"It is a seam."
+
+"Yes. I can see that." She did not look up from her list. "What is it made of?"
+
+Eden did not answer at once.
+
+* * *
+
+Okoru came in with a lamp.
+
+He held it in his one hand, and set it down on the shelf beside the dead man's shoulder, carefully, the way he set down anything that might spill. Then he stood back, with his arm folded, and looked at Eden.
+
+"Tell her," said Okoru.
+
+"I do not know yet."
+
+"Then look longer," said the old man. "You have been looking all morning, Wren. You have stopped blinking."
+
+Eden had not noticed. He noticed now. His eyes were dry and stung a little at the corners, and he had not moved his feet for some minutes.
+
+He breathed out, and looked again.
+
+The lamp was close to the grey line, perhaps a hand's width from the stitches. The flame was steady. It threw a soft yellow light across the pale skin and the black thread.
+
+Then the seam moved.
+
+It was small. It was the kind of movement a man makes when he is asleep and turns his face toward a warm room. The grey line on the arm bent, toward the lamp, by the width of a hair. The black stitches shifted with it. Then they settled again.
+
+Eden did not step back.
+
+He moved the lamp, slowly, a finger's width to the left.
+
+The seam followed it.
+
+It bent again, after the light, and when the lamp stopped, it stopped too. It lay still on the pale skin, quiet and patient. But it had turned. It was now pointing, slightly, toward the place where the lamp had been.
+
+"Oh," said Lysette, quietly.
+
+She had seen it. Her pencil had stopped on the page.
+
+Eden lifted the lamp, and moved it back, a little further, to the right. The grey line followed. It bent toward the flame like a plant bends toward a window, slow and sure, and the black stitches moved with it, and then settled.
+
+He put the lamp down.
+
+"It is not metal," said Eden. "Metal does not turn."
+
+"What else?"
+
+"It is not thread. Thread does not follow light."
+
+Lysette wrote *not metal, not thread*, and underlined it. Then she looked up at him, and her grey eyes were clear.
+
+"What is it, then?"
+
+Eden looked at the seam for a while.
+
+He could see the faint pale fibres under the grey, fine, like the roots of a plant in the dark soil. He could see the way the colour deepened at the edges of the stitches, where something had grown into the cloth of the skin. He could see that it was not dead, not in the way the rest of the arm was dead.
+
+It was waiting.
+
+He thought of the cistern, and the node in the deep water, and the long threads trailing out from its underside. He thought of the grey dust in the construct's core, which had moved in the lamp light, the way a living thing moves in its sleep.
+
+He thought of the glass jars on the bench in the old workshop, and the grey stuff inside them, moving toward the light.
+
+He did not say any of it.
+
+"It is a fact," said Eden at last. "It moves toward a lamp. That is all I can see."
+
+Lysette looked at him for a moment, and then she wrote it down.
+
+*Seam moves toward light. Wren does not name it.*
+
+She did not underline that line. But she did not cross it out, either.
+
+* * *
+
+Vesk came in at noon, without a sound.
+
+He stood in the doorway of the cold room with his black helm turned toward the shelf, and his faceless plate caught the lamp light and held it. He did not come any further in. He only looked at the dead Ember, for a while, and breathed in very slowly through the gap in his visor.
+
+"Hush," said Vesk, flatly. "Under the skin. It is in the wood of the crate, too."
+
+"Which crate?" asked Lysette.
+
+"The one the boy's hand touched," said Vesk. "Tomas. The one with the split lid." The helm turned toward Lysette. "You kept a plank from it."
+
+Lysette's mouth tightened.
+
+She reached into the canvas bag at her feet, and took out a piece of wood. It was grey and rough, a long narrow board, split down one side. It had been wrapped in brown paper. She unwrapped it, very carefully, and laid it on the shelf beside the dead man's arm.
+
+There was a mark on the board.
+
+It had been pressed into the wood by a metal stamp, while the wood was still green. It was round, about the size of a coin. It showed a small brass lantern, with its light drawn as a single gold line, and beneath it, in the tiny square letters of a seal, two initials.
+
+*A.K.*
+
+Eden looked at the stamp.
+
+Beside him, Lysette did not move. But her hand, on the edge of her list, had gone very still.
+
+"It is his mark," said Lysette. "It is on every case in the Lanternhouse showroom. It was on the sample card at the gate. It was on the card in the boy's pocket, in the corner, under the gold lantern, where you cannot see it unless you hold the card to the window." She swallowed. "It was on the crate."
+
+"Yes," said Vesk.
+
+"Then Kell packed it."
+
+"Kell stamped it," said Vesk. "Someone else packed it." The helm tilted, very slightly. "A man does not put his own hand in the straw. He only signs the paper and lets the others do the work."
+
+Okoru, at the door, made a low sound in his throat.
+
+"The Ember packed it," he said. "Or the man who sewed him."
+
+"Yes," said Eden.
+
+Okoru came into the room. He stopped beside the shelf and looked down at the grey seam, and at the stamp on the board, and at the calm, pale face of the dead man.
+
+"Somebody sewed him very neatly," said Okoru quietly. "Somebody who has done it before, many times, on living men. Look at the stitches, Wren. Each one the same length. Each one pulled to the same tension." He lifted his one hand, and held it above the seam, not touching it. "That is not a butcher's work. That is a tailor's. The man who taught him was careful."
+
+"Do you know him?" asked Lysette.
+
+"No," said Okoru. "But I know the kind."
+
+Felix came up the corridor at that moment, with a heel of bread in one hand and his cap in the other. He stopped at the cold room door and looked at the shelf, and his silver eyes went very still. Then he looked at Eden.
+
+"Eaten today?" he asked, quietly.
+
+"Technically," said Eden.
+
+"Good." Felix tore the bread in two, and held out the larger half, and did not come any nearer the body. "Then eat that, and then go and find out who the tailor is. I am tired of being the only one in this school who is frightened of a sewing kit."
+
+* * *
+
+Tomas was in the infirmary ward, in a narrow bed by the window.
+
+His hand was wrapped in white bandages, from the fingers to the wrist, and it lay on the blanket beside him like something that did not belong to him. His face was pale and wet. He had not slept.
+
+Eden came to the foot of the bed.
+
+Tomas looked at him. His eyes were red and frightened, and very young.
+
+"It moved," he said, in a small hoarse voice. "On the stair. The grey. It climbed up my boot like a cat, and then it went hot. Did you see it?"
+
+"Yes."
+
+"Then you saw it too." Tomas swallowed. "The Lieutenant says it was a fault. He says the crates were old and the stone had cracked, and it was an accident." He looked at his bandaged hand. "But it did not feel like a fault, Wren. It felt like something that wanted my hand."
+
+Eden did not say anything. There was nothing he could say that Tomas had not already noticed.
+
+Tomas stared at the bandages.
+
+"Is it true you were down there?" he whispered. "In the cellar. Before we came. Is it true you counted them?"
+
+"Yes."
+
+"How many?"
+
+"Twenty-six," said Eden.
+
+Tomas closed his eyes. He was quiet for a while. Then he said, very softly, with his eyes still shut, "The Lieutenant said there were twenty-six, in the report. He said that was too many. He said it was a number nobody could explain."
+
+"Yes," said Eden. "I know."
+
+When he left the ward, the light was going out of the sky. The frost had come back on the window glass in fine white feathers. The corridor smelled of soup and wet wool. Lysette was waiting outside, with her list tucked under her arm.
+
+"He will live," she said. "The hand will not. Not all of it."
+
+Eden nodded. He had not expected anything else. He had counted the bandages, and the number was right.
+
+"No."
+
+"Did he tell you anything?"
+
+"He said it moved toward his hand."
+
+Lysette nodded slowly. She did not write it down. She looked at the window, where the frost was thickening, and then at Eden, and then at the empty space beside her, where the wall was bare plaster and somebody had once hung a picture.
+
+"Tomorrow," she said, "you will come to the Committee room, and you will tell me everything you have counted. Every crate. Every step. Every lamp that moved." She turned toward the stairs. "And then you will tell me what you did not name."
+
+"I did not name the seam."
+
+"I know you did not," said Lysette. "That is why I am asking." She shifted her list to the other arm. "Bring the lamp tomorrow, Wren. The good one. We will try the seam again, in the light, and this time I will write down what it does."

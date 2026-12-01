@@ -1,7 +1,195 @@
 # Chapter 90: The Fine
 
-The parade ended with the crowd going home and the clerk's word wind. going into a pile in the ward office, and the square was left. with twelve carts along the kerb and four empty brackets and a steward. who swept the grey dust into the gutter because a steward who had. worked at a school for eleven years swept away what he did not. want to explain, and Eden stood at the gate with his hands in. his coat and his head down and counted the people going through and. got forty, which was a number he had carried since January and had. never once seen change, and he let it sit in his head with. the number six and the number twelve because a total made a thing. look finished and none of these things were finished, and a crier went. down the street with a bell announcing that the Founders' Day celebration had. passed without incident and that the city thanked the Lanternhouse Compact for its. light, which was a sentence with a lie in the middle of it. and a true thing at each end, and a boy in the crowd. said the Thirteenth had saved the parade and his sister said the papers. had called the Thirteenth lawless in December and asked what had changed, and. the boy said a man with a brass card had told him, which. was how a false account got carried home by two people who had. not been paid and did not know they were carrying it, and the. crier went on down the street with his bell and nobody stopped him. to ask what had become of the second banner, which had been hung. in the morning and was not hanging now, and a missing banner in. a city where men carried cards was a thing a person could explain. by pointing at the wind if the person asking had not been there. to see the rope part, and the people who had been there had. all been in the front row and had all said the word wind. before any clerk had asked them, which was how a crowd agreed on. a thing without anybody organising it, and Eden had learned that a crowd. which agreed too quickly was a crowd somebody had paid to agree, and. he had watched the payments being made all term in coins and in. promises and in cards with a pressed grey flower, and he kept the. fact where he kept the others and did not spend it yet because. the council had not sat and the king had not asked for the. envelope in front of anyone who could write down where he had been. standing when it was brought.
+By two o'clock, the parade had reached the palace gates.
 
-Ysolde came into the yard at the evening bell with a case under. her arm and a slip in her hand that said the Compact had. been fined for a breach of the supply contract and that the fine. had been paid before the council adjourned, which was a thing a firm. could pay and still stand in its showroom smiling the next morning, and. she said the Seal's report would say that the parade had been saved. by an unknown person and that the unknown person would be described in. the paper as the Thirteenth Vigil, which was a name the city had. been given on grey cards for three weeks and would now read in. the morning paper with the flat sound of a clerk's line, and Eden. said a fine paid before a council adjourned was a fine that had. been included in the price of the stones, and Ysolde said a fine. included in the price was a fine the buyer paid, which was how. a secretary explained a punishment that had cost the person who had sold. the dangerous thing nothing at all, and she put the slip in the. filed pile with a line that said received and no further note, and. the filed pile grew by one sheet and the day grew older by. four minutes, and the second envelope stayed in the case on the blotter. with its seal whole because she had not taken it to the council. and the king had not asked her for it in the room where. the ministers sat, and she had told him next time for the third. time that week and he had let her, which was how a secretary. kept an envelope in a safe by saying a word a king had. heard before and would hear again, and the safe was in the inner. office behind the painting of the white stag and the letter inside it. had a silver key folded in the paper and both had waited ten. years without anybody moving them, and Eden stood in the yard with his. hands in his coat and his shoulders low and did not ask her. about the letter because a boy who asked a secretary about a letter. in her safe was a boy who would have to explain why he. knew there was a letter in the safe, and he knew because she. had told him in a note written on the back of a form. and crossed out and written again, which was how a secretary told a. boy a thing without saying it and made it impossible for him to. repeat it to a clerk, and he had kept it in his head. with the other facts that had no box, and there were more of. them at the end of an arc than there had been at the. start, and he had not written one of them down where anybody else. could read it.
+The bands were still playing. The banners were still flying, blue and gold and bright, from the poles along the avenue. The crowd was still cheering, hoarse now, with their faces red from the sun and their hats pushed back on their heads. Nobody on the avenue spoke of the falling cloth. Nobody spoke of the seventh cart, or the bare iron ring in the road by the theatre, or the clerk with the grey cord who had been taken away by a Seal guard with his hands tied behind his back.
 
-Okoru was at the gate with one arm under his coat and his. stick in his hand and he had heard the crier's bell from the. street, and he said a fine paid by a firm was a fine. paid by the people who bought from the firm, and Eden said the. school had bought the stones and the city had bought the banners, and. Okoru said a school and a city were the same pocket when the. same clerk wrote both cheques, and he tapped the gate stone twice with. his stick and said one more thing about a man who held a. thread and chose the same thing twice, which was the story Eden had. heard in January and in the spring and would hear again in the. winter, and the four notes of it went through his head without him. having to call them, and he counted four bell strokes in the yard. where no bell had been rung, and he stopped at four because four. was a number he had spent that morning in a shadow that moved. and had not yet spent again, and he kept the number in his. head with the six and the twelve and the forty and let Okoru. go up the street with his stick under his arm, and the story. stayed in the yard after the master had gone because a story told. twice in one year was a story that began to belong to the. person who had heard it, and he had been hearing it since the. Wall and had not yet found out whether it was true or whether. Okoru had made it better each winter, and he kept both possibilities side. by side because a story that could be two things at once was. a story that would keep until he needed it, and he had a. feeling he would need it before the council sat, because a room with. thirteen people in it was a room where a person might have to. hold something with a thread and choose it twice with a price attached,. and he had been choosing the same thing since November and the price. had been paid in increments he had not been asked to approve, and. he was not going to start approving it now, with the arc nearly. over and the account still open, and the account stayed open in a. book in a square that somebody else was carrying and in a piece. of grey wool at his throat and in the number six in his. head, and none of the three had been filed when the crier rang. his bell for the last time that day, and that was why they. were still worth carrying, because a thing filed was a thing a person. could stop paying for and he had not stopped paying for any of. them, and he had no intention of stopping, because the name had not. been spoken yet in a room where thirteen people sat at a table,. and until it was he would keep the account open and the book. shut and the number six where it was, and that was how a. person got to the end of an arc without ever closing the thing. that had started it, by carrying it into the next one and letting. the clerks file what they could see, which was never the part that. mattered, and the part that mattered went on being carried in a head and a book and the wool at his throat, and the. city went on buying light, and the fine went into the price, and. the crier went home, and the yard went quiet, and the bell in. the mess step did not ring, and he counted the silence for four. breaths and let it go, because a silence counted too long became a. thing a person wanted to fill and he had learned to leave silence. where it was until somebody else filled it for him, which was how. a boy who had been quiet for a hundred chapters had learned to. wait for the person who would speak his name, and he had been. waiting since November, and he was not going to wait much longer, because. the council would sit in the autumn and the envelope would be brought,. and someone in a room where he had no seat would say a. name that had been kept out of a file for ten years, and. he would hear about it from Ysolde in a note written on the. back of a form with the important line crossed out and written again,. and he would keep the note in his coat with the other notes. and the stub of a pencil and the card that said one more,. and he would not write the name down anywhere, because a name written. down was a name a clerk could copy and a name a clerk. could copy was a name the wrong person would hear before the right. person did, and the right person was him, and he had been the. right person since he was sixteen and had first seen grey under a. face at the court stairs, and the memory of that face had been. taken out of him somewhere between that night and the file in the. palace, and he had been trying to bring it back ever since without. ever saying that he was trying, and the file had a missing last. page and the page might have held the face and might have held. something else, and he kept both possibilities where he kept the others and. stopped trying to choose between them, because a choice made too early was. a choice a person had to defend in a room where other people. sat, and he had no seat in that room yet, and he was. not going to claim one before the envelope was brought, and the envelope. stayed in the safe with the wax whole and the king asked for. it again in a voice that had become familiar in the spring, and. the secretary said next time, and next time had not yet come, and. the arc ended with the envelope unbrought and the name unspoken and the. fine paid and the crier gone home, and the boy at the gate. counted the people going through until the bell rang and then stopped, because. a count stopped at a bell was a count that would start again. in the next arc when the council sat and the envelope was brought. and the name was spoken by someone who knew his mother, and one thing changed. in that day and he held on to it: a. firm had been fined and the fine had gone into the price of. the light, a crier had told the city that nothing unusual had happened. in a parade where a banner had vanished into its own shadow, a. secretary had filed a report that named the Thirteenth while keeping the second. envelope in a safe with its wax whole, and a master had told. the same story about a thread and a choice and a price for. the fourth time that year, and the boy who had heard it kept. all four things in his head without writing any of them down, and. that was how an arc ended, with the account still open and the. name still unspoken and the number six still in his head and the. scarf still at his throat and the fear still flat where no one. could see it, and he went to the step where Felix sat with. the card held out and the relic on his arm, and he. said six and Felix repeated it, and the two of. them sat with their shoulders touching while the yard emptied for the last. time in the arc, and the city went on buying light at the. price that included the fine, and the dark under the cobbles went on. holding what the shadows had taken there, and nobody in the city knew. that a banner had gone into a gap in a moving shadow, and. nobody asked, and the boy who could have told them sat on the. step with his hands in his coat and his head down and his. scarf at his throat, and he said nothing, and that was how the. arc ended, with the important things kept out of every form and carried. into the next arc in a head and a book and the wool at his. throat that she had given without a word and taken. back without a word and worn every day since, and. he had never thanked her for it and she had never asked him. to, and that was the whole of it, and it was enough, and. the bell rang, and he stopped counting, and the arc was over.
+It had been a good parade.
+
+That was what the newspapers said, the next morning, in their bold black type. *A glorious day for the capital. The Vigil saves the procession from a plot of the grey men. The Seal acts swiftly. The king's gratitude is assured.*
+
+Eden read it in the library, at the end of the long oak table. Lysette sat across from him with her list. Neither of them said anything for some time.
+
+Eden pushed the cup of tea across the table to Lysette. She did not look up, but she drank it.
+
+At two o'clock, though, the avenue was still full, and the sun was still high, and nothing had been decided yet.
+
+* * *
+
+Eden stood on the quay, by the old bridge, with his back against a stone bollard and his hood down.
+
+He had come down from the theatre lane when the seventh cart was gone. He had walked along the river wall, past the warehouses and the empty cart yard, past the place where the grey dust had once lain in the cracks between the stones. He had not hurried. Nobody had stopped him.
+
+From the quay, he could see the palace gates. He could see the procession on the far side of the square, where the prince rode at the head of a line of guards on grey horses. Valerius sat straight in his saddle, with his face turned toward the crowd, and his hand raised in a slow, formal salute.
+
+Eden watched him, without moving.
+
+The prince's horse was black, and tall, and it walked with its head high. Its harness was silver. On its flank, under the saddle, Eden could see the blue and gold of the palace seal.
+
+At the palace steps, Halberg stood waiting, with his big red face beaming and his white whiskers trimmed close.
+
+And at the foot of the steps, in the middle of a loose knot of Seal officers, a man in a grey coat stood with his hands folded and his head bowed, as if he were listening to a sermon.
+
+Ambrose Kell.
+
+He was not in handcuffs. He was not held by a guard. He was simply standing there, politely, while an officer in a dark coat read something aloud from a sheet of white paper.
+
+Eden could not hear the words.
+
+He did not need to.
+
+* * *
+
+It was the fine.
+
+Felix explained it, when he came down to the quay with a bag of chestnuts and a face like a sunrise. He had heard it from the clerk at the Seal lodge, who had heard it from Garrow, who had given it to the newspapers with his own hand.
+
+Seraphine climbed down from the wall with an empty bag of sugared almonds, and Felix caught her at the bottom. She told him she had not been frightened, and he believed her, which was the kindest thing he could do.
+
+"Two thousand crowns," said Felix, sitting on the bollard beside Eden and cracking a chestnut open with his thumb. "For obstructing the procession. For the lamps on the old quay, which were found to be faulty. For the stones in the lower ring, which the Seal has now impounded." He popped the chestnut into his mouth. "He pays it himself, today, in gold, on the palace steps. In front of everybody. The office says it is a gesture of goodwill from the Lanternhouse firm, and the Seal has accepted it, with gratitude."
+
+"He is paying a fine," said Eden.
+
+"He is paying a fine," agreed Felix. "A small one. Two thousand is nothing to him. It is the price of a good dinner." He spat out a piece of shell. "And now he is free, Eden. He can walk away from those steps and go back to his showroom, and sell his lamps, and count his stones, and nobody will ever ask him about the card in the boy's pocket."
+
+"Or the cart on the quay."
+
+"Or the cart," said Felix. He looked toward the palace steps, where Kell was now shaking hands with Halberg, warmly, and bowing to a pair of ladies in pale silk. "Or the banner in the hollow. Or the clerk in the lodge who hums the children's song."
+
+Eden was silent.
+
+On the palace steps, Kell turned round.
+
+He looked across the square, over the heads of the crowd, over the bright banners and the crush of people and the glittering bands. He looked, precisely, toward the quay.
+
+He found Eden at once.
+
+He smiled. It was the small, polite smile Eden had seen in the showroom, under the lamps, with the ninety-six amber stones on their velvet cushions. He lifted one soft hand, and touched the brim of his hat.
+
+Then he turned back to Halberg, and went on shaking hands.
+
+"He is pleased with himself," said Felix quietly.
+
+"Yes."
+
+"He should not be."
+
+"No," said Eden. "He has paid for the cart, and not for the banner. He thinks the banner is gone for good."
+
+"Is it?"
+
+Eden looked at the river.
+
+It moved under the old bridge, black and quick, carrying the spring rain down to the sea. Somewhere beneath its surface, in the cold dark of the old drain, a long black cloth was lying on a bed of grey stone, and something under its folds was still listening.
+
+"It is in the water," said Eden. "It is not gone."
+
+* * *
+
+Valerius came down to the quay at four.
+
+He came on foot, alone, with his cloak over one shoulder and his helm under his arm. He had left his guards at the palace steps. He walked along the river wall in the late sun, slowly, looking at the water, and he did not look at Eden until he was close enough to speak without raising his voice.
+
+Then he stopped.
+
+"Wren," said the prince.
+
+"Your Highness."
+
+"Valerius. You know that." He looked at the bollard, and at the chestnut shells on the stones, and at Felix, who had gone still on the far side of the post and was pretending to read a notice. "The parade was well arranged."
+
+"Thank you."
+
+"I did not thank you. I observed." Valerius's grey eyes were calm and steady and tired. "I stood in a window in the palace, this morning, and watched the whole avenue through a glass. I saw the seventh cart turn. I saw the banner fall. I saw the crowd cheer for a figure on a roof that was not a man."
+
+Eden said nothing.
+
+"And I saw the shadow," said Valerius quietly. "On the cobbles, at the front rail, where the children were. It did not move the way the others moved. It slid. And then it stopped, a few feet short of the rope, as if it had been told to."
+
+"It was only a shadow."
+
+"No," said Valerius. "It was not." He turned his helm over in his hands. "I have seen shadows all my life. They never once listened to me before."
+
+He looked at the water for a while.
+
+"I will write nothing in my report," he said at last. "Not about the banner, or the cart, or the boy on the quay. My father has asked me to say the Vigil was a myth, invented by a clerk, and I have said I will. But I will not say that I did not see what I saw."
+
+"Why tell me?"
+
+Valerius smiled, faintly.
+
+"Because you have been standing in the wrong place for a month, Wren," he said. "And I wanted you to know that somebody noticed you were standing in it."
+
+He put his helm back under his arm, and walked away up the wall, toward the palace, without looking back.
+
+Felix let out a long breath behind the post.
+
+"That," he said, "was the strangest thing I have ever heard a prince say."
+
+"Yes," said Eden.
+
+"And I think he is going to be annoying about it."
+
+* * *
+
+The Seal's report was printed that night.
+
+Lysette brought it to the library at nine, with the cover still warm from the press. She laid it on the table between them and did not sit down. She only pointed, with her pencil, at the middle of the third page.
+
+*The Vigil, an unlawful group of the lower city, attempted to disrupt the procession through the use of counterfeit banners and staged disorder. The attempt was foiled by the prompt action of the Seal and the Lanternhouse firm. Three agents of the Vigil were detained. The leader, known as Wren, escaped capture on the quay, and remains at large.*
+
+Eden read the paragraph twice.
+
+"Three agents," he said quietly.
+
+"Three of the men in black," said Lysette. "The one who lit the match. The one with the card. And the clerk with the knife, who said nothing to the Seal officer but the children's song." She tapped the page. "And me. They have put me down as a clerk of the Committee who was seen on the north steps. Harmless, they say. Only a witness."
+
+"And me."
+
+"And you," said Lysette, "are at large."
+
+She sat down then, slowly, and closed her list.
+
+"The camp men are alive," she said. "On the north wall. Okoru sent word this afternoon. And every person on the quay who was standing near the carts, and every child on the front rail, and every woman with a basket of roses." She looked at the newspaper, and then at Eden's face. "Nobody died today, Wren. No one. That is the only true sentence in the whole report."
+
+Eden said nothing.
+
+He thought about the hollow, breathing under the old theatre corner. He thought about the banner going down through the dark. He thought about the name Felix had heard in the water, short, with a hook at the end.
+
+He thought about a grey-faced driver, touching the brim of his cap.
+
+* * *
+
+The physician from the lower city came to the quay at midnight, with a leather case and a lantern.
+
+He had been sent for by the Seal, to examine a body that had been pulled out of the river below the old bridge, just after the sun went down. The body was a man, in a torn brown coat, with a red rose of cloth pinned to his lapel. His face was grey. His left sleeve had been cut away at the elbow.
+
+Eden followed the lantern up from the quay. He stood in the open flap of the Seal tent, in the shadow of the wall.
+
+The physician laid the body on a table in the back of the Seal tent, under a harsh white light. He peeled back the remains of the sleeve. He looked at the arm for a long time, with his lantern held close, and his face went pale.
+
+Then he picked up a scalpel, and bent low over the grey skin.
+
+Eden could see the seam from the doorway. It ran from the wrist to the shoulder, neat and straight, sewn with black thread in tiny even stitches. The physician touched it, lightly, with the tip of his blade.
+
+It moved.
+
+The physician jerked back with a small cry, and dropped the scalpel on the floor. It rang on the stone. He stared at his own fingers, which had a thin grey film on the tip, and then at the arm, where the seam had turned, slowly, toward the light of his lantern.
+
+"Good heavens," whispered the physician. "It is alive."
+
+Then, carefully, with a shaking hand, he turned the sleeve inside out, and held the lantern close to the lining.
+
+There was a name on it.
+
+It was stitched in black thread, in tiny, precise letters, along the inside of the cuff, where no one would ever look.
+
+*Eden Wren.*
+
+The physician stared at it.
+
+Behind him, in the dark of the doorway, Eden did not breathe.
+
+Somebody had sewn his name into the arm of a dead Ember, carefully, stitch by stitch, in the same black thread that had been used to close the seam.
+
+And somebody had wanted the Seal to find it.

@@ -1,32 +1,175 @@
-# Chapter 36: The Signal Mirror
+# Chapter 36: The Mirror
 
-A lieutenant with a clipboard had put the new arrivals on the. muster board the night before and told them that a Veil in. a garrison was a thing that could smile and sign a roll. and be liked by everyone. He Rowan had asked how a soldier could tell. She the lieutenant said by the shadow and then said that most. soldiers never did. which was why the Vigil existed. It Felix wrote both sentences on a card because a rule with. a second sentence that took the first one away was a rule. he wanted to keep. In Lysette wrote it in her book and underlined the word most. twice.
+Vesk had smelled it in the garrison two nights ago.
 
-Vesk smelled it in the garrison at six in the morning and. told Eden while they stood under the wagon shed with the frost. coming off the roof in thin lines. At he said the smell was sweet under the cold and that. it stayed after a Veil died. which was why he had known the lamplighter in the lamp house. and the grounds man in the camp and now this one. By Eden asked which one it was. One Vesk said a sergeant the soldiers liked. This Eden said that was the worst kind. That Vesk said it was the only kind that worked. Then he went back into the shadow of a coal store with. his hands in his pockets and his lamp-yellow eyes gone brown in. the dark. Low Eden stayed in the shed with the lance case on his. back and a plan that had to fit in a yard full. of people who would defend the thing he had come for.
+Vesk had come to the Wall in the autumn, with the other knights from the north. He did not talk about that. He did not talk at all, unless he had to.
 
-The garrison yard had a well in the middle and a signal. mirror on a post beside the muster board. Grey the mirror was a square of polished brass that the sergeants. used to flash orders to the wall when the bellwire was down. Five it faced east toward the rising sun. No Eden stood under the coal shed and watched the sergeant move. among the soldiers with a clipboard in his hand and a fixed. smile that was one beat behind his mouth. Later a soldier laughed at something the sergeant said and clapped him. on the shoulder. Only the sergeant's shadow stayed flat on the stone while his body. turned. He Eden counted the gap between the two and got one full. beat. which was longer than a man could manage by accident.
+He said so in one flat sentence, standing in the stair shadow, with his black helm turned toward the yard. He had no face under the helm. He did not need one to see the way a soldier stood, or to notice when a man was lying with his whole body.
 
-Lysette came into the yard with her Committee book and her two. guns in the case at her belt. She she did not look at Eden because they had agreed in. the shed that a look between them was a thing a Veil. could follow. It she went to the muster board and wrote a line and. asked the sergeant for the morning roll. In he gave it to her with both hands and said good. morning. miss. He his mouth moved after the words had stopped. At she wrote that down too. By the soldiers around them went on with their boots and their. belts because a Committee vice-chair asking for a roll was an ordinary. thing and nobody looks at ordinary things.
+"There is a Veil on this wall," said Vesk. "Under the grey coat. Close to the lamps."
 
-Eden needed light that could show the grey and could not be. seen coming from him. One the mirror gave him that. because a sword drawn in a yard was a sword that everyone. saw and a gold line thrown off a brass square was a. line that looked like the sun. This he drew Inead into his hand under the coal shed where. nobody stood. That the sword gave one clear note that he caught against his. coat. Then he angled the gold light onto the signal mirror. Low the mirror threw it across the yard in a hard bright. bar that hit the sergeant full in the face.
+"Who?" asked Eden.
 
-The sergeant's eyes went flat grey for one breath. Then they went brown again. Under the grey the skin showed a shape that was not a. man's face. many-jointed and hollow. Grey the soldiers nearest him saw only a flash of light on. a mirror and turned their heads because a signal mirror at six. in the morning meant an order from the Wall and not a. trick. Five Lysette saw the grey eyes because she was looking at the. sergeant's face and not at the mirror. No she put her hand on her case without drawing. Later her chest tightened and went loose because the shot would have. gone through a crowd of soldiers who would have stopped it with. their bodies before it reached the thing behind the face.
+"I do not know who." Vesk's voice had no breath behind it at all. "I know what it smells like. Cold iron and wet ash. It is not a Husk. It is wearing a man."
 
-Eden did not need the shot. He shut the black opening he had cut in the shadow under. the muster board while the light was still in the man's eyes. Only the sergeant went into it up to his chest. He Eden shut it on the rest. She the grey body came apart into grey dust that fell on. the stone in a small ring where the soldiers had stood a. moment before. It the soldiers turned at the sound of the grey dust and. saw an empty place where a man had been. In one of them said the sergeant's name twice and then said. it a third time because a name said twice was a question. and a name said three times was a call. At nobody answered it. which was how a Veil died in a yard full of people. who loved it.
+Eden looked along the wall, at the soldiers on the parapet, and at the gate tower behind them. There were forty men on this section. Each one wore a grey coat, and each one had a face he had seen every day for a week.
 
-The reading came while the grey dust was still falling. By it was not a board reading and not a voice. it was a line in Eden's head that stood under the other. two lines and stayed for four breaths: **[Void Heir]**. He had felt the pull of a black opening in the yard. because a body going into a black opening and a legion coming. out of one were the same road travelled in different directions. One the line had appeared because he had used the road while. holding the Emperor's weight. This he did not say it aloud. That his breath stopped for one beat and then went on. Then he counted the beat and kept it because a reading that. changed was a fact worth more than a rank on a board.
+"Which one is liked?" asked Eden.
 
-Vesk came out of the coal store after the crowd had been. sent back to their duties by a lieutenant with a loud voice. Low he sniffed the air where the grey dust had been and. said the smell would stay on the stone for a week and. that the soldiers would keep saying the dead man's name because people. did that when a thing they liked went away. Grey Eden asked if a name said by a living mouth was. a problem. Five Vesk said no. because a Veil could not say the name of the person it. had worn and a person who was alive could. No the difference was the whole test. Later Eden put that beside the grey eyes in his head and. kept both. Only Vesk said a man who learned two tests in one morning. was a man who would be dangerous when he grew up. He Eden said he was eighteen. She Vesk said that was what made it worse. It he went back into the shadow without saying goodbye. which was his way of saying it.
+Vesk did not answer. But he turned his helm, very slightly, toward the far end of the parapet, where a short, broad sergeant stood with his back to the wind.
 
-Okoru stood at the shed door with his one arm under his. coat and watched the soldiers move without looking at the grey dust. He said a man who had been liked for nine years was. a man the whole yard would defend even after the grey had. shown. Eden said that was why he had used the mirror. Okoru said using the mirror was right and being seen was not. He put two fingers on his own arm where the three claw. marks were and left them there. which was his way of saying that a thing done in front. of four hundred people would come back around. In Eden kept the sentence because a warning from Okoru was a. warning that had been earned in a room with a grey core. and a dead master's name.
+* * *
 
-Lysette Hollen came across the yard with her book shut and her. face set. At she wrote a line about the signal mirror and a line. about the grey eyes and a line about a name that nobody. answered. She said to Eden. "They will defend him even now.".
+The sergeant wore a dull black armor, and on his left shoulder sat the thick grey **[Ward-plate]** with its dent and its small cut lines. Eden had watched him take a pistol ball on that plate, and the ball had skipped off into the dark.
 
-"They will defend the name."
+Everyone on the wall liked him. He gave out the bread himself. He laughed at the young cadets when they got their drill wrong, and he helped the old men with their stiff knees. When the Husks came up the slope, he was the first to move, and the last to stand down.
 
-"That is the same thing to them." She underlined the word name. twice and shut the book. "A veteran will say it was the Vigil. They always say that when a thing disappears without a body."
+Eden had not thought about him for a day or two. He thought about him now, and about the breath.
 
-A veteran came past them at that moment with a grey coat. and more posting ribbons than most men had years. By he looked at the ring of grey dust on the stone. and then at Lysette's red band and then at the ground. One he spat once onto the stone and said. "Thirteenth Vigil work. Like the Hollen boy." He walked away before she could ask him. what he meant. This she stood with her pen in her hand and her book. shut and her face turned toward the place where he had gone. That the word Hollen stayed in the yard after the man had. gone. Then Eden counted four seconds before she spoke. Low she did not speak. Grey the silence between them was the first thing that term that. she had left without writing down. She stood in the yard with her book shut and her pen. in her hand and the words still in the air where the. veteran had left them. She did not write them down. A sentence spoken by a man with grey ribbons belonged to the. yard and not to a form. A form would have taken the sentence away from the people who. had heard it and given it to a clerk who had not. She had learned that in a palace corridor where the king had. asked about an envelope and Ysolde had said next time. Eden watched her pen and saw that it did not move. He counted the seconds until she put it away and got seven. The seven went with the four and the eleven and the six. and the other numbers he kept where nothing was added up.
+On the cold morning of the Choir, the sergeant's breath had come out white and slow, the way anyone's would. Eden had noticed it. He had noticed it the way he noticed everything, and he had put it away.
 
-The lieutenant dismissed the yard with a shout. The soldiers went to their duties in pairs. Two of them stopped at the grey ring on the stone and. said the dead man's name once each and went on. A third stood for four breaths and put his hand on the. well wall and took it away. Felix wrote the number of men who stopped on a card. He did not write the number who did not stop because that. would have needed a second card and a second thought. She he had only one of each left that morning. It he saved both for the walk back to the mess where. a man who had been liked for nine years would be spoken. about over soup by people who had never seen his eyes go. grey at all. Eden went with the group and did not look at the mirror. The mirror kept the morning light until the sun went behind a. cloud and the yard went ordinary again. The grey dust on the stone stayed where it had fallen. Nobody in a garrison swept a place where a man had stood. for nine years. In that was its own kind of record.
- He kept the seven. He kept the grey eyes. He kept the one beat of a shadow behind a smile. The mess smelled of hot stone and bread. Rowan asked what had happened and no one told him about the. mirror. He he stopped asking after four seconds because Clara had put two. fingers on his arm and the Wall had ears in the mist. and a story told in a mess travelled further than a soldier. could walk in a day. Lysette wrote the hour on the back of her hand where no. clerk could read it and washed it off with soup before she. went back to the muster board.
+Now he took it out again.
+
+* * *
+
+The garrison yard was small and square, with the gate tower on one side and the old barracks on the other. A signal mirror stood on a post at the corner of the roof. It was a flat round disc of polished silver, the size of a dinner tray, on a brass arm. In the morning it caught the sun and flashed messages down the wall. In the afternoon it was turned to the sky, and it waited.
+
+At noon, the sun was high and white.
+
+Okoru came across the yard toward the tower with his one arm folded. He saw Eden walking toward the sergeant and stopped. He looked at Eden's face, and then at the sergeant's back. Then he did not move again. He only stood at the edge of the yard, and watched.
+
+Earlier that morning, a soldier had asked Eden to fix the mirror's brass arm, because it squeaked. Eden had oiled it. The mirror had turned smoothly after that, and it had caught the sun, and no one had thought anything of it.
+
+Eden walked up to the sergeant and stopped at the distance a cadet should keep.
+
+"Cadet Wren," said the sergeant warmly. He turned round and smiled. His face was broad and friendly and tired, with a white scar at the chin. "What is it, lad? You have the look of a boy who has been sent to fetch something."
+
+"Yes," said Eden.
+
+"Then fetch it. I am not going anywhere." The sergeant laughed, and put his hand on Eden's shoulder, and squeezed. "You are the quiet one. I like the quiet ones. They never ask for bread."
+
+His hand was warm. He smelled of bread and soap.
+
+Eden looked down at it, and then at the sergeant's face. He did not blink. He could not smell a Veil. He had never been able to.
+
+Across the yard, a soldier with a leather patch stopped walking. Then another. Then a row of grey coats came along the wall, slowly, and stood at the edges of the yard, with their faces turned toward the sergeant. No one spoke. No one needed to. They were standing where a man stands when he means to defend his friend.
+
+"Lad," said the sergeant softly. "You do not want to make this a bad morning."
+
+"No," said Eden.
+
+He lifted his hand.
+
+* * *
+
+**[Inead]** came out of the Vault as a line of gold light beside his hand. It was bright. It hummed like a bee in a jar, and it rose and spread, and then it had a shape: a hand-and-a-half sword of gold motes, swarming and shining, with a plain grey grip. Eden did not look at the blade. He looked at the mirror.
+
+The sergeant saw the gold, and his smile did not change. He stepped back, just once, and his hand came off Eden's shoulder.
+
+"Oh," said the sergeant, very softly. "That is not a good idea, lad."
+
+Eden swung the blade up toward the roof.
+
+The gold light did not strike the sergeant. It struck the signal mirror.
+
+The mirror caught it. It threw the light back down into the yard. The beam ran across the cobbles and hit the sergeant's chest. Then it climbed to his face.
+
+For one breath, his eyes went grey.
+
+It was not the grey of a man's eyes in a dark room. It was flat and dead and clear, like cold ash after a fire. His face did not change at first. Then the skin under the jaw went thin, the way wet paper goes thin in the rain, and the gold light ran through it.
+
+Okoru moved at last. He crossed the yard in three long steps. "Hold!" he shouted, and the word rang off the walls.
+
+The soldiers did not hold. They came forward with their rifles up.
+
+Vesk stepped out of the stair shadow. He did not hurry. He did not raise a weapon. He only turned his black helm toward the sergeant and stood, still as a post, between the soldiers and the mirror.
+
+The soldiers stopped.
+
+Eden kept the blade up. The gold motes hissed and swarmed around the grey plate. He did not swing. He only held the light on the mirror, steady, and the beam went down on the sergeant's face, and did not move.
+
+The sergeant's face went grey.
+
+It did not fall in a rush. It went in one slow piece, like wet sand sliding down a bank. The broad cheeks, the scar, the tired smile, all of it turned to dull grey dust, and the grey dust fell down into the sergeant's collar, and out through his armor, and onto the cobbles. The **[Ward-plate]** on his shoulder rang once against the stone, hollow and empty.
+
+Then there was only the shape of a man in black armor, and grey dust on the stones, and a faint smell of cold iron and wet ash.
+
+Eden lowered the blade. It went back into the Vault, the light folding in on itself, until only a gold line was left beside his hand.
+
+Nobody spoke.
+
+* * *
+
+The soldiers stood where they were, with their rifles still up. They did not look at the grey dust. They looked at Eden, and then at the mirror, and then at each other. The man with the leather patch lowered his rifle first. He did not say anything. He only stared at the place where the sergeant had stood.
+
+Vesk stepped back into the stair shadow, and the dark closed over his helm.
+
+Eden walked to the foot of the mirror's post and looked up. The brass arm he had oiled that morning gleamed in the grey light. He did not touch it.
+
+Okoru came to the centre of the yard and stood over the grey dust for a moment. Then he bent down, and touched it with one finger, and rubbed it between his thumb and his palm, and looked up at Eden with a face that said nothing at all.
+
+"It breathed no fog," said Okoru quietly. "This morning. I saw it, and I did not think."
+
+"I saw it too," said Eden.
+
+Vesk had not moved from the shadow. Okoru looked at him across the yard.
+
+"You smelled it," said Okoru.
+
+"Yes."
+
+"Then you should have said so at the gate."
+
+"I said it to the boy," said Vesk. The helm did not turn. "You heard."
+
+Okoru said nothing to that. He nodded slowly, and stood up, and turned to the soldiers.
+
+"Did you know?" asked Eden, very quietly.
+
+"No," said Okoru. "I did not know. That is the worst part." He looked at the mirror. "Remember that. A thing that looks like a friend is harder to see than a thing that looks like a monster."
+
+"Sweep the yard," he said. "All of it. Then the mirror comes down, and no one goes near that roof until I say so."
+
+The soldiers began to move, with their heads down.
+
+Then one of them spat on the cobbles, near the grey dust, a hard flat spit, and said, to nobody, loud enough for the whole yard to hear: "Thirteenth Vigil work. Like the Hollen boy."
+
+Lysette Hollen was at the gate. She had her list under one arm and a yellow form in her other hand. She had heard it. Eden saw her face go still, the way it did when a number came out wrong, and then she turned her head toward the wall and did not look back at the yard.
+
+Later, when the yard was swept, Eden passed her at the gate. She did not stop walking.
+
+"I checked everyone on this wall," said Lysette, to the road. "Every name. Every face. I did not check him, because he was the one everyone liked."
+
+"That is not your fault," said Eden.
+
+"I did not ask you," said Lysette, and went on up the road without another word.
+
+* * *
+
+Felix came up the stair late, after the yard had emptied. He found Eden sitting on the cold steps. He did not sit down.
+
+"He gave me bread," said Felix. "Two days ago. He said I looked like a boy who needed a fat roll."
+
+"I know."
+
+"I ate it." Felix swallowed hard. "I liked it, Eden. I liked him."
+
+Eden did not answer. Felix nodded slowly, as if that were the answer he had expected, and went back inside.
+
+* * *
+
+That night, the gate officer brought the cadet cards round to the barracks, as he did every week. A cadet sat on his bunk with his boots in his hands. He did not put them on. The cadet on the next bunk sat up and watched him, and did not say a word.
+
+Each card had a name and a number, and a reading in brackets. Eden's was on the top. It had been written in the records office on his first day, in careful black ink.
+
+**[Knight]**, it said. **[Black Lancer]**.
+
+Under it, in new ink, somebody had added a second line.
+
+**[Void Heir]**.
+
+The ink was still wet. The gate officer did not look at it. He only handed Eden the card and went on to the next bunk.
+
+Eden read the new line once. Then he turned the card face down on his blanket, and put his hand flat on top of it, and did not turn it back over.
+
+Lysette was sitting on the bench across the room, with her list open on her knee. She had seen the card too. She did not say anything. But she did not look away, either, and when Eden looked up, her pencil was not moving at all.

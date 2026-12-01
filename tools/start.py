@@ -48,7 +48,10 @@ def main():
     for k in ("next_chapter", "writer_range", "critic_pending", "critic_changed_after_review", "reason"):
         if k in nx:
             print(f"{k}: {nx[k]}")
-    rc, out = run("validate.py", "1-%d" % max(1, (nx.get("next_chapter") or 2) - 1))
+    if (nx.get("next_chapter") or 2) <= 1:
+        rc, out = 0, "VALIDATION: no chapters written yet (fresh start); the first chapter is next"
+    else:
+        rc, out = run("validate.py", "1-%d" % max(1, (nx.get("next_chapter") or 2) - 1))
     last = [ln for ln in out.splitlines() if ln.startswith("VALIDATION")]
     print(last[-1] if last else "validate: no summary: " + out[-200:])
     errs = [ln for ln in out.splitlines() if ln.startswith("ERROR")]

@@ -1,20 +1,197 @@
-# Chapter 78: The Cellar
+# Chapter 78: The Cellar Stair
 
-The cracked stone had to be taken out of the cellar before a. second person smelled it, so Eden went down the stair at the sixth. bell with his hands in his coat and his shoulders low and counted. what the card in his head had given him. The place was the school cellar with a barrel against the west wall. and the stair lamp burning yellow above the last step, and a crate. of wool socks sat on the floor under the bracket where the stone. had cracked. The foe was not a man but a grey line moving out of. the brass rim across the stone floor toward the socks, and the stakes. were a cellar that must not catch fire and a boy who must. not be seen making a door in it. The clock was the smell reaching the corridor where a grounds man had. already stood with his hands behind his back, and Eden put the four. things in a row because a stone that sweated grey was a stone. that wanted heat and a cellar with a crate of wool in it. was a cellar that could give it heat, and he had come down. without a match of any kind.
+Eden did not call anybody down.
 
-The stair lamp made a round yellow place on the floor at the. bottom of the steps and everything past the barrel lay in dark, and. the grey line from the cracked stone lay across the edge of the. light where it ended at the west wall, and it moved an inch. while he watched and stopped and moved another inch, and the smell of. it came up through the dark in a sweet-under-cold way that he had. known in a lamp house and in a garrison yard and on a. wharf, and he put one hand on the barrel where its shadow fell. long on the floor and felt the staves cold under his glove, and. the shadow had a hard line where the stair lamp stopped and it. held still because nothing in the cellar moved it, which was the thing. he needed and the reason he had come down at the sixth bell. instead of the first, when the higher lamps in the corridor would have. thrown a second light into the room and taken the edge away.
+He stood at the foot of the old stores with the brass lamp in one hand and the grey line climbing the rack beside him. He could hear Felix breathing on the stair above. He could hear the cook's ladle knocking against a pot in the kitchen, far off, and the girls laughing in the dining hall. None of them knew.
 
-The grey line reached the crate of wool socks and stopped at the. cloth because a mana stone's seam burned what it touched and cloth was. a thing it touched slowly, and the smell got stronger in four breaths. and the first edge of the wool went dark where the line lay. against it, and Eden put two fingers on the barrel's shadow at the. floor and tapped twice, and a black opening appeared in the shadow under. the barrel, flat on the stone and as wide as the cracked stone's. brass rim, and it held because the stair lamp gave its yellow circle. and the barrel gave the dark that ended it, which were the two. things the door needed and the third thing it needed was the shadow. holding still while he used it, and he put one hand into the. opening and took the cracked stone by its rim and pushed it through,. and the stone went in with a sound like a coin dropped into. deep water and was gone, and the grey line on the floor stopped. at the place where the stone had been and lay there without moving,. and he shut the opening by pressing the shadow once and the floor. under the barrel was stone again with no mark on it that a. master with a clipboard could write down.
+He made the fight card in his head, quickly and plainly.
 
-The cellar went quiet in a way that a cellar with a burning. stone does not go quiet, and the smell stopped coming up the stair. and the dark past the barrel was only dark again, and Eden stood. with his hands in his coat and his shoulders low and counted four. breaths at his wrist and got twelve pulses in six seconds, which was. the number he always got and therefore told him nothing except that the. room had ended the way he had wanted it to, and he did. not touch the crate of socks because a boy who moved a crate. in a cellar where a thing had just been removed would be a. boy who had been in the cellar when the thing was there, and. he went up the stair with his hands in his coat and his. shoulders low and came out into the corridor where the grounds man was. still standing with his hands behind his back because a man who had. seen a grey line on the floor was a man who would not. put his hands in front of him until somebody told him what he. had seen.
+*Place: the old stores, under the dining hall. Stone floor. One stair. One lamp on the wall, and the barrels by the far door.*
 
-The grounds man said the cellar had gone quiet and that the Compact. man with the brass key had been up the gallery stair and down. again without coming into the cellar, and Eden said a cellar that went. quiet was a cellar a master would forget by supper, and the grounds. man said he had worked the school for eleven years and had never. forgotten a smell, which was a true thing said by a man who. had been told by a Veil in another life to carry socks and. had carried them for nine years in a camp where a boy had. counted forty people twice, and Eden looked at the man's hands behind his. back and saw that one sleeve was pulled down an inch further than. the other and he did not look at it a second time because. a seam seen in a school corridor was a seam that would be. written on a form before supper and the man who wore it would. be defended by every student who had ever been handed a pair of. socks in winter, and he went along the corridor with the grounds man. behind him and the two of them did not speak again because a. person who had seen a thing in a cellar and a person who. had removed it from a cellar had nothing to say to each other. in a corridor where the lamps had ears in the mist.
+*Foe: a lamp stone, cracked across the middle. The grey seam is climbing the rack leg. It is slow, and it is heading for the crates on the middle shelf.*
 
-Lysette came through the corridor at the evening bell with her book under. her arm and said a master had reported a burnt edge on a. crate of wool socks in the school cellar and that the form had. a box for the damage and a box for the suspected cause and. that someone had written the words unknown person in the second box before. the form reached the Committee office, and Eden said an unknown person was. a phrase a master used when he wanted the thing written down and. the person left out, and she said the phrase had been repeated in. three forms that week and she had put the three forms in one. column in her book, and she wrote the hour and the word unknown. under the three earlier hours and underlined the column once from top to. bottom, which was how a Committee officer marked a fact that had found. three other facts standing beside it and was ready to be joined to. them in a room where other people sat, and she did not say. whose hand had written unknown person in the box and he did not. ask because a person who wrote unknown in a form was a person. who had decided to know something and not say it, and that was. a thing he had been doing himself since November and was not going. to challenge in somebody else.
+*Stakes: no fire. The stone is hot enough to light the straw in those crates. No one sees a door. No one sees the grey.*
 
-Okoru was at the cellar door after the bell with his stick in. his hand and his one arm under his coat and he had smelled. the sweet-under-cold in the corridor before the grounds man had gone home, and. he said a stone that cracked in a school cellar was a stone. that had been told to crack there and that a stone told to. crack in a place would crack again in that place unless somebody took. the whole crate out, and Eden said the crate still sat under the. bracket with a burnt edge on the wool and no stone in it,. and Okoru said a crate with a burnt edge and no stone was. a crate a clerk would write about and a boy would remember, and. he tapped the door twice with his stick and went up the stair,. which was how a master named the cost of a thing and left. the boy to decide whether the cost was worth the quiet he had. bought, and Eden stayed at the cellar door with his hands in his. coat and his shoulders low and the number three in his head beside. the burnt edge and the phrase unknown person, and he counted the days. to the parade and got twenty-one, and he stopped at twenty-one because a. number counted down was a number a person could spend on the last. day and not before, and the stone in the dark under the barrel. was a thing that would not be spent at all, which was how. a person kept a thing safe by putting it somewhere no clerk would. look and no master would think to open.
+*Clock: the smell. It is already on the stair. In five minutes it will reach the corridor, and the cook will come down with his ladle and his curiosity.*
 
-In the city three days upriver by barge and two by train, a. man with a long case crossed the yard of the Lanternhouse store at. the first bell and went up the outside stair to a small office. whose window faced the canal, and he put the case on the floor. and took out a short bar of grey metal and held it against. the keyhole of the safe for four breaths, and the safe opened without. a mark on the door and without a sound that a clerk in. the yard could hear, and he took a flat ledger from the safe. and left the key hanging on its hook beside the door where he. had found it, and he wrote one word on a card and put. it in his pocket and went back down the stair with the ledger. under his coat, and a guard who had been posted at the yard. door looked up at the empty stair and then at his key and. put his hand on it because a man who checked a lock from. a roof was a man who could open a safe without taking the. key away, and the guard wrote nothing on his form because a guard. who wrote that a safe had been opened without a key would be. asked to explain why he had not stopped the man with the case,. and he had not seen the man with the case, which was how. a thing got taken out of a room in the middle of the. morning and stayed unwritten until somebody needed the ledger more than they needed. the guard to be right. The plain change in that week was small and Eden kept it whole. in the school cellar with his hands in his coat: a stone with. a grey line had been taken into a black opening under a barrel,. a crate of socks had a burnt edge that a master wrote under. unknown person, and a man with a short grey bar had opened a. safe three days upriver and taken a ledger without taking the key, and. all three things had been done quietly enough that the people paid to. watch those places had written nothing about any of them, which was how. a person learned that the cheapest light in the capital had begun to. cost something that no form had a box for.
+He looked at the barrels.
 
+There were three of them, in a row against the far wall, with their lids nailed down. They had been filled with lamp oil in the autumn and forgotten. Their shadow lay across the floor in a thick black bar, straight from the wall to the foot of the rack.
 
-He went up the last step into the corridor with the scarf under his coat and the stub of a pencil in his pocket and no mark on his hands that the grounds man could have written on a form, and the cellar door shut behind him without a sound because a door shut quietly was a door that had not been opened, which was how a room went back to being ordinary after a thing had been taken out of it.
+It was a good shadow. It was the kind a door could be made from.
+
+Eden set the lamp down on the floor.
+
+He did not raise his voice. He did not need to. He only knelt, and laid his palm on the cold stone, and felt for the edge of the barrel's shadow, the way he had felt it by the lamp post in the lower ring.
+
+It was there.
+
+He pressed.
+
+* * *
+
+The shadow opened under the rack.
+
+It was small, and it was flat, and it was black. It did not reflect the lamp. It did not reflect the cracked stone, or the grey line, or the wooden crates above it. It only lay there, between the barrel's foot and the rack's leg, like a hole that had always been in the floor.
+
+The grey line stopped climbing.
+
+It hung on the rack leg for a moment, pale and bright and slightly trembling, the way a thread trembles when it is about to snap. Then it turned, slowly, toward the black gap.
+
+It did not like the gap.
+
+Eden felt it through the stone. The line drew back, a finger's width, and then another, toward the cracked stone on the floor. The heat came up from it in a thin shimmer. The sweet rotten smell grew sharper, and a faint dry crackle came from the straw in the crates above.
+
+*It is trying to light*, thought Eden.
+
+He kept his palm flat on the floor.
+
+"No," he said, quietly. "Not here."
+
+He pulled.
+
+The black gap moved. It did not move fast. It slid across the stone the way a shadow moves when a lamp is turned. It took the broken stone with it. The grey line on the floor wrapped round the edge of the gap, and held on, and began to stretch.
+
+Then the gap closed round the stone.
+
+It did not swallow it. It did not crush it. It simply folded round the cracked lamp stone, like a fist closing round a pebble, and drew it down into the dark under the barrel's shadow. The grey line went with it, thin and bright, stretching like a wire.
+
+There was a small, sharp sound.
+
+It was not a bang. It was the sound a bottle makes when its cork comes out. Then the black gap shut, quietly and completely, and the floor was only a floor again, cold and damp and grey with grey dust.
+
+The sweet smell was gone.
+
+The straw in the crates lay still.
+
+Eden let out his breath.
+
+* * *
+
+He sat back on his heels and looked at the rack.
+
+The label was still there, painted in blue, with its small round stamp. *A.K.* The grey line had gone from the leg. There was only a faint darkening on the wood, the size of a thumb, where the seam had lain.
+
+He touched it, lightly, with one finger.
+
+It was warm.
+
+Above him, on the stair, Felix's voice came down, low and urgent.
+
+"Eden. The cook is coming. He has his ladle. He has the face he uses for rats."
+
+Eden stood up and picked up the lamp. His legs were stiff from kneeling, and his palm still tingled where it had touched the floor.
+
+"Then let him come," he said.
+
+He went up the stairs, one at a time, counting. The lamp swung in his hand. At the top he met Felix in the doorway with his silver eyes wide and his hair stuck to his forehead with sweat. Behind Felix, the cook stood in the kitchen with his ladle raised, and his face red and wet from the heat of the ovens.
+
+"Something went off down there," said the cook. He did not lower the ladle. "I heard it. Like a bottle. And the smell, boy, the smell was like the bottom of a sewer."
+
+"There was a cracked stone," said Eden.
+
+"A stone?"
+
+"A lamp stone. From the stores. It was leaking."
+
+The cook's eyes narrowed. He looked past Eden, down the stone stairs, into the dark.
+
+"Leaking what?"
+
+"Grey," said Eden.
+
+The cook was silent for some while. Then he laughed, short and uneasy, and lowered his ladle at last.
+
+"You are a strange boy, Wren," he said. "I have said so before. Go and wash your face. You look like you have been in a chimney."
+
+* * *
+
+Okoru was waiting at the top of the cellar stair, with his one arm folded and his face like a locked gate.
+
+"You closed a door in a barrel's shadow," he said.
+
+"Yes."
+
+"Did it breathe?"
+
+Eden thought about it. "Yes. The grey did. It tried to light the straw."
+
+"Good." Okoru looked down the stair into the dark. "Then it is not gone. Things that breathe always come back, Wren. They only choose a different door."
+
+"Then I will count the doors," said Eden. "All of them, this time, including the ones I do not like."
+
+"Count them all," said Okoru. "And then tell me which one you forgot." He turned away. "The Seal will be here by tonight. They will ask the cook what he saw, and the cook will tell them about the ladle. Do not give them the bottle."
+
+By the afternoon, the whole school knew.
+
+It was not a true rumour. Nor was it a false one. It was the kind that sat between the two, and let people choose. A girl in the dining hall said that the Thirteenth had been seen in the cellar, with a black shield. A boy in the library said that a grey mist had come up the stairs and eaten the cook's bread. A teacher said, quite loudly, in the corridor outside the Sums room, that the Vigil had broken a lamp stone on purpose, to show the school how dangerous the Lanternhouse lamps were.
+
+"They did it," said the teacher. "The Thirteenth. Everybody knows that."
+
+At lunch, a man in a dark suit sat in the headmaster's chair at the high table, with his hands folded and his smile very polite. He had a notebook open beside his plate. He wrote in it while the headmaster talked, and he did not look at the cellar door once.
+
+It was Garrow.
+
+He did not look at Eden. He did not need to, and he knew it. He only turned a page, and made a small, neat mark, and went on eating his soup.
+
+Lysette heard it. She was standing at the foot of the north stairs, with her list under her arm. Her face did not change. But she took out her pencil, and wrote one line, quickly, and underlined it.
+
+Then she turned round and looked at Eden, who had come up the corridor behind her.
+
+"They are saying it was you," she said quietly.
+
+"Yes."
+
+"They are saying the Thirteenth did it."
+
+"Yes."
+
+"And Ysolde has already had a message from the Seal," said Lysette, "asking why the school has a cellar full of Lanternhouse stone, and why nobody reported it. Somebody has written that the school knew, and did nothing, and that the cadet Wren was seen going down the stairs with a lamp." She tapped the list against her palm. "That is the card, Wren. They are putting it on the board tonight."
+
+"What card?"
+
+"The one that says *the Thirteenth*," said Lysette, "in large letters."
+
+* * *
+
+Felix had not come to the dining hall at lunch. He had eaten nothing, which Eden had never once seen him do.
+
+He came to the Committee room at dusk, with his coat buttoned wrong and his face white. He did not sit down. He stood in the doorway with one hand on the frame, breathing hard, as if he had run all the way up the north road.
+
+"Lanternhouse," said Felix. "The safe."
+
+Lysette looked up sharply.
+
+"The office safe, in the lower city, by the gas works," said Felix. "It was opened last night. Not broken. Opened." He swallowed. "A porter told me. He was in the yard when it happened. He heard one shot, quiet, from the roof of the next warehouse."
+
+"Who fired it?"
+
+"He did not see. But the porter says the safe door was still shut when the clerks came in this morning. The lock was still on it. Whole. The key was still in the desk drawer where the manager left it." Felix's voice dropped. "And the box inside was empty. Every card, every ledger, every page with a name on it. All gone."
+
+Lysette set down her pencil.
+
+"One shot," she said, slowly. "Through the lock, from a roof, and the door still shut."
+
+"Yes."
+
+"Hald," said Eden.
+
+"Hald," agreed Felix. He sat down on the edge of the desk, after all, as if his legs had decided for him. "The porter says the shot came from the north. From the roof with the broken chimney. He says it was the cleanest thing he has ever heard, and he has been on the quay for twenty years."
+
+"Hald," agreed Felix. He looked at Eden, and his silver eyes were bright and very frightened. "He has been paid to open it, Eden. Not to break it. Somebody wanted the papers, and somebody did not want the clerks to know who had taken them."
+
+Lysette wrote the words down, one by one, in capitals. She did not ask Felix how he knew about the porter. She had already decided that he had heard it from somebody honest.
+
+*OPENED. NOT BROKEN. PAPERS TAKEN.*
+
+Then she looked at the window, and at the dark roofs beyond it, and at the thin grey line of the river under the last of the light. Below the bridge, a boat went slowly downstream with one lamp lit. Nobody in it was carrying anything she could write on a list.
+
+"Whose papers?" she said quietly.
+
+Nobody answered her.
+
+But Eden was thinking about a round, neat hand that leaned to the left at the end of every word, and a stone that had folded itself into a black gap under a barrel's shadow, and a clerk who had signed for number nine in March, and had died last autumn, and whose name had been written in a ledger in pencil that was still under the ink.
+
+Somebody had wanted those papers gone. Eden put his hand inside his coat, against the sample stone. It was warm. It had been warm since the cellar, and he had not told anybody that.
+
+And somebody had made very sure that the lock would still be shut when the morning came.

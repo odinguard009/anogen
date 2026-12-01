@@ -7,7 +7,7 @@ Kind: FACT | Owns: hidden truths (what is true but not yet known) | Not here: wh
 - A middle name links a person to the planet's mind (Aiwa) and gives one planetary power; Veils cannot speak anyone's middle name | known by: the Dragon, the Tutor, the Mother (not revealed) | reveal planned: hints ch 47, 120, 200; explicit ch 300 (systems.md 15l; reveal-guard middle_name_planet)
 
 
-Full ladder with plants and misdirection: input/outline/reveals.md, input/outline/reveals.md. Near-term secrets:
+Full ladder with plants and misdirection: input/outline/reveals.md. Near-term secrets:
 - Corentin Hollen was a Veil; Eden killed it | known by: Eden (face only), Ysolde | reveal planned: ch 36 (Thirteenth Vigil link), 45 (reader), 140 (Lysette)
 - The Tailor knows Eden is the vessel, waits for the seal to crack | known by: nobody | reveal planned: ch 50 (hint)
 - Grey Grafts are Hush flesh from the Tailor | known by: Merrow | reveal planned: ch 95

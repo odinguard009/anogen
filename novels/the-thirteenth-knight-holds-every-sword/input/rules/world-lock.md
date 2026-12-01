@@ -54,7 +54,7 @@ The old fantasy name (left) is retired. Use the plain name (right). The reader s
 | Thirteenth Vigil | **Thirteenth Vigil** (keep) | the secret unit; title of the story, no Earth twin |
 - Ranks use Earth titles: Commissioner (police), Admiral, General, Marshal, Master of the Guard. "Lady Justiciar Beatrix Hollen" becomes **Commissioner Beatrix Hollen**.
 - School bodies keep plain names: Discipline Committee, Observatory, Atrium, telephone Exchange.
-- [design] In the chapters written before this order, "the Seal" and "Concord" still appear. They are replaced in the rename pass (section 8), not by hand.
+- [design] The old chapters that used "the Seal" and "Concord" are archived; the new draft uses only the plain names.
 
 ## 5. Places and houses [owner]
 - Planet Elysmar > continent Halveren > kingdom **Verandel** > capital **Solmarch** > districts (Crown Quarter, Bell Lane) > the Hallowcrest Royal Academy.

@@ -79,7 +79,7 @@ Arc 1: about one day per chapter in the first half, then week by week on the Wal
 - PR 86: Ysolde Lisle (then a palace clerk for the prince) forges Liora's identity: last daughter of extinct House Wren of Thornmere. Aldous and Liora marry PR 88. PR 85-92 Liora forges Sevar for Aldous and Tamu and Oru for Theodric, and begins Aster for a child she hopes for (bible/characters.md). Wren stays safe for Eden later: the house is extinct, the public only ever called her "the Duchess", her maiden name sits in sealed registers, and Wren is a common surname among Thornmere refugees.
 - PR 93: Gerulf, 60, performs the Rite of the Far Door (text obtained from a Volkhovar oracle; truly Vehra's gift) in the sunken chapel of Grauvale to summon a weapon for three continents. The Emperor of Void answers, dragged through the Hush; the Wound tears wider. The Emperor's Void Host marches; nations flee; nobody dies, though nobody notices that until later. Inside Verandel people fear him more than the Hush.
 - PR 93, winter: the Emperor's test ends. Theodric, Aldous and Liora (pregnant) turn on the Iron King. The Emperor intervenes, fights the three, acknowledges them, and kills Gerulf: "I have never killed a human on this world. Until now." He says he is empty, that endless life stole his purpose. Seeing Liora's child will be unmade by the Rejection, he pours all his essence and power into the unborn child: "Perhaps this is what I came for." He vanishes. Theodric is crowned. The public is told the Iron King died of a fever; the Void Host was "disbanded".
-- PR 94: Eden Aster Argentine is born. Theodric frees Skarnheim and Aurelis. Liora, at an Ivory infirmary, saves an infant girl dying of Pale fever with one of her feathers: Lysette Hollen.
+- PR 94: Eden Aster Argentine is born. Theodric frees Skarnheim and Aurelis. Liora, at a Medical Corps infirmary, saves an infant girl dying of Pale fever with one of her feathers: Lysette Hollen.
 - PR 93-112: with the Wound wider, Okarune and Selvara fall. Volkhovar's Empress Dragomira (crowned PR 97) begins the Ledger of Souls. Tawanqar loses its Crown Well PR 101. The Assembly of Nations meets yearly, never unites.
 
 #### Eden's life
@@ -91,5 +91,5 @@ Arc 1: about one day per chapter in the first half, then week by week on the Wal
 - PR 107 (13): Theodric and Aldous create the Thirteenth Vigil for him. Eden asks that his existence be hidden until he chooses. Public: the heir is raised by tutors in the north.
 - PR 108 (14): enters Hallowcrest as Eden Wren, scholarship ward. Headmistress Ostwald is told his name and power.
 - PR 110: the Thirteenth Vigil executes "traitor" Corentin Hollen (a Veil).
-- PR 112: Year 5 begins 1 Sept. The story opens Monday 2 Nov PR 112, six weeks before the Lantern Ball (Sat 12 Dec). Eden is 18 (born 3 March PR 94). Full day-by-day anchors: bible/timeline.md (it wins over this file).
+- PR 112: Year 5 begins 1 Sept. The story opens Monday 2 Nov PR 112, six weeks before the Lantern Ball (Sat 12 Dec). Eden is 18 (born 3 March PR 94). Full day-by-day anchors: the Arc calendar table above.
 - PR 114, 26 June: graduation (ch 200). Eden is 20.

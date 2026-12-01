@@ -14,7 +14,7 @@ Resolution (146-150, 3-7 Feb PR 114): Merrow's men seize the Assembly hall with 
 
 
 
-Date anchors: 101-104 Sept; 105 mid Oct first delegate killed; 106-119 Oct-Dec sittings; 120-121 Dec; 122-150 Dec-Feb (second sitting 4 Jan to 7 Feb PR 114); 125 exhibition duel; 130 Rowan notices Lysette; 140 Lysette proves it (mid Nov); 146-150 3-7 Feb PR 114 hall seized; Dec aftermath. The graduation and declaration belong to Arc 4 (151-200, PR 114), not to this arc.
+Date anchors: 101-104 Sept; 105 mid Oct first delegate killed; 106-119 Oct-Dec sittings; 120-121 Dec; 122-150 Dec-Feb (second sitting 4 Jan to 7 Feb PR 114); 120 exhibition duel; 130 Rowan notices Lysette; 140 Lysette proves it (mid Nov); 146-150 3-7 Feb PR 114 hall seized; Dec aftermath. The graduation and declaration belong to Arc 4 (151-200, PR 114), not to this arc.
 
 
 

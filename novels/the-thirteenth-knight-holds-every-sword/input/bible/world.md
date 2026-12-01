@@ -21,7 +21,7 @@ Kind: FACT | Owns: places, societies, institutions, daily life | Not here: speci
 
 **Other realms.** The Void (nothing between worlds) was ruled by the Emperor of Void. Beneath it the Hush: starving sediment of unmade worlds. Above, Heaven Gate: realm of the Dragon Sepiroth and its Valkyries, keepers of the Sepiroth Vault.
 
-**Invasion.** Began 500-600 years ago at the south pole (the Wound). The Dragon pulled holy weapons into the Vault (Night the Relics Vanished). Hushborn spread through mana veins, turning land grey and silent (the Pale). Now 30% Pale. Deep sea slows them. Front stalls at Verandel's coast; public credits the Southern Wall.
+**Invasion.** Began more than 600 years ago at the south pole (the Wound). The Dragon pulled holy weapons into the Vault (Night the Relics Vanished). Hushborn spread through mana veins, turning land grey and silent (the Pale). Now 30% Pale. Deep sea slows them. Front stalls at Verandel's coast; public credits the Southern Wall.
 
 **Veils.** Infiltrator Hushborn that drink a person's shadow overnight and wear their face. Tells: a shadow that does not breathe, true grey form in honest light, no victim's middle name.
 
@@ -181,7 +181,7 @@ Eden is overpowered; the reader should trust he will win. Tension comes from the
 ### Royal Academy of Hallowcrest (reference)
 
 #### Basics
-- Terraced plateau above Solmarch, reached by the Long Stair and a vein-stone funicular. Founded PR 9 "to forge the hands that push the grey back". The most famous academy on Elysmar; foreign exchange places are a diplomatic weapon.
+- Terraced plateau above Solmarch, reached by the Long Stair and a vein-stone funicular. Founded BR 288 (about 400 years ago, the year of the first victory over the Hushborn) "to forge the hands that push the grey back". The most famous academy on Elysmar; foreign exchange places are a diplomatic weapon.
 - Run by the Training Command Order. Headmistress Dame Hildegard Ostwald (half-blind, dry, Liora's old friend; knows only that Eden hides strength; she does not know he is an Argentine or the Thirteenth Vigil (process/records/knowledge.md)). Vice-headmaster Halvard Strent runs daily life (beloved; the Tailor).
 - Size: about 550 students a year, about 3,300 in all across six years. Students are chosen from the whole kingdom by the Bell test, not by rank or money alone.
 - Purpose: a bond school (ikatan dinas). Qualified graduates take the knight's oath to the king at graduation (Year 6, end of term), and so join the Knight Order directly. A graduate who passes the Command year and the Crossing swears the full oath and serves the Crown in one of the knight orders for ten years. A graduate who does not qualify for the oath is released to the state bodies as a soldier or clerk and owes the Crown the same ten years in that body, not in a knight order.

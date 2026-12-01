@@ -145,10 +145,10 @@ Spells are learned mana patterns: a hand shape or drawn sign, a word, and mana. 
 A Choir's silence stops spoken words; hand-sign spells still work, slowly.
 
 #### 5. Gear and god powers (outside the stack)
-- Relics: holy weapons with a will, from the Vault. Holding one drains mana each second (no Tolls). A borrower taps the ring three times and answers with their middle name. "Knock" stays only inside the label [Knock and Answer] or when a character quotes the relic's old wording.
+- Relics: holy weapons with a will, from the Vault. Holding one drains mana each second (no Tolls). A borrower taps the ring three times and answers with their middle name. "Knock" is not used in any name; it appears only when a character quotes the relic's old wording.
 - Raiments: holy armor. Seven Tolls; the seventh Keeps the wearer forever (bible/equipment.md).
 - Ward-plate: order-issued plate with built-in wards. No Tolls, just weight.
-- God powers: Melsche Door, Sepiroth Gate, Valkyrie arts, Throne powers. They sit where a Tenet would sit but are not Tenets. They have their own prices.
+- God powers: Vacuss Door, Sepiroth Gate, Valkyrie arts, Throne powers. They sit where a Tenet would sit but are not Tenets. They have their own prices.
 
 #### 5b. One example: all layers in one moment
 A Wall Army knight holds a gate on the Wall. Six steps away, an Ember fires a pistol. She breathes in and raises her aura (a large spend of mana): the ball slides off her shoulder plate, and her hand stings. A second man lifts a crossbow, and she knows aura will not stop a bolt. Her job is Warden; its skill is a door-sized ward, and she casts it in two breaths (SPELL, a sprint of mana). The bolt cracks against it. Then her TENET, Shield, makes the ward hold its place while she steps out from behind it. Her reading never shows; the man only sees a tired woman who will not move.
@@ -176,7 +176,7 @@ Who wins is never settled by this list. A small tank used well beats a big tank 
 #### 8. Mapping every existing power
 | Power | Layer | What it does | Limit and cost |
 |---|---|---|---|
-| Melsche Door (Eden) | god power, Emperor's gift | the SHADOW LEGIONS: he commands shadow knights, up to millions (section 15); shadow doors are only their exits and his roads | needs a hard edge of light and dark; door size = shadow size; summons drain mana each minute; deep use brings the Frost |
+| Vacuss Door (Eden) | god power, Emperor's gift | the SHADOW LEGIONS: he commands shadow knights, up to millions (section 15); shadow doors are only their exits and his roads | needs a hard edge of light and dark; door size = shadow size; summons drain mana each minute; deep use brings the Frost |
 | The Frost | cost of the Door | feelings go flat for hours; fingers white and numb | warmth slowly undoes it |
 | Exa (dark lance) | Door gear | the door's frame drawn out: matte black lance, about 1.5 m, cold to touch; one tap on the iron ring opens it sideways into a TALL flat black shield with the point above the top edge (IXA-style; see index.md point 1). NOT a round shield and NOT a tray-sized shield | free to hold; only as strong as Eden's grip and aura; slow heavy blows push him back; opening takes one beat |
 | Inead (sword) | relic via the Gate | hand-and-a-half sword of gold light made solid (owner order 2026-11-25), plain grey grip; gives off a plain gold light and rings softly when drawn, the loud opposite of Eden's black armor; makes light honest: illusions fail, Veils show grey | needs some light; cheap to hold, but still a small drain |
@@ -246,7 +246,7 @@ The registry cannot read beings it did not birth. Eden sees the Pillars' roles o
 
 #### 13. Signature attacks and the label
 - A signature attack is a person's rare, decisive move. One per person at first; more unlock later for a story reason (a test, a loan, a new stage).
-- Ordinary technique (named forms such as Latch, Hinge, Draught, Doorstop, Doorstep) can carry the label on its first use and when it decides a fight.
+- Ordinary technique (named forms such as Shield Catch, Shadow Swing, Cold Gust, Shadow Lock, Shadow Step) can carry the label on its first use and when it decides a fight.
 - LABEL FORMAT (owner order 2026-11-26, replaces the old "once, max 2" rule): every NAMED weapon, ability, technique, signature or ultimate move, job and class is written **[Name]** in bold with square brackets, EVERY time it is named in narration or in an on-page reading, not only the first time. Examples: **[Inead]**, **[Exa]**, **[Lintel]**, **[Witness]**, **[Black Lancer]**, **[Knight]**, **[Unbind: Evrin]**. Nameless things stay plain ("a sword", "a spell").
 - IN SPOKEN DIALOGUE the name is ALSO **[Name]** (owner order 2026-11-26: "benar"): "Draw **[Inead]**," she said. Ordinary nouns ("a knight") stay plain.
 - The class/job reading that appears in Eden's head is the bold bracket too: **[Knight]**, **[Black Lancer]**. The old italic reading is retired.
@@ -255,12 +255,12 @@ The registry cannot read beings it did not birth. Eden sees the Pillars' roles o
 
 | Person | Attack | Look and body | Effect | Limit or cost | First shown |
 |---|---|---|---|---|---|
-| Eden | [Latch] (technique) | black lance opens into the tall shield mid-thrust | traps the blade on the iron ring | only against a blade | ch 5 |
-| Eden | [Hinge] (technique) | pivot on the front foot like a door | the charge passes; lance butt to a joint | needs the enemy to commit | ch 16 |
-| Eden | [Draught] (technique) | lance through a narrow gap in a guard | stops a point at the throat | one exact opening | ch 22 |
+| Eden | [Shield Catch] (technique) | black lance opens into the tall shield mid-thrust | traps the blade on the iron ring | only against a blade | ch 5 |
+| Eden | [Shadow Swing] (technique) | pivot on the front foot like a door | the charge passes; lance butt to a joint | needs the enemy to commit | ch 16 |
+| Eden | [Cold Gust] (technique) | lance through a narrow gap in a guard | stops a point at the throat | one exact opening | ch 22 |
 | Eden | [Lintel] (signature 1) | tall shield flat overhead, Inead drawn under it in one motion | ends the fight in one cut | must take the blow on the shield first | ch 25 |
-| Eden | [Lampwick] (signature 2) | Inead follows the seam its light shows | splits grafts, joints, illusions | needs light and a seam | ch 49 |
-| Eden | [Threshold] | a door closes on an attack | swallows it, can release it later | one attack at a time; Frost | ch 180 |
+| Eden | [Seam Cut] (signature 2) | Inead follows the seam its light shows | splits grafts, joints, illusions | needs light and a seam | ch 49 |
+| Eden | [Shadow Swallow] | a door closes on an attack | swallows it, can release it later | one attack at a time; Frost | ch 180 |
 | Lysette | [Citation] (legal joke) | one short heavy slug from one of her two guns, placed on the exact spot a replay showed was hurt | drops a bigger fighter | needs a replay first: headache; short range; one shot per gun before the gauge refills | ch 45 |
 | Rowan | [Ithe] | spear held high, a gold burst from the tip | burns Husks back, throws hard shadows | leaves him cold and easy to see | ch 46 |
 | Felix | [Osk] | kneels, eyes shut, one rifle shot down the path he hears | hits around a corner in the dark | one shot, total quiet | ch 44 |
@@ -315,11 +315,11 @@ The Tailor, Nihl, the Pillars, Kell and Dragomira have no Unbind (Dragomira's go
 
 #### 15. Eden's two real powers (owner order 2026-11-25: "Door" and "Gate" are only NAMES)
 Odin's original plan is the truth. The words Door and Gate stay in the book as names, but this is what the powers ARE.
-**A. The Emperor of Void's power = the Shadow Legions (name: Melsche Door).**
-- (Name on the page: **[Vacuss Door]**, owner order 2026-12-01. "Melsche Door" is the Emperor's own name for the same power and is used only in Emperor-era lore.)
+**A. The Emperor of Void's power = the Shadow Legions (name: Vacuss Door).**
+- (Name on the page: **[Vacuss Door]**, owner order 2026-12-01. "Vacuss Door" is the Emperor's own name for the same power and is used only in Emperor-era lore.)
 - Eden commands shadow knights: black soldiers in plain dark plate with a white thread where a face should be. In the full plan there are nine legions of about a million each (the Sleeping Legions). Think of an army that lives in the dark and answers one man.
 - He calls them out of any shadow big enough to hold them, and they go back into shadow when released. They hear his orders as a shared mind: a thought, a short word or a hand sign is enough. He fights as a general first and a duellist second (the brief: "narrates fights like a tactician").
-- Scale on the page (owner order 2026-12-01, the current model is in 15k below): at the start he commands 100 soldiers and three Pillars (Vesk, Gorrath, Mirelle). Each Pillar he opens adds 100 soldiers. The pool behind them is millions; he can command only what his Pillars and his opened access allow.
+- Scale on the page (owner order 2026-12-01; the full model is in 15k below): Eden commands his opened Pillars and each Pillar's own subordinates. At the start that is three Pillars (Vesk, Gorrath, Mirelle) and 5,000 subordinates. Every opened Pillar adds its subordinates. The pool behind them is the Emperor's millions.
 - Rules: (1) the knight rises from a shadow as large as the unit; (2) each knight costs a little mana per minute, a Pillar costs a lot, a whole legion needs a day and a huge shadow (a city at dusk, a storm, an eclipse); (3) the Emperor's law: they never kill humans (they disarm, drive back, wall off); against Hushborn they kill freely; (4) what hurts them is felt by Eden as cold; (5) deep use brings the Frost; (6) light kills the exit: no shadow edge, no army.
 - The shadow DOORS seen on the page (dropping a Veil into a cellar, book-sized doors for Mirelle's blade) are the same power seen small: a shadow door is the exit and the road of his army. They are not a separate power.
 **B. The Dragon's power = the Vault (name: Sepiroth Gate).**
@@ -329,7 +329,7 @@ Odin's original plan is the truth. The words Door and Gate stay in the book as n
 **C. How the two work together:** the army holds the field; the Vault gives him the one right weapon for the enemy in front of him. Neither is a level. Each has a cost, and fights are still decided by matchup and preparation.
 
 ##### 15b. Fighting with the soldiers (owner order 2026-11-29; Holy Emperor-style command)
-Eden is a general first and a duellist second. He calls a few shadow knights out of a shadow (at the start: one to forty), gives a short order by thought, word or hand sign, and uses them to change the shape of the fight. They are dark plate with a white thread where a face should be. They make no sound. They are NOT corpses, zombies or skeletons on the page.
+Eden is a general first and a duellist second. He calls a few shadow knights out of a shadow (at the start: a few of his 5,000 subordinates at a time), gives a short order by thought, word or hand sign, and uses them to change the shape of the fight. They are dark plate with a white thread where a face should be. They make no sound. They are NOT corpses, zombies or skeletons on the page.
 
 | Move | What the reader sees | What it does | Cost / limit |
 |---|---|---|---|
@@ -343,7 +343,7 @@ Rules: at most ONE new legion move per fight; first use gets a plain "what you s
 
 ##### 15c. Why two powers, one soul, one Tenet (from bible/systems.md section 15)
 - Sepiroth Gate is Eden's own: a Valkyrie's birthright (authority over the Vault), inherited from Liora.
-- Melsche Door is not his: it is the Emperor of Void's power, poured into the unborn Eden in PR 93 together with the Emperor's whole essence, to wrap the half-Valkyrie child in "nothing" so Elysmar's Refusal could not unmake him. Absence cannot be refused.
+- Vacuss Door is not his: it is the Emperor of Void's power, poured into the unborn Eden in PR 93 together with the Emperor's whole essence, to wrap the half-Valkyrie child in "nothing" so Elysmar's Refusal could not unmake him. Absence cannot be refused.
 - Everyone, Eden included, believes he is a rare "twin-Tenet" of Argentine blood.
 
 **Why the two coexist.**
@@ -352,7 +352,7 @@ Melchsee's essence is the outer wall around Eden's soul; Sepiroth lives behind t
 **Why it unlocks slowly.**
 At age 10 Liora's Valkyrie art Keeping sealed his Gate, his Door and his memory of that night. The seal erodes only when his conviction is tested and he chooses again; also when warmth returns (each real feeling loosens it, which is why Lysette matters). Major crack ch 175.
 
-##### 15d. Melsche Door in detail (theme: "every ending is a doorway")
+##### 15d. Vacuss Door in detail (theme: "every ending is a doorway")
 - He cuts doors into shadows. What sleeps in the Void comes through, or the door's frame becomes a weapon.
 - Rule of edges: a door needs a shadow with a clear edge (light AND dark). Total darkness: no doors. Flat noon: tiny doors. Door size is capped by shadow size.
 - Dark lance (daily form): the door's frame drawn out as a short black lance (1.5 m, matte, faintly cold). One tap on the iron ring: it opens sideways into a TALL flat black shield with a raised ring on the front, the point above the top edge (IXA-style; not round). Another tap: lance again. At the academy he uses it only to block.
@@ -360,7 +360,7 @@ At age 10 Liora's Valkyrie art Keeping sealed his Gate, his Door and his memory 
 - The Emperor's law, kept by the Door: summoned knights never kill humans (they disarm, drive, wall off). Against Hushborn they kill freely. Eden learns why at ch 170.
 - Cost: the Frost. Deep use cools his feelings for hours. Warmth slowly undoes it.
 - The dream of endless war: the Emperor's memories of aeons of war across worlds, leaking as the seal thins. Suffocating. Quiet only near Lysette (reason ch 205).
-- Later forms: Doorstep (shadow-to-shadow step in sight, ch 70); Threshold (close a door on an attack and swallow it, ch 180); Throne Door (the Emperor's true form, ch 400).
+- Later forms: Shadow Step (shadow-to-shadow step in sight, ch 70); Shadow Swallow (close a door on an attack and swallow it, ch 180); Dusk Throne (the Emperor's true form, ch 400).
 
 ##### 15e. The Thirteen Pillars (owner order 2026-12-01: 13 Pillars, the strongest and most loyal of the Emperor; the full table is in bible/kits.md, section Pillars)
 - X Vesk, the Lantern-Eyed: scout, shadow-disguises, sarcastic. Unlocked.
@@ -369,13 +369,20 @@ At age 10 Liora's Valkyrie art Keeping sealed his Gate, his Door and his memory 
 - VII Hald, the Last Archer: opened ch 80. VI Sefa, Cartographer of Doors: ch 240. V Lysandre, the Mender: ch 300. IV Kaedros, the Siegebreaker: ch 350. III Ombrevar, Warden of the Deep Ranks: ch 380. II Oriane, the Herald: ch 410. I Nihl, the First: calls Eden a usurper at ch 390; his betrayal is a test (reveal ch 515). XI, XII and XIII are not named in canon before this order; their names and openings are in kits.md (unopened until the Throne of Nothing, arc 16-17). ally after.
 
 ##### 15k. Eden's two powers: limits and costs (owner order 2026-12-01; these limits are required, not optional)
-- **Vacuss Door** (shadow): soldiers at once: 100 now, plus 100 for each Pillar opened (Vesk, Gorrath, Mirelle now). Each soldier costs a little mana per minute; each Pillar costs a lot. A soldier stays only inside a shadow within 30 steps of Eden (proposed; owner to confirm). Above 100 soldiers in one fight: Frost (the cold that numbs feeling for hours). Every soldier wears black armor, always.
+- **Vacuss Door** (shadow): Eden commands his opened Pillars and their subordinates (5,000 at the start: Vesk 1,200, Gorrath 3,000, Mirelle 800; the table is in bible/kits.md). Each Pillar adds its own subordinates when opened. Each subordinate costs a little mana per minute; each Pillar costs a lot. A soldier stays only inside a shadow within 30 steps of Eden (proposed; owner to confirm). More than about 1,000 in one fight brings Frost (the cold that numbs feeling for hours). Every subordinate and Pillar wears black armor, always.
 - **Sepiroth Gate** (Vault): one Vault weapon into Eden's hand or onto his body per breath. A Vault weapon in a Void soldier's hand: the soldier holds it while the Gate is open; the Gate holds for at most five minutes at a time (proposed; owner to confirm), then the Tenet is hollow for one to three days, as with an Unbind. A relic may refuse a bad cause; a soldier may not use a relic against a human (the Emperor's law).
 - **Both together** (the epic set piece): Eden opens the Door and the Gate in one breath. The shadow army wakes in the Vault's light and takes Vault weapons from the Gate. Scene and chapter are set in bible/kits.md and the arc-6 block 286-290.
 
+##### 15l. Middle names (owner order 2026-12-01: sacred; the true reason is revealed slowly)
+- Almost everyone has a middle name. Many never speak it. It is the most sacred part of a person.
+- Public reading (what people believe until the reveal ladder allows more): a middle name is a family custom and a vow.
+- Hidden truth (reveal_guard entry middle_name_planet, explicit only from chapter 300): a middle name is the thread that links a person to the planet's mind (Aiwa). Through it a person gets one unique power from the planet. That is why the Unbind is a middle name spoken aloud, and why a relic answers a middle name.
+- Veils cannot speak a victim's middle name, even when they are told it. The planet's gift is out of their reach. This is why a Veil wears a face and a voice but never the name (creatures.md, Veil tells).
+- Hints, in order: ch 49 (Harrow shouts his own middle name, and the Veil-like fear that follows), ch 120 (the Duke refuses to say a name at the table), ch 200 (Lysette says the full name to Eden; he feels nothing that he can name). Explicit explanation: ch 300 at the earliest.
+- Rule for the page: nobody states the planet link before ch 300. A character may say "the middle name is sacred" at any time.
+
 ##### 15f. The Sleeping Legions (the "Void Host" the world fears)
-Every soldier is a Void Knight: a soul in black armor, never living (bible/creatures.md).
-Nine legions of one million knight-tier soldiers in dull black plate, a white thread where a face should be. They marched in PR 93 and the world never forgot. First Legion unlocked (he has never woken more than 40; first mass waking of 10,000 at ch 248). Second stirs ch 145, usable ch 200; Third-Fifth ch 290 (public reveal of the Void Host); Sixth-Ninth ch 560. Eden gives up the Door and the legions at the end (ch 795).
+Owner order 2026-12-01: the Emperor Melchsee is the lord above the Pillars. Each Pillar is a general-class commander with its own ability and its own specialist subordinates. The Sleeping Legions are the Emperor's pool: nine legions of about a million black-armored souls, all of knight strength. Eden reaches them only through his opened Pillars (15k). They marched in PR 93 and the world never forgot. The first mass waking of 10,000 comes at ch 248 (the Teeth); the Void Host is revealed in public at ch 290 (set piece, kits.md). More legions wake later (see the ladder).
 
 ##### 15g. Sepiroth Gate in detail (theme: "nothing made is ever lost")
 - Liora was Sepiroth's host and the Vault's gatekeeper before him; Eden had partial access by blood, full at her death (bible/characters.md). Relics trust him because she mended them.
@@ -393,7 +400,7 @@ Pearl-white, scales like stacked shields, molten-silver eyes. Lord of Heaven Gat
 The Emperor's last echo: a tall man with his face always turned away, at a board game on a white floor that ends in nothing. Trains Eden. Refuses his name. He wants Eden to live as Eden, not as him (reveal ch 400). He is not training a successor; he is finishing.
 
 ##### 15j. Taps, Raiments and Eden's armor (details: bible/equipment.md; tricks: engine/battle.md)
-- The tap: one tap on **[Exa]**'s iron ring switches lance and tall shield; three taps and a name open the Gate for a Raiment (holy armor from the Vault). Borrowers answer the third tap with their own middle name. The word "knock" stays only inside the label **[Knock and Answer]**.
+- The tap: one tap on **[Exa]**'s iron ring switches lance and tall shield; three taps and a name open the Gate for a Raiment (holy armor from the Vault). Borrowers answer the third tap with their own middle name. The word "knock" stays only inside the label **[Name Answer]**.
 - Umra (Thirteenth Vigil armor) is drawn from his own shadow: no Tolls, costs Frost.
 - Raiments toll; the seventh Toll Keeps a wearer forever. Eden cannot be Kept (Void); at his seventh the Emperor's essence surfaces instead.
 - Eden's own armor is Aster, Liora's masterwork, sealed black until ch 175; it evolves in stages and spends her Keeps (bible/equipment.md, bible/characters.md).
@@ -455,7 +462,7 @@ Eden's cover: he acts "good, tired, unambitious". He wins the way a Year 5 rank 
 - He never fights with both at full extension. One frames (the lintel), the other lights (the lamp).
 
 ##### Stance and footwork
-- Threshold Stance: side-on, weight on the back foot, lance angled like a half-open door. He looks bored.
+- Swallow Stance: side-on, weight on the back foot, lance angled like a half-open door. He looks bored.
 - Half-pace steps only. He pivots on the lead foot like a door on a hinge, so attacks pass the space he was in.
 - He lets the opponent come. He rarely takes the first step.
 
@@ -469,21 +476,21 @@ He lowers both weapons and waits. The first exchange he only blocks, watching sh
 Slow blink before he finishes. One tap on the ring at the lance end when he decides. "Fine." before going serious. Polite and very quiet, glove off, when he is angry.
 
 ##### The forms (named; debut chapters)
-1. Latch: the tall shield catches a blade and locks it against the raised ring (5).
-2. Hinge: pivot past a charge; lance butt to a joint (16).
-3. Draught: lance through the narrow gap in a guard, like wind through a door (22).
+1. Shield Catch: the tall shield catches a blade and locks it against the raised ring (5).
+2. Shadow Swing: pivot past a charge; lance butt to a joint (16).
+3. Cold Gust: lance through the narrow gap in a guard, like wind through a door (22).
 4. Lintel: shield overhead, Inead under it, one motion (25).
-5. Lampwick: Inead follows the seam its light reveals (armor joints, grafts, illusions) (49).
-6. Doorstop: lance planted; the line holds against a charge (66).
-7. Threshold: a door closes on an attack and keeps it (180).
+5. Seam Cut: Inead follows the seam its light reveals (armor joints, grafts, illusions) (49).
+6. Shadow Lock: lance planted; the line holds against a charge (66).
+7. Shadow Swallow: a door closes on an attack and keeps it (180).
 8. Open House: every retainer, every loan, one coordinated moment (596).
 9. Last Light: with Liora's finished sword, the only form he never repeats (786).
 
 ##### Style progression (each stage adds variety; engine/battle.md rules still apply)
 - Stage I, Lintel and Lamp (1-100): solo, forms 1-6. Retainers only in secret roles: Vesk scouts, Gorrath decoys, Mirelle stands in. First loan to Felix (47).
-- Stage II, Door and Retinue (101-250): Doorstep (70) and Hald (80) bring range; first open team combos; Threshold (180); Aster's stages; legion squads; Sefa (240) brings long distance.
+- Stage II, Door and Retinue (101-250): Shadow Step (70) and Hald (80) bring range; first open team combos; Shadow Swallow (180); Aster's stages; legion squads; Sefa (240) brings long distance.
 - Stage III, Armory (251-350): relic swapping and lending; the Armory of a Thousand Names (280). Without Inead (260-330) he fights with the lance and borrowed relics, which forces new forms. Lysandre (300), Kaedros (350).
-- Stage IV, Commander (351-450): Ombrevar (380) moves legions; Oriane (410) relays orders; Eden fights at the front and commands at once. Throne Door (400). Nihl mirrors his style as a foe.
+- Stage IV, Commander (351-450): Ombrevar (380) moves legions; Oriane (410) relays orders; Eden fights at the front and commands at once. Dusk Throne (400). Nihl mirrors his style as a foe.
 - Stage V, Two Sovereigns (451-750; arcs 13-15 add retainer-led fronts and the Void road): Sepiroth fully his (Gatewing), combos with god-hosts; Nihl joins (515); all ten retainers.
 - Stage VI, Garden (751-800): with Lysette's Seedtime; the last fight returns to the beginning: one lance, one light, nothing wasted.
 
@@ -500,11 +507,11 @@ Slow blink before he finishes. One tap on the ring at the lance end when he deci
 - I Nihl, the First (foe 390, ally 515): fights in Eden's own style, mirrored and darker; strongest of the ten.
 
 ##### Signature team combos
-- Knock and Answer: Eden knocks, Gorrath's shield answers from another shadow (decoy wall) (23).
+- Name Answer: Eden knocks, Gorrath's shield answers from another shadow (decoy wall) (23).
 - Lantern and Lamp: Vesk marks a Veil, Inead reveals it (36).
 - Two Silences: Eden and Mirelle strike together inside a Choir's silence (32).
 - Long Door: Hald's shot enters a shadow beside Eden and leaves behind the enemy (84).
-- Map and Step: Sefa links a city's shadows; Eden Doorsteps across it (242).
+- Map and Step: Sefa links a city's shadows; Eden Shadow Steps across it (242).
 - Warm Hand: Lysandre lifts the Frost mid-battle so Eden can keep fighting (302).
 - Breach and Hold: Kaedros breaks the wall, Eden holds the gap (352).
 - Deep Rank: Ombrevar wheels a legion while Eden is its spearhead (381).
@@ -529,14 +536,14 @@ Reference: Garo's Makai armor. Makai armor is kept in another realm, called by a
 #### Why gear comes from another place (the in-world reason)
 - The Hush reads the mana veins of the world. It can find anything that lives or moves in them.
 - So the planet's defenders are kept OUT of the veins: in places the Hush cannot read.
-- The Void behind Melsche Door is the Emperor's boundary of ending. The registry cannot read beings it did not birth (bible/systems.md, registry line).
+- The Void behind Vacuss Door is the Emperor's boundary of ending. The registry cannot read beings it did not birth (bible/systems.md, registry line).
 - The Vault was emptied by the Dragon on the Night the Relics Vanished (BR 550, the Breach), so holy weapons would not be taken by the Hush (bible/systems.md section 15, Sepiroth Gate).
 - Stillwater is the place where spirit beasts rest between calls. The Hush cannot read a sleeping beast.
 
 #### The three realms, plus two smaller categories
 | Realm | Holds | How it is called | What you see | Clock | Cost | Who can open it |
 |---|---|---|---|---|---|---|
-| **The Void** (behind Melsche Door, reached from Eden's shadow) | Door gear: [Exa] (lance and shield), [Umra] (black armor, gold seams). The Void Knights' armor and the Sleeping Legions. | Eden speaks the piece's name in his shadow. A dark shape rises from a shadow big enough to hold it, and sinks back when released. | a dark rise out of the floor, a short hum, the gold seams flash once | no hard clock; Door gear lasts while the mana holds | mana per minute, plus Frost | Eden (his Door) only |
+| **The Void** (behind Vacuss Door, reached from Eden's shadow) | Door gear: [Exa] (lance and shield), [Umra] (black armor, gold seams). The Void Knights' armor and the Sleeping Legions. | Eden speaks the piece's name in his shadow. A dark shape rises from a shadow big enough to hold it, and sinks back when released. | a dark rise out of the floor, a short hum, the gold seams flash once | no hard clock; Door gear lasts while the mana holds | mana per minute, plus Frost | Eden (his Door) only |
 | **The Vault** (Sepiroth's Gate) | Holy relics and Raiments: [Inead] (a will of gold light), [Thessa], [Aster], [Rhael], and every relic from the Night the Relics Vanished | Eden calls the relic by the NAME he learned in the dream Vault (bible/systems.md section 15). The Dragon opens the Gate. A borrower taps the ring three times and answers with their OWN middle name, spoken low, to the relic alone; nothing wakes. | Inead opens as a line of gold light beside his hand. Aster covers his body in one beat, with a silver line at each joint. | Raiments (Aster, Rhael): Tolls; the seventh keeps the wearer. Relics (Inead, Thessa): mana drains each second while held. | Tolls plus the relic's will; a relic can refuse | Eden by the Gate; a borrower by the ring taps and own middle name |
 | **Stillwater** (new; where great-spirit beasts rest between calls) | Spirit beasts: [Corvine], [Vesper], [Helio], [Murk], [Gallow], [Rusk], [Nocte], [Brann], [Grisk], [Eilen], [Sensu], [Thalin] | A bonded knight speaks the bond word or touches the bond mark. A rift of light or shadow opens in a circle, and the beast comes through. | a circle of light or dark, one hum, the beast steps out and the rift closes | the beast stays while the bond holds mana; it goes back when the knight stops the call | the bond's mana (the memory the knight gave was paid ONCE, at bonding) | only bonded knights |
 | **Tenet storage** (no realm) | The user's own Tenet holds the gear: Clara's staff in stone, Valerius's [Kest] in the line he draws, Seraphine's [Liss] in the Mischief swap | Normal use of the Tenet (its own one limit applies) | the staff sinks into the floor; the sword goes into the line; the gun goes into the hatbox | the Tenet's limit | the Tenet's limit | the user only |
@@ -561,7 +568,7 @@ A bonded knight may also send a small item through Stillwater without calling th
 
 #### Placement in arc 2 (owner order: add the logic in arc 2)
 - **Ch 57, Resonance Bell assessment:** one public line from a teacher: the Night the Relics Vanished put the holy weapons into the Vault, and a few still answer a named borrower. This debuts "the Vault" as a public word; the Resonance Bell is the chapter's other new term.
-- **Ch 70, Doorstep (first use):** Eden opens a black gap in the threshold's shadow. The reader sees the door is his own shadow, not a bought thing (Door rule, bible/systems.md section A).
+- **Ch 70, Shadow Step (first use):** Eden opens a black gap in the threshold's shadow. The reader sees the door is his own shadow, not a bought thing (Door rule, bible/systems.md section A).
 - **Ch 88, parade roof:** the first RAIMENT loan, Rhael, lent to Felix by the Vault ritual. Felix taps the ring three times and answers with his own middle name, low, to the armor alone. The Tolls clock is shown. Thessa is not used in this scene (Thessa was lent in ch 47).
 - **Ch 60 or 66 (optional):** a Corvine call from Stillwater, only if a beat needs it, logged in decisions.md.
 - Keep to two new terms per chapter. Never a lecture.

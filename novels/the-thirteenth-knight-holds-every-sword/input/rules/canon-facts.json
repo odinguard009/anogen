@@ -34,13 +34,13 @@
   },
   {
    "file": "input/bible/world.md",
-   "what": "invasion began 500-600 years ago (the Breach, BR 550)",
-   "pattern": "500-600 years ago"
+   "what": "invasion began more than 600 years ago (the Breach, BR 550)",
+   "pattern": "more than 600 years ago"
   },
   {
    "file": "input/bible/world.md",
-   "what": "Hallowcrest founded PR 9",
-   "pattern": "Founded PR 9"
+   "what": "Hallowcrest founded BR 288 (about 400 years ago, after the first victory over the Hushborn)",
+   "pattern": "Founded BR 288"
   },
   {
    "file": "input/bible/characters.md",

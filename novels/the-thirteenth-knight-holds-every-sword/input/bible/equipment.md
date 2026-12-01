@@ -81,7 +81,7 @@ Plain first-use sentences to use on the page:
 #### Relics and loaned shields
 
 - **[Thessa]**: round iron-faced shield, worn strap, lighter than it looks, covers chin to knee, small feather mark under the strap. It comes back to the arm that holds it. Three taps on its ring and the borrower answers with a middle name. One borrower at a time. Loaned to Felix in ch 47.
-- **[Knock and Answer]**: Gorrath's label, thirteen voices from thirteen shadows. The word "knock" survives inside this name only; the movement is a tap.
+- **[Name Answer]**: Gorrath's label, thirteen voices from thirteen shadows. No name uses the word "knock"; the movement is a tap.
 
 #### Spirit beasts and their forms (see bible/creatures.md)
 

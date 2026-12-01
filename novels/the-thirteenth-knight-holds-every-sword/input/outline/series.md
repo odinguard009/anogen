@@ -16,7 +16,7 @@ On CHAPTER NUMBERS, `outline/arc-N.md` wins over the bible (bible/arcs-*.md, inp
 - Mother's death reveal: ch 425 (Arc 9, end of the new short arc). Hints only before.
 - Eden x Lysette: Lysette confesses at ch 450; Eden confesses with his first kiss at ch 500; engagement (lamaran) at 637 (owner decisions 2026-11-30). The 600 proposal is retired.
 - Graduation ball closes Arc 4 at ch 200.
-- Invasion age 500-600 years; scale 3x Earth; population 80% Earth.
+- Invasion age: more than 600 years; scale 3x Earth; population 80% Earth.
 - Battle system: FFXIV-inspired jobs + mana + per-job gauge; spirit contracts; black armor for the 13 Knights and the Tutor; job names unique.
 
 ## Arc map

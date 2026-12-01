@@ -15,7 +15,7 @@ There are three enemy layers. They work together, but the reader must never mix 
 | Halvard Strent / the Tailor | "A thin man in a grey coat apologised to everyone and kept his hands in the dark." | He is inside the school. He signs orders and knows the roster before the circle does. | He avoids full lamps; his voice and lullaby are a tell; he cannot say a victim's middle name | ch 8, 48, 50; truth ch 185 |
 | Count Lucan Merrow / the Regent | "An old man in a dark coat asked which hall the lanterns hung in, and wrote the answer down." | Law, money and polite orders. Four hundred people become hostages without a public threat. | He needs a public legal reason; he never shows his face in a hall he has seized | ch 20, 25; truth ch 150 |
 | Ilsabet Rorke, Crown of Kaldmark | "A tall woman with a grey arm raised an ice axe; white lines ran under her skin." | A graft that hits harder than a student can block; forty throats at the Ball. | Each use spreads grey up her neck; Eden cuts the wrist and spares her | ch 25 |
-| Desmond Harrow, Crown of Gallowmarch | "A man in a burnt coat swelled his right arm until the seam split." | A crushing grab in the middle of a fire; a knife at a boy's throat. | Each use greys him more; a Door can trap the arm; no seam, no Lampwick cut | ch 48-50 |
+| Desmond Harrow, Crown of Gallowmarch | "A man in a burnt coat swelled his right arm until the seam split." | A crushing grab in the middle of a fire; a knife at a boy's throat. | Each use greys him more; a Door can trap the arm; no seam, no Seam Cut cut | ch 48-50 |
 | The Embers and Cinders | "A black card with a broken crown lay on the lunch tray." | Cells in the lower city, safehouses, grafted soldiers, hostages who must not be hurt. | They need secrecy and a supply of grafts; Vesk wears their shadows and gives false orders | ch 7, 22, 23, 45 |
 | Court figures (Halberg, Belozerov, Dragomira) | One line each in their first scene, never a list | Votes, trade rules and hostage law in later arcs | Each needs the Assembly to stay lawful | arc 3+ |
 
@@ -123,7 +123,7 @@ Reveal: the beasts are fragments of a spirit that is the planet's mind. Public a
 #### The Tenfold Covenant
 Before worlds, ten Sovereigns stood in the Tenfold Covenant: a tree of ten domains, each a root of reality. Together they made worlds. The Dragon Sepiroth kept the covenant's records and its treasury, which is why the Vault (and Eden's Gate) bear its name.
 
-Names: the Emperor's true name is Melchsee. Mortals who heard it through the Iron King's rite wrote it down as "Melsche", which is why Eden's shadow power is called Melsche Door (Melchsee's Door, in the human mouth). The Tutor winces at the misspelling (comic beat; reveal of the true name ch 340). Mortals remember none of this; the Lumen faith remembers one god (Ashkar).
+Names: the Emperor's true name is Melchsee. Mortals who heard it through the Iron King's rite wrote it down as "Melsche", which is why Eden's shadow power is called Vacuss Door (Melchsee's Door, in the human mouth). The Tutor winces at the misspelling (comic beat; reveal of the true name ch 340). Mortals remember none of this; the Lumen faith remembers one god (Ashkar).
 
 #### The Ten (domain; what they made; where body and will are now)
 1. **Melchsee, the Emperor of Void** (a soul of the Void; always in black armor; one of the Thirteen's circle, bible/creatures.md). Ending. Made the Void, the boundary that lets things finish. Body: the Void and the Throne of Nothing. Will: never bound; gave itself to unborn Eden (PR 93).
@@ -165,7 +165,7 @@ Ten floors, one per Sovereign's seal: 1-3 by ch 200, 4-6 at Heaven Gate (420-445
 - Known Thrones are strategic deterrents, like fortresses that walk.
 
 #### The hosts
-1. **Eden Aster Argentine** (Verandel, 18). Melchsee (by gift, unique) + Sepiroth (Gate, passed from his mother Liora, its previous host, at her death). Melsche Door and Sepiroth Gate. Toll: the Frost; core drain. Known: see secrets.md. The only person ever to hold two.
+1. **Eden Aster Argentine** (Verandel, 18). Melchsee (by gift, unique) + Sepiroth (Gate, passed from his mother Liora, its previous host, at her death). Vacuss Door and Sepiroth Gate. Toll: the Frost; core drain. Known: see secrets.md. The only person ever to hold two.
 2. **Empress Dragomira** (Volkhovar, 44). Vehra. Power: Loom of Days (sees fate-threads across a city and tugs them: an ambush arrives late, a bridge cracks at the right second). Toll: she ages a season per great pull; looks sixty. Known to her inner court as her "Tenet"; the world calls her the Fate-Empress. Volkhovar's No. 1 rank rests on her and the Ice Legions. Antagonist. Vehra discards her at ch 540 (she dies refusing Vehra's last order: her one free act) and jumps to Valerius (545), whose Verdict resonates with Order.
 3. **Han Shuzhen** (Qianlu, 52), the Jade General. Kaelthos. Power: Living Mountain (raises walls, roads and fortresses from stone in an hour; reshapes a battlefield). Toll: his body turns to stone (left arm already jade-grey). Known worldwide; Qianlu's deterrent. Rival who can genuinely strain Eden (duel ch 125: Eden must open real doors and still only draws). Ally from arc 6, friend by arc 13. Kaelthos speaks through him ch 575.
 4. **Admiral Kirana** (Jayavara, 31). Thalos. Power: Tidecall (currents, storms and the deep's refusal over a sea region). Toll: a day away from salt water and she sickens. Known; Jayavara's front holds because of her. Volkhovar and the Isthmus Company each try to buy or capture her (arc 8). Big-sister ally to Eden and Lysette.
@@ -202,7 +202,7 @@ Minds: Veils (scouts) < Hierarchs (generals, seven) < Kaurveth. Bodies: Husks < 
 #### How Eden fights giants (and why it stays creative)
 - A giant's shadow is a giant door: the bigger they are, the bigger the door he can open, but the harder to control. Titans are the only things that let him use the Door at full scale.
 - Doors under a titan's feet into deep water or the sky shadow of a cliff; doors inside its own shadow to move whole regiments onto its back.
-- Threshold swallows a titan's silence-breath and releases it at its own Choirs.
+- Shadow Swallow takes a titan's silence-breath and releases it at its own Choirs.
 - Relic loans to siege crews (a veinspear battery armed with relic bolts), the Thousandfold Knight (bible/equipment.md), and allied hosts: Han's walls, Kirana's tides, Rowan's sun for hard shadows.
 - Rule: never the same method twice (engine/battle.md tricks 51-58).
 
@@ -232,7 +232,7 @@ Colossus skirmishes also at 223 (a Wallbreaker at the Teeth), 296 (Ashen Highlan
 
 #### What they are
 - The **Thirteen Knights** are the black knights of the Emperor of Void, Melchsee. They stood with him in the last war across the worlds, before the Void sealed.
-- They are **NOT living people**. Each is a SOUL. A soul was either trapped in Melchsee's power when the Void closed, or it CHOSE to stay inside the Void and its Door (the Melsche Door, bible/systems.md section 15) rather than pass on. Nothing that lives can be made a Void Knight; only a soul can stay.
+- They are **NOT living people**. Each is a SOUL. A soul was either trapped in Melchsee's power when the Void closed, or it CHOSE to stay inside the Void and its Door (the Vacuss Door, bible/systems.md section 15) rather than pass on. Nothing that lives can be made a Void Knight; only a soul can stay.
 - **Melchsee, the Emperor of Void, is their lord and is NOT one of the Thirteen Pillars** (owner order 2026-12-01; the earlier wording counted him among them). He wears the same black armor as the Pillars. He is the soul that gave itself to unborn Eden (PR 93).
 
 #### The armor
@@ -298,7 +298,7 @@ Through mana veins in rock, like frost through cracks. Fast on land, very slow o
 #### Veils
 - Drink a person's shadow (mana silhouette) over one night. The victim falls into the Hush, conscious; the body turns to grey dust by dawn.
 - The Veil gains face, voice, recent memories, skills, mana signature. Old feelings come through flat (facts of love, not the feeling).
-- Tells: shadow does not move with breath (Melsche Door senses it at a glance); true grey form in Inead's light; cannot speak the victim's middle name; the eyes go flat grey for ONE breath in clean light (a mana-lamp at full white, a Bell ward's white light, or Inead's gold light — ordinary sun and fire do not do it); animals that loved the victim avoid it. Say "the eyes went grey", never "ash".
+- Tells: shadow does not move with breath (Vacuss Door senses it at a glance); true grey form in Inead's light; cannot speak the victim's middle name; the eyes go flat grey for ONE breath in clean light (a mana-lamp at full white, a Bell ward's white light, or Inead's gold light — ordinary sun and fire do not do it); animals that loved the victim avoid it. Say "the eyes went grey", never "ash".
 - Victims stay tethered while their Veil lives. Killing the Veil with an ordinary blade severs them forever. Killing it with a relic while speaking the victim's middle name, from inside the Hush, could pull them back. Eden learns this at ch 105 and realizes he severed Corentin Hollen in PR 110 because he never knew his middle name. Clara Belmont, replaced ch 228 (revealed 262), is kept tethered by imprisoning her Veil alive and pulled back at ch 480. Corentin cannot be saved.
 - Grey Grafts (bible/groups.md) are slivers of Veil flesh; grafted humans slowly become Hushborn.
 - The Tailor: Kaurveth's spymaster, oldest Veil in Halveren, recorded since PR 40. Wore the Argentine physician Aubrec Wendell to kill Liora (PR 104); now wears vice-headmaster Halvard Strent. Sponsors the Ashen Crowns.

@@ -202,6 +202,16 @@
     "\\bthe water is afraid of the Vigil\\b"
    ],
    "grandfathered": []
+  },
+  {
+   "id": "middle_name_planet",
+   "secret": "A middle name links a person to the planet's mind (Aiwa) and gives a planetary power; Veils cannot speak a victim's middle name",
+   "first_allowed": 300,
+   "patterns": [
+    "middle name[^\\n]{0,160}(planet's mind|Aiwa|the planet's gift|links? (a|the) (person|one) to the planet)",
+    "(planet's mind|Aiwa)[^\\n]{0,160}middle name"
+   ],
+   "grandfathered": []
   }
  ]
 }

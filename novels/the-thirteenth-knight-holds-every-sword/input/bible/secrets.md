@@ -30,15 +30,12 @@ Full ladder with plants and misdirection: input/outline/reveals.md. Near-term se
 - Gods and hosts (bible/creatures.md): Sepiroth 425, Binding of Thrones 430, Kaurveth 440, Rite 455, Rowan 470, Clara 480, Ishani 505, Dragomira 530, Valerius 545, Kell 560, Lysette 580 | known by: Dragon, Tutor, each host partly | reveal planned: ch 425-580
 - The planet is alive: Aiwa, mother of all (and the registry) | known by: nobody (Dragon, Tutor suspect) | reveal planned: ch 770 (bible/characters.md)
 
-#### Who suspects what (PLAN for ch 6-19 of the restart; outline/arc-1.md wins on chapter numbers; the live state is kept in process/records/knowledge.md)
-- Okoru: has seen Eden's shield and his calm; asked who taught him the shield (ch 6). Suspects, says nothing.
-- Strent: knows the lullaby and the name Thornmere; met Eden in the moonlight (ch 8). Suspects.
-- Felix: saw the pinned sleeve and Strent's face; does not trust Strent; keeps quiet for Eden (ch 8).
-- Lysette: has a clean-file doubt about Eden (ch 10); has her mother's warning about the handkerchief.
-- Ysolde: holds sealed orders for Eden; asked for a one-page report on Strent (ch 9).
-- Valerius knows Eden is hiding strength (ch 17: "My father knows who you are. So do I." is an open question in process/records/knowledge.md: it must not mean Argentine or Vigil). He saw the lance stop a finger from his knee.
-- Lysette saw the shield (the Exa tall shield) open in the kitchen blast; she wrote "luck" (ch 19). She does not know the trick.
-- Okoru saw the Shield Catch and the lance tip; he suspects, says "Keep the lance tip where you put it" (ch 17).
+#### Who suspects what (PLAN for ch 8-19 of the restart; outline/arc-1.md wins on chapter numbers; the live state is kept in process/records/knowledge.md)
+- Strent: knows the lullaby and the name Thornmere; meets Eden by moonlight (ch 8). Suspects.
+- Ysolde: holds sealed orders for Eden; asks for a one-page report on Strent (ch 9).
+- Lysette: has a clean-file doubt about Eden and her mother's warning about the handkerchief (ch 10).
+- Valerius: knows Eden is hiding strength; saw the lance butt stop a finger from his knee (ch 16). His line "My father knows who you are. So do I." (ch 17) is an open question in process/records/knowledge.md: it must not mean Argentine or Vigil.
+- Lysette: sees something open in the kitchen blast and writes "luck" (ch 19). She does not know the trick.
 
 #### Where gear and spirits come from: three layers (bible/systems.md)
 - Public: Raiments and relics come from "the Vault"; spirits come from the deep mana veins.

@@ -471,6 +471,12 @@ def factory_flow_tests():
         c, o = go("tools/bk.py", "1", "sum.md", "st.md", "--trailer", "Co-Authored-By: T <t@t.t>", "--novel", "gamma")
         log = subprocess.run(["git", "log", "--format=%B", "-1"], cwd=repo, capture_output=True, text=True).stdout
         check("flow: bk.py records the chapter and commits with the trailer", c == 0 and "chapter 1: Iron Gate" in log and "Co-Authored-By: T" in log, o + log)
+        c, o = go("tools/genre_advisor.py", "add", "heist", "--terms", "vault,steal,lockpick", "--novel", "gamma")
+        c, o = go("tools/genre_advisor.py", "--novel", "gamma")
+        check("genre advisor: a named genre missing from story and arc plan is warned, per arc not per chapter", c == 0 and "WARNING: heist: not found" in o and "arc 1 plan has 0" in o, o)
+        write(nov / "story/outline/arc-1.md", "Ch 1 | goal: steal the vault key | conflict: b | payoff: lockpick fails | hook: d | htype: question | pov: mara | type: quiet\nCh 2 | goal: the vault | conflict: b | payoff: c | hook: d | htype: question | pov: mara | type: quiet\n")
+        c, o = go("tools/genre_advisor.py", "--novel", "gamma")
+        check("genre advisor: planned genre is accepted", "arc 1 plan" not in o and "GENRE ADVISOR: 1 genre" in o, o)
         (nov / "ops/rewrite-drafts/ch-002.md").write_text("# Chapter 2: Bad\n\nA short draft.\n", encoding="utf-8")
         c, o = go("tools/gate.py", "2", "--novel", "gamma")
         check("flow: a bad draft is not promoted and leaves no chapter file", c != 0 and "not promoted" in o and not (nov / "chapters/chapter-002.md").exists(), o)

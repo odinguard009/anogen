@@ -24,6 +24,7 @@ outline line -> scene card -> draft in `ops/rewrite-drafts/ch-NNN.md` -> four re
 - "daftar novel" / "pilih novel X": `novel.py list` / `novel.py use <slug>`.
 - "tulis bab berikutnya" / "kerjakan N bab" (`engine_state.py batch-start --mode n --target N`) / "generate 1 arc maksimal N bab" (`arc-plan`, then `batch-start --mode arc`): run the chapter flow.
 - "ide: ..." / "belokkan arah: ...": `inbox.py add "text"`; confirm in one line.
+- "genre: ..." (genre or sub-genre for the novel): `genre_advisor.py add NAME [--parent GENRE] --terms "a,b,c"`, then `genre_advisor.py`: it checks story and arc plans (never per chapter) and says which arc lacks which genre.
 - "laporan": `status.py`, 3-6 lines.
 - "hidupkan jadwal" / "matikan jadwal": `schedule.py enable|disable`.
 - "lanjutkan": run `engine_state.py next`. If `hold: true` (or ops/blocked.md starts with a HOLD section) write nothing and report the reason in 3 lines. A plain "lanjutkan" does not clear a HOLD; an explicit writing order ("kerjakan N bab", "lanjutkan, hold dicabut") does. Otherwise continue the chapter flow.

@@ -7,3 +7,6 @@ A change to tools/, engine/, roles/, templates/ or AGENTS.md is logged here; a c
 - Novel-only checks (calendar) moved out of tools/ into `novels/<slug>/checks/`; the engine loads them through `tools/novel_checks.py` (plugin entry `run()`); a novel without `checks/` adds nothing. canon_check.py calls it.
 - context_pack.py reads its situational words and style cuts from `story/context.json` of the novel (empty defaults in the template).
 - Removed the stale "arc 1 to be written" series check and the "Seal" special case in world_check.py.
+
+## 2026-12-01 genre advisor
+- New tools/genre_advisor.py: the owner's genres and sub-genres live in the novel's story/genres.json (entries with terms, scope, min_hits); checked at story level, arc-plan level and (only for fully written arcs) chapter level; advice only, never blocks. Wired into start.py (one line), engine_state arc-complete and roles/planner.md. The older tools/genre_check.py (per-window chapter guard, validate.py) is unchanged.

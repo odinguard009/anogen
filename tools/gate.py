@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""Promote a rewritten chapter draft into chapters/ only if every gate passes (owner setting: quality over speed).
+"""THE gate for one chapter: promote a draft into chapters/ only if every check passes (quality over speed).
 
-Usage: promote_draft.py N   (reads ops/rewrite-drafts/ch-NNN.md of the active novel)
-Method: the old chapter is kept in memory, the draft is written in its place, the gates run on the chapter file.
-Gates: strict chapter checker (no ISSUE), rewrite guard in rewrite mode (no ERROR), romance check (no finding).
-If any gate fails the old chapter is written back and nothing changes.
+Usage: gate.py N [--novel SLUG]   (reads ops/rewrite-drafts/ch-NNN.md of the active novel)
+       gate.py N --check          (checks chapters/chapter-NNN.md in place; changes nothing)
+Method: the old chapter is kept in memory, the draft is written in its place, the checks run on the chapter file.
+Checks: strict chapter checker (no ISSUE), rewrite guard, romance check, world check (ERROR), reveal guard 1-N,
+validate N-N (ERROR; includes debts, genre, canon and the setting audit).
+If any check fails the old chapter is written back and nothing changes. Prints one RESULT line.
 """
 import subprocess
 import sys
@@ -17,8 +19,32 @@ def run(args):
     return subprocess.run([sys.executable] + args, capture_output=True, text=True, cwd=ROOT)
 
 
+def extra_gates(n):
+    out = []
+    for name, args in (("world", ["tools/world_check.py", f"{n}-{n}"]), ("reveal", ["tools/reveal_guard.py", f"1-{n}"]),
+                       ("validate", ["tools/validate.py", f"{n}-{n}"])):
+        r = run(args)
+        if r.returncode != 0:
+            lines = [l for l in (r.stdout + r.stderr).splitlines() if "ERROR" in l] or (r.stdout + r.stderr).strip().splitlines()[-1:]
+            out.append(f"{name}: " + "; ".join(lines[:3]))
+    return out
+
+
+def check_only(n):
+    target = NOVEL / "chapters" / f"chapter-{n:03d}.md"
+    if not target.exists():
+        sys.exit(f"no chapter: {target}")
+    strict = run(["tools/check_chapter.py", str(target), "--strict"]).stdout
+    problems = [l for l in strict.splitlines() if "ISSUE" in l] + extra_gates(n)
+    if problems:
+        sys.exit("RESULT: FAIL chapter %d\n%s" % (n, "\n".join(problems)))
+    print(f"RESULT: PASS chapter {n}")
+
+
 def main():
     n = int(sys.argv[1])
+    if "--check" in sys.argv:
+        return check_only(n)
     draft = NOVEL / "ops" / "rewrite-drafts" / f"ch-{n:03d}.md"
     target = NOVEL / "chapters" / f"chapter-{n:03d}.md"
     if not draft.exists():
@@ -42,6 +68,7 @@ def main():
     hits = [l for l in rom.splitlines() if l.startswith("ERROR") or f"ch {n}:" in l]
     if hits:
         problems.append("romance: " + hits[0])
+    problems += extra_gates(n)
     if problems:
         if old is None:
             target.unlink()
@@ -50,7 +77,7 @@ def main():
         sys.exit("not promoted:\n" + "\n".join(problems))
     draft.unlink()
     run(["tools/engine_state.py", "rereview", str(n)])
-    print(f"promoted chapter {n}: {len(new.split())} words")
+    print(f"RESULT: PASS chapter {n} promoted ({len(new.split())} words)")
 
 
 if __name__ == "__main__":

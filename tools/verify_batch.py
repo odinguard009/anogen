@@ -57,9 +57,6 @@ def _problems_for(n, p, git_ok):
         out.append(f"ch {n}: no summary in summaries.md (canon keeper step missing)")
     if not context_pack.outline_lines(n, 1):
         out.append(f"ch {n}: no outline line")
-    rows = {r[0] for r in csv.reader(read(OPS / "scores.csv").splitlines()) if r}
-    if str(n) not in rows:
-        out.append(f"ch {n}: no row in ops/scores.csv")
     rc, so, se = run_cmd([sys.executable, str(TOOLS / "check_chapter.py"), str(p), "--strict"])
     if "SUMMARY:" not in so:
         out.append(f"ch {n}: checker crashed or printed no SUMMARY (rc={rc}): {(se or so).strip()[-150:]}")

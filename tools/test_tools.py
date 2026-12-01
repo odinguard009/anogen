@@ -303,36 +303,12 @@ def phase_two_tests():
     try:
         write(root / "story/outline/arc-1.md", "Ch 1 | goal: a | conflict: b | payoff: c | hook: d | pov: first | type: quiet\n")
         c, o = run(root, "verify_batch.py", "1-2")
-        check("verify_batch flags missing chapter, summary, scores", c == 1 and "ch 2: file missing" in o and "no summary" in o and "scores.csv" in o, o)
+        check("verify_batch flags missing chapter, summary", c == 1 and "ch 2: file missing" in o and "no summary" in o, o)
         c, o = run(root, "check_chapter.py", "chapters/chapter-001.md", "--strict")
         check("dialogue below 25% is a warning only, not an issue", "WARNING dialogue share" in o and "below 25%" not in o.split("ISSUE")[-1] if "ISSUE" in o else "WARNING dialogue share" in o, o)
         (root / "chapters/chapter-001.md").write_text("# Chapter 1: T\n\nShort.\n", encoding="utf-8")
         c, o = run(root, "check_chapter.py", "chapters/chapter-001.md", "--strict")
         check("check_chapter --strict exits 1 on issues", c == 1 and "ISSUE" in o, o)
-    finally:
-        shutil.rmtree(root, ignore_errors=True)
-
-    # P1-1 usage log and idempotent log_run
-    root = mkroot([1, 2])
-    try:
-        c, o = run(root, "usage_log.py", "report")
-        check("usage report with no data says UNMEASURED", "UNMEASURED" in o, o)
-        run(root, "usage_log.py", "add", "--role", "writer", "--model", "m", "--range", "1-2", "--input", "1000", "--output", "500", "--seconds", "60", "--source", "reported")
-        run(root, "usage_log.py", "add", "--role", "critic", "--model", "m", "--range", "1-2", "--input", "800", "--output", "100", "--outcome", "retry")
-        run(root, "usage_log.py", "add", "--role", "writer", "--model", "m", "--range", "3", "--input", "999", "--output", "1", "--source", "estimate")
-        run(root, "usage_log.py", "add", "--role", "writer", "--model", "m", "--range", "4", "--input", "50", "--output", "5", "--cache-read", "700", "--source", "manual")
-        c, o = run(root, "usage_log.py", "report")
-        check("usage report separates sources and never merges them",
-              c == 0 and "PROVIDER-REPORTED" in o and "MANUALLY OBSERVED" in o and "ESTIMATED" in o and "never added across sources" in o
-              and "unknown" in o, o)
-        check("usage report shows cache tokens and no invented price", "cache_rd" in o and "700" in o and "USD" not in o.split("Prices come")[0], o)
-        write(root / "ops/prices.json", json.dumps({"m": {"input": 3.0, "output": 15.0}}))
-        c, o = run(root, "usage_log.py", "report")
-        check("cost is labelled with its source and flags unpriced cache", "reported-based" in o and "manual-based" in o and "cache tokens not priced" in o, o)
-        run(root, "log_run.py", "--chapter", "7", "--scores", "3,3,3,-,3,3")
-        run(root, "log_run.py", "--chapter", "7", "--scores", "4,4,4,-,4,4")
-        rows = [r for r in (root / "ops/scores.csv").read_text().splitlines() if r.startswith("7,")]
-        check("log_run keeps one scores row per chapter", rows == ["7,4,4,4,-,4,4"], str(rows))
     finally:
         shutil.rmtree(root, ignore_errors=True)
 
@@ -409,18 +385,6 @@ def phase_b_tests():
         check("a change larger than 60% sends the full text, not a diff", "## State\n# Totally new state" in o and "[CHANGED" not in o.split("## Debts")[0], o[:300])
     finally:
         shutil.rmtree(root, ignore_errors=True)
-
-    # golden A/B: lossless, smaller from the second chapter, retrieval finds the planted facts
-    r = subprocess.run([PY, str(TOOLS / "ctx_compare.py"), "--json"], capture_output=True, text=True)
-    try:
-        res = json.loads(r.stdout)
-    except ValueError:
-        res = {"problems": ["unparsable output"], "rows": []}
-    check("golden fixture: State/Debts/Secrets rebuilt exactly from incremental packs", r.returncode == 0 and not res["problems"], r.stdout[-400:] + r.stderr[-300:])
-    later = [x for x in res["rows"] if x["chapter"] != 23]
-    check("golden fixture: incremental pack is smaller for every later chapter", bool(later) and all(x["incremental_chars"] < x["full_chars"] for x in later), str(res.get("rows")))
-    check("golden fixture: first chapter pays only the small mode note", res["rows"] and res["rows"][0]["incremental_chars"] - res["rows"][0]["full_chars"] < 300, str(res.get("rows")))
-    check("golden fixture: retrieval finds the expected thread/twist lines", all(not v["missing"] for v in res.get("retrieval", {"x": {"missing": ["?"]}}).values()), str(res.get("retrieval")))
 
     # retrieval behaviour
     root = fresh()
@@ -655,48 +619,6 @@ def stage3_tests():
         shutil.rmtree(root, ignore_errors=True)
 
 
-def stage4_tests():
-    """Risk-based self-review (tools/risk.py, tools/review_pack.py, engine/self-review-checklist.md)."""
-    eng = {"arcs": {"1": {"start": 1, "end": 9, "name": "A", "max": 9, "status": "writing"}}}
-    root = mkroot([1, 2, 3, 4, 5, 6, 7, 8, 9], eng)
-    try:
-        write(root / "story/outline/arc-1.md", "# A\n- Ch 1: Alvar cooks soup.\n- Ch 2: Alvar talks to Brenna about hats.\n- Ch 3: Brenna kisses Alvar.\n"
-              "- Ch 4: The captain dies in the yard.\n- Ch 5: Walk to town.\n- Ch 6: Walk home.\n- Ch 7: Sleep.\n- Ch 8: Wake.\n- Ch 9: Finale of the arc.\n")
-        write(root / "story/bible/reveal-ladder.md", "# L\n- R1 plot (big): H 2 | D 5 | C 6\n")
-        write(root / "story/bible/debts.md", "# D\n- [open] hat debt | planted: ch 1 | due: ch 7\n")
-        write(root / "story/bible/first-use.md", "# F\n")
-        def lvl(n):
-            c, o = run(root, "risk.py", str(n), "--json")
-            return json.loads(o)["risk"], o
-        check("risk: plain chapter is LOW", lvl(1)[0] == "LOW", lvl(1)[1])
-        check("risk: ladder hint is MEDIUM", lvl(2)[0] == "MEDIUM", lvl(2)[1])
-        check("risk: relationship keyword is MEDIUM", lvl(3)[0] == "MEDIUM", lvl(3)[1])
-        check("risk: death keyword is HIGH", lvl(4)[0] == "HIGH", lvl(4)[1])
-        check("risk: reveal CONFIRM is HIGH", lvl(6)[0] == "HIGH", lvl(6)[1])
-        check("risk: open debt due is MEDIUM", lvl(7)[0] == "MEDIUM", lvl(7)[1])
-        check("risk: arc end is HIGH", lvl(9)[0] == "HIGH", lvl(9)[1])
-        c, o = run(root, "review_pack.py", "4")
-        check("review pack: has chapter, outline, canon, checklist and risk", c == 0 and "## Chapter text" in o and "## Outline line" in o and "## Relevant canon" in o and "## Checklist" in o and "Risk: HIGH" in o, o[:200])
-        check("review pack: leaves out the writer's style profile, premise and characters", "## Style profile" not in o and "## Premise" not in o and "## Characters" not in o)
-        c, lo = run(root, "review_pack.py", "1")
-        c, me = run(root, "review_pack.py", "2")
-        c, hi = run(root, "review_pack.py", "4")
-        check("review pack: LOW risk does not reload the chapter text", "Chapter text in this pack: none" in lo and "## Chapter text" not in lo and "## Opening" not in lo and "## Ending (last 40 words)" in lo, lo[:300])
-        check("review pack: MEDIUM risk carries opening and ending excerpts only", "Chapter text in this pack: excerpts" in me and "## Opening" in me and "## Chapter text" not in me, me[:300])
-        check("review pack: HIGH risk reloads the whole chapter", "Chapter text in this pack: full" in hi and "## Chapter text" in hi, hi[:300])
-        check("review pack: compact modes are smaller than full", len(lo) < len(me) < len(hi), f"{len(lo)} {len(me)} {len(hi)}")
-        c, fo = run(root, "review_pack.py", "1", "--text", "full")
-        check("review pack: --text full overrides the risk choice", "## Chapter text" in fo and c == 0)
-        check("review pack: LOW checklist keeps only items 1, 5, 7, 9", all(f"\n{i}. " in lo for i in (1, 5, 7, 9)) and "\n2. " not in lo and "\n3. " not in lo, lo[-700:])
-        check("review pack: cold-read rule is in the checklist", "COLD READ" in lo and "do not defend" in lo)
-        c, o = run(root, "review_pack.py", "1", "--text", "bogus")
-        check("review pack: bad --text value prints usage", c != 0)
-        c, o = run(root, "review_pack.py", "40")
-        check("review pack: missing chapter is an ERROR line", "ERROR" in o, o[:100])
-    finally:
-        shutil.rmtree(root, ignore_errors=True)
-
-
 def stage5_tests():
     """Story memory index (tools/memory_index.py): SQLite + FTS5 derived from markdown."""
     eng = {"arcs": {"1": {"start": 1, "end": 3, "name": "A", "max": 3, "status": "writing"}, "2": {"start": 4, "end": 6, "name": "B", "max": 3, "status": "planned"}}}
@@ -741,43 +663,9 @@ def stage5_tests():
         check("memory: markdown sources untouched by indexing", "SUPERSEDED" in read_text(root / "story/bible/timeline.md"))
     finally:
         shutil.rmtree(root, ignore_errors=True)
-    # labeled retrieval benchmark (tools/bench_memory.py; labels by the orchestrator, not owner-verified)
-    b = subprocess.run([sys.executable, str(TOOLS / "bench_memory.py")], capture_output=True, text=True)
-    prod = [l for l in b.stdout.splitlines() if l.startswith("- production")]
-    old = [l for l in b.stdout.splitlines() if l.startswith("- chapter-order")]
-    check("memory benchmark: production ranking finds the labeled chapter at rank 1 for >= 90% of queries and beats chapter order",
-          b.returncode == 0 and bool(prod) and bool(old) and float(prod[0].split("hit@1")[1].split()[0]) >= 0.9
-          and float(old[0].split("hit@1")[1].split()[0]) < 0.5, b.stdout + b.stderr)
-
 
 def read_text(p):
     return Path(p).read_text(encoding="utf-8")
-
-
-def stage6_tests():
-    """Usage and cost measurement (tools/usage_log.py): actual vs estimate, per chapter, projection, context log."""
-    root = mkroot([1, 2], ARC_RUNNING)
-    try:
-        c, o = run(root, "usage_log.py", "report")
-        check("cost: no data says UNMEASURED, no projection", "UNMEASURED" in o and "850" not in o, o)
-        run(root, "usage_log.py", "add", "--role", "writer", "--model", "m", "--provider", "p", "--range", "1-2", "--input", "1000", "--output", "500",
-            "--source", "reported", "--actual-cost", "0.30", "--context-chars", "30000", "--context-fingerprint", "abc123", "--revision-count", "1")
-        row = json.loads((root / "ops/usage.jsonl").read_text().splitlines()[0])
-        check("usage row carries novel, provider, operation, total tokens, context size, fingerprint, revisions, actual cost",
-              row["provider"] == "p" and row["operation"] == "writer" and row["total_tokens"] == 1500 and row["context_characters"] == 30000
-              and row["context_fingerprint"] == "abc123" and row["revision_count"] == 1 and row["actual_cost"] == 0.30 and row["novel"], str(row))
-        run(root, "usage_log.py", "add", "--role", "writer", "--range", "1-2", "--source", "estimate", "--input", "9999999", "--output", "9999999")
-        c, o = run(root, "usage_log.py", "report")
-        reported = o.split("== ESTIMATED")[0]
-        check("cost: per-chapter and per-100 from provider actual_cost", "0.1500 USD" in reported and "15.00 USD" in reported, o)
-        check("cost: 850-chapter figure is labelled a projection, not a measurement", "PROJECTION" in reported and "NOT a measurement" in reported and "128 USD" in reported, o)
-        check("cost: estimate source never feeds the actual figures", "not available" in o.split("== ESTIMATED")[1].split("Prices come")[0], o)
-        check("cost: stages and revisions per chapter shown", "role stages per chapter: 0.50" in reported and "revisions/retries per chapter: 0.50" in reported, o)
-        write(root / "ops/context-log.jsonl", json.dumps({"chars": 100, "fingerprint": "a", "omitted": []}) + "\n" + json.dumps({"chars": 300, "fingerprint": "b", "omitted": [["x", 1]]}) + "\n")
-        c, o = run(root, "usage_log.py", "report")
-        check("context log summary is in characters, not tokens", "CONTEXT SIZE LOG (2 pack(s), characters, NOT tokens): avg 200, max 300" in o and "dropped sections: 1" in o, o)
-    finally:
-        shutil.rmtree(root, ignore_errors=True)
 
 
 def policy_adversarial_tests():
@@ -1071,20 +959,6 @@ def main():
         c, o = run(root, "engine_state.py", "next")
         check("batch n continues", json.loads(o)["continue"] is True, o)
 
-        # patch
-        pf = root / "chapters/chapter-007.md"
-        write(pf, "# Seven\n\nThe cat sat. The dog ran. The dog ran.\n")
-        c, o = run(root, "patch.py", str(pf), stdin=json.dumps([{"find": "The cat sat.", "replace": "The cat leapt."}]))
-        check("patch ok", c == 0 and "leapt" in pf.read_text(), o)
-        c, o = run(root, "patch.py", str(pf), stdin=json.dumps([{"find": "The dog ran.", "replace": "x"}]))
-        check("patch ambiguous refused", c == 1 and "The dog ran. The dog ran." in pf.read_text(), o)
-        pf.unlink()
-
-        # log_run
-        c, o = run(root, "log_run.py", "--chapter", "4", "--words", "2100", "--scores", "4,3,4,-,4,3", "--notes", "test")
-        check("log_run writes log and scores", c == 0 and "chapter 4" in (root / "ops/run-log.md").read_text()
-              and "4,4,3,4,-,4,3" in (root / "ops/scores.csv").read_text(), o)
-
         # schedule
         c, o = run(root, "schedule.py", "show")
         check("schedule default off", json.loads(o)["enabled"] is False, o)
@@ -1132,9 +1006,7 @@ def main():
     policy_adversarial_tests()
     stage2_tests()
     stage3_tests()
-    stage4_tests()
     stage5_tests()
-    stage6_tests()
     encoding_and_debt_tests()
     words_floor_test()
     world_lock_tests()

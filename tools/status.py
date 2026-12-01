@@ -32,12 +32,6 @@ def main():
         print(f"Proposals pending: {sum(1 for l in prop.splitlines() if l.lstrip().startswith(('-', '*')))} entries in story/proposals-audit.md (owner decides)")
     sc = schedule.load()
     print(f"Schedule: {'ON' if sc['enabled'] else 'OFF'} ({', '.join(sc['times'])} {sc['timezone']})")
-    rows = list(csv.reader(read(OPS / "scores.csv").splitlines()))
-    if len(rows) > 1:
-        last = rows[-3:]
-        print("Recent critic scores:")
-        for r in last:
-            print(f"  {r[0]}: " + ", ".join(r[1:]))
 
 
 if __name__ == "__main__":

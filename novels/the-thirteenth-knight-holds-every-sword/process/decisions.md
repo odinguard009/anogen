@@ -281,3 +281,9 @@ Owner order, plain words: do all review suggestions A1-A5, B, C, D, E, F, G (thi
   Still to do line by line: bible/systems.md (rest), creatures.md, equipment.md, combat.md, groups.md, relationships.md, timeline.md, secrets.md, glossary.md (lists), kits.md (rest), outline arcs 1-18 and series/pacing/reveals, style/techniques.md, profile.md, audience.md, capitalization.md, rules/world-lock.md, modules/romance and genres, inbox/proposals, novel.md.
   Rule for the pass: keep the meaning; one picture per sentence; common words; a comparison only when it is concrete and visible (for example "like a horse"); no idioms; no poetic or abstract images.
 - NOT CHANGED ON PURPOSE: real-world reference words in writer-only notes (Goten, Garo, Solo Leveling, analog labels). They never appear on the page.
+
+## 2026-12-01 plain-language pass, progress (owner: "Ya", continue)
+- DONE line by line: bible/premise.md, bible/characters.md, bible/world.md, bible/systems.md (all sections; the empty "Limits and costs" and "Levels or ranks" sections are filled in).
+- Stale wording fixed on the way: Rowan's weapon in the Unbind/technique table is a short sword (not a spear); Hald's weapon is a rifle (shots, not arrows); Dragomira's thread wording; the carry-call comes from the panther's shadow.
+- NEXT (in this order): bible/creatures.md, equipment.md, combat.md, kits.md (rest), groups.md, relationships.md, timeline.md, secrets.md, glossary.md (definitions only), outline arcs 1-5 full read, outline arcs 6-18 block lines, series.md, pacing.md, reveals.md, epigraphs.md, style/techniques.md, profile.md, audience.md, capitalization.md, rules/world-lock.md, modules/romance and genres, inbox.md, proposals.md, novel.md, brief.md.
+- Checks run after each file: setting_audit, canon_check, test_tools.

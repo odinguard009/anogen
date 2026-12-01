@@ -6,13 +6,13 @@ The sign on the roof door was black, with white letters. ROOF CLOSED TO STUDENTS
 
 Eden had slept behind that sign for sixty-one mornings.
 
-It was the second of November, a little after nine in the morning. Thin autumn sun lay on the roof of the Old Observatory, five floors above the yard of Hallowcrest. Past the roof edge the city of Solmarch ran all the way to the river, so far that the morning train on the veinline looked as small as a pencil.
+It was the second of November, a little after nine in the morning. Thin autumn sun lay on the roof of the Old Observatory, five floors above the yard of Hallowcrest Royal Academy. It was the king's school, where young knights and mages learned their trade, and it had stood on that hill for two hundred years. Past the roof edge the capital ran all the way to the river, so far that the morning train on the veinline looked as small as a pencil.
 
 Nobody else was up there. There was a dwarf apple tree, four herb beds and a broken telescope as long as a boat. The grass was green. On every other roof in the city it had gone brown a month ago.
 
 Eden lay in that grass behind the telescope, with his coat over his face.
 
-Across the yard, in the long hall with the tall windows, his class was learning the endings of spell verbs. His name was on the list. His chair was empty. The school head had signed a paper that said medical exemption, and the paper did not say what kind.
+Across the yard, in the long hall with the tall windows, his class had started Spell Grammar, the lesson where students learn the exact words for each spell. His name was on the list. His chair was empty. The school head had signed a paper that said medical exemption, and the paper did not say what kind.
 
 He was asleep, and the dream had come back.
 
@@ -30,11 +30,13 @@ The crying was real. It came from the other side of the telescope, one step away
 
 He lifted the edge of the coat one finger wide.
 
-Lysette. Her white-blond hair hung loose to the middle of her back, with one thin braid across the top of her head like a crown. Her skin was very pale, and a small gold ring shone in her left ear. She wore the dark academy coat with the white collar of the Discipline Committee vice-chair. Her shoulders shook. She held the back of her hand against her mouth.
+He knew the hair before he saw the face, and so did everyone at Hallowcrest. It belonged to Lysette Hollen, vice-chair of the Discipline Committee, in his own year. In four years she had written up half the school. He had never spoken to her.
+
+Her white-blond hair hung loose to the middle of her back, with one thin braid across the top of her head like a crown. Her skin was very pale, and a small gold ring shone in her left ear. She wore the dark academy coat with the white collar of the Discipline Committee vice-chair. Her shoulders shook. She held the back of her hand against her mouth.
 
 Eden counted. One door, behind her. One roof edge, five floors of air. One of his boots stuck out past the telescope, and she had not looked at it yet.
 
-Lysette had never missed a class in four years. She wrote up other students for it. If she turned her head, she would find a boy on a closed roof in the middle of a school morning, and she would find him on the worst day to be found.
+Lysette had never missed a class in four years, and she wrote up anyone who did. If she turned her head, she would find a boy on a closed roof in the middle of a school morning, and she would find him on the worst day to be found.
 
 He stayed still for forty breaths.
 

@@ -1,0 +1,202 @@
+{
+  "_about": "Romance map for tools/romance_check.py (owner order 2026-11-30; plan in romance-plan.md). Phrase matching is a PROXY for feeling on the page. The enforced contract is the outline `romance:` stage tag plus the critic.",
+  "pairs": {
+    "Eden-Lysette": [
+      "Eden",
+      "Lysette"
+    ],
+    "Rowan-Clara": [
+      "Rowan",
+      "Clara"
+    ],
+    "Felix-Seraphine": [
+      "Felix",
+      "Seraphine"
+    ],
+    "Valerius-Ishani": [
+      "Valerius",
+      "Ishani"
+    ]
+  },
+  "partners": {
+    "Eden": [
+      "Lysette"
+    ],
+    "Lysette": [
+      "Eden"
+    ],
+    "Rowan": [
+      "Clara"
+    ],
+    "Clara": [
+      "Rowan"
+    ],
+    "Felix": [
+      "Seraphine"
+    ],
+    "Seraphine": [
+      "Felix"
+    ],
+    "Valerius": [
+      "Ishani"
+    ],
+    "Ishani": [
+      "Valerius"
+    ]
+  },
+  "cue_words": [
+    "blush",
+    "blushed",
+    "cheeks went pink",
+    "cheeks had gone pink",
+    "went pink",
+    "hand in hers",
+    "held her hand",
+    "held his hand",
+    "smiled at her",
+    "smiled at him",
+    "her hand in his",
+    "his hand in hers"
+  ],
+  "explicit_words": [
+    "undress",
+    "bare skin",
+    "bedroom",
+    "in bed together",
+    "sex",
+    "moan",
+    "ecchi",
+    "harem",
+    "seduce",
+    "lust",
+    "arousal"
+  ],
+  "milestones": [
+    {
+      "pair": "Valerius-Ishani",
+      "what": "first meeting on the page (romance-plan.md V0, moved from 115 to 131)",
+      "by": 131
+    },
+    {
+      "pair": "Felix-Seraphine",
+      "what": "F2 first laugh together, after ch 140 (romance-plan.md F2)",
+      "by": 147,
+      "after": 140,
+      "need": "laugh"
+    },
+    {
+      "pair": "Seraphine->Eden",
+      "what": "S0 seed: crush tell present (ch 4 or 10)",
+      "by": 12
+    },
+    {
+      "pair": "Lysette->Rowan",
+      "what": "L0 seed: crush tell present (ch 1-20)",
+      "by": 20
+    },
+    {
+      "pair": "Lysette->Rowan",
+      "what": "L4 seen: Rowan notices her turned face (ch 128)",
+      "by": 128
+    },
+    {
+      "pair": "Seraphine->Eden",
+      "what": "S3 refusal (ch 142)",
+      "by": 142
+    }
+  ],
+  "tender_objects": [
+    "scarf",
+    "handkerchief",
+    "lunch",
+    "sugared almonds",
+    "sleeve",
+    "coat",
+    "shield",
+    "bread",
+    "soup",
+    "the blank page",
+    "blank page",
+    "tea",
+    "cloak"
+  ],
+  "friends": {
+    "Lysette": [
+      "Rowan",
+      "Clara",
+      "Felix",
+      "Seraphine"
+    ],
+    "Rowan": [
+      "Lysette",
+      "Eden",
+      "Felix",
+      "Seraphine"
+    ],
+    "Clara": [
+      "Felix",
+      "Seraphine",
+      "Eden"
+    ],
+    "Felix": [
+      "Clara",
+      "Rowan",
+      "Eden",
+      "Lysette"
+    ],
+    "Seraphine": [
+      "Rowan",
+      "Clara",
+      "Lysette"
+    ],
+    "Eden": [
+      "Rowan",
+      "Felix",
+      "Clara",
+      "Seraphine"
+    ],
+    "Valerius": [
+      "Eden"
+    ],
+    "Ishani": [
+      "Eden"
+    ]
+  },
+  "active_from": {
+    "Eden-Lysette": 1,
+    "Rowan-Clara": 1,
+    "Felix-Seraphine": 1,
+    "Valerius-Ishani": 100
+  },
+  "crushes": {
+    "Seraphine->Eden": [
+      1,
+      142
+    ],
+    "Lysette->Rowan": [
+      1,
+      128
+    ],
+    "Felix->Seraphine": [
+      1,
+      466
+    ]
+  },
+  "crush_tells": {
+    "Seraphine->Eden": [
+      "about the water",
+      "save me",
+      "a boy with a column"
+    ],
+    "Lysette->Rowan": [
+      "did not look at Rowan",
+      "would not look at Rowan",
+      "looked away from Rowan",
+      "turned her face from Rowan"
+    ],
+    "Felix->Seraphine": [
+      "watched Seraphine",
+      "looked at Seraphine"
+    ]
+  }
+}

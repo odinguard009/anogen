@@ -12,7 +12,7 @@ If two files disagree, the one named here wins; `story/world-lock.md` wins over 
 | Arc plans | `../outline/series.md` (arc map) and `../outline/arc-N.md` (one file per arc) | the only arc plans; the old bible roadmaps arcs-1..4 were merged into them and deleted |
 | Romance | `romance-plan.md` (stages and conflicts), `romance.md`, `romance-pairs.json` | |
 | Comedy | `comedy.md` | |
-| Plain words and first use | `glossary.md`, `first-use.md`, `consistency-arc1.md` (tables) | `additions-2026-11-29.md` is a history of owner additions; rules in it live on in the files above |
+| Plain words and first use | `glossary.md`, `first-use.md`, `consistency.md` (tables) | `INDEX.md` is a history of owner additions; rules in it live on in the files above |
 | Debts and threads | `debts.md`, `threads.md` | |
 | What happened | `summaries.md`, `state.md` | |
 | Owner rules that apply to every arc | `../world-lock.md` (world, names, language), `gear.md`, `armor.md`, `spirits.md`, `void-knights.md`, `power-system.md` | the old story/series.md was deleted; each rule lives in one of these |

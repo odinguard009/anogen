@@ -85,7 +85,7 @@ Example: *The reading came, quiet as a thought: Void Heir.*
 First use rule applies: the first time a class, job or skill appears, describe in 2-4 plain sentences what it looks like, how the body uses it, what it does, and its limit.
 
 ### Job gauge (aura gauge) — plain on-page rule (owner order 2026-11-29)
-Each class/job has a gauge on top of shared mana. It is NOT a level, a number or a bar. On the page it is a body feeling: "His chest tightened as the move filled, then went loose when he spent it." Different jobs fill it in different ways: a Warden fills it by holding a ward, an Archer by standing still and listening, a Healer by letting a wound come close. Say the way in one action sentence. A chapter shows either a reading or a gauge, never both. Arc 1 slots are in additions-2026-11-29.md point 2.
+Each class/job has a gauge on top of shared mana. It is NOT a level, a number or a bar. On the page it is a body feeling: "His chest tightened as the move filled, then went loose when he spent it." Different jobs fill it in different ways: a Warden fills it by holding a ward, an Archer by standing still and listening, a Healer by letting a wound come close. Say the way in one action sentence. A chapter shows either a reading or a gauge, never both. Arc 1 slots are in INDEX.md point 2.
 
 ### Spells (inside jobs)
 Spells are learned mana patterns: a hand shape or drawn sign, a word, and mana. They take one to three breaths to cast, so they are slow in close fighting.
@@ -129,7 +129,7 @@ Who wins is never settled by this list. A small tank used well beats a big tank 
 |---|---|---|---|
 | Melsche Door (Eden) | god power, Emperor's gift | the SHADOW LEGIONS: he commands shadow knights, up to millions (section 15); shadow doors are only their exits and his roads | needs a hard edge of light and dark; door size = shadow size; summons drain mana each minute; deep use brings the Frost |
 | The Frost | cost of the Door | feelings go flat for hours; fingers white and numb | warmth slowly undoes it |
-| Exa (dark lance) | Door gear | the door's frame drawn out: matte black lance, about 1.5 m, cold to touch; one tap on the iron ring opens it sideways into a TALL flat black shield with the point above the top edge (IXA-style; see additions-2026-11-29.md point 1). NOT a round shield and NOT a tray-sized shield | free to hold; only as strong as Eden's grip and aura; slow heavy blows push him back; opening takes one beat |
+| Exa (dark lance) | Door gear | the door's frame drawn out: matte black lance, about 1.5 m, cold to touch; one tap on the iron ring opens it sideways into a TALL flat black shield with the point above the top edge (IXA-style; see INDEX.md point 1). NOT a round shield and NOT a tray-sized shield | free to hold; only as strong as Eden's grip and aura; slow heavy blows push him back; opening takes one beat |
 | Inead (sword) | relic via the Gate | hand-and-a-half sword of gold light made solid (owner order 2026-11-25), plain grey grip; gives off a plain gold light and rings softly when drawn, the loud opposite of Eden's black armor; makes light honest: illusions fail, Veils show grey | needs some light; cheap to hold, but still a small drain |
 | Sepiroth Gate | god power, Valkyrie birthright | summons ANY weapon or relic stored in the Sepiroth Vault (section 15); lends them by middle name | drain per second per relic; fever, nosebleed when overdrawn |
 | Raiments and Tolls | gear | holy armor, each with one power | Tolls add weight; seventh Toll Keeps (Eden: the Emperor surfaces) |
@@ -148,7 +148,7 @@ Who wins is never settled by this list. A small tank used well beats a big tank 
 - The Hush: a silent grey dimension eating land from the south pole. It drinks mana. Land it eats turns Pale (grey, dead, cold).
 - Husks: grey beasts. Lead goes in and the grey flesh closes around it like wet clay, so guns only slow them. Aura-pushed blades, spells, Rowan's light, Inead and deep water stop them.
 - Choirs: Hushborn that make silence: no voices, no spoken spells. Hand signs and aura still work.
-- Veils: Hushborn wearing a human's face and life. Tells: their shadow does not breathe; they cannot say the victim's middle name; their eyes go grey for one breath in clean light (a mana-lamp at full white, a Bell ward's white light, or Inead's gold light); Inead's light shows the grey shape. Ordinary sun and fire do not change the eyes. A blade with aura through the core ends them; they fall to grey dust. The public is never told (see additions-2026-11-29.md point 7).
+- Veils: Hushborn wearing a human's face and life. Tells: their shadow does not breathe; they cannot say the victim's middle name; their eyes go grey for one breath in clean light (a mana-lamp at full white, a Bell ward's white light, or Inead's gold light); Inead's light shows the grey shape. Ordinary sun and fire do not change the eyes. A blade with aura through the core ends them; they fall to grey dust. The public is never told (see INDEX.md point 7).
 - Hushborn in general: their cold brings panic. Aura holds it off; civilians break first.
 - Grey Grafts: Hush flesh grafted into a person; borrowed strength and cold, slow turning Hushborn.
 
@@ -306,7 +306,7 @@ Eden is a general first and a duellist second. He calls a few shadow knights out
 | Bait | One figure shows in a lit place and steps back | The enemy commits to an empty shadow | Needs a hard edge of light and dark |
 | Carry | Two figures hold a wounded person up and walk out | Someone gets out without Eden being seen touching them | Each costs mana; brings the Frost if held long |
 
-Rules: at most ONE new legion move per fight; first use gets a plain "what you see" sentence in the same scene. The soldiers hear a thought, a short word or a hand sign. Deep use brings the Frost. A full legion (10,000) needs a city at dusk, a storm or an eclipse. Arc 1 uses: ch 3, 22, 23, 45-46, 50 (see additions-2026-11-29.md point 10).
+Rules: at most ONE new legion move per fight; first use gets a plain "what you see" sentence in the same scene. The soldiers hear a thought, a short word or a hand sign. Deep use brings the Frost. A full legion (10,000) needs a city at dusk, a storm or an eclipse. Arc 1 uses: ch 3, 22, 23, 45-46, 50 (see INDEX.md point 10).
 
 ### 15c. Why two powers, one soul, one Tenet (from power-system.md section 15)
 - Sepiroth Gate is Eden's own: a Valkyrie's birthright (authority over the Vault), inherited from Liora.

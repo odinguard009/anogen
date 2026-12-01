@@ -42,7 +42,7 @@ Format: `name | owner | first on page ch N | described: yes/partly/no | limit sh
 
 ## Planned first uses added 2026-11-29 (owner order)
 
-- Class and job in plain words, then job gauge | ch 2, 4, 6, 11, 31 | yes (one body-feeling sentence each, see additions-2026-11-29.md point 2) | yes (not a level or number)
+- Class and job in plain words, then job gauge | ch 2, 4, 6, 11, 31 | yes (one body-feeling sentence each, see INDEX.md point 2) | yes (not a level or number)
 - Spirit beast: Okoru's brass bear mark on the iron forearm | ch 4 | yes (three claw lines, seen only; the bear is mechanical and not called) | n/a
 - **[Rill]** (Lysette's two short black guns, pale grips, one notch on the left grip) | ch 4 | planned | short range; slow to draw; one heavy slug per gun |
 - **[Oris]** (Rowan's steel baton, gold band near the grip, warm before his light) | ch 6 | planned | the band makes him easy to see

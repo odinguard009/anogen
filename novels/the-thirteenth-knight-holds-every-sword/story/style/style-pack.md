@@ -33,7 +33,7 @@ Read this file before any other style file. If another file disagrees with this 
 - Plain word map: group (not lance) for a student team; a black opening (not Door) for Eden's power, "tap" for the trigger; grey dust for enemy remains, ash only for fire; school head, doctor, lamp man.
 
 ## 6. Powers, weapons, armor (canon rules stay)
-- Named weapons, powers, jobs, classes: **[Name]** in bold brackets, in narration and in dialogue (story/style/capitalization.md). After first use use the plain phrase from story/bible/consistency-arc1.md section 6c.
+- Named weapons, powers, jobs, classes: **[Name]** in bold brackets, in narration and in dialogue (story/style/capitalization.md). After first use use the plain phrase from story/bible/consistency.md section 6c.
 - First use of a power or weapon: 2-4 plain sentences: what it looks like, what the body does, what it does to the target, its limit. Say what the reader SEES.
 - Armor-up and fights follow story/bible/armor.md and engine/battle.md.
 

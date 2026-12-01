@@ -27,7 +27,7 @@ Profile: a fiction novelist with 20 years of experience, writing a serial web no
 | REVISION PASS 1: structure | 2, 3, 10 | Does every scene turn? Cut or merge a scene with no change. Is the hook in the last 150 words? Is a payoff owed from the last 2 chapters? |
 | REVISION PASS 2: scene and dialogue | 3, 4, 6, 9 | Each line answers the line before; voices differ; one clear body tell for a feeling of another person; no repeated gesture from the last 5 chapters. |
 | REVISION PASS 3: line | 7, 8, 12 | Plain words; short paragraphs; no cut sentences; cut filler. Run `check_chapter.py --strict`. Fix by hand. |
-| REVISION PASS 4: proofread and continuity | 11, 13 | Names, dates, powers against `canon_names.txt`, `calendar.md`, `consistency-arc1.md` 6c; read the chapter once from the top as a reader. |
+| REVISION PASS 4: proofread and continuity | 11, 13 | Names, dates, powers against `canon_names.txt`, `calendar.md`, `consistency.md` 6c; read the chapter once from the top as a reader. |
 | Bookkeeping | 11, 15 | Update `state.md`, `debts.md`, `secrets.md`, `summaries.md` (with a `hook: question|threat|reveal|reversal` tag and the open questions), `canon_names.txt`. |
 | Critic (every 10 chapters) | 14, 10, 11 | Score honestly; check hook rotation across the 10 chapters, open-question count, payoffs not delayed over 2 chapters, continuity against the record. |
 | Advisor consult | 14 | Ask a stronger model to read the chapter text, not only the checker output. |

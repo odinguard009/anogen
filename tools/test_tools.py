@@ -358,10 +358,11 @@ def novel_tests():
     shutil.copytree(TOOLS, repo / "tools", ignore=shutil.ignore_patterns("__pycache__"))
     shutil.copytree(TOOLS.parent / "templates", repo / "templates")
 
-    def nrun(script, *args, novel=None):
-        env = {k: v for k, v in os.environ.items() if k not in ("ANOGEN_ROOT", "ANOGEN_NOVEL")}
+    def nrun(script, *args, novel=None, extra_env=None):
+        env = {k: v for k, v in os.environ.items() if k not in ("ANOGEN_ROOT", "ANOGEN_NOVEL", "ANOGEN_LOCK_SCOPE")}
         if novel:
             env["ANOGEN_NOVEL"] = novel
+        env.update(extra_env or {})
         r = subprocess.run([PY, str(repo / "tools" / script), *args], capture_output=True, text=True, env=env, cwd=repo)
         return r.returncode, r.stdout + r.stderr
 
@@ -408,6 +409,19 @@ def novel_tests():
     check("novel: ONE global lock (second novel cannot start while the first is locked)", rc == 0 and rc2 == 3, o + o2)
     rc, o = nrun("lock.py", "release", "write", "--owner", "w", novel="alpha-saga")
     check("novel: lock released", rc == 0, o)
+    # one factory, many novels (owner order 2026-12-01): flag, per-novel lock, isolation
+    before_a = snap("alpha-saga")
+    rc, o = nrun("novel.py", "status", "--novel", "beta-tale")
+    check("novel: --novel flag selects the novel for any tool", rc == 0 and "beta-tale" in o, o)
+    rc, o = nrun("validate.py", "--novel", "beta-tale")
+    check("novel: validate runs on the second novel", rc in (0, 1) and "Traceback" not in o, o)
+    check("novel: working on beta leaves alpha untouched", snap("alpha-saga") == before_a)
+    rc, o = nrun("lock.py", "acquire", "write", "--owner", "w", novel="alpha-saga", extra_env={"ANOGEN_LOCK_SCOPE": "novel"})
+    rc2, o2 = nrun("lock.py", "acquire", "write", "--owner", "w2", novel="beta-tale", extra_env={"ANOGEN_LOCK_SCOPE": "novel"})
+    check("novel: per-novel lock scope lets two novels hold a write lock", rc == 0 and rc2 == 0, o + o2)
+    nrun("lock.py", "release", "write", "--owner", "w", novel="alpha-saga", extra_env={"ANOGEN_LOCK_SCOPE": "novel"})
+    nrun("lock.py", "release", "write", "--owner", "w2", novel="beta-tale", extra_env={"ANOGEN_LOCK_SCOPE": "novel"})
+    check("novel: new novel gets NOVEL.md from the template", (repo / "novels/beta-tale/NOVEL.md").exists())
     (repo / "novels/ACTIVE").write_text("ghost\n")
     rc, o = nrun("status.py")
     check("novel: ACTIVE pointing at a missing novel fails clearly", rc != 0 and "not found" in o, o)

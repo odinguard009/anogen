@@ -10,16 +10,18 @@ jobs:
   quality:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    env:
-      ANOGEN_NOVEL: the-thirteenth-knight-holds-every-sword
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Validate chapters
-        run: python tools/validate.py
-      - name: Reveal guard
-        run: python tools/reveal_guard.py
+      - name: Validate and guard every novel
+        run: |
+          for d in novels/*/; do
+            slug=$(basename "$d")
+            echo "== $slug"
+            python tools/validate.py --novel "$slug"
+            python tools/reveal_guard.py --novel "$slug"
+          done
       - name: Policy check
         run: python tools/policy_check.py

@@ -18,7 +18,7 @@ Load per chapter (2000-2500 words, A1-A2 words): at most 2 NEW labelled names an
 
 ## Owner additions 2026-11-29: where each beat lands (fresh draft: put each beat in the scene)
 
-Index and canon: `story/bible/additions-2026-11-29.md`, `gear.md`, `enemies.md`, `spirits.md`, `story/style/capitalization.md`. Each line below is ONE or TWO plain sentences inside an existing scene. Never a lecture, never a list. At most two new world concepts and at most two new labelled names per chapter. A gear name must already be in `gear.md` and `canon_names.txt`.
+Index and canon: `story/bible/INDEX.md`, `gear.md`, `enemies.md`, `spirits.md`, `story/style/capitalization.md`. Each line below is ONE or TWO plain sentences inside an existing scene. Never a lecture, never a list. At most two new world concepts and at most two new labelled names per chapter. A gear name must already be in `gear.md` and `canon_names.txt`.
 
 | ch | Add (one plain beat) | Point |
 |---|---|---|

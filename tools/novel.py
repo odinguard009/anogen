@@ -20,7 +20,7 @@ import shutil
 import sys
 
 os.environ["ANOGEN_NO_NOVEL_OK"] = "1"  # allowed to run with no active novel
-from common import LATIN_LANGS, NOVEL_ERROR, OUTPUT_FORMATS, REPO, ROOT, SLUG_RE, STORY, chapter_files, read, write  # noqa: E402
+from common import DEFAULTS, LATIN_LANGS, NOVEL_ERROR, OUTPUT_FORMATS, REPO, ROOT, SLUG_RE, STORY, chapter_files, read, write  # noqa: E402
 
 NOVELS = REPO / "novels"
 TEMPLATE = REPO / "templates" / "novel"
@@ -135,6 +135,50 @@ def cmd_new(a):
     print(f"Created novels/{a.slug} (title: {a.title}); it is now the active novel.")
 
 
+def novel_settings(slug):
+    """Every stored setting of ONE novel, read straight from its own folder (never from another novel). Returns rows."""
+    import json
+    base = NOVELS / slug
+    brief = read(base / "story" / "brief.md")
+    m = re.search(r"(?ms)^##\s+Machine settings\s*$(.*?)(?=^##\s|\Z)", brief)
+    stored = {}
+    for line in (m.group(1).splitlines() if m else []):
+        mm = re.match(r"^\s*([a-z_]+)\s*[:=]\s*(.+?)\s*$", line)
+        if mm:
+            stored[mm.group(1)] = mm.group(2)
+    rows = [(k, stored.get(k, DEFAULTS[k]), "story/brief.md" if k in stored else "factory default, not set in this novel") for k in DEFAULTS]
+    rows += [(k, v, "story/brief.md") for k, v in stored.items() if k not in DEFAULTS]
+
+    def jload(rel):
+        try:
+            return json.loads(read(base / rel) or "{}")
+        except ValueError:
+            return {}
+    mods = jload("story/modules.json").get("modules", [])
+    rows.append(("modules (ordered optional tools)", ", ".join(mods) or "none", "story/modules.json"))
+    gj = jload("story/genres.json")
+    rows.append(("genres", ", ".join(g.get("name", "?") for g in gj.get("entries", [])) or "none", "story/genres.json"))
+    ex = jload("story/lang-exceptions.json")
+    rows.append(("language exceptions", f"{len(ex.get('allow_words', []))} words, {len(ex.get('allow_phrases', []))} phrases", "story/lang-exceptions.json"))
+    lang = stored.get("story_language", DEFAULTS["story_language"]).strip().lower()
+    import lang_check
+    rows.append(("language-rule check for this language", "yes (spelling and punctuation rules)" if lang in lang_check.RULES else "NO rule set yet: only language-neutral checks run", "tools/lang_check.py"))
+    rows.append(("style pack", "present" if (base / "story" / "style" / "style-pack.md").exists() else "missing", "story/style/style-pack.md"))
+    rows.append(("chapters written", str(len(list((base / "chapters").glob("chapter-*.md")))), "chapters/"))
+    return rows
+
+
+def cmd_settings(a):
+    import json
+    for sl in ([a.slug] if a.slug else (slugs() if a.all else [ROOT.name])):
+        if not (NOVELS / sl).is_dir():
+            sys.exit(f"ERROR: novel '{sl}' not found")
+        print(f"== novels/{sl}/  ({title_of(sl)}) ==")
+        for k, v, src in novel_settings(sl):
+            print(f"  {k}: {v}   [{src}]")
+    print("  chat language (one value for every novel): " + json.loads(read(REPO / "engine" / "owner.json") or "{}").get("chat_language", "Indonesian") + "   [engine/owner.json]")
+
+
 def cmd_status(_):
     if NOVEL_ERROR:
         sys.exit(NOVEL_ERROR)
@@ -151,6 +195,7 @@ def main():
     p.add_argument("--style-from", default=""); p.set_defaults(f=cmd_new)
     p = sub.add_parser("use"); p.add_argument("slug"); p.set_defaults(f=cmd_use)
     sub.add_parser("status").set_defaults(f=cmd_status)
+    p = sub.add_parser("settings"); p.add_argument("slug", nargs="?", default=""); p.add_argument("--all", action="store_true"); p.set_defaults(f=cmd_settings)
     p = sub.add_parser("set"); p.add_argument("key"); p.add_argument("value"); p.set_defaults(f=cmd_set)
     p = sub.add_parser("chat-language"); p.add_argument("name"); p.set_defaults(f=cmd_chat_language)
     a = ap.parse_args()

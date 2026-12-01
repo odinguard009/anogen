@@ -54,7 +54,12 @@ def filler(rng, words, names, vocab=None, verbs=None):
     out, count = [], 0
     while count < words:
         n = rng.randint(8, 16)
-        s = [rng.choice(vocab) for _ in range(n)]
+        s = []
+        for _ in range(n):
+            w = rng.choice(vocab)
+            while s and w == s[-1]:  # real prose has no doubled words (the language-rule check refuses them)
+                w = rng.choice(vocab)
+            s.append(w)
         s[1] = rng.choice(verbs)
         if rng.random() < 0.3:
             s[2] = rng.choice(names)
@@ -539,6 +544,47 @@ def language_export_tests():
         (repo / "novels/deu/chapters/chapter-001.md").write_text(german.replace("Kapitel", "Chapter"), encoding="utf-8")
         c, o = go("tools/check_chapter.py", "novels/deu/chapters/chapter-001.md", "--novel", "deu")
         check("language: the same capitals are flagged for an English novel", "distinct capitalized names" in o, o)
+        # language-rule check (lang_check.py): dirty fixtures fail, clean fixtures pass, other languages only get a note
+        dirty_id = "# Bab 1: Tes\n\nDia pergi kemana disini. Anak2 bermain diatas meja , lalu pulang kerumah. Rumah nya besar.\n\"Aku pergi.\" kata Ina. Walau pun hujan, dia gak peduli.\nIni analisa sekedar. dia pergi.\n"
+        clean_id = "# Bab 1: Tes\n\nDia pergi ke mana saja di sini. Anak-anak bermain di atas meja, lalu pulang ke rumah. Rumahnya besar.\n\"Aku pergi,\" kata Ina. Walaupun hujan, dia tetap berjalan pelan... lalu berhenti. Dr. Budi datang.\n\"Gak apa-apa, udah kok,\" katanya. Dia memakai kata sekadar dan analisis.\n"
+        (repo / "dirty_id.md").write_text(dirty_id, encoding="utf-8")
+        (repo / "clean_id.md").write_text(clean_id, encoding="utf-8")
+        c, o = go("tools/lang_check.py", "dirty_id.md", "--lang", "id", "--novel", "idn")
+        need = ("ke mana", "di sini", "di atas", "ke rumah", "'nya'", "angka 2", "spasi sebelum", "walaupun", "koma, bukan titik", "kapital", "sekadar", "analisis")
+        check("lang rules (id): every listed mistake in the dirty fixture is an ERROR", c == 1 and all(x in o for x in need), o)
+        check("lang rules (id): informal word in narration is only a WARNING", "WARNING" in o and "ERROR" in o and any(l.startswith("WARNING") and "'gak'" in l for l in o.splitlines()), o)
+        c, o = go("tools/lang_check.py", "clean_id.md", "--lang", "id", "--novel", "idn")
+        check("lang rules (id): the clean fixture has 0 errors and 0 warnings (dialogue slang is allowed)", c == 0 and "0 error(s), 0 warning(s)" in o, o)
+        en_bad = "# Chapter 1: Test\n\nShe said i could of gone to the the gate ,but she stayed.Then the colour of the armor changed.\n"
+        (repo / "bad_en.md").write_text(en_bad, encoding="utf-8")
+        c, o = go("tools/lang_check.py", "bad_en.md", "--lang", "en", "--novel", "idn")
+        check("lang rules (en): lowercase i, 'could of', doubled word, punctuation spacing are ERRORs", c == 1 and all(x in o for x in ("lowercase 'i'", "could have", "doubled word 'the'", "space before punctuation", "missing space after")) and "mixed" in o, o)
+        c, o = go("tools/lang_check.py", "dirty_id.md", "--lang", "de", "--novel", "idn")
+        check("lang rules: a language without a rule set gets a NOTE and never blocks", c == 0 and "NOTE: no language-rule check" in o, o)
+        # the chapter gate refuses a chapter with a language error (rolls back)
+        (repo / "novels/idg/ops/rewrite-drafts").mkdir(parents=True, exist_ok=True)
+        good = (repo / "novels/idg/chapters/chapter-001.md").read_text(encoding="utf-8")
+        (repo / "novels/idg/ops/rewrite-drafts/ch-001.md").write_text(good.replace("\n\n", "\n\nDia pergi kemana disini.\n\n", 1), encoding="utf-8")
+        c, o = go("tools/gate.py", "1", "--novel", "idg")
+        check("lang rules: the gate refuses an Indonesian chapter with 'kemana disini' and keeps the old chapter", c != 0 and "language rules" in o and (repo / "novels/idg/chapters/chapter-001.md").read_text(encoding="utf-8") == good, o)
+        # per-novel exception list lets an invented spelling through, for that novel only
+        (repo / "novels/idn/story/lang-exceptions.json").write_text('{"allow_words": ["kemana"], "allow_phrases": []}', encoding="utf-8")
+        c, o = go("tools/lang_check.py", "dirty_id.md", "--lang", "id", "--novel", "idn")
+        check("lang rules: lang-exceptions.json of the novel allows a word", "ke mana" not in o and c == 1, o)
+        c, o = go("tools/lang_check.py", "dirty_id.md", "--lang", "id", "--novel", "idg")
+        check("lang rules: another novel's exceptions do not leak", "ke mana" in o, o)
+        # per-novel settings are stored per novel and isolated from each other
+        c, o = go("tools/novel.py", "settings", "idn")
+        check("settings: `novel.py settings` lists the stored settings with their source file", c == 0 and "story_language: id   [story/brief.md]" in o and "output_formats: txt,md,html,rtf,docx,epub" in o and "language-rule check for this language: yes" in o, o)
+        go("tools/novel.py", "set", "story_language", "de", "--novel", "deu")
+        c, o = go("tools/novel.py", "settings", "deu")
+        check("settings: a language without rules is reported as such", "NO rule set yet" in o, o)
+        before = (repo / "novels/idg/story/brief.md").read_text(encoding="utf-8")
+        go("tools/novel.py", "set", "story_language", "es", "--novel", "idn")
+        c, o = go("tools/novel.py", "settings", "idg")
+        check("settings: changing one novel does not change another novel", (repo / "novels/idg/story/brief.md").read_text(encoding="utf-8") == before and "story_language: id" in o, o)
+        c, o = go("tools/start.py", "--novel", "idg")
+        check("settings: start.py shows the language-rule status of the chosen novel", "language rules: spelling and punctuation check ON (id)" in o, o)
         c, o = go("tools/novel.py", "chat-language", "English")
         check("language: owner chat language is a factory-level setting", c == 0 and "English" in (repo / "engine/owner.json").read_text(encoding="utf-8"), o)
     finally:

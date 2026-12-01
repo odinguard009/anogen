@@ -50,6 +50,9 @@ def main():
         owner = json.loads((REPO / "engine" / "owner.json").read_text(encoding="utf-8")).get("chat_language", "Indonesian")
         st = settings()
         print(f"language: story={st.get('story_language', 'en')} (heading word '{st.get('chapter_word', 'Chapter')}'), chat with owner={owner} | output formats: {st.get('output_formats', 'epub')}")
+        import lang_check
+        sl = st.get('story_language', 'en')
+        print(f"language rules: {'spelling and punctuation check ON (' + sl + ')' if sl in lang_check.RULES else 'NO rule set for ' + sl + ' yet (only language-neutral checks)'} | all stored settings: python3 tools/novel.py settings")
     except Exception as e:
         print("language: ? (", e, ")")
     for k in ("next_chapter", "writer_range", "reason"):

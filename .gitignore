@@ -14,3 +14,5 @@ C:*
 
 # generated per-chapter working cards (rewrite_cards.py recreates them)
 novels/*/ops/rewrite-cards/
+novels/*/ops/lock.json
+novels/*/ops/.lock.guard

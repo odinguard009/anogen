@@ -10,3 +10,6 @@ A change to tools/, engine/, roles/, templates/ or AGENTS.md is logged here; a c
 
 ## 2026-12-01 genre advisor
 - New tools/genre_advisor.py: the owner's genres and sub-genres live in the novel's story/genres.json (entries with terms, scope, min_hits); checked at story level, arc-plan level and (only for fully written arcs) chapter level; advice only, never blocks. Wired into start.py (one line), engine_state arc-complete and roles/planner.md. The older tools/genre_check.py (per-window chapter guard, validate.py) is unchanged.
+
+## 2026-12-01 two novels at once (owner order)
+- E1 relaxed: two sessions may write two DIFFERENT novels simultaneously; default lock is now per novel (ANOGEN_LOCK_SCOPE=global restores one global lock). Same novel twice stays forbidden; no sub-agents. Sub-genres: place exists (story/genres.json, genre_advisor.py add), none defined yet.

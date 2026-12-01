@@ -17,7 +17,7 @@ def _resolve():
     REPO     git work tree (holds tools/, engine/, templates/, novels/)
     ROOT     the active novel folder (story/, chapters/, ops/, out/ live here)
     ENGINE   engine-level shared files (prices.json)
-    LOCK_DIR where the single global lock lives (one agent at a time across ALL novels)
+    LOCK_DIR where the lock lives (per novel by default; novels/ with ANOGEN_LOCK_SCOPE=global)
     ANOGEN_ROOT (tests, scratch copies) wins and keeps the old flat layout: everything under that folder.
     Otherwise: ANOGEN_NOVEL, then novels/ACTIVE; a repo with no novels/ folder keeps the old flat layout.
     """
@@ -40,8 +40,8 @@ def _resolve():
         return repo, novels / "_none", engine, novels, "no active novel: run `python3 tools/novel.py use <slug>` (see `novel.py list`)"
     if not SLUG_RE.match(slug) or not (novels / slug).is_dir():
         return repo, novels / "_none", engine, novels, f"novel '{slug}' not found in novels/ (see `novel.py list`)"
-    # lock scope: "global" (default, one agent across all novels) or "novel" (ANOGEN_LOCK_SCOPE=novel: one lock per novel)
-    lock_dir = novels / slug / "ops" if os.environ.get("ANOGEN_LOCK_SCOPE") == "novel" else novels
+    # lock scope: "novel" (default: one lock per novel, so two sessions may write two different novels at once) or "global" (ANOGEN_LOCK_SCOPE=global: one lock for all novels)
+    lock_dir = novels / slug / "ops" if os.environ.get("ANOGEN_LOCK_SCOPE", "novel") != "global" else novels
     return repo, novels / slug, engine, lock_dir, ""
 
 

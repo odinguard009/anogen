@@ -2,3 +2,8 @@
 A change to tools/, engine/, roles/, templates/ or AGENTS.md is logged here; a change to one novel is logged in that novel's `ops/decisions.md`. One line: date, what, why.
 
 - 2026-12-01 Factory refactor (owner order: do all review suggestions and separate the engine from the novels so several titles can be worked on). Rules renumbered E1-E11 (factory) and N1-N11 (per novel, in `novels/<slug>/NOVEL.md`). Two roles (planner, writer). The 10-chapter critic gate, the batch prompts and eight tools were removed; `gate.py` (one check per chapter) and `bk.py` (one record per chapter, validate before commit) replace them. Any tool takes `--novel <slug>`; `ANOGEN_LOCK_SCOPE=novel` gives one lock per novel. `setting_audit.py` fails if a factory file names any novel's cast or enemy. The full old-to-new setting map and the file list are in `novels/the-thirteenth-knight-holds-every-sword/ops/decisions.md` (entries dated 2026-12-01).
+
+## 2026-12-01 engine/novel separation, round 2
+- Novel-only checks (calendar) moved out of tools/ into `novels/<slug>/checks/`; the engine loads them through `tools/novel_checks.py` (plugin entry `run()`); a novel without `checks/` adds nothing. canon_check.py calls it.
+- context_pack.py reads its situational words and style cuts from `story/context.json` of the novel (empty defaults in the template).
+- Removed the stale "arc 1 to be written" series check and the "Seal" special case in world_check.py.

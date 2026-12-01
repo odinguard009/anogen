@@ -322,6 +322,7 @@ def canon_tests():
                 break
     check("no control characters in tools/*.py", not bad, ", ".join(bad))
     sys.path.insert(0, str(TOOLS))
+    sys.path.insert(0, str(TOOLS.parent / "novels" / "the-thirteenth-knight-holds-every-sword" / "checks"))
     import canon_dates as cd
     import canon_check as cc
     check("winter rotation is a posting (exempt)", cd.weekend_exempt(31, "Sun 24 Jan PR 114"))

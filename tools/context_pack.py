@@ -74,7 +74,9 @@ def cap(text, n, title="?"):
 
 LAST = {}   # facts about the last build(): sizes, omitted sections (read by main() for the footer and the log)
 LOG = OPS / "context-log.jsonl"
-SITUATIONAL_RE = re.compile(r"fight|battle|duel|attack|clash|sword|lance|blade|armou?r|raiment|aura|spar\b|\bwar\b|siege|combat|tournament|ambush|raid|kill|monster|husk|hush|veil|stalker|choir|unbind|invader|shadow knight|legion|weapon|strike|wound|\bdoor\b|\bgate\b", re.I)
+_CTX = json.loads(read(STORY / "context.json", "{}") or "{}")   # the novel's own context settings (templates/novel/story/context.json)
+SITUATIONAL_RE = re.compile(_CTX.get("situational_re") or r"fight|battle|duel|combat|war\b", re.I)
+STYLE_CUTS = _CTX.get("style_cuts", [])   # [{"start": regex, "end": regex, "name": text}]: style blocks stubbed when the outline shows no trigger
 DROPPABLE = ("Extra:", "Retrieved memory", "Pacing")   # dropped whole, in this order, when over budget
 CACHE = OPS / "ctx-cache.json"   # local only (gitignored): what the previous chapter's pack contained
 DIFFABLE = ("State", "Debts (open promises)", "Secrets")
@@ -105,10 +107,11 @@ def style_for(profile, outline, mode="auto"):
         end = m.end() + e.start() if e else len(text)
         omitted.append(name)
         return text[:m.start()] + text[end:]
-    text = cut(profile, r"^- ARMOR \(story/bible/armor.md", r"^## ", "ARMOR (in SCENE FEEL AND ARMOR)")
-    text = cut(text, r"^## 10\. BATTLES AND AURA", r"^## ", "BATTLES AND AURA")
+    text = profile
+    for c in STYLE_CUTS:
+        text = cut(text, c["start"], c["end"], c["name"])
     if omitted:
-        text = text.rstrip() + "\n\n[STYLE NOTE: omitted for this batch because the outline lines show no fight, armor or power use: " + "; ".join(omitted) + ". Run context_pack.py --style full to load them.]"
+        text = text.rstrip() + "\n\n[STYLE NOTE: omitted for this batch because the outline lines show no fight or special-power scene: " + "; ".join(omitted) + ". Run context_pack.py --style full to load them.]"
     return text, omitted
 
 

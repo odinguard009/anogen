@@ -31,7 +31,7 @@ def check(lo=None, hi=None):
     enforce = int(cfg.get("enforce_from", 1))
     allowed = [re.compile(p, re.I) for p in cfg.get("allowed_phrases", [])]
     forb = re.compile(r"\b(" + "|".join(cfg.get("forbidden_words") or ["(?!x)x"]) + r")\b")
-    retired = [k for k in cfg.get("retired_names", {}) if k != "Seal"]
+    retired = list(cfg.get("retired_names", {}))
     retired_re = re.compile(r"\b(" + "|".join(re.escape(k) for k in sorted(retired, key=len, reverse=True)) + r")\b") if retired else None
     banned_mon = [m for m in cfg.get("banned_monster_names", [])]
     tcfg = cfg.get("title", {})

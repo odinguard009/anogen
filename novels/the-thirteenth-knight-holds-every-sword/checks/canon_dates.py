@@ -286,3 +286,8 @@ def weekday_text_warnings(max_chapter=None):
         if bad:
             out.append(("WARNING", f"ch {n}", f"text names {', '.join(bad)}; outline dates '{dates.get(n)}'"))
     return out
+
+
+def run():
+    """Entry point for tools/novel_checks.py: every calendar check of this novel."""
+    return check() + weekend_warnings() + row_check() + weekday_text_warnings(121)

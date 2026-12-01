@@ -41,7 +41,7 @@ Eden is 20 at graduation and about 31 at the end. Later arcs may move inside the
 
 ## Weekday rule (owner decision 2026-11-30)
 - School weeks and sittings are Monday to Friday. The only weekend school events are the Lantern Ball (Saturday 12 Dec, PR 112) and Founders' Day (12 June). The holiday (19 Dec to 3 Jan) may fall on any day. From chapter 201 (after graduation) the cast are posted soldiers, so any weekday or weekend is allowed. The graduation coup nights of ch 193, 194 and 199 may fall on a weekend (marked `weekend: ok` in the outline).
-- canon_dates.py flags every other weekend date in the outline as WARNING until the outline is re-planned.
+- checks/canon_dates.py flags every other weekend date in the outline as WARNING until the outline is re-planned.
 
 ## Graduation rule (owner order 2026-11-26)
 Eden and his circle (Lysette, Rowan, Felix, Clara, Valerius, Seraphine) graduate at ch 200, 23% of the story, long before the halfway point (ch 425). Arcs 5-18 are post-academy: knights, postings, war, gods. No academy chapters after 200 except flashbacks and homecomings.

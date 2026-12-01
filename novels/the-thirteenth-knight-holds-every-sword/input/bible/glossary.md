@@ -50,11 +50,11 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Beatrix
 - Beatrix Hollen
 - Beginning
-- Bell
-- Bell Assessment
+- mana orb
+- mana orb assessment
 - Bell Lane
 - Bell Warden
-- Bells
+- tones
 - Training Command
 - Belmont
 - Belozerov
@@ -495,7 +495,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Regent
 - Remember
 - Renaud
-- Resonance Bell
+- mana orb
 - Ressa
 - Rhael
 - Rill

@@ -294,3 +294,9 @@ Owner order, plain words: do all review suggestions A1-A5, B, C, D, E, F, G (thi
 3. HOME VISIT (arc 1, ch 28-29): Eden goes home alone; no friend comes to Silverfell. Felix's lines in ch 28-29 are removed. Who knows: the king and Ysolde (the owner's words); the household staff know Eden as the heir and keep silence, as before. OPEN FOR THE OWNER: arc-3 ch 122 has Felix invited to Silverfell at year's end. It is not changed, because the owner named arc 1 only. Owner to decide.
 4. DESCRIPTIONS: world.md "Places in detail" added for the Old Observatory roof, Hallowcrest halls, Solmarch, Silverfell and the Wall (sound, light, smell, one object each). Other places and scenes are not yet described in this way.
 5. ALIGNMENT: NOT COMPLETE. Only the conflicts found by search were fixed (arc-1 ch 28-30, the eyes line). The full check of bible, outline and summaries up to arc 5 remains to be done (see the plain-language pass list in this log).
+
+## 2026-12-01 owner order: the measuring device is a MANA ORB, not a Bell (to avoid confusion)
+- Renamed in the novel's files: Resonance Bell -> mana orb; Bell Assessment -> mana orb assessment; Bell test -> mana orb test; capacity "N Bells" -> "N tones" (the orb rings 1-7 tones); "the Bell" when it means the measuring device -> "the mana orb"; glossary entry "Bell" -> "mana orb".
+- KEPT as they were (not the measuring device): "ninth bell" (the hour), Ninth Bell (Duke's technique label), Bell Lane (a place), Drowned Bell (a creature), Bell Warden (a school order's title), Bell-keeper and Bell Black (the Pillar Idrun and his bell), bellwire (wire alarm), the sound of a bell in scenes.
+- Mutation note (systems 15m): the public reading no longer names the Bell; it names a family trait or a side effect of the mana orb (the owner's suggestion is used).
+- Not changed: outline arc-1 bab 3 "Bell: three tones and a faint fourth" was renamed to "mana orb: three tones"; the owner should check the sound-only uses.

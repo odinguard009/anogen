@@ -41,7 +41,7 @@ Format: `name | owner | first on page ch N | described: yes/partly/no | limit sh
 
 - Seam Cut | ch 49
 
-- Resonance Bell assessment on page | arc 2 (yearly assessment)
+- mana orb assessment on page | arc 2 (yearly assessment)
 
 #### Written first uses (new draft, 2026-11-29)
 

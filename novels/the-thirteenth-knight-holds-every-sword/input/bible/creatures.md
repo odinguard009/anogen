@@ -58,7 +58,7 @@ Nobody announces a Veil, a graft or a general in public. The Crown Register writ
 
 #### The great spirit and the beasts
 
-**Great Spirit of Elysmar.** The deep mana veins hold a great spirit (public and Eden's view; its link to the planet's mind is secret until ch 770, bible/characters.md). It wants to help end the invasion. It divided itself into mechanical beast-spirits, and each one bonds with a chosen knight (not all can bond). Bond requires conviction + mana depth (usually Bells 3+).
+**Great Spirit of Elysmar.** The deep mana veins hold a great spirit (public and Eden's view; its link to the planet's mind is secret until ch 770, bible/characters.md). It wants to help end the invasion. It divided itself into mechanical beast-spirits, and each one bonds with a chosen knight (not all can bond). Bond requires conviction + mana depth (usually 3 tones+).
 
 **Every spirit beast is MECHANICAL and MAGICAL, and is an ANIMAL.** It is never human-shaped, and no mode of it is human-shaped. It has a plain animal body built from magical machinery: plate, joints, cables, a glowing core in the chest, and eyes of light. Its nature is shown in its name and its movement, not in speech.
 

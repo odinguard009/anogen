@@ -9,7 +9,7 @@ Kind: PLAN | Owns: plan of each reveal and twist: steps, chapters, order; planne
 Hint, doubt, evidence, confirm, in order, with gaps; never early. Unbind never appears without earlier hints.
 
 #### Mother (Aiwa) reveal rungs
-- HINT (already on page): ch 1 grass green out of season; ch 3 Bell tones and faint fourth; the Kindling.
+- HINT (already on page): ch 1 grass green out of season; ch 3 mana orb tones and a faint fourth; the Kindling.
 - HINT (planned, arc 1): ch 27 first reading on page; ch 31 Wall veteran; ch 41 Mawgate tunnel blank; ch 47 Felix; ch 50 dying Harrow.
 - DOUBT: ch 230 the Tutor.
 - EVIDENCE/REVEAL: ch 425 (Arc 9, 50% total): Myrrhen through Clara. (Moved from old ch 175; aligned with series.md 2026-11-29.)
@@ -18,7 +18,7 @@ Hint, doubt, evidence, confirm, in order, with gaps; never early. Unbind never a
 
 #### Dream guardian rungs (Dragon / Sepiroth; owner order 2026-11-30)
 The true identity stays Sepiroth, Dragon of Heaven's Vault (bible/creatures.md, bible/systems.md section 15, twists-2 #22). What is shown on the page is staged:
-- VOICE ONLY (ch 2 to 199): the dream guardian is called 'the Landlord' (Eden's joke, from the rent). It is a deep, bored voice, a warm weight in the dark, a shape too large for the room, the Bell's faint fourth tone (ch 3). Forbidden on the page before ch 200: the words dragon/dragons, Sepiroth, Sovereign; body words for the creature (tail, foreleg, scale, claw, wing, snout, great head).
+- VOICE ONLY (ch 2 to 199): the dream guardian is called 'the Landlord' (Eden's joke, from the rent). It is a deep, bored voice, a warm weight in the dark, a shape too large for the room, the mana orb's faint fourth tone (ch 3). Forbidden on the page before ch 200: the words dragon/dragons, Sepiroth, Sovereign; body words for the creature (tail, foreleg, scale, claw, wing, snout, great head).
 - RUMOUR (ch 200): a character other than Eden says 'dragon' as a rumour or guess. Eden does not confirm.
 - NAME (ch 380): the name Sepiroth is heard on the page, still unexplained.
 - CONFIRM (ch 425): the Dragon is shown to be Sepiroth, a Sovereign (arc-9).
@@ -70,14 +70,14 @@ NOTE (2026-11-30): the earlier proposal at ch 600 is retired. The engagement (la
 
 20. Eden is not the Emperor reborn: the Emperor gave his whole essence to keep him alive and is ending inside him | plants: 2 (Tutor never says "you are me"), 111, 230, 300 | readers and Nihl assume reincarnation | ch 340
 21. The Tutor's only wish is for Eden to live as Eden | plants: 30 (flinch at "regret"), 220, 333 | Nihl claims the Tutor will take the body | ch 400
-22. The Dragon is Sepiroth, a creator Sovereign, guarding Eden by promise to Liora; the Bell's faint fourth tone (ch 3) was its voice | plants: 3, 15 ("I promised someone"), 200, 380 | a great beast bound to the Vault | ch 425
+22. The Dragon is Sepiroth, a creator Sovereign, guarding Eden by promise to Liora; the mana orb's faint fourth tone (ch 3) was its voice | plants: 3, 15 ("I promised someone"), 200, 380 | a great beast bound to the Vault | ch 425
     ON PAGE RULE (2026-11-30): until ch 199 the guardian is only 'the Landlord' (voice, warmth, weight); the word dragon first as a rumour at ch 200; the name Sepiroth at ch 380; Sovereign at ch 425 (input/outline/reveals.md).
 23. Ten Sovereigns exist, sealed in mortal hosts by the Binding of Thrones; Han and Kirana carry gods | plants: 2 (ten squares per board side), 125 (Han: "you carry something old too"), 260, 370 | world-class Tenets | ch 430
 24. Kaurveth, the "monster king", is the tenth Sovereign (Want) | plants: 50 ("hunger rules everything"), 290, 400 | a giant Hushborn | ch 440
 25. Vehra gave the Iron King the Rite through Volkhovar's oracle line | plants: 170 (Rite in Volkhovar script), 300, 360 | the Iron King's scholars found it | ch 455
 26. Rowan hosts Ashkar; Dawnbreak was the god asleep | plants: 6, 110, 400 | a rare Tenet | ch 470
 27. Clara hosts Myrrhen; that is why the Tailor took her | plants: 6 (wilted flowers revive near her), 47, 228, 262 | she was taken at random | ch 480
-28. Mana is Myrrhen's body; the Refusal protects her children | plants: 3 (the Bell hums in a low, soft tone), 180, 350 | mana is a natural force | ch 495
+28. Mana is Myrrhen's body; the Refusal protects her children | plants: 3 (the orb hums in a low, soft tone), 180, 350 | mana is a natural force | ch 495
 29. Ishani, the sleepy Saravant girl from the Assembly, hosts Niveth and has walked Eden's dreams for years | plants: 115, 230, 410 | a harmless odd delegate | ch 505
 30. Nihl's betrayal was a test, as the Emperor once tested the Iron King | plants: 390, 430, 480 | Nihl wants the throne | ch 515
 31. The Luminarch's "Ashkar" oracle was Vehra wearing a god's voice | plants: 310, 455, 500 | the faith is a fraud or Ashkar is cruel | ch 520

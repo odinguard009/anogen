@@ -39,3 +39,10 @@ A change to tools/, engine/, roles/, templates/ or AGENTS.md is logged here; a c
 - Honest limit: a curated rule list, no dictionary. It does not find general typos, wrong words or most di-/ke- prefix errors.
 - Per-novel exceptions: `story/lang-exceptions.json` (template and the first novel). `novel.py settings [slug|--all]` prints every stored setting with its source file; start.py prints the language-rule status. Tests include two-novel isolation.
 - Test filler no longer produces doubled words (real prose has none).
+
+## 2026-12-01 reference-novel intake (owner order)
+- New tools/ingest.py + roles/analyst.md. Up to 3 sources per request (epub, txt, md, docx, doc via LibreOffice, or http(s) link; a link to a table of contents is followed in page order, failures are listed). Extracted text is split into chunks of about 5000 words, measured (words, sentence length, dialogue share, person, candidate names), stored in `story/sources/src-N/` of the chosen novel and COMMITTED (the repo is the only memory; the repo is private; the original binary is not kept, only its hash).
+- "Without missing anything" is implemented as a coverage ledger: the AI session reads every chunk and writes a note with seven fixed headings; `done` refuses empty headings and pasted passages (12 identical words); a note counts only while its stamp matches the chunk hash; `synthesize` is refused below 100% coverage. The script cannot judge note quality.
+- Results are PROPOSALS in story/proposals-audit.md (style, characters, world, plot, pacing, dialogue, themes), never written into canon. Style files stay hash-locked (E7).
+- story/sources/ is excluded from setting_audit (another novel's words must not break this novel's audit); no other tool reads it.
+- Defaults chosen: "max 3" is per request; results arrive as proposals the owner approves; extracted text is committed.

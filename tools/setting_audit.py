@@ -25,7 +25,7 @@ import sys
 
 from common import REPO, ROOT, STORY, OPS, read
 
-SKIP_DIRS = {"tests", ".git", "__pycache__", "archive", "chapters", "out", "rewrite-drafts", "rewrite-cards", "rewrite-accept", "node_modules", ".github"}
+SKIP_DIRS = {"sources", "tests", ".git", "__pycache__", "archive", "chapters", "out", "rewrite-drafts", "rewrite-cards", "rewrite-accept", "node_modules", ".github"}
 SKIP_NAMES = {"world-lock.json", "world-lock.md", "run-log.md", "decisions.md", "blocked.md",
               "usage.jsonl", "scores.csv", "setting-audit.json", "engine.json", "lock.json", "proposals-audit.md",
               "summaries.md", "canon-facts.json", "setting_audit.py", "world_check.py", "canon_check.py",

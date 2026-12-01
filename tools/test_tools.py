@@ -533,6 +533,77 @@ def language_export_tests():
                 check("export: pdf text matches the chapter", "Mara tiba di gerbang" in pt and "Bab 2: Lorong" in pt, pt[:200])
         else:
             print("SKIP export: LibreOffice not installed; pdf, doc, odt not tested")
+        # reference-novel intake (ingest.py): extract, chunk, coverage ledger
+        c, o = go("tools/ingest.py", "add", "novels/idn/out/arc-1.epub", "novels/idn/out/arc-1.docx", "--novel", "idn")
+        check("ingest: an EPUB and a docx built by the factory are read back (every word in a chunk)", c == 0 and o.count("every word is in a chunk") == 2 and "Cerita berlanjut di lorong" in (repo / "novels/idn/story/sources/src-2/text/chunk-001.txt").read_text(encoding="utf-8") and "Cerita berlanjut di lorong" in (repo / "novels/idn/story/sources/src-1/text/chunk-001.txt").read_text(encoding="utf-8"), o)
+        c, o = go("tools/ingest.py", "next", "src-1", "--novel", "idn")
+        check("ingest: the epub text comes back through `next`", "Mara tiba di gerbang" in o and "DATA" in o, o)
+        c, o = go("tools/ingest.py", "add", "novels/idn/out/arc-1.txt", "novels/idn/out/arc-1.md", "novels/idn/out/arc-1.html", "novels/idn/out/arc-1.rtf", "--novel", "idn")
+        check("ingest: more than 3 sources in one request are refused and nothing is added", c != 0 and "at most 3" in o and not (repo / "novels/idn/story/sources/src-3").exists(), o)
+        c, o = go("tools/ingest.py", "add", "novels/idn/out/arc-1.epub", "--novel", "idn")
+        check("ingest: the same file twice is skipped", "already added" in o, o)
+        nov = repo / "novels/idn"
+        note = (nov / "story/sources/src-1/notes/chunk-001.md")
+        c, o = go("tools/ingest.py", "coverage", "src-1", "--novel", "idn")
+        check("ingest: coverage below 100% exits 1", c == 1 and "0/1" in o, o)
+        c, o = go("tools/ingest.py", "done", "src-1", "1", "--novel", "idn")
+        check("ingest: a note with empty headings is refused", c != 0 and "NOT ACCEPTED" in o, o)
+        c, o = go("tools/ingest.py", "synthesize", "src-1", "--novel", "idn")
+        check("ingest: synthesis is refused below 100% coverage", c != 0 and "REFUSED" in o, o)
+        good = "\n".join(f"\n## {h}\n Observed short sentences in paragraph 1 and quiet tone here." for h in ("Style", "Characters", "World", "Plot and structure", "Pacing and hooks", "Dialogue", "Themes and genre"))
+        note.write_text("<!-- t -->\n" + good + "\n", encoding="utf-8")
+        c, o = go("tools/ingest.py", "done", "src-1", "1", "--novel", "idn")
+        check("ingest: a complete note is accepted and stamped", c == 0 and "Coverage 1/1" in o, o)
+        note.write_text(note.read_text(encoding="utf-8") + "\n" + (nov / "story/sources/src-1/text/chunk-001.txt").read_text(encoding="utf-8")[:400], encoding="utf-8")
+        c, o = go("tools/ingest.py", "done", "src-1", "1", "--novel", "idn")
+        check("ingest: a note that pastes source text is refused", c != 0 and "copies a passage" in o, o)
+        note.write_text("<!-- t -->\n" + good + "\n", encoding="utf-8")
+        go("tools/ingest.py", "done", "src-1", "1", "--novel", "idn")
+        c, o = go("tools/ingest.py", "coverage", "src-1", "--novel", "idn")
+        check("ingest: 100% coverage exits 0", c == 0 and "1/1" in o, o)
+        ch = nov / "story/sources/src-1/text/chunk-001.txt"
+        ch.write_text(ch.read_text(encoding="utf-8") + "\nchanged\n", encoding="utf-8")
+        c, o = go("tools/ingest.py", "coverage", "src-1", "--novel", "idn")
+        check("ingest: a changed chunk invalidates its note", c == 1 and "0/1" in o, o)
+        ch.write_text(ch.read_text(encoding="utf-8").replace("\nchanged\n", ""), encoding="utf-8")
+        c, o = go("tools/ingest.py", "synthesize", "src-1", "--novel", "idn")
+        check("ingest: synthesis builds the seven reports at 100%", c == 0 and (nov / "story/sources/src-1/report/style.md").exists(), o)
+        c, o = go("tools/ingest.py", "propose", "src-1", "--novel", "idn")
+        check("ingest: proposals are refused while a report still has TODO-SYNTH", c != 0 and "TODO-SYNTH" in o, o)
+        for f in (nov / "story/sources/src-1/report").glob("*.md"):
+            f.write_text(f.read_text(encoding="utf-8").replace("TODO-SYNTH", "done"), encoding="utf-8")
+        c, o = go("tools/ingest.py", "propose", "src-1", "--novel", "idn")
+        check("ingest: proposals go to proposals-audit.md, not into canon", c == 0 and "reference novel src-1" in (nov / "story/proposals-audit.md").read_text(encoding="utf-8"), o)
+        # isolation + the audit does not read reference text
+        c, o = go("tools/ingest.py", "list", "--novel", "idg")
+        check("ingest: another novel has no sources", "no reference novels" in o, o)
+        (nov / "story/sources/src-1/text/chunk-001.txt").write_text("carriages Europe bandits muskets\n", encoding="utf-8")
+        (nov / "story/world-lock.json").write_text('{"enforce_from": 1, "forbidden_words": ["carriages?", "Europe"]}', encoding="utf-8")
+        c, o = go("tools/setting_audit.py", "--novel", "idn")
+        check("ingest: forbidden words inside reference text do not trip the setting audit", "sources/src-1" not in o, o)
+        # a link: table of contents served locally
+        import http.server, threading
+        wdir = Path(tempfile.mkdtemp(prefix="anogen-web-"))
+        (wdir / "toc.html").write_text("<html><title>Web Novel</title><body>" + "".join(f'<a href="c{i}.html">Chapter {i}</a>' for i in range(1, 7)) + "</body></html>", encoding="utf-8")
+        for i in range(1, 7):
+            (wdir / f"c{i}.html").write_text(f"<html><title>Bab {i}: Judul</title><body><h1>Bab {i}: Judul</h1><p>Isi bab nomor {i} dari novel web, cukup panjang untuk dibaca.</p></body></html>", encoding="utf-8")
+        class H(http.server.SimpleHTTPRequestHandler):
+            def __init__(self, *a, **k):
+                super().__init__(*a, directory=str(wdir), **k)
+            def log_message(self, *a):
+                pass
+        srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), H)
+        threading.Thread(target=srv.serve_forever, daemon=True).start()
+        env_save = dict(env)
+        env.update({"NO_PROXY": "127.0.0.1", "no_proxy": "127.0.0.1"})
+        for k in ("HTTPS_PROXY", "https_proxy", "HTTP_PROXY", "http_proxy"):
+            env.pop(k, None)
+        c, o = go("tools/ingest.py", "add", f"http://127.0.0.1:{srv.server_port}/toc.html", "--novel", "idg")
+        srv.shutdown()
+        env.clear(); env.update(env_save)
+        check("ingest: a link to a table of contents is followed page by page", c == 0 and "6 chapters" in o and "link-toc" not in o, o)
+        check("ingest: link text is stored", "Isi bab nomor 3" in (repo / "novels/idg/story/sources/src-1/text/chunk-001.txt").read_text(encoding="utf-8"))
+        shutil.rmtree(wdir, ignore_errors=True)
         go("tools/novel.py", "new", "deu", "--title", "Geschichte", "--language", "de")
         nouns = "Haus Baum Tisch Fenster Brot Wasser Stein Pferd Wagen Brunnen Mauer Turm Feld Wald Fluss Berg Dorf Kerze Messer Brief".split()
         german = "# Kapitel 1: Das Tor\n\n" + " ".join(f"der alte {n} stand dort." for n in nouns) + "\n"

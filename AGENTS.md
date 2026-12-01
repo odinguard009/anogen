@@ -7,7 +7,7 @@ Owner: Odin (not a coder). Talk to him in his chat language (`engine/owner.json`
 ## START HERE (every session, 2 minutes)
 1. `python3 tools/start.py` (add `--novel <slug>` to work on a novel other than the active one). It prints the novel, git state, HOLD, lock, validation errors, the setting audit and a NEXT line. Do what NEXT says. HOLD or "no batch is running": write nothing until the owner orders it.
 2. Read the novel's `novel.md` (its own locked rules) and `story/world-lock.md` before writing or judging anything.
-3. Writing a chapter: `roles/writer.md`. Planning an arc or a new story: `roles/planner.md`. One role at a time.
+3. Writing a chapter: `roles/writer.md`. Reference novels: `roles/analyst.md`. Planning an arc or a new story: `roles/planner.md`. One role at a time.
 4. Done? `python3 tools/setting_audit.py --stamp` must print 0 errors before you say settings are ready; `python3 tools/test_tools.py` and `python3 tools/policy_check.py` must pass. Report in 3-6 lines.
 
 ## Layout
@@ -27,6 +27,7 @@ outline line -> scene card -> draft in `ops/rewrite-drafts/ch-NNN.md` -> four re
 - Optional tools ("pesanan" of the novel): `story/modules.json` lists the optional factory tools a novel orders (`python3 tools/modules.py list|on|off NAME`; now: `genres`, `romance`). A tool the novel did not order never runs. A new genre or need the factory has no tool for is built first, then ordered.
 - "genre: ..." (genre or sub-genre for the novel; orders the `genres` tool): `genre_advisor.py add NAME [--parent GENRE] --terms "a,b,c"`, then `genre_advisor.py`: it checks story and arc plans (never per chapter) and says which arc lacks which genre.
 - "bahasa cerita: X" / "format output: a,b": `novel.py set story_language X` / `novel.py set output_formats a,b` (new chapters only; old chapters are not rewritten). "bahasa chat: X": `novel.py chat-language X`. Languages: Latin-script only (see `common.LATIN_LANGS`); others are refused until a tool exists.
+- "analisis novel: FILE/LINK" (up to 3 per request; epub, txt, docx, doc or link): `roles/analyst.md`, `tools/ingest.py` (extract, chunk, measure; the session reads every chunk and writes a note; synthesis is refused below 100% coverage; results become proposals in `story/proposals-audit.md`, never straight canon). Files live in `story/sources/` of that novel.
 - "pengaturan novel": `novel.py settings` (one novel) or `novel.py settings --all`: every stored setting with the file it lives in. Each novel keeps its own settings in its own folder (`story/brief.md` Machine settings, `modules.json`, `genres.json`, `lang-exceptions.json`); nothing is shared between novels except the chat language (`engine/owner.json`).
 - "laporan": `status.py`, 3-6 lines.
 - "hidupkan jadwal" / "matikan jadwal": `schedule.py enable|disable`.

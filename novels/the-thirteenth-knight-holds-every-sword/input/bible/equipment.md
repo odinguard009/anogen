@@ -83,6 +83,7 @@ Plain first-use sentences to use on the page:
 #### Relics and loaned shields
 
 - **[Thessa]**: round iron-faced shield, worn strap, lighter than it looks, covers chin to knee, small feather mark under the strap. It comes back to the arm that holds it. Three taps on its ring and the borrower answers with a middle name. One borrower at a time. Loaned to Felix in ch 47.
+- **[Selu]**: a brass lantern-staff, one arm long, a plain iron ring at the top where the light sits; it burns gold at dusk and answers the borrower's middle name with a low hum. Relic from the Vault, lent to Rowan at ch 270 (spotlight 271); first full noon light at 499. Same loan law as [Thessa].
 - **[Name Answer]**: Gorrath's label, thirteen voices from thirteen shadows. No name uses the word "knock"; the movement is a tap.
 
 #### Spirit beasts and their modes (see bible/creatures.md)

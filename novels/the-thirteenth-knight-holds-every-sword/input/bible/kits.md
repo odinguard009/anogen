@@ -10,17 +10,17 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Every knight has, with a name:** full-body armor that applies at once and covers the whole body (Garo-style), at least one weapon, and an ability (Tenet or a named skill). A name is one to three words (capitalization.md section 6). A person who is not a knight by registry is marked "not a knight" with the reason (teacher, secretary, merchant, god).
 - **Gear rule:** every gear item has one user, one visible detail, a corak and a storage (equipment.md).
 - **Spirits:** a spirit contract is held only by the knights listed in the Spirit lines. Nobody else gets a spirit without an owner order.
-- **Unbind:** each MAIN person (the Lance Nine and the circle, the Argentine Duke, the king, the king's secretary, and the masters who fight) has one Unbind between chapter 201 and chapter 350. The table in section "Unbind and the Pillars" is the one home for the list. Nobody else has an Unbind on page.
+- **Unbind:** each MAIN person (the Squad Nine and the circle, the Argentine Duke, the king, the king's secretary, and the masters who fight) has one Unbind between chapter 201 and chapter 350. The table in section "Unbind and the Pillars" is the one home for the list. Nobody else has an Unbind on page.
 - **Pillars:** the Thirteen Pillars are listed in section "Unbind and the Pillars"; the registry cannot read them (systems.md section 11).
 - **Labels:** every named weapon, ability, skill, Unbind and job is written in bold brackets on the page (**[Name]**). Before chapter 380 the Sepiroth Gate is labelled **[Vault Gate]**; from chapter 380 it may be labelled **[Sepiroth Gate]** (reveal-guard sepiroth_name). The Door is labelled **[Vacuss Door]** (systems.md section 15).
 - **Descriptions:** write a technique as look, body, effect and limit, and one aura sign. A one-line tag is not a description.
 - **(proposed)** marks a field the assistant chose to complete a kit; the owner approves or changes it. **(none)** marks a field canon does not give, with the reason.
 
-## The circle and the Year 5 Lances
+## The circle and the Year 5 squads
 
 ### Eden Aster Argentine (public: Eden Wren)
 - **Class and job.** Registered: Knight; Black Lancer, White Swordsman (systems.md section 11). True reading as Thirteenth Vigil: Void Heir.
-- **Armor.** **[Umra]** (Void, Door gear: black plate with a gold seam line and a narrow helm slit; covers the whole body at once; drawn from his own shadow, costs Frost, no Tolls). **[Aster]** (Vault Raiment, lent only through the Gate, costs Tolls; not used in public).
+- **Armor.** **[Umra]** (Void, Door gear: black plate with a gold seam line and a narrow helm slit; covers the whole body at once; drawn from his own shadow, costs Chill, no Tolls). **[Aster]** (Vault Raiment, lent only through the Gate, costs Tolls; not used in public).
 - **Weapons.** **[Exa]**: dark lance that opens into a TALL black shield with the point above the top edge (Void). **[Inead]**: a line of gold light beside his hand that opens into a blade of swarming gold motes (Vault, through the Gate). **[Lintel]**: the tall shield held flat overhead (Eden's shield form, ch 25).
 - **Tenet.** Void Heir: the Door (Void) and the Gate (Vault). Public reading: a rare twin-Tenet of Argentine blood.
 - **Skills.** Shield Catch (catch a blade on the shield ring; limit: needs a shield in hand). Shadow Swing (a door cut in a shadow; limit: needs a shadow). Cold Gust (a cold rush of air; limit: one breath). Shadow Step and Shadow Lock (step through a shadow; limit: only to a shadow he has marked).
@@ -32,7 +32,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 ### Lysette Maren Hollen
 - **Class and job.** Registered: Knight; Inquisitor (systems.md section 11). True reading: same; a hidden line wakes at ch 580.
 - **Armor.** **[Sable Ledger]** (proposed): black Crown Police armor covering the whole body, white-collared plate at the throat, applied at once; the academy coat is the everyday form.
-- **Weapons.** **[Rill]** (left pistol, pale grip, one notch on the left grip). **[Tesk]** (right pistol, pale grip, no notch). Each gun has its own name; the two are fired one after the other, never together. Both are short mana-lock pistols that send one heavy slug that passes aura.
+- **Weapons.** **[Rill]** (left pistol, washed-out grip, one notch on the left grip). **[Tesk]** (right pistol, washed-out grip, no notch). Each gun has its own name; the two are fired one after the other, never together. Both are short mana-lock pistols that send one heavy slug that passes aura.
 - **Tenet.** Witness: a ghost-light replay in the air of what happened in a place a few minutes before (Lysette fights the past as well as the present).
 - **Skills.** Replay (show where hands and feet stood; limit: needs a still room, a minute old at most). Pin (a slug where Witness shows the spot; limit: step back to draw). Ledger (count the enemy's steps; limit: only what she has seen).
 - **Signature.** **[Witness]** held one breath longer than the real face (ch 13 plant).
@@ -55,7 +55,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Class and job.** Registered: Ranger; Marksman, Tracker (systems.md section 11, updated 2026-12-01). The earlier "Silent Assassin" reading is removed: a sniper rifle does not fit an assassin's class. True reading: same.
 - **Armor.** **[Thornwood]** (proposed): dark-green leather suit with a hood, covers the whole body, applied at once; no plate, no sound.
 - **Weapons.** **[Nera]**: mana-lock sniper rifle, dark steel, brass scope ring, one grey feather tied to the bolt handle. Carried inside his panther's shadow. A knife (plain, sheathed, no label). **[Thessa]** (round iron-faced shield, a loan from Eden in ch 47; Thessa is the round shield, not Exa).
-- **Tenet.** Trail: a thin pale line of light showing where boots passed and stone was dragged (fades where tracks are swept).
+- **Tenet.** Trail: a thin washed-out line of light showing where boots passed and stone was dragged (fades where tracks are swept).
 - **Skills.** Back-Trail (follow a spell back to its caster; limit: needs a fresh trace). Snare Line (a line of traps on the ground; limit: needs time to set). Thessa Rush (charge behind the round shield; limit: one charge, then he must stop).
 - **Signature.** **[Thessa Rush]** (ch 47).
 - **Unbind.** **[Unbind: Vant]**, chapter 238. Conviction: he goes where he is needed and says so out loud. Effect: Trail shows every path through a city for one minute; Murk and [Nera] move as one. Visible sign: the panther's eyes light. After-state: hollow 1-3 days. Permanent loss: hearing in the left ear. Plants: 150 (the ear), 220 (Felix says where he is going).
@@ -76,9 +76,9 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 ### Valerius Aurenmark
 - **Class and job.** Registered: Knight; Duelist, Commander (systems.md section 11). Hidden line: Vehra's host from ch 545.
 - **Armor.** **[Court Black]** (proposed): black plate covering the whole body, a silver crown seal on the shoulder, applied at once.
-- **Weapons.** **[Kest]**: greatsword in pale wood with a steel edge; square guard with a small crown seal on the pommel. Rests point-down in the line he draws on the earth.
+- **Weapons.** **[Kest]**: greatsword in washed-out wood with a steel edge; square guard with a small crown seal on the pommel. Rests point-down in the line he draws on the earth.
 - **Tenet.** Verdict: a spoken ruling becomes force ("This line is not crossed." becomes a wall). Limit: every ruling costs breath, and he is rigid when a ruling is wrong.
-- **Skills.** Injunction (a wall of force from a ruling; limit: holds only while he speaks). Sentence of Silence (mutes a Choir for one breath; limit: one breath). Karum Ruling (with the Karum, from ch 247).
+- **Skills.** Injunction (a barrier of force from a ruling; limit: holds only while he speaks). Sentence of Silence (mutes a Choir for one breath; limit: one breath). Karum Ruling (with the Karum, from ch 247).
 - **Signature.** **[Injunction]**.
 - **Unbind.** **[Unbind: Esk]**, chapter 262. Conviction: the law binds even the one who makes it. Effect: his spoken ruling becomes law across a whole field; every enemy who hears it must kneel or be bound by it. Visible sign: the crown seal burns on his shoulder. After-state: hollow 1-3 days. Permanent loss: the right to go unanswered. Plants: 247 (Karum Ruling), 255 (a ruling he could not keep).
 - **Spirit.** **[Gallow]**, black mechanical wolf. Modes: (1) mount, fast on roads; (2) armor layer of black plate over the greatsword arm; (3) sheath-line that holds [Kest]. Aid: the weight of a threat in the room.
@@ -233,8 +233,8 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Class and job.** Registered: General; Warrior (proposed; Wall Army master).
 - **Armor.** **[Wall Red]** (proposed): heavy red-lacquered plate covering the whole body, tower pauldrons.
 - **Weapons.** A tall shield (plain). The Wall Army's force walls (a Tenet of the order).
-- **Tenet.** Force wall (a wall of force along the Wall; limit: stands only while he stands).
-- **Skills.** Force Wall (limit: one line at a time). Order (a command the whole line hears; limit: only his voice).
+- **Tenet.** Force wall (a barrier of force along the Wall; limit: stands only while he stands).
+- **Skills.** Force Barrier (limit: one line at a time). Order (a command the whole line hears; limit: only his voice).
 - **Signature.** None on page.
 - **Unbind.** (none).
 - **Spirit.** (none).
@@ -306,7 +306,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 ## Unbind and the Pillars
 
 ### Unbind table: the main people (owner order 2026-12-01: chapter 201 to 350, each distinct; main person = the thirteen listed here)
-| Person | Form | Chapter | Conviction (short) | Effect for 1-5 minutes | Permanent loss | Plant chapters |
+| Person | Awakening | Chapter | Conviction (short) | Effect for 1-5 minutes | Permanent loss | Plant chapters |
 |---|---|---|---|---|---|---|
 | Duke Aldous Argentine | [Unbind: Durn] | 205 | he laughs at the end and means it | Sevar opens; every knight in a hall is sentenced at once | his laugh loses its sound | 150, 190 |
 | Lysette Maren Hollen | [Unbind: Auda] | 214 | she says what she saw | Witness replays a whole room, the last hour, in full colour | the colour of morning | 200, 205 |
@@ -320,12 +320,12 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 | Ishani of Saravant | [Unbind: Ilm] | 312 | she sleeps and lets others see her dream | everyone in sight sleeps and walks her dream | how she falls asleep | 230, 300 |
 | Seraphine Aurenmark | [Unbind: Vael] | 318 | she laughs at the truth and says it | Mischief swaps all in sight; each false Seraphine speaks a true line | the memory of her first laugh with Felix | 290, 310 |
 | Ysolde Lisle | [Unbind: Cathra] | 322 | a name is read only with consent | the blank card writes a new reading | her own name | 155, 300 |
-| Eden Aster Argentine | [Unbind: Evrin] | 330 | a Veil is answered by name | no soldier limit; the Gate without its five-minute limit | his mother's voice reading him to sleep | 300, 318 |
+| Eden Aster Argentine | [Unbind: Evrin] | 330 | a Veil is answered by name | no soldier limit; the Gate without a time limit | his mother's voice reading him to sleep | 300, 318 |
 
 Rule: every Unbind is hinted at least ten chapters before (plant column) and the visible sign appears in the scene. After-state for all: the Tenet is hollow for one to three days. Two Unbinds never share a chapter.
 
 ### Pillar table: the Thirteen Pillars of Void (owner order 2026-12-01)
-Owner order 2026-12-01: each Pillar is a general-class commander with its own ability, and each commands its own specialist subordinates (the column "Subordinates"; the numbers are the assistant's proposal, confirmed by the owner on 2026-12-01). The Emperor, Melchsee, stands ABOVE the Pillars as their lord (the same position as the Monarch above the commanders in the Solo Leveling reference the owner gave); he is not one of the thirteen. At the start Eden commands three opened Pillars and their subordinates: Vesk 1,200 + Gorrath 3,000 + Mirelle 800 = 5,000. Each Pillar he opens adds its own subordinates. Every Pillar and every subordinate wears black Void armor always.
+Owner order 2026-12-01: each Pillar is a general-class commander with its own ability, and each commands its own specialist subordinates (the column "Subordinates"; the numbers are the assistant's proposal, confirmed by the owner on 2026-12-01). The Emperor, Melsche, stands ABOVE the Pillars as their lord (the same position as the Monarch above the commanders in the Solo Leveling reference the owner gave); he is not one of the thirteen. At the start Eden commands three opened Pillars and their subordinates: Vesk 1,200 + Gorrath 3,000 + Mirelle 800 = 5,000. Each Pillar he opens adds its own subordinates. Every Pillar and every subordinate wears black Void armor always.
 
 | No. | Name | Role | Armor | Weapon | Opened (chapter) | Subordinates (owner confirmed 2026-12-01) |
 |---|---|---|---|---|---|---|
@@ -334,7 +334,7 @@ Owner order 2026-12-01: each Pillar is a general-class commander with its own ab
 | VIII | Mirelle, the Quiet Blade | Duelist, Silent Blade | [Silent Plate] | thin blade (proposed) | start | 800 silent blades |
 | VII | Hald, the Last Archer | Ranger, Archer | [Last Shadow] | the long rifle he calls his bow | 80 | 1,000 marksmen |
 | VI | Sefa, Cartographer of Doors | Pathfinder, Doorwright | [Door Road] | a door-map | 240 | 900 road wardens |
-| V | Lysandre, the Mender | Mender, Frost-healer | [Frost Mend] | none (the healing hand) | 300 | 600 frost menders |
+| V | Lysandre, the Mender | Mender, Chill-healer | [Chill Mend] | none (the healing hand) | 300 | 600 frost menders |
 | IV | Kaedros, the Siegebreaker | Knight, Breaker | [Breaker Black] | hammer (proposed) | 350 | 2,500 breakers |
 | III | Ombrevar, Warden of the Deep Ranks | Commander, General | [Deep Rank] | greatsword (proposed) | 380 | 4,000 deep-rank troops |
 | II | Oriane, the Herald | Commander, Herald | [Herald Black] | banner staff (proposed) | 410 | 1,500 herald companies |
@@ -343,7 +343,7 @@ Owner order 2026-12-01: each Pillar is a general-class commander with its own ab
 | XII | Idrun, the Bell-keeper | Mender, Bell-keeper (proposed) | [Bell Black] | bell-staff (proposed) | unopened (arc 16-17) | 700 bell guards |
 | XIII | Sabbe, the Last Ending | Commander, Last Ending (proposed) | [Last Ending] | long black blade (proposed) | unopened (Throne of Nothing) | 2,000 last-ending troops |
 
-Melchsee, the Emperor of Void, is the lord of the Pillars and is not counted among the thirteen (creatures.md).
+Melsche, the Emperor of Void, is the lord of the Pillars and is not counted among the thirteen (creatures.md).
 
 ### Set piece: the Door and the Gate together (owner order 2026-12-01)
 At the Grey Shepherd fight (arc 6, block 286-290, chapter 290) Eden opens the Vacuss Door and the Sepiroth Gate in one breath. The shadow army wakes in the Vault's light and each soldier takes one Vault weapon from the Gate. This scene is the first use of both powers together on the page. Label rule: before chapter 380 the Gate is **[Vault Gate]**.
@@ -366,7 +366,7 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 - **Armor.** **[Herald Black]** (proposed): black Void armor covering the whole body.
 - **Weapons.** Banner staff (proposed).
 - **Tenet.** Herald's call (proposed).
-- **Skills.** Call to Form (limit: one call per battle).
+- **Skills.** Call to the ranks (limit: one call per battle).
 - **Unbind.** (none). **Spirit.** (none).
 - **First on page.** Arc 6.
 
@@ -388,12 +388,12 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 - **Unbind.** (none). **Spirit.** (none).
 - **First on page.** Siege of the Teeth, arc 5 (ch 250 onward).
 
-### Lysandre, Fifth Pillar (Mender, Frost-healer)
-- **Class and job.** None registered. True reading: Mender, Frost-healer.
-- **Armor.** **[Frost Mend]** (proposed): black Void armor covering the whole body; frost rims the joints.
+### Lysandre, Fifth Pillar (Mender, Chill-healer)
+- **Class and job.** None registered. True reading: Mender, Chill-healer.
+- **Armor.** **[Chill Mend]** (proposed): black Void armor covering the whole body; frost rims the joints.
 - **Weapons.** None (the healer's hand).
-- **Tenet.** Frost healing (heals wounds and Frost; ch 300).
-- **Skills.** Frost Mend (limit: costs Frost to the one healed).
+- **Tenet.** Chill healing (heals wounds and Chill; ch 300).
+- **Skills.** Chill Mend (limit: costs Chill to the one healed).
 - **Unbind.** (none). **Spirit.** (none).
 - **First on page.** Ch 300.
 
@@ -535,11 +535,11 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 - **Unbind.** (none). **Spirit.** (none).
 - **First on page.** Voice only, ch 2 to 199 (the Landlord); name at ch 380.
 
-### The Tutor (Melchsee, last echo of the Emperor of Void)
+### The Tutor (Melsche, last echo of the Emperor of Void)
 - **Class and job.** Power source, not a kit. A Void soul in black armor.
 - **Armor.** Black Void armor, always.
 - **Weapons.** None on record.
-- **Tenet.** The Void (Melchsee's gift; creatures.md).
+- **Tenet.** The Void (Melsche's gift; creatures.md).
 - **Skills.** Dream teaching (power source).
 - **Unbind.** (none). **Spirit.** (none).
 - **First on page.** Ch 2 (the dream teacher's board).

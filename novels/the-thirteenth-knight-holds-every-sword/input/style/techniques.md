@@ -51,8 +51,8 @@ Format: `name | owner | first on page ch N | described: yes/partly/no | limit sh
 
 - Class and job in plain words, then job gauge | ch 2, 4, 6, 11, 31 | yes (one body-feeling sentence each, see index.md point 2) | yes (not a level or number)
 - Spirit beast: Okoru's brass bear mark on the iron forearm | ch 4 | yes (three claw lines, seen only; the bear is mechanical and not called) | n/a
-- **[Rill]** (Lysette's left short black gun, pale grip, one notch on the left grip) | ch 4 | planned | short range; slow to draw; one heavy slug per gun
-- **[Tesk]** (Lysette's right short black gun, pale grip, no notch) | ch 4 | planned | the same limit as [Rill]; the two guns are fired one after the other, never together
+- **[Rill]** (Lysette's left short black gun, washed-out grip, one notch on the left grip) | ch 4 | planned | short range; slow to draw; one heavy slug per gun
+- **[Tesk]** (Lysette's right short black gun, washed-out grip, no notch) | ch 4 | planned | the same limit as [Rill]; the two guns are fired one after the other, never together
 - **[Oris]** (Rowan's short steel sword, gold band near the grip, warm before his light) | ch 6 | planned | the band makes him easy to see
 - **[Mora]** (Clara's green staff, brass cap worn on one side) | ch 6 | planned | must touch ground
 - Spirit beast: Felix's mechanical panther [Murk] shows the exit in the maze | ch 11 | planned (called alone, one plain line about keeping a promise) | a lie or a hurt breaks the bond
@@ -64,7 +64,7 @@ Format: `name | owner | first on page ch N | described: yes/partly/no | limit sh
 - **[Nyn]** (Ysolde's indigo cards, one blank both sides) and **[Iri]** (Hildegard's three grey orbs) | ch 40 | planned | one reading a day / hum stops when sight goes
 - Grey-eye tell on a Veil in clean light | ch 3, 13, 36, 45 | planned | one breath only; sun and fire do not work
 - Black soldiers used to pin/disarm (not kill) | ch 3, 22, 23, 45-46, 50 | planned | mana each minute; light closes the exit
-- Form Seed / Warrant beats | ch 28, 35, 39, 46, 49, 50 | planned | no Full Form before its canon chapter; see bible/systems.md section 14
+- Awakening Omen / Flicker beats | ch 28, 35, 39, 46, 49, 50 | planned | no Full Awakening before its canon chapter; see bible/systems.md section 14
 - Hierarch Tharn silhouette / nest hint | ch 34, 45, 50 | planned | never fought face to face in arc 1 |
 
 
@@ -82,7 +82,7 @@ Unbind: main people only, chapters 205-343, one each (bible/kits.md, section "Un
 - Clara's effect on flowers (lilies lift and open near her, brown edges go green; she does not notice) | Clara | ch 6 | yes | no (range: only plants near her)
 
 
-- Felix's Trail | Felix | ch 11 | yes (thin pale line of light in the air showing where boots passed and stone was dragged; fades where tracks are swept) | yes (needs the ground and fresh marks; stops on clean stone)
+- Felix's Trail | Felix | ch 11 | yes (thin washed-out line of light in the air showing where boots passed and stone was dragged; fades where tracks are swept) | yes (needs the ground and fresh marks; stops on clean stone)
 - Lysette's Witness | Lysette | ch 11 | yes (ghost-light replay in the air behind her of what happened minutes ago, faint as moonlight on water; shows where hands were and how far a wall travelled) | yes (needs a still place and a quiet moment; she cannot move while it runs)
 
 
@@ -101,11 +101,11 @@ Note: Witness first use moved from planned ch 13 to ch 11 because the outline's 
 - Umra | ch 3 | described: yes (black plate, faint gold seams, white helm thread; armor applies in one beat) | limit shown: yes (cold; needs care)
 - Exa | ch 3 | described: yes (tall flat shield, raised ring) | limit shown: partly
 - Inead | ch 3 | described: yes (gold light, one note, shows grey body) | limit shown: partly (ache behind the eyes)
-- Rill | ch 4 | described: yes (two short black guns, pale grips, notch on left grip) | limit shown: yes (must step back to draw)
+- Rill | ch 4 | described: yes (two short black guns, washed-out grips, notch on left grip) | limit shown: yes (must step back to draw)
 - Shield Catch | ch 5 | described: yes (the ring catches a blade) | limit shown: yes (only the ring is seen)
 - Sile | not used yet (outline ch 8 line marked)
 - Witness | ch 13 | described: yes (brass lens, three wheels, ghost-light replay) | limit shown: partly (replay only from time of death)
-- Injunction | ch 16 | described: yes (a drawn line becomes a pale wall; each ruling costs a breath) | limit shown: yes
+- Injunction | ch 16 | described: yes (a drawn line becomes a washed-out wall; each ruling costs a breath) | limit shown: yes
 - Shadow Swing | ch 16 | described: yes (Eden's own pivot step) | limit shown: partly
 - Tamu | ch 9 | described: partly (silver sword by the king's chair, worn hilt) | limit shown: no (not drawn)
 - Marksman (Felix's job, rifle [Nera]) | ch 6 and ch 8 | described: yes (scope, bolt feather, one shot per breath) | limit shown: no
@@ -148,7 +148,7 @@ Note: Witness first use moved from planned ch 13 to ch 11 because the outline's 
 1. 56-60 Kell's sealed-bid auction for a blackmail ledger; Eden bids through a cutout and loses on purpose to learn who wins.
 2. 72 Two raids collide: Thirteenth Vigil and Crown Police hit the same warehouse; Lysette's mother leads one.
 3. 77 Canary trap: false Thirteenth Vigil schedules leaked to four suspects.
-4. 82 Order Council war-budget vote: seven of twelve masters by the noon bell; Halberg buys two, Ostwald's sudden proxy flips one.
+4. 82 Council of Masters war-budget vote: seven of twelve masters by the noon bell; Halberg buys two, Ostwald's sudden proxy flips one.
 5. 96-100 Parade trucks: a line of twelve trucks, one bomb; the clock is the parade route.
 6. 105 A delegate's murder framed on the Thirteenth Vigil; 48 hours before the Assembly session.
 7. 112 Seat-lapse clause: a nation absent three sessions loses its seat; Volkhovar delays Mansakar's ship.

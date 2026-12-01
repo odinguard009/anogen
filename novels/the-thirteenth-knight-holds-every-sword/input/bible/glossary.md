@@ -153,7 +153,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Eden
 - Eden Aster Argentine
 - Eden Wren
-- Edge
+- Keen
 - Edric
 - Eleven Crowns
 - Elysmar
@@ -194,7 +194,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Founders' Day
 - Founding Lantern Night
 - Friday
-- Frost
+- Chill
 - Frost Hand
 - Frostplate
 - Frostreach
@@ -310,7 +310,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Keep
 - Keepforging
 - Keeping
-- Keeps
+- Keepsakes
 - Kell
 - Kennel
 - Kept
@@ -336,9 +336,9 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Seam Cut
 - Lance
 - Lance Fourteen
-- Lance Nine
-- Lance One
-- Lances
+- Squad Nine
+- Squad One
+- squads
 - Landlord
 - Lantern Ball
 - Lantern Night
@@ -395,7 +395,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Mavra
 - Mawgate
 - Mawgates
-- Melchsee
+- Melsche
 - Melsche
 - Vacuss Door
 - Mender
@@ -447,7 +447,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Ombrevar
 - One
 - Open House
-- Order Council
+- Council of Masters
 - Orduhan
 - Orduhan Khaganate
 - Oriane
@@ -490,7 +490,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Ravager class
 - Ravagers
 - Recall Step
-- Refusal
+- Rejection
 - Regency Writ
 - Regent
 - Remember
@@ -814,7 +814,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 - [Tavu] = Okoru's threads bind a limb.
 - [Osk] = Felix's silent arrow down a path he hears.
 - [Citation] = Lysette fires one short heavy slug at the exact spot a replay showed was hurt.
-- [Rill] = Lysette's two short black guns; pale grips, one notch on the left; short range. Two guns, not batons.
+- [Rill] = Lysette's two short black guns; washed-out grips, one notch on the left; short range. Two guns, not batons.
 - [Ithe] = Rowan's gold burst from the spear tip.
 - [Wyl] = Clara's green line Husks cannot cross.
 - [Mott] = Vesk wearing another man's shadow.
@@ -834,15 +834,15 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 - Ball = the school dance (Lantern Ball).
 - Rotation = the winter posting on the Southern Wall.
 - Form 13-B = a form for reporting a Veil or a strange thing.
-- Frost = the cold that comes after wearing Umra.
-- Keeps = the memories stored in Liora's armor.
+- Chill = the cold that comes after wearing Umra.
+- Keepsakes = the memories stored in Liora's armor.
 - Unbind = a person's power waking fully; never spoken of before its chapter.
 
 #### Plain-word glossary (owner order 2026-11-28)
 
 | Word | Plain meaning / use |
 |---|---|
-| group | a team of students, not a weapon; say "Lance Nine, a group of five students" once, then "the group" |
+| group | a team of students, not a weapon; say "Squad Nine, a group of five students" once, then "the group" |
 | a black opening | Eden's "Door": a black gap in a shadow; he taps the dark edge twice to make it |
 | tap | the movement that triggers a power; "knock" is only for a real door |
 | grey dust | what is left when a Veil, Husk or grafted Ember dies |
@@ -852,14 +852,14 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 | black plates | Umra, Eden's black armor |
 | gold sword | Inead, the sword of gold light |
 | black lance | Exa, called up out of Eden's shadow; one tap on its ring opens it into a tall black shield (never a case) |
-| pale wall | Valerius's line made real by his spoken sentence; one short breath each |
+| washed-out wall | Valerius's line made real by his spoken sentence; one short breath each |
 | tall shield | [Exa] opened out; flat, point above the top edge; NOT the round shield [Thessa] |
 | gauge | the build-and-spend feeling of a job on top of mana; not a level or a number | 
 | class | the kind of fighter the school writes down; one per person |
 | job | the work a person does now; one to three; names their learned skills |
-| Form | the plain word for the Unbind state; each person has one named Form |
-| Seed | a small sign of a Form before the person understands it |
-| Warrant | one heartbeat where a Tenet's limit slips; no name spoken, no full bells |
+| Awakening | the plain word for the Unbind state; each person has one named Awakening |
+| Omen | a small sign of an Awakening before the person understands it |
+| Flicker | one heartbeat where a Tenet's limit slips; no name spoken, no full bells |
 | grey eye | a Veil's eyes go grey for one breath in clean light; ordinary sun and fire do not |
 | clean light | a mana-lamp at full white, a Bell ward's white light, or Inead's gold light |
 | Hierarch | a general-class Hushborn with a human-level mind and one theme; seven known |
@@ -887,14 +887,14 @@ Owner order, 28 Nov 2026. These are reference tables (plain-word map, first-use 
 
 #### 1. Why this file exists
 
-A scan of chapters 1–50 found the same thing called by two names, and special words used before they are explained. The most serious case: **Lance Nine** was read as a numbered spear instead of a group of five students.
+A scan of chapters 1–50 found the same thing called by two names, and special words used before they are explained. The most serious case: **Squad Nine** was read as a numbered spear instead of a group of five students.
 
 #### 2. Canonical names — use only these
 
 | Thing | Canonical word | Meaning, said plainly at first use | Do not use |
 |---|---|---|---|
-| Student unit | **group** (official name: Lance Nine) | first use only: "Lance Nine, a group of five students"; after that "the group" | numbered spear, "lance" in narration |
-| Other unit | **group** (official name: Lance One) | "the other group" after first use | numbered spear |
+| Student unit | **group** (official name: Squad Nine) | first use only: "Squad Nine, a group of five students"; after that "the group" | numbered spear, "lance" in narration |
+| Other unit | **group** (official name: Squad One) | "the other group" after first use | numbered spear |
 | Job name | **[Black Lancer]** | "a knight with a dark lance" — this is a job, not a group | using it to mean a team |
 | Black knights | **Thirteenth Vigil** | "knights in black armor, nobody knows their names" | "Black Thirteen" except as a rumor, and then explain it |
 | Grey foot soldier | **Husk** | "a dead body moved by grey magic" | Hushborn, Veil |
@@ -917,7 +917,7 @@ A scan of chapters 1–50 found the same thing called by two names, and special 
 - **Clara Belmont** — healer with a staff; the green line is **[Wyl]**.
 - **Felix Ashgrove** — quiet, asks "Eaten today?"; middle name **Perrin**, given in ch 12.
 - **Seraphine Aurenmark** — princess, rank six, swaps places with **[Switcheroo]**.
-- **Valerius Aurenmark** — senior duellist, Lance One.
+- **Valerius Aurenmark** — senior duellist, Squad One.
 - **Halvard Strent** — always give the full name at first use in a chapter; afterwards "Strent".
 - **Ysolde Lisle**, **Tesfane Okoru**, **Gorrath**, **Vesk**, **Mirelle**.
 - Household: **Duke Aldous Argentine**, **Bertram Quell** (butler), **Greta Vos** (cook).
@@ -954,15 +954,15 @@ Rule: write one plain sentence of what the reader can see at first use. After th
 | **[Door]** (Eden) | "He tapped the dark edge twice and a black opening appeared in the shadow." | "a black opening" | needs a sharp edge of light and dark |
 | **[Shield Catch] / [Shadow Swing] / [Cold Gust]** | Show the hand movement and where the point goes; then name it once. | "the ring caught the blade", "he turned on his front foot", "the point went through the gap" | numb arm / numb foot / one exact opening |
 | **[Void Heir]** | "Under his name on the register stood a third line he had never seen." | "the third line" | never said aloud |
-| **[Rill]** (Lysette) | "Two short black guns lay in a flat case at her belt. Each had a pale grip, and the left grip had one notch. She took one in each hand and held them low." | "her two guns", "one gun" | short range; slow to draw; one slug per gun |
+| **[Rill]** (Lysette) | "Two short black guns lay in a flat case at her belt. Each had a washed-out grip, and the left grip had one notch. She took one in each hand and held them low." | "her two guns", "one gun" | short range; slow to draw; one slug per gun |
 | Lysette's **[Citation]** | "A ghost-light replay held over the snow showed where the Veil was hurt. She put one short heavy slug on that exact spot." | "the replay", "one shot" | needs a still place; headache; short range |
-| Valerius's **Verdict / [Injunction]** | "He drew a line on the stone and said one sentence. A pale wall stood where the line had been." | "the line", "the pale wall" | one short breath per wall |
+| Valerius's **Verdict / [Injunction]** | "He drew a line on the stone and said one sentence. A washed-out wall stood where the line had been." | "the line", "the washed-out wall" | one short breath per wall |
 | Valerius's **aura** | "The snow flattened near his raised arm and the men beside him stepped back." | "his raised arm" | no numbers; show the effect |
 
 | **class / job / gauge** | "The school wrote him down as a knight. Today he worked as a Black Lancer. His chest tightened as the move filled, then went loose when he spent it." | "his class", "his job", "the tight feeling" | not a level or a number; one reading or one gauge line per chapter |
 | **grey eye** (Veil) | "The lamp was turned to full white. For one breath the woman's eyes were flat grey, then they looked normal again." | "the grey eyes" | only in clean light; sun and fire do not do it |
 | **spirit beast** | "The mechanical panther came up out of the shadow, its plates cold and quiet. He gave it a place he remembered; it gave him a path he could hear." | "the panther", "his spirit beast" | called only when needed; a lie or a hurt to an innocent makes it go quiet |
-| **Form / [Unbind]** | "A bell rang once, far away. For one breath the rule around him changed." | "his Form" | the Full Form needs the middle name spoken aloud; Warrant does not |
+| **Awakening / [Unbind]** | "A bell rang once, far away. For one breath the rule around him changed." | "his Awakening" | the Full Awakening needs the middle name spoken aloud; Flicker does not |
 | **black soldiers** (Eden) | "Three dark figures stood up out of the shadow. A white thread showed where a face should be. They made no sound." | "the dark figures", "the black soldiers" | mana each minute; never kill humans; strong light closes the exit |
 
 Never describe a power only by mood words such as "cold", "shadow", "thick air", "frosted over". Show the object, the movement, and the result. The 2026-11-29 additions (Exa's tall shield, job gauge, grey-eye tell, Form ladder, legion command, enemy layers, capitalization) are indexed in `index.md`; gear in `bible/equipment.md`; enemies in `bible/creatures.md`; letters and grammar in `input/style/capitalization.md`.

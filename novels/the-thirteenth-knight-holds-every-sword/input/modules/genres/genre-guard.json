@@ -72,7 +72,7 @@
     "Wall",
     "Tutor",
     "Sepiroth",
-    "Melchsee"
+    "Melsche"
    ],
    "per_chapter_min": 1,
    "window_min": 5
@@ -97,7 +97,7 @@
     "vein",
     "bone",
     "wet",
-    "pale",
+    "washed-out",
     "cold"
    ],
    "horror_dialogue_ok": false,

@@ -4,7 +4,7 @@
 
 Central question: is Eden a saviour or the cause?
 Enemy: the Assembly tribunal (Halberg as witness), the Aurelis Inquisition, the Volkhovar embargo and its propaganda.
-RESOLUTION (ch 350): the tribunal is won by evidence, not force; Inead returns; the king refuses to hand Eden over; Melchsee's gift and name are known. Cost: Verandel is isolated and Eden's name is feared.
+RESOLUTION (ch 350): the tribunal is won by evidence, not force; Inead returns; the king refuses to hand Eden over; Melsche's gift and name are known. Cost: Verandel is isolated and Eden's name is feared.
 HOOK (into arc 8): Hush raft-fleets launch from Ruhnmara; in Eden's shadow a voice he has never heard calls him a usurper (Nihl) (htype: threat).
 
 Fixed anchors: 310 Eden asks Theodora to investigate | 312 cathedral assassins | 322 embargo convoy | 330 Valerius stands against his father's kill-order; Inead returns when Eden confesses the broken rule in open court | 336 Eden answers a threat with silence | 340 the Emperor gave himself, Eden is not the Emperor; no armor in court | 345 the king refuses to hand him over and draws Tamu; Eden bows to him | 350 Kaedros' first siege.
@@ -18,7 +18,7 @@ Block 326-330 | Beat: Valerius refuses his father's kill-order (330); Eden confe
 Block 331-335 | Beat: Halberg's witnesses speak; Vael to Seraphine. Payoff: each claim is answered with one plain fact.
 Block 336-340 | Beat: Eden's silence answers a threat (336); the Emperor-gave-himself truth (340). Payoff: the court hears that Eden is not the Emperor.
 Block 341-345 | Beat: the tribunal leans to "surrender him"; the king refuses and risks war (345). Payoff: Eden bows to the king for the first time.
-Block 346-350 | Beat: Theodora's findings and Lysette's Witness of the Iron King's ritual chamber carry the vote; Kaedros' first siege (350, flex). Payoff: Melchsee's gift is named.
+Block 346-350 | Beat: Theodora's findings and Lysette's Witness of the Iron King's ritual chamber carry the vote; Kaedros' first siege (350, flex). Payoff: Melsche's gift is named.
 
 Battle mix (aim): flex 312, 350; puzzle 322; strained 340-350 (no force allowed: the fight is evidence).
 Aura: 336; 345.

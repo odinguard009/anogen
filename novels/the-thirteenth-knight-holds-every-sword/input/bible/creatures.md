@@ -123,12 +123,12 @@ Reveal: the beasts are fragments of a spirit that is the planet's mind. Public a
 #### The Tenfold Covenant
 Before worlds, ten Sovereigns stood in the Tenfold Covenant: a tree of ten domains, each a root of reality. Together they made worlds. The Dragon Sepiroth kept the covenant's records and its treasury, which is why the Vault (and Eden's Gate) bear its name.
 
-Names: the Emperor's true name is Melchsee. Mortals who heard it through the Iron King's rite wrote it down as "Melsche", which is why Eden's shadow power is called Vacuss Door (Melchsee's Door, in the human mouth). The Tutor winces at the misspelling (comic beat; reveal of the true name ch 340). Mortals remember none of this; the Lumen faith remembers one god (Ashkar).
+Names: the Emperor's true name is Melsche. Mortals who heard it through the Iron King's rite wrote it down as "Melsche", which is why Eden's shadow power is called Vacuss Door (Melsche's Door, in the human mouth). The Tutor winces at the misspelling (comic beat; reveal of the true name ch 340). Mortals remember none of this; the Lumen faith remembers one god (Ashkar).
 
 #### The Ten (domain; what they made; where body and will are now)
-1. **Melchsee, the Emperor of Void** (a soul of the Void; always in black armor; one of the Thirteen's circle, bible/creatures.md). Ending. Made the Void, the boundary that lets things finish. Body: the Void and the Throne of Nothing. Will: never bound; gave itself to unborn Eden (PR 93).
+1. **Melsche, the Emperor of Void** (a soul of the Void; always in black armor; one of the Thirteen's circle, bible/creatures.md). Ending. Made the Void, the boundary that lets things finish. Body: the Void and the Throne of Nothing. Will: never bound; gave itself to unborn Eden (PR 93).
 2. **Sepiroth, the Dragon of Heaven's Vault.** Keeping. Made memory, Heaven Gate and the Vault; Valkyries are its knights. Will: bound to the Vault's gate, which passes down the Valkyrie gatekeepers; Liora held it, then Eden (at her death).
-3. **Myrrhen, the Wellmother.** Flow. Made life-current. Dissolved her body into Elysmar as mana so mortals could make (Tenets). The Refusal is her body's instinct. Will: bound in a mortal line (now Clara Belmont).
+3. **Myrrhen, the Wellmother.** Flow. Made life-current. Dissolved her body into Elysmar as mana so mortals could make (Tenets). The Rejection is her body's instinct. Will: bound in a mortal line (now Clara Belmont).
 4. **Kaelthos, the Forgefather.** Form. Made matter and bodies. Body: Halveren's Crownspine. Will: Han Shuzhen of Qianlu.
 5. **Vehra, the Weaver.** Order. Made law, time, fate-threads. Designed the Binding. Fears mortals who can rewrite laws (the Sovereign Tier). Will: Empress Dragomira of Volkhovar; jumps to Valerius (ch 545).
 6. **Ashkar, the First Flame.** Light. Made sun and sight. Will: Rowan Tallis (Lirenne line). The Luminarch's "Ashkar" oracle is Vehra in disguise.
@@ -138,15 +138,15 @@ Names: the Emperor's true name is Melchsee. Mortals who heard it through the Iro
 10. **Kaurveth, the Starving King.** Want. Made desire; his want became hunger and he devoured worlds (the Devouring). Body: imprisoned beneath the Void as the Hush, driven by Hierarchs. Will: bound in a mortal line, now Ambrose Kell. Body and will reunited on the empty throne = every world eaten.
 
 #### The Binding of Thrones (about 3,000 years before the Breach)
-After the Devouring and the long war, Vehra wove a treaty: every god's will is sealed into a mortal soul on Elysmar (the world Myrrhen had made of herself) and passes on the host's death to a resonant mortal. Gods may act only through mortal hands and consent. A god inside a person is a **Throne**; the host is a **Throne-bearer**. Exceptions: Melchsee stayed free as the lid over the Hush; Sepiroth was bound to a gate, not a person. Vehra meant the Binding as a leash. She did not foresee mortals mastering their gods.
+After the Devouring and the long war, Vehra wove a treaty: every god's will is sealed into a mortal soul on Elysmar (the world Myrrhen had made of herself) and passes on the host's death to a resonant mortal. Gods may act only through mortal hands and consent. A god inside a person is a **Throne**; the host is a **Throne-bearer**. Exceptions: Melsche stayed free as the lid over the Hush; Sepiroth was bound to a gate, not a person. Vehra meant the Binding as a leash. She did not foresee mortals mastering their gods.
 
-#### Why Melchsee and Sepiroth are enemies, and why they share Eden
-After the Devouring, Melchsee wanted the eaten worlds' remnants ended (mercy); Sepiroth wanted them kept (memory). War across worlds. They coexist in Eden because they occupy different rooms of him: Melchsee's essence is the outer wall that wraps his soul against the Refusal; Sepiroth lives behind the Gate, a door inside. Eden's own soul is the hall between them. They can only reach each other through him (the source of their bickering, and of the dream geography: the Tutor's board at the edge of nothing, the Dragon at the Vault gate).
+#### Why Melsche and Sepiroth are enemies, and why they share Eden
+After the Devouring, Melsche wanted the eaten worlds' remnants ended (mercy); Sepiroth wanted them kept (memory). War across worlds. They coexist in Eden because they occupy different rooms of him: Melsche's essence is the outer wall that wraps his soul against the Rejection; Sepiroth lives behind the Gate, a door inside. Eden's own soul is the hall between them. They can only reach each other through him (the source of their bickering, and of the dream geography: the Tutor's board at the edge of nothing, the Dragon at the Vault gate).
 
 #### Why the Breach
-Melchsee's weariness thinned the throne (BR 550, the Breach); Kaurveth's body pushed up at the pole, where Heaven Gate's nearness thins the sky. Vehra, through Volkhovar's oracle line, gave the Iron King the Rite (PR 93) to drag Melchsee off his throne: with Ending gone and Keeping hidden, she could reweave the world without mortal will.
+Melsche's weariness thinned the throne (BR 550, the Breach); Kaurveth's body pushed up at the pole, where Heaven Gate's nearness thins the sky. Vehra, through Volkhovar's oracle line, gave the Iron King the Rite (PR 93) to drag Melsche off his throne: with Ending gone and Keeping hidden, she could reweave the world without mortal will.
 
-#### Why the Refusal rejects Valkyries and Void-born
+#### Why the Rejection rejects Valkyries and Void-born
 Mana is Myrrhen's body; it accepts only what she birthed. Valkyries and Void-born are foreign. Eden lives because Void wraps him (absence cannot be refused). At the end Myrrhen accepts him (ch 795).
 
 #### Vault floors
@@ -165,7 +165,7 @@ Ten floors, one per Sovereign's seal: 1-3 by ch 200, 4-6 at Heaven Gate (420-445
 - Known Thrones deter war: nations fear them the way they fear a moving fortress.
 
 #### The hosts
-1. **Eden Aster Argentine** (Verandel, 18). Melchsee (by gift, unique) + Sepiroth (Gate, passed from his mother Liora, its previous host, at her death). Vacuss Door and Sepiroth Gate. Toll: the Frost; core drain. Known: see secrets.md. The only person ever to hold two.
+1. **Eden Aster Argentine** (Verandel, 18). Melsche (by gift, unique) + Sepiroth (Gate, passed from his mother Liora, its previous host, at her death). Vacuss Door and Sepiroth Gate. Toll: the Chill; core drain. Known: see secrets.md. The only person ever to hold two.
 2. **Empress Dragomira** (Volkhovar, 44). Vehra. Power: Loom of Days (sees fate-threads across a city and tugs them: an ambush arrives late, a bridge cracks at the right second). Toll: she ages a season per great pull; looks sixty. Known to her inner court as her "Tenet"; the world calls her the Fate-Empress. Volkhovar's No. 1 rank rests on her and the Ice Legions. Antagonist. Vehra discards her at ch 540 (she dies refusing Vehra's last order: her one free act) and jumps to Valerius (545), whose Verdict resonates with Order.
 3. **Han Shuzhen** (Qianlu, 52), the Jade General. Kaelthos. Power: Living Mountain (raises walls, roads and fortresses from stone in an hour; reshapes a battlefield). Toll: his body turns to stone (left arm already jade-grey). Known worldwide; Qianlu's deterrent. Rival who can genuinely strain Eden (duel ch 125: Eden must open real doors and still only draws). Ally from arc 6, friend by arc 13. Kaelthos speaks through him ch 575.
 4. **Admiral Kirana** (Jayavara, 31). Thalos. Power: Tidecall (currents, storms and the deep's refusal over a sea region). Toll: a day away from salt water and she sickens. Known; Jayavara's front holds because of her. Volkhovar and the Isthmus Company each try to buy or capture her (arc 8). Big-sister ally to Eden and Lysette.
@@ -189,7 +189,7 @@ Arc 9 Heaven Gate: The Vault and arc 10 Heaven Gate: The Trial (Sepiroth's court
 
 #### Size classes (Assembly field terms)
 1. **Veil class** (human size): Veils, Stalkers. Fought by: detection (Inead, middle-name oaths), Thirteenth Vigil, Crown Police.
-2. **Husk class** (dog to horse): Husks, small Choirs. Fought by: shield lines, crossbows, Ward-plate squads of five (Lances), fire.
+2. **Husk class** (dog to horse): Husks, small Choirs. Fought by: shield lines, crossbows, Ward-plate squads of five (squads), fire.
 3. **Ravager class** (elephant to house): armoured brutes that smash walls; large Choirs. Fought by: Wall Army force walls, Engineer Corps ballistae ("veinspears"), Air Cavalry lance charges at the joints.
 4. **Wallbreaker class** (castle size, 30-60 m): siege beasts and living Mawgates. Fought by: mines and counter-tunnels (Engineer Corps), Mage Corps siege spells, concentrated veinspear batteries, orders working together.
 5. **Colossus class** (100-200 m): walking or swimming kaiju-scale bodies that change a battle by existing; they carry Husk swarms on their bodies and silence for kilometres. Fought by: coalitions, terrain (straits, mountains, deep water), god-hosts, Eden.
@@ -231,22 +231,22 @@ Colossus skirmishes also at 223 (a Wallbreaker at the Teeth), 296 (Ashen Highlan
 ### The Void Knights (canon, owner order 2026-11-29)
 
 #### What they are
-- The **Thirteen Knights** are the black knights of the Emperor of Void, Melchsee. They stood with him in the last war across the worlds, before the Void sealed.
-- They are **NOT living people**. Each is a SOUL. A soul was either trapped in Melchsee's power when the Void closed, or it CHOSE to stay inside the Void and its Door (the Vacuss Door, bible/systems.md section 15) rather than pass on. Nothing that lives can be made a Void Knight; only a soul can stay.
-- **Melchsee, the Emperor of Void, is their lord and is NOT one of the Thirteen Pillars** (owner order 2026-12-01; the earlier wording counted him among them). He wears the same black armor as the Pillars. He is the soul that gave itself to unborn Eden (PR 93).
+- The **Thirteen Knights** are the black knights of the Emperor of Void, Melsche. They stood with him in the last war across the worlds, before the Void sealed.
+- They are **NOT living people**. Each is a SOUL. A soul was either trapped in Melsche's power when the Void closed, or it CHOSE to stay inside the Void and its Door (the Vacuss Door, bible/systems.md section 15) rather than pass on. Nothing that lives can be made a Void Knight; only a soul can stay.
+- **Melsche, the Emperor of Void, is their lord and is NOT one of the Thirteen Pillars** (owner order 2026-12-01; the earlier wording counted him among them). He wears the same black armor as the Pillars. He is the soul that gave itself to unborn Eden (PR 93).
 
 #### The armor
-- **Every Void Knight wears black armor at all times.** This includes the Thirteen, Melchsee himself, the Tutor (Melchsee's echo), the Ten Pillars, and every soldier of the Sleeping Legions. No Void Knight is ever shown without armor: not in battle, not at rest, not in sleep, not in Eden's dream.
+- **Every Void Knight wears black armor at all times.** This includes the Thirteen, Melsche himself, the Tutor (Melsche's echo), the Ten Pillars, and every soldier of the Sleeping Legions. No Void Knight is ever shown without armor: not in battle, not at rest, not in sleep, not in Eden's dream.
 - The armor is the **form the soul keeps**: black plate, no face, and a white thread where a face should be. The black is total ("black as a closed eye"); the armor shows no faces, no hair, no skin.
 - **The armor never comes off.** It is how a soul stays in the Void. Armor-up is not needed for them: they are always armored (see bible/equipment.md, black armor rule).
 - **If a Void Knight's armor is broken completely, the soul goes back into the Void for good.** This is not a death of a living person: no bells ring, no grief is owed, and the soul cannot be called again.
-- In **Eden's dream**, Melchsee appears in black armor and the Tutor too. The dream is the Void's shore, so the armor is part of what the dream shows.
+- In **Eden's dream**, Melsche appears in black armor and the Tutor too. The dream is the Void's shore, so the armor is part of what the dream shows.
 
 #### Why they stay (plot pointers for the writer, not a single fixed backstory)
 - Some were trapped: the Void closed around them while they fought, and their souls had nowhere else to go.
 - Some chose: they judged that the Ending must be kept by someone, and they stayed to keep it.
 - The Emperor gave himself to Eden (PR 93). The knights who stayed follow that choice.
-- Reveal order (input/outline/reveals.md): the reader learns first that the knights are armored souls (Tutor, arc 1-2), then that Melchsee wears the same armor (arc 9-10), then why they stay (arc 16, the Void Road).
+- Reveal order (input/outline/reveals.md): the reader learns first that the knights are armored souls (Tutor, arc 1-2), then that Melsche wears the same armor (arc 9-10), then why they stay (arc 16, the Void Road).
 
 #### The Black Thirteen (public legend)
 The public knows the Black Thirteen only as a half-believed legend: thirteen black knights from the old war who come out of the dark when the Wall is in danger. Nobody can name them. The legend is the first thing a child hears about the Void Knights. Sightings in the lower city are blamed on the Thirteenth Vigil (Eden's secret group).
@@ -255,7 +255,7 @@ The public knows the Black Thirteen only as a half-believed legend: thirteen bla
 - **The Thirteen Pillars** (owner order 2026-12-01): the strongest and most loyal of the Emperor's subordinates. The full table (number, name, armor, weapon, ability, opening chapter, soldiers added) is in bible/kits.md, section Pillars. They live in Eden's Door and never remove their armor.
 - **Opened at the start:** Vesk (X), Gorrath (IX), Mirelle (VIII). Later openings: Hald (VII) ch 80, Sefa (VI) ch 240, Lysandre (V) ch 300, Kaedros (IV) ch 350, Ombrevar (III) ch 380, Oriane (II) ch 410, Nihl (I) ch 390 as a rival who becomes a test (reveal ch 515).
 - **Three are not yet opened:** XI, XII and XIII (names in kits.md). They stay in the Void until the Throne of Nothing (arc 16-17).
-- **The Tutor is not one of the Thirteen.** He is Melchsee's echo: a soul of the Emperor's own circle, who teaches Eden in the dream. He always wears black armor.
+- **The Tutor is not one of the Thirteen.** He is Melsche's echo: a soul of the Emperor's own circle, who teaches Eden in the dream. He always wears black armor.
 
 #### Rules for the page
 1. Show the black armor of a Void Knight at the first appearance, in one plain sentence (black plate, no face, white thread).
@@ -279,7 +279,7 @@ NAMING (owner order 2026-12-01; input/rules/world-lock.md section 3): the main n
 - Hushborn eat mana and sound. Where they feed, land turns grey (the Pale), rivers still, birds drop silent.
 
 #### Why they come
-1. Hunger, and the Refusal: Elysmar's mana unmakes foreign beings. Hushborn survive only by draining land until it can no longer refuse. They must keep eating.
+1. Hunger, and the Rejection: Elysmar's mana unmakes foreign beings. Hushborn survive only by draining land until it can no longer refuse. They must keep eating.
 2. The throne: Kaurveth, the Starving King, wants to sit on the empty Throne of Nothing. He needs the Crown of Nothing, the Emperor's essence, which now wraps Eden. With it, the Hush would pour into every world.
 3. So they hunt the vessel. Veils are scouts. The front deliberately stalls before Verandel: Kaurveth wants the essence intact, and the Hush fears the Void it was crushed under (reveal ch 230).
 

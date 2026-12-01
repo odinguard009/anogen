@@ -13,7 +13,7 @@ Kind: FACT | Owns: places, societies, institutions, daily life | Not here: speci
 
 **Era (owner order 2026-12-01; see input/rules/world-lock.md section 2).** PR 112 has the technology of the 1980s plus mana engineering: cars and buses, trams, trains on veinline rail, telephones, radio, television, typewriters, elevators, concrete and steel buildings, mana lamps, mana batteries, mana engines. No horse-drawn transport, no bandits on roads, no muskets, no candles as ordinary light. Elysmar is NOT Earth: Earth names (China, Europe and so on) never appear in a chapter. "Meridian Age" is only an old name for the era of mana engines.
 
-**Mana.** The planet's life-current in rock veins and wells. People hold it in a core; capacity in mana orb tones (1-7). Each person has one Tenet (ability): a theme from their deepest conviction, deepening in Tiers (Spark, Shape, Edge, Crown, Sovereign) only when that conviction is tested. Overdraw: mana-wither. The Refusal: Elysmar's mana slowly unmakes beings not born of it.
+**Mana.** The planet's life-current in rock veins and wells. People hold it in a core; capacity in mana orb tones (1-7). Each person has one Tenet (ability): a theme from their deepest conviction, deepening in Tiers (Spark, Shape, Keen, Reach, Lord) only when that conviction is tested. Overdraw: mana-wither. The Rejection: Elysmar's mana slowly unmakes beings not born of it.
 
 **Great Spirit.** The deep mana veins hold a great spirit (public view; the link to the planet's mind is secret until ch 770). It wants to help fight the invasion. It divided into mechanical beast-spirits, which bond with chosen knights (not all can bond). Bond gives sense, aid, and a small skill; the beast is called only when needed (bible/creatures.md). Eden's spirit is a black mechanical horse wearing black armor matching his (Garo-style).
 
@@ -44,11 +44,11 @@ Kind: FACT | Owns: places, societies, institutions, daily life | Not here: speci
 
 #### Battle system: jobs, mana, gauge, spirits and Forms (world-bible summary, owner check 2026-11-29)
 - **Jobs.** Every knight and mage has one registered job with a unique name (Silent Assassin, Dragon Knight, Red Blade, Paladin, and the rest in bible/systems.md). A job sets the armor shape, the weapon and where its mana core sits.
-- **Mana.** Shared power for everyone (bible/systems.md section 18). It is drawn from the planet's veins and held in a core. Mana is what loads guns, lights lamps, powers armor and feeds Frost and Tolls.
+- **Mana.** Shared power for everyone (bible/systems.md section 18). It is drawn from the planet's veins and held in a core. Mana is what loads guns, lights lamps, powers armor and feeds Chill and Tolls.
 - **Job gauge.** On top of shared mana, each job has its own gauge (bible/systems.md section "Job gauge"). It is not a level, a number or a bar. It builds in a different way for each job (a move, a stance, a shot) and is spent on a ready skill. On the page it is a body feeling only: the chest tightens as the gauge fills and goes loose when it is spent. A chapter never states the gauge as a figure.
 - **Aura.** The will made visible. Aura stops ordinary bullets and blades and is tiring; a fast light shot slides off it, a slow heavy slug gets through (Rill).
 - **Spirit beasts.** Every spirit beast is a mechanical magical animal, never human-shaped and with no centaur mode. Eden's [Corvine] has a mount form and an armor layer only. A knight calls it only when needed; it may come alone, with the armor, or in a combined form. Its uses are mount, armor layer, or transform (vehicle or weapon). The fight style belongs to the knight. Canon spirits and their modes are in bible/creatures.md.
-- **Forms (the awakening).** A Form is the rare peak state called Unbind on the page: the Tenet's one limit breaks for one to five minutes, bells ring, and the person is hollow for one to three days afterward (bible/systems.md section 14). Arc 1 shows only Seeds and Warrants of it.
+- **Awakenings (the peak state).** An Awakening is the rare peak state called Unbind on the page: the Tenet's one limit breaks for one to five minutes, bells ring, and the person is hollow for one to three days afterward (bible/systems.md section 14). Arc 1 shows only Omens and Flickers of it.
 - **Storage of gear.** Four categories: the Void (Eden's Door), the Vault (Gate), the Stillwater (spirit beasts), and the user's own Tenet or plain physical storage (bible/systems.md). Every user keeps gear their own way (bible/equipment.md): Eden's gear lives in his void shadow; Felix's rifle rides inside his panther's shadow; Seraphine's gun lives in a red hatbox.
 
 
@@ -197,8 +197,8 @@ Eden is overpowered; the reader should trust he will win. Tension comes from the
 - Entry at 14 (after the Kindling at 12-14) with a mana orb test of at least 2 tones.
 - Years 1-2 Foundations: mana control, spell grammar, history, riding, arms, languages.
 - Years 3-4 Arms and Tenet: Tenet discipline, duels, Undercroft drills (training maze under the plateau). Year 4: refugee-convoy escorts.
-- Year 5 Field: five-student Lances; Winter Rotation on the Southern Wall (live Hushborn, supervised).
-- Year 6 Command: lead younger Lances, Assembly honor guard, the Crossing (a night on the Teeth beyond the Wall). Graduation at 19-20 (Eden 20); postings the same month to the front or as squire-knights to an order.
+- Year 5 Field: five-student squads; Winter Rotation on the Southern Wall (live Hushborn, supervised).
+- Year 6 Command: lead younger squads, Assembly honor guard, the Crossing (a night on the Teeth beyond the Wall). Graduation at 19-20 (Eden 20); postings the same month to the front or as squire-knights to an order.
 - Failed years are repeated. The Twentieth Rule: no student may remain enrolled past their 20th year (expelled on their 21st birthday). Dropouts usually go to the Wall as common soldiers.
 - Eden: entered PR 108 at 14; now Year 5 at 18; graduates end of Year 6 (ch 200, 26 June PR 114) at 20. Year 5 = arcs 1-2 (ch 1-100); Year 6 = arcs 3-4 (ch 101-200). All dates: bible/calendar.md (it wins).
 - Summer Posting (every student, three weeks each July-August before Years 3, 4 and 5, on the Wall or an escort route) plus Year 4 convoy escorts give each Year 5 real combat history before ch 1: standing and numbers in bible/systems.md section 17. Year 5 students are at or above line-knight standard; the Ten are the best 10 of 400.
@@ -207,7 +207,7 @@ Eden is overpowered; the reader should trust he will win. Tension comes from the
 - The Ladder: public year ranking from semester exams (theory, arms, field marks) and sanctioned duels. Top ten wear a bronze pin ("the Ten"). Year 5 now: 1 Valerius, 2 Rowan, 3 Clara Belmont, 4 Lysette, 6 Seraphine, 8 Eden (always 7-9, never higher). Felix: 19.
 - Semesters: autumn (mana orb assessment, midterms, the Lantern Ball at semester's end, finals), winter break with Year 5's Winter Rotation, spring (the Silver Lists tourney, finals), summer break.
 - The Lantern Ball: end-of-autumn dance in the glass atrium; students invite partners. Year 5's is the first where invitations are formal.
-- Steward Council (student government; president Valerius). Discipline Committee (enforces attendance, curfew, duel rules; vice-chair Lysette, who does the actual work). Clubs: fencing, griffon-riding, star-reading, choir, cooking club (chaos), and the Rooftop Garden club (one member, Lysette, secretly).
+- Steward Council (student government; president Valerius). Discipline Committee (enforces attendance, curfew, duel rules; vice-chair Lysette, who does the actual work). Clubs: fencing, griffon-riding, star-reading, chorus club, cooking club (chaos), and the Rooftop Garden club (one member, Lysette, secretly).
 - Dorms: stone towers by year; Eden rooms alone (permit). Curfew at the tenth bell.
 
 #### The rooftop
@@ -218,9 +218,9 @@ The Old Observatory's roof garden: grass, a dwarf apple tree, herb beds, a broke
 - Professor Ilse Brandmeier: Spell Grammar, terrifying, comic foil.
 - Halvard Strent: History of the Breach; hums an old lullaby while grading; never stands directly under lamps.
 
-#### Year 5 Lances (formed ch 6)
-- Lance Nine: Eden, Felix, Lysette (assigned to "supervise" him), Rowan, Clara Belmont (the girl Rowan invited to the Ball).
-- Lance One: Valerius, Seraphine and three others.
+#### Year 5 squads (formed ch 6)
+- Squad Nine: Eden, Felix, Lysette (assigned to "supervise" him), Rowan, Clara Belmont (the girl Rowan invited to the Ball).
+- Squad One: Valerius, Seraphine and three others.
 
 
 ## Daily life

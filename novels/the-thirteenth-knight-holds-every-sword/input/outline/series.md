@@ -48,7 +48,7 @@ Short arcs are deliberate, not filler: 25 chapters each for the two Heaven Gate 
 - Enemy type changes each arc. Eden is overpowered; tension is path and price, never a fake last-second rescue.
 - Battles ~30% flex, 35% puzzle, 25% strained, 10% costly per arc; 2-4 earned aura moments per arc.
 - Every fight debuts a new trick; calm style grows into team command; armor about every 10 chapters; titans in war arcs.
-- Ten gods in mortal hosts; Eden carries Melchsee and Sepiroth. 39 twists planted at least 10 chapters ahead.
+- Ten gods in mortal hosts; Eden carries Melsche and Sepiroth. 39 twists planted at least 10 chapters ahead.
 - A light comic chapter every 5-8 chapters, never inside a key emotional or tense scene. Short arcs get fewer, not denser, light chapters.
 - Politics: stakes, clock, rule, traps. Human reactions; no slap-face loops.
 - Every arc ends with a Resolution and a Hook; threads fed every <=40 chapters (process/records/threads.md).
@@ -60,4 +60,4 @@ Short arcs are deliberate, not filler: 25 chapters each for the two Heaven Gate 
 - Rowan and Clara: Ball dance (26), the Veil takes Clara (228), pulled back (498-500), confession (500), wedding (830).
 
 ## Ending
-Ending, Keeping and Beginning close the Wound; Kaurveth ends through Kell; Valerius binds Vehra; Melchsee finishes. Eden gives up the Door, keeps the Gate: a man who is seen; the Pale greens. Epilogue on the roof garden (835).
+Ending, Keeping and Beginning close the Wound; Kaurveth ends through Kell; Valerius binds Vehra; Melsche finishes. Eden gives up the Door, keeps the Gate: a man who is seen; the Pale greens. Epilogue on the roof garden (835).

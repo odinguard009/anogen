@@ -132,6 +132,8 @@ def name_case():
         rel = p.relative_to(REPO)
         if any(part in (".git", "__pycache__", ".pytest_cache", "node_modules") for part in rel.parts):
             continue
+        if "inbox" in rel.parts and "sources" in rel.parts:  # drop folder for uploaded files: gitignored, names are the owner's
+            continue
         if p.name != p.name.lower() and p.name not in CASE_OK:
             out.append(("ERROR", str(rel), "file or folder name must be lowercase"))
     return out

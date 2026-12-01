@@ -581,6 +581,35 @@ def language_export_tests():
         (nov / "story/world-lock.json").write_text('{"enforce_from": 1, "forbidden_words": ["carriages?", "Europe"]}', encoding="utf-8")
         c, o = go("tools/setting_audit.py", "--novel", "idn")
         check("ingest: forbidden words inside reference text do not trip the setting audit", "sources/src-1" not in o, o)
+        # real-world file shapes: Word tabs, EPUB hrefs with ../, CRLF hard-wrapped text, a capitalized name in the drop folder
+        W = 'xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"'
+        dxml = f'<?xml version="1.0"?><w:document {W}><w:body><w:p><w:pPr><w:pStyle w:val="Heading1"/><w:tabs><w:tab w:val="left" w:pos="720"/></w:tabs></w:pPr><w:r><w:t>Bab 1</w:t></w:r></w:p><w:p><w:pPr><w:tabs><w:tab w:val="left" w:pos="720"/></w:tabs></w:pPr><w:r><w:t>Satu</w:t><w:tab/><w:t xml:space="preserve">dua tiga.</w:t></w:r></w:p></w:body></w:document>'
+        inbox = nov / "story/sources/inbox"
+        inbox.mkdir(parents=True, exist_ok=True)
+        with zipfile.ZipFile(inbox / "Real Word.docx", "w") as zf:
+            zf.writestr("word/document.xml", dxml)
+        c, o = go("tools/ingest.py", "add", "Real Word.docx", "--novel", "idn")
+        txt = (nov / "story/sources/src-3/text/chunk-001.txt").read_text(encoding="utf-8") if (nov / "story/sources/src-3").exists() else ""
+        check("ingest: a Word file with tabs gives clean text and no XML", c == 0 and "Satu dua tiga" in txt and "<w:" not in txt and "w:val" not in txt, o + txt)
+        opf = '<?xml version="1.0"?><package xmlns="http://www.idpf.org/2007/opf" version="3.0"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:title>Kisah Folder</dc:title></metadata><manifest><item id="a" href="../Text/a.xhtml" media-type="application/xhtml+xml"/><item id="b" href="../Text/b.xhtml" media-type="application/xhtml+xml"/><item id="gone" href="../Text/gone.xhtml" media-type="application/xhtml+xml"/></manifest><spine><itemref idref="a"/><itemref idref="b"/><itemref idref="gone"/></spine></package>'
+        with zipfile.ZipFile(inbox / "Folder.epub", "w") as zf:
+            zf.writestr("META-INF/container.xml", '<container><rootfiles><rootfile full-path="OEBPS/Content/package.opf"/></rootfiles></container>')
+            zf.writestr("OEBPS/Content/package.opf", opf)
+            zf.writestr("OEBPS/Text/a.xhtml", "<html><body><h1>Bab 1</h1><p>Isi pertama yang cukup.</p></body></html>")
+            zf.writestr("OEBPS/Text/b.xhtml", "<html><body><h1>Bab 2</h1><p>Isi kedua yang cukup.</p></body></html>")
+        c, o = go("tools/ingest.py", "add", "Folder.epub", "--novel", "idn")
+        t4 = (nov / "story/sources/src-4/text/chunk-001.txt").read_text(encoding="utf-8") if (nov / "story/sources/src-4").exists() else ""
+        check("ingest: EPUB hrefs with ../ are resolved and a missing spine item is reported, not skipped silently", c == 0 and "Isi pertama" in t4 and "Isi kedua" in t4 and "WARNING" in o and "gone" in o, o)
+        crlf = "# Bab 1: Satu\r\n\r\n" + "Kalimat yang dibungkus\r\ndi tengah baris panjang sekali.\r\n\r\n" * 30
+        (inbox / "wrapped.txt").write_bytes(crlf.encode("utf-8"))
+        c, o = go("tools/ingest.py", "add", "wrapped.txt", "--novel", "idn")
+        chunk5 = nov / "story/sources/src-5/text/chunk-001.txt"
+        check("ingest: CRLF text is stored with LF only", c == 0 and b"\r" not in chunk5.read_bytes(), o)
+        c2, o2 = go("tools/ingest.py", "next", "src-5", "--novel", "idn")
+        check("ingest: `next` numbers the paragraphs for citation", "[p1]" in o2 and "[p30]" in o2, o2[:300])
+        c, o = go("tools/setting_audit.py", "--novel", "idn")
+        check("ingest: a capitalized file name in the drop folder does not fail the audit", "Real Word" not in o and "Folder.epub" not in o, o)
+        subprocess.run(["git", "check-ignore", "-q", "novels/idn/story/sources/inbox/Folder.epub"], cwd=repo)
         # a link: table of contents served locally
         import http.server, threading
         wdir = Path(tempfile.mkdtemp(prefix="anogen-web-"))

@@ -16,3 +16,4 @@ C:*
 novels/*/ops/rewrite-cards/
 novels/*/ops/lock.json
 novels/*/ops/.lock.guard
+novels/*/story/sources/inbox/

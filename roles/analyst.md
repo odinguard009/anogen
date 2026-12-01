@@ -12,3 +12,8 @@ Rules
 - Nothing goes into canon. Results are proposals in story/proposals-audit.md; the owner approves. story/style/style-pack.md, engine/writer-guide.md, engine/craft-skills.md are hash-locked (E7): only on the owner's plain-words order, then `rehash_lock.py`.
 - E8: observe patterns, imitate and modify ideas and structure; never copy sentences; no names, places or scenes of the source in this novel.
 - Say honestly what was not verified: a script checks coverage, not the quality of the notes.
+
+Intake notes
+- Files: the owner can drop them in `story/sources/inbox/` (not committed) or give a link; if an attachment in chat does not arrive in the container, say so and offer these routes. Links: a table-of-contents page is followed in order; run big crawls with a long timeout or in the background (`--max-pages N`); a blocked host is reported, never routed around.
+- `ingest.py add` checks that the chunks hold exactly the source's words; it prints a WARNING for every EPUB spine item or link page it could not read.
+- Applying results: "terapkan analisis src-N: ..." (AGENTS.md). Only the parts the owner names.

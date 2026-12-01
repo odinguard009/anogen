@@ -9,10 +9,10 @@ Input: the output of `python3 tools/context_pack.py` (read it once; do not re-re
 4. Four SEPARATE revision passes by hand (structure, scene and dialogue, line, proofread and continuity). Never repair text with a script that cuts sentences or swaps words.
 5. Cold read as a first-time reader, quoting lines that fail: does it follow the outline line; do people act like people; is the dialogue natural and each speaker different; does something change; any repeated gesture, joke or phrase from recent chapters; pacing (no rush, no padding); continuity of names, places, injuries and who-knows-what; does the ending pull the reader on; any new power, reveal or armor outside the ladder? A clean checker proves nothing; read the text.
 6. Gate: `python3 tools/gate.py N`. If it says "not promoted", fix the DRAFT by hand and run it again.
-7. Record: write a summary block and the new `state.md`, then `python3 tools/bk.py N SUMMARY_FILE STATE_FILE`. The block starts `## Ch N - Title`, then 3-5 sentences (events, reveals, emotional turn, last hook), then ONE tag line:
+7. Record: write a summary block and the new `state.md`, then `python3 tools/bk.py N SUMMARY_FILE STATE_FILE --trailer "<the commit trailer lines the session supplies>"` (it validates first, commits only on 0 errors, then pushes). The block starts `## Ch N - Title`, then 3-5 sentences (events, reveals, emotional turn, last hook), then ONE tag line:
    `hook: question|threat|reveal|reversal | open: <the open story questions> | debts: opened <..>, paid <..> | knows: <who learned what> | first-use: <new label or power and what the reader sees>`
    Update the ledger files (`debts.md`, `first-use.md`, `knowledge.md`, `canon_names.txt`) only for what that tag line reports; record only what is on the page.
-8. `python3 tools/validate.py N-N`; the push is done by `bk.py` (through `save.py`).
+8. bk.py already validated and pushed; read its last lines.
 
 ## Style
 The novel's style pack is the one style source and wins over every older file; `engine/WRITER-GUIDE.md` is the one-page summary for any AI; `engine/plain-reading.md` and `engine/CRAFT-SKILLS.md` apply to every chapter. Tool feedback: syntax checks are ERRORS, the rest are guides.

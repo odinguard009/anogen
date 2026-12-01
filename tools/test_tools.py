@@ -440,6 +440,43 @@ def novel_tests():
     shutil.rmtree(repo, ignore_errors=True)
 
 
+def factory_flow_tests():
+    """The main product line in a temp factory with a brand-new novel: draft -> gate.py -> bk.py -> committed (owner order 2026-12-01)."""
+    repo = Path(tempfile.mkdtemp(prefix="anogen-flow-"))
+    for d in ("tools", "engine", "templates", "roles"):
+        shutil.copytree(TOOLS.parent / d, repo / d, ignore=shutil.ignore_patterns("__pycache__"))
+    (repo / "novels").mkdir()
+    env = {k: v for k, v in os.environ.items() if k not in ("ANOGEN_ROOT", "ANOGEN_NOVEL", "ANOGEN_LOCK_SCOPE")}
+
+    def go(*a):
+        r = subprocess.run([PY, *a], capture_output=True, text=True, cwd=repo, env=env)
+        return r.returncode, r.stdout + r.stderr
+    try:
+        subprocess.run(["git", "init", "-q"], cwd=repo)
+        subprocess.run(["git", "config", "user.email", "t@t.t"], cwd=repo)
+        subprocess.run(["git", "config", "user.name", "t"], cwd=repo)
+        go("tools/novel.py", "new", "gamma", "--title", "Gamma Tale")
+        nov = repo / "novels/gamma"
+        names = ["Mara", "Ben", "Anna"]
+        rng = random.Random(3)
+        talk = "\n\n".join('"' + filler(rng, 90, names).replace("\n", " ") + '"' for _ in range(7))
+        (nov / "ops/rewrite-drafts").mkdir(parents=True, exist_ok=True)
+        (nov / "ops/rewrite-drafts/ch-001.md").write_text("# Chapter 1: Iron Gate\n\n" + filler(rng, 1600, names) + "\n\n" + talk + "\n", encoding="utf-8")
+        write(nov / "story/outline/arc-1.md", "Ch 1 | goal: a | conflict: b | payoff: c | hook: d | htype: question | pov: mara | type: quiet\n")
+        c, o = go("tools/gate.py", "1", "--novel", "gamma")
+        check("flow: gate passes a brand-new first chapter in a fresh novel", c == 0 and "RESULT: PASS" in o and (nov / "chapters/chapter-001.md").exists(), o)
+        (repo / "sum.md").write_text("## Ch 1 - Iron Gate\nMara reached the gate.\nhook: question | open: who lied | debts: none | knows: nobody | first-use: none\n", encoding="utf-8")
+        (repo / "st.md").write_text("# State\nMara at the gate.\n", encoding="utf-8")
+        c, o = go("tools/bk.py", "1", "sum.md", "st.md", "--trailer", "Co-Authored-By: T <t@t.t>", "--novel", "gamma")
+        log = subprocess.run(["git", "log", "--format=%B", "-1"], cwd=repo, capture_output=True, text=True).stdout
+        check("flow: bk.py records the chapter and commits with the trailer", c == 0 and "chapter 1: Iron Gate" in log and "Co-Authored-By: T" in log, o + log)
+        (nov / "ops/rewrite-drafts/ch-002.md").write_text("# Chapter 2: Bad\n\nA short draft.\n", encoding="utf-8")
+        c, o = go("tools/gate.py", "2", "--novel", "gamma")
+        check("flow: a bad draft is not promoted and leaves no chapter file", c != 0 and "not promoted" in o and not (nov / "chapters/chapter-002.md").exists(), o)
+    finally:
+        shutil.rmtree(repo, ignore_errors=True)
+
+
 def policy_tests():
     """Single-agent policy (tools/policy_check.py)."""
     import json as _j
@@ -913,6 +950,7 @@ def main():
     phase_two_tests()
     phase_b_tests()
     novel_tests()
+    factory_flow_tests()
     canon_tests()
     policy_tests()
     policy_adversarial_tests()

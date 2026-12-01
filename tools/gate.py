@@ -19,13 +19,21 @@ def run(args):
     return subprocess.run([sys.executable] + args, capture_output=True, text=True, cwd=ROOT)
 
 
+# Record-step checks: validate flags a missing summary and an uncommitted chapter until bk.py has run; they are not gate failures.
+RECORD_STEP = ("no summary in summaries.md", "not committed")
+
+
 def extra_gates(n):
     out = []
     for name, args in (("world", ["tools/world_check.py", f"{n}-{n}"]), ("reveal", ["tools/reveal_guard.py", f"1-{n}"]),
                        ("validate", ["tools/validate.py", f"{n}-{n}"])):
         r = run(args)
         if r.returncode != 0:
-            lines = [l for l in (r.stdout + r.stderr).splitlines() if "ERROR" in l] or (r.stdout + r.stderr).strip().splitlines()[-1:]
+            lines = [l for l in (r.stdout + r.stderr).splitlines() if "ERROR" in l and not any(x in l for x in RECORD_STEP)]
+            if name == "validate" and not lines:
+                continue  # only record-step messages
+            if not lines:
+                lines = (r.stdout + r.stderr).strip().splitlines()[-1:]
             out.append(f"{name}: " + "; ".join(lines[:3]))
     return out
 

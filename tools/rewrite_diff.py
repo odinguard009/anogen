@@ -15,7 +15,7 @@ import re
 import sys
 from pathlib import Path
 
-from common import novel_cfg
+from common import novel_cfg, read
 from common import REPO as ROOT, ROOT as NOVEL  # the active novel (honours --novel and ANOGEN_NOVEL)
 STORY = NOVEL / "story"
 STOP = set("the and that with from this they them have been were what when which their there about into over under down only just very also then than said says".split())
@@ -44,7 +44,7 @@ def main():
                 out.append(("INFO", f"spoken text changed (accepted or full rewrite): {q[:60]}"))
             else:
                 out.append(("ERROR", f"spoken text lost: {q[:70]}"))
-    debts = (STORY / "bible" / "debts.md").read_text(encoding="utf-8").split("\n")
+    debts = read(STORY / "bible" / "debts.md").split("\n")
     for d in debts:
         if d.startswith("- [open]") and re.search(rf"planted: ch {int(n)}\b", d):
             k = keys(d.split("|")[0])
@@ -58,7 +58,7 @@ def main():
                     k = keys(m.group(1))
                     if k and not any(w in new.lower() for w in list(k)[:6]):
                         out.append(("WARNING", f"outline payoff not found in text: {m.group(1)[:80]}"))
-    canon = (STORY / "bible" / "canon_names.txt").read_text(encoding="utf-8").lower()
+    canon = read(STORY / "bible" / "canon_names.txt").lower()
     for term in set(re.findall(r"\b[A-Z][a-z]{3,}\b", new)):
         if term.lower() not in canon and term not in old and term not in {"Chapter", "Nobody", "Children", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday", "After", "Then", "That", "This", "There", "Yes", "Good", "Thank", "Here", "When", "Since", "Every", "Nothing"} | set(novel_cfg().get("cast", [])):
             out.append(("WARNING", f"new capitalised term not in canon_names.txt: {term}"))

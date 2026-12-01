@@ -28,9 +28,9 @@ def check(lo=None, hi=None):
     out = []
     if not cfg:
         return out
-    enforce = int(cfg.get("enforce_from", 251))
+    enforce = int(cfg.get("enforce_from", 1))
     allowed = [re.compile(p, re.I) for p in cfg.get("allowed_phrases", [])]
-    forb = re.compile(r"\b(" + "|".join(cfg.get("forbidden_words", ["(?!x)x"])) + r")\b")
+    forb = re.compile(r"\b(" + "|".join(cfg.get("forbidden_words") or ["(?!x)x"]) + r")\b")
     retired = [k for k in cfg.get("retired_names", {}) if k != "Seal"]
     retired_re = re.compile(r"\b(" + "|".join(re.escape(k) for k in sorted(retired, key=len, reverse=True)) + r")\b") if retired else None
     banned_mon = [m for m in cfg.get("banned_monster_names", [])]

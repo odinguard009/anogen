@@ -54,7 +54,7 @@ def _problems_for(n, p, git_ok):
     if not lo <= wc <= hi:
         out.append(f"ch {n}: {wc} words outside {lo}-{hi}")
     if not re.search(r"(?mi)^\W*Ch\.?\s*%d\b" % n, read(STORY / "bible" / "summaries.md") + _archived_summaries()):
-        out.append(f"ch {n}: no summary in summaries.md (canon keeper step missing)")
+        out.append(f"ch {n}: no summary in summaries.md (run tools/bk.py)")
     if not context_pack.outline_lines(n, 1):
         out.append(f"ch {n}: no outline line")
     rc, so, se = run_cmd([sys.executable, str(TOOLS / "check_chapter.py"), str(p), "--strict"])

@@ -56,6 +56,30 @@ The old fantasy name (left) is retired. Use the plain name (right). The reader s
 - School bodies keep plain names: Discipline Committee, Observatory, Atrium, telephone Exchange.
 - [design] The old chapters that used "the Seal" and "Concord" are archived; the new draft uses only the plain names.
 
+## 4b. Two chains: knight orders and state bodies [owner order 2026-12-01, second]
+- The plain names in section 4 are the STATE BODIES (the services of the kingdom). A knight ORDER is a different thing with a different name and its own authority. Never use a body name for an order or the reverse. Full facts: bible/groups.md (section State and chains). Machine copy: `state_structure` in world-lock.json.
+- ORDER chain: knights of an order take their oath to the king and answer to their Master, who answers to the king alone (by writ). Each order is posted inside one state body ("stationed"). The Council of Masters is the masters sitting under the king; it is not the cabinet.
+- STATE chain: a body answers to its head, then its Minister, then the Prime Minister. Ministers are chosen by merit (the Long Examination and the Merit Roll), never by birth. The Prime Minister leads the cabinet. The ministries run the kingdom's daily business. The king oversees every ministry and may step in with a writ or a direct order; he does not run the daily work.
+- Order names (plain job named by the body they sit in):
+| Knight order | Posted in (state body) | Ministry (or Household Office) |
+|---|---|---|
+| Order of the Throne | Royal Guard | Household Office (the king's own, not a ministry) |
+| Order of the Tower | Wall Army | Ministry of Defence |
+| Order of the Gull | Navy | Ministry of Defence |
+| Order of the Thorn | Rangers | Ministry of Defence |
+| Order of the Griffon | Air Cavalry | Ministry of Defence |
+| Order of the Balance | Crown Police | Ministry of the Interior and Justice |
+| Order of the Lamp | Medical Corps | Ministry of Health |
+| Order of the Hearth | Supply Corps | Ministry of Finance and Supply |
+| Order of the Bell | Training Command | Ministry of Education |
+| Order of the Key | Intelligence Service | Ministry of Foreign Affairs |
+| Order of the Deep | Mage Corps | Ministry of Mana and Public Works |
+| Order of the Anvil | Engineer Corps | Ministry of Mana and Public Works |
+| Thirteenth Vigil | none | none (the king's seal only) |
+- [design] The title says the chain: Lord Marshal, Admiral, Commissioner, Warden, Archmage, Mother Superior, Captain-General, Steward, Headmistress and Forgemaster head a STATE BODY (answer to a Minister). A Master heads a KNIGHT ORDER (answers to the king). They are different people. One exception: Duke Aldous Argentine is hereditary Master of the Order of the Throne and head of the Royal Guard, because that body sits in the king's own Household Office and has no Minister. Count Lucan Merrow is Master of the Order of the Key. The other masters are unnamed until they first appear (proposals P15).
+- [design] The Prime Minister is named by the king from the top three of the Merit Roll; ministers are named by the Prime Minister from the Merit Roll; a minister is removed by a two-thirds vote of the Merit Board or by the king's writ (proposals P16).
+- Every plot line that moves an order, a body, a minister or the king must say which chain gives the order. Orders from the king reach a body directly; the Minister is told after.
+
 ## 5. Places and houses [owner]
 - Planet Elysmar > continent Halveren > kingdom **Verandel** > capital **Solmarch** > districts (Crown Quarter, Bell Lane) > the Hallowcrest Royal Academy.
 - **Silverfell** is a PLACE: the grey-stone palace on a lake two days north of Solmarch, where the Argentine family lives. It is never a family name and never replaces the family name.

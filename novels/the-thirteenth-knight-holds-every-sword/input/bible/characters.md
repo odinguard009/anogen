@@ -33,7 +33,7 @@ Kind: FACT | Owns: fixed profile of each named individual | Not here: current st
 
 ### House Argentine (reference)
 
-Ducal house, hereditary masters of the Royal Guard (Royal Knight Order), closest to the crown for centuries. Seat: Silverfell, a grey-stone palace on a lake two days north of Solmarch; town house in Solmarch's Crown Quarter. Gold eyes are the mark of the Argentine line (owner order 2026-12-01). Dark hair is common in the line; the gold eyes are the sign that people recognise.
+Ducal house, hereditary masters of the Order of the Throne (and heads of the Royal Guard), closest to the crown for centuries. Seat: Silverfell, a grey-stone palace on a lake two days north of Solmarch; town house in Solmarch's Crown Quarter. Gold eyes are the mark of the Argentine line (owner order 2026-12-01). Dark hair is common in the line; the gold eyes are the sign that people recognise.
 
 #### Comic surface, chilling depth
 The household is loud, warm and ridiculous, and every adult in it could defeat a regiment alone. Comedy and danger are in the same scene: the staff bicker about napkin folds while quietly disposing of six assassins between soup and fish.

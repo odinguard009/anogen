@@ -302,7 +302,7 @@ def build(chapter=None, extra=(), peek=False, part="full", no_tail=False, increm
             add("Knowledge ledger (owner order 2026-12-01; who may know the protagonist's secrets and when; a chapter must obey it)", kl, 5200, diffable=True)
         wl = read(RULES / "world-lock.md").strip()
         if wl:
-            add("World lock (owner order 2026-12-01; wins over every other story file)", wl, 11000, diffable=True)
+            add("World lock (owner order 2026-12-01; wins over every other story file)", wl, 14000, diffable=True)
         rp = read(MODDIR / "romance" / "romance-plan.md").strip() if module_on("romance") else ""
         add("Romance plan (owner order 2026-11-30; stages per pair; the chapter outline line wins on the beat)", rp, 8200, diffable=True)
         gn = read(MODDIR / "genres" / "genres.md").strip() if module_on("genres") else ""

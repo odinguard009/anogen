@@ -80,3 +80,5 @@ A change to tools/, engine/, roles/, templates/ or AGENTS.md is logged here; a c
 - engine/battle.md: new section 5, named techniques and battles of two or three chapters (not hash-locked).
 - engine/layout.json: kits.md now has five H2 sections (new "Unbind and the Pillars").
 - tools unchanged; checks: test_tools, setting_audit, canon_check and layout_check pass. The label guard tool is not built yet (logged in the novel's decisions).
+
+- 2026-12-01 (second order, the-thirteenth-knight): tools/context_pack.py world-lock section cap 11000 -> 14000 chars because the novel's world-lock.md grew (section 4b, two chains). No other tool change. tools/context_pack.py is not hash-locked.

@@ -38,7 +38,7 @@ PR = Pale Reckoning year (years since the Reckoning, PR 0). BR = years before it
 | 10 Heaven Gate: The Trial | 426-450 | PR 117 | | trial 441-445; forgetting 420-445; confession 450 |
 | 11 The Skyspine | 451-500 | PR 118 | | Lysette's confession 450 is in arc 10; Eden's confession and first kiss 500 |
 | 12 The Ten Thrones | 501-550 | PR 119 | | |
-| 13 The Pale | 551-600 | PR 120 | | proposal after 637 |
+| 13 The Pale | 551-600 | PR 120 | | the pole is reached |
 | 14 Titanfall | 601-650 | PR 121 | | engagement (lamaran) 637 |
 | 15 The Ledger of Souls | 651-700 | PR 122 | | |
 | 16 The Void Road | 701-750 | PR 123 | | |
@@ -91,5 +91,5 @@ Arc 1: about one day per chapter in the first half, then week by week on the Wal
 - PR 107 (13): Theodric and Aldous create the Thirteenth Vigil for him. Eden asks that his existence be hidden until he chooses. Public: the heir is raised by tutors in the north.
 - PR 108 (14): enters Hallowcrest as Eden Wren, scholarship ward. Headmistress Ostwald is told his name and power.
 - PR 110: the Thirteenth Vigil executes "traitor" Corentin Hollen (a Veil).
-- PR 112: Year 5 begins 1 Sept. The story opens Monday 2 Nov PR 112, six weeks before the Lantern Ball (Sat 12 Dec). Eden is 18 (born 3 March PR 94). Full day-by-day anchors: bible/calendar.md (it wins over this file).
+- PR 112: Year 5 begins 1 Sept. The story opens Monday 2 Nov PR 112, six weeks before the Lantern Ball (Sat 12 Dec). Eden is 18 (born 3 March PR 94). Full day-by-day anchors: bible/timeline.md (it wins over this file).
 - PR 114, 26 June: graduation (ch 200). Eden is 20.

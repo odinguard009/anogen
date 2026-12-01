@@ -1,4 +1,4 @@
-# Arc 15: The Ledger of Souls (chapters 651-700). Dates: bible/calendar.md (wins).
+# Arc 15: The Ledger of Souls (chapters 651-700). Dates: bible/timeline.md (wins).
 
 > STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 14 exists as real text and before ch 651 (rule E7). A thriller in plain words: one clear question per chapter (who is a puppet?). Style: style-pack.md only.
 

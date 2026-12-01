@@ -62,9 +62,10 @@
   "Melsche Door": "Vacuss Door",
   "Order Council": "Council of Masters",
   "Lance": "Squad",
-  "Lances": "Squads",
   "Warrant": "Flicker (Unbind stage)",
-  "Seed": "Omen (Unbind stage)"
+  "Seed": "Omen (Unbind stage)",
+  "Ten Pillars": "Thirteen Pillars (the ten OPENED Pillars may be called 'ten opened Pillars')",
+  "retainer": "Pillar"
  },
  "monster_main_name": "Hushborn",
  "banned_monster_names": [
@@ -145,9 +146,10 @@
   "retired_name_patterns": {
    "Seal": "\\bSeals?\\b(?! (of|on|that|in|from|with|the) )(?=[^a-z]|$)",
    "Lance": "\\bLances?\\b(?! ?(Fourteen))",
-   "Lances": "\\bLancers\\b",
    "Warrant": "\\bWarrant\\b(?= stage| of the Unbind)",
-   "Seed": "\\bSeed\\b(?= stage)"
+   "Seed": "\\bSeed\\b(?= stage)",
+   "Ten Pillars": "\\b[Tt]en Pillars\\b",
+   "retainer": "\\b[Rr]etainers?\\b"
   },
   "mention_ok_extra": "hand cart|3x Earth|three times Earth|not Earth|NOT Earth|Earth's"
  }

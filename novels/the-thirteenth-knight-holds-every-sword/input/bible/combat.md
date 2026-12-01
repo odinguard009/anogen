@@ -23,7 +23,7 @@ Theme: misdirection. A compact submachine gun in a red hatbox, illusions and swa
 Theme: dreams. No weapon; a silver stylus she draws with. Puts people to sleep within sight; reshapes dreams. Fights lazily, lying on a wall. Tactics: wins before the fight starts. Signatures: Lullaby Line (a row of soldiers asleep standing), the Paper Door (draws a door in a dream that opens for real), Duck Storm (comic). Weakness: cannot sleep herself; exhaustion, hallucination. Growth: prankster (115-500); revealed host (505); dream war general (505-510, 675-680); fights Vehra inside Valerius (550-585). With Eden: hosts his team inside dreams. Spotlight: 507 a whole battle in a dream; 678 frees an army from puppet threads in their sleep.
 
 #### Rowan Tallis: "Dawn Hand" (Dawnbreak, Ashkar)
-Theme: sunrise. Riot baton and riot shield; light that burns Hushborn. Open, honest stance, charges first; rhythm of a sunrise: slow, then everywhere. Signatures: First Light (burst), Noonbringer (470: a sun-disc that cleanses a valley), Long Shadow (his light throws hard shadows Eden can use). Weakness: predictable; drains warmth and memory of night. Growth: brave kid (1-200); commander who doesn't shine (250); Ashkar's host (470+). With Eden: light makes doors (499). Spotlight: 47 holds students beside Clara; 271 Selu at dusk; 520 Ashkar speaks through him.
+Theme: sunrise. Short sword [Oris] and riot shield [Sunward]; light that burns Hushborn. Open, honest stance, charges first; rhythm of a sunrise: slow, then everywhere. Signatures: First Light (burst), Noonbringer (470: a sun-disc that cleanses a valley), Long Shadow (his light throws hard shadows Eden can use). Weakness: predictable; drains warmth and memory of night. Growth: brave kid (1-200); commander who doesn't shine (250); Ashkar's host (470+). With Eden: light makes doors (499). Spotlight: 47 holds students beside Clara; 271 Selu at dusk; 520 Ashkar speaks through him.
 
 #### Clara Belmont: "Wellspring" (Myrrhen)
 Theme: mending. Staff and healing; later mends land and wells. Calm, rooted; rhythm of breath. Signatures: Stitchless Heal, Green Line (living ground Husks cannot cross), Wellspring (498). Weakness: feels every wound she heals. Growth: healer (1-227); lost to the Hush (228-480); Wellspring host (480+). Spotlight: 47 wounded shielding Rowan; 498 first green grass; 780 Myrrhen speaks.
@@ -54,7 +54,7 @@ Bertram: teaspoon, garrotte, and silence; a door opens and someone is simply gon
 #### The Tutor (Melsche's echo)
 A soul of the Void, always in black armor (bible/creatures.md). Never fights Eden for real; spars on the board's edge with a single shadow-cane, showing the form Eden needs next. Rhythm of a chess master. Spotlight: 720 shows Eden the Throne by fighting him one last time.
 
-#### Ten Pillars: see bible/systems.md section 20. Gorrath (tower shield, voices) gets spotlights at 23, 622 and 744 (holds a collapsing road alone).
+#### The opened Pillars: see bible/systems.md section 20. Gorrath (tower shield, voices) gets spotlights at 23, 622 and 744 (holds a collapsing road alone).
 
 #### Admiral Kirana (Thalos): "Tidecall"
 Curved sea-blade and command of currents and storms. Wide sailor's stance on a deck that never stays still. Tactics: makes the sea choose sides. Weakness: sickens away from salt water. With Eden: storm shadows for his doors (248), troughs for doors (356, 618). Spotlight: 370 survives a succession hunt by drowning the assassins' boat; 618 Gravemother.

@@ -1,4 +1,4 @@
-# Arc 11: The Skyspine (chapters 451-500). Dates: bible/calendar.md (wins).
+# Arc 11: The Skyspine (chapters 451-500). Dates: bible/timeline.md (wins).
 
 > STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 10 exists as real text and before ch 451 (rule E7). Style: style-pack.md only.
 

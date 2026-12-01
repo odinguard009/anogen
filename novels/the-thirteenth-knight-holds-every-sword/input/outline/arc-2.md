@@ -1,4 +1,4 @@
-# Arc 2: Lanterns and Ledgers (chapters 51-100; Year 5 spring, 8 Feb to 18 June PR 113). Dates: bible/calendar.md (wins). POV: close third person. Follows outline/arc-1.md and bible/arcs-1.md.
+# Arc 2: Lanterns and Ledgers (chapters 51-100; Year 5 spring, 8 Feb to 18 June PR 113). Dates: bible/timeline.md (wins). POV: close third person. Follows outline/arc-1.md.
 
 > STATUS (2026-11-29): COMPACT CHAPTER LINES. Every line has goal, conflict, payoff, hook, `htype` (hook type, rotated, checked by validate.py), pov and type; fights carry a `card:`. The writer builds the full scene card (engine/craft-skills.md) when drafting. Before a batch reaches this arc the development editor re-reads each line against the REAL text of the chapters before it (names, wounds and promises must match) and fixes the line. Never write from a stale line (rule E7).
 
@@ -59,7 +59,7 @@ Ch 98 | date: Mon 21 Jun | goal: the Volkhovar ledger goes to the king | conflic
 Ch 99 | date: Tue 22 to Wed 23 Jun | goal: the term closes | conflict: Rowan and Clara settle what they did not settle in March; Seraphine sees Eden look at Lysette once more | payoff: Felix keeps the relic and says nothing about the light | hook: Ysolde puts an unopened letter in an envelope addressed to Eden | htype: question | pov: eden | type: emotional | comedy: The term closes with a bell that rings the wrong number, and Rowan counts along.
 Ch 100 | date: Thu 24 to Sat 26 Jun | goal: arc close. Count what the arc cost | conflict: the Vigil is blamed, the police is armed, and Lysette is on the task force | payoff: the stones are gone, the parade is saved, and nobody of the circle is lost | hook: the Assembly sits at Solmarch and someone knows his mother's name | htype: reveal | pov: eden | type: emotional | weekend: ok (school event on a weekend: Silver Lists, quay watch, Founders' Day route, or the term's weekend) | comedy: Felix asks Eden to count what the arc cost, and Eden counts the cups, and Felix says that is not what he meant.
 
-## Owner addition 2026-11-29: where the summoning logic lands (public and Eden layers only; see bible/summoning-logic.md)
+## Owner addition 2026-11-29: where the summoning logic lands (public and Eden layers only; see bible/systems.md, Summoning logic)
 - Ch 57 (mana orb assessment): one public line from a teacher: the holy weapons went into the Vault on the Night the Relics Vanished, and a few still answer a named borrower. Nothing more.
 - Ch 70 (Shadow Step, first use): Eden opens a black gap in the threshold's shadow. The reader learns the door is his own shadow, not something bought.
 - Ch 88 (parade roof): the first RAIMENT loan, Rhael. Felix taps the ring three times and answers with his own middle name, low, to the armor alone (no crowd hears it). The Tolls clock is shown. Thessa is not used here (Thessa was lent in ch 47).

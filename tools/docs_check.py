@@ -33,6 +33,32 @@ def resolve(p):
     return False
 
 
+TOKEN = re.compile(r"(?<![\w/.-])((?:[\w-]+/)*[\w-]+\.(?:md|json|py))\b")
+PLACEHOLDER = re.compile(r"^((outline/)?arc-[A-Z]\.md|ch-NNN|chapter-NNN|NNN|[A-Z]\.md)")
+
+
+def novel_text():
+    """Files named in the novel's own text (input/ md and json) must exist (owner order 2026-12-01: no dangling pointers)."""
+    errs, n = [], 0
+    if ROOT == REPO or not (ROOT / "input").is_dir():
+        return n, errs
+    names = {p.name for base in (ROOT / "input", ROOT / "process") for p in base.rglob("*") if p.is_file()}
+    names |= {p.name for f in FACTORY for p in (REPO / f).glob("*") if p.is_file()}
+    for f in sorted((ROOT / "input").rglob("*")):
+        if f.suffix not in (".md", ".json") or not f.is_file():
+            continue
+        for i, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
+            for m in TOKEN.finditer(line):
+                t = m.group(1)
+                if PLACEHOLDER.match(t) or "NNN" in t:
+                    continue
+                n += 1
+                if t.split("/")[-1] in names or resolve(t):
+                    continue
+                errs.append(f"ERROR {f.relative_to(REPO)}:{i}: names `{t}`, which exists nowhere (old or merged file?)")
+    return n, errs
+
+
 def main():
     errs = []
     checked = 0
@@ -51,6 +77,9 @@ def main():
                     continue
                 if not resolve(p):
                     errs.append(f"ERROR {where}: `{p}` exists nowhere (factory, templates or the active novel)")
+    nchecked, nerrs = novel_text()
+    checked += nchecked
+    errs += nerrs
     for e in errs:
         print(e)
     print(f"DOCS CHECK: {len(errs)} error(s), {checked} path(s) checked in {len([d for d in DOCS if d.is_file()])} docs")

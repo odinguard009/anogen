@@ -1,4 +1,4 @@
-# Arc 7: The Void's Son (chapters 301-350). Dates: bible/calendar.md (wins). (arcs 5-7 section).
+# Arc 7: The Void's Son (chapters 301-350). Dates: bible/timeline.md (wins). (arcs 5-7 section).
 
 > STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 6 exists as real text and before ch 301 (rule E7). Court scenes stay plain: every argument is one clear claim and one clear answer, no riddles. Style: style-pack.md only.
 

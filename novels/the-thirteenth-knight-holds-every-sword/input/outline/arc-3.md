@@ -1,4 +1,4 @@
-# Arc 3: The Assembly (chapters 101-150; Year 6 autumn, 1 Sept to 20 Dec PR 113). Dates: bible/calendar.md (wins). POV: close third person. Follows arc-2.md and bible/arcs-1.md.
+# Arc 3: The Assembly (chapters 101-150; Year 6 autumn, 1 Sept to 20 Dec PR 113). Dates: bible/timeline.md (wins). POV: close third person. Follows arc-2.md.
 
 
 

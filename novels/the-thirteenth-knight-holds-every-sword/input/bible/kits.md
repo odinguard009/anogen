@@ -25,7 +25,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Tenet.** Void Heir: the Door (Void) and the Gate (Vault). Public reading: a rare twin-Tenet of Argentine blood.
 - **Skills.** Shield Catch (catch a blade on the shield ring; limit: needs a shield in hand). Shadow Swing (a pivot on the front foot; the charge passes and the lance butt hits a joint; limit: the enemy must commit to the charge). Cold Gust (the lance goes through a narrow gap in a guard, a line of cold air behind the point; limit: one exact opening). Shadow Step and Shadow Lock (step through a shadow; limit: only to a shadow he has marked).
 - **Signature.** **[Seam Cut]** (Inead follows the seam its light shows; needs light and a seam).
-- **Unbind.** **[Unbind: Evrin]**, chapter 330. Conviction: a Veil is answered by name, not by silence; he says his middle name aloud as a vow. Effect for 1-5 minutes: the Vacuss Door has no limit on soldiers (all shadows he can see); the Sepiroth Gate has no five-minute limit and a Vault weapon can go into every soldier's hand. Visible sign: every bell in the Academy rings once; the black plate runs gold along the seams. After-state: the Tenet is hollow for one to three days. Permanent loss: the memory of his mother's voice reading him to sleep. Plants: 300 (the middle name heard in the dream), 318 (the Gate's cost named).
+- **Unbind.** **[Unbind: Evrin]**, chapter 330. Conviction: a Veil is answered by name, not by silence; he says his middle name aloud as a vow. Effect for 1-5 minutes: the Vacuss Door has no limit on soldiers (all shadows he can see) and a Vault weapon can go into every soldier's hand (the Gate has no time limit at any time, so what exactly Evrin breaks waits for the owner: proposals.md P2). Visible sign: every bell in the Academy rings once; the black plate runs gold along the seams. After-state: the Tenet is hollow for one to three days. Permanent loss: the memory of his mother's voice reading him to sleep. Plants: 300 (the middle name heard in the dream), 318 (the Gate's cost named).
 - **Spirit.** **[Corvine]**, black mechanical horse. Modes: (1) mount, rideable, calm; (2) armor layer of black barding. Aid: a wound felt at a distance. Mode 3 none (canon).
 - **First on page.** ch 1 (Corvine is not yet seen). Hidden line: Void Heir, reveal ch 175 (Gate), ch 590 (Evrin).
 
@@ -60,7 +60,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Signature.** **[Thessa Rush]** (ch 47).
 - **Unbind.** **[Unbind: Vant]**, chapter 238. Conviction: he goes where he is needed and says so out loud. Effect: Trail shows every path through a city for one minute; Murk and [Nera] move as one. Visible sign: the panther's eyes light. After-state: hollow 1-3 days. Permanent loss: hearing in the left ear. Plants: 150 (the ear), 220 (Felix says where he is going).
 - **Spirit.** **[Murk]**, shadow mechanical panther. Modes: (1) carries [Nera] inside its shadow; (2) low sleek vehicle for night escapes; (3) silent armor layer of dark plate. Aid: the path of a moving figure felt in the dark.
-- **First on page.** ch 5 (Nera comes up from the shadow). Hidden line: Trail depth, ch 238.
+- **First on page.** ch 2 (his "Eaten today?"); [Nera] on his back in ch 8; the panther [Murk] steps out of a wall's shadow in ch 11 (carry-call). Hidden line: Trail depth, ch 238.
 
 ### Clara Belmont
 - **Class and job.** Registered: Mender; Field Healer (systems.md section 11). True reading: same; hidden line wakes ch 480 (Myrrhen).
@@ -93,7 +93,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Signature.** **[Switcheroo]**.
 - **Unbind.** **[Unbind: Vael]**, chapter 318. Conviction: she laughs at the truth and says it. Effect: Mischief swaps every person in her sight; the false Seraphines fill the field and each speaks one true line. Visible sign: the red thread flips on every grip at once. After-state: hollow 1-3 days. Permanent loss: the memory of her first laugh with Felix (ch 147). Plants: 290 (a lie she cannot tell), 310 (the thread).
 - **Spirit.** **[Rusk]**, red mechanical fox. Modes: (1) carries the red hatbox; (2) small racing vehicle for the streets; (3) folding carbine, the back-up to [Liss]. Aid: a lie heard in a crowd.
-- **First on page.** ch 3 (the lake hint is ch 4). Hidden line: none recorded.
+- **First on page.** ch 4 (the lunch tease and the arms class; the lake hint later). Hidden line: none recorded.
 
 ### Ishani of Saravant
 - **Class and job.** Registered: Summoner (arcane). True reading: Niveth's host (Sleepwalker). (systems.md)
@@ -104,7 +104,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Signature.** **[Paper Door]**.
 - **Unbind.** **[Unbind: Ilm]**, chapter 312. Conviction: she sleeps and lets others see her dream. Effect: everyone in sight falls asleep at once and walks her dream; the Paper Door opens for real. Visible sign: [Thalin] uncoils over the camp. After-state: hollow 1-3 days. Permanent loss: she forgets how she falls asleep. Plants: 230 (her fake naps), 300 (a door drawn in a dream).
 - **Spirit.** **[Thalin]**, purple mechanical serpent. Modes: (1) coils round her arm and wrist; (2) coiling sled for the sleepless nights; (3) scale-layer armor over her shoulders. Aid: a dream heard across a camp.
-- **First on page.** ch 6 (Assembly delegate, a comic first look). Hidden line: Niveth, ch 505.
+- **First on page.** Arc 3, ch 109 (the first Assembly sitting). Not scheduled in arc 1. Hidden line: Niveth, ch 505.
 
 ### Tesfane Okoru
 - **Class and job.** Registered: Knight; Grappler, Instructor (systems.md section 11). Job: Iron Fist (thin cloth and iron armor, gauntlets).
@@ -115,7 +115,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Signature.** **[Iron Fist]**.
 - **Unbind.** **[Unbind: Hesk]**, chapter 276. Conviction: he pulls the wounded out, whatever it costs him. Effect: the iron fingers become an iron arm the length of a door; he holds a wall off its hinges while the wounded pass. Visible sign: [Brann] roars once. After-state: hollow 1-3 days. Permanent loss: the warmth of his own iron arm. Plants: 210 (the Undercroft), 260 (the knot in a wound).
 - **Spirit.** **[Brann]**, iron mechanical bear. Modes: (1) mount, slow, for the wounded; (2) iron armor layer on the one forearm (the iron fingers of [Tuun]); (3) iron sled for pulling the injured out of the Undercroft. Aid: a knot felt in a wound.
-- **First on page.** ch 2 (Okoru's brass mark). Hidden line: his Stitch lineage, ch 6.
+- **First on page.** ch 4 (the arms class; his brass mark). Hidden line: his Stitch lineage, ch 6.
 
 ### Hildegard Ostwald
 - **Class and job.** Registered: Sage (proposed; her job is the Training Command's master). True reading: same.
@@ -126,7 +126,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Signature.** **[Iri]** in the ward.
 - **Unbind.** **[Unbind: Mirren]**, chapter 255. Conviction: the rules she writes are kept. Effect: the three orbs hold a ward over a whole district for one hour. Visible sign: grey light from every window. After-state: hollow 1-3 days. Permanent loss: the view of the Academy's east windows. Plants: 200 (a rule she bends), 240 (the orbs strained).
 - **Spirit.** **[Nocte]**, grey mechanical owl. Modes: (1) perches on her chair and carries the orbs [Iri] to their wells; (2) broad wing-layer for flight over the Wall; (3) lamp of grey light. Aid: a ward felt in a room.
-- **First on page.** ch 2 (school head). Hidden line: knows only that Eden hides strength (knowledge.md).
+- **First on page.** not named in the arc 1 outline (the school head is mentioned only); schedule her first scene before ch 57 (the mana orb assessment). Hidden line: knows only that Eden hides strength (knowledge.md).
 
 ### Ilse Brandmeier
 - **Class and job.** Registered: Scholar (proposed). True reading: same.
@@ -162,7 +162,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Signature.** **[Durn]** — the Unbind; signature is the charge.
 - **Unbind.** **[Unbind: Durn]**, chapter 205. Conviction: he laughs at the end and means it. Effect: Sevar opens fully; every knight in a hall is sentenced at once, and nothing he strikes is cut below the hilt. Visible sign: nine bells ring in order. After-state: hollow 1-3 days. Permanent loss: his laugh loses its sound. Plants: 150 (the laugh with no sound), 190 (the grief in Sevar).
 - **Spirit.** **[Grisk]**, brown mechanical bear. Modes: (1) mount, heavy and loud; (2) armor layer on Sevar's chest (the bear head on Sevar); (3) sledge carrying [Garr]. Aid: a grief heard in a house.
-- **First on page.** ch 4 (the sandwich; the sword Sevar). Hidden line: Sevar (the silver) and the grief he hides.
+- **First on page.** ch 28 (Eden's alone-weekend at home; arc 1 outline). Hidden line: Sevar (the silver) and the grief he hides.
 
 ### Bertram Quell
 - **Class and job.** Registered: Knight; Silent Assassin (proposed; former Argent assassin-knight).
@@ -173,7 +173,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Signature.** None on page.
 - **Unbind.** (none) — owner to decide.
 - **Spirit.** (none) — no spirit bond on record.
-- **First on page.** ch 3 (household scene; calls Eden "young master" only in private).
+- **First on page.** ch 28 (household scene; calls Eden "young master" only in private).
 
 ### Greta Vos
 - **Class and job.** Registered: Knight; Paladin (proposed; former Argent shield-captain).
@@ -184,7 +184,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Signature.** None on page.
 - **Unbind.** (none).
 - **Spirit.** (none).
-- **First on page.** ch 3 (the honey-rye bread).
+- **First on page.** ch 28 (the honey-rye bread).
 
 ### King Theodric IV
 - **Class and job.** Registered: Knight; Paladin (proposed; Paladin is the king's job in systems.md section 11 table: not listed).
@@ -195,7 +195,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Signature.** **[Tamu]** drawn once.
 - **Unbind.** **[Unbind: Orrin]**, chapter 343. Conviction: the kill-order is his to refuse. Effect: Tamu leaves its scabbard in the room for one hour; the blade cuts any ward the king touches. Visible sign: the white stag's antler crown lights. After-state: hollow 1-3 days. Permanent loss: his father's face in memory. Plants: 214 (the kill-order named), 330 (Tamu's sheath stands empty).
 - **Spirit.** **[Eilen]**, white mechanical stag. Modes: (1) king's mount, slow and grave; (2) crown-layer of antler plate on the helm; (3) long glaive of white light. Aid: a kill-order felt in the wind.
-- **First on page.** ch 16 (not yet shown). Hidden line: the kill-order, ch 214.
+- **First on page.** ch 9 (the palace debrief; "are you eating?"). Hidden line: the kill-order, ch 214.
 
 ### Ysolde Lisle
 - **Class and job.** Registered: Star Reader (cards; systems.md section 11 table lists her Star Reader job).
@@ -206,7 +206,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Signature.** **[Nyn]** laid on the desk.
 - **Unbind.** **[Unbind: Cathra]**, chapter 322. Conviction: a name is read only with consent. Effect: the one blank card writes a new reading; any name she reads from afar is known in full. Visible sign: the card case opens by itself. After-state: hollow 1-3 days. Permanent loss: she cannot read her own name. Plants: 155 (Liora's letter), 300 (the blank card).
 - **Spirit.** **[Sensu]**, silver mechanical crane. Modes: (1) sits on her desk, carries the card case; (2) paper-thin glider for the palace roofs; (3) card-thrower. Aid: a name read from far away.
-- **First on page.** ch 6 (Form 13-B).
+- **First on page.** ch 3 named in the call-list hook; first scene ch 9 (Form 13-B, the debrief).
 
 ### Liora (dead)
 - **Class and job.** Registered: Valkyrie; Dragon Knight (proposed; she was the Dragon's host before Eden).
@@ -227,7 +227,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Signature.** None on page.
 - **Unbind.** (none).
 - **Spirit.** (none).
-- **First on page.** ch 2 (mentioned; Lysette's mother; the house's shame).
+- **First on page.** ch 10 (her letter to Lysette; the house's shame).
 
 ### Gideon Valdis (Lord Marshal; dead at ch 250)
 - **Class and job.** Registered: General; Warrior (proposed; Wall Army master).
@@ -238,7 +238,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Signature.** None on page.
 - **Unbind.** (none).
 - **Spirit.** (none).
-- **First on page.** Mentioned in arc 1 and arc 5 (dead at ch 250, honoured).
+- **First on page.** Arc 5 (ch 246 on; dead at ch 250, honoured).
 
 ### Admiral Rosalind Mereaux (Navy)
 - **Class and job.** Registered: Storm Caller (proposed; Navy master).
@@ -320,7 +320,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 | Ishani of Saravant | [Unbind: Ilm] | 312 | she sleeps and lets others see her dream | everyone in sight sleeps and walks her dream | how she falls asleep | 230, 300 |
 | Seraphine Aurenmark | [Unbind: Vael] | 318 | she laughs at the truth and says it | Mischief swaps all in sight; each false Seraphine speaks a true line | the memory of her first laugh with Felix | 290, 310 |
 | Ysolde Lisle | [Unbind: Cathra] | 322 | a name is read only with consent | the blank card writes a new reading | her own name | 155, 300 |
-| Eden Aster Argentine | [Unbind: Evrin] | 330 | a Veil is answered by name | no soldier limit; the Gate without a time limit | his mother's voice reading him to sleep | 300, 318 |
+| Eden Aster Argentine | [Unbind: Evrin] | 330 | a Veil is answered by name | no soldier limit (see proposals.md P2) | his mother's voice reading him to sleep | 300, 318 |
 
 Rule: every Unbind is hinted at least ten chapters before (plant column) and the visible sign appears in the scene. After-state for all: the Tenet is hollow for one to three days. Two Unbinds never share a chapter.
 
@@ -359,7 +359,7 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 - **Tenet.** The Void's first gift (proposed).
 - **Skills.** Mirror (copies Eden's stance once; limit: one fight).
 - **Unbind.** (none). **Spirit.** (none).
-- **First on page.** Arc 8.
+- **First on page.** Arc 8, ch 390 (calls Eden a usurper; a hook in arc 7).
 
 ### Oriane, Second Pillar (Commander, Herald)
 - **Class and job.** None registered. True reading: Commander, Herald.
@@ -368,7 +368,7 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 - **Tenet.** Herald's call (proposed).
 - **Skills.** Call to the ranks (limit: one call per battle).
 - **Unbind.** (none). **Spirit.** (none).
-- **First on page.** Arc 6.
+- **First on page.** Arc 9, ch 410 (opened).
 
 ### Ombrevar, Third Pillar (Commander, General)
 - **Class and job.** None registered. True reading: Commander, General.
@@ -377,7 +377,7 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 - **Tenet.** Command (proposed).
 - **Skills.** Muster (limit: needs an army present).
 - **Unbind.** (none). **Spirit.** (none).
-- **First on page.** Arc 6.
+- **First on page.** Arc 8, ch 380 (opened).
 
 ### Kaedros, Fourth Pillar (Knight, Breaker)
 - **Class and job.** None registered. True reading: Knight, Breaker.
@@ -386,7 +386,7 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 - **Tenet.** Breaking (proposed: breaks a ward by touch).
 - **Skills.** Breaker's touch (limit: one object at a time).
 - **Unbind.** (none). **Spirit.** (none).
-- **First on page.** Siege of the Teeth, arc 5 (ch 250 onward).
+- **First on page.** Arc 7, ch 350 (the first siege; opened). Not on page before.
 
 ### Lysandre, Fifth Pillar (Mender, Chill-healer)
 - **Class and job.** None registered. True reading: Mender, Chill-healer.
@@ -422,7 +422,7 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 - **Tenet.** Silent blade (proposed: a cut that makes no sound; the Choir's silence).
 - **Skills.** Silent Cut (limit: one cut per breath).
 - **Unbind.** (none). **Spirit.** (none).
-- **First on page.** Arc 4 (proposed; on page not yet).
+- **First on page.** ch 8 (arc 1; a Pillar from the start; label [Sile] not used yet).
 
 ### Gorrath, Ninth Pillar (Warden, Bulwark)
 - **Class and job.** None registered. True reading: Warden, Bulwark. Does the voices in Felix's and Eden's stories (Pillar roles, arc 7).
@@ -431,7 +431,7 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 - **Tenet.** Bulwark (holds a gate alone; proposed).
 - **Skills.** Hold (limit: he cannot move while he holds).
 - **Unbind.** (none). **Spirit.** (none).
-- **First on page.** Arc 7.
+- **First on page.** ch 8 (arc 1; holds the passage door; label [Brunn] from arc 2).
 
 ### Vesk, Tenth Pillar (Scout, Infiltrator)
 - **Class and job.** None registered. True reading: Scout, Infiltrator. Does disguises for Eden's shadow-soldiers (characters.md).
@@ -440,7 +440,7 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 - **Tenet.** Disguise (proposed: a face worn for a day).
 - **Skills.** Face (limit: a face he has seen).
 - **Unbind.** (none). **Spirit.** (none).
-- **First on page.** Arc 7.
+- **First on page.** ch 3 (arc 1, silent); [Mott] first used in ch 22.
 
 ### Eleventh Pillar, Oreth (unopened; the Gatewarden)
 - **Class and job.** None registered. True reading: Warden, Gatewarden (proposed).
@@ -479,7 +479,7 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 - **Tenet.** None on record.
 - **Skills.** Court craft (no combat skill on record).
 - **Unbind.** (none). **Spirit.** (none).
-- **First on page.** Arc 2 (ch 52ff).
+- **First on page.** Arc 1, ch 25 (admires the Ostrevaal tapestry); arc 2 on.
 
 ### Archduke Halberg (Iron Faction)
 - **Class and job.** None (a politician). Kit: none.
@@ -515,7 +515,7 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 - **Tenet.** Host of Vehra (a throne-bearer; power source, not a kit).
 - **Skills.** None on record.
 - **Unbind.** (none). **Spirit.** (none).
-- **First on page.** Arc 8 onward (proposed).
+- **First on page.** Arc 12 (outline).
 
 ### Kaurveth, the Starving King (fallen god)
 - **Class and job.** Power source, not a kit (creatures.md; Kell is his host from 560).
@@ -524,7 +524,7 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 - **Tenet.** Starving (the Hush's hunger; creatures.md).
 - **Skills.** Feeding (power source; no kit).
 - **Unbind.** (none). **Spirit.** (none).
-- **First on page.** Arc 8 onward.
+- **First on page.** Arc 10 (outline).
 
 ### Sepiroth, Dragon of Heaven's Vault (the Landlord)
 - **Class and job.** Power source, not a kit (the Gate; creatures.md).

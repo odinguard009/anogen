@@ -1,4 +1,4 @@
-# Arc 16: The Void Road (chapters 701-750). Dates: bible/calendar.md (wins).
+# Arc 16: The Void Road (chapters 701-750). Dates: bible/timeline.md (wins).
 
 > STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 15 exists as real text and before ch 701 (rule E7). The Void is strange, so every chapter gets ONE plain picture the reader can see (a road, a door, a table) and one rule. The Pillars' memories are told through speakers and objects, not a lecture. Style: style-pack.md only.
 

@@ -7,7 +7,7 @@ Enemy: the Assembly tribunal (Halberg as witness), the Aurelis Inquisition, the 
 RESOLUTION (ch 350): the tribunal is won by evidence, not force; Inead returns; the king refuses to hand Eden over; Melsche's gift and name are known. Cost: Verandel is isolated and Eden's name is feared.
 HOOK (into arc 8): Hush raft-fleets launch from Ruhnmara; in Eden's shadow a voice he has never heard calls him a usurper (Nihl) (htype: threat).
 
-Fixed anchors: 310 Eden asks Theodora to investigate | 312 cathedral assassins | 322 embargo convoy | 330 Valerius stands against his father's kill-order; Inead returns when Eden confesses the broken rule in open court | 336 Eden answers a threat with silence | 340 the Emperor gave himself, Eden is not the Emperor; no armor in court | 345 the king refuses to hand him over and draws Tamu; Eden bows to him | 350 Kaedros' first siege.
+Fixed anchors: 310 Eden asks Theodora to investigate | 312 cathedral assassins | 322 embargo convoy | 330 Valerius stands against his father's kill-order; Inead returns when Eden confesses the broken rule in open court | 336 Eden answers a threat with silence | 340 the Emperor gave himself, Eden is not the Emperor; no armor in court | 343 the king draws Tamu (Unbind: Orrin); 345 the king refuses to hand him over; Eden bows to him | 350 Kaedros' first siege.
 
 Block 301-305 | Beat: the summons to Solmarch; the world's fear. Payoff: the circle decides to go with him.
 Block 306-310 | Beat: the embargo starts; the Wall is short of food. Payoff: Eden asks Theodora to investigate fairly (310).
@@ -22,7 +22,7 @@ Block 346-350 | Beat: Theodora's findings and Lysette's Witness of the Iron King
 
 Battle mix (aim): flex 312, 350; puzzle 322; strained 340-350 (no force allowed: the fight is evidence).
 Aura: 336; 345.
-Comic chapters: 303, 309, 318, 327, 338.
+Comic chapters: 303, 309, 318 (the comic beat sits inside Seraphine's Unbind test, which is typed battle), 327, 338.
 Armor: Sunward Gilt 312; Lume to Seraphine 330; the king draws Tamu 343 (Unbind), refuses at 345; none in court. Trick 38.
 Growth: Eden says "I'm not fine" to Felix's daily question for the first time (a plain, short scene).
 

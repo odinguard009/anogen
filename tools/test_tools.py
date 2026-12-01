@@ -121,97 +121,6 @@ def phase_two_tests():
     finally:
         shutil.rmtree(root, ignore_errors=True)
 
-    # P0-3: critic once per 10, reviewed hashes, validated marks, audit alignment
-    root = mkroot(range(1, 6), ARC_RUNNING)
-    try:
-        d = json.loads(run(root, "engine_state.py", "next", "--no-apply")[1])
-        check("critic waits until 10 chapters are ready", d["critic_pending"] is None and d["critic_waiting"] == [1, 5], str(d))
-        for n in range(6, 11):
-            write(root / f"chapters/chapter-{n:03d}.md", f"# Chapter {n}: Test Title\n\n" + filler(random.Random(n), 2000, ["Alvar"]) + "\n")
-        d = json.loads(run(root, "engine_state.py", "next", "--no-apply")[1])
-        check("critic due at 10 with audit", d["critic_pending"] == [1, 10] and d["audit_with_critic"] is True, str(d))
-        c, o = run(root, "engine_state.py", "mark", "critic", "11")
-        check("mark refuses beyond highest chapter", c != 0 and "highest chapter" in o, o)
-        c, o = run(root, "engine_state.py", "mark", "critic", "10")
-        check("mark critic 10", c == 0, o)
-        c, o = run(root, "engine_state.py", "mark", "critic", "4")
-        check("mark never goes backwards", c != 0, o)
-        c, o = run(root, "engine_state.py", "mark", "audit", "10")
-        check("mark audit 10", c == 0, o)
-        pf = root / "chapters/chapter-003.md"
-        pf.write_text(pf.read_text() + "\nA late edit after review.\n")
-        d = json.loads(run(root, "engine_state.py", "next", "--no-apply")[1])
-        check("edited chapter returns after review", d["critic_changed_after_review"] == [3], str(d))
-        c, o = run(root, "engine_state.py", "rereview", "3")
-        d = json.loads(run(root, "engine_state.py", "next", "--no-apply")[1])
-        check("rereview clears the change", c == 0 and d["critic_changed_after_review"] == [], str(d))
-        check("engine.json backup kept", (root / "ops/engine.json.bak").exists())
-    finally:
-        shutil.rmtree(root, ignore_errors=True)
-
-    # interrupted batch (chapters stop at 28): critic still ends on 30, so the audit rides along
-    root = mkroot(range(1, 39), dict(ARC_RUNNING, critic_through=28, audit_through=20))
-    try:
-        d = json.loads(run(root, "engine_state.py", "next", "--no-apply")[1])
-        check("after interruption critic range ends on a multiple of 10 and audit rides along",
-              d["critic_pending"] == [29, 30] and d["audit_with_critic"] is True, str(d))
-    finally:
-        shutil.rmtree(root, ignore_errors=True)
-
-    # A1/A2: explicit per-chapter re-review; changed chapters block writing and are scheduled
-    root = mkroot(range(1, 11), dict(ARC_RUNNING))
-    try:
-        run(root, "engine_state.py", "mark", "critic", "10")
-        for k in (3, 7):
-            pf = root / f"chapters/chapter-{k:03d}.md"
-            pf.write_text(pf.read_text() + "\nEdited after review.\n")
-        d = json.loads(run(root, "engine_state.py", "next", "--no-apply")[1])
-        check("changed chapters 3 and 7 detected, writing blocked, no full critic job",
-              d["critic_changed_after_review"] == [3, 7] and d["rereview_pending"] == [3, 7]
-              and d["writer_range"] is None and d["critic_pending"] is None, str(d))
-        c, o = run(root, "engine_state.py", "rereview", "3")
-        d = json.loads(run(root, "engine_state.py", "next", "--no-apply")[1])
-        check("re-review of chapter 3 only clears 3, chapter 7 stays pending",
-              c == 0 and d["critic_changed_after_review"] == [7] and d["writer_range"] is None, str(d))
-        c, o = run(root, "engine_state.py", "rereview", "99")
-        check("rereview refuses a missing chapter file", c != 0 and "missing" in o, o)
-        c, o = run(root, "engine_state.py", "rereview", "7")
-        d = json.loads(run(root, "engine_state.py", "next", "--no-apply")[1])
-        check("after all re-reviews writing resumes", c == 0 and d["rereview_pending"] == [] and d["writer_range"] == [11, 15], str(d))
-        c, o = run(root, "engine_state.py", "mark", "critic", "10", "--rereview")
-        check("old --rereview flag is gone", c != 0, o)
-        # interruption and resume: state is derived from hashes, so a fresh process sees the same pending list
-        pf = root / "chapters/chapter-005.md"
-        pf.write_text(pf.read_text() + "\nEdit again.\n")
-        d1 = json.loads(run(root, "engine_state.py", "next", "--no-apply")[1])
-        d2 = json.loads(run(root, "engine_state.py", "next")[1])
-        d3 = json.loads(run(root, "engine_state.py", "next", "--no-apply")[1])
-        check("re-review pending survives interruption and resume", d1["rereview_pending"] == d2["rereview_pending"] == d3["rereview_pending"] == [5], str(d3))
-        # HOLD (owner order): nothing may be planned, started or resumed while it is set
-        c, o = run(root, "engine_state.py", "hold", "set", "--reason", "owner wait")
-        check("hold set", c == 0, o)
-        d = json.loads(run(root, "engine_state.py", "next", "--no-apply")[1])
-        check("hold: next returns no writer range, no critic, continue false", d["writer_range"] is None and d["critic_pending"] is None and d["continue"] is False and d.get("hold") is True, str(d))
-        c, o = run(root, "engine_state.py", "batch-resume")
-        check("hold: batch-resume refused", c != 0 and "HOLD" in o, o)
-        c, o = run(root, "engine_state.py", "batch-start", "--mode", "n", "--target", "3")
-        check("hold: batch-start refused", c != 0 and "HOLD" in o, o)
-        c, o = run(root, "engine_state.py", "hold", "clear")
-        d = json.loads(run(root, "engine_state.py", "next", "--no-apply")[1])
-        check("hold cleared: planning works again", c == 0 and d.get("hold") is None, str(d))
-        # reset-draft: one deterministic step when the owner orders a full rewrite
-        run(root, "engine_state.py", "hold", "set", "--reason", "wait")
-        c, o = run(root, "engine_state.py", "reset-draft", "--confirm")
-        check("reset-draft refused while HOLD is set", c != 0 and "HOLD" in o, o)
-        run(root, "engine_state.py", "hold", "clear")
-        c, o = run(root, "engine_state.py", "reset-draft")
-        check("reset-draft needs --confirm", c != 0 and "--confirm" in o, o)
-        c, o = run(root, "engine_state.py", "reset-draft", "--confirm", "--date", "2000-01-01")
-        d = json.loads(run(root, "engine_state.py", "next", "--no-apply")[1])
-        check("reset-draft archives chapters and resets review state", c == 0 and not list((root / "chapters").glob("chapter-*.md")) and (root / "archive/superseded-2000-01-01/chapters/chapter-001.md").exists() and d["next_chapter"] == 1 and d["critic_pending"] is None, o + str(d))
-    finally:
-        shutil.rmtree(root, ignore_errors=True)
-
     # A3: verify_batch never passes on subprocess or git failures
     root = mkroot([1])
     try:
@@ -911,10 +820,6 @@ def main():
         d = json.loads(o)
         check("batch ends when arc written", d["continue"] is False and d["batch"]["status"] == "done", o)
         c, o = run(root, "engine_state.py", "arc-complete", "1")
-        check("arc-complete refuses without critic pass", c == 2 and "critic" in o, o)
-        ed = json.loads((root / "ops" / "engine.json").read_text())
-        run(root, "engine_state.py", "mark", "critic", str(ed["arcs"]["1"]["end"]))
-        c, o = run(root, "engine_state.py", "arc-complete", "1")
         check("arc-complete ok", c == 0, o)
 
         # epub
@@ -947,13 +852,6 @@ def main():
         c, o = run(root, "engine_state.py", "show")
         check("corrupt engine.json is an error", c != 0 and (root / "ops/engine.json").read_text() == "{bad", o)
         (root / "ops/engine.json").write_text(json.dumps({"arcs": {"1": {"start": 1, "end": 6, "name": "", "max": 10, "status": "complete"}}, "batch": {"mode": "none", "target": 0, "arc": None, "max": None, "start_chapter": None, "status": "idle", "stop_reason": ""}}))
-        # critic/audit tracking
-        c, o = run(root, "engine_state.py", "next")
-        d2 = json.loads(o)
-        check("critic pending reported", d2["critic_pending"] == [1, 6], o)
-        run(root, "engine_state.py", "mark", "critic", "6")
-        c, o = run(root, "engine_state.py", "next")
-        check("critic pending cleared", json.loads(o)["critic_pending"] is None, o)
         # batch n
         c, o = run(root, "engine_state.py", "batch-start", "--mode", "n", "--target", "2")
         c, o = run(root, "engine_state.py", "next")

@@ -45,7 +45,7 @@ def main():
     except Exception:
         pass
     print("hold:", "YES - write nothing; only the owner clears it (see AGENTS.md)" if hold else "no")
-    for k in ("next_chapter", "writer_range", "critic_pending", "critic_changed_after_review", "reason"):
+    for k in ("next_chapter", "writer_range", "reason"):
         if k in nx:
             print(f"{k}: {nx[k]}")
     if (nx.get("next_chapter") or 2) <= 1:
@@ -72,10 +72,6 @@ def main():
         print("NEXT: HOLD is active. Write nothing. Tell the owner the hold reason in 3 lines.")
     elif errs:
         print("NEXT: fix the ERROR lines above first (they are rule breaks, not opinions), then run this again.")
-    elif nx.get("critic_changed_after_review"):
-        print("NEXT: re-review the changed chapters (AGENTS.md step 3), then `engine_state.py rereview ...`.")
-    elif nx.get("critic_pending"):
-        print("NEXT: run the critic stage on critic_pending before writing more.")
     elif nx.get("writer_range") and nx.get("continue"):
         print("NEXT: write chapters", nx["writer_range"], "(Production flow, AGENTS.md). Minimum 2000 words each.")
     else:

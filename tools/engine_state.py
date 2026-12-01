@@ -7,9 +7,6 @@ Usage:
   engine_state.py arc-complete K          # release gate: all chapters of the arc must exist
   engine_state.py batch-start --mode n --target N
   engine_state.py batch-start --mode arc --arc K [--max M]
-  engine_state.py mark critic|audit N     # critic/audit done through chapter N (validated; records chapter hashes)
-  engine_state.py rereview C [C ...]      # critic re-reviewed exactly these chapters (already reviewed, now edited); nothing else is blessed
-  engine_state.py baseline-reviewed       # owner-accepted: record current hashes for chapters 1..critic_through
   engine_state.py batch-resume            # continue a stopped batch (keeps start/target)
   engine_state.py batch-stop --reason TEXT [--status stopped|done]
   engine_state.py next [--no-apply]       # what to do next (updates batch status when a batch ends unless --no-apply)
@@ -26,9 +23,6 @@ DEFAULT = {
     "arcs": {},
     "batch": {"mode": "none", "target": 0, "arc": None, "max": None,
               "start_chapter": None, "status": "idle", "stop_reason": ""},
-    "critic_through": 0,
-    "audit_through": 0,
-    "reviewed": {},
 }
 
 
@@ -38,9 +32,8 @@ def load():
         d = copy.deepcopy(DEFAULT)
     d.setdefault("arcs", {})
     d.setdefault("batch", copy.deepcopy(DEFAULT["batch"]))
-    d.setdefault("critic_through", 0)
-    d.setdefault("audit_through", 0)
-    d.setdefault("reviewed", {})
+    for k in ("critic_through", "audit_through", "reviewed"):  # retired review gate (owner order 2026-12-01)
+        d.pop(k, None)
     return d
 
 
@@ -63,10 +56,7 @@ def compute_next(apply=False):
     if hold:
         # HOLD (owner order): nothing may be written or reviewed until the owner clears it
         return {"next_chapter": next_chapter_number(), "continue": False, "reason": "HOLD: " + hold,
-                "hold": True, "batch": d["batch"], "arc": None, "writer_range": None, "gap_note": "",
-                "critic_pending": None, "critic_waiting": None, "critic_changed_after_review": [],
-                "rereview_pending": [], "rereview_blocks_writing": False,
-                "audit_with_critic": False, "audit_due_at": None}
+                "hold": True, "batch": d["batch"], "arc": None, "writer_range": None, "gap_note": ""}
     n = next_chapter_number()
     b = d["batch"]
     arc = None
@@ -122,29 +112,8 @@ def compute_next(apply=False):
         writer_range = [n, end_]
     elif not cont and b["status"] not in ("running",) and reason.startswith("no running batch"):
         writer_range = [n, n]  # single-chapter mode
-    ct = d.get("critic_through", 0)
-    span = setting_int("critic_span")
-    boundary = (ct // span + 1) * span
-    end_c = min(hi, boundary)
-    running = b["status"] == "running" and cont
-    arc_done = bool(arc) and hi >= arc["end"]
-    critic_due = hi > ct and (hi >= boundary or not running or arc_done)
-    critic_pending = [ct + 1, end_c] if critic_due else None
-    critic_waiting = [ct + 1, hi] if (hi > ct and not critic_due) else None
-    reviewed = d.get("reviewed", {})
-    changed = [k for k in sorted(existing) if k <= ct and str(k) in reviewed and reviewed[str(k)] != file_hash(chapter_path(k))]
-    if changed:
-        writer_range = None  # changed chapters are an editorial task that must run before more writing
-    at = d.get("audit_through", 0)
-    audit_missed = (ct // 10) * 10 if (ct // 10) * 10 > at else None
-    audit_with_critic = bool(critic_pending) and critic_pending[1] % 10 == 0 and critic_pending[1] > at
     return {"next_chapter": n, "continue": cont, "reason": reason, "batch": b, "arc": arc,
-            "writer_range": writer_range, "gap_note": gap_note,
-            "critic_pending": critic_pending, "critic_waiting": critic_waiting,
-            "critic_changed_after_review": changed,
-            "rereview_pending": changed,
-            "rereview_blocks_writing": bool(changed),
-            "audit_with_critic": audit_with_critic, "audit_due_at": audit_missed}
+            "writer_range": writer_range, "gap_note": gap_note}
 
 
 def main():
@@ -153,9 +122,6 @@ def main():
     sub.add_parser("show")
     p = sub.add_parser("next")
     p.add_argument("--no-apply", action="store_true", help="pure read: do not update batch status")
-    sub.add_parser("baseline-reviewed")
-    p = sub.add_parser("rereview")
-    p.add_argument("chapters", type=int, nargs="+")
     p = sub.add_parser("arc-plan")
     p.add_argument("arc", type=int)
     p.add_argument("--start", type=int, required=True)
@@ -176,9 +142,6 @@ def main():
     p = sub.add_parser("hold")
     p.add_argument("action", choices=["set", "clear", "show"])
     p.add_argument("--reason", default="")
-    p = sub.add_parser("mark")
-    p.add_argument("what", choices=["critic", "audit"])
-    p.add_argument("chapter", type=int)
     p = sub.add_parser("batch-stop")
     p.add_argument("--reason", required=True)
     p.add_argument("--status", choices=["stopped", "done"], default="stopped")
@@ -221,14 +184,6 @@ def main():
         if miss:
             print(f"Arc {a.arc} is NOT complete. Missing chapters: {miss[:20]}")
             sys.exit(2)
-        if d.get("critic_through", 0) < arc["end"]:
-            print(f"Arc {a.arc} NOT released: critic pass done only through chapter {d.get('critic_through', 0)} (need {arc['end']}).")
-            sys.exit(2)
-        stale = [k for k in range(arc["start"], arc["end"] + 1)
-                 if str(k) in d.get("reviewed", {}) and d["reviewed"][str(k)] != file_hash(chapter_path(k))]
-        if stale:
-            print(f"Arc {a.arc} NOT released: chapters changed after their critic review: {stale[:20]}")
-            sys.exit(2)
         arc["status"] = "complete"
         save(d)
         print(f"Arc {a.arc} marked complete (release gate open).")
@@ -264,12 +219,10 @@ def main():
             else:
                 shutil.move(str(path), str(target))
             moved += 1
-        d["critic_through"], d["audit_through"], d["reviewed"] = 0, 0, {}
         d["batch"] = copy.deepcopy(DEFAULT["batch"])
         for arc in d["arcs"].values():
             arc["status"] = "planned"
         save(d)
-        (OPS / "scores.csv").write_text("chapter,tension,surprise,emotion,battle_clarity,voice,freshness\n", encoding="utf-8")
         (STORY / "variety_log.json").write_text("[]\n", encoding="utf-8")
         for name in ("ctx-cache.json", "memory.sqlite"):
             f = OPS / name
@@ -297,46 +250,6 @@ def main():
                           "start_chapter": n, "status": "running", "stop_reason": ""}
         save(d)
         print("Batch started at chapter", n)
-    elif a.cmd == "mark":
-        key = a.what + "_through"
-        cur = d.get(key, 0)
-        hi = (chapter_files() or [(0, None)])[-1][0]
-        if a.chapter > hi:
-            sys.exit(f"cannot mark {a.what} through {a.chapter}: highest chapter is {hi}")
-        if a.chapter < cur:
-            sys.exit(f"{key} is already {cur}; marks never go backwards (use 'rereview C ...' for edited chapters)")
-        if a.what == "audit" and a.chapter > d.get("critic_through", 0):
-            sys.exit(f"audit cannot pass the critic: critic_through is {d.get('critic_through', 0)}")
-        if a.what == "critic":
-            miss = [k for k in range(cur + 1, a.chapter + 1) if not chapter_path(k).exists()]
-            if miss:
-                sys.exit(f"cannot mark critic: missing chapters {miss[:10]}")
-            rev = d.setdefault("reviewed", {})
-            for k in range(cur + 1, a.chapter + 1):
-                rev[str(k)] = file_hash(chapter_path(k))
-        d[key] = max(cur, a.chapter)
-        save(d)
-        print(f"{a.what} done through chapter {d[key]}")
-    elif a.cmd == "rereview":
-        rev = d.setdefault("reviewed", {})
-        ct = d.get("critic_through", 0)
-        bad = sorted({k for k in a.chapters if not chapter_path(k).exists()})
-        if bad:
-            sys.exit(f"cannot re-review: missing chapter files {bad[:10]}")
-        bad = sorted({k for k in a.chapters if k > ct})
-        if bad:
-            sys.exit(f"cannot re-review chapters {bad[:10]}: not reviewed yet (critic_through is {ct}); use 'mark critic'")
-        for k in sorted(set(a.chapters)):
-            rev[str(k)] = file_hash(chapter_path(k))
-        save(d)
-        print("re-reviewed (hashes updated) only:", sorted(set(a.chapters)))
-    elif a.cmd == "baseline-reviewed":
-        rev = d.setdefault("reviewed", {})
-        for k in range(1, d.get("critic_through", 0) + 1):
-            if chapter_path(k).exists():
-                rev[str(k)] = file_hash(chapter_path(k))
-        save(d)
-        print(f"recorded current text of chapters 1-{d.get('critic_through', 0)} as reviewed (owner-accepted baseline)")
     elif a.cmd == "batch-resume":
         b = d["batch"]
         if b["mode"] == "none" or b["status"] not in ("stopped", "running"):

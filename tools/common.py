@@ -57,7 +57,6 @@ DEFAULTS = {
     "arc_max": "60",
     "novel_min_chapters": "600",
     "novel_max_chapters": "1000",
-    "critic_span": "10",
 }
 
 _CH_RE = re.compile(r"^chapter-(\d+)\.md$")
@@ -270,3 +269,9 @@ def canon_tokens():
                 toks.add(t)
     return toks
 
+
+
+def novel_cfg():
+    """The active novel's machine rules (story/world-lock.json). Keys used by engine tools: cast (main character names),
+    surname_exempt, monster_main_name. Missing file or key = empty, so a new novel needs no engine edit."""
+    return load_json(STORY / "world-lock.json", {}) or {}

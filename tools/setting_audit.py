@@ -70,7 +70,7 @@ def rules():
         terms.append((r"\b" + w + r"\b", f"era word '{w}' (world-lock section 2)"))
     for m in lock.get("banned_monster_names", []):
         # whole words only; "the Ash" must not hit "the Ashen Crowns", "the Grey" must not hit a named place such as "the Grey Sea"
-        terms.append((r"\b" + re.escape(m) + r"\b(?!en)(?! [A-Z])", f"banned monster name '{m}' -> Hushborn kinds"))
+        terms.append((r"\b" + re.escape(m) + r"\b(?!en)(?! [A-Z])", f"banned monster name '{m}' -> {lock.get('monster_main_name', 'the fixed kind names')} kinds"))
     terms.append((r"\b(China|Chinese|Europe|European|Africa|African|America|American|Asian?)\b", "real-world place name (never on the page)"))
     terms.append((r"\b(18\d0s|19[0-79]0s)\b", "wrong era number (the world is 1980s plus mana)"))
     for pat in facts.get("retired", []):

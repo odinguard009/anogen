@@ -7,7 +7,7 @@ Every row carries provenance (source = file:line) and the hash of its source fil
 Usage:
   memory_index.py update                      index files whose hash changed (all on first run); prints counts
   memory_index.py rebuild                     drop and rebuild everything
-  memory_index.py query [--text "..."] [--chars "Eden,Lysette"] [--chapter N] [--near K] [--arc K] [--type T] [--status S]
+  memory_index.py query [--text "..."] [--chars "Anna,Ben"] [--chapter N] [--near K] [--arc K] [--type T] [--status S]
                         [--limit 12]          rows with provenance (type, chapter, arc, characters, status, source)
   memory_index.py stats                       rows per type
   memory_index.py arc-digest K [--write]      rolling digest of an arc: first sentence of each chapter summary (deterministic)

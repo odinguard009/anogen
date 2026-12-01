@@ -15,10 +15,10 @@ import json
 import re
 import sys
 
-from common import STORY, chapter_files, read
+from common import STORY, chapter_files, read, novel_cfg
 
 CFG = STORY / "bible" / "romance-pairs.json"
-NAMES = ("Eden", "Lysette", "Rowan", "Clara", "Felix", "Seraphine", "Valerius", "Ishani")
+NAMES = tuple(novel_cfg().get("cast", []))
 
 
 def load():

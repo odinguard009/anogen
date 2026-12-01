@@ -9,7 +9,7 @@ import sys
 from pathlib import Path
 
 from common import (STORY, TOOLS, body_text, canon_tokens, chapter_files, clean_body, heading_issue,
-                     read, sentences, setting_int, settings, words)
+                     novel_cfg, read, sentences, setting_int, settings, words)
 
 STOP = set("""a an the and or but if then so of to in on at by for with from as is are was were be been being
 it its he she they them his her their i me my we us our you your this that these those there here not no
@@ -109,7 +109,7 @@ def plain_check(num, body):
     TITLE_WORDS = {"The", "A", "An", "Lord", "Dame", "Sir", "Lady", "Count", "Prince", "Princess", "King", "Queen", "Master", "Doctor"}
     for m in re.finditer(r"\*\*([A-Z][a-z]+)(?: [A-Z][a-z]+)* ([A-Z][a-z]+)\*\*", chars):
         first, last = m.group(1), m.group(2)
-        if first in TITLE_WORDS or last in TITLE_WORDS or first == "Eden" or last == "Okoru":
+        if first in TITLE_WORDS or last in TITLE_WORDS or first in _EXEMPT or last in _EXEMPT:
             continue
         uses = [x.start() for x in re.finditer(rf"\b{last}\b", body)]
         if not uses:
@@ -149,7 +149,9 @@ def plain_check(num, body):
 
 _ABBREV = {"mr", "mrs", "ms", "dr", "st", "vs", "etc", "no"}
 _REPEAT_OK = {"had", "that", "is", "very", "no", "so", "ha", "knock", "tick", "boom", "well", "bye", "yes", "now"}
-_NAMES = r"Rowan|Eden|Lysette|Felix|Valerius|Clara|Okoru|Seraphine|Harman"
+_CFG = novel_cfg()
+_NAMES = "|".join(re.escape(x) for x in _CFG.get("cast", [])) or "(?!)"
+_EXEMPT = set(_CFG.get("surname_exempt", []))
 
 
 def syntax_check(body, wc):

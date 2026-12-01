@@ -76,7 +76,6 @@ def main():
             target.write_bytes(old)
         sys.exit("not promoted:\n" + "\n".join(problems))
     draft.unlink()
-    run(["tools/engine_state.py", "rereview", str(n)])
     print(f"RESULT: PASS chapter {n} promoted ({len(new.split())} words)")
 
 

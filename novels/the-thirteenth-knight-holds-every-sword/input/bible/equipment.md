@@ -41,7 +41,7 @@ Rule 3 (modern setting, 1980s level plus mana engineering):
 
 **Rule 4 (look and aura, owner order 2026-11-29).** Every armor, weapon, spirit beast, technique, ability and Unbind must look cool and carry AURA: a visible presence that others can see or feel. Aura is a faint light, a shimmer in the air, a hum, a cold pressure, a shadow that bends, a line of gold. Show the aura once at first use (1-2 plain sentences, what the eye sees and what the body feels) and keep a short sign of it every time after. Use simple English words: bright, dark, cold, gold line, flash, hum. Never cute, never clumsy. Eden's gear comes first: sharp, quiet, deadly, and beautiful in its black and gold. weapons are modern where the job allows it (mana-lock guns, a rifle, a riot shield and baton, a submachine gun). Traditional blades and bows stay only where a character's canon needs them (Valerius's greatsword, Okoru's iron, the Duke's axe, Eden's lance).
 
-Shape canon: **[Exa]** opens into a TALL black shield, not a round one. **[Thessa]** is the round shield. **[Inead]** is a cluster of bright light that shines like a swarm of gold motes around a plain grey grip. **[Umra]** is black plate with a faint gold line along every seam and the edge of the helm, a narrow helm slit, and a white thread where a face should be. Older wording "tray-sized door-shield" and "small black shield" for Exa is superseded.
+Shape canon: **[Exa]** opens into a TALL black shield, not a round one. **[Thessa]** is the round shield. **[Inead]** is a cluster of bright light made of many small gold points around a plain grey grip. **[Umra]** is black plate with a faint gold line along every seam and the edge of the helm, a narrow helm slit, and a white thread where a face should be. Older wording "tray-sized door-shield" and "small black shield" for Exa is superseded.
 
 #### Eden
 
@@ -87,7 +87,7 @@ Plain first-use sentences to use on the page:
 
 Spirit beasts are mechanical magical animals. They are called only when needed and are not kept on the armor. Each has a base form plus at most two transform modes (mount, armor layer, vehicle, or weapon). No spirit has a human-shaped mode. Eden's [Corvine] has only its mount form and its armor layer. Each spirit's style is set by its knight.
 
-Plain first-use sentence for the beast: one sentence of what it looks like and what it does when it comes, for example "The black horse came out of the dark, plates cold and quiet, and its eyes lit like two lamps." Never a list of its modes in narration.
+Plain first-use sentence for the beast: one sentence of what it looks like and what it does when it comes, for example "The black horse came out of the dark, plates cold and quiet, and its eyes lit up." Never a list of its modes in narration.
 
 #### First-use plan
 

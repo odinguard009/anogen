@@ -7,7 +7,7 @@ Kind: ORDER | Owns: the owner's original request and size limits, in the owner's
 - Fantasy world that may imitate and modify ideas from existing works (owner order 2026-11-25).
 - Korean web-novel / Japanese light-novel feel. Language of the story: English.
 - Audience: minimum age 15. Most readers are not native English speakers, including readers with few English resources. Use common words only; see input/style/audience.md and profile.md.
-- Never boring: twists planted early, heartfelt moments, heart-pounding scenes.
+- Never boring: twists planted early, moments that touch the reader, scenes that are tense and fast.
 
 ## Protagonist
 - Close third person, past tense (owner order 2026-11-26; narrator may add one short plain remark, style-pack.md): the camera follows Eden from outside. He is flat: he feels little and late, so the narration shows actions, objects and others' reactions, never his feelings. Fights are shown like a tactician's plan.
@@ -27,11 +27,11 @@ Kind: ORDER | Owns: the owner's original request and size limits, in the owner's
 
 ## Battles
 - Detailed, exciting, varied. Different tactic, terrain and stake each time.
-- Eden commands shadow soldiers like a general (Holy Emperor-style structure); see bible/systems.md 15b. No human is killed by them.
+- Eden commands shadow soldiers and gives them clear orders; see bible/systems.md 15b. No human is killed by them.
 - Lysette fights with TWO SHORT GUNS, not batons (owner order 2026-11-29). **[Rill]** places a heavy slug where Witness showed the spot; the gun never decides the fight.
 - Exa opens into a TALL IXA-style shield, not a round one. Owner additions: input/bible/index.md; gear: input/bible/equipment.md; enemies: input/bible/creatures.md; letters and grammar: input/style/capitalization.md.
 
 ## Premise, protagonist and world (settled)
 - Premise / seed idea: Owner's idea, developed in input/bible/premise.md and input/outline/series.md (invaded 3x-Earth world, Hallowcrest academy, secret Thirteenth Vigil).
 - Protagonist name and background: Eden Aster Argentine, 18, public name Eden Wren (mother's cover surname); Year 5 rooftop sleeper, always rank 7-9; hidden Argentine heir; sole member of the Thirteenth Vigil; half-Valkyrie kept alive by the Emperor of Void's essence; holds Vacuss Door and Sepiroth Gate.
-- Core world hook: Elysmar, a planet that is NOT Earth, with land and sea laid out like Earth's and three times larger; the Hush has eaten 30% from the south pole; the Iron King's summoning of the Emperor of Void still shapes politics; 13 nations fight over the last Crown Wells; the Ashen Crowns wage terror; Veils wear human faces.
+- Core world hook: Elysmar, a planet that is NOT Earth, with land and sea shaped like Earth's, but three times larger; the Hush has eaten 30% from the south pole; the Iron King's summoning of the Emperor of Void still shapes politics; 13 nations fight over the last Crown Wells; the Ashen Crowns wage terror; Veils wear human faces.

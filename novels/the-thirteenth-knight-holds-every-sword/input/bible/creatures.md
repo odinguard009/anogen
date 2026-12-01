@@ -162,7 +162,7 @@ Ten floors, one per Sovereign's seal: 1-3 by ch 200, 4-6 at Heaven Gate (420-445
 - Every Throne has a Toll that grows with use, tied to its domain.
 - On a host's death the god passes to the nearest resonant mortal (Tenet theme close to the domain). States therefore run "succession hunts": tracking hosts, grooming candidates, and staging deaths near a prepared successor. This is the darkest politics on Elysmar.
 - A host is not possessed. Will against will: strong hosts master their god; weak hosts are steered.
-- Known Thrones are strategic deterrents, like fortresses that walk.
+- Known Thrones deter war: nations fear them the way they fear a moving fortress.
 
 #### The hosts
 1. **Eden Aster Argentine** (Verandel, 18). Melchsee (by gift, unique) + Sepiroth (Gate, passed from his mother Liora, its previous host, at her death). Vacuss Door and Sepiroth Gate. Toll: the Frost; core drain. Known: see secrets.md. The only person ever to hold two.
@@ -192,7 +192,7 @@ Arc 9 Heaven Gate: The Vault and arc 10 Heaven Gate: The Trial (Sepiroth's court
 2. **Husk class** (dog to horse): Husks, small Choirs. Fought by: shield lines, crossbows, Ward-plate squads of five (Lances), fire.
 3. **Ravager class** (elephant to house): armoured brutes that smash walls; large Choirs. Fought by: Wall Army force walls, Engineer Corps ballistae ("veinspears"), Air Cavalry lance charges at the joints.
 4. **Wallbreaker class** (castle size, 30-60 m): siege beasts and living Mawgates. Fought by: mines and counter-tunnels (Engineer Corps), Mage Corps siege spells, concentrated veinspear batteries, orders working together.
-5. **Colossus class** (100-200 m): walking or swimming kaiju-scale bodies that change a battle by existing; they carry Husk swarms like fleas and silence for kilometres. Fought by: coalitions, terrain (straits, mountains, deep water), god-hosts, Eden.
+5. **Colossus class** (100-200 m): walking or swimming kaiju-scale bodies that change a battle by existing; they carry Husk swarms on their bodies and silence for kilometres. Fought by: coalitions, terrain (straits, mountains, deep water), god-hosts, Eden.
 6. **Titan class** (300 m and more): mountain-walkers, named, each a piece of Kaurveth's body grown independent. Nine known. Fought by: whole fronts.
 7. **Sovereign scale**: Kaurveth's body itself (finale).
 
@@ -214,7 +214,7 @@ Minds: Veils (scouts) < Hierarchs (generals, seven) < Kaurveth. Bodies: Husks < 
 5. **Lament** (Titan, the Choir of Choirs): its song can erase a nation's voice. The pole, ch 594-598.
 5b. **Gravemother** (Titan, sea): a whale-mountain that drinks tides; rises under Jayavara, ch 615-620.
 5c. **Cinderback** (Titan, land): a burning grey ridge that walks across the Endless Grass, ch 628-632.
-5d. **The Weeping Crown** (Titan, land): carries a ruined city on its back like a crown; walks on Norhaven, ch 642-646.
+5d. **The Weeping Crown** (Titan, land): carries a ruined city on its back; walks on Norhaven, ch 642-646.
 6. **The Hollow Gate** (Titan that is a living Wound-mouth): ch 782-786, before Kaurveth's body.
 7. **Kaurveth's body** (Sovereign scale): ch 786-790.
 Colossus skirmishes also at 223 (a Wallbreaker at the Teeth), 296 (Ashen Highlands), 365 (sea), 470 (Skyspine), 566 and 578 (polar fronts).
@@ -284,7 +284,7 @@ NAMING (owner order 2026-12-01; input/rules/world-lock.md section 3): the main n
 3. So they hunt the vessel. Veils are scouts. The front deliberately stalls before Verandel: Kaurveth wants the essence intact, and the Hush fears the Void it was crushed under (reveal ch 230).
 
 #### Spread
-Through mana veins in rock, like frost through cracks. Fast on land, very slow over deep ocean. Land bridges and straits are where wars are fought.
+It moves through the mana veins in rock. Fast on land, very slow over deep ocean. Land bridges and straits are where wars are fought.
 
 #### Hierarchy (size classes and named titans: bible/creatures.md)
 - Husks: dog-to-horse sized, grey, many-jointed, eyeless swarmers.
@@ -305,7 +305,7 @@ Through mana veins in rock, like frost through cracks. Fast on land, very slow o
 
 
 #### Veil look and manner (owner order 2026-11-25; use from ch 3)
-A Veil looks right at first and wrong the longer you watch. Skin like paper; one fixed smile; the mouth and voice slip out of step by a beat, like a bad telephone line. Its shadow is its true body: flat on the floor when the Veil is calm, but it lags behind the person's movements, and when the Veil feeds or is angry the shadow lifts off the ground in ribbons. Veils take voices as well as shadows: a feeding Veil can speak in a layered chord of the voices it has drunk (the dead say its sentences). Telephone exchanges and lines are its hunting ground: it copies voices from calls and lures the next victim ("Your mother rang. Come to the exchange"). In Inead's gold light the person's skin turns to glass and the true body shows, grey, many-jointed, eyeless. Its death: the voices stop one by one, then grey dust.
+A Veil looks right at first and wrong the longer you watch. Skin like paper; one fixed smile; the mouth and voice come one beat late. Its shadow is its true body: flat on the floor when the Veil is calm, but it lags behind the person's movements, and when the Veil feeds or is angry the shadow lifts off the ground in ribbons. Veils take voices as well as shadows: a feeding Veil can speak in a layered chord of the voices it has drunk (the dead say its sentences). Telephone exchanges and lines are its hunting ground: it copies voices from calls and lures the next victim ("Your mother rang. Come to the exchange"). In Inead's gold light the person's skin turns to glass and the true body shows, grey, many-jointed, eyeless. Its death: the voices stop one by one, then grey dust.
 
 #### Public silence (owner order 2026-11-29)
 

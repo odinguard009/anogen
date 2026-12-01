@@ -24,7 +24,7 @@ Ch 801 | "Say it aloud. It is yours." - Verandel wedding custom
 ## Interludes and side stories
 Ch 10 | "Rules are for people who intend to keep their promises." - Lysette Hollen, Discipline Committee handbook, margin note
 Ch 20 | "A prince learns to win. A king learns what winning costs." - Aurenmark nursery maxim
-Ch 30 | "A ballad is a lie told so that a heart can say the truth." - Duke Aldous Argentine, unpublished verse
+Ch 30 | "A ballad is a made-up story that tells a true feeling." - Duke Aldous Argentine, unpublished verse
 Ch 40 | "Every form has a box for the dead. I have never once been allowed to leave it empty." - Ysolde Lisle, office note
 
 ## Comedy and slice-of-life specials

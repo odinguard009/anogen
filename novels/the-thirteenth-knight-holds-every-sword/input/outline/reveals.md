@@ -41,7 +41,7 @@ NOTE (2026-11-30): the earlier proposal at ch 600 is retired. The engagement (la
 ### Twist ladder, part 1 (ch 1-300 reveals). Extra feeds and dangle checks: process/records/threads.md. Format: twist | plants | misdirection | revealed
 
 1. Corentin Hollen was a Veil, and Eden killed it | plants: 10 (letter), 13 (empty frame), 21 (locket first worn; dance), 27 (locket opened; Eden looks away), 37 (file) | reader assumes the Thirteenth Vigil kills innocents | Thirteenth Vigil link 36; reader 45; Lysette 140
-2. The Tailor knows Eden is "Liora's boy" | plants: 3 ("bottom of the world"), 8 (lullaby), 30 | Ashen Crowns seem purely political | ch 50
+2. The Tailor knows Eden is "Liora's boy" | plants: 3 ("the deep dark"), 8 (lullaby), 30 | Ashen Crowns seem purely political | ch 50
 3. Grey Grafts are Hush flesh supplied by the Tailor | plants: 22 (grey veins), 61, 80 (graft scar on a Lanternhouse guard) | grafts look like Norhaven arms tech | ch 95
 4. Volkhovar finances the Lanternhouse Compact | plants: 55 (Kell's frost-blue ink), 70, 88 | Norhaven greed | ch 98
 5. Rowan is the lost heir of Lirenne | plants: 6 (fresco), 44 (Ashen Crowns watch him), 90 (garrison "uncles" refuse to talk about his parents) | Rowan is simply a lucky orphan | ch 110
@@ -73,11 +73,11 @@ NOTE (2026-11-30): the earlier proposal at ch 600 is retired. The engagement (la
 22. The Dragon is Sepiroth, a creator Sovereign, guarding Eden by promise to Liora; the Bell's faint fourth tone (ch 3) was its voice | plants: 3, 15 ("I promised someone"), 200, 380 | a great beast bound to the Vault | ch 425
     ON PAGE RULE (2026-11-30): until ch 199 the guardian is only 'the Landlord' (voice, warmth, weight); the word dragon first as a rumour at ch 200; the name Sepiroth at ch 380; Sovereign at ch 425 (input/outline/reveals.md).
 23. Ten Sovereigns exist, sealed in mortal hosts by the Binding of Thrones; Han and Kirana carry gods | plants: 2 (ten squares per board side), 125 (Han: "you carry something old too"), 260, 370 | world-class Tenets | ch 430
-24. Kaurveth, the "monster king", is the tenth Sovereign (Want) | plants: 50 ("hunger is a god"), 290, 400 | a giant Hushborn | ch 440
+24. Kaurveth, the "monster king", is the tenth Sovereign (Want) | plants: 50 ("hunger rules everything"), 290, 400 | a giant Hushborn | ch 440
 25. Vehra gave the Iron King the Rite through Volkhovar's oracle line | plants: 170 (Rite in Volkhovar script), 300, 360 | the Iron King's scholars found it | ch 455
 26. Rowan hosts Ashkar; Dawnbreak was the god asleep | plants: 6, 110, 400 | a rare Tenet | ch 470
 27. Clara hosts Myrrhen; that is why the Tailor took her | plants: 6 (wilted flowers revive near her), 47, 228, 262 | she was taken at random | ch 480
-28. Mana is Myrrhen's body; the Refusal protects her children | plants: 3 (the Bell hums like a woman), 180, 350 | mana is a natural force | ch 495
+28. Mana is Myrrhen's body; the Refusal protects her children | plants: 3 (the Bell hums in a low, soft tone), 180, 350 | mana is a natural force | ch 495
 29. Ishani, the sleepy Saravant girl from the Assembly, hosts Niveth and has walked Eden's dreams for years | plants: 115, 230, 410 | a harmless odd delegate | ch 505
 30. Nihl's betrayal was a test, as the Emperor once tested the Iron King | plants: 390, 430, 480 | Nihl wants the throne | ch 515
 31. The Luminarch's "Ashkar" oracle was Vehra wearing a god's voice | plants: 310, 455, 500 | the faith is a fraud or Ashkar is cruel | ch 520

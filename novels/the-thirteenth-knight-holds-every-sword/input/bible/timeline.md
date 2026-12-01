@@ -10,7 +10,7 @@ Kind: FACT | Owns: calendar rules and fixed dated events | Not here: chapter pla
 PR = Pale Reckoning year (years since the Reckoning, PR 0). BR = years before it (the Breach is BR 550, more than 600 years ago). Months are the ordinary twelve (the story may say "the second week of November"). Seven-day week. Hours are "bells" (first bell = 6 in the morning). Dates below are fixed anchors; chapters fit between them.
 
 #### School year (Hallowcrest)
-- Autumn term: 1 Sept to 19 Dec. Bell Assessment first week of Sept. Lantern Ball: Saturday 12 Dec PR 112 (Year 5; later years: the second Saturday of December) (the term's last big night). Finals 14-18 Dec.
+- Autumn term: 1 Sept to 19 Dec. mana orb assessment first week of Sept. Lantern Ball: Saturday 12 Dec PR 112 (Year 5; later years: the second Saturday of December) (the term's last big night). Finals 14-18 Dec.
 - Winter break: 19 Dec to 3 Jan. Year 5 only: the Winter Rotation on the Southern Wall, 4 Jan to 1 Feb (four weeks, live Hushborn, supervised).
 - Spring term: 8 Feb to 25 June. Silver Lists tourney in March. Founders' Day (the school's founding, BR 288, about 400 years ago): 12 June (a Saturday in PR 113), parade through Solmarch. Finals 21-25 June.
 - Summer: July and August. Every student serves a three-week Summer Posting on the Wall or an escort route in the summers before Years 3, 4 and 5 (PR 110, 111, 112), so each Year 5 student has three Postings behind them at ch 1. They are where the circle got real combat experience (bible/systems.md section 17). A fourth Posting follows Year 5 (summer PR 113, told in passing).

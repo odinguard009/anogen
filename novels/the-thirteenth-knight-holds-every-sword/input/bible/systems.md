@@ -52,7 +52,7 @@ This file is the ONE power file: rules for everyone (sections 1-14, 16-19), Eden
 
 #### Summary for writers (English; same content as the Indonesian summary below)
 1. Four layers, always in this order: MANA -> AURA -> TENET -> CLASS/JOB.
-2. MANA is fuel, stored in a core behind the breastbone. A Bell measures tank size only, not power or rank.
+2. MANA is fuel, stored in a core behind the breastbone. A mana orb measures tank size only, not power or rank.
 3. AURA is an invisible pressure field around a trained knight. It turns away fast, light things (bullets) but not slow, heavy ones (crossbow bolts, axes, cannon shot). It also resists the Hush's panic and cold, and others can feel it. Ordinary people have almost none.
 4. TENET is one unique power per person, born from their deepest belief (Lysette's Witness, Valerius's Verdict). It is not a level.
 5. CLASS/JOB is a role the planet 'reads' when a person registers as a knight candidate. Class = kind of fighter; job = the role they work today. A job names trained skills. It is not a level. Only its owner (and a reader) sees the reading; royal records list only the registered job.
@@ -66,7 +66,7 @@ This file is the ONE power file: rules for everyone (sections 1-14, 16-19), Eden
 13. Armor is made against the Invaders (the Hush) so the wearer avoids their side effects: poison blood, silence, memory fog, cold. Armor applies at once, Garo-style, with a time limit (Tolls). See section 16.
 #### Ringkasan untuk Odin
 1. Ada empat lapis, selalu urutannya sama: MANA -> AURA -> TENET -> CLASS/JOB.
-2. MANA = bahan bakar. Disimpan di "inti" di belakang tulang dada. Bell hanya mengukur besar tangki, bukan kekuatan, bukan peringkat.
+2. MANA = bahan bakar. Disimpan di "inti" di belakang tulang dada. Mana orb hanya mengukur besar tangki, bukan kekuatan, bukan peringkat.
 3. AURA = lapisan tekanan tak terlihat di sekitar tubuh ksatria terlatih. Menepis yang cepat dan ringan (peluru), tetapi tembus oleh yang lambat dan berat (baut busur silang, kapak, peluru meriam).
 4. Aura juga menahan rasa panik dan dingin Hush, dan bisa dirasakan orang lain. Orang biasa hampir tidak punya, karena butuh latihan bertahun-tahun.
 5. TENET = satu kekuatan unik per orang, lahir dari keyakinan terdalam (Witness Lysette, Verdict Valerius). Bukan level.
@@ -91,7 +91,7 @@ Outside the stack: gear (relics, Raiments, Ward-plate, guns) and god powers (Doo
 
 #### 1. MANA: the fuel
 Mana is like lamp oil. The core is the tank that holds it.
-Mana rises from the planet's deep core through veins of rock and pools in wells. Every person holds some in a core, a knot behind the breastbone. Bells measure only how much the tank holds: the Resonance Bell rings one tone per step, 1 to 7. A big tank lasts longer; it does not hit harder. Mana is spent by every act of power: holding aura, casting a spell, using a Tenet, holding a relic. It comes back with sleep, food and time near a well (a night's sleep refills most of it). Overdraw is mana-wither: hands go cold, hair greys at the temples, the heart slows; bad wither kills.
+Mana rises from the planet's deep core through veins of rock and pools in wells. Every person holds some in a core, a knot behind the breastbone. The mana orb measures only how much the tank holds: the mana orb rings one tone per step, 1 to 7. A big tank lasts longer; it does not hit harder. Mana is spent by every act of power: holding aura, casting a spell, using a Tenet, holding a relic. It comes back with sleep, food and time near a well (a night's sleep refills most of it). Overdraw is mana-wither: hands go cold, hair greys at the temples, the heart slows; bad wither kills.
 - NOT: a rank, a strength score, or a measure of skill.
 
 #### 2. AURA: the body field
@@ -104,7 +104,7 @@ A trained core leaks mana outward as a thin field one hand deep around the body.
 5. Shows to the senses: others feel weight in the air, animals go quiet, hair lifts.
 Cost: holding it is like carrying a full bucket; every hit it stops is a gulp of mana. Slow and heavy things get through: crossbow bolts, axes, fists, falling stone, cannonballs.
 Civilians have almost none: an untrained core leaks and cannot hold its shape. Holding aura takes years of breath drills, which is why knights come from academies.
-An AURA MOMENT in the story means a person lets their aura out fully, on purpose, so everyone feels it. Eden keeps his aura low in public, the same way he rings only three Bells. Under his own aura sits the Emperor's weight (the "nothing" that wraps him); in his aura moments people feel that, too, and do not know what it is.
+An AURA MOMENT in the story means a person lets their aura out fully, on purpose, so everyone feels it. Eden keeps his aura low in public, the same way he rings only three tones. Under his own aura sits the Emperor's weight (the "nothing" that wraps him); in his aura moments people feel that, too, and do not know what it is.
 - NOT: armor (it fails against heavy things), a weapon on its own, or a light show.
 
 #### 3. TENET: the one unique power
@@ -121,11 +121,11 @@ Cost: each Tenet has its own price, shown on the page (Witness: headache, then n
 
 #### 4. CLASS AND JOB: the registered role
 Class is the kind of tool you are. Job is the work you do with it today.
-At the Bell Assessment the year a person turns 14 (and again each year), they lay a palm on the Resonance Bell. The Bell measures the tank. In the same touch, the planet's registry reads them, and a quiet line appears in their own head: their CLASS and one to three JOBS. Scholars call this the reading and believe it is a law of mana. The truth is in bible/characters.md: the registry is a living mind, Aiwa.
+At the mana orb assessment the year a person turns 14 (and again each year), they lay a palm on the mana orb. The mana orb measures the tank. In the same touch, the planet's registry reads them, and a quiet line appears in their own head: their CLASS and one to three JOBS. Scholars call this the reading and believe it is a law of mana. The truth is in bible/characters.md: the registry is a living mind, Aiwa.
 - CLASS: what kind of fighter or person the planet reads you as. One class. It changes only at a life turn. Examples: Knight, Ranger, Mender, Duelist, Warden, Commander. Rare classes exist that registrars only hear of in stories.
 - JOB: the role you act in now. One to three. A job names your learned skills (forms, spells, drills) and gives each skill one clear limit. A new skill comes from training plus a real test, never from a number going up.
 - The live reading can change mid-scene when the role changes (Eden is the example).
-- VISIBILITY: only the owner sees their own reading. Other characters see only what the owner declares. The Crown Register, the kingdom's record office, writes down the declared jobs, checked against the Bell's tones by a Crown Police clerk. The Register is sealed like Tenet records: only the order master or the king's office may open it. Boards post ranks, never jobs. The reader sees a reading only through the POV owner.
+- VISIBILITY: only the owner sees their own reading. Other characters see only what the owner declares. The Crown Register, the kingdom's record office, writes down the declared jobs, checked against the mana orb's tones by a Crown Police clerk. The Register is sealed like Tenet records: only the order master or the king's office may open it. Boards post ranks, never jobs. The reader sees a reading only through the POV owner.
 - NOT: levels, stats, a hit-point bar, or a ranking. Two people with the same job can fight in opposite ways.
 
 ##### On the page (format)
@@ -204,7 +204,7 @@ Who wins is never settled by this list. A small tank used well is better than a 
 #### 10. Word rules (one word, one meaning)
 | Word | Means only | Write it as |
 |---|---|---|
-| Bell (grade) | tank size | "three Bells", "rings three tones"; never "a Bell 5 knight" as a rank |
+| mana orb tones | tank size | "three tones", "rings three tones"; never "a 5-tone knight" as a rank |
 | bell (time) | hour | "the ninth bell", lower case |
 | Spark | old name of the first Tenet stage | avoid; say "it reacts"; students call a first flare "a spark", lower case |
 | edge | the line between light and dark (doors) | lower case; never the Tenet stage |
@@ -374,9 +374,9 @@ At age 10 Liora's Valkyrie art Keeping sealed his Gate, his Door and his memory 
 - **Both together** (the epic set piece): Eden opens the Door and the Gate in one breath. The shadow army wakes in the Vault's light and takes Vault weapons from the Gate. Scene and chapter are set in bible/kits.md and the arc-6 block 286-290.
 
 ##### 15m. Mutations: colours of hair and eyes (owner order 2026-12-01: reveal slowly)
-- Many people who hold an ability (a Tenet, Raiment, relic or Door) have hair and irises in colours that are not common: green, blue, silver, violet, white-gold. Public reading: a family trait, or a mana side effect of the Bell.
+- Many people who hold an ability (a Tenet, Raiment, relic or Door) have hair and irises in colours that are not common: green, blue, silver, violet, white-gold. Public reading: a family trait, or a mana side effect of the mana orb.
 - Hidden truth (reveal_guard planet_rejection, explicit only from chapter 300): the planet makes its defenders from people. Abilities are the planet's reaction against the invasion, and the colours are the mark of that change. The Hush can read mana; it cannot read the colour that the planet gives.
-- Hints, in order: ch 13 (a Veil-dust survivor with white-gold hair is a Bell test case); ch 46 (Clara's green irises shift when she heals); ch 120 (a Qianlu envoy: "our Tenet-born all have colour"). Explicit explanation: ch 300 at the earliest.
+- Hints, in order: ch 13 (a Veil-dust survivor with white-gold hair is a mana orb test case); ch 46 (Clara's green irises shift when she heals); ch 120 (a Qianlu envoy: "our Tenet-born all have colour"). Explicit explanation: ch 300 at the earliest.
 - Argentine gold eyes are a family trait; the Argentine gold is the public word for it. Nobody links it to the planet before the reveal.
 
 ##### 15l. Middle names (owner order 2026-12-01: sacred; the true reason is revealed slowly)
@@ -430,7 +430,7 @@ The Emperor's last echo: a tall man with his face always turned away, at a board
 
 
 #### 17. Standing: how strong a Year 5 student really is (owner order 2026-11-26)
-Problem fixed: the circle must not read as first-years. They are fifth-years who already fought. Bells measure the tank only; STANDING below measures what a person can do and has done.
+Problem fixed: the circle must not read as first-years. They are fifth-years who already fought. The mana orb measures the tank only; STANDING below measures what a person can do and has done.
 
 Standing ladder (informational, never named as a rank on the page):
 - Recruit (Years 1-2, soldiers): aura in bursts of a few heartbeats; one or two slow spells.
@@ -440,7 +440,7 @@ Standing ladder (informational, never named as a rank on the page):
 - Order master and legends: section 6.
 
 Year 5 top ten (the Ten) = line-knight standard already; the top five are at the senior-knight edge in one respect each:
-| Person | Bells | Standing | Real combat history before ch 1 |
+| Person | tones | Standing | Real combat history before ch 1 |
 |---|---|---|---|
 | Valerius (1) | 5 | senior edge: Verdict holds a wall that stops a charge; aura 35 min | three Summer Postings; led a squad in the last one; killed 20+ Husks from rear lines and sorties; has never held a front battlement inside a Choir's silence |
 | Rowan (2) | 5 | senior edge in output: Dawnbreak burns Husks in a ring; aura 25 min, reckless | frontier-fort boy: lived a garrison childhood, stood a gate at 15 beside soldiers; three Summer Postings |
@@ -448,7 +448,7 @@ Year 5 top ten (the Ten) = line-knight standard already; the top five are at the
 | Lysette (4) | 4 | line knight plus: aura 20 min; Witness gives her reads no line knight has; her two short guns place a heavy slug where a replay showed the joint | three Postings, all rear or escort duty (the third, summer PR 112, on a hospital-convoy line behind the Choir sector, at her own request after the Hollen shame); a convoy escort fight at 17 (Year 4) where she held a truck with two soldiers down; has killed. Her weakness is not skill: she needs still time and a clean read |
 | Seraphine (6) | 3 | line knight in misdirection; small tank | three Postings; the lodge kidnapping at 12 (story) |
 | Felix (19 on the Ladder) | 3 | line knight with a rifle: out-ranged anything he could see | his father is a scout-captain; three Postings as scout |
-| Eden (8) | 3 rung (faint 4th hidden) | public: line knight, "average of the Ten". True: far past every row above, hidden on purpose (Bells 3 shown) | since age 12: Vigil kills |
+| Eden (8) | 3 rung (faint 4th hidden) | public: line knight, "average of the Ten". True: far past every row above, hidden on purpose (3 tones shown) | since age 12: Vigil kills |
 So the cast is competent on the page: they read a fight, take cover, work as a team, win ordinary fights alone. The Ladder is the Ten out of 400, not a joke.
 
 Summers are rear and escort duty behind rows of veterans; nobody in Year 5 has yet held a front battlement in Choir season. That is what the Winter Rotation adds (arc 1, ch 31-50).
@@ -575,7 +575,7 @@ A bonded knight may also send a small item through Stillwater without calling th
 - Nothing in arc 2 may show the true layer.
 
 #### Placement in arc 2 (owner order: add the logic in arc 2)
-- **Ch 57, Resonance Bell assessment:** one public line from a teacher: the Night the Relics Vanished put the holy weapons into the Vault, and a few still answer a named borrower. This debuts "the Vault" as a public word; the Resonance Bell is the chapter's other new term.
+- **Ch 57, mana orb assessment:** one public line from a teacher: the Night the Relics Vanished put the holy weapons into the Vault, and a few still answer a named borrower. This debuts "the Vault" as a public word; the mana orb is the chapter's other new term.
 - **Ch 70, Shadow Step (first use):** Eden opens a black gap in the threshold's shadow. The reader sees the door is his own shadow, not a bought thing (Door rule, bible/systems.md section A).
 - **Ch 88, parade roof:** the first RAIMENT loan, Rhael, lent to Felix by the Vault ritual. Felix taps the ring three times and answers with his own middle name, low, to the armor alone. The Tolls clock is shown. Thessa is not used in this scene (Thessa was lent in ch 47).
 - **Ch 60 or 66 (optional):** a Corvine call from Stillwater, only if a beat needs it, logged in decisions.md.
@@ -613,4 +613,4 @@ Every power has a price. Each price is shown on the page in plain words (cold, a
 
 ## Levels or ranks
 
-There are no levels and no ranks of power in this world. A Bell shows the size of the mana tank only. Standing (section 17) is a description of what a person has done, not a rank. The Ladder (school order, characters.md) is a student's place in the year, not a measure of power. Two people with the same job can fight in opposite ways.
+There are no levels and no ranks of power in this world. A mana orb shows the size of the mana tank only. Standing (section 17) is a description of what a person has done, not a rank. The Ladder (school order, characters.md) is a student's place in the year, not a measure of power. Two people with the same job can fight in opposite ways.

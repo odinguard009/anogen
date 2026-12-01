@@ -13,7 +13,7 @@ Kind: FACT | Owns: places, societies, institutions, daily life | Not here: speci
 
 **Era (owner order 2026-12-01; see input/rules/world-lock.md section 2).** PR 112 has the technology of the 1980s plus mana engineering: cars and buses, trams, trains on veinline rail, telephones, radio, television, typewriters, elevators, concrete and steel buildings, mana lamps, mana batteries, mana engines. No horse-drawn transport, no bandits on roads, no muskets, no candles as ordinary light. Elysmar is NOT Earth: Earth names (China, Europe and so on) never appear in a chapter. "Meridian Age" is only an old name for the era of mana engines.
 
-**Mana.** The planet's life-current in rock veins and wells. People hold it in a core; capacity in Bells (1-7). Each person has one Tenet (ability): a theme from their deepest conviction, deepening in Tiers (Spark, Shape, Edge, Crown, Sovereign) only when that conviction is tested. Overdraw: mana-wither. The Refusal: Elysmar's mana slowly unmakes beings not born of it.
+**Mana.** The planet's life-current in rock veins and wells. People hold it in a core; capacity in mana orb tones (1-7). Each person has one Tenet (ability): a theme from their deepest conviction, deepening in Tiers (Spark, Shape, Edge, Crown, Sovereign) only when that conviction is tested. Overdraw: mana-wither. The Refusal: Elysmar's mana slowly unmakes beings not born of it.
 
 **Great Spirit.** The deep mana veins hold a great spirit (public view; the link to the planet's mind is secret until ch 770). It wants to help fight the invasion. It divided into mechanical beast-spirits, which bond with chosen knights (not all can bond). Bond gives sense, aid, and a small skill; the beast is called only when needed (bible/creatures.md). Eden's spirit is a black mechanical horse wearing black armor matching his (Garo-style).
 
@@ -190,11 +190,11 @@ Eden is overpowered; the reader should trust he will win. Tension comes from the
 #### Basics
 - Terraced plateau above Solmarch, reached by the Long Stair and a vein-stone funicular. Founded BR 288 (about 400 years ago, the year of the first victory over the Hushborn) "to forge the hands that push the grey back". The most famous academy on Elysmar; foreign exchange places are used as a diplomatic tool.
 - Run by the Training Command Order. Headmistress Dame Hildegard Ostwald (half-blind, dry, Liora's old friend; knows only that Eden hides strength; she does not know he is an Argentine or the Thirteenth Vigil (process/records/knowledge.md)). Vice-headmaster Halvard Strent runs daily life (beloved; the Tailor).
-- Size: about 550 students a year, about 3,300 in all across six years. Students are chosen from the whole kingdom by the Bell test, not by rank or money alone.
+- Size: about 550 students a year, about 3,300 in all across six years. Students are chosen from the whole kingdom by the mana orb test, not by rank or money alone.
 - Purpose: a bond school (ikatan dinas). Qualified graduates take the knight's oath to the king at graduation (Year 6, end of term), and so join the Knight Order directly. A graduate who passes the Command year and the Crossing swears the full oath and serves the Crown in one of the knight orders for ten years. A graduate who does not qualify for the oath is released to the state bodies as a soldier or clerk and owes the Crown the same ten years in that body, not in a knight order.
 
 #### Six years; the Twentieth Rule
-- Entry at 14 (after the Kindling at 12-14) with a Bell test of at least 2 Bells.
+- Entry at 14 (after the Kindling at 12-14) with a mana orb test of at least 2 tones.
 - Years 1-2 Foundations: mana control, spell grammar, history, riding, arms, languages.
 - Years 3-4 Arms and Tenet: Tenet discipline, duels, Undercroft drills (training maze under the plateau). Year 4: refugee-convoy escorts.
 - Year 5 Field: five-student Lances; Winter Rotation on the Southern Wall (live Hushborn, supervised).
@@ -205,7 +205,7 @@ Eden is overpowered; the reader should trust he will win. Tension comes from the
 
 #### Ranks, exams, life
 - The Ladder: public year ranking from semester exams (theory, arms, field marks) and sanctioned duels. Top ten wear a bronze pin ("the Ten"). Year 5 now: 1 Valerius, 2 Rowan, 3 Clara Belmont, 4 Lysette, 6 Seraphine, 8 Eden (always 7-9, never higher). Felix: 19.
-- Semesters: autumn (Bell Assessment, midterms, the Lantern Ball at semester's end, finals), winter break with Year 5's Winter Rotation, spring (the Silver Lists tourney, finals), summer break.
+- Semesters: autumn (mana orb assessment, midterms, the Lantern Ball at semester's end, finals), winter break with Year 5's Winter Rotation, spring (the Silver Lists tourney, finals), summer break.
 - The Lantern Ball: end-of-autumn dance in the glass atrium; students invite partners. Year 5's is the first where invitations are formal.
 - Steward Council (student government; president Valerius). Discipline Committee (enforces attendance, curfew, duel rules; vice-chair Lysette, who does the actual work). Clubs: fencing, griffon-riding, star-reading, choir, cooking club (chaos), and the Rooftop Garden club (one member, Lysette, secretly).
 - Dorms: stone towers by year; Eden rooms alone (permit). Curfew at the tenth bell.

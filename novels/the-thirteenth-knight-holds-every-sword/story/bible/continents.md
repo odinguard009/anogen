@@ -1,4 +1,5 @@
 # Continents of Elysmar (reference)
+WRITER NOTE (owner order 2026-12-01): "Europe analog", "Asia analog" and similar are map notes for the writer only. Chapters use only the in-world names (Halveren, Kesharra, Vastlund, Okarune, Selvara, Ruhnmara, Glaceren). Never write Earth names.
 
 Elysmar is three times Earth's surface area; every continent is roughly three times its Earth analog. Layout is Earth's map mirrored east-west: the Asia analog lies west of the Europe analog, the Americas analog lies east across an ocean. Halveren stays in the north-centre. (Owner assumption flagged in proposals.md.)
 

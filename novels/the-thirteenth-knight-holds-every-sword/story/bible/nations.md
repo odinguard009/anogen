@@ -1,4 +1,5 @@
 # Nations of Elysmar (reference)
+WRITER NOTE (owner order 2026-12-01): the words "Culture: Chinese, Russian, Japanese, Indian..." below are inspiration labels for the writer only. They never appear on the page: no Earth country, people or city is named in a chapter (story/world-lock.md section 1). Show a nation by its own name, clothes, food, buildings and manners.
 
 Why thirteen: a nation that can field knights must hold a Crown Well. Thirteen Crown Wells remain north of the Pale, and after 112 years of collapse and annexation (since PR 0), every surviving sovereign power holds exactly one (Volkhovar's is the largest). Small states without wells were absorbed or became vassals. The Assembly table at Solmarch has 20 seats; 7 are draped in grey for nations the Pale ate (including the Ruhnmaran Union).
 

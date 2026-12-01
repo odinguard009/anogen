@@ -1,8 +1,8 @@
 {
-  "_note": "Tier labels (standard/strong) and per-role 'model' names are INFORMATIONAL. The single main session uses its own model for every role (AGENTS.md locked setting 13); no per-role model selection exists. Values are unchanged. LOCKED by the owner (2026-11-25).",
+  "_note": "Tier labels are INFORMATIONAL. The single main session uses its own model for every role (rule E1); no per-role model selection exists.",
   "concurrency": {
     "max_agents_per_job": 1,
-    "rule": "Never run more than one role stage per job. Acquire tools/lock.py before starting a stage; release after. No sub-agents, no delegation (locked setting 13)."
+    "rule": "One role stage at a time. Acquire tools/lock.py before a stage; release after. No sub-agents, no delegation."
   },
   "orchestrator": {
     "model": "sonnet",
@@ -10,53 +10,26 @@
     "tier": "standard"
   },
   "roles": {
-    "development_editor": {
+    "planner": {
       "model": "opus",
       "mode": "inline-stage",
-      "when": "arc planning, big idea intake, story bible changes",
+      "when": "story pack, arc planning, outline lines, inbox intake",
       "tier": "strong"
     },
-    "lead_writer": {
+    "writer": {
       "model": "sonnet",
       "mode": "inline-stage",
-      "when": "writes chapters in batches of 5 (also does canon bookkeeping per chapter)",
+      "when": "writes one chapter at a time and records it (summary block, state, ledgers)",
       "tier": "standard"
-    },
-    "copy_critic": {
-      "model": "opus",
-      "mode": "inline-stage",
-      "when": "once per 10 chapters (owner order 2026-11-25): strict scoring and targeted patches; a sequential stage in the same session, NOT an independent reviewer",
-      "tier": "strong"
-    },
-    "canon_keeper": {
-      "model": "sonnet",
-      "mode": "inside lead_writer batch",
-      "when": "after every chapter (mechanical bookkeeping)",
-      "tier": "standard"
-    },
-    "managing_editor": {
-      "model": "opus",
-      "mode": "runs inside the critic run that ends at chapter 10, 20, 30... (merged, owner's order 2026-11-25)",
-      "when": "every 10 chapters: audit, max 3 proposals",
-      "tier": "strong"
     }
   },
   "scripts_no_model": [
-    "archive staff (context_pack, precheck, variety, inbox)",
-    "manuscript checker (check_chapter)",
-    "production staff (build_epub, save)",
-    "lock, status, log_run, engine_state"
+    "context_pack, precheck, variety, inbox",
+    "check_chapter, world_check, reveal_guard, romance_check, validate, gate",
+    "build_epub, release_epub, save, lock, status, engine_state, setting_audit"
   ],
-  "locked": true,
-  "_lock_note": "LOCKED by the owner (2026-11-25). Do not change models, concurrency or this file unless the owner explicitly orders it in plain words.",
   "tiers": {
-    "strong": {
-      "claude": "opus",
-      "other_ai": "your vendor's strongest reasoning model (e.g. GPT top-tier, Gemini Pro)"
-    },
-    "standard": {
-      "claude": "sonnet",
-      "other_ai": "your vendor's mid-tier fast model"
-    }
+    "strong": {"claude": "opus", "other_ai": "your vendor's strongest reasoning model"},
+    "standard": {"claude": "sonnet", "other_ai": "your vendor's mid-tier fast model"}
   }
 }

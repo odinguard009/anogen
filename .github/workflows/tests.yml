@@ -18,7 +18,11 @@ jobs:
           python-version: "3.12"
       - name: Tool tests (standard library only)
         run: python3 tools/test_tools.py
-      - name: Context A/B on the frozen fixture
-        run: python3 tools/ctx_compare.py
       - name: Single-agent policy
         run: python3 tools/policy_check.py
+      - name: Layout of the template and every novel
+        run: |
+          python3 tools/layout_check.py --dir templates/novel
+          for n in novels/*/; do python3 tools/layout_check.py --dir "$n"; done
+      - name: Setting audit
+        run: python3 tools/setting_audit.py

@@ -1,0 +1,12 @@
+{
+ "_kind": "RULE",
+ "enforce_from": 1,
+ "cast": [],
+ "surname_exempt": [],
+ "forbidden_words": [],
+ "retired_names": {},
+ "banned_monster_names": [],
+ "monster_main_name": "",
+ "label_caps": {},
+ "audit": {}
+}

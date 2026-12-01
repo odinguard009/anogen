@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Romance check, stage-aware (owner order 2026-11-30; plan in story/bible/romance-plan.md).
+"""Romance check, stage-aware (owner order 2026-11-30; plan in input/modules/romance/romance-plan.md).
 
-Reads story/bible/romance-pairs.json. Checks:
+Reads input/modules/romance/romance-pairs.json. Checks:
 - explicit words anywhere: ERROR (no sexual content);
 - directed crushes (crushes: "A->B": [from, to]): a tell (both names and a strong cue in one paragraph) outside its window: WARNING;
 - a strong cue with two characters who are neither partners nor friends and who are not a directed crush: WARNING;
@@ -15,10 +15,10 @@ import json
 import re
 import sys
 
-from common import STORY, chapter_files, read
+from common import STORY, chapter_files, read, novel_cfg, OUTLINE, MODDIR
 
-CFG = STORY / "bible" / "romance-pairs.json"
-NAMES = ("Eden", "Lysette", "Rowan", "Clara", "Felix", "Seraphine", "Valerius", "Ishani")
+CFG = MODDIR / "romance" / "romance-pairs.json"
+NAMES = tuple(novel_cfg().get("cast", []))
 
 
 def load():
@@ -128,7 +128,7 @@ def check(lo=None, hi=None):
                 break
     # outline coverage
     outline_lines = []
-    for f in sorted((STORY / "outline").glob("arc-*.md")):
+    for f in sorted((OUTLINE).glob("arc-*.md")):
         for line in read(f).split(chr(10)):
             mm = re.match(r"^Ch (\d+) \|", line)
             if mm:

@@ -4,7 +4,7 @@
 Usage: verify_batch.py A-B [--strict-exit]
 Every subprocess result is checked: a crashed checker, a missing git, or a git error is a PROBLEM with its cause.
 Per chapter: file exists, '# Chapter N: Title' first line, word count in range, summary present, an outline line exists,
-scores row present, check_chapter has no ISSUE, and the chapter file is committed (clean in git).
+check_chapter has no ISSUE, and the chapter file is committed (clean in git).
 Prints one line per problem and 'VERIFY: OK' or 'VERIFY: n problem(s)'. Exit code 1 on problems.
 """
 import csv
@@ -12,7 +12,7 @@ import re
 import subprocess
 import sys
 
-from common import OPS, ROOT, STORY, TOOLS, chapter_path, heading_issue, read, setting_int, word_count
+from common import OPS, ROOT, STORY, TOOLS, chapter_path, heading_issue, read, setting_int, word_count, RECORDS
 import context_pack
 
 
@@ -53,13 +53,10 @@ def _problems_for(n, p, git_ok):
     lo, hi = setting_int("chapter_words_min"), setting_int("chapter_words_max")
     if not lo <= wc <= hi:
         out.append(f"ch {n}: {wc} words outside {lo}-{hi}")
-    if not re.search(r"(?mi)^\W*Ch\.?\s*%d\b" % n, read(STORY / "bible" / "summaries.md") + _archived_summaries()):
-        out.append(f"ch {n}: no summary in summaries.md (canon keeper step missing)")
+    if not re.search(r"(?mi)^\W*Ch\.?\s*%d\b" % n, read(RECORDS / "summaries.md") + _archived_summaries()):
+        out.append(f"ch {n}: no summary in summaries.md (run tools/bk.py)")
     if not context_pack.outline_lines(n, 1):
         out.append(f"ch {n}: no outline line")
-    rows = {r[0] for r in csv.reader(read(OPS / "scores.csv").splitlines()) if r}
-    if str(n) not in rows:
-        out.append(f"ch {n}: no row in ops/scores.csv")
     rc, so, se = run_cmd([sys.executable, str(TOOLS / "check_chapter.py"), str(p), "--strict"])
     if "SUMMARY:" not in so:
         out.append(f"ch {n}: checker crashed or printed no SUMMARY (rc={rc}): {(se or so).strip()[-150:]}")
@@ -85,7 +82,7 @@ def _problems_for(n, p, git_ok):
 
 
 def _archived_summaries():
-    d = STORY / "bible" / "archive"
+    d = RECORDS / "archive"
     return "".join(read(f) for f in sorted(d.glob("summaries-*.md"))) if d.is_dir() else ""
 
 

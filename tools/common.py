@@ -15,27 +15,34 @@ def _resolve():
     """Return (REPO, ROOT, ENGINE, LOCK_DIR, error).
 
     REPO     git work tree (holds tools/, engine/, templates/, novels/)
-    ROOT     the active novel folder (story/, chapters/, ops/, out/ live here)
+    ROOT     the active novel folder (input/, process/, output/ live here)
     ENGINE   engine-level shared files (prices.json)
-    LOCK_DIR where the single global lock lives (one agent at a time across ALL novels)
+    LOCK_DIR where the lock lives (per novel by default; novels/ with ANOGEN_LOCK_SCOPE=global)
     ANOGEN_ROOT (tests, scratch copies) wins and keeps the old flat layout: everything under that folder.
-    Otherwise: ANOGEN_NOVEL, then novels/ACTIVE; a repo with no novels/ folder keeps the old flat layout.
+    Otherwise: ANOGEN_NOVEL, then novels/active; a repo with no novels/ folder keeps the old flat layout.
     """
+    if "--novel" in sys.argv:  # any tool: `--novel <slug>` selects the novel for this run (also passed to child tools)
+        i = sys.argv.index("--novel")
+        if i + 1 < len(sys.argv):
+            os.environ["ANOGEN_NOVEL"] = sys.argv[i + 1]
+            del sys.argv[i:i + 2]
     env = os.environ.get("ANOGEN_ROOT")
     if env:
         r = Path(env)
-        return r, r, r / "ops", r / "ops", ""
+        return r, r, r / "process", r / "process" / "cache", ""
     repo = TOOLS.parent
     novels = repo / "novels"
     engine = repo / "engine"
     if not novels.is_dir():
-        return repo, repo, repo / "ops", repo / "ops", ""
-    slug = (os.environ.get("ANOGEN_NOVEL") or read(novels / "ACTIVE")).strip()
+        return repo, repo, repo / "process", repo / "process" / "cache", ""
+    slug = (os.environ.get("ANOGEN_NOVEL") or read(novels / "active")).strip()
     if not slug:
         return repo, novels / "_none", engine, novels, "no active novel: run `python3 tools/novel.py use <slug>` (see `novel.py list`)"
     if not SLUG_RE.match(slug) or not (novels / slug).is_dir():
         return repo, novels / "_none", engine, novels, f"novel '{slug}' not found in novels/ (see `novel.py list`)"
-    return repo, novels / slug, engine, novels, ""
+    # lock scope: "novel" (default: one lock per novel, so two sessions may write two different novels at once) or "global" (ANOGEN_LOCK_SCOPE=global: one lock for all novels)
+    lock_dir = novels / slug / "process" / "cache" if os.environ.get("ANOGEN_LOCK_SCOPE", "novel") != "global" else novels
+    return repo, novels / slug, engine, lock_dir, ""
 
 
 DEFAULTS = {
@@ -50,8 +57,15 @@ DEFAULTS = {
     "arc_max": "60",
     "novel_min_chapters": "600",
     "novel_max_chapters": "1000",
-    "critic_span": "10",
+    "story_language": "en",       # language the chapters are written in (owner's choice per novel; Latin-script codes only, see LATIN_LANGS)
+    "chapter_word": "Chapter",    # the word in the chapter heading: "# Chapter 1: Title" (for example "Bab" for Indonesian)
+    "output_formats": "epub",     # what the novel orders as output: epub, txt, md, html, rtf, docx, odt, doc, pdf
 }
+# Languages whose script this engine can count words in (Latin letters). Others are refused, not passed silently.
+LATIN_LANGS = {"en": "English", "id": "Indonesian", "ms": "Malay", "es": "Spanish", "fr": "French", "de": "German",
+               "it": "Italian", "pt": "Portuguese", "nl": "Dutch", "tr": "Turkish", "pl": "Polish", "sv": "Swedish",
+               "da": "Danish", "no": "Norwegian", "fi": "Finnish", "cs": "Czech", "ro": "Romanian", "tl": "Filipino"}
+OUTPUT_FORMATS = ("epub", "txt", "md", "html", "rtf", "docx", "odt", "doc", "pdf")
 
 _CH_RE = re.compile(r"^chapter-(\d+)\.md$")
 WORD_RE = re.compile(r"[A-Za-z0-9À-ɏ]+(?:['’\-][A-Za-z0-9À-ɏ]+)*")
@@ -99,10 +113,21 @@ def read(path, default=""):
 REPO, ROOT, ENGINE, LOCK_DIR, NOVEL_ERROR = _resolve()
 if NOVEL_ERROR and not os.environ.get("ANOGEN_NO_NOVEL_OK"):
     raise SystemExit("ERROR: " + NOVEL_ERROR)
-STORY = ROOT / "story"
-CHAPTERS = ROOT / "chapters"
-OPS = ROOT / "ops"
-OUT = ROOT / "out"
+# The three groups of a novel (docs/standard.md): INPUT (what the owner decides), PROCESS (what changes per chapter), OUTPUT (the product).
+STORY = ROOT / "input"
+RULES = STORY / "rules"
+BIBLE = STORY / "bible"
+STYLE = STORY / "style"
+OUTLINE = STORY / "outline"
+MODDIR = STORY / "modules"
+OPS = ROOT / "process"
+RECORDS = OPS / "records"
+DRAFTS = OPS / "drafts"
+CACHE = OPS / "cache"
+OUTPUT = ROOT / "output"
+CHAPTERS = OUTPUT / "chapters"
+OUT = OUTPUT / "books"
+PAGE = OUTPUT / "reading-page"
 
 
 def write(path, text, backup=False):
@@ -164,17 +189,27 @@ def next_chapter_number():
     return n
 
 
-HEADING_RE = re.compile(r"^#\s+Chapter\s+(\d+):\s+\S.*$")
+def story_language():
+    return settings().get("story_language", "en").strip().lower()
+
+
+def chapter_word():
+    return settings().get("chapter_word", "Chapter").strip() or "Chapter"
+
+
+def heading_re():
+    return re.compile(r"^#\s+" + re.escape(chapter_word()) + r"\s+(\d+):\s+\S.*$")
 
 
 def heading_issue(text, n=None):
     """'' if the first non-empty line is `# Chapter N: Title` (N = n when given), else the reason (owner order 2026-11-25)."""
     first = next((ln.strip() for ln in text.splitlines() if ln.strip()), "")
-    m = HEADING_RE.match(first)
+    m = heading_re().match(first)
+    cw = chapter_word()
     if not m:
-        return "first line must be '# Chapter N: Title' (example: # Chapter 1: Forty Minutes of Grass)"
+        return f"first line must be '# {cw} N: Title' (example: # {cw} 1: Forty Minutes of Grass)"
     if n is not None and int(m.group(1)) != n:
-        return f"heading says Chapter {m.group(1)} but the file is chapter {n}"
+        return f"heading says {cw} {m.group(1)} but the file is chapter {n}"
     return ""
 
 
@@ -217,19 +252,19 @@ def sentences(text):
     return [p.strip() for p in parts if p.strip()]
 
 
+def _modules_file():
+    return load_json(STORY / "modules.json", {}) or {}
+
+
 def settings():
+    """Production settings of the chosen novel: factory DEFAULTS overridden by input/modules.json "settings"."""
     d = dict(DEFAULTS)
-    txt = read(STORY / "brief.md")
-    m = re.search(r"^##\s+Machine settings\s*$(.*?)(?=^##\s|\Z)", txt, re.S | re.M)
-    if m:
-        for line in m.group(1).splitlines():
-            mm = re.match(r"^\s*([a-z_]+)\s*[:=]\s*(.+?)\s*$", line)
-            if mm:
-                d[mm.group(1)] = mm.group(2)
+    for k, v in (_modules_file().get("settings") or {}).items():
+        d[k] = str(v)
     return d
 
 
-WORDS_MIN_FLOOR = 2000  # owner order 2026-11-26, locked setting 16: never lower, whatever a brief says
+WORDS_MIN_FLOOR = 2000  # owner order 2026-11-26, rule E4: never lower, whatever a brief says
 
 
 def setting_int(key):
@@ -244,11 +279,16 @@ def setting_int(key):
 
 
 def canon_names():
+    """Registered names: the lines '- Name | home file | meaning' under '## Names' in input/bible/glossary.md."""
     names = set()
-    for line in read(STORY / "bible" / "canon_names.txt").splitlines():
+    txt = read(BIBLE / "glossary.md")
+    m = re.search(r"(?ms)^##\s+Names\s*$(.*?)(?=^##\s|\Z)", txt)
+    for line in (m.group(1).splitlines() if m else []):
         s = line.strip()
-        if s and not s.startswith("#"):
-            names.add(s)
+        if s.startswith("- "):
+            name = s[2:].split("|")[0].strip()
+            if name:
+                names.add(name)
     return names
 
 
@@ -263,3 +303,24 @@ def canon_tokens():
                 toks.add(t)
     return toks
 
+
+
+def novel_cfg():
+    """The active novel's machine rules (input/rules/world-lock.json). Keys used by engine tools: cast (main character names),
+    surname_exempt, monster_main_name. Missing file or key = empty, so a new novel needs no engine edit."""
+    return load_json(RULES / "world-lock.json", {}) or {}
+
+
+def modules():
+    """Optional tools the active novel has ordered (input/modules.json: {"modules": ["genres", "romance"]}).
+    The factory runs an optional tool only for a novel that lists it; a novel that orders nothing gets none."""
+    return set(_modules_file().get("modules", []))
+
+
+def context_cfg():
+    """The novel's own context settings (input/modules.json "context": situational_re, style_cuts)."""
+    return _modules_file().get("context") or {}
+
+
+def module_on(name):
+    return name in modules()

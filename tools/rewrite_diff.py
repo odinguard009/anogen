@@ -7,7 +7,7 @@ Reports (each finding is a WARNING unless marked ERROR):
 - ERROR: a quoted spoken line of the old text is gone (a pure-dialogue line that carries a plant may be deliberately changed; check it).
 - WARNING: a debt planted at N (ops or story debts.md) has none of its key words in the new text.
 - WARNING: an outline payoff item for N has none of its key words in the new text.
-- WARNING: a capitalised term in the new text is not in canon_names.txt and not in the old text (new name).
+- WARNING: a capitalised term in the new text is not in the glossary names and not in the old text (new name).
 - WARNING: the new text has a 'PR' or 'Reckoning' line in present tense or first person plural (style rule).
 Exit 1 on any ERROR.
 """
@@ -15,9 +15,9 @@ import re
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
-NOVEL = ROOT / "novels" / (ROOT / "novels" / "ACTIVE").read_text().strip()
-STORY = NOVEL / "story"
+from common import canon_names, novel_cfg, read, BIBLE, OUTLINE, RECORDS, DRAFTS, CHAPTERS
+from common import REPO as ROOT, ROOT as NOVEL  # the active novel (honours --novel and ANOGEN_NOVEL)
+STORY = NOVEL / "input"
 STOP = set("the and that with from this they them have been were what when which their there about into over under down only just very also then than said says".split())
 
 
@@ -28,7 +28,7 @@ def keys(text):
 def main():
     n = sys.argv[1]
     new_path = Path(sys.argv[2])
-    old_path = Path(sys.argv[3]) if len(sys.argv) > 3 else NOVEL / "chapters" / f"chapter-{int(n):03d}.md"
+    old_path = Path(sys.argv[3]) if len(sys.argv) > 3 else CHAPTERS / f"chapter-{int(n):03d}.md"
     old = old_path.read_text(encoding="utf-8")
     new = new_path.read_text(encoding="utf-8")
     out = []
@@ -36,7 +36,7 @@ def main():
         if lab not in new:
             out.append(("ERROR", f"label {lab} lost"))
     rewrite_mode = "--rewrite" in sys.argv
-    accept_file = NOVEL / "ops" / "rewrite-accept" / f"ch-{int(n):03d}.txt"
+    accept_file = DRAFTS / "accept" / f"ch-{int(n):03d}.txt"
     accepted = [a.strip() for a in accept_file.read_text(encoding="utf-8").split(chr(10)) if a.strip()] if accept_file.exists() else []
     for q in re.findall(r'"([^"' + chr(10) + ']{13,})"', old):
         if q not in new:
@@ -44,13 +44,13 @@ def main():
                 out.append(("INFO", f"spoken text changed (accepted or full rewrite): {q[:60]}"))
             else:
                 out.append(("ERROR", f"spoken text lost: {q[:70]}"))
-    debts = (STORY / "bible" / "debts.md").read_text(encoding="utf-8").split("\n")
+    debts = read(RECORDS / "debts.md").split("\n")
     for d in debts:
         if d.startswith("- [open]") and re.search(rf"planted: ch {int(n)}\b", d):
             k = keys(d.split("|")[0])
             if k and not any(w in new.lower() for w in k):
                 out.append(("WARNING", f"debt planted at {n} not in text: {d[:80]}"))
-    for f in sorted((STORY / "outline").glob("arc-*.md")):
+    for f in sorted((OUTLINE).glob("arc-*.md")):
         for line in f.read_text(encoding="utf-8").split("\n"):
             if re.match(rf"^Ch {int(n)} \|", line):
                 m = re.search(r"payoff: (.*?)(?= \| (?:hook|htype|pov|type|card|explain|romance|comedy|genre):|$)", line)
@@ -58,10 +58,10 @@ def main():
                     k = keys(m.group(1))
                     if k and not any(w in new.lower() for w in list(k)[:6]):
                         out.append(("WARNING", f"outline payoff not found in text: {m.group(1)[:80]}"))
-    canon = (STORY / "bible" / "canon_names.txt").read_text(encoding="utf-8").lower()
+    canon = "\n".join(canon_names()).lower()
     for term in set(re.findall(r"\b[A-Z][a-z]{3,}\b", new)):
-        if term.lower() not in canon and term not in old and term not in {"Chapter", "Nobody", "Children", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday", "Eden", "Wren", "After", "Then", "That", "This", "There", "Yes", "Good", "Thank", "Here", "When", "Since", "Every", "Nothing"}:
-            out.append(("WARNING", f"new capitalised term not in canon_names.txt: {term}"))
+        if term.lower() not in canon and term not in old and term not in {"Chapter", "Nobody", "Children", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday", "After", "Then", "That", "This", "There", "Yes", "Good", "Thank", "Here", "When", "Since", "Every", "Nothing"} | set(novel_cfg().get("cast", [])):
+            out.append(("WARNING", f"new capitalised term not in the glossary Names list: {term}"))
     if re.search(r"\bWe (count|learn|know)\b", new):
         out.append(("WARNING", "first person plural narration: rewrite in close third, past tense"))
     errs = [o for o in out if o[0] == "ERROR"]

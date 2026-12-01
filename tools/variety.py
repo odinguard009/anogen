@@ -3,14 +3,14 @@
 
 Usage: variety.py draw --chapter N [--peek] [--seed S]
 The menu lives in tools/variety_menu.json (the owner can extend it).
-The draw for a chapter is logged in story/variety_log.json and is stable on re-run.
+The draw for a chapter is logged in process/records/variety-log.json and is stable on re-run.
 """
 import argparse
 import random
 
-from common import STORY, TOOLS, load_json, save_json, setting_int
+from common import STORY, TOOLS, load_json, save_json, setting_int, RECORDS
 
-LOG = STORY / "variety_log.json"
+LOG = RECORDS / "variety-log.json"
 
 
 def load_menu():

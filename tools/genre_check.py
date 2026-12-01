@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Genre guard (owner decision 2026-11-30; charter in story/bible/genres.md, thresholds in genre-guard.json).
+"""Genre guard (owner decision 2026-11-30; charter in input/modules/genres/genres.md, thresholds in genre-guard.json).
 
 Genres: action, adventure, fantasy, comedy, horror (battle and ambience only), romance, mystery, shounen.
 - action, adventure, fantasy, shounen: lexicon hits per chapter (paragraphs), and a window (ten chapters) minimum.
 - comedy: smile lines from feel_check.py, summed per window.
 - horror: a horror cue in dialogue, or in a comic-typed chapter, is a WARNING; at least one horror chapter per window.
-- mystery: every chapter summary (story/bible/summaries.md) has an open: question.
+- mystery: every chapter summary (process/records/summaries.md) has an open: question.
 - romance: delegated to romance_check.py (reported, not duplicated here).
 Lexicons are proxies. They find where a genre can be felt, not whether the writing is good. The critic judges the rest.
 Read-only. Usage: genre_check.py [A-B]
@@ -14,12 +14,12 @@ import json
 import re
 import sys
 
-from common import STORY, chapter_files, read
+from common import STORY, chapter_files, read, OUTLINE, MODDIR, RECORDS
 import feel_check
 
-CFG = STORY / "bible" / "genre-guard.json"
-SUMMARIES = STORY / "bible" / "summaries.md"
-OUTLINE_DIR = STORY / "outline"
+CFG = MODDIR / "genres" / "genre-guard.json"
+SUMMARIES = RECORDS / "summaries.md"
+OUTLINE_DIR = OUTLINE
 
 
 def load():

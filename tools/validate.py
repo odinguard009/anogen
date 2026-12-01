@@ -4,10 +4,10 @@
 Usage: validate.py [A-B] [--json] [--write]
 Default range: every written chapter. Levels: ERROR (certain technical problem), WARNING (possible inconsistency, a human
 decides), INFO (facts for the audit). It never edits canon or chapters. Exit code 1 only when there is an ERROR.
-Covers: file integrity (exists, not empty, complete ending, heading, word range, summary, outline, scores row), structure
+Covers: file integrity (exists, not empty, complete ending, heading, word range, summary, outline), structure
 (JSON files parse, chapter numbering has no gaps or duplicates, no duplicate summaries or score rows), story data (open debts
-with no due chapter or overdue, capitalized names in the chapters that are not in canon_names.txt), git state, backup state,
-and context-cache integrity. Not covered (needs structured story data, see docs/STORY_MEMORY_ENGINE.md): character status
+with no due chapter or overdue, capitalized names in the chapters that are not in the glossary Names list), git state, backup state,
+and context-cache integrity. Not covered (needs structured story data, see docs/story_memory_engine.md): character status
 changes without an event, timeline contradictions.
 """
 import csv
@@ -17,10 +17,10 @@ import subprocess
 import sys
 from collections import Counter
 
-from common import OPS, ROOT, REPO, STORY, canon_tokens, chapter_files, chapter_path, read, setting_int, word_count, load_json
+from common import OPS, ROOT, REPO, STORY, canon_tokens, chapter_files, chapter_path, read, setting_int, word_count, load_json, OUTLINE, RECORDS, CACHE
 import verify_batch
 
-JSON_FILES = ["engine.json", "schedule.json", "variety_log.json", "ctx-cache.json"]
+JSON_FILES = ["engine.json", "records/variety-log.json", "cache/ctx-cache.json"]
 COMMON_CAPS = set("""Monday Tuesday Wednesday Thursday Friday Saturday Sunday January February March April May June July August
 September October November December I I'm I'll I've I'd Mr Mrs Sir Lady Lord Duke Count Archduke Captain Master Mother Father
 One Two Three Four Five Six Seven Eight Nine Ten Eleven Twelve Chapter Bell Bells Door Gate Raiment Aura Mana Tenet Unbind Unbound Hush Husk Veil Stalker Choir""".split())
@@ -34,7 +34,7 @@ HTYPES = {'question', 'threat', 'reveal', 'reversal'}
 
 
 def htype_problems(text, name='outline'):
-    """Hook-type rule (locked setting 24): htype must be one of four values; no run of 4 same types in a row."""
+    """Hook-type rule (rule E7): htype must be one of four values; no run of 4 same types in a row."""
     out, prev, run = [], None, 0
     for line in text.splitlines():
         m = re.match(r'Ch (\d+) .*?\| htype: (\w+)', line)
@@ -69,16 +69,12 @@ def check(lo, hi):
             try:
                 json.loads(p.read_text(encoding="utf-8"))
             except (ValueError, OSError) as e:
-                add("ERROR", f"ops/{name}", f"invalid JSON: {e}")
-    summ = read(STORY / "bible" / "summaries.md") + verify_batch._archived_summaries()
+                add("ERROR", f"process/{name}", f"invalid JSON: {e}")
+    summ = read(RECORDS / "summaries.md") + verify_batch._archived_summaries()
     ids = Counter(int(m.group(1)) for m in re.finditer(r"(?m)^#{1,3}\s*Ch\.?\s*(\d+)", summ))
     for k, v in ids.items():
         if v > 1:
             add("ERROR", "summaries", f"chapter {k} has {v} summaries")
-    rows = [r[0] for r in csv.reader(read(OPS / "scores.csv").splitlines()) if r and r[0].isdigit()]
-    for k, v in Counter(rows).items():
-        if v > 1:
-            add("ERROR", "scores.csv", f"chapter {k} has {v} score rows")
 
     git_ok = verify_batch.git_state()
     problems = 0
@@ -106,7 +102,7 @@ def check(lo, hi):
     nxt = (nums[-1] + 1) if nums else 1
     # outline vs text: every **[Label]** the outline promises for chapter N must appear in chapter N
     # (write "not used yet" right after a label in the outline when the chapter must NOT use it)
-    for om in re.finditer(r"^Ch (\d+) \|(.*)$", "\n".join(read(f) for f in sorted((STORY / "outline").glob("arc-*.md"))), re.M):
+    for om in re.finditer(r"^Ch (\d+) \|(.*)$", "\n".join(read(f) for f in sorted((OUTLINE).glob("arc-*.md"))), re.M):
         cn = int(om.group(1))
         if cn not in texts:
             continue
@@ -128,16 +124,25 @@ def check(lo, hi):
         add(level, where, msg)
     for level, where, msg in outline_comedy_warnings(lo, hi):
         add(level, where, msg)
-    import romance_check
-    _rb, _rf = romance_check.check(lo, hi)
-    for level, where, msg in _rf:
-        add(level, where, msg)
-    import genre_check
-    _gr, _gf = genre_check.check(lo, hi)
-    for level, where, msg in _gf:
-        add(level, where, msg)
+    from common import module_on
+    if module_on("romance"):
+        import romance_check
+        _rb, _rf = romance_check.check(lo, hi)
+        for level, where, msg in _rf:
+            add(level, where, msg)
+    if module_on("genres"):
+        import genre_check
+        _gr, _gf = genre_check.check(lo, hi)
+        for level, where, msg in _gf:
+            add(level, where, msg)
     import canon_check
     for level, where, msg in canon_check.check():
+        add(level, where, msg)
+    import world_check
+    for level, where, msg in world_check.check(lo, hi):
+        add(level, where, msg)
+    import setting_audit
+    for level, where, msg in setting_audit.check():
         add(level, where, msg)
     known = canon_tokens()
     seen = Counter()
@@ -149,18 +154,18 @@ def check(lo, hi):
                 seen[w] += 1
     for w, c in seen.most_common(12):
         if c >= 3:
-            add("WARNING", "names", f"'{w}' appears {c} times in ch {lo}-{hi} but is not in canon_names.txt")
+            add("WARNING", "names", f"'{w}' appears {c} times in ch {lo}-{hi} but is not in the glossary Names list")
 
     for f in sorted((STORY / 'outline').glob('arc-*.md')):
         for msg in htype_problems(read(f), f.name):
             add('ERROR', 'hooks', msg)
 
-    # arc length and novel total policy (owner order 2026-11-29, locked setting 21)
+    # arc length and novel total policy (owner order 2026-11-29, novel.md N8)
     try:
         amin, amax = setting_int("arc_min"), setting_int("arc_max")
         nmin, nmax = setting_int("novel_min_chapters"), setting_int("novel_max_chapters")
         arcs = [(int(a), int(s), int(e)) for a, s, e in re.findall(
-            r"(?m)^\|\s*(\d+)\s*\|\s*(\d+)-(\d+)\s*\|", read(STORY / "outline" / "series.md"))]
+            r"(?m)^\|\s*(\d+)\s*\|\s*(\d+)-(\d+)\s*\|", read(OUTLINE / "series.md"))]
         if arcs:
             total = arcs[-1][2]
             if not (nmin <= total <= nmax):
@@ -183,7 +188,7 @@ def check(lo, hi):
         add("INFO", "backup", f"remote backup branches: {', '.join(bk)}" if bk else "no remote backup branch known locally (git fetch may be needed)")
     except OSError as e:
         add("WARNING", "backup", f"cannot check backups: {e}")
-    cache = OPS / "ctx-cache.json"
+    cache = CACHE / "ctx-cache.json"
     if cache.exists():
         try:
             c = json.loads(cache.read_text(encoding="utf-8"))
@@ -202,7 +207,7 @@ def check(lo, hi):
 def outline_comedy_warnings(lo, hi):
     """WARNING for every outline chapter line that carries no comedy beat (owner order 2026-11-30)."""
     out = []
-    for f in sorted((STORY / "outline").glob("arc-*.md")):
+    for f in sorted((OUTLINE).glob("arc-*.md")):
         for line in read(f).split(chr(10)):
             m = re.match(r"^Ch (\d+) \|", line)
             if not m:

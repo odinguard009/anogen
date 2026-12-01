@@ -2,10 +2,10 @@
 """Feel check (owner order 2026-11-30): counts the light, smile-carrying lines in each chapter.
 
 A smile line is either:
-- dialogue by a comic voice (story/bible/comedy-voices.json) that carries a marker (a dry reversal, a deadpan answer,
+- dialogue by a comic voice (input/modules/genres/comedy-voices.json) that carries a marker (a dry reversal, a deadpan answer,
   an exclamation) or a lexicon object (hat, almond, ladle...); or
 - a narration paragraph that carries a lexicon object.
-Eden is never a comic voice: he stays flat. This is a PROXY: it finds lines that can carry a smile, not whether a
+The protagonist is never a comic voice: he stays flat (novel rule). This is a PROXY: it finds lines that can carry a smile, not whether a
 line is funny. The critic still judges the wit.
 
 Rules (WARNING, a human decides):
@@ -17,9 +17,9 @@ import json
 import re
 import sys
 
-from common import STORY, chapter_files, read
+from common import STORY, chapter_files, read, MODDIR
 
-CFG = STORY / "bible" / "comedy-voices.json"
+CFG = MODDIR / "genres" / "comedy-voices.json"
 
 
 def load():

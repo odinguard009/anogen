@@ -8,14 +8,14 @@ Checks (ERROR):
   * the instruction files below: a line that tells the reader to spawn/start an agent, use delegation or the Agent tool,
     unless the same line forbids it (never / not / no sub-agents / forbidden / without / do not).
 Historical records (old audit docs, removed 2026-11-26; the single-agent architecture docs,
-novels/*/ops/decisions.md and ops/archive) are not scanned.
+novels/*/process/decisions.md and process/archive) are not scanned.
 """
 import json
 import re
 import sys
 from pathlib import Path
 
-FILES = ["AGENTS.md", "CLAUDE.md", "README.md", "docs/ARCHITECTURE.md", "docs/SINGLE_AGENT_ARCHITECTURE.md"]
+FILES = ["AGENTS.md", "CLAUDE.md", "readme.md", "docs/ARCHITECTURE.md", "docs/SINGLE_AGENT_ARCHITECTURE.md"]
 GLOBS = ["engine/*.md", "roles/*.md", "templates/**/*.md"]
 # Things an active instruction must not tell the reader to do.
 BAD = re.compile(r"\b(spawn\w*|sub-?agents?|delegat\w*|agent tool|parallel agents?|"
@@ -97,13 +97,15 @@ def scan_models(path):
 
 
 def lock_problems(root):
-    """Style lock (locked setting 23): the style pack and the writer guide must match engine/style-lock.sha256."""
+    """Style lock (rule E7): the style pack and the writer guide must match engine/style-lock.sha256."""
     import hashlib
-    lock = root / "engine" / "style-lock.sha256"
-    if not lock.exists():
-        return []
+    locks = [root / "engine" / "style-lock.sha256"] + sorted(root.glob("novels/*/input/style/style-lock.sha256"))
     out = []
-    for line in lock.read_text(encoding='utf-8').splitlines():
+    lines = []
+    for lock in locks:
+        if lock.exists():
+            lines += lock.read_text(encoding='utf-8').splitlines()
+    for line in lines:
         line = line.strip()
         if not line or line.startswith('#'):
             continue
@@ -114,7 +116,7 @@ def lock_problems(root):
             continue
         actual = hashlib.sha256(f.read_text(encoding='utf-8').replace(chr(13) + chr(10), chr(10)).encode('utf-8')).hexdigest()
         if actual != digest:
-            out.append(f"ERROR style lock: {rel.strip()} changed without the owner's order (locked setting 23)")
+            out.append(f"ERROR style lock: {rel.strip()} changed without the owner's order (rule E7)")
     return out
 
 

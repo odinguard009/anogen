@@ -8,8 +8,8 @@ import re
 import sys
 from pathlib import Path
 
-from common import (STORY, TOOLS, body_text, canon_tokens, chapter_files, clean_body, heading_issue,
-                     read, sentences, setting_int, settings, words)
+from common import (story_language, STORY, TOOLS, body_text, canon_tokens, chapter_files, clean_body, heading_issue, BIBLE, STYLE, OUTLINE,
+                     novel_cfg, read, sentences, setting_int, settings, words)
 
 STOP = set("""a an the and or but if then so of to in on at by for with from as is are was were be been being
 it its he she they them his her their i me my we us our you your this that these those there here not no
@@ -19,7 +19,7 @@ more most other some about after before above below between through during while
 
 
 def load_banned():
-    txt = read(STORY / "style" / "banned.md")
+    txt = read(STYLE / "banned.md")
     m = re.search(r"^##\s+Phrases\s*$(.*?)(?=^##\s|\Z)", txt, re.S | re.M)
     lines = m.group(1).splitlines() if m else read(TOOLS / "banned_default.txt").splitlines()
     out = []
@@ -53,12 +53,12 @@ ACTION_RE = re.compile(r"\b(struck|swung|cut|drove|caught|stepped|knocked|opened
 
 
 def battle_check(num, body):
-    """Battle clarity guard (locked setting 18). Returns (warnings, errors). Supporting guard only: it measures
+    """Battle clarity guard (rule E7). Returns (warnings, errors). Supporting guard only: it measures
     sentence length and crowding, not whether the fight is clear. The fight card in the outline is the real fix.
     Findings are errors for every chapter (owner order 2026-11-29: production restarted, no legacy leniency)."""
     if not num:
         return [], []
-    outline = "\n".join(read(f) for f in sorted((STORY / "outline").glob("arc-*.md")))
+    outline = "\n".join(read(f) for f in sorted((OUTLINE).glob("arc-*.md")))
     m = re.search(rf"^Ch {num} \|(.*)$", outline, re.M)
     if not m or "type: battle" not in m.group(1):
         return [], []
@@ -72,19 +72,30 @@ def battle_check(num, body):
         longs = sum(1 for x in sl if x >= 25)
         if longs > 2:
             found.append(f"battle: {longs} action sentences of 25+ words (max 2)")
-    doors = len(re.findall(r"\bDoors?\b", body))
-    if doors > 6:
-        found.append(f"battle: 'Door' appears {doors} times (max 6): say what the reader sees, not the word")
+    for label, cap in (_CFG.get("label_caps") or {}).items():  # novel rule (world-lock.json): a power label may not be overused in a fight chapter
+        hits = len(re.findall(r"\b" + re.escape(label) + r"s?\b", body))
+        if hits > cap:
+            found.append(f"battle: '{label}' appears {hits} times (max {cap}): say what the reader sees, not the word")
     if "card:" not in m.group(1):
         found.append("battle: the outline line has no 'card:' (fight card: place=...; foe=...; stakes=...; clock=...; beats=bait>ahead>turn>finish>witness; new=one mechanic)")
-    return ([], found)
+    # engine/battle.md part 2 (owner order 2026-12-01): length, phases and cost.
+    # ERROR for every chapter (new draft restarts at chapter 1, owner order 2026-12-01).
+    long_found = []
+    action_words = sum(len(words(p)) for p in ap)
+    if action_words < 900:
+        long_found.append(f"battle craft: only {action_words} words of action (min 900): the fight is too short, show every exchange")
+    if len(ap) < 5:
+        long_found.append(f"battle craft: only {len(ap)} action paragraphs (min 5 distinct exchanges)")
+    if "phases=" not in m.group(1) or "cost=" not in m.group(1):
+        long_found.append("battle craft: the outline card has no 'phases=' and 'cost=' (probe>escalate>low>turn>finish>aftermath; cost=...)")
+    return ([], found + long_found)
 
 
 RIDDLES = ["that is not an answer", "it is the only one i have", "it is the only one", "that is not a reason", "that is not the same", "that is not the test", "that is not a good sum"]
 
 
 def plain_check(num, body):
-    """Plain Reading guard (locked setting 19). Supporting guard only: it finds riddle replies, unlinked surnames and
+    """Plain Reading guard (rule E7). Supporting guard only: it finds riddle replies, unlinked surnames and
     long runs of bare dialogue; it cannot tell whether a scene makes sense. ERROR for every chapter (restart 2026-11-29)."""
     if not num:
         return [], []
@@ -93,13 +104,13 @@ def plain_check(num, body):
     rid = sum(low.count(r) for r in RIDDLES)
     if rid > 1:
         found.append(f"plain: {rid} riddle replies ('That is not an answer.' type; max 1): say the meaning in plain words")
-    chars = read(STORY / "bible" / "characters.md")
+    chars = read(BIBLE / "characters.md")
     # Titles and role words are not surnames; a surname is fine once it has been linked
     # to a first name anywhere in the chapter, including inside a letter or a list.
     TITLE_WORDS = {"The", "A", "An", "Lord", "Dame", "Sir", "Lady", "Count", "Prince", "Princess", "King", "Queen", "Master", "Doctor"}
     for m in re.finditer(r"\*\*([A-Z][a-z]+)(?: [A-Z][a-z]+)* ([A-Z][a-z]+)\*\*", chars):
         first, last = m.group(1), m.group(2)
-        if first in TITLE_WORDS or last in TITLE_WORDS or first == "Eden" or last == "Okoru":
+        if first in TITLE_WORDS or last in TITLE_WORDS or first in _EXEMPT or last in _EXEMPT:
             continue
         uses = [x.start() for x in re.finditer(rf"\b{last}\b", body)]
         if not uses:
@@ -139,7 +150,9 @@ def plain_check(num, body):
 
 _ABBREV = {"mr", "mrs", "ms", "dr", "st", "vs", "etc", "no"}
 _REPEAT_OK = {"had", "that", "is", "very", "no", "so", "ha", "knock", "tick", "boom", "well", "bye", "yes", "now"}
-_NAMES = r"Rowan|Eden|Lysette|Felix|Valerius|Clara|Okoru|Seraphine|Harman"
+_CFG = novel_cfg()
+_NAMES = "|".join(re.escape(x) for x in _CFG.get("cast", [])) or "(?!)"
+_EXEMPT = set(_CFG.get("surname_exempt", []))
 
 
 def syntax_check(body, wc):
@@ -155,7 +168,7 @@ def syntax_check(body, wc):
         issues.append(f"{len(cut)} sentences cut in the middle (period followed by a lowercase word), e.g. '{cut[0]}': write whole sentences")
     stray = re.findall(r"(?:^|[.!?]\s+)(?:He|She|They)\s+(?:He|She|They|" + _NAMES + r")\b", body, re.M)
     if stray:
-        issues.append(f"stray word at a sentence start x{len(stray)} (like 'He Rowan asked'): fix the sentence")
+        issues.append(f"stray word at a sentence start x{len(stray)} (like 'He Mara asked'): fix the sentence")
     fn = r"(?:the|a|an|and|of|to|in|on|at|he|she|it|they|was|were)"
     reps = [m.group(0) for m in re.finditer(r"\b(" + fn + r")\s+\1\b", body, re.I)]
     reps += [m.group(0) for m in re.finditer(r"\b([A-Z][a-z]+) ([a-z]+)\b", body)
@@ -225,8 +238,11 @@ def main():
     if hi_:
         issues.append(hi_)
 
+    EN = story_language() == "en"   # English-specific checks run only for English; the others are language-neutral
+    if not EN:
+        notes.append(f"story language '{story_language()}': English-only checks (banned phrases, syntax, AI-tell, reading level, plain reading, battle craft) are skipped; the novel's style pack carries them")
     low = body.lower()
-    for phrase, mx in load_banned():
+    for phrase, mx in (load_banned() if EN else []):
         c = len(re.findall(r"\b" + re.escape(phrase) + r"\b", low))
         if c > mx:
             issues.append(f"banned phrase '{phrase}' x{c}" + (f" (max {mx})" if mx else ""))
@@ -260,7 +276,7 @@ def main():
                     issues.append(f"{label} too similar to chapter {prevs[-1][0]} ({r:.2f})")
 
     canon = canon_tokens()
-    if canon:
+    if canon and story_language() != "de":
         unk = {}
         for s in sentences(body):
             toks = words(s)
@@ -272,7 +288,7 @@ def main():
                     unk[w] = unk.get(w, 0) + 1
         fresh = [w for w, c in unk.items() if c >= 2]
         if fresh:
-            notes.append("capitalized words not in canon_names (new names must be registered): " + ", ".join(sorted(fresh)[:15]))
+            notes.append("capitalized words not in the glossary names (new names must be registered): " + ", ".join(sorted(fresh)[:15]))
 
     paras = [p for p in re.split(r"\n\s*\n", body) if p.strip()]
     dialog = sum(len(words(p)) for p in paras if p.lstrip().startswith(("\"", "“")))
@@ -285,14 +301,14 @@ def main():
     if share < 0.25 and wc > 500:
         notes.append(f"WARNING dialogue share {share:.0%} below the 25-40% guide (warning only, owner order 2026-11-26): do not pad; add a real exchange only if the scene needs it")
     names = set(re.findall(r"(?<=[a-z,;:] )[A-Z][a-z]+(?: [A-Z][a-z]+)*", body))
-    if len(names) > 16:
+    if len(names) > 16 and story_language() != "de":   # German capitalizes every noun, so capitals do not mean names there
         issues.append(f"{len(names)} distinct capitalized names/terms (max 16, target 12): cut background names, see CLARITY AND PICTURE")
     glued = re.findall(r"\b[a-z]{2,}[A-Z][a-z]+\b|\b[a-z]{3,}\d+\b", re.sub(r"\*\*\[[^\]]*\]\*\*", "", body))
     if glued:
         issues.append("glued words or typos (missing space?): " + ", ".join(sorted(set(glued))[:6]))
     dash = (raw.count("—") + raw.count("--")) * 1000 / max(wc, 1)
     notes.append(f"em-dashes per 1000 words: {dash:.1f}")
-    if dash > 12:
+    if dash > 12 and EN:   # Spanish, Indonesian and others open dialogue with a dash
         issues.append(f"em-dash overuse ({dash:.1f}/1000 words)")
 
     # AI-tell heuristics
@@ -308,7 +324,7 @@ def main():
             notes.append("rhythm is too even: add fragments and very short sentences")
     contrast = len(re.findall(r"\b(?:wasn't|weren't|isn't|aren't|not)\b[^.!?\n]{0,50}\b(?:but|just)\b", body, re.I)) \
         + len(re.findall(r"(?:wasn't|weren't|isn't|didn't)[^.!?\n]{0,40}[.!?]\s+It (?:was|is)\b", body, re.I))
-    if contrast > 3:
+    if EN and contrast > 3:
         issues.append(f"'not X but Y' contrast pattern x{contrast} (AI tell)")
     starts = {}
     for x in sentences(body):
@@ -320,13 +336,14 @@ def main():
         if c / len(sl) > 0.30 and c > 8:
             notes.append(f"WARNING {c} sentences start with '{top}' ({c / len(sl):.0%}): vary openers by hand, never with a script")
     triples = len(re.findall(r"\b\w+, \w+(?: \w+)?, and \w+", body))
-    if triples > 6:
+    if EN and triples > 6:
         issues.append(f"rule-of-three lists x{triples}: cut most of them")
 
-    issues += syntax_check(body, wc)
-    bw, be = battle_check(int(mm.group(1)) if mm else None, body)
-    pw, pe = plain_check(int(mm.group(1)) if mm else None, body)
-    aw, ae = audience_check(int(mm.group(1)) if mm else None, body)
+    if EN:
+        issues += syntax_check(body, wc)
+    bw, be = battle_check(int(mm.group(1)) if mm else None, body) if EN else ([], [])
+    pw, pe = plain_check(int(mm.group(1)) if mm else None, body) if EN else ([], [])
+    aw, ae = audience_check(int(mm.group(1)) if mm else None, body) if EN else ([], [])
     notes += ["WARNING " + x for x in bw + pw + aw]
     issues += be + pe + ae
     print(f"Words: {wc} (target {lo}-{hi})")

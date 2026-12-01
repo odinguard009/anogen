@@ -5,7 +5,6 @@ import csv
 from common import OPS, STORY, chapter_files, load_json, read, settings, word_count
 import engine_state
 import inbox
-import schedule
 
 
 def main():
@@ -22,22 +21,11 @@ def main():
     b = engine_state.load()["batch"]
     print(f"Batch: {b['mode']} / {b['status']} {b.get('stop_reason', '')}".rstrip())
     nx = engine_state.compute_next()
-    if nx.get("critic_pending"):
-        print("Critic pass pending: chapters %d-%d" % tuple(nx["critic_pending"]))
-    if nx.get("audit_due_at"):
-        print("Managing-editor audit due (through chapter %d)" % nx["audit_due_at"])
     print(f"Inbox: {len(inbox.unprocessed_ideas())} unprocessed idea(s)")
-    prop = read(STORY / "proposals-audit.md")
+    prop = read(STORY / "proposals.md")
     if prop.strip():
-        print(f"Proposals pending: {sum(1 for l in prop.splitlines() if l.lstrip().startswith(('-', '*')))} entries in story/proposals-audit.md (owner decides)")
-    sc = schedule.load()
-    print(f"Schedule: {'ON' if sc['enabled'] else 'OFF'} ({', '.join(sc['times'])} {sc['timezone']})")
-    rows = list(csv.reader(read(OPS / "scores.csv").splitlines()))
-    if len(rows) > 1:
-        last = rows[-3:]
-        print("Recent critic scores:")
-        for r in last:
-            print(f"  {r[0]}: " + ", ".join(r[1:]))
+        print(f"Proposals pending: {sum(1 for l in prop.splitlines() if l.lstrip().startswith(('-', '*')))} entries in input/proposals.md (owner decides)")
+    print("Schedule: none (the factory runs only when the owner orders it)")
 
 
 if __name__ == "__main__":

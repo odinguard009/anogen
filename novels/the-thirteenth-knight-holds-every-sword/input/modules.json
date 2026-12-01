@@ -1,0 +1,46 @@
+{
+ "_kind": "CONFIG",
+ "_about": "Production settings, ordered optional tools and slots, and context settings of this novel. No prose.",
+ "settings": {
+  "title": "The Thirteenth Knight Holds Every Sword",
+  "author": "Anogen",
+  "story_language": "en",
+  "chapter_word": "Chapter",
+  "output_formats": "epub",
+  "chapter_words_min": 2000,
+  "chapter_words_max": 2500,
+  "context_pack_max_chars": 90000,
+  "repeat_window": 5,
+  "output_dir": "~/Novel Output",
+  "plain_language_strict": true,
+  "arc_default_max": 50,
+  "arc_min": 25,
+  "arc_max": 60,
+  "novel_min_chapters": 600,
+  "novel_max_chapters": 1000
+ },
+ "modules": [
+  "genres",
+  "romance"
+ ],
+ "slots": [
+  "creatures",
+  "combat",
+  "equipment"
+ ],
+ "context": {
+  "situational_re": "fight|battle|duel|attack|clash|sword|lance|blade|armou?r|raiment|aura|spar\\b|\\bwar\\b|siege|combat|tournament|ambush|raid|kill|monster|husk|hush|veil|stalker|choir|unbind|invader|shadow knight|legion|weapon|strike|wound|\\bdoor\\b|\\bgate\\b",
+  "style_cuts": [
+   {
+    "start": "^- ARMOR \\(input/bible/equipment.md",
+    "end": "^## ",
+    "name": "ARMOR (in SCENE FEEL AND ARMOR)"
+   },
+   {
+    "start": "^## 10\\. BATTLES AND AURA",
+    "end": "^## ",
+    "name": "BATTLES AND AURA"
+   }
+  ]
+ }
+}

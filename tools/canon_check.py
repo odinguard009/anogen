@@ -2,19 +2,18 @@
 """Outline and bible consistency check (owner order 2026-11-30: no contradictions before the chapter rewrite).
 
 Checks, all read-only:
-- stale status text in series.md arc map (for example "to be written" for an arc whose chapters exist);
 - outline date fields: the same date string repeated on more than five consecutive chapter lines (a dead date);
 - outline date order: a chapter whose month precedes the previous chapter's month within the same arc (a backward jump);
-- Concord dates: calendar.md and ops/decisions.md must agree on the sitting dates (pinned fact).
-- pinned facts in story/bible/canon-facts.json: each fact's regex must appear in its file (for example Seraphine's refusal at 142).
+- the novel's own plugin checks (novels/<slug>/checks/*.py, e.g. its calendar), run through novel_checks.py;
+- pinned facts in input/rules/canon-facts.json: each fact's regex must appear in its file (for example a named character's refusal at a fixed chapter).
 Usage: canon_check.py  (prints findings; exit 1 on any ERROR)
 """
 import json
 import re
 import sys
 
-from common import STORY, read
-import canon_dates
+from common import ROOT, STORY, read, RULES, BIBLE, OUTLINE
+import novel_checks
 
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
@@ -28,7 +27,7 @@ def month_of(s):
 
 def outline_lines():
     rows = []
-    for f in sorted((STORY / "outline").glob("arc-*.md")):
+    for f in sorted((OUTLINE).glob("arc-*.md")):
         for line in read(f).split(chr(10)):
             m = re.match(r"^Ch (\d+) \| date: ([^|]+)", line)
             if m:
@@ -38,9 +37,9 @@ def outline_lines():
 
 def retired_check():
     """Text that was retired by an owner decision must not appear in the story bible, outline, or engine files."""
-    cfg = json.loads(read(STORY / "bible" / "canon-facts.json", "{}") or "{}")
+    cfg = json.loads(read(RULES / "canon-facts.json", "{}") or "{}")
     out = []
-    roots = [STORY / "bible", STORY / "outline", STORY / "brief.md", STORY / "proposals.md"]
+    roots = [BIBLE, OUTLINE, STORY / "brief.md"]
     files = []
     for r in roots:
         files += list(r.glob("*.md")) if r.is_dir() else [r]
@@ -58,9 +57,9 @@ def retired_check():
 
 def milestone_check():
     """Milestone registry: every bible or outline line that gives a chapter for a named milestone must agree with the registry."""
-    cfg = json.loads(read(STORY / "bible" / "canon-facts.json", "{}") or "{}")
+    cfg = json.loads(read(RULES / "canon-facts.json", "{}") or "{}")
     out = []
-    files = list((STORY / "bible").glob("*.md")) + list((STORY / "outline").glob("arc-*.md")) + [STORY / "outline" / "series.md"]
+    files = list((BIBLE).glob("*.md")) + list((OUTLINE).glob("arc-*.md")) + [OUTLINE / "series.md"]
     for ms in cfg.get("milestones", []):
         rx = re.compile(ms["pattern"], re.I)
         for f in files:
@@ -75,10 +74,6 @@ def milestone_check():
 
 def check():
     out = []
-    series = read(STORY / "outline" / "series.md")
-    for line in series.split(chr(10)):
-        if line.startswith("| 1 ") and "to be written" in line:
-            out.append(("ERROR", "series.md arc 1", "stale status 'to be written' but chapters 1-50 exist and are released"))
     rows = outline_lines()
     run_start = 0
     for i in range(1, len(rows) + 1):
@@ -95,18 +90,15 @@ def check():
             out.append(("ERROR", f"outline ch {n}", f"date '{d}' goes back in the year after ch {prev[0]} ('{prev[3]}')"))
         if mo is not None:
             prev = (n, mo, f, d)
-    facts_path = STORY / "bible" / "canon-facts.json"
+    facts_path = RULES / "canon-facts.json"
     facts = json.loads(read(facts_path, "{}") or "{}").get("facts", [])
     for fct in facts:
-        text = read(STORY / fct["file"])
+        text = read(ROOT / fct["file"])
         if not re.search(fct["pattern"], text):
             out.append(("ERROR", fct["file"], f"pinned fact missing: {fct['what']}"))
-    out += canon_dates.check()
     out += retired_check()
-    out += canon_dates.weekend_warnings()
-    out += canon_dates.row_check()
     out += milestone_check()
-    out += canon_dates.weekday_text_warnings(121)
+    out += novel_checks.run()
     return out
 
 

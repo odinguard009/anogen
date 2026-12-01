@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Manage the owner's idea inbox (story/inbox.md).
+"""Manage the owner's idea inbox (input/inbox.md).
 
 Usage:
   inbox.py list [--json]

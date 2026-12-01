@@ -1,0 +1,5 @@
+{
+ "_kind": "RULE",
+ "_about": "Earliest chapter where each secret may appear, with case-insensitive patterns (tools/reveal_guard.py).",
+ "entries": []
+}

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""One parser for story/bible/debts.md (used by validate.py and context_pack.py).
+"""One parser for process/records/debts.md (used by validate.py and context_pack.py).
 
 Canonical line:  - [open] what was planted | planted: ch A, B | due: ch N, M-K
 Status words: [open], [paid ch N], [dropped] (a dropped debt needs a reason after the text).
@@ -12,7 +12,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import STORY, read, CHAPTERS  # noqa: E402
+from common import STORY, read, CHAPTERS, RECORDS  # noqa: E402
 
 LINE = re.compile(r"^\s*-\s*\[(\w+)([^\]]*)\]\s*(.*)$")
 
@@ -27,7 +27,7 @@ def due_numbers(text):
 
 def parse(path=None):
     """Return a list of dicts: line (1-based), status, text, due (list of ints)."""
-    p = path or (STORY / "bible" / "debts.md")
+    p = path or (RECORDS / "debts.md")
     out = []
     for i, ln in enumerate(read(p).split("\n"), 1):
         m = LINE.match(ln)

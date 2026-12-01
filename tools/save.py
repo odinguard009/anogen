@@ -8,11 +8,11 @@ import time
 from common import REPO, ROOT
 
 # Stage only the project's own folders and files (never `git add -A`: a stray file would be pushed to a public repo).
-_COMMON = ["docs", "tools", "tests", "roles", "AGENTS.md", "CLAUDE.md", "README.md", ".gitignore"]
+_COMMON = ["docs", "tools", "tests", "roles", ".github", "AGENTS.md", "CLAUDE.md", "readme.md", ".gitignore"]
 if ROOT == REPO:  # flat layout (tests, scratch copies)
-    TRACKED = ["chapters", "story", "ops", "out", "archive"] + _COMMON
+    TRACKED = ["input", "process", "output"] + _COMMON
 else:  # novels/<slug>/ layout: engine files, templates, and ONLY the active novel
-    TRACKED = ["engine", "templates", "novels/ACTIVE", str(ROOT.relative_to(REPO))] + _COMMON
+    TRACKED = ["engine", "templates", "novels/active", str(ROOT.relative_to(REPO))] + _COMMON
 
 
 def git(*args):
@@ -55,7 +55,7 @@ def main():
         sys.exit(1)
     if ROOT != REPO:  # fix mixed encodings (cp1252 lines from other tools) before anything reads or commits them
         from common import normalize_utf8
-        for folder in (ROOT / "story", ROOT / "ops", ROOT / "chapters"):
+        for folder in (ROOT / "input", ROOT / "process", ROOT / "output"):
             for f in sorted(folder.rglob("*")) if folder.exists() else []:
                 if f.suffix in (".md", ".txt", ".json", ".csv", ".jsonl") and f.is_file():
                     n = normalize_utf8(f)

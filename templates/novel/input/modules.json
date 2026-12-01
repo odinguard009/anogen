@@ -1,0 +1,22 @@
+{
+ "_kind": "CONFIG",
+ "_about": "Production settings, ordered optional tools and slots, and context settings of this novel. No prose.",
+ "settings": {
+  "title": "{{TITLE}}",
+  "author": "Anogen",
+  "story_language": "{{LANGUAGE}}",
+  "chapter_word": "{{CHAPTER_WORD}}",
+  "output_formats": "{{FORMATS}}",
+  "chapter_words_min": 2000,
+  "chapter_words_max": 2500,
+  "context_pack_max_chars": 48000,
+  "repeat_window": 5,
+  "arc_default_max": 50
+ },
+ "modules": [],
+ "slots": [],
+ "context": {
+  "situational_re": "",
+  "style_cuts": []
+ }
+}

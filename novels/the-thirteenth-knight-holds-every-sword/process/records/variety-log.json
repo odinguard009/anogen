@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "chapter": 1,
+    "picks": {
+      "opening_type": "a rule or form quoted, then broken in the next line",
+      "scene_shape": "cold open in action",
+      "tension_type": "hidden information",
+      "emotional_tone": "restrained grief",
+      "comic_device": "literal-minded reply",
+      "conflict_type": "ambush",
+      "pacing_shape": "fast start, slows into consequence",
+      "hook_type": "a small lie gets caught by the wrong person"
+    }
+  }
+]

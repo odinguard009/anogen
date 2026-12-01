@@ -59,10 +59,19 @@ def hits_in_lines(rx, text):
     return sum(1 for ln in text.split("\n") if rx.search(ln))
 
 
+def is_block_outline(path):
+    """An arc plan that has no chapter lines yet ('Ch N | goal: ...') is a block outline: the Planner expands it to chapter
+    lines before its chapters are written (novel rule), so a genre minimum is judged only after that expansion."""
+    return not re.search(r"(?m)^Ch\s*\d+\s*\|", read(path))
+
+
 def analyse(only_arc=None):
     ents = entries()
     warns, info, matrix = [], [], {}
     arcs = arc_files()
+    blocks = sorted(k for k, pth in arcs.items() if is_block_outline(pth))
+    if blocks:
+        info.append(f"arcs {', '.join(map(str, blocks))} are block outlines (no chapter lines yet): genre minimums are checked after the Planner expands them")
     story_text = "\n".join(read(p) for p in STORY_FILES)
     chapters = dict(chapter_files())
     for e in ents:
@@ -80,12 +89,12 @@ def analyse(only_arc=None):
             row[k] = hits_in_lines(rx, read(path))
         matrix[name] = row
         for k, n in row.items():
-            if only_arc is not None and k != only_arc:
+            if (only_arc is not None and k != only_arc) or k in blocks:
                 continue
             if scope == "every_arc" and n < min_hits:
                 warns.append(f"{name}: arc {k} plan has {n} line(s) with it; minimum {min_hits}")
         if scope == "some_arcs" and only_arc is None and arcs:
-            have = sum(1 for n in row.values() if n >= min_hits)
+            have = sum(1 for k2, n in row.items() if n >= min_hits and k2 not in blocks)
             if have < int(e.get("min_arcs", 1)):
                 warns.append(f"{name}: planned in {have} arc(s); minimum {e.get('min_arcs', 1)}")
         if scope == "every_arc":

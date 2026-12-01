@@ -14,3 +14,4 @@ novels/*/input/research/sources/inbox/
 .lock.guard
 novels/lock.json
 novels/.lock.guard
+novels/*/process/*.bak

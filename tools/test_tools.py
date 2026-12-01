@@ -473,6 +473,8 @@ def factory_flow_tests():
         c, o = go("tools/bk.py", "1", "sum.md", "st.md", "--trailer", "Co-Authored-By: T <t@t.t>", "--novel", "gamma")
         log = subprocess.run(["git", "log", "--format=%B", "-1"], cwd=repo, capture_output=True, text=True).stdout
         check("flow: bk.py records the chapter and commits with the trailer", c == 0 and "chapter 1: Iron Gate" in log and "Co-Authored-By: T" in log, o + log)
+        c, o = go("tools/genre_advisor.py", "--novel", "gamma")
+        check("modules: a novel that ordered nothing gets no genre tool", "has not ordered" in o and "WARNING" not in o, o)
         c, o = go("tools/genre_advisor.py", "add", "heist", "--terms", "vault,steal,lockpick", "--novel", "gamma")
         c, o = go("tools/genre_advisor.py", "--novel", "gamma")
         check("genre advisor: a named genre missing from story and arc plan is warned, per arc not per chapter", c == 0 and "WARNING: heist: not found" in o and "arc 1 plan has 0" in o, o)

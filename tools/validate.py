@@ -128,14 +128,17 @@ def check(lo, hi):
         add(level, where, msg)
     for level, where, msg in outline_comedy_warnings(lo, hi):
         add(level, where, msg)
-    import romance_check
-    _rb, _rf = romance_check.check(lo, hi)
-    for level, where, msg in _rf:
-        add(level, where, msg)
-    import genre_check
-    _gr, _gf = genre_check.check(lo, hi)
-    for level, where, msg in _gf:
-        add(level, where, msg)
+    from common import module_on
+    if module_on("romance"):
+        import romance_check
+        _rb, _rf = romance_check.check(lo, hi)
+        for level, where, msg in _rf:
+            add(level, where, msg)
+    if module_on("genres"):
+        import genre_check
+        _gr, _gf = genre_check.check(lo, hi)
+        for level, where, msg in _gf:
+            add(level, where, msg)
     import canon_check
     for level, where, msg in canon_check.check():
         add(level, where, msg)

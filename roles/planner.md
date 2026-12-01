@@ -22,5 +22,5 @@ Goal: turn the owner's ideas into the novel's story pack, arc plans and outline 
 
 Novel-specific planning rules (romance stages, genre windows, reveal ladder) are in the novel's `NOVEL.md`; obey them.
 
-## Genre check (owner order 2026-12-01)
+## Genre check (owner order 2026-12-01; only if the novel ordered the `genres` tool in story/modules.json)
 The owner's genres and sub-genres are listed in the novel's `story/genres.json` (add one: `python3 tools/genre_advisor.py add NAME [--parent GENRE] --terms "a,b,c"`; the terms are proxies you choose and tell the owner about). After planning or changing any arc run `python3 tools/genre_advisor.py`: it shows every genre against every arc and warns where a genre is missing from the story plan, an arc plan, or a fully written arc. Fix each warning by planning a scene or thread of that genre in that arc, or correct the terms. It is checked per arc, never per chapter, and never blocks a commit.

@@ -11,6 +11,7 @@ import sys
 from pathlib import Path
 
 from common import REPO as ROOT, ROOT as NOVEL  # the active novel (honours --novel and ANOGEN_NOVEL)
+from common import module_on
 STORY = NOVEL / "story"
 OPS = NOVEL / "ops"
 OUT = OPS / "rewrite-cards"
@@ -58,14 +59,15 @@ def card(n):
     deb = (STORY / "bible" / "debts.md").read_text(encoding="utf-8")
     dl = [l for l in deb.split(chr(10)) if l.startswith("- [open]") and debt_hit(l, n)]
     lines += ["## Open debts this chapter plants or is due for"] + [f"- {x.lstrip('- ')}" for x in dl] + [""]
-    rp = (STORY / "bible" / "romance-plan.md").read_text(encoding="utf-8").split("\n")
+    rp = (STORY / "bible" / "romance-plan.md").read_text(encoding="utf-8").split("\n") if module_on("romance") else []
     rl = [l for l in rp if re.search(r"\((\d+)-(\d+)\)", l) and rng_has(l, n)] + [l for l in rp if re.search(r"\b(?:L\d|F\d|S\d|E\d|V\d|R\d|L0|F0)\b", l) and re.search(r"\(\s*(\d+)", l) and rng_has(l, n)]
     lines += ["## Romance stages in range (romance-plan.md)"] + [f"- {x.strip().lstrip('- ')}" for x in dict.fromkeys(rl)] + [""]
     rg = json.loads((STORY / "bible" / "reveal-guard.json").read_text(encoding="utf-8"))
     locks = [f"- {e['id']}: no '{e['secret']}' before ch {e['first_allowed']}" for e in rg.get("entries", []) if e.get("first_allowed", 0) > n]
     lines += ["## Reveal guard: still locked at this chapter"] + (locks or ["- none"]) + [""]
     gaps = (ROOT / "tools" / "genre_check.py").exists()
-    lines += ["## Genres (outline window check)", "- run tools/genre_check.py for this window; add the missing genre beat to this chapter when it is missing", ""]
+    if module_on("genres"):
+        lines += ["## Genres (outline window check)", "- run tools/genre_check.py for this window; add the missing genre beat to this chapter when it is missing", ""]
     audit = (OPS / "audit-recent-101-121.md").read_text(encoding="utf-8") if (OPS / "audit-recent-101-121.md").exists() else ""
     flat = [l for l in audit.split("\n") if re.search(rf"\bCh {n}\b|\bch {n}\b", l)]
     lines += ["## Audit notes (flat passages, plot holes)"] + [f"- {x.strip()}" for x in flat] + [""]

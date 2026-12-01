@@ -36,7 +36,7 @@ import re
 import sys
 import time
 
-from common import OPS, STORY, body_text, chapter_path, load_json, read, save_json, setting_int
+from common import OPS, STORY, body_text, chapter_path, load_json, module_on, read, save_json, setting_int
 import engine_state
 import precheck
 
@@ -303,9 +303,9 @@ def build(chapter=None, extra=(), peek=False, part="full", no_tail=False, increm
         wl = read(STORY / "world-lock.md").strip()
         if wl:
             add("World lock (owner order 2026-12-01; wins over every other story file)", wl, 11000, diffable=True)
-        rp = read(STORY / "bible" / "romance-plan.md").strip()
+        rp = read(STORY / "bible" / "romance-plan.md").strip() if module_on("romance") else ""
         add("Romance plan (owner order 2026-11-30; stages per pair; the chapter outline line wins on the beat)", rp, 8200, diffable=True)
-        gn = read(STORY / "bible" / "genres.md").strip()
+        gn = read(STORY / "bible" / "genres.md").strip() if module_on("genres") else ""
         add("Genres (owner decision 2026-11-30; binding)", gn, 3400, diffable=True)
     if want_s:
         add("Characters", read(STORY / "bible" / "characters.md"), 5200)

@@ -13,3 +13,6 @@ A change to tools/, engine/, roles/, templates/ or AGENTS.md is logged here; a c
 
 ## 2026-12-01 two novels at once (owner order)
 - E1 relaxed: two sessions may write two DIFFERENT novels simultaneously; default lock is now per novel (ANOGEN_LOCK_SCOPE=global restores one global lock). Same novel twice stays forbidden; no sub-agents. Sub-genres: place exists (story/genres.json, genre_advisor.py add), none defined yet.
+
+## 2026-12-01 optional tools are ordered by the novel
+- story/modules.json (per novel) lists optional tools; common.module_on() gates genre_check, genre_advisor, romance_check, their context-pack sections and rewrite-card lines. Template novel orders nothing. tools/modules.py list|on|off. The genre tools cover the 8 genres of the first novel only; a novel with a new genre gets a new tool built first.

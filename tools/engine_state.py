@@ -17,7 +17,7 @@ import json
 import sys
 from pathlib import Path
 
-from common import CHAPTERS, OPS, ROOT, STORY, chapter_files, chapter_path, file_hash, load_json, next_chapter_number, save_json, setting_int
+from common import CHAPTERS, OPS, ROOT, STORY, chapter_files, chapter_path, file_hash, load_json, module_on, next_chapter_number, save_json, setting_int
 
 PATH = OPS / "engine.json"
 DEFAULT = {
@@ -189,7 +189,8 @@ def main():
         save(d)
         print(f"Arc {a.arc} marked complete (release gate open).")
         import subprocess
-        subprocess.run([sys.executable, str(Path(__file__).resolve().parent / "genre_advisor.py"), "--arc", str(a.arc)])  # advice only, never blocks
+        if module_on("genres"):
+          subprocess.run([sys.executable, str(Path(__file__).resolve().parent / "genre_advisor.py"), "--arc", str(a.arc)])  # advice only, never blocks
     elif a.cmd == "hold":
         if a.action == "set":
             if not a.reason:

@@ -67,8 +67,11 @@ def main():
         print("reading page URL:", rp or "NOT RECORDED (AGENTS.md step 5: build, publish, record in ops/reading-page.txt)")
     except Exception:
         print("reading page URL: NOT RECORDED (AGENTS.md step 5: build, publish, record in ops/reading-page.txt)")
-    rc, out = run("genre_advisor.py", "--brief")
-    print(out.splitlines()[-1] if out else "genre advisor: ?")
+    rc, out = run("modules.py", "list")
+    print("modules ordered by the novel:", ", ".join(l.split(":")[0][4:] for l in out.splitlines() if l.startswith("ON ")) or "none")
+    if "ON  genres" in out:
+        rc, out = run("genre_advisor.py", "--brief")
+        print(out.splitlines()[-1] if out else "genre advisor: ?")
     print()
     if hold:
         print("NEXT: HOLD is active. Write nothing. Tell the owner the hold reason in 3 lines.")

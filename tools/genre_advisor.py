@@ -20,6 +20,7 @@ import argparse
 import json
 import re
 import sys
+from pathlib import Path
 
 from common import STORY, OPS, chapter_files, read, load_json
 
@@ -129,6 +130,10 @@ def show(only_arc):
 
 
 def main():
+    from common import module_on
+    if not module_on("genres") and not (len(sys.argv) > 1 and sys.argv[1] == "add"):
+        print("GENRE ADVISOR: this novel has not ordered the 'genres' tool (python3 tools/modules.py on genres). Nothing checked.")
+        return
     ap = argparse.ArgumentParser()
     ap.add_argument("cmd", nargs="?", default="show")
     ap.add_argument("name", nargs="?")
@@ -156,6 +161,9 @@ def main():
         d["entries"].append(e)
         CFG.write_text(json.dumps(d, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
         print("added:", a.name)
+        if not module_on("genres"):
+            import subprocess
+            subprocess.run([sys.executable, str(Path(__file__).resolve().parent / "modules.py"), "on", "genres"])
         return
     if a.brief:
         ents, _, warns, _ = analyse()

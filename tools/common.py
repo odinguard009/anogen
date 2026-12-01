@@ -275,3 +275,13 @@ def novel_cfg():
     """The active novel's machine rules (story/world-lock.json). Keys used by engine tools: cast (main character names),
     surname_exempt, monster_main_name. Missing file or key = empty, so a new novel needs no engine edit."""
     return load_json(STORY / "world-lock.json", {}) or {}
+
+
+def modules():
+    """Optional tools the active novel has ordered (story/modules.json: {"modules": ["genres", "romance"]}).
+    The factory runs an optional tool only for a novel that lists it; a novel that orders nothing gets none."""
+    return set((load_json(STORY / "modules.json", {}) or {}).get("modules", []))
+
+
+def module_on(name):
+    return name in modules()

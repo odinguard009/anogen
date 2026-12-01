@@ -13,6 +13,7 @@ import sys
 from pathlib import Path
 
 from common import REPO as ROOT, ROOT as NOVEL  # the active novel (honours --novel and ANOGEN_NOVEL)
+from common import module_on
 
 
 def run(args):
@@ -72,7 +73,7 @@ def main():
     if guard.returncode != 0:
         tail = (guard.stdout + guard.stderr).strip().splitlines()
         problems.append("rewrite guard: " + (tail[-1] if tail else "failed"))
-    rom = run(["tools/romance_check.py", f"1-{n}"]).stdout
+    rom = run(["tools/romance_check.py", f"1-{n}"]).stdout if module_on("romance") else ""
     hits = [l for l in rom.splitlines() if l.startswith("ERROR") or f"ch {n}:" in l]
     if hits:
         problems.append("romance: " + hits[0])

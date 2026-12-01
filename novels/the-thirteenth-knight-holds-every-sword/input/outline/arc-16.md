@@ -1,17 +1,17 @@
 # Arc 16: The Void Road (chapters 701-750). Dates: bible/calendar.md (wins).
 
-> STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 15 exists as real text and before ch 701 (rule E7). The Void is strange, so every chapter gets ONE plain picture the reader can see (a road, a door, a table) and one rule. The retainers' memories are told through speakers and objects, not a lecture. Style: style-pack.md only.
+> STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 15 exists as real text and before ch 701 (rule E7). The Void is strange, so every chapter gets ONE plain picture the reader can see (a road, a door, a table) and one rule. The Pillars' memories are told through speakers and objects, not a lecture. Style: style-pack.md only.
 
 Central question: what was the Emperor's court before it slept in a boy?
 Enemy: the Void itself (no shadows because everything is shadow); the Emperor's former enemies, the Kept Knights of the Void; the clock of Kaurveth's waking.
 RESOLUTION (ch 750): the road is open; the Ten swear to Eden, not to Melsche; Sepiroth and the Tutor make peace. Cost: Gorrath is left asleep on the road (he returns at 790); Sefa's lost roads.
 HOOK (into arc 17): the Throne is in sight, Kaurveth's body wakes, and Gorrath is left asleep on the road (htype: threat).
 
-Fixed anchors: 703 packing for the Void (comic) | 705 fight with no shadows; Rowan's sun comes (puzzle) | 710 Nihl's history with Melsche and the Iron King's test | 712 Vesk's tour of Void gossip | 716 Kept Knights of the Void (strained) | 720 the Tutor shows the Throne; Ennu and Aster merge further (721) | 724 and 738 light chapters | 726 Eden fears he will become the Emperor; Lysette: "I'll drag you back by the collar" | 728 chains that hold Kaurveth's will in Kell, seen from the other side | 731 Ten Retainers, Open House rehearsal (flex) | 733 Felix guards the gate and writes Seraphine a list (number 41 "the jokes") | 735 Sepiroth and the Tutor speak face to face; a duel of words becomes a truce | 737 Valerius and Ishani dance in a dream | 742 Lysette's Seedtime plants the first growing thing the Void has held; Eyra in the Void | 744 Gorrath holds a collapsing road and is left asleep (costly) | 746 light chapter | 748 the Ten swear to Eden.
+Fixed anchors: 703 packing for the Void (comic) | 705 fight with no shadows; Rowan's sun comes (puzzle) | 710 Nihl's history with Melsche and the Iron King's test | 712 Vesk's tour of Void gossip | 716 Kept Knights of the Void (strained) | 720 the Tutor shows the Throne; Ennu and Aster merge further (721) | 724 and 738 light chapters | 726 Eden fears he will become the Emperor; Lysette: "I'll drag you back by the collar" | 728 chains that hold Kaurveth's will in Kell, seen from the other side | 731 Thirteen Pillars, Open House rehearsal (flex) | 733 Felix guards the gate and writes Seraphine a list (number 41 "the jokes") | 735 Sepiroth and the Tutor speak face to face; a duel of words becomes a truce | 737 Valerius and Ishani dance in a dream | 742 Lysette's Seedtime plants the first growing thing the Void has held; Eyra in the Void | 744 Gorrath holds a collapsing road and is left asleep (costly) | 746 light chapter | 748 the Ten swear to Eden.
 
 Block 701-705 | Beat: the decision to go; packing (703); the first fight in a place with no shadows (705, puzzle). Payoff: Rowan's sun gives doors.
-Block 706-710 | Beat: each retainer's past begins, one or two chapters each; Nihl's history (710). Payoff: the retainers become people, not tools.
-Block 711-715 | Beat: Vesk's tour of Void gossip (712, comic); more retainers' stories. Payoff: the court's shape is clear.
+Block 706-710 | Beat: each Pillar's past begins, one or two chapters each; Nihl's history (710). Payoff: the Pillars become people, not tools.
+Block 711-715 | Beat: Vesk's tour of Void gossip (712, comic); more Pillars' stories. Payoff: the court's shape is clear.
 Block 716-720 | Beat: Kept Knights of the Void (716, strained); the Tutor shows the Throne (720). Payoff: the Throne is seen for the first time (aura).
 Block 721-725 | Beat: Ennu and Aster merge (721); light chapter 724. Payoff: the armor gets its next stage.
 Block 726-730 | Beat: Eden's fear (726); the chains in Kell seen from the other side (728). Payoff: Lysette's promise.

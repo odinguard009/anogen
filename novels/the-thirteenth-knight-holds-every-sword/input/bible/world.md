@@ -42,7 +42,7 @@ Kind: FACT | Owns: places, societies, institutions, daily life | Not here: speci
 - **Silverfell (the Argentine palace).** Grey stone on a lake two days north of Solmarch. Tall windows in grey frames; a long gravel drive; frost on the lake in winter; the smell of wood smoke and fish. The west court has a fountain with a bronze heron. The Duke's study has a hook on the back wall for his axe [Garr].
 - **The Wall (Southern Wall on the Teeth).** A black stone line on a cliff. Wind off the sea, grey dust in the cracks, the constant tick of frost on iron. The watch towers have wide slit windows and cold braziers. Below, the camp lights are small and yellow.
 
-#### Battle system: jobs, mana, gauge, spirits and Forms (world-bible summary, owner check 2026-11-29)
+#### Battle system: jobs, mana, gauge, spirits and moves (world-bible summary, owner check 2026-11-29)
 - **Jobs.** Every knight and mage has one registered job with a unique name (Silent Assassin, Dragon Knight, Red Blade, Paladin, and the rest in bible/systems.md). A job sets the armor shape, the weapon and where its mana core sits.
 - **Mana.** Shared power for everyone (bible/systems.md section 18). It is drawn from the planet's veins and held in a core. Mana is what loads guns, lights lamps, powers armor and feeds Chill and Tolls.
 - **Job gauge.** On top of shared mana, each job has its own gauge (bible/systems.md section "Job gauge"). It is not a level, a number or a bar. It builds in a different way for each job (a move, a stance, a shot) and is spent on a ready skill. On the page it is a body feeling only: the chest tightens as the gauge fills and goes loose when it is spent. A chapter never states the gauge as a figure.
@@ -214,7 +214,7 @@ Eden is overpowered; the reader should trust he will win. Tension comes from the
 The Old Observatory's roof garden: grass, a dwarf apple tree, herb beds, a broken telescope. Lysette tends it at dawn and cries there when she must. Eden sleeps there most days under Ostwald's quiet permit (on paper: "medical exemption"). Neither knew the other used it until ch 1.
 
 #### Key staff
-- Tesfane Okoru: Arms and Field instructor, Year 5 Lance supervisor; one-armed Mansakar refugee; Tenet Stitch.
+- Tesfane Okoru: Arms and Field instructor, Year 5 Squad supervisor; one-armed Mansakar refugee; Tenet Stitch.
 - Professor Ilse Brandmeier: Spell Grammar, terrifying, comic foil.
 - Halvard Strent: History of the Breach; hums an old lullaby while grading; never stands directly under lamps.
 

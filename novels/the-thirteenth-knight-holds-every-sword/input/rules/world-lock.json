@@ -57,7 +57,14 @@
   "Cipher Court": "Intelligence Service",
   "Sapper Forge": "Engineer Corps",
   "Concord": "Assembly",
-  "Duke of Silverfell": "Duke Argentine"
+  "Duke of Silverfell": "Duke Argentine",
+  "Melchsee": "Melsche",
+  "Melsche Door": "Vacuss Door",
+  "Order Council": "Council of Masters",
+  "Lance": "Squad",
+  "Lances": "Squads",
+  "Warrant": "Flicker (Unbind stage)",
+  "Seed": "Omen (Unbind stage)"
  },
  "monster_main_name": "Hushborn",
  "banned_monster_names": [
@@ -136,7 +143,11 @@
    "Chinese"
   ],
   "retired_name_patterns": {
-   "Seal": "\\bSeals?\\b(?! (of|on|that|in|from|with|the) )(?=[^a-z]|$)"
+   "Seal": "\\bSeals?\\b(?! (of|on|that|in|from|with|the) )(?=[^a-z]|$)",
+   "Lance": "\\bLances?\\b(?! ?(Fourteen))",
+   "Lances": "\\bLancers\\b",
+   "Warrant": "\\bWarrant\\b(?= stage| of the Unbind)",
+   "Seed": "\\bSeed\\b(?= stage)"
   },
   "mention_ok_extra": "hand cart|3x Earth|three times Earth|not Earth|NOT Earth|Earth's"
  }

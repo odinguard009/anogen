@@ -15,7 +15,7 @@ Block 311-315 | Beat: the cathedral assassins (312, flex); Theodora starts her w
 Block 316-320 | Beat: Seraphine takes up his defence as envoy; Halberg prepares his witnesses. Payoff: a list of who gains from the fear.
 Block 321-325 | Beat: the embargo convoy (322, puzzle). Payoff: the Wall eats; the Assembly sees who broke the embargo.
 Block 326-330 | Beat: Valerius refuses his father's kill-order (330); Eden confesses in open court the rule he broke at ch 260. Payoff: Inead returns.
-Block 331-335 | Beat: Halberg's witnesses speak; Vael to Seraphine. Payoff: each claim is answered with one plain fact.
+Block 331-335 | Beat: Halberg's witnesses speak; Lume to Seraphine. Payoff: each claim is answered with one plain fact.
 Block 336-340 | Beat: Eden's silence answers a threat (336); the Emperor-gave-himself truth (340). Payoff: the court hears that Eden is not the Emperor.
 Block 341-345 | Beat: the tribunal leans to "surrender him"; the king refuses and risks war (345). Payoff: Eden bows to the king for the first time.
 Block 346-350 | Beat: Theodora's findings and Lysette's Witness of the Iron King's ritual chamber carry the vote; Kaedros' first siege (350, flex). Payoff: Melsche's gift is named.
@@ -23,5 +23,5 @@ Block 346-350 | Beat: Theodora's findings and Lysette's Witness of the Iron King
 Battle mix (aim): flex 312, 350; puzzle 322; strained 340-350 (no force allowed: the fight is evidence).
 Aura: 336; 345.
 Comic chapters: 303, 309, 318, 327, 338.
-Armor: Sunward Gilt 312; Vael to Seraphine 330; the king draws Tamu 345; none in court. Trick 38.
+Armor: Sunward Gilt 312; Lume to Seraphine 330; the king draws Tamu 345; none in court. Trick 38.
 Growth: Eden says "I'm not fine" to Felix's daily question for the first time (a plain, short scene).

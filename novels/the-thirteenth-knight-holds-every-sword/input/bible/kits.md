@@ -6,7 +6,7 @@ Kind: FACT | Owns: the complete combat kit of each of the 50 main people (job, c
 Owner order 2026-12-01 (newest governs): every main person has a finished kit BEFORE the chapter that first shows it. Nothing is invented in the middle of the story.
 
 - **One home.** A kit lives in this file only. Other files point here. Where a kit field also appears elsewhere (equipment.md, creatures.md, style/techniques.md, outline lines), that file must match this one exactly. Change this file first, then the others, in the same commit.
-- **Fields, in this order:** Class and job (registered reading first, then true reading); Armor (name, whole-body coverage, corak, storage); Weapons (each named, with its one visible detail); Tenet (the one power); Skills (each described: look, body, effect, one limit); Signature; Unbind (form name, chapter 201-350, conviction, visible sign, effect during the Unbind, after-state, permanent loss, plant chapters); Spirit (only for knights with a bond on record); First on page (only a chapter the outline schedules; otherwise "not scheduled").
+- **Fields, in this order:** Class and job (registered reading first, then true reading); Armor (name, whole-body coverage, corak, storage); Weapons (each named, with its one visible detail); Tenet (the one power); Skills (each described: look, body, effect, one limit); Signature; Unbind (Awakening name, chapter 201-350, conviction, visible sign, effect during the Unbind, after-state, permanent loss, plant chapters); Spirit (only for knights with a bond on record); First on page (only a chapter the outline schedules; otherwise "not scheduled").
 - **Every knight has, with a name:** full-body armor that applies at once and covers the whole body (Garo-style), at least one weapon, and an ability (Tenet or a named skill). A name is one to three words (capitalization.md section 6). A person who is not a knight by registry is marked "not a knight" with the reason (teacher, secretary, merchant, god).
 - **Gear rule:** every gear item has one user, one visible detail, a corak and a storage (equipment.md).
 - **Spirits:** a spirit contract is held only by the knights listed in the Spirit lines. Nobody else gets a spirit without an owner order.
@@ -23,7 +23,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Armor.** **[Umra]** (Void, Door gear: black plate with a gold seam line and a narrow helm slit; covers the whole body at once; drawn from his own shadow, costs Chill, no Tolls). **[Aster]** (Vault Raiment, lent only through the Gate, costs Tolls; not used in public).
 - **Weapons.** **[Exa]**: dark lance that opens into a TALL black shield with the point above the top edge (Void). **[Inead]**: a line of gold light beside his hand that opens into a blade of swarming gold motes (Vault, through the Gate). **[Lintel]**: the tall shield held flat overhead (Eden's shield form, ch 25).
 - **Tenet.** Void Heir: the Door (Void) and the Gate (Vault). Public reading: a rare twin-Tenet of Argentine blood.
-- **Skills.** Shield Catch (catch a blade on the shield ring; limit: needs a shield in hand). Shadow Swing (a door cut in a shadow; limit: needs a shadow). Cold Gust (a cold rush of air; limit: one breath). Shadow Step and Shadow Lock (step through a shadow; limit: only to a shadow he has marked).
+- **Skills.** Shield Catch (catch a blade on the shield ring; limit: needs a shield in hand). Shadow Swing (a pivot on the front foot; the charge passes and the lance butt hits a joint; limit: the enemy must commit to the charge). Cold Gust (the lance goes through a narrow gap in a guard, a line of cold air behind the point; limit: one exact opening). Shadow Step and Shadow Lock (step through a shadow; limit: only to a shadow he has marked).
 - **Signature.** **[Seam Cut]** (Inead follows the seam its light shows; needs light and a seam).
 - **Unbind.** **[Unbind: Evrin]**, chapter 330. Conviction: a Veil is answered by name, not by silence; he says his middle name aloud as a vow. Effect for 1-5 minutes: the Vacuss Door has no limit on soldiers (all shadows he can see); the Sepiroth Gate has no five-minute limit and a Vault weapon can go into every soldier's hand. Visible sign: every bell in the Academy rings once; the black plate runs gold along the seams. After-state: the Tenet is hollow for one to three days. Permanent loss: the memory of his mother's voice reading him to sleep. Plants: 300 (the middle name heard in the dream), 318 (the Gate's cost named).
 - **Spirit.** **[Corvine]**, black mechanical horse. Modes: (1) mount, rideable, calm; (2) armor layer of black barding. Aid: a wound felt at a distance. Mode 3 none (canon).
@@ -89,7 +89,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Armor.** **[Red Masque]** (proposed): light red silk and steel covering the whole body, white trim, applied at once in a swirl of silk.
 - **Weapons.** **[Liss]**: compact mana-lock submachine gun, black, with a red thread round the grip; the thread flips sides when she swaps. A red lacquered hatbox (storage) with a silk lining.
 - **Tenet.** Mischief: swap herself and a target, or a false Seraphine takes a hit (Curtain Call). Limit: honest light shows the swap.
-- **Skills.** Switcheroo (swap positions; limit: one swap per target). Curtain Call (a false Seraphine takes a blow; limit: only one a fight). Vael Bow (from ch 330; a bow of light).
+- **Skills.** Switcheroo (swap positions; limit: one swap per target). Curtain Call (a false Seraphine takes a blow; limit: only one a fight). Lume Bow (from ch 330; a bow of light; Lume is a relic lent to her).
 - **Signature.** **[Switcheroo]**.
 - **Unbind.** **[Unbind: Vael]**, chapter 318. Conviction: she laughs at the truth and says it. Effect: Mischief swaps every person in her sight; the false Seraphines fill the field and each speaks one true line. Visible sign: the red thread flips on every grip at once. After-state: hollow 1-3 days. Permanent loss: the memory of her first laugh with Felix (ch 147). Plants: 290 (a lie she cannot tell), 310 (the thread).
 - **Spirit.** **[Rusk]**, red mechanical fox. Modes: (1) carries the red hatbox; (2) small racing vehicle for the streets; (3) folding carbine, the back-up to [Liss]. Aid: a lie heard in a crowd.
@@ -107,7 +107,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **First on page.** ch 6 (Assembly delegate, a comic first look). Hidden line: Niveth, ch 505.
 
 ### Tesfane Okoru
-- **Class and job.** Registered: Knight; Grappler, Instructor (systems.md section 11). Job: Iron Fist (light cloth and iron armor, gauntlets).
+- **Class and job.** Registered: Knight; Grappler, Instructor (systems.md section 11). Job: Iron Fist (thin cloth and iron armor, gauntlets).
 - **Armor.** **[Iron Sleeve]** (proposed): cloth and leather covering the whole body, iron on the one arm; applied at once.
 - **Weapons.** **[Tuun]**: iron plates on the one forearm with iron fingers that open when he flexes the wrist. Threads come out of the iron and the fingers stay in the sleeve.
 - **Tenet.** Stitch (a knot felt in a wound; he sees through acts). Limit: he sees a wound but cannot heal it.
@@ -232,9 +232,9 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 ### Gideon Valdis (Lord Marshal; dead at ch 250)
 - **Class and job.** Registered: General; Warrior (proposed; Wall Army master).
 - **Armor.** **[Wall Red]** (proposed): heavy red-lacquered plate covering the whole body, tower pauldrons.
-- **Weapons.** A tall shield (plain). The Wall Army's force walls (a Tenet of the order).
-- **Tenet.** Force wall (a barrier of force along the Wall; limit: stands only while he stands).
-- **Skills.** Force Barrier (limit: one line at a time). Order (a command the whole line hears; limit: only his voice).
+- **Weapons.** A tall shield (plain). The Wall Army's barriers of force (a Tenet of the order).
+- **Tenet.** Barrier of force (a barrier along the Wall; limit: stands only while he stands).
+- **Skills.** Line Barrier (limit: one line at a time). Command (words the whole line hears; limit: only his voice).
 - **Signature.** None on page.
 - **Unbind.** (none).
 - **Spirit.** (none).
@@ -294,7 +294,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Unbind.** (none). **Spirit.** (none).
 - **First on page.** Mentioned (roads, refugee camps, the tithe).
 
-### Brann Okafor-Dunst (Engineer Corps)
+### Piet Okafor-Dunst (Engineer Corps)
 - **Class and job.** Registered: Machinist (proposed; Engineer Corps master, half Mansakar).
 - **Armor.** **[Forge Brass]** (proposed): medium brass and steel covering the whole body, applied at once.
 - **Weapons.** A rifle (Machinist: the workshop rifle; plain, no label).
@@ -334,7 +334,7 @@ Owner order 2026-12-01: each Pillar is a general-class commander with its own ab
 | VIII | Mirelle, the Quiet Blade | Duelist, Silent Blade | [Silent Plate] | thin blade (proposed) | start | 800 silent blades |
 | VII | Hald, the Last Archer | Ranger, Archer | [Last Shadow] | the long rifle he calls his bow | 80 | 1,000 marksmen |
 | VI | Sefa, Cartographer of Doors | Pathfinder, Doorwright | [Door Road] | a door-map | 240 | 900 road wardens |
-| V | Lysandre, the Mender | Mender, Chill-healer | [Chill Mend] | none (the healing hand) | 300 | 600 frost menders |
+| V | Lysandre, the Mender | Mender, Chill-healer | [Chill Mend] | none (the healing hand) | 300 | 600 Chill menders |
 | IV | Kaedros, the Siegebreaker | Knight, Breaker | [Breaker Black] | hammer (proposed) | 350 | 2,500 breakers |
 | III | Ombrevar, Warden of the Deep Ranks | Commander, General | [Deep Rank] | greatsword (proposed) | 380 | 4,000 deep-rank troops |
 | II | Oriane, the Herald | Commander, Herald | [Herald Black] | banner staff (proposed) | 410 | 1,500 herald companies |
@@ -555,7 +555,7 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 
 ### Han Shuzhen (Qianlu; host of Kaelthos)
 - **Class and job.** Duelist (proposed; the Qianlu exhibition duel, ch 120).
-- **Armor.** Light silk (Duelist, proposed).
+- **Armor.** Thin silk (Duelist, proposed).
 - **Weapons.** A sword (proposed; no label).
 - **Tenet.** Kaelthos host (proposed: a water-gift; power source).
 - **Skills.** Give Ground (a duel tactic; limit: he must have room).
@@ -564,7 +564,7 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 
 ### Admiral Kirana (Jayavara; host of Thalos)
 - **Class and job.** Storm Caller (proposed; Jayavara's admiral).
-- **Armor.** Light dark-blue robe (Storm Caller, proposed).
+- **Armor.** Thin dark-blue robe (Storm Caller, proposed).
 - **Weapons.** A staff (proposed).
 - **Tenet.** Thalos host (proposed: the sea gift).
 - **Skills.** Storm Front (forecast and call a storm; limit: over water).
@@ -582,7 +582,7 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 
 ### Ilsabet Rorke (Ashen cell; spared and gone)
 - **Class and job.** None. Ashen Crowns cell member with a grafted grey arm.
-- **Armor.** Light cloth (proposed).
+- **Armor.** Thin cloth (proposed).
 - **Weapons.** None on record.
 - **Tenet.** Graft (Hush flesh; not a Tenet).
 - **Skills.** None on record.

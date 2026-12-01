@@ -35,7 +35,7 @@ On CHAPTER NUMBERS, `outline/arc-N.md` wins over the bible (bible/arcs-*.md, inp
 | 11 | 451-500 | 50 | The Skyspine | dead continent, Wellspring, first green grass |
 | 12 | 501-550 | 50 | The Ten Thrones | gods in hosts; crusade ends |
 | 13 | 551-600 | 50 | The Pale | seven fronts; pole reached; proposal (after 637) |
-| 14 | 601-650 | 50 | Titanfall | retainer-led fronts; engagement (637) |
+| 14 | 601-650 | 50 | Titanfall | Pillar-led fronts; engagement (637) |
 | 15 | 651-700 | 50 | The Ledger of Souls | who owns a person; Ledger burned (700) |
 | 16 | 701-750 | 50 | The Void Road | the Emperor's court; road to the Throne |
 | 17 | 751-800 | 50 | Eden | finale; Wound closed; the Door given up |

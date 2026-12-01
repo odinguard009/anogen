@@ -555,6 +555,9 @@ def language_export_tests():
         check("lang rules (id): informal word in narration is only a WARNING", "WARNING" in o and "ERROR" in o and any(l.startswith("WARNING") and "'gak'" in l for l in o.splitlines()), o)
         c, o = go("tools/lang_check.py", "clean_id.md", "--lang", "id", "--novel", "idn")
         check("lang rules (id): the clean fixture has 0 errors and 0 warnings (dialogue slang is allowed)", c == 0 and "0 error(s), 0 warning(s)" in o, o)
+        (repo / "lookalike_id.md").write_text("# Bab 1: Tes\n\nDia keluar memakai kemeja. Keluarga kembali kemudian kepada daripada kemari. Kedalaman dirinya dijalankan dirumahkan. Ia berkata bahwa bahwa itu keliru.\n", encoding="utf-8")
+        c, o = go("tools/lang_check.py", "lookalike_id.md", "--lang", "id", "--novel", "idn")
+        check("lang rules (id): correctly written look-alikes (keluar, kemeja, keluarga, kedalaman...) are not flagged", c == 0 and "0 error(s)" in o, o)
         en_bad = "# Chapter 1: Test\n\nShe said i could of gone to the the gate ,but she stayed.Then the colour of the armor changed.\n"
         (repo / "bad_en.md").write_text(en_bad, encoding="utf-8")
         c, o = go("tools/lang_check.py", "bad_en.md", "--lang", "en", "--novel", "idn")

@@ -3,7 +3,7 @@
 
 Usage: lang_check.py N-M | N | path.md ...   [--lang CODE] [--novel SLUG]     Exit 1 when there is an ERROR.
 The language is the novel's `story_language` (Machine settings of its story/brief.md). Rules exist for:
-  id  Indonesian: common rules of the Ejaan Yang Disempurnakan (EYD, now PUEBI): di/ke/dari written apart from place words,
+  id  Indonesian: common rules of the Ejaan Yang Disempurnakan (EYD): di/ke/dari written apart from place words,
       -nya/-kah/-lah written together, reduplication with a hyphen, spelling of well-known words, capital letter after a full stop,
       punctuation spacing, comma before a speech tag inside the quote. Informal words in narration are a WARNING.
   en  English: lone lowercase i, doubled words, "could of", punctuation spacing, curated typos. a/an and US/UK mixing are WARNINGs.
@@ -49,13 +49,14 @@ def ctx(line, m, width=28):
 # ---------------------------------------------------------------------------------------------------------------- Indonesian
 ID_PLACE = ("sini|sana|situ|mana|atas|bawah|dalam|luar|depan|belakang|samping|sebelah|antara|sekitar|kanan|kiri|tengah|seberang|hadapan")
 ID_JOINED_PLACE = re.compile(r"\b(?:di|ke|dari)(?:sini|sana|situ|mana)\b|\b(?:di|ke|dari)(?:atas|bawah|dalam|luar|depan|belakang|samping|sebelah|antara|sekitar|kanan|kiri|tengah|seberang)\b", re.I)
-# "keluar" and "kedalam" family: keluar is a real word (go out), so only ke+atas/bawah/dalam/depan/belakang are listed above; no "keluar".
+# Real Indonesian words that look like ke/di + place word. They are never flagged.
+ID_REAL_WORDS = {"keluar", "kemeja"}
 ID_NOUN_GLUED = re.compile(r"\b(?:di|ke)(?:rumah|kota|desa|sekolah|pasar|taman|hutan|jalan|kamar|dapur|halaman|istana|kastil|gerbang|pintu|meja|lantai|tanah|laut|sungai|gunung|tangga|jendela|ruangan|lapangan)\b", re.I)
 ID_SPLIT_ENCLITIC = re.compile(r"(?<=[a-z]) (nya|kah|lah)\b")
 ID_SPLIT_PUN = re.compile(r"\b(walau|meski|bagaimana|kendati|sungguh|biar|kalau) pun\b", re.I)
 ID_DIGIT_REDUP = re.compile(r"\b[a-z]{2,}2\b", re.I)
 ID_DOUBLED = re.compile(r"\b([a-z]{3,}) \1\b", re.I)
-ID_DOUBLED_OK = {"yang", "bahwa", "ada"}  # none are safe to repeat; kept empty on purpose except per-novel exceptions
+ID_DOUBLED_OK = {"yang", "bahwa", "ada"}  # words allowed to be written twice in a row without a hyphen (rare, but not a spelling error)
 ID_DOUBLE_DOT = re.compile(r"(?<![.\d])\.\.(?!\.)")
 ID_SPEECH_TAG = re.compile(r"[.]([\"”])\s+(kata|ujar|tanya|sahut|jawab|seru|bisik|gumam|ucap|bentak|teriak|desis|sambung|lanjut|balas|timpal|tegas|sela|perintah|ungkap|tukas|sergah|geram|keluh)(nya)?\b")
 ID_MISSPELL = {
@@ -65,7 +66,7 @@ ID_MISSPELL = {
     "kreatifitas": "kreativitas", "produktifitas": "produktivitas", "efektifitas": "efektivitas", "telpon": "telepon",
     "ekstrim": "ekstrem", "standart": "standar", "sistim": "sistem", "tehnik": "teknik", "sholat": "salat", "fikir": "pikir",
     "kwalitas": "kualitas", "kwantitas": "kuantitas", "frekwensi": "frekuensi", "konsekwen": "konsekuen", "hapal": "hafal",
-    "kuatir": "khawatir", "dikarenakan": "karena", "merubah": "mengubah", "menterjemahkan": "menerjemahkan",
+    "kuatir": "khawatir", "merubah": "mengubah", "menterjemahkan": "menerjemahkan",
 }
 ID_ABBREV_BEFORE_LOWER = {"dll", "dsb", "dst", "dkk", "yg", "dg", "tsb", "no", "hlm", "dr", "tn", "ny", "sdr", "pt", "cv", "vs", "jl", "sm", "mis", "mr", "ir", "kh", "prof", "bpk", "ibu", "st"}
 ID_INFORMAL = re.compile(r"\b(gak|nggak|ngga|enggak|aja|udah|banget|bgt|emang|gimana|kayak|makasih|trus|gue|lu|loe|sih|dong|kok|tdk|yg|dgn|utk|krn|jg|sdh|blm|dlm|sy|knp)\b", re.I)
@@ -84,10 +85,14 @@ def check_id(text, lo_ex, ph_ex):
     for ln, line in body_lines(text):
         for m in ID_JOINED_PLACE.finditer(line):
             w = m.group(0).lower()
+            if w in ID_REAL_WORDS:
+                continue
             pre = re.match(r"(di|ke|dari)(.*)", w)
             add("ERROR", ln, f"tulis terpisah: '{pre.group(1)} {pre.group(2)}' (kata depan di/ke/dari dipisah dari kata tempat)", line, m)
         for m in ID_NOUN_GLUED.finditer(line):
             w = m.group(0).lower()
+            if w in ID_REAL_WORDS:
+                continue
             add("ERROR", ln, f"tulis terpisah: '{w[:2]} {w[2:]}' (di/ke sebagai kata depan dipisah)", line, m)
         for m in ID_SPLIT_ENCLITIC.finditer(line):
             add("ERROR", ln, f"'{m.group(1)}' ditulis serangkai dengan kata sebelumnya", line, m)
@@ -118,6 +123,8 @@ def check_id(text, lo_ex, ph_ex):
         nar = narration(line)
         for m in ID_INFORMAL.finditer(nar):
             add("WARNING", ln, f"kata tidak baku di narasi: '{m.group(0)}'", nar, m)
+        for m in re.finditer(r"\bdikarenakan\b", low):
+            add("WARNING", ln, "'karena' lebih lazim daripada 'dikarenakan'", line, m)
         for m in ID_DI_VERB.finditer(line):
             add("WARNING", ln, f"'di' awalan pasif ditulis serangkai: 'di{m.group(1).lower()}'", line, m)
     return out

@@ -33,5 +33,5 @@ Full ladder with plants and misdirection: twists-1.md, twists-2.md. Near-term se
 
 ## Where gear and spirits come from: three layers (summoning-logic.md)
 - Public: Raiments and relics come from "the Vault"; spirits come from the deep mana veins.
-- Eden believes: the Door and the Gate are a rare twin-Tenet of Argentine blood (powers.md); relics answer him because he learned their names in the dream Vault; spirit beasts are beasts of the deep veins.
+- Eden believes: the Door and the Gate are a rare twin-Tenet of Argentine blood (power-system.md section 15); relics answer him because he learned their names in the dream Vault; spirit beasts are beasts of the deep veins.
 - True: the Void is the Emperor's boundary (ch 340, 425); the Gate is Sepiroth's (ch 425); the Stillwater is inside the living planet, Aiwa's body (ch 770). Never show the true layer in arc 2.

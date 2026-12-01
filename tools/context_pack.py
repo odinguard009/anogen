@@ -15,7 +15,7 @@ Usage: context_pack.py [--chapter N] [--extra world,armor] [--peek] [--part full
   Battles and aura) are replaced by a one-line stub ONLY when none of the outline lines for chapters N..N+4 mentions fighting,
   armor or powers; no outline lines found = full style. --style full always loads everything.
 --extra name?: an extra whose name ends in '?' is loaded only when the same outline test says fighting, armor or powers are in play
-  (so the powers extra is not injected unconditionally); `--style full` loads it anyway.
+  (so the power-system extra is not injected unconditionally); `--style full` loads it anyway.
 --static-seen FP: pass the fingerprint printed by an earlier static pack of THIS conversation; if the new static pack is
   identical, only a one-line notice is printed (it saves a full reload when several batches run in one session).
 --budget N: character budget for the pack (default: setting context_pack_max_chars). Over budget, whole low-priority sections

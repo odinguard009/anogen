@@ -10,7 +10,7 @@ Hint, doubt, evidence, confirm, in order, with gaps; never early. Unbind never a
 - CONFIRM: ch 770 Aiwa speaks to Eden inside the Wound.
 
 ## Dream guardian rungs (Dragon / Sepiroth; owner order 2026-11-30)
-The true identity stays Sepiroth, Dragon of Heaven's Vault (gods.md, powers.md, twists-2 #22). What is shown on the page is staged:
+The true identity stays Sepiroth, Dragon of Heaven's Vault (gods.md, power-system.md section 15, twists-2 #22). What is shown on the page is staged:
 - VOICE ONLY (ch 2 to 199): the dream guardian is called 'the Landlord' (Eden's joke, from the rent). It is a deep, bored voice, a warm weight in the dark, a shape too large for the room, the Bell's faint fourth tone (ch 3). Forbidden on the page before ch 200: the words dragon/dragons, Sepiroth, Sovereign; body words for the creature (tail, foreleg, scale, claw, wing, snout, great head).
 - RUMOUR (ch 200): a character other than Eden says 'dragon' as a rumour or guess. Eden does not confirm.
 - NAME (ch 380): the name Sepiroth is heard on the page, still unexplained.

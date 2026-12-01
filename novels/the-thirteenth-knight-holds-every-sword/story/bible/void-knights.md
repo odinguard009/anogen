@@ -2,7 +2,7 @@
 
 ## What they are
 - The **Thirteen Knights** are the black knights of the Emperor of Void, Melchsee. They stood with him in the last war across the worlds, before the Void sealed.
-- They are **NOT living people**. Each is a SOUL. A soul was either trapped in Melchsee's power when the Void closed, or it CHOSE to stay inside the Void and its Door (the Melsche Door, powers.md) rather than pass on. Nothing that lives can be made a Void Knight; only a soul can stay.
+- They are **NOT living people**. Each is a SOUL. A soul was either trapped in Melchsee's power when the Void closed, or it CHOSE to stay inside the Void and its Door (the Melsche Door, power-system.md section 15) rather than pass on. Nothing that lives can be made a Void Knight; only a soul can stay.
 - **Melchsee, the Emperor of Void, is one of them.** He wears the same black armor as the Thirteen. He is their lord and the last of their circle, and he is also the soul that gave itself to unborn Eden (PR 93).
 
 ## The armor
@@ -31,4 +31,4 @@ The public knows the Black Thirteen only as a half-believed legend: thirteen bla
 2. Never describe a Void Knight's armor as coming off or being taken off.
 3. A Void Knight is never called "alive", "a man" or "a boy" in narration. Use "knight", "soul" or the name.
 4. Living people (Eden's circle, Valerius, the king) never wear this black armor. Eden's own armor is black with gold lines (gear.md); the Void Knights' armor has no gold.
-5. The Emperor's law applies to them: they never kill humans (powers.md).
+5. The Emperor's law applies to them: they never kill humans (power-system.md section 15).

@@ -1,8 +1,7 @@
-SUPERSEDED where it conflicts by story/bible/power-system.md (owner order 2026-11-25; includes the removal of ranking levels: Bells = tank size only, Tenet tiers = stages of use, not ranks)
 # Battle craft: toolkit for the Lead Writer (reference)
 
 ## Principles
-- Eden's base style, named forms and team combos: powers.md (combat style). Stage I fights are calm and one-sided; variety grows as retainers and relics unlock.
+- Eden's base style, named forms and team combos: power-system.md section 20. Stage I fights are calm and one-sided; variety grows as retainers and relics unlock.
 - Eden is overpowered; fights stay exciting because of HOW he wins. Every fight introduces at least one new application (list below; never repeat a trick as the centrepiece).
 - Banned default: "summon a bigger weapon". Escalating raw power is the last answer, never the first.
 - Use power by theme and constraint: doors need edges; relics have wills and odd properties; loans need middle names; Raiments toll.
@@ -112,14 +111,6 @@ SUPERSEDED where it conflicts by story/bible/power-system.md (owner order 2026-1
 
 ---
 
-## REVISION NOTE (2026-11-27)
-- Era: 1980s level plus mana engineering; invasion 500-600 years; scale 3x Earth; population 80% of Earth.
-- Battle system: FFXIV-inspired jobs + mana + per-job aura/gauge. See tech.md for armor/weapons per job. Job list uses proper unique names (Silent Assassin, Dragon Knight, etc.).
-- Spirit beasts: mechanical magical animals, called only when needed, never always present (spirits.md).
-- Mother truth delayed to ~ch 425; romance confessions at 450 (Lysette) and 500 (Eden, first kiss); engagement at 637.
-- The Void Knights (the Thirteen, Melchsee, the Tutor, the Ten Pillars and every Sleeping Legion soldier) wear black armor always, including in sleep and dreams. They are souls, not living people (void-knights.md). Armor labels are always written.
-- Power reconfigured: Year 5 = active knight level. See characters.md for job assignments.
-- Scale/population consistency required in all measurements.
 
 ## Battle rules: spirit contracts and Forms
 

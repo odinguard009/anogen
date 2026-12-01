@@ -116,7 +116,7 @@ STATUS: DISETUJUI SEMUA oleh Odin (2026-11-24). Jangan dibuka lagi tanpa perinta
     - Covenant sepuluh dewa sekarang bernama Tenfold Covenant, supaya tidak bentrok dengan nama naga.
     - Hubungan Melsche dan Melchsee: "Melsche" adalah ejaan manusia yang keliru atas "Melchsee" (tercatat saat ritual Iron King), jadi Melsche Door = Pintu Melchsee. Tutor kesal setiap mendengar ejaan itu (beat komedi). Nama asli terungkap di ch 340.
     - Rekomendasi: setuju.
-23. **Gaya bertarung "Lintel and Lamp"** (bible/powers.md (combat style)):
+23. **Gaya bertarung "Lintel and Lamp"** (bible/power-system.md section 20):
     - Tenang, minimalis, tanpa terburu-buru. Tombak-perisai di kiri, Inead di kanan dengan ujung mengarah ke bawah.
     - Ritmenya "Close, Open, Light": perisai untuk membaca lawan, tombak untuk membuka pertahanan, pedang untuk mengakhiri.
     - Pembuka khasnya: menurunkan kedua senjata dan menunggu.

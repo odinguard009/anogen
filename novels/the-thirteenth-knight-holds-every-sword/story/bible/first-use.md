@@ -6,7 +6,7 @@ Format: `name | owner | first on page ch N | described: yes/partly/no | limit sh
 
 ## On the page (new draft)
 
-(none yet: restart 2026-11-29; the old list is in archive/superseded-2026-11-29-restart2/bible/first-use-before-restart.md)
+(none yet)
 
 ## Planned first uses (outline chapters)
 
@@ -38,7 +38,7 @@ Format: `name | owner | first on page ch N | described: yes/partly/no | limit sh
 
 ## Written first uses (new draft, 2026-11-29)
 
-(none yet: restart 2026-11-29; the old list is in archive/superseded-2026-11-29-restart2/bible/first-use-before-restart.md)
+(none yet)
 
 ## Planned first uses added 2026-11-29 (owner order)
 
@@ -82,11 +82,11 @@ Note: Witness first use moved from planned ch 13 to ch 11 because the outline's 
 
 ## Arc 1 winter rotation, on the page (ch 31-34)
 
-(none yet: restart 2026-11-29; the old list is in archive/superseded-2026-11-29-restart2/bible/first-use-before-restart.md)
+(none yet)
 
 ## Arc 1 end, on the page (ch 46-50)
 
-(none yet: restart 2026-11-29; the old list is in archive/superseded-2026-11-29-restart2/bible/first-use-before-restart.md)
+(none yet)
 
 
 ## Written first uses (arc 1 production, 2026-11-29)

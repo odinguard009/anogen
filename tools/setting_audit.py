@@ -30,7 +30,7 @@ SKIP_NAMES = {"world-lock.json", "world-lock.md", "rename-map.json", "run-log.md
               "usage.jsonl", "scores.csv", "setting-audit.json", "engine.json", "lock.json", "proposals-audit.md",
               "summaries.md", "canon-facts.json", "setting_audit.py", "world_check.py", "canon_check.py",
               "test_tools.py", "canon_dates.py", "canon_repair.py", "rename.py", "knowledge.md", "INDEX.md",
-              "additions-2026-11-29.md", "locked-settings.md", "schedule.json", "ctx-cache.json"}
+              "locked-settings.md", "schedule.json", "ctx-cache.json"}
 TEXT_EXT = {".md", ".json", ".txt", ".py", ".yml", ".yaml", ".csv"}
 # A line that names a retired term is fine when it also says it is retired or explains the mapping.
 MENTION_OK = re.compile(r"retired|never (write|use|on the page)|forbidden|banned|not allowed|analog|replaces?\b|replaced|old name|"

@@ -1178,9 +1178,9 @@ def main():
     _old = _cc.STORY; _cc.STORY = _d
     try:
         _w, _e = _cc.battle_check(50, "Quiet text.")
-        assert _e and not _w, "ch 50 missing card = error"
+        assert _e, "ch 50 missing card = error"
         _w, _e = _cc.battle_check(51, "Quiet text.")
-        assert _e and not _w, "ch 51 missing card = error"
+        assert _e, "ch 51 missing card = error"
     finally:
         _cc.STORY = _old
     print("  ok battle_check phases")

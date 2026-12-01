@@ -6,7 +6,7 @@ Reference: Garo's Makai armor. Makai armor is kept in another realm, called by a
 - The Hush reads the mana veins of the world. It can find anything that lives or moves in them.
 - So the planet's defenders are kept OUT of the veins: in places the Hush cannot read.
 - The Void behind Melsche Door is the Emperor's boundary of ending. The registry cannot read beings it did not birth (power-system.md, registry line).
-- The Vault was emptied by the Dragon on the Night the Relics Vanished (BR 550, the Breach), so holy weapons would not be taken by the Hush (powers.md, Sepiroth Gate).
+- The Vault was emptied by the Dragon on the Night the Relics Vanished (BR 550, the Breach), so holy weapons would not be taken by the Hush (power-system.md section 15, Sepiroth Gate).
 - Stillwater is the place where spirit beasts rest between calls. The Hush cannot read a sleeping beast.
 
 ## The three realms, plus two smaller categories
@@ -31,7 +31,7 @@ A bonded knight may also send a small item through Stillwater without calling th
 
 ## Three layers of truth (keep them apart)
 - **Public:** Raiments and relics are in "the Vault" since the Night the Relics Vanished; a few still answer a named borrower. Spirit beasts are "beasts of the deep mana veins". Eden's shields and lances are his own Tenet's trick.
-- **What Eden believes:** the Door and the Gate are a rare twin-Tenet of his Argentine blood (powers.md). His relics answer him because he learned their names in the dream Vault. Spirit beasts are the same as the public layer. He does not yet know where Aster came from.
+- **What Eden believes:** the Door and the Gate are a rare twin-Tenet of his Argentine blood (power-system.md section 15). His relics answer him because he learned their names in the dream Vault. Spirit beasts are the same as the public layer. He does not yet know where Aster came from.
 - **True:** the Void is the Emperor's boundary, and its soldiers are souls who stayed (void-knights.md) (reveal 340, 425). The Gate is Sepiroth's (reveal 425). Stillwater lies inside the living planet, Aiwa's body, where the mother of all living things rests her fragments (mother.md, reveal 770).
 - Nothing in arc 2 may show the true layer.
 
@@ -57,5 +57,5 @@ A bonded knight may also send a small item through Stillwater without calling th
 - **Valerius:** [Kest] rises out of the line he draws at first use (ch 16), and goes back into it after.
 
 ## The true layer of the feather (reveal ch 175)
-The silver feather stamped inside Eden's gauntlet cuff is the mark of his mother's Keeping. At age 10 Liora's Keeping sealed his Door (powers.md). The feather is the seal's mark, and it sits inside the gauntlet because the Umra plate is Door gear. Eden does not know this until ch 175; in arc 1 and 2 the reader sees only the mark.
+The silver feather stamped inside Eden's gauntlet cuff is the mark of his mother's Keeping. At age 10 Liora's Keeping sealed his Door (power-system.md section 15). The feather is the seal's mark, and it sits inside the gauntlet because the Umra plate is Door gear. Eden does not know this until ch 175; in arc 1 and 2 the reader sees only the mark.
 

@@ -2,7 +2,7 @@ STATUS 2026-12-01: this file is the HISTORY of eleven owner additions. Where it 
 
 # Owner additions, 29 Nov 2026 (canon for the Arc 1 rewrite)
 
-Owner order: update every outline, world bible and story component with the eleven points below BEFORE any chapter is produced. Chapter production is still blocked (HOLD active in `ops/engine.json`). This file is the single index. On these eleven points this file wins over older bible text. The older files are updated to agree with it; if they disagree, come back here.
+Owner order: update every outline, world bible and story component with the eleven points below BEFORE any chapter is produced. This file is the single index. On these eleven points this file wins over older bible text. The older files are updated to agree with it; if they disagree, come back here.
 
 Reference used for point 1: https://tokyoghoul.fandom.com/wiki/IXA#Defensive — Arima's IXA is a lance on a gun-sword handle. It opens out into a broad defensive form, not a round shield. Arima Squad swords go from a broad sword to a shield.
 
@@ -47,14 +47,6 @@ Arc 1 slots (add one line to each chapter beat, no more):
 - ch 27: the first reading on the board, **[Knight]**, **[Black Lancer]** (already canon).
 - ch 31: mana Bell, aura and the gun on the Wall (already canon); the sergeant explains the gauge in one line while loading.
 
-## 3. The world keeps the 1980s level plus mana engineering everywhere (SUPERSEDED in detail by story/world-lock.md, 2026-12-01: the world is not Earth)
-
-Canon: PR 112 feels like the 1980s level plus mana engineering. Motor-cars, telephones, trams, mana-lamps, steam presses, concrete sewers, steel-frame buildings, elevators, radio and printed newspapers. The planet is three times Earth's size; distances, areas, travel times and crowd sizes are three times Earth scale; population is 80% of Earth's after the invasion. Invasion: 500-600 years, 30% of the south is Pale.
-
-Drift found and fixed: `story/style/profile.md` said "late 1890s" in section 8. It now says 1980s. The historical log `ops/decisions.md` keeps its old line as history; the newer order wins. The old proposal `proposals-revision-names-tech.md` is marked superseded on era.
-
-Every component (outline, bible, style, ops, prompts) must use 1980s, never 1800s/1890s. "Meridian Age" stays only as an old name for the era of mana engines, not as a claim about technology level.
-
 ## 4. Every armor and weapon has one visible trait tied to its user
 
 See `story/bible/gear.md` for the full cards. Rule: when a named weapon or armor first appears, give one visible detail that belongs to that user alone (a notch, a stitch, a mark, a sound). After that, use the plain phrase. Do not describe gear by mood words. Do not make a gear card into a fight by itself; the trait must matter in the scene or be seen by another character.
@@ -71,13 +63,13 @@ Arc 1 touch: ch 11 (Felix's mechanical panther [Murk] shows the exit in the maze
 
 ## 6. Grand world, shown without a tour
 
-Rule: show scale with ONE object and ONE reaction in a scene. Never a list of wonders. One grand image per chapter at most, and it must be tied to what the character needs.
+Rule: show scale with ONE object and ONE reaction in a scene. Never a list of wonders. One scale cue per chapter is the floor (world-lock.md section 6); a second grand image is allowed when it is tied to what the character needs.
 
 Arc 1 awe beats:
 - ch 1: the roof garden high above the school; a tram bell below; one line of light from a lamp.
 - ch 20: the war map with thirteen Crown Wells; one minister touches the bent front and stops.
 - ch 28: the veinline train crosses a whole continent in a day; Felix asks one plain question.
-- ch 31: the Southern Wall first seen; a supply cart takes a minute to pass one gate; a veteran says one short line.
+- ch 31: the Southern Wall first seen; a supply truck takes a minute to pass one gate; a veteran says one short line.
 - ch 34: a titan silhouette on the horizon (already canon).
 - ch 50: the nest under the camp, seen by its heat and sound, not explained.
 
@@ -98,13 +90,13 @@ Use in arc 1: ch 3 (Inead), ch 13 (Lysette's Witness shows a grey face), ch 36 (
 The shared system keeps the name **[Unbind]** (owner choice 2026-11-25). The plain word for the state is **Form**. Each main character has one named Form (Evrin, Auda, Esk, ...). This is the "domain / bankai" slot in the story, with our own name. It is never a rank.
 
 Growth ladder for every main character:
-- **Seed**: a small object or body reaction before the power is understood (a bell rings once, a candle flickers backward, grass revives). No name spoken.
+- **Seed**: a small object or body reaction before the power is understood (a bell rings once, a lamp flickers backward, grass revives). No name spoken.
 - **Warrant**: the Tenet's one limit slips for one heartbeat. No middle name spoken, no bells, one small thing paid. The character does not yet know what happened.
 - **Full Form**: the middle name is said aloud as a vow, bells ring, the limit breaks for one to five minutes, then the Tenet is hollow. Canon first-use chapters stay as they are.
 
 All main characters get Seed or Warrant beats in arc 1 and a Full Form later. New Forms added: Ysolde **Sorya**, Hildegard **Nell**, Ishani **Vesha**, King Theodric **Orun**. Full first-use chapters for these are set after ch 450 so they do not crowd arc 1. Table and costs: `power-system.md` section 14.
 
-Arc 1 beats: ch 28 (Duke's bell), ch 35 (Seraphine's candle), ch 39 (Okoru's story and the wall bells), ch 46 (Clara's grass, Valerius's frosted wall), ch 49 (Harrow's false call, no bells), ch 50 (Lysette's hanging dust). Eden's Seed is the war dream; his Warrant is never shown before ch 590.
+Arc 1 beats: ch 28 (Duke's bell), ch 35 (Seraphine's lamp), ch 39 (Okoru's story and the wall bells), ch 46 (Clara's grass, Valerius's frosted wall), ch 49 (Harrow's false call, no bells), ch 50 (Lysette's hanging dust). Eden's Seed is the war dream; his Warrant is never shown before ch 590.
 
 ## 9. Capital letters, small letters and good writing
 
@@ -127,9 +119,7 @@ Each key enemy gets one plain "what you see" sentence at first use, an obstacle 
 
 ---
 
-## Enforcement after this update
+## Enforcement
 
 - `story/style/style-pack.md` and `story/style/capitalization.md` are read before any chapter.
-- `story/bible/additions-2026-11-29.md`, `gear.md`, `enemies.md`, `spirits.md` are added to the writer and rewrite prompts.
-- `story/bible/writer-digest.md` carries the short form; `consistency-arc1.md`, `first-use.md`, `glossary.md`, `power-system.md section 19` and `canon_names.txt` are updated so the on-page words agree.
-- `ops/engine.json` HOLD stays active. These are component edits only. No chapter is written, edited or rebuilt until the owner gives a chapter order.
+- `gear.md`, `enemies.md`, `spirits.md` are in the writer prompt; `writer-digest.md` carries the short form; `consistency-arc1.md`, `first-use.md`, `glossary.md`, `power-system.md` (section 19) and `canon_names.txt` keep the on-page words in step.

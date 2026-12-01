@@ -140,6 +140,8 @@ def weekend_exempt(n, seg):
         return True  # Lantern Ball (Saturday 12 Dec, PR 112; ch 24-26 only)
     if re.search(r"\b12 Jun\b", seg) and 86 <= n <= 89:
         return True  # Founders' Day parade (Saturday 12 Jun, ch 86-89)
+    if n >= 201:
+        return True  # after graduation (ch 200) the cast are posted soldiers, not in school weeks (calendar.md weekday rule)
     return n in WINTER_ROTATION
 
 

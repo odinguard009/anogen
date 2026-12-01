@@ -1,6 +1,5 @@
 # Audit proposals (managing editor, max 3 per audit; owner decides)
 (story/proposals.md is the approved bible decision record; do not append to it.)
-Old audits: ops/archive/proposals-audit-before-2026-11-29.md (history only).
 
 ## Audit through chapter 20 (2026-11-30)
 1. **Plain-reading gate is not met in arc 1.** Every reviewed scene scores 6-7 out of 10 for plain_reading; the threshold is 8. Cause: long sentences (many over 25 words), long dialogue tags and "the way a man..." similes. Proposal: owner decides whether arc 1 gets a plain-reading rewrite pass, or the threshold is changed. No text was changed for this.

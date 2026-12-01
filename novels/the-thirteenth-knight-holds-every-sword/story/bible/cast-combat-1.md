@@ -1,4 +1,4 @@
-# Cast combat styles, part 1: the main circle (reference). Retainers and Eden: powers.md (combat style).
+# Cast combat styles, part 1: the main circle (reference). Retainers and Eden: power-system.md section 20.
 Each entry: theme | stance and rhythm | tactics | signature moves | weakness | growth (chapters) | with/against Eden | spotlight fights (Eden not the star).
 
 ## Lysette Hollen: "the Ledger of Wrongs" (Witness)

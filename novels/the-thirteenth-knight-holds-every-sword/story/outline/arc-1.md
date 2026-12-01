@@ -156,8 +156,3 @@ Ch 50 | date: Fri 29 Jan to Mon 1 Feb | goal: the morning after: count the livin
 
 ---
 
-## REVISION NOTE (2026-11-27)
-- Graduation ball closes Arc 4 (~ch 200), megah; Eden invites Lysette after revealing Argentine identity.
-- Mother truth delayed to ~ch 425; romance confessions at 450 (Lysette) and 500 (Eden, first kiss); engagement at 637.
-- Black armor labels in battles; spirit bonds introduced Arc 1-2.
-- Scale 3x Earth; population 80% Earth; invasion 500-600 years.

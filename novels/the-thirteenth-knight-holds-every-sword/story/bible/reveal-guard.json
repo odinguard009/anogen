@@ -189,11 +189,7 @@
         "\\b[Yy]oung master\\b",
         "\\bhis son, Eden\\b"
       ],
-      "grandfathered": [
-        28,
-        29,
-        30
-      ]
+      "grandfathered": []
     },
     {
       "id": "eden_vigil_spoken",
@@ -204,10 +200,7 @@
         "\\bthe Vigil is not afraid\\b",
         "\\bthe water is afraid of the Vigil\\b"
       ],
-      "grandfathered": [
-        96,
-        98
-      ]
+      "grandfathered": []
     }
   ]
 }

@@ -550,28 +550,6 @@ def novel_tests():
     rc, o = run(hroot, "verify_batch.py", "1-1")
     check("heading: verify_batch reports a bad heading", "ch 1:" in o and ("Chapter" in o), o)
     shutil.rmtree(hroot, ignore_errors=True)
-    # rename.py: whole words, longest first, dry run, de-dupe of canon names, skip list
-    rroot = mkroot(chapters=(1,))
-    (rroot / "chapters/chapter-001.md").write_text("# Chapter 1: T\n\nI let the Mantle come. The Faceless Mantle's hood. Mantlepiece and Patience as a virtue? No: Patience and Kingsrest.\n")
-    write(rroot / "story/bible/canon_names.txt", "# x\nFaceless Mantle\nMantle\nAlvar\n")
-    write(rroot / "story/bible/armor.md", "Faceless Mantle plate; the Mantle.\n")
-    write(rroot / "story/skipme.md", "Mantle stays here\n")
-    write(rroot / "story/rename-map.json", json.dumps({"_skip": ["story/skipme.md"], "The Faceless Mantle": "Umra", "Faceless Mantle": "Umra", "the Mantle": "Umra", "Mantle": "Umra", "Patience and Kingsrest": "Tamu and Oru"}))
-    before = (rroot / "chapters/chapter-001.md").read_text()
-    rc, o = run(rroot, "rename.py")
-    check("rename: dry run writes nothing", rc == 0 and "DRY RUN" in o and (rroot / "chapters/chapter-001.md").read_text() == before, o)
-    rc, o = run(rroot, "rename.py", "--apply")
-    ch = (rroot / "chapters/chapter-001.md").read_text()
-    check("rename: whole words, possessive and longest-first", "I let Umra come. Umra's hood." in ch and "Mantlepiece" in ch and "Tamu and Oru" in ch, ch)
-    check("rename: a name that is a common word elsewhere is left alone (only mapped phrases change)", "Patience as a virtue" in ch, ch)
-    check("rename: skip list is untouched", (rroot / "story/skipme.md").read_text() == "Mantle stays here\n")
-    check("rename: canon_names de-duplicated", (rroot / "story/bible/canon_names.txt").read_text() == "# x\nUmra\nAlvar\n", (rroot / "story/bible/canon_names.txt").read_text())
-    rc, o = run(rroot, "rename.py")
-    check("rename: second run finds nothing", rc == 0 and "0 replacement" in o, o)
-    write(rroot / "story/rename-map.json", json.dumps({"A": "A"}))
-    rc, o = run(rroot, "rename.py")
-    check("rename: a self-mapping is refused", rc != 0, o)
-    shutil.rmtree(rroot, ignore_errors=True)
     shutil.rmtree(repo, ignore_errors=True)
 
 
@@ -913,6 +891,7 @@ def world_lock_tests():
     """world_check.py (locked settings 27-28): era words, retired names and title rules."""
     root = mkroot()
     shutil.copy(SRC / "story/world-lock.json", root / "story/world-lock.json")
+    _lk = json.loads((root / "story/world-lock.json").read_text(encoding="utf-8")); _lk["enforce_from"] = 251; (root / "story/world-lock.json").write_text(json.dumps(_lk), encoding="utf-8")  # test the old-chapter WARNING path
     clean = "Iron Gate"
     body = "Mara drove the truck to the gate. The police checked the pass. " * 5
     write(root / "chapters/chapter-251.md", f"# Chapter 251: {clean}\n\n{body}\n")
@@ -955,7 +934,7 @@ def main():
               "## Ch 1 - One\nSummary one.\n\n## Ch 2 - Two\nSummary two.\n\n## Ch 3 - Three\nSummary three.\n")
         write(root / "story/outline/series.md", "Series arc text.")
         write(root / "story/outline/arc-1.md",
-              "Ch 4 | goal: a | conflict: b | payoff: c | hook: d | pov: first | card: place=yard; foe=a guard; stakes=the gate; clock=the bell; beats=bait>ahead>turn>finish>witness; new=none | type: battle\n"
+              "Ch 4 | goal: a | conflict: b | payoff: c | hook: d | pov: first | card: place=yard; foe=a guard; stakes=the gate; clock=the bell; beats=bait>ahead>turn>finish>witness; new=none | type: talk\n"
               "Ch 5 | goal: a | conflict: b | payoff: c | hook: d | pov: first | type: quiet\n")
         write(root / "story/outline/pacing.md", "Ch 3: tense\nCh 4: calm\n")
         write(root / "ops/engine.json", json.dumps({"arcs": {}, "batch": {

@@ -69,10 +69,10 @@ The old fantasy name (left) is retired. Use the plain name (right). The reader s
 
 ## 7. Chapter titles [owner order 2026-12-01]
 - One to three words. Never start with "The", "A" or "An". Never repeat a title. Pick a word or phrase that names the chapter (an object, a person, a place, a fact). A title must be safe to print (no real person, no real brand).
-- Enforced by `tools/world_check.py` for chapters from 251 (ERROR). Earlier chapters get a WARNING; 164 of the first 250 start with "The" and six titles repeat. They are retitled in the rename pass.
+- Enforced by `tools/world_check.py` for every chapter (ERROR). The new draft starts at chapter 1; the old chapters 1-250 are archived and not used.
 
-## 8. Rename pass (waiting for the owner's order; no chapter is edited before it)
-Chapters 1-250 still use retired names. When Odin orders the pass: run `tools/rename.py` with `story/rename-map.json`, then fix by hand the sentences that the dry run flags ("a Seal" as one officer becomes "a police officer", and so on), retitle chapters, run `python3 tools/check_chapter.py` and `python3 tools/validate.py 1-250`, re-review and rebuild the EPUBs.
+## 8. Restart [owner order 2026-12-01]
+- Old chapters 1-250 are archived (`archive/superseded-2026-12-01/`) and are not canon text. The new draft starts at chapter 1 under this lock, so no rename pass is needed. HOLD stays on until the owner orders writing.
 
 ## 9. Plain word first, label second [owner order 2026-12-01]
 Narration uses the plain word everyone knows. A story label is only a NAME, said once with the plain word beside it, never a replacement. Example found in the chapters: "Four Embers. Two with knives." must read "Four terrorists. Two with knives." (the plural "terrorists" 0 times in 250 chapters, "Embers" 70 times).

@@ -26,10 +26,10 @@ import sys
 from common import REPO, ROOT, STORY, OPS, read
 
 SKIP_DIRS = {"tests", ".git", "__pycache__", "archive", "chapters", "out", "rewrite-drafts", "rewrite-cards", "rewrite-accept", "node_modules", ".github"}
-SKIP_NAMES = {"world-lock.json", "world-lock.md", "rename-map.json", "run-log.md", "decisions.md", "blocked.md",
+SKIP_NAMES = {"world-lock.json", "world-lock.md", "run-log.md", "decisions.md", "blocked.md",
               "usage.jsonl", "scores.csv", "setting-audit.json", "engine.json", "lock.json", "proposals-audit.md",
               "summaries.md", "canon-facts.json", "setting_audit.py", "world_check.py", "canon_check.py",
-              "test_tools.py", "canon_dates.py", "canon_repair.py", "rename.py", "knowledge.md", "INDEX.md",
+              "test_tools.py", "canon_dates.py", "canon_repair.py", "knowledge.md", "INDEX.md",
               "locked-settings.md", "schedule.json", "ctx-cache.json"}
 TEXT_EXT = {".md", ".json", ".txt", ".py", ".yml", ".yaml", ".csv"}
 # A line that names a retired term is fine when it also says it is retired or explains the mapping.

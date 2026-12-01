@@ -15,13 +15,11 @@ Owner rule: Eden's identity as an ARGENTINE and as the THIRTEENTH VIGIL is NOT r
 - In public, the Vigil is a half-believed legend of masked agents. Eden never speaks "as the Vigil" in front of anyone who is not in the KNOWS list, unless he is masked and the scene says so.
 - The two secrets are separate: knowing S1 does not give S2, and the reverse.
 
-## Leak report on chapters 1-250 (found 2026-12-01; the chapters are NOT edited yet; each row waits for the owner or for the rewrite)
-| Ch | Line (what the text does) | Who learns | Verdict |
-|---|---|---|---|
-| 17 | Valerius to Eden: "My father knows who you are. So do I. I have known for a year." | Valerius | NEEDS DECISION: what he knows is not stated. Allowed only if it means "you hide strength", not "you are an Argentine / the Vigil" |
-| 28-30 | At Silverfell the staff call Eden "young master"; Felix says "your father" and "your household"; Felix watches the Duke. Ch 30: a school letter calls Eden the Duke's "son" | Felix; the school office | LEAK of S1 (breaks the Wren cover). Fix at rewrite: Eden is a ward the Duke sponsors, Felix is told only that the Duke pays his place; staff say "Eden" |
-| 96 | Eden answers Lysette: "That the Vigil will attend" | Lysette | NEEDS DECISION: reads as Eden speaking for the Vigil in front of her, before ch 140 |
-| 98 | Eden tells an officer of Halberg: "Tell Halberg that the Vigil is not afraid of the water" | Halberg's officer and the room | LEAK of S2 unless he is masked. Fix: a message passed through Ysolde, or a masked scene |
-| 143 | Valerius thinks of Eden as "the Thirteenth" and Seraphine stands with them | Valerius, Seraphine | NEEDS DECISION: spreads S2 three chapters after Lysette. The plan lists only Lysette |
-| 1-250 other | Sentences where Eden alone thinks about the Vigil | none | allowed (Eden knows) |
-Not yet checked line by line: ch 160-250 for who is told S2, and every scene with the Duke in public. The guard `reveal-guard.json` (entries eden_young_master, eden_vigil_spoken) lists the exact phrases found; the rest needs a read.
+## Rules for the new draft (from the leak report of the archived old chapters 1-250)
+Old chapters are archived; these are the traps they fell into. Each is a rule until the owner decides otherwise.
+- Nobody says or hints aloud that Eden is the Duke's son (S1) before its reveal chapter. Staff and Felix never say "young master", "your father" or "your household" to Eden in a way a listener could use. Silverfell scenes must keep Felix unaware.
+- Valerius (old ch 17 said "My father knows who you are"): OWNER DECISION PENDING. Until decided, he may only know that Eden hides strength, never S1 or S2.
+- Eden never speaks "the Vigil will attend" or similar in front of others (S2) before Lysette's reveal (planned ch 140). A message to Halberg or any officer goes through a named go-between with a mask, never from Eden's mouth.
+- Nobody after Lysette learns S2 unless the outline says so. Who may know after Lysette (old ch 96, 143): OWNER DECISION PENDING.
+- Eden alone may think about the Vigil and the Argentine line (he knows).
+- `reveal-guard.json` (eden_young_master, eden_vigil_spoken) lists exact phrases; run `tools/reveal_guard.py 1-N` after every chapter and read scenes with the Duke in public by hand.

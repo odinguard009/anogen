@@ -78,7 +78,7 @@ def battle_check(num, body):
     if "card:" not in m.group(1):
         found.append("battle: the outline line has no 'card:' (fight card: place=...; foe=...; stakes=...; clock=...; beats=bait>ahead>turn>finish>witness; new=one mechanic)")
     # engine/battle-craft.md (locked setting 25, owner order 2026-12-01): length, phases and cost.
-    # ERROR from chapter 251; WARNING for earlier chapters (they are rewritten on the owner's order).
+    # ERROR for every chapter (new draft restarts at chapter 1, owner order 2026-12-01).
     long_found = []
     action_words = sum(len(words(p)) for p in ap)
     if action_words < 900:
@@ -87,9 +87,7 @@ def battle_check(num, body):
         long_found.append(f"battle craft: only {len(ap)} action paragraphs (min 5 distinct exchanges)")
     if "phases=" not in m.group(1) or "cost=" not in m.group(1):
         long_found.append("battle craft: the outline card has no 'phases=' and 'cost=' (probe>escalate>low>turn>finish>aftermath; cost=...)")
-    if num >= 251:
-        return ([], found + long_found)
-    return (long_found, found)
+    return ([], found + long_found)
 
 
 RIDDLES = ["that is not an answer", "it is the only one i have", "it is the only one", "that is not a reason", "that is not the same", "that is not the test", "that is not a good sum"]

@@ -211,3 +211,10 @@
 - Removed stale text: brief.md "HOLD / eleven additions" section, profile.md contradictory "locked/swappable" header, consistency-arc1.md section 5 (inconsistencies for an arc-1 rewrite that was dropped).
 - Collision fixed: world-lock.md table said Ember = cell leader and Crown = regional chief; the bible (glossary, consistency) says Ember = soldier, Crown = grafted leader. World-lock now matches the bible.
 - Kept: outline/pacing.md (arc 1 only, still named by roles), summaries.md, debts.md, threads.md, twists, gods and character files.
+
+## 2026-12-01 Restart from chapter 1 (owner order)
+- Owner: chapters 1-250 go to the archive and are not used; after the settings update, new chapters start from chapter 1.
+- Done: 250 chapters, EPUBs, reading page, old ledgers moved to `archive/superseded-2026-12-01/`. `reset-draft` run; summaries, state and debts reset; reveal-guard grandfathered lists emptied; HOLD set (cleared only by the owner's explicit writing order).
+- Under setting 30 (standing permission to unlock): `world-lock.json` enforce_from 251 -> 1; `tools/check_chapter.py` battle craft is ERROR for every chapter (was ERROR only from 251); `engine/style-lock.sha256` check_chapter hash recomputed; `tools/rename.py`, its test and `story/rename-map.json` deleted (rename pass is moot); knowledge.md leak report turned into rules for the new draft; world-lock sections 7-8 rewritten.
+- Still open for the owner: Valerius ch 17 knowledge; who may know S2 after Lysette; Felix and Silverfell; reveal points; "Grey ..." place names; meaning of the 10% figurative limit (assumed: 10% of sentences).
+- Not touched: the published reading page URL and GitHub releases of the old arcs.

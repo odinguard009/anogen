@@ -33,5 +33,5 @@ Use these phases in order. Each phase is at least one real paragraph of action.
 - The hero stays flat (the camera never enters his feelings); the weight comes from objects, bodies, sound and the witnesses.
 
 ## 5. Checks
-- `tools/check_chapter.py` `battle_check` (chapters from 251 on; WARNING before): action words below 900, fewer than 5 exchanges, missing `phases=` or `cost=` in the outline card.
+- `tools/check_chapter.py` `battle_check` (every chapter): action words below 900, fewer than 5 exchanges, missing `phases=` or `cost=` in the outline card.
 - The critic's `battle_clarity` score below 8/10 fails the scene; an anticlimax (no turn, no cost, a finish under 120 words) is an automatic FAIL.

@@ -338,7 +338,7 @@ Owner order 2026-12-01: each Pillar is a general-class commander with its own ab
 | IV | Kaedros, the Siegebreaker | Knight, Breaker | [Breaker Black] | hammer (proposed) | 350 | 2,500 breakers |
 | III | Ombrevar, Warden of the Deep Ranks | Commander, General | [Deep Rank] | greatsword (proposed) | 380 | 4,000 deep-rank troops |
 | II | Oriane, the Herald | Commander, Herald | [Herald Black] | banner staff (proposed) | 410 | 1,500 herald companies |
-| I | Nihl, the First | Void Knight (Eden's mirror) | [First Void] | Void blade (proposed) | 390 as rival, joins after the test (515) | 3,000 First Companies |
+| I | Nihl, the First | Void Knight (Eden's mirror) | [Nihra] | Void blade (proposed) | 390 as rival, joins after the test (515) | 3,000 First Companies |
 | XI | Oreth, the Gatewarden | Warden, Gatewarden (proposed) | [Gate Black] | gate-bar (proposed) | unopened (arc 16-17) | 1,200 gate wardens |
 | XII | Idrun, the Bell-keeper | Mender, Bell-keeper (proposed) | [Bell Black] | bell-staff (proposed) | unopened (arc 16-17) | 700 bell guards |
 | XIII | Sabbe, the Last Ending | Commander, Last Ending (proposed) | [Last Ending] | long black blade (proposed) | unopened (Throne of Nothing) | 2,000 last-ending troops |
@@ -354,7 +354,7 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 
 ### Nihl, First Pillar (Void Knight; Eden's mirror)
 - **Class and job.** None registered. True reading: Void Knight (systems.md).
-- **Armor.** **[First Void]** (proposed): black Void armor covering the whole body; never comes off.
+- **Armor.** **[Nihra]** (proposed; named in equipment.md): black Void armor covering the whole body; never comes off.
 - **Weapons.** A Void blade (proposed; the armor never comes off).
 - **Tenet.** The Void's first gift (proposed).
 - **Skills.** Mirror (copies Eden's stance once; limit: one fight).

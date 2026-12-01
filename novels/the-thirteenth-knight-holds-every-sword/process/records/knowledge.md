@@ -24,3 +24,16 @@ Old chapters are archived; these are the traps they fell into. Each is a rule un
 - Nobody after Lysette learns S2 unless the outline says so. Who may know after Lysette (old ch 96, 143): OWNER DECISION PENDING.
 - Eden alone may think about the Vigil and the Argentine line (he knows).
 - `input/rules/reveal-guard.json` (eden_young_master, eden_vigil_spoken) lists exact phrases; run `tools/reveal_guard.py 1-N` after every chapter and read scenes with the Duke in public by hand.
+
+## S3. The Void Host and the Door (who knows, from chapter 290; this replaces any earlier secrecy of the Host)
+- Before 248: only Eden, King Theodric, Ysolde, Duke Aldous and the Tutor know. At 248 ten thousand of the First Legion wake publicly at the Teeth: the Wall Army sees shadow soldiers. At 290 three hosts of ten thousand wake on the Okarune shore and both shores see the Void Host: from 290 the world knows Eden commands the Void Host and holds the Door and the Gate. The tribunal (301-350) is the world's answer to it.
+- Not yet public after 290: that the Emperor gave himself to Eden unborn (public at 340, in court), Eden's mother (the Valkyrie Liora; Eden's own words only at 425), and what the Gate is called (Sepiroth Gate, named aloud at 380).
+
+## S4. Public middle names (Unbind news)
+- Each Unbind makes the person's middle name public by bellwire within the hour (systems.md). Public names, by chapter: Duke 205, Lysette 214, Clara 226, Rowan 230, Felix 238, Ostwald 255, Valerius 262, Okoru 276, Ishani 312, Seraphine 318, Ysolde 322, Eden 330, King 343. From those chapters an enemy may use the name; relics may be lent to them.
+
+## S5. Who knows Clara is a Veil (from chapter 262)
+- 228-261: only the reader suspects; Eden, from 228, knows a Veil walks in Clara's face and tells nobody until the cell. 262: the camp sees it. 263 onward: the squad, Ostwald, Theodora (311) and the Assembly know she is held alive "so she can be saved". Clara herself, in the cell, speaks one word (263: "Beside") and forty names appear on her wall (273).
+
+## S6. Who knows the dune pass (ch 260)
+- Eden alone, then Clara-Veil (she said "trader" before anyone asked), then Halberg's clerk (the draft, 324), then the open court (330, Eden's confession). Valerius learns at 324; the circle at 330. Inead is silent from 260 to 330.

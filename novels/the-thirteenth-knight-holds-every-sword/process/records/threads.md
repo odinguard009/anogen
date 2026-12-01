@@ -29,8 +29,8 @@ Kind: LEDGER | Owns: story threads with chapter opened, due arc and status | Not
 17. Gods and hosts | 125 Han: "something old" | 170, 205, 260, 300, 340, 370, 400 | 430 | ok
 18. Kaurveth is a god | 50 "hunger is a god" | 95, 130, 170, 210, 250, 290, 330, 370, 400 (Hierarch lines) | 440 | ok
 19. Who gave the Iron King the Rite | 170 | 200, 230 Volkhovar script, 260, 300, 330, 360, 410 | 455 | ok
-20. Clara (replaced, host) | 6 (healing) | 47, 120 a dead tree revives, 228, 262 caught, then Rowan visits her Veil every ~35 (300, 335, 370, 405, 440), 470 | 480 | ok
-21. Ishani's secret | 115 | 124, 150, 190 letter, 230, 270, 310, 345, 380, 410, 450 | 505 | ok
+20. Clara (replaced, host) | 6 (healing) | 47, 120 a dead tree revives, 226 Unbind, 228-229, 252-261 small signs inside the squad, 262 caught inside the camp, 263 Rowan at the cell door, 273 forty names on her cell wall (one is Eden's), 304, 360 Rowan's letter, 405 Rowan's night-watch, 440, 470 | 480 | ok
+21. Ishani's secret | 115 | 124, 150, 190 letter, 230 fake nap, 264, 299 door drawn in a fake nap, 312 first true sleep (Unbind), 338, 380, 410, 450 | 505 | ok
 22. Kell's want | 55 | 98, 130, 170, 210, 250, 290, 330, 370, 410, 450, 490, 530 (Kell recurs as dealer) | 560; turn 685 | ok
 23. Lysette's dormant god | 1 (garden) | 54, 120, 205, 260, 300, 350, 400, 425, 470, 520 | 580 | ok
 24. Mana and the Wellmother | 3 (Bell hum) | 50, 90, 130, 180, 220, 250, 290, 350, 420, 460 | 495 | ok
@@ -38,7 +38,7 @@ Kind: LEDGER | Owns: story threads with chapter opened, due arc and status | Not
 26. Vehra and Valerius | 16 (Verdict) | 120, 160, 200, 250, 330, 380, 420, 460, 500, 530 | 545; mastered 600; bound 793 | ok
 27. Nihl's test | 390 | 398, 430, 480 | 515 | ok
 28. Inead's refusal | 260 | 280, 300, 315 | 330 | ok
-29. Felix lost at sea | 382 | 385, 390 (Thessa keeps returning to the shore) | 397 | ok
+29. Felix lost at sea | 382 | 383 Seraphine refuses to grieve, 389 her pencil list, 396 Thessa's ring flashes on an uncharted reef | 397 | ok
 30. Lament's fall and the titans | 598 | 601 | 650 | ok
 31. Belozerov and the Ledger | 106 | 310, 530, 541, 600, 640 | 655-700 | ok
 32. Gorrath asleep on the Void road | 744 | 760 snoring heard through the road, 775 | 790 | ok
@@ -47,7 +47,7 @@ Kind: LEDGER | Owns: story threads with chapter opened, due arc and status | Not
 
 Arc 1: Tutor feed at 29, Rowan's question at 39; Felix's middle name is Perrin. Audit feeds: 35, 60, 66, 70, 75, 85, 100, 104, 110, 120, 130, 150, 160 + recurring dream, Hierarch, Kell, Clara-visit beats. Small beats, not chapters. Rungs: input/outline/reveals.md.
 36. Aiwa the planet-mind (bible/characters.md) | 1 | 27,31,41,47,50,230,495,601 | 770 | ok
-35. Merrow asks "which hall" the Ball lanterns hang in (planted ch 20) | 280 | 285-290 pay off | 295 | open
+35. Merrow asks "which hall" the Ball lanterns hang in (planted ch 20) | 280 | 285-290 pay off | 295 | open (ch 280 is now the Armory; the Planner re-seats this thread in arc 6 before ch 251)
 
 ## Rolled threads moved from process/records/debts.md (2026-11-30; not paid by the arc-3 outline; owner may prune or assign a payoff)
 - [open] The locked door with the silver hairpin (dream) | planted: ch 2 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
@@ -103,3 +103,16 @@ Arc 1: Tutor feed at 29, Rowan's question at 39; Felix's middle name is Perrin. 
 - [open] The feather mark inside Thessa's rim and inside Eden's glove: whose mark, and why both | planted: ch 47 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
 - [open] Why did the Tailor send Harrow, and what is Strent to the Tailor (Strent: 'not every man who counts...') | planted: ch 48 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
 - [open] The grey man in the mess hall who knows about the stitches (Harrow's hint) | planted: ch 48 | due: ch 101-150 (rolled 2026-11-30; owner may prune) (rolled)
+
+## Threads raised in the arc 6-9 chapter lines (2026-12-01; each has a feed and a payoff inside 425 unless a later arc is named)
+37. Kirana's hull secret (asked kept at 252) | 252 | 358 | 376 paid (the hull is a drowned Hierarch's keel) | ok
+38. Eden's unconfirmed kill at the dune pass | 260 | 261 the true second draft vanishes, 311 Theodora says she knows what is on it, 324 Halberg's clerk reads it | 330 confession in open court | ok
+39. The Marshal's sealed order (kill the Void's Son if judged guilty; Iron Faction seal) | 305 | 326 | 330 Valerius tears it | ok; Halberg returns in a later arc
+40. Dawit's father's letter calling him home | 294 | 296 | 296 burned | ok
+41. Mansakar song of the black knight | 254 | 280 | 280 sung | ok
+42. Nihl's voice in Eden's shadow | 350 | 390, 391, 395, 399 | 515 (his test); ally in Nihra from 690 | ok
+43. Ombrevar waited eighty years for the sea to call him | 380 | 385, 388 | 400 | ok
+44. Aster Threshold and the keepsake Ennu | 400 | 721 merge | 721 | ok
+45. Felix's ruined shooting shoulder | 397, 400 | 626 holds a pass with his off hand | 650 | ok
+46. Clara's forty names (cell wall) | 273 | 304, 360 | 480 | ok
+47. Volkhovar mint on the cathedral blades and Frostplate | 313 | 370 | 430 (Volkhovar's moves) and 662 | ok

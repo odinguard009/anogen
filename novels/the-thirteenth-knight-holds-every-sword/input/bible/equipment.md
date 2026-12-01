@@ -85,6 +85,9 @@ Plain first-use sentences to use on the page:
 - **[Thessa]**: round iron-faced shield, worn strap, lighter than it looks, covers chin to knee, small feather mark under the strap. It comes back to the arm that holds it. Three taps on its ring and the borrower answers with a middle name. One borrower at a time. Loaned to Felix in ch 47.
 - **[Selu]**: a brass lantern-staff, one arm long, a plain iron ring at the top where the light sits; it burns gold at dusk and answers the borrower's middle name with a low hum. Relic from the Vault, lent to Rowan at ch 270 (spotlight 271); first full noon light at 499. Same loan law as [Thessa].
 - **[Lume]**: a stringless bow of pale light, one arm long; drawing it makes an arrow of light that finds the target the borrower names aloud. Relic from the Vault, lent to Seraphine at ch 330 (used 331-335). Same loan law as [Thessa].
+- **[Ennu]**: a small silver thimble Liora sewed into Aster's seam, a keepsake (not a weapon): spent at ch 400 to open Aster's Threshold stage; merges with Aster at ch 721.
+- **[Nihra]**: Nihl's black Void armour (replaces the placeholder [First Void] in kits.md); covers the whole body and never comes off; first seen ch 390, worn by Nihl as an ally from ch 690.
+- **[Frostplate]**: Volkhovar's cold-iron plate worn by the Frost Hand; frost spreads along the wearer's skin; first seen ch 370, turned against the Ice Legions at ch 662.
 - **[Name Answer]**: Gorrath's label, thirteen voices from thirteen shadows. No name uses the word "knock"; the movement is a tap.
 
 #### Spirit beasts and their modes (see bible/creatures.md)

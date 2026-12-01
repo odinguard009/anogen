@@ -26,7 +26,7 @@ RECORD_STEP = ("no summary in summaries.md", "not committed")
 
 def extra_gates(n):
     out = []
-    for name, args in (("world", ["tools/world_check.py", f"{n}-{n}"]), ("language rules", ["tools/lang_check.py", f"{n}-{n}"]), ("reveal", ["tools/reveal_guard.py", f"1-{n}"]),
+    for name, args in (("world", ["tools/world_check.py", f"{n}-{n}"]), ("language rules", ["tools/lang_check.py", f"{n}-{n}"]), ("introductions", ["tools/intro_check.py", f"{n}"]), ("reveal", ["tools/reveal_guard.py", f"1-{n}"]),
                        ("validate", ["tools/validate.py", f"{n}-{n}"])):
         r = run(args)
         if r.returncode != 0:

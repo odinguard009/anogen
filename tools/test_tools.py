@@ -989,6 +989,26 @@ def encoding_and_debt_tests():
     check("debts window keeps near debts and counts far ones", len(keep) == 1 and later == 2)
 
 
+def intro_tests():
+    """intro_check.py: one thing one name, first mention explained, names earned on the page (owner order 2026-12-01)."""
+    root = mkroot(chapters=())
+    write(root / "input/bible/glossary.md", "# G\nKind: FACT | Owns: x | Not here: y\n\n## Names\n- Mara\n- Brin\n- Hallow\n\n## Terms\nunused\n")
+    def put(text):
+        write(root / "output/chapters/chapter-001.md", text)
+        return run(root, "intro_check.py", "1")
+    c, o = put("# Chapter 1: A\n\nBrin sat in Spell Grammar class, the long hall of the school. Brin knew Mara by sight, and everyone knew Mara. The Spell Grammar teacher came in.\n\n\"Hello,\" said Mara.\n")
+    check("intro: a clean chapter passes", c == 0, o)
+    c, o = put("# Chapter 1: A\n\nBrin sat in Spell Grammar class, the long hall of the school. He read the spell verbs list.\n\n\"Hello,\" said Brin.\n")
+    check("intro: a named term and a loose phrase for it is an ERROR", c == 1 and "one thing, one name" in o, o)
+    c, o = put("# Chapter 1: A\n\nBrin lay still. He lifted the coat and saw Mara. Mara wiped her face.\n\n\"Hello,\" said Brin.\n")
+    check("intro: a name the page never earned is an ERROR", c == 1 and "'Mara'" in o and "how the point-of-view" in o, o)
+    c, o = put("# Chapter 1: A\n\nBrin lay still on the roof of the hall. He lifted the coat. A girl he knew by sight sat there. Mara wiped her face.\n\n\"Hello,\" said Brin.\n")
+    check("intro: 'knew by sight' earns the name", c == 0, o)
+    c, o = put("# Chapter 1: A\n\nBrin walked across the yard of Hallow. He knew nobody.\n\n\"Hello,\" said Brin.\n")
+    check("intro: a new place with no plain word is an ERROR", c == 1 and "'Hallow'" in o, o)
+    shutil.rmtree(root, ignore_errors=True)
+
+
 def layout_tests():
     """Standard layout (engine/layout.json, tools/layout_check.py): every novel has the same files, each with a contract header."""
     sys.path.insert(0, str(TOOLS))
@@ -1253,6 +1273,7 @@ def main():
     words_floor_test()
     world_lock_tests()
     layout_tests()
+    intro_tests()
     setting_audit_tests()
     debts_parser_test()
     start_tool_test()

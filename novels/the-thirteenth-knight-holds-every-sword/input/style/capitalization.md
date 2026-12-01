@@ -9,7 +9,7 @@ Start a sentence with a capital. Use small letters for everything else unless a 
 
 ## 2. Named things always get bold brackets, every time
 
-Every named weapon, armor, relic, ability, technique, signature move, job, class, Unbind Form and spirit is written **[Name]** in bold square brackets, in narration, in dialogue and in an on-page reading.
+Every named weapon, armor, relic, ability, technique, signature move, job, class, Unbind Awakening and spirit is written **[Name]** in bold square brackets, in narration, in dialogue and in an on-page reading.
 
 **[Inead]**, **[Exa]**, **[Thessa]**, **[Umra]**, **[Shield Catch]**, **[Lintel]**, **[Witness]**, **[Black Lancer]**, **[Knight]**, **[Void Heir]**, **[Unbind: Evrin]**, **[Name Answer]**.
 

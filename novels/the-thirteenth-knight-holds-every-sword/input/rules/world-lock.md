@@ -88,6 +88,6 @@ Narration uses the plain word everyone knows. A story label is only a NAME, said
 | the dream voice | the voice | the Landlord (Eden's joke name; say "the voice Eden calls the Landlord" first) |
 | the dead grey land | the Pale (explain once: the dead grey land) | |
 | secret report form | secret report | Form 13-B |
-| a student team | group | Lance Nine |
+| a student team | group | Squad Nine |
 `tools/world_check.py` (key `plain_first` in world-lock.json) reports a chapter that uses a label more often than its plain word (ERROR from ch 251). Add a row here AND in the json whenever a new label appears; the glossary stays in step.
 The leak table for Eden's identity is in `process/records/knowledge.md` (read it with this file).

@@ -51,7 +51,7 @@ NOTE (2026-11-30): the earlier proposal at ch 600 is retired. The engagement (la
 9. Ysolde forged Liora's identity and holds her letter | plants: 9 (envelope), 63 (Ysolde at the grave), 133 | the envelope is Thirteenth Vigil orders | ch 155
 10. The comic Argentine household always knew Eden's Thirteenth Vigil nights and guarded them | plants: 28 (Bertram's boots muddy at dawn), 75 (Greta's ladle stops a knife), 133 (a maid knows a Veil tell) | they are harmless comic servants | ch 163
 11. The Iron King summoned the Emperor; Theodric, Aldous and Liora fought him; the Emperor killed the king | plants: 29 (Tutor's "test of a king"), 86 (Duke's scar), 130 (sealed chapel of Grauvale) | Iron King died of fever; Void Host was his secret order | ch 170
-12. Liora was a Valkyrie; Eden opened the Gate; she sealed him and died of the Refusal | plants: 1 (feather handkerchief), 2 (hairpin door), 28 ("wings"), 47, 120, 150 | she died of illness and Eden froze | ch 175
+12. Liora was a Valkyrie; Eden opened the Gate; she sealed him and died of the Rejection | plants: 1 (feather handkerchief), 2 (hairpin door), 28 ("wings"), 47, 120, 150 | she died of illness and Eden froze | ch 175
 13. Vice-headmaster Strent, everyone's favourite teacher, is the Tailor | plants: 8 (no lamps, lullaby), 48 (he arrives first at every crisis), 99, 157 | the groundskeeper Hierarch (ch 45) was "the" Veil; later Merrow | ch 185
 14. Lysette was saved as a baby by Liora's feather; it is why Eden is drawn to her and why his nightmares stop near her | plants: 1 (dream quiets), 26 (roof dance, no dream that night), 108, 178 | plain love at first sight | ch 205 (deeper reason: twist 35)
 15. The king's "second envelope" is a kill-order on Eden | plants: 33, 125, 190 | it is Liora's letter | ch 214
@@ -77,7 +77,7 @@ NOTE (2026-11-30): the earlier proposal at ch 600 is retired. The engagement (la
 25. Vehra gave the Iron King the Rite through Volkhovar's oracle line | plants: 170 (Rite in Volkhovar script), 300, 360 | the Iron King's scholars found it | ch 455
 26. Rowan hosts Ashkar; Dawnbreak was the god asleep | plants: 6, 110, 400 | a rare Tenet | ch 470
 27. Clara hosts Myrrhen; that is why the Tailor took her | plants: 6 (wilted flowers revive near her), 47, 228, 262 | she was taken at random | ch 480
-28. Mana is Myrrhen's body; the Refusal protects her children | plants: 3 (the orb hums in a low, soft tone), 180, 350 | mana is a natural force | ch 495
+28. Mana is Myrrhen's body; the Rejection protects her children | plants: 3 (the orb hums in a low, soft tone), 180, 350 | mana is a natural force | ch 495
 29. Ishani, the sleepy Saravant girl from the Assembly, hosts Niveth and has walked Eden's dreams for years | plants: 115, 230, 410 | a harmless odd delegate | ch 505
 30. Nihl's betrayal was a test, as the Emperor once tested the Iron King | plants: 390, 430, 480 | Nihl wants the throne | ch 515
 31. The Luminarch's "Ashkar" oracle was Vehra wearing a god's voice | plants: 310, 455, 500 | the faith is a fraud or Ashkar is cruel | ch 520

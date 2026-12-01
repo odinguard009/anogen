@@ -4,7 +4,7 @@ Kind: FACT | Owns: the complete combat kit of each of the 50 main people (job, c
 ## Rules for kits
 unused
 
-## The circle and the Year 5 Lances
+## The circle and the Year 5 squads
 unused
 
 ## Household, state and the knight order masters

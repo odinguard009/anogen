@@ -26,7 +26,7 @@ Owner design: Eden cannot feel at the start. Lysette loves Rowan first, unreturn
 - Window: 1-466.
 
 4. Eden -> Lysette (the slow thaw; Eden cannot feel at the start)
-Cause (bible/systems.md section 15): Liora's Keeping seal closes his feelings and that night's memory. It erodes when he chooses again, and when warmth returns; Lysette matters most. Frost cools him for hours. The camera never enters his feelings; the thaw shows only in actions and objects.
+Cause (bible/systems.md section 15): Liora's Keeping seal closes his feelings and that night's memory. It erodes when he chooses again, and when warmth returns; Lysette matters most. Chill cools him for hours. The camera never enters his feelings; the thaw shows only in actions and objects.
 - E0 flat (1-25): counts; one plain line; smiles only at his household.
 - E1 first smile (26): smiles at Lysette once.
 - E2 counting slips (27-84): miscounts near her; nobody says so.

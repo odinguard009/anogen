@@ -300,3 +300,14 @@ Owner order, plain words: do all review suggestions A1-A5, B, C, D, E, F, G (thi
 - KEPT as they were (not the measuring device): "ninth bell" (the hour), Ninth Bell (Duke's technique label), Bell Lane (a place), Drowned Bell (a creature), Bell Warden (a school order's title), Bell-keeper and Bell Black (the Pillar Idrun and his bell), bellwire (wire alarm), the sound of a bell in scenes.
 - Mutation note (systems 15m): the public reading no longer names the Bell; it names a family trait or a side effect of the mana orb (the owner's suggestion is used).
 - Not changed: outline arc-1 bab 3 "Bell: three tones and a faint fourth" was renamed to "mana orb: three tones"; the owner should check the sound-only uses.
+
+## 2026-12-01 owner decisions 1-22 (one word, one meaning)
+Approved as proposed (items 1-16): tier names Edge -> Keen, Crown -> Reach, Sovereign (tier) -> Lord; Form (Unbind state) -> Awakening (the label is [Unbind: Name]); Form 13-B keeps its name; the Hushborn Choir keeps its name, the school club is "chorus club"; the school unit Lance -> Squad (Squad Nine, Squad One); "Order Council" -> "Council of Masters"; "class" (lesson) -> lesson; force wall -> barrier of force; Keep (memory item) -> keepsake; Refusal -> Rejection; Warrant (Unbind stage) -> Flicker; Seed (Unbind stage) -> Omen; Frost (the cost) -> Chill (Frost Hand, Frostreach and Frostplate keep their names); pale (colour) -> washed-out; light armor -> thin armor.
+- 17 THE EMPEROR'S NAME IS MELSCHE (owner's answer). Melchsee was replaced everywhere in the novel's input files (including genres.json and genre-guard.json). The Vacuss Door stays the name of the ability.
+- 18 NO LIMITS: no distance limit (30 steps removed) and no five-minute limit for the Sepiroth Gate (removed). The rate of one Vault weapon per breath stays.
+- 19 FELIX STAYS INVITED to Silverfell in arc 3, ch 122 (the friendship grows closer). Arc 1 ch 28-29 stays without him (the owner's rule for arc 1).
+- 20 HOUSEHOLD STAFF of the Argentine house KNOW that Eden is the heir (as the owner said). The king and Ysolde also know. No friend is brought home.
+- 21 Unbind names for Seraphine (Vael), Okoru (Hesk), Ishani (Ilm), Ostwald (Mirren), Ysolde (Cathra), Theodric (Orrin): approved.
+- 22 Pillar names Oreth (XI), Idrun (XII), Sabbe (XIII): approved.
+- Applied in files: word changes above; layout h2 of kits.md renamed to "The circle and the Year 5 squads" (the factory manifest changed, logged here). Style-pack hash re-recorded (owner's permanent permission).
+- NOT FINISHED: "order" as a command word in the story text (the word "order" in meta notes is kept); "Chill" appears in some phrases like "Chill fever" where a plain word may be better; a full meaning check of each sentence is still the line-by-line pass.

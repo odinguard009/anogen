@@ -1,7 +1,7 @@
 # Series roadmap: 18 arcs, 835 chapters (owner order 2026-11-29)
 Kind: PLAN | Owns: map of arcs and the direction of the ending | Not here: per chapter -> outline/arc-1.md and the other arc files
 
-Bounds: MINIMUM 600 chapters, MAXIMUM 1000 chapters. Arcs are NO LONGER fixed at 50. Each arc is planned at 25-50 chapters (`arc_min: 25`, `arc_max: 60` in brief.md). Trim an arc when its beats drag or repeat; give the room to an arc that needs it, or insert a new arc at a natural anchor. Outlines: outline/arc-1.md (full lines), arc-2.md and arc-3.md (compact chapter lines with hook types), arc-4.md to arc-18.md (block outlines of five chapters; the development editor expands each before production reaches it). Dates: bible/timeline.md (wins).
+Bounds: MINIMUM 600 chapters, MAXIMUM 1000 chapters. Arcs are NO LONGER fixed at 50. Each arc is planned at 25-50 chapters (`arc_min: 25`, `arc_max: 60` in brief.md). Trim an arc when its beats drag or repeat; give the room to an arc that needs it, or insert a new arc at a natural anchor. Outlines: outline/arc-1.md (full lines), arc-2.md and arc-3.md (compact chapter lines with hook types), arc-4.md to arc-18.md (block outlines of five chapters; the Planner expands each before production reaches it). Dates: bible/timeline.md (wins).
 
 ## What changed on 2026-11-29
 - Arc 9 (Heaven Gate, 401-450) was doing two jobs. Split it at the mother-truth anchor: **Arc 9 The Vault (401-425)** and **Arc 10 The Trial (426-450)**. No plot chapter moved.
@@ -51,6 +51,7 @@ Short arcs are deliberate, not filler: 25 chapters each for the two Heaven Gate 
 - Ten gods in mortal hosts; Eden carries Melsche and Sepiroth. 39 twists planted at least 10 chapters ahead.
 - A light comic chapter every 5-8 chapters, never inside a key emotional or tense scene. Short arcs get fewer, not denser, light chapters.
 - Politics: stakes, clock, rule, traps. Human reactions; no slap-face loops.
+- Horror (grey dust, the grafted, the dead, cold) lives only in battle chapters and scene-setting narration, never in dialogue or comic chapters (modules/genres/genres.md).
 - Every arc ends with a Resolution and a Hook; threads fed every <=40 chapters (process/records/threads.md).
 
 ## Four couples (bible/relationships.md; owner order 2026-12-01)

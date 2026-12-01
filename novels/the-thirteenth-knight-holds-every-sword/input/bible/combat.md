@@ -40,7 +40,7 @@ Greataxe [Garr] used one-handed. Loose, sloppy-looking stance until he names a t
 A plain grey sword that grows heavy for whoever attacks him. Stands still and lets enemies tire. Rhythm: one step for every ten of theirs. Weakness: old injuries, a king's duty not to fight. Spotlight: 345 draws for the first time in over twenty years to refuse handing Eden over; 694 stands in Kremhold's gate while Eden goes in.
 
 #### Dame Hildegard Ostwald: "the Bell Warden"
-Half-blind; fights by sound. The three grey orbs [Iri] hum in the air round her; she hears where the echo bends around bodies. ("Bell Warden" is her order's title, not a weapon.) Spotlight: 194 holds the academy gate during the coup with first-years behind her.
+Half-blind; fights by sound. The three grey orbs [Iri] hum in the air round her; she hears where the echo bends around bodies. ("Bell Warden" is the students' nickname for her, not a weapon.) Spotlight: 194 holds the academy gate during the coup with first-years behind her.
 
 #### Tesfane Okoru: "One Hand, Many Knots" (Stitch)
 One-armed; Stitch binds wounds, ropes, and enemy limbs. Wrestler's patience. Spotlight: 33 teaches the squad to fight in silence; 296 in his homeland's highlands with Prince Dawit.
@@ -60,7 +60,7 @@ A soul of the Void, always in black armor (bible/creatures.md). Never fights Ede
 Curved sea-blade and command of currents and storms. Wide sailor's stance on a deck that never stays still. Tactics: makes the sea choose sides. Weakness: sickens away from salt water. With Eden: storm shadows for his doors (248), troughs for doors (356, 618). Spotlight: 370 survives a succession hunt by drowning the assassins' boat; 618 Gravemother.
 
 #### Han Shuzhen (Kaelthos): "the Jade General"
-Glaive and Living Mountain: walls, roads, fortresses in an hour. Planted, unhurried, grandfatherly. Weakness: his body turns to stone. Against Eden: 125 exhibition duel, a true draw. With Eden: causeways and anvils (300, 630). Spotlight: 575 Kaelthos speaks; 630 Stonewarden.
+Glaive and Living Mountain: walls, roads, fortresses in an hour. Planted, unhurried, grandfatherly. Weakness: his body turns to stone. Against Eden: 120 exhibition duel, a true draw. With Eden: causeways and anvils (300, 630). Spotlight: 575 Kaelthos speaks; 630 Stonewarden.
 
 #### Empress Dragomira (Vehra): "Loom of Days"
 Never draws a weapon; she tugs fate-threads so ambushes arrive late and bridges crack on cue. Rhythm: chess played on time itself. Weakness: each great pull ages her. Credible motive: she believes order prevents famine and war, and she has seen both. Spotlight: 530 her duel of threads with Ishani's dreams; 540 her last free act.

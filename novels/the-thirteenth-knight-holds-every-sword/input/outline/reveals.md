@@ -9,10 +9,10 @@ Kind: PLAN | Owns: plan of each reveal and twist: steps, chapters, order; planne
 Hint, doubt, evidence, confirm, in order, with gaps; never early. Unbind never appears without earlier hints.
 
 #### Mother (Aiwa) reveal rungs
-- HINT (already on page): ch 1 grass green out of season; ch 3 mana orb tones and a faint fourth; the Kindling.
+- HINT (ch 1 is on page; the rest planned): ch 1 grass green out of season; ch 3 mana orb tones and a faint fourth; the Kindling.
 - HINT (planned, arc 1): ch 27 first reading on page; ch 31 Wall veteran; ch 41 Mawgate tunnel blank; ch 47 Felix; ch 50 dying Harrow.
 - DOUBT: ch 230 the Tutor.
-- EVIDENCE/REVEAL: ch 425 (Arc 9, 50% total): Myrrhen through Clara. (Moved from old ch 175; aligned with series.md 2026-11-29.)
+- EVIDENCE/REVEAL: ch 480 (arc 11): Myrrhen through Clara; ch 495 mana is Myrrhen's body (twists 27 and 28). The mother-death truth is ch 425 (series.md anchor).
 - EVIDENCE: ch 601 Lament's fall; readings flicker.
 - CONFIRM: ch 770 Aiwa speaks to Eden inside the Wound.
 
@@ -28,7 +28,7 @@ Guards: input/rules/reveal-guard.json entries dragon_word (200), sepiroth_name (
 - Yearning throughout Arcs 1-12.
 - Confessions: Lysette ch 450; Eden with first kiss ch 500 (owner decision 2026-11-30).
 - Engagement (lamaran): ch 637 (after both confessions).
-- Weddings: ch 828 (Felix/Seraphine), 830 (Valerius/Ishani), 832 (Eden/Lysette); epilogue ch 835. Epilogue arc trimmed 2026-11-29.
+- Weddings: ch 828 (Felix/Seraphine), 830 (Valerius/Ishani and Rowan/Clara), 832 (Eden/Lysette); epilogue ch 835. Epilogue arc trimmed 2026-11-29.
 
 #### Other reveals unchanged except where noted. Always plant 10+ ch ahead.
 
@@ -56,7 +56,7 @@ NOTE (2026-11-30): the earlier proposal at ch 600 is retired. The engagement (la
 14. Lysette was saved as a baby by Liora's feather; it is why Eden is drawn to her and why his nightmares stop near her | plants: 1 (dream quiets), 26 (roof dance, no dream that night), 108, 178 | plain love at first sight | ch 205 (deeper reason: twist 35)
 15. The king's "second envelope" is a kill-order on Eden | plants: 33, 125, 190 | it is Liora's letter | ch 214
 16. Felix befriended Eden on his father's orders, and stayed by choice | plants: 12, 64 (Fennick salutes Eden oddly), 170 | Felix is just kind | ch 236
-17. Clara was replaced by a Veil on patrol | plants: 228 (she forgets Rowan's nickname), 240 (cat avoids her), 254 | war trauma | ch 262
+17. Clara was replaced by a Veil on patrol | plants: 209 (her hands shake), 226 (comes back wrong), 250 (she forgets Rowan's nickname), 254 | war trauma | ch 262
 18. The front stalls before Verandel on purpose: Kaurveth wants the essence intact | plants: 20 (map), 215, 240 | the Wall is just that strong | ch 285
 19. The Void Host the world fears sleeps inside Eden | plants: 20, 145 (Second legion's breath), 260 | Verandel hides a secret army somewhere | ch 290
 20. Eden's black armor is not the Door's Umra but Aster, his mother's sealed masterwork | plants: 23 (feather inside the left gauntlet), 47 (Felix sees the same feather in Thessa), 120 (the armor is warm when Lysette touches it) | misdirection: all Thirteenth Vigil armor is Door-made | ch 175

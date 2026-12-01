@@ -11,13 +11,13 @@ Fixed anchors: 310 Eden asks Theodora to investigate | 312 cathedral assassins |
 
 Block 301-305 | Beat: the summons to Solmarch; the world's fear. Payoff: the circle decides to go with him.
 Block 306-310 | Beat: the embargo starts; the Wall is short of food. Payoff: Eden asks Theodora to investigate fairly (310).
-Block 311-315 | Beat: the cathedral assassins (312, flex); Theodora starts her work. Payoff: she finds that "the Void's Son" is a rumour with a paid author.
-Block 316-320 | Beat: Seraphine takes up his defence as envoy; Halberg prepares his witnesses. Payoff: a list of who gains from the fear.
-Block 321-325 | Beat: the embargo convoy (322, puzzle). Payoff: the Wall eats; the Assembly sees who broke the embargo.
-Block 326-330 | Beat: Valerius refuses his father's kill-order (330); Eden confesses in open court the rule he broke at ch 260. Payoff: Inead returns.
-Block 331-335 | Beat: Halberg's witnesses speak; Lume to Seraphine. Payoff: each claim is answered with one plain fact.
+Block 311-315 | Beat: the cathedral assassins (312, flex; Ishani's [Unbind: Ilm] puts the whole nave asleep); Theodora starts her work. Payoff: she finds that "the Void's Son" is a rumour with a paid author.
+Block 316-320 | Beat: Seraphine takes up his defence as envoy (her [Unbind: Vael] at 318 fills the hall with true false Seraphines); Halberg prepares his witnesses. Payoff: a list of who gains from the fear.
+Block 321-325 | Beat: the embargo convoy (322, puzzle; Ysolde's [Unbind: Cathra] reads a smuggler's name from afar). Payoff: the Wall eats; the Assembly sees who broke the embargo.
+Block 326-330 | Beat: Valerius refuses his father's kill-order (330); Eden confesses in open court the rule he broke at ch 260 and answers a Veil by name: his [Unbind: Evrin] (330). Payoff: Inead returns.
+Block 331-335 | Beat: Halberg's witnesses speak; Seraphine uses Lume, lent to her at 330. Payoff: each claim is answered with one plain fact.
 Block 336-340 | Beat: Eden's silence answers a threat (336); the Emperor-gave-himself truth (340). Payoff: the court hears that Eden is not the Emperor.
-Block 341-345 | Beat: the tribunal leans to "surrender him"; the king refuses and risks war (345). Payoff: Eden bows to the king for the first time.
+Block 341-345 | Beat: the tribunal leans to "surrender him"; the king refuses and risks war (345; the king's [Unbind: Orrin] at 343 lets Tamu leave its scabbard for an hour). Payoff: Eden bows to the king for the first time.
 Block 346-350 | Beat: Theodora's findings and Lysette's Witness of the Iron King's ritual chamber carry the vote; Kaedros' first siege (350, flex). Payoff: Melsche's gift is named.
 
 Battle mix (aim): flex 312, 350; puzzle 322; strained 340-350 (no force allowed: the fight is evidence).

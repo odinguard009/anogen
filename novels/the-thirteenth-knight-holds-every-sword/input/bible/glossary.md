@@ -159,7 +159,6 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Eleven Crowns
 - Elysmar
 - Ember
-- Ember stage
 - Embers
 - Emeric Fauconier
 - Emperor
@@ -814,7 +813,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 - [Hrak] = a grafted arm swells grey and grabs (Ilsabet's).
 - [Name Answer] = Gorrath's thirteen voices from thirteen shadows.
 - [Tavu] = Okoru's threads bind a limb.
-- [Osk] = Felix's silent arrow down a path he hears.
+- [Osk] = Felix's one silent rifle shot down a path he hears.
 - [Citation] = Lysette fires one short heavy slug at the exact spot a replay showed was hurt.
 - [Rill] = Lysette's two short black guns; washed-out grips, one notch on the left; short range. Two guns, not batons.
 - [Ithe] = Rowan's gold burst from his short sword and shield (label set pending, input/proposals.md P1).
@@ -889,7 +888,7 @@ Owner order, 28 Nov 2026. These are reference tables (plain-word map, first-use 
 
 #### 1. Why this file exists
 
-A scan of chapters 1–50 found the same thing called by two names, and special words used before they are explained. The most serious case: **Squad Nine** was read as a numbered spear instead of a group of five students.
+An early scan of the first draft found the same thing called by two names, and special words used before they are explained. The most serious case: **Squad Nine** was read as a numbered spear instead of a group of five students.
 
 #### 2. Canonical names — use only these
 
@@ -930,7 +929,7 @@ A scan of chapters 1–50 found the same thing called by two names, and special 
 - **Scarf** — grey wool, Lysette's; loaned in ch 33, worn all winter. A different object.
 - **Rank eight** — write the number as a word ("rank eight"), never "rank 8" in narration.
 - **Corentin Hollen** — Lysette's brother, executed in PR 110 by the Vigil. She does **not** know who did it until ch 140.
-- **Liora** — Eden's mother, dead before the story. The Tailor sends regards in ch 50; the full truth waits until ch 425 (hints from 170).
+- **Liora** — Eden's mother, dead before the story. The Tailor sends regards in ch 50; the Valkyrie-and-seal truth comes at 175 and the death truth at 425.
 - **Ashen Crowns**: **Cinder** = new recruit, **Ember** = soldier, **Crown** = grafted leader. Use only these three.
 
 #### 6b. Plain-word map for confusing words
@@ -939,10 +938,10 @@ The owner cannot follow sentences that use these words without warning. Use the 
 
 | Word problem | Canonical plain use | Rule |
 |---|---|---|
-| **door** / **Door** | A real door is "door" (287 uses in ch 1–50). Eden's power is a **black opening in a shadow** (26 capital-D uses). | In narration, write "a black opening". Keep **[Door]** only on first use, with: "a black opening in the shadow". Never write "door" alone for the power after that. |
+| **door** / **Door** | A real door is "door". Eden's power is a **black opening in a shadow**. | In narration, write "a black opening". Keep **[Door]** only on first use, with: "a black opening in the shadow". Never write "door" alone for the power after that. |
 | **knock** | Ordinary knocking on a door = "knock". Eden's trigger = "tap the shadow twice" or "tap the ring once". | Replace magic "knock" with "tap" in narration. Explain once: "He tapped the dark edge twice. A black opening appeared." Keep the word "knock" only if a character says it as the name of the move. |
 | **ash** | Ash = what is left after a fire. | Never use "ash" for a killed Veil, Husk, or Ember. Use "grey dust" for remains. |
-| **dust** | Ordinary dirt on a floor = "dirt". Powder from stone = "stone dust". Remains of grey things = "grey dust". | Never write bare "dust" for remains; 89 uses of "dust" exist, only 25 say "grey dust". Say which dust it is every time. |
+| **dust** | Ordinary dirt on a floor = "dirt". Powder from stone = "stone dust". Remains of grey things = "grey dust". | Never write bare "dust" for remains. Say which dust it is every time. |
 
 #### 6c. Power cards — what the reader must SEE
 

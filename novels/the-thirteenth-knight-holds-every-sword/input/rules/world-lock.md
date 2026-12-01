@@ -54,7 +54,7 @@ The old fantasy name (left) is retired. Use the plain name (right). The reader s
 | Thirteenth Vigil | **Thirteenth Vigil** (keep) | the secret unit; title of the story, no Earth twin |
 - Ranks use Earth titles: Commissioner (police), Admiral, General, Marshal, Master of the Guard. "Lady Justiciar Beatrix Hollen" becomes **Commissioner Beatrix Hollen**.
 - School bodies keep plain names: Discipline Committee, Observatory, Atrium, telephone Exchange.
-- [design] In the chapters written before this order, "the Seal" and "Concord" still appear. They are replaced in the rename pass (section 8), not by hand.
+- [design] The old chapters that used "the Seal" and "Concord" are archived; the new draft uses only the plain names.
 
 ## 5. Places and houses [owner]
 - Planet Elysmar > continent Halveren > kingdom **Verandel** > capital **Solmarch** > districts (Crown Quarter, Bell Lane) > the Hallowcrest Royal Academy.
@@ -76,11 +76,11 @@ The old fantasy name (left) is retired. Use the plain name (right). The reader s
 - Old chapters 1-250 are archived (`archive/superseded-2026-12-01/`) and are not canon text. The new draft starts at chapter 1 under this lock, so no rename pass is needed. HOLD stays on until the owner orders writing.
 
 ## 9. Plain word first, label second [owner order 2026-12-01]
-Narration uses the plain word everyone knows. A story label is only a NAME, said once with the plain word beside it, never a replacement. Example found in the chapters: "Four Embers. Two with knives." must read "Four terrorists. Two with knives." (the plural "terrorists" 0 times in 250 chapters, "Embers" 70 times).
+Narration uses the plain word everyone knows. A story label is only a NAME, said once with the plain word beside it, never a replacement. Example: "Four Embers. Two with knives." must read "Four terrorists. Two with knives."
 | Concept | Plain word (narration) | Label (a name only; explain at first use) |
 |---|---|---|
 | members of the terror network | terrorists, terror cell, terror leader | Ashen Crowns (the network); Ember = a soldier; Cinder = a new recruit; Crown = a grafted leader (as in glossary.md) |
-| Eden's called shadow soldiers (the ten) | shadow knights | Pillars |
+| Eden's thirteen Void commanders (the opened ones serve him; thirteen in all) | shadow knights | Pillars |
 | the school tournament | the tournament | the Silver Lists |
 | the trading firm behind the plot | the trading company | Lanternhouse Compact |
 | Hushborn general | general | Hierarch |

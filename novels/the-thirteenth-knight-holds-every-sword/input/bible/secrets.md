@@ -7,7 +7,7 @@ Kind: FACT | Owns: hidden truths (what is true but not yet known) | Not here: wh
 - A middle name links a person to the planet's mind (Aiwa) and gives one planetary power; Veils cannot speak anyone's middle name | known by: the Dragon, the Tutor, the Mother (not revealed) | reveal planned: hints ch 47, 120, 200; explicit ch 300 (systems.md 15l; reveal-guard middle_name_planet)
 
 
-Full ladder with plants and misdirection: input/outline/reveals.md, input/outline/reveals.md. Near-term secrets:
+Full ladder with plants and misdirection: input/outline/reveals.md. Near-term secrets:
 - Corentin Hollen was a Veil; Eden killed it | known by: Eden (face only), Ysolde | reveal planned: ch 36 (Thirteenth Vigil link), 45 (reader), 140 (Lysette)
 - The Tailor knows Eden is the vessel, waits for the seal to crack | known by: nobody | reveal planned: ch 50 (hint)
 - Grey Grafts are Hush flesh from the Tailor | known by: Merrow | reveal planned: ch 95
@@ -30,7 +30,7 @@ Full ladder with plants and misdirection: input/outline/reveals.md, input/outlin
 - Gods and hosts (bible/creatures.md): Sepiroth 425, Binding of Thrones 430, Kaurveth 440, Rite 455, Rowan 470, Clara 480, Ishani 505, Dragomira 530, Valerius 545, Kell 560, Lysette 580 | known by: Dragon, Tutor, each host partly | reveal planned: ch 425-580
 - The planet is alive: Aiwa, mother of all (and the registry) | known by: nobody (Dragon, Tutor suspect) | reveal planned: ch 770 (bible/characters.md)
 
-#### Who suspects what (after ch 10, 2026-11-29)
+#### Who suspects what (PLAN for ch 6-19 of the restart; outline/arc-1.md wins on chapter numbers; the live state is kept in process/records/knowledge.md)
 - Okoru: has seen Eden's shield and his calm; asked who taught him the shield (ch 6). Suspects, says nothing.
 - Strent: knows the lullaby and the name Thornmere; met Eden in the moonlight (ch 8). Suspects.
 - Felix: saw the pinned sleeve and Strent's face; does not trust Strent; keeps quiet for Eden (ch 8).

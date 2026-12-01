@@ -212,6 +212,17 @@
     "(planet's mind|Aiwa)[^\\n]{0,160}middle name"
    ],
    "grandfathered": []
+  },
+  {
+   "id": "planet_rejection",
+   "secret": "Ability in people is the planet's reaction against the invasion; the colours of hair and eyes come from it",
+   "first_allowed": 300,
+   "patterns": [
+    "planet's reaction",
+    "planet[^\\n]{0,80}(rejects|rejection|reacts) (to )?the (invasion|Hush|invaders)",
+    "colou?r(ed)? (hair|eyes)[^\\n]{0,120}(mutation|planet)"
+   ],
+   "grandfathered": []
   }
  ]
 }

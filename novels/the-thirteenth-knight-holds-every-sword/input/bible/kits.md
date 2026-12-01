@@ -339,9 +339,9 @@ Owner order 2026-12-01: each Pillar is a general-class commander with its own ab
 | III | Ombrevar, Warden of the Deep Ranks | Commander, General | [Deep Rank] | greatsword (proposed) | 380 | 4,000 deep-rank troops |
 | II | Oriane, the Herald | Commander, Herald | [Herald Black] | banner staff (proposed) | 410 | 1,500 herald companies |
 | I | Nihl, the First | Void Knight (Eden's mirror) | [Nihra] | Void blade (proposed) | 390 as rival, joins after the test (515) | 3,000 First Companies |
-| XI | Oreth, the Gatewarden | Warden, Gatewarden (proposed) | [Gate Black] | gate-bar (proposed) | unopened (arc 16-17) | 1,200 gate wardens |
-| XII | Idrun, the Bell-keeper | Mender, Bell-keeper (proposed) | [Bell Black] | bell-staff (proposed) | unopened (arc 16-17) | 700 bell guards |
-| XIII | Sabbe, the Last Ending | Commander, Last Ending (proposed) | [Last Ending] | long black blade (proposed) | unopened (Throne of Nothing) | 2,000 last-ending troops |
+| XI | Oreth, the Gatewarden | Warden, Gatewarden (proposed) | [Gate Black] | gate-bar (proposed) | opens 735 (arc 16) | 1,200 gate wardens |
+| XII | Idrun, the Bell-keeper | Mender, Bell-keeper (proposed) | [Bell Black] | bell-staff (proposed) | opens 745 (arc 16) | 700 bell guards |
+| XIII | Sabbe, the Last Ending | Commander, Last Ending (proposed) | [Last Ending] | long black blade (proposed) | opens 760 (arc 17, the Throne of Nothing) | 2,000 last-ending troops |
 
 Melsche, the Emperor of Void, is the lord of the Pillars and is not counted among the thirteen (creatures.md).
 

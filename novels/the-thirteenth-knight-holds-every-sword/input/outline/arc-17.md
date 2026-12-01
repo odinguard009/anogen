@@ -10,7 +10,7 @@ HOOK: a quiet one: "So. What now?" (htype: question), leading to the weddings.
 Fixed anchors: 770 Vehra's threads (strained) | 780 Myrrhen speaks through Clara | 782-786 Hollow Gate titan | 785-790 Kaurveth's body (strained) | 786-790 Kaurveth's body in the field | 790 Gorrath wakes from the Void road; Kell chooses to give Kaurveth an ending (a want fulfilled); Eden speaks to the god of Want as an equal (aura) | 793 Valerius binds Vehra to time | 795 the Tutor finishes; Myrrhen accepts Eden; the last keepsake through Aster and Sevar (795-796, costly: the Door given up) | 798 vow with middle names (no aura, by design) | 800 epilogue of the war.
 
 Block 751-755 | Beat: the Throne in sight; Kaurveth's body wakes. Payoff: the clock is clear.
-Block 756-760 | Beat: Eden and the Ten at the Throne's edge; the Tutor's last lessons. Payoff: each plan has an owner.
+Block 756-760 | Beat: Eden and the Ten at the Throne's edge; Sabbe opens at the Throne of Nothing as the thirteenth Pillar (760, owner decision P11); the Tutor's last lessons. Payoff: each plan has an owner.
 Block 761-765 | Beat: Vehra and Kaurveth reach through Kell; the coalition holds the world's edge. Payoff: every ally takes a post.
 Block 766-770 | Beat: Vehra's threads (770, strained). Payoff: Valerius holds.
 Block 771-775 | Beat: the Thirteen Pillars' last duties; quiet scenes (comic and warm). Payoff: the circle prepares to say goodbye.

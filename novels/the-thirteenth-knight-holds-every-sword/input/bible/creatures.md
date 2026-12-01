@@ -151,6 +151,8 @@ Mana is Myrrhen's body; it accepts only what she birthed. Valkyries and Void-bor
 
 #### Vault floors
 Ten floors, one per Sovereign's seal: 1-3 by ch 200, 4-6 at Heaven Gate (420-445), 7-9 by ch 560, 10 (Aurelune's seed, opened with Lysette) ch 590.
+Floor rules (owner order 2026-12-01; each is one sentence the reader can say; arc 9 plays floors 4-6): floor 4, take only what you can name the maker of (unnamed weapons turn on a thief); floor 5, every step is counted and may not be taken twice (a maze of white rooms with servitors that strike the repeated step); floor 6, there are no shadows, so the Door will not open and every lie is seen (guards of light strike what is untrue). The price of entry, paid at the door of the Vault at ch 420: one memory for each floor entered (the Vault takes only what is real). Floors 7-9 and 10 get their rules in the arcs that play them (written when those arcs are expanded).
+Kept Knights (P10, applied 2026-12-01): the Valkyrie champions of Heaven Gate, the Dragon's sworn knights; they appear at ch 428 and nowhere else under that name. In the Void (arc 16) they are called "the Vault's champions in the Void".
 
 
 ## Gods and hosts

@@ -50,10 +50,15 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Beatrix
 - Beatrix Hollen
 - Beginning
+- Cathra
+- Ilm
 - mana orb
 - mana orb assessment
 - Bell Lane
 - Bell Warden
+- Mirren
+- Orrin
+- Thalin
 - tones
 - Training Command
 - Belmont
@@ -483,6 +488,8 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Raiment
 - Raiments
 - Rajmandala of Saravant
+- Vault Gate
+- Vesper
 - Wall Army
 - Ratu
 - Ravager

@@ -5,7 +5,7 @@
 Central question: can the south be taken back?
 Enemy: the Hierarch of the Ashen Choir; Shah Kaveh's bargaining; Ezharan's supply games.
 RESOLUTION (ch 300): the Crown Well of the Ashen Highlands is retaken; Clara's Veil is caught alive so she can be saved one day; Ilsabet Rorke's Ashen Crowns, spared in ch 25, fight on his side; the Void Host is revealed as Eden's.
-HOOK (into arc 7): the whole world knows; Volkhovar demands a Assembly tribunal for "the Void's Son", and Inead still refuses him (htype: threat).
+HOOK (into arc 7): the whole world knows; Volkhovar demands an Assembly tribunal for "the Void's Son", and Inead still refuses him (htype: threat).
 
 Fixed anchors: 251 the Duke weeps in Sevar and Eden finds him | 260 Eden breaks his own rule: kills an unconfirmed suspect to save a convoy; Inead refuses him (until 330) | 262 Clara is a Veil | 268 Titan Accord | 270 Ashen Crowns under Ilsabet join; Selu to Rowan | 280 Armory of a Thousand Names | 285 front stalled by design | 290 Void Host revealed: three legions wake | 298 Eden hears his sixth Toll | 300 Lysandre.
 

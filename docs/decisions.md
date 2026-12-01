@@ -19,3 +19,4 @@ A change to tools/, engine/, roles/, templates/ or AGENTS.md is logged here; a c
 
 ## 2026-12-01 plan: standard files per group
 - docs/PLAN-standard-files.md: DRAFT plan (nothing moved) for fixed files and fixed section headings in INPUT, PROCESS, OUTPUT; awaits owner decisions A-E.
+- 2026-12-01 plan v2 (generic slots by content kind, advisor-reviewed twice); novel ops/migration-map.md lists every current file's destination (script-checked, 108/108). Still a draft; decisions A-F open.

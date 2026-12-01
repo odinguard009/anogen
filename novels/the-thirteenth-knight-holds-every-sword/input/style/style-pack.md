@@ -4,7 +4,7 @@ Kind: STYLE | Owns: the one style source (hash-locked) | Not here: story content
 Read this file before any other style file. If another file disagrees with this one, this file wins. Goal (owner): the story must be as easy and fast to read as *Holy Emperor's Grandson is a Necromancer* (pace and clarity reference ONLY; never copy its words, names or scenes). Language stays very simple (CEFR A1-A2): the owner finds B1 too hard.
 
 ## 1. Voice
-- Close third person, past tense. The narrator is plain and may comment in ONE short sentence when it helps the reader ("It did not take a genius to see what he wanted."). No clever or literary sentences.
+- Close third person, past tense. The narrator is plain and may comment in ONE short sentence when it helps the reader ("It was clear what he wanted."). No clever or literary sentences.
 - Eden stays flat and quiet (canon). His feelings are never narrated. The reader learns them from his small actions, objects, and what other people see and say about him. Other people show feeling openly with clear body tells.
 - Humor: dry lines in dialogue and a short narrator remark. No riddles.
 

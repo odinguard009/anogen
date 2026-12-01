@@ -7,7 +7,7 @@ Kind: FACT | Owns: fixed profile of each named individual | Not here: current st
 
 ### Main cast (true names; middle names hidden). Household: bible/characters.md. Villains: bible/world.md, bible/groups.md. Gods: bible/creatures.md. Main circle never dies: input/outline/reveals.md.
 
-- **Eden Aster Argentine** (public: Eden Wren), 18, MC, Year 5, Ladder 8, sleeps on the roof. Cold analyst, lazy hider, realist, fierce protector; fights calm and minimal (bible/systems.md section 20). Flat feelings: he feels little and late. Reports facts and others' moods like data. Smiles only at his household. Never the most emotional person in a scene. POV: close third person; camera stays outside his feelings. Snaps, quiet and polite, glove off, when his people are hurt. Thirteenth Vigil. Half-Valkyrie; hosts Melchsee's essence and Sepiroth's Gate. Spirit bond: [Corvine], black mechanical horse (mount and armor layer; bible/creatures.md). Arc: unseen weapon to a man who is seen. Special class: Void Heir (Lintel and Lamp; Vacuss Door + Sepiroth Gate).
+- **Eden Aster Argentine** (public: Eden Wren), 18, MC, Year 5, Ladder 8, sleeps on the roof. Cold analyst, lazy hider, realist, fierce protector; fights calm and minimal (bible/systems.md section 20). Flat feelings: he feels little and late. Reports facts and other people's moods as plain numbers and facts. Smiles only at his household. Never the most emotional person in a scene. POV: close third person; camera stays outside his feelings. Snaps, quiet and polite, glove off, when his people are hurt. Thirteenth Vigil. Half-Valkyrie; hosts Melchsee's essence and Sepiroth's Gate. Spirit bond: [Corvine], black mechanical horse (mount and armor layer; bible/creatures.md). Arc: from a hidden weapon to a man who is known. Special class: Void Heir (Lintel and Lamp; Vacuss Door + Sepiroth Gate).
 - **Lysette Maren Hollen**, 18, heroine, Ladder 4. LOOK: long platinum-white hair to mid-back, loose, one thin braid across top of head like a crown from left temple to back, loose strand over forehead; very pale skin; deep blue-violet eyes with shadowed lower lids; small gold hoop in left ear; slim, upright; dark academy coat with white collar; watchful, serious face. Discipline Committee vice-chair. Standing: a line knight and more; three Summer Postings, convoy fight at 17, has killed; Bells 4; aura about 20 min. Proud, sharp-tongued, cares by scolding, flustered by kindness, secretly tends roof garden. House Hollen (Crown Police) shamed: brother Corentin (died two years ago; cause not said until ch 36; no locket before ch 21) (he was a Veil; Eden killed it). Tenet Witness. Loves Rowan unrequited; fears new love ends the same. Liora saved her as a baby. Dormant host of Aurelune. Job: Inquisitor (two pistols [Rill] and [Tesk]; Witness). Spirit: [Vesper], white mechanical falcon of light (bible/creatures.md).
 - **Rowan Tallis**, 18, Ladder 2, "the Dawn Boy". Frontier-fort orphan raised by a garrison, cheerful, always hungry, kind, dense. Dawnbreak (dormant Ashkar). Lost heir of Lirenne, wanted by Ashen Crowns and Aurelis. Job: Vanguard (short sword [Oris] and riot shield [Sunward]; owner order 2026-12-01 replaces the riot baton, which replaced the spear). Spirit: [Helio], golden mechanical lion (bible/creatures.md).
 - **Felix Ashgrove**, 18, Eden's one close friend, Rangers heir. Quiet straight man; "Eaten today?" daily. Befriended Eden on orders, stayed by choice. Loves Seraphine (couple 3). Class: Ranger. Job: Marksman (mana-lock rifle [Nera], owner order 2026-11-29 kept the rifle; 2026-12-01 moved the class from assassin to Ranger so class and weapon agree). Spirit: [Murk], shadow mechanical panther (bible/creatures.md).
@@ -35,13 +35,13 @@ Kind: FACT | Owns: fixed profile of each named individual | Not here: current st
 Ducal house, hereditary masters of the Royal Guard (Royal Knight Order), closest to the crown for centuries. Seat: Silverfell, a grey-stone palace on a lake two days north of Solmarch; town house in Solmarch's Crown Quarter. Silver-grey hair and grey eyes run in the line.
 
 #### Comic surface, chilling depth
-The household is loud, warm and ridiculous, and every adult in it could end a regiment. Comedy and menace live in the same scene: the staff bicker about napkin folds while quietly disposing of six assassins between soup and fish.
+The household is loud, warm and ridiculous, and every adult in it could defeat a regiment alone. Comedy and danger are in the same scene: the staff bicker about napkin folds while quietly disposing of six assassins between soup and fish.
 
 #### Duke Aldous Argentine (50)
 - Booming voice, beard he grooms with ceremony, wears ridiculous house slippers with the ducal crest. Writes heroic ballads about Eden ("The Lad Who Napped Through a Siege") and has them performed for the staff; Eden confiscates the sheet music; the Duke has copies.
 - Disguises himself to "secretly" check on Eden at the academy with fake eyebrows and a fishmonger's apron. Fools no one but Eden pretends not to see.
 - Competes with the butler over who brews Eden's tea, and loses every time.
-- Serious mode: goes very quiet, sits down, and the room's temperature seems to drop. Tenet Sentence (when he names a target and a deadline, his blade will not miss before that deadline). Wears Sevar, forged by Liora (bible/characters.md). Fought the Iron King's guard and the Emperor of Void himself (PR 93), and lived.
+- Serious mode: goes very quiet, sits down, and the room gets colder. Tenet Sentence (when he names a target and a deadline, his blade will not miss before that deadline). Wears Sevar, forged by Liora (bible/characters.md). Fought the Iron King's guard and the Emperor of Void himself (PR 93), and lived.
 - Loves Eden and Liora's memory openly. Keeps her truth from Eden because Liora asked him to. Regrets it every day.
 
 #### Staff
@@ -57,7 +57,7 @@ All of them know Eden is the heir and are sworn to silence; none know the Thirte
 - He declares himself at ch 160, by his own choice, to shield Rowan and Lysette in open court.
 
 #### The Duke's showpiece (ch 193-194)
-During the graduation coup the Iron Faction's elite and three grafted Crowns storm the palace's west court to reach the king. The Duke arrives late, in slippers, eating. He puts the sandwich down, knocks once on Sevar's case, and the silver closes over him with the sound of a lake freezing. "Sentence. All of you. Before the ninth bell." Sixty knights and three Crowns fall in the time it takes the bell tower to finish ringing nine; nobody dies; every blade he meets is cut at the hilt. Then he picks the sandwich back up. Witnesses: Valerius (who stops arguing that the Duke is a buffoon), Lysette, Felix. Battle tag: flex, aura.
+During the graduation coup the Iron Faction's elite and three grafted Crowns storm the palace's west court to reach the king. The Duke arrives late, in slippers, eating. He puts the sandwich down, knocks once on Sevar's case, and the silver closes over him with a loud crack. "Sentence. All of you. Before the ninth bell." Sixty knights and three Crowns fall in the time it takes the bell tower to finish ringing nine; nobody dies; every blade he meets is cut at the hilt. Then he picks the sandwich back up. Witnesses: Valerius (who stops arguing that the Duke is a buffoon), Lysette, Felix. Battle tag: flex, aura.
 
 #### Hidden habit: inside the armor
 After every battle, alone, the Duke closes himself in Sevar, helm down, and sits. Liora folded Keeps for him into it: her humming, her laugh, once his name. He holds the inside of the left gauntlet, where her feather is stamped, and weeps where no one can see, then comes out loud and cheerful. He spends a Keep only on the worst nights; he is rationing her.
@@ -72,8 +72,8 @@ After every battle, alone, the Duke closes himself in Sevar, helm down, and sits
 
 #### Who she was
 - A Valkyrie of Heaven Gate and the Vault's gatekeeper: the host of Sepiroth, the Dragon of Heaven's Vault, before Eden. Sepiroth's will is bound to the Vault's gate, and the gate passes down the Valkyrie gatekeepers. Eden had partial access by blood (that is how he opened it at 10); at her death Sepiroth passed to him fully.
-- The greatest smith who ever lived. In the Vault she spent centuries on the Mending: repairing nearly every broken holy weapon kept there. Relics trust Eden because they remember her hands.
-- She and the Dragon were old friends who argued about everything except metal. She called it "old lizard". It called her "the only thief I ever let in". It still cannot say her name without stopping.
+- The greatest smith who ever lived. In the Vault she spent centuries on the Mending: repairing nearly every broken holy weapon kept there. Relics trust Eden because they know her work.
+- She and the Dragon were old friends who argued about everything except metal. She called it "old lizard". It called her "the only thief I ever let in". It still stops when it tries to say her name.
 - On Elysmar (PR 83-104) she forged for the two men who would face the Iron King and the Emperor: her works let Aldous and Theodric stand even against a god in PR 93.
 
 #### Her craft: Keepforging
@@ -111,13 +111,13 @@ Name chosen: **Aiwa** (say "EYE-wah"). Other proposals: Duna, Tova. Short, old-s
 Elysmar is alive. Its mind is Aiwa, the mother of every living thing on it, including the Ten Sovereigns. The registry that reads a person's class and jobs at the Bell is her: she names her children.
 
 #### How it fits existing canon (no contradiction; a deeper layer)
-- The Ten (bible/creatures.md) believe they made worlds "before worlds". True: Aiwa dreamed them first, her ten first names. They went out and made other worlds on her pattern, and forgot where they came from.
-- Myrrhen, the Wellmother, is her eldest daughter. She came home and dissolved into her mother as mana. "Mana is Myrrhen's body" stays true: Myrrhen is the current Aiwa's life runs through.
+- The Ten (bible/creatures.md) believe they made worlds before this one. True: Aiwa dreamed them first, her ten first names. They went out and made other worlds on her pattern, and forgot where they came from.
+- Myrrhen, the Wellmother, is her eldest daughter. She came home and became mana inside her mother. "Mana is Myrrhen's body" stays true: Myrrhen is the life that runs through the present Aiwa.
 - The Refusal is Aiwa's immune reaction: it unmakes what she did not birth (Valkyries, Void-born, Hushborn). Myrrhen softens it for those she loves; that is why she can accept Eden at ch 795.
-- The Hush is Kaurveth's body pushing up through her Wound at the south pole. The Pale is her dead flesh around the wound.
-- The Emperor's "nothing" wraps Eden. Aiwa cannot read nothing; she can read its shape. The reading is live: at his Assessment he stood as Eden Wren with only a lance and a sword, so she read "Black Lancer, White Swordsman". When he acts with the Door she names what wraps him: Void Heir.
-- Why "Void Heir": she knows the lid on her Wound (Melchsee) is ending inside Eden. Somebody must inherit Ending, or the Hush comes up. The name is two things at once, and the doubt is the point: a crown (heir to the lid) and a quarantine mark (a foreign body).
-- What she wants: to heal. Not a lid for ever, but the Wound closed, so nothing has to be "kept out". That is the series ending (795): Lysette's Beginning and Eden's Ending and Keeping close the Wound; Eden gives up the Door; the Refusal lets him stay. His last reading is only his own name.
+- The Hush is Kaurveth's body coming up through her Wound at the south pole. The Pale is the dead land around the Wound.
+- The Emperor's "nothing" covers Eden. Aiwa cannot read nothing, but she can read its shape. The reading is live: at his Assessment he stood as Eden Wren with only a lance and a sword, so she read "Black Lancer, White Swordsman". When he acts with the Door she names what wraps him: Void Heir.
+- Why "Void Heir": she knows the lid on her Wound (Melchsee) is ending inside Eden. Somebody must take over the Ending, or the Hush comes up. The name has two meanings: an heir to the lid, and a foreign body that must be kept apart. Aiwa is not sure which is true.
+- What she wants: to heal. Not a lid for ever, but the Wound closed, so nothing has to be kept out. That is the series ending (795): Lysette's Beginning and Eden's Ending and Keeping close the Wound; Eden gives up the Door; the Refusal lets him stay. His last reading is only his own name.
 - The Pillars and legions have no reading: she does not read what she did not birth. Hushborn lose their reading as they go grey.
 
 #### Who knows

@@ -7,7 +7,7 @@ Kind: FACT | Owns: places, societies, institutions, daily life | Not here: speci
 
 ### World: Elysmar (compact rules; details in continents, nations, mana, invaders, ashen-crowns, orders, powers, academy, argentine, timeline, politics, gods, gods-hosts .md)
 
-**Planet.** Three times Earth's surface; seven continents in Earth's layout mirrored east-west. Halveren (Europe analog) north-centre; Kesharra (Asia analog) to its WEST; Vastlund (North America analog) EAST across the Grey Gulf; Okarune (Africa analog) south past the Middle Sea; Selvara (S. America analog) south-east; Ruhnmara (Australia analog) south-west; Glaceren at the south pole. Year: PR (Pale Reckoning) 112, autumn. Invasion of the Hush has run 10 generations / 500-600 years. The world adapted: Crown Wells, knight orders, the Southern Wall, and the Thirteenth Vigil exist to end it.
+**Planet.** Three times Earth's surface; seven continents in Earth's layout mirrored east-west. Halveren (Europe analog) north-centre; Kesharra (Asia analog) to its WEST; Vastlund (North America analog) EAST across the Grey Gulf; Okarune (Africa analog) south past the Middle Sea; Selvara (S. America analog) south-east; Ruhnmara (Australia analog) south-west; Glaceren at the south pole. Year: PR (Pale Reckoning) 112, autumn. The invasion has lasted 10 generations, more than 600 years. The world adapted: Crown Wells, knight orders, the Southern Wall, and the Thirteenth Vigil exist to end it.
 
 **Scale and people.** Elysmar is 3x Earth's surface. All distances, areas, lengths, heights, city sizes, and travel times are 3x Earth scale. Population is scaled to area but reduced by invasion, monsters, and Veils to 80% of Earth's population. Armies and crowds follow these numbers; never use Earth-scale crowds.
 
@@ -23,11 +23,11 @@ Kind: FACT | Owns: places, societies, institutions, daily life | Not here: speci
 
 **Invasion.** Began more than 600 years ago at the south pole (the Wound). The Dragon pulled holy weapons into the Vault (Night the Relics Vanished). Hushborn spread through mana veins, turning land grey and silent (the Pale). Now 30% Pale. Deep sea slows them. Front stalls at Verandel's coast; public credits the Southern Wall.
 
-**Veils.** Infiltrator Hushborn that drink a person's shadow overnight and wear their face. Tells: a shadow that does not breathe, true grey form in honest light, no victim's middle name.
+**Veils.** Infiltrator Hushborn that drink a person's shadow overnight and wear their face. Tells: a shadow that does not move with the body, a true grey form in clear light, and no victim's middle name.
 
 **Verandel.** Once one realm among many on Halveren. King Gerulf Aurenmark, the Iron King, conquered them all (PR 53-68): eleven kingdoms, now duchies, plus Skarnheim and the Aurelis See, which Theodric freed in PR 94. At 60 he summoned the Emperor of Void as a weapon; the Emperor's Void Host spread terror but killed no one. His son Theodric, Duke Aldous Argentine and Liora (the Valkyrie of Heaven Gate) turned on him; the Emperor killed the Iron King and vanished. Theodric IV now rules (PR 93-). Other nations believe Verandel still hides the Void Host as a secret order; this is why it ranks second. Capital Solmarch; 12 knight orders, a secret 13th (Thirteenth Vigil), the Royal Academy of Hallowcrest, the Southern Wall on the Teeth.
 
-**Politics.** Thirteen sovereign nations, each holding one of the thirteen surviving Crown Wells, plus Tawanqar (remnant observer). They will not unite: finite wells, northern profit from southern blood, old grudges, fear of Verandel's Void Host, and Veils sabotaging treaties. Ranking: 1 Volkhovar, 2 Verandel, 3 Qianlu, 4 Norhaven.
+**Politics.** Thirteen sovereign nations, each holding one of the thirteen surviving Crown Wells, plus Tawanqar (remnant observer). They will not unite: a limited number of wells, northern nations that gain from the southern dead, old grudges, fear of Verandel's Void Host, and Veils sabotaging treaties. Ranking: 1 Volkhovar, 2 Verandel, 3 Qianlu, 4 Norhaven.
 
 **Inside threat.** The Ashen Crowns: terror network of the eleven conquered kingdoms' heirs, seeking revenge on House Aurenmark. Human enemies, monster invaders and general-class Hierarchs are in `bible/creatures.md`.
 
@@ -41,7 +41,7 @@ Kind: FACT | Owns: places, societies, institutions, daily life | Not here: speci
 - **Job gauge.** On top of shared mana, each job has its own gauge (bible/systems.md section "Job gauge"). It is not a level, a number or a bar. It builds in a different way for each job (a move, a stance, a shot) and is spent on a ready skill. On the page it is a body feeling only: the chest tightens as the gauge fills and goes loose when it is spent. A chapter never states the gauge as a figure.
 - **Aura.** The will made visible. Aura stops ordinary bullets and blades and is tiring; a fast light shot slides off it, a slow heavy slug gets through (Rill).
 - **Spirit beasts.** Every spirit beast is a mechanical magical animal, never human-shaped and with no centaur mode. Eden's [Corvine] has a mount form and an armor layer only. A knight calls it only when needed; it may come alone, with the armor, or in a combined form. Its uses are mount, armor layer, or transform (vehicle or weapon). The fight style belongs to the knight. Canon spirits and their modes are in bible/creatures.md.
-- **Forms (the awakening, bankai-like).** A Form is the rare peak state called Unbind on the page: the Tenet's one limit breaks for one to five minutes, bells ring, and the person is hollow for one to three days afterward (bible/systems.md section 14). Arc 1 shows only Seeds and Warrants of it.
+- **Forms (the awakening).** A Form is the rare peak state called Unbind on the page: the Tenet's one limit breaks for one to five minutes, bells ring, and the person is hollow for one to three days afterward (bible/systems.md section 14). Arc 1 shows only Seeds and Warrants of it.
 - **Storage of gear.** Four categories: the Void (Eden's Door), the Vault (Gate), the Stillwater (spirit beasts), and the user's own Tenet or plain physical storage (bible/systems.md). Every user keeps gear their own way (bible/equipment.md): Eden's gear lives in his void shadow; Felix's rifle rides inside his panther's shadow; Seraphine's gun lives in a red hatbox.
 
 
@@ -67,7 +67,7 @@ South of Halveren: Middle Sea, then Okarune. South-west: Ruhnmara. South-east: S
 - Invasion: about 8%, all on the south-west islands and coasts facing Ruhnmara. Jayavara is the front line there.
 
 #### Vastlund (North America analog), east across the Grey Gulf
-- Prairies, red canyons, cold north, a long western isthmus pointing toward Selvara. Its far north-east horn (the Alaska analog, called Frostreach) nearly touches Volkhovar across the Narrow Ice on the other side of the globe.
+- Prairies, red canyons, cold north, a long western land bridge toward Selvara. Its far north-east part (the Alaska analog, called Frostreach) nearly touches Volkhovar across the Narrow Ice on the other side of the globe.
 - Invasion: about 5%, the southern isthmus. Norhaven holds the Isthmus Line.
 
 #### Okarune (Africa analog), south of Halveren
@@ -75,12 +75,12 @@ South of Halveren: Middle Sea, then Okarune. South-west: Ruhnmara. South-east: S
 - Invasion: about 97%. Survivors hold only the Ashen Highlands (Mansakar's mountain fortress-plateau in the north-west, near the Sandneck) and a few walled ports on the Middle Sea.
 
 #### Selvara (South America analog), south-east
-- Was rainforest and a long mountain spine (the Skyspine).
+- Was rainforest and a long mountain range (the Skyspine).
 - Invasion: about 98%. Tawanqar holds the highest terraces of the Skyspine, supplied by Norhaven airships of griffons.
 
 #### Ruhnmara (Australia analog), south-west
 - Was red desert, reefs, eucalyptus-like silver forests. Its union of city-states fell completely by PR 61, the slow era before the Wound widened.
-- Invasion: 100%. A grey continent; the Hush's second staging ground.
+- Invasion: 100%. All grey. The Hush uses it as a second base.
 
 #### Glaceren (Antarctica analog), south pole
 - Ice over black rock. Site of the Emperor's last duel with the Dragon Sepiroth and the First Breach (the Wound).
@@ -97,24 +97,24 @@ South of Halveren: Middle Sea, then Okarune. South-west: Ruhnmara. South-east: S
 ### Nations of Elysmar (reference)
 WRITER NOTE (owner order 2026-12-01): the words "Culture: Chinese, Russian, Japanese, Indian..." below are inspiration labels for the writer only. They never appear on the page: no Earth country, people or city is named in a chapter (input/rules/world-lock.md section 1). Show a nation by its own name, clothes, food, buildings and manners.
 
-Why thirteen: a nation that can field knights must hold a Crown Well. Thirteen Crown Wells remain north of the Pale, and after 112 years of collapse and annexation (since PR 0), every surviving sovereign power holds exactly one (Volkhovar's is the largest). Small states without wells were absorbed or became vassals. The Assembly table at Solmarch has 20 seats; 7 are draped in grey for nations the Pale ate (including the Ruhnmaran Union).
+Why thirteen: a nation that can field knights must hold a Crown Well. Thirteen Crown Wells remain north of the Pale, and after 112 years of collapse and annexation (since PR 0), every surviving sovereign power holds exactly one (Volkhovar's is the largest). Small states without wells were absorbed or became vassals. The Assembly table at Solmarch has 20 seats; 7 are covered in grey cloth for nations the Pale took (including the Ruhnmaran Union).
 
 Strength order: 1 Volkhovar, 2 Verandel, 3 Qianlu, 4 Norhaven, 5 Saravant, 6 Ezharan, 7 Akizane, 8 Orduhan, 9 Brennoch, 10 Jayavara, 11 Skarnheim, 12 Aurelis See (weak army, huge influence), 13 Mansakar (remnant). Tawanqar unranked (observer, no Crown Well).
 
 #### Halveren
 1. **Kingdom of Verandel**. Feudal monarchy, House Aurenmark, King Theodric IV, capital Solmarch. Once one realm of many; the Iron King Gerulf conquered all of Halveren PR 53-68; the eleven conquered kingdoms are now duchies that still remember (Ashen Crowns). Culture: Frankish, German, Latin blend; duchies, chivalry, wine, Lumen cathedrals. Names: given, hidden middle, house. Military: 12 orders, Hallowcrest, Southern Wall, and the feared rumour of the hidden Void Host. Stance: centre of the Assembly, envied and feared since PR 93.
-2. **Commonwealth of Brennoch**. Island kingdom with a strong parliament (the Moot), off Halveren's east coast. Culture: British and Gaelic isles; clans, ballads, rain, tea-like brews. Names: given, secret hearth-name, clan. Military: best navy after Volkhovar, longbow corps. Stance: Verandel's old friend and trade rival; sends exchange students.
+2. **Commonwealth of Brennoch**. Island kingdom with a strong parliament (the Moot), off Halveren's east coast. Culture: British and Gaelic isles; clans, ballads, rain, strong herbal brews. Names: given, secret hearth-name, clan. Military: best navy after Volkhovar, longbow corps. Stance: Verandel's old friend and trade rival; sends exchange students.
 3. **Jarldom of Skarnheim**. Federation of jarls under an elected High Jarl, northern fjords. Culture: Norse and Finnic; sagas, rune-stones, sea raiders turned whale-traders. Names: given plus patronymic (-sen/-dottir style), hidden rune-name carved on a stone at birth. Military: berserker-style Tenet warriors, ice ships. History: conquered by the Iron King, freed by Theodric PR 94. Stance: neutral, grateful to Theodric, bitter toward Aurenmark blood, sells iron to everyone.
 4. **Aurelis See**. Holy city-state of the Lumen faith in Verandel's south, ruled by the Luminarch. Culture: Papal and Byzantine; icons, incense, archives. Names: clergy take a vow name; birth names sealed. Military: small Sunward Guard. History: occupied by the Iron King, freed PR 94. Stance: claims all vanished relics belong to the faith; hunts rumours of "the Vault". Dangerous to Eden.
 
 #### Kesharra
-5. **Volkhovar Empire** (No. 1). Autocracy under Empress Dragomira, capital Kremhold. Culture: Russian and Slavic; onion domes, endless winters, icon painting. Names: given, patronymic, family; the empire records every subject's soul-name in the Ledger of Souls (control). Military: Ice Legions, largest Crown Wells, far from the front. Stance: profits from others bleeding; wants Verandel weak and the Void Host's secret. Its covert unit, the Frost Hand, kidnapped Princess Seraphine in PR 106 (Eden, 12, saved her; Volkhovar denies it).
+5. **Volkhovar Empire** (No. 1). Autocracy under Empress Dragomira, capital Kremhold. Culture: Russian and Slavic; onion domes, endless winters, icon painting. Names: given, patronymic, family; the empire records every subject's soul-name in the Ledger of Souls (control). Military: Ice Legions, largest Crown Wells, far from the front. Stance: profits from others' losses; wants Verandel weak and the Void Host's secret. Its covert unit, the Frost Hand, kidnapped Princess Seraphine in PR 106 (Eden, 12, saved her; Volkhovar denies it).
 6. **Orduhan Khaganate**. Steppe confederation of clans under a Khagan elected at the Great Gathering. Culture: Mongol and Turkic; horse archers, felt tents, eagle hunters. Names: one given name plus clan; a hidden milk-name from childhood. Military: fastest cavalry alive, sold as mercenaries. Stance: buffer between Volkhovar and Qianlu, bribable.
 7. **Qianlu Dynasty** (No. 3). Imperial bureaucracy under the Jade Throne, exam-selected scholar officials. Culture: East Asian analog (writer note, never on the page); ink, rivers, examinations, ancestral halls. Names: family name first, two-syllable given; courtesy name for peers; secret infant name. Military: crossbow-mage legions, vast logistics. Stance: patient rival of Volkhovar; courts Verandel.
 8. **Akizane Imperial Isles**. Sacred emperor reigns, a council of warrior houses rules. Culture: Japanese; cedar shrines, blade schools, tea ritual. Names: family name first, adult name; hidden shadow-name given by the shrine. Military: elite duelist corps. Stance: isolationist, trades swords for wheat.
 9. **Rajmandala of Saravant**. Confederation of princely states under a Maharaja-of-Maharajas. Culture: Indian; temples, monsoon, astronomy, spice. Names: given, father's name, house or region; hidden star-name cast by astrologers. Military: war elephants armoured with wards, huge infantry. Stance: sends troops to Jayavara; resents northern hoarding.
 10. **Shahdom of Ezharan**. Shah with a council of tribal emirs. Culture: Persian and Arab; caravans, gardens, poetry, observatories. Names: given, son/daughter of father (bin/bint), tribe; hidden mother-name. Military: holds the Sandneck land bridge, desert lancers. Stance: on the front; demands Assembly aid; suspects Verandel of hiding strength.
-11. **Jayavara Maritime League**. Thalassocracy of island kingdoms under a rotating Ratu. Culture: Nusantara (Javanese, Malay, Bugis); gamelan, batik, outrigger fleets, keris-smiths. Names: often a single name plus honorific; hidden weton-name from the birth day. Military: sea front against Ruhnmara; master shipwrights. Stance: bleeding, angry, courageous.
+11. **Jayavara Maritime League**. Thalassocracy of island kingdoms under a rotating Ratu. Culture: Nusantara (Javanese, Malay, Bugis); gamelan, batik, outrigger fleets, keris-smiths. Names: often a single name plus honorific; hidden weton-name from the birth day. Military: sea front against Ruhnmara; master shipwrights. Stance: losing people, angry, brave.
 
 #### Vastlund
 12. **Norhaven Confederation** (No. 4). All of Vastlund north of the isthmus plus Frostreach; elected Chancellor and a congress of states. Culture: North American analog (writer note, never on the page); frontier towns, railroads of veinline trains, rodeos, plazas. Names: given, PUBLIC middle name, surname (Verandel finds this naive). Military: griffon cavalry, mass-produced mana arms. Stance: generous to Tawanqar, wary of Volkhovar, rivals Verandel for Assembly leadership.
@@ -146,8 +146,8 @@ Count note: 13 seats with Crown Wells = items 1-12 plus Mansakar. Tawanqar holds
 - **Qianlu Dynasty**: patient; Minister Shen Ruolan plays all sides; useful neutral.
 - **Akizane, Jayavara, Mansakar, Tawanqar**: allies with prices (arc 6, 8, 11).
 
-#### Why nations won't unite (engine of every political arc)
-Finite Crown Wells; northern profit from southern blood; fear of Verandel's Void Host; Volkhovar's ledger ambition; the Aurelis claim on relics; Lanternhouse profit from war; Veils and later Vehra sabotaging treaties.
+#### Why nations won't unite (the reason every political arc happens)
+Limited Crown Wells; northern nations gain from southern losses; fear of Verandel's Void Host; Volkhovar's ledger ambition; the Aurelis claim on relics; Lanternhouse profit from war; Veils and later Vehra sabotaging treaties.
 
 #### Enemy type per arc (each arc a different kind of enemy)
 1. Terror cell + Veil (ch 1-50).
@@ -172,7 +172,7 @@ Eden is overpowered; the reader should trust he will win. Tension comes from the
 - Known hosts are deterrents: Volkhovar's Fate-Empress (Vehra), Qianlu's Jade General (Kaelthos), Jayavara's Admiral Kirana (Thalos). Saravant hides Ishani (Niveth).
 - Succession hunts: Volkhovar's Frost Hand tracks hosts and grooms successors, then stages deaths near them. Targets: Kirana (arc 8), Rowan (arc 12), any host found.
 - Aurelis wants Ashkar "freed" from Rowan; the Isthmus Company tries to buy Kirana's contract; the Tailor stole Clara for Kaurveth; Kell, unknowing host of Want, fuels every greed scheme.
-- Once Verandel is known to hold several hosts (arc 12), the balance of power breaks and the Ten Thrones arc begins.
+- Once Verandel is known to hold several hosts (arc 12), the balance of power changes and the Ten Thrones arc begins.
 
 
 ## Institutions
@@ -181,7 +181,7 @@ Eden is overpowered; the reader should trust he will win. Tension comes from the
 ### Royal Academy of Hallowcrest (reference)
 
 #### Basics
-- Terraced plateau above Solmarch, reached by the Long Stair and a vein-stone funicular. Founded BR 288 (about 400 years ago, the year of the first victory over the Hushborn) "to forge the hands that push the grey back". The most famous academy on Elysmar; foreign exchange places are a diplomatic weapon.
+- Terraced plateau above Solmarch, reached by the Long Stair and a vein-stone funicular. Founded BR 288 (about 400 years ago, the year of the first victory over the Hushborn) "to forge the hands that push the grey back". The most famous academy on Elysmar; foreign exchange places are used as a diplomatic tool.
 - Run by the Training Command Order. Headmistress Dame Hildegard Ostwald (half-blind, dry, Liora's old friend; knows only that Eden hides strength; she does not know he is an Argentine or the Thirteenth Vigil (process/records/knowledge.md)). Vice-headmaster Halvard Strent runs daily life (beloved; the Tailor).
 - Size: about 550 students a year, about 3,300 in all across six years. Students are chosen from the whole kingdom by the Bell test, not by rank or money alone.
 - Purpose: a bond school (ikatan dinas). Qualified graduates take the knight's oath to the king at graduation (Year 6, end of term), and so join the Knight Order directly. A graduate who passes the Command year and the Crossing swears the full oath and serves the Crown in one of the knight orders for ten years. A graduate who does not qualify for the oath is released to the state bodies as a soldier or clerk and owes the Crown the same ten years in that body, not in a knight order.

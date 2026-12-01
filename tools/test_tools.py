@@ -1009,6 +1009,13 @@ def intro_tests():
     shutil.rmtree(root, ignore_errors=True)
 
 
+def docs_tests():
+    """docs_check.py: every path in the entry and role docs resolves (owner order 2026-12-01: any AI must be able to follow them)."""
+    r = subprocess.run([PY, str(TOOLS / "docs_check.py")], capture_output=True, text=True, cwd=TOOLS.parent)
+    check("docs: every path in AGENTS.md, roles and engine docs resolves", r.returncode == 0, r.stdout[-400:])
+    check("docs: AGENTS.md states the path rule for AIs", "PATH RULE" in (TOOLS.parent / "AGENTS.md").read_text(encoding="utf-8"))
+
+
 def layout_tests():
     """Standard layout (engine/layout.json, tools/layout_check.py): every novel has the same files, each with a contract header."""
     sys.path.insert(0, str(TOOLS))
@@ -1273,6 +1280,7 @@ def main():
     words_floor_test()
     world_lock_tests()
     layout_tests()
+    docs_tests()
     intro_tests()
     setting_audit_tests()
     debts_parser_test()

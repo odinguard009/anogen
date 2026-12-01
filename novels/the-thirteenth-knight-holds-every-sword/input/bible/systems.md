@@ -400,13 +400,13 @@ Pearl-white, with scales as large as shields and molten-silver eyes. Lord of Hea
 The Emperor's last echo: a tall man with his face always turned away, at a board game on a white floor that ends in nothing. Trains Eden. Refuses his name. He wants Eden to live as Eden, not as him (reveal ch 400). He is not training a successor; he is finishing.
 
 ##### 15j. Taps, Raiments and Eden's armor (details: bible/equipment.md; tricks: engine/battle.md)
-- The tap: one tap on **[Exa]**'s iron ring switches lance and tall shield; three taps and a name open the Gate for a Raiment (holy armor from the Vault). Borrowers answer the third tap with their own middle name. The word "knock" stays only inside the label **[Name Answer]**.
+- The tap: one tap on **[Exa]**'s iron ring switches lance and tall shield; three taps and a name open the Gate for a Raiment (holy armor from the Vault). Borrowers answer the third tap with their own middle name. No name uses the word "knock".
 - Umra (Thirteenth Vigil armor) is drawn from his own shadow: no Tolls, costs Frost.
 - Raiments toll; the seventh Toll Keeps a wearer forever. Eden cannot be Kept (Void); at his seventh the Emperor's essence surfaces instead.
 - Eden's own armor is Aster, Liora's masterwork, sealed black until ch 175; it evolves in stages and spends her Keeps (bible/equipment.md, bible/characters.md).
 
 #### 16. Armor: made to fight the Invaders (owner order 2026-11-25; Garo-style armor scenes)
-**Why armor exists.** Invaders (the Hush) hurt even the winner. The kill is not the danger; the aftermath is. Armor is built so a knight can fight them and walk away.
+**Why armor exists.** Invaders (the Hush) hurt even the winner. The kill is not the danger; what comes after is. Armor is built so a knight can fight them and walk away.
 | Invader | Side effect on the victor | What the armor does |
 |---|---|---|
 | Husk blood | grey rot: skin and flesh go numb, cold, then dead | sealed plate, double-sealed cuffs and gloves, ward-glazed seams |
@@ -451,15 +451,15 @@ What outclasses them (so Eden's hidden help still matters and no one is stupid):
 - Veils: aura and speed above a senior knight when they drop the face; they are built to kill knights (bible/creatures.md). A line knight facing a Veil in the open dies.
 - Grafts: Hush flesh welded on a human (Ashen Crowns): strength, regrowth and mana-rot beyond spec.
 - Sabotage: training constructs with limiters removed, poisoned wards, a lit hall: not a fair fight at the students' standard.
-- Numbers and surprise at the Ball: forty hostages stop skilled people.
+- Numbers and surprise at the Ball: forty hostages stop skilled people from acting.
 Rule for writers: a student character may lose only to something out of spec, or to a trap, or by choice; never to a plain drill. When a drill-warden or instructor beats a Year 5 student, the student fights back well and loses by experience, not by helplessness.
-Eden's cover: he acts "good, tired, unambitious". He wins the way a Year 5 rank 8 could (reading, positioning), and the circle sees the gap only in slivers.
+Eden's cover: he acts "good, tired, unambitious". He wins the way a Year 5 rank 8 could (reading, positioning), and the circle sees the gap only a little.
 
 #### 20. Eden's combat style: Lintel and Lamp (reference)
 ##### Weapons in hand
 - Left: the dark lance, short (1.5 m), held at the hip, point forward. One tap on the ring opens it into a TALL flat black shield (raised ring on the front) in one beat. Not round.
 - Right: Inead, drawn only for the final stroke: gold light, held low and back, one cut, then gone.
-- He never fights with both at full extension. One frames (the lintel), the other lights (the lamp).
+- He never fights with both at full reach. One hand blocks (the lintel); the other strikes (the lamp).
 
 ##### Stance and footwork
 - Swallow Stance: side-on, weight on the back foot, lance held at an angle. He looks bored.
@@ -550,7 +550,7 @@ Reference: Garo's Makai armor. Makai armor is kept in another realm, called by a
 | **Physical** (no realm) | Lysette's [Rill] in holsters inside her coat; Rowan's riot shield in a sleeve on his back and [Oris] on his belt; Ysolde's card case; Okoru's iron gauntlet; the Duke's hook; Hildegard's cabinet; Ishani's bead; Theodric's scabbard | Ordinary hands and places | a holster click, a hook, a drawer | none | none | anyone |
 
 #### The carry-call (Stillwater)
-A bonded knight may also send a small item through Stillwater without calling the beast. A touch opens a small rift, and only the carried item comes up; the beast stays where it rests. Felix's [Nera] is drawn this way: he puts two fingers on the floor, and the rifle comes up from his panther's pocket. The panther does not appear.
+A bonded knight may also send a small item through Stillwater without calling the beast. A touch opens a small rift, and only the carried item comes up; the beast stays where it rests. Felix's [Nera] is drawn this way: he puts two fingers on the floor, and the rifle comes up from his panther's shadow. The panther does not appear.
 
 #### Rules that every call follows
 1. **Fit.** A piece fits only its owner. Door gear fits Eden only. A Vault piece takes a borrower only when the borrower taps the ring three times and speaks their own middle name, low, to the piece alone. Nothing wakes, and no bells ring. That is the loan. An Unbind is different: a vow spoken aloud to the world (bible/systems.md, LOAN vs UNBIND).
@@ -563,7 +563,7 @@ A bonded knight may also send a small item through Stillwater without calling th
 #### Three layers of truth (keep them apart)
 - **Public:** Raiments and relics are in "the Vault" since the Night the Relics Vanished; a few still answer a named borrower. Spirit beasts are "beasts of the deep mana veins". Eden's shields and lances are his own Tenet's trick.
 - **What Eden believes:** the Door and the Gate are a rare twin-Tenet of his Argentine blood (bible/systems.md section 15). His relics answer him because he learned their names in the dream Vault. Spirit beasts are the same as the public layer. He does not yet know where Aster came from.
-- **True:** the Void is the Emperor's boundary, and its soldiers are souls who stayed (bible/creatures.md) (reveal 340, 425). The Gate is Sepiroth's (reveal 425). Stillwater lies inside the living planet, Aiwa's body, where the mother of all living things rests her fragments (bible/characters.md, reveal 770).
+- **True:** the Void is the Emperor's boundary, and its soldiers are souls who stayed (bible/creatures.md) (reveal 340, 425). The Gate is Sepiroth's (reveal 425). Stillwater lies inside the living planet, Aiwa's body, where the planet's mind keeps its spirit fragments (bible/characters.md, reveal 770).
 - Nothing in arc 2 may show the true layer.
 
 #### Placement in arc 2 (owner order: add the logic in arc 2)
@@ -593,9 +593,16 @@ The silver feather stamped inside Eden's gauntlet cuff is the mark of his mother
 
 ## Limits and costs
 
-unused
+Every power has a price. Each price is shown on the page in plain words (cold, a nosebleed, a shorter breath, a hollow day), never as a number.
+- Mana: spent by every act of power. A big tank lasts longer; it does not hit harder. Empty tank: mana-wither (cold hands, grey hair at the temples, a slow heart).
+- Aura: a drain while it is held. Bursts only for civilians and recruits.
+- Tenet: its own price, written in its row of section 8 (for example Witness: headache, then nosebleed).
+- Frost: the cost of the Vacuss Door. It numbs feeling for hours; warmth undoes it slowly.
+- Tolls: the cost of Raiments. The seventh Toll keeps the wearer.
+- Relic drain: mana each second a relic is held.
+- Unbind: one to five minutes of no limit, then the Tenet is hollow for one to three days.
 
 
 ## Levels or ranks
 
-unused
+There are no levels and no ranks of power in this world. A Bell shows the size of the mana tank only. Standing (section 17) is a description of what a person has done, not a rank. The Ladder (school order, characters.md) is a student's place in the year, not a measure of power. Two people with the same job can fight in opposite ways.

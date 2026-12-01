@@ -373,6 +373,12 @@ At age 10 Liora's Valkyrie art Keeping sealed his Gate, his Door and his memory 
 - **Sepiroth Gate** (Vault): one Vault weapon into Eden's hand or onto his body per breath. A Vault weapon in a Void soldier's hand: the soldier holds it while the Gate is open; the Gate holds for at most five minutes at a time (proposed; owner to confirm), then the Tenet is hollow for one to three days, as with an Unbind. A relic may refuse a bad cause; a soldier may not use a relic against a human (the Emperor's law).
 - **Both together** (the epic set piece): Eden opens the Door and the Gate in one breath. The shadow army wakes in the Vault's light and takes Vault weapons from the Gate. Scene and chapter are set in bible/kits.md and the arc-6 block 286-290.
 
+##### 15m. Mutations: colours of hair and eyes (owner order 2026-12-01: reveal slowly)
+- Many people who hold an ability (a Tenet, Raiment, relic or Door) have hair and irises in colours that are not common: green, blue, silver, violet, white-gold. Public reading: a family trait, or a mana side effect of the Bell.
+- Hidden truth (reveal_guard planet_rejection, explicit only from chapter 300): the planet makes its defenders from people. Abilities are the planet's reaction against the invasion, and the colours are the mark of that change. The Hush can read mana; it cannot read the colour that the planet gives.
+- Hints, in order: ch 13 (a Veil-dust survivor with white-gold hair is a Bell test case); ch 46 (Clara's green irises shift when she heals); ch 120 (a Qianlu envoy: "our Tenet-born all have colour"). Explicit explanation: ch 300 at the earliest.
+- Argentine gold eyes are a family trait; the Argentine gold is the public word for it. Nobody links it to the planet before the reveal.
+
 ##### 15l. Middle names (owner order 2026-12-01: sacred; the true reason is revealed slowly)
 - Almost everyone has a middle name. Many never speak it. It is the most sacred part of a person.
 - Public reading (what people believe until the reveal ladder allows more): a middle name is a family custom and a vow.
@@ -456,6 +462,8 @@ Rule for writers: a student character may lose only to something out of spec, or
 Eden's cover: he acts "good, tired, unambitious". He wins the way a Year 5 rank 8 could (reading, positioning), and the circle sees the gap only a little.
 
 #### 20. Eden's combat style: Lintel and Lamp (reference)
+Writer reference (owner order 2026-12-01; research notes, not canon, never named on the page): Eden's fighting blends two influences. From Sung Jin-woo (Solo Leveling): fast, precise strikes; the shadow as a place to step out of; an army that rises from shadows and obeys one man; a calm voice in a crowd. From Kishou Arima (Tokyo Ghoul): cold, economical fights; weapons made from his own power; a quiet voice before a strike. Eden's version: he never rushes, he reads first, he uses the shadow as a door, and he ends a fight with one cut. Keep his flat voice: no speeches while he fights.
+
 ##### Weapons in hand
 - Left: the dark lance, short (1.5 m), held at the hip, point forward. One tap on the ring opens it into a TALL flat black shield (raised ring on the front) in one beat. Not round.
 - Right: Inead, drawn only for the final stroke: gold light, held low and back, one cut, then gone.

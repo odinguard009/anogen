@@ -81,7 +81,7 @@ This file is the ONE power file: rules for everyone (sections 1-14, 16-19), Eden
 14. Penulis wajib memakai 10 aturan pertarungan dan daftar cek 6 butir di bawah.
 15. Setiap kekuatan yang muncul pertama kali wajib dijelaskan (rupa, cara pakai, efek, batas).
 16. Serangan khas tiap tokoh ditulis sebagai label tebal **[Nama]** saat serangan terjadi (bagian 13). Maksimal 1-2 per bab.
-17. Kebangkitan puncak bernama UNBIND (bagian 14): langka, mahal, bukan peringkat. Dipicu keyakinan yang dipilih lagi dengan harga nyata, lalu menyebut nama tengahnya sendiri dengan keras. Contoh: Eden = Evrin (bab 590), Lysette = Auda (bab 141), Valerius = Esk (bab 194).
+17. Kebangkitan puncak bernama UNBIND (bagian 14): langka, mahal, bukan peringkat. Dipicu keyakinan yang dipilih lagi dengan harga nyata, lalu menyebut nama tengahnya sendiri dengan keras. Contoh: Eden = Evrin (bab 330, owner order 2026-12-01), Lysette = Auda (bab 141), Valerius = Esk (bab 194).
 18. "Door" dan "Gate" hanya nama. Kekuatan Eden yang sebenarnya: (a) memerintah jutaan ksatria bayangan (Legiun Tidur, kekuatan Kaisar Void, mirip pasukan bayangan Solo Leveling), (b) memanggil senjata apa pun di Vault (kekuatan sang Naga). Lihat bagian 15.
 19. Armor dibuat untuk melawan Invader (Hush) supaya pemakainya tidak terkena efek sampingnya: darah beracun, bisu, kabut ingatan, dingin. Memakai armor adegan besar seperti Garo: panggil, plat menutup, helm terakhir, ada batas waktu (Tolls). Lihat bagian 16.
 
@@ -310,32 +310,16 @@ The plain word for the state is **Form**. This is our own name for the "domain /
 - **Full Form**: the middle name is said aloud as a vow, bells ring, the limit breaks for one to five minutes, then the Tenet is hollow for one to three days. Label **[Unbind: Form name]**.
 Arc 1 gives Seeds and Warrants to the whole circle; Full Forms stay on their canon dates below. A Warrant never heals death, never undo the past, and never replaces the later Full Form.
 
-| Person | Unbind / Form | Idea (one sentence) | Conviction | Cost | First shown |
-|---|---|---|---|---|---|
-| Eden | Evrin | the Void wrap opens and the planet reads him whole: his doors no longer need an edge, and any door can lead to the Vault | "I am Eden, not a weapon; I choose to be seen" | the Refusal touches him while it lasts: a white streak of hair and a fever; it brings the Emperor's ending closer | ch 590 |
-| Lysette | Auda | a replay becomes solid: the past moment stands again where it happened and everyone can see and touch it | the truth must be seen, even when it hurts her | she loses that moment from her own memory | ch 141 |
-| Valerius | Esk | his rulings bind people, not only space ("You will not lift that sword") | law protects the weak, even against the crown | every ruling binds him too; each Unbind adds one lie he can never say | ch 194 |
-| Rowan | Tirra | a street becomes daylight at night: no Hushborn can stand in it | nobody gets left behind | he forgets one night of his life | ch 230 |
-| Felix | Vant | his allies hear the paths too; arrows follow a path around corners | "I stay, by choice" | deaf for a day; forgets one road home | ch 238 |
-| Seraphine | Rinn | anyone she has touched once can be swapped with anyone else in the hall | she laughs so others can breathe | she cannot lie while it lasts, and must answer any question asked | ch 330 |
-| Clara | Ressa | the ground around her turns green: wounds close for all who stand on it | no one bleeds alone | she feels every wound at once | ch 226 |
-| Okoru | Imbri | everything in a ring around him is bound in place unless he allows it to move | a teacher never leaves a student behind | his one arm goes dead for a week | old story ch 39; on page ch 296 |
-| Duke Aldous | Durn | for the deadline he names, the target's time runs slow | the family is never left alone again | a missed deadline ends it and takes a finger (he lacks two after 200) | ch 193 |
-| Ilsabet Rorke | Ruun | the ground freezes into a field where nothing slides or falls | she fights fair, even for a wrong cause | her graft deepens | ch 285 |
-| Archduke Halberg | Kolv | his banner becomes a wall his soldiers cannot break from | Verandel must be great again | his men cannot retreat even when they should | ch 194 |
-| Count Belozerov | Sorn | his puppets fight with his own skill | the world killed the Empress; he will own it | cuts his own years | ch 693 |
-| Ysolde Lisle | Sorya | every card in her hand shows the same minute of the future | a record kept honestly is a promise kept | she loses one whole day from her memory | ch 480+ |
-| Dame Hildegard | Nell | the room goes still and every hidden thing stands where it is | a blind eye still sees what is placed in front of it | her remaining sight goes for a day | ch 530+ |
-| Ishani | Vesha | one summoning circle holds every spirit in the hall | no one sleeps alone if she can help it | she cannot sleep for a week | ch 610+ |
-| King Theodric IV | Orun | a promise made in the hall binds every soldier to keep it | a king's word is the last wall | he feels every wound of his men for a day | ch 700+ |
-No Unbind: the Tailor, Nihl, the Pillars, Kell, Dragomira (her god power is a Throne, not an Unbind). The Queen of Volkhovar is a god-host, not an Unbind-holder.
+Owner order 2026-12-01 (newest governs): ONLY the main people have an Unbind, each between chapter 201 and chapter 350. The one table is in bible/kits.md, section "Unbind and the Pillars". The older per-person table that stood here (with chapters 141-794 and non-main names) is withdrawn; its non-main entries (Halberg, Belozerov, Ilsabet Rorke, Kell, Dragomira and the others) have NO Unbind in the story.
+The Tailor, Nihl, the Pillars, Kell and Dragomira have no Unbind (Dragomira's god power is a Throne, not an Unbind).
 
 #### 15. Eden's two real powers (owner order 2026-11-25: "Door" and "Gate" are only NAMES)
 Odin's original plan is the truth. The words Door and Gate stay in the book as names, but this is what the powers ARE.
 **A. The Emperor of Void's power = the Shadow Legions (name: Melsche Door).**
+- (Name on the page: **[Vacuss Door]**, owner order 2026-12-01. "Melsche Door" is the Emperor's own name for the same power and is used only in Emperor-era lore.)
 - Eden commands shadow knights: black soldiers in plain dark plate with a white thread where a face should be. In the full plan there are nine legions of about a million each (the Sleeping Legions). Think of an army that lives in the dark and answers one man.
 - He calls them out of any shadow big enough to hold them, and they go back into shadow when released. They hear his orders as a shared mind: a thought, a short word or a hand sign is enough. He fights as a general first and a duellist second (the brief: "narrates fights like a tactician").
-- Scale on the page: at the start he can call one to forty (the First Legion is unlocked; he has never woken more than forty). A mass waking of 10,000 comes at ch 248; more legions later (see bible/systems.md section 15 and the ladder). The Ten Pillars are the named commanders (Vesk, Gorrath, Mirelle now).
+- Scale on the page (owner order 2026-12-01, the current model is in 15k below): at the start he commands 100 soldiers and three Pillars (Vesk, Gorrath, Mirelle). Each Pillar he opens adds 100 soldiers. The pool behind them is millions; he can command only what his Pillars and his opened access allow.
 - Rules: (1) the knight rises from a shadow as large as the unit; (2) each knight costs a little mana per minute, a Pillar costs a lot, a whole legion needs a day and a huge shadow (a city at dusk, a storm, an eclipse); (3) the Emperor's law: they never kill humans (they disarm, drive back, wall off); against Hushborn they kill freely; (4) what hurts them is felt by Eden as cold; (5) deep use brings the Frost; (6) light kills the exit: no shadow edge, no army.
 - The shadow DOORS seen on the page (dropping a Veil into a cellar, book-sized doors for Mirelle's blade) are the same power seen small: a shadow door is the exit and the road of his army. They are not a separate power.
 **B. The Dragon's power = the Vault (name: Sepiroth Gate).**
@@ -378,11 +362,16 @@ At age 10 Liora's Valkyrie art Keeping sealed his Gate, his Door and his memory 
 - The dream of endless war: the Emperor's memories of aeons of war across worlds, leaking as the seal thins. Suffocating. Quiet only near Lysette (reason ch 205).
 - Later forms: Doorstep (shadow-to-shadow step in sight, ch 70); Threshold (close a door on an attack and swallow it, ch 180); Throne Door (the Emperor's true form, ch 400).
 
-##### 15e. The Ten Pillars (unlocked from lowest rank up)
+##### 15e. The Thirteen Pillars (owner order 2026-12-01: 13 Pillars, the strongest and most loyal of the Emperor; the full table is in bible/kits.md, section Pillars)
 - X Vesk, the Lantern-Eyed: scout, shadow-disguises, sarcastic. Unlocked.
 - IX Gorrath, the Bastion: giant shield-knight, gentle, bad liar, does all the Thirteenth Vigil "voices". Unlocked.
 - VIII Mirelle, the Quiet Blade: duelist, nearly silent. Unlocked.
-- VII Hald, the Last Archer: ch 80. VI Sefa, Cartographer of Doors (long-range travel): ch 240. V Lysandre, the Mender (heals wounds and Frost): ch 300. IV Kaedros, the Siegebreaker: ch 350. III Ombrevar, Warden of the Deep Ranks (general): ch 380. II Oriane, the Herald (strategist; first to guess what Eden is): ch 410. I Nihl, the First: appears ch 390 calling Eden a usurper; his betrayal is a test (reveal ch 515); ally after.
+- VII Hald, the Last Archer: opened ch 80. VI Sefa, Cartographer of Doors: ch 240. V Lysandre, the Mender: ch 300. IV Kaedros, the Siegebreaker: ch 350. III Ombrevar, Warden of the Deep Ranks: ch 380. II Oriane, the Herald: ch 410. I Nihl, the First: calls Eden a usurper at ch 390; his betrayal is a test (reveal ch 515). XI, XII and XIII are not named in canon before this order; their names and openings are in kits.md (unopened until the Throne of Nothing, arc 16-17). ally after.
+
+##### 15k. Eden's two powers: limits and costs (owner order 2026-12-01; these limits are required, not optional)
+- **Vacuss Door** (shadow): soldiers at once: 100 now, plus 100 for each Pillar opened (Vesk, Gorrath, Mirelle now). Each soldier costs a little mana per minute; each Pillar costs a lot. A soldier stays only inside a shadow within 30 steps of Eden (proposed; owner to confirm). Above 100 soldiers in one fight: Frost (the cold that numbs feeling for hours). Every soldier wears black armor, always.
+- **Sepiroth Gate** (Vault): one Vault weapon into Eden's hand or onto his body per breath. A Vault weapon in a Void soldier's hand: the soldier holds it while the Gate is open; the Gate holds for at most five minutes at a time (proposed; owner to confirm), then the Tenet is hollow for one to three days, as with an Unbind. A relic may refuse a bad cause; a soldier may not use a relic against a human (the Emperor's law).
+- **Both together** (the epic set piece): Eden opens the Door and the Gate in one breath. The shadow army wakes in the Vault's light and takes Vault weapons from the Gate. Scene and chapter are set in bible/kits.md and the arc-6 block 286-290.
 
 ##### 15f. The Sleeping Legions (the "Void Host" the world fears)
 Every soldier is a Void Knight: a soul in black armor, never living (bible/creatures.md).

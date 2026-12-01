@@ -36,7 +36,7 @@ Veil, Husk, Hushborn, Choir, Stalker, Mawgate, Hierarch, Ashen Crown, Cinder, Em
 
 ## 6. Gear names and labels
 
-Gear names are short, one to three syllables, and do not translate into English. **[Exa]**, **[Inead]**, **[Thessa]**, **[Umra]**, **[Aster]**, **[Rill]**, **[Oris]**, **[Nera]**, **[Kest]**, **[Liss]**, **[Mora]**, **[Tuun]**, **[Garr]**, **[Nyn]**, **[Iri]**, **[Veth]**, **[Tamu]**, **[Sevar]**. Full cards: `input/bible/equipment.md`.
+Gear, technique and ability names are one to three words (owner order 2026-12-01: the one-word rule is withdrawn). Each name is short, plain and sounds like a name, not a sentence. Keep the words as given; do not translate them into English unless the owner gives the English form. **[Exa]**, **[Inead]**, **[Thessa]**, **[Umra]**, **[Aster]**, **[Rill]**, **[Oris]**, **[Nera]**, **[Kest]**, **[Liss]**, **[Mora]**, **[Tuun]**, **[Garr]**, **[Nyn]**, **[Iri]**, **[Veth]**, **[Tamu]**, **[Sevar]**. Full cards: `input/bible/equipment.md`.
 
 Write a hyphen only where canon has one: Ward-plate, mana-lock, mana-stone, veinline, vein-steel, bellwire. Do not invent new hyphens. "PR 112", "Form 13-B" and "13-B" keep their capitals and numbers.
 

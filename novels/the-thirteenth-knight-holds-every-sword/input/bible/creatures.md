@@ -233,7 +233,7 @@ Colossus skirmishes also at 223 (a Wallbreaker at the Teeth), 296 (Ashen Highlan
 #### What they are
 - The **Thirteen Knights** are the black knights of the Emperor of Void, Melchsee. They stood with him in the last war across the worlds, before the Void sealed.
 - They are **NOT living people**. Each is a SOUL. A soul was either trapped in Melchsee's power when the Void closed, or it CHOSE to stay inside the Void and its Door (the Melsche Door, bible/systems.md section 15) rather than pass on. Nothing that lives can be made a Void Knight; only a soul can stay.
-- **Melchsee, the Emperor of Void, is one of them.** He wears the same black armor as the Thirteen. He is their lord and the last of their circle, and he is also the soul that gave itself to unborn Eden (PR 93).
+- **Melchsee, the Emperor of Void, is their lord and is NOT one of the Thirteen Pillars** (owner order 2026-12-01; the earlier wording counted him among them). He wears the same black armor as the Pillars. He is the soul that gave itself to unborn Eden (PR 93).
 
 #### The armor
 - **Every Void Knight wears black armor at all times.** This includes the Thirteen, Melchsee himself, the Tutor (Melchsee's echo), the Ten Pillars, and every soldier of the Sleeping Legions. No Void Knight is ever shown without armor: not in battle, not at rest, not in sleep, not in Eden's dream.
@@ -252,8 +252,9 @@ Colossus skirmishes also at 223 (a Wallbreaker at the Teeth), 296 (Ashen Highlan
 The public knows the Black Thirteen only as a half-believed legend: thirteen black knights from the old war who come out of the dark when the Wall is in danger. Nobody can name them. The legend is the first thing a child hears about the Void Knights. Sightings in the lower city are blamed on the Thirteenth Vigil (Eden's secret group).
 
 #### The Ten and the Three
-- **Ten of the Thirteen serve Eden as the Ten Pillars:** Vesk, Gorrath, Mirelle, Hald, Sefa, Lysandre, Kaedros, Ombrevar, Oriane, Nihl. The Ten live in Eden's Door, and they never remove their armor.
-- **Three of the Thirteen have not yet answered Eden.** They stay in the Void until the Throne of Nothing (arc 16-17). The writer may use them as a late reveal, and they still wear black armor when they appear.
+- **The Thirteen Pillars** (owner order 2026-12-01): the strongest and most loyal of the Emperor's subordinates. The full table (number, name, armor, weapon, ability, opening chapter, soldiers added) is in bible/kits.md, section Pillars. They live in Eden's Door and never remove their armor.
+- **Opened at the start:** Vesk (X), Gorrath (IX), Mirelle (VIII). Later openings: Hald (VII) ch 80, Sefa (VI) ch 240, Lysandre (V) ch 300, Kaedros (IV) ch 350, Ombrevar (III) ch 380, Oriane (II) ch 410, Nihl (I) ch 390 as a rival who becomes a test (reveal ch 515).
+- **Three are not yet opened:** XI, XII and XIII (names in kits.md). They stay in the Void until the Throne of Nothing (arc 16-17).
 - **The Tutor is not one of the Thirteen.** He is Melchsee's echo: a soul of the Emperor's own circle, who teaches Eden in the dream. He always wears black armor.
 
 #### Rules for the page

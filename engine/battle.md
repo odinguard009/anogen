@@ -65,3 +65,10 @@ Use these phases in order. Each phase is at least one real paragraph of action.
 ## 5. Checks
 - `tools/check_chapter.py` `battle_check` (every chapter): action words below 900, fewer than 5 exchanges, missing `phases=` or `cost=` in the outline card.
 - A `battle_clarity` self-score below 8/10 fails the scene; an anticlimax (no turn, no cost, a finish under 120 words) is an automatic FAIL.
+
+## 5. Named techniques and battle length (owner order 2026-12-01; permanent)
+- Every exchange in a battle uses a named technique when the fighter has one. The technique is written in bold brackets with its label (**[Name]**), and at first use it gets a full description: what it looks like, what the body does, what it does to the target, and its limit (first-use rule, systems.md section 13). Techniques are the spectacle; a battle is not only "he swung".
+- Gear and abilities are named too. Every knight has named armor that covers the whole body at once, named weapons and a named ability (bible/kits.md). Battles show those names when they act.
+- Battles are long. A major battle runs at least two chapters and up to three (section 3). Each chapter of a battle ends on a reversal or a cost. A battle's chapters must not be summarised in one line; the phases of section 2 are each a real paragraph.
+- Length of one chapter stays 2000-2500 words (novel rule E4, owner's plain words only). Longer battles come from more chapters, not from longer chapters.
+- The outline of every battle chapter carries `phases=...; cost=...` (section 3) and a `card:` line. A battle with a named technique in each phase is the default; a fight without one is a skirmish and must be short.

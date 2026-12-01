@@ -4,7 +4,7 @@ Kind: FACT | Owns: rules and roles of fighting; fight cards | Not here: general 
 
 ## Cast combat, part 1
 
-### Cast combat styles, part 1: the main circle (reference). Retainers and Eden: bible/systems.md section 20.
+### Cast combat styles, part 1: the main circle (reference). Pillars and Eden: bible/systems.md section 20.
 Each entry: theme | stance and rhythm | tactics | signature moves | weakness | growth (chapters) | with/against Eden | spotlight fights (Eden not the star).
 
 #### Lysette Hollen: "the Ledger of Wrongs" (Witness)
@@ -17,13 +17,13 @@ Theme: tracking. Mana-lock sniper rifle [Nera], a knife, traps. Trail shows the 
 Theme: law. Longsword and Verdict: a spoken ruling becomes force ("This line is not crossed." becomes a wall). Square stance, textbook perfect; rhythm of a judge: deliberate, then final. Tactics: rules the battlefield into shapes. Signatures: Injunction (a wall), Sentence of Silence (mutes a Choir for one breath), Karum Ruling (with the Karum, 247). Weakness: rigid; every ruling costs breath and he can be baited into over-ruling. Growth: duellist (1-200); field commander at the Teeth (201-250); learns to rule less and trust more (330); fights Vehra inside himself (545-793). With Eden: rival in arc 1 (16-18), shield-brother from 194. Against Eden: 585 strained duel under Vehra, Eden holding back. Spotlight: 247 holds the breach; 636 holds the Teeth alone; 793 binds a god.
 
 #### Seraphine Aurenmark: "the Masquerade" (Mischief)
-Theme: misdirection. A compact submachine gun in a red hatbox, illusions and swapped positions. Light, dancing, laughing; rhythm of a joke: set-up, set-up, punchline. Tactics: makes enemies fight the wrong person. Signatures: Switcheroo (swaps herself and a target), Curtain Call (a false Seraphine takes the hit), Vael Bow (330). Weakness: shallow mana; illusions fail against honest light. Growth: duellist-prankster (1-150); envoy who fights only when she must (151-500); the Speaker's guard-breaker in council halls (500+). With Eden: the swap that gets him into the Assembly hall (149). Spotlight: 106 escapes Belozerov's agents through a ballroom; 330 survives an assassination mid-speech; 658 smuggles Valerius out of a puppet city.
+Theme: misdirection. A compact submachine gun in a red hatbox, illusions and swapped positions. Light, dancing, laughing; rhythm of a joke: set-up, set-up, punchline. Tactics: makes enemies fight the wrong person. Signatures: Switcheroo (swaps herself and a target), Curtain Call (a false Seraphine takes the hit), Lume Bow (330). Weakness: shallow mana; illusions fail against honest light. Growth: duellist-prankster (1-150); envoy who fights only when she must (151-500); the Speaker's guard-breaker in council halls (500+). With Eden: the swap that gets him into the Assembly hall (149). Spotlight: 106 escapes Belozerov's agents through a ballroom; 330 survives an assassination mid-speech; 658 smuggles Valerius out of a puppet city.
 
 #### Ishani: "Sleepwalker" (Niveth host)
 Theme: dreams. No weapon; a silver stylus she draws with. Puts people to sleep within sight; reshapes dreams. Fights lazily, lying on a wall. Tactics: wins before the fight starts. Signatures: Lullaby Line (a row of soldiers asleep standing), the Paper Door (draws a door in a dream that opens for real), Duck Storm (comic). Weakness: cannot sleep herself; exhaustion, hallucination. Growth: prankster (115-500); revealed host (505); dream war general (505-510, 675-680); fights Vehra inside Valerius (550-585). With Eden: hosts his team inside dreams. Spotlight: 507 a whole battle in a dream; 678 frees an army from puppet threads in their sleep.
 
 #### Rowan Tallis: "Dawn Hand" (Dawnbreak, Ashkar)
-Theme: sunrise. Riot baton and riot shield; light that burns Hushborn. Open, honest stance, charges first; rhythm of a sunrise: slow, then everywhere. Signatures: First Light (burst), Noonbringer (470: a sun-disc that cleanses a valley), Long Shadow (his light throws hard shadows Eden can use). Weakness: predictable; drains warmth and memory of night. Growth: brave kid (1-200); commander who doesn't shine (250); Ashkar's host (470+). With Eden: light makes doors (499). Spotlight: 47 holds students beside Clara; 271 Selu at dusk; 520 Ashkar speaks through him.
+Theme: sunrise. Short sword [Oris] and riot shield [Sunward]; light that burns Hushborn. Open, honest stance, charges first; rhythm of a sunrise: slow, then everywhere. Signatures: First Light (burst), Noonbringer (470: a sun-disc that cleanses a valley), Long Shadow (his light throws hard shadows Eden can use). Weakness: predictable; drains warmth and memory of night. Growth: brave kid (1-200); commander who doesn't shine (250); Ashkar's host (470+). With Eden: light makes doors (499). Spotlight: 47 holds students beside Clara; 271 Selu at dusk; 520 Ashkar speaks through him.
 
 #### Clara Belmont: "Wellspring" (Myrrhen)
 Theme: mending. Staff and healing; later mends land and wells. Calm, rooted; rhythm of breath. Signatures: Stitchless Heal, Green Line (living ground Husks cannot cross), Wellspring (498). Weakness: feels every wound she heals. Growth: healer (1-227); lost to the Hush (228-480); Wellspring host (480+). Spotlight: 47 wounded shielding Rowan; 498 first green grass; 780 Myrrhen speaks.
@@ -54,7 +54,7 @@ Bertram: teaspoon, garrotte, and silence; a door opens and someone is simply gon
 #### The Tutor (Melsche's echo)
 A soul of the Void, always in black armor (bible/creatures.md). Never fights Eden for real; spars on the board's edge with a single shadow-cane, showing the form Eden needs next. Rhythm of a chess master. Spotlight: 720 shows Eden the Throne by fighting him one last time.
 
-#### Ten retainers: see bible/systems.md section 20. Gorrath (tower shield, voices) gets spotlights at 23, 622 and 744 (holds a collapsing road alone).
+#### The opened Pillars: see bible/systems.md section 20. Gorrath (tower shield, voices) gets spotlights at 23, 622 and 744 (holds a collapsing road alone).
 
 #### Admiral Kirana (Thalos): "Tidecall"
 Curved sea-blade and command of currents and storms. Wide sailor's stance on a deck that never stays still. Tactics: makes the sea choose sides. Weakness: sickens away from salt water. With Eden: storm shadows for his doors (248), troughs for doors (356, 618). Spotlight: 370 survives a succession hunt by drowning the assassins' boat; 618 Gravemother.

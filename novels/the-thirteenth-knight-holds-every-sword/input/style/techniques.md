@@ -49,7 +49,7 @@ Format: `name | owner | first on page ch N | described: yes/partly/no | limit sh
 
 #### Planned first uses added 2026-11-29 (owner order)
 
-- Class and job in plain words, then job gauge | ch 2, 4, 6, 11, 31 | yes (one body-feeling sentence each, see index.md point 2) | yes (not a level or number)
+- Class and job in plain words, then job gauge | ch 2, 4, 6, 11, 31 | yes (one body-feeling sentence each, see bible/systems.md, job gauge) | yes (not a level or number)
 - Spirit beast: Okoru's brass bear mark on the iron forearm | ch 4 | yes (three claw lines, seen only; the bear is mechanical and not called) | n/a
 - **[Rill]** (Lysette's left short black gun, washed-out grip, one notch on the left grip) | ch 4 | planned | short range; slow to draw; one heavy slug per gun
 - **[Tesk]** (Lysette's right short black gun, washed-out grip, no notch) | ch 4 | planned | the same limit as [Rill]; the two guns are fired one after the other, never together

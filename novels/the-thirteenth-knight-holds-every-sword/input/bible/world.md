@@ -33,7 +33,7 @@ Kind: FACT | Owns: places, societies, institutions, daily life | Not here: speci
 
 **Public order rule (2026-11-29).** The public knows the Pale, the Wall, the silence and "bad luck". It does not know that invaders wear human faces. Veil and graft reports go into sealed Form 13-B. Panic would empty food lines, start a run on the wells and hand the Ashen Crowns proof of the hidden Void Host. Newspapers write "lawlessness", never "Veil". This is why the Vigil works in one quiet room with no witnesses.
 
-**Grand scale without a tour (2026-11-29; relaxed 2026-12-01: one scale cue per chapter is the FLOOR, a second big image is allowed; see world-lock.md section 6).** Elysmar is huge and the invasion is old, but a chapter shows ONE object and ONE reaction: a supply truck taking a minute to pass one gate, a veinline train crossing a continent in a day, a minister stopping his hand on a map, a silhouette on the horizon. Never a list of wonders, never a guidebook paragraph. At most one grand image per chapter, tied to what the character needs. Arc 1 slots: ch 1, 20, 28, 31, 34, 50 (index.md point 6).
+**Grand scale without a tour (2026-11-29; relaxed 2026-12-01: one scale cue per chapter is the FLOOR, a second big image is allowed; see world-lock.md section 6).** Elysmar is huge and the invasion is old, but a chapter shows ONE object and ONE reaction: a supply truck taking a minute to pass one gate, a veinline train crossing a continent in a day, a minister stopping his hand on a map, a silhouette on the horizon. Never a list of wonders, never a guidebook paragraph. At most one grand image per chapter, tied to what the character needs. Arc 1 slots: ch 1, 20, 28, 31, 34, 50.
 
 #### Places in detail (owner order 2026-12-01: every scene gets the place, time, light, sound and one concrete object)
 - **The Old Observatory roof (Hallowcrest).** A flat roof five floors above the yard. Grass in November, green where it should be brown. A dwarf apple tree with four brown leaves; four herb beds with wet soil; a broken telescope as long as a boat, its tube cracked and green with rust. Iron rail on three sides; the fourth side is the roof door with a black sign: ROOF CLOSED TO STUDENTS. Morning light comes low over the city; the bell of the yard and the veinline train are the only sounds.
@@ -42,7 +42,7 @@ Kind: FACT | Owns: places, societies, institutions, daily life | Not here: speci
 - **Silverfell (the Argentine palace).** Grey stone on a lake two days north of Solmarch. Tall windows in grey frames; a long gravel drive; frost on the lake in winter; the smell of wood smoke and fish. The west court has a fountain with a bronze heron. The Duke's study has a hook on the back wall for his axe [Garr].
 - **The Wall (Southern Wall on the Teeth).** A black stone line on a cliff. Wind off the sea, grey dust in the cracks, the constant tick of frost on iron. The watch towers have wide slit windows and cold braziers. Below, the camp lights are small and yellow.
 
-#### Battle system: jobs, mana, gauge, spirits and Forms (world-bible summary, owner check 2026-11-29)
+#### Battle system: jobs, mana, gauge, spirits and moves (world-bible summary, owner check 2026-11-29)
 - **Jobs.** Every knight and mage has one registered job with a unique name (Silent Assassin, Dragon Knight, Red Blade, Paladin, and the rest in bible/systems.md). A job sets the armor shape, the weapon and where its mana core sits.
 - **Mana.** Shared power for everyone (bible/systems.md section 18). It is drawn from the planet's veins and held in a core. Mana is what loads guns, lights lamps, powers armor and feeds Chill and Tolls.
 - **Job gauge.** On top of shared mana, each job has its own gauge (bible/systems.md section "Job gauge"). It is not a level, a number or a bar. It builds in a different way for each job (a move, a stance, a shot) and is spent on a ready skill. On the page it is a body feeling only: the chest tightens as the gauge fills and goes loose when it is spent. A chapter never states the gauge as a figure.
@@ -173,7 +173,7 @@ Limited Crown Wells; northern nations gain from southern losses; fear of Verande
 17. Divine finale: Vehra and Kaurveth (751-800). (Arcs 14-16 are Titanfall, Ledger, Void Road.)
 
 #### Victory rule (every arc)
-Eden is overpowered; the reader should trust he will win. Tension comes from the path and the price: what he must reveal, whom he must shield, which rule he must keep, what it costs (power, memory, trust, standing, injury, bonds, principles). He prepares, plans and strains; no fake last-second rescues. Battle mix per arc: arcs-3.md.
+Eden is overpowered; the reader should trust he will win. Tension comes from the path and the price: what he must reveal, whom he must shield, which rule he must keep, what it costs (power, memory, trust, standing, injury, bonds, principles). He prepares, plans and strains; no fake last-second rescues. Battle mix per arc: outline/series.md, Rules.
 
 #### God-hosts in politics (bible/creatures.md)
 - Known hosts are deterrents: Volkhovar's Fate-Empress (Vehra), Qianlu's Jade General (Kaelthos), Jayavara's Admiral Kirana (Thalos). Saravant hides Ishani (Niveth).
@@ -200,7 +200,7 @@ Eden is overpowered; the reader should trust he will win. Tension comes from the
 - Year 5 Field: five-student squads; Winter Rotation on the Southern Wall (live Hushborn, supervised).
 - Year 6 Command: lead younger squads, Assembly honor guard, the Crossing (a night on the Teeth beyond the Wall). Graduation at 19-20 (Eden 20); postings the same month to the front or as squire-knights to an order.
 - Failed years are repeated. The Twentieth Rule: no student may remain enrolled past their 20th year (expelled on their 21st birthday). Dropouts usually go to the Wall as common soldiers.
-- Eden: entered PR 108 at 14; now Year 5 at 18; graduates end of Year 6 (ch 200, 26 June PR 114) at 20. Year 5 = arcs 1-2 (ch 1-100); Year 6 = arcs 3-4 (ch 101-200). All dates: bible/calendar.md (it wins).
+- Eden: entered PR 108 at 14; now Year 5 at 18; graduates end of Year 6 (ch 200, 26 June PR 114) at 20. Year 5 = arcs 1-2 (ch 1-100); Year 6 = arcs 3-4 (ch 101-200). All dates: bible/timeline.md (it wins).
 - Summer Posting (every student, three weeks each July-August before Years 3, 4 and 5, on the Wall or an escort route) plus Year 4 convoy escorts give each Year 5 real combat history before ch 1: standing and numbers in bible/systems.md section 17. Year 5 students are at or above line-knight standard; the Ten are the best 10 of 400.
 
 #### Ranks, exams, life
@@ -214,7 +214,7 @@ Eden is overpowered; the reader should trust he will win. Tension comes from the
 The Old Observatory's roof garden: grass, a dwarf apple tree, herb beds, a broken telescope. Lysette tends it at dawn and cries there when she must. Eden sleeps there most days under Ostwald's quiet permit (on paper: "medical exemption"). Neither knew the other used it until ch 1.
 
 #### Key staff
-- Tesfane Okoru: Arms and Field instructor, Year 5 Lance supervisor; one-armed Mansakar refugee; Tenet Stitch.
+- Tesfane Okoru: Arms and Field instructor, Year 5 Squad supervisor; one-armed Mansakar refugee; Tenet Stitch.
 - Professor Ilse Brandmeier: Spell Grammar, terrifying, comic foil.
 - Halvard Strent: History of the Breach; hums an old lullaby while grading; never stands directly under lamps.
 

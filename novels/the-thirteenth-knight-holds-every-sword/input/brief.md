@@ -29,7 +29,7 @@ Kind: ORDER | Owns: the owner's original request and size limits, in the owner's
 - Detailed, exciting, varied. Different tactic, terrain and stake each time.
 - Eden commands shadow soldiers and gives them clear orders; see bible/systems.md 15b. No human is killed by them.
 - Lysette fights with TWO SHORT GUNS, not batons (owner order 2026-11-29). **[Rill]** places a heavy slug where Witness showed the spot; the gun never decides the fight.
-- Exa opens into a TALL IXA-style shield, not a round one. Owner additions: input/bible/index.md; gear: input/bible/equipment.md; enemies: input/bible/creatures.md; letters and grammar: input/style/capitalization.md.
+- Exa opens into a TALL IXA-style shield, not a round one. Gear: input/bible/equipment.md; enemies: input/bible/creatures.md; letters and grammar: input/style/capitalization.md.
 
 ## Premise, protagonist and world (settled)
 - Premise / seed idea: Owner's idea, developed in input/bible/premise.md and input/outline/series.md (invaded 3x-Earth world, Hallowcrest academy, secret Thirteenth Vigil).

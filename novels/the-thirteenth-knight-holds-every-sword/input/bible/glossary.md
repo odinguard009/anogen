@@ -67,7 +67,8 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Bodil
 - Brandmeier
 - Brann
-- Brann Okafor-Dunst
+- Piet
+- Piet Okafor-Dunst
 - Breach
 - Brennoch
 - Brisa
@@ -334,8 +335,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Commissioner
 - Lament
 - Seam Cut
-- Lance
-- Lance Fourteen
+- Squad Fourteen
 - Squad Nine
 - Squad One
 - squads
@@ -383,7 +383,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Mansa
 - Mansakar
 - Marchmont
-- Marchmont Lance
+- Marchmont Squad
 - Maren
 - Margery
 - Marsh
@@ -590,7 +590,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Tawanqar Highland Commonwealth
 - Teeth
 - Ten
-- Ten Pillars
+- Thirteen Pillars
 - Ten Sovereigns
 - Ten Thrones
 - Tenet
@@ -647,6 +647,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Uncle
 - Undercroft
 - Vael
+- Lume
 - Valdis
 - Valerius
 - Valerius Aurenmark
@@ -676,6 +677,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Void Host
 - Void Road
 - Void's Son
+- Vorn
 - Volkhovar
 - Volkhovar Empire
 - Vos
@@ -752,7 +754,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 
 #### People and ranks
 - Ladder = the school's list of the best students in the year (1 is best).
-- Lance = a team of five students.
+- Squad = a team of five students.
 - Committee = the students who check rules, attendance and curfew.
 - Vice-chair = the second in command of the Committee.
 - Prefect = a student who helps the teachers.
@@ -872,7 +874,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 | spirit form | a spirit beast's base form, mount, armor layer, or transform (vehicle or weapon); the beast is never human-shaped and has no centaur mode |
 
 #### Capital letters (short rule)
-Named gear, powers, techniques, jobs, classes and Forms are always **[Name]** in bold brackets, in narration and in dialogue. Common nouns stay lowercase: knight, job, class, gauge, mana, aura, group. Creature kinds keep capitals: Veil, Husk, Hushborn, Choir, Stalker, Mawgate, Hierarch. "Door" alone is never the power; write "a black opening" or Vacuss Door. Tap is the movement; knock is only a real door or [Name Answer]. Full rules: input/style/capitalization.md.
+Named gear, powers, techniques, jobs, classes and moves are always **[Name]** in bold brackets, in narration and in dialogue. Common nouns stay lowercase: knight, job, class, gauge, mana, aura, group. Creature kinds keep capitals: Veil, Husk, Hushborn, Choir, Stalker, Mawgate, Hierarch. "Door" alone is never the power; write "a black opening" or Vacuss Door. Tap is the movement; knock is only a real door or [Name Answer]. Full rules: input/style/capitalization.md.
 
 #### Added 2026-11-29 (arc 1 production)
 - Cinder = a thin, hungry Ember runner. Cinders pass cards and leaflets for the Ashen Crowns.
@@ -965,7 +967,7 @@ Rule: write one plain sentence of what the reader can see at first use. After th
 | **Awakening / [Unbind]** | "A bell rang once, far away. For one breath the rule around him changed." | "his Awakening" | the Full Awakening needs the middle name spoken aloud; Flicker does not |
 | **black soldiers** (Eden) | "Three dark figures stood up out of the shadow. A white thread showed where a face should be. They made no sound." | "the dark figures", "the black soldiers" | mana each minute; never kill humans; strong light closes the exit |
 
-Never describe a power only by mood words such as "cold", "shadow", "thick air", "frosted over". Show the object, the movement, and the result. The 2026-11-29 additions (Exa's tall shield, job gauge, grey-eye tell, Form ladder, legion command, enemy layers, capitalization) are indexed in `index.md`; gear in `bible/equipment.md`; enemies in `bible/creatures.md`; letters and grammar in `input/style/capitalization.md`.
+Never describe a power only by mood words such as "cold", "shadow", "thick air", "frosted over". Show the object, the movement, and the result. The 2026-11-29 additions (Exa's tall shield, job gauge, grey-eye tell, Awakening ladder, legion command, enemy layers, capitalization) are explained in bible/systems.md and input/style/techniques.md; gear in `bible/equipment.md`; enemies in `bible/creatures.md`; letters and grammar in `input/style/capitalization.md`.
 
 #### 6d. Rule for all future chapters
 

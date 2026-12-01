@@ -21,7 +21,7 @@ There are three enemy layers. They work together, but the reader must never mix 
 
 #### Layer 2: the monster invader
 
-These are the Hush and its Hushborn. The public does NOT know they wear human faces (see `index.md` point 7).
+These are the Hush and its Hushborn. The public does NOT know they wear human faces (see the public order rule in bible/world.md).
 
 | Kind | Plain sentence at first use | Obstacle | Limit |
 |---|---|---|---|
@@ -190,7 +190,7 @@ Arc 9 Heaven Gate: The Vault and arc 10 Heaven Gate: The Trial (Sepiroth's court
 #### Size classes (Assembly field terms)
 1. **Veil class** (human size): Veils, Stalkers. Fought by: detection (Inead, middle-name oaths), Thirteenth Vigil, Crown Police.
 2. **Husk class** (dog to horse): Husks, small Choirs. Fought by: shield lines, crossbows, Ward-plate squads of five (squads), fire.
-3. **Ravager class** (elephant to house): armoured brutes that smash walls; large Choirs. Fought by: Wall Army force walls, Engineer Corps ballistae ("veinspears"), Air Cavalry lance charges at the joints.
+3. **Ravager class** (elephant to house): armoured brutes that smash walls; large Choirs. Fought by: Wall Army barriers of force, Engineer Corps ballistae ("veinspears"), Air Cavalry lance charges at the joints.
 4. **Wallbreaker class** (castle size, 30-60 m): siege beasts and living Mawgates. Fought by: mines and counter-tunnels (Engineer Corps), Mage Corps siege spells, concentrated veinspear batteries, orders working together.
 5. **Colossus class** (100-200 m): walking or swimming kaiju-scale bodies that change a battle by existing; they carry Husk swarms on their bodies and silence for kilometres. Fought by: coalitions, terrain (straits, mountains, deep water), god-hosts, Eden.
 6. **Titan class** (300 m and more): mountain-walkers, named, each a piece of Kaurveth's body grown independent. Nine known. Fought by: whole fronts.
@@ -236,7 +236,7 @@ Colossus skirmishes also at 223 (a Wallbreaker at the Teeth), 296 (Ashen Highlan
 - **Melsche, the Emperor of Void, is their lord and is NOT one of the Thirteen Pillars** (owner order 2026-12-01; the earlier wording counted him among them). He wears the same black armor as the Pillars. He is the soul that gave itself to unborn Eden (PR 93).
 
 #### The armor
-- **Every Void Knight wears black armor at all times.** This includes the Thirteen, Melsche himself, the Tutor (Melsche's echo), the Ten Pillars, and every soldier of the Sleeping Legions. No Void Knight is ever shown without armor: not in battle, not at rest, not in sleep, not in Eden's dream.
+- **Every Void Knight wears black armor at all times.** This includes the Thirteen, Melsche himself, the Tutor (Melsche's echo), the Thirteen Pillars, and every soldier of the Sleeping Legions. No Void Knight is ever shown without armor: not in battle, not at rest, not in sleep, not in Eden's dream.
 - The armor is the **form the soul keeps**: black plate, no face, and a white thread where a face should be. The black is total ("black as a closed eye"); the armor shows no faces, no hair, no skin.
 - **The armor never comes off.** It is how a soul stays in the Void. Armor-up is not needed for them: they are always armored (see bible/equipment.md, black armor rule).
 - **If a Void Knight's armor is broken completely, the soul goes back into the Void for good.** This is not a death of a living person: no bells ring, no grief is owed, and the soul cannot be called again.

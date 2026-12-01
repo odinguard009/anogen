@@ -1,4 +1,4 @@
-# Arc 4: Argentine (chapters 151-200; Year 6 spring and graduation, 8 Feb to 26 June PR 114). Dates: bible/calendar.md (wins). POV: close third person (style-pack.md).
+# Arc 4: Argentine (chapters 151-200; Year 6 spring and graduation, 8 Feb to 26 June PR 114). Dates: bible/timeline.md (wins). POV: close third person (style-pack.md).
 
 > STATUS (2026-11-29): BLOCK OUTLINE. Blocks of five chapters, not chapter lines. Before a batch reaches ch 151 the development editor expands each block into arc-1 style chapter lines (date | goal | conflict | payoff | hook | htype | pov | type, `card:` for fights) AFTER chapters 101-150 exist as real text, so names, wounds and promises match what was written. Never write from a block alone (rule E7). Style, length (2000-2500 words) and words: style-pack.md and writer-guide.md only.
 

@@ -22,7 +22,7 @@ Kind: FACT | Owns: special rules of the world (magic, technology, law, sport or 
 - Gunbreaker: medium plate (gunmetal), gunblade, mana core in barrel. Weapon: gunblade.
 - Dragon Knight: medium plate (blue/steel), lance, mana core in lance tip. Weapon: lance.
 - Silent Assassin: thin armor (dark leather), short sword, mana core in the hilt. Weapon: short sword. Held by Bertram Quell (former Argent assassin-knight) and by no Year 5 student. (2026-12-01: moved off Felix, whose rifle job is Marksman below.)
-- Marksman (Ranger class; Felix): light leather armor (dark green), mana-lock sniper rifle [Nera], mana core in the scope ring. Weapon: sniper rifle. Storage: his panther carries it in its shadow.
+- Marksman (Ranger class; Felix): thin leather armor (dark green), mana-lock sniper rifle [Nera], mana core in the scope ring. Weapon: sniper rifle. Storage: his panther carries it in its shadow.
 - Blade Dancer: thin armor (red silk/steel), katana, mana core in blade. Weapon: katana.
 - Reaper: medium plate (purple), scythe, mana core in blade. Weapon: scythe.
 - Iron Fist: thin armor (cloth/iron), fists, mana core in knuckles. Weapon: gauntlets.
@@ -81,7 +81,7 @@ This file is the ONE power file: rules for everyone (sections 1-14, 16-19), Eden
 14. Penulis wajib memakai 10 aturan pertarungan dan daftar cek 6 butir di bawah.
 15. Setiap kekuatan yang muncul pertama kali wajib dijelaskan (rupa, cara pakai, efek, batas).
 16. Serangan khas tiap tokoh ditulis sebagai label tebal **[Nama]** saat serangan terjadi (bagian 13). Maksimal 1-2 per bab.
-17. Kebangkitan puncak bernama UNBIND (bagian 14): langka, mahal, bukan peringkat. Dipicu keyakinan yang dipilih lagi dengan harga nyata, lalu menyebut nama tengahnya sendiri dengan keras. Contoh: Eden = Evrin (bab 330, owner order 2026-12-01), Lysette = Auda (bab 141), Valerius = Esk (bab 194).
+17. Kebangkitan puncak bernama UNBIND (bagian 14): langka, mahal, bukan peringkat. Dipicu keyakinan yang dipilih lagi dengan harga nyata, lalu menyebut nama tengahnya sendiri dengan keras. Contoh: Eden = Evrin (bab 330, owner order 2026-12-01), Lysette = Auda (bab 214), Valerius = Esk (bab 262). Daftar lengkap: bible/kits.md.
 18. "Door" dan "Gate" hanya nama. Kekuatan Eden yang sebenarnya: (a) memerintah jutaan ksatria bayangan (Legiun Tidur, kekuatan Kaisar Void, mirip pasukan bayangan Solo Leveling), (b) memanggil senjata apa pun di Vault (kekuatan sang Naga). Lihat bagian 15.
 19. Armor dibuat untuk melawan Invader (Hush) supaya pemakainya tidak terkena efek sampingnya: darah beracun, bisu, kabut ingatan, dingin. Memakai armor adegan besar seperti Garo: panggil, plat menutup, helm terakhir, ada batas waktu (Tolls). Lihat bagian 16.
 
@@ -109,7 +109,7 @@ An AURA MOMENT in the story means a person lets their aura out fully, on purpose
 
 #### 3. TENET: the one unique power
 A Tenet is a person's signature, written in power.
-Everyone gets one Tenet at the Kindling (a fever night, age 12-14). It grows from their deepest conviction or wound. Anatomy: Theme (the idea), Form (how it shows), Law (one rule it never breaks). It deepens only when the owner is tested and chooses the conviction again.
+Everyone gets one Tenet at the Kindling (a fever night, age 12-14). It grows from their deepest conviction or wound. Anatomy: Theme (the idea), Look (how it shows), Law (one rule it never breaks). It deepens only when the owner is tested and chooses the conviction again.
 Stages of use (descriptive, never a rank; a person can be strong at an early stage and win):
 - It reacts (old word: Spark): it works by itself when the owner is moved.
 - It obeys (Shape): the owner can call it on purpose.
@@ -123,7 +123,7 @@ Cost: each Tenet has its own price, shown on the page (Witness: headache, then n
 Class is the kind of tool you are. Job is the work you do with it today.
 At the mana orb assessment the year a person turns 14 (and again each year), they lay a palm on the mana orb. The mana orb measures the tank. In the same touch, the planet's registry reads them, and a quiet line appears in their own head: their CLASS and one to three JOBS. Scholars call this the reading and believe it is a law of mana. The truth is in bible/characters.md: the registry is a living mind, Aiwa.
 - CLASS: what kind of fighter or person the planet reads you as. One class. It changes only at a life turn. Examples: Knight, Ranger, Mender, Duelist, Warden, Commander. Rare classes exist that registrars only hear of in stories.
-- JOB: the role you act in now. One to three. A job names your learned skills (forms, spells, drills) and gives each skill one clear limit. A new skill comes from training plus a real test, never from a number going up.
+- JOB: the role you act in now. One to three. A job names your learned skills (moves, spells, drills) and gives each skill one clear limit. A new skill comes from training plus a real test, never from a number going up.
 - The live reading can change mid-scene when the role changes (Eden is the example).
 - VISIBILITY: only the owner sees their own reading. Other characters see only what the owner declares. The Crown Register, the kingdom's record office, writes down the declared jobs, checked against the mana orb's tones by a Crown Police clerk. The Register is sealed like Tenet records: only the order master or the king's office may open it. Boards post ranks, never jobs. The reader sees a reading only through the POV owner.
 - NOT: levels, stats, a hit-point bar, or a ranking. Two people with the same job can fight in opposite ways.
@@ -134,7 +134,7 @@ Example: *The reading came in silence: Void Heir.*
 First use rule applies: the first time a class, job or skill appears, describe in 2-4 plain sentences what it looks like, how the body uses it, what it does, and its limit.
 
 ##### Job gauge (aura gauge) — plain on-page rule (owner order 2026-11-29)
-Each class/job has a gauge on top of shared mana. It is NOT a level, a number or a bar. On the page it is a body feeling: "His chest tightened as the move filled, then went loose when he spent it." Different jobs fill it in different ways: a Warden fills it by holding a ward, an Archer by standing still and listening, a Healer by letting a wound come close. Say the way in one action sentence. A chapter shows either a reading or a gauge, never both. Arc 1 slots are in index.md point 2.
+Each class/job has a gauge on top of shared mana. It is NOT a level, a number or a bar. On the page it is a body feeling: "His chest tightened as the move filled, then went loose when he spent it." Different jobs fill it in different ways: a Warden fills it by holding a ward, an Archer by standing still and listening, a Healer by letting a wound come close. Say the way in one action sentence. A chapter shows either a reading or a gauge, never both. Arc 1 slots: input/style/techniques.md (job gauge row).
 
 ##### Spells (inside jobs)
 Spells are learned mana patterns: a hand shape or drawn sign, a word, and mana. They take one to three breaths to cast, so they are slow in close fighting.
@@ -178,7 +178,7 @@ Who wins is never settled by this list. A small tank used well is better than a 
 |---|---|---|---|
 | Vacuss Door (Eden) | god power, Emperor's gift | the SHADOW LEGIONS: he commands shadow knights, up to millions (section 15); shadow doors are only their exits and his roads | needs a hard edge of light and dark; door size = shadow size; summons drain mana each minute; deep use brings the Chill |
 | The Chill | cost of the Door | feelings go flat for hours; fingers white and numb | warmth slowly undoes it |
-| Exa (dark lance) | Door gear | the door's frame drawn out: matte black lance, about 1.5 m, cold to touch; one tap on the iron ring opens it sideways into a TALL flat black shield with the point above the top edge (IXA-style; see index.md point 1). NOT a round shield and NOT a tray-sized shield | free to hold; only as strong as Eden's grip and aura; slow heavy blows push him back; opening takes one beat |
+| Exa (dark lance) | Door gear | the door's frame drawn out: matte black lance, about 1.5 m, cold to touch; one tap on the iron ring opens it sideways into a TALL flat black shield with the point above the top edge (IXA-style). NOT a round shield and NOT a tray-sized shield | free to hold; only as strong as Eden's grip and aura; slow heavy blows push him back; opening takes one beat |
 | Inead (sword) | relic via the Gate | hand-and-a-half sword of gold light made solid (owner order 2026-11-25), plain grey grip; gives off a plain gold light and rings softly when drawn, the loud opposite of Eden's black armor; makes light honest: illusions fail, Veils show grey | needs some light; cheap to hold, but still a small drain |
 | Sepiroth Gate | god power, Valkyrie birthright | summons ANY weapon or relic stored in the Sepiroth Vault (section 15); lends them by middle name | drain per second per relic; fever, nosebleed when overdrawn |
 | Raiments and Tolls | gear | holy armor, each with one power | Tolls add weight; seventh Toll Keeps (Eden: the Emperor surfaces) |
@@ -187,17 +187,17 @@ Who wins is never settled by this list. A small tank used well is better than a 
 | Thirteen Pillars | Door summons | each has own aura, skills and voice | drain per minute; big shadow for big summons; never kill humans |
 | Witness (Lysette) | Tenet | replays a place's last minutes as ghost-light | still place, time; headache at half a minute, nosebleed at five |
 | Dawnbreak (Rowan) | Tenet | gold light that burns Hushborn and throws hard shadows | drains warmth; makes him easy to see |
-| Trail (Felix) | Tenet | he hears and feels the path people walked; no glow | needs quiet; crowds blur it |
+| Trail (Felix) | Tenet | a thin washed-out line of light shows where boots passed and stone was dragged | needs quiet; crowds blur it; fades where tracks are swept |
 | Verdict (Valerius) | Tenet | a spoken ruling becomes a washed-out barrier of force | one breath per ruling; can be baited into ruling too much |
 | Mischief (Seraphine) | Tenet | small illusions; swaps places with someone within about ten steps | small tank; fails in honest light |
-| Stitch (Okoru) | Tenet | binds wounds, ropes and enemy limbs with threads of force | needs touch or a rope; one arm |
+| Stitch (Okoru) | Tenet | he feels a knot in any wound he touches and sees through acts; threads from his iron arm bind a wound, a rope or a limb | needs touch or a rope; one arm; he sees a wound but cannot heal it |
 | Clara's healing | Tenet (unnamed) | closes cuts; wilted things revive near her | she feels each wound she heals |
 
 #### 9. The Hush and its creatures
 - The Hush: a silent grey dimension taking over land from the south pole. It drinks mana. Land it eats turns Pale (grey, dead, cold).
 - Husks: grey beasts. Lead goes in and the grey flesh closes around it like wet clay, so guns only slow them. Aura-pushed blades, spells, Rowan's light, Inead and deep water stop them.
 - Choirs: Hushborn that make silence: no voices, no spoken spells. Hand signs and aura still work.
-- Veils: Hushborn wearing a human's face and life. Tells: their shadow does not move with the body; they cannot say the victim's middle name; their eyes go grey for one breath in clean light (a mana-lamp at full white, a Bell ward's white light, or Inead's gold light); Inead's light shows the grey shape. Ordinary sun and fire do not change the eyes. A blade with aura through the core ends them; they fall to grey dust. The public is never told (see index.md point 7).
+- Veils: Hushborn wearing a human's face and life. Tells: their shadow does not move with the body; they cannot say the victim's middle name; their eyes go grey for one breath in clean light (a mana-lamp at full white, a Bell ward's white light, or Inead's gold light); Inead's light shows the grey shape. Ordinary sun and fire do not change the eyes. A blade with aura through the core ends them; they fall to grey dust. The public is never told (public order rule, bible/world.md).
 - Hushborn in general: their cold brings panic. Aura holds it off; civilians break first.
 - Grey Grafts: Hush flesh grafted into a person; borrowed strength and cold, slow turning Hushborn.
 
@@ -246,7 +246,7 @@ The registry cannot read beings it did not birth. Eden sees the Pillars' roles o
 
 #### 13. Signature attacks and the label
 - A signature attack is a person's rare, decisive move. One per person at first; more unlock later for a story reason (a test, a loan, a new stage).
-- Ordinary technique (named forms such as Shield Catch, Shadow Swing, Cold Gust, Shadow Lock, Shadow Step) can carry the label on its first use and when it decides a fight.
+- Ordinary technique (named moves such as Shield Catch, Shadow Swing, Cold Gust, Shadow Lock, Shadow Step) can carry the label on its first use and when it decides a fight.
 - LABEL FORMAT (owner order 2026-11-26, replaces the old "once, max 2" rule): every NAMED weapon, ability, technique, signature or ultimate move, job and class is written **[Name]** in bold with square brackets, EVERY time it is named in narration or in an on-page reading, not only the first time. Examples: **[Inead]**, **[Exa]**, **[Lintel]**, **[Witness]**, **[Black Lancer]**, **[Knight]**, **[Unbind: Evrin]**. Nameless things stay plain ("a sword", "a spell").
 - IN SPOKEN DIALOGUE the name is ALSO **[Name]** (owner order 2026-11-26: "benar"): "Draw **[Inead]**," she said. Ordinary nouns ("a knight") stay plain.
 - The class/job reading that appears in Eden's head is the bold bracket too: **[Knight]**, **[Black Lancer]**. The old italic reading is retired.
@@ -277,8 +277,8 @@ The registry cannot read beings it did not birth. Eden sees the Pillars' roles o
 | Lysandre | [Ama] | hooked staff on Eden's shoulder | lifts the Chill mid-fight | can do it once a day | ch 302 |
 | Kaedros | [Druk] | war hammer, a running jump | breaks a wall section | loud; leaves him open | ch 352 |
 | Ombrevar | [Orm] | one raised hand | a legion turns as one | he cannot fight while he steers | ch 381 |
-| Oriane | [Vire] | banner-spear planted, a count | one order reaches every retainer | a count of ten, no less | ch 412 |
-| Nihl | [Hesk] | Eden's Lintel, mirrored and darker | a cut that leaves no shadow | breaks the Emperor's law | ch 398 |
+| Oriane | [Vire] | banner-spear planted, a count | one order reaches every Pillar | a count of ten, no less | ch 412 |
+| Nihl | [Vorn] | Eden's Lintel, mirrored and darker | a cut that leaves no shadow | breaks the Emperor's law | ch 398 |
 | Ilsabet Rorke | [Hrak] | ice-axe overhead, frost bursts from the veins | a blow that freezes what it hits | speeds her graft | ch 25 |
 | Desmond Harrow | [Grask] | grafted arm swells grey | a crushing grab | each use greys him more | ch 48 |
 | The Tailor | [Ourl] | grey threads from the fingertips | steals a face or a skill for a minute | fails in honest light | ch 195 |
@@ -287,10 +287,10 @@ The registry cannot read beings it did not birth. Eden sees the Pillars' roles o
 | Belozerov | [Zhar] | cane-sword and a thread | a puppet's hand strikes for him | cuts his own years | ch 693 |
 
 #### 14. UNBIND: the awakening (rare peak state; not a rank)
-Name history: first proposed "Ondra" (with Kaith, Uvar); the owner rejected it as too occult and asked for a plain, strong keyword in the style of TCG keywords (Manifest, Advent). Chosen 2026-11-25: **Unbind** (the act: "Unbind"; the state: "Unbound"; label **[Unbind: Name]**, for example **[Unbind: Evrin]**). Form names (Evrin, Auda, Esk...) are still the old proposals and can be changed on request.
+Name history: first proposed "Ondra" (with Kaith, Uvar); the owner rejected it as too occult and asked for a plain, strong keyword in the style of TCG keywords (Manifest, Advent). Chosen 2026-11-25: **Unbind** (the act: "Unbind"; the state: "Unbound"; label **[Unbind: Name]**, for example **[Unbind: Evrin]**). The Awakening names (Evrin, Auda, Esk...) are fixed by the owner (2026-12-01, decisions 21); the table is in bible/kits.md.
 What it is: for a few minutes, a person's Tenet may break the ONE limit it normally has, while its Law still holds. It is not more power. It is the same power without its usual limit, so a good matchup or terrain can still beat it.
 - TRIGGER: the owner's conviction is tested at a real cost, and they choose it again; then they speak their own middle name aloud. In Verandel middle names are secret, so the price begins at once: everyone in earshot now knows it. No anger power-ups, no last-second luck.
-- THE SIGN: every bell within earshot rings once by itself (the planet answers; bible/characters.md). Dust and rain stop in the air around the person for one breath. Their aura becomes visible for the first time, as a clear shimmer. Bystanders feel an urge to say their own name; animals lie down. The reading changes: one italic line with the Unbind's name.
+- THE SIGN: every bell within earshot rings once by itself (the planet answers; bible/characters.md). Dust and rain stop in the air around the person for one breath. Their aura becomes visible for the first time, as a clear shimmer. Bystanders feel an urge to say their own name; animals lie down. The reading changes: one bold-bracket line with the Unbind's name.
 - WHAT IT DOES: one clear idea per person (table below): one change in the body, the space or the weapon.
 - LIMITS: one to five minutes. Afterwards the Tenet is "hollow" (does not work) for one to three days. Each Unbind takes one small thing forever, tied to the conviction (a memory, a taste, the ability to say a certain lie). It cannot heal death, cannot undo the past, and does not stop slow and heavy blows the owner does not see.
 - WITH RAIMENTS: Tolls ring twice as fast. With signature attacks: a new attack may appear during an Unbind (labelled).
@@ -301,9 +301,10 @@ What it is: for a few minutes, a person's Tenet may break the ONE limit it norma
 - SOCIAL: a public Unbind is news on the bellwire within the hour. The person's middle name is now public (relics can be lent to them; enemies can use the name). Nations count Unbind-holders like fortresses.
 - On the page: bold label **[Unbind: Name]** when it begins; first use gets the full first-use description and heavy earlier hints.
 
-##### Growth ladder
+##### Look and aura
 
-**Look and aura of techniques and Unbind (owner order 2026-11-29).** Every armor, weapon, spirit beast, technique, ability and Unbind must look cool and carry AURA: a visible presence that others can see or feel. Aura is a faint light, a shimmer in the air, a hum, a cold pressure, a shadow that bends, a line of gold. Show the aura once at first use (1-2 plain sentences, what the eye sees and what the body feels) and keep a short sign of it every time after. Use simple English words: bright, dark, cold, gold line, flash, hum. Never cute, never clumsy. Eden's gear comes first: sharp, quiet, deadly, and beautiful in its black and gold. For Unbind: the bells, the cold, the stopped dust and the shimmer of the aura are the look; show them in plain words at the first Unbind on the page. for every main character (owner order 2026-11-29)
+**Look and aura of techniques and Unbind (owner order 2026-11-29).** Every armor, weapon, spirit beast, technique, ability and Unbind must look cool and carry AURA: a visible presence that others can see or feel. Aura is a faint light, a shimmer in the air, a hum, a cold pressure, a shadow that bends, a line of gold. Show the aura once at first use (1-2 plain sentences, what the eye sees and what the body feels) and keep a short sign of it every time after. Use simple English words: bright, dark, cold, gold line, flash, hum. Never cute, never clumsy. Eden's gear comes first: sharp, quiet, deadly, and beautiful in its black and gold. For Unbind: the bells, the cold, the stopped dust and the shimmer of the aura are the look; show them in plain words at the first Unbind on the page.
+##### Growth ladder for every main character (owner order 2026-11-29)
 The plain word for the state is **Awakening**. This is our own name for the "domain / bankai" slot; never use those words on the page. Every main character gets development through this ladder:
 - **Omen**: a small object or body reaction before the power is understood (a bell rings once, a lamp flickers backward, grass revives). No name spoken, no bells ring from it.
 - **Flicker**: the Tenet's one limit slips for ONE heartbeat. No middle name spoken, no full ring of bells, one small thing paid. The character does not yet know what happened.
@@ -339,7 +340,7 @@ Eden is a general first and a duellist second. He calls a few shadow knights out
 | Bait | One figure shows in a lit place and steps back | The enemy commits to an empty shadow | Needs a hard edge of light and dark |
 | Carry | Two figures hold a wounded person up and walk out | Someone gets out without Eden being seen touching them | Each costs mana; brings the Chill if held long |
 
-Rules: at most ONE new legion move per fight; first use gets a plain "what you see" sentence in the same scene. The soldiers hear a thought, a short word or a hand sign. Deep use brings the Chill. A full legion (10,000) needs a city at dusk, a storm or an eclipse. Arc 1 uses: ch 3, 22, 23, 45-46, 50 (see index.md point 10).
+Rules: at most ONE new legion move per fight; first use gets a plain "what you see" sentence in the same scene. The soldiers hear a thought, a short word or a hand sign. Deep use brings the Chill. A full legion (10,000) needs a city at dusk, a storm or an eclipse. Arc 1 uses: ch 3, 22, 23, 45-46, 50 (plan: outline/arc-1.md).
 
 ##### 15c. Why two powers, one soul, one Tenet (from bible/systems.md section 15)
 - Sepiroth Gate is Eden's own: a Valkyrie's birthright (authority over the Vault), inherited from Liora.
@@ -360,7 +361,7 @@ At age 10 Liora's Valkyrie art Keeping sealed his Gate, his Door and his memory 
 - The Emperor's law, kept by the Door: summoned knights never kill humans (they disarm, drive, wall off). Against Hushborn they kill freely. Eden learns why at ch 170.
 - Cost: the Chill. Deep use cools his feelings for hours. Warmth slowly undoes it.
 - The dream of endless war: the Emperor's memories of aeons of war across worlds, leaking as the seal thins. Suffocating. Quiet only near Lysette (reason ch 205).
-- Later forms: Shadow Step (shadow-to-shadow step in sight, ch 70); Shadow Swallow (close a door on an attack and swallow it, ch 180); Dusk Throne (the Emperor's true form, ch 400).
+- Later moves: Shadow Step (shadow-to-shadow step in sight, ch 70); Shadow Swallow (close a door on an attack and swallow it, ch 180); Dusk Throne (the Emperor's true form, ch 400).
 
 ##### 15e. The Thirteen Pillars (owner order 2026-12-01: 13 Pillars, the strongest and most loyal of the Emperor; the full table is in bible/kits.md, section Pillars)
 - X Vesk, the Lantern-Eyed: scout, shadow-disguises, sarcastic. Unlocked.
@@ -422,7 +423,7 @@ The Emperor's last echo: a tall man with his face always turned away, at a board
 | The Pale ground | slow mana drain from standing there | mana-stone cores in the greaves; walking on ward-soles |
 | Hierarch themes | each has one (burn, rust, fear...) | handled by the matching Raiment or ward-charge |
 - A knight in plain clothes who wins a fight with a Husk can still die in three days. This is why every knight owns ward-plate, why armor shortages are politics (bible/systems.md: ward-plate is mana engineering, and the Hush follows big mana machines), and why Raiments matter.
-- Against HUMANS knights wear light guard kit. Full armor is for invaders and for show (aura moments). That keeps armor-ups special.
+- Against HUMANS knights wear thin guard kit. Full armor is for invaders and for show (aura moments). That keeps armor-ups special.
 **Armor-up (owner order 2026-11-29: instant, Garo-style; applies to every Raiment and to Eden's armor).** 1. The call: the name of the armor, spoken or thought. 2. The sign: one flash of its colour and one hard sound; the shadow at his feet deepens for one beat. 3. The armor covers the whole body in that same beat. No plate-by-plate sequence, no order of closing. 4. The corak shows at once: base colour, one gold or other accent pattern, one light or texture (bible/equipment.md). 5. The clock: Raiments (Aster, Rhael) use Tolls (calm: one toll in ten minutes; hard fight: one a minute; the seventh Keeps the wearer). Door gear (Umra) uses mana per minute and Chill. 6. The cost lands afterwards.
 - Armor-up is a bold label moment: **[Armor name]** at the moment it covers the body (1-2 per chapter at most, with the other labelled attacks).
 - Eden's own armor: Umra (soldier plate drawn from his shadow, silent, costs the Chill) and Aster (his mother's work) are his anti-invader plate; Inead and Exa are his weapons; the army fights beside him.
@@ -436,14 +437,14 @@ Standing ladder (informational, never named as a rank on the page):
 - Recruit (Years 1-2, soldiers): aura in bursts of a few heartbeats; one or two slow spells.
 - Squire standard (end of Year 4; the Year 4 exam passes this): holds aura ten minutes; three spells; has escorted a convoy and stood a Wall watch.
 - LINE KNIGHT (what a posted knight is: section 6 "Trained knight"): holds aura 10-15 hard minutes; three to five battle spells; one door-sized ward; has killed Hushborn.
-- Senior knight (veteran edge): half an hour to an hour of aura; a signature move that decides fights.
+- Senior knight (veteran standard): half an hour to an hour of aura; a signature move that decides fights.
 - Order master and legends: section 6.
 
-Year 5 top ten (the Ten) = line-knight standard already; the top five are at the senior-knight edge in one respect each:
+Year 5 top ten (the Ten) = line-knight standard already; the top five are at the senior-knight standard in one respect each:
 | Person | tones | Standing | Real combat history before ch 1 |
 |---|---|---|---|
-| Valerius (1) | 5 | senior edge: Verdict holds a wall that stops a charge; aura 35 min | three Summer Postings; led a squad in the last one; killed 20+ Husks from rear lines and sorties; has never held a front battlement inside a Choir's silence |
-| Rowan (2) | 5 | senior edge in output: Dawnbreak burns Husks in a ring; aura 25 min, reckless | frontier-fort boy: lived a garrison childhood, stood a gate at 15 beside soldiers; three Summer Postings |
+| Valerius (1) | 5 | senior standard: Verdict holds a wall that stops a charge; aura 35 min | three Summer Postings; led a squad in the last one; killed 20+ Husks from rear lines and sorties; has never held a front battlement inside a Choir's silence |
+| Rowan (2) | 5 | senior standard in output: Dawnbreak burns Husks in a ring; aura 25 min, reckless | frontier-fort boy: lived a garrison childhood, stood a gate at 15 beside soldiers; three Summer Postings |
 | Clara (3) | 4 | line knight as healer: keeps six wounded alive in a fight | three Postings on a Wall hospital line; has lost patients |
 | Lysette (4) | 4 | line knight plus: aura 20 min; Witness gives her reads no line knight has; her two short guns place a heavy slug where a replay showed the joint | three Postings, all rear or escort duty (the third, summer PR 112, on a hospital-convoy line behind the Choir sector, at her own request after the Hollen shame); a convoy escort fight at 17 (Year 4) where she held a truck with two soldiers down; has killed. Her weakness is not skill: she needs still time and a clean read |
 | Seraphine (6) | 3 | line knight in misdirection; small tank | three Postings; the lodge kidnapping at 12 (story) |
@@ -483,7 +484,7 @@ He lowers both weapons and waits. The first exchange he only blocks, watching sh
 ##### Tells
 Slow blink before he finishes. One tap on the ring at the lance end when he decides. "Fine." before going serious. Polite and very quiet, glove off, when he is angry.
 
-##### The forms (named; debut chapters)
+##### The moves (named; debut chapters)
 1. Shield Catch: the tall shield catches a blade and locks it against the raised ring (5).
 2. Shadow Swing: pivot past a charge; lance butt to a joint (16).
 3. Cold Gust: lance through the narrow gap in a guard (22).
@@ -491,18 +492,18 @@ Slow blink before he finishes. One tap on the ring at the lance end when he deci
 5. Seam Cut: Inead follows the seam its light reveals (armor joints, grafts, illusions) (49).
 6. Shadow Lock: lance planted; the line holds against a charge (66).
 7. Shadow Swallow: a door closes on an attack and keeps it (180).
-8. Open House: every retainer, every loan, one coordinated moment (596).
-9. Last Light: with Liora's finished sword, the only form he never repeats (786).
+8. Open House: every Pillar, every loan, one coordinated moment (596).
+9. Last Light: with Liora's finished sword, the only move he never repeats (786).
 
 ##### Style progression (each stage adds variety; engine/battle.md rules still apply)
-- Stage I, Lintel and Lamp (1-100): solo, forms 1-6. Retainers only in secret roles: Vesk scouts, Gorrath decoys, Mirelle stands in. First loan to Felix (47).
+- Stage I, Lintel and Lamp (1-100): solo, moves 1-6. Pillars only in secret roles: Vesk scouts, Gorrath decoys, Mirelle stands in. First loan to Felix (47).
 - Stage II, Door and Retinue (101-250): Shadow Step (70) and Hald (80) bring range; first open team combos; Shadow Swallow (180); Aster's stages; legion squads; Sefa (240) brings long distance.
-- Stage III, Armory (251-350): relic swapping and lending; the Armory of a Thousand Names (280). Without Inead (260-330) he fights with the lance and borrowed relics, which forces new forms. Lysandre (300), Kaedros (350).
+- Stage III, Armory (251-350): relic swapping and lending; the Armory of a Thousand Names (280). Without Inead (260-330) he fights with the lance and borrowed relics, which forces new moves. Lysandre (300), Kaedros (350).
 - Stage IV, Commander (351-450): Ombrevar (380) moves legions; Oriane (410) relays orders; Eden fights at the front and commands at once. Dusk Throne (400). Nihl mirrors his style as a foe.
-- Stage V, Two Sovereigns (451-750; arcs 13-15 add retainer-led fronts and the Void road): Sepiroth fully his (Gatewing), combos with god-hosts; Nihl joins (515); all ten retainers.
+- Stage V, Two Sovereigns (451-750; arcs 13-15 add Pillar-led fronts and the Void road): Sepiroth fully his (Gatewing), combos with god-hosts; Nihl joins (515); all ten opened Pillars.
 - Stage VI, Garden (751-800): with Lysette's Seedtime; the last fight returns to the beginning: one lance, one light, nothing wasted.
 
-##### The Ten Retainers (Ten Pillars): how they fight
+##### The ten opened Pillars (X to I): how they fight (XI, XII and XIII stay unopened until arc 16-17)
 - X Vesk, the Lantern-Eyed (start): scout; wears shadows as disguises; knives; sarcastic gossip.
 - IX Gorrath, the Bastion (start): giant with a tower shield; gentle; terrible liar; does the Thirteenth Vigil's voices.
 - VIII Mirelle, the Quiet Blade (start): one long thin blade; almost never speaks; strikes in silence.
@@ -515,7 +516,7 @@ Slow blink before he finishes. One tap on the ring at the lance end when he deci
 - I Nihl, the First (foe 390, ally 515): fights in Eden's own style, mirrored and darker; strongest of the ten.
 
 ##### Signature team combos
-- Name Answer: Eden knocks, Gorrath's shield answers from another shadow (decoy wall) (23).
+- Name Answer: Eden taps the ring, Gorrath's shield answers from another shadow (decoy wall) (23).
 - Lantern and Lamp: Vesk marks a Veil, Inead reveals it (36).
 - Two Silences: Eden and Mirelle strike together inside a Choir's silence (32).
 - Long Door: Hald's shot enters a shadow beside Eden and leaves behind the enemy (84).
@@ -523,14 +524,14 @@ Slow blink before he finishes. One tap on the ring at the lance end when he deci
 - Warm Hand: Lysandre lifts the Chill mid-battle so Eden can keep fighting (302).
 - Breach and Hold: Kaedros breaks the wall, Eden holds the gap (352).
 - Deep Rank: Ombrevar wheels a legion while Eden is its spearhead (381).
-- Herald's Count: Oriane counts one order to every retainer at once (412).
+- Herald's Count: Oriane counts one order to every Pillar at once (412).
 - Mirror: Nihl and Eden back to back, the same style facing outward (548).
-- With allies: Thessa + Felix (47), Karum + Valerius (247), Selu + Rowan (270), Vael + Seraphine (330), Ilune + Lysette (507).
+- With allies: Thessa + Felix (47), Karum + Valerius (247), Selu + Rowan (270), Lume + Seraphine (330), Ilune + Lysette (507).
 
 ##### Commander set pieces (he commands and fights at once)
 - 290: three legions wake, raw and costly; he learns how hard command is.
 - 398: he commands the First Legion against Nihl's half while duelling Nihl.
-- 560: all legions and all retainers, thirteen nations watching.
+- 560: all legions and all Pillars, thirteen nations watching.
 - 596: Open House at the pole.
 
 
@@ -555,7 +556,7 @@ Reference: Garo's Makai armor. Makai armor is kept in another realm, called by a
 | **The Vault** (Sepiroth's Gate) | Holy relics and Raiments: [Inead] (a will of gold light), [Thessa], [Aster], [Rhael], and every relic from the Night the Relics Vanished | Eden calls the relic by the NAME he learned in the dream Vault (bible/systems.md section 15). The Dragon opens the Gate. A borrower taps the ring three times and answers with their OWN middle name, spoken low, to the relic alone; nothing wakes. | Inead opens as a line of gold light beside his hand. Aster covers his body in one beat, with a silver line at each joint. | Raiments (Aster, Rhael): Tolls; the seventh keeps the wearer. Relics (Inead, Thessa): mana drains each second while held. | Tolls plus the relic's will; a relic can refuse | Eden by the Gate; a borrower by the ring taps and own middle name |
 | **Stillwater** (new; where great-spirit beasts rest between calls) | Spirit beasts: [Corvine], [Vesper], [Helio], [Murk], [Gallow], [Rusk], [Nocte], [Brann], [Grisk], [Eilen], [Sensu], [Thalin] | A bonded knight speaks the bond word or touches the bond mark. A rift of light or shadow opens in a circle, and the beast comes through. | a circle of light or dark, one hum, the beast steps out and the rift closes | the beast stays while the bond holds mana; it goes back when the knight stops the call | the bond's mana (the memory the knight gave was paid ONCE, at bonding) | only bonded knights |
 | **Tenet storage** (no realm) | The user's own Tenet holds the gear: Clara's staff in stone, Valerius's [Kest] in the line he draws, Seraphine's [Liss] in the Mischief swap | Normal use of the Tenet (its own one limit applies) | the staff sinks into the floor; the sword goes into the line; the gun goes into the hatbox | the Tenet's limit | the Tenet's limit | the user only |
-| **Physical** (no realm) | Lysette's [Rill] in holsters inside her coat; Rowan's riot shield in a sleeve on his back and [Oris] on his belt; Ysolde's card case; Okoru's iron gauntlet; the Duke's hook; Hildegard's cabinet; Ishani's bead; Theodric's scabbard | Ordinary hands and places | a holster click, a hook, a drawer | none | none | anyone |
+| **Physical** (no realm) | Lysette's [Rill] in holsters inside her coat; Rowan's riot shield in a sleeve on his back and [Oris] on his belt; Ysolde's card case; Okoru's iron gauntlet; the Duke's hook; Hildegard's cabinet; Ishani's stone; Theodric's scabbard | Ordinary hands and places | a holster click, a hook, a drawer | none | none | anyone |
 
 #### The carry-call (Stillwater)
 A bonded knight may also send a small item through Stillwater without calling the beast. A touch opens a small rift, and only the carried item comes up; the beast stays where it rests. Felix's [Nera] is drawn this way: he puts two fingers on the floor, and the rifle comes up from his panther's shadow. The panther does not appear.

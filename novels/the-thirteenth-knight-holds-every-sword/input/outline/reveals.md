@@ -88,7 +88,7 @@ NOTE (2026-11-30): the earlier proposal at ch 600 is retired. The engagement (la
 36. Myrrhen accepts Eden as her child; he can live without the Void's wrap | plants: 1 (grass greener where he sleeps), 498, 600 | he must stay wrapped forever | ch 795
 
 Smaller twists (plant >= 10 ch ahead): the Ferryman was Ostwald's favourite student (plant 140, reveal 268); Brandmeier is the king's informant at Hallowcrest (plant 70, reveal 152); Theodora was Seraphine's tutor (reveal 318); Han's stone arm was taken by Kaelthos to stop a landslide on refugees (reveal 430).
-Liora's rings in the Glasshouse Forge, labelled "Not yet" (plant 176), are the proposal rings (600).
+Liora's rings in the Glasshouse Forge, labelled "Not yet" (plant 176), are the engagement rings (637).
 37. Belozerov, not Vehra, takes Volkhovar after Dragomira: he steers the Ledger's threads himself | plants: 106, 310, 530, 541 | Vehra's next host will rule Volkhovar | ch 655
 38. Kell betrays the coalition for a want he cannot name, then chooses to turn back; it is the first time Kaurveth's host refuses Want | plants: 55, 560, 640 | Kell is just a traitor | ch 685
 39. Lament's fall at the pole was the Wound's alarm: it calls the titans north | plants: 34, 287, 593 | killing Lament ends the war | ch 601

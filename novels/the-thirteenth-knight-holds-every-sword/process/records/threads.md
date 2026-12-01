@@ -43,7 +43,7 @@ Kind: LEDGER | Owns: story threads with chapter opened, due arc and status | Not
 31. Belozerov and the Ledger | 106 | 310, 530, 541, 600, 640 | 655-700 | ok
 32. Gorrath asleep on the Void road | 744 | 760 snoring heard through the road, 775 | 790 | ok
 33. Liora's rings "Not yet" | 176 | 205, 300, 450, 500 | 600 | ok
-34. Eden's fear of becoming Melchsee | 298 (sixth Toll) | 340, 400, 446, 590, 726 | 795 | ok
+34. Eden's fear of becoming Melsche | 298 (sixth Toll) | 340, 400, 446, 590, 726 | 795 | ok
 
 Arc 1: Tutor feed at 29, Rowan's question at 39; Felix's middle name is Perrin. Audit feeds: 35, 60, 66, 70, 75, 85, 100, 104, 110, 120, 130, 150, 160 + recurring dream, Hierarch, Kell, Clara-visit beats. Small beats, not chapters. Rungs: input/outline/reveals.md.
 36. Aiwa the planet-mind (bible/characters.md) | 1 | 27,31,41,47,50,230,495,601 | 770 | ok

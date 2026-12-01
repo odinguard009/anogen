@@ -1,8 +1,8 @@
-# Anogen: standard file plan (DRAFT v2, nothing moved yet)
+# Anogen: standard file plan (DONE 2026-12-01; the live standard is docs/standard.md)
 
 ## 1. Tujuan dan prinsip
 
-Rencana ini BELUM dikerjakan: tidak ada berkas yang dipindah. Ini standar umum dulu, berlaku untuk novel apa pun. Novel 13th Knight hanya dipakai sebagai kolom contoh.
+Status: DIKERJAKAN (fase F0-F5). Yang dikerjakan berbeda dari rencana di tiga hal, dicatat di docs/decisions.md. Teks di bawah adalah rencana aslinya. Ini standar umum dulu, berlaku untuk novel apa pun. Novel 13th Knight hanya dipakai sebagai kolom contoh.
 
 - Satu berkas = satu fungsi = satu JENIS isi. Satu fakta = satu rumah. Berkas lain hanya menunjuk ke rumahnya, tidak menyalin.
 - Susunan ditulis sekali sebagai manifes mesin (engine/layout.json). Template novel, pemeriksa, dan bagan dibuat dari manifes itu.

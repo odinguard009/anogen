@@ -35,8 +35,8 @@ GOOD: `Ben looked at the cup in his hand. He did not drink. Mara put a hand on t
 ## Steps for one chapter
 1. Run `python3 tools/start.py`. If it says HOLD, write nothing.
 2. Read: the outline line for this chapter, `process/records/state.md`, the last chapter's ending, `style-pack.md`. Do not invent canon; names come from `input/bible/glossary.md`.
-3. Write the chapter to `chapters/chapter-NNN.md`. First line `# Chapter N: Title`. Scene break: `* * *`.
-4. Run `python3 tools/check_chapter.py chapters/chapter-NNN.md --strict`. Fix every ISSUE by REWRITING the text by hand.
+3. Write the chapter to `output/chapters/chapter-NNN.md`. First line `# Chapter N: Title`. Scene break: `* * *`.
+4. Run `python3 tools/check_chapter.py output/chapters/chapter-NNN.md --strict`. Fix every ISSUE by REWRITING the text by hand.
 5. READ the chapter once from the top. Does every line make sense? Is it easy to read? A clean checker is not proof.
 6. Update the story files the role files list (state, summaries, debts), then `python3 tools/save.py "chapter N: Title" --trailer "<your model name>"`.
 

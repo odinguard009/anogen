@@ -1,9 +1,9 @@
 # Role: Writer (writes one chapter at a time, then does the chapter record)
 
-Input: the output of `python3 tools/context_pack.py` (read it once; do not re-read files it already contains) and the novel's `novel.md`.
+Input: the output of `python3 tools/context_pack.py` (read it once; do not re-read files it already contains) and the novel's `input/novel.md`.
 
 ## One chapter
-1. Read `novel.md`, `input/rules/world-lock.md`, `process/records/knowledge.md` (who may know what) and the style pack. Obey them. The outline line is the contract: goal, conflict, payoff, hook. No outline line: stop and run the Planner role first.
+1. Read `input/novel.md`, `input/rules/world-lock.md`, `process/records/knowledge.md` (who may know what) and the style pack. Obey them. The outline line is the contract: goal, conflict, payoff, hook. No outline line: stop and run the Planner role first.
 2. Scene card (in your head or in the draft): the chapter's promise; per scene goal, obstacle, turn; one emotion beat for another person; the hook type of the last 100 words (rotate: never the same as the last 3 chapters); which story question closes, which opens. Battle chapter: fight card first (engine/battle.md).
 3. Draft scene by scene into `process/drafts/ch-NNN.md`: `# <chapter word> N: Title` (the word is `chapter_word` in brief.md, "Chapter" by default; the draft language is `story_language`), scene breaks `* * *`, 2000-2500 words, no padding. Place the arc's epigraph (if the pack shows one) as a `> ` quote under the title.
 4. Four SEPARATE revision passes by hand (structure, scene and dialogue, line, proofread and continuity). Never repair text with a script that cuts sentences or swaps words.

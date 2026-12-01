@@ -27,7 +27,7 @@ If `engine_state.py next` reports `hold: true` (or ops/blocked.md starts with a 
 
 ## 3. Defaults for common doubts (decide, log, continue)
 - Chapter slightly outside word range: fix with the checker's advice; do not ask.
-- Conflict between a chapter idea and canon: canon wins; write the conflict to story/proposals-audit.md (never into approved proposals).
+- Conflict between a chapter idea and canon: canon wins; write the conflict to story/proposals-audit.md.
 - Owner style feedback in chat (language too hard, too slow, too much X): update story/style/profile.md (and brief.md if the audience changes). The new style applies to chapters written from now on. Do NOT rewrite already written chapters unless the owner explicitly orders a rewrite (a rewrite costs about as much as four writer batches).
 - Owner idea ("ide: ..."): `inbox.py add`, one-line confirmation, it is developed at the next planning.
 - Agent report says "short chapter", "quiet ending", "debt dropped from cap": log in ops/decisions.md; the next critic/audit handles it. No question to the owner.

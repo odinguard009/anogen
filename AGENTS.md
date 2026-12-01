@@ -42,7 +42,7 @@ Words used here (LOCKED SETTING 13: agents are never spawned; the orchestrator p
 ## Hard rules
 - No sexual content, no ecchi, no harem. Pure slow-burn romance, light comedy that never undercuts key scenes.
 - Existing works (OWNER ORDER 2026-11-25, replaces the old no-copying rule): observing, imitating and modifying ideas, structures, mechanics, characters-as-archetypes, scenes and styles from existing works is allowed and encouraged (observe, imitate, modify). Keep the story coherent with its own canon.
-- Never overwrite canon. Conflicts go to story/proposals-audit.md (approved decisions are in story/proposals.md and are never re-opened without the owner's order).
+- Never overwrite canon. Conflicts go to story/proposals-audit.md (approved decisions live in story/world-lock.md and the bible files, and are never re-opened without the owner's order).
 - Never enable the schedule unless the owner says "hidupkan jadwal".
 - Chapter words: PERMANENT minimum 2000 words per chapter (owner order 2026-11-26, locked setting 16; hard range 2000-2500, aim 2100-2400, never reached by padding; tools/common.py enforces a floor of 2000 even if a brief says less). See story/brief.md Machine settings. Chapter format (owner order 2026-11-25): first line `# Chapter N: Title` (N = the chapter number, example `# Chapter 1: Forty Minutes of Grass`), scene breaks `* * *`; tools/check_chapter.py enforces it.
 - An arc EPUB is built ONLY when the arc is complete (tools/build_epub.py enforces the gate). A partial EPUB only when the owner asks.

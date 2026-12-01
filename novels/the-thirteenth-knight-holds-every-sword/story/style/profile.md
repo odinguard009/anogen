@@ -1,8 +1,4 @@
-# Style profile (LOCKED - owner order 2026-11-27)
-# This profile is locked. No rule may be waived without owner approval.
-# All rules are enforced by tools/check_chapter.py --strict
-
-# Style profile (swappable; engine reads only this file for style). Rewritten whole 2026-11-26 (owner orders 2026-11-25 and 2026-11-26 merged; no older rule is left standing against a newer one).
+# Style profile: canon craft rules for this novel (story/style/style-pack.md is the one style source and wins; story/world-lock.md wins over both for world facts)
 
 ## 1. LEVEL AND SENTENCE SHAPE (owner order 2026-11-29: single source = story/style/style-pack.md)
 Language stays very simple (CEFR A1-A2; the owner finds B1 too hard). Style, rhythm, paragraph length, narrator remarks, feelings, dialogue and words are defined ONLY in style-pack.md; this section no longer repeats them. Older rules that said "mean 9-12", "no sentence over 18 words", "NO ANALOGY DESCRIPTION" and "NO MOOD METAPHORS" are REMOVED because they pushed writers into chopped, flat prose. What stays: everyday words, no idioms that need explaining, glossed new words, one name per thing, the plain word map, **[Name]** labels.

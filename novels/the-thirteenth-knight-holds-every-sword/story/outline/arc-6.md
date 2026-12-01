@@ -1,4 +1,4 @@
-# Arc 6: Across the Middle Sea (chapters 251-300). Dates: bible/calendar.md (wins). Detail source: bible/arcs-1.md (arcs 5-7 section).
+# Arc 6: Across the Middle Sea (chapters 251-300). Dates: bible/calendar.md (wins). (arcs 5-7 section).
 
 > STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 5 exists as real text and before ch 251 (locked setting 24). Style: style-pack.md only.
 

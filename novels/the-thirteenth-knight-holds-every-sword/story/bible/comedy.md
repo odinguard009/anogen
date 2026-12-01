@@ -17,7 +17,7 @@
 - Arc 2: 53 (garden club founded), 58, 69 (tourney betting), 76, 85 (Duke disguised at the academy), 93.
 - Arc 3: 103 (Year 6 festival), 113, 119 (Ishani vs Valerius memo war), 127, 135, 147.
 - Arc 4: 152, 164 (household after the reveal), 171, 181, 189.
-- Arcs 13-15: listed in arcs-4.md.
+- Arcs 13-15: see outline/arc-13.md to arc-15.md.
 - Arcs 5-16: field kitchens, ship life, Heaven Gate's bureaucracy of relics, Tawanqar condor flights, the hosts' council dinner (532), a coalition snowball fight at the pole (571).
 - Arc 18: alumni festival (805), the Duke "retires" for one day (810), cooking contest of three nations (818), the Pillars' farewell feast (824), three weddings (828, 830, 832), epilogue (835).
 

@@ -78,7 +78,7 @@ Chapters 1-250 still use retired names. When Odin orders the pass: run `tools/re
 Narration uses the plain word everyone knows. A story label is only a NAME, said once with the plain word beside it, never a replacement. Example found in the chapters: "Four Embers. Two with knives." must read "Four terrorists. Two with knives." (the plural "terrorists" 0 times in 250 chapters, "Embers" 70 times).
 | Concept | Plain word (narration) | Label (a name only; explain at first use) |
 |---|---|---|
-| members of the terror network | terrorists, terror cell, cell leader | Ashen Crowns (the network); Ember = a cell leader title; Cinder = a recruit title; Crown = a regional chief title |
+| members of the terror network | terrorists, terror cell, terror leader | Ashen Crowns (the network); Ember = a soldier; Cinder = a new recruit; Crown = a grafted leader (as in glossary.md) |
 | Eden's called shadow soldiers (the ten) | shadow knights | Pillars |
 | the school tournament | the tournament | the Silver Lists |
 | the trading firm behind the plot | the trading company | Lanternhouse Compact |

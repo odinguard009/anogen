@@ -1,4 +1,4 @@
-# Arc 8: The Grey Sea (chapters 351-400). Dates: bible/calendar.md (wins). Detail source: bible/arcs-2.md.
+# Arc 8: The Grey Sea (chapters 351-400). Dates: bible/calendar.md (wins).
 
 > STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 7 exists as real text and before ch 351 (locked setting 24). Style: style-pack.md only.
 

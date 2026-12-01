@@ -40,7 +40,7 @@ def retired_check():
     """Text that was retired by an owner decision must not appear in the story bible, outline, or engine files."""
     cfg = json.loads(read(STORY / "bible" / "canon-facts.json", "{}") or "{}")
     out = []
-    roots = [STORY / "bible", STORY / "outline", STORY / "brief.md", STORY / "proposals.md"]
+    roots = [STORY / "bible", STORY / "outline", STORY / "brief.md"]
     files = []
     for r in roots:
         files += list(r.glob("*.md")) if r.is_dir() else [r]

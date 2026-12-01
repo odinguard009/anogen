@@ -9,10 +9,10 @@ If two files disagree, the one named here wins; `story/world-lock.md` wins over 
 | Eden's own powers (Door, Gate) and his combat style | `power-system.md section 15` | power-system.md sections 15-16 give the same rules in short; battle-craft.md is the list of planned battles |
 | Gear and weapons | `gear.md`, `tech.md`, `armor.md` | spirits.md for beasts |
 | People | `characters.md`, `cast-combat-1.md`, `cast-combat-2.md`, `argentine.md`, `liora.md`, `mother.md` | |
-| Arc plans | `arcs-1.md` (arcs 1-7), `arcs-2.md`, `arcs-3.md`, `arcs-4.md` and `../outline/` | the outline lines win over these roadmaps |
+| Arc plans | `../outline/series.md` (arc map) and `../outline/arc-N.md` (one file per arc) | the only arc plans; the old bible roadmaps arcs-1..4 were merged into them and deleted |
 | Romance | `romance-plan.md` (stages and conflicts), `romance.md`, `romance-pairs.json` | |
 | Comedy | `comedy.md` | |
 | Plain words and first use | `glossary.md`, `first-use.md`, `consistency-arc1.md` (tables) | `additions-2026-11-29.md` is a history of owner additions; rules in it live on in the files above |
 | Debts and threads | `debts.md`, `threads.md` | |
 | What happened | `summaries.md`, `state.md` | |
-| Owner rules that apply to every arc | `../series.md` (the file name is old; it holds owner rules, not the arc map; the arc map is `../outline/series.md`) | |
+| Owner rules that apply to every arc | `../world-lock.md` (world, names, language), `gear.md`, `armor.md`, `spirits.md`, `void-knights.md`, `power-system.md` | the old story/series.md was deleted; each rule lives in one of these |

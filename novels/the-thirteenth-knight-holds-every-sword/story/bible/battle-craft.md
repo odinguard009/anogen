@@ -78,7 +78,7 @@
 57. Rowan's sun throws Ubrak's shadow across the sky; Eden opens a door in a cloud (493)
 58. Lysette's Seedtime grows a beginning inside Lament's song: one child's voice that it cannot erase (597)
 
-## New-arc tricks (arcs-4.md)
+## New-arc tricks (arcs 13-15)
 59. Sefa links four fronts so one door moves a reserve across continents (624)
 60. Gravemother's tide reversed by Kirana while Eden opens a door in the trough beneath it (618)
 61. Stonewarden as an anvil, the Thousandfold Knight as a hammer, Cinderback between (630)
@@ -104,7 +104,7 @@
 - Arc 11: terraces, thin air, condor drops, a well's depths (underwater).
 - Arc 12: dreams, sunlit cathedral, ritual circle of hosts.
 - Arc 13: seven fronts, polar night, ice cliffs, aerial on Mavra.
-- Arcs 13-15: see arcs-4.md.
+- Arcs 13-15: see outline/arc-13.md to arc-15.md.
 - Arc 17: the Throne of Nothing, the Wound, inside a god.
 - Arc 18: festival grounds (trimmed arc, 801-835).
 

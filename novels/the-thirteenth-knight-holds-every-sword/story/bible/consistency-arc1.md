@@ -2,7 +2,7 @@ STATUS 2026-12-01: reference tables for plain words and first use. story/world-l
 
 # Consistency settings — Arc 1 (chapters 1–50)
 
-Owner order, 28 Nov 2026. This is a **setting for future rewrite work**. Chapters are not edited by this file.
+Owner order, 28 Nov 2026. These are reference tables (plain-word map, first-use cards). Chapters are not edited by this file; story/world-lock.md wins over it.
 
 ## 1. Why this file exists
 
@@ -49,17 +49,6 @@ A scan of chapters 1–50 found the same thing called by two names, and special 
 - **Corentin Hollen** — Lysette's brother, executed in PR 110 by the Vigil. She does **not** know who did it until ch 140.
 - **Liora** — Eden's mother, dead before the story. The Tailor sends regards in ch 50; the full truth waits until ch 400.
 - **Ashen Crowns**: **Cinder** = new recruit, **Ember** = soldier, **Crown** = grafted leader. Use only these three.
-
-## 5. Detected inconsistencies to fix in the rewrite
-
-1. "Black Thirteen" (ch 21) vs "Thirteenth Vigil" (ch 3, 13, 20, 36, 37) — one name, two labels. Keep "Thirteenth Vigil"; explain "Black Thirteen" as a rumor if used.
-2. "Hushborn" (ch 31, 46) vs "Husk" (9 chapters) — no plain difference given. Add a one-sentence definition at first use of each.
-3. **Lance Nine / Lance One** — no plain explanation at first use. In the rewrite, say "the group" in narration; use "Lance Nine" only once as the official name, with "a group of five students" on the same line. Never use "lance" by itself to mean a team.
-4. "veinline" and "vein-steel" each appear once in ch 28 without explanation. Add a plain sentence there.
-5. "Halvard Strent" and "Strent" are mixed; give the full name at first use in each chapter.
-6. ch 27 says the summons came "on Saturday morning" although that chapter covers Mon–Fri 14–18 Dec. Check against `story/bible/calendar.md` when rewriting ch 27.
-7. "handkerchief" and "scarf" both appear; confirm they are never treated as one object.
-8. First-use labels for **[Tavu]**, **[Ithe]**, **[Wyl]**, **[Osk]**, **[Thessa]**, **[Grask]**, **[Citation]**, **[Lampwick]** exist in `first-use.md`; keep the descriptions and the costs when rewriting.
 
 ## 6b. Plain-word map for confusing words
 

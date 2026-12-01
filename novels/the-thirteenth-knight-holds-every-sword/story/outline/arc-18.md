@@ -1,4 +1,4 @@
-# Arc 18: Names Spoken Openly (chapters 801-835; trimmed epilogue). Dates: bible/calendar.md (wins). Detail source: bible/arcs-2.md.
+# Arc 18: Names Spoken Openly (chapters 801-835; trimmed epilogue). Dates: bible/calendar.md (wins).
 
 > STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 17 exists as real text and before ch 801 (locked setting 24). This arc is warm and funny, with one gentle thread (the duchies' parliament and the Pillars' farewell). No fake danger. Every chapter still needs a goal, an obstacle and a turn, even a small one (a cake, a speech, a lost ring). Style: style-pack.md only.
 

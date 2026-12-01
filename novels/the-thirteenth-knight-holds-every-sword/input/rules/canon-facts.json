@@ -56,6 +56,26 @@
    "file": "input/bible/creatures.md",
    "what": "Hush moves faster since PR 93 (bible/creatures.md)",
    "pattern": "Since then the Hush"
+  },
+  {
+   "file": "input/bible/groups.md",
+   "what": "knight orders answer to the king; state bodies answer to Ministers; Prime Minister leads the cabinet",
+   "pattern": "the state body answers to a Minister, the knight order answers to the king"
+  },
+  {
+   "file": "input/bible/groups.md",
+   "what": "Prime Minister Ansel Marrick, chosen by merit",
+   "pattern": "Ansel Marrick"
+  },
+  {
+   "file": "input/bible/groups.md",
+   "what": "order and body are posted together: Order of the Balance in the Crown Police",
+   "pattern": "Order of the Balance"
+  },
+  {
+   "file": "input/bible/systems.md",
+   "what": "why 1980s guns and cannon have not ended the Hushborn war",
+   "pattern": "Why guns and cannon have not ended the Hushborn war"
   }
  ],
  "retired": [

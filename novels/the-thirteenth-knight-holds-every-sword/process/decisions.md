@@ -370,3 +370,10 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - Deleted from process/records/threads.md: 54 rolled items (planted in archived chapters 2-48, no planting text in the live plan); ch 6's dead-master requisition is kept as thread 48. Deleted from knowledge.md: the obsolete "Reactions" line.
 - arc-4: "Justiciar" became "Commissioner" (3 lines); the ch 160 card no longer names Aethra. combat.md: Felix's "shooting arm" became "shooting shoulder is ruined (382)".
 - glossary.md: 7 names added (Selu, Lume, Ennu, Nihra, Frostplate, Grey Shepherd, Kept Knights). Arc 5 ch 214 (Auda): cost clause added (hollow, morning grey for good).
+
+## 2026-12-01 State structure and 1980s logic (owner's second setting order)
+- Owner order: knight orders and state bodies have different names and separate authority; orders report to the king; bodies report to ministers chosen by merit, led by a Prime Minister; the king oversees and may intervene. Era: the 1980s plus mana engineering with a clear reason for every missing item. Plot and summaries may change to fit.
+- Done: rules/world-lock.json (state_structure) and world-lock.md (section 4b); groups.md (new subsection "State and chains", order names, identities table); systems.md (new subsection "Mana engineering" with the 1980s checklist and the guns/cannon reason); world.md (Hallowcrest run by Training Command in the Ministry of Education); characters.md (Argentine masters of the Order of the Throne); glossary (new subsection); canon-facts.json (4 pinned facts); proposals P15-P17.
+- New files were not allowed by engine/layout.json (the standard is shared by all novels), so the two texts live inside groups.md and systems.md as H3 sections.
+- Outline: ch 94, 160, 301 and 306 edited (chain of command stated). No other line breaks the new structure; a scan of arcs 1-9 found the words Marshal, Commissioner, Admiral, Council of Masters and minister used in ways that fit.
+- Dual hats (P15) keep all existing titles true; the Prime Minister is a new minor character (Ansel Marrick).

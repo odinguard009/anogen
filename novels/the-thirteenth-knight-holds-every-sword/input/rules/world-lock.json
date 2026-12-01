@@ -152,5 +152,56 @@
    "retainer": "\\b[Rr]etainers?\\b"
   },
   "mention_ok_extra": "hand cart|3x Earth|three times Earth|not Earth|NOT Earth|Earth's"
+ },
+ "state_structure": {
+  "_note": "Owner order 2026-12-01 (second): knight orders and state bodies have different names and separate authority. Prose: world-lock.md section 4b; facts: bible/groups.md, section State and chains.",
+  "orders": {
+   "Order of the Throne": "Royal Guard",
+   "Order of the Tower": "Wall Army",
+   "Order of the Gull": "Navy",
+   "Order of the Thorn": "Rangers",
+   "Order of the Balance": "Crown Police",
+   "Order of the Deep": "Mage Corps",
+   "Order of the Lamp": "Medical Corps",
+   "Order of the Griffon": "Air Cavalry",
+   "Order of the Hearth": "Supply Corps",
+   "Order of the Bell": "Training Command",
+   "Order of the Key": "Intelligence Service",
+   "Order of the Anvil": "Engineer Corps",
+   "Thirteenth Vigil": "none (no state body)"
+  },
+  "ministries": {
+   "Household Office (not a ministry; the king's own)": [
+    "Royal Guard"
+   ],
+   "Ministry of Defence": [
+    "Wall Army",
+    "Navy",
+    "Rangers",
+    "Air Cavalry"
+   ],
+   "Ministry of the Interior and Justice": [
+    "Crown Police"
+   ],
+   "Ministry of Health": [
+    "Medical Corps"
+   ],
+   "Ministry of Finance and Supply": [
+    "Supply Corps"
+   ],
+   "Ministry of Education": [
+    "Training Command"
+   ],
+   "Ministry of Foreign Affairs": [
+    "Intelligence Service"
+   ],
+   "Ministry of Mana and Public Works": [
+    "Mage Corps",
+    "Engineer Corps"
+   ]
+  },
+  "head_of_government": "Prime Minister",
+  "order_chain": "knight order -> Master -> the king (writ)",
+  "state_chain": "state body -> its head -> Minister -> Prime Minister -> the king (oversight, writ, direct order)"
  }
 }

@@ -886,6 +886,19 @@ Named gear, powers, techniques, jobs, classes and moves are always **[Name]** in
 - Cinder = a thin, hungry Ember runner. Cinders pass cards and leaflets for the Ashen Crowns.
 - Thornmere = an old place name. A black card with a pressed red flower and the words "Remember Thornmere" is a message from the Ashen side.
 
+#### Added 2026-12-01 (state and mana engineering; owner order 2026-12-01, second)
+- Knight order = a body of sworn knights who answer to the king. Each has its own name (Order of the Throne, Tower, Gull, Thorn, Balance, Deep, Lamp, Griffon, Hearth, Bell, Key, Anvil) and sits inside one state body.
+- State body = a service of the kingdom (Crown Police, Wall Army, and so on) that answers to a Minister. Its name is never the name of the order inside it.
+- Ministry = a branch of the kingdom's daily business, led by a Minister (Defence; Interior and Justice; Health; Finance and Supply; Education; Foreign Affairs; Mana and Public Works). The Household Office is the king's own and is not a ministry.
+- Prime Minister = leader of the cabinet, chosen by merit. Now: Ansel Marrick.
+- Merit Roll = the ranked list of those who passed the Long Examination; ministers and the Prime Minister come from it.
+- Merit Board = nine senior civil servants who can remove a minister by a two-thirds vote.
+- Long Examination = the three-day written civil service examination, open to any adult.
+- Civil List = the money that pays the king's household and the Royal Guard.
+- Writ = a sealed written order of the king; a direct order is the king's order given to one person outside the usual line.
+- Council of Masters = the masters of the knight orders sitting under the king. It is not the cabinet.
+- Ledger engine = a tube-and-relay accounting machine; the most a 1980s mana world has for a computer.
+
 
 STATUS 2026-12-01: reference tables for plain words and first use. input/rules/world-lock.md wins on world, era and names; input/style/style-pack.md wins on style (including the figurative-language rule).
 

@@ -600,6 +600,71 @@ A bonded knight may also send a small item through Stillwater without calling th
 The silver feather stamped inside Eden's gauntlet cuff is the mark of his mother's Keeping. At age 10 Liora's Keeping sealed his Door (bible/systems.md section 15). The feather is the seal's mark, and it sits inside the gauntlet because the Umra plate is Door gear. Eden does not know this until ch 175; in arc 1 and 2 the reader sees only the mark.
 
 
+### Mana engineering
+(Owner order 2026-12-01, second: the 1980s logic. Rule text: rules/world-lock.md section 2.)
+
+Owner order 2026-12-01 (second): the era is the 1980s; world-building logic must run; the role of magic and mana engineering must not be ignored, and where something is missing the reason must be clear and concrete. Rule text: rules/world-lock.md section 2. Marked [design] = the assistant's choice to fit that order; Odin may change it (proposals P17).
+
+#### 1. The one idea
+Mana is the planet's fuel. It rises from the deep core through **veins** of rock and pools at **wells** (systems.md, "MANA: the fuel"). A mana engineer does for mana what a 1980s engineer does for oil, coal and electricity: finds it, moves it, stores it, meters it, and sells it. Everything in this file follows from three facts:
+1. **Mana is local, heavy and dirty near its source.** It is thick at the veins and wells, thin far from them. A device must carry its own charge (mana stone) or sit on a line.
+2. **A strong mana field fouls fine things:** powder (so bullets are mana-lock rounds, not gunpowder), thin etched circuits (so no microchips), photographic film (so photographs are mana-plate prints, grey and slow), and any one-shot explosive not made of mana stone. Slow, heavy, coarse machinery works well.
+3. **The Hush is the war that eats every budget.** About 30% of the land is already the Pale. States spend on walls, wards and arms before anything else.
+
+#### 2. The grid
+- **Crown Well** (under Solmarch) is the kingdom's main power source; it is guarded by the Mage Corps and the Order of the Deep. Other great wells feed other nations. **Veins** run under the land; **veinline** is the cable and rail laid on a vein (trains run on it; trams run on short spurs).
+- **Mana stone** is the battery and the fuel. It is mined, charged at a well and carried in a casing; a truck engine, a lamp, a pistol grip, an armour core each hold one. A **mana stone charge** is bought like petrol or coal. Overcharged or cracked stone is the only common explosive: the "unstable stones" Kell sells to the Ashen Crowns (arc 2) and the bomb trucks (ch 98) are that.
+- **Mana lamp** replaces the electric lamp; **mana engine** replaces the petrol or diesel engine (heavy, loud, long-lived, slow to start); **mana battery** is a charged stone in a casing.
+- **Licence and safety.** A mage licensed by the Mage Corps may charge stones, inspect works and sign a safety plate. Unlicensed charging is a crime (the Crown Police investigate). The Ministry of Mana and Public Works sets the tariff; the Engineer Corps builds and repairs the lines and the walls.
+- **Tithe.** The Supply Corps collects the mana tithe with the grain tithe; poor districts pay in charge rather than coin.
+
+#### 3. The 1980s checklist (each item: 1980s version -> Elysmar version, or why it is missing)
+| 1980s item | On Elysmar (PR 112) | If missing: the concrete reason |
+|---|---|---|
+| Power plant and electric grid | The Crown Well and wellhouses feed veinline; mana lamps and engines | n/a |
+| Street lamps, bulbs | Mana lamps are the ordinary light (the old fuels are gone) | n/a |
+| Cars, buses, trucks | Mana-engine cars, buses and trucks; a full charge lasts a day's drive | n/a |
+| Trains, trams, lifts | Trains on veinline; trams on spurs; elevators in concrete buildings | n/a |
+| Aircraft | Few, mana-fuelled, short range (Air Cavalry also flies griffons) | Charge weight: a stone big enough for a long flight is too heavy; wings need rest at a well-stop every few hundred miles. So aircraft are a rich man's or a general's tool |
+| Rockets, satellites | None | Propellant is powder-like and mana fouls it; no one has a clean fuel. Radio runs on bellwire relays and towers instead of satellites |
+| Telephone and exchange | Telephone exchange and handset; calls run on bellwire | n/a |
+| Telegraph, pager, mail | **Bellwire** is the long wire that carries alarms and news; ordinary post by truck and train | n/a |
+| Radio, television | Radio and television run on mana tubes; the signal is short range and clear only under a relay; near a Choir (it takes all sound) radio and phones go silent | The Choir's silence is why orders in a fight go by **bellwire sigils** on the plate (resonance), not by radio (systems.md section 16) |
+| Tape recorder, record player | Tape recorders, record players on mana motors | n/a |
+| Typewriter, printing press | Typewriters, mana presses, newspapers | n/a |
+| Calculator, computer | Calculators and mechanical-tube accounting machines (the Ministry of Finance and Supply's "ledger engines") | No microchips: a mana field fouls etched circuits, so machines stay at the level of valves, relays and punched tape. No networks, no screens that think |
+| Camera, film | Mana-plate prints (grey, slow, a long exposure) | Mana fogs fast film |
+| Plastics, light chemistry | Resin, rubber and glass from the veinline towns; steel, concrete, brass | n/a |
+| Nuclear power and weapons | None | The physics was never found, and no one needed it: mana already supplies cheap power, and the worst thing a state can do with a stone is overcharge it |
+| Firearms | Rifles, pistols and submachine guns exist as **mana-lock** weapons (a charged stone fires the slug); short heavy slugs pass aura | See section 4 |
+| Artillery, tanks | Cannon, mana-engine tractors and armoured trucks exist, slow and short ranged | Fouled powder, shell wards, aura: cannon does not decide a battle against Hushborn or knights (systems.md rules of battle 9) |
+| Armour | Plate with a mana core: ward-plate (bible/systems.md section 16) | n/a |
+| Medicine | Hospitals, X-ray, surgery, antibiotics, blood banks; healers (Tenets and Medical Corps) cover wounds | A healer's power is rare and tires the healer (Clara); doctors do the work for everyone else |
+| Banks, money, the stock exchange | Banks, bills, shares, the Isthmus Company-style trading firms, futures (arc 7 grain futures) | n/a |
+| Factories and mass production | Mana-driven factories on the veins; assembly lines for trucks, plate and mana lamps | n/a |
+| Computers in war, radar, guided missiles | None | Same reason as microchips and powder; fine guidance fails under mana; bellwire sigils and watchers are the "radar" |
+| Birth control, public health, schools | Schools by law (Education); the mana orb test at 14 (systems.md) | n/a |
+
+#### 4. Why guns and cannon have not ended the Hushborn war [required; concrete]
+1. **Powder fails near mana.** Anywhere a vein or well is near, powder misfires; guns are mana-lock (a stone fires the slug) and cost a stone per shot.
+2. **Husks are many and cheap; slugs are costly.** A line of 200 Husks needs more stones than a district has.
+3. **Aura and wards.** A trained knight's aura turns a fast light slug; a heavy cannonball gets through but is slow and aimed by eye. Wards catch shells; heavy ordnance on a ward line is a waste.
+4. **The Pale and the Choir.** The Pale eats metal and light; a Choir swallows the sound of the guns. Fighting in the Pale is melee and aura work; an army's artillery stops at the Wall.
+5. **So the Wall is a ward, not a gun line.** The Wall Army holds the Southern Wall with ward-lances, mana-lock rifles and knights at the gates. The Engineer Corps builds the wards and the tunnels; the guns are a support, not the answer.
+
+#### 5. Magic and mana engineering at work in the economy
+- **Jobs:** wellkeeper (tends a well), mana fitter (lays veinline), stone-charger (a licensed mage), ward-glazier (makes ward glass), lamp-man, bellwire operator, mana-lock gunsmith, tithe collector. A student can be bonded to any of them (the Twentieth Rule sends many dropouts to the Wall as soldiers).
+- **Cost of a spell:** a household spell (warm a cup, light a lamp-stone) is free; a large spell takes charge from the caster's core (systems.md). A mage's value is that he charges stones faster than a well.
+- **Class and money:** a well-district town is rich; a town without a vein is poor and buys charge by the stone. Refugee camps (Supply Corps) are charged by truck.
+- **War:** every general counts stones, not shells.
+- **Why magic still matters in a 1980s world:** only a trained person can hold aura or a Tenet (a unique power). A machine can be fouled, a knight cannot; so knights stay the decisive force and the orders stay sworn to the king.
+
+#### 6. Tech and the tone of a page
+- A chapter may add at most 2 new tech terms (world-lock section 2). New terms come from this file first.
+- Machines are heavy, loud, humming with mana, smelling of hot brass. Not clean, not silent, not electronic. Telephones have dials and cords; radios have knobs; television is a grey screen in a shop window.
+- Never write "computer", "screen", "keyboard", "internet", "phone app", "battery pack", "satellite" or "electricity" (the world-lock audit may flag them; use mana engine, ledger engine, bellwire, mana stone).
+
+
 ## Limits and costs
 
 Every power has a price. Each price is shown on the page in plain words (cold, a nosebleed, a shorter breath, a hollow day), never as a number.

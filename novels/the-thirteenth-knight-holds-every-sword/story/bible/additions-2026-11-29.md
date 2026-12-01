@@ -131,5 +131,5 @@ Each key enemy gets one plain "what you see" sentence at first use, an obstacle 
 
 - `story/style/style-pack.md` and `story/style/capitalization.md` are read before any chapter.
 - `story/bible/additions-2026-11-29.md`, `gear.md`, `enemies.md`, `spirits.md` are added to the writer and rewrite prompts.
-- `story/bible/writer-digest.md` carries the short form; `consistency-arc1.md`, `first-use.md`, `glossary.md`, `mechanics.md` and `canon_names.txt` are updated so the on-page words agree.
+- `story/bible/writer-digest.md` carries the short form; `consistency-arc1.md`, `first-use.md`, `glossary.md`, `power-system.md section 19` and `canon_names.txt` are updated so the on-page words agree.
 - `ops/engine.json` HOLD stays active. These are component edits only. No chapter is written, edited or rebuilt until the owner gives a chapter order.

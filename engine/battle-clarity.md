@@ -14,7 +14,7 @@ Show the setup, surprise with the result: never hide what the hero is doing; hid
 
 ## 3. Limits
 - At most 3 active characters per scene; others are named only to be placed (behind the wall).
-- At most 1 new mechanic per scene, stated plainly at or before use as: what is seen, what happens, what follows (see story/bible/mechanics.md).
+- At most 1 new mechanic per scene, stated plainly at or before use as: what is seen, what happens, what follows (see story/bible/power-system.md section 19).
 - Action sentences: one action each, about 12 words, never over 25.
 - Never "something happened out of sight": the reader sees the cause of every result.
 - Cool comes from a distinctive object or sound, a confident enemy, and witness reactions. The hero stays flat.

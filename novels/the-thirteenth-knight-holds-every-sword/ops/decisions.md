@@ -1,6 +1,5 @@
 # Decisions log (auto-decided under ops/sop.md; one line each)
 
-> Older decisions (2026-11-25 to 2026-11-28) are in ops/archive/decisions-2026-11-25-to-28.md: history only, their style rules are void. Live rules: engine/locked-settings.md and story/style/style-pack.md.
 
 ## 2026-11-29 — owner order: restructure story repo around one style source (no chapters produced)
 
@@ -194,3 +193,8 @@
 - Causes found: (1) every owner order was written as prose into several files by hand; no machine rule came first. (2) The only cross-file guard, canon_check.retired_check, read a hand-typed list (canon-facts.json "retired") that held old Concord date strings and none of the newer orders, and it scanned only bible, outline and engine .md files, not style, roles, templates, prompts, JSON or txt. (3) world_check.py and reveal_guard.py read chapters only. (4) The managing-editor audit judged style and summaries of recent chapters; it never compared the rule files with each other. (5) "Ready" was a prose claim by the same session that made the change, not a tool result. (6) AGENTS.md (declared single source) lacked locked setting 25 and engine/locked-settings.md lacked setting 22: the two copies had drifted unseen.
 - Fix: tools/setting_audit.py (locked setting 34): reads world-lock.json, scans every live file, checks the two locked-setting lists, is run by start.py and validate.py (ERROR blocks commit), writes ops/setting-audit.json (--stamp), has tests. First run found and fixed 25 live lines (carts, wagons, quills, candles, musket, Chinese/American labels, 1990s/1980s wording) and the two drifted settings. Rule: no "settings ready" claim without a PASS line from this tool.
 - Not covered by the tool (said plainly): chapters 1-250 (rename pass waits for the owner), meaning-level conflicts (who knows what, dates), and invented terms that no rule lists yet.
+
+## 2026-12-01 Bible merge and repo cleanup (owner order)
+- Merged: mana.md and mechanics.md into power-system.md (sections 18 and 19); combat-style.md into powers.md (Eden's powers and combat style). References updated in engine, roles, AGENTS.md and bible files; the writer prompt now loads `powers?` as the conditional extra. Two stale lines fixed on the way ("Meridian Age" gun line; "faces turn to glass").
+- Deleted (git keeps them): tools/addbeat.py and tools/splitlong.py (unused; splitlong cut sentences, against the style lock), partial EPUBs chapters-1-20..90 (arc EPUBs 1-4 replace them), novels/<slug>/archive (old superseded chapters 1-109, EPUBs, old bible and state log), repo-root archive/, ops/archive (old run logs, old decisions), ops/rewrite-cards (generated; now gitignored), ops/rewrite-accept, ops/quality-contract.md, ops/writing-rules.md (duplicates of the style pack and AGENTS.md), engine/scheduled-task-prompt.md and engine/rewrite-prompt.md (replaced by the chapter method). The stray `C:\Users\...` folder was removed from disk.
+- Kept on purpose: canon_repair.py (imported by canon_dates.py; first judged unused by mistake and restored), tests/fixtures, all story content files.

@@ -11,3 +11,6 @@ novels/*/ops/context-log.jsonl
 
 # stray folder created by build_epub.py from a Windows output path (not part of the project)
 C:*
+
+# generated per-chapter working cards (rewrite_cards.py recreates them)
+novels/*/ops/rewrite-cards/

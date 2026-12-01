@@ -5,7 +5,8 @@ If two files disagree, the one named here wins; `story/world-lock.md` wins over 
 | World identity, era, names of services and enemies, titles | `../world-lock.md` (+ `.json`) | world.md, tech.md, orders.md, invaders.md, enemies.md, glossary.md carry details |
 | Who knows Eden's identities | `knowledge.md` | secrets.md (reveal list), reveal-ladder.md, reveal-guard.json (phrases) |
 | Dates and calendar | `calendar.md` | timeline.md is the history of the world, not the school year |
-| Powers, mana, Tenets, jobs, Forms | `power-system.md` | powers.md (Door and Gate), mana.md, mechanics.md (cheat sheet), combat-style.md, battle-craft.md (list of battles) are summaries or details; power-system.md wins |
+| Powers: rules for everyone (mana, aura, Tenet, class and job, battle rules, mana in the world, fight cheat sheet) | `power-system.md` (sections 1-19) | |
+| Eden's own powers (Door, Gate) and his combat style | `powers.md` | power-system.md sections 15-16 give the same rules in short; battle-craft.md is the list of planned battles |
 | Gear and weapons | `gear.md`, `tech.md`, `armor.md` | spirits.md for beasts |
 | People | `characters.md`, `cast-combat-1.md`, `cast-combat-2.md`, `argentine.md`, `liora.md`, `mother.md` | |
 | Arc plans | `arcs-1.md` (arcs 1-7), `arcs-2.md`, `arcs-3.md`, `arcs-4.md` and `../outline/` | the outline lines win over these roadmaps |

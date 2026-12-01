@@ -1,5 +1,5 @@
 # Arc roadmap, part 3: battle mix and aura moments per arc
-Style stage per arc (combat-style.md): I arcs 1-2, II arcs 3-5, III arcs 6-7, IV arcs 8-10 (the two short Heaven Gate arcs), V arcs 11-15, VI arcs 16-17 (arcs 14-16 detail: arcs-4.md).
+Style stage per arc (powers.md (combat style)): I arcs 1-2, II arcs 3-5, III arcs 6-7, IV arcs 8-10 (the two short Heaven Gate arcs), V arcs 11-15, VI arcs 16-17 (arcs 14-16 detail: arcs-4.md).
 Tags: flex (easy, awe), puzzle (rules, terrain, timing), strained (he must truly try), costly (win with a real loss). Aim per arc about 30/35/25/10. Aura: rare, earned by hiding, always with reaction shots.
 
 ## Arc 1 (1-50)

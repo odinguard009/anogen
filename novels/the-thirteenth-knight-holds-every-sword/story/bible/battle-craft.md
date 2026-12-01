@@ -2,7 +2,7 @@ SUPERSEDED where it conflicts by story/bible/power-system.md (owner order 2026-1
 # Battle craft: toolkit for the Lead Writer (reference)
 
 ## Principles
-- Eden's base style, named forms and team combos: combat-style.md. Stage I fights are calm and one-sided; variety grows as retainers and relics unlock.
+- Eden's base style, named forms and team combos: powers.md (combat style). Stage I fights are calm and one-sided; variety grows as retainers and relics unlock.
 - Eden is overpowered; fights stay exciting because of HOW he wins. Every fight introduces at least one new application (list below; never repeat a trick as the centrepiece).
 - Banned default: "summon a bigger weapon". Escalating raw power is the last answer, never the first.
 - Use power by theme and constraint: doors need edges; relics have wills and odd properties; loans need middle names; Raiments toll.
@@ -15,7 +15,7 @@ SUPERSEDED where it conflicts by story/bible/power-system.md (owner order 2026-1
 - Self-imposed handicap: hiding his identity, protecting someone, a rule he keeps, a tool he must not use. Say which in the scene.
 - Protect while fighting: someone fragile in the frame raises tension without lowering his power.
 - Aura beats: a sliver of the Emperor's authority, used sparingly; show reactions.
-- Narrate as a tactician: options, costs, choice, result. Show the setup, surprise with the result: the reader must SEE what the hero is doing before it pays off. Follow engine/battle-clarity.md (fight card, beat order, 3 actors, 1 new mechanic) and story/bible/mechanics.md.
+- Narrate as a tactician: options, costs, choice, result. Show the setup, surprise with the result: the reader must SEE what the hero is doing before it pays off. Follow engine/battle-clarity.md (fight card, beat order, 3 actors, 1 new mechanic) and story/bible/power-system.md section 19.
 
 ## Signature tricks (debut chapter; one new per fight)
 1. Door in an awning's shade drops a target into the cellar below (3)

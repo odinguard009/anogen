@@ -21,7 +21,7 @@ Bertram: teaspoon, garrotte, and silence; a door opens and someone is simply gon
 ## The Tutor (Melchsee's echo)
 A soul of the Void, always in black armor (void-knights.md). Never fights Eden for real; spars on the board's edge with a single shadow-cane, showing the form Eden needs next. Rhythm of a chess master. Spotlight: 720 shows Eden the Throne by fighting him one last time.
 
-## Ten retainers: see combat-style.md. Gorrath (tower shield, voices) gets spotlights at 23, 622 and 744 (holds a collapsing road alone).
+## Ten retainers: see powers.md (combat style). Gorrath (tower shield, voices) gets spotlights at 23, 622 and 744 (holds a collapsing road alone).
 
 ## Admiral Kirana (Thalos): "Tidecall"
 Curved sea-blade and command of currents and storms. Wide sailor's stance on a deck that never stays still. Tactics: makes the sea choose sides. Weakness: sickens away from salt water. With Eden: storm shadows for his doors (248), troughs for doors (356, 618). Spotlight: 370 survives a succession hunt by drowning the assassins' boat; 618 Gravemother.
@@ -33,7 +33,7 @@ Glaive and Living Mountain: walls, roads, fortresses in an hour. Planted, unhurr
 Never draws a weapon; she tugs fate-threads so ambushes arrive late and bridges crack on cue. Rhythm: chess played on time itself. Weakness: each great pull ages her. Credible motive: she believes order prevents famine and war, and she has seen both. Spotlight: 530 her duel of threads with Ishani's dreams; 540 her last free act.
 
 ## Nihl, the First
-Eden's style mirrored and darker (combat-style.md). Spotlight: 398 foe; 548 ally, back to back.
+Eden's style mirrored and darker (powers.md (combat style)). Spotlight: 398 foe; 548 ally, back to back.
 
 ## Count Arkady Belozerov
 Spymaster; a cane-sword and the Ledger's threads (651-700). Fights only cornered; prefers to make others fight. Motive: he loved the Empress and thinks the world killed her. Spotlight: 693.

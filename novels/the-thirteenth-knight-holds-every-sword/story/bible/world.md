@@ -30,7 +30,7 @@
 
 ## Battle system: jobs, mana, gauge, spirits and Forms (world-bible summary, owner check 2026-11-29)
 - **Jobs.** Every knight and mage has one registered job with a unique name (Silent Assassin, Dragon Knight, Red Blade, Paladin, and the rest in tech.md). A job sets the armor shape, the weapon and where its mana core sits.
-- **Mana.** Shared power for everyone (mana.md). It is drawn from the planet's veins and held in a core. Mana is what loads guns, lights lamps, powers armor and feeds Frost and Tolls.
+- **Mana.** Shared power for everyone (power-system.md section 18). It is drawn from the planet's veins and held in a core. Mana is what loads guns, lights lamps, powers armor and feeds Frost and Tolls.
 - **Job gauge.** On top of shared mana, each job has its own gauge (power-system.md section "Job gauge"). It is not a level, a number or a bar. It builds in a different way for each job (a move, a stance, a shot) and is spent on a ready skill. On the page it is a body feeling only: the chest tightens as the gauge fills and goes loose when it is spent. A chapter never states the gauge as a figure.
 - **Aura.** The will made visible. Aura stops ordinary bullets and blades and is tiring; a fast light shot slides off it, a slow heavy slug gets through (Rill).
 - **Spirit beasts.** Every spirit beast is a mechanical magical animal, never human-shaped and with no centaur mode. Eden's [Corvine] has a mount form and an armor layer only. A knight calls it only when needed; it may come alone, with the armor, or in a combined form. Its uses are mount, armor layer, or transform (vehicle or weapon). The fight style belongs to the knight. Canon spirits and their modes are in spirits.md.

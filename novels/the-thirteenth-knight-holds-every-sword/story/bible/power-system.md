@@ -1,5 +1,5 @@
 # Power system: the authoritative primer (owner orders 2026-11-25)
-This file wins over powers.md, mana.md, combat-style.md and battle-craft.md where they conflict. Tech: tech.md. Reveals: reveal-ladder.md. The planet-mind secret: mother.md.
+This file wins over powers.md, power-system.md section 18, powers.md (combat style) and battle-craft.md where they conflict. Tech: tech.md. Reveals: reveal-ladder.md. The planet-mind secret: mother.md.
 
 ## Summary for writers (English; same content as the Indonesian summary below)
 1. Four layers, always in this order: MANA -> AURA -> TENET -> CLASS/JOB.
@@ -370,3 +370,65 @@ Eden's cover: he acts "good, tired, unambitious". He wins the way a Year 5 rank 
 - Power reconfigured: Year 5 = active knight level. See characters.md for job assignments.
 - Owner additions 2026-11-29: Exa opens into a tall IXA-style shield (point 1); job gauge shown as a body feeling (point 2); legion command moves in 15b (point 10); Form growth ladder and four new Forms in 14 (point 8); grey-eye Veil tell and public secrecy (point 7). Full index: additions-2026-11-29.md.
 - Scale/population consistency required in all measurements.
+
+## 18. Mana in the world (merged from power-system.md section 18, 2026-12-01; section 1 above is the short rule)
+**Mana.** The living current of Elysmar. It rises from the planet's deep core, runs through rock in veins (thick as rivers under mountains, thin as hair under farmland) and pools in wells. Also used as fuel (mana stone).
+
+**Crown Wells.** The 21 great wells of the world. 8 lie under the Pale now. 13 remain, one per surviving nation. A nation without a Crown Well cannot train knights at scale; this is the root of all politics.
+
+**Deep ocean breaks veins.** Shallow seas and land bridges carry them. Ships use vein-keels (keels of vein-stone) to draw mana for sails and wards.
+
+**Daily use.** Lanterns, water pumps, wards on doors, healing salves, field rations that store warmth, engines, batteries. Mana-lock guns and cannon exist, but mana fields foul the charge and aura turns aside bullets, so crossbows, wards and knights still rule the front.
+
+**The core.** A knot of mana behind the sternum. Everyone has one; only some are deep enough to fight.
+
+**Bells.** Capacity, measured once a year by the Resonance Bell (a bronze bell the height of three men in the Hallowcrest atrium). The candidate lays a palm on it and pushes mana. One clear tone per grade.
+- 1 Bell: ordinary person. 2: soldier. 3: knight-capable. 4: officer, top 5% of students. 5: captain-grade, one or two per year. 6: order masters, legends. 7: once a generation.
+
+**Recovery.** Sleep, food, standing near a well. Mana-wither from overdraw: hair greys, hands go cold, heart slows. Severe wither kills.
+
+**Tenet (ability theme).** Every person develops exactly one Tenet between ages 12 and 14, at the Kindling (a fever night). A Tenet is a theme born from the person's deepest conviction or wound, not a power level. Two people with the same Bells can have Tenets of opposite natures.
+
+Anatomy: Theme (the idea), Form (how it shows: weapon, sense, field, beast-shape), Law (the one rule it cannot break).
+
+Tiers (depth): Spark (it reacts), Shape (it obeys), Edge (it creates new uses), Crown (it changes the area around you), Sovereign (it changes the rules of the world in a small radius; only a handful alive). The tier deepens only when conviction is tested and chosen again. Training refines control, not depth.
+
+A Tenet can warp if conviction breaks. Warping is a known tragedy.
+
+Registration: in Verandel, Tenets registered with the middle name at the order or academy, sealed. Only the order master may open the record.
+
+**The Refusal.** Elysmar's mana slowly unmakes beings not born of it. Hushborn survive by turning land Pale. Valkyries survive a while by sealing their wings.
+
+**Valkyrie arts.** Not Tenets. Wing-light and Keeping (lock a thing exactly as it is). Using them on Elysmar speeds the Refusal.
+
+**Knights and magic.** Knights do not need physical weapons. Many fight with Tenet forms, spells (structured mana patterns learned at the academy: wards, bolts, sigils of force) or both. Orders train specific spell schools.
+
+**Holy weapons (relics).** Before the Breach (BR 550) every nation had relics, forged by saints, smiths and dragons over millennia. All vanished on the same night. Truth: the Vault, now inside Eden. Any relic seen in public would be a political earthquake.
+
+**Job gauge (aura).** Each class/job has its own gauge mechanic on top of mana. All share mana; gauge builds/spends differ by job. See power-system.md.
+
+**Spirit bond.** Some knights bond with a mechanical spirit beast (a fragment of the great spirit of Elysmar). Not all can. Bond gives sense and aid. Eden's bond: [Corvine], a black mechanical horse that is his mount and armor layer (spirits.md).
+
+## 19. Mechanics cheat sheet for fights (merged from power-system.md section 19, 2026-12-01; battle clarity, canon only)
+Use this before writing any fight. One line per mechanic: what the reader SEES, what HAPPENS, what it COSTS. Never show where a Door leads: say the thing "is gone" or "is held in the dark". Do not add rules; if a rule is missing, ask or leave it out.
+
+| Mechanic | The reader sees | What happens | Cost / limit |
+|---|---|---|---|
+| Door (shadow door) | Two knocks on a hard shadow edge; a black upright rectangle, as big as the shadow, edge of pale light on one side | Things pushed in are held in the dark; Eden shuts it and they stay. It is also the exit of his shadow knights | Needs a sharp edge of light and dark. No edge, no Door. Deep use brings the Frost |
+| Exa | Black lance, a little longer than his arm; one tap on the iron ring at the end | Opens sideways into a TALL flat black shield with the point above the top edge and the ring on the front; one more tap closes it. NOT round, NOT tray-sized | Only as strong as his grip and aura; slow heavy blows push him back |
+| Latch | The shield snaps shut around a blade mid-swing | The ring holds the blade; he steers it where he wants | Only against a blade; the shock numbs his arm |
+| Inead | A gold sword of plain light, one clear note when drawn | a Veil's face shows its grey form; one cut ends a Veil | Light shows him; an ache behind the eyes |
+| Lintel | Shield held flat overhead, Inead drawn from under it in one move | One cut from cover; must take a blow on the shield first | Needs a first blow and a roof of cover |
+| Lampwick | Inead's light shows a thin seam | The blade follows the seam | Needs light and a seam |
+| Osk (Felix) | One shot, total quiet | A single silent rifle shot down the path he hears | One shot per breath |
+| Citation / Witness (Lysette) | Ghost-light replay of a past moment; one of her two guns comes up | One short heavy slug goes on the exact spot the replay showed | Needs a still place; headache; short range; one slug per gun before the gauge refills |
+| Ithe (Rowan) | Gold burst from the spear tip | Burns Husks back, throws hard shadows | Leaves him cold; makes him easy to see |
+| Wyl (Clara) | A green line along a crack | Blows come back into her | She feels each blow |
+| Grask / Hrak (grafted Embers) | A grey arm that swells | A crushing grab; each use spreads grey up the neck | Grey creeps toward the head |
+| Veil | A person whose shadow does not breathe; eyes go grey for one breath in clean light | Cannot say the victim's middle name; dies to grey dust | Clean light = full mana-lamp, Bell ward white light, or Inead's gold light. Sun and fire do not work |
+| Job gauge | Chest tightens as the move fills, then goes loose when spent | The job's skill becomes ready; each job fills it a different way | Not a level, number or bar; show it with the body |
+| Black soldiers | Dark plate, a white thread where a face should be, no sound | Pin, disarm, wall off or carry; Eden orders them by thought, word or hand sign | Mana each minute; never kill humans; light kills the exit |
+
+Door placement: a Door opens IN a shadow, not anywhere. It can take a thing standing on the shadow (ch 46: the lane), or the thing that casts it (ch 24: the chandelier goes into its own shadow on the roof glass). Eden must be in reach of the surface to tap it.
+
+Rules of use: say the mechanic in one plain sentence at or before the moment it matters; at most ONE new mechanic per scene; name a Door by what it does ("a black door opened behind its arm"), not by the word, after the first mention.

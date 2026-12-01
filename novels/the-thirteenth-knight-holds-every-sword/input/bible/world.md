@@ -5,7 +5,7 @@ Kind: FACT | Owns: places, societies, institutions, daily life | Not here: speci
 ## Overview
 
 
-### World: Elysmar (compact rules; details in continents, nations, mana, invaders, ashen-crowns, orders, powers, academy, argentine, timeline, politics, gods, gods-hosts .md)
+### World: Elysmar (compact rules; details are in the other bible files)
 
 **Planet.** Three times Earth's surface; seven continents in Earth's layout mirrored east-west. Halveren (Europe analog) north-centre; Kesharra (Asia analog) to its WEST; Vastlund (North America analog) EAST across the Grey Gulf; Okarune (Africa analog) south past the Middle Sea; Selvara (S. America analog) south-east; Ruhnmara (Australia analog) south-west; Glaceren at the south pole. Year: PR (Pale Reckoning) 112, autumn. The invasion has lasted 10 generations, more than 600 years. The world adapted: Crown Wells, knight orders, the Southern Wall, and the Thirteenth Vigil exist to end it.
 
@@ -58,7 +58,7 @@ Kind: FACT | Owns: places, societies, institutions, daily life | Not here: speci
 ### Continents of Elysmar (reference)
 WRITER NOTE (owner order 2026-12-01): "Europe analog", "Asia analog" and similar are map notes for the writer only. Chapters use only the in-world names (Halveren, Kesharra, Vastlund, Okarune, Selvara, Ruhnmara, Glaceren). Never write Earth names.
 
-Elysmar is three times Earth's surface area; every continent is roughly three times its Earth analog. Layout is Earth's map mirrored east-west: the Asia analog lies west of the Europe analog, the Americas analog lies east across an ocean. Halveren stays in the north-centre. (Owner assumption flagged in proposals.md.)
+Elysmar is three times Earth's surface area; every continent is roughly three times its Earth analog. Layout is Earth's map mirrored east-west: the Asia analog lies west of the Europe analog, the Americas analog lies east across an ocean. Halveren stays in the north-centre.
 
 Rough map, west to east:
 Akizane isles | Kesharra (Qianlu far west, Orduhan centre, Volkhovar north, Saravant south, Jayavara isles south-west) | Ezharan | HALVEREN (Skarnheim north, Verandel, Aurelis south, Brennoch isles off the east coast) | Grey Gulf ocean | Vastlund
@@ -191,7 +191,7 @@ Eden is overpowered; the reader should trust he will win. Tension comes from the
 - Terraced plateau above Solmarch, reached by the Long Stair and a vein-stone funicular. Founded BR 288 (about 400 years ago, the year of the first victory over the Hushborn) "to forge the hands that push the grey back". The most famous academy on Elysmar; foreign exchange places are used as a diplomatic tool.
 - Run by the Training Command Order. Headmistress Dame Hildegard Ostwald (half-blind, dry, Liora's old friend; knows only that Eden hides strength; she does not know he is an Argentine or the Thirteenth Vigil (process/records/knowledge.md)). Vice-headmaster Halvard Strent runs daily life (beloved; the Tailor).
 - Size: about 550 students a year, about 3,300 in all across six years. Students are chosen from the whole kingdom by the mana orb test, not by rank or money alone.
-- Purpose: a bond school (ikatan dinas). Qualified graduates take the knight's oath to the king at graduation (Year 6, end of term), and so join the Knight Order directly. A graduate who passes the Command year and the Crossing swears the full oath and serves the Crown in one of the knight orders for ten years. A graduate who does not qualify for the oath is released to the state bodies as a soldier or clerk and owes the Crown the same ten years in that body, not in a knight order.
+- Purpose: a bond school (study is paid for by years of service). Qualified graduates take the knight's oath to the king at graduation (Year 6, end of term), and so join the Knight Order directly. A graduate who passes the Command year and the Crossing swears the full oath and serves the Crown in one of the knight orders for ten years. A graduate who does not qualify for the oath is released to the state bodies as a soldier or clerk and owes the Crown the same ten years in that body, not in a knight order.
 
 #### Six years; the Twentieth Rule
 - Entry at 14 (after the Kindling at 12-14) with a mana orb test of at least 2 tones.
@@ -201,7 +201,7 @@ Eden is overpowered; the reader should trust he will win. Tension comes from the
 - Year 6 Command: lead younger squads, Assembly honor guard, the Crossing (a night on the Teeth beyond the Wall). Graduation at 19-20 (Eden 20); postings the same month to the front or as squire-knights to an order.
 - Failed years are repeated. The Twentieth Rule: no student may remain enrolled past their 20th year (expelled on their 21st birthday). Dropouts usually go to the Wall as common soldiers.
 - Eden: entered PR 108 at 14; now Year 5 at 18; graduates end of Year 6 (ch 200, 26 June PR 114) at 20. Year 5 = arcs 1-2 (ch 1-100); Year 6 = arcs 3-4 (ch 101-200). All dates: bible/timeline.md (it wins).
-- Summer Posting (every student, three weeks each July-August before Years 3, 4 and 5, on the Wall or an escort route) plus Year 4 convoy escorts give each Year 5 real combat history before ch 1: standing and numbers in bible/systems.md section 17. Year 5 students are at or above line-knight standard; the Ten are the best 10 of 400.
+- Summer Posting (every student, three weeks each July-August before Years 3, 4 and 5, on the Wall or an escort route) plus Year 4 convoy escorts give each Year 5 real combat history before ch 1: standing and numbers in bible/systems.md section 17. Year 5 students are at or above line-knight standard; the Ten are the best 10 of about 550 in the year.
 
 #### Ranks, exams, life
 - The Ladder: public year ranking from semester exams (theory, arms, field marks) and sanctioned duels. Top ten wear a bronze pin ("the Ten"). Year 5 now: 1 Valerius, 2 Rowan, 3 Clara Belmont, 4 Lysette, 6 Seraphine, 8 Eden (always 7-9, never higher). Felix: 19.

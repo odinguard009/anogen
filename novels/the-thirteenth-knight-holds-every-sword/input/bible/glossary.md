@@ -817,7 +817,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 - [Osk] = Felix's silent arrow down a path he hears.
 - [Citation] = Lysette fires one short heavy slug at the exact spot a replay showed was hurt.
 - [Rill] = Lysette's two short black guns; washed-out grips, one notch on the left; short range. Two guns, not batons.
-- [Ithe] = Rowan's gold burst from the spear tip.
+- [Ithe] = Rowan's gold burst from his short sword and shield (label set pending, input/proposals.md P1).
 - [Wyl] = Clara's green line Husks cannot cross.
 - [Mott] = Vesk wearing another man's shadow.
 - [Cold Gust] = lance through a narrow gap in a guard.
@@ -863,7 +863,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 | Omen | a small sign of an Awakening before the person understands it |
 | Flicker | one heartbeat where a Tenet's limit slips; no name spoken, no full bells |
 | grey eye | a Veil's eyes go grey for one breath in clean light; ordinary sun and fire do not |
-| clean light | a mana-lamp at full white, a Bell ward's white light, or Inead's gold light |
+| clean light | a mana-lamp at full white, a ward-lamp's white light, or Inead's gold light |
 | Hierarch | a general-class Hushborn with a human-level mind and one theme; seven known |
 | Tharn | Hierarch behind the Mawgate nest; felt in ch 34, blocked in ch 50 |
 | the Void | the Emperor's boundary behind Vacuss Door, reached from Eden's shadow; holds Door gear and the Void Knights (bible/systems.md) |
@@ -900,8 +900,8 @@ A scan of chapters 1–50 found the same thing called by two names, and special 
 | Job name | **[Black Lancer]** | "a knight with a dark lance" — this is a job, not a group | using it to mean a team |
 | Black knights | **Thirteenth Vigil** | "knights in black armor, nobody knows their names" | "Black Thirteen" except as a rumor, and then explain it |
 | Grey foot soldier | **Husk** | "a dead body moved by grey magic" | Hushborn, Veil |
-| Grey living soldier | **Hushborn** | "a person whose grey graft has taken him" | Husk, Veil |
-| Taken person | **Veil** | "a person with a grey thing inside, wearing his face" | Husk, Hushborn |
+| Grey creature (any kind) | **Hushborn** | "a creature from the Hush"; its kinds are Husk, Stalker, Choir, Hierarch and Veil; a grafted person who has fully turned is Hushborn too | using it for one kind only |
+| Face-thief | **Veil** | "a grey creature that drinks a person's shadow and wears his face and voice" | Husk |
 | Silence creature | **Choir** | "a thing under the wall that takes all sound" | choir (lowercase = singers) |
 | Gate under the camp | **Mawgate** | "a gate under the ground" | Maw Gate |
 | Armor plate | **Ward-plate** | "a steel plate that turns a bullet aside" | ward plate |
@@ -909,7 +909,7 @@ A scan of chapters 1–50 found the same thing called by two names, and special 
 | Train | **veinline** | "a train on vein-steel rails" | train line (only after first use) |
 | Round shield | **Thessa** | "a round iron shield that comes back to its holder" | round shield (after first use) |
 | Black lance | **Exa** | "he called the shield up out of his shadow; one tap on its ring opens it into a TALL flat shield" | spear, door-shield, small shield, round shield, case or sling for Exa |
-| Black sword | **Inead** | "a sword made of gold light" | blade (only in dialogue) |
+| Gold sword | **Inead** | "a sword made of gold light" | blade (only in dialogue) |
 
 #### 3. People — first use must link given name and surname
 
@@ -930,7 +930,7 @@ A scan of chapters 1–50 found the same thing called by two names, and special 
 - **Scarf** — grey wool, Lysette's; loaned in ch 33, worn all winter. A different object.
 - **Rank eight** — write the number as a word ("rank eight"), never "rank 8" in narration.
 - **Corentin Hollen** — Lysette's brother, executed in PR 110 by the Vigil. She does **not** know who did it until ch 140.
-- **Liora** — Eden's mother, dead before the story. The Tailor sends regards in ch 50; the full truth waits until ch 400.
+- **Liora** — Eden's mother, dead before the story. The Tailor sends regards in ch 50; the full truth waits until ch 425 (hints from 170).
 - **Ashen Crowns**: **Cinder** = new recruit, **Ember** = soldier, **Crown** = grafted leader. Use only these three.
 
 #### 6b. Plain-word map for confusing words

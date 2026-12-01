@@ -8,7 +8,7 @@ Kind: FACT | Owns: bonds that exist at the start: family, history, rivalries | N
 ### Romance (pure slow-burn; no sexual content; no ecchi; no harem)
 
 #### Four couples (owner order 2026-12-01: pairs follow the story, not a fixed count; four is what the plot supports. A fifth pair needs its own stage plan and owner order.)
-- Eden and Lysette (aching slow-burn; handkerchief): roof dance (26), rupture (141, outline), names (198), forgetting (420-445), confessions (Lysette 450; Eden and first kiss 500; checked by reveal-guard), engagement (637, Arc 14), proposal (600), wedding (832, trimmed epilogue arc). Yearning throughout; pure feelings only.
+- Eden and Lysette (aching slow-burn; handkerchief): roof dance (26), rupture (141, outline), names (198), forgetting (420-445), confessions (Lysette 450; Eden and first kiss 500; checked by reveal-guard), engagement (637, Arc 14; the 600 proposal is retired), wedding (832, trimmed epilogue arc). Yearning throughout; pure feelings only.
 - Valerius and Ishani (banter rivals; the lamp): meet (131, moved from 115; see input/modules/romance/romance-plan.md), clauses (520), dream war (550-585), wedding (830).
 - Felix and Seraphine (oblivious-earnest; "Eaten today?"): first laugh (147), lost at sea (382-397), confession (466), wedding (828).
 - Rowan and Clara (steady and kind; the Lantern Ball invitation, ch 1): Ball dance (26); the Veil takes her shadow and the Hush holds her (228, Kaurveth's Veil); she is pulled back (498-500, arc 11); confession (500); wedding (830, arc 18). Lysette's love for Rowan is the unrequited thread that runs beside it (RR3).
@@ -34,7 +34,7 @@ RR7. Eden's feelings are shown only through actions and objects (input/modules/r
 RR8. A romance beat never sits inside a tense or grief scene (the Vault, the Wound, graft horror, the first sitting's Theodora question, Rowan's refusal). It goes before or after the key beat, as with comedy.
 RR9. Ordering: the engagement (lamaran) of Eden and Lysette is at 637, after both confessions (450, 500). Decided by the owner 2026-11-30 (input/modules/romance/romance-plan.md).
 
-Status (2026-11-30): the plan is written; the checker is being made stage-aware; the chapters are NOT changed yet. The retrofit map is in input/modules/romance/romance-plan.md and waits for the owner's order.
+Status (2026-12-01): the plan is written and the chapters restart from chapter 1 (old chapters are archived, not canon), so no retrofit is needed. The stage plan is in input/modules/romance/romance-plan.md.
 
 
 ## Family

@@ -92,7 +92,7 @@ A bond is a promise between a knight and one fragment of the great spirit. It is
 - **Lysette Maren Hollen: [Vesper]**, white mechanical falcon of light. Mode 1: rides on her shoulder; a small carrier for her black book and pencil. Mode 2: wing-layer that makes a short glide. Mode 3: a light cannon in the shape of a falcon's beak (Witness aid). Sense: a light seen in the dark (the Witness plant).
 - **Rowan Tallis: [Helio]**, golden mechanical lion. Mode 1: mount, big and slow, for carrying wounded students. Mode 2: armor layer of gold plate on the chest and shoulders, with a lion-head shield front. Mode 3: a riot shield (the [Sunward] sun glass in its face). Sense: a warm pull toward people who are hungry. Aid: Dawnbreak light.
 - **Felix Ashgrove: [Murk]**, shadow mechanical panther. Mode 1: carries the rifle [Nera] inside its shadow; it brings the rifle up when Felix puts two fingers on the floor. Mode 2: a low sleek vehicle for escapes at night. Mode 3: a silent armor layer of dark plate. Sense: the path of a moving figure heard through a wall (the trail). Aid: silence.
-- **Crown Prince Valerius Aurenmark: [Gallow]**, black mechanical wolf. Mode 1: mount, fast on roads. Mode 2: armor layer of black plate over the greatsword arm. Mode 3: a sheath-line that holds [Kest] (the sword goes back into the line). Sense: the weight of a threat in the room. Aid: Dark Knight charge.
+- **Crown Prince Valerius Aurenmark: [Gallow]**, black mechanical wolf. Mode 1: mount, fast on roads. Mode 2: armor layer of black plate over the greatsword arm. Mode 3: a sheath-line that holds [Kest] (the sword goes back into the line). Sense: the weight of a threat in the room. Aid: a ruling that makes a room still.
 - **Princess Seraphine Aurenmark: [Rusk]**, red mechanical fox. Mode 1: carries the red hatbox; the Mischief swap runs through it. Mode 2: small racing vehicle for the streets. Mode 3: a folding carbine (the back-up to [Liss]). Sense: a lie heard in a crowd. Aid: Mischief swap.
 - **Dame Hildegard Ostwald: [Nocte]**, grey mechanical owl. Mode 1: perches on her chair; carries the orbs [Iri] to their wells. Mode 2: a broad wing-layer for flight over the Wall. Mode 3: a lamp of grey light. Sense: a ward felt in a room. Aid: the Sage's ward.
 - **Tesfane Okoru: [Brann]**, iron mechanical bear. Mode 1: mount, slow, for the wounded. Mode 2: iron armor layer on the one forearm (the iron fingers of [Tuun]). Mode 3: a sled of iron for pulling the injured out of the Undercroft. Sense: a knot felt in a wound. Aid: Iron Fist.
@@ -123,14 +123,14 @@ Reveal: the beasts are fragments of a spirit that is the planet's mind. Public a
 #### The Tenfold Covenant
 Before worlds, ten Sovereigns stood in the Tenfold Covenant: a tree of ten domains, each a root of reality. Together they made worlds. The Dragon Sepiroth kept the covenant's records and its treasury, which is why the Vault (and Eden's Gate) bear its name.
 
-Names: the Emperor's true name is Melsche. Mortals who heard it through the Iron King's rite wrote it down as "Melsche", which is why Eden's shadow power is called Vacuss Door (Melsche's Door, in the human mouth). The Tutor winces at the misspelling (comic beat; reveal of the true name ch 340). Mortals remember none of this; the Lumen faith remembers one god (Ashkar).
+Names: the Emperor's true name is Melsche. The shadow power is called Vacuss Door on the page; "Vacuss" is the Emperor's own word for it, and mortals who heard it through the Iron King's rite remember only that word (the true name Melsche is revealed at ch 340). Mortals remember none of the rest; the Lumen faith remembers one god (Ashkar).
 
 #### The Ten (domain; what they made; where body and will are now)
-1. **Melsche, the Emperor of Void** (a soul of the Void; always in black armor; one of the Thirteen's circle, bible/creatures.md). Ending. Made the Void, the boundary that lets things finish. Body: the Void and the Throne of Nothing. Will: never bound; gave itself to unborn Eden (PR 93).
+1. **Melsche, the Emperor of Void** (a soul of the Void; always in black armor; lord of the Thirteen Pillars). Ending. Made the Void, the boundary that lets things finish. Body: the Void and the Throne of Nothing. Will: never bound; gave itself to unborn Eden (PR 93).
 2. **Sepiroth, the Dragon of Heaven's Vault.** Keeping. Made memory, Heaven Gate and the Vault; Valkyries are its knights. Will: bound to the Vault's gate, which passes down the Valkyrie gatekeepers; Liora held it, then Eden (at her death).
 3. **Myrrhen, the Wellmother.** Flow. Made life-current. Dissolved her body into Elysmar as mana so mortals could make (Tenets). The Rejection is her body's instinct. Will: bound in a mortal line (now Clara Belmont).
 4. **Kaelthos, the Forgefather.** Form. Made matter and bodies. Body: Halveren's Crownspine. Will: Han Shuzhen of Qianlu.
-5. **Vehra, the Weaver.** Order. Made law, time, fate-threads. Designed the Binding. Fears mortals who can rewrite laws (the Sovereign Tier). Will: Empress Dragomira of Volkhovar; jumps to Valerius (ch 545).
+5. **Vehra, the Weaver.** Order. Made law, time, fate-threads. Designed the Binding. Fears mortals who can rewrite laws (the Lord stage). Will: Empress Dragomira of Volkhovar; jumps to Valerius (ch 545).
 6. **Ashkar, the First Flame.** Light. Made sun and sight. Will: Rowan Tallis (Lirenne line). The Luminarch's "Ashkar" oracle is Vehra in disguise.
 7. **Niveth, the Dreamer.** Mind. Made thought and dreams; Eden's dream rooms exist in her domain. Will: Ishani of Saravant.
 8. **Thalos, the Tide.** Sea and weather. Deep water refuses the Hush (why deep sea breaks veins). Will: Admiral Kirana of Jayavara.
@@ -189,11 +189,11 @@ Arc 9 Heaven Gate: The Vault and arc 10 Heaven Gate: The Trial (Sepiroth's court
 
 #### Size classes (Assembly field terms)
 1. **Veil class** (human size): Veils, Stalkers. Fought by: detection (Inead, middle-name oaths), Thirteenth Vigil, Crown Police.
-2. **Husk class** (dog to horse): Husks, small Choirs. Fought by: shield lines, crossbows, Ward-plate squads of five (squads), fire.
+2. **Husk class** (dog to horse): Husks, small Choirs. Fought by: shield lines, crossbows, Ward-plate teams of five, fire.
 3. **Ravager class** (elephant to house): armoured brutes that smash walls; large Choirs. Fought by: Wall Army barriers of force, Engineer Corps ballistae ("veinspears"), Air Cavalry lance charges at the joints.
-4. **Wallbreaker class** (castle size, 30-60 m): siege beasts and living Mawgates. Fought by: mines and counter-tunnels (Engineer Corps), Mage Corps siege spells, concentrated veinspear batteries, orders working together.
+4. **Wallbreaker class** (castle size, 30-60 m): siege beasts and living Mawgates. Fought by: mines and counter-tunnels (Engineer Corps), Mage Corps siege spells, concentrated veinspear batteries, commands working together.
 5. **Colossus class** (100-200 m): walking or swimming kaiju-scale bodies that change a battle by existing; they carry Husk swarms on their bodies and silence for kilometres. Fought by: coalitions, terrain (straits, mountains, deep water), god-hosts, Eden.
-6. **Titan class** (300 m and more): mountain-walkers, named, each a piece of Kaurveth's body grown independent. Nine known. Fought by: whole fronts.
+6. **Titan class** (300 m and more): mountain-walkers, named, each a piece of Kaurveth's body grown independent. Eight are named in the plan (the list below). Fought by: whole fronts.
 7. **Sovereign scale**: Kaurveth's body itself (finale).
 
 #### Hierarchy (minds vs bodies)
@@ -231,12 +231,12 @@ Colossus skirmishes also at 223 (a Wallbreaker at the Teeth), 296 (Ashen Highlan
 ### The Void Knights (canon, owner order 2026-11-29)
 
 #### What they are
-- The **Thirteen Knights** are the black knights of the Emperor of Void, Melsche. They stood with him in the last war across the worlds, before the Void sealed.
+- The **Thirteen Pillars** are the black knights of the Emperor of Void, Melsche. They stood with him in the last war across the worlds, before the Void sealed.
 - They are **NOT living people**. Each is a SOUL. A soul was either trapped in Melsche's power when the Void closed, or it CHOSE to stay inside the Void and its Door (the Vacuss Door, bible/systems.md section 15) rather than pass on. Nothing that lives can be made a Void Knight; only a soul can stay.
 - **Melsche, the Emperor of Void, is their lord and is NOT one of the Thirteen Pillars** (owner order 2026-12-01; the earlier wording counted him among them). He wears the same black armor as the Pillars. He is the soul that gave itself to unborn Eden (PR 93).
 
 #### The armor
-- **Every Void Knight wears black armor at all times.** This includes the Thirteen, Melsche himself, the Tutor (Melsche's echo), the Thirteen Pillars, and every soldier of the Sleeping Legions. No Void Knight is ever shown without armor: not in battle, not at rest, not in sleep, not in Eden's dream.
+- **Every Void Knight wears black armor at all times.** This includes the Thirteen Pillars, Melsche himself, the Tutor (Melsche's echo), and every soldier of the Sleeping Legions. No Void Knight is ever shown without armor: not in battle, not at rest, not in sleep, not in Eden's dream.
 - The armor is the **form the soul keeps**: black plate, no face, and a white thread where a face should be. The black is total ("black as a closed eye"); the armor shows no faces, no hair, no skin.
 - **The armor never comes off.** It is how a soul stays in the Void. Armor-up is not needed for them: they are always armored (see bible/equipment.md, black armor rule).
 - **If a Void Knight's armor is broken completely, the soul goes back into the Void for good.** This is not a death of a living person: no bells ring, no grief is owed, and the soul cannot be called again.
@@ -298,7 +298,7 @@ It moves through the mana veins in rock. Fast on land, very slow over deep ocean
 #### Veils
 - Drink a person's shadow (mana silhouette) over one night. The victim falls into the Hush, conscious; the body turns to grey dust by dawn.
 - The Veil gains face, voice, recent memories, skills, mana signature. Old feelings come through flat (facts of love, not the feeling).
-- Tells: shadow does not move with breath (Vacuss Door senses it at a glance); true grey form in Inead's light; cannot speak the victim's middle name; the eyes go flat grey for ONE breath in clean light (a mana-lamp at full white, a Bell ward's white light, or Inead's gold light — ordinary sun and fire do not do it); animals that loved the victim avoid it. Say "the eyes went grey", never "ash".
+- Tells: shadow does not move with breath (Vacuss Door senses it at a glance); true grey form in Inead's light; cannot speak the victim's middle name; the eyes go flat grey for ONE breath in clean light (a mana-lamp at full white, a ward-lamp's white light, or Inead's gold light — ordinary sun and fire do not do it); animals that loved the victim avoid it. Say "the eyes went grey", never "ash".
 - Victims stay tethered while their Veil lives. Killing the Veil with an ordinary blade severs them forever. Killing it with a relic while speaking the victim's middle name, from inside the Hush, could pull them back. Eden learns this at ch 105 and realizes he severed Corentin Hollen in PR 110 because he never knew his middle name. Clara Belmont, replaced ch 228 (revealed 262), is kept tethered by imprisoning her Veil alive and pulled back at ch 480. Corentin cannot be saved.
 - Grey Grafts (bible/groups.md) are slivers of Veil flesh; grafted humans slowly become Hushborn.
 - The Tailor: Kaurveth's spymaster, oldest Veil in Halveren, recorded since PR 40. Wore the Argentine physician Aubrec Wendell to kill Liora (PR 104); now wears vice-headmaster Halvard Strent. Sponsors the Ashen Crowns.

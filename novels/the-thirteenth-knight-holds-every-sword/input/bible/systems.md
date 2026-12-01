@@ -197,7 +197,7 @@ Who wins is never settled by this list. A small tank used well is better than a 
 - The Hush: a silent grey dimension taking over land from the south pole. It drinks mana. Land it eats turns Pale (grey, dead, cold).
 - Husks: grey beasts. Lead goes in and the grey flesh closes around it like wet clay, so guns only slow them. Aura-pushed blades, spells, Rowan's light, Inead and deep water stop them.
 - Choirs: Hushborn that make silence: no voices, no spoken spells. Hand signs and aura still work.
-- Veils: Hushborn wearing a human's face and life. Tells: their shadow does not move with the body; they cannot say the victim's middle name; their eyes go grey for one breath in clean light (a mana-lamp at full white, a Bell ward's white light, or Inead's gold light); Inead's light shows the grey shape. Ordinary sun and fire do not change the eyes. A blade with aura through the core ends them; they fall to grey dust. The public is never told (public order rule, bible/world.md).
+- Veils: Hushborn wearing a human's face and life. Tells: their shadow does not move with the body; they cannot say the victim's middle name; their eyes go grey for one breath in clean light (a mana-lamp at full white, a ward-lamp's white light, or Inead's gold light); Inead's light shows the grey shape. Ordinary sun and fire do not change the eyes. A blade with aura through the core ends them; they fall to grey dust. The public is never told (public order rule, bible/world.md).
 - Hushborn in general: their cold brings panic. Aura holds it off; civilians break first.
 - Grey Grafts: Hush flesh grafted into a person; borrowed strength and cold, slow turning Hushborn.
 
@@ -385,7 +385,7 @@ At age 10 Liora's Valkyrie art Keeping sealed his Gate, his Door and his memory 
 - Public reading (what people believe until the reveal ladder allows more): a middle name is a family custom and a vow.
 - Hidden truth (reveal_guard entry middle_name_planet, explicit only from chapter 300): a middle name is the thread that links a person to the planet's mind (Aiwa). Through it a person gets one unique power from the planet. That is why the Unbind is a middle name spoken aloud, and why a relic answers a middle name.
 - Veils cannot speak anyone's middle name, even when they are told it (owner order 2026-12-01). The planet's gift is out of their reach. This is why a Veil wears a face and a voice but never the name (creatures.md, Veil tells).
-- Hints, in order: ch 49 (Felix's middle name Perrin is spoken to a relic at the loan, and the planet answers only the owner), ch 120 (the Duke refuses to say a name at the table), ch 200 (Lysette says the full name to Eden; he feels nothing that he can name). Explicit explanation: ch 300 at the earliest. Veils and grafted men cannot speak anyone's middle name; Harrow in ch 49 has no name-power.
+- Hints, in order: ch 47 (Felix's middle name Perrin is spoken to a relic at the loan, and the planet answers only the owner), ch 120 (the Duke refuses to say a name at the table), ch 200 (Lysette says the full name to Eden; he feels nothing that he can name). Explicit explanation: ch 300 at the earliest. Veils and grafted men cannot speak anyone's middle name; Harrow in ch 49 has no name-power.
 - Rule for the page: nobody states the planet link before ch 300. A character may say "the middle name is sacred" at any time.
 
 ##### 15f. The Sleeping Legions (the "Void Host" the world fears)
@@ -450,7 +450,7 @@ Year 5 top ten (the Ten) = line-knight standard already; the top five are at the
 | Seraphine (6) | 3 | line knight in misdirection; small tank | three Postings; the lodge kidnapping at 12 (story) |
 | Felix (19 on the Ladder) | 3 | line knight with a rifle: out-ranged anything he could see | his father is a scout-captain; three Postings as scout |
 | Eden (8) | 3 rung (faint 4th hidden) | public: line knight, "average of the Ten". True: far past every row above, hidden on purpose (3 tones shown) | since age 12: Vigil kills |
-So the cast is competent on the page: they read a fight, take cover, work as a team, win ordinary fights alone. The Ladder is the Ten out of 400, not a joke.
+So the cast is competent on the page: they read a fight, take cover, work as a team, win ordinary fights alone. The Ladder is the Ten out of about 550, not a joke.
 
 Summers are rear and escort duty behind rows of veterans; nobody in Year 5 has yet held a front battlement in Choir season. That is what the Winter Rotation adds (arc 1, ch 31-50).
 

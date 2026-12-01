@@ -26,7 +26,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Skills.** Shield Catch (catch a blade on the shield ring; limit: needs a shield in hand). Shadow Swing (a pivot on the front foot; the charge passes and the lance butt hits a joint; limit: the enemy must commit to the charge). Cold Gust (the lance goes through a narrow gap in a guard, a line of cold air behind the point; limit: one exact opening). Shadow Step and Shadow Lock (step through a shadow; limit: only to a shadow he has marked).
 - **Signature.** **[Seam Cut]** (Inead follows the seam its light shows; needs light and a seam).
 - **Unbind.** **[Unbind: Evrin]**, chapter 330. Conviction: a Veil is answered by name, not by silence; he says his middle name aloud as a vow. Effect for 1-5 minutes: the Vacuss Door has no limit on soldiers (all shadows he can see) and a Vault weapon can go into every soldier's hand (the Gate has no time limit at any time, so what exactly Evrin breaks waits for the owner: proposals.md P2). Visible sign: every bell in the Academy rings once; the black plate runs gold along the seams. After-state: the Tenet is hollow for one to three days. Permanent loss: the memory of his mother's voice reading him to sleep. Plants: 300 (the middle name heard in the dream), 318 (the Gate's cost named).
-- **Spirit.** **[Corvine]**, black mechanical horse. Modes: (1) mount, rideable, calm; (2) armor layer of black barding. Aid: a wound felt at a distance. Mode 3 none (canon).
+- **Spirit.** **[Corvine]**, black mechanical horse. Modes: (1) mount, rideable, calm; (2) armor layer of black barding. Mode 3 none (canon). Sense: a path heard in the dark. Aid: a short charge that a crowd cannot stop.
 - **First on page.** ch 1 (Corvine is not yet seen). Hidden line: Void Heir, reveal ch 175 (Gate), ch 590 (Evrin).
 
 ### Lysette Maren Hollen
@@ -37,7 +37,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Skills.** Replay (show where hands and feet stood; limit: needs a still room, a minute old at most). Pin (a slug where Witness shows the spot; limit: step back to draw). Ledger (count the enemy's steps; limit: only what she has seen).
 - **Signature.** **[Witness]** held one breath longer than the real face (ch 13 plant).
 - **Unbind.** **[Unbind: Auda]**, chapter 214. Conviction: she says what she saw, even when it hurts a house she loves. Effect: Witness replays a whole room, every minute of the last hour, in full colour; she can read the last three minutes of any place she has stood in. Visible sign: a bell rings once; the ghost-light turns gold. After-state: hollow 1-3 days. Permanent loss: the colour of morning (grey for good). Plants: 200 (a bell in the replay), 205 (the grey face she cannot unsee).
-- **Spirit.** **[Vesper]**, white mechanical falcon of light. Modes: (1) rides on her shoulder and carries her black book; (2) wing-layer for a short glide; (3) light cannon in the shape of a falcon's beak (Witness aid). Aid: a light seen in the dark.
+- **Spirit.** **[Vesper]**, white mechanical falcon of light. Modes: (1) rides on her shoulder and carries her black book; (2) wing-layer for a short glide; (3) light cannon in the shape of a falcon's beak (Witness aid). Sense: a light seen in the dark. Aid: a light cannon of Witness.
 - **First on page.** ch 1 (roof garden, the handkerchief). Hidden line: Witness depth; ch 580 Unbind line.
 
 ### Rowan Tallis
@@ -48,7 +48,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Skills.** First Light (a burst of gold; limit: one burst per fight before he rests). Long Shadow (his light throws hard shadows that Eden can use; limit: only in direct light). Noonbringer (from ch 470: a sun-disc that cleanses a valley).
 - **Signature.** **[First Light]**.
 - **Unbind.** **[Unbind: Tirra]**, chapter 230. Conviction: a kind act outweighs a rule. Effect: First Light burns through a whole valley in one wave; Hushborn in the light lose their hold on the ground. Visible sign: the bread in his pack warms. After-state: hollow 1-3 days. Permanent loss: the taste of bread. Plants: 200 (his hunger named), 220 (a rule he breaks for a child).
-- **Spirit.** **[Helio]**, golden mechanical lion. Modes: (1) mount, big and slow, carries the wounded; (2) armor layer of gold plate on chest and shoulders with a lion-head shield front; (3) riot shield form with [Sunward] in its face. Aid: a warm pull toward people in danger.
+- **Spirit.** **[Helio]**, golden mechanical lion. Modes: (1) mount, big and slow, carries the wounded; (2) armor layer of gold plate on chest and shoulders with a lion-head shield front; (3) riot shield form with [Sunward] in its face. Sense: a warm pull toward people who are hungry. Aid: Dawnbreak light.
 - **First on page.** ch 1 (invitation to Clara). Hidden line: Ashkar, ch 470.
 
 ### Felix Ashgrove
@@ -59,7 +59,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Skills.** Back-Trail (follow a spell back to its caster; limit: needs a fresh trace). Snare Line (a line of traps on the ground; limit: needs time to set). Thessa Rush (charge behind the round shield; limit: one charge, then he must stop).
 - **Signature.** **[Thessa Rush]** (ch 47).
 - **Unbind.** **[Unbind: Vant]**, chapter 238. Conviction: he goes where he is needed and says so out loud. Effect: Trail shows every path through a city for one minute; Murk and [Nera] move as one. Visible sign: the panther's eyes light. After-state: hollow 1-3 days. Permanent loss: hearing in the left ear. Plants: 150 (the ear), 220 (Felix says where he is going).
-- **Spirit.** **[Murk]**, shadow mechanical panther. Modes: (1) carries [Nera] inside its shadow; (2) low sleek vehicle for night escapes; (3) silent armor layer of dark plate. Aid: the path of a moving figure felt in the dark.
+- **Spirit.** **[Murk]**, shadow mechanical panther. Modes: (1) carries [Nera] inside its shadow; (2) low sleek vehicle for night escapes; (3) silent armor layer of dark plate. Sense: the path of a moving figure heard through a wall (the trail). Aid: silence.
 - **First on page.** ch 2 (his "Eaten today?"); [Nera] on his back in ch 8; the panther [Murk] steps out of a wall's shadow in ch 11 (carry-call). Hidden line: Trail depth, ch 238.
 
 ### Clara Belmont
@@ -81,7 +81,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Skills.** Injunction (a barrier of force from a ruling; limit: holds only while he speaks). Sentence of Silence (mutes a Choir for one breath; limit: one breath). Karum Ruling (with the Karum, from ch 247).
 - **Signature.** **[Injunction]**.
 - **Unbind.** **[Unbind: Esk]**, chapter 262. Conviction: the law binds even the one who makes it. Effect: his spoken ruling becomes law across a whole field; every enemy who hears it must kneel or be bound by it. Visible sign: the crown seal burns on his shoulder. After-state: hollow 1-3 days. Permanent loss: the right to go unanswered. Plants: 247 (Karum Ruling), 255 (a ruling he could not keep).
-- **Spirit.** **[Gallow]**, black mechanical wolf. Modes: (1) mount, fast on roads; (2) armor layer of black plate over the greatsword arm; (3) sheath-line that holds [Kest]. Aid: the weight of a threat in the room.
+- **Spirit.** **[Gallow]**, black mechanical wolf. Modes: (1) mount, fast on roads; (2) armor layer of black plate over the greatsword arm; (3) sheath-line that holds [Kest]. Sense: the weight of a threat in the room. Aid: a ruling that makes a room still.
 - **First on page.** ch 2 (the stairs). Hidden line: Vehra host, ch 545.
 
 ### Seraphine Aurenmark
@@ -92,7 +92,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Skills.** Switcheroo (swap positions; limit: one swap per target). Curtain Call (a false Seraphine takes a blow; limit: only one a fight). Lume Bow (from ch 330; a bow of light; Lume is a relic lent to her).
 - **Signature.** **[Switcheroo]**.
 - **Unbind.** **[Unbind: Vael]**, chapter 318. Conviction: she laughs at the truth and says it. Effect: Mischief swaps every person in her sight; the false Seraphines fill the field and each speaks one true line. Visible sign: the red thread flips on every grip at once. After-state: hollow 1-3 days. Permanent loss: the memory of her first laugh with Felix (ch 147). Plants: 290 (a lie she cannot tell), 310 (the thread).
-- **Spirit.** **[Rusk]**, red mechanical fox. Modes: (1) carries the red hatbox; (2) small racing vehicle for the streets; (3) folding carbine, the back-up to [Liss]. Aid: a lie heard in a crowd.
+- **Spirit.** **[Rusk]**, red mechanical fox. Modes: (1) carries the red hatbox; (2) small racing vehicle for the streets; (3) folding carbine, the back-up to [Liss]. Sense: a lie heard in a crowd. Aid: the Mischief swap.
 - **First on page.** ch 4 (the lunch tease and the arms class; the lake hint later). Hidden line: none recorded.
 
 ### Ishani of Saravant
@@ -103,7 +103,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Skills.** Lullaby Line (a row of soldiers asleep standing; limit: sight-line only). Paper Door (a door drawn in a dream that opens for real; limit: needs the sleeper's dream). Duck Storm (comic).
 - **Signature.** **[Paper Door]**.
 - **Unbind.** **[Unbind: Ilm]**, chapter 312. Conviction: she sleeps and lets others see her dream. Effect: everyone in sight falls asleep at once and walks her dream; the Paper Door opens for real. Visible sign: [Thalin] uncoils over the camp. After-state: hollow 1-3 days. Permanent loss: she forgets how she falls asleep. Plants: 230 (her fake naps), 300 (a door drawn in a dream).
-- **Spirit.** **[Thalin]**, purple mechanical serpent. Modes: (1) coils round her arm and wrist; (2) coiling sled for the sleepless nights; (3) scale-layer armor over her shoulders. Aid: a dream heard across a camp.
+- **Spirit.** **[Thalin]**, purple mechanical serpent. Modes: (1) coils round her arm and wrist; (2) coiling sled for the sleepless nights; (3) scale-layer armor over her shoulders. Sense: a dream heard across a camp. Aid: the Summoner's circle.
 - **First on page.** Arc 3, ch 109 (the first Assembly sitting). Not scheduled in arc 1. Hidden line: Niveth, ch 505.
 
 ### Tesfane Okoru
@@ -114,7 +114,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Skills.** Iron Fist (a strike with the iron fingers; limit: one arm only). Undercroft Pull (drag the wounded out of a maze; limit: only with [Brann] pulling).
 - **Signature.** **[Iron Fist]**.
 - **Unbind.** **[Unbind: Hesk]**, chapter 276. Conviction: he pulls the wounded out, whatever it costs him. Effect: the iron fingers become an iron arm the length of a door; he holds a wall off its hinges while the wounded pass. Visible sign: [Brann] roars once. After-state: hollow 1-3 days. Permanent loss: the warmth of his own iron arm. Plants: 210 (the Undercroft), 260 (the knot in a wound).
-- **Spirit.** **[Brann]**, iron mechanical bear. Modes: (1) mount, slow, for the wounded; (2) iron armor layer on the one forearm (the iron fingers of [Tuun]); (3) iron sled for pulling the injured out of the Undercroft. Aid: a knot felt in a wound.
+- **Spirit.** **[Brann]**, iron mechanical bear. Modes: (1) mount, slow, for the wounded; (2) iron armor layer on the one forearm (the iron fingers of [Tuun]); (3) iron sled for pulling the injured out of the Undercroft. Sense: a knot felt in a wound. Aid: Iron Fist.
 - **First on page.** ch 4 (the arms class; his brass mark). Hidden line: his Stitch lineage, ch 6.
 
 ### Hildegard Ostwald
@@ -125,7 +125,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Skills.** Ward (a room holds for an hour; limit: one room at a time). Orb Lamp (a grey light; limit: needs a well). Dry Sentence (the room obeys a rule she states; limit: one rule).
 - **Signature.** **[Iri]** in the ward.
 - **Unbind.** **[Unbind: Mirren]**, chapter 255. Conviction: the rules she writes are kept. Effect: the three orbs hold a ward over a whole district for one hour. Visible sign: grey light from every window. After-state: hollow 1-3 days. Permanent loss: the view of the Academy's east windows. Plants: 200 (a rule she bends), 240 (the orbs strained).
-- **Spirit.** **[Nocte]**, grey mechanical owl. Modes: (1) perches on her chair and carries the orbs [Iri] to their wells; (2) broad wing-layer for flight over the Wall; (3) lamp of grey light. Aid: a ward felt in a room.
+- **Spirit.** **[Nocte]**, grey mechanical owl. Modes: (1) perches on her chair and carries the orbs [Iri] to their wells; (2) broad wing-layer for flight over the Wall; (3) lamp of grey light. Sense: a ward felt in a room. Aid: the Sage's ward.
 - **First on page.** not named in the arc 1 outline (the school head is mentioned only); schedule her first scene before ch 57 (the mana orb assessment). Hidden line: knows only that Eden hides strength (knowledge.md).
 
 ### Ilse Brandmeier
@@ -157,11 +157,11 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Armor.** **[Sevar]** (canon: the Duke's armor, characters.md): silver plate with lake-blue enamel and feather veins, covers the whole body; the bear head on its chest carries [Grisk]'s layer.
 - **Weapons.** **[Garr]**: an axe head with one round dent the size of a coin, the dent always facing him. Hangs on a hook in his study.
 - **Sevar** is the Duke's armor (characters.md, creatures.md). Settled 2026-12-01.
-- **Tenet.** None on record. Sevar's silver is the power he uses in a fight (Sevar is his armor; see Armor).
+- **Tenet.** Sentence: when he names a target and a deadline, his blade will not miss before that deadline (characters.md; Sevar amplifies it).
 - **Skills.** Warrior's charge (one charge; limit: he must not stop). Sevar's hush (sentence all who fight him; limit: one hall, one count of nine bells).
-- **Signature.** **[Durn]** — the Unbind; signature is the charge.
+- **Signature.** **[Ninth Bell]** (ch 193; systems.md section 13): he names targets and a deadline, then goes still.
 - **Unbind.** **[Unbind: Durn]**, chapter 205. Conviction: he laughs at the end and means it. Effect: Sevar opens fully; every knight in a hall is sentenced at once, and nothing he strikes is cut below the hilt. Visible sign: nine bells ring in order. After-state: hollow 1-3 days. Permanent loss: his laugh loses its sound. Plants: 150 (the laugh with no sound), 190 (the grief in Sevar).
-- **Spirit.** **[Grisk]**, brown mechanical bear. Modes: (1) mount, heavy and loud; (2) armor layer on Sevar's chest (the bear head on Sevar); (3) sledge carrying [Garr]. Aid: a grief heard in a house.
+- **Spirit.** **[Grisk]**, brown mechanical bear. Modes: (1) mount, heavy and loud; (2) armor layer on Sevar's chest (the bear head on Sevar); (3) sledge carrying [Garr]. Sense: a grief heard in a house. Aid: the Warrior's charge.
 - **First on page.** ch 28 (Eden's alone-weekend at home; arc 1 outline). Hidden line: Sevar (the silver) and the grief he hides.
 
 ### Bertram Quell
@@ -194,7 +194,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Skills.** Paladin ward (a ward for the hall; limit: one hall). Tamu draw (one draw; limit: the blade never leaves the room).
 - **Signature.** **[Tamu]** drawn once.
 - **Unbind.** **[Unbind: Orrin]**, chapter 343. Conviction: the kill-order is his to refuse. Effect: Tamu leaves its scabbard in the room for one hour; the blade cuts any ward the king touches. Visible sign: the white stag's antler crown lights. After-state: hollow 1-3 days. Permanent loss: his father's face in memory. Plants: 214 (the kill-order named), 330 (Tamu's sheath stands empty).
-- **Spirit.** **[Eilen]**, white mechanical stag. Modes: (1) king's mount, slow and grave; (2) crown-layer of antler plate on the helm; (3) long glaive of white light. Aid: a kill-order felt in the wind.
+- **Spirit.** **[Eilen]**, white mechanical stag. Modes: (1) king's mount, slow and grave; (2) crown-layer of antler plate on the helm; (3) long glaive of white light. Sense: a kill-order felt in the wind. Aid: the Paladin ward.
 - **First on page.** ch 9 (the palace debrief; "are you eating?"). Hidden line: the kill-order, ch 214.
 
 ### Ysolde Lisle
@@ -205,7 +205,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Skills.** Card Line (cards fly out in a line; limit: she must lay them on a desk first). Blank Card (the one blank card erases a reading; limit: once).
 - **Signature.** **[Nyn]** laid on the desk.
 - **Unbind.** **[Unbind: Cathra]**, chapter 322. Conviction: a name is read only with consent. Effect: the one blank card writes a new reading; any name she reads from afar is known in full. Visible sign: the card case opens by itself. After-state: hollow 1-3 days. Permanent loss: she cannot read her own name. Plants: 155 (Liora's letter), 300 (the blank card).
-- **Spirit.** **[Sensu]**, silver mechanical crane. Modes: (1) sits on her desk, carries the card case; (2) paper-thin glider for the palace roofs; (3) card-thrower. Aid: a name read from far away.
+- **Spirit.** **[Sensu]**, silver mechanical crane. Modes: (1) sits on her desk, carries the card case; (2) paper-thin glider for the palace roofs; (3) card-thrower. Sense: a name read from far away. Aid: the Star Reader's reading.
 - **First on page.** ch 3 named in the call-list hook; first scene ch 9 (Form 13-B, the debrief).
 
 ### Liora (dead)
@@ -556,7 +556,7 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 ### Han Shuzhen (Qianlu; host of Kaelthos)
 - **Class and job.** Duelist (proposed; the Qianlu exhibition duel, ch 120).
 - **Armor.** Thin silk (Duelist, proposed).
-- **Weapons.** A sword (proposed; no label).
+- **Weapons.** A glaive (combat.md; no label).
 - **Tenet.** Kaelthos host (proposed: a water-gift; power source).
 - **Skills.** Give Ground (a duel tactic; limit: he must have room).
 - **Unbind.** (none). **Spirit.** (none).
@@ -565,7 +565,7 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 ### Admiral Kirana (Jayavara; host of Thalos)
 - **Class and job.** Storm Caller (proposed; Jayavara's admiral).
 - **Armor.** Thin dark-blue robe (Storm Caller, proposed).
-- **Weapons.** A staff (proposed).
+- **Weapons.** A curved sea-blade (combat.md; no label).
 - **Tenet.** Thalos host (proposed: the sea gift).
 - **Skills.** Storm Front (forecast and call a storm; limit: over water).
 - **Unbind.** (none). **Spirit.** (none).

@@ -863,7 +863,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 | Omen | a small sign of an Awakening before the person understands it |
 | Flicker | one heartbeat where a Tenet's limit slips; no name spoken, no full bells |
 | grey eye | a Veil's eyes go grey for one breath in clean light; ordinary sun and fire do not |
-| clean light | a mana-lamp at full white, a Bell ward's white light, or Inead's gold light |
+| clean light | a mana-lamp at full white, a ward-lamp's white light, or Inead's gold light |
 | Hierarch | a general-class Hushborn with a human-level mind and one theme; seven known |
 | Tharn | Hierarch behind the Mawgate nest; felt in ch 34, blocked in ch 50 |
 | the Void | the Emperor's boundary behind Vacuss Door, reached from Eden's shadow; holds Door gear and the Void Knights (bible/systems.md) |

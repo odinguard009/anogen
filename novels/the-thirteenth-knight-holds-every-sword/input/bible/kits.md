@@ -35,7 +35,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Weapons.** **[Rill]** (left pistol, washed-out grip, one notch on the left grip). **[Tesk]** (right pistol, washed-out grip, no notch). Each gun has its own name; the two are fired one after the other, never together. Both are short mana-lock pistols that send one heavy slug that passes aura.
 - **Tenet.** Witness: a ghost-light replay in the air of what happened in a place a few minutes before (Lysette fights the past as well as the present).
 - **Skills.** Replay (show where hands and feet stood; limit: needs a still room, a minute old at most). Pin (a slug where Witness shows the spot; limit: step back to draw). Ledger (count the enemy's steps; limit: only what she has seen).
-- **Signature.** **[Witness]** held one breath longer than the real face (ch 13 plant).
+- **Signature.** **[Citation]** (one short heavy slug on the exact spot a replay showed was hurt; ch 45). Tenet **[Witness]** held one breath longer than the real face (ch 13 plant).
 - **Unbind.** **[Unbind: Auda]**, chapter 214. Conviction: she says what she saw, even when it hurts a house she loves. Effect: Witness replays a whole room, every minute of the last hour, in full colour; she can read the last three minutes of any place she has stood in. Visible sign: a bell rings once; the ghost-light turns gold. After-state: hollow 1-3 days. Permanent loss: the colour of morning (grey for good). Plants: 200 (a bell in the replay), 205 (the grey face she cannot unsee).
 - **Spirit.** **[Vesper]**, white mechanical falcon of light. Modes: (1) rides on her shoulder and carries her black book; (2) wing-layer for a short glide; (3) light cannon in the shape of a falcon's beak (Witness aid). Sense: a light seen in the dark. Aid: a light cannon of Witness.
 - **First on page.** ch 1 (roof garden, the handkerchief). Hidden line: Witness depth; ch 580 Unbind line.
@@ -46,7 +46,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Weapons.** **[Oris]**: short steel sword, gold band near the grip that warms before his light (the sword replaces the riot baton from 2026-12-01). **[Sunward]**: riot shield, thick ward-glass in a steel rim, gold sun sealed under the glass; it lives on his back in a sleeve.
 - **Tenet.** Dawnbreak (dormant Ashkar): gold light in his palms that warms the air and pushes shadows back. Limit: no light in his palms when he is cold or hungry for more than a day (proposed).
 - **Skills.** First Light (a burst of gold; limit: one burst per fight before he rests). Long Shadow (his light throws hard shadows that Eden can use; limit: only in direct light). Noonbringer (from ch 470: a sun-disc that cleanses a valley).
-- **Signature.** **[First Light]**.
+- **Signature.** **[Ithe]** (a gold burst from the sword and shield; ch 46). Its large form is First Light (Unbind, ch 230).
 - **Unbind.** **[Unbind: Tirra]**, chapter 230. Conviction: a kind act outweighs a rule. Effect: First Light burns through a whole valley in one wave; Hushborn in the light lose their hold on the ground. Visible sign: the bread in his pack warms. After-state: hollow 1-3 days. Permanent loss: the taste of bread. Plants: 200 (his hunger named), 220 (a rule he breaks for a child).
 - **Spirit.** **[Helio]**, golden mechanical lion. Modes: (1) mount, big and slow, carries the wounded; (2) armor layer of gold plate on chest and shoulders with a lion-head shield front; (3) riot shield form with [Sunward] in its face. Sense: a warm pull toward people who are hungry. Aid: Dawnbreak light.
 - **First on page.** ch 1 (invitation to Clara). Hidden line: Ashkar, ch 470.
@@ -57,7 +57,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Weapons.** **[Nera]**: mana-lock sniper rifle, dark steel, brass scope ring, one grey feather tied to the bolt handle. Carried inside his panther's shadow. A knife (plain, sheathed, no label). **[Thessa]** (round iron-faced shield, a loan from Eden in ch 47; Thessa is the round shield, not Exa).
 - **Tenet.** Trail: a thin washed-out line of light showing where boots passed and stone was dragged (fades where tracks are swept).
 - **Skills.** Back-Trail (follow a spell back to its caster; limit: needs a fresh trace). Snare Line (a line of traps on the ground; limit: needs time to set). Thessa Rush (charge behind the round shield; limit: one charge, then he must stop).
-- **Signature.** **[Thessa Rush]** (ch 47).
+- **Signature.** **[Osk]** (one silent rifle shot down a path he hears; ch 44). The Thessa Rush (ch 47) is a team move, not a label.
 - **Unbind.** **[Unbind: Vant]**, chapter 238. Conviction: he goes where he is needed and says so out loud. Effect: Trail shows every path through a city for one minute; Murk and [Nera] move as one. Visible sign: the panther's eyes light. After-state: hollow 1-3 days. Permanent loss: hearing in the left ear. Plants: 150 (the ear), 220 (Felix says where he is going).
 - **Spirit.** **[Murk]**, shadow mechanical panther. Modes: (1) carries [Nera] inside its shadow; (2) low sleek vehicle for night escapes; (3) silent armor layer of dark plate. Sense: the path of a moving figure heard through a wall (the trail). Aid: silence.
 - **First on page.** ch 2 (his "Eaten today?"); [Nera] on his back in ch 8; the panther [Murk] steps out of a wall's shadow in ch 11 (carry-call). Hidden line: Trail depth, ch 238.
@@ -68,7 +68,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Weapons.** **[Mora]**: green-grained wood staff with a brass cap worn on one side. She plants the butt in any stone floor and the staff stands by itself while she heals; it goes back into the stone when she leaves.
 - **Tenet.** Myrrhen's healing (dormant): wilted things revive near her. Limit: each heal costs her the wound she feels (her weakness in combat.md).
 - **Skills.** Stitchless Heal (close a wound without a scar; limit: she feels the wound for an hour after). Green Line (living ground that Husks cannot cross; limit: only on ground that can grow). Wellspring (from ch 498; a well of green that fills a valley).
-- **Signature.** **[Green Line]**.
+- **Signature.** **[Wyl]** (the green line Husks cannot cross; ch 46).
 - **Unbind.** **[Unbind: Ressa]**, chapter 226. Conviction: she will not leave the living behind. Effect: a green line runs a hundred steps in every direction and Husks cannot cross it; the dead things near her stand up again. Visible sign: flowers open in the stone. After-state: hollow 1-3 days. Permanent loss: she cannot hear her own name spoken in a crowd. Plants: 175 (the feather mark), 200 (wilted flowers).
 - **Spirit.** (none) — no spirit bond is on record for Clara. Owner to decide (proposed: none, the Wellmother needs no beast).
 - **First on page.** ch 1 (the Ball invitation, a hint of wilted flowers). Hidden line: Myrrhen, ch 480.
@@ -112,7 +112,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Weapons.** **[Tuun]**: iron plates on the one forearm with iron fingers that open when he flexes the wrist. Threads come out of the iron and the fingers stay in the sleeve.
 - **Tenet.** Stitch (a knot felt in a wound; he sees through acts). Limit: he sees a wound but cannot heal it.
 - **Skills.** Iron Fist (a strike with the iron fingers; limit: one arm only). Undercroft Pull (drag the wounded out of a maze; limit: only with [Brann] pulling).
-- **Signature.** **[Iron Fist]**.
+- **Signature.** **[Tavu]** (his threads bind a limb; ch 32). The iron arm is [Tuun].
 - **Unbind.** **[Unbind: Hesk]**, chapter 276. Conviction: he pulls the wounded out, whatever it costs him. Effect: the iron fingers become an iron arm the length of a door; he holds a wall off its hinges while the wounded pass. Visible sign: [Brann] roars once. After-state: hollow 1-3 days. Permanent loss: the warmth of his own iron arm. Plants: 210 (the Undercroft), 260 (the knot in a wound).
 - **Spirit.** **[Brann]**, iron mechanical bear. Modes: (1) mount, slow, for the wounded; (2) iron armor layer on the one forearm (the iron fingers of [Tuun]); (3) iron sled for pulling the injured out of the Undercroft. Sense: a knot felt in a wound. Aid: Iron Fist.
 - **First on page.** ch 4 (the arms class; his brass mark). Hidden line: his Stitch lineage, ch 6.

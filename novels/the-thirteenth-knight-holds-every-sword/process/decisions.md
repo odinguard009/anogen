@@ -330,3 +330,11 @@ Audit batch 4 (2026-12-01): bible/relationships, timeline, secrets, glossary, pr
 Audit batch 7 (2026-12-01): outline reveals/series/arcs 1-7 audited: Unbind beats added to arc-5/6/7 lines (owner order 8 pins 205-343); Clara 226 link proposed as P9; Sefa line "thirteen Pillars"; Commissioner; romance tags in arcs 1-2 added and arcs 4-5 stage codes fixed (small moment); phases=/cost= added to the 47 battle cards of arcs 1-5 (costs derived from the canon cost table by the assistant; the Planner confirms before each chapter); romance plan retrofit sections removed (restart); Planner replaces "development editor". reveal-guard mother_truth guard stays at 425 (earliest allowed; planned reveal 480).
 Audit batch 8 (2026-12-01): outline arcs 8-18, style (techniques first-use ledger marked planned, four weddings), brief, novel.md, rules, modules, glossary registry audited. Open owner questions P1-P11 in input/proposals.md.
 Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not fit their host lines (calm or comic chapters, no test). They are replaced by host notes and proposals.md P12; battle-card costs that added events not in canon were cut back.
+
+## 2026-12-01 owner order: finish the plan to arc 9 and fix everything automatically (assistant defaults applied; the owner may veto any)
+- P1 = A: set A labels are the on-page signature names (Citation, Ithe, Osk, Wyl, Tavu, Mott, Sile, Brunn...); kits.md Signature fields changed to them.
+- P2 = A (Evrin lifts the soldier limit). P4 = A (a legion is about a million; ch 248 wakes a host of ten thousand). P5 stays ward-lamp. P6 names stay.
+- P7 = A for text written from now on only; no sweep of existing files. P8: chapter 1 untouched (no rewrite order).
+- P10 = A: Kept Knights = the Valkyrie champions of Heaven Gate only. P11 = A: Oreth opens 735, Idrun 745, Sabbe 760.
+- P12: the Unbind numbers 205-343 stay (owner pins); the host chapters are rebuilt as test chapters with plants. The King's Unbind stays at 343 and is his first draw of Tamu in over twenty years; the line at 345 is his refusal speech.
+- Plan content for chapters 251-425 (arcs 6-9) is written by the assistant under this order; it is plan, not canon text, and needs the owner's review.

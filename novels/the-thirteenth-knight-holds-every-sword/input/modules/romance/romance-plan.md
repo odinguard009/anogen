@@ -22,6 +22,7 @@ Owner design: Eden cannot feel at the start. Lysette loves Rowan first, unreturn
 - F0 (1-40): devotion shown by small acts.
 - F1 (40-120): notices her fear and laughter; counts her swaps.
 - F2 first laugh together (after 140; milestone 147): they laugh together, plainly.
+- small moment (148-465): a shared action or object (a held sleeve, a map, a covered car); no declaration. Used in arcs 4 and 5.
 - F3 confession (466): partners; wedding 828.
 - Window: 1-466.
 
@@ -33,8 +34,10 @@ Cause (bible/systems.md section 15): Liora's Keeping seal closes his feelings an
 - E3 the scarf (84): she keeps it on her left side; he does not reach for it.
 - E4 the name (110, 115): a name he does not say.
 - E5 rupture (141): asks if he killed her brother; he answers in one true line.
-- E7 first kiss (500): owner note 2026-11-30: after the kiss, a few plain words between them (one or two short lines that answer each other).
 - E6 crack (175; ball 198-200): "body data, not named feeling".
+- E7 she keeps a distance and watches (155, 159), E8 she sends or says one line (156, 200), E9 she walks out beside him in silence (198): the arc 4 stage codes, in outline/arc-4.md.
+- "small moment" (141-449): any other beat of this pair, shown as an action or an object (lamp, scarf, tea, a note); no words of love before 450. Used in arcs 4 and 5 instead of a stage code.
+- E10 first kiss (500): owner note 2026-11-30: after the kiss, a few plain words between them (one or two short lines that answer each other).
 - Confessions: Lysette at 450; Eden with his first kiss at 500 (owner decision 2026-11-30). Engagement (lamaran) at 637 (Conflicts, item 1).
 
 5. Valerius <-> Ishani (rivals, then partners)

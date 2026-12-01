@@ -6,7 +6,7 @@ Default range: every written chapter. Levels: ERROR (certain technical problem),
 decides), INFO (facts for the audit). It never edits canon or chapters. Exit code 1 only when there is an ERROR.
 Covers: file integrity (exists, not empty, complete ending, heading, word range, summary, outline), structure
 (JSON files parse, chapter numbering has no gaps or duplicates, no duplicate summaries or score rows), story data (open debts
-with no due chapter or overdue, capitalized names in the chapters that are not in canon_names.txt), git state, backup state,
+with no due chapter or overdue, capitalized names in the chapters that are not in the glossary Names list), git state, backup state,
 and context-cache integrity. Not covered (needs structured story data, see docs/story_memory_engine.md): character status
 changes without an event, timeline contradictions.
 """
@@ -154,7 +154,7 @@ def check(lo, hi):
                 seen[w] += 1
     for w, c in seen.most_common(12):
         if c >= 3:
-            add("WARNING", "names", f"'{w}' appears {c} times in ch {lo}-{hi} but is not in canon_names.txt")
+            add("WARNING", "names", f"'{w}' appears {c} times in ch {lo}-{hi} but is not in the glossary Names list")
 
     for f in sorted((STORY / 'outline').glob('arc-*.md')):
         for msg in htype_problems(read(f), f.name):

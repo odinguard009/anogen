@@ -61,7 +61,7 @@ def main():
     canon = "\n".join(canon_names()).lower()
     for term in set(re.findall(r"\b[A-Z][a-z]{3,}\b", new)):
         if term.lower() not in canon and term not in old and term not in {"Chapter", "Nobody", "Children", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday", "After", "Then", "That", "This", "There", "Yes", "Good", "Thank", "Here", "When", "Since", "Every", "Nothing"} | set(novel_cfg().get("cast", [])):
-            out.append(("WARNING", f"new capitalised term not in canon_names.txt: {term}"))
+            out.append(("WARNING", f"new capitalised term not in the glossary Names list: {term}"))
     if re.search(r"\bWe (count|learn|know)\b", new):
         out.append(("WARNING", "first person plural narration: rewrite in close third, past tense"))
     errs = [o for o in out if o[0] == "ERROR"]

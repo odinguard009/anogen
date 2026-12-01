@@ -15,7 +15,7 @@ def _resolve():
     """Return (REPO, ROOT, ENGINE, LOCK_DIR, error).
 
     REPO     git work tree (holds tools/, engine/, templates/, novels/)
-    ROOT     the active novel folder (story/, chapters/, ops/, out/ live here)
+    ROOT     the active novel folder (input/, process/, output/ live here)
     ENGINE   engine-level shared files (prices.json)
     LOCK_DIR where the lock lives (per novel by default; novels/ with ANOGEN_LOCK_SCOPE=global)
     ANOGEN_ROOT (tests, scratch copies) wins and keeps the old flat layout: everything under that folder.
@@ -306,7 +306,7 @@ def canon_tokens():
 
 
 def novel_cfg():
-    """The active novel's machine rules (story/world-lock.json). Keys used by engine tools: cast (main character names),
+    """The active novel's machine rules (input/rules/world-lock.json). Keys used by engine tools: cast (main character names),
     surname_exempt, monster_main_name. Missing file or key = empty, so a new novel needs no engine edit."""
     return load_json(RULES / "world-lock.json", {}) or {}
 

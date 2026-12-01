@@ -1,0 +1,6 @@
+{
+ "_kind": "RULE",
+ "_about": "Words and phrases the language-rule check (tools/lang_check.py) must NOT flag in this novel: invented words, spellings chosen on purpose, character slang. Lowercase.",
+ "allow_words": [],
+ "allow_phrases": []
+}

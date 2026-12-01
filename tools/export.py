@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the output formats a novel ordered (output_formats in brief.md Machine settings; change with `novel.py set`).
+"""Build the output formats a novel ordered (output_formats in input/modules.json settings; change with `novel.py set`).
 
 Formats: epub, txt, md, html, rtf, docx (standard library only); odt, doc, pdf (need LibreOffice `soffice`; pdf falls back to
 reportlab with a Unicode TTF font). Every format is built from the same chapter model (chapter_model.py), cumulative

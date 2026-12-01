@@ -7,15 +7,22 @@ Usage: precheck.py [--chapter N] [--peek]
 import argparse
 import re
 
-from common import (STORY, body_text, canon_tokens, chapter_files,
+from common import (STORY, BIBLE, body_text, canon_tokens, chapter_files, RECORDS,
                     next_chapter_number, read, sentences, setting_int)
 import inbox
 import variety
 
 
 def unused_names(limit=6):
-    """names.md: lines under '## culture' headers, then names (one per line or comma separated)."""
-    txt = read(STORY / "names.md")
+    """Name pool in input/bible/glossary.md (section '### Name pool ...'): lines under '#### culture' headers, then names (one per line or comma separated)."""
+    full = read(BIBLE / "glossary.md")
+    m = re.search(r"(?ms)^###\s+Name pool[^\n]*\n(.*?)(?=^##\s|^###\s|\Z)", full)
+    txt = ""
+    if m:
+        a = m.start(1)
+        nxt = re.search(r"(?m)^(#{1,3})\s", full[a:])
+        txt = full[a:a + nxt.start()] if nxt else full[a:]
+        txt = re.sub(r"(?m)^####\s", "## ", txt)
     used = canon_tokens()
     out, culture = {}, None
     for line in txt.splitlines():
@@ -78,7 +85,7 @@ def build(chapter=None, peek=False, names_scope="relevant"):
         if hidden:
             lines.append(f"- Other name pools not shown (their nation is not in the outline lines for this chapter): {'; '.join(hidden)}. Need one? run `python3 tools/precheck.py --names all`.")
     else:
-        lines.append("Unused names: none available (story/names.md empty or fully used); invent distinctive ones and register them in canon_names.txt.")
+        lines.append("Unused names: none available (name pool in input/bible/glossary.md empty or fully used); invent distinctive ones and register them under ## Names in input/bible/glossary.md.")
     edges = recent_edges(setting_int("repeat_window"))
     if edges:
         lines.append("Recent openings and closings (do NOT echo their wording or shape):")
@@ -88,7 +95,7 @@ def build(chapter=None, peek=False, names_scope="relevant"):
     cf = chapter_files()
     if cf:
         hi = cf[-1][0]
-        summ = read(STORY / "bible" / "summaries.md")
+        summ = read(RECORDS / "summaries.md")
         if not re.search(r"(?mi)^\W*Ch\.?\s*%d\b" % hi, summ):
             lines.append(f"WARNING: chapter {hi} has no summary in summaries.md: a previous run was interrupted. Finish its bookkeeping (Canon Keeper) and run save.py BEFORE writing chapter {n}.")
     un = inbox.unprocessed_ideas()

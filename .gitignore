@@ -1,19 +1,16 @@
 __pycache__/
 *.pyc
-novels/*/out/reading-page.html
-.lock.guard
-novels/*/ops/*.bak
-novels/*/ops/ctx-cache.json
-novels/lock.json
-novels/.lock.guard
-novels/*/ops/memory.sqlite*
-novels/*/ops/context-log.jsonl
 
 # stray folder created by build_epub.py from a Windows output path (not part of the project)
 C:*
 
 # generated per-chapter working cards (rewrite_cards.py recreates them)
-novels/*/ops/rewrite-cards/
-novels/*/ops/lock.json
-novels/*/ops/.lock.guard
-novels/*/story/sources/inbox/
+
+# per-novel local files (not committed): caches, locks, working drafts, generated cards, drop folder
+novels/*/process/cache/
+novels/*/process/drafts/cards/
+novels/*/output/reading-page/index.html
+novels/*/input/research/sources/inbox/
+.lock.guard
+novels/lock.json
+novels/.lock.guard

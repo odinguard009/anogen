@@ -37,7 +37,7 @@ def main():
         print("engine_state next FAILED:", out[-300:])
     hold = nx.get("hold")
     try:
-        from common import OPS
+        from common import OPS, RECORDS
         blocked = (OPS / "blocked.md").read_text(encoding="utf-8", errors="replace")
         first = next((ln for ln in blocked.splitlines() if ln.startswith("## ")), "")
         if re.match(r"##\s*HOLD\b", first) and "resolved" not in first.lower():
@@ -72,11 +72,11 @@ def main():
     rc, out = run("debts.py")
     print(out.splitlines()[-1] if out else "debts: ?")
     try:
-        from common import OPS
-        rp = (OPS / "reading-page.txt").read_text(encoding="utf-8").strip()
-        print("reading page URL:", rp or "NOT RECORDED (AGENTS.md step 5: build, publish, record in ops/reading-page.txt)")
+        from common import OPS, RECORDS
+        rp = (RECORDS / "reading-page-url.txt").read_text(encoding="utf-8").strip()
+        print("reading page URL:", rp or "NOT RECORDED (AGENTS.md step 5: build, publish, record in process/records/reading-page-url.txt)")
     except Exception:
-        print("reading page URL: NOT RECORDED (AGENTS.md step 5: build, publish, record in ops/reading-page.txt)")
+        print("reading page URL: NOT RECORDED (AGENTS.md step 5: build, publish, record in process/records/reading-page-url.txt)")
     rc, out = run("modules.py", "list")
     print("modules ordered by the novel:", ", ".join(l.split(":")[0][4:] for l in out.splitlines() if l.startswith("ON ")) or "none")
     if "ON  genres" in out:

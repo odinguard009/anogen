@@ -8,7 +8,7 @@ Checks (ERROR):
   * the instruction files below: a line that tells the reader to spawn/start an agent, use delegation or the Agent tool,
     unless the same line forbids it (never / not / no sub-agents / forbidden / without / do not).
 Historical records (old audit docs, removed 2026-11-26; the single-agent architecture docs,
-novels/*/ops/decisions.md and ops/archive) are not scanned.
+novels/*/process/decisions.md and process/archive) are not scanned.
 """
 import json
 import re
@@ -99,7 +99,7 @@ def scan_models(path):
 def lock_problems(root):
     """Style lock (rule E7): the style pack and the writer guide must match engine/style-lock.sha256."""
     import hashlib
-    locks = [root / "engine" / "style-lock.sha256"] + sorted(root.glob("novels/*/style-lock.sha256"))
+    locks = [root / "engine" / "style-lock.sha256"] + sorted(root.glob("novels/*/input/style/style-lock.sha256"))
     out = []
     lines = []
     for lock in locks:

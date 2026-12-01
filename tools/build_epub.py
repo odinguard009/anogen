@@ -5,7 +5,7 @@ Usage:
   build_epub.py --arc K [--force]
   build_epub.py --range A-B [--force]
   build_epub.py --all-complete
-Gate: an arc is built only if its status is 'complete' in ops/engine.json (exit 2 otherwise).
+Gate: an arc is built only if its status is 'complete' in process/engine.json (exit 2 otherwise).
 """
 import argparse
 import datetime

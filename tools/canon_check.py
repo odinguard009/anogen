@@ -5,14 +5,14 @@ Checks, all read-only:
 - outline date fields: the same date string repeated on more than five consecutive chapter lines (a dead date);
 - outline date order: a chapter whose month precedes the previous chapter's month within the same arc (a backward jump);
 - the novel's own plugin checks (novels/<slug>/checks/*.py, e.g. its calendar), run through novel_checks.py;
-- pinned facts in story/bible/canon-facts.json: each fact's regex must appear in its file (for example a named character's refusal at a fixed chapter).
+- pinned facts in input/rules/canon-facts.json: each fact's regex must appear in its file (for example a named character's refusal at a fixed chapter).
 Usage: canon_check.py  (prints findings; exit 1 on any ERROR)
 """
 import json
 import re
 import sys
 
-from common import STORY, read
+from common import ROOT, STORY, read, RULES, BIBLE, OUTLINE
 import novel_checks
 
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
@@ -27,7 +27,7 @@ def month_of(s):
 
 def outline_lines():
     rows = []
-    for f in sorted((STORY / "outline").glob("arc-*.md")):
+    for f in sorted((OUTLINE).glob("arc-*.md")):
         for line in read(f).split(chr(10)):
             m = re.match(r"^Ch (\d+) \| date: ([^|]+)", line)
             if m:
@@ -37,9 +37,9 @@ def outline_lines():
 
 def retired_check():
     """Text that was retired by an owner decision must not appear in the story bible, outline, or engine files."""
-    cfg = json.loads(read(STORY / "bible" / "canon-facts.json", "{}") or "{}")
+    cfg = json.loads(read(RULES / "canon-facts.json", "{}") or "{}")
     out = []
-    roots = [STORY / "bible", STORY / "outline", STORY / "brief.md"]
+    roots = [BIBLE, OUTLINE, STORY / "brief.md"]
     files = []
     for r in roots:
         files += list(r.glob("*.md")) if r.is_dir() else [r]
@@ -57,9 +57,9 @@ def retired_check():
 
 def milestone_check():
     """Milestone registry: every bible or outline line that gives a chapter for a named milestone must agree with the registry."""
-    cfg = json.loads(read(STORY / "bible" / "canon-facts.json", "{}") or "{}")
+    cfg = json.loads(read(RULES / "canon-facts.json", "{}") or "{}")
     out = []
-    files = list((STORY / "bible").glob("*.md")) + list((STORY / "outline").glob("arc-*.md")) + [STORY / "outline" / "series.md"]
+    files = list((BIBLE).glob("*.md")) + list((OUTLINE).glob("arc-*.md")) + [OUTLINE / "series.md"]
     for ms in cfg.get("milestones", []):
         rx = re.compile(ms["pattern"], re.I)
         for f in files:
@@ -90,10 +90,10 @@ def check():
             out.append(("ERROR", f"outline ch {n}", f"date '{d}' goes back in the year after ch {prev[0]} ('{prev[3]}')"))
         if mo is not None:
             prev = (n, mo, f, d)
-    facts_path = STORY / "bible" / "canon-facts.json"
+    facts_path = RULES / "canon-facts.json"
     facts = json.loads(read(facts_path, "{}") or "{}").get("facts", [])
     for fct in facts:
-        text = read(STORY / fct["file"])
+        text = read(ROOT / fct["file"])
         if not re.search(fct["pattern"], text):
             out.append(("ERROR", fct["file"], f"pinned fact missing: {fct['what']}"))
     out += retired_check()

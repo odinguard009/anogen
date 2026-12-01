@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Story-memory index: SQLite + FTS5 built FROM the markdown files (0 tokens, standard library only).
 
-The markdown stays the source of truth. The index (ops/memory.sqlite, gitignored, rebuildable any time) only helps retrieval.
+The markdown stays the source of truth. The index (process/cache/memory.sqlite, gitignored, rebuildable any time) only helps retrieval.
 Every row carries provenance (source = file:line) and the hash of its source file, so a changed file is re-indexed alone.
 
 Usage:
@@ -24,11 +24,11 @@ import re
 import sqlite3
 import sys
 
-from common import OPS, STORY, REPO, canon_names, chapter_files, load_json, read
+from common import ROOT, OPS, STORY, REPO, canon_names, chapter_files, load_json, read, BIBLE, OUTLINE, RECORDS, CACHE
 
-DB = OPS / "memory.sqlite"
-SOURCES = [("thread", "bible/threads.md"), ("debt", "bible/debts.md"), ("secret", "bible/secrets.md"),
-           ("event", "bible/timeline.md"), ("character", "bible/characters.md")]
+DB = CACHE / "memory.sqlite"
+SOURCES = [("thread", "process/records/threads.md"), ("debt", "process/records/debts.md"), ("secret", "input/bible/secrets.md"),
+           ("event", "input/bible/timeline.md"), ("character", "input/bible/characters.md")]
 CH_RE = re.compile(r"\bch(?:apters?|\.)?\s*(\d+)", re.I)
 
 
@@ -77,7 +77,7 @@ def names_in(text, names):
 
 def parse_file(rel, typ, names, arcs):
     """Yield dict rows for one markdown file."""
-    path = STORY / rel
+    path = ROOT / rel
     text = read(path)
     if not text:
         return []
@@ -94,45 +94,45 @@ def parse_file(rel, typ, names, arcs):
             raised = re.findall(r"\d+", s.split("|")[1])  # ledger row: 'n. question | raised | feeds | payoff | check'
             ch = int(raised[0]) if raised else ch
         status = (re.match(r".*?\[(open|paid|done|closed)\]", s) or [None, ""])[1] or "unknown"
-        rows.append(dict(type=typ, chapter=ch, text=s, source=f"story/{rel}:{i}", status=status))
+        rows.append(dict(type=typ, chapter=ch, text=s, source=f"{rel}:{i}", status=status))
     return rows
 
 
 def parse_summaries(names):
     """Chapter summaries from the live file and the archive files."""
-    files = [STORY / "bible" / "summaries.md"] + sorted((STORY / "bible" / "archive").glob("summaries-*.md"))
+    files = [RECORDS / "summaries.md"] + sorted((RECORDS / "archive").glob("summaries-*.md"))
     rows = []
     for f in files:
-        rel = f.relative_to(STORY).as_posix()
+        rel = f.relative_to(ROOT).as_posix()
         text = read(f)
         for m in re.finditer(r"(?ms)^#{1,3}\s*Ch\.?\s*(\d+)[^\n]*\n(.*?)(?=^#{1,3}\s*Ch\.?\s*\d+|\Z)", text):
             line = text[:m.start()].count("\n") + 1
-            rows.append(dict(type="chapter", chapter=int(m.group(1)), text=m.group(2).strip(), source=f"story/{rel}:{line}", status="written"))
+            rows.append(dict(type="chapter", chapter=int(m.group(1)), text=m.group(2).strip(), source=f"{rel}:{line}", status="written"))
     return rows
 
 
 def parse_outline():
     rows = []
-    od = STORY / "outline"
+    od = OUTLINE
     for f in sorted(od.glob("arc-*.md")) if od.is_dir() else []:
-        rel = f.relative_to(STORY).as_posix()
+        rel = f.relative_to(ROOT).as_posix()
         for i, ln in enumerate(read(f).splitlines(), 1):
             m = re.match(r"^\s*(?:[-*]\s*)?(?:\*\*)?Ch\.?\s*(\d+)\b(.*)", ln)
             if m and len(ln.strip()) > 12:
-                rows.append(dict(type="arc_outline", chapter=int(m.group(1)), text=ln.strip(), source=f"story/{rel}:{i}", status="planned"))
+                rows.append(dict(type="arc_outline", chapter=int(m.group(1)), text=ln.strip(), source=f"{rel}:{i}", status="planned"))
     return rows
 
 
 def twist_rows():
     rows = []
-    for f in sorted((STORY / "bible").glob("twists-*.md")):
-        rel = f.relative_to(STORY).as_posix()
+    for f in [OUTLINE / "reveals.md"]:
+        rel = f.relative_to(ROOT).as_posix()
         for i, ln in enumerate(read(f).splitlines(), 1):
             s = ln.strip()
             if re.match(r"^\d+\.", s) and len(s) > 12:
                 pl = re.search(r"plants?:\s*([\d,\s\-]+)", s)
                 ch = int(re.findall(r"\d+", pl.group(1))[0]) if pl and re.findall(r"\d+", pl.group(1)) else None
-                rows.append(dict(type="twist", chapter=ch, text=s, source=f"story/{rel}:{i}", status="planned"))
+                rows.append(dict(type="twist", chapter=ch, text=s, source=f"{rel}:{i}", status="planned"))
     return rows
 
 
@@ -140,10 +140,10 @@ def file_groups():
     """[(source_key, files_for_hash, rows_fn)] so one changed file re-indexes alone."""
     names = canon_names()
     arcs = load_json(OPS / "engine.json", {}).get("arcs", {})
-    groups = [(rel, [STORY / rel], (lambda rel=rel, typ=typ: parse_file(rel, typ, names, arcs))) for typ, rel in SOURCES]
-    groups.append(("summaries", [STORY / "bible" / "summaries.md"] + sorted((STORY / "bible" / "archive").glob("summaries-*.md")), lambda: parse_summaries(names)))
-    groups.append(("outline", sorted((STORY / "outline").glob("arc-*.md")), parse_outline))
-    groups.append(("twists", sorted((STORY / "bible").glob("twists-*.md")), twist_rows))
+    groups = [(rel, [ROOT / rel], (lambda rel=rel, typ=typ: parse_file(rel, typ, names, arcs))) for typ, rel in SOURCES]
+    groups.append(("summaries", [RECORDS / "summaries.md"] + sorted((RECORDS / "archive").glob("summaries-*.md")), lambda: parse_summaries(names)))
+    groups.append(("outline", sorted((OUTLINE).glob("arc-*.md")), parse_outline))
+    groups.append(("twists", sorted((BIBLE).glob("twists-*.md")), twist_rows))
     return groups, names, arcs
 
 
@@ -281,7 +281,7 @@ def main():
         if out is None:
             sys.exit(f"unknown arc {a.arc}")
         if a.write:
-            p = STORY / "bible" / f"arc-digest-{a.arc}.md"
+            p = RECORDS / f"arc-digest-{a.arc}.md"
             p.write_text(out, encoding="utf-8")
             print(f"wrote {p}")
         else:

@@ -1,0 +1,93 @@
+{
+ "_kind": "RULE",
+ "_about": "Pinned facts the bible files must state (tools/canon_check.py). A missing fact is an ERROR.",
+ "facts": [
+  {
+   "file": "input/bible/characters.md",
+   "what": "Seraphine refused by Eden at ch 142",
+   "pattern": "refused kindly \\(142"
+  },
+  {
+   "file": "input/bible/relationships.md",
+   "what": "Valerius-Ishani first meeting at ch 131",
+   "pattern": "meet \\(131"
+  },
+  {
+   "file": "input/bible/relationships.md",
+   "what": "Eden-Lysette rupture at ch 141",
+   "pattern": "rupture \\(141"
+  },
+  {
+   "file": "input/bible/timeline.md",
+   "what": "PR is years since the Reckoning; the Breach is BR 550",
+   "pattern": "years since the Reckoning"
+  },
+  {
+   "file": "input/bible/world.md",
+   "what": "collapse counted from PR 0 (112 years by PR 112)",
+   "pattern": "after 112 years"
+  },
+  {
+   "file": "input/bible/creatures.md",
+   "what": "Binding of Thrones dated from the Breach, not PR",
+   "pattern": "before the Breach"
+  },
+  {
+   "file": "input/bible/world.md",
+   "what": "invasion began 500-600 years ago (the Breach, BR 550)",
+   "pattern": "500-600 years ago"
+  },
+  {
+   "file": "input/bible/world.md",
+   "what": "Hallowcrest founded PR 9",
+   "pattern": "Founded PR 9"
+  },
+  {
+   "file": "input/bible/characters.md",
+   "what": "Liora sealed her wings 21 years (PR 83 to PR 104)",
+   "pattern": "sealed her wings for 21 years"
+  },
+  {
+   "file": "input/bible/timeline.md",
+   "what": "Eden born 3 March PR 94",
+   "pattern": "born 3 March PR 94"
+  },
+  {
+   "file": "input/bible/creatures.md",
+   "what": "Hush moves faster since PR 93 (bible/creatures.md)",
+   "pattern": "Since then the Hush"
+  }
+ ],
+ "retired": [
+  "proposal (ch )?600\\b",
+  "full engagement at 600",
+  "12 Oct to 20 Nov",
+  "19-20 Nov",
+  "146-150 hall seized \\(19",
+  "142 years",
+  "since the First Breach",
+  "100% since PR 0",
+  "real draw \\(125\\)",
+  "sits 12 Oct",
+  "lamaran ch 600",
+  "confession:? \\(?(ch )?637",
+  "full confession"
+ ],
+ "milestones": [
+  {
+   "name": "Eden and Lysette rupture",
+   "chapter": 141,
+   "pattern": "rupture \\(?(\\d{2,3})"
+  },
+  {
+   "name": "Seraphine refusal",
+   "chapter": 142,
+   "pattern": "refused kindly \\(?(\\d{2,3})"
+  },
+  {
+   "name": "Valerius-Ishani meet",
+   "chapter": 131,
+   "pattern": "meet \\(?(\\d{2,3})(?=[,)])"
+  }
+ ]
+}

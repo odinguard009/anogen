@@ -5,7 +5,6 @@ import csv
 from common import OPS, STORY, chapter_files, load_json, read, settings, word_count
 import engine_state
 import inbox
-import schedule
 
 
 def main():
@@ -23,11 +22,10 @@ def main():
     print(f"Batch: {b['mode']} / {b['status']} {b.get('stop_reason', '')}".rstrip())
     nx = engine_state.compute_next()
     print(f"Inbox: {len(inbox.unprocessed_ideas())} unprocessed idea(s)")
-    prop = read(STORY / "proposals-audit.md")
+    prop = read(STORY / "proposals.md")
     if prop.strip():
-        print(f"Proposals pending: {sum(1 for l in prop.splitlines() if l.lstrip().startswith(('-', '*')))} entries in story/proposals-audit.md (owner decides)")
-    sc = schedule.load()
-    print(f"Schedule: {'ON' if sc['enabled'] else 'OFF'} ({', '.join(sc['times'])} {sc['timezone']})")
+        print(f"Proposals pending: {sum(1 for l in prop.splitlines() if l.lstrip().startswith(('-', '*')))} entries in input/proposals.md (owner decides)")
+    print("Schedule: none (the factory runs only when the owner orders it)")
 
 
 if __name__ == "__main__":

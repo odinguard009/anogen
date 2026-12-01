@@ -2,7 +2,7 @@
 """Language-rule check (owner order 2026-12-01): is the chapter written in the correct spelling and punctuation of its story language?
 
 Usage: lang_check.py N-M | N | path.md ...   [--lang CODE] [--novel SLUG]     Exit 1 when there is an ERROR.
-The language is the novel's `story_language` (Machine settings of its story/brief.md). Rules exist for:
+The language is the novel's `story_language` (settings of its input/modules.json). Rules exist for:
   id  Indonesian: common rules of the Ejaan Yang Disempurnakan (EYD): di/ke/dari written apart from place words,
       -nya/-kah/-lah written together, reduplication with a hyphen, spelling of well-known words, capital letter after a full stop,
       punctuation spacing, comma before a speech tag inside the quote. Informal words in narration are a WARNING.
@@ -11,19 +11,19 @@ Any other language: one NOTE line, exit 0 (no rule set exists yet; add one to RU
 HONEST LIMIT: this is a rule list, not a dictionary or a grammar engine. It catches the listed, well-known mistakes with
 few false alarms. It does NOT find typos in general, wrong word choice, most di-/ke- prefix errors, or style. A human or a
 strong model still has to read the chapter. Only high-precision rules are ERROR; the rest are WARNING.
-Per-novel exceptions (invented words, character slang): story/lang-exceptions.json {"allow_words": [...], "allow_phrases": [...]}.
+Per-novel exceptions (invented words, character slang): input/rules/lang-exceptions.json {"allow_words": [...], "allow_phrases": [...]}.
 Standard library only."""
 import json
 import re
 import sys
 
-from common import LATIN_LANGS, STORY, chapter_files, load_json, read, story_language
+from common import LATIN_LANGS, STORY, chapter_files, load_json, read, story_language, RULES as RULES_DIR
 
 QUOTE_RE = re.compile(r'"[^"\n]*"|“[^”\n]*”')
 
 
 def exceptions():
-    d = load_json(STORY / "lang-exceptions.json", {}) or {}
+    d = load_json(RULES_DIR / "lang-exceptions.json", {}) or {}
     return ({w.lower() for w in d.get("allow_words", [])}, [p.lower() for p in d.get("allow_phrases", [])])
 
 

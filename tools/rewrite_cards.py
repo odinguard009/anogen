@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rewrite cards: one file per chapter in ops/rewrite-cards/ch-NNN.md (owner order 2026-11-30: rewrite with a card, not from memory).
+"""Rewrite cards: one file per chapter in process/drafts/cards/ch-NNN.md (owner order 2026-11-30: rewrite with a card, not from memory).
 
 Each card collects, from the sources of truth, everything the rewritten chapter must carry:
 outline line, weekday items, text-fix items, open debts, romance stage, reveal guard limits, genre gaps, flat-passage notes.
@@ -10,11 +10,11 @@ import re
 import sys
 from pathlib import Path
 
-from common import REPO as ROOT, ROOT as NOVEL  # the active novel (honours --novel and ANOGEN_NOVEL)
+from common import REPO as ROOT, ROOT as NOVEL, RULES, OUTLINE, MODDIR, RECORDS, DRAFTS  # the active novel (honours --novel and ANOGEN_NOVEL)
 from common import module_on
-STORY = NOVEL / "story"
-OPS = NOVEL / "ops"
-OUT = OPS / "rewrite-cards"
+STORY = NOVEL / "input"
+OPS = NOVEL / "process"
+OUT = DRAFTS / "cards"
 
 
 def rng_has(text, n):
@@ -25,7 +25,7 @@ def rng_has(text, n):
 
 
 def outline_line(n):
-    for f in sorted((STORY / "outline").glob("arc-*.md")):
+    for f in sorted((OUTLINE).glob("arc-*.md")):
         for line in f.read_text(encoding="utf-8").split("\n"):
             if re.match(rf"^Ch {n} \|", line):
                 return line.strip()
@@ -54,15 +54,15 @@ def card(n):
     lines = [f"# Rewrite card: chapter {n}", "", "## Outline line (the plan)", outline_line(n), ""]
     fix = (OPS / "text-fixes.md").read_text(encoding="utf-8")
     wk = (OPS / "weekday-text-report.md").read_text(encoding="utf-8")
-    lines += ["## Text fixes (ops/text-fixes.md)"] + [f"- {x}" for x in refs(fix, n)] + [""]
-    lines += ["## Weekday items (ops/weekday-text-report.md)"] + [f"- {x}" for x in refs(wk, n)] + [""]
-    deb = (STORY / "bible" / "debts.md").read_text(encoding="utf-8")
+    lines += ["## Text fixes (process/text-fixes.md)"] + [f"- {x}" for x in refs(fix, n)] + [""]
+    lines += ["## Weekday items (process/weekday-text-report.md)"] + [f"- {x}" for x in refs(wk, n)] + [""]
+    deb = (RECORDS / "debts.md").read_text(encoding="utf-8")
     dl = [l for l in deb.split(chr(10)) if l.startswith("- [open]") and debt_hit(l, n)]
     lines += ["## Open debts this chapter plants or is due for"] + [f"- {x.lstrip('- ')}" for x in dl] + [""]
-    rp = (STORY / "bible" / "romance-plan.md").read_text(encoding="utf-8").split("\n") if module_on("romance") else []
+    rp = (MODDIR / "romance" / "romance-plan.md").read_text(encoding="utf-8").split("\n") if module_on("romance") else []
     rl = [l for l in rp if re.search(r"\((\d+)-(\d+)\)", l) and rng_has(l, n)] + [l for l in rp if re.search(r"\b(?:L\d|F\d|S\d|E\d|V\d|R\d|L0|F0)\b", l) and re.search(r"\(\s*(\d+)", l) and rng_has(l, n)]
     lines += ["## Romance stages in range (romance-plan.md)"] + [f"- {x.strip().lstrip('- ')}" for x in dict.fromkeys(rl)] + [""]
-    rg = json.loads((STORY / "bible" / "reveal-guard.json").read_text(encoding="utf-8"))
+    rg = json.loads((RULES / "reveal-guard.json").read_text(encoding="utf-8"))
     locks = [f"- {e['id']}: no '{e['secret']}' before ch {e['first_allowed']}" for e in rg.get("entries", []) if e.get("first_allowed", 0) > n]
     lines += ["## Reveal guard: still locked at this chapter"] + (locks or ["- none"]) + [""]
     gaps = (ROOT / "tools" / "genre_check.py").exists()

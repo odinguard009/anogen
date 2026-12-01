@@ -14,6 +14,7 @@
 The scheduler/agents always work on the active novel only. Standard library only.
 """
 import argparse
+import json
 import os
 import re
 import shutil
@@ -35,15 +36,17 @@ def active():
 
 
 def title_of(slug):
-    m = re.search(r"(?m)^title:\s*(.+)$", read(NOVELS / slug / "story" / "brief.md"))
-    return m.group(1).strip() if m else "(no title)"
+    try:
+        return str((json.loads(read(NOVELS / slug / "input" / "modules.json") or "{}").get("settings") or {}).get("title", "(no title)"))
+    except ValueError:
+        return "(no title)"
 
 
 def cmd_list(_):
     if not slugs():
         print("No novels yet. Create one: novel.py new <slug> --title \"...\"")
     for s in slugs():
-        n = sum(1 for _ in (NOVELS / s / "chapters").glob("chapter-*.md")) if (NOVELS / s / "chapters").is_dir() else 0
+        n = sum(1 for _ in (NOVELS / s / "output" / "chapters").glob("chapter-*.md")) if (NOVELS / s / "output" / "chapters").is_dir() else 0
         print(f"{'*' if s == active() else ' '} {s}  |  {title_of(s)}  |  {n} chapters")
 
 
@@ -75,17 +78,14 @@ def check_formats(value):
     return ",".join(dict.fromkeys(fm))
 
 
-def set_machine_setting(brief_path, key, value):
-    txt = read(brief_path)
-    m = re.search(r"(?ms)^##\s+Machine settings\s*$(.*?)(?=^##\s|\Z)", txt)
-    if not m:
-        sys.exit("ERROR: brief.md has no '## Machine settings' section")
-    block = m.group(1)
-    if re.search(rf"(?m)^{key}\s*[:=]", block):
-        block = re.sub(rf"(?m)^{key}\s*[:=].*$", f"{key}: {value}", block)
-    else:
-        block = block.rstrip("\n") + f"\n{key}: {value}\n\n"
-    write(brief_path, txt[:m.start(1)] + block + txt[m.end(1):])
+def set_machine_setting(path, key, value):
+    """Production settings live in input/modules.json under "settings" (one file per novel)."""
+    try:
+        d = json.loads(read(path) or "{}")
+    except ValueError:
+        sys.exit(f"ERROR: {path} is not valid JSON; nothing changed.")
+    d.setdefault("settings", {})[key] = value
+    write(path, json.dumps(d, indent=1, ensure_ascii=False) + "\n")
 
 
 def cmd_set(a):
@@ -101,7 +101,7 @@ def cmd_set(a):
         value = check_formats(value)
     elif key not in ("title", "author"):
         sys.exit("ERROR: settable keys: story_language, chapter_word, output_formats, title, author")
-    set_machine_setting(STORY / "brief.md", key, value)
+    set_machine_setting(STORY / "modules.json", key, value)
     print(f"{key}: {value}  ({ROOT.name})")
 
 
@@ -120,56 +120,48 @@ def cmd_new(a):
         sys.exit(f"ERROR: novels/{a.slug} already exists; nothing changed.")
     if not TEMPLATE.is_dir():
         sys.exit("ERROR: templates/novel/ is missing.")
-    if a.style_from and not (NOVELS / a.style_from / "story" / "style" / "profile.md").exists():
+    if a.style_from and not (NOVELS / a.style_from / "input" / "style" / "profile.md").exists():
         sys.exit(f"ERROR: novel '{a.style_from}' has no style profile to copy.")
     lang = check_language(a.language)
     fmts = check_formats(a.formats)
     NOVELS.mkdir(exist_ok=True)
     shutil.copytree(TEMPLATE, dest)
-    brief = dest / "story" / "brief.md"
-    write(brief, read(brief).replace("{{TITLE}}", a.title).replace("{{LANGUAGE}}", lang)
+    mj = dest / "input" / "modules.json"
+    write(mj, read(mj).replace("{{TITLE}}", json.dumps(a.title, ensure_ascii=False)[1:-1]).replace("{{LANGUAGE}}", lang)
           .replace("{{CHAPTER_WORD}}", CHAPTER_WORDS.get(lang, "Chapter")).replace("{{FORMATS}}", fmts))
     if a.style_from:
-        shutil.copyfile(NOVELS / a.style_from / "story" / "style" / "profile.md", dest / "story" / "style" / "profile.md")
+        shutil.copyfile(NOVELS / a.style_from / "input" / "style" / "profile.md", dest / "input" / "style" / "profile.md")
     write(NOVELS / "active", a.slug + "\n")
     print(f"Created novels/{a.slug} (title: {a.title}); it is now the active novel.")
 
 
 def novel_settings(slug):
     """Every stored setting of ONE novel, read straight from its own folder (never from another novel). Returns rows."""
-    import json
     base = NOVELS / slug
-    brief = read(base / "story" / "brief.md")
-    m = re.search(r"(?ms)^##\s+Machine settings\s*$(.*?)(?=^##\s|\Z)", brief)
-    stored = {}
-    for line in (m.group(1).splitlines() if m else []):
-        mm = re.match(r"^\s*([a-z_]+)\s*[:=]\s*(.+?)\s*$", line)
-        if mm:
-            stored[mm.group(1)] = mm.group(2)
-    rows = [(k, stored.get(k, DEFAULTS[k]), "story/brief.md" if k in stored else "factory default, not set in this novel") for k in DEFAULTS]
-    rows += [(k, v, "story/brief.md") for k, v in stored.items() if k not in DEFAULTS]
 
     def jload(rel):
         try:
             return json.loads(read(base / rel) or "{}")
         except ValueError:
             return {}
-    mods = jload("story/modules.json").get("modules", [])
-    rows.append(("modules (ordered optional tools)", ", ".join(mods) or "none", "story/modules.json"))
-    gj = jload("story/genres.json")
-    rows.append(("genres", ", ".join(g.get("name", "?") for g in gj.get("entries", [])) or "none", "story/genres.json"))
-    ex = jload("story/lang-exceptions.json")
-    rows.append(("language exceptions", f"{len(ex.get('allow_words', []))} words, {len(ex.get('allow_phrases', []))} phrases", "story/lang-exceptions.json"))
+    mj = jload("input/modules.json")
+    stored = {k: str(v) for k, v in (mj.get("settings") or {}).items()}
+    rows = [(k, stored.get(k, DEFAULTS[k]), "input/modules.json" if k in stored else "factory default, not set in this novel") for k in DEFAULTS]
+    rows += [(k, v, "input/modules.json") for k, v in stored.items() if k not in DEFAULTS]
+    rows.append(("modules (ordered optional tools)", ", ".join(mj.get("modules", [])) or "none", "input/modules.json"))
+    gj = jload("input/modules/genres/genres.json")
+    rows.append(("genres", ", ".join(g.get("name", "?") for g in gj.get("entries", [])) or "none", "input/modules/genres/genres.json"))
+    ex = jload("input/rules/lang-exceptions.json")
+    rows.append(("language exceptions", f"{len(ex.get('allow_words', []))} words, {len(ex.get('allow_phrases', []))} phrases", "input/rules/lang-exceptions.json"))
     lang = stored.get("story_language", DEFAULTS["story_language"]).strip().lower()
     import lang_check
     rows.append(("language-rule check for this language", "yes (spelling and punctuation rules)" if lang in lang_check.RULES else "NO rule set yet: only language-neutral checks run", "tools/lang_check.py"))
-    rows.append(("style pack", "present" if (base / "story" / "style" / "style-pack.md").exists() else "missing", "story/style/style-pack.md"))
-    rows.append(("chapters written", str(len(list((base / "chapters").glob("chapter-*.md")))), "chapters/"))
+    rows.append(("style pack", "present" if (base / "input" / "style" / "style-pack.md").exists() else "missing", "input/style/style-pack.md"))
+    rows.append(("chapters written", str(len(list((base / "output" / "chapters").glob("chapter-*.md")))), "output/chapters/"))
     return rows
 
 
 def cmd_settings(a):
-    import json
     for sl in ([a.slug] if a.slug else (slugs() if a.all else [ROOT.name])):
         if not (NOVELS / sl).is_dir():
             sys.exit(f"ERROR: novel '{sl}' not found")

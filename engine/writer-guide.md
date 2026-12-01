@@ -1,6 +1,6 @@
 # Writer guide: how any AI writes a chapter (one page, vendor-neutral)
 
-For ANY AI (Claude, GPT, Gemini, DeepSeek, Haiku, small or large). Read this page first, then `story/style/style-pack.md` (the locked style source). If a file disagrees with the style pack, the style pack wins. The owner is not a coder; chat to him in his chat language (engine/owner.json), short. The story is written in the novel's story language (brief.md `story_language`); this guide is written for English, and for another language you apply the same craft principles in that language (the English word lists and checks do not apply).
+For ANY AI (Claude, GPT, Gemini, DeepSeek, Haiku, small or large). Read this page first, then `input/style/style-pack.md` (the locked style source). If a file disagrees with the style pack, the style pack wins. The owner is not a coder; chat to him in his chat language (engine/owner.json), short. The story is written in the novel's story language (brief.md `story_language`); this guide is written for English, and for another language you apply the same craft principles in that language (the English word lists and checks do not apply).
 
 ## What the owner wants
 A story that is **very easy and fast to read** (A1-A2 English; B1 is already too hard), with the pace of a popular web novel: short paragraphs, clear reactions, no puzzles. Exciting plot, simple language.
@@ -34,7 +34,7 @@ GOOD: `Ben looked at the cup in his hand. He did not drink. Mara put a hand on t
 
 ## Steps for one chapter
 1. Run `python3 tools/start.py`. If it says HOLD, write nothing.
-2. Read: the outline line for this chapter, `story/bible/state.md`, the last chapter's ending, `style-pack.md`. Do not invent canon; names come from `story/bible/canon_names.txt`.
+2. Read: the outline line for this chapter, `process/records/state.md`, the last chapter's ending, `style-pack.md`. Do not invent canon; names come from `input/bible/glossary.md`.
 3. Write the chapter to `chapters/chapter-NNN.md`. First line `# Chapter N: Title`. Scene break: `* * *`.
 4. Run `python3 tools/check_chapter.py chapters/chapter-NNN.md --strict`. Fix every ISSUE by REWRITING the text by hand.
 5. READ the chapter once from the top. Does every line make sense? Is it easy to read? A clean checker is not proof.
@@ -52,4 +52,4 @@ Warnings (guides only): sentence-length mean, opener repetition, dialogue share.
 - Starting a batch when HOLD is on, or running more than one writer at a time (one lock for all).
 
 ## Small-model tip
-Write the chapter in 6-10 short scenes of 200-300 words. For each scene: one place, one goal, one change. Re-read each scene before the next. If unsure about canon, ask the advisor or leave a note in `ops/blocked.md`; never guess.
+Write the chapter in 6-10 short scenes of 200-300 words. For each scene: one place, one goal, one change. Re-read each scene before the next. If unsure about canon, ask the advisor or leave a note in `process/blocked.md`; never guess.

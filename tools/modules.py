@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Optional tools a novel can order from the factory (story/modules.json). Nothing optional runs unless the novel lists it.
-Available: genres  (genre_advisor.py story/arc genre check; genre_check.py chapter-window guard; genre section in the context pack)
+"""Optional tools a novel can order from the factory (input/modules.json). Nothing optional runs unless the novel lists it.
+Available: genres  (genre_advisor.py input/arc genre check; genre_check.py chapter-window guard; genre section in the context pack)
            romance (romance_check.py pairs/stages guard; romance plan in the context pack)
 Usage: modules.py list | on NAME | off NAME      (add --novel SLUG for another novel)"""
 import json
@@ -30,6 +30,9 @@ def main():
         cur = cur | {name} if cmd == "on" else cur - {name}
         d["modules"] = sorted(cur)
         (STORY / "modules.json").write_text(json.dumps(d, indent=1) + "\n", encoding="utf-8")
+        if cmd == "on":  # create the ordered slot's files (headers only) so the layout check passes
+            import layout_check
+            layout_check.init(STORY.parent, layout_check.ordered_slots(STORY.parent))
         print(f"{name}: {cmd}")
         return
     sys.exit(__doc__)

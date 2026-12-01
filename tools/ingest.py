@@ -2,7 +2,7 @@
 """Reference-novel intake (owner order 2026-12-01): up to 3 novels per request (epub, txt, docx, doc, or a link) are extracted,
 split into chunks, measured, and then READ chunk by chunk by the AI session. A coverage ledger proves that every chunk has a
 validated note; synthesis is refused until coverage is 100%. Nothing is written into canon: the result is a set of reports and
-PROPOSALS (story/proposals-audit.md) that the owner approves.
+PROPOSALS (input/proposals.md) that the owner approves.
 
 Usage (all per novel; add --novel SLUG):
   ingest.py add SRC [SRC SRC]      extract, chunk, measure. SRC = file path or http(s) link. More than 3 per call is refused.
@@ -12,8 +12,8 @@ Usage (all per novel; add --novel SLUG):
   ingest.py done SRC N             validate and stamp the note of chunk N (headings, enough words, no copied passage)
   ingest.py coverage [SRC]         x/y chunks with a valid note; exit 1 below 100%
   ingest.py synthesize SRC         refused below 100%; writes report/*.md (all notes of one topic in one file)
-  ingest.py propose SRC            appends one proposal per input target to story/proposals-audit.md
-Files (inside the novel): story/sources/src-N/{meta.json, manifest.json, text/chunk-NNN.txt, notes/chunk-NNN.md, report/*.md}.
+  ingest.py propose SRC            appends one proposal per input target to input/proposals.md
+Files (inside the novel): input/research/sources/src-N/{meta.json, manifest.json, text/chunk-NNN.txt, notes/chunk-NNN.md, report/*.md}.
 HONEST LIMITS: a script cannot understand a novel. It extracts, splits, measures and CHECKS COVERAGE; the AI session reads and
 writes the notes, one chunk at a time, over as many sessions as it takes (about 60 chunks for a 300k-word novel). Link intake
 works only for hosts the network allows and plain HTML pages; a table of contents is followed in page order, failed pages are
@@ -38,7 +38,7 @@ from pathlib import Path
 
 from common import ROOT, STORY, decode_mixed, read, write
 
-SRC_DIR = STORY / "sources"
+SRC_DIR = STORY / "research" / "sources"
 CHUNK_WORDS = 5000
 MIN_CHUNK = 2000
 MAX_PER_CALL = 3
@@ -508,13 +508,13 @@ def cmd_coverage(arg):
 REPORT_FILES = {"style": "Style", "characters": "Characters", "world": "World", "plot": "Plot and structure", "pacing": "Pacing and hooks",
                 "dialogue": "Dialogue", "themes": "Themes and genre"}
 TARGETS = {
-    "style": ("story/style/style-pack.md (HASH-LOCKED: only on the owner's plain-words order, then rehash_lock.py)", "writing style"),
-    "dialogue": ("story/style/style-pack.md (locked, same rule) or story/style/profile.md", "dialogue style"),
-    "characters": ("story/bible/ (character files) and story/brief.md", "character types and development patterns"),
-    "world": ("story/world-lock.md + world-lock.json and story/bible/", "world-building structure"),
-    "plot": ("story/outline/ (series.md, arc files)", "plot and arc structure"),
-    "pacing": ("story/outline/ and engine/craft-skills.md (locked: owner order only)", "pacing and hooks"),
-    "themes": ("story/brief.md (genre and tone) and story/genres.json", "themes and genre signals"),
+    "style": ("input/style/style-pack.md (HASH-LOCKED: only on the owner's plain-words order, then rehash_lock.py)", "writing style"),
+    "dialogue": ("input/style/style-pack.md (locked, same rule) or input/style/profile.md", "dialogue style"),
+    "characters": ("input/bible/ (character files) and input/brief.md", "character types and development patterns"),
+    "world": ("input/rules/world-lock.md + world-lock.json and input/bible/", "world-building structure"),
+    "plot": ("input/outline/ (series.md, arc files)", "plot and arc structure"),
+    "pacing": ("input/outline/ and engine/craft-skills.md (locked: owner order only)", "pacing and hooks"),
+    "themes": ("input/brief.md (genre and tone) and input/modules/genres/genres.json", "themes and genre signals"),
 }
 
 
@@ -535,7 +535,7 @@ def cmd_synthesize(sid):
             m = re.search(rf"(?ms)^##\s+{re.escape(head)}\s*$(.*?)(?=^##\s|\Z)", t)
             parts.append(f"\n### chunk {n}\n{(m.group(1).strip() if m else '')}\n")
         write(SRC_DIR / sid / "report" / f"{key}.md", "\n".join(parts))
-    print(f"Wrote {len(REPORT_FILES)} reports in story/sources/{sid}/report/ (each holds all {tot} chunk notes of one topic). Now merge each into patterns and delete its TODO-SYNTH line; then `ingest.py propose {sid}`.")
+    print(f"Wrote {len(REPORT_FILES)} reports in input/research/sources/{sid}/report/ (each holds all {tot} chunk notes of one topic). Now merge each into patterns and delete its TODO-SYNTH line; then `ingest.py propose {sid}`.")
 
 
 def cmd_propose(sid):
@@ -545,17 +545,17 @@ def cmd_propose(sid):
         p = SRC_DIR / sid / "report" / f"{key}.md"
         if not p.exists() or "TODO-SYNTH" in read(p):
             sys.exit(f"REFUSED: report/{key}.md is missing or still has TODO-SYNTH (run synthesize, then merge the notes into patterns).")
-    prop = STORY / "proposals-audit.md"
+    prop = STORY / "proposals.md"
     m = meta_of(sid)
     block = [f"\n## Proposals from reference novel {sid} '{m['title']}' ({time.strftime('%Y-%m-%d')})",
              "Status: WAITING FOR THE OWNER. Nothing below is canon. Patterns only; no names, scenes or sentences of the source may enter this novel.\n"]
     for key, (target, what) in TARGETS.items():
-        block.append(f"- {what}: see story/sources/{sid}/report/{key}.md -> proposed target: {target}")
+        block.append(f"- {what}: see input/research/sources/{sid}/report/{key}.md -> proposed target: {target}")
     prev = read(prop)
     if f"reference novel {sid} " in prev:
         sys.exit("already proposed for this source")
     write(prop, prev.rstrip() + "\n" + "\n".join(block) + "\n")
-    print(f"Appended {len(TARGETS)} proposals to story/proposals-audit.md. The owner decides what is applied.")
+    print(f"Appended {len(TARGETS)} proposals to input/proposals.md. The owner decides what is applied.")
 
 
 def main():

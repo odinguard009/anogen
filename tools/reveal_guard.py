@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Reveal guard (owner order 2026-11-30): stops explicit reveals from appearing before the planned chapter.
 
-Source: story/bible/reveal-guard.json (per secret: first_allowed chapter, explicit regex patterns, grandfathered chapters).
+Source: input/rules/reveal-guard.json (per secret: first_allowed chapter, explicit regex patterns, grandfathered chapters).
 Each chapter is scanned paragraph by paragraph. A match before first_allowed is:
 - ERROR when the chapter is not grandfathered (a new break of the ladder: fix the chapter or the owner orders the change);
 - WARNING when it is grandfathered (already broken before this guard existed; the owner decides).
@@ -13,9 +13,9 @@ import json
 import re
 import sys
 
-from common import STORY, chapter_files, read
+from common import STORY, chapter_files, read, RULES
 
-GUARD = STORY / "bible" / "reveal-guard.json"
+GUARD = RULES / "reveal-guard.json"
 
 
 def load_entries():

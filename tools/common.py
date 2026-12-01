@@ -29,19 +29,19 @@ def _resolve():
     env = os.environ.get("ANOGEN_ROOT")
     if env:
         r = Path(env)
-        return r, r, r / "ops", r / "ops", ""
+        return r, r, r / "process", r / "process" / "cache", ""
     repo = TOOLS.parent
     novels = repo / "novels"
     engine = repo / "engine"
     if not novels.is_dir():
-        return repo, repo, repo / "ops", repo / "ops", ""
+        return repo, repo, repo / "process", repo / "process" / "cache", ""
     slug = (os.environ.get("ANOGEN_NOVEL") or read(novels / "active")).strip()
     if not slug:
         return repo, novels / "_none", engine, novels, "no active novel: run `python3 tools/novel.py use <slug>` (see `novel.py list`)"
     if not SLUG_RE.match(slug) or not (novels / slug).is_dir():
         return repo, novels / "_none", engine, novels, f"novel '{slug}' not found in novels/ (see `novel.py list`)"
     # lock scope: "novel" (default: one lock per novel, so two sessions may write two different novels at once) or "global" (ANOGEN_LOCK_SCOPE=global: one lock for all novels)
-    lock_dir = novels / slug / "ops" if os.environ.get("ANOGEN_LOCK_SCOPE", "novel") != "global" else novels
+    lock_dir = novels / slug / "process" / "cache" if os.environ.get("ANOGEN_LOCK_SCOPE", "novel") != "global" else novels
     return repo, novels / slug, engine, lock_dir, ""
 
 
@@ -113,10 +113,21 @@ def read(path, default=""):
 REPO, ROOT, ENGINE, LOCK_DIR, NOVEL_ERROR = _resolve()
 if NOVEL_ERROR and not os.environ.get("ANOGEN_NO_NOVEL_OK"):
     raise SystemExit("ERROR: " + NOVEL_ERROR)
-STORY = ROOT / "story"
-CHAPTERS = ROOT / "chapters"
-OPS = ROOT / "ops"
-OUT = ROOT / "out"
+# The three groups of a novel (docs/standard.md): INPUT (what the owner decides), PROCESS (what changes per chapter), OUTPUT (the product).
+STORY = ROOT / "input"
+RULES = STORY / "rules"
+BIBLE = STORY / "bible"
+STYLE = STORY / "style"
+OUTLINE = STORY / "outline"
+MODDIR = STORY / "modules"
+OPS = ROOT / "process"
+RECORDS = OPS / "records"
+DRAFTS = OPS / "drafts"
+CACHE = OPS / "cache"
+OUTPUT = ROOT / "output"
+CHAPTERS = OUTPUT / "chapters"
+OUT = OUTPUT / "books"
+PAGE = OUTPUT / "reading-page"
 
 
 def write(path, text, backup=False):
@@ -241,15 +252,15 @@ def sentences(text):
     return [p.strip() for p in parts if p.strip()]
 
 
+def _modules_file():
+    return load_json(STORY / "modules.json", {}) or {}
+
+
 def settings():
+    """Production settings of the chosen novel: factory DEFAULTS overridden by input/modules.json "settings"."""
     d = dict(DEFAULTS)
-    txt = read(STORY / "brief.md")
-    m = re.search(r"^##\s+Machine settings\s*$(.*?)(?=^##\s|\Z)", txt, re.S | re.M)
-    if m:
-        for line in m.group(1).splitlines():
-            mm = re.match(r"^\s*([a-z_]+)\s*[:=]\s*(.+?)\s*$", line)
-            if mm:
-                d[mm.group(1)] = mm.group(2)
+    for k, v in (_modules_file().get("settings") or {}).items():
+        d[k] = str(v)
     return d
 
 
@@ -268,11 +279,16 @@ def setting_int(key):
 
 
 def canon_names():
+    """Registered names: the lines '- Name | home file | meaning' under '## Names' in input/bible/glossary.md."""
     names = set()
-    for line in read(STORY / "bible" / "canon_names.txt").splitlines():
+    txt = read(BIBLE / "glossary.md")
+    m = re.search(r"(?ms)^##\s+Names\s*$(.*?)(?=^##\s|\Z)", txt)
+    for line in (m.group(1).splitlines() if m else []):
         s = line.strip()
-        if s and not s.startswith("#"):
-            names.add(s)
+        if s.startswith("- "):
+            name = s[2:].split("|")[0].strip()
+            if name:
+                names.add(name)
     return names
 
 
@@ -292,13 +308,18 @@ def canon_tokens():
 def novel_cfg():
     """The active novel's machine rules (story/world-lock.json). Keys used by engine tools: cast (main character names),
     surname_exempt, monster_main_name. Missing file or key = empty, so a new novel needs no engine edit."""
-    return load_json(STORY / "world-lock.json", {}) or {}
+    return load_json(RULES / "world-lock.json", {}) or {}
 
 
 def modules():
-    """Optional tools the active novel has ordered (story/modules.json: {"modules": ["genres", "romance"]}).
+    """Optional tools the active novel has ordered (input/modules.json: {"modules": ["genres", "romance"]}).
     The factory runs an optional tool only for a novel that lists it; a novel that orders nothing gets none."""
-    return set((load_json(STORY / "modules.json", {}) or {}).get("modules", []))
+    return set(_modules_file().get("modules", []))
+
+
+def context_cfg():
+    """The novel's own context settings (input/modules.json "context": situational_re, style_cuts)."""
+    return _modules_file().get("context") or {}
 
 
 def module_on(name):

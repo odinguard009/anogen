@@ -1,19 +1,19 @@
 #!/usr/bin/env python3
-"""World lock guard (owner order 2026-12-01). Reads story/world-lock.json of the active novel.
+"""World lock guard (owner order 2026-12-01). Reads input/rules/world-lock.json of the active novel.
 
 Checks every chapter for: era words that the world forbids (1980s level plus mana engineering, horse-drawn
 transport, bandits, muskets...), retired institution names, banned monster names, chapter title rules
 (1-3 words, no leading The/A/An, no repeats) and the figurative-language rate.
 Chapters from `enforce_from` on get ERRORs; earlier chapters get ONE aggregated WARNING per chapter
-(they are fixed in the rename pass, see story/world-lock.md section 8).
+(they are fixed in the rename pass, see input/rules/world-lock.md section 8).
 Usage: world_check.py [A-B]   Exit 1 when there is an ERROR. Standard library only."""
 import json
 import re
 import sys
 
-from common import STORY, chapter_files, chapter_word, read
+from common import STORY, chapter_files, chapter_word, read, RULES
 
-LOCK = STORY / "world-lock.json"
+LOCK = RULES / "world-lock.json"
 
 
 def load():

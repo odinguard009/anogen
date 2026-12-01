@@ -6,7 +6,7 @@ Usage:
   lock.py release JOB
   lock.py status
 A lock older than its TTL (default 120 min) is treated as stale (crashed run) and may be taken over.
-The lock file is novels/<slug>/ops/lock.json (not committed): one lock per novel, so two sessions may write two different novels at once, never the same one.
+The lock file is novels/<slug>/process/cache/lock.json (not committed): one lock per novel, so two sessions may write two different novels at once, never the same one.
 ANOGEN_LOCK_SCOPE=global: one lock for all novels (novels/lock.json).
 """
 import argparse

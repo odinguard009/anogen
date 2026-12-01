@@ -89,18 +89,20 @@ def git(root, *args):
 
 def mkroot(chapters=(), engine=None):
     root = Path(tempfile.mkdtemp(prefix="anogen-test2-"))
-    for d in ("story/bible", "story/outline", "story/style", "chapters", "ops", "out"):
+    for d in ("input/bible", "input/outline", "input/style", "input/rules", "output/chapters", "output/books", "process/records", "process/drafts", "process/cache"):
         (root / d).mkdir(parents=True)
-    shutil.copy(SRC / "story/brief.md", root / "story/brief.md")
-    shutil.copy(SRC / "story/style/banned.md", root / "story/style/banned.md")
-    shutil.copy(SRC / "story/style/profile.md", root / "story/style/profile.md")
-    write(root / "story/inbox.md", "# Idea inbox\n\n## Unprocessed\n\n## Processed\n")
-    write(root / "story/bible/canon_names.txt", "Alvar\nBrenna\n")
-    write(root / "story/bible/summaries.md", "# S\n")
-    write(root / "ops/engine.json", json.dumps(engine or {"arcs": {}}))
+    shutil.copy(SRC / "input/brief.md", root / "input/brief.md")
+    shutil.copy(SRC / "input/style/banned.md", root / "input/style/banned.md")
+    shutil.copy(SRC / "input/style/profile.md", root / "input/style/profile.md")
+    write(root / "input/inbox.md", "# Idea inbox\n\n## Unprocessed\n\n## Processed\n")
+    write(root / "input/bible/glossary.md", "# Glossary\n\n## Names\n- Alvar\n- Brenna\n")
+    write(root / "process/records/summaries.md", "# S\n")
+    _st = json.loads((SRC / "input/modules.json").read_text(encoding="utf-8")).get("settings", {})
+    write(root / "input/modules.json", json.dumps({"settings": _st, "modules": []}))
+    write(root / "process/engine.json", json.dumps(engine or {"arcs": {}}))
     rng = random.Random(3)
     for n in chapters:
-        write(root / f"chapters/chapter-{n:03d}.md", f"# Chapter {n}: Test Title\n\n" + filler(rng, 2000, ["Alvar", "Brenna"]) + "\n")
+        write(root / f"output/chapters/chapter-{n:03d}.md", f"# Chapter {n}: Test Title\n\n" + filler(rng, 2000, ["Alvar", "Brenna"]) + "\n")
     return root
 
 
@@ -115,7 +117,7 @@ def phase_two_tests():
     try:
         c, o = run(root, "context_pack.py", "--part", "static", "--peek")
         check("pack keeps Human feel, Eden flat and the dialogue model", c == 0 and "HUMAN FEEL" in o and "EDEN IS FLAT" in o and "DIALOGUE MODEL" in o and "TRUNCATED" not in o, o[-300:])
-        write(root / "story/style/profile.md", "# P\n\n## A\n" + "word " * 5000)
+        write(root / "input/style/profile.md", "# P\n\n## A\n" + "word " * 5000)
         c, o = run(root, "context_pack.py", "--part", "static", "--peek")
         check("pack truncation exits 4 and names the section", c == 4 and "PACK WARNING" in o and "Style profile" in o, o[-300:])
     finally:
@@ -133,9 +135,9 @@ def phase_two_tests():
     # A3: verify_batch never passes on subprocess or git failures
     root = mkroot([1])
     try:
-        write(root / "story/outline/arc-1.md", "Ch 1 | goal: a | conflict: b | payoff: c | hook: d | pov: first | type: quiet\n")
-        write(root / "story/bible/summaries.md", "# S\n\n## Ch 1 - One\nx\n")
-        write(root / "ops/scores.csv", "chapter,t,s,e,b,v,f\n1,3,3,3,-,3,3\n")
+        write(root / "input/outline/arc-1.md", "Ch 1 | goal: a | conflict: b | payoff: c | hook: d | pov: first | type: quiet\n")
+        write(root / "process/records/summaries.md", "# S\n\n## Ch 1 - One\nx\n")
+        write(root / "process/scores.csv", "chapter,t,s,e,b,v,f\n1,3,3,3,-,3,3\n")
         c, o = run(root, "verify_batch.py", "1")
         check("verify_batch without a git repo fails and names the cause", c == 1 and "not a git work tree" in o, o)
         subprocess.run(["git", "init", "-q"], cwd=root)
@@ -161,7 +163,7 @@ def phase_two_tests():
         finally:
             shutil.rmtree(stub, ignore_errors=True)
         # undecodable chapter file: verification fails with a cause instead of a traceback
-        (root / "chapters/chapter-001.md").write_bytes(b"# T\n\xff\xfe bad bytes\n")
+        (root / "output/chapters/chapter-001.md").write_bytes(b"# T\n\xff\xfe bad bytes\n")
         c, o = run(root, "verify_batch.py", "1")
         check("verify_batch reports a crash as a problem", c == 1 and "PROBLEM" in o and "Traceback" not in o, o)
     finally:
@@ -173,7 +175,7 @@ def phase_two_tests():
         code = ("import common; common.write(common.OPS/'x.txt','one'); common.write(common.OPS/'x.txt','two',backup=True);"
                 "import os; print(sorted(os.listdir(common.OPS)))")
         r = subprocess.run([PY, "-c", code], capture_output=True, text=True, cwd=TOOLS, env=dict(os.environ, ANOGEN_ROOT=str(root)))
-        check("atomic write leaves no temp file and keeps .bak", "x.txt.bak" in r.stdout and ".tmp" not in r.stdout and (root / "ops/x.txt").read_text() == "two", r.stdout + r.stderr)
+        check("atomic write leaves no temp file and keeps .bak", "x.txt.bak" in r.stdout and ".tmp" not in r.stdout and (root / "process/x.txt").read_text() == "two", r.stdout + r.stderr)
         run(root, "lock.py", "acquire", "w", "--owner", "a")
         c, o = run(root, "lock.py", "release", "w", "--owner", "b")
         check("lock release by non-owner refused", c == 3 and "REFUSED" in o, o)
@@ -193,39 +195,39 @@ def phase_two_tests():
             git(d, "config", "user.email", "t@t")
             git(d, "config", "user.name", "t")
             git(d, "remote", "add", "origin", str(base / "remote.git"))
-            (d / "story").mkdir()
-        (a / "story/a.md").write_text("a")
+            (d / "input").mkdir()
+        (a / "input/a.md").write_text("a")
         c, o = run(a, "save.py", "first")
         check("save pushes to remote", c == 0 and "Pushed" in o, o)
         git(b, "pull", "-q", "origin", "main")
-        (b / "story/b.md").write_text("b")
+        (b / "input/b.md").write_text("b")
         c, o = run(b, "save.py", "from b")
-        (a / "story/a2.md").write_text("a2")
+        (a / "input/a2.md").write_text("a2")
         (a / "stray.txt").write_text("must not be committed")
         c, o = run(a, "save.py", "second from a (remote is ahead)")
         check("save merges a rejected push", c == 0 and "Pushed" in o, o)
         git(a, "remote", "set-url", "origin", str(base / "missing.git"))
-        (a / "story/a3.md").write_text("a3")
+        (a / "input/a3.md").write_text("a3")
         c, o = run(a, "save.py", "push will fail")
         check("failed push reported, work committed locally", c == 3 and "PUSH FAILED" in o, o)
         git(a, "remote", "set-url", "origin", str(base / "remote.git"))
         c, o = run(a, "save.py", "no new changes")
         check("save retries an earlier failed push", c == 0 and "Pushed" in o and "not pushed yet" in o, o)
         tracked = git(a, "ls-files").stdout
-        check("save does not stage stray files", "stray.txt" not in tracked and "story/b.md" in tracked, tracked + o)
+        check("save does not stage stray files", "stray.txt" not in tracked and "input/b.md" in tracked, tracked + o)
     finally:
         shutil.rmtree(base, ignore_errors=True)
 
     # P0-6: verify_batch go/no-go, check_chapter --strict
     root = mkroot([1])
     try:
-        write(root / "story/outline/arc-1.md", "Ch 1 | goal: a | conflict: b | payoff: c | hook: d | pov: first | type: quiet\n")
+        write(root / "input/outline/arc-1.md", "Ch 1 | goal: a | conflict: b | payoff: c | hook: d | pov: first | type: quiet\n")
         c, o = run(root, "verify_batch.py", "1-2")
         check("verify_batch flags missing chapter, summary", c == 1 and "ch 2: file missing" in o and "no summary" in o, o)
-        c, o = run(root, "check_chapter.py", "chapters/chapter-001.md", "--strict")
+        c, o = run(root, "check_chapter.py", "output/chapters/chapter-001.md", "--strict")
         check("dialogue below 25% is a warning only, not an issue", "WARNING dialogue share" in o and "below 25%" not in o.split("ISSUE")[-1] if "ISSUE" in o else "WARNING dialogue share" in o, o)
-        (root / "chapters/chapter-001.md").write_text("# Chapter 1: T\n\nShort.\n", encoding="utf-8")
-        c, o = run(root, "check_chapter.py", "chapters/chapter-001.md", "--strict")
+        (root / "output/chapters/chapter-001.md").write_text("# Chapter 1: T\n\nShort.\n", encoding="utf-8")
+        c, o = run(root, "check_chapter.py", "output/chapters/chapter-001.md", "--strict")
         check("check_chapter --strict exits 1 on issues", c == 1 and "ISSUE" in o, o)
     finally:
         shutil.rmtree(root, ignore_errors=True)
@@ -241,13 +243,14 @@ def phase_b_tests():
         root = Path(tempfile.mkdtemp(prefix="anogen-fx-"))
         shutil.rmtree(root)
         shutil.copytree(fx / "root", root)
-        for name in ("state", "debts", "secrets"):
-            shutil.copy(fx / "memory/pack23" / f"{name}.md", root / "story/bible" / f"{name}.md")
+        install(root, 23)
         return root
 
     def install(root, k):
+        (root / "process/records").mkdir(parents=True, exist_ok=True)
         for name in ("state", "debts", "secrets"):
-            shutil.copy(fx / "memory" / f"pack{k}" / f"{name}.md", root / "story/bible" / f"{name}.md")
+            dest = root / ("input/bible" if name == "secrets" else "process/records") / f"{name}.md"
+            shutil.copy(fx / "memory" / f"pack{k}" / f"{name}.md", dest)
 
     # diff round trip (property test over random edits)
     code = ("import random, context_pack as c\nrng = random.Random(5); ok = True\n"
@@ -271,7 +274,7 @@ def phase_b_tests():
         c, o = pack(root, "--chapter", "24", "--no-tail", "--incremental")
         check("incremental without a cache falls back to FULL and says why", c == 0 and "context mode: FULL: no cache" in o and "[CHANGED" not in o and "## State\n#" in o, o[:300])
         c, o = pack(root, "--chapter", "23", "--incremental", "--batch-start")
-        check("batch start gives full text and writes the cache", c == 0 and "FULL: batch start" in o and (root / "ops/ctx-cache.json").exists(), o[:200])
+        check("batch start gives full text and writes the cache", c == 0 and "FULL: batch start" in o and (root / "process/cache/ctx-cache.json").exists(), o[:200])
         full23 = o
         c, o = pack(root, "--chapter", "23", "--no-tail")
         check("default pack is unchanged (no mode line, full State)", c == 0 and "context mode" not in o and "## State\n#" in o)
@@ -279,26 +282,26 @@ def phase_b_tests():
         c, o = pack(root, "--chapter", "24", "--no-tail", "--incremental", "--peek")
         check("next chapter sends a diff for State and stubs for Debts/Secrets",
               c == 0 and "DIFF vs the chapter 23 pack" in o and "## State [CHANGED since the chapter 23 pack" in o and "[unchanged since the chapter 23 pack" in o, o[:400])
-        cache_before = (root / "ops/ctx-cache.json").read_text()
+        cache_before = (root / "process/cache/ctx-cache.json").read_text()
         check("--peek never writes the cache", '"base_chapter": 23' in cache_before)
         c, o = pack(root, "--chapter", "25", "--no-tail", "--incremental", "--peek")
         check("a skipped chapter (cache is for 23, asking for 25) falls back to FULL", "FULL: cache is for chapter 23" in o and "## State\n#" in o, o[:300])
         c, o = pack(root, "--chapter", "24", "--no-tail", "--incremental")
-        check("chapter 24 incremental ok and cache moves to 24", c == 0 and '"base_chapter": 24' in (root / "ops/ctx-cache.json").read_text())
+        check("chapter 24 incremental ok and cache moves to 24", c == 0 and '"base_chapter": 24' in (root / "process/cache/ctx-cache.json").read_text())
         # invalidation: static source change
-        (root / "story/style/banned.md").write_text((root / "story/style/banned.md").read_text() + "\n- extra\n")
+        (root / "input/style/banned.md").write_text((root / "input/style/banned.md").read_text() + "\n- extra\n")
         c, o = pack(root, "--chapter", "25", "--no-tail", "--incremental", "--peek")
         check("changed static source invalidates the cache", "FULL: static sources" in o, o[:300])
-        (root / "story/style/banned.md").write_text((root / "story/style/banned.md").read_text().replace("\n- extra\n", ""))
+        (root / "input/style/banned.md").write_text((root / "input/style/banned.md").read_text().replace("\n- extra\n", ""))
         # invalidation: old cache
-        d = json.loads((root / "ops/ctx-cache.json").read_text()); d["ts"] -= 4 * 3600
-        (root / "ops/ctx-cache.json").write_text(json.dumps(d))
+        d = json.loads((root / "process/cache/ctx-cache.json").read_text()); d["ts"] -= 4 * 3600
+        (root / "process/cache/ctx-cache.json").write_text(json.dumps(d))
         c, o = pack(root, "--chapter", "25", "--no-tail", "--incremental", "--peek")
         check("cache older than 3 hours is ignored", "FULL: cache older than 3 hours" in o, o[:300])
         # large change: diff bigger than 60% falls back to full text
         d["ts"] += 4 * 3600
-        (root / "ops/ctx-cache.json").write_text(json.dumps(d))
-        (root / "story/bible/state.md").write_text("# Totally new state\n" + "\n".join(f"- brand new line {i} about something else entirely" for i in range(40)))
+        (root / "process/cache/ctx-cache.json").write_text(json.dumps(d))
+        (root / "process/records/state.md").write_text("# Totally new state\n" + "\n".join(f"- brand new line {i} about something else entirely" for i in range(40)))
         c, o = pack(root, "--chapter", "25", "--no-tail", "--incremental", "--peek")
         check("a change larger than 60% sends the full text, not a diff", "## State\n# Totally new state" in o and "[CHANGED" not in o.split("## Debts")[0], o[:300])
     finally:
@@ -308,7 +311,7 @@ def phase_b_tests():
     root = fresh()
     try:
         c, o = run(root, "memory_retrieve.py", "--chapter", "26")
-        check("retrieval shows provenance for every item", c == 0 and "story/bible/twists-1.md:16" in o and "ignored as too common" in o, o[:400])
+        check("retrieval shows provenance for every item", c == 0 and "input/outline/reveals.md:16" in o and "ignored as too common" in o, o[:400])
         c, o = run(root, "memory_retrieve.py", "--chapter", "26", "--budget", "500")
         check("retrieval over budget names what it left out", "not shown, over the 500-char budget" in o, o[-300:])
         c, o = run(root, "context_pack.py", "--part", "delta", "--chapter", "26", "--no-tail", "--retrieve", "--peek")
@@ -331,7 +334,7 @@ def canon_tests():
                 break
     check("no control characters in tools/*.py", not bad, ", ".join(bad))
     sys.path.insert(0, str(TOOLS))
-    sys.path.insert(0, str(TOOLS.parent / "novels" / "the-thirteenth-knight-holds-every-sword" / "checks"))
+    sys.path.insert(0, str(TOOLS.parent / "novels" / "the-thirteenth-knight-holds-every-sword" / "process" / "checks"))
     import canon_dates as cd
     import canon_check as cc
     check("winter rotation is a posting (exempt)", cd.weekend_exempt(31, "Sun 24 Jan PR 114"))
@@ -348,7 +351,7 @@ def canon_tests():
     for jf in sorted((STORY_DIR_FOR_TESTS).glob("*.json")) if False else []:
         pass
     import json as _json
-    for jf in sorted((SRC / "story" / "bible").glob("*.json")):
+    for jf in sorted((SRC / "input" / "rules").glob("*.json")):
         def _walk(x):
             if isinstance(x, str):
                 return any(ord(c) < 32 and c not in (chr(9), chr(10), chr(13)) for c in x)
@@ -359,7 +362,7 @@ def canon_tests():
             return False
         if _walk(_json.loads(jf.read_text(encoding="utf-8"))):
             bad_json.append(jf.name)
-    check("no control characters in story/bible/*.json values", not bad_json, ", ".join(bad_json))
+    check("no control characters in input/bible/*.json values", not bad_json, ", ".join(bad_json))
 
 def novel_tests():
     """novels/<slug>/ layout: creation, selection, isolation, one global lock."""
@@ -367,6 +370,7 @@ def novel_tests():
     repo = Path(tempfile.mkdtemp(prefix="anogen-novels-"))
     shutil.copytree(TOOLS, repo / "tools", ignore=shutil.ignore_patterns("__pycache__"))
     shutil.copytree(TOOLS.parent / "templates", repo / "templates")
+    shutil.copytree(TOOLS.parent / "engine", repo / "engine", ignore=shutil.ignore_patterns("__pycache__"))
 
     def nrun(script, *args, novel=None, extra_env=None):
         env = {k: v for k, v in os.environ.items() if k not in ("ANOGEN_ROOT", "ANOGEN_NOVEL", "ANOGEN_LOCK_SCOPE")}
@@ -389,31 +393,31 @@ def novel_tests():
     rc, o = nrun("status.py")
     check("novel: tools refuse to run with no active novel (clear message)", rc != 0 and "no active novel" in o, o)
     rc, o = nrun("novel.py", "new", "alpha-saga", "--title", "Alpha Saga", "--language", "en")
-    check("novel: new creates folder from template and activates it", rc == 0 and (repo / "novels/alpha-saga/story/brief.md").exists()
+    check("novel: new creates folder from template and activates it", rc == 0 and (repo / "novels/alpha-saga/input/brief.md").exists()
           and (repo / "novels/active").read_text().strip() == "alpha-saga", o)
-    check("novel: title written into brief", "title: Alpha Saga" in (repo / "novels/alpha-saga/story/brief.md").read_text())
+    check("novel: title written into brief", "Alpha Saga" in (repo / "novels/alpha-saga/input/modules.json").read_text())
     rc, o = nrun("novel.py", "new", "alpha-saga", "--title", "again", "--language", "en")
     check("novel: new refuses an existing slug", rc != 0, o)
     rc, o = nrun("novel.py", "new", "Bad Slug", "--title", "x", "--language", "en")
     check("novel: new refuses an invalid slug", rc != 0, o)
     rc, o = nrun("novel.py", "new", "beta-tale", "--title", "Beta Tale", "--language", "en")
-    check("novel: second novel created", rc == 0 and (repo / "novels/beta-tale/ops/scores.csv").exists(), o)
+    check("novel: second novel created", rc == 0 and (repo / "novels/beta-tale/input/modules.json").exists(), o)
     a_before = snap("alpha-saga")
     rc, o = nrun("inbox.py", "add", "idea for beta")
-    check("novel: commands act on the active novel only", rc == 0 and "idea for beta" in (repo / "novels/beta-tale/story/inbox.md").read_text(), o)
+    check("novel: commands act on the active novel only", rc == 0 and "idea for beta" in (repo / "novels/beta-tale/input/inbox.md").read_text(), o)
     check("novel: other novel is byte-identical after the command", snap("alpha-saga") == a_before)
     rc, o = nrun("inbox.py", "add", "idea for alpha", novel="alpha-saga")
-    check("novel: ANOGEN_NOVEL overrides ACTIVE", rc == 0 and "idea for alpha" in (repo / "novels/alpha-saga/story/inbox.md").read_text()
-          and "idea for alpha" not in (repo / "novels/beta-tale/story/inbox.md").read_text(), o)
+    check("novel: ANOGEN_NOVEL overrides ACTIVE", rc == 0 and "idea for alpha" in (repo / "novels/alpha-saga/input/inbox.md").read_text()
+          and "idea for alpha" not in (repo / "novels/beta-tale/input/inbox.md").read_text(), o)
     rc, o = nrun("novel.py", "use", "nope")
     check("novel: use refuses an unknown novel", rc != 0, o)
     rc, o = nrun("novel.py", "use", "alpha-saga")
     check("novel: use switches the active novel", rc == 0 and (repo / "novels/active").read_text().strip() == "alpha-saga", o)
     rc, o = nrun("novel.py", "new", "gamma", "--title", "Gamma", "--language", "en", "--style-from", "missing")
     check("novel: --style-from an unknown novel is refused and creates nothing", rc != 0 and not (repo / "novels/gamma").exists(), o)
-    (repo / "novels/alpha-saga/story/style/profile.md").write_text("# custom style\n")
+    (repo / "novels/alpha-saga/input/style/profile.md").write_text("# custom style\n")
     rc, o = nrun("novel.py", "new", "delta", "--title", "Delta", "--language", "en", "--style-from", "alpha-saga")
-    check("novel: --style-from copies the profile", rc == 0 and (repo / "novels/delta/story/style/profile.md").read_text() == "# custom style\n", o)
+    check("novel: --style-from copies the profile", rc == 0 and (repo / "novels/delta/input/style/profile.md").read_text() == "# custom style\n", o)
     G = {"ANOGEN_LOCK_SCOPE": "global"}
     rc, o = nrun("lock.py", "acquire", "write", "--owner", "w", novel="alpha-saga", extra_env=G)
     rc2, o2 = nrun("lock.py", "acquire", "write", "--owner", "w2", novel="beta-tale", extra_env=G)
@@ -435,18 +439,18 @@ def novel_tests():
     nrun("lock.py", "release", "write", "--owner", "w2", novel="beta-tale")
     import setting_audit as _sa
     check("naming: the repo has no file or folder name with capitals (except AGENTS.md, CLAUDE.md)", not _sa.name_case(), str(_sa.name_case()[:3]))
-    check("novel: new novel gets novel.md from the template", (repo / "novels/beta-tale/novel.md").exists())
+    check("novel: new novel gets novel.md from the template", (repo / "novels/beta-tale/input/novel.md").exists())
     (repo / "novels/active").write_text("ghost\n")
     rc, o = nrun("status.py")
     check("novel: ACTIVE pointing at a missing novel fails clearly", rc != 0 and "not found" in o, o)
     # chapter heading format (owner order 2026-11-25): "# Chapter N: Title"
     hroot = mkroot(chapters=(1, 2))
-    rc, o = run(hroot, "check_chapter.py", "chapters/chapter-001.md", "--strict")
+    rc, o = run(hroot, "check_chapter.py", "output/chapters/chapter-001.md", "--strict")
     check("heading: '# Chapter 1: Title' is accepted", "must be '# Chapter N: Title'" not in o and "heading says" not in o, o)
-    body = (hroot / "chapters/chapter-001.md").read_text().split("\n", 1)[1]
+    body = (hroot / "output/chapters/chapter-001.md").read_text().split("\n", 1)[1]
     for label, head in (("old '# Title'", "# Forty Minutes of Grass"), ("no colon", "# Chapter 1 Forty"), ("wrong number", "# Chapter 7: Forty")):
-        (hroot / "chapters/chapter-001.md").write_text(head + "\n" + body)
-        rc, o = run(hroot, "check_chapter.py", "chapters/chapter-001.md", "--strict")
+        (hroot / "output/chapters/chapter-001.md").write_text(head + "\n" + body)
+        rc, o = run(hroot, "check_chapter.py", "output/chapters/chapter-001.md", "--strict")
         check(f"heading: {label} is an ISSUE (strict exit 1)", rc == 1 and ("ISSUE" in o), o)
     rc, o = run(hroot, "verify_batch.py", "1-1")
     check("heading: verify_batch reports a bad heading", "ch 1:" in o and ("Chapter" in o), o)
@@ -472,22 +476,22 @@ def language_export_tests():
         c, o = go("tools/novel.py", "new", "nolang", "--title", "X")
         check("language: a new novel must state its story language (no silent default)", c != 0, o)
         c, o = go("tools/novel.py", "new", "idn", "--title", "Kisah Uji", "--language", "id", "--formats", "txt,md,html,rtf,docx,epub")
-        brief = (repo / "novels/idn/story/brief.md").read_text(encoding="utf-8")
-        check("language: new novel records language, heading word and formats", c == 0 and "story_language: id" in brief and "chapter_word: Bab" in brief and "output_formats: txt,md,html,rtf,docx,epub" in brief, o + brief[:300])
+        brief = (repo / "novels/idn/input/modules.json").read_text(encoding="utf-8")
+        check("language: new novel records language, heading word and formats", c == 0 and json.loads(brief)["settings"]["story_language"] == "id" and json.loads(brief)["settings"]["chapter_word"] == "Bab" and json.loads(brief)["settings"]["output_formats"] == "txt,md,html,rtf,docx,epub", o + brief[:300])
         c, o = go("tools/novel.py", "set", "output_formats", "pdf,xyz", "--novel", "idn")
         check("language: unknown output format is refused", c != 0 and "unknown output format" in o, o)
         c, o = go("tools/novel.py", "set", "output_formats", "docx,txt", "--novel", "idn")
-        check("language: set output_formats rewrites the setting in place", c == 0 and "output_formats: docx,txt" in (repo / "novels/idn/story/brief.md").read_text(encoding="utf-8"), o)
+        check("language: set output_formats rewrites the setting in place", c == 0 and json.loads((repo / "novels/idn/input/modules.json").read_text(encoding="utf-8"))["settings"]["output_formats"] == "docx,txt", o)
         # a non-English novel through the whole chapter line: gate -> bk -> commit
         go("tools/novel.py", "new", "idg", "--title", "Kisah Gerbang", "--language", "id")
         rng = random.Random(5)
         names = ["Mara", "Ben", "Anna"]
         talk = "\n\n".join('"' + filler(rng, 90, names, VOCAB_ID, VERBS_ID).replace("\n", " ") + '"' for _ in range(7))
-        (repo / "novels/idg/ops/rewrite-drafts").mkdir(parents=True, exist_ok=True)
-        (repo / "novels/idg/ops/rewrite-drafts/ch-001.md").write_text("# Bab 1: Pintu Besi\n\n" + filler(rng, 1600, names, VOCAB_ID, VERBS_ID) + "\n\n" + talk + "\n", encoding="utf-8")
-        write(repo / "novels/idg/story/outline/arc-1.md", "Ch 1 | goal: a | conflict: b | payoff: c | hook: d | htype: question | pov: mara | type: quiet\n")
+        (repo / "novels/idg/process/drafts").mkdir(parents=True, exist_ok=True)
+        (repo / "novels/idg/process/drafts/ch-001.md").write_text("# Bab 1: Pintu Besi\n\n" + filler(rng, 1600, names, VOCAB_ID, VERBS_ID) + "\n\n" + talk + "\n", encoding="utf-8")
+        write(repo / "novels/idg/input/outline/arc-1.md", "Ch 1 | goal: a | conflict: b | payoff: c | hook: d | htype: question | pov: mara | type: quiet\n")
         c, o = go("tools/gate.py", "1", "--novel", "idg")
-        check("language: gate passes an Indonesian first chapter end to end", c == 0 and "RESULT: PASS" in o and (repo / "novels/idg/chapters/chapter-001.md").exists(), o)
+        check("language: gate passes an Indonesian first chapter end to end", c == 0 and "RESULT: PASS" in o and (repo / "novels/idg/output/chapters/chapter-001.md").exists(), o)
         (repo / "sum.md").write_text("## Ch 1 - Pintu Besi\nMara tiba di gerbang.\nhook: question | open: siapa berbohong | debts: none | knows: nobody | first-use: none\n", encoding="utf-8")
         (repo / "st.md").write_text("# State\nMara di gerbang.\n", encoding="utf-8")
         c, o = go("tools/bk.py", "1", "sum.md", "st.md", "--trailer", "Co-Authored-By: T <t@t.t>", "--novel", "idg")
@@ -497,20 +501,20 @@ def language_export_tests():
         nov = repo / "novels/idn"
         ch1 = "# Bab 1: Pintu Besi\n\nMara tiba di gerbang. *Dingin* sekali, katanya. **[Mara]** menatap \u00c9mile \u2014 \u201cKau datang?\u201d\n\n* * *\n\nBen menjawab pelan: \u201cYa, na\u00efve sekali.\u201d\n"
         ch2 = "# Bab 2: Lorong\n\n> Epigraf satu\n\nCerita berlanjut di lorong.\n"
-        (nov / "chapters/chapter-001.md").write_text(ch1, encoding="utf-8")
-        (nov / "chapters/chapter-002.md").write_text(ch2, encoding="utf-8")
-        c, o = go("tools/check_chapter.py", "novels/idn/chapters/chapter-001.md", "--novel", "idn")
+        (nov / "output/chapters/chapter-001.md").write_text(ch1, encoding="utf-8")
+        (nov / "output/chapters/chapter-002.md").write_text(ch2, encoding="utf-8")
+        c, o = go("tools/check_chapter.py", "novels/idn/output/chapters/chapter-001.md", "--novel", "idn")
         check("language: heading with the novel's own chapter word passes; English-only checks are skipped", "first line must be" not in o and "English-only checks" in o, o)
-        (nov / "chapters/chapter-003.md").write_text("# Chapter 3: Wrong Word\n\nx\n", encoding="utf-8")
-        c, o = go("tools/check_chapter.py", "novels/idn/chapters/chapter-003.md", "--novel", "idn")
+        (nov / "output/chapters/chapter-003.md").write_text("# Chapter 3: Wrong Word\n\nx\n", encoding="utf-8")
+        c, o = go("tools/check_chapter.py", "novels/idn/output/chapters/chapter-003.md", "--novel", "idn")
         check("language: the English heading word is wrong for a novel that chose Bab", "first line must be '# Bab N: Title'" in o, o)
-        (nov / "chapters/chapter-003.md").unlink()
+        (nov / "output/chapters/chapter-003.md").unlink()
         go("tools/engine_state.py", "arc-plan", "1", "--start", "1", "--end", "2", "--name", "Awal", "--max", "50", "--novel", "idn")
         c, o = go("tools/export.py", "--arc", "1", "--novel", "idn")
         check("export: an arc that is not complete is not built (E9 gate)", c == 2 and "GATE" in o, o)
         c, o = go("tools/export.py", "--arc", "1", "--force", "--novel", "idn")
         check("export: every ordered format builds and re-opens", c == 0 and o.count("OK:") == 6, o)
-        out = nov / "out"
+        out = nov / "output" / "books"
         txt = (out / "arc-1.txt").read_text(encoding="utf-8")
         check("export: txt keeps accented text and scene break", "\u00c9mile" in txt and "* * *" in txt and "BAB 2: LORONG" in txt, txt)
         check("export: md keeps emphasis", "*Dingin*" in (out / "arc-1.md").read_text(encoding="utf-8"))
@@ -534,16 +538,16 @@ def language_export_tests():
         else:
             print("SKIP export: LibreOffice not installed; pdf, doc, odt not tested")
         # reference-novel intake (ingest.py): extract, chunk, coverage ledger
-        c, o = go("tools/ingest.py", "add", "novels/idn/out/arc-1.epub", "novels/idn/out/arc-1.docx", "--novel", "idn")
-        check("ingest: an EPUB and a docx built by the factory are read back (every word in a chunk)", c == 0 and o.count("every word is in a chunk") == 2 and "Cerita berlanjut di lorong" in (repo / "novels/idn/story/sources/src-2/text/chunk-001.txt").read_text(encoding="utf-8") and "Cerita berlanjut di lorong" in (repo / "novels/idn/story/sources/src-1/text/chunk-001.txt").read_text(encoding="utf-8"), o)
+        c, o = go("tools/ingest.py", "add", "novels/idn/output/books/arc-1.epub", "novels/idn/output/books/arc-1.docx", "--novel", "idn")
+        check("ingest: an EPUB and a docx built by the factory are read back (every word in a chunk)", c == 0 and o.count("every word is in a chunk") == 2 and "Cerita berlanjut di lorong" in (repo / "novels/idn/input/research/sources/src-2/text/chunk-001.txt").read_text(encoding="utf-8") and "Cerita berlanjut di lorong" in (repo / "novels/idn/input/research/sources/src-1/text/chunk-001.txt").read_text(encoding="utf-8"), o)
         c, o = go("tools/ingest.py", "next", "src-1", "--novel", "idn")
         check("ingest: the epub text comes back through `next`", "Mara tiba di gerbang" in o and "DATA" in o, o)
-        c, o = go("tools/ingest.py", "add", "novels/idn/out/arc-1.txt", "novels/idn/out/arc-1.md", "novels/idn/out/arc-1.html", "novels/idn/out/arc-1.rtf", "--novel", "idn")
-        check("ingest: more than 3 sources in one request are refused and nothing is added", c != 0 and "at most 3" in o and not (repo / "novels/idn/story/sources/src-3").exists(), o)
-        c, o = go("tools/ingest.py", "add", "novels/idn/out/arc-1.epub", "--novel", "idn")
+        c, o = go("tools/ingest.py", "add", "novels/idn/output/books/arc-1.txt", "novels/idn/output/books/arc-1.md", "novels/idn/output/books/arc-1.html", "novels/idn/output/books/arc-1.rtf", "--novel", "idn")
+        check("ingest: more than 3 sources in one request are refused and nothing is added", c != 0 and "at most 3" in o and not (repo / "novels/idn/input/research/sources/src-3").exists(), o)
+        c, o = go("tools/ingest.py", "add", "novels/idn/output/books/arc-1.epub", "--novel", "idn")
         check("ingest: the same file twice is skipped", "already added" in o, o)
         nov = repo / "novels/idn"
-        note = (nov / "story/sources/src-1/notes/chunk-001.md")
+        note = (nov / "input/research/sources/src-1/notes/chunk-001.md")
         c, o = go("tools/ingest.py", "coverage", "src-1", "--novel", "idn")
         check("ingest: coverage below 100% exits 1", c == 1 and "0/1" in o, o)
         c, o = go("tools/ingest.py", "done", "src-1", "1", "--novel", "idn")
@@ -554,42 +558,42 @@ def language_export_tests():
         note.write_text("<!-- t -->\n" + good + "\n", encoding="utf-8")
         c, o = go("tools/ingest.py", "done", "src-1", "1", "--novel", "idn")
         check("ingest: a complete note is accepted and stamped", c == 0 and "Coverage 1/1" in o, o)
-        note.write_text(note.read_text(encoding="utf-8") + "\n" + (nov / "story/sources/src-1/text/chunk-001.txt").read_text(encoding="utf-8")[:400], encoding="utf-8")
+        note.write_text(note.read_text(encoding="utf-8") + "\n" + (nov / "input/research/sources/src-1/text/chunk-001.txt").read_text(encoding="utf-8")[:400], encoding="utf-8")
         c, o = go("tools/ingest.py", "done", "src-1", "1", "--novel", "idn")
         check("ingest: a note that pastes source text is refused", c != 0 and "copies a passage" in o, o)
         note.write_text("<!-- t -->\n" + good + "\n", encoding="utf-8")
         go("tools/ingest.py", "done", "src-1", "1", "--novel", "idn")
         c, o = go("tools/ingest.py", "coverage", "src-1", "--novel", "idn")
         check("ingest: 100% coverage exits 0", c == 0 and "1/1" in o, o)
-        ch = nov / "story/sources/src-1/text/chunk-001.txt"
+        ch = nov / "input/research/sources/src-1/text/chunk-001.txt"
         ch.write_text(ch.read_text(encoding="utf-8") + "\nchanged\n", encoding="utf-8")
         c, o = go("tools/ingest.py", "coverage", "src-1", "--novel", "idn")
         check("ingest: a changed chunk invalidates its note", c == 1 and "0/1" in o, o)
         ch.write_text(ch.read_text(encoding="utf-8").replace("\nchanged\n", ""), encoding="utf-8")
         c, o = go("tools/ingest.py", "synthesize", "src-1", "--novel", "idn")
-        check("ingest: synthesis builds the seven reports at 100%", c == 0 and (nov / "story/sources/src-1/report/style.md").exists(), o)
+        check("ingest: synthesis builds the seven reports at 100%", c == 0 and (nov / "input/research/sources/src-1/report/style.md").exists(), o)
         c, o = go("tools/ingest.py", "propose", "src-1", "--novel", "idn")
         check("ingest: proposals are refused while a report still has TODO-SYNTH", c != 0 and "TODO-SYNTH" in o, o)
-        for f in (nov / "story/sources/src-1/report").glob("*.md"):
+        for f in (nov / "input/research/sources/src-1/report").glob("*.md"):
             f.write_text(f.read_text(encoding="utf-8").replace("TODO-SYNTH", "done"), encoding="utf-8")
         c, o = go("tools/ingest.py", "propose", "src-1", "--novel", "idn")
-        check("ingest: proposals go to proposals-audit.md, not into canon", c == 0 and "reference novel src-1" in (nov / "story/proposals-audit.md").read_text(encoding="utf-8"), o)
+        check("ingest: proposals go to proposals-audit.md, not into canon", c == 0 and "reference novel src-1" in (nov / "input/proposals.md").read_text(encoding="utf-8"), o)
         # isolation + the audit does not read reference text
         c, o = go("tools/ingest.py", "list", "--novel", "idg")
         check("ingest: another novel has no sources", "no reference novels" in o, o)
-        (nov / "story/sources/src-1/text/chunk-001.txt").write_text("carriages Europe bandits muskets\n", encoding="utf-8")
-        (nov / "story/world-lock.json").write_text('{"enforce_from": 1, "forbidden_words": ["carriages?", "Europe"]}', encoding="utf-8")
+        (nov / "input/research/sources/src-1/text/chunk-001.txt").write_text("carriages Europe bandits muskets\n", encoding="utf-8")
+        (nov / "input/rules/world-lock.json").write_text('{"enforce_from": 1, "forbidden_words": ["carriages?", "Europe"]}', encoding="utf-8")
         c, o = go("tools/setting_audit.py", "--novel", "idn")
         check("ingest: forbidden words inside reference text do not trip the setting audit", "sources/src-1" not in o, o)
         # real-world file shapes: Word tabs, EPUB hrefs with ../, CRLF hard-wrapped text, a capitalized name in the drop folder
         W = 'xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"'
         dxml = f'<?xml version="1.0"?><w:document {W}><w:body><w:p><w:pPr><w:pStyle w:val="Heading1"/><w:tabs><w:tab w:val="left" w:pos="720"/></w:tabs></w:pPr><w:r><w:t>Bab 1</w:t></w:r></w:p><w:p><w:pPr><w:tabs><w:tab w:val="left" w:pos="720"/></w:tabs></w:pPr><w:r><w:t>Satu</w:t><w:tab/><w:t xml:space="preserve">dua tiga.</w:t></w:r></w:p></w:body></w:document>'
-        inbox = nov / "story/sources/inbox"
+        inbox = nov / "input/research/sources/inbox"
         inbox.mkdir(parents=True, exist_ok=True)
         with zipfile.ZipFile(inbox / "Real Word.docx", "w") as zf:
             zf.writestr("word/document.xml", dxml)
         c, o = go("tools/ingest.py", "add", "Real Word.docx", "--novel", "idn")
-        txt = (nov / "story/sources/src-3/text/chunk-001.txt").read_text(encoding="utf-8") if (nov / "story/sources/src-3").exists() else ""
+        txt = (nov / "input/research/sources/src-3/text/chunk-001.txt").read_text(encoding="utf-8") if (nov / "input/research/sources/src-3").exists() else ""
         check("ingest: a Word file with tabs gives clean text and no XML", c == 0 and "Satu dua tiga" in txt and "<w:" not in txt and "w:val" not in txt, o + txt)
         opf = '<?xml version="1.0"?><package xmlns="http://www.idpf.org/2007/opf" version="3.0"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:title>Kisah Folder</dc:title></metadata><manifest><item id="a" href="../Text/a.xhtml" media-type="application/xhtml+xml"/><item id="b" href="../Text/b.xhtml" media-type="application/xhtml+xml"/><item id="gone" href="../Text/gone.xhtml" media-type="application/xhtml+xml"/></manifest><spine><itemref idref="a"/><itemref idref="b"/><itemref idref="gone"/></spine></package>'
         with zipfile.ZipFile(inbox / "Folder.epub", "w") as zf:
@@ -598,18 +602,18 @@ def language_export_tests():
             zf.writestr("OEBPS/Text/a.xhtml", "<html><body><h1>Bab 1</h1><p>Isi pertama yang cukup.</p></body></html>")
             zf.writestr("OEBPS/Text/b.xhtml", "<html><body><h1>Bab 2</h1><p>Isi kedua yang cukup.</p></body></html>")
         c, o = go("tools/ingest.py", "add", "Folder.epub", "--novel", "idn")
-        t4 = (nov / "story/sources/src-4/text/chunk-001.txt").read_text(encoding="utf-8") if (nov / "story/sources/src-4").exists() else ""
+        t4 = (nov / "input/research/sources/src-4/text/chunk-001.txt").read_text(encoding="utf-8") if (nov / "input/research/sources/src-4").exists() else ""
         check("ingest: EPUB hrefs with ../ are resolved and a missing spine item is reported, not skipped silently", c == 0 and "Isi pertama" in t4 and "Isi kedua" in t4 and "WARNING" in o and "gone" in o, o)
         crlf = "# Bab 1: Satu\r\n\r\n" + "Kalimat yang dibungkus\r\ndi tengah baris panjang sekali.\r\n\r\n" * 30
         (inbox / "wrapped.txt").write_bytes(crlf.encode("utf-8"))
         c, o = go("tools/ingest.py", "add", "wrapped.txt", "--novel", "idn")
-        chunk5 = nov / "story/sources/src-5/text/chunk-001.txt"
+        chunk5 = nov / "input/research/sources/src-5/text/chunk-001.txt"
         check("ingest: CRLF text is stored with LF only", c == 0 and b"\r" not in chunk5.read_bytes(), o)
         c2, o2 = go("tools/ingest.py", "next", "src-5", "--novel", "idn")
         check("ingest: `next` numbers the paragraphs for citation", "[p1]" in o2 and "[p30]" in o2, o2[:300])
         c, o = go("tools/setting_audit.py", "--novel", "idn")
         check("ingest: a capitalized file name in the drop folder does not fail the audit", "Real Word" not in o and "Folder.epub" not in o, o)
-        subprocess.run(["git", "check-ignore", "-q", "novels/idn/story/sources/inbox/Folder.epub"], cwd=repo)
+        subprocess.run(["git", "check-ignore", "-q", "novels/idn/input/research/sources/inbox/Folder.epub"], cwd=repo)
         # a link: table of contents served locally
         import http.server, threading
         wdir = Path(tempfile.mkdtemp(prefix="anogen-web-"))
@@ -631,18 +635,18 @@ def language_export_tests():
         srv.shutdown()
         env.clear(); env.update(env_save)
         check("ingest: a link to a table of contents is followed page by page", c == 0 and "6 chapters" in o and "link-toc" not in o, o)
-        check("ingest: link text is stored", "Isi bab nomor 3" in (repo / "novels/idg/story/sources/src-1/text/chunk-001.txt").read_text(encoding="utf-8"))
+        check("ingest: link text is stored", "Isi bab nomor 3" in (repo / "novels/idg/input/research/sources/src-1/text/chunk-001.txt").read_text(encoding="utf-8"))
         shutil.rmtree(wdir, ignore_errors=True)
         go("tools/novel.py", "new", "deu", "--title", "Geschichte", "--language", "de")
         nouns = "Haus Baum Tisch Fenster Brot Wasser Stein Pferd Wagen Brunnen Mauer Turm Feld Wald Fluss Berg Dorf Kerze Messer Brief".split()
         german = "# Kapitel 1: Das Tor\n\n" + " ".join(f"der alte {n} stand dort." for n in nouns) + "\n"
-        (repo / "novels/deu/chapters").mkdir(parents=True, exist_ok=True)
-        (repo / "novels/deu/chapters/chapter-001.md").write_text(german, encoding="utf-8")
-        c, o = go("tools/check_chapter.py", "novels/deu/chapters/chapter-001.md", "--novel", "deu")
+        (repo / "novels/deu/output/chapters").mkdir(parents=True, exist_ok=True)
+        (repo / "novels/deu/output/chapters/chapter-001.md").write_text(german, encoding="utf-8")
+        c, o = go("tools/check_chapter.py", "novels/deu/output/chapters/chapter-001.md", "--novel", "deu")
         check("language: German nouns are not counted as names", "distinct capitalized names" not in o and "first line must be" not in o, o)
-        (repo / "novels/deu/story/brief.md").write_text((repo / "novels/deu/story/brief.md").read_text(encoding="utf-8").replace("story_language: de", "story_language: en").replace("chapter_word: Kapitel", "chapter_word: Chapter"), encoding="utf-8")
-        (repo / "novels/deu/chapters/chapter-001.md").write_text(german.replace("Kapitel", "Chapter"), encoding="utf-8")
-        c, o = go("tools/check_chapter.py", "novels/deu/chapters/chapter-001.md", "--novel", "deu")
+        go("tools/novel.py", "set", "story_language", "en", "--novel", "deu"); (repo / "novels/deu/output/chapters/chapter-001.md").unlink(); go("tools/novel.py", "set", "chapter_word", "Chapter", "--novel", "deu")
+        (repo / "novels/deu/output/chapters/chapter-001.md").write_text(german.replace("Kapitel", "Chapter"), encoding="utf-8")
+        c, o = go("tools/check_chapter.py", "novels/deu/output/chapters/chapter-001.md", "--novel", "deu")
         check("language: the same capitals are flagged for an English novel", "distinct capitalized names" in o, o)
         # language-rule check (lang_check.py): dirty fixtures fail, clean fixtures pass, other languages only get a note
         dirty_id = "# Bab 1: Tes\n\nDia pergi kemana disini. Anak2 bermain diatas meja , lalu pulang kerumah. Rumah nya besar.\n\"Aku pergi.\" kata Ina. Walau pun hujan, dia gak peduli.\nIni analisa sekedar. dia pergi.\n"
@@ -665,27 +669,27 @@ def language_export_tests():
         c, o = go("tools/lang_check.py", "dirty_id.md", "--lang", "de", "--novel", "idn")
         check("lang rules: a language without a rule set gets a NOTE and never blocks", c == 0 and "NOTE: no language-rule check" in o, o)
         # the chapter gate refuses a chapter with a language error (rolls back)
-        (repo / "novels/idg/ops/rewrite-drafts").mkdir(parents=True, exist_ok=True)
-        good = (repo / "novels/idg/chapters/chapter-001.md").read_text(encoding="utf-8")
-        (repo / "novels/idg/ops/rewrite-drafts/ch-001.md").write_text(good.replace("\n\n", "\n\nDia pergi kemana disini.\n\n", 1), encoding="utf-8")
+        (repo / "novels/idg/process/drafts").mkdir(parents=True, exist_ok=True)
+        good = (repo / "novels/idg/output/chapters/chapter-001.md").read_text(encoding="utf-8")
+        (repo / "novels/idg/process/drafts/ch-001.md").write_text(good.replace("\n\n", "\n\nDia pergi kemana disini.\n\n", 1), encoding="utf-8")
         c, o = go("tools/gate.py", "1", "--novel", "idg")
-        check("lang rules: the gate refuses an Indonesian chapter with 'kemana disini' and keeps the old chapter", c != 0 and "language rules" in o and (repo / "novels/idg/chapters/chapter-001.md").read_text(encoding="utf-8") == good, o)
+        check("lang rules: the gate refuses an Indonesian chapter with 'kemana disini' and keeps the old chapter", c != 0 and "language rules" in o and (repo / "novels/idg/output/chapters/chapter-001.md").read_text(encoding="utf-8") == good, o)
         # per-novel exception list lets an invented spelling through, for that novel only
-        (repo / "novels/idn/story/lang-exceptions.json").write_text('{"allow_words": ["kemana"], "allow_phrases": []}', encoding="utf-8")
+        (repo / "novels/idn/input/rules/lang-exceptions.json").write_text('{"allow_words": ["kemana"], "allow_phrases": []}', encoding="utf-8")
         c, o = go("tools/lang_check.py", "dirty_id.md", "--lang", "id", "--novel", "idn")
         check("lang rules: lang-exceptions.json of the novel allows a word", "ke mana" not in o and c == 1, o)
         c, o = go("tools/lang_check.py", "dirty_id.md", "--lang", "id", "--novel", "idg")
         check("lang rules: another novel's exceptions do not leak", "ke mana" in o, o)
         # per-novel settings are stored per novel and isolated from each other
         c, o = go("tools/novel.py", "settings", "idn")
-        check("settings: `novel.py settings` lists the stored settings with their source file", c == 0 and "story_language: id   [story/brief.md]" in o and "output_formats: txt,md,html,rtf,docx,epub" in o and "language-rule check for this language: yes" in o, o)
+        check("settings: `novel.py settings` lists the stored settings with their source file", c == 0 and "story_language: id   [input/modules.json]" in o and "output_formats: txt,md,html,rtf,docx,epub" in o and "language-rule check for this language: yes" in o, o)
         go("tools/novel.py", "set", "story_language", "de", "--novel", "deu")
         c, o = go("tools/novel.py", "settings", "deu")
         check("settings: a language without rules is reported as such", "NO rule set yet" in o, o)
-        before = (repo / "novels/idg/story/brief.md").read_text(encoding="utf-8")
+        before = (repo / "novels/idg/input/brief.md").read_text(encoding="utf-8")
         go("tools/novel.py", "set", "story_language", "es", "--novel", "idn")
         c, o = go("tools/novel.py", "settings", "idg")
-        check("settings: changing one novel does not change another novel", (repo / "novels/idg/story/brief.md").read_text(encoding="utf-8") == before and "story_language: id" in o, o)
+        check("settings: changing one novel does not change another novel", (repo / "novels/idg/input/brief.md").read_text(encoding="utf-8") == before and "story_language: id" in o, o)
         c, o = go("tools/start.py", "--novel", "idg")
         check("settings: start.py shows the language-rule status of the chosen novel", "language rules: spelling and punctuation check ON (id)" in o, o)
         c, o = go("tools/novel.py", "chat-language", "English")
@@ -714,11 +718,11 @@ def factory_flow_tests():
         names = ["Mara", "Ben", "Anna"]
         rng = random.Random(3)
         talk = "\n\n".join('"' + filler(rng, 90, names).replace("\n", " ") + '"' for _ in range(7))
-        (nov / "ops/rewrite-drafts").mkdir(parents=True, exist_ok=True)
-        (nov / "ops/rewrite-drafts/ch-001.md").write_text("# Chapter 1: Iron Gate\n\n" + filler(rng, 1600, names) + "\n\n" + talk + "\n", encoding="utf-8")
-        write(nov / "story/outline/arc-1.md", "Ch 1 | goal: a | conflict: b | payoff: c | hook: d | htype: question | pov: mara | type: quiet\n")
+        (nov / "process/drafts").mkdir(parents=True, exist_ok=True)
+        (nov / "process/drafts/ch-001.md").write_text("# Chapter 1: Iron Gate\n\n" + filler(rng, 1600, names) + "\n\n" + talk + "\n", encoding="utf-8")
+        write(nov / "input/outline/arc-1.md", "Ch 1 | goal: a | conflict: b | payoff: c | hook: d | htype: question | pov: mara | type: quiet\n")
         c, o = go("tools/gate.py", "1", "--novel", "gamma")
-        check("flow: gate passes a brand-new first chapter in a fresh novel", c == 0 and "RESULT: PASS" in o and (nov / "chapters/chapter-001.md").exists(), o)
+        check("flow: gate passes a brand-new first chapter in a fresh novel", c == 0 and "RESULT: PASS" in o and (nov / "output/chapters/chapter-001.md").exists(), o)
         (repo / "sum.md").write_text("## Ch 1 - Iron Gate\nMara reached the gate.\nhook: question | open: who lied | debts: none | knows: nobody | first-use: none\n", encoding="utf-8")
         (repo / "st.md").write_text("# State\nMara at the gate.\n", encoding="utf-8")
         c, o = go("tools/bk.py", "1", "sum.md", "st.md", "--trailer", "Co-Authored-By: T <t@t.t>", "--novel", "gamma")
@@ -726,15 +730,16 @@ def factory_flow_tests():
         check("flow: bk.py records the chapter and commits with the trailer", c == 0 and "chapter 1: Iron Gate" in log and "Co-Authored-By: T" in log, o + log)
         c, o = go("tools/genre_advisor.py", "--novel", "gamma")
         check("modules: a novel that ordered nothing gets no genre tool", "has not ordered" in o and "WARNING" not in o, o)
+        go("tools/modules.py", "on", "genres", "--novel", "gamma")
         c, o = go("tools/genre_advisor.py", "add", "heist", "--terms", "vault,steal,lockpick", "--novel", "gamma")
         c, o = go("tools/genre_advisor.py", "--novel", "gamma")
         check("genre advisor: a named genre missing from story and arc plan is warned, per arc not per chapter", c == 0 and "WARNING: heist: not found" in o and "arc 1 plan has 0" in o, o)
-        write(nov / "story/outline/arc-1.md", "Ch 1 | goal: steal the vault key | conflict: b | payoff: lockpick fails | hook: d | htype: question | pov: mara | type: quiet\nCh 2 | goal: the vault | conflict: b | payoff: c | hook: d | htype: question | pov: mara | type: quiet\n")
+        write(nov / "input/outline/arc-1.md", "Ch 1 | goal: steal the vault key | conflict: b | payoff: lockpick fails | hook: d | htype: question | pov: mara | type: quiet\nCh 2 | goal: the vault | conflict: b | payoff: c | hook: d | htype: question | pov: mara | type: quiet\n")
         c, o = go("tools/genre_advisor.py", "--novel", "gamma")
         check("genre advisor: planned genre is accepted", "arc 1 plan" not in o and "GENRE ADVISOR: 1 genre" in o, o)
-        (nov / "ops/rewrite-drafts/ch-002.md").write_text("# Chapter 2: Bad\n\nA short draft.\n", encoding="utf-8")
+        (nov / "process/drafts/ch-002.md").write_text("# Chapter 2: Bad\n\nA short draft.\n", encoding="utf-8")
         c, o = go("tools/gate.py", "2", "--novel", "gamma")
-        check("flow: a bad draft is not promoted and leaves no chapter file", c != 0 and "not promoted" in o and not (nov / "chapters/chapter-002.md").exists(), o)
+        check("flow: a bad draft is not promoted and leaves no chapter file", c != 0 and "not promoted" in o and not (nov / "output/chapters/chapter-002.md").exists(), o)
     finally:
         shutil.rmtree(repo, ignore_errors=True)
 
@@ -766,7 +771,7 @@ def stage2_tests():
     """Context engine: style split, dedup, budget, fingerprint (tools/context_pack.py)."""
     import context_pack as cp
     prof = ("## 1. LEVEL\nalways\n\n## 9. SCENE FEEL AND ARMOR (x)\n- mood\n"
-            "- ARMOR (story/bible/armor.md; invent nothing): whenever\n- armor rule\n\n## 10. BATTLES AND AURA\n- battle rule\n\n## 11. NATURAL\n- human\nvoice\n")
+            "- ARMOR (input/bible/equipment.md; invent nothing): whenever\n- armor rule\n\n## 10. BATTLES AND AURA\n- battle rule\n\n## 11. NATURAL\n- human\nvoice\n")
     quiet, loud = "Ch 5: they cook soup and talk.", "Ch 5: a duel in the yard."
     s, om = cp.style_for(prof, quiet)
     check("ctx style: quiet outline stubs the situational blocks", len(om) == 2 and "armor rule" not in s and "battle rule" not in s, str(om))
@@ -792,12 +797,12 @@ def stage2_tests():
         check("ctx budget: low-priority section dropped whole with a note", small.returncode == 0 and "PACK NOTE" in small.stdout and "## Retrieved memory" not in small.stdout, small.stderr)
     root = mkroot([1, 2])
     try:
-        write(root / "story/bible/combat-style.md", "# Combat\n## Stance\nlow and calm\n")
-        write(root / "story/bible/series.md", "x")
-        write(root / "story/outline/arc-1.md", "# A\n- Ch 3: they cook soup and talk.\n- Ch 4: a walk in the rain.\n- Ch 5: tea.\n")
+        write(root / "input/bible/combat-style.md", "# Combat\n## Stance\nlow and calm\n")
+        write(root / "input/bible/series.md", "x")
+        write(root / "input/outline/arc-1.md", "# A\n- Ch 3: they cook soup and talk.\n- Ch 4: a walk in the rain.\n- Ch 5: tea.\n")
         c, q = run(root, "context_pack.py", "--part", "static", "--chapter", "3", "--peek", "--extra", "combat-style?")
         check("ctx extra?: conditional extra is replaced by a stub when the outline has no fight", c == 0 and "## Extra: combat-style\n[omitted" in q and "low and calm" not in q, q[-400:])
-        write(root / "story/outline/arc-1.md", "# A\n- Ch 3: they cook soup.\n- Ch 4: a duel in the yard.\n- Ch 5: tea.\n")
+        write(root / "input/outline/arc-1.md", "# A\n- Ch 3: they cook soup.\n- Ch 4: a duel in the yard.\n- Ch 5: tea.\n")
         c, q2 = run(root, "context_pack.py", "--part", "static", "--chapter", "3", "--peek", "--extra", "combat-style?")
         check("ctx extra?: loaded when the outline shows a fight", "low and calm" in q2 and "[omitted" not in q2.split("Extra: combat-style")[1][:40], q2[-300:])
         c, q3 = run(root, "context_pack.py", "--part", "static", "--chapter", "3", "--peek", "--extra", "combat-style")
@@ -817,16 +822,16 @@ def stage3_tests():
     """Python-first validation report (tools/validate.py)."""
     root = mkroot([1, 2, 4], ARC_RUNNING)
     try:
-        write(root / "chapters/chapter-002.md", "# Chapter 2: Test Title\n\nAlvar walked to the gate and")
-        write(root / "story/bible/summaries.md", "# S\n## Ch 1 - A\nx\n## Ch 1 - A again\ny\n")
-        write(root / "story/bible/debts.md", "# D\n- [open] old promise | planted: ch 1 | due: ch 2\n- [open] no due here | planted: ch 1\n- [paid] done | planted: ch 1 | due: ch 3\n")
-        write(root / "ops/schedule.json", "{bad")
+        write(root / "output/chapters/chapter-002.md", "# Chapter 2: Test Title\n\nAlvar walked to the gate and")
+        write(root / "process/records/summaries.md", "# S\n## Ch 1 - A\nx\n## Ch 1 - A again\ny\n")
+        write(root / "process/records/debts.md", "# D\n- [open] old promise | planted: ch 1 | due: ch 2\n- [open] no due here | planted: ch 1\n- [paid] done | planted: ch 1 | due: ch 3\n")
+        write(root / "process/engine.json", "{bad")
         c, o = run(root, "validate.py", "1-4")
         check("validate: exit 1 and ERROR lines when something is wrong", c == 1 and "ERROR" in o, o[-300:])
         check("validate: numbering gap is an ERROR", "gap in numbering: missing [3]" in o, o)
         check("validate: truncated ending is an ERROR", "ch 2: possibly truncated" in o, o)
         check("validate: missing chapter file is an ERROR", "ch 3: file missing" in o, o)
-        check("validate: invalid JSON is an ERROR", "ops/schedule.json: invalid JSON" in o, o)
+        check("validate: invalid JSON is an ERROR", "process/engine.json: invalid JSON" in o, o)
         check("validate: duplicate summary is an ERROR", "chapter 1 has 2 summaries" in o, o)
         check("validate: overdue open debt is an ERROR", "ERROR: debts.md:2: open debt is overdue" in o, o)
         check("validate: debt without due is an ERROR", "ERROR: debts.md:3: open debt has no" in o, o)
@@ -846,21 +851,21 @@ def stage5_tests():
     eng = {"arcs": {"1": {"start": 1, "end": 3, "name": "A", "max": 3, "status": "writing"}, "2": {"start": 4, "end": 6, "name": "B", "max": 3, "status": "planned"}}}
     root = mkroot([], eng)
     try:
-        write(root / "story/bible/canon_names.txt", "Alvar\nBrenna\nCorentin\n")
-        write(root / "story/bible/summaries.md", "# S\n## Ch 1 - A\nAlvar finds a silver locket. He hides it.\n## Ch 2 - B\nBrenna sees the locket and says nothing.\n## Ch 4 - C\nCorentin returns.\n")
-        write(root / "story/bible/threads.md", "# T\n1. Whose locket is it | 1 | 2 feeds | 5 | ok\n")
-        write(root / "story/bible/debts.md", "# D\n- [open] Locket (Corentin) | planted: ch 1 | due: ch 5\n- [paid] Soup debt | planted: ch 2 | due: ch 3\n- [open] Locket (Corentin) | planted: ch 1 | due: ch 5\n")
-        write(root / "story/bible/secrets.md", "# S\n- Corentin was a Veil (big) | known by: Alvar | reveal planned: ch 5\n")
-        write(root / "story/bible/timeline.md", "# T\n- Ch 1 the locket is found in the well\n- Old text SUPERSEDED by the new timeline\n")
-        write(root / "story/bible/characters.md", "# C\n- **Alvar Stone**, 18, finds things\n")
-        write(root / "story/outline/arc-1.md", "# A\n- Ch 1: Alvar finds the locket.\n- Ch 2: Brenna asks about it.\n")
+        write(root / "input/bible/glossary.md", "# Glossary\n\n## Names\n- Alvar\n- Brenna\n- Corentin\n")
+        write(root / "process/records/summaries.md", "# S\n## Ch 1 - A\nAlvar finds a silver locket. He hides it.\n## Ch 2 - B\nBrenna sees the locket and says nothing.\n## Ch 4 - C\nCorentin returns.\n")
+        write(root / "process/records/threads.md", "# T\n1. Whose locket is it | 1 | 2 feeds | 5 | ok\n")
+        write(root / "process/records/debts.md", "# D\n- [open] Locket (Corentin) | planted: ch 1 | due: ch 5\n- [paid] Soup debt | planted: ch 2 | due: ch 3\n- [open] Locket (Corentin) | planted: ch 1 | due: ch 5\n")
+        write(root / "input/bible/secrets.md", "# S\n- Corentin was a Veil (big) | known by: Alvar | reveal planned: ch 5\n")
+        write(root / "input/bible/timeline.md", "# T\n- Ch 1 the locket is found in the well\n- Old text SUPERSEDED by the new timeline\n")
+        write(root / "input/bible/characters.md", "# C\n- **Alvar Stone**, 18, finds things\n")
+        write(root / "input/outline/arc-1.md", "# A\n- Ch 1: Alvar finds the locket.\n- Ch 2: Brenna asks about it.\n")
         c, o = run(root, "memory_index.py", "update")
         check("memory: first update indexes all sources", c == 0 and "rows in index" in o and "summaries:3" in o, o)
         check("memory: identical lines are deduplicated", "duplicates skipped: 1" in o, o)
         c, o = run(root, "memory_index.py", "update")
         check("memory: unchanged files are not re-indexed", "nothing changed" in o, o)
         c, o = run(root, "memory_index.py", "query", "--text", "silver locket")
-        check("memory: FTS finds the summary with provenance", "story/bible/summaries.md:" in o and "silver locket" in o, o)
+        check("memory: FTS finds the summary with provenance", "process/records/summaries.md:" in o and "silver locket" in o, o)
         c, o = run(root, "memory_index.py", "query", "--chars", "Corentin", "--type", "debt", "--status", "open")
         check("memory: filter by character, type and status", c == 0 and "debts.md:2" in o and "paid" not in o, o)
         c, o = run(root, "memory_index.py", "query", "--chapter", "1", "--near", "1", "--type", "chapter")
@@ -873,16 +878,16 @@ def stage5_tests():
         check("memory: major importance is read from the line itself", "MAJOR" in o, o)
         c, o = run(root, "memory_index.py", "query", "--type", "event", "--status", "superseded")
         check("memory: SUPERSEDED line gets that status", "SUPERSEDED" in o, o)
-        write(root / "story/bible/debts.md", "# D\n- [open] New debt about a hat | planted: ch 2 | due: ch 6\n")
+        write(root / "process/records/debts.md", "# D\n- [open] New debt about a hat | planted: ch 2 | due: ch 6\n")
         c, o = run(root, "memory_index.py", "update")
-        check("memory: only the changed file is re-indexed", "bible/debts.md:1" in o and "threads" not in o, o)
+        check("memory: only the changed file is re-indexed", "records/debts.md:1" in o and "threads" not in o, o)
         c, o = run(root, "memory_index.py", "arc-digest", "1")
         check("memory: arc digest uses first sentences and provenance", "Ch 1: Alvar finds a silver locket." in o and "He hides it" not in o and "Ch 4" not in o, o)
-        db = root / "ops" / "memory.sqlite"
+        db = root / "process" / "cache" / "memory.sqlite"
         db.write_bytes(b"this is not a database at all, just damaged bytes" * 50)
         c, o = run(root, "memory_index.py", "update")
-        check("memory: damaged index is set aside and rebuilt", c == 0 and "rows in index" in o and (root / "ops" / "memory.sqlite.corrupt").exists(), o)
-        check("memory: markdown sources untouched by indexing", "SUPERSEDED" in read_text(root / "story/bible/timeline.md"))
+        check("memory: damaged index is set aside and rebuilt", c == 0 and "rows in index" in o and (root / "process" / "cache" / "memory.sqlite.corrupt").exists(), o)
+        check("memory: markdown sources untouched by indexing", "SUPERSEDED" in read_text(root / "input/bible/timeline.md"))
     finally:
         shutil.rmtree(root, ignore_errors=True)
 
@@ -941,7 +946,7 @@ def start_tool_test():
         c, o = run(root, "start.py")
         check("start.py: reports HOLD and says write nothing", "hold: YES" in o and "Write nothing" in o, o[-300:])
         run(root, "engine_state.py", "hold", "clear")
-        write(root / "ops/blocked.md", "# Blocked\n\n## HOLD from the owner\nwait\n")
+        write(root / "process/blocked.md", "# Blocked\n\n## HOLD from the owner\nwait\n")
         c, o = run(root, "start.py")
         check("start.py: a HOLD section in blocked.md counts as a hold", "hold: YES" in o, o[-300:])
     finally:
@@ -984,14 +989,52 @@ def encoding_and_debt_tests():
     check("debts window keeps near debts and counts far ones", len(keep) == 1 and later == 2)
 
 
+def layout_tests():
+    """Standard layout (engine/layout.json, tools/layout_check.py): every novel has the same files, each with a contract header."""
+    sys.path.insert(0, str(TOOLS))
+    import layout_check as lc
+    tmp = Path(tempfile.mkdtemp(prefix="anogen-layout-"))
+    try:
+        check("layout: the template novel passes", not [r for r in lc.check(TOOLS.parent / "templates" / "novel") if r[0] == "ERROR"], str(lc.check(TOOLS.parent / "templates" / "novel")[:2]))
+        base = tmp / "n"
+        shutil.copytree(TOOLS.parent / "templates" / "novel", base)
+        errs = lambda: [r for r in lc.check(base) if r[0] == "ERROR"]
+        check("layout: a copy of the template passes", not errs(), str(errs()[:2]))
+        f = base / "input/bible/world.md"
+        keep = f.read_text(encoding="utf-8")
+        f.unlink()
+        check("layout: a missing required file is an ERROR", any("required file is missing" in r[2] for r in errs()))
+        f.write_text(keep.replace("Kind:", "Type:", 1), encoding="utf-8")
+        check("layout: a missing contract header is an ERROR", any("line 2 must be the contract" in r[2] for r in errs()))
+        n = lc.add_headers(base)
+        check("layout: --headers repairs the header without touching the text", n == 1 and not errs() and keep.split("\n", 2)[2] in f.read_text(encoding="utf-8"), str(errs()[:2]))
+        (base / "input/bible/random-notes.md").write_text("# x\n", encoding="utf-8")
+        check("layout: a file that is not in the layout is an ERROR", any("not in engine/layout.json" in r[2] for r in errs()))
+        (base / "input/bible/random-notes.md").unlink()
+        (base / "input/bible/world.md").write_text(keep.replace("## ", "## Extra ", 1), encoding="utf-8")
+        check("layout: changed fixed H2 headings are an ERROR", any("H2 headings" in r[2] for r in errs()))
+        f.write_text(keep, encoding="utf-8")
+        slot = base / "input/bible/creatures.md"
+        lc.init(base, {"creatures"})
+        check("layout: an optional slot file that was not ordered is an ERROR", any("not ordered" in r[2] for r in errs()))
+        mj = base / "input/modules.json"
+        d = json.loads(mj.read_text(encoding="utf-8")); d["slots"] = ["creatures"]
+        mj.write_text(json.dumps(d), encoding="utf-8")
+        check("layout: an ordered slot passes", not errs() and slot.exists(), str(errs()[:2]))
+        d["slots"] = ["creatures", "combat"]; mj.write_text(json.dumps(d), encoding="utf-8")
+        check("layout: an ordered slot whose file is missing is an ERROR", any("combat" in r[2] for r in errs()))
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
 def setting_audit_tests():
     """setting_audit.py (locked setting 34): a retired name, era word or wrong era number in ANY live file is an ERROR."""
     root = mkroot()
-    shutil.copy(SRC / "story/world-lock.json", root / "story/world-lock.json")
-    write(root / "story/bible/ok.md", "The police use a truck. Old name Seal is retired -> police.\n")
+    shutil.copy(SRC / "input/rules/world-lock.json", root / "input/rules/world-lock.json")
+    write(root / "input/bible/ok.md", "The police use a truck. Old name Seal is retired -> police.\n")
     c, o = run(root, "setting_audit.py")
     check("setting_audit passes clean files and explained mentions", c == 0 and "0 error(s)" in o, o)
-    write(root / "story/bible/bad.md", "The Seal sent a carriage in the 1890s.\n")
+    write(root / "input/bible/bad.md", "The Seal sent a carriage in the 1890s.\n")
     write(root / "roles/x.md", "Use the Crownguard.\n")
     c, o = run(root, "setting_audit.py")
     check("setting_audit ERROR outside bible too (roles, 1890s, retired names)", c == 1 and "bad.md" in o and "roles/x.md" in o and "1890s" in o, o)
@@ -1000,28 +1043,28 @@ def setting_audit_tests():
 def world_lock_tests():
     """world_check.py (locked settings 27-28): era words, retired names and title rules."""
     root = mkroot()
-    shutil.copy(SRC / "story/world-lock.json", root / "story/world-lock.json")
-    _lk = json.loads((root / "story/world-lock.json").read_text(encoding="utf-8")); _lk["enforce_from"] = 251; (root / "story/world-lock.json").write_text(json.dumps(_lk), encoding="utf-8")  # test the old-chapter WARNING path
+    shutil.copy(SRC / "input/rules/world-lock.json", root / "input/rules/world-lock.json")
+    _lk = json.loads((root / "input/rules/world-lock.json").read_text(encoding="utf-8")); _lk["enforce_from"] = 251; (root / "input/rules/world-lock.json").write_text(json.dumps(_lk), encoding="utf-8")  # test the old-chapter WARNING path
     clean = "Iron Gate"
     body = "Mara drove the truck to the gate. The police checked the pass. " * 5
-    write(root / "chapters/chapter-251.md", f"# Chapter 251: {clean}\n\n{body}\n")
+    write(root / "output/chapters/chapter-251.md", f"# Chapter 251: {clean}\n\n{body}\n")
     c, o = run(root, "world_check.py", "251-251")
     check("world_check passes a clean new chapter", c == 0 and "0 error(s)" in o, o)
     bad = "A carriage and bandits stopped the Justiciar Seal at the Concord. " * 3
-    write(root / "chapters/chapter-251.md", f"# Chapter 251: The Long Road Home\n\n{bad}\n")
+    write(root / "output/chapters/chapter-251.md", f"# Chapter 251: The Long Road Home\n\n{bad}\n")
     c, o = run(root, "world_check.py", "251-251")
     check("world_check ERROR on era words, retired names and bad title", c == 1 and "carriage" in o and "Justiciar Seal" in o and "starts with 'The'" in o, o)
-    write(root / "chapters/chapter-100.md", f"# Chapter 100: The Old Title\n\n{bad}\n")
-    write(root / "chapters/chapter-251.md", f"# Chapter 251: {clean}\n\n{body}\n")
+    write(root / "output/chapters/chapter-100.md", f"# Chapter 100: The Old Title\n\n{bad}\n")
+    write(root / "output/chapters/chapter-251.md", f"# Chapter 251: {clean}\n\n{body}\n")
     c, o = run(root, "world_check.py", "100-251")
     check("world_check only WARNs for old chapters", c == 0 and "WARNING" in o, o)
     # figurative share and plain word first (owner order 2026-12-01)
     figs = ("The room was big as a barn. He ran as if chased. The door shut like a drum. " * 4)
-    write(root / "chapters/chapter-251.md", f"# Chapter 251: {clean}\n\n{figs}\n")
+    write(root / "output/chapters/chapter-251.md", f"# Chapter 251: {clean}\n\n{figs}\n")
     c, o = run(root, "world_check.py", "251-251")
     check("world_check ERROR when more than 10% of sentences hold a comparison", c == 1 and "figurative" in o, o)
     pf = "Four Embers waited at the gate. The Embers had knives. " * 2
-    write(root / "chapters/chapter-251.md", f"# Chapter 251: {clean}\n\n{pf}\n")
+    write(root / "output/chapters/chapter-251.md", f"# Chapter 251: {clean}\n\n{pf}\n")
     c, o = run(root, "world_check.py", "251-251")
     check("world_check ERROR when a label replaces the plain word", c == 1 and "plain word first" in o, o)
     shutil.rmtree(root, ignore_errors=True)
@@ -1030,33 +1073,32 @@ def world_lock_tests():
 def main():
     root = Path(tempfile.mkdtemp(prefix="anogen-test-"))
     try:
-        for d in ("story/bible", "story/outline", "story/style", "chapters", "ops", "out"):
+        for d in ("input/bible", "input/outline", "input/style", "input/rules", "output/chapters", "output/books", "process/records", "process/drafts", "process/cache"):
             (root / d).mkdir(parents=True)
-        shutil.copy(SRC / "story/brief.md", root / "story/brief.md")
-        shutil.copy(SRC / "story/inbox.md", root / "story/inbox.md")
-        shutil.copy(SRC / "story/style/banned.md", root / "story/style/banned.md")
-        shutil.copy(SRC / "story/style/profile.md", root / "story/style/profile.md")
-        write(root / "story/names.md", "# Names\nIntro prose that must be ignored.\n## Culture A\nAlvar, Brenna, Corwin\n## Culture B\nDasha, Emrys\n")
-        write(root / "story/bible/canon_names.txt", "Alvar\nBrenna\n")
-        write(root / "story/bible/premise.md", "A test world.")
-        write(root / "story/bible/state.md", "Alvar is at the harbor.")
-        write(root / "story/bible/summaries.md",
+        shutil.copy(SRC / "input/brief.md", root / "input/brief.md")
+        write(root / "input/modules.json", (SRC / "input/modules.json").read_text(encoding="utf-8"))
+        shutil.copy(SRC / "input/inbox.md", root / "input/inbox.md")
+        shutil.copy(SRC / "input/style/banned.md", root / "input/style/banned.md")
+        shutil.copy(SRC / "input/style/profile.md", root / "input/style/profile.md")
+        write(root / "input/bible/glossary.md", "# Glossary\n\n## Names\n- Alvar\n- Brenna\n\n## Terms\n\n### Name pool and naming rules\nIntro prose that must be ignored.\n#### Culture A\nAlvar, Brenna, Corwin\n#### Culture B\nDasha, Emrys\n")
+        write(root / "input/bible/premise.md", "A test world.")
+        write(root / "process/records/state.md", "Alvar is at the harbor.")
+        write(root / "process/records/summaries.md",
               "## Ch 1 - One\nSummary one.\n\n## Ch 2 - Two\nSummary two.\n\n## Ch 3 - Three\nSummary three.\n")
-        write(root / "story/outline/series.md", "Series arc text.")
-        write(root / "story/outline/arc-1.md",
+        write(root / "input/outline/series.md", "Series arc text.")
+        write(root / "input/outline/arc-1.md",
               "Ch 4 | goal: a | conflict: b | payoff: c | hook: d | pov: first | card: place=yard; foe=a guard; stakes=the gate; clock=the bell; beats=bait>ahead>turn>finish>witness; new=none | type: talk\n"
               "Ch 5 | goal: a | conflict: b | payoff: c | hook: d | pov: first | type: quiet\n")
-        write(root / "story/outline/pacing.md", "Ch 3: tense\nCh 4: calm\n")
-        write(root / "ops/engine.json", json.dumps({"arcs": {}, "batch": {
+        write(root / "input/outline/pacing.md", "Ch 3: tense\nCh 4: calm\n")
+        write(root / "process/engine.json", json.dumps({"arcs": {}, "batch": {
             "mode": "none", "target": 0, "arc": None, "max": None, "start_chapter": None,
             "status": "idle", "stop_reason": ""}}))
-        (root / "ops/schedule.json").write_text((SRC / "ops/schedule.json").read_text())
 
         rng = random.Random(7)
         names = ["Alvar", "Brenna"]
         for n in range(1, 4):
             epi = "> \"A fine quote.\" - Somebody\n\n" if n == 1 else ""
-            write(root / f"chapters/chapter-{n:03d}.md",
+            write(root / f"output/chapters/chapter-{n:03d}.md",
                   f"# Chapter {n}: Test Title\n\n" + epi + filler(rng, 2000, names) + "\n")
 
         # variety
@@ -1064,7 +1106,7 @@ def main():
         c, o2 = run(root, "variety.py", "draw", "--chapter", "4")
         check("variety stable per chapter", c == 0 and o1 == o2 and "opening_type" in o1, o1 + o2)
         run(root, "variety.py", "draw", "--chapter", "5")
-        log = json.loads((root / "story/variety_log.json").read_text())
+        log = json.loads((root / "process/records/variety-log.json").read_text())
         check("variety avoids last pick", log[1]["picks"]["opening_type"] != log[0]["picks"]["opening_type"])
 
         # inbox
@@ -1075,7 +1117,7 @@ def main():
         run(root, "inbox.py", "done", "1", "--note", "arc 1 ch 20")
         c, o = run(root, "inbox.py", "list", "--json")
         check("inbox done", json.loads(o) == ["the sea remembers"], o)
-        txt = (root / "story/inbox.md").read_text()
+        txt = (root / "input/inbox.md").read_text()
         check("inbox processed section", "a mentor who lies -> arc 1 ch 20" in txt, txt)
 
         # precheck
@@ -1097,20 +1139,20 @@ def main():
 
         # check_chapter
         talk = "\n\n".join('"' + filler(rng, 90, names).replace("\n", " ") + '"' for _ in range(7))
-        write(root / "chapters/chapter-004.md", "# Chapter 4: Four\n\n" + filler(rng, 1600, names) + "\n\n" + talk + "\n")
-        c, o = run(root, "check_chapter.py", "chapters/chapter-004.md")
+        write(root / "output/chapters/chapter-004.md", "# Chapter 4: Four\n\n" + filler(rng, 1600, names) + "\n\n" + talk + "\n")
+        c, o = run(root, "check_chapter.py", "output/chapters/chapter-004.md")
         check("check_chapter clean", "SUMMARY: OK" in o, o)
         bad = "# Chapter 5: Five\n\nA testament to patience. " + "word " * 100 + "\n"
-        write(root / "chapters/chapter-005.md", bad)
-        c, o = run(root, "check_chapter.py", "chapters/chapter-005.md")
+        write(root / "output/chapters/chapter-005.md", bad)
+        c, o = run(root, "check_chapter.py", "output/chapters/chapter-005.md")
         check("check_chapter flags banned and length", "banned phrase 'a testament to'" in o and "word count" in o, o)
-        (root / "chapters/chapter-005.md").unlink()
-        (root / "chapters/chapter-004.md").unlink()
-        dup = (root / "chapters/chapter-003.md").read_text()
-        write(root / "chapters/chapter-004.md", dup)
-        c, o = run(root, "check_chapter.py", "chapters/chapter-004.md")
+        (root / "output/chapters/chapter-005.md").unlink()
+        (root / "output/chapters/chapter-004.md").unlink()
+        dup = (root / "output/chapters/chapter-003.md").read_text()
+        write(root / "output/chapters/chapter-004.md", dup)
+        c, o = run(root, "check_chapter.py", "output/chapters/chapter-004.md")
         check("check_chapter flags overlap with previous", "shared with chapter" in o and "too similar" in o, o)
-        write(root / "chapters/chapter-004.md", "# Chapter 4: Four\n\n" + filler(rng, 2100, names) + "\n")
+        write(root / "output/chapters/chapter-004.md", "# Chapter 4: Four\n\n" + filler(rng, 2100, names) + "\n")
 
         # engine_state
         c, o = run(root, "engine_state.py", "arc-plan", "1", "--start", "1", "--end", "6", "--name", "First", "--max", "10")
@@ -1128,7 +1170,7 @@ def main():
         d = json.loads(o)
         check("batch continues mid arc", d["continue"] is True and d["next_chapter"] == 5, o)
         for n in (5, 6):
-            write(root / f"chapters/chapter-{n:03d}.md", f"# Chapter {n}: Test Title\n\n" + filler(rng, 1900, names) + "\n")
+            write(root / f"output/chapters/chapter-{n:03d}.md", f"# Chapter {n}: Test Title\n\n" + filler(rng, 1900, names) + "\n")
         c, o = run(root, "engine_state.py", "next")
         d = json.loads(o)
         check("batch ends when arc written", d["continue"] is False and d["batch"]["status"] == "done", o)
@@ -1137,7 +1179,7 @@ def main():
 
         # epub
         c, o = run(root, "build_epub.py", "--arc", "1")
-        ep = root / "out/arc-1.epub"
+        ep = root / "output/books/arc-1.epub"
         check("epub built", c == 0 and ep.exists(), o)
         if ep.exists():
             with zipfile.ZipFile(ep) as z:
@@ -1147,7 +1189,7 @@ def main():
                 check("epub epigraph", b'class="epigraph"' in z.read("OEBPS/c001.xhtml") and b"A fine quote" in z.read("OEBPS/c001.xhtml"))
                 check("epub scene break", b'class="brk"' in z.read("OEBPS/c001.xhtml"))
         # gap handling and resume
-        os_unlink = (root / "chapters/chapter-003.md")
+        os_unlink = (root / "output/chapters/chapter-003.md")
         keep = os_unlink.read_text()
         os_unlink.unlink()
         c, o = run(root, "engine_state.py", "next")
@@ -1161,27 +1203,14 @@ def main():
         c, o = run(root, "engine_state.py", "batch-start", "--mode", "arc", "--arc", "9")
         check("arc batch refuses when next chapter outside arc", c != 0, o)
         # corrupt json is not overwritten
-        (root / "ops/engine.json").write_text("{bad")
+        (root / "process/engine.json").write_text("{bad")
         c, o = run(root, "engine_state.py", "show")
-        check("corrupt engine.json is an error", c != 0 and (root / "ops/engine.json").read_text() == "{bad", o)
-        (root / "ops/engine.json").write_text(json.dumps({"arcs": {"1": {"start": 1, "end": 6, "name": "", "max": 10, "status": "complete"}}, "batch": {"mode": "none", "target": 0, "arc": None, "max": None, "start_chapter": None, "status": "idle", "stop_reason": ""}}))
+        check("corrupt engine.json is an error", c != 0 and (root / "process/engine.json").read_text() == "{bad", o)
+        (root / "process/engine.json").write_text(json.dumps({"arcs": {"1": {"start": 1, "end": 6, "name": "", "max": 10, "status": "complete"}}, "batch": {"mode": "none", "target": 0, "arc": None, "max": None, "start_chapter": None, "status": "idle", "stop_reason": ""}}))
         # batch n
         c, o = run(root, "engine_state.py", "batch-start", "--mode", "n", "--target", "2")
         c, o = run(root, "engine_state.py", "next")
         check("batch n continues", json.loads(o)["continue"] is True, o)
-
-        # schedule
-        c, o = run(root, "schedule.py", "show")
-        check("schedule default off", json.loads(o)["enabled"] is False, o)
-        run(root, "schedule.py", "enable")
-        c, o = run(root, "schedule.py", "show")
-        check("schedule enable", json.loads(o)["enabled"] is True, o)
-        run(root, "schedule.py", "disable")
-        run(root, "schedule.py", "set", "times", "08:05,20:30")
-        c, o = run(root, "schedule.py", "cron")
-        check("schedule cron", "CRON_TZ=Asia/Jakarta 5 8 * * *" in o and "30 20 * * *" in o, o)
-        c, o = run(root, "schedule.py", "set", "times", "25:00")
-        check("schedule rejects bad time", c != 0, o)
 
         # lock
         c, o = run(root, "lock.py", "acquire", "arc1", "--owner", "writer-a")
@@ -1195,7 +1224,7 @@ def main():
 
         # status
         c, o = run(root, "status.py")
-        check("status runs", c == 0 and "Chapters written: 6" in o and "Schedule: OFF" in o, o)
+        check("status runs", c == 0 and "Chapters written: 6" in o and "Schedule: none" in o, o)
 
         # save
         subprocess.run(["git", "init", "-q"], cwd=root)
@@ -1223,6 +1252,7 @@ def main():
     encoding_and_debt_tests()
     words_floor_test()
     world_lock_tests()
+    layout_tests()
     setting_audit_tests()
     debts_parser_test()
     start_tool_test()
@@ -1239,14 +1269,14 @@ def main():
     import tempfile as _tf
     _d = Path(_tf.mkdtemp()); (_d / "outline").mkdir()
     (_d / "outline" / "arc-1.md").write_text("Ch 50 | goal: x | pov: eden | type: battle\nCh 51 | goal: x | pov: eden | type: battle\n", encoding="utf-8")
-    _old = _cc.STORY; _cc.STORY = _d
+    _old = _cc.OUTLINE; _cc.OUTLINE = _d / "outline"
     try:
         _w, _e = _cc.battle_check(50, "Quiet text.")
         assert _e, "ch 50 missing card = error"
         _w, _e = _cc.battle_check(51, "Quiet text.")
         assert _e, "ch 51 missing card = error"
     finally:
-        _cc.STORY = _old
+        _cc.OUTLINE = _old
     print("  ok battle_check phases")
     _w, _e = _cc.plain_check(0, "x")
     assert (_w, _e) == ([], [])
@@ -1275,7 +1305,7 @@ def main():
     print("  ok audience_check old bans removed")
 
     # lock check: the style pack and the locked setting must not be silently removed
-    _sp = (TOOLS.parent / "novels" / "the-thirteenth-knight-holds-every-sword" / "story" / "style" / "style-pack.md").read_text(encoding="utf-8")
+    _sp = (TOOLS.parent / "novels" / "the-thirteenth-knight-holds-every-sword" / "input" / "style" / "style-pack.md").read_text(encoding="utf-8")
     assert "LOCKED" in _sp and "## 8. Hard syntax rules" in _sp, "style-pack.md lock header and section 8 must stay"
     assert (TOOLS.parent / "engine" / "craft-skills.md").is_file(), "engine/craft-skills.md must stay"
     _ag = (TOOLS.parent / "AGENTS.md").read_text(encoding="utf-8")

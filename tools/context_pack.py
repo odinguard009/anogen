@@ -21,7 +21,7 @@ Usage: context_pack.py [--chapter N] [--extra world,armor] [--peek] [--part full
 --budget N: character budget for the pack (default: setting context_pack_max_chars). Over budget, whole low-priority sections
   (Extra:, Retrieved memory, Pacing) are dropped in that order and named in a PACK NOTE; never mid-section. If the protected
   sections alone are over budget the old tail cut and exit 4 remain.
---log: append one line (chars, fingerprint, per-section sizes, omitted sections) to ops/context-log.jsonl.
+--log: append one line (chars, fingerprint, per-section sizes, omitted sections) to process/cache/context-log.jsonl.
 Duplicate long lines across sections are removed (kept once) and counted in the footer.
 Default full = both. "characters" is always in the pack; do not pass it in --extra.
 Prints a compact pack; each section is capped and the total is capped by
@@ -36,7 +36,7 @@ import re
 import sys
 import time
 
-from common import OPS, STORY, body_text, chapter_path, load_json, module_on, read, save_json, setting_int
+from common import OPS, STORY, body_text, chapter_path, load_json, module_on, read, save_json, setting_int, RULES, BIBLE, STYLE, OUTLINE, MODDIR, RECORDS, CACHE, context_cfg
 import engine_state
 import precheck
 
@@ -73,12 +73,12 @@ def cap(text, n, title="?"):
 
 
 LAST = {}   # facts about the last build(): sizes, omitted sections (read by main() for the footer and the log)
-LOG = OPS / "context-log.jsonl"
-_CTX = json.loads(read(STORY / "context.json", "{}") or "{}")   # the novel's own context settings (templates/novel/story/context.json)
+LOG = CACHE / "context-log.jsonl"
+_CTX = context_cfg()   # the novel's own context settings (input/modules.json "context")
 SITUATIONAL_RE = re.compile(_CTX.get("situational_re") or r"fight|battle|duel|combat|war\b", re.I)
 STYLE_CUTS = _CTX.get("style_cuts", [])   # [{"start": regex, "end": regex, "name": text}]: style blocks stubbed when the outline shows no trigger
 DROPPABLE = ("Extra:", "Retrieved memory", "Pacing")   # dropped whole, in this order, when over budget
-CACHE = OPS / "ctx-cache.json"   # local only (gitignored): what the previous chapter's pack contained
+CTX_CACHE = CACHE / "ctx-cache.json"   # local only (gitignored): what the previous chapter's pack contained
 DIFFABLE = ("State", "Debts (open promises)", "Secrets")
 CACHE_TTL_SECONDS = 3 * 3600
 STATIC_SOURCES = [("style", "style-pack.md"), ("style", "profile.md"), ("style", "banned.md"), ("outline", "series.md"),
@@ -168,7 +168,7 @@ def apply_diff(old, diff):
 
 def outline_lines(n, count=3):
     files = []
-    od = STORY / "outline"
+    od = OUTLINE
     if od.is_dir():
         files = sorted(od.glob("arc-*.md")) + sorted(od.glob("volume*.md"))
     found = {}
@@ -184,7 +184,7 @@ def outline_lines(n, count=3):
 
 def pacing_lines(n):
     out = []
-    for line in read(STORY / "outline" / "pacing.md").splitlines():
+    for line in read(OUTLINE / "pacing.md").splitlines():
         m = PACING_RE.match(line)
         if m and n - 6 <= int(m.group(1)) <= n + 3:
             out.append(line.strip())
@@ -192,7 +192,7 @@ def pacing_lines(n):
 
 
 def epigraph_for(n):
-    for line in read(STORY / "outline" / "epigraphs.md").splitlines():
+    for line in read(OUTLINE / "epigraphs.md").splitlines():
         m = re.match(r"^\s*(?:[-*]\s*)?Ch\.?\s*(\d+)\s*\|\s*(.+)$", line)
         if m and int(m.group(1)) == n:
             return m.group(2).strip()
@@ -200,7 +200,7 @@ def epigraph_for(n):
 
 
 def last_summaries(n, k=3):
-    txt = read(STORY / "bible" / "summaries.md")
+    txt = read(RECORDS / "summaries.md")
     items = re.split(r"(?m)^(?=#{1,3}\s*Ch\.?\s*\d+|\-\s*Ch\.?\s*\d+)", txt)
     keep = []
     for it in items:
@@ -224,7 +224,7 @@ def load_cache(n, batch_start):
     if batch_start:
         return None, "FULL: batch start (baseline for the next chapters of this batch)"
     try:
-        c = load_json(CACHE, None)
+        c = load_json(CTX_CACHE, None)
     except SystemExit:
         return None, "FULL: cache unreadable"
     if not c:
@@ -271,17 +271,17 @@ def build(chapter=None, extra=(), peek=False, part="full", no_tail=False, increm
         sections.append(precheck.build(n, peek=peek))
         add("Idea inbox", "\n".join(f"- {i}" for i in __import__('inbox').unprocessed_ideas()), 3000)
     if want_s:
-        prof, style_omitted = style_for(read(STORY / "style" / "profile.md"), "\n".join(outline_lines(n, 5)), style)
+        prof, style_omitted = style_for(read(STYLE / "profile.md"), "\n".join(outline_lines(n, 5)), style)
         LAST["style_omitted"] = style_omitted
-        add("Style pack", read(STORY / "style" / "style-pack.md"), 7500)
+        add("Style pack", read(STYLE / "style-pack.md"), 7500)
         add("Style profile", prof, 20000)
-        add("Banned phrases", read(STORY / "style" / "banned.md"), 2500)
+        add("Banned phrases", read(STYLE / "banned.md"), 2500)
     if want_d:
         ep = epigraph_for(n)
         if ep:
             add("Epigraph for this chapter (put it right under the title as a '> ' blockquote, one or two lines)", ep, 500)
     if want_s:
-        add("Series arc", read(STORY / "outline" / "series.md"), 9000)
+        add("Series arc", read(OUTLINE / "series.md"), 9000)
     if want_d:
         ol = outline_lines(n)
         add("Outline for this and next chapters", "\n".join(ol) if ol else "NO OUTLINE for this chapter: Development Editor must plan the arc first.", 9000)
@@ -289,32 +289,32 @@ def build(chapter=None, extra=(), peek=False, part="full", no_tail=False, increm
         if retrieve:
             import memory_retrieve
             add("Retrieved memory (deterministic: matches the outline names and chapter numbers; source file:line shown; the chapters are the source of truth)", memory_retrieve.retrieve(n, budget=9000), 12000)
-        add("State", read(STORY / "bible" / "state.md"), 3500, diffable=True)
-        debts = [ln for ln in read(STORY / "bible" / "debts.md").splitlines() if "[open]" in ln]
+        add("State", read(RECORDS / "state.md"), 3500, diffable=True)
+        debts = [ln for ln in read(RECORDS / "debts.md").splitlines() if "[open]" in ln]
         debts, later = debts_due_soon(debts, n)
         if later:
-            debts.append(f"[{later} open debts due more than {DEBT_WINDOW} chapters ahead are omitted here; full list in story/bible/debts.md]")
+            debts.append(f"[{later} open debts due more than {DEBT_WINDOW} chapters ahead are omitted here; full list in process/records/debts.md]")
         add("Debts (open promises)", "\n".join(debts), 5000, diffable=True)
-        sec = read(STORY / "bible" / "secrets.md").strip()
+        sec = read(BIBLE / "secrets.md").strip()
         add("Secrets", sec if len(sec) <= 2500 else "[older entries omitted]\n" + sec[-2500:], 2600, diffable=True)
-        kl = read(STORY / "bible" / "knowledge.md").strip()
+        kl = read(RECORDS / "knowledge.md").strip()
         if kl:
             add("Knowledge ledger (owner order 2026-12-01; who may know the protagonist's secrets and when; a chapter must obey it)", kl, 5200, diffable=True)
-        wl = read(STORY / "world-lock.md").strip()
+        wl = read(RULES / "world-lock.md").strip()
         if wl:
             add("World lock (owner order 2026-12-01; wins over every other story file)", wl, 11000, diffable=True)
-        rp = read(STORY / "bible" / "romance-plan.md").strip() if module_on("romance") else ""
+        rp = read(MODDIR / "romance" / "romance-plan.md").strip() if module_on("romance") else ""
         add("Romance plan (owner order 2026-11-30; stages per pair; the chapter outline line wins on the beat)", rp, 8200, diffable=True)
-        gn = read(STORY / "bible" / "genres.md").strip() if module_on("genres") else ""
+        gn = read(MODDIR / "genres" / "genres.md").strip() if module_on("genres") else ""
         add("Genres (owner decision 2026-11-30; binding)", gn, 3400, diffable=True)
     if want_s:
-        add("Characters", read(STORY / "bible" / "characters.md"), 5200)
+        add("Characters", read(BIBLE / "characters.md"), 5200)
     if want_d:
         add("Last summaries", last_summaries(n), 5600)  # raised 2026-11-30: the last summaries of arc 3 need about 5 KB; owner informed
         if not no_tail:
             add("End of previous chapter (continue from here, do not repeat it)", prev_tail(n), 2200)
     if want_s:
-        add("Premise", read(STORY / "bible" / "premise.md"), 2500)
+        add("Premise", read(BIBLE / "premise.md"), 2500)
         seen = {"characters", "premise"}
         LAST["extra_omitted"] = []
         outline5 = "\n".join(outline_lines(n, 5))
@@ -328,7 +328,7 @@ def build(chapter=None, extra=(), peek=False, part="full", no_tail=False, increm
                 LAST["extra_omitted"].append(e)
                 sections.append(f"## Extra: {e}\n[omitted: the outline lines for chapters {n}-{n + 4} show no fight, armor or power use. Run context_pack.py --style full (or name it without the '?') to load it.]")
                 continue
-            add(f"Extra: {e}", read(STORY / "bible" / f"{e}.md"), 20000)
+            add(f"Extra: {e}", read(BIBLE / f"{e}.md"), 20000)
 
     sections, dup_removed = dedup_sections(sections)
     limit = budget or setting_int("context_pack_max_chars")
@@ -353,7 +353,7 @@ def build(chapter=None, extra=(), peek=False, part="full", no_tail=False, increm
     LAST.update(chars=len(out), omitted=omitted, dup_removed=dup_removed, part=part, chapter=n,
                 sizes={section_title(s) or "?": len(s) for s in sections})
     if incremental and not peek and part in ("full", "delta") and not TRUNCATED:
-        save_json(CACHE, {"base_chapter": n, "ts": time.time(), "static_hash": static_hash(), "sections": delivered})
+        save_json(CTX_CACHE, {"base_chapter": n, "ts": time.time(), "static_hash": static_hash(), "sections": delivered})
     if TRUNCATED:
         out += "\n[PACK WARNING: truncated sections: " + ", ".join(f"{s} (-{k} chars)" for s, k in TRUNCATED) + "]"
     return out

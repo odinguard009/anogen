@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Recompute every style-lock hash (engine/style-lock.sha256 and novels/*/style-lock.sha256) after an ORDERED change to a
-locked file. Usage: rehash_lock.py   (log the owner's order in the novel's ops/decisions.md first)."""
+"""Recompute every style-lock hash (engine/style-lock.sha256 and novels/*/input/style/style-lock.sha256) after an ORDERED change to a
+locked file. Usage: rehash_lock.py   (log the owner's order in the novel's process/decisions.md first)."""
 import hashlib
 from pathlib import Path
 
@@ -8,7 +8,7 @@ REPO = Path(__file__).resolve().parent.parent
 
 
 def main():
-    for lock in [REPO / "engine" / "style-lock.sha256"] + sorted(REPO.glob("novels/*/style-lock.sha256")):
+    for lock in [REPO / "engine" / "style-lock.sha256"] + sorted(REPO.glob("novels/*/input/style/style-lock.sha256")):
         out = []
         for line in lock.read_text(encoding="utf-8").splitlines():
             if not line.strip() or line.startswith("#"):

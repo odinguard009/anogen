@@ -1,13 +1,13 @@
 # Story Memory Engine (Stage 5)
 
-Markdown tetap sumber kebenaran. `ops/memory.sqlite` (SQLite + FTS5, gitignored, bisa dibangun ulang kapan saja) hanya indeks turunan.
+Markdown tetap sumber kebenaran. `process/memory.sqlite` (SQLite + FTS5, gitignored, bisa dibangun ulang kapan saja) hanya indeks turunan.
 
 ## Alat
 `python3 tools/memory_index.py update|rebuild|query|stats|arc-digest`
 - **Indeks otomatis:** `query`/`arc-digest` memanggil `update` lebih dulu; `save.py` memanggilnya (best effort, tidak pernah menggagalkan save) setelah tiap bab disimpan. Hanya file yang hash-nya berubah yang diindeks ulang.
-- **Sumber -> tipe:** summaries (+arsip) = chapter; threads.md = thread; twists-*.md = twist; debts.md = debt; secrets.md = secret; timeline.md = event; characters.md = character; outline/arc-*.md = arc_outline.
+- **Sumber -> tipe:** summaries (+arsip) = chapter; process/records/threads.md = thread; twists-*.md = twist; process/records/debts.md = debt; secrets.md = secret; timeline.md = event; characters.md = character; outline/arc-*.md = arc_outline.
 - **Kolom:** id, type, chapter, arc, characters, summary, importance, status, source (provenance `file:baris`), last_updated, confidence, related_events, supersedes.
-- **Aturan penurunan (tanpa AI, tanpa penilaian):** `characters` = nama kanon (`canon_names.txt`) yang muncul di teks; `arc` dari rentang arc di `ops/engine.json`; `importance=major` hanya bila barisnya sendiri menulis "(big)"/"major"; `status` dari `[open]/[paid]` atau `SUPERSEDED`; `confidence` selalu `derived`.
+- **Aturan penurunan (tanpa AI, tanpa penilaian):** `characters` = nama kanon (`bible/glossary.md`) yang muncul di teks; `arc` dari rentang arc di `process/engine.json`; `importance=major` hanya bila barisnya sendiri menulis "(big)"/"major"; `status` dari `[open]/[paid]` atau `SUPERSEDED`; `confidence` selalu `derived`.
 - **Deduplikasi:** baris bertipe sama dengan teks identik dimasukkan sekali (jumlah duplikat dilaporkan).
 - **Query:** `--text` (FTS5), `--chars`, `--chapter` + `--near`, `--arc`, `--type`, `--status`, `--limit`; hasil urut major dulu.
 - **Rolling arc digest:** `arc-digest K [--write]` = kalimat pertama tiap ringkasan bab di arc K (deterministik, dengan provenance). Bukan ringkasan tulisan AI.

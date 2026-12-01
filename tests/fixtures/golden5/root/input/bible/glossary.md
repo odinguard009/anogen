@@ -1,0 +1,630 @@
+# Glossary
+Kind: FACT | Owns: registry of names and terms: spelling, one-line meaning, home file; retired names | Not here: long explanations -> the home file
+
+## Names
+- Eden Aster Argentine | fixture | name
+- Eden | fixture | name
+- Aster | fixture | name
+- Argentine | fixture | name
+- House Argentine | fixture | name
+- Lysette | fixture | name
+- Maren | fixture | name
+- Corentin | fixture | name
+- Valdis | fixture | name
+- Tesfane Okoru | fixture | name
+- Okoru | fixture | name
+- Duke Aldous Argentine | fixture | name
+- Aldous | fixture | name
+- Liora Argentine | fixture | name
+- Liora | fixture | name
+- King Theodric IV | fixture | name
+- Theodric | fixture | name
+- Ysolde Lisle | fixture | name
+- Ysolde | fixture | name
+- Lisle | fixture | name
+- Halvard Strent | fixture | name
+- Strent | fixture | name
+- Aubrec Wendell | fixture | name
+- Wendell | fixture | name
+- Aldric Argentine | fixture | name
+- Aldric | fixture | name
+- Dame Hildegard Ostwald | fixture | name
+- Hildegard | fixture | name
+- Ostwald | fixture | name
+- Ilse Brandmeier | fixture | name
+- Brandmeier | fixture | name
+- Gideon Valdis | fixture | name
+- Gideon | fixture | name
+- Rosalind Mereaux | fixture | name
+- Rosalind | fixture | name
+- Mereaux | fixture | name
+- Fennick Ashgrove | fixture | name
+- Fennick | fixture | name
+- Ashgrove | fixture | name
+- Beatrix Hollen | fixture | name
+- Beatrix | fixture | name
+- Hollen | fixture | name
+- Cyprian Vey | fixture | name
+- Cyprian | fixture | name
+- Vey | fixture | name
+- Agnete Rosk | fixture | name
+- Agnete | fixture | name
+- Rosk | fixture | name
+- Matthias Kord | fixture | name
+- Matthias | fixture | name
+- Kord | fixture | name
+- Helene Varga | fixture | name
+- Helene | fixture | name
+- Varga | fixture | name
+- Lucan Merrow | fixture | name
+- Lucan | fixture | name
+- Merrow | fixture | name
+- Brann Okafor-Dunst | fixture | name
+- Brann | fixture | name
+- Okafor-Dunst | fixture | name
+- Empress Dragomira | fixture | name
+- Dragomira | fixture | name
+- Kaurveth | fixture | name
+- Starving King | fixture | name
+- Tailor | fixture | name
+- Tutor | fixture | name
+- Landlord | fixture | name
+- Dragon Sepiroth | fixture | name
+- Emperor of Void | fixture | name
+- Nihl | fixture | name
+- Oriane | fixture | name
+- Ombrevar | fixture | name
+- Kaedros | fixture | name
+- Lysandre | fixture | name
+- Sefa | fixture | name
+- Hald | fixture | name
+- Mirelle | fixture | name
+- Gorrath | fixture | name
+- Vesk | fixture | name
+- Melsche Door | fixture | name
+- Sepiroth Gate | fixture | name
+- Sepiroth Vault | fixture | name
+- Candor | fixture | name
+- Wardenshell | fixture | name
+- Morrowpin | fixture | name
+- Throne of Nothing | fixture | name
+- Throne Door | fixture | name
+- Doorstep | fixture | name
+- Threshold | fixture | name
+- Frost | fixture | name
+- Ten Pillars | fixture | name
+- Pillar | fixture | name
+- Pillars | fixture | name
+- Sleeping Legions | fixture | name
+- First Legion | fixture | name
+- Armory of a Thousand Names | fixture | name
+- Tenet | fixture | name
+- Tenets | fixture | name
+- Kindling | fixture | name
+- Spark | fixture | name
+- Shape | fixture | name
+- Edge | fixture | name
+- Crown | fixture | name
+- Sovereign | fixture | name
+- Bell | fixture | name
+- Bells | fixture | name
+- Resonance Bell | fixture | name
+- Keeping | fixture | name
+- Witness | fixture | name
+- Stitch | fixture | name
+- Crown Well | fixture | name
+- Crown Wells | fixture | name
+- mana | fixture | name
+- Hush | fixture | name
+- Hushborn | fixture | name
+- Husk | fixture | name
+- Husks | fixture | name
+- Stalker | fixture | name
+- Stalkers | fixture | name
+- Choir | fixture | name
+- Choirs | fixture | name
+- Mawgate | fixture | name
+- Mawgates | fixture | name
+- Veil | fixture | name
+- Veils | fixture | name
+- Hierarch | fixture | name
+- Hierarchs | fixture | name
+- Pale | fixture | name
+- Pale Reckoning | fixture | name
+- PR | fixture | name
+- First Breach | fixture | name
+- Breach | fixture | name
+- Wound | fixture | name
+- Night the Relics Vanished | fixture | name
+- Abdication | fixture | name
+- Well Wars | fixture | name
+- Lumen | fixture | name
+- Form 13-B | fixture | name
+- Argent Order | fixture | name
+- Crimson Rampart | fixture | name
+- Azure Tide | fixture | name
+- Verdant Thorn | fixture | name
+- Golden Seal | fixture | name
+- Violet Lantern | fixture | name
+- Ivory Order | fixture | name
+- Grey Gale | fixture | name
+- Amber Hearth | fixture | name
+- Bronze Bell | fixture | name
+- Indigo Veil | fixture | name
+- Umber Anvil | fixture | name
+- Black Order | fixture | name
+- Black Thirteen | fixture | name
+- Order Council | fixture | name
+- Royal Academy of Hallowcrest | fixture | name
+- Hallowcrest | fixture | name
+- Undercroft | fixture | name
+- Long Stair | fixture | name
+- Lance | fixture | name
+- Lances | fixture | name
+- Ladder | fixture | name
+- Silver Lists | fixture | name
+- Crossing | fixture | name
+- Founding Lantern Night | fixture | name
+- Lantern Night | fixture | name
+- Bell Assessment | fixture | name
+- Elysmar | fixture | name
+- Halveren | fixture | name
+- Kesharra | fixture | name
+- Vastlund | fixture | name
+- Okarune | fixture | name
+- Selvara | fixture | name
+- Ruhnmara | fixture | name
+- Glaceren | fixture | name
+- Grey Gulf | fixture | name
+- Middle Sea | fixture | name
+- Wide Water | fixture | name
+- Teeth | fixture | name
+- Southern Wall | fixture | name
+- Sandneck | fixture | name
+- Crownspine | fixture | name
+- Whitewood | fixture | name
+- Endless Grass | fixture | name
+- Frostreach | fixture | name
+- Narrow Ice | fixture | name
+- Isthmus Line | fixture | name
+- Ashen Highlands | fixture | name
+- Skyspine | fixture | name
+- Solmarch | fixture | name
+- Kremhold | fixture | name
+- Concord | fixture | name
+- Concord of Solmarch | fixture | name
+- Kingdom of Verandel | fixture | name
+- Verandel | fixture | name
+- Commonwealth of Brennoch | fixture | name
+- Brennoch | fixture | name
+- Moot | fixture | name
+- Jarldom of Skarnheim | fixture | name
+- Skarnheim | fixture | name
+- High Jarl | fixture | name
+- Aurelis See | fixture | name
+- Aurelis | fixture | name
+- Luminarch | fixture | name
+- Sunward Guard | fixture | name
+- Volkhovar Empire | fixture | name
+- Volkhovar | fixture | name
+- Ledger of Souls | fixture | name
+- Ice Legions | fixture | name
+- Orduhan Khaganate | fixture | name
+- Orduhan | fixture | name
+- Khagan | fixture | name
+- Great Gathering | fixture | name
+- Qianlu Dynasty | fixture | name
+- Qianlu | fixture | name
+- Jade Throne | fixture | name
+- Akizane Imperial Isles | fixture | name
+- Akizane | fixture | name
+- Rajmandala of Saravant | fixture | name
+- Saravant | fixture | name
+- Shahdom of Ezharan | fixture | name
+- Ezharan | fixture | name
+- Jayavara Maritime League | fixture | name
+- Jayavara | fixture | name
+- Ratu | fixture | name
+- Norhaven Confederation | fixture | name
+- Norhaven | fixture | name
+- Mansakar | fixture | name
+- Mansa | fixture | name
+- Tawanqar Highland Commonwealth | fixture | name
+- Tawanqar | fixture | name
+- Sapa | fixture | name
+- Ruhnmaran Union | fixture | name
+- Eden Wren | fixture | name
+- Wren | fixture | name
+- House Wren | fixture | name
+- Lysette Maren Hollen | fixture | name
+- House Hollen | fixture | name
+- Corentin Hollen | fixture | name
+- Rowan Tallis | fixture | name
+- Rowan | fixture | name
+- Tallis | fixture | name
+- Dawn Boy | fixture | name
+- Dawnbreak | fixture | name
+- Clara Belmont | fixture | name
+- Clara | fixture | name
+- Belmont | fixture | name
+- Felix Perrin Ashgrove | fixture | name
+- Perrin | fixture | name
+- Felix Ashgrove | fixture | name
+- Felix | fixture | name
+- Valerius Aurenmark | fixture | name
+- Valerius | fixture | name
+- Seraphine Aurenmark | fixture | name
+- Seraphine | fixture | name
+- Aurenmark | fixture | name
+- House Aurenmark | fixture | name
+- Gerulf Aurenmark | fixture | name
+- Gerulf | fixture | name
+- Iron King | fixture | name
+- Valkyrie | fixture | name
+- Valkyries | fixture | name
+- Valkyrie of Heaven Gate | fixture | name
+- Heaven Gate | fixture | name
+- Refusal | fixture | name
+- Bertram Quell | fixture | name
+- Bertram | fixture | name
+- Quell | fixture | name
+- Greta Vos | fixture | name
+- Greta | fixture | name
+- Vos | fixture | name
+- Pim | fixture | name
+- Odessa | fixture | name
+- Hammond | fixture | name
+- Silverfell | fixture | name
+- Crown Quarter | fixture | name
+- Sentence | fixture | name
+- Trail | fixture | name
+- Verdict | fixture | name
+- Mischief | fixture | name
+- Crown of Nothing | fixture | name
+- Void Host | fixture | name
+- Ashen Crowns | fixture | name
+- Regent | fixture | name
+- Eleven Crowns | fixture | name
+- Ember | fixture | name
+- Embers | fixture | name
+- Cinder | fixture | name
+- Cinders | fixture | name
+- Grey Graft | fixture | name
+- Grey Grafts | fixture | name
+- Crown of Kaldmark | fixture | name
+- Crown of Morvanne | fixture | name
+- Crown of Thornmere | fixture | name
+- Crown of Lirenne | fixture | name
+- Crown of Gallowmarch | fixture | name
+- Ferryman | fixture | name
+- Ilsabet Rorke | fixture | name
+- Ilsabet | fixture | name
+- Rorke | fixture | name
+- Desmond Harrow | fixture | name
+- Desmond | fixture | name
+- Harrow | fixture | name
+- Thornmere | fixture | name
+- Valmoria | fixture | name
+- Ostrevaal | fixture | name
+- Kaldmark | fixture | name
+- Lirenne | fixture | name
+- Morvanne | fixture | name
+- Ysterholt | fixture | name
+- Caradonne | fixture | name
+- Sarnhold | fixture | name
+- Aubrevelle | fixture | name
+- Gallowmarch | fixture | name
+- Grauvale | fixture | name
+- Rite of the Far Door | fixture | name
+- Frost Hand | fixture | name
+- Twentieth Rule | fixture | name
+- Lantern Ball | fixture | name
+- Steward Council | fixture | name
+- Discipline Committee | fixture | name
+- Rooftop Garden | fixture | name
+- Old Observatory | fixture | name
+- Lance Nine | fixture | name
+- Ten | fixture | name
+- Year 5 | fixture | name
+- Year 6 | fixture | name
+- Winter Rotation | fixture | name
+- Spell Grammar | fixture | name
+- Lantern-Eyed | fixture | name
+- Quiet Blade | fixture | name
+- Bastion | fixture | name
+- Last Archer | fixture | name
+- Cartographer of Doors | fixture | name
+- Mender | fixture | name
+- Siegebreaker | fixture | name
+- Herald | fixture | name
+- Warden of the Deep Ranks | fixture | name
+- Honest Blade | fixture | name
+- Professor | fixture | name
+- Headmistress | fixture | name
+- Prince | fixture | name
+- Princess | fixture | name
+- Crown Prince | fixture | name
+- Lady | fixture | name
+- Lord | fixture | name
+- Duchess | fixture | name
+- Duke | fixture | name
+- King | fixture | name
+- Emperor | fixture | name
+- Dragon | fixture | name
+- Remember | fixture | name
+- Lady Justiciar | fixture | name
+- Mother Superior | fixture | name
+- Archmage | fixture | name
+- Forgemaster | fixture | name
+- Admiral | fixture | name
+- Warden | fixture | name
+- Captain-General | fixture | name
+- Sepiroth | fixture | name
+- Ten Sovereigns | fixture | name
+- Sovereigns | fixture | name
+- Melchsee | fixture | name
+- Myrrhen | fixture | name
+- Wellmother | fixture | name
+- Kaelthos | fixture | name
+- Forgefather | fixture | name
+- Vehra | fixture | name
+- Weaver | fixture | name
+- Ashkar | fixture | name
+- First Flame | fixture | name
+- Niveth | fixture | name
+- Dreamer | fixture | name
+- Thalos | fixture | name
+- Tide | fixture | name
+- Aurelune | fixture | name
+- Gardener | fixture | name
+- Devouring | fixture | name
+- Firstworks | fixture | name
+- Beginning | fixture | name
+- Iron Faction | fixture | name
+- Konrad Halberg | fixture | name
+- Halberg | fixture | name
+- Archduke | fixture | name
+- Lanternhouse Compact | fixture | name
+- Lanternhouse | fixture | name
+- Ambrose Kell | fixture | name
+- Ambrose | fixture | name
+- Kell | fixture | name
+- Arkady Belozerov | fixture | name
+- Arkady | fixture | name
+- Belozerov | fixture | name
+- Luminarch Severus | fixture | name
+- Severus | fixture | name
+- Theodora | fixture | name
+- Inquisitor | fixture | name
+- Grady Owen Marsh | fixture | name
+- Grady | fixture | name
+- Marsh | fixture | name
+- Isthmus Company | fixture | name
+- Kaveh | fixture | name
+- Shen Ruolan | fixture | name
+- Kirana | fixture | name
+- Tsukishiro Kaede | fixture | name
+- Tsukishiro | fixture | name
+- Kaede | fixture | name
+- Dawit | fixture | name
+- Wayra | fixture | name
+- Aethra | fixture | name
+- Tidewright | fixture | name
+- Ashen Choir | fixture | name
+- Thousand Mouths | fixture | name
+- Concord Speaker | fixture | name
+- Founders' Day | fixture | name
+- Void's Son | fixture | name
+- Lanterns and Ledgers | fixture | name
+- Ten Thrones | fixture | name
+- Skyspine Campaign | fixture | name
+- Throne | fixture | name
+- Thrones | fixture | name
+- Throne-bearer | fixture | name
+- Throne-bearers | fixture | name
+- Binding of Thrones | fixture | name
+- Loom of Days | fixture | name
+- Fate-Empress | fixture | name
+- Living Mountain | fixture | name
+- Jade General | fixture | name
+- Han Shuzhen | fixture | name
+- Han | fixture | name
+- Shuzhen | fixture | name
+- Tidecall | fixture | name
+- Sleepwalk | fixture | name
+- Ishani | fixture | name
+- Noonbringer | fixture | name
+- Wellspring | fixture | name
+- Seedtime | fixture | name
+- Enthroned | fixture | name
+- Awakened | fixture | name
+- Stirring | fixture | name
+- Dormant | fixture | name
+- Rooftop Garden Club | fixture | name
+- Garden Club | fixture | name
+- Names Spoken Openly | fixture | name
+- Saravant delegate | fixture | name
+- Raiment | fixture | name
+- Raiments | fixture | name
+- Named Raiment | fixture | name
+- Sovereign Raiment | fixture | name
+- Ward-plate | fixture | name
+- Knock | fixture | name
+- Seven Tolls | fixture | name
+- Toll | fixture | name
+- Tolls | fixture | name
+- Kept | fixture | name
+- Kept Knight | fixture | name
+- Kept Knights | fixture | name
+- Faceless Mantle | fixture | name
+- Dawnglass Raiment | fixture | name
+- Thornward Mail | fixture | name
+- Redwall Raiment | fixture | name
+- Daybreak Hauberk | fixture | name
+- Mirrorlace | fixture | name
+- Wingwake | fixture | name
+- Nullcrown Plate | fixture | name
+- Sepiroth's Scale | fixture | name
+- Ashmail of Kaldmark | fixture | name
+- Ashmail | fixture | name
+- Lantern Rig | fixture | name
+- Lantern rigs | fixture | name
+- Frostplate | fixture | name
+- Sunward Gilt | fixture | name
+- Greyborn Carapace | fixture | name
+- Firstplate | fixture | name
+- Pale Raiment | fixture | name
+- Hollowmane | fixture | name
+- Selenwing | fixture | name
+- Mutebell | fixture | name
+- Tallow Saint's Candle | fixture | name
+- Glassmonger's Lens | fixture | name
+- Wayfinder's Thread | fixture | name
+- Assayer's Scale | fixture | name
+- Vowsilver | fixture | name
+- Patience | fixture | name
+- Kingsrest | fixture | name
+- Keepforging | fixture | name
+- Keep | fixture | name
+- Keeps | fixture | name
+- Mending | fixture | name
+- Glasshouse Forge | fixture | name
+- Last Light | fixture | name
+- Starsteel | fixture | name
+- Thousandfold Knight | fixture | name
+- Stonewarden | fixture | name
+- Veil class | fixture | name
+- Husk class | fixture | name
+- Ravager | fixture | name
+- Ravagers | fixture | name
+- Ravager class | fixture | name
+- Wallbreaker | fixture | name
+- Wallbreakers | fixture | name
+- Colossus | fixture | name
+- Colossi | fixture | name
+- Titan | fixture | name
+- Titans | fixture | name
+- Thrennos | fixture | name
+- Drowned Bell | fixture | name
+- Grey Shepherd | fixture | name
+- Ossuary Reef | fixture | name
+- Ubrak | fixture | name
+- Silent Mountain | fixture | name
+- Lament | fixture | name
+- Hollow Gate | fixture | name
+- Titan Accord | fixture | name
+- veinspear | fixture | name
+- veinspears | fixture | name
+- Mourning | fixture | name
+- Ember stage | fixture | name
+- Argent Dawn | fixture | name
+- Gatewing | fixture | name
+- Melsche | fixture | name
+- Tenfold Covenant | fixture | name
+- Dragon of Heaven's Vault | fixture | name
+- Lintel and Lamp | fixture | name
+- Latch | fixture | name
+- Hinge | fixture | name
+- Draught | fixture | name
+- Lintel | fixture | name
+- Lampwick | fixture | name
+- Doorstop | fixture | name
+- Open House | fixture | name
+- Knock and Answer | fixture | name
+- Titanfall | fixture | name
+- Void Road | fixture | name
+- Gravemother | fixture | name
+- Cinderback | fixture | name
+- Weeping Crown | fixture | name
+- Regency Writ | fixture | name
+- Ledger of Wrongs | fixture | name
+- Patient Path | fixture | name
+- Court in Session | fixture | name
+- Masquerade | fixture | name
+- Sleepwalker | fixture | name
+- Dawn Hand | fixture | name
+- Bell Warden | fixture | name
+- Recall Step | fixture | name
+- Citation | fixture | name
+- Testimony | fixture | name
+- Back-Trail | fixture | name
+- Snare Line | fixture | name
+- Injunction | fixture | name
+- Switcheroo | fixture | name
+- Curtain Call | fixture | name
+- Lullaby Line | fixture | name
+- Paper Door | fixture | name
+- Duck Storm | fixture | name
+- First Light | fixture | name
+- Long Shadow | fixture | name
+- Green Line | fixture | name
+- Ninth Bell | fixture | name
+- Emeric Fauconier | fixture | name
+- Quillwright Lane | fixture | name
+- Lantern Ward | fixture | name
+- Bastien Ardenne | fixture | name
+- Grimwald | fixture | name
+- Long Yard | fixture | name
+- Clement Daubert | fixture | name
+- Daubert | fixture | name
+- Lance Fourteen | fixture | name
+- lowchapel | fixture | name
+- Strategy | fixture | name
+- Corporal | fixture | name
+- Margery | fixture | name
+- Tortoise | fixture | name
+- Uncle | fixture | name
+- Old Biscuit | fixture | name
+- The Bishop | fixture | name
+- Hedwig | fixture | name
+- Gardeners' Gate | fixture | name
+- Gardeners | fixture | name
+- Wick Street | fixture | name
+- Wick | fixture | name
+- Florian Eschenbach | fixture | name
+- Florian | fixture | name
+- Eschenbach | fixture | name
+- Gisela Morvaine | fixture | name
+- Gisela | fixture | name
+- Morvaine | fixture | name
+- Kennel | fixture | name
+- Marchmont | fixture | name
+- Marchmont Lance | fixture | name
+- Hob | fixture | name
+- Lindqvelle | fixture | name
+- Mathilde Lindqvelle | fixture | name
+- Lothar Pell | fixture | name
+- Lothar | fixture | name
+- Pell | fixture | name
+- Rochefort | fixture | name
+- Inspector Rochefort | fixture | name
+- Brisa | fixture | name
+- Mistress Brisa | fixture | name
+- Candlewick | fixture | name
+- Candlewick Lane | fixture | name
+- Bodil | fixture | name
+- Halla | fixture | name
+- Idris | fixture | name
+- Long Court | fixture | name
+- Code of the Ladder | fixture | name
+- Inquiry | fixture | name
+- Corwen | fixture | name
+- Odile | fixture | name
+- bell market | fixture | name
+- Isolde | fixture | name
+- Castelreigh | fixture | name
+- Hartenfels | fixture | name
+- Ostermark | fixture | name
+- Renaud | fixture | name
+- Bursar | fixture | name
+- Dietrich | fixture | name
+- Theobald | fixture | name
+- Duskwater Dyeworks | fixture | name
+- Blue Hour | fixture | name
+- Tallow Row | fixture | name
+
+## Terms
+unused
+
+## Retired names
+unused

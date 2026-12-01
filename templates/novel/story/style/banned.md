@@ -1,2 +1,0 @@
-# Banned words and phrases
-

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Track arcs and batch progress in ops/engine.json.
+"""Track arcs and batch progress in process/engine.json.
 
 Usage:
   engine_state.py show
@@ -17,7 +17,7 @@ import json
 import sys
 from pathlib import Path
 
-from common import CHAPTERS, OPS, ROOT, STORY, chapter_files, chapter_path, file_hash, load_json, module_on, next_chapter_number, save_json, setting_int
+from common import CHAPTERS, OPS, ROOT, STORY, chapter_files, chapter_path, file_hash, load_json, module_on, next_chapter_number, save_json, setting_int, RECORDS, CACHE, OUTPUT
 
 PATH = OPS / "engine.json"
 DEFAULT = {
@@ -213,7 +213,7 @@ def main():
         if not a.confirm:
             sys.exit("reset-draft moves every chapter to archive/ and resets review state; add --confirm")
         day = a.date or datetime.date.today().isoformat()
-        dest = ROOT / "archive" / f"superseded-{day}" / "chapters"
+        dest = OUTPUT / "archive" / f"superseded-{day}" / "chapters"
         dest.mkdir(parents=True, exist_ok=True)
         moved = 0
         for n, path in chapter_files():
@@ -227,9 +227,9 @@ def main():
         for arc in d["arcs"].values():
             arc["status"] = "planned"
         save(d)
-        (STORY / "variety_log.json").write_text("[]\n", encoding="utf-8")
+        (RECORDS / "variety-log.json").write_text("[]\n", encoding="utf-8")
         for name in ("ctx-cache.json", "memory.sqlite"):
-            f = OPS / name
+            f = CACHE / name
             if f.exists():
                 f.unlink()
         print(f"Draft reset: {moved} chapter file(s) archived to {dest}; review state, scores, variety log and caches cleared. Next: batch-start from chapter 1.")

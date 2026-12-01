@@ -1,5 +1,5 @@
 # Battle rules (engine rule B1; owner orders 2026-11-26 and 2026-12-01; applies to every novel)
-Fights must be clear, long enough and a climax. Part 1 is the clarity contract, part 2 is the craft (length, phases, cost). Where they disagree on length, part 2 wins. Novel-specific words (power names, a label cap) live in the novel's `story/world-lock.json` and novel.md, never here.
+Fights must be clear, long enough and a climax. Part 1 is the clarity contract, part 2 is the craft (length, phases, cost). Where they disagree on length, part 2 wins. Novel-specific words (power names, a label cap) live in the novel's `input/rules/world-lock.json` and novel.md, never here.
 
 # PART 1. CLARITY
 Owner's complaint: fights are confusing and do not feel cool. Cause: no map, mechanics explained late, long action sentences, too many actors, no visible peak. This contract is the permanent fix. The scripts are only a supporting guard (they count sentence length and crowding; they cannot tell if a fight is clear). The fight card is the real fix.

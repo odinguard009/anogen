@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """THE gate for one chapter: promote a draft into chapters/ only if every check passes (quality over speed).
 
-Usage: gate.py N [--novel SLUG]   (reads ops/rewrite-drafts/ch-NNN.md of the active novel)
+Usage: gate.py N [--novel SLUG]   (reads process/drafts/ch-NNN.md of the active novel)
        gate.py N --check          (checks chapters/chapter-NNN.md in place; changes nothing)
 Method: the old chapter is kept in memory, the draft is written in its place, the checks run on the chapter file.
 Checks: strict chapter checker (no ISSUE), rewrite guard, romance check, world check (ERROR), language-rule check (lang_check.py: ERROR; id and en only), reveal guard 1-N,
@@ -12,7 +12,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from common import REPO as ROOT, ROOT as NOVEL  # the active novel (honours --novel and ANOGEN_NOVEL)
+from common import REPO as ROOT, ROOT as NOVEL, CHAPTERS, DRAFTS  # the active novel (honours --novel and ANOGEN_NOVEL)
 from common import module_on
 
 
@@ -40,7 +40,7 @@ def extra_gates(n):
 
 
 def check_only(n):
-    target = NOVEL / "chapters" / f"chapter-{n:03d}.md"
+    target = CHAPTERS / f"chapter-{n:03d}.md"
     if not target.exists():
         sys.exit(f"no chapter: {target}")
     strict = run(["tools/check_chapter.py", str(target), "--strict"]).stdout
@@ -54,8 +54,8 @@ def main():
     n = int(sys.argv[1])
     if "--check" in sys.argv:
         return check_only(n)
-    draft = NOVEL / "ops" / "rewrite-drafts" / f"ch-{n:03d}.md"
-    target = NOVEL / "chapters" / f"chapter-{n:03d}.md"
+    draft = DRAFTS / f"ch-{n:03d}.md"
+    target = CHAPTERS / f"chapter-{n:03d}.md"
     if not draft.exists():
         sys.exit(f"no draft: {draft}")
     old = target.read_bytes() if target.exists() else None

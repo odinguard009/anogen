@@ -1,6 +1,6 @@
 # Senior novelist skills (owner order 2026-11-29; rule E7)
 
-Profile: a fiction novelist with 20 years of experience, writing a serial web novel for readers with simple English. This file lists the skills of that job and says exactly WHERE each skill is used in Anogen. It does not change the voice or the numbers: those are in `story/style/style-pack.md` (locked). Written in my own words from a web study (sources at the end).
+Profile: a fiction novelist with 20 years of experience, writing a serial web novel for readers with simple English. This file lists the skills of that job and says exactly WHERE each skill is used in Anogen. It does not change the voice or the numbers: those are in `input/style/style-pack.md` (locked). Written in my own words from a web study (sources at the end).
 
 ## Part 1. The skills (15)
 1. **Promise and genre contract.** A senior writer knows what the reader came for and delivers a piece of it in EVERY chapter. Here: power-fantasy school/war story, slow-burn romance, secrets, comedy that never breaks a serious moment.
@@ -22,13 +22,13 @@ Profile: a fiction novelist with 20 years of experience, writing a serial web no
 ## Part 2. Where each skill lives in the Anogen pipeline
 | Stage | Skills used | What the AI must do (new in 2026-11-29) |
 |---|---|---|
-| Before drafting: SCENE CARD | 1, 2, 3, 4, 10 | Write 6 short lines in your notes (not in the chapter): promise delivered; each scene's goal / obstacle / turn; the emotion beat for one other person; the hook type for the last 100 words (different from the last 3 chapters, see their `hook:` tags in `story/bible/summaries.md`); which story question closes and which opens. |
+| Before drafting: SCENE CARD | 1, 2, 3, 4, 10 | Write 6 short lines in your notes (not in the chapter): promise delivered; each scene's goal / obstacle / turn; the emotion beat for one other person; the hook type for the last 100 words (different from the last 3 chapters, see their `hook:` tags in `process/records/summaries.md`); which story question closes and which opens. |
 | Drafting | 5, 6, 7, 8, 9, 12 | Draft scene by scene (200-300 words each), in the style pack. One place, one goal, one change per scene. Start in the action. |
 | REVISION PASS 1: structure | 2, 3, 10 | Does every scene turn? Cut or merge a scene with no change. Is the hook in the last 150 words? Is a payoff owed from the last 2 chapters? |
 | REVISION PASS 2: scene and dialogue | 3, 4, 6, 9 | Each line answers the line before; voices differ; one clear body tell for a feeling of another person; no repeated gesture from the last 5 chapters. |
 | REVISION PASS 3: line | 7, 8, 12 | Plain words; short paragraphs; no cut sentences; cut filler. Run `check_chapter.py --strict`. Fix by hand. |
-| REVISION PASS 4: proofread and continuity | 11, 13 | Names, dates, powers against `canon_names.txt`, `calendar.md`, `consistency.md` 6c; read the chapter once from the top as a reader. |
-| Bookkeeping | 11, 15 | Update `state.md`, `debts.md`, `secrets.md`, `summaries.md` (with a `hook: question|threat|reveal|reversal` tag and the open questions), `canon_names.txt`. |
+| REVISION PASS 4: proofread and continuity | 11, 13 | Names, dates, powers against `bible/glossary.md`, `bible/timeline.md`, `bible/glossary.md` 6c; read the chapter once from the top as a reader. |
+| Bookkeeping | 11, 15 | Update `process/records/state.md`, `process/records/debts.md`, `secrets.md`, `process/records/summaries.md` (with a `hook: question|threat|reveal|reversal` tag and the open questions), `bible/glossary.md`. |
 | Critic (every 10 chapters) | 14, 10, 11 | Score honestly; check hook rotation across the 10 chapters, open-question count, payoffs not delayed over 2 chapters, continuity against the record. |
 | Advisor consult | 14 | Ask a stronger model to read the chapter text, not only the checker output. |
 

@@ -29,7 +29,7 @@ def main():
     conf = settings()
     folder = Path(os.path.expanduser(conf.get("output_dir", "").strip()))
     if not folder:
-        sys.exit("brief.md output_dir is empty")
+        sys.exit("output_dir is empty (set it with: novel.py set output_dir PATH)")
     ordered = [x.strip() for x in conf.get("output_formats", "epub").split(",") if x.strip()]
     files = [folder / f"arc-{k}.{x}" for x in ordered]
     missing = [str(f) for f in files if not f.exists()]

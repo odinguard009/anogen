@@ -4,7 +4,7 @@
 Usage: memory_retrieve.py [--chapter N] [--budget 4000]
 Question answered: "which older facts does the writer of chapter N need that the fixed pack does not already carry?"
 Signals (all from files already in the repo):
-  * names in the outline lines for chapters N..N+2 (only words that are in story/bible/canon_names.txt),
+  * names in the outline lines for chapters N..N+2 (only words that are in input/bible/glossary.md),
   * chapter numbers: a thread feed/plant or twist plant planned for chapters N-1..N+3 is always relevant,
   * older summaries (archive and live, before the last 3) that share 2+ of those names.
 Sources: threads.md, twists-*.md, timeline.md, summaries (archive + live). Every item shows file:line (or the chapter
@@ -14,7 +14,7 @@ Entries that do not fit the budget are listed by file:line (never dropped silent
 import argparse
 import re
 
-from common import ROOT, STORY, canon_names, next_chapter_number, read
+from common import ROOT, STORY, canon_names, next_chapter_number, read, BIBLE, RECORDS, OUTLINE
 import context_pack
 
 LINE_MAX = 330
@@ -76,22 +76,22 @@ def table_items(path, rel, n, terms, canon, field_slice):
 
 def timeline_items(n, terms, canon):
     items = []
-    p = STORY / "bible" / "timeline.md"
+    p = BIBLE / "timeline.md"
     for i, line in enumerate(read(p).splitlines(), 1):
         if line.lstrip().startswith("-"):
             overlap = line_terms(line) & terms
             if len(overlap) >= 2:
-                items.append((len(overlap), f"story/bible/timeline.md:{i}", "names: " + ", ".join(sorted(overlap)), short(line, LINE_MAX)))
+                items.append((len(overlap), f"input/bible/timeline.md:{i}", "names: " + ", ".join(sorted(overlap)), short(line, LINE_MAX)))
     return items
 
 
 def summary_items(n, terms, canon):
     texts = []
-    arch = STORY / "bible" / "archive"
+    arch = RECORDS / "archive"
     if arch.is_dir():
         for f in sorted(arch.glob("summaries-*.md")):
-            texts.append((f"story/bible/archive/{f.name}", read(f)))
-    texts.append(("story/bible/summaries.md", read(STORY / "bible" / "summaries.md")))
+            texts.append((f"process/records/archive/{f.name}", read(f)))
+    texts.append(("process/records/summaries.md", read(RECORDS / "summaries.md")))
     items = []
     for rel, txt in texts:
         for blk in re.split(r"(?m)^(?=##\s*Ch\.?\s*\d+)", txt):
@@ -107,12 +107,12 @@ def summary_items(n, terms, canon):
 def memory_lines():
     """Every line/block the retriever can return; used to measure how common each name is."""
     out = []
-    for name in ["threads.md", "timeline.md"] + [f.name for f in sorted((STORY / "bible").glob("twists-*.md"))]:
-        out += [ln for ln in read(STORY / "bible" / name).splitlines() if ln.strip()]
-    arch = STORY / "bible" / "archive"
+    for f in (RECORDS / "threads.md", BIBLE / "timeline.md", OUTLINE / "reveals.md"):
+        out += [ln for ln in read(f).splitlines() if ln.strip()]
+    arch = RECORDS / "archive"
     for f in (sorted(arch.glob("summaries-*.md")) if arch.is_dir() else []):
         out += [b for b in re.split(r"(?m)^(?=##\s*Ch\.?\s*\d+)", read(f)) if b.strip()]
-    out += [b for b in re.split(r"(?m)^(?=##\s*Ch\.?\s*\d+)", read(STORY / "bible" / "summaries.md")) if b.strip()]
+    out += [b for b in re.split(r"(?m)^(?=##\s*Ch\.?\s*\d+)", read(RECORDS / "summaries.md")) if b.strip()]
     return out
 
 
@@ -130,9 +130,8 @@ def retrieve(n, budget=3000):
     all_terms = terms_for(n)
     terms = rare_terms(all_terms, canon)
     items = []
-    items += table_items(STORY / "bible" / "threads.md", "story/bible/threads.md", n, terms, canon, slice(1, 4))
-    for f in sorted((STORY / "bible").glob("twists-*.md")):
-        items += table_items(f, f"story/bible/{f.name}", n, terms, canon, slice(1, None))
+    items += table_items(RECORDS / "threads.md", "process/records/threads.md", n, terms, canon, slice(1, 4))
+    items += table_items(OUTLINE / "reveals.md", "input/outline/reveals.md", n, terms, canon, slice(1, None))
     items += timeline_items(n, terms, canon)
     items += summary_items(n, terms, canon)
     items.sort(key=lambda x: (-x[0], x[1]))

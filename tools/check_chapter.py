@@ -8,7 +8,7 @@ import re
 import sys
 from pathlib import Path
 
-from common import (story_language, STORY, TOOLS, body_text, canon_tokens, chapter_files, clean_body, heading_issue,
+from common import (story_language, STORY, TOOLS, body_text, canon_tokens, chapter_files, clean_body, heading_issue, BIBLE, STYLE, OUTLINE,
                      novel_cfg, read, sentences, setting_int, settings, words)
 
 STOP = set("""a an the and or but if then so of to in on at by for with from as is are was were be been being
@@ -19,7 +19,7 @@ more most other some about after before above below between through during while
 
 
 def load_banned():
-    txt = read(STORY / "style" / "banned.md")
+    txt = read(STYLE / "banned.md")
     m = re.search(r"^##\s+Phrases\s*$(.*?)(?=^##\s|\Z)", txt, re.S | re.M)
     lines = m.group(1).splitlines() if m else read(TOOLS / "banned_default.txt").splitlines()
     out = []
@@ -58,7 +58,7 @@ def battle_check(num, body):
     Findings are errors for every chapter (owner order 2026-11-29: production restarted, no legacy leniency)."""
     if not num:
         return [], []
-    outline = "\n".join(read(f) for f in sorted((STORY / "outline").glob("arc-*.md")))
+    outline = "\n".join(read(f) for f in sorted((OUTLINE).glob("arc-*.md")))
     m = re.search(rf"^Ch {num} \|(.*)$", outline, re.M)
     if not m or "type: battle" not in m.group(1):
         return [], []
@@ -104,7 +104,7 @@ def plain_check(num, body):
     rid = sum(low.count(r) for r in RIDDLES)
     if rid > 1:
         found.append(f"plain: {rid} riddle replies ('That is not an answer.' type; max 1): say the meaning in plain words")
-    chars = read(STORY / "bible" / "characters.md")
+    chars = read(BIBLE / "characters.md")
     # Titles and role words are not surnames; a surname is fine once it has been linked
     # to a first name anywhere in the chapter, including inside a letter or a list.
     TITLE_WORDS = {"The", "A", "An", "Lord", "Dame", "Sir", "Lady", "Count", "Prince", "Princess", "King", "Queen", "Master", "Doctor"}
@@ -288,7 +288,7 @@ def main():
                     unk[w] = unk.get(w, 0) + 1
         fresh = [w for w, c in unk.items() if c >= 2]
         if fresh:
-            notes.append("capitalized words not in canon_names (new names must be registered): " + ", ".join(sorted(fresh)[:15]))
+            notes.append("capitalized words not in the glossary names (new names must be registered): " + ", ".join(sorted(fresh)[:15]))
 
     paras = [p for p in re.split(r"\n\s*\n", body) if p.strip()]
     dialog = sum(len(words(p)) for p in paras if p.lstrip().startswith(("\"", "“")))

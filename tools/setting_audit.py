@@ -7,7 +7,7 @@ the newest orders, and (c) the guards only read chapters or a few bible/outline 
 "ready" while style/, roles/, templates/, prompts, JSON and AGENTS.md still held the old rule.
 
 WHAT IT DOES (read-only, standard library):
-1. Rule source = story/world-lock.json (retired names, forbidden era words, banned monster names, plain-first
+1. Rule source = input/rules/world-lock.json (retired names, forbidden era words, banned monster names, plain-first
    labels, era numbers) plus canon-facts.json "retired". One list. Nothing is typed twice.
 2. Scope = EVERY live text file in the repo except history (archive/, chapters/, ops history, rename-map, the
    rule files themselves, .git, caches). Not only bible/outline.
@@ -15,7 +15,7 @@ WHAT IT DOES (read-only, standard library):
    forbidden, analog, replaces, old name). Anything else is an ERROR.
 4. Engine consistency: AGENTS.md holds factory rules E1-E11 and the novel has its novel.md; every pinned numeric
    milestone in canon-facts.json is not contradicted (canon_check does that).
-5. `--stamp` writes ops/setting-audit.json (result plus a hash of all scanned files). start.py and validate.py
+5. `--stamp` writes process/records/audit.json (result plus a hash of all scanned files). start.py and validate.py
    show whether the stamp is current. A report that says "settings ready" is void without a current PASS stamp.
 Usage: setting_audit.py [--stamp] [--quiet]   Exit 1 on any ERROR."""
 import hashlib
@@ -23,14 +23,14 @@ import json
 import re
 import sys
 
-from common import REPO, ROOT, STORY, OPS, read
+from common import REPO, ROOT, STORY, OPS, read, RULES, RECORDS
 
-SKIP_DIRS = {"sources", "tests", ".git", "__pycache__", "archive", "chapters", "out", "rewrite-drafts", "rewrite-cards", "rewrite-accept", "node_modules", ".github"}
+SKIP_DIRS = {"research", "tests", ".git", "__pycache__", "archive", "chapters", "books", "drafts", "cache", "node_modules", ".github"}
 SKIP_NAMES = {"world-lock.json", "world-lock.md", "run-log.md", "decisions.md", "blocked.md",
-              "usage.jsonl", "scores.csv", "setting-audit.json", "engine.json", "lock.json", "proposals-audit.md",
+              "usage.jsonl", "audit.json", "engine.json", "lock.json",
               "summaries.md", "canon-facts.json", "setting_audit.py", "world_check.py", "canon_check.py",
               "test_tools.py", "canon_dates.py", "canon_repair.py", "knowledge.md", "index.md",
-              "schedule.json", "ctx-cache.json"}
+              "ctx-cache.json"}
 TEXT_EXT = {".md", ".json", ".txt", ".py", ".yml", ".yaml", ".csv"}
 # A line that names a retired term is fine when it also says it is retired or explains the mapping.
 MENTION_OK = re.compile(r"retired|never (write|use|on the page)|forbidden|banned|not allowed|analog|replaces?\b|replaced|old name|"
@@ -41,7 +41,7 @@ _EXTRA = None
 def mention_ok(line):
     global _EXTRA
     if _EXTRA is None:
-        extra = json.loads(read(STORY / "world-lock.json", "{}") or "{}").get("audit", {}).get("mention_ok_extra", "")
+        extra = json.loads(read(RULES / "world-lock.json", "{}") or "{}").get("audit", {}).get("mention_ok_extra", "")
         _EXTRA = re.compile(extra, re.I) if extra else re.compile(r"(?!)")
     return bool(MENTION_OK.search(line) or _EXTRA.search(line))
 
@@ -64,8 +64,8 @@ def live_files():
 
 
 def rules():
-    lock = json.loads(read(STORY / "world-lock.json", "{}") or "{}")
-    facts = json.loads(read(STORY / "bible" / "canon-facts.json", "{}") or "{}")
+    lock = json.loads(read(RULES / "world-lock.json", "{}") or "{}")
+    facts = json.loads(read(RULES / "canon-facts.json", "{}") or "{}")
     terms = []  # (regex, why)
     for k, v in lock.get("retired_names", {}).items():
         custom = lock.get("audit", {}).get("retired_name_patterns", {}).get(k)
@@ -115,10 +115,13 @@ def check():
     for n in range(1, 12) if ag else ():
         if not re.search(rf"(?m)^- E{n}\. ", ag):
             out.append(("ERROR", "AGENTS.md", f"factory rule E{n} is missing"))
-    if ROOT != REPO and not (ROOT / "novel.md").is_file():
-        out.append(("ERROR", f"{ROOT.name}/novel.md", "the novel has no novel.md (its own locked rules)"))
+    if ROOT != REPO and not (ROOT / "input" / "novel.md").is_file():
+        out.append(("ERROR", f"{ROOT.name}/input/novel.md", "the novel has no novel.md (its own locked rules)"))
     out += name_case()
     out += factory_leaks()
+    if ROOT != REPO:
+        import layout_check
+        out += [(lv, f"{ROOT.name}/{where}", f"layout: {msg}") for lv, where, msg in layout_check.check(ROOT)]
     return out
 
 
@@ -132,7 +135,7 @@ def name_case():
         rel = p.relative_to(REPO)
         if any(part in (".git", "__pycache__", ".pytest_cache", "node_modules") for part in rel.parts):
             continue
-        if "inbox" in rel.parts and "sources" in rel.parts:  # drop folder for uploaded files: gitignored, names are the owner's
+        if "inbox" in rel.parts and "research" in rel.parts:  # drop folder for uploaded files: gitignored, names are the owner's
             continue
         if p.name != p.name.lower() and p.name not in CASE_OK:
             out.append(("ERROR", str(rel), "file or folder name must be lowercase"))
@@ -145,7 +148,7 @@ def factory_leaks():
     out = []
     novels = REPO / "novels"
     words = set()
-    for d in sorted(novels.glob("*/story/world-lock.json")) if novels.is_dir() else []:
+    for d in sorted(novels.glob("*/input/rules/world-lock.json")) if novels.is_dir() else []:
         try:
             cfg = json.loads(read(d, "{}") or "{}")
         except ValueError:
@@ -172,7 +175,7 @@ def factory_leaks():
 
 def tree_hash():
     h = hashlib.sha256()
-    for p in live_files() + [STORY / "world-lock.json", STORY / "bible" / "canon-facts.json"]:
+    for p in live_files() + [RULES / "world-lock.json", RULES / "canon-facts.json"]:
         h.update(str(p).encode())
         h.update(read(p).encode("utf-8", "ignore"))
     return h.hexdigest()[:16]
@@ -180,7 +183,7 @@ def tree_hash():
 
 def stamp_state():
     """Return ('PASS'|'FAIL'|'NONE', current?)."""
-    f = OPS / "setting-audit.json"
+    f = RECORDS / "audit.json"
     try:
         d = json.loads(read(f, "{}") or "{}")
     except ValueError:
@@ -202,7 +205,7 @@ def main():
     print(f"SETTING AUDIT: {len(errs)} error(s) in {len(live_files())} live files")
     if "--stamp" in sys.argv:
         import datetime
-        (OPS / "setting-audit.json").write_text(json.dumps({
+        (RECORDS / "audit.json").write_text(json.dumps({
             "result": "FAIL" if errs else "PASS", "errors": len(errs), "hash": tree_hash(),
             "files": len(live_files()), "date": datetime.date.today().isoformat()}, indent=1) + "\n", encoding="utf-8")
     sys.exit(1 if errs else 0)

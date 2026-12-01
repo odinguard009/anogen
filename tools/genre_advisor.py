@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Genre advisor: checks that every genre and sub-genre the owner named is really in the story plan and in each arc
-(NOT per chapter). The list lives in the novel's `story/genres.json`; this tool knows no genre by itself.
+(NOT per chapter). The list lives in the novel's `input/modules/genres/genres.json`; this tool knows no genre by itself.
 
 Levels (read-only, standard library):
-  1. STORY: every entry must have a hit in story/brief.md, story/bible/premise.md or story/outline/series.md.
+  1. STORY: every entry must have a hit in input/brief.md, input/bible/premise.md or input/outline/series.md.
   2. ARC PLAN: every entry with scope "every_arc" needs `min_hits` matching lines in each planned arc file
-     (story/outline/arc-K.md); a "some_arcs" entry (default for sub-genres) needs to appear in `min_arcs` arcs.
+     (input/outline/arc-K.md); a "some_arcs" entry (default for sub-genres) needs to appear in `min_arcs` arcs.
   3. ARC WRITTEN: only when ALL chapters of an arc exist, an "every_arc" entry needs at least `min_chapters` chapters
      of that arc with a hit. Arcs still being written are only reported as INFO (no per-chapter nagging).
 Entry fields: name, parent (genre name, for a sub-genre), terms (regex words that show it on the page or in the plan;
@@ -22,11 +22,11 @@ import re
 import sys
 from pathlib import Path
 
-from common import STORY, OPS, chapter_files, read, load_json
+from common import ROOT, STORY, OPS, chapter_files, read, load_json, BIBLE, OUTLINE, MODDIR
 
-CFG = STORY / "genres.json"
-OUTLINE = STORY / "outline"
-STORY_FILES = [STORY / "brief.md", STORY / "bible" / "premise.md", OUTLINE / "series.md"]
+CFG = MODDIR / "genres" / "genres.json"
+OUTLINE = OUTLINE
+STORY_FILES = [STORY / "brief.md", BIBLE / "premise.md", OUTLINE / "series.md"]
 
 
 def entries():
@@ -69,7 +69,7 @@ def analyse(only_arc=None):
         rx = rx_for(e)
         name = (e.get("parent", "") + " > " if e.get("parent") else "") + e["name"]
         if rx is None:
-            warns.append(f"{name}: no terms listed, the advisor cannot see it (add terms in story/genres.json)")
+            warns.append(f"{name}: no terms listed, the advisor cannot see it (add terms in input/modules/genres/genres.json)")
             continue
         scope = e.get("scope", "some_arcs" if e.get("parent") else "every_arc")
         min_hits = int(e.get("min_hits", 2))
@@ -111,7 +111,7 @@ def analyse(only_arc=None):
 def show(only_arc):
     ents, matrix, warns, info = analyse(only_arc)
     if not ents:
-        print("GENRE ADVISOR: story/genres.json has no entries; add the owner's genres with `genre_advisor.py add`.")
+        print("GENRE ADVISOR: input/modules/genres/genres.json has no entries; add the owner's genres with `genre_advisor.py add`.")
         return warns
     arcs = sorted({k for r in matrix.values() for k in r})
     if only_arc is None and arcs:
@@ -124,7 +124,7 @@ def show(only_arc):
     for i in info:
         print("INFO:", i)
     if warns:
-        print("ADVICE: for each WARNING add a scene, thread or beat of that genre to the named arc plan (outline/arc-K.md), or change `terms`/`scope` in story/genres.json if the proxy misses it.")
+        print("ADVICE: for each WARNING add a scene, thread or beat of that genre to the named arc plan (outline/arc-K.md), or change `terms`/`scope` in input/modules/genres/genres.json if the proxy misses it.")
     print(f"GENRE ADVISOR: {len(ents)} genre/sub-genre entries, {len(warns)} warning(s)")
     return warns
 
@@ -148,8 +148,9 @@ def main():
     if a.cmd == "add":
         if not a.name or not a.terms:
             sys.exit("usage: genre_advisor.py add NAME --terms 'a,b,c' [--parent P] [--scope every_arc|some_arcs]")
-        d = load_json(CFG, {"entries": []})
+        d = load_json(CFG, {"_kind": "CONFIG", "entries": []})
         d.setdefault("entries", [])
+        CFG.parent.mkdir(parents=True, exist_ok=True)
         d["entries"] = [e for e in d["entries"] if not (e["name"] == a.name and e.get("parent", "") == a.parent)]
         e = {"name": a.name, "terms": [t.strip() for t in a.terms.split(",") if t.strip()]}
         if a.parent:
@@ -163,7 +164,7 @@ def main():
         print("added:", a.name)
         if not module_on("genres"):
             import subprocess
-            subprocess.run([sys.executable, str(Path(__file__).resolve().parent / "modules.py"), "on", "genres"])
+            subprocess.run([sys.executable, str(Path(__file__).resolve().parent / "modules.py"), "on", "genres"], env=dict(__import__("os").environ, ANOGEN_NOVEL=ROOT.name))
         return
     if a.brief:
         ents, _, warns, _ = analyse()

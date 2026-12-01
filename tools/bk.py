@@ -12,8 +12,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from common import REPO as ROOT, ROOT as NOVEL  # the active novel (honours --novel and ANOGEN_NOVEL)
-BIBLE = NOVEL / "story" / "bible"
+from common import REPO as ROOT, ROOT as NOVEL, RECORDS  # the active novel (honours --novel and ANOGEN_NOVEL)
 TRAILER = os.environ.get("ANOGEN_TRAILER", "")  # the commit trailer lines the running session supplies; empty = none
 
 
@@ -37,11 +36,12 @@ def main():
         sys.exit(f"summary file must start with '## Ch {n}'")
     if "hook:" not in block:
         sys.exit("summary block needs the tag line (hook: ... | open: ... | debts: ... | knows: ... | first-use: ...)")
-    sp = BIBLE / "summaries.md"
+    sp = RECORDS / "summaries.md"
     sp.parent.mkdir(parents=True, exist_ok=True)
     old = sp.read_text(encoding="utf-8") if sp.exists() else ""
     sp.write_text(replace_summary(old, int(n), block), encoding="utf-8", newline="\n")
-    (BIBLE / "state.md").write_text(Path(statef).read_text(encoding="utf-8"), encoding="utf-8", newline="\n")
+    import layout_check
+    (RECORDS / "state.md").write_text(layout_check.with_header(Path(statef).read_text(encoding="utf-8"), "process/records/state.md"), encoding="utf-8", newline="\n")
     # E6: validate BEFORE committing; an ERROR stops the save (the files stay written, nothing is committed)
     v = subprocess.run([sys.executable, str(ROOT / "tools" / "validate.py"), f"{n}-{n}"], capture_output=True, text=True, cwd=ROOT)
     errs = [l for l in (v.stdout + v.stderr).splitlines() if "ERROR" in l and "not committed" not in l]

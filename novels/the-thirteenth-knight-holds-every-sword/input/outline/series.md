@@ -1,0 +1,63 @@
+# Series roadmap: 18 arcs, 835 chapters (owner order 2026-11-29)
+Kind: PLAN | Owns: map of arcs and the direction of the ending | Not here: per chapter -> arc-K.md
+
+Bounds: MINIMUM 600 chapters, MAXIMUM 1000 chapters. Arcs are NO LONGER fixed at 50. Each arc is planned at 25-50 chapters (`arc_min: 25`, `arc_max: 60` in brief.md). Trim an arc when its beats drag or repeat; give the room to an arc that needs it, or insert a new arc at a natural anchor. Detail: bible/arcs-1, 1b, 2, 3, 4. Outlines: outline/arc-1.md (full lines), arc-2.md and arc-3.md (compact chapter lines with hook types), arc-4.md to arc-18.md (block outlines of five chapters; the development editor expands each before production reaches it). Dates: bible/calendar.md (wins).
+
+## What changed on 2026-11-29
+- Arc 9 (Heaven Gate, 401-450) was doing two jobs. Split it at the mother-truth anchor: **Arc 9 The Vault (401-425)** and **Arc 10 The Trial (426-450)**. No plot chapter moved.
+- Old arcs 10-17 are renumbered +1 (Skyspine becomes 11, finale becomes 17, epilogue becomes 18). Their chapter numbers stay the same.
+- Old Arc 17 was 50 chapters of slice-of-life with only one fight. Trimmed to **35 chapters (801-835)**. Weddings and epilogue moved inside it: 828 / 830 / 832 / 835.
+- Total 835, inside 600-1000. Restart (2026-12-01): the old chapters 1-250 are archived and are NOT canon; production starts again at chapter 1 on the owner's writing order.
+
+## Precedence of numbers (2026-11-29)
+On CHAPTER NUMBERS, `outline/arc-N.md` wins over the bible (bible/arcs-*.md, input/style/techniques.md, input/outline/reveals.md). On WHAT HAPPENS, the bible wins. If you find a mismatch, fix the bible line to the outline number and log it in process/decisions.md. Pinned anchors listed below and in series.md always win over both.
+
+## Revision anchors (still pinned)
+- Mother's death reveal: ch 425 (Arc 9, end of the new short arc). Hints only before.
+- Eden x Lysette: Lysette confesses at ch 450; Eden confesses with his first kiss at ch 500; engagement (lamaran) at 637 (owner decisions 2026-11-30). The 600 proposal is retired.
+- Graduation ball closes Arc 4 at ch 200.
+- Invasion age 500-600 years; scale 3x Earth; population 80% Earth.
+- Battle system: FFXIV-inspired jobs + mana + per-job gauge; spirit contracts; black armor for the 13 Knights and the Tutor; job names unique.
+
+## Arc map
+| # | Chapters | Length | Title | Spine |
+|---|---|---|---|---|
+| 1 | 1-50 | 50 | The Rooftop | school + terror |
+| 2 | 51-100 | 50 | Lanterns and Ledgers | who profits from the fear |
+| 3 | 101-150 | 50 | The Assembly | thirteen nations at one table; Lysette learns the truth (140) |
+| 4 | 151-200 | 50 | Argentine | who Eden is when he stops hiding; graduation (200) |
+| 5 | 201-250 | 50 | The Teeth | hold the narrowest place; first titan |
+| 6 | 251-300 | 50 | Across the Middle Sea | take the south back; Void Host revealed (290) |
+| 7 | 301-350 | 50 | The Void's Son | tribunal, faith, embargo |
+| 8 | 351-400 | 50 | The Grey Sea | naval war; Nihl; Felix lost and found |
+| 9 | 401-425 | 25 | Heaven Gate: The Vault | entry, Vault floors 4-6, Dragon revealed, mother truth (425) |
+| 10 | 426-450 | 25 | Heaven Gate: The Trial | ten Sovereigns, trial by relics, confession (450) |
+| 11 | 451-500 | 50 | The Skyspine | dead continent, Wellspring, first green grass |
+| 12 | 501-550 | 50 | The Ten Thrones | gods in hosts; crusade ends |
+| 13 | 551-600 | 50 | The Pale | seven fronts; pole reached; proposal (after 637) |
+| 14 | 601-650 | 50 | Titanfall | retainer-led fronts; engagement (637) |
+| 15 | 651-700 | 50 | The Ledger of Souls | who owns a person; Ledger burned (700) |
+| 16 | 701-750 | 50 | The Void Road | the Emperor's court; road to the Throne |
+| 17 | 751-800 | 50 | Eden | finale; Wound closed; the Door given up |
+| 18 | 801-835 | 35 | Names Spoken Openly | trimmed epilogue: festival, three weddings, greening Pale |
+
+Short arcs are deliberate, not filler: 25 chapters each for the two Heaven Gate movements (the vault and the trial are different kinds of story), 35 for the epilogue (no second long slice-of-life arc). Future insertions go at arc boundaries (for example between 12 and 13) and must keep the total inside 600-1000.
+
+## Rules
+- Time and graduation: all dates in bible/calendar.md (wins). Close third person (profile.md). Labels **[Name]**.
+- Enemy type changes each arc. Eden is overpowered; tension is path and price, never a fake last-second rescue.
+- Battles ~30% flex, 35% puzzle, 25% strained, 10% costly per arc; 2-4 earned aura moments per arc.
+- Every fight debuts a new trick; calm style grows into team command; armor about every 10 chapters; titans in war arcs.
+- Ten gods in mortal hosts; Eden carries Melchsee and Sepiroth. 39 twists planted at least 10 chapters ahead.
+- A light comic chapter every 5-8 chapters, never inside a key emotional or tense scene. Short arcs get fewer, not denser, light chapters.
+- Politics: stakes, clock, rule, traps. Human reactions; no slap-face loops.
+- Every arc ends with a Resolution and a Hook; threads fed every <=40 chapters (process/records/threads.md).
+
+## Three couples (bible/relationships.md)
+- Eden and Lysette: roof dance (26), rupture (141), names (198), forgetting (420-445), confessions (450 Lysette; 500 Eden with first kiss), engagement (637), wedding (832).
+- Valerius and Ishani: meet (131), clauses (520), dream war (550-585), wedding (830).
+- Felix and Seraphine: first laugh (147), lost at sea (382-397), confession (466), wedding (828).
+- Support: Rowan and Clara.
+
+## Ending
+Ending, Keeping and Beginning close the Wound; Kaurveth ends through Kell; Valerius binds Vehra; Melchsee finishes. Eden gives up the Door, keeps the Gate: a man who is seen; the Pale greens. Epilogue on the roof garden (835).

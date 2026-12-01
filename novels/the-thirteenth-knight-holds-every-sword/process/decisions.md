@@ -398,3 +398,6 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - Knowledge ledger kept under its 5200-char cap (5016).
 - Not verified: arcs 1-5 chapter lines were scanned by script and grep, not read in full; arcs 10-18 skimmed; romance_check still warns on 6 milestones until chapters exist.
 - Flagged to owner, not changed: ch 1 says "two hundred years" for Hallowcrest while canon says about 400 (needs an explicit rewrite order).
+
+## 2026-12-01 Chapter 1 canon fix (owner order: "Turuti canon")
+- output/chapters/chapter-001.md: "two hundred years" -> "four hundred years" for Hallowcrest (bible: founded BR 288, about 400 years ago). One word changed; word count effect none.

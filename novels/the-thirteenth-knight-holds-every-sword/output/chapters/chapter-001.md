@@ -6,7 +6,7 @@ The sign on the roof door was black, with white letters. ROOF CLOSED TO STUDENTS
 
 Eden had slept behind that sign for sixty-one mornings.
 
-It was the second of November, a little after nine in the morning. Thin autumn sun lay on the roof of the Old Observatory, five floors above the yard of Hallowcrest Royal Academy. It was the king's school, where young knights and mages learned their trade, and it had stood on that hill for two hundred years. Past the roof edge the capital ran all the way to the river, so far that the morning train on the veinline looked as small as a pencil.
+It was the second of November, a little after nine in the morning. Thin autumn sun lay on the roof of the Old Observatory, five floors above the yard of Hallowcrest Royal Academy. It was the king's school, where young knights and mages learned their trade, and it had stood on that hill for four hundred years. Past the roof edge the capital ran all the way to the river, so far that the morning train on the veinline looked as small as a pencil.
 
 Nobody else was up there. There was a dwarf apple tree, four herb beds and a broken telescope as long as a boat. The grass was green. On every other roof in the city it had gone brown a month ago.
 

@@ -388,3 +388,13 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - Plot hole found and fixed: Assembly votes of 14-9, 14-10 and 9-24 were impossible (13 voting nations). Ch 301, 341 and 349 now use counts out of 13.
 - Ch 290 "the shore is ash" changed to "burnt black" (the word ash is reserved for the Ashen Crowns).
 - Checked: the Sandneck bargain (arc 6), the Volkhovar embargo (arc 7), the Isthmus Company (arcs 8, 11), Orduhan cavalry (arc 14) fit the new pattern. Not verified: arcs 10-18 lines were scanned by nation name only, not read in full.
+
+## 2026-12-01 Pre-chapter plot-hole audit (owner order: "cek lagi plotline ... sebelum kita mengerjakan bab")
+- Reveal-guard: Rowan Lirenne first_allowed 107, Merrow regent 149; outline lines in arcs 1-3 that named them earlier were reworded (ch 110/133/137/145 and arc-1 ch 6/15/27/44).
+- Hald opens as the Seventh Pillar at ch 80 (arc 2); Teth debut moved to ch 80 in systems.md. Ch 94: PM Marrick reads the cabinet's draft, the king signs.
+- Era sweep (both "too modern" and "too old"): courier by car, mana press, TV and camera rows modernised.
+- Arc 7 timing: tribunal opens ch 328 (30 Jan PR 116); ch 324 is a preliminary hearing; ch 306 reason is the Assembly vote, not a vague writ; "seven to six" (ch 341) and "four for, nine against" (ch 349) are counts out of 13.
+- Arc 8 ch 394 (Nihl woke half the Legion through [Nihra]); arc 9 ch 424 pairs as spoken memory; arcs 11/12/17/18 Clara middle name, Valerius inner war (545), Pillars freed 795-796, feast 824, double wedding 830.
+- Knowledge ledger kept under its 5200-char cap (5016).
+- Not verified: arcs 1-5 chapter lines were scanned by script and grep, not read in full; arcs 10-18 skimmed; romance_check still warns on 6 milestones until chapters exist.
+- Flagged to owner, not changed: ch 1 says "two hundred years" for Hallowcrest while canon says about 400 (needs an explicit rewrite order).

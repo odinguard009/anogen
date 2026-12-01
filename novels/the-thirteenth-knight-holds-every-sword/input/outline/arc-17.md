@@ -4,7 +4,7 @@
 
 Central question: what should end, what should be kept, what should begin?
 Enemy: Vehra and Kaurveth's body, both reaching for the empty throne through Kell.
-RESOLUTION (ch 800): the Wound is closed (Ending, Keeping and Beginning: Eden and Lysette); Kaurveth ends through Kell's choice; Valerius binds Vehra to time without power over mortals; Melsche finishes; Myrrhen accepts Eden; the vow is spoken. Cost: Eden gives up the Door and the Thirteen Pillars, who sleep with honour.
+RESOLUTION (ch 800): the Wound is closed (Ending, Keeping and Beginning: Eden and Lysette); Kaurveth ends through Kell's choice; Valerius binds Vehra to time without power over mortals; Melsche finishes; Myrrhen accepts Eden; the vow is spoken. Cost: Eden gives up the Door; the Thirteen Pillars are freed from it and sleep with honour at their farewell feast (824, arc 18).
 HOOK: a quiet one: "So. What now?" (htype: question), leading to the weddings.
 
 Fixed anchors: 770 Vehra's threads (strained) | 780 Myrrhen speaks through Clara | 782-786 Hollow Gate titan | 785-790 Kaurveth's body (strained) | 786-790 Kaurveth's body in the field | 790 Gorrath wakes from the Void road; Kell chooses to give Kaurveth an ending (a want fulfilled); Eden speaks to the god of Want as an equal (aura) | 793 Valerius binds Vehra to time | 795 the Tutor finishes; Myrrhen accepts Eden; the last keepsake through Aster and Sevar (795-796, costly: the Door given up) | 798 vow with middle names (no aura, by design) | 800 epilogue of the war.
@@ -18,7 +18,7 @@ Block 776-780 | Beat: Myrrhen speaks through Clara (780); the Wellspring is the 
 Block 781-785 | Beat: Hollow Gate titan (782-786). Payoff: the gate is cleared.
 Block 786-790 | Beat: Kaurveth's body (786-790, strained); Gorrath wakes (790); Kell chooses to give Kaurveth an ending; Eden speaks to the god of Want as an equal (aura: Kell weeps). Payoff: Want is fulfilled, not killed.
 Block 791-795 | Beat: Valerius binds Vehra to time (793); the Tutor finishes (795); Myrrhen accepts Eden. Payoff: only the Wound is left.
-Block 796-800 | Beat: the last keepsake through Aster and Sevar (795-796): Eden gives up the Door and the Thirteen Pillars sleep with honour; Ending, Keeping and Beginning close the Wound; the vow with middle names (798, no aura); the quiet question "So. What now?" (800). Payoff: the war is over.
+Block 796-800 | Beat: the last keepsake through Aster and Sevar (795-796): Eden gives up the Door and the Thirteen Pillars are freed from it (they sleep with honour at the feast of 824); Ending, Keeping and Beginning close the Wound; the vow with middle names (798, no aura); the quiet question "So. What now?" (800). Payoff: the war is over.
 
 Battle mix (aim): strained 770, 785-790; costly 795-796.
 Aura: 790. None at 798, by design.

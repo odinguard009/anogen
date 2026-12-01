@@ -272,7 +272,7 @@ The registry cannot read beings it did not birth. Eden sees the Pillars' roles o
 | Vesk | [Mott] | steps into an enemy's shadow and wears it | gives false orders in their voice | breaks if the real one speaks | ch 22 |
 | Gorrath | [Brunn] | tower shield set on stone, body behind it | nothing passes for one push | does not move while holding | ch 8 |
 | Mirelle | [Sile] | a long thin blade up through a small door | one silent killing stroke | only through a door Eden opens | ch 8 |
-| Hald | [Teth] | a shot into one shadow, out of another | hits from the wrong side | counts every shot; needs two shadows | ch 84 |
+| Hald | [Teth] | a shot into one shadow, out of another | hits from the wrong side | counts every shot; needs two shadows | ch 80 |
 | Sefa | [Vaun] | folding chain-compass snaps open | links two far shadows | long setup | ch 242 |
 | Lysandre | [Ama] | hooked staff on Eden's shoulder | lifts the Chill mid-fight | can do it once a day | ch 302 |
 | Kaedros | [Druk] | war hammer, a running jump | breaks a wall section | loud; leaves him open | ch 352 |

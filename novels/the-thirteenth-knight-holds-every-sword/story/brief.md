@@ -43,7 +43,7 @@ novel_max_chapters: 1000
 - Detailed, exciting, varied. Different tactic, terrain and stake each time.
 - Eden commands shadow soldiers like a general (Holy Emperor-style structure); see power-system.md 15b. No human is killed by them.
 - Lysette fights with TWO SHORT GUNS, not batons (owner order 2026-11-29). **[Rill]** places a heavy slug where Witness showed the spot; the gun never decides the fight.
-- Exa opens into a TALL IXA-style shield, not a round one. Owner additions: story/bible/INDEX.md; gear: story/bible/gear.md; enemies: story/bible/enemies.md; letters and grammar: story/style/capitalization.md.
+- Exa opens into a TALL IXA-style shield, not a round one. Owner additions: story/bible/index.md; gear: story/bible/gear.md; enemies: story/bible/enemies.md; letters and grammar: story/style/capitalization.md.
 
 ## Premise, protagonist and world (settled)
 - Premise / seed idea: Owner's idea, developed in story/bible/premise.md and story/outline/series.md (invaded 3x-Earth world, Hallowcrest academy, secret Thirteenth Vigil).

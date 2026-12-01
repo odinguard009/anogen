@@ -2,7 +2,7 @@
 
 
 
-> STATUS (2026-11-29): COMPACT CHAPTER LINES. Every line has goal, conflict, payoff, hook, `htype` (hook type, rotated, checked by validate.py), pov and type; fights carry a `card:`. The writer builds the full scene card (engine/CRAFT-SKILLS.md) when drafting. Before a batch reaches this arc the development editor re-reads each line against the REAL text of the chapters before it (names, wounds and promises must match) and fixes the line. Never write from a stale line (rule E7).
+> STATUS (2026-11-29): COMPACT CHAPTER LINES. Every line has goal, conflict, payoff, hook, `htype` (hook type, rotated, checked by validate.py), pov and type; fights carry a `card:`. The writer builds the full scene card (engine/craft-skills.md) when drafting. Before a batch reaches this arc the development editor re-reads each line against the REAL text of the chapters before it (names, wounds and promises must match) and fixes the line. Never write from a stale line (rule E7).
 
 
 

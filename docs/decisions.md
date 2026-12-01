@@ -1,7 +1,7 @@
 # Factory decisions (changes to the engine that serve every novel)
 A change to tools/, engine/, roles/, templates/ or AGENTS.md is logged here; a change to one novel is logged in that novel's `ops/decisions.md`. One line: date, what, why.
 
-- 2026-12-01 Factory refactor (owner order: do all review suggestions and separate the engine from the novels so several titles can be worked on). Rules renumbered E1-E11 (factory) and N1-N11 (per novel, in `novels/<slug>/NOVEL.md`). Two roles (planner, writer). The 10-chapter critic gate, the batch prompts and eight tools were removed; `gate.py` (one check per chapter) and `bk.py` (one record per chapter, validate before commit) replace them. Any tool takes `--novel <slug>`; `ANOGEN_LOCK_SCOPE=novel` gives one lock per novel. `setting_audit.py` fails if a factory file names any novel's cast or enemy. The full old-to-new setting map and the file list are in `novels/the-thirteenth-knight-holds-every-sword/ops/decisions.md` (entries dated 2026-12-01).
+- 2026-12-01 Factory refactor (owner order: do all review suggestions and separate the engine from the novels so several titles can be worked on). Rules renumbered E1-E11 (factory) and N1-N11 (per novel, in `novels/<slug>/novel.md`). Two roles (planner, writer). The 10-chapter critic gate, the batch prompts and eight tools were removed; `gate.py` (one check per chapter) and `bk.py` (one record per chapter, validate before commit) replace them. Any tool takes `--novel <slug>`; `ANOGEN_LOCK_SCOPE=novel` gives one lock per novel. `setting_audit.py` fails if a factory file names any novel's cast or enemy. The full old-to-new setting map and the file list are in `novels/the-thirteenth-knight-holds-every-sword/ops/decisions.md` (entries dated 2026-12-01).
 
 ## 2026-12-01 engine/novel separation, round 2
 - Novel-only checks (calendar) moved out of tools/ into `novels/<slug>/checks/`; the engine loads them through `tools/novel_checks.py` (plugin entry `run()`); a novel without `checks/` adds nothing. canon_check.py calls it.
@@ -18,5 +18,8 @@ A change to tools/, engine/, roles/, templates/ or AGENTS.md is logged here; a c
 - story/modules.json (per novel) lists optional tools; common.module_on() gates genre_check, genre_advisor, romance_check, their context-pack sections and rewrite-card lines. Template novel orders nothing. tools/modules.py list|on|off. The genre tools cover the 8 genres of the first novel only; a novel with a new genre gets a new tool built first.
 
 ## 2026-12-01 plan: standard files per group
-- docs/PLAN-standard-files.md: DRAFT plan (nothing moved) for fixed files and fixed section headings in INPUT, PROCESS, OUTPUT; awaits owner decisions A-E.
+- docs/plan-standard-files.md: DRAFT plan (nothing moved) for fixed files and fixed section headings in INPUT, PROCESS, OUTPUT; awaits owner decisions A-E.
 - 2026-12-01 plan v2 (generic slots by content kind, advisor-reviewed twice); novel ops/migration-map.md lists every current file's destination (script-checked, 108/108). Still a draft; decisions A-F open.
+
+## 2026-12-01 lowercase names (owner order)
+- Every file and folder name is lowercase (readme.md, novel.md, index.md, engine/writer-guide.md, engine/craft-skills.md, docs/story_memory_engine.md, novels/active). Exceptions: AGENTS.md and CLAUDE.md, because AI tools look for exactly those names. Enforced by setting_audit name_case(). Style locks re-hashed.

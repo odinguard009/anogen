@@ -13,7 +13,7 @@ WHAT IT DOES (read-only, standard library):
    rule files themselves, .git, caches). Not only bible/outline.
 3. A line may mention a retired term only if the same line says why (marker words such as retired, never,
    forbidden, analog, replaces, old name). Anything else is an ERROR.
-4. Engine consistency: AGENTS.md holds factory rules E1-E11 and the novel has its NOVEL.md; every pinned numeric
+4. Engine consistency: AGENTS.md holds factory rules E1-E11 and the novel has its novel.md; every pinned numeric
    milestone in canon-facts.json is not contradicted (canon_check does that).
 5. `--stamp` writes ops/setting-audit.json (result plus a hash of all scanned files). start.py and validate.py
    show whether the stamp is current. A report that says "settings ready" is void without a current PASS stamp.
@@ -29,7 +29,7 @@ SKIP_DIRS = {"tests", ".git", "__pycache__", "archive", "chapters", "out", "rewr
 SKIP_NAMES = {"world-lock.json", "world-lock.md", "run-log.md", "decisions.md", "blocked.md",
               "usage.jsonl", "scores.csv", "setting-audit.json", "engine.json", "lock.json", "proposals-audit.md",
               "summaries.md", "canon-facts.json", "setting_audit.py", "world_check.py", "canon_check.py",
-              "test_tools.py", "canon_dates.py", "canon_repair.py", "knowledge.md", "INDEX.md",
+              "test_tools.py", "canon_dates.py", "canon_repair.py", "knowledge.md", "index.md",
               "schedule.json", "ctx-cache.json"}
 TEXT_EXT = {".md", ".json", ".txt", ".py", ".yml", ".yaml", ".csv"}
 # A line that names a retired term is fine when it also says it is retired or explains the mapping.
@@ -110,14 +110,30 @@ def check():
                 m = rx.search(line)
                 if m and not mention_ok(line):
                     out.append(("ERROR", f"{rel}:{i}", f"{why}: ...{line[max(0, m.start()-30):m.end()+30].strip()}..."))
-    # factory rules E1..E11 must all be in AGENTS.md; the active novel must have its own NOVEL.md
+    # factory rules E1..E11 must all be in AGENTS.md; the active novel must have its own novel.md
     ag = read(REPO / "AGENTS.md")
     for n in range(1, 12) if ag else ():
         if not re.search(rf"(?m)^- E{n}\. ", ag):
             out.append(("ERROR", "AGENTS.md", f"factory rule E{n} is missing"))
-    if ROOT != REPO and not (ROOT / "NOVEL.md").is_file():
-        out.append(("ERROR", f"{ROOT.name}/NOVEL.md", "the novel has no NOVEL.md (its own locked rules)"))
+    if ROOT != REPO and not (ROOT / "novel.md").is_file():
+        out.append(("ERROR", f"{ROOT.name}/novel.md", "the novel has no novel.md (its own locked rules)"))
+    out += name_case()
     out += factory_leaks()
+    return out
+
+
+CASE_OK = {"AGENTS.md", "CLAUDE.md"}   # entry files whose exact names AI tools look for
+
+
+def name_case():
+    """Every file and folder name is lowercase (owner order 2026-12-01); only the two tool entry files keep capitals."""
+    out = []
+    for p in REPO.rglob("*"):
+        rel = p.relative_to(REPO)
+        if any(part in (".git", "__pycache__", ".pytest_cache", "node_modules") for part in rel.parts):
+            continue
+        if p.name != p.name.lower() and p.name not in CASE_OK:
+            out.append(("ERROR", str(rel), "file or folder name must be lowercase"))
     return out
 
 

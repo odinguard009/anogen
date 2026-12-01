@@ -7,8 +7,8 @@ Goal: turn the owner's ideas into the novel's story pack, arc plans and outline 
 - Before an arc: plan it. When the novel's inbox has ideas: place them.
 
 ## Steps
-1. Read the novel's `NOVEL.md` (its locked rules), `story/brief.md`, `story/world-lock.md`, `story/inbox.md`, `story/bible/INDEX.md`, and only the bible files the plan needs.
-2. New story: write premise, characters, world, `story/outline/series.md` (ending direction, major twists with planted-by chapters, romance arc), `story/names.md`, `story/bible/canon_names.txt`, and the novel's `NOVEL.md` from `templates/novel/NOVEL.md`.
+1. Read the novel's `novel.md` (its locked rules), `story/brief.md`, `story/world-lock.md`, `story/inbox.md`, `story/bible/index.md`, and only the bible files the plan needs.
+2. New story: write premise, characters, world, `story/outline/series.md` (ending direction, major twists with planted-by chapters, romance arc), `story/names.md`, `story/bible/canon_names.txt`, and the novel's `novel.md` from `templates/novel/novel.md`.
 3. Arc plan: `story/outline/arc-K.md`, one line per chapter, exactly this format:
    `Ch N | goal: ... | conflict: ... | payoff: ... | hook: ... | htype: question|threat|reveal|reversal | pov: <name> | type: battle|emotional|mystery|comic|quiet|twist`
    Battle lines also carry `card: place=...; foe=...; stakes=...; clock=...; beats=bait>ahead>turn>finish>witness; phases=probe>escalate>low>turn>finish>aftermath; cost=...; new=<one mechanic>` (engine/battle.md).
@@ -20,7 +20,7 @@ Goal: turn the owner's ideas into the novel's story pack, arc plans and outline 
 8. Each arc plan states its resolution (question answered, problem resolved, emotional payoff) and its hook into the next arc.
 9. Then `python3 tools/save.py "plan: arc K" --trailer "..."`.
 
-Novel-specific planning rules (romance stages, genre windows, reveal ladder) are in the novel's `NOVEL.md`; obey them.
+Novel-specific planning rules (romance stages, genre windows, reveal ladder) are in the novel's `novel.md`; obey them.
 
 ## Genre check (owner order 2026-12-01; only if the novel ordered the `genres` tool in story/modules.json)
 The owner's genres and sub-genres are listed in the novel's `story/genres.json` (add one: `python3 tools/genre_advisor.py add NAME [--parent GENRE] --terms "a,b,c"`; the terms are proxies you choose and tell the owner about). After planning or changing any arc run `python3 tools/genre_advisor.py`: it shows every genre against every arc and warns where a genre is missing from the story plan, an arc plan, or a fully written arc. Fix each warning by planning a scene or thread of that genre in that arc, or correct the terms. It is checked per arc, never per chapter, and never blocks a commit.

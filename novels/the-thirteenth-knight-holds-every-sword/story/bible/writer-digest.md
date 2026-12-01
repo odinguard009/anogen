@@ -13,7 +13,7 @@ MANA (fuel) -> AURA (body field) -> TENET (one unique power) -> CLASS/JOB (regis
 - Door = the Shadow Legions: he commands shadow knights (starts: up to 40; mass waking 10,000 at ch 248; nine legions of about a million in the full plan). Needs a shadow big enough; costs mana per minute; they never kill humans, they disarm and wall off; light kills the exit; the Frost follows deep use. Shadow doors on the page are the army's exits.
 - Gate = the Vault: he summons any weapon, armor or relic stored in the Sepiroth Vault. Needs the weapon's name (met in the dream Vault); it may refuse a bad cause; each held relic drains him; overdraw gives fever and nosebleed. Lending needs the person's middle name.
 - Army holds the field; the Vault gives the one right weapon. Neither is a level.
-- Exa opens into a TALL flat black shield, not round (IXA-style; INDEX.md point 1). Thessa is the round shield.
+- Exa opens into a TALL flat black shield, not round (IXA-style; index.md point 1). Thessa is the round shield.
 - Command moves (15b): Pin, Cut the line, Wall, Bait, Carry. One new move per fight, plain first-use sentence, no human kills by the soldiers. Eden is a general first.
 
 ## Armor

@@ -4,7 +4,7 @@
   novel.py list                         all novels, marking the active one
   novel.py new <slug> --title "..."     create novels/<slug>/ from templates/novel/ (and make it active)
                                         [--style-from <slug>] copies another novel's style profile (optional)
-  novel.py use <slug>                   make a novel the active one (written to novels/ACTIVE)
+  novel.py use <slug>                   make a novel the active one (written to novels/active)
   novel.py status                       the active novel and its progress
 
 The scheduler/agents always work on the active novel only. Standard library only.
@@ -46,7 +46,7 @@ def cmd_list(_):
 def cmd_use(a):
     if not SLUG_RE.match(a.slug) or not (NOVELS / a.slug).is_dir():
         sys.exit(f"ERROR: no novel '{a.slug}'. Existing: {', '.join(slugs()) or '(none)'}")
-    write(NOVELS / "ACTIVE", a.slug + "\n")
+    write(NOVELS / "active", a.slug + "\n")
     print(f"Active novel: {a.slug}  ({title_of(a.slug)})")
 
 
@@ -66,7 +66,7 @@ def cmd_new(a):
     write(brief, read(brief).replace("{{TITLE}}", a.title))
     if a.style_from:
         shutil.copyfile(NOVELS / a.style_from / "story" / "style" / "profile.md", dest / "story" / "style" / "profile.md")
-    write(NOVELS / "ACTIVE", a.slug + "\n")
+    write(NOVELS / "active", a.slug + "\n")
     print(f"Created novels/{a.slug} (title: {a.title}); it is now the active novel.")
 
 

@@ -84,7 +84,7 @@ Rule: write one plain sentence of what the reader can see at first use. After th
 | **Form / [Unbind]** | "A bell rang once, far away. For one breath the rule around him changed." | "his Form" | the Full Form needs the middle name spoken aloud; Warrant does not |
 | **black soldiers** (Eden) | "Three dark figures stood up out of the shadow. A white thread showed where a face should be. They made no sound." | "the dark figures", "the black soldiers" | mana each minute; never kill humans; strong light closes the exit |
 
-Never describe a power only by mood words such as "cold", "shadow", "thick air", "frosted over". Show the object, the movement, and the result. The 2026-11-29 additions (Exa's tall shield, job gauge, grey-eye tell, Form ladder, legion command, enemy layers, capitalization) are indexed in `INDEX.md`; gear in `gear.md`; enemies in `enemies.md`; letters and grammar in `story/style/capitalization.md`.
+Never describe a power only by mood words such as "cold", "shadow", "thick air", "frosted over". Show the object, the movement, and the result. The 2026-11-29 additions (Exa's tall shield, job gauge, grey-eye tell, Form ladder, legion command, enemy layers, capitalization) are indexed in `index.md`; gear in `gear.md`; enemies in `enemies.md`; letters and grammar in `story/style/capitalization.md`.
 
 ## 6d. Rule for all future chapters
 

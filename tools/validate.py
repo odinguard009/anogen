@@ -7,7 +7,7 @@ decides), INFO (facts for the audit). It never edits canon or chapters. Exit cod
 Covers: file integrity (exists, not empty, complete ending, heading, word range, summary, outline, scores row), structure
 (JSON files parse, chapter numbering has no gaps or duplicates, no duplicate summaries or score rows), story data (open debts
 with no due chapter or overdue, capitalized names in the chapters that are not in canon_names.txt), git state, backup state,
-and context-cache integrity. Not covered (needs structured story data, see docs/STORY_MEMORY_ENGINE.md): character status
+and context-cache integrity. Not covered (needs structured story data, see docs/story_memory_engine.md): character status
 changes without an event, timeline contradictions.
 """
 import csv
@@ -164,7 +164,7 @@ def check(lo, hi):
         for msg in htype_problems(read(f), f.name):
             add('ERROR', 'hooks', msg)
 
-    # arc length and novel total policy (owner order 2026-11-29, NOVEL.md N8)
+    # arc length and novel total policy (owner order 2026-11-29, novel.md N8)
     try:
         amin, amax = setting_int("arc_min"), setting_int("arc_max")
         nmin, nmax = setting_int("novel_min_chapters"), setting_int("novel_max_chapters")

@@ -18,7 +18,7 @@ TOOLS = Path(__file__).resolve().parent
 
 def _src():
     """Folder holding the real story files the tests copy (the active novel, or the repo itself in the flat layout)."""
-    act = TOOLS.parent / "novels" / "ACTIVE"
+    act = TOOLS.parent / "novels" / "active"
     return TOOLS.parent / "novels" / act.read_text().strip() if act.exists() else TOOLS.parent
 
 
@@ -381,7 +381,7 @@ def novel_tests():
     check("novel: tools refuse to run with no active novel (clear message)", rc != 0 and "no active novel" in o, o)
     rc, o = nrun("novel.py", "new", "alpha-saga", "--title", "Alpha Saga")
     check("novel: new creates folder from template and activates it", rc == 0 and (repo / "novels/alpha-saga/story/brief.md").exists()
-          and (repo / "novels/ACTIVE").read_text().strip() == "alpha-saga", o)
+          and (repo / "novels/active").read_text().strip() == "alpha-saga", o)
     check("novel: title written into brief", "title: Alpha Saga" in (repo / "novels/alpha-saga/story/brief.md").read_text())
     rc, o = nrun("novel.py", "new", "alpha-saga", "--title", "again")
     check("novel: new refuses an existing slug", rc != 0, o)
@@ -399,7 +399,7 @@ def novel_tests():
     rc, o = nrun("novel.py", "use", "nope")
     check("novel: use refuses an unknown novel", rc != 0, o)
     rc, o = nrun("novel.py", "use", "alpha-saga")
-    check("novel: use switches the active novel", rc == 0 and (repo / "novels/ACTIVE").read_text().strip() == "alpha-saga", o)
+    check("novel: use switches the active novel", rc == 0 and (repo / "novels/active").read_text().strip() == "alpha-saga", o)
     rc, o = nrun("novel.py", "new", "gamma", "--title", "Gamma", "--style-from", "missing")
     check("novel: --style-from an unknown novel is refused and creates nothing", rc != 0 and not (repo / "novels/gamma").exists(), o)
     (repo / "novels/alpha-saga/story/style/profile.md").write_text("# custom style\n")
@@ -424,8 +424,10 @@ def novel_tests():
     check("novel: default per-novel lock lets two novels be written at once, but never the same novel twice", rc == 0 and rc2 == 0 and rc3 == 3, o + o2 + o3)
     nrun("lock.py", "release", "write", "--owner", "w", novel="alpha-saga")
     nrun("lock.py", "release", "write", "--owner", "w2", novel="beta-tale")
-    check("novel: new novel gets NOVEL.md from the template", (repo / "novels/beta-tale/NOVEL.md").exists())
-    (repo / "novels/ACTIVE").write_text("ghost\n")
+    import setting_audit as _sa
+    check("naming: the repo has no file or folder name with capitals (except AGENTS.md, CLAUDE.md)", not _sa.name_case(), str(_sa.name_case()[:3]))
+    check("novel: new novel gets novel.md from the template", (repo / "novels/beta-tale/novel.md").exists())
+    (repo / "novels/active").write_text("ghost\n")
     rc, o = nrun("status.py")
     check("novel: ACTIVE pointing at a missing novel fails clearly", rc != 0 and "not found" in o, o)
     # chapter heading format (owner order 2026-11-25): "# Chapter N: Title"
@@ -1025,9 +1027,9 @@ def main():
     # lock check: the style pack and the locked setting must not be silently removed
     _sp = (TOOLS.parent / "novels" / "the-thirteenth-knight-holds-every-sword" / "story" / "style" / "style-pack.md").read_text(encoding="utf-8")
     assert "LOCKED" in _sp and "## 8. Hard syntax rules" in _sp, "style-pack.md lock header and section 8 must stay"
-    assert (TOOLS.parent / "engine" / "CRAFT-SKILLS.md").is_file(), "engine/CRAFT-SKILLS.md must stay"
+    assert (TOOLS.parent / "engine" / "craft-skills.md").is_file(), "engine/craft-skills.md must stay"
     _ag = (TOOLS.parent / "AGENTS.md").read_text(encoding="utf-8")
-    assert "- E7. STYLE" in _ag and "CRAFT-SKILLS" in _ag, "AGENTS.md rule E7 (style lock) must stay"
+    assert "- E7. STYLE" in _ag and "craft-skills" in _ag, "AGENTS.md rule E7 (style lock) must stay"
     print("  ok style pack lock")
 
     # style lock: tampering with the locked files is detected; the reading-grade guard is never an ERROR

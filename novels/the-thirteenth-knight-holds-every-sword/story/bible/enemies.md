@@ -15,7 +15,7 @@ There are three enemy layers. They work together, but the reader must never mix 
 
 ## Layer 2: the monster invader
 
-These are the Hush and its Hushborn. The public does NOT know they wear human faces (see `INDEX.md` point 7).
+These are the Hush and its Hushborn. The public does NOT know they wear human faces (see `index.md` point 7).
 
 | Kind | Plain sentence at first use | Obstacle | Limit |
 |---|---|---|---|

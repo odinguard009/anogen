@@ -19,7 +19,7 @@ def _resolve():
     ENGINE   engine-level shared files (prices.json)
     LOCK_DIR where the lock lives (per novel by default; novels/ with ANOGEN_LOCK_SCOPE=global)
     ANOGEN_ROOT (tests, scratch copies) wins and keeps the old flat layout: everything under that folder.
-    Otherwise: ANOGEN_NOVEL, then novels/ACTIVE; a repo with no novels/ folder keeps the old flat layout.
+    Otherwise: ANOGEN_NOVEL, then novels/active; a repo with no novels/ folder keeps the old flat layout.
     """
     if "--novel" in sys.argv:  # any tool: `--novel <slug>` selects the novel for this run (also passed to child tools)
         i = sys.argv.index("--novel")
@@ -35,7 +35,7 @@ def _resolve():
     engine = repo / "engine"
     if not novels.is_dir():
         return repo, repo, repo / "ops", repo / "ops", ""
-    slug = (os.environ.get("ANOGEN_NOVEL") or read(novels / "ACTIVE")).strip()
+    slug = (os.environ.get("ANOGEN_NOVEL") or read(novels / "active")).strip()
     if not slug:
         return repo, novels / "_none", engine, novels, "no active novel: run `python3 tools/novel.py use <slug>` (see `novel.py list`)"
     if not SLUG_RE.match(slug) or not (novels / slug).is_dir():

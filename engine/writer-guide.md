@@ -11,7 +11,7 @@ A story that is **very easy and fast to read** (A1-A2 English; B1 is already too
 3. NEVER cut a sentence in the middle. NEVER put a period inside a sentence. Never fix length by splitting with a script.
 4. Everyday words only. Explain a new word in the same sentence. No idioms.
 5. The narrator may add ONE short plain remark ("Nobody believed him."). No clever or poetic lines.
-6. Other people show feelings with clear body tells (mouth shut, hand on sword, a step back). If the novel's NOVEL.md marks the protagonist as flat, never write what he feels; show what he does and what others see.
+6. Other people show feelings with clear body tells (mouth shut, hand on sword, a step back). If the novel's novel.md marks the protagonist as flat, never write what he feels; show what he does and what others see.
 7. Dialogue: one idea per line, casual, answers the line before it, no riddles. Every chapter has real dialogue.
 8. Open a scene with the situation in 1-2 sentences, then act. End a chapter on an action, an object or a line of dialogue.
 9. Named powers, weapons and jobs: **[Name]** in bold brackets, in narration and in speech. First use: 2-4 plain sentences of what the reader SEES.

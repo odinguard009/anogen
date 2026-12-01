@@ -15,7 +15,7 @@ import re
 import sys
 from pathlib import Path
 
-FILES = ["AGENTS.md", "CLAUDE.md", "README.md", "docs/ARCHITECTURE.md", "docs/SINGLE_AGENT_ARCHITECTURE.md"]
+FILES = ["AGENTS.md", "CLAUDE.md", "readme.md", "docs/ARCHITECTURE.md", "docs/SINGLE_AGENT_ARCHITECTURE.md"]
 GLOBS = ["engine/*.md", "roles/*.md", "templates/**/*.md"]
 # Things an active instruction must not tell the reader to do.
 BAD = re.compile(r"\b(spawn\w*|sub-?agents?|delegat\w*|agent tool|parallel agents?|"

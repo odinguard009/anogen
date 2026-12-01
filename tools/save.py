@@ -8,11 +8,11 @@ import time
 from common import REPO, ROOT
 
 # Stage only the project's own folders and files (never `git add -A`: a stray file would be pushed to a public repo).
-_COMMON = ["docs", "tools", "tests", "roles", ".github", "AGENTS.md", "CLAUDE.md", "README.md", ".gitignore"]
+_COMMON = ["docs", "tools", "tests", "roles", ".github", "AGENTS.md", "CLAUDE.md", "readme.md", ".gitignore"]
 if ROOT == REPO:  # flat layout (tests, scratch copies)
     TRACKED = ["chapters", "story", "ops", "out", "archive"] + _COMMON
 else:  # novels/<slug>/ layout: engine files, templates, and ONLY the active novel
-    TRACKED = ["engine", "templates", "novels/ACTIVE", str(ROOT.relative_to(REPO))] + _COMMON
+    TRACKED = ["engine", "templates", "novels/active", str(ROOT.relative_to(REPO))] + _COMMON
 
 
 def git(*args):

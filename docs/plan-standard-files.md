@@ -45,7 +45,7 @@ Pabrik bersama (tools, engine, roles, templates, docs, tests) ada di akar repo =
 | DECISION | sejarah alasan, bertanggal; BUKAN sumber canon | mengapa aturan diubah |
 | PRODUCT | hasil untuk pembaca | bab, EPUB, halaman baca |
 | REFERENCE | bahan luar; bukan canon | catatan riset |
-| DERIVED (teknis) | dibuat otomatis dari berkas lain; tidak pernah diedit tangan | INDEX.md dari layout.json |
+| DERIVED (teknis) | dibuat otomatis dari berkas lain; tidak pernah diedit tangan | index.md dari layout.json |
 | WORK (teknis) | berkas kerja sementara yang boleh diedit berulang; hilang setelah gate | draf bab |
 
 ## 5. Sembilan aturan anti-bentrok
@@ -53,7 +53,7 @@ Pabrik bersama (tools, engine, roles, templates, docs, tests) ada di akar repo =
 - C1. Satu berkas hanya satu jenis (tabel 4). Berkas menyatakan jenisnya di baris kedua (tabel 9).
 - C2. Satu fakta, satu rumah. Berkas lain menulis 'see: berkas#bagian', tidak menyalin teks.
 - C3. Nama (tokoh, tempat, istilah) didaftarkan sekali di glossary.md bersama berkas rumahnya. Nama yang menjadi judul entri di dua berkas = ERROR.
-- C4. Prioritas hanya berlaku untuk RULE terhadap yang lain; jenis yang berbeda tidak saling bersaing. Urutan yang sudah ada tetap: world-lock > NOVEL.md > style-pack > berkas bible lain.
+- C4. Prioritas hanya berlaku untuk RULE terhadap yang lain; jenis yang berbeda tidak saling bersaing. Urutan yang sudah ada tetap: world-lock > novel.md > style-pack > berkas bible lain.
 - C5. Pasangan mesin dan prosa: JSON berwenang; prosanya menulis 'derived from <json>' dan tidak boleh bertentangan.
 - C6. ORDER: setelah diproses, isinya pindah ke berkas rumah; butir inbox ditandai selesai dengan penunjuk, tanpa salinan isi.
 - C7. DECISION hanya sejarah. Canon tidak boleh hidup di decisions.md; teks canon di sana dipindah ke rumahnya (dan decisions.md mulai diaudit).
@@ -66,7 +66,7 @@ Setiap slot diuji dengan novel bayangan 'misteri sekolah tanpa sihir': semuanya 
 
 | Berkas | Jenis | Memiliki (Owns) | Bukan di sini (Not here -> rumah) | Contoh di 13th Knight |
 |---|---|---|---|---|
-| NOVEL.md | RULE | aturan terkunci tingkat novel (N1-N11) | fakta dunia -> bible; gaya -> style-pack | N1-N11: judul bab, baca polos, batas arc |
+| novel.md | RULE | aturan terkunci tingkat novel (N1-N11) | fakta dunia -> bible; gaya -> style-pack | N1-N11: judul bab, baca polos, batas arc |
 | brief.md | ORDER | permintaan awal dan batas arc dan buku | ide baru -> inbox.md | seed novel, batas arc dan buku |
 | inbox.md | ORDER | antrean ide dan belokan arah dari Anda | hasil yang sudah diproses -> rumahnya | ide: ..., belokkan arah: ... |
 | modules.json | CONFIG | alat dan slot pilihan yang dipesan, pengaturan konteks | prosa apa pun | modul genres dan romance |
@@ -75,7 +75,7 @@ Setiap slot diuji dengan novel bayangan 'misteri sekolah tanpa sihir': semuanya 
 | rules/reveal-guard.json | RULE | bab paling awal sebuah rahasia boleh muncul | isi rahasia -> secrets.md | satu rahasia, bab paling awal |
 | style/style-pack.md | STYLE | satu-satunya sumber gaya (terkunci hash) | isi cerita | paket gaya |
 | style/profile.md, audience.md, banned.md, capitalization.md, techniques.md | STYLE | sudut pandang dan suara, tingkat baca, kata terlarang, huruf besar, teknik khusus novel (aturan deskripsi pertama kali, humor, intrik) | isi cerita (siapa yang lucu -> characters) | first-use, intrigue-craft, bagian teknik comedy |
-| INDEX.md | DERIVED | daftar isi dibuat otomatis dari layout.json dan header berkas | ditulis tangan | bible/INDEX.md (diganti) |
+| index.md | DERIVED | daftar isi dibuat otomatis dari layout.json dan header berkas | ditulis tangan | bible/index.md (diganti) |
 | bible/premise.md | FACT | janji cerita: pitch, pertanyaan pusat, nada | dunia -> world; arah akhir -> outline/series | premise |
 | bible/world.md | FACT | tempat, masyarakat, lembaga, kehidupan sehari-hari | aturan khusus -> systems; sejarah bertanggal -> timeline | world, continents, nations, politics, academy |
 | bible/systems.md | FACT | aturan khusus dunia: sihir, teknologi, hukum, olahraga, atau aturan sekolah; batas, biaya, tingkatan | kemampuan satu tokoh -> characters; peralatan -> equipment (jika dipesan) | power-system, tech, summoning-logic |
@@ -131,7 +131,7 @@ Slot pabrik (akar repo), susunan tetap:
 | tools/optional/ | alat pesanan: genre_check, genre_advisor, romance_check, feel_check |
 | tools/release/ | rilis: build_epub, release_epub, build_reading_page |
 | tools/common.py | satu-satunya tempat jalur dan pembantu |
-| engine/ | aturan mesin: WRITER-GUIDE, CRAFT-SKILLS, plain-reading, battle, models.json, style-lock.sha256, layout.json (baru) |
+| engine/ | aturan mesin: writer-guide, craft-skills, plain-reading, battle, models.json, style-lock.sha256, layout.json (baru) |
 | roles/ | dua peran: planner.md, writer.md |
 | templates/novel/ | kerangka novel kosong dari layout.json, setiap berkas sudah berisi header kontrak |
 | docs/ tests/ .github/ | decisions.md (log pabrik), STANDARD.md, tes, CI |
@@ -199,7 +199,7 @@ Pemeriksa baru: tools/layout_check.py (dari engine/layout.json), dijalankan star
 | Kode Python | Docstring modul: ringkasan, 'Usage:', kode keluar; main() dan blok __main__; snake_case; jalur hanya lewat common.py; tanpa nama tokoh atau novel. |
 | Keluaran alat | Baris diawali ERROR, WARNING, atau INFO; baris akhir ringkasan; kode keluar 0 lolos, 1 ada ERROR, 2 salah pakai, 3 terkunci. |
 | Catatan keputusan | '- YYYY-MM-DD judul: satu atau dua kalimat'. Pabrik di docs/decisions.md, novel di process/decisions.md. |
-| Penamaan | novel: slug huruf kecil; bab: chapter-NNN.md; arc: arc-K.md; E1-E11 pabrik, N1-N11 novel. |
+| Penamaan | SEMUA nama berkas dan folder huruf kecil (ditegakkan setting_audit); satu-satunya pengecualian AGENTS.md dan CLAUDE.md karena alat AI mencari nama persis itu. novel: slug huruf kecil; bab: chapter-NNN.md; arc: arc-K.md; E1-E11 pabrik, N1-N11 novel. |
 
 ## 12. Pemetaan jalur lama ke baru
 

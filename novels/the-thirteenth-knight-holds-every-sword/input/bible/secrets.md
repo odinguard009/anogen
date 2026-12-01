@@ -12,7 +12,7 @@ Full ladder with plants and misdirection: input/outline/reveals.md. Near-term se
 - The Tailor knows Eden is the vessel, waits for the seal to crack | known by: nobody | reveal planned: ch 50 (hint)
 - Grey Grafts are Hush flesh from the Tailor | known by: Merrow | reveal planned: ch 95
 - Volkhovar finances the Lanternhouse Compact | known by: Kell, Belozerov | reveal planned: ch 98
-- Rowan is Lirenne's lost heir | known by: Merrow | reveal planned: ch 110
+- Rowan is Lirenne's lost heir | known by: Merrow | reveal planned: ch 107 (the handbill; outline wins)
 - Eden is the Thirteenth Vigil | known by: Eden, king, Ysolde, Duke (household guesses) | reveal planned: ch 140 (Lysette only; see process/records/knowledge.md)
 - Merrow is the Regent | known by: nobody | reveal planned: ch 150
 - Ysolde holds Liora's letter | known by: Ysolde, Duke | reveal planned: ch 155

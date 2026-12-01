@@ -44,7 +44,7 @@ NOTE (2026-11-30): the earlier proposal at ch 600 is retired. The engagement (la
 2. The Tailor knows Eden is "Liora's boy" | plants: 3 ("the deep dark"), 8 (lullaby), 30 | Ashen Crowns seem purely political | ch 50
 3. Grey Grafts are Hush flesh supplied by the Tailor | plants: 22 (grey veins), 61, 80 (graft scar on a Lanternhouse guard) | grafts look like Norhaven arms tech | ch 95
 4. Volkhovar finances the Lanternhouse Compact | plants: 55 (Kell's frost-blue ink), 70, 88 | Norhaven greed | ch 98
-5. Rowan is the lost heir of Lirenne | plants: 6 (fresco), 44 (Ashen Crowns watch him), 90 (garrison "uncles" refuse to talk about his parents) | Rowan is simply a lucky orphan | ch 110
+5. Rowan is the lost heir of Lirenne | plants: 6 (fresco), 44 (Ashen Crowns watch him), 90 (garrison "uncles" refuse to talk about his parents) | Rowan is simply a lucky orphan | ch 107
 6. Seraphine's teasing hides real love | plants: 10, 60, 118 (she keeps the ribbon from the rescue) | she treats everyone this way | ch 145
 7. Eden is the Thirteenth Vigil (to Lysette) | plants: 13, 50 (Witness sees light), 101, 133 | Lysette suspects Valerius | ch 140
 8. Count Merrow, kind mentor to Valerius, is the Regent | plants: 25 (tapestry), 77 (he warns the twins too accurately), 112 | the Regent seems to be Strent or a Volkhovar agent | ch 150
@@ -102,7 +102,7 @@ Romance-linked small twists: Ishani's naps were always fake, she cannot sleep (p
 
 - The main circle never dies: Eden, Lysette, Felix, Valerius, Seraphine, Rowan, Clara, Kirana, Han, Ishani, Duke Aldous, the Argentine household (Bertram, Greta, Pim, Odessa, Hammond), King Theodric, Ysolde, Ostwald, Okoru. They grow instead: new Tenet tiers, new roles, changed relationships.
 - No death unless it carries clear meaning for plot or theme, is foreshadowed at least 10 chapters ahead, and is given a full scene of weight. Never kill for shock or to "raise stakes" cheaply. Nameless soldiers die in war, but the narration notices them.
-- Tension comes from other costs: lost power (Inead's refusal 260-330), lost memory (Lysette, 420-445), broken trust (140, 214, 236), public cost (160, 290, 301-350), injury (Duke's fingers 200, Felix's arm 382), strained bonds, tested principles.
+- Tension comes from other costs: lost power (Inead's refusal 260-330), lost memory (Lysette, 420-445), broken trust (140, 214, 236), public cost (160, 290, 301-350), injury (Duke's fingers 200, Felix's shoulder 382), strained bonds, tested principles.
 - "Feared dead but alive" is used once, fairly: Felix lost at sea (382), found alive (397); planted by Thessa's law and Thalos's tide. Clara's Veil replacement is not a death: she is rescued from the Hush (480).
 - Already dead before the story: Liora (meaning: the root wound), Corentin Hollen (meaning: Lysette's grief and the Thirteenth Vigil's moral cost; cannot be saved).
 

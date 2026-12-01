@@ -7,7 +7,7 @@ Enemy: none. Small obstacles only: nerves, pride, a cooking contest, an old rule
 RESOLUTION (ch 835): four weddings, the duchies' parliament, the Pillars' farewell, the Pale greening. Final image on the roof garden.
 HOOK: none.
 
-Fixed anchors: 805 Hallowcrest reopens; Lysette teaches discipline; Eden lectures from the roof, three hundred students go silent, then he falls asleep at the lectern; Lysette writes him up | 810 the Duke's one-day retirement | 814 one flex scuffle with leftover Husks at the festival, played for awe and laughs | 818 three-nation cooking contest | 824 the Pillars' farewell feast | 828 wedding of Felix and Seraphine | 830 wedding of Valerius and Ishani | 832 wedding of Eden and Lysette on the roof garden | 835 epilogue at the greening Pale. Ceremonial Raiments worn for one quiet minute at the weddings 828-832 (trick 50).
+Fixed anchors: 805 Hallowcrest reopens; Lysette teaches discipline; Eden lectures from the roof, three hundred students go silent, then he falls asleep at the lectern; Lysette writes him up | 810 the Duke's one-day retirement | 814 one flex scuffle with leftover Husks at the festival, played for awe and laughs | 818 three-nation cooking contest | 824 the Pillars' farewell feast | 828 wedding of Felix and Seraphine | 830 wedding of Valerius and Ishani and, the same day, of Rowan and Clara | 832 wedding of Eden and Lysette on the roof garden | 835 epilogue at the greening Pale. Ceremonial Raiments worn for one quiet minute at the weddings 828-832 (trick 50).
 
 Block 801-805 | Beat: Hallowcrest reopens; the first lecture (805, aura-as-comedy). Payoff: the school feels alive.
 Block 806-810 | Beat: ordinary days; the Duke's one-day retirement (810). Payoff: the household's comedy peaks.

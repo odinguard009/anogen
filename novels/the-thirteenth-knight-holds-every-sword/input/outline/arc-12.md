@@ -13,7 +13,7 @@ Block 501-505 | Beat: the crusade marches; Aurelis wants to "free Ashkar". Ishan
 Block 506-510 | Beat: the dream war (puzzle): Ishani's domain; Ilune (507). Payoff: the crusade's vanguard sleeps through a battle.
 Block 511-515 | Beat: Nihl's betrayal is shown to be a test (515, strained). Payoff: he joins Eden's side for good.
 Block 516-520 | Beat: Rowan's Ashkar denounces the Luminarch's false oracle (520, aura: the Luminarch sits down on the cathedral steps). Payoff: the crusade loses its voice.
-Block 521-525 | Beat: Valerius starts his inner war; Seraphine becomes Assembly Speaker. Payoff: the council of hosts forms.
+Block 521-525 | Beat: Valerius dreams of threads he cannot name (an omen; the inner war starts at 545); Seraphine becomes Assembly Speaker. Payoff: the council of hosts forms.
 Block 526-530 | Beat: Dragomira is revealed as Vehra's host (530). Payoff: the enemy has a face.
 Block 531-535 | Beat: Frost Hand succession hunt (532, flex). Han's mountain against Vehra's threads. Payoff: the hunt is ended.
 Block 536-540 | Beat: Dragomira refuses Vehra's last order and dies (540). Payoff: her last free act.
@@ -24,4 +24,4 @@ Battle mix (aim): flex 532; puzzle 505-510; strained 515, 546-550.
 Aura: 520; 541.
 Comic chapters: 503, 512, 523, 534, 543.
 Armor: Throne-forms clash 510-530; Ilune 507. Tricks 46-47.
-Growth: Seraphine becomes Assembly Speaker; Valerius starts his inner war.
+Growth: Seraphine becomes Assembly Speaker; Valerius's inner war starts at 545.

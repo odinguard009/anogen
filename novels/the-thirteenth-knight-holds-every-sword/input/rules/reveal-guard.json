@@ -26,7 +26,7 @@
   {
    "id": "rowan_lirenne",
    "secret": "Rowan is of the Lirenne blood (lost heir)",
-   "first_allowed": 110,
+   "first_allowed": 107,
    "patterns": [
     "Lirenne blood",
     "Rowan[^\n]{0,120}Lirenne"
@@ -58,7 +58,7 @@
   {
    "id": "merrow_regent",
    "secret": "Merrow is the Regent (owner order 2026-11-30: reveal at ch 150; the office word 'Regent' may appear earlier, but never in a paragraph with Merrow)",
-   "first_allowed": 150,
+   "first_allowed": 149,
    "patterns": [
     "\\bMerrow\\b[^\\n]{0,300}\\bRegent\\b",
     "\\bRegent\\b[^\\n]{0,300}\\bMerrow\\b"

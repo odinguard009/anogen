@@ -79,17 +79,22 @@ def check(lo=None, hi=None):
             if probs:
                 out.append((lvl, f"ch {n}", "title '" + title + "': " + "; ".join(probs)))
         if fig_res:
-            w = max(len(body.split()), 1)
-            c = sum(len(r.findall(body)) for r in fig_res)
-            rate = c * 1000.0 / w
-            if rate > float(fig.get("per_1000_warn", 2.0)) and n >= enforce:
-                out.append(("WARNING", f"ch {n}", f"figurative language {rate:.1f} per 1000 words (limit {fig.get('per_1000_warn', 2.0)}): use plain words"))
+            sents = [x for x in re.split(r"(?<=[.!?])\s+", body) if x.strip()]
+            hit = sum(1 for x in sents if any(r.search(x) for r in fig_res))
+            share = hit / max(len(sents), 1)
+            if share > float(fig.get("max_sentence_share", 0.10)):
+                out.append((lvl, f"ch {n}", f"figurative language in {share:.0%} of sentences (max {float(fig.get('max_sentence_share', 0.10)):.0%}): use plain words"))
+        for label, plain in cfg.get("plain_first", {}).items():
+            lc = len(re.findall(r"\b" + re.escape(label) + r"\b", body))
+            pc = len(re.findall(r"\b" + re.escape(plain) + r"\b", body, re.I))
+            if lc > pc and lc >= 2:
+                out.append((lvl, f"ch {n}", f"plain word first: '{label}' used {lc}x but '{plain}' only {pc}x (say the plain word, keep the label as a name)"))
     return _aggregate(out, enforce)
 
 
 def _aggregate(res, enforce):
     """Chapters before enforce_from: one warning per kind (they are fixed in the rename pass)."""
-    keep, words, titles, fig = [], [], [], []
+    keep, words, titles, fig, plain_old = [], [], [], [], []
     for level, where, msg in res:
         n = int(where.split()[1])
         if n >= enforce:
@@ -98,10 +103,16 @@ def _aggregate(res, enforce):
             titles.append(n)
         elif "figurative" in msg:
             fig.append(n)
+        elif "plain word first" in msg:
+            plain_old.append(n)
         else:
             words.append(n)
     if words:
         keep.append(("WARNING", "world-lock", f"{len(words)} chapters before ch {enforce} still use retired or forbidden words (first: {words[:6]}); fixed in the rename pass (world-lock.md section 8)"))
+    if plain_old:
+        keep.append(("WARNING", "world-lock", f"{len(plain_old)} chapters before ch {enforce} use a label more often than its plain word (first: {plain_old[:6]}); fixed in the rename pass"))
+    if fig:
+        keep.append(("WARNING", "world-lock", f"{len(fig)} chapters before ch {enforce} have too much figurative language (first: {fig[:6]})"))
     if titles:
         keep.append(("WARNING", "world-lock", f"{len(titles)} chapter titles break the title rule (1-3 words, no leading The/A/An, no repeats) (first: {titles[:6]}); retitled in the rename pass"))
     return keep

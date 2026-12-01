@@ -1,3 +1,5 @@
+STATUS 2026-12-01: reference tables for plain words and first use. story/world-lock.md wins on world, era and names; story/style/style-pack.md wins on style (including the figurative-language rule).
+
 # Consistency settings — Arc 1 (chapters 1–50)
 
 Owner order, 28 Nov 2026. This is a **setting for future rewrite work**. Chapters are not edited by this file.

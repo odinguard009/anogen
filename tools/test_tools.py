@@ -913,6 +913,15 @@ def world_lock_tests():
     write(root / "chapters/chapter-251.md", f"# Chapter 251: {clean}\n\n{body}\n")
     c, o = run(root, "world_check.py", "100-251")
     check("world_check only WARNs for old chapters", c == 0 and "WARNING" in o, o)
+    # figurative share and plain word first (owner order 2026-12-01)
+    figs = ("The room was big as a barn. He ran as if chased. The door shut like a drum. " * 4)
+    write(root / "chapters/chapter-251.md", f"# Chapter 251: {clean}\n\n{figs}\n")
+    c, o = run(root, "world_check.py", "251-251")
+    check("world_check ERROR when more than 10% of sentences hold a comparison", c == 1 and "figurative" in o, o)
+    pf = "Four Embers waited at the gate. The Embers had knives. " * 2
+    write(root / "chapters/chapter-251.md", f"# Chapter 251: {clean}\n\n{pf}\n")
+    c, o = run(root, "world_check.py", "251-251")
+    check("world_check ERROR when a label replaces the plain word", c == 1 and "plain word first" in o, o)
     shutil.rmtree(root, ignore_errors=True)
 
 

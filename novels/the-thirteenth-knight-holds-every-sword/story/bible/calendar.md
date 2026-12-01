@@ -22,7 +22,7 @@ PR = Pale Reckoning year (years since the Reckoning, PR 0). BR = years before it
 | 2 Lanterns and Ledgers | 51-100 | 8 Feb to 26 June PR 113 | 139 | 51-57 Feb; 58 Eden turns 19 (3 Mar); 60-68 Silver Lists (March); 69-95 April to May; 86-89 Founders' Day parade, 12 June; 90-100 aftermath to 26 June |
 | (summer) | n/a | July-Aug PR 113 | 62 | Summer Posting on the Wall (three weeks) and the Argentine household at Silverfell; told in passing in 101-102, never a full arc |
 | 3 The Assembly | 101-150 | 1 Sept PR 113 to 7 Feb PR 114 | ~160 | Year 6 begins; 105 first delegate killed (mid Oct); 120 exhibition duel (17 Dec PR 113); 140 Lysette proves it (26 Jan PR 114); 146-148 hall seized (3 Feb PR 114); 150 arc close (7 Feb PR 114); Lantern Ball of Year 6 skipped by the plot |
-| 4 Argentine | 151-200 | 8 Feb to 30 June PR 114 | ~144 | 155 the letter; 160 declaration; 165 Eden turns 20 (3 Mar); 176 seal breaks; 190-199 graduation coup, 24-26 June; 200 graduation 26 June, then 30 June |
+| 4 Argentine | 151-200 | 10 Feb to 30 June PR 114 | ~144 | 155 the letter; 160 declaration; 165 Eden turns 20 (3 Mar); 176 seal breaks; 190-199 graduation coup, 24-26 June; 200 graduation 26 June, then 30 June |
 | 5 The Teeth | 201-250 | July to Dec PR 114 | ~180 | Graduates posted 1 July |
 | 6 Across the Middle Sea | 251-300 | Jan to Aug PR 115 | | |
 | 7 The Void's Son | 301-350 | Sept PR 115 to Mar PR 116 | | |

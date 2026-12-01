@@ -13,7 +13,7 @@ This file is a setting, not a chapter edit. It applies to every future chapter u
 
 1. Use the most common everyday word. If two words mean the same thing, use the shorter, more common one.
 2. Do not use an idiom unless its meaning is clear from the words in the same sentence. If it needs explaining, do not use it.
-3. Do not use a literary comparison that only works in English. A comparison must name two things the reader can see.
+3. Comparisons are allowed only when they are easy (level A2) and name two common things the reader can see. At most 10% of the sentences of a chapter may hold one. No idiom, no mood metaphor.
 4. Do not use a rare word to be elegant. Use the plain word, even if the sentence is less "beautiful".
 5. Every special word (job, group, place, ability, title, creature) gets one plain sentence of explanation at first use. If the word could be mistaken for something else, say what it is NOT. Example: "Lance Nine, a group of five students, not a weapon."
 6. One idea per sentence. Mostly 6-12 words, with some very short ones. A sentence up to about 20 words is fine to explain one idea; never cut a sentence in the middle or chain many ideas with commas.

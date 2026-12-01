@@ -24,5 +24,18 @@
       "pacing_shape": "mosaic of short scenes",
       "hook_type": "reveal that reframes the chapter"
     }
+  },
+  {
+    "chapter": 251,
+    "picks": {
+      "opening_type": "action already in progress",
+      "scene_shape": "investigation that reveals a wrong assumption",
+      "tension_type": "a secret one slip from being said aloud",
+      "emotional_tone": "dread under ordinary routine",
+      "comic_device": "dry self-deprecation",
+      "conflict_type": "trial or exam with rules",
+      "pacing_shape": "fast start, slows into consequence",
+      "hook_type": "a promise or threat"
+    }
   }
 ]

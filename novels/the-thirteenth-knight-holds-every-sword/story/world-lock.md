@@ -1,6 +1,6 @@
 # WORLD LOCK: The Thirteenth Knight Holds Every Sword
 Owner orders 2026-12-01 (Odin). This file WINS over every other story file. If another file disagrees, that file is wrong: fix it or archive it. Machine copy: `story/world-lock.json` (read by `tools/world_check.py`).
-Marked [owner] = Odin said it. Marked [design] = the AI proposed it to fit an owner order; Odin may change it by saying so.
+Marked [owner] = Odin said it. Marked [design] = the AI proposed it to fit an owner order; Odin may change it by saying so. The institution names in section 4 were approved by Odin on 2026-12-01 ("setuju").
 
 ## 1. What the world is [owner]
 - The world is **Elysmar**, a planet. It is NOT Earth and no Earth country, city or people is ever named (no China, Europe, Africa, and so on).
@@ -11,7 +11,7 @@ Marked [owner] = Odin said it. Marked [design] = the AI proposed it to fit an ow
 ## 2. Time and technology [owner: 1980s level plus mana engineering]
 - The year is PR 112 (Pale Reckoning). The tech level is the 1980s plus **mana engineering**: the same ideas as Earth's 1980s, run on mana instead of oil and power plants.
 - Allowed: cars and buses, trams, trains, telephones and telephone exchanges, radio, television, tape recorders, typewriters, calculators, elevators, concrete and steel buildings, mana lamps, mana batteries, mana engines, mana-lock guns, aircraft and helicopters (few, mana-fuelled), newspapers, printing presses.
-- [design] Mana versions the AI may use: **veinline** (rail that carries mana from the veins and runs the trains), **mana stone** (battery and fuel), **ward glass** (window glass that stops a bullet), **mana lamp**, **bellwire** (a mana-driven alarm line along a wall).
+- [design; owner approved the list as a whole 2026-12-01 unless he names a change] Mana versions the AI may use: **veinline** (rail that carries mana from the veins and runs the trains), **mana stone** (battery and fuel), **ward glass** (window glass that stops a bullet), **mana lamp**, **bellwire** (a mana-driven alarm line along a wall).
 - Forbidden words and ideas (the checker reports them): horse-drawn carriage, coach, wagon, cart pulled by a horse, bandits on a road, musket, quill, candles as ordinary light, gas lamps, lamplighter. Use car, truck, bus, gang or raiders, rifle, pen, mana lamp.
 - Horses exist as animals only (a stable, a riding school). Knights' swords, shields, lances and spears are still real weapons (see tech.md).
 - A chapter may add at most 2 new tech terms.
@@ -62,8 +62,9 @@ The old fantasy name (left) is retired. Use the plain name (right). The reader s
 - First use of a place in a chapter: its kind in plain words ("the palace of Silverfell", "the kingdom of Verandel").
 
 ## 6. Language rules added by this order
-- No similes that need thought and no mood metaphors. A comparison is allowed only when both things are common and the meaning is said ("as tall as a door"). The checker counts "like a", "as if", "as though" and reports more than 2 per 1000 words.
+- FIGURATIVE LANGUAGE [owner order 2026-12-01]: allowed only when EASY (level A2): two common things the reader can see ("as big as a door"). No mood metaphors, no idioms, nothing that needs another culture. At most 10% of the sentences in a chapter may hold a comparison (the checker counts "like a", "as if", "as though", "as ... as"). Do not overdo it.
 - No idioms. A word a 15-year-old non-native reader must look up is replaced.
+- DIALOGUE FIRST, DESCRIPTION KEPT [owner order 2026-12-01]: plans, rules, news, backstory and lessons are spoken by characters in short lines; place, time, light, objects and bodies always stay in narration. Never cut description to turn a scene into dialogue.
 - [design] Scene opening: within the first 3 sentences of every scene say WHERE, WHEN (day or hour), LIGHT or WEATHER, and WHO. One scale cue per chapter. This replaces the old "one grand image per chapter" limit as the floor; a second grand image is allowed.
 
 ## 7. Chapter titles [owner order 2026-12-01]
@@ -72,3 +73,20 @@ The old fantasy name (left) is retired. Use the plain name (right). The reader s
 
 ## 8. Rename pass (waiting for the owner's order; no chapter is edited before it)
 Chapters 1-250 still use retired names. When Odin orders the pass: run `tools/rename.py` with `story/rename-map.json`, then fix by hand the sentences that the dry run flags ("a Seal" as one officer becomes "a police officer", and so on), retitle chapters, run `python3 tools/check_chapter.py` and `python3 tools/validate.py 1-250`, re-review and rebuild the EPUBs.
+
+## 9. Plain word first, label second [owner order 2026-12-01]
+Narration uses the plain word everyone knows. A story label is only a NAME, said once with the plain word beside it, never a replacement. Example found in the chapters: "Four Embers. Two with knives." must read "Four terrorists. Two with knives." (the plural "terrorists" 0 times in 250 chapters, "Embers" 70 times).
+| Concept | Plain word (narration) | Label (a name only; explain at first use) |
+|---|---|---|
+| members of the terror network | terrorists, terror cell, cell leader | Ashen Crowns (the network); Ember = a cell leader title; Cinder = a recruit title; Crown = a regional chief title |
+| Eden's called shadow soldiers (the ten) | shadow knights | Pillars |
+| the school tournament | the tournament | the Silver Lists |
+| the trading firm behind the plot | the trading company | Lanternhouse Compact |
+| Hushborn general | general | Hierarch |
+| living tunnel | tunnel | Mawgate |
+| the dream voice | the voice | the Landlord (Eden's joke name; say "the voice Eden calls the Landlord" first) |
+| the dead grey land | the Pale (explain once: the dead grey land) | |
+| secret report form | secret report | Form 13-B |
+| a student team | group | Lance Nine |
+`tools/world_check.py` (key `plain_first` in world-lock.json) reports a chapter that uses a label more often than its plain word (ERROR from ch 251). Add a row here AND in the json whenever a new label appears; the glossary stays in step.
+The leak table for Eden's identity is in `story/bible/knowledge.md` (read it with this file).

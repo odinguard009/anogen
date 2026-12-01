@@ -1,4 +1,4 @@
-# Arc 5: The Teeth (chapters 201-250; first posting of the graduates). Dates: bible/calendar.md (wins). Detail source: bible/arcs-1b.md.
+# Arc 5: The Teeth (chapters 201-250; first posting of the graduates). Dates: bible/calendar.md (wins). Detail source: bible/arcs-1.md (arcs 5-7 section).
 
 > STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines (date | goal | conflict | payoff | hook | htype | pov | type, `card:` for fights) after arc 4 exists as real text and before ch 201. Never write from a block alone (locked setting 24). Style: style-pack.md only.
 

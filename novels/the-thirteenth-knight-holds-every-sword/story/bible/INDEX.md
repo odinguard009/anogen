@@ -1,0 +1,17 @@
+# Bible index: one canonical file per topic (owner order 2026-12-01)
+If two files disagree, the one named here wins; `story/world-lock.md` wins over everything. Facts that changed go into the canonical file first.
+| Topic | Canonical file | Notes (older or smaller files that depend on it) |
+|---|---|---|
+| World identity, era, names of services and enemies, titles | `../world-lock.md` (+ `.json`) | world.md, tech.md, orders.md, invaders.md, enemies.md, glossary.md carry details |
+| Who knows Eden's identities | `knowledge.md` | secrets.md (reveal list), reveal-ladder.md, reveal-guard.json (phrases) |
+| Dates and calendar | `calendar.md` | timeline.md is the history of the world, not the school year |
+| Powers, mana, Tenets, jobs, Forms | `power-system.md` | powers.md (Door and Gate), mana.md, mechanics.md (cheat sheet), combat-style.md, battle-craft.md (list of battles) are summaries or details; power-system.md wins |
+| Gear and weapons | `gear.md`, `tech.md`, `armor.md` | spirits.md for beasts |
+| People | `characters.md`, `cast-combat-1.md`, `cast-combat-2.md`, `argentine.md`, `liora.md`, `mother.md` | |
+| Arc plans | `arcs-1.md` (arcs 1-7), `arcs-2.md`, `arcs-3.md`, `arcs-4.md` and `../outline/` | the outline lines win over these roadmaps |
+| Romance | `romance-plan.md` (stages and conflicts), `romance.md`, `romance-pairs.json` | |
+| Comedy | `comedy.md` | |
+| Plain words and first use | `glossary.md`, `first-use.md`, `consistency-arc1.md` (tables) | `additions-2026-11-29.md` is a history of owner additions; rules in it live on in the files above |
+| Debts and threads | `debts.md`, `threads.md` | |
+| What happened | `summaries.md`, `state.md` | |
+| Owner rules that apply to every arc | `../series.md` (the file name is old; it holds owner rules, not the arc map; the arc map is `../outline/series.md`) | |

@@ -4,10 +4,10 @@ Full ladder with plants and misdirection: twists-1.md, twists-2.md. Near-term se
 - Grey Grafts are Hush flesh from the Tailor | known by: Merrow | reveal planned: ch 95
 - Volkhovar finances the Lanternhouse Compact | known by: Kell, Belozerov | reveal planned: ch 98
 - Rowan is Lirenne's lost heir | known by: Merrow | reveal planned: ch 110
-- Eden is the Thirteenth Vigil | known by: Eden, king, Ysolde, Duke (household guesses) | reveal planned: ch 140 (Lysette)
+- Eden is the Thirteenth Vigil | known by: Eden, king, Ysolde, Duke (household guesses) | reveal planned: ch 140 (Lysette only; see knowledge.md)
 - Merrow is the Regent | known by: nobody | reveal planned: ch 150
 - Ysolde holds Liora's letter | known by: Ysolde, Duke | reveal planned: ch 155
-- Eden is the Argentine heir | known by: king, Ysolde, Duke, household, Ostwald, twins | reveal planned: ch 160
+- Eden is the Argentine heir | known by: king, Ysolde, Duke, household staff only (owner order 2026-12-01: not Ostwald, not the twins, not any friend; see knowledge.md) | reveal planned: ch 160
 - Iron King summoned the Emperor; the 3-vs-1 | known by: king, Duke | reveal planned: ch 170
 - Liora was a Valkyrie; Eden opened the Gate; she sealed him | known by: Duke, king, Ysolde | reveal planned: ch 175
 - Eden's black armor is Aster, Liora's sealed work; Liora was the Dragon's host and a master smith | known by: Duke, Dragon | reveal planned: ch 170-176
@@ -27,7 +27,7 @@ Full ladder with plants and misdirection: twists-1.md, twists-2.md. Near-term se
 - Felix: saw the pinned sleeve and Strent's face; does not trust Strent; keeps quiet for Eden (ch 8).
 - Lysette: has a clean-file doubt about Eden (ch 10); has her mother's warning about the handkerchief.
 - Ysolde: holds sealed orders for Eden; asked for a one-page report on Strent (ch 9).
-- Valerius knows Eden is hiding and has known for a year (ch 17: "My father knows who you are. So do I."). He saw the lance stop a finger from his knee.
+- Valerius knows Eden is hiding strength (ch 17: "My father knows who you are. So do I." is an open question in knowledge.md: it must not mean Argentine or Vigil). He saw the lance stop a finger from his knee.
 - Lysette saw the shield (the Exa tall shield) open in the kitchen blast; she wrote "luck" (ch 19). She does not know the trick.
 - Okoru saw the Latch and the lance tip; he suspects, says "Keep the lance tip where you put it" (ch 17).
 

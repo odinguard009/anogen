@@ -1,3 +1,5 @@
+STATUS 2026-12-01: this file is the HISTORY of eleven owner additions. Where it disagrees with story/world-lock.md, world-lock.md wins (era, names of services, Hushborn naming). Rules still valid here are also in the canonical files listed in INDEX.md.
+
 # Owner additions, 29 Nov 2026 (canon for the Arc 1 rewrite)
 
 Owner order: update every outline, world bible and story component with the eleven points below BEFORE any chapter is produced. Chapter production is still blocked (HOLD active in `ops/engine.json`). This file is the single index. On these eleven points this file wins over older bible text. The older files are updated to agree with it; if they disagree, come back here.

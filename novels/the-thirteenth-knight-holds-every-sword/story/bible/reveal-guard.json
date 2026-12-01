@@ -180,6 +180,34 @@
         "mind of the planet"
       ],
       "grandfathered": []
+    },
+    {
+      "id": "eden_young_master",
+      "secret": "Eden is the Argentine heir: the household calls him 'young master' only when nobody outside the house can hear",
+      "first_allowed": 160,
+      "patterns": [
+        "\\b[Yy]oung master\\b",
+        "\\bhis son, Eden\\b"
+      ],
+      "grandfathered": [
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "id": "eden_vigil_spoken",
+      "secret": "Eden is the Thirteenth Vigil: no one outside the knows-list hears him speak for the Vigil",
+      "first_allowed": 140,
+      "patterns": [
+        "\\bthe Vigil will attend\\b",
+        "\\bthe Vigil is not afraid\\b",
+        "\\bthe water is afraid of the Vigil\\b"
+      ],
+      "grandfathered": [
+        96,
+        98
+      ]
     }
   ]
 }

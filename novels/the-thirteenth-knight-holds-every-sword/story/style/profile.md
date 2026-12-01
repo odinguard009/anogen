@@ -77,7 +77,8 @@ Minimum age 15, mostly non-native English speakers, including readers with few E
 ## 13. WORLD LOCK, SCENE SETTING AND TITLES (owner order 2026-12-01; permanent; unlocked and rewritten by the owner's standing permission)
 - story/world-lock.md WINS over every other file: Elysmar is not Earth; tech is the 1980s plus mana engineering; the enemy is "Hushborn" with fixed kind names; every institution uses its plain Earth name (Crown Police, Royal Guard, Navy...); Silverfell is only a place, Argentine only the family. `tools/world_check.py` enforces it (ERROR from chapter 251).
 - SCENE SETTING: in the first 3 sentences of every scene say where, when (day or hour), light or weather, and who. Every chapter has one scale cue (a distance, a travel time, a crowd, a map). A second big image is allowed; the old limit of one is lifted. Buildings, rooms, objects and clothes get one plain concrete detail each at first sight (size, material, colour, position).
-- NO FIGURATIVE LANGUAGE: no mood metaphors, no similes that need thought, no idioms. A comparison is allowed only when both things are common and the meaning is said ("as tall as a door"). More than 2 of "like a / as if / as though" per 1000 words is a WARNING.
+- FIGURATIVE LANGUAGE: only easy (A2) comparisons of two common visible things; no idioms, no mood metaphors; at most 10% of the sentences of a chapter may contain one (world_check counts it). See style-pack.md section 5.
+- DIALOGUE FIRST, DESCRIPTION KEPT: explanations, plans, rules and backstory are spoken by characters; place, time, light, objects and bodies stay in narration (style-pack.md sections 2 and 4).
 - TITLES: one to three words, never starting with The/A/An, never repeated, safe to print. ERROR from chapter 251.
 - BATTLES: engine/battle-craft.md (owner order 2026-12-01: a battle is a set piece with phases, a turn and a cost; never a short summary).
 

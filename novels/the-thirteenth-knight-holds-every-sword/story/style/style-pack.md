@@ -11,7 +11,7 @@ Read this file before any other style file. If another file disagrees with this 
 - Paragraphs are SHORT: 1-2 sentences, about 15-20 words on average. One reaction = one paragraph.
 - Sentences are mostly 6-12 words. Add very short ones (2-5 words) for impact. One longer sentence (up to 20 words) is fine to explain one idea. Never join many ideas with commas to make a giant sentence. Never cut a sentence in the middle.
 - A line of silence or a pause may be "..." on its own line.
-- Open a scene with the situation in 1-2 sentences (where, who, what is happening), then go to action or dialogue. No tour of the setting.
+- SCENE SETTING (owner orders 2026-12-01): in the first 3 sentences of every scene say where, when (day or hour), the light or weather, and who is there. Then go to action or dialogue. KEEP the description: the reader must always see the place, the time, the light, the objects and the people (one concrete detail each at first sight: size, material, colour, position). Never cut description to save words and never convert it into a summary. No tour of wonders: one plain detail at a time.
 
 ## 3. Feelings and tells
 - Show a feeling with one clear body tell or action: mouth shut, eyes wide, a hand on a sword, a step back, a laugh that stopped. The reader should never have to guess who feels what.
@@ -22,13 +22,14 @@ Read this file before any other style file. If another file disagrees with this 
 - Every line answers the line before it, or the narration says plainly that the person dodges.
 - Tags are mostly "said". Use a beat (an action) instead of an adverb.
 - Dialogue share is a guide only (about 20-40%). Never pad. A fight or a quiet scene may have less.
+- DIALOGUE FIRST (owner order 2026-12-01): when characters explain something (a plan, a rule, news, backstory, what a power does, a lesson), they say it to each other in short lines with a question and an answer. Do not put an explanation in narration when two people in the scene can say it. Narration keeps the place, the time, the light, the objects, the bodies and the actions. Turning an explanation into dialogue never removes the description around it.
 
 ## 5. Words
 - Everyday words (about the 2,000 most common). If a hard word is needed, explain it in the same or next sentence, and add it to story/bible/glossary.md.
 - No idiom unless its meaning is clear in the same sentence. No slang that needs culture.
 - One thing, one name. Repeat the same plain word. Use the first name; a surname only after narration links it.
 - At most 12 capitalized names and terms per chapter; at most 2 new named people and 2 new world terms.
-- Comparisons: use few, and only simple ones the reader can see. A mood metaphor is not needed; show the action instead.
+- FIGURATIVE LANGUAGE (owner order 2026-12-01): allowed, but only EASY (level A2): compare two common things the reader can see ("as big as a door", "a voice like a bell"). No idiom, no mood metaphor, no riddle, nothing that needs another culture. At most 10% of the sentences in a chapter may contain a comparison (tools/world_check.py counts "like a", "as if", "as though" and "as ... as"; the critic reads for the rest). Do not overdo it: most paragraphs have none.
 - Plain word map: group (not lance) for a student team; a black opening (not Door) for Eden's power, "tap" for the trigger; grey dust for enemy remains, ash only for fire; school head, doctor, lamp man.
 
 ## 6. Powers, weapons, armor (canon rules stay)
@@ -38,7 +39,7 @@ Read this file before any other style file. If another file disagrees with this 
 
 ## 7. Chapter shape
 - 2000-2500 words, never padded. Real beats only. Scene breaks: `* * *`.
-- First line `# Chapter N: Title`. End on an action, an object, or a line of dialogue; no moral.
+- First line `# Chapter N: Title` (title 1-3 words, never starting with The/A/An, never repeated; world-lock.md section 7). End on an action, an object, or a line of dialogue; no moral.
 - No sex, no ecchi, no harem (hard limit).
 
 ## 8. Hard syntax rules (the checker enforces these as ERRORS)

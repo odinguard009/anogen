@@ -366,7 +366,7 @@ At age 10 Liora's Valkyrie art Keeping sealed his Gate, his Door and his memory 
 
 ##### 15d. Vacuss Door in detail (theme: every ending is a way in)
 - He cuts doors into shadows. What sleeps in the Void comes through, or the door's frame becomes a weapon.
-- Rule of edges: a door needs a shadow with a clear edge (light AND dark). Total darkness: no doors. Flat noon: tiny doors. Door size is capped by shadow size.
+- Rule of edges (Door only; not [Shadow Reach], which is Exa's own ability and needs no edge, no size and no mark): a door needs a shadow with a clear edge (light AND dark). Total darkness: no doors. Flat noon: tiny doors. Door size is capped by shadow size.
 - Dark lance (daily form): the door's frame drawn out as a short black lance (1.5 m, matte, faintly cold). One tap on the iron ring: the wings open as two tall black wings, each a curved, pointed, leaf-shaped plate taller than Eden with a cracked gold-grained face; they swing forward and meet in front of him as one pointed oval that covers him from boots to above his head, the lance shaft rising behind. Another tap: the wings fold flat and it is a lance again. Eden uses no shield of any kind (owner order 2026-12-02: Exa is only a lance that opens wings to protect). At the academy he uses the wings only to protect. Mounted on [Corvine], one tap lengthens and thickens [Exa] to about 4 m: a tapering jousting lance with the iron ring grown into a round black hand-guard in front of the grip, the wings folded inside the shaft, [Shadow Reach] working at full length. Couched under his arm at a run it is [Tilt Charge]. Another tap returns it to 1.5 m.
 - Summons step out of shadows. Soldiers cost a little mana a minute; Pillars a lot. A full legion needs a day to wake and a huge shadow (city at dusk, storm, eclipse).
 - The Emperor's law, kept by the Door: summoned knights never kill humans (they disarm, drive, wall off). Against Hushborn they kill freely. Eden learns why at ch 170.
@@ -408,7 +408,7 @@ Owner order 2026-12-01: the Emperor Melsche is the lord above the Pillars. Each 
 - To call a relic, Eden must have met it in the dream Vault and learned its name. Relics have wills. The Dragon opens the gate.
 - Lending: to a person whose middle name he knows, if the relic consents. Ends when he lets go or the borrower betrays the relic's ideal (it returns and burns them). Each loan is a steady drain.
 - Cost: core drain per second held; fever and nosebleeds when overdrawn.
-- Inead, the Honest Blade (daily relic): hand-and-a-half sword of gold light made solid, plain grey grip. It shines bright gold and rings softly when drawn (owner order 2026-11-25: the loud opposite of his dull black armor), so he draws it only for the last stroke. It shows what is real in light. Illusions fail, Veils show grey form, mana constructs and Grey Grafts split at their seams. Cheap to hold (it chose him). Public assumes a Tenet-made weapon.
+- Inead, the Honest Blade (daily relic): hand-and-a-half sword of gold light made solid, plain grey grip. It shines bright gold and rings softly when drawn (owner order 2026-11-25: the loud opposite of his dull black armor), so he draws it only for the last stroke, except for [Gold Bolt], which he uses often and in the open (owner order 2026-12-02). It shows what is real in light. Illusions fail, Veils show grey form, mana constructs and Grey Grafts split at their seams. Cheap to hold (it chose him). Public assumes a Tenet-made weapon.
 - Ladder: start, Inead + 6 minor relics. First loan ch 47 (Thessa, round shield, to Felix; law: it always returns to its bearer's arm, which saves Felix at sea, ch 397). Ch 120: twelve relics. Ch 176: seal breaks, 100 relics. Ch 260-330: Inead refuses him after he kills without confirmation. Ch 280: Armory of a Thousand Names (mass loans). Vault floors (ten, one per Sovereign's seal): 1-3 by ch 200, 4-6 ch 420-445, 7-9 by ch 560, 10 ch 590 (see bible/creatures.md).
 
 ##### 15h. The Dragon Sepiroth
@@ -478,7 +478,7 @@ Writer reference (owner order 2026-12-01; research notes, not canon, never named
 
 ##### Weapons in hand
 - Left: the dark lance, short (1.5 m), held at the hip, point forward. One tap on the ring opens it into two tall black wings in one beat; another tap folds them back into the lance. No shield.
-- Right: Inead, drawn only for the final stroke: gold light, held low and back, one cut, then gone. Or held up while it gathers light for [Gold Bolt] (five minutes), then one gold lightning bolt. Eden uses [Gold Bolt] often.
+- Right: Inead, drawn only for the final stroke (except [Gold Bolt], used often): gold light, held low and back, one cut, then gone. Or held up while it gathers light for [Gold Bolt] (five minutes), then one gold lightning bolt. Eden uses [Gold Bolt] often.
 - He never fights with both at full reach. One hand protects with the wings (the roof); the other strikes (the lamp).
 
 ##### Stance and footwork
@@ -581,7 +581,7 @@ A bonded knight may also send a small item through Stillwater without calling th
 6. **Look and aura.** Each call shows its look once (style-pack.md section 9). Exa rises black with a gold ring; Inead opens as gold light; Umra's seams flash; a spirit's eyes light on its call.
 
 #### Three layers of truth (keep them apart)
-- **Public:** Raiments and relics are in "the Vault" since the Night the Relics Vanished; a few still answer a named borrower. Spirit beasts are "beasts of the deep mana veins". Eden's wings and lances are his own Tenet's trick.
+- **Public:** Raiments and relics are in "the Vault" since the Night the Relics Vanished; a few still answer a named borrower. Spirit beasts are "beasts of the deep mana veins". Eden's wings, jousting lance and gold lightning are his own twin-Tenet's trick.
 - **What Eden believes:** the Door and the Gate are a rare twin-Tenet of his Argentine blood (bible/systems.md section 15). His relics answer him because he learned their names in the dream Vault. Spirit beasts are the same as the public layer. He does not yet know where Aster came from.
 - **True:** the Void is the Emperor's boundary, and its soldiers are souls who stayed (bible/creatures.md) (reveal 340, 425). The Gate is Sepiroth's (reveal 425). Stillwater lies inside the living planet, Aiwa's body, where the planet's mind keeps its spirit fragments (bible/characters.md, reveal 770).
 - Nothing in arc 2 may show the true layer.

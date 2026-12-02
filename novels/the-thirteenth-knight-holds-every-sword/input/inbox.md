@@ -6,3 +6,8 @@ Owner ideas land here. The Planner (roles/planner.md) develops them, places fore
 ## Unprocessed
 
 ## Processed
+- 2026-12-02: Exa = lance with wings, no shield; Eden uses no shield -> bible/equipment.md, bible/systems.md, bible/kits.md.
+- 2026-12-02: Exa wing shape from the owner's picture; [Shadow Reach] (any shadow, no limit); [Roof Cut] replaces Lintel -> bible/equipment.md, bible/systems.md.
+- 2026-12-02: Inead [Gold Bolt]: 5 minutes of charging, no other limit, used often -> bible/systems.md, bible/kits.md, outline arc-5/7/8.
+- 2026-12-02: Exa as a jousting lance when mounted ([Tilt Charge], ch 255) -> bible/kits.md, bible/systems.md.
+- 2026-12-02: raise other fighters' weapons and abilities to Eden's detail (owner approved) -> bible/kits.md, bible/equipment.md, outline ch 5, 34, 63, 71, 78, 132, 146, 158.

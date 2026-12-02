@@ -355,7 +355,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Lanterns and Ledgers
 - Last Archer
 - Last Light
-- Shield Catch
+- Wing Catch
 - Ledger of Souls
 - Ledger of Wrongs
 - Lindqvelle
@@ -804,8 +804,8 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 - Vacuss Door = the name people use for Eden's shadow power.
 
 #### Attacks and moves
-- [Shield Catch] = lance opens into the tall shield to catch and steer a blade on the raised ring.
-- [Exa] = black lance that opens into a TALL black shield; not round.
+- [Wing Catch] = lance opens its wings to catch and steer a blade against the shaft.
+- [Exa] = black lance that opens wide black wings to protect Eden and folds back into a lance; never a shield.
 - [Inead] = gold sword that shows a Veil's grey body.
 - [Dawnbreak] = Rowan's gold light that burns Husks.
 - [Witness] = Lysette replays the last minutes of a place as ghost-light.
@@ -813,7 +813,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 - [Stitch] = Okoru binds wounds and limbs with threads.
 - [Injunction] = Valerius's sword drags a line that becomes a wall.
 - [Shadow Swing] = Eden's pivot on the front foot.
-- [Lintel] = shield flat overhead, Inead drawn under it in one cut.
+- [Lintel] = both wings flat overhead, Inead drawn under them in one cut.
 - [Seam Cut] = Inead follows a seam its light shows.
 - [Switcheroo] = Seraphine swaps her place with a target.
 - [Grask] = a grafted arm swells grey and grabs.
@@ -859,9 +859,9 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 | ash | what is left after a fire; never used for an enemy |
 | black plates | Umra, Eden's black armor |
 | gold sword | Inead, the sword of gold light |
-| black lance | Exa, called up out of Eden's shadow; one tap on its ring opens it into a tall black shield (never a case) |
+| black lance | Exa, called up out of Eden's shadow; one tap on its ring opens it into two wide black wings; another tap folds them back (never a case, never a shield) |
 | washed-out wall | Valerius's line made real by his spoken sentence; one short breath each |
-| tall shield | [Exa] opened out; flat, point above the top edge; NOT the round shield [Thessa] |
+| black wings | [Exa] opened out; two wide wings curved forward, point above the top edge; Exa is never a shield and never the round shield [Thessa] |
 | gauge | the build-and-spend feeling of a job on top of mana; not a level or a number | 
 | class | the kind of fighter the school writes down; one per person |
 | job | the work a person does now; one to three; names their learned skills |
@@ -927,7 +927,7 @@ An early scan of the first draft found the same thing called by two names, and s
 | Gun | **mana-lock rifle** | "a gun with a small spell in a glass tube" | rifle (unless a pistol) |
 | Train | **veinline** | "a train on vein-steel rails" | train line (only after first use) |
 | Round shield | **Thessa** | "a round iron shield that comes back to its holder" | round shield (after first use) |
-| Black lance | **Exa** | "he called the shield up out of his shadow; one tap on its ring opens it into a TALL flat shield" | spear, door-shield, small shield, round shield, case or sling for Exa |
+| Black lance | **Exa** | "he called the lance up out of his shadow; one tap on its ring opens two wide black wings" | spear, any word for a shield, case or sling for Exa |
 | Gold sword | **Inead** | "a sword made of gold light" | blade (only in dialogue) |
 
 #### 3. People — first use must link given name and surname
@@ -971,9 +971,9 @@ Rule: write one plain sentence of what the reader can see at first use. After th
 |---|---|---|---|
 | **[Umra]** (Eden) | "Black plates covered his chest and arms, and the helmet had a narrow slit." | "the black plates" | cold, heavy joints |
 | **[Inead]** (Eden) | "A sword made of gold light stood in his hand." | "the gold sword" | light shows him; small ache behind the eyes |
-| **[Exa]** (Eden) | "A black lance hung at his back in a leather case. He tapped the ring at its end. The lance opened into a tall flat black shield with a raised iron ring on the front." | "the black lance", "the tall shield" | only as strong as his grip and aura; slow heavy blows push him back |
+| **[Exa]** (Eden) | "A black lance rose out of his shadow. He tapped the ring at its end. Two wide black wings opened from the shaft." | "the black lance", "the black wings" | only as strong as his grip and aura; slow heavy blows push him back |
 | **[Door]** (Eden) | "He tapped the dark edge twice and a black opening appeared in the shadow." | "a black opening" | needs a sharp edge of light and dark |
-| **[Shield Catch] / [Shadow Swing] / [Cold Gust]** | Show the hand movement and where the point goes; then name it once. | "the ring caught the blade", "he turned on his front foot", "the point went through the gap" | numb arm / numb foot / one exact opening |
+| **[Wing Catch] / [Shadow Swing] / [Cold Gust]** | Show the hand movement and where the point goes; then name it once. | "the wing folded on the blade", "he turned on his front foot", "the point went through the gap" | numb arm / numb foot / one exact opening |
 | **[Void Heir]** | "Under his name on the register stood a third line he had never seen." | "the third line" | never said aloud |
 | **[Rill]** (Lysette) | "Two short black guns lay in a flat case at her belt. Each had a washed-out grip, and the left grip had one notch. She took one in each hand and held them low." | "her two guns", "one gun" | short range; slow to draw; one slug per gun |
 | Lysette's **[Citation]** | "A ghost-light replay held over the snow showed where the Veil was hurt. She put one short heavy slug on that exact spot." | "the replay", "one shot" | needs a still place; headache; short range |
@@ -986,7 +986,7 @@ Rule: write one plain sentence of what the reader can see at first use. After th
 | **Awakening / [Unbind]** | "A bell rang once, far away. For one breath the rule around him changed." | "his Awakening" | the Full Awakening needs the middle name spoken aloud; Flicker does not |
 | **black soldiers** (Eden) | "Three dark figures stood up out of the shadow. A white thread showed where a face should be. They made no sound." | "the dark figures", "the black soldiers" | mana each minute; never kill humans; strong light closes the exit |
 
-Never describe a power only by mood words such as "cold", "shadow", "thick air", "frosted over". Show the object, the movement, and the result. The 2026-11-29 additions (Exa's tall shield, job gauge, grey-eye tell, Awakening ladder, legion command, enemy layers, capitalization) are explained in bible/systems.md and input/style/techniques.md; gear in `bible/equipment.md`; enemies in `bible/creatures.md`; letters and grammar in `input/style/capitalization.md`.
+Never describe a power only by mood words such as "cold", "shadow", "thick air", "frosted over". Show the object, the movement, and the result. The 2026-11-29 additions (Exa's wings, job gauge, grey-eye tell, Awakening ladder, legion command, enemy layers, capitalization) are explained in bible/systems.md and input/style/techniques.md; gear in `bible/equipment.md`; enemies in `bible/creatures.md`; letters and grammar in `input/style/capitalization.md`.
 
 #### 6d. Rule for all future chapters
 

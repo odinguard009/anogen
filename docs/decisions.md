@@ -95,3 +95,6 @@ Owner: "selalu melakukan hal yang perlu seperti verifikasi total, cek dan lain-l
 - Supersedes the "advisory only" part of the entry above. New `tools/ai_tells.py` runs the vendored detector and is a blocking gate step ("AI tells", English only, needs node; without node it prints a NOTE and passes). ERROR = any high-severity finding in narration or score >= 25; quoted dialogue is exempt by the detector. Tests added in test_tools.py (ai tells: 3 checks).
 - Unlocked and changed: `engine/writer-guide.md` (one paragraph in "The checker": the AI-tell check). Locks rehashed with `rehash_lock.py`. `tools/check_chapter.py` and every style pack are unchanged.
 - Calibration: chapter 1 scores 0 (one WARNING "that said"); a narration sample with "tapestry", "testament to" and "not just X, it was Y" gives 3 ERRORs. Only one real chapter exists, so thresholds are untuned on fiction; if a gate rolls back a good plain sentence, fix the sentence and log the false positive here.
+
+## 2026-12-02: style locks rehashed
+- The Thirteenth Knight's style-pack.md model beat changed by owner order (Exa has wings, no shield); `rehash_lock.py` run for engine and novel locks.

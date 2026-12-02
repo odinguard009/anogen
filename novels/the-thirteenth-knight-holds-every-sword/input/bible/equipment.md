@@ -20,7 +20,7 @@ Kind: FACT | Owns: weapons, armor, objects | Not here: abilities -> systems.md
 
 **Eden's gear (owner order 2026-11-29).** Eden's weapons and armor are manifestations of his void power. They are not carried in cases, slings or bags. **[Exa]**, **[Inead]** and **[Umra]** come out of his shadow when called, in one beat, and return into it the same way. A chapter never shows a case, sling, box or bag for them.
 
-**Shield shapes (must not be mixed).** **[Exa]** opens into a TALL flat black shield with the point above the top edge. **[Thessa]** is ROUND. Say the shape when the reader could mix them.
+**Exa is no shield (owner order 2026-12-02).** **[Exa]** is a lance only. One tap opens two wide black wings from the shaft; they cover Eden from knee to above his head; one more tap folds them back into the lance. Eden carries and uses no shield. **[Thessa]** is the only shield he ever calls, and he lends it away (round; Felix, ch 47).
 
 **Spirit layer (bible/creatures.md).** A bonded knight may call the spirit beast to fold over the body as an extra armor layer (spirit mode 2). The layer is put on in one beat, like the armor, and carries the spirit's own corak. The spirit is called only when needed; it is not always there.
 
@@ -43,7 +43,7 @@ Rule 3 (modern setting, 1980s level plus mana engineering): weapons are modern w
 
 **Rule 4 (look and aura, owner order 2026-11-29).** Every armor, weapon, spirit beast, technique, ability and Unbind must look cool and carry AURA: a visible presence that others can see or feel. Aura is a faint light, a shimmer in the air, a hum, a cold pressure, a shadow that bends, a line of gold. Show the aura once at first use (1-2 plain sentences, what the eye sees and what the body feels) and keep a short sign of it every time after. Use simple English words: bright, dark, cold, gold line, flash, hum. Never cute, never clumsy. Eden's gear comes first: sharp, quiet, deadly, and beautiful in its black and gold.
 
-Shape canon: **[Exa]** opens into a TALL black shield, not a round one. **[Thessa]** is the round shield. **[Inead]** is a cluster of bright light made of many small gold points around a plain grey grip. **[Umra]** is black plate with a faint gold line along every seam and the edge of the helm, a narrow helm slit, and a white thread where a face should be. Older wording "tray-sized door-shield" and "small black shield" for Exa is superseded.
+Shape canon: **[Exa]** opens into wide black wings, never a shield of any shape. **[Thessa]** is the round shield and is Felix's, not Eden's. **[Inead]** is a cluster of bright light made of many small gold points around a plain grey grip. **[Umra]** is black plate with a faint gold line along every seam and the edge of the helm, a narrow helm slit, and a white thread where a face should be. Older wording "tray-sized door-shield", "small black shield" and "tall shield" for Exa is superseded.
 
 #### Eden
 
@@ -51,7 +51,7 @@ Realms (bible/systems.md): Exa and Umra come from the Void behind his shadow (Do
 
 | Gear | Corak and one visible detail | Where it comes from and how it goes back | How it is used | Limit / cost | Plain phrase after first use | First on page |
 |---|---|---|---|---|---|---|
-| **[Exa]** | Dull grey iron ring with a thin gold line round its rim; shield face black with a faint gold grain; tall, point above the top edge | The Void. Eden speaks its name in his shadow and it rises out of the dark; it sinks back the same way | Tap the ring to open or close; the ring catches a blade; held overhead for [Lintel] | Grip and aura only; slow heavy blows push him back; opening takes one beat | "the tall shield" | ch 3 |
+| **[Exa]** | Dull grey iron ring with a thin gold line round its rim; a matte black lance, about 1.5 m, with two folding wings of layered black plates with a faint gold grain (open: about 2 m across, curved forward, point above the top edge) | The Void. Eden speaks its name in his shadow and it rises out of the dark; it sinks back the same way | Tap the ring to open or close the wings; a wing folds on a blade ([Wing Catch]); both wings spread flat overhead for [Lintel] | Grip and aura only; slow heavy blows push him back; opening takes one beat | "the black wings" | ch 3 |
 | **[Inead]** | A line of gold light beside his hand that opens into a blade of swarming gold motes; plain grey grip; brightest thing on the field against his black armor | The Vault, through the Gate. Its will answers him; it can refuse. It goes back into the Vault | One cut; the light makes a Veil's face show its grey body | Needs some light; small ache behind the eyes; light shows Eden too | "the gold sword" | ch 3 |
 | **[Umra]** | Black plate with a faint gold line along every seam and the helm edge; narrow helm slit; white thread where a face should be | The Void, Door gear. Speaks its name in his shadow; plates go back into the shadow the same way | Full armor, Garo-style; applies in one beat | Mana per minute and Chill (no Tolls: Umra is Door gear) | "the black plates" | ch 3 |
 | **[Aster]** | Silver line at every joint on black plate; a Vault mark inside the helm | The Vault. A Raiment: called by the Gate with Tolls; never in the shadow; it can only be lent | Anti-invader Raiment; a rare loan | Tolls; the seventh keeps the wearer; silence after use | "the silver-lined armor" | later arc |
@@ -75,7 +75,7 @@ Realms (bible/systems.md): Exa and Umra come from the Void behind his shadow (Do
 
 Plain first-use sentences to use on the page:
 - Lysette / **[Rill]** ch 4: "Two short black guns sat in holsters sewn inside her coat. Each had a washed-out grip, and the left grip had one notch cut in it. She drew one in each hand and held them low."
-- Eden / **[Exa]** ch 3: "He said one word, and a black shield rose out of his shadow. It was tall and flat, with an iron ring on the front."
+- Eden / **[Exa]** ch 3: "He said one word, and a black lance rose out of his shadow. He tapped the iron ring on it, and two wide black wings opened from the shaft."
 - Felix / **[Nera]** ch 11 (the carry-call): "He put two fingers on the floor. A dark rifle came up out of the shadow under his hands, with a scope and one grey feather tied to the bolt."
 - Rowan / **[Sunward]** ch 4: "He pulled a flat glass-faced shield off his back. Its steel rim caught the light, and a gold sun was sealed under the glass."
 - Seraphine / **[Liss]** ch 4: "She lifted a compact black submachine gun out of the red hatbox. A red thread was wound round its grip."

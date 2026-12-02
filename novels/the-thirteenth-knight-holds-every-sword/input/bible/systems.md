@@ -39,7 +39,7 @@ Kind: FACT | Owns: special rules of the world (magic, technology, law, sport or 
 - Star Reader: thin armor (indigo robe), cards, mana core in deck. Weapon: cards.
 - Sage: thin armor (cyan robe), nouliths, mana core in floating orbs. Weapon: nouliths.
 
-Eden special: black armor (Umra/Aster), dark lance **[Exa]** that opens into a TALL shield + **[Inead]** sword, mana core in the ring at the lance end. Spirit: [Corvine], a black mechanical horse (mount and armor layer; see bible/creatures.md).
+Eden special: black armor (Umra/Aster), dark lance **[Exa]** that opens two wide black wings to protect him and folds back into a lance (no shield of any kind) + **[Inead]** sword, mana core in the ring at the lance end. Spirit: [Corvine], a black mechanical horse (mount and armor layer; see bible/creatures.md).
 
 **Scale note.** All weapon lengths and armor weights scale to Elysmar's 3x size; humans are same size, gear is heavier/longer accordingly.
 
@@ -178,7 +178,7 @@ Who wins is never settled by this list. A small tank used well is better than a 
 |---|---|---|---|
 | Vacuss Door (Eden) | god power, Emperor's gift | the SHADOW LEGIONS: he commands shadow knights, up to millions (section 15); shadow doors are only their exits and his roads | needs a hard edge of light and dark; door size = shadow size; summons drain mana each minute; deep use brings the Chill |
 | The Chill | cost of the Door | feelings go flat for hours; fingers white and numb | warmth slowly undoes it |
-| Exa (dark lance) | Door gear | the door's frame drawn out: matte black lance, about 1.5 m, cold to touch; one tap on the iron ring opens it sideways into a TALL flat black shield with the point above the top edge (IXA-style). NOT a round shield and NOT a tray-sized shield | free to hold; only as strong as Eden's grip and aura; slow heavy blows push him back; opening takes one beat |
+| Exa (dark lance) | Door gear | the door's frame drawn out: matte black lance, about 1.5 m, cold to touch; one tap on the iron ring opens two wide black wings sideways from the shaft (curved forward, about 2 m across, the point above the top edge); one more tap folds them flat into the lance again. NOT a shield in any shape | free to hold; only as strong as Eden's grip and aura; slow heavy blows push him back; opening takes one beat |
 | Inead (sword) | relic via the Gate | hand-and-a-half sword of gold light made solid (owner order 2026-11-25), plain grey grip; gives off a plain gold light and rings softly when drawn, the loud opposite of Eden's black armor; makes light honest: illusions fail, Veils show grey | needs some light; cheap to hold, but still a small drain |
 | Sepiroth Gate | god power, Valkyrie birthright | summons ANY weapon or relic stored in the Sepiroth Vault (section 15); lends them by middle name | drain per second per relic; fever, nosebleed when overdrawn |
 | Raiments and Tolls | gear | holy armor, each with one power | Tolls add weight; seventh Toll Keeps (Eden: the Emperor surfaces) |
@@ -246,7 +246,7 @@ The registry cannot read beings it did not birth. Eden sees the Pillars' roles o
 
 #### 13. Signature attacks and the label
 - A signature attack is a person's rare, decisive move. One per person at first; more unlock later for a story reason (a test, a loan, a new stage).
-- Ordinary technique (named moves such as Shield Catch, Shadow Swing, Cold Gust, Shadow Lock, Shadow Step) can carry the label on its first use and when it decides a fight.
+- Ordinary technique (named moves such as Wing Catch, Shadow Swing, Cold Gust, Shadow Lock, Shadow Step) can carry the label on its first use and when it decides a fight.
 - LABEL FORMAT (owner order 2026-11-26, replaces the old "once, max 2" rule): every NAMED weapon, ability, technique, signature or ultimate move, job and class is written **[Name]** in bold with square brackets, EVERY time it is named in narration or in an on-page reading, not only the first time. Examples: **[Inead]**, **[Exa]**, **[Lintel]**, **[Witness]**, **[Black Lancer]**, **[Knight]**, **[Unbind: Evrin]**. Nameless things stay plain ("a sword", "a spell").
 - IN SPOKEN DIALOGUE the name is ALSO **[Name]** (owner order 2026-11-26: "benar"): "Draw **[Inead]**," she said. Ordinary nouns ("a knight") stay plain.
 - The class/job reading that appears in Eden's head is the bold bracket too: **[Knight]**, **[Black Lancer]**. The old italic reading is retired.
@@ -255,10 +255,10 @@ The registry cannot read beings it did not birth. Eden sees the Pillars' roles o
 
 | Person | Attack | Look and body | Effect | Limit or cost | First shown |
 |---|---|---|---|---|---|
-| Eden | [Shield Catch] (technique) | black lance opens into the tall shield mid-thrust | traps the blade on the iron ring | only against a blade | ch 5 |
+| Eden | [Wing Catch] (technique) | black lance opens its wings mid-thrust | a wing folds on the blade and locks it against the shaft | only against a blade | ch 5 |
 | Eden | [Shadow Swing] (technique) | pivot on the front foot | the charge passes; lance butt to a joint | needs the enemy to commit | ch 16 |
 | Eden | [Cold Gust] (technique) | lance through a narrow gap in a guard | stops a point at the throat | one exact opening | ch 22 |
-| Eden | [Lintel] (signature 1) | tall shield flat overhead, Inead drawn under it in one motion | ends the fight in one cut | must take the blow on the shield first | ch 25 |
+| Eden | [Lintel] (signature 1) | both wings spread flat overhead like a roof, Inead drawn under it in one motion | ends the fight in one cut | must take the blow on the wings first | ch 25 |
 | Eden | [Seam Cut] (signature 2) | Inead follows the seam its light shows | splits grafts, joints, illusions | needs light and a seam | ch 49 |
 | Eden | [Shadow Swallow] | a door closes on an attack | swallows it, can release it later | one attack at a time; Chill | ch 180 |
 | Lysette | [Citation] (legal joke) | one short heavy slug from one of her two guns, placed on the exact spot a replay showed was hurt | drops a bigger fighter | needs a replay first: headache; short range; one shot per gun before the gauge refills | ch 45 |
@@ -356,7 +356,7 @@ At age 10 Liora's Valkyrie art Keeping sealed his Gate, his Door and his memory 
 ##### 15d. Vacuss Door in detail (theme: every ending is a way in)
 - He cuts doors into shadows. What sleeps in the Void comes through, or the door's frame becomes a weapon.
 - Rule of edges: a door needs a shadow with a clear edge (light AND dark). Total darkness: no doors. Flat noon: tiny doors. Door size is capped by shadow size.
-- Dark lance (daily form): the door's frame drawn out as a short black lance (1.5 m, matte, faintly cold). One tap on the iron ring: it opens sideways into a TALL flat black shield with a raised ring on the front, the point above the top edge (IXA-style; not round). Another tap: lance again. At the academy he uses it only to block.
+- Dark lance (daily form): the door's frame drawn out as a short black lance (1.5 m, matte, faintly cold). One tap on the iron ring: two wide black wings unfold sideways from the shaft, curved forward, about 2 m across, the point above the top edge. Another tap: the wings fold flat and it is a lance again. Eden uses no shield of any kind (owner order 2026-12-02: Exa is only a lance that opens wings to protect). At the academy he uses the wings only to protect.
 - Summons step out of shadows. Soldiers cost a little mana a minute; Pillars a lot. A full legion needs a day to wake and a huge shadow (city at dusk, storm, eclipse).
 - The Emperor's law, kept by the Door: summoned knights never kill humans (they disarm, drive, wall off). Against Hushborn they kill freely. Eden learns why at ch 170.
 - Cost: the Chill. Deep use cools his feelings for hours. Warmth slowly undoes it.
@@ -407,7 +407,7 @@ Pearl-white, with scales as large as shields and molten-silver eyes. Lord of Hea
 The Emperor's last echo: a tall man with his face always turned away, at a board game on a white floor that ends in nothing. Trains Eden. Refuses his name. He wants Eden to live as Eden, not as him (reveal ch 400). He is not training a successor; he is finishing.
 
 ##### 15j. Taps, Raiments and Eden's armor (details: bible/equipment.md; tricks: engine/battle.md)
-- The tap: one tap on **[Exa]**'s iron ring switches lance and tall shield; three taps and a name open the Gate for a Raiment (holy armor from the Vault). Borrowers answer the third tap with their own middle name. No name uses the word "knock".
+- The tap: one tap on **[Exa]**'s iron ring switches lance and open wings; three taps and a name open the Gate for a Raiment (holy armor from the Vault). Borrowers answer the third tap with their own middle name. No name uses the word "knock".
 - Umra (Thirteenth Vigil armor) is drawn from his own shadow: no Tolls, costs Chill.
 - Raiments toll; the seventh Toll Keeps a wearer forever. Eden cannot be Kept (Void); at his seventh the Emperor's essence surfaces instead.
 - Eden's own armor is Aster, Liora's masterwork, sealed black until ch 175; it evolves in stages and spends her keepsakes (bible/equipment.md, bible/characters.md).
@@ -466,9 +466,9 @@ Eden's cover: he acts "good, tired, unambitious". He wins the way a Year 5 rank 
 Writer reference (owner order 2026-12-01; research notes, not canon, never named on the page): Eden's fighting blends two influences. From Sung Jin-woo (Solo Leveling): fast, precise strikes; the shadow as a place to step out of; an army that rises from shadows and obeys one man; a calm voice in a crowd. From Kishou Arima (Tokyo Ghoul): cold, economical fights; weapons made from his own power; a quiet voice before a strike. Eden's version: he never rushes, he reads first, he uses the shadow as a door, and he ends a fight with one cut. Keep his flat voice: no speeches while he fights.
 
 ##### Weapons in hand
-- Left: the dark lance, short (1.5 m), held at the hip, point forward. One tap on the ring opens it into a TALL flat black shield (raised ring on the front) in one beat. Not round.
+- Left: the dark lance, short (1.5 m), held at the hip, point forward. One tap on the ring opens it into two wide black wings in one beat; another tap folds them back into the lance. No shield.
 - Right: Inead, drawn only for the final stroke: gold light, held low and back, one cut, then gone.
-- He never fights with both at full reach. One hand blocks (the lintel); the other strikes (the lamp).
+- He never fights with both at full reach. One hand protects with the wings (the lintel); the other strikes (the lamp).
 
 ##### Stance and footwork
 - Swallow Stance: side-on, weight on the back foot, lance held at an angle. He looks bored.
@@ -476,7 +476,7 @@ Writer reference (owner order 2026-12-01; research notes, not canon, never named
 - He lets the opponent come. He rarely takes the first step.
 
 ##### Rhythm: Close, Open, Light
-Shield (close), lance (open), sword (light). In practice: block to read, open their guard, end it with one cut. Most of his duels in Stage I last three or four exchanges.
+Wings (close), lance (open), sword (light). In practice: block to read, open their guard, end it with one cut. Most of his duels in Stage I last three or four exchanges.
 
 ##### Signature opening
 He lowers both weapons and waits. The first exchange he only blocks, watching shoulders and shadows. The second exchange ends the fight. Veterans recognize it and stop smiling.
@@ -485,10 +485,10 @@ He lowers both weapons and waits. The first exchange he only blocks, watching sh
 Slow blink before he finishes. One tap on the ring at the lance end when he decides. "Fine." before going serious. Polite and very quiet, glove off, when he is angry.
 
 ##### The moves (named; debut chapters)
-1. Shield Catch: the tall shield catches a blade and locks it against the raised ring (5).
+1. Wing Catch: a wing folds on a blade and locks it against the shaft (5).
 2. Shadow Swing: pivot past a charge; lance butt to a joint (16).
 3. Cold Gust: lance through the narrow gap in a guard (22).
-4. Lintel: shield overhead, Inead under it, one motion (25).
+4. Lintel: wings flat overhead, Inead under them, one motion (25).
 5. Seam Cut: Inead follows the seam its light reveals (armor joints, grafts, illusions) (49).
 6. Shadow Lock: lance planted; the line holds against a charge (66).
 7. Shadow Swallow: a door closes on an attack and keeps it (180).
@@ -552,7 +552,7 @@ Reference: Garo's Makai armor. Makai armor is kept in another realm, called by a
 #### The three realms, plus two smaller categories
 | Realm | Holds | How it is called | What you see | Clock | Cost | Who can open it |
 |---|---|---|---|---|---|---|
-| **The Void** (behind Vacuss Door, reached from Eden's shadow) | Door gear: [Exa] (lance and shield), [Umra] (black armor, gold seams). The Void Knights' armor and the Sleeping Legions. | Eden speaks the piece's name in his shadow. A dark shape rises from a shadow big enough to hold it, and sinks back when released. | a dark rise out of the floor, a short hum, the gold seams flash once | no hard clock; Door gear lasts while the mana holds | mana per minute, plus Chill | Eden (his Door) only |
+| **The Void** (behind Vacuss Door, reached from Eden's shadow) | Door gear: [Exa] (lance and wings), [Umra] (black armor, gold seams). The Void Knights' armor and the Sleeping Legions. | Eden speaks the piece's name in his shadow. A dark shape rises from a shadow big enough to hold it, and sinks back when released. | a dark rise out of the floor, a short hum, the gold seams flash once | no hard clock; Door gear lasts while the mana holds | mana per minute, plus Chill | Eden (his Door) only |
 | **The Vault** (Sepiroth's Gate) | Holy relics and Raiments: [Inead] (a will of gold light), [Thessa], [Aster], [Rhael], and every relic from the Night the Relics Vanished | Eden calls the relic by the NAME he learned in the dream Vault (bible/systems.md section 15). The Dragon opens the Gate. A borrower taps the ring three times and answers with their OWN middle name, spoken low, to the relic alone; nothing wakes. | Inead opens as a line of gold light beside his hand. Aster covers his body in one beat, with a silver line at each joint. | Raiments (Aster, Rhael): Tolls; the seventh keeps the wearer. Relics (Inead, Thessa): mana drains each second while held. | Tolls plus the relic's will; a relic can refuse | Eden by the Gate; a borrower by the ring taps and own middle name |
 | **Stillwater** (new; where great-spirit beasts rest between calls) | Spirit beasts: [Corvine], [Vesper], [Helio], [Murk], [Gallow], [Rusk], [Nocte], [Brann], [Grisk], [Eilen], [Sensu], [Thalin] | A bonded knight speaks the bond word or touches the bond mark. A rift of light or shadow opens in a circle, and the beast comes through. | a circle of light or dark, one hum, the beast steps out and the rift closes | the beast stays while the bond holds mana; it goes back when the knight stops the call | the bond's mana (the memory the knight gave was paid ONCE, at bonding) | only bonded knights |
 | **Tenet storage** (no realm) | The user's own Tenet holds the gear: Clara's staff in stone, Valerius's [Kest] in the line he draws, Seraphine's [Liss] in the Mischief swap | Normal use of the Tenet (its own one limit applies) | the staff sinks into the floor; the sword goes into the line; the gun goes into the hatbox | the Tenet's limit | the Tenet's limit | the user only |
@@ -570,7 +570,7 @@ A bonded knight may also send a small item through Stillwater without calling th
 6. **Look and aura.** Each call shows its look once (style-pack.md section 9). Exa rises black with a gold ring; Inead opens as gold light; Umra's seams flash; a spirit's eyes light on its call.
 
 #### Three layers of truth (keep them apart)
-- **Public:** Raiments and relics are in "the Vault" since the Night the Relics Vanished; a few still answer a named borrower. Spirit beasts are "beasts of the deep mana veins". Eden's shields and lances are his own Tenet's trick.
+- **Public:** Raiments and relics are in "the Vault" since the Night the Relics Vanished; a few still answer a named borrower. Spirit beasts are "beasts of the deep mana veins". Eden's wings and lances are his own Tenet's trick.
 - **What Eden believes:** the Door and the Gate are a rare twin-Tenet of his Argentine blood (bible/systems.md section 15). His relics answer him because he learned their names in the dream Vault. Spirit beasts are the same as the public layer. He does not yet know where Aster came from.
 - **True:** the Void is the Emperor's boundary, and its soldiers are souls who stayed (bible/creatures.md) (reveal 340, 425). The Gate is Sepiroth's (reveal 425). Stillwater lies inside the living planet, Aiwa's body, where the planet's mind keeps its spirit fragments (bible/characters.md, reveal 770).
 - Nothing in arc 2 may show the true layer.

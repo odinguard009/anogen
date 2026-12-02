@@ -432,3 +432,10 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - Romance: the 6 milestone warnings come from romance_check reading WRITTEN chapters; each milestone has its outline line (V0 ch 131, F2 ch 147, S0 ch 10, L0 ch 6, L4 ch 128, S3 ch 142). They clear when those chapters exist.
 - AI-tell gate calibration on two samples: plain narration in the style-pack voice (about 300 words, dialogue included) scores 0 with 0 findings; a purple sample (symphony, pivotal, testament to, underscored, "wasn't just X; it was Y", "Moreover", em dash) gets 5 ERRORs and 2 WARNINGs. Thresholds kept (high severity or score >= 25).
 - Arcs 10-18 stay block outlines on purpose: their STATUS lines say to expand to chapter lines after the previous arc exists as real text (a line written now would be rewritten then). The owner's order of 2026-12-01 covered lines to ch 425.
+
+## 2026-12-02: Exa is a lance with wings; Eden uses no shield (owner order)
+- Order: Exa is only a lance that opens wide wings to protect Eden, then returns to a lance. Eden does not use a shield.
+- Canon now: one tap on Exa's iron ring opens two wide black wings from the shaft (about 2 m across, curved forward, point above the top edge); one more tap folds them back. Never called a shield. Thessa stays the round shield, a relic Eden only lends (Felix, ch 47); Eden never carries it.
+- Renamed: [Shield Catch] becomes [Wing Catch] (ch 5; numb lance arm). [Lintel] keeps its name: both wings spread flat overhead, Inead drawn under them (ch 25).
+- Revised: bible (systems, equipment, kits, glossary), outline (arc-1 ch 3, 5, 19, 25, 44, 47; arc-4 ch 158, 179, 191; arc-5 ch 203, 230; pacing), style (techniques, capitalization, style-pack model beat, brief). Rowan's riot shield, Gorrath's tower shield and other knights' shields are unchanged. Chapter 1 never named Exa, so no chapter was edited.
+- Style-pack changed by owner order (one model-beat sentence); locks rehashed.

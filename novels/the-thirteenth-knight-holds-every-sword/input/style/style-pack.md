@@ -51,7 +51,7 @@ Read this file before any other style file. If another file disagrees with this 
 
 ## Model beats (mine, level A1-A2)
 1. Room: "The switchroom was long and narrow. One lamp stood by the board. Eden counted three ways out."
-2. Fight: "The Husk swung. Eden put the tall shield up. Wood hit iron and stopped. He drove the lance into its knee."
+2. Fight: "The Husk swung. Eden opened the black wings. Wood hit iron and stopped. He drove the lance into its knee."
 3. Feeling of another person: "Lysette stopped talking. She looked at the cloth in her hands. She did not let it go."
 4. Pause: "Harman read the page. Then he read it again."
    "..."

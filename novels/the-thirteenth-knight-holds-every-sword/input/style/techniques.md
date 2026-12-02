@@ -99,10 +99,10 @@ Note: Witness first use moved from planned ch 13 to ch 11 because the outline's 
 
 #### First uses planned from the archived first draft (NOT on the page; the new draft restarts at chapter 1)
 - Umra | ch 3 | described: yes (black plate, faint gold seams, white helm thread; armor applies in one beat) | limit shown: yes (cold; needs care)
-- Exa | ch 3 | described: yes (tall flat shield, raised ring) | limit shown: partly
+- Exa | ch 3 | described: yes (lance; wide black wings open from the shaft) | limit shown: partly
 - Inead | ch 3 | described: yes (gold light, one note, shows grey body) | limit shown: partly (ache behind the eyes)
 - Rill | ch 4 | described: yes (two short black guns, washed-out grips, notch on left grip) | limit shown: yes (must step back to draw)
-- Shield Catch | ch 5 | described: yes (the ring catches a blade) | limit shown: yes (only the ring is seen)
+- Wing Catch | ch 5 | described: yes (a wing folds on a blade) | limit shown: yes (only the wing is seen)
 - Sile | not used yet (outline ch 8 line marked)
 - Witness | ch 13 | described: yes (brass lens, three wheels, ghost-light replay) | limit shown: partly (replay only from time of death)
 - Injunction | ch 16 | described: yes (a drawn line becomes a washed-out wall; each ruling costs a breath) | limit shown: yes

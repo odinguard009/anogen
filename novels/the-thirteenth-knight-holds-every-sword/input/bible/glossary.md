@@ -359,8 +359,8 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Ledger of Souls
 - Ledger of Wrongs
 - Lindqvelle
-- Lintel
-- Lintel and Lamp
+- Roof Cut
+- Roof and Lamp
 - Liora
 - Liora Argentine
 - Lirenne
@@ -813,8 +813,9 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 - [Stitch] = Okoru binds wounds and limbs with threads.
 - [Injunction] = Valerius's sword drags a line that becomes a wall.
 - [Shadow Swing] = Eden's pivot on the front foot.
-- [Lintel] = both wings flat overhead, Inead drawn under them in one cut.
+- [Roof Cut] = both wings flat overhead, Inead drawn under them in one cut.
 - [Seam Cut] = Inead follows a seam its light shows.
+- [Gold Bolt] = Inead gathers light for ten slow breaths, then one bolt of gold lightning.
 - [Switcheroo] = Seraphine swaps her place with a target.
 - [Grask] = a grafted arm swells grey and grabs.
 - [Hrak] = a grafted arm swells grey and grabs (Ilsabet's).

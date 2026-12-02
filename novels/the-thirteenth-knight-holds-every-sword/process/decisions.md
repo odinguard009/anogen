@@ -439,3 +439,8 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - Renamed: [Shield Catch] becomes [Wing Catch] (ch 5; numb lance arm). [Lintel] keeps its name: both wings spread flat overhead, Inead drawn under them (ch 25).
 - Revised: bible (systems, equipment, kits, glossary), outline (arc-1 ch 3, 5, 19, 25, 44, 47; arc-4 ch 158, 179, 191; arc-5 ch 203, 230; pacing), style (techniques, capitalization, style-pack model beat, brief). Rowan's riot shield, Gorrath's tower shield and other knights' shields are unchanged. Chapter 1 never named Exa, so no chapter was edited.
 - Style-pack changed by owner order (one model-beat sentence); locks rehashed.
+
+## 2026-12-02: [Lintel] renamed [Roof Cut]; Inead gets [Gold Bolt] (owner order)
+- The owner did not understand "Lintel" (the beam over a door). Plain name chosen: [Roof Cut] (both of Exa's wings flat overhead like a roof, Inead drawn under them, one cut; ch 25). "Lintel and Lamp" is now "Roof and Lamp". A real door lintel in arc-7 ch 314 is unchanged.
+- New: Inead can shoot lightning but must gather first. [Gold Bolt] (signature 3): about ten slow breaths of gathering (hum climbs, light grows), then one bolt of gold lightning in a straight line, about 60 m. While it gathers Eden stands still and is the brightest thing on the field, so Exa's wings cover him; a hit on him breaks the charge; one bolt per fight, a minute to gather again; hard ache behind the eyes; unavailable while Inead refuses him (260-330).
+- First use placed at ch 203 (the Husk tide at the outer gate: wings hold the gap, the bolt runs down the ditch). Files: systems, equipment, kits, glossary, techniques, capitalization, arc-5, and the Lintel rename across bible, outline and style.

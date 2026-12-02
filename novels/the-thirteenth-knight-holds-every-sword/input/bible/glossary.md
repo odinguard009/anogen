@@ -807,8 +807,8 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 - [Wing Catch] = lance opens its wings to catch and steer a blade against the shaft.
 - [Shadow Reach] = Exa's point goes into one shadow and comes out of any other.
 - [Tilt Charge] = Exa grown to a jousting lance on Corvine, couched under Eden's arm.
-- [Vault Rain] = Eden opens the Vault and every weapon of its open floors flies at the Hushborn; none touches a human (ch 494).
-- [Shadow Keep] = Eden lets five weapons rest in his friends' shadows after the Long Day; secret (ch 495, used 788).
+- [Vault Rain] = Eden opens the Vault and every weapon of its open floors flies at the Hushborn; none touches a human (ch 298).
+- [Shadow Keep] = Eden lets five weapons rest in his friends' shadows after the Long Day; secret (ch 299, used 549).
 - [Rootspear] = Lysette's kept relic: a pale ash spear that roots and holds ground.
 - [Bronze Palm] = Clara's kept relic: a bronze glove that heals at once and reaches one pace past her hand.
 - [Plumb Line] = Valerius's kept relic: a plumb weight whose line no Hushborn can cross.
@@ -889,7 +889,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 | grey eye | a Veil's eyes go grey for one breath in clean light; ordinary sun and fire do not |
 | clean light | a mana-lamp at full white, a ward-lamp's white light, or Inead's gold light |
 | Hierarch | a general-class Hushborn with a human-level mind and one theme; seven known |
-| Tharn | Hierarch behind the Mawgate nest; felt in ch 34, blocked in ch 50 |
+| Tharn | Hierarch behind the Mawgate nest; felt in ch 23, blocked in ch 34 |
 | the Void | the Emperor's boundary behind Vacuss Door, reached from Eden's shadow; holds Door gear and the Void Knights (bible/systems.md) |
 | the Vault | Sepiroth's Gate vault of holy weapons and Raiments; called by the Gate (bible/systems.md) |
 | the Stillwater | where great-spirit beasts rest between calls; called by a bond memory (bible/systems.md) |
@@ -950,11 +950,11 @@ An early scan of the first draft found the same thing called by two names, and s
 
 #### 3. People — first use must link given name and surname
 
-- **Eden Wren** — the name everyone uses. True name **Eden Aster Argentine** is a secret until ch 160. Never use "Argentine" in narration before then.
+- **Eden Wren** — the name everyone uses. True name **Eden Aster Argentine** is a secret until ch 94. Never use "Argentine" in narration before then.
 - **Lysette Hollen** — full name Lysette Maren Hollen, rank four, Committee vice-chair.
 - **Rowan Tallis** — loud, open, light in his hands.
 - **Clara Belmont** — healer with a staff; the green line is **[Wyl]**.
-- **Felix Ashgrove** — quiet, asks "Eaten today?"; middle name **Perrin**, given in ch 12.
+- **Felix Ashgrove** — quiet, asks "Eaten today?"; middle name **Perrin**, given in ch 8.
 - **Seraphine Aurenmark** — princess, rank six, swaps places with **[Switcheroo]**.
 - **Valerius Aurenmark** — senior duellist, Squad One.
 - **Halvard Strent** — always give the full name at first use in a chapter; afterwards "Strent".
@@ -963,11 +963,11 @@ An early scan of the first draft found the same thing called by two names, and s
 
 #### 4. Things that must not be mixed
 
-- **Handkerchief** — small white cloth with a silver feather. Given in ch 1, washed and folded by ch 26. Eden keeps it.
-- **Scarf** — grey wool, Lysette's; loaned in ch 33, worn all winter. A different object.
+- **Handkerchief** — small white cloth with a silver feather. Given in ch 1, washed and folded by ch 19. Eden keeps it.
+- **Scarf** — grey wool, Lysette's; loaned in ch 22, worn all winter. A different object.
 - **Rank eight** — write the number as a word ("rank eight"), never "rank 8" in narration.
-- **Corentin Hollen** — Lysette's brother, executed in PR 110 by the Vigil. She does **not** know who did it until ch 140.
-- **Liora** — Eden's mother, dead before the story. The Tailor sends regards in ch 50; the Valkyrie-and-seal truth comes at 175 and the death truth at 425.
+- **Corentin Hollen** — Lysette's brother, executed in PR 110 by the Vigil. She does **not** know who did it until ch 82.
+- **Liora** — Eden's mother, dead before the story. The Tailor sends regards in ch 34; the Valkyrie-and-seal truth comes at 100 and the death truth at 234.
 - **Ashen Crowns**: **Cinder** = new recruit, **Ember** = soldier, **Crown** = grafted leader. Use only these three.
 
 #### 6b. Plain-word map for confusing words

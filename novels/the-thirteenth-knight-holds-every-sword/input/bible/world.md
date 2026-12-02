@@ -7,7 +7,7 @@ Kind: FACT | Owns: places, societies, institutions, daily life | Not here: speci
 
 ### World: Elysmar (compact rules; details are in the other bible files)
 
-**Planet.** Three times Earth's surface; seven continents in Earth's layout mirrored east-west. Halveren (Europe analog) north-centre; Kesharra (Asia analog) to its WEST; Vastlund (North America analog) EAST across the Grey Gulf; Okarune (Africa analog) south past the Middle Sea; Selvara (S. America analog) south-east; Ruhnmara (Australia analog) south-west; Glaceren at the south pole. Year: PR (Pale Reckoning) 112, autumn. The invasion has lasted 10 generations, more than 600 years. The world adapted: Crown Wells, knight orders, the Southern Wall, and the Thirteenth Vigil exist to end it.
+**Planet.** Three times Earth's surface; seven continents in Earth's layout mirrored east-west. Halveren (Europe analog) north-centre; Kesharra (Asia analog) to its WEST; Vastlund (North America analog) EAST across the Grey Gulf; Okarune (Africa analog) south past the Middle Sea; Selvara (S. America analog) south-east; Ruhnmara (Australia analog) south-west; Glaceren at the south pole. Year: PR (Pale Reckoning) 69, autumn. The invasion has lasted 10 generations, more than 600 years. The world adapted: Crown Wells, knight orders, the Southern Wall, and the Thirteenth Vigil exist to end it.
 
 **Scale and people.** Elysmar is 3x Earth's surface. All distances, areas, lengths, heights, city sizes, and travel times are 3x Earth scale. Population is scaled to area but reduced by invasion, monsters, and Veils to 80% of Earth's population. Armies and crowds follow these numbers; never use Earth-scale crowds.
 
@@ -15,7 +15,7 @@ Kind: FACT | Owns: places, societies, institutions, daily life | Not here: speci
 
 **Mana.** The planet's life-current in rock veins and wells. People hold it in a core; capacity in mana orb tones (1-7). Each person has one Tenet (ability): a theme from their deepest conviction, deepening in Tiers (Spark, Shape, Keen, Reach, Lord) only when that conviction is tested. Overdraw: mana-wither. The Rejection: Elysmar's mana slowly unmakes beings not born of it.
 
-**Great Spirit.** The deep mana veins hold a great spirit (public view; the link to the planet's mind is secret until ch 770). It wants to help fight the invasion. It divided into mechanical beast-spirits, which bond with chosen knights (not all can bond). Bond gives sense, aid, and a small skill; the beast is called only when needed (bible/creatures.md). Eden's spirit is a black mechanical horse wearing black armor matching his (Garo-style).
+**Great Spirit.** The deep mana veins hold a great spirit (public view; the link to the planet's mind is secret until ch 532). It wants to help fight the invasion. It divided into mechanical beast-spirits, which bond with chosen knights (not all can bond). Bond gives sense, aid, and a small skill; the beast is called only when needed (bible/creatures.md). Eden's spirit is a black mechanical horse wearing black armor matching his (Garo-style).
 
 **Names.** Verandel: given, hidden middle (soul-bound, used in oaths and relic loans), house. Public form: given + house. Telling your middle name is deep trust. A Veil cannot speak its victim's middle name.
 
@@ -33,7 +33,7 @@ Kind: FACT | Owns: places, societies, institutions, daily life | Not here: speci
 
 **Public order rule (2026-11-29).** The public knows the Pale, the Wall, the silence and "bad luck". It does not know that invaders wear human faces. Veil and graft reports go into sealed Form 13-B. Panic would empty food lines, start a run on the wells and hand the Ashen Crowns proof of the hidden Void Host. Newspapers write "lawlessness", never "Veil". This is why the Vigil works in one quiet room with no witnesses.
 
-**Grand scale without a tour (2026-11-29; relaxed 2026-12-01: one scale cue per chapter is the FLOOR, a second big image is allowed; see world-lock.md section 6).** Elysmar is huge and the invasion is old, but a chapter shows ONE object and ONE reaction: a supply truck taking a minute to pass one gate, a veinline train crossing a continent in a day, a minister stopping his hand on a map, a silhouette on the horizon. Never a list of wonders, never a guidebook paragraph. At most one grand image per chapter, tied to what the character needs. Arc 1 slots: ch 1, 20, 28, 31, 34, 50.
+**Grand scale without a tour (2026-11-29; relaxed 2026-12-01: one scale cue per chapter is the FLOOR, a second big image is allowed; see world-lock.md section 6).** Elysmar is huge and the invasion is old, but a chapter shows ONE object and ONE reaction: a supply truck taking a minute to pass one gate, a veinline train crossing a continent in a day, a minister stopping his hand on a map, a silhouette on the horizon. Never a list of wonders, never a guidebook paragraph. At most one grand image per chapter, tied to what the character needs. Arc 1 slots: ch 1, 14, 20, 21, 23, 34.
 
 #### Places in detail (owner order 2026-12-01: every scene gets the place, time, light, sound and one concrete object)
 - **The Old Observatory roof (Hallowcrest).** A flat roof five floors above the yard. Grass in November, green where it should be brown. A dwarf apple tree with four brown leaves; four herb beds with wet soil; a broken telescope as long as a boat, its tube cracked and green with rust. Iron rail on three sides; the fourth side is the roof door with a black sign: ROOF CLOSED TO STUDENTS. Morning light comes low over the city; the bell of the yard and the veinline train are the only sounds.
@@ -133,7 +133,7 @@ Strength order: 1 Volkhovar, 2 Verandel, 3 Qianlu, 4 Norhaven, 5 Saravant, 6 Ezh
 Count note: 13 seats with Crown Wells = items 1-12 plus Mansakar. Tawanqar holds no Crown Well (lost PR 101) and sits as an observer: a source of bitter debate.
 
 #### Key figures (schemes in bible/world.md)
-- God-host deterrents (bible/creatures.md): Volkhovar's Fate-Empress Dragomira (Vehra; the core of its No. 1 rank; dies ch 540), Qianlu's Jade General Han Shuzhen (Kaelthos), Jayavara's Admiral Kirana (Thalos), Saravant's hidden Ishani (Niveth). Verandel's deterrent is the rumoured Void Host; its real hosts are secret.
+- God-host deterrents (bible/creatures.md): Volkhovar's Fate-Empress Dragomira (Vehra; the core of its No. 1 rank; dies ch 339), Qianlu's Jade General Han Shuzhen (Kaelthos), Jayavara's Admiral Kirana (Thalos), Saravant's hidden Ishani (Niveth). Verandel's deterrent is the rumoured Void Host; its real hosts are secret.
 - Volkhovar: spymaster Count Arkady Belozerov (Frost Hand, runs succession hunts).
 - Aurelis: Luminarch Severus; Inquisitor Sister Theodora. Norhaven: Chancellor Grady Owen Marsh; the Isthmus Company.
 - Ezharan: Shah Kaveh. Qianlu: Minister Shen Ruolan. Akizane: duelist Tsukishiro Kaede.
@@ -163,7 +163,7 @@ Owner order: culture and politics of the nations follow the 1980 Earth world as 
 10. **Ezharan** (the shahdom of emirs). 1980 pattern: a rich well-holder under strain: a Shah who modernised fast with well money, a clergy and bazaar merchants who resent it, a land front at the Sandneck where the Hush presses, and a price weapon (the supply of charge to the front). Culture: bazaar and cassette tapes, poetry on the radio, new towers beside old caravan routes. Foreign line: courted by both poles; suspicious of all. Plot rule: the Shah's bargain in arc 6 is a price negotiation, not a betrayal; his people are on the front and want well rights in return.
 11. **Jayavara** (the maritime league). 1980 pattern: a developing league of islands that grows through a strong state: a rotating head (the Ratu), a ruling party and a close army, rice and shipbuilding, oil-and-mana revenue, a new middle class, and a hot front at sea. Culture: batik and tower blocks, motorbike taxis, dangdut-like music on the radio, warung food stalls. Foreign line: close to Norhaven and Saravant. Plot rule: Jayavara loses people and fleets, and its anger is justified.
 12. **Norhaven** (the market confederation). 1980 pattern: a super-power in a difficult year: price rises and slow growth after the well shocks, an election between a gentle incumbent and a hard-line challenger, a hostage crisis abroad, huge firms and a free press, a bloc of friends and a strong military. Culture: television everywhere, drive-in food, rodeos, rock and soul on the radio, malls. Foreign line: leader of the western bloc; generous to Tawanqar; rival of Verandel for Assembly leadership. Plot rule: the Isthmus Company is a private firm with state friends (arc 11); the Chancellor wins or loses on the price of charge.
-13. **Mansakar** (the highland remnant). 1980 pattern: a poor, proud state with a hungry harvest: drought, aid ships, a ruling council that has taken power from the old throne, a war of rival claimants, and a big power on each side offering grain. Culture: stone churches, griot songs on the radio, coffee ceremonies, a rationed city. Foreign line: needs every friend; trusted by Okoru. Plot rule: Prince Dawit is both a prince and a refugee's heir; his father's letter at ch 294 is the sound of a government in crisis.
+13. **Mansakar** (the highland remnant). 1980 pattern: a poor, proud state with a hungry harvest: drought, aid ships, a ruling council that has taken power from the old throne, a war of rival claimants, and a big power on each side offering grain. Culture: stone churches, griot songs on the radio, coffee ceremonies, a rationed city. Foreign line: needs every friend; trusted by Okoru. Plot rule: Prince Dawit is both a prince and a refugee's heir; his father's letter at ch 161 is the sound of a government in crisis.
 14. **Tawanqar** (the terrace commonwealth, observer). 1980 pattern: a country of high farms and mines with a debt it cannot pay, an insurgency in the hills, coups and military councils, an economy leaning on aid from Norhaven, a hunger for foreign wells, and a proud culture that sells its crafts to tourists. Culture: ponchos and radio dramas, terrace markets, brass bands. Foreign line: the main client of Norhaven. Plot rule: Tawanqar lost its well in PR 101 and is the nation the others pity and ignore.
 
 #### Logic checks (plot must obey)
@@ -177,9 +177,9 @@ Owner order: culture and politics of the nations follow the 1980 Earth world as 
 
 #### Human antagonists (beyond the Hush)
 - **Ashen Crowns** (bible/groups.md): terror network of the eleven conquered kingdoms. Regent: Count Lucan Merrow. Sponsored secretly by the Tailor.
-- **The Iron Faction**: court nobles nostalgic for the Iron King's conquest. Leader: Archduke Konrad Halberg, the king's cousin, charming, patriotic, ruthless. Want: a war king, the Void Host as a weapon, and Valerius replaced by a pliable heir. Ally of convenience with Merrow (coup, ch 190-199). Survives disgraced; returns in arc 7 as the tribunal's star witness.
-- **The Lanternhouse Compact**: cartel of Verandel and Norhaven merchant houses that controls processed mana-stone (lanterns, wards, weapons). Front man: Ambrose Kell, smiling arms dealer who sells unstable mana stones to anyone. Secret financier: Volkhovar (reveal ch 98). Want: monopoly on the Crown Wells' output; war is profitable. Kell secretly hosts Kaurveth's will (reveal ch 560).
-- **Volkhovar Empire**: Empress Dragomira (cold, brilliant, devout to "the Weaver of Fate"); spymaster Count Arkady Belozerov (Frost Hand). Want: Verandel weakened, the Void Host's secret, the relics, and a world ledger of souls. Dragomira hosts Vehra (reveal ch 530); dies refusing Vehra's last order (ch 540).
+- **The Iron Faction**: court nobles nostalgic for the Iron King's conquest. Leader: Archduke Konrad Halberg, the king's cousin, charming, patriotic, ruthless. Want: a war king, the Void Host as a weapon, and Valerius replaced by a pliable heir. Ally of convenience with Merrow (coup, ch 106-111). Survives disgraced; returns in arc 7 as the tribunal's star witness.
+- **The Lanternhouse Compact**: cartel of Verandel and Norhaven merchant houses that controls processed mana-stone (lanterns, wards, weapons). Front man: Ambrose Kell, smiling arms dealer who sells unstable mana stones to anyone. Secret financier: Volkhovar (reveal ch 61). Want: monopoly on the Crown Wells' output; war is profitable. Kell secretly hosts Kaurveth's will (reveal ch 357).
+- **Volkhovar Empire**: Empress Dragomira (cold, brilliant, devout to "the Weaver of Fate"); spymaster Count Arkady Belozerov (Frost Hand). Want: Verandel weakened, the Void Host's secret, the relics, and a world ledger of souls. Dragomira hosts Vehra (reveal ch 330); dies refusing Vehra's last order (ch 339).
 - **Aurelis See**: Luminarch Severus (vow name), sincere zealot; Inquisitor Sister Theodora, kinder and smarter. Want: relics returned to the faith; the "Void's Son" judged. Becomes Ashkar's crusade (arc 12), then an ally.
 - **Norhaven Confederation**: Chancellor Grady Owen Marsh, populist, wants Assembly leadership; the Isthmus Company (corporate faction) grabs liberated Crown Wells (arc 11).
 - **Shahdom of Ezharan**: Shah Kaveh, proud and cornered; withholds Sandneck supply to bargain for well rights (arc 6), then keeps his word at great cost.
@@ -190,20 +190,20 @@ Owner order: culture and politics of the nations follow the 1980 Earth world as 
 Limited Crown Wells; northern nations gain from southern losses; fear of Verandel's Void Host; Volkhovar's ledger ambition; the Aurelis claim on relics; Lanternhouse profit from war; Veils and later Vehra sabotaging treaties.
 
 #### Enemy type per arc (each arc a different kind of enemy)
-1. Terror cell + Veil (ch 1-50).
-2. Economic + court: Lanternhouse Compact, Iron Faction (51-100).
-3. Foreign political: Volkhovar and Aurelis at the Assembly; Merrow (101-150).
-4. Internal coup: Iron Faction + Ashen Crowns + the Tailor (151-200).
-5. Military monster: Hushborn siege of the Teeth, Hierarch the Tidewright (201-250).
-6. Monster campaign + ally politics: Okarune, Ezharan's bargain, Hierarch the Ashen Choir (251-300).
-7. Legal, religious, economic: the Assembly tribunal, Aurelis Inquisition, Volkhovar embargo, propaganda "the Void's Son" (301-350).
-8. Naval monster war + Volkhovar sabotage + Nihl (351-400).
-9. Divine: the Vault, the Dragon's court, the mother truth (401-425, short).
-10. Divine trial: Valkyrie Marshal Aethra, trial by ten relics (426-450, short).
-11. Monster campaign + corporate greed: Selvara, the Isthmus Company (451-500).
-12. Divine + religious: Vehra's puppets, Ashkar's crusade, Dragomira (501-550).
-13. Monster final campaign: Glaceren, Kaurveth's Hierarchs (551-600).
-17. Divine finale: Vehra and Kaurveth (751-800). (Arcs 14-16 are Titanfall, Ledger, Void Road.)
+1. Terror cell + Veil (ch 1-34).
+2. Economic + court: Lanternhouse Compact, Iron Faction (51-62).
+3. Foreign political: Volkhovar and Aurelis at the Assembly; Merrow (63-90).
+4. Internal coup: Iron Faction + Ashen Crowns + the Tailor (91-112).
+5. Military monster: Hushborn siege of the Teeth, Hierarch the Tidewright (113-141).
+6. Monster campaign + ally politics: Okarune, Ezharan's bargain, Hierarch the Ashen Choir (142-165).
+7. Legal, religious, economic: the Assembly tribunal, Aurelis Inquisition, Volkhovar embargo, propaganda "the Void's Son" (166-188).
+8. Naval monster war + Volkhovar sabotage + Nihl (189-219).
+9. Divine: the Vault, the Dragon's court, the mother truth (220-234, short).
+10. Divine trial: Valkyrie Marshal Aethra, trial by ten relics (235-258, short).
+11. Monster campaign + corporate greed: Selvara, the Isthmus Company (259-304).
+12. Divine + religious: Vehra's puppets, Ashkar's crusade, Dragomira (305-348).
+13. Monster final campaign: Glaceren, Kaurveth's Hierarchs (349-394).
+17. Divine finale: Vehra and Kaurveth (515-560). (Arcs 14-16 are Titanfall, Ledger, Void Road.)
 
 #### Victory rule (every arc)
 Eden is overpowered; the reader should trust he will win. Tension comes from the path and the price: what he must reveal, whom he must shield, which rule he must keep, what it costs (power, memory, trust, standing, injury, bonds, principles). He prepares, plans and strains; no fake last-second rescues. Battle mix per arc: outline/series.md, Rules.
@@ -223,7 +223,7 @@ Eden is overpowered; the reader should trust he will win. Tension comes from the
 #### Basics
 - Terraced plateau above Solmarch, reached by the Long Stair and a vein-stone funicular. Founded BR 288 (about 400 years ago, the year of the first victory over the Hushborn) "to forge the hands that push the grey back". The most famous academy on Elysmar; foreign exchange places are used as a diplomatic tool.
 - Run by Training Command (a state body of the Ministry of Education); the Order of the Bell supplies its wardens and teachers of the oath. Headmistress Dame Hildegard Ostwald (half-blind, dry, Liora's old friend; knows only that Eden hides strength; she does not know he is an Argentine or the Thirteenth Vigil (process/records/knowledge.md)). Vice-headmaster Halvard Strent runs daily life (beloved; the Tailor).
-- Size: about 550 students a year, about 3,300 in all across six years. Students are chosen from the whole kingdom by the mana orb test, not by rank or money alone.
+- Size: about 348 students a year, about 3,300 in all across six years. Students are chosen from the whole kingdom by the mana orb test, not by rank or money alone.
 - Purpose: a bond school (study is paid for by years of service). Qualified graduates take the knight's oath to the king at graduation (Year 6, end of term), and so join the Knight Order directly. A graduate who passes the Command year and the Crossing swears the full oath and serves the Crown in one of the knight orders for ten years. A graduate who does not qualify for the oath is released to the state bodies as a soldier or clerk and owes the Crown the same ten years in that body, not in a knight order.
 
 #### Six years; the Twentieth Rule
@@ -233,8 +233,8 @@ Eden is overpowered; the reader should trust he will win. Tension comes from the
 - Year 5 Field: five-student squads; Winter Rotation on the Southern Wall (live Hushborn, supervised).
 - Year 6 Command: lead younger squads, Assembly honor guard, the Crossing (a night on the Teeth beyond the Wall). Graduation at 19-20 (Eden 20); postings the same month to the front or as squire-knights to an order.
 - Failed years are repeated. The Twentieth Rule: no student may remain enrolled past their 20th year (expelled on their 21st birthday). Dropouts usually go to the Wall as common soldiers.
-- Eden: entered PR 108 at 14; now Year 5 at 18; graduates end of Year 6 (ch 200, 26 June PR 114) at 20. Year 5 = arcs 1-2 (ch 1-100); Year 6 = arcs 3-4 (ch 101-200). All dates: bible/timeline.md (it wins).
-- Summer Posting (every student, three weeks each July-August before Years 3, 4 and 5, on the Wall or an escort route) plus Year 4 convoy escorts give each Year 5 real combat history before ch 1: standing and numbers in bible/systems.md section 17. Year 5 students are at or above line-knight standard; the Ten are the best 10 of about 550 in the year.
+- Eden: entered PR 108 at 14; now Year 5 at 18; graduates end of Year 6 (ch 112, 19 June PR 114) at 20. Year 5 = arcs 1-2 (ch 1-62); Year 6 = arcs 3-4 (ch 63-112). All dates: bible/timeline.md (it wins).
+- Summer Posting (every student, three weeks each July-August before Years 3, 4 and 5, on the Wall or an escort route) plus Year 4 convoy escorts give each Year 5 real combat history before ch 1: standing and numbers in bible/systems.md section 17. Year 5 students are at or above line-knight standard; the Ten are the best 10 of about 348 in the year.
 
 #### Ranks, exams, life
 - The Ladder: public year ranking from semester exams (theory, arms, field marks) and sanctioned duels. Top ten wear a bronze pin ("the Ten"). Year 5 now: 1 Valerius, 2 Rowan, 3 Clara Belmont, 4 Lysette, 6 Seraphine, 8 Eden (always 7-9, never higher). Felix: 19.
@@ -251,7 +251,7 @@ The Old Observatory's roof garden: grass, a dwarf apple tree, herb beds, a broke
 - Professor Ilse Brandmeier: Spell Grammar, terrifying, comic foil.
 - Halvard Strent: History of the Breach; hums an old lullaby while grading; never stands directly under lamps.
 
-#### Year 5 squads (formed ch 6)
+#### Year 5 squads (formed ch 4)
 - Squad Nine: Eden, Felix, Lysette (assigned to "supervise" him), Rowan, Clara Belmont (the girl Rowan invited to the Ball).
 - Squad One: Valerius, Seraphine and three others.
 

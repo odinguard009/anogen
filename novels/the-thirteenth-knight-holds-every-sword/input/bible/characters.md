@@ -8,12 +8,12 @@ Kind: FACT | Owns: fixed profile of each named individual | Not here: current st
 ### Main cast (true names; middle names hidden). Household: bible/characters.md. Villains: bible/world.md, bible/groups.md. Gods: bible/creatures.md. Main circle never dies: input/outline/reveals.md.
 
 - **Eden Aster Argentine** (public: Eden Wren), 18, MC, Year 5, Ladder 8, sleeps on the roof. LOOK (owner order 2026-12-01): not thin. Muscular, upright and compact under his clothes, but he looks slim because he is tall. Hair: black-brown. Eyes: gold, the mark of the Argentine line. He keeps his face still. Eden's look is plain: a school coat, cuffs buttoned, one glove off only when he is angry. Cold analyst, lazy hider, realist, fierce protector; fights calm and minimal (bible/systems.md section 20). Flat feelings: he feels little and late. Reports facts and other people's moods as plain numbers and facts. Smiles only at his household. Never the most emotional person in a scene. POV: close third person; camera stays outside his feelings. Snaps, quiet and polite, glove off, when his people are hurt. Thirteenth Vigil. Half-Valkyrie; hosts Melsche's essence and Sepiroth's Gate. Spirit bond: [Corvine], black mechanical horse (mount and armor layer; bible/creatures.md). Arc: from a hidden weapon to a man who is known. Special class: Void Heir (Roof and Lamp; Vacuss Door + Sepiroth Gate).
-- **Lysette Maren Hollen**, 18, heroine, Ladder 4. LOOK: long platinum-white hair to mid-back, loose, one thin braid across top of head like a crown from left temple to back, loose strand over forehead; very washed-out skin; deep blue-violet eyes with shadowed lower lids; small gold hoop in left ear; slim, upright; dark academy coat with white collar; watchful, serious face. Discipline Committee vice-chair. Standing: a line knight and more; three Summer Postings, convoy fight at 17, has killed; 4 tones; aura about 20 min. Proud, sharp-tongued, cares by scolding, flustered by kindness, secretly tends roof garden. House Hollen (Crown Police) shamed: brother Corentin (died two years ago; cause not said until ch 36; no locket before ch 21) (he was a Veil; Eden killed it). Tenet Witness. Loves Rowan unrequited; fears new love ends the same. Liora saved her as a baby. Dormant host of Aurelune. Job: Inquisitor (two pistols [Rill] and [Tesk]; Witness). Spirit: [Vesper], white mechanical falcon of light (bible/creatures.md).
+- **Lysette Maren Hollen**, 18, heroine, Ladder 4. LOOK: long platinum-white hair to mid-back, loose, one thin braid across top of head like a crown from left temple to back, loose strand over forehead; very washed-out skin; deep blue-violet eyes with shadowed lower lids; small gold hoop in left ear; slim, upright; dark academy coat with white collar; watchful, serious face. Discipline Committee vice-chair. Standing: a line knight and more; three Summer Postings, convoy fight at 17, has killed; 4 tones; aura about 20 min. Proud, sharp-tongued, cares by scolding, flustered by kindness, secretly tends roof garden. House Hollen (Crown Police) shamed: brother Corentin (died two years ago; cause not said until ch 24; no locket before ch 14) (he was a Veil; Eden killed it). Tenet Witness. Loves Rowan unrequited; fears new love ends the same. Liora saved her as a baby. Dormant host of Aurelune. Job: Inquisitor (two pistols [Rill] and [Tesk]; Witness). Spirit: [Vesper], white mechanical falcon of light (bible/creatures.md).
 - **Rowan Tallis**, 18, Ladder 2, "the Dawn Boy". Frontier-fort orphan raised by a garrison, cheerful, always hungry, kind, dense. Dawnbreak (dormant Ashkar). Lost heir of Lirenne, wanted by Ashen Crowns and Aurelis. Job: Vanguard (short sword [Oris] and riot shield [Sunward]; owner order 2026-12-01 replaces the riot baton; no batons in canon). Spirit: [Helio], golden mechanical lion (bible/creatures.md).
-- **Clara Belmont**, 18, Ladder 3, Rowan's friend and later his wife (couple 4). Gentle, stubborn, a healer who feels each wound she closes. Class: Mender. Job: Field Healer (staff [Mora]). Wilted things revive near her. Dormant host of Myrrhen, the Wellmother (wakes at 480). No spirit bond on record (bible/kits.md). Tenet: Myrrhen's healing.
+- **Clara Belmont**, 18, Ladder 3, Rowan's friend and later his wife (couple 4). Gentle, stubborn, a healer who feels each wound she closes. Class: Mender. Job: Field Healer (staff [Mora]). Wilted things revive near her. Dormant host of Myrrhen, the Wellmother (wakes at 286). No spirit bond on record (bible/kits.md). Tenet: Myrrhen's healing.
 - **Felix Ashgrove**, 18, Eden's one close friend, Rangers heir. Quiet straight man; "Eaten today?" daily. Befriended Eden on orders, stayed by choice. Loves Seraphine (couple 3). Class: Ranger. Job: Marksman (mana-lock rifle [Nera], owner order 2026-11-29 kept the rifle; 2026-12-01 moved the class from assassin to Ranger so class and weapon agree). Spirit: [Murk], shadow mechanical panther (bible/creatures.md).
-- **Crown Prince Valerius Aurenmark**, 18, Ladder 1, council president. Serious rival (Verdict); hates that Eden hides. Vehra's host from 545. Loves Ishani (couple 2). Job: Duelist, Commander (greatsword [Kest]). Spirit: [Gallow], black mechanical wolf (bible/creatures.md).
-- **Princess Seraphine Aurenmark**, 18, his twin, Ladder 6. Playful; crush on Eden since he saved her at 12, refused kindly (142, outline; see input/modules/romance/romance-plan.md); falls for Felix; Assembly Speaker. Job: Red Blade (submachine gun [Liss], owner order 2026-11-29; replaces rapier). Spirit: [Rusk], red mechanical fox (bible/creatures.md).
+- **Crown Prince Valerius Aurenmark**, 18, Ladder 1, council president. Serious rival (Verdict); hates that Eden hides. Vehra's host from 344. Loves Ishani (couple 2). Job: Duelist, Commander (greatsword [Kest]). Spirit: [Gallow], black mechanical wolf (bible/creatures.md).
+- **Princess Seraphine Aurenmark**, 18, his twin, Ladder 6. Playful; crush on Eden since he saved her at 12, refused kindly (83, outline; see input/modules/romance/romance-plan.md); falls for Felix; Assembly Speaker. Job: Red Blade (submachine gun [Liss], owner order 2026-11-29; replaces rapier). Spirit: [Rusk], red mechanical fox (bible/creatures.md).
 - **Dame Hildegard Ostwald**, headmistress. Half-blind, dry; knows only that Eden hides strength; she does not know he is an Argentine or the Thirteenth Vigil (process/records/knowledge.md). Job: Sage (nouliths: the three grey orbs [Iri]). Spirit: [Nocte], grey mechanical owl (bible/creatures.md).
 - **Tesfane Okoru**, one-armed instructor; sees through acts. Job: Iron Fist (fists). Spirit: [Brann], iron mechanical bear (bible/creatures.md).
 - **Duke Aldous Argentine**, 50, father, Argent master. Loud, goofy; overwhelming in Sevar; weeps inside it alone. Job: Warrior (axe). Spirit: [Grisk], brown mechanical bear (bible/creatures.md).
@@ -55,18 +55,18 @@ All of them know Eden is the heir and are sworn to silence; none know the Thirte
 #### Eden's hidden existence
 - At Eden's own request (age 13), his existence is hidden until he chooses to declare himself heir. Public story: the Duke has a son raised quietly by tutors in the north, never seen; rumours say sickly, or dead, or invented.
 - Day-to-day he is Eden Wren, a Thornmere-born commoner ward on a royal scholarship, using his mother's cover surname (see timeline.md: why Wren is safe).
-- He declares himself at ch 160, by his own choice, to shield Rowan and Lysette in open court.
+- He declares himself at ch 94, by his own choice, to shield Rowan and Lysette in open court.
 
-#### The Duke's showpiece (ch 193-194)
+#### The Duke's showpiece (ch 108-108)
 During the graduation coup the Iron Faction's elite and three grafted Crowns storm the palace's west court to reach the king. The Duke arrives late, in slippers, eating. He puts the sandwich down, knocks once on Sevar's case, and the silver closes over him with a loud crack. "Sentence. All of you. Before the ninth bell." Sixty knights and three Crowns fall in the time it takes the bell tower to finish ringing nine; nobody dies; every blade he meets is cut at the hilt. Then he picks the sandwich back up. Witnesses: Valerius (who stops arguing that the Duke is a buffoon), Lysette, Felix. Battle tag: flex, aura.
 
 #### Hidden habit: inside the armor
 After every battle, alone, the Duke closes himself in Sevar, helm down, and sits. Liora folded keepsakes for him into it: her humming, her laugh, once his name. He holds the inside of the left gauntlet, where her feather is stamped, and weeps where no one can see, then comes out loud and cheerful. He spends a keepsake only on the worst nights; he is rationing her.
-- Beat 1, ch 30 (Duke interlude): after the Silverfell roadblock scuffle he "checks the fit" of the helm in the chapel and stays an hour. Only humming is heard.
-- Beat 2, ch 164: Pim asks why the helm's padding is always damp. Bertram, polishing it: "Condensation." He says it gently.
-- Beat 3, ch 200: after the coup Eden sees his father walk into the armory and not come out; he almost follows, doesn't.
-- Release, ch 251: on the far side of the Middle Sea, Eden enters his father's tent and finds him in the armor, shoulders shaking. The Duke opens the helm and, without a word, puts it on his son's head. A keepsake plays: "Aldous, you fool. Come home and eat something." Eden laughs, and then cannot stop crying, and does not know which one it is. The Duke holds his gauntlet over Eden's. Neither says anything for a long time. After that, Eden asks "Eaten today?" too.
-- Payoff, ch 795-796: the last keepsakes play through Aster and Sevar at once; father and son hear her together.
+- Beat 1, ch 20 (Duke interlude): after the Silverfell roadblock scuffle he "checks the fit" of the helm in the chapel and stays an hour. Only humming is heard.
+- Beat 2, ch 96: Pim asks why the helm's padding is always damp. Bertram, polishing it: "Condensation." He says it gently.
+- Beat 3, ch 112: after the coup Eden sees his father walk into the armory and not come out; he almost follows, doesn't.
+- Release, ch 142: on the far side of the Middle Sea, Eden enters his father's tent and finds him in the armor, shoulders shaking. The Duke opens the helm and, without a word, puts it on his son's head. A keepsake plays: "Aldous, you fool. Come home and eat something." Eden laughs, and then cannot stop crying, and does not know which one it is. The Duke holds his gauntlet over Eden's. Neither says anything for a long time. After that, Eden asks "Eaten today?" too.
+- Payoff, ch 555-556: the last keepsakes play through Aster and Sevar at once; father and son hear her together.
 
 
 ### Liora: the Valkyrie smith (reference)
@@ -84,25 +84,25 @@ After every battle, alone, the Duke closes himself in Sevar, helm down, and sits
 - Her works do not Toll and never Keep their wearers: she made them to keep people alive, not to keep them. Their cost is the stored light (and the keepsakes that go with it).
 
 #### Named works (appearance)
-1. **Aster** (Eden's armor; see bible/equipment.md). Forged before he was born to grow with him; sealed black by her Keeping at her death, so it looks like Umra. Evolves in stages (175, 199, 400, 446, 590, 795). keepsakes hold messages to Eden.
-2. **Sevar** (Duke Aldous's armor). Silver plate, lake-blue enamel, feather veins. Amplifies his Tenet Sentence. Holds keepsakes of her voice for him alone. Showpiece ch 193-194.
-3. **Tamu** and **Oru** (King Theodric's sword and mail). A plain grey sword that grows heavier for whoever attacks its bearer; mail that never rusts. Seen ch 345 when the king refuses to hand Eden over.
-4. **Eyra**: her own Valkyrie plate, forged in Heaven Gate. Found ch 425; worn by Lysette ch 446.
-5. **Inead**: she re-forged its broken blade before Eden was born and asked it to choose her son (reveal ch 176).
-6. **Thessa** and **Ynde**: Vault relics she mended; her feather mark inside (Felix notices it ch 47; nobody thinks about it).
-7. **The Glasshouse Forge**: her hidden forge beneath the Silverfell glasshouse where she died. Found ch 176. Inside: tools still warm with Keeping, an unfinished sword ("Last Light", finished by Kaelthos and Han, ch 575), and two plain rings in a box labelled "Not yet. For whoever he loves." Payoff: the engagement (lamaran) at ch 637.
-8. **Letters**: the letter Ysolde keeps (155); the keepsakes inside Aster and Sevar.
+1. **Aster** (Eden's armor; see bible/equipment.md). Forged before he was born to grow with him; sealed black by her Keeping at her death, so it looks like Umra. Evolves in stages (100, 111, 219, 254, 385, 555). keepsakes hold messages to Eden.
+2. **Sevar** (Duke Aldous's armor). Silver plate, lake-blue enamel, feather veins. Amplifies his Tenet Sentence. Holds keepsakes of her voice for him alone. Showpiece ch 108-108.
+3. **Tamu** and **Oru** (King Theodric's sword and mail). A plain grey sword that grows heavier for whoever attacks its bearer; mail that never rusts. Seen ch 185 when the king refuses to hand Eden over.
+4. **Eyra**: her own Valkyrie plate, forged in Heaven Gate. Found ch 234; worn by Lysette ch 254.
+5. **Inead**: she re-forged its broken blade before Eden was born and asked it to choose her son (reveal ch 100).
+6. **Thessa** and **Ynde**: Vault relics she mended; her feather mark inside (Felix notices it ch 31; nobody thinks about it).
+7. **The Glasshouse Forge**: her hidden forge beneath the Silverfell glasshouse where she died. Found ch 100. Inside: tools still warm with Keeping, an unfinished sword ("Last Light", finished by Kaelthos and Han, ch 371), and two plain rings in a box labelled "Not yet. For whoever he loves." Payoff: the engagement (lamaran) at ch 425.
+8. **Letters**: the letter Ysolde keeps (92); the keepsakes inside Aster and Sevar.
 
 #### Her death, reconciled
 She sealed her wings for 21 years to slow the Rejection; hosting Sepiroth and making the Mending's last repairs cost her more. At Eden's 10th birthday-gift night she unsealed her wings to fight the Tailor, sealed Eden (Gate, Door, memory, and Aster), and the Rejection took her. Sepiroth passed to Eden. Sevar was hanging in the glasshouse; the Duke's left gauntlet still holds the last keepsake she made that night.
 
 #### Aster's messages (keepsakes)
-- 176 her humming, the first time the helm opens.
-- 205 a sentence under the pauldron: "If you find her, the girl with my feather, be gentle. She was so small."
-- 400 to the Emperor: "Thank you for my son. Don't you dare take him back."
-- 446 to the Dragon, through Eden: "Be kind to him, old lizard. He's kinder than both of us."
-- 637 when he kneels for the engagement: "Finally. Took you long enough."
-- 795 the last keepsake, heard by Eden and Aldous at once through Aster and Sevar (see bible/characters.md).
+- 100 her humming, the first time the helm opens.
+- 115 a sentence under the pauldron: "If you find her, the girl with my feather, be gentle. She was so small."
+- 219 to the Emperor: "Thank you for my son. Don't you dare take him back."
+- 254 to the Dragon, through Eden: "Be kind to him, old lizard. He's kinder than both of us."
+- 425 when he kneels for the engagement: "Finally. Took you long enough."
+- 555 the last keepsake, heard by Eden and Aldous at once through Aster and Sevar (see bible/characters.md).
 
 
 ### The Mother: Aiwa, the mind of the planet (SECRET; owner order 2026-11-25)
@@ -114,23 +114,23 @@ Elysmar is alive. Its mind is Aiwa, the mother of every living thing on it, incl
 #### How it fits existing canon (no contradiction; a deeper layer)
 - The Ten (bible/creatures.md) believe they made worlds before this one. True: Aiwa dreamed them first, her ten first names. They went out and made other worlds on her pattern, and forgot where they came from.
 - Myrrhen, the Wellmother, is her eldest daughter. She came home and became mana inside her mother. "Mana is Myrrhen's body" stays true: Myrrhen is the life that runs through the present Aiwa.
-- The Rejection is Aiwa's immune reaction: it unmakes what she did not birth (Valkyries, Void-born, Hushborn). Myrrhen softens it for those she loves; that is why she can accept Eden at ch 795.
+- The Rejection is Aiwa's immune reaction: it unmakes what she did not birth (Valkyries, Void-born, Hushborn). Myrrhen softens it for those she loves; that is why she can accept Eden at ch 555.
 - The Hush is Kaurveth's body coming up through her Wound at the south pole. The Pale is the dead land around the Wound.
 - The Emperor's "nothing" covers Eden. Aiwa cannot read nothing, but she can read its shape. The reading is live: at his Assessment he stood as Eden Wren with only a lance and a sword, so she read "Black Lancer, White Swordsman". When he acts with the Door she names what wraps him: Void Heir.
 - Why "Void Heir": she knows the lid on her Wound (Melsche) is ending inside Eden. Somebody must take over the Ending, or the Hush comes up. The name has two meanings: an heir to the lid, and a foreign body that must be kept apart. Aiwa is not sure which is true.
-- What she wants: to heal. Not a lid for ever, but the Wound closed, so nothing has to be kept out. That is the series ending (795): Lysette's Beginning and Eden's Ending and Keeping close the Wound; Eden gives up the Door; the Rejection lets him stay. His last reading is only his own name.
+- What she wants: to heal. Not a lid for ever, but the Wound closed, so nothing has to be kept out. That is the series ending (555): Lysette's Beginning and Eden's Ending and Keeping close the Wound; Eden gives up the Door; the Rejection lets him stay. His last reading is only his own name.
 - The Pillars and legions have no reading: she does not read what she did not birth. Hushborn lose their reading as they go grey.
 
 #### Who knows
 Nobody. The Dragon suspects (it kept the Covenant's records). The Tutor knows and will not say.
 
-#### Reveal rungs (REVISED: mother truth delayed to ~ch 425, 50% of total story)
-- HINT (already on page): ch 1 grass green out of season where he sleeps; ch 3 the mana orb's tones and the faint fourth; the Kindling.
-- HINT (planned, arc 1): ch 27 the first reading on the page; ch 31 a Wall veteran: "The ground's cold here. Like she turned her back."; ch 41 in the Mawgate tunnel Eden's reading goes blank for a heartbeat; ch 47 Felix: "Something said my name back."; ch 50 dying Harrow: "She stopped reading me."
-- DOUBT: ch 230 the Tutor: "Who do you think writes your name in your head?"
-- EVIDENCE: ch 425 (Arc 9, the short Vault arc) Myrrhen through Clara: "I am not the oldest. I am her eldest." (mother truth revealed here, 50% of total story; aligned with series.md 2026-11-29)
-- EVIDENCE: ch 601 Lament's fall is the Wound's alarm; the whole world's readings flicker at once.
-- CONFIRM: ch 770 Aiwa speaks to Eden inside the Wound (before the god of Want, 790).
+#### Reveal rungs (REVISED: mother truth delayed to ~ch 234, 34% of total story)
+- HINT (already on page): ch 1 grass green out of season where he sleeps; ch 2 the mana orb's tones and the faint fourth; the Kindling.
+- HINT (planned, arc 1): ch 19 the first reading on the page; ch 21 a Wall veteran: "The ground's cold here. Like she turned her back."; ch 27 in the Mawgate tunnel Eden's reading goes blank for a heartbeat; ch 31 Felix: "Something said my name back."; ch 34 dying Harrow: "She stopped reading me."
+- DOUBT: ch 128 the Tutor: "Who do you think writes your name in your head?"
+- EVIDENCE: ch 234 (Arc 9, the short Vault arc) Myrrhen through Clara: "I am not the oldest. I am her eldest." (mother truth revealed here, 50% of total story; aligned with series.md 2026-11-29)
+- EVIDENCE: ch 395 Lament's fall is the Wound's alarm; the whole world's readings flicker at once.
+- CONFIRM: ch 532 Aiwa speaks to Eden inside the Wound (before the god of Want, 551).
 
 #### Note
-Remove any early mother-truth scenes (old ch 175). Hints only before ch 425.
+Remove any early mother-truth scenes (old ch 100). Hints only before ch 234.

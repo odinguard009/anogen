@@ -27,7 +27,7 @@ Close third person with Eden flat: the camera never enters his feelings; others 
 Minimum reader age 15; most readers are not native English speakers. CEFR A1-A2 (B1 is too hard). The common word (group, not lance; tap, not knock for the power; a black opening, not Door; grey dust, not ash), no idiom that needs explaining, one plain "what you see" sentence at first use of every power. The style pack `input/style/style-pack.md` is the one style source and is hash-locked (`style-lock.sha256` in this folder).
 
 ## N8. Arc and book size (owner order 2026-11-29; old S21)
-Arcs are 25-50 chapters (hard cap 60); the book is 600-1000 chapters; current plan: `input/outline/series.md`, 18 arcs / 835 chapters. Trim a dragging arc, restructure or insert at natural anchors, keep the total in range.
+Arcs are 15-60 chapters (hard cap 60); the book is 550-1000 chapters; current plan (owner order 2026-12-02, dense plan): `input/outline/series.md`, 18 arcs / 592 chapters. Trim a dragging arc, restructure or insert at natural anchors, keep the total in range.
 
 ## N9. Romance and genres (owner decisions 2026-11-30)
 Slow-burn romance, pairs follow the story: four couples (Eden-Lysette, Felix-Seraphine, Valerius-Ishani, Rowan-Clara; owner order 2026-12-01). A fifth pair needs its own stage plan in `input/modules/romance/romance-plan.md` and the owner's order. Every outline block and chapter line carries one romance stage per active pair. All eight genres appear in every window of ten chapters (`input/modules/genres/genres.md`, `input/modules/genres/genre-guard.json`). Horror only for battle and ambience. Run `romance_check.py` after each arc outline.

@@ -29,13 +29,13 @@ Twelve public state bodies, each holding one knight order of about 2,000-6,000 k
 8. **Air Cavalry** (state body; knight order: **Order of the Griffon**; storm-grey). Duty for the Crown: military support in the air and rapid response; griffon couriers for the king's writs. Cavalry and griffon riders; rapid response. Head of the body (state chain): Captain-General Matthias Kord. The order's own Master is unnamed until he first appears. Style: speed charges, wind-lances.
 9. **Supply Corps** (state body; knight order: **Order of the Hearth**; amber). Duty for the Crown: taxation and supply. Collects the grain and mana tithes, runs the roads, the camps and the wells. Logistics, refugee camps, well engineering, roads. Head of the body (state chain): Steward Helene Varga. The order's own Master is unnamed until he first appears. Style: utility magic, fortification wards. Quietly the most important order.
 10. **Training Command** (state body; knight order: **Order of the Bell**; bronze). Duty for the Crown: training of knights and of Hallowcrest; teaches the oath and the Tenet discipline. Academy wardens and instructors; recruit training; guards Hallowcrest. Head of the body (state chain): Headmistress Dame Hildegard Ostwald. The order's own Master is unnamed until he first appears. Tesfane Okoru teaches under it.
-11. **Intelligence Service** (state body; knight order: **Order of the Key**; indigo). Duty for the Crown: foreign intelligence, and the audit of officials for corruption. Its knights may examine any treasury or ministry on the king's writ. Foreign intelligence and diplomacy; spies abroad. Master of the Order of the Key (king's chain; the body's civil director is unnamed): Count Lucan Merrow. Rivalry: jealous of the Thirteenth Vigil. Secret: Merrow is the Regent of the Ashen Crowns (reveal ch 150).
+11. **Intelligence Service** (state body; knight order: **Order of the Key**; indigo). Duty for the Crown: foreign intelligence, and the audit of officials for corruption. Its knights may examine any treasury or ministry on the king's writ. Foreign intelligence and diplomacy; spies abroad. Master of the Order of the Key (king's chain; the body's civil director is unnamed): Count Lucan Merrow. Rivalry: jealous of the Thirteenth Vigil. Secret: Merrow is the Regent of the Ashen Crowns (reveal ch 90).
 12. **Engineer Corps** (state body; knight order: **Order of the Anvil**; umber brown). Duty for the Crown: public works, walls, tunnels and mana-arms forges; the state's engineers. Siege engineers, sappers, mana-arms forges, tunnels under the Wall. Head of the body (state chain): Forgemaster Piet Okafor-Dunst (half Mansakar). The order's own Master is unnamed until he first appears. Style: earth spells, engines.
 
 13. **Thirteenth Vigil** (black). Officially founded PR 107 by royal writ; members unknown; records sealed by the king. Duty: hunt Veils who wear human faces, by any means, including nobles and officers. Executions are announced as "treason". Public belief: a half-believed legend of 13 masked agents ("the Black Thirteen"), assassins above the law, told in taverns and never seen (owner order 2026-11-25: almost no ordinary person has seen the black armor; there are no crowds shouting its name); abroad, many assume it is the remnant of the Void Host. Feared by almost every other order; hated by the Crown Police.
 - Reality: Eden alone, plus his Pillars and shadow-soldiers posing as masked agents (Gorrath does the voices, Vesk does disguises). Black mask, plain black coat, no insignia.
 - Known only to: Eden, King Theodric, Ysolde Lisle (handler), Duke Aldous.
-- Methods: Ysolde sends sealed tasks; Eden confirms a Veil (shadow tell, then Inead light) before killing. Rule he set himself: no kill without confirmation. Planned: he breaks it once at ch 260 under pressure; it haunts him.
+- Methods: Ysolde sends sealed tasks; Eden confirms a Veil (shadow tell, then Inead light) before killing. Rule he set himself: no kill without confirmation. Planned: he breaks it once at ch 145 under pressure; it haunts him.
 - Count so far: 31 Veils killed in five years. One was the Veil wearing Corentin Hollen (PR 110).
 - Paperwork: Ysolde requires Form 13-B for every death. Running joke.
 
@@ -78,23 +78,23 @@ A secret network of heirs, exiles and grieving families of the eleven kingdoms t
 - Cinders: recruits, often poor duchy folk and refugees.
 
 #### Methods
-- Grey Grafts: a sliver of Hush flesh sewn under the skin. Gives a second, borrowed Tenet-like power (the only known exception to one-soul-one-Tenet) at the cost of slow greying; the grafted eventually turn Hushborn. Members do not know where grafts come from until ch 95.
+- Grey Grafts: a sliver of Hush flesh sewn under the skin. Gives a second, borrowed Tenet-like power (the only known exception to one-soul-one-Tenet) at the cost of slow greying; the grafted eventually turn Hushborn. Members do not know where grafts come from until ch 60.
 - Assassinations, kidnappings of conquered-kingdom descendants, sabotage of supply roads, bombings with unstable mana stones, staging fake "Thirteenth Vigil" murders to turn the public against the crown's secret order.
 - Recruitment hook: a black card with a pressed ash-rose and the name of your family's lost kingdom, and one word: "Remember." Sent to anyone with a conquered-kingdom surname.
 
 #### How Eden is involved by accident
-His mother's cover name Wren belongs to an extinct Thornmere house. In ch 7 a Cinder slips him a recruitment card: "Remember Thornmere." He ignores it; the Ashen Crowns mark him as a possible sympathizer, then as an obstacle when he blunders through their Lantern Ball attack (ch 24-26) while trying to reach the roof.
+His mother's cover name Wren belongs to an extinct Thornmere house. In ch 4 a Cinder slips him a recruitment card: "Remember Thornmere." He ignores it; the Ashen Crowns mark him as a possible sympathizer, then as an obstacle when he blunders through their Lantern Ball attack (ch 17-19) while trying to reach the roof.
 
 #### Known Crowns (more can be added)
-- Crown of Kaldmark: Ilsabet Rorke, ice-axe giant of a woman, honourable, first Crown Eden fights (ch 25); he spares her.
+- Crown of Kaldmark: Ilsabet Rorke, ice-axe giant of a woman, honourable, first Crown Eden fights (ch 18); he spares her.
 - Crown of Morvanne: "the Ferryman", a gentle-voiced poisoner.
 - Crown of Thornmere: empty seat; they hope to fill it (with Eden, ironically).
 - Crown of Lirenne: empty; reserved for Rowan.
-- Crown of Gallowmarch: Desmond Harrow, grafted fanatic; dies at ch 50 delivering the Tailor's message.
+- Crown of Gallowmarch: Desmond Harrow, grafted fanatic; dies at ch 34 delivering the Tailor's message.
 - Allies of convenience: the Iron Faction and the Lanternhouse Compact (bible/world.md).
 
 #### Reveal ladder
-ch 7 card; ch 24-26 Ball attack; ch 50 the Tailor's message; ch 91 grafts are Hush flesh; ch 107 Rowan's lineage; ch 149 the Regent is Merrow; ch 190-199 coup with the Iron Faction, Merrow killed by the Tailor's trap (199); ch 170 the summoning truth (their accusation is partly right); ch 270 the remnant under Ilsabet Rorke joins the war against the Hush; ch 300 they hold Eden's flank. Their grievance is answered politically at the end (duchies given a voice).
+ch 4 card; ch 17-19 Ball attack; ch 34 the Tailor's message; ch 58 grafts are Hush flesh; ch 66 Rowan's lineage; ch 89 the Regent is Merrow; ch 106-111 coup with the Iron Faction, Merrow killed by the Tailor's trap (111); ch 98 the summoning truth (their accusation is partly right); ch 149 the remnant under Ilsabet Rorke joins the war against the Hush; ch 165 they hold Eden's flank. Their grievance is answered politically at the end (duchies given a voice).
 
 
 ### State and chains
@@ -108,7 +108,7 @@ Owner order 2026-12-01 (second): the knight orders and the ministries have DIFFE
 - **State chain (the civil service and the services).** Staff and officers -> the head of the state body -> the Minister -> the Prime Minister -> the king (oversight). The state bodies are the services in groups.md (Crown Police, Wall Army, Navy and the rest). They run the budget, staff, buildings, ordinary law and daily duty.
 - **Each order is posted ("stationed") inside one state body.** The body gives the order desks, barracks and pay for its staff; the order's knights give the body the king's authority. The two never share a name: a person is a "Knight of the Balance" (the order) who serves in the Crown Police (the body).
 - **Council of Masters** = the masters of the twelve public orders and the king's chancellor, sitting under the king. It hears matters of the oath (charges against a knight, the heir question, a writ's meaning). It is NOT the cabinet. A body's head attends when the body's case is heard.
-- **Cabinet** = the Prime Minister and the seven ministers (the Household Office sends an observer, not a minister). It sets the budget and the laws that the king signs. The king may refuse to sign or sign twice (arc 2, ch 94: emergency powers). A written law needs the king's seal; a daily rule does not.
+- **Cabinet** = the Prime Minister and the seven ministers (the Household Office sends an observer, not a minister). It sets the budget and the laws that the king signs. The king may refuse to sign or sign twice (arc 2, ch 59: emergency powers). A written law needs the king's seal; a daily rule does not.
 - **Assembly of Nations** (Solmarch) is the meeting of the thirteen nations. It is outside this tree: Verandel's cabinet sends a delegation, and the king names the delegate.
 
 #### 2. Ministries and bodies
@@ -128,10 +128,10 @@ Owner order 2026-12-01 (second): the knight orders and the ministries have DIFFE
 - Size of the bodies: the knights of an order are 2,000-6,000 (groups.md); the body that holds them is far bigger (clerks, drivers, nurses, soldiers). The 1980s scale times three: the Wall Army is about 400,000 under arms; the Navy about 120,000; the Crown Police about 300,000 officers and staff; the Medical Corps about 250,000. [design; round numbers, never on the page unless a scale cue needs them]
 
 #### 3. Choosing ministers and the Prime Minister (merit) [owner: meritocracy; mechanics are design]
-- **The Long Examination:** a written, three-day civil service examination, open to any adult. The top scorers enter the **Merit Roll** (about 300 names at a time, ranked).
+- **The Long Examination:** a written, three-day civil service examination, open to any adult. The top scorers enter the **Merit Roll** (about 165 names at a time, ranked).
 - **Ministers** are named by the Prime Minister from the Merit Roll; a minister serves until removed. A minister is removed by a two-thirds vote of the **Merit Board** (nine senior civil servants who sit for life) or by the king's writ. Birth and money give no seat.
 - **The Prime Minister** leads the cabinet. The king names the Prime Minister from the top three on the Merit Roll after a minister has served at least five years. The Prime Minister cannot be a knight of any order [design: so the two chains stay separate].
-- **Prime Minister of Verandel:** Ansel Marrick (about 58), a former Minister of Finance and Supply and a top scorer of his Examination. Dry, exact, a chronic note-taker. He does not like writs and says so politely. Role: the voice of the civil chain. Plot use: arc 2 (emergency powers, ch 94), arc 4 (the cabinet and the Council of Masters disagree), arc 7 (the embargo and the Wall's grain, ch 306: he cannot open the ships; the king's writ can). He is NOT a villain; he is honest, slow and proud of the law.
+- **Prime Minister of Verandel:** Ansel Marrick (about 58), a former Minister of Finance and Supply and a top scorer of his Examination. Dry, exact, a chronic note-taker. He does not like writs and says so politely. Role: the voice of the civil chain. Plot use: arc 2 (emergency powers, ch 59), arc 4 (the cabinet and the Council of Masters disagree), arc 7 (the embargo and the Wall's grain, ch 168: he cannot open the ships; the king's writ can). He is NOT a villain; he is honest, slow and proud of the law.
 - Other ministers have no names until they first appear; give each a plain surname then (never an Earth name) and record it here and in the glossary.
 
 #### 4. Who heads what [design; proposals P15]
@@ -139,7 +139,7 @@ The title says the chain. A Lord Marshal, Admiral, Commissioner, Warden, Archmag
 | Body (state chain) | Head of the body (named now) | Knight order (king's chain) | Master of the order |
 |---|---|---|---|
 | Royal Guard | Duke Aldous Argentine (Master of the Guard) | Order of the Throne | the same man (the one exception: the Household Office has no Minister) |
-| Wall Army | Lord Marshal Gideon Valdis (dead at ch 250; a successor Marshal follows) | Order of the Tower | unnamed until first on the page |
+| Wall Army | Lord Marshal Gideon Valdis (dead at ch 141; a successor Marshal follows) | Order of the Tower | unnamed until first on the page |
 | Navy | Admiral Rosalind Mereaux | Order of the Gull | unnamed |
 | Rangers | Warden Fennick Ashgrove | Order of the Thorn | unnamed |
 | Crown Police | Commissioner Beatrix Hollen | Order of the Balance | unnamed |
@@ -151,7 +151,7 @@ The title says the chain. A Lord Marshal, Admiral, Commissioner, Warden, Archmag
 | Intelligence Service | a civil director, unnamed | Order of the Key | Count Lucan Merrow (Regent of the Ashen Crowns in secret; his betrayal breaks the king's oath, so the Council of Masters tries him) |
 | Engineer Corps | Forgemaster Piet Okafor-Dunst | Order of the Anvil | unnamed |
 - Many body heads are also knights as persons, and may carry the order's colours; when they act as head they act in the STATE chain. The order's Master has his own chain. A page that shows one of them says which chain he or she stands in ("the Commissioner" = police and the Minister; "the Master of the Balance" = the oath and the king).
-- What this buys the plot: the king can reach any body at once by a direct order to its head or by a writ to its order; the Minister can slow a body but not overrule the king. Where the two chains clash, that is the scene (ch 160: the Commissioner comes to the Council of Masters as head of the police, bringing the police's case).
+- What this buys the plot: the king can reach any body at once by a direct order to its head or by a writ to its order; the Minister can slow a body but not overrule the king. Where the two chains clash, that is the scene (ch 94: the Commissioner comes to the Council of Masters as head of the police, bringing the police's case).
 - Council of Masters = the masters of the orders and the king's chancellor, plus the head of any body whose case is on the table.
 
 #### 5. Checks and balances (so nobody has to assume them)

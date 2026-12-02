@@ -2,35 +2,35 @@
   "arcs": {
     "1": {
       "start": 1,
-      "end": 50,
+      "end": 34,
       "name": "The Rooftop",
       "max": 50,
       "status": "planned"
     },
     "2": {
-      "start": 51,
-      "end": 100,
+      "start": 35,
+      "end": 62,
       "name": "Lanterns and Ledgers",
       "max": 50,
       "status": "planned"
     },
     "3": {
-      "start": 101,
-      "end": 150,
+      "start": 63,
+      "end": 90,
       "name": "",
       "max": 50,
       "status": "planned"
     },
     "4": {
-      "start": 151,
-      "end": 200,
+      "start": 91,
+      "end": 112,
       "name": "Argentine",
       "max": 50,
       "status": "planned"
     },
     "5": {
-      "start": 201,
-      "end": 250,
+      "start": 113,
+      "end": 141,
       "name": "The Teeth",
       "max": 50,
       "status": "planned"

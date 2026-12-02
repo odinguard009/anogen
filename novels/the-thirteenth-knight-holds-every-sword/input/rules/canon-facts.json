@@ -4,18 +4,18 @@
  "facts": [
   {
    "file": "input/bible/characters.md",
-   "what": "Seraphine refused by Eden at ch 142",
-   "pattern": "refused kindly \\(142"
+   "what": "Seraphine refused by Eden at ch 83",
+   "pattern": "refused kindly \\(83"
   },
   {
    "file": "input/bible/relationships.md",
-   "what": "Valerius-Ishani first meeting at ch 131",
-   "pattern": "meet \\(131"
+   "what": "Valerius-Ishani first meeting at ch 78",
+   "pattern": "meet \\(78"
   },
   {
    "file": "input/bible/relationships.md",
-   "what": "Eden-Lysette rupture at ch 141",
-   "pattern": "rupture \\(141"
+   "what": "Eden-Lysette rupture at ch 83",
+   "pattern": "rupture \\(83"
   },
   {
    "file": "input/bible/timeline.md",
@@ -79,34 +79,34 @@
   }
  ],
  "retired": [
-  "proposal (ch )?600\\b",
-  "full engagement at 600",
+  "proposal (ch )?394\\b",
+  "full engagement at 394",
   "12 Oct to 20 Nov",
   "19-20 Nov",
-  "146-150 hall seized \\(19",
+  "86-90 hall seized \\(19",
   "142 years",
   "since the First Breach",
   "100% since PR 0",
-  "real draw \\(125\\)",
+  "real draw \\(75\\)",
   "sits 12 Oct",
-  "lamaran ch 600",
-  "confession:? \\(?(ch )?637",
+  "lamaran ch 394",
+  "confession:? \\(?(ch )?425",
   "full confession"
  ],
  "milestones": [
   {
    "name": "Eden and Lysette rupture",
-   "chapter": 141,
+   "chapter": 83,
    "pattern": "rupture \\(?(\\d{2,3})"
   },
   {
    "name": "Seraphine refusal",
-   "chapter": 142,
+   "chapter": 83,
    "pattern": "refused kindly \\(?(\\d{2,3})"
   },
   {
    "name": "Valerius-Ishani meet",
-   "chapter": 131,
+   "chapter": 78,
    "pattern": "meet \\(?(\\d{2,3})(?=[,)])"
   }
  ]

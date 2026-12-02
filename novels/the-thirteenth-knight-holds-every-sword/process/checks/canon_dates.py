@@ -4,7 +4,7 @@
 Calendar rule (input/bible/timeline.md wins): PR year = calendar year - 2026 + 112 (PR 112 Nov-Dec is 2026, PR 113 is 2027, PR 114 is 2028, PR 115 is 2029, up to PR 125 = 2039).
 Arc 1 Nov-Dec is PR 112; arc 1 Jan-Feb and arcs 2-3 Sep-Dec are PR 113 (2027); arc 3 January after the first sitting is PR 114 (2028).
 - check(): every weekday word in an outline date field must match the calendar weekday for that date (WARNING-free: ERROR).
-- fix(): applies OVERRIDES (planned dates for chapters 119-150) and rewrites every weekday label from the calendar.
+- fix(): applies OVERRIDES (obsolete since the 2026-12-02 restructure: the dates now live in the outline lines) and rewrites every weekday label from the calendar.
 Usage: canon_dates.py [--fix]
 """
 import datetime
@@ -22,50 +22,17 @@ LINE = re.compile(r"^(Ch (\d+) \| date: )([^|]+?)(\s*\|.*)$")
 
 # Planned dates for ch 119-150 (owner decision 2026-11-30): the first sitting ends 16 Dec PR 113; the second sitting runs
 # 4 Jan to 7 Feb PR 114, one chapter per school day. Weekdays and years are computed by fix().
-OVERRIDES = {
-    119: "14 to 16 Dec PR 113",
-    120: "17 Dec PR 113",
-    121: "20 Dec PR 113",
-    122: "20 to 31 Dec PR 113",
-    123: "1 to 3 Jan PR 114",
-    124: "4 Jan PR 114",
-    125: "5 Jan PR 114",
-    126: "6 Jan PR 114",
-    127: "7 Jan PR 114",
-    128: "10 Jan PR 114",
-    129: "11 Jan PR 114",
-    130: "12 Jan PR 114",
-    131: "13 Jan PR 114",
-    132: "14 Jan PR 114",
-    133: "17 Jan PR 114",
-    134: "18 Jan PR 114",
-    135: "19 Jan PR 114",
-    136: "20 Jan PR 114",
-    137: "21 Jan PR 114",
-    138: "24 Jan PR 114",
-    139: "25 Jan PR 114",
-    140: "26 Jan PR 114",
-    141: "27 Jan PR 114",
-    142: "28 Jan PR 114",
-    143: "31 Jan PR 114",
-    144: "1 Feb PR 114",
-    145: "2 Feb PR 114",
-    146: "3 Feb PR 114",
-    147: "3 Feb PR 114",
-    148: "3 Feb PR 114",
-    149: "4 Feb PR 114",
-    150: "7 Feb PR 114",
-}
+OVERRIDES = {}  # emptied 2026-12-02: the old planned dates were keyed to the 835-chapter numbering; the outline lines hold the dates now
 
 
 def year_for(n, pr, mo):
     if pr:
         return PRYEAR.get(int(pr))
-    if n >= 101:
+    if n >= 63:
         return None  # PR is required from ch 101 on (no guessing)
-    if n <= 50:
+    if n <= 34:
         return 2026 if mo in ("Nov", "Dec") else 2027
-    if n >= 123 and mo == "Jan":
+    if n >= 75 and mo == "Jan":
         return 2028
     return 2027
 
@@ -116,7 +83,7 @@ def check():
                 continue
             n = int(m.group(2))
             seg = m.group(3).strip()
-            if n >= 101 and "PR " not in seg:
+            if n >= 63 and "PR " not in seg:
                 out.append(("ERROR", f"outline ch {n}", f"date has no PR tag: '{seg}'"))
                 continue
             new = label(seg, n)
@@ -130,17 +97,17 @@ def check():
     return out
 
 
-WINTER_ROTATION = range(31, 51)  # arc 1 ch 31-50: the Winter Rotation on the Wall is a posting, not a school week
+WINTER_ROTATION = range(21, 35)  # arc 1 ch 21-34: the Winter Rotation on the Wall is a posting, not a school week
 
 
 def weekend_exempt(n, seg):
     if re.search(r"\b(19|2\d|3[01]) Dec|\b[1-3] Jan\b", seg):
         return True  # holiday window (19 Dec to 3 Jan)
-    if re.search(r'\b12 Dec\b', seg) and 24 <= n <= 26:
-        return True  # Lantern Ball (Saturday 12 Dec, PR 112; ch 24-26 only)
-    if re.search(r"\b12 Jun\b", seg) and 86 <= n <= 89:
+    if re.search(r'\b12 Dec\b', seg) and 17 <= n <= 19:
+        return True  # Lantern Ball (Saturday 12 Dec, PR 112; ch 17-19 only)
+    if re.search(r"\b12 Jun\b", seg) and 54 <= n <= 57:
         return True  # Founders' Day parade (Saturday 12 Jun, ch 86-89)
-    if n >= 201:
+    if n >= 113:
         return True  # after graduation (ch 200) the cast are posted soldiers, not in school weeks (calendar.md weekday rule)
     return n in WINTER_ROTATION
 
@@ -221,7 +188,7 @@ def fix():
                 continue
             n = int(m.group(2))
             seg = OVERRIDES.get(n, m.group(3).strip())
-            if n >= 101 and "PR " not in seg:
+            if n >= 63 and "PR " not in seg:
                 seg = seg + (" PR 114" if re.search(r"\bJan\b", seg) else " PR 113")
             new = label(seg, n)
             if new is None:

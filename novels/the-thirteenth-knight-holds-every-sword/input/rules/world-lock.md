@@ -94,10 +94,10 @@ The old fantasy name (left) is retired. Use the plain name (right). The reader s
 
 ## 7. Chapter titles [owner order 2026-12-01]
 - One to three words. Never start with "The", "A" or "An". Never repeat a title. Pick a word or phrase that names the chapter (an object, a person, a place, a fact). A title must be safe to print (no real person, no real brand).
-- Enforced by `tools/world_check.py` for every chapter (ERROR). The new draft starts at chapter 1; the old chapters 1-250 are archived and not used.
+- Enforced by `tools/world_check.py` for every chapter (ERROR). The new draft starts at chapter 1; the old chapters 1-141 are archived and not used.
 
 ## 8. Restart [owner order 2026-12-01]
-- Old chapters 1-250 are archived (`archive/superseded-2026-12-01/`) and are not canon text. The new draft starts at chapter 1 under this lock, so no rename pass is needed. HOLD stays on until the owner orders writing.
+- Old chapters 1-141 are archived (`archive/superseded-2026-12-01/`) and are not canon text. The new draft starts at chapter 1 under this lock, so no rename pass is needed. HOLD stays on until the owner orders writing.
 
 ## 9. Plain word first, label second [owner order 2026-12-01]
 Narration uses the plain word everyone knows. A story label is only a NAME, said once with the plain word beside it, never a replacement. Example: "Four Embers. Two with knives." must read "Four terrorists. Two with knives."
@@ -113,5 +113,5 @@ Narration uses the plain word everyone knows. A story label is only a NAME, said
 | the dead grey land | the Pale (explain once: the dead grey land) | |
 | secret report form | secret report | Form 13-B |
 | a student team | group | Squad Nine |
-`tools/world_check.py` (key `plain_first` in world-lock.json) reports a chapter that uses a label more often than its plain word (ERROR from ch 251). Add a row here AND in the json whenever a new label appears; the glossary stays in step.
+`tools/world_check.py` (key `plain_first` in world-lock.json) reports a chapter that uses a label more often than its plain word (ERROR from ch 142). Add a row here AND in the json whenever a new label appears; the glossary stays in step.
 The leak table for Eden's identity is in `process/records/knowledge.md` (read it with this file).

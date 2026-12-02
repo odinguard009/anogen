@@ -94,10 +94,10 @@ Plain first-use sentences to use on the page:
 
 Five relics from the Vault that Eden's friends used on the Long Day (ch 494). All five seem to return to the Vault with the rest (ch 495) but rest in the shadow of their last holder, by Eden's choice ([Shadow Keep], bible/systems.md 15n). Each asks its holder one plain question when taken. They are secret until the worst hour (ch 788). Rule for all five: the holder pays the borrower's mana drain only while the piece is held.
 - **[Rootspear]**: a pale ash spear a little taller than its holder, a seed carved at the tip. Planted, it roots and holds the ground against a push; thrown, it grows roots through what it strikes. Question: "What will you grow here?" Lysette.
-- **[Bronze Palm]**: a pale bronze glove with the palm open. What the palm covers heals at once; the ache goes into the metal, which grows heavy until it is poured out into running water. Question: "Who do you carry?" Clara.
+- **[Bronze Palm]**: a pale bronze glove with the palm open. What the palm covers heals at once, and it reaches one pace further than her hand. It does not lighten what she feels when she heals. Question: "Who do you carry?" Clara.
 - **[Plumb Line]**: a steel plumb weight on a long grey cord. Swung and held still it draws one straight line on the ground that no Hushborn can cross while the weight hangs still. Question: "What will you hold?" Valerius.
 - **[Spool Hook]**: a hooked iron pole with a reel of fine wire. The hook finds the seam in a body and the wire hauls what it caught. Question: "What will you pull back?" Okoru.
-- **[Warden Bell]**: a brass hand bell. One ring sets a ward in a ring three paces wide that stands while the holder keeps the handle. Question: "Who stands behind you?" Hildegard.
+- **[Warden Bell]**: a small silver hand bell. One ring draws a ring of violet ink three paces wide in the air that stands as a ward while the holder keeps the handle. Question: "Who stands behind you?" Ishani.
 
 #### Spirit beasts and their modes (see bible/creatures.md)
 

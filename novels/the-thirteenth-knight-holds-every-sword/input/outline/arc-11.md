@@ -23,5 +23,5 @@ Block 496-500 | Beat: the Thousand Mouths swallows sound; Eden's drum-code from 
 Battle mix (aim): flex 458, 476, 494; puzzle 488; strained 489-493, 496-500.
 Aura: 477.
 Comic chapters: 453, 464, 473, 484 (none in the Long Day, 489-495).
-Armor: Raiments 462; Ubrak 489-494; Rowan's Selu at noon 499; Eden's Corvine and Exa as [Tilt Charge] at 494 (the Vault launch is [Vault Rain]). Kept in shadows at 495: [Rootspear] (Lysette), [Bronze Palm] (Clara), [Plumb Line] (Valerius), [Spool Hook] (Okoru), [Warden Bell] (Hildegard). Tricks 44-45.
+Armor: Raiments 462; Ubrak 489-494; Rowan's Selu at noon 499; Eden's Corvine and Exa as [Tilt Charge] at 494 (the Vault launch is [Vault Rain]). Kept in shadows at 495: [Rootspear] (Lysette), [Bronze Palm] (Clara), [Plumb Line] (Valerius), [Spool Hook] (Okoru), [Warden Bell] (Ishani). Tricks 44-45.
 Growth: Rowan and Clara; Eden laughs aloud.

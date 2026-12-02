@@ -63,7 +63,7 @@ Format: `name | owner | first on page ch N | described: yes/partly/no | limit sh
 - **[Tuun]** (Okoru's iron forearm, claw lines) | ch 32 | planned | one arm, one knot
 - **[Nyn]** (Ysolde's indigo cards, one blank both sides) and **[Iri]** (Hildegard's three grey orbs) | ch 40 | planned | one reading a day / hum stops when sight goes
 - Grey-eye tell on a Veil in clean light | ch 3, 13, 36, 45 | planned | one breath only; sun and fire do not work
-- Black soldiers used to pin/disarm (not kill) | ch 3, 22, 23, 45-46, 50 | planned | mana each minute; light closes the exit
+- Black soldiers used to pin/disarm (not kill) | ch 3, 22, 23, 45-46, 50 | planned | never kill humans
 - Awakening Omen / Flicker beats | ch 28, 35, 39, 46, 49, 50 | planned | no Full Awakening before its canon chapter; see bible/systems.md section 14
 - Hierarch Tharn silhouette / nest hint | ch 34, 45, 50 | planned | never fought face to face in arc 1 |
 
@@ -100,7 +100,7 @@ Note: Witness first use moved from planned ch 13 to ch 11 because the outline's 
 #### First uses planned from the archived first draft (NOT on the page; the new draft restarts at chapter 1)
 - Umra | ch 3 | described: yes (black plate, faint gold seams, white helm thread; armor applies in one beat) | limit shown: yes (cold; needs care)
 - Exa | ch 3 | described: yes (lance; tall black wings open from the shaft) | limit shown: partly
-- Inead | ch 3 | described: yes (gold light, one note, shows grey body) | limit shown: partly (ache behind the eyes)
+- Inead | ch 3 | described: yes (gold light, one note, shows grey body) | limit shown: none
 - Rill | ch 4 | described: yes (two short black guns, washed-out grips, notch on left grip) | limit shown: yes (must step back to draw)
 - Wing Catch | ch 5 | described: yes (a wing folds on a blade) | limit shown: yes (only the wing is seen)
 - Sile | not used yet (outline ch 8 line marked)

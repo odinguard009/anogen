@@ -981,10 +981,10 @@ Rule: write one plain sentence of what the reader can see at first use. After th
 | Power | Plain sentence at first use | Plain phrase after that | Cost, said plainly |
 |---|---|---|---|
 | **[Umra]** (Eden) | "Black plates covered his chest and arms, and the helmet had a narrow slit." | "the black plates" | cold, heavy joints |
-| **[Inead]** (Eden) | "A sword made of gold light stood in his hand." | "the gold sword" | light shows him; small ache behind the eyes |
-| **[Exa]** (Eden) | "A black lance rose out of his shadow. He tapped the ring at its end. Two tall black wings opened from the shaft." | "the black lance", "the black wings" | only as strong as his grip and aura; slow heavy blows push him back |
+| **[Inead]** (Eden) | "A sword made of gold light stood in his hand." | "the gold sword" | none |
+| **[Exa]** (Eden) | "A black lance rose out of his shadow. He tapped the ring at its end. Two tall black wings opened from the shaft." | "the black lance", "the black wings" | none |
 | **[Door]** (Eden) | "He tapped the dark edge twice and a black opening appeared in the shadow." | "a black opening" | needs a sharp edge of light and dark |
-| **[Wing Catch] / [Shadow Swing] / [Cold Gust]** | Show the hand movement and where the point goes; then name it once. | "the wing folded on the blade", "he turned on his front foot", "the point went through the gap" | numb arm / numb foot / one exact opening |
+| **[Wing Catch] / [Shadow Swing] / [Cold Gust]** | Show the hand movement and where the point goes; then name it once. | "the wing folded on the blade", "he turned on his front foot", "the point went through the gap" | none |
 | **[Void Heir]** | "Under his name on the register stood a third line he had never seen." | "the third line" | never said aloud |
 | **[Rill]** (Lysette) | "Two short black guns lay in a flat case at her belt. Each had a washed-out grip, and the left grip had one notch. She took one in each hand and held them low." | "her two guns", "one gun" | short range; slow to draw; one slug per gun |
 | Lysette's **[Citation]** | "A ghost-light replay held over the snow showed where the Veil was hurt. She put one short heavy slug on that exact spot." | "the replay", "one shot" | needs a still place; headache; short range |
@@ -995,7 +995,7 @@ Rule: write one plain sentence of what the reader can see at first use. After th
 | **grey eye** (Veil) | "The lamp was turned to full white. For one breath the woman's eyes were flat grey, then they looked normal again." | "the grey eyes" | only in clean light; sun and fire do not do it |
 | **spirit beast** | "The mechanical panther came up out of the shadow, its plates cold and quiet. He gave it a place he remembered; it gave him a path he could hear." | "the panther", "his spirit beast" | called only when needed; a lie or a hurt to an innocent makes it go quiet |
 | **Awakening / [Unbind]** | "A bell rang once, far away. For one breath the rule around him changed." | "his Awakening" | the Full Awakening needs the middle name spoken aloud; Flicker does not |
-| **black soldiers** (Eden) | "Three dark figures stood up out of the shadow. A white thread showed where a face should be. They made no sound." | "the dark figures", "the black soldiers" | mana each minute; never kill humans; strong light closes the exit |
+| **black soldiers** (Eden) | "Three dark figures stood up out of the shadow. A white thread showed where a face should be. They made no sound." | "the dark figures", "the black soldiers" | never kill humans |
 
 Never describe a power only by mood words such as "cold", "shadow", "thick air", "frosted over". Show the object, the movement, and the result. The 2026-11-29 additions (Exa's wings, job gauge, grey-eye tell, Awakening ladder, legion command, enemy layers, capitalization) are explained in bible/systems.md and input/style/techniques.md; gear in `bible/equipment.md`; enemies in `bible/creatures.md`; letters and grammar in `input/style/capitalization.md`.
 

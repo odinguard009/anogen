@@ -464,3 +464,10 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 
 ## 2026-12-02: old rule "Inead only for the last stroke" removed (owner order)
 - Removed from bible/systems.md (two places) and from the ch 3 outline line ("only"). Inead may be drawn whenever Eden likes. Ch 3 still shows it for the last stroke as a beat, not a rule. Other Inead traits (gold light, shows a Veil's grey body, needs some light, small ache) were not part of this order and are unchanged.
+
+## 2026-12-02: no mechanical limits on Eden (owner order)
+- Order: Eden should be overpowered but responsible, and know his own limits; the owner does not want the limits.
+- Removed: the Door's rule of edges, size cap and "needs a day/huge shadow" for a legion; mana per minute and the 1,000-soldier Chill threshold; one Vault weapon per breath; relic drain, fever and nosebleeds for Eden; Exa's grip-and-aura limit; limits on Wing Catch, Shadow Swing, Cold Gust, Shadow Step/Lock; Inead's needs-light, ache and "light shows Eden"; the "never both weapons at full reach" rule (now his own choice). Outline cost fields lost the mana, ache, numb arm, overdrawn, fever and "hold on the Door is shaken" costs (33 chapter lines plus block lines in arcs 4, 6, 7). Ch 3's clock no longer rests on the edge rule; arc-7's "what each hour of the Gate costs him" became "what he will not do with the Gate, and why".
+- Written as principle in bible/systems.md 15k and input/brief.md: his tension comes from choices and their price to others.
+- Kept on purpose, because story and romance depend on them (the owner can order any removed): the Chill (and Frost), Raiment Tolls and Aster's seventh Toll, the Vault floors' memory price, each Unbind's permanent loss, the Emperor's law (never kill a human), Inead's refusal in ch 260-330 (a consequence of his own choice), Corvine's two modes (a spirit rule for all spirits), floor 6's no-shadow rule (the Vault's own law), borrowers' relic drain (Felix, Seraphine, Rowan).
+- Not verified: only searched by key phrases and cross-matched; long prose files were not read line by line.

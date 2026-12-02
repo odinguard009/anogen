@@ -1,11 +1,14 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 18 (Thu 3 Dec, PR 112)
+## After ch 19 (Fri 4 Dec, PR 112)
 
-- Eden Wren (18): minor injuries from prior duels healing; no new serious wound. Followed Rowan for days under Ysolde's order. Removed one Ember tail in a lane by dropping him through a shadow door (alive, not dead). Heard "you smell of the deep dark" again. Reported to Ysolde on Form 13-B (omitted door/shadow details). Knows Ball is in nine days and Embers want Rowan alive on night of lights. Still carries sealed envelope, unread.
-- Rowan Tallis: followed in lower city; unaware of tail or Eden's protection. Targeted to be taken alive at Ball per call list/Ball guest list.
-- Ysolde Lisle: received Eden's report; confirmed exchange call list = Ball guest list; four names circled; wants Eden on Rowan.
-- Vice-headmaster Halvard Strent: not present in ch 18; lullaby/Thornmere knowledge remains an open danger.
+- Eden Wren (18): no wounds. Used **[Exa]** wings unseen to block east kitchen oven blast; passed it off as luck. Still carries the old red-wax sealed envelope, unread. Ordered by the king to watch Rowan Tallis and the lower-city Ember cell near the old quays. Ball is in nine days.
+- Rowan Tallis: baked a brick-cake; almost noticed Lysette's apron. Still target to be taken alive at Ball.
+- Lysette Hollen: supervised kitchen with form; wore apron; rattled by Seraphine asking who she is going to Ball with.
+- Clara Morn: failed soufflés; noticed Eden's "luck" but let it go.
+- Seraphine Aster: frosting chaos; joke 41 failed; teased Lysette about Ball.
+- Felix Ardent: stirred under protest.
+- Ysolde Lisle / the king: orders from ch 9 stand.
 
 ## Next
-- Ch 19 (Fri 4 Dec): per outline/arc-1.md ch 19 line. Obey process/records/knowledge.md; no kill without confirmation.
+- Ch 20 (Mon 7 Dec): per outline/arc-1.md ch 20 line. Obey process/records/knowledge.md; no kill without confirmation.

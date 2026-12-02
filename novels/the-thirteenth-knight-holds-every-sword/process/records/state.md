@@ -1,13 +1,14 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 3 (Tue 3 Nov, PR 112, near the tenth bell)
+## After ch 4 (Wed 4 Nov, PR 112, noon and afternoon)
 
-- Eden Wren (18): no wounds. The Chill from **[Umra]** is in his fingers; warmth has not fully returned. Ended a Veil at the Solmarch telephone exchange with no outside witness and no paper left behind. First on-page uses of **[Umra]**, **[Exa]** and **[Inead]** are done.
-- The exchange: one Veil ended; grey dust and old copper wire on the floor; switchboard and lamp intact. Four Year 5 students were lured by copied voices; one is back at the academy gate, three are still out. The call list has eleven Year 5 names and Rowan's circled twice, now held in the upstairs file.
-- Vesk: night guard who takes the reports. He saw the end of the fight, counted three tones and heard the fourth only through Eden. Took Ysolde's sealed note and the call list; wrote that Eden was never there.
-- Ysolde: sent Eden with the order "end it silent"; her note demanded secret report form 13-B. She knows both of Eden's secrets from before ch 1; nothing new.
-- Rowan: his name is circled twice on the exchange call list. He does not know this. Nobody outside Eden and Vesk has seen the mark.
-- Knows: no one outside the knows-list learned S1 (Argentine heir) or S2 (Thirteenth Vigil). The dream guardian remains a voice only; no creature word has been used on the page. The Veil's last line ("You smell of the deep dark") is now on the page and must stay consistent later.
+- Eden Wren (18): no wounds. Ate lunch in the hall under Lysette's watch. In arms class he only blocked against Rowan and reported the broken practice-blade tip as a cold stomach and two counted seconds before the sound reached him. He does not know why his body moved early.
+- Lysette: bristled at Seraphine's teasing and answered for Eden. In the bout with Seraphine she closed the gap twice and held steady. A practice-blade tip struck her padded shoulder; she saw Eden's hand move before the hit. She says he is calm about the wrong things. Still carries the handkerchief to wash (debt open).
+- Seraphine: called Eden the sleeper and took Felix's roll to make a point; used a compact submachine gun from a red hatbox in the bout. Knows nothing new about Eden.
+- Felix: kept the roll; the "Eaten today?" joke is still shared.
+- Rowan and Clara: Rowan dropped his cup into his soup; Clara teased him about three postings. Rowan's shield and short sword are honest and heavy; he wants Eden to show more than blocks.
+- Okoru: instructor who can see a student act down. Wrote on his board with it turned away after seeing Eden's early reaction. He has not spoken about it.
+- Knows: no one outside the knows-list learned S1 (Argentine heir) or S2 (Thirteenth Vigil). No locket, no Corentin, no family name spoken to Eden in public.
 
 ## Next
-- Ch 4 (Wed 4 Nov): lunch and arms class; Seraphine teases Eden, Lysette bristles, Okoru pairs the circle at real standing, a practice-blade tip catches Lysette's shoulder, and Eden's body reports it a half-second late. No locket, no Corentin. Obey process/records/knowledge.md.
+- Ch 5 (Thu 5 Nov): rigged construct; Lysette holds three minutes; **[Wing Catch]** first use; pay the handkerchief debt if it happens. Obey process/records/knowledge.md.

@@ -11,5 +11,18 @@
       "pacing_shape": "fast start, slows into consequence",
       "hook_type": "a small lie gets caught by the wrong person"
     }
+  },
+  {
+    "chapter": 2,
+    "picks": {
+      "opening_type": "a sound heard before anything is seen",
+      "scene_shape": "two-person dialogue duel",
+      "tension_type": "moral dilemma",
+      "emotional_tone": "a loud character caught quiet and off-key",
+      "comic_device": "physical comedy with no food and no forms",
+      "conflict_type": "battle of wits",
+      "pacing_shape": "steady climb ending on a drop",
+      "hook_type": "a promise or threat"
+    }
   }
 ]

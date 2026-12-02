@@ -1,12 +1,14 @@
-# State
+# State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
+## After ch 2 (Tue 3 Nov, PR 112, morning and after the last class)
 
-## After ch 1 (Mon 2 Nov, PR 112, about ten in the morning)
-- Eden Wren (18): on the Old Observatory roof, awake, coat and leaves on him. No wounds. He has slept there 62 mornings under a school-head paper (medical exemption; he says he cannot sleep anywhere else). The dream (smoke, a thousand banners, no air) breaks when Lysette is near.
-- Lysette (18, Discipline Committee vice-chair): leaving the roof for the stairs. She cried over Rowan and Clara's invitation, skipped her first class in four years, and is not to be reported ("I was not here"). She carries Eden's mother's handkerchief (silver feather in one corner) in her coat to wash it. She wrote in her black book: Monday, 2 November, 112 PR; "Asleep. Yes."
-- Rowan and Clara: Rowan asked Clara to the Lantern Ball (Sat 12 Dec) this morning. Lysette folded his paper lantern (64 folds); it lit nine seconds and burned; Clara said yes anyway.
-- Roof: dwarf apple tree (four brown leaves), four herb beds, broken telescope, green grass in November. Sign on the door: roof closed to students. Eden has broken it 62 times.
-- Knows: Eden knew Lysette Hollen by sight and name before today, never spoke to her. Lysette knows Eden sleeps on the roof and has a silver-feather handkerchief. Eden knows she loves Rowan. Nobody knows Eden's two secrets.
+- Eden Wren (18): no wounds. Sat in Spell Grammar, third row by the window, under Lysette's watch and kept his seat; Brandmeier kept him back to copy the binding table twice by hand. Carries the spare timetable in his pocket and has memorised the room number. Morning dream: a ten-by-ten board, a black-armored man with his face turned away, the voice Eden calls the Landlord, a locked door in a white floor with his bent silver hairpin in the keyhole.
+- Lysette: gave Eden a timetable and a spare ("in case you lost yours in forty minutes"), checked his seat, and wrote "why the prince knew him" in her black book. Red Committee band on her sleeve. Still carries Eden's mother's handkerchief to wash; that promise is open.
+- Felix: "Eaten today?" / "Technically" is now shared; he drinks tea and calls it breakfast.
+- Rowan and Clara: came off the drill grass with practice-blade marks and a posting ribbon each (three summer postings behind them). Clara teased Rowan about snoring in the stable.
+- Brandmeier: grammar master; knows Eden has missed class often and has set a written copy of the binding table as a penalty.
+- Valerius (crown prince): asked if Eden and Lysette know each other and if Eden has stopped hiding. He knows only that Eden hides strength; he does not know either secret. His officers withdrew when he raised a hand.
+- Knows: no one outside the knows-list learned S1 (Argentine heir) or S2 (Thirteenth Vigil). Lysette's question about Valerius is a doubt, not knowledge. The Landlord is only a voice on the page; no creature word has been used.
 
 ## Next
-- Ch 2 (Tue 3 Nov): dawn, Lysette at his door with a timetable; Brandmeier; Valerius at the stairs. Obey process/records/knowledge.md.
+- Ch 3 (Tue 3 Nov, night): first Thirteenth Vigil job, the Veil at the Solmarch exchange; end it silent, with no witness and no trace. Obey process/records/knowledge.md and keep the Landlord as a voice only.

@@ -807,6 +807,13 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 - [Wing Catch] = lance opens its wings to catch and steer a blade against the shaft.
 - [Shadow Reach] = Exa's point goes into one shadow and comes out of any other.
 - [Tilt Charge] = Exa grown to a jousting lance on Corvine, couched under Eden's arm.
+- [Vault Rain] = Eden opens the Vault and every weapon of its open floors flies at the Hushborn; none touches a human (ch 494).
+- [Shadow Keep] = Eden lets five weapons rest in his friends' shadows after the Long Day; secret (ch 495, used 788).
+- [Rootspear] = Lysette's kept relic: a pale ash spear that roots and holds ground.
+- [Bronze Palm] = Clara's kept relic: a bronze glove that heals and holds the ache in its metal.
+- [Plumb Line] = Valerius's kept relic: a plumb weight whose line no Hushborn can cross.
+- [Spool Hook] = Okoru's kept relic: a hooked pole with wire that hauls what it caught.
+- [Warden Bell] = Hildegard's kept relic: a hand bell that sets a ward ring three paces wide.
 - [Recall Step] = Lysette steps into a replayed enemy's footprints and comes out in his blind spot.
 - [Dawn Wall] = Rowan's wall of gold light from Sunward.
 - [Long Trail] = Felix's shots follow a fleeing man's path.

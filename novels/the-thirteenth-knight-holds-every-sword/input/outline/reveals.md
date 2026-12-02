@@ -24,6 +24,14 @@ The true identity stays Sepiroth, Dragon of Heaven's Vault (bible/creatures.md, 
 - CONFIRM (ch 425): the Dragon is shown to be Sepiroth, a Sovereign (arc-9).
 Guards: input/rules/reveal-guard.json entries dragon_word (200), sepiroth_name (380), sepiroth_sovereign (425).
 
+#### Kept weapons rung (the five relics in the friends' shadows; owner order 2026-12-02)
+The Long Day (arc 11, ch 489-495): Eden launches the whole Vault and the weapons go home, but five used by Lysette, Clara, Valerius, Okoru and Hildegard rest in their shadows ([Shadow Keep], Eden's choice). Nobody but Eden knows.
+- PLANT (ch 495): the five gold lines home bend at the last step and Eden watches five shadows a moment longer than the rest; the Vault's record lists the weapons as lent.
+- HINTS (planned, no explicit form): a friend's shadow is warm after a hard day (ch 548); Eden checks a shadow before a battle and says nothing (ch 612); a friend feels a weight in her hand that is not there (ch 688).
+- DOUBT: ch 760-770 a friend asks Eden why the Vault's list shows the five as lent; he answers "ask me after".
+- CONFIRM (the worst hour): ch 786-790, Kaurveth's body in the field, Eden pinned or away; each of the five reaches for their shadow and the weapon comes into the hand. Guard: reveal-guard.json entry kept_weapons (first_allowed 786).
+- After ch 795 the five stay with the friends.
+
 #### Romance reveal rungs
 - Yearning throughout Arcs 1-12.
 - Confessions: Lysette ch 450; Eden with first kiss ch 500 (owner decision 2026-11-30).

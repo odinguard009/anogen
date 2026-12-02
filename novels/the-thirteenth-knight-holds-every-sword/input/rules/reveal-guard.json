@@ -223,6 +223,17 @@
     "colou?r(ed)? (hair|eyes)[^\\n]{0,120}(mutation|planet)"
    ],
    "grandfathered": []
+  },
+  {
+   "id": "kept_weapons",
+   "secret": "Five Vault weapons from the Long Day rest in the shadows of Eden's friends by his choice",
+   "first_allowed": 786,
+   "patterns": [
+    "Shadow Keep",
+    "(Rootspear|Bronze Palm|Plumb Line|Spool Hook|Warden Bell)[^\\n]{0,160}(in|from|out of) (her|his|their) (own )?shadow",
+    "never (went|returned|gone) (back )?to the Vault"
+   ],
+   "grandfathered": []
   }
  ]
 }

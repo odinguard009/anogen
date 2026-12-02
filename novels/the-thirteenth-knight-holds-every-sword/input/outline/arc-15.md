@@ -16,7 +16,7 @@ Block 666-670 | Beat: wedding date (666, comic); the puppeted charge stopped (66
 Block 671-675 | Beat: Ishani's drawing (672); the dream war begins. Payoff: the army wakes.
 Block 676-680 | Beat: Ilune reads puppet threads (676); the dream war ends (680). Light chapter 679. Payoff: the threads are mapped.
 Block 681-685 | Beat: the first real argument and soup (681); Kell betrays the titan-route maps (684, costly) and turns back (685). Payoff: his own choice.
-Block 686-690 | Beat: preparation to enter Kremhold; Nihl as an ally in Nihra (690); light chapter 688. Payoff: Eden goes alone by his own decision.
+Block 686-690 | Beat: preparation to enter Kremhold; Nihl as an ally in Nihra (690); light chapter 688 (hint of the kept weapons: a friend feels a weight in her hand that is not there). Payoff: Eden goes alone by his own decision.
 Block 691-695 | Beat: Eden walks in unarmored; Belozerov in Vehra's last threads (693, strained); puppets let go of their weapons (694, aura). Payoff: the Ledger is in his hand.
 Block 696-700 | Beat: the Ledger burns; light chapter 697; the square of names: people read their own names aloud (700). Payoff: Volkhovar is free; a regency council is chosen.
 

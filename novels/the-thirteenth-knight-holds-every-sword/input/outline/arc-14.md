@@ -12,16 +12,16 @@ Pillar fronts: Ombrevar with Volkhovar's Ice Legions; Kaedros with Han's Qianlu 
 
 Block 601-605 | Beat: Lament's fall cracks the Wound; the coalition must split. Pillars argue over fronts (604, comic). Payoff: each front has a leader.
 Block 606-610 | Beat: first Colossus swept off a cliff (607, flex). Payoff: the fronts get a first win.
-Block 611-615 | Beat: the Pillars learn to work with nations (teamwork). Light chapter 611. Payoff: orders flow across fronts.
+Block 611-615 | Beat: the Pillars learn to work with nations (teamwork). Light chapter 611; hint of the kept weapons (612: before a battle Eden looks at a friend's shadow and says nothing). Payoff: orders flow across fronts.
 Block 616-620 | Beat: Gravemother (615-620, 618 strained) with Kirana. Aura 620. Payoff: Jayavara is saved.
 Block 621-625 | Beat: two fronts at once via Sefa (624, puzzle); Gorrath adopts a kitten (622, comic); Felix's bun (626). Payoff: the link works.
 Block 626-630 | Beat: Cinderback burns the Endless Grass; Orduhan cavalry; Stonewarden (630). Payoff: the first cost is paid.
 Block 631-635 | Beat: Eden saves the people and not the city (631, costly); the stolen hour on a griffon (633). Payoff: a quiet smile in a hard month.
 Block 636-640 | Beat: Karum and Verdict hold the Teeth (636); the engagement (637, emotional, no comedy); Ishani guards Valerius's dreams (640). Payoff: Vehra stays quiet.
-Block 641-645 | Beat: the Weeping Crown walks on Norhaven (642-646, 645 strained). Payoff: the third titan reaches its end.
+Block 641-645 | Beat: the Weeping Crown walks on Norhaven (642-646, 645 strained). SET PIECE, the Shield Field (643, owner order 2026-12-02): Gorrath and the Fourth Legion, a million great shields locked as one floor three kilometres wide with the front ranks kneeling, take the Titan's step above Norhaven's harbour; the foot stops a hand above the shields and the ground rings like a bell for nine breaths; Eden stands behind Gorrath and does not order a counter until Gorrath speaks; Gorrath's great shield cracks, his last full guard (plant for ch 744). Payoff: the third titan reaches its end.
 Block 646-650 | Beat: the Thousandfold Knight sets the ruined city down whole (646, aura: Norhaven's Chancellor takes off his hat); every front holds; Sefa's link burns his Void maps. Payoff: the Pillars are named heroes.
 
-Battle mix (aim): flex 607, 612; puzzle 624; strained 618, 645; costly 631.
+Battle mix (aim): flex 607, 612; puzzle 624; strained 618, 645; costly 631; set piece 643 (hold, not strike).
 Aura: 620; 646.
 Comic chapters: 604, 611, 622, 635, 648 (never 637, the engagement).
 Armor: Aster Garden 605; Karum and Verdict 636; Stonewarden 630. Tricks 59-62.

@@ -71,7 +71,7 @@ Format: `name | owner | first on page ch N | described: yes/partly/no | limit sh
 
 #### Signature attacks and Unbind (labels: bible/systems.md section 13-14)
 
-On the page: none yet. Planned first appearances of labelled attacks from the outline: [Injunction] ch 16, [Shadow Swing] ch 16, [Mott] ch 22, [Cold Gust] ch 22, [Shadow Reach] ch 22, [Roof Cut] ch 25, [Gold Bolt] ch 203, [Hrak] ch 25, [Brunn] ch 8 (label from arc 2).
+On the page: none yet. Planned first appearances of labelled attacks from the outline: [Injunction] ch 16, [Shadow Swing] ch 16, [Mott] ch 22, [Cold Gust] ch 22, [Shadow Reach] ch 22, [Recall Step] ch 5, [Thread Line] ch 34, [Writ of Binding] ch 63, [Long Trail] ch 71, [Green Cradle] ch 78, [Dream Ink] ch 132, [Thread Tie] ch 146, [Dawn Wall] ch 158, [Tilt Charge] ch 255, [Roof Cut] ch 25, [Gold Bolt] ch 203, [Hrak] ch 25, [Brunn] ch 8 (label from arc 2).
 
 Planned: [Tavu] ch 32, [Switcheroo] ch 35, [Osk] ch 44, [Citation] ch 45, [Ithe] ch 46, [Wyl] ch 46, [Grask] ch 48, [Seam Cut] ch 49; later ones in bible/systems.md.
 

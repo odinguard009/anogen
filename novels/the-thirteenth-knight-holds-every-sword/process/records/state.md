@@ -1,14 +1,13 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 2 (Tue 3 Nov, PR 112, morning and after the last class)
+## After ch 3 (Tue 3 Nov, PR 112, near the tenth bell)
 
-- Eden Wren (18): no wounds. Sat in Spell Grammar, third row by the window, under Lysette's watch and kept his seat; Brandmeier kept him back to copy the binding table twice by hand. Carries the spare timetable in his pocket and has memorised the room number. Morning dream: a ten-by-ten board, a black-armored man with his face turned away, the voice Eden calls the Landlord, a locked door in a white floor with his bent silver hairpin in the keyhole.
-- Lysette: gave Eden a timetable and a spare ("in case you lost yours in forty minutes"), checked his seat, and wrote "why the prince knew him" in her black book. Red Committee band on her sleeve. Still carries Eden's mother's handkerchief to wash; that promise is open.
-- Felix: "Eaten today?" / "Technically" is now shared; he drinks tea and calls it breakfast.
-- Rowan and Clara: came off the drill grass with practice-blade marks and a posting ribbon each (three summer postings behind them). Clara teased Rowan about snoring in the stable.
-- Brandmeier: grammar master; knows Eden has missed class often and has set a written copy of the binding table as a penalty.
-- Valerius (crown prince): asked if Eden and Lysette know each other and if Eden has stopped hiding. He knows only that Eden hides strength; he does not know either secret. His officers withdrew when he raised a hand.
-- Knows: no one outside the knows-list learned S1 (Argentine heir) or S2 (Thirteenth Vigil). Lysette's question about Valerius is a doubt, not knowledge. The Landlord is only a voice on the page; no creature word has been used.
+- Eden Wren (18): no wounds. The Chill from **[Umra]** is in his fingers; warmth has not fully returned. Ended a Veil at the Solmarch telephone exchange with no outside witness and no paper left behind. First on-page uses of **[Umra]**, **[Exa]** and **[Inead]** are done.
+- The exchange: one Veil ended; grey dust and old copper wire on the floor; switchboard and lamp intact. Four Year 5 students were lured by copied voices; one is back at the academy gate, three are still out. The call list has eleven Year 5 names and Rowan's circled twice, now held in the upstairs file.
+- Vesk: night guard who takes the reports. He saw the end of the fight, counted three tones and heard the fourth only through Eden. Took Ysolde's sealed note and the call list; wrote that Eden was never there.
+- Ysolde: sent Eden with the order "end it silent"; her note demanded secret report form 13-B. She knows both of Eden's secrets from before ch 1; nothing new.
+- Rowan: his name is circled twice on the exchange call list. He does not know this. Nobody outside Eden and Vesk has seen the mark.
+- Knows: no one outside the knows-list learned S1 (Argentine heir) or S2 (Thirteenth Vigil). The dream guardian remains a voice only; no creature word has been used on the page. The Veil's last line ("You smell of the deep dark") is now on the page and must stay consistent later.
 
 ## Next
-- Ch 3 (Tue 3 Nov, night): first Thirteenth Vigil job, the Veil at the Solmarch exchange; end it silent, with no witness and no trace. Obey process/records/knowledge.md and keep the Landlord as a voice only.
+- Ch 4 (Wed 4 Nov): lunch and arms class; Seraphine teases Eden, Lysette bristles, Okoru pairs the circle at real standing, a practice-blade tip catches Lysette's shoulder, and Eden's body reports it a half-second late. No locket, no Corentin. Obey process/records/knowledge.md.

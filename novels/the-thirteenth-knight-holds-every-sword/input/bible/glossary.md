@@ -806,6 +806,15 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 #### Attacks and moves
 - [Wing Catch] = lance opens its wings to catch and steer a blade against the shaft.
 - [Shadow Reach] = Exa's point goes into one shadow and comes out of any other.
+- [Tilt Charge] = Exa grown to a jousting lance on Corvine, couched under Eden's arm.
+- [Recall Step] = Lysette steps into a replayed enemy's footprints and comes out in his blind spot.
+- [Dawn Wall] = Rowan's wall of gold light from Sunward.
+- [Long Trail] = Felix's shots follow a fleeing man's path.
+- [Green Cradle] = Clara's roots hold a wounded person.
+- [Writ of Binding] = Valerius names a man, he cannot raise his weapon.
+- [Thread Tie] = Seraphine's red thread ties a man to something.
+- [Dream Ink] = Ishani's drawn lines turn solid.
+- [Thread Line] = Okoru's threads become a cable.
 - [Exa] = black lance that opens tall black wings to protect Eden and folds back into a lance; never a shield.
 - [Inead] = gold sword that shows a Veil's grey body.
 - [Dawnbreak] = Rowan's gold light that burns Husks.

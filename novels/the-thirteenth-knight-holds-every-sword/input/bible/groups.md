@@ -94,7 +94,7 @@ His mother's cover name Wren belongs to an extinct Thornmere house. In ch 7 a Ci
 - Allies of convenience: the Iron Faction and the Lanternhouse Compact (bible/world.md).
 
 #### Reveal ladder
-ch 7 card; ch 24-26 Ball attack; ch 50 the Tailor's message; ch 95 grafts are Hush flesh; ch 107 Rowan's lineage; ch 150 the Regent is Merrow; ch 190-199 coup with the Iron Faction, Merrow killed by the Tailor's trap (199); ch 170 the summoning truth (their accusation is partly right); ch 270 the remnant under Ilsabet Rorke joins the war against the Hush; ch 300 they hold Eden's flank. Their grievance is answered politically at the end (duchies given a voice).
+ch 7 card; ch 24-26 Ball attack; ch 50 the Tailor's message; ch 91 grafts are Hush flesh; ch 107 Rowan's lineage; ch 149 the Regent is Merrow; ch 190-199 coup with the Iron Faction, Merrow killed by the Tailor's trap (199); ch 170 the summoning truth (their accusation is partly right); ch 270 the remnant under Ilsabet Rorke joins the war against the Hush; ch 300 they hold Eden's flank. Their grievance is answered politically at the end (duchies given a voice).
 
 
 ### State and chains

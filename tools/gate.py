@@ -4,7 +4,7 @@
 Usage: gate.py N [--novel SLUG]   (reads process/drafts/ch-NNN.md of the active novel)
        gate.py N --check          (checks chapters/chapter-NNN.md in place; changes nothing)
 Method: the old chapter is kept in memory, the draft is written in its place, the checks run on the chapter file.
-Checks: strict chapter checker (no ISSUE), rewrite guard, romance check, world check (ERROR), language-rule check (lang_check.py: ERROR; id and en only), reveal guard 1-N,
+Checks: strict chapter checker (no ISSUE), rewrite guard, romance check, world check (ERROR), language-rule check (lang_check.py: ERROR; id and en only), AI-tell check (ai_tells.py: ERROR; en only, needs node), reveal guard 1-N,
 validate N-N (ERROR; includes debts, genre, canon and the setting audit).
 If any check fails the old chapter is written back and nothing changes. Prints one RESULT line.
 """
@@ -26,7 +26,7 @@ RECORD_STEP = ("no summary in summaries.md", "not committed")
 
 def extra_gates(n):
     out = []
-    for name, args in (("world", ["tools/world_check.py", f"{n}-{n}"]), ("language rules", ["tools/lang_check.py", f"{n}-{n}"]), ("introductions", ["tools/intro_check.py", f"{n}"]), ("reveal", ["tools/reveal_guard.py", f"1-{n}"]),
+    for name, args in (("world", ["tools/world_check.py", f"{n}-{n}"]), ("language rules", ["tools/lang_check.py", f"{n}-{n}"]), ("AI tells", ["tools/ai_tells.py", f"{n}-{n}"]), ("introductions", ["tools/intro_check.py", f"{n}"]), ("reveal", ["tools/reveal_guard.py", f"1-{n}"]),
                        ("validate", ["tools/validate.py", f"{n}-{n}"])):
         r = run(args)
         if r.returncode != 0:

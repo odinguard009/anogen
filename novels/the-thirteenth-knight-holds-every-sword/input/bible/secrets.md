@@ -10,11 +10,11 @@ Kind: FACT | Owns: hidden truths (what is true but not yet known) | Not here: wh
 Full ladder with plants and misdirection: input/outline/reveals.md. Near-term secrets:
 - Corentin Hollen was a Veil; Eden killed it | known by: Eden (face only), Ysolde | reveal planned: ch 36 (Thirteenth Vigil link), 45 (reader), 140 (Lysette)
 - The Tailor knows Eden is the vessel, waits for the seal to crack | known by: nobody | reveal planned: ch 50 (hint)
-- Grey Grafts are Hush flesh from the Tailor | known by: Merrow | reveal planned: ch 95
-- Volkhovar finances the Lanternhouse Compact | known by: Kell, Belozerov | reveal planned: ch 98
+- Grey Grafts are Hush flesh from the Tailor | known by: Merrow | reveal planned: ch 91
+- Volkhovar finances the Lanternhouse Compact | known by: Kell, Belozerov | reveal planned: ch 92 (council), ch 98 (king)
 - Rowan is Lirenne's lost heir | known by: Merrow | reveal planned: ch 107 (the handbill; outline wins)
 - Eden is the Thirteenth Vigil | known by: Eden, king, Ysolde, Duke (household guesses) | reveal planned: ch 140 (Lysette only; see process/records/knowledge.md)
-- Merrow is the Regent | known by: nobody | reveal planned: ch 150
+- Merrow is the Regent | known by: nobody | reveal planned: ch 149
 - Ysolde holds Liora's letter | known by: Ysolde, Duke | reveal planned: ch 155
 - Eden is the Argentine heir | known by: king, Ysolde, Duke, household staff only (owner order 2026-12-01: not Ostwald, not the twins, not any friend; see process/records/knowledge.md) | reveal planned: ch 160
 - Iron King summoned the Emperor; the 3-vs-1 | known by: king, Duke | reveal planned: ch 170

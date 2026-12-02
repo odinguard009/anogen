@@ -39,7 +39,7 @@ Kind: FACT | Owns: special rules of the world (magic, technology, law, sport or 
 - Star Reader: thin armor (indigo robe), cards, mana core in deck. Weapon: cards.
 - Sage: thin armor (cyan robe), nouliths, mana core in floating orbs. Weapon: nouliths.
 
-Eden special: black armor (Umra/Aster), dark lance **[Exa]** that opens two wide black wings to protect him and folds back into a lance (no shield of any kind) + **[Inead]** sword, mana core in the ring at the lance end. Spirit: [Corvine], a black mechanical horse (mount and armor layer; see bible/creatures.md).
+Eden special: black armor (Umra/Aster), dark lance **[Exa]** that opens two tall black wings to protect him and folds back into a lance (no shield of any kind) + **[Inead]** sword, mana core in the ring at the lance end. Spirit: [Corvine], a black mechanical horse (mount and armor layer; see bible/creatures.md).
 
 **Scale note.** All weapon lengths and armor weights scale to Elysmar's 3x size; humans are same size, gear is heavier/longer accordingly.
 
@@ -178,7 +178,7 @@ Who wins is never settled by this list. A small tank used well is better than a 
 |---|---|---|---|
 | Vacuss Door (Eden) | god power, Emperor's gift | the SHADOW LEGIONS: he commands shadow knights, up to millions (section 15); shadow doors are only their exits and his roads | needs a hard edge of light and dark; door size = shadow size; summons drain mana each minute; deep use brings the Chill |
 | The Chill | cost of the Door | feelings go flat for hours; fingers white and numb | warmth slowly undoes it |
-| Exa (dark lance) | Door gear | the door's frame drawn out: matte black lance, about 1.5 m, cold to touch; one tap on the iron ring opens two wide black wings sideways from the shaft (curved forward, about 2 m across, the point above the top edge); one more tap folds them flat into the lance again. NOT a shield in any shape | free to hold; only as strong as Eden's grip and aura; slow heavy blows push him back; opening takes one beat |
+| Exa (dark lance) | Door gear | the door's frame drawn out: matte black lance, about 1.5 m, cold to touch; one tap on the iron ring opens two tall black wings, each a curved, pointed, leaf-shaped plate taller than Eden with a cracked gold-grained face; they swing forward and meet in front of him as one pointed oval that covers him from boots to above his head, the lance shaft rising behind; one more tap folds them flat into the lance again. NOT a shield in any shape. Ability [Shadow Reach]: the point driven into a shadow lengthens and comes out of any other shadow (no limit, no weakness; owner order 2026-12-02) | free to hold; only as strong as Eden's grip and aura; slow heavy blows push him back; opening takes one beat |
 | Inead (sword) | relic via the Gate | hand-and-a-half sword of gold light made solid (owner order 2026-11-25), plain grey grip; gives off a plain gold light and rings softly when drawn, the loud opposite of Eden's black armor; makes light honest: illusions fail, Veils show grey | needs some light; cheap to hold, but still a small drain |
 | Sepiroth Gate | god power, Valkyrie birthright | summons ANY weapon or relic stored in the Sepiroth Vault (section 15); lends them by middle name | drain per second per relic; fever, nosebleed when overdrawn |
 | Raiments and Tolls | gear | holy armor, each with one power | Tolls add weight; seventh Toll Keeps (Eden: the Emperor surfaces) |
@@ -246,8 +246,8 @@ The registry cannot read beings it did not birth. Eden sees the Pillars' roles o
 
 #### 13. Signature attacks and the label
 - A signature attack is a person's rare, decisive move. One per person at first; more unlock later for a story reason (a test, a loan, a new stage).
-- Ordinary technique (named moves such as Wing Catch, Shadow Swing, Cold Gust, Shadow Lock, Shadow Step) can carry the label on its first use and when it decides a fight.
-- LABEL FORMAT (owner order 2026-11-26, replaces the old "once, max 2" rule): every NAMED weapon, ability, technique, signature or ultimate move, job and class is written **[Name]** in bold with square brackets, EVERY time it is named in narration or in an on-page reading, not only the first time. Examples: **[Inead]**, **[Exa]**, **[Roof Cut]**, **[Gold Bolt]**, **[Witness]**, **[Black Lancer]**, **[Knight]**, **[Unbind: Evrin]**. Nameless things stay plain ("a sword", "a spell").
+- Ordinary technique (named moves such as Wing Catch, Shadow Reach, Shadow Swing, Cold Gust, Shadow Lock, Shadow Step) can carry the label on its first use and when it decides a fight.
+- LABEL FORMAT (owner order 2026-11-26, replaces the old "once, max 2" rule): every NAMED weapon, ability, technique, signature or ultimate move, job and class is written **[Name]** in bold with square brackets, EVERY time it is named in narration or in an on-page reading, not only the first time. Examples: **[Inead]**, **[Exa]**, **[Shadow Reach]**, **[Roof Cut]**, **[Gold Bolt]**, **[Witness]**, **[Black Lancer]**, **[Knight]**, **[Unbind: Evrin]**. Nameless things stay plain ("a sword", "a spell").
 - IN SPOKEN DIALOGUE the name is ALSO **[Name]** (owner order 2026-11-26: "benar"): "Draw **[Inead]**," she said. Ordinary nouns ("a knight") stay plain.
 - The class/job reading that appears in Eden's head is the bold bracket too: **[Knight]**, **[Black Lancer]**. The old italic reading is retired.
 - The first use gets the first-use description in the SAME scene (look, body, effect, limit). Later uses: the label plus one fresh detail. The label never replaces description.
@@ -257,10 +257,11 @@ The registry cannot read beings it did not birth. Eden sees the Pillars' roles o
 |---|---|---|---|---|---|
 | Eden | [Wing Catch] (technique) | black lance opens its wings mid-thrust | a wing folds on the blade and locks it against the shaft | only against a blade | ch 5 |
 | Eden | [Shadow Swing] (technique) | pivot on the front foot | the charge passes; lance butt to a joint | needs the enemy to commit | ch 16 |
+| Eden | [Shadow Reach] (technique; owner order 2026-12-02) | Exa's point is driven into a shadow | the point lengthens through the dark and comes out of any other shadow and strikes there | no limit and no weakness (owner order) | ch 22 |
 | Eden | [Cold Gust] (technique) | lance through a narrow gap in a guard | stops a point at the throat | one exact opening | ch 22 |
 | Eden | [Roof Cut] (signature 1) | both wings spread flat overhead like a roof, Inead drawn under it in one motion | ends the fight in one cut | must take the blow on the wings first | ch 25 |
 | Eden | [Seam Cut] (signature 2) | Inead follows the seam its light shows | splits grafts, joints, illusions | needs light and a seam | ch 49 |
-| Eden | [Gold Bolt] (signature 3; owner order 2026-12-02) | Inead gathers its gold motes along the blade for about ten slow breaths (the hum climbs, the light grows until it hurts to look at), then one bolt of gold lightning leaves the point in a straight line, about 60 m | ends the Hushborn on the line; Veils show grey in its light | the gathering is slow: Eden stands still, cannot swing, and is the brightest thing on the field, so he needs cover (Exa's wings); a hit on him breaks the charge; one bolt per fight, a full minute to gather again; hard ache behind the eyes; not available while Inead refuses him (ch 260-330) | ch 203 |
+| Eden | [Gold Bolt] (signature 3; owner order 2026-12-02) | Inead gathers gold light along the blade for five minutes, then one bolt of gold lightning leaves the point | ends the Hushborn on the line | charging takes five minutes; no other limit or weakness (owner order 2026-12-02); Eden uses it often, charging ahead of a fight | ch 203 |
 | Eden | [Shadow Swallow] | a door closes on an attack | swallows it, can release it later | one attack at a time; Chill | ch 180 |
 | Lysette | [Citation] (legal joke) | one short heavy slug from one of her two guns, placed on the exact spot a replay showed was hurt | drops a bigger fighter | needs a replay first: headache; short range; one shot per gun before the gauge refills | ch 45 |
 | Rowan | [Ithe] | short sword held high, a gold burst from the band near the grip | burns Husks back, throws hard shadows | leaves him cold and easy to see | ch 46 |
@@ -357,7 +358,7 @@ At age 10 Liora's Valkyrie art Keeping sealed his Gate, his Door and his memory 
 ##### 15d. Vacuss Door in detail (theme: every ending is a way in)
 - He cuts doors into shadows. What sleeps in the Void comes through, or the door's frame becomes a weapon.
 - Rule of edges: a door needs a shadow with a clear edge (light AND dark). Total darkness: no doors. Flat noon: tiny doors. Door size is capped by shadow size.
-- Dark lance (daily form): the door's frame drawn out as a short black lance (1.5 m, matte, faintly cold). One tap on the iron ring: two wide black wings unfold sideways from the shaft, curved forward, about 2 m across, the point above the top edge. Another tap: the wings fold flat and it is a lance again. Eden uses no shield of any kind (owner order 2026-12-02: Exa is only a lance that opens wings to protect). At the academy he uses the wings only to protect.
+- Dark lance (daily form): the door's frame drawn out as a short black lance (1.5 m, matte, faintly cold). One tap on the iron ring: the wings open as two tall black wings, each a curved, pointed, leaf-shaped plate taller than Eden with a cracked gold-grained face; they swing forward and meet in front of him as one pointed oval that covers him from boots to above his head, the lance shaft rising behind. Another tap: the wings fold flat and it is a lance again. Eden uses no shield of any kind (owner order 2026-12-02: Exa is only a lance that opens wings to protect). At the academy he uses the wings only to protect.
 - Summons step out of shadows. Soldiers cost a little mana a minute; Pillars a lot. A full legion needs a day to wake and a huge shadow (city at dusk, storm, eclipse).
 - The Emperor's law, kept by the Door: summoned knights never kill humans (they disarm, drive, wall off). Against Hushborn they kill freely. Eden learns why at ch 170.
 - Cost: the Chill. Deep use cools his feelings for hours. Warmth slowly undoes it.
@@ -467,8 +468,8 @@ Eden's cover: he acts "good, tired, unambitious". He wins the way a Year 5 rank 
 Writer reference (owner order 2026-12-01; research notes, not canon, never named on the page): Eden's fighting blends two influences. From Sung Jin-woo (Solo Leveling): fast, precise strikes; the shadow as a place to step out of; an army that rises from shadows and obeys one man; a calm voice in a crowd. From Kishou Arima (Tokyo Ghoul): cold, economical fights; weapons made from his own power; a quiet voice before a strike. Eden's version: he never rushes, he reads first, he uses the shadow as a door, and he ends a fight with one cut. Keep his flat voice: no speeches while he fights.
 
 ##### Weapons in hand
-- Left: the dark lance, short (1.5 m), held at the hip, point forward. One tap on the ring opens it into two wide black wings in one beat; another tap folds them back into the lance. No shield.
-- Right: Inead, drawn only for the final stroke: gold light, held low and back, one cut, then gone. Or, behind Exa's wings, held up while it gathers light for [Gold Bolt] (about ten slow breaths), then one gold lightning bolt.
+- Left: the dark lance, short (1.5 m), held at the hip, point forward. One tap on the ring opens it into two tall black wings in one beat; another tap folds them back into the lance. No shield.
+- Right: Inead, drawn only for the final stroke: gold light, held low and back, one cut, then gone. Or held up while it gathers light for [Gold Bolt] (five minutes), then one gold lightning bolt. Eden uses [Gold Bolt] often.
 - He never fights with both at full reach. One hand protects with the wings (the roof); the other strikes (the lamp).
 
 ##### Stance and footwork

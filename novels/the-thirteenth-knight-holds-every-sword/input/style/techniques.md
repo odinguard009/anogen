@@ -71,7 +71,7 @@ Format: `name | owner | first on page ch N | described: yes/partly/no | limit sh
 
 #### Signature attacks and Unbind (labels: bible/systems.md section 13-14)
 
-On the page: none yet. Planned first appearances of labelled attacks from the outline: [Injunction] ch 16, [Shadow Swing] ch 16, [Mott] ch 22, [Cold Gust] ch 22, [Roof Cut] ch 25, [Gold Bolt] ch 203, [Hrak] ch 25, [Brunn] ch 8 (label from arc 2).
+On the page: none yet. Planned first appearances of labelled attacks from the outline: [Injunction] ch 16, [Shadow Swing] ch 16, [Mott] ch 22, [Cold Gust] ch 22, [Shadow Reach] ch 22, [Roof Cut] ch 25, [Gold Bolt] ch 203, [Hrak] ch 25, [Brunn] ch 8 (label from arc 2).
 
 Planned: [Tavu] ch 32, [Switcheroo] ch 35, [Osk] ch 44, [Citation] ch 45, [Ithe] ch 46, [Wyl] ch 46, [Grask] ch 48, [Seam Cut] ch 49; later ones in bible/systems.md.
 
@@ -99,7 +99,7 @@ Note: Witness first use moved from planned ch 13 to ch 11 because the outline's 
 
 #### First uses planned from the archived first draft (NOT on the page; the new draft restarts at chapter 1)
 - Umra | ch 3 | described: yes (black plate, faint gold seams, white helm thread; armor applies in one beat) | limit shown: yes (cold; needs care)
-- Exa | ch 3 | described: yes (lance; wide black wings open from the shaft) | limit shown: partly
+- Exa | ch 3 | described: yes (lance; tall black wings open from the shaft) | limit shown: partly
 - Inead | ch 3 | described: yes (gold light, one note, shows grey body) | limit shown: partly (ache behind the eyes)
 - Rill | ch 4 | described: yes (two short black guns, washed-out grips, notch on left grip) | limit shown: yes (must step back to draw)
 - Wing Catch | ch 5 | described: yes (a wing folds on a blade) | limit shown: yes (only the wing is seen)

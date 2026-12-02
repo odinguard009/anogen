@@ -13,7 +13,7 @@ Block 801-805 | Beat: Hallowcrest reopens; the first lecture (805, aura-as-comed
 Block 806-810 | Beat: ordinary days; the Duke's one-day retirement (810). Payoff: the household's comedy peaks.
 Block 811-815 | Beat: festival preparations; leftover Husks at the festival (814, flex; one sweep, students cheer). Payoff: a last easy fight.
 Block 816-820 | Beat: three-nation cooking contest (818). Payoff: the nations laugh together.
-Block 821-825 | Beat: the duchies' parliament (Valerius gives the conquered kingdoms a voice); the Pillars' farewell feast (824). Payoff: the Pillars go to sleep with honour.
+Block 821-825 | Beat: the duchies' parliament (Valerius gives the conquered kingdoms a voice); SET PIECE, the Farewell Feast (824, owner order 2026-12-02): nine million black soldiers sit at tables across the Hallowcrest fields with one plain meal each and are thanked by name through the night until the last sleeps with honour; the Pillars' farewell feast (824), the payoff of the Review at ch 749. Payoff: the Pillars go to sleep with honour.
 Block 826-830 | Beat: weddings: Felix and Seraphine (828); Valerius and Ishani and Rowan and Clara (830, one shared day). Payoff: three couples married; Raiments worn for joy.
 Block 831-835 | Beat: Eden and Lysette's wedding on the roof garden (832); the quiet days after; epilogue at the greening Pale (835). Payoff: the final image on the roof garden.
 

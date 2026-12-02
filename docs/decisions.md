@@ -85,3 +85,8 @@ A change to tools/, engine/, roles/, templates/ or AGENTS.md is logged here; a c
 
 ## 2026-12-01 Permanent owner order: act without asking
 Owner: "selalu melakukan hal yang perlu seperti verifikasi total, cek dan lain-lain tanpa bertanya pendapat saya. Perintah ini permanen." Added to AGENTS.md E10. Questions remain only for the owner's own decisions (reveals, canon, direction).
+
+## 2026-12-02 avoid-ai-writing installed (owner order: "Pasang ... dan terapkan di anogen")
+- Vendored https://github.com/conorbronsdon/avoid-ai-writing (MIT, v3.41.0, commit b9aba8d) into `engine/avoid-ai-writing/` (skill.md, references/patterns.md, detector/, scripts/, license, notice.md; lowercase names and one example word changed so the setting audit passes, listed in engine/ai-tells.md). Rules for use: `engine/ai-tells.md`; hook: writer role step 5b.
+- Applied as an ADVISORY scan for English chapters only, narration only, style pack wins. Not added to gate.py or check_chapter.py, so no locked file changed and no rehash was needed. Reason: the skill is calibrated for expository English, flags dialogue-like phrasing, and its own text says its hits are signals, not proof; making it a blocker would change the locked syntax checks (E7) and could force bad edits.
+- Node is needed to run the detector; the factory stays standard-library Python. The scan is optional if Node is absent.

@@ -668,6 +668,16 @@ def language_export_tests():
         check("lang rules (en): lowercase i, 'could of', doubled word, punctuation spacing are ERRORs", c == 1 and all(x in o for x in ("lowercase 'i'", "could have", "doubled word 'the'", "space before punctuation", "missing space after")) and "mixed" in o, o)
         c, o = go("tools/lang_check.py", "dirty_id.md", "--lang", "de", "--novel", "idn")
         check("lang rules: a language without a rule set gets a NOTE and never blocks", c == 0 and "NOTE: no language-rule check" in o, o)
+        # AI-tell check (ai_tells.py, vendored avoid-ai-writing): English narration with high-severity tells is an ERROR, dialogue is exempt
+        (repo / "ai_bad.md").write_text("# Chapter 1: Test\n\nThe hall was a rich tapestry of shadow, and it was a testament to old fear.\n\nEden crossed the yard.\n", encoding="utf-8")
+        (repo / "ai_ok.md").write_text("# Chapter 1: Test\n\nEden crossed the yard. The gate was cold under his hand.\n\n\"It is a rich tapestry, a testament to fear,\" said Rowan.\n", encoding="utf-8")
+        if shutil.which("node"):
+            c, o = go("tools/ai_tells.py", "ai_bad.md", "--lang", "en", "--novel", "idn")
+            check("ai tells: high-severity narration tells are ERRORs", c == 1 and "tapestry" in o and "testament to" in o, o)
+            c, o = go("tools/ai_tells.py", "ai_ok.md", "--lang", "en", "--novel", "idn")
+            check("ai tells: clean narration passes and dialogue is exempt", c == 0 and "0 error(s)" in o, o)
+        c, o = go("tools/ai_tells.py", "ai_bad.md", "--lang", "id", "--novel", "idn")
+        check("ai tells: a non-English story gets a NOTE and never blocks", c == 0 and "English-only" in o, o)
         # the chapter gate refuses a chapter with a language error (rolls back)
         (repo / "novels/idg/process/drafts").mkdir(parents=True, exist_ok=True)
         good = (repo / "novels/idg/output/chapters/chapter-001.md").read_text(encoding="utf-8")

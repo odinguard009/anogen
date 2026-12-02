@@ -413,3 +413,15 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - Arc 7 geography: ch 303-305 had the squad travelling to Solmarch while ch 306-310 are at the Wall and ch 311 meets Theodora in Solmarch. Now: ch 303 home to the Wall, ch 304 gather at the Wall, ch 305 the circle agrees to go to Solmarch when Theodora calls, ch 311 Eden travels to Solmarch under safe-conduct, ch 323 the grain news reaches Eden in Solmarch by wire.
 - Arc 9: ch 405 goal clarified (circle walks him to the threshold; the quay goodbye is the first of two).
 - Arcs 8, 10-18: no line-level contradictions found in what was read (dates, Pillar order, Assembly counts, wedding count, Valerius/Vehra and Gorrath timelines agree). Arcs 10-18 are block outlines; chapter lines are not written yet, so line-level checks apply when they are expanded.
+
+## 2026-12-02 Style lock opened by owner order
+- Owner: "Terapkan secara penuh, buka semua kunci jika perlu" (avoid-ai-writing). `engine/writer-guide.md` got one paragraph about the AI-tell gate step; locks rehashed. No style-pack text changed; chapters are not rewritten (forward only, E7).
+
+## 2026-12-02 Input audit (owner order: "audit juga semua file input di folder 13th knight")
+- Contract headers: every bible, rules, style, module and top-level input file has its Kind/Owns line (layout_check 0 errors); outline arc files follow their own format.
+- Era: horses are animals only (world-lock section 2). Two slips fixed: ch 30 "asks Bertram for a horse" -> "the car"; ch 156 "a horse is already at the stable door" -> "a car ... at the gate with its engine running" (and its comedy line). No other horse, steam, telegraph, musket or old-light word found in input/.
+- bible/timeline.md said the mana orb assessment is held in the first week of September; ch 57 holds one in February. Added a mid-year re-assessment (third week of February, for students the assessor flags).
+- Reveal ladder mismatches fixed so reveals.md, secrets.md, groups.md and reveal-guard.json agree with the outline lines: grafts are Hush flesh -> ch 91 (was 95; ch 91 already states it); Volkhovar finances the Compact -> ch 92 council reading, ch 98 king (was 98); Merrow is the Regent -> ch 149 (was 150).
+- bible/relationships.md: Clara is pulled back at 480 (was 498-500); Valerius-Ishani dream war 505-510 then 550-585.
+- Checked and found consistent: thirteen nations and 13 votes (world.md, groups.md, premise, series, arc 3), ages and dates in characters.md and timeline.md against the outline, N1-N11 in novel.md against the outline (Gate labels, arc and chapter totals, four couples), banned.md against the new AI-tell gate (overlap on "tapestry", "a testament to", "not X but Y").
+- Not done: I did not re-read every line of the 880 KB input folder (kits.md, creatures.md, equipment.md, glossary.md, systems.md and world.md were read in part or checked by search only). Line-level checks exist for the outline (gate, plants, reveal scan, setting audit).

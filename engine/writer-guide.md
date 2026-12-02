@@ -43,6 +43,7 @@ GOOD: `Ben looked at the cup in his hand. He did not drink. Mara put a hand on t
 ## The checker (what it enforces)
 ERRORS (must fix): word count outside 2000-2500; a sentence cut in the middle (period then lowercase); stray word at a sentence start ("He Mara asked"); a repeated function word ("the the"); a paragraph over 120 words; no dialogue; banned phrases; repeated 5-grams.
 Warnings (guides only): sentence-length mean, opener repetition, dialogue share.
+AI-tell check (English stories, `tools/ai_tells.py`, a gate step): high-severity tells in narration are ERRORs: stock words ("tapestry", "testament to"), "not just X, it was Y" turns, and the other P0/P1 patterns in `engine/avoid-ai-writing/references/patterns.md`. Text inside quotation marks is exempt. Fix by hand, with a plain sentence; never add facts to fix a hit. Rules: `engine/ai-tells.md`.
 
 ## Mistakes that already ruined 77 chapters (do not repeat)
 - Writing a short draft, then padding it with filler paragraphs to reach 2000 words. Add one real beat instead.

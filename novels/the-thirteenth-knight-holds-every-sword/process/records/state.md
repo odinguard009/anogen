@@ -1,16 +1,13 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 8 (Mon 9 Nov, PR 112, evening)
+## After ch 9 (Thu 12 Nov, PR 112)
 
-- Eden Wren (18): no wounds. In the Undercroft workshop, closed a black opening on the saboteur, trapped them with Gorrath's shield and Mirelle's silver thread, pulled the torn grey sleeve free — silent, no kill, no confirmation. Still holds the black card ("Remember Thornmere") as bookmark. Still does not know what the grey dust/copper wires are.
-- The saboteur: in the passage outside the workshop, sleeve pinned to the door frame by Mirelle's silver thread, sleeve torn free, identity unknown, said "My name is on no list you know" and "Let me out." Still there when Eden left; Gorrath's shield holds the door.
-- Gorrath ([Brunn]): holds the passage door with tower shield until morning per Strent.
-- Mirelle ([Sile]): silver thread blade; pinned the sleeve.
-- Okoru: locked the workshop earlier; sent Gorrath; his key locked the evidence box.
-- Strent: Vice-headmaster Halvard Strent; hummed Liora's lullaby; said "A Thornmere name. Your mother must have sung that to you too." Knows the lullaby and the name Thornmere — how is unknown. Kind face, apologetic manner.
-- Felix: won bun bet; dust tastes of chalk to him.
-- Rowan: lost bet; smells chalk too.
-- Knows: no one outside the knows-list learned S1 (Argentine heir) or S2 (Thirteenth Vigil). Strent's remark connects Thornmere (Lysette's forged house) and Liora's lullaby to Eden — dangerous knowledge on Strent's part, but he states no secret outright.
+- Eden Wren (18): no wounds. Returned to his school room after a palace debrief. Wrote Form 13-B on Rowan's circled name (by whom unknown). Carries an old red-wax sealed envelope in his coat pocket, orders he has not earned; the name on it is unknown to him. Ordered by the king to watch Rowan Tallis (the boy with the light) and to watch for an Ember cell, a terrorist cell, near the old quays in the lower city. Still holds the black card ("Remember Thornmere") as bookmark. Still does not know what the grey dust/copper wires are.
+- Ysolde Lisle: pressed Eden for a real Form 13-B on the exchange/call list; asked for a report on Vice-headmaster Halvard Strent and accepted nothing. Gave Eden the sealed envelope.
+- The king (Theodric, 49): warm, tired; asked if Eden is eating; ordered watch on Rowan's light and the lower-city Ember cell.
+- Vice-headmaster Halvard Strent: not present in ch 9; his lullaby/Thornmere knowledge remains an open danger from ch 8.
+- Rowan Tallis: name circled twice on exchange call list; by whom unknown. King calls him "the boy with the light".
+- Saboteur (ch 8): still unknown; sleeve pinned in workshop passage when Eden left.
 
 ## Next
-- Ch 9 (Tue 10 Nov): per outline/arc-1.md ch 9 line. Obey process/records/knowledge.md; no kill without confirmation.
+- Ch 10 (Fri 13 Nov): per outline/arc-1.md ch 10 line. Obey process/records/knowledge.md; no kill without confirmation.

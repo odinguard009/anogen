@@ -4,7 +4,7 @@
 
 Central question: can every nation march together once?
 Enemy: Kaurveth's seven Hierarchs; Vehra pulling Valerius.
-RESOLUTION (ch 600): the pole is reached; Lament falls; Valerius masters Vehra. Cost: Eden's Chill turns to fever; Lysette's Witness burns out for a year; Valerius almost lost.
+RESOLUTION (ch 600): the pole is reached; Lament falls; Valerius masters Vehra. Cost: Lysette's Witness burns out for a year; Valerius almost lost.
 HOOK (into arc 14): Lament's fall cracks the Wound wider; titans break north toward three continents (htype: threat).
 
 Fixed anchors: 560 Legions 6-9 rise; Orrel (showpiece, aura); Kell hosts Kaurveth's will | 561-584 seven Hierarch fronts | 575 Kaelthos speaks through Han; Stonewarden; Last Light finished | 580 Lysette awakens Aurelune as Seedtime | 585 Eden duels a Vehra-strained Valerius and must hold back | 590 the Vault's tenth floor opens to Lysette and Eden together; Aster Garden | 592 aura | 594-598 Lament titan | 595-600 polar night | 600 the pole is reached (no proposal; the engagement is 637).
@@ -18,7 +18,7 @@ Block 576-580 | Beat: the strained fronts; Lysette awakens Aurelune as Seedtime 
 Block 581-585 | Beat: Eden duels Valerius under Vehra (585, strained: he must hold back). Payoff: Valerius is saved for now.
 Block 586-590 | Beat: the Vault's tenth floor opens to Lysette and Eden together (590); Aster Garden; armored cavalry on Mavra. Payoff: every host feels it (592).
 Block 591-595 | Beat: the march into polar night: no shadows, so the allies build lines of light for doors. Payoff: the pole is in sight.
-Block 596-600 | Beat: Lament titan (594-598, costly: Chill fever; Witness burns out); Lament falls; Valerius masters Vehra. Payoff: the pole is reached (the engagement comes later, at 637 in arc 14).
+Block 596-600 | Beat: Lament titan (594-598, costly: Witness burns out); Lament falls; Valerius masters Vehra. Payoff: the pole is reached (the engagement comes later, at 637 in arc 14).
 
 Battle mix (aim): flex 561-565; puzzle 566-575; strained 576-585; costly 595-600.
 Aura: 560; 592.

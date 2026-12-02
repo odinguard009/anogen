@@ -90,6 +90,15 @@ Plain first-use sentences to use on the page:
 - **[Frostplate]**: Volkhovar's cold-iron plate worn by the Frost Hand; frost spreads along the wearer's skin; first seen ch 370, turned against the Ice Legions at ch 662.
 - **[Name Answer]**: Gorrath's label, thirteen voices from thirteen shadows. No name uses the word "knock"; the movement is a tap.
 
+#### Vault relics kept in shadows (the Long Day, ch 489-495; owner order 2026-12-02)
+
+Five relics from the Vault that Eden's friends used on the Long Day (ch 494). All five seem to return to the Vault with the rest (ch 495) but rest in the shadow of their last holder, by Eden's choice ([Shadow Keep], bible/systems.md 15n). Each asks its holder one plain question when taken. They are secret until the worst hour (ch 788). Rule for all five: the holder pays the borrower's mana drain only while the piece is held.
+- **[Rootspear]**: a pale ash spear a little taller than its holder, a seed carved at the tip. Planted, it roots and holds the ground against a push; thrown, it grows roots through what it strikes. Question: "What will you grow here?" Lysette.
+- **[Bronze Palm]**: a pale bronze glove with the palm open. What the palm covers heals at once; the ache goes into the metal, which grows heavy until it is poured out into running water. Question: "Who do you carry?" Clara.
+- **[Plumb Line]**: a steel plumb weight on a long grey cord. Swung and held still it draws one straight line on the ground that no Hushborn can cross while the weight hangs still. Question: "What will you hold?" Valerius.
+- **[Spool Hook]**: a hooked iron pole with a reel of fine wire. The hook finds the seam in a body and the wire hauls what it caught. Question: "What will you pull back?" Okoru.
+- **[Warden Bell]**: a brass hand bell. One ring sets a ward in a ring three paces wide that stands while the holder keeps the handle. Question: "Who stands behind you?" Hildegard.
+
 #### Spirit beasts and their modes (see bible/creatures.md)
 
 Spirit beasts are mechanical magical animals. They are called only when needed and are not kept on the armor. Each has a base form plus at most two transform modes (mount, armor layer, vehicle, or weapon). No spirit has a human-shaped mode. Eden's [Corvine] has only its mount form and its armor layer. Each spirit's style is set by its knight.

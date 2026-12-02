@@ -37,7 +37,7 @@ A general-class monster is a **Hierarch**: a Hushborn mind with human-level thou
 
 | General | Plain sentence at first use | Theme and obstacle | How it is met | On page |
 |---|---|---|---|---|
-| **Hierarch Tharn, the Nest-Keeper** | "A grey shape stood on the horizon taller than the clouds, and moved once." | Holds the Mawgate nest under the Wall camp; its living tunnel is its body | Eden does not fight it face to face in arc 1. He holds the nest mouth with a short line of black soldiers and closes it with the oil-line edges | silhouette ch 34, hint ch 45, blocked ch 50 |
+| **Hierarch Tharn, the Nest-Keeper** | "A grey shape stood on the horizon taller than the clouds, and moved once." | Holds the Mawgate nest under the Wall camp; its living tunnel is its body | Eden does not fight it face to face in arc 1. He holds the nest mouth with a short line of black soldiers and closes it with the oil-line edges. Face to face at last at the Long Day (ch 490-493, arc 11): a long duel, won by closing the nest from inside | silhouette ch 34, hint ch 45, blocked ch 50, duel ch 490-493 |
 | Hierarch the Tidewright | "The strait began to drain toward a thing in the water." | Drains the sea to make a land bridge | Storm shadow, 10,000 knights, a held breach | ch 201-250 (glimpse ch 34) |
 | Hierarch the Thousand Mouths | "Grey mouths opened along the cliff face and took the sound." | Swallows all sound in a valley | Eden's drum-code and Rowan's sun | ch 496-500 |
 | Hierarch the Ashen Choir | "A grey bell hung in the ash sky and did not swing." | A song that erases a nation's voice | A front, not a duel | ch 251-300 |

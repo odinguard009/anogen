@@ -492,3 +492,10 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - Kept-weapon hints and doubt are now in the block lines: ch 548 (arc 12), 612 (arc 14), 688 (arc 15), 765 (arc 17).
 - GitHub releases arc-1 to arc-5 (and tags): deletion was refused with HTTP 403 ("not permitted for this session type"; tags: "write access not permitted through this proxy"). Not worked around. The owner deletes them by hand on github.com. Engine state and chapters were not reset ("ulang dari awal" read as the release page only).
 - Not verified: scene fit with the exact dates in bible/timeline.md; arcs 12-17 were read by search and block text only.
+
+## 2026-12-02 (fourth): a set piece in every arc
+- Owner order: at least one epic scene in every arc, starting at arc 1 (the earlier plan had none before ch 300 except the old ch 248 and 290).
+- Added or marked by the assistant as SET PIECE inside existing chapter lines (fields and card kept, only the payoff and card foe/stakes text widened): ch 48 Mawgate Night (arc 1), 89 Banner Night (arc 2), 148 Eleven Minutes (arc 3), 192 Gold Line (arc 4), 248 First Legion Rises (arc 5, existing event), 345 King's Refusal (arc 7), 388 Reef Falls (arc 8, existing event), 412 Sky of Racks (arc 9); arc 6 keeps ch 290; arc 11 the Long Day marked; arc 18 the Farewell Feast (824).
+- In arcs 1-4 Eden's secret is kept: the scale comes from crowds, clocks and darkness, with his doors unseen in smoke and shadow. These are rewrites of the existing battle lines, not new chapters; chapter numbers and dates did not change.
+- Weakest ones, owner may want to replace: ch 345 (a ceremony, no fight), ch 412 (a floating-racks hall), ch 148 (a clock, not a battle).
+- Not verified: the neighbouring chapter lines (47, 49, 87, 88, 147, 191) were not rewritten to match the larger scale; the Planner re-reads each line before writing.

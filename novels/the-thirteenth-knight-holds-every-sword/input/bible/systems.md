@@ -408,7 +408,7 @@ Owner order 2026-12-01: the Emperor Melsche is the lord above the Pillars. Each 
 - To call a relic, Eden must have met it in the dream Vault and learned its name. Relics have wills. The Dragon opens the gate.
 - Lending: to a person whose middle name he knows, if the relic consents. Ends when he lets go or the borrower betrays the relic's ideal (it returns and burns them). Each loan is a steady drain.
 - Cost: core drain per second held; fever and nosebleeds when overdrawn.
-- Inead, the Honest Blade (daily relic): hand-and-a-half sword of gold light made solid, plain grey grip. It shines bright gold and rings softly when drawn (owner order 2026-11-25: the loud opposite of his dull black armor), so he draws it only for the last stroke, except for [Gold Bolt], which he uses often and in the open (owner order 2026-12-02). It shows what is real in light. Illusions fail, Veils show grey form, mana constructs and Grey Grafts split at their seams. Cheap to hold (it chose him). Public assumes a Tenet-made weapon.
+- Inead, the Honest Blade (daily relic): hand-and-a-half sword of gold light made solid, plain grey grip. It shines bright gold and rings softly when drawn (owner order 2026-11-25: the loud opposite of his dull black armor), and he may draw it whenever he likes: there is no rule limiting when or how often (owner order 2026-12-02 removes the old "last stroke only" rule). It shows what is real in light. Illusions fail, Veils show grey form, mana constructs and Grey Grafts split at their seams. Cheap to hold (it chose him). Public assumes a Tenet-made weapon.
 - Ladder: start, Inead + 6 minor relics. First loan ch 47 (Thessa, round shield, to Felix; law: it always returns to its bearer's arm, which saves Felix at sea, ch 397). Ch 120: twelve relics. Ch 176: seal breaks, 100 relics. Ch 260-330: Inead refuses him after he kills without confirmation. Ch 280: Armory of a Thousand Names (mass loans). Vault floors (ten, one per Sovereign's seal): 1-3 by ch 200, 4-6 ch 420-445, 7-9 by ch 560, 10 ch 590 (see bible/creatures.md).
 
 ##### 15h. The Dragon Sepiroth
@@ -478,7 +478,7 @@ Writer reference (owner order 2026-12-01; research notes, not canon, never named
 
 ##### Weapons in hand
 - Left: the dark lance, short (1.5 m), held at the hip, point forward. One tap on the ring opens it into two tall black wings in one beat; another tap folds them back into the lance. No shield.
-- Right: Inead, drawn only for the final stroke (except [Gold Bolt], used often): gold light, held low and back, one cut, then gone. Or held up while it gathers light for [Gold Bolt] (five minutes), then one gold lightning bolt. Eden uses [Gold Bolt] often.
+- Right: Inead, drawn whenever he chooses (no rule limits it; owner order 2026-12-02): gold light, held low and back, one cut, then gone. Or held up while it gathers light for [Gold Bolt] (five minutes), then one gold lightning bolt. Eden uses [Gold Bolt] often.
 - He never fights with both at full reach. One hand protects with the wings (the roof); the other strikes (the lamp).
 
 ##### Stance and footwork

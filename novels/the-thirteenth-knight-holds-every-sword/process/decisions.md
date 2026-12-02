@@ -461,3 +461,6 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - Written down: the owner's orders are now in input/brief.md (Battles) and as dated pointers in input/inbox.md (Processed).
 - Checked: every new label (13) is in kits, systems, glossary, capitalization, techniques and equipment, and its debut chapter is in an outline line; no leftover Lintel, Shield Catch, "wide wings" or "ten slow breaths"; Gold Bolt is "five minutes" everywhere; remaining "tall shield" lines belong to Wall Army knights and the "superseded wording" note.
 - Open for later, not a conflict: Gold Bolt and the wings are seen in public war chapters (203, 221, 350+); the public explanation is a twin-Tenet trick. Chapters 71, 78 and 132 need a check that the named person is present when the chapter is written.
+
+## 2026-12-02: old rule "Inead only for the last stroke" removed (owner order)
+- Removed from bible/systems.md (two places) and from the ch 3 outline line ("only"). Inead may be drawn whenever Eden likes. Ch 3 still shows it for the last stroke as a beat, not a rule. Other Inead traits (gold light, shows a Veil's grey body, needs some light, small ache) were not part of this order and are unchanged.

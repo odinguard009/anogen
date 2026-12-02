@@ -247,7 +247,7 @@ The registry cannot read beings it did not birth. Eden sees the Pillars' roles o
 #### 13. Signature attacks and the label
 - A signature attack is a person's rare, decisive move. One per person at first; more unlock later for a story reason (a test, a loan, a new stage).
 - Ordinary technique (named moves such as Wing Catch, Shadow Swing, Cold Gust, Shadow Lock, Shadow Step) can carry the label on its first use and when it decides a fight.
-- LABEL FORMAT (owner order 2026-11-26, replaces the old "once, max 2" rule): every NAMED weapon, ability, technique, signature or ultimate move, job and class is written **[Name]** in bold with square brackets, EVERY time it is named in narration or in an on-page reading, not only the first time. Examples: **[Inead]**, **[Exa]**, **[Lintel]**, **[Witness]**, **[Black Lancer]**, **[Knight]**, **[Unbind: Evrin]**. Nameless things stay plain ("a sword", "a spell").
+- LABEL FORMAT (owner order 2026-11-26, replaces the old "once, max 2" rule): every NAMED weapon, ability, technique, signature or ultimate move, job and class is written **[Name]** in bold with square brackets, EVERY time it is named in narration or in an on-page reading, not only the first time. Examples: **[Inead]**, **[Exa]**, **[Roof Cut]**, **[Gold Bolt]**, **[Witness]**, **[Black Lancer]**, **[Knight]**, **[Unbind: Evrin]**. Nameless things stay plain ("a sword", "a spell").
 - IN SPOKEN DIALOGUE the name is ALSO **[Name]** (owner order 2026-11-26: "benar"): "Draw **[Inead]**," she said. Ordinary nouns ("a knight") stay plain.
 - The class/job reading that appears in Eden's head is the bold bracket too: **[Knight]**, **[Black Lancer]**. The old italic reading is retired.
 - The first use gets the first-use description in the SAME scene (look, body, effect, limit). Later uses: the label plus one fresh detail. The label never replaces description.
@@ -258,8 +258,9 @@ The registry cannot read beings it did not birth. Eden sees the Pillars' roles o
 | Eden | [Wing Catch] (technique) | black lance opens its wings mid-thrust | a wing folds on the blade and locks it against the shaft | only against a blade | ch 5 |
 | Eden | [Shadow Swing] (technique) | pivot on the front foot | the charge passes; lance butt to a joint | needs the enemy to commit | ch 16 |
 | Eden | [Cold Gust] (technique) | lance through a narrow gap in a guard | stops a point at the throat | one exact opening | ch 22 |
-| Eden | [Lintel] (signature 1) | both wings spread flat overhead like a roof, Inead drawn under it in one motion | ends the fight in one cut | must take the blow on the wings first | ch 25 |
+| Eden | [Roof Cut] (signature 1) | both wings spread flat overhead like a roof, Inead drawn under it in one motion | ends the fight in one cut | must take the blow on the wings first | ch 25 |
 | Eden | [Seam Cut] (signature 2) | Inead follows the seam its light shows | splits grafts, joints, illusions | needs light and a seam | ch 49 |
+| Eden | [Gold Bolt] (signature 3; owner order 2026-12-02) | Inead gathers its gold motes along the blade for about ten slow breaths (the hum climbs, the light grows until it hurts to look at), then one bolt of gold lightning leaves the point in a straight line, about 60 m | ends the Hushborn on the line; Veils show grey in its light | the gathering is slow: Eden stands still, cannot swing, and is the brightest thing on the field, so he needs cover (Exa's wings); a hit on him breaks the charge; one bolt per fight, a full minute to gather again; hard ache behind the eyes; not available while Inead refuses him (ch 260-330) | ch 203 |
 | Eden | [Shadow Swallow] | a door closes on an attack | swallows it, can release it later | one attack at a time; Chill | ch 180 |
 | Lysette | [Citation] (legal joke) | one short heavy slug from one of her two guns, placed on the exact spot a replay showed was hurt | drops a bigger fighter | needs a replay first: headache; short range; one shot per gun before the gauge refills | ch 45 |
 | Rowan | [Ithe] | short sword held high, a gold burst from the band near the grip | burns Husks back, throws hard shadows | leaves him cold and easy to see | ch 46 |
@@ -278,7 +279,7 @@ The registry cannot read beings it did not birth. Eden sees the Pillars' roles o
 | Kaedros | [Druk] | war hammer, a running jump | breaks a wall section | loud; leaves him open | ch 352 |
 | Ombrevar | [Orm] | one raised hand | a legion turns as one | he cannot fight while he steers | ch 381 |
 | Oriane | [Vire] | banner-spear planted, a count | one order reaches every Pillar | a count of ten, no less | ch 412 |
-| Nihl | [Vorn] | Eden's Lintel, mirrored and darker | a cut that leaves no shadow | breaks the Emperor's law | ch 398 |
+| Nihl | [Vorn] | Eden's Roof Cut, mirrored and darker | a cut that leaves no shadow | breaks the Emperor's law | ch 398 |
 | Ilsabet Rorke | [Hrak] | ice-axe overhead, frost bursts from the veins | a blow that freezes what it hits | speeds her graft | ch 25 |
 | Desmond Harrow | [Grask] | grafted arm swells grey | a crushing grab | each use greys him more | ch 48 |
 | The Tailor | [Ourl] | grey threads from the fingertips | steals a face or a skill for a minute | fails in honest light | ch 195 |
@@ -462,13 +463,13 @@ What outclasses them (so Eden's hidden help still matters and no one is stupid):
 Rule for writers: a student character may lose only to something out of spec, or to a trap, or by choice; never to a plain drill. When a drill-warden or instructor beats a Year 5 student, the student fights back well and loses by experience, not by helplessness.
 Eden's cover: he acts "good, tired, unambitious". He wins the way a Year 5 rank 8 could (reading, positioning), and the circle sees the gap only a little.
 
-#### 20. Eden's combat style: Lintel and Lamp (reference)
+#### 20. Eden's combat style: Roof and Lamp (reference)
 Writer reference (owner order 2026-12-01; research notes, not canon, never named on the page): Eden's fighting blends two influences. From Sung Jin-woo (Solo Leveling): fast, precise strikes; the shadow as a place to step out of; an army that rises from shadows and obeys one man; a calm voice in a crowd. From Kishou Arima (Tokyo Ghoul): cold, economical fights; weapons made from his own power; a quiet voice before a strike. Eden's version: he never rushes, he reads first, he uses the shadow as a door, and he ends a fight with one cut. Keep his flat voice: no speeches while he fights.
 
 ##### Weapons in hand
 - Left: the dark lance, short (1.5 m), held at the hip, point forward. One tap on the ring opens it into two wide black wings in one beat; another tap folds them back into the lance. No shield.
-- Right: Inead, drawn only for the final stroke: gold light, held low and back, one cut, then gone.
-- He never fights with both at full reach. One hand protects with the wings (the lintel); the other strikes (the lamp).
+- Right: Inead, drawn only for the final stroke: gold light, held low and back, one cut, then gone. Or, behind Exa's wings, held up while it gathers light for [Gold Bolt] (about ten slow breaths), then one gold lightning bolt.
+- He never fights with both at full reach. One hand protects with the wings (the roof); the other strikes (the lamp).
 
 ##### Stance and footwork
 - Swallow Stance: side-on, weight on the back foot, lance held at an angle. He looks bored.
@@ -488,7 +489,7 @@ Slow blink before he finishes. One tap on the ring at the lance end when he deci
 1. Wing Catch: a wing folds on a blade and locks it against the shaft (5).
 2. Shadow Swing: pivot past a charge; lance butt to a joint (16).
 3. Cold Gust: lance through the narrow gap in a guard (22).
-4. Lintel: wings flat overhead, Inead under them, one motion (25).
+4. Roof Cut: wings flat overhead, Inead under them, one motion (25).
 5. Seam Cut: Inead follows the seam its light reveals (armor joints, grafts, illusions) (49).
 6. Shadow Lock: lance planted; the line holds against a charge (66).
 7. Shadow Swallow: a door closes on an attack and keeps it (180).
@@ -496,7 +497,7 @@ Slow blink before he finishes. One tap on the ring at the lance end when he deci
 9. Last Light: with Liora's finished sword, the only move he never repeats (786).
 
 ##### Style progression (each stage adds variety; engine/battle.md rules still apply)
-- Stage I, Lintel and Lamp (1-100): solo, moves 1-6. Pillars only in secret roles: Vesk scouts, Gorrath decoys, Mirelle stands in. First loan to Felix (47).
+- Stage I, Roof and Lamp (1-100): solo, moves 1-6. Pillars only in secret roles: Vesk scouts, Gorrath decoys, Mirelle stands in. First loan to Felix (47).
 - Stage II, Door and Retinue (101-250): Shadow Step (70) and Hald (80) bring range; first open team combos; Shadow Swallow (180); Aster's stages; legion squads; Sefa (240) brings long distance.
 - Stage III, Armory (251-350): relic swapping and lending; the Armory of a Thousand Names (280). Without Inead (260-330) he fights with the lance and borrowed relics, which forces new moves. Lysandre (300), Kaedros (350).
 - Stage IV, Commander (351-450): Ombrevar (380) moves legions; Oriane (410) relays orders; Eden fights at the front and commands at once. Dusk Throne (400). Nihl mirrors his style as a foe.

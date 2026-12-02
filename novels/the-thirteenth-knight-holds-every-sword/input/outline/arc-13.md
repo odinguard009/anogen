@@ -14,13 +14,13 @@ Block 556-560 | Beat: the last four legions rise (560, aura: eleven flags dip, V
 Block 561-565 | Beat: first Hierarch fronts (flex). Payoff: two fronts won early.
 Block 566-570 | Beat: puzzle fronts: terrain and timing. Payoff: three fronts held.
 Block 571-575 | Beat: Kaelthos speaks through Han (575); Stonewarden. Payoff: Han's choice is made.
-Block 576-580 | Beat: the strained fronts; Lysette awakens Aurelune as Seedtime (580). Payoff: the last Hierarch front is broken.
+Block 576-580 | Beat: the strained fronts; SET PIECE, the Night of Seven Doors (578, owner order 2026-12-02): through Sefa's Door Road Eden crosses all seven fronts in one night at the minute each is breaking, one plain image each (a burning bridge, a flooded valley, a cliff stair, a frozen ford, a mined hill, a sunken road, a siege tower), a minute at each and then gone; at the seventh he chooses not to step in and lets Oriane's line hold alone, and it holds; Lysette awakens Aurelune as Seedtime (580). Payoff: the last Hierarch front is broken.
 Block 581-585 | Beat: Eden duels Valerius under Vehra (585, strained: he must hold back). Payoff: Valerius is saved for now.
 Block 586-590 | Beat: the Vault's tenth floor opens to Lysette and Eden together (590); Aster Garden; armored cavalry on Mavra. Payoff: every host feels it (592).
-Block 591-595 | Beat: the march into polar night: no shadows, so the allies build lines of light for doors. Payoff: the pole is in sight.
+Block 591-595 | Beat: the march into polar night: no shadows, so the allies build lines of light for doors. SET PIECE, the Lamp March (594, owner order 2026-12-02): Legions 6 to 9, four million black soldiers, cross the black ice with a lamp in every hand, each lamp a door, a river of light forty kilometres wide under green sky; Eden chooses to set the march's pace by the slowest oil-porter of the coalition and not to leave them behind, which costs a week and lets the Lament wake fully (the price paid by Lysette's Witness, 596-600). Payoff: the pole is in sight.
 Block 596-600 | Beat: Lament titan (594-598, costly: Witness burns out); Lament falls; Valerius masters Vehra. Payoff: the pole is reached (the engagement comes later, at 637 in arc 14).
 
-Battle mix (aim): flex 561-565; puzzle 566-575; strained 576-585; costly 595-600.
+Battle mix (aim): flex 561-565; puzzle 566-575; strained 576-585 (the Night of Seven Doors 578); costly 595-600 (the Lamp March 594 is a march, not a fight).
 Aura: 560; 592.
 Comic chapters: 553, 564, 572, 583, 593 (never in the polar march's key scenes).
 Armor: Orrel 560 (showpiece); Stonewarden 575; Last Light finished 575; Aster Garden 590; Lament titan 594-598. Trick 48.

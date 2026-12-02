@@ -550,7 +550,16 @@ Slow blink before he finishes. One tap on the ring at the lance end when he deci
 ##### Commander set pieces (he commands and fights at once)
 - 290: three legions wake, raw and costly; he learns how hard command is.
 - 398: he commands the First Legion against Nihl's half while duelling Nihl.
-- 560: all legions and all Pillars, thirteen nations watching.
+- 435: the Wing Wall: nine hundred Kept Knights break on [Exa]'s wings, no blow returned (owner order 2026-12-02: many epic set pieces, the choice left to the assistant).
+- 489-495: the Long Day (section 15n).
+- 532: the Lake Charge: [Tilt Charge] at the head of two thousand lancers; no man killed.
+- 549: the Black Dawn: Legions 2 to 5 wake (with the First, five million); they guard a crusade camp and kill the Husks in silence.
+- 560: all nine legions and the ten opened Pillars, thirteen nations watching (Legions 6 to 9 wake here).
+- 578: the Night of Seven Doors: seven fronts in one night.
+- 594: the Lamp March: Legions 6 to 9 across the polar night, paced to the slowest porter.
+- 643: the Shield Field: Gorrath and the Fourth Legion take a Titan's step.
+- 749: the Review of the Nine Legions on the Void Road.
+- 783: the Last Charge on the Hollow Gate: five minutes of [Gold Bolt]'s charge.
 - 596: Open House at the pole.
 
 

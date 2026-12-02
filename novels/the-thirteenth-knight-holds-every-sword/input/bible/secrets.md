@@ -7,7 +7,7 @@ Kind: FACT | Owns: hidden truths (what is true but not yet known) | Not here: wh
 - A middle name links a person to the planet's mind (Aiwa) and gives one planetary power; Veils cannot speak anyone's middle name | known by: the Dragon, the Tutor, the Mother (not revealed) | reveal planned: hints ch 47, 120, 200; explicit ch 300 (systems.md 15l; reveal-guard middle_name_planet)
 
 
-- Five Vault weapons used on the Long Day (ch 494) did not return to the Vault: [Rootspear], [Bronze Palm], [Plumb Line], [Spool Hook], [Warden Bell] rest in the shadows of Lysette, Clara, Valerius, Okoru and Hildegard, by Eden's choice | known by: Eden | reveal planned: hints ch 495, 548, 612, 688; explicit ch 788 (reveal-guard kept_weapons)
+- Five Vault weapons used on the Long Day (ch 494) did not return to the Vault: [Rootspear], [Bronze Palm], [Plumb Line], [Spool Hook], [Warden Bell] rest in the shadows of Lysette, Clara, Valerius, Okoru and Ishani, by Eden's choice | known by: Eden | reveal planned: hints ch 495, 548, 612, 688; explicit ch 788 (reveal-guard kept_weapons)
 
 Full ladder with plants and misdirection: input/outline/reveals.md. Near-term secrets:
 - Corentin Hollen was a Veil; Eden killed it | known by: Eden (face only), Ysolde | reveal planned: ch 36 (Thirteenth Vigil link), 45 (reader), 140 (Lysette)

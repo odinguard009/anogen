@@ -25,7 +25,7 @@ The true identity stays Sepiroth, Dragon of Heaven's Vault (bible/creatures.md, 
 Guards: input/rules/reveal-guard.json entries dragon_word (200), sepiroth_name (380), sepiroth_sovereign (425).
 
 #### Kept weapons rung (the five relics in the friends' shadows; owner order 2026-12-02)
-The Long Day (arc 11, ch 489-495): Eden launches the whole Vault and the weapons go home, but five used by Lysette, Clara, Valerius, Okoru and Hildegard rest in their shadows ([Shadow Keep], Eden's choice). Nobody but Eden knows.
+The Long Day (arc 11, ch 489-495): Eden launches the whole Vault and the weapons go home, but five used by Lysette, Clara, Valerius, Okoru and Ishani rest in their shadows ([Shadow Keep], Eden's choice). Nobody but Eden knows.
 - PLANT (ch 495): the five gold lines home bend at the last step and Eden watches five shadows a moment longer than the rest; the Vault's record lists the weapons as lent.
 - HINTS (planned, no explicit form): a friend's shadow is warm after a hard day (ch 548); Eden checks a shadow before a battle and says nothing (ch 612); a friend feels a weight in her hand that is not there (ch 688).
 - DOUBT: ch 760-770 a friend asks Eden why the Vault's list shows the five as lent; he answers "ask me after".

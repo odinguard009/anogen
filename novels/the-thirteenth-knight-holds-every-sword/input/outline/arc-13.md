@@ -3,11 +3,11 @@
 > STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 12 exists as real text and before ch 551 (rule E7). Seven fronts, seven tactics: each front gets ONE plain rule the reader can say in a sentence. Style: style-pack.md only.
 
 Central question: can every nation march together once?
-Enemy: Kaurveth's seven Hierarchs; Vehra pulling Valerius.
+Enemy: Kaurveth's last three Hierarchs (rust, fear, hunger) and the seven fronts they command (Tharn, the Tidewright, the Ashen Choir and the Thousand Mouths are already dead); Vehra pulling Valerius.
 RESOLUTION (ch 600): the pole is reached; Lament falls; Valerius masters Vehra. Cost: Lysette's Witness burns out for a year; Valerius almost lost.
 HOOK (into arc 14): Lament's fall cracks the Wound wider; titans break north toward three continents (htype: threat).
 
-Fixed anchors: 560 Legions 6-9 rise; Orrel (showpiece, aura); Kell hosts Kaurveth's will | 561-584 seven Hierarch fronts | 575 Kaelthos speaks through Han; Stonewarden; Last Light finished | 580 Lysette awakens Aurelune as Seedtime | 585 Eden duels a Vehra-strained Valerius and must hold back | 590 the Vault's tenth floor opens to Lysette and Eden together; Aster Garden | 592 aura | 594-598 Lament titan | 595-600 polar night | 600 the pole is reached (no proposal; the engagement is 637).
+Fixed anchors: 560 Legions 6-9 rise; Orrel (showpiece, aura); Kell hosts Kaurveth's will | 561-584 seven fronts under the last three Hierarchs | 575 Kaelthos speaks through Han; Stonewarden; Last Light finished | 580 Lysette awakens Aurelune as Seedtime | 585 Eden duels a Vehra-strained Valerius and must hold back | 590 the Vault's tenth floor opens to Lysette and Eden together; Aster Garden | 592 aura | 594-598 Lament titan | 595-600 polar night | 600 the pole is reached (no proposal; the engagement is 637).
 
 Block 551-555 | Beat: the coalition of thirteen nations and eight hosts gathers. Payoff: one plan, shared by all.
 Block 556-560 | Beat: the last four legions rise (560, aura: eleven flags dip, Volkhovar's does not); Orrel; Kell hosts Kaurveth's will. Payoff: the army is whole.

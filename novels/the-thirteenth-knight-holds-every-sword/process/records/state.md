@@ -1,13 +1,13 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 9 (Thu 12 Nov, PR 112)
+## After ch 10 (Fri 13 Nov, PR 112)
 
-- Eden Wren (18): no wounds. Returned to his school room after a palace debrief. Wrote Form 13-B on Rowan's circled name (by whom unknown). Carries an old red-wax sealed envelope in his coat pocket, orders he has not earned; the name on it is unknown to him. Ordered by the king to watch Rowan Tallis (the boy with the light) and to watch for an Ember cell, a terrorist cell, near the old quays in the lower city. Still holds the black card ("Remember Thornmere") as bookmark. Still does not know what the grey dust/copper wires are.
-- Ysolde Lisle: pressed Eden for a real Form 13-B on the exchange/call list; asked for a report on Vice-headmaster Halvard Strent and accepted nothing. Gave Eden the sealed envelope.
-- The king (Theodric, 49): warm, tired; asked if Eden is eating; ordered watch on Rowan's light and the lower-city Ember cell.
-- Vice-headmaster Halvard Strent: not present in ch 9; his lullaby/Thornmere knowledge remains an open danger from ch 8.
-- Rowan Tallis: name circled twice on exchange call list; by whom unknown. King calls him "the boy with the light".
-- Saboteur (ch 8): still unknown; sleeve pinned in workshop passage when Eden left.
+- Eden Wren (18): no wounds. At school, eating with the circle. Still carries the old red-wax sealed envelope in his coat pocket, unread. Ordered by the king to watch Rowan Tallis (the boy with the light) and to watch for an Ember cell, a terrorist cell, near the old quays in the lower city. Still holds the black card ("Remember Thornmere") as bookmark. Still does not know what the grey dust/copper wires are.
+- Lysette Hollen: did Committee rounds; reread her mother's letter ("pretend it is not true" about House Hollen's shame); reviewed Eden's scholarship file and found it suspiciously clean. Heard Seraphine ask Eden if he would save her and Eden answer "Probably." Realized she had not thought of Rowan for an hour; found the spare timetable she made for Eden in her pocket.
+- Seraphine Aster: started a joke count on Felix at lunch; asked Eden "You'd save me, right?" (half joking).
+- Rowan Tallis: laughing with Clara at lunch; name still circled twice on exchange call list (by whom unknown).
+- Ysolde Lisle / the king: orders from ch 9 stand (watch Rowan's light; watch lower-city Ember cell; find who circled Rowan's name).
+- Vice-headmaster Halvard Strent: not present in ch 10; lullaby/Thornmere knowledge remains an open danger.
 
 ## Next
-- Ch 10 (Fri 13 Nov): per outline/arc-1.md ch 10 line. Obey process/records/knowledge.md; no kill without confirmation.
+- Ch 11 (Mon 16 Nov): per outline/arc-1.md ch 11 line. Obey process/records/knowledge.md; no kill without confirmation.

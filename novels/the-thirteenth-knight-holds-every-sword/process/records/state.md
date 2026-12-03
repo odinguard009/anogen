@@ -1,14 +1,12 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 53 (Wed 10 to Thu 11 Feb, PR 113)
+## After ch 54 (Fri 12 Feb, PR 113)
 
-- Eden Wren (18): at school, routine resuming; watching Clara/Lysette closely.
-- Lysette Hollen: received notice her mother expected at police spring hearing; still quiet about replay/scarf.
-- Felix Arden: back in routine, joke count restarted.
-- Seraphine: back, tracking Felix joke count.
-- Clara Harcourt: hiding lingering healing cost/pain from Rowan.
-- Rowan: confused why people step aside for his family name.
-- Okoru/Ysolde/Halvard Strent: off-page carryover.
+- Valerius: in capital after Iron Faction budget meeting; funded to seek worthy opponent at Walls; asked which unit returned from Mawgate with no dead.
+- Archduke Halberg: leading Iron Faction war-budget push.
+- Eden Wren (18): at school (carryover).
+- Lysette Hollen: police spring hearing notice for mother pending (carryover).
+- Felix/Rowan/Clara/Seraphine/Okoru/Ysolde/Strent: carryover.
 
 ## Next
-- Ch 54 (Fri 12 Feb): per outline/arc-2.md ch 54 line. Obey process/records/knowledge.md; no kill without confirmation.
+- Ch 55 (Sat 13 Feb): per outline/arc-2.md ch 55 line. Obey process/records/knowledge.md; no kill without confirmation.

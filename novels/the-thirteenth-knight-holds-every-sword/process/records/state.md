@@ -1,12 +1,11 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 34 (Sat 9 Jan, PR 113)
+## After ch 35 (Mon 11 Jan night, PR 113)
 
-- Eden Wren (18): on Southern Wall, Unit Seven. Used Door in Choir node's shadow to drop node into deep water; Umra chill after. Saw Dawn break-like ease in doors when Rowan used Dawnbreak. At dusk saw silhouette taller than clouds on horizon south of Wall move once.
-- Unit Seven: Okoru, Rowan, Clara, Felix, Seraphine, Lysette, Eden. Survived cistern mission; all alive.
-- Okoru: used **[Thread Line]** to cross cistern gap.
-- Rowan: used **[Dawnbreak]** in cistern.
-- Wall: Choir node in cistern ended; sound returned. Southern horizon silhouette sighted.
+- Eden Wren (18): on Southern Wall, Unit Seven. Night shift with Seraphine/Felix; heard S1 C delivery (Seraphine: "cold like this. At the lodge"; "Eleven men... Nine came in"). Corrected numbers literally.
+- Seraphine: used **[Switcheroo]** to swap posts with Eden; lamp flickered backward in honest light. Told joke 77 to Felix. Gave S1 C line. Written up again by Lysette.
+- Lysette Hollen: saw post swap, wrote Seraphine up; form shook in her hand. Still wearing Eden's scarf.
+- Unit Seven: on Wall, rations week.
 
 ## Next
-- Ch 35 (Sun 10 Jan): per outline/arc-1.md ch 35 line. Obey process/records/knowledge.md; no kill without confirmation.
+- Ch 36 (Wed 13 Jan): per outline/arc-1.md ch 36 line. Obey process/records/knowledge.md; no kill without confirmation.

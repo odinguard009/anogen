@@ -1,13 +1,14 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 24 (Sat 12 Dec, PR 112)
+## After ch 25 (Sat 12 Dec, PR 112)
 
-- Eden Wren (18): on atrium roof/service hatch, shoulder sore from shadow pull, no major wound. Used unseen shadow **[Door]** to save Seraphine/Felix from falling chandelier. Heard terrorists demand "the Thornmere boy, Wren." Moving to intervene despite Ysolde's order to stay away.
-- Lysette Hollen: on roof above atrium in blue gown; heard terrorists call for Eden/Wren; told to stay back and find guard.
-- Rowan Tallis, Clara Morn: in dark atrium among hostages/crowd as terrorists seize hall.
-- Seraphine Aster, Felix Ardent: nearly crushed by chandelier, saved unseen; in seized atrium.
-- Ashen Crowns/Embers: have seized glass atrium; claim Crown promised them the Thornmere boy.
-- Ysolde Lisle: doubled Crown Police guard, but atrium is taken.
+- Eden Wren (18): Umra chill/fatigue after Roof Cut fight, no named serious wound. Retook atrium as unseen Vigil shape, spared Ilsabet Rorke, left before Lysette could identify him.
+- Lysette Hollen: at side door with guard; saw smoke and dark armored shape, not face/identity.
+- Valerius: among hostages, saw dark Vigil shape and gold glint.
+- Count Merrow: among hostages, calm, remarked on Ostrevaal hanging.
+- Seraphine Aster, Felix Ardent, Rowan Tallis, Clara Morn: alive in atrium aftermath; Seraphine's hand stopped shaking during Eden's pass.
+- Ilsabet Rorke: defeated, spared, to be bound by Crown Police.
+- Atrium: terrorists subdued; Crown Police entering late.
 
 ## Next
-- Ch 25 (Sat 12 Dec): per outline/arc-1.md ch 25 line. Obey process/records/knowledge.md; no kill without confirmation.
+- Ch 26 (Sat 12 Dec): per outline/arc-1.md ch 26 line. Obey process/records/knowledge.md; no kill without confirmation.

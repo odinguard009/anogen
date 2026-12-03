@@ -1,12 +1,12 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 26 (Sun 13 Dec dawn, PR 112)
+## After ch 27 (Sat 19 Dec morning, PR 112)
 
-- Eden Wren (18): back on roof, slept without war dream for first time in a long while. Lysette asked if he was on roof whole time; he answered "No." Found mother's handkerchief washed in Lysette's glove on apple tree at dawn.
-- Lysette Hollen: confronted Eden on roof, accepted "No" for tonight; shared roof dance; left gloves and washed handkerchief on apple tree.
-- Rowan Tallis, Clara Morn, Seraphine Aster, Felix Ardent, Valerius, Count Merrow: alive after Ball; atrium aftermath ongoing.
-- Ilsabet Rorke: spared, in custody (from ch25).
-- Crown/Vigil threads: Crown wanted Thornmere boy; feather in gauntlet; sealed envelope still unread.
+- Eden Wren (18): held rank 8 (**[Knight]**, **[Black Lancer]**) through finals. Saw Hollen affair PR 110 notice, felt cold stomach/fast pulse. Saw Lysette's open locket (young man's face) on roof; looked at apple tree 11 seconds. Police inquiry into Ball night's unknown knight opened.
+- Lysette Hollen: rank 3. Folded away paper with Hollen affair PR 110 notice. Opened locket to Eden on roof.
+- Valerius: rank 1, will not speak to Eden after Ball.
+- Rowan Tallis, Clara Morn, Felix Ardent, Seraphine Aster: finished finals; Ball aftermath lingers.
+- Police: inquiry into unknown Ball-night knight is open.
 
 ## Next
-- Ch 27 (Mon 14 Dec): per outline/arc-1.md ch 27 line. Obey process/records/knowledge.md; no kill without confirmation.
+- Ch 28 (Sun 20 Dec): per outline/arc-1.md ch 28 line. Obey process/records/knowledge.md; no kill without confirmation.

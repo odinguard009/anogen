@@ -1,14 +1,14 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 74 (Tue 13 to Sun 18 Apr, PR 113)
+## After ch 75 (Mon 19 to Fri 23 Apr, PR 113)
 
-- Lysette Hollen (17): holding Captain Hollen task-force invitation unanswered; investigated south dock shooting, kept private conclusion.
-- Captain Hollen (police): task-force invitation to Lysette pending response.
-- South dock Lanternhouse guard: shot through shoulder, alive; lock untouched.
-- Eden Wren (19): carryover; Lysette wary of getting close to him.
-- Ysolde/Okoru/Felix: carryover.
-- Kell/Lanternhouse: south dock yard targeted by message-shot.
-- Rowan/Clara/Seraphine/Valerius/Strent/Vesk/Mirelle: carryover.
+- Eden Wren (19): identified watcher Hald on south dock roof; tracking covered Solmarch barge.
+- Felix Arden: keeping count on Hald's movements.
+- Okoru M'bele: observing with Eden/Felix.
+- Hald: roof watcher with long gun, feather hat; watching west gate and barge berth.
+- Lysette Hollen: carryover, task-force invitation unresolved.
+- Kell/Lanternhouse: carryover.
+- Rowan/Clara/Seraphine/Valerius/Ysolde/Strent/Vesk/Mirelle: carryover.
 
 ## Next
-- Ch 75 (Mon 19 to Thu 22 Apr): per outline/arc-2.md ch 75 line. Obey process/records/knowledge.md; no kill without confirmation.
+- Ch 76 (Sat 24 to Thu 29 Apr): per outline/arc-2.md ch 76 line. Obey process/records/knowledge.md; no kill without confirmation.

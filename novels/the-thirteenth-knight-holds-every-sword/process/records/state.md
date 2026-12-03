@@ -1,11 +1,11 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 29 (Mon 21 Dec night, PR 112)
+## After ch 30 (Wed 23 Dec, PR 112)
 
-- Eden Wren (18): at Argentine estate. Fished with Duke Aldous in quiet companionship; Duke almost spoke of Liora and stopped. Dreamed of Tutor: warning about king who failed test; saw new piece, a crown with no center.
-- Duke Aldous Argentine: at estate; unable to finish speaking about Liora.
-- Greta Vos, Bertram Quell: at estate.
-- Open threads remain: unknown knight inquiry, Crown wants Thornmere boy, sealed envelope, feather, Lysette saw "No", bell hint, crown-with-no-center.
+- Eden Wren (18): back at academy after holiday weekend (per chapter setup). Ongoing threads: unknown knight inquiry, Crown wants Thornmere boy, sealed envelope, feather, Tutor crown-with-no-center.
+- Duke Aldous Argentine: read gang letter (car route leak) and Strent letter (absences + mother gap probe). Spent hour in chapel with old helm; only humming heard by Bertram. Asked Bertram for car and headed south toward academy.
+- Bertram Quell: waited outside chapel; driving Duke south.
+- Halvard Strent: sent academy letter probing Eden's absences and mother gap in Wren file.
 
 ## Next
-- Ch 30 (Tue 22 Dec): per outline/arc-1.md ch 30 line. Obey process/records/knowledge.md; no kill without confirmation.
+- Ch 31 (Thu 24 Dec): per outline/arc-1.md ch 31 line. Obey process/records/knowledge.md; no kill without confirmation.

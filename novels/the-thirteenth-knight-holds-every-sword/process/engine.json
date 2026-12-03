@@ -38,10 +38,10 @@
   },
   "batch": {
     "mode": "n",
-    "target": 30,
+    "target": 40,
     "arc": null,
     "max": null,
-    "start_chapter": 21,
+    "start_chapter": 31,
     "status": "running",
     "stop_reason": ""
   },

@@ -1,14 +1,13 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 71 (Mon 5 Apr, PR 113)
+## After ch 72 (Tue 6 to Fri 9 Apr, PR 113)
 
-- Eden Wren (19): escaped warehouse with papers/ledger through threshold; unseen by police.
-- Felix Arden: used [Long Trail] to shoot fleeing watchman in leg around corner.
-- Captain Hollen (police): led warehouse search; found dead Ember with grey seam inside forearm that moved toward light.
-- Watchman: fled, shot in leg by Felix, alive.
-- Okoru: received half-evidence from Eden/Felix.
-- Kell/Lanternhouse: warehouse searched; evidence split; dead Ember found on site.
-- Rowan/Clara/Seraphine/Valerius/Lysette/Ysolde/Strent/Vesk/Mirelle: carryover.
+- Eden Wren (19): examined dead Ember's arm seam; recorded facts, no name.
+- Ysolde Lisle: will file report with unknown mark, no guesses; crate stamp noted.
+- Okoru/Felix: present at examination.
+- Captain Hollen (police): shared look context (carryover).
+- Kell/Lanternhouse: stamp on warehouse crate confirmed.
+- Rowan/Clara/Seraphine/Valerius/Lysette/Strent/Vesk/Mirelle: carryover.
 
 ## Next
-- Ch 72 (Tue 6 to Fri 9 Apr): per outline/arc-2.md ch 72 line. Obey process/records/knowledge.md; no kill without confirmation.
+- Ch 73 (Sat 10 to Mon 12 Apr): per outline/arc-2.md ch 73 line. Obey process/records/knowledge.md; no kill without confirmation.

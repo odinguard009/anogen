@@ -1,297 +1,253 @@
-# Chapter 43: Bargain
+# Chapter 43: Quiet Watch
 
-Eden made it three steps out of the tent before he knew he wasn't alone.
+The storm came in slow, the way bad things usually did on the Wall.
 
-The camp was still dark. The snow had crusted over in the night, hard enough to take a boot without sound if you knew where to put it. Eden knew where to put it. He had been doing this for three nights.
+By afternoon the sky had gone flat and white, the kind of white that wasn't clouds but the absence of anything else. The wind dropped. The birds that hadn't already left went quiet. Even the camp dogs stopped barking and crawled under the supply carts with their noses tucked into their tails.
 
-The problem was the person behind him knew where to put it too.
+Okoru looked at the sky, looked at the men, and said, "Double watch tonight. Nobody sleeps through the bell."
 
-He stopped. He didn't turn around.
+Nobody argued. When Okoru used that voice, you just found your coat.
 
-"You walk like someone who's done this before," Lysette said.
+Eden drew the second watch with Rowan, Clara, and Lysette. Four people on the south wall walk, two hours on, two hours off, until the storm decided what it wanted to be. The cold was already worse than yesterday. It had teeth tonight.
 
-Eden closed his eyes. He opened them. "I walk like someone going to the latrine."
+They climbed the steps to the wall walk an hour before dark. The stones were slick with frost. Eden's boots found the holds by habit. Behind him, Rowan was breathing hard and trying to make it look like he wasn't.
 
-"The latrine is the other way."
+"I hate stairs," Rowan said.
 
-"I'm lost."
+"You say that every time," Clara said.
 
-"You're not lost." She stepped up beside him. Her coat was buttoned, her boots laced, her scarf pulled up over her mouth. Eden's scarf. She had been awake. She had been waiting. "You've been doing this every night. How long?"
+"Because it's true every time. Stairs are an insult. The ground was fine. Who decided to go up?"
 
-Eden looked at the dark line of the Wall above the camp. "Define 'this.'"
+"Builders," Clara said. "A long time ago. They're all dead now, so you can't fight them."
 
-"Don't."
+"I'd fight their ghosts."
 
-One word. Flat. The kind of word that didn't leave room.
+"You'd lose."
 
-Eden let out a breath. It came out white in the cold. "A few nights."
+Rowan thought about it. "Yeah, probably."
 
-"Try again."
+Eden took his position at the east end of the walk. Lysette took the west. Rowan and Clara settled in the middle, close enough to share the windbreak of a supply crate. The Wall stretched out on both sides, grey stone, grey sky, grey everything. South of the Wall, the land disappeared into white.
 
-He looked at her. She looked back. Her eyes were tired and angry and something else underneath, something that looked like worry if you didn't know her well enough to know she'd never admit it.
-
-"Three weeks," he said.
-
-Lysette didn't move. The cold sat between them. Somewhere in the camp a rope creaked against a post.
-
-"Three weeks," she repeated. "You've been slipping out of camp every night for three weeks. Alone."
-
-"Not always alone."
-
-"That's worse."
-
-"Vesk was with me."
-
-"That's not better!"
-
-She said it too loud. Both of them froze. A guard shifted on the wall above, boots scraping stone. They waited. The guard settled. The night went quiet again.
-
-Lysette dropped her voice to a hiss. "Where do you go?"
-
-Eden didn't answer.
-
-"I'm coming with you."
-
-"That's a bad idea."
-
-"Then tell me where you're going and I'll decide how bad."
-
-He looked at her. He looked at the tunnel mouth, hidden behind the fallen stone shelf forty yards away. He looked at the grey dark beyond the camp.
-
-"You won't like it," he said.
-
-"I don't like any of this. Show me."
+The watch settled in. The cold settled in harder.
 
 ***
 
-He showed her.
+An hour passed. Then another. The light went and the dark came, but it was hard to tell the difference with a sky like that. The only color was the orange of the brazier Clara had lit in the middle of the walk, and even that looked tired.
 
-The tunnel mouth was where he'd left it, stones pulled back just enough for one person to slide through. Eden moved the stones, lit his small lamp, and went in first. Lysette followed. She didn't ask for help. She didn't hesitate. She went down into the dark like she'd decided to be angry about it later.
+Rowan kept moving. Stamping his feet, swinging his arms, blowing into his gloves. He wasn't built for stillness. Stillness made him talk.
 
-The tunnel swallowed the lamp light. The walls were grey stone, damp and cold. The smell hit her after ten steps.
+"Did you know," he said, "that Seraphine named her snow fort?"
 
-She stopped. "What is that?"
+Clara looked at him. "She what?"
 
-"Don't breathe through your mouth."
+"Named it. Fort Sera. She wrote it on a piece of wood and stuck it in the top. She gave it a flag too. I think it was a sock."
 
-"That's not an answer."
+"A sock."
 
-"It's the best advice I have."
+"A clean one. Probably."
 
-They went deeper. Eden watched her face in the lamp light. She was taking it in, the grey dust, the scratches on the walls, the oil line he'd laid along the edge of the passage. She stopped at the oil line.
+Clara's mouth twitched. "That's—"
 
-"You put this here."
+"She also filed a complaint. With who, I don't know. She said the sun attacked it without warning and she wants damages."
+
+Clara's mouth twitched. "Damages."
+
+"Emotional damages. She said the fort had a family. Two walls and a support tower. All gone. Taken before their time."
+
+Despite the cold, Eden felt something in his chest loosen. He didn't laugh, but it was close.
+
+"The sun didn't file a response," Rowan added. "She's taking that as an admission of guilt."
+
+"Of course she is."
+
+"She's also building a second fort. For revenge. She told me the sun won't see it coming because it's on the north side."
+
+"That's actually smart."
+
+"Don't tell her that. She'll make it worse."
+
+Rowan grinned. He looked pleased with himself for making her almost smile. He looked at her the way he always looked at her when she wasn't watching, which was most of the time. Tonight she was watching. He didn't notice the difference.
+
+The wind picked up. The brazier guttered.
+
+Clara held her hands out over the flame. Her fingers were red. Not cold red. Worse.
+
+Eden noticed first. "Clara. Your hands."
+
+She pulled them back. "They're fine."
+
+"They're not fine. Let me see."
+
+She hesitated. Then she held them out.
+
+The frostbite had started at the tips, white patches on two fingers, the skin tight and angry. She'd been holding the brazier's edge to keep it steady in the wind, and the metal had bitten through her gloves.
+
+Rowan was on his feet in a second. "Why didn't you say something?"
+
+"Because it's nothing."
+
+"It's not nothing, your fingers are—" He stopped. He didn't know the word. "They're wrong. They're the wrong color."
+
+"Rowan."
+
+"I'll get the healer. I'll—"
+
+"Sit down." Clara said it gently. "I can fix it."
+
+She took off her gloves. She pressed her hands together, closed her eyes, and breathed. The warmth came slow. Eden had seen her do it before, small things, small mends, the kind of healing that cost her a headache and a good mood. This wasn't that. This was deeper. The white patches on her fingers darkened, pinked, softened. The skin loosened.
+
+Clara's face went pale.
+
+She swayed.
+
+Rowan caught her before she hit the stone. He dropped to his knees with her in his arms, clumsy and fast, his coat half open because he'd pulled it off to wrap around her before he even thought about it.
+
+"Clara. Clara. Hey. Hey, look at me."
+
+Her eyes opened. They were unfocused. "I'm fine."
+
+"You're not fine. You just went— you went all—" He couldn't find the word. His hands were shaking. He tucked his coat tighter around her shoulders. "Don't do that. Don't do the thing where you fix it and break yourself. I hate that thing."
+
+"It's my job."
+
+"It's a stupid job."
+
+"It's literally the job they gave me."
+
+"Then they gave you a stupid job and I hate them too."
+
+Clara laughed. It was weak, but it was real. "You're bad at this."
+
+"I'm great at this. I'm being very calm."
+
+"You're shaking."
+
+"That's the cold."
+
+"It's not the cold."
+
+Rowan looked at her. His face did the thing it did when he was worried and trying not to show it, which made it more obvious. "Just sit. Please. Just sit and don't fix anything for five minutes."
+
+"Five minutes."
+
+"Ten."
+
+"Five."
+
+"Seven. Final offer."
+
+Clara leaned against the crate. She pulled his coat closer. "Seven."
+
+Rowan sat down next to her. He didn't move away. He kept looking at her hands like he could will the color back into them by staring hard enough.
+
+"Can you feel them?" he asked.
 
 "Yes."
 
-"Why?"
+"All the fingers?"
 
-"So it burns when I need it to."
+"Yes, Rowan. All of them."
 
-She looked at him. Then she looked down the tunnel, into the dark where the oil line disappeared.
+"Good. Because I need you to have all your fingers. For healing. And other things. Holding things. Waving. All the finger things."
 
-"How far does it go?"
+Clara closed her eyes. "You're still talking."
 
-"Far."
+"I'm keeping you awake."
 
-"How far have you been?"
+"I'm not going to pass out."
 
-"Far enough to find things I didn't want to find."
+"You swayed. Swaying is close to passing out. I'm not taking chances."
 
-She kept walking. Eden followed, lamp in one hand, the other near his blade. Vesk stirred inside his collar, nose twitching.
+She didn't argue again. She just sat there in his coat, breathing slow, letting the warmth come back into her hands. Rowan sat beside her, too close, not close enough, watching her like she might disappear if he blinked.
 
-*She's going to be mad,* Vesk said.
+Eden watched from the east end of the walk. He didn't say anything. Some things you didn't interrupt.
 
-*She's already mad.*
+***
 
-*Madder, then.*
+The watch turned over at midnight. Rowan and Clara went down to rest. Clara could walk on her own, but Rowan stayed close, one hand hovering behind her back like he was ready to catch her if the wind looked at her wrong.
 
-The tunnel opened into the cage chamber. Eden held the lamp up.
+That left Eden and Lysette on the wall.
 
-Lysette stopped walking.
+They stood at opposite ends of the walk. Twenty feet of stone between them. The brazier burned low in the middle, throwing just enough light to show the shapes of things.
 
-The cages were still there. The empty ones. The occupied one. The shape in it hadn't moved. It never moved. The grey stone had it, held it, grafted it into the wall like a thing that had been planted.
+Eden kept his eyes south. The white land was gone in the dark. There was nothing to see. He watched anyway. That was the job.
 
-Lysette's hand went to her mouth. She took it away. She put it back. She stepped closer to the cage, stopped, stepped back.
+The cold got into everything. It found the gaps in his gloves, the seam at his collar, the space between his boot and his ankle. He shifted his weight. He rolled his shoulders. The cold didn't care.
 
-"That's a person," she said.
+Behind him, the camp was quiet. A few tents still had light leaking through the seams, but most were dark. Somewhere down there Seraphine was probably guarding the memory of Fort Sera. Somewhere down there Okoru was sleeping with one eye open, because Okoru always slept like that.
 
-"It was."
+An hour passed in silence.
 
-"That's a person, Eden."
+He felt her before he heard her. Boots on stone, slow, coming closer. He didn't turn.
 
-"I know."
+She stopped a few feet away. Close enough to talk. Far enough to leave.
 
-She looked at the arms fused into the grey, at the blunt fingers, at the open eyes that didn't see anything. Her face went pale in the lamp light.
+She didn't talk.
 
-"How long has it been here?"
+Eden glanced at her. She was looking south too, her face turned away from the brazier, her jaw set. The cold had put color in her cheeks. Her hands were bare. She'd given her gloves to Clara on the way down.
 
-"I don't know. Long enough for the stone to take it."
+Her neck was bare too. The scarf she'd been wearing, his scarf, the old wool one with the loose thread, was in her pocket. He could see the edge of it.
 
-"Are there more?"
+She pulled it out. She wrapped it around her neck. Slow, like she was thinking about it, like she might change her mind. Then she tucked the end in and pulled it up over her chin.
 
-"Two other cages. Empty. Scratches inside them." He paused. "Further down, there are more. A nest."
+She didn't look at him. She didn't say anything. She just put it on and went back to watching the dark.
 
-She flinched at the word. Not much. Just enough.
+Eden looked south again.
 
-She turned to him. The lamp light caught her face and he saw it all there: the anger, the shock, the horror, and underneath it the thing that was worse. The understanding. She was looking at the cage and seeing a cage, and she was looking at him and seeing someone who had found it alone and come back alone and not told anyone.
+The wind moved across the wall. The brazier crackled. Somewhere below, a dog barked once and went quiet.
 
-"Three weeks," she said. "You've been coming down here for three weeks. Alone. Into this."
+He didn't say anything either. There was nothing to say that wouldn't make it smaller or bigger than it was. It was a scarf. It was cold. She had no gloves and no scarf and he'd given her one of those things days ago and now she was wearing it.
 
-"Yes."
+That was all.
 
-"At night. While we slept. While I—" She stopped. She bit the word off. "While everyone thought you were on your bunk."
+It was a small thing. A scarf on a neck. Nothing to name. Nothing to talk about. Just warmth, taken without asking, given without offering. The kind of thing that happened between people who didn't have words for what they were doing.
 
-"Yes."
+Eden kept watching the dark. The dark didn't give anything back, which was fine. He wasn't asking.
 
-"Are you stupid?"
+***
 
-"Sometimes."
+The bell wire hummed.
 
-"That's not funny."
+Eden heard it before he understood it. A low vibration, thin and metallic, coming from the post at the west end of the walk. The bell wire that ran from the wall down to the camp. It hummed once, a single note, like a finger had been drawn across it.
 
-"I wasn't trying to be funny." She looked at him like she wanted to hit him. She also looked at him like she wanted to shake him until his teeth rattled. Both things could be true with Lysette.
+He turned. Lysette was already looking at it.
 
-She looked back at the cage. Her jaw was tight. "What's down there? Further down. What's at the end of this?"
+The wire was still. Nobody was near it. The post was solid, the hook was set, the bell hung quiet.
 
-"A nest. Husks. More of these." He nodded at the cages. "Grafted. Made, not turned. And something else. The tunnel goes under the camp. If they come up, they come up through us."
-
-Lysette was quiet. The lamp flickered.
-
-"You're planning to burn it," she said.
-
-"Yes."
-
-"Alone."
-
-"Yes."
-
-She turned around and walked back toward the tunnel mouth. Eden followed. She didn't say anything until they were out, back in the snow, the cold air hitting them clean after the rot below.
-
-Then she grabbed his arm.
-
-"You're under arrest."
-
-Eden looked at her hand on his arm. He looked at her face.
-
-"No," he said.
-
-"You don't get to say no."
-
-"I just did."
-
-"I'm a cadet officer. I'm ordering you—"
-
-"I'm not going back to camp to wait for a form to get filed while that thing under us decides to wake up." He pulled his arm free, gently. "You can arrest me after."
-
-"After what?"
-
-"After I burn it."
-
-She stared at him. The snow fell around them, small and slow. The Wall loomed above, dark against the darker sky.
-
-"You go down there alone and you die," she said.
-
-"Maybe."
-
-"Not maybe. You die. You don't know how many are down there. You don't know what's at the bottom. You don't know if those oil lines are enough. You go alone and you don't come back."
-
-"I'll come back."
-
-"You can't promise that."
-
-"No," he said. "I can't."
-
-The honesty stopped her. He saw it land. She wanted to argue with a lie. She didn't know what to do with the truth.
-
-She stood there in the snow with her fists clenched and her breath coming out hard.
-
-"Then we make a bargain," she said.
-
-Eden waited.
-
-"I stay up here." She pointed at the tunnel mouth. "I hold the bell wire. You go down. You do whatever you're going to do. If you're not back by dawn, I pull the bell and I bring everyone."
-
-"Everyone will get killed if they go down there blind."
-
-"Then don't be down there at dawn."
-
-He looked at her. The scarf was pulled up over half her face but he could see her eyes. They were clear and hard and not moving.
-
-"You're not going to let me say no to this either," he said.
+"Did you touch it?" Eden asked.
 
 "No."
 
-"Fine."
+"Wind?"
 
-"Fine."
+"No wind."
 
-They stood in the snow and glared at each other for three seconds.
+She was right. The air was dead still. The kind of still that came before a storm broke. Nothing moving. Nothing breathing. Even the brazier flame stood straight up.
 
-"You're still an idiot," she said.
+The wire hummed again. Once. Quieter.
 
-"Noted."
+Then nothing.
 
-"And when you come back, I'm still arresting you."
+They stood there looking at it. The bell didn't ring. The wire didn't move. Whatever had touched it was gone, or hadn't been there at all.
 
-"I'll look forward to it."
+Eden stepped closer. He put his hand on the post. The wood was cold and dry. No vibration. No movement. He touched the wire itself, lightly, with one finger. Still. Silent.
 
-She made a sound that might have been a laugh if it had been anyone else. She turned and walked to the supply post, came back with a coil of bell wire, and wedged herself into a spot between two stones where she could see the tunnel mouth.
+"Could be the cold," he said. "Metal contracts."
 
-She wrapped the wire around her hand. Once. Twice. Tight. The wire bit into her glove. She didn't loosen it.
+"In still air?"
 
-"If I pull this and you hear it, you come up. You don't finish. You don't be brave. You come up."
+He didn't have an answer for that.
 
-"If you pull it, that means something went wrong up here."
+Lysette looked at Eden. He looked at the wire.
 
-"Then it's both. Something wrong up here, you come up. Something wrong down there, I pull. Either way, you come up."
+"I don't like that," she said.
 
-Eden looked at the wire in her hand. It was a thin thing. Easy to break. Easy to miss.
+"Me neither."
 
-"I'll feel it," he said.
+They stood watch until the shift ended and neither of them said anything else. The storm held its breath above them, white and heavy and waiting. The brazier burned down to embers. The cold pressed in.
 
-"You'd better."
+But Eden kept looking at the wire, and the wire stayed quiet, and the quiet was worse than the sound. In the morning the storm would break. Tonight, the wire had hummed once in still air, and nobody had touched it.
 
-"Dawn," she said.
+Eden stayed on the walk until the relief came. When it did, he climbed down the steps slowly, his legs stiff with cold. He looked back once at the wire. It hung still and silent against the white sky.
 
-"Dawn," he said.
-
-Eden went back to the tunnel. He moved the stones. He looked back once. She was sitting in the snow with the wire in her hand and the Wall at her back and her eyes on the dark hole in the ground.
-
-He went down.
-
-***
-
-The tunnel was colder than before. Or maybe that was just him.
-
-He moved fast. He knew the way now, every turn, every scratch he'd left on the stone. Past the cage chamber. Past the side passage. Down into the deep where the grey got thick and the air got bad.
-
-The smell was worse tonight. Or he was more aware of it. The rot sat in the back of his throat and stayed there.
-
-He passed the place where the blank moment had hit him three nights ago. He kept his hand off the wall. He kept his eyes forward. Nothing happened. The grey stayed grey. His mind stayed his own.
-
-Good.
-
-The nest was quiet. The Husks hung in their stone ribs, still sleeping, still dead, still whatever they were. The oil lines gleamed faintly in the lamp light, thin black trails along the walls. He counted the shapes in the ribs. Twelve. Maybe thirteen if the lump in the far corner was a body and not a rock.
-
-Eden checked the oil lines. All there. All soaked in. Ready. He touched the wall beside one line and felt the damp stone. The oil would burn hot enough. It had to.
-
-He wasn't going to light them tonight. Tonight was one more look, one more map, one more count. He needed to know how many. He needed to know if there was another way out. He needed to be sure the fire would go where he wanted it to go, and nowhere else.
-
-He crouched at the edge of the nest and traced the lines with his eyes. The main line ran back up the tunnel. The second branched left, toward a passage he hadn't fully mapped. The third was a short tail near the cages, insurance.
-
-He needed—
-
-The bell wire moved.
-
-He felt it before he understood it. A tremor in the ground, small, like something heavy shifting far above. Then the wire that ran along the tunnel wall, the thin line he'd rigged three nights ago to signal the surface, went slack.
-
-It didn't snap. It didn't pull. It just went loose, all at once, like the hand holding the other end had let go.
-
-Eden stood in the dark with the lamp in one hand and the dead wire hanging from the other.
-
-He looked up the tunnel, toward the surface, toward the snow and the stones and the girl sitting with the wire wrapped around her hand.
-
-The wire didn't move.
-
-His chest went cold. He killed the lamp, put his hand on the wall, and started climbing fast in the dark.
+He didn't sleep much after that, and the cold stayed in his bones until morning.

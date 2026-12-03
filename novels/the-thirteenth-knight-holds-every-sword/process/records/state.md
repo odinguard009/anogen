@@ -1,13 +1,14 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 49 (Thu 28 Jan, PR 113)
+## After ch 50 (Fri 29 Jan-Mon 1 Feb, PR 113)
 
-- Eden Wren (18): ended Harrow with [Seam Cut]; glove back on. Squad saw white light only. Knows Lysette replayed.
-- Desmond Harrow: alive but dying grey, contained by soldiers/medics.
-- Felix Arden: saw aura look, said nothing.
-- Lysette Hollen: used [Witness] replay; saw grey dust hang still; silent, watching Eden.
-- Unit Seven: survived standoff; boy saved.
-- Okoru/Strent/Squad One: securing camp as Mawgate Night winds down.
+- Eden Wren (18): physically intact, emotionally shaken by Harrow's Tailor/Liora message. Sat with Lysette, held scarf edge.
+- Desmond Harrow: dying grey in medical tent, fading after delivering message.
+- Lysette Hollen: silent, watching Eden after Witness replay; still wears Eden's scarf.
+- Felix Arden: watchful; asked Eden if he ate.
+- Clara Harcourt: alive, bandaged, recovering near medical area with Rowan.
+- Rowan: with Clara.
+- Okoru/Strent: camp securing/counting after Mawgate Night; nest destroyed.
 
 ## Next
-- Ch 50 (Fri 29 Jan to Mon 1 Feb): per outline/arc-1.md ch 50 line. Obey process/records/knowledge.md; no kill without confirmation.
+- Ch 51 (Arc 2 begins): per outline/arc-2.md ch 51 line. Obey process/records/knowledge.md; no kill without confirmation.

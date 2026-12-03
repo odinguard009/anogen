@@ -1,14 +1,14 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 50 (Fri 29 Jan-Mon 1 Feb, PR 113)
+## After ch 51 (Mon 8 Feb, PR 113)
 
-- Eden Wren (18): physically intact, emotionally shaken by Harrow's Tailor/Liora message. Sat with Lysette, held scarf edge.
-- Desmond Harrow: dying grey in medical tent, fading after delivering message.
-- Lysette Hollen: silent, watching Eden after Witness replay; still wears Eden's scarf.
-- Felix Arden: watchful; asked Eden if he ate.
-- Clara Harcourt: alive, bandaged, recovering near medical area with Rowan.
-- Rowan: with Clara.
-- Okoru/Strent: camp securing/counting after Mawgate Night; nest destroyed.
+- Eden Wren (18): back at school, rank 8. Carrying Tailor/Liora words; report filed without them.
+- Lysette Hollen: has not written Witness replay; silent; still wearing Eden's scarf.
+- Felix Arden: back at school with Eden.
+- Rowan: back at school, rank moved up to 12.
+- Ysolde: filed Wall incident report, kept Tailor/Liora name out of king's office version.
+- Okoru/Halvard Strent: aware Tailor name stays in-room.
+- Desmond Harrow: dying grey (off-page, last seen medical tent).
 
 ## Next
-- Ch 51 (Arc 2 begins): per outline/arc-2.md ch 51 line. Obey process/records/knowledge.md; no kill without confirmation.
+- Ch 52 (Tue 9 Feb): per outline/arc-2.md ch 52 line. Obey process/records/knowledge.md; no kill without confirmation.

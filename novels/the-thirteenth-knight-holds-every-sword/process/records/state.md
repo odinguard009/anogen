@@ -1,14 +1,14 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 73 (Sat 10 to Mon 12 Apr, PR 113)
+## After ch 74 (Tue 13 to Sun 18 Apr, PR 113)
 
-- Eden Wren (19): reviewed thin report with Ysolde/Okoru/Felix; saw Lysette holding task force letter.
-- Ysolde Lisle: filed thin report, kept seam out; managing king's second-envelope requests.
-- Captain Hollen (police): gained new rights; invited Lysette Hollen to join task force.
-- Lysette Hollen: received task force invitation letter (unopened/undecided in view).
-- Okoru/Felix: present.
-- Kell/Lanternhouse: under growing police pressure.
+- Lysette Hollen (17): holding Captain Hollen task-force invitation unanswered; investigated south dock shooting, kept private conclusion.
+- Captain Hollen (police): task-force invitation to Lysette pending response.
+- South dock Lanternhouse guard: shot through shoulder, alive; lock untouched.
+- Eden Wren (19): carryover; Lysette wary of getting close to him.
+- Ysolde/Okoru/Felix: carryover.
+- Kell/Lanternhouse: south dock yard targeted by message-shot.
 - Rowan/Clara/Seraphine/Valerius/Strent/Vesk/Mirelle: carryover.
 
 ## Next
-- Ch 74 (Tue 13 to Sun 18 Apr): per outline/arc-2.md ch 74 line. Obey process/records/knowledge.md; no kill without confirmation.
+- Ch 75 (Mon 19 to Thu 22 Apr): per outline/arc-2.md ch 75 line. Obey process/records/knowledge.md; no kill without confirmation.

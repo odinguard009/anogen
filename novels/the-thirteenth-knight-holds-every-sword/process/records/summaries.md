@@ -460,3 +460,7 @@ hook: question | open: Lysette's withheld name; old fountain light; Merrow/Beloz
 ## Ch 114 - Two Piles Again
 Thu 18 to Fri 19 Nov, PR 113. At a heated hearing, Eden spots a cork planted in an untouched cup. Ysolde separates cup and cork as separate signs.
 hook: reveal | open: cork marker meaning; who planted it; Merrow/Belozerov moves; poison/grey residue; recruiter; Ishani
+
+## Ch 115 - Second Dream
+Mon 22 to Wed 24 Nov, PR 113. In second dream, Ishani returns and speaks the name Liora; the war-dream goes silent. Vesk appears as guest and says a guest at the table has been here before. Eden wakes shaken; Vesk hints dreams have doors.
+hook: reveal | open: Ishani spoke Liora name; Vesk dream-guest/doors; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker

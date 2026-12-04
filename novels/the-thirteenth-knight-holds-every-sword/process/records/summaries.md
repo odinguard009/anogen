@@ -408,3 +408,19 @@ hook: reveal | open: who circled Rowan's name; the sealed envelope and its name;
 ## Ch 101 - Honor Guard
 Wed 1 Sep, PR 113. Year 6 begins. Eden (rank 8) returns to Hallowcrest; the circle forms Wall formation for Assembly gate duty. Okoru briefs them; Lysette carries an unopened task-force form and reads the Assembly programme listing Volkhovar first.
 hook: question | open: Volkhovar delegation listed first; Lysette's task-force form; Solmarch delegate claim about Liora's name; Vigil blamed / police armed; who opens black doors / grey seam / Tailor/Liora threads
+
+## Ch 102 - Map the Halls
+Thu 2 to Fri 3 Sep, PR 113. Okoru drills the circle through palace service routes and funicular line. Vesk reports a foreign hand near stables; a man asks which boy is rank eight.
+hook: threat | open: who asked for rank-eight boy; Volkhovar first on programme; Lysette's task-force form; Solmarch/Liora-name thread; Vigil blamed / police armed
+
+## Ch 103 - Letters Home
+Wed 8 to Fri 10 Sep, PR 113. Eden receives Ysolde's note about a name kept out of a file and Duke Aldous Argentine's private letter; he answers neither. Seating chart places Volkhovar opposite Argentine.
+hook: question | open: name kept out of file; who asked for rank-eight boy; Volkhovar opposite Argentine; Solmarch/Liora-name thread
+
+## Ch 104 - Delegation Day
+Wed 15 to Fri 17 Sep, PR 113. Delegations arrive. Belozerov reads Valerius and asks about the rank-eight boy; Theodora demands a heretic list; Merrow smiles. A trunk is carried to the wrong room.
+hook: question | open: trunk in wrong room; who asked for rank-eight boy; name kept out of file; Theodora's list; Merrow's role
+
+## Ch 105 - Poison Cup
+Mon 18 Oct, PR 113. A servant-Veil tries to poison a delegate; Eden and the circle stop him physically but he bites poison. Dying words reveal Veils cut clean do not return; Eden realizes he severed Corentin. Card names the Thirteenth.
+hook: reveal | open: card naming Thirteenth; who planted servant/Veil; grey skin change; Lysette saw Eden close to dying words; Solmarch/Liora-name thread

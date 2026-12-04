@@ -1,12 +1,12 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 100 (Thu 24 to Sat 26 Jun, PR 113)
+## After ch 101 (Wed 1 Sep, PR 113)
 
-- Eden Wren (19): rank 8; leaving for Solmarch as Assembly guard; carries unopened Solmarch letter and Ysolde envelope; learned a Solmarch delegate claims to know his mother's name.
-- Felix Arden: traveling with Eden toward Solmarch.
-- Lysette Hollen (17): on task force (carryover).
-- Ysolde Lisle: received Solmarch report, informed Eden.
-- Arc 2 close: stones gone, parade saved, no circle member lost; Vigil blamed, police armed, Lysette on task force.
+- Eden Wren (19): rank 8; back at Hallowcrest for Year 6; assigned to Assembly honor guard gate duty with the circle; carries sealed Solmarch letter and Ysolde envelope (carryover).
+- Felix Ashgrove (19): with Eden at Hallowcrest; carries [Nera] case.
+- Lysette Hollen (17): on task force (carryover); holding unread task-force form in coat; read Assembly programme.
+- Rowan, Clara, Seraphine, Valerius, Okoru: in circle honor-guard unit.
+- Arc 3 open: Assembly programme arrived; Volkhovar delegation listed first.
 
 ## Next
-- Arc 3 planning/execution as defined by project outlines; obey process/records/knowledge.md and rules.
+- Ch 102 prepare for summit; obey process/records/knowledge.md and rules.

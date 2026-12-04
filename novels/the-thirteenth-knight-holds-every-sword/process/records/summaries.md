@@ -468,3 +468,7 @@ hook: reveal | open: Ishani spoke Liora name; Vesk dream-guest/doors; Merrow/Bel
 ## Ch 116 - Tin and Cabbage
 Thu 25 to Fri 26 Nov, PR 113. Eden escorts delegate on funicular to upper hall, spots a stone seam where a door could be cut, and notes a guard with an inward-turned badge.
 hook: question | open: seam cut point at upper hall; inward-badge guard; Vesk/doors/Liora dream thread; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker
+
+## Ch 117 - Two Cups
+Wed 1 to Fri 3 Dec, PR 113. Seraphine practices cup swaps with a stone; works four times in a row. Felix jokes a cup swap can move a person. A steward questions moving cups. Eden/Lysette near-miss name moment; Rowan sits beside Clara.
+hook: question | open: cup-swap as security risk; upper-hall seam; inward-badge guard; Vesk/doors/Liora dream thread; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker

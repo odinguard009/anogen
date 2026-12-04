@@ -1,11 +1,13 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 116 (Fri 26 Nov, PR 113)
+## After ch 117 (Fri 3 Dec, PR 113)
 
-- Eden Wren (19): rank 8; identified possible cut seam at upper hall (six stones from corner, seven to window) and noted guard with inward-turned badge.
-- Lysette Hollen (17): present at dinner, noticed Eden quiet.
-- Felix Ashgrove (19), Rowan Hale, Clara Hays: normal presence.
-- Threats: upper-hall seam vulnerability; inward-badge guard; Liora dream/Vesk doors; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker.
+- Eden Wren (19): rank 8; saw Seraphine's cup-swap trick (4 clean passes) and treated it as practical warning.
+- Seraphine: demonstrated cup swap with stone; kept count.
+- Lysette Hollen (17): noticed swap tell; avoided Eden's half-spoken name.
+- Rowan Hale / Clara Hays: close, calm.
+- Felix Ashgrove (19): comic instigator.
+- Threats: cup-swap/security implications; upper-hall seam; inward-badge guard; Liora dream/Vesk doors; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker.
 
 ## Next
-- Ch 117 Seraphine cup-swap practice; obey process/records/knowledge.md and rules.
+- Ch 118 hidden hand in cup trade / lined cups; obey process/records/knowledge.md and rules.

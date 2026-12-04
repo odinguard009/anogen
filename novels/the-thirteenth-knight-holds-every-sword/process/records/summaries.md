@@ -464,3 +464,7 @@ hook: reveal | open: cork marker meaning; who planted it; Merrow/Belozerov moves
 ## Ch 115 - Second Dream
 Mon 22 to Wed 24 Nov, PR 113. In second dream, Ishani returns and speaks the name Liora; the war-dream goes silent. Vesk appears as guest and says a guest at the table has been here before. Eden wakes shaken; Vesk hints dreams have doors.
 hook: reveal | open: Ishani spoke Liora name; Vesk dream-guest/doors; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker
+
+## Ch 116 - Tin and Cabbage
+Thu 25 to Fri 26 Nov, PR 113. Eden escorts delegate on funicular to upper hall, spots a stone seam where a door could be cut, and notes a guard with an inward-turned badge.
+hook: question | open: seam cut point at upper hall; inward-badge guard; Vesk/doors/Liora dream thread; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker

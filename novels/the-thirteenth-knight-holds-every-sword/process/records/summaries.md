@@ -452,3 +452,7 @@ hook: reveal | open: grey residue crossed out; who switched cup; grey-coat recru
 ## Ch 112 - Bad Hat
 Wed 10 to Fri 12 Nov, PR 113. Belozerov probes Valerius about a rank-eight boy in the capital. Valerius lies to protect Eden; King Edric approves. Merrow offers to handle the boy himself.
 hook: threat | open: Merrow interest in rank-eight boy; grey residue; who switched cup; recruiter/Ishani threads
+
+## Ch 113 - White Light
+Wed 17 Nov, PR 113. Task force hears witness report of white light near old fountain. Lysette confirms seeing the light but omits Eden's name/position.
+hook: question | open: Lysette's withheld name; old fountain light; Merrow/Belozerov interest in Eden; poison/grey residue; recruiter; Ishani

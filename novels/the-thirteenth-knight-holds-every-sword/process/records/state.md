@@ -1,13 +1,14 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 107 (Thu 21 Oct, PR 113)
+## After ch 110 (Fri 5 Nov, PR 113)
 
-- Eden Wren (19): rank 8; saw grey-coat man approach Rowan behind training hall.
-- Rowan Hale: publicly named as Lirenne blood by handbills; shaken but refused recruiter in the moment.
-- Clara Hays: stayed beside Rowan publicly.
-- Lysette Hollen (17): collecting handbills.
-- Felix Ashgrove (19): with Eden.
-- Threat: grey-coat recruiter targeting Rowan; handbill campaign continues.
+- Eden Wren (19): rank 8; Year 6 honor guard. Knows Veil-cut rule (kept secret). Dreamed of war board; Ishani appeared, asked who mended shield, left name. Landlord warned about a girl from the south.
+- Lysette Hollen (17): task force carryover; active in guard duty and handbill investigation.
+- Rowan Hale: refused grey-coat recruiter; recruiter wrote WILLING anyway.
+- Clara Hays: stayed beside Rowan.
+- Felix Ashgrove (19): close support; carries [Nera].
+- Okoru, Seraphine, Valerius, Vesk: on Assembly guard duty.
+- Threats: Thirteenth card, poison case, handbills, grey-coat recruiter, wrong-room trunk, southern woman/Ishani recognition.
 
 ## Next
-- Ch 108 Rowan tempted by grey-coat man; obey process/records/knowledge.md and rules.
+- Ch 111 poison and counterpoison; obey process/records/knowledge.md and rules.

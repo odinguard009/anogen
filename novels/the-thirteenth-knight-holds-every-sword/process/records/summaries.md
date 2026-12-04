@@ -432,3 +432,15 @@ hook: threat | open: who posted handbill/card; poison bottle buyer; wrong-room t
 ## Ch 107 - Bad Drawing
 Thu 21 Oct, PR 113. A second handbill names Rowan's Lirenne blood at the gate; boys step back, Clara stays. A grey-coat man offers Rowan a place that will welcome his name.
 hook: threat | open: grey-coat recruiter; who posted handbills; poison bottle buyer; wrong-room trunk; rank-eight inquiry; Thirteenth card
+
+## Ch 108 - Bread Roll
+Fri 22 Oct, PR 113. Rowan meets the grey-coat recruiter, refuses to join his house, and returns to Clara. The man writes WILLING on a card anyway.
+hook: reveal | open: grey-coat recruiter card 'WILLING'; who posted handbills; poison bottle buyer; wrong-room trunk; rank-eight inquiry; Thirteenth card
+
+## Ch 109 - First Sitting
+Wed 27 to Fri 29 Oct, PR 113. First Assembly sitting: Eden guards the back line and counts exits. A southern delegate woman watches him with recognition.
+hook: reveal | open: southern woman recognition; grey-coat recruiter; wrong-room trunk; poison buyer; Thirteenth card; Solmarch/Liora-name thread
+
+## Ch 110 - Rent
+Mon 1 to Fri 5 Nov, PR 113. In a dream, Ishani visits Eden's war board, asks who mended the shield, and leaves her name. The Landlord warns of a girl from the south.
+hook: question | open: Ishani dream visitor / shield secret; southern woman recognition; grey-coat recruiter; wrong-room trunk; poison buyer; Thirteenth card

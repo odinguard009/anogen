@@ -456,3 +456,7 @@ hook: threat | open: Merrow interest in rank-eight boy; grey residue; who switch
 ## Ch 113 - White Light
 Wed 17 Nov, PR 113. Task force hears witness report of white light near old fountain. Lysette confirms seeing the light but omits Eden's name/position.
 hook: question | open: Lysette's withheld name; old fountain light; Merrow/Belozerov interest in Eden; poison/grey residue; recruiter; Ishani
+
+## Ch 114 - Two Piles Again
+Thu 18 to Fri 19 Nov, PR 113. At a heated hearing, Eden spots a cork planted in an untouched cup. Ysolde separates cup and cork as separate signs.
+hook: reveal | open: cork marker meaning; who planted it; Merrow/Belozerov moves; poison/grey residue; recruiter; Ishani

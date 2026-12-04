@@ -424,3 +424,7 @@ hook: question | open: trunk in wrong room; who asked for rank-eight boy; name k
 ## Ch 105 - Poison Cup
 Mon 18 Oct, PR 113. A servant-Veil tries to poison a delegate; Eden and the circle stop him physically but he bites poison. Dying words reveal Veils cut clean do not return; Eden realizes he severed Corentin. Card names the Thirteenth.
 hook: reveal | open: card naming Thirteenth; who planted servant/Veil; grey skin change; Lysette saw Eden close to dying words; Solmarch/Liora-name thread
+
+## Ch 106 - Two Piles
+Mon 18 to Wed 20 Oct, PR 113. Ysolde splits poison evidence and Thirteenth card into separate files; Eden keeps the Veil rule to himself. A handbill naming Rowan appears at the gate.
+hook: threat | open: who posted handbill/card; poison bottle buyer; wrong-room trunk; rank-eight inquiry; grey skin change; Solmarch/Liora-name thread

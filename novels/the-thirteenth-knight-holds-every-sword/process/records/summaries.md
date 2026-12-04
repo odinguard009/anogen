@@ -428,3 +428,7 @@ hook: reveal | open: card naming Thirteenth; who planted servant/Veil; grey skin
 ## Ch 106 - Two Piles
 Mon 18 to Wed 20 Oct, PR 113. Ysolde splits poison evidence and Thirteenth card into separate files; Eden keeps the Veil rule to himself. A handbill naming Rowan appears at the gate.
 hook: threat | open: who posted handbill/card; poison bottle buyer; wrong-room trunk; rank-eight inquiry; grey skin change; Solmarch/Liora-name thread
+
+## Ch 107 - Bad Drawing
+Thu 21 Oct, PR 113. A second handbill names Rowan's Lirenne blood at the gate; boys step back, Clara stays. A grey-coat man offers Rowan a place that will welcome his name.
+hook: threat | open: grey-coat recruiter; who posted handbills; poison bottle buyer; wrong-room trunk; rank-eight inquiry; Thirteenth card

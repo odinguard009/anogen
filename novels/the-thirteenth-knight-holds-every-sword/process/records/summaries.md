@@ -444,3 +444,7 @@ hook: reveal | open: southern woman recognition; grey-coat recruiter; wrong-room
 ## Ch 110 - Rent
 Mon 1 to Fri 5 Nov, PR 113. In a dream, Ishani visits Eden's war board, asks who mended the shield, and leaves her name. The Landlord warns of a girl from the south.
 hook: question | open: Ishani dream visitor / shield secret; southern woman recognition; grey-coat recruiter; wrong-room trunk; poison buyer; Thirteenth card
+
+## Ch 111 - Second Cup
+Mon 8 to Tue 9 Nov, PR 113. A second delegate is poisoned but survives. Theodora tests every cup; Eden spots the switched cup by marks. Physician writes "grey residue" then crosses it out.
+hook: reveal | open: grey residue crossed out; who switched cup; grey-coat recruiter; Ishani/southern woman; Thirteenth card; wrong-room trunk

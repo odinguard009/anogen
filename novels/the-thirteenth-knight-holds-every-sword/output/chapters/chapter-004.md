@@ -12,7 +12,7 @@ Felix looked at the tray, then at him. " That is new."
 
 " I was told to."
 
-" By whom?" Seraphine asked, a girl Eden knew by sight from the twins' table.
+" By whom?" asked Seraphine Aurenmark from the next table over, where the Crown Aurenmark twins usually sat. Felix's twin had come to collect him and, apparently, to make it everyone else's problem.
 
 " The Committee."
 
@@ -30,11 +30,11 @@ Felix took a roll from his tray and put it on Eden's plate. " Then eat the roll 
 
 " Seraphine," Lysette said, looking up from her napkin.
 
-A hand came over Felix's shoulder and took the roll back. Eden knew Seraphine Aurenmark by sight. The Crown Aurenmark twin wore the red sash of the Assembly, the yearly meeting of the thirteen nations. Her hair was cut short enough to show one gold hoop. She smiled down at them.
+A hand came over Felix's shoulder and took the roll back. Seraphine had crossed over from the twins' table, red sash neat, short hair showing one gold hoop. She smiled down at them.
 
 " The sleeper came to lunch," she said. " We should mark it in the calendar."
 
-Eden looked up. He knew Seraphine by sight and by the twins' quarters, which were not his. " I am eating," he said.
+Eden looked up at her. " I am eating," he said.
 
 " I can see that." She turned the roll in her fingers. " You sat in class yesterday. Now you eat in the hall. Next you will join a club."
 

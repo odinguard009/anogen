@@ -472,3 +472,7 @@ hook: question | open: seam cut point at upper hall; inward-badge guard; Vesk/do
 ## Ch 117 - Two Cups
 Wed 1 to Fri 3 Dec, PR 113. Seraphine practices cup swaps with a stone; works four times in a row. Felix jokes a cup swap can move a person. A steward questions moving cups. Eden/Lysette near-miss name moment; Rowan sits beside Clara.
 hook: question | open: cup-swap as security risk; upper-hall seam; inward-badge guard; Vesk/doors/Liora dream thread; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker
+
+## Ch 118 - Cups for Lying
+Wed 8 to Fri 10 Dec, PR 113. Eden and Okoru find marked cups at upper hall tea service (12 total, 3 on delegates table). Merchant bill names House Merrow by steward order. Ysolde takes evidence quietly.
+hook: reveal | open: House Merrow cup-mark order; upper-hall seam; inward-badge guard; Liora dream/Vesk doors; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker

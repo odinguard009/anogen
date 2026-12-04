@@ -448,3 +448,7 @@ hook: question | open: Ishani dream visitor / shield secret; southern woman reco
 ## Ch 111 - Second Cup
 Mon 8 to Tue 9 Nov, PR 113. A second delegate is poisoned but survives. Theodora tests every cup; Eden spots the switched cup by marks. Physician writes "grey residue" then crosses it out.
 hook: reveal | open: grey residue crossed out; who switched cup; grey-coat recruiter; Ishani/southern woman; Thirteenth card; wrong-room trunk
+
+## Ch 112 - Bad Hat
+Wed 10 to Fri 12 Nov, PR 113. Belozerov probes Valerius about a rank-eight boy in the capital. Valerius lies to protect Eden; King Edric approves. Merrow offers to handle the boy himself.
+hook: threat | open: Merrow interest in rank-eight boy; grey residue; who switched cup; recruiter/Ishani threads

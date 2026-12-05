@@ -11,8 +11,10 @@ Marked [owner] = Odin said it. Marked [design] = the AI proposed it to fit an ow
 
 ## 2. Time and technology [owner: 1980s level plus mana engineering]
 - The year is PR 112 (Pale Reckoning). The tech level is the 1980s plus **mana engineering**: the same ideas as Earth's 1980s, run on mana instead of oil and power plants.
-- Allowed: cars and buses, trams, trains, telephones and telephone exchanges, radio, television, tape recorders, typewriters, calculators, elevators, concrete and steel buildings, mana lamps, mana batteries, mana engines, mana-lock guns, aircraft and helicopters (few, mana-fuelled), newspapers, printing presses.
-- [design; owner approved the list as a whole 2026-12-01 unless he names a change] Mana versions the AI may use: **veinline** (rail that carries mana from the veins and runs the trains), **mana stone** (battery and fuel), **ward glass** (window glass that stops a bullet), **mana lamp**, **bellwire** (a mana-driven alarm line along a wall).
+- Allowed: cars and buses, trams, trains, telephones and telephone exchanges, radio, television, tape recorders, typewriters, calculators, elevators, concrete and steel buildings, mana lamps, mana batteries, mana engines, mana-lock guns, newspapers, printing presses.
+- [design; owner approved the list as a whole 2026-12-01 unless he names a change] Mana versions the AI may use: **veinline** (rail that carries mana from the veins and runs the trains), **mana stone** (battery and fuel stone), **wire-tap** (a listening device fixed to a phone line), **relay box** (a telephone signal box), **mana camera** (photo and film camera, with a mana lamp flash, not gunpowder), **holoscreen** (public projection screen in a square or hall, a 1980s equivalent not a pocket device), **mana press** (printing press driven by a mana engine), **chill-cabinet** (mana-cooled cold cupboard). All run on mana and fit a 1980s town; no pocket computers, no network and no phone that is not on a wire.
+- **Air/flight (owner 2026-12-06).** Air Cavalry = flight-spirit knights (aerial cavalry); griffon is emblem/common spirit form, not a required natural animal species. Military/civil personnel may pilot **heavy mana-aircraft** for transport/recon/logistics, but **no jets and no fighter-combat aircraft yet**. Aircraft under **30 tons** are unsafe because mana turbulence/mana disaster destabilizes them; practical aircraft are heavy (>=30 tons), mana-stabilized, and limited by weather/wards/mana-storms/airfield clearance.
+- **No sea route into the Maw (owner 2026-11-29).** The Maw is surrounded by a land mass with a steep drop into the sea (ice shelf/dead cliffs). No ship can sail in. Entry is by land only.
 - Forbidden words and ideas (the checker reports them): horse-drawn carriage, coach, wagon, cart pulled by a horse, bandits on a road, musket, quill, candles as ordinary light, gas lamps, lamplighter. Use car, truck, bus, gang or raiders, rifle, pen, mana lamp.
 - Horses exist as animals only (a stable, a riding school). Knights' swords, shields, lances and spears are still real weapons (see bible/systems.md).
 - A chapter may add at most 2 new tech terms.
@@ -148,7 +150,6 @@ The twelve Void commanders are called **Pillars** (plain word in narration: shad
 | II | **Oriane, the Herald** | commander/herald | opens ch 410 | 1,500 herald companies |
 | I | **Nihl, the First** | Eden's mirror/void knight | rival ch 390, joins after test ch 515 | 3,000 First Companies |
 | XI | **Oreth, the Gatewarden** | gatewarden | opens ch 735 | 1,200 gate wardens |
-| XII | **Idrun, the Bell-keeper** | bell-keeper | opens ch 745 | 700 bell guards |
 | XII | **Idrun, the Bell-keeper / Last Ending** | bell/last ending | opens ch 745 (arc 16); Last Ending at 760 | 2,700 bell/last-ending troops |
 
 Rules: Pillars are Void shadow commanders, not humans. They may command lesser Void knights. Eden often uses opened Pillars/knights for scouting, blocking routes, securing exits, and clearing obstacles even when he does not fight in a group (Solo Leveling commander style), but show their presence/action clearly and do not let them solve scenes off-page. Vesk is Pillar X (not a human student).

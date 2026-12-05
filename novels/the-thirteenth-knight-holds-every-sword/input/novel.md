@@ -37,3 +37,6 @@ Battle scenes follow `engine/battle.md` (section 5: named techniques, battles of
 
 ## N11. Content limits
 No sexual content, no ecchi, no harem. Light comedy never undercuts key scenes.
+
+## N12. Worldbuilding delivery (owner 2026-12-06)
+Worldbuilding must be clear but never info-dump. Start worldbuilding clearly from Arc 1 and keep building it naturally through scenes (place, rule, culture, tech, mana, politics, language) so readers understand Elysmar step by step. Show rules through action/dialogue/consequences, not lore essays. Every new world detail must have an in-scene reason and fit canon.

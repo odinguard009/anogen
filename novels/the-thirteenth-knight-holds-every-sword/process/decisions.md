@@ -499,3 +499,6 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - In arcs 1-4 Eden's secret is kept: the scale comes from crowds, clocks and darkness, with his doors unseen in smoke and shadow. These are rewrites of the existing battle lines, not new chapters; chapter numbers and dates did not change.
 - Weakest ones, owner may want to replace: ch 345 (a ceremony, no fight), ch 412 (a floating-racks hall), ch 148 (a clock, not a battle).
 - Not verified: the neighbouring chapter lines (47, 49, 87, 88, 147, 191) were not rewritten to match the larger scale; the Planner re-reads each line before writing.
+
+
+- 2026-12-06 (owner): Worldbuilding must be clear but never info-dump. Start worldbuilding clearly from Arc 1 and keep building it naturally through scenes (place, rule, culture, tech, mana, politics, language) so readers understand Elysmar step by step. Show rules through action/dialogue/consequences, not lore essays.

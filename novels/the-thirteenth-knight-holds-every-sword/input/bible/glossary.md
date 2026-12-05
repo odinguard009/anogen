@@ -492,7 +492,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Qianlu Dynasty
 - Quell
 - Quiet Blade
-- Quillwright Lane
+- Penwright Lane
 - Raiment
 - Raiments
 - Rajmandala of Saravant

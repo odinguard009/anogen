@@ -1,13 +1,12 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 126 (Thu 6 Jan, PR 114)
+## After ch 127 (Fri 7 Jan, PR 114)
 
-- Eden Wren (19): rank 8; refused lower-city Wren claimant; received three-day clock.
-- Valerius Kade: warned Eden about public name-claim trap; exchanged look with Ishani.
-- Ishani (Saravant visitor): seen at council; exchanged look with Valerius.
-- Lysette Hollen (17): noticed clock.
-- Rowan Hale / Clara Hays / Felix Ashgrove (19): support presence.
-- Threats: three-day claimant clock; claimant identity; cellar crack under delegates table; weak bracket/service side; temporary servant; sealed doors; Han/Valerius suspicion; House Merrow marked-cup scheme; upper-hall seam; inward-badge guard; Vesk/doors; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker.
+- Eden Wren (19): rank 8; did not answer Wren name-claim clock; identified inward badges on shouters.
+- Ysolde Lisle: logged nine lines.
+- Felix Ashgrove (19), Rowan Hale, Clara Hays, Lysette Hollen (17), Seraphine Aurenmark: support presence.
+- Okoru: informed of inward badges.
+- Threats: inward-badge network; claimant identity; cellar crack under delegates table; weak bracket/service side; temporary servant; sealed doors; Han/Valerius suspicion; House Merrow marked-cup scheme; upper-hall seam; Vesk/doors; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker.
 
 ## Next
-- Ch 127 three-day clock begins / paid shouters / badges turned inward; obey process/records/knowledge.md and rules.
+- Ch 128 Rowan notices Lysette (L4); obey process/records/knowledge.md and rules.

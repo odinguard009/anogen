@@ -508,3 +508,7 @@ hook: threat | open: cut/cracked support under delegates table; weak bracket/ser
 ## Ch 126 - Bread
 Thu 6 Jan, PR 114. Council notice: lower-city claimant asks if Wren will answer. Eden refuses publicly ("only answers to bread"). Claimant sets three-day clock. Valerius/Ishani exchange one look across council table.
 hook: threat | open: three-day Wren-name clock; claimant identity; Valerius-Ishani look; cellar crack under delegates table; weak bracket/service side; temporary servant; sealed doors; Han/Valerius suspicion; House Merrow marked-cup scheme; upper-hall seam; inward-badge guard; Vesk/doors; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker
+
+## Ch 127 - Nine Lines
+Fri 7 Jan, PR 114. Three-day clock begins. Paid crowd shouts "Wren". Ysolde logs nine lines, leaves tenth empty. Two shouters wear inward badges. Eden does not answer; clock expires.
+hook: reveal | open: inward-badge shouters link; claimant identity; cellar crack under delegates table; weak bracket/service side; temporary servant; sealed doors; Han/Valerius suspicion; House Merrow marked-cup scheme; upper-hall seam; Vesk/doors; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker

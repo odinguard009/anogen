@@ -528,3 +528,8 @@ hook: reversal | open: three missing keys (service/side/cellar) possibly copied;
 ## Ch 131 - Thirteen
 Thu 13 Jan, PR 114. Sitting opens: Rowan/Clara guard north door. Thirteen delegates at table over weak bracket. Valerius-Ishani V0 (memo spar, Saravant delegation table). Eden keeps counts in head. Merrow asks usher to seal doors twice.
 hook: threat | open: doors sealed twice on Merrow's request; three missing keys possibly copied; blank no-number card; cellar crack under delegates table; weak bracket/service side; temporary servant; inward-badge network; claimant identity; Han/Valerius suspicion; House Merrow marked-cup scheme; upper-hall seam; Vesk/doors; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker
+
+
+## Ch 132 - Loaf Debt
+Fri 14 Jan, PR 114. Eden follows a grey-coated Veil in the lower city; a crowd shields the man as a friend. Eden sees the Veil's true face in a shop window, ends him unseen behind a stall, and the crowd blames the Thirteenth. Ishani uses [Dream Ink] to draw a line that turns solid for a minute.
+hook: reversal | open: crowd blames Thirteenth; Ishani saw street; loaf debt joke continues; grey Veil network

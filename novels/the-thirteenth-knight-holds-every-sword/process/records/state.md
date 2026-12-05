@@ -1,14 +1,12 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 19 (Fri 4 Dec, PR 112) [arc 1 rewrite]
+## After ch 20 (Mon 7 Dec, PR 112) [arc 1 rewrite]
 
-- Eden Wren (18, rank 8): saved Clara and Seraphine from the oven blast with [Exa] wings unseen; called it luck; shoulder hurt from the oven door.
-- Lysette Hollen: inspected kitchen; did not believe the luck; left after Seraphine's Ball question; apron moment with Rowan.
-- Seraphine Aurenmark: dragged Felix in; teased Lysette about the Ball; suspicious of Eden.
-- Rowan Tallis: volunteered group; made a bread brick; almost noticed Lysette.
-- Clara Belmont: healed nothing yet but stood in the blast line; noticed the scorch curves.
-- Felix Ashgrove: joke count; napkin.
-- Open threads: Ball partner question; Eden's luck; Ball in days; night of lights; Form 13-B; dead Voss signature.
+- Valerius: attended war council; saw the red-line pocket around Verandel and heard "Void Host" whispers; got the Guard door book; still thinking about Eden's timed loss.
+- King Theodric IV: tired; asked no questions he could not file.
+- Count Merrow: counseled patience; asked which hall the Ball lanterns hang in (east hall).
+- Guard captain: gave Valerius the door list (14 public, 6 private, 2 service).
+- Open threads: Merrow's lantern question; the empty pocket; Void Host; Ball security; the Ball itself (in days).
 
 ## Next
-- Ch 20 per arc-1 outline (Valerius POV, war council). Obey world-lock/canon, N12 worldbuilding, no info dump.
+- Ch 21 per arc-1 outline. Obey world-lock/canon, N12 worldbuilding, no info dump.

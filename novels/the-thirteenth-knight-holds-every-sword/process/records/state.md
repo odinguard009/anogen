@@ -1,12 +1,12 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 60 (Fri 12 Mar, PR 113) [rewrite pass]
+## After ch 65 (Sat 20 Mar, PR 113) [rewrite pass]
 
-- Silver Lists opened. Eden rank 8 in assessment but mana orb gave faint fourth note heard by Eden/assessor.
-- Kell's first stone shipment reached docks; Eden/Vesk/Felix confirmed grey seams/false bottom/Hush smell; Mirelle warned "smells like the Wound."
-- Silver Lists board contains masked "Wren" entry. Valerius publicly challenged Eden to duel now.
-- Seraphine noticed Eden looking at Lysette.
-- Open threads: masked Wren; Valerius duel; Silver Lists opening-night ledger threat to Rowan; Kell/Halberg route; Tailor/Liora; Strent.
+- Silver Lists underway. Eden advanced then lost quarterfinal to Valerius by design (Writ of Binding). Public still sees him as rank 8/lucky.
+- Lysette witnessed light-shaped gap in Eden replay and shut book; Lady Hollen arrived and asked to see notes.
+- Kell watching Eden and targeting Rowan with sponsorship. Volatile stone burned boy at arena; crowd blamed Vigil; Eden secretly removed core; found Kell card/route number.
+- Rowan/Clara quarrel after he learned she shielded him from sponsor attention.
+- Open threads: masked Wren entry; Kell/Halberg route; Silver Lists opening-night threat from ledger; Founders' Day/warehouse next.
 
 ## Next
-- Ch 61 per arc-2 outline. Continue sequentially to Arc 2 end (ch100), update summaries/state per chapter, release every 10 chapters and at arc end.
+- Ch 66 per arc-2 outline. Continue sequentially to Arc 2 end (ch100), update summaries/state per chapter, release every 10 chapters and at arc end.

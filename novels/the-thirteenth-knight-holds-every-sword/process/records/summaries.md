@@ -284,3 +284,23 @@ hook: question | open: who entered masked Wren; missing crates | debts: none | k
 ## Ch 60 - The Lists
 Wed-Fri 10-12 Mar. Silver Lists open. Rowan wins loudly; Eden wins quietly by reading banner shadows. Seraphine notices Eden looking at Lysette. Valerius publicly challenges Eden to duel now.
 hook: reversal | open: Valerius duel; masked Wren threat | debts: none | knows: crowd sees challenge; Seraphine sees Eden's glance | first-use: none
+
+## Ch 61 - One Step
+Saturday 13 Mar. Silver Lists first round. Eden gives ground, uses banner-shadow door to shift one step unseen and wins. Judge calls it luck. Kell watches from gallery and writes "one more."
+hook: threat | open: Kell tracking Eden | debts: none | knows: Kell notices; crowd sees luck | first-use: none
+
+## Ch 62 - The Gap
+Sunday 14 Mar (Lysette POV). Lysette watches Lists, uses Witness replay and sees light-shaped gap where Eden stood; shuts book before writing. Lady Hollen arrives with police team and asks to see notes later.
+hook: threat | open: Lysette's mother pressure; replay gap | debts: none | knows: Lysette sees gap; Eden unaware | first-use: none
+
+## Ch 63 - Finger's Width
+Tuesday 16 Mar. Quarterfinal: Eden deliberately loses by finger's width to Valerius while staying rank-8 cover. Valerius uses [Writ of Binding]. Kell offers Rowan lamp-stone sponsorship.
+hook: reversal | open: Rowan sponsorship trap; Valerius anger | debts: none | knows: crowd sees narrow loss; Kell targets Rowan | first-use: [Writ of Binding]
+
+## Ch 64 - Turned Aside
+Wednesday 17 Mar. Rowan learns Clara has been turning aside sponsor attention for him; they quarrel and leave it unsettled. Arena mana stone cracks and burns a boy's hand.
+hook: threat | open: volatile stone sabotage | debts: Rowan/Clara rift | knows: squad witnesses quarrel | first-use: none
+
+## Ch 65 - Burned Hand
+Thu-Sat 18-20 Mar. Volatile stone burns boy; crowd blames Thirteenth Vigil. Eden secretly removes cracked stone core through barrel shadow. Clara treats burn (Rowan gives bread bag as bandage). Eden finds Kell sponsor card with route number in boy's pocket.
+hook: reveal | open: Kell card/route link to sabotage | debts: blast prevented | knows: Eden links card to route; crowd blames Vigil | first-use: none

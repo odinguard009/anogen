@@ -1,14 +1,14 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 34 (Sat 9 Jan, PR 113) [arc 1 rewrite]
+## After ch 35 (Mon 11 Jan, PR 113) [arc 1 rewrite]
 
-- Eden Wren (18): drowned the Choir node in the cistern by opening a door in its own shadow; Chill after [Umra]; saw a colossal silhouette on the southern horizon.
-- Tesfane Okoru: used [Thread Line]; led the descent.
-- Rowan Tallis: used [Dawnbreak] once; burned his palm; the light made Eden's doors easier.
-- Clara Belmont: healed Rowan's palm; green light on the water.
-- Lysette Hollen: fired at tendrils and the cistern thing; noticed Eden's bread.
-- Felix Ashgrove: held the ladder top.
-- Open threads: the silhouette; the Unbind hint; the Choir under the wall; the second envelope; the scarf; the Duke.
+- Eden Wren (18): rations week; heard Gorrath; watched the lamp flicker backward at the swap; corrected the lodge count (eleven out, nine in).
+- Seraphine Aurenmark: used [Switcheroo] to trade posts; told the lodge story to Felix; received a written-up form from Lysette.
+- Felix Ashgrove: won a pie with a "Not for you" card; shared it.
+- Lysette Hollen: saw the swap; wrote Seraphine up; her hand shook on the form.
+- Gorrath: complained in Eden's head.
+- Rowan/Clara: present at stores and pie.
+- Open threads: northern lodge hunt; lamp Unbind hint; Lysette's reaction; Form 13-B for every Husk; the silhouette; the second envelope.
 
 ## Next
-- Ch 35 per arc-1 outline. Obey world-lock/canon, N12 worldbuilding, no info dump.
+- Ch 36 per arc-1 outline. Obey world-lock/canon, N12 worldbuilding, no info dump.

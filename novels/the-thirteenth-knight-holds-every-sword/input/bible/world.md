@@ -265,7 +265,7 @@ The Old Observatory's roof garden: grass, a dwarf apple tree, herb beds, a broke
 unused
 
 
-## Origin myth (canon, 2026-12-06)
+### Origin myth (canon, 2026-12-06)
 - **Origin Goddess (Aiwa).** Aiwa came from another universe fleeing the Origin Hushborn. She chose Elysmar because its environment could support life. She merged her body and consciousness with Elysmar; Elysmar became a living planet and her consciousness became the planet's mind.
 - **Life and guardian gods.** From Aiwa's remains/essence came mana veins, living beings, and the guardian gods. Guardian gods were shaped human-like because Aiwa judged that form efficient for tool use, language, cooperation, and bearing mana/tenet will (in-story: "the form that can carry will and hand alike").
 - **First war.** Aiwa commanded the guardian gods to fight the Origin Hushborn that followed her. The guardian gods won, but their energy was nearly spent. The Origin Hushborn wounded Elysmar at the south pole and fell into sleep in another dimension. That ancient wound became the root of the later Wound.
@@ -273,7 +273,7 @@ unused
 - **Second invasion era.** About 600+ years before PR 112 (Breach era), the Origin Hushborn began to stir and opened the dimension through the old south-pole wound. Aiwa had already prepared humanity with mana, aura, Tenet, and spirit-bond paths to resist Hushborn. The PR 93 summoning widened the wound further.
 - **Consistency rule:** this myth coexists with existing canon (Ten Sovereigns/hosts, Myrrhen as Wellmother aspect of life-current, Melsche/Void, Sepiroth, Aiwa as planet mind). Do not retcon named facts; reveal myth gradually, no info dump.
 
-## Languages and culture (owner 2026-12-06)
+### Languages and culture (owner 2026-12-06)
 - No single native world language. Each nation/region has its own language, accent, script habit, and customs.
 - **Common Tongue** is a learned trade/diplomacy/military lingua franca (Assembly, ports, radio, joint armies, academy). It is not everyone's mother tongue.
 - Regional families (practical): Halveren (Veran/Lirenne/Markish/Valen, related), Kesharra (Keshari/Jaya/Hanic, distinct), Vastlund (Noric + local dialects), South (Okaru/Tawaric/Selvaran/Ruhn), Aures (Aurelian).
@@ -281,7 +281,7 @@ unused
 - Narration stays readable; show language switches only when plot-relevant (secret, insult, mistranslation, ritual, identity).
 
 
-## Zerphinia and national military styles (owner 2026-12-06)
+### Zerphinia and national military styles (owner 2026-12-06)
 - **Zerphinia** is mana-metal refined from mana-vein ore/crystal deposits. It is used for weapons, armor, and mana-bearing artifacts. Vein mines, refineries, and export routes are strategic assets; import/export is tightly controlled by crowns, charters, and border customs.
 - **Knight rule (Elysmar kingdoms/orders):** every knight must bear Zerphinia-forged armor and arms for duty (issued, house-forged, commissioned, or inherited). Inherited family arms/artifacts are Zerphinia-made or Zerphinia-cored.
 - **Named armor/use:** armor is named/pattern-named and dons in one beat (instant mana-lock/manifest lock). Some relic/burst sets can be held only briefly depending on mana/endurance.
@@ -296,5 +296,5 @@ unused
 - **Sava/Solhara/Vastlund/South Isles:** frontier composite styles (bone/leather over Zerphinia cores, harpoon guns, cliff/rider gear) adapted to local terrain.
 
 Conflict rule: same material, different doctrine. Zerphinia control creates alliances, smuggling, blackmail, and war pressure.
-## Maw geography note
+### Maw geography note
 - **No sea route into the Maw.** The Maw is surrounded by a land mass with a steep drop into the sea (an ice shelf and dead cliffs). No ship can sail in. Entry is by land only (the southern bridge and the march across the dead land).

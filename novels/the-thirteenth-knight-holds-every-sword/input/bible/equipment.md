@@ -1,5 +1,5 @@
 # Equipment
-Kind: FACT | Owns: weapons, armor, objects | Not here: abilities -> systems.md; daily clothing -> wardrobe.md
+Kind: FACT | Owns: weapons, armor, objects, daily clothing | Not here: abilities -> systems.md
 
 
 ## Armor

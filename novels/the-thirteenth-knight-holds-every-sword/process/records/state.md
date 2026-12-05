@@ -1,12 +1,12 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 56 (Tue 16 Feb, PR 113) [rewrite pass]
+## After ch 60 (Fri 12 Mar, PR 113) [rewrite pass]
 
-- Arc 2 underway. Back at Hallowcrest. Lanternhouse/Kell contract and grey-seamed stones under investigation.
-- Eden met Kell (declined job; Kell wrote "Wren"). Vigil killed Veil night clerk selling stones; ledger shows "rowan" row dated Silver Lists opening night.
-- Lysette silent on replay/scarf; mother expected at spring hearing.
-- Valerius saw Halberg/Kell budget link; Halberg asked about Founders' Day parade hall.
-- Open threads: Silver Lists threat to Rowan; Kell/Halberg/Ember chain; Tailor/Liora; Strent; second envelope; missing PR110 page.
+- Silver Lists opened. Eden rank 8 in assessment but mana orb gave faint fourth note heard by Eden/assessor.
+- Kell's first stone shipment reached docks; Eden/Vesk/Felix confirmed grey seams/false bottom/Hush smell; Mirelle warned "smells like the Wound."
+- Silver Lists board contains masked "Wren" entry. Valerius publicly challenged Eden to duel now.
+- Seraphine noticed Eden looking at Lysette.
+- Open threads: masked Wren; Valerius duel; Silver Lists opening-night ledger threat to Rowan; Kell/Halberg route; Tailor/Liora; Strent.
 
 ## Next
-- Ch 57 per arc-2 outline. Continue sequentially to Arc 2 end (ch100), update summaries/state per chapter, release every 10 chapters and at arc end.
+- Ch 61 per arc-2 outline. Continue sequentially to Arc 2 end (ch100), update summaries/state per chapter, release every 10 chapters and at arc end.

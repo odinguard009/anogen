@@ -268,3 +268,19 @@ hook: reveal | open: how much Kell knows about Wren | debts: none | knows: Kell 
 ## Ch 56 - Night Clerk
 Sun-Tue 14-16 Feb. Vigil job in lamp-house district: Veil night clerk selling grey-seamed stones to Ember cell. Eden exposes with Inead light and kills it; Vesk notes "three tones, not four." Ledger shows rowan name and date of Silver Lists opening night.
 hook: question | open: what "rowan" row means; Silver Lists threat | debts: Veil/clerk removed | knows: Eden/Vesk/Felix know ledger date/name | first-use: none
+
+## Ch 57 - Fourth Note
+Wed-Fri 17-19 Feb. Mana orb assessment. Eden keeps to rank 8 with three notes but a faint fourth rings only for him and assessor; assessor marks margin. Lysette records hour.
+hook: reveal | open: assessor's margin note; fourth note meaning | debts: none | knows: Eden and assessor heard fourth note; Lysette notices tension | first-use: [mana orb]
+
+## Ch 58 - Nineteen
+Wednesday 3 Mar. Eden turns 19; Duke sends socks and short letter. Lysette gives bread, asks what he wants. Kell's first stone shipment reaches docks with visible grey seam.
+hook: threat | open: dock shipment route; Kell escalation | debts: none | knows: Eden gets Duke gift; dock shipment logged in world | first-use: none
+
+## Ch 59 - False Bottom
+Thu 4 Mar-Tue 9 Mar. Eden/Vesk trace Lanternhouse stones at docks: Hush smell, docker graft mark, crate count mismatch. Felix finds false bottom. Mirelle passes and says "It smells like the Wound." Silver Lists board shows masked "Wren" entry.
+hook: question | open: who entered masked Wren; missing crates | debts: none | knows: Eden/Vesk/Felix/Mirelle evidence | first-use: none
+
+## Ch 60 - The Lists
+Wed-Fri 10-12 Mar. Silver Lists open. Rowan wins loudly; Eden wins quietly by reading banner shadows. Seraphine notices Eden looking at Lysette. Valerius publicly challenges Eden to duel now.
+hook: reversal | open: Valerius duel; masked Wren threat | debts: none | knows: crowd sees challenge; Seraphine sees Eden's glance | first-use: none

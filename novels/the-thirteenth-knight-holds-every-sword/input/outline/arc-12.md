@@ -1,5 +1,7 @@
 # Arc 12: The Ten Thrones (chapters 501-550). Dates: bible/timeline.md (wins).
 
+Canon anchors: Ten Thrones conflict is political/mythic but personal consequences stay clear. Nihl acceptance/test follows reveal ladder (515). Opened Pillars obey Eden/Emperor only.
+
 > STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 11 exists as real text and before ch 501 (rule E7). Style: style-pack.md only.
 
 Central question: what if the gods themselves want the world unmade?

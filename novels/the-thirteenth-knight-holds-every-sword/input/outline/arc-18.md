@@ -1,5 +1,7 @@
 # Arc 18: Names Spoken Openly (chapters 801-835; trimmed epilogue). Dates: bible/timeline.md (wins).
 
+Canon anchors: decompression only (801-835), no new apocalypse. Weddings 828/830/832/834 as planned; epilogue 835. Greening Pale is gradual and earned. Keep names/statuses consistent with final state.
+
 > STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 17 exists as real text and before ch 801 (rule E7). This arc is warm and funny, with one gentle thread (the duchies' parliament and the Pillars' farewell). No fake danger. Every chapter still needs a goal, an obstacle and a turn, even a small one (a cake, a speech, a lost ring). Style: style-pack.md only.
 
 Central question: what do people do with a world they kept?

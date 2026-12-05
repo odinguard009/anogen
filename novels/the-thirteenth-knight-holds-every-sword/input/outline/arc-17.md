@@ -1,5 +1,7 @@
 # Arc 17: Eden (chapters 751-800). Dates: bible/timeline.md (wins).
 
+Canon anchors: Eden accepts Emperor Melsche reincarnation duty; 12 Pillars obey Eden/Emperor. Throne of Nothing/ending 760-800: Wound closed, Eden gives up the Door. No fake reset; costs remain real.
+
 > STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 16 exists as real text and before ch 751 (rule E7). The finale is earned by what was planted earlier (loans, names, doors, mercy, allies' choices): the expansion must list each planted thing and where it pays. Style: style-pack.md only.
 
 Central question: what should end, what should be kept, what should begin?

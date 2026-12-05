@@ -1,5 +1,7 @@
 # Arc 11: The Skyspine (chapters 451-500). Dates: bible/timeline.md (wins).
 
+Canon anchors: Myrrhen/Aiwa truth ladder continues (495) without lore dump. Clara rescue 498-500 carries cost; Eden confession/first kiss 500. No permanent Unbind price; 1980+mana tech/logistics stay grounded.
+
 > STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 10 exists as real text and before ch 451 (rule E7). Style: style-pack.md only.
 
 Central question: can a dead continent be given back?

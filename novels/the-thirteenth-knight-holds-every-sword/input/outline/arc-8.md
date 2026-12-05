@@ -1,5 +1,7 @@
 # Arc 8: The Grey Sea (chapters 351-400). Dates: bible/timeline.md (wins).
 
+Canon anchors: Sea/air/boarding action must stay physically clear (ship, range, weapon, consequence). Felix lost/found beats need aftermath. No Eden public identity reveal; 1980+mana naval tech realism.
+
 > STATUS (2026-12-01): the blocks below are expanded into chapter lines (section "Chapter lines 351-400") on the owner's order of 2026-12-01; these lines are NEW plan content written by the assistant and need the owner's review. Before a batch reaches ch 351 the Planner re-reads each line against the REAL text of arc 7. Style: style-pack.md only.
 
 Central question: can the sea hold when the land cannot?

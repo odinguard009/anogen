@@ -1,5 +1,7 @@
 # Arc 15: The Ledger of Souls (chapters 651-700). Dates: bible/timeline.md (wins).
 
+Canon anchors: Ledger war is proof/legal/political; burn Ledger 700 breaks debt system but not Void source. Keep 1980+mana institutions (records, radio, press, security) consistent.
+
 > STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 14 exists as real text and before ch 651 (rule E7). A thriller in plain words: one clear question per chapter (who is a puppet?). Style: style-pack.md only.
 
 Central question: who owns a person: a ledger, a god, or themselves?

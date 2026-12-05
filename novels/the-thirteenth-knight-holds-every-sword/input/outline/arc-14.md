@@ -1,5 +1,7 @@
 # Arc 14: Titanfall (chapters 601-650). Dates: bible/timeline.md (wins).
 
+Canon anchors: Titanfall is disaster response, not spectacle only. Lament fall 601 lands as loss/turning point. Engagement 637 is quiet after survival. No main-cast random death.
+
 > STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 13 exists as real text and before ch 601 (rule E7). Several fronts at once: each chapter stays in ONE place with one viewpoint; cut between fronts only at scene breaks. Style: style-pack.md only.
 
 Central question: what happens when the Wound answers back?

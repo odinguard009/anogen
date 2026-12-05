@@ -1,5 +1,7 @@
 # Arc 10: Heaven Gate, The Trial (chapters 426-450; a short arc by design). Dates: bible/timeline.md (wins).
 
+Canon anchors: Trial tests worthiness/cost only; no random power reveal. Lysette confession ch450 happens after decompression. Eden remains disguised publicly except planned reveal beats. 12 Pillars total; Eden is reincarnation of Emperor Melsche/leader of Thirteenth Vigil.
+
 > STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 9 exists as real text and before ch 426 (rule E7). The trial is argued in short plain claims, not riddles. Style: style-pack.md only.
 
 Central question: can he stay himself when his own blood says no?

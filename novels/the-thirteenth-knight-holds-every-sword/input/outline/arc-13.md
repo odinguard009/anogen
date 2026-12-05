@@ -1,5 +1,7 @@
 # Arc 13: The Pale (chapters 551-600). Dates: bible/timeline.md (wins).
 
+Canon anchors: seven-front war must track geography/logistics/supply; no teleport convenience unless established. All nine legions/Pillar fronts remain readable. Eden overpowered but constrained by secrecy/politics.
+
 > STATUS (2026-11-29): BLOCK OUTLINE. Expand to chapter lines after arc 12 exists as real text and before ch 551 (rule E7). Seven fronts, seven tactics: each front gets ONE plain rule the reader can say in a sentence. Style: style-pack.md only.
 
 Central question: can every nation march together once?

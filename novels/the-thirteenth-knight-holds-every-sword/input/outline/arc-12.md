@@ -9,7 +9,7 @@ Enemy: Vehra through Dragomira; the Aurelis crusade ("free Ashkar" means kill Ro
 RESOLUTION (ch 550): the crusade ends; Ashkar speaks for himself; Dragomira's last free act; Nihl's test passed and he joins. Cost: the Tutor fades further; Valerius now carries Vehra.
 HOOK (into arc 13): Vehra lives in Valerius; the coalition must march on the Pale with a friend who carries the enemy (htype: threat).
 
-Fixed anchors: 505 Ishani hosts Niveth; dream war 505-510 | 507 Ilune in the dream war | 515 Nihl's betrayal was a test; he joins | 520 Ashkar, through Rowan, denounces the Luminarch's false oracle | 530 Dragomira is Vehra's host | 532 Frost Hand succession hunt | 540 Dragomira refuses Vehra's last order and dies | 541 Eden closes her eyes | 545 Vehra jumps to Valerius | 546-550 shadowless cathedral | council of eight hosts at Solmarch.
+Fixed anchors: 505 Ishani hosts Niveth; dream war 505-510 | 507 Ilune in the dream war | 515 Nihl's betrayal was a test; he joins | 520 Ashkar, through Rowan, denounces the Luminarch's false oracle | 530 Dragomira is Vehra's host | 532 Frost Hand succession hunt | 540 Dragomira refuses Vehra's last order and dies | 541 Eden closes her eyes | 545 Vehra jumps to Valerius | 546-550 shadowless cathedral | council of eight hosts at Solmarch; Eden leads Void legion/Pillar host before the kneel (epic set piece, no main-cast death).
 
 Block 501-505 | Beat: the crusade marches; Aurelis wants to "free Ashkar". Ishani hosts Niveth (505). Payoff: Rowan's secret is known to the circle only.
 Block 506-510 | Beat: the dream war (puzzle): Ishani's domain; Ilune (507). Payoff: the crusade's vanguard sleeps through a battle.

@@ -60,7 +60,7 @@
     "Lance": "Squad",
     "Warrant": "Flicker (Unbind stage)",
     "Seed": "Omen (Unbind stage)",
-    "Ten Pillars": "Twelve Pillars total. Do not use Thirteen Pillars. Use 'opened Pillars' for those currently opened.",
+    "Ten Pillars": "Twelve Pillars total only. Use 'opened Pillars' for those currently opened; never add an extra pillar.",
     "retainer": "Pillar"
   },
   "monster_main_name": "Hushborn",

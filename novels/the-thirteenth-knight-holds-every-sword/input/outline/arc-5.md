@@ -9,7 +9,7 @@ Enemy: the Hierarch the Tidewright, who drains the strait to make a land bridge;
 RESOLUTION (ch 250): the Teeth hold; Thrennos and the Tidewright fall; Lord Marshal Gideon Valdis is dead and honoured; the kill-order is faced and Eden chooses to serve anyway; Felix's friendship is tested and kept. Cost: rumours of black knights reach every capital.
 HOOK (into arc 6): the counteroffensive across the Middle Sea is ordered; Rowan notices Clara forgot his nickname (htype: reveal).
 
-Fixed anchors: 205 the feather truth | 214 the kill-order | 222 "Hold." stops a routing company | 228 Clara replaced by a Veil on night patrol (the reader does not know yet) | 236 Felix's friendship began as an order from his father; strained, then healed | 240 Sixth Pillar Sefa | 247 Gideon dies holding the inner gate | 248 ten thousand black knights rise | 245-250 the drained strait.
+Fixed anchors: 205 the feather truth | 214 the kill-order | 222 "Hold." stops a routing company (epic hold line) | 228 Clara replaced by a Veil on night patrol (the reader does not know yet) | 236 Felix's friendship began as an order from his father; strained, then healed | 240 Sixth Pillar Sefa | 247 Gideon dies holding the inner gate | 248 ten thousand black knights rise | 245-250 the drained strait.
 
 Block 201-205 | Beat: postings read; Eden is a junior knight under the Wall Army; first Husk tide (203, flex). Payoff: the feather truth (205).
 Block 206-210 | Beat: life on the Wall; Kirana's fleet guards the sea side. Armor rotation (210). Payoff: the group becomes a real unit with its own post.

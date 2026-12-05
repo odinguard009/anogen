@@ -1,6 +1,6 @@
 # Arc 9: Heaven Gate, The Vault (chapters 401-425; a short arc by design). Dates: bible/timeline.md (wins).
 
-Canon anchors: Vault floors each give rule/cost/reveal. Mother-truth anchor lands at 425 (per series). 12 Pillars total roster only; no 13th Pillar. Unbind/skills obey no-permanent-price model.
+Canon anchors: Vault floors each give rule/cost/reveal. Mother-truth anchor lands at 425 (per series). 12 Pillars total roster only. Unbind/skills obey no-permanent-price model.
 
 > STATUS (2026-12-01): the blocks below are expanded into chapter lines (section "Chapter lines 401-425") on the owner's order of 2026-12-01; these lines are NEW plan content written by the assistant and need the owner's review. Before a batch reaches ch 401 the Planner re-reads each line against the REAL text of arc 8. The Vault is a different kind of story (a place with rules and a price): each floor has one plain rule the reader can say in one sentence (floor 4: take only what you can name the maker of; floor 5: no step is taken twice; floor 6: no shadows, so the Door will not open). Style: style-pack.md only.
 

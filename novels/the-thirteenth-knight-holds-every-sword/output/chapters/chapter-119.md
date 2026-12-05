@@ -1,711 +1,493 @@
-# Chapter 119: Same Direction
+# Chapter 119: False Account
 
-The delegates left on a wet morning.
+The first sitting ended the way it had lived: with paper, speeches, and the wrong lesson.
 
-Cars lined the palace road. Cloaks. Boxes. Servants running with papers they should have packed the night before.
+Eden stood at the back of the hall while the delegates gathered their coats and their certainty. The doors were open now. Guards held them. Clerks moved through the room collecting signatures that would become history by morning.
 
-Eden stood at the gate with the other guards and watched the first sitting end the way it had begun.
+The false account had already formed.
 
-Loud.
+He could hear it in pieces as people passed.
 
-A minister thanked Captain Durn, the palace guard captain Eden knew from the term's duty roster, for the palace's "unbroken protection."
+"The hall guard was strong this year."
+"Good discipline."
+"Quick response."
 
-Durn bowed.
+A minister from the river cities said the seating plan had been excellent. Another praised the ushers for keeping order. A third said the crown should be proud of how calm the city remained.
 
-Eden kept his face still.
+Calm.
 
-Unbroken protection.
+Eden thought of the marked cup. The cracked stone above the hall. The missing keys. The guard with the turned badge.
 
-Three poison cups. One dead servant. One sick delegate. Twelve marked cups in a side room.
+Calm was what the room looked like from the outside.
 
-The minister smiled like none of that had happened.
+No one mentioned the seam in the upper hall. No one mentioned the cup that had been passed and caught before it reached the wrong mouth. No one mentioned how close it had come to being worse.
 
-The delegates smiled back.
+The delegates had come, sat, spoken, and left with clean coats.
 
-People were good at that.
+That was what they would remember.
 
-The cars kept coming.
+That was the point of the work, he supposed.
 
-House crests. Painted doors. Guards in borrowed colours.
+If it looked easy, it meant no one had seen the edge.
 
-Every delegation left with the same story.
+Felix came to stand beside him with his satchel strap twisted and his hair flattened on one side.
 
-The palace had held.
-
-The danger had passed.
-
-The right people had been in the right rooms.
-
-Eden watched the stories roll away on wheels.
-
-He knew how many wrong rooms there had been.
-
-He knew how close some cups had come to mouths.
-
-He knew a seam in stone was still sitting above a hall.
-
-He knew the guard with the turned badge was still out there somewhere.
-
-He knew the wrong cups had been caught once.
-
-Once was not enough.
-
-He knew House Merrow's name sat on a bill in Ysolde's folder.
-
-He knew a boy had died on a road and a grey card had been left like a joke.
-
-None of that fit in a farewell speech.
-
-So it stayed out.
-
-The minister shook Okoru's hand.
-
-Okoru looked like he wanted to put the man in a river.
-
-He shook the hand anyway.
-
-The minister shook Lysette's hand too.
-
-"Fine work, young lady," he said.
-
-Lysette nodded.
-
-"Thank you," she said.
-
-Her face was polite.
-
-Her eyes were not.
-
-Eden saw it.
-
-The minister moved on.
-
-Lysette wiped her hand on her coat when he turned away.
-
-Felix saw that and almost choked.
-
-Eden looked at the gate.
-
-If he laughed, Durn would hear it.
-
-Durn heard everything.
-
-The captain walked down the line once, checked straps, checked faces, checked the gate.
-
-He stopped in front of Eden.
-
-"Good work," Durn said.
-
-Eden wasn't sure what work he meant.
-
-Standing. Watching. Not dying.
-
-"Yes, sir," Eden said.
-
-Durn moved on.
-
-Felix whispered, "He likes you."
-
-"He likes walls."
-
-"Same thing.
-
-Felix leaned close.
-
-"Did we protect them?" he asked.
-
-"We were there," Eden said.
-
-"That's not the same thing."
-
-"No."
-
-Felix nodded.
-
-He looked almost disappointed by the honesty.
-
-A clerk read names. A guard opened gates. A car rolled.
-
-Then another.
-
-Rowan stood a little ahead of them, holding his shield strap too tight.
-
-Clara stood beside him.
-
-Lysette was on the other side of the gate with her notebook.
-
-She was not looking at Rowan.
-
-Eden noticed because Rowan noticed.
-
-Rowan kept glancing over. Quick looks. Then away.
-
-Like he was checking whether rain had stopped.
-
-The last hill-city delegate climbed into his car.
-
-He looked pale.
-
-Alive, at least.
-
-Theodora watched him go with folded arms.
-
-Ysolde stood nearby, dry as paper.
-
-The minister gave one more speech.
-
-No one listened.
-
-Then it was done.
-
-The road emptied.
-
-The gate closed.
-
-The noise dropped.
-
-Captain Durn gave the order to stand down.
-
-Just like that.
-
-The first sitting was over.
-
-They walked back through the yard in loose pairs.
-
-Boots on wet stone. Belts unclipped. Shoulders down.
-
-It felt strange.
-
-For weeks they had counted doors and cups and faces.
-
-Now there was just school.
-
-Rowan kicked a pebble.
-
-It missed the drain and hit the wall.
-
-He tried to look like he meant it.
-
-Clara said, "You didn't."
-
-"I did."
-
-"No."
-
-Rowan sighed.
-
-He looked over at Lysette again.
-
-Lysette was writing in her notebook while walking.
-
-She did not look up.
-
-Rowan slowed until he was beside Eden.
-
-"Can I ask something?" he said.
-
-"You just did."
-
-"Another thing."
-
-"Go on."
-
-Rowan rubbed the back of his neck.
-
-"Why has Lysette not looked at me all term?"
-
-Eden looked at him.
-
-It was such a Rowan question.
-
-Big. Direct. No warning.
-
-"I don't know," Eden said.
-
-"She looks at you."
-
-Eden almost tripped.
-
-"She looks at everyone," he said.
-
-"No," Rowan said. "Not like that."
-
-Clara came up on Rowan's other side.
-
-"Not like what?" she asked.
-
-Rowan panicked.
-
-"Not like anything," he said.
-
-Clara narrowed her eyes.
-
-Eden kept walking.
-
-He was not touching that.
-
-Felix dropped back from ahead of them.
-
-"What's happening?" Felix asked.
-
-"Nothing," Eden and Clara said at the same time.
-
-Felix smiled.
-
-"That means something."
-
-Rowan groaned.
-
-They crossed into the school yard.
-
-The halls smelled like chalk again instead of smoke and perfume.
-
-Students ran. Someone shouted about a late essay. A first-year dropped a stack of books.
-
-Normal.
-
-Eden breathed it in.
-
-He had missed normal.
-
-Or the school's version of it.
-
-In the dorm corridor, Lysette finally closed her notebook.
-
-She looked at Rowan.
-
-Rowan froze.
-
-"You have soup on your collar," she said.
-
-Rowan looked down.
-
-There was soup on his collar.
-
-He looked betrayed by soup.
-
-"Oh," he said.
-
-Lysette walked past him.
-
-Rowan watched her go.
-
-Then he looked at Eden.
-
-"She looked at me," he said.
-
-"She did," Eden said.
-
-Rowan smiled.
-
-It was a stupid smile.
-
-A good one.
-
-Clara shook her head and handed Rowan a cloth.
-
-"Wipe your collar," she said.
-
-Rowan wiped his collar.
-
-The yard bell rang.
-
-Classes again.
-
-The circle drifted toward the hall.
-
-Felix bumped Eden's shoulder.
-
-"So," he said. "The delegates all went home thinking we saved them."
+"Well," Felix said. "We survived."
 
 "Yes."
 
-"And we know they were wrong."
+"And nobody knows."
 
 "Yes."
 
-Felix thought about that.
+Felix looked around the hall. "That feels unfair."
+
+"That feels normal."
+
+A group of delegates from the river cities passed them, laughing with relief. One of them clapped a guard on the shoulder and thanked him for a safe sitting.
+
+The guard looked confused and pleased.
+
+Felix watched them go.
+
+"They're all wrong," he said.
+
+"Yes."
+
+"Completely wrong."
+
+"Yes."
+
+Felix thought for a moment.
 
 "At least they're all wrong in the same direction," he said.
 
-Eden looked at him.
+Eden almost smiled.
 
-Then he laughed once.
+Almost.
 
-He couldn't help it.
+Lysette crossed the room with her folder pressed to her chest. She looked tired in the careful way she had, as if tiredness was something to be recorded and managed. She stopped in front of them.
 
-Felix looked proud.
+"Forms are done," she said.
 
-They went inside.
+"Already?" Felix asked.
 
-The first sitting was over.
+"Some of us work."
 
-The lies had gone home in good coats.
+"I work."
 
-And school was still school.
+"You narrate."
 
-For a few weeks, that was enough.
+Felix considered this. "Also work."
 
-The next days fell back into old shapes.
+Lysette's eyes moved past him to Rowan.
 
-Morning drills. Cold bread. Ink on fingers.
+Rowan was across the hall with Clara, helping stack chairs that no one had asked him to stack. He was laughing at something Clara said. Clara was not laughing, but she was listening.
 
-Eden sat in class and listened to teachers talk about old wars like they were neat.
-
-He wrote notes.
-
-He answered when called.
-
-He kept his head down.
-
-It should have been easy.
-
-His body still checked doors.
-
-Every time he walked into a room, his eyes went to the corners first.
-
-Window. Exit. Cup. Hands.
-
-He hated that he couldn't turn it off.
-
-Felix noticed once.
-
-"You're counting the room again," Felix said in the back row.
-
-"I'm sitting."
-
-"You're sitting in numbers."
-
-Eden looked at him.
-
-Felix tapped his own temple.
-
-"Same," he said.
-
-Then he went back to drawing a bad horse in the margin of his notes.
-
-The horse had fangs.
-
-Eden did not ask.
-
-Rowan had no trouble going back to normal.
-
-He fell asleep in history and woke up when the teacher said his name.
-
-Clara kicked his boot under the desk.
-
-Rowan sat up straight.
-
-"Yes," he said.
-
-The teacher stared.
-
-"I didn't ask a question yet," the teacher said.
-
-Rowan nodded.
-
-"Still yes," he said.
-
-The class laughed.
-
-Even Clara had to look away.
-
-Lysette wrote something down without smiling.
-
-But her shoulder shook once.
+Lysette looked away.
 
 Eden saw it.
 
-He looked back at his page.
+So did Felix, apparently, because he looked between them and wisely said nothing.
 
-The page was safer.
+That was rare enough to be impressive.
 
-At lunch they took the old table by the wall.
+Okoru gave the final order. The school group gathered at the side entrance. Cloaks. Bags. Names counted. The old routine.
 
-Not the end bench in the corner.
+Outside, the city had gone back to itself.
 
-Their table.
+Vendors shouted. Carts rolled. A tram bell rang in the distance. People moved through the streets with the easy selfishness of those who did not know how near a bad day had come.
 
-Rowan dropped his tray and stole bread from Felix.
+Eden breathed in cold air and felt his shoulders drop.
 
-Felix stole it back.
+The hall was behind him.
 
-Clara moved the salt out of Rowan's reach before he could ruin his soup.
+For now.
 
-Lysette set her books in a neat stack.
+The ride back to school was long and damp. Rain spotted the windows. Felix slept against the side of the car for twenty minutes, woke up, denied sleeping, and fell asleep again.
 
-Eden sat and let the noise wash over him.
+Rowan sat opposite Eden.
 
-No ministers.
+He watched the city pass for a while.
 
-No delegates.
-
-No marked cups.
-
-Just soup and bad jokes.
-
-It felt almost wrong.
-
-Like wearing soft shoes after boots.
-
-Eden kept waiting for a runner to come in.
-
-No runner came.
-
-He ate.
-
-The soup was too salty.
-
-He ate it anyway.
-
-Felix dropped his spoon and blamed the spoon.
-
-Rowan believed him.
-
-Clara did not.
-
-Lysette turned a page in her book and said, "It's a spoon."
-
-The argument ended.
-
-Eden watched them.
-
-This was the circle.
-
-Loud. Stupid. Warm.
-
-He had not known he needed it until the room got quiet.
-
-Felix leaned back on the bench.
-
-"I miss the palace food," he said.
-
-"No you don't," Clara said.
-
-"I miss being important."
-
-"You were never important."
-
-Felix put a hand to his heart.
-
-"Painful," he said.
-
-Rowan said, "I liked the guards."
-
-"You were a guard," Clara said.
-
-"I liked being a guard with a cape."
-
-"You didn't have a cape."
-
-"In my heart."
-
-Lysette looked up.
-
-"Please stop talking," she said.
-
-Rowan stopped.
-
-For ten seconds.
-
-Then he said, "Do you think they got home safe?"
-
-The table went quiet.
-
-Eden knew which they he meant.
-
-The delegates.
-
-The cars.
-
-The smiling lies.
-
-"Some did," Eden said.
-
-Rowan nodded.
-
-He accepted that.
-
-He always accepted what Eden said.
-
-That was a heavy thing.
-
-After lunch they had duty at the practice yard.
-
-No Assembly. No palace. Just school posts.
-
-Okoru made them run the line anyway.
-
-He shouted. They ran.
-
-Vesk watched from the side with an apple and said nothing.
-
-When Eden passed him, Vesk said, "Gate held."
+Then he said, "Can I ask something?"
 
 Eden looked at him.
 
-"Which one?"
+"Yes."
 
-Vesk shrugged.
+Rowan rubbed the back of his neck.
 
-He took a bite of apple.
+"Why hasn't Lysette looked at me all term?"
 
-That was all.
+The question landed with no warning.
 
-By evening the rain had stopped.
+Eden kept his face still.
 
-The yard stones dried in patches.
+Felix, somehow still asleep, snored once.
 
-Eden sat on the steps outside the dorm and watched first-years chase each other with wooden swords.
+Clara looked out the window very deliberately.
 
-The world looked easy from here.
+Eden chose his words.
 
-He knew it wasn't.
+"Maybe you should ask her," he said.
 
-But he let it look easy for a while.
+Rowan frowned. "I did ask. Not like that. I asked if she was mad."
 
-Lysette came out with a stack of papers.
+"And?"
 
-She stopped beside the steps.
+"She said no."
 
-"You're in the way," she said.
+Eden waited.
 
-Eden moved.
+Rowan looked more confused.
 
-She sat down one step above him anyway.
+"That's bad, isn't it?"
 
-They did not talk.
+Eden looked at the rain on the glass.
 
-She wrote.
+"Maybe," he said.
 
-He watched the yard.
+Rowan sat back.
 
-It was enough.
+He thought about that for the rest of the ride.
 
-When the bell rang for dinner, Rowan came out of the door behind them.
+Eden let him.
 
-"Food," he said.
+Some answers had to arrive in their own time.
 
-"Yes," Clara said from behind him. "That's what bells mean."
+Clara looked over then.
 
-Rowan grinned.
+She met Eden's eyes for a moment.
 
-He looked at Lysette.
+There was no question in her look. She knew. Maybe she had known before Rowan did.
 
-Lysette looked at her papers.
+She looked back out the window.
 
-Rowan looked at Eden and whispered, "Still no."
+The car rolled over wet stone.
 
-Eden stood up.
+Felix woke up when they hit a rut.
 
-"Soup collar," he said.
+"We're dead," he said.
 
-Rowan touched his collar at once.
+"We're in a car," Clara said.
 
-Felix laughed from the doorway.
+"Same thing."
 
-Lysette kept writing.
+He rubbed his face and looked around.
 
-But she was smiling now.
+"Are we home?"
 
-Just a little.
+"Almost."
 
-Eden saw it and looked away first.
+"Good. I need food."
 
-The circle went in to eat.
+"You always need food."
+
+"Yes. It's one of my strengths."
+
+Rowan managed a laugh.
+
+It was small, but it was there.
+
+The road climbed the last hill toward Hallowcrest.
+
+Eden saw the school walls first. Dark stone against a grey sky. Familiar. Solid.
+
+He had not realized how tired he was until he saw them.
+
+The gate guard waved them through.
+
+Home, for now.
+
+That evening the school gave them a meal and called it a welcome back.
+
+It was stew.
+
+Felix looked at it with deep feeling.
+
+"Beautiful," he said.
+
+"It's brown," Clara said.
+
+"Beautiful and brown."
+
+They ate in the lower hall with the rest of the year. The room was warm and noisy. People asked questions. Felix answered most of them. Rowan answered the ones about chairs.
+
+Lysette sat at the far end with her ledger.
+
+She wrote while eating.
+
+Eden watched her for a moment.
+
+She looked up, caught him, and looked back down.
+
+He looked away.
+
+Some things were not his to fix.
+
+After the meal Okoru gathered the hall group for a short debrief.
+
+It was not formal. It was Okoru leaning against a wall and pointing at people.
+
+"Good work," he said. "No one died. No one embarrassed me badly. Go sleep."
+
+Felix raised a hand. "I was embarrassed once."
+
+"That was normal," Okoru said.
+
+He pushed off the wall and walked away.
+
+That was the whole debrief.
+
+It was, somehow, enough.
+
+Eden walked back to the dorm with the others.
+
+The corridors were dim. The lamps flickered in the draft.
+
+Rowan walked beside Clara and said something about the chair count.
+
+Clara told him he had counted wrong.
+
+Rowan argued.
+
+Clara was right.
+
+Eden listened to them and felt something in his chest loosen.
+
+The circle was back.
+
+Bruised, tired, confused in places.
+
+Back.
+
+That mattered more than what the delegates believed.
+
+Later, when the dorm was quiet, Eden sat by the window and looked out at the yard.
+
+The bell tower stood dark against the sky.
+
+A few weeks ago he had watched the same tower and counted threats.
+
+Now he counted nothing.
+
+The sitting was done. The hall had held. The lies had gone home in good coats.
+
+He thought of Han's question in the ring.
+
+Who taught you to give ground.
+
+He thought of Valerius's eyes.
+
+He thought of the bracketed wall.
+
+Too many things were still open.
+
+But tonight the school was asleep.
+
+Felix snored in the next bed.
+
+Somewhere down the hall Rowan was probably still confused.
+
+Clara would be awake, knowing.
+
+Lysette would be writing.
+
+Eden rested his forehead against the cold glass.
+
+The false account would spread through the city by morning.
+
+Let it.
+
+The truth was heavier.
+
+He was used to carrying heavy things.
+
+He got up before dawn the next day and went to the yard.
+
+The cold helped. It always did.
+
+He ran the forms slowly, careful of the shoulder. Left hand. Right hand. Step. Turn. Breathe.
+
+No one watched.
+
+That was good.
+
+When the bell rang for breakfast he was already tired in a clean way.
+
+The week settled back into school shape.
+
+Classes. Drills. Bad soup. Felix talking through meals.
+
+The hall felt far away.
+
+It wasn't.
+
+The crack in the cellar was still there. The missing keys were still missing. The people who had made the false account possible were still walking around with clean hands.
+
+Eden knew that.
+
+But for a few days he let the school be school.
+
+He laughed once when Felix dropped a spoon into his own cup.
+
+He sat on the steps with Rowan and listened to him complain about boots.
+
+He watched Clara fix a strap without being asked.
+
+He watched Lysette write.
+
+Ordinary things.
+
+He kept them close.
+
+The next sitting would come.
+
+The hall would call them back.
+
+When it did, he would go.
+
+For now, he finished his breakfast and carried his own tray to the rack.
+
+That was enough.
+
+Hallowcrest looked smaller after the palace.
+
+That was strange, because it wasn't small. The walls were the same. The yard was the same. The bell tower still leaned a little in the wind.
+
+But after days of polished floors and sealed doors, the school felt almost honest.
+
+They carried their bags in through the gate.
+
+Students who had stayed behind called questions.
+
+"How was it?"
+"Boring?"
+"Did anyone faint?"
+
+"Yes," Felix said. "Rowan. Emotionally."
+
+"I did not," Rowan said.
+
+Clara handed her bag to him. "Carry this."
+
+Rowan took it.
+
+"See?" Felix said.
+
+Eden went to the dorm and put his bag down.
+
+The room was cold. The blanket was folded wrong. The desk still had his old notes on it.
+
+He sat on the bed and let the quiet come.
+
+The first sitting was over.
+
+The delegates had gone home with a story that would keep them comfortable.
+
+The seam had held.
+The cup had missed.
+The doors had stayed shut.
+
+He had a bruise on his shoulder and a knot in his back and no one knew why.
+
+That was the work.
+
+He lay back and stared at the ceiling.
+
+The plaster had a crack in one corner. He had never noticed it before.
+
+He noticed everything now.
+
+He noticed doors. Corners. Hands. Cups. The way a room breathed when too many people wanted different things.
+
+The hall had trained that into him deeper.
+
+For the first time in days, no one was counting on him to watch a door.
+
+The thought should have brought relief.
+
+It brought something else.
+
+A looseness. Like a fist opening after being held too long.
+
+His shoulder ached. His eyes burned.
+
+He let both happen.
+
+Sleep came fast.
+
+It did not last.
+
+He woke before dawn with the habit still in him, listening for footsteps that were not there.
+
+The school was quiet.
+
+He breathed out.
+
+Some habits took longer to end than danger did.
+
+He got up anyway.
+
+The yard was grey with early morning. A few older students were already running drills, breath smoking in the cold.
+
+Eden washed his face at the pump. The water bit.
+
+It helped.
+
+Felix stumbled out of the dorm ten minutes later with his shirt on inside out.
+
+"Why are you awake?" Felix asked.
+
+"Couldn't sleep."
+
+"That's a bad answer."
+
+"It's the one I have."
+
+Felix yawned. "The palace broke you."
+
+"The palace was fine."
+
+"You woke up before dawn."
+
+"I always wake up before dawn."
+
+Felix squinted at him. "That is also bad."
+
+They went to breakfast.
+
+The hall was loud with returned students and people who wanted stories. Eden sat at the end of the table and let Felix handle the talking.
+
+Felix was good at talking.
+
+He gave them a version with enough detail to sound true and not enough to be useful.
+
+Rowan ate three rolls and asked no more questions.
+
+Clara watched him with the patient attention of someone who had already chosen where to stand.
+
+Lysette came in late, sat two seats down, and opened her notebook.
+
+She did not look at Rowan.
+
+Rowan did not notice.
+
+Or maybe he noticed and did not know what to do with noticing.
+
+Eden ate his porridge and said nothing.
 
 The sitting was over.
 
-School had them back.
+The false account would spread.
 
-And for now, the biggest problem in the room was Rowan and soup.
+The real work would stay where it belonged.
 
-That night Eden cleaned his gear.
+In quiet rooms.
+On back walls.
+In the space between a bad thing and the people who never saw it.
 
-Belt. Boots. Knife.
+Eden could carry that.
 
-He put everything in order.
-
-The habit stayed even when the danger moved back.
-
-He sat on his bed and looked at the wall.
-
-For the first time in weeks, no one was waiting for a cup to turn bad.
-
-No delegate to walk.
-
-No hearing to stand behind.
-
-Just class tomorrow.
-
-Just drills.
-
-Just the same old stone halls.
-
-He should have slept well.
-
-He lay down and stared at the ceiling anyway.
-
-The quiet was strange after so much noise.
-
-Not bad.
-
-Just strange.
-
-He closed his eyes.
-
-Tomorrow he would wake up a student again.
-
-Rank eight.
-
-Back row.
-
-Ordinary.
-
-He could do ordinary.
-
-He was good at it.
-
-Before sleep took him, he heard Rowan laugh somewhere down the corridor.
-
-Then Clara's voice.
-
-Then Felix telling someone to shut up.
-
-The sounds moved through the stone like they belonged there.
-
-Maybe they did.
-
-Eden turned on his side.
-
-For the last weeks of term, the world could be small.
-
-Class. Yard. Bread. Noise.
-
-He would take it.
-
-He would keep the other things in his pocket.
-
-The seam. The cups. The name.
-
-Not gone.
-
-Just not tonight.
-
-He slept.
-
-For once, no board.
-
-No war.
-
-No name in the dark.
-
-Just sleep.
-
-He took it without asking why.
-
-Outside, the rain started again.
-
-Soft this time.
-
-It tapped the stone and kept going until the early morning came.
+He had been carrying it for years.

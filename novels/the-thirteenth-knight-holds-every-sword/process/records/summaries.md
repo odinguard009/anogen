@@ -568,3 +568,8 @@ hook: question | open: Eden's answer to snow question; Volkhovar courier/bridle 
 ## Ch 139 - Yes, Maybe
 Tue 25 Jan, PR 114. In an east-corridor confrontation Lysette presses Eden on where he stood in the snow; he gives "yes/maybe/near" non-answers, she steps back, and the distance becomes visible. Seraphine waits by records-room door with a blank route card.
 hook: question | open: blank route card; Lysette/Eden distance after snow question; who the card is for
+
+
+## Ch 140 - White Gap
+Wed 26 Jan, PR 114. Lysette borrows Rowan's stopwatch and reviews the north-steps replay: a white light stands where Eden stood, a grey gap where Corentin died. She realises Eden is the Thirteenth Vigil, writes nothing, and only looks at him across the hall.
+hook: reveal | open: Lysette knows Eden is Thirteenth Vigil but stays silent; what she does with the truth

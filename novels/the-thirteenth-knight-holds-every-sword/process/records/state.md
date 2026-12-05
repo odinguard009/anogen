@@ -1,11 +1,12 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 139 (Tue 25 Jan, PR 114)
+## After ch 140 (Wed 26 Jan, PR 114)
 
-- Eden Wren (19): failed to answer Lysette's snow question (yes/maybe/near); distance between them became visible.
-- Lysette Hollen (17): stepped back after non-answers; still carrying seventh-page suspicions.
-- Seraphine Aurenmark: waiting by records-room door with blank route card.
-- Threats: blank route card/pass; Lysette/Eden rift; Volkhovar courier = poison buyer = bridle man; Merrow case/river road; inward-badge firm; Belozerov probing Liora/mother gap; crowd blames Thirteenth.
+- Lysette Hollen (17): proved via north-steps replay that Eden is the Thirteenth Vigil (white light where he stood); said nothing, kept no written proof.
+- Eden Wren (19): noticed Lysette's look across hall; unaware how much she confirmed.
+- Rowan: lent stopwatch (comic beat).
+- Felix/Seraphine: shared a plain first laugh near hall pillar (F2 beat).
+- Threats: Lysette knows Eden's secret (silent); blank route card; Merrow case/river road; Volkhovar courier = poison buyer = bridle man; Belozerov probing Liora/mother gap; crowd blames Thirteenth.
 
 ## Next
-- Ch 140 onward per arc-3; obey process/records/knowledge.md and rules.
+- Ch 141 onward per arc-3; obey process/records/knowledge.md and rules.

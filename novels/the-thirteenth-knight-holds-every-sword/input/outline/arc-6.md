@@ -1,5 +1,7 @@
 # Arc 6: Across the Middle Sea (chapters 251-300). Dates: bible/timeline.md (wins). (arcs 5-7 section).
 
+Canon anchors: Thirteenth Vigil = 1 Eden + 12 Pillars (12 total). Eden is reincarnation of Emperor Melsche and leader; 12 Pillars obey Eden/Emperor. Unbind = chant+name, per-character base limit, no permanent price, grows by training/use. 1980+mana realism.
+
 > STATUS (2026-12-01): the blocks below are expanded into chapter lines (section "Chapter lines 251-300") on the owner's order of 2026-12-01; these lines are NEW plan content written by the assistant and need the owner's review. Before a batch reaches ch 251 the Planner (roles/planner.md) re-reads each line against the REAL text of arc 5, once it exists. Never write from a stale line. Style: style-pack.md only.
 
 Central question: can the south be taken back?

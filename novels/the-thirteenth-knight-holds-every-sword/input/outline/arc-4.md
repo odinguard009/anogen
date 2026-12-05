@@ -1,5 +1,7 @@
 # Arc 4: Argentine (chapters 151-200; Year 6 spring and graduation, 8 Feb to 26 June PR 114). Dates: bible/timeline.md (wins). POV: close third person (style-pack.md).
 
+Canon anchors: Thirteenth Vigil = 1 Eden + 12 Pillars (12 total). Eden is reincarnation of Emperor Melsche and leader; 12 Pillars obey Eden/Emperor. Unbind = chant+name, per-character base limit, no permanent price, grows by training/use. 1980+mana realism.
+
 > STATUS (2026-12-01): CHAPTER LINES (date | goal | conflict | payoff | hook | htype | pov | type | romance | comedy, `card:` for fights). Before a batch reaches ch 151 the Planner (roles/planner.md) re-reads each line against the REAL text of chapters 101-150, once those exist, so names, wounds and promises match what was written. Never write from a stale line (rule E7). Style, length (2000-2500 words) and words: style-pack.md and writer-guide.md only.
 
 Central question: who is Eden when he stops hiding?

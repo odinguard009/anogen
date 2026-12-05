@@ -1,5 +1,7 @@
 # Arc 5: The Teeth (chapters 201-250; first posting of the graduates). Dates: bible/timeline.md (wins). (arcs 5-7 section).
 
+Canon anchors: Thirteenth Vigil = 1 Eden + 12 Pillars (12 total). Eden is reincarnation of Emperor Melsche and leader; 12 Pillars obey Eden/Emperor. Unbind = chant+name, per-character base limit, no permanent price, grows by training/use. 1980+mana realism.
+
 > STATUS (2026-12-01): the blocks below are expanded into chapter lines (section "Chapter lines 201-250"). Before a batch reaches ch 201 the Planner (roles/planner.md) re-reads each line against the REAL text of arc 4, once it exists. Never write from a stale line (rule E7). Style: style-pack.md only.
 
 Central question: can they hold the narrowest place on Elysmar?

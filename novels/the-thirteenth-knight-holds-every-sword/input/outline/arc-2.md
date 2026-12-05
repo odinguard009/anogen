@@ -1,5 +1,7 @@
 # Arc 2: Lanterns and Ledgers (chapters 51-100; Year 5 spring, 8 Feb to 18 June PR 113). Dates: bible/timeline.md (wins). POV: close third person. Follows outline/arc-1.md.
 
+Canon anchors: Thirteenth Vigil = 1 Eden + 12 Pillars (12 total). Eden is reincarnation of Emperor Melsche and leader; 12 Pillars obey Eden/Emperor. Unbind = chant+name, per-character base limit, no permanent price, grows by training/use. 1980+mana realism.
+
 > STATUS (2026-11-29): COMPACT CHAPTER LINES. Every line has goal, conflict, payoff, hook, `htype` (hook type, rotated, checked by validate.py), pov and type; fights carry a `card:`. The writer builds the full scene card (engine/craft-skills.md) when drafting. Before a batch reaches this arc the Planner (roles/planner.md) re-reads each line against the REAL text of the chapters before it (names, wounds and promises must match) and fixes the line. Never write from a stale line (rule E7).
 
 Central question: who profits from the fear? Enemy: the Lanternhouse Compact (Ambrose Kell) selling unstable mana stones to the Ashen Crowns, and the Iron Faction (Archduke Halberg) pushing a war budget. Eden is overpowered; tension comes from the path (stay rank 8, protect the group, keep the Vigil unseen) and the price, never from a fake rescue. Labels **[Name]** at first use and whenever said; plain phrase after. Power first uses need a plain "what you see" sentence. Chapter words 2000-2500.

@@ -1,5 +1,7 @@
 # Arc 1: The Rooftop (chapters 1-50; Year 5 autumn term and Winter Rotation, Mon 2 Nov PR 112 to Mon 1 Feb PR 113). Rewritten whole 2026-11-26 (owner replan). Dates: bible/timeline.md (wins). POV: close third person (profile.md sections 3-4). Old drafts are archived and are not canon; nothing here refers to them. Every chapter is written fresh.
 
+Canon anchors: Thirteenth Vigil = 1 Eden + 12 Pillars (12 total). Eden is reincarnation of Emperor Melsche and leader; 12 Pillars obey Eden/Emperor. Unbind = chant+name, per-character base limit, no permanent price, grows by training/use. 1980+mana realism.
+
 Central question: can Eden stay unseen once someone insists on seeing him?
 Enemy: an Ashen Crowns cell (Embers, two grafted Crowns) fed by a Veil network; the Hush behind the Wall.
 RESOLUTION (ch 50): the Mawgate nest under the Wall is destroyed and the camp saved (Clara badly wounded, nobody of the group lost); the Ashen cell that hit the Ball is broken, Desmond Harrow dead, Ilsabet Rorke spared and gone; Eden is still officially rank 8 and unseen by the academy, but not by Lysette (her Witness saw white light where he stood) or Felix (who keeps the secret without asking). Eden and Lysette are real friends (roof dance 26, scarf 33); Felix holds his first relic.
@@ -155,4 +157,3 @@ Ch 50 | date: Fri 29 Jan to Mon 1 Feb | goal: the morning after: count the livin
 
 
 ---
-

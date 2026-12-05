@@ -1,5 +1,7 @@
 # Arc 7: The Void's Son (chapters 301-350). Dates: bible/timeline.md (wins). (arcs 5-7 section).
 
+Canon anchors: Thirteenth Vigil = 1 Eden + 12 Pillars (12 total). Eden is reincarnation of Emperor Melsche and leader; 12 Pillars obey Eden/Emperor. Unbind = chant+name, per-character base limit, no permanent price, grows by training/use. 1980+mana realism.
+
 > STATUS (2026-12-01): the blocks below are expanded into chapter lines (section "Chapter lines 301-350") on the owner's order of 2026-12-01; these lines are NEW plan content written by the assistant and need the owner's review. Before a batch reaches ch 301 the Planner re-reads each line against the REAL text of arc 6. Court scenes stay plain: every argument is one clear claim and one clear answer, no riddles. Style: style-pack.md only.
 
 Central question: is Eden a saviour or the cause?

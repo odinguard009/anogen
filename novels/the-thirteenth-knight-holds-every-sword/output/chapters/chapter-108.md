@@ -224,7 +224,7 @@ Rowan walked fast for half a block, then stopped and bent over with his hands on
 
 Eden stayed beside him and watched the street.
 
-A hand cart rolled past. A woman with a basket shouted at a boy who had stepped in a puddle. Normal market noise.
+A hand barrow rolled past. A woman with a basket shouted at a boy who had stepped in a puddle. Normal market noise.
 
 No one from the tea house came out.
 

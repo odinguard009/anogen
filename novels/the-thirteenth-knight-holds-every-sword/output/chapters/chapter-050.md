@@ -206,7 +206,7 @@ She didn't.
 
 "I don't know," she said. "Probably."
 
-They sat there. The camp moved around them. Soldiers carried things. Someone shouted an order. The smoke thinned. A supply cart rolled past with broken spears in the back.
+They sat there. The camp moved around them. Soldiers carried things. Someone shouted an order. The smoke thinned. A supply barrow rolled past with broken spears in the back.
 
 Neither of them moved.
 

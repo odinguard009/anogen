@@ -326,7 +326,7 @@ Felix leaned back. "So. Honor guard. We stand at the gate. We look serious. We d
 
 Eden ate his bread and let the noise pass over him. It was good noise. Ordinary. The kind that didn't need anything from him.
 
-Through the hall windows he could see the yard and the gate beyond it. A hand cart was coming in with boxes, probably programme papers and hall signs. Two guards walked beside it. Normal morning work.
+Through the hall windows he could see the yard and the gate beyond it. A hand barrow was coming in with boxes, probably programme papers and hall signs. Two guards walked beside it. Normal morning work.
 
 He thought about the list on the programme. Thirteen nations. Thirteen names. One of them was the name Lysette's thumb had pressed into the paper.
 

@@ -82,7 +82,7 @@ Eden nodded. "Keep them moving."
 
 ***
 
-The step was clear but the yard wasn't. More Husks came around the burning tents. Two Ashen Embers, terrorists, fired from behind a supply cart. Their rifles sparked and fouled in the mana haze. One terrorist threw the rifle down and pulled a blade.
+The step was clear but the yard wasn't. More Husks came around the burning tents. Two Ashen Embers, terrorists, fired from behind a supply barrow. Their rifles sparked and fouled in the mana haze. One terrorist threw the rifle down and pulled a blade.
 
 The first Ember terrorist came at Rowan fast. Rowan blocked, barely. The blade scraped along his sword and sparks jumped. He shoved back, slipped on ash, and caught himself.
 
@@ -96,7 +96,7 @@ The Ember swung again. Rowan parried high, stepped in, and drove his shoulder in
 
 The gold band on his wrist, [Oris], caught the firelight. Rowan didn't think. He didn't plan. He just swung, and the gold on his wrist answered.
 
-A burst of light came off the band. Gold, bright, hard, a flash that hit the Husk behind the Ember like a hammer. [Ithe]. The first time. The light punched through the Husk's chest and threw it back into the supply cart. The supply cart broke. The Husk didn't get up.
+A burst of light came off the band. Gold, bright, hard, a flash that hit the Husk behind the Ember like a hammer. [Ithe]. The first time. The light punched through the Husk's chest and threw it back into the supply barrow. The supply barrow broke. The Husk didn't get up.
 
 Rowan staggered. The cold hit him at once, a deep chill that went through his arms and into his chest. He dropped to one knee, gasping. His breath came out white.
 
@@ -110,7 +110,7 @@ Rowan staggered. The cold hit him at once, a deep chill that went through his ar
 
 "Because you did something stupid and bright. Stay still."
 
-The second terrorist came around the supply cart with a blade. Clara looked up. Rowan was still on one knee. She stood.
+The second terrorist came around the supply barrow with a blade. Clara looked up. Rowan was still on one knee. She stood.
 
 She put herself between the Ember and Rowan. She raised her hands and the green line came out of her palms, [Wyl], the healing light he knew she used to close wounds. But this time she pushed it forward, into the Husk that lurched up behind the Ember, into the grey.
 
@@ -164,7 +164,7 @@ Eden couldn't reach him. Not now.
 
 A shout came from the south wall. Not from the gate. From the fire.
 
-A conscript boy. Young, maybe fifteen, the one Eden had seen at the barracks window. He'd made it out of the barracks but not out of the yard. He was behind a burning supply cart, trapped between the fire and two Husks.
+A conscript boy. Young, maybe fifteen, the one Eden had seen at the barracks window. He'd made it out of the barracks but not out of the yard. He was behind a burning supply barrow, trapped between the fire and two Husks.
 
 Clara saw him.
 
@@ -182,7 +182,7 @@ She pulled her arm free. She ran back toward the fire, toward the boy, toward th
 
 "Clara!" Rowan's voice cracked. He tried to get up. His legs were still cold from the Ithe burst. He stumbled.
 
-Eden turned. He saw her running. He saw the boy behind the burning supply cart. He saw the two Husks closing in, one from the left, one climbing over the supply cart.
+Eden turned. He saw her running. He saw the boy behind the burning supply barrow. He saw the two Husks closing in, one from the left, one climbing over the supply barrow.
 
 He ran too. He hit the first Husk at full speed, shoulder into its ribs, and they both went down. He rolled, came up on top, and drove his blade into its chest. The Husk clawed at his arm. He pinned the wrist with his knee and stabbed again. It went still.
 
@@ -192,13 +192,13 @@ Clara got there first. She threw herself between them, hands up, green light fla
 
 The Husk shoved forward. Clara's boots slid in the ash. She went to one knee but kept her hands up.
 
-Eden was on his feet. He ran three steps, jumped the burning supply cart, and came down on the Husk's back. He locked his arm around its neck and pulled. The Husk thrashed. It clawed at his forearm. He held.
+Eden was on his feet. He ran three steps, jumped the burning supply barrow, and came down on the Husk's back. He locked his arm around its neck and pulled. The Husk thrashed. It clawed at his forearm. He held.
 
 "Clara, move!"
 
 She dropped the green line and rolled left. Eden drove his blade down through the top of the Husk's skull. It dropped under him.
 
-He stood up breathing hard. The boy was against the supply cart, eyes wide, mouth open, not making a sound.
+He stood up breathing hard. The boy was against the supply barrow, eyes wide, mouth open, not making a sound.
 
 "You good?" Eden asked.
 

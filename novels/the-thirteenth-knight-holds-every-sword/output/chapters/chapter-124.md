@@ -32,7 +32,7 @@ Felix swallowed his bread. "That's bad, right?"
 
 They were assigned by noon.
 
-The palace gate was already crowded when Eden arrived with the school group. Rain had fallen earlier and left the stone dark. Carriages and city cars idled in a slow line. Guards checked papers under the overhang. Clerks shouted names over other names. Everyone looked as if they had been called back from somewhere warmer.
+The palace gate was already crowded when Eden arrived with the school group. Rain had fallen earlier and left the stone dark. Cars and hired cars idled in a slow line. Guards checked papers under the overhang. Clerks shouted names over other names. Everyone looked as if they had been called back from somewhere warmer.
 
 The chief usher stood at the front with a list on a board and a voice made for turning names into offences.
 
@@ -358,7 +358,7 @@ Felix nodded, took that in, and did not make a joke.
 
 That, more than the plan, made Eden uneasy.
 
-They walked out into the rain-dark courtyard. The palace lamps were on. Guards shouted names. Carriages rolled. Life moved over the problem as if moving was the same as solving.
+They walked out into the rain-dark courtyard. The palace lamps were on. Guards shouted names. Cars rolled. Life moved over the problem as if moving was the same as solving.
 
 Eden kept the shape of the bracket in his head.
 

@@ -24,7 +24,7 @@ On the far side, across twenty feet of nothing, there was another stone ledge an
 
 In the middle of the water, something floated.
 
-It was bloated and pale, the size of a hand cart, its skin stretched tight over shapes that moved underneath. A Choir node. Eden had never seen one up close. He wished he still hadn't.
+It was bloated and pale, the size of a hand barrow, its skin stretched tight over shapes that moved underneath. A Choir node. Eden had never seen one up close. He wished he still hadn't.
 
 It didn't move. It didn't make a sound. But the silence in the room had weight to it, the same heavy silence as the wall above, pressed down into stone and water.
 

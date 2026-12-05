@@ -1,6 +1,6 @@
 # Chapter 21: Crooked
 
-Ball-invitation week hit the academy like weather. It came in on Monday morning and by second bell there was no escaping it. People asked in hallways. People asked at lunch. People asked in the middle of drill, which Okoru shut down with a look that could have stopped a hand cart.
+Ball-invitation week hit the academy like weather. It came in on Monday morning and by second bell there was no escaping it. People asked in hallways. People asked at lunch. People asked in the middle of drill, which Okoru shut down with a look that could have stopped a hand barrow.
 
 Eden kept his head down and his answers short.
 

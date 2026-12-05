@@ -1,8 +1,8 @@
 # Chapter 106: Two Piles
 
-Ysolde's office smelled of paper and old tea.
+Ysolde shut the office door with her heel and dropped the case file on the desk.
 
-Eden sat in the chair by the wall and watched her sort the poison case into two piles.
+Eden took the chair by the wall. She was already sorting the poison case into two piles, fast and silent, as if anger had a filing system.
 
 The left pile got the cup shard, the physician note, and the servant's coat cord. The right pile got the white card.
 

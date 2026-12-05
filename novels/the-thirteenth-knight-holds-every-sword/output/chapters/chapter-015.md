@@ -80,7 +80,7 @@ He turned left instead, away from the river, into the market streets.
 
 He almost smiled. He didn't.
 
-The market streets were crowded and loud. Stalls sold bread, vegetables, fish on ice, cheap boots, second-hand coats. People moved in every direction. A man pushed a hand cart full of oranges. Two children ran past with a paper kite between them. The smell was bread and smoke and river water.
+The market streets were crowded and loud. Stalls sold bread, vegetables, fish on ice, cheap boots, second-hand coats. People moved in every direction. A man pushed a hand barrow full of oranges. Two children ran past with a paper kite between them. The smell was bread and smoke and river water.
 
 Lysette stayed close. Her eyes moved over everything, the stalls, the faces, the alleys. She was doing her Committee look, the one that pretended to be casual and wasn't.
 

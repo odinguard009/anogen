@@ -1,6 +1,6 @@
 # Chapter 12: Lunch
 
-The stables behind the east yard smelled of hay, old leather, and the fine dirt that horses had left behind. There were no horses in the school stables most days. The stalls were used for storage now, for practice gear and folded nets and the spare wheels from the grounds hand carts. The smell stayed anyway.
+The stables behind the east yard smelled of hay, old leather, and the fine dirt that horses had left behind. There were no horses in the school stables most days. The stalls were used for storage now, for practice gear and folded nets and the spare wheels from the grounds hand barrows. The smell stayed anyway.
 
 Eden sat on an overturned bucket with his back against the stall door and a piece of bread in his hand. He had not eaten it yet. He was looking at the way the light came through the slats in the wall and made lines across the floor.
 

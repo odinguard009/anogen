@@ -24,7 +24,7 @@ Okoru turned his head. "Rowan."
 
 "Yes."
 
-The circle stood in the service yard behind the palace kitchens, out of the way of the real guard lines. Morning light came down between the high walls and made pale squares on the stone. The place smelled of bread, soap, and horse from the stable lane beyond the wall. A hand cart rolled past with folded table cloths. A clerk followed it with a board under his arm and a face full of worry.
+The circle stood in the service yard behind the palace kitchens, out of the way of the real guard lines. Morning light came down between the high walls and made pale squares on the stone. The place smelled of bread, soap, and horse from the stable lane beyond the wall. A hand barrow rolled past with folded table cloths. A clerk followed it with a board under his arm and a face full of worry.
 
 Okoru had brought them early on purpose.
 

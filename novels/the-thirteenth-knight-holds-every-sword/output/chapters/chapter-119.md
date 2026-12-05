@@ -96,7 +96,7 @@ Okoru gave the final order. The school group gathered at the side entrance. Cloa
 
 Outside, the city had gone back to itself.
 
-Vendors shouted. Carts rolled. A tram bell rang in the distance. People moved through the streets with the easy selfishness of those who did not know how near a bad day had come.
+Vendors shouted. Barrows rolled. A tram bell rang in the distance. People moved through the streets with the easy selfishness of those who did not know how near a bad day had come.
 
 Eden breathed in cold air and felt his shoulders drop.
 

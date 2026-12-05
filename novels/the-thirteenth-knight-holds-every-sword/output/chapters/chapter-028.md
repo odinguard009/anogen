@@ -2,7 +2,7 @@
 
 Eden took the veinline train north alone on Saturday morning, which was exactly how he wanted it.
 
-The station at Halewick was loud and bright, full of holiday travellers and luggage carts and people shouting at each other across the platform. Eden found his seat in the third carriage, put his bag overhead, and sat by the window while the engine hummed through the floor and the vein-steel rails gave off a faint blue sheen in the morning light.
+The station at Halewick was loud and bright, full of holiday travellers and luggage trolleys and people shouting at each other across the platform. Eden found his seat in the third car, put his bag overhead, and sat by the window while the engine hummed through the floor and the vein-steel rails gave off a faint blue sheen in the morning light.
 
 The train pulled out. The city slid away. The fields took its place, brown and white with early winter.
 
@@ -108,7 +108,7 @@ The Duke put down his spoon. "How many?"
 
 "Armed?"
 
-"Pistols. Old ones. They're stopping the supply cart."
+"Pistols. Old ones. They're stopping the supply barrow."
 
 The Duke looked at Eden. Eden looked at the Duke.
 
@@ -124,7 +124,7 @@ They finished the soup.
 
 The four men on the pass road were cold, bored, and not as dangerous as they thought they were.
 
-They had a rope stretched across the road between two fence posts and a hand cart turned on its side for cover. One of them sat on the hand cart smoking. Two others stood by the rope. The fourth leaned against a tree with a pistol in his hand, watching the road with the look of a man who wished something would happen.
+They had a rope stretched across the road between two fence posts and a hand barrow turned on its side for cover. One of them sat on the hand barrow smoking. Two others stood by the rope. The fourth leaned against a tree with a pistol in his hand, watching the road with the look of a man who wished something would happen.
 
 Something happened.
 
@@ -174,9 +174,9 @@ Bertram smiled. That was all. He just stood there in his muddy boots with his ha
 
 The man put the pistol down.
 
-"Look," he said. "We just wanted the supply cart."
+"Look," he said. "We just wanted the supply barrow."
 
-"The supply cart?" the Duke asked.
+"The supply barrow?" the Duke asked.
 
 "Yeah."
 

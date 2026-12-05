@@ -2,7 +2,7 @@
 
 The storm came in slow, the way bad things usually did on the Wall.
 
-By afternoon the sky had gone flat and white, the kind of white that wasn't clouds but the absence of anything else. The wind dropped. The birds that hadn't already left went quiet. Even the camp dogs stopped barking and crawled under the supply carts with their noses tucked into their tails.
+By afternoon the sky had gone flat and white, the kind of white that wasn't clouds but the absence of anything else. The wind dropped. The birds that hadn't already left went quiet. Even the camp dogs stopped barking and crawled under the supply barrows with their noses tucked into their tails.
 
 Okoru looked at the sky, looked at the men, and said, "Double watch tonight. Nobody sleeps through the bell."
 

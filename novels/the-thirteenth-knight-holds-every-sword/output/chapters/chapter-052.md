@@ -212,7 +212,7 @@ Felix nodded slowly. "That was a plain answer."
 
 They walked back down through the market road because it was the long way and Eden wanted the long way. He wanted to see the streets. He wanted to see what else had the red flame on it.
 
-Lanternhouse signs were everywhere. On a lamp shop. On a hand cart. On a little booth near the fountain where a woman in a red vest was handing out leaflets to anyone who walked past.
+Lanternhouse signs were everywhere. On a lamp shop. On a hand barrow. On a little booth near the fountain where a woman in a red vest was handing out leaflets to anyone who walked past.
 
 Felix took one. Eden took one.
 

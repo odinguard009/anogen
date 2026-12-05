@@ -390,7 +390,7 @@ Felix watched her go. "She's scary."
 
 Eden almost smiled.
 
-They reached the gate post and took their places. The yard below was grey with rain. Guards moved through it in cloaks. A supply cart rolled by. Someone laughed.
+They reached the gate post and took their places. The yard below was grey with rain. Guards moved through it in cloaks. A supply barrow rolled by. Someone laughed.
 
 Normal evening.
 

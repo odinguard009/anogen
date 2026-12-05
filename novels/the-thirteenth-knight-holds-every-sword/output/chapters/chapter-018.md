@@ -22,7 +22,7 @@ Eden watched him for two streets. The man's boots were wrong for the lower city.
 
 Eden fell back another ten paces and let the man stay between them.
 
-Rowan stopped at a corner to buy an apple from a hand cart. He bit into it, juice running down his thumb, and looked around the square with the happy, open expression of someone who thought the world was a good place.
+Rowan stopped at a corner to buy an apple from a hand barrow. He bit into it, juice running down his thumb, and looked around the square with the happy, open expression of someone who thought the world was a good place.
 
 The man in the brown coat stopped at a lamp post across the street. He took out a cigarette he didn't light. He looked at Rowan.
 

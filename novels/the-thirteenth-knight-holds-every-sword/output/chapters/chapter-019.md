@@ -198,37 +198,49 @@ Eden saw it before anyone else. He saw the way the oven door bulged. He saw the 
 
 He moved.
 
-He didn't think about it. He stepped in front of the oven, between it and the rest of the room, and called **[Exa]** from the shadow at his feet. The lance came up fast. The wings opened, black and wide, folding out in front of him like a wall.
+He didn't think about it. He grabbed the nearest prep table by its edge and heaved it over onto its side, metal legs screaming across the stone.
+
+"Down!" he shouted.
+
+Clara yanked Rowan by the collar. Seraphine pulled Felix behind the counter. Lysette dropped behind the flour sacks with her form clutched to her chest.
 
 The oven door blew.
 
-The blast hit the wings and broke. Heat and smoke and grease went sideways, up, into the stone above, everywhere except forward. The wings took it. Eden held them. The sound was huge, a bang that shook the pans on the hooks and knocked a bowl off the counter.
+The blast hit the overturned table and broke. Heat and smoke and grease went sideways, up, into the stone above, everywhere except straight across the room. The table screeched back an inch under the force. Eden threw his shoulder behind it and held.
+
+The sound was huge, a bang that shook the pans on the hooks and knocked a bowl off the counter.
 
 Then it was over.
 
 The smoke cleared. The oven door hung off one hinge. The ceiling was black. The kitchen smelled like burnt fat and bad decisions.
 
-Everyone was on the floor. Clara had pulled Rowan down. Seraphine had pulled Felix. Lysette was behind the counter with her form clutched to her chest.
+Everyone was on the floor behind something.
 
-Eden stood in front of the oven with nothing in his hands. **[Exa]** was gone, back in the shadow, before anyone looked up.
+Eden stood up from behind the overturned table, ears ringing, one sleeve singed at the cuff.
 
 "Everyone all right?" he said.
 
-They stared at him. They stared at the oven. They stared at him again.
+They stared at him. They stared at the table. They stared at the ruined oven.
 
 "How did you—" Clara started.
 
-"I moved left," Eden said. "The blast went right. Lucky."
+"Table," Eden said.
 
-"That was not luck," Clara said. "That was—" She stopped. She looked at the oven door, hanging off its hinge. She looked at the black mark on the ceiling. "You were right in front of it."
+Clara looked at the heavy steel table on its side, then at him. "You moved that."
 
-"I stepped aside."
+"It moved."
 
-"Very fast."
+"You moved it."
 
-"I'm a fast stepper."
+Eden brushed ash off his sleeve. "Fast stepper."
 
-Clara did not look convinced. But she looked at him, then at the others checking themselves for burns, and she let it go.
+Clara did not look convinced. She looked at the overturned table again, then at the blackened oven door, then at him.
+
+Her eyes narrowed.
+
+But the others were coughing, checking sleeves and hair for burns, and the moment passed before she could pin it down properly.
+
+For now, she let it go.
 
 Lysette stood up slowly. She brushed grease off her form with two fingers. She looked at the oven. She looked at the ceiling. She looked at her form, which was now spotted with grease in three places.
 

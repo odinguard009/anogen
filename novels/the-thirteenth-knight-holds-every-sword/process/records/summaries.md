@@ -543,3 +543,8 @@ hook: reveal | open: Belozerov fishing for Liora/Eden link; Valerius knows more 
 ## Ch 134 - Fifty Sleeping
 Tue 18 Jan, PR 114. Eden dreams of a board with fifty sleeping knights (49 sleeping + Gorrath awake, who says count is off by one) and keeps the number. Morning brings a city runner: nameless body in lower-city dye lane with a Volkhovar delegate seal in his pocket.
 hook: reveal | open: Volkhovar seal planted or real; who is dead man; fifty-sleeping-knights meaning; Belozerov pressure continues
+
+
+## Ch 135 - Things Not Said
+Wed 19 Jan, PR 114. Eden traces the Volkhovar seal copy to House Merrow clerk Pell and the second funicular car's river-road run; Ysolde files the name in the overfull "Things Not Said" drawer. Felix carries Seraphine's notebook without being asked. Assembly is recalled for emergency sitting.
+hook: threat | open: Merrow/Pell seal road; emergency Assembly sitting; what lie is coming

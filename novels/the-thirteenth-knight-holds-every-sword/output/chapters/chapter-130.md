@@ -4,23 +4,21 @@ The usher blamed a boy.
 
 That was the first mistake.
 
-The second was the boy.
+The boy was the second.
 
-"There," the usher said, pointing at the list. "Runner. Red cap. He took them."
+Eden came into the side corridor to find Okoru standing over the usher's desk with the key ledger open and his patience gone. The usher, thin and offended by the morning, jabbed a finger at a line of writing.
 
-Okoru looked at the list.
+"There," he said. "Runner. Red cap. He took them."
 
-"What name?"
-
-The usher squinted.
+Okoru looked at the name.
 
 "Bram."
 
 "Full name?"
 
-"Just Bram."
+The usher hesitated. "Just Bram."
 
-Okoru stared at him.
+Okoru stared at him long enough for the answer to feel smaller.
 
 "You wrote down one name."
 
@@ -28,69 +26,51 @@ Okoru stared at him.
 
 "It's half a name."
 
-The usher held his ground.
-
-"He was here. Red cap. Small. Fast."
+The usher lifted his chin. "He was here. Red cap. Small. Fast."
 
 Eden stood behind Okoru and said nothing.
 
-He had been in the hall all day.
-
-There had been no runner in a red cap.
+He had been in the hall all morning. He had watched the doors, the benches, the runners, the clerks. There had been no boy in a red cap.
 
 There had been a pigeon.
 
-It had flown in through the upper window and sat on the rail for ten minutes before a guard chased it out.
+It had come in through the upper window and spent ten minutes sitting on the rail like it owned the building until a guard chased it out with a broom.
 
 The pigeon had been grey.
 
-Not red.
+Felix, leaning in the doorway, caught Eden's eye.
 
-Eden looked at Felix.
-
-Felix was already thinking it.
-
-Felix mouthed, *pigeon?*
+He mouthed, *pigeon?*
 
 Eden looked away.
 
-Okoru said, "Show me this Bram."
+"Show me this Bram," Okoru said.
 
-The usher led them to the side corridor.
-
-He pointed at a bench.
+The usher led them down the corridor with the confidence of a man walking toward his own embarrassment. He stopped at a bench near the service passage.
 
 "He sat there."
 
 "No one sat there," Eden said.
 
-The usher turned.
-
-"You were watching every bench?"
+The usher turned on him. "You were watching every bench?"
 
 "Yes."
 
-The usher opened his mouth.
+The answer came out too easily.
 
-Closed it.
+The usher opened his mouth and found nothing useful inside it.
 
-Okoru rubbed his face.
-
-"Describe him again," Okoru said.
+Okoru rubbed his face. "Describe him again."
 
 "Small. Red cap. Quick."
 
 "Like a bird," Felix said.
 
-The usher nodded.
-
 "Yes. Quick like—"
 
-He stopped.
+The usher stopped.
 
-Felix waited.
-
-The guard who had chased the pigeon walked by.
+A guard came down the corridor carrying a broom.
 
 "Looking for the bird?" he asked.
 
@@ -98,17 +78,17 @@ Okoru looked at him.
 
 "What bird?"
 
-"Pigeon. Grey one. Got in this morning. Sat on the rail."
+"Pigeon. Grey one. Got in this morning. Sat on the rail. Mean little thing."
 
-The guard walked on.
+The guard kept walking.
 
-Silence.
+The corridor went quiet.
 
 Okoru looked at the usher.
 
 The usher looked at the floor.
 
-Felix put a hand over his mouth.
+Felix put a hand over his mouth and failed to hide the laugh in his shoulders.
 
 "A grey pigeon," Okoru said.
 
@@ -120,35 +100,23 @@ Felix put a hand over his mouth.
 
 He was not sorry.
 
-Okoru took the list from the usher.
+Okoru took the ledger, crossed out Bram with one hard line, and wrote nothing in the empty space.
 
-He crossed out Bram.
+"Three keys," he said. "Still missing. No boy. No pigeon. No answer."
 
-He wrote nothing in its place.
+The usher fled.
 
-"Three keys," Okoru said. "Still missing. No boy. No pigeon. No answer."
+Felix waited until he was gone and then laughed.
 
-The usher left.
+Eden let him. The morning deserved one honest thing.
 
-Fast.
-
-Felix waited until he was gone.
-
-Then he laughed.
-
-He tried not to.
-
-He failed.
-
-Eden let him.
-
-It was that kind of morning.
-
-After the pigeon, they counted doors.
+After that they counted doors.
 
 All of them.
 
-Eden went with Okoru.
+Eden went with Okoru through the hall while it was still empty. The chairs were stacked at the sides. The delegates' table sat bare. Morning light came through the high windows and made the stone look calm.
+
+It was not calm.
 
 Service door.
 
@@ -174,135 +142,117 @@ Cellar.
 
 Locked.
 
-Six locks.
-
-All shut.
-
-No missing lock.
-
-Just missing keys.
+Six locks. Six bolts. No broken metal. No forced wood.
 
 That was worse.
 
-A broken lock you could see.
+A broken lock was a story. A missing key was a plan.
 
-A missing key you couldn't.
+Eden crouched by the cellar door and looked at the keyhole.
 
-Eden knelt by the cellar door.
+No scratches. No fresh marks. The metal smelled faintly of old oil.
 
-The keyhole was clean.
-
-No scratches.
-
-No fresh marks.
-
-He leaned close.
-
-Old oil smell.
-
-Metal.
-
-Nothing else.
-
-He stood.
-
-"Nobody forced it," he said.
+"No one forced it," he said.
 
 "No," Okoru said.
 
-"So they have a key. Or they will."
+"So either they have a key, or they're waiting to use one."
 
-Okoru didn't answer.
+Okoru did not answer.
 
 He didn't need to.
 
-Eden checked the side left door.
+They checked the service door next. Clean lock. Clean frame. The side left the same. The side right. Every lock in the hall looked innocent.
 
-Same.
+"Who had access?" Eden asked.
 
-Clean lock.
+"Steward. Head usher. Me. One spare in the box."
 
-No damage.
+"Where's the box?"
 
-The side right.
+"Steward's office."
 
-The main.
+"Locked?"
 
-The service.
+Okoru gave him a tired look. "Yes."
 
-All clean.
+"Was it locked this morning?"
 
-Someone had not broken in.
+"Yes."
 
-Someone had walked in.
+Eden looked down the line of doors.
 
-Or was planning to.
+Someone had not broken into this hall.
 
-He thought about the steward's office.
+Someone had prepared it.
 
-The key box.
+The steward's office was down a narrow stair behind the records room. Okoru sent for him and got a man in a grey vest with sweat already showing at his collar.
 
-Copied keys.
+"The key box?" Okoru asked.
 
-A clean lock and a dirty plan.
+"Locked. Always locked."
 
-Okoru watched him work.
+"Show me."
 
-"You check locks like you check people," Okoru said.
+The steward led them in. The office was small and overfilled with paper. The key box hung on the wall behind the desk, iron, heavy, scratched around the keyhole.
 
-"How's that?"
+It was locked.
 
-"Too close."
+The steward produced his ring with shaking hands and opened it.
 
-Eden stepped back from the service door.
+Empty hooks. Empty hooks. Three empty hooks.
 
-"People complain less."
+He stared at them as if staring might make metal grow.
 
-Okoru made a sound.
+"They were there," he said.
 
-Almost a laugh.
+"When?"
 
-"Go up," he said. "You'll scare the chairs." 
+"This morning."
 
-Okoru pulled on the cellar door.
+Okoru looked at Eden.
 
-It held.
+Eden looked at the box.
 
-"Still locked," he said.
+No damage. No bent hinge. No sign of force.
 
-"Today," Eden said.
+A clean lock.
 
-Okoru looked at him.
+A clean theft.
 
-"That's the spirit."
+"Who else has a key to this box?" Okoru asked.
 
-They went back up.
+"Only me."
 
-The hall was being set for the afternoon.
+Only.
 
-Chairs. Water. Papers.
+Eden hated that word.
 
-Eden counted the chairs.
+Okoru closed the box.
 
-Thirteen.
+"Change the locks," he said.
 
-Same as before.
+"That takes days."
 
-He counted the lamps.
+"Then start today."
 
-Twelve.
+The steward nodded too fast and hurried out.
 
-All lit.
+Felix waited until the man was gone. "So the keys were stolen from a locked box with no damage."
 
-Good.
+"Yes."
 
-Lysette was at the record table.
+"That's annoying."
 
-She looked up.
+"That's bad," Eden said.
 
-"Pigeon?" she asked.
+Felix accepted the correction.
 
-Eden stopped.
+Back in the corridor, Lysette was at the records table with papers spread around her.
+
+"Pigeon?" she asked when Eden passed.
+
+He stopped.
 
 "How do you know?"
 
@@ -310,55 +260,29 @@ Eden stopped.
 
 "That was fast."
 
-"Bad news is fast."
+"Bad news moves."
 
 "It wasn't bad news."
 
-"A missing key is bad news."
+"A missing key is bad news," she said.
 
 True.
 
-Eden looked at the table.
+He was still standing there when Seraphine came in from the side passage.
 
-"The doors are locked," he said.
+She had a card in her hand.
 
-"All of them?"
+Plain white. No seal. No house mark.
 
-"All the ones I could count."
-
-She nodded.
-
-She wrote something.
-
-He didn't ask what.
-
-Seraphine passed the table.
-
-She was carrying a card.
-
-Plain white.
-
-No seal.
-
-No mark.
-
-She looked at it.
-
-Frowned.
-
-Eden watched.
-
-She turned the card over.
+She looked at it, frowned, and turned it over.
 
 Blank.
 
-She showed it to Okoru.
+She brought it to Okoru.
 
-Okoru looked.
+"Where did you get this?" he asked.
 
-"Where did you get this?"
-
-"It was on the bench," Seraphine said.
+"On the bench near the side corridor," Seraphine said.
 
 "Whose?"
 
@@ -370,61 +294,21 @@ She shook her head.
 
 "No number."
 
-Eden looked at the card.
+Eden watched her hand as she gave it over. Her fingers closed once, tight, then opened.
 
-Seraphine always had numbers.
+Seraphine always had numbers. Seat numbers, line numbers, counts. A card with no number bothered her in a way she would never admit.
 
-Seat numbers. Count numbers. Card numbers.
-
-A card with no number was wrong.
-
-Okoru took it.
-
-He turned it in his hand.
-
-Nothing.
+Okoru turned the card in his hand. Nothing.
 
 He put it in his pocket.
 
 "Go back to post," he said.
 
-Seraphine went.
+Seraphine passed Eden on the way out.
 
-She passed Eden.
-
-Her face was still.
-
-But her hand had closed once.
-
-Tight.
-
-Then opened.
-
-Eden watched her go.
-
-A card with no number.
-
-A bench.
-
-No name.
-
-He didn't like it.
-
-He caught up to her near the side corridor.
-
-"Seraphine."
+"Where on the bench?" he asked.
 
 She stopped.
-
-She didn't turn right away.
-
-When she did, her face was the same as always.
-
-Calm. Sharp. Tired of everyone.
-
-"Yes?"
-
-"The card," he said. "Where on the bench?"
 
 "Left side. Near the wall."
 
@@ -432,155 +316,45 @@ Calm. Sharp. Tired of everyone.
 
 "Face down."
 
-Eden thought.
+She looked at him for a moment.
 
-Face down meant someone put it there on purpose.
+"You're doing the counting thing," she said.
 
-Or someone dropped it and didn't care.
+"It's not a thing."
 
-"Did you touch anything else?"
+"It is."
 
-"No."
+She left before he could answer.
 
-"Did you see anyone near the bench?"
+A blank card. Face down. No name. No number.
 
-"No."
+Eden kept it in his head with the keys.
 
-She looked at him.
+The afternoon sitting came and went under the same heavy calm.
 
-"You're doing the thing," she said.
+Delegates argued over bridge tolls and pretended it was principle. Cups were poured. Papers moved from hand to hand. The chief usher recovered some of his dignity by insulting a clerk's handwriting.
 
-"What thing?"
+Eden took his post at the back wall and watched the room by pieces.
 
-"The counting thing. The face thing."
+The service door.
 
-"That's not a thing."
+The side left.
 
-"It is. You do it when something is wrong."
+The cellar stair.
 
-Eden said nothing.
+The gallery.
 
-Seraphine looked down the corridor.
+Lysette sat at the records table with her pen moving. Once she looked up, found Eden, and looked at the service door. Then she bent her head again.
 
-"Felix said it was a pigeon," she said.
+She was counting too.
 
-"Yes."
+The grey-coat man sat in the gallery and read a book. He turned pages slowly. He never looked at the doors.
 
-"Was it?"
+Maybe that meant nothing.
 
-"The boy was a pigeon."
+Eden had learned not to trust maybe.
 
-A small breath left her.
-
-Not quite a laugh.
-
-"I hate this place," she said.
-
-Then she walked away.
-
-Eden stood in the corridor.
-
-A blank card.
-
-Face down.
-
-Left side of the bench.
-
-He kept it in his head.
-
-The afternoon sitting started.
-
-Eden went back to the wall by the service side.
-
-Same stone. Same crack below the floor.
-
-Felix came with him and leaned on the rail.
-
-"Still here," Felix said.
-
-"Still here." 
-
-The room filled.
-
-Voices.
-
-Heat.
-
-Paper.
-
-Eden watched the doors.
-
-All locked.
-
-He watched the cellar stair.
-
-Guard in place.
-
-He watched the table.
-
-Thirteen delegates.
-
-Merrow smiled.
-
-Belozerov sat still.
-
-The grey coat man was there again.
-
-Third row.
-
-Hands empty.
-
-Eden watched him for one minute.
-
-The man turned a page.
-
-Slow.
-
-No hurry.
-
-No fear.
-
-Maybe just a man reading a book.
-
-Eden made himself stop.
-
-He could not watch everyone.
-
-He could watch the doors.
-
-The service door stayed shut.
-
-The side left stayed shut.
-
-The cellar stair guard did not move.
-
-Good.
-
-The heat in the room climbed.
-
-Someone opened a fan.
-
-Someone else complained about the draft.
-
-Merrow talked about road tax.
-
-Belozerov said nothing.
-
-Lysette wrote everything.
-
-Her pen moved fast.
-
-She didn't look at Eden.
-
-She didn't need to.
-
-He looked at her once.
-
-The band in her hair was the dark one.
-
-He looked back to the doors.
-
-Felix shifted.
+Felix shifted beside him.
 
 "My back hurts," he whispered.
 
@@ -588,39 +362,39 @@ Felix shifted.
 
 "That's dark."
 
-"It's accurate."
+"It's true."
 
-Felix breathed out through his nose.
+Felix breathed out through his nose and went back to watching.
 
-The sitting dragged on.
-
-An hour.
+An hour passed.
 
 Then another.
 
-The doors stayed locked.
+No lock turned.
 
-The sitting ended.
+No alarm sounded.
 
-No alarms.
+No one went into the cellar.
 
-No cracks.
+The strain of waiting was its own kind of weight. Eden would have preferred a bad thing he could see.
 
-No missing people.
-
-Okoru did the count again.
+When the session ended, Okoru made the count again.
 
 "All locked," he said.
 
 Eden nodded.
 
-"Same tomorrow," Okoru said.
+Six locked doors.
 
-"Yes."
+Three missing keys.
 
-They walked out.
+One blank card.
 
-Felix stretched.
+One pigeon blamed for a man's work.
+
+They walked out into the cool yard.
+
+Felix looked back at the hall.
 
 "No pigeon," he said.
 
@@ -630,123 +404,31 @@ Felix stretched.
 
 "Of course you did."
 
-Felix grinned.
+The hall stood behind them, stone and lamps and closed doors.
 
-The yard was cool.
+Quiet.
 
-The rain had stopped.
+Not safe.
 
-Eden looked back at the hall.
+Eden counted the doors once more in his mind.
 
-Six locked doors.
+Six.
 
-Three missing keys.
+Still locked.
 
-One blank card.
+For now, that was the only good thing the day had given him.
 
-Too many things that did not add up.
+That night he sat on his bed with the scrap of paper from his boot and copied the count.
 
-He walked.
+Service. Side left. Cellar. Missing.
 
-Behind him the hall stood quiet.
+Main. Side right. Gallery stair. Present.
 
-Quiet was not the same as safe.
+The words looked too neat for what they meant.
 
-He knew that.
+Felix lay on his own bed with one arm over his eyes.
 
-But the doors were locked.
-
-Tonight, that was enough.
-
-Okoru caught him at the gate.
-
-"List," Okoru said.
-
-He held out the paper.
-
-Eden took it.
-
-Six doors written down.
-
-Six check marks.
-
-Okoru had a clean hand for this kind of thing.
-
-"Who has the real keys?" Eden asked.
-
-"Steward. Head usher. Me. One spare in the box."
-
-"Box is where?"
-
-"Steward's office."
-
-"Locked?"
-
-Okoru gave him a look.
-
-"Yes."
-
-"Was it locked this morning?"
-
-"Yes."
-
-Eden looked at the list.
-
-"Then someone took them before this morning."
-
-"Or copied them."
-
-That was worse.
-
-A missing key could be found.
-
-A copied key could be anywhere.
-
-"How long to change the locks?" Eden asked.
-
-"Three days. Maybe four."
-
-The three-day clock was gone.
-
-Now there was a four-day lock.
-
-Different kind.
-
-Eden handed the list back.
-
-"Post guards on the cellar," he said.
-
-"Already did."
-
-"Two."
-
-Okoru nodded.
-
-"Two."
-
-They stood in the rain.
-
-The gate lamps made the water look like glass.
-
-"Go sleep," Okoru said.
-
-"You too."
-
-"I asked first."
-
-Eden went.
-
-He didn't sleep.
-
-He went to the dorm.
-
-Felix followed.
-
-"Do you think there was a boy?" Felix asked.
-
-"No."
-
-"A real Bram?"
+"Do you think there was a real Bram?" he asked.
 
 "No."
 
@@ -756,129 +438,57 @@ Felix followed.
 
 "Poor not-Bram."
 
-Eden sat on his bed.
+Eden folded the paper.
 
-Felix flopped on his.
+"The card bothers me," Felix said.
 
-"The usher really thought it was a pigeon boy," Felix said.
+"The blank one?"
 
-"Yes."
+"Yes. Seraphine looked mad."
 
-"That's the best thing that's happened all week."
+"She looked like Seraphine."
 
-"The bar is low."
+"That's what I mean."
 
-"The bar is underground."
+Eden almost smiled.
 
-Eden pulled the scrap paper from his boot.
+Felix was right, in his own way. Seraphine's anger and Seraphine's calm wore the same face. You had to know her to see the difference.
 
-Three doors.
+He put the paper back in his boot.
 
-Three missing keys.
+"Tomorrow we count again," he said.
 
-He added a note.
+Felix groaned. "I hate counting."
 
-*All locked. Keys still gone.*
+"You moved your lips yesterday."
 
-Felix watched.
-
-"You and your paper," he said.
-
-"It helps."
-
-"Does it?"
-
-"Sometimes."
-
-Felix was quiet.
-
-Then: "The card."
-
-Eden looked up.
-
-"Seraphine's card."
-
-"Yes."
-
-"No number."
-
-"I saw."
-
-Felix frowned.
-
-"She always has numbers."
-
-"I know."
-
-"That's weird for her."
-
-"Yes."
-
-Felix stared at the ceiling.
-
-"Should we worry?"
-
-Eden thought.
-
-A blank card on a bench.
-
-No name. No number.
-
-Maybe nothing.
-
-Maybe a message.
-
-"I don't know," he said.
-
-Felix nodded.
-
-He didn't push.
-
-That was new.
+"That was one time."
 
 Eden lay back.
 
-The ceiling was cracked in one corner.
+The ceiling crack above him was the same crack as before. The hall below the delegates was still weak. The keys were still missing.
 
-He stared at the crack.
+He slept badly.
 
-Cracks everywhere.
+In the morning he went to the hall before the first bell and checked every door again.
 
-In walls.
+Service door still held.
+Side left held.
+Side right held.
+The main doors held.
+The gallery stair gate held.
 
-In plans.
+He saved the cellar for last.
 
-In stories about boys who were pigeons.
+Locked.
 
-He closed his eyes.
+The same six answers.
 
-Tomorrow the sitting would go on.
+The same answer.
 
-The keys would still be missing.
+No comfort in it.
 
-The doors would still be locked.
-
-He would count them again.
-
-He slept.
-
-Morning came.
-
-Rain.
-
-Of course.
-
-He went to the hall early.
-
-Counted the doors.
-
-All locked.
-
-He counted the guards.
-
-All there.
-
-Okoru came in.
+Okoru found him in the corridor.
 
 "You checked already?"
 
@@ -888,202 +498,110 @@ Okoru came in.
 
 "Locked."
 
-Okoru grunted.
+Okoru grunted. It was not relief. Locked only meant no one had used the keys yet.
+
+The day went on.
+
+The sitting came and went.
+
+The doors held.
+
+At dusk Eden made the count again with Okoru beside him.
+
+Six locked doors.
+
+Three missing keys.
+
+He wrote it down.
+
+Not because paper was safer than memory.
+
+Because some truths needed to be seen outside his own head.
+
+When he left the hall, the rain had started again.
+
+Felix fell into step beside him.
+
+"Still locked?" Felix asked.
+
+"Still locked."
 
 "Good."
 
-He didn't sound happy.
+"For now."
 
-Locked was not found.
+Felix bumped his shoulder lightly. "You always say that."
 
-Locked was just not open.
+"Because it's always true."
 
-The delegates arrived.
+They crossed the yard under the lamps.
 
-The delegates came in and the room filled again.
+The hall stayed behind them, dark and quiet.
 
-Eden took the same place by the back wall.
-
-He watched the room settle.
-
-The grey coat man was in the third row.
-
-Again.
-
-Same seat.
-
-Eden watched him.
-
-The man opened a book.
-
-Read.
-
-Closed it.
-
-Did nothing.
-
-Eden looked away.
-
-Lysette was at the table.
-
-Writing.
-
-She looked up once.
-
-At Eden.
-
-Then at the service door.
-
-Then back to her page.
-
-She was counting too.
-
-Everyone was counting now.
-
-Felix leaned in.
-
-"I named the pigeon," he said.
-
-"No."
-
-"His name is Bram."
-
-"Stop."
-
-"Bram the Pigeon."
-
-Eden closed his eyes.
-
-"Felix."
-
-"Yes?"
-
-"Watch the door."
-
-Felix watched the door.
-
-He was still smiling.
-
-Eden let him.
-
-The morning passed.
-
-Locked doors.
-
-No keys.
-
-No Bram.
-
-At noon Okoru came by.
-
-"Usher asked about the boy again," he said.
-
-"What boy?"
-
-"Exactly."
-
-Eden almost smiled.
-
-The sitting went on.
-
-The day held.
-
-No break.
-
-No crack.
-
-No bad cup.
-
-Just waiting.
-
-At dusk they counted again.
-
-All locked.
-
-Okoru wrote it down.
-
-Eden wrote it in his head.
+Eden kept the count.
 
 Six doors.
 
 Three keys.
 
-One pigeon.
+No answer.
 
-He walked back in the rain.
+Tomorrow he would count again.
 
-The hall behind him was dark.
+At breakfast he said little.
 
-Tomorrow again.
+The hall was loud around him. Spoons, chairs, morning talk. It all felt too normal for a building with three missing keys.
 
-He was ready.
+Lysette passed behind him and set a folded note by his cup.
 
-As ready as anyone could be for a missing key and a bird.
+He opened it under the table.
 
-Felix fell into step beside him.
+*All doors still locked. Cellar guard changed at dawn.*
 
-"Tomorrow," Felix said.
+No name. No greeting.
 
-"Tomorrow."
+He looked up.
 
-"You think the keys show up?"
+Lysette was already at the next table, asking a clerk for a copy of the session list.
 
-"No."
+Eden folded the note and put it in his pocket.
 
-"Me neither."
+The count was not his alone.
 
-They walked through the gate.
+That helped.
 
-The yard was wet.
+It also meant the danger was real enough for other people to see.
 
-Puddles in the stone.
+He finished his bread, stood, and went back to the hall.
 
-Felix stepped in one.
+The doors were waiting.
 
-Of course.
+So were the missing keys.
 
-"Cold," he said.
+Eden took his place by the back wall when the doors opened for the day.
 
-"Yes."
+The same stone. The same lamps. The same polished table over the hidden weakness.
 
-"You could warn me."
+He counted the doors.
 
-"I could."
+Six.
 
-"You didn't."
+He counted the guards.
 
-"No."
+Enough to look safe.
 
-Felix shook water off his boot.
+He counted the things he could not see.
 
-Eden looked at the hall one more time.
-
-Six doors.
-
-Six locks.
-
-Three missing keys.
+Three keys.
 
 One blank card.
 
-One pigeon.
+One copied way in.
 
-He didn't have answers.
+The hall filled.
 
-He had a list.
+The chief usher called names.
 
-Sometimes that was the same thing.
+Eden kept his eyes on the locks.
 
-Most times it wasn't.
-
-He went inside.
-
-The door shut behind him.
-
-The locks held.
-
-For now.
-
-He would count them again in the morning.
-
-He always did.
+A lock could stay shut all morning and still be the wrong kind of safe.

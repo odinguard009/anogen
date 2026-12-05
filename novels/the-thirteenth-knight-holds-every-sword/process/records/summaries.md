@@ -563,3 +563,8 @@ hook: reversal | open: Merrow case to river road; inward-badge firm; seat-sellin
 ## Ch 138 - Seventh Page
 Mon 24 Jan, PR 114. Lysette maps white hall-wall gap and grey stair-snow gap; confirms poison-courier mark matches caravan bridle man as Volkhovar's courier. Seventh notebook page holds blank square with Eden's name crossed out lightly and a Felix-cat doodle. She asks Eden where he stood in the snow.
 hook: question | open: Eden's answer to snow question; Volkhovar courier/bridle link; wall+stairs gap
+
+
+## Ch 139 - Yes, Maybe
+Tue 25 Jan, PR 114. In an east-corridor confrontation Lysette presses Eden on where he stood in the snow; he gives "yes/maybe/near" non-answers, she steps back, and the distance becomes visible. Seraphine waits by records-room door with a blank route card.
+hook: question | open: blank route card; Lysette/Eden distance after snow question; who the card is for

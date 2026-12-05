@@ -2,15 +2,13 @@
 
 Eden took the veinline train north alone on Saturday morning, which was exactly how he wanted it.
 
-The station at Halewick was loud and bright, full of holiday travelers and luggage carts and people shouting at each other across the platform. Eden found his seat in the third carriage, put his bag overhead, and sat by the window. The engine hummed at the front of the line, a deep steady sound that ran through the floor and into his bones. The vein-steel rails under the platform gave off a faint blue sheen where the morning light hit them.
+The station at Halewick was loud and bright, full of holiday travellers and luggage carts and people shouting at each other across the platform. Eden found his seat in the third carriage, put his bag overhead, and sat by the window while the engine hummed through the floor and the vein-steel rails gave off a faint blue sheen in the morning light.
 
-The train pulled out. The city slid away. The fields took its place, brown and white with early winter, and Eden watched them go by without thinking about anything in particular.
+The train pulled out. The city slid away. The fields took its place, brown and white with early winter.
 
-That was a lie. He thought about the notice on the board. He thought about Lysette's locket. He thought about the word *No* and how little it had covered.
+That was a lie, the part about not thinking. He thought about the notice on the board. He thought about Lysette's locket. He thought about the word *No* and how little it had covered.
 
-He watched the fields until the thoughts got tired of themselves.
-
-The veinline hummed north for three hours. Eden slept through the last one.
+He watched the fields until the thoughts got tired of themselves, and slept through the last hour of the three-hour run north.
 
 ***
 

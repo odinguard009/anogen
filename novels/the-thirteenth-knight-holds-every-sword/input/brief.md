@@ -39,6 +39,8 @@ Kind: ORDER | Owns: the owner's original request and size limits, in the owner's
 - Other fighters' weapons and abilities must match Eden's level of detail: each main fighter has a visible weapon detail and a named ability with a debut chapter (bible/kits.md is the home; owner approved 2026-12-02). Gear: input/bible/equipment.md; enemies: input/bible/creatures.md; letters and grammar: input/style/capitalization.md.
 
 ## Premise, protagonist and world (settled)
+- Origin myth (canon 2026-12-06): Aiwa/Origin Goddess fled another universe from Origin Hushborn, merged with Elysmar, birthed guardian gods/life; first war wounded south pole; guardian souls later seeded humanity and reincarnate when Hushborn return. Reveal gradually, no info dump.
+- All 12 Pillars and Eden's generals must be opened/out before chapter 600 (Oreth ch563, Idrun ch588).
 - Premise / seed idea: Owner's idea, developed in input/bible/premise.md and input/outline/series.md (invaded 3x-Earth world, Hallowcrest academy, secret Thirteenth Vigil).
 - Protagonist name and background: Eden Aster Argentine, 18, public name Eden Wren (mother's cover surname); Year 5 rooftop sleeper, always rank 7-9; hidden Argentine heir; sole member of the Thirteenth Vigil; half-Valkyrie kept alive by the Emperor of Void's essence; holds Vacuss Door and Sepiroth Gate.
 - Core world hook: Elysmar, a planet that is NOT Earth, with land and sea shaped like Earth's, but three times larger; the Hush has eaten 30% from the south pole; the Iron King's summoning of the Emperor of Void still shapes politics; 13 nations fight over the last Crown Wells; the Ashen Crowns wage terror; Veils wear human faces.

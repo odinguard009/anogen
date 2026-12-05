@@ -531,7 +531,7 @@ Slow blink before he finishes. One tap on the ring at the lance end when he deci
 - Stage V, Two Sovereigns (451-750; arcs 13-15 add Pillar-led fronts and the Void road): Sepiroth fully his (Gatewing), combos with god-hosts; Nihl joins (515); all ten opened Pillars.
 - Stage VI, Garden (751-800): with Lysette's Seedtime; the last fight returns to the beginning: one lance, one light, nothing wasted.
 
-##### The opened Pillars (X to I by arc 15; XI-XII open arc 16-17): how they fight
+##### The opened Pillars (X to I by arc 15; XI-XII open arc 13 before chapter 600): how they fight
 - X Vesk, the Lantern-Eyed (start): scout; wears shadows as disguises; knives; sarcastic gossip.
 - IX Gorrath, the Bastion (start): giant with a tower shield; gentle; terrible liar; does the Thirteenth Vigil's voices.
 - VIII Mirelle, the Quiet Blade (start): one long thin blade; almost never speaks; strikes in silence.

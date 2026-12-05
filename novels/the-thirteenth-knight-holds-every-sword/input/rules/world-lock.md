@@ -149,8 +149,8 @@ The twelve Void commanders are called **Pillars** (plain word in narration: shad
 | III | **Ombrevar, Warden of the Deep Ranks** | commander/general | opens ch 380 | 4,000 deep-rank troops |
 | II | **Oriane, the Herald** | commander/herald | opens ch 410 | 1,500 herald companies |
 | I | **Nihl, the First** | Eden's mirror/void knight | rival ch 390, joins after test ch 515 | 3,000 First Companies |
-| XI | **Oreth, the Gatewarden** | gatewarden | opens ch 735 | 1,200 gate wardens |
-| XII | **Idrun, the Bell-keeper / Last Ending** | bell/last ending | opens ch 745 (arc 16); Last Ending at 760 | 2,700 bell/last-ending troops |
+| XI | **Oreth, the Gatewarden** | gatewarden | opens ch 563 | 1,200 gate wardens |
+| XII | **Idrun, the Bell-keeper / Last Ending** | bell/last ending | opens ch 588 (arc 13); Last Ending at 760 | 2,700 bell/last-ending troops |
 
 Rules: Pillars are Void shadow commanders, not humans. They may command lesser Void knights. Eden often uses opened Pillars/knights for scouting, blocking routes, securing exits, and clearing obstacles even when he does not fight in a group (Solo Leveling commander style), but show their presence/action clearly and do not let them solve scenes off-page. Vesk is Pillar X (not a human student).
 
@@ -195,6 +195,13 @@ Rules: Pillars are Void shadow commanders, not humans. They may command lesser V
 - **Rule of use:** in homeland/local scenes, local language first culturally; Common appears in school, military, inter-nation, radio, ports, airports/airfields. Documents/signs often bilingual in capitals/ports.
 - **Narration rule:** write dialogue in readable prose by default. Mark language switch only when plot-relevant (secret, insult, mistranslation, identity, ritual). Do not dump foreign words.
 - **Religion/culture diversity:** nations differ (church-led, ancestor rites, spirit-compact, secular civic, mixed). Shared fear of Hush does not erase political/cultural differences.
+
+## 19. Origin myth (owner 2026-12-06)
+- Aiwa (Origin Goddess) fled another universe from Origin Hushborn, chose Elysmar, merged body/consciousness with Elysmar (planet mind/living planet). From her remains/essence came mana veins, life, and guardian gods.
+- Guardian gods were human-like by Aiwa's design (efficient for will, hands, tools, language, cooperation). They fought Origin Hushborn, won but were drained; Origin Hushborn wounded Elysmar's south pole then slept in another dimension (root of ancient wound).
+- Hundreds of thousands of Elysmar years later, Aiwa locked guardian souls in another dimension and broke their bodies to create the first humans of all races on Elysmar. Guardian souls reincarnate when Hushborn return.
+- ~600+ years before PR 112, Origin Hushborn stirred and reopened the old wound; Aiwa had already prepared humanity with mana/aura/Tenet/spirit. PR 93 summoning widened the wound.
+- Reveal gradually; no info dump. Keep consistent with Aiwa/Myrrhen/Ten Sovereigns/host canon.
 ## 11. Production checklist [owner direction 2026-12-06]
 - Per chapter: read outline beat + state/summaries/knowledge/bible/rules -> draft scene-first (2000-2500) -> manual clarity/canon pass -> `check_chapter.py --strict` -> `gate.py` -> update summaries/state -> commit+push chapter+records only.
 - Do not stop between chapters except hard blocker (e.g. GitHub 403) or owner instruction. If context is full, checkpoint and continue.

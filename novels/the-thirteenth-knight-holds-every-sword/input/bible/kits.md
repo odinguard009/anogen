@@ -341,8 +341,8 @@ Owner order 2026-12-01: each Pillar is a general-class commander with its own ab
 | III | Ombrevar, Warden of the Deep Ranks | Commander, General | [Deep Rank] | greatsword (proposed) | 380 | 4,000 deep-rank troops |
 | II | Oriane, the Herald | Commander, Herald | [Herald Black] | banner staff (proposed) | 410 | 1,500 herald companies |
 | I | Nihl, the First | Void Knight (Eden's mirror) | [Nihra] | Void blade (proposed) | 390 as rival, joins after the test (515) | 3,000 First Companies |
-| XI | Oreth, the Gatewarden | Warden, Gatewarden (proposed) | [Gate Black] | gate-bar (proposed) | opens 735 (arc 16) | 1,200 gate wardens |
-| XII | Idrun, the Bell-keeper / Last Ending | Mender/Commander (proposed) | [Last Bell] | bell-staff / long black blade (proposed) | opens 745 (arc 16); fulfills Last Ending at Throne of Nothing 760 (arc 17) | 2,700 bell/last-ending troops |
+| XI | Oreth, the Gatewarden | Warden, Gatewarden (proposed) | [Gate Black] | gate-bar (proposed) | opens 563 (arc 13) | 1,200 gate wardens |
+| XII | Idrun, the Bell-keeper / Last Ending | Mender/Commander (proposed) | [Last Bell] | bell-staff / long black blade (proposed) | opens 588 (arc 13); fulfills Last Ending at Throne of Nothing 760 (arc 17) | 2,700 bell/last-ending troops |
 
 The Emperor name/title is Melsche; Eden is Melsche's reincarnation and the living leader the 12 Pillars obey (creatures.md / world-lock).
 

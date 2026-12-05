@@ -260,5 +260,14 @@
       "Aures": "Aurelian"
     },
     "scene_rule": "write readable prose; mark language switch only when plot-relevant"
-  }
+  },
+  "origin_myth": {
+    "origin_goddess": "Aiwa (Origin Goddess) fled another universe from Origin Hushborn and merged with Elysmar (living planet mind)",
+    "guardian_gods": "born from Aiwa's remains/essence; human-like form chosen for will/hands/tools/language/cooperation",
+    "first_war": "guardian gods won but were drained; Origin Hushborn wounded south pole and slept (root of Wound)",
+    "humanity": "hundreds of thousands of Elysmar years later Aiwa locked guardian souls and broke bodies to create first humans of all races; souls reincarnate when Hushborn return",
+    "second_invasion": "~600+ years before PR 112 Hushborn stirred and reopened wound; Aiwa prepared mana/aura/Tenet/spirit; PR 93 summoning widened wound",
+    "reveal": "gradual, no info dump"
+  },
+  "pillar_schedule_rule": "All 12 Pillars and Eden's generals opened before chapter 600 (Oreth 563, Idrun 588)."
 }

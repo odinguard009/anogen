@@ -4,6 +4,13 @@ Canon note (2026-12-06): Eden is reincarnation of Emperor Melsche and leader of 
 Kind: FACT | Owns: calendar rules and fixed dated events | Not here: chapter plans -> outline/; chapter history -> process/records/
 
 
+
+## Origin myth (canon 2026-12-06)
+- Ancient: Aiwa (Origin Goddess) fled another universe from Origin Hushborn, chose Elysmar, merged body/consciousness with Elysmar. From her remains/essence came mana veins, life, and guardian gods (human-like form chosen as efficient for will/hand/tool/language/cooperation).
+- First war: guardian gods fought Origin Hushborn that followed Aiwa. They won but were drained. Origin Hushborn wounded Elysmar's south pole and fell asleep in another dimension (root of ancient wound).
+- Hundreds of thousands of Elysmar years later: Aiwa locked guardian-god souls in another dimension to preserve them and broke their bodies to create the first humans of all races on Elysmar. Guardian souls reincarnate when Hushborn recover and invasion begins.
+- ~600+ years before PR 112 (Breach era): Origin Hushborn stirs and opens the dimension through the old south-pole wound. Aiwa had already prepared humanity with mana, aura, Tenet, and spirit-bond paths.
+- PR 93: summoning widened the wound further (existing canon).
 ## Calendar rules
 
 

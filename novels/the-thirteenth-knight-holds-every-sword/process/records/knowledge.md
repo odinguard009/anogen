@@ -35,3 +35,11 @@ Old chapters are archived; these are the traps they fell into. Each is a rule un
 
 ## S6. The dune pass (ch 260)
 - Eden alone, then Clara-Veil, then Halberg's clerk (324), then open court (330). Valerius learns at 324, the circle at 330. Inead is silent 260-330.
+
+## Canon clarifications (2026-12-06 local revision)
+- Vesk is **Pillar X, the Lantern-Eyed** (Void shadow commander), not a human student. Opened from start; serves Eden.
+- Eden entered Hallowcrest in **Year 1** (not Year 5). Knew Felix since Year 1. Lysette only truly noticed him in Year 5.
+- Eden look on-page: dark black-brown hair, gold eyes, tall/slim-looking in clothes but compact muscular and scarred.
+- Golden Lightning / [Gold Bolt]: fast lightning projectile from [Inead]; 2-minute charge after each use; use often when ranged pressure fits.
+- Eden aliases abroad: Black Reaper / Golden Sword.
+- Eden often uses opened Pillars/Void knights for mission obstacles (commander style), not always group fights.

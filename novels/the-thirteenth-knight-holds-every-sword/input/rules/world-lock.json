@@ -1,207 +1,203 @@
 {
- "_kind": "RULE",
- "enforce_from": 1,
- "forbidden_words": [
-  "carriages?",
-  "coach(es)?",
-  "wagons?",
-  "carts?",
-  "bandits?",
-  "muskets?",
-  "quills?",
-  "candles?",
-  "candlelight",
-  "gas ?lamps?",
-  "lamplighters?",
-  "horse-drawn",
-  "stagecoach",
-  "China",
-  "Chinese",
-  "Europe",
-  "European",
-  "Africa",
-  "African",
-  "America",
-  "American",
-  "Asia",
-  "Asian",
-  "Earth"
- ],
- "forbidden_note": "Era: 1980s level plus mana engineering (world-lock.md section 2). Horses only as animals. 'cart' is allowed only as hand cart, tea cart or shopping cart: write 'hand cart' and the checker will pass it.",
- "allowed_phrases": [
-  "hand cart",
-  "tea cart",
-  "luggage cart",
-  "supply cart",
-  "train carriage",
-  "railway carriage",
-  "carriages? of the train",
-  "third carriage",
-  "second carriage",
-  "first carriage",
-  "last carriage"
- ],
- "retired_names": {
-  "Justiciar Seal": "Crown Police",
-  "the Seal": "the police",
-  "Seal": "police",
-  "Crownguard": "Royal Guard",
-  "Rampart Host": "Wall Army",
-  "Tidewatch": "Navy",
-  "Thornwardens": "Rangers",
-  "Wellspire": "Mage Corps",
-  "Mercyhold": "Medical Corps",
-  "Galewing": "Air Cavalry",
-  "Hearthwrights": "Supply Corps",
-  "Bellwardens": "Training Command",
-  "Cipher Court": "Intelligence Service",
-  "Sapper Forge": "Engineer Corps",
-  "Concord": "Assembly",
-  "Duke of Silverfell": "Duke Argentine",
-  "Melchsee": "Melsche",
-  "Melsche Door": "Vacuss Door",
-  "Order Council": "Council of Masters",
-  "Lance": "Squad",
-  "Warrant": "Flicker (Unbind stage)",
-  "Seed": "Omen (Unbind stage)",
-  "Ten Pillars": "Thirteen Pillars (the ten OPENED Pillars may be called 'ten opened Pillars')",
-  "retainer": "Pillar"
- },
- "monster_main_name": "Hushborn",
- "banned_monster_names": [
-  "the Grey",
-  "the grey ones",
-  "grey ones",
-  "the Ash",
-  "ash creatures"
- ],
- "title": {
-  "min_words": 1,
-  "max_words": 3,
-  "banned_first_words": [
-   "the",
-   "a",
-   "an"
+  "_kind": "RULE",
+  "enforce_from": 1,
+  "forbidden_words": [
+    "carriages?",
+    "coach(es)?",
+    "wagons?",
+    "carts?",
+    "bandits?",
+    "muskets?",
+    "quills?",
+    "candles?",
+    "candlelight",
+    "gas ?lamps?",
+    "lamplighters?",
+    "horse-drawn",
+    "stagecoach",
+    "China",
+    "Chinese",
+    "Europe",
+    "European",
+    "Africa",
+    "African",
+    "America",
+    "American",
+    "Asia",
+    "Asian",
+    "Earth"
   ],
-  "no_repeat": true
- },
- "figurative": {
-  "max_sentence_share": 0.1,
-  "patterns": [
-   "\\blike an?\\b",
-   "\\bas if\\b",
-   "\\bas though\\b",
-   "\\bas [a-z]+ as\\b"
-  ]
- },
- "plain_first": {
-  "Embers": "terrorists",
-  "Ember": "terrorist",
-  "Crowns": "terror leaders",
-  "Pillars": "shadow knights",
-  "Lanternhouse Compact": "trading company",
-  "Lists": "tournament",
-  "Hierarchs": "generals",
-  "Hierarch": "general",
-  "Mawgates": "tunnels",
-  "Mawgate": "tunnel",
-  "Landlord": "voice"
- },
- "cast": [
-  "Rowan",
-  "Eden",
-  "Lysette",
-  "Felix",
-  "Valerius",
-  "Clara",
-  "Okoru",
-  "Seraphine",
-  "Harman",
-  "Ishani"
- ],
- "surname_exempt": [
-  "Eden",
-  "Okoru"
- ],
- "label_caps": {
-  "Door": 6
- },
- "audit": {
-  "era_numbers_re": "\\b(18\\d0s|19[0-79]0s)\\b",
-  "era_numbers_note": "wrong era number (the world is 1980s plus mana)",
-  "real_world_re": "\\b(China|Chinese|Europe|European|Africa|African|America|American|Asian?)\\b",
-  "real_world_skip": [
-   "Earth",
-   "America",
-   "American",
-   "Asia",
-   "Asian",
-   "Africa",
-   "African",
-   "Europe",
-   "European",
-   "China",
-   "Chinese"
+  "forbidden_note": "Era: 1980s level plus mana engineering (world-lock.md section 2). Horses only as animals/riding school/ceremonial or limited rural use; not default transport. No horse-drawn carts/carriages/wagons as normal transport.",
+  "allowed_phrases": [
+    "train carriage",
+    "railway carriage",
+    "carriages? of the train",
+    "third carriage",
+    "second carriage",
+    "first carriage",
+    "last carriage"
   ],
-  "retired_name_patterns": {
-   "Seal": "\\bSeals?\\b(?! (of|on|that|in|from|with|the) )(?=[^a-z]|$)",
-   "Lance": "\\bLances?\\b(?! ?(Fourteen))",
-   "Warrant": "\\bWarrant\\b(?= stage| of the Unbind)",
-   "Seed": "\\bSeed\\b(?= stage)",
-   "Ten Pillars": "\\b[Tt]en Pillars\\b",
-   "retainer": "\\b[Rr]etainers?\\b"
+  "retired_names": {
+    "Justiciar Seal": "Crown Police",
+    "the Seal": "the police",
+    "Seal": "police",
+    "Crownguard": "Royal Guard",
+    "Rampart Host": "Wall Army",
+    "Tidewatch": "Navy",
+    "Thornwardens": "Rangers",
+    "Wellspire": "Mage Corps",
+    "Mercyhold": "Medical Corps",
+    "Galewing": "Air Cavalry",
+    "Hearthwrights": "Supply Corps",
+    "Bellwardens": "Training Command",
+    "Cipher Court": "Intelligence Service",
+    "Sapper Forge": "Engineer Corps",
+    "Concord": "Assembly",
+    "Duke of Silverfell": "Duke Argentine",
+    "Melchsee": "Melsche",
+    "Melsche Door": "Vacuss Door",
+    "Order Council": "Council of Masters",
+    "Lance": "Squad",
+    "Warrant": "Flicker (Unbind stage)",
+    "Seed": "Omen (Unbind stage)",
+    "Ten Pillars": "Thirteen Pillars (the ten OPENED Pillars may be called 'ten opened Pillars')",
+    "retainer": "Pillar"
   },
-  "mention_ok_extra": "hand cart|3x Earth|three times Earth|not Earth|NOT Earth|Earth's"
- },
- "state_structure": {
-  "_note": "Owner order 2026-12-01 (second): knight orders and state bodies have different names and separate authority. Prose: world-lock.md section 4b; facts: bible/groups.md, section State and chains.",
-  "orders": {
-   "Order of the Throne": "Royal Guard",
-   "Order of the Tower": "Wall Army",
-   "Order of the Gull": "Navy",
-   "Order of the Thorn": "Rangers",
-   "Order of the Balance": "Crown Police",
-   "Order of the Deep": "Mage Corps",
-   "Order of the Lamp": "Medical Corps",
-   "Order of the Griffon": "Air Cavalry",
-   "Order of the Hearth": "Supply Corps",
-   "Order of the Bell": "Training Command",
-   "Order of the Key": "Intelligence Service",
-   "Order of the Anvil": "Engineer Corps",
-   "Thirteenth Vigil": "none (no state body)"
+  "monster_main_name": "Hushborn",
+  "banned_monster_names": [
+    "the Grey",
+    "the grey ones",
+    "grey ones",
+    "the Ash",
+    "ash creatures"
+  ],
+  "title": {
+    "min_words": 1,
+    "max_words": 3,
+    "banned_first_words": [
+      "the",
+      "a",
+      "an"
+    ],
+    "no_repeat": true
   },
-  "ministries": {
-   "Household Office (not a ministry; the king's own)": [
-    "Royal Guard"
-   ],
-   "Ministry of Defence": [
-    "Wall Army",
-    "Navy",
-    "Rangers",
-    "Air Cavalry"
-   ],
-   "Ministry of the Interior and Justice": [
-    "Crown Police"
-   ],
-   "Ministry of Health": [
-    "Medical Corps"
-   ],
-   "Ministry of Finance and Supply": [
-    "Supply Corps"
-   ],
-   "Ministry of Education": [
-    "Training Command"
-   ],
-   "Ministry of Foreign Affairs": [
-    "Intelligence Service"
-   ],
-   "Ministry of Mana and Public Works": [
-    "Mage Corps",
-    "Engineer Corps"
-   ]
+  "figurative": {
+    "max_sentence_share": 0.1,
+    "patterns": [
+      "\\blike an?\\b",
+      "\\bas if\\b",
+      "\\bas though\\b",
+      "\\bas [a-z]+ as\\b"
+    ]
   },
-  "head_of_government": "Prime Minister",
-  "order_chain": "knight order -> Master -> the king (writ)",
-  "state_chain": "state body -> its head -> Minister -> Prime Minister -> the king (oversight, writ, direct order)"
- }
+  "plain_first": {
+    "Embers": "terrorists",
+    "Ember": "terrorist",
+    "Crowns": "terror leaders",
+    "Pillars": "shadow knights",
+    "Lanternhouse Compact": "trading company",
+    "Lists": "tournament",
+    "Hierarchs": "generals",
+    "Hierarch": "general",
+    "Mawgates": "tunnels",
+    "Mawgate": "tunnel",
+    "Landlord": "voice"
+  },
+  "cast": [
+    "Rowan",
+    "Eden",
+    "Lysette",
+    "Felix",
+    "Valerius",
+    "Clara",
+    "Okoru",
+    "Seraphine",
+    "Harman",
+    "Ishani"
+  ],
+  "surname_exempt": [
+    "Eden",
+    "Okoru"
+  ],
+  "label_caps": {
+    "Door": 6
+  },
+  "audit": {
+    "era_numbers_re": "\\b(18\\d0s|19[0-79]0s)\\b",
+    "era_numbers_note": "wrong era number (the world is 1980s plus mana)",
+    "real_world_re": "\\b(China|Chinese|Europe|European|Africa|African|America|American|Asian?)\\b",
+    "real_world_skip": [
+      "Earth",
+      "America",
+      "American",
+      "Asia",
+      "Asian",
+      "Africa",
+      "African",
+      "Europe",
+      "European",
+      "China",
+      "Chinese"
+    ],
+    "retired_name_patterns": {
+      "Seal": "\\bSeals?\\b(?! (of|on|that|in|from|with|the) )(?=[^a-z]|$)",
+      "Lance": "\\bLances?\\b(?! ?(Fourteen))",
+      "Warrant": "\\bWarrant\\b(?= stage| of the Unbind)",
+      "Seed": "\\bSeed\\b(?= stage)",
+      "Ten Pillars": "\\b[Tt]en Pillars\\b",
+      "retainer": "\\b[Rr]etainers?\\b"
+    },
+    "mention_ok_extra": "hand cart|3x Earth|three times Earth|not Earth|NOT Earth|Earth's"
+  },
+  "state_structure": {
+    "_note": "Owner order 2026-12-01 (second): knight orders and state bodies have different names and separate authority. Prose: world-lock.md section 4b; facts: bible/groups.md, section State and chains.",
+    "orders": {
+      "Order of the Throne": "Royal Guard",
+      "Order of the Tower": "Wall Army",
+      "Order of the Gull": "Navy",
+      "Order of the Thorn": "Rangers",
+      "Order of the Balance": "Crown Police",
+      "Order of the Deep": "Mage Corps",
+      "Order of the Lamp": "Medical Corps",
+      "Order of the Griffon": "Air Cavalry",
+      "Order of the Hearth": "Supply Corps",
+      "Order of the Bell": "Training Command",
+      "Order of the Key": "Intelligence Service",
+      "Order of the Anvil": "Engineer Corps",
+      "Thirteenth Vigil": "none (no state body)"
+    },
+    "ministries": {
+      "Household Office (not a ministry; the king's own)": [
+        "Royal Guard"
+      ],
+      "Ministry of Defence": [
+        "Wall Army",
+        "Navy",
+        "Rangers",
+        "Air Cavalry"
+      ],
+      "Ministry of the Interior and Justice": [
+        "Crown Police"
+      ],
+      "Ministry of Health": [
+        "Medical Corps"
+      ],
+      "Ministry of Finance and Supply": [
+        "Supply Corps"
+      ],
+      "Ministry of Education": [
+        "Training Command"
+      ],
+      "Ministry of Foreign Affairs": [
+        "Intelligence Service"
+      ],
+      "Ministry of Mana and Public Works": [
+        "Mage Corps",
+        "Engineer Corps"
+      ]
+    },
+    "head_of_government": "Prime Minister",
+    "order_chain": "knight order -> Master -> the king (writ)",
+    "state_chain": "state body -> its head -> Minister -> Prime Minister -> the king (oversight, writ, direct order)"
+  }
 }

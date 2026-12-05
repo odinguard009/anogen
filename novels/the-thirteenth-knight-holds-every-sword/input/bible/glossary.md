@@ -832,7 +832,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 - [Shadow Swing] = Eden's pivot on the front foot.
 - [Roof Cut] = both wings flat overhead, Inead drawn under them in one cut.
 - [Seam Cut] = Inead follows a seam its light shows.
-- [Gold Bolt] = Inead gathers light for five minutes, then one bolt of gold lightning.
+- [Gold Bolt] / Golden Lightning = Inead fires a fast gold lightning projectile at a target; after each use it needs a 2-minute charge before reuse.
 - [Switcheroo] = Seraphine swaps her place with a target.
 - [Grask] = a grafted arm swells grey and grabs.
 - [Hrak] = a grafted arm swells grey and grabs (Ilsabet's).

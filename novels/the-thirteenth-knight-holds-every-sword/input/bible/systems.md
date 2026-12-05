@@ -261,7 +261,7 @@ The registry cannot read beings it did not birth. Eden sees the Pillars' roles o
 | Eden | [Cold Gust] (technique) | lance through a narrow gap in a guard | stops a point at the throat | none | ch 22 |
 | Eden | [Roof Cut] (signature 1) | both wings spread flat overhead like a roof, Inead drawn under it in one motion | ends the fight in one cut | must take the blow on the wings first | ch 25 |
 | Eden | [Seam Cut] (signature 2) | Inead follows the seam its light shows | splits grafts, joints, illusions | needs light and a seam | ch 49 |
-| Eden | [Gold Bolt] (signature 3; owner order 2026-12-02) | Inead gathers gold light along the blade for five minutes, then one bolt of gold lightning leaves the point | ends the Hushborn on the line | charging takes five minutes; no other limit or weakness (owner order 2026-12-02); Eden uses it often, charging ahead of a fight | ch 203 |
+| Eden | [Gold Bolt] / Golden Lightning (signature 3; owner direction 2026-12-06) | Inead gathers gold light and fires one fast gold lightning projectile at a target | ends or punches through a Hushborn/Veil on the line; also used as ranged pressure | after each shot needs a 2-minute charge before reuse; Eden uses it often when ranged pressure fits | ch 203 (first named on page; usage should appear regularly) |
 | Eden | [Shadow Swallow] | a door closes on an attack | swallows it, can release it later | Chill | ch 180 |
 | Lysette | [Citation] (legal joke) | one short heavy slug from one of her two guns, placed on the exact spot a replay showed was hurt | drops a bigger fighter | needs a replay first: headache; short range; one shot per gun before the gauge refills | ch 45 |
 | Rowan | [Ithe] | short sword held high, a gold burst from the band near the grip | burns Husks back, throws hard shadows | leaves him cold and easy to see | ch 46 |
@@ -486,7 +486,7 @@ Writer reference (owner order 2026-12-01; research notes, not canon, never named
 
 ##### Weapons in hand
 - Left: the dark lance, short (1.5 m), held at the hip, point forward. One tap on the ring opens it into two tall black wings in one beat; another tap folds them back into the lance. No shield.
-- Right: Inead, drawn whenever he chooses (no rule limits it; owner order 2026-12-02): gold light, held low and back, one cut, then gone. Or held up while it gathers light for [Gold Bolt] (five minutes), then one gold lightning bolt. Eden uses [Gold Bolt] often.
+- Right: Inead, drawn whenever he chooses (no rule limits it; owner order 2026-12-02): gold light, held low and back, one cut, then gone. Or fired as [Gold Bolt] / Golden Lightning: a fast gold lightning projectile at a target; after each shot it needs a 2-minute charge before reuse. Eden uses [Gold Bolt] often when ranged pressure fits.
 - He chooses to fight with one hand at a time (his own restraint, not a limit). One hand protects with the wings (the roof); the other strikes (the lamp).
 
 ##### Stance and footwork
@@ -559,7 +559,7 @@ Slow blink before he finishes. One tap on the ring at the lance end when he deci
 - 594: the Lamp March: Legions 6 to 9 across the polar night, paced to the slowest porter.
 - 643: the Shield Field: Gorrath and the Fourth Legion take a Titan's step.
 - 749: the Review of the Nine Legions on the Void Road.
-- 783: the Last Charge on the Hollow Gate: five minutes of [Gold Bolt]'s charge.
+- 783: the Last Charge on the Hollow Gate: [Gold Bolt] / Golden Lightning held through its 2-minute charge under fire, then fired at the decisive moment.
 - 596: Open House at the pole.
 
 

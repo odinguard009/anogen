@@ -125,6 +125,52 @@ The leak table for Eden's identity is in `process/records/knowledge.md` (read it
 - Battle scenes must be physically clear (who, where, weapon, distance, result). Use named techniques/moves when established in outline/character kit.
 - No filler prose for word count. Cut vague metaphors and ambiguous descriptions.
 
+## 12. Eden canon (owner direction 2026-12-06, local revision)
+- **LOOK (must appear on-page, not only in bible):** dark black-brown hair; gold eyes (Argentine mark). Body looks slim in clothes because he is tall, but under the coat he is compact, muscular, and full of old scars. Upright posture. Calm face.
+- **Academy entry:** Eden entered Hallowcrest in **Year 1** like other students. He has known **Felix** since Year 1. Lysette only truly noticed his existence when they were in the same class in **Year 5** (he was present before, but unnoticed/low-profile). Do not write that he "entered in Year 5".
+- **Combat use:** Eden does not always fight in a group. On missions he often uses opened **Pillars** and/or Void knights (shadow knights) to clear obstacles, scout, block routes, and secure exits (solo-commander style). Show the summons/troops clearly when used.
+- **Veil record:** Eden has killed dozens of Veils, domestic and foreign. Abroad he is known by aliases such as **Black Reaper** and **Golden Sword** (use as rumors/names in-world, not constant narration labels).
+- **Inead / Golden Lightning [owner direction 2026-12-06]:** Eden can fire a lightning projectile from **[Inead]** called **Golden Lightning**. It is a fast ranged shot aimed at a target; after each use it needs a **2-minute charge** before it can be used again. This ability should appear often in suitable fights (not every scene, but regularly when ranged pressure fits).
+
+## 13. Thirteen Pillars (Void commanders) [canon roster; owner direction 2026-12-06: make list explicit]
+The thirteen Void commanders are called **Pillars** (plain word in narration: shadow knights/commanders). Opened Pillars serve Eden. Melsche, the Emperor of Void, is lord above the Pillars and is not counted among the thirteen. Every Pillar and every subordinate wears black Void armor always. Canon roster (bible/kits.md + bible/systems.md):
+
+| No. | Name | Plain role | Open/status | Subordinates (canon proposal) |
+|---|---|---|---|---|
+| X | **Vesk, the Lantern-Eyed** | scout/infiltrator, shadow disguise | opened (start) | 1,200 Lantern Watch scouts |
+| IX | **Gorrath, the Bastion** | warden/bulwark | opened (start) | 3,000 bastion guards |
+| VIII | **Mirelle, the Quiet Blade** | duelist/silent blade | opened (start) | 800 silent blades |
+| VII | **Hald, the Last Archer** | ranger/marksman | opens ch 80 | 1,000 marksmen |
+| VI | **Sefa, Cartographer of Doors** | pathfinder/doorwright | opens ch 240 | 900 road wardens |
+| V | **Lysandre, the Mender** | mender/chill-healer | opens ch 300 | 600 Chill menders |
+| IV | **Kaedros, the Siegebreaker** | breaker | opens ch 350 | 2,500 breakers |
+| III | **Ombrevar, Warden of the Deep Ranks** | commander/general | opens ch 380 | 4,000 deep-rank troops |
+| II | **Oriane, the Herald** | commander/herald | opens ch 410 | 1,500 herald companies |
+| I | **Nihl, the First** | Eden's mirror/void knight | rival ch 390, joins after test ch 515 | 3,000 First Companies |
+| XI | **Oreth, the Gatewarden** | gatewarden | opens ch 735 | 1,200 gate wardens |
+| XII | **Idrun, the Bell-keeper** | bell-keeper | opens ch 745 | 700 bell guards |
+| XIII | **Sabbe, the Last Ending** | last ending/commander | opens ch 760 | 2,000 last-ending troops |
+
+Rules: Pillars are Void shadow commanders, not humans. They may command lesser Void knights. Eden often uses opened Pillars/knights for scouting, blocking routes, securing exits, and clearing obstacles even when he does not fight in a group (Solo Leveling commander style), but show their presence/action clearly and do not let them solve scenes off-page. Vesk is Pillar X (not a human student).
+
+## 14. Tech consistency (1980 + mana, no mixed-anachronism) [owner direction 2026-12-06]
+- Baseline is 1980 Earth equivalent plus mana engineering. Guns/rifles/pistols/cannons/radios/telephones/cars/trucks/trains exist.
+- Melee weapons (swords, spears, lances, shields) remain normal because: mana wards can stop bullets, Hushborn/Veil fights often go close, mana-blades cut wards, and soldiers train both.
+- Do not add medieval-only daily tech (quills, oil lamps as normal, horse carts/carriages as normal transport, road-bandit fantasy without firearms logic). Horses exist as animals/riding school/ceremonial or limited rural use; not default transport.
+- Security/police/military should reflect 1980-level organization: records, radios/phones where appropriate, checkpoints, patrols, firearms, identity papers/badges.
+- If a scene uses older-looking gear, give a practical reason (mana interference, cost, ritual, silence, ward rules).
+
+## 15. Solar system and world frame [owner direction 2026-12-06]
+- **1 sun** (name: **Solis**).
+- **2 moons**: **Aurel** (pale silver, larger) and **Nox** (smaller, darker grey).
+- **7 planets orbit Solis** including Elysmar. Proposed names (design): **Cinderis**, **Verran**, **Elysmar**, **Kharos**, **Thalme**, **Orvane**, **Yser**.
+- Use sparingly in-story; only when natural (calendar, navigation, myth, astronomy class).
+
+## 16. Politics and religion frame [owner direction 2026-12-06]
+- Politics: Verandel is a kingdom under King Theodric IV, but daily rule runs through ministries/cabinet/Assembly structures (see section 4/4b). Noble houses, state bodies, orders, and the Assembly create real political pressure. Border war, refugees, food/supply, and security are political facts.
+- Religion/faith: people of Elysmar know the old gods/tenets (Aurelune, Sepiroth/Vault myths, saints/tenets) as faith, ritual, and politics. Faith is present but not sermonized; show it through oaths, funerals, temples, holidays, and arguments.
+- Do not turn chapters into lore essays. Reveal politics/religion through character choices, institutions, and scene details.
+
 ## 11. Production checklist [owner direction 2026-12-06]
 - Per chapter: read outline beat + state/summaries/knowledge/bible/rules -> draft scene-first (2000-2500) -> manual clarity/canon pass -> `check_chapter.py --strict` -> `gate.py` -> update summaries/state -> commit+push chapter+records only.
 - Do not stop between chapters except hard blocker (e.g. GitHub 403) or owner instruction. If context is full, checkpoint and continue.

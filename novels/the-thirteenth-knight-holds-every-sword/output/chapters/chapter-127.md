@@ -2,103 +2,87 @@
 
 The first shout came at noon.
 
-"Wren!"
+It reached Eden in the yard as he was tightening the strap on his practice glove.
 
-Eden was in the yard.
+"Wren!"
 
 He did not turn.
 
-Felix looked up from the bench.
+Felix looked up from the bench. "Was that—"
 
-"Was that—"
+"No."
 
-"No," Eden said.
+The shout came again.
 
-"Wren!" someone shouted again.
+"Wren!"
 
-From the gate.
+Not from inside the school. From the gate.
 
-Not one voice.
-
-Several.
-
-Felix stood.
-
-Eden stayed seated.
-
-"Don't," Eden said.
-
-Felix sat down.
-
-He did not look happy about it.
-
-The shouts kept coming.
+Then more than one voice.
 
 "Wren! Wren!"
 
-A rhythm.
+The rhythm was too clean to be anger. Anger stumbles. Anger breaks. This rose and fell like work.
 
-Too clean.
+Felix stood.
 
-Eden looked at the gate.
+Eden stayed seated and kept working the strap.
 
-A small crowd. Ten people. Maybe twelve.
+"Don't," Eden said.
 
-Not students.
+Felix sat back down, unhappy about obeying.
 
-Townspeople.
+Across the yard, heads turned. Students paused drills. A pair of instructors moved toward the gate with the calm speed of people who had expected trouble and hated being right.
 
-Some holding papers.
+Eden looked once.
 
-Some just shouting.
+A small crowd had gathered outside the iron bars. Ten, maybe twelve people. Town coats, not school uniforms. A few held papers as if paper made shouting legal. Most just shouted.
 
-A guard moved toward them.
+"Wren!"
 
-The crowd stepped back.
+The guard at the gate stepped forward. The crowd shifted back. The guard eased.
 
-Then shouted again.
+The shouting started again.
 
 Paid.
 
-It had to be.
+Eden knew the shape of paid noise. It had no real heat in it. Just repetition.
 
-No one shouted like that for free.
+Ysolde arrived from the office wing with a folder under her arm and no hurry in her walk. She stopped beside the low wall, watched the crowd for a moment, and opened the folder.
 
-Ysolde arrived with a folder.
+She did not look annoyed.
 
-She watched the crowd.
+She looked like someone counting change.
 
-She opened the folder.
+Her pen moved.
 
-She wrote a line.
+One line.
 
-Then another.
+Another.
 
-Eden watched her pen.
+Felix watched her with open fascination.
 
-"How many?" he asked.
+"How many?" Eden asked.
 
-"Nine," she said.
+"Nine," Ysolde said.
 
 "Nine what?"
 
 "Nine names I can see. Nine mouths. Nine coins behind them."
 
-She wrote the ninth line.
+She made the ninth line and paused.
 
-Then stopped.
+The tenth line stayed empty.
 
-The tenth line on the page stayed empty.
-
-"Why empty?" Eden asked.
+Eden waited.
 
 Ysolde closed the folder.
 
+"Why empty?" he asked.
+
 "The tenth is for the cat," she said.
 
-Felix looked at her.
-
-"You have a cat?"
+Felix blinked. "You have a cat?"
 
 "No."
 
@@ -106,25 +90,13 @@ Felix looked at her.
 
 "Because I decide what goes in my lines."
 
-Felix accepted this.
+Felix accepted this immediately. Eden did not, but the crowd was making enough noise that there was no room to argue about imaginary cats.
 
-Eden did not.
+The shouting faded as suddenly as it had started.
 
-But he let it go.
+The crowd broke apart. No lingering. No argument with the guard. They had delivered what they were paid to deliver.
 
-The shouts faded.
-
-The crowd broke up.
-
-Too fast.
-
-Another sign.
-
-Paid crowds left when the money ran out.
-
-Or when the message landed.
-
-The message had landed.
+That was worse than if they had stayed.
 
 Ysolde tucked the folder under her arm.
 
@@ -138,9 +110,7 @@ Ysolde tucked the folder under her arm.
 
 She left.
 
-Felix sat beside Eden.
-
-"That was weird," Felix said.
+Felix let out a breath. "That was weird."
 
 "Yes."
 
@@ -148,131 +118,55 @@ Felix sat beside Eden.
 
 "Yes."
 
-Felix looked at him.
-
-"That's your lying voice."
+Felix looked at him. "That's your lying voice."
 
 "It's my only voice."
 
-Felix did not laugh.
+He meant it as a joke. It came out too close to true.
 
-He counted on his fingers.
+Eden stood and walked toward the gate.
 
-"Ten people," he said. "Maybe twelve."
-
-"Eleven."
-
-Felix looked.
-
-The crowd was gone.
-
-"You counted that fast?"
-
-"Yes."
-
-Felix shook his head.
-
-Seraphine came across the yard.
-
-She walked past them.
-
-Stopped.
-
-Looked at Felix.
-
-"You're counting now?" she said.
-
-Felix blinked.
-
-"Yes."
-
-"Out loud?"
-
-"No."
-
-"You moved your lips."
-
-Felix covered his mouth.
-
-Seraphine watched him for one more second.
-
-Then she looked at Eden.
-
-Then she walked on.
-
-Felix lowered his hand.
-
-"She counted me counting," he said.
-
-"Yes."
-
-"That's rude."
-
-"Yes."
-
-Felix looked oddly pleased.
-
-Eden stood.
-
-He walked to the gate.
-
-The guard was there.
-
-Young. Tired.
+The guard there was young and tired, one hand still resting near the bar as if the crowd might remember it had a job.
 
 "Did you see badges?" Eden asked.
 
-The guard frowned.
-
-"Badges?"
+The guard frowned. "Badges?"
 
 "On them. Any mark."
 
-The guard thought.
+The guard thought. "Two had pins. Turned in."
 
-"Two had pins," he said. "Turned in."
-
-Eden's chest went cold.
+The cold settled under Eden's collar.
 
 "Turned in?"
 
 "Inward," the guard said. "Like they didn't want to show them."
 
-Eden nodded.
+Eden nodded once.
 
 "Thanks."
 
-He walked back.
+He walked back across the yard.
 
 Inward badges.
 
-Like the funicular guard.
+The same small wrong sign. Not the same people, maybe. The same habit.
 
-Not the same people.
+Felix caught up. "What did he say?"
 
-The same sign.
+"Two badges turned inward."
 
-He found Okoru.
+Felix's face changed. The humour dropped out of it cleanly.
 
-"Shouters," Eden said.
-
-"I heard."
-
-"Two had badges turned inward."
-
-Okoru's face went still.
-
-"The same as the funicular?"
+"Like the funicular?"
 
 "Same sign."
 
-Okoru swore.
+They found Okoru behind the equipment shed, where he had gone to smoke and pretend he did not smoke.
 
-"How many?"
+He listened without interrupting.
 
-"Eleven in the crowd. Two with badges."
-
-Okoru looked toward the gate.
+When Eden finished, he looked toward the gate.
 
 "They're gone?"
 
@@ -280,7 +174,7 @@ Okoru looked toward the gate.
 
 "Of course they are."
 
-He rubbed his jaw.
+He rubbed his jaw with his thumb.
 
 "Day one," he said.
 
@@ -294,117 +188,67 @@ He rubbed his jaw.
 
 Eden went back to class.
 
-He sat in the back.
-
-He wrote notes.
-
-He did not hear the lesson.
-
-He heard the shout.
+The lesson was geography. Rivers, roads, border towns. He wrote every line the master said and heard none of them.
 
 *Wren.*
 
-A name used like a stone.
+A name used like a stone thrown at a window.
 
-Throw it enough times.
+At the break Felix counted on his fingers.
 
-See what breaks.
+"Ten people," he said. "Maybe twelve."
 
-After class Lysette found him.
+"Eleven."
 
-"You didn't turn," she said.
+Felix looked at him. "You counted that fast?"
+
+"Yes."
+
+He had counted before he knew he was counting. The crowd, the gaps, the two who had not shouted at the same time as the others.
+
+Seraphine passed them on the path from the east wing.
+
+She was carrying a stack of folded programmes against her chest, school work from the council office. She slowed when she heard Felix.
+
+"You're counting now?" she said.
+
+Felix blinked. "Yes."
+
+"Out loud?"
 
 "No."
 
-"Good."
+"You moved your lips."
 
-She paused.
+Felix covered his mouth.
 
-"Felix counted."
+Seraphine watched him for one second longer than necessary. Her face gave nothing.
 
-"I know."
+Then she looked at Eden.
 
-"Seraphine counted Felix."
+Then she kept walking.
 
-Eden looked at her.
+Felix lowered his hand slowly.
 
-"Everyone is counting," he said.
+"She counted me counting," he said.
 
-Lysette nodded.
+"Yes."
 
-"That's what worries me," she said.
+"That's rude."
 
-She walked away.
+"Yes."
 
-Eden stood in the corridor.
-
-Day one.
-
-Eleven shouters.
-
-Nine lines.
-
-One empty line.
-
-Two inward badges.
-
-Too many numbers.
-
-He went to dinner.
-
-He ate bread.
-
-He did not answer to anything else.
-
-The hall was loud.
-
-Normal loud.
-
-He held onto it.
-
-Tomorrow would be day two.
-
-The crowd would come back.
-
-He knew it.
-
-Paid things always came back.
-
-He finished his bread.
-
-Felix pushed another roll at him.
-
-Eden took it.
-
-He ate that too.
-
-Small plan.
-
-Keep eating.
-
-Keep sitting.
-
-Keep not turning.
-
-The clock moved.
-
-He let it.
+He looked oddly pleased.
 
 The crowd came back before dusk.
 
-Same place.
-
-Different coats.
-
-Same shout.
+Same place. Different coats. Same rhythm.
 
 "Wren!"
 
-Eden was crossing the yard with Rowan.
+Eden was crossing the yard with Rowan when it started. Rowan flinched.
 
-Rowan flinched.
-
-"Why are they yelling?" Rowan asked.
+"Why are they yelling?" he asked.
 
 "Noise."
 
@@ -412,57 +256,29 @@ Rowan flinched.
 
 "Lots of people have that name."
 
-Rowan looked at him.
+Rowan looked at him and did not believe it. He stayed beside Eden anyway.
 
-He didn't believe it.
+The guard pushed the crowd back. The shouters laughed. Not angry laughter. Performance.
 
-But he stayed beside Eden.
+Rowan's hands curled.
 
-That was enough.
-
-The guard moved the crowd back again.
-
-This time the shouters laughed.
-
-Laughing.
-
-Like a game.
-
-Eden felt his jaw tighten.
-
-Rowan saw it.
-
-"Don't," Rowan said.
-
-"Don't what?"
-
-"Whatever you're thinking."
+"Don't," he said.
 
 Eden looked at him.
 
-Rowan's face was serious.
+"Whatever you're thinking," Rowan said. "Don't."
 
-Rare.
-
-Real.
+It was strange, hearing that from Rowan. Strange and good.
 
 "Okay," Eden said.
 
 The crowd left.
 
-Again.
+Ysolde watched from the steps, folder closed.
 
-Ysolde was on the steps.
+"Same people?" Eden asked.
 
-She did not open the folder.
-
-She just watched.
-
-Eden went to her.
-
-"Same people?"
-
-"Some," she said. "Two new. Three gone."
+"Some. Two new. Three gone."
 
 "Rotating."
 
@@ -470,9 +286,7 @@ Eden went to her.
 
 "Paid by shift."
 
-Ysolde looked at him.
-
-"You're learning."
+She looked at him. "You're learning."
 
 "I don't want to."
 
@@ -480,495 +294,155 @@ Ysolde looked at him.
 
 She went inside.
 
-Eden stayed on the steps.
+Felix arrived with bread, because Felix always arrived with bread when there was nothing else to offer. Clara and Rowan sat on the steps. Lysette came later with her notebook and no intention of talking.
 
-The yard was quiet again.
+They sat while the yard emptied and the light went out of the stone.
 
-Too quiet.
+No one said the name.
 
-Like the air after a bell.
+When Eden went to bed, the note was still under the book on his desk.
 
-He sat down.
+Three days.
 
-Rowan sat beside him.
+He crossed the first day out in his mind.
 
-Clara came out and sat on Rowan's other side.
+Two left.
 
-No one spoke.
+Outside, the gate was quiet.
 
-The three of them just sat.
+He knew better than to trust it.
 
-Felix appeared.
-
-He had bread.
-
-Of course.
-
-He handed pieces around.
-
-"Bad day?" he asked.
-
-"Normal," Eden said.
-
-Felix sat.
-
-Seraphine passed the steps.
-
-She slowed.
-
-Looked at Felix.
-
-Looked at the bread.
-
-Looked away.
-
-Felix watched her go.
-
-"She counted me again," he said.
-
-"She did not," Clara said.
-
-"She did. I felt it."
-
-Clara rolled her eyes.
-
-Rowan ate his bread.
-
-Eden ate his.
-
-The sun dropped behind the wall.
-
-Day one ended.
-
-Two days left.
-
-He went to his room.
-
-He took the paper from under the book.
-
-*Three days for an answer.*
-
-Two now.
-
-He put it back.
-
-He lay down.
-
-The ceiling was dark.
-
-He could still hear the shout.
-
-Not in the yard.
-
-In his head.
-
-*Wren.*
-
-He turned on his side.
-
-Sleep did not come easy.
-
-When it did, it was light.
-
-He woke before dawn.
-
-Day two.
-
-He got up.
-
-Washed.
-
-Put on his coat.
-
-Went down.
-
-The yard was empty.
-
-The gate was quiet.
-
-He stood there anyway.
-
-Waiting.
-
-Not for the crowd.
-
-For himself.
-
-He needed to know he could stand in the same place and not move.
-
-The crowd would come.
-
-He would not.
-
-That was the whole plan.
-
-Simple.
-
-Heavy.
-
-He stood until the bell rang.
-
-Then he went to eat.
-
-Bread again.
-
-Felix looked at him.
-
-"You're up early."
-
-"Yes."
-
-"Bad sleep?"
-
-"Yes."
-
-Felix nodded.
-
-He didn't make a joke.
-
-He just slid the butter over.
-
-Eden took it.
-
-Small things.
-
-That was how you got through clock days.
-
-Small things and not turning around.
+Paid things came back.
 
 The second day was louder.
 
-The crowd was bigger.
+Eden heard them through the classroom windows before he saw them. The words were muffled by glass and distance, but the rhythm was the same.
 
-Fifteen now.
-
-Ysolde counted from the steps.
-
-She did not write this time.
-
-Just counted.
-
-Eden sat in class and heard them through the windows.
-
-Muffled.
-
-Still there.
-
-*Wren.*
+Wren. Wren.
 
 Master Renn closed the window.
 
 The sound came through anyway.
 
-Students looked at each other.
+Felix sat in front of Eden this time, shoulders squared like a barrier he had decided to become. Rowan took the bench by the aisle. Clara sat behind him. None of them looked at Eden when they did it.
 
-One looked at Eden.
+That was the kindness of it.
 
-Eden wrote his notes.
+At break the crowd was larger. Fifteen now. Ysolde stood on the steps and counted without writing.
 
-The letters came out neat.
+Eden stayed where he was.
 
-His hand stayed steady.
+A student near the door looked at him, then looked away.
 
-Inside, not so much.
+Felix leaned back. "You're famous in the worst way."
 
-At break the crowd was still there.
+"Yes."
 
-Felix stood in front of Eden.
+"I've been famous in stupid ways. This is worse."
 
-Not blocking.
+"Thank you."
 
-Just there.
+"Any time."
 
-Rowan stood on the other side.
+The guards moved the crowd on. Two people left first, quick and quiet.
 
-Clara behind.
-
-Lysette at the bench.
-
-No one said they were doing it.
-
-They just were.
-
-Eden looked at them.
-
-"You're all obvious," he said.
-
-"Good," Felix said.
-
-"It's not good."
-
-"It is for us."
-
-The crowd shouted again.
-
-Rowan flinched.
-
-Then he didn't.
-
-He straightened.
-
-Clara's hand went to his sleeve.
-
-He stayed.
-
-Eden felt something tight in his chest.
-
-Not fear.
-
-Something else.
-
-The guard pushed the crowd back.
-
-A man in the front stumbled.
-
-His coat opened.
-
-Eden saw the badge.
+Eden saw the pin on one of them as the coat shifted.
 
 Turned inward.
-
-He looked for the second.
-
-There.
-
-A woman near the back.
-
-Same thing.
-
-Pin turned to the cloth.
 
 He touched Felix's arm.
 
 "Two," he said.
 
-Felix looked.
+Felix looked. His jaw tightened.
 
-He saw them.
+"I see them."
 
-His jaw tightened.
+By evening the crowd was tired and smaller. The money was thinning. The point had already been made.
 
-"I see them," he said.
+Eden reported the badges to Okoru.
 
-The crowd broke up.
+Okoru listened, said nothing for a while, then spat to the side of the path.
 
-The two with badges left first.
-
-Fast.
-
-Not looking back.
-
-Eden watched them go.
-
-Same direction.
-
-Lower city road.
-
-Of course.
-
-He reported to Okoru.
-
-Okoru listened.
-
-Said nothing for a while.
-
-"Two days left," Okoru said.
-
-"One now."
-
-Okoru nodded.
-
-"Tomorrow is the last."
+"Same sign," he said.
 
 "Yes."
 
-"Then we see."
+"That means it's not a crowd. It's a message wearing a crowd."
 
-Eden hated that.
+Eden had thought the same. Hearing Okoru say it made it heavier.
 
-Seeing meant waiting.
+"Two more days," Okoru said.
 
-Waiting meant the other side moved.
+"One now."
 
-But moving first was what they wanted.
+Okoru's one good hand tightened once. "Then keep not turning."
 
-So he waited.
+It was the simplest instruction Eden had ever been given.
 
-He went to the yard.
+It was also hard.
 
-He trained.
+At dinner Lysette sat down across from him with her tray and her notebook.
 
-He hit the post until his shoulder hurt.
-
-Then he hit it again.
-
-Felix watched.
-
-"That's not training," Felix said.
-
-"It is today."
-
-Felix picked up a sword.
-
-"Then hit me."
+"You didn't turn," she said.
 
 "No."
 
-"Why?"
+"Good."
 
-"Because you'll talk."
+She opened the notebook, then closed it again.
 
-"I always talk."
+"Felix counted."
 
-"Exactly."
+"I know."
 
-Felix grinned.
+"Seraphine counted Felix."
 
-He talked anyway.
+Eden looked up.
 
-About the weather. About soup. About a dog he saw.
+Lysette's face was perfectly serious.
 
-Eden hit the post.
+"Everyone is counting," he said.
 
-The sound was good.
+"That's what worries me," she said.
 
-Solid.
+She picked up her spoon and ate as if she had not just made the room feel smaller.
 
-Simple.
+The third day came cold and clear.
 
-The day ended.
+Eden woke before dawn and lay in the dark listening for a sound that was not there. No shouting. No bell. Just Felix breathing and the old building settling around them.
 
-The crowd came once more at dusk.
+He dressed and went down to the yard.
 
-Smaller.
+The gate was empty.
 
-Seven people.
+He stood there anyway.
 
-Tired.
+He needed to know he could stand in the same place and not turn.
 
-The money was running out.
+When noon came, the crowd returned.
 
-Or the point was made.
+Five people.
 
-They shouted.
+No papers this time. No energy. The shout went up once, then again, weaker.
 
-Eden did not turn.
+"Wren."
+
+Eden stood with his hands at his sides.
+
+He did not turn.
 
 The guard moved them on.
 
 They went.
 
-Day two done.
+That was all.
 
-Eden sat on the steps.
+No answer. No running feet. No name dragged across the yard.
 
-Felix brought bread.
+The clock had run out.
 
-Rowan brought nothing and looked sorry about it.
-
-Clara brought a blanket.
-
-Lysette brought her notebook.
-
-They sat.
-
-No one talked about the name.
-
-They talked about class.
-
-About the broken window.
-
-About Rowan's soup collar.
-
-Normal things.
-
-Eden let the normal things cover him.
-
-He ate.
-
-He listened.
-
-The sky went dark.
-
-Tomorrow.
-
-One more day.
-
-He could do one more day.
-
-He went to bed.
-
-The paper said three days.
-
-He crossed one in his head.
-
-Then another.
-
-One left.
-
-He slept.
-
-Morning came.
-
-Day three.
-
-He woke up ready.
-
-That was the strange part.
-
-Not calm.
-
-Ready.
-
-He dressed.
-
-Went down.
-
-The yard was empty.
-
-He stood at the gate.
-
-The crowd came at noon.
-
-Smaller still.
-
-Five people.
-
-No badges this time.
-
-Or better hidden.
-
-They shouted.
-
-"Wren."
-
-Once.
-
-Twice.
-
-Three times.
-
-Eden stood.
-
-Did not turn.
-
-The guard moved them.
-
-They left.
-
-That was it.
-
-No answer.
-
-No flinch.
-
-No one came running.
-
-The clock ran out.
-
-Eden stood in the yard.
-
-Felix came over.
+Felix found him by the wall.
 
 "That's it?" Felix asked.
 
@@ -978,122 +452,110 @@ Felix came over.
 
 "Maybe."
 
-Felix looked at the empty gate.
-
-"I wanted something to happen."
+Felix looked at the empty gate. "I wanted something to happen."
 
 "No you didn't."
 
-Felix thought.
+Felix thought about it.
 
 "Yeah," he said. "I didn't."
 
-Eden looked at the road.
+Eden looked at the road beyond the bars.
 
-Empty.
+The name had been thrown. He had not picked it up.
 
-The three days were done.
+It felt less like victory than like holding your breath for three days and realizing you were still alive.
 
-The name hung in the air.
+Ysolde passed him on the way to the office.
 
-Unanswered.
+"Clock's done," Eden said.
 
-He turned and went back inside.
+She opened the folder, glanced at the nine lines, and closed it again.
 
-Small plan.
-
-It had worked.
-
-For now.
-
-He went to Ysolde.
-
-She was at her desk.
-
-She opened the folder.
-
-Nine lines.
-
-The tenth still empty.
-
-"Done?" she asked.
-
-"Clock's done."
-
-"Clock's never done," she said. "It just changes shape."
-
-Eden looked at the nine lines.
-
-"Who were they?"
-
-"Paid mouths. Two with old pins. One with a debt in the lower city."
-
-"Names?"
-
-"Not for you."
-
-Eden nodded.
-
-Fair.
-
-Ysolde closed the folder.
-
-"You did well," she said.
-
-"I sat."
-
-"That's what I said."
-
-She picked up her pen.
-
-Eden left.
-
-In the corridor he passed Lysette.
-
-She looked at him.
-
-"Still here?" she asked.
-
-"Still here."
-
-"Good."
+"Clocks don't finish," she said. "They change shape."
 
 She kept walking.
 
-Eden went to the yard.
+Eden stayed by the wall a moment longer.
 
-The gate was empty.
+The yard was ordinary again. Boys crossing with practice swords. A girl laughing at something near the well. A bell ringing for the right reason.
 
-The road was empty.
+He let the ordinariness sit on his shoulders.
 
-The name was still his.
+The thing about a clock was that it made every normal act feel staged. Eating. Walking. Sitting in class. Every hour asked the same question: are you going to run?
 
-He took a breath.
+He had not run.
 
-Three days.
+He went to the dining hall and found Felix with two rolls and no patience.
 
-No answer.
+"You survived," Felix said.
 
-No turn.
+"So far."
 
-He could carry that.
+"That's how surviving works."
 
-The next thing would come.
+Felix pushed a roll across the table.
+
+Eden took it.
+
+The bread was warm. The hall smelled of soup and smoke. Someone behind them dropped a cup and swore. Normal noise.
+
+He had missed normal noise.
+
+The kind that meant nobody was looking for blood or names tonight.
+
+Seraphine passed their table on the way to the council board. She paused just long enough to look at Felix.
+
+"You're still counting?" she asked.
+
+Felix froze with the roll halfway to his mouth.
+
+"No," he said.
+
+She looked at his fingers.
+
+Felix looked at his fingers too. They were tucked in, but the thumb had moved.
+
+Seraphine said nothing.
+
+She walked on.
+
+Felix stared after her. "I wasn't counting."
+
+"You were counting," Eden said.
+
+"I was thinking."
+
+"With your thumb."
+
+Felix lowered his hand to the table and covered it with his other hand.
+
+"She is annoying," he said.
+
+"Yes."
+
+He took a bite of bread and looked less annoyed than he sounded.
+
+Eden ate too.
+
+The clock had run out.
+
+The name was still out there somewhere in the lower city, hanging in the air where it had been thrown. A name did not disappear because a crowd went home.
+
+But for one afternoon he had not answered it.
+
+He had kept his place.
+
+He had eaten bread.
+
+He had stayed boring.
+
+In a week like this, that counted as a win.
+
+He finished the roll and brushed the crumbs from his hands.
+
+Tomorrow would bring something else.
 
 It always did.
 
-But not this minute.
-
-This minute was quiet.
-
-He let it be quiet for as long as it would last.
-
-Then he went to find Felix and eat something warm and simple.
-
-Bread would do.
-
-Bread always did when the whole long day had been strange and far too loud like this one.
-
-Felix would have some.
-
-He always did too.
+But the tenth line in Ysolde's folder stayed empty, and for once that felt exactly right to him.

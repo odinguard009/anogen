@@ -1,11 +1,14 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 30 (Wed 23 Dec, PR 112) [arc 1 rewrite]
+## After ch 31 (Mon 4 Jan, PR 113) [arc 1 rewrite]
 
-- Duke Argentine: found the gang's orders (car route known, name misspelled) and Strent's letter naming "the boy's late mother". Went to the chapel with his helm, hummed, left the lamp dark, and drove to the capital. Plans to confront Strent, then the king.
-- Bertram: read the fifth lamp as an omen; promised to send word to the king by Friday.
-- Greta: worried; baked bread.
-- Open threads: who wrote the mother into the file; the grey hat; the circle mark; the Duke in the capital.
+- Eden Wren (18, rank 8): on southern wall, front battlement, Choir season; saw aura/mana-lock/Ward-plate demo; heard the off-key lullaby from the groundskeeper; felt the deep cold.
+- Squad (Lysette, Rowan, Clara, Felix): posted together under Okoru's order.
+- Sergeant Dorn: wall veteran; demonstrated gun limits.
+- Old groundskeeper: school pin, hums the lullaby wrong.
+- Old soldier: "the ground's cold... like she turned her back."
+- Hook state: a Choir has arrived; birds silent.
+- Open threads: Choir attack; the groundskeeper; the lullaby; deep cold; the Duke in the capital; inquiry.
 
 ## Next
-- Ch 31 per arc-1 outline. Obey world-lock/canon, N12 worldbuilding, no info dump.
+- Ch 32 per arc-1 outline. Obey world-lock/canon, N12 worldbuilding, no info dump.

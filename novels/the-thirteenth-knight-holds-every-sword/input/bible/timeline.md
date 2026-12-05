@@ -1,4 +1,6 @@
 # Timeline
+
+Canon note (2026-12-06): Eden is reincarnation of Emperor Melsche and leader of Thirteenth Vigil. Thirteenth Vigil = 1 Eden + 12 Pillars; the 12 Pillars obey Eden/Emperor.
 Kind: FACT | Owns: calendar rules and fixed dated events | Not here: chapter plans -> outline/; chapter history -> process/records/
 
 
@@ -64,7 +66,7 @@ Arc 1: about one day per chapter in the first half, then week by week on the Wal
 
 #### Before the Breach
 - Before worlds: the Ten Sovereigns of the Sepiroth make worlds together. Kaurveth (Want) devours worlds and is cast beneath the Void; Melsche (Ending) sits on the throne as the lid. Myrrhen dissolves into Elysmar as mana. Melsche and Sepiroth war over the remnants. About 3,000 years before the Breach: Vehra's Binding of Thrones seals the gods' wills into mortal hosts on Elysmar, passing on death; Melsche stays free as the lid; Sepiroth is bound to the Vault's gate (bible/creatures.md, bible/creatures.md).
-- Ages ago: the Emperor of Void rules the Void from the Throne of Nothing; Thirteen Pillars and nine sleeping legions serve him; beneath him lies the Hush. The Dragon Sepiroth rules Heaven Gate and keeps the Vault; its Valkyries glean holy weapons from dying worlds. Dragon and Emperor: enemies for ten thousand years.
+- Ages ago: the Emperor of Void rules the Void from the Throne of Nothing; Twelve Pillars and nine sleeping legions serve him; beneath him lies the Hush. The Dragon Sepiroth rules Heaven Gate and keeps the Vault; its Valkyries glean holy weapons from dying worlds. Dragon and Emperor: enemies for ten thousand years.
 - Halveren is a patchwork of realms: Verandel (House Aurenmark) and eleven other kingdoms, plus Skarnheim and the Aurelis See. House Argentine has served the Aurenmark crown for centuries.
 
 #### Breach and conquest

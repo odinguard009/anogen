@@ -105,7 +105,7 @@ Narration uses the plain word everyone knows. A story label is only a NAME, said
 | Concept | Plain word (narration) | Label (a name only; explain at first use) |
 |---|---|---|
 | members of the terror network | terrorists, terror cell, terror leader | Ashen Crowns (the network); Ember = a soldier; Cinder = a new recruit; Crown = a grafted leader (as in glossary.md) |
-| Eden's thirteen Void commanders (the opened ones serve him; thirteen in all) | shadow knights | Pillars |
+| Eden's twelve Void commanders (the opened ones serve him; twelve Pillars in all; Thirteenth Vigil = Eden + 12 Pillars) | shadow knights | Pillars |
 | the school tournament | the tournament | the Silver Lists |
 | the trading firm behind the plot | the trading company | Lanternhouse Compact |
 | Hushborn general | general | Hierarch |
@@ -132,7 +132,7 @@ The leak table for Eden's identity is in `process/records/knowledge.md` (read it
 - **Veil record:** Eden has killed dozens of Veils, domestic and foreign. Abroad he is known by aliases such as **Black Reaper** and **Golden Sword** (use as rumors/names in-world, not constant narration labels).
 - **Inead / Golden Lightning [owner direction 2026-12-06]:** Eden can fire a lightning projectile from **[Inead]** called **Golden Lightning**. It is a fast ranged shot aimed at a target; after each use it needs a **2-minute charge** before it can be used again. This ability should appear often in suitable fights (not every scene, but regularly when ranged pressure fits).
 
-## 13. Thirteen Pillars (Void commanders) [canon roster; owner direction 2026-12-06: make list explicit]
+## 13. Twelve Pillars (Void commanders) [canon roster; owner direction 2026-12-06: make list explicit]
 The thirteen Void commanders are called **Pillars** (plain word in narration: shadow knights/commanders). Opened Pillars serve Eden. Melsche, the Emperor of Void, is lord above the Pillars and is not counted among the thirteen. Every Pillar and every subordinate wears black Void armor always. Canon roster (bible/kits.md + bible/systems.md):
 
 | No. | Name | Plain role | Open/status | Subordinates (canon proposal) |
@@ -149,7 +149,7 @@ The thirteen Void commanders are called **Pillars** (plain word in narration: sh
 | I | **Nihl, the First** | Eden's mirror/void knight | rival ch 390, joins after test ch 515 | 3,000 First Companies |
 | XI | **Oreth, the Gatewarden** | gatewarden | opens ch 735 | 1,200 gate wardens |
 | XII | **Idrun, the Bell-keeper** | bell-keeper | opens ch 745 | 700 bell guards |
-| XIII | **Sabbe, the Last Ending** | last ending/commander | opens ch 760 | 2,000 last-ending troops |
+| XII | **Idrun, the Bell-keeper / Last Ending** | bell/last ending | opens ch 745 (arc 16); Last Ending at 760 | 2,700 bell/last-ending troops |
 
 Rules: Pillars are Void shadow commanders, not humans. They may command lesser Void knights. Eden often uses opened Pillars/knights for scouting, blocking routes, securing exits, and clearing obstacles even when he does not fight in a group (Solo Leveling commander style), but show their presence/action clearly and do not let them solve scenes off-page. Vesk is Pillar X (not a human student).
 

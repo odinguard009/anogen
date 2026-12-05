@@ -11,7 +11,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Gear rule:** every gear item has one user, one visible detail, a corak and a storage (equipment.md).
 - **Spirits:** a spirit contract is held only by the knights listed in the Spirit lines. Nobody else gets a spirit without an owner order.
 - **Unbind:** each MAIN person (the Squad Nine and the circle, the Argentine Duke, the king, the king's secretary, and the masters who fight) has one Unbind between chapter 201 and chapter 350. The table in section "Unbind and the Pillars" is the one home for the list. Nobody else has an Unbind on page.
-- **Pillars:** the Thirteen Pillars are listed in section "Unbind and the Pillars"; the registry cannot read them (systems.md section 11).
+- **Pillars:** the Twelve Pillars are listed in section "Unbind and the Pillars"; the registry cannot read them (systems.md section 11).
 - **Labels:** every named weapon, ability, skill, Unbind and job is written in bold brackets on the page (**[Name]**). Before chapter 380 the Sepiroth Gate is labelled **[Vault Gate]**; from chapter 380 it may be labelled **[Sepiroth Gate]** (reveal-guard sepiroth_name). The Door is labelled **[Vacuss Door]** (systems.md section 15).
 - **Descriptions:** write a technique as look, body, effect and limit, and one aura sign. A one-line tag is not a description.
 - **(proposed)** marks a field the assistant chose to complete a kit; the owner approves or changes it. **(none)** marks a field canon does not give, with the reason.
@@ -326,8 +326,8 @@ Rules: no permanent price, no once-only use, no mandatory hollow after-state. Un
 
 Rule: every Unbind is hinted at least ten chapters before (plant column) and the visible sign appears in the scene. The chant is shown on use. Two Unbinds may appear in one chapter only in major war set-pieces (rare).
 
-### Pillar table: the Thirteen Pillars of Void (owner order 2026-12-01)
-Owner order 2026-12-01: each Pillar is a general-class commander with its own ability, and each commands its own specialist subordinates (the column "Subordinates"; the numbers are the assistant's proposal, confirmed by the owner on 2026-12-01). The Emperor, Melsche, stands ABOVE the Pillars as their lord (the same position as the Monarch above the commanders in the Solo Leveling reference the owner gave); he is not one of the thirteen. At the start Eden commands three opened Pillars and their subordinates: Vesk 1,200 + Gorrath 3,000 + Mirelle 800 = 5,000. Each Pillar he opens adds its own subordinates. Every Pillar and every subordinate wears black Void armor always.
+### Pillar table: the Twelve Pillars of Void (owner order 2026-12-01; revised 2026-12-06)
+Owner order 2026-12-01: each Pillar is a general-class commander with its own ability, and each commands its own specialist subordinates (the column "Subordinates"; the numbers are the assistant's proposal, confirmed by the owner on 2026-12-01). **Eden Aster Argentine is the leader of Thirteenth Vigil and the reincarnation of the Emperor (Melsche). The 12 Pillars obey Eden/Emperor.** "Thirteenth Vigil" is named for its total count: 1 Eden + 12 Pillars = 13. At the start Eden commands three opened Pillars and their subordinates: Vesk 1,200 + Gorrath 3,000 + Mirelle 800 = 5,000. Each Pillar he opens adds its own subordinates. Every Pillar and every subordinate wears black Void armor always.
 
 | No. | Name | Role | Armor | Weapon | Opened (chapter) | Subordinates (owner confirmed 2026-12-01) |
 |---|---|---|---|---|---|---|
@@ -342,10 +342,9 @@ Owner order 2026-12-01: each Pillar is a general-class commander with its own ab
 | II | Oriane, the Herald | Commander, Herald | [Herald Black] | banner staff (proposed) | 410 | 1,500 herald companies |
 | I | Nihl, the First | Void Knight (Eden's mirror) | [Nihra] | Void blade (proposed) | 390 as rival, joins after the test (515) | 3,000 First Companies |
 | XI | Oreth, the Gatewarden | Warden, Gatewarden (proposed) | [Gate Black] | gate-bar (proposed) | opens 735 (arc 16) | 1,200 gate wardens |
-| XII | Idrun, the Bell-keeper | Mender, Bell-keeper (proposed) | [Bell Black] | bell-staff (proposed) | opens 745 (arc 16) | 700 bell guards |
-| XIII | Sabbe, the Last Ending | Commander, Last Ending (proposed) | [Last Ending] | long black blade (proposed) | opens 760 (arc 17, the Throne of Nothing) | 2,000 last-ending troops |
+| XII | Idrun, the Bell-keeper / Last Ending | Mender/Commander (proposed) | [Last Bell] | bell-staff / long black blade (proposed) | opens 745 (arc 16); fulfills Last Ending at Throne of Nothing 760 (arc 17) | 2,700 bell/last-ending troops |
 
-Melsche, the Emperor of Void, is the lord of the Pillars and is not counted among the thirteen (creatures.md).
+The Emperor name/title is Melsche; Eden is Melsche's reincarnation and the living leader the 12 Pillars obey (creatures.md / world-lock).
 
 ### Set piece: the Door and the Gate together (owner order 2026-12-01)
 At the Grey Shepherd fight (arc 6, block 286-290, chapter 290) Eden opens the Vacuss Door and the Sepiroth Gate in one breath. The shadow army wakes in the Vault's light and each soldier takes one Vault weapon from the Gate. This scene is the first use of both powers together on the page. Label rule: before chapter 380 the Gate is **[Vault Gate]**.
@@ -454,25 +453,15 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 - **Spirit.** (none).
 - **First on page.** Not scheduled. Unopened until arc 16-17 (Throne of Nothing).
 
-### Twelfth Pillar, Idrun (unopened; the Bell-keeper)
-- **Class and job.** None registered. True reading: Mender, Bell-keeper (proposed).
-- **Armor.** **[Bell Black]** (proposed): black Void armor covering the whole body; a small bell at the throat that does not ring.
-- **Weapons.** A bell-staff (proposed).
-- **Tenet.** Bell-keeper (proposed): the bell that rings once for every Pillar's opening.
-- **Skills.** Toll (limit: one toll per Pillar).
+### Twelfth Pillar, Idrun (unopened; the Bell-keeper / Last Ending)
+- **Class and job.** None registered. True reading: Mender/Commander, Bell-keeper and Last Ending (proposed).
+- **Armor.** **[Last Bell]** (proposed): black Void armor covering the whole body; a small bell at the throat that does not ring, and a white thread at the helm where a face should be.
+- **Weapons.** A bell-staff and long black blade (proposed).
+- **Tenet.** Bell-keeper / Last Ending (proposed): rings once for every Pillar's opening and closes the Void at the Throne of Nothing.
+- **Skills.** Toll (limit: one toll per Pillar). Close (limit: only when the Void is closing).
 - **Unbind.** (none).
 - **Spirit.** (none).
-- **First on page.** Not scheduled. Unopened until arc 16-17.
-
-### Thirteenth Pillar, Sabbe (unopened; the Last Ending)
-- **Class and job.** None registered. True reading: Commander, Last Ending (proposed).
-- **Armor.** **[Last Ending]** (proposed): black Void armor covering the whole body, with a white thread at the helm where a face should be.
-- **Weapons.** A long black blade (proposed).
-- **Tenet.** The Ending (proposed): the last Pillar, the one who closes the Void.
-- **Skills.** Close (limit: only when the Void is closing).
-- **Unbind.** (none).
-- **Spirit.** (none).
-- **First on page.** Not scheduled. Unopened until the Throne of Nothing (arc 16-17).
+- **First on page.** Not scheduled. Unopened until arc 16-17 (Ringing Seat / Throne of Nothing).
 
 ### Count Lucan Merrow (Regent; Intelligence Service master)
 - **Class and job.** Registered: none (a count and an envoy). True reading: Scholar (proposed).

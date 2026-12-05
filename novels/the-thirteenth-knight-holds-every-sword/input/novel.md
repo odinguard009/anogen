@@ -12,7 +12,7 @@ Owner's wording of each rule is kept in `process/decisions.md` (history) and in 
 One to three words, never starting with The/A/An, never repeated, safe to print. ERROR for every chapter (`tools/world_check.py`).
 
 ## N3. Knowledge ledger (owner order 2026-12-01; old S31)
-Eden's identity as an Argentine and as the Thirteenth Vigil is told to nobody, friends included, before its reveal chapter; it comes out slowly. `process/records/knowledge.md` lists who knows what and when, and the rules drawn from the old leak report. A chapter that needs someone to know sooner is an owner decision: log it in `input/proposals.md` first.
+Eden's identity as an Argentine and as the Thirteenth Vigil (1 Eden + 12 Pillars; Eden is reincarnation of Emperor Melsche and leader of the 12 Pillars) is told to nobody, friends included, before its reveal chapter; it comes out slowly. `process/records/knowledge.md` lists who knows what and when, and the rules drawn from the old leak report. A chapter that needs someone to know sooner is an owner decision: log it in `input/proposals.md` first.
 
 ## N4. Plain word first (owner order 2026-12-01; old S32)
 Narration uses the plain word everyone knows (terrorists, general, tunnel, tournament); a story label is only a name, never a replacement (world-lock section 9; key `plain_first`).

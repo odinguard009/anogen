@@ -43,6 +43,13 @@ On CHAPTER NUMBERS, `outline/arc-N.md` wins over the bible (input/style/techniqu
 
 Short arcs are deliberate, not filler: 25 chapters each for the two Heaven Gate movements (the vault and the trial are different kinds of story), 35 for the epilogue (no second long slice-of-life arc). Future insertions go at arc boundaries (for example between 12 and 13) and must keep the total inside 600-1000.
 
+## Endgame canon (locked, 2026-12-06)
+- Eden is reincarnation of Emperor Melsche and leader of Thirteenth Vigil. Thirteenth Vigil = 1 Eden + 12 Pillars = 13. The 12 Pillars obey Eden/Emperor.
+- Twelve Pillars only (no 13th): Vesk X, Gorrath IX, Mirelle VIII, Hald VII, Sefa VI, Lysandre V, Kaedros IV, Ombrevar III, Oriane II, Nihl I, Oreth XI, Idrun XII (Bell-keeper/Last Ending). Idrun opens ch745 and fulfills Last Ending at Throne of Nothing ch760.
+- Unbind model: chant + name invocation per use; base limit differs per character; no permanent price/hollow after-state; grows with training/use.
+- Eden public identity remains hidden until planned reveals; Eden does not show Eden-power in front of others before reveal beats (Lysette S2 ch140, public later). Use 1980+mana realism and real security logic.
+- Arc 17 ends with Throne of Nothing / Void closed by Eden's choice and Eden giving up the Door; Arc 18 is decompression/aftermath only (no new apocalypse).
+
 ## Rules
 - Time and graduation: all dates in bible/timeline.md (wins). Close third person (profile.md). Labels **[Name]**.
 - Enemy type changes each arc. Eden is overpowered; tension is path and price, never a fake last-second rescue.

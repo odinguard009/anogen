@@ -10,7 +10,7 @@ Kind: ORDER | Owns: the owner's original request and size limits, in the owner's
 - Never boring: twists planted early, moments that touch the reader, scenes that are tense and fast.
 
 ## Protagonist
-- Eden Aster Argentine (public Eden Wren), Year 5 student / Ladder 8 / Thirteenth Vigil. Entered Hallowcrest in Year 1 like other students; knew Felix since Year 1. Lysette only truly noticed him when they shared a class in Year 5.
+- Eden Aster Argentine (public Eden Wren), Year 5 student / Ladder 8 / Thirteenth Vigil (1 Eden + 12 Pillars; Eden is Emperor Melsche reincarnation/leader). Entered Hallowcrest in Year 1 like other students; knew Felix since Year 1. Lysette only truly noticed him when they shared a class in Year 5.
 - Look: dark black-brown hair, gold eyes (Argentine mark), tall/slim-looking in clothes but compact, muscular, full of old scars. Plain school coat, cuffs buttoned, one glove off only when angry.
 - Close third person, past tense (owner order 2026-11-26; narrator may add one short plain remark, style-pack.md): the camera follows Eden from outside. He is flat: he feels little and late, so the narration shows actions, objects and others' reactions, never his feelings. Fights are shown like a tactician's plan.
 - Nonchalant on the surface, secretly caring, cool, realistic, honest, principled. Uses opened Pillars/Void knights on missions for scouting/clearing obstacles (commander style). Abroad known as Black Reaper / Golden Sword.

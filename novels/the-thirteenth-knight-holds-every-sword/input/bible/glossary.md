@@ -597,7 +597,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Tawanqar Highland Commonwealth
 - Teeth
 - Ten
-- Thirteen Pillars
+- Twelve Pillars
 - Ten Sovereigns
 - Ten Thrones
 - Tenet
@@ -613,7 +613,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Theodora
 - Theodric
 - Thessa
-- Thirteenth Vigil
+- Thirteenth Vigil (1 Eden + 12 Pillars; Eden is reincarnation of Emperor Melsche, leader)
 - Thornmere
 - Rangers
 - Thousand Mouths
@@ -856,7 +856,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 - Telephone exchange = the building where calls are routed; dial telephones work in towns, and operators still connect long distance calls.
 
 #### Other
-- Thirteenth Vigil = the secret group that kills Veils; a half-believed legend.
+- Thirteenth Vigil = Eden (leader, reincarnation of Emperor Melsche) + 12 Pillars = 13; secret order that kills Veils; a half-believed legend.
 - Ashen Crowns = a network of heirs of conquered kingdoms.
 - Ball = the school dance (Lantern Ball).
 - Rotation = the winter posting on the Southern Wall.

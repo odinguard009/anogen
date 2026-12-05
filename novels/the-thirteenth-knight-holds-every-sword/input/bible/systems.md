@@ -182,9 +182,9 @@ Who wins is never settled by this list. A small tank used well is better than a 
 | Inead (sword) | relic via the Gate | hand-and-a-half sword of gold light made solid (owner order 2026-11-25), plain grey grip; gives off a plain gold light and rings softly when drawn, the loud opposite of Eden's black armor; makes light honest: illusions fail, Veils show grey | none (owner order 2026-12-02) |
 | Sepiroth Gate | god power, Valkyrie birthright | summons ANY weapon or relic stored in the Sepiroth Vault (section 15); lends them by middle name | none (owner order 2026-12-02) |
 | Raiments and Tolls | gear | holy armor, each with one power | Tolls add weight; seventh Toll Keeps (Eden: the Emperor surfaces) |
-| Umra | Door gear (the Void) | black plate rising from his shadow, silent, gold seams that flash once | Chill; reads as Thirteenth Vigil to anyone who sees |
+| Umra | Door gear (the Void) | black plate rising from his shadow, silent, gold seams that flash once | Chill; reads as Thirteenth Vigil (1 Eden + 12 Pillars; Eden reincarnation of Emperor Melsche, leader) to anyone who sees |
 | Aster | Vault Raiment (Tolls; seventh keeps the wearer) | silver line at every joint, covers the body in one beat | Tolls; reads as Thirteenth Vigil to anyone who sees |
-| Thirteen Pillars | Door summons | each has own aura, skills and voice | never kill humans (the Emperor's law) |
+| Twelve Pillars | Door summons | each has own aura, skills and voice | never kill humans (the Emperor's law) |
 | Witness (Lysette) | Tenet | replays a place's last minutes as ghost-light | still place, time; headache at half a minute, nosebleed at five |
 | Dawnbreak (Rowan) | Tenet | gold light that burns Hushborn and throws hard shadows | drains warmth; makes him easy to see |
 | Trail (Felix) | Tenet | a thin washed-out line of light shows where boots passed and stone was dragged | needs quiet; crowds blur it; fades where tracks are swept |
@@ -383,7 +383,7 @@ At age 10 Liora's Valkyrie art Keeping sealed his Gate, his Door and his memory 
 - The dream of endless war: the Emperor's memories of aeons of war across worlds, leaking as the seal thins. Suffocating. Quiet only near Lysette (reason ch 205).
 - Later moves: Shadow Step (shadow-to-shadow step in sight, ch 70); Shadow Swallow (close a door on an attack and swallow it, ch 180); Dusk Throne (the Emperor's true form, ch 400).
 
-##### 15e. The Thirteen Pillars (owner order 2026-12-01: 13 Pillars, the strongest and most loyal of the Emperor; the full table is in bible/kits.md, section Pillars)
+##### 15e. The Twelve Pillars (owner order 2026-12-01: 12 Pillars, the strongest and most loyal of the Emperor; the full table is in bible/kits.md, section Pillars)
 - X Vesk, the Lantern-Eyed: scout, shadow-disguises, sarcastic. Unlocked.
 - IX Gorrath, the Bastion: giant shield-knight, gentle, bad liar, does all the Thirteenth Vigil "voices". Unlocked.
 - VIII Mirelle, the Quiet Blade: duelist, nearly silent. Unlocked.

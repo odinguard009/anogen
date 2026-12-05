@@ -76,7 +76,7 @@ NOTE (2026-11-30): the earlier proposal at ch 600 is retired. The engagement (la
 
 ### Twist ladder, part 2 (extra feeds: process/records/threads.md) (ch 301-800 reveals). Format: twist | plants | misdirection | revealed
 
-20. Eden is not the Emperor reborn: the Emperor gave his whole essence to keep him alive and is ending inside him | plants: 2 (Tutor never says "you are me"), 111, 230, 300 | readers and Nihl assume reincarnation | ch 340
+20. Eden is the reincarnation of Emperor Melsche (the Emperor's will/soul reborn as Eden) and the leader the 12 Pillars obey; Thirteenth Vigil = Eden + 12 Pillars. The mystery is when/how Eden accepts this identity, not whether he is unrelated. | plants: 2 (Tutor never names him directly), 111, 230, 300 | readers and Nihl test him | confirm ladder: 340 (Tutor truth), 390/515 (Nihl accepts), 745-760 (final throne beats)
 21. The Tutor's only wish is for Eden to live as Eden | plants: 30 (flinch at "regret"), 220, 333 | Nihl claims the Tutor will take the body | ch 400
 22. The Dragon is Sepiroth, a creator Sovereign, guarding Eden by promise to Liora; the mana orb's faint fourth tone (ch 3) was its voice | plants: 3, 15 ("I promised someone"), 200, 380 | a great beast bound to the Vault | ch 425
     ON PAGE RULE (2026-11-30): until ch 199 the guardian is only 'the Landlord' (voice, warmth, weight); the word dragon first as a rumour at ch 200; the name Sepiroth at ch 380; Sovereign at ch 425 (input/outline/reveals.md).

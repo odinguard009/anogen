@@ -58,7 +58,7 @@ Format: `name | owner | first on page ch N | described: yes/partly/no | limit sh
 - Spirit beast: Felix's mechanical panther [Murk] shows the exit in the maze | ch 11 | planned (called alone, one plain line about keeping a promise) | a lie or a hurt breaks the bond
 - **[Nera]** (Felix's mana-lock sniper rifle, dark steel, brass scope ring, grey feather tied to the bolt) | ch 8 (carried on his back); carry-call from Stillwater in ch 11 | planned | needs quiet; one shot per breath
 - **[Kest]** (Valerius's square-guard sword, crown seal on the pommel) | ch 16 | planned | one breath per wall
-- **[Liss]** (Seraphine's compact submachine gun, red thread round the grip) | ch 4 | planned | lifted from the hatbox by hand; the Mischief swap only after ch 35
+- **[Liss]** (Seraphine's compact rotary-barrel submachine gun, red thread round the grip) | ch 4 | planned | lifted from the hatbox by hand; the Mischief swap only after ch 35
 - **[Garr]** (Duke's axe, a round dent the size of a coin) | ch 28 | planned | loud; leaves him open
 - **[Tuun]** (Okoru's iron forearm, claw lines) | ch 32 | planned | one arm, one knot
 - **[Nyn]** (Ysolde's indigo cards, one blank both sides) and **[Iri]** (Hildegard's three grey orbs) | ch 40 | planned | one reading a day / hum stops when sight goes
@@ -75,7 +75,7 @@ On the page: none yet. Planned first appearances of labelled attacks from the ou
 
 Planned: [Tavu] ch 32, [Switcheroo] ch 35, [Osk] ch 44, [Citation] ch 45, [Ithe] ch 46, [Wyl] ch 46, [Grask] ch 48, [Seam Cut] ch 49; later ones in bible/systems.md.
 
-Unbind: main people only, chapters 205-343, one each (bible/kits.md, section "Unbind and the Pillars", owner order 2026-12-01). The first on-page Unbind is the Duke's Durn at ch 205.
+Unbind: main people only, first unlock chapters 205-343 per kits.md (owner revision 2026-12-06). Each use requires chant + name invocation; base time limit differs per character; no permanent price; grows stronger with training/use. First on-page unlock is Duke's Durn at ch 205.
 
 
 - Rowan's light (gold glow in his palms, apple-sized, warms the air and pushes shadows; comes with an open look) | Rowan | ch 6 | yes | no (no limit yet)

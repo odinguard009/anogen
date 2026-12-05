@@ -126,7 +126,7 @@ Before worlds, ten Sovereigns stood in the Tenfold Covenant: a tree of ten domai
 Names: the Emperor's true name is Melsche. The shadow power is called Vacuss Door on the page; "Vacuss" is the Emperor's own word for it, and mortals who heard it through the Iron King's rite remember only that word (the true name Melsche is revealed at ch 340). Mortals remember none of the rest; the Lumen faith remembers one god (Ashkar).
 
 #### The Ten (domain; what they made; where body and will are now)
-1. **Melsche, the Emperor of Void** (a soul of the Void; always in black armor; lord of the Thirteen Pillars). Ending. Made the Void, the boundary that lets things finish. Body: the Void and the Throne of Nothing. Will: never bound; gave itself to unborn Eden (PR 93).
+1. **Melsche, the Emperor of Void** (Eden is his reincarnation; Eden leads Thirteenth Vigil and the 12 Pillars obey Eden/Emperor) (a soul of the Void; always in black armor; lord of the Twelve Pillars). Ending. Made the Void, the boundary that lets things finish. Body: the Void and the Throne of Nothing. Will: never bound; gave itself to unborn Eden (PR 93).
 2. **Sepiroth, the Dragon of Heaven's Vault.** Keeping. Made memory, Heaven Gate and the Vault; Valkyries are its knights. Will: bound to the Vault's gate, which passes down the Valkyrie gatekeepers; Liora held it, then Eden (at her death).
 3. **Myrrhen, the Wellmother.** Flow. Made life-current. Dissolved her body into Elysmar as mana so mortals could make (Tenets). The Rejection is her body's instinct. Will: bound in a mortal line (now Clara Belmont).
 4. **Kaelthos, the Forgefather.** Form. Made matter and bodies. Body: Halveren's Crownspine. Will: Han Shuzhen of Qianlu.
@@ -233,12 +233,12 @@ Colossus skirmishes also at 223 (a Wallbreaker at the Teeth), 296 (Ashen Highlan
 ### The Void Knights (canon, owner order 2026-11-29)
 
 #### What they are
-- The **Thirteen Pillars** are the black knights of the Emperor of Void, Melsche. They stood with him in the last war across the worlds, before the Void sealed.
+- The **Twelve Pillars** are the black knights of the Emperor of Void, Melsche (Eden is his reincarnation; 12 Pillars obey Eden/Emperor). They stood with him in the last war across the worlds, before the Void sealed.
 - They are **NOT living people**. Each is a SOUL. A soul was either trapped in Melsche's power when the Void closed, or it CHOSE to stay inside the Void and its Door (the Vacuss Door, bible/systems.md section 15) rather than pass on. Nothing that lives can be made a Void Knight; only a soul can stay.
-- **Melsche, the Emperor of Void, is their lord and is NOT one of the Thirteen Pillars** (owner order 2026-12-01; the earlier wording counted him among them). He wears the same black armor as the Pillars. He is the soul that gave itself to unborn Eden (PR 93).
+- **Melsche (Emperor of Void; Eden is his reincarnation and living leader of Thirteenth Vigil), is their lord and is NOT one of the Twelve Pillars** (owner order 2026-12-01; the earlier wording counted him among them). He wears the same black armor as the Pillars. He is the soul that gave itself to unborn Eden (PR 93).
 
 #### The armor
-- **Every Void Knight wears black armor at all times.** This includes the Thirteen Pillars, Melsche himself, the Tutor (Melsche's echo), and every soldier of the Sleeping Legions. No Void Knight is ever shown without armor: not in battle, not at rest, not in sleep, not in Eden's dream.
+- **Every Void Knight wears black armor at all times.** This includes the Twelve Pillars, Melsche himself, the Tutor (Melsche's echo), and every soldier of the Sleeping Legions. No Void Knight is ever shown without armor: not in battle, not at rest, not in sleep, not in Eden's dream.
 - The armor is the **form the soul keeps**: black plate, no face, and a white thread where a face should be. The black is total ("black as a closed eye"); the armor shows no faces, no hair, no skin.
 - **The armor never comes off.** It is how a soul stays in the Void. Armor-up is not needed for them: they are always armored (see bible/equipment.md, black armor rule).
 - **If a Void Knight's armor is broken completely, the soul goes back into the Void for good.** This is not a death of a living person: no bells ring, no grief is owed, and the soul cannot be called again.
@@ -254,7 +254,7 @@ Colossus skirmishes also at 223 (a Wallbreaker at the Teeth), 296 (Ashen Highlan
 The public knows the Black Thirteen only as a half-believed legend: thirteen black knights from the old war who come out of the dark when the Wall is in danger. Nobody can name them. The legend is the first thing a child hears about the Void Knights. Sightings in the lower city are blamed on the Thirteenth Vigil (Eden's secret group).
 
 #### The Ten and the Three
-- **The Thirteen Pillars** (owner order 2026-12-01): the strongest and most loyal of the Emperor's subordinates. The full table (number, name, armor, weapon, ability, opening chapter, soldiers added) is in bible/kits.md, section Pillars. They live in Eden's Door and never remove their armor.
+- **The Twelve Pillars** (owner order 2026-12-01): the strongest and most loyal of the Emperor's subordinates. The full table (number, name, armor, weapon, ability, opening chapter, soldiers added) is in bible/kits.md, section Pillars. They live in Eden's Door and never remove their armor.
 - **Opened at the start:** Vesk (X), Gorrath (IX), Mirelle (VIII). Later openings: Hald (VII) ch 80, Sefa (VI) ch 240, Lysandre (V) ch 300, Kaedros (IV) ch 350, Ombrevar (III) ch 380, Oriane (II) ch 410, Nihl (I) ch 390 as a rival who becomes a test (reveal ch 515).
 - **Three are not yet opened:** XI, XII and XIII (names in kits.md). They stay in the Void until the Throne of Nothing (arc 16-17).
 - **The Tutor is not one of the Thirteen.** He is Melsche's echo: a soul of the Emperor's own circle, who teaches Eden in the dream. He always wears black armor.

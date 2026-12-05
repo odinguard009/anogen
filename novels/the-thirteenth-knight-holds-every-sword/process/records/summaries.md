@@ -244,3 +244,27 @@ hook: reveal | open: Lysette's replay suspicion; what Felix will do | debts: Har
 ## Ch 50 - Liora's Boy
 Fri 29 Jan-Mon 1 Feb. Morning after: camp counts living, nest closed. Dying Harrow names Eden and says "Tailor sends regards to Liora's boy" before dying. Lysette keeps silent about replay. Eden, afraid of being seen, asks Lysette an unnecessary question about cold and holds her scarf.
 hook: reveal | open: who told Tailor/Harrow mother's name; will Lysette confront Eden | debts: arc 1 battle resolved | knows: Eden hears Liora's boy; Lysette has replay evidence; Felix has shield secret | first-use: none
+
+## Ch 51 - Back to School
+Monday 8 Feb. Squad returns to Hallowcrest after Wall. Ysolde keeps Harrow's "Tailor sends regards to Liora's boy" out of report; tells Eden reports travel. Lysette says nothing about scarf/replay. Eden returns to rank 8 routine. Lanternhouse letter offers cheap mana-stone contract.
+hook: question | open: Lanternhouse contract; Lysette replay silence; Tailor/Liora | debts: none | knows: Ysolde/Eden know Tailor line; Lysette silent | first-use: none
+
+## Ch 52 - Cheap Stone
+Tuesday 9 Feb. Eden observes Lanternhouse truck at gate (six wheels, eight crates), sees grey seam under tarp; Okoru warns cheap stone costs elsewhere. Cinder hands out leaflets saying firm "always wants one more." Eden pockets leaflet with route number.
+hook: reveal | open: route number; grey seam source | debts: none | knows: Eden/Felix/Okoru notice seam/truck | first-use: none
+
+## Ch 53 - Forty-Seven
+Wed-Thu 10-11 Feb. School routine resumes. Seraphine joke count (Felix 48, 47 about bread). Clara hides healing overuse. Rowan confused why people step aside (Duke Hale's son). Lysette says mother expected at police spring hearing.
+hook: threat | open: Lysette's mother/hearing; Clara strain | debts: none | knows: squad sees normalcy; Lysette reveals hearing | first-use: none
+
+## Ch 54 - The Budget
+Friday 12 Feb (Valerius POV). Iron Faction war-budget meeting shows Halberg pushing necessity and Kell on donor list. Valerius challenges inflated number. He confronts Eden; Eden says he hides to avoid wrong people looking. Halberg asks which hall Founders' Day parade will pass.
+hook: threat | open: Halberg parade-hall interest; Kell/Halberg tie | debts: none | knows: Valerius sees ledger bend; Eden gives brief truth | first-use: none
+
+## Ch 55 - One More
+Saturday 13 Feb. Eden meets Ambrose Kell in Lanternhouse showroom. Grey seam appears briefly in display stone. Kell offers job, says "I always want one more"; Eden declines. Kell writes "Wren" on a card.
+hook: reveal | open: how much Kell knows about Wren | debts: none | knows: Kell knows Eden's name; Eden confirms Kell suspicious | first-use: none
+
+## Ch 56 - Night Clerk
+Sun-Tue 14-16 Feb. Vigil job in lamp-house district: Veil night clerk selling grey-seamed stones to Ember cell. Eden exposes with Inead light and kills it; Vesk notes "three tones, not four." Ledger shows rowan name and date of Silver Lists opening night.
+hook: question | open: what "rowan" row means; Silver Lists threat | debts: Veil/clerk removed | knows: Eden/Vesk/Felix know ledger date/name | first-use: none

@@ -1,12 +1,12 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 50 (Mon 1 Feb, PR 113) [rewrite pass] - ARC 1 COMPLETE
+## After ch 56 (Tue 16 Feb, PR 113) [rewrite pass]
 
-- Mawgate Night resolved: camp saved, nest closed, Harrow dead. Squad Nine survived; Clara wounded/grey-touched but alive.
-- Eden used hidden doors, loaned Thessa to Felix (Perrin), killed Harrow via Inead/Seam Cut. Harrow's last words: "Tailor sends regards to Liora's boy."
-- Lysette has Witness replay anomaly (light where Eden stood; dust hung still). Felix saw Eden stop knife with a look and keeps silent.
-- Valerius more suspicious/angry. Public still blames/credits wrong pieces.
-- Open threads: Tailor knows Liora; Strent odd knowledge; Merrow/Ashen Crowns; second envelope; missing PR110 page; feather; Duke visit; Ysolde/Wendell/Liora file.
+- Arc 2 underway. Back at Hallowcrest. Lanternhouse/Kell contract and grey-seamed stones under investigation.
+- Eden met Kell (declined job; Kell wrote "Wren"). Vigil killed Veil night clerk selling stones; ledger shows "rowan" row dated Silver Lists opening night.
+- Lysette silent on replay/scarf; mother expected at spring hearing.
+- Valerius saw Halberg/Kell budget link; Halberg asked about Founders' Day parade hall.
+- Open threads: Silver Lists threat to Rowan; Kell/Halberg/Ember chain; Tailor/Liora; Strent; second envelope; missing PR110 page.
 
 ## Next
-- Start Arc 2 rewrite at ch51 per `input/outline/arc-2.md`. Continue sequentially, update summaries/state per chapter, release every 10 chapters and at arc end.
+- Ch 57 per arc-2 outline. Continue sequentially to Arc 2 end (ch100), update summaries/state per chapter, release every 10 chapters and at arc end.

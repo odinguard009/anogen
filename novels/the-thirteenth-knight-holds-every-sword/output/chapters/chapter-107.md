@@ -6,7 +6,7 @@ This one was bigger.
 
 Eden saw the crowd from the yard path and knew. Same shape of people. Same silence in the middle. Same wrong feeling in the morning.
 
-He didn't hurry. Hurrying made crowds worse.
+He did not hurry. Hurrying made crowds worse.
 
 Felix fell in beside him anyway.
 
@@ -14,7 +14,7 @@ Felix fell in beside him anyway.
 
 "Looks like it."
 
-They reached the edge of the group. Lysette was already there, notebook in hand, face set. Okoru stood behind her with his arms crossed, watching the gate more than the paper.
+Lysette was already there, notebook in hand, face set. Okoru stood behind her with his arms crossed, watching the gate more than the paper.
 
 The handbill was nailed flat this time. Clean corners. Someone had taken care.
 
@@ -26,13 +26,13 @@ ASK WHY THE CROWN KEEPS BROKEN LINES.
 
 Eden read it once.
 
-The words were the same kind of cheap ink. The message was worse. Yesterday was a question. Today was a verdict.
+The words were the same kind of cheap ink. The message was worse. Yesterday had been a question. Today was a verdict.
 
 Rowan stood in front of the board.
 
-He wasn't alone. Clara was beside him, close enough that their sleeves touched. She wasn't looking at the paper. She was looking at the boys around them.
+He was not alone. Clara was beside him, close enough that their sleeves touched. She was not looking at the paper. She was looking at the boys around them.
 
-Three boys from Year 6 stood to the left. Eden knew them by sight, not by name. Training hall boys. Loud ones.
+Three boys from Year 6 stood to the left. Training hall boys. Loud ones.
 
 One of them stepped back.
 
@@ -42,13 +42,13 @@ Rowan saw it.
 
 The boy saw that Rowan saw it.
 
-Nobody said sorry. Nobody said it wasn't about that.
+Nobody said sorry. Nobody said it was not about that.
 
 Another boy stepped back too.
 
 The space around Rowan got wider.
 
-Clara didn't move.
+Clara did not move.
 
 She stood where she was, shoulder to Rowan's shoulder, and let the space widen around both of them.
 
@@ -82,7 +82,7 @@ Rowan nodded.
 
 It was a bad lie. Even his nod was too fast.
 
-Okoru didn't call him on it. He just touched Rowan's shoulder once, heavy and brief, and walked toward the office.
+Okoru did not call him on it. He just touched Rowan's shoulder once, heavy and brief, and walked toward the office.
 
 Rowan stared at the empty board.
 
@@ -106,15 +106,13 @@ He hated how easy that was for them.
 
 He had seen this before in other forms. A rumor in a barracks. A name on a list. One step back, then another. Nobody throwing a punch. Nobody needing to.
 
-That was how it worked. You didn't have to drive someone out. You just made a space around them and waited.
+That was how it worked. You did not have to drive someone out. You just made a space around them and waited.
 
-Clara knew it too. He could see it in the way she stayed close without making a show of it.
+Clara knew it. He could see it in the way she stayed close without making a show of it.
 
 Rowan knew it now.
 
-That was the part Eden didn't like.
-
-***
+That was the part Eden did not like.
 
 The mess hall was louder than it should have been.
 
@@ -196,7 +194,7 @@ Felix nodded. "Very wrong."
 
 "Way too long."
 
-Rowan's mouth twitched. It wasn't a smile. But it was close.
+Rowan's mouth twitched. It was not a smile. But it was close.
 
 Eden looked at the drawing. "I don't look like that."
 
@@ -232,11 +230,11 @@ A bad drawing of him. A cruel line about Rowan.
 
 Someone had put them both on the same page.
 
-He didn't like that.
+He did not like that.
 
 Two other students passed behind them. One looked at Rowan and then looked away too fast. The other whispered something and got an elbow from his friend.
 
-Rowan heard. He didn't turn around.
+Rowan heard. He did not turn around.
 
 Clara did.
 
@@ -308,24 +306,6 @@ That was how it happened. The paper stayed. The room moved on.
 
 Rowan would carry it longer.
 
-Felix leaned back on the bench. "If I find who drew that nose, I'm fighting them."
-
-"Not for the right reason," Lysette said.
-
-"A bad nose is a bad reason."
-
-"It's the only reason you have."
-
-"Still a reason."
-
-Eden looked at the bad drawing again before Lysette folded it away. The line of the roof behind his head was wrong too. Whoever drew it knew enough to place him on the roof. Not enough to draw him well.
-
-That bothered him more than the nose.
-
-He said nothing.
-
-***
-
 After class, Eden found Rowan behind the training hall.
 
 Not hiding. Just standing there with his back to the wall and his hands in his pockets.
@@ -374,7 +354,7 @@ Rowan swallowed.
 
 "She didn't even think about it," he said. "That's the thing. She just stood there."
 
-He said it like he didn't know where to put it.
+He said it like he did not know where to put it.
 
 A voice came from the corner of the hall.
 
@@ -382,7 +362,7 @@ A voice came from the corner of the hall.
 
 Eden turned.
 
-A man stood by the rain barrel. Grey coat. Clean boots. Hands loose at his sides. He looked like staff. He didn't feel like staff.
+A man stood by the rain barrel. Grey coat. Clean boots. Hands loose at his sides. He looked like staff. He did not feel like staff.
 
 Rowan straightened. "Who are you?"
 
@@ -456,7 +436,7 @@ He looked down at his hands.
 
 "He knew my name," Rowan said.
 
-Eden didn't answer.
+Eden did not answer.
 
 That was the worst part.
 
@@ -513,8 +493,6 @@ He looked toward the yard where the man had gone.
 This time it sounded less like panic and more like a choice.
 
 "Good," Eden said.
-
-Rowan nodded.
 
 They stood there until the bell rang for the next class.
 

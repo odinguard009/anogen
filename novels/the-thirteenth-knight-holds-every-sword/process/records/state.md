@@ -1,11 +1,11 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 17 (Fri 27 Nov, PR 112) [rewrite pass]
+## After ch 18 (Sat 28 Nov, PR 112) [rewrite pass]
 
-- Eden traced lamp supplier lead to Merrow's shop. Saw ledger hint to Hallowcrest Undercroft service. Bought lamp.
-- Seraphine tailed Eden, saw grey capsules in back room.
-- Merrow reacted subtly to "Wren" name.
-- Open threads: Merrow supplier link; grey capsules; Ember cell; Rowan targeted; Lysette suspicion; Strent/Thornmere/Hemsley; sealed envelope.
+- Squad Nine had festival street-food outing; Rowan/Clara close, Felix/Seraphine flirting.
+- Lysette briefly dropped supervisor mask while walking with Eden.
+- War in Heaven play poster seen (crowned silver figure with broken sword).
+- Open threads: Ember cell mission; Rowan targeted; Merrow/grey capsules; Strent/Thornmere/Hemsley; sealed envelope; Lysette suspicion.
 
 ## Next
-- Ch 18 per arc-1 outline. Obey world-lock/canon, N12 worldbuilding, no info dump.
+- Ch 19 per arc-1 outline. Obey world-lock/canon, N12 worldbuilding, no info dump.

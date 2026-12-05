@@ -1,13 +1,13 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 136 (Thu 20 Jan, PR 114)
+## After ch 137 (Fri 21 Jan, PR 114)
 
-- Eden Wren (19): rank 8; watched hall cups during emergency-sitting chaos.
-- Seraphine Aurenmark: swapped judge's cup and steward's key in same hour; both held four breaths.
-- Felix Ashgrove (19): held practice cup; Seraphine laughed at him (F1); wrote "street" on card then crossed it out.
-- Okoru: drank Seraphine's practice cup anyway.
-- Ysolde: Merrow/Pell lead filed in "Things Not Said" (ch135).
-- Threats: emergency Assembly sitting; cup/key swap vulnerability proven in hall; Merrow/Pell/Volkhovar seal road; Belozerov probing Liora/mother gap; crowd blames Thirteenth.
+- Eden Wren (19): rank 8; watched emergency sitting turn on Merrow.
+- Ysolde: named inward-turned badge as Merrow guard-firm signal; filed evidence.
+- Lord Merrow: implicated by looks/badge; left hall with case under arm toward river road.
+- Okoru: with Eden/Ysolde at sitting.
+- Felix/Seraphine: recent cup-swap practice (ch136).
+- Threats: Merrow case on river road; inward-badge Merrow guard firm; seat-selling network; Volkhovar seal/Pell lead; Belozerov probing Liora/mother gap; crowd blames Thirteenth.
 
 ## Next
-- Ch 137 onward per arc-3; obey process/records/knowledge.md and rules.
+- Ch 138 onward per arc-3; obey process/records/knowledge.md and rules.

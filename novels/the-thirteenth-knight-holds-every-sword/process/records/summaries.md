@@ -553,3 +553,8 @@ hook: threat | open: Merrow/Pell seal road; emergency Assembly sitting; what lie
 ## Ch 136 - Four Breaths
 Thu 20 Jan, PR 114. During emergency-sitting chaos Seraphine practices swaps: judge's cup and steward's key in same hour, each holding four breaths. Okoru drinks her practice cup anyway. Felix writes "street" on a card then crosses it out.
 hook: question | open: street/river-road link; emergency sitting; swap vulnerability in hall
+
+
+## Ch 137 - Beside Him
+Fri 21 Jan, PR 114. Emergency sitting on sold seats/seals: councilors blame the man beside them; Ysolde names inward-turned badge as Merrow's guard-firm signal. No one says Merrow but everyone looks. Merrow leaves by river road with a case under his arm.
+hook: reversal | open: Merrow case to river road; inward-badge firm; seat-selling network

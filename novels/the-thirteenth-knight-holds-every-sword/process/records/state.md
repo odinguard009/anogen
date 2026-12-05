@@ -1,11 +1,11 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 141 (Thu 27 Jan, PR 114)
+## After ch 142 (Fri 28 Jan, PR 114)
 
-- Lysette Hollen (17): asked Eden if he killed Corentin; heard "Yes"; left hall. Knows Eden is Thirteenth Vigil (ch140) and now has the answer.
-- Eden Wren (19): gave short true answer; carries rupture/silence.
-- Felix/Rowan/Clara/Valerius: group meal broke; Felix's bread untouched; Valerius asked why group stopped eating together.
-- Threats: Lysette/Eden rupture; Lysette knows Eden secret; blank route card; Merrow case/river road; Volkhovar courier = poison buyer = bridle man; Belozerov probing Liora/mother gap; crowd blames Thirteenth.
+- Seraphine Aurenmark (17): confessed to Eden (counted 27 cards made to help him); Eden refused gently; she walked away first, kept joke.
+- Lysette/Eden rupture still active after ch141.
+- Eden Wren (19): refused Seraphine gently; then learned master hall key set (7 keys) missing from west service board.
+- Threats: missing master hall keys (west service board, no tags, blind guard angle); Lysette rupture; blank route card; Merrow case/river road; Volkhovar courier = poison buyer = bridle man; Belozerov probing Liora/mother gap; crowd blames Thirteenth.
 
 ## Next
-- Ch 142 onward per arc-3; obey process/records/knowledge.md and rules.
+- Ch 143 onward per arc-3; obey process/records/knowledge.md and rules.

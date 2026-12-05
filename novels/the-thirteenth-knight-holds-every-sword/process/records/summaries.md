@@ -578,3 +578,8 @@ hook: reveal | open: Lysette knows Eden is Thirteenth Vigil but stays silent; wh
 ## Ch 141 - Short Answer
 Thu 27 Jan, PR 114. Lysette asks Eden if he killed Corentin; he gives the only short true answer, "Yes." She leaves the hall. The group gathers around bread but cannot eat; Valerius asks why they stopped eating together.
 hook: question | open: Lysette/Eden rupture after truth; group silence; Valerius noticing fracture
+
+
+## Ch 142 - Card Count
+Fri 28 Jan, PR 114. Seraphine confesses to Eden on the south steps, revealing she counted 27 cards made to help him; Eden refuses gently. She leaves first, keeping the joke. A steward reports the master hall keys missing from the west service board.
+hook: threat | open: missing master hall keys; Lysette/Eden rupture; Seraphine confessed/refused; blank route card; Merrow case

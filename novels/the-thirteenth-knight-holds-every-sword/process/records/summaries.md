@@ -476,3 +476,7 @@ hook: question | open: cup-swap as security risk; upper-hall seam; inward-badge 
 ## Ch 118 - Cups for Lying
 Wed 8 to Fri 10 Dec, PR 113. Eden and Okoru find marked cups at upper hall tea service (12 total, 3 on delegates table). Merchant bill names House Merrow by steward order. Ysolde takes evidence quietly.
 hook: reveal | open: House Merrow cup-mark order; upper-hall seam; inward-badge guard; Liora dream/Vesk doors; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker
+
+## Ch 119 - Same Direction
+Tue 14 to Thu 16 Dec, PR 113. First Assembly sitting ends; delegates leave with false account of protection. Circle returns to school. Rowan asks why Lysette has not looked at him all term; soup-collar moment resolves it.
+hook: reversal | open: House Merrow marked-cup scheme; upper-hall seam; inward-badge guard; Liora dream/Vesk doors; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker

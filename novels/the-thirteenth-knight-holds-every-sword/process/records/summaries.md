@@ -573,3 +573,8 @@ hook: question | open: blank route card; Lysette/Eden distance after snow questi
 ## Ch 140 - White Gap
 Wed 26 Jan, PR 114. Lysette borrows Rowan's stopwatch and reviews the north-steps replay: a white light stands where Eden stood, a grey gap where Corentin died. She realises Eden is the Thirteenth Vigil, writes nothing, and only looks at him across the hall.
 hook: reveal | open: Lysette knows Eden is Thirteenth Vigil but stays silent; what she does with the truth
+
+
+## Ch 141 - Short Answer
+Thu 27 Jan, PR 114. Lysette asks Eden if he killed Corentin; he gives the only short true answer, "Yes." She leaves the hall. The group gathers around bread but cannot eat; Valerius asks why they stopped eating together.
+hook: question | open: Lysette/Eden rupture after truth; group silence; Valerius noticing fracture

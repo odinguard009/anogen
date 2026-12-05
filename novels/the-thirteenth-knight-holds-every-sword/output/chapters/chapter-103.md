@@ -10,7 +10,7 @@ Felix picked up the bundle and read the names.
 
 "It's a little funny."
 
-Felix held up the third envelope. It was thick, the paper too good for school mail, and the seal on the back was pressed clean into dark wax. No crest on the front. No name except Eden's.
+Felix held up the third envelope. Thick paper, too good for school mail, dark wax on the back with a clean seal and no crest. No name except Eden's.
 
 The second one was thinner. Plain paper. Ysolde's hand.
 
@@ -54,13 +54,27 @@ Her writing was neat and narrow, every line straight, no wasted space.
 
 *Burn this or keep it. Do not leave it in a book.*
 
-*Ysolde Lisle.*
+*— Ysolde Lisle*
 
 Eden read it twice.
 
-A name kept out of a file. No guess. No story. Just the fact that a gap existed where a name should be.
+A name kept out of a file. No guess. No story. Just a gap where a name should have been.
+
+That was worse than a lie. A lie could be argued with. A gap just sat there.
 
 He folded the letter and put it back in his coat.
+
+He sat with it for a moment and watched the yard through the gap between the armoury and the wall. Two juniors crossed with practice spears on their shoulders. A clerk hurried past with a box of chalk. Ordinary school morning.
+
+The name in the missing file did not belong to an ordinary morning.
+
+Ysolde had not guessed. She never guessed on paper. If she said a name had been kept out, then she had looked and found the hole.
+
+A hole meant a hand.
+
+A hand meant someone close enough to touch the files.
+
+Eden breathed out slowly and let the thought settle where he kept the others.
 
 The second envelope was heavier in his hand.
 
@@ -80,15 +94,7 @@ Duke Aldous Argentine wrote the way he talked when no one else was in the room: 
 
 *Aldous*
 
-Eden stared at the page.
-
-Boots. Soap. Oranges. Stairs.
-
-He could hear the old man's voice in every line. Loud on paper. Warm in the places he was trying to make funny.
-
-There was a second sheet behind it.
-
-Eden almost missed it. It was smaller, cut rough, like it had been torn from a kitchen pad.
+There was a second sheet behind it, smaller and cut rough, like it had been torn from a kitchen pad.
 
 *The boots are under the bed. Not this bed. Your bed. The one at the house. I will send them with Bertram. If you tell Bertram to take them back I will know.*
 
@@ -98,11 +104,15 @@ There was no name on that one. There didn't need to be.
 
 Eden read the first letter again.
 
+Boots. Soap. Oranges. Stairs.
+
+He could hear the old man's voice in every line. Loud on paper. Warm in the places he was trying to make funny.
+
 The Duke wrote about boots and soap because he could. Because those were safe things. A cracked sole. Orange soap. Bad stairs. Small things a father was allowed to fuss about when the big things were too big to put on paper.
 
 Eden sat with that for a moment.
 
-The bench was cold. The wall behind him was warm where the sun had reached it. He could hear the yard on the other side of the armoury, boots and voices and someone dragging a practice dummy across stone.
+The bench was cold. The wall behind him was warm where the sun had reached it. On the other side of the armoury someone dragged a practice dummy across stone.
 
 He folded the letter carefully. He put it in the inside pocket, behind Ysolde's.
 
@@ -112,25 +122,17 @@ A word was enough, the Duke had said.
 
 Eden didn't have one that would not turn into something else.
 
-He took out Ysolde's letter again.
+He stood when the bell rang, brushed the back of his coat, and went in.
 
-A name kept out of a file.
+The letters stayed in his coat.
 
-He thought about files. He had seen enough of them in Ysolde's office to know how they worked. A file was not just paper. It was a place where a fact lived. If a name was missing, someone had decided the fact should not live there.
+Both of them.
 
-That was worse than a lie. A lie could be argued with. A gap just sat there.
+He could answer the Duke with one word. Fine. Here. Alive. Any of those would have been true enough.
 
-No watermark. No mark at all. Just Ysolde's hand and the cut edge where she had torn it from a larger sheet.
+He still did not take out paper.
 
-He put it away.
-
-The school bell rang somewhere above him. The sound rolled over the yard and came back off the stone.
-
-Eden stood, brushed the back of his coat, and went in.
-
-***
-
-He went back inside when the bell rang.
+Some answers opened doors. Some just made people worry in the right direction. He did not know which kind a letter home would be, and he did not trust himself to write the harmless kind.
 
 The mess hall had emptied into noise in the hallways. Felix was still at the table with Rowan and Clara, and now there were more letters spread around them.
 
@@ -138,322 +140,205 @@ Rowan had four pages out and was reading with his mouth open.
 
 "My mother says the dog misses me," he said.
 
-"That's nice," Clara said.
+"You don't have a dog," Clara said.
 
-"She also says the dog ate my old boots."
+"She says the neighbour's dog misses me. That's what I meant."
 
-"That's also nice."
+"That's worse."
 
-"She says I should come home and bring new boots for the dog."
+Rowan flipped the page. "She also says the roof is leaking and my uncle tried to fix it and now it's leaking in a different place."
 
-Clara looked at him. "Why would the dog need boots?"
+"That sounds right," Felix said.
 
-"I don't know. She wrote it."
+He picked up another page from Rowan's pile.
 
-Felix had one of Rowan's other pages in his hand.
+"Dear Rowan," Felix read aloud, "I hope you are eating. Are you eating? I am sending socks. Also do not fight anyone unless they deserve it, and even then think first, which I know is hard for you—"
 
-Eden saw it too late.
+"Give that back," Rowan said.
 
-"Dear Rowan," Felix read aloud, in a voice that was trying to sound like a kind old woman and sounded nothing like one. "I hope you are eating. I hope you are warm. I hope the tall girl with the sharp eyes is being nice to you—"
+Felix held the page higher. "—and please wash your neck, I can feel from here that you are not washing your neck—"
 
-Rowan lunged across the table.
+"Felix."
 
-Felix pulled the page back. "—because your face gets red when people are mean and it worries me."
+Clara took the page out of Felix's hand and gave it back to Rowan.
 
-"Give it!" Rowan said.
+Rowan's face was red. "She didn't write that."
 
-Clara's hand hit the table. "Felix."
+"She absolutely wrote that," Clara said.
 
-Felix stopped. He looked at the page. Then at Clara. Then at Rowan's face, which was already red.
+Felix looked pleased with himself. "Mothers are the same everywhere."
 
-"Oh," he said.
+"My mother would never write about my neck," Rowan said.
 
-"Oh," Clara repeated.
+"Your mother wrote about your neck."
 
-Felix handed the page back. "That was not mine."
+Rowan stuffed the letter into his pocket. "I'm leaving."
 
-"You read it," Rowan said.
+"You said that ten minutes ago," Eden said.
 
-"I read the top. I thought it was funny. Then it got..." He waved a hand. "Personal."
+"This time I mean it."
 
-Rowan grabbed the letter and folded it in a hurry, too many folds, wrong direction.
+He didn't leave.
 
-"It's not personal," he said. "It's just my mother."
+Clara reached for the next page in Rowan's pile before Felix could. "Let him read his own mail."
 
-Clara looked at the folded mess in his hands. Her face was quiet.
+"It's better when I read it," Felix said.
 
-"She sounds kind," she said.
+"It's worse."
 
-Rowan's ears went red too. "She's normal."
+"It is worse," Rowan agreed. "But he does the voices."
 
-"That's not what I said."
+"I do not do voices," Felix said.
 
-Felix held up both hands. "I am sorry. I should not have read it."
+He did a voice.
 
-"Yes," Rowan said.
+Rowan grabbed for the letter. Felix moved it out of reach. Clara took it without looking up and handed it back.
 
-"I thought it was going to be about boots."
+The whole thing took less than a minute and made Rowan forget the dog, the roof, and his neck.
 
-"It was about boots!"
+Eden watched it happen and said nothing.
 
-"The dog boots part was good," Felix said.
+That was the other useful thing about Felix. He could make a table noisy enough to hide in.
 
-Rowan pointed at him. "Do not make the dog boots a thing."
+Valerius came in with a letter of his own, already opened, already folded back into perfect thirds. He sat down, looked at the mess of paper on the table, and said nothing.
 
-"It is already a thing," Valerius said from down the table. He had not even looked up from his own letter.
+"From home?" Felix asked.
 
-"It's not a thing."
+"My father," Valerius said.
 
-"I'm going to remember the dog boots forever," Felix said.
+"Long?"
 
-Clara took the folded letter from Rowan before he could crush it. She smoothed it once, properly, and handed it back.
+"One page."
 
-"Put it in your pocket," she said.
+"That's short for a duke."
 
-Rowan took it. He put it in his pocket. He looked at Clara like he wanted to say something else and couldn't find where to put it.
+"It's long for my father."
 
-"Thank you," he said.
+He didn't say what was in it. Nobody asked.
 
-"For what?"
+Clara had one letter too. She kept it in her lap under the table. Eden only noticed because she touched the edge of it once, lightly, then left it alone.
 
-"Nothing."
+For a while the table was just paper and bread and the soft sound of pages turning.
 
-Clara looked at him for a second, then went back to her tea.
+It should have felt ordinary.
 
-Felix picked up another page from the table. "Whose is this?"
+It did. That was the strange part. Letters from home. Bad jokes. A mother worried about socks. A duke worried about boots. A name missing from a file.
 
-"Mine," Seraphine said, appearing behind him.
+All of it on the same morning.
 
-Felix dropped the page like it had burned him.
+Rowan looked at Eden's coat. "So who were yours from?"
 
-"I didn't read it," he said.
+"Nobody."
 
-"You were about to read it."
-
-"I was about to look at it. Different."
-
-Seraphine took the letter and smiled. "If you read mine, I read yours."
-
-Felix blinked. "I don't get letters."
-
-"That's sad."
-
-"It's peaceful."
-
-Seraphine slid into the seat beside him and opened her letter anyway. "My mother says the shop is busy. My father says the shop is busy. My brother says I should come home and work in the shop."
-
-"Do you want to?" Rowan asked.
-
-"No," Seraphine said cheerfully. "I want to do this."
-
-She folded the letter and tucked it into her sleeve.
-
-Eden sat down and reached for the bread basket.
-
-Felix looked at him. "You got letters."
-
-"I got mail."
-
-"That's the same thing."
-
-"No."
-
-"Who was the fancy one from?"
-
-"Office."
-
-Felix looked at him for one beat too long.
-
-Eden ate his bread.
-
-Felix let it go. He always did, in the end. That was the dangerous thing about Felix. He knew when to stop.
-
-Valerius came by with his own letter open in one hand and a cup in the other.
-
-"Good news," he said. "My father says the family is proud. Bad news: he says it in four pages."
-
-"Four pages is love," Rowan said, still red.
-
-"Four pages is a speech," Valerius said.
-
-He dropped into the seat beside Felix and stole a roll.
-
-"Did you all get the seating chart?" he asked.
-
-"What seating chart?" Lysette said.
-
-She had come in behind him, notebook in hand, eyes already on the paper Valerius pulled from his pocket.
-
-He unfolded it on the table.
-
-It was a printed hall plan. Long table. Name cards. Flags. Thirteen seats on each side. Guard marks in the corners.
-
-Lysette leaned over it. Eden did too, from the other side.
-
-The kind of chart that made a room look simple.
-
-It wasn't simple.
-
-Lysette's finger moved down the left side. Stopped.
-
-Eden saw it at the same time.
-
-VOLKHOVAR.
-
-Her finger moved to the right side, straight across the table.
-
-ARGENTINE.
-
-Across from each other.
-
-Not near. Not beside. Across. The kind of distance where you could watch someone's face all day and call it diplomacy.
-
-Lysette's hand went still on the paper.
-
-No one else seemed to notice. Rowan was trying to fix his folded letter. Felix was stealing Valerius's roll back. Clara was telling them both to stop.
-
-Eden looked at the chart.
-
-Volkhovar opposite Argentine.
-
-He thought of the man in the stable lane, asking for a boy at rank eight. He thought of Ysolde's line: a name kept out of a file. He thought of the Duke's bad boots and orange soap and the word he had not written back.
-
-He folded his hands on the table.
-
-"Anything interesting?" Felix asked him.
-
-Eden looked up.
-
-"No," he said.
-
-Felix nodded, easy. "Didn't think so."
-
-Lysette was still looking at the chart.
-
-She did not look at Eden. She folded Valerius's paper, gave it back, and wrote one line in her notebook.
-
-Eden couldn't see the line.
-
-He could see the pressure of the pencil.
-
-It pressed hard enough to mark the next page.
-
-***
-
-The chart stayed on the table after the others drifted off.
-
-Rowan went to class with Clara pulling him by the sleeve. Felix took his cup and his rifle case and left without saying where. Valerius folded his family letter into a neat square and put it away like a thing he had already answered.
-
-Eden stayed.
-
-Lysette stayed too.
-
-She had the chart flat under her hand now, not looking at it, looking at the names the way you look at a door you don't want to open.
-
-"You saw it," she said.
-
-"The seating."
+"Two nobodies?"
 
 "Yes."
 
-Eden looked at the two names again. Volkhovar. Argentine.
+Felix leaned back in his chair. "Expensive nobody."
 
-Across the table. Facing.
+Eden looked at him.
 
-"It could be random," he said.
+Felix smiled and let it go.
 
-"It isn't random."
+That was one of the good things about Felix. He noticed everything and only said half.
 
-He waited.
+The hall monitor came through with a stack of notices and pinned one to the board by the door.
 
-Lysette's fingers tapped once on the paper. Then stopped. "The Assembly office doesn't do random. They do careful. Careful means someone chose this."
+Students drifted over. Then more of them.
 
-"Maybe they want them to talk."
+Valerius stood, read it, and came back.
 
-"Maybe they want them to watch each other."
+"Seating chart," he said.
 
-That was closer.
+"For what?" Rowan asked.
 
-Eden thought of the Duke's letter in his coat. The boots. The orange soap. The old man trying to make stairs funny.
+"The Assembly."
 
-Across from that, somewhere in the guest wing, a delegation from the north would sit down and smile for clerks.
+That pulled the table quiet.
 
-"I need to file this," Lysette said.
+They went to the board together.
 
-"The chart?"
+The chart was written in clean clerk ink, names and houses in careful columns. Delegation seats on one side. Crown seats on the other. Guard posts marked in small red letters along the walls.
 
-"The chart. The guard list. The room assignments." She gathered the papers into her notebook. Her movements were quick and exact. "Everything that comes in goes in a file."
+Eden found his name in the back row. Fine.
+
+Rowan found his and made a face. "Why am I near the door?"
+
+"Because you can stand there without falling asleep," Clara said.
+
+"That's not a compliment."
+
+"It is today."
+
+Felix leaned in close to read the middle of the chart.
+
+Then he whistled, low.
+
+"What?" Rowan asked.
+
+Felix tapped the paper.
+
+Volkhovar: front left.
+Argentine: front right.
+
+Opposite sides.
+
+Direct line of sight.
+
+Valerius stared at it for a moment. His face didn't change much, but Eden saw the stillness come in.
+
+"That's deliberate," Lysette said from behind them.
+
+Eden hadn't heard her arrive.
+
+Lysette's eyes moved over the chart once more. "No one puts those two houses opposite each other by accident."
+
+"Maybe it's just the room," Rowan said.
+
+"No," Lysette said. "It's never just the room."
+
+Felix tilted his head. "So we sit in the middle and try to look pretty."
+
+"You don't look pretty," Rowan said.
+
+"I look available."
+
+"That's worse."
+
+Clara pulled Rowan back by the sleeve before he could lean on the board.
+
+Eden looked at the chart one more time.
+
+Volkhovar on the left. Argentine on the right. The guard names in red along the walls. His own name small in the back.
+
+He thought of Ysolde's letter in his coat.
 
 A name kept out of a file.
 
-Ysolde's words sat in his coat pocket, thin as paper and heavier than it should have been.
+He thought of the Duke's crooked second note.
 
-"Do you ever lose things?" Eden asked.
+*Do not tell Greta I told you about the soap.*
 
-Lysette looked at him.
+Two letters. Two kinds of weight.
 
-"Files," he said.
+One asked him to keep quiet. The other asked him to write back.
 
-Her eyes narrowed a little. "No."
+He did neither.
 
-"Never?"
+He kept both where they were, folded flat against his ribs, and let the noise of the hall wash over him.
 
-"If something is missing from my file, it was not missing when I put it there."
+It was easier to carry paper than answers.
 
-The answer came fast. Too fast. Like she had thought about it before.
+Felix bumped his shoulder as they turned away from the board. "You look like someone who just got homework."
 
-Eden nodded.
+"Something like that."
 
-Lysette held the notebook against her chest. "Why?"
+Felix did not push. He just fell into step beside him, hands in his pockets, as if that was where he had meant to be.
 
-"Just asking."
+Around him the hall noise came back, students complaining about seats and duties and who had to stand where. Rowan was still arguing about the door. Felix was reading the chart like it owed him money. Valerius had gone quiet.
 
-"That's a bad answer."
+Eden folded his arms and watched the room.
 
-"It's the one I have."
+The Assembly had not even started yet.
 
-For a moment he thought she would push. She had the look for it. The chin up, the eyes sharp, the question already half formed.
-
-Then she looked down at the chart again.
-
-"Volkhovar asked for the first seat," she said.
-
-"How do you know?"
-
-"Because no one else would."
-
-"Maybe they like being first."
-
-"People who like being first want something," she said. "The chair. The room. The first word."
-
-"Or the first look."
-
-Lysette paused at that. She didn't turn around.
-
-"Yes," she said. "Or that."
-
-She turned and walked out of the mess hall.
-
-Eden sat alone at the table with the crumbs and the empty cups.
-
-He took the Duke's letter out once more. Read the last line.
-
-*Do not send nothing.*
-
-He found a scrap of paper in his pocket. A receipt from the road. He turned it over.
-
-He wrote one word.
-
-*Alive.*
-
-He looked at it.
-
-It was true. It was small. It was not enough.
-
-He folded it and put it in his pocket anyway. Maybe he would send it. Maybe he would carry it until it wore through.
-
-The hall was quiet now. The names were still in his head.
-
-Volkhovar opposite Argentine.
-
-He stood, put the scrap of paper beside Ysolde's letter and the Duke's orange-soap boots and all the other things he was carrying, and went to class.
+It already felt arranged.

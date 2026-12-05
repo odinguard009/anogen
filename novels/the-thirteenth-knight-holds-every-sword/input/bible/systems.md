@@ -297,20 +297,29 @@ The registry cannot read beings it did not birth. Eden sees the Pillars' roles o
 | Dragomira | [Yrre] | a pull of the hand at nothing | a thread of fate pulls: a bridge cracks at the right time | ages her a season | ch 530 |
 | Belozerov | [Zhar] | cane-sword and a thread | a puppet's hand strikes for him | cuts his own years | ch 693 |
 
-#### 14. UNBIND: the awakening (rare peak state; not a rank)
+#### 14. UNBIND: the awakening (bankai-like growth; owner revision 2026-12-06)
 Name history: first proposed "Ondra" (with Kaith, Uvar); the owner rejected it as too occult and asked for a plain, strong keyword in the style of TCG keywords (Manifest, Advent). Chosen 2026-11-25: **Unbind** (the act: "Unbind"; the state: "Unbound"; label **[Unbind: Name]**, for example **[Unbind: Evrin]**). The Awakening names (Evrin, Auda, Esk...) are fixed by the owner (2026-12-01, decisions 21); the table is in bible/kits.md.
-What it is: for a few minutes, a person's Tenet may break the ONE limit it normally has, while its Law still holds. It is not more power. It is the same power without its usual limit, so a good matchup or terrain can still beat it.
-- TRIGGER: the owner's conviction is tested at a real cost, and they choose it again; then they speak their own middle name aloud. In Verandel middle names are secret, so the price begins at once: everyone in earshot now knows it. No anger power-ups, no last-second luck.
-- THE SIGN: every bell within earshot rings once by itself (the planet answers; bible/characters.md). Dust and rain stop in the air around the person for one breath. Their aura becomes visible for the first time, as a clear shimmer. Bystanders feel an urge to say their own name; animals lie down. The reading changes: one bold-bracket line with the Unbind's name.
-- WHAT IT DOES: one clear idea per person (table below): one change in the body, the space or the weapon.
-- LIMITS: one to five minutes. Afterwards the Tenet is "hollow" (does not work) for one to three days. Each Unbind takes one small thing forever, tied to the conviction (a memory, a taste, the ability to say a certain lie). It cannot heal death, cannot undo the past, and does not stop slow and heavy blows the owner does not see.
-- WITH RAIMENTS: Tolls ring twice as fast. With signature attacks: a new attack may appear during an Unbind (labelled).
-- COUNTERS: a Choir's silence (the name cannot be spoken), waiting it out, terrain that its idea does not fit, another Unbind, and above all breaking the conviction: if the owner doubts it mid-way, it collapses.
-- LOAN vs UNBIND: answering a relic's knock with your middle name is spoken low, to the relic alone, and wakes nothing. An Unbind needs the name declared aloud as a vow to the world, after a real test. Only the second rings the bells.
-- WHO CANNOT: Hushborn and Veils (the planet no longer reads them), Void-born beings (Pillars, Nihl), Valkyries. Grafted people can force a false one: no bells ring (hint ch 49).
-- RARITY: a handful per nation, a few hundred in the world. Most knights never awaken: the test must be real, and few will say their middle name before enemies.
-- SOCIAL: a public Unbind is news on the bellwire within the hour. The person's middle name is now public (relics can be lent to them; enemies can use the name). Nations count Unbind-holders like fortresses.
-- On the page: bold label **[Unbind: Name]** when it begins; first use gets the full first-use description and heavy earlier hints.
+
+What it is: a personal peak release where a person's Tenet breaks its usual limit while its Law still holds. It is not a one-time miracle and not a stat rank. It is like a bankai: it grows stronger with training, familiarity, and repeated use. A good matchup or terrain can still beat it.
+
+- TRIGGER / CHANT (owner revision 2026-12-06): every Unbind use is accompanied by a short chant, then the name is spoken. The chant gives aura and marks the release on the page. Format: 1-3 short lines of chant + spoken name/label moment. Each main character has a personal chant (see kits.md). The chant is not a long spell; it is a vow/image in plain words.
+- THE SIGN: when Unbind is invoked, the user's aura becomes visible (shimmer/pressure/light/shadow by character). Bells/air/stillness may appear in strong scenes, but the required on-page sign is the chant + aura + clear change in the Tenet.
+- TIME LIMIT (owner revision 2026-12-06): **different per character**. See kits.md for each character's base limit. Training/use can extend control and efficiency, but each character keeps their own natural limit profile.
+- COST (owner revision 2026-12-06): **no permanent price to use Unbind**. No "once only" rule. No mandatory hollow 1-3 day after-state and no permanent memory/taste/name-loss cost. Repeated use still causes normal fatigue, mana drain, strain, and tactical risk in the scene.
+- GROWTH: repeated use and training improve control, duration efficiency, precision, and secondary techniques. Early uses are rough/short; trained uses are sharper and stronger.
+- WHAT IT DOES: one clear idea per person (see kits.md): one change in the body, the space, or the weapon.
+- COUNTERS: a Choir's silence can disrupt spoken chant (force alternate silent discipline only for trained users later), waiting it out, terrain mismatch, another Unbind, and breaking focus/conviction.
+- WITH RAIMENTS: Tolls still follow Raiment rules (separately). Unbind itself has no permanent cost.
+- WHO CANNOT: Hushborn and Veils (the planet no longer reads them), Void-born beings (Pillars, Nihl), Valkyries. Grafted people can force a false one: no true aura sign (hint).
+- RARITY: rare but not one-time. Main named fighters may learn and train it.
+- On the page: bold label **[Unbind: Name]** when it begins; first use gets full first-use description and heavy earlier hints. Show chant on use.
+
+##### Growth ladder (updated 2026-12-06)
+The plain word for the state is **Awakening**. Never use "bankai/domain" words on the page.
+- **Omen**: a small object or body reaction before the power is understood.
+- **Flicker**: the Tenet's limit slips for one heartbeat. No full chant required.
+- **Full Awakening (Unbind)**: chant + name invocation; limit breaks for the character's own time limit. Can be used again; grows with training.
+Arc 1 gives Omens and Flickers. Full Unbinds appear on/after their canon first-unlock chapters (kits.md) and may recur afterward.
 
 ##### Look and aura
 
@@ -319,7 +328,7 @@ What it is: for a few minutes, a person's Tenet may break the ONE limit it norma
 The plain word for the state is **Awakening**. This is our own name for the "domain / bankai" slot; never use those words on the page. Every main character gets development through this ladder:
 - **Omen**: a small object or body reaction before the power is understood (a bell rings once, a lamp flickers backward, grass revives). No name spoken, no bells ring from it.
 - **Flicker**: the Tenet's one limit slips for ONE heartbeat. No middle name spoken, no full ring of bells, one small thing paid. The character does not yet know what happened.
-- **Full Awakening**: the middle name is said aloud as a vow, bells ring, the limit breaks for one to five minutes, then the Tenet is hollow for one to three days. Label **[Unbind: Name]**.
+- **Full Awakening (Unbind)**: chant + name invocation; the limit breaks for the character's own base time limit. Can be used again and grows with training/use. No permanent price (normal fatigue only). Label **[Unbind: Name]**.
 Arc 1 gives Omens and Flickers to the whole circle; Full Awakenings stay on their canon dates below. A Flicker never heals death, never undo the past, and never replaces the later Full Awakening.
 
 Owner order 2026-12-01 (newest governs): ONLY the main people have an Unbind, each between chapter 201 and chapter 350. The one table is in bible/kits.md, section "Unbind and the Pillars". The older per-person table that stood here (with chapters 141-794 and non-main names) is withdrawn; its non-main entries (Halberg, Belozerov, Ilsabet Rorke, Kell, Dragomira and the others) have NO Unbind in the story.
@@ -381,7 +390,7 @@ At age 10 Liora's Valkyrie art Keeping sealed his Gate, his Door and his memory 
 - VII Hald, the Last Archer: opened ch 80. VI Sefa, Cartographer of Doors: ch 240. V Lysandre, the Mender: ch 300. IV Kaedros, the Siegebreaker: ch 350. III Ombrevar, Warden of the Deep Ranks: ch 380. II Oriane, the Herald: ch 410. I Nihl, the First: calls Eden a usurper at ch 390; his betrayal is a test (reveal ch 515). XI, XII and XIII are not named in canon before this order; their names and openings are in kits.md (unopened until the Throne of Nothing, arc 16-17).
 
 ##### 15k. Eden's two powers: limits and costs (owner order 2026-12-02 replaces the 2026-12-01 limits: Eden has no mechanical limits; his restraint is his own choice)
-- **Eden is overpowered by design and responsible with it (owner order 2026-12-02).** Nothing mechanical stops him. He knows what he can do and what he must not, and he holds those lines by choice: the Emperor's law (never kill a human), the Veil-rescue rule, silence and secrecy in the Vigil, no kill without confirmation, rank eight at school. His tension comes from those choices and their price to other people, never from running out of power. Kept on purpose: the Chill (deep use cools his feelings; warmth undoes it), Raiment Tolls, the price of the Vault floors, and each Unbind's permanent loss.
+- **Eden is overpowered by design and responsible with it (owner order 2026-12-02).** Nothing mechanical stops him. He knows what he can do and what he must not, and he holds those lines by choice: the Emperor's law (never kill a human), the Veil-rescue rule, silence and secrecy in the Vigil, no kill without confirmation, rank eight at school. His tension comes from those choices and their price to other people, never from running out of power. Kept on purpose: the Chill (deep use cools his feelings; warmth undoes it), Raiment Tolls, the price of the Vault floors, and no permanent Unbind price (chant + character-specific limit + normal fatigue only).
 - **Vacuss Door** (shadow): Eden commands his opened Pillars and their subordinates (5,000 at the start: Vesk 1,200, Gorrath 3,000, Mirelle 800; the table is in bible/kits.md). Each Pillar adds its own subordinates when opened. No mana cost and no ceiling on how many he calls (owner order 2026-12-02). Every subordinate and Pillar wears black armor, always.
 - **Sepiroth Gate** (Vault): any number of Vault weapons into Eden's hand or onto his body at his word. A Vault weapon in a Void soldier's hand: the soldier holds it while the Gate is open; A relic may refuse a bad cause; a soldier may not use a relic against a human (the Emperor's law).
 - **Both together** (the epic set piece): Eden opens the Door and the Gate in one breath. The shadow army wakes in the Vault's light and takes Vault weapons from the Gate. Scene and chapter are set in bible/kits.md and the arc-6 block 286-290.
@@ -714,7 +723,7 @@ Every power has a price. Each price is shown on the page in plain words (cold, a
 - Chill: the cost of the Vacuss Door. It numbs feeling for hours; warmth undoes it slowly.
 - Tolls: the cost of Raiments. The seventh Toll keeps the wearer.
 - Relic drain: mana each second a relic is held.
-- Unbind: one to five minutes of no limit, then the Tenet is hollow for one to three days.
+- Unbind: a character-specific time limit (base limit; grows with training), with normal fatigue only and no permanent price.
 
 
 ## Levels or ranks

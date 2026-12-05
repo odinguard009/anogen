@@ -1,14 +1,14 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 31 (Mon 4 Jan, PR 113) [arc 1 rewrite]
+## After ch 32 (Tue 5 Jan, PR 113) [arc 1 rewrite]
 
-- Eden Wren (18, rank 8): on southern wall, front battlement, Choir season; saw aura/mana-lock/Ward-plate demo; heard the off-key lullaby from the groundskeeper; felt the deep cold.
-- Squad (Lysette, Rowan, Clara, Felix): posted together under Okoru's order.
-- Sergeant Dorn: wall veteran; demonstrated gun limits.
-- Old groundskeeper: school pin, hums the lullaby wrong.
-- Old soldier: "the ground's cold... like she turned her back."
-- Hook state: a Choir has arrived; birds silent.
-- Open threads: Choir attack; the groundskeeper; the lullaby; deep cold; the Duke in the capital; inquiry.
+- Eden Wren (18): held the left parapet inside a Choir's silence; fought beside Mirelle; signed orders; opened a black opening into the wall gap.
+- Mirelle (Pillar VIII): struck beside Eden and left unseen.
+- Tesfane Okoru: used [Tavu] to bind Husks; led by hand signs.
+- Lysette Hollen: read Eden's signs perfectly.
+- Rowan Tallis / Clara Belmont / Felix Ashgrove: held the line (shield, healing, hook and blade).
+- Choir: not dead; moving under the wall.
+- Open threads: what is under the wall; Mirelle; the Choir; the Duke in the capital; inquiry.
 
 ## Next
-- Ch 32 per arc-1 outline. Obey world-lock/canon, N12 worldbuilding, no info dump.
+- Ch 33 per arc-1 outline. Obey world-lock/canon, N12 worldbuilding, no info dump.

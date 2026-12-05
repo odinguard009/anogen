@@ -68,3 +68,7 @@ hook: reversal | open: will Valerius force Eden to show more; why Eden holds bac
 ## Ch 17 - One Finger
 Wed 25 Nov PR 112. Second duel with Valerius, who presses honestly. Eden times his defeat to a finger's width and lets the judges' bell ring on Valerius's touch. Valerius is furious that he held back: "My father knows who you are. So do I. Next time I'll make you show them." Lysette bandages his knuckles too tight while scolding him, and he lets her.
 hook: threat | open: what Valerius's father knows; next forced duel | debts: bandaged hand | knows: Valerius and Lysette both see the timed loss | first-use: none
+
+## Ch 18 - Night Of Lights
+Fri 27 Nov to Thu 3 Dec PR 112. Ysolde's order: watch Rowan without Rowan noticing. Rowan notices everything except danger. Eden tails him through the market, the bakery, and the lower city; a terrorist (Ember) tails Rowan badly. Rowan waves at him, the terrorist waves back, then follows into an unlit lane. Eden opens a black opening in the wall's shadow; the terrorist runs in and is sealed in an empty cellar. Eden hears them want Rowan "alive, on the night of lights." Ysolde's reply: the exchange call list is the Ball guest list. The Ball is in nine days. Valerius's "my father knows" hangs over breakfast; Eden tells Lysette it means the prince talks.
+hook: question | open: why Rowan must be alive at the Ball; what happens on the night of lights | debts: cellar prisoner | knows: Eden learns the call list is the Ball guest list; Lysette pushes about Valerius's father | first-use: none

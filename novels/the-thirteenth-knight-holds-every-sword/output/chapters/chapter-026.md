@@ -314,6 +314,8 @@ He folded it, put it back in his pocket, and looked at the two white gloves hang
 
 He left them there. For now.
 
-He walked back across the roof with the clean handkerchief against his chest and the morning coming in cold around him. For a moment, before the day started, before the questions came back, the world was quiet and simple.
+He walked back across the roof with the clean handkerchief against his chest and the morning coming in cold around him.
 
-He let it be, just for that one quiet moment before the day came in all around him once again, very slowly.
+For a moment, before the day started and the questions came back, the world was quiet.
+
+He let it be.

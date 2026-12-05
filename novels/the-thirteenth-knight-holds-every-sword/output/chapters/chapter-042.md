@@ -72,13 +72,13 @@ Lysette frowned at her notebook. She counted the tents. She counted the voices. 
 
 Lysette stared at the tent. She stared at her notebook. She walked over, pulled the flap open, and looked inside.
 
-Empty.
+Empty bedroll. No cadet.
 
 She looked at the tent next to it. "Who's in there?"
 
 "Present!" Same voice, different pitch.
 
-She opened that flap too. Empty.
+She opened that flap too and found nothing but a folded blanket.
 
 Eden kept his face perfectly still. His jaw ached from the effort.
 
@@ -86,17 +86,17 @@ She marched to the third empty tent. "Name!"
 
 "Present," said a voice that sounded remarkably like an old woman.
 
-Lysette pulled the flap. Empty. She moved to the fourth. "Name."
+Lysette pulled the flap. Another empty tent. She moved to the fourth. "Name."
 
 "Present." This one was a deep bass, the kind of voice that belonged to a man twice Gorrath's size.
 
-Empty.
+The fourth flap opened on air and canvas.
 
 Fifth tent. "Present." A nasal voice, like someone with a clothespin on their nose.
 
 Sixth. "Present." Cheerful. Almost singing.
 
-Lysette went down the row, opening flaps. Empty. Empty. Empty. Empty. Her face changed color twice. The pen in her hand bent slightly.
+Lysette went down the row, opening flaps one after another, each tent as empty as the last. Her face changed color twice. The pen in her hand bent slightly.
 
 She stopped at the last tent. She didn't ask. She just stared at it.
 

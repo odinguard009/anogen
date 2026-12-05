@@ -46,7 +46,7 @@ The second guard turned.
 
 He saw Eden. His eyes widened. His mouth opened to shout. Eden crossed the three steps between them before the sound came out. He drove his forearm into the man's throat, cutting the shout off. The guard swung at him, wild, fist catching Eden's shoulder. Eden took it, grabbed the man's arm, and yanked him forward off balance. He hooked a leg behind the guard's knee and dropped him hard on the gallery floor. The guard tried to get up. Eden put him down with a fist to the jaw, caught him before his head hit the boards, and lowered him beside the first.
 
-Two down. No sound.
+Two down, no sound.
 
 He looked into the back room from the gallery window.
 

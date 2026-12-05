@@ -1,14 +1,13 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 32 (Tue 5 Jan, PR 113) [arc 1 rewrite]
+## After ch 33 (Thu 7 Jan, PR 113) [arc 1 rewrite]
 
-- Eden Wren (18): held the left parapet inside a Choir's silence; fought beside Mirelle; signed orders; opened a black opening into the wall gap.
-- Mirelle (Pillar VIII): struck beside Eden and left unseen.
-- Tesfane Okoru: used [Tavu] to bind Husks; led by hand signs.
-- Lysette Hollen: read Eden's signs perfectly.
-- Rowan Tallis / Clara Belmont / Felix Ashgrove: held the line (shield, healing, hook and blade).
-- Choir: not dead; moving under the wall.
-- Open threads: what is under the wall; Mirelle; the Choir; the Duke in the capital; inquiry.
+- Eden Wren (18): inspected by the king, who said his mother would have hated the cold; wears Lysette's red scarf; overheard "the second envelope."
+- Lysette Hollen: gave Eden her scarf; cold but practical; noticed the king singled him out.
+- King Theodric IV: inspected the wall; asked Ysolde for the second envelope; spoke to Eden as Cadet Wren.
+- Ysolde Lisle: brought the sealed envelope; no expression.
+- Felix Ashgrove: sneezed in front of the king.
+- Open threads: second envelope; the king's knowledge of Eden's mother; the scarf; the Choir under the wall; inquiry.
 
 ## Next
-- Ch 33 per arc-1 outline. Obey world-lock/canon, N12 worldbuilding, no info dump.
+- Ch 34 per arc-1 outline. Obey world-lock/canon, N12 worldbuilding, no info dump.

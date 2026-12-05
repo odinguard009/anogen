@@ -128,3 +128,7 @@ hook: threat | open: what the Choir will do; who the humming groundskeeper is | 
 ## Ch 32 - Two Silences
 Tue 5 Jan PR 113. A Choir takes all sound from the wall. No spoken orders; hand signs only. Husks climb the parapet and the wall cracks open from inside. Okoru uses **[Tavu]** (threads from her hand bind a Husk's leg to the parapet; needs touch). Mirelle, a Pillar, strikes beside Eden in the dark, unseen by the rest. Lysette reads Eden's signs perfectly; the squad fights as a unit and holds. The Choir is not dead - it moves under the wall. Hook: Eden opens a black opening into the gap and signs "Alive. Together."
 hook: reveal | open: what is under the wall; what the Choir wants | debts: none | knows: squad learns to trust hand signs; Eden sees Mirelle | first-use: Tavu
+
+## Ch 33 - Royal Inspection
+Thu 7 Jan PR 113. Rest after the Choir and a royal inspection. The bellwire clatters the king's arrival. Eden must not be recognized. Lysette is cold toward him and gives him her red scarf "so I'm not stuck with your paperwork"; he wears it all winter. Eden overhears the king ask Ysolde for "the second envelope." Felix sneezes in front of the king and the king says it was the grey dust. Passing Eden, the king says only: "Cadet Wren. Your mother would have hated the cold." His mother's name is not in the Wren file.
+hook: reveal | open: what is the second envelope; how the king knew Eden's mother | debts: the scarf | knows: Eden learns the king knew his mother; Lysette notices the king singled him out | first-use: none

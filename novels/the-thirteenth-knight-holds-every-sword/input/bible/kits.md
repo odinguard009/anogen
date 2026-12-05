@@ -526,7 +526,7 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 - **Unbind.** (none). **Spirit.** (none).
 - **First on page.** Voice only, ch 2 to 199 (the Landlord); name at ch 380.
 
-### The Tutor (Melsche, last echo of the Emperor of Void)
+### The Tutor (echo of Emperor Melsche; Eden is Melsche's reincarnation/leader)
 - **Class and job.** Power source, not a kit. A Void soul in black armor.
 - **Armor.** Black Void armor, always.
 - **Weapons.** None on record.

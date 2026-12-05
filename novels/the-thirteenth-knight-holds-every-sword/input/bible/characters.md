@@ -29,7 +29,7 @@ Kind: FACT | Owns: fixed profile of each named individual | Not here: current st
 - **Liora** (dead), mother: Valkyrie, the Dragon's host before Eden, greatest smith ever. Died sealing Eden.
 - **Halvard Strent**, beloved vice-headmaster, avoids lamps. The Tailor, Liora's killer.
 - **Ishani**, 20, Saravant, sleepless trickster, Niveth's secret host. Job: Summoner (arcane). Spirit: [Thalin], purple mechanical serpent (bible/creatures.md).
-- **The Tutor**: last echo of Melsche, Emperor of Void; dream teacher. A soul of the Void, always in black armor; not living (bible/creatures.md).
+- **The Tutor**: echo/remnant of Emperor Melsche; dream teacher. Eden is Melsche's reincarnation and living leader. A soul of the Void, always in black armor; not living (bible/creatures.md).
 - **Sepiroth**, Dragon of Heaven's Vault ("Landlord"): pompous, fond of Eden.
 - **Kaurveth**, Starving King, fallen god. **Nihl**, First Pillar, tests Eden.
 - Foes: Merrow (Regent), Halberg, Kell (Kaurveth's host), Dragomira (Vehra's host), Belozerov. Hosts: Han, Kirana, Clara.

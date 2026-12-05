@@ -184,3 +184,23 @@ hook: threat | open: silhouette identity; Eden's door ease | debts: node removed
 ## Ch 35 - Ration Week
 Monday 11 Jan. Wall ration week: frozen bread, Husk paperwork (Form 13-B), Felix wins "Not for you" lottery card. Seraphine uses [Switcheroo] to swap posts near Eden; Lysette writes her up, form shaking. Late shift Seraphine tells lodge memory to Felix; Eden corrects numbers (11 men / 9 came in).
 hook: reversal | open: Lysette's shaken form; lodge memory weight | debts: comic relief with grief under it | knows: Felix hears lodge memory; Eden knows numbers | first-use: [Switcheroo]
+
+## Ch 36 - The Mirror
+Wednesday 13 Jan. Garrison yard Veil wearing liked sergeant exposed when Eden bounces Inead light off signal mirror (with Vesk shadow-side support). Veil dies true grey; Vesk says smell stays. Veteran mutters "Thirteenth Vigil work. Like the Hollen boy." Lysette hears. Eden's inner line shifts Knight/Void Heir on Door draw (body-data only).
+hook: reveal | open: Lysette reaction to Hollen boy line; Veil smell lingering | debts: Veil removed | knows: Eden/Vesk know method; yard sees light/confusion; Lysette hears rumor | first-use: mirror-light tactic
+
+## Ch 37 - The File
+Thursday 14 Jan. Eden requests PR 110 Hollen Vigil file through Ysolde. File arrives thin: carries Eden's confirm mark but he cannot remember face; last page missing. Lysette silent. Clara brings tea; Felix notices Eden never asks for help.
+hook: question | open: missing last page; was confirmation wrong/manipulated | debts: none | knows: Eden/Felix/Okoru aware of request; Eden sees missing page | first-use: none
+
+## Ch 38 - Night Fire
+Friday 15 Jan. Squad night fire. Rowan tells cake-sword story. Lysette tells Corentin's warmth, last-year coldness, treason/Veil end. Says if she finds who did it she won't kill him, she'll make him tell why. Eden stays silent; for a week looks away first.
+hook: question | open: can Eden face Lysette with truth | debts: emotional burden grows | knows: squad hears Lysette story; Eden carries hidden guilt/doubt | first-use: none
+
+## Ch 39 - The Oil Line
+Sunday 17 Jan. Eden avoids Lysette while squad works. Rowan asks why Lysette hates Eden; Clara gives sideways truth. Okoru tells one-armed cistern/thread story. Eden lays oil line under camp "for lamps"; Vesk warns Mawgate closer than maps say.
+hook: reveal | open: Mawgate proximity; oil line purpose | debts: none | knows: Vesk/Eden share Mawgate warning; squad sees normal work | first-use: none
+
+## Ch 40 - Second Envelope
+Monday 18 Jan (Ysolde POV). Ysolde reviews Eden's PR 110 report, receives Wall message about missing groundskeeper's boots, refuses to open king's second envelope. Links Duke letter about Strent's "late mother" note. Pulls Aubrec Wendell file (missing week Liora died), looks at sealed Liora letter, doesn't open. Sends Eden wool socks with Form 13-B.
+hook: threat | open: missing boots/groundskeeper; Wendell/Liora/Strent connection; second envelope | debts: none | knows: Ysolde connects missing threads; Eden unaware | first-use: none

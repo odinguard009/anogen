@@ -504,3 +504,7 @@ hook: threat | open: weak bracket wall/service side; temporary servant near weak
 ## Ch 125 - Cold Grey Dust
 Wed 5 Jan, PR 114. Eden and Lysette inspect hall cellar: grey dust and crack under delegates' table (no banner). Eden counts lamps and unlit corner. Rowan reads plan upside down as bakery map.
 hook: threat | open: cut/cracked support under delegates table; weak bracket/service side; temporary servant; sealed doors; Han/Valerius suspicion; House Merrow marked-cup scheme; upper-hall seam; inward-badge guard; Vesk/doors; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker
+
+## Ch 126 - Bread
+Thu 6 Jan, PR 114. Council notice: lower-city claimant asks if Wren will answer. Eden refuses publicly ("only answers to bread"). Claimant sets three-day clock. Valerius/Ishani exchange one look across council table.
+hook: threat | open: three-day Wren-name clock; claimant identity; Valerius-Ishani look; cellar crack under delegates table; weak bracket/service side; temporary servant; sealed doors; Han/Valerius suspicion; House Merrow marked-cup scheme; upper-hall seam; inward-badge guard; Vesk/doors; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker

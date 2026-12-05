@@ -496,3 +496,7 @@ hook: question | open: Duke Argentine noticed Eden's nights; sealed doors next s
 ## Ch 123 - River Road
 Sat 1 to Mon 3 Jan, PR 114. Lake trip with Felix and Duke Argentine. Eden miscounts summer boats when Lysette was in one. Duke answers Eden's question about Liora with "Often." Duke asks if the counting-correcting girl is the one Eden writes about.
 hook: reveal | open: Duke knows Eden writes about Lysette; Liora memory; sealed doors next sitting; Han/Valerius suspicion; House Merrow marked-cup scheme; upper-hall seam; inward-badge guard; Vesk/doors; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker
+
+## Ch 124 - Wrong Name
+Tue 4 Jan, PR 114. Assembly recalled early. Chief usher misreads Okoru's name. Eden is posted to back hall as requested. Hall plan arrives with weak bracket marked.
+hook: threat | open: weak bracket wall/service side; temporary servant near weak wall; sealed doors next sitting; Han/Valerius suspicion; House Merrow marked-cup scheme; upper-hall seam; inward-badge guard; Vesk/doors; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker

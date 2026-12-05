@@ -1,237 +1,239 @@
 # Chapter 5: Core Plate
 
-Eden knew the Undercroft well. It lay below the academy, a stone maze of four passages and one circle. It was Thursday, the fifth of November, and the lamps in the passages gave a thin yellow light. Eden stood at the south gate with Felix beside him and counted the four corners of the circle.
+> "A training hall is safe until someone teaches it to lie." - Undercroft drill notice, old paint under new paint
 
-The maze ran under three city blocks. The walls were old enough that the light sat in the cracks.
+The Undercroft drill hall sat under the east wing, below the kitchens and below the laundry pipes. It smelled of oil, stone dust, and old iron. Mana lamps burned in wire cages along the walls, turning every movement into two shadows.
 
-Okoru stood at the gate with his board under one arm. "One at a time," he said. "The construct is set to drill speed. Three minutes, then the north wall opens. If you are still inside when it closes, the drill ends."
+Lysette stood alone in the marked circle with **[Rill]** and **[Tesk]** in her hands.
 
-Lysette stepped into the circle alone. "I will go first."
+The training construct waited across from her.
 
-"You always go first," Rowan called from the west passage. Clara stood beside him with a hand on his sleeve. "That is a free bonus round, that thing."
+It was man-shaped, built from iron ribs and ward plates, with a practice blade bolted to one arm and a weighted hook on the other. A chalk line on its chest marked the core plate. In normal drills, a good hit to the plate made the construct fold and stop.
 
-"Be quiet," Clara said.
+This one did not move like a normal drill.
 
-The construct came out of the north passage on two steel legs. Its core plate was a doubled square of grey metal. A short blade hung from one arm. The limiter wire had been cut; Eden saw the loose ends before the thing moved.
+Master Okoru had been called away to the gate office. The assistant instructor had gone to fetch a replacement limiter key. That left the hall to the students on the bench and Lysette in the circle.
 
-Okoru tapped his board. "Feel is not guessing," he said. "It is seeing what the other person cannot see. Go."
+Eden sat on the bench with Felix and Rowan. Clara stood nearer the line with her staff case at her feet, eyes on Lysette's shoulders.
 
-Lysette went in low. The construct's blade dropped toward her head. She threw herself sideways and came up with both guns low. The blade struck the stone where she had stood. Sparks jumped. She fired at the hip. The slug hit the doubled plate and turned flat.
+"She should wait," Clara said.
 
-Lysette drew both guns. She stepped back once, then in.
+"She won't," Felix said.
 
-The construct swung its blade. Lysette's Witness threw a ghost-light replay of the swing onto the floor. She stepped into the footprints of it and came out behind the thing, in the blind spot where the arm could not reach. **[Recall Step]**, the name Okoru called that step, was new on the page. Her first slug cracked the shoulder joint. The second hit the doubled core and flattened.
+Rowan leaned forward, elbows on his knees. "She can take it."
 
-The construct turned. Lysette ran left. It followed in three hard steps. She jumped a low cut, dropped to one knee, and fired into the open shoulder. The joint cracked wider. The core plate kept coming.
+The construct's chest clicked. The limiter light under its ribs should have been green.
 
-It swung a short backhand. She ducked under it and slid between its legs. The thing stomped at her. She rolled out from under the boot and came up firing. One slug caught the knee. The other hit the core and stopped. She kicked the knee again. The leg bent. The construct fell to one side and caught itself on the wall.
+It was dark.
 
-"One minute," Okoru said.
+Lysette saw it too. Eden saw the way her weight shifted, not back, but more firmly into place.
 
-The construct rose on one leg. Its blade came across in a flat arc. Lysette put up a boot and caught the hilt with her heel. The blade slid along the sole. She pushed with both hands on the wrist and turned her body out of the corner. The steel missed her by a hand. She fired into the open shoulder. The joint gave a little.
+The assistant instructor's voice came from the stairs, already fading. "Two minutes. Nobody touch the circle."
 
-The construct swung again. Lysette stepped into another replay and came out at its back. She kicked the knee. The leg buckled. She put two slugs into the hinge and the arm came loose, but the blade still hung from the other side. The doubled plate turned with the body.
+The construct moved before the two minutes began.
 
-"Two minutes."
+It came in fast, blade arm cutting low. Lysette stepped aside and fired **[Tesk]** into the shoulder joint. The shot sparked. The arm kept coming.
 
-Lysette jumped the low cut again. The construct was waiting. It caught her coat with the blade tip and pulled. She tore free and left cloth in the steel. She fired twice at the hinge. The arm swung loose but the blade stayed in the other hand. The core plate turned toward her like a closing door.
+She dropped under it, fired again, and put a heavy round into the chalk-marked chest.
 
-Lysette stepped back, back, then in. Her gun fired twice. The blade went over her head and struck the north wall. Stone dust fell into the light. She broke one arm with the flat of her boot. The other arm caught her across the shoulder and pushed her against the wall. She fired once into the core. The slug flattened. The doubled plate held.
+The round hit flat and fell to the floor.
 
-She ran at the wall. The construct followed in three steps. She slid under its arm and came out behind it. The blade swept the place she had been. She put a slug into the back of the knee. The thing staggered.
+No crack. No stop.
 
-It turned faster than it should have. The cut limiter let it jerk through the turn with no pause. Lysette saw it too late. She fired once, twice. Both slugs hit the chest plate and went flat.
+Felix sat up straighter. "That should have done something."
 
-The construct drove her back with its shoulder. She hit the wall hard. Her breath went out. She raised both guns and fired point blank into the cracked joint. The joint opened wider. The arm still came.
+Lysette did not waste breath. She moved in close, inside the hook arm, and fired **[Rill]** into the elbow seam. Metal screamed. The arm snapped loose and hung by wires.
 
-She ducked. The blade bit into the stone above her head. Sparks fell into her hair. She shoved the barrel against the core plate and pulled the trigger again. Nothing. The gun clicked empty on that side.
+The construct turned with the whole body instead of the broken arm.
 
-"Three minutes," Okoru called.
+It swung wide.
 
-Not three minutes. Not yet. But close.
+Lysette stepped into the place where the swing had just been. **[Recall Step]**. For one breath she moved through the path of the attack as if she had watched it before and knew where it would not be. She came out at the machine's blind side and drove her shoulder into the joint.
 
-The north passage was still open. She ran for it. The false wall began to move.
+Its hook caught Lysette's coat and threw her across the circle.
 
-The construct brought its body in to crush her. The oiled false wall above the north passage began to slide across the opening. Lysette's boots slipped on the stone. She pushed with both hands and could not move it.
+She hit the floor, rolled, and came up on one knee. Her face tightened, then cleared.
 
-The construct's hanging arm pinned her coat to the wall. She tore at the cloth. The blade came down again, slow and heavy, aiming for the place where her shoulder met her neck.
+"Still fine," she said, to no one who believed her.
 
-Felix took one step forward. Eden put a hand on his sleeve.
+The construct rushed.
 
-"Wait," Eden said.
+Lysette holstered **[Rill]**, grabbed the fallen practice bar from the sand, and jammed it into the knee joint as the machine stepped. The joint locked. She used the stuck bar to pull herself up and around, put **[Tesk]** against the neck seam, and fired.
 
-"She is pinned."
+The head snapped sideways. Sparks jumped from the exposed wires.
 
-"Wait."
+Two arms ruined. It should have stopped.
 
-He had watched the wall for three minutes. He had watched the oil line on the stone. He had watched the construct's shoulder joint open and close and open again when Lysette hit it.
+It did not stop.
 
-He looked at the rack by the south gate. Practice bars. Iron, blunt, heavy.
+The core plate under the chalk line sat deeper than normal, a second plate behind the first. The doubled metal made the chest look right from outside and wrong in every hit.
 
-He grabbed one.
+Lysette saw it. Eden saw her see it.
 
-"Okoru," he said.
+She stepped in again.
 
-Okoru looked at him. "Gate stays closed."
+"Lysette!" Rowan shouted.
 
-"The wall closes in twenty seconds," Eden said. "If it closes with her inside, it crushes her."
+She did not answer. She went under the broken hook, jammed her shoulder into the construct's chest, and forced the heavy body back one step. Her boots slid on the stone.
 
-Okoru's eye went to the wall. He saw the oil. He saw the speed. He swore once, low, and yanked the gate bar up.
+"Three minutes," she said through her teeth, as if giving the machine a schedule. "You can stop in three minutes."
 
-Eden went in.
+The construct drove her toward the north wall.
 
-He did not run straight. He ran along the left edge, where the construct's blind side was turned by the bad leg. The thing was still pressing Lysette into the wall, blade hanging, shoulder joint open.
+The wall there had a service passage behind an iron panel. Eden had seen the panel on older plans of the Undercroft. Most students never looked at walls.
 
-"Lysette," Eden said. "Drop."
+Lysette's heel hit the panel seam.
 
-She dropped.
+The panel moved.
 
-The blade went over her head and hit stone. Eden shoved the practice bar into the open shoulder joint with both hands. The iron went in hard. He threw his weight on it.
+Not by accident.
 
-The joint locked.
+A line of oil had been brushed along the hinges. The false wall gave under her weight and swung inward, then the construct's mass pinned her against the opening. Its blade arm came down across her collarbone and pressed.
 
-The construct jerked. Its arm swung once, wild. Eden pulled Lysette by the collar and rolled her away from the wall. The blade scraped the stone where her shoulder had been.
+Lysette shoved both hands up against the metal. Her arms shook. The machine's weight kept coming.
 
-Lysette hit the floor hard and came up on one elbow. Her face was white. Her hands went to her gun and then stopped, because there was no clean shot with Eden in the way.
+Clara was already running. Rowan jumped the bench.
 
-"I have it," he said.
+The circle was too far.
 
-He didn't have it. He had a piece of iron jammed in a shoulder joint and a wall closing on both of them.
+Eden stood.
 
-The construct threw its weight sideways. The jammed bar bent. Eden pushed harder and felt the joint grind against the iron. The machine's free arm came around, low and fast. Eden ducked. The metal fist scraped his shoulder and hit the wall behind him.
+He did not think about the room. He thought about the hinge, the doubled plate, and the angle of the jammed bar still stuck in the construct's knee.
 
-Lysette kicked at the construct's knee from the floor. It buckled for a beat. Eden used the beat to wrench the bar deeper.
+He ran.
 
-The knee came back up. The construct turned its whole body, dragging the trapped blade along the closing wall. Sparks jumped. The bar in its shoulder held, but the arm above it still moved.
+"Stay back!" someone shouted from the stairs. Not Okoru. Too late.
 
-"Left," Lysette said.
+Eden slid into the circle and went low.
 
-Eden went left. The blade cut the air where his chest had been. He came back in and slammed his boot into the cracked knee. The leg folded. The construct dropped half a step, heavy and ugly, and its shoulder hit the moving wall. Eden kept his hands on the bar. The machine bucked against him. He drove his knee into the broken leg and pinned it there.
+The construct's blade arm swung wide to pin Lysette harder. The wide swing opened the right joint under the shoulder for one breath.
 
-The construct swung its head piece around. The metal edge caught Eden's cheek and cut skin. He didn't let go. He twisted the bar once more until the shoulder joint locked tight.
+Eden grabbed the fallen practice bar.
 
-The north wall kept sliding.
+He did not strike the chest. The chest was a lie.
+
+He drove the bar into the open shoulder joint and used his whole body weight to twist.
+
+The joint screamed.
+
+The construct jerked sideways. Its pressure shifted off Lysette's collarbone by an inch.
 
 "Move," Eden said.
 
-They moved.
+Lysette dragged herself left, one hand still on the machine.
 
-Lysette crawled first. Eden shoved the practice bar deeper, left it in the joint, and crawled after her. The construct dragged itself one step, then another, the jammed arm pulling it sideways. The bad leg scraped a line across the stone. The blade swung low and sparked against the floor.
+Eden climbed onto the construct's back before it could reset. Up close he could see the seam where the second core plate sat behind the first. The bolts were new. The metal around them was scratched from being opened and closed.
 
-Eden felt the wind of it pass over his back.
+He jammed the bar into the seam.
 
-The north wall thumped shut.
+Not a clean hit. A wedge.
 
-The construct's blade hit the closing stone and stuck. The machine strained once against its own trapped arm. The cracked shoulder joint tore open. Metal screamed. The core plate shifted, split along the hairline Lysette had made, and went dark.
+The construct bucked. Eden held on, boots scraping iron, and shoved the bar deeper until the seam opened a finger's width.
 
-The thing fell in three pieces on the stone.
+"Lysette," he said. "The seam."
 
-The sound rang through the four passages and came back thinner each time. Then there was only the hum of the lamps and the stone dust settling.
+Lysette understood immediately.
 
-For a moment no one spoke. The lamps buzzed. Stone dust hung in the yellow light.
+She raised **[Tesk]** with both hands, pressed the muzzle into the opened seam, and fired.
 
-Okoru walked into the circle. He did not look at the broken construct first. He looked at the floor, then at the core plate.
+The heavy round went in.
 
-"Not by feel," he said.
+The core plate cracked.
 
-"By what?" Lysette asked. Her hands were shaking. She held them together to stop it.
+The construct shuddered once. Its arms dropped. The light under its ribs flickered on, red for a mistake, then went out.
 
-"By the crack in the plate." Okoru knelt and touched the hairline. "You hit it twice. Both times the slug flattened. A person with feel would have seen the joint. You did not." He looked at Eden. "And you saw the wall timing."
+It fell dead weight against the false wall.
 
-"I counted," Eden said.
+Eden jumped clear and pulled Lysette with him by the sleeve.
 
-"That was not in my drill."
+They both hit the stone floor as the machine crashed down where she had been pinned.
 
-"It should have been."
+For a moment the hall was only breathing and the hiss of a broken mana lamp.
 
-Okoru's mouth tightened. He did not like that answer. He did not say it was wrong.
+Rowan reached them first. "Lysette!"
 
-Lysette looked at her own hands. "I could not crack the plate," she said.
+"I'm fine," Lysette said. Her voice shook on the second word.
 
-"I know."
+Clara dropped to her knees beside her and pulled the torn jacket back from the shoulder. Bruises were already rising, dark and ugly.
 
-"You got me out."
+"Do not say fine," Clara said.
 
-"You dropped when I said drop," Eden said.
+Felix looked from the dead construct to Eden. "How did you know where to hit it?"
 
-He kept his voice flat. He did not say he had seen the limiter wire before the drill started. He did not say he had been counting the wall from the first minute. He kept those facts where he kept the others.
+Eden looked at the split seam. "It moved wrong."
 
-Lysette came over with her guns put away. She took a folded square of cloth from her coat and held it out. It was Eden's handkerchief, washed and ironed, with the silver feather in the corner.
+"That's not an answer."
 
-"I didn't need that," she said.
+"It is the one I have."
 
-Her hands shook once more. Eden saw it.
+Footsteps came fast down the stairs.
 
-"I know," he said.
+Master Okoru entered the hall with two staff behind him. He took in the fallen construct, the open wall panel, the broken joint, the students around Lysette.
 
-He took the handkerchief. The cloth was warm from her pocket. He folded it the way it had been folded before and put it in his coat.
+His face did not change.
 
-Rowan came around the corner with Clara behind him. "Is it over? We heard the snap."
+He knelt by the machine and put one iron finger against the cracked core plate. He opened the seam with a tool from his belt.
 
-"It is over," Clara said, looking at the three pieces. "Rowan, do not touch it."
+Grey dust spilled out.
 
-"I was not going to."
+Fine as flour. It coated the wires inside and marked Okoru's finger.
 
-"You were thinking about it."
+Under the dust were copper wires, cut and twisted where no training room wire should have been.
 
-Clara looked at the grey dust in the broken core. "That is not oil," she said.
+The hall went quiet.
 
-"No," Okoru said. "Instructors do not put that in a drill."
+Okoru stood.
 
-Rowan's hand started toward the plate. Clara slapped it away without looking at him. Rowan put his hands behind his back. Okoru stood up from the core plate and brushed stone dust from one knee. He wrote on his board and did not turn it away.
+"Everyone back," he said.
 
-"What is in it?" Felix asked from the gate.
+The staff moved students away from the circle. Clara helped Lysette to the bench. Rowan hovered close enough to be useless and refused to move farther.
 
-Eden knelt by the broken core. The doubled plate had split along the hairline. The space between the two layers was packed with grey dust, fine as flour, with small copper wires caught in it. None of it belonged to a drill construct.
+Okoru looked at Eden.
 
-"Grey dust," he said.
+"You did not win by feel," he said.
 
-Okoru's pencil stopped. "Drill constructs do not have grey in them."
+Eden held his eyes for a moment.
 
 "No," Eden said.
 
-The lamps in the four passages gave the same thin yellow light, and the oil on the north wall shone where the false door had closed. The circle was quiet except for the grey dust settling on the stone.
+Rowan let out a breath that was almost a laugh. "So that was a free bonus round."
 
-Eden closed the handkerchief in his pocket and kept his hand there for a moment, feeling the small hard stitch of the feather through the cloth.
+Clara looked at him.
 
-Okoru picked up the broken limiter wire and held it to the light. "This was cut," he said.
+"Be quiet," she said.
 
-Lysette looked at him. "Cut before the drill?"
+Okoru's gaze stayed on Eden, hard and measuring. Then he turned to the staff. "Lock this hall. No one touches the machine."
 
-"Before the drill."
+Lysette sat on the bench while Clara wrapped her shoulder. Her hands were still shaking. She tried to hide it by folding them in her lap.
 
-The word sat in the room.
+When Clara stepped away to get water, Lysette reached into her satchel.
 
-Someone had cut it. Someone had packed grey dust into a practice machine. Someone had sent a Year 5 student into it alone.
+She held out the handkerchief.
 
-Rowan looked from the wire to the core. "So it was meant to hurt."
+It was clean, pressed flat, and folded into a square. The silver feather in the corner had been mended with tiny careful stitches.
 
-"Yes," Okoru said.
+"You got blood on nothing," Eden said.
 
-Clara's hand went to Rowan's sleeve again. Felix said nothing from the gate. His face had gone quiet in the way that meant he was filing the fact for later.
+"I got blood on my own jacket," Lysette said. "That is enough." She pushed the handkerchief into his hand. "It is washed."
 
-Eden looked at the cut wire. He looked at the grey dust. He looked at the oil on the wall.
+Eden looked at the feather.
 
-A rigged drill. A sealed box in the workshop. A dead master's signature on a requisition form if he remembered the board right.
+"Thank you," he said.
 
-He did not say any of that.
+Lysette's hands tightened once in her lap.
 
-"Class is over," Okoru said. "Out. All of you. No one touches this room."
+"You saw where to hit it before I did," she said.
 
-They went out in a line. Lysette walked beside Eden for three steps, then ahead. She did not thank him. He did not expect her to.
+Eden closed his fingers around the handkerchief.
 
-At the gate she stopped.
+"I know," he said.
 
-"You counted the wall," she said.
+Lysette looked at him as if she wanted to ask another question and hated that she did.
 
-"Yes."
+Across the hall, Okoru sealed the split core plate in a metal evidence box. The grey dust left a pale smear on the lid.
 
-"You counted me too."
+Eden watched the smear until the box shut.
 
-Eden looked at the passage ahead. "You were the one in the circle."
+Someone had opened a training machine and packed it with dust and wire.
 
-She held his look for one second, then turned and walked up the stair.
-
-Eden followed at his own pace. The handkerchief was warm in his pocket. The grey dust was still in the room below.
-
-The drill was over. The question wasn't.
+Someone had wanted the drill to kill a student.

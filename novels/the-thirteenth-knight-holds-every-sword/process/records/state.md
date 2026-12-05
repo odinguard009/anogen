@@ -1,12 +1,12 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 127 (Fri 7 Jan, PR 114)
+## After ch 128 (Mon 10 Jan, PR 114)
 
-- Eden Wren (19): rank 8; did not answer Wren name-claim clock; identified inward badges on shouters.
-- Ysolde Lisle: logged nine lines.
-- Felix Ashgrove (19), Rowan Hale, Clara Hays, Lysette Hollen (17), Seraphine Aurenmark: support presence.
-- Okoru: informed of inward badges.
-- Threats: inward-badge network; claimant identity; cellar crack under delegates table; weak bracket/service side; temporary servant; sealed doors; Han/Valerius suspicion; House Merrow marked-cup scheme; upper-hall seam; Vesk/doors; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker.
+- Rowan Hale: realized Lysette avoided him; apologized; she did not answer.
+- Lysette Hollen (17): calm but distant.
+- Clara Hays: supported Rowan.
+- Eden Wren (19), Felix Ashgrove (19): witnessed/support.
+- Threats: inward-badge shouters link; claimant identity; cellar crack under delegates table; weak bracket/service side; temporary servant; sealed doors; Han/Valerius suspicion; House Merrow marked-cup scheme; upper-hall seam; Vesk/doors; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker.
 
 ## Next
-- Ch 128 Rowan notices Lysette (L4); obey process/records/knowledge.md and rules.
+- Ch 129 circle at hall gate / sweep list four names; obey process/records/knowledge.md and rules.

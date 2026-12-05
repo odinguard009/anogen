@@ -512,3 +512,7 @@ hook: threat | open: three-day Wren-name clock; claimant identity; Valerius-Isha
 ## Ch 127 - Nine Lines
 Fri 7 Jan, PR 114. Three-day clock begins. Paid crowd shouts "Wren". Ysolde logs nine lines, leaves tenth empty. Two shouters wear inward badges. Eden does not answer; clock expires.
 hook: reveal | open: inward-badge shouters link; claimant identity; cellar crack under delegates table; weak bracket/service side; temporary servant; sealed doors; Han/Valerius suspicion; House Merrow marked-cup scheme; upper-hall seam; Vesk/doors; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker
+
+## Ch 128 - New Hat
+Mon 10 Jan, PR 114. Rowan realizes Lysette has been avoiding him. He apologizes; she gives no answer. He asks Clara if he's always been this slow. Circle absorbs the hurt.
+hook: question | open: Rowan/Lysette unresolved; inward-badge shouters link; claimant identity; cellar crack under delegates table; weak bracket/service side; temporary servant; sealed doors; Han/Valerius suspicion; House Merrow marked-cup scheme; upper-hall seam; Vesk/doors; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker

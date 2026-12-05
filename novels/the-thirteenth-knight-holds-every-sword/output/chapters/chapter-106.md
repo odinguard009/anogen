@@ -62,13 +62,13 @@ Eden looked at the receipt clipped to the form.
 
 "That's where the poison came from?" he asked.
 
-"That's where the bottle came from," Ysolde said. "The shop sells soap. Bath soap. Kitchen soap. Rose soap."
+"That's where the bottle came from," Ysolde said. "Soap. Bath soap. Kitchen soap. Rose soap."
 
 "Nothing else?"
 
 "String. Brushes. Bottles." She tapped the receipt. "Someone bought six bottles and wrote cleaning supplies on the line."
 
-Felix, leaning in the doorway with his rifle case at his feet, said, "Very dangerous soap."
+Felix, leaning in the doorway with [Nera]'s case at his feet, said, "Very dangerous soap."
 
 Ysolde did not look at him. "Do not stand in my doorway if you are going to be useless."
 
@@ -98,7 +98,7 @@ She moved the receipt to the left pile anyway.
 
 Eden understood.
 
-"Who bought from a soap shop?" Felix asked.
+"Who buys poison from a soap shop?" Felix asked.
 
 "Someone who wanted a bottle," Ysolde said. "Bottles are normal in a soap shop. No one remembers a bottle."
 
@@ -130,7 +130,7 @@ Ysolde set the guard report down. "That is an ugly thought."
 
 "It's a useful one."
 
-She didn't disagree.
+She did not disagree.
 
 She picked up the white card again and held it to the light. Nothing on the back. No mark. No seal.
 
@@ -170,7 +170,7 @@ Ysolde nodded. "We give them nothing."
 
 "Nothing is hard."
 
-"Nothing is work," she said. "Do the work." 
+"Nothing is work," she said. "Do the work."
 
 If the card and the poison stayed together, the story became simple: the Thirteenth killed a servant in the palace. A clean fear. Easy to sell.
 
@@ -184,7 +184,7 @@ The white card sat alone.
 
 "Me," Ysolde said. "Then no one."
 
-Felix looked at the card. "Bad handwriting."
+Felix looked at it. "Bad handwriting."
 
 "It's printed," Ysolde said.
 
@@ -258,15 +258,13 @@ Felix noticed. He always noticed.
 
 "I know. I'm reminding myself."
 
-They walked on.
-
 The palace was full of morning movement. Guards changing posts. A steward carrying flowers to the guest wing. A pair of delegates in dark coats walking with their heads close together.
 
 Eden watched the delegates pass.
 
-He couldn't hear the words. He could read the shape of them. One spoke fast. The other listened and looked at the floor.
+He could not hear the words. He could read the shape of them. One spoke fast. The other listened and looked at the floor.
 
-Fear moved like that. It didn't always shout. Sometimes it whispered and made itself look polite.
+Fear moved like that. It did not always shout. Sometimes it whispered and made itself look polite.
 
 At the side door, a guard stopped them.
 
@@ -280,13 +278,11 @@ Felix looked at Eden.
 
 Eden kept his voice level. "Then the other office can ask Ysolde."
 
-The guard hesitated. He was young, maybe twenty, with a fresh cut on his chin from shaving.
+The guard hesitated. He was young, with a fresh cut on his chin from shaving.
 
 "I'll tell them," he said.
 
 He stepped aside.
-
-Eden and Felix went through.
 
 Outside, the air was cleaner. The yard smelled of wet stone from the morning wash. A line of students crossed toward the training hall with practice blades on their shoulders.
 
@@ -307,38 +303,6 @@ Felix said, "The card's already moving."
 Felix adjusted the strap on his case. "That's fast."
 
 "Fear is fast."
-
-They crossed the yard toward the gate.
-
-Felix kicked a pebble off the path. "Soap shop."
-
-"What about it?"
-
-"If I wanted poison and I was smart, I wouldn't buy it from a poison shop."
-
-"You'd buy bottles."
-
-"From a soap shop," Felix said. "Because soap shops are boring."
-
-Eden looked at him.
-
-Felix shrugged. "I like boring."
-
-That was true. Felix liked boring the way other people liked music. He trusted it.
-
-"Ysolde will send someone," Eden said.
-
-"She should send someone boring."
-
-"She should send you."
-
-Felix made a face. "I'm busy being useful."
-
-"Since when?"
-
-"Since this morning."
-
-Eden almost smiled. Almost.
 
 They crossed the yard toward the gate. Students were coming out of class, coats open, voices loud.
 
@@ -374,13 +338,13 @@ No one spoke at first. That was worse than shouting.
 
 Rowan stood in front of it with his fists at his sides.
 
-He looked like someone had hit him and he hadn't decided yet whether to hit back.
+He looked like someone had hit him and he had not decided yet whether to hit back.
 
 Clara's hand found his sleeve.
 
 "Rowan," she said.
 
-He didn't move.
+He did not move.
 
 A boy near the back said, "Is that true?"
 
@@ -405,8 +369,6 @@ She crumpled the paper in her hand. Her knuckles went white.
 "Who put this here?" she asked the crowd.
 
 No one answered.
-
-"Who?" she said again, louder.
 
 A first-year boy shook his head. A girl from the clerk track looked at the ground. Someone in the back stepped away.
 
@@ -434,7 +396,7 @@ Lysette held the crumpled handbill like she wanted to throw it through a wall.
 
 "It matters to them," Rowan said.
 
-He wasn't looking at her. He was looking at the board where the paper had been.
+He was not looking at her. He was looking at the board where the paper had been.
 
 Eden watched the crowd. Faces. Eyes. Who looked away. Who looked too long.
 
@@ -448,7 +410,7 @@ Someone was making noise.
 
 "Come on," Clara said to Rowan. "We're leaving."
 
-Rowan didn't move for one breath.
+Rowan did not move for one breath.
 
 Then he nodded once.
 
@@ -470,56 +432,6 @@ Lysette stood by the board with the ruined paper in her fist.
 
 Her face was controlled. Her hand was not.
 
-Eden looked at the crumpled paper.
-
-A poisoned cup. A card. A handbill.
-
-Three things in two days.
-
-Someone was building a story.
-
-And they were choosing who got hurt by it.
-
-***
-
-The yard emptied slowly.
-
-The crowd broke into smaller groups. Whispers went with them. By the fountain. By the steps. By the weapons rack.
-
-Lysette stayed at the board. She smoothed the handbill on the stone wall and read it again, slower this time.
-
-Eden waited.
-
-Felix waited too, leaning against the post, case at his feet, looking bored in the way that meant he was not bored at all.
-
-"Cheap press," Lysette said.
-
-"Yes," Eden said.
-
-"Not school paper. Not office paper."
-
-She turned it over. Blank back.
-
-"No name," she said.
-
-"Of course no name."
-
-She folded the handbill into her notebook. "I'll take it to Ysolde."
-
-"She'll make a third pile," Felix said.
-
-Lysette looked at him. "What?"
-
-"Nothing," Felix said. "Office joke."
-
-Lysette didn't ask again. She was already writing.
-
-Eden looked toward the path where Clara had taken Rowan.
-
-They were gone.
-
-He thought of Rowan's face. Not angry first. Hurt first. Like the name had reached somewhere he didn't keep armour.
-
 "He's going to do something stupid," Felix said.
 
 "Maybe."
@@ -527,8 +439,6 @@ He thought of Rowan's face. Not angry first. Hurt first. Like the name had reach
 "Not maybe."
 
 Eden knew he was right.
-
-Rowan was kind. Kind people broke in loud ways when someone put a hand on the thing they loved.
 
 "We should find him," Eden said.
 

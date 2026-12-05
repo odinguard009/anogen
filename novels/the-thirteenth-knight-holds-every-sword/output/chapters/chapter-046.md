@@ -26,7 +26,7 @@ That left his squad and three guards. Not enough. Not even close.
 
 "Felix! Clara! Rowan!" Eden's voice cut through the noise. "North lane! Now!"
 
-They came running. Felix with his bow, Clara with her green kit, Rowan with his sword out and his face set in a way that meant he was scared and wasn't going to show it.
+They came running. Felix with [Nera] in his hands, Clara with her green kit, Rowan with his sword out and his face set in a way that meant he was scared and wasn't going to show it.
 
 "What's the plan?" Felix asked.
 
@@ -54,7 +54,7 @@ A Husk broke from the pack and lunged at Eden. He ducked, drew his blade, and cu
 
 Another came. He kicked it in the knee. The knee bent wrong. He brought his blade down on the back of its neck and left it on the ground.
 
-"More coming!" Felix shouted from the step. He loosed an arrow. It took a Husk in the eye. The Husk kept running. Felix swore and nocked another.
+"More coming!" Felix shouted from the step. He fired. The round took a Husk in the eye. The Husk kept running. Felix swore and chambered another.
 
 The shadow stayed. The Husks ran into the lane.
 
@@ -68,13 +68,13 @@ The black gap closed. The shadow went back to being a shadow.
 
 Eden's hands were shaking on the tailgate. He let go and stepped back.
 
-Felix stared. He was ten feet away. He'd seen it. His mouth was open. His bow hung loose in his hand.
+Felix stared. He was ten feet away. He'd seen it. His mouth was open. [Nera] hung loose in his hand.
 
 He looked at Eden. Eden looked at him.
 
 Neither said anything.
 
-A Husk came around the truck's front wheel. Felix shot it without looking, pure instinct, the arrow taking it in the throat. He still didn't look away from Eden.
+A Husk came around the truck's front wheel. Felix shot it without looking, pure instinct, the round taking it in the throat. He still didn't look away from Eden.
 
 The cook behind the kitchen step counted heads as people ran past him toward the side gate. "Thirty-eight. Thirty-nine. Forty." He looked at Eden. "Forty."
 
@@ -150,13 +150,13 @@ A fourth grabbed a woman by the shoulder as she ran past. Eden lunged, caught th
 
 More people ran past. A woman carrying a child. Two cadets dragging a third.
 
-Felix loosed three arrows. Three Husks dropped. He reached for a fourth and found the quiver empty.
+Felix fired three rounds. Three Husks dropped. He reached for a fourth and found the magazine empty.
 
 "Out!" he said.
 
-"Use the bow!"
+"Use the rifle!"
 
-Felix swung the bow at a Husk and cracked it across the face.
+Felix swung [Nera] by the barrel and cracked the stock across the Husk's face.
 
 Across the yard, through the smoke, Eden caught a glimpse of Okoru on the east wall. Cut off. Three Husks on him. He was fighting with his iron hand and a short blade, holding the steps alone. He wasn't going down. But he wasn't getting out either, not alone, not just yet.
 

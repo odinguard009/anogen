@@ -64,7 +64,9 @@ Rowan came up behind Felix with Clara beside him. Rowan carried nothing. Clara c
 
 " You already are." Rowan passed his cup to Clara. " Look at the view. It is a good view."
 
-It was a view of the capital: the river running grey under bridges, trains on the veinline moving slow in the morning, and roofs all the way to the southern wall where the pale land started. Eden had looked at this view every morning for sixty-two days. Today five people were sharing it, and none of them had been there yesterday.
+Seraphine came up the stair behind them, a piece of bread in her hand and no sign she thought she needed an invitation.
+
+It was a view of the capital: the river running grey under bridges, trains on the veinline moving slow in the morning, and roofs all the way to the far hills south of the city. Eden had looked at this view every morning for sixty-two days. Today five people were sharing it, and none of them had been there yesterday.
 
 Rowan stood at the low wall, the roll in his hand, looking out at the river. Felix leaned against the door frame with his cup. Lysette stood at the edge of the group, her notebook held against her coat, not sitting. Seraphine took the middle of the roof, where the sun hit the stone. Eden stayed on his back by the herb beds, where the dwarf apple tree had four brown leaves and the grass was still green.
 

@@ -164,7 +164,7 @@ Felix stood up and brushed the hay off his trousers. "Eaten today?"
 
 Felix grinned. "Good. That makes one of us honest."
 
-He picked up his bow case and slung it over his shoulder. He was halfway to the stable door when he stopped and looked back.
+He picked up his rifle case and slung it over his shoulder. He was halfway to the stable door when he stopped and looked back.
 
 "You don't have to tell me everything," he said. "Just don't lie to me. I hate that."
 

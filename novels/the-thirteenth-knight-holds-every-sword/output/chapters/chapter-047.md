@@ -8,7 +8,7 @@ Rowan was over her, sword up, screaming at anything that came close. He was doin
 
 "Felix!" Eden shouted.
 
-Felix was twenty feet away, behind an overturned table, bow broken, hands empty. He looked at Eden with wide eyes.
+Felix was twenty feet away, behind an overturned table, [Nera] jammed and useless in his hands. He looked at Eden with wide eyes.
 
 "I need you in the corridor!"
 
@@ -36,7 +36,7 @@ The corridor to the barracks was a narrow stone passage between the burning yard
 
 Felix ran into it alone.
 
-His hands were shaking. His broken bow was useless. He had a knife in his belt and no idea how to use it against something that didn't die right. He stood in the middle of the corridor and looked at the grey shapes coming through the smoke at the far end.
+His hands were shaking. [Nera] was jammed and useless. He had a knife in his belt and no idea how to use it against something that didn't die right. He stood in the middle of the corridor and looked at the grey shapes coming through the smoke at the far end.
 
 "Okay," he said to himself. "Okay. Okay. This is fine."
 
@@ -80,7 +80,7 @@ Another one came low, going for his legs. Felix dropped the shield edge down and
 
 A Husk jumped from the right. He swung the shield like a door and slammed it flat into the thing's chest. The sound was like a bell. The Husk hit the wall and slid down.
 
-Felix was not a fighter. He knew this. Everyone knew this. He was the arrow guy, the quiet one, the one who climbed things and saw things and shot from far away. He didn't stand in corridors and hit things with shields.
+Felix was not a fighter. He knew this. Everyone knew this. He was the rifle guy, the quiet one, the one who climbed things and saw things and shot from far away. He didn't stand in corridors and hit things with shields.
 
 But the shield didn't care what he was. The shield knew what to do.
 

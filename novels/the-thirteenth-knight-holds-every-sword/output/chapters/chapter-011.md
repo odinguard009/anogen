@@ -10,7 +10,7 @@ Rowan grinned. "We work."
 
 "You talk," Okoru said.
 
-Lysette stood at the front with her notebook closed against her chest. Clara was beside her, hands already bare. Felix had his bow case on his back and the look of someone who had counted the exits already. Eden took the last place in the column. Last place could see everything.
+Lysette stood at the front with her notebook closed against her chest. Clara was beside her, hands already bare. Felix had his rifle case on his back and the look of someone who had counted the exits already. Eden took the last place in the column. Last place could see everything.
 
 "The maze changes on the bell," Okoru said. "False walls. Moving constructs. One lamp each. North gate or fail."
 
@@ -94,7 +94,7 @@ The construct swung again, wide. Lysette dropped under the arc, came up on its b
 
 "Right is down!" she called.
 
-Felix loosed a blunt arrow into the left construct's knee joint. The shot hit clean. The construct buckled, caught itself on the wall, and turned toward him with its blade raised. Felix was already moving, flat against the left wall, another arrow on the string.
+Felix fired a blunt round into the left construct's knee joint. The shot hit clean. The construct buckled, caught itself on the wall, and turned toward him with its blade raised. Felix was already moving, flat against the left wall, another round ready.
 
 "Left is angry," Felix said.
 
@@ -112,7 +112,7 @@ Rowan drove the short blade in at the seam. The construct shuddered, went stiff,
 
 One down.
 
-The left construct lunged at Felix. Felix stepped back and loosed. The arrow missed. He loosed again and the second arrow took it in the hip joint. It twisted off balance, and Lysette came in from behind and drove her boot into the back of its knee. It went down hard.
+The left construct lunged at Felix. Felix stepped back and fired. The round missed. He fired again and the second took it in the hip joint. It twisted off balance, and Lysette came in from behind and drove her boot into the back of its knee. It went down hard.
 
 "Clara!" Lysette said.
 
@@ -120,7 +120,7 @@ Clara was there. She did not strike. She put two fingers on the exposed joint at
 
 Two down.
 
-The right one, still on one knee, swung wildly at Lysette's legs. She jumped the blade and landed light. Rowan was already there. He brought his shield down on the construct's shoulder joint. He hit it again. The arm fell loose. Felix put a blunt arrow through the chest seam from three steps away.
+The right one, still on one knee, swung wildly at Lysette's legs. She jumped the blade and landed light. Rowan was already there. He brought his shield down on the construct's shoulder joint. He hit it again. The arm fell loose. Felix put a blunt round through the chest seam from three steps away.
 
 Three down.
 
@@ -164,7 +164,7 @@ Rowan jumped back before the plate dropped. The jump put him in the path of the 
 
 Lysette caught Rowan's belt and yanked him sideways. The construct's second swing cut the air where his head had been. Clara's hand flared green on his shoulder, quick and bright, and Rowan pushed back up to his feet.
 
-The first construct came in from the right with both blades high. Felix loosed an arrow into its eye slot. The thing stuttered, head snapping back, but it did not stop. It came on blind and swung wide, cutting air in front of Rowan's chest. Rowan stepped back, shield up, and felt the wind of it pass.
+The first construct came in from the right with both blades high. Felix fired a round into its eye slot. The thing stuttered, head snapping back, but it did not stop. It came on blind and swung wide, cutting air in front of Rowan's chest. Rowan stepped back, shield up, and felt the wind of it pass.
 
 "Left!" Felix called. "Floor plate, left side, two steps!"
 
@@ -176,7 +176,7 @@ The construct went with it, metal on stone, a long crash down into the dark belo
 
 The second construct turned on Lysette. She blocked one blade with her guard, took the other on her shoulder pad, and slid back a step. The construct pressed, blades chopping fast. She ducked one, parried the other, and her boot slipped on the stone dust.
 
-Rowan came in from the side and slammed his shield into the construct's arm. The hit knocked the blade wide. Felix put a blunt arrow into the elbow joint. The arm locked at a bad angle.
+Rowan came in from the side and slammed his shield into the construct's arm. The hit knocked the blade wide. Felix put a blunt round into the elbow joint. The arm locked at a bad angle.
 
 The construct swung with its free arm. Lysette caught the wrist, twisted, and drove her knee into its chest plate. It staggered back.
 

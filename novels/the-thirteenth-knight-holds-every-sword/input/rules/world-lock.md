@@ -82,6 +82,7 @@ The old fantasy name (left) is retired. Use the plain name (right). The reader s
 
 ## 5. Places and houses [owner]
 - Planet Elysmar > continent Halveren > kingdom **Verandel** > capital **Solmarch** > districts (Crown Quarter, Bell Lane) > the Hallowcrest Royal Academy.
+- **Solmarch is inside Verandel, far from the southern border wall.** It is not on the Greyland edge. The Pale and the Southern Wall are far south; pressure reaches the capital through reports, refugees, politics, troops, and supply, not by physical proximity.
 - **Silverfell** is a PLACE: the grey-stone palace on a lake two days north of Solmarch, where the Argentine family lives. It is never a family name and never replaces the family name.
 - **Argentine** is ONLY the family: Duke Aldous Argentine, Eden Aster Argentine. Write "Duke Argentine" or "the Duke", never "Duke of Silverfell".
 - First use of a place in a chapter: its kind in plain words ("the palace of Silverfell", "the kingdom of Verandel").
@@ -115,3 +116,11 @@ Narration uses the plain word everyone knows. A story label is only a NAME, said
 | a student team | group | Squad Nine |
 `tools/world_check.py` (key `plain_first` in world-lock.json) reports a chapter that uses a label more often than its plain word (ERROR from ch 251). Add a row here AND in the json whenever a new label appears; the glossary stays in step.
 The leak table for Eden's identity is in `process/records/knowledge.md` (read it with this file).
+
+## 10. Security and combat clarity [owner direction 2026-12-06]
+- Solmarch, the palace, and Hallowcrest have real security: gate checks, badges, patrols, guest lists, and guard posts. A breach is never "security did not exist".
+- A breach must use a specific vector: insider, turned/forged badge, copied key, service route, delivery, disguise, or routine gap. Show the normal check and the failure.
+- Eden's lance shield-wings are **defensive only** (block, deflect, brace, cover). They do not slash, stab, or attack.
+- Felix Ashcroft's active weapon is the sniper rifle **[Nera]**. Do not give him a bow/arrows as an active weapon.
+- Battle scenes must be physically clear (who, where, weapon, distance, result). Use named techniques/moves when established in outline/character kit.
+- No filler prose for word count. Cut vague metaphors and ambiguous descriptions.

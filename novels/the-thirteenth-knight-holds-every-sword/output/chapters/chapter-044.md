@@ -146,7 +146,7 @@ She looked at him. Then she looked at the tunnel entrance behind the supply shed
 
 Okoru sent four of them into the supply tunnels. Eden, Lysette, Felix, and Seraphine. The tunnels ran under the camp stores, old stone passages used for moving food and water when the weather was too bad for the surface. Dark. Narrow. Cold.
 
-Felix carried a bow. He didn't like tunnels. He'd said so three times before they went in.
+Felix carried [Nera], his rifle, slung tight to his chest. He didn't like tunnels. He'd said so three times before they went in.
 
 "I don't like tunnels," he said a fourth time.
 
@@ -158,7 +158,7 @@ Felix carried a bow. He didn't like tunnels. He'd said so three times before the
 
 Eden led. He had a small lamp, shielded low. The light barely reached the walls. The air smelled like damp stone and old grain and something else underneath, something faint and wrong.
 
-They moved slowly. Felix had his bow in hand, an arrow nocked, eyes wide in the dark. Seraphine was behind him, one hand on the wall, the other on her knife.
+They moved slowly. Felix had [Nera] in hand, one round chambered, eyes wide in the dark. Seraphine was behind him, one hand on the wall, the other on her knife.
 
 The tunnel bent left. Then right. Then opened into a wider passage where the supply shelves had been cut into the stone. Empty crates. Broken barrels. Stone dust.
 
@@ -186,19 +186,19 @@ Ahead, the tunnel split. Two ways. No sound from either. The lamp light didn't r
 
 Felix knelt.
 
-He didn't say anything. He closed his eyes. He pressed one hand flat against the stone floor and went still. His breathing slowed. His shoulders dropped. The bow in his other hand didn't move.
+He didn't say anything. He closed his eyes. He pressed one hand flat against the stone floor and went still. His breathing slowed. His shoulders dropped. [Nera] in his other hand didn't move.
 
 Seraphine opened her mouth. Eden touched her arm. She closed it.
 
 Total quiet.
 
-Felix stayed like that for ten breaths. Twenty. His face changed, something listening behind it, something that wasn't hearing with ears. Then he opened his eyes, drew the bow in one smooth motion, and pointed it down the left tunnel.
+Felix stayed like that for ten breaths. Twenty. His face changed, something listening behind it, something that wasn't hearing with ears. Then he opened his eyes, brought [Nera] up in one smooth motion, and pointed it down the left tunnel.
 
-He didn't speak. He didn't need to. He loosed one arrow into the dark.
+He didn't speak. He didn't need to. He fired one round into the dark.
 
-The arrow flew straight and true and hit something soft thirty yards down. A sound came back. Not a scream. A hiss. Low and wet and wrong.
+The shot cracked down the tunnel and hit something soft thirty yards down. A sound came back. Not a scream. A hiss. Low and wet and wrong.
 
-Felix's [Osk], the quiet-search trick he had named himself, had found the path. One arrow, one kneel, eyes shut, total quiet. First use, and it had worked.
+Felix's [Osk], the quiet-search trick he had named himself, had found the path. One kneel, eyes shut, total quiet, then one shot. First use, and it had worked.
 
 He stayed on one knee for a breath longer, eyes still closed, listening to the echo fade. When he opened them, they were wide and wet.
 

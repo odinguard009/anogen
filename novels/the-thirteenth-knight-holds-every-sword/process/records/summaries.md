@@ -64,3 +64,7 @@ hook: question | open: who the Landlord promised; what the Ember watchers want |
 ## Ch 16 - Injunction
 Tue 24 Nov PR 112. Formal Ladder duel in the duel yard: Valerius five steps north, Eden five south, judges north, Okoru west. Valerius's **[Injunction]** makes washed-out ruling walls ("This line is not crossed."), each ruling costing a breath. Eden is strained by restraint: he gives ground, uses **[Shadow Swing]** (pivot on the front foot), and uses Valerius's own walls as cover. A clerk's cough scores a point. Eden loses narrowly without being badly beaten. Hook: Valerius drops his blade: "Again. And this time try."
 hook: reversal | open: will Valerius force Eden to show more; why Eden holds back | debts: knuckle cut; Valerius's suspicion | knows: Valerius and Lysette both see Eden held back; Okoru stops chewing | first-use: Injunction, Shadow Swing
+
+## Ch 17 - One Finger
+Wed 25 Nov PR 112. Second duel with Valerius, who presses honestly. Eden times his defeat to a finger's width and lets the judges' bell ring on Valerius's touch. Valerius is furious that he held back: "My father knows who you are. So do I. Next time I'll make you show them." Lysette bandages his knuckles too tight while scolding him, and he lets her.
+hook: threat | open: what Valerius's father knows; next forced duel | debts: bandaged hand | knows: Valerius and Lysette both see the timed loss | first-use: none

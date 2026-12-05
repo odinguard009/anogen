@@ -44,3 +44,7 @@ hook: reversal | open: why Eden's file is clean; what the Hollen shame is; why s
 ## Ch 11 - Third Place
 Mon 16 Nov PR 112. Squad Nine's first graded Undercroft field run. Eden reads lamp-shadow direction to guide the group without powers; Felix's Trail, Lysette's Witness, Rowan's light and Clara's healing each click once. They place third behind Squad One, staying mediocre. An Ember in a staff coat watches Rowan from the gallery and vanishes when Eden looks again.
 hook: threat | open: why the Ember watches Rowan; gallery access | debts: none | knows: Eden sees the Ember; squad sees Eden's shadow reading but not its source | first-use: none
+
+## Ch 12 - Two Lunches
+Tue 17 Nov PR 112. Quiet lunch behind the stables. Felix gives Eden his middle name Perrin with a bun; Eden says "Yes" to "Eaten today?" for the first time and Felix is amazed. Eden cannot give his own middle name back and says so honestly. Lysette arrives with two lunches ("Committee efficiency. You skip meals and you skip class. I'm not losing track of you") and does not look at him. Rowan and Clara join with the patched paper lantern.
+hook: reversal | open: why Lysette brings two lunches; Eden's withheld middle name | debts: none | knows: Felix learns Perrin; Lysette sees Felix and Eden close | first-use: none

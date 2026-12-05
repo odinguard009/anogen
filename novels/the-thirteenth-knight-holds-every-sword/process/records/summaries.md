@@ -204,3 +204,23 @@ hook: reveal | open: Mawgate proximity; oil line purpose | debts: none | knows: 
 ## Ch 40 - Second Envelope
 Monday 18 Jan (Ysolde POV). Ysolde reviews Eden's PR 110 report, receives Wall message about missing groundskeeper's boots, refuses to open king's second envelope. Links Duke letter about Strent's "late mother" note. Pulls Aubrec Wendell file (missing week Liora died), looks at sealed Liora letter, doesn't open. Sends Eden wool socks with Form 13-B.
 hook: threat | open: missing boots/groundskeeper; Wendell/Liora/Strent connection; second envelope | debts: none | knows: Ysolde connects missing threads; Eden unaware | first-use: none
+
+## Ch 41 - Under the Wall
+Tue-Thu 19-21 Jan. Eden scouts Mawgate route under Wall by night with Vesk, maps living tunnel, lays oil lines. Finds grafted-human signs and hobnailed groundskeeper boot print. Wears sealed Ward-plate gloves/hoods; recalls conscript cuff rotted by Husk blood drop. Deep grey causes one-heartbeat blank in Eden's reading.
+hook: question | open: groundskeeper identity; blank heartbeat meaning | debts: oil lines laid | knows: Eden/Vesk find boot print and tunnel signs | first-use: Ward-plate seals in field
+
+## Ch 42 - Thirteen Tents
+Friday 22 Jan. Gorrath covers Eden absence at roll call with thirteen voices from thirteen tents; Lysette too tired to press. Snow-fort war gives Rowan/Clara blanket moment. Lysette asks where Eden goes at night; he says "roof" though camp has no roof.
+hook: question | open: Lysette will keep pressing | debts: none | knows: Lysette catches weak lie; squad sees comedy | first-use: none
+
+## Ch 43 - Frostbite
+Saturday 23 Jan. Clara heals frostbitten cadet beyond standing and pays for it; Rowan cares clumsily. Clara tells Eden Rowan will never see her; Eden says "That's not fine." Eden sees groundskeeper's shadow not move with breath; Felix notices oil line and silently accepts cover.
+hook: reveal | open: groundskeeper is Veil?; Clara/Eden warmth | debts: none | knows: Eden/Felix suspect oil line/groundskeeper; Clara shares feeling | first-use: none
+
+## Ch 44 - The Warm Tunnel
+Sunday 24 Jan. Dream Vault: Landlord teaches Eden round shield to lend (Thessa) and won't say who mended strap. Awake squad sent through supply tunnels; Felix uses [Osk] to find safe route. Lysette grabs Eden's sleeve in dark. Tunnel floor is Mawgate-warm; Ashen watchers' boot marks follow.
+hook: threat | open: Mawgate opening location; who watchers followed | debts: none | knows: squad senses danger; Eden/Lysette share sleeve moment | first-use: [Osk]
+
+## Ch 45 - The Wrong Side of the Fire
+Tuesday 26 Jan. Eden exposes groundskeeper as Veil (missing boots). Killing it tears Mawgate open under camp. Eden lights pre-laid oil lines to make edges; Husks and grafted Embers pour out. Lysette uses [Citation] to mark wound for kill shot. Eden gets brief PR110 memory flash on grey reveal (Lysette doesn't know). Camp believes groundskeeper was mastermind; barracks end up on wrong side of fire.
+hook: reveal | open: true mastermind still hidden; Lysette saw Citation succeed but not Eden's memory | debts: camp saved but damaged | knows: squad/public think groundskeeper mastermind; Eden doubts | first-use: [Citation]

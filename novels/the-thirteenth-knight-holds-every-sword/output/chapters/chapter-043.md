@@ -1,253 +1,131 @@
-# Chapter 43: Quiet Watch
+# Chapter 43: Frostbite
 
-The storm came in slow, the way bad things usually did on the Wall.
+> "Some people do not know how to be cared for. So they call it duty." - Clara
 
-By afternoon the sky had gone flat and white, the kind of white that wasn't clouds but the absence of anything else. The wind dropped. The birds that hadn't already left went quiet. Even the camp dogs stopped barking and crawled under the supply barrows with their noses tucked into their tails.
+The watch was quiet until the cadet fell.
 
-Okoru looked at the sky, looked at the men, and said, "Double watch tonight. Nobody sleeps through the bell."
+He came in from the outer line with his glove off and his hand white.
 
-Nobody argued. When Okoru used that voice, you just found your coat.
+Clara was on him before anyone called her.
 
-Eden drew the second watch with Rowan, Clara, and Lysette. Four people on the south wall walk, two hours on, two hours off, until the storm decided what it wanted to be. The cold was already worse than yesterday. It had teeth tonight.
+"Sit," she said.
 
-They climbed the steps to the wall walk an hour before dark. The stones were slick with frost. Eden's boots found the holds by habit. Behind him, Rowan was breathing hard and trying to make it look like he wasn't.
+"I can still hold a—"
 
-"I hate stairs," Rowan said.
+"Sit."
 
-"You say that every time," Clara said.
+He sat.
 
-"Because it's true every time. Stairs are an insult. The ground was fine. Who decided to go up?"
+Clara took his hand in both of hers. Her voice stayed calm. Her mana did not.
 
-"Builders," Clara said. "A long time ago. They're all dead now, so you can't fight them."
+Warmth moved through her fingers, slow and careful.
 
-"I'd fight their ghosts."
+Too much.
 
-"You'd lose."
+Eden saw it in the way her shoulders tightened.
 
-Rowan thought about it. "Yeah, probably."
+"Clara," he said.
 
-Eden took his position at the east end of the walk. Lysette took the west. Rowan and Clara settled in the middle, close enough to share the windbreak of a supply crate. The Wall stretched out on both sides, grey stone, grey sky, grey everything. South of the Wall, the land disappeared into white.
+"I'm fine."
 
-The watch settled in. The cold settled in harder.
+The cadet's fingers turned from white to red. He hissed in pain.
 
-***
+"Good," Clara said. "Pain means it came back."
 
-An hour passed. Then another. The light went and the dark came, but it was hard to tell the difference with a sky like that. The only color was the orange of the brazier Clara had lit in the middle of the walk, and even that looked tired.
+When she let go, her own hands were shaking.
 
-Rowan kept moving. Stamping his feet, swinging his arms, blowing into his gloves. He wasn't built for stillness. Stillness made him talk.
+Rowan hovered uselessly.
 
-"Did you know," he said, "that Seraphine named her snow fort?"
+"Do you need— should I— do you want the sock?"
 
-Clara looked at him. "She what?"
+Clara blinked. "The what?"
 
-"Named it. Fort Sera. She wrote it on a piece of wood and stuck it in the top. She gave it a flag too. I think it was a sock."
+"The wool sock," Rowan said. "For the ear. It's medicine."
 
-"A sock."
+The cadet looked alarmed.
 
-"A clean one. Probably."
+Eden took the sock from Rowan's hand.
 
-Clara's mouth twitched. "That's—"
+"No," Eden said.
 
-"She also filed a complaint. With who, I don't know. She said the sun attacked it without warning and she wants damages."
+Rowan looked wounded. "It worked last time."
 
-Clara's mouth twitched. "Damages."
+"It did not work last time."
 
-"Emotional damages. She said the fort had a family. Two walls and a support tower. All gone. Taken before their time."
+Clara laughed, then swayed a little.
 
-Despite the cold, Eden felt something in his chest loosen. He didn't laugh, but it was close.
+Rowan caught her elbow.
 
-"The sun didn't file a response," Rowan added. "She's taking that as an admission of guilt."
+"I've got you," he said.
 
-"Of course she is."
+This time he was not clumsy.
 
-"She's also building a second fort. For revenge. She told me the sun won't see it coming because it's on the north side."
+Clara looked at his hand on her sleeve.
 
-"That's actually smart."
+"I'm fine," she said.
 
-"Don't tell her that. She'll make it worse."
+She sat by the fire after. Eden brought her tea.
 
-Rowan grinned. He looked pleased with himself for making her almost smile. He looked at her the way he always looked at her when she wasn't watching, which was most of the time. Tonight she was watching. He didn't notice the difference.
+The camp was dark around them. Lysette was on the far side, checking the roster by lantern light.
 
-The wind picked up. The brazier guttered.
+She looked at Rowan once.
 
-Clara held her hands out over the flame. Her fingers were red. Not cold red. Worse.
+Then at Eden.
 
-Eden noticed first. "Clara. Your hands."
+Then back to the roster.
 
-She pulled them back. "They're fine."
+Clara wrapped both hands around the cup.
 
-"They're not fine. Let me see."
+"He'll never see me," she said.
 
-She hesitated. Then she held them out.
+Eden looked at the fire.
 
-The frostbite had started at the tips, white patches on two fingers, the skin tight and angry. She'd been holding the brazier's edge to keep it steady in the wind, and the metal had bitten through her gloves.
+"You don't know that," he said.
 
-Rowan was on his feet in a second. "Why didn't you say something?"
+Clara smiled, tired and honest.
 
-"Because it's nothing."
+"I do," she said. "And it's fine."
 
-"It's not nothing, your fingers are—" He stopped. He didn't know the word. "They're wrong. They're the wrong color."
+Eden's answer came before he softened it.
 
-"Rowan."
+"That's not fine."
 
-"I'll get the healer. I'll—"
+Clara looked at him.
 
-"Sit down." Clara said it gently. "I can fix it."
+The fire popped.
 
-She took off her gloves. She pressed her hands together, closed her eyes, and breathed. The warmth came slow. Eden had seen her do it before, small things, small mends, the kind of healing that cost her a headache and a good mood. This wasn't that. This was deeper. The white patches on her fingers darkened, pinked, softened. The skin loosened.
+She did not argue.
 
-Clara's face went pale.
+She just held the cup tighter.
 
-She swayed.
+Across camp, the groundskeeper passed by the stores wagon.
 
-Rowan caught her before she hit the stone. He dropped to his knees with her in his arms, clumsy and fast, his coat half open because he'd pulled it off to wrap around her before he even thought about it.
+He hummed out of tune while he stacked crates.
 
-"Clara. Clara. Hey. Hey, look at me."
+Eden watched him.
 
-Her eyes opened. They were unfocused. "I'm fine."
+The man's breath fogged in the cold.
 
-"You're not fine. You just went— you went all—" He couldn't find the word. His hands were shaking. He tucked his coat tighter around her shoulders. "Don't do that. Don't do the thing where you fix it and break yourself. I hate that thing."
+His shadow on the wagon canvas did not move with it.
 
-"It's my job."
+Eden stood.
 
-"It's a stupid job."
+By the time he reached the wagon, the groundskeeper was gone.
 
-"It's literally the job they gave me."
+Felix was there instead, kneeling by the wheel.
 
-"Then they gave you a stupid job and I hate them too."
+He looked up at Eden.
 
-Clara laughed. It was weak, but it was real. "You're bad at this."
+Then down at the thin dark line of oil under the boards.
 
-"I'm great at this. I'm being very calm."
+He did not ask.
 
-"You're shaking."
+He stood, brushed his hands, and said, "Lanterns, right?"
 
-"That's the cold."
+Eden said, "Right."
 
-"It's not the cold."
+Felix nodded once.
 
-Rowan looked at her. His face did the thing it did when he was worried and trying not to show it, which made it more obvious. "Just sit. Please. Just sit and don't fix anything for five minutes."
+He did not look convinced.
 
-"Five minutes."
-
-"Ten."
-
-"Five."
-
-"Seven. Final offer."
-
-Clara leaned against the crate. She pulled his coat closer. "Seven."
-
-Rowan sat down next to her. He didn't move away. He kept looking at her hands like he could will the color back into them by staring hard enough.
-
-"Can you feel them?" he asked.
-
-"Yes."
-
-"All the fingers?"
-
-"Yes, Rowan. All of them."
-
-"Good. Because I need you to have all your fingers. For healing. And other things. Holding things. Waving. All the finger things."
-
-Clara closed her eyes. "You're still talking."
-
-"I'm keeping you awake."
-
-"I'm not going to pass out."
-
-"You swayed. Swaying is close to passing out. I'm not taking chances."
-
-She didn't argue again. She just sat there in his coat, breathing slow, letting the warmth come back into her hands. Rowan sat beside her, too close, not close enough, watching her like she might disappear if he blinked.
-
-Eden watched from the east end of the walk. He didn't say anything. Some things you didn't interrupt.
-
-***
-
-The watch turned over at midnight. Rowan and Clara went down to rest. Clara could walk on her own, but Rowan stayed close, one hand hovering behind her back like he was ready to catch her if the wind looked at her wrong.
-
-That left Eden and Lysette on the wall.
-
-They stood at opposite ends of the walk. Twenty feet of stone between them. The brazier burned low in the middle, throwing just enough light to show the shapes of things.
-
-Eden kept his eyes south. The white land was gone in the dark. There was nothing to see. He watched anyway. That was the job.
-
-The cold got into everything. It found the gaps in his gloves, the seam at his collar, the space between his boot and his ankle. He shifted his weight. He rolled his shoulders. The cold didn't care.
-
-Behind him, the camp was quiet. A few tents still had light leaking through the seams, but most were dark. Somewhere down there Seraphine was probably guarding the memory of Fort Sera. Somewhere down there Okoru was sleeping with one eye open, because Okoru always slept like that.
-
-An hour passed in silence.
-
-He felt her before he heard her. Boots on stone, slow, coming closer. He didn't turn.
-
-She stopped a few feet away. Close enough to talk. Far enough to leave.
-
-She didn't talk.
-
-Eden glanced at her. She was looking south too, her face turned away from the brazier, her jaw set. The cold had put color in her cheeks. Her hands were bare. She'd given her gloves to Clara on the way down.
-
-Her neck was bare too. The scarf she'd been wearing, his scarf, the old wool one with the loose thread, was in her pocket. He could see the edge of it.
-
-She pulled it out. She wrapped it around her neck. Slow, like she was thinking about it, like she might change her mind. Then she tucked the end in and pulled it up over her chin.
-
-She didn't look at him. She didn't say anything. She just put it on and went back to watching the dark.
-
-Eden looked south again.
-
-The wind moved across the wall. The brazier crackled. Somewhere below, a dog barked once and went quiet.
-
-He didn't say anything either. There was nothing to say that wouldn't make it smaller or bigger than it was. It was a scarf. It was cold. She had no gloves and no scarf and he'd given her one of those things days ago and now she was wearing it.
-
-That was all.
-
-It was a small thing. A scarf on a neck. Nothing to name. Nothing to talk about. Just warmth, taken without asking, given without offering. The kind of thing that happened between people who didn't have words for what they were doing.
-
-Eden kept watching the dark. The dark didn't give anything back, which was fine. He wasn't asking.
-
-***
-
-The bell wire hummed.
-
-Eden heard it before he understood it. A low vibration, thin and metallic, coming from the post at the west end of the walk. The bell wire that ran from the wall down to the camp. It hummed once, a single note, like a finger had been drawn across it.
-
-He turned. Lysette was already looking at it.
-
-The wire was still. Nobody was near it. The post was solid, the hook was set, the bell hung quiet.
-
-"Did you touch it?" Eden asked.
-
-"No."
-
-"Wind?"
-
-"No wind."
-
-She was right. The air was dead still. The kind of still that came before a storm broke. Nothing moving. Nothing breathing. Even the brazier flame stood straight up.
-
-The wire hummed again. Once. Quieter.
-
-Then nothing.
-
-They stood there looking at it. The bell didn't ring. The wire didn't move. Whatever had touched it was gone, or hadn't been there at all.
-
-Eden stepped closer. He put his hand on the post. The wood was cold and dry. No vibration. No movement. He touched the wire itself, lightly, with one finger. Still. Silent.
-
-"Could be the cold," he said. "Metal contracts."
-
-"In still air?"
-
-He didn't have an answer for that.
-
-Lysette looked at Eden. He looked at the wire.
-
-"I don't like that," she said.
-
-"Me neither."
-
-They stood watch until the shift ended and neither of them said anything else. The storm held its breath above them, white and heavy and waiting. The brazier burned down to embers. The cold pressed in.
-
-But Eden kept looking at the wire, and the wire stayed quiet, and the quiet was worse than the sound. In the morning the storm would break. Tonight, the wire had hummed once in still air, and nobody had touched it.
-
-Eden stayed on the walk until the relief came. When it did, he climbed down the steps slowly, his legs stiff with cold. He looked back once at the wire. It hung still and silent against the white sky.
-
-He didn't sleep much after that, and the cold stayed in his bones until morning.
+He looked like a friend.

@@ -48,3 +48,7 @@ hook: threat | open: why the Ember watches Rowan; gallery access | debts: none |
 ## Ch 12 - Two Lunches
 Tue 17 Nov PR 112. Quiet lunch behind the stables. Felix gives Eden his middle name Perrin with a bun; Eden says "Yes" to "Eaten today?" for the first time and Felix is amazed. Eden cannot give his own middle name back and says so honestly. Lysette arrives with two lunches ("Committee efficiency. You skip meals and you skip class. I'm not losing track of you") and does not look at him. Rowan and Clara join with the patched paper lantern.
 hook: reversal | open: why Lysette brings two lunches; Eden's withheld middle name | debts: none | knows: Felix learns Perrin; Lysette sees Felix and Eden close | first-use: none
+
+## Ch 13 - Lamp-House
+Thu 19 Nov PR 112 (night and next morning). Quick Vigil job: a Veil wearing the Long Stair lamp technician is ended in the lamp-house at the third bell; Eden uses Umra, Exa wings, Shadow Reach and Inead, leaves lamps burning and no trace. Next morning Lysette's Committee investigates. Her **[Witness]** replay shows a black armored figure and a black gap the size of a door in the shadow. She gives a Testimony to Okoru and says: "The Thirteenth Vigil was here. I will find out who opens the doors." A washed-out square above her desk is planted.
+hook: threat | open: who opens the doors; why Lysette hunts the Vigil | debts: none | knows: Lysette sees the black gap and armor, not Eden; Okoru takes the Testimony | first-use: Witness (?)

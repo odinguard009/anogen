@@ -4,15 +4,17 @@ The trucks came through the palace gate in a line so neat it looked rehearsed.
 
 Valerius Kade counted them from the top step. Six grey trucks, one black car at the front, two guards on the running boards of the last truck. Banners on the doors. Pale blue and white for the north. Green for the coast. Red and gold for the south. The rest he knew by heart.
 
-He had read the delegation list three times. He had memorised the seating chart. He had polished his boots twice and still didn't like the way the left one caught the light.
+He had read the delegation list three times. He had memorised the seating chart. He had polished his boots twice and still did not like the way the left one caught the light.
 
-It was a stupid thing to worry about. Boots. Light. A scuff on the left toe.
+It was a stupid thing to worry about.
 
-But the court noticed stupid things. His father had taught him that before he taught him how to hold a sword. People forgive a bad argument faster than a bad boot.
+Boots. Light. A scuff on the left toe.
+
+But the court noticed stupid things. His father had taught him that before he taught him how to hold a sword. People forgave a bad argument faster than a bad boot.
 
 Valerius rolled his shoulders back and kept his face easy.
 
-Felix Ashgrove stood beside him with the rifle case strapped across his back and a folded paper in his hand.
+Felix Ashcroft stood beside him with [Nera]'s case strapped across his back and a folded paper in his hand.
 
 "You're counting again," Felix said.
 
@@ -22,11 +24,11 @@ Felix Ashgrove stood beside him with the rifle case strapped across his back and
 
 "Observation includes numbers."
 
-Felix looked at the paper. "I made a list too."
+Felix looked down at the paper. "I made a list too."
 
-Valerius glanced down. It was the delegation sheet. In the margin, in Felix's small handwriting, there were tally marks.
+Valerius glanced at it. The delegation sheet. In the margin, in Felix's small handwriting, there were tally marks.
 
-"What are those?" Valerius asked.
+"What are those?"
 
 "Swaps."
 
@@ -36,7 +38,7 @@ Valerius glanced down. It was the delegation sheet. In the margin, in Felix's sm
 
 Valerius looked at him. "Why are you keeping score?"
 
-Felix folded the paper. "It seemed rude not to notice."
+Felix folded the paper again. "It seemed rude not to notice."
 
 That was Felix's version of interest. Quiet, exact, and disguised as something else.
 
@@ -72,7 +74,7 @@ The second truck stopped. This one had people in it.
 
 The Volkhovar delegation came down in dark coats and fur collars, even though the day was warm. Five of them. Two guards, one clerk, one older woman with a sharp mouth, and the man in the middle.
 
-Valerius knew the name from the delegation list: Belozerov, envoy from the north.
+Valerius knew the name from the list: Belozerov, envoy from the north.
 
 The paper had not said enough.
 
@@ -98,7 +100,7 @@ Valerius adjusted his face by a fraction. Belozerov's eyes moved on.
 
 The line moved forward.
 
-Okoru stood at the bottom of the steps with the guard captain. He said nothing. He didn't need to. His presence did the work for him.
+Okoru stood at the bottom of the steps with the guard captain. He said nothing. He did not need to. His presence did the work for him.
 
 Eden was at the back of the circle, where he always was. Still face. Hands loose. Watching the doors, not the people.
 
@@ -116,7 +118,9 @@ Valerius knew the next delegation from his list before the door opened: Aurelis.
 
 He knew the woman too. Inquisitor Theodora stepped down from the black car herself. No one opened her door. She wore a dark coat buttoned to the throat and gloves despite the sun. Her hair was pulled back so tight it made her face look sharper than it already was.
 
-She did not look at the palace. She looked at the people.
+She did not look at the palace.
+
+She looked at the people.
 
 A guard offered to take her case.
 
@@ -130,7 +134,7 @@ The clerk beside her tried to smile. "Inquisitor, if you need anything—"
 
 The clerk's smile broke. "I—sorry?"
 
-"A list," she said. "Names. Known contacts. Any person removed from the temple rolls in the last five years. I will need it before the first sitting."
+"A list. Names. Known contacts. Any person removed from the temple rolls in the last five years. I will need it before the first sitting."
 
 The clerk looked at his board as if the board might save him.
 
@@ -148,7 +152,7 @@ Valerius saw it. He kept his face smooth.
 
 Theodora looked away and kept climbing.
 
-Valerius watched her go. He had met people who wanted to be feared. Theodora was worse. She didn't want to be feared. She wanted to be obeyed.
+He had met people who wanted to be feared. Theodora was worse. She did not want to be feared. She wanted to be obeyed.
 
 "She looked cheerful," Felix said.
 
@@ -284,7 +288,7 @@ The smile did not change.
 
 Valerius watched him go.
 
-He did not like that smile. He had liked it once, when he was younger and thought smiles meant safety.
+He had liked that smile once, when he was younger and thought smiles meant safety.
 
 Merrow stayed in the doorway after Belozerov went in. He spoke to the guard captain. He spoke to the clerk. He nodded at Theodora's aide. He made every person he touched look seen.
 
@@ -324,7 +328,7 @@ Lysette closed her notebook. "I'll tell the clerk."
 
 "I'll come," Valerius said.
 
-He didn't know why. Maybe because Belozerov had asked about rank eight. Maybe because Theodora wanted lists. Maybe because a trunk in the wrong room was the kind of small mistake that wasn't a mistake.
+He did not know why. Maybe because Belozerov had asked about rank eight. Maybe because Theodora wanted lists. Maybe because a trunk in the wrong room was the kind of small mistake that wasn't a mistake.
 
 They crossed the hall together. The palace had gone busy in the way palaces did: quiet voices, fast feet, doors opening and closing with care. Someone laughed from the guest wing. Someone else dropped a cup and swore.
 

@@ -364,3 +364,43 @@ hook: reveal | open: Volkhovar funding; which truck is real | debts: route intel
 ## Ch 80 - The Seventh
 Fri 21-Thu 27 May. Lysette notes unmarked lock on witness room. Eden meets Hald on dock roof, names him; Hald opens as Seventh Pillar. Hald demonstrates [Teth] (shot through shadow to shadow opens lock). Fake Vigil calling cards appear in city with lowercase 't'.
 hook: reversal | open: fake Vigil campaign; Hald's role as Pillar | debts: Hald unlocked (Pillar VII) | knows: Eden/Hald know opening; public sees fake cards | first-use: [Teth]
+
+## Ch 81 - Lowercase T
+Fri 28 May-Sat 5 Jun. Fake Vigil calling cards spread; grain store burned and crowd wrongly thanks Thirteenth. Eden chooses to empty Kell's trucks quietly instead of fighting fakes.
+hook: question | open: fake agents source | debts: none | knows: Eden/Vesk know fakes exist | first-use: none
+
+## Ch 82 - The Sweep
+Sun-Mon 6-7 Jun (Lysette POV). Police sweep school; Rowan/Seraphine questioned. Lysette files nothing harmful. Lady Hollen sees light-shaped gap in notes and pushes emergency powers.
+hook: threat | open: emergency powers; Hollen suspicion | debts: none | knows: Lady Hollen saw gap sketch; Lysette deflects | first-use: none
+
+## Ch 83 - Parade Route
+Tue 8 Jun. Eden maps Founders' Day route and banner shadows; Felix confirms last truck sings (false bottom). Kell repeats "one more" at dinner.
+hook: question | open: which truck carries real load | debts: route mapped | knows: Eden/Felix know route/truck signs | first-use: none
+
+## Ch 84 - The Scarf
+Wed 9 Jun. Ysolde gives Eden blank form/no advice. Lysette returns scarf wordlessly, tells him not to die. Parade is near.
+hook: threat | open: parade danger | debts: scarf returned (E3 beat) | knows: Lysette/Eden unresolved tension | first-use: none
+
+## Ch 85 - Garden
+Thu-Fri 10-11 Jun (Lysette POV). Lysette nearly tells Rowan what she saw but chooses not to. First truck takes wrong turning at dawn and is corrected too quickly.
+hook: question | open: truck route manipulation | debts: none | knows: Lysette withholds; route anomaly observed | first-use: none
+
+## Ch 86 - Founders' Day
+Sat 12 Jun. Founders' Day begins. Eden watches from roof. Fake Vigil figure appears; crowd cheers. First truck stops at banner dip.
+hook: reveal | open: first truck action | debts: none | knows: Eden sees fake Vigil and stop point | first-use: none
+
+## Ch 87 - Six Trucks
+Sat 12 Jun. Eden empties first six trucks through banner-shadow openings unseen. Crowd credits fake Vigil miracle. Seventh truck approaches singing.
+hook: threat | open: seventh false-bottom truck | debts: 6 trucks emptied | knows: Eden/Felix coordinate; crowd misreads | first-use: none
+
+## Ch 88 - The Cut Rope
+Sat 12 Jun. Fake agent cuts banner rope; Eden uses crossed banner shadows to empty remaining trucks including false-bottom seventh/last loads. Lysette begins Witness replay.
+hook: question | open: what Lysette replay captures | debts: 12 trucks emptied | knows: Lysette starts replay; Eden unseen | first-use: none
+
+## Ch 89 - Banner Fall
+Sat 12 Jun. Cut rope drops huge banner over crowd; Eden takes banner into moving shadow opening. Crowd sees only light; Lysette's replay catches dust hanging still. Public blames Thirteenth Vigil.
+hook: reveal | open: Lysette's evidence; public blame | debts: crowd saved | knows: Lysette saw anomaly; public blames Vigil | first-use: none
+
+## Ch 90 - After Parade
+Sat 12 Jun. Parade saved, no blast. Police claim credit and blame Vigil; Kell walks on fine. Ysolde burns real report. Physician examines dead Ember arm; grey seam moves toward lamp.
+hook: question | open: physician's interest in seam | debts: immediate parade threat resolved | knows: Eden/Ysolde know truth; physician discovers seam behavior | first-use: none

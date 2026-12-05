@@ -208,6 +208,7 @@ Rules: Pillars are Void shadow commanders, not humans. They may command lesser V
 - **Trade/control:** Zerphinia import/export is tightly controlled by crowns, charters, and border/customs. Smuggling is a serious crime and plot lever.
 - **Knight requirement:** every knight in every kingdom/order must bear Zerphinia-forged armor and arms for duty (issued, house-forged, commissioned, or inherited). Inherited family weapons/armor/artifacts used by knights are also Zerphinia-made or Zerphinia-cored.
 - **Named armor rule:** every armor is named (or has a named pattern/crest-line) and has a clear donning/use mode. Armor applies in one beat (Garo-like instant donning/manifest-lock), not piece-by-piece. Some battle/relic armors can be held only for short bursts depending on the wearer's mana/endurance.
+- **Cloak rule (owner 2026-12-06):** Eden's armor and all Twelve Pillar armors include a cloak. All master-rank armor sets (master knight/master of any class/order) include a cloak/mantle as part of the named armor.
 - **Relics/Vault gear:** ancient/Vault/holy arms may be masterwork Zerphinia or Zerphinia-alloy relics; they still follow the same material canon unless explicitly foreign/otherworld.
 - **Other nations:** each nation has its own military doctrine, weapon forms, armor silhouettes, and Zerphinia forging tradition matching its culture/geography. Do not make all armies look the same.
 ## 11. Production checklist [owner direction 2026-12-06]

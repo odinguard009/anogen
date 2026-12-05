@@ -276,6 +276,7 @@
     "knight_requirement": "every knight in every kingdom/order must bear Zerphinia-forged armor and arms for duty (issued, house-forged, commissioned, or inherited); inherited family arms/artifacts also Zerphinia-made or Zerphinia-cored",
     "named_armor": "every armor has name/pattern and clear donning-use mode; armor applies in one beat (instant donning/manifest-lock), some burst armors held only briefly by mana/endurance",
     "relics": "Vault/holy relics may be masterwork Zerphinia/Zerphinia-alloy unless explicitly foreign/otherworld",
-    "nations": "each nation has distinct military doctrine, weapon forms, armor silhouettes, and Zerphinia forging tradition"
+    "nations": "each nation has distinct military doctrine, weapon forms, armor silhouettes, and Zerphinia forging tradition",
+    "cloak_rule": "Eden's armor and all Twelve Pillar armors include a cloak. All master-rank armor sets (master knight/master of any class/order) include a cloak/mantle as part of the named armor."
   }
 }

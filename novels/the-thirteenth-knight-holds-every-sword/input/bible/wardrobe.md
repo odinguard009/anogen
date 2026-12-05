@@ -131,3 +131,9 @@ Kind: FACT | Owns: academy uniform rules and default clothing designs for named 
 - The Tutor: plain black armor, no ornament, scholar-knight silhouette.
 - Nihl (human guise when used): plain dark travel coat over black underlayers.
 - Ashen Crowns / cult agents: civilian 1980s clothes with hidden grey graft marks or black-card tokens; never cartoon villain robes in city.
+
+
+## Cloak rule (owner 2026-12-06)
+- Eden's armors ([Umra], [Aster]) include a cloak.
+- All Twelve Pillar armors include a cloak.
+- All master-rank armor sets (master knight / master of any class or order) include a cloak/mantle as part of the armor.

@@ -355,7 +355,7 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 
 ### Nihl, First Pillar (Void Knight; Eden's mirror)
 - **Class and job.** None registered. True reading: Void Knight (systems.md).
-- **Armor.** **[Nihra]** (proposed; named in equipment.md): black Void armor covering the whole body; never comes off.
+- **Armor.** **[Nihra]** (proposed; named in equipment.md): black Zerphinia Void armor with cloak, covering the whole body; never comes off.
 - **Weapons.** A Void blade (proposed; the armor never comes off).
 - **Tenet.** The Void's first gift (proposed).
 - **Skills.** Mirror (copies Eden's stance once; limit: one fight).
@@ -364,7 +364,7 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 
 ### Oriane, Second Pillar (Commander, Herald)
 - **Class and job.** None registered. True reading: Commander, Herald.
-- **Armor.** **[Herald Black]** (proposed): black Void armor covering the whole body.
+- **Armor.** **[Herald Black]** (proposed): black Zerphinia Void armor with cloak, covering the whole body.
 - **Weapons.** Banner staff (proposed).
 - **Tenet.** Herald's call (proposed).
 - **Skills.** Call to the ranks (limit: one call per battle).
@@ -445,7 +445,7 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 
 ### Eleventh Pillar, Oreth (unopened; the Gatewarden)
 - **Class and job.** None registered. True reading: Warden, Gatewarden (proposed).
-- **Armor.** **[Gate Black]** (proposed): black Zerphinia Void armor covering the whole body; a bar of Zerphinia-iron across the chest.
+- **Armor.** **[Gate Black]** (proposed): black Zerphinia Void armor with cloak, covering the whole body; a bar of Zerphinia-iron across the chest.
 - **Weapons.** A gate-bar (proposed; a heavy black bar).
 - **Tenet.** Gatewarden (proposed): holds a door shut against the Void's own soldiers.
 - **Skills.** Bar (holds a door; limit: one door at a time). Lift (opens a door for one soldier; limit: needs a bar in hand).

@@ -1,28 +1,22 @@
 # Chapter 112: Bad Hat
 
-Valerius Kade hated morning meetings.
+Valerius hated morning meetings, and he hated them most in his father's office because the room always pretended to be a war room when it was only a room with too many chairs.
 
-He hated them more when they were in his father's office, because his father liked to sit behind the big desk and pretend this was a war room instead of a room with too many chairs.
-
-His father, King Edric, sat by the window instead. Valerius knew that seat meant trouble.
+His father, King Edric, the man Valerius knew too well to misread, did not sit behind the big desk. He sat by the window with his cup in his hand, looking out at the city as if the streets might answer him.
 
 That was worse.
 
-When King Edric sat by the window, he was thinking. When King Edric was thinking, everyone else had to be careful.
+When Edric sat at the desk, he was performing. When he sat by the window, he was thinking.
 
 Valerius stood beside the desk with his hands folded and his face pleasant.
 
-Belozerov sat across from him.
+Belozerov sat across from him with no guards, no clerk, and no papers. Just a dark coat and a cup of tea he had not touched.
 
-The Volkhovar envoy had come with no guards, no clerk, no papers. Just himself and a cup of tea he had not touched.
-
-That was also worse.
-
-Merrow stood near the door, smiling in his quiet way.
+Merrow stood near the door, smiling in the quiet way that made Valerius want to count the exits.
 
 "Your Majesty," Belozerov said. "Aurelion is a beautiful city."
 
-King Edric looked out at the city. "It is noisy."
+King Edric looked out at the roofs. "It is noisy."
 
 "Noise means life."
 
@@ -30,39 +24,27 @@ King Edric looked out at the city. "It is noisy."
 
 Belozerov smiled. "People always want things."
 
-Valerius kept his eyes on the middle distance.
-
-This was the part where old men said nothing for ten minutes and called it diplomacy.
-
-Valerius had watched his father do this since he was old enough to sit still.
-
-Back then he had thought it was boring.
-
-Now he knew it was a kind of fight.
-
-The silence was the point. Whoever spoke first gave the other man shape to push against.
+Valerius kept his eyes on the middle distance and let the old men do the thing they called diplomacy. It looked like stillness. It was not. The silence was a fight. Whoever spoke first gave the other man shape to push against.
 
 Belozerov was good at silence.
 
 King Edric was better.
 
-Valerius watched them and tried to look like a useful piece of furniture.
-
-That was another family skill.
+Valerius had watched his father do this since he was old enough to sit still in rooms where children were furniture. He had once thought it was boring. Now he knew better. Boredom was just the skin on top of danger.
 
 Belozerov lifted his cup, looked at the tea, and put it down again.
 
 "I heard about the sick delegate," he said.
 
-"The physician says he will live," King Edric said.
+"The physician says he will live," King Edric answered.
 
 "Good. A dead guest is bad for a table."
 
 "A sick one is bad enough."
 
-Belozerov nodded.
+Belozerov nodded as if they had agreed on the weather.
 
-Then, casually, as if asking about weather: "I also heard about a boy."
+Then, casually, as if the thought had just arrived, he said, "I also heard about a boy."
 
 Valerius's fingers tightened behind his back.
 
@@ -72,7 +54,7 @@ King Edric did not move. "We have many boys."
 
 The room went very still.
 
-Valerius felt Merrow's attention shift.
+Valerius felt Merrow's attention shift from the window to his back.
 
 King Edric looked at Belozerov. "You have been busy."
 
@@ -82,17 +64,17 @@ King Edric looked at Belozerov. "You have been busy."
 
 "I do not rest well."
 
-Valerius could see the trap. It was not a sharp one. It was soft. A question dropped into a quiet room to see who jumped.
+Valerius could see the trap. It was not sharp. It was soft. A question dropped into a quiet room to see who jumped.
 
 He waited for his father to answer.
 
 His father did not.
 
-King Edric was looking at Valerius.
+King Edric was looking at him.
 
 That was the worst part of all.
 
-Valerius smiled.
+Valerius let his smile come easy.
 
 "A rank eight boy in the capital," he said. "How strange. We should put him on a list."
 
@@ -100,9 +82,7 @@ Belozerov's eyes moved to him.
 
 "Do you know him?" the envoy asked.
 
-Valerius let the smile stay easy.
-
-"I know every name on our guard lists," he said. "It is my curse."
+"I know every name on our guard lists," Valerius said. "It is my curse."
 
 "Then you know this one."
 
@@ -112,9 +92,9 @@ Belozerov glanced at his untouched cup.
 
 "That is not an answer," he said.
 
-"It is the one that matters," Valerius said.
+"It is the one that matters."
 
-King Edric made a small sound. Maybe amusement. Maybe warning.
+King Edric made a small sound. It might have been amusement. It might have been warning.
 
 Belozerov studied Valerius for a moment longer.
 
@@ -128,9 +108,7 @@ Then he smiled.
 
 "It usually is."
 
-Belozerov laughed once. A dry sound.
-
-"Your prince has teeth," he said to the king.
+Belozerov laughed once, a dry sound. "Your prince has teeth," he said to the king.
 
 King Edric said, "He gets them from his mother."
 
@@ -142,33 +120,27 @@ Merrow stepped in smoothly.
 
 "If the envoy is concerned about palace security," Merrow said, "I can handle the boy myself."
 
-Valerius's stomach went cold.
+The words landed soft.
 
-He kept his face warm.
+Valerius felt them anyway.
 
 Handle the boy myself.
 
-It sounded helpful. It sounded clean.
+It sounded helpful. It sounded clean. It sounded like a hand closing around something small and breakable.
 
-It sounded like a hand closing.
-
-Valerius knew how Merrow handled things. Quietly. Completely. With a smile left behind where a person had been.
+Valerius kept his face warm.
 
 "That won't be needed," he said.
 
-Merrow looked at him with that same soft smile.
+Merrow looked at him with the same gentle smile.
 
-"Of course," Merrow said. "I only meant to be useful."
+"Of course," he said. "I only meant to be useful."
 
-Everyone in the room meant to be useful.
+Everyone in this room meant to be useful.
 
-That was why Valerius didn't trust any of them.
+That was why Valerius trusted none of them.
 
-Belozerov watched the exchange with interest.
-
-He had seen it. Of course he had.
-
-That was the point of dropping the question in the first place. Not the answer. The movement around it.
+Belozerov watched the exchange with open interest. He had seen it. Of course he had. The question had never been about the answer. It had been about the movement around it.
 
 Valerius hated giving him movement.
 
@@ -188,11 +160,11 @@ The door closed.
 
 The room stayed quiet.
 
-Valerius let out a breath.
+Valerius let out a breath he had been holding too carefully.
 
 King Edric looked at him.
 
-"That was a lie," King Edric said.
+"That was a lie," Edric said.
 
 "Yes," Valerius said.
 
@@ -208,15 +180,15 @@ Valerius blinked.
 
 "Good?"
 
-"He was fishing," King Edric said. "You gave him no fish."
+"He was fishing," Edric said. "You gave him no fish."
 
-Valerius looked at the window. At the city beyond it.
+Valerius looked at the window. The city lay beyond it in pale morning light, roofs and roads and smoke, ordinary from this distance.
 
 He had lied.
 
 For Eden.
 
-He didn't know why that felt heavier than lying for himself.
+He did not know why that felt heavier than lying for himself.
 
 King Edric picked up his own cup.
 
@@ -228,19 +200,19 @@ Valerius touched the brim of his cap. "It is fashionable."
 
 Valerius stared at him.
 
-Then he laughed, once, surprised.
+Then he laughed, once, surprised by the sound coming out of his own mouth.
 
 "That is unfair," he said.
 
 "It is accurate," King Edric said.
 
-Valerius adjusted his cap.
+Valerius adjusted the cap.
 
 He was still smiling when he left the office.
 
-It faded in the hall.
+The smile faded in the hall.
 
-Merrow was waiting by the pillar.
+Merrow was waiting by a pillar, as if he had simply happened to stop there.
 
 Of course he was.
 
@@ -262,55 +234,33 @@ He had protected Eden with a lie.
 
 Now Merrow knew there was something worth lying about.
 
-Valerius pulled his cap lower and went to find air.
+He found air in the east courtyard. The morning was bright and cold. Guards stood at the arches. A fountain ran in the middle of the stone yard, water catching light and breaking it apart.
 
-He found it in the east courtyard.
+Valerius sat on the fountain edge and let the noise fill his head.
 
-The morning was bright and cold. Guards stood at the arches. A fountain ran in the middle of the stone yard, water catching light.
+He should have gone back to class. He should have made himself visible in the right places.
 
-Valerius sat on the fountain edge and let the noise of it fill his head.
+Instead he sat by the fountain and replayed the meeting.
 
-He should have gone back to class.
+Belozerov's question had been placed too neatly. A rank eight boy. Seen in the capital before. In rooms where that rank did not usually stand.
 
-He should have gone to the hall and made himself visible in the right places.
+Not a name.
 
-Instead he sat by a fountain and replayed the meeting.
+Belozerov had wanted to see who supplied the name.
 
-Belozerov's question had been placed too neatly.
+Valerius had almost done it. He had felt the name in his mouth. Easy. Natural.
 
-A rank eight boy. Seen in the city before. In rooms where that rank did not usually stand.
-
-Not Eden Wren. Not a name.
-
-Belozerov wanted to see who supplied the name.
-
-Valerius had almost done it.
-
-He had felt the name in his mouth. Eden. Easy. Natural.
-
-He swallowed it and gave them rank eight instead.
+He had swallowed it and given them rank eight instead.
 
 It had worked.
 
 For now.
 
-Rank eight.
-
-Belozerov had said it like a nothing detail.
-
-It was not nothing.
-
-A foreign envoy had come into King Edric's office and asked about Eden Wren by rank. Not by name. By rank.
-
-That meant he knew enough to be careful.
-
-Or enough to be dangerous.
+A foreign envoy knew enough to ask by rank. That meant he knew enough to be careful. Or enough to be dangerous.
 
 Valerius leaned forward, elbows on his knees.
 
-Eden was strange. Valerius had known that from the start.
-
-The way he stood at the back and saw everything. The way he moved when he forgot to be lazy. The way people looked past him and then, sometimes, looked back.
+Eden was strange. Valerius had known that from the start. The way he stood at the back and saw everything. The way he moved when he forgot to be lazy. The way people looked past him and then, sometimes, looked back.
 
 Valerius had decided not to ask.
 
@@ -320,37 +270,19 @@ Now Belozerov was asking.
 
 And Merrow wanted to handle it.
 
-That was the part that made Valerius's skin cold.
+Valerius rubbed his thumb over the edge of his cap and forced his breathing to slow.
 
-Merrow's offer had sounded like nothing.
+If Belozerov knew the thread existed, Merrow would pull it. Merrow would keep pulling until something came off in his hand.
 
-I can handle the boy myself.
-
-A helpful sentence. A small sentence.
-
-Valerius had heard men killed with smaller ones.
-
-He rubbed his thumb over the edge of his cap and forced his breathing to slow.
-
-Think.
-
-If Belozerov knew rank eight, he knew there was a thread.
-
-If Merrow pulled the thread, he would keep pulling until something came off in his hand.
-
-Eden. The hall. The guard line. The back wall.
+Eden. The hall. The back wall.
 
 Valerius had put himself between that hand and the thread today.
 
 He was not sure he could do it twice.
 
-He stood and started walking.
+He found Eden behind the armoury, sitting on a crate with a piece of bread in one hand and Felix Ashcroft beside him.
 
-He found Eden behind the armoury, sitting on a crate with a piece of bread in one hand and Felix Ashgrove beside him with another.
-
-Felix looked up first.
-
-"Prince," he said.
+Felix looked up first. "Prince."
 
 "Don't call me that."
 
@@ -364,13 +296,11 @@ Eden looked at Valerius and waited.
 
 He always waited. No filler. No fake surprise.
 
-Valerius hated that too. It made lying harder.
+That made lying harder.
 
 "Belozerov asked about you," Valerius said.
 
-Eden didn't move.
-
-"By name?" Eden asked.
+Eden did not move. "By name?"
 
 "No. Rank eight."
 
@@ -388,9 +318,9 @@ Eden looked at him.
 
 Valerius looked back.
 
-There was more to say. Merrow offered to handle you. The king watched me lie. I lied anyway.
+There was more to say. Merrow had offered to handle it. The king had watched him lie. He had lied anyway.
 
-He didn't say all of it.
+He did not say all of it.
 
 "Be careful," he said.
 
@@ -402,11 +332,11 @@ Felix said, "That's dark for before lunch."
 
 "It's after a meeting with Merrow."
 
-Felix's face changed. Just a little.
+Felix's face changed, just a little.
 
 "Ah," he said.
 
-Eden stood up and brushed crumbs off his hands.
+Eden stood and brushed crumbs off his hands.
 
 "Thank you," he said.
 
@@ -420,9 +350,7 @@ Eden seemed to know the difference. He gave Valerius a small nod anyway.
 
 Valerius left them there.
 
-He didn't go far.
-
-He stood around the corner for a moment and listened to them go back to talking about bread.
+He did not go far. He stood around the corner for a moment and listened to them go back to talking about bread.
 
 Ordinary sounds.
 
@@ -430,76 +358,50 @@ He wanted to keep them ordinary.
 
 That was the problem with knowing things. Once you knew, ordinary became something you had to protect.
 
-On the way back inside, he passed a window and caught his reflection.
-
-Cap crooked. Coat too neat. Smile gone.
+On the way back inside, he passed a window and caught his reflection. Cap crooked. Coat too neat. Smile gone.
 
 He looked like his father in the worst way.
 
-He straightened his cap.
+He straightened the cap.
 
-At least the hat was still ridiculous.
+At least the hat was still ridiculous, and still his.
 
-He went to his next class and took notes he did not read.
+In the afternoon he sat through a history lesson and heard none of it.
 
-When the teacher called on him, he answered correctly.
+The teacher talked about old border treaties. Valerius wrote the dates down because his hand knew how to do that without him. His mind stayed in the office by the window.
 
-When someone made a joke, he laughed at the right time.
+Merrow's offer kept coming back.
 
-It was easy.
+I can handle the boy myself.
 
-That was the frightening part.
+It was the kind of sentence that wore good manners like a coat. If you did not look closely, you nodded. If you looked closely, you saw the teeth.
 
-He could sit in a room and look fine while his mind kept running back to King Edric's office.
+Valerius had looked closely.
 
-A rank eight boy.
+He wondered how long Merrow had been looking at Eden. A week? Longer? Since the hall? Since before?
 
-A cup not drunk.
+The thought made him cold.
 
-A smile by the door.
+He tapped his pen once and forced himself to stop.
 
-Merrow knew.
+Paranoia was loud. It made people stupid. He needed to be quiet.
 
-Not everything. Not yet.
+When class ended he took the long way back through the covered walk, where he could see the yard without being seen first. Eden was there with Rowan and Clara, carrying practice shields back to the rack. Felix trailed behind them complaining about something invisible.
 
-But enough to be interested.
+Normal.
 
-Valerius tapped his pen once against the desk.
+Valerius watched for one moment longer than he should have.
 
-He would have to tell Eden more than be careful.
+Then he turned away.
 
-He would have to decide how much.
+Protecting someone was easier when they did not know you were doing it.
 
-And he would have to do it before Merrow did.
+That was what he told himself.
 
-He hated mornings.
+It sounded better than the truth, which was that he did not know how to explain what he had just done in his father's office without making everything worse.
 
-He hated afternoons too, now.
+A lie. For a boy who never asked for one.
 
-At lunch he sat with the others and said nothing useful.
+Valerius adjusted his cuffs, put his smile back on, and went to be useful in public.
 
-Rowan talked about bread. Felix counted something on his fingers. Clara told Rowan to stop speaking with food in his mouth.
-
-Eden ate quietly.
-
-Valerius watched him and thought of Belozerov's voice.
-
-A rank eight boy.
-
-Eden looked up once, met his eyes, and looked away.
-
-No question. No panic.
-
-Just understanding.
-
-That was worse.
-
-It meant Eden had already known this would come.
-
-Valerius broke a piece of bread in half and pretended to listen to Rowan.
-
-The table was warm. Loud. Normal.
-
-He wanted to keep it that way.
-
-He was starting to learn what that hard choice would cost him later on too.
+It was the family skill, and today it had cost him something he could not yet name.

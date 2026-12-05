@@ -1,13 +1,13 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 124 (Tue 4 Jan, PR 114)
+## After ch 125 (Wed 5 Jan, PR 114)
 
-- Eden Wren (19): rank 8; posted at back hall for recalled Assembly. Found weak bracket on hall plan/service-side wall; noted temporary servant near it.
-- Lysette Hollen (17): record keeper, confirmed new plaster.
-- Felix Ashgrove (19): back-hall guard with Eden.
-- Rowan Hale / Clara Hays: gate scene (R2 strap hold).
-- Okoru: received unnamed hall plan.
-- Threats: weak bracket/service-side wall; unnamed temporary servant; sealed doors; Han/Valerius suspicion; House Merrow marked-cup scheme; upper-hall seam; inward-badge guard; Vesk/doors; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker.
+- Eden Wren (19): rank 8; confirmed grey dust/crack under delegates' table in cellar; counted lamps (one unlit corner fixed next morning).
+- Lysette Hollen (17): held plan, corrected door count, saw grey dust.
+- Okoru: inspected cellar crack.
+- Felix Ashgrove (19): on post.
+- Rowan Hale / Clara Hays: bakery-map bit.
+- Threats: cellar crack under delegates table; weak bracket/service side; temporary servant; sealed doors; Han/Valerius suspicion; House Merrow marked-cup scheme; upper-hall seam; inward-badge guard; Vesk/doors; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker.
 
 ## Next
-- Ch 125 read the hall plan / cold grey dust in the hall cellar; obey process/records/knowledge.md and rules.
+- Ch 126 Council of Masters notice / Wren name claim / three-day clock; obey process/records/knowledge.md and rules.

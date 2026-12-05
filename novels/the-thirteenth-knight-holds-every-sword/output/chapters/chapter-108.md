@@ -10,7 +10,7 @@ Eden stopped with him.
 
 "You don't have to go."
 
-Rowan looked at the tea house door. It had a red curtain in the window and a chalk board by the step. The board said HOT TEA in big letters and the price in small ones.
+Rowan looked at the tea house door. A red curtain hung in the window. A chalk board by the step said HOT TEA in big letters and the price in small ones.
 
 "I said I wouldn't," Rowan said.
 
@@ -34,25 +34,21 @@ Rowan gave him a look. "No-maybe club."
 
 They crossed the street.
 
-The tea house was half full. Market workers. Two old men with cards. A woman counting coins by the window. No students.
-
-The air inside was warm and thick. Someone laughed near the front. Cups clinked. A kettle hissed behind the counter.
+The tea house was half full. Market workers. Two old men with cards. A woman counting coins by the window. No students. The air inside was warm and thick with steam from the kettle.
 
 It felt like the wrong place for what this was.
 
 Rowan wiped his palms on his coat before he stepped in.
 
-Eden saw it. He didn't say anything.
+Eden saw it. He did not say anything.
 
 The man in the grey coat sat in the back corner.
 
 He had a teapot in front of him and two empty cups.
 
-A folded paper lay beside the pot. White. Clean.
+A folded paper lay beside the pot, white and clean.
 
-He smiled when he saw Rowan.
-
-As if this was normal. As if they were friends meeting late.
+He smiled when he saw Rowan, as if this were a normal meeting between friends.
 
 Not surprised. He had known.
 
@@ -62,7 +58,7 @@ The man poured tea into one of the empty cups.
 
 "Rowan Holland," he said.
 
-Rowan didn't touch the cup.
+Rowan did not touch the cup.
 
 "You know my name," Rowan said.
 
@@ -72,9 +68,7 @@ Rowan didn't touch the cup.
 
 "It wasn't meant to be."
 
-The man leaned back. Up close he looked older than he had in the yard. Lines at the eyes. A neat beard. The kind of face people trusted by mistake.
-
-He wore a plain ring and a clean coat with no house mark. That was careful. Everything about him was careful.
+The man leaned back. Up close he looked older than he had in the yard. Lines at the eyes. A neat beard. The kind of face people trusted by mistake. He wore a plain ring and a clean coat with no house mark. Everything about him was careful.
 
 "You had a hard morning," he said.
 
@@ -92,7 +86,7 @@ He glanced once at Eden by the wall. Not worried. Just noting.
 
 The man laughed softly. "You've had good teachers."
 
-"No. Just bad luck." 
+"No. Just bad luck."
 
 He folded his hands on the table. "I won't waste your time. You know what the handbills said. You know what the crowd did."
 
@@ -104,7 +98,7 @@ Rowan's jaw tightened.
 
 "It's older than that."
 
-Rowan looked at the tea. He still didn't drink it.
+Rowan looked at the tea. He still did not drink it.
 
 "My mother left," he said.
 
@@ -122,15 +116,11 @@ The man saw it too.
 
 "You could have a place," he said softly. "Not a bench people move away from. A name people stand up for."
 
-He said it like he was offering water.
-
-Rowan's throat moved.
-
 He made it sound simple.
 
 A room. A table. People who did not step back.
 
-Rowan looked at the tea. His fingers moved once on his knee.
+Rowan's fingers moved once on his knee.
 
 "My mother makes soup," he said.
 
@@ -170,15 +160,17 @@ Rowan's shoulders rose.
 
 Eden stayed still by the wall. If he spoke now, Rowan would hear it as rescue. Rowan needed this to be his own no.
 
-The man waited.
-
-The teapot cooled between them.
+The man let the silence work. He was good at that. He did not push again. He just waited, hands folded, tea cooling, as if patience itself were proof of kindness.
 
 Rowan looked at the cup. At the man's ring. At the door.
 
-Eden could almost see the thought moving behind his face.
+Eden could almost see the thought moving behind his face. A place where no one stepped back. A name that opened doors instead of closing them. A room where the whispers stopped.
 
-Then Rowan sat back.
+Then he saw Rowan's jaw set.
+
+The same look he got before a bad idea in training.
+
+Or before a good one.
 
 "My mother left for a reason," he said.
 
@@ -189,11 +181,6 @@ The man sighed. "Your mother was afraid."
 The words were simple. They cost him something anyway.
 
 The man's mouth tightened.
-
-
-Rowan looked at him.
-
-For a second Eden thought he might say yes.
 
 Rowan pushed the cup back across the table.
 
@@ -233,9 +220,7 @@ Eden followed.
 
 The cold air outside hit clean after the smoke.
 
-Rowan walked fast for half a block. Then he stopped.
-
-He bent over, hands on his knees, and breathed.
+Rowan walked fast for half a block, then stopped and bent over with his hands on his knees.
 
 Eden stayed beside him and watched the street.
 
@@ -275,19 +260,7 @@ Eden looked at him.
 
 It was. Maybe the best kind.
 
-"That was stupid," he said.
-
-"Which part?"
-
-"Going in."
-
-"Maybe."
-
-"Coming out was good though."
-
-"Yes."
-
-Rowan straightened. His face was red.
+Rowan walked in silence for a few steps.
 
 "I wanted to say more," he said. "I had a whole speech in my head."
 
@@ -298,49 +271,6 @@ Rowan shrugged. "It wasn't ready. And he didn't deserve it."
 Eden nodded.
 
 That was better than a speech.
-
-***
-
-
-They walked for a while without talking.
-
-The market was thicker now. Carts, baskets, voices. Rowan stayed close without seeming to notice.
-
-A boy ran past with a loaf under his arm. Someone yelled after him. The boy laughed and kept running.
-
-Normal life.
-
-Rowan looked at it like he was seeing it from far away.
-
-"Do you think he meant it?" Rowan asked. "The house thing."
-
-"Yes."
-
-"That there is a place?"
-
-"That he wants you to think there is."
-
-Rowan kicked a stone along the road. "I knew that."
-
-"Did you?"
-
-"Kind of."
-
-He was honest in a way that made lying impossible. Dangerous, but good.
-
-"People like him look for the hurt part," Eden said.
-
-"Yeah."
-
-"They press it."
-
-Rowan nodded. "He pressed it."
-
-"And?"
-
-"And it hurt," Rowan said. "But I still said no."
-
-He sounded a little proud of that. He should be.
 
 Clara was waiting by the school gate.
 
@@ -408,7 +338,7 @@ Rowan looked back down the street.
 
 Eden looked too.
 
-The street was busy. Carts. Coats. People carrying bags.
+The street was busy. Coats. Bags. People moving through the market.
 
 No grey coat.
 
@@ -477,48 +407,8 @@ Eden felt the tight thing in his chest loosen a little.
 She turned and walked through the gate.
 
 Rowan followed, still smiling.
-Eden watched Rowan's back for a few steps. The coat still too big. The walk lighter than before.
-
-Clara said something to him. Rowan laughed again.
-
-It looked normal.
-
-Eden knew how fast normal could break.
-
-They crossed the yard and split near the stairs. Clara pulled Rowan toward class. Felix was waiting by the door with two apples and no questions.
-
-"Where were you?" Felix asked.
-
-"Market," Eden said.
-
-Felix tossed him an apple. "You missed nothing. Okoru made us stand in a line for twenty minutes."
-
-"That's something."
-
-"It's nothing with effort."
-
-Eden bit the apple. It was sour.
-
-He ate it anyway.
-
-From the yard came the sound of practice blades and someone shouting a count. The school going on.
-
-Felix looked at him sideways. "You alright?"
-
-"Yes."
-
-"That's your lying voice."
-
-"It's my normal voice."
-
-"Same thing sometimes," Felix said.
-
-Eden didn't argue. He watched the gate and finished the apple.
-
 
 Eden stayed one step behind.
-
-He looked back once.
 
 Across the street, through the tea house window, the man in the grey coat was still sitting at the table.
 
@@ -532,7 +422,7 @@ One word.
 
 WILLING.
 
-Then he turned the card over and slipped it into his coat. 
+Then he turned the card over and slipped it into his coat.
 
 Eden watched the place where it disappeared.
 
@@ -542,12 +432,78 @@ The man had written willing anyway.
 
 A lie made in clean ink.
 
-Eden dropped the apple core in the bin by the door and went inside.
+Eden looked away and followed the others through the gate.
 
 He had seen the word.
 
 He would remember who wrote it.
 
-Some lies were small. Some were built to be used later.
+Later, in the yard, Felix found them by the water pump.
 
-This one had a name on it that was not true.
+"Where were you?" Felix asked.
+
+"Market," Eden said.
+
+Felix looked at Rowan's face. Then at Clara's. Then at Eden.
+
+"Bad market," he said.
+
+"Something like that," Eden said.
+
+Felix did not push. He tossed Rowan an apple instead.
+
+Rowan caught it against his chest.
+
+"Eat," Felix said. "You look like a sad bread roll."
+
+Clara's mouth twitched.
+
+Rowan looked down at the apple. "Why does everyone keep calling me bread?"
+
+"Because it fits," Felix said.
+
+Rowan took a bite and muttered around it.
+
+The yard noise went on around them. Practice blades. Boots on stone. Someone laughing too loud.
+
+Eden watched the gate.
+
+No grey coat.
+
+Not yet.
+
+He let the apple in Rowan's hand and the sound of Clara's breath beside him count as enough for now.
+
+Some temptations left marks you could not see.
+
+He would watch for them.
+
+That night Eden lay awake and thought about the card.
+
+WILLING.
+
+A neat word. A useful word.
+
+The kind of word that could be shown to the wrong person at the right time. Look, it would say. He came. He listened. He was willing.
+
+Rowan had not been willing.
+
+But the man in grey did not need truth. He needed paper.
+
+Eden turned onto his side and stared at the wall.
+
+Tomorrow he would tell Ysolde. Not everything. Enough. A man in a grey coat. A tea house by the west market. A card with one false word.
+
+He hoped it would be enough.
+
+He knew how often enough was not enough.
+
+Down the hall someone laughed. A door closed. The school settled.
+
+Eden closed his eyes.
+
+The word stayed behind them, clean and black as ink.
+
+WILLING.
+
+He kept the word where he kept the other dangerous things. In his head. For later, when it mattered.

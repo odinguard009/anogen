@@ -1,6 +1,6 @@
 # Chapter 9: Orders
 
-The walk from the academy to the palace took Eden past the river, where the veinline trains moved slow and grey through the morning. It took him through the Crown Quarter, where the stone buildings rose higher and the guard posts grew thicker at every crossing. The capital was three times larger than it looked from the academy roof, and the noise of it carried far.
+The walk from the academy to the palace took Eden past the river, where the veinline trains moved slow and grey through the morning. It took him through the crown quarter, where the stone buildings rose higher and the guard posts grew thicker at every crossing. The capital was three times larger than it looked from the academy roof, and the noise of it carried far.
 
 He had walked this road before, in other months. The guard posts had been fewer then, and the river had run faster. He did not think about any of it. He counted his steps instead.
 

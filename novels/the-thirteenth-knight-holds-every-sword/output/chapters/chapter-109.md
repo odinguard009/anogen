@@ -6,7 +6,7 @@ Eden stood at the back wall with his hands behind him and counted both.
 
 Thirteen flags. Six windows. Four doors. Two guards at each door. One long table with polished wood and too many glasses.
 
-The room smelled of wax, paper, and perfume. A bad mix.
+The room smelled of wax, paper, and perfume, which was a bad mix for a place where people came to argue about power.
 
 Okoru had lined them up before the doors opened.
 
@@ -30,7 +30,7 @@ He looked down the line.
 
 Felix coughed into his fist.
 
-Okoru looked at him. "Felix Ashgrove. Case stays down unless I say otherwise."
+"Felix Ashcroft. Case stays down unless I say otherwise."
 
 "Yes."
 
@@ -46,17 +46,13 @@ Rowan looked wounded. "I can be quiet."
 
 "Show me," Okoru said.
 
-Eden stood at the back and listened.
-
-*Back line. Eyes open. No speeches.*
-
-Easy.
+Eden stood at the back and listened. Back line. Eyes open. No speeches. Easy.
 
 It was never easy. People just said that before rooms got complicated.
 
 The delegates came in by rank and nation. Some walked fast. Some walked slow so people would watch. One argued with a clerk before he even sat down.
 
-Valerius stood three places down the line, neat and still. Felix was near the side door, rifle case on the floor by his boot, hands empty. Rowan held a door post with both hands like he had been born for it.
+Valerius stood three places down the line, neat and still. Felix was near the side door, [Nera]'s case on the floor by his boot, hands empty. Rowan held a door post with both hands like he had been born for it.
 
 Clara stood beside him.
 
@@ -68,7 +64,7 @@ It rang once on its own, a small clear note before the usher touched it.
 
 The usher froze with his hand in the air.
 
-He looked at the bell. Looked at the room. Rang it again anyway.
+He looked at the bell, looked at the room, then rang it again anyway.
 
 No one laughed.
 
@@ -96,9 +92,7 @@ The sitting began.
 
 It was mostly talk.
 
-Trade roads. Grain. Border guards. A river tax that made one man red in the face. Another man answered with numbers. A third man said the numbers were lies.
-
-The clerk wrote everything down with a face like he was being punished.
+Trade roads. Grain. Border guards. A river tax that made one man red in the face. Another man answered with numbers. A third man said the numbers were lies. The clerk wrote everything down with the face of someone being punished.
 
 Belozerov listened without moving. When he finally spoke, the room went quiet in one beat.
 
@@ -112,17 +106,17 @@ He sat back.
 
 The red-faced man sat too, slower.
 
-Valerius leaned a little toward the delegate beside him and said something Eden couldn't hear. The delegate nodded.
+Valerius leaned toward the delegate beside him and said something Eden could not hear. The delegate nodded.
 
 Politics. A room full of knives made of words.
 
 Eden preferred real knives. You could see where they were.
 
-Eden counted while they talked.
+He counted while they talked.
 
 Thirteen delegates at the table. Twenty-two people behind them. Eight guards inside. Four outside the doors. Three clerks. Two ushers.
 
-He checked the room again.
+Then he counted the room again.
 
 Main doors. Side door. Service door behind the flags. The gallery stair.
 
@@ -144,11 +138,11 @@ An hour passed.
 
 Then two.
 
-The voices rose and fell. Nothing broke. No one stood up too fast. No one reached for anything they shouldn't.
+Voices rose and fell. Nothing broke. No one stood up too fast. No one reached for anything they should not.
 
 It should have been easy to relax.
 
-Eden didn't.
+Eden did not.
 
 A clerk dropped a pen. The sound was small, but three guards looked at once.
 
@@ -188,17 +182,15 @@ Theodora said nothing. She handed the rota back.
 
 Eden kept his eyes on the middle distance.
 
-Useful. That was one word for it.
-
 Belozerov watched the exchange with his hands folded. He smiled, just a little.
 
 Merrow wrote something down.
 
 Eden hated being written down.
 
-The Duke saved him by accident.
+Duke Aldous saved him by accident.
 
-"Is there bread?" Duke Aldous asked.
+"Is there bread?" the Duke asked.
 
 The room looked at him.
 
@@ -224,9 +216,21 @@ Eden watched Merrow's hands. They never moved fast. They never stayed still.
 
 A man doing two things at once.
 
+Eden kept counting through the long middle of the sitting because counting was better than drifting. Every time a servant came in with water, he counted the cups. Every time a clerk crossed the room, he watched the hands. When the gallery curtain moved, he watched the curtain until it stopped.
+
+Nothing moved that should not have.
+
+That was almost worse. It left room for the mind to wander.
+
+He brought it back to numbers.
+
+Thirteen delegates. Four doors. Six windows.
+
+The numbers held.
+
 Near the middle of the sitting, a woman from the southern delegation leaned toward her clerk and whispered.
 
-Eden didn't know her. Dark coat. Green stone at the throat. Calm face.
+Eden did not know her. Dark coat. Green stone at the throat. Calm face.
 
 She looked up.
 
@@ -239,8 +243,6 @@ Past Valerius.
 They landed on Eden.
 
 She did not look away.
-
-Eden held still.
 
 It was not a rude look. Not sharp like Theodora. Not weighing like Belozerov.
 
@@ -274,7 +276,7 @@ He had seen it before, once or twice, from people who thought they saw through a
 
 It never meant anything good.
 
-Eden kept his gaze on the room.
+He kept his gaze on the room.
 
 His heart was doing something unhelpful.
 
@@ -288,7 +290,7 @@ Then the bell rang and the delegates stood.
 
 Chairs scraped. Papers gathered. Voices rose.
 
-The Duke stood up with his napkin still at his neck.
+Duke Aldous stood up with his napkin still at his neck.
 
 "Good meeting," he announced. "No one stabbed anyone."
 
@@ -332,7 +334,7 @@ Felix looked between them. "Friend of yours?"
 
 That was true.
 
-It didn't make him feel better.
+It did not make him feel better.
 
 Okoru gathered them near the door. "Out. Quick. Clean. No talking in the hall."
 
@@ -394,13 +396,13 @@ Lysette thought about that.
 
 She walked on.
 
-Eden stayed at the back wall until the room emptied.
+Eden stayed by the wall until the room emptied.
 
 He looked at the empty chairs.
 
 Thirteen places. Thirteen glasses. Crumbs on one plate. A folded napkin where the Duke had sat.
 
-He could still hear the room in his head. The numbers. The arguments. The small bell.
+He could still hear the room in his head. The numbers. The arguments. The small bell that had rung on its own.
 
 And the woman with the green stone.
 
@@ -424,20 +426,6 @@ Eden pushed off the wall. "I'm coming."
 
 They walked out together.
 
-The corridor was full of clerks and guards and people trying to look important. The day had warmed. Light came through the high windows in long bars.
-
-Felix said, "Food?"
-
-"Yes."
-
-"See? You're learning."
-
-"Don't make it a speech."
-
-"No speeches," Felix said. "Just bread."
-
-They went down the stairs.
-
 Behind them the Assembly hall doors closed.
 
 Thirteen nations inside one room. No one stabbed. No one shouted too much.
@@ -450,56 +438,48 @@ But the doors had held. The count had stayed the same. Nobody had died.
 
 For a first sitting, that was enough.
 
-He would take enough.
+On the way down the stair, Felix nudged him with an elbow.
 
-For now, at least, that would have to do.
-
-Eden stayed at the back wall until the room emptied.
-
-Felix came over.
-
-"You counted the whole time," Felix said.
+"You really counted all of that?" Felix asked.
 
 "Yes."
 
-"How many?"
-
-"Delegates, twenty-two behind them, eight inside guards, four outside, three clerks, two ushers."
-
-Felix blinked. "I meant chairs."
+"Delegates too?"
 
 "Thirteen."
 
-Felix shook his head. "You're not normal."
+"Exits?"
 
-"You're late noticing."
+"Four."
 
-They walked out behind Okoru.
+Felix whistled under his breath. "And you'll remember that tomorrow?"
 
-In the hall, Lysette was stacking papers with the usher. She looked tired and angry, which for her meant the day had gone badly.
+"Yes."
 
-Rowan came up grinning.
+Felix shook his head. "I forget what I ate yesterday."
 
-"I held the door the whole time," he said.
+"That explains a lot."
 
-"You held a post," Clara said.
+"It explains nothing."
 
-"Same thing."
+They reached the lower hall where the noise of the palace picked up again. Clerks hurried. Guards changed posts. A servant carried a tray of cups past them and Eden watched it until it turned the corner.
 
-"It is not the same thing."
+Old habit.
 
-"It stayed held."
+Felix noticed. He always noticed the wrong useful things.
 
-Clara gave up.
+"Cups," Felix said.
 
-Eden looked back once through the hall doors.
+"Cups," Eden agreed.
 
-The southern woman was gone.
+Neither of them said more.
 
-The room was empty now. Just flags, chairs, and the long table.
+Outside, the rain had eased to a thin mist. The flags over the gate hung damp and heavy. Eden breathed in the wet air and let the hall loosen its grip on him.
 
-He had counted everything in it.
+Thirteen delegates.
 
-He did not know her name.
+Four exits.
 
-But she had looked at him like she did.
+He kept both numbers.
+
+He would need them before the next sitting gave him a worse reason.

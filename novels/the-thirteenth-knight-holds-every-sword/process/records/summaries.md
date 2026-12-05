@@ -548,3 +548,8 @@ hook: reveal | open: Volkhovar seal planted or real; who is dead man; fifty-slee
 ## Ch 135 - Things Not Said
 Wed 19 Jan, PR 114. Eden traces the Volkhovar seal copy to House Merrow clerk Pell and the second funicular car's river-road run; Ysolde files the name in the overfull "Things Not Said" drawer. Felix carries Seraphine's notebook without being asked. Assembly is recalled for emergency sitting.
 hook: threat | open: Merrow/Pell seal road; emergency Assembly sitting; what lie is coming
+
+
+## Ch 136 - Four Breaths
+Thu 20 Jan, PR 114. During emergency-sitting chaos Seraphine practices swaps: judge's cup and steward's key in same hour, each holding four breaths. Okoru drinks her practice cup anyway. Felix writes "street" on a card then crosses it out.
+hook: question | open: street/river-road link; emergency sitting; swap vulnerability in hall

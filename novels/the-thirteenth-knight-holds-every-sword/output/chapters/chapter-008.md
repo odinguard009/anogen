@@ -1,183 +1,207 @@
-# Chapter 8: Core Plate
+# Chapter 8: Grey Dust
 
-The grey dust from the broken core plate was sealed in an evidence box in the north workshop of the Undercroft. It was the evening after the roof, the ninth day of the month, and Eden had seen enough of the grey dust during the drill to want another look. The drill circle was empty. The constructs were parked against the wall. Okoru had locked the workshop door with his own key and gone home.
+> "A school keeps records so no one has to remember. That is why false records are dangerous." - Office rule, east stair cabinet
 
-Eden had the key anyway. He had held it once, in Okoru's hand, during the circle. He knew where the spare hung: behind the mortar jar on the shelf by the west wall. He took it. He locked the door behind him. He took no lamp.
+The Undercroft was darker after hours.
 
-The stair down to the workshop had worn edges and a cold handrail. Eden counted the steps: seventeen, the same as yesterday. He counted the doors as he passed them: the classroom door, the store door, the workshop door. The corridor smelled of stone and lamp oil. He had walked this way in the drill, with Lysette at his side and Okoru at the gate. Now he walked alone, and the key in his hand felt heavier than it had in Okoru's.
+Eden came down the east stair with no lamp. The mana lamps in the lower corridor had been left off, and the only light came from the moon through the high slit windows. It lay on the floor in thin pale bars.
 
-The windows of the workshop were high and small, and the light from them was grey and thin. It fell on the trestle table in the middle of the room, and on the box. The box was wood with iron corners, and Okoru's seal was pressed across the lid. Eden broke the seal. He opened the lid.
+He had Okoru's spare key in his pocket and the dead man's signature in his head.
 
-The doubled core plate lay inside, split along the hairline. The space between the two layers was packed with fine floury powder, with small copper wires caught in it like needles in cloth. He touched the powder with one finger. It was cold. It did not smell of oil. It did not smell of stone. It smelled of nothing at all. He had touched grey dust before, in the drill circle, and this was the same grey dust, only more of it, and sealed.
+The evidence room was at the end of the workshop passage. Iron door. Old lock. The key turned without noise.
 
-A sound came from the passage outside — a footstep on stone, then nothing. Eden closed the box. He put it back on the table. He did not call out. He moved to the side of the door and stood where the door frame broke the line of sight, and he kept still.
+Inside, the broken construct sat under a cloth on the table. The evidence box was beside it.
 
-The door opened wider. A person stepped in, wearing a staff grey coat with the hood pulled up. The face was not the guard's. The person went to the trestle table and opened the box again. They lifted the core plate. They smelled the powder. They closed the box.
+Eden closed the door behind him and waited until his eyes learned the dark.
 
-Eden stayed where he was. He watched the hands. He watched the coat. He watched the way the person checked the passage before touching the lid, and he learned more from that than from the face.
+He did not light a lamp.
 
-The person tucked the box under one arm and turned toward the door.
+He opened the box.
 
-"You can put that down," Eden said.
+The split core plate lay inside, wrapped in oil paper. When he turned it, grey dust slid from the seam and gathered on the paper like flour.
 
-The person froze. Then they ran.
+The smell was dry and wrong. Not metal. Not stone.
 
-Eden moved after them into the passage. He was fast enough to keep them in sight and not fast enough to catch a shoulder without a fight he didn't want. The passage forked at the old tool store. The person took the left turn, toward the back stairs.
+Copper wires were caught in the dust, thin and twisted. They ran through the seam in a pattern that did not belong to any training design Eden knew.
 
-Another set of steps came from the right.
+He held one wire up to the moonlight.
 
-Felix Ashgrove rounded the corner with a dark mana-lock sniper rifle in both hands, the brass ring of the scope dull in the low light. A small grey feather was tied to the bolt handle. [Nera]. He carried it like he had carried it all his life, muzzle down, one hand on the stock, eyes already measuring the hall.
+It had been cut clean.
 
-He didn't run. He didn't shout. He dropped to one knee, set the stock against his shoulder, and breathed once.
+He checked the box corners, the paper fold, the underside of the lid. No maker mark. No student note. Someone had packed this to be found only after it failed.
 
-"Left," Eden said.
+A sound came from the passage.
 
-Felix shifted the barrel by a hand's width. The person in the grey coat hit the back-stair door and pulled.
+Not a footstep. A breath held too long.
 
-The rifle cracked once. One shot. The brass ring on the scope gave a small tick as the recoil settled back into his shoulder.
+Eden put the wire back, closed the box most of the way, and moved to the side of the door.
 
-The sound slapped through the stone passage and came back twice. The person jerked, looked down, and found their sleeve pinned to the wooden door frame by one clean shot through cloth. Not flesh. Cloth.
+The door opened.
 
-They pulled. The cloth held. They pulled harder and the sleeve tore.
+A figure in a staff grey coat slipped in, head low, moving by memory. No lamp. No hurry in the hands. The figure went straight to the table and lifted the box lid.
 
-"Don't," Felix said. His voice was flat, almost bored. The rifle was already still again.
+A gloved hand touched the grey dust.
 
-The person looked at the rifle, at Eden, at the torn sleeve hanging from the frame. Then they let go of the box, shoved the back-stair door open with their free hand, and ran into the dark.
+Then the figure leaned in and smelled it.
 
-Eden stopped at the box. He did not chase. He did not know what the person was, and he knew the rule that mattered: no kill without confirmation. A shot in the back in a dark stair would have been easy. Easy was not the same as right.
+Eden shifted his weight.
 
-Felix stood up and lowered the rifle. He kept the muzzle down and his finger off the trigger, calm as if he had just closed a book.
+The floor stone gave a small click.
 
-"Sleeve?" he asked.
+The figure froze.
 
-"Sleeve," Eden said.
+"Don't," Eden said.
 
-He picked up the torn piece of grey cloth from the splintered wood. It smelled of grey dust and lamp oil. The edge was burnt where the shot had passed through.
+The figure ran.
 
-Felix looked at the box on the floor, then at the dark stair behind the door. He didn't chase. He didn't raise the rifle again. He just watched the dark for one more breath, counting exits the way he always did.
+Eden went after him into the passage. The grey coat flashed once in a strip of moonlight, then turned toward the north workshop stairs.
 
-"You were going to open that alone," he said.
+He could have reached for the shadow under the man's boots.
 
-"I did open it alone."
+He did not.
 
-"That's what I said."
+Another shadow moved at the stair mouth.
 
-Eden set the box back on the table in the workshop. The lid was still open. The copper wires in the powder were still. Nothing moved in the room but the grey light from the windows.
+Felix stepped out of the dark with **[Nera]** braced to his shoulder.
 
-"How did you know I was down here?" Eden asked.
+The mana-lock sniper rifle looked too long for the narrow corridor. The scope's brass ring caught a thin line of moonlight. A small grey feather was tied to the bolt.
 
-"You took a key and walked like a person trying not to be heard," Felix said. "Also Rowan saw you. He said, 'Eden's doing a crime.' I said, 'Eden's doing homework.' We came to check which one."
+"Stop," Felix said.
 
-"Which one is it?"
+The saboteur did not stop.
 
-Felix looked at the torn sleeve in Eden's hand. "Homework, I think."
+Felix breathed once, the way range drill taught, and fired.
 
-***
+The shot cracked through the passage, loud in the stone. The round punched through the loose cloth at the saboteur's sleeve and pinned it to the wooden door frame.
 
-Steps came down the main stair — slow, even, the steps of a person who was not running. Eden knew Vice-headmaster Halvard Strent by sight. He appeared at the workshop door in his grey scholar's coat, holding a lamp in a brass holder. He did not light the workshop. He looked at the box on the table, at the torn sleeve in Eden's hand, at the rifle in Felix's.
+The saboteur jerked back with a cry and tore free, leaving cloth and skin behind. The figure stumbled, hit the wall, and vanished through the side door into the yard passage.
 
-"Lamps give me headaches," Strent said. "The dark does not. Wren. Ashgrove."
+Felix did not fire again.
 
-"Vice-headmaster," Eden said.
+Felix lowered **[Nera]** a fraction.
 
-Strent's eyes stayed on the rifle for a moment. "A loud choice for a quiet corridor."
+Eden was already at the frame.
 
-"It was cloth," Felix said. "I don't miss on purpose."
+The torn cloth hung from the splintered wood. No blood on the floor except a thin smear on the cloth edge. No body.
 
-"I know," Strent said, and somehow that sounded like a compliment and a warning in the same breath.
+A clean miss, if missing meant not killing.
 
-He walked to the trestle table. He opened the box again with a key from his pocket. He touched the powder. "Grey powder. Copper wires. A drill construct does not bleed copper."
+Felix came up beside him. "You said no lamp."
 
-"No," Eden said.
+"I said no lamp," Eden said.
 
-Strent closed the box. He looked at the sleeve. "Grey cloth. Staff grey. Our grey."
+"You also said come alone."
 
-"Or a very good copy," Eden said.
+"I said come quiet."
 
-Strent did not answer that. He turned to Eden, and his face in the lamp light was kind and apologetic, the face of a man who graded essays by moonlight and liked his students.
+Felix looked at him. "That is not the same thing."
 
-"You know this lullaby," he said, and he hummed it.
+Footsteps came from the upper stair. Fast, then controlled.
 
-Three notes, soft, rising and falling — the lullaby Liora had sung to Eden the night she died, the lullaby nobody else knew, the lullaby from the dream with the ten-by-ten board.
+Rowan appeared first, out of breath, practice shield still strapped to his back from evening drill. "I heard a shot."
 
-Eden stopped. One foot stayed on the stair. He did not breathe. The verse lasted as long as it lasted, and then Strent stopped humming.
+"Everyone heard a shot," Felix said.
 
-Eden kept one foot on the stair as if the stair could hold him where he was.
+Rowan looked at the torn cloth, then at Eden. "Are you hurt?"
 
-"Wren," Strent said. "A Thornmere name. Your mother must have sung that to you too."
+"No."
 
-Eden said nothing. He had never told anyone that his mother sang lullabies. He had never told anyone the name Thornmere. He looked at Strent's face and saw nothing but kindness.
+"Was that the dust thief?"
 
-"Get some sleep, Wren," Strent said. "The grey dust will keep. Mr. Ashgrove, put the rifle away before someone asks a question I don't want to answer."
+"Yes," Eden said.
 
-Felix nodded once. He didn't argue.
+Rowan looked down the dark passage where the figure had run. "We should chase."
 
-Strent walked out with his lamp. The light moved with him. The passage behind the back-stair door stayed dark.
+"No," Eden and Felix said together.
 
-Rowan came down the stair a minute later, still in his academy coat, holding two buns in one hand and a third in his mouth.
+Rowan blinked. "All right."
 
-"We heard a shot," he said through the bun. "Was that a shot?"
+A softer step came down after them.
 
-"Yes," Felix said.
+Vice-headmaster Halvard Strent descended the stair with a stack of papers in one arm and no lamp in his hand. Moonlight touched his neat hair and the tired lines at his eyes.
 
-"Did you shoot someone?"
+He looked at the rifle, the torn cloth, the open evidence-room door.
 
-"I shot a sleeve."
+"My," he said gently. "That is not how we usually do homework."
 
-Rowan swallowed. "That's very specific."
+Felix lowered **[Nera]** all the way.
 
-"I am a specific person."
+"Sir," Rowan said. "Someone was in the evidence room."
 
-Rowan looked at the torn sleeve on the floor. "We smelled grey dust. Also Felix said there might be a bun bet."
+Strent sighed as if this saddened him personally. "The lamps are off down here. They give me headaches. I was grading by moonlight in my office and heard the shot." He looked at Eden. "Mr. Wren. Of course it is you."
 
-"There is," Felix said. "I bet a bun the grey powder tastes of chalk. You bet it does not."
+Eden said nothing.
 
-"I do not bet on powder," Rowan said.
+Strent stepped past them into the evidence room. He looked at the box, the grey dust on the oil paper, the copper wire.
 
-"Sniff it," Felix said.
+He hummed while he looked.
 
-Rowan sniffed the torn sleeve. He pulled back. "Chalk."
+It was a small tune, three notes up and down, soft enough to be nothing.
 
-"I win," Felix said. "Give me the bun."
+Eden knew it.
 
-"It tastes of chalk because it is old," Rowan said. "Not because I lose."
+His foot stopped on the stair edge.
 
-"Give me the bun."
+He did not breathe for the length of one verse.
 
-Rowan held the bun out. Felix took it. He bit it. He chewed. He made a face.
+Strent's humming ended. He touched the edge of the paper with care.
 
-"Chalk," he admitted. "Fine. I win nothing. It tastes of old chalk and nothing else."
+"Grey dust," he said. "How unpleasant."
 
-Rowan looked at the sleeve. "What is grey dust doing in a drill construct?"
+Felix crouched, sniffed once, and pulled back. "Smells like chalk."
 
-"Questions," Felix said. "That is what we have."
+Rowan frowned. "Why did you sniff it?"
 
-Felix paused. He looked at the sleeve, then at the box, then at Rowan.
+"You bet me a bun it wasn't chalk."
 
-"And answers?" Rowan asked.
+"I did not."
 
-"Later," Felix said. He put the bun down on the trestle table, next to the box.
+"You would have."
 
-"It tastes of grey dust," Rowan said. "Because the grey dust is old too."
+Strent smiled faintly, as if boys betting over dangerous evidence was the most normal thing in the world.
 
-"Then we both lose," Felix said.
+He looked at the torn cloth on the door frame.
 
-"The grey dust is not chalk," Rowan said.
+"No blood to speak of," he said. "Very restrained, Mr. Aurenmark."
 
-"It tastes like it," Felix said.
+Felix gave a small bow with the rifle still in his hands. "I try to be polite."
 
-"Then eat grey dust," Rowan said.
+Strent's eyes moved to the requisition paper on the table beside the box. He read the stamp line.
 
-"No," Felix said.
+Form 13-B.
 
-The workshop emptied. Eden stayed with the box and the torn sleeve and the quiet where the shot had been. The grey dust lay cold between the two layers of the plate. The name Thornmere remained where Strent had put it, and Eden did not know what to make of it.
+He did not explain it.
 
-He closed the box. He locked it with Okoru's key. He left the workshop and the passage stayed dark, and the saboteur stayed somewhere on the other side of the back-stair door with a torn sleeve and a reason to run.
+He only looked at Eden.
 
-Eden walked up the stair. The lamp oil in the hall smelled of soot, and his boots made a sound on each step, and no one answered when he listened.
+"Wren," he said, tasting the name. "A Thornmere name."
 
-He had one name on a black card in his pocket. Thornmere: extinct, and a new recruit knew it. He had one lullaby in his head that nobody else knew, and Strent had hummed it in a lamp-lit workshop. He had one box of grey dust in a locked workshop, and a torn grey sleeve pinned by a rifle shot. None of it fit together yet, and none of it was safe to say out loud.
+The corridor seemed to narrow.
 
-He walked to his room and locked the door, and he put the card under his pillow, and he did not sleep.
+Rowan looked confused. Felix looked at Eden.
 
-The grey dust would wait in the locked box. The saboteur would wait somewhere in the dark with a torn sleeve. Strent's lullaby would wait in his head, and so would the name Thornmere. Behind his eyes the ten-by-ten board waited, with its ten black squares and its ten white squares, and the silver hairpin in the keyhole of the door that had no wall around it, and no one knew whose hand had bent it.
+Strent's smile stayed kind.
+
+"Your mother must have sung that to you too," he said.
+
+Eden's face stayed the same.
+
+He had never told anyone his mother sang.
+
+Strent gathered the papers under his arm.
+
+"Lock the room," he said to Rowan. "Mr. Aurenmark, keep that rifle pointed at no one. Mr. Wren..." He paused, as if choosing a kindness. "Try to sleep in a bed."
+
+He went up the stairs.
+
+The three notes of the tune were gone, but Eden could still hear where they had been.
+
+Rowan locked the evidence room.
+
+Felix looked at the torn cloth once more. "Chalk," he said, quieter now.
+
+No one answered him.
+
+Eden stood in the moonlit passage with the smell of grey dust still in the air and Strent's words sitting under his skin.
+
+A dead name. A dead signature. A song no one should have known.

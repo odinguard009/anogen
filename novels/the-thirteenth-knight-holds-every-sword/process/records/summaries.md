@@ -538,3 +538,8 @@ hook: reversal | open: crowd blames Thirteenth; Ishani saw street; loaf debt jok
 ## Ch 133 - Wrong Name
 Mon 17 Jan, PR 114. Belozerov corners Valerius in a corridor and probes about a boy with a dead file and a mother in no register, then drops Liora's name (mispronounced). Valerius deflects with ranks-not-mothers and corrects the name with a grin. Lysette writes "mother" above a blank in her notebook.
 hook: reveal | open: Belozerov fishing for Liora/Eden link; Valerius knows more than he says; Lysette tracking missing mother/name
+
+
+## Ch 134 - Fifty Sleeping
+Tue 18 Jan, PR 114. Eden dreams of a board with fifty sleeping knights (49 sleeping + Gorrath awake, who says count is off by one) and keeps the number. Morning brings a city runner: nameless body in lower-city dye lane with a Volkhovar delegate seal in his pocket.
+hook: reveal | open: Volkhovar seal planted or real; who is dead man; fifty-sleeping-knights meaning; Belozerov pressure continues

@@ -1,13 +1,14 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 133 (Mon 17 Jan, PR 114)
+## After ch 134 (Tue 18 Jan, PR 114)
 
-- Valerius Kade: Belozerov probed him about Eden/"dead file"/mother in no register; Valerius deflected (tracks ranks, not mothers), corrected Liora's name with a grin.
-- Lysette Hollen (17): wrote "mother" above a blank space in her notebook.
-- Belozerov: fishing for Liora/register gap.
-- Eden Wren (19): rank 8; lower-city Veil ended unseen; crowd blames Thirteenth (ch132).
-- Felix Ashgrove (19), Rowan/Clara/Okoru/Ishani: recent context.
-- Threats: Belozerov probing Liora/mother gap; crowd blames Thirteenth; grey Veil network; Merrow sealed doors twice; three missing keys possibly copied; weak bracket/service side; claimant identity; Han/Valerius suspicion; House Merrow marked-cup scheme.
+- Eden Wren (19): rank 8; dream-counted fifty sleeping knights (49 + Gorrath awake) and kept the number; saw nameless body in dye lane with Volkhovar seal.
+- Okoru: took lead on body/seal; kept Volkhovar name off street.
+- Felix Ashgrove (19): with Eden at body discovery.
+- Valerius Kade: Belozerov probed him about Liora/mother gap (ch133).
+- Lysette Hollen (17): wrote "mother" above blank in notebook (ch133).
+- Belozerov/Volkhovar: seal found on nameless lower-city body.
+- Threats: Volkhovar seal on dead man (plant/message?); Belozerov probing Liora/mother gap; crowd blames Thirteenth; grey Veil network; Merrow sealed doors twice; three missing keys possibly copied; weak bracket/service side; claimant identity.
 
 ## Next
-- Ch 134 onward per arc-3; obey process/records/knowledge.md and rules.
+- Ch 135 onward per arc-3; obey process/records/knowledge.md and rules.

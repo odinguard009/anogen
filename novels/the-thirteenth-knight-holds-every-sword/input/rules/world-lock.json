@@ -147,7 +147,7 @@
       "Ten Pillars": "\\b[Tt]en Pillars\\b",
       "retainer": "\\b[Rr]etainers?\\b"
     },
-    "mention_ok_extra": "hand cart|3x Earth|three times Earth|not Earth|NOT Earth|Earth's"
+    "mention_ok_extra": "3x Earth|three times Earth|not Earth|NOT Earth|Earth's"
   },
   "state_structure": {
     "_note": "Owner order 2026-12-01 (second): knight orders and state bodies have different names and separate authority. Prose: world-lock.md section 4b; facts: bible/groups.md, section State and chains.",

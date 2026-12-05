@@ -716,7 +716,7 @@ Mana is the planet's fuel. It rises from the deep core through **veins** of rock
 
 ## Limits and costs
 
-Every power has a price. Each price is shown on the page in plain words (cold, a nosebleed, a shorter breath, a hollow day), never as a number.
+Every power has a price. Each price is shown on the page in plain words (cold, a nosebleed, a shorter breath, a day of fatigue), never as a number.
 - Mana: spent by every act of power. A big tank lasts longer; it does not hit harder. Empty tank: mana-wither (cold hands, grey hair at the temples, a slow heart).
 - Aura: a drain while it is held. Bursts only for civilians and recruits.
 - Tenet: its own price, written in its row of section 8 (for example Witness: headache, then nosebleed).

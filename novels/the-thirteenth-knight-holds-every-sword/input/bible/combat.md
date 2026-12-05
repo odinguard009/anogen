@@ -26,7 +26,7 @@ Theme: dreams. No weapon; a silver stylus she draws with. Puts people to sleep w
 Theme: sunrise. Short sword [Oris] and riot shield [Sunward]; light that burns Hushborn. Open, honest stance, charges first; rhythm of a sunrise: slow, then everywhere. Signatures: First Light (burst), Dawn Wall (a standing wall of gold light from [Sunward]), Noonbringer (470: a sun-disc that cleanses a valley), Long Shadow (his light throws hard shadows Eden can use). Weakness: predictable; drains warmth and memory of night. Growth: brave kid (1-200); commander who doesn't shine (250); Ashkar's host (470+). With Eden: light makes doors (499). Spotlight: 47 holds students beside Clara; 271 Selu at dusk; 520 Ashkar speaks through him.
 
 #### Clara Belmont: "Wellspring" (Myrrhen)
-Theme: mending. Staff and healing; later mends land and wells. Calm, rooted; rhythm of breath. Signatures: Stitchless Heal, Green Cradle (roots hold a wounded person), Green Line (living ground Husks cannot cross), Wellspring (498). Weakness: feels every wound she heals. Growth: healer (1-227); lost to the Hush (228-480); Wellspring host (480+). Spotlight: 47 wounded shielding Rowan; 498 first green grass; 780 Myrrhen speaks.
+Theme: mending. Staff [Mora] and compact sidearm [Renn] from the start; later mends land and wells. Calm, rooted; rhythm of breath. Signatures: Stitchless Heal, Green Cradle (roots hold a wounded person), Green Line (living ground Husks cannot cross), Wellspring (498). Weakness: feels every wound she heals. Growth: healer (1-227); lost to the Hush (228-480); Wellspring host (480+). Spotlight: 47 wounded shielding Rowan; 498 first green grass; 780 Myrrhen speaks.
 
 
 ## Cast combat, part 2

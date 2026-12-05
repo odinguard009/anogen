@@ -206,7 +206,7 @@ He read the first page. The Pale date. The place. The names.
 
 There was a name at the top of the page he did not expect.
 
-*Hollen, Casimir.*
+*Hollen, Corentin.* He knew the surname from Lysette's file, and the first name from her story on the roof.
 
 Lysette's brother.
 

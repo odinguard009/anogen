@@ -98,6 +98,14 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Code of the Ladder
 - Colossi
 - Colossus
+- Common Tongue (trade/diplomacy lingua franca)
+- Veran (Verandel local language)
+- Aurelian
+- Keshari
+- Hanic
+- Noric
+- Tawaric
+- Selvaran
 - Commonwealth of Brennoch
 - Assembly
 - Assembly Speaker

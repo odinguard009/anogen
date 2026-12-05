@@ -181,6 +181,19 @@ Rules: Pillars are Void shadow commanders, not humans. They may command lesser V
 - **Land mana disasters:** *Pale Dead Zone* (mana-silent grey land; devices weaken/fail), *Vein Quake*, *Sinkwell* (collapsed mana well), *Ash/Grey Drift* (Hush-tainted dust from south).
 - **Hushborn at sea:** they can emerge from coastal/undersea Mawgates or follow grey tides into shallows. Deep open water is not a stable mass-invasion route (pressure + mana shear disrupt many forms), but coasts, straits, harbors, and ships are vulnerable. Tide-adapted Hushborn exist (sea-form variants) and attack hulls/ports.
 - **Reasoning rule for scenes:** every unusual magic/tech outcome needs a source (core, mana stone, vein, device), a limit (range/time/cost), and a local condition (weather, ward, Pale, sea shear, turbulence).
+
+## 18. Language and culture (owner 2026-12-06)
+- **No single world language.** Nations/regions have distinct native languages, accents, scripts/signage habits, and customs. Culture is not uniform.
+- **Common Tongue** is a trade/diplomacy/military lingua franca learned in schools, ports, armies, and Assembly work; it is not everyone's native mother tongue.
+- **Regional language families (practical):**
+  - Halveren/Verandel cluster: Veran (Verandel), Lirenne dialects, Markish (Nordmark), Valen (Valdoria) - related but not identical.
+  - Kesharra east: Keshari trade speech, Jaya (Jayavara), Hanic (Han) - distinct families.
+  - Vastlund: Noric common (Norhaven) + local state dialects.
+  - South/Okarune/Selvara/Ruhnmara: Okaru (Okar), Tawaric (Tawanqar), Selvaran, Ruhn - local families; port cities often bilingual.
+  - Aures (across Middle Sea): Aurelian.
+- **Rule of use:** in homeland/local scenes, local language first culturally; Common appears in school, military, inter-nation, radio, ports, airports/airfields. Documents/signs often bilingual in capitals/ports.
+- **Narration rule:** write dialogue in readable prose by default. Mark language switch only when plot-relevant (secret, insult, mistranslation, identity, ritual). Do not dump foreign words.
+- **Religion/culture diversity:** nations differ (church-led, ancestor rites, spirit-compact, secular civic, mixed). Shared fear of Hush does not erase political/cultural differences.
 ## 11. Production checklist [owner direction 2026-12-06]
 - Per chapter: read outline beat + state/summaries/knowledge/bible/rules -> draft scene-first (2000-2500) -> manual clarity/canon pass -> `check_chapter.py --strict` -> `gate.py` -> update summaries/state -> commit+push chapter+records only.
 - Do not stop between chapters except hard blocker (e.g. GitHub 403) or owner instruction. If context is full, checkpoint and continue.

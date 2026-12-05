@@ -248,5 +248,17 @@
       "limit",
       "local condition"
     ]
+  },
+  "language_rules": {
+    "common_tongue": "trade/diplomacy/military lingua franca, learned not universal native",
+    "native_languages": "distinct per nation/region; not uniform",
+    "families": {
+      "Halveren": "Veran, Lirenne dialects, Markish, Valen (related, not identical)",
+      "Kesharra": "Keshari, Jaya, Hanic (distinct)",
+      "Vastlund": "Noric + local dialects",
+      "South": "Okaru, Tawaric, Selvaran, Ruhn",
+      "Aures": "Aurelian"
+    },
+    "scene_rule": "write readable prose; mark language switch only when plot-relevant"
   }
 }

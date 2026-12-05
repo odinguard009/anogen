@@ -19,13 +19,13 @@ Block 321-325 | Beat: the embargo convoy (322, puzzle; Ysolde's [Unbind: Cathra]
 Block 326-330 | Beat: Valerius refuses his father's kill-order (330); Eden confesses in open court the rule he broke at ch 260 and his [Unbind: Evrin] is pinned at 330 (Planner builds the test, P12). Payoff: Inead returns.
 Block 331-335 | Beat: Halberg's witnesses speak; Seraphine uses Lume, lent to her at 330. Payoff: each claim is answered with one plain fact.
 Block 336-340 | Beat: Eden's silence answers a threat (336); the Emperor-reincarnation truth is forced into the open by the Tutor's testimony/trace (340). Payoff: the court hears that Eden is tied to the Emperor Melsche as reincarnation/leader of Thirteenth Vigil, not a random pretender.
-Block 341-345 | Beat: the tribunal leans to "surrender him"; the king draws Tamu at 343 ([Unbind: Orrin], his first draw in over twenty years) and refuses at 345, risking war. Payoff: Eden bows to the king for the first time.
+Block 341-345 | Beat: the tribunal leans to "surrender him"; the ward closes around Eden at 343; the king draws Tamu at 345 ([Unbind: Orrin], his first draw in over twenty years) and refuses, risking war. Payoff: Eden bows to the king for the first time.
 Block 346-350 | Beat: Theodora's findings and Lysette's Witness of the Iron King's ritual chamber carry the vote; Kaedros' first siege (350, flex). Payoff: Melsche's gift is named.
 
 Battle mix (aim): flex 312, 350; puzzle 322; strained 340-350 (no force allowed: the fight is evidence).
 Aura: 336; 345.
 Comic chapters: 303, 309, 318 (the comic beat sits inside Seraphine's Unbind test, which is typed battle), 327, 338.
-Armor: Sunward Gilt 312; Lume to Seraphine 330; the king draws Tamu 343 (Unbind), refuses at 345; none in court. Trick 38.
+Armor: Sunward Gilt 312; Lume to Seraphine 330; the king draws Tamu 345 (Unbind) and refuses; none in court. Trick 38.
 Growth: Eden says "I'm not fine" to Felix's daily question for the first time (a plain, short scene).
 
 ## Chapter lines 301-350 (expanded 2026-12-01 from the blocks above)

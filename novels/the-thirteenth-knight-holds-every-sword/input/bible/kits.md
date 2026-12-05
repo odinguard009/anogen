@@ -312,7 +312,7 @@ Rules: no permanent price, no once-only use, no mandatory hollow after-state. Un
 |---|---|---:|---:|---|---|---|
 | Duke Aldous Argentine | [Unbind: Durn] | 205 | 4 min | "Iron keeps. Iron answers. Durn." | Sevar opens; every knight in a hall is sentenced at once; pressure field widens with training | 150, 190 |
 | Lysette Maren Hollen | [Unbind: Auda] | 214 | 3 min | "Witness what was. Witness what stands. Auda." | Witness replays a whole room (last hour) in full colour; trained use sharpens detail/range | 200, 205 |
-| King Theodric IV | [Unbind: Orrin] | 343 | 7 min | "Crown by law. Law by will. Orrin." | Tamu leaves its scabbard and cuts any ward; command weight affects nearby oaths/wards | 214, 330 |
+| King Theodric IV | [Unbind: Orrin] | 345 | 7 min | "Crown by law. Law by will. Orrin." | Tamu leaves its scabbard and cuts any ward; command weight affects nearby oaths/wards | 214, 330 |
 | Clara Belmont | [Unbind: Ressa] | 226 | 5 min | "Green root, hold. Living breath, return. Ressa." | green line across a hundred steps; fallen/near-dead in range can rise/stabilize; training extends range/control | 175, 200 |
 | Rowan Tallis | [Unbind: Tirra] | 230 | 6 min | "Sun rise. Road open. Tirra." | First Light burns a wide valley/field; Hushborn lose ground; training improves focus and reduces friendly glare | 200, 220 |
 | Felix Ashgrove | [Unbind: Vant] | 238 | 4 min | "Path seen. Breath still. Vant." | Trail shows every path through a city/field; Murk and [Nera] act as one; training extends tracking clarity | 150, 220 |

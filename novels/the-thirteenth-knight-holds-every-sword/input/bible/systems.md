@@ -662,7 +662,7 @@ Mana is the planet's fuel. It rises from the deep core through **veins** of rock
 | Street lamps, bulbs | Mana lamps are the ordinary light (the old fuels are gone) | n/a |
 | Cars, buses, trucks | Mana-engine cars, buses and trucks; a full charge lasts a day's drive | n/a |
 | Trains, trams, lifts | Trains on veinline; trams on spurs; elevators in concrete buildings | n/a |
-| Aircraft | Few, mana-fuelled, short range (Air Cavalry also flies griffons) | Charge weight: a stone big enough for a long flight is too heavy; wings need rest at a well-stop every few hundred miles. So aircraft are a rich man's or a general's tool |
+| Heavy mana-aircraft | Few, mana-fuelled, long-range transport/recon (military/civil pilots; Air Cavalry also uses flight-spirit knights) | Mana turbulence/mana disaster makes aircraft under 30 tons unsafe; heavy craft need airfields, manifests, stable mana weather, and route clearance. | No jets and no fighter-combat aircraft yet; the sky belongs to flight-spirit cavalry and slow heavy mana craft |
 | Rockets, satellites | None | Propellant is powder-like and mana fouls it; no one has a clean fuel. Radio runs on bellwire relays and towers instead of satellites |
 | Telephone and exchange | Telephone exchange and handset; calls run on bellwire | n/a |
 | Telegraph, pager, mail | **Bellwire** is the long wire that carries alarms and news; ordinary post by truck and train | n/a |
@@ -688,7 +688,7 @@ Mana is the planet's fuel. It rises from the deep core through **veins** of rock
 | Swords, shields, lances, axes | Aura turns a fast light slug but not a slow heavy blade; a knight's blade works where a rifle does not (systems.md aura rules). Knights carry mana-lock rifles AND blades |
 | Crossbows (Aurelis crossbow-mage legions) | A bolt is slow and heavy and passes aura, and needs no powder, so it works inside a mana field; a mage charges the bolt |
 | Horses, mules, riding peoples (Mansakar, Tawanqar riders) | Where no veinline runs (highlands, steppe) a charge costs more than fodder, and mountain goat tracks stop trucks. Horses are never the army's transport on roads with veinline |
-| Griffon couriers for the king's writs (Air Cavalry) | A writ is a sealed paper that must not be copied; bellwire can be read at every relay and is cut by a Choir. A griffon crosses the Pale, where no vein road runs, faster than a truck |
+| Flight-spirit couriers for the king's writs (Air Cavalry) | A writ is a sealed paper that must not be copied; bellwire can be read at every relay and is cut by a Choir. A flight-spirit courier crosses rough ground/Pale edges where no vein road runs, faster than ground convoy and carries the sealed pouch in a knight's hand. | Flight spirits are few and cannot cross a Hush-storm or land in a Choir field; a car can be sent on every road |
 | Siege engines at the Wall | Mana-engine siege tractors and ram-trucks (wheeled, heavy, slow) are the Ashen Crowns' answer to ward walls; the Wall's wards are built to stop them |
 | Heralds, banners, horns | Ceremony and the Valkyrie court (Heaven Gate, outside Verandel's era); in the field, bellwire sigils and radio carry orders |
 | Letters, sealed orders, ink | Paper cannot be tapped; the king's writ must be paper |

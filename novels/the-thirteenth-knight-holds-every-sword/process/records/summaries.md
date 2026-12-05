@@ -524,3 +524,7 @@ hook: threat | open: three missing keys (service/side/cellar); inward-badge shou
 ## Ch 130 - Pigeon
 Wed 12 Jan, PR 114. Missing keys investigated. Usher blames runner "Bram" who never existed (actually a grey pigeon). All six doors counted locked; keys still missing. Seraphine finds blank card with no number on bench.
 hook: reversal | open: three missing keys (service/side/cellar) possibly copied; blank no-number card; inward-badge network; claimant identity; cellar crack under delegates table; weak bracket/service side; temporary servant; sealed doors; Han/Valerius suspicion; House Merrow marked-cup scheme; upper-hall seam; Vesk/doors; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker
+
+## Ch 131 - Thirteen
+Thu 13 Jan, PR 114. Sitting opens: Rowan/Clara guard north door. Thirteen delegates at table over weak bracket. Valerius-Ishani V0 (memo spar, Saravant delegation table). Eden keeps counts in head. Merrow asks usher to seal doors twice.
+hook: threat | open: doors sealed twice on Merrow's request; three missing keys possibly copied; blank no-number card; cellar crack under delegates table; weak bracket/service side; temporary servant; inward-badge network; claimant identity; Han/Valerius suspicion; House Merrow marked-cup scheme; upper-hall seam; Vesk/doors; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker

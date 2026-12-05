@@ -324,3 +324,11 @@ hook: reversal | open: police/Vigil collision | debts: none | knows: Vigil team 
 ## Ch 70 - Threshold
 Saturday 3 Apr. Warehouse entry: Eden uses [Shadow Step] at threshold shadow to remove three crates. Watchman shows grey seam graft. Lady Hollen's police team enters front as alarm risk rises.
 hook: reversal | open: will police/Vigil clash; watchman alarm | debts: three crates removed | knows: Eden/Felix/Vesk inside; Lady Hollen entering | first-use: [Shadow Step]
+
+## Ch 71 - Two Raids
+Monday 5 Apr. Warehouse raids collide: Lady Hollen's police sweep while Eden/Vesk/Felix are inside. Crate bursts burns clerk's hand. Felix uses [Long Trail] to hit fleeing grafted watchman around corner. Vigil and police each leave with half evidence; no one sees Eden.
+hook: reveal | open: grey seam inside dead Ember arm; split evidence | debts: evidence partially secured | knows: Lady Hollen knows someone else was there; Eden has half crate | first-use: [Long Trail]
+
+## Ch 72 - The Seam
+Tue-Fri 6-9 Apr. Eden examines dead Ember's arm seam: not metal/thread, moves toward lamp light. He records fact without naming it. Crate bears Kell's stamp.
+hook: reveal | open: what seam is; Kell link hardens | debts: none | knows: Eden/Vesk/Felix observe seam behavior | first-use: none

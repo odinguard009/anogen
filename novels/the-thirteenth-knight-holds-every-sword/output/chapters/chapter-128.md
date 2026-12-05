@@ -1,58 +1,44 @@
 # Chapter 128: New Hat
 
-Rowan figured it out on a Monday.
+Rowan understood on a Monday morning, which was late even for him.
 
-Not because someone told him.
+It did not happen because someone told him.
 
-Because he finally looked.
+It happened because he finally looked.
 
-It happened in the yard.
+Morning drills had ended and the yard had broken into its usual loose noise. Wooden swords went back to racks. People argued about footwork they had not done well. Someone laughed too loudly near the water barrel and got shoved for it.
 
-Morning drills were over. People were putting away wooden swords and laughing too loud.
+Eden sat on the bench with a cup in his hands. Felix was beside him, talking through a piece of bread about whether cheese counted as breakfast or a decision.
 
-Eden sat on the bench with water.
-
-Felix was beside him, talking about bread again.
-
-Rowan stood near the rack.
+Rowan stood by the rack with his shield still on his back.
 
 He was looking across the yard.
 
 At Lysette.
 
-Eden saw it happen.
+Eden saw the moment it landed.
 
-The moment.
+Rowan's face changed by a small, painful degree. No drama. No grand discovery. Just the look of a door opening after someone had been leaning on it for a long time.
 
-Rowan's face changed.
+Lysette was talking to Clara near the steps. Her band was straight. Her shoulders were straight. She laughed once at something Clara said, a real laugh, quick and soft.
 
-Not big.
+Then Rowan took one step in her direction.
 
-Just a small shift.
+And she turned away.
 
-Like a door opening late.
+Not sharply. Not rudely.
 
-Lysette was talking to Clara.
+Just enough.
 
-Her band was straight.
+Enough to make room where there used to be none.
 
-Her posture was straight.
+Rowan stopped.
 
-Her face was turned away.
+The shield strap creaked when he shifted his weight.
 
-Not from Clara.
+Eden looked down at his cup.
 
-From Rowan.
-
-Rowan saw it.
-
-He went very still.
-
-Eden looked down at his water.
-
-Felix kept talking.
-
-"—and if you put cheese on it, that's not breakfast, that's a decision—"
+Felix kept talking. "—and if you melt it, that changes the category completely, because then it's—"
 
 "Felix," Eden said.
 
@@ -62,33 +48,19 @@ Felix kept talking.
 
 Felix followed Eden's eyes.
 
-Saw Rowan.
+He saw Rowan.
 
-Saw Lysette.
+He saw Lysette.
 
-"Oh," Felix said.
+"Oh," he said.
 
-He went quiet.
+The bread stayed in his hand. He did not finish the sentence.
 
-That was rare.
+Rowan came over.
 
-Rowan walked over.
+He sat down hard on the bench, as if his legs had made the decision without him.
 
-He did not walk like Rowan.
-
-No bounce.
-
-No grin.
-
-He sat down on the bench.
-
-Hard.
-
-Eden waited.
-
-Felix waited.
-
-Rowan looked at his hands.
+He looked at his hands.
 
 "I think I'm slow," he said.
 
@@ -96,51 +68,17 @@ Felix opened his mouth.
 
 Eden gave him a look.
 
-Felix closed his mouth.
+Felix closed it.
 
 "Why?" Eden asked.
 
-Rowan looked across the yard again.
+Rowan looked back across the yard.
 
-Lysette was laughing at something Clara said.
+Lysette was listening to Clara now, head tilted, pen already in her hand though no one had asked her to record anything.
 
-Small laugh.
+"She's been not looking at me," Rowan said.
 
-Real.
-
-She looked nice when she laughed.
-
-Rowan's face did something painful.
-
-"She's been not looking at me," he said.
-
-Eden said nothing.
-
-Rowan kept going.
-
-"I asked her if her frown was a new hat last week," he said.
-
-Felix blinked.
-
-"What?"
-
-"She looked annoyed. I thought maybe it was a hat thing."
-
-"What did she say?"
-
-"She said no, it is her face."
-
-Felix made a sound.
-
-Eden closed his eyes.
-
-"Rowan," he said.
-
-"I know."
-
-"That was bad."
-
-"I know now." 
+The sentence was clumsy. The truth in it was not.
 
 "Yes," Eden said.
 
@@ -154,9 +92,31 @@ Rowan nodded.
 
 "Long time," he said.
 
-He rubbed his face.
+He rubbed both hands over his face.
 
-"I'm an idiot."
+"I asked her last week if her frown was a new hat," he said.
+
+Felix blinked. "What?"
+
+"She looked upset. I thought maybe it was a hat thing."
+
+"What did she say?"
+
+"She said no, it was her face."
+
+Felix made a sound that wanted to be a laugh and didn't quite become one.
+
+Eden closed his eyes for a moment.
+
+"Rowan," he said.
+
+"I know."
+
+"That was bad."
+
+"I know now."
+
+Rowan dropped his hands. "I'm an idiot."
 
 "Yes," Felix said.
 
@@ -164,75 +124,45 @@ Eden elbowed him.
 
 "Ow," Felix said.
 
-Rowan laughed once.
-
-No humour in it.
+Rowan laughed once. There was no humour in it.
 
 "I didn't see it," he said.
 
-"No," Eden said.
+"No."
 
 "I should have."
 
 "Maybe."
 
-Rowan was quiet.
+The maybe was honest. It was also useless.
 
-Then he stood up.
+Rowan stood up.
 
 "Where are you going?" Felix asked.
 
 "To talk to her."
 
-Eden looked up.
-
-"Rowan."
+Eden looked up. "Rowan."
 
 "It's fine."
 
 It was not fine.
 
-But Eden let him go.
+Eden let him go anyway.
 
-Some things a person had to do badly by themselves.
+Some things had to be done badly by the person who owed them.
 
-Rowan walked across the yard.
+Rowan crossed the yard.
 
-Lysette saw him coming.
+Lysette saw him coming. Eden watched the change in her shoulders, small and immediate, like a person bracing for weather.
 
-Eden saw her see.
+Clara saw it too. She stepped away before Rowan arrived.
 
-Her shoulders changed.
+Rowan stopped in front of Lysette.
 
-Just a little.
+He said something.
 
-That was enough for today.
-
-Tomorrow would bring something else.
-
-It always did.
-
-But today was done.
-
-Eden walked back to the dorm with the noise of the yard behind him.
-
-He could still hear Rowan laughing.
-
-Good.
-
-That sound was worth keeping.
-
-He kept it with the other good small things he still had.
-
-Rowan stopped in front of her.
-
-Clara stepped back.
-
-Smart.
-
-Rowan said something.
-
-Eden could not hear it.
+Eden could not hear the words from the bench. He could hear the care in them anyway. Rowan, when he meant something, had no polish.
 
 Lysette listened.
 
@@ -240,39 +170,23 @@ Her face stayed calm.
 
 Rowan said one more thing.
 
-One sentence.
-
-He looked like he meant it.
-
-Lysette looked at him.
-
-For a while.
+Lysette looked at him for a while.
 
 Then she looked away.
 
 She did not answer.
 
-Rowan stood there.
-
-The yard moved around him.
-
-People laughing.
-
-Swords clacking.
-
-Normal morning.
+The yard moved around them. Swords on racks. Boots on stone. Someone calling for water. The morning went on because mornings did not stop for this kind of hurt.
 
 Rowan nodded once.
 
-He came back.
-
-He sat down.
+He came back to the bench and sat down.
 
 He looked at the ground.
 
 "She didn't say anything," he said.
 
-"No," Eden said.
+"No."
 
 "I said I was sorry."
 
@@ -282,27 +196,39 @@ Eden waited.
 
 Felix looked at his shoes.
 
-Eden looked at the yard.
+The honesty of it was hard to sit beside.
 
-Rowan took a breath.
+Eden had no comfort that would not sound cheap.
+
+He knew what it was to carry something too late. He knew what it was to understand a thing only after it had already changed shape. That did not give him the right words. It only made him quiet.
+
+Felix, for once, stayed quiet too.
+
+The three of them sat on the bench while the yard carried on around them.
+
+After a while Rowan breathed out through his nose.
+
+"She's really something," he said.
+
+It was not a complaint.
+
+Not a plea.
+
+Just the truth, finally said in the right direction.
+
+"Yes," Eden said.
+
+Rowan nodded.
 
 "Okay," he said.
 
 It was not okay.
 
-But it was honest.
+It was what he had.
 
-That was something.
+Later, by the water pump, Eden heard Rowan ask Clara the question he had probably been carrying all the way across the yard.
 
-Later, Rowan found Clara by the water pump.
-
-Eden was close enough to hear.
-
-He did not mean to be.
-
-He just was.
-
-Rowan said, "Clara."
+"Clara?"
 
 "Yes?"
 
@@ -310,65 +236,77 @@ Rowan said, "Clara."
 
 Clara looked at him.
 
-She was kind.
+She could have made it gentle. She could have made it funny.
 
-She could have laughed.
-
-She didn't.
+She chose honest.
 
 "Yes," she said.
 
 Rowan nodded.
 
-"Okay," he said.
+"Okay."
 
-Clara handed him the water bucket.
+Clara handed him the bucket.
 
 "Carry this," she said.
 
-Rowan carried it.
+He carried it.
 
-It helped.
+Sometimes that was all help looked like.
 
-Eden walked away.
+Eden stayed by the pump after Rowan left.
 
-At lunch Rowan sat beside Clara.
+He should have gone back to drills. Instead he watched the yard through the line of hanging cloaks and let the noise settle.
 
-Not across from Lysette.
+He had known, of course. He had seen it in the way Lysette stopped looking. In the way Rowan kept offering easy warmth to the wrong place. In the way Clara stood close to Rowan without asking for anything.
 
-Beside Clara.
+Knowing had not made this moment easier.
 
-He did not look at Lysette.
+It only meant he had arrived here before Rowan did.
+
+At lunch Rowan sat beside Clara, not across from Lysette.
 
 Lysette did not look at him.
 
-The table was loud anyway.
+He did not look at her.
 
-Felix talked.
+The table was loud anyway. Felix talked. Clara told him to stop talking. Felix took this as encouragement.
 
-Valerius complained.
+Eden ate and watched the shape of the group settle around the bruise.
 
-Seraphine said nothing.
+It was not a clean shape.
 
-Eden ate.
+Rowan laughed at Felix's jokes a beat late. Clara passed him salt before he asked. Lysette kept her eyes on her plate and her posture perfect.
 
-Normal.
+No one named what had happened.
 
-Almost.
+Maybe that was mercy. Maybe it was cowardice. Maybe both.
 
-After lunch Lysette passed Eden in the corridor.
+When Lysette stood to return her tray, Rowan rose too, out of habit.
 
-She stopped.
+He realized it halfway up.
+
+He sat down again.
+
+Clara said something about the bread being stale and gave him a reason to look at her instead.
+
+Rowan took it.
+
+Eden watched Lysette leave the hall.
+
+She did not look back.
+
+The door swung shut behind her and the noise of the room rushed in at once to fill the empty space she had left behind.
+
+After lunch Lysette caught Eden in the corridor outside the records room.
 
 "Was it bad?" she asked.
 
-Eden looked at her.
+"He's okay," Eden said.
 
-"He's okay," he said.
+She nodded.
 
-Lysette nodded.
-
-Her face was careful.
+Her face was careful in the way paper was careful when it had been folded too many times.
 
 "He said sorry," she said.
 
@@ -380,35 +318,35 @@ Her face was careful.
 
 Lysette looked at the wall.
 
-"He's not slow," she said. "He's just... Rowan."
+"He's not slow," she said. "He's just Rowan."
 
-The way she said it was soft.
-
-Soft was worse.
+The softness in it hurt more than anger would have.
 
 Eden said nothing.
 
-Lysette walked away.
+Lysette adjusted the strap of her ledger and walked away.
 
-Her band was straight.
+Eden watched her go.
 
-Her back was straight.
+He had seen her carry worse things with the same straight back. Records. Duty. Secrets that were not hers to put down.
 
-Everything about her was straight.
+This was smaller.
 
-Eden went to class.
+It still left a mark.
 
-The afternoon was drills.
+He wondered, briefly and uselessly, if there was any version of this where no one got hurt.
 
-Rowan hit the post hard.
+There wasn't.
 
-Again.
+Some people noticed too late. Some noticed early and could do nothing with it. Some stood in the middle and watched both.
 
-Again.
+He went back to class.
 
-Clara watched.
+The lesson passed over him in pieces. Dates. Names. A map he did not remember. When the bell rang he had written one line and underlined it twice without meaning to.
 
-"Easy," she said.
+In the afternoon Rowan hit the practice post until Clara took the wooden sword from his hand.
+
+"Enough," she said.
 
 "I'm fine."
 
@@ -416,654 +354,120 @@ Clara watched.
 
 "It deserves it."
 
-Clara took the sword from him.
+Clara did not smile.
 
-"Enough," she said.
+"Enough," she said again.
 
-Rowan stood there.
+Rowan breathed hard, then nodded.
 
-Breathing.
+"Okay."
 
-Then he nodded.
+He said that word a lot that day.
 
-"Okay," he said.
+The next morning he came to breakfast quiet.
 
-He was saying that a lot today.
+For Rowan, quiet was not a mood. It was a symptom.
 
-Eden trained beside Felix.
+He ate his porridge without stealing Felix's bread. He answered one question in class and got it wrong. He did not look at Lysette. Lysette did not look at him.
 
-Felix did not make a joke.
+The absence took up space at the table.
 
-Not one.
+Clara noticed first. She always did.
 
-That was how Eden knew Felix understood.
+She set a cup of water beside Rowan's hand during drills and did not make a speech about it.
 
-Some things didn't need words.
-
-Some things needed silence and a post to hit.
-
-The day ended.
-
-The yard emptied.
-
-Eden sat on the steps.
-
-Rowan came out.
-
-He sat down.
-
-No words.
-
-They sat.
-
-The sky went orange.
-
-Then grey.
-
-Rowan said, "She's really something."
-
-Eden said, "Yes."
-
-Rowan nodded.
-
-That was all.
-
-It was enough.
-
-The bell rang.
-
-They went in.
-
-The next morning Rowan was quiet.
-
-That was wrong.
-
-Rowan was never quiet.
-
-He ate his porridge without talking.
-
-He didn't steal Felix's bread.
-
-He didn't ask dumb questions.
-
-Felix looked at Eden.
-
-Eden looked at Felix.
-
-Clara sat down with her tray.
-
-She looked at Rowan.
-
-"You're quiet," she said.
-
-"Thinking," Rowan said.
-
-Clara and Felix both stared.
-
-"Don't do that," Felix said.
-
-"Do what?"
-
-"Think. It doesn't suit you."
-
-Rowan almost smiled.
-
-Almost.
-
-Eden pushed his bread toward him.
-
-Rowan took it.
-
-He ate.
-
-That was something.
-
-In class Rowan sat still.
-
-He answered one question.
-
-Wrong.
-
-But he answered.
-
-Lysette sat two rows ahead.
-
-She did not turn around.
-
-Rowan did not look at her.
-
-Eden watched them both not looking.
-
-It was exhausting.
-
-At break Rowan went outside.
-
-Eden followed.
-
-He found him by the wall.
-
-Just standing.
-
-Looking at nothing.
-
-"You okay?" Eden asked.
-
-"Yes."
-
-"No."
-
-Rowan kicked the wall.
-
-Soft.
-
-"She was kind about it," he said.
-
-"Yes."
-
-"That makes it worse."
-
-Eden knew.
-
-Kind was harder than angry.
-
-Angry you could push against.
-
-Kind just sat there.
-
-"She didn't laugh," Rowan said.
-
-"No."
-
-"She could have."
-
-"Yes."
-
-Rowan nodded.
-
-"She's good," he said.
-
-"Yes."
-
-He said it simply.
-
-No drama.
-
-Just a fact.
-
-Eden respected that.
-
-"Come on," Eden said.
-
-"Where?"
-
-"Drills."
-
-"I hate drills."
-
-"I know."
-
-They went.
-
-Rowan drilled badly.
-
-Worse than usual.
-
-Okoru yelled at him.
-
-Rowan took it.
-
-No jokes.
-
-No grins.
-
-Just did it again.
-
-Okoru yelled less the second time.
-
-Progress.
-
-After drills Clara found Rowan.
-
-She gave him water.
-
-She didn't say anything about the morning.
-
-She just stood there.
-
-Rowan drank.
+Rowan looked at the cup as if he had forgotten people did things like that.
 
 "Thanks," he said.
 
+"Drink," Clara said.
+
+He drank.
+
+After drills he stayed behind to rack the shields.
+
+Clara stayed too.
+
+Eden saw them from the walkway. Rowan lifted the shields one by one. Clara checked the straps and set the damaged ones aside.
+
+They worked without talking much.
+
+It suited them.
+
+Rowan said something and Clara answered with a small shake of her head. He tried again. She handed him a strap. He took it.
+
+No drama.
+
+No confusion.
+
+Just two people who knew how to stand near each other without making a claim on it.
+
+Eden looked away before the looking became its own kind of intrusion.
+
+By evening Rowan was quieter. Not gone. Not broken. Just quieter, as if something inside him had finally sat down.
+
+Eden and Felix left the yard together when the lamps were lit.
+
+Felix kicked a pebble along the path.
+
+"He'll be okay," Felix said.
+
 "Yes."
-
-They stood.
-
-Not awkward.
-
-Just quiet.
-
-Eden watched from the bench.
-
-Some people knew how to be there.
-
-Clara did.
-
-She always had.
-
-That evening the circle ate together.
-
-The table was loud again.
-
-Felix made a joke.
-
-A bad one.
-
-Rowan laughed.
-
-Real laugh.
-
-Small.
-
-But real.
-
-Lysette looked up.
-
-Just once.
-
-She saw him laugh.
-
-She looked back down.
-
-Her face did something Eden couldn't read.
-
-Then it was gone.
-
-Eden ate his food.
-
-The world kept moving.
-
-Hearts broke slow.
-
-They healed slow too.
-
-He knew that.
-
-He had proof.
-
-The meal ended.
-
-Chairs scraped.
-
-People left.
-
-Rowan stayed.
-
-He helped Clara stack bowls.
-
-She let him.
-
-Eden walked out with Felix.
-
-Felix said nothing for a long time.
-
-Then he said, "He'll be okay."
-
-"Yes," Eden said.
 
 "She's okay too."
 
 "Yes."
 
-"Nobody died."
+Felix nodded, satisfied with the answer and maybe with the world for not getting worse than this.
 
-"No."
+They walked on.
 
-Felix nodded.
+The yard behind them was settling into evening. The practice posts cast long shadows. Someone was laughing near the barracks, bright and unbothered.
 
-"Good," he said. "I hate when people die."
+Eden thought of Rowan's face when he said *she's really something*.
 
-Eden looked at him.
+There had been no bitterness in it.
 
-Felix's face was half joking.
+That mattered.
 
-Half not.
+People could survive being wrong about love. It was harder when they turned mean to make the wrongness easier to carry.
 
-"Yeah," Eden said.
+Rowan had not turned mean.
 
-They walked.
+He had just seen.
 
-The night was cold.
+At the dorm steps Felix stopped and looked back once.
 
-The yard was empty.
+"Do you think she'll ever..." He left the rest in the air.
 
-Some things ended without breaking.
+Eden shook his head.
 
-Some things just changed shape.
+"I don't know," he said.
 
-Rowan would learn that.
+It was the only honest answer.
 
-Eden already had.
+Felix accepted it.
 
-He knew what it was to notice something too late.
+Inside, the corridor was warm and smelled of lamp oil and old wood. Someone had left a wet cloak on the stair rail. Two first-years ran past laughing, got told off by no one, and kept running.
 
-He knew what it was to carry something without a name for it.
+Normal life, still happening.
 
-Rowan's version was simpler.
+That was the strange mercy of school. It did not stop for one person's understanding. It made room for it, then kept moving.
 
-Cleaner.
+Eden went to his room.
 
-That was good.
+He sat on the edge of the bed and unlaced his boots slowly. The day had left no blood, no alarms, no broken walls. Just a bruise in a place no one could point to.
 
-Simple pain healed better.
+Some hurts did not break anything.
 
-The next day Rowan asked Clara to train with him.
+They just changed where people stood.
 
-She said yes.
+The hard part was learning to stand there without making it worse.
 
-They worked the shield line together.
+Eden lay back and looked at the dark ceiling.
 
-Rowan held the strap.
+Tomorrow the hall would want him again. The gates, the lists, the doors.
 
-Clara hit the mark.
+Tonight, at least, the only thing broken was a feeling someone had finally named for himself at last.
 
-Again.
-
-Again.
-
-Rowan grinned when she got it right.
-
-"Again," he said.
-
-Clara rolled her eyes.
-
-But she went again.
-
-Eden watched from across the yard.
-
-Felix stood beside him.
-
-"They're fine," Felix said.
-
-"Yes."
-
-"You worried?"
-
-"No."
-
-Felix looked at him.
-
-"Liar."
-
-Eden didn't answer.
-
-He was worried.
-
-Not about Clara.
-
-Clara was stone.
-
-She would be fine.
-
-He was worried about Rowan.
-
-Rowan felt things big.
-
-Big feelings were heavy.
-
-But heavy things could be carried.
-
-Rowan was strong.
-
-He would carry it.
-
-Lysette walked past the yard.
-
-She did not stop.
-
-She did not look.
-
-But her step slowed.
-
-Just for one beat.
-
-Eden saw it.
-
-Felix saw it too.
-
-Neither said anything.
-
-Some things were not theirs.
-
-The week went on.
-
-Rowan stopped being quiet.
-
-He came back loud.
-
-Different loud.
-
-A little less careless.
-
-A little more aware.
-
-When Lysette spoke, he listened.
-
-He didn't stare.
-
-He didn't push.
-
-He just listened.
-
-That was new.
-
-Eden noticed.
-
-Clara noticed.
-
-Lysette noticed too.
-
-She didn't say anything.
-
-But one day she passed Rowan a cup of water during drills.
-
-No words.
-
-Just the cup.
-
-Rowan took it.
-
-"Thanks," he said.
-
-Lysette nodded.
-
-That was it.
-
-Small.
-
-But not nothing.
-
-Eden saw it from the bench.
-
-He looked away.
-
-Felix nudged him.
-
-"Progress," Felix said.
-
-"Maybe."
-
-"You're so hopeful."
-
-"Shut up."
-
-Felix laughed.
-
-The yard noise rose around them.
-
-Swords. Shouts. Feet on stone.
-
-Normal.
-
-Eden breathed it in.
-
-The clock was gone.
-
-The crowd was gone.
-
-The name had stopped being shouted.
-
-For now.
-
-There was always a for now.
-
-But today the sun was out.
-
-Rowan was laughing.
-
-Clara was rolling her eyes.
-
-Lysette was writing in her notebook.
-
-Felix was talking with his mouth full.
-
-Eden sat on the bench.
-
-He watched them.
-
-This was the thing he was protecting.
-
-Not the hall.
-
-Not the name.
-
-This.
-
-Stupid lunch. Bad jokes. Slow healing.
-
-He would take it.
-
-He stood up.
-
-Felix looked at him.
-
-"Where?"
-
-"Water."
-
-"Bring me some."
-
-"No."
-
-"Rude."
-
-Eden walked to the pump.
-
-He filled a cup.
-
-He drank.
-
-The water was cold.
-
-The yard was loud.
-
-The day was ordinary.
-
-He let it be ordinary.
-
-That was enough.
-
-He came back to the bench.
-
-Felix was gone.
-
-Rowan sat there instead.
-
-He looked tired.
-
-Not bad tired.
-
-Just full.
-
-"Hey," Rowan said.
-
-"Hey."
-
-Rowan looked at the yard.
-
-"She's not mad," he said.
-
-"No."
-
-"Just done."
-
-"Maybe."
-
-Rowan nodded.
-
-"I can live with that," he said.
-
-Eden looked at him.
-
-"Can you?"
-
-Rowan thought.
-
-"Yeah," he said. "I don't get to pick how she feels. I just get to not be worse."
-
-Eden blinked.
-
-That was... not stupid.
-
-"That's good," he said.
-
-"Clara said it."
-
-"Still good."
-
-Rowan smiled.
-
-Small.
-
-Real.
-
-He stood up.
-
-"Coming?"
-
-"In a minute."
-
-Rowan went.
-
-Eden sat alone.
-
-The bench was warm from sun.
-
-The sky was clear.
-
-He thought about slow things.
-
-Slow healing.
-
-Slow people.
-
-Slow understanding.
-
-He was slow too.
-
-In different ways.
-
-He stood.
-
-The day was still going.
-
-He went to catch up.
-
-Rowan was already laughing at something Felix said.
-
-Good.
-
-Loud again.
-
-Eden let himself smile.
-
-Just a little.
+That would have to be enough for tonight, at least for now too.

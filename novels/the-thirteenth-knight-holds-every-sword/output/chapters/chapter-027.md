@@ -1,257 +1,146 @@
-# Chapter 27: Paper
+# Chapter 27: Rank Eight
 
-The morning paper came out of a mana press in the lower city, warm to the touch and smelling of ink and hot metal.
+> "A number can hide a person. That is sometimes the point." - academy board clerk
 
-Eden bought one from the box at the academy gate and read it while he walked. The front page had the Ball in big letters. **ATRIUM ATTACK: TERRORISTS SEIZED HALL.** Below that, smaller: *Police restore order. Unknown knight seen in smoke.*
+The morning paper blamed the Vigil.
 
-He kept walking.
+Eden read it in the east corridor while students passed around him with cups and sleep-rough voices. The mana press ink was still sharp on the page.
 
-The second column was worse. *VIGIL LAWLESSNESS?* it asked, like a question that had already decided its answer. The writer said masked men fighting masked men was no kind of safety. The writer said the people of Halewick deserved to know who had cut through the glass roof and left bodies on the marble. The writer used the word *lawlessness* twice in three lines.
+LANTERN BALL SAVED BY CROWN POLICE.
+VIGIL LAWLESSNESS ENDANGERS STUDENTS.
 
-Eden folded the paper and kept it under his arm.
+There was a drawing of the broken atrium and no drawing of the dark shape in the smoke.
 
-The dining hall was loud with it. Everyone had a copy. Everyone had a theory. Felix was reading over Clara's shoulder, pointing at a line and shaking his head. Seraphine was telling anyone who would listen that the chandelier had fallen sideways, which it hadn't.
+A column lower on the page carried a different name.
 
-Rowan sat at the end of the table, quiet. He looked at Eden when Eden sat down, then looked away.
+Hollen.
 
-Valerius did not look at him at all.
+Eden read the line twice.
 
-He sat two tables over with his back straight and his food untouched. When Eden passed behind him, Valerius's shoulders went stiff. He didn't turn. He didn't speak. He just sat there like Eden was a draft from a window someone had forgotten to close.
+"...recalling the Hollen affair of PR 110, a matter the house has since put to rest..."
 
-Eden sat down and opened the paper again.
+No detail. No charge. Just the kind of sentence that knew where to cut.
 
-The back page had the sports results. He looked at them without reading, his eyes moving over scores and names until they stopped.
+Lysette came down the corridor with her Committee band on her sleeve.
 
-A small column near the bottom. Police notices. Three lines of grey print.
+She saw the paper in Eden's hands.
 
-*Police inquiry reopened into the Hollen affair of PR 110. No new details released.*
+For a moment her face did nothing.
 
-Eden read the year twice.
+Then she took the paper, folded it once, folded it again, and tucked it under her arm.
 
-PR 110. Two years ago. Hollen.
+"Old ink," she said.
 
-His stomach went cold. He counted his pulse without meaning to, the way he counted bells. One, two, three, four, too fast. He pressed his thumb against the edge of the table and made himself breathe.
+Her voice was steady.
 
-Across from him, Lysette Hollen reached for the paper.
+Her fingers were not.
 
-She pulled it toward her, read the column, and her face didn't change. That was how he knew it hit. She folded the paper once, clean and flat, and put it beside her tray.
+Eden felt his stomach go cold. He counted his pulse without meaning to.
 
-"The sports score is wrong," she said.
+One. Two. Three. Four.
 
-Eden looked at the top of the page. *Home team 3, visitors 2,* it said. He knew for a fact the home team had lost that match. Everyone knew.
+Too fast for morning.
 
-"Yes," he said.
+Lysette walked on before he could answer.
 
-"They got the score wrong and put it next to a police notice." She picked up her spoon. "That's the mana press for you."
+Valerius did not walk on.
 
-She ate her breakfast. Her hand was steady. She didn't look at the paper again.
+He stood at the far end of the hall with two classmates and looked straight at Eden.
 
-Eden didn't ask. He sat with the cold in his stomach and the wrong score in his eyes and said nothing.
+Eden met his eyes.
 
-***
+Valerius's gaze dropped to Eden's hands, then back to his face.
 
-Finals week came down on the academy like rain.
+He said nothing.
 
-Monday was written exams. Eden sat in the big hall with two hundred other students, a pen in his hand, and a paper full of questions he could answer in his sleep. He didn't. He answered them at the pace of a good student, not a perfect one. He left two small mistakes on purpose, checked his work twice like he cared, and turned it in early but not too early.
+When Eden passed, Valerius turned away.
 
-"How'd it go?" Felix asked outside.
+That silence was louder than the paper.
 
-"Fine," Eden said.
+Finals week swallowed the rest.
 
-"Fine is what people say when they failed or cheated."
+Written exams in cold rooms. Practical checks on the yard. Mana theory questions that asked for neat answers and punished clever ones.
 
-"Or when it was fine."
+Eden gave them neat answers.
 
-Felix narrowed his eyes. "Suspicious."
+Not too neat.
 
-Tuesday was forms. Eden moved through the yard with the other students, blade work clean, footwork plain. Okoru walked the lines, correcting hands, kicking feet into place. He passed Eden twice without saying anything, which was either a good sign or a bad one.
+He missed one question he knew. He solved another the slow way. He kept his shield work clean and ordinary.
 
-Wednesday was sparring. Eden drew a third-year he didn't know. The boy was fast, aggressive, and angry about something. Eden let him push for the first minute, gave ground, took the hits on his guard, and waited. The boy overcommitted on a lunge. Eden stepped aside, tapped his ribs twice, and stepped back. He lost the match on points by one. The third-year looked satisfied. Eden looked tired. Okoru looked at him for half a second too long.
+Lysette sat three rows ahead in the written hall, back straight, pen moving.
 
-After the match, Seraphine found him by the water barrel.
+Rowan chewed his knuckle during tactics and still passed.
 
-"You lost on purpose," she said.
+Felix finished early and spent the rest of the time drawing a cat in the margin.
 
-"I lost by one point."
+Clara came out of healing practical with ink on her fingers and relief on her face.
 
-"That's what losing on purpose looks like when you're trying to be polite about it."
+Seraphine declared she had charmed the exam into mercy.
 
-"You're imagining things."
+The board went up on Friday.
 
-"I imagine a lot of things. Some of them are right." She handed him a cup. "You look like you didn't sleep."
+Students crowded the hall before the clerk had even stepped away.
 
-"I slept."
+Rowan pushed through first, because Rowan always pushed through first.
 
-"Badly, then. You have the face."
+"Seventh!" he shouted. "I moved up!"
 
-"What face?"
+Clara found her name and smiled.
 
-"The face you have when you're pretending everything is fine." She looked at him. "It's not a good face. Work on it."
+Lysette's finger stopped on her own.
 
-She walked away before he could answer.
+"Third," she said.
 
-Thursday was live drills in the yard, with Okoru watching from the side like a man judging cattle. Dirt, shouting, the crack of practice blades. Eden took third in the live drill without making it look like he could have taken first. He tripped once on purpose. It was a small trip. It cost him a point. It bought him nothing anyone could see.
+It sounded like she was angry at the number for not being second.
 
-"You're sandbagging," Felix muttered as they walked off the field.
+Felix whistled. "Fifth. Beautiful. I will never study again."
 
-"I'm tired."
+"You will," Lysette said.
 
-"You're never tired. You're like a brick. Bricks don't get tired."
+Seraphine found hers and made a satisfied noise.
 
-"Bricks don't talk either."
+Eden waited until the crowd thinned.
 
-"That's fair."
+The list was long. Year Five names in black ink.
 
-Valerius still didn't speak to him.
+He found his near the middle.
 
-In the yard on Thursday, they ended up paired for a footwork drill. Valerius moved through the steps with perfect form and perfect silence. His eyes never met Eden's. When the drill ended, he turned and walked away before Okoru could say anything.
+WREN, EDEN. Year 5. **[Knight]**. Rank 8.
 
-"He'll get over it," Felix said, watching him go.
+The same as before.
 
-"Will he?" Eden asked.
+He let out a breath he had not noticed holding.
 
-"I don't know. I wanted to sound helpful."
+Lysette appeared beside him.
 
-The finals board went up on Friday afternoon.
+She looked at the number.
 
-The whole year crowded into the hall. People pushed, shoved, stood on their toes. Someone from second year climbed on a bench and got shouted down by a teacher. Eden waited at the back until the crowd thinned.
+"Eight," she said.
 
-The board was a big sheet of paper pinned to the wall, names and ranks in black ink.
+"Yes."
 
-He found his name.
-
-*Wren, Eden. Rank 8. **[Knight]**, **[Black Lancer]**.*
-
-Rank 8. Same as before. He let out a breath he hadn't known he was holding.
-
-The labels sat there on the page, plain and official. First reading on the board, once, clean black letters: **[Knight]**, **[Black Lancer]**. Not a story. Not a rumor. Just a rank and a name on a wall.
-
-Seraphine had moved up to 11. Clara held 14. Felix was 19 and complaining loudly about it. Rowan was 4, which made him grin and then try to hide the grin and then fail.
-
-Rowan bumped Eden's shoulder. "Eight. You held."
-
-"I held."
-
-"You're the most boring man alive."
+"You should be lower."
 
 "Thank you."
 
-"That wasn't a compliment." But Rowan was grinning.
+"That was not a compliment."
 
-Lysette was 3.
+"I know."
 
-She stood in front of the board with her arms crossed, looking at her number like it had personally offended her.
+She looked at him a moment longer.
 
-"Three," she said.
+The folded paper from the morning was gone from her hands now. Whatever it had said about Hollen had been put somewhere she could carry it.
 
-"Three is good," Eden said.
+"Don't be late next term," she said.
 
-"Three is not one."
+"There is no next term yet."
 
-"One is taken."
+"There is always a next term."
 
-"I know one is taken. I can see that one is taken. I'm looking at it." She pointed at Valerius's name at the top. "He didn't even look happy."
+She walked away before he could answer.
 
-Valerius was already walking away. His back was straight. His coat was perfect. He didn't look at the board, or the crowd, or Eden. He went through the hall doors and was gone.
+Eden looked once more at the board.
 
-"What's wrong with him?" Clara asked.
+Rank 8.
 
-"He's in a mood," Seraphine said.
-
-"He's always in a mood."
-
-"This is a different mood. This one has direction."
-
-Eden watched the doors swing shut. He didn't say anything.
-
-"Hey," Rowan said, falling into step beside him as they left the hall. "You going to the roof tonight?"
-
-"Maybe."
-
-"You always say maybe. It means yes."
-
-"Maybe."
-
-Rowan laughed. "You know, for a guy who almost died in a terrorist attack last week, you're very calm."
-
-"I wasn't in the attack."
-
-"I know. You were on the roof. Lysette told me." He looked at Eden sideways. "She said you stayed with her."
-
-"I did."
-
-"Good." Rowan nodded, satisfied. "That's good. She needed someone up there."
-
-He clapped Eden on the shoulder and jogged off to catch Clara. Eden watched him go and said nothing.
-
-***
-
-That night, the roof was quiet.
-
-Eden sat against the wall with his knees up. The apple tree at the corner moved a little in the wind. The gloves were still there on the branch, white in the moonlight. He had looked at them every time he came up here. He hadn't taken them down.
-
-The door opened and Lysette came up through it. She had a coat over her shoulders and her hair down. She looked tired in a way that had nothing to do with exams.
-
-She sat down beside him. Not two feet away this time. Closer. Her shoulder almost touched his.
-
-"Rank three," she said.
-
-"Still angry?"
-
-"I'm always angry. It's a resting state."
-
-He almost smiled. She saw it and looked away first.
-
-They sat in silence for a while. The city hummed below them. Someone was playing music somewhere far off, too far to know the song.
-
-Then she reached into her coat.
-
-She pulled out the silver locket on its thin chain. She held it in her hand, closed, the way she always did. Her thumb ran once across the edge of it.
-
-Eden looked at it. He didn't say anything.
-
-Lysette opened it.
-
-Inside, behind the small glass, was a young man's face. He had Lysette's jaw and someone else's eyes. He was smiling in the picture, a careful smile, the kind people wore when they were told to hold still.
-
-Eden looked at the face. He looked at the locket. He looked at Lysette.
-
-She didn't explain. She just held it open for him to see, her thumb on the edge of the silver, her face turned toward the city. The wind moved the chain slightly in her hand.
-
-Eden looked at the apple tree.
-
-He looked at it for eleven seconds. He counted without meaning to, the way he counted bells, the way he counted his own pulse. One through eleven. The white gloves on the branch. The dark bark. The shape of the leaves.
-
-He looked back at her.
-
-She closed the locket and put it away.
-
-"Thank you," she said. She didn't say what for.
-
-Eden nodded.
-
-They sat there until the air got too cold. Then they went down the stairs, one after the other, without speaking.
-
-***
-
-On Saturday morning, a notice went up on the academy board beside the finals sheet.
-
-Eden read it on his way to breakfast.
-
-*Police inquiry: Ball night. Unknown knight. Witnesses requested to report to the west office.*
-
-He read it once. Then he read it again.
-
-The words were plain. The ink was fresh. Someone had posted it early, before most of the students were awake.
-
-An inquiry. Into the unknown knight. Into him, without knowing it was him.
-
-He stood in front of the board for a moment, then turned and walked to the dining hall. His boots sounded too loud on the stone floor. Nobody else noticed.
-
-Lysette was already there, reading a different paper. She didn't look up when he sat down. The folded police column was gone from the table.
-
-Valerius sat two tables over, his back still straight, his breakfast still untouched.
-
-The morning went on. The academy went on. The mana press printed something new.
-
-But the notice stayed on the board, fresh ink on white paper, asking questions that Eden could not answer. And somewhere in the building, a clerk was already making a list of names.
+Safe. Ordinary. Exactly where he needed to be.

@@ -1,321 +1,149 @@
-# Chapter 28: Slippers
+# Chapter 28: Moonlit Arcade
 
-Eden took the veinline train north alone on Saturday morning, which was exactly how he wanted it.
+> "Some questions are easier in moonlight because you can pretend you did not ask them." - Lysette, not written down
 
-The station at Halewick was loud and bright, full of holiday travellers and luggage trolleys and people shouting at each other across the platform. Eden found his seat in the third car, put his bag overhead, and sat by the window while the engine hummed through the floor and the vein-steel rails gave off a faint blue sheen in the morning light.
+The east arcade was quiet after finals.
 
-The train pulled out. The city slid away. The fields took its place, brown and white with early winter.
+Moonlight came through the stone arches in pale strips. The practice yard beyond it was empty, the chalk lines washed thin by old rain.
 
-That was a lie, the part about not thinking. He thought about the notice on the board. He thought about Lysette's locket. He thought about the word *No* and how little it had covered.
+Lysette sat on the low wall with her Bell grimoire open and her pencil moving fast.
 
-He watched the fields until the thoughts got tired of themselves, and slept through the last hour of the three-hour run north.
+Eden leaned against a column and watched her erase the same line for the third time.
 
-***
+"It doesn't balance," she said.
 
-The Argentine estate, a place Eden had known all his life, sat on a hill above the old road, all grey stone and tall windows and too many chimneys. Eden walked up the drive with his bag over his shoulder and his coat buttoned against the cold.
+"It balances."
 
-The front gate opened before he reached it.
+She looked up. "Then why does the answer hate me?"
 
-Eden knew the man in the gateway at once: his father, Duke Aldous Argentine, in his slippers, a coat thrown over his nightshirt, and a cup of tea in his hand. He looked at Eden like Eden was a package he had ordered and wasn't sure would arrive.
+"Because you're forcing the second line."
 
-"Did anyone follow you?" the Duke asked.
+Lysette glared at the page like it had insulted her family.
 
-"No."
+Eden stepped closer, looked at the formula, and pointed.
 
-"Good. Then we eat."
+"Here. You moved the bell sign. It stays with the first term."
 
-He turned and walked back toward the house. The slippers made a soft flapping sound on the stone.
+Lysette stared at it.
 
-Eden followed him in. The hall was warm and smelled of bread and old wood. Someone had lit the fire in the main room. It felt like a place that had been waiting for him.
+Then she erased half the page.
 
-***
+"Don't look pleased," she said.
 
-The household's love was loud.
+"I'm not."
 
-Greta Vos, whom Eden had known for as long as he could remember, saw him first. She came out of the kitchen with a ladle in one hand and her eyes already wet, took one look at him, and made a sound that was half a gasp and half a scold.
+"You are. Quietly."
 
-"Thin," she said. "You're thin. They don't feed you at that school. I knew it. I told him. I said, they don't feed him."
+She worked the formula again. This time the numbers settled.
 
-"They feed me," Eden said.
+She shut the grimoire harder than needed.
 
-"Lies. Sit down. Eat something. No, eat two things."
+"Fine," she said. "You're useful."
 
-She grabbed him by the shoulders, turned him, pushed him toward the dining room, and shouted over her shoulder, "He's thin! Bertram! He's thin!"
+"Thank you."
 
-"He's the same size he always is," Bertram Quell, the old steward Eden had known since childhood, called from somewhere upstairs.
+"Don't get used to it."
 
-"He's thin!"
+They sat in the moonlight for a while. The academy bells were silent. Somewhere in the dorms someone laughed and was shushed.
 
-Eden sat down. A bowl appeared in front of him. Then bread. Then butter. Then another bowl. He hadn't asked for any of it.
+Lysette pulled her knees up under her skirt.
 
-The Duke sat at the head of the table, still in his slippers, looking pleased with himself.
+"Can I ask something?" she said.
 
-"I told her you'd be hungry," he said.
+Eden waited.
 
-"I didn't say I was hungry."
+"When you love someone," she said, "and they don't love you back. How does it feel?"
 
-"You look hungry. That's the same thing in this house."
+The question hung in the cold air.
 
-Greta put another roll on his plate. "Eat."
+Eden looked at the moonlit yard.
 
-Eden ate.
+He thought of old battlefields. Of names carved where no one visited. Of doors he had opened and closed alone.
 
-***
+"It feels like holding a door open," he said. "And no one comes through."
 
-The new bell was on the front door.
+Lysette was quiet.
 
-It was brass, large, polished to a shine, and completely unnecessary. The Duke had bought it from a traveling merchant the week before and had been waiting for an excuse to use it.
+"That's sad," she said.
 
-There was no excuse. There were no guests. It was a holiday weekend and the estate was empty except for family and staff.
+"Yes."
 
-The Duke rang it anyway.
+She looked at her hands.
 
-He rang it when Greta came in from the kitchen. He rang it when Bertram came down the stairs. He rang it once for no one at all, just to hear it, then stood there with his hand on the rope looking satisfied.
+"Did you ever..." she started.
 
-"That was nobody," Eden said.
+Footsteps came down the arcade.
 
-"I know," the Duke said. "But if someone comes, I'm ready."
+Rowan appeared with two cups of something hot and no sense of timing.
 
-"No one is coming."
+"There you are," he said. "I've been looking everywhere. Everyone's saying the winter social is going to be miserable unless people actually dance. You two should dance."
 
-"You don't know that."
+Lysette made a face. "No."
 
-"I do know that."
+Rowan grinned. "Come on. One dance. For morale."
 
-The Duke rang it again.
+"I don't dance for morale."
 
-Bertram, passing through the hall with a tray, didn't even look up. His boots were muddy at the edges, dried from the dawn road, as if he had been out before anyone else was awake. "If you ring that thing at me one more time, I'm taking it down."
+Eden looked at Lysette.
 
-"It's my bell."
+He held out his hand.
 
-"It's my headache."
+Lysette stared at it.
 
-The Duke smiled and rang it once more, very quietly, as Bertram left the room. He looked very pleased with himself.
+"You are not serious," she said.
 
-***
+"One," Eden said.
 
-The trouble came between soup and fish.
+Rowan's mouth fell open. "Wait. Him? He'll do it?"
 
-Eden was on his second bowl, Greta was telling him about a cat that had gotten into the pantry, and the Duke was explaining why the new bell had better tone than the old bell, when Bertram came in from the side door.
+Lysette looked from Rowan to Eden's hand.
 
-He was wearing his coat. His boots were muddy.
+She took it.
 
-"Road," he said.
+The moonlight made the stone floor look like water. There was no music, only the wind and Rowan's surprised breathing.
 
-The Duke put down his spoon. "How many?"
+Eden stepped once. Lysette stepped once.
 
-"Four. Pass road. They've got a rope across it and bad attitudes."
+"You're on my foot," she said.
 
-"Armed?"
+"On purpose," he said.
 
-"Pistols. Old ones. They're stopping the supply barrow."
+Rowan laughed. "That's disgusting. I love it."
 
-The Duke looked at Eden. Eden looked at the Duke.
+Lysette pulled her hand back after three steps.
 
-"Finish your soup," the Duke said.
+"Enough," she said. "That was not a dance."
 
-"I'm done."
+"It was close," Rowan said.
 
-"Finish it anyway. We go after."
+"It was not close."
 
-They finished the soup.
+She grabbed her grimoire and stood.
 
-***
+"The Bell question," Eden said.
 
-The four men on the pass road were cold, bored, and not as dangerous as they thought they were.
+Lysette paused.
 
-They had a rope stretched across the road between two fence posts and a hand barrow turned on its side for cover. One of them sat on the hand barrow smoking. Two others stood by the rope. The fourth leaned against a tree with a pistol in his hand, watching the road with the look of a man who wished something would happen.
+The formula was still there, solved at the top of the page. The other question, the one under it, was not.
 
-Something happened.
+She hugged the book to her chest.
 
-The Duke's car came up the road slow and stopped twenty feet from the rope. Eden got out of the passenger side. Bertram got out of the back. The Duke stayed in the car, window down, tea still in his hand.
+"Later," she said.
 
-"Good afternoon," the Duke said.
+She walked away down the arcade.
 
-The man by the tree pointed his pistol. "Road's closed."
+Rowan watched her go, then looked at Eden.
 
-"I can see that," the Duke said. "Is there a toll?"
+"You danced," he said.
 
-"There's a toll."
+"No," Eden said.
 
-"How much?"
+Rowan grinned. "Sure."
 
-The man hesitated. He hadn't thought that far.
+He handed Eden one of the hot cups and followed after Lysette, still talking.
 
-"Fifty," he said.
+Eden stayed in the moonlight.
 
-"Fifty what?"
+The cup warmed his hands.
 
-"Fifty... coins. Silver."
-
-The Duke nodded thoughtfully. "That's reasonable. Bertram, do we have fifty silver coins?"
-
-"No, sir."
-
-"Pity." The Duke sipped his tea. "What about you, Eden?"
-
-"No."
-
-"Well. That complicates things."
-
-The man with the pistol looked at his friends. His friends looked at him. Nobody had a plan for this.
-
-The pistol misfired.
-
-It made a sharp click and a puff of smoke. The man jumped. Bertram didn't move.
-
-"Sorry," the man said. "Old gun."
-
-"Quite all right," Bertram said.
-
-The man tried again. The pistol misfired a second time, louder, with more smoke. The man shook it and looked at it like it had insulted him.
-
-Bertram smiled. That was all. He just stood there in his muddy boots with his hands at his sides and smiled.
-
-The man put the pistol down.
-
-"Look," he said. "We just wanted the supply barrow."
-
-"The supply barrow?" the Duke asked.
-
-"Yeah."
-
-"It has turnips in it."
-
-The men looked at each other.
-
-"Turnips?" one of them said.
-
-"Mostly turnips," the Duke said. "I think there might be some onions."
-
-The four men had a short, quiet conversation. The leader looked at the turnips, looked at Bertram's smile, and decided he had better places to be. They took the rope down.
-
-"Sorry about the road," the leader said.
-
-"Think nothing of it," the Duke said. "Drive safe. Watch for frost on the dark road."
-
-They walked into the trees. Bertram watched them go, then went and picked up the rope.
-
-"Turnips," he said.
-
-"Works every time," the Duke said.
-
-"It has worked once."
-
-"That's a record."
-
-They got back in the car. The fish was still warm when they got home.
-
-***
-
-The tea war started at four o'clock.
-
-Greta made tea the old way, strong, dark, in a heavy pot. The Duke made tea the new way, light, in a glass pot with a timer. They had been fighting about it for six years.
-
-"Yours tastes like rust," the Duke said.
-
-"Yours tastes like warm water that's been shown a leaf," Greta said.
-
-"That's called subtle."
-
-"That's called cowardly."
-
-Eden sat between them with a cup from each pot and tried to look neutral. Both cups were in front of him. Both of them were watching. The air in the kitchen felt more dangerous than the pass road.
-
-"Well?" the Duke said.
-
-"Well?" Greta said.
-
-Eden drank from the left cup. He drank from the right cup. He set both down carefully. He took his time. Time was the only ally he had.
-
-"They're different," he said.
-
-"We know they're different," Greta said. "Which one is better?"
-
-"They're different in different ways."
-
-Bertram, passing through with the plates, said, "He means yours is better, Greta."
-
-"I do not," Eden said.
-
-"He does," Bertram said, and kept walking.
-
-Greta looked triumphant. The Duke looked betrayed. Eden looked at the wall and wished he was on the roof at the academy.
-
-The Duke rang the bell. Nobody came. He rang it again.
-
-"That's not going to help you," Greta said.
-
-"I'm calling for backup."
-
-"There is no backup. Everyone in this house likes my tea."
-
-The Duke looked at Eden. Eden looked at his cup. The bell rang a third time, sad and alone.
-
-***
-
-That night, the Duke sat by the fire in the big chair with his slippers up on the stool. Eden sat across from him. Greta had gone to bed. Bertram was in the hall, doing something quiet with the locks.
-
-The fire was warm. The house was quiet. The bell hung by the door, done for the day.
-
-"Your first term," the Duke said. "You survived it."
-
-"I did."
-
-"Anyone give you trouble?"
-
-"Some."
-
-"Did you give it back?"
-
-"Some."
-
-The Duke smiled. He looked at the fire. The smile softened into something older.
-
-"Your mother had w—"
-
-The ladle dropped in the kitchen.
-
-It hit the stone floor with a clang that rang through the whole house. Greta's voice came from the kitchen, sharp and fast: "Sorry! Slipped! Nothing! Carry on!"
-
-The Duke closed his mouth. He looked at the fire again.
-
-Eden looked at him. The question sat in his throat. He didn't ask it.
-
-The Duke laughed. It was a small laugh, surprised out of him, the kind that came when you didn't mean to let it. The laugh was warm and real and it filled the quiet room.
-
-And in the hall, by the door, the new bell rang once.
-
-Just once. A clear, bright note, all by itself, with no hand on the rope.
-
-The Duke stopped laughing. Eden looked at the bell. The bell hung still, quiet, as if it hadn't moved at all.
-
-Bertram appeared in the hall doorway. He looked at the bell. He looked at the Duke. He looked at Eden.
-
-"Wind," Bertram said.
-
-There was no wind.
-
-"Right," the Duke said. "Wind."
-
-He looked at Eden. Eden looked at the bell. Neither of them said anything about it.
-
-The fire crackled. The house settled. The bell stayed quiet.
-
-"Go to bed," the Duke said. "You look thin."
-
-"Greta already said that."
-
-"Greta is always right. It's annoying, but there it is."
-
-Eden stood up. He walked to the door, past the bell, past Bertram, up the stairs to his room. The sheets were clean. The window was dark. The house smelled of fire and tea and old stone.
-
-He lay down and looked at the ceiling.
-
-The bell had rung once, by itself, when the Duke laughed.
-
-He didn't know what that meant. He put it next to the other things he didn't know and closed his eyes.
-
-Downstairs, the Duke sat by the fire for a long time, looking at the bell.
-
-He didn't ring it again.
+The Bell question stayed unanswered.

@@ -484,3 +484,7 @@ hook: reversal | open: House Merrow marked-cup scheme; upper-hall seam; inward-b
 ## Ch 120 - Draw
 Fri 17 Dec, PR 113. Eden fights Han Shuzhen of Qianlu to a draw in school exhibition, hides shoulder injury and stays rank 8. Han asks who taught him to give ground.
 hook: question | open: Han's suspicion; House Merrow marked-cup scheme; upper-hall seam; inward-badge guard; Liora dream/Vesk doors; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker
+
+## Ch 121 - Hour Mark
+Mon 20 Dec, PR 113. Draw rumors spread. Valerius reads Eden's feet as not luck. Lysette records the hour. Hall letter says next sitting doors will be sealed.
+hook: threat | open: sealed doors next sitting; Han suspicion; House Merrow marked-cup scheme; upper-hall seam; inward-badge guard; Liora dream/Vesk doors; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker

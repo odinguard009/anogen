@@ -533,3 +533,8 @@ hook: threat | open: doors sealed twice on Merrow's request; three missing keys 
 ## Ch 132 - Loaf Debt
 Fri 14 Jan, PR 114. Eden follows a grey-coated Veil in the lower city; a crowd shields the man as a friend. Eden sees the Veil's true face in a shop window, ends him unseen behind a stall, and the crowd blames the Thirteenth. Ishani uses [Dream Ink] to draw a line that turns solid for a minute.
 hook: reversal | open: crowd blames Thirteenth; Ishani saw street; loaf debt joke continues; grey Veil network
+
+
+## Ch 133 - Wrong Name
+Mon 17 Jan, PR 114. Belozerov corners Valerius in a corridor and probes about a boy with a dead file and a mother in no register, then drops Liora's name (mispronounced). Valerius deflects with ranks-not-mothers and corrects the name with a grin. Lysette writes "mother" above a blank in her notebook.
+hook: reveal | open: Belozerov fishing for Liora/Eden link; Valerius knows more than he says; Lysette tracking missing mother/name

@@ -24,5 +24,18 @@
       "pacing_shape": "steady climb ending on a drop",
       "hook_type": "a promise or threat"
     }
+  },
+  {
+    "chapter": 3,
+    "picks": {
+      "opening_type": "aftermath of an event, then back-fill",
+      "scene_shape": "investigation that reveals a wrong assumption",
+      "tension_type": "physical danger",
+      "emotional_tone": "bitter irony",
+      "comic_device": "mismatched expectations",
+      "conflict_type": "trial or exam with rules",
+      "pacing_shape": "single long scene",
+      "hook_type": "a physical cost that arrives late"
+    }
   }
 ]

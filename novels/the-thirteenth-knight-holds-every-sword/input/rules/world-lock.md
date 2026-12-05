@@ -133,7 +133,7 @@ The leak table for Eden's identity is in `process/records/knowledge.md` (read it
 - **Inead / Golden Lightning [owner direction 2026-12-06]:** Eden can fire a lightning projectile from **[Inead]** called **Golden Lightning**. It is a fast ranged shot aimed at a target; after each use it needs a **2-minute charge** before it can be used again. This ability should appear often in suitable fights (not every scene, but regularly when ranged pressure fits).
 
 ## 13. Twelve Pillars (Void commanders) [canon roster; owner direction 2026-12-06: make list explicit]
-The thirteen Void commanders are called **Pillars** (plain word in narration: shadow knights/commanders). Opened Pillars serve Eden. Melsche, the Emperor of Void, is lord above the Pillars and is not counted among the thirteen. Every Pillar and every subordinate wears black Void armor always. Canon roster (bible/kits.md + bible/systems.md):
+The twelve Void commanders are called **Pillars** (plain word in narration: shadow knights/commanders). Opened Pillars serve Eden. Eden is reincarnation of Emperor Melsche and leader of Thirteenth Vigil (1 Eden + 12 Pillars = 13). The 12 Pillars obey Eden/Emperor.
 
 | No. | Name | Plain role | Open/status | Subordinates (canon proposal) |
 |---|---|---|---|---|

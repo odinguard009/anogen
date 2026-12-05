@@ -531,7 +531,7 @@ Slow blink before he finishes. One tap on the ring at the lance end when he deci
 - Stage V, Two Sovereigns (451-750; arcs 13-15 add Pillar-led fronts and the Void road): Sepiroth fully his (Gatewing), combos with god-hosts; Nihl joins (515); all ten opened Pillars.
 - Stage VI, Garden (751-800): with Lysette's Seedtime; the last fight returns to the beginning: one lance, one light, nothing wasted.
 
-##### The ten opened Pillars (X to I): how they fight (XI, XII and XIII stay unopened until arc 16-17)
+##### The opened Pillars (X to I by arc 15; XI-XII open arc 16-17): how they fight
 - X Vesk, the Lantern-Eyed (start): scout; wears shadows as disguises; knives; sarcastic gossip.
 - IX Gorrath, the Bastion (start): giant with a tower shield; gentle; terrible liar; does the Thirteenth Vigil's voices.
 - VIII Mirelle, the Quiet Blade (start): one long thin blade; almost never speaks; strikes in silence.
@@ -563,7 +563,7 @@ Slow blink before he finishes. One tap on the ring at the lance end when he deci
 - 489-495: the Long Day (section 15n).
 - 532: the Lake Charge: [Tilt Charge] at the head of two thousand lancers; no man killed.
 - 549: the Black Dawn: Legions 2 to 5 wake (with the First, five million); they guard a crusade camp and kill the Husks in silence.
-- 560: all nine legions and the ten opened Pillars, thirteen nations watching (Legions 6 to 9 wake here).
+- 560: all nine legions and the opened Pillars (twelve total roster; opened by this point per arc plan), thirteen nations watching (Legions 6 to 9 wake here).
 - 578: the Night of Seven Doors: seven fronts in one night.
 - 594: the Lamp March: Legions 6 to 9 across the polar night, paced to the slowest porter.
 - 643: the Shield Field: Gorrath and the Fourth Legion take a Titan's step.

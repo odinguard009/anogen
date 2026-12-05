@@ -67,5 +67,24 @@ Short arcs are deliberate, not filler: 25 chapters each for the two Heaven Gate 
 - Felix and Seraphine: first laugh (147), lost at sea (382-397), confession (466), wedding (828).
 - Rowan and Clara: Ball dance (26), the Veil takes Clara (228), pulled back (498-500), confession (500), wedding (830).
 
+## Cause/effect spine (arc to arc)
+- Arc 1 -> 2: lamp-house proof/Veil network exposes Merrow logistics; Solmarch investigation begins.
+- Arc 2 -> 3: graft/finance trail reaches Assembly politics; Merrow becomes a public-system threat.
+- Arc 3 -> 4: Lysette learns truth (ch140) but rupture follows (141); convoy/Argentine duty pulls Eden south and identity pressure rises.
+- Arc 4 -> 5: public name/contract stabilizes Eden's cover only partly; Wall war makes Hushborn threat immediate.
+- Arc 5 -> 6: Wall defense proves invasion scale; eastern campaign/Thalrassa required to stop source routes.
+- Arc 6 -> 7: Grey Shepherd/host actions create political backlash; Void's Son frame forces tribunal.
+- Arc 7 -> 8: tribunal clears immediate legal trap but larger war opens; fleet/sea route becomes next front.
+- Arc 8 -> 9: sea victory and relic clues lead to Heaven Gate/Vault.
+- Arc 9 -> 10: Vault gives mother-truth anchor (425) and relic path; Trial tests worthiness/cost.
+- Arc 10 -> 11: Trial aftermath sends party to Skyspine for origin/forge truths.
+- Arc 11 -> 12: Myrrhen/Aiwa truths and Clara rescue lead to Ten Thrones/god conflict.
+- Arc 12 -> 13: throne conflicts expose 10-front war map; coalition marches to Pale.
+- Arc 13 -> 14: reaching Pale triggers Titanfall escalation and Lament fall.
+- Arc 14 -> 15: after Titanfall, proof war shifts to Ledger of Souls (names/debt system).
+- Arc 15 -> 16: burning Ledger breaks legal chain but not Void source; descent to Void Road/Throne of Nothing.
+- Arc 16 -> 17: final pillars/truths gathered; Eden accepts Emperor-reincarnation duty and closes Void at Throne of Nothing.
+- Arc 17 -> 18: world survives; Eden gives up the Door; aftermath/weddings/greening Pale.
+
 ## Ending
 Ending, Keeping and Beginning close the Wound; Kaurveth ends through Kell; Valerius binds Vehra; Melsche finishes. Eden gives up the Door, keeps the Gate: a man who is seen; the Pale greens. Epilogue on the roof garden (835).

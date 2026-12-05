@@ -1,130 +1,94 @@
 # Chapter 126: Bread
 
-The notice came at breakfast.
+The notice came at breakfast, which was how Eden knew it was meant to ruin the day.
 
-A runner in Council of Masters colours walked into the hall and put a folded paper on the long table.
-
-The room got quiet.
-
-That was never a good sign.
-
-Master Halden picked it up.
-
-He read it once.
-
-His face did not change.
-
-He read it again.
-
-Then he looked up.
-
-"Wren," he said.
+A runner in Council of Masters colours crossed the hall and placed a folded paper beside Master Halden's plate. He did not hurry. He did not need to. The room saw the seal and went quiet on its own.
 
 Eden kept eating.
 
-Felix kicked his boot.
+Bread. Thick soup. Something that had once been an egg. Normal food.
+
+Felix kicked him under the table.
 
 Eden looked up.
 
-"Yes?" he said.
+Master Halden had already broken the seal. He read the page once. His expression did not change. He read it again, more slowly, and this time the stillness reached his shoulders.
 
-Master Halden held the paper.
+He lifted his eyes.
 
-"Stand," he said.
+"Wren," he said.
 
-Eden stood.
+The hall turned.
 
-The bench scraped.
+Eden hated that part most. Not the notice. Not the name. The way a room could find you with its silence.
 
-People looked.
+He set the spoon down.
 
-He hated that.
+"Yes?"
 
-"A name has been claimed in the lower city," Master Halden said. "The claimant asks whether a student of this school will answer to Wren."
+"Stand."
 
-The hall was very quiet.
+Eden stood. The bench scraped against stone. Felix's knee bumped his as he rose, a small accidental touch.
 
-Eden felt Lysette go still beside him.
+Master Halden held the paper where the room could see the seal.
 
-Rowan went still too.
+"A name has been claimed in the lower city," he said. "The claimant asks whether a student of this school will answer to Wren."
 
-Felix stopped chewing.
+For a breath nobody moved.
 
-Eden kept his face plain.
+Eden felt the words enter the room and look for him.
+
+He kept his face plain.
 
 "A lot of people are named Wren," he said.
 
-Master Halden did not smile.
+"This one was spoken with care," Halden said.
 
-"This one was spoken with care," he said.
+Care.
 
-Eden knew what that meant.
+That was worse than anger. Anger was loud. Care meant someone had chosen the hook and placed it where it would catch.
 
-Not a family call.
-
-A hook.
-
-He thought of the grey card.
-
-He thought of the road.
-
-He thought of the name he did not use.
+Eden thought of grey cards. Of roads at night. Of names that were supposed to stay buried.
 
 "No," he said.
 
-Master Halden watched him.
-
-"No?"
+Halden's eyes narrowed. "No?"
 
 "No," Eden said. "I only answer to bread."
 
-Someone laughed.
+The laugh came from somewhere in the middle tables. It broke the tension before the tension could harden. A few more students joined it, grateful for permission.
 
-It broke the room.
+Felix coughed into his hand. Lysette looked down at her plate.
 
-A few students joined in.
+Rowan looked at Lysette.
 
-The tension eased by one inch.
+Lysette did not look at him.
 
-Master Halden's eyes did not ease.
+Not once.
+
+Eden noticed the absence and filed it away.
+
+Halden did not laugh.
 
 "This is not a joke," he said.
 
 "I'm not joking," Eden said. "I'm eating."
 
-Felix coughed into his hand.
+That got a smaller laugh, weaker but real.
 
-Lysette looked down at her plate.
-
-Rowan looked at her.
-
-She did not look at him.
-
-Not once.
-
-Eden noticed.
-
-He filed it away.
-
-Master Halden folded the notice.
+Halden held his gaze for a moment, then folded the notice.
 
 "The Council of Masters has received the claim," he said. "The answer is no. That is all."
 
 He sat.
 
-The room slowly remembered how to breathe.
+The room remembered how to be a room. Spoons moved. Benches creaked. Someone whispered too loudly and got elbowed.
 
-Eden sat too.
+Eden sat down.
 
-He picked up his bread.
+His hand was steady when he picked up the bread. He made sure of that.
 
-His hand was steady.
-
-Good.
-
-Felix leaned in.
-
-"What was that?" he whispered.
+Felix leaned in. "What was that?"
 
 "Nothing."
 
@@ -132,51 +96,37 @@ Felix leaned in.
 
 "Bread."
 
-Felix looked at him.
-
-Then he pushed his own roll onto Eden's plate.
+Felix stared at him, then pushed his own roll onto Eden's plate.
 
 "Eat more bread," he said.
 
-Eden ate.
+Eden tore the roll in half and ate.
 
-Across the hall, a master from the council table was speaking to a visitor.
+Across the hall, at the council table, a visitor in southern clothes had turned to watch the room settle. She was young, dark-haired, composed in a way that made the school benches around her look childish. A green stone sat at her throat. Her hands were still.
 
-A girl in southern clothes sat two seats down.
+Ishani, a southern visitor whose name Eden had heard in council talk.
 
-Dark hair. Still hands.
+Her eyes passed over Eden once.
 
-She looked up.
+Then moved to the far end of the table.
 
-Her eyes met Eden's for half a second.
+Valerius sat there with his cap beside his plate and his expression arranged into indifference.
 
-Then moved past him.
+Their eyes met.
 
-To Valerius.
+Not long. Not friendly. Not hostile.
 
-Valerius, sitting at the far end with his cap on the table, looked back.
+A look like two people measuring the same distance from opposite sides.
 
-One look.
-
-Nothing more.
-
-They did not speak.
-
-The girl looked away.
+Then Ishani looked away.
 
 Valerius looked down at his cup.
 
-Eden watched.
+Eden went back to his bread.
 
-He did not know her.
+After breakfast the runner found him in the corridor.
 
-But he knew the look of people who had just seen something.
-
-He went back to his bread.
-
-After breakfast the runner came again.
-
-This time he gave the paper to Eden.
+He offered a folded slip of paper. No seal this time. No ceremony.
 
 Eden opened it.
 
@@ -184,35 +134,29 @@ One line.
 
 *The claimant gives three days for an answer.*
 
-He folded it.
+He folded the paper and put it in his pocket.
 
 Three days.
 
 A clock.
 
-He put the paper in his pocket.
-
-Lysette was waiting by the door.
+Lysette was by the window alcove, pretending to read a notice board she had already memorized.
 
 "Was that about you?" she asked.
 
 "No."
 
-She looked at him.
-
 "That's a lie."
 
 "Yes."
 
-She did not push.
+She accepted that with no change of expression.
 
-She just said, "Three days?"
+"Three days?" she asked.
 
-Eden looked at her.
+Eden looked at her. "How did you know?"
 
-"How did you know?"
-
-"I count," she said.
+"I count."
 
 He almost smiled.
 
@@ -220,39 +164,31 @@ He almost smiled.
 
 "I never do."
 
-She gave him a flat look.
+She gave him the flat look that meant she had known him too long for that.
 
 He walked past her.
 
-Behind him, Rowan stood in the hall.
+Behind him, in the corridor mouth, Rowan stood with a book under his arm. He was looking at Lysette.
 
-He was looking at Lysette.
+Lysette was looking at the notice board.
 
-Lysette was looking at the floor.
-
-The space between them was loud.
+The space between them was full of things neither of them would say.
 
 Eden kept walking.
 
 He had his own clock now.
 
-Three days.
+The lower city wanted a name.
 
-Enough time to make a bad choice.
+He gave it bread.
 
-He would try not to.
+For three days, that would have to be enough.
 
-He went to class.
+He tried to make the day ordinary.
 
-The room felt smaller after the hall.
+It did not cooperate.
 
-Every bench. Every eye.
-
-Master Renn talked about border law.
-
-Eden wrote nothing.
-
-Felix slid a note across the desk.
+In history class Master Halden spoke about border law and the old treaties, and Eden wrote the date at the top of his page three times before he realized he had written the month wrong. Felix slid a note across the desk.
 
 *you ok?*
 
@@ -260,39 +196,23 @@ Eden wrote back.
 
 *eat bread.*
 
-Felix snorted.
+Felix snorted, then turned it into a cough when Halden looked over.
 
-Master Renn looked over.
+Between classes Valerius caught him near the stairwell.
 
-Felix pointed at his book.
-
-Master Renn did not believe him.
-
-He went back to the board.
-
-After class Valerius caught Eden in the corridor.
-
-He did not smile.
+He did not bother with a greeting.
 
 "That name," Valerius said.
 
-Eden kept walking.
-
-"What name?"
+Eden kept his voice flat. "What name?"
 
 "Don't."
 
-Eden stopped.
+The corridor was busy. Students passed with books and practice coats. A pair of first-years argued about a broken strap. No privacy, only noise.
 
-Valerius looked around.
+Valerius lowered his voice anyway.
 
-The corridor was busy.
-
-Not private.
-
-He lowered his voice anyway.
-
-"Wren," Valerius said.
+"Wren," he said.
 
 "My name is Eden."
 
@@ -300,99 +220,59 @@ He lowered his voice anyway.
 
 Eden did.
 
-He just didn't want to.
+Valerius looked toward the council wing, then back. The annoyance on his face was real, but there was something else under it. Concern, badly dressed.
 
-"Someone claimed it," Valerius said. "In the lower city. With care."
+"Someone claimed it in the lower city with care," Valerius said. "That means they wanted the room to hear it."
 
-"Yes."
+"I know."
 
 "And you made a bread joke."
 
 "Yes."
 
-Valerius stared at him.
-
-Then he shook his head.
-
-"You're impossible."
+Valerius stared at him for a beat, then shook his head. "You're impossible."
 
 "I've heard."
 
-Valerius looked toward the council wing.
-
-"The masters are worried," he said.
+"The masters are worried."
 
 "The masters are always worried."
 
 "This time they have a reason."
 
-Eden looked at him.
+That made Eden stop.
 
-"Do you know the claimant?"
+Valerius saw it and pressed the point, quieter now. "A three-day clock is not for you. It's for the room. They want to see who flinches. Who looks. Who asks questions. Who comes running."
 
-Valerius hesitated.
+A name thrown into a crowd.
 
-"No," he said. "But I know what a three-day clock means."
+See what it hits.
 
-Eden waited.
-
-"It means they want an answer in public," Valerius said. "Not from you. From the room."
-
-Eden understood.
-
-A name thrown into a room.
-
-See who flinches.
-
-See who looks.
-
-See who protects.
-
-He had flinched inside.
-
-Outside he had eaten bread.
+Eden had felt the hit and eaten bread through it.
 
 "Thanks," he said.
 
-Valerius frowned.
-
-"For what?"
+Valerius frowned, as if gratitude was harder to deal with than insult. "For what?"
 
 "For nothing."
 
-Valerius made a frustrated sound.
+He pulled his cap lower and walked away.
 
-He put his cap on and walked away.
+Eden stood by the stairwell until the crowd thinned.
 
-Eden stood in the corridor.
+Okoru found him in the yard after drills.
 
-People passed him.
-
-Laughing. Carrying books. Arguing about drills.
-
-Normal school.
-
-A clock ticking under it.
-
-He went to the yard.
-
-Okoru was there.
-
-He already knew.
-
-Of course he knew.
+He did not ask what happened. He already knew. News moved through Hallowcrest faster than sense.
 
 "You made a bread joke," Okoru said.
 
-Eden sighed.
+Eden looked at the packed dirt.
 
 "Everyone heard."
 
 "Everyone heard."
 
-Okoru crossed his arms.
-
-"Was it smart?"
+Okoru crossed his arms. "Was it smart?"
 
 "No."
 
@@ -400,147 +280,25 @@ Okoru crossed his arms.
 
 "A little."
 
-Okoru grunted.
+Okoru grunted. It might have been approval. With Okoru it was hard to tell.
 
 "Don't answer the clock," he said.
 
 "I wasn't going to."
 
-"Good."
-
-Okoru looked at the gate.
-
-"People who claim names want the name to come to them," he said. "Don't walk to people like that."
+"Good. People who claim names want the name to come to them. Don't walk where they can choose the ground."
 
 Eden nodded.
 
-He knew.
+He had learned that lesson already. The price had been paid by someone else.
 
-He had learned the hard way.
+In the evening he was assigned corridor duty outside the council rooms.
 
-Felix found him later by the wall.
+The work was simple: stand, look attentive, be furniture with ears.
 
-He had two rolls.
+He stood by the wall and watched the lamp smoke stain the plaster.
 
-He handed one over.
-
-"For your name," Felix said.
-
-"My name is bread."
-
-"Now it is."
-
-They ate.
-
-The sun came out for ten minutes.
-
-Then went back behind cloud.
-
-That felt right.
-
-In the afternoon Eden saw Lysette in the library.
-
-She was copying names from a list.
-
-Rowan was two tables away.
-
-He looked at her.
-
-Looked down.
-
-Looked at her again.
-
-Lysette kept writing.
-
-She did not look up.
-
-Eden sat at the far end.
-
-He opened a book.
-
-He did not read it.
-
-The clock was in his pocket.
-
-Three days.
-
-He thought about the lower city.
-
-He thought about the Veil.
-
-He thought about grey cards and dead boys on roads.
-
-A name claim could be a trap.
-
-A name claim could be a test.
-
-A name claim could be someone trying to pull a ghost into the light.
-
-He was not going.
-
-He would stay here.
-
-He would eat bread.
-
-He would be boring.
-
-He turned a page.
-
-He read nothing.
-
-At dinner the hall was loud again.
-
-The joke had done its work.
-
-People were talking about other things.
-
-A bad drill. A broken window. Felix's hair.
-
-Good.
-
-Eden sat. Ate. Said little.
-
-Lysette sat across from him.
-
-Rowan sat beside Clara.
-
-No one looked at the wrong person.
-
-Almost.
-
-Eden looked once.
-
-Lysette's face was calm.
-
-Too calm.
-
-Rowan's was confused.
-
-Felix's was watching Eden.
-
-Everyone was carrying something.
-
-He finished his bread.
-
-Three days.
-
-He would count them.
-
-Then he would keep counting.
-
-Clocks were just numbers.
-
-He was good at numbers.
-
-That evening the Council of Masters called a short meeting.
-
-Not for students.
-
-But Eden was on corridor duty outside.
-
-He stood by the wall and listened to doors.
-
-The masters' voices came through in pieces.
+Voices leaked through the door in pieces.
 
 "...lower city..."
 "...not a school matter..."
@@ -548,199 +306,79 @@ The masters' voices came through in pieces.
 
 Eden kept his eyes on the far window.
 
-He did not lean in.
+He did not lean in. He did not need to.
 
-He did not need to.
+The door opened. Clerks came out first, then a council secretary with ink on his cuffs. Then Ishani passed with two older southern men, her green stone catching the lamp as she turned.
 
-He had heard enough.
-
-A door opened.
-
-Two clerks came out.
-
-Then a southern visitor.
-
-The girl again.
-
-Dark hair. Green stone at her neck.
-
-She walked past Eden without looking.
-
-Behind her came Valerius.
-
-He stopped.
-
-Just for a breath.
-
-He looked back at the girl.
-
-The girl looked back.
-
-One look.
-
-Not friendly.
-
-Not hostile.
-
-Something else.
-
-Then she turned the corner.
-
-Valerius stood there.
+Valerius came out behind them.
 
 He saw Eden.
 
-His face closed.
+For a moment his face looked tired in a way he never allowed in public.
 
-"What?" Valerius said.
+Then he put the cap on.
 
-"Nothing," Eden said.
-
-Valerius adjusted his cap.
-
-"Good," he said.
-
-He walked off.
-
-Eden watched him go.
-
-Two people who had just measured each other.
-
-He knew that look too.
-
-He had worn it enough.
-
-The masters came out last.
-
-Master Halden saw Eden.
-
-His eyes paused.
-
-"Eden," he said.
-
-"Master."
-
-"The answer is no."
+"Keep the answer no," he said.
 
 "Yes."
+
+Valerius walked on.
+
+Master Halden was the last through the door. He paused when he saw Eden.
+
+"The answer is no," he said.
+
+"Yes, Master."
 
 "Keep it no."
 
-Eden nodded.
+He left.
 
-Master Halden walked on.
+The corridor emptied. The lamp hissed softly.
 
-The corridor emptied.
-
-Eden stood alone by the wall.
-
-A name in the lower city.
-
-A three-day clock.
-
-A girl from the south.
-
-A prince watching her.
-
-Too many threads.
-
-He pushed off the wall.
-
-One thread at a time.
-
-The first thread was simple.
-
-Do not answer.
-
-He could do that.
-
-He went outside.
-
-The air was cold.
-
-He breathed it in.
+Eden stood alone with the clock in his pocket.
 
 Three days.
 
-He would not go.
+He had given the room bread.
 
-He would not flinch.
+Now he had to give it nothing else.
 
-He would eat bread.
+At dinner the hall was loud again.
 
-That was the plan.
+That was a relief. Laughter moved from table to table. Someone argued about drill scores. Felix stole a potato from Rowan's plate and got slapped with a spoon. The world, for an hour, pretended to be normal.
 
-He went to bed early.
+Eden let it.
 
-The paper was still in his pocket.
+He sat with the circle and ate slowly. Felix talked enough for three people. Clara corrected him on details he had invented. Rowan laughed and looked tired in a way he did not have words for.
 
-Three days.
+Lysette sat across from them with her ledger beside her plate.
 
-He took it out.
+She did not open it.
 
-Read it once.
+She did not look at Rowan.
 
-Folded it.
+Rowan looked at her once, then at his food, then at Clara when Clara asked him a question.
 
-Put it under the book on his desk.
+Clara answered him with easy kindness and no idea what it cost.
 
-Not hidden.
+Eden watched all of it and said little.
 
-Just not in his pocket.
+Felix noticed.
 
-He did not want to sleep with a clock.
+He always noticed more than he pretended to.
 
-The room was dark.
+Under the table he nudged Eden's foot.
 
-Felix snored in the other bed.
+Eden nudged back once.
 
-Eden stared at the ceiling.
+Felix grinned and went on telling a story about a pigeon in the armoury that was, from the sound of it, becoming something with wings and a legal problem.
 
-A name in the lower city.
+The meal ended. Plates were cleared. The hall emptied by degrees.
 
-Someone wanted him to come.
+On the way out Rowan fell into step beside Eden.
 
-He stayed.
-
-The ceiling stayed.
-
-The clock kept moving anyway.
-
-He closed his eyes.
-
-Tomorrow would be day one.
-
-He would make it as boring as he possibly could for now.
-
-It was a small plan.
-
-Small plans were harder to break.
-
-On the way back to the dorm he passed the notice board.
-
-The paper was gone.
-
-Good.
-
-Or bad.
-
-Gone meant someone had taken it down.
-
-Gone also meant someone had taken it.
-
-He checked the board twice.
-
-Nothing.
-
-He kept walking.
-
-Rowan caught up with him.
-
-"Eden," he said.
-
-"Yes."
-
-"That thing at breakfast."
+"That thing this morning," Rowan said.
 
 "Which thing?"
 
@@ -748,11 +386,7 @@ Rowan caught up with him.
 
 Eden looked at him.
 
-Rowan's face was open.
-
-Worried.
-
-No angle.
+Rowan's face was open in the way that made lying to him feel dirty.
 
 "Don't worry about it," Eden said.
 
@@ -760,21 +394,15 @@ No angle.
 
 "Yes."
 
-Rowan blinked.
-
-"Wait. Really?"
+Rowan blinked. "Wait. Really?"
 
 "Don't worry about it."
 
-Rowan groaned.
+Rowan groaned. "You're doing it again."
 
-"You're doing it again."
+He stayed beside Eden anyway, all the way to the stairs.
 
-Eden kept walking.
-
-Rowan walked with him.
-
-"Is someone looking for you?" Rowan asked.
+At the landing he asked, quieter, "Is someone looking for you?"
 
 "No."
 
@@ -782,9 +410,7 @@ Rowan walked with him.
 
 "Yes."
 
-Rowan sighed.
-
-"Can I help?"
+Rowan let out a breath. "Can I help?"
 
 "No."
 
@@ -792,37 +418,23 @@ Rowan sighed.
 
 Eden stopped.
 
-Rowan stopped.
-
-The corridor was dim.
+The stairwell lamp threw warm light over Rowan's face. There was no cleverness in the question. No pride. Just a friend offering the only thing he had.
 
 "Why?" Eden asked.
 
-Rowan shrugged.
+"Because you look like you're about to do the thing where you go quiet and handle something alone," Rowan said.
 
-"Because you're my friend," he said. "And you look like you're about to do the thing where you go quiet and handle something alone."
+The accuracy of it was annoying.
 
-Eden looked at him.
+"I'm not," Eden said.
 
-That was too close.
+Rowan gave him a look that was not smart but was true.
 
-"I'm not," he said.
-
-Rowan gave him a look.
-
-It was not a smart look.
-
-It was a true one.
-
-"Okay," Rowan said.
+Then he nodded. "Okay."
 
 He didn't believe it.
 
-But he let it go.
-
-That was Rowan.
-
-Kind in a way that didn't ask for credit.
+He let it go anyway.
 
 "Come on," Rowan said. "Clara stole cake."
 
@@ -834,56 +446,36 @@ Kind in a way that didn't ask for credit.
 
 "Still cake."
 
-Eden followed him.
-
 The cake was dry.
 
-He ate it anyway.
+Eden ate it.
 
-Clara sat on the bench with her arms crossed.
+Later, in his room, he took the claimant's note from his pocket and read it once more.
 
-"I didn't steal it," she said.
+Three days.
 
-"No one said you did," Eden said.
+He placed it under a book on his desk, not hidden, just out of reach.
 
-She narrowed her eyes.
+Then he lay down in the dark and listened to Felix breathe in the other bed.
 
-"Felix said it."
+A clock was running in the lower city.
 
-Felix raised both hands.
+He would not answer it.
 
-"I said it with love."
+He would stay where he was, do his work, eat his bread, and make himself boring.
 
-Rowan ate cake.
+Boring was safety.
 
-Lysette came in late.
+Boring was a kind of armour.
 
-She took the last piece.
+He closed his eyes and held to that.
 
-Sat down.
+Outside, somewhere beyond the school walls, someone was waiting for a name.
 
-Did not look at Rowan.
+Let them wait.
 
-Rowan looked at her.
+Morning would come soon enough.
 
-Then at his plate.
+The clock would still be there.
 
-The room went on.
-
-Eden ate dry cake and counted days.
-
-Three.
-
-Then two.
-
-Then one.
-
-Then whatever came after.
-
-He would be here.
-
-In this room.
-
-Eating bad cake.
-
-That was the plan.
+He would still be here when morning came, and that would have to be enough for now.

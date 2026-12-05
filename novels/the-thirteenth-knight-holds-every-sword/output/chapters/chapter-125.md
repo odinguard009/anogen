@@ -1,200 +1,114 @@
 # Chapter 125: Cold Grey Dust
 
-The cellar under the hall smelled old.
+The cellar under the hall smelled of old stone, damp iron, and something dry that did not belong to either.
 
-Stone. Damp. Iron.
-
-And something else.
-
-Eden stopped at the bottom step.
+Eden paused on the last step with the lamp held low.
 
 Grey dust.
 
-A thin line of it on the floor near the wall.
-
-He crouched.
-
-Did not touch.
-
-The grey dust was fine. Too clean for old stone.
+It lay in a thin line along the floor where the wall met the stone, fine as ash and too pale for the dirt down here. He crouched and held the lamp closer without touching the line. The grains were even, freshly disturbed. Someone had cut into the wall and swept badly.
 
 He looked up.
 
-A crack ran along the wall where the bracket had been marked on the plan.
-
-So the weak point was real.
-
-He stood.
-
-The lamp in his hand shook once.
-
-He steadied it.
-
-The hall above was full of voices.
-
-The sitting had not started.
-
-He had come down alone.
-
-That was stupid.
-
-It was also the only way to look without making a crowd.
-
-He moved along the wall.
-
-More grey dust.
-
-A little pile near the base.
-
-Someone had drilled.
-
-Or cut.
-
-Or tried.
-
-He followed the crack with his eyes.
-
-It ran up behind a support beam and disappeared into the ceiling.
+A crack ran through the mortar where the plan's red bracket had marked the weakness. It climbed behind a support beam and disappeared into the ceiling above.
 
 Above that ceiling was the hall floor.
 
 Above the hall floor was the delegates' table.
 
-Eden went still.
+Eden stayed crouched a moment longer than he needed to.
 
-He knew where that table sat.
+He had spent the morning in that hall counting doors and guards and cups. He had looked at the banners, the lamps, the polished table, the neat rows of chairs. He had not looked down.
 
-He had counted the room.
+The weak point was under the delegates' table. Under the place where no banner hung, where the wall looked clean because there was nothing there to draw the eye.
 
-The weak point was under the delegates' table.
+A missing banner was not decoration. It was clearance.
 
-The place where no banner hung.
+Footsteps sounded on the cellar stairs.
 
-He had noticed the missing banner yesterday.
+Eden stood and turned, lamp raised.
 
-He had thought it was ugly.
-
-It was not ugly.
-
-It was clear space.
-
-No cloth to hide a crack.
-
-No cloth to catch grey dust.
-
-He heard steps on the stairs.
-
-He turned.
-
-Lysette came down.
-
-Of course.
-
-She held the rolled hall plan in one hand.
+Lysette came down with her cloak pulled close and a rolled paper in one hand. The lamplight found the ink on her fingers first.
 
 "You left this in the records room," she said.
 
-"I was coming back."
+"I was coming back for it."
 
-"No you weren't."
+"No, you weren't."
 
-She was right.
+He took the plan. Their fingers brushed. Lysette let go immediately and looked past him at the cellar.
 
-He took the plan.
+The correction sat between them, unbothered.
 
-Their fingers brushed.
+Eden unrolled the hall plan across an empty crate. The lamp threw a soft circle over old ink and fresh marks.
 
-Lysette let go first.
+"Why are you reading a plan of the hall?" Lysette asked.
 
-He unrolled the plan on a crate.
+The question was quiet. It was not idle.
 
-The lamp light fell over it.
-
-"Why are you reading a plan of the hall?" she asked.
-
-Eden pointed to the bracket.
+Eden pointed at the red bracket.
 
 "That," he said.
 
-Lysette leaned in.
+Lysette stepped closer. She held one side of the plan down with her fingertips so it would not curl. Her shoulder was near his, close enough that he could smell rain in the wool of her cloak.
 
-She held one side of the plan down.
+He kept his eyes on the paper.
 
-Her shoulder was close to his.
-
-Eden kept his eyes on the paper.
-
-"That is under the table," she said.
+"That's under the delegates' table," she said.
 
 "Yes."
 
-"The delegates' table."
+"The front table."
 
 "Yes."
 
-She was quiet.
+She was silent. The kind of silent that meant she was building the shape of a problem in her head.
 
-Then she said, "You miscounted the doors."
+Then, without looking up, she said, "You miscounted the doors."
 
-Eden looked.
+Eden frowned. "I did not."
 
-"I did not."
-
-"You did. Main. Left side. Right side. Service. Gallery stair."
+"You did. Main. Side left. Side right. Service. Gallery stair."
 
 He counted.
 
 Five.
 
-He had counted four.
+He had counted four yesterday and made himself satisfied with it.
 
-He hated when she was right.
+He hated being wrong in front of Lysette. He hated more that she was right before he finished the count.
 
 "Five," he said.
 
-Lysette nodded once.
+Lysette nodded once. No triumph. Just the correction placed where it belonged.
 
-No smile.
-
-Just the correction.
-
-He rolled the plan up.
+He rolled the plan halfway and looked toward the wall.
 
 "There's grey dust," he said.
 
-Lysette looked past him.
+Lysette followed his gaze.
 
-She saw the line on the floor.
+She saw the line on the floor. The crack in the mortar. The way the weakness climbed into the ceiling.
 
-Her face changed.
-
-Not much.
-
-Just enough.
+Her face changed by a small degree. Not fear. Recognition.
 
 "Under the table," she said.
 
 "Yes."
 
-She did not ask what that meant.
+She did not ask what that meant. If the floor gave way under the delegates' table, there would be no need to poison a cup or force a door. The room would do the work.
 
-She knew.
-
-Above them, a chair scraped.
-
-The sitting was starting.
+Above them, somewhere in the hall, a chair scraped across stone. The sitting was gathering.
 
 Eden looked at the ceiling.
 
 "How many lamps in the hall?" he asked.
 
-Lysette blinked.
-
-"Why?"
+Lysette blinked. "Why?"
 
 "Answer."
 
-"Six on the wall. Four above the table. Two at the door."
+"Six on the walls. Four above the table. Two at the door."
 
 "Twelve."
 
@@ -202,59 +116,43 @@ Lysette blinked.
 
 "And the corner?"
 
-Lysette thought.
-
-"The back corner by the service side?"
+Lysette's eyes narrowed, not at him, at the memory. "The back corner by the service side?"
 
 "Yes."
 
 "One."
 
-Eden nodded.
+Eden nodded. "It was unlit yesterday."
 
-"That one was unlit yesterday."
+She held his gaze.
 
-Lysette looked at him.
-
-"You're counting lamps now."
+"You're counting lamps now," she said.
 
 "I'm counting dark."
 
-She held his look.
+The words sounded strange once they were out. They were still true.
 
-Then she nodded.
-
-"Tell Okoru," she said.
+Lysette looked at the plan again, then at the crack. "Tell Okoru."
 
 "I will."
 
-They went up the stairs.
+They climbed the stairs. At the top, the corridor air felt warmer and thinner after the cellar.
 
-At the top, Rowan was waiting.
-
-He had the plan Eden had left on a bench.
+Rowan was waiting on a bench with Eden's copied sketch in his hands.
 
 He was holding it upside down.
 
 "Is this a map of a bakery?" Rowan asked.
 
-Lysette took the plan from him.
-
-"No," she said.
+Lysette took the paper from him, turned it the right way, and said, "No."
 
 "It looks like a bakery."
 
 "Why would a bakery have sealed doors?"
 
-Rowan thought.
+Rowan considered this with full seriousness. "To keep the bread in?"
 
-"To keep the bread in?"
-
-Clara appeared behind him.
-
-"Give me that," she said.
-
-She took the plan from Lysette, rolled it, and handed it to Eden.
+Clara came up behind him, took the sketch from Lysette, rolled it, and handed it to Eden.
 
 "Stop letting him hold things," she said.
 
@@ -262,45 +160,27 @@ She took the plan from Lysette, rolled it, and handed it to Eden.
 
 "He finds things."
 
-That was true.
-
-Rowan looked proud.
+That was true. Rowan looked proud of the accusation.
 
 Eden went into the hall.
 
-The delegates were taking their seats.
+The delegates were taking their seats. Coats brushed chairs. Papers were laid out. The chief usher moved along the front with his list and his wounded dignity. The long table sat in place over the hidden crack like a set piece waiting for an audience.
 
-The long table sat over the crack.
-
-No banner behind it.
+No banner hung behind it.
 
 A clean wall.
 
 A clean trap.
 
-Eden looked at the back corner.
+Eden took his post at the back.
 
-One lamp.
+Felix arrived beside him a moment later, breathless from some errand he should not have run in boots that loud.
 
-Unlit.
-
-He counted the others.
-
-Eleven lit.
-
-One dark.
-
-Twelve.
-
-He took his post by the back wall.
-
-Felix leaned in.
-
-"What did you find?"
+"What did you find?" Felix asked.
 
 "Grey dust."
 
-Felix stopped leaning.
+Felix stopped leaning on the rail.
 
 "Bad grey?"
 
@@ -312,349 +192,113 @@ Felix stopped leaning.
 
 The sitting began.
 
-Eden stood in the dark corner's shadow.
+Eden stood with his back to stone and counted.
 
-Above him, a lamp burned.
+Twelve lamps, eleven burning.
 
-Behind him, stone.
+One dark corner by the service side.
 
-Below the table, a crack and grey dust.
+Thirteen chairs at the table.
 
-He watched the room.
+Five exits.
 
-He watched the corner.
+One crack under the floor.
 
-He watched the one lamp that did not burn.
+He kept the numbers in his head while men in fine coats argued about grain routes and river tariffs. They spoke about supply and safety and trust. Under them, grey dust lay in a line on a cellar floor.
 
-Dark corners were not accidents.
+Lysette sat at the records table with her pen moving. Once, when a delegate stood to object, her eyes lifted to the back corner.
 
-Not in rooms like this.
+To the unlit lamp.
 
-The first speaker talked about trade routes.
+To Eden.
 
-The second talked about border grain.
+Then back to the page.
 
-The third talked about unity.
+She had seen it too.
 
-Eden listened with half his mind.
+The first hour passed.
 
-The other half stayed under the table.
+The second.
 
-Grey dust meant someone had touched the stone.
+No stone shifted. No floor gave. No one screamed. The hall held, and the ordinary business of power went on above the weakness.
 
-Maybe days ago.
+It should have eased him.
 
-Maybe last night.
+It did not.
 
-He looked at the delegates.
+A room could hold all day and fail in one breath. He knew that about buildings. He knew that about people.
 
-Thirteen seats.
-
-Thirteen faces.
-
-Some bored. Some sharp. Some watching the room the same way he was.
-
-Belozerov sat at the far end.
-
-Still.
-
-Hands folded.
-
-He looked like a man listening to music.
-
-Merrow sat two seats down from the middle.
-
-Smiling.
-
-Always smiling.
-
-Eden watched his hands.
-
-Merrow's fingers tapped once on the table.
-
-Right above the weak point.
-
-Eden's jaw tightened.
-
-Maybe nothing.
-
-Maybe a man who liked to tap.
-
-He kept watching.
-
-Felix shifted beside him.
-
-"My feet hurt," Felix whispered.
-
-"Then stand different."
-
-"I only have two feet."
-
-"That's most people."
-
-Felix sighed.
-
-A page brought water.
-
-Eden watched the tray.
-
-Glass cups.
-
-Clear.
-
-No marks.
-
-He watched the page's hands.
-
-Steady.
-
-The cups went down.
-
-No one drank.
-
-Then one delegate did.
-
-Eden held his breath.
-
-The delegate kept talking.
-
-Fine.
-
-Felix looked at him.
-
-"You need to blink," Felix said.
-
-"I'm blinking."
-
-"Not enough."
-
-Eden blinked.
-
-It did not help.
-
-Lysette was at the record table.
-
-She wrote when people spoke.
-
-She looked up when they didn't.
-
-Her eyes went to the unlit corner once.
-
-Then to Eden.
-
-Then back to her page.
-
-She had seen it.
-
-Good.
-
-Two people seeing a thing made it real.
-
-The sitting went on.
-
-A vote. A delay. A complaint.
-
-No crack. No grey dust falling. No wall giving way.
-
-Eden's shoulders still did not drop.
-
-He knew better than to trust quiet.
-
-At the break, Okoru found him.
+When the sitting broke, Okoru passed behind him.
 
 "Cellar?" Okoru asked.
 
-"Yes."
-
-"Bad?"
-
 "Grey dust. Crack line. Under the delegates' table."
 
-Okoru's face went hard.
+Okoru's face hardened.
 
-"You're sure."
+"You're sure?"
 
 "I saw it."
 
-Okoru looked at the table.
-
-People were standing around it now.
-
-Laughing. Talking.
-
-Standing on a weak point.
+Okoru looked at the long table. Delegates were standing around it now, laughing, leaning on the polished wood, putting their weight on the very place Eden had just looked under.
 
 "Can we move them?" Eden asked.
+
+Okoru gave him the tired look of a man who already knew the answer and hated it.
 
 "Move thirteen delegates in the middle of a sitting?"
 
 "Yes."
 
-Okoru looked at him.
-
-Eden knew the answer.
-
-"No," Okoru said.
+"No."
 
 "Then move the table."
 
 "Same problem."
 
-Eden hated rooms.
+Eden looked at the unlit corner lamp.
 
-He hated rules.
+The dark stayed where it was.
 
-He hated being right too early.
+The crack stayed where it was.
 
-"What do we do?" he asked.
+The table stayed where it was.
 
-Okoru looked at the unlit corner.
+Some dangers could be seen clearly and still not be touched.
 
-"Eyes," he said. "And if it goes, we move fast."
+When the sitting resumed, Eden went back to his post and watched the one lamp that did not burn.
 
-Fast was not a plan.
+Dark corners were never accidents in rooms like this.
 
-It was all they had.
+The afternoon session dragged on with the special cruelty of important rooms. Men argued over grain levies while the real danger sat under their table. A clerk dropped a stack of papers and apologized too much. The chief usher called for order and received the kind of obedience people give to furniture.
 
-The break ended.
+Eden watched hands.
 
-The delegates sat down again.
+Hands on cups. Hands on documents. Hands on chair backs.
 
-Merrow's hand touched the table.
+Merrow sat two seats from the middle, smiling as if the room belonged to him. When he leaned forward to make a point, his fingers tapped once on the table.
 
-Tap.
+Right above the weak place.
 
-Eden watched.
+Eden's jaw tightened.
 
-The lamp in the dark corner stayed dead.
+Maybe it meant nothing. Men tapped tables.
 
-He counted the lit ones again.
+Maybe it meant he knew exactly where the floor was thin.
 
-Eleven.
+The thought stayed with him until the session ended at dusk.
 
-He counted the doors.
+The delegates filed out. The guards relaxed by degrees. The hall emptied into the evening corridors with the usual noise of people convinced they had survived another day by skill.
 
-Five.
+Okoru found Eden by the back wall.
 
-He counted the guards.
+"Show me," he said.
 
-Eight in the room.
+They took a lamp down to the cellar.
 
-Not enough for a collapse.
+The grey dust was still there. The crack still climbed the mortar like a quiet instruction.
 
-Not enough for panic.
-
-He counted anyway.
-
-Counting was the only thing he could do without making it worse.
-
-The afternoon dragged.
-
-Voices rose.
-
-Voices fell.
-
-A clerk dropped a pen.
-
-Eden flinched.
-
-It was just a pen.
-
-Felix looked at him.
-
-"You're going to snap," Felix whispered.
-
-"Not yet."
-
-"That's not comforting."
-
-"It wasn't meant to be."
-
-The session ended at dusk.
-
-Chairs moved.
-
-Delegates left.
-
-The table stayed.
-
-The floor held.
-
-Eden let out a breath he had been holding for hours.
-
-Felix clapped him on the shoulder.
-
-Eden flinched.
-
-Felix pulled his hand back.
-
-"Shoulder?"
-
-"Fine."
-
-"Liar."
-
-"Yes."
-
-They walked out together.
-
-Lysette was in the corridor.
-
-She fell into step beside them.
-
-"The corner lamp," she said.
-
-"Still dead," Eden said.
-
-"I'll tell the keeper."
-
-"Tell him quietly."
-
-She nodded.
-
-She looked at him.
-
-"You should sleep."
-
-"You should stop telling me what to do."
-
-"No."
-
-Eden almost smiled.
-
-Almost.
-
-She walked ahead.
-
-Felix watched her go.
-
-Then looked at Eden.
-
-"You're bad at this," Felix said.
-
-"At what?"
-
-"All of it."
-
-Eden kept walking.
-
-He knew.
-
-That night he went back to the cellar.
-
-Not alone this time.
-
-Okoru came with a lamp and a face like stone.
-
-They stood at the crack.
-
-Okoru crouched.
-
-He touched the edge of the grey dust with one finger.
-
-Rubbed it.
-
-Looked at it.
+Okoru crouched, rubbed a pinch of grey dust between his fingers, and looked at it in the light.
 
 "Cut stone," he said.
 
@@ -662,17 +306,15 @@ Looked at it.
 
 "Recent enough."
 
-Eden looked up at the ceiling.
+Eden looked up at the ceiling. "How bad?"
 
-"How bad?"
+Okoru stood. The lamp made his scarred face harder.
 
-Okoru stood.
+"If someone wanted that table to drop," he said, "they picked the right place."
 
-"If someone wanted to drop that table through the floor," he said, "they picked the right place."
+The words settled into the cellar air.
 
-Eden's stomach turned.
-
-"Can we brace it?"
+"Can we brace it?" Eden asked.
 
 "From below? Maybe. Quietly? No."
 
@@ -686,33 +328,19 @@ Okoru looked at him.
 
 "Which we can't do," he said.
 
-They stood in the cellar.
+They stood in the cold under the hall while the building creaked above them. Grey dust, stone, old iron, and a weakness made by hand.
 
-Grey dust. Stone. Crack.
+Eden thought of the marked cups in the market. The seam at the upper hall. The missing keys. The doors asked to be sealed.
 
-Above them, the empty hall.
+Not one danger.
 
-Eden thought of the marked cups.
+A room being prepared.
 
-The seam at the upper hall.
+"Someone is building a room where bad things happen easy," he said.
 
-Now this.
+Okoru gave him a long look.
 
-Not one thing.
-
-Layers.
-
-"Someone is building a room," he said.
-
-Okoru looked at him.
-
-"What?"
-
-"A room where bad things happen easy."
-
-Okoru was quiet.
-
-Then he said, "I hate poets."
+"I hate poets," he said.
 
 "I'm not a poet."
 
@@ -720,59 +348,29 @@ Then he said, "I hate poets."
 
 Eden almost smiled.
 
-Okoru went up the stairs.
+Upstairs, the corridor had gone quiet. Lysette was coming from the records room with a stack of copied pages tied in string.
 
-Eden stayed one moment.
-
-He looked at the crack.
-
-The grey dust.
-
-The dark above.
-
-Then he followed.
-
-In the corridor he passed Lysette.
-
-She was coming from the records room.
+She stopped when she saw them.
 
 "The lamp keeper," she said.
 
-"He'll fix it?"
+"He'll fix it?" Eden asked.
 
-"He said tomorrow."
+"Tomorrow morning."
 
 Tomorrow.
 
 Eden nodded.
 
-"Good work," Lysette said.
+Lysette shifted the papers against her hip. "Good work," she said.
 
-He looked at her.
+"You held the plan," he answered.
 
-"You held the plan," he said.
+For a moment she looked as if she might argue with that. Then she gave a small shrug and walked on.
 
-She shrugged.
+Eden went back to the dorm with the grey dust smell still in his nose.
 
-"Someone had to."
-
-She walked on.
-
-Eden watched her go.
-
-Then he went to report.
-
-The wall would hold tonight.
-
-Probably.
-
-He hated probably.
-
-But probably was what he had.
-
-He found Felix in the dorm room.
-
-Felix was on the floor doing push-ups badly.
+Felix was on the floor when he came in, attempting push-ups with heroic incompetence.
 
 "Why?" Eden asked.
 
@@ -782,156 +380,60 @@ Felix was on the floor doing push-ups badly.
 
 "Strong shaking."
 
-Eden sat on his bed.
+Eden sat on his bed and unlaced his boots.
 
-Felix collapsed.
+Felix collapsed onto his back. "How bad was the cellar?"
 
-"How was the cellar?"
-
-"Bad."
+ "Bad."
 
 "How bad?"
 
-"Grey dust bad."
+"Grey dust under the delegates' table bad."
 
-Felix rolled onto his back.
-
-"I hate when things are bad under tables."
+Felix stared at the ceiling. "I hate when things are bad under tables."
 
 "Specific."
 
-"It happened once."
-
-"When?"
-
-"Home. Rat."
-
-Eden looked at him.
+"It happened once. There was a rat."
 
 "This is not a rat."
 
 "I know. Rats are better."
 
-Felix sat up.
+The room went quiet.
 
-"Can we fix it?"
+Eden lay back and looked at the ceiling crack above his own bed. Another crack. Different building. Same unease.
 
-"Not without moving the delegates."
+He slept thinly.
 
-"So no."
-
-"So no."
-
-Felix lay back down.
-
-"Then what do we do?"
-
-"Watch."
-
-"I'm tired of watching."
-
-"Me too."
-
-They sat in the quiet.
-
-The dorm was dim.
-
-Someone laughed in another room.
-
-Normal sounds.
-
-Eden held onto them.
-
-Felix threw a pillow at the wall.
-
-It missed the hook and fell.
-
-"Bad throw," Eden said.
-
-"Everything is bad today."
-
-"Fair."
-
-Felix got up, picked up the pillow, and threw it again.
-
-It hit the hook.
-
-"Yes," he said.
-
-Small wins.
-
-Eden lay back.
-
-The ceiling was the same ceiling.
-
-The crack was under the hall.
-
-The lamp was still dark.
-
-The grey dust was still there.
-
-Tomorrow the delegates would sit down again.
-
-He would count.
-
-He would watch.
-
-He would stand in the dark corner and hope stone held.
-
-He closed his eyes.
-
-Sleep came slow.
-
-When it came, it was thin.
-
-He woke once in the dark.
-
-For a moment he thought he heard stone moving.
-
-He sat up.
-
-Listened.
+Before dawn he woke once with the certainty that stone had shifted somewhere below him. He sat up in the dark and listened.
 
 Nothing.
 
-Just the building settling.
+Just the school settling.
 
-He lay back down.
+In the morning he went to the hall before the delegates arrived.
 
-His heart took longer.
+The back corner lamp was burning.
 
-In the morning he went to the hall early.
+Twelve lights now. No dark corner.
 
-The corner lamp was still unlit.
+A small win.
 
-He found the lamp keeper.
+He stood under it for a moment, letting the ordinary brightness settle the night from his head. Light did not fix stone. It only made it harder for people to hide in corners.
 
-"Back corner," Eden said.
+Okoru came in through the side door and saw him looking up.
 
-The keeper looked annoyed.
+"Lamp keeper?" Okoru asked.
 
-"It's on the list."
+"Early," Eden said.
 
-"Move it up."
+"Good."
 
-"Who are you?"
+It was not much. A fixed lamp. A counted corner. But after a night under a cracked ceiling, Eden took what the room gave him.
 
-Eden looked at him.
+Then he looked at the delegates' table.
 
-The keeper sighed.
+The stone beneath it was still there.
 
-"Fine," he said.
-
-By the time the delegates came in, the corner lamp was burning.
-
-Eleven lit.
-
-Twelve now.
-
-Eden stood under it.
-
-Small win.
-
-The stone below the table stayed quiet.
-
-For now.
+For now, at least, it held.

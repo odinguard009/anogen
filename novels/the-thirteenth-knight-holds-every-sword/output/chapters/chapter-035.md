@@ -1,277 +1,135 @@
-# Chapter 35: Not For You
+# Chapter 35: Ration Week
 
-Wall rations week was the worst week on the Southern Wall, and the Southern Wall had a lot of bad weeks to compete with.
+> "An army marches on forms. Unfortunately." - Ysolde, by courier
 
-Eden held his bread in both hands and tried to break it. The bread did not break. It bent a little, made a sound like a small stone complaining, and stayed exactly as it was.
+Wall rations week was worse than the Choir.
 
-"Hit it on the table," Felix said.
+At least the Choir was honest.
 
-"I did. The table lost."
+The bread was frozen. The stew was thin. The ration lottery was posted on a board like a festival.
 
-Felix picked up his own piece and knocked it against the edge of the bench. The bench made a hollow sound. The bread did nothing.
+Felix stood in line with the hope of a man who believed in destiny.
 
-"I'm going to eat it anyway," Felix said.
+He won.
 
-"Your teeth will file a complaint."
+He opened the card.
 
-"My teeth can take it."
+NOT FOR YOU.
 
-He bit down. There was a crack. Not the bread. Felix's eyes watered. He set the bread down very carefully and said nothing for a while.
+He stared at it.
 
-The ration hall was a long stone room with two tables, one stove that didn't work, and a wind that came through the wall like it paid rent. Unit Seven sat at the near table with their trays. The trays held frozen bread, a grey lump that was supposed to be stew, and a cup of something hot that tasted like boiled rope.
+Rowan took the card, read it, and laughed so hard he had to sit down.
 
-Gorrath's voice rumbled in the back of Eden's head. *This is an insult. I have burned cities. I have eaten kings. You are feeding me boiled rope.*
+"I won," Felix said.
 
-*You're not eating it. I am.*
+"You won a message," Clara said.
 
-*I can taste it through you. That's worse.*
+Seraphine leaned over his shoulder. "Maybe it's spiritual."
 
-*Then stop tasting.*
+"It's personal," Felix said.
 
-*I can't. I'm stuck in here with you and your terrible food and your frozen bread. This is my prison. Not the Well. This.*
+Ysolde's courier arrived at noon with a leather case and dead eyes.
 
-Eden took a sip of the hot thing and didn't argue. The cup was warm in his hands. That was the only good thing about it.
+He found Eden by the supply post.
 
-At the other end of the hall, a courier from Ysolde's office was arguing with the Wall quartermaster. The courier had a stack of papers and the tired face of a man who had been arguing all morning.
+"Form thirteen-B," the courier said. "For every Husk."
 
-"Form 13-B," the courier said. "For every Husk."
+Eden looked at him.
 
-"For every Husk?" the quartermaster said. "We killed forty last week."
+"There were three probes and a cistern node."
 
-"Then you need forty forms."
+"Four forms."
 
-"They're dead."
+"One was under water."
 
-"The forms don't care."
+The courier held out the papers.
 
-"Can I file one form that says 'forty Husks'?"
+"Four forms."
 
-"No. One form per Husk. The office needs the individual count."
+Eden took them.
 
-"The office can come count them itself."
+In his head, Gorrath's voice grumbled like stone moving.
 
-The courier didn't blink. "The office sent me. I'm the count."
+*Paper war.*
 
-The quartermaster stared at him. The courier stared back. The courier had the better stare. He'd had more practice.
+*Not now,* Eden thought.
 
-Okoru watched from the bench with his arms crossed. "Fill out the forms," he said.
+*It is always now.*
 
-"All forty?"
+Eden filled out the forms.
 
-"All forty. The dead don't file complaints. The office does."
+Seraphine watched from the next post, chin in hand.
 
-"That's the second time someone's said that to me today," the quartermaster muttered.
+"You're very handsome when you're suffering," she said.
 
-"Then maybe it's true."
+"I'm writing about a drowned monster."
 
-Rowan leaned over to Eden. "Why do they need a form for every Husk?"
+"Still handsome."
 
-"Because someone in an office decided that," Eden said.
+Lysette, passing with a clipboard, did not look at them.
 
-"That's not a reason."
+She looked at them a little.
 
-"It's the only reason you're going to get."
+That evening the lamp over the east post flickered.
 
-The ration lottery started after the stew. A Wall sergeant stood on a crate with a tin box and shook it. Everyone in the hall had put a name slip in that morning. One name came out. One prize. This week the prize was a pie.
+Seraphine stood up.
 
-A real pie. Sitting on the crate beside the sergeant. Brown crust, steam still coming off it. The whole hall looked at it like it was a holy thing.
+"Watch this," she said.
 
-Felix grabbed Eden's sleeve. "I can smell it. I can actually smell it."
+She snapped her fingers and winked.
 
-"Don't get attached."
+The lamp flickered backward.
 
-"I'm already attached. I've named it."
+For one blink she was at Eden's post.
 
-The sergeant reached into the box. He pulled out a slip. He read it.
+Eden was where she had been.
 
-"Felix Arden."
+**[Switcheroo]**.
 
-Felix made a sound that wasn't a word. He was on his feet before the sound finished. He walked up to the crate like a man approaching a throne. The sergeant handed him the pie. Felix held it in both hands, eyes wide, face glowing.
+It lasted one breath before the honest light from the yard settled everything back into place.
 
-He looked at the card stuck in the crust.
+Felix dropped his spoon. "Do that again."
 
-He read it.
+"No," Lysette said from the walkway.
 
-His face changed.
+Seraphine smiled. "Too late."
 
-"What does it say?" Seraphine asked.
+Lysette wrote her up.
 
-Felix turned the card around. In neat handwriting, it said: *Not for you.*
+Again.
 
-The hall went quiet for half a second. Then someone laughed. Then everyone laughed. Felix stood there holding the pie he couldn't eat, looking at the card like it had personally betrayed him.
+The form shook in her hand while she wrote.
 
-"I hate this wall," he said.
+Seraphine saw the shake and, for once, said nothing.
 
-"Can I have it?" Rowan asked.
+Later, on the late shift, the camp went quiet.
 
-"It's not for me. It's not for anyone. It's a pie of lies."
+Not Choir quiet. Just tired.
 
-Okoru took the pie, read the card, and set it back on the crate. "Supply joke. Happens every month. Sit down, Arden."
+Seraphine sat beside Felix on the supply crates, passing him half a stolen biscuit.
 
-Felix sat down. He looked at his frozen bread. The bread looked back.
+"It was cold like this," she said.
 
-Seraphine reached over and patted his shoulder. "At least you won something."
+Felix looked at her.
 
-"I won a card that told me no."
+"At the lodge," she said. "Snow in the seams. Bad fire. Nine men came in."
 
-"That's still winning. Most people don't get a card."
+Eden, sitting a few steps away with the empty forms, spoke without looking up.
 
-"I don't want a card. I want pie."
+"Eleven men," he said.
 
-"Life is full of disappointment. Also frozen bread."
+Seraphine's eyes flicked to him.
 
-Rowan picked up the pie from the crate, sniffed it, and set it back down. "It smells real."
+"You said nine," Eden said.
 
-"It's real," the sergeant said from across the hall. "Just not for him."
+A small pause.
 
-"Who is it for?"
+"Nine came in," Seraphine said. "Two were carried."
 
-"Nobody. That's the joke."
+Felix took the biscuit and didn't make a joke.
 
-Rowan looked at the pie. He looked at Felix. "I'm sorry for your loss."
+The wind moved over the wall.
 
-"It was never mine. That's the worst kind of loss."
+Lysette's write-up form sat on the crate beside Seraphine, the ink still drying.
 
-***
-
-Night shift on the parapet was cold and long and boring. Those were the three things Eden had learned to expect.
-
-He stood at his post with his hands in his gloves and his collar up. The grey land beyond the Wall was dark. The torches hissed in the wind. Somewhere down the line a soldier coughed twice and went quiet again.
-
-Seraphine was at her own post, ten steps away, humming under her breath. It was the same out-of-tune wandering she always did when she was bored. Eden had stopped noticing it after the first hour. Now it was just part of the Wall, like the wind and the cold.
-
-Lysette walked the line, checking posts. She had her notebook out, her pen ready, her scarf pulled up over her chin. Eden's scarf. He looked away.
-
-She passed Seraphine's post. She passed Eden's. She kept walking.
-
-The moment she turned the corner, Seraphine looked over at Eden. She grinned. She snapped her fingers and winked.
-
-Eden knew that trick. **[Switcheroo]**. The air bent. He blinked, and he was standing at Seraphine's post. Seraphine was standing at his. Ten steps, swapped in a heartbeat.
-
-Eden looked down at his boots. Different stone under them. He looked up at Seraphine. She gave him a little wave.
-
-"Better view over here," she said from his post.
-
-"That's my post."
-
-"Not anymore. It's mine for the next hour. You get the wall crack. I named it Gerald."
-
-Eden looked at the wall crack. It was, in fact, a crack.
-
-He heard Lysette's boots coming back around the corner. He looked at Seraphine. She looked at him. She snapped her fingers again.
-
-Nothing happened.
-
-The lamp above her, his, flickered. The light bent backward for a moment, pulling toward the flame instead of away from it, and then snapped back to normal.
-
-Seraphine was still at Eden's post. Eden was still at Gerald.
-
-"Honest light," Seraphine muttered. "Every time."
-
-Lysette came around the corner. She stopped. She looked at Seraphine standing at Eden's post. She looked at Eden standing at Seraphine's.
-
-Her pen came out.
-
-"Seraphine," she said. "Why are you at Wren's post?"
-
-"Admiring the view."
-
-"You have a view."
-
-"His is better. He gets the crack."
-
-Lysette looked at the crack. It was an ordinary crack in ordinary stone.
-
-"That's a crack," she said.
-
-"Gerald has character."
-
-"Don't name the wall."
-
-"Too late. We have a bond."
-
-Lysette's face did not change. But she wrote something in her notebook. The form shook in her hand, just a little, but Eden saw it. She finished writing, looked at Seraphine once, and walked on. Her boots were sharp on the stone.
-
-Seraphine waited until she was gone. Then she slumped against the wall. "She's going to write me up again."
-
-"She is."
-
-"How many is that now?"
-
-"I stopped counting."
-
-"I haven't. It's seven. Seven write-ups. I'm going for the record."
-
-"What's the record?"
-
-"I don't know. I'll know when I pass it."
-
-Eden didn't say anything. He went back to watching the dark. The wind pushed at his collar. The crack in the wall sat there, being a crack.
-
-***
-
-The shift went on. The wind got colder. Eden's fingers went stiff inside his gloves. He flexed them, curled them, flexed them again. The torches along the battlement threw short orange light that the wind kept trying to blow out.
-
-Felix came up to bring them hot cups from the hall, complaining the whole way.
-
-"It's cold," he said. "It's so cold. I saw a rat wearing a coat."
-
-"Rats don't wear coats," Seraphine said.
-
-"This one did. It looked warmer than me. I was jealous."
-
-She took a cup from him. "Joke seventy-seven."
-
-"No. I just got here."
-
-"A man walks into a barracks with a duck on his head."
-
-Felix closed his eyes. "Why does he have a duck on his head?"
-
-"That's what the duck wants to know."
-
-Felix stared at her. "That's not a joke. That's a hostage situation."
-
-"It's a good joke."
-
-"It's a terrible joke. I want my cup back."
-
-She gave him the cup. He held it with both hands, drank, and made a face. "This tastes like the rope again."
-
-"Everything tastes like the rope."
-
-"I'm going to dream about rope. I can feel it happening." He left, muttering about ducks and rope.
-
-The mood shifted after that. The wind dropped. The torches burned steadier. The dark beyond the Wall felt closer somehow, not dangerous, just near.
-
-Seraphine leaned on the parapet with both elbows. Her cup sat beside her, untouched. She wasn't looking at anything. She was just looking out.
-
-Felix was halfway down the steps when he stopped. He came back up. He didn't say why. He just stood a few steps below them, holding his cup.
-
-Seraphine was quiet for a while. Then she spoke, not looking at Eden, looking out at the grey.
-
-"It was cold like this. At the lodge."
-
-Eden didn't move.
-
-Felix stood still on the steps. He didn't say anything. He just stood there.
-
-"Eleven men," Seraphine said. Her voice was flat. "Eleven men went in."
-
-Eden heard the words. He heard the number. Something in him, the part that counted things and couldn't stop, spoke before he thought.
-
-"You said nine," he said.
-
-Seraphine was quiet for a moment. The wind moved her hair across her face. Her eyes stayed on the dark.
-
-"Nine came in," she said. "Eleven men."
-
-Nobody said anything after that. Felix stood on the steps. Eden stood at the wall crack. Seraphine looked out at the grey land and said nothing else.
-
-The torches hissed. The cold sat on all of them. It was a different cold now. Not the wind kind. The kind that got inside.
-
-Lysette, from somewhere down the line, had stopped walking. Eden could see her shape in the dark, still, her notebook in her hand. She had heard the post swap earlier. She had seen it. She had written Seraphine up again, and the form had shaken in her hand.
-
-She didn't come closer. She didn't walk away. She just stood there in the cold, holding the notebook, not writing anything. The wind pulled at the edge of her scarf. Eden's scarf.
-
-Eden turned back to the wall. The dark stayed dark. The wind came back. Behind him, Seraphine started humming again, very quietly, like she needed the sound to fill the space where the words had been. It was the same out-of-tune wandering as before. It didn't sound the same. Not tonight. Not after what she'd just said out loud into the cold, dark air.
+No one touched it.

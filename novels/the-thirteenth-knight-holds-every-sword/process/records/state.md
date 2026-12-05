@@ -1,13 +1,13 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 30 (Wed 23 Dec, PR 112) [rewrite pass]
+## After ch 35 (Mon 11 Jan, PR 113) [rewrite pass]
 
-- Eden Wren: rank 8 posted after finals. Danced with Lysette on roof after Ball; told her "No" (was not on roof whole time). Lied to Rowan in clinic ("It wasn't me"). Sleeps without war dream after Ball night.
-- Lysette Hollen: folded away PR 110 Hollen-affair paper; suspects Eden more; left washed handkerchief in glove on apple tree; heard Rowan's "nothing" and concluded something.
-- Rowan Hale: suspects Eden's role in Ball/maze/lamp-house/archery-butts; chose friendship over pressing.
-- Valerius: silent suspicion toward Eden.
-- Duke Cassian Tormund: linked Strent letter ("late mother" not in Wren file) to roadblock attempt; heading to academy by car.
-- Open threads: Duke visit; Strent knowledge; Merrow/Ashen Crowns; Thornmere/Wren leak; stamped metal feather; Ilsabet fate; Hollen affair reference.
+- Squad Nine on Southern Wall Winter Rotation. Held Choir-silence fight (hand signs, Okoru [Tavu], Mirelle unseen strike). Cleared cistern Choir node.
+- Eden: used shadow gap in cistern chaos (unseen method), felt doors easier + Chill after. Wears Lysette's scarf.
+- King visited wall: called Eden "Cadet Wren", mentioned mother hating cold; asked Ysolde for second envelope (Eden overheard).
+- Lysette gave scarf; wrote Seraphine up for post swap (form shook).
+- Seraphine used [Switcheroo]; told Felix lodge memory ("nine came in" / Eden corrected to eleven, two carried).
+- Open threads: Duke heading to academy; Strent false-mother lead; second envelope; cloud-tall silhouette on horizon; Merrow/Thornmere; feather.
 
 ## Next
-- Ch 31 per arc-1 outline (Fri 25 Dec, rooftop/lower city). Obey world-lock/canon, N12 worldbuilding, no info dump.
+- Ch 36 per arc-1 outline. Obey world-lock/canon, N12 worldbuilding, no info dump.

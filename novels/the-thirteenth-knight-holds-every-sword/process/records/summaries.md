@@ -164,3 +164,23 @@ hook: threat | open: Rowan/Lysette suspicion growing; can Eden keep cover | debt
 ## Ch 30 - The Wrong Name
 Wed 23 Dec (Duke POV). Duke Cassian Tormund reads stolen roadblock-gang report (route sold, his name misspelled) and Strent's academy letter about Eden's absences mentioning "the boy's late mother" though Wren file lists none. He checks helm fit in chapel humming, then asks Bertram for the car to visit the academy.
 hook: reveal | open: why Strent wrote about nonexistent mother; who sold route; Duke's next move | debts: Duke threat active toward Eden | knows: Duke connects Strent letter and Wren-file gap; Bertram obeys | first-use: none
+
+## Ch 31 - Winter Rotation
+Monday 4 Jan. Squad Nine arrives at Southern Wall for Winter Rotation. Sergeant teaches mana-lock/aura misfire and Ward-plate basics as veterans handle Husk probe. Groundskeeper hums out of tune at stores. Old soldier says ground is cold "like she turned her back." Every bird on battlement goes silent at once.
+hook: threat | open: what Choir is coming; groundskeeper hint; southern front truth | debts: none paid | knows: squad learns wall reality; Eden notices humming/omens | first-use: aura/mana-lock/Ward-plate terms on page
+
+## Ch 32 - Hand Signs
+Tuesday 5 Jan. Choir silence hits wall; Squad Nine fights climbing Husks by hand signs. Okoru binds Husk leg with [Tavu]; Mirelle strikes unseen beside Eden; Lysette reads Eden's signs. Line holds. Stone trembles under wall after silence ends.
+hook: reveal | open: Choir moving under wall; Mirelle proximity | debts: none | knows: Eden senses Mirelle unseen; squad survives as unit | first-use: [Tavu]
+
+## Ch 33 - The Second Envelope
+Thursday 7 Jan. Royal inspection at wall camp. King greets "Cadet Wren" and says his mother would have hated the cold. Eden overhears king ask Ysolde for second envelope. Lysette gives Eden her scarf under pretext of paperwork; he wears it all winter.
+hook: reveal | open: second envelope; king's personal knowledge | debts: Lysette care deepens | knows: Eden hears second envelope; Lysette notices king moment | first-use: none
+
+## Ch 34 - Cistern
+Saturday 9 Jan. Squad enters wall cistern to kill Choir node before next silence. Eden drops node into deep water through its shadow in chaos; Thread Line used by Okoru; Rowan's Dawnbreak light bursts once. Eden feels doors come easier and takes Chill. On horizon a cloud-tall silhouette moves once.
+hook: threat | open: silhouette identity; Eden's door ease | debts: node removed | knows: squad sees node fall not method; Eden feels after-effect | first-use: [Thread Line], Dawnbreak burst
+
+## Ch 35 - Ration Week
+Monday 11 Jan. Wall ration week: frozen bread, Husk paperwork (Form 13-B), Felix wins "Not for you" lottery card. Seraphine uses [Switcheroo] to swap posts near Eden; Lysette writes her up, form shaking. Late shift Seraphine tells lodge memory to Felix; Eden corrects numbers (11 men / 9 came in).
+hook: reversal | open: Lysette's shaken form; lodge memory weight | debts: comic relief with grief under it | knows: Felix hears lodge memory; Eden knows numbers | first-use: [Switcheroo]

@@ -31,6 +31,13 @@ These are the Hush and its Hushborn. The public does NOT know they wear human fa
 | Veil | "A woman smiled one beat too late. Her shadow stayed flat while she turned." | It wears a face the soldiers will defend | It cannot say the victim's middle name; its eyes go grey in clean light for one breath; Inead shows the grey body |
 | Mawgate | "The tunnel floor was warm. Grey things came out of a hole that had not been there at dusk." | It opens under a camp full of sleeping people | Oil lines make hard edges of light and dark; deep water; a short hold by black soldiers |
 
+
+#### Hushborn at sea (owner 2026-12-06)
+- Hushborn can emerge at sea from coastal/undersea Mawgates or ride Grey Tide into straits/harbors. They do not need ships.
+- Deep open water is not a stable mass-invasion route: pressure and Mana Shear disrupt many Hushborn forms and scatter swarms.
+- Coasts, ports, reefs, straits, and river mouths are vulnerable. Ships can be attacked from below or during Grey Tide.
+- Sea-form variants exist (Tidewraith/leech/swarm types) that cling to hulls, foul propellers, and climb mooring lines; Choir effects at sea are especially dangerous because sound commands fail.
+- Counters: depth charges, mana nets, hull wards, searchlights/mana lamps, sonar-like mana ping, sealed compartments, and flight-spirit/heavy-aircraft recon when weather allows.
 #### Layer 3: the general-class monsters
 
 A general-class monster is a **Hierarch**: a Hushborn mind with human-level thought and one theme borrowed from a dead world. Seven are known. They are not bigger Husks; they plan. Never introduce one without an earlier silhouette, sound or report.

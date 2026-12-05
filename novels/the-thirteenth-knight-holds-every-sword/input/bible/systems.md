@@ -729,3 +729,14 @@ Every power has a price. Each price is shown on the page in plain words (cold, a
 ## Levels or ranks
 
 There are no levels and no ranks of power in this world. A mana orb shows the size of the mana tank only. Standing (section 17) is a description of what a person has done, not a rank. The Ladder (school order, characters.md) is a student's place in the year, not a measure of power. Two people with the same job can fight in opposite ways.
+
+## Mana use in daily life and disasters (owner 2026-12-06)
+- Mana is universal, but **active magic is not universal skill**. Most citizens live with mana devices; only trained/licensed people use active spellcraft/knight arts reliably.
+- Common civilian uses: mana lamps, cookers/heaters, chill-cabinets, radios/telephones, mana engines, veinline rail, elevators, workshop tools, cameras/press, mana guns (licensed).
+- Common military/knight uses: aura reinforcement, weapon arts, wards, healing, Tenet skills, flight-spirit control, vehicle/aircraft mana systems.
+- Costs/limits: fatigue, tremor, nosebleed, numbness, core chill/burn, blackout; overdraw can injure or kill.
+- Disasters/constraints:
+  - **Air:** mana turbulence/mana disaster destabilizes aircraft under 30 tons.
+  - **Sea:** Mana Shear tears weak mana constructs in deep currents; Grey Tide scrambles mana sense/compass/radio near Pale; Undersea Vein Quake can open faults/Mawgates.
+  - **Land:** Pale Dead Zone (mana-silent), Vein Quake, Sinkwell, Ash/Grey Drift.
+- Scene rule: every unusual magic/tech outcome states source (core/stone/vein/device), limit (range/time/cost), and local condition (weather/ward/Pale/sea shear/turbulence).

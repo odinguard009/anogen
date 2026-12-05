@@ -213,5 +213,40 @@
       "weather",
       "mana fuel/range"
     ]
+  },
+  "mana_rules": {
+    "shared_by_everyone": true,
+    "active_spellcraft": "uncommon/trained/licensed; high-capacity combat users rare",
+    "daily_life": "mostly mana-powered devices, not casual spell spam",
+    "overuse": [
+      "fatigue",
+      "tremor",
+      "nosebleed",
+      "numbness",
+      "core chill/burn",
+      "blackout"
+    ],
+    "disasters": {
+      "air": [
+        "mana turbulence/mana disaster (<30t aircraft unsafe)"
+      ],
+      "sea": [
+        "Mana Shear",
+        "Grey Tide",
+        "Undersea Vein Quake"
+      ],
+      "land": [
+        "Pale Dead Zone",
+        "Vein Quake",
+        "Sinkwell",
+        "Ash/Grey Drift"
+      ]
+    },
+    "hushborn_sea": "can emerge via coastal/undersea Mawgates or grey tides; deep open water unstable for mass invasion; coasts/straits/harbors vulnerable; tide-adapted sea forms exist",
+    "scene_reasoning_required": [
+      "source",
+      "limit",
+      "local condition"
+    ]
   }
 }

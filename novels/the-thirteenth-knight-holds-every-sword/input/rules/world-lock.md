@@ -171,6 +171,16 @@ Rules: Pillars are Void shadow commanders, not humans. They may command lesser V
 - Religion/faith: people of Elysmar know the old gods/tenets (Aurelune, Sepiroth/Vault myths, saints/tenets) as faith, ritual, and politics. Faith is present but not sermonized; show it through oaths, funerals, temples, holidays, and arguments.
 - Do not turn chapters into lore essays. Reveal politics/religion through character choices, institutions, and scene details.
 
+
+## 17. Mana use and mana disasters (owner 2026-12-06)
+- **Mana is shared by everyone**, but **active spellcraft is uncommon**. Most people use mana passively through devices (lamps, stoves, engines, radios, trains, guns, elevators, medical tools). Trained active users (knights, medics, engineers, licensed mages) are a minority; high-capacity combat users are rare.
+- **Daily-life rule:** magic is not casual spell spam. Civilian mana use is mostly device-based and regulated (licenses/permits for weapons, flight, high-output cores, restricted zones).
+- **Overuse/cost:** active mana use causes fatigue, tremor, nosebleed, numbness, core chill/burn, or blackout. Pushing past safe limit risks injury/death.
+- **Air mana disaster:** mana turbulence/mana disaster destabilizes aircraft under 30 tons (section 2).
+- **Sea mana disasters:** *Mana Shear* (deep-sea mana currents tear weak mana constructs), *Grey Tide* (Pale-adjacent fog that scrambles mana sense/compass/radio), *Undersea Vein Quake* (opens faults/Mawgates near shelves and straits).
+- **Land mana disasters:** *Pale Dead Zone* (mana-silent grey land; devices weaken/fail), *Vein Quake*, *Sinkwell* (collapsed mana well), *Ash/Grey Drift* (Hush-tainted dust from south).
+- **Hushborn at sea:** they can emerge from coastal/undersea Mawgates or follow grey tides into shallows. Deep open water is not a stable mass-invasion route (pressure + mana shear disrupt many forms), but coasts, straits, harbors, and ships are vulnerable. Tide-adapted Hushborn exist (sea-form variants) and attack hulls/ports.
+- **Reasoning rule for scenes:** every unusual magic/tech outcome needs a source (core, mana stone, vein, device), a limit (range/time/cost), and a local condition (weather, ward, Pale, sea shear, turbulence).
 ## 11. Production checklist [owner direction 2026-12-06]
 - Per chapter: read outline beat + state/summaries/knowledge/bible/rules -> draft scene-first (2000-2500) -> manual clarity/canon pass -> `check_chapter.py --strict` -> `gate.py` -> update summaries/state -> commit+push chapter+records only.
 - Do not stop between chapters except hard blocker (e.g. GitHub 403) or owner instruction. If context is full, checkpoint and continue.

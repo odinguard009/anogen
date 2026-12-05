@@ -500,6 +500,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Regency Writ
 - Regent
 - Remember
+- Renn
 - Renaud
 - mana orb
 - Ressa

@@ -1,64 +1,84 @@
-# Chapter 118: Cups for Lying
+# Chapter 118: Three Cups
 
-The merchant laid the cups out like treasure.
+The cup merchant came on a rain morning, which made his goods look cleaner than they were.
 
-Six of them. White clay. Blue glaze. Clean rims.
+Eden saw him in the service lane behind the hall, where deliveries were checked before they reached the delegates. Two crates stood open on the wet stone. Inside, cups were packed in straw, white clay with a blue line around the rim.
 
-"Best in the market," he said.
+They were pretty.
 
-Okoru looked at the cups like they had insulted his mother.
+That was the first warning.
 
-Eden stood behind him with a list in his hand and said nothing.
+Pretty things got through doors faster.
 
-The storeroom behind the Assembly hall smelled of stone dust and old straw. Crates stood open. A clerk checked marks on a board.
+The merchant was a small man with a quick smile and a ledger tucked under his arm. He talked while the clerk counted.
 
-Okoru picked up one cup.
+"Finest kiln work. No cracks. No stains. Good for hot tea, cold tea, wine, and official disappointment."
 
-He turned it.
+The clerk did not laugh.
 
-He tapped it with one thick finger.
+Rowan did.
 
-The cup made a soft sound.
+Eden was there because Okoru had put him on delivery watch after the upper hall seam. Watch the doors. Watch the hands. Watch what came in clean.
 
-"Too thin," Okoru said.
+He watched the cups.
 
-"Thin is fine," the merchant said. "Fine cups for fine guests."
+The merchant handled them with care. Too much care. A man selling crockery did not usually touch every cup like it mattered which one went where.
 
-"Fine guests break thin cups."
+The clerk lifted one, turned it, tapped it with a fingernail.
 
-"Then they buy more."
+A clear ring.
 
-Okoru's face did not change.
+"Good," the clerk said.
 
-The merchant smiled harder.
+The merchant reached in and turned the crate slightly.
 
-Eden looked at the cups.
+A small move.
 
-White clay. Blue glaze.
+Eden saw it.
 
-The glaze caught the light.
+He was making sure certain cups stayed on top.
 
-He stepped closer.
+Eden moved to the other side of the table.
+
+"Leave them," he said.
+
+The merchant's hands stopped.
+
+"I am arranging."
+
+"Leave them.
+
+The merchant smiled wider.
+
+Eden stepped closer.
 
 "May I?" he asked.
 
-The merchant looked at him, then at Okoru.
+The clerk looked at Okoru's empty place in the doorway, then at Eden.
 
-Okoru grunted.
+"Be quick."
 
-Eden picked up a cup.
+Eden took the cup.
 
-It was light. Too light.
+It was light in his hand. Smooth. Well made. The kind of cup that felt harmless because it was ordinary.
 
-He turned it under the lamp.
+That was the trick of most dangerous things.
 
-A line showed under the glaze.
+It was light. Smooth. The blue line around the rim was neat.
 
-Thin. Dark. Not a crack.
+Eden turned it in his hands.
 
-A line drawn inside the clay before the glaze went on.
+Under the glaze, faint as a hair, a second line ran beneath the blue.
 
-He put it down and picked up another.
+Not decoration.
+
+A mark.
+
+He held the cup up to the grey light.
+
+The line showed only when the angle was right.
+
+He picked up another.
 
 Same line.
 
@@ -66,682 +86,622 @@ A third.
 
 Same.
 
-He set the cup down carefully.
+He set the three cups in a row.
 
-"How many of these went to the delegates' table?" Eden asked.
+From above they looked identical.
 
-The merchant blinked.
+From the angle of the light, each carried the same hidden mark.
 
-"These are samples."
+Three cups out of twenty-three.
 
-"How many?"
+Not random damage.
 
-The merchant looked at the clerk.
+A choice.
 
-The clerk looked at his board.
+Rowan leaned over his shoulder.
 
-"Three crates," the clerk said. "This morning."
+"Fancy," Rowan said.
 
-Eden's stomach went cold.
+"Look under the glaze," Eden said.
 
-"Where?"
+Rowan squinted.
 
-"Upper hall. Tea service."
-
-Okoru was already moving.
-
-"Show me," he said.
-
-The upper hall tea room was empty when they got there.
-
-The table was set.
-
-Six cups at each place. Water cups. Tea cups.
-
-Eden went down the line.
-
-He did not touch at first.
-
-He looked.
-
-The light from the window hit the glaze.
-
-One.
-
-A line under the blue.
-
-Two.
-
-Three.
-
-He stopped at the third and lifted it.
-
-Same thin dark mark.
-
-A cup that looked clean until the light found it.
-
-Okoru stood beside him.
-
-"Poison?" Okoru asked.
-
-"No," Eden said. "Not poison."
-
-"Then what?"
-
-Eden turned the cup in his hand.
-
-A line under glaze could be a maker's flaw.
-
-It could also be a mark.
-
-A way to know which cup was yours.
-
-Which cup to give.
-
-Which cup to take.
-
-He thought of Seraphine's hands moving cups on a table.
-
-Tap. Slide.
-
-A room looking left.
-
-"Mark," he said.
-
-Okoru swore under his breath.
-
-He took the cup from Eden and held it up to the window.
-
-The line showed again.
-
-He turned the cup.
-
-The line stayed in the same place.
-
-Not random.
-
-A maker's flaw wandered. It broke. It faded.
-
-This one sat in a clean curve, just under the rim, where a hand would know to look.
-
-Okoru set it down hard.
-
-Not hard enough to break.
-
-Hard enough to make the clerk jump.
-
-"How long?" Okoru asked.
-
-The clerk blinked. "How long what?"
-
-"How long have these cups been in this room?"
-
-"This morning. I said."
-
-"Before tea?"
+"I see a line."
 
 "Yes."
 
-"Did anyone drink?"
+"Is that for tea or for lying?"
 
-The clerk went pale.
+The merchant's smile twitched.
 
-"I don't know. The first service was at noon."
+Eden set the cup down carefully.
 
-Eden looked at the table.
+"How many have this line?" he asked.
 
-No spilled tea. No cups turned over.
+The merchant spread his hands. "All good cups have marks. Kiln marks. Craft marks."
 
-No panic.
+"This one is under the glaze."
 
-If someone had used the marks, they had used them quietly.
+"Fine craft."
 
-Or they had not used them yet.
+Eden looked at the clerk.
 
-He did not know which was worse.
+The clerk looked at the cups.
 
-"Clerk," Okoru barked.
+The merchant looked at the gate.
 
-The clerk came running.
+"Where are these going?" Eden asked.
 
-"These cups," Okoru said. "Where is the bill?"
+"Delegates' table," the clerk said. "Replacement set."
 
-The clerk shuffled papers.
+Of course.
 
-"Here."
+Eden picked up three cups and set them apart.
 
-Okoru took it.
+"These three don't go in," he said.
 
-He read.
+The merchant's smile thinned. "You are a guard, not a potter."
 
-Eden watched his eyes.
+"Today I'm both."
 
-Okoru's jaw tightened.
+The merchant laughed, too loud.
 
-"Whose house?" Eden asked.
+The clerk looked uneasy now.
 
-Okoru handed him the bill.
+Rain dripped from the gate behind them. Somewhere in the hall a bell rang for the morning session.
 
-The merchant's mark sat at the top.
+The cups were meant to be inside before that bell.
 
-Below it, the buyer line.
+Eden understood the timing.
 
-*Delivered for House Merrow, by order of steward.*
+Okoru arrived before the merchant could decide whether to be offended or afraid.
 
-Eden read it twice.
+He listened. He looked at the cups. He held one to the light.
 
-House Merrow.
+His face went flat.
 
-He gave the bill back.
+"Bill," he said.
 
-Okoru folded it once and put it inside his coat.
+The merchant hesitated.
 
-"Get all three crates off this table," he said.
+Okoru held out his hand.
 
-The clerk stared.
+The merchant gave him the ledger.
 
-"Now," Okoru said.
+Okoru turned pages.
 
-The clerk moved.
+Stopped.
 
-Eden helped.
+Eden saw the name before Okoru said it.
 
-Cup by cup.
+A house name.
 
-Six on the table. Twelve on the sideboard. More in the crate.
+Written neat, paid in full.
 
-He counted as he lifted.
+Okoru closed the ledger.
 
-Every marked cup went to the left.
+"Take the crates," he told the guards.
 
-Plain cups to the right.
-
-Three marked ones on the delegates' table.
-
-Eight more in the crates.
-
-Eleven.
-
-A tea service built to sort people.
-
-The merchant was waiting in the storeroom when they came back.
-
-He had his smile ready.
-
-It fell when he saw Okoru's face.
-
-"Who gave the order?" Okoru asked.
-
-The merchant swallowed.
-
-"Steward. House Merrow. I have the paper."
-
-"You gave marked cups."
-
-"Marked?"
-
-"The line under the glaze."
-
-The merchant's eyes moved.
-
-Too fast.
-
-"Flaw," he said. "Kiln flaw. Happens."
-
-"Eleven times?"
-
-The merchant said nothing.
-
-Eden looked at him.
-
-Not a poisoner.
-
-A man who sold cups and did not ask why the buyer wanted lines in them.
-
-Maybe.
-
-"Did the steward ask for the line?" Eden asked.
-
-The merchant licked his lips.
-
-"He asked for a set," the merchant said. "Private set. He said the house liked a mark so servants wouldn't mix them."
-
-"And you believed that?"
-
-"I sell cups," the merchant said. "I don't sell questions."
-
-Okoru made a low sound.
-
-That was the whole city in one sentence.
-
-Eden looked at the marked row.
-
-A private set.
-
-Easy words. Clean words.
-
-The kind of words that made poison look like good service.
-
-"Where did you get the clay?" Eden asked.
-
-The merchant looked relieved to get a smaller question.
-
-"South road," he said. "Same as always."
-
-South.
-
-Eden kept his face still.
-
-Okoru stepped closer.
-
-"If I find one more marked cup in this building," Okoru said, "I will use you as the handle."
-
-The merchant nodded fast.
-
-They left him there.
-
-In the corridor Okoru said, "Merrow."
-
-"Yes."
-
-"I hate that name."
-
-"Yes."
+The merchant started to protest.
 
 Okoru looked at him.
 
-"You saw the line fast."
+The merchant stopped.
 
-Eden shrugged. "The light hit it."
+The cups were carried to the side room. The merchant was carried to a different room with two guards and no tea.
 
-Okoru held his look for one moment.
-
-Then he grunted.
-
-"Good eyes," he said.
-
-It was not praise.
-
-It was a warning.
-
-Eden nodded.
-
-He went to find Ysolde.
-
-He found Rowan instead.
-
-Rowan was carrying a chair for no clear reason.
-
-"Why do you have a chair?" Eden asked.
-
-"Clara said put it there."
-
-"Where?"
-
-Rowan looked around.
-
-"I forgot."
-
-Eden took the chair and set it against the wall.
-
-Rowan looked grateful.
-
-"What were you doing?" Rowan asked.
-
-"Counting cups."
-
-Rowan frowned.
-
-"Cups for tea?"
-
-Eden thought of the line under the glaze.
-
-"Cups for lying," he said.
-
-Rowan nodded like that made perfect sense.
-
-Then he said, "I hate lying cups."
-
-Eden almost laughed.
-
-Almost.
-
-He went to wash the stone dust off his hands.
-
-The water ran clear.
-
-The mark stayed in his head.
-
-House Merrow.
-
-Three cups on the table.
-
-A line only the light could see.
-
-He dried his hands and went to the records room.
-
-Ysolde was there, because Ysolde was always there when paper started to smell wrong.
-
-She was reading a delivery slip with a pen between her fingers.
-
-"You're making that face," she said without looking up.
-
-"Everyone says that."
-
-"Everyone is right."
-
-Eden put the bill on the table.
-
-Ysolde read it.
-
-Her pen stopped.
-
-"Merrow," she said.
-
-"Yes."
-
-She read the line again.
-
-"By order of steward," she said.
-
-"That's what it says."
-
-"That's what it wants to say."
-
-She set the bill down.
-
-"Marked cups," she said. "That's old."
-
-"Old how?"
-
-"Old as table games. Old as cheating lords. Mark the cup, pour the drink, know who gets it." Her eyes stayed on the paper. "It can be harmless."
-
-"It can be."
-
-"It can also be poison."
-
-Eden said nothing.
-
-Ysolde looked at him.
-
-"You counted them," she said.
-
-"Eleven."
-
-"On the table?"
-
-"Three."
-
-Ysolde's mouth tightened.
-
-"Three delegates," she said.
-
-"Or three seats."
-
-"Same thing."
-
-She stood.
-
-"Show me."
-
-They went back to the upper hall.
-
-The clerk had already pulled the crates.
-
-The marked cups sat in a row on the sideboard now.
-
-Plain cups on the other side.
-
-Two piles.
-
-Eden had seen this before.
-
-Ysolde walked down the row.
-
-She did not touch.
-
-She looked.
-
-"Good work," she said.
-
-"Okoru did the moving."
-
-"You did the seeing."
-
-Eden did not answer that.
-
-Ysolde picked up the bill again.
-
-"House Merrow buys cups," she said. "A steward signs. Cups come with marks. Three marked cups reach the table."
-
-She looked at the empty places where the cups had been.
-
-"Not enough to kill everyone," she said.
-
-"Enough to pick someone," Eden said.
-
-Ysolde nodded.
-
-"Enough to pick someone."
-
-The room felt colder.
-
-Eden looked at the table.
-
-Six places. Six seats.
-
-If you knew which cup was marked, you knew where to pour.
-
-You could hand death like service.
-
-He swallowed.
-
-"Do we tell the Assembly?" he asked.
-
-Ysolde gave him a look.
-
-"Tell them what?" she said. "A merchant sold bad cups? A steward ordered the wrong set? House Merrow likes lines in its clay?"
-
-"All true."
-
-"All useless."
-
-She tapped the bill.
-
-"This is useful. Quietly."
-
-Eden nodded.
-
-Quietly.
-
-He was getting tired of quietly.
-
-But tired did not change the room.
-
-Ysolde slid the bill into her folder.
-
-"I'll keep this," she said.
-
-"Okoru has it."
-
-"Okoru has a fold in his coat. I have a folder."
-
-That was hard to argue with.
-
-She looked at the cups again.
-
-"Eleven," she said.
-
-"Yes."
-
-"Make sure there are no twelve."
-
-Eden went back to the crates.
-
-He checked every cup.
-
-Turn. Light. Line. No line.
-
-The clerk hovered.
-
-"Am I in trouble?" the clerk asked.
-
-"Did you draw lines in cups?"
-
-"No!"
-
-"Then maybe not."
-
-The clerk looked like that did not help.
-
-Eden kept checking.
-
-Twelve. Thirteen. Fourteen.
-
-No line.
-
-Fifteen had a line.
-
-He set it with the marked pile.
-
-"Twelve," he said.
-
-Ysolde closed her eyes for one second.
-
-"Of course," she said.
-
-Twelve marked cups.
-
-Twelve was a cleaner number.
-
-A set.
-
-He checked the rest.
-
-No more.
-
-Twelve.
-
-Three on the table. Nine in crates.
-
-Ready.
-
-Ysolde wrote the number down.
-
-Her pen pressed hard.
-
-"Someone was patient," she said.
-
-Eden looked at the row of marked cups.
-
-Patient was right.
-
-This was not a wild move.
-
-It was a table prepared before the meal.
-
-He thought of the seam on the upper hall wall.
-
-A door you could cut later.
-
-Cups you could use later.
-
-Small preparations.
-
-The kind that waited.
-
-"Can I go?" the clerk asked.
-
-"No," Ysolde said.
-
-The clerk wilted.
-
-Eden almost felt sorry for him.
-
-Almost.
-
-On the way out he passed Rowan again.
-
-Rowan had found the chair.
-
-He was sitting in it in the middle of the corridor.
-
-Clara stood over him with her arms crossed.
-
-"I told you to put it back," she said.
-
-"I did."
-
-"You're sitting in it."
-
-"I'm keeping it safe."
-
-Eden stepped around them.
-
-Rowan looked up.
-
-"Did you finish counting cups?" he asked.
-
-"Yes."
-
-"Were they for tea or for lying?"
-
-Clara looked at Eden.
-
-Eden looked at Rowan.
-
-"Lying," he said.
-
-Rowan nodded.
-
-"Bad cups," he said.
-
-"Yes."
-
-Clara pulled the chair back with one hand.
-
-Rowan stood up quickly.
-
-Eden kept walking.
-
-Behind him he heard Rowan say, "See? I was guarding it."
-
-He did not hear Clara's answer.
-
-He didn't need to.
-
-The hall ahead was busy again. Servants. Guards. A delegate laughing too loud.
-
-Normal life.
-
-Twelve marked cups in a side room.
-
-A bill with Merrow's name.
-
-Eden went back to his post.
-
-He stood by the wall.
-
-He watched the cups pass on trays.
-
-Every white cup looked the same now.
-
-That was the problem with seeing a thing.
-
-After that, you couldn't stop seeing it.
-
-He kept his hands still.
-
-He kept his face plain.
+Eden stayed with the crates.
 
 He counted.
 
-One tray. Two trays. Three.
+Twelve cups in the first crate.
+
+Eleven in the second.
+
+Twenty-three.
+
+He checked each one against the light.
+
+Three had the line.
+
+Only three.
+
+He separated them.
+
+Three marked cups.
+
+For a table of thirteen delegates.
+
+Not enough to poison everyone.
+
+Enough to poison the right ones.
+
+He found Lysette in the records corridor and told her.
+
+She did not ask if he was sure.
+
+She took out her notebook.
+
+"Three?" she said.
+
+"Three."
+
+"Where were they going?"
+
+"Delegates' table."
+
+Her pen paused.
+
+"Which seats?"
+
+Eden closed his eyes.
+
+He had seen the table set that morning.
+
+He had seen the place cards.
+
+"The middle," he said. "Left of center. Two on the right."
+
+Lysette wrote it down.
+
+She looked at the names.
+
+Her face changed.
+
+"Those seats are not random," she said.
+
+"No."
+
+She closed the notebook.
+
+"Come with me."
+
+They went to Okoru.
+
+Okoru listened, looked at the seat map, and swore under his breath.
+
+"House again," he said.
+
+The ledger lay on the table.
+
+The house name sat on the page like a thumbprint.
+
+Eden looked at the three cups.
+
+White clay. Blue rim. One hidden line.
+
+A cup was a small thing.
+
+That was why it worked.
+
+No one feared cups.
+
+No one counted them.
+
+He had.
+
+When they left the side room, Rowan was waiting in the corridor.
+
+"Are the cups bad?" he asked.
+
+"Yes."
+
+"All of them?"
+
+"Three."
+
+Rowan frowned. "Why only three?"
+
+Eden looked back at the closed door.
+
+"Because three was enough," he said.
+
+Rowan thought about that.
+
+Then he nodded.
+
+He did not understand all of it.
+
+He understood enough.
+
+That night the delegates drank from plain cups.
 
 No lines.
 
-For now.
+No marks.
 
-That would have to be enough for one long and hard day.
+The sitting ended without a cup falling.
 
-He kept walking and did not look back.
+Eden stood at the back wall and watched the table anyway.
+
+Three cups in a side room.
+
+Three seats at a table.
+
+One house name on a bill.
+
+He kept the count.
+
+The hall stayed quiet.
+
+The quiet felt borrowed.
+
+The next morning the merchant's room was empty.
+
+Not escaped. Released.
+
+Okoru told Eden with a face like stone.
+
+"Released?" Eden said.
+
+"House seal came down. Jurisdiction claim. They took him."
+
+Eden looked at the floor.
+
+A house name on a bill.
+
+A house seal on a release.
+
+The same direction.
+
+"Did we keep the cups?" he asked.
+
+"Yes."
+
+"The ledger?"
+
+"Copy."
+
+"Good."
+
+It was not good.
+
+It was something.
+
+Lysette found him at the back wall before the sitting.
+
+She had the copy folded in her notebook.
+
+"The house is Merrow," she said.
+
+Eden nodded.
+
+He had already known.
+
+Hearing it said out loud made it heavier.
+
+"Three cups," Lysette said. "Three seats. One house."
+
+"Yes."
+
+"And the merchant is gone."
+
+"Yes."
+
+She closed the notebook.
+
+"Then the cups were the message," she said. "Not the whole plan."
+
+Eden looked at the delegates taking their places.
+
+Thirteen chairs.
+
+Thirteen people.
+
+Three marked cups that never reached them.
+
+Something else would.
+
+He stood at the back wall and watched the table.
+
+Felix came to stand beside him.
+
+"You're doing the cup stare," Felix said.
+
+"Yes."
+
+"Any cups?"
+
+"Plain ones."
+
+"Good."
+
+Felix paused.
+
+"For now?"
+
+"For now."
+
+They watched the sitting begin.
+
+The doors stayed shut.
+
+The cups stayed clean.
+
+The house name stayed in Lysette's notebook.
+
+It was not enough.
+
+It was what they had.
+
+That evening Eden copied the house name from Lysette's note onto his own scrap.
+
+Merrow.
+
+He wrote it once.
+
+The ink looked ordinary.
+
+Names always did.
+
+He thought about the merchant's hands. The way he had turned the crate. The way he had smiled too much.
+
+A man paid to deliver cups.
+
+A man who knew which cups mattered.
+
+The chain went up from there.
+
+Merchant.
+Bill.
+House.
+
+Above the house?
+
+He didn't know.
+
+He folded the scrap and put it in his boot with the other papers.
+
+His boot was becoming a library of bad things.
+
+Felix looked over from his bed.
+
+"You're hiding paper in your shoe again," he said.
+
+"Yes."
+
+"That's disgusting."
+
+"It's practical."
+
+"Disgusting and practical."
+
+Eden lay down.
+
+The mattress was thin. The room was cold. Someone in the next dorm was laughing too loud.
+
+Normal sounds.
+
+He held onto them.
+
+Tomorrow there would be another sitting.
+
+Another table.
+
+Another chance for something small to pass through a door.
+
+He would be there.
+
+Watching cups.
+
+Counting lines.
+
+It was not the work people sang about.
+
+It was the work that kept them alive.
+
+He closed his eyes.
+
+The rain hit the window.
+
+Somewhere in the city a merchant was sleeping in his own bed because a house seal had opened a door.
+
+Eden did not sleep for a long time.
+
+When he did, he dreamed of cups.
+
+All of them white.
+
+All of them clean.
+
+All of them wrong.
+
+He woke before dawn with the taste of old stone dust in his mouth.
+
+Not real stone dust.
+
+Memory.
+
+He dressed in the dark and went down to the yard.
+
+The stone was wet. The air was cold. The hall loomed above the lower roofs like something that never slept.
+
+Eden stood at the pump and washed his face.
+
+The water was colder than the air.
+
+Good.
+
+He needed cold.
+
+It made the edges clear.
+
+Okoru was already in the yard, checking the duty list.
+
+"You're up early," Okoru said.
+
+"Yes."
+
+"The cups?"
+
+"Still in the side room."
+
+"Merchant?"
+
+"Gone."
+
+Okoru grunted.
+
+"Figures."
+
+He handed Eden a fresh list.
+
+Back wall again.
+
+Eden took it.
+
+The back wall was becoming his place.
+
+He did not mind.
+
+From there he could see the room.
+
+From there he could count.
+
+He folded the list and put it in his pocket.
+
+The day had not started.
+
+It already felt long.
+
+He walked the corridor to the hall with the list in his pocket and the cup marks in his mind.
+
+The delegates would arrive in an hour.
+
+Fresh coats. Fresh paper. Fresh smiles.
+
+The table would be set again.
+
+Cups. Water. Ink.
+
+He would watch every hand that touched them.
+
+That was the job.
+
+Not glory.
+
+Not thanks.
+
+Just the next small thing before it became a big one.
+
+He took his place by the back wall.
+
+The stone was cold through his coat.
+
+He waited.
+
+The first clerks came in.
+
+Then the ushers.
+
+Then the guards.
+
+The room filled in layers, the way it always did.
+
+Eden watched the table.
+
+Plain cups today.
+
+He counted them anyway.
+
+Thirteen.
+
+One for each seat.
+
+No hidden line.
+
+He checked twice.
+
+A servant reached for a cup and he almost moved.
+
+The servant only turned it so the handle faced out.
+
+Eden made himself breathe.
+
+Felix arrived and took the place beside him.
+
+"Morning," Felix said.
+
+"Morning."
+
+"You look like you slept badly."
+
+"I slept."
+
+"Badly, then."
+
+Eden did not argue.
+
+Felix followed his eyes to the table.
+
+"No cups," Felix said.
+
+"Plain cups."
+
+"Plain is good."
+
+"Yes."
+
+Felix leaned back against the wall.
+
+"One day," he said, "I want a job where nobody tries to kill anyone with dishes."
+
+"When you find it, tell me."
+
+"I will. We'll go together."
+
+Eden almost smiled.
+
+The delegates came in.
+
+The sitting began.
+
+Voices rose. Papers moved. The old arguments found their places.
+
+Eden watched the cups.
+
+He watched the hands.
+
+He watched the doors.
+
+Nothing happened.
+
+At noon the cups were cleared.
+
+At dusk the sitting ended.
+
+No one fell.
+
+No one shouted.
+
+The room emptied.
+
+Eden stayed until the last chair was pushed in.
+
+Lysette passed him with her folder.
+
+"Plain," she said.
+
+"Yes."
+
+"Good."
+
+She paused.
+
+"For now."
+
+He nodded.
+
+She walked on.
+
+Eden looked once more at the empty table.
+
+Three marked cups in a side room.
+
+A house name on a ledger.
+
+A merchant gone.
+
+The danger had moved, not ended.
+
+He knew the difference now, and it mattered much more than it ever had before right now.

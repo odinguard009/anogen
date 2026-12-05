@@ -36,7 +36,7 @@ A knock hit the door.
 
 Not the soft kind. Three knocks, even and certain.
 
-He sat up. His coat was on the chair. His boots were where he had left them. The room was small and plain: bed, desk, chair, hook, wash basin. It looked like a room nobody loved, which was true.
+He sat up. His coat was on the chair. His boots were where he had left them. The room was small and plain: bed, desk, chair, hook, wash basin. It looked like a place nobody loved, which was true.
 
 The knock came again.
 
@@ -106,7 +106,7 @@ The dining hall was loud with morning. Trays clattered, chairs scraped, and the 
 
 Eden followed Lysette through the line, took bread, eggs, and tea because she pointed at each one, and carried his tray to a table near the middle.
 
-Felix was already there.
+Felix Ashgrove was already there, a friend Eden had known since their first year.
 
 He sat with one boot on the bench rung, a roll torn in half, and a book open beside his tray. Felix had the kind of face teachers forgot to punish and the kind of smile that made other students do stupid things for him. He looked up when Eden sat down.
 
@@ -142,9 +142,9 @@ Rowan dropped onto the bench across from Felix and reached for bread.
 
 "Your footwork is heavy," Clara said. She sat beside him and set her bag carefully on the bench. Her voice was soft, but it did not move out of the way. "You hit like a door."
 
-"Doors are useful," Rowan said.
+"Doorways are useful," Rowan said.
 
-"Doors do not need to chase anyone."
+"Doorways do not need to chase anyone."
 
 Felix leaned in. "Did you win?"
 
@@ -172,7 +172,7 @@ Clara glanced at Eden's tray. "Eat the eggs before they get cold."
 
 Eden ate the eggs.
 
-Spell Grammar was held in Room Twelve, a long room with high windows and desks bolted to the floor in rows. A mana projector hummed at the front, its lens throwing a faint white square onto the board. Master Brandmeier stood beside it with chalk on his fingers and a face that looked disappointed before class even began.
+Spell grammar was held in room twelve, a long room with high windows and desks bolted to the floor in rows. A mana projector hummed at the front, its lens throwing a faint white square onto the board. Master Brandmeier, the spell grammar teacher Eden knew from too many bad mornings, stood beside it with chalk on his fingers and a face that looked disappointed before class even began.
 
 Lysette took the front row. Eden took the third-row seat she pointed at when they entered. Felix dropped into the seat beside him and immediately tilted his chair back.
 
@@ -190,7 +190,7 @@ The name snapped across the room.
 
 Eden looked up.
 
-Brandmeier stood with one hand on the desk at the front, chalk dust on his cuff. The class had gone quiet in the way classes went quiet when something unpleasant was about to happen to someone else.
+Brandmeier stood with one hand on the desk at the front, chalk powder on his cuff. The class had gone quiet in the way classes went quiet when something unpleasant was about to happen to someone else.
 
 "You have honoured us with your presence," Brandmeier said. "Tell the class, since you have missed so much of my teaching, what is the first rule of a spoken binding."
 
@@ -240,7 +240,7 @@ When the bell rang, the room broke into chair legs and voices. Lysette packed he
 
 "You answered it too well. That's worse."
 
-Eden stayed behind and copied the binding table while Brandmeier marked papers with hard strokes of his pen. The mana projector hummed. Dust moved in the light from the high windows.
+Eden stayed behind and copied the binding table while Brandmeier marked papers with hard strokes of his pen. The mana projector hummed. Grey dust moved in the light from the high windows.
 
 When Brandmeier finally dismissed him, the corridor outside was full of students changing rooms. Eden stepped into the flow and looked for the stair.
 
@@ -262,9 +262,9 @@ Lysette closed her notebook around a fresh page. "You should not make teachers a
 
 "You stepped on it and kept walking," Felix said. "It was impressive."
 
-Lysette looked like she wanted to argue with both of them and did not have time. "Sword Forms. Move."
+Lysette looked like she wanted to argue with both of them and did not have time. "sword forms. Move."
 
-The lower yard was still damp from the night. White lines marked the practice rings, and a rack of blunt training blades stood by the wall. Master Okoru watched the Year Five line with his hands behind his back, iron fingers showing at one cuff.
+The lower yard was still damp from the night. White lines marked the practice rings, and a rack of blunt training blades stood by the wall. Master Okoru watched the fifth year line with his hands behind his back, iron fingers showing at one cuff.
 
 He stopped in front of a boy two places down from Eden and tapped the boy's wrist with two knuckles.
 
@@ -294,7 +294,7 @@ Halfway up, the students ahead of them slowed.
 
 Eden saw why.
 
-Valerius de Valmont stood at the top of the stairs.
+Valerius de Valmont stood at the top of the stairs, a prince Eden knew by sight from the academy and from old trouble.
 
 He was not blocking the stair. He did not need to. Two older students in officer coats stood one step below him, and when he shifted his weight they moved before he looked at them. The crowd made room around him without being told to.
 
@@ -340,7 +340,7 @@ Felix let out a low whistle. "What was that?"
 
 She had her notebook open. Eden saw her write one line before she turned the page.
 
-Why does the Prince know him?
+Why does the prince know him?
 
 She shut the book.
 

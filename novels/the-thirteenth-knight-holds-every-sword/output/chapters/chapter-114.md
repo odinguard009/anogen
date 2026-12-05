@@ -1,548 +1,302 @@
 # Chapter 114: Two Piles Again
 
-The hearing room was hotter than the hall.
+The hearing room was hotter than the hall and smelled of wet wool, ink, and old anger.
 
-Too many people. Too many coats. Too much anger packed into a polished room.
+Eden took his place at the back wall with the other guards and let the noise settle into words. Ministers filled the long table. Clerks sat behind them with pens ready. A side table held water, cups, and a plate of biscuits no one had admitted to wanting.
 
-Eden stood at the back with the other guards and watched the ministers argue.
+Halberg arrived last and looked pleased about it.
 
-"Who profits from fear?" one minister asked.
+He took his seat, opened a folder, and arranged his papers with the care of a man setting out knives.
 
-He slammed his hand on the table. The cups jumped.
+The minister across from him did not wait.
 
-Halberg, sitting across from him, did not jump.
+"Who profits from fear?" he demanded.
 
-He opened a folder.
+He struck the table with his palm. The cups jumped. One biscuit slid off the plate and broke in half.
+
+Halberg did not jump.
+
+He looked at the broken biscuit, then at the minister.
 
 "Fear has a budget," Halberg said. "I have the numbers."
 
 He slid a paper across the table.
 
-The minister looked at it like it had insulted him.
+The minister stared at it as if it had insulted his family.
 
 "Numbers are not an answer."
 
-"Numbers are the only answer that survives a room like this," Halberg said.
+"Numbers are the only answer that survives a room like this," Halberg said. He picked up the unbroken half of the biscuit and took a bite. "Also biscuits. But mostly numbers."
+
+A few people laughed before they remembered they were angry.
 
 Eden watched their faces.
 
-The angry one wanted a villain.
+The minister wanted a villain. A villain made speeches easy. It gave fear a shape and a name and somewhere to point.
 
-Halberg wanted a ledger.
+Halberg wanted a ledger. Ledgers made him look like the only adult in the room. They also let him decide which costs mattered.
 
-Both were dangerous.
+Both kinds were dangerous.
 
-The minister wanted a clean enemy because clean enemies made speeches easy.
-
-Halberg wanted numbers because numbers made him look like the only adult in the room.
-
-Eden had met both kinds.
-
-He trusted neither.
+Eden had stood in enough rooms like this to know that the loudest argument was rarely about the thing that would kill you.
 
 Ysolde sat two seats down from Halberg with her hands folded on a thin file. She looked bored.
 
-Eden knew she was not bored.
+Eden knew better.
 
 When Ysolde looked bored, she was counting.
 
-A clerk read reports in a flat voice. Poison. Guard rotations. Missing keys. The white card.
+A clerk read reports in a flat voice. Missing keys. Guard rotations. The marked cups from the service lane. The guest-wing poison. The white card with no number.
 
-The room argued over each one.
+Each item made the room worse.
 
-The minister wanted to close the gates.
+The minister wanted the gates closed.
 
-Halberg said closing gates cost trade.
+Halberg said closed gates cost trade.
 
 The minister said open gates cost lives.
 
-Halberg said panic cost more.
+Halberg said panic cost more than either.
 
-They were both talking about people like numbers.
+They were both talking about people as if people were columns on a page.
 
-Eden watched the clerks write it down.
+Eden kept his hands behind his back and his face empty.
 
-No one in the room had been in the antechamber when the servant's jaw locked.
-
-No one here had smelled that bitter breath.
+No one in this room had been in the antechamber when the servant's jaw locked. No one here had smelled the bitter breath or watched a cup pass from hand to hand and known, too late, what it meant.
 
 They argued anyway.
 
 That was how rooms like this worked.
 
-It made him tired.
-
-Not sleepy tired. The other kind.
-
-The kind where you watched people talk in circles and knew someone outside the room was doing the real thing.
-
-He kept his hands behind his back.
-
-He kept his face empty.
-
-He listened.
-
-A man from the trade office said the poison came from outside the city.
-
-A woman from the temple said fear came from inside the heart.
-
-Halberg said both were expensive.
+A man from the trade office said the poison came from outside the city. A woman from the temple said fear came from inside the heart. Halberg said both were expensive.
 
 Someone laughed. No one liked that they laughed.
 
-The minister slammed the table again.
+The minister struck the table again.
 
 "If we do not name it, we cannot fight it."
 
-Ysolde said, "If you name it wrong, you fight the wrong thing."
+Ysolde spoke without raising her voice.
 
-The minister turned. "And what would you name it?"
+"If you name it wrong, you fight the wrong thing."
+
+The minister turned on her. "And what would you name it?"
 
 Ysolde looked at him with calm eyes.
 
-"I would name what I can prove," she said.
+"I would name what I can prove."
 
-The room didn't like that.
+The room did not like that.
 
-Proof was slow.
+Proof was slow. Fear was fast. Proof made people wait.
 
-Fear was fast.
+The minister spread his hands. "While we wait for proof, my people wait for coffins."
 
-Eden looked at the faces around the table.
+"And if you burn the wrong house," Ysolde said, "they get both."
 
-He could see who wanted safety.
+That quieted one corner of the table.
 
-He could see who wanted power.
+It did not quiet Halberg.
 
-He could not always see the difference.
+He turned a page in his folder. "The eastern gate closure cost twelve hundred in delayed grain trucks last month. The west road inspections cost another eight hundred. Fear is not free. If this committee wants panic, it should at least put a number beside it."
 
-That was the trouble with hearings.
+The minister looked ready to throw the biscuit plate.
 
-Everyone wore the same face.
+Eden watched the room split the way rooms always split. Some faces leaned toward the minister because anger felt like action. Some leaned toward Halberg because numbers felt like control. A few looked at Ysolde and did not know where to lean.
 
-"Thirteenth Vigil," someone said.
+Those were the dangerous ones. The ones still deciding.
 
-"The card says that," Ysolde said. "The card is paper."
+A clerk beside Halberg whispered something and pointed at a line. Halberg nodded without looking. He had already known what the line said.
 
-"It's a claim."
+The man had come prepared to win.
 
-"It's ink."
+Eden had seen that kind of preparation before. Not the honest kind, where you brought answers because people needed them. The other kind, where you brought answers because you wanted the room to stop asking.
 
-The minister turned on her. "You are very calm for a woman with a poisoned delegate."
+The minister leaned back, red in the face. Halberg reached for another biscuit. Ysolde opened her file.
 
-Ysolde looked at him.
+Eden watched the movement of paper.
 
-"Calm is cheaper than panic," she said.
+Ysolde took two reports from the file and laid them on the table in front of her. One was the cup ledger copy. The other was the guard rotation sheet.
 
-Eden almost smiled.
+She placed them side by side.
 
-Felix was in the back row too, on the other side of the door.
+Then she slid them closer until the edges touched.
 
-He caught Eden's eye and mimed falling asleep.
+She did not say a word.
 
-Eden looked away.
+The minister was still talking. Halberg was still chewing. The clerks were still writing.
 
-Felix mimed dying of boredom.
+But Eden saw it.
 
-A clerk glared at him.
+Two piles. Two records. Two different failures.
 
-Felix folded his hands and became a model guard.
+Touching.
 
-It lasted ten seconds.
+Not named.
 
-The hearing went on.
+Ysolde left them there long enough for anyone paying attention to understand, and not long enough for anyone careless to notice. Then she separated them again and closed the file.
 
-Halberg kept pushing numbers. The minister kept pushing blame.
+A neat movement. A quiet blade.
 
-Belozerov watched from the guest row with his hands folded. Theodora watched from the other side with her eyes hard.
+Eden felt the old respect settle in his chest. Ysolde never threw accusations when she could place paper where it hurt more.
 
-Everyone was looking for a shape to put the fear in.
+The hearing dragged on.
 
-Belozerov listened like a man collecting stones.
+Halberg offered numbers. The minister offered anger. Belozerov watched from the guest row with his hands folded, collecting the room the way some men collected debts. Theodora sat opposite him with a face carved from stone.
 
-Theodora listened like a woman building a fire.
+Eden watched the room work.
 
-Different uses. Same danger.
+It was not so different from a yard fight. No blades, no blood, but the same shifts of weight. The minister pushed. Halberg yielded an inch and made the inch look like generosity. Ysolde gave nothing and somehow made that look like patience.
 
-Eden stayed still.
+The clerks wrote everything down.
 
-Then he saw it.
+Eden wondered what the record would say tomorrow. A minister raised concerns. A steward provided figures. A committee agreed to review. The words would be clean. The fear underneath would not appear on paper.
 
-A cup on the side table.
+That was the trick of rooms like this. They turned real danger into language until language felt like control.
 
-Not from the poisoned set. A fresh cup. Water. Untouched.
+He shifted his weight against the wall. His shoulder ached where yesterday's bruise still lived. He kept his face still and let the ache sit.
 
-There was something in it.
+Everyone wanted a shape for the fear.
 
-Small. Dark. Floating near the rim.
+No one wanted the shape Ysolde had just made on the table.
 
-Eden shifted closer.
+Eden's eyes drifted to the side table.
 
-No one noticed him. Good.
+Cups. Water jug. Biscuits. A folded cloth.
 
-He looked down.
+One cup sat apart from the others, near the end, clean and dry.
+
+Untouched.
+
+He watched it for a while.
+
+No one reached for it. The servants had already poured and moved on. The ministers were too busy being important to drink.
+
+A cup no one had opened should have been nothing.
+
+Eden left the wall.
+
+He moved along the back of the room, slow, the way guards moved when they were not supposed to be noticed. He stopped by the side table and looked down.
+
+There was something in the cup.
+
+Small. Dark. Sitting in the bottom like a dead insect.
+
+He leaned closer.
 
 A cork.
 
-A wine cork, cut in half, dropped into a cup no one had drunk from.
+A wine cork, cut in half, dropped into a cup that had never been poured.
 
-It made no sense.
+Eden did not touch it.
 
-Which meant it made sense to someone.
+He looked at the rim. Clean. No wine stain. No water. No powder he could see.
 
-He leaned toward the guard beside him.
+Just the cork.
 
-"Don't let anyone drink from that table," Eden said quietly.
+He stepped back and found the nearest guard.
 
-The guard frowned. "Why?"
+"Don't let anyone drink from that cup," he said quietly.
 
-"Bad cup."
+The guard frowned. "Which one?"
 
-The guard looked at it, saw nothing, then shrugged and moved the cup back.
+"The dry one. End of the table."
 
-Enough.
+The guard looked, saw an empty cup, and gave Eden the expression of a man being asked to worry about furniture.
 
-Ysolde's eyes flicked to Eden.
-
-She had seen.
-
-After the hearing, the room broke into groups. Voices low. Papers gathered. Halberg smiling like he had won something.
-
-The minister was still red in the face.
-
-He cornered a clerk and demanded names.
-
-The clerk gave him papers.
-
-The papers did not calm him.
-
-Halberg packed his folder slowly. He liked being watched doing simple things.
-
-Belozerov passed behind him and said something Eden couldn't hear.
-
-Halberg didn't laugh. He didn't frown. He just nodded once.
-
-That was worse than either.
-
-Two men who understood each other did not need to speak loud.
-
-Eden watched them until the crowd shifted and broke his line of sight.
-
-He stayed where he was.
-
-A guard near him yawned.
-
-"Long meeting," the guard said.
+"It's empty," he said.
 
 "Yes."
 
-"Did we decide anything?"
+"So?"
 
-"No," Eden said.
+"Leave it."
 
-The guard laughed softly. "Then it was a real meeting."
+The guard shrugged and shifted his position enough to block the table. Good enough.
 
-Maybe.
+Ysolde's eyes met Eden's from across the room.
 
-The room emptied in waves.
+She had seen him move.
 
-First the important people. Then the people who wanted to be seen leaving with them. Then the clerks with too much paper.
+She gave no sign.
 
-Eden waited until the noise dropped.
+The hearing broke apart in waves. The minister left first, still red and still loud. Halberg gathered his papers with unhurried satisfaction. Clerks collected cups and folders and complaints.
 
-The side table was clean now.
+Ysolde waited until the room thinned.
 
-No cup. No cork.
+Then she went to the side table.
 
-Just a wet ring where the cup had been.
+She picked up the dry cup, looked inside, and said nothing.
 
-He looked at the ring.
+Eden came to stand beside her.
 
-A small thing. Easy to wipe away.
+"Cork," he said.
 
-Most dangerous things were.
+"I can see that."
 
-He left the hearing room with Felix.
+She tipped the cup slightly. The cut cork rolled once and settled.
 
-The corridor outside was cooler.
-
-Felix stretched his arms. "If I ever become a minister, shoot me."
-
-"You're not becoming a minister."
-
-"Good."
-
-They walked toward the stairs.
-
-Below them, the palace was moving again. Guards changing posts. Clerks carrying boxes.
-
-Normal.
-
-But the cork was in Ysolde's pocket.
-
-And the ring on the table had been real.
-
-Eden kept walking.
-
-He had a gate to stand at.
-
-At the gate the air was better.
-
-Rowan was already there, holding his post like he was trying to impress the stone.
-
-Clara stood beside him.
-
-Lysette arrived with her notebook.
-
-She looked at Eden.
-
-He looked at her.
-
-The space from the task force room was still there.
-
-Neither of them touched it.
-
-"Anything happen in the hearing?" she asked.
-
-"Noise," Eden said.
-
-"Useful noise?"
+"Never opened," she said.
 
 "No."
 
-Felix said, "There was a cork."
+"No wine. No water."
 
-Lysette blinked. "A what?"
+"No."
 
-"Cork," Felix said. "In a cup."
-
-Lysette wrote it down.
-
-Of course she did.
-
-Eden watched her pencil move.
-
-A cork in a cup became a line in a notebook.
-
-A line in a notebook became a thing that mattered.
-
-That was how Lysette fought.
-
-She looked up from the notebook.
-
-"Who put it there?"
-
-"Don't know."
-
-"Who saw it?"
-
-"Me."
-
-Her pencil paused.
-
-"Why did you see it?"
-
-Eden shrugged. "I was looking."
-
-It was the truth.
-
-Not the whole one.
-
-Lysette held his eyes for a beat too long.
-
-Then she wrote: *cup/cork. seen by E.W.*
-
-He didn't like his initials on her page.
-
-He also knew better than to argue.
-
-Rowan leaned over. "Why would someone put a cork in water?"
-
-"To be annoying," Felix said.
-
-"That's not a reason."
-
-"It is if you're annoying."
-
-Clara pulled Rowan back by the coat.
-
-Lysette closed her notebook.
-
-"Everything is a message," she said.
-
-"Or everything is noise," Eden said.
-
-"Same thing," she said. "Until it isn't."
-
-The gate bell rang.
-
-Okoru waved them into place.
-
-Eden took his spot.
-
-The afternoon went on.
-
-Guards. The doors. Names.
-
-No corks.
-
-No poison.
-
-Just the feeling that the room behind them had moved one inch in a direction he couldn't see.
-
-He counted the gate traffic.
-
-Three clerks. Two guards. One delegate's servant with an empty crate.
-
-Normal.
-
-The servant's sleeve was damp.
-
-Eden watched him pass.
-
-Maybe water. Maybe wine.
-
-Maybe nothing.
-
-He let him go.
-
-You couldn't grab every strange thing.
-
-You would go mad.
-
-But he remembered the sleeve.
-
-Wet cuff. Empty crate. Fast walk.
-
-He filed it.
-
-Lysette would have written it down.
-
-He kept it in his head.
-
-Different methods. Same habit.
-
-The sun dropped lower over the wall.
-
-The shift ended.
-
-Rowan stretched like he had fought a war.
-
-"I held the gate," he said.
-
-"You stood by it," Clara said.
-
-"Heroically."
-
-Clara smiled despite herself.
-
-Eden gave the post one last look.
-
-The hearing was over.
-
-The cork was gone.
-
-The fear was still in the building.
-
-It had just gone quiet.
-
-Quiet was not the same as safe.
-
-Eden knew that.
-
-He followed the others in.
-
-Tomorrow there would be another room, another table, another cup.
-
-He would count them again, one by one, in the same quiet and careful way he had always done before all of this.
-
-Ysolde walked past Eden.
-
-As she passed, she said, without looking at him, "The cup?"
-
-"Cork," Eden said.
-
-She kept walking.
-
-A minute later he saw her at the side table.
-
-She picked up the cup. Looked inside. Said nothing.
-
-Then she took the cup and the water glass from the minister's seat and set them down in two different places.
+She took the cup and the cup from the minister's place and set them in two different spots on the table.
 
 Two piles.
 
-Not poison and card this time.
+The minister's cup. The untouched cup.
 
-Something else.
+She did not name either.
 
-Eden watched her hands.
+Eden understood anyway. One man had been meant to drink. One cup had been meant to be seen. Or the other way around. The shape was there. The name was not.
 
-She was making two stories touch without naming either.
+Ysolde lifted the cork out with two fingers and dropped it into a small cloth bag.
 
-The cork went into her pocket.
-
-The cup went to the clerk.
-
-The minister never knew his drink had been marked.
-
-Ysolde came back by Eden.
-
-"Not poison," she said.
-
-"Not water either," Eden said.
-
-"No."
-
-She kept walking.
-
-Eden followed her out.
-
-In the corridor she took the cork from her pocket and held it up.
-
-Cut clean. Fresh.
-
-"Message?" he asked.
-
-"Marker," Ysolde said.
+"Marker," she said.
 
 "For what?"
 
-"For who sat there. For who was meant to drink. For who was meant to see." She turned it once between her fingers. "Or for nothing. Which would be annoying."
+"For who sat there. For who was meant to drink. For who was meant to notice." She tied the bag. "Or for nothing. Which would be annoying."
 
 "Annoying is better than poison."
 
 "Today," Ysolde said.
 
-She slipped the cork into a small bag.
+She handed the dry cup to a clerk.
 
-"Two piles," Eden said.
+"Records," she told him.
 
-She looked at him.
+The clerk took it with the careful confusion of someone who had learned not to ask questions in this building.
 
-"The cup goes to records," she said. "The cork goes to me."
+Ysolde looked at Eden.
 
-"That's two piles."
+"You saw it first," she said.
 
-"That's survival."
+"It was wrong."
 
-She walked away before he could answer.
+"Yes."
 
-Eden looked at the table.
+That was all.
 
-A cup with a cork in it.
+She walked away with the cork in her pocket and the room already forgetting the shape she had made.
 
-A hearing about fear.
+Eden stayed by the side table a moment longer.
 
-A room full of people looking for one villain.
+The wet ring where the minister's cup had been sat beside the dry place where the other cup had waited. Two marks. Close enough to touch.
 
-Someone had left a sign.
+He thought of the two reports she had placed edge to edge.
 
-He just didn't know for whom.
+Two piles again.
 
-He stepped back to the wall.
+Different things. Same habit.
 
-Felix came over. "What was that?"
+Felix appeared at his shoulder.
+
+"What was that?" Felix asked.
 
 "Cork."
 
@@ -550,7 +304,7 @@ Felix came over. "What was that?"
 
 "Yes."
 
-Felix thought about it. "That's weird."
+Felix considered this. "That's weird."
 
 "Yes."
 
@@ -558,60 +312,98 @@ Felix thought about it. "That's weird."
 
 "Usually."
 
-Felix nodded like that settled it.
+Felix nodded, satisfied with the system.
 
-They stood by the wall while the room thinned.
+They left the hearing room together. The corridor outside was cooler, and Eden breathed it in like water.
 
-Felix leaned his head back. "I hate hearings."
+Behind him the table was clean. The cork was gone. The minister would never know his drink had sat beside a question.
 
-"Everyone hates hearings."
+The room had argued about fear for an hour.
 
-"No, I hate them in a special way."
+The only real answer had been a cut cork in a cup no one opened.
 
-"How?"
+Outside, the rain had started again. It tapped against the high windows and made the corridor smell of stone.
 
-"Deeply."
+Felix walked beside him with his hands in his pockets.
+
+"So," Felix said. "A cork."
+
+"Yes."
+
+"Not poison."
+
+"No."
+
+"Not drink."
+
+"No."
+
+Felix frowned at the floor as they walked. "I hate when things are just weird."
+
+"Weird is information."
+
+"Weird is annoying."
+
+"Sometimes both."
+
+Felix accepted that.
+
+At the stair they met Lysette coming up with a folder pressed to her chest. She stopped when she saw them.
+
+"Hearing over?" she asked.
+
+"Yes," Eden said.
+
+"Anything useful?"
+
+Felix opened his mouth.
+
+Eden answered first. "A cup that was never opened."
+
+Lysette's eyes sharpened. "Poison?"
+
+"A cork."
+
+She waited.
+
+"Cut in half," Eden said. "Placed in a dry cup at the side table. Ysolde took it."
+
+Lysette nodded once and made a small note on the corner of her folder. She did not ask ten questions. She asked the one that mattered.
+
+"Whose seat was closest?"
+
+"The minister's."
+
+Her pencil paused.
+
+Then she wrote that down too.
+
+"Thank you," she said.
+
+She went past them down the corridor, already reading as she walked.
+
+Felix watched her go. "She's scary."
+
+"She's useful."
+
+"Same thing."
 
 Eden almost smiled.
 
-The room was finally cooling. A window had been opened somewhere. Fresh air came in with the smell of rain.
+They reached the gate post and took their places. The yard below was grey with rain. Guards moved through it in cloaks. A supply cart rolled by. Someone laughed.
 
-He breathed it.
+Normal evening.
 
-For a moment no one asked him for anything.
+Eden stood with his back to the stone and watched the doors.
 
-It didn't last.
+A cork in a cup no one opened.
 
-Okoru passed by and tapped two fingers against his shoulder.
+A minister's seat.
 
-"Gate in ten," Okoru said.
+Two reports placed edge to edge.
 
-Eden nodded.
+The room had been full of words.
 
-Back to the line.
+He kept the small things.
 
-Back to counting.
-
-Still better than a room full of ministers.
-
-He looked at the cork in Ysolde's pocket.
-
-A cork in water was stupid.
-
-Stupid things were sometimes messages.
-
-Sometimes they were tests.
-
-Sometimes they were just there to make you look left while something else happened on the right.
-
-Eden looked right.
-
-Halberg was talking to a clerk. Belozerov was leaving. Theodora was gone already.
-
-No one looked back at the table.
-
-Maybe the left was the point after all.
-
-Eden hated rooms like this.
-
-Too many moves. Not enough blood to show where the cut was.
+Small things were what survived when words were gone.

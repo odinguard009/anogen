@@ -1,14 +1,12 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 37 (Thu 14 Jan, PR 113) [arc 1 rewrite]
+## After ch 38 (Fri 15 Jan, PR 113) [arc 1 rewrite]
 
-- Eden Wren (18): requested PR 110 file; it arrived sealed despite denial; found his own confirm mark on page three; cannot remember the face; last page missing.
-- Lysette Hollen: silent after learning of the request; walked away; would not hear "who are you" answered.
-- Felix Ashgrove: challenged Eden's habit of fighting alone; brought tea.
-- Clara Belmont: brought honeyed tea.
-- Tesfane Okoru: read the denial aloud; asked where the file came from.
-- Ysolde Lisle: not present; suspected by Eden of sending the file.
-- Open threads: page twelve; the face; who sent the file; Casimir Hollen; the second envelope; the Duke; the garrison whisper.
+- Eden Wren (18): heard Lysette's Corentin story; stayed silent; avoided her for a week; slept without a dream.
+- Lysette Hollen: told the squad about Corentin; said she would make the one who did it tell her why.
+- Clara Belmont: told the birthday sword-dance story; tea with honey.
+- Rowan Tallis / Felix Ashgrove / Seraphine Aurenmark: fire night.
+- Open threads: Lysette's vow; Eden's mark and missing face; page twelve; the second envelope.
 
 ## Next
-- Ch 38 per arc-1 outline. Obey world-lock/canon, N12 worldbuilding, no info dump.
+- Ch 39 per arc-1 outline. Obey world-lock/canon, N12 worldbuilding, no info dump.

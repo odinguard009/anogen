@@ -312,7 +312,7 @@ He didn't say anything. There was no one to say it to.
 
 He folded it, put it back in his pocket, and looked at the two white gloves hanging from the branch. They moved a little in the morning wind, white against the dark bark.
 
-He left them there. For now.
+He left them there. For now. They would still be there when he came back, white against the dark branch in the cold early morning wind.
 
 He walked back across the roof with the clean handkerchief against his chest and the morning coming in cold around him.
 

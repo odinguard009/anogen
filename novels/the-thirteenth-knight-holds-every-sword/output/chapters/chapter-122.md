@@ -1,803 +1,343 @@
 # Chapter 122: Old Rules
 
-Eden knew the name Silverfell from Felix, and in winter it looked like a place that had never lost a war.
+Eden knew the name Silverfell from Felix, and in winter it looked like a place that had never lost a war. The road up to it cut through pine and snow, the walls rose pale above the trees, and the banners hung stiff in the cold as if even cloth had learned discipline here. By the time the gates opened, Eden's fingers had gone numb inside his gloves and Felix had told three stories about falling through the same frozen lake in three different years.
 
-Snow on the roofs. Iron on the gates. Smoke rising straight up from the old chimneys.
+"The lake was bigger in the first one," Felix said as they crossed the yard.
 
-Eden stood in the yard with his bag and watched Felix breathe like he owned the air.
+"You said it was the same lake."
 
-"Home," Felix said.
+"It was. I was smaller. It makes the lake bigger."
 
-"You say that like the house can hear you."
+The guard at the inner door looked at Felix, looked at Eden, and stepped aside with the expression of a man who had stopped trying to measure the Duke's guests years ago.
 
-"It can."
+Inside, Silverfell was warm in the way old fortresses could be warm: fire in the stone, wool on the benches, soup somewhere close. It smelled of smoke, polished metal, and pine resin. Eden let the heat soak through his coat and felt his shoulders drop a fraction.
 
-A servant opened the side door.
+Duke Argentine, the old lord of Silverfell and Felix's father, found them before they found him.
 
-Felix waved.
+He came down the hall with a cup in one hand and no escort, wearing a house coat over old soldier's clothes as if titles were something he put on only when visitors required entertainment. His hair had gone white at the sides. His smile was easy. His eyes were not.
 
-The servant bowed.
+"Felix," the Duke said. "You brought the one who hits princes."
 
-Felix bowed back, deeper.
+Felix winced. "Good morning to you too."
 
-The servant looked confused.
+"It is afternoon."
 
-Eden said, "Stop that."
+"Good afternoon to you too."
 
-"I'm being welcoming."
+Duke Argentine looked at Eden. The smile stayed. The eyes took inventory.
 
-"You're being strange."
-
-Felix grinned.
-
-Duke Argentine came out before they reached the steps.
-
-He was old in the way mountains were old. Big coat. White hair. A smile that looked harmless and never was.
-
-"You're late," the Duke said.
-
-"We're on time," Felix said.
-
-"Late for cards."
-
-Felix laughed.
-
-Eden bowed.
+"Eden Wren," he said.
 
 "Your Grace."
 
-The Duke looked at him.
+"Don't do that. It makes me feel old."
 
-Not at his face.
+Felix muttered, "You are old."
 
-At his shoulder.
+The Duke pointed his cup at him. "And I win every card game because of it."
 
-At the way he stood.
+"That is not a rule," Felix said.
 
-"Still sleeping badly?" the Duke asked.
+"It is the oldest rule."
 
-Eden kept his face still.
+Eden bowed his head to hide the smile before it escaped.
 
-"Sometimes," he said.
+The Duke saw it anyway. "He laughs. Good. I was told he was made of stone."
 
-The Duke nodded like that was a normal answer.
+"Only on exam days," Felix said.
 
-Felix looked between them.
+They were given a room near the inner hall, a small one with two beds, a basin, and a window that looked over the white yard. Felix threw his bag down and claimed the bed nearest the fire with the speed of long practice.
 
-"What?" Felix said.
+"You can have the one by the window," he said. "It builds character."
 
-"Nothing," the Duke said.
+"It builds cold."
 
-He turned and went inside.
+"Character."
 
-Felix followed.
+Eden set his bag down. The room was plain, clean, and warmer than the dorms. After the hall letter and the sealed-door talk at school, plain and warm felt like a luxury.
 
-Eden followed slower.
+Felix flopped onto the bed and stared at the ceiling. "Tomorrow I am teaching you the frozen lake."
 
-The house was warm.
+"Teaching me what?"
 
-Old wood. Old rugs. Old swords on the walls.
+"How to cross it."
 
-People moved through it with quiet feet.
+"You fell through it three times."
 
-A servant took their coats. Another took the bags.
+"That is why I am qualified."
 
-Felix greeted everyone by name.
+Eden hung his coat. "That is not how teaching works."
 
-The cook. The old man at the stairs. The woman carrying folded blankets.
+"In this house it is."
 
-They greeted him back with the tired warmth of people who had watched him grow up.
+He said it lightly, but there was something under it. Felix at school was noise and motion. Felix at home was still noisy, but the noise had roots. He knew which floorboards creaked, which servants would sneak extra bread, where the old shields hung, where his father had stood when he came back from campaigns and pretended not to be tired.
 
-Eden stayed a step behind.
+Eden watched him for a moment. "You missed this place."
 
-He liked places like this.
+Felix threw an arm over his eyes. "Don't get sentimental. It is disgusting."
 
-Not because they were rich.
-
-Because old houses had rules. The doors. Corners. Habits.
-
-You could learn a house.
-
-Silverfell, Felix's home, was a soldier's house pretending to be a family house.
-
-Or maybe the other way around.
-
-They ate in the long room.
-
-Seraphine was there.
-
-Of course she was.
-
-She sat at the Duke's right with perfect posture and a cup she had not touched.
-
-Felix dropped into the chair across from her.
-
-"Eden," Felix said, pointing. "My rematch."
-
-"No," Eden said.
-
-"Yes."
-
-"You lost last time."
-
-"That was before."
-
-"Before what?"
-
-"Before I decided to win."
-
-Seraphine looked at him.
-
-"That is not a plan," she said.
-
-"It's a feeling."
-
-"Worse."
-
-The Duke laughed.
-
-A small bell on the sideboard rang once.
-
-Eden looked at it.
-
-No one had touched it.
-
-The Duke kept laughing.
-
-Felix reached for bread.
-
-"Cards after dinner," the Duke said.
-
-"No," Seraphine said.
-
-"Yes," Felix said.
-
-The Duke smiled. "I win."
-
-"Because you cheat," Felix said.
-
-"Because I am older."
-
-"That is not a rule."
-
-"It is here."
-
-Felix looked at Eden for support.
-
-Eden said, "It is not a rule."
-
-The Duke pointed at him. "You see? Even the quiet one argues."
-
-Felix laughed.
-
-Seraphine's mouth moved, just a little.
-
-Dinner went on.
-
-The Duke told stories.
-
-Bad ones.
-
-Funny ones.
-
-Stories where he always won and everyone else was lucky to survive.
-
-Felix kept trying to catch him in lies.
-
-The Duke kept making the lies bigger.
-
-At one point he claimed he had fought a bear with a spoon.
-
-"What kind of spoon?" Felix asked.
-
-"A brave one," the Duke said.
-
-Eden looked down at his plate.
-
-Seraphine looked at the ceiling.
-
-A guard by the wall coughed into his hand.
-
-It sounded like a laugh.
-
-After dinner came cards.
-
-The Duke won.
-
-Then won again.
-
-Then won a third time.
-
-Felix threw his cards down.
-
-"You're cheating."
-
-"I'm older," the Duke said.
-
-"Still not a rule!"
-
-Seraphine took the deck and shuffled.
-
-She did it cleanly.
-
-Too cleanly.
-
-Felix narrowed his eyes.
-
-"Are you helping him?" he asked.
-
-"No."
-
-"That was fast."
-
-"Because the answer is no."
-
-The Duke smiled at his cards.
-
-Seraphine dealt.
-
-Eden watched her hands.
-
-Same hands as the cup trick.
-
-Fast. Quiet.
-
-Felix lost again.
-
-He stared at the table.
-
-"I hate this family," he said.
-
-"You are this family," Seraphine said.
-
-"Then I hate me."
-
-The Duke chuckled.
-
-The bell on the sideboard rang once again.
-
-This time Eden was looking at it.
-
-The metal did not move.
-
-The sound came anyway.
-
-He looked at the Duke.
-
-The Duke was still smiling.
-
-Felix saw Eden looking.
-
-"What?" Felix asked.
-
-Eden shook his head.
-
-Later, when the cards were done and Seraphine had gone to speak with a steward, Felix leaned back in his chair.
-
-He looked at Eden.
-
-Then at the empty chair where Seraphine had been.
-
-"Can I ask you something stupid?" Felix said.
-
-"That's most things you ask."
-
-Felix didn't laugh.
-
-That made Eden look at him.
-
-Felix glanced toward the hall where Seraphine had gone.
-
-"At this table," Felix said, "which one of us is the act?"
-
-Eden blinked.
-
-It was not the question he expected.
-
-Felix waited.
-
-For once he really waited.
-
-"You're not an act," Eden said.
+"Yes," Eden said.
 
 Felix's mouth twitched.
 
-"Bad answer."
+Before dinner Felix dragged him out to the back wall to show him the lake through the trees.
 
-"True answer."
+It lay below Silverfell like a sheet of hammered metal, white at the edges, darker in the middle where the ice thinned. The wind came up from it clean and sharp.
 
-Felix looked down at his hands.
+"In summer you can see the fish," Felix said. "In winter you can see your mistakes."
 
-Then he smiled, small.
+"You fell through it."
 
-"Maybe," he said.
+"Three times."
 
-From the hall, Seraphine came back.
+"Three."
 
-She saw them looking.
+"Three is a tradition if you survive it."
 
-She looked at Felix.
+Eden looked at the ice. "And you want to teach me."
 
-Her face gave nothing.
+Felix grinned. "Tomorrow. Lesson one: where not to step. Lesson two: how to look brave while freezing."
 
-Then she sat down.
+"That sounds bad."
 
-The Duke poured himself tea.
-
-"Tomorrow," he said. "Frozen lake. A lesson."
-
-Felix groaned.
-
-"What lesson?"
-
-"The cold one."
-
-"That's not a lesson."
-
-"It is when you fall in."
-
-Felix pointed at him. "You see? He threatens me."
-
-Duke Argentine smiled. "Motivation."
-
-Seraphine stood.
-
-"I am going to bed before he makes us swim," she said.
-
-"Good plan," Felix said.
-
-She paused by his chair.
-
-"Do not lose to the lake," she said.
-
-Felix looked up.
-
-"I never lose."
-
-"You lose at cards."
-
-"Cards are not the lake."
-
-Seraphine's eyes flicked to Eden.
-
-"Bring him back," she said.
-
-It was not clear which him she meant.
-
-Then she left.
-
-Felix sat very still for one second.
-
-Eden looked at the fire.
-
-Duke Argentine watched them both over his cup.
-
-The old man's eyes were on Eden again.
-
-Not joking now.
-
-Just for a second.
-
-A veteran's look.
-
-The kind that knew night work.
-
-Eden held still.
-
-Duke Argentine had been a soldier long before he was a duke. Everyone knew that. The old stories said he slept little and walked his own halls at night.
-
-Maybe that was all.
-
-Maybe not.
-
-Duke Argentine smiled and drank his tea.
-
-"Sleep," he said.
-
-It sounded like advice.
-
-It sounded like something else.
-
-Felix yawned. "I sleep great."
-
-"That is because your brain is empty," Eden said.
-
-Felix threw a cushion at him.
-
-Eden caught it.
-
-Duke Argentine laughed.
-
-The bell on the sideboard did not ring.
-
-But Eden heard it anyway.
-
-The room they gave Eden was small and clean.
-
-A bed. A desk. A window looking over the dark yard.
-
-He set his bag down and checked the window latch.
-
-Habit.
-
-The latch was good.
-
-He sat on the bed and took off his coat.
-
-The shoulder bruise had faded to yellow.
-
-Good enough.
-
-He lay back.
-
-The house was quiet.
-
-Not city quiet.
-
-Country quiet. Snow and stone and old wood.
-
-He slept.
-
-He woke before dawn.
-
-Not from a dream.
-
-From footsteps.
-
-Light ones.
-
-In the corridor outside.
-
-They passed his door.
-
-Paused.
-
-Moved on.
-
-Eden sat up.
-
-He waited.
-
-Nothing.
-
-He got dressed and went out.
-
-The corridor was empty.
-
-A lamp burned low at the end.
-
-He went down to the kitchen.
-
-Duke Argentine was there.
-
-Of course he was.
-
-The old man sat at the table with bread, cheese, and two cups.
-
-He looked up as if Eden had arrived on time.
-
-"Sit," Duke Argentine said.
-
-Eden sat.
-
-Duke Argentine pushed a cup toward him.
-
-Tea.
-
-Warm.
-
-"Walks help," Duke Argentine said.
-
-"I wasn't walking."
-
-Duke Argentine smiled.
-
-"No," he said. "Of course not."
-
-He tore bread and put half on Eden's plate.
-
-Eden ate.
-
-The Duke ate.
-
-They sat in silence.
-
-It was not awkward.
-
-That was strange.
-
-Old soldiers knew how to sit with silence.
-
-Duke Argentine looked at the bruise line near Eden's collar.
-
-"Bad fall?" he asked.
-
-"Training."
-
-"Mm."
-
-He drank his tea.
-
-"Training teaches you what to hide," Duke Argentine said.
+"It is. Also I want a rematch."
 
 Eden looked at him.
 
-Duke Argentine's face was mild.
+"From the yard," Felix said. "The one you keep pretending was not a real match. Frozen lake. No crowd. No prince. Just you, me, and bad footing."
 
-Harmless.
+"You want a rematch on ice."
 
-The words were not.
+"I want a fair disadvantage."
 
-Eden said nothing.
+"That is not what fair means."
 
-Duke Argentine nodded, as if that was also an answer.
+Felix bumped his shoulder lightly, careful of the bruise. "Tomorrow. Promise."
 
-Felix came in ten minutes later with his hair in all directions.
+The word was easy in his mouth.
 
-"Why are you awake?" Felix asked.
+Eden looked at the frozen lake and felt the strange pull of it. A stupid promise. A cold morning. A friend who wanted to stand on bad ground and call it fun.
 
-"Why are you loud?" Eden asked.
+"Fine," he said.
 
-"It's morning."
+Felix's grin widened. "Good. Bring your dignity. You will lose it."
 
-"It's barely morning."
+Dinner was in the smaller hall, not the formal one. A long table, a good fire, roast roots, bread, and too much gravy. Duke Argentine sat at the head and made everyone else feel like the head of the table was a joke he happened to be sitting at.
 
-Felix sat down and stole Eden's bread.
+Seraphine arrived late.
 
-Duke Argentine watched him.
+She came in with snow still on her cloak and an expression that suggested the weather had personally offended her. A servant reached for the cloak. Seraphine handed it over, nodded once, and took the chair across from Felix as if that had always been her chair.
 
-"Eat your own," Duke Argentine said.
+Felix sat up straighter.
 
-Felix stole cheese instead.
+Eden noticed. Of course he noticed.
 
-"Better," the Duke said.
+"You are late," Duke Argentine said.
 
-After breakfast they went down to the frozen lake.
+"The road was stupid," Seraphine said.
 
-The snow crunched under boots.
+"Roads are often stupid."
 
-The lake lay white and flat between the trees.
+"This one was especially stupid."
 
-Felix stopped at the edge.
+Felix leaned in. "Did you fight it?"
 
-"Rematch," he said.
+Seraphine looked at him. "Do you want me to fight you?"
 
-"On ice?"
+Felix considered. "No."
 
-"Yes."
+"Good choice."
 
-"That's stupid."
+The Duke smiled into his cup.
 
-"That's brave."
+They ate. The food was simple and heavy, the kind that made cold feel far away. Felix talked too much. Seraphine answered half his questions and ignored the other half. Duke Argentine watched all of it with the pleasure of a man who had seen battlefields and now enjoyed smaller wars.
 
-"Same thing."
+After dinner came cards.
 
-Felix stepped onto the lake.
+Eden tried to refuse. The Duke refused his refusal.
 
-He slid immediately.
+"One game," Duke Argentine said.
 
-Eden caught his coat.
+"You said that before the first game," Felix said.
 
-"Lesson one," Eden said.
+"And I was right. We had one game. Then another one."
 
-Felix grabbed his arm.
+"That is not how numbers work."
 
-"The lake hates me."
+"It is when you are old."
 
-"The lake hates everyone."
+Felix threw his cards down. "There. He did it again. He said old."
 
-Duke Argentine came down the path behind them.
+Duke Argentine gathered the pile with infuriating calm. "I am old."
 
-He carried two wooden practice swords.
+"That is still not a rule!"
 
-He threw one to Felix.
+Seraphine, sitting beside the Duke with her cards held neatly, said, "You lost because you play like your mouth is on fire."
 
-He threw the other to Eden.
+Felix stared at her. "I do not."
 
-Eden caught it.
+"You do."
 
-His shoulder pulled.
+"I think strategically."
 
-He kept his face flat.
+"You think loudly."
 
-Duke Argentine saw.
+Eden looked down at his cards to keep from laughing. His hand was bad. He had no idea what he was doing. It did not matter. The warmth of the room, the snap of the fire, Felix's outrage, Seraphine's dry precision, the Duke's lazy victories—it all felt like a life that belonged to other people.
 
-Of course he saw.
+Which made it dangerous.
 
-"Lesson two," the Duke said. "Footing."
+Because he wanted it.
 
-Felix tried to take a stance.
+The game went badly for Felix and worse for Eden.
 
-He slid again.
+Felix played every card like it was a charge. Eden played carefully, counted what had left the deck, and still lost because the Duke changed rules whenever losing became possible.
 
-Eden steadied him with one foot.
+"Age before beauty," Duke Argentine said, taking a hand with nothing in it.
 
-"How are you standing?" Felix asked.
+"That means I win," Felix said.
 
-"Carefully."
+"It means I win."
 
-"Teach me."
+"How?"
 
-"I just did."
+The Duke smiled. "I am older and more beautiful."
 
-Felix tried again.
+Seraphine made a quiet sound into her cup. It might have been a laugh. Felix looked betrayed by everyone at the table.
 
-Better.
+Eden set his cards down. "You had no pair."
 
-He swung the wooden sword.
+"I had experience," the Duke said.
 
-The swing turned his whole body.
+"That is not a card."
 
-He almost fell.
+"It beats cards."
 
-Eden tapped his shoulder with the flat.
+Felix pointed at Eden. "See? He counts. He knows. You are cheating with words."
 
-"Dead," Eden said.
+Duke Argentine gathered the cards. "Words are free."
 
-Felix gasped. "I was learning."
+"So is losing," Felix said. "You should try it."
 
-"Dead people learn slowly."
+The Duke looked delighted.
 
-Duke Argentine laughed from the bank.
+It was easy, in that warm room, to forget what the man had been. Then Eden saw the way Duke Argentine's eyes moved when a servant entered behind him. No turn of the head. No pause in the smile. Just a small shift of attention, quick and complete, the way guards listened to doors.
 
-"Again," the Duke said.
+Veteran.
 
-Felix came again.
+Not the stories. The habit.
 
-He slipped, recovered, swung.
+Duke Argentine dealt again. "Eden. You watch everything."
 
-Eden stepped aside.
+Eden looked up.
 
-Felix missed.
+The Duke's tone was still light. The question underneath was not.
 
-Eden tapped his back.
+"Old habit," Eden said.
 
-"Dead."
+"From where?"
 
-"Again."
+Felix groaned. "Do not interrogate him. He is bad at cards and it is the funniest thing in this room."
 
-Dead.
+"I am curious," the Duke said.
 
-"Again."
+Curious was one word for it.
 
-Dead.
+Eden kept his voice even. "You notice things when you are late to every room."
 
-Felix lay down on the ice.
+Duke Argentine hummed, as if accepting that.
 
-"I'm resting."
+The next hand passed. Felix lost again. Seraphine took one pot with a card she had been holding the whole time and said nothing while Felix accused the furniture.
 
-"On the battlefield?"
+When the cups were refilled, the Duke spoke without looking at Eden.
 
-"Yes."
+"You walk at night."
 
-Eden looked down at him.
+The words were soft.
 
-"You're bad at this."
+Felix was still arguing with Seraphine about the table being cursed. He did not hear.
 
-"I'm good at resting."
+Eden's fingers stilled on his cards.
 
-Duke Argentine clapped once.
+He had been careful. Different stairs. Soft steps. No lamp.
 
-"Enough," he said. "He has spirit."
+"Old houses make noise," Eden said.
 
-"He has no footing," Eden said.
+"Old houses do," Duke Argentine agreed. "You don't."
 
-"Footing can be taught."
+He won the next hand by putting down two cards and announcing that age granted authority.
 
-Felix pointed up from the ice.
+Felix made a sound like a dying kettle.
 
-"See? Hope."
+Seraphine watched Felix over the rim of her cup. Not openly. Not long. Just long enough for Eden to see it.
 
-Duke Argentine smiled.
+Later, when the cards were abandoned and the fire had burned lower, Felix leaned back in his chair and looked between the Duke and Eden.
 
-He looked at Eden.
+It came out suddenly, the way Felix's real questions always did.
 
-"Some things can," the old man said.
+"Which one of you is the act?" he asked.
 
-Eden looked back.
+The room went still.
 
-The lake wind moved between them.
+Seraphine's cup paused halfway to the table.
 
-Again that look.
+Eden felt the question hit and did not move.
 
-A veteran's look.
+Felix looked at the Duke. "You laugh and tell bad jokes and cheat at cards and act like a nice old man. He—" he pointed at Eden "—acts like he is bad at everything. One of you is lying more."
 
-Not at Eden's sword.
+The fire popped.
 
-At Eden's eyes.
+Duke Argentine looked at his son.
 
-At the way he stood watch even on ice.
+Then at Eden.
 
-Felix sat up.
+Then back at Felix.
 
-He looked from the Duke to Eden.
+His smile remained, but the old soldier behind it came to the surface, quiet and sharp.
 
-"Why do you look at him like that?" Felix asked.
+He did not answer.
 
-Duke Argentine's smile stayed in place.
+He reached for the bell on the side table to call for tea.
 
-"Like what?" he said.
+When he laughed, low and warm, the bell rang once.
 
-Felix frowned.
+A single clean note.
 
-"Like you know something."
+No one had touched it hard enough for that.
 
-The Duke picked up the wooden swords.
+Seraphine's eyes went to the bell.
 
-"Everyone knows something," he said.
+Felix frowned. "Did you hit that?"
 
-Felix stood.
+"No," the Duke said.
 
-"That's not an answer."
+The note faded into the beams above.
 
-Duke Argentine tossed him the sword.
+Duke Argentine poured tea as if nothing had happened. "Rematch tomorrow," he told Felix. "On the lake. You can teach Eden how to drown."
 
-"Carry this," he said.
+Felix pointed at him. "Lesson. Lesson on the lake."
 
-Felix caught it.
+"That is what I said."
 
-He waited.
+"It is not."
 
-The Duke did not answer.
+Eden took the cup the Duke offered him. Their fingers brushed. The Duke's hand was scarred, hard, steady.
 
-He walked back up the path.
+His eyes met Eden's for a moment.
 
-Felix looked at Eden.
+Not accusation.
 
-"Did you hear that?" Felix asked.
+Recognition.
 
-"Yes."
+Eden looked away first.
 
-"He didn't answer."
+Seraphine set her cup down carefully. She was watching Felix now, the way she did when he said something foolish and true at the same time.
 
-"No."
+Felix missed it. He was busy arguing about card law.
 
-Felix watched his grandfather go.
+The Duke let him argue.
 
-"Which one of you is doing it?" he asked.
+The bell sat silent on the table.
 
-"Doing what?"
+Eden drank his tea and said nothing.
 
-"The thing," Felix said. "The act."
-
-Eden said nothing.
-
-Felix shook his head.
-
-"You're both annoying," he said.
-
-He marched after the Duke.
-
-Eden stayed by the lake.
-
-The ice cracked once in the distance.
-
-A deep sound.
-
-Not dangerous.
-
-Just the lake moving.
-
-He looked at the house on the hill.
-
-Silverfell.
-
-Old stone. Old soldiers.
-
-Old eyes.
-
-He followed Felix up the path.
-
-Behind him, the bell from the house rang once.
-
-Lunch, maybe.
-
-Maybe.
-
-Eden kept walking up the hill toward the warm house and did not look back at the ice.
-
-Some questions were better left on frozen water.
-
-At least until he knew the answer would not hurt someone he actually liked.
-
-He was still not ready for that yet, not here, and certainly not right now at all.
+Outside, Silverfell's snow kept falling over walls that had stood through worse things than questions.

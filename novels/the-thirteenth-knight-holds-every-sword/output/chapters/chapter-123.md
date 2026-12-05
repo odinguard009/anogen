@@ -2,21 +2,25 @@
 
 The river road to the lake took half a day.
 
-Snow on the banks. Grey water moving slow under the ice.
+Snow lay on the banks in uneven shelves, and the water moved under a skin of ice with a dark, patient sound. The pines on either side held their snow quietly. Now and then a branch gave up and dropped its load with a soft thump that made Felix flinch every time.
 
-Felix talked for the first hour.
+Felix talked for the first hour because Felix always filled silence as if silence were a leak. He talked about the lake, about the summer he had fallen in, about the summer before that when he had also fallen in, about the fish he would catch this time if the fish had any respect for courage.
 
-Then he ran out of words and threw stones at the river.
+Then he ran out of words.
 
-Eden walked beside him and counted the stones.
+It happened so rarely that Eden looked over.
+
+Felix picked up a stone from the road edge and threw it at the river.
+
+It hit the ice and skidded.
 
 "Seven," Eden said.
 
-"That was eight," Felix said.
+"That was eight."
 
 "Seven."
 
-Felix threw another.
+Felix threw another. It bounced once and vanished through a dark gap in the ice.
 
 "Eight."
 
@@ -26,119 +30,77 @@ Felix threw another.
 
 "Ice is not water."
 
-Felix stared at him.
+Felix stared at him with the offense of a man betrayed by science.
 
 "You are unbearable," he said.
 
 "Yes."
 
-Duke Argentine walked behind them with his hands in his coat.
+Duke Argentine walked behind them with his hands in his coat and his collar turned up against the wind. He had said little since they left Silverfell. It was not the empty silence of someone with nothing to say. It was the comfortable silence of a man who had spent enough years around soldiers to know that words were not proof of company.
 
-He said nothing.
+The lake opened through the trees at noon.
 
-He had been saying nothing most of the morning.
-
-It was a comfortable kind of nothing.
-
-The lake opened up through the trees.
-
-Wide. White. Still.
+It was wider than Eden expected, a white plain ringed by pines and low hills. In winter it looked abandoned by sound. The far shore was a pale line. The near edge was broken ice and frozen reeds.
 
 Felix stopped.
 
-In summer he had come here with the others. Eden knew because Felix had told him three times.
+The cold had put colour in his face and turned his ears red. He looked at the lake the way people looked at old stories.
 
-"What was it like?" Felix asked.
-
-"The lake?"
-
-"In summer."
+"In summer this place is loud," he said. "Boats. Shouting. People pretending they can swim." He glanced at Eden. "What was it like? When you were here."
 
 Eden looked at the ice.
 
-He could still see it the other way.
-
-Blue water. Boats. Noise.
+He could still see the other version of it if he let his eyes go soft. Blue water instead of white. Heat instead of this clean cold. The smell of mud and sun-warmed rope.
 
 "Hot," he said.
 
 Felix waited.
 
-"Give me more than hot."
+Eden knew that wait. Felix could be noisy for hours and then, without warning, become patient in exactly the place that mattered.
 
-Eden thought.
-
-"There were boats," he said.
+"There were boats," Eden said.
 
 "How many?"
 
-Eden opened his mouth.
+The number came up before he could stop it.
 
-The number was there.
-
-He had counted them that day.
-
-Twelve on the left. Nine near the pier.
-
-Twenty-one.
+Twelve on the left. Nine near the pier. Twenty-one.
 
 He remembered because Lysette had been in one of them.
 
-She had stood up in the boat to point at something on the far shore.
-
-The boat rocked.
-
-Rowan had shouted.
-
-Clara had grabbed the side.
-
-Lysette had not sat down.
+She had stood up to point at something on the far shore, sudden as always when curiosity won over caution. The boat rocked. Rowan shouted. Clara grabbed the side. Lysette did not sit down. Sunlight had caught the water behind her and turned the whole scene too bright to look at directly.
 
 Eden had counted the boats while watching her.
 
 Twenty-two.
 
-Then counted again.
+He had counted again.
 
 Still twenty-two.
 
-Lysette had looked at him from across the water.
+From across the water she had looked at him, one hand still holding her hat.
 
 "Twenty-one," she had said.
 
 He had not argued.
 
-He had been wrong.
-
-He knew he had been wrong.
+He had been wrong. He knew he had been wrong. His eyes had gone to her and the count had broken.
 
 "Twenty," Eden said now.
 
-Felix frowned.
-
-"You don't guess numbers."
+Felix frowned. "You don't guess numbers."
 
 "I do sometimes."
 
-Felix looked back at the lake.
+It was the closest thing to a confession he had.
 
-"Was it good?" he asked.
+Felix looked back at the lake, disappointed by the answer and already moving past it. "Was it good?"
 
-Eden looked at the ice.
-
-Summer felt far away.
-
-The heat. The noise. The water.
+Eden watched the wind move a thin line of snow across the ice.
 
 "Yes," he said.
 
-Felix nodded.
-
-He threw another stone.
-
-It slid across the ice.
-
-Once. Twice. Three times.
+Felix nodded, satisfied by the only answer that mattered. He picked up another stone and sent it skidding. It hopped once, twice, three times.
 
 "Four," Felix said.
 
@@ -148,51 +110,31 @@ Once. Twice. Three times.
 
 "Three and a half is not four."
 
-Felix pointed at him.
+Felix pointed at him. "Unbearable."
 
-"Unbearable."
+Behind them, Duke Argentine made a low sound that might have been a laugh.
 
-Duke Argentine made a sound behind them.
-
-It might have been a laugh.
-
-The boat at the pier was small.
-
-Duke Argentine untied it.
+The boat at the pier was small and old, the wood darkened by years of water. Duke Argentine untied it with the economy of someone who had done this before and did not need to think about knots.
 
 "Get in," he said.
 
-Felix got in.
+Felix got in first. The boat rocked hard enough to make him grab both sides.
 
-The boat rocked.
+Eden got in second. The boat rocked again.
 
-Eden got in.
+Duke Argentine stepped in last. The boat accepted him as if it had no argument with age or rank.
 
-The boat rocked more.
-
-Duke Argentine got in last.
-
-The boat accepted him like it knew better.
-
-They pushed out.
-
-The ice was thin near the middle.
-
-Dark water showed through.
+They pushed out from the pier. The ice near the shore was thick and white, but farther out it thinned to dark glass. Under it the lake moved, slow and black.
 
 Duke Argentine handed Felix a line.
 
-Felix cast it.
+Felix cast it with confidence.
 
-The line snapped back immediately.
-
-The hook caught on Felix's sleeve.
+The line snapped back and the hook caught in his sleeve.
 
 "Ow," Felix said.
 
-Duke Argentine looked at the line.
-
-Then at Felix.
+Duke Argentine looked at the hook, then at Felix.
 
 "Losing a boot is a family tradition," he said.
 
@@ -200,91 +142,57 @@ Then at Felix.
 
 "Give it time."
 
-Felix untangled himself.
-
-He cast again.
+Felix untangled himself with wounded dignity and cast again.
 
 The line snapped.
 
-The hook flew into the water.
+The hook flew off and vanished into the dark water.
 
-Felix stared.
+Felix stared at the empty line.
 
-Duke Argentine said nothing.
+Duke Argentine said nothing. He tied another hook with scarred fingers, handed it over, and waited.
 
-He tied another hook.
-
-Handed it over.
-
-Felix held it with both hands.
+Felix took it with both hands as if holding it tighter might improve fate.
 
 "I'm going to catch something," he said.
 
 "A cold," Duke Argentine said.
 
-Eden sat at the back of the boat.
+Eden sat at the back of the boat and watched the line cut the water.
 
-The water moved under them.
+The cold crept through the boards into his boots. His shoulder still ached from the yard, a dull reminder under the coat. None of it felt bad. The lake was quiet in a way the school never was. Even Felix's suffering had a rhythm to it.
 
-Quiet.
-
-He thought of summer.
-
-Lysette in the boat.
-
-The sun on the water.
-
-The way he had counted wrong because he kept looking up.
-
-He had never told anyone that.
-
-Duke Argentine cast his own line.
-
-It went out clean.
+Duke Argentine cast his own line. It went out clean and landed where he meant it to.
 
 Of course.
 
-They sat.
-
-Felix fished badly.
-
-Duke Argentine fished well.
-
-Eden watched the water.
+They sat with the cold and the water and Felix's muttering.
 
 After a while Duke Argentine said, "You knew my granddaughter."
 
 Eden looked up.
 
-Duke Argentine was watching the line.
-
-Not looking at Eden.
+The Duke was watching his line, not Eden. His voice had not changed. He might have been speaking about weather.
 
 "Yes," Eden said.
 
 The word came out before he could make it smaller.
 
-Felix was busy untangling his line again.
+Felix was fighting with another knot and heard nothing.
 
-He didn't hear.
+The boat rocked gently. Water tapped the wood.
 
-The water moved under the boat.
+Eden had one question. He had carried it for years in the same private place he carried names and old summers. He had never expected to be in a boat with the man who could answer it.
 
-Eden's throat felt tight.
+He asked before caution could catch up.
 
-He had one question.
+"Was she happy?"
 
-He had carried it for years.
+Duke Argentine's line moved once in the dark water.
 
-He asked it before he could stop himself.
+He was quiet for long enough that Eden wished he had not spoken.
 
-"Was she happy?" he asked.
-
-Duke Argentine's line moved once in the water.
-
-He was quiet for a long time.
-
-Then he said, "Often."
+Then the Duke said, "Often."
 
 One word.
 
@@ -292,31 +200,17 @@ Not enough.
 
 More than Eden had.
 
-He looked down at his hands.
+He looked down at his hands. The cold had reddened his knuckles. The boat rocked under him, and for a moment the winter lake and the summer lake lay over each other in his mind.
 
-The boat rocked gently.
+Felix pulled his line up. Empty.
 
-Felix pulled his line up.
+"Again," he said.
 
-Empty.
-
-"Again," Felix said.
-
-He cast.
-
-The line snapped.
-
-Felix made a sound of pure pain.
+He cast. The line snapped. He made a sound of pure outrage.
 
 Duke Argentine tied another hook.
 
-Eden watched the old man's hands.
-
-Steady. Sure.
-
-A man who had done this a thousand times.
-
-A man who knew things and said little.
+Eden watched the old man's hands work. Steady. Scarred. Sure. A soldier's hands pretending to be a fisherman's.
 
 "The girl who corrects your counting," Duke Argentine said.
 
@@ -324,13 +218,11 @@ Eden went still.
 
 "Is she the same one you keep writing about?"
 
-Eden's ears went hot.
+The heat reached Eden's ears before he could stop it.
 
-Felix was still fighting his line.
+Felix was still losing a war with his line and had heard nothing.
 
-He had not heard.
-
-Eden looked at the water.
+Eden looked at the dark water.
 
 "Yes," he said.
 
@@ -338,25 +230,23 @@ Duke Argentine nodded once.
 
 He reeled his line in.
 
-A fish.
+A small silver fish came up twisting in the cold air.
 
-Small. Silver.
-
-He unhooked it and put it in the bucket.
+He unhooked it and dropped it into the bucket.
 
 "Food," he said.
 
-Felix stared.
-
-"How?"
+Felix stared. "How?"
 
 "Patience."
 
 "I have patience."
 
-Felix's line snapped.
+Felix cast again.
 
-The hook hit the water.
+The line snapped.
+
+The hook flew.
 
 Duke Argentine closed his eyes.
 
@@ -364,99 +254,17 @@ Duke Argentine closed his eyes.
 
 Eden looked away.
 
-He smiled.
+This time the smile reached his mouth.
 
-Small.
+They stayed until the light thinned and the cold began to bite through coat and glove. Felix caught nothing. He came close once, swore he had felt a bite, pulled too hard, and brought up an empty hook. He blamed the fish. The Duke blamed Felix. Eden blamed neither and watched the sky turn from white to iron.
 
-The lake was quiet.
+When they rowed back, Duke Argentine took the oars. Felix sat in the front and pretended to steer. Eden sat in the back with the bucket by his boots and watched the shore come closer.
 
-The road back would be long.
-
-For now, the boat was enough.
-
-They stayed on the water until the light changed.
-
-Felix caught nothing.
-
-He came close once.
-
-A fish bit.
-
-Felix pulled too hard.
-
-The line came up empty.
-
-Felix stared at the water like it had insulted him.
-
-"I felt it," he said.
-
-"I believe you," Eden said.
-
-"Do you?"
-
-"No."
-
-Felix threw a small piece of bread at him.
-
-Eden caught it.
-
-He ate it.
-
-Felix stared.
-
-"That was bait."
-
-"Now it's food."
-
-Duke Argentine's shoulders shook once.
-
-Felix looked at his grandfather.
-
-"Did you just laugh?"
-
-"No," Duke Argentine said.
-
-"You did."
-
-"Old men don't laugh."
-
-"That's the worst lie I've heard."
-
-Duke Argentine reeled in another fish.
-
-Felix looked at his own empty line.
-
-Then at the bucket.
-
-Then at Eden.
-
-"I'm being attacked," he said.
-
-"By fish," Eden said.
-
-"Yes."
-
-They rowed back when the cold started to bite.
-
-Duke Argentine rowed.
-
-Felix sat in the front and pretended he was steering.
-
-He was not steering.
-
-Eden sat in the back and watched the shore come closer.
-
-The lake looked different from here.
-
-In summer it had been open and bright.
-
-Now it was white and quiet.
+The lake looked different from this angle. In summer it had been open and bright, full of noise and movement. Now it was still and white and honest about the cold.
 
 Same place.
 
 Different weight.
-
-Like most things.
 
 On the bank Felix jumped out first.
 
@@ -470,7 +278,7 @@ Eden looked at him.
 
 Duke Argentine looked at him.
 
-Felix looked down at his boot.
+Felix looked down at his soaked boot.
 
 "It's cold," he said.
 
@@ -480,33 +288,19 @@ Felix looked down at his boot.
 
 "Yes."
 
-Felix pulled his foot out.
+Felix pulled his foot out. Water poured from the leather.
 
-Water poured from the boot.
+Duke Argentine nodded with grave sympathy. "Family tradition."
 
-Duke Argentine nodded.
-
-"Family tradition," he said.
-
-Felix looked at Eden.
-
-"Don't."
+Felix pointed at Eden. "Don't."
 
 Eden said nothing.
 
-He didn't need to.
+The smile said enough.
 
-The smile did it.
+Felix threw the wet boot at him. Eden stepped aside and it hit the snow with a sad thump.
 
-Felix threw his wet boot at him.
-
-Eden stepped aside.
-
-The boot hit the snow.
-
-Duke Argentine picked it up.
-
-"Good throw," he said.
+Duke Argentine picked it up. "Good throw."
 
 "Thank you."
 
@@ -514,91 +308,15 @@ Duke Argentine picked it up.
 
 Felix groaned.
 
-They walked back up the river road.
+They walked back up the river road in the fading light. Felix wore one wet sock and one dry boot and complained all the way home. Duke Argentine carried the fish. Eden carried the empty bucket and let the cold settle into something clean.
 
-Felix in one wet boot and one dry.
+Silverfell's windows were lit when they came through the gate.
 
-Duke Argentine carrying the fish.
+Seraphine was in the hall with a book in her lap and her boots still on, as if she had come in from outside and not bothered to pretend otherwise. She looked up when they entered.
 
-Eden carrying the empty bucket.
+Her eyes went to Felix.
 
-The road was long.
-
-The sky went grey.
-
-Felix talked again.
-
-About fish. About summer. About how he would catch something next time.
-
-Eden listened.
-
-He thought of Lysette in the boat.
-
-The way she had said twenty-one.
-
-The way Duke Argentine had said often.
-
-Small words.
-
-Heavy ones.
-
-He kept them.
-
-The house came into view.
-
-Warm light in the windows.
-
-Felix limped faster.
-
-"Food," he said.
-
-"You lost a boot."
-
-"Food first."
-
-Duke Argentine shook his head.
-
-Eden followed them in.
-
-The fire was warm.
-
-The boot was ruined.
-
-Felix was happy anyway.
-
-Some people were built like that.
-
-Eden sat by the wall and let the heat soak in.
-
-Duke Argentine hung his coat.
-
-He looked at Eden once.
-
-Not the veteran look.
-
-Something softer.
-
-Then he turned away.
-
-Eden stayed by the fire.
-
-The lake was still in his head.
-
-Summer boats.
-
-A wrong count.
-
-One word.
-
-Often.
-
-It was enough for one day.
-
-Seraphine was in the hall when they came in.
-
-She took one look at Felix.
-
-Then at his foot.
+Then to his foot.
 
 "Why is one boot wet?" she asked.
 
@@ -610,248 +328,102 @@ Then at his foot.
 
 Seraphine looked at Duke Argentine.
 
-Duke Argentine hung the fish on the hook by the kitchen door.
+The Duke hung the fish by the kitchen door with the calm of a man who had brought worse things home.
 
 "Family tradition," he said.
 
-Seraphine closed her eyes.
+Seraphine closed her eyes for a moment. "Of course."
 
-"Of course," she said.
-
-She went to the kitchen and came back with a towel.
-
-She threw it at Felix.
+She went to the kitchen and came back with a towel. She threw it at Felix.
 
 Felix missed.
 
 The towel hit his face.
 
-Eden sat down by the fire.
+Eden sat by the fire and let the heat bite into his hands. The room smelled of smoke and wet wool. Felix peeled off the ruined sock and made a tragedy of it. Seraphine took the chair opposite the fire and opened her book again, though Eden noticed she did not turn a page.
 
-Seraphine sat in the chair opposite.
+Duke Argentine sat in the big chair and held his scarred hands to the flames.
 
-She did not ask about the lake.
+For a while nobody spoke.
 
-She did not ask about the fish.
+It was a good silence.
 
-She looked at Eden's shoulder.
+Felix broke it, because he always did.
 
-"The draw," she said.
+"Next time I'm catching one," he said.
 
-Eden looked at her.
+"You said that this time," Seraphine said.
 
-"News travels," he said.
+"This time was practice."
 
-"News runs."
+"You said that last time."
 
-Felix pulled the towel off his face.
+Felix pointed at her. "You were not there last time."
 
-"He almost won," Felix said.
+"I heard about it."
 
-"He almost lost," Seraphine said.
+"From who?"
 
-"Same thing."
+"Everyone."
 
-"No," Seraphine said. "One makes a story. One makes a grave."
+Duke Argentine's shoulders shook once.
 
-Felix opened his mouth.
+Felix turned. "You laughed."
 
-Closed it.
+"No," the Duke said.
 
-Eden looked at the fire.
+"You did."
 
-Seraphine was right.
+"Old men don't laugh."
 
-She usually was.
+"That is the worst lie I've heard from you."
 
-That was also annoying.
+Duke Argentine looked at the fire. "Eat before it gets cold."
 
-Duke Argentine came in and sat in the big chair.
+The fish was small and salty and better than it had any right to be. Felix ate two and declared himself a survivor. Seraphine said she was not hungry and stole one piece from Felix's plate when he was talking.
 
-He held his hands to the fire.
+Eden ate quietly and watched the room.
 
-Old hands.
+It was not his house. Not his fire. Not his family. But for one evening the warmth had no conditions.
 
-Scarred knuckles.
-
-A soldier's hands.
-
-"Eat," he said.
-
-The fish was cooked.
-
-Small. Salty. Good.
-
-Felix ate two.
-
-Eden ate one.
-
-Seraphine ate none and said she was not hungry.
-
-Duke Argentine ate slowly.
-
-The fire cracked.
-
-Outside the snow kept falling.
-
-Felix told the story of the boot.
-
-He made it sound heroic.
-
-Seraphine corrected every detail.
-
-Eden let the words pass over him.
-
-He was tired.
-
-The good kind.
-
-The kind that came from cold air and long roads.
-
-Not the kind that came from fear.
-
-He liked the difference.
-
-Later Felix fell asleep in the chair.
-
-Mouth open.
-
-One socked foot near the fire.
-
-Seraphine put a blanket over him.
-
-She did it without looking.
-
-Like breathing.
-
-Eden watched.
-
-He looked away before she saw.
-
-Duke Argentine saw.
-
-He said nothing.
-
-He just looked at the fire.
-
-The house settled around them.
-
-Old wood. Snow on the roof.
-
-A quiet night.
-
-Eden stood.
-
-"Thank you," he said.
-
-Duke Argentine nodded.
-
-"For what?" he asked.
-
-Eden thought of the fish. The road. The boat.
-
-The one word.
-
-"Often," Eden said.
-
-Duke Argentine's eyes stayed on the fire.
-
-He nodded once.
-
-Eden went up to his room.
-
-The bed was cold.
-
-He got in anyway.
-
-He thought of summer boats.
-
-Of Lysette standing up in one.
-
-Of twenty-one.
-
-Of a wrong count.
-
-He smiled in the dark.
-
-Tomorrow they would go back.
-
-School. Halls. Sealed doors.
-
-But tonight was a lake and a fire and one good word.
-
-He held onto it.
-
-Morning came cold and clear.
-
-Felix woke up with his hair worse than before.
-
-Duke Argentine gave him a dry boot.
-
-It was the wrong size.
-
-Felix wore it anyway.
-
-"Family tradition," Felix said.
-
-"That one is real," Duke Argentine said.
-
-They stood at the gate.
-
-Snow on the road.
-
-The river path waiting.
-
-Seraphine came out to see them off.
-
-She handed Felix a wrapped bread roll.
-
-"For the road," she said.
-
-Felix took it.
-
-"Thanks."
-
-"Do not eat it in one bite."
-
-"I won't."
-
-He would.
-
-She looked at Eden.
-
-"Keep him from falling in things," she said.
-
-"I'll try."
-
-"That is not a yes."
-
-"It's the best I have."
-
-Seraphine nodded.
-
-It was almost a smile.
-
-Duke Argentine stood on the step.
+When the plates were cleared, Duke Argentine looked at Eden once. Not the measuring look from dinner. Something softer, and older.
 
 "Come back when the ice breaks," he said.
 
-Felix saluted with the bread.
+Felix saluted with a fork. "He will. I promised him a rematch."
 
-Eden bowed.
+"You promised him a drowning."
 
-They walked.
+"Lesson."
 
-The road home was long.
+Eden stood. His legs ached from the road. His shoulder ached from the old bruise. Neither mattered much.
 
-Felix ate the bread in one bite.
+"Thank you," he said.
 
-Eden said nothing.
+The Duke nodded toward the fire. "For what?"
 
-Some traditions mattered.
+Eden thought of the road, the boat, the fish, the wet boot, and the one word.
 
-Eden kept walking beside him.
+He could not say all of that.
 
-The river moved under the ice.
+"For the fish," he said.
 
-The road went on ahead of them.
+Duke Argentine's mouth twitched.
+
+Eden went up to his room.
+
+The bed was cold. He lay down anyway, hands still smelling faintly of river water. In the dark the summer lake came back to him in pieces: bright water, Rowan shouting, Clara grabbing the side, Lysette standing in the boat with sunlight behind her.
+
+Twenty-one.
+
+He had been wrong.
+
+He smiled into the dark.
+
+Often.
+
+It was small.
+
+It was enough to hurt.
+
+It was enough to keep.

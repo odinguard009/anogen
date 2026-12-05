@@ -1,12 +1,12 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 27 (Fri 18 Dec, PR 112) [arc 1 rewrite]
+## After ch 28 (Sat 19 Dec to Mon 21 Dec, PR 112) [arc 1 rewrite]
 
-- Eden Wren (18, rank 8): finals done; read as [Knight] and [Black Lancer] on the board; saw the Hollen affair line; locket opened on the roof.
-- Lysette Hollen: folded the paper away; opened the locket (brother before court); asked about the east-coast lullaby.
-- Valerius: still not speaking to Eden.
-- Felix/Rowan/Clara/Seraphine: finals and Ball talk.
-- Open threads: Hollen affair PR 110; police inquiry into the unknown knight; locket; Thornmere; feather.
+- Eden Wren (18): home for the weekend; saw the Duke nearly name his mother; heard the bell ring alone; returned to the capital.
+- Duke Argentine: warm, loud; bought a door bell; offered the road gang work; nearly finished a sentence about Liora.
+- Greta: cook; dropped her ladle when the Duke almost spoke; tea war.
+- Bertram: steward; boots muddy at dawn; silent about the bell.
+- Open threads: what the Duke almost said; the bell's Unbind hint; the gang's origin (someone knew the car route per ch30 outline); Hollen affair; inquiry.
 
 ## Next
-- Ch 28 per arc-1 outline. Obey world-lock/canon, N12 worldbuilding, no info dump.
+- Ch 29 per arc-1 outline. Obey world-lock/canon, N12 worldbuilding, no info dump.

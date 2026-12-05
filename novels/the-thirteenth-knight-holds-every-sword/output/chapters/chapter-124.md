@@ -1,296 +1,244 @@
 # Chapter 124: Wrong Name
 
-The recall came three days after they got back.
+The recall came three days after they returned from Silverfell.
 
-A runner. A sealed letter. A bell.
+It arrived as a runner, a sealed letter, and a bell rung once in the corridor outside the dorm rooms. Eden was lacing his boots when the sound cut through the morning. He stopped with the lace in his hands. Bells at that hour meant drills. Bells with runners meant something else.
 
-Assembly sitting called early.
+By the time he reached the notice board, a crowd had already formed.
 
-Eden read the notice on the board and felt the room change around him.
+Felix shouldered in beside him, still chewing bread. "Move. Short people in front."
 
-Students read it.
+"You're not short."
 
-Teachers read it.
+"I'm spiritually short. Let me see."
 
-No one said much.
+Master Halden pinned the notice himself. That alone was enough to quiet the hall.
 
-They didn't need to.
+ASSEMBLY SITTING RECALLED. EARLY SESSION. ATTENDANCE BY LIST.
 
-Early meant bad.
+No explanation. No apology. Just ink and wax and the palace seal pressed hard enough to crack.
 
-The palace gate was crowded by noon.
+Eden read it twice.
 
-Guards. Clerks. Delegates coming back too soon. Cars idling in the rain.
+Early meant fear. Fear meant someone had decided waiting was worse.
 
-Okoru stood at the front with a list.
+The yard changed around the notice. Students who had been laughing lowered their voices. A pair of clerks hurried past with folders pressed to their chests. Instructors spoke to each other without moving their mouths much.
 
-The chief usher stood opposite him with a bigger list.
+Felix swallowed his bread. "That's bad, right?"
 
-The chief usher was a thin man with a voice made for saying names like they were crimes.
+"Yes."
+
+"Good. I hate when I'm worried for no reason."
+
+They were assigned by noon.
+
+The palace gate was already crowded when Eden arrived with the school group. Rain had fallen earlier and left the stone dark. Carriages and city cars idled in a slow line. Guards checked papers under the overhang. Clerks shouted names over other names. Everyone looked as if they had been called back from somewhere warmer.
+
+The chief usher stood at the front with a list on a board and a voice made for turning names into offences.
+
+He was a thin man in black palace livery, dry as old paper, with a pencil tucked behind one ear and contempt tucked behind everything else.
 
 "Name," he said.
 
-"Guard," Okoru said.
+Okoru stepped forward.
 
-"Name."
-
-Okoru looked at him.
-
-"Okoru."
-
-The usher checked his paper.
-
-"Okoru... Oko... Okorun?"
-
-Okoru stared.
+The sight of him should have made any sane clerk careful. Okoru was broad as a doorframe, one-armed, scarred, and wearing the expression of a man who had not come to negotiate with furniture.
 
 "Okoru," he said.
 
+The usher looked down at the list. "Okorun."
+
+Okoru blinked once. "Okoru."
+
 "That is not what this says."
 
-"It is what I say."
+"It is what I am."
 
-The usher held the paper higher.
+The usher tapped the board. "Okorun."
 
-"Okorun."
-
-Okoru took off his hat.
-
-He sat on it.
+Okoru looked at the board. Looked at the usher. Then he removed his hat, placed it on the wet stone, and sat on it.
 
 "There," he said. "Now I'm shorter. Read it again."
 
-The usher blinked.
-
-Eden looked away.
-
-If he laughed, he would lose his place in line.
-
-Felix did not look away.
+The line behind him made a sound.
 
 Felix bit his lip and failed.
 
-A small sound came out.
+Lysette, beside him, did not look away from the gate. "Quiet," she said.
 
-Lysette elbowed him.
+"I'm mourning the hat," Felix whispered.
 
-"Quiet," she said.
+The usher's ears went red. He checked the list again, as if the paper might surrender out of embarrassment.
 
-"I'm mourning the hat," Felix said.
+"Okoru," he said at last.
 
-Rowan stood ahead of them in line with his shield on his back.
+Okoru stood, picked up his hat, and brushed water from the brim. "Good."
 
-The crowd pushed.
+He walked through.
 
-Someone bumped his shoulder.
+The line moved.
 
-Rowan stepped back.
+At the gate itself the crowd tightened. Everyone wanted in. No one wanted to be first. A clerk argued with a guard about a missing stamp. A delegate's servant tried to push through with a bag and was pushed back.
+
+Rowan stood ahead of Eden with his shield on his back, broad shoulders making him easy to spot in any crowd. He was trying to stand still. Standing still had never been one of Rowan's gifts.
+
+Someone shoved from behind.
+
+Rowan stepped back to keep his balance.
 
 Clara caught his shield strap.
 
-She held it.
+She did not yank. She did not make a show of it. She just closed her hand around the strap and held.
 
-Not hard.
-
-Just enough.
-
-Rowan went still.
+Rowan froze.
 
 "Thanks," he said.
 
-Clara did not let go.
-
-"Stop moving," she said.
+"Stop moving," Clara said.
 
 "Yes."
 
-Eden watched the gate.
+She kept hold of the strap anyway.
 
-The usher kept reading names.
+Eden watched them for a moment. The crowd, the rain-dark stone, the guards, the noise. Clara's hand on the strap was a small fixed point in all of it.
 
-Some passed.
+The usher's voice cut through again.
 
-Some were sent to the side.
+"Lysette Hollen."
 
-One clerk argued.
+Lysette stepped forward, papers ready.
 
-Two guards moved him along.
+He checked the list, checked her face, and waved her through.
 
-Order.
+"Felix Ashgrove."
 
-The kind that made people nervous.
+Felix gave him a smile the usher did not deserve. "That's me."
 
-When Eden's name came, the usher looked at him.
+"Unfortunately," the usher said.
 
-"Eden Wren."
+Felix looked delighted. "He knows me."
 
-"Yes."
+"Felix," Eden murmured.
 
-"Assignment?"
+The usher's pencil came down on the board. "Eden Wren."
+
+Eden stepped forward.
+
+The usher looked at him, then at the page. "Assignment?"
 
 "Back hall. Rear guard."
 
-The usher looked at his paper.
+The pencil paused.
 
-He made a mark.
+For a moment Eden thought the usher would ask why. The letter had asked for him by post. Not by name. By place.
+
+The usher only made a mark.
 
 "Go."
 
 Eden went.
 
-Back hall.
+The road from the gate to the hall doors took them through two courtyards and a corridor lined with old portraits. Kings and ministers stared down from painted frames, all of them certain and dead. Eden counted the doors as he passed them. Habit. The school had made it habit. The Veil had made it worse.
 
-The seat at the back the letter asked for.
+Inside, the palace hall was colder than he remembered.
 
-He did not like that someone had asked for it.
+It was a long chamber of pale stone and high windows, built to make voices sound important. Banners hung above the delegates' seats. The floor had been swept, the lamps lit, the chairs set in perfect lines. It looked prepared, the way a stage looked prepared before a play went wrong. Prepared was not the same as safe.
 
-He took it anyway.
+Eden took the back-wall post.
 
-The hall inside was colder than he remembered.
+The place the letter had asked for.
 
-Or maybe he just knew more now.
+He set his shoulders against the stone and looked.
 
-Sealed doors.
+Main doors. Side left. Side right. Service door. Gallery stair.
 
-He counted them.
+Four doors he could see from here. Five exits if the stair counted.
 
-Main. Side left. Side right. Service.
+He counted again.
 
-Four.
+The habit settled his breathing.
 
-Guards at each.
+Guards at each door. Bolts down. No easy movement.
 
-Bolts down.
+The upper gallery was half full already. Delegates' aides. Clerks. Faces from the first sitting. Some watched the floor. Some watched each other. The ones who were afraid looked at exits and tried to pretend they were not.
 
-No easy out.
-
-The upper gallery was half full already.
-
-Delegates. Staff. Faces from the first sitting.
-
-Some tired.
-
-Some angry.
-
-Some afraid.
-
-The afraid ones looked around more.
-
-Eden stood at the back wall.
-
-Good place.
-
-Bad reason.
-
-A runner came in with a rolled plan.
+A runner came in from the side corridor carrying a rolled paper.
 
 He handed it to Okoru.
 
-Okoru opened it.
+Okoru broke the string, flattened the sheet, and looked.
 
-Looked.
+Eden saw the change in him from across the hall. Not panic. Something tighter.
 
-His jaw set.
+Okoru lifted two fingers.
 
-He called Eden over with two fingers.
+Eden crossed the floor.
 
-Eden went.
+Okoru held the plan low between them. "Delivery," he said. "No name on it."
 
-Okoru held the plan low.
+Eden looked down.
 
-"Look," he said.
+It was a hall plan. Old ink, fresh marks. Seating lines, doors, the gallery, the delegates' table, the service corridor, guard posts.
 
-Eden looked.
-
-Hall lines. The doors. Seats. Gallery.
-
-A red mark at one wall.
+One red mark had been added near the service side.
 
 A bracket.
 
-And beside it, one word.
+Beside it, in small writing: *weak.*
 
-*Weak.*
-
-Eden felt his stomach go tight.
-
-The weak point.
-
-Not the seam he had seen from outside.
-
-Another one.
-
-Or the same wall from inside.
+The word made the room feel narrower.
 
 "Where did this come from?" Eden asked.
 
-"Delivery," Okoru said. "No name."
+"Boy at the side gate. Left it and ran."
 
 Of course.
 
-Eden traced the bracket with his eyes.
+Eden traced the bracket with his eyes. Service side. Back wall. Near where he was standing.
 
-Near the service side.
+Not the upper seam he had seen from outside the hall. Lower. Closer.
 
-Close to the back.
-
-Close to him.
+Close enough to matter.
 
 "Can we move posts?" Eden asked.
 
-"Not yet."
+"Not yet," Okoru said.
 
 "Why?"
 
-"Because the usher says the seating is fixed."
+"Because the usher says the seating is fixed and the palace says the doors stay as they are."
 
-Eden looked at the usher across the hall.
+Eden looked across the hall.
 
-The thin man was still reading names.
+The chief usher was still reading names, offending each one in turn.
 
-Wrong names.
+Right voice. Wrong names. Too much confidence.
 
-Right power.
-
-Okoru rolled the plan.
-
-"Eyes open," he said.
+Okoru rolled the plan. "Eyes open."
 
 "Yes."
 
 Eden went back to the wall.
 
-He stood where he could see the bracket point.
+He stood where he could see the bracketed point.
 
-A weak wall.
+Stone. Old plaster. A patch that looked a little too smooth.
 
-A sealed room.
+Felix drifted over, pretending to inspect the wall because that was apparently a thing people did.
 
-A crowd coming in.
-
-He counted the exits again.
-
-Four.
-
-Still four.
-
-Still not enough.
-
-Felix came to stand beside him.
-
-"Bad?" Felix asked.
+"Bad?" he asked.
 
 "Yes."
 
 "How bad?"
 
-Eden looked at the wall.
+Eden looked at the smooth patch of stone.
 
 "Don't stand under anything heavy," he said.
 
 Felix looked up.
 
-There was nothing above them but stone.
+There was nothing above them but stone and old lamps.
 
 He looked back at Eden.
 
@@ -298,694 +246,130 @@ He looked back at Eden.
 
 "Me too."
 
-The hall filled.
+The hall filled by degrees. The recalled sitting was no longer a rumour. It was coats and voices and boots and paper. Delegates took seats. Guards took posts. The chief usher kept calling names and getting at least one in five wrong.
+
+Lysette passed Eden on her way to the records table. She carried her ledger against her chest and her face wore the expression she used when she was counting things she did not like.
+
+"Back wall," she said.
+
+"Yes."
+
+"You look like bad news."
+
+"I am standing next to bad news."
+
+Her eyes flicked to the stone behind him, then to his face. She did not ask in front of the moving crowd. She just nodded once and kept walking.
+
+Rowan and Clara took a side position near the lower benches. Clara had finally let go of Rowan's strap. Rowan stood straighter now, as if the strap had been structural.
+
+The delegates' table was placed at the front under the banners. Long, polished, crowded with name cards. Eden counted the chairs as they filled.
+
+Thirteen.
+
+He counted the doors again.
+
+Five, if the stair was an exit.
+
+He counted the guards.
+
+Eight visible.
+
+The numbers did not make him feel better. They only made the room clearer.
+
+A bell rang.
+
+The chief usher called for order with all the authority of a man who had once mistaken a guard for a pigeon.
 
 The sitting began.
 
-Eden kept his back to the stone and his eyes on the weak mark.
+Voices rose. A minister from the west complained about the recall. Another complained about the complaint. Papers were raised. Names were read. The old arguments found their old seats.
 
-The room did not know it was weak.
+Eden watched the bracketed wall.
 
-Rooms never did.
+It did not move. No crack opened. No stone fell.
 
-The first hour was speeches.
+He watched anyway.
 
-Eden had learned to hear speeches as noise.
+The weak point on the plan was a mark on paper. The wall in front of him was stone and plaster and age. Either could be lying. He had learned not to trust either one.
 
-Not because the words did not matter.
+Halfway through the first hour, a page brought water to the delegates' table. Cups clinked. A hand reached, paused, chose another cup. Eden's shoulders tightened before he could stop them.
 
-Because the words were never the thing that moved.
+The cup was only water.
 
-Hands moved.
+He hated that his body now treated every cup like a question.
 
-Eyes moved.
-
-People in the wrong place moved.
-
-He watched the room.
-
-A clerk carried water to the front table.
-
-Eden watched the cups.
-
-Plain.
-
-No mark.
-
-He watched the service door.
-
-A guard stood there.
-
-Young. New boots.
-
-Not the same one from the funicular.
-
-Still.
-
-Eden watched him too.
-
-Lysette was on the lower floor with the record keepers.
-
-She had her notebook open.
-
-Of course.
-
-Rowan was near the side line with Clara.
-
-He stood too straight.
-
-Nervous.
-
-Clara touched his elbow once.
-
-He breathed.
-
-Eden looked back to the weak bracket.
-
-The wall looked solid.
-
-Thick stone.
-
-Old plaster.
-
-Nothing to see.
-
-That was the point of weak points.
-
-The usher called another name.
-
-Late delegate.
-
-The man hurried in.
-
-Apologies. Coat wet. Papers under his arm.
-
-The room shifted to make space.
-
-Eden watched the shift.
-
-Crowds made cover.
-
-Cover made hands invisible.
-
-He hated crowds.
-
-The delegate sat.
-
-The speeches went on.
-
-Felix leaned in.
-
-"Are you going to stare at that wall all day?" he whispered.
+Felix shifted beside him. "You're doing the staring thing."
 
 "Yes."
 
-"Why?"
+"At what?"
 
-"Because it's staring back."
+"The wall."
 
-Felix looked at the wall.
+Felix looked at it. "It looks like a wall."
 
-He frowned.
+"That's the problem."
 
-"It looks normal."
+Felix considered this, then nodded as if it made a kind of sense. From him, that was almost respect.
 
-"That's rude."
+The sitting dragged into its second hour. The hall grew warmer with bodies and voices. Someone opened a high window and let in a line of cold air. The banners stirred.
 
-Felix snorted.
+Under the banners, under the speeches, under the name cards and polished table, the bracketed point stayed where it was.
 
-Then went quiet.
+Waiting.
 
-Good.
-
-A woman in the second row turned to speak to the man behind her.
-
-Her sleeve knocked a cup.
-
-A guard caught it.
-
-No spill.
-
-Eden's shoulders still tightened.
-
-He hated that too.
-
-Everything was a cup now.
-
-Okoru moved along the back line.
-
-He passed Eden.
-
-Did not stop.
-
-But he said, low, "If that wall moves, move first."
-
-Eden nodded.
-
-That was the plan.
-
-Simple.
-
-Bad.
-
-The morning wore on.
-
-More names.
-
-More speeches.
-
-A vote delayed.
-
-A complaint about seats.
-
-The usher lost his place and blamed the paper.
-
-Okoru watched him with murder in his eyes.
-
-Eden almost felt sorry for the usher.
-
-Almost.
-
-At noon they broke for water.
-
-The hall loosened.
-
-People stood. Stretched. Talked.
-
-Eden stayed where he was.
-
-He wanted to look at the bracket from closer.
-
-Felix followed him.
-
-"Where are you going?"
-
-"Nowhere."
-
-"You're walking."
-
-"Walking nowhere."
-
-Felix came anyway.
-
-They crossed the back wall slowly.
-
-Eden let his fingers brush the stone.
-
-Cool.
-
-Solid.
-
-He reached the bracket point.
-
-Pressed lightly.
-
-The plaster there felt different.
-
-A little too smooth.
-
-New.
-
-He pulled his hand back.
-
-Felix watched.
-
-"What was that?"
-
-"Nothing."
-
-"Your nothing face is getting worse."
-
-Eden looked at him.
-
-"Don't tell anyone."
-
-Felix's smile dropped.
-
-"That bad?"
-
-"Maybe."
-
-Felix nodded.
-
-No joke.
-
-When Felix dropped jokes, the room got colder.
-
-They went back to their post.
-
-The delegates returned.
-
-The doors stayed shut.
-
-The weak bracket stayed in his mind.
-
-Eden stood at the back and counted.
-
-Four doors.
-
-One weak bracket.
-
-Too many people.
-
-Not enough time.
-
-The sitting went on.
-
-He kept watching.
-
-The afternoon session was worse.
-
-Hotter room. Tighter tempers.
-
-A northern delegate accused the hall of hiding numbers.
-
-A city minister accused him of hiding fear.
-
-Both were probably right.
-
-The usher banged a stick for silence.
-
-No one listened.
-
-Okoru stepped forward.
-
-The room listened.
-
-Size had its own kind of order.
-
-Eden used the noise.
-
-He watched the weak wall again.
-
-A servant passed near it with a tray.
-
-The servant looked at the wall.
-
-Just a glance.
-
-Then kept moving.
-
-Eden's eyes narrowed.
-
-Why look?
-
-He tracked the servant.
-
-Young. Plain coat. No house mark.
-
-The servant went through the service door.
-
-The guard let him pass.
-
-Eden filed the face.
-
-Not enough.
-
-Still something.
-
-Lysette came up the side aisle.
-
-She was not supposed to be there.
-
-She stopped near Eden like she was checking a list.
-
-"The plan?" she asked.
-
-"Yes."
-
-"Bad?"
-
-"Yes."
-
-She nodded once.
-
-No panic.
-
-Just the fact.
-
-"Which side?"
-
-He tilted his head toward the bracket.
-
-Lysette did not look right away.
-
-Good.
-
-She looked at her paper first.
-
-Then her eyes moved.
-
-One second.
-
-She saw it.
-
-Her hand tightened on the notebook.
-
-"New plaster," she said.
-
-"You saw it."
-
-"I saw you touch it."
-
-Eden almost sighed.
-
-Of course.
-
-"Tell Okoru?" she asked.
-
-"He knows."
-
-"Tell Ysolde?"
-
-"Later."
-
-Lysette nodded.
-
-She went back to her post.
-
-The room argued on.
-
-Eden counted heads.
-
-He counted guards.
-
-He counted steps from the weak point to the nearest exit.
-
-Twenty-two.
-
-Too far.
-
-If the wall went, the crowd would go the wrong way.
-
-People always ran from noise.
-
-They ran into each other.
-
-He had seen that too.
-
-A bell rang for a short break.
-
-Delegates stood.
-
-Chairs scraped.
-
-Felix stretched.
-
-"Do you ever rest?" he asked.
-
-"Yes."
-
-"When?"
-
-"Later."
-
-"That's not a time."
-
-"It's the only one I have."
-
-Felix shook his head.
-
-Rowan came over.
-
-Clara still had his strap.
-
-She let go when she saw Eden looking.
-
-Rowan rubbed his shoulder.
-
-"You're both weird," he said.
-
-"Yes," Felix and Eden said.
-
-Rowan grinned.
-
-The break ended.
-
-The bolts stayed down.
-
-The wall stayed bad.
-
-Eden went back to counting.
-
-By the end of the day no wall fell.
-
-No cup broke.
-
-No one screamed.
-
-It should have felt good.
-
-It didn't.
-
-It meant the weak point was still waiting.
-
-Outside, rain fell on the stone.
-
-Delegates left in groups.
-
-Guards stayed.
-
-The usher collected papers.
-
-Okoru took the plan and rolled it tight.
-
-He looked at Eden.
-
-"Tomorrow," he said.
-
-"Yes."
-
-Eden looked back once at the hall.
-
-Four sealed doors.
-
-One marked bracket.
-
-A room full of people who thought walls were safe.
-
-He went out into the rain.
-
-The air was cold.
-
-It felt honest.
-
-He would take honest.
-
-That night he copied the bracket's place onto his own scrap.
-
-Not the full plan.
-
-Just the mark.
-
-Weak wall. Service side. Twenty-two steps from exit.
-
-He looked at the numbers.
-
-Numbers made fear smaller.
-
-Sometimes.
-
-He put the scrap in his boot.
-
-Felix came by his door.
-
-"You're still awake," Felix said.
-
-"Yes."
-
-"Thinking?"
-
-"Yes."
-
-"Bad?"
-
-"Yes."
-
-Felix nodded.
-
-"Want bread?"
-
-Eden looked at him.
-
-"Yes."
-
-Felix tossed a roll.
-
-Eden caught it.
-
-They ate in silence.
-
-The hall was dark now.
-
-The wall was still weak.
-
-Tomorrow would come.
-
-Eden finished the bread and lay down.
-
-He slept with one hand near the boot.
-
-Just in case.
-
-The next morning came too early.
-
-Rain again.
-
-The yard was grey and loud.
-
-Guards checked straps. Clerks checked lists. The usher checked his temper and lost it.
-
-Eden took the same post.
-
-Back wall.
-
-Weak bracket.
-
-He touched the stone once when no one looked.
-
-Still smooth.
-
-Still wrong.
-
-Felix took the post beside him.
-
-"Same wall?" Felix asked.
-
-"Same wall."
-
-"Did it get better overnight?"
+When the session broke for water, Okoru passed close enough to murmur, "Anything?"
 
 "No."
 
-"Thought not."
+"Good."
 
-Okoru walked the line.
+It did not sound like good.
 
-He looked tired.
+Eden let his eyes rest on the weak wall one more time before the delegates returned to their seats.
 
-Everyone looked tired.
+The plan had been right about the room.
 
-The second day of a sitting always did this.
+He did not want to learn what else it was right about.
 
-The room filled again.
+When the sitting ended, the delegates rose in stiff groups and began the slow work of leaving without looking hurried. Eden stayed at the wall until the crowd thinned. He wanted one more look at the smooth patch of stone.
 
-Same faces.
+Up close it was worse.
 
-Same coats.
+The plaster there had been repaired recently. The colour was close, but not close enough. Someone had tried to make old damage disappear.
 
-A few new ones.
+Eden put his hand near it without touching.
 
-Eden watched the new ones harder.
+Cold stone. Fresh work.
 
-The servant from yesterday came back.
+He stepped back.
 
-Same plain coat.
+Felix was waiting by the corridor with his hands in his pockets. "Still a wall?"
 
-Same tray.
+"Still a wall."
 
-He passed the weak wall again.
+"Good wall or bad wall?"
 
-Did not touch it.
+Eden looked once more at the bracketed point.
 
-Did not look this time.
+"Bad wall," he said.
 
-That was worse.
+Felix nodded, took that in, and did not make a joke.
 
-Eden leaned toward Felix.
+That, more than the plan, made Eden uneasy.
 
-"The servant with the tray," he said.
+They walked out into the rain-dark courtyard. The palace lamps were on. Guards shouted names. Carriages rolled. Life moved over the problem as if moving was the same as solving.
 
-"Which one?"
+Eden kept the shape of the bracket in his head.
 
-"Plain coat. No mark."
+A weak mark.
 
-Felix found him.
+A back-wall post.
 
-"Got him."
+A room full of people who trusted stone.
 
-"Watch him."
+He would come back tomorrow and stand in the same place.
 
-Felix nodded.
+The wall would still be there.
 
-The speeches started.
-
-The wall stayed still.
-
-Eden watched the servant, the cups, the doors, the bracket.
-
-Four things.
-
-His head could hold four.
-
-He made it hold four.
-
-At midday the servant left through the service door.
-
-The guard let him pass.
-
-Eden memorized the guard's face too.
-
-When the session paused, he told Okoru.
-
-"Servant. Plain coat. Passed the weak wall twice."
-
-Okoru's eyes went sharp.
-
-"Name?"
-
-"No."
-
-"House?"
-
-"No."
-
-Okoru swore quietly.
-
-"Find out."
-
-"Yes."
-
-Eden went.
-
-The service corridor smelled of wet cloth and tea.
-
-He asked a clerk.
-
-The clerk shrugged.
-
-"Temporary," the clerk said.
-
-"From where?"
-
-"Agency."
-
-"Which agency?"
-
-The clerk looked for a paper.
-
-Couldn't find it.
-
-Of course.
-
-Eden went back.
-
-"Temporary," he told Okoru.
-
-Okoru looked like he wanted to bite the wall.
-
-"Of course," Okoru said.
-
-The sitting resumed.
-
-The marked point stayed in his mind.
-
-The servant did not come back.
-
-Eden stood in the cold hall and kept counting.
-
-Some days the danger was a sword.
-
-Some days it was a wall and a missing name.
-
-Both could kill you.
+He hoped that was all it would do.

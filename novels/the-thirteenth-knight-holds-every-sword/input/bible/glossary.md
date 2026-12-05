@@ -203,7 +203,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Frost Hand
 - Frostplate
 - Frostreach
-- Air Cavalry
+- Air Cavalry (flight-spirit knights; heavy mana-aircraft support; no jets/fighters; <30t unsafe)
 - Gallowmarch
 - Garden Club
 - Gardener

@@ -87,7 +87,7 @@ South of Halveren: Middle Sea, then Okarune. South-west: Ruhnmara. South-east: S
 
 #### Selvara (South America analog), south-east
 - Was rainforest and a long mountain range (the Skyspine).
-- Invasion: about 98%. Tawanqar holds the highest terraces of the Skyspine, supplied by Norhaven airships of griffons.
+- Invasion: about 98%. Tawanqar holds the highest terraces of the Skyspine, supplied by Norhaven heavy mana-aircraft and flight-spirit courier routes (where mana weather permits).
 
 #### Ruhnmara (Australia analog), south-west
 - Was red desert, reefs, eucalyptus-like silver forests. Its union of city-states fell completely by PR 61, the slow era before the Wound widened.

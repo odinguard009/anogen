@@ -45,7 +45,7 @@ The old fantasy name (left) is retired. Use the plain name (right). The reader s
 | Thornwardens | **Rangers** | forest and frontier scouts |
 | Wellspire | **Mage Corps** | mages, guards the Crown Well |
 | Mercyhold | **Medical Corps** | doctors, field hospitals |
-| Galewing | **Air Cavalry** | griffon riders, fast response |
+| Galewing | **Air Cavalry** | flight-spirit knights (aerial cavalry), fast response |
 | Hearthwrights | **Supply Corps** | supply, roads, camps, wells |
 | Bellwardens | **Training Command** | teachers and wardens of the academy |
 | Cipher Court | **Intelligence Service** | spies and foreign affairs |
@@ -67,7 +67,7 @@ The old fantasy name (left) is retired. Use the plain name (right). The reader s
 | Order of the Tower | Wall Army | Ministry of Defence |
 | Order of the Gull | Navy | Ministry of Defence |
 | Order of the Thorn | Rangers | Ministry of Defence |
-| Order of the Griffon | Air Cavalry | Ministry of Defence |
+| Order of the Griffon | Air Cavalry | Ministry of Defence (flight-spirit knights; griffon is emblem/common form, not required species) |
 | Order of the Balance | Crown Police | Ministry of the Interior and Justice |
 | Order of the Lamp | Medical Corps | Ministry of Health |
 | Order of the Hearth | Supply Corps | Ministry of Finance and Supply |

@@ -56,6 +56,11 @@ Nobody announces a Veil, a graft or a general in public. The Crown Register writ
 
 ### Spirits and bonds (canon, rewritten 2026-11-29 by owner order)
 
+#### Flight-spirit and air rule (owner 2026-12-06)
+- Air Cavalry knights use **flight-capable spirit contracts** (aerial knights). "Griffon" is emblem/common form, not required natural species.
+- Mana-beasts/mounts used by units are managed spirit/mana creatures, not random natural mutations.
+- Heavy mana-aircraft exist for military/civil transport/recon (>=30 tons stable; <30 tons unsafe from mana turbulence/disaster). No jets/fighter-combat aircraft yet.
+
 #### The great spirit and the beasts
 
 **Great Spirit of Elysmar.** The deep mana veins hold a great spirit (public and Eden's view; its link to the planet's mind is secret until ch 770, bible/characters.md). It wants to help end the invasion. It divided itself into mechanical beast-spirits, and each one bonds with a chosen knight (not all can bond). Bond requires conviction + mana depth (usually 3 tones+).
@@ -192,7 +197,7 @@ Arc 9 Heaven Gate: The Vault and arc 10 Heaven Gate: The Trial (Sepiroth's court
 #### Size classes (Assembly field terms)
 1. **Veil class** (human size): Veils, Stalkers. Fought by: detection (Inead, middle-name oaths), Thirteenth Vigil, Crown Police.
 2. **Husk class** (dog to horse): Husks, small Choirs. Fought by: shield lines, crossbows, Ward-plate teams of five, fire.
-3. **Ravager class** (elephant to house): armoured brutes that smash walls; large Choirs. Fought by: Wall Army barriers of force, Engineer Corps ballistae ("veinspears"), Air Cavalry lance charges at the joints.
+3. **Ravager class** (elephant to house): armoured brutes that smash walls; large Choirs. Fought by: Wall Army barriers of force, Engineer Corps ballistae ("veinspears"), Air Cavalry flight-spirit lance charges at the joints.
 4. **Wallbreaker class** (castle size, 30-60 m): siege beasts and living Mawgates. Fought by: mines and counter-tunnels (Engineer Corps), Mage Corps siege spells, concentrated veinspear batteries, commands working together.
 5. **Colossus class** (100-200 m): walking or swimming kaiju-scale bodies that change a battle by existing; they carry Husk swarms on their bodies and silence for kilometres. Fought by: coalitions, terrain (straits, mountains, deep water), god-hosts, Eden.
 6. **Titan class** (300 m and more): mountain-walkers, named, each a piece of Kaurveth's body grown independent. Eight are named in the plan (the list below). Fought by: whole fronts.
@@ -223,7 +228,7 @@ Colossus skirmishes also at 223 (a Wallbreaker at the Teeth), 296 (Ashen Highlan
 
 #### Politics of titans
 - Command: the Titan Accord (Assembly, ch 268) fights over who commands joint forces when a titan crosses borders; Volkhovar refuses to put the Ice Legions under anyone.
-- Cost-sharing: who pays for veinspears and griffons; Ezharan bargains its Sandneck for shared costs (arc 6).
+- Cost-sharing: who pays for veinspears and flight-spirit/air support; Ezharan bargains its Sandneck for shared costs (arc 6).
 - Titan-bone trade: Hush flesh from dead giants is worth fortunes (grafts, research). The Lanternhouse and Volkhovar race to buy corpses; Eden burns them, which makes enemies (ch 290, 389).
 - Blame: nations accuse each other of letting titans pass their coasts toward rivals.
 

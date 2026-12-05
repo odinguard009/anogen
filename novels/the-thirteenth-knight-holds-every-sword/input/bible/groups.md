@@ -51,7 +51,7 @@ Written in addition to the catalog above. The name is what people say; the color
 5. Order of the Balance (posted in the Crown Police) | a seal with a balance | "What is sealed is true" | gold
 6. Order of the Deep (posted in the Mage Corps) | a spire over a well | "Learn the deep" | violet
 7. Order of the Lamp (posted in the Medical Corps) | a lamp in an open hand | "No door is shut to the hurt" | ivory
-8. Order of the Griffon (posted in the Air Cavalry) | a griffon in a dive | "First to the field" | storm-grey
+8. Order of the Griffon (posted in the Air Cavalry) | a griffon in a dive | "First to the field" | storm-grey | note: flight-spirit knights; griffon is emblem/common form
 9. Order of the Hearth (posted in the Supply Corps) | a hearth with a ladle and a trowel | "Roads, roofs and bread" | amber
 10. Order of the Bell (posted in the Training Command) | a small bell | "Ring when the child is safe" | bronze
 11. Order of the Key (posted in the Intelligence Service) | a key within a ring | "Hear all, say one thing" | indigo

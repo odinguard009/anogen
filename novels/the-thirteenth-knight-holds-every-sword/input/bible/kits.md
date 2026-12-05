@@ -277,13 +277,13 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **First on page.** Mentioned (Liora volunteered in her infirmaries).
 
 ### Matthias Kord (Air Cavalry)
-- **Class and job.** Registered: Knight; Dragon Knight (proposed: the griffon lance).
+- **Class and job.** Registered: Knight; Dragon Knight (proposed: flight-spirit aerial lance).
 - **Armor.** **[Storm Grey]** (proposed): medium plate with storm-grey enamel covering the whole body, applied at once in a dive.
 - **Weapons.** A lance (Dragon Knight: a lance; the mana core is in the lance tip).
 - **Tenet.** Wind-lance (proposed).
-- **Skills.** Dive (a charge from above; limit: needs height). Griffon Call (limit: the griffon must be near).
+- **Skills.** Dive (a charge from above; limit: needs height). Flight-Spirit Call (limit: the contracted spirit must be near).
 - **Unbind.** (none). **Spirit.** (none).
-- **First on page.** Mentioned (the Air Cavalry's griffons).
+- **First on page.** Mentioned (the Air Cavalry's flight-spirit mounts).
 
 ### Helene Varga (Supply Corps)
 - **Class and job.** Registered: Sage (proposed; Supply Corps master; utility magic).

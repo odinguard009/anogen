@@ -60,7 +60,7 @@
     "Lance": "Squad",
     "Warrant": "Flicker (Unbind stage)",
     "Seed": "Omen (Unbind stage)",
-    "Ten Pillars": "Twelve Pillars total. Do not use Thirteen Pillars. Use 'opened Pillars' for those currently opened." ,
+    "Ten Pillars": "Twelve Pillars total. Do not use Thirteen Pillars. Use 'opened Pillars' for those currently opened.",
     "retainer": "Pillar"
   },
   "monster_main_name": "Hushborn",
@@ -199,5 +199,19 @@
     "head_of_government": "Prime Minister",
     "order_chain": "knight order -> Master -> the king (writ)",
     "state_chain": "state body -> its head -> Minister -> Prime Minister -> the king (oversight, writ, direct order)"
+  },
+  "flight_rules": {
+    "air_cavalry": "flight-spirit knights (aerial cavalry); griffon is emblem/common spirit form, not required natural species",
+    "aircraft": "heavy mana-aircraft allowed for military/civil transport/recon/logistics",
+    "no_jets_or_fighters": true,
+    "min_safe_tonnage": 30,
+    "under_30_tons": "unsafe due mana turbulence/mana disaster",
+    "limits": [
+      "mana storms",
+      "wards/anti-air interference",
+      "airfield/clearance",
+      "weather",
+      "mana fuel/range"
+    ]
   }
 }

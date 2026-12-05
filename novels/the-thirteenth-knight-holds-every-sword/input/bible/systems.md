@@ -26,7 +26,7 @@ Kind: FACT | Owns: special rules of the world (magic, technology, law, sport or 
 - Blade Dancer: thin armor (red silk/steel), katana, mana core in blade. Weapon: katana.
 - Reaper: medium plate (purple), scythe, mana core in blade. Weapon: scythe.
 - Iron Fist: thin armor (cloth/iron), fists, mana core in knuckles. Weapon: gauntlets.
-- Sharpshooter: thin armor (green leather), bow, mana core in quiver. Weapon: bow.
+- Sharpshooter: thin armor (green leather), mana bow, mana core in ammo case. Weapon: mana bow.
 - Machinist: medium armor (brass/steel), gun, mana core in chamber. Weapon: rifle.
 - Wind Dancer: thin armor (teal silk), chakrams, mana core in rings. Weapon: chakrams.
 - Storm Caller: thin armor (dark blue robe), staff, mana core in staff head. Weapon: staff.

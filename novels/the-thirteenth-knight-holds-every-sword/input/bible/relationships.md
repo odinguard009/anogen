@@ -3,6 +3,10 @@ Kind: FACT | Owns: bonds that exist at the start: family, history, rivalries | N
 
 
 ## Bonds at start
+- Eden and Felix: met at Hallowcrest in Year 1 and stayed close (Felix is one of the few who treated him normally early).
+- Eden and Lysette: both at Hallowcrest since Year 1, but Lysette only truly noticed Eden when they shared a class in Year 5; her earlier "not noticing" is canon (low-profile Eden).
+- Squad Nine: 5 students (designation 9th squad) - Eden, Lysette, Rowan, Clara, Felix. Squad One includes Valerius and Seraphine.
+- Vesk: Pillar X (Void shadow commander), covert ally to Eden/Ysolde, not a human classmate.
 
 
 ### Romance (pure slow-burn; no sexual content; no ecchi; no harem)

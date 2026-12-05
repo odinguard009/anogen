@@ -51,3 +51,25 @@ Ch 47: emotional (the loan; Thessa)
 Ch 48: tense (Harrow)
 Ch 49: tense (the look; Seam Cut)
 Ch 50: emotional (the morning; the hook)
+
+
+## Arc 2-18 rhythm map (compact, for rewrite/production planning)
+Use arc-1 cadence as baseline: quiet->tension->payoff->hook, with 1 light/comic beat per 5-8 chapters and no comedy inside key grief/tense reveals. Each arc ends with Resolution + Hook (series.md).
+
+- Arc 2 (51-100, Lanterns and Ledgers): investigation/city politics rhythm. Alternate stakeout/social clue chapters with 1 action burst every 3-4 chapters. Mid-arc reveal pressure (Merrow/finance/grafts), end with Arc 3 hook.
+- Arc 3 (101-150, The Assembly): debate/intrigue rhythm. 2 talk chapters max before an incident. Keep Lysette proof ladder toward 140; rupture at 141 lands as emotional low then silence.
+- Arc 4 (151-200, Argentine): identity/public-cost rhythm. Mix household warmth with political threat. Graduation/coup window (190-199) is sustained tension; 200 resolves with public step forward.
+- Arc 5 (201-250, The Teeth): war rotation rhythm. Battle->aftermath->logistics->battle. First titan escalation near arc end. Unbind first unlocks appear as planted milestones, never random.
+- Arc 6 (251-300, Across the Middle Sea): campaign rhythm. Travel + siege + night action; reveal Void Host pressure gradually to 290. Keep squad bonds visible between battles.
+- Arc 7 (301-350, The Void's Son): tribunal/legal-pressure rhythm. Public hearings alternate with covert threat chapters. Evidence first, verdict later; keep Eden overpowered but politically constrained.
+- Arc 8 (351-400, The Grey Sea): naval/air/boarding rhythm. Tight action sequences with brief human resets. Felix lost/found beat gets silence and aftermath space.
+- Arc 9 (401-425, Heaven Gate: The Vault): dungeon-relic rhythm. Each floor gives one rule, one cost, one reveal. End on mother-truth anchor (425).
+- Arc 10 (426-450, Heaven Gate: The Trial): trial/duel rhythm. Set-piece then consequence. Lysette confession (450) after decompression.
+- Arc 11 (451-500, The Skyspine): expedition rhythm. Harsh travel, one wonder per chapter max. Clara pulled back (498-500) gets weight; Eden confession/first kiss at 500.
+- Arc 12 (501-550, The Ten Thrones): mythic-political rhythm. God-host encounters spaced by human fallout. Avoid lore dumps; show through choice.
+- Arc 13 (551-600, The Pale): seven-front war rhythm. Rotate fronts; keep geography/logistics clear. Pole reached at end.
+- Arc 14 (601-650, Titanfall): disaster-response rhythm. Titan set-pieces separated by rescue/command chapters. Engagement (637) is quiet after survival beat.
+- Arc 15 (651-700, The Ledger of Souls): heist/legal-war rhythm. Infiltration, proof, reversal. Ledger burned (700) as moral/political payoff.
+- Arc 16 (701-750, The Void Road): descent-court rhythm. Strange rules, tests, loyalties. Keep Nihl/Emperor lore consistent with secrets.
+- Arc 17 (751-800, Eden): finale rhythm. Large set-pieces with clear stakes and costs; Wound closed; Eden gives up the Door. No fake rescue.
+- Arc 18 (801-835, Names Spoken Openly): decompression rhythm. Domestic/community scenes, weddings, greening Pale. Low tension, high meaning; epilogue 835.

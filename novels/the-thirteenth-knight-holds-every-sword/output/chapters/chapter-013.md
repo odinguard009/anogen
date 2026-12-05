@@ -1,175 +1,125 @@
 # Chapter 13: Lamp House
 
-The Long Stair ran up the inside of the old lamp tower in forty-eight stone steps, narrow enough that Eden had to turn his shoulders sideways at the bend. He counted them on the way up. He counted them because counting kept his breathing even and because the man at the top of the stairs was wearing a dead man's face.
+> "A witness is not a story. It is what remains when the story runs away." - Lysette Hollen, Committee notebook
 
-The lamp-house sat above the last step, a round room of glass and iron with a workbench, a stool, and a row of lamp parts laid out in careful order. The real lamp technician had been found in the river two days ago. The school had posted a notice about an accident. The lamp-house had a new technician by morning.
+The lamp-house at the Long Stair rang the third bell at ten o'clock.
 
-Eden stood in the dark below the last step and watched through the gap in the door.
+Eden was already inside.
 
-The thing in the lamp-house moved like a man who knew the room. It picked up a wick, trimmed it, set it down. It hummed while it worked. The hum was wrong. It had too many notes in it, as if two throats were trying to use the same mouth.
+The place smelled of oil, hot glass, and dust. Rows of service lamps hung on hooks. A workbench ran under the narrow window, covered in screws, wick cutters, and mana-cell caps.
 
-Eden waited for the third bell.
+The lamp technician stood with his back to the door.
 
-He had come in through the service lane, over the back wall, through the storeroom window left unlatched from the outside. No armor. No black plate. A lamp-house had glass walls and the glass looked out over three courtyards. A flash of armor would be seen from half the school.
+He should have gone home an hour ago.
 
-He had a knife in his sleeve and **[Inead]** in the shadow at his feet. That was enough.
+"You are late," the man said without turning.
 
-The third bell rang. The sound rolled through the tower stone, once, twice, three times, and in the shake of it the lamp-house lamp flickered.
+The voice was calm. It did not fit the room.
 
-The Veil looked up.
+Eden closed the door.
 
-Eden moved on the flicker. He came through the door low and fast, one hand on the workbench, the other pulling the knife free. The Veil turned, and for half a breath it had the lamp technician's face, tired and kind, the face from the notice board.
+The technician turned.
 
-Then the knife went in under the ribs.
+His face was the right one. Eden had seen it on the service roster. The smile was wrong by a small amount, like a copied sign.
 
-The Veil did not bleed like a man. It caught Eden's wrist and its grip was cold and hard, too hard for old fingers. Its mouth opened and the hum came out louder, splitting into pieces.
+The Veil lifted the wrench in its hand.
 
-Eden let go of the knife and stepped back. The Veil came after him, the knife still in its side, moving wrong now, the technician's face slipping at the edges.
+Eden stepped into the shadow beside the bench.
 
-He called **[Inead]** up from the shadow by his boot.
+The room changed by one dark gap, small and clean.
 
-The sword came into his hand with its usual quiet weight. He drew it once, a short cut across the chest. The gold light touched the skin and the skin went thin like glass. Under it the grey body showed through, the real shape, the stolen face laid over it like wet paper.
+A black opening took the Veil's reaching arm and turned its strike into nothing. Eden came out behind it, caught the wrench wrist, and drove the thing down against the bench.
 
-The Veil made a sound that was not a word. It reached for him with both hands.
+No shout. No lamp broken.
 
-Eden stepped inside the reach and cut once more, clean, through the grey core under the ribs. The light went out of the thing in pieces. The face sagged. The hands dropped. It fell against the workbench and slid to the floor, and by the time it hit the stone it was only grey, with no man left in it.
+A line of gold light opened in Eden's right hand.
 
-Eden stood over it and listened.
+The cut was quick.
 
-The tower was quiet. The glass walls showed the dark courtyards below, empty, the lamps in their iron cages burning steady. No footsteps on the stair. No voice. No alarm.
+The Veil's borrowed face went grey. The body sagged over the bench.
 
-He cleaned **[Inead]** on the dead thing's coat, sent it back into shadow, and left the knife where it was. A knife in a grey body was a question for the morning. A knife missing from his sleeve was a question no one could ask.
+Eden held it until the weight settled.
 
-He went down the forty-eight steps in the dark and out through the storeroom window. By the time he crossed the back wall, the lamp-house light was steady again, shining over nothing.
+Then he let the dark gap close, took his hand back, and left by the service stair before the next bell.
 
-The next morning, a first-year student reported a death in the lamp tower.
+By morning, the lamp-house was a Committee problem.
 
-The Committee was called before the second bell. Lysette Hollen arrived with her notebook, her armband, and the face she wore when something had gone wrong and she intended to find out whose fault it was. Eden arrived with the rest of the Year 5 group because Okoru told them to, and because a dead lamp technician in a locked tower was the kind of thing a class got marched to see.
+Lysette stood at the bench with her notebook open and her face set in official lines. Two staff members waited by the wall. Rowan, Clara, and Felix stood back near the door because Rowan had heard "dead body" and come running.
 
-The lamp-house was full of people it should not have been full of. Two school guards, one clerk, Okoru, and a knot of students pressed back against the stair wall. The grey body was still on the floor, covered now with a cloth. The knife was still in it.
+Eden stood with them.
 
-Lysette went to work immediately.
+The technician's body had already been taken away. What remained was the bench, a fallen wrench, and a smear on the floor where no one wanted to step.
 
-She did not touch the body. She walked the room once, slow, looking at the bench, the lamp parts, the glass, the door. She looked at the floor. She looked at the ceiling. She wrote things down.
+Lysette set her black card case on the bench and opened it.
 
-"Nobody speaks," she said. "Nobody touches anything. If you touched something, tell me now and I will be angry later instead of now."
+She did not make a show of it. She breathed once, let her eyes unfocus, and looked at the empty air above the bench.
 
-Rowan, at the back of the group, leaned toward Clara and whispered, "I heard the lamp-house ghost has rules."
+Her Witness took the room.
 
-Clara whispered back, "It does. It doesn't like shouting."
+Her eyes changed.
 
-Rowan cupped his hands around his mouth and shouted, "Hello, ghost!"
+Eden watched her follow something no one else could see.
 
-The word bounced off the glass and iron and came back at him twice. Everyone turned. Lysette closed her eyes for one measured breath.
+"A figure in black," Lysette said. "Small. Fast. No face."
 
-"Rowan Tallis," she said.
+The staff man frowned. "No face?"
 
-"Present," Rowan said.
+"Not clear." Lysette's voice stayed flat, the way it did when she was forcing facts to stay facts. "The lamp did not catch it."
 
-"One more word and I will write you up for disturbing a crime scene, a Committee investigation, and my patience."
+She turned her head slowly, tracking.
 
-Rowan nodded. "That's three things."
+"A gap," she said.
 
-"Do you want it to be four?"
+Eden's shoulders did not move.
 
-Rowan went quiet.
+"A black gap," Lysette said. "The size of a door. It opens and closes."
 
-Eden stood by the wall and kept his face empty. He watched Lysette work. She was good at it. Better than good. She moved through the room the way she moved through everything, with her eyes on the details and her pen ready.
+She blinked hard and the Witness dropped. Her hand went to the edge of the bench.
 
-She stopped at the bench and looked down at the place where the grey body had fallen. Then she took a step back, set her feet, and raised her hand.
+Clara stepped forward. "Are you all right?"
 
-**[Witness]**.
+"Headache," Lysette said. "I'm fine."
 
-Eden had seen it before, in glimpses, in class. He had not seen it like this. Lysette went still, her eyes fixed on the empty air above the floor, and the room seemed to hold its breath with her. A faint light gathered in front of her, thin and pale, like lamp glow through fog.
+Rowan peered at the empty space above the bench. "A door? Here?"
 
-The replay came.
+"Not a real door," the staff man said.
 
-It was not clear. Witness never was. It showed shapes more than faces, light more than detail. But Eden saw himself in it, or the shape of himself, a black figure in the doorway, small and quick. He saw the knife. He saw the flash of gold when **[Inead]** came up.
+Lysette looked at him.
 
-Then he saw the gap.
+"It was here," she said.
 
-Behind the black figure, in the replay light, there was a black gap in the air the size of a door. It hung there for one breath, wrong and clean, a cut in the room that was not a door and not a shadow. Then the replay moved on and the gap was gone.
+She wrote it down.
 
-Lysette's hand shook.
+Felix leaned toward Eden. "Lamp-house ghost?"
 
-The replay faded. The pale light thinned and died. Lysette stood very still, her pen over her notebook, not writing.
+Clara shook her head. "The lamp-house ghost has rules and does not like shouting."
 
-Okoru stepped closer. "What did you see?"
+Rowan looked around the room. "HELLO?"
 
-Lysette looked at him. Her face was careful, but Eden saw the effort in it. "A figure in black. Small. Fast. A blade with gold light." She swallowed. "And a door. A black gap in the air. The size of a door."
+Everyone stared at him.
 
-The room went quiet in a different way.
+Clara closed her eyes. "Why."
 
-"Thirteenth Vigil," someone said from the back. One of the guards. He said it quietly, like a name you did not want to hear yourself say.
+Lysette snapped her notebook shut. "Out. All of you. This is Committee work now."
 
-Lysette wrote it down. Her hand was steady again by the time the pen touched the paper.
+Rowan mouthed sorry and backed into Felix.
 
-She showed Okoru her Testimony, the written record every Committee student knew by that name, in the corner of the room away from the students. Eden could not hear the words. He could see Okoru's face. The old man read the page, looked at the covered body, looked at the glass walls, and said something short.
+Eden left with them.
 
-Lysette nodded. She closed her notebook.
+In the corridor Lysette stayed behind to show her Testimony to Okoru. Through the open office door Eden saw her place the notebook on the desk, point to the sketch, and speak with her chin up.
 
-When the Committee finished, the students were sent back down the stairs in pairs. Eden ended up beside Lysette on the landing, waiting for the stair to clear. She was looking at her notebook, not at him.
+She was good at this.
 
-"You saw it clearly," Eden said.
+Too good.
 
-"I saw enough." She closed the notebook harder than she needed to. "A figure in black. A door that wasn't there. Gold light."
+That evening, in her room, Lysette pinned her Witness notes above the desk. The paper hung crooked. She fixed it.
 
-"The Thirteenth Vigil," Eden said.
+Beside it there was a pale square on the wall where another paper had once hung.
 
-"That's what the guard said."
+She stared at the square for a moment, then looked back to the black gap she had drawn.
 
-"You don't sound like you believe him."
+The Thirteenth Vigil was here.
 
-Lysette looked at him then. Her eyes were sharp and tired and very awake. "I believe what I saw. I saw a door open in the air where there was no door. I saw someone kill a thing wearing a dead man's face." She paused. "I want to know who opens the doors."
+She wrote the words under the sketch.
 
-Eden said nothing. There was nothing safe to say.
-
-Lysette tucked the notebook under her arm and started down the stairs. Eden followed her down the forty-eight steps to the tower door. The morning light outside was flat and grey, and the yard was full of students walking to class as if nothing had happened in the lamp-house above them.
-
-"You're quiet," Lysette said.
-
-"I'm usually quiet."
-
-"Quieter than usual." She looked sideways at him. "Did you see anything?"
-
-"No."
-
-It was the truth in the way that mattered to her. He had seen nothing she could use. He had seen everything.
-
-She did not look satisfied. But she nodded and kept walking.
-
-They went to the Committee room so she could file the Testimony. The room was small and neat, with her desk, her filing cabinet, and the window over the drill yard. She sat down, opened her notebook, and copied the Testimony onto a clean form in her careful hand.
-
-Eden stood by the door. He should have left. He didn't.
-
-Lysette wrote in silence for a minute. The pen scratched. The clock on the wall ticked. Outside the window, someone on the drill yard shouted a count.
-
-When she finished, she set the pen down and looked at the page. Her eyes went to the words *black gap in the air the size of a door* and stayed there.
-
-"That wasn't a trick of the light," she said.
-
-"I didn't see it."
-
-"I did." She tapped the page once with her finger. "Witness doesn't make things up. It shows what's there. Something opened in that room."
-
-Eden kept his hands at his sides. "Maybe a shadow."
-
-"Shadows don't have edges like that." She looked up at him. "You've seen a lot of strange things, haven't you? You don't react to them."
-
-"I react."
-
-"Late," she said. "Always late. Except when you don't."
-
-He had no answer for that. He looked past her, at the wall above her desk.
-
-There was a washed-out square on the wall, lighter than the stone around it, where something had hung for a long time and then been taken down. A frame, maybe. A picture. Whatever it was, it was gone now, and the wall kept its shape.
-
-Lysette followed his eyes. She looked at the square for half a second, then looked away.
-
-"File's done," she said. She closed the notebook. "Go to class, Wren."
-
-Eden went to the door. He stopped with his hand on the latch.
-
-"The Thirteenth Vigil was here," Lysette said behind him, more to herself than to him. Her voice was quiet and certain. "I will find out who opens the doors."
-
-Eden opened the door and walked out into the corridor. The lamp-house light was still burning somewhere above the tower, steady over the empty room, over the grey body under its cloth, over the knife that was not his anymore.
+I will find out who opens the doors.

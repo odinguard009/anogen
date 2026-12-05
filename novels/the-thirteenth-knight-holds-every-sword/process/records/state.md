@@ -1,11 +1,11 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 12 (Tue 17 Nov, PR 112) [rewrite pass]
+## After ch 13 (Thu 19 Nov, PR 112) [rewrite pass]
 
-- Eden Wren: accepted Felix's trust (middle name Perrin) but did not give his own; kept secret boundary honest.
-- Felix Aurenmark: gave middle name Perrin, strengthened friendship.
-- Lysette Hollen: brought Eden lunch (Committee efficiency), avoided eye contact.
-- Open threads: Ember cell mission; boy with the light; Rowan watched by Ember; Strent/Thornmere/Hemsley; sealed envelope.
+- Eden Wren: ended Veil at Long Stair lamp-house in secret (Vacuss Door/gold cut). 
+- Lysette Hollen: used Witness at scene next morning; saw black figure and black door-sized gap; reported to Okoru; determined to find who opens doors.
+- Squad present around case; Rowan shouted at "ghost" (comic).
+- Open threads: Lysette hunting door-opener; Ember cell mission; Rowan target/watch; Strent/Thornmere/Hemsley; sealed envelope.
 
 ## Next
-- Ch 13 per arc-1 outline. Obey world-lock/canon, N12 worldbuilding, no info dump.
+- Ch 14 per arc-1 outline. Obey world-lock/canon, N12 worldbuilding, no info dump.

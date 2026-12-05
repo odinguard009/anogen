@@ -48,6 +48,18 @@ Okoru stared at him.
 
 "Better."
 
+Felix lifted a hand. "Question. The stable bridle from the south gate. The old one. Can I keep it on the case? For luck."
+
+Okoru looked at him.
+
+"No," Okoru said. "The bridle is not a lucky charm."
+
+"It could be."
+
+"It is leather."
+
+Felix lowered his hand. "Still could be."
+
 Lysette was already writing. Eden could hear the pencil. She had a small map of the palace folded into the back of her notebook, the kind clerks handed out and forgot. Hers had marks on it in three places.
 
 Valerius arrived last, clean coat, clean boots, hair still damp at the edges like he had come straight from a wash basin and a mirror. He looked at the yard, the guards, the kitchen doors.

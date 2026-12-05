@@ -22,12 +22,12 @@ Kind: FACT | Owns: special rules of the world (magic, technology, law, sport or 
 - Gunbreaker: medium plate (gunmetal), gunblade, mana core in barrel. Weapon: gunblade.
 - Dragon Knight: medium plate (blue/steel), lance, mana core in lance tip. Weapon: lance.
 - Silent Assassin: thin armor (dark leather), short sword, mana core in the hilt. Weapon: short sword. Held by Bertram Quell (former Argent assassin-knight) and by no Year 5 student. (2026-12-01: moved off Felix, whose rifle job is Marksman below.)
-- Marksman (Ranger class; Felix): thin leather armor (dark green), mana-lock sniper rifle [Nera], mana core in the scope ring. Weapon: sniper rifle. Storage: his panther carries it in its shadow.
-- Blade Dancer: thin armor (red silk/steel), katana, mana core in blade. Weapon: katana.
+- Marksman (Ranger class; Felix): thin Zerphinia-weave armor under dark-green leather (named pattern **[Traceveil Coat]**), mana-lock sniper rifle [Nera], mana core in the scope ring. Weapon: sniper rifle. Storage: his panther carries it in its shadow.
+- Blade Dancer: thin Zerphinia-weave armor (red silk/Zerphinia, named pattern **[Red Masque]**), katana, mana core in blade. Weapon: katana.
 - Reaper: medium plate (purple), scythe, mana core in blade. Weapon: scythe.
-- Iron Fist: thin armor (cloth/iron), fists, mana core in knuckles. Weapon: gauntlets.
+- Iron Fist: thin cloth/Zerphinia armor (**[Iron Sleeve]**), fists, mana core in knuckles. Weapon: gauntlets.
 - Sharpshooter: thin armor (green leather), mana bow, mana core in ammo case. Weapon: mana bow.
-- Machinist: medium armor (brass/steel), gun, mana core in chamber. Weapon: rifle.
+- Machinist: medium brass-finished Zerphinia armor (**[Forge Brass]**), gun, mana core in chamber. Weapon: rifle.
 - Wind Dancer: thin armor (teal silk), chakrams, mana core in rings. Weapon: chakrams.
 - Storm Caller: thin armor (dark blue robe), staff, mana core in staff head. Weapon: staff.
 - Summoner: thin armor (purple robe), arcane focus, mana core in focus. Weapon: grimoire.
@@ -427,6 +427,8 @@ The Emperor's last echo: a tall man with his face always turned away, at a board
 - Eden's own armor is Aster, Liora's masterwork, sealed black until ch 175; it evolves in stages and spends her keepsakes (bible/equipment.md, bible/characters.md).
 
 #### 16. Armor: made to fight the Invaders (owner order 2026-11-25; Garo-style armor scenes)
+**Zerphinia (owner 2026-12-06).** All knightly weapons and armor in Elysmar are forged from **Zerphinia**, a mana-metal refined from mana-vein ore/crystal deposits. It holds enchantment, carries mana flow, and takes ward seals. Mining/refining is licensed; import/export is tightly controlled by crowns, charters, and border customs (smuggling = strategic crime). Every knight in every kingdom/order must bear Zerphinia-forged armor and arms for duty (issued, house-forged, commissioned, or inherited). Inherited family arms/artifacts used by knights are Zerphinia-made or Zerphinia-cored.
+**Named armor / instant donning.** Every armor has a name or named pattern-line and a clear wear/manifest mode. Armor applies in one beat (Garo-like instant donning/manifest-lock), not piece-by-piece. Burst/relic armors may be held only for short windows depending on mana/endurance; standard duty plate can be worn normally.
 **Why armor exists.** Invaders (the Hush) hurt even the winner. The kill is not the danger; what comes after is. Armor is built so a knight can fight them and walk away.
 | Invader | Side effect on the victor | What the armor does |
 |---|---|---|
@@ -438,6 +440,20 @@ The Emperor's last echo: a tall man with his face always turned away, at a board
 | Hierarch themes | each has one (burn, rust, fear...) | handled by the matching Raiment or ward-charge |
 - A knight in plain clothes who wins a fight with a Husk can still die in three days. This is why every knight owns ward-plate, why armor shortages are politics (bible/systems.md: ward-plate is mana engineering, and the Hush follows big mana machines), and why Raiments matter.
 - Against HUMANS knights wear thin guard kit. Full armor is for invaders and for show (aura moments). That keeps armor-ups special.
+
+**Named Zerphinia class armor patterns (owner 2026-12-06; examples/defaults, all instant one-beat donning):**
+| Class/role | Armor name/pattern | Wear/use | Note |
+|---|---|---|---|
+| Knight (line) | **[Wardmarch Plate]** | one-beat seal-lock over body; normal duty wear | standard kingdom knight plate |
+| Ranger/Scout | **[Traceveil Coat]** | one-beat light seal; short burst field wear | light Zerphinia weave |
+| Mender/Healer | **[Whitebloom Vestment]** | one-beat clasp; worn during triage | cleanable ward lining |
+| Duelist | **[Oathlace]** | one-beat lock; burst wear in duels | slim mobility plate |
+| Warden/Shield | **[Bulwark Mantle]** | one-beat lock; held while guarding | heavy front plate |
+| Commander | **[Crownline Harness]** | one-beat lock; command-field wear | sigil/bellwire compatible |
+| Gunner/Artificer | **[Sparkguard Rig]** | one-beat lock; burst wear near mana arms | heat/flash warded |
+| Assassin/Shadow (licensed/rare) | **[Nightstitch]** | one-beat lock; short burst wear | legality depends on order |
+
+Named personal/relic armors (examples): Eden **[Umra]** / **[Aster]**, Nihl **[Nihra]**, other relic Raiment names per equipment/kits. Inherited family armor must also carry a name and Zerphinia make.
 **Armor-up (owner order 2026-11-29: instant, Garo-style; applies to every Raiment and to Eden's armor).** 1. The call: the name of the armor, spoken or thought. 2. The sign: one flash of its colour and one hard sound; the shadow at his feet deepens for one beat. 3. The armor covers the whole body in that same beat. No plate-by-plate sequence, no order of closing. 4. The corak shows at once: base colour, one gold or other accent pattern, one light or texture (bible/equipment.md). 5. The clock: Raiments (Aster, Rhael) use Tolls (calm: one toll in ten minutes; hard fight: one a minute; the seventh Keeps the wearer). Door gear (Umra) costs only Chill. 6. The cost lands afterwards.
 - Armor-up is a bold label moment: **[Armor name]** at the moment it covers the body (1-2 per chapter at most, with the other labelled attacks).
 - Eden's own armor: Umra (soldier plate drawn from his shadow, silent, costs the Chill) and Aster (his mother's work) are his anti-invader plate; Inead and Exa are his weapons; the army fights beside him.

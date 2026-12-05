@@ -269,5 +269,13 @@
     "second_invasion": "~600+ years before PR 112 Hushborn stirred and reopened wound; Aiwa prepared mana/aura/Tenet/spirit; PR 93 summoning widened wound",
     "reveal": "gradual, no info dump"
   },
-  "pillar_schedule_rule": "All 12 Pillars and Eden's generals opened before chapter 600 (Oreth 563, Idrun 588)."
+  "pillar_schedule_rule": "All 12 Pillars and Eden's generals opened before chapter 600 (Oreth 563, Idrun 588).",
+  "zerphinia": {
+    "material": "Zerphinia is mana-metal refined from mana-vein ore/crystal deposits; used for weapons, armor, mana artifacts. Non-metal parts may exist, but combat function/mana conduction relies on Zerphinia.",
+    "trade": "import/export tightly controlled by crowns/charters/border customs; smuggling is major plot lever",
+    "knight_requirement": "every knight in every kingdom/order must bear Zerphinia-forged armor and arms for duty (issued, house-forged, commissioned, or inherited); inherited family arms/artifacts also Zerphinia-made or Zerphinia-cored",
+    "named_armor": "every armor has name/pattern and clear donning-use mode; armor applies in one beat (instant donning/manifest-lock), some burst armors held only briefly by mana/endurance",
+    "relics": "Vault/holy relics may be masterwork Zerphinia/Zerphinia-alloy unless explicitly foreign/otherworld",
+    "nations": "each nation has distinct military doctrine, weapon forms, armor silhouettes, and Zerphinia forging tradition"
+  }
 }

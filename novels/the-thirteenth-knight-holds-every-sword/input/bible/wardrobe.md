@@ -123,7 +123,7 @@ Kind: FACT | Owns: academy uniform rules and default clothing designs for named 
 - Ombrevar (III): [Deep Rank] black command armor, deep-rank insignia etched dull.
 - Oriane (II): [Herald Black] black herald armor, banner-staff mount.
 - Nihl (I): [Nihra] full black knight armor, mirror-silent helm.
-- Oreth (XI): [Gate Black] black gatewarden armor, iron bar across chest.
+- Oreth (XI): [Gate Black] black Zerphinia gatewarden armor, Zerphinia-iron bar across chest.
 - Idrun (XII): [Last Bell] black armor with throat bell and white helm thread.
 
 ## Other named characters

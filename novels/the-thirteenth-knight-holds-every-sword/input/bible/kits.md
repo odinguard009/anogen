@@ -42,7 +42,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 
 ### Rowan Tallis
 - **Class and job.** Registered: Knight; Vanguard (systems.md section 11). True reading: same; a hidden line wakes at ch 470 (Ashkar).
-- **Armor.** **[Red Vanguard]** (proposed): medium red steel plate covering the whole body, gold trim at the collar, applied at once with one flash.
+- **Armor.** **[Red Vanguard]** (proposed): medium red Zerphinia plate covering the whole body, gold trim at the collar, applied at once with one flash.
 - **Weapons.** **[Oris]**: short steel sword, gold band near the grip that warms before his light (the sword replaces the riot baton from 2026-12-01). **[Sunward]**: riot shield, thick ward-glass in a steel rim, gold sun sealed under the glass; it lives on his back in a sleeve. When [Ithe] is near, the gold sun under the glass opens like an eye.
 - **Tenet.** Dawnbreak (dormant Ashkar): gold light in his palms that warms the air and pushes shadows back. Limit: no light in his palms when he is cold or hungry for more than a day (proposed).
 - **Skills.** First Light (a burst of gold; limit: one burst per fight before he rests). Long Shadow (his light throws hard shadows that Eden can use; limit: only in direct light). Noonbringer (from ch 470: a sun-disc that cleanses a valley). Dawn Wall (planted edge-first on stone, [Sunward] throws a standing wall of warm gold light as wide as a door that turns bolts and bullets and that Hushborn cannot cross; limit: he must stand behind it and hold still; first ch 158).
@@ -86,7 +86,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 
 ### Seraphine Aurenmark
 - **Class and job.** Registered: Duelist; Fencer, Trickster (systems.md section 11). True reading: Red Blade (submachine gun) is her working job from ch 80 (proposed).
-- **Armor.** **[Red Masque]** (proposed): light red silk and steel covering the whole body, white trim, applied at once in a swirl of silk.
+- **Armor.** **[Red Masque]** (proposed): light red silk and Zerphinia-weave covering the whole body, white trim, applied at once in a swirl of silk.
 - **Weapons.** **[Liss]**: compact mana-lock submachine gun with a short rotating barrel cluster (minigun-like), black, with a red thread round the grip; barrels spin up before fire; the thread flips sides when she swaps. She can pull the thread out of the grip and throw it like a line: it ties itself to what it touches. A red lacquered hatbox (storage) with a silk lining.
 - **Tenet.** Mischief: swap herself and a target, or a false Seraphine takes a hit (Curtain Call). Limit: honest light shows the swap.
 - **Skills.** Switcheroo (swap positions; limit: one swap per target). Curtain Call (a false Seraphine takes a blow; limit: only one a fight). Lume Bow (from ch 330; a bow of light; Lume is a relic lent to her). Thread Tie (the red thread leaves the grip and ties a man's wrist to a door handle, a rail or his own boot in one throw; limit: one thread, one knot; first ch 146).
@@ -107,14 +107,14 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **First on page.** Arc 3, ch 109 (the first Assembly sitting). Not scheduled in arc 1. Hidden line: Niveth, ch 505.
 
 ### Tesfane Okoru
-- **Class and job.** Registered: Knight; Grappler, Instructor (systems.md section 11). Job: Iron Fist (thin cloth and iron armor, gauntlets).
-- **Armor.** **[Iron Sleeve]** (proposed): cloth and leather covering the whole body, iron on the one arm; applied at once.
+- **Class and job.** Registered: Knight; Grappler, Instructor (systems.md section 11). Job: Iron Fist (thin cloth and Zerphinia gauntlet-armor).
+- **Armor.** **[Iron Sleeve]** (proposed): cloth and leather covering the whole body, Zerphinia-iron on the one arm; applied at once.
 - **Weapons.** **[Tuun]**: iron plates on the one forearm with iron fingers that open when he flexes the wrist. Threads come out of the iron and the fingers stay in the sleeve. The iron fingers click open one by one, each with a thread that glints like wire. Vault relic taken on the Long Day (ch 494) and kept in his shadow, a secret until ch 788 (bible/equipment.md, [Shadow Keep]): **[Spool Hook]**: a hooked iron pole with a reel of fine wire; the hook finds the seam in a body and the wire hauls what it caught.
 - **Tenet.** Stitch (a knot felt in a wound; he sees through acts). Limit: he sees a wound but cannot heal it.
 - **Skills.** Iron Fist (a strike with the iron fingers; limit: one arm only). Undercroft Pull (drag the wounded out of a maze; limit: only with [Brann] pulling). Thread Line (threads from the iron fingers span up to twenty steps and hold as a cable that carries ten men for a minute; limit: one end stays anchored to his arm; first ch 34).
 - **Signature.** **[Tavu]** (his threads bind a limb; ch 32). The iron arm is [Tuun].
 - **Unbind.** **[Unbind: Hesk]**, first unlock chapter 276. Chant: "Hold fast. Pull clear. Hesk." Base limit 5 minutes (grows with training). Conviction: he pulls the wounded out. Effect: iron fingers become an iron arm the length of a door; holds walls/gates for the wounded. Visible sign: chant, red-iron aura. No permanent price. Plants: 210, 260.
-- **Spirit.** **[Brann]**, iron mechanical bear. Modes: (1) mount, slow, for the wounded; (2) iron armor layer on the one forearm (the iron fingers of [Tuun]); (3) iron sled for pulling the injured out of the Undercroft. Sense: a knot felt in a wound. Aid: Iron Fist.
+- **Spirit.** **[Brann]**, iron mechanical bear. Modes: (1) mount, slow, for the wounded; (2) Zerphinia-iron armor layer on the one forearm (the iron fingers of [Tuun]); (3) iron sled for pulling the injured out of the Undercroft. Sense: a knot felt in a wound. Aid: Iron Fist.
 - **First on page.** ch 4 (the arms class; his brass mark). Hidden line: his Stitch lineage, ch 6.
 
 ### Hildegard Ostwald
@@ -296,7 +296,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 
 ### Piet Okafor-Dunst (Engineer Corps)
 - **Class and job.** Registered: Machinist (proposed; Engineer Corps master, half Mansakar).
-- **Armor.** **[Forge Brass]** (proposed): medium brass and steel covering the whole body, applied at once.
+- **Armor.** **[Forge Brass]** (proposed): medium brass-finished Zerphinia covering the whole body, applied at once.
 - **Weapons.** A rifle (Machinist: the workshop rifle; plain, no label).
 - **Tenet.** Earth spells (the engineer's craft; proposed).
 - **Skills.** Forge Ward (limit: near a forge). Tunnel Lock (limit: needs a tunnel face).
@@ -445,7 +445,7 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 
 ### Eleventh Pillar, Oreth (unopened; the Gatewarden)
 - **Class and job.** None registered. True reading: Warden, Gatewarden (proposed).
-- **Armor.** **[Gate Black]** (proposed): black Void armor covering the whole body; a bar of iron across the chest.
+- **Armor.** **[Gate Black]** (proposed): black Zerphinia Void armor covering the whole body; a bar of Zerphinia-iron across the chest.
 - **Weapons.** A gate-bar (proposed; a heavy black bar).
 - **Tenet.** Gatewarden (proposed): holds a door shut against the Void's own soldiers.
 - **Skills.** Bar (holds a door; limit: one door at a time). Lift (opens a door for one soldier; limit: needs a bar in hand).

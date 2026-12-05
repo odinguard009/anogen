@@ -6,7 +6,11 @@ Kind: FACT | Owns: weapons, armor, objects | Not here: abilities -> systems.md; 
 
 ### Armor (canon; invent nothing)
 
-**Armor applies at once (owner order 2026-11-29, reference: Garo armor).** Armor is not put on piece by piece. When it is called, it covers the whole body in the same beat, like the Garo armor of the anime: a flash of its colour and one hard sound, then the wearer is already armored and moving. No seconds of plates closing, no step-by-step dressing, no separate "helm last" sequence. The one visible moment is the colour and pattern coming over the skin (see Corak below). Nearby people react in the same beat (aura moments stay). The cost comes after the beat: cold, Chill, Tolls as heavy joints.
+**Zerphinia (owner 2026-12-06).** All Elysmar weapons and armor (including inherited family arms/artifacts used by knights) are forged from **Zerphinia**, a mana-metal refined from mana-vein ore/crystal deposits. Zerphinia holds enchantment and mana flow; import/export is tightly controlled by crowns, charters, and border customs. Non-metal parts may exist, but combat function/mana conduction relies on Zerphinia.
+
+**Armor applies at once (owner order 2026-11-29, reference: Garo armor).** Armor is not put on piece by piece. When it is called, it covers the whole body in the same beat, like the Garo armor of the anime: a flash of light and the plates are already on. Every armor has a name/pattern name and a clear wear/manifest mode; some battle or relic armors are held only for short bursts (Garo-like flash deployment) depending on mana/endurance. Cost comes after the beat: cold, Chill, Tolls as heavy joints.
+
+**Knight requirement (owner 2026-12-06).** Every knight in every kingdom/order must bear Zerphinia-forged armor and arms for duty (issued, house-forged, commissioned, or inherited).
 
 **Corak (every armor and weapon, owner order 2026-11-29).** Every named armor and weapon has three written parts at first use, and the chapter keeps them every time it appears: (1) the BASE colour and material (for example black plate); (2) one ACCENT pattern in a second colour, plain and specific (for example a thin gold line along the seams and the edge of the helm); (3) one LIGHT or TEXTURE that sets it apart from the other gear of the same user (for example a cluster of light, a grain, a sheen). Describe the pattern once fully, then as a short phrase. Never describe gear with mood words.
 

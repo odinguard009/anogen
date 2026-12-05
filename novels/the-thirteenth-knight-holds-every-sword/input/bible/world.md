@@ -280,5 +280,21 @@ unused
 - Hallowcrest teaches in Common + Veran terms. Documents/signs in capitals/ports are often bilingual.
 - Narration stays readable; show language switches only when plot-relevant (secret, insult, mistranslation, ritual, identity).
 
+
+## Zerphinia and national military styles (owner 2026-12-06)
+- **Zerphinia** is mana-metal refined from mana-vein ore/crystal deposits. It is used for weapons, armor, and mana-bearing artifacts. Vein mines, refineries, and export routes are strategic assets; import/export is tightly controlled by crowns, charters, and border customs.
+- **Knight rule (Elysmar kingdoms/orders):** every knight must bear Zerphinia-forged armor and arms for duty (issued, house-forged, commissioned, or inherited). Inherited family arms/artifacts are Zerphinia-made or Zerphinia-cored.
+- **Named armor/use:** armor is named/pattern-named and dons in one beat (instant mana-lock/manifest lock). Some relic/burst sets can be held only briefly depending on mana/endurance.
+
+### National military/arms identity (plot hooks)
+- **Verandel (Hallowcrest/central):** disciplined knight orders, ward-plate line infantry, lance/rifle mixed units; armor patterns clean and heraldic (e.g. Sunward-line, Crownward-line). Plot: Zerphinia quotas and convoy escorts.
+- **Lirenne:** duelist/skirmisher culture, lighter elegant Zerphinia plate, sabres/needle guns; fashion + function. Plot: smuggled Zerphinia fashion-armor hides contraband.
+- **Aures/Zarqa:** desert-mobile caravans, heat-vented Zerphinia lamellar/scale, polearms and long rifles; sand/glass wards. Plot: mine charter wars.
+- **Markgard/Northmarch:** heavy wall-plate, tower shields, cold-sealed Zerphinia; anti-Hushborn fortress doctrine. Plot: seal shortages at Wall.
+- **Kesh:** river/coastal navy marines, lacquered Zerphinia scale, boarding pikes and mana carbines; anti-corrosion rites. Plot: port customs and piracy.
+- **Jayu:** precise light armor, pole/blade discipline, temple-guard forms; ritual inscriptions. Plot: relic authenticity disputes.
+- **Sava/Solhara/Vastlund/South Isles:** frontier composite styles (bone/leather over Zerphinia cores, harpoon guns, cliff/rider gear) adapted to local terrain.
+
+Conflict rule: same material, different doctrine. Zerphinia control creates alliances, smuggling, blackmail, and war pressure.
 ## Maw geography note
 - **No sea route into the Maw.** The Maw is surrounded by a land mass with a steep drop into the sea (an ice shelf and dead cliffs). No ship can sail in. Entry is by land only (the southern bridge and the march across the dead land).

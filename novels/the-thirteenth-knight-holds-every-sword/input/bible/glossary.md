@@ -950,7 +950,7 @@ An early scan of the first draft found the same thing called by two names, and s
 | Face-thief | **Veil** | "a grey creature that drinks a person's shadow and wears his face and voice" | Husk |
 | Silence creature | **Choir** | "a thing under the wall that takes all sound" | choir (lowercase = singers) |
 | Gate under the camp | **Mawgate** | "a gate under the ground" | Maw Gate |
-| Armor plate | **Ward-plate** | "a steel plate that turns a bullet aside" | ward plate |
+| Armor plate | **Ward-plate** | "a Zerphinia plate that turns a bullet aside" | ward plate |
 | Gun | **mana-lock rifle** | "a gun with a small spell in a glass tube" | rifle (unless a pistol) |
 | Train | **veinline** | "a train on vein-steel rails" | train line (only after first use) |
 | Round shield | **Thessa** | "a round iron shield that comes back to its holder" | round shield (after first use) |
@@ -1103,3 +1103,5 @@ Ashfold, Brindlemere, Crowhallow, Duskwater, Embermoor, Fallowreach, Greywatch, 
 ## Retired names
 
 unused (retired names are listed with reasons in input/rules/world-lock.json)
+
+- **Zerphinia**: mana-metal refined from mana-vein ore/crystal deposits; used for weapons/armor/artifacts. Import/export tightly controlled. Knight duty arms/armor must be Zerphinia-forged.

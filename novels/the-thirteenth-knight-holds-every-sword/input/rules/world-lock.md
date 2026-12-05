@@ -202,6 +202,14 @@ Rules: Pillars are Void shadow commanders, not humans. They may command lesser V
 - Hundreds of thousands of Elysmar years later, Aiwa locked guardian souls in another dimension and broke their bodies to create the first humans of all races on Elysmar. Guardian souls reincarnate when Hushborn return.
 - ~600+ years before PR 112, Origin Hushborn stirred and reopened the old wound; Aiwa had already prepared humanity with mana/aura/Tenet/spirit. PR 93 summoning widened the wound.
 - Reveal gradually; no info dump. Keep consistent with Aiwa/Myrrhen/Ten Sovereigns/host canon.
+
+## 20. Zerphinia mana-metal and military arms (owner 2026-12-06)
+- **Zerphinia** is the mana-metal used for weapons, armor, and mana-bearing artifacts in Elysmar. It is refined from mana-vein ore/crystal deposits (vein-metal), holds enchantment and mana flow, and is dangerous/costly to mine. Non-metal parts (wood/leather/cloth/glass) may be used for grip, sheath, comfort, or ritual form, but combat armor/weapon function and mana conduction rely on Zerphinia.
+- **Trade/control:** Zerphinia import/export is tightly controlled by crowns, charters, and border/customs. Smuggling is a serious crime and plot lever.
+- **Knight requirement:** every knight in every kingdom/order must bear Zerphinia-forged armor and arms for duty (issued, house-forged, commissioned, or inherited). Inherited family weapons/armor/artifacts used by knights are also Zerphinia-made or Zerphinia-cored.
+- **Named armor rule:** every armor is named (or has a named pattern/crest-line) and has a clear donning/use mode. Armor applies in one beat (Garo-like instant donning/manifest-lock), not piece-by-piece. Some battle/relic armors can be held only for short bursts depending on the wearer's mana/endurance.
+- **Relics/Vault gear:** ancient/Vault/holy arms may be masterwork Zerphinia or Zerphinia-alloy relics; they still follow the same material canon unless explicitly foreign/otherworld.
+- **Other nations:** each nation has its own military doctrine, weapon forms, armor silhouettes, and Zerphinia forging tradition matching its culture/geography. Do not make all armies look the same.
 ## 11. Production checklist [owner direction 2026-12-06]
 - Per chapter: read outline beat + state/summaries/knowledge/bible/rules -> draft scene-first (2000-2500) -> manual clarity/canon pass -> `check_chapter.py --strict` -> `gate.py` -> update summaries/state -> commit+push chapter+records only.
 - Do not stop between chapters except hard blocker (e.g. GitHub 403) or owner instruction. If context is full, checkpoint and continue.

@@ -85,3 +85,21 @@ Fights by being someone else: borrowed faces, borrowed skills, grey threads. Spo
 
 #### Count Lucan Merrow; Archduke Halberg
 Merrow: never fights; a duel-trained diplomat with a hidden stiletto. Halberg: old-school knight, brave, wrong. Both have real grievances or convictions; neither sneers.
+
+
+## Ability/weapon detail parity pass (2026-12-06)
+Goal: other main characters get concrete, scene-usable ability/weapon detail (not only Eden).
+
+- **Lysette (Witness / [Rill]+[Tesk]+[Tenra])**: Witness replay shows exact movement traces and timing (not mind reading); limit = short window, focus cost, headache after overuse. Gun style = precise double-pistol bursts, reload discipline, uses cover and angles. [Tenra] pinch: one-shot disarm/control, no lethal spam.
+- **Rowan ([Sunward]+[Oris] / Dawn) ` **: shield-first frontline; Sunward can block line attacks and bash to open space; Oris is simple lethal-close option only when needed. Dawn bursts are short, bright, stamina-taxing; cannot sustain long.
+- **Clara ([Mora]+[Renn] / healing)**: [Mora] roots/stabilize terrain and support healing; [Renn] is precise sidearm for defense/interrupt (not gunslinger fantasy). Healing cost = Clara feels pain/fatigue and cannot heal endlessly.
+- **Felix ([Nera])**: bolt-action mana sniper, hand-loaded; extreme range precision, low fire rate. Strength = planning/spotting/one-shot disable. Weakness = close quarters, reload time, position exposure.
+- **Seraphine ([Liss])**: rotary-barrel mana-lock SMG with suppressive fire; strong in close-mid burst windows but chews mana/ammo and needs cooldown/reload discipline. Great mobility, weaker at long precision.
+- **Valerius ([Svelt]/Sevar)**: disciplined duelist-swordsman; Sevar gives clean enhancement (speed/force/precision) with posture/control cost. Excels in formal duels and command presence.
+- **Okoru ([Tuun]/Stitch)**: iron-arm grappler/medic hybrid; can bind, anchor, drag, and stitch wounds. Limited by one arm, touch/range, and pain load.
+- **Duke Aldous ([Kav])**: heavy axe/armor breaker, terrifying momentum; high damage, slower recovery, collateral risk.
+- **King Theodric ([Tamu])**: royal greatsword authority; cut/command presence. Unbind Orrin (ch345) is exceptional, not routine.
+- **Ysolde ([Nyn])**: star-reading cards for tactical probability clues, not omniscience; one reading costs focus/time.
+- **Hildegard (three grey orbs)**: defensive/observation orbs, control space and warnings; concentration-limited.
+
+Rule: every major fight gives allies clear tactical contributions (not just Eden). Show limits/costs on page.

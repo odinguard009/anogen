@@ -558,3 +558,8 @@ hook: question | open: street/river-road link; emergency sitting; swap vulnerabi
 ## Ch 137 - Beside Him
 Fri 21 Jan, PR 114. Emergency sitting on sold seats/seals: councilors blame the man beside them; Ysolde names inward-turned badge as Merrow's guard-firm signal. No one says Merrow but everyone looks. Merrow leaves by river road with a case under his arm.
 hook: reversal | open: Merrow case to river road; inward-badge firm; seat-selling network
+
+
+## Ch 138 - Seventh Page
+Mon 24 Jan, PR 114. Lysette maps white hall-wall gap and grey stair-snow gap; confirms poison-courier mark matches caravan bridle man as Volkhovar's courier. Seventh notebook page holds blank square with Eden's name crossed out lightly and a Felix-cat doodle. She asks Eden where he stood in the snow.
+hook: question | open: Eden's answer to snow question; Volkhovar courier/bridle link; wall+stairs gap

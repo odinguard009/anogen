@@ -2,9 +2,17 @@
 
 > "Students must not sleep on school roofs. Students must also not make a habit of being right." - Hallowcrest discipline note
 
-Eden woke to ash and banners.
+Eden was on the roof.
 
-The field in the dream went on forever. Broken ground. Burned flags. Men and women in armor running through smoke that never cleared. He was always moving in that dream, always late, always carrying something he could not put down. A horn sounded somewhere beyond the dark. Someone shouted an order he could not hear. The air tasted of iron and old fire.
+He had not planned to sleep there. He had only climbed up before dawn, when the dorm halls were still dark and the yard lamps were turning off one by one. The roof door had a warning sign and a rusty latch. The latch gave if you lifted it first. He had learned that in his first year at Hallowcrest, the knight academy where he had spent five years, and never forgotten.
+
+Then he had lain down in the grass to rest his eyes.
+
+Now he was somewhere else.
+
+The field in the dream went on forever. Broken ground. Burned flags. Men and women in armor running through smoke that never cleared. A horn sounded somewhere beyond the dark. Someone shouted an order he could not hear. Eden was always moving in that dream, always late, always carrying something he could not put down.
+
+The air tasted of iron and old fire.
 
 He reached for a breath and found none.
 
@@ -18,7 +26,7 @@ Eden opened his eyes.
 
 The sky above him was pale blue. A thin cloud moved across it. Wind touched his face and carried the smell of wet leaves and turned soil.
 
-He lay on his back in the roof garden above the old observatory at Hallowcrest, the knight academy he had attended for five years and knew too well.
+He lay on his back in the roof garden above the old observatory.
 
 Grass grew around him, thick and green. An apple tree stood a few steps away, its branches full of leaves that should not have looked this alive in early winter. The old telescope sat under a canvas cover near the low stone wall. Beyond the wall, the academy grounds rose in lines of dark stone, glass walkways, and copper rails where mana lamps waited for evening.
 
@@ -27,8 +35,6 @@ It was quiet up here.
 No bells. No drills. No one calling his name.
 
 Eden let his breath out slowly.
-
-He had come up before dawn, when the dorm halls were still full of sleep and the yard lamps were turning off one by one. The roof door had a warning sign and a rusty latch. The latch gave if you lifted it first. He had learned that in his first year and never forgotten.
 
 He had missed his spell grammar class again, the lesson where students copied mana signs until their hands cramped.
 
@@ -52,9 +58,9 @@ He turned his head.
 
 A girl sat on the low stone bench near the apple tree.
 
-She wore the Hallowcrest uniform the way the rule book probably imagined it. Dark jacket buttoned. White shirt clean. Pleated skirt straight. A black ribbon at her collar. Her brown hair was pinned back so neatly it made his own sleep-messed hair feel like an insult. A notebook lay open on her knee, and a small trowel rested beside her shoe.
+She wore the academy uniform the way the rule book probably imagined it. Dark jacket buttoned. White shirt clean. Pleated skirt straight. A black ribbon at her collar. Her brown hair was pinned back so neatly it made his own sleep-messed hair feel like an insult. A notebook lay open on her knee, and a small trowel rested beside her shoe.
 
-He recognized Lysette Hollen, a fifth-year student he recognized from committee duty.
+He recognized Lysette Hollen, a fifth-year student he knew from committee duty.
 
 Committee student. Top marks in every class that cared about marks. The kind of student teachers looked at when they asked a question and wanted the room to feel ashamed.
 
@@ -87,8 +93,6 @@ The trowel came up point-down in her hand like a knife.
 Eden froze with the handkerchief halfway out of his pocket.
 
 "It's me," he said.
-
-That did not help.
 
 Her eyes narrowed. "That tells me nothing."
 
@@ -158,7 +162,7 @@ She folded the handkerchief once and kept it in her lap.
 
 "The roof is quiet."
 
-"That is not permission."
+"The rule still says no."
 
 "The sign says roof closed. It doesn't say roof empty."
 
@@ -214,7 +218,7 @@ Maybe that was why the quiet felt real.
 
 Lysette gave him a look. "I come to care for the garden."
 
-"That's not what I asked."
+"I asked how often."
 
 She hesitated.
 
@@ -236,11 +240,7 @@ She looked at him. "Then why aren't you?"
 
 Eden thought about the dream. The ash. The banners. The feeling of never getting enough air.
 
-"Couldn't sleep," he said.
-
-"That's why you were sleeping."
-
-"Different kind."
+"I was tired," he said. "Sleep didn't help much."
 
 Lysette frowned at that, but she did not write it down.
 
@@ -262,11 +262,9 @@ Lysette glanced up at him. "Why are you still here?"
 
 She looked down at the folded cloth in her lap as if it had betrayed her.
 
-"I am not stealing it," she said.
+"I'm not stealing it," she said.
 
-"I didn't say you were."
-
-"Good."
+"I know," Eden said.
 
 Eden almost smiled.
 
@@ -414,7 +412,7 @@ The door shut.
 
 Eden stood alone in the garden.
 
-The wind moved the leaves. The city hummed far below. Hallowcrest's mana lamps along the walkway were still off in daylight, glass and copper waiting for dusk.
+The wind moved the leaves. The city hummed far below. The mana lamps along the walkway were still off in daylight, glass and copper waiting for dusk.
 
 He sat back down under the apple tree.
 

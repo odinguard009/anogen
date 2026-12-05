@@ -41,17 +41,20 @@
     "target": 50,
     "arc": null,
     "max": null,
-    "start_chapter": 41,
+    "start_chapter": 1,
     "status": "running",
     "stop_reason": ""
   },
   "hold": {
     "active": false,
-    "reason": ""
+    "reason": "",
+    "since": ""
   },
   "quality_gate": {
     "strict": true,
     "min_words": 2000,
     "max_words": 2500
-  }
+  },
+  "next_chapter": 1,
+  "reason": "clean arc-1 rewrite from ch1 (owner order)"
 }

@@ -1,219 +1,157 @@
-# Chapter 12: Lunch
+# Chapter 12: Lunch Behind
 
-The stables behind the east yard smelled of hay, old leather, and the fine dirt that horses had left behind. There were no horses in the school stables most days. The stalls were used for storage now, for practice gear and folded nets and the spare wheels from the grounds hand barrows. The smell stayed anyway.
+> "A real friend brings food and asks the rude question after." - Felix Aurenmark, self-invented wisdom
 
-Eden sat on an overturned bucket with his back against the stall door and a piece of bread in his hand. He had not eaten it yet. He was looking at the way the light came through the slats in the wall and made lines across the floor.
+The stable yard sat behind the riding hall, away from the main lunch crowd.
 
-Felix sat on the bucket across from him, eating his own bread like it was a race he intended to win.
+It smelled of hay, oil, and wet leather. Two school riding beasts stamped in their stalls, heavy and warm, while a groom hosed down the stone with a mana pump. The pump hummed and clicked, water running in a clean line.
 
-"You going to eat that," Felix said, "or are you going to study it until it gives you an answer?"
+Eden sat on an empty crate with his back to the wall and ate bread he had not planned to eat.
 
-"I'm eating it."
+Felix found him anyway.
 
-"You're holding it. That's different."
+"You're hard to follow," Felix said. "That's annoying."
 
-Eden took a bite. The bread was still warm from the kitchen. It tasted of flour and salt and nothing else.
+"You followed me."
 
-Felix nodded, satisfied, and tore off another piece of his own. They sat in the quiet for a while. It was a good quiet. The kind that didn't need anything from either of them.
+"Yes. I'm talented."
 
-The east yard was empty at this hour. Most of the year was in class or at the drill yard or in the mess hall making noise. Felix had caught Eden after morning drill, held up two rolls, and said "Stables." That was the whole invitation. Eden had gone.
+Felix dropped onto the crate beside him and held out a second bun.
 
-He liked that about Felix. Felix didn't make things larger than they were.
+Eden looked at it.
 
-"You did well yesterday," Felix said.
+"Eaten today?" Felix asked.
 
-"We placed third."
+Eden took the bun. "Yes."
 
-"Third is good."
+Felix stopped mid-bite.
 
-"Third is third."
+"Yes?"
 
-Felix looked at him. "You saw the paths before anyone else did."
+"Yes."
 
-"I saw a lamp."
+Felix stared at him like he had seen a miracle. "Who are you and what did you do with the roof ghost?"
 
-"You saw three lamps and a floor seam and a bad shadow, and you said it in five words so Lysette could take the credit." Felix took another bite. "I was there. I have eyes."
+"She made a timetable."
 
-Eden said nothing. He ate his bread.
+Felix laughed. "Of course she did."
 
-Felix let the silence sit for a moment. Then he said, "Why do you do that?"
+They ate for a while without talking. The groom's pump hummed. One of the riding beasts blew air through its nose and kicked the stall door once.
 
-"Do what?"
+Felix picked at the crust of his bun.
 
-"That." Felix pointed at him with the bread. "The thing where you know the answer and you wait for someone else to say it. The thing where you stand at the back. The thing where you make yourself smaller than you are."
+He was quieter than usual.
 
-Eden looked at the light on the floor. The lines had moved since he sat down. The sun had shifted.
+That was how Eden knew something was coming.
 
-"It's easier," he said.
+"You never let anyone close," Felix said.
 
-"For who?"
+The words were simple. He said them like he had tried to make them a joke and then decided not to.
 
-"For everyone."
+Eden looked at the stable floor.
 
-Felix made a sound that was not quite a laugh. "That's not an answer."
+"I'm here," he said.
 
-"It's the one I have."
+"You're here," Felix agreed. "But you're not here. You know what I mean."
 
-Felix set his bread down on his knee. He brushed the crumbs off his hands, one palm against the other, slow and deliberate. When he looked up, his face had changed. Not much. Felix's face did not change much. But the easy part of it had gone quiet.
+Eden did.
 
-"You never let anyone close," he said.
+He did not answer.
 
-Eden looked at him.
+Felix nodded as if the silence was also an answer.
 
-"I mean it," Felix said. "I've known you since the first week. We eat together. We sit in the same classes. I talk at you for hours and you let me. But I don't know anything about you. Not really."
+"My middle name is Perrin," Felix said.
 
-"You know I sleep on roofs."
+Eden looked up.
 
-"I know you sleep on roofs. I know you eat bread when someone puts it in your hand. I know you can count anything and you never guess." Felix paused. "I don't know where you go when you look like that."
+Felix shrugged, too casual. "Felix Perrin Aurenmark. My mother uses it when I'm in trouble. Which is often."
 
-"Like what?"
+He tore his bun in half and held one piece out.
 
-"Like you're listening to something the rest of us can't hear."
+"Now you know something stupid about me," Felix said. "So we're even."
 
-Eden held the bread in his hand. The warmth had gone out of it.
+It was not stupid.
 
-"There's nothing to hear," he said.
+Eden looked at the bread in Felix's hand.
 
-"I don't believe you," Felix said. He said it without heat. He said it the way he said most things, like he was putting a stone on a table and letting it sit there.
+There were names he could not give. There were truths that would turn a quiet lunch into something else.
 
-Eden looked at him.
+He could lie and make it easy.
 
-"I don't mean you're lying," Felix said. "I mean I think you hear things you don't count as things. You look at a room and you know where every door is. You look at a person and you know how they're standing. You did it in the maze. You do it at lunch. You do it right now."
+He did not.
 
-"I'm sitting on a bucket."
+"I can't give mine back," Eden said.
 
-"You're sitting on a bucket and you know how many steps it is to the door." Felix tilted his head. "How many?"
+Felix waited.
 
-Eden didn't want to answer. He answered anyway. "Eleven."
+"Not because I don't want to," Eden said. "I just can't."
 
-Felix smiled, just a little. "See?"
+The pump clicked off. Water dripped from the hose.
 
-"That's not hearing things. That's counting."
+Felix studied him for a moment.
 
-"Counting is a way of listening." Felix tore a piece of crust off his bread and flicked it at a mouse hole in the stall wall. He missed. "My grandfather used to count when he was nervous. Loaves, mostly. He'd stand in the bakery and count the loaves on the rack until his hands stopped shaking."
+For once he did not fill the silence.
 
-Eden looked at the mouse hole. "Did it work?"
+Then he pushed the bread into Eden's hand anyway.
 
-"Sometimes. Sometimes he just knew exactly how many loaves he had and he was still nervous." Felix shrugged. "But he liked knowing. He said a number was a thing you could hold."
+"All right," he said. "Then keep the bun."
 
-Eden understood that. He didn't say so.
+Eden looked down at the bread.
 
-Felix watched him for a breath. Then he picked up his bread again, tore it in half, and held out one piece.
+"That's it?" he asked.
 
-"My middle name is Perrin," he said.
+Felix bumped his shoulder. "What do you want, a ceremony? I gave you my middle name and half a bun. That's expensive."
 
-Eden looked at the bread. Then at Felix.
+Eden almost smiled.
 
-"Felix Perrin Ardent," Felix said. "My mother picked it. It was her father's name. He was a baker. He made bad pies and everyone loved him anyway." He pushed the bread a little closer. "That's mine. You can have it."
+Felix saw it. "There. Worth it."
 
-Eden took the bread. He didn't know what to do with the other thing Felix had given him. The name sat in his hand next to the bread, warm in a different way.
+Eden ate.
 
-"Thank you," he said.
+Footsteps came around the stable corner.
 
-"You don't have to give one back," Felix said. "I'm not collecting them. I just wanted you to have something that was mine."
+Lysette stood there with two lunch boxes, one in each hand. Her Committee badge was pinned straight. Her face was not.
 
-Eden looked at the half roll in his hand. He thought about the names he carried. The ones that were true and the ones that were not. The one his mother had given him and the one the king had given him and the one he used when he wrote his name on school forms.
+"Committee efficiency," she said.
 
-He could give Felix none of them.
+Felix grinned. "Good morning, supervisor."
 
-"I can't give you mine," he said.
+"It is noon."
 
-Felix looked at him. He didn't look surprised. He didn't look hurt, either. He just waited, the way he waited when a pot took too long to boil.
+"Good noon."
 
-"Not won't," Felix said. "Can't."
+Lysette ignored him.
 
-Eden nodded.
+"You skip meals and you skip class," she said to Eden. "I'm not losing track of you."
 
-"That's different," Felix said.
+She held out one lunch box.
 
-"It is."
+Eden took it.
 
-Felix picked at the crust of his bread. He was quiet for a moment, but it was a thinking quiet, not a hurt one. "Is it a bad thing? The reason?"
+She did not look at him while he did.
 
-Eden thought about how to answer. He thought about the king's tired face in the windowless room. He thought about the envelope in his coat pocket and the name on it that he did not know. He thought about a door with a silver hairpin in the keyhole.
+Felix looked from the lunch box to Lysette to Eden.
 
-"It's a heavy thing," he said.
+He smiled into his bread.
 
-Felix nodded slowly. "I can do heavy."
+Lysette saw the smile. "Do not."
 
-"I know."
+"I didn't say anything," Felix said.
 
-"But you're not going to put it on me."
+"You were thinking loudly."
 
-"No."
+"That's not against rules."
 
-Felix took that in. He chewed on it the way he chewed on bread, thoroughly, without making a face. "All right," he said. "Then keep it. But when it gets too heavy, you can sit here and not say anything about it. I'll still bring bread."
+"It should be."
 
-Something moved in Eden's chest. It was small and inconvenient.
+She turned and walked back toward the hall.
 
-"That's not nothing," Eden said.
+Eden looked at the lunch box in his hands. It was still warm.
 
-"It's bread," Felix said. "Don't make it a speech."
+Felix leaned back against the wall.
 
-Eden almost smiled. He didn't, but it was close.
+"She made you lunch," he said.
 
-Felix nodded, the way you nod when someone tells you the weather. "All right. You told me the truth. That's something."
+"Committee efficiency," Eden said.
 
-Eden ate the bread. It tasted the same as before. Flour and salt. But he chewed it slower this time.
-
-They sat in the quiet again. The light moved another inch across the floor. Somewhere in the yard, a bell rang for the next class.
-
-Felix stood up and brushed the hay off his trousers. "Eaten today?"
-
-"Yes," Eden said.
-
-Felix grinned. "Good. That makes one of us honest."
-
-He picked up his rifle case and slung it over his shoulder. He was halfway to the stable door when he stopped and looked back.
-
-"You don't have to tell me everything," he said. "Just don't lie to me. I hate that."
-
-"I won't," Eden said.
-
-Felix held his eyes for one beat, then nodded and walked out into the yard.
-
-Eden sat alone in the stable with the empty bucket across from him and the last of the bread in his hand. He finished it. He brushed the crumbs off his coat.
-
-He thought about Felix Perrin Ardent, and a baker who made bad pies, and a name given freely in a stable that smelled of hay. He thought about how easy it had been for Felix to hand it over. He thought about how heavy his own names were, and how none of them could be set down.
-
-He sat for a while after Felix left. The stable was quiet again. The light on the floor had moved all the way to the wall, and the lines from the slats were gone.
-
-He looked at the empty bucket across from him. Felix's crumbs were still on the edge of it.
-
-Eden picked up one crumb and put it on his palm. It was small and dry and ordinary. It was proof that someone had sat here and talked to him and given him a name without asking for one back.
-
-He put the crumb down. He brushed his hands on his coat.
-
-Eleven steps to the door. Felix had been right. He had known it when he sat down and he had counted them anyway.
-
-He stood up.
-
-The stable door was open. The light from the yard came in bright and flat. Eden stepped out into it and saw Lysette Hollen walking toward him across the cobblestones with two lunch boxes in her hands and an expression that said she had already decided this was not a conversation.
-
-She stopped in front of him. She held out one of the boxes.
-
-"Committee efficiency," she said. "You skip meals and you skip class. I'm not losing track of you."
-
-Eden took the box. It was warm.
-
-Lysette looked at the stable door behind him. Then at the yard. Then at a point somewhere past his left shoulder. She did not look at him while saying any of it.
-
-"There's bread and cheese," she said. "And an apple. Eat the apple."
-
-"Thank you," Eden said.
-
-"It's not a kindness. It's a record." She turned around. "If you skip the next meal, I'm writing you up."
-
-She walked away before he could answer. Her steps were even and quick, and her notebook was under her arm, and she did not look back.
-
-Eden stood in the yard with the warm lunch box in his hands and the taste of Felix's bread still in his mouth.
-
-He looked at the box. He looked at the path Lysette had taken across the cobblestones. He looked at the stable door where Felix had stood a moment ago.
-
-He opened the box. There was bread, and cheese, and an apple, cut in four pieces so it would be easy to eat while walking.
-
-He ate a piece of the apple. It was sour and clean. He ate a second piece because it was there and because someone had taken the time to cut it.
-
-He closed the box and held it against his side. The warmth of it went through his coat.
-
-He walked to his next class with the box warm in his hands and the yard quiet behind him.
+Felix laughed. "Sure."

@@ -1,5 +1,5 @@
 # Characters
-Kind: FACT | Owns: fixed profile of each named individual | Not here: current state -> process/records/state.md; hidden truths -> secrets.md; story beats -> outline/
+Kind: FACT | Owns: fixed profile of each named individual | Not here: current state -> process/records/state.md; hidden truths -> secrets.md; story beats -> outline/; clothing designs -> bible/wardrobe.md
 
 
 ## Cast list

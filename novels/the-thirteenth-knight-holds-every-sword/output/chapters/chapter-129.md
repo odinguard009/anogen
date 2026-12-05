@@ -1,58 +1,48 @@
 # Chapter 129: Four Names
 
-The hall gate was worse than the school gate.
+The hall gate was worse than the school gate because it had learned to say no in more ways.
 
-More guards. More paper. More ways to be told no.
+By the time Eden arrived with the others, the rain had thinned into a cold mist and the line outside the barrier had already turned ugly. Guards checked papers under the overhang. Clerks shouted over each other. A city officer with a wet cape argued with a palace usher about which list mattered more.
 
-Eden stood in line with the others and watched the Crown Police check names.
+Eden stood with Felix, Rowan, Clara, Lysette, Seraphine, and Valerius in the school group and watched the Crown Police work down the line.
 
-The sweep list was on the table.
+A table had been set near the barrier. On it lay a sweep list.
 
 Short.
 
 Too short.
 
-The officer read from it.
+The officer reading it had the tired face of a man who had expected names to solve a problem and discovered they made new ones.
+
+"Rowan Hale," he called.
+
+Rowan stepped forward. "Yes."
+
+The officer checked the list.
 
 "Rowan Hale."
-
-Rowan stepped forward.
 
 "Yes."
 
-The officer checked.
+The officer frowned and looked lower.
 
 "Rowan Hale."
 
-"Yes."
+Rowan blinked. "Still yes?"
 
-The officer looked at the next line.
-
-"Rowan Hale."
-
-Rowan blinked.
-
-"Still yes?"
-
-The officer frowned.
-
-"Third line. Rowan Hale."
-
-Felix leaned toward Eden.
-
-"He's famous," Felix whispered.
+Felix leaned toward Eden. "He's famous."
 
 "He's on the list three times," Eden said.
 
 "Same thing."
 
-The officer turned the page.
+The officer turned the page with irritation, as if Rowan had personally done this to him.
 
 "Clara Hays."
 
 Clara stepped forward.
 
-"That's it?" Clara said. "One time?"
+"That's it?" she asked. "One time?"
 
 "Yes."
 
@@ -60,133 +50,101 @@ She looked at Rowan.
 
 "You're three people."
 
-"I don't want to be three people."
+"I don't want to be three people," Rowan said.
 
-The officer waved them through.
+The officer made a small despairing sound and waved them through.
 
 Eden stepped up.
 
 "Eden Wren."
 
-The officer checked.
-
-"Go."
-
-Felix behind him.
+The officer scanned the page. "Go."
 
 "Felix Ashgrove."
 
 "Go."
 
-They passed.
+Lysette passed with her papers already in hand. Valerius passed with the kind of silence that made guards stand straighter without knowing why.
 
-Lysette passed.
+Seraphine came last.
 
-Seraphine passed.
+At the gate she shifted her place in the line.
 
-Valerius passed.
+Not toward Eden.
 
-The line moved.
+Toward Felix.
 
-At the side, Seraphine moved to stand near Felix.
+It was small. A step, no more. The kind of movement most people would miss.
 
-Not near Eden.
+Eden did not miss it.
 
-Near Felix.
+Felix, of course, missed it completely. He was busy trying to see the officer's list upside down.
 
-Eden noticed.
+Seraphine's face gave nothing away.
 
-He did not say anything.
+Eden looked ahead and kept walking.
 
-Felix didn't notice.
+Inside the gate the hall yard was crowded with coats and voices. The sitting was close. You could feel it in the way people moved: too fast, too controlled, all trying to look like they belonged where they were.
 
-Or pretended not to.
+Okoru waited near the inner doors.
 
-Seraphine's face gave nothing.
+He saw them and gave one short nod.
 
-It never did.
+No forms. No extra questions.
 
-Inside the hall the noise hit.
+The group fell into place around him without being told. Rowan and Clara to the side. Felix near Eden. Lysette already looking for the records entrance. Seraphine a half step off Felix's shoulder.
 
-Delegates. Clerks. Guards. Shoes on stone.
+The Wall formation, old habit now.
 
-The sitting was about to start.
+It got them through the inner check faster than any paper.
 
-Okoru was already in place.
+Inside, the hall was already awake.
 
-He saw them come in.
+Delegates in their seats. Clerks carrying folders. Guards at the doors. The air smelled of wet wool, lamp oil, and paper.
 
-Nodded.
+Eden took his post at the back wall.
 
-No forms.
+The weak place was still there. The repaired plaster. The memory of grey dust below.
 
-No delay.
+Felix leaned on the rail beside him and scanned the room. "Same wall?"
 
-The Wall formation held.
+"Same wall."
 
-Good.
+"Did it improve overnight?"
 
-Eden took his post.
+"No."
 
-Back wall.
+"Stubborn wall."
 
-Same as before.
+A steward hurried through the side aisle, face pale, one hand clenched around a ring of keys.
 
-Felix beside him.
+He went to Okoru.
 
-Rowan and Clara to the side.
+He spoke low.
 
-Lysette to the record table.
+Okoru's expression changed.
 
-The room was full.
+He crossed the room to Eden.
 
-The sealed doors were sealed.
+"Three keys missing," he said.
 
-The weak bracket was still under the table.
+The noise of the hall seemed to drop away.
 
-Eden looked at it.
-
-No one else did.
-
-A steward hurried past.
-
-Pale.
-
-Sweating.
-
-He stopped near Okoru.
-
-Whispered.
-
-Okoru's face changed.
-
-He came to Eden.
-
-"Three keys missing," Okoru said.
-
-Eden's stomach went cold.
-
-"Which doors?"
+"Which doors?" Eden asked.
 
 "Service. Side left. Cellar."
 
 The cellar.
 
-The crack.
+The crack. The grey dust. The table above it.
 
-The grey dust.
+Eden kept his voice level. "Since when?"
 
-Eden looked at the floor.
+"Count was clean this morning. Count now is wrong."
 
-"Since when?"
+"Can we change the locks?"
 
-"Last count was this morning. Count now is wrong."
-
-Eden breathed.
-
-"Lock changes?"
-
-"Can't. Not mid-sitting."
+"Not mid-sitting."
 
 Of course.
 
@@ -194,914 +152,382 @@ Of course.
 
 "Already."
 
-Eden nodded.
+Felix had gone still beside him.
 
-He looked at the service door.
+"Bad keys?" he asked.
 
-A guard stood there.
+"All missing keys are bad keys," Eden said.
 
-Hand on the bolt.
-
-Good.
-
-Not enough.
-
-Felix leaned in.
-
-"What?"
-
-"Keys missing."
-
-Felix went still.
-
-"Bad keys?"
-
-"All keys are bad when missing."
-
-Felix looked at the service door.
-
-Then at the cellar stair.
-
-Then at Eden.
+Felix looked toward the service door, then the stair that led down to the cellar.
 
 "We're going to have a day," he said.
 
 "Yes."
 
+The bell rang.
+
 The sitting began.
 
-Eden watched doors.
+Eden watched the room settle into speeches. Men argued about roads and tariffs and emergency powers as if words could hold stone together. Cups were poured. Papers were passed. The chief usher corrected names and offended everyone equally.
 
-He watched hands.
+Eden watched the doors.
 
-He watched the table above the crack.
+Service.
 
-Three missing keys.
+Side left.
 
-Three doors.
+Cellar stair.
 
-No time to change locks.
+All guarded.
 
-He counted the guards.
+All shut.
 
-He counted the exits.
+For now.
 
-He counted the minutes.
+Three keys were missing.
 
-The hall did not know.
+And somewhere in the hall, someone knew which locks they opened.
 
-He did.
+The first hour passed without an alarm.
 
-That was the job.
+That did not make Eden easier.
 
-The first hour passed.
+The hall settled into the familiar rhythm of important people being difficult in public. A delegate from the east complained about port fees. Another answered with a speech that was mostly pride. Someone from the front row asked for water and made it sound like a moral victory.
 
-No alarms.
+Eden counted the guards.
 
-No one ran.
+Eight in the room.
 
-The delegates argued about port fees.
+Two at the cellar stair now.
 
-Eden watched a man scratch his ear.
+Okoru worked fast.
 
-He watched a woman pass a note.
+He watched the service door.
 
-He watched a clerk drop a pen.
+The guard there was young, trying too hard to look bored. Bored was dangerous. Bored meant the mind went wandering.
 
-Normal things.
+Eden crossed the room at a slow walk.
 
-Normal things in a room with missing keys.
+Felix watched him go.
 
-Felix shifted his weight.
+At the service door Eden stopped beside the guard.
 
-"My legs hurt," he said.
+"Awake?" he asked.
 
-"Stand."
-
-"I am standing."
-
-"Stand better."
-
-Felix made a face.
-
-He stood better.
-
-Across the room, Seraphine stood with the other school guards.
-
-She was not looking at Eden.
-
-She was looking at Felix.
-
-Just once.
-
-Then away.
-
-Eden filed it.
-
-Not his business.
-
-Still there.
-
-Rowan was at the side line.
-
-He kept looking at the service door.
-
-Good.
-
-He remembered.
-
-Clara stood beside him.
-
-She said something.
-
-Rowan nodded.
-
-They looked like a pair now.
-
-Not trying.
-
-Just standing close.
-
-Eden looked back to the front.
-
-A delegate stood to speak.
-
-Merrow.
-
-Of course.
-
-Merrow's voice was smooth.
-
-He talked about trust.
-
-He talked about order.
-
-He talked about sealed doors keeping people safe.
-
-Eden stared at the back of his head.
-
-Three missing keys.
-
-Sealed doors.
-
-Safe.
-
-He wanted to laugh.
-
-He didn't.
-
-The speech ended.
-
-Another began.
-
-Eden counted the guards again.
-
-Eight.
-
-Same eight.
-
-No one missing.
-
-That was good.
-
-The service door guard shifted.
-
-Eden watched him.
-
-The man yawned.
-
-Eden's jaw tightened.
-
-He crossed the room.
-
-Slow.
-
-Casual.
-
-He passed the guard.
-
-"Awake?" Eden asked.
-
-The guard blinked.
-
-"Yes."
+The guard blinked. "Yes."
 
 "Stay that way."
 
-The guard straightened.
+The guard straightened as if a string had been pulled from the top of his head.
 
-Eden went back.
+Eden went back to the wall.
 
-Felix raised an eyebrow.
-
-"Scary," Felix whispered.
+Felix leaned in. "You scared him."
 
 "Good."
 
-The sitting dragged.
+"You're very comforting to work with."
 
-Heat. Voices. Paper.
+"Yes."
 
-A cup was poured.
+Across the room, Seraphine stood with the other school aides near the side aisle. She was not looking at Eden. Her eyes went once to Felix, then to the side door, then back to the front.
 
-Eden watched.
+Felix did not notice.
 
-Water.
+He was watching a clerk struggle with a stack of papers twice the size of his chest.
 
-Clear.
+"He's going to drop them," Felix whispered.
 
-No mark.
+"Watch the door."
 
-Still he watched until the man drank and kept talking.
+"He can watch the door and drop them."
 
-Felix leaned in.
+The clerk dropped them.
 
-"You're going to burn a hole in that cup."
+Felix looked satisfied.
 
-"Maybe."
+Eden looked at the doors.
 
-"That's not a thing."
+By midday the hall took a break. Delegates stood, stretched, complained, and made the room louder. The guards stayed at their posts.
 
-"It is today."
+Okoru met Eden by the back wall.
 
-Felix shut up.
+"Anything?" Okoru asked.
 
-The break came.
+"No. The locks are holding."
 
-People stood.
-
-Stretched.
-
-The doors stayed shut.
-
-Guards stayed on the doors.
-
-Eden went to Okoru.
-
-"Any keys?"
+"That's not the same as safe."
 
 "No."
 
-"Anyone near the doors?"
+Okoru's eyes went to the cellar stair.
 
-"Steward. Clerk. One servant."
+"Two men there," he said. "If one moves, the other stays."
 
-"The servant from before?"
+"And the service door?"
 
-"No. Different."
+"New guard. I don't like him."
 
-Different was not better.
+"He's awake now."
 
-Different was unknown.
+Okoru gave him a look. "You threatened him?"
 
-Eden went to the service door.
+"I spoke to him."
 
-He looked at the lock.
+"Same thing from you."
 
-Old iron.
+Eden did not argue.
 
-Scratched.
+Lysette came over with a cup of water in each hand.
 
-Used.
+She gave one to Eden and one to Felix.
 
-Three keys missing.
-
-Any one could fit.
-
-He stepped back.
-
-Lysette appeared.
-
-"You look worse," she said.
+"You look worse," she said to Eden.
 
 "Thank you."
 
 "What's wrong?"
 
-Eden looked around.
+Eden glanced around. The nearest delegate was busy being offended by cheese.
 
-"Keys," he said.
+"Three keys," he said.
 
-Her face changed.
+Lysette's face changed by a fraction.
 
-"How many?"
+"Which?"
 
-"Three."
+"Service. Side left. Cellar."
 
-She looked at the service door.
-
-Then the side.
-
-Then the cellar stair.
+Her eyes went, in order, to each one.
 
 "The cellar," she said.
 
 "Yes."
 
-She understood.
+No need for more.
 
-Of course she did.
+She understood the shape of it at once. The crack below. The table above. The missing key in the wrong pocket.
 
-"I'll watch the records table," she said. "I can see the side door."
+"I can see the side door from the records table," she said.
 
 "Good."
 
-She went.
+She nodded and went back through the crowd.
 
-Eden went back to the wall.
+Felix drank his water in one go. "What did I miss?"
+
+"Nothing."
+
+"That's your worst lie."
+
+"It's my most common one."
 
 The break ended.
 
-The delegates sat.
+The delegates returned to their chairs. The room warmed again. The speeches resumed.
 
-The doors stayed sealed.
+Eden counted the exits.
 
-The missing keys stayed missing.
+Counted the guards.
 
-Nothing happened.
+Counted the minutes by the pain in his shoulder.
 
-That was the worst kind of nothing.
+The afternoon dragged.
 
-The kind that waited.
+Merrow spoke for a while about trust and safety. He used the phrase *sealed doors* as if it were a comfort. Eden watched his hands while he said it.
 
-The sitting ended at dusk.
+Calm hands.
 
-No alarm.
+Too calm.
 
-No break-in.
-
-No crack in the floor.
-
-People left.
-
-The guards stood down.
-
-Okoru collected reports.
-
-He looked at Eden.
-
-"Nothing," Okoru said.
-
-"Nothing yet."
-
-Okoru nodded.
-
-He knew the difference.
-
-Eden walked out with Felix.
-
-The rain had stopped.
-
-The gate was quiet.
-
-Rowan and Clara were ahead of them.
-
-Rowan was talking.
-
-Clara was listening.
-
-Normal.
-
-Eden breathed.
-
-Felix bumped his shoulder.
-
-"Still alive," Felix said.
-
-"Yes."
-
-"Good day."
-
-Eden looked at the hall behind them.
-
-Three missing keys.
-
-A crack under the table.
-
-A weak wall.
-
-"Sure," he said.
-
-Felix laughed.
-
-He didn't know everything.
-
-That was probably good.
-
-Eden kept walking.
-
-Tomorrow would be worse.
-
-It usually was.
-
-That night Eden sat with the list in his head.
-
-Three keys.
-
-Service. Side left. Cellar.
-
-He drew them on a scrap of paper.
-
-Three doors.
-
-Three lines.
-
-He marked the cellar.
-
-That was the one that mattered.
-
-The crack was down there.
-
-The grey dust.
-
-The weak point under the table.
-
-A key to that door was not a lost key.
-
-It was a plan.
-
-Felix came in and threw himself on the bed.
-
-"I hate halls," Felix said.
-
-"You hate everything."
-
-"I hate halls more."
-
-Eden folded the paper.
-
-"Go to sleep."
-
-"You go to sleep."
-
-"I'm thinking."
-
-"That's worse."
-
-Eden almost smiled.
-
-Felix rolled over.
-
-"Tomorrow?" he asked.
-
-"Tomorrow."
-
-"Same post?"
-
-"Probably."
-
-"Good. I like knowing where to stand."
-
-Eden looked at him.
-
-That was a simple thing.
-
-A good thing.
-
-Knowing where to stand.
-
-He put the paper in his boot.
-
-He lay down.
-
-The ceiling was dark.
-
-Three keys in the wrong hands.
-
-A hall full of sealed doors.
-
-A crack under a table.
-
-He closed his eyes.
-
-Sleep came late.
-
-When it came, it brought no dreams.
-
-He was grateful for that.
-
-Morning came grey.
-
-Rain on the window.
-
-He got up.
-
-Pulled on his coat.
-
-Checked the paper in his boot.
-
-Still there.
-
-He went down.
-
-Felix was already eating.
-
-Of course.
-
-"Bread," Felix said.
-
-He tossed one.
-
-Eden caught it.
-
-They walked to the gate.
-
-The line was already forming.
-
-The police were already checking names.
-
-The sweep list was on the table.
-
-Eden looked at it as he passed.
-
-Four names.
-
-He leaned in.
-
-Rowan Hale.
-
-Rowan Hale.
-
-Rowan Hale.
-
-Clara Hays.
-
-He kept walking.
-
-Felix saw it too.
-
-"Still three Rowans," Felix whispered.
-
-"Maybe he'll multiply."
-
-"Don't say that."
-
-They passed through.
-
-The hall was waiting.
-
-The doors were sealed.
-
-The keys were still missing.
-
-Another day.
-
-Eden took his post.
-
-Back wall.
-
-Eyes open.
-
-He could do this.
-
-One hour at a time.
-
-The morning session was slow.
-
-Trade talk.
-
-Border talk.
-
-A complaint about road tolls.
-
-Eden stood and watched.
-
-His shoulder ached from the old bruise.
-
-He shifted his weight.
-
-Kept watching.
-
-Felix yawned.
-
-Eden elbowed him.
-
-"Ow."
-
-"Awake."
-
-"I'm awake."
-
-"Prove it."
-
-Felix named the exits.
-
-"Main. Side left. Side right. Service."
-
-"And?"
-
-Felix thought.
-
-"Gallery stair."
-
-"Good."
-
-Felix looked pleased.
-
-Then frowned.
-
-"Why did I know that?"
-
-"Because I told you."
-
-"Oh. Right."
-
-Eden watched the gallery.
-
-Faces.
-
-Some he knew.
-
-Some he didn't.
-
-A man in a grey coat sat in the third row.
-
-Eden's eyes stuck.
-
-Grey coat.
-
-He watched.
-
-The man leaned forward.
-
-Spoke to the woman beside him.
-
-Normal.
-
-Eden kept watching.
-
-The man sat back.
-
-Hands empty.
-
-No pin.
-
-No turned badge.
-
-Just a coat.
+The grey-coat man from the previous sittings was in the gallery again, third row, book in hand. He turned a page. He did nothing else.
 
 Eden made himself look away.
 
-Not every grey coat was a threat.
+Not every face was a threat.
 
-But his body didn't believe that.
+But every threat had a face.
 
-Lunch break.
+That was the exhausting part. The hall was full of ordinary men doing ordinary things, and any one of them could be the wrong thing in the right place.
 
-The hall emptied in parts.
+A page refilled a cup.
 
-Some delegates stayed.
+A clerk dropped a pen.
 
-Eden stayed.
+A delegate laughed too loud.
 
-Felix stayed.
+Eden watched all of it.
 
-Lysette came over with water.
+His shoulder ached from standing still. The old bruise from the yard had faded to a dull pull, but long days brought it back. He shifted his weight and kept watching.
 
-"Anything?" she asked.
+Felix muttered under his breath, "If no one tries to kill us today, I'm going to be annoyed."
 
-"No."
+"That's a bad wish."
+
+"I want the waiting to end."
+
+"So do I."
+
+Felix looked at him. "See? We agree."
+
+"On the worst thing."
+
+"Still counts."
+
+The lamps burned lower as cloud covered the high windows. The hall grew dim at the edges. Someone lit two more lamps near the gallery.
+
+Eden watched the light spread.
+
+The cellar stair stayed guarded.
+
+The service door stayed shut.
+
+The side left door stayed shut.
+
+Three locks. Three missing keys.
+
+The afternoon held.
+
+No one used the keys.
+
+No one tested the doors.
+
+No one went down to the cellar.
+
+That should have been a relief.
+
+Instead it felt like being watched by a closed hand.
+
+When the final bell rang and the session broke, Eden stayed against the wall until the delegates were gone. He wanted to see the doors open in order. He wanted to see who left near them.
+
+Nothing.
+
+Just tired men and tired clerks and the smell of old paper.
+
+Okoru gave the all-clear.
+
+Eden gave the room one last look.
+
+The hall looked innocent.
+
+That was its best trick, and he did not trust it at all.
+
+When the session finally ended, the delegates stood and left in tired clusters. Guards held their posts until the room thinned.
+
+Okoru did a final count.
+
+"All doors locked," he said.
+
+Eden nodded.
 
 "Keys?"
 
 "Still missing."
 
-She handed him the cup.
+No surprise.
 
-He drank.
+Just the same bad fact, confirmed.
 
-The water was warm.
+They walked out together into the wet yard.
 
-Bad.
+The rain had stopped. The stone smelled clean.
 
-But wet.
+Rowan and Clara were ahead, arguing about whether three Rowans on a list meant he could vote three times.
 
-"Thanks," he said.
+"Absolutely not," Clara said.
 
-She looked at the service door.
+"Democracy," Rowan said.
 
-"Guard's new," she said.
+"That's not democracy."
 
-"I know."
+Felix grinned.
 
-"That's bad."
+For a moment the hall was behind them and the evening was ordinary.
 
-"I know."
+Eden let himself have that moment.
 
-Lysette sat on the bench near the wall.
+Then he looked back at the dark building.
 
-She opened her notebook.
+Three missing keys.
 
-Wrote.
+Three doors.
 
-Closed it.
+One crack under the room.
 
-"Be careful," she said.
+Tomorrow the locks would still be the same.
 
-"Always."
+That was the problem with missing keys.
 
-She gave him a look.
+They did not need to be used today to ruin tomorrow.
 
-"Sometimes," she said.
+In the dorm that night Felix threw himself onto his bed and stared at the ceiling.
 
-Fair.
+"I hate halls," he said.
 
-The session resumed.
+"You hate everything."
 
-More talk.
+"I hate halls more."
 
-More paper.
+Eden sat at the desk and took out a scrap of paper.
 
-A vote.
+He wrote three words.
 
-Hands raised.
+Service.
+Side left.
+Cellar.
 
-Hands lowered.
+He looked at the list.
 
-Eden watched hands.
+Three doors. Three missing keys. One of them under the delegates' table.
 
-Hands were honest.
+Felix rolled onto his side. "You're writing your little doom list."
 
-Faces lied.
+"It helps."
 
-Hands told you what people wanted.
+"Does it?"
 
-Merrow's hands stayed flat on the table.
+"Sometimes."
 
-Calm.
+Felix was quiet for a while.
 
-Too calm.
+Then he said, "Tomorrow same post?"
 
-The man in the grey coat clapped once.
+"Probably."
 
-Slow.
+"Good. I like knowing where to stand."
 
-Eden watched him.
+The simplicity of it made Eden pause.
 
-Still nothing.
+Felix wanted a place. A task. A wall to put his back against.
 
-Still just a man.
+Eden understood that.
 
-The afternoon passed.
+He folded the paper and tucked it into his boot.
 
-No missing key turned.
+"Sleep," he said.
 
-No door opened wrong.
+"You sleep."
 
-No crack spread.
+"I will."
 
-Eden's neck hurt.
+"Liar."
 
-His eyes hurt.
+"Yes."
 
-His shoulder hurt.
+Felix huffed and pulled the blanket over his head.
 
-Everything hurt in small ways.
+Eden lay down in the dark.
 
-He stayed.
+The hall was still in his mind. The doors. The keys. The way Seraphine had stepped closer to Felix without looking at either of them.
 
-The session ended.
+Too many things moving at once.
 
-People stood.
+He closed his eyes.
 
-The room emptied.
+Tomorrow he would count the doors again.
 
-Okoru did a count.
+He would count the guards.
 
-Guards. The doors. Keys.
+He would count the faces.
 
-"Still three missing," he said.
-
-Eden nodded.
-
-He had not expected better.
-
-"Tomorrow," Okoru said.
-
-"Tomorrow."
-
-They walked out.
-
-Felix stretched.
-
-"Survived," he said.
-
-"Barely."
-
-"Survived is survived."
-
-Eden looked back at the hall.
-
-It looked calm.
-
-Stone. Lamps. Closed doors still shut tight there.
-
-A building keeping secrets.
-
-He turned away.
-
-Felix was already talking about food.
-
-Eden followed.
-
-Food was good.
-
-Food was simple.
-
-He could do simple.
-
-At dinner the table was full.
-
-Rowan talked about the sweep list.
-
-"Three times," he said. "They wrote my name three times."
-
-"Because you're trouble," Clara said.
-
-"I'm not trouble."
-
-"You are three troubles."
-
-Felix laughed.
-
-Valerius sat at the end.
-
-Quiet.
-
-He was often quiet now.
-
-Eden watched him.
-
-Valerius looked up.
-
-Caught him.
-
-Looked away.
-
-Something there.
-
-Eden didn't know what.
-
-Not yet.
-
-Seraphine sat across from Felix.
-
-She passed him salt without him asking.
-
-Felix said thanks.
-
-She said nothing.
-
-Eden watched.
-
-Felix didn't.
-
-Lysette ate and read.
-
-Same as always.
-
-The table felt normal.
-
-Eden let it feel normal.
-
-He knew it wasn't.
-
-Three keys were still missing.
-
-A crack was still under the table.
-
-A man in a grey coat was still in the gallery.
-
-But the bread was warm.
-
-The table was loud.
-
-Rowan was arguing about his own name.
-
-Clara was winning.
-
-Felix was stealing food.
-
-For one meal, that was enough.
-
-Eden ate.
-
-He would worry after.
-
-He always did.
-
-That was the problem and the skill.
-
-Both at once.
-
-He finished eating.
-
-He helped clear the table.
-
-He went to bed.
-
-The rain had started again.
-
-It hit the window in soft taps.
-
-He listened to it in the dark quiet room until sleep finally took him at last.
+And if one of those missing keys turned, he wanted to be looking at the right lock.

@@ -224,3 +224,23 @@ hook: threat | open: Mawgate opening location; who watchers followed | debts: no
 ## Ch 45 - The Wrong Side of the Fire
 Tuesday 26 Jan. Eden exposes groundskeeper as Veil (missing boots). Killing it tears Mawgate open under camp. Eden lights pre-laid oil lines to make edges; Husks and grafted Embers pour out. Lysette uses [Citation] to mark wound for kill shot. Eden gets brief PR110 memory flash on grey reveal (Lysette doesn't know). Camp believes groundskeeper was mastermind; barracks end up on wrong side of fire.
 hook: reveal | open: true mastermind still hidden; Lysette saw Citation succeed but not Eden's memory | debts: camp saved but damaged | knows: squad/public think groundskeeper mastermind; Eden doubts | first-use: [Citation]
+
+## Ch 46 - The Widening Mouth
+Wednesday 27 Jan. Mawgate widens; Husks and Ashen Embers attack camp. Eden uses moving truck shadow as hidden door to dump Husks. Rowan uses [Ithe] (gold burst, leaves him cold); Clara uses [Wyl] and pays cost, grass greens briefly under her knees. Valerius's Squad One arrives; his wall frosts briefly. Clara runs back for conscript boy.
+hook: threat | open: can Clara save boy; can camp hold | debts: civilians evacuated (40 counted) | knows: Felix saw black opening; others see chaos/results | first-use: [Ithe], [Wyl], door-under-moving-shadow
+
+## Ch 47 - Perrin
+Wednesday 27 Jan. Eden loans [Thessa] round shield to Felix through smoke (three knocks; Felix answers "Perrin"). Felix blocks Ember and sees feather mark inside. Clara shields Rowan from Husk, wound greys, she closes it at cost. Felix asks Eden not to explain, just tell him what to do.
+hook: reversal | open: Clara's grey wound cost; Felix carrying relic | debts: Felix holds line with Thessa | knows: Felix knows shield came from Eden/shadow; no one else understands | first-use: [Thessa]
+
+## Ch 48 - Mawgate Night
+Thursday 28 Jan. Midnight Mawgate fully opens; hundreds of Husks flood camp. Squad Nine holds lane; Strent organizes teachers calmly. Eden uses burning tents' shadows as hidden doors to remove Husks unseen. Grafted Crown Desmond Harrow (Grask) appears, smells like bottom of world, takes conscript boy hostage in squad's view.
+hook: threat | open: can boy be saved; Harrow confrontation | debts: camp line holding | knows: Harrow hunting Eden; squad sees hostage | first-use: [Grask]
+
+## Ch 49 - Seam Cut
+Thursday 28 Jan. Harrow holds knife to boy; dares Eden to wake "it" (nothing happens). Eden goes polite/quiet, removes left glove, stops knife with a look. Uses Inead to reveal seam and cuts with [Seam Cut]; squad sees only white light. Boy saved. Lysette's Witness replay shows light where Eden stood and dust hangs still a breath. Felix saw look and stays silent.
+hook: reveal | open: Lysette's replay suspicion; what Felix will do | debts: Harrow defeated | knows: Felix saw; Lysette saw replay anomaly; squad saw white light | first-use: [Seam Cut]
+
+## Ch 50 - Liora's Boy
+Fri 29 Jan-Mon 1 Feb. Morning after: camp counts living, nest closed. Dying Harrow names Eden and says "Tailor sends regards to Liora's boy" before dying. Lysette keeps silent about replay. Eden, afraid of being seen, asks Lysette an unnecessary question about cold and holds her scarf.
+hook: reveal | open: who told Tailor/Harrow mother's name; will Lysette confront Eden | debts: arc 1 battle resolved | knows: Eden hears Liora's boy; Lysette has replay evidence; Felix has shield secret | first-use: none

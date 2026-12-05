@@ -1,155 +1,229 @@
-# Chapter 6: Requisition
+# Chapter 6: Squad
 
-The notice went up on the morning of the sixth day of the month, on the board beside the chapel corridor. The corridor was the long hall that ran past the academy chapel, with one wall of pale stone and one wall of glass. Eden stopped on his way from breakfast and read it twice.
+> "A good team is not four strong people. It is four people who do not break the same way." - Master Okoru, field note
 
-The fifth-year squads were formed. Nine names in four groups. His was in the last line of the smallest one.
+The notice board outside the arms hall was crowded before first bell.
 
-Okoru had built the groups on paper with a careful hand. Lysette was listed first in Eden's group, with a note in the margin: supervise. Rowan and Clara were there, and Felix was last. The ranks beside the names were 4, 2, 3, 8 and 19. Eden looked at the numbers for a while. On paper his group was the strongest mix of any five in the year. On the mats it would be five people who had never worked together.
+A new sheet had been pinned over the old drill rota. Students pressed in, shoulder to shoulder, reading down the list with fingers and whispers.
 
-Okoru had told the year why he mixed them. " A strong group is not five copies," he had said that morning. " It is five people who are bad at different things. Find out which thing is yours before the bell."
+Eden stood at the back where he could see without being seen.
 
-Lysette had written that down. Eden had not. He already knew which thing was his: standing still while other people decided.
+Felix arrived beside him with a bun in his mouth and no hurry at all. "If they put me with the lance boys again, I'm moving to the roof."
 
-" There you are," Lysette said behind him. She had a pencil in one hand and the black notebook in the other. " I am to supervise you. That is the word they used."
+"You would last one day," Eden said.
 
-" I saw it."
+"One day is enough. I would make it memorable."
 
-" I will write it down as 'attend'." She wrote. " That is a word that fits on a form."
+Lysette pushed through the crowd with a notebook under her arm. Rowan followed, apologizing to people he bumped into. Clara came last, holding her staff case close so it would not hit anyone.
 
-Rowan came down the corridor with a roll in his hand. " We are a group. Have you thought of a name?"
+Okoru stepped out of the hall and the noise dropped.
 
-" No," Lysette said.
+"Year Five field squads," he said. "Posted now. You train together. You work together. You make mistakes together. Try not to make them all at once."
 
-" I have." Rowan held the roll up. " The Honey Loaf, after the bread I like best."
+He tapped the sheet with his iron fingers.
 
-" No," Lysette said again.
+"Squad Nine."
 
-" It is a good name. It is warm and it holds together."
+Lysette's pen was already ready.
 
-" It is a bread." She wrote in the book without looking at him. " The group is Squad Nine, the name on the form."
+"Hollen. Hale. Mendel. Wren. Aurenmark."
 
-" Squad Nine is cold."
+Felix blinked. "Nine?"
 
-" It is on the form." Lysette shut the book. " I am not writing Honey Loaf in a school record."
+"Squad Nine," Okoru said.
 
-Clara laughed, then put a hand over her mouth. Rowan saw her and grinned. " Clara understands."
+"There are five of us."
 
-" Clara is kind," Clara said. " That is different."
+"Yes."
 
-Felix came up last with his hands in his pockets. " Is there a group for people who only want to eat lunch?"
+"That's not nine."
 
-" There is now," Rowan said. " Honey—"
+Okoru looked at him. "You want to argue with numbers or read the rest?"
 
-" Do not," Lysette said.
+Felix looked at the list again. "Nine is fine."
 
-Eden counted the people in the corridor. Twenty-two students, one notice board, two doors. He kept his face still and let the others make the noise. Lysette stood at the end of the line beside Rowan and Clara, not too close, with her notebook held against her coat. She asked Clara about the drill. She asked Rowan if his shoulder was all right. She did not look at Eden while she did it. He saw it because he had learned to see it.
+Lysette wrote the names down anyway. Her writing was neat even in a crowd.
 
-The first practice was in the chapel corridor itself. Okoru set four false walls in the stone and gave them a timed construct at each end. The rule was simple: reach the middle, read the mark, and come out before the bell. The group went in together and fell apart in nine steps.
+Rowan leaned over her shoulder. "That's a good team."
 
-Rowan took the first panel. Felix took the second. Lysette called a turn nobody heard. Clara tried to hold the middle and got pushed into a wall. Eden stepped over a moving panel and reached the mark with his boots quiet on the stone. The bell rang before the others found the way out. Okoru wrote a number on his board and did not call it out.
+"It is a dangerous team," Lysette said. "Which is not the same thing."
 
-Rowan ran at the first false wall. Clara called his name. Lysette called the plan. Felix went left because the left side was open. Eden waited half a second, saw the safe line between two moving panels, and took it. He arrived at the middle mark with the lowest time of the five and made himself look slow by stopping to read the mark twice.
+Clara read the names once, quietly. "I can work with this."
 
-Lysette came in behind him, breathless. " You took the left panel."
+Eden said nothing. Squad Nine put him beside Lysette, beside Rowan, beside Clara, beside Felix. It was the opposite of quiet.
 
-" The right one was moving."
+Okoru's eyes found him.
 
-" I had the right one." She looked at the mark on the floor, then at him. " You were fast."
+"Wren," he said. "Hollen supervises your attendance and field prep."
 
-" I read quickly."
+Lysette's pen stopped.
 
-Her pencil came out. " I will write 'read slowly,'" she said, and made a mark in the book. He did not ask what the mark meant.
+"Me?" she said.
 
-They ran it again. This time Lysette called the plan out loud in short lines. " Left, then middle. Rowan, hold the panel. Clara, stay with him. Felix, call the bell." She looked at Eden last. " You, do what I say."
+"You are organized," Okoru said.
 
-" Yes."
+"That is not a job."
 
-" Say it."
+"It is today."
 
-" Yes, I will do what you say."
+Felix made a delighted sound. Rowan tried to hide a smile and failed.
 
-Rowan laughed. " That was a whole sentence."
+Lysette closed her notebook very carefully. "Understood."
 
-The fourth run was worse. A false wall closed on Rowan's shield and held it. Clara went back for him. Lysette called for them to leave it. Felix swore once, quietly, and the sweat on his face shone in the bar of light. Eden put one hand on the panel and waited for the gap. It came on the third bell. He pulled Rowan's shield free and pushed him through. Lysette saw the whole thing and wrote one line.
+Okoru looked at Eden last. His eyes stayed there a moment longer than needed.
 
-Lysette did not smile, but the corner of her mouth moved. She turned away before anyone could see it.
+"Wren has been in this year five years," Okoru said. "Try seeing him before he vanishes."
 
-At the end of the third run they walked the corridor back to the hall. The light came through the glass wall in long bars, and the pale stone held the cold. Eden counted the bars on the floor: eleven from the glass wall to the side door. Lysette's notebook made a small sound every time she turned a page. He had learned that sound in three days. It meant she had decided something and wanted it written before she forgot.
+A few students laughed, not unkindly. Eden had been in their classes since Year One. He had just made a habit of being easy to forget.
 
-Okoru's board had a strip of tape along the bottom where old numbers had been scraped away. Eden did not look at it directly. He saw the new number written in the corner: 19, beside Felix's name, and a marksman's line under it that had not been there on the first copy. Halfway along, Rowan stopped.
+Lysette's ears went pink.
 
-" Look," he said.
+"I see people," she said.
 
-There was a picture painted on the stone above a side door. Eden had passed it every day and had never looked at it. It showed a man on a grey horse in front of a line of towers. The paint had gone thin in places. The man's house was not named on the wall; the name had been scraped away long ago. Rowan's own light gift stirred at the edge of his hand, a small gold warmth that made the painted towers seem to catch fire.
+"Good," Okoru said. "Start with him."
 
-" It is the same shape," Rowan said. " The tower with the broken top. I saw it in a dream once."
+He moved on to Squad Ten.
 
-" You dream about walls?" Felix asked.
+Felix leaned toward Eden. "Supervised."
 
-" I dream about a house I have never seen." Rowan put his hand flat on the stone under the picture. " My father used to say I would know it when I saw it."
+"Don't," Eden said.
 
-Clara put a hand on his arm. " You are seeing it now."
+"I'm proud of you. This is growth."
 
-The painted horse had no saddle. Its rider held something small in one hand, and the shape of that thing had been scraped away with the name. Rowan touched the bare place with one finger. " My father said the house had a word for a promise," he said. " I never asked him which."
+Lysette gave Felix a look that could have filed paper.
 
-" Ask him next time you see him," Felix said.
+They found a table in the side yard after the crowd broke up. The air was cool and smelled of wet stone from last night's rain. A mana cart rolled past the outer gate, boxes stacked high and tied down with rope.
 
-Rowan did not answer. He took his hand off the wall, and the gold in his palm went out.
+Rowan sat first and spread his hands on the table. "All right. We should pick a name."
 
-Rowan let the light go. The painted towers went grey again. Eden looked at the scraped place under the picture and kept the shape of it. He did not say the name of the house, because he did not know it and because the outline of a thing was not the thing.
+"We have a name," Lysette said. "Squad Nine."
 
-They moved on. Clara stopped at a window seat where someone had left a bunch of white flowers in a cup of water. The flowers had bent over and gone brown at the edges. She sat down for a moment to tie her boot. When she stood, the stems had lifted and the brown edges had gone pale.
+"A better name."
 
-Lysette knelt by the window seat. " It has been three days," she said. " Those flowers were put there on the first day of the week."
+"No."
 
-" Someone watered them," Clara said.
+Rowan looked around the table. "Something strong. Something people remember."
 
-" I saw the cup this morning. The water was cold and low."
+Felix pointed his bun. "Something with bread."
 
-Clara stood and brushed her skirt. " Then maybe they wanted to live."
+Lysette did not look up. "I am not writing bread."
 
-Lysette wrote it down. Eden saw the word she used: lively. She had not written strange.
+"You don't even know what I was going to say."
 
-" I sat near them," Clara said, and picked up her bag. " They were thirsty."
+"I know enough."
 
-Eden looked at the cup. The water level had not changed. He wrote nothing down. He only saw it, the way he had seen the green grass in November and the grey dust in her replay that hung still for a breath.
+Rowan grinned. "The Morning Rolls."
 
-At the door to the hall, Okoru called him over. The instructor held out a thin file.
+"No," Lysette said.
 
-" You are quiet," Okoru said. " Quiet people see paper."
+"The Hard Crusts," Felix offered.
 
-Eden took the file. It was the construct requisition for the Undercroft drill: two drill constructs, one doubled core plate, one limiter assembly. The signature at the bottom was in a steady hand, with the title of Master of the Anvil above it.
+"No."
 
-Eden turned the paper over. The line for the core plate had been added in a second ink, darker than the rest. The limiter assembly had been crossed out and written again by the same hand that signed the bottom.
+Clara's mouth moved, just a little. "Maybe we should learn the jobs first."
 
-" Two inks," he said.
+That saved them.
 
-" You see paper well," Okoru said. " The first order was ordinary. The second was not."
+Okoru had left a duty sheet with the squad list. Lysette pulled it over and read it.
 
-" Who could sign for a dead master?"
+"Jobs for this week," she said. "Hale holds the front. Mendel heals and keeps count of injuries. Aurenmark scouts and finds routes. I call targets and keep record. Wren..." She paused.
 
-" The seal is kept in the Anvil office. It is used on routine orders. Someone used it on this."
+Eden waited.
 
-" Why show me this?" Eden asked.
+"...you carry and support," she finished.
 
-" Because you were there when the core broke," Okoru said. " And because that signature is not a living hand."
+Felix clapped him on the shoulder. "A noble tradition."
 
-Eden read the name. He did not know it. " When did he die?"
+"Support is real work," Clara said. Her voice made it plain. "When it goes wrong, everyone feels it."
 
-" Last year." Okoru took the file back and put it under his arm. " Requisitions are signed by the person who authorises them. Ask yourself why a dead master ordered a core plate with the limiter cut."
+Lysette nodded once. "Good. Then we do it properly."
 
-" Could someone have used his seal?"
+Rowan lifted his practice shield from the bench and rested it against his knee. The gold band near the grip of **[Oris]** warmed as the sun hit it. He rubbed his thumb over the band without seeming to notice.
 
-" Yes." Okoru looked along the corridor, where the others were waiting. " That is a question for a person who reads forms. I gave it to you because you read the floor better than anyone in this year."
+"We'll be fine," he said. "We've all done postings. We know each other."
 
-" I only looked."
+Lysette's eyes went to him and away. "Some of us know each other better than others."
 
-" That is what looking is for." Okoru turned away. " Squad Nine. Back to the hall. And do not call it Honey Loaf in front of the headmistress."
+Felix looked between them. Eden looked at the table.
 
-Rowan's voice came from the end of the corridor. " He heard me."
+Clara set **[Mora]** down beside her chair. The brass cap at the bottom touched the stone with a soft tap.
 
-" He hears everything," Lysette said.
+"The chapel corridor is quiet," she said. "If we need to review the route maps, we can go there after class."
 
-Eden walked back with the group. Lysette went beside him for three steps, then moved to Rowan's side to ask about the picture on the wall. He said the broken tower was the one he had seen. Clara walked beside him and did not correct the light when it flared once under his skin. Felix asked if the group could be called Honey Loaf only when the headmistress was not there. Lysette said no without slowing down. Felix fell in behind them with his hands in his pockets. Clara walked last, and the white flowers in the cup near the window stood straight in the cold light.
+So they did.
 
-At the hall door, Eden looked once more at the file under Okoru's arm. The dead master's name was still on the page. He had not memorised it. He had only seen where the ink pressed into the paper, and he kept that detail with the others.
+The chapel corridor was long and cool, lined with old frescoes and narrow windows. Dust hung in the light. The place smelled of wax and old paper.
+
+Clara sat on the bench under one window and opened the map folder. Lysette stood over it, pointing with her pen. Felix leaned against the wall and looked bored in a careful way.
+
+Rowan walked a little down the corridor, reading the names under the frescoes.
+
+Eden watched him stop.
+
+The fresco above Rowan showed a line of old kings and knights in faded paint. One figure near the end had gold hair and a hand raised in greeting. The paint was cracked, the name plate below it worn smooth by years of touching.
+
+Sunlight came through the window and fell across Rowan's face.
+
+For a moment the warm light on his gold hair matched the painted figure behind him so closely that Clara looked up.
+
+Rowan did not notice. He lifted a hand to shield his eyes and laughed at something Felix said.
+
+It was easy to like him. That was the annoying part. He took up space without pushing anyone out of it.
+
+Clara looked back down at her map.
+
+A dry flower in the wall vase beside the bench had bent over its own stem, brown at the edges. Clara's hand rested near it while she turned a page. The brass cap of **[Mora]** touched the floor again.
+
+The flower lifted.
+
+Not much. Just enough that Eden saw the stem straighten and a bit of colour return to one petal.
+
+Clara did not seem to notice. She was frowning at the map.
+
+Lysette did.
+
+Her pen paused over the paper. She looked at the flower, then at Clara, then at the map again.
+
+No one said anything.
+
+Felix followed Rowan down the corridor, still talking about bread names. Rowan told him the Hard Crusts sounded like a crime.
+
+"It is a crime," Lysette said without looking up.
+
+Felix grinned. "See? Memorable." 
+
+Lysette gathered the route maps into her folder. "We meet before first drill tomorrow. On time."
+
+Felix saluted with the bun.
+
+"On time," she repeated, looking at Eden.
+
+"I have a timetable," Eden said.
+
+Her eyes narrowed, but she let it pass.
+
+Eden left before the others.
+
+He went to the records room by the east stair, where class forms and supply papers were kept in wooden cabinets. The clerk was out. The window was open. A radio on the shelf played low music from the city station, a soft voice reading weather between songs.
+
+The room smelled of paper, ink, and the warm dust of the mana heater under the sill.
+
+The requisition file for Undercroft training constructs was where it should have been.
+
+Eden turned the pages. Maintenance stamps. Repair notes. Practice damage reports in bored handwriting. He found the entry by date.
+
+The request for the damaged construct's core plate had been approved two weeks ago. New limiter housing. New chest plate. Double seal. Signed and stamped.
+
+He read the signature twice.
+
+Master Hemsley.
+
+The name was clear. The stamp beside it was clean.
+
+Master Hemsley had taught metalwork theory in Eden's first year. Eden remembered the funeral notice on the board last winter.
+
+He stood with the folder open in his hands while the radio hummed and the hall outside went on with ordinary school noise.
+
+The paper in front of him did not change.
+
+A dead man had signed for the machine that almost crushed Lysette.

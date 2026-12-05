@@ -1,14 +1,15 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 6 (Fri 6 Nov, PR 112) [arc 1 rewrite]
+## After ch 7 (Mon 9 Nov, PR 112) [arc 1 rewrite]
 
-- Squad Nine formed: Lysette Hollen (4), Rowan Tallis (2), Clara Belmont (3), Eden Wren (8), Felix Ashgrove (19). Lysette supervises Eden.
-- Eden Wren (18, rank 8): revealed to Lysette that he has been in the year since the first year; checked requisitions; found Master Voss signature.
-- Lysette Hollen: supervises Eden; noticed him only recently; wrote Voss name hard enough to tear paper.
-- Rowan Tallis: light matched a green plant on a faded royal-banner fresco; house unnamed; easy to like.
-- Clara Belmont: [Mora] revived a dead stem briefly; confirmed healing costs her.
-- Tesfane Okoru: watched Eden; said normal spec from now on.
-- Open threads: dead Master Voss signature; Okoru's stare; Form 13-B; call list; attendance pressure.
+- Eden Wren (18, rank 8): received first attendance warrant; keeps black card with pressed ash-rose in notebook; noted Ember watching (11:42).
+- Lysette Hollen: issued attendance warrant; records breakfast attendance.
+- Rowan Tallis: declared friendship; proposed bread club.
+- Felix Ashgrove: Seraphine began teasing him about the sea; bread stolen and eaten.
+- Seraphine Aurenmark: started sea joke on Felix.
+- Cinder (terrorist): gave Eden black card, said "Remember Thornmere."
+- Ember (terrorist): watched Eden pocket card, wrote two lines.
+- Open threads: Thornmere; Ember report; attendance warrant; Form 13-B; call list; dead Voss signature.
 
 ## Next
-- Ch 7 per arc-1 outline. Obey world-lock/canon, N12 worldbuilding, no info dump.
+- Ch 8 per arc-1 outline. Obey world-lock/canon, N12 worldbuilding, no info dump.

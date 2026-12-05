@@ -40,3 +40,7 @@ hook: threat | open: why watch Rowan; what are the unearned orders; lower-city d
 ## Ch 10 - Unwashed Cloth
 Fri 13 Nov PR 112. Lysette's POV. Committee rounds; she reads Eden's suspiciously clean one-page file and her mother's letter about House Hollen's shame ("we will pretend it is not true"). At lunch Rowan/Clara laugh about the burnt paper lantern; Seraphine asks Eden half joking "You'd save me, right?" and he says "Probably"; Seraphine starts a joke count on Felix. Lysette realizes she has not thought of Rowan for an hour. In her pocket she finds the handkerchief she was going to wash eight days ago, still unwashed.
 hook: reversal | open: why Eden's file is clean; what the Hollen shame is; why she kept the cloth | debts: unwashed handkerchief | knows: Lysette sees the clean file and her own avoidance | first-use: none
+
+## Ch 11 - Third Place
+Mon 16 Nov PR 112. Squad Nine's first graded Undercroft field run. Eden reads lamp-shadow direction to guide the group without powers; Felix's Trail, Lysette's Witness, Rowan's light and Clara's healing each click once. They place third behind Squad One, staying mediocre. An Ember in a staff coat watches Rowan from the gallery and vanishes when Eden looks again.
+hook: threat | open: why the Ember watches Rowan; gallery access | debts: none | knows: Eden sees the Ember; squad sees Eden's shadow reading but not its source | first-use: none

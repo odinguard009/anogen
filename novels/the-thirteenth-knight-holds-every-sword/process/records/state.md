@@ -1,12 +1,12 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 65 (Sat 20 Mar, PR 113) [rewrite pass]
+## After ch 70 (Sat 3 Apr, PR 113) [rewrite pass]
 
-- Silver Lists underway. Eden advanced then lost quarterfinal to Valerius by design (Writ of Binding). Public still sees him as rank 8/lucky.
-- Lysette witnessed light-shaped gap in Eden replay and shut book; Lady Hollen arrived and asked to see notes.
-- Kell watching Eden and targeting Rowan with sponsorship. Volatile stone burned boy at arena; crowd blamed Vigil; Eden secretly removed core; found Kell card/route number.
-- Rowan/Clara quarrel after he learned she shielded him from sponsor attention.
-- Open threads: masked Wren entry; Kell/Halberg route; Silver Lists opening-night threat from ledger; Founders' Day/warehouse next.
+- Arc 2 in progress (Kell/Lanternhouse/grey-seamed stones). Warehouse raid started.
+- Eden used [Shadow Step] to pull 3 crates at threshold. Grafted watchman with grey seam inside warehouse. Lady Hollen's police team entered front at same time.
+- Silver Lists fallout: Valerius won final, Eden refused rematch; crowd sour. Seraphine noticed swap potential. Sniper seen on roof earlier.
+- Kell's men measured Founders' Day parade route; ledger links Kell to both factions.
+- Open threads: warehouse collision; sniper; masked Wren; Silver Lists opening-night "rowan" ledger date; Halberg parade hall question; Tailor/Liora; Strent.
 
 ## Next
-- Ch 66 per arc-2 outline. Continue sequentially to Arc 2 end (ch100), update summaries/state per chapter, release every 10 chapters and at arc end.
+- Ch 71 per arc-2 outline. Continue sequentially to Arc 2 end (ch100), update summaries/state per chapter, release every 10 chapters and at arc end.

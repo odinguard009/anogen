@@ -304,3 +304,23 @@ hook: threat | open: volatile stone sabotage | debts: Rowan/Clara rift | knows: 
 ## Ch 65 - Burned Hand
 Thu-Sat 18-20 Mar. Volatile stone burns boy; crowd blames Thirteenth Vigil. Eden secretly removes cracked stone core through barrel shadow. Clara treats burn (Rowan gives bread bag as bandage). Eden finds Kell sponsor card with route number in boy's pocket.
 hook: reveal | open: Kell card/route link to sabotage | debts: blast prevented | knows: Eden links card to route; crowd blames Vigil | first-use: none
+
+## Ch 66 - The Swap
+Sun-Tue 21-23 Mar. Semifinal: Seraphine pranks judges with [Switcheroo] and realizes it can move more than hats. Valerius wins cleanly. Eden spots sniper with long gun on roofline then loses him.
+hook: threat | open: sniper identity; Seraphine's power growth | debts: none | knows: Eden saw sniper; others focused on match | first-use: none
+
+## Ch 67 - The Cup
+Wednesday 24 Mar. Valerius wins final and demands rematch; Eden refuses publicly and crowd turns on him. Kell's men measure Founders' Day parade route.
+hook: reveal | open: parade-route plan | debts: none | knows: Eden/public see refusal; Kell's men scout route | first-use: none
+
+## Ch 68 - Almonds and Ledgers
+Thu-Sun 25-28 Mar. Ysolde shows Kell donations to both factions and war-budget link. Vigil order opens on Kell warehouse.
+hook: threat | open: warehouse raid | debts: none | knows: Ysolde/Eden/Felix know ledger link | first-use: none
+
+## Ch 69 - The Map
+Tue-Sat 30 Mar-3 Apr. Team plans warehouse raid: volatile stones no-fire, need light/dark edges. Eden maps lamps/blind corners. Police team (Lady Hollen) prepares same street.
+hook: reversal | open: police/Vigil collision | debts: none | knows: Vigil team maps warehouse; police moving too | first-use: none
+
+## Ch 70 - Threshold
+Saturday 3 Apr. Warehouse entry: Eden uses [Shadow Step] at threshold shadow to remove three crates. Watchman shows grey seam graft. Lady Hollen's police team enters front as alarm risk rises.
+hook: reversal | open: will police/Vigil clash; watchman alarm | debts: three crates removed | knows: Eden/Felix/Vesk inside; Lady Hollen entering | first-use: [Shadow Step]

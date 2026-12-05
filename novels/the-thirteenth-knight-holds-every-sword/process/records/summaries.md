@@ -516,3 +516,7 @@ hook: reveal | open: inward-badge shouters link; claimant identity; cellar crack
 ## Ch 128 - New Hat
 Mon 10 Jan, PR 114. Rowan realizes Lysette has been avoiding him. He apologizes; she gives no answer. He asks Clara if he's always been this slow. Circle absorbs the hurt.
 hook: question | open: Rowan/Lysette unresolved; inward-badge shouters link; claimant identity; cellar crack under delegates table; weak bracket/service side; temporary servant; sealed doors; Han/Valerius suspicion; House Merrow marked-cup scheme; upper-hall seam; Vesk/doors; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker
+
+## Ch 129 - Four Names
+Tue 11 Jan, PR 114. Gate sweep list has four names (Rowan listed three times). Group passes with wall formation. Steward reports three keys missing (service, side left, cellar). Seraphine stands nearer Felix.
+hook: threat | open: three missing keys (service/side/cellar); inward-badge shouters link; claimant identity; cellar crack under delegates table; weak bracket/service side; temporary servant; sealed doors; Han/Valerius suspicion; House Merrow marked-cup scheme; upper-hall seam; Vesk/doors; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker

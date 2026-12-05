@@ -1,12 +1,13 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 128 (Mon 10 Jan, PR 114)
+## After ch 129 (Tue 11 Jan, PR 114)
 
-- Rowan Hale: realized Lysette avoided him; apologized; she did not answer.
-- Lysette Hollen (17): calm but distant.
-- Clara Hays: supported Rowan.
-- Eden Wren (19), Felix Ashgrove (19): witnessed/support.
-- Threats: inward-badge shouters link; claimant identity; cellar crack under delegates table; weak bracket/service side; temporary servant; sealed doors; Han/Valerius suspicion; House Merrow marked-cup scheme; upper-hall seam; Vesk/doors; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker.
+- Eden Wren (19): rank 8; on hall post; learned three keys missing (service/side left/cellar).
+- Okoru: reported missing keys.
+- Rowan Hale / Clara Hays: gate sweep list oddity; Rowan listed three times.
+- Seraphine Aurenmark: stood nearer Felix than Eden.
+- Lysette Hollen (17), Felix Ashgrove (19), Valerius Kade: present.
+- Threats: three missing keys (cellar critical); inward-badge network; claimant identity; cellar crack under delegates table; weak bracket/service side; temporary servant; sealed doors; Han/Valerius suspicion; House Merrow marked-cup scheme; upper-hall seam; Vesk/doors; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker.
 
 ## Next
-- Ch 129 circle at hall gate / sweep list four names; obey process/records/knowledge.md and rules.
+- Ch 130 missing keys / usher blames boy who was never in hall / Seraphine's card has no number; obey process/records/knowledge.md and rules.

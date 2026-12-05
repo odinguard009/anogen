@@ -332,3 +332,35 @@ hook: reveal | open: grey seam inside dead Ember arm; split evidence | debts: ev
 ## Ch 72 - The Seam
 Tue-Fri 6-9 Apr. Eden examines dead Ember's arm seam: not metal/thread, moves toward lamp light. He records fact without naming it. Crate bears Kell's stamp.
 hook: reveal | open: what seam is; Kell link hardens | debts: none | knows: Eden/Vesk/Felix observe seam behavior | first-use: none
+
+## Ch 73 - Obviously
+Sat-Mon 10-12 Apr. Eden reports to Ysolde; police have new rights and king asks again for second envelope. Ysolde files thin report, keeps seam out, warns Lady Hollen asked for Eden's name.
+hook: question | open: second envelope pressure; Lady Hollen interest | debts: none | knows: Ysolde/Eden keep seam secret | first-use: none
+
+## Ch 74 - Ten Things
+Tue-Sun 13-18 Apr (Lysette POV). Lysette receives task-force invitation and mother's duty letter. Makes private list, does not answer invitation, keeps replay-gap secret. Elsewhere Hald shoots Lanternhouse guard and leaves lock whole.
+hook: question | open: Lysette's choice; Hald's actions | debts: none | knows: Lysette holds gap knowledge; Hald acts unseen by her | first-use: none
+
+## Ch 75 - The Feather Hat
+Mon-Fri 19-23 Apr. Eden/Felix observe Hald on docks roof with long gun; he tracks grafted guard but doesn't fire. Porter identifies him as Hald. They learn barge bound for Solmarch.
+hook: threat | open: Hald motive; Solmarch barge | debts: none | knows: Eden/Felix identify Hald | first-use: none
+
+## Ch 76 - Barge to Solmarch
+Sat-Thu 24-29 Apr. Eden tracks Solmarch-bound barge: grey-seamed stones, Veil docker, twelve crates plus one false bottom, parade banners loaded. Barge departs at night.
+hook: reveal | open: parade banner/stones plan | debts: none | knows: Eden confirms cargo and departure | first-use: none
+
+## Ch 77 - Quiet Week
+Fri 30 Apr-Sat 8 May. Quiet school week: Seraphine improves [Switcheroo], Rowan/Clara small mended-sleeve beat. Eden anticipates hall with many doors/shadows. Stone cracks in school cellar.
+hook: threat | open: cellar stone danger | debts: none | knows: Eden senses parade-trap shape | first-use: none
+
+## Ch 78 - Cellar
+Sun-Fri 9-14 May. Cracked grey-seamed stone in school cellar. Eden removes it through barrel-shadow door (Chill). Crowd/groundsman blames Thirteenth. Clara uses [Green Cradle] to stabilize wounded guard. Hald opens Lanternhouse safe with one shot elsewhere.
+hook: question | open: Hald safe theft; public blaming Vigil | debts: cellar blast prevented | knows: Lysette/Eden/Clara saw cellar event; public misreads | first-use: [Green Cradle]
+
+## Ch 79 - Sorry, We Are Closed
+Sat-Thu 15-20 May. Hald leaves Lanternhouse safe open/lock whole. Eden/Vesk/Felix recover route from porter's bill: last truck, west parade line, Founders' Day dawn, sealed stone drums. Bill also shows Volkhovar money.
+hook: reveal | open: Volkhovar funding; which truck is real | debts: route intel gained | knows: Eden team gets route/bill | first-use: none
+
+## Ch 80 - The Seventh
+Fri 21-Thu 27 May. Lysette notes unmarked lock on witness room. Eden meets Hald on dock roof, names him; Hald opens as Seventh Pillar. Hald demonstrates [Teth] (shot through shadow to shadow opens lock). Fake Vigil calling cards appear in city with lowercase 't'.
+hook: reversal | open: fake Vigil campaign; Hald's role as Pillar | debts: Hald unlocked (Pillar VII) | knows: Eden/Hald know opening; public sees fake cards | first-use: [Teth]

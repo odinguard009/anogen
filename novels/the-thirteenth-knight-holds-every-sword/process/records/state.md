@@ -1,11 +1,12 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 18 (Sat 28 Nov, PR 112) [rewrite pass]
+## After ch 20 (Mon 7 Dec, PR 112) [rewrite pass]
 
-- Squad Nine had festival street-food outing; Rowan/Clara close, Felix/Seraphine flirting.
-- Lysette briefly dropped supervisor mask while walking with Eden.
-- War in Heaven play poster seen (crowned silver figure with broken sword).
-- Open threads: Ember cell mission; Rowan targeted; Merrow/grey capsules; Strent/Thornmere/Hemsley; sealed envelope; Lysette suspicion.
+- Squad Nine survived cooking-club oven blast; Eden used Exa wings unseen in smoke/flour and passed it as luck.
+- Seraphine publicly pressured Lysette about who she goes to Ball with.
+- Valerius (POV ch20) saw war map bend near Verandel and king's fatigue; Merrow asked which hall Ball lanterns hang in.
+- Ball threat rising (Merrow probing security).
+- Open threads: Merrow threat; Ember cell; Rowan targeted; Strent/Thornmere/Hemsley; sealed envelope; Lysette suspicion/heartache.
 
 ## Next
-- Ch 19 per arc-1 outline. Obey world-lock/canon, N12 worldbuilding, no info dump.
+- Ch 21 per arc-1 outline. Obey world-lock/canon, N12 worldbuilding, no info dump.

@@ -1,295 +1,137 @@
-# Chapter 19: Brick
+# Chapter 19: Bad Bake
 
-The east kitchen was not supposed to be used by students. This had been explained to Rowan three times, once by the hall master, once by a cook, and once by a sign on the door that said *NO STUDENTS* in letters large enough to read from the other side of the yard.
+> "Cooking is chemistry with witnesses." - Felix Aurenmark, before disaster
 
-Rowan had read the sign. He had nodded at the sign. He had then opened the door and held it for everyone else.
+The cooking club room smelled like flour, sugar, and bad decisions.
 
-"It says no students," Lysette said from the doorway. She had her notebook. She had a form. She had the expression of someone who had already started writing the report in her head.
+Rowan had volunteered all of them.
 
-"It says it in a very unfriendly way," Rowan said. "I think it means no unsupervised students."
+That was the first mistake.
 
-"You're not supervised."
+"Ball-week bake," he said, tying an apron around his waist like armor. "For morale."
 
-"I'm supervised by the spirit of cooperation."
+Clara looked at the table of ingredients. "This is too much flour."
 
-"That's not a person."
+"It's enough flour," Rowan said.
 
-"It could be."
+"It's enough for a wall."
 
-Lysette looked at him. She looked at the kitchen. She looked at the six people standing inside it wearing aprons that did not fit. She wrote something on her form.
+Felix sat on a stool, already regretting being alive. Seraphine had dragged him in by the sleeve and was now reading a recipe card upside down.
 
-"Fine," she said. "I'm supervising. Nobody touch anything until I say which things can be touched."
+Lysette stood by the counter with an inspection form.
 
-Rowan saluted her with a wooden spoon. "Yes, supervisor."
+"I am only here to make sure no one burns the school down," she said.
 
-"Don't call me that."
+Seraphine smiled sweetly. "No promises."
 
-"Yes, Committee supervisor."
+Eden stood near the back wall, where nobody would hand him anything important.
 
-"Rowan."
+It did not work.
 
-He grinned. She wrote something else on the form, harder this time.
+Rowan handed him a bowl. "Stir."
 
-The cooking club's Ball-week bake had been Rowan's idea. He had announced it at lunch two days ago with the confidence of a man who had never once baked anything in his life. "The squad needs a cake," he had said. "For morale. For the Ball. For togetherness."
+Eden stirred.
 
-"You can't bake," Felix had said.
+Clara was good with bandages, burns, and bruises. She was not good with soufflés.
 
-"I can learn."
+She stared into the oven through the glass.
 
-"That's what you said about the lantern."
+"It's falling," she said.
 
-"The lantern was different."
+"It's resting," Rowan said.
 
-"The lantern caught fire."
+"It is falling sadly."
 
-"It caught fire briefly."
+Felix leaned over. "Can we heal it?"
 
-Now they were in the east kitchen, and the kitchen looked afraid.
+Clara gave him a flat look. "I can heal burns. Not this."
 
-Clara stood at the counter with her sleeves rolled up and flour on her cheek. She had volunteered for the soufflés because she was good with delicate things. She was good with delicate things when the delicate things were wounds. Soufflés were not wounds. They did not respond to healing. They responded to heat, timing, and not being shouted at, and two of those three were already in danger.
+Seraphine tied her hair back. The red thread on her wrist flipped as she moved. "Move. Let me fix it."
 
-"I can fix burns," Clara said, looking at the oven. "I cannot fix soufflés. I want that on record."
+"You cannot fix it by stabbing it," Lysette said.
 
-"Noted," Lysette said, writing it down.
+"I was going to stir it aggressively."
 
-Seraphine had dragged Felix in by the sleeve. He was standing at the far counter with a bowl and a whisk and the look of a man serving a sentence.
+"That is stabbing."
 
-"I don't cook," he said.
+The oven made a sound.
 
-"You stir," Seraphine said. "Stirring is not cooking. Stirring is moving your arm in a circle. You can do that."
+Not a normal oven sound.
 
-"I can also leave."
+Eden looked up.
 
-"You can also stay and stir, because I told the hall master you volunteered."
+The mana line to the old oven had been patched too many times. The gauge needle sat too far right. Heat shimmered behind the glass.
 
-"That's a lie."
+"Rowan," Eden said.
 
-"It's a strategic truth." She handed him the whisk. "Stir."
+"Yes?"
 
-Felix stirred. His face said many things.
+"Step back."
 
-Eden stood by the wall, out of the way, which was where he was best in kitchens. He had been given one job: watch the oven. He was watching it. The oven was not doing anything yet, which made it the most cooperative thing in the room.
+"Why?"
 
-Rowan was making the cake. He had flour, eggs, sugar, butter, and a recipe that he was reading upside down for the first ten minutes before Clara turned it around.
+The oven banged.
 
-"The eggs go in first," Clara said.
+Flour jumped on the table. Seraphine yelped. Felix fell off the stool.
 
-"I knew that."
+The door swung and heat burst out.
 
-"You put the butter in first."
+Eden moved before he thought.
 
-"Butter is basically eggs."
+In the smoke and flour he pulled the dark lance from his shadow and snapped it open. The wings flashed once, turning the blast away from the table. He folded them back in the same breath.
 
-"Butter is not basically eggs."
+Nobody saw it.
 
-Rowan looked at the bowl. He looked at the butter. He looked at Clara with the expression of a man who was considering arguing and deciding, wisely, not to.
+They were all looking at the oven.
 
-"Right," he said. "Eggs."
+The blast hit the stone wall instead and left a black mark.
 
-He cracked an egg on the edge of the bowl. Half of it went in the bowl. The other half went on the counter. He cracked another one. This one went better. The third one he cracked too hard and had to fish the shell out with his fingers.
+When the smoke cleared, Rowan's bake sat in the middle of the tray like a brick.
 
-"You got shell in it," Clara said without looking away from the oven.
+No one was hurt.
 
-"I'm getting it out."
+Clara coughed. "Everyone all right?"
 
-"You're pushing it around."
+Felix raised one hand from the floor. "I have seen war."
 
-"It's hiding."
+"You fell off a stool," Seraphine said.
 
-"Eggs don't hide, Rowan."
+"I fell with feeling."
 
-"This one does."
+Lysette's form was covered in flour. She looked down at it, then at the oven, then at Rowan.
 
-Lysette watched from the side, writing on her form. "That's a health violation."
+"I am writing this up," she said.
 
-"It's rustic," Rowan said.
+"Write that the oven attacked us," Rowan said.
 
-"It's shell."
+"I will write that you attacked the oven." 
 
-He got the shell out. He added flour. He added what he said was sugar but looked like salt until Clara stopped his hand.
+Rowan picked up the brick with both hands. "It's firm."
 
-"That's salt."
+"It's a weapon," Felix said.
 
-"It's white."
+Eden set the bowl down.
 
-"So is paint. Don't put paint in the cake."
+"Lucky," he said.
 
-Rowan switched the jars. The cake went on.
+No one questioned it.
 
-Seraphine was at the other counter, attempting to make frosting. She was doing it with the same confidence Rowan was using on the cake, which meant it was going badly in a different direction. Her frosting was pink. It was not supposed to be pink. No one knew why it was pink.
+Lysette brushed flour from her sleeve and tied her apron tighter. Rowan looked at her for half a second too long.
 
-"Why is it pink?" Felix asked.
+"Your apron is crooked," he said.
 
-"It's festive."
+Lysette froze.
 
-"What did you put in it?"
+Then she fixed it with sharp, angry movements. "It's regulation."
 
-"Ingredients."
+Seraphine watched that with bright interest.
 
-"That's not an answer."
+She leaned on the counter beside Lysette and smiled sweetly.
 
-"It's the one I have," Seraphine said, and grinned at him.
+"So," Seraphine said, "who are you going to the Ball with now?"
 
-Felix looked at Eden. Eden looked at Felix. Neither of them said anything.
+Lysette's flour-covered pen stopped.
 
-"Joke attempt forty-one," Seraphine said, pointing her frosting spoon at Felix. "What's a knight's favorite dessert?"
+The room went very quiet.
 
-Felix stirred. "I don't care."
-
-"Flan-cer."
-
-Silence.
-
-Felix stirred. "That was bad."
-
-"It was clever."
-
-"It was bad and clever, which is worse than bad."
-
-Seraphine flicked a dot of pink frosting at him. It landed on his apron. He looked at it. He looked at her. He kept stirring.
-
-Clara's soufflés were in the oven. She was watching them through the glass with the intensity of a surgeon. Her hands were clasped. Her lips were moving.
-
-"Are you praying?" Eden asked.
-
-"I'm threatening them quietly," Clara said.
-
-"Is that working?"
-
-"It worked on a broken ankle once."
-
-"A soufflé is not an ankle."
-
-"Don't say that where they can hear you."
-
-The soufflés rose. For one beautiful moment, they rose perfectly, golden and proud and tall. Clara's face lit up. She pressed her hands to the glass.
-
-"Don't move," she whispered. "Don't you dare."
-
-The soufflés sank. Not slowly. All at once, like they had given up on life.
-
-Clara closed her eyes. "I can fix burns," she said. "I cannot fix soufflés."
-
-Rowan's cake went into the oven next. It went in looking like a cake. It came out twenty minutes later looking like a brick. A brown, solid, slightly smoking brick.
-
-Rowan pulled it out and set it on the counter. He tapped it with the spoon. It made a sound like a shoe on stone.
-
-"It's dense," he said.
-
-"It's a weapon," Seraphine said.
-
-"It's rustic."
-
-"Rowan, you could build a wall with that."
-
-Felix poked it. "Can I stir it?"
-
-"You cannot stir a brick, Felix."
-
-"Then I'm done."
-
-The explosion happened because of the oven.
-
-Not Clara's oven. The other one. The big one in the back, the one that hadn't been used in months and that Rowan had turned on to "preheat the kitchen." He had turned it too high. He had also left a tray of old grease inside it.
-
-The grease caught. The heat built. The air in the oven went tight and hot and wrong.
-
-Eden saw it before anyone else. He saw the way the oven door bulged. He saw the shimmer in the air above it. He saw the metal seam at the top start to glow.
-
-He moved.
-
-He didn't think about it. He grabbed the nearest prep table by its edge and heaved it over onto its side, metal legs screaming across the stone.
-
-"Down!" he shouted.
-
-Clara yanked Rowan by the collar. Seraphine pulled Felix behind the counter. Lysette dropped behind the flour sacks with her form clutched to her chest.
-
-The oven door blew.
-
-The blast hit the overturned table and broke. Heat and smoke and grease went sideways, up, into the stone above, everywhere except straight across the room. The table screeched back an inch under the force. Eden threw his shoulder behind it and held.
-
-The sound was huge, a bang that shook the pans on the hooks and knocked a bowl off the counter.
-
-Then it was over.
-
-The smoke cleared. The oven door hung off one hinge. The ceiling was black. The kitchen smelled like burnt fat and bad decisions.
-
-Everyone was on the floor behind something.
-
-Eden stood up from behind the overturned table, ears ringing, one sleeve singed at the cuff.
-
-"Everyone all right?" he said.
-
-They stared at him. They stared at the table. They stared at the ruined oven.
-
-"How did you—" Clara started.
-
-"Table," Eden said.
-
-Clara looked at the heavy steel table on its side, then at him. "You moved that."
-
-"It moved."
-
-"You moved it."
-
-Eden brushed ash off his sleeve. "Fast stepper."
-
-Clara did not look convinced. She looked at the overturned table again, then at the blackened oven door, then at him.
-
-Her eyes narrowed.
-
-But the others were coughing, checking sleeves and hair for burns, and the moment passed before she could pin it down properly.
-
-For now, she let it go.
-
-Lysette stood up slowly. She brushed grease off her form with two fingers. She looked at the oven. She looked at the ceiling. She looked at her form, which was now spotted with grease in three places.
-
-"I'm writing all of this down," she said. "All of it. Every part of it. There will be forms."
-
-Rowan sat up. He looked at the cake brick on the counter, still intact, untouched by the blast. He picked it up.
-
-"The cake survived," he said.
-
-"The cake would survive a war," Felix said.
-
-"The cake would start a war," Seraphine said. She got to her feet and brushed flour off her apron. Then she looked at Lysette, at the grease-spotted form, at the apron Lysette was wearing over her uniform. It was white, or it had been. It had a small embroidered flower at the pocket.
-
-"That's a nice apron," Seraphine said, sweetly. "Very domestic. Very Ball-ready."
-
-Lysette looked down at the apron as if she'd forgotten she was wearing it.
-
-Rowan looked up. His eyes went to the apron. For one second, just one, his eyes stayed there longer than they needed to. Not recognition. Not quite. He looked confused, and then the confusion softened into something he didn't seem to have a word for.
-
-Then Felix coughed, and Rowan looked at Felix, and the moment was gone.
-
-Seraphine watched all of it. Her smile got wider.
-
-"So, Lysette," she said, in a voice that was all sugar. "Who are you going to the Ball with now?"
-
-Lysette's hand tightened on her form. Her face did not change. But Eden, who was watching, saw the small stillness that came over her, the kind that meant something had landed where it hurt.
-
-"I haven't decided," Lysette said.
-
-"Plenty of time," Seraphine said. "Nine days. That's practically a lifetime if you panic efficiently."
-
-"Nobody is panicking," Lysette said.
-
-"You're holding that form very hard."
-
-Lysette looked down at the form. The grease spots stared back at her. She folded it once, very carefully, and put it under her arm.
-
-Lysette turned around and walked out of the kitchen. Her steps were even. Her back was straight. The apron strings bounced once against her coat. Rowan watched her go, still holding the cake brick, looking like he wanted to say something and didn't know what it was or why it mattered to him at all, right there and then.
-
-Rowan looked at the door. "Did I say something?"
-
-"No," Clara said gently. "You didn't."
-
-Eden looked at the ruined oven, the black ceiling, the cake brick on the counter. He looked at the door where Lysette had gone.
-
-He picked up the cake brick. It was very heavy.
-
-"I'll carry this," he said.
-
-"Where?" Felix asked.
-
-"Away," Eden said. "Far away."
+Eden found the wall very interesting.

@@ -2,20 +2,17 @@
 
 By morning the draw had a life of its own.
 
-Eden heard it before he reached the yard.
+Eden heard it before he reached the yard, carried in the loose way school news traveled when it had blood and pride in it. Rank eight. The bind. The second strike. The prince's foot on the line. Someone had already made the exchange cleaner than it had been, and by the time the story reached the first-year benches Han was winning, then Eden was winning, then both of them had been one breath from killing the other with practice wood.
 
-"Rank eight."
-"Did you see the bind?"
-"He almost had him."
-"Han bowed first."
+Eden kept his head down and walked through it.
 
-He kept his head down and walked.
+The shoulder under his coat was still wrapped tight. Maer had done the knot herself and warned him, in the pleasant voice of someone who enjoyed being obeyed, that if he loosened it she would tighten it harder. The bruise beneath the cloth had settled overnight into a deep, ugly ache. Every time his arm swung too far, the pain reminded him of the exact moment Han's foot had found his center and sent him across the stone.
 
-If he walked fast enough, maybe the story would go around him.
+He kept his face empty.
 
-It didn't.
+That was the harder work.
 
-Felix caught up at the steps.
+Felix caught up at the steps, hair still damp from washing and eyes too awake for the hour. He fell into stride beside Eden with the easy confidence of someone who had never once entered a room quietly.
 
 "Famous," Felix said.
 
@@ -25,792 +22,296 @@ Felix caught up at the steps.
 
 "No."
 
-Felix grinned.
+Felix looked at him sideways, grin already forming. "Bad news. I heard two people say rank eight in the corridor and one of them sighed like it was a love story."
 
-"Bad news. You are."
+"Then they need better stories."
 
-Eden pulled his coat tighter over the shoulder wrap.
+"They do," Felix said cheerfully. "But for now you are the story. Enjoy it. Smile. Wave. Fall over from shoulder pain."
 
-The bruise had gone dark overnight.
+Eden adjusted the coat with his good hand. "I'm not falling."
 
-Every step reminded him.
+"That is what you said before you fell."
 
-He kept his face empty.
+"I was pushed."
 
-The practice yard was worse.
+Felix considered this with mock seriousness. "A poetic push."
 
-People looked.
+They crossed into the yard. The morning was cold and bright, the kind of winter light that made every breath visible and every stone edge sharp. The practice racks had been dragged out, the sand raked, the chalk lines redrawn. It should have looked ordinary. It did not. Too many people were looking in the same direction.
 
-Some tried to hide it. Some didn't.
+At him.
 
-A second-year pointed. A third-year whispered to his friend.
+Some tried to hide it. Others gave up on hiding and simply stared. A second-year near the water barrel nudged his friend. A pair of third-years paused their warm-up and watched Eden take a wooden sword from the rack as if the rack itself might become part of the story.
 
-Eden went to the back rack and took a wooden sword.
+Eden took the sword with his left hand, tested the weight, and rolled his wrist once. The motion pulled at his shoulder. He let the pain pass through his face without changing it.
 
-Normal.
+Normal. Be normal.
 
-Be normal.
+Valerius was already at the fence.
 
-Valerius was already there.
+He stood with his cap low and one boot hooked on the lower rail, posture loose in the way only people trained from childhood could manage. To anyone else he looked bored. Eden knew better. Valerius had the stillness of someone watching a board after the pieces had moved.
 
-He leaned on the fence with his cap low and watched Eden pick up the sword.
+He was not looking at Eden with excitement.
 
-Not like the others.
+He was looking at him with calculation.
 
-The others looked excited.
+Felix followed Eden's gaze and made a quiet sound. "The prince has his thinking face."
 
-Valerius looked thoughtful.
+"He always has that face."
 
-That was worse.
+"Yes, but this one is pointed at you."
 
-Eden swung once. Slow.
+Eden set the wooden sword on his shoulder and regretted it immediately. He lowered it to his side. "Don't make it bigger."
 
-His shoulder complained.
+"I'm not making it bigger. It is already big. I am just standing near it."
 
-He made the swing smaller.
+Valerius pushed off the fence and came over.
 
-Valerius came over.
+The yard noise dipped around him. It always did. People had been raised to make room for Crown Aurenmark blood whether they meant to or not, and habit did the rest.
 
-"Morning," Valerius said.
+"Eden," Valerius said.
 
-"Morning."
+"Your Highness."
 
-"Nice draw."
+Valerius's eyes dropped to the shoulder, then to the wooden sword, then back to Eden's face. "You slept?"
 
-"Luck."
+"Some."
 
-Valerius tilted his head.
+"That is not an answer."
+
+"It's the one I have."
+
+Felix looked between them, smile thinning. For once he did not add anything.
+
+Valerius was quiet for a moment. The cold made his breath pale. When he spoke again, his voice was lower.
+
+"Last night," he said. "The bind."
+
+Eden waited.
+
+"You changed your grip before Han did."
+
+The yard sounded far away. Someone laughed near the rack. A sword hit sand. A gull cried over the roofline.
+
+Eden kept his eyes on Valerius. "I got lucky."
+
+Valerius did not blink.
 
 "No," he said.
 
-Eden kept his eyes on the rack.
+The word sat between them, clean as a blade set on a table.
 
-"Yes," he said.
+Eden felt Felix shift beside him.
 
-Valerius stepped closer.
+Valerius continued, not angry, not impressed, just precise. "Lucky men do not move before the other man moves. They move after. You were already there."
 
-His voice dropped.
+Eden's shoulder throbbed. He tightened his grip on the wooden sword to keep his hand from doing anything else.
 
-"I watched your feet," Valerius said. "Not the sword. The feet."
+The safest thing was silence.
 
-Eden said nothing.
+So he gave it.
 
-"You gave him the line," Valerius said. "Then you took it back."
+Valerius studied him for another breath, waiting for a denial with detail, an excuse, a joke, anything that would make the answer smaller. Eden gave him none of it. He let the silence stand until it became its own kind of wall.
 
-The yard noise went on around them.
+At last Valerius exhaled through his nose.
 
-Boys shouting. Wood hitting wood.
+"Fine," he said. "Keep it."
 
-Valerius's voice stayed quiet.
+It was not permission. It was annoyance wrapped around restraint.
 
-"That wasn't luck," he said.
+He turned and walked back toward the fence. Halfway there he paused, without looking back.
 
-Eden picked up a second wooden sword and put it back.
+"Do not do that in front of people who are less polite than me," he said.
 
-He needed his hands to do something.
+Then he was gone.
 
-"Drop it," he said.
+Felix waited until the prince was out of earshot. "Well," he said softly. "That was terrifying."
 
-Valerius watched him.
+Eden rolled his shoulder once and regretted it. "He didn't shout."
 
-Then he smiled.
+"That is why it was terrifying."
 
-The easy prince smile.
+They found Lysette at the records bench under the covered walkway.
 
-"Fine," he said. "Luck."
+She had a ledger open, ink on her fingers, and a line of students waiting to have names, hours, and injuries written down as if paper could make bruises official. The bench was narrow, the wind cut through the walkway, and Lysette looked like she had been sitting there since before dawn deciding the world into categories.
 
-He put his cap back and walked away.
+She did not look up when Eden and Felix stopped in front of her.
 
-Eden let out a breath.
+"Name," she said.
 
-Not a big one.
+"You know my name," Eden said.
 
-Just enough.
+"Name."
 
-Lysette was at the bench by the wall.
+"Eden Wren."
 
-Notebook open.
+She dipped the pen. "Injury."
 
-Pencil moving.
+"Shoulder."
 
-She didn't look at Eden when he came near.
+"Which one?"
 
-She didn't need to.
+"Left."
 
-He knew she was writing about him.
+"Cause."
 
-She always was.
+Felix leaned in. "Heroic tragedy."
 
-Felix dropped onto the bench beside her.
+Lysette's pen stopped.
 
-"What are you writing?" he asked.
+She looked up slowly.
 
-"Notes."
+"Cause," she repeated.
 
-"About what?"
+Eden said, "Training."
 
-"The hour."
+Felix made a wounded sound. "You are both terrible at stories."
 
-Felix leaned over.
+Lysette wrote it down. The nib scratched across the page in neat, controlled lines. Eden watched the movement and felt some of the tightness leave his chest. There was something calming about Lysette when she was writing. The world could be loud, stupid, dangerous, and she would still reduce it to ink.
 
-Lysette angled the notebook away.
+She wrote the date. Then the hour.
 
-"Private notes?" Felix said.
-
-"School notes."
-
-"You're writing the hour of the duel."
-
-"Maybe."
-
-Felix looked at Eden.
-
-Then at Lysette.
-
-"Are you charging the Duke for the paper?" he asked.
-
-Lysette stopped writing.
-
-She looked at him.
-
-"If I was," she said, "I would charge extra for you."
-
-Felix grinned.
-
-"Worth it."
-
-Lysette went back to writing.
-
-Eden looked at the page from the side.
-
-He could see the numbers.
-
-The hour. The bell. The count.
-
-No name of the move.
-
-No mention of the moment he had stepped in instead of back.
-
-Just the hour.
-
-He looked away.
-
-Class started.
-
-Okoru called pairs.
-
-He did not call Eden.
-
-Good.
-
-Eden sat on the bench and watched Rowan get thrown into the dirt twice.
-
-Rowan got up both times.
-
-The second time he bowed to the dirt.
-
-"Respect," he said.
-
-Clara put a hand over her face.
-
-Felix laughed so hard he dropped his sword.
-
-Normal.
-
-Eden held onto it.
-
-At midday a runner came to the yard.
-
-A school runner, not palace.
-
-He handed Okoru a folded letter.
-
-Okoru read it.
-
-His face did not change.
-
-He folded it again and looked across the yard.
-
-His eyes found Eden.
-
-Then moved on.
-
-Eden's stomach tightened.
-
-After class Okoru called him over.
-
-"Letter from the hall," Okoru said.
-
-He handed it over.
-
-Eden read.
-
-Short.
-
-Formal.
-
-*For the next Assembly sitting, all doors will be sealed by order. Guard assignments to follow.*
-
-He read it again.
-
-Sealed doors.
-
-A hall with sealed doors.
-
-A hall with a seam in the wall.
-
-A hall with marked cups.
-
-He handed the letter back.
-
-Okoru watched his face.
-
-"Bad?" Okoru asked.
-
-"Closed," Eden said.
-
-"That's bad."
-
-"Yes."
-
-Okoru grunted.
-
-"Go eat," he said.
-
-Eden went.
-
-He didn't eat much.
-
-Felix noticed.
-
-He didn't say anything.
-
-That was how Eden knew it was bad.
-
-He sat with the letter in his head.
-
-Sealed doors.
-
-The next sitting.
-
-All the small things he had counted were about to be locked into one room.
-
-He went to the library after class.
-
-Not for books.
-
-For the hall plan.
-
-The old one was still in his pocket, folded small.
-
-He took it out at the back table and smoothed it flat.
-
-Lysette found him there.
-
-Of course she did.
-
-She sat down across from him without asking.
-
-"You're reading that again," she said.
+Felix tilted his head. "You're writing the hour too?"
 
 "Yes."
 
 "Why?"
 
-Eden folded the plan halfway.
+"Because people lie."
 
-"Class."
+Eden looked at the page. The hour sat there in Lysette's clean hand, a small black mark that made last night real in a way gossip did not.
 
-"That's not class."
+Felix tapped the edge of the bench. "Are you charging the Duke for the paper?"
 
-He didn't answer.
+Lysette did not pause this time. "No."
 
-Lysette looked at the folded edge.
+"That feels like a mistake."
 
-Her eyes were sharp.
+"The Duke does not pay for paper."
 
-She had seen enough of it.
+"He should. He has a whole house."
 
-"The upper hall," she said.
+Lysette finished the line, blotted the ink, and finally looked at Felix. "If you want me to charge him, bring me an invoice and a reason."
 
-Eden said nothing.
+Felix opened his mouth.
 
-Lysette leaned back.
+Closed it.
 
-"You're doing it again," she said.
-
-"Doing what?"
-
-"Carrying something alone."
-
-Eden looked at the table.
-
-The wood had names carved into it. Old ones. Dumb ones.
-
-He traced one with his thumb.
-
-"It's easier," he said.
-
-"For who?"
-
-"For everyone."
-
-Lysette's pencil tapped once.
-
-"That's what people say when they want to be noble," she said. "It usually means stupid."
+"That is fair," he admitted.
 
 Eden almost smiled.
 
-"Maybe," he said.
+Lysette's eyes moved to him. The smile died before it reached his face.
 
-She waited.
+She looked at the shoulder again, then at the way he held the sword. Her expression stayed hard. The question in it changed.
 
-He didn't give her more.
+"Did he see?" she asked.
 
-After a while she opened her notebook.
+Eden knew what she meant.
 
-The hour was there.
+Not Han. Not the crowd.
 
-The bell.
+Valerius.
 
-The count.
+He thought of the prince's voice. *No.* The clean certainty of it. The warning after.
 
-She turned the page.
+Eden said nothing.
 
-"Fine," she said.
+Lysette held his gaze for one beat longer. Then she nodded once, as if silence was also an answer worth recording.
 
-It was not fine.
+"Don't train hard," she said.
 
-But it was what she could do today.
+"That sounds like advice."
 
-Eden folded the plan and put it back in his pocket.
+"It is an instruction."
+
+Felix saluted with two fingers. "She is charging for advice too."
+
+"I heard that," Lysette said, without looking down.
+
+They left her to the next student.
+
+The yard had settled into drills by then. Wood on wood. Boots on sand. Instructors calling counts. The gossip had moved to the edges where it belonged. It was still there. Eden took a place at the back line and worked through the forms slowly, left-handed where he could, careful where he could not. Pain kept him honest.
+
+He took the forms one by one. Low guard. High cut. Turn. Step back. The movements he had learned to make small looked even smaller now because he had no choice. Every wide arc tugged at the wrapped shoulder. Every block sent a dull shock down his arm. He breathed through it and kept his feet light.
+
+Felix stayed beside him and made bad jokes under his breath until one of the instructors glared him into silence.
+
+"Your footwork is ugly," Felix whispered after.
+
+"Your whispering is ugly."
+
+"That hurt."
+
+"Good."
+
+The instructor called for partner drills. Eden took a step back from the line before habit could betray him.
+
+"I'll sit this one," he said.
+
+Felix looked at him. The joke faded just enough to show the worry under it.
+
+"Shoulder?"
+
+"Shoulder."
+
+Felix nodded and turned to pair with a second-year who looked like he regretted existing. Eden sat on the bench by the rack and watched the yard move. Wood struck wood. Sand kicked up. Boys shouted counts too loudly. It was all normal. It was all the same schoolyard it had been yesterday.
+
+Except yesterday he had let a prince's heir push him to the edge in front of witnesses and answered with something he should not have had.
+
+Valerius's words came back: *You were already there.*
+
+Eden looked down at his hands. He flexed the left one slowly. The fingers were fine. The shoulder was not. That was the trade he had made to keep the rest hidden.
+
+By midday the bruise had warmed into a steady burn and Eden had almost convinced himself the morning would pass without another crack.
+
+Then a runner came through the archway with a red ribbon on his sleeve.
+
+Hall messenger.
+
+The drills slowed. The runner spoke to Master Halden, handed over a sealed letter, and waited with his hands behind his back while Halden broke the wax.
+
+Halden read.
+
+His mouth tightened.
+
+He looked up, found Eden in the back line, and for a moment Eden thought the letter was about him.
+
+Then Halden's gaze moved on, over Felix, over the yard, over everyone.
+
+"Listen," Halden said.
+
+The yard went still.
+
+Halden held up the letter. "By order of the palace hall, the next Assembly sitting will be sealed, every door barred. Entry by list only. No one enters after the first bell."
+
+A murmur moved through the students.
 
 Sealed doors.
 
-He thought of the seam.
+Eden felt the words land in his body before his mind caught up. The hall. The sitting. The crowd packed into old stone, every door barred from inside. If something went wrong, there would be no easy way out. He had seen enough rooms turn bad to know that sealed was a word people used when they wanted to feel safe.
 
-Six stones from the corner.
+It usually meant the opposite.
 
-If doors were sealed, a seam mattered more.
+Felix leaned close, all the joke gone from his voice. "That's not good."
 
-Or less.
+"No," Eden said.
 
-He didn't know yet.
+Halden folded the letter. "Those assigned to hall duty will receive names before dusk. The rest of you will train as usual."
 
-That was the worst part.
+As usual.
 
-Valerius found him in the corridor later.
+The yard resumed around the words. Wood hit wood. Someone counted. Someone swore when they missed a step. The world went back to practice because practice was easier than thinking about locked doors and the reasons behind them.
 
-He was alone this time.
+Eden stood in the back line with his shoulder burning and the prince's warning still in his ears. *Do not do that in front of people who are less polite than me.*
 
-No cap smile. No crowd.
+He looked toward the walkway.
 
-"You're hurt," Valerius said.
+Lysette was writing again, head bent, pen moving, turning the morning into lines that would outlast the gossip.
 
-Eden kept walking.
+Valerius was at the fence, arms folded, watching nothing.
 
-"I'm fine."
+The hall had sent a letter. The next sitting would be sealed.
 
-"You're walking like my grandfather."
+Eden kept his face still.
 
-"Your grandfather is king."
-
-"Exactly. Bad example."
-
-Eden stopped.
-
-Valerius stopped too.
-
-The corridor was empty.
-
-"Why do you care?" Eden asked.
-
-Valerius looked at him.
-
-The easy mask slipped, just a little.
-
-"Because I lied for you," he said. "And because I don't like wasting lies."
-
-Eden held his gaze.
-
-"Then don't watch my feet," he said.
-
-Valerius laughed once.
-
-No humour in it.
-
-"Too late," he said.
-
-He walked away.
-
-Eden stood in the corridor.
-
-Three people now.
-
-Valerius. Lysette. Han.
-
-All looking.
-
-All seeing different pieces.
-
-He pressed his hand against the wrapped shoulder.
-
-The pain grounded him.
-
-He could still control what he said.
-
-He could still be boring.
-
-He could still be rank eight.
-
-He went to dinner.
-
-Felix saved him a seat.
-
-Rowan was telling a story about the duel that got less true every minute.
-
-"Then Eden flew," Rowan said.
-
-"I did not fly," Eden said.
-
-"You flew a little."
-
-"No."
-
-Clara said, "He walked."
-
-Rowan considered this.
-
-"Walking can be flying," he said.
-
-"No," Clara said.
-
-Lysette wrote something in her notebook.
-
-Felix leaned over. "What now?"
-
-"The hour," Lysette said.
-
-"Still?"
-
-"Still."
-
-Eden ate his bread.
-
-The table was loud.
-
-The letter was in his head.
-
-Sealed doors.
-
-He looked around the hall.
-
-Exits. Windows. The kitchen door.
-
-Old habit.
-
-Felix nudged him.
-
-"Stop counting," Felix said.
-
-Eden looked at him.
-
-Felix shrugged.
-
-"Eat," he said.
-
-Eden ate.
-
-For now, that was the only thing in front of him.
-
-After dinner he went back to his room.
-
-He took the hall plan out again.
-
-This time he looked at the doors.
-
-Main doors. Side doors. Service doors.
-
-Sealed meant barred. Bolted. Guarded.
-
-Sealed also meant trapped.
-
-If something went wrong inside, the people inside would have to wait.
-
-Waiting killed.
-
-He had seen it.
-
-He drew a small mark beside the seam on the plan.
-
-Just a dot.
-
-A dot no one else would understand.
-
-Then he lay back and stared at the ceiling.
-
-The shoulder throbbed.
-
-The room was quiet.
-
-Tomorrow there would be class and drills and people looking at him.
-
-He would be boring.
-
-He would be slow.
-
-He would limp in the right places.
-
-He closed his eyes.
-
-The letter's words stayed.
-
-*All doors will be sealed by order.*
-
-Good for control.
-
-Bad for escape.
-
-He would need to tell Okoru.
-
-He would need to tell Ysolde.
-
-Not everything.
-
-Enough.
-
-He slept badly.
-
-In the morning the bruise was worse and the story was still alive.
-
-He went to class anyway.
-
-Boring.
-
-That was the job.
-
-At break he found Ysolde by the records window.
-
-She was reading two papers at once.
-
-"Busy," he said.
-
-"Always."
-
-He put the folded hall plan on the desk.
-
-Ysolde looked at it.
-
-Then at him.
-
-"You're going to make my day worse," she said.
-
-"Maybe."
-
-She opened the plan.
-
-He pointed at the seam.
-
-"Upper hall," he said. "Six stones from the corner. Seven to the window."
-
-Ysolde's eyes narrowed.
-
-"Cut point?"
-
-"Maybe."
-
-"You're not sure."
-
-"I'm sure enough to mark it."
-
-She looked at the mark he had made.
-
-A small dot.
-
-"You and your dots," she said.
-
-"Do you want the dot or not?"
-
-She pulled the plan toward her.
-
-"I want the dot," she said.
-
-He told her about the letter.
-
-Sealed doors.
-
-Next sitting.
-
-Ysolde went very still.
-
-"Sealed," she repeated.
-
-"Yes."
-
-"By whose order?"
-
-"Hall order. Captain will assign."
-
-Ysolde tapped the plan once.
-
-"Sealed doors mean one way out," she said.
-
-"I know."
-
-"One way in, too."
-
-"Also bad."
-
-"Also good, if you control it."
-
-Eden looked at her.
-
-"Do we control it?"
-
-Ysolde didn't answer.
-
-That was answer enough.
-
-She folded the plan and put it under her papers.
-
-"I'll keep this," she said.
-
-"Everyone keeps my things."
-
-"That's because you leave them in useful places."
-
-Eden almost said it wasn't on purpose.
-
-It was sometimes.
-
-He left.
-
-In the yard, Rowan was trying to retell the duel again.
-
-This time Eden had jumped over Han's sword.
-
-"I didn't jump over anything," Eden said.
-
-Rowan looked disappointed.
-
-"Can I keep the jump?"
-
-"No."
-
-"Please."
-
-"No."
-
-Felix said, "Let him have the jump."
-
-"Do not help him."
-
-Felix helped him.
-
-By lunch the story had Eden jumping, spinning, and maybe flying.
-
-Eden ate in silence.
-
-Lysette watched him from across the table.
-
-"You're limping," she said.
-
-"No."
-
-"Yes."
-
-Felix looked under the table.
-
-"He's limping," Felix confirmed.
-
-"I hate both of you," Eden said.
-
-"No you don't," Felix said.
-
-He didn't.
-
-That was the annoying part.
-
-The day passed.
-
-Class. Drills. Stares.
-
-By evening the story had started to fade.
-
-A first-year asked him about the draw.
-
-Eden said, "It was loud."
-
-The first-year waited for more.
-
-There was no more.
-
-The boy left.
-
-Good.
-
-Eden sat on the dorm steps and watched the yard empty.
-
-The bruise hurt.
-
-The letter sat in his head.
-
-Sealed doors.
-
-He could survive a story.
-
-A sealed hall was harder.
-
-He went inside when the bell rang.
-
-The corridor was warm.
-
-Students laughed.
-
-Someone ran past with a book.
-
-Eden climbed the stairs slowly.
-
-His shoulder pulled with each step.
-
-He reached his room and sat on the bed.
-
-The hall plan was gone now. Ysolde had it.
-
-The dot was still in his head.
-
-Six stones from the corner.
-
-Seven to the window.
-
-Sealed doors.
-
-He lay back.
-
-The ceiling did not answer.
-
-He would have to be ready before the next sitting.
-
-Ready for a room with no easy way out.
-
-Ready for cups, badges, seams, and names.
-
-He closed his eyes.
-
-One thing at a time.
-
-Tomorrow was class.
-
-He could do class.
-
-He slept.
-
-The bruise woke him once in the night.
-
-He turned over and went back to sleep.
-
-Morning came too fast.
-
-It always did when he wanted just a little more sleep than he ever got.
-
-He got up anyway, washed his face, pulled on his coat, and went out into the cold morning air alone.
+He said nothing.

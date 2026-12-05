@@ -492,3 +492,7 @@ hook: threat | open: sealed doors next sitting; Han suspicion; House Merrow mark
 ## Ch 122 - Old Rules
 Mon 20 to Fri 31 Dec, PR 113. Year-end at Silverfell. Duke Argentine's comedy hides a veteran who notices Eden's night habits. Felix asks which of them is the act; Duke does not answer. Bell rings once when Duke laughs.
 hook: question | open: Duke Argentine noticed Eden's nights; sealed doors next sitting; Han/Valerius suspicion; House Merrow marked-cup scheme; upper-hall seam; inward-badge guard; Liora dream/Vesk doors; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker
+
+## Ch 123 - River Road
+Sat 1 to Mon 3 Jan, PR 114. Lake trip with Felix and Duke Argentine. Eden miscounts summer boats when Lysette was in one. Duke answers Eden's question about Liora with "Often." Duke asks if the counting-correcting girl is the one Eden writes about.
+hook: reveal | open: Duke knows Eden writes about Lysette; Liora memory; sealed doors next sitting; Han/Valerius suspicion; House Merrow marked-cup scheme; upper-hall seam; inward-badge guard; Vesk/doors; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker

@@ -520,3 +520,7 @@ hook: question | open: Rowan/Lysette unresolved; inward-badge shouters link; cla
 ## Ch 129 - Four Names
 Tue 11 Jan, PR 114. Gate sweep list has four names (Rowan listed three times). Group passes with wall formation. Steward reports three keys missing (service, side left, cellar). Seraphine stands nearer Felix.
 hook: threat | open: three missing keys (service/side/cellar); inward-badge shouters link; claimant identity; cellar crack under delegates table; weak bracket/service side; temporary servant; sealed doors; Han/Valerius suspicion; House Merrow marked-cup scheme; upper-hall seam; Vesk/doors; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker
+
+## Ch 130 - Pigeon
+Wed 12 Jan, PR 114. Missing keys investigated. Usher blames runner "Bram" who never existed (actually a grey pigeon). All six doors counted locked; keys still missing. Seraphine finds blank card with no number on bench.
+hook: reversal | open: three missing keys (service/side/cellar) possibly copied; blank no-number card; inward-badge network; claimant identity; cellar crack under delegates table; weak bracket/service side; temporary servant; sealed doors; Han/Valerius suspicion; House Merrow marked-cup scheme; upper-hall seam; Vesk/doors; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker

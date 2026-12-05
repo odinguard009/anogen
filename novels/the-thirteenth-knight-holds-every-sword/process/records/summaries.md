@@ -488,3 +488,7 @@ hook: question | open: Han's suspicion; House Merrow marked-cup scheme; upper-ha
 ## Ch 121 - Hour Mark
 Mon 20 Dec, PR 113. Draw rumors spread. Valerius reads Eden's feet as not luck. Lysette records the hour. Hall letter says next sitting doors will be sealed.
 hook: threat | open: sealed doors next sitting; Han suspicion; House Merrow marked-cup scheme; upper-hall seam; inward-badge guard; Liora dream/Vesk doors; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker
+
+## Ch 122 - Old Rules
+Mon 20 to Fri 31 Dec, PR 113. Year-end at Silverfell. Duke Argentine's comedy hides a veteran who notices Eden's night habits. Felix asks which of them is the act; Duke does not answer. Bell rings once when Duke laughs.
+hook: question | open: Duke Argentine noticed Eden's nights; sealed doors next sitting; Han/Valerius suspicion; House Merrow marked-cup scheme; upper-hall seam; inward-badge guard; Liora dream/Vesk doors; Merrow/Belozerov interest; poison/grey residue; recruiter; cork marker

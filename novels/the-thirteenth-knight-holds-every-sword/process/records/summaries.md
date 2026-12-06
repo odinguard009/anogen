@@ -224,3 +224,7 @@ hook: reveal | open: how Kell knows Eden's name; how deep the stone problem goes
 ## Ch 56 - Four Minutes
 Sun 14 Feb PR 113. On a covert Vigil job in the lamp-house district, Eden enters a back room where a Veil night clerk in a school blazer sells grey-seamed stones to an Ember terrorist. After a close fight, Eden kills the Veil, Vesk disables the terrorist, and Eden takes the ledger. The ledger shows a Rowan entry dated to the Silver Lists opening night; the watch bell gives three tones, not four.
 hook: question | open: why Rowan's name is in the ledger; what the Silver Lists date means; who marked the half-sun line | debts: none | knows: Eden and Vesk recover the ledger; Rowan name tied to Silver Lists opening date | first-use: none
+
+## Ch 57 - Four Notes
+Wed 17 Feb PR 113. Year Five takes the mana orb assessment. Eden tries to hold to rank 8, but the [mana orb] rings once, then gives extra notes; only he and the assessor catch a faint fourth. The assessor records eight but tests him again and keeps a private note. Lysette watches, confirms she heard four, and writes the hour.
+hook: reveal | open: what the assessor wrote privately; how much Lysette suspects; can Eden keep hiding | debts: none | knows: assessor and Lysette notice the extra/fourth note; Eden remains officially rank 8 | first-use: [mana orb]

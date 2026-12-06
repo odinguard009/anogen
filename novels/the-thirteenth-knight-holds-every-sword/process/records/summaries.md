@@ -347,3 +347,10 @@ hook: reversal | open: Eden vs Valerius duel; masked Wren threat still unresolve
 - Hald tracks a brown-coat dock man through his scope but does not fire after realizing it's the wrong man.
 - Felix counts eleven people Hald watched; a porter gives Eden Hald's name.
 - Eden notices an unmarked Solmarch-bound barge with covered cargo leaving as Hald disappears.
+
+## Ch 76 Sat-On Bread
+- hook: The barge carries a parade banner.
+- Eden and Felix watch the Solmarch barge at the docks and spot a Veil watcher among the workers.
+- The captain sells Eden a sat-on loaf as a roof tax; heat makes grey sweat leak from the barge canvas.
+- At night they see crew load/shift cargo: twelve crates and one false bottom in the hold.
+- The barge leaves for Solmarch carrying a rolled Founders' Day parade banner.

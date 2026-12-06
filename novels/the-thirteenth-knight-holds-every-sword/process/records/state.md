@@ -1,12 +1,12 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 75 (Mon 19 to Fri 23 Apr, PR 113) [arc 2]
+## After ch 76 (Sat 24 to Thu 29 Apr, PR 113 weekend) [arc 2]
 
-- Eden Wren (18): watched docks with Felix; identified roof shooter as Hald (name from porter); saw Hald spare wrong target and leave.
-- Felix Ashgrove (18): with Eden; counted 11 people Hald watched.
-- Hald (assassin/roof shooter): active at docks and likely Lanternhouse; feather hat, long gun; target unknown.
-- Solmarch barge: departed docks with covered unmarked cargo.
-- Open threads: Hald's right target; Solmarch route/cargo; Kell seam/stones; Lysette task force; king's second envelope.
+- Eden Wren (18): traced Solmarch barge with Felix; counted 12 crates and 1 false bottom; saw parade banner.
+- Felix Ashgrove (18): with Eden on dock watch.
+- Veil watcher (unknown): observed dock/barge and grey sweat, did not intervene.
+- Solmarch barge: departed at night with 12 crates, hidden compartment, grey-sweating stone signs, Founders' Day banner.
+- Open threads: Solmarch cargo/route; Founders' Day parade plan; Hald; Kell seam/stones; Lysette task force.
 
 ## Next
-- Ch 76 per arc-2 outline. Obey world-lock/canon, N12/N13, no info dump.
+- Ch 77 per arc-2 outline. Obey world-lock/canon, N12/N13, no info dump.

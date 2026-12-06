@@ -1,18 +1,17 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-﻿# State now
-Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 47 (Wed 27 Jan, PR 113) [arc 1 rewrite]
+## After ch 48 (Thu 28 Jan, PR 113) [arc 1 rewrite]
 
-- Eden Wren (18): held the barracks door, sent Felix in with a loaned shield, still fighting the breach.
-- Clara Morn: grey-touched Husk wound at side/shoulder; stopped the worst spread with [Wyl] but collapsed, alive.
-- Rowan Hale: stayed with Clara after she saved the conscript boy.
-- Felix Ashcroft: borrowed **[Thessa]** after three knocks, rescued Perrin and another cadet from the burning barracks; still holding the shield.
-- Lysette Hollen: pulling wounded to the step and holding the line.
-- Okoru: holding near stores with the wounded.
-- Perrin: rescued alive from the barracks.
-- Valerius Kade / Squad One: fighting in the yard.
-- Open threads: Clara's grey wound; barracks survivors/count; Felix's borrowed shield and questions; Mawgate breach still open.
+- Eden Wren (18): fought through the Mawgate breach and traded blows with Harrow; now facing Harrow holding a conscript boy hostage.
+- Clara Morn: wounded and kept at the kitchen step, still alive.
+- Rowan Hale: holding the line at the kitchen step.
+- Felix Ashcroft: fighting with borrowed [Thessa] and [Nera].
+- Lysette Hollen: firing on the line near Eden.
+- Okoru: holding the step with a pike.
+- Desmond Harrow: grafted Crown attacker, wounded but holding a conscript hostage.
+- Master Halvard Strent: seen calmly directing soldiers during the breach.
+- Valerius / camp officers: holding other lines.
+- Open threads: hostage at Harrow's hand; Strent's calm role; Clara's grey wound; camp breach still burning.
 
 ## Next
-- Ch 48 per arc-1 outline. Obey world-lock/canon, N12 worldbuilding, no info dump.
+- Ch 49 per arc-1 outline. Obey world-lock/canon, N12 worldbuilding, no info dump.

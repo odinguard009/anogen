@@ -340,3 +340,10 @@ hook: reversal | open: Eden vs Valerius duel; masked Wren threat still unresolve
 - She weighs duty against her suspicion that Eden is the person in the shadows and refuses to turn him into an easy target.
 - Lysette files the invitation without answering and keeps her own rule: do not become Mother's blade.
 - She hears news of a clean roof shot at Lanternhouse with the lock untouched.
+
+## Ch 75 Feather
+- hook: The docks hold a barge bound for Solmarch.
+- Eden and Felix watch Solmere docks after Lanternhouse rumor and spot a feather-hatted roof shooter named Hald.
+- Hald tracks a brown-coat dock man through his scope but does not fire after realizing it's the wrong man.
+- Felix counts eleven people Hald watched; a porter gives Eden Hald's name.
+- Eden notices an unmarked Solmarch-bound barge with covered cargo leaving as Hald disappears.

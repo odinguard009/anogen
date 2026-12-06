@@ -312,3 +312,10 @@ hook: reversal | open: Eden vs Valerius duel; masked Wren threat still unresolve
 - He pulls three unmarked crates through the black opening while a graft-seamed watchman notices and attacks.
 - Eden fights the watchman at the side door, blocks a match/stone risk, shuts the door, and hides the crates in alley shadow.
 - Captain Hollen (Lysette's mother) leads police through the front as the side is also searched, forcing Eden and Felix to stay hidden.
+
+## Ch 71 Two Raids
+- hook: A dead runner/watchman is found with a grey seam inside his arm.
+- Police raid Kell warehouse from front while Eden/Felix hide in alley with stolen crates.
+- Eden slips back inside through [Shadow Step] threshold, hides under cellar stair as police search, and avoids the bursting crate that burns a clerk's hand.
+- Felix uses [Long Trail] (first use) to mark the fleeing watchman; the arrow follows around the corner and pins him.
+- Eden steals more evidence and escapes unseen; the captured watchman dies and reveals a grey seam inside his arm.

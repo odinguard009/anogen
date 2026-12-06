@@ -361,3 +361,10 @@ hook: reversal | open: Eden vs Valerius duel; masked Wren threat still unresolve
 - Seraphine practices Mischief swaps (teachers' hats twice, lunch boxes) and Eden thinks of a hall with many doors.
 - Rowan gets his mended sleeve back from Clara (R1 beat) while Felix's group-sing fails except Rowan.
 - The old iron bell rings for a cracked stone in the school cellar.
+
+## Ch 78 Empty Bracket
+- hook: Hald opens a Lanternhouse safe with one shot.
+- A cracked mana stone in the school cellar sweats grey and threatens to ignite near wool socks.
+- Eden, Rowan, and Felix struggle to control the stone; Eden uses [Shadow Step] through a barrel shadow to remove it.
+- A guard falls on the stairs; Clara uses [Green Cradle] (first use) to cradle and stabilize him for healing.
+- The school blames the Thirteenth after the grounds man finds an empty bracket; news arrives of a Lanternhouse safe opened by one shot.

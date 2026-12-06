@@ -92,7 +92,13 @@ Box twelve.
 
 The last truck's place.
 
-The shade there covered the rear wheels.
+The shade there would cover the rear wheels.
+
+Box one.
+
+The first truck's place.
+
+A banner shadow cut across the front corner.
 
 Good.
 
@@ -568,13 +574,13 @@ He scanned the bridge road.
 
 There.
 
-The last truck came late.
+The first truck came in heavy.
 
 Bigger.
 Heavier.
 Covered in a dark blue banner.
 
-It rolled toward box twelve.
+It rolled toward box one.
 
 The crowd clapped harder.
 
@@ -707,7 +713,7 @@ Eden did not move.
 
 He kept his eyes on the truck.
 
-The last truck rolled into box twelve.
+The first truck rolled into box one.
 
 It slowed.
 
@@ -759,8 +765,8 @@ Not a parade stop.
 
 A drop point.
 
-The last truck.
-The late truck.
+The first truck.
+The lead truck.
 The heavy one.
 
 One more.
@@ -833,7 +839,7 @@ Flowers.
 
 A perfect cover.
 
-The wrong truck sat in the wrong place.
+The first truck sat in the wrong place.
 
 And Eden was the only one on the roof who had come for it.
 

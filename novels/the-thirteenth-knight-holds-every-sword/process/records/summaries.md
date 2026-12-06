@@ -424,4 +424,4 @@ hook: reversal | open: Eden vs Valerius duel; masked Wren threat still unresolve
 - Rowan-Clara R1: Clara sews Rowan's loose festival-coat button without being asked.
 - Felix-Seraphine F1: Felix counts Seraphine's ribbon swaps aloud and she lets him.
 - Eden watches from roof (Inead shut); fake Vigil figure appears, crowd cheers, drops fake cards.
-- Last truck (#12, dark blue banner) stops at wrong spot; Eden sees a box handed off under cover.
+- First truck (dark blue banner, box 1) stops at wrong spot; Eden sees a box handed off under cover.

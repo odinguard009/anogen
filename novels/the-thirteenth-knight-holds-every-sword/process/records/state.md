@@ -6,7 +6,7 @@ Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situ
 - Felix Ashgrove (18): with Eden/Seraphine; ribbon swap count beat.
 - Rowan Tallis (18)/Clara Belmont (18): button-sewing beat.
 - Seraphine Aurenmark (18): ribbon swaps in crowd.
-- Last truck (#12): stopped at box 12 under dark blue banner; box transferred to limping man.
+- First truck (#1): stopped at box 1 under dark blue banner; box transferred to limping man.
 - Open threads: emergency powers; fake cards/fake openings; Hald secret; Kell/Volkhovar route; "one more"; stopped truck/box.
 
 ## Next

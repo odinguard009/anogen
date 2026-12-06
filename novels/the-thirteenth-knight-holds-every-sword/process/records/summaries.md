@@ -389,3 +389,10 @@ hook: reversal | open: Eden vs Valerius duel; masked Wren threat still unresolve
 - Fake black openings (not Eden's) appear; crowd thanks the Thirteenth while real fire still burns.
 - Eden and Felix find fake chalked stone/lantern setup in alley; Eden fails to catch one fake.
 - Eden decides to empty Kell's trucks instead of chasing fakes; police sweep reaches school gate.
+
+## Ch 82 Cat in Writing
+- hook: The police asks for emergency powers.
+- City police sweep the school; Rowan and Seraphine are questioned.
+- Lysette confirms Rowan/Seraphine but leaves Eden out of her report; her mother sees the light-shaped gap in her notes.
+- Lysette's mother calls her to office after class and presses her on the missing name.
+- Police seek emergency city-wide powers (curfew/search/sweep).

@@ -1,16 +1,14 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 50 (Fri 29 Jan, PR 113) [arc 1 rewrite]
+## After ch 51 (Mon 8 Feb, PR 113) [arc 2 rewrite]
 
-- Eden Wren (18): helped close the Mawgate tunnel, shaken by Harrow's "Liora's boy" message, wants to be seen by Lysette and fears it.
-- Clara Morn: alive, wounded, recovering at camp.
-- Rowan Hale: stayed close to Clara.
-- Felix Ashcroft: kept borrowed [Thessa] for now; admitted he saw Eden stop Harrow and chose trust.
-- Lysette Hollen: knows the replay showed white light; avoided naming it.
-- Okoru: alive, helped hold and close out the aftermath.
-- Perrin / conscript boy: alive.
-- Master Halvard Strent: present in camp aftermath, calm and clean.
-- Open threads: Lysette's next move; Tailor/Strent link to Liora's boy; Clara's recovery; post-breach camp politics.
+- Eden Wren (19 soon): back at academy, rank 8 cover intact; carrying the Tailor/Liora message and Lysette's scarf.
+- Lysette Hollen: distant, has not spoken about replay; noticed dock stamp on cheap stone offer.
+- Felix Ashcroft: back at school with Eden; still close.
+- Clara Morn: healing, back at school.
+- Rowan Hale: back at school.
+- Ysolde: buried Harrow's message from the official report.
+- Open threads: cheap stone offer/dock stamp; Lysette's replay; Tailor's "Liora's boy" message.
 
 ## Next
-- Ch 51 per arc-2 outline. Obey world-lock/canon, N12 worldbuilding, no info dump.
+- Ch 52 per arc-2 outline. Obey world-lock/canon, N12 worldbuilding, no info dump.

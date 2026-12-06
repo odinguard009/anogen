@@ -291,3 +291,10 @@ hook: reversal | open: Eden vs Valerius duel; masked Wren threat still unresolve
 - Valerius publicly demands a rematch with Eden; Eden refuses in front of the crowd.
 - The crowd turns against Eden as the quiet/arrogant boy while Valerius takes the cup and the praise.
 - Leaving the yard, Eden spots Kell's men measuring the Founders' Day parade route and marking the road.
+
+## Ch 68 Almonds
+- hook: A Vigil order opens on Kell's warehouse.
+- Ysolde shows Eden and Felix the ledgers: tournament profit, Kell donations spread across factions, and Iron Faction war-budget spending.
+- Eden connects Kell's donations, parade-route measuring, and lamp-stone/card incidents as one plan around Founders' Day.
+- Ysolde gives Eden a Vigil observation order for Kell's warehouse that night.
+- Eden and Felix leave planning to watch the warehouse without telling Rowan/Clara yet.

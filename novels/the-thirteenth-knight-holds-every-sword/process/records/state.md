@@ -1,12 +1,13 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 67 (Wed 24 Mar, PR 113) [arc 2]
+## After ch 68 (Thu 25 to Sun 28 Mar, PR 113 weekend) [arc 2]
 
-- Eden Wren (18): publicly refused Valerius's rematch demand; crowd turned against him. Saw Kell's men measuring Founders' Day parade route at bridge-arch 9.
-- Valerius Aurenmark (18): won final/cup; humiliated by trophy prank and by Eden's refusal; contempt toward Eden.
-- Rowan/Clara/Felix/Lysette: present in crowd/exit; Rowan-Clara strain still unresolved.
-- Kell's men: measuring parade route (Founders' Day) with cord/chalk/book.
-- Open threads: Founders' Day threat; Kell plot; Valerius hostility; Thirteenth blame; Lysette's mother wants to see Eden.
+- Eden Wren (18): reviewed Kell ledgers with Ysolde; received Vigil observation order for Kell warehouse tonight.
+- Ysolde Lisle (38): showed donation/war-budget evidence; warned Eden not to be seen.
+- Felix Ashgrove (18): with Eden; knows about warehouse watch plan.
+- Rowan/Clara: not told yet.
+- Kell thread: donations to both factions, Iron Faction war budget/route review, warehouse under Vigil observation.
+- Open threads: warehouse watch tonight; Founders' Day route danger; Valerius hostility; Lysette's mother wants to see Eden.
 
 ## Next
-- Ch 68 per arc-2 outline. Obey world-lock/canon, N12/N13, no info dump.
+- Ch 69 per arc-2 outline. Obey world-lock/canon, N12/N13, no info dump.

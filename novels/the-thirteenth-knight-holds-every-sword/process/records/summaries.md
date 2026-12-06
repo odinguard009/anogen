@@ -240,3 +240,11 @@ hook: question | open: who entered masked Wren; what is hidden in false bottom; 
 ## Ch 60 - Banner Shadows
 Wed 10 Mar PR 113. The Silver Lists tournament opens. Rowan wins loudly, Seraphine jokes, Lysette runs forms. Eden wins quietly by reading banner shadows, but draws attention. Seraphine notices Eden looking at Lysette. Valerius publicly demands a duel; the crowd cheers for the wrong man, and Eden steps in.
 hook: reversal | open: Eden vs Valerius duel; masked Wren threat still unresolved | debts: none | knows: Seraphine notices Eden's look at Lysette; Valerius challenges Eden publicly | first-use: none
+
+## Ch 61 Lucky Step
+- hook: Brenner drives Eden toward the flag pole line, and the crowd thinks the winning step is luck.
+- Eden Wren wins a junior-tournament match against bigger upper-year Brenner as Rowan, Clara, and Lysette watch.
+- Brenner presses hard with heavy cuts, shoves, and a rush to the chalk line; Eden gives ground, reads banner shadow/footing, and lands clean touches.
+- The judge awards point and match to Eden; crowd and judge call it luck.
+- Ambrose Kell watches from the gallery, marks Eden as worth moving ("one more"), then leaves.
+- Seraphine passes briefly and drops a paper fan on Eden's head; Lysette records the result.

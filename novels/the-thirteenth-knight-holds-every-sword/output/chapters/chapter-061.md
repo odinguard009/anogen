@@ -4,7 +4,9 @@
 
 The junior ring was loud before the first bell.
 
-Eden stood at the rope with a wooden sword in his hand and chalk under his boots. The arena banners snapped above the north flag pole. An east mana lamp burned pale against the morning sun. Beyond the rope, the crowd pressed close, faces bright, voices already choosing winners.
+Eden stood at the rope with a wooden sword in his hand and chalk under his boots, dark-brown hair tied back and coat sleeves rolled to his forearms. The arena banners snapped above the north flag pole. An east mana lamp burned pale against the morning sun.
+
+Beyond the rope, the crowd pressed close, faces bright, voices already choosing winners. The sand in the ring was dry and kicked up at every step. A rack of practice blades stood by the judge table, wood worn smooth by older hands.
 
 It was Saturday, and the Silver Lists tournament had made the whole school forget breakfast.
 
@@ -90,7 +92,19 @@ He dropped it.
 
 The crowd noise rose.
 
-Brenner moved first. He cut down at Eden's shoulder. Eden slid back. He tapped the blade aside. Brenner pressed in. He cut at Eden's ribs. Eden blocked it. He cut at Eden's thigh. Eden stepped away. Brenner shoved him with one shoulder. Eden turned with the shove. He kept his feet. The crowd made a sound. Brenner smiled wider. He thought Eden was scrambling. Eden let him think it. Brenner drove him back across the chalk. He cut high. Eden parried. He cut low. Eden parried. He cut high again. Eden caught the blade and pushed it off. The wooden swords rang. The force ran up Eden's arms. Brenner was strong. He used it. He slammed his shoulder into Eden. Eden slid back two steps. Brenner swung at his head. Eden ducked. Brenner cut at his side. Eden blocked. Brenner hooked the blade down. Eden twisted free. Brenner kicked sand at his feet. Eden hopped back. The crowd laughed. Brenner charged. Eden gave ground. He stepped left. Brenner followed. He stepped right. Brenner followed. Brenner forced him toward the north flag pole. The rope crowd shouted. Eden's heel touched the chalk line. Brenner saw it. He lunged. The point came for Eden's chest. Eden shifted his weight. The east mana lamp threw the flag shadow across the sand. The shadow moved. A dark line slid as the banner snapped. Eden took one step into it. Just one. Brenner's blade passed where Eden had been. The boy's eyes widened. Eden tapped Brenner's sleeve. He turned away. Brenner swung backhand. Eden ducked. Brenner's blade hit the flag pole. Wood cracked.
+Brenner moved first. He cut down at Eden's shoulder. Eden slid back. He tapped the blade aside. Brenner pressed in. He cut at Eden's ribs. Eden blocked it. He cut at Eden's thigh. Eden stepped away. Brenner shoved him with one shoulder.
+
+Eden turned with the shove. He kept his feet. The crowd made a sound. Brenner smiled wider. He thought Eden was scrambling. Eden let him think it. Brenner drove him back across the chalk. He cut high. Eden parried. He cut low. Eden parried.
+
+He cut high again. Eden caught the blade and pushed it off. The wooden swords rang. The force ran up Eden's arms. Brenner was strong. He used it. He slammed his shoulder into Eden. Eden slid back two steps. Brenner swung at his head.
+
+Eden ducked. Brenner cut at his side. Eden blocked. Brenner hooked the blade down. Eden twisted free. Brenner kicked sand at his feet. Eden hopped back. The crowd laughed. Brenner charged. Eden gave ground. He stepped left. Brenner followed. He stepped right. Brenner followed.
+
+Brenner forced him toward the north flag pole. The rope crowd shouted. Eden's heel touched the chalk line. Brenner saw it. He lunged. The point came for Eden's chest. Eden shifted his weight. The east mana lamp threw the flag shadow across the sand.
+
+The shadow moved. A dark line slid as the banner snapped. Eden took one step into it. Just one. Brenner's blade passed where Eden had been. The boy's eyes widened. Eden tapped Brenner's sleeve. He turned away. Brenner swung backhand. Eden ducked.
+
+Brenner's blade hit the flag pole. Wood cracked.
 
 The crowd gasped. Brenner yanked the blade free. He came again, angry now. He cut high. Eden blocked. He cut low. Eden stepped back. He cut across. Eden caught the strike. He let it slide off. Brenner thrust at his chest. Eden knocked the point aside. Brenner swung at his legs. Eden jumped the strike. Brenner slashed at his shoulder. Eden parried hard. Brenner pressed in. He struck Eden's blade again. He struck again. He struck a third time. Eden gave ground each time. The crowd heard the wood crack. Brenner tried to trap the sword. Eden let the blade slide free. Brenner punched with his empty hand. Eden turned his head. The fist brushed past.
 
@@ -337,3 +351,9 @@ Eden did not look up.
 He did not need to.
 
 He could feel when a man like that was counting.
+
+The chalk line at his boot was scuffed half away. He rubbed his thumb once over the sword grip and kept his face plain.
+
+The wooden blade still hummed in his hands from the last hit.
+
+He let out a slow breath and lowered it.

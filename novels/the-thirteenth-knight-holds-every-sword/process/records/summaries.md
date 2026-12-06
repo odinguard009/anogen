@@ -236,3 +236,7 @@ hook: threat | open: Kell's stones entering academy supply; who will notice the 
 ## Ch 59 - False Bottom
 Thu 4 Mar PR 113. Eden, Vesk, and Mirelle watch a Lanternhouse barge at the docks and confirm grey-seamed stones, a grafted dock worker, and Hush smell. Felix uses [Trail] to detect a false bottom in the front crate stack; Eden marks the route and crate. At school, the Silver Lists tournament board includes a masked "Wren" entry, tying back to the ledger date.
 hook: question | open: who entered masked Wren; what is hidden in false bottom; Hush link to stones | debts: none | knows: Eden team confirms bad stones/false bottom/Hush trace; masked Wren appears on tournament list | first-use: [Trail]
+
+## Ch 60 - Banner Shadows
+Wed 10 Mar PR 113. The Silver Lists tournament opens. Rowan wins loudly, Seraphine jokes, Lysette runs forms. Eden wins quietly by reading banner shadows, but draws attention. Seraphine notices Eden looking at Lysette. Valerius publicly demands a duel; the crowd cheers for the wrong man, and Eden steps in.
+hook: reversal | open: Eden vs Valerius duel; masked Wren threat still unresolved | debts: none | knows: Seraphine notices Eden's look at Lysette; Valerius challenges Eden publicly | first-use: none

@@ -6,7 +6,7 @@ The squad worked the east stores on Sunday morning.
 
 Crates came in from the road. Blankets went out. A sergeant read numbers from a clipboard while Felix stacked boxes and Clara checked the medical shelf and Rowan carried what he was told to carry. Eden counted the crates and wrote the count on the wall board.
 
-Lysette, her platinum-white braid slipping over one shoulder, was at the far end of the stores, checking a list. She did not look at him. She had not looked at him for two days.
+Lysette, her silver braid slipping over one shoulder, was at the far end of the stores, checking a list. She did not look at him. She had not looked at him for two days.
 
 Rowan, broad-shouldered with messy light-brown hair, came over with a box on his shoulder. He set it down and wiped his face.
 
@@ -17,7 +17,7 @@ Felix, lean and quick-eyed, stacked boxes along the wall. Clara sorted bandages 
 The chalk broke. He picked up the small piece and kept writing.
 "Why does Lysette hate you?" he asked.
 
-Eden looked at the box. "She does not."
+Eden , dark hair shadowing his calm face, looked at the box. "She does not."
 
 "She does. She gave you the small blanket and the thin coat and the worst post. She wrote three lines about you in her book."
 

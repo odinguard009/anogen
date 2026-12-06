@@ -8,7 +8,7 @@ A stone board floated in the dark. Chalk lines moved across it by themselves, ne
 
 "Again," the voice said.
 
-Eden looked down.
+Eden , tall and straight-backed, looked down.
 
 In the dream he was holding a sword he did not remember picking up. His hands were older. His shoulders hurt.
 
@@ -102,7 +102,7 @@ He folded the timetable and put it in his pocket.
 
 "Thank you," he said.
 
-Lysette, with her pale braid and watchful eyes, nodded once, satisfied.
+Lysette, with her silver braid and watchful eyes, nodded once, satisfied.
 
 "Breakfast," she said. "Then class. Move."
 

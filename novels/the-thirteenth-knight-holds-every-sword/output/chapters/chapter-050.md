@@ -6,7 +6,7 @@ Morning came in grey.
 
 The fire in the yard had burned down to smoke and black wood. Snow fell through it and melted before it touched the ground.
 
-Eden stood by the kitchen step and counted.
+Eden , dark-brown hair falling over his brow, stood by the kitchen step and counted.
 
 Not aloud.
 
@@ -288,7 +288,7 @@ He stayed close anyway.
 
 Okoru sat with her back to the wall and cleaned her pike with a rag. Felix had the shield beside him again. He kept touching the strap, then stopping, then touching it again.
 
-Lysette, with her pale braid and watchful eyes, sat down last.
+Lysette, with her silver braid and watchful eyes, sat down last.
 
 She did not sit near Eden.
 

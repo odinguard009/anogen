@@ -28,7 +28,7 @@ Soldiers came out of tents with swords, pikes, rifles, and no boots. Cadets ran 
 
 "Kitchen step!" he shouted. "Get the wounded to the kitchen step!"
 
-Lysette, her platinum-white braid slipping over one shoulder, was already there, blood on her sleeve, dragging a cadet by the collar. Okoru stood above her on the step with a pike taken from a dead guard. Rowan had Clara behind him, one arm around her while she tried to stand.
+Lysette, her silver braid slipping over one shoulder, was already there, blood on her sleeve, dragging a cadet by the collar. Okoru stood above her on the step with a pike taken from a dead guard. Rowan had Clara behind him, one arm around her while she tried to stand.
 
 Felix, lean with dark messy hair, came out of the smoke with [Thessa] on his arm and the wounded cadet from the barracks behind him.
 
@@ -88,7 +88,7 @@ More came.
 
 The seam kept giving them up.
 
-Eden looked at the burning supply tent beside the lane. Its canvas had collapsed on one side. Fire climbed the pole. The tent's shadow jumped and stretched across the snow as the flames moved.
+Eden , tall in his plain coat, looked at the burning supply tent beside the lane. Its canvas had collapsed on one side. Fire climbed the pole. The tent's shadow jumped and stretched across the snow as the flames moved.
 
 A moving shadow.
 

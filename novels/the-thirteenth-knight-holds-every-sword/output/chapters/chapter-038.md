@@ -6,7 +6,7 @@ The night fire was built in the old watchtower yard.
 
 It was Friday, and the wall was quiet, and the squad had three hours off the roster. Rowan had gathered wood from the stores. Clara had brought bread and a pot of something warm. Felix had brought a blanket and his napkin full of jokes. Seraphine, pale-gold hair tied with a red ribbon, had brought her red box, though she did not open it. Lysette had brought her notebook, which she did not open either.
 
-Eden sat on a stone bench with the fire in front of him. The flames were small and orange. They threw light on the tower wall and the faces of the five people around them.
+Eden , tall in his plain coat, sat on a stone bench with the fire in front of him. The flames were small and orange. They threw light on the tower wall and the faces of the five people around them.
 
 The cold was outside the circle. Inside, it was warm.
 
@@ -92,7 +92,7 @@ She turned a page of her notebook with her thumb.
 Clara, slight-built with careful hands, put her hand on the bench beside Lysette, not quite touching her.
 
 "Then he stopped writing," Lysette said.
-Lysette, with her pale braid and watchful eyes, turned her notebook over in her hands.
+Lysette, with her silver braid and watchful eyes, turned her notebook over in her hands.
 
 "Then the Crown said he was a traitor. They said he had done treason. My father would not explain it. My mother said we would pretend it was not true. And Corentin... he could not dance."
 

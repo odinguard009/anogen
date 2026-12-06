@@ -32,7 +32,7 @@ Rowan, broad-shouldered with messy light-brown hair, came in with a bandage on h
 
 "Good stories get better with telling."
 
-Lysette, her platinum-white braid slipping over one shoulder, turned a page of her notebook. She had not eaten anything.
+Lysette, her silver braid slipping over one shoulder, turned a page of her notebook. She had not eaten anything.
 
 The police column was on the second page. It was short. It said that the police inquiry into the Ball night was open, and that the Crown Police would not comment. Under that, in smaller type, was a line about an old case.
 

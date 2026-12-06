@@ -2,10 +2,10 @@
 
 > "The roof is not a room. That is why it is honest." - Eden's rule
 
-Lysette, with her pale braid and watchful eyes, came up through the roof hatch shaking.
+Lysette, with her silver braid and watchful eyes, came up through the roof hatch shaking.
 
 Below her in the stairwell, a guard called up something she did not answer. Her boots slipped once on the hatch ladder. She caught herself and kept climbing.
-Eden stood by the apple tree in his dark coat. The smoke from the atrium still hung over the east side of the building. The band below had started again. The music came up through the glass in a low, broken line.
+Eden , upright and quiet, dark-brown hair still damp, stood by the apple tree in his dark coat. The smoke from the atrium still hung over the east side of the building. The band below had started again. The music came up through the glass in a low, broken line.
 
 Eden could see the atrium floor through the glass. Guards moved among the guests. The bandstand had been righted. The chandelier gap was a dark circle in the ceiling that nobody looked at. A woman in a gold dress was being helped to a chair.
 

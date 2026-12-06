@@ -6,6 +6,8 @@ Eden was on the roof.
 
 He had not planned to sleep there. He had only climbed up before dawn, when the dorm halls were still dark and the yard lamps were turning off one by one. The roof door had a warning sign and a rusty latch. The latch gave if you lifted it first. He had learned that in his first year at Hallowcrest, the knight academy where he had spent five years, and never forgotten.
 
+He was tall for his age, dark-brown hair flat from sleep, his school coat buttoned neat over a body that looked slim until he moved. His gold eyes stayed half-lidded in the morning light.
+
 Then he had lain down in the grass to rest his eyes.
 
 Now he was somewhere else.
@@ -58,7 +60,7 @@ He turned his head.
 
 A girl sat on the low stone bench near the apple tree.
 
-She wore the academy uniform the way the rule book probably imagined it. Dark jacket buttoned. White shirt clean. Pleated skirt straight. A black ribbon at her collar. Her brown hair was pinned back so neatly it made his own sleep-messed hair feel like an insult. A notebook lay open on her knee, and a small trowel rested beside her shoe.
+She wore the academy uniform the way the rule book probably imagined it. Dark jacket buttoned. White shirt clean. Pleated skirt straight. A black ribbon at her collar. Her long silver hair was pinned back with one thin braid across the top of her head, neat enough to make his own sleep-messed dark-brown hair feel like an insult. A worn notebook lay open on her knee, and a small dirt-stained trowel rested beside her shoe.
 
 He recognized Lysette Hollen, a fifth-year student he knew from committee duty.
 
@@ -120,7 +122,7 @@ She stared at him as if waiting for a better excuse. When none came, she looked 
 
 Eden held out the handkerchief.
 
-Lysette, white-haired and straight-backed, looked at it.
+Lysette, silver-haired and straight-backed, looked at it.
 
 Then at him.
 

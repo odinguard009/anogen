@@ -4,7 +4,7 @@
 
 The group list went up after breakfast.
 
-Eden stood with the others under the notice board in the west hall. The paper was new. The ink was still sharp.
+Eden , upright and quiet, dark-brown hair still damp, stood with the others under the notice board in the west hall. The paper was new. The ink was still sharp.
 
 Students crowded around the other lists. The first list was a line of names Eden did not know. The fourth had two duelists and a mender. People pointed and argued about who had been placed where. The board had been wiped clean over summer, and every squad on it looked important.
 
@@ -50,7 +50,7 @@ Rowan pointed at the paper. "We should have a name."
 
 "A longer one with dawn in it."
 
-Lysette, her platinum-white braid slipping over one shoulder, turned. "I am not writing that in my book."
+Lysette, her silver braid slipping over one shoulder, turned. "I am not writing that in my book."
 
 She wrote Squad Nine instead.
 

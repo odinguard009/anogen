@@ -6,7 +6,7 @@ The second duel began at the same yard, one hour later.
 
 The crowd was bigger now. Word had gone through the school that the prince had asked again. Students filled the wall and the steps. Some had brought bread. Rowan, big-framed and warm-eyed, was there with Clara. Felix stood near the gate with his arms crossed.
 
-Eden took the practice lance from the rack. The same cracked shaft. He had not replaced it. The crack was a fact he knew.
+Eden , his dark-eyed gaze flat, took the practice lance from the rack. The same cracked shaft. He had not replaced it. The crack was a fact he knew.
 
 Valerius, neat-haired and rigid-backed, stood north of the line. Eden stood south. The judges took their bench again. Okoru, one-armed and broad, returned to the west wall. This time she did not chew.
 
@@ -121,7 +121,7 @@ Okoru picked her clipboard back up. She looked at Eden for one beat, then wrote 
 
 He walked off the yard.
 
-Lysette, with her pale braid and watchful eyes, came down from the wall with a roll of bandage in her hand. She did not ask if he was hurt. She took his right hand and looked at the knuckles.
+Lysette, with her silver braid and watchful eyes, came down from the wall with a roll of bandage in her hand. She did not ask if he was hurt. She took his right hand and looked at the knuckles.
 
 "Sit," she said.
 

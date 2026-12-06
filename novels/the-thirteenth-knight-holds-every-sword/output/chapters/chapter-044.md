@@ -214,7 +214,7 @@ Dorn pointed at the dark. "Move."
 
 They went in.
 
-Lysette, with her pale braid and watchful eyes, took point with a hand lamp. Rowan behind her with shield and short sword. Clara in the middle with the kit box. Felix behind Clara, [Nera] in its case on his back, listening. Eden behind Felix. Seraphine at the rear, complaining under her breath about tunnels, rats, and men who gave orders before breakfast.
+Lysette, with her silver braid and watchful eyes, took point with a hand lamp. Rowan behind her with shield and short sword. Clara in the middle with the kit box. Felix behind Clara, [Nera] in its case on his back, listening. Eden behind Felix. Seraphine at the rear, complaining under her breath about tunnels, rats, and men who gave orders before breakfast.
 
 The tunnel took them under the wall stores and then lower. The air changed. Less lamp oil. More damp stone. The mana lights got farther apart.
 

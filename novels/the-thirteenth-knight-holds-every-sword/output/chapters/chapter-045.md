@@ -6,7 +6,7 @@ Not loud. Just the broken lullaby under his breath, the same wrong note in the s
 
 Night had settled over the camp, but the yard was still busy. Men carried bread sacks past the tents while conscripts beat frost from the ropes. The mana lamps on the store posts burned low under their iron hoods, and one flickered where the stone inside had cooled unevenly.
 
-Eden stood by the oil racks and watched the man work.
+Eden , dark-brown hair pushed back from his forehead, stood by the oil racks and watched the man work.
 
 "Evening, cadet," he said.
 
@@ -114,7 +114,7 @@ He twisted the blade and ripped it free. The Veil staggered back. Eden followed 
 
 Around them the camp was shouting now. Soldiers running. Dorn's voice cutting through the yard.
 
-Lysette, her platinum-white braid slipping over one shoulder, was there.
+Lysette, her silver braid slipping over one shoulder, was there.
 
 She had come from the officer line with her pistol in both hands, face white, eyes fixed on the thing in the groundskeeper's coat.
 

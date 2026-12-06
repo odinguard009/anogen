@@ -8,11 +8,11 @@ The Ball was the last great event of the year, and the whole academy felt it. Te
 
 Eden had been at Hallowcrest for five years. He had seen four Balls from the roof. From up there, the east hall had glowed like a paper box, and music had come up through the stone. He had never gone inside.
 
-Lysette, her platinum-white braid slipping over one shoulder, had gone every year. He had seen her through the east hall windows: a straight figure in a dark dress, standing by the punch table with her hands folded. She always left before the last dance. He had never thought about why.
+Lysette, her silver braid slipping over one shoulder, had gone every year. He had seen her through the east hall windows: a straight figure in a dark dress, standing by the punch table with her hands folded. She always left before the last dance. He had never thought about why.
 
 Red-and-gold ribbons appeared on the notice boards. A work crew raised a lantern frame over the west hall door. The dining hall served tiny cakes with gold sugar on them, and first-years fought over the ones shaped like stars. Every corridor had a poster with the same gold lantern and the same date.
 
-Eden walked through it with his hands in his pockets.
+Eden , his dark-brown hair neat and his coat buttoned, walked through it with his hands in his pockets.
 
 At lunch, Seraphine sat down across from him and put her chin on her hand.
 

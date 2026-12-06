@@ -4,7 +4,7 @@
 
 The Undercroft, the stone drill hall Eden knew from three years of practice, was cold at eight in the morning.
 
-Eden stood at the south gate with Felix. Stone passages ran left and right of them. The walls were wet, and the lamps were set low so the constructs could not see too far.
+Eden , dark-brown hair pushed back from his forehead, stood at the south gate with Felix. Stone passages ran left and right of them. The walls were wet, and the lamps were set low so the constructs could not see too far.
 
 Felix checked his rifle [Nera], which Eden knew from drill, and put it back in his panther's shadow. "No live rounds in the Undercroft."
 
@@ -36,7 +36,7 @@ Lysette drew [Rill] and [Tesk], the two short pistols she used one after the oth
 
 The construct swung.
 
-Lysette, with her pale braid and watchful eyes, stepped left. The blade struck stone. Chips flew. She fired [Rill] once at the right arm. The slug hit the joint and the arm dropped.
+Lysette, with her silver braid and watchful eyes, stepped left. The blade struck stone. Chips flew. She fired [Rill] once at the right arm. The slug hit the joint and the arm dropped.
 
 The construct stomped. The floor shook. Lysette jumped over the crack that opened under her boot. She landed inside the circle and turned.
 

@@ -8,7 +8,7 @@ Eden did not see the desk. He saw the boy carrying the folder.
 
 The boy came out of the office with ink on his fingers and the lamp-stone firm's mark on the cover. He walked fast, like someone who had been told not to read what he was holding.
 
-Eden watched him pass.
+Eden , tall and straight-backed, watched him pass.
 
 Felix watched Eden watching.
 
@@ -226,7 +226,7 @@ Rowan looked sick. "In the school?"
 
 Clara folded her arms around herself.
 
-Eden stood.
+Eden, dark-brown hair tied back from his eyes, stood.
 
 He thought of the neat contract. The cheap price. The smiling stamp.
 

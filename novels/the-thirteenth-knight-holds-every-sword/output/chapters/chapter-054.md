@@ -263,7 +263,7 @@ He was carrying a box of practice swords toward the rack.
 
 Valerius walked up and took the other end of the box.
 
-Eden looked at him.
+Eden , his school coat buttoned to the throat, looked at him.
 
 "I did not ask," Eden said.
 

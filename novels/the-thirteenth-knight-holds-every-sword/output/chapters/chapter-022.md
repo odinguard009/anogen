@@ -4,7 +4,7 @@
 
 The dye-works stood by the river with its windows dark and its vats still warm.
 
-Eden came over the roof at the second bell.
+Eden , tall and straight-backed, came over the roof at the second bell.
 
 The dye-works had been a working factory until a month ago. Now half its windows were papered over and the other half were dark. A fence ran around the yard, and a gate with a chain. The chain had been cut and tied back. Someone wanted to get in and out fast. Below him, the main floor was a forest of stone vats. Steam rose from three of them. The smell was strong and sharp, like vinegar and old flowers. A gallery ran around the upper floor, with a railing and a row of doors behind it.
 

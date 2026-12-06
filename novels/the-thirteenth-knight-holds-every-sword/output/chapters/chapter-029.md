@@ -4,7 +4,7 @@
 
 The lake lay north of the house, past the pine road and the low stone wall.
 
-Eden walked down to it at nine in the morning with two fishing rods over his shoulder. The water was grey and flat. Mist sat on it in long strips. A wooden pier ran out from the shore, old and dark and wet.
+Eden , dark hair shadowing his calm face, walked down to it at nine in the morning with two fishing rods over his shoulder. The water was grey and flat. Mist sat on it in long strips. A wooden pier ran out from the shore, old and dark and wet.
 
 The Duke was already on the pier.
 

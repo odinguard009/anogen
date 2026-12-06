@@ -2,7 +2,7 @@
 
 > "A tram is a promise with wheels. It goes where the line goes." - city transit rule
 
-Eden took the tram at six on Monday evening.
+Eden , dark-brown hair pushed back from his forehead, took the tram at six on Monday evening.
 
 He had left the academy by the north gate so no one would ask which road he meant to take. The sky was low and the streets were wet. Rain had stopped an hour ago, but the tram rails still held water and the wheels made a low hiss.
 
@@ -112,7 +112,7 @@ The boy's grin widened. He told the others, and the others told the square. With
 
 The other children laughed.
 
-Lysette came around the fruit stall, pale braid loose and one hand on her notebook. "Eden Wren."
+Lysette came around the fruit stall, silver braid loose and one hand on her notebook. "Eden Wren."
 
 Eden turned. "Committee rounds?"
 

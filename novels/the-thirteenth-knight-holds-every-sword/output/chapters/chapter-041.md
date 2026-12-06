@@ -4,7 +4,7 @@
 
 Three nights under the wall.
 
-Eden slept by day in a camp tent with his boots off and his coat over his face. Lysette, white-haired and watchful, had the tent next to his. She had the day roster, and she looked at him when he came in, and she said nothing. He slept. She watched the door. When he woke, her chair was empty and the kettle was warm.
+Eden slept by day in a camp tent with his boots off and his coat over his face. Lysette, silver-haired and watchful, had the tent next to his. She had the day roster, and she looked at him when he came in, and she said nothing. He slept. She watched the door. When he woke, her chair was empty and the kettle was warm.
 
 Then he went out with Vesk.
 
@@ -22,7 +22,7 @@ The first night was quiet. They laid line from the east store to the lower works
 
 "It breathes," he said.
 
-Eden put his lamp near the crack. The flame leaned, as if something on the other side had drawn a breath.
+Eden , his dark-brown hair neat and his coat buttoned, put his lamp near the crack. The flame leaned, as if something on the other side had drawn a breath.
 
 They marked the crack with chalk and went around it.
 

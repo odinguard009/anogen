@@ -8,7 +8,7 @@ It was a small room with one long table and three chairs. The walls were pale. A
 
 Eden had been coming here since he was twelve. The room had not changed. The stack of forms had.
 
-Eden sat at a long table with a stack of papers in front of him. Ysolde, dark hair pinned back, coat neat, Lisle, whom Eden knew as the king's secretary and his handler, sat opposite with a black pen in one hand. A silver crane stood on the cabinet behind her. It was [Sensu], her spirit, folded into its metal rest with its head turned toward Eden. The metal feathers caught the firelight. The crane did not move, but its head followed Eden when he reached for a pen.
+Eden , dark hair shadowing his calm face, sat at a long table with a stack of papers in front of him. Ysolde, dark hair pinned back, coat neat, Lisle, whom Eden knew as the king's secretary and his handler, sat opposite with a black pen in one hand. A silver crane stood on the cabinet behind her. It was [Sensu], her spirit, folded into its metal rest with its head turned toward Eden. The metal feathers caught the firelight. The crane did not move, but its head followed Eden when he reached for a pen.
 
 Eden had never heard Ysolde give it a command out loud. She only looked at it, and it knew what she wanted.
 

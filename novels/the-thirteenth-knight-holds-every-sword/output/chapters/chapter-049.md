@@ -42,7 +42,7 @@ Nothing in the air changed.
 
 No gold. No mark. No answer.
 
-Eden looked at him.
+Eden , dark hair shadowing his calm face, looked at him.
 
 "I do not have that," he said.
 
@@ -282,7 +282,7 @@ The spell, if there had been one, broke into noise and work.
 
 Rowan, tall and sun-brown with his coat half open, ran to the boy. Okoru barked at two soldiers to lift a beam. Someone dragged the teacher's body away.
 
-Lysette, white-haired and straight-backed, was still on her knees in the snow.
+Lysette, silver-haired and straight-backed, was still on her knees in the snow.
 
 She lowered the lens at last.
 

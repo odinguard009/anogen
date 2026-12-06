@@ -10,7 +10,7 @@ Okoru, tall and one-armed with cropped black hair, stood at the centre of the st
 
 Eden raised his own hand. Open palm. *Held.*
 
-Lysette, with her pale braid and watchful eyes, stood at his right with both pistols drawn. She read his sign and repeated it to Clara, who was behind her. Clara, her dark braid down her back, touched her own chest. *I see.*
+Lysette, with her silver braid and watchful eyes, stood at his right with both pistols drawn. She read his sign and repeated it to Clara, who was behind her. Clara, her dark braid down her back, touched her own chest. *I see.*
 
 The Choir's silence lay over the wall like a held breath. Eden could feel it in his teeth. No one spoke. No one could. A spoken spell would die in the mouth.
 
@@ -40,7 +40,7 @@ Rowan, tall with messy brown hair, saw. He came along the wall with the shield a
 
 Lysette fired past the shield edge. One slug. Two. A Husk fell away from the wall. She fired again. Another fell.
 
-Eden turned back to the parapet. A Husk was already over it, low and fast. It hit his legs and brought him down. He hit the stone with his shoulder. The thing clawed at his chest. The black plate held. He caught its wrist and twisted. It bent. He pushed it off and rolled to his feet.
+Eden , tall and straight-backed, turned back to the parapet. A Husk was already over it, low and fast. It hit his legs and brought him down. He hit the stone with his shoulder. The thing clawed at his chest. The black plate held. He caught its wrist and twisted. It bent. He pushed it off and rolled to his feet.
 
 It came at him again. He met it with the lance butt. It staggered. He struck it again. It came apart into grey dust on the stone.
 

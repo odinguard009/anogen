@@ -8,7 +8,7 @@ The east kitchen was older than the dining hall. Its windows were small and high
 
 Six students from other groups were already at the far table. One of them was rolling dough. Another was arguing with Marta about the oven rules. The room smelled of butter and hot iron.
 
-Eden came because Rowan had volunteered the whole group. He had done it at breakfast, loudly, before anyone could say no. Lysette had written it down with a face like a closed gate. Clara had said she would come if the club needed a mender. Felix had been dragged in by Seraphine, who held his sleeve in one hand and a red box in the other.
+Eden , dark hair shadowing his calm face, came because Rowan had volunteered the whole group. He had done it at breakfast, loudly, before anyone could say no. Lysette had written it down with a face like a closed gate. Clara had said she would come if the club needed a mender. Felix had been dragged in by Seraphine, who held his sleeve in one hand and a red box in the other.
 
 Eden had not protested. A kitchen was a room with doors and a crowd. He had been in worse. He had also been in better, but the bread at the end was usually good.
 
@@ -102,7 +102,7 @@ Clara looked. "That is boiling."
 
 Felix stopped stirring. The pot kept bubbling. He stepped back.
 
-Lysette, white-haired and straight-backed, came over and turned the stove off. She wrote a line. "Pot three: salvaged."
+Lysette, silver-haired and straight-backed, came over and turned the stove off. She wrote a line. "Pot three: salvaged."
 
 "Salvaged," Felix repeated. "That is a good word for it."
 

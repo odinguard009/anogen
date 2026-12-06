@@ -2,7 +2,7 @@
 
 > "A medical exemption is a door. Read the whole sentence before you walk through it." - infirmary notice
 
-Eden tried to nap at breakfast.
+Eden, dark-brown hair tucked under his collar, tried to nap at breakfast.
 
 He had been awake since four. The dream had come back twice, and both times he had woken before the banners reached him. Breakfast was the first quiet hour of the day. The hall was warm. The cups were small. He had put his bag under the table and folded his coat into a pillow.
 
@@ -34,7 +34,7 @@ Rowan looked disappointed. "I want to be friends."
 
 "That is what I mean."
 
-Eden kept his eyes half shut. "I have friends."
+Eden , his dark-eyed gaze flat, kept his eyes half shut. "I have friends."
 
 "Felix does not count. He is your shadow."
 
@@ -269,7 +269,7 @@ The terrorist saw the card go into the notebook. One hand stayed on the paper. T
 
 Eden did not look away. The Ember did not look away either. Then the terrorist looked at the notebook and wrote a second line.
 
-Lysette, white-haired and straight-backed, sat down. "You look at people too much."
+Lysette, silver-haired and straight-backed, sat down. "You look at people too much."
 
 "I look at the room."
 

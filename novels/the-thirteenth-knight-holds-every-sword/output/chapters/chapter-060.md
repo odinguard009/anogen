@@ -8,7 +8,7 @@ Hallowcrest's lower arena had been cleaned for it. White chalk lines marked the 
 
 Students filled the stands in noisy rows.
 
-Eden stood with Year Five near the weapons rack and watched the board change.
+Eden , dark-brown hair falling over his brow, stood with Year Five near the weapons rack and watched the board change.
 
 The tournament was supposed to be friendly.
 
@@ -40,7 +40,7 @@ Seraphine grinned.
 
 "It was the same."
 
-Lysette, pale braid over her shoulder, stood at the clerk table with a stack of forms. She looked like the only person in the arena who knew what time it was.
+Lysette, silver braid over her shoulder, stood at the clerk table with a stack of forms. She looked like the only person in the arena who knew what time it was.
 
 "Names," she called. "If you are called, come now. If you are not called, stop shouting."
 
@@ -344,7 +344,7 @@ Eden gave the wooden sword back to the rack.
 
 From the clerk table, Lysette was looking at him.
 
-The sun caught the pale braid at her shoulder when she tilted her head.
+The sun caught the silver braid at her shoulder when she tilted her head.
 
 She was not cheering. She was not frowning. She was just watching with that careful stillness she had when she was trying to understand something.
 

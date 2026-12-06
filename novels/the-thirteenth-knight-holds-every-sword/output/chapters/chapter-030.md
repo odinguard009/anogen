@@ -33,7 +33,7 @@ Bertram stood by the door. "Yes, my lord."
 
 "Yes, my lord."
 
-The Duke put the letter down. Someone had known the car route. Someone had known the day. He had told no one the day. Eden had not told anyone. The driver had been told that morning.
+The Duke put the letter down. Someone had known the car route. Someone had known the day. He had told no one the day. Eden, tall and straight-backed with dark-brown hair, had not told anyone. The driver had been told that morning.
 
 He picked up the second paper.
 

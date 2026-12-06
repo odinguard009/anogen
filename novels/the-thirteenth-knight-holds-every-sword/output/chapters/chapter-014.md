@@ -72,7 +72,7 @@ The boy looked confused. "Worse than paid?"
 
 "My sister says unpaid work is how they get you."
 
-Eden opened one eye. "Your sister is wise."
+Eden , his school coat buttoned to the throat, opened one eye. "Your sister is wise."
 
 "She is seven."
 
@@ -101,7 +101,7 @@ Lysette read the note at lunch. She added it to her book.
 
 "Efficiency," Felix said.
 
-Lysette, with her pale braid and watchful eyes, looked over the top of her book. "Do you know what that word means?"
+Lysette, with her silver braid and watchful eyes, looked over the top of her book. "Do you know what that word means?"
 
 "Yes. It means you made two people do one job."
 

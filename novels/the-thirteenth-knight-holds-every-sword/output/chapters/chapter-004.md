@@ -10,7 +10,7 @@ He had washed his right hand three times. The cut from the night before was clos
 
 The cut had come from a live wire in Solmarch. He had told no one. Felix would have made a joke. Lysette would have written it down.
 
-Lysette, white-haired and straight-backed, was already at the table with a tray and a notebook. She looked at the hand.
+Lysette, silver-haired and straight-backed, was already at the table with a tray and a notebook. She looked at the hand.
 
 "Did you hurt yourself?"
 
@@ -18,7 +18,7 @@ Lysette, white-haired and straight-backed, was already at the table with a tray 
 
 "That is a lie. Show me."
 
-Eden put the hand on the table.
+Eden , his school coat buttoned to the throat, put the hand on the table.
 
 Lysette looked at the cut. She did not touch it. "It is clean. That is something."
 

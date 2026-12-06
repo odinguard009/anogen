@@ -14,7 +14,7 @@ Okoru, one-armed and solidly built, stood at the front with a clipboard.
 
 "I am planning."
 
-Eden looked at the floor. The entry had no lamps. Light came from narrow slits high in the stone wall, and each slit threw a thin bar across the floor. The bars pointed toward the west passage.
+Eden , his dark-brown hair neat and his coat buttoned, looked at the floor. The entry had no lamps. Light came from narrow slits high in the stone wall, and each slit threw a thin bar across the floor. The bars pointed toward the west passage.
 
 He counted them. Seven.
 
@@ -54,7 +54,7 @@ The passage ended at a false wall. It had been oiled. Beneath it, a strip of fre
 
 "Yes," Eden said. "The shadow bars point west. That wall faces north."
 
-Lysette, with her pale braid and watchful eyes, looked at the floor. The light bars crossed the passage and ran on into the next opening. "West, then."
+Lysette, with her silver braid and watchful eyes, looked at the floor. The light bars crossed the passage and ran on into the next opening. "West, then."
 
 They turned west.
 

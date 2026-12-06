@@ -15,7 +15,7 @@ The king.
 The bellwire went on ringing, post after post, all along the wall. Soldiers picked up the ring and passed it on. The sound ran east and west like a message written in one long line.
 The king.
 
-Eden put his boots on. He pulled his coat straight. Around him, the soldiers did the same, and the room changed from a rest hall to a line of people who knew how to stand.
+Eden , with dark-brown hair and a calm face, put his boots on. He pulled his coat straight. Around him, the soldiers did the same, and the room changed from a rest hall to a line of people who knew how to stand.
 
 Okoru, one-armed and solidly built, came in at the door. She looked at the squad.
 
@@ -98,7 +98,7 @@ The wind came up over the wall. It was cold. Eden's coat was thin. He had not th
 
 He had thought about the mist, the Husks, the cracked stone, the king's guards, the secretary's pen. He had not thought about his own coat. The cold was simply there, like the floor.
 
-Lysette, her platinum-white braid slipping over one shoulder, was beside him in her heavy coat. She looked at him once. She had been cold toward him all week. Since the Ball. Since the name. She had said little and written a lot.
+Lysette, her silver braid slipping over one shoulder, was beside him in her heavy coat. She looked at him once. She had been cold toward him all week. Since the Ball. Since the name. She had said little and written a lot.
 
 
 Now she unwound her scarf.

@@ -8,7 +8,7 @@ Eden had chosen the spot two weeks ago. The bucket was dry. The wall on the nort
 
 He had told no one. Felix had found him anyway.
 
-Eden sat on an overturned bucket behind the west stable, out of the wind. The stable yard smelled of hay and wet stone. A row of riding machines stood under the shed, their metal legs folded. Beyond the wall, the academy bells were faint.
+Eden , tall and straight-backed, sat on an overturned bucket behind the west stable, out of the wind. The stable yard smelled of hay and wet stone. A row of riding machines stood under the shed, their metal legs folded. Beyond the wall, the academy bells were faint.
 
 Felix, lean with dark messy hair, came around the corner with two buns in his hand.
 
@@ -158,7 +158,7 @@ He wiped his thumb on his coat. "When I left, she put a bun in my bag and said t
 
 Eden looked at the stable wall. A trail of hay ran along the bottom. The wall had a gap near the roof where light came through in a thin line.
 
-Lysette, her platinum-white braid slipping over one shoulder, came around the corner.
+Lysette, her silver braid slipping over one shoulder, came around the corner.
 
 She had changed her route. Eden knew because she came past the west stable instead of the north gate, which meant she had added forty steps to her rounds. She carried the trays with both hands and her notebook wedged under one arm.
 

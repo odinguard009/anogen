@@ -4,7 +4,7 @@
 
 The veinline train left the capital at seven in the morning.
 
-Eden sat alone in the train car with his bag on the seat beside him. The train was old and clean. Its engine hummed under the floor, a deep steady sound that came up through his boots. The rails outside were vein-steel, dark and faintly blue, laid in long lines toward the north.
+Eden , tall in his plain coat, sat alone in the train car with his bag on the seat beside him. The train was old and clean. Its engine hummed under the floor, a deep steady sound that came up through his boots. The rails outside were vein-steel, dark and faintly blue, laid in long lines toward the north.
 
 He had not told anyone at the academy where he was going. He had signed out at the gate with the word *family* and nothing else. The gate guard had looked at the form, then at him, then stamped it.
 

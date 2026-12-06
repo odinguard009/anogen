@@ -468,7 +468,7 @@ He did not touch the board.
 
 He stepped back.
 
-Lysette, pale braid over her shoulder, came through the crowd and looked at his face before she looked at the board.
+Lysette, silver braid over her shoulder, came through the crowd and looked at his face before she looked at the board.
 
 "What?" she asked.
 

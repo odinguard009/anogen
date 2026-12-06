@@ -8,7 +8,7 @@ On Wednesday morning the Year Five class stood in two lines under the high mana 
 
 It was a clear glass sphere the size of a man's head, held in a brass ring. A mana lamp burned under it. No wires. No switches. Just stone, glass, and the low hum that came from the lamp.
 
-Eden stood in the middle of the line with his hands behind his back.
+Eden , his dark-eyed gaze flat, stood in the middle of the line with his hands behind his back.
 
 He had seen mana orbs before. Hallowcrest used them for rank checks, class placement, and the kind of trouble that came with paperwork.
 
@@ -36,7 +36,7 @@ Felix, lean with dark messy hair, stood on Eden's other side.
 
 Rowan nodded as if this was wise.
 
-Lysette, pale braid over her shoulder, stood across the room with the class clerks. She held a clipboard against her chest and watched the assessor set out his papers.
+Lysette, silver braid over her shoulder, stood across the room with the class clerks. She held a clipboard against her chest and watched the assessor set out his papers.
 
 The assessor was a thin man from the city office, grey at the temples, with a clean coat and ink on his fingers. He checked the orb, checked the lamp, and checked the list.
 
@@ -148,7 +148,7 @@ Rowan sat down proudly, as if he had won a prize.
 
 The line moved on.
 
-Eden waited.
+Eden waited, dark-brown hair combed flat under his collar.
 
 He watched the assessor's hand. The man's pen made the same mark for most students. Quick. Bored. Certain.
 
@@ -388,7 +388,7 @@ Lysette came last, walking with the class clerk box in her arms.
 
 She stopped near Eden.
 
-Her pale braid had slipped forward over one shoulder. Ink marked one finger.
+Her silver braid had slipped forward over one shoulder. Ink marked one finger.
 
 "Eight," she said.
 

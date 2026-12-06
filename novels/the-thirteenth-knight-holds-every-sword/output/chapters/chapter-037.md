@@ -4,7 +4,7 @@
 
 The courier came at noon with a sealed request form.
 
-Eden took it to the small office off the west hall. Ysolde, dark hair pinned back, coat neat, was not there. Her courier was a thin woman in a grey coat with a satchel of papers, and she had been told to expect him.
+Eden , his dark-eyed gaze flat, took it to the small office off the west hall. Ysolde, dark hair pinned back, coat neat, was not there. Her courier was a thin woman in a grey coat with a satchel of papers, and she had been told to expect him.
 
 "You want a Vigil file," the courier said.
 
@@ -52,7 +52,7 @@ Eden looked at her. The corridor was empty. A lamp hummed above them.
 
 "PR 110," he said.
 
-Lysette, white-haired and straight-backed, did not move. Her pencil went still in her hand. She looked at him for a long time, and then she walked away without a word.
+Lysette, silver-haired and straight-backed, did not move. Her pencil went still in her hand. She looked at him for a long time, and then she walked away without a word.
 
 The silence lasted all day.
 

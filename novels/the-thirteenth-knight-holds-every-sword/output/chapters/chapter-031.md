@@ -5,7 +5,7 @@
 The southern wall was grey in every direction.
 
 It was the first week of January, and the Wall had a winter face Eden had only read about. The summer postings were rows of tents and clean roads behind the lines. This was the front: a stone wall three stories high, a plain of mist below it, and a cold that came up through the boots.
-Eden stood on the front battlement at dawn with his squad and looked out. The parapet ran left and right as far as he could see, a stone line across a cold plain. Beyond it the ground dropped away into mist. Somewhere in the mist, things moved.
+Eden , his dark-brown hair neat and his coat buttoned, stood on the front battlement at dawn with his squad and looked out. The parapet ran left and right as far as he could see, a stone line across a cold plain. Beyond it the ground dropped away into mist. Somewhere in the mist, things moved.
 
 The wind carried grey dust. It stuck to the stone and to Eden's coat and to the inside of his mouth. He spat once and wiped his lips. The grey dust tasted of iron.
 
@@ -95,7 +95,7 @@ The pistol cracked. The ball struck the plate and slid off with a bright sound.
 
 "This is Ward-plate," the sergeant said. "It stops lead. It does not stop aura, and it does not stop steel with aura behind it. Write that down."
 
-Lysette, white-haired and straight-backed, was already writing.
+Lysette, silver-haired and straight-backed, was already writing.
 
 A whistle came from the watchtower.
 

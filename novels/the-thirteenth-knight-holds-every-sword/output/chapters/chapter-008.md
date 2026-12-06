@@ -52,7 +52,7 @@ The bench had a clear strip where tools had been lifted. Grey dust sat in the lo
 
 A bench had been wiped clean, but the wipe had missed the groove along the back edge. Grey dust sat in the groove. A signature on a clipboard read Master Voss. The ink was fresh.
 
-Eden looked at the date. It was last month. Master Voss had been dead for a year, according to the record in the academy office. A dead man could not sign a fresh page.
+Eden , tall in his plain coat, looked at the date. It was last month. Master Voss had been dead for a year, according to the record in the academy office. A dead man could not sign a fresh page.
 
 Felix read the date too. "That is a problem."
 

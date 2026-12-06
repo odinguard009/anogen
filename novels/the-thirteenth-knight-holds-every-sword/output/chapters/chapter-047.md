@@ -160,7 +160,7 @@ He did not know if that was true.
 
 He said it anyway.
 
-Eden stood up and looked back at the barracks.
+Eden , his dark-eyed gaze flat, stood up and looked back at the barracks.
 
 The fire was eating the east wall now.
 
@@ -198,7 +198,7 @@ Felix met Eden at the door.
 
 "Two at least. Perrin and one more."
 
-Lysette, with her pale braid and watchful eyes, ran up with a bandage roll in one hand and blood on her cheek.
+Lysette, with her silver braid and watchful eyes, ran up with a bandage roll in one hand and blood on her cheek.
 
 "How many inside?" she asked.
 

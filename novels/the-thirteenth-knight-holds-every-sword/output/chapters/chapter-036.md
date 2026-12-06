@@ -224,7 +224,7 @@ Lysette Hollen stood at the gate. Eden had not seen her come. She had her commit
 
 The veteran saw her. "Begging your pardon, miss. But that is what it looks like."
 
-Lysette, her platinum-white braid slipping over one shoulder, looked at Eden. Her face was white.
+Lysette, her silver braid slipping over one shoulder, looked at Eden. Her face was white.
 
 "Hollen," she said.
 

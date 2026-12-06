@@ -20,7 +20,7 @@ Felix passed them with a bucket of lamp oil and said, "That is the worst thing a
 
 The south wall camp had settled into its winter habits by the third week of rotation. Day meant shovel work, frozen ropes, stores counted twice because ink froze in the pot. Night meant wind through the parapet teeth and the mana lamps burning low to save stone. The Pale lay beyond the wall like a dead sea. Even from the yard you could feel it, a cold that did not belong to weather.
 
-Eden took his cloak from the peg and checked the oil line by the stores wall with the toe of his boot. The line was still there, a dark thread along the stone where no one looked. He had laid it in daylight while carrying lamp cans, one more boring task in a place full of them.
+Eden , with dark-brown hair and a calm face, took his cloak from the peg and checked the oil line by the stores wall with the toe of his boot. The line was still there, a dark thread along the stone where no one looked. He had laid it in daylight while carrying lamp cans, one more boring task in a place full of them.
 
 Felix saw him looking.
 
@@ -28,7 +28,7 @@ Felix, narrow-shouldered and quick-eyed, did not say anything. He set the bucket
 
 He came back a moment later with the oil bucket and a rag. He crouched by the stones at the shed wall, checked the seam where the line ran, and rubbed the dirt smooth over it with his boot. Then he stood, looked once at Eden, and went on as if he had only been cleaning.
 
-Lysette, white-haired and straight-backed, came out of the office with the night rota board tucked under her arm. She stopped at the yard rail and watched the squad gather their cloaks.
+Lysette, silver-haired and straight-backed, came out of the office with the night rota board tucked under her arm. She stopped at the yard rail and watched the squad gather their cloaks.
 
 Rowan was laughing at something Perrin said, head tipped back, easy as always. Clara stood beside him with the cup box against her hip. Lysette's eyes rested on them for a moment, the old habit of looking where Rowan was.
 

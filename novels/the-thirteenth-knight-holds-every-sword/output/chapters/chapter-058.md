@@ -176,7 +176,7 @@ He went to class.
 
 Lysette found him after class.
 
-She came down the side path by the laundry wall with her coat collar up and her pale braid tucked under her scarf. Her notebook was in one hand.
+She came down the side path by the laundry wall with her coat collar up and her silver braid tucked under her scarf. Her notebook was in one hand.
 
 Of course she knew where he was.
 

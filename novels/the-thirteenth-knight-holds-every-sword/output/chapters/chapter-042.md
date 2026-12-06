@@ -142,7 +142,7 @@ Clara whispered back, "Tents do not enlist."
 
 The office door opened.
 
-Lysette, her platinum-white braid slipping over one shoulder, came out with her roster book under one arm and her pen already in her hand. She had her coat buttoned wrong at the top, which meant she had dressed in a hurry, which meant she was in no mood for nonsense.
+Lysette, her silver braid slipping over one shoulder, came out with her roster book under one arm and her pen already in her hand. She had her coat buttoned wrong at the top, which meant she had dressed in a hurry, which meant she was in no mood for nonsense.
 
 She looked at the sergeant.
 
@@ -300,7 +300,7 @@ The yard broke apart.
 
 Rowan built his fort too wide and too low. Felix built a wall in front of himself and forgot to leave room for his feet. Clara made snowballs with the same neat focus she used for bandages, lining them up on the bench. Seraphine moved fast, laughing, ducking behind her broom pile and popping up somewhere else.
 
-Eden sat on the stores steps and watched.
+Eden , tall and straight-backed, sat on the stores steps and watched.
 
 The camp had been hard all week. Grey dust in the seams of every glove. Night watches. The tunnel under the wall. The conscript's wrist turning bad from one drop. Snow should have felt foolish after that.
 

@@ -368,3 +368,10 @@ hook: reversal | open: Eden vs Valerius duel; masked Wren threat still unresolve
 - Eden, Rowan, and Felix struggle to control the stone; Eden uses [Shadow Step] through a barrel shadow to remove it.
 - A guard falls on the stairs; Clara uses [Green Cradle] (first use) to cradle and stabilize him for healing.
 - The school blames the Thirteenth after the grounds man finds an empty bracket; news arrives of a Lanternhouse safe opened by one shot.
+
+## Ch 80 Polite
+- hook: Fake calling cards with the Vigil's mark appear across the city.
+- Lysette records the witness-room blank lock (no mark, witness silent); Eden recognizes Hald's hand.
+- That night Eden meets Hald alone on a dock roof and names him aloud as the Seventh Pillar (Eden tells no one).
+- Hald opens as Seventh Pillar and uses [Teth] for the first time: a shot into one shadow and out of another opens a lockbox.
+- By morning fake Vigil-mark calling cards spread through the city.

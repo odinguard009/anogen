@@ -326,3 +326,10 @@ hook: reversal | open: Eden vs Valerius duel; masked Wren threat still unresolve
 - The seam is not metal or string and moves when lamp light/heat comes near; Eden records the fact without naming it.
 - They inspect seized crates and find Kell's stamp on a stone case.
 - Eden connects the seam, Kell's stones, and the measured parade route as a larger threat.
+
+## Ch 73 Obviously
+- hook: Lysette's mother asks Lysette to join a task force.
+- Eden reports the warehouse raid to Ysolde while Felix listens; Ysolde keeps the seam out of the written report.
+- Ysolde notes police gained emergency search rights and the king asked again for the second envelope/proof.
+- She files a thin report (unstable stone case, dead runner, Kell mark) to keep the seam fact from moving too early.
+- Ysolde warns that Captain Elayne Hollen asked for Lysette to join a dock/warehouse task force.

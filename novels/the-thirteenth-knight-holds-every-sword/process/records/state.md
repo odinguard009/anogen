@@ -1,13 +1,12 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 72 (Tue 6 to Fri 9 Apr, PR 113) [arc 2]
+## After ch 73 (Sat 10 to Mon 12 Apr, PR 113 weekend) [arc 2]
 
-- Eden Wren (18): examined dead runner's seam with Lysette/Felix; saw Kell stamp on seized crate; kept conclusions factual.
-- Felix Ashgrove (18): present in cold room; reacted to seam/body.
-- Captain Lysette Hollen (18): showed body/crates; warned stones unstable; under pressure from mother/questions.
-- Dead runner: grey seam inside arm moves toward lamp light/heat (unnamed).
-- Evidence: police hold seized marked crates; Eden/Felix hold stolen crates/evidence from warehouse.
-- Open threads: what the seam is; Kell stones/Founders' Day route; war budget; Valerius hostility.
+- Eden Wren (18): reported warehouse incident to Ysolde; withheld public seam claim, kept evidence problem in mind.
+- Ysolde Lisle (38): filed thin report omitting seam; tracking emergency police rights and king's request for second envelope.
+- Felix Ashgrove (18): present for report.
+- Lysette Hollen (18): target of task-force invitation from mother Captain Elayne Hollen (pending).
+- Open threads: second envelope/proof; seam unnamed; Kell stamp/stones; emergency search rights; Lysette task force.
 
 ## Next
-- Ch 73 per arc-2 outline. Obey world-lock/canon, N12/N13, no info dump.
+- Ch 74 per arc-2 outline (Lysette POV). Obey world-lock/canon, N12/N13, no info dump.

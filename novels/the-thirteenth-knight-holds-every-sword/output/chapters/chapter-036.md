@@ -18,7 +18,7 @@ The garrison yard was a square of stone inside a low wall. Soldiers stood in gro
 
 Eden knew the sergeant by sight. His name was Pell. He had a broad face and a loud laugh, and the soldiers liked him. He had helped Eden once with a stuck locker.
 
-Pell , thin with thinning brown hair and ink-stained fingers, turned from the mirror and smiled at the yard.
+Pell, thin with thinning brown hair and ink-stained fingers, turned from the mirror and smiled at the yard.
 
 "All good," he said. "Post check is clear."
 

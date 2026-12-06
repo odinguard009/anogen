@@ -10,7 +10,7 @@ Two guards stood at the door with rifles held across their chests. They had chec
 
 Valerius, straight-backed with neat pale-gold hair, had a list too, though he had never written it down. It held the names of people he trusted. It was short.
 
-His father was on it. Count Merrow, whom Valerius knew as the king's old friend and his tutor, was on it. The captain of the Guard was on it, after two years. Eden, dark-brown hair neat under his collar, Wren was not on it, and that was part of the problem. Valerius did not trust him, and he could not stop thinking about him.
+His father was on it. Count Merrow, whom Valerius knew as the king's old friend and his tutor, was on it. The captain of the Guard was on it, after two years. Eden Wren was not on it, and that was part of the problem. Valerius did not trust him, and he could not stop thinking about him.
 
 The king sat at the head of the table. He looked tired. He had looked tired for a year.
 

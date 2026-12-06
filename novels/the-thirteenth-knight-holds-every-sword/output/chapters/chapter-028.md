@@ -138,7 +138,7 @@ Greta, whom Eden knew as the cook of the house since he was small, came out with
 
 The Duke ate his soup. He talked anyway.
 
-Eden ate quietly. Bertram , silver-grey hair combed perfectly, gloves spotless, stood by the door with his hands behind his back. The fire cracked. The house was warm and full of voices.
+Eden ate quietly. Bertram, silver-grey hair combed perfectly, gloves spotless, stood by the door with his hands behind his back. The fire cracked. The house was warm and full of voices.
 
 In the middle of the soup, the front bell rang.
 

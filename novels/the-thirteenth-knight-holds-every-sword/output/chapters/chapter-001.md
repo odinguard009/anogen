@@ -30,7 +30,7 @@ The sky above him was pale blue. A thin cloud moved across it. Wind touched his 
 
 He lay on his back in the roof garden above the old observatory.
 
-Grass grew around him, thick and green. An apple tree stood a few steps away, its branches full of leaves that should not have looked this alive in early winter. The old telescope sat under a canvas cover near the low stone wall. Beyond the wall, the academy grounds rose in lines of dark stone, glass walkways, and copper rails where mana lamps waited for evening.
+Grass grew around him, thick and green against the roof stone. An apple tree stood a few steps away, its branches full of leaves that should not have looked this alive in early winter. The old brass telescope sat under a canvas cover near the low stone wall, its lens cap tied on with string. Beyond the wall, the academy grounds rose in lines of dark stone, glass walkways, and copper rails where mana lamps waited for evening.
 
 It was quiet up here.
 
@@ -358,7 +358,7 @@ She looked down at the handkerchief again.
 
 The small laugh left her face, but the crying did not come back.
 
-A bell rang somewhere in the main building. Not the class bell. A lower one, probably the office clock. Lysette looked toward the sound by habit.
+A bell rang somewhere in the main building, metal on metal, slow and dull. Not the class bell. A lower one, probably the office clock. Lysette looked toward the sound by habit.
 
 Eden picked up his bag.
 

@@ -156,7 +156,7 @@ Vice-headmaster Halvard Strent, whom Eden knew from assembly, stood on the landi
 
 He was a thin man in a grey coat, with round glasses and a kind face. His sleeves were pushed up to the elbow. Ink covered the fingers of his right hand. He looked apologetic before he spoke, as if he had interrupted someone.
 
-"I am sorry," Strent , neat grey-brown hair and a mild face, said. "I heard a shot. Is everyone all right?"
+"I am sorry," Strent, neat grey-brown hair and a mild face, said. "I heard a shot. Is everyone all right?"
 
 "Yes," Felix said.
 
@@ -244,7 +244,7 @@ Eden looked at the clipboard again. The dead master's name sat at the bottom. Un
 
 At the door, he looked once at the red scarf on the chair.
 
-The mark under the dead master's signature was still in his head. He had seen it once before, on a letter Lysette , silver braid loose over her shoulder, had shown him in the hall.
+The mark under the dead master's signature was still in his head. He had seen it once before, on a letter Lysette, silver braid loose over her shoulder, had shown him in the hall.
 
 He did not say that either.
 

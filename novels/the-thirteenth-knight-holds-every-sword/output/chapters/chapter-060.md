@@ -260,7 +260,7 @@ He adjusted his grip.
 
 Pellan rolled his shoulders.
 
-"Don't hold back," Pellan , sandy-haired with a long reach, said.
+"Don't hold back," Pellan, sandy-haired with a long reach, said.
 
 "All right," Eden said.
 

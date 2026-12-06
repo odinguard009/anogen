@@ -6,11 +6,11 @@ Valerius hated the room before anyone spoke.
 
 It was too clean for a war room. Polished wood. Soft chairs. A silver tray of tea that no soldier had asked for. The windows looked out over the palace gardens, where men were trimming hedges as if the border was not eating people.
 
-Archduke Halberg , brushed-back grey hair and a smooth smile, sat at the head of the table with his hands folded. Valerius , straight-backed with neat pale-gold hair, had known him by sight for years, from council halls and his father's dinners.
+Archduke Halberg, brushed-back grey hair and a smooth smile, sat at the head of the table with his hands folded. Valerius, straight-backed with neat pale-gold hair, had known him by sight for years, from council halls and his father's dinners.
 
 He looked like a man built for portraits. Grey hair brushed back. Dark coat with no dirt on it. A calm smile that made Valerius want to check his sword.
 
-Minister Pell , thin with ink-stained fingers, read from a paper.
+Minister Pell, thin with ink-stained fingers, read from a paper.
 
 "The spring budget request stands at one hundred and forty million crowns," Pell said. "For wall repair, gun lines, and new mana-stone stocks."
 

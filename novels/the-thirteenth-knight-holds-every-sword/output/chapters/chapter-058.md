@@ -340,7 +340,7 @@ Felix took a sip of his own tea.
 
 "I have sources."
 
-"Rowan , broad-shouldered and sun-brown, read the mail label."
+"Rowan, broad-shouldered and sun-brown, read the mail label."
 
 "Rowan read the mail label."
 

@@ -6,7 +6,7 @@ The barracks were still on the wrong side of the fire.
 
 Eden saw them through the smoke: one long timber building, forty people trapped behind the burning oil line, and the yard between them full of Husks.
 
-"Side gate!" Lysette , silver braid over her shoulder, shouted.
+"Side gate!" Lysette, silver braid over her shoulder, shouted.
 
 "The gate is jammed," someone yelled back.
 

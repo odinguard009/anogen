@@ -92,7 +92,7 @@ Eden moved on.
 
 Okoru was helping soldiers lift a beam off a dead Husk. Felix sat on an overturned bucket with [Thessa] across his knees, staring at nothing. Lysette stood near the officers' table with a cup in her hands she had not drunk from.
 
-Master Halvard Strent , with neat grey-brown hair and a mild face, was there too.
+Master Halvard Strent, with neat grey-brown hair and a mild face, was there too.
 
 He looked clean.
 
@@ -234,7 +234,7 @@ The line had held.
 
 It did not feel like enough.
 
-He passed the place where Harrow , gaunt and scarred, had died.
+He passed the place where Harrow, gaunt and scarred, had died.
 
 The snow had covered the grey dust, but Eden still knew the spot. A guard had put a stone there so no one would step in it by mistake.
 

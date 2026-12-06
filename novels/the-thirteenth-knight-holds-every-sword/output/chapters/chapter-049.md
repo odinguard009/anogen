@@ -4,7 +4,7 @@
 
 Harrow's grey hand tightened around the boy's throat.
 
-"Stay back," Harrow , gaunt and scarred, said. "Or I break him."
+"Stay back," Harrow, gaunt and scarred, said. "Or I break him."
 
 The camp yard had gone strange around them.
 

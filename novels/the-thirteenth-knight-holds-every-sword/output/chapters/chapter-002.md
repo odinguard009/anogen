@@ -10,7 +10,7 @@ A stone board floated in the dark. Chalk lines moved across it by themselves, ne
 
 Eden, tall and straight-backed, looked down.
 
-In the dream he was holding a sword he did not remember picking up. His hands were older. His shoulders hurt.
+In the dream he was holding a sword he did not remember picking up, the grip worn smooth under his fingers. His hands were older. His shoulders ached from weight.
 
 "Wrong," the Tutor's voice said. "Do it again."
 

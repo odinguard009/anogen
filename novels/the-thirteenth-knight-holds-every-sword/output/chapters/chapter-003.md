@@ -4,7 +4,7 @@
 
 The night supervisor was dead before Eden reached the side door.
 
-He knew it through the lock. No bell. No step behind the frosted glass. Only a telephone somewhere inside, breathing with too many mouths.
+He knew it through the lock. No bell. No step behind the frosted glass. Only a black desk telephone somewhere inside, receiver off the hook, breathing with too many mouths.
 
 Two hours earlier, Solmarch had been a normal city office. Eden had watched it from the print-shop roof across the street. Rain had stopped an hour ago, and the roof still held cold water in its cracks. He knew the city from three quiet jobs. He knew the Veil from the Vigil's files. A Veil did not break doors. It copied one voice and waited for someone kind to open.
 

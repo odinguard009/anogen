@@ -180,7 +180,7 @@ This form had a box for every name. The boxes were too small for the names. Ysol
 
 Eden looked at the circled name.
 
-Rowan, big-framed and warm-eyed, Tallis.
+Rowan Tallis.
 
 He had not known the name was circled until Ysolde showed him the list in the hall. Now he looked at it for a second too long.
 

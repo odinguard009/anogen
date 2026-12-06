@@ -218,7 +218,7 @@ Same numbers.
 
 Too many stones. Too much weight. Too little care.
 
-Kell , dark hair slicked back, was moving this shipment the way he moved everything else.
+Kell, dark hair slicked back, was moving this shipment the way he moved everything else.
 
 Fast. Clean on paper. Rotten underneath.
 
@@ -256,7 +256,7 @@ That was how Mirelle worked.
 
 * * *
 
-Felix , lean with dark messy hair, arrived late and annoyed.
+Felix, lean with dark messy hair, arrived late and annoyed.
 
 He came up the warehouse ladder with his rifle case on his back and his lean frame moving carefully on the wet rungs.
 

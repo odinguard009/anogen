@@ -10,7 +10,7 @@ The breach became a story. The story became smaller each time it was told. By br
 
 Eden ate his porridge and said nothing.
 
-Felix , lean with dark messy hair, sat across from him with a notebook open and a pen behind his ear.
+Felix, lean with dark messy hair, sat across from him with a notebook open and a pen behind his ear.
 
 "Forty-eight," Felix said.
 
@@ -28,7 +28,7 @@ Felix turned the notebook so she could see. He had numbered them.
 
 Rowan leaned in. "Are they good?"
 
-"No," Lysette , silver-haired and watchful, said without looking up from her own book.
+"No," Lysette, silver-haired and watchful, said without looking up from her own book.
 
 Felix pointed at her. "You laughed at one."
 
@@ -68,7 +68,7 @@ It should have been easy.
 
 The class was in the warm room behind the infirmary, where the mana lamps hummed and the beds were always too clean. The instructor, a tired woman with grey hair, showed them how to seal a cut and keep a patient warm.
 
-Clara , small with a dark braid, was the best in the room.
+Clara, small with a dark braid, was the best in the room.
 
 Everyone knew it.
 
@@ -176,7 +176,7 @@ No grey seam on the outside. No crack he could see.
 
 That meant nothing.
 
-Bad stone did not always show from the outside. Okoru , tall and one-armed with cropped black hair, had said that.
+Bad stone did not always show from the outside. Okoru, tall and one-armed with cropped black hair, had said that.
 
 He closed the case.
 

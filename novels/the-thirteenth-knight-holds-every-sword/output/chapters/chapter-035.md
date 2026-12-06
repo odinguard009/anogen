@@ -4,7 +4,7 @@
 
 Rations week began with frozen bread.
 
-Eden, dark-brown hair pushed back from his forehead, stood in the stores line on Monday morning with his tray and his breath in the cold air. The bread in the crate was hard as a plate. It had been frozen on the road for two days, and the storekeeper had stacked it in rows like roof tiles.
+Eden, dark-brown hair pushed back from his forehead, stood in the stores line on Monday morning with his tray and his breath white in the cold air. The bread in the crate was hard as a plate. It had been frozen on the road for two days, and the storekeeper had stacked it in rows like roof tiles.
 
 A soldier knocked two loaves together. They clacked. Another soldier tried to bite one and put it down with a look of betrayal. The storekeeper pretended not to see.
 The storekeeper was the old groundskeeper from the school. He wore two coats and a scarf and an apron over both. He hummed the lullaby wrong while he counted.

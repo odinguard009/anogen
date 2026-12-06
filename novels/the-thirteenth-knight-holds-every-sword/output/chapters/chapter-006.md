@@ -4,7 +4,7 @@
 
 The group list went up after breakfast.
 
-Eden, upright and quiet, dark-brown hair still damp, stood with the others under the notice board in the west hall. The paper was new. The ink was still sharp.
+Eden, upright and quiet, dark-brown hair still damp from morning wash, stood with the others under the notice board in the west hall. The paper was new. The ink was still sharp and smelled faintly of the press.
 
 Students crowded around the other lists. The first list was a line of names Eden did not know. The fourth had two duelists and a mender. People pointed and argued about who had been placed where. The board had been wiped clean over summer, and every squad on it looked important.
 
@@ -12,7 +12,7 @@ Eden wanted the quietest one. He had wanted that since the lists were first ment
 
 He had put his name on the quiet list in his first week. It had been taken down. He put it back the next year. By the fifth year he no longer bothered.
 
-Okoru, the arms teacher, had written five names in a straight line.
+Okoru, the one-armed arms teacher, had written five names in a straight chalk line.
 
 Lysette. Rowan. Clara. Eden. Felix.
 

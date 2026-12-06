@@ -4,7 +4,7 @@
 
 The lake lay north of the house, past the pine road and the low stone wall.
 
-Eden, dark hair shadowing his calm face, walked down to it at nine in the morning with two fishing rods over his shoulder. The water was grey and flat. Mist sat on it in long strips. A wooden pier ran out from the shore, old and dark and wet.
+Eden, dark hair shadowing his calm face, walked down to it at nine in the morning with two fishing rods over his shoulder and a tin of bait in his hand. The water was grey and flat. Mist sat on it in long strips. A wooden pier ran out from the shore, old and dark and wet.
 
 The Duke was already on the pier.
 
@@ -244,7 +244,7 @@ Do not fail yours.
 
 He lay in the dark for a while. Then he got up, packed his bag, and went down to the kitchen.
 
-Bertram , immaculate in spotless gloves, was there, boots muddy, pouring tea.
+Bertram, immaculate in spotless gloves, was there, boots muddy, pouring tea.
 
 "You are leaving early," Bertram said.
 

@@ -8,7 +8,7 @@ He had been awake since four. The dream had come back twice, and both times he h
 
 It was not working.
 
-He sat at the end of the table with his cup in front of him and his eyes half shut. It was Monday. The hall was loud. Bread went past. Someone dropped a tray.
+He sat at the end of the table with his cup in front of him and his eyes half shut. It was Monday. The hall was loud with spoons, boots, and bench legs. Bread went past on a tray. Someone dropped a mug and swore.
 
 Rowan, tall and sun-brown with his coat half open, sat down beside him.
 

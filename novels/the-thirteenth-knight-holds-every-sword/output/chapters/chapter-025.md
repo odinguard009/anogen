@@ -4,7 +4,7 @@
 
 The roof glass was a lattice of iron and broken panes.
 
-Eden lay flat at the edge. Below, the atrium was lit by the terrorists' work lamps. Forty hostages stood in the middle of the floor with their hands on their heads. The terrorists, Embers, stood at the four doors. Ilsabet Rorke, Crown of Kaldmark, stood on the bandstand with a frost-veined graft on her neck. Eden knew her from the Vigil files.
+Eden lay flat at the stone edge, cold grit pressing through his coat. Below, the atrium was lit by the terrorists' work lamps. Forty hostages stood in the middle of the floor with their hands on their heads. The terrorists, Embers, stood at the four doors. Ilsabet Rorke, Crown of Kaldmark, stood on the bandstand with a frost-veined graft on her neck. Eden knew her from the Vigil files.
 
 Lysette, silver-haired and straight-backed, was beside him. Her gown was torn and her club was gone. The hatch behind them was shut. The terrorist below it had stopped pounding.
 

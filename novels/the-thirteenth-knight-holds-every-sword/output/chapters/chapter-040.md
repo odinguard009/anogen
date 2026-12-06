@@ -2,7 +2,7 @@
 
 > "A safe is a promise that the past will wait." - Ysolde
 
-Ysolde Lisle worked at midnight with one lamp and a cup of cold tea, pale and straight-postured with dark hair pinned tight.
+Ysolde Lisle worked at midnight with one lamp and a cup of cold tea, pale and straight-postured with dark hair pinned tight, the desk around her covered in clipped files.
 
 Her office was small and narrow, tucked under the palace stair. The walls were lined with shelves. Each shelf held files, and each file held a name, and each name was a person who had stopped being able to answer questions. She kept them in order. Someone had to.
 
@@ -56,7 +56,7 @@ She put the list in her pocket with the note about Wendell. The week Liora died.
 
 Ysolde did not believe in that kind of coincidence. She wrote a note in the margin and put the file on the other side of her desk.
 
-The next paper was a letter from Duke Argentine. It was written in the Duke's large, warm hand. He asked about his son. He asked about the academy. He said that Vice-headmaster Halvard Strent , neat grey-brown hair and a mild face, had written him a strange line about "the boy's late mother" and that he did not understand it, and would Ysolde please explain.
+The next paper was a letter from Duke Argentine. It was written in the Duke's large, warm hand. He asked about his son. He asked about the academy. He said that Vice-headmaster Halvard Strent, neat grey-brown hair and a mild face, had written him a strange line about "the boy's late mother" and that he did not understand it, and would Ysolde please explain.
 
 Ysolde read the line twice.
 

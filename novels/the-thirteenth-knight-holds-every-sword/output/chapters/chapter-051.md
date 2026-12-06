@@ -16,9 +16,9 @@ Under it, Lysette's scarf was still around his neck.
 
 He had not given it back. She had not asked.
 
-Across from him, Felix slept with his mouth open and his rifle case hugged to his chest like a pillow. Rowan snored against the window. Clara , small with a dark braid, sat beside Rowan with a wrapped box of medicine on her lap, awake but quiet.
+Across from him, Felix slept with his mouth open and his rifle case hugged to his chest like a pillow. Rowan snored against the window. Clara, small with a dark braid, sat beside Rowan with a wrapped box of medicine on her lap, awake but quiet.
 
-Lysette , silver-haired and watchful, sat two seats away with a notebook open.
+Lysette, silver-haired and watchful, sat two seats away with a notebook open.
 
 She had not written in it for ten minutes.
 
@@ -56,7 +56,7 @@ Camp breach. Mawgate under the yard. Groundskeeper Veil. Harrow, gaunt and scarr
 
 He did not say black openings. He did not say Seam Cut. He did not say white light.
 
-Ysolde , dark hair pinned back, wrote as he spoke.
+Ysolde, dark hair pinned back, wrote as he spoke.
 
 When he finished, she asked, "And the last words?"
 
@@ -152,7 +152,7 @@ Felix's, too quick and too light.
 
 Eden opened the door.
 
-Felix , lean with dark messy hair, came in without waiting, looked around the room, and nodded.
+Felix, lean with dark messy hair, came in without waiting, looked around the room, and nodded.
 
 "Still depressing," he said. "Good. I was worried the school gave you a better one."
 

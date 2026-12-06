@@ -10,7 +10,7 @@ White mana lamps hung from the ceiling in clean rows. Their light bounced off gl
 
 A place built to make people stop asking questions.
 
-Felix , lean with dark messy hair, leaned close.
+Felix, lean with dark messy hair, leaned close.
 
 "I feel like I should wash my hands," he whispered.
 
@@ -158,7 +158,7 @@ Kell's eyes moved to Eden.
 
 Stayed there.
 
-"Wren," Kell , dark hair slicked back, smile practiced, said.
+"Wren," Kell, dark hair slicked back, smile practiced, said.
 
 He made the name sound like he had tasted it before.
 
@@ -394,9 +394,9 @@ He wanted his stones everywhere.
 
 * * *
 
-Lysette , silver-haired and watchful, was in the committee room with the window open and two cups of tea gone cold.
+Lysette, silver-haired and watchful, was in the committee room with the window open and two cups of tea gone cold.
 
-Okoru , tall and one-armed with cropped black hair, sat on the table, not in a chair.
+Okoru, tall and one-armed with cropped black hair, sat on the table, not in a chair.
 
 Rowan was there too, which meant he had followed someone and no one had stopped him.
 

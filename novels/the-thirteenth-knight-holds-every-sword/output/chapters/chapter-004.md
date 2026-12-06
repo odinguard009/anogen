@@ -10,7 +10,7 @@ He had washed his right hand three times. The cut from the night before was clos
 
 The cut had come from a live wire in Solmarch. He had told no one. Felix would have made a joke. Lysette would have written it down.
 
-Lysette, silver-haired and straight-backed, was already at the table with a tray and a notebook. She looked at the hand.
+Lysette, silver-haired and straight-backed, was already at the table with a tray and a notebook, a cup of tea cooling beside her elbow. She looked at the hand.
 
 "Did you hurt yourself?"
 

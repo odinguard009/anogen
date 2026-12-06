@@ -240,7 +240,7 @@ The grey arm came first.
 
 Eden ducked under it. The grafted hand smashed a tent pole behind him. Wood exploded.
 
-Eden cut at Harrow's side. Harrow , gaunt and scarred, turned and caught [Inead] on a short iron blade in his human hand. The blades rang.
+Eden cut at Harrow's side. Harrow, gaunt and scarred, turned and caught [Inead] on a short iron blade in his human hand. The blades rang.
 
 The grey arm came again.
 
@@ -282,7 +282,7 @@ Eden stood.
 
 Behind Harrow, through the smoke, he saw Master Halvard Strent.
 
-Strent , with neat grey-brown hair and a mild face, was not fighting.
+Strent, with neat grey-brown hair and a mild face, was not fighting.
 
 He stood by the officers' table with a lamp in one hand and a list in the other, calm as a man taking attendance.
 

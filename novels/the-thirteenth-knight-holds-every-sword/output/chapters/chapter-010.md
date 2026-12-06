@@ -74,7 +74,7 @@ A clean file was not the same as an empty life. Lysette knew that. Her own file 
 
 That was what she told herself.
 
-Then she remembered the way he had answered Brandmeier in six correct words, and the way he had moved half a second late to everything except danger, and the way Okoru , tall and one-armed with cropped black hair, had stared at him after the stray blade.
+Then she remembered the way he had answered Brandmeier in six correct words, and the way he had moved half a second late to everything except danger, and the way Okoru, tall and one-armed with cropped black hair, had stared at him after the stray blade.
 
 A thin file could still be a lie.
 

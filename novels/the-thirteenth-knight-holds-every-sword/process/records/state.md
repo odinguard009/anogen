@@ -1,12 +1,12 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 57 (Wed 17 Feb, PR 113) [arc 2 rewrite]
+## After ch 58 (Wed 3 Mar, PR 113) [arc 2 rewrite]
 
-- Eden Wren (18): officially rank 8 after mana orb test, but assessor and Lysette noticed a faint fourth note.
-- Lysette Hollen: suspicious; wrote the hour after the test.
-- Assessor (city office): recorded rank 8 publicly, kept a private note.
-- Felix/Rowan/Clara: present in normal school life.
-- Open threads: private assessor note; Lysette suspicion; Rowan-named ledger date.
+- Eden Wren (19): kept birthday quiet; received Duke socks/letter and Felix pie.
+- Lysette Hollen: asked why Eden hides; recorded his answer.
+- Felix/Rowan/Clara: normal school presence.
+- Ambrose Kell: first stone shipment passed docks.
+- Open threads: assessor private note; ledger/Ronan date; Kell stone shipment entering school.
 
 ## Next
-- Ch 58 per arc-2 outline. Obey world-lock/canon, N12 worldbuilding, no info dump.
+- Ch 59 per arc-2 outline. Obey world-lock/canon, N12 worldbuilding, no info dump.

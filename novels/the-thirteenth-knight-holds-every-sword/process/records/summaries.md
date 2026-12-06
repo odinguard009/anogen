@@ -228,3 +228,7 @@ hook: question | open: why Rowan's name is in the ledger; what the Silver Lists 
 ## Ch 57 - Four Notes
 Wed 17 Feb PR 113. Year Five takes the mana orb assessment. Eden tries to hold to rank 8, but the [mana orb] rings once, then gives extra notes; only he and the assessor catch a faint fourth. The assessor records eight but tests him again and keeps a private note. Lysette watches, confirms she heard four, and writes the hour.
 hook: reveal | open: what the assessor wrote privately; how much Lysette suspects; can Eden keep hiding | debts: none | knows: assessor and Lysette notice the extra/fourth note; Eden remains officially rank 8 | first-use: [mana orb]
+
+## Ch 58 - Nineteen
+Wed 3 Mar PR 113. Eden turns nineteen quietly. Felix gives him a pie with a Veil warning note, the Duke sends socks and a short letter, and Lysette asks why he hides so much. Eden answers with a fact; Lysette writes it down and underlines nothing. That night Kell's first stone shipment reaches the docks and passes through on clean paperwork.
+hook: threat | open: Kell's stones entering academy supply; who will notice the seam | debts: none | knows: Eden shares a partial truth with Lysette; Kell shipment reaches docks | first-use: none

@@ -68,23 +68,25 @@ Voices came out of the walls.
 
 The bar swung again. Eden ducked and stepped right. He caught the board edge and pushed off. The thing lunged after him. Its boots struck the floor. Plugs fell and bounced. Eden grabbed one and threw it at the lamp cord. The cord swung. Light jumped across the wall.
 
-The Veil kicked the board. Eden jumped back. Copper wire slid under his boot and went taut. He cut it with Exa's edge. The wire dropped. The thing came on anyway.
+The Veil kicked the board. Eden jumped back. Copper wire slid under his boot and went taut. He raised his arm. A black lance rose out of his shadow.
 
-The thing threw itself into the opening. Its hand came out beside Eden's ear. He knocked it away. It tried again. He caught its wrist and pushed. The board took the weight. Splinters fell. A voice screamed from a plug in his hand. He dropped the plug and struck the board with the lance butt. The plug went quiet.
+**[Exa]**.
+
+He cut the wire with Exa's edge. The wire dropped. The thing came on anyway.
 
 Eden needed somewhere to put the thing's reach, and the board had made one. He opened a black opening in the square of shadow on the left. It was a cut in the dark with no light inside. Anything sent into that shadow would come out somewhere else. The cable shadows slid toward it like water toward a drain.
 
 The Veil saw it.
 
+The thing threw itself at the opening. Its hand came out beside Eden's ear. He knocked it away. It tried again. He caught its wrist and pushed. The board took the weight. Splinters fell. A voice screamed from a plug in his hand. He dropped the plug and struck the board with the lance butt. The plug went quiet.
+
+The thing came again. Eden stepped to the side and caught its shoulder with Exa's shaft. It drove a knee into his thigh. He held the shaft across its chest and pushed it back into the board. The copper frame shook. The thing's fingers found his collar and pulled. Eden hit its wrist, broke the grip, and stepped back into the open floor.
+
 Eden backed. The bar struck the frame. Wood jumped. He stepped inside the swing and hit the thing's arm with Exa's shaft. The bar flew loose and skidded under the desk. The thing did not follow it. It opened its mouth and let out six voices at once.
 
 It drove forward, bar high, and forced Eden back toward the corridor door. One step. Two. His heel hit the threshold. The bar came down again, hard enough to dent the door frame.
 
-Eden raised his arm. A black lance rose out of his shadow.
-
-**[Exa]**.
-
-He tapped the ring at its end. Two tall black wings opened from the shaft and closed in front of him. They were leaf-shaped, half as tall as the door, and hot metal smelled from them. The bar struck the wings and rang like a bell. One tap folded them back into the lance.
+He tapped the ring at Exa's end. Two tall black wings opened from the shaft and closed in front of him. They were leaf-shaped, half as tall as the door, and hot metal smelled from them. The bar struck the wings and rang like a bell. One tap folded them back into the lance.
 
 The wings took the next blow. The bar struck iron and bent. Eden stepped in and caught the thing's wrist with his left hand. He drove his knee into its hip. It stumbled back. He pulled the wings shut and opened them again in its face. The borrowed eyes shut. Then they opened.
 
@@ -144,7 +146,7 @@ Eden drew **[Inead]**, the gold blade he knew from the Vault, the armory where t
 
 He stepped left. The thing swung. Eden ducked under the bar and caught its collar. He pulled. The borrowed body came with him. He drove it into the board. The grey knot showed again.
 
-Gold light filled the narrow room. The blade was a line of sun. He cut once, through the grey knot. The weapon would need two minutes before it could fire again. He did not need a second shot.
+Gold light filled the narrow room. The blade was a line of sun. He cut once, through the grey knot.
 
 The skin turned to glass.
 

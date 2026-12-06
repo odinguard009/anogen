@@ -396,3 +396,10 @@ hook: reversal | open: Eden vs Valerius duel; masked Wren threat still unresolve
 - Lysette confirms Rowan/Seraphine but leaves Eden out of her report; her mother sees the light-shaped gap in her notes.
 - Lysette's mother calls her to office after class and presses her on the missing name.
 - Police seek emergency city-wide powers (curfew/search/sweep).
+
+## Ch 83 Twelve Banners
+- hook: Kell says at dinner that he wants one more.
+- Eden maps the Founders' Day parade route at dawn (south gate to bronze horse), counting twelve chalk truck boxes and usable banner shadows.
+- Felix hears a late/last truck from the bridge; they suspect a false bottom.
+- Eden eats a free baker's roll in front of the bronze horse (comedy beat) and plans to empty the wrong trucks via banner shadows.
+- At dinner a Kell man says "one more," confirming another hidden piece.

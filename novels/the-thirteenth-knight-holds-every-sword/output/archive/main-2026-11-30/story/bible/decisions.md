@@ -1,1 +1,0 @@
-- 2026-11-29 plain names in arc 1: the Lantern Ball is called "the dance" in narration to keep the name count low (outline name kept in the outline and the summaries).

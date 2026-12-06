@@ -110,8 +110,6 @@ Below, Seraphine stumbled back into Felix. Felix fell on his elbows. The floor w
 
 The chain end swung over an empty floor.
 
-The chain end swung over an empty floor.
-
 For one second no one moved. Then someone screamed, and the atrium broke into noise.
 
 Eden pulled [Exa] back. The opening closed. His arm was cold to the shoulder. The Chill went through him and left him shaking.

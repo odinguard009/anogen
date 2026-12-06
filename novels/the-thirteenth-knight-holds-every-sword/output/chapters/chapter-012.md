@@ -279,8 +279,7 @@ When the bell rang, Lysette stood first.
 
 She collected the empty trays in one stack. Eden put his spoon on his tray. Felix folded the napkin with the record day on it. Rowan picked up the lantern. Clara picked up the bag. No one said anything for a few seconds, and the quiet was not empty.
 
-When the bell rang, Lysette stood first.
-"Classes," she said. She picked up both empty trays.
+"Classes," she said. She picked up both trays and held them steady against her hip.
 
 "I can carry mine," Eden said.
 

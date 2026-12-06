@@ -70,7 +70,7 @@ Vesk kept talking. He talked about the biscuit's shape and the biscuit's colour.
 
 Eden went along the wall.
 
-He kept out of the lamp light. He kept to the shadow of the armory. The mirror line crossed the stone in front of him. He knelt and put [Exa] into the shadow under the post.
+He kept out of the lamp light. He kept to the shadow of the armory. The mirror line crossed the stone in front of him. He knelt, drew [Exa] from his shadow, and put the point into the shadow under the post.
 
 He drew [Inead].
 

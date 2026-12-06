@@ -65,3 +65,11 @@ Read this file before any other style file. If another file disagrees with this 
 - **Spirit beasts.** Mechanical magical animals, never human-shaped, with no centaur mode. Called only when needed, alone or with the armor. Their modes are mount, armor layer, vehicle or weapon (input/bible/creatures.md).
 - **Void Knights.** Melsche, the Tutor, the Twelve Pillars and the Sleeping Legion soldiers are souls, not living people. They wear black armor always, in sleep and dreams too, and the armor never comes off. Never call them alive, a man or a boy (input/bible/creatures.md).
 - Simple words still win. Describe the look with plain nouns and verbs. Do not stack adjectives. One picture per sentence.
+
+## 10. Descriptive quality checklist (every chapter; no info dump)
+- Character present = visible cue. When a named recurring character appears, show at least one physical cue from `input/bible/appearance.md` (hair/eyes/face/build/posture/distinguishing detail) through action, not a list.
+- Objects/places feel real. Give important objects and rooms one concrete detail (material, condition, sound, smell, temperature, weight, color, wear). Example: "a brass mana lamp, its glass chimney smudged with soot."
+- Subject + action clarity. Avoid vague "it/there" chains. Name who acts, what they touch, and what changes.
+- Sensory spread. Across the chapter include small sensory details (sound, texture, smell, light, temperature) where natural.
+- Keep it alive, not heavy. 1-2 concrete details per beat/paragraph cluster. Do not pause the scene for description tours.
+- Canon lock: Hollen family trait = silver hair (Lysette/Corentin/mother). Argentine gold eyes stay unobvious until reveal plan.

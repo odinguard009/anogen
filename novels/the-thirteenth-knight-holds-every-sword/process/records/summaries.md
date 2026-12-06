@@ -270,3 +270,10 @@ hook: reversal | open: Eden vs Valerius duel; masked Wren threat still unresolve
 - Rowan and Clara quarrel; he feels carried and stops thanking her out loud, leaving the hurt unresolved.
 - Seraphine's red notebook comedy beat lands during the match.
 - At the ring edge an old lamp stone splits and burns a bystander's hand, and Eden spots a too-clean white card in the sand.
+
+## Ch 65 Burned Hand
+- hook: A Kell card is found in the burned boy's pocket and taken by a too-smooth guard.
+- After a volatile lamp stone cracks at the arena and burns Perrin's hand, Clara treats him while the crowd looks for a culprit.
+- Eden quietly closes the cracking stone through the barrel shadow; the crowd sees it go dark and blames the Thirteenth.
+- A clean Kell-style card falls from Perrin's pocket; a suspicious guard pockets it as "evidence" and leaves.
+- Rowan and Clara remain strained but share a small practical moment while taking Perrin to the infirmary.

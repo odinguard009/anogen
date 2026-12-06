@@ -208,3 +208,7 @@ hook: question | open: who is behind the cheap stone offer; will Lysette speak a
 ## Ch 52 - Cheap Stone
 Tue 9 Feb PR 113. Eden watches a lamp-stone delivery truck enter the academy and sees a grey seam under the tarp; Okoru warns cheap stones crack and burn. Rowan gets the delivery log, and Eden, Felix, and Okoru find grey dust left by the unloaded crates. A leaflet cadet repeats the firm's line, "always wants one more." Eden and Felix trace the dock office and recover a torn slip showing the same firm sent stones to the south wall camp; Lysette takes the slip and adds it to her notes.
 hook: reveal | open: why the same firm supplied camp and school; what "one more" means; are the stones unstable | debts: none | knows: Lysette confirms the stamp matches camp supply slips; Eden and Felix find the south wall camp line on the slip | first-use: none
+
+## Ch 53 - Normal Days
+Wed 10 Feb to Thu 11 Feb PR 113. School settles into routine after the wall. Felix restarts his joke count, Rowan misses Clara's strain, and Lysette intervenes when Clara overuses healing in practice. Eden and Lysette quietly align on watching the cheap stones while the group keeps up normal class life. Seraphine returns to the circle's orbit, and Lysette tells Eden her mother is coming for a police spring hearing.
+hook: threat | open: Lysette's mother and the hearing; Clara overworking; the cheap stone problem | debts: none | knows: Eden and Lysette both notice Clara hiding strain; Eden learns Lysette's mother is coming to a hearing | first-use: none

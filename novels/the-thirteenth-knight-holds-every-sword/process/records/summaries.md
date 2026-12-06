@@ -284,3 +284,10 @@ hook: reversal | open: Eden vs Valerius duel; masked Wren threat still unresolve
 - The swap makes Seraphine realize her Mischief reach can move more than small joke targets (boards/knife/stone), frightening her.
 - Valerius wins his semifinal cleanly and looks for Eden in the crowd; Eden keeps cover.
 - Eden spots a red lens flash from a dark tea-shop roof window aimed at the yard.
+
+## Ch 67 Trophy
+- hook: Kell's men measure the Founders' Day parade route under bridge-arch 9.
+- Valerius wins the final cleanly while the trophy is found stuck in a sandbag, turning the ceremony into a joke.
+- Valerius publicly demands a rematch with Eden; Eden refuses in front of the crowd.
+- The crowd turns against Eden as the quiet/arrogant boy while Valerius takes the cup and the praise.
+- Leaving the yard, Eden spots Kell's men measuring the Founders' Day parade route and marking the road.

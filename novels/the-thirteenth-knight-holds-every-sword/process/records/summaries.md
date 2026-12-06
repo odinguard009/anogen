@@ -369,6 +369,13 @@ hook: reversal | open: Eden vs Valerius duel; masked Wren threat still unresolve
 - A guard falls on the stairs; Clara uses [Green Cradle] (first use) to cradle and stabilize him for healing.
 - The school blames the Thirteenth after the grounds man finds an empty bracket; news arrives of a Lanternhouse safe opened by one shot.
 
+## Ch 79 Sorry Closed
+- hook: The ledger names Volkhovar money.
+- Eden and Felix find Lanternhouse safe opened cleanly; Hald left only a note ("Sorry, we are closed") and took a route ledger.
+- Kell's men are already hunting the thief/ledger; Lysette shares what she knows.
+- A crumpled porter's bill reveals the last hauler route to Founders' road with stone load paid in full.
+- The bill's stamp reveals Volkhovar money behind the route.
+
 ## Ch 80 Polite
 - hook: Fake calling cards with the Vigil's mark appear across the city.
 - Lysette records the witness-room blank lock (no mark, witness silent); Eden recognizes Hald's hand.

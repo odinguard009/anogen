@@ -319,3 +319,10 @@ hook: reversal | open: Eden vs Valerius duel; masked Wren threat still unresolve
 - Eden slips back inside through [Shadow Step] threshold, hides under cellar stair as police search, and avoids the bursting crate that burns a clerk's hand.
 - Felix uses [Long Trail] (first use) to mark the fleeing watchman; the arrow follows around the corner and pins him.
 - Eden steals more evidence and escapes unseen; the captured watchman dies and reveals a grey seam inside his arm.
+
+## Ch 72 Cold Seam
+- hook: Kell's stamp is on the crate.
+- In the cold room, Eden, Felix, and Captain Lysette Hollen examine the dead runner's arm seam.
+- The seam is not metal or string and moves when lamp light/heat comes near; Eden records the fact without naming it.
+- They inspect seized crates and find Kell's stamp on a stone case.
+- Eden connects the seam, Kell's stones, and the measured parade route as a larger threat.

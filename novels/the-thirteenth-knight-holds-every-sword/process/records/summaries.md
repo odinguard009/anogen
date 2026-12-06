@@ -417,3 +417,11 @@ hook: reversal | open: Eden vs Valerius duel; masked Wren threat still unresolve
 - Rowan thanks Lysette for yard help and mentions Clara fixed his sleeve; Lysette decides not to tell him what she saw about Eden.
 - She lets him go without speech/warning.
 - From garden wall Lysette sees the first unmarked cargo hauler take a wrong turning toward old store lane before dawn.
+
+## Ch 86 Brass and Banners
+- hook: The first truck stops where no truck should stop.
+- Founders' Day begins: bad brass band, crowd, banners, twelve parade trucks roll in.
+- Rowan-Clara R1: Clara sews Rowan's loose festival-coat button without being asked.
+- Felix-Seraphine F1: Felix counts Seraphine's ribbon swaps aloud and she lets him.
+- Eden watches from roof (Inead shut); fake Vigil figure appears, crowd cheers, drops fake cards.
+- Last truck (#12, dark blue banner) stops at wrong spot; Eden sees a box handed off under cover.

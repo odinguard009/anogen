@@ -263,3 +263,10 @@ hook: reversal | open: Eden vs Valerius duel; masked Wren threat still unresolve
 - Valerius presses honestly and uses [Writ of Binding] (gold rule-light on Eden's sword that stops it rising above a set line for three breaths).
 - Eden rides the bind, then lifts late on purpose; Valerius wins by one touch and is furious because Eden did not truly fight him.
 - After the match Rowan/Clara/Felix check on Eden while Kell moves in close to recruit Rowan.
+
+## Ch 64 Weak Spots
+- hook: A stone in the arena cracks and burns a boy's hand; a clean Kell-style card falls from his pocket.
+- Rowan wins his bout but learns Clara went to the judge table and asked Seraphine to hold back her "weak spots" list to smooth his path.
+- Rowan and Clara quarrel; he feels carried and stops thanking her out loud, leaving the hurt unresolved.
+- Seraphine's red notebook comedy beat lands during the match.
+- At the ring edge an old lamp stone splits and burns a bystander's hand, and Eden spots a too-clean white card in the sand.

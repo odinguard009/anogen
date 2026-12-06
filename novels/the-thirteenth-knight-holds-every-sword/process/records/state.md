@@ -1,12 +1,12 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 54 (Fri 12 Feb, PR 113) [arc 2 rewrite]
+## After ch 55 (Sat 13 Feb, PR 113) [arc 2 rewrite]
 
-- Eden Wren (18): back in school routine, questioned by Valerius, still hiding.
-- Valerius Kade: suspicious of Halberg's budget and parade questions; watching Eden.
-- Archduke Halberg: pushing war budget and asking about parade route.
-- Lysette / Felix / Clara / Rowan: in school routine.
-- Open threads: Lanternhouse stones and donors; Halberg's parade interest; Valerius's suspicion.
+- Eden Wren (18): met Ambrose Kell, saw grey seam in showroom stone, refused recruitment.
+- Felix Ashgrove: witnessed the meeting and took Kell's card.
+- Ambrose Kell: Lanternhouse seller; knows Eden's name and wants him.
+- Lysette Hollen / Okoru: received report, treating stones as dangerous.
+- Open threads: Kell's interest in Eden; hidden bad stones; Lanternhouse contract.
 
 ## Next
-- Ch 55 per arc-2 outline. Obey world-lock/canon, N12 worldbuilding, no info dump.
+- Ch 56 per arc-2 outline. Obey world-lock/canon, N12 worldbuilding, no info dump.

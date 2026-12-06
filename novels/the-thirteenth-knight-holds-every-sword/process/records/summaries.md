@@ -216,3 +216,8 @@ hook: threat | open: Lysette's mother and the hearing; Clara overworking; the ch
 ## Ch 54 - Iron Budget
 Fri 12 Feb PR 113. In a palace council room, Valerius hears Archduke Halberg and ministers push a war budget swollen by transport lines and cheap stone contracts tied to Lanternhouse. He challenges the vague numbers but gets only smooth deflection. Later he asks Eden why he hides; Eden gives a short true answer about drawing eyes. Valerius leaves more suspicious of Halberg's parade interest and of Eden's calm.
 hook: threat | open: what Halberg plans for Founders' Day; what Lanternhouse is doing with stones; will Valerius keep digging | debts: none | knows: Valerius learns Lanternhouse donors/stone contracts sit in the war budget; Valerius presses Eden about hiding | first-use: none
+
+## Ch 55 - Bright Room
+Sat 13 Feb PR 113. Eden and Felix visit the Lanternhouse showroom to compare suppliers. Kell charms customers with cheap bright stones, but Eden sees a grey seam inside a display stone for one breath. Kell offers Eden a job and says he always wants one more; Eden refuses in six words. Kell writes Wren on a card before they leave. Back at school, Lysette records the signs and warns Eden not to go back.
+hook: reveal | open: how Kell knows Eden's name; how deep the stone problem goes; what Lanternhouse is really selling | debts: none | knows: Kell knows Eden's name; Eden/Felix/Lysette/Okoru know the showroom stone showed a grey seam | first-use: none
+

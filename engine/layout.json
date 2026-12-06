@@ -469,13 +469,6 @@
       "owns": "who knows what since which chapter",
       "not_here": "hidden truths -> input/bible/secrets.md",
       "title": "Knowledge"
-    },
-    {
-      "path": "input/style/style-lock.sha256",
-      "kind": "STYLE",
-      "owns": "sha256 lock for style-pack.md",
-      "not_here": "the style text -> input/style/style-pack.md",
-      "title": "Style lock"
     }
   ]
 }

@@ -256,3 +256,10 @@ hook: reversal | open: Eden vs Valerius duel; masked Wren threat still unresolve
 - Lysette almost writes the gap, then shuts her black book when police knock.
 - Her mother, Captain Hollen of the Crown Police, arrives with a team on Lanternhouse stone-transport/bad-paper business and notices Wren's name on the board.
 - Lysette refuses to write what she cannot prove and only records the official result, but agrees to show her mother Eden tomorrow.
+
+## Ch 63 Finger
+- hook: Kell offers Rowan a lamp-stone sponsorship.
+- In the senior quarterfinal, Eden deliberately loses to Crown Prince Valerius Aurenmark by a finger's width to protect rank-eight cover.
+- Valerius presses honestly and uses [Writ of Binding] (gold rule-light on Eden's sword that stops it rising above a set line for three breaths).
+- Eden rides the bind, then lifts late on purpose; Valerius wins by one touch and is furious because Eden did not truly fight him.
+- After the match Rowan/Clara/Felix check on Eden while Kell moves in close to recruit Rowan.

@@ -1,16 +1,16 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 49 (Thu 28 Jan, PR 113) [arc 1 rewrite]
+## After ch 50 (Fri 29 Jan, PR 113) [arc 1 rewrite]
 
-- Eden Wren (18): killed Harrow with Seam Cut, hid the truth in plain sight, heard "Liora's boy".
-- Clara Morn: wounded, alive at the step.
-- Rowan Hale: holding the line, protecting the boy.
-- Felix Ashcroft: saw Eden stop Harrow with a look and kept silent; covered for him.
-- Lysette Hollen: used Witness replay, saw white light where Eden stood, said nothing.
-- Okoru: holding the line.
-- Desmond Harrow: dead, turned to grey dust.
-- Master Halvard Strent: was seen directing troops calmly during breach.
-- Open threads: Lysette's replay; "Liora's boy"/Tailor message; Clara's wound; camp aftermath and nest closure.
+- Eden Wren (18): helped close the Mawgate tunnel, shaken by Harrow's "Liora's boy" message, wants to be seen by Lysette and fears it.
+- Clara Morn: alive, wounded, recovering at camp.
+- Rowan Hale: stayed close to Clara.
+- Felix Ashcroft: kept borrowed [Thessa] for now; admitted he saw Eden stop Harrow and chose trust.
+- Lysette Hollen: knows the replay showed white light; avoided naming it.
+- Okoru: alive, helped hold and close out the aftermath.
+- Perrin / conscript boy: alive.
+- Master Halvard Strent: present in camp aftermath, calm and clean.
+- Open threads: Lysette's next move; Tailor/Strent link to Liora's boy; Clara's recovery; post-breach camp politics.
 
 ## Next
-- Ch 50 per arc-1 outline. Obey world-lock/canon, N12 worldbuilding, no info dump.
+- Ch 51 per arc-2 outline. Obey world-lock/canon, N12 worldbuilding, no info dump.

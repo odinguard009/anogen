@@ -410,3 +410,10 @@ hook: reversal | open: Eden vs Valerius duel; masked Wren threat still unresolve
 - Ysolde gives Eden a blank form and no advice; he cannot fill it beyond the date.
 - Lysette returns Eden's red scarf without a word (E3 beat); Eden cannot answer.
 - Eden keeps form/scarf, sleeps badly with parade and unresolved questions ahead.
+
+## Ch 85 Garden Goose
+- hook: The first truck takes the wrong turning at dawn.
+- Lysette, after the report-gap confrontation, sits in school garden; a goose steals Rowan's hat (comedy).
+- Rowan thanks Lysette for yard help and mentions Clara fixed his sleeve; Lysette decides not to tell him what she saw about Eden.
+- She lets him go without speech/warning.
+- From garden wall Lysette sees the first unmarked cargo hauler take a wrong turning toward old store lane before dawn.

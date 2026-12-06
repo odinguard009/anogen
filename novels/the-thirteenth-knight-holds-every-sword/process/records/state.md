@@ -1,13 +1,12 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 84 (Wed 9 Jun, PR 113) [arc 2]
+## After ch 85 (Thu 10 to Fri 11 Jun, PR 113) [arc 2]
 
-- Eden Wren (18): received blank form from Ysolde (no advice); received red scarf back from Lysette without words; unresolved.
-- Lysette Hollen (18): returned washed red scarf to Eden without a word.
-- Ysolde Wren (37): gave Eden blank form, refused to direct him.
-- Rowan Tallis (18)/Felix Ashgrove (18): dorm scene; parade prep.
-- Hook: parade in three days.
-- Open threads: emergency powers; fake cards/fake openings; Hald secret; Kell/Volkhovar route; "one more"; which trucks carry stones.
+- Lysette Hollen (18): chose not to tell Rowan about Eden/gap; saw first unmarked hauler take wrong turning before dawn.
+- Rowan Tallis (18): garden scene with Lysette; unaware.
+- Eden Wren (18): still carrying blank form/scarf burden (from ch84).
+- Hook: first truck moved wrong before dawn.
+- Open threads: emergency powers; fake cards/fake openings; Hald secret; Kell/Volkhovar route; "one more"; wrong-moving truck.
 
 ## Next
-- Ch 85 per arc-2 outline. Obey world-lock/canon, N12/N13, no info dump.
+- Ch 86 per arc-2 outline. Obey world-lock/canon, N12/N13, no info dump.

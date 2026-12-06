@@ -1,12 +1,12 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 58 (Wed 3 Mar, PR 113) [arc 2 rewrite]
+## After ch 59 (Thu 4 Mar, PR 113) [arc 2 rewrite]
 
-- Eden Wren (19): kept birthday quiet; received Duke socks/letter and Felix pie.
-- Lysette Hollen: asked why Eden hides; recorded his answer.
-- Felix/Rowan/Clara: normal school presence.
-- Ambrose Kell: first stone shipment passed docks.
-- Open threads: assessor private note; ledger/Ronan date; Kell stone shipment entering school.
+- Eden Wren (18): confirmed Lanternhouse stone smuggling signs and found masked Wren on Silver Lists board.
+- Vesk/Mirelle: Vigil support, confirmed Hush trace.
+- Felix Ashgrove: detected false bottom with [Trail].
+- Lysette Hollen: saw masked Wren entry; suspects more.
+- Open threads: masked Wren entrant; false-bottom cargo; Hush/graft link; tournament opening.
 
 ## Next
-- Ch 59 per arc-2 outline. Obey world-lock/canon, N12 worldbuilding, no info dump.
+- Ch 60 per arc-2 outline. Obey world-lock/canon, N12 worldbuilding, no info dump.

@@ -232,3 +232,7 @@ hook: reveal | open: what the assessor wrote privately; how much Lysette suspect
 ## Ch 58 - Nineteen
 Wed 3 Mar PR 113. Eden turns nineteen quietly. Felix gives him a pie with a Veil warning note, the Duke sends socks and a short letter, and Lysette asks why he hides so much. Eden answers with a fact; Lysette writes it down and underlines nothing. That night Kell's first stone shipment reaches the docks and passes through on clean paperwork.
 hook: threat | open: Kell's stones entering academy supply; who will notice the seam | debts: none | knows: Eden shares a partial truth with Lysette; Kell shipment reaches docks | first-use: none
+
+## Ch 59 - False Bottom
+Thu 4 Mar PR 113. Eden, Vesk, and Mirelle watch a Lanternhouse barge at the docks and confirm grey-seamed stones, a grafted dock worker, and Hush smell. Felix uses [Trail] to detect a false bottom in the front crate stack; Eden marks the route and crate. At school, the Silver Lists tournament board includes a masked "Wren" entry, tying back to the ledger date.
+hook: question | open: who entered masked Wren; what is hidden in false bottom; Hush link to stones | debts: none | knows: Eden team confirms bad stones/false bottom/Hush trace; masked Wren appears on tournament list | first-use: [Trail]

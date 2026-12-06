@@ -16,7 +16,7 @@ She checked the library steps, the notice case, and the west lamp. One bulb was 
 
 At the next table, Rowan and Clara were laughing.
 
-Lysette did not look at them.
+Lysette, white-haired and straight-backed, did not look at them.
 
 "You cannot hear us," Rowan said.
 
@@ -28,7 +28,7 @@ Lysette did not look at them.
 
 "Your ears point at us."
 
-Clara put a hand on Rowan's sleeve. "Leave her."
+Clara, with her dark braid over one shoulder, put a hand on Rowan's sleeve. "Leave her."
 
 "I am being friendly."
 
@@ -96,9 +96,9 @@ Lysette put the letter back in her bag.
 
 At lunch, the four of them sat together because Rowan had pulled out chairs before anyone could decide not to.
 
-Felix was there too, which made it five. Seraphine came with her red box and made it six.
+Felix, narrow-shouldered and quick-eyed, was there too, which made it five. Seraphine came with her red box and made it six.
 
-Seraphine put the box down and looked at Eden.
+Seraphine, her pale-gold hair tied with a red ribbon, put the box down and looked at Eden.
 
 "You'd save me, right?" she asked.
 
@@ -138,7 +138,7 @@ Seraphine looked delighted. "Now there is."
 
 Felix wrote on a paper napkin. He wrote *one* in large letters.
 
-Rowan leaned across the table. "I want two."
+Rowan, tall and sun-brown with his coat half open, leaned across the table. "I want two."
 
 Seraphine looked at him. "You are not in the joke count."
 

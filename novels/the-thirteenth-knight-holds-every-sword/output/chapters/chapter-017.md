@@ -8,7 +8,7 @@ The crowd was bigger now. Word had gone through the school that the prince had a
 
 Eden took the practice lance from the rack. The same cracked shaft. He had not replaced it. The crack was a fact he knew.
 
-Valerius stood north of the line. Eden stood south. The judges took their bench again. Okoru returned to the west wall. This time she did not chew.
+Valerius, neat-haired and rigid-backed, stood north of the line. Eden stood south. The judges took their bench again. Okoru returned to the west wall. This time she did not chew.
 
 The prince's blade was clean. He held it differently now, lower and closer to the body. He had been told to try. He meant it.
 
@@ -121,7 +121,7 @@ Okoru picked her clipboard back up. She looked at Eden for one beat, then wrote 
 
 He walked off the yard.
 
-Lysette came down from the wall with a roll of bandage in her hand. She did not ask if he was hurt. She took his right hand and looked at the knuckles.
+Lysette, with her pale braid and watchful eyes, came down from the wall with a roll of bandage in her hand. She did not ask if he was hurt. She took his right hand and looked at the knuckles.
 
 "Sit," she said.
 
@@ -165,7 +165,7 @@ She stood. The bandage was white against his hand. She had done a careful job, a
 
 She walked away before he could answer.
 
-Felix was waiting at the gate. He had a bun in his hand and a look on his face that Eden could not read.
+Felix, dark-haired and lean, was waiting at the gate. He had a bun in his hand and a look on his face that Eden could not read.
 
 "One finger," Felix said.
 

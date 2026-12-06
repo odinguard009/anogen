@@ -9,7 +9,7 @@ Eden stood on the front battlement at dawn with his squad and looked out. The pa
 
 The wind carried grey dust. It stuck to the stone and to Eden's coat and to the inside of his mouth. He spat once and wiped his lips. The grey dust tasted of iron.
 
-Rowan pulled his collar up. Clara tied a cloth over her mouth. Felix checked [Nera] and put it back in his panther's shadow. Lysette wrote in her book with cold fingers.
+Rowan, tall and sun-brown with his coat half open, pulled his collar up. Clara tied a cloth over her mouth. Felix checked [Nera] and put it back in his panther's shadow. Lysette wrote in her book with cold fingers.
 The squad had been posted as its own unit for the first time.
 
 Eden read the posting order twice, then a third time. It was the first order with his squad on it and no one else. It listed five names and a sector number. It did not list a supervising knight. Okoru's signature was at the bottom, and under it a line: *Hold the sector. Lose nobody.* They had a stretch of battlement and a small tower and a list of watches. Lysette had the list. She read it aloud twice.
@@ -39,7 +39,7 @@ Felix raised a hand.
 
 "Good. Come here."
 
-Felix stepped forward. The sergeant pointed at the parapet and the mist beyond it.
+Felix, narrow-shouldered and quick-eyed, stepped forward. The sergeant pointed at the parapet and the mist beyond it.
 
 "Look out there. What do you see?"
 
@@ -57,7 +57,7 @@ The cadet near the back, a thin boy with an army badge, raised his hand.
 
 Okoru, who stood by the tower door, said, "Yes."
 
-Okoru had come with them to the Wall. Eden had not expected it. She stood at the tower door in a heavy coat with her clipboard under one arm. She did not chew. She watched the mist and said nothing.
+Okoru, one-armed and solidly built, had come with them to the Wall. Eden had not expected it. She stood at the tower door in a heavy coat with her clipboard under one arm. She did not chew. She watched the mist and said nothing.
 The cadet lowered his hand.
 
 The other cadet whispered something and he shook his head. "Then I will not hear any."
@@ -95,7 +95,7 @@ The pistol cracked. The ball struck the plate and slid off with a bright sound.
 
 "This is Ward-plate," the sergeant said. "It stops lead. It does not stop aura, and it does not stop steel with aura behind it. Write that down."
 
-Lysette was already writing.
+Lysette, white-haired and straight-backed, was already writing.
 
 A whistle came from the watchtower.
 
@@ -136,7 +136,7 @@ The veterans on the wall did not cheer. One of them nodded. The sergeant nodded 
 
 "They are finished," the sergeant said. "Lead sinks into them. Aura cuts them. Remember the difference."
 
-Clara watched the grey dust settle. "Does it always take two?"
+Clara, with her dark braid over one shoulder, watched the grey dust settle. "Does it always take two?"
 
 "Always takes two. One to hold, one to cut."
 

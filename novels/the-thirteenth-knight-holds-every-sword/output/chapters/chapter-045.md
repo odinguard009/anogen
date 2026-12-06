@@ -124,7 +124,7 @@ He twisted the blade and ripped it free. The Veil staggered back. Eden followed 
 
 Around them the camp was shouting now. Soldiers running. Dorn's voice cutting through the yard.
 
-Lysette was there.
+Lysette, her platinum-white braid slipping over one shoulder, was there.
 
 She had come from the officer line with her pistol in both hands, face white, eyes fixed on the thing in the groundskeeper's coat.
 

@@ -1,474 +1,481 @@
 {
- "_kind": "CONFIG",
- "_about": "The standard layout of every novel: one file = one kind of content. Read by tools/layout_check.py and tools/novel.py (new). Edit only with the owner's order; docs/standard.md explains it.",
- "version": 1,
- "kinds": {
-  "RULE": "says 'must' or 'must not'; machine-checkable or locks words",
-  "FACT": "true from page 1 until the owner changes it; does not change because chapters are written",
-  "PLAN": "about chapters not yet written",
-  "STYLE": "how sentences are written; no story content",
-  "ORDER": "the owner's words as given, dated",
-  "CONFIG": "switches and lists for tools; no prose",
-  "LEDGER": "items whose status moves each chapter",
-  "RECORD": "what a chapter did; appended per chapter",
-  "STATE": "latest snapshot; overwritten each chapter",
-  "DECISION": "history of reasons; never canon",
-  "PRODUCT": "output for readers",
-  "REFERENCE": "outside material; never canon",
-  "WORK": "temporary working files"
- },
- "groups": {
-  "input": "raw material and rules: what is true, forbidden, planned, and how to write",
-  "process": "what changes per chapter, and the factory's working files",
-  "output": "the product: chapters, books, reading page, archive"
- },
- "dirs": [
-  {
-   "path": "input/rules",
-   "kind": "RULE"
+  "_kind": "CONFIG",
+  "_about": "The standard layout of every novel: one file = one kind of content. Read by tools/layout_check.py and tools/novel.py (new). Edit only with the owner's order; docs/standard.md explains it.",
+  "version": 1,
+  "kinds": {
+    "RULE": "says 'must' or 'must not'; machine-checkable or locks words",
+    "FACT": "true from page 1 until the owner changes it; does not change because chapters are written",
+    "PLAN": "about chapters not yet written",
+    "STYLE": "how sentences are written; no story content",
+    "ORDER": "the owner's words as given, dated",
+    "CONFIG": "switches and lists for tools; no prose",
+    "LEDGER": "items whose status moves each chapter",
+    "RECORD": "what a chapter did; appended per chapter",
+    "STATE": "latest snapshot; overwritten each chapter",
+    "DECISION": "history of reasons; never canon",
+    "PRODUCT": "output for readers",
+    "REFERENCE": "outside material; never canon",
+    "WORK": "temporary working files"
   },
-  {
-   "path": "input/style",
-   "kind": "STYLE"
+  "groups": {
+    "input": "raw material and rules: what is true, forbidden, planned, and how to write",
+    "process": "what changes per chapter, and the factory's working files",
+    "output": "the product: chapters, books, reading page, archive"
   },
-  {
-   "path": "input/bible",
-   "kind": "FACT"
-  },
-  {
-   "path": "input/outline",
-   "kind": "PLAN"
-  },
-  {
-   "path": "input/research",
-   "kind": "REFERENCE"
-  },
-  {
-   "path": "input/modules",
-   "kind": "CONFIG"
-  },
-  {
-   "path": "process/records",
-   "kind": "RECORD"
-  },
-  {
-   "path": "process/drafts",
-   "kind": "WORK"
-  },
-  {
-   "path": "process/cache",
-   "kind": "cache, not committed"
-  },
-  {
-   "path": "process/checks",
-   "kind": "CONFIG"
-  },
-  {
-   "path": "output/chapters",
-   "kind": "PRODUCT"
-  },
-  {
-   "path": "output/books",
-   "kind": "PRODUCT"
-  },
-  {
-   "path": "output/reading-page",
-   "kind": "PRODUCT"
-  },
-  {
-   "path": "output/archive",
-   "kind": "REFERENCE"
-  }
- ],
- "files": [
-  {
-   "path": "input/novel.md",
-   "kind": "RULE",
-   "owns": "the novel's own locked rules (N1-N11)",
-   "not_here": "world facts -> bible/; style -> style/style-pack.md; machine rules -> rules/"
-  },
-  {
-   "path": "input/brief.md",
-   "kind": "ORDER",
-   "owns": "the owner's original request and size limits, in the owner's words",
-   "not_here": "new ideas -> inbox.md; settings -> modules.json",
-   "title": "Story brief"
-  },
-  {
-   "path": "input/inbox.md",
-   "kind": "ORDER",
-   "owns": "queue of the owner's ideas and changes of direction, dated",
-   "not_here": "processed content -> its home file (leave a pointer)",
-   "title": "Idea inbox"
-  },
-  {
-   "path": "input/proposals.md",
-   "kind": "ORDER",
-   "owns": "proposals waiting for the owner's decision (from audits and reference novels); nothing here is canon",
-   "not_here": "approved content -> its home file",
-   "title": "Proposals"
-  },
-  {
-   "path": "input/modules.json",
-   "kind": "CONFIG",
-   "owns": "production settings, ordered optional tools and slots, context settings; no prose",
-   "not_here": "prose of any kind"
-  },
-  {
-   "path": "input/rules/world-lock.json",
-   "kind": "RULE",
-   "owns": "machine rules: allowed and forbidden words and names, cast list for the guards",
-   "not_here": "explanations -> world-lock.md and bible/world.md"
-  },
-  {
-   "path": "input/rules/world-lock.md",
-   "kind": "RULE",
-   "owns": "the world lock in words, derived from world-lock.json",
-   "not_here": "new rules (write them in the json first)",
-   "title": "World lock"
-  },
-  {
-   "path": "input/rules/canon-facts.json",
-   "kind": "RULE",
-   "owns": "pinned facts: pattern plus the file that must contain it",
-   "not_here": "the fact text itself -> its home file"
-  },
-  {
-   "path": "input/rules/reveal-guard.json",
-   "kind": "RULE",
-   "owns": "earliest chapter where each secret may appear, with patterns",
-   "not_here": "the secret itself -> bible/secrets.md"
-  },
-  {
-   "path": "input/rules/lang-exceptions.json",
-   "kind": "RULE",
-   "owns": "words and phrases the language-rule check must not flag",
-   "not_here": "prose"
-  },
-  {
-   "path": "input/style/style-pack.md",
-   "kind": "STYLE",
-   "owns": "the one style source (hash-locked)",
-   "not_here": "story content",
-   "title": "Style pack"
-  },
-  {
-   "path": "input/style/profile.md",
-   "kind": "STYLE",
-   "owns": "point of view, voice and reading level of this novel",
-   "not_here": "story content",
-   "title": "Style profile"
-  },
-  {
-   "path": "input/style/audience.md",
-   "kind": "STYLE",
-   "owns": "the target reader and reading level",
-   "not_here": "story content",
-   "title": "Audience"
-  },
-  {
-   "path": "input/style/banned.md",
-   "kind": "STYLE",
-   "owns": "banned phrases and words",
-   "not_here": "story content",
-   "title": "Banned phrases"
-  },
-  {
-   "path": "input/style/capitalization.md",
-   "kind": "STYLE",
-   "owns": "capital letters and bracket marks for names and powers",
-   "not_here": "story content",
-   "title": "Capitalization"
-  },
-  {
-   "path": "input/style/techniques.md",
-   "kind": "STYLE",
-   "owns": "novel-specific writing techniques (first-use description, humor, intrigue)",
-   "not_here": "story content; fixed rules of the world -> bible/",
-   "h2": [
-    "Techniques"
-   ],
-   "title": "Techniques"
-  },
-  {
-   "path": "input/bible/premise.md",
-   "kind": "FACT",
-   "owns": "the promise of the story: pitch, central question, tone",
-   "not_here": "world -> world.md; ending direction -> outline/series.md",
-   "h2": [
-    "Pitch",
-    "Central question",
-    "Tone and promise"
-   ],
-   "title": "Premise"
-  },
-  {
-   "path": "input/bible/world.md",
-   "kind": "FACT",
-   "owns": "places, societies, institutions, daily life",
-   "not_here": "special rules -> systems.md; dated history -> timeline.md",
-   "h2": [
-    "Overview",
-    "Places",
-    "Societies",
-    "Institutions",
-    "Daily life"
-   ],
-   "title": "World"
-  },
-  {
-   "path": "input/bible/systems.md",
-   "kind": "FACT",
-   "owns": "special rules of the world (magic, technology, law, sport or school rules): limits, costs, levels",
-   "not_here": "one person's abilities -> characters.md; items -> equipment.md",
-   "h2": [
-    "Overview",
-    "Rules",
-    "Limits and costs",
-    "Levels or ranks"
-   ],
-   "title": "Systems"
-  },
-  {
-   "path": "input/bible/characters.md",
-   "kind": "FACT",
-   "owns": "fixed profile of each named individual",
-   "not_here": "current state -> process/records/state.md; hidden truths -> secrets.md; story beats -> outline/",
-   "h2": [
-    "Cast list",
-    "Individual profiles"
-   ],
-   "title": "Characters"
-  },
-  {
-   "path": "input/bible/groups.md",
-   "kind": "FACT",
-   "owns": "organizations and opposing parties",
-   "not_here": "single characters -> characters.md",
-   "h2": [
-    "Overview",
-    "Groups"
-   ],
-   "title": "Groups"
-  },
-  {
-   "path": "input/bible/kits.md",
-   "kind": "FACT",
-   "owns": "the complete combat kit of each of the 50 main people (job, class, armor, weapons, Tenet, skills, Unbind, spirit) and the Pillar and Unbind tables",
-   "not_here": "personality and look -> characters.md; fight scenes -> combat.md; the rules of Tenet, Unbind and jobs -> systems.md",
-   "h2": [
-    "Rules for kits",
-    "The circle and the Year 5 squads",
-    "Household, state and the knight order masters",
-    "Unbind and the Pillars",
-    "Pillars, gods, and enemies and allies"
-   ],
-   "title": "Kits"
-  },
-  {
-   "path": "input/bible/relationships.md",
-   "kind": "FACT",
-   "owns": "bonds that exist at the start: family, history, rivalries",
-   "not_here": "how bonds develop -> process/records/ and modules/romance",
-   "h2": [
-    "Bonds at start",
-    "Family",
-    "Rivalries and alliances"
-   ],
-   "title": "Relationships"
-  },
-  {
-   "path": "input/bible/secrets.md",
-   "kind": "FACT",
-   "owns": "hidden truths (what is true but not yet known)",
-   "not_here": "who knows what -> process/records/knowledge.md; when it may appear -> rules/reveal-guard.json",
-   "h2": [
-    "Hidden truths",
-    "Planned misdirection"
-   ],
-   "title": "Secrets"
-  },
-  {
-   "path": "input/bible/timeline.md",
-   "kind": "FACT",
-   "owns": "calendar rules and fixed dated events",
-   "not_here": "chapter plans -> outline/; chapter history -> process/records/",
-   "h2": [
-    "Calendar rules",
-    "Dated events"
-   ],
-   "title": "Timeline"
-  },
-  {
-   "path": "input/bible/glossary.md",
-   "kind": "FACT",
-   "owns": "registry of names and terms: spelling, one-line meaning, home file; retired names",
-   "not_here": "long explanations -> the home file",
-   "h2": [
-    "Names",
-    "Terms",
-    "Retired names"
-   ],
-   "title": "Glossary"
-  },
-  {
-   "path": "input/bible/creatures.md",
-   "kind": "FACT",
-   "owns": "kinds of beings that are not named characters (monsters, spirits, gods)",
-   "not_here": "named characters -> characters.md",
-   "required": false,
-   "slot": "creatures",
-   "title": "Creatures"
-  },
-  {
-   "path": "input/bible/combat.md",
-   "kind": "FACT",
-   "owns": "rules and roles of fighting; fight cards",
-   "not_here": "general magic rules -> systems.md",
-   "required": false,
-   "slot": "combat",
-   "title": "Combat"
-  },
-  {
-   "path": "input/bible/equipment.md",
-   "kind": "FACT",
-   "owns": "weapons, armor, objects",
-   "not_here": "abilities -> systems.md",
-   "required": false,
-   "slot": "equipment",
-   "title": "Equipment"
-  },
-  {
-   "path": "input/outline/series.md",
-   "kind": "PLAN",
-   "owns": "map of arcs and the direction of the ending",
-   "not_here": "per chapter -> arc-K.md",
-   "title": "Series plan"
-  },
-  {
-   "path": "input/outline/reveals.md",
-   "kind": "PLAN",
-   "owns": "plan of each reveal and twist: steps, chapters, order; planned deaths",
-   "not_here": "the secret itself -> bible/secrets.md",
-   "h2": [
-    "Reveal ladders",
-    "Twists",
-    "Planned deaths"
-   ],
-   "title": "Reveals plan"
-  },
-  {
-   "path": "input/outline/pacing.md",
-   "kind": "PLAN",
-   "owns": "rhythm between chapters",
-   "not_here": "world facts",
-   "title": "Pacing"
-  },
-  {
-   "path": "input/outline/epigraphs.md",
-   "kind": "PLAN",
-   "owns": "planned chapter epigraphs",
-   "not_here": "world facts",
-   "title": "Epigraphs"
-  },
-  {
-   "path": "input/modules/genres/genres.json",
-   "kind": "CONFIG",
-   "owns": "the novel's genres and sub-genres with proxy terms",
-   "not_here": "prose",
-   "required": false,
-   "slot": "genres"
-  },
-  {
-   "path": "input/modules/genres/genre-guard.json",
-   "kind": "RULE",
-   "owns": "thresholds of the genre guard",
-   "not_here": "prose",
-   "required": false,
-   "slot": "genres"
-  },
-  {
-   "path": "input/modules/genres/genres.md",
-   "kind": "RULE",
-   "owns": "genre charter",
-   "not_here": "story content",
-   "required": false,
-   "slot": "genres",
-   "title": "Genres"
-  },
-  {
-   "path": "input/modules/genres/comedy-voices.json",
-   "kind": "CONFIG",
-   "owns": "comic voices for the feel check",
-   "not_here": "prose",
-   "required": false,
-   "slot": "genres"
-  },
-  {
-   "path": "input/modules/romance/romance-plan.md",
-   "kind": "PLAN",
-   "owns": "romance stages per pair",
-   "not_here": "fixed bonds -> bible/relationships.md",
-   "required": false,
-   "slot": "romance",
-   "title": "Romance plan"
-  },
-  {
-   "path": "input/modules/romance/romance-pairs.json",
-   "kind": "RULE",
-   "owns": "pairs and stage limits for the romance check",
-   "not_here": "prose",
-   "required": false,
-   "slot": "romance"
-  },
-  {
-   "path": "process/blocked.md",
-   "kind": "STATE",
-   "owns": "why work stopped, or the HOLD",
-   "not_here": "history -> decisions.md",
-   "title": "Blocked"
-  },
-  {
-   "path": "process/decisions.md",
-   "kind": "DECISION",
-   "owns": "dated history of decisions (not a source of canon)",
-   "not_here": "canon text -> its home file",
-   "title": "Decisions"
-  },
-  {
-   "path": "process/records/summaries.md",
-   "kind": "RECORD",
-   "owns": "one block per written chapter with tags (written by bk.py)",
-   "not_here": "plans -> input/outline/",
-   "title": "Chapter summaries"
-  },
-  {
-   "path": "process/records/state.md",
-   "kind": "STATE",
-   "owns": "snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter)",
-   "not_here": "fixed profiles -> input/bible/characters.md",
-   "title": "State now"
-  },
-  {
-   "path": "process/records/threads.md",
-   "kind": "LEDGER",
-   "owns": "story threads with chapter opened, due arc and status",
-   "not_here": "single events -> summaries.md",
-   "title": "Threads"
-  },
-  {
-   "path": "process/records/debts.md",
-   "kind": "LEDGER",
-   "owns": "small promises that must be paid",
-   "not_here": "big threads -> threads.md",
-   "title": "Debts"
-  },
-  {
-   "path": "process/records/knowledge.md",
-   "kind": "LEDGER",
-   "owns": "who knows what since which chapter",
-   "not_here": "hidden truths -> input/bible/secrets.md",
-   "title": "Knowledge"
-  }
- ]
+  "dirs": [
+    {
+      "path": "input/rules",
+      "kind": "RULE"
+    },
+    {
+      "path": "input/style",
+      "kind": "STYLE"
+    },
+    {
+      "path": "input/bible",
+      "kind": "FACT"
+    },
+    {
+      "path": "input/outline",
+      "kind": "PLAN"
+    },
+    {
+      "path": "input/research",
+      "kind": "REFERENCE"
+    },
+    {
+      "path": "input/modules",
+      "kind": "CONFIG"
+    },
+    {
+      "path": "process/records",
+      "kind": "RECORD"
+    },
+    {
+      "path": "process/drafts",
+      "kind": "WORK"
+    },
+    {
+      "path": "process/cache",
+      "kind": "cache, not committed"
+    },
+    {
+      "path": "process/checks",
+      "kind": "CONFIG"
+    },
+    {
+      "path": "output/chapters",
+      "kind": "PRODUCT"
+    },
+    {
+      "path": "output/books",
+      "kind": "PRODUCT"
+    },
+    {
+      "path": "output/reading-page",
+      "kind": "PRODUCT"
+    },
+    {
+      "path": "output/archive",
+      "kind": "REFERENCE"
+    }
+  ],
+  "files": [
+    {
+      "path": "input/novel.md",
+      "kind": "RULE",
+      "owns": "the novel's own locked rules (N1-N11)",
+      "not_here": "world facts -> bible/; style -> style/style-pack.md; machine rules -> rules/"
+    },
+    {
+      "path": "input/brief.md",
+      "kind": "ORDER",
+      "owns": "the owner's original request and size limits, in the owner's words",
+      "not_here": "new ideas -> inbox.md; settings -> modules.json",
+      "title": "Story brief"
+    },
+    {
+      "path": "input/inbox.md",
+      "kind": "ORDER",
+      "owns": "queue of the owner's ideas and changes of direction, dated",
+      "not_here": "processed content -> its home file (leave a pointer)",
+      "title": "Idea inbox"
+    },
+    {
+      "path": "input/proposals.md",
+      "kind": "ORDER",
+      "owns": "proposals waiting for the owner's decision (from audits and reference novels); nothing here is canon",
+      "not_here": "approved content -> its home file",
+      "title": "Proposals"
+    },
+    {
+      "path": "input/modules.json",
+      "kind": "CONFIG",
+      "owns": "production settings, ordered optional tools and slots, context settings; no prose",
+      "not_here": "prose of any kind"
+    },
+    {
+      "path": "input/rules/world-lock.json",
+      "kind": "RULE",
+      "owns": "machine rules: allowed and forbidden words and names, cast list for the guards",
+      "not_here": "explanations -> world-lock.md and bible/world.md"
+    },
+    {
+      "path": "input/rules/world-lock.md",
+      "kind": "RULE",
+      "owns": "the world lock in words, derived from world-lock.json",
+      "not_here": "new rules (write them in the json first)",
+      "title": "World lock"
+    },
+    {
+      "path": "input/rules/canon-facts.json",
+      "kind": "RULE",
+      "owns": "pinned facts: pattern plus the file that must contain it",
+      "not_here": "the fact text itself -> its home file"
+    },
+    {
+      "path": "input/rules/reveal-guard.json",
+      "kind": "RULE",
+      "owns": "earliest chapter where each secret may appear, with patterns",
+      "not_here": "the secret itself -> bible/secrets.md"
+    },
+    {
+      "path": "input/rules/lang-exceptions.json",
+      "kind": "RULE",
+      "owns": "words and phrases the language-rule check must not flag",
+      "not_here": "prose"
+    },
+    {
+      "path": "input/style/style-pack.md",
+      "kind": "STYLE",
+      "owns": "the one style source (hash-locked)",
+      "not_here": "story content",
+      "title": "Style pack"
+    },
+    {
+      "path": "input/style/profile.md",
+      "kind": "STYLE",
+      "owns": "point of view, voice and reading level of this novel",
+      "not_here": "story content",
+      "title": "Style profile"
+    },
+    {
+      "path": "input/style/audience.md",
+      "kind": "STYLE",
+      "owns": "the target reader and reading level",
+      "not_here": "story content",
+      "title": "Audience"
+    },
+    {
+      "path": "input/style/banned.md",
+      "kind": "STYLE",
+      "owns": "banned phrases and words",
+      "not_here": "story content",
+      "title": "Banned phrases"
+    },
+    {
+      "path": "input/style/capitalization.md",
+      "kind": "STYLE",
+      "owns": "capital letters and bracket marks for names and powers",
+      "not_here": "story content",
+      "title": "Capitalization"
+    },
+    {
+      "path": "input/style/techniques.md",
+      "kind": "STYLE",
+      "owns": "novel-specific writing techniques (first-use description, humor, intrigue)",
+      "not_here": "story content; fixed rules of the world -> bible/",
+      "h2": [
+        "Techniques"
+      ],
+      "title": "Techniques"
+    },
+    {
+      "path": "input/bible/premise.md",
+      "kind": "FACT",
+      "owns": "the promise of the story: pitch, central question, tone",
+      "not_here": "world -> world.md; ending direction -> outline/series.md",
+      "h2": [
+        "Pitch",
+        "Central question",
+        "Tone and promise"
+      ],
+      "title": "Premise"
+    },
+    {
+      "path": "input/bible/world.md",
+      "kind": "FACT",
+      "owns": "places, societies, institutions, daily life",
+      "not_here": "special rules -> systems.md; dated history -> timeline.md",
+      "h2": [
+        "Overview",
+        "Places",
+        "Societies",
+        "Institutions",
+        "Daily life"
+      ],
+      "title": "World"
+    },
+    {
+      "path": "input/bible/systems.md",
+      "kind": "FACT",
+      "owns": "special rules of the world (magic, technology, law, sport or school rules): limits, costs, levels",
+      "not_here": "one person's abilities -> characters.md; items -> equipment.md",
+      "h2": [
+        "Overview",
+        "Rules",
+        "Limits and costs",
+        "Levels or ranks"
+      ],
+      "title": "Systems"
+    },
+    {
+      "path": "input/bible/characters.md",
+      "kind": "FACT",
+      "owns": "fixed profile of each named individual",
+      "not_here": "current state -> process/records/state.md; hidden truths -> secrets.md; story beats -> outline/",
+      "h2": [
+        "Cast list",
+        "Individual profiles"
+      ],
+      "title": "Characters"
+    },
+    {
+      "path": "input/bible/groups.md",
+      "kind": "FACT",
+      "owns": "organizations and opposing parties",
+      "not_here": "single characters -> characters.md",
+      "h2": [
+        "Overview",
+        "Groups"
+      ],
+      "title": "Groups"
+    },
+    {
+      "path": "input/bible/kits.md",
+      "kind": "FACT",
+      "owns": "the complete combat kit of each of the 50 main people (job, class, armor, weapons, Tenet, skills, Unbind, spirit) and the Pillar and Unbind tables",
+      "not_here": "personality and look -> characters.md; fight scenes -> combat.md; the rules of Tenet, Unbind and jobs -> systems.md",
+      "h2": [
+        "Rules for kits",
+        "The circle and the Year 5 squads",
+        "Household, state and the knight order masters",
+        "Unbind and the Pillars",
+        "Pillars, gods, and enemies and allies"
+      ],
+      "title": "Kits"
+    },
+    {
+      "path": "input/bible/relationships.md",
+      "kind": "FACT",
+      "owns": "bonds that exist at the start: family, history, rivalries",
+      "not_here": "how bonds develop -> process/records/ and modules/romance",
+      "h2": [
+        "Bonds at start",
+        "Family",
+        "Rivalries and alliances"
+      ],
+      "title": "Relationships"
+    },
+    {
+      "path": "input/bible/secrets.md",
+      "kind": "FACT",
+      "owns": "hidden truths (what is true but not yet known)",
+      "not_here": "who knows what -> process/records/knowledge.md; when it may appear -> rules/reveal-guard.json",
+      "h2": [
+        "Hidden truths",
+        "Planned misdirection"
+      ],
+      "title": "Secrets"
+    },
+    {
+      "path": "input/bible/timeline.md",
+      "kind": "FACT",
+      "owns": "calendar rules and fixed dated events",
+      "not_here": "chapter plans -> outline/; chapter history -> process/records/",
+      "h2": [
+        "Calendar rules",
+        "Dated events"
+      ],
+      "title": "Timeline"
+    },
+    {
+      "path": "input/bible/glossary.md",
+      "kind": "FACT",
+      "owns": "registry of names and terms: spelling, one-line meaning, home file; retired names",
+      "not_here": "long explanations -> the home file",
+      "h2": [
+        "Names",
+        "Terms",
+        "Retired names"
+      ],
+      "title": "Glossary"
+    },
+    {
+      "path": "input/bible/creatures.md",
+      "kind": "FACT",
+      "owns": "kinds of beings that are not named characters (monsters, spirits, gods)",
+      "not_here": "named characters -> characters.md",
+      "required": false,
+      "slot": "creatures",
+      "title": "Creatures"
+    },
+    {
+      "path": "input/bible/combat.md",
+      "kind": "FACT",
+      "owns": "rules and roles of fighting; fight cards",
+      "not_here": "general magic rules -> systems.md",
+      "required": false,
+      "slot": "combat",
+      "title": "Combat"
+    },
+    {
+      "path": "input/bible/equipment.md",
+      "kind": "FACT",
+      "owns": "weapons, armor, objects",
+      "not_here": "abilities -> systems.md",
+      "required": false,
+      "slot": "equipment",
+      "title": "Equipment"
+    },
+    {
+      "path": "input/outline/series.md",
+      "kind": "PLAN",
+      "owns": "map of arcs and the direction of the ending",
+      "not_here": "per chapter -> arc-K.md",
+      "title": "Series plan"
+    },
+    {
+      "path": "input/outline/reveals.md",
+      "kind": "PLAN",
+      "owns": "plan of each reveal and twist: steps, chapters, order; planned deaths",
+      "not_here": "the secret itself -> bible/secrets.md",
+      "h2": [
+        "Reveal ladders",
+        "Twists",
+        "Planned deaths"
+      ],
+      "title": "Reveals plan"
+    },
+    {
+      "path": "input/outline/pacing.md",
+      "kind": "PLAN",
+      "owns": "rhythm between chapters",
+      "not_here": "world facts",
+      "title": "Pacing"
+    },
+    {
+      "path": "input/outline/epigraphs.md",
+      "kind": "PLAN",
+      "owns": "planned chapter epigraphs",
+      "not_here": "world facts",
+      "title": "Epigraphs"
+    },
+    {
+      "path": "input/modules/genres/genres.json",
+      "kind": "CONFIG",
+      "owns": "the novel's genres and sub-genres with proxy terms",
+      "not_here": "prose",
+      "required": false,
+      "slot": "genres"
+    },
+    {
+      "path": "input/modules/genres/genre-guard.json",
+      "kind": "RULE",
+      "owns": "thresholds of the genre guard",
+      "not_here": "prose",
+      "required": false,
+      "slot": "genres"
+    },
+    {
+      "path": "input/modules/genres/genres.md",
+      "kind": "RULE",
+      "owns": "genre charter",
+      "not_here": "story content",
+      "required": false,
+      "slot": "genres",
+      "title": "Genres"
+    },
+    {
+      "path": "input/modules/genres/comedy-voices.json",
+      "kind": "CONFIG",
+      "owns": "comic voices for the feel check",
+      "not_here": "prose",
+      "required": false,
+      "slot": "genres"
+    },
+    {
+      "path": "input/modules/romance/romance-plan.md",
+      "kind": "PLAN",
+      "owns": "romance stages per pair",
+      "not_here": "fixed bonds -> bible/relationships.md",
+      "required": false,
+      "slot": "romance",
+      "title": "Romance plan"
+    },
+    {
+      "path": "input/modules/romance/romance-pairs.json",
+      "kind": "RULE",
+      "owns": "pairs and stage limits for the romance check",
+      "not_here": "prose",
+      "required": false,
+      "slot": "romance"
+    },
+    {
+      "path": "process/blocked.md",
+      "kind": "STATE",
+      "owns": "why work stopped, or the HOLD",
+      "not_here": "history -> decisions.md",
+      "title": "Blocked"
+    },
+    {
+      "path": "process/decisions.md",
+      "kind": "DECISION",
+      "owns": "dated history of decisions (not a source of canon)",
+      "not_here": "canon text -> its home file",
+      "title": "Decisions"
+    },
+    {
+      "path": "process/records/summaries.md",
+      "kind": "RECORD",
+      "owns": "one block per written chapter with tags (written by bk.py)",
+      "not_here": "plans -> input/outline/",
+      "title": "Chapter summaries"
+    },
+    {
+      "path": "process/records/state.md",
+      "kind": "STATE",
+      "owns": "snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter)",
+      "not_here": "fixed profiles -> input/bible/characters.md",
+      "title": "State now"
+    },
+    {
+      "path": "process/records/threads.md",
+      "kind": "LEDGER",
+      "owns": "story threads with chapter opened, due arc and status",
+      "not_here": "single events -> summaries.md",
+      "title": "Threads"
+    },
+    {
+      "path": "process/records/debts.md",
+      "kind": "LEDGER",
+      "owns": "small promises that must be paid",
+      "not_here": "big threads -> threads.md",
+      "title": "Debts"
+    },
+    {
+      "path": "process/records/knowledge.md",
+      "kind": "LEDGER",
+      "owns": "who knows what since which chapter",
+      "not_here": "hidden truths -> input/bible/secrets.md",
+      "title": "Knowledge"
+    },
+    {
+      "path": "input/style/style-lock.sha256",
+      "kind": "STYLE",
+      "owns": "sha256 lock for style-pack.md",
+      "not_here": "the style text -> input/style/style-pack.md",
+      "title": "Style lock"
+    }
+  ]
 }

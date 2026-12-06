@@ -24,9 +24,9 @@ Lysette read the list twice. "We are the strongest mix on paper."
 
 "It means Okoru built this on purpose."
 
-Felix looked at his own name. "I am number nineteen."
+Felix, lean with dark messy hair, looked at his own name. "I am number nineteen."
 
-Rowan looked at him. "What is a nineteen?"
+Rowan, broad-shouldered with messy light-brown hair, looked at him. "What is a nineteen?"
 
 "A rank," Felix said. "It means I shoot well and lose arguments."
 
@@ -50,7 +50,7 @@ Rowan pointed at the paper. "We should have a name."
 
 "A longer one with dawn in it."
 
-Lysette turned. "I am not writing that in my book."
+Lysette, her platinum-white braid slipping over one shoulder, turned. "I am not writing that in my book."
 
 She wrote Squad Nine instead.
 
@@ -142,7 +142,7 @@ Rowan shrugged. "I do not know. The picture did not say."
 
 Eden looked at the wall. The gold light was gone. The leaves were faded again. Rowan had not named the house. He did not know it.
 
-Clara sat on a stone bench under the next arch. A dead stem lay beside her boot. She had found it on the way in and held it between two fingers. The stem was grey and dry.
+Clara, small and dark-braided, sat on a stone bench under the next arch. A dead stem lay beside her boot. She had found it on the way in and held it between two fingers. The stem was grey and dry.
 
 She touched the stone with [Mora] and left the staff standing by itself.
 
@@ -182,7 +182,7 @@ Rowan was easy to like. Eden watched him from the side. Rowan gave his attention
 
 He had given Felix half his bread at lunch without being asked. He had asked Clara about her flowers and listened to the answer. Lysette had tried to correct him twice and stopped. Eden watched all of it and understood why Okoru had put them together.
 
-Okoru came down the corridor with a clipboard.
+Okoru, tall and one-armed with cropped black hair, came down the corridor with a clipboard.
 
 "Squad Nine," she said. "Report."
 

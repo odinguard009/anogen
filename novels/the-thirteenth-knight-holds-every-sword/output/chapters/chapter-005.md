@@ -36,7 +36,7 @@ Lysette drew [Rill] and [Tesk], the two short pistols she used one after the oth
 
 The construct swung.
 
-Lysette stepped left. The blade struck stone. Chips flew. She fired [Rill] once at the right arm. The slug hit the joint and the arm dropped.
+Lysette, with her pale braid and watchful eyes, stepped left. The blade struck stone. Chips flew. She fired [Rill] once at the right arm. The slug hit the joint and the arm dropped.
 
 The construct stomped. The floor shook. Lysette jumped over the crack that opened under her boot. She landed inside the circle and turned.
 
@@ -100,7 +100,7 @@ Rowan and Clara came around the west passage. Rowan carried [Sunward] on his bac
 
 "Get back," Lysette said.
 
-Rowan did not move. "It has two arms down."
+Rowan, big-framed and easy-moving, did not move. "It has two arms down."
 
 He ran at it with [Sunward] ahead. The construct struck the shield. The glass rang. Rowan slid two steps back. His boots scraped. He pushed and held.
 
@@ -201,7 +201,7 @@ The grey dust came out of the crack in a thin line. It fell on the stone and sta
 
 Silence.
 
-Okoru walked into the circle. She looked at the locked shoulder, the dropped arm, and the grey dust on the floor.
+Okoru, one-armed and solidly built, walked into the circle. She looked at the locked shoulder, the dropped arm, and the grey dust on the floor.
 
 "Not by feel," she said.
 
@@ -229,7 +229,7 @@ The drill was over. The panel over the crossing stayed shut until Okoru gave the
 
 "Three minutes and two seconds," Okoru said. "Lysette held it for most of that. The rest of you stood in a maze."
 
-Felix came up beside Eden. "You did not stand."
+Felix, dark-haired and lean, came up beside Eden. "You did not stand."
 
 Eden looked at the grey dust on the floor. It was the same grey as the exchange. He said nothing.
 

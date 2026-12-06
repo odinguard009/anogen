@@ -2,7 +2,7 @@
 
 > "The roof is not a room. That is why it is honest." - Eden's rule
 
-Lysette came up through the roof hatch shaking.
+Lysette, with her pale braid and watchful eyes, came up through the roof hatch shaking.
 
 Below her in the stairwell, a guard called up something she did not answer. Her boots slipped once on the hatch ladder. She caught herself and kept climbing.
 Eden stood by the apple tree in his dark coat. The smoke from the atrium still hung over the east side of the building. The band below had started again. The music came up through the glass in a low, broken line.
@@ -61,9 +61,9 @@ She looked at him. Her mouth moved, almost a smile.
 
 Below, Rowan and Clara were dancing again. The Ball had not stopped for the terrorists. It had only paused. Rowan had his hand on Clara's waist and was stepping on her feet in a clumsy, happy rhythm. Clara laughed every time. Seraphine was drinking something red and watching them with her chin in her hand.
 
-Felix was beside Seraphine, holding a plate of cake. He ate it slowly and looked at the dancers with the expression of a man who had survived a war and was now watching a much smaller one.
+Felix, dark-haired and lean, was beside Seraphine, holding a plate of cake. He ate it slowly and looked at the dancers with the expression of a man who had survived a war and was now watching a much smaller one.
 
-Rowan turned. Clara turned with him. They were not good. They were happy. Clara said something and Rowan laughed loud enough that people at the next table looked over. He did not care. She did not care either.
+Rowan, big-framed and easy-moving, turned. Clara turned with him. They were not good. They were happy. Clara said something and Rowan laughed loud enough that people at the next table looked over. He did not care. She did not care either.
 
 Lysette pulled her knees up and watched them through the glass.
 "She is happy," Lysette said.

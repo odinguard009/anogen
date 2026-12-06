@@ -6,7 +6,7 @@ The roof glass was a lattice of iron and broken panes.
 
 Eden lay flat at the edge. Below, the atrium was lit by the terrorists' work lamps. Forty hostages stood in the middle of the floor with their hands on their heads. The terrorists, Embers, stood at the four doors. Ilsabet Rorke, Crown of Kaldmark, stood on the bandstand with a frost-veined graft on her neck. Eden knew her from the Vigil files.
 
-Lysette was beside him. Her gown was torn and her club was gone. The hatch behind them was shut. The terrorist below it had stopped pounding.
+Lysette, white-haired and straight-backed, was beside him. Her gown was torn and her club was gone. The hatch behind them was shut. The terrorist below it had stopped pounding.
 
 "You have to go for help," Eden said.
 
@@ -165,12 +165,12 @@ Valerius Argent stood in the doorway with a Guard pistol in his hand. His coat w
 
 Valerius saw Eden. The smoke was thin now. The gold glint had faded. Eden was a dark shape in black armor, with the lance in his hand.
 
-Seraphine was on her knees by the north door with the girl in yellow. Her hand was on the girl's shoulder. It had stopped shaking.
+Seraphine, red ribbon bright in her pale-gold hair, was on her knees by the north door with the girl in yellow. Her hand was on the girl's shoulder. It had stopped shaking.
 
 The Wall Army cadet stood at the east door with his hands at his sides. He had not moved all night. Now he moved, one step back, then another.
 Their eyes met through the helmet slit.
 
-Valerius did not lower the pistol.
+Valerius, neat-haired and rigid-backed, did not lower the pistol.
 
 Eden turned and walked to the roof door. The guards moved aside. No one tried to stop him. The black armor went up the stair, and the smoke closed behind it.
 

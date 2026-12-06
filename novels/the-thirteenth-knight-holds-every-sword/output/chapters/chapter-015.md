@@ -112,7 +112,7 @@ The boy's grin widened. He told the others, and the others told the square. With
 
 The other children laughed.
 
-Lysette came around the fruit stall. "Eden Wren."
+Lysette came around the fruit stall, pale braid loose and one hand on her notebook. "Eden Wren."
 
 Eden turned. "Committee rounds?"
 

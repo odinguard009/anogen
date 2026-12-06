@@ -16,7 +16,7 @@ Eden and Felix entered from the north stair just after dusk. The sky through the
 
 "I mean both."
 
-Felix put his boot on a loose stone before it could roll. "I do not like both."
+Felix, dark-haired and lean, put his boot on a loose stone before it could roll. "I do not like both."
 
 Felix had followed Eden into three quiet places since the year began. He never asked where the orders came from. He asked what the plan was, then did his part with the rifle. Eden had learned to keep the plan short.
 

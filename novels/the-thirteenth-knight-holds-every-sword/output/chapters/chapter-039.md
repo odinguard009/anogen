@@ -6,9 +6,9 @@ The squad worked the east stores on Sunday morning.
 
 Crates came in from the road. Blankets went out. A sergeant read numbers from a clipboard while Felix stacked boxes and Clara checked the medical shelf and Rowan carried what he was told to carry. Eden counted the crates and wrote the count on the wall board.
 
-Lysette was at the far end of the stores, checking a list. She did not look at him. She had not looked at him for two days.
+Lysette, her platinum-white braid slipping over one shoulder, was at the far end of the stores, checking a list. She did not look at him. She had not looked at him for two days.
 
-Rowan came over with a box on his shoulder. He set it down and wiped his face.
+Rowan, broad-shouldered with messy light-brown hair, came over with a box on his shoulder. He set it down and wiped his face.
 
 The stores were cold but not freezing. The door stood open to the yard, and the light came in grey. A supply truck was backed up to the ramp outside. Two soldiers unloaded it and called out numbers.
 
@@ -29,7 +29,7 @@ Eden turned the box so the mark faced up. "She is not angry at me."
 
 "Then why?"
 
-Clara came around the shelf with a roll of bandages. "Because he is always right," she said.
+Clara, small and dark-braided, came around the shelf with a roll of bandages. "Because he is always right," she said.
 
 Rowan frowned. "That is a compliment."
 

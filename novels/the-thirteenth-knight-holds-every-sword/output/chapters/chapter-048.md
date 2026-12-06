@@ -28,9 +28,9 @@ Soldiers came out of tents with swords, pikes, rifles, and no boots. Cadets ran 
 
 "Kitchen step!" he shouted. "Get the wounded to the kitchen step!"
 
-Lysette was already there, blood on her sleeve, dragging a cadet by the collar. Okoru stood above her on the step with a pike taken from a dead guard. Rowan had Clara behind him, one arm around her while she tried to stand.
+Lysette, her platinum-white braid slipping over one shoulder, was already there, blood on her sleeve, dragging a cadet by the collar. Okoru stood above her on the step with a pike taken from a dead guard. Rowan had Clara behind him, one arm around her while she tried to stand.
 
-Felix came out of the smoke with [Thessa] on his arm and the wounded cadet from the barracks behind him.
+Felix, lean with dark messy hair, came out of the smoke with [Thessa] on his arm and the wounded cadet from the barracks behind him.
 
 The shield still fit him.
 
@@ -64,7 +64,7 @@ Eden reached the east lane where the circle had ended up. This was their piece o
 
 "Rowan, front!" Eden said.
 
-Rowan stepped up, [Oris] raised. The gold band on the shield caught the firelight.
+Rowan, broad-shouldered with messy light-brown hair, stepped up, [Oris] raised. The gold band on the shield caught the firelight.
 
 Lysette took the right with her rifle. Felix took the left with [Nera] and the borrowed shield. Okoru planted her pike at the step where Clara sat with her back to the wall.
 
@@ -130,7 +130,7 @@ Felix fired into it from the ground.
 
 "Thank you," he said to the shield, and then looked angry at himself for saying it.
 
-Okoru pulled him up by the coat.
+Okoru, tall and one-armed with cropped black hair, pulled him up by the coat.
 
 "Stand," she said.
 

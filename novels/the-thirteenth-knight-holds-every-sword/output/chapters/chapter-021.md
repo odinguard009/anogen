@@ -8,7 +8,7 @@ The Ball was the last great event of the year, and the whole academy felt it. Te
 
 Eden had been at Hallowcrest for five years. He had seen four Balls from the roof. From up there, the east hall had glowed like a paper box, and music had come up through the stone. He had never gone inside.
 
-Lysette had gone every year. He had seen her through the east hall windows: a straight figure in a dark dress, standing by the punch table with her hands folded. She always left before the last dance. He had never thought about why.
+Lysette, her platinum-white braid slipping over one shoulder, had gone every year. He had seen her through the east hall windows: a straight figure in a dark dress, standing by the punch table with her hands folded. She always left before the last dance. He had never thought about why.
 
 Red-and-gold ribbons appeared on the notice boards. A work crew raised a lantern frame over the west hall door. The dining hall served tiny cakes with gold sugar on them, and first-years fought over the ones shaped like stars. Every corridor had a poster with the same gold lantern and the same date.
 
@@ -279,7 +279,7 @@ At supper, Seraphine had already found a new seat beside Felix. She was telling 
 
 Lysette sat at the end of the table with a plate of bread and her notebook open. She wrote while she ate. She did not look at anyone. The bread on her plate stayed untouched for a long time.
 
-Rowan came in late with Clara and a stack of paper lanterns under his arm. He put them on the table. One of them was the burnt one. One was new and white.
+Rowan, broad-shouldered with messy light-brown hair, came in late with Clara and a stack of paper lanterns under his arm. He put them on the table. One of them was the burnt one. One was new and white.
 
 "The cooking club is making them," he said. "We get to hang some in the east hall."
 
@@ -303,7 +303,7 @@ Lysette wrote something. Rowan leaned over to see. She closed the book.
 
 Rowan looked at Clara. "She counted."
 
-Clara smiled. "She always counts."
+Clara, small and dark-braided, smiled. "She always counts."
 
 Rowan looked at Clara. Clara shrugged.
 

@@ -10,7 +10,7 @@ He had been ordered away from the Ball. He was not at the Ball. He was on the ro
 
 The chandelier hung fifteen steps below the roof glass, over the hall centre. It was a great iron ring with forty lamps. Two chains held it to the ceiling. Seraphine and Felix stood under its north edge, by the refreshment table. Seraphine wore a red gown and Felix wore a dark coat that did not fit him at the shoulders.
 
-Lysette came up through the roof hatch at half past nine.
+Lysette, her platinum-white braid slipping over one shoulder, came up through the roof hatch at half past nine.
 
 She wore a dark green gown and a thin silver chain. Her hair was down. She stopped when she saw him.
 
@@ -62,7 +62,7 @@ The chandelier moved.
 
 Eden put both hands on the rail and swung himself up onto the glass. It bowed under his boots. Below, the iron ring turned on its one chain. Lamps slid and broke against each other. Glass fell in a bright shower.
 
-Seraphine was still under the north edge. Felix pulled her arm. She pulled back. She was looking up. Felix pulled again.
+Seraphine, her pale-gold hair tied with a red ribbon, was still under the north edge. Felix pulled her arm. She pulled back. She was looking up. Felix pulled again.
 
 The iron ring swung toward them.
 

@@ -52,7 +52,7 @@ Eden looked at her. The corridor was empty. A lamp hummed above them.
 
 "PR 110," he said.
 
-Lysette did not move. Her pencil went still in her hand. She looked at him for a long time, and then she walked away without a word.
+Lysette, white-haired and straight-backed, did not move. Her pencil went still in her hand. She looked at him for a long time, and then she walked away without a word.
 
 The silence lasted all day.
 
@@ -60,7 +60,7 @@ At the wall that night, the squad sat in the rest hall. Lysette was on watch at 
 
 The rest hall was warm. The stove ticked. A soldier in the corner was mending a glove. The bellwire hung silent on the wall.
 
-Rowan came in with a bowl of soup and sat beside him.
+Rowan, tall and sun-brown with his coat half open, came in with a bowl of soup and sat beside him.
 
 "Lysette is quiet," Rowan said.
 
@@ -72,7 +72,7 @@ Rowan came in with a bowl of soup and sat beside him.
 
 "Is it?" Rowan touched it. "She would have said something."
 
-Felix came in and sat on the bench across from them. Clara came after him with two cups of tea. She put one in front of Eden and one in front of Felix.
+Felix, narrow-shouldered and quick-eyed, came in and sat on the bench across from them. Clara came after him with two cups of tea. She put one in front of Eden and one in front of Felix.
 
 "Tea," Clara said.
 
@@ -82,7 +82,7 @@ Felix came in and sat on the bench across from them. Clara came after him with t
 
 "That is tea's job."
 
-Clara smiled a little. "Tea is a drink. Sleep is sleep."
+Clara, with her dark braid over one shoulder, smiled a little. "Tea is a drink. Sleep is sleep."
 
 "Then I will drink tea and sleep later."
 
@@ -284,7 +284,7 @@ He put the file down and looked at the apple tree.
 
 Felix drank his tea.
 
-Okoru came onto the roof with a paper in her hand. She read it aloud in her flat voice.
+Okoru, one-armed and solidly built, came onto the roof with a paper in her hand. She read it aloud in her flat voice.
 
 "Request for sealed Vigil file PR 110, submitted by Cadet Eden Wren. Denied. Obviously."
 

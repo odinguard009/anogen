@@ -8,7 +8,7 @@ The room was long and high, with a table of dark wood and a map that covered hal
 
 Two guards stood at the door with rifles held across their chests. They had checked Valerius's seal before letting him in, and they had checked it again when the first minister arrived. That was how the palace worked. Every door had a man, and every man had a list.
 
-Valerius had a list too, though he had never written it down. It held the names of people he trusted. It was short.
+Valerius, straight-backed with neat pale-gold hair, had a list too, though he had never written it down. It held the names of people he trusted. It was short.
 
 His father was on it. Count Merrow, whom Valerius knew as the king's old friend and his tutor, was on it. The captain of the Guard was on it, after two years. Eden Wren was not on it, and that was part of the problem. Valerius did not trust him, and he could not stop thinking about him.
 

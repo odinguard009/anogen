@@ -42,7 +42,7 @@ The sergeant made a mark.
 
 "Present."
 
-"Felix Ashcroft!"
+"Felix Ashgrove!"
 
 Felix coughed, then said, "Present."
 
@@ -134,7 +134,7 @@ No one answered.
 
 Soldiers were laughing now, the tired kind of laugh that came out before breakfast when the cold had already won. Even Rowan had his hand over his mouth.
 
-Felix leaned toward Clara and whispered, "The tents have joined the army."
+Felix, lean with dark messy hair, leaned toward Clara and whispered, "The tents have joined the army."
 
 Clara whispered back, "Tents do not enlist."
 
@@ -142,7 +142,7 @@ Clara whispered back, "Tents do not enlist."
 
 The office door opened.
 
-Lysette came out with her roster book under one arm and her pen already in her hand. She had her coat buttoned wrong at the top, which meant she had dressed in a hurry, which meant she was in no mood for nonsense.
+Lysette, her platinum-white braid slipping over one shoulder, came out with her roster book under one arm and her pen already in her hand. She had her coat buttoned wrong at the top, which meant she had dressed in a hurry, which meant she was in no mood for nonsense.
 
 She looked at the sergeant.
 
@@ -256,7 +256,7 @@ She did it by planting a broom in a snow pile and hanging her hat from it.
 
 "This is my fort," she said.
 
-Rowan stood across from her with a shovel and a wounded expression. "That is a pile."
+Rowan, broad-shouldered with messy light-brown hair, stood across from her with a shovel and a wounded expression. "That is a pile."
 
 "It is a pile with a flag."
 
@@ -282,7 +282,7 @@ Seraphine pointed at her. "You are now."
 
 "Put them down."
 
-Clara put the cups down carefully beside the steps. Then she picked up a handful of snow, packed it once, and threw it.
+Clara, small and dark-braided, put the cups down carefully beside the steps. Then she picked up a handful of snow, packed it once, and threw it.
 
 The snowball hit Seraphine's hat square in the front.
 
@@ -320,7 +320,7 @@ Rowan packed a snowball too big for his hand and threw it. It fell apart in the 
 
 Felix rose from behind his wall with three snowballs stacked in his arms. He threw the first and missed. He threw the second and missed wider. The third slipped from his hand and hit his own knee.
 
-Seraphine looked over her broom pile. "Felix."
+Seraphine, her pale-gold hair tied with a red ribbon, looked over her broom pile. "Felix."
 
 "Yes?"
 

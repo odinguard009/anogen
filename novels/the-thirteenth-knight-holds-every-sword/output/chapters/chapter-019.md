@@ -32,7 +32,7 @@ Lysette inspected the kitchen with a form in her hand. She checked the oven tags
 
 "That is the one with the loose door."
 
-Clara put her bag on the table and rolled up her sleeves. She could heal burns. She had proved that in the yard. She could not make a soufflé, and she said so before anyone could hope.
+Clara, with her dark braid over one shoulder, put her bag on the table and rolled up her sleeves. She could heal burns. She had proved that in the yard. She could not make a soufflé, and she said so before anyone could hope.
 
 "I can mix," she said. "I cannot fold."
 
@@ -40,7 +40,7 @@ Clara put her bag on the table and rolled up her sleeves. She could heal burns. 
 
 "Exactly," Clara said.
 
-Seraphine opened her red box and took out [Liss]. Then she looked at the ovens and put it back. "I will not need this. Probably."
+Seraphine, red ribbon bright in her pale-gold hair, opened her red box and took out [Liss]. Then she looked at the ovens and put it back. "I will not need this. Probably."
 
 "What would you do with a gun in a kitchen?" Felix asked.
 
@@ -62,7 +62,7 @@ Eden stood at the end of the table. He had been given the job of eggs. He broke 
 
 "A little."
 
-Rowan was in charge of the dough. He put flour in a bowl, then more flour, then decided the bowl was too small and used the table instead. The table became white. So did his sleeves. So did Clara's bench.
+Rowan, tall and sun-brown with his coat half open, was in charge of the dough. He put flour in a bowl, then more flour, then decided the bowl was too small and used the table instead. The table became white. So did his sleeves. So did Clara's bench.
 
 "Rowan," Lysette said.
 
@@ -92,7 +92,7 @@ Seraphine took the cracked bowl away and brought him a new one. "Here. I have a 
 
 "Yes," Seraphine said. "It is a burden."
 
-Felix was mixing something in a pot. He stirred it slowly and looked suspicious. "Is it supposed to bubble?"
+Felix, narrow-shouldered and quick-eyed, was mixing something in a pot. He stirred it slowly and looked suspicious. "Is it supposed to bubble?"
 
 Clara looked. "That is boiling."
 
@@ -102,7 +102,7 @@ Clara looked. "That is boiling."
 
 Felix stopped stirring. The pot kept bubbling. He stepped back.
 
-Lysette came over and turned the stove off. She wrote a line. "Pot three: salvaged."
+Lysette, white-haired and straight-backed, came over and turned the stove off. She wrote a line. "Pot three: salvaged."
 
 "Salvaged," Felix repeated. "That is a good word for it."
 

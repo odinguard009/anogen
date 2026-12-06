@@ -40,7 +40,7 @@ Dark coat. Red scarf at the throat. A burn mark on one glove.
 
 The terrorist walked on the other side of the road, matching Rowan's pace.
 
-Rowan did not notice. He stopped at a fruit stall and bought an apple. The Ember stopped at a lamp post. Rowan looked at a street map. The Ember looked at a poster. Rowan walked on. The Ember followed.
+Rowan, broad-shouldered with messy light-brown hair, did not notice. He stopped at a fruit stall and bought an apple. The Ember stopped at a lamp post. Rowan looked at a street map. The Ember looked at a poster. Rowan walked on. The Ember followed.
 
 Eden stayed behind both of them.
 
@@ -136,7 +136,7 @@ Rowan's face lit up. "Really?"
 
 Eden sat down. "I am learning."
 
-Lysette came to the table with her tray and her book. She looked at the plate, then at Eden, then at Rowan.
+Lysette, her platinum-white braid slipping over one shoulder, came to the table with her tray and her book. She looked at the plate, then at Eden, then at Rowan.
 
 "What did I miss?" she asked.
 

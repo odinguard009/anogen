@@ -132,7 +132,7 @@ He sat up. The room was still dark. Around him the others were moving in the hal
 
 "That explains your face."
 
-Felix looked at him. "You talked in your sleep."
+Felix, dark-haired and lean, looked at him. "You talked in your sleep."
 
 Eden pulled on his coat. "What did I say?"
 
@@ -200,7 +200,7 @@ Sergeant Dorn gave the order at the grate.
 
 "Rats in the wire rooms," he said. "Maybe thieves. Maybe nothing. You six clear it before the morning run. No shots unless I hear something worth waking up for."
 
-Rowan looked offended. "Rats?"
+Rowan, big-framed and easy-moving, looked offended. "Rats?"
 
 "Big ones," Dorn said.
 
@@ -214,7 +214,7 @@ Dorn pointed at the dark. "Move."
 
 They went in.
 
-Lysette took point with a hand lamp. Rowan behind her with shield and short sword. Clara in the middle with the kit box. Felix behind Clara, [Nera] in its case on his back, listening. Eden behind Felix. Seraphine at the rear, complaining under her breath about tunnels, rats, and men who gave orders before breakfast.
+Lysette, with her pale braid and watchful eyes, took point with a hand lamp. Rowan behind her with shield and short sword. Clara in the middle with the kit box. Felix behind Clara, [Nera] in its case on his back, listening. Eden behind Felix. Seraphine at the rear, complaining under her breath about tunnels, rats, and men who gave orders before breakfast.
 
 The tunnel took them under the wall stores and then lower. The air changed. Less lamp oil. More damp stone. The mana lights got farther apart.
 
@@ -304,7 +304,7 @@ The man came down hard. He rolled, came up with a wrench, and swung.
 
 Rowan blocked with the shield. The wrench rang off the rim and jarred the man's arm. Rowan shoved him back into a cable drum. The drum thumped against the wall.
 
-Seraphine was on him before he found his feet again, one boot on his wrist, smile bright and unpleasant.
+Seraphine, her pale-gold hair tied with a red ribbon, was on him before he found his feet again, one boot on his wrist, smile bright and unpleasant.
 
 "Good morning," she said. "You are stealing from the army. That is very brave and very stupid."
 
@@ -314,7 +314,7 @@ He missed Rowan.
 
 He hit Clara's shoe.
 
-Clara looked down at the wet mark on her leather.
+Clara, slight-built with careful hands, looked down at the wet mark on her leather.
 
 "That was unnecessary," she said.
 

@@ -14,7 +14,7 @@ One cook alive. Two. Three.
 
 A boy with a bandaged head. A guard with no helmet. Perrin on a blanket, coughing, alive.
 
-Rowan sat beside Clara with his coat over her shoulders.
+Rowan, big-framed and easy-moving, sat beside Clara with his coat over her shoulders.
 
 Clara's eyes were open.
 
@@ -50,7 +50,7 @@ Eden nodded.
 
 Rowan looked down at Clara again. His hand hovered over the bandage and then pulled back, as if touching it might break her.
 
-Clara opened one eye.
+Clara, slight-built with careful hands, opened one eye.
 
 "If you keep staring at me like that, I will get up and hit you," she said.
 
@@ -78,7 +78,7 @@ Near the wall, Okoru was sitting on a stone with her pike across her knees. Her 
 
 He did not sit.
 
-Okoru watched him for a moment, then looked back at the yard.
+Okoru, tall and one-armed with cropped black hair, watched him for a moment, then looked back at the yard.
 
 "The seam is quiet," she said.
 
@@ -150,7 +150,7 @@ He pulled [Exa] free.
 
 The tunnel was trying to breathe them in. Warm air pushed up from below, carrying the stink of wet rot.
 
-Felix stepped back from the edge.
+Felix, dark-haired and lean, stepped back from the edge.
 
 "I hate this place," he said.
 
@@ -288,7 +288,7 @@ He stayed close anyway.
 
 Okoru sat with her back to the wall and cleaned her pike with a rag. Felix had the shield beside him again. He kept touching the strap, then stopping, then touching it again.
 
-Lysette sat down last.
+Lysette, with her pale braid and watchful eyes, sat down last.
 
 She did not sit near Eden.
 

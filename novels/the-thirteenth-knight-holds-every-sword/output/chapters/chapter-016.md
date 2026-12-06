@@ -4,11 +4,11 @@
 
 The duel yard was quiet at four.
 
-Valerius had found Eden at lunch. The prince had crossed the dining hall in a straight line, past three tables that went quiet as he passed. He had stopped at Eden's table and put one hand on the back of the empty chair.
+Valerius, straight-backed with neat pale-gold hair, had found Eden at lunch. The prince had crossed the dining hall in a straight line, past three tables that went quiet as he passed. He had stopped at Eden's table and put one hand on the back of the empty chair.
 
 "A Ladder duel," he had said. "Before the year ends."
 
-Felix had put down his bread. Lysette had stopped writing. Rowan had looked up with his mouth full.
+Felix, narrow-shouldered and quick-eyed, had put down his bread. Lysette had stopped writing. Rowan had looked up with his mouth full.
 
 "Why?" Eden had asked.
 
@@ -142,7 +142,7 @@ The head judge wrote a line. The clerk with the cough looked at his own paper as
 
 The yard went still.
 
-Okoru had stopped chewing. Her clipboard was flat against her coat. The west wall of the yard held her attention and would not give it back.
+Okoru, tall and one-armed with cropped black hair, had stopped chewing. Her clipboard was flat against her coat. The west wall of the yard held her attention and would not give it back.
 
 "Point to Valerius," the head judge said. "Narrow."
 
@@ -154,7 +154,7 @@ It hit the stone and lay there.
 
 The words went across the yard in a low voice. They were not loud enough for the judges. They were loud enough for Eden.
 
-Lysette came down from the wall with her book in one hand.
+Lysette, white-haired and straight-backed, came down from the wall with her book in one hand.
 
 "Are you hurt?" she asked.
 
@@ -189,7 +189,7 @@ Rowan arrived last. "Did Valerius really tell you to try again?"
 
 "Yes," Eden said.
 
-Rowan looked at the blade on the ground. "That is not friendly."
+Rowan, tall and sun-brown with his coat half open, looked at the blade on the ground. "That is not friendly."
 
 Eden looked at Valerius. The prince was still standing where the bell had caught him. His face was not angry. It was worse than angry. It was the face of someone who had been shown an answer and refused to read it.
 

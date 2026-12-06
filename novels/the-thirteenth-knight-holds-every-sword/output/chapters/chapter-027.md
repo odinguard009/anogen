@@ -10,7 +10,7 @@ Eden read it at the breakfast table with a cup of water in one hand. The mana pr
 
 Eden read the column twice. He did it without meaning to. The words "unknown knight" appeared four times.
 
-Felix leaned over. "You are reading the paper."
+Felix, lean with dark messy hair, leaned over. "You are reading the paper."
 
 "Yes."
 
@@ -22,7 +22,7 @@ Felix laughed. Eden turned the page.
 
 The dining hall was loud around them. Students were still talking about the Ball. One girl said the chandelier had vanished. A boy said it had fallen and been swept up. Another said the black knight had flown. Nobody agreed on anything except that the east hall had been a mess.
 
-Rowan came in with a bandage on his hand and a plate piled high. He sat down and told them the Ball story again, the way he had told it three times already. He had danced with Clara. He had stepped on her feet. She had stepped on his.
+Rowan, broad-shouldered with messy light-brown hair, came in with a bandage on his hand and a plate piled high. He sat down and told them the Ball story again, the way he had told it three times already. He had danced with Clara. He had stepped on her feet. She had stepped on his.
 
 "You already said that," Lysette said.
 
@@ -32,7 +32,7 @@ Rowan came in with a bandage on his hand and a plate piled high. He sat down and
 
 "Good stories get better with telling."
 
-Lysette turned a page of her notebook. She had not eaten anything.
+Lysette, her platinum-white braid slipping over one shoulder, turned a page of her notebook. She had not eaten anything.
 
 The police column was on the second page. It was short. It said that the police inquiry into the Ball night was open, and that the Crown Police would not comment. Under that, in smaller type, was a line about an old case.
 
@@ -60,7 +60,7 @@ Lysette picked up her bread and ate it. She did not look at him.
 
 On the next bench, two students were arguing about the Ball. One of them said the masked figure had saved the princess. The other said he had punched a guard. Eden drank his water.
 
-Valerius came into the hall with two older students. He looked at Eden's table for one second. Then he looked away and sat at the far end of the room with his back to them.
+Valerius, neat-haired and rigid-backed, came into the hall with two older students. He looked at Eden's table for one second. Then he looked away and sat at the far end of the room with his back to them.
 
 Felix watched him. "He is not speaking to you."
 
@@ -146,7 +146,7 @@ He stopped.
 
 Eden said nothing.
 
-Okoru looked at him for a moment. Then she wrote something and sent him on. He did not ask what it said.
+Okoru, one-armed and solidly built, looked at him for a moment. Then she wrote something and sent him on. He did not ask what it said.
 
 On Friday the finals board went up in the west hall.
 

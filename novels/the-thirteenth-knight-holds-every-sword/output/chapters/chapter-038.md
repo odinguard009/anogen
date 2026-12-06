@@ -24,7 +24,7 @@ Clara thought about it. Then she looked at Rowan and smiled.
 
 "I have one about you," she said.
 
-Rowan sat up. "About me?"
+Rowan, big-framed and easy-moving, sat up. "About me?"
 
 "At your birthday. Two years ago."
 
@@ -81,7 +81,7 @@ She looked at the fire.
 
 "He went to court when he was seventeen. He wrote letters about the buildings and the food. He said the palace had thirty-one windows on the east side. He counted them. He was like me that way."
 
-Felix smiled a little.
+Felix, dark-haired and lean, smiled a little.
 
 "He came home for a year after that. Then he went back. When he came home the last time, he was colder. He laughed less. He said the court was a place where people watched you. He said he had learned to watch them back."
 
@@ -89,10 +89,10 @@ She turned a page of her notebook with her thumb.
 
 "The last letter he sent me was short. It said: do not come to court. It said: keep your numbers. It said: the garden is the honest part of the house."
 
-Clara put her hand on the bench beside Lysette, not quite touching her.
+Clara, slight-built with careful hands, put her hand on the bench beside Lysette, not quite touching her.
 
 "Then he stopped writing," Lysette said.
-Lysette turned her notebook over in her hands.
+Lysette, with her pale braid and watchful eyes, turned her notebook over in her hands.
 
 "Then the Crown said he was a traitor. They said he had done treason. My father would not explain it. My mother said we would pretend it was not true. And Corentin... he could not dance."
 

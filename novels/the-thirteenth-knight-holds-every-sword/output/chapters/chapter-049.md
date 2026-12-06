@@ -10,7 +10,7 @@ The camp yard had gone strange around them.
 
 The line still fought behind Eden. He could hear steel, shots, and Husk screams. But in this patch of snow and smoke, people had stopped to watch.
 
-Felix stood ten steps away with [Thessa] up. Rowan had Clara behind him. Okoru held the step. Lysette was closer, rifle in both hands, face pale in the firelight.
+Felix, narrow-shouldered and quick-eyed, stood ten steps away with [Thessa] up. Rowan had Clara behind him. Okoru held the step. Lysette was closer, rifle in both hands, face pale in the firelight.
 
 Too many eyes.
 
@@ -280,9 +280,9 @@ People moved.
 
 The spell, if there had been one, broke into noise and work.
 
-Rowan ran to the boy. Okoru barked at two soldiers to lift a beam. Someone dragged the teacher's body away.
+Rowan, tall and sun-brown with his coat half open, ran to the boy. Okoru barked at two soldiers to lift a beam. Someone dragged the teacher's body away.
 
-Lysette was still on her knees in the snow.
+Lysette, white-haired and straight-backed, was still on her knees in the snow.
 
 She lowered the lens at last.
 

@@ -49,7 +49,7 @@ The courier was a thin young woman in a grey coat with a satchel full of forms. 
 
 "The Crown requires Form 13-B for every Husk killed or otherwise disposed of on this stretch of wall. One form per Husk. Countersigned by the commanding officer."
 
-Okoru looked at the satchel. "Every Husk."
+Okoru, one-armed and solidly built, looked at the satchel. "Every Husk."
 
 "Every one, commander."
 
@@ -109,7 +109,7 @@ Gorrath made a sound in his head like a door closing. Then he was quiet.
 
 At two, the squad got their posts for the night shift. Lysette read them out. Eden had the east stretch. Rowan had the north tower. Clara had the mender post. Felix had the west.
 
-Seraphine was supposed to have the south wall.
+Seraphine, red ribbon bright in her pale-gold hair, was supposed to have the south wall.
 
 She came into the post room with her red box under one arm and a look on her face that Eden knew from childhood.
 
@@ -191,7 +191,7 @@ The soldier at the next post looked over. Felix waved at him and he waved back, 
 
 "That is why it counts."
 
-Lysette came along the wall with her book. She looked at Seraphine, then at the post list on the wall, then at Eden.
+Lysette, with her pale braid and watchful eyes, came along the wall with her book. She looked at Seraphine, then at the post list on the wall, then at Eden.
 
 "You traded posts," Lysette said.
 
@@ -227,7 +227,7 @@ At the third hour, the jokes stopped. The shift bell had rung twice. The cold ha
 
 "It was cold like this," she said. "At the lodge."
 
-Felix came up the tower steps with his rifle over his shoulder. He had come to change posts for a rest. He sat on the bench by the wall.
+Felix, dark-haired and lean, came up the tower steps with his rifle over his shoulder. He had come to change posts for a rest. He sat on the bench by the wall.
 
 "The lodge?" he said.
 

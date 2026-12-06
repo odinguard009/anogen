@@ -6,7 +6,7 @@ The watch rota went up after supper.
 
 Eden read it on the board by the stores shed while the wind pushed snow across the yard. His name sat beside Clara Morn's and a young wall cadet called Perrin, midnight to the third bell. Lysette had written the list in her square hand. She had underlined the third bell twice.
 
-Rowan came up behind him, still chewing bread.
+Rowan, tall and sun-brown with his coat half open, came up behind him, still chewing bread.
 
 "Night watch," Rowan said. "Good. Fresh air."
 
@@ -24,11 +24,11 @@ Eden took his cloak from the peg and checked the oil line by the stores wall wit
 
 Felix saw him looking.
 
-Felix did not say anything. He set the bucket down, wiped his hands on his coat, and looked away in the careful way that meant he had seen everything.
+Felix, narrow-shouldered and quick-eyed, did not say anything. He set the bucket down, wiped his hands on his coat, and looked away in the careful way that meant he had seen everything.
 
 He came back a moment later with the oil bucket and a rag. He crouched by the stones at the shed wall, checked the seam where the line ran, and rubbed the dirt smooth over it with his boot. Then he stood, looked once at Eden, and went on as if he had only been cleaning.
 
-Lysette came out of the office with the night rota board tucked under her arm. She stopped at the yard rail and watched the squad gather their cloaks.
+Lysette, white-haired and straight-backed, came out of the office with the night rota board tucked under her arm. She stopped at the yard rail and watched the squad gather their cloaks.
 
 Rowan was laughing at something Perrin said, head tipped back, easy as always. Clara stood beside him with the cup box against her hip. Lysette's eyes rested on them for a moment, the old habit of looking where Rowan was.
 
@@ -56,7 +56,7 @@ Perrin's fingers came out white at the tips.
 
 He was from a river town south of the capital. He had told them that twice already on rotation, both times while pretending he was not cold. On the wall he kept looking past the parapet stones as if the dark might answer him.
 
-Clara took one look and crouched. She pulled off her glove and held his hand between both of hers.
+Clara, with her dark braid over one shoulder, took one look and crouched. She pulled off her glove and held his hand between both of hers.
 
 Eden watched the yard below, then the dark line of the Pale. The snow had stopped. The clouds had thinned enough to show a few hard stars. Down in the camp the mana lamps burned under iron hoods, each one fed by a small stone that had to be warmed by hand before it would take light. On a clear night the wall was supposed to be beautiful. No one who stood on it at midnight thought that for long.
 

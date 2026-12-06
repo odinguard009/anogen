@@ -8,7 +8,7 @@ It was not a promise to anyone. He had made enough promises to Lysette's book fo
 
 He chose the receipt because it was small. The back of it had a print of a stable receipt from the kitchen. He wrote seven boxes and put a dot in the first one.
 
-Felix watched him write. "You are putting dots in boxes."
+Felix, dark-haired and lean, watched him write. "You are putting dots in boxes."
 
 "It is a record."
 
@@ -101,7 +101,7 @@ Lysette read the note at lunch. She added it to her book.
 
 "Efficiency," Felix said.
 
-Lysette looked over the top of her book. "Do you know what that word means?"
+Lysette, with her pale braid and watchful eyes, looked over the top of her book. "Do you know what that word means?"
 
 "Yes. It means you made two people do one job."
 
@@ -133,7 +133,7 @@ It was Lysette's idea. She had learned that Eden used the west roof after first 
 
 "As a stable hand. There is hay."
 
-Rowan looked at the blanket. "There is no hay."
+Rowan, big-framed and easy-moving, looked at the blanket. "There is no hay."
 
 "Then I am a wet sack."
 

@@ -102,7 +102,7 @@ He folded the timetable and put it in his pocket.
 
 "Thank you," he said.
 
-Lysette nodded once, satisfied.
+Lysette, with her pale braid and watchful eyes, nodded once, satisfied.
 
 "Breakfast," she said. "Then class. Move."
 
@@ -144,13 +144,13 @@ Lysette sat down beside Eden and opened her notebook.
 
 "You are making it worse."
 
-Felix took a bite of bread and looked pleased with both of them.
+Felix, dark-haired and lean, took a bite of bread and looked pleased with both of them.
 
 Across the hall, two students Eden knew from morning drills came in from the yard door still in practice jackets. Rowan Tallis had dirt on his boots and a wooden practice blade over his shoulder. Clara Belmont walked beside him, tying her hair back with a strip of cloth. Both of them wore a small posting ribbon on their jackets from morning drill.
 
 Rowan saw them and waved hard enough to draw looks.
 
-Clara smiled and pulled him toward the food line before he could knock over a chair.
+Clara, slight-built with careful hands, smiled and pulled him toward the food line before he could knock over a chair.
 
 They came over a minute later with bread and fruit.
 
@@ -174,7 +174,7 @@ Felix raised an eyebrow. "Where?"
 
 "Roof," Lysette said.
 
-Rowan looked impressed. "Again?"
+Rowan, big-framed and easy-moving, looked impressed. "Again?"
 
 Eden drank water.
 
@@ -378,7 +378,7 @@ The word hung there.
 
 Lysette's fingers tightened on her notebook.
 
-Valerius came down one step.
+Valerius, straight-backed with neat pale-gold hair, came down one step.
 
 "So you've finally stopped hiding?" he asked.
 

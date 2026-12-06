@@ -10,7 +10,7 @@ He had washed his right hand three times. The cut from the night before was clos
 
 The cut had come from a live wire in Solmarch. He had told no one. Felix would have made a joke. Lysette would have written it down.
 
-Lysette was already at the table with a tray and a notebook. She looked at the hand.
+Lysette, white-haired and straight-backed, was already at the table with a tray and a notebook. She looked at the hand.
 
 "Did you hurt yourself?"
 
@@ -22,7 +22,7 @@ Eden put the hand on the table.
 
 Lysette looked at the cut. She did not touch it. "It is clean. That is something."
 
-Felix sat down across from them. "Eaten today?"
+Felix, narrow-shouldered and quick-eyed, sat down across from them. "Eaten today?"
 
 "Technically," Eden said.
 
@@ -36,7 +36,7 @@ Seraphine Aurenmark, a fifth-year student and princess of Crown Aurenmark whom E
 
 Lysette's pencil stopped.
 
-Seraphine smiled at her. "Good morning. I mean it. You look like you slept even less than he did."
+Seraphine, her pale-gold hair tied with a red ribbon, smiled at her. "Good morning. I mean it. You look like you slept even less than he did."
 
 "I was up early," Lysette said.
 
@@ -132,7 +132,7 @@ Inside lay **[Liss]**, the gun Eden knew from the red box, a compact submachine 
 
 The sound was a low whirr.
 
-Rowan came into the next square with **[Sunward]**, the shield Eden knew from drill, on his back. The riot shield was thick ward-glass in a steel rim with a gold sun sealed under it. It slid into his hand with a click. His short sword, **[Oris]**, which Eden had seen in a hundred drills, had a gold band near the grip that warmed before his light.
+Rowan, tall and sun-brown with his coat half open, came into the next square with **[Sunward]**, the shield Eden knew from drill, on his back. The riot shield was thick ward-glass in a steel rim with a gold sun sealed under it. It slid into his hand with a click. His short sword, **[Oris]**, which Eden had seen in a hundred drills, had a gold band near the grip that warmed before his light.
 
 Eden took the practice blade from the rack.
 
@@ -144,7 +144,7 @@ Rowan's shield was heavy. He set it with both hands. Eden's practice blade was l
 
 "I know. I am telling myself."
 
-Clara stood at the side with **[Mora]**, the staff Eden knew from drill, planted in the floor. The green staff stayed upright by itself. A small green print began to grow in the stone at its base. Her other weapon, **[Renn]**, sat in her hip holster and did not come out.
+Clara, with her dark braid over one shoulder, stood at the side with **[Mora]**, the staff Eden knew from drill, planted in the floor. The green staff stayed upright by itself. A small green print began to grow in the stone at its base. Her other weapon, **[Renn]**, sat in her hip holster and did not come out.
 
 Okoru checked the spinning barrels of [Liss] with one look. Seraphine held the red box shut until the bell. She winked at Felix. Felix looked at the bread. Lysette kept [Rill] low and [Tesk] higher, the way her drill book said. Clara planted [Mora] and left her hands open. Eden watched all of it because Okoru had once said that a pair began before the first strike.
 
@@ -176,7 +176,7 @@ The second [Rill] shot went through the space where Seraphine had been. Seraphin
 
 "Caught," Seraphine said. "Not dead."
 
-Okoru rang the bell.
+Okoru, tall and one-armed with cropped black hair, rang the bell.
 
 Lysette's face stayed flat. Seraphine's did not. She liked being caught, because it meant the other person had been paying attention. Eden knew that much about her without needing to be told.
 

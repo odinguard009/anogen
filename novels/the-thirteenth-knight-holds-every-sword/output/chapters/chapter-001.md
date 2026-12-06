@@ -120,7 +120,7 @@ She stared at him as if waiting for a better excuse. When none came, she looked 
 
 Eden held out the handkerchief.
 
-Lysette looked at it.
+Lysette, white-haired and straight-backed, looked at it.
 
 Then at him.
 

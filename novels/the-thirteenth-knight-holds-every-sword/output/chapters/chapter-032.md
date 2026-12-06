@@ -6,11 +6,11 @@ The Choir came in the night and took every sound.
 
 Eden was on the left parapet when it happened. The birds had gone silent at dusk. Then the wind stopped. Then the small sounds of the wall - the boots, the coughs, the rattle of a cup - went out one by one.
 
-Okoru stood at the centre of the stretch. She raised one hand. Open palm. *Hold.*
+Okoru, tall and one-armed with cropped black hair, stood at the centre of the stretch. She raised one hand. Open palm. *Hold.*
 
 Eden raised his own hand. Open palm. *Held.*
 
-Lysette stood at his right with both pistols drawn. She read his sign and repeated it to Clara, who was behind her. Clara touched her own chest. *I see.*
+Lysette, with her pale braid and watchful eyes, stood at his right with both pistols drawn. She read his sign and repeated it to Clara, who was behind her. Clara touched her own chest. *I see.*
 
 The Choir's silence lay over the wall like a held breath. Eden could feel it in his teeth. No one spoke. No one could. A spoken spell would die in the mouth.
 
@@ -68,7 +68,7 @@ Okoru let go and stepped back. The threads stayed.
 
 Two more Husks came up. Eden met the first. He put the lance through its shoulder and pushed it off the wall. Rowan met the second with the shield and drove it back. Clara put her hand on Rowan's back and green light spread, and the cut on his arm closed.
 
-Felix was at the tower door. He had no rifle out. A rifle inside the silence was a heavy stick, and Felix knew it. He had a short blade in one hand and a lantern hook in the other. He struck a climbing Husk with the hook. The thing slid. He struck it again. Lysette finished it with a slug.
+Felix, dark-haired and lean, was at the tower door. He had no rifle out. A rifle inside the silence was a heavy stick, and Felix knew it. He had a short blade in one hand and a lantern hook in the other. He struck a climbing Husk with the hook. The thing slid. He struck it again. Lysette finished it with a slug.
 
 A Husk came over the parapet behind Felix. Eden saw it. He could not shout. He threw the lance.
 

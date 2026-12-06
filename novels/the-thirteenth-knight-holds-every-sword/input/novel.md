@@ -24,7 +24,7 @@ Comparisons only when easy (A2) and visible, at most 10% of the sentences of a c
 Close third person with Eden flat: the camera never enters his feelings; others show feelings with clear tells; a short plain narrator remark is allowed. Name labels **[Name]** at first use and when spoken. Dates and graduation (chapter 200) follow `input/bible/timeline.md`, which wins. A chapter from another character's view about once every 8-10 chapters.
 
 ## N7. Audience and reading level (owner order 2026-11-28; old S20 and S23)
-Minimum reader age 15; most readers are not native English speakers. CEFR A1-A2 (B1 is too hard). The common word (group, not lance; tap, not knock for the power; a black opening, not Door; grey dust, not ash), no idiom that needs explaining, one plain "what you see" sentence at first use of every power. The style pack `input/style/style-pack.md` is the one style source and is hash-locked (`style-lock.sha256` in this folder).
+Minimum reader age 15; most readers are not native English speakers. CEFR A1-A2 (B1 is too hard). The common word (group, not lance; tap, not knock for the power; a black opening, not Door; grey dust, not ash), no idiom that needs explaining, one plain "what you see" sentence at first use of every power. The style pack `input/style/style-pack.md` is the one style source and is hash-locked (`input/style/style-lock.sha256`).
 
 ## N8. Arc and book size (owner order 2026-11-29; old S21)
 Arcs are 25-50 chapters (hard cap 60); the book is 600-1000 chapters; current plan: `input/outline/series.md`, 18 arcs / 835 chapters. Trim a dragging arc, restructure or insert at natural anchors, keep the total in range.
@@ -40,3 +40,6 @@ No sexual content, no ecchi, no harem. Light comedy never undercuts key scenes.
 
 ## N12. Worldbuilding delivery (owner 2026-12-06)
 Worldbuilding must be clear but never info-dump. Start worldbuilding clearly from Arc 1 and keep building it naturally through scenes (place, rule, culture, tech, mana, politics, language) so readers understand Elysmar step by step. Show rules through action/dialogue/consequences, not lore essays. Every new world detail must have an in-scene reason and fit canon.
+
+## N13. Physical description anchors (owner 2026-12-06)
+Every recurring character must keep a stable visual anchor from `input/bible/characters.md` (hair, build/posture, one distinguishing detail). In each chapter, when a recurring character appears in a scene, show at least one concrete physical cue in action (how they stand, move, hold something, look) and do not leave them as names only. On first appearance in a chapter, include a quick visible cue (hair/build/posture/clothing/object) before long dialogue. Scene subjects and important objects must also get one concrete detail (size, material, condition, position). Do not dump full bios; place cues naturally in motion.

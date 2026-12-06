@@ -34,7 +34,7 @@ A supply truck stood in the north lane, half-loaded with flour sacks. The driver
 
 "Felix!" Eden shouted.
 
-Felix came out of the smoke with [Nera] in his hands. "What?"
+Felix, narrow-shouldered and quick-eyed, came out of the smoke with [Nera] in his hands. "What?"
 
 "Drive the truck."
 
@@ -102,7 +102,7 @@ Eden kept his hand down until the truck passed the kitchen step.
 
 The cook shoved people toward the step.
 
-Clara came through the smoke with her kit box. Rowan was beside her, shield up, sword in his other hand.
+Clara, with her dark braid over one shoulder, came through the smoke with her kit box. Rowan was beside her, shield up, sword in his other hand.
 
 A grafted rebel fired a mana-lock rifle at them.
 
@@ -130,7 +130,7 @@ The Husk flew back into a tent frame. The frame snapped.
 
 Another Husk came through the gap before Rowan could reset. Eden stepped in and cut its arm. It swung with the other. Eden ducked and drove [Inead] through its chest. He kicked the body aside.
 
-Rowan stood shaking.
+Rowan, tall and sun-brown with his coat half open, stood shaking.
 
 His breath came out white and hard.
 
@@ -224,7 +224,7 @@ The cook grabbed him and pulled him in.
 
 A Husk ran at the line. Eden met it and cut through its neck. Another came behind it. Rowan drove his shield into its face and Clara pulled a child clear.
 
-Okoru was cut off near the stores.
+Okoru, tall and one-armed with cropped black hair, was cut off near the stores.
 
 She stood on a crate with two cadets behind her and three Husks below. One Husk grabbed for her leg. She kicked its hand away and struck its face with her iron-capped knuckles.
 
@@ -326,7 +326,7 @@ Then he was moving.
 
 Squad One hit the yard like a door slam. Two soldiers dropped to one knee and fired. A Husk fell. Another soldier drove a spear through a grafted rebel's shoulder and pinned him to a truck frame.
 
-Valerius went straight for the biggest knot of Husks near the gate.
+Valerius, straight-backed with neat pale-gold hair, went straight for the biggest knot of Husks near the gate.
 
 He hit the first Husk with his shield and crushed it into the wall. He cut the second down with one clean stroke. A grafted rebel fired at him. The rifle jammed. Valerius stepped in and broke the man's jaw with the shield rim.
 

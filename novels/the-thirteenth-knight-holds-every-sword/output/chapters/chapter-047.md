@@ -48,7 +48,7 @@ The boy behind her was crying. Alive.
 
 "Get him to the step," Clara said.
 
-Rowan looked at the blood on her hand.
+Rowan, big-framed and easy-moving, looked at the blood on her hand.
 
 "Now," Clara said.
 
@@ -88,7 +88,7 @@ She opened her eyes again.
 
 He moved it.
 
-Clara put her own hand over the wound. Green light came, weak and thin.
+Clara, slight-built with careful hands, put her own hand over the wound. Green light came, weak and thin.
 
 The grey at the edges slowed.
 
@@ -198,7 +198,7 @@ Felix met Eden at the door.
 
 "Two at least. Perrin and one more."
 
-Lysette ran up with a bandage roll in one hand and blood on her cheek.
+Lysette, with her pale braid and watchful eyes, ran up with a bandage roll in one hand and blood on her cheek.
 
 "How many inside?" she asked.
 
@@ -228,7 +228,7 @@ Felix read his face.
 
 "I need you in there."
 
-Felix looked at the corridor. He looked at the Husks. He looked back at Eden.
+Felix, dark-haired and lean, looked at the corridor. He looked at the Husks. He looked back at Eden.
 
 "I have a rifle," he said.
 

@@ -82,7 +82,7 @@ Lysette fired. The slug struck the tendril. It jerked. Eden pulled free and step
 
 The node's tendrils came out of the water in a wave. Okoru touched the stone with her iron fingers. Threads came out of them and caught the tendrils and bound them to the step rail. The tendrils pulled. The threads held.
 
-Rowan put the shield in front of Clara. Clara put her hand on the stone and green light ran into the water, and the tendrils near the steps slowed.
+Rowan, tall and sun-brown with his coat half open, put the shield in front of Clara. Clara put her hand on the stone and green light ran into the water, and the tendrils near the steps slowed.
 
 A tendril came at Clara from the side. Rowan swung the shield and knocked it away. Another came at him. He blocked it. The shield rang. He pushed it back.
 
@@ -116,7 +116,7 @@ A tendril wrapped around Eden's boot.
 
 He cut it with Exa. Another came at his head. He ducked under it and reached the far steps.
 
-Lysette grabbed his coat and hauled him onto the stone.
+Lysette, white-haired and straight-backed, grabbed his coat and hauled him onto the stone.
 
 "Move," she said.
 
@@ -222,7 +222,7 @@ Lysette fired again. The shot hit the node's body.
 
 Rowan lunged and struck a tendril with his shield.
 
-Okoru pulled the threads tighter.
+Okoru, tall and one-armed with cropped black hair, pulled the threads tighter.
 
 The node thrashed against all of it.
 

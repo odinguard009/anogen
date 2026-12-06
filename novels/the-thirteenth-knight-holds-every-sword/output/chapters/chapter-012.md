@@ -10,7 +10,7 @@ He had told no one. Felix had found him anyway.
 
 Eden sat on an overturned bucket behind the west stable, out of the wind. The stable yard smelled of hay and wet stone. A row of riding machines stood under the shed, their metal legs folded. Beyond the wall, the academy bells were faint.
 
-Felix came around the corner with two buns in his hand.
+Felix, lean with dark messy hair, came around the corner with two buns in his hand.
 
 "I found you," he said.
 
@@ -158,7 +158,7 @@ He wiped his thumb on his coat. "When I left, she put a bun in my bag and said t
 
 Eden looked at the stable wall. A trail of hay ran along the bottom. The wall had a gap near the roof where light came through in a thin line.
 
-Lysette came around the corner.
+Lysette, her platinum-white braid slipping over one shoulder, came around the corner.
 
 She had changed her route. Eden knew because she came past the west stable instead of the north gate, which meant she had added forty steps to her rounds. She carried the trays with both hands and her notebook wedged under one arm.
 
@@ -233,7 +233,7 @@ Then Rowan's voice came from the other side of the stable. "Is anyone in there?"
 
 "She did?"
 
-Rowan came around the corner with Clara behind him. He held a paper lantern in one hand. It was the burnt one from the table.
+Rowan, broad-shouldered with messy light-brown hair, came around the corner with Clara behind him. He held a paper lantern in one hand. It was the burnt one from the table.
 
 Clara carried a small bag with green cord tied around it. Lysette moved her tray so the lantern would not touch it. Rowan did not notice.
 
@@ -247,7 +247,7 @@ Lysette looked at it. "It is still burnt."
 
 "That is a kind of design."
 
-Clara sat beside Lysette. "Let him have it."
+Clara, small and dark-braided, sat beside Lysette. "Let him have it."
 
 Clara reached into her bag and took out a small pot. Green light ran across her fingers. The burnt edge of the lantern had a thin line of new paper around it, carefully patched.
 

@@ -17,7 +17,7 @@ The king.
 
 Eden put his boots on. He pulled his coat straight. Around him, the soldiers did the same, and the room changed from a rest hall to a line of people who knew how to stand.
 
-Okoru came in at the door. She looked at the squad.
+Okoru, one-armed and solidly built, came in at the door. She looked at the squad.
 
 She had changed her coat for a clean one. Her boots were polished. She looked like a teacher before an examination.
 
@@ -64,7 +64,7 @@ The bandaged soldier said the wall was cold and the food was good. The king said
 
 Eden watched all of it from the corner of his eye. The king listened to each person for a few seconds. He did not hurry. He did not stay long. He had done this before, many times.
 
-Felix stood by the tower door. The king came near. Felix's face was calm.
+Felix, lean with dark messy hair, stood by the tower door. The king came near. Felix's face was calm.
 
 Then Felix sneezed.
 
@@ -98,7 +98,7 @@ The wind came up over the wall. It was cold. Eden's coat was thin. He had not th
 
 He had thought about the mist, the Husks, the cracked stone, the king's guards, the secretary's pen. He had not thought about his own coat. The cold was simply there, like the floor.
 
-Lysette was beside him in her heavy coat. She looked at him once. She had been cold toward him all week. Since the Ball. Since the name. She had said little and written a lot.
+Lysette, her platinum-white braid slipping over one shoulder, was beside him in her heavy coat. She looked at him once. She had been cold toward him all week. Since the Ball. Since the name. She had said little and written a lot.
 
 
 Now she unwound her scarf.

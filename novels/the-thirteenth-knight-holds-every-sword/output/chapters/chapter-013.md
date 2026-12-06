@@ -102,7 +102,7 @@ Rowan and Clara came with her because Squad Nine had been assigned to help with 
 
 "Does the ghost have rules?" Rowan asked.
 
-Clara said, "Every ghost has rules."
+Clara, with her dark braid over one shoulder, said, "Every ghost has rules."
 
 "Does it like shouting?"
 
@@ -110,7 +110,7 @@ Clara said, "Every ghost has rules."
 
 Rowan shouted anyway. "Ghost, are you there?"
 
-Lysette turned. "Rowan."
+Lysette, white-haired and straight-backed, turned. "Rowan."
 
 "I was testing."
 
@@ -148,7 +148,7 @@ Clara looked at the empty socket. "Can anyone open one?"
 
 "Not anyone." Lysette shut the book. The ghost-light went out. "Someone trained."
 
-Rowan went quiet. He had stopped shouting because the replay had shown him something he could not argue with.
+Rowan, tall and sun-brown with his coat half open, went quiet. He had stopped shouting because the replay had shown him something he could not argue with.
 
 Lysette shut the book. The ghost-light went out.
 
@@ -156,7 +156,7 @@ She wrote for a while. Then she turned to Okoru, who had arrived with her clipbo
 
 "I have a Testimony," Lysette said.
 
-Okoru took the page.
+Okoru, one-armed and solidly built, took the page.
 
 She read it with her mouth flat. The first-year on the stair stopped talking for a moment, then started again. Okoru turned the paper sideways, as if the answer might be written in the margin.
 

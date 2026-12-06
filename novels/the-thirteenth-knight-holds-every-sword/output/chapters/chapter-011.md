@@ -6,7 +6,7 @@ The graded run began at six on Monday evening.
 
 Squad Nine stood in the Undercroft entry with five other groups. The maze doors were shut. The false walls had been reset. Timed constructs waited somewhere in the dark with their limiters in place.
 
-Okoru stood at the front with a clipboard.
+Okoru, one-armed and solidly built, stood at the front with a clipboard.
 
 "Third place," Rowan whispered. "We can do third."
 
@@ -18,7 +18,7 @@ Eden looked at the floor. The entry had no lamps. Light came from narrow slits h
 
 He counted them. Seven.
 
-Felix came up beside him. "You are looking at shadows."
+Felix, dark-haired and lean, came up beside him. "You are looking at shadows."
 
 "Yes."
 
@@ -34,7 +34,7 @@ Lysette called the group together. "Lysette, Rowan, Clara, Eden, Felix. Column o
 
 "You are loud. If something eats you, we will hear."
 
-Rowan looked pleased. "That is a good reason."
+Rowan, big-framed and easy-moving, looked pleased. "That is a good reason."
 
 The bell rang.
 
@@ -54,7 +54,7 @@ The passage ended at a false wall. It had been oiled. Beneath it, a strip of fre
 
 "Yes," Eden said. "The shadow bars point west. That wall faces north."
 
-Lysette looked at the floor. The light bars crossed the passage and ran on into the next opening. "West, then."
+Lysette, with her pale braid and watchful eyes, looked at the floor. The light bars crossed the passage and ran on into the next opening. "West, then."
 
 They turned west.
 
@@ -78,7 +78,7 @@ It was a standard drill model. Grey plates. Padded blade. Red eye. It swung at R
 
 Rowan raised [Sunward]. The blade struck the shield and rang. Rowan pushed. The construct slid back two steps. It swung again. Rowan blocked. The impact drove his boot into the floor.
 
-Clara stepped in and touched the stone with [Mora]. Green light ran along the floor and caught the construct's knee. The joint slowed.
+Clara, slight-built with careful hands, stepped in and touched the stone with [Mora]. Green light ran along the floor and caught the construct's knee. The joint slowed.
 
 Lysette drew [Rill]. She fired one slug into the slowed knee. The leg folded. The construct dropped to one knee.
 

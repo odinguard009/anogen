@@ -10,7 +10,7 @@ It was not working.
 
 He sat at the end of the table with his cup in front of him and his eyes half shut. It was Monday. The hall was loud. Bread went past. Someone dropped a tray.
 
-Rowan sat down beside him.
+Rowan, tall and sun-brown with his coat half open, sat down beside him.
 
 "Eden," Rowan said.
 
@@ -114,13 +114,13 @@ Rowan leaned over. "Can I keep it?"
 
 "You could not."
 
-Felix came up behind them with a tray. "What did he do?"
+Felix, narrow-shouldered and quick-eyed, came up behind them with a tray. "What did he do?"
 
 "Exist badly," Lysette said.
 
 Felix sat down. "That is a new one."
 
-Seraphine walked past with her red box under one arm. She stopped beside Felix and put a piece of bread on his tray.
+Seraphine, red ribbon bright in her pale-gold hair, walked past with her red box under one arm. She stopped beside Felix and put a piece of bread on his tray.
 
 She had changed the red thread around her wrist to a different knot. Eden had known her long enough to know that meant she had decided to cause something.
 
@@ -269,7 +269,7 @@ The terrorist saw the card go into the notebook. One hand stayed on the paper. T
 
 Eden did not look away. The Ember did not look away either. Then the terrorist looked at the notebook and wrote a second line.
 
-Lysette sat down. "You look at people too much."
+Lysette, white-haired and straight-backed, sat down. "You look at people too much."
 
 "I look at the room."
 

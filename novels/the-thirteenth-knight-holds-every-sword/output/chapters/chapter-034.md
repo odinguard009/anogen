@@ -10,6 +10,8 @@ The others came after him. Okoru, then Lysette, then Rowan and Clara. Felix stay
 
 The cistern was a circle of black water. Stone steps went down into it from three sides. The ceiling was lost in the dark above. The water was still and deep and it made no sound.
 
+An old mana lamp hung from a chain near the steps. Its stone was dead. No hum. No light.
+
 That was the problem.
 
 Eden had heard the Choir at the wall. The silence had pressed on his ears. Down here, the silence was smaller and closer. It came from the water. It came from the stone. It came from a shape in the middle of the cistern, half sunk, bloated and pale.
@@ -26,13 +28,35 @@ Eden signed back. *I go first.*
 
 She looked at him. Then she nodded.
 
-Eden went down the last steps to the edge of the water. The node's tendrils moved under the surface. One of them came toward the step. Eden drew [Exa] from his shadow. The lance came up without a sound. He tapped the ring and the wings opened behind him.
+Eden went down the last steps to the edge of the water. He had called [Umra] in the shaft, the black armor locking in with one hard breath. The node's tendrils moved under the surface. One of them came toward the step. Eden drew [Exa] from his shadow. The lance came up without a sound. He tapped the ring and the wings opened behind him.
 
 The tendril struck.
 
 Eden blocked it with the shaft. The tendril wrapped around the lance and pulled. He held. It pulled again and he slid a step. His boot splashed.
 
 The node turned. Its shadow moved on the wall behind it. It was a big shadow, round and slow.
+
+Another tendril came from the left. Eden cut it. A third rose from under the step and slapped the stone beside his boot.
+
+He stepped back and swung the lance wide. The wing clipped the wall. Sparks jumped.
+
+A tendril wrapped around his leg. He stabbed down and cut it free.
+
+The node swung two more at him. He blocked one with the shaft and ducked the other. The second tendril smashed a chunk off the step.
+
+Eden lunged and drove Exa into the node's side. Grey fluid spilled into the water.
+
+The node pushed more of itself out of the water.
+
+A tendril lashed at Lysette. She stepped back and fired. The shot tore through it. The tendril fell into the water.
+
+Another came at Rowan. He caught it on the shield and shoved it down.
+
+Lysette fired again. The slug hit and sank into the grey flesh.
+
+"That did nothing," she said.
+
+"It moved," Eden signed.
 
 Eden set his feet and pushed the tendril off. It came back with two more. One caught his ankle. One caught his arm.
 
@@ -62,37 +86,157 @@ Rowan put the shield in front of Clara. Clara put her hand on the stone and gree
 
 A tendril came at Clara from the side. Rowan swung the shield and knocked it away. Another came at him. He blocked it. The shield rang. He pushed it back.
 
-Lysette fired at the node. One slug. Two. The node shuddered. She reloaded and fired again.
+Lysette fired at the node. One slug. Two. The node shuddered in the water. She reloaded fast and fired again.
 
-Okoru's threads tightened. A tendril snapped. Another broke.
+The node answered with a sweep of grey tendrils across the steps. The water heaved. The stone under Eden's boots went slick.
+
+"Back," Okoru said.
+
+She knelt at the edge and pressed her iron fingers to the stone.
+
+Threads came out of her fingers, thin and dark. They shot across the black water and caught the far rail, the side wall, the broken step below. She crossed them again and again until they made a cable bridge over the cistern.
+
+**[Thread Line]**.
+
+"Cross," she signed with her chin. "Now."
+
+Rowan took Clara's hand and stepped onto the threads. They held. He went first, shield up, testing each step on the line.
+
+Clara followed with her hand on his back.
+
+Lysette crossed after them, pistols up. The threads swayed under her boots but they did not break under the weight at all.
+
+Eden went last.
+
+The thread bridge dipped under his weight. Cold water touched his boot.
+
+The node rose higher in the water. Its tendrils struck at the threads. Okoru pulled the lines tight and the bridge jerked but held.
+
+A tendril wrapped around Eden's boot.
+
+He cut it with Exa. Another came at his head. He ducked under it and reached the far steps.
+
+Lysette grabbed his coat and hauled him onto the stone.
+
+"Move," she said.
+
+"I am moving."
+
+"Move faster."
+
+The node turned toward them.
+
+It threw a tendril across the steps. Rowan blocked it with the shield. The impact drove him back a step. Clara grabbed his coat.
+
+Another tendril came from below. Lysette fired into it. Grey fluid burst and fell into the water.
+
+Okoru's threads tightened around its side. A tendril snapped. Another broke.
+
+The node pulled against the lines. Okoru's boots slid on the stone. She dropped to one knee and held.
+
+"Cut it!" she shouted without sound, only her mouth moving.
+
+Eden moved.
+
+He ran along the thread bridge and slashed a tendril reaching for Okoru. The blade cut through it. The end fell into the water.
+
+A second tendril whipped at him. He ducked. It caught his shoulder and spun him. He hit the stone on one knee and drove Exa into the tendril before it could pull.
+
+The tendril tore loose.
+
+The node struck at him again. Eden rolled left and the tentacle smashed the stone where he had been.
+
+He came up and cut the tentacle in two.
+
+Another tendril grabbed the thread bridge. Okoru pulled hard. The thread held. Eden slashed the tendril off the line.
 
 Eden looked at the node's shadow. It lay on the cistern wall, round and fat.
+
+He needed light.
+
+Rowan stepped to the edge of the stone with his shield raised.
+
+"Close your eyes," he said.
+
+"What?" Clara said.
+
+Rowan did not answer. Gold light poured out from his hand and spread across the cistern. For one breath the whole room was bright as noon. Every stone, every drip, every grey scale of the thing in the water showed clear.
+
+Eden knew the name from drills. **[Dawnbreak]**.
+
+The light hit the water and came back up. The node flinched from it. Its tendrils thrashed and splashed black water across the steps.
+
+Eden blinked.
+
+The shadows were everywhere. They were sharp and black and hard at the edges.
+
+The opening came easily. It was not a strain. It was like a door left unlocked.
 
 He put Exa's point into the shadow.
 
 A black opening opened in the node's own bloated shadow.
 
-The node felt it. It turned toward the opening. It pulled its tendrils out of Okoru's threads and swung them at Eden. He ducked behind the wing. The tendrils struck the wing and slid off.
+The node felt it. It turned toward the opening and swung its tendrils at Eden. He ducked behind the wing. The tendrils struck the wing and slid off.
 
 He pushed the point deeper. The opening grew.
 
-The node swung at him with a thick tentacle. He took it on the wing. The wing held. He slid back two steps. The tendril came again. He ducked and drove the lance into the opening.
+A thick tentacle hit the wing. The wing held. Eden slid back two steps on the wet stone.
 
-A second tentacle caught his boot. He kicked it off. A third came at his head. He blocked it with the shaft. The tendril coiled around the lance and pulled. He pulled back. His boots skidded on the wet stone. He drove his heel against a step and held.
+He drove the lance in again. The node shuddered and swung wide. Eden dropped low and the tendril passed over his head.
 
-The node pulled harder. The opening pulled too. Eden held the lance with both hands and let them fight.
+He rose and stabbed at the shadow edge. The opening widened.
 
-The node lurched.
+Two tendrils came at once. He blocked one with the wing and cut the other with Exa's shaft.
 
-The node pulled. The opening pulled harder.
+Lysette fired from the steps. The slug punched into the node's side. It shuddered.
 
-It lurched.
+Another tendril caught his boot. He kicked it off. A third came at his head. He blocked it with the shaft.
+
+Rowan threw his shield. It struck the tendril and knocked it aside. The shield clanged on the stone and rolled.
+
+Clara caught it and held it in front of her with both hands.
+
+The node pulled at the threads. The opening pulled at the node.
+
+Eden held the lance with both hands and let them fight.
+
+The node swung a tendril at Lysette. She dropped flat and the tendril hit the wall above her.
+
+Rowan grabbed the tendril with both hands and held it long enough for Clara to get back.
+
+Okoru's threads cut into the node's flesh. More grey fluid poured into the water.
+
+Eden slammed the lance butt into a tendril near his knee. It recoiled. He stomped the end into the stone.
+
+Another tendril came. Eden cut it. Another. He cut that too.
+
+Lysette fired twice. Rowan blocked a strike. Clara pulled Okoru back from the edge.
+
+Eden drove Exa into the node's flesh and ripped it free. The node jerked. He slashed again. Grey fluid splashed his boots.
+
+A tendril whipped past his face. He caught it and cut it down. He kicked the stump into the water and stepped back into place fast.
+
+A tendril wrapped around his wrist. He twisted and broke its grip. Another struck his ribs. Pain flashed white. He kept his hands on the lance.
+
+Lysette fired again. The shot hit the node's body.
+
+Rowan lunged and struck a tendril with his shield.
+
+Okoru pulled the threads tighter.
+
+The node thrashed against all of it.
+
+Eden pulled the lance and drove it deeper. The node slammed a tendril into his shoulder. He stayed on his feet.
+
+He yanked the lance back and struck the shadow edge once more.
 
 The node lurched.
 
 It fell into its own shadow.
 
-Eden pulled the point free. The opening snapped shut. The node was gone.
+Eden pulled the point free. The opening snapped shut.
+
+The node was gone.
 
 For one second the cistern was silent.
 
@@ -108,71 +252,17 @@ Sound rushed in like water into an empty boat.
 
 Eden let his shoulders drop.
 
-Then the dark moved again.
+The cold hit him then.
 
-Something else was in the water. He saw it at the edge of the light. A shape, long and thin, sliding along the bottom of the cistern. Not the node. Something that had been waiting under it.
+It came up through his hands from the lance, a deep chill that sat in the bone. Umra's cost. He curled his fingers once and kept his face still.
 
-He signed. *More.*
+Lysette saw it.
 
-Okoru saw. The threads across the cistern sang with tension. Rowan and Clara stood on them, halfway across. Lysette was near the far wall.
+She did not say anything. She just moved closer on the step, close enough that her shoulder blocked the wind from the shaft.
 
-The thing in the water struck at the lowest thread. It snapped. The bridge dipped. Clara fell to one knee and caught the line. Rowan grabbed her arm and pulled her up.
+Eden breathed until the worst of it passed.
 
-Lysette fired down at the thing. It turned. Its tail hit the threads and they sang. Eden ran along the line and struck its head with the lance. It snapped at him. He jumped back. The thread bent under him. He caught another thread with his free hand and held.
-
-Okoru pulled the line tight. The thing was caught between two threads. It thrashed. Eden struck it again.
-
-Eden ran along the lowest thread. It bounced under him. He reached the end and turned. The thing came up out of the water, long and grey.
-
-Okoru saw. She raised her hand. Threads shot from her iron fingers and spanned the cistern in long lines, crossing and crossing, until they made a cable bridge over the black water.
-
-**[Thread Line]**.
-
-She signed. *Cross. Now.*
-
-Rowan took Clara's hand and stepped onto the threads. They held. Lysette crossed after them with her pistols out. Eden went last, with the wing over his head.
-
-The thing in the water rose.
-
-It was long and grey, with a mouth full of needles. It struck at the threads. Okoru pulled the line tight and it missed. It struck again. Eden turned and drove the lance into the water. It twisted away.
-
-It came up on the other side. Rowan swung the shield at it. The shield struck its neck. It slid back into the water. It rose again behind him. Clara hit it with her staff. Green light flared on its scales.
-
-Lysette fired. The slug struck its side. It turned toward her. Eden drove the lance into its back. It thrashed and pulled the lance from his hands.
-
-He grabbed the lance with both hands and held. The thing pulled him toward the water. His boots slid on the thread. Rowan caught his coat and pulled. Okoru pulled the line. The thing twisted. Eden got the lance free and struck it again.
-
-It turned on him. Its mouth opened. He thrust the lance into the mouth. The needles closed on the shaft. He pushed. The thing bit down. He pulled the lance out and struck its eye. It screamed without sound and thrashed. The threads held.
-
-Rowan hit it with the shield. Clara struck it with her staff. Green light ran along its scales. Lysette put a slug in its neck. Okoru pulled the line tight. It was caught in four places.
-
-Eden put the lance under its jaw and drove it in.
-
-Rowan stopped on the thread bridge. He turned back. He held out one hand and his palm began to glow.
-
-"Rowan," Lysette said.
-
-He did not answer. The glow grew. Gold light poured out of his hand and spread across the cistern. For one breath the whole room was bright as noon. Every stone, every drip, every grey scale of the thing in the water showed clear.
-
-Eden blinked. The shadows were everywhere. They were sharp and black and they pointed like arrows. He had never seen them so clearly. His hand moved before he thought.
-
-The opening came easily. It was not a strain. It was like opening a door that had been left unlocked.
-
-**[Dawnbreak]**, the light Eden knew from Rowan's drills.
-
-Eden saw the shadows then. All of them. Sharp and black and easy, laid out like a drawing. He opened a black opening in the shadow of the thing itself and put Exa's point through it.
-
-The point came out under the thing's jaw.
-
-It thrashed. The threads held. Eden pulled the lance back and drove it again. The thing went still and sank.
-
-The light faded. The cistern was dark again.
-
-The thing in the water gave one last shudder. Eden pulled the lance free. The body slid off the threads and sank. The water closed over it.
-
-Okoru let the threads down. They came back to her hand one by one, thin and wet. She wound them around her fingers.
-
-Rowan lowered his hand. His palm was smoking slightly. Clara took it and green light ran over it.
+Rowan lowered his hand. His palm was smoking slightly. Clara took it and green light ran over the burn.
 
 "You burned yourself," she said.
 
@@ -182,13 +272,15 @@ Rowan lowered his hand. His palm was smoking slightly. Clara took it and green l
 
 "I notice some things."
 
+Okoru let the threads down. They came back to her hand one by one, thin and wet. She wound them around her fingers.
+
 Lysette climbed off the threads onto the steps. She looked at the black water, then at Eden.
 
 "You dropped your bread," she said.
 
-Eden climbed off the threads and onto the steps. His bread fell out of his coat pocket and dropped into the water with a small plop.
+Eden looked down.
 
-He had forgotten the bread. He had put it in his coat at breakfast and never eaten it. It floated for a second, then went down.
+He had forgotten the bread in his coat at breakfast. It floated for a second in the dark water, then sank.
 
 Everyone looked at it.
 
@@ -198,10 +290,13 @@ Clara laughed. Lysette made a sound. Even Okoru's mouth moved.
 
 Eden watched the bread sink. Then he pulled his coat straight.
 
-They climbed the ladder in silence. Eden went last. The wet stone ran cold down his collar again.
-They climbed the ladder. The wall above was cold and quiet. At dusk they came out onto the battlement. The wind had stopped. The sky was grey and red at the edge.
+They climbed the ladder in silence. Eden went last. The wet stone was cold under his gloves.
 
-Eden looked south.
+The wall above was quiet. At dusk they came out onto the battlement. The wind had stopped. The sky was grey and red at the edge.
+
+Eden's hands were still numb from the chill. He kept them in his coat pockets.
+
+He looked south.
 
 On the southern horizon, a silhouette stood against the red. It was taller than the clouds. It moved once. Then it was still.
 

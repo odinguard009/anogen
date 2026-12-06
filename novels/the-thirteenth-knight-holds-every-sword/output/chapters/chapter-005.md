@@ -255,6 +255,4 @@ Felix caught up. "You moved fast in there."
 
 Eden did not answer.
 
-The corridor smelled of wet stone and cold metal. At the gate, the rule board still showed the scratched third line. Someone had cut the limiter. Someone at the academy had signed for the part.
-
-Behind them, the grey dust stayed on the stone.
+The corridor smelled of wet stone and cold metal. At the gate, the rule board still showed the scratched third line. Someone had cut the limiter. Someone at the academy had signed for the part and left no name.

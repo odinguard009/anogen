@@ -192,11 +192,9 @@ Eden counted the stops. Three. The man got off at the fourth. Eden did not move.
 
 Eden sat by the window. Lysette sat two seats away with the loaf in her lap. She did not eat it. She looked out at the river road and wrote in her book.
 
-At the academy gate, she handed him half the loaf.
+At the academy gate, the lamps were on. The west hall was a dark shape beyond the yard. Students passed them in pairs, talking about supper. None of them looked at the loaf or the armband or the way the two walked without speaking.
 
-The gate lamps were on. The west hall was a dark shape beyond the yard. Students passed them in pairs, talking about supper. None of them looked at the loaf or the armband or the way the two walked without speaking.
-
-At the academy gate, she handed him half the loaf.
+Lysette broke the warm loaf in two and handed him the slightly larger half without comment.
 "Efficiency," she said.
 
 "Yes."

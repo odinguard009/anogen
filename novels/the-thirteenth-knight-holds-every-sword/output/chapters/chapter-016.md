@@ -142,7 +142,7 @@ The head judge wrote a line. The clerk with the cough looked at his own paper as
 
 The yard went still.
 
-Okoru had stopped chewing. Her clipboard was flat against her coat. The west wall of the yard held her attention the way a target holds an arrow.
+Okoru had stopped chewing. Her clipboard was flat against her coat. The west wall of the yard held her attention and would not give it back.
 
 "Point to Valerius," the head judge said. "Narrow."
 

@@ -124,17 +124,13 @@ The boy wiped it with his other glove. Too late.
 
 The grey spread up his wrist in a thin line. The skin under it went pale and hard, like a nail. The boy stared at it.
 
-"It does not hurt," he said.
-
-"That is the problem," the sergeant said.
-
 Eden took the boy's arm. The grey had stopped at the edge of the glove. The seal had held below, but the cuff had opened for one second, and one second had been enough.
 
 "Get him up to the menders," the sergeant said.
 
-Two guards took the boy back to the stair. He walked. That was the bad part. He walked and looked at his wrist and said it did not hurt.
+Two guards took the boy back to the stair. He walked. That was the bad part. He walked beside them to the stair, looked down at his wrist, and said nothing hurt at all.
 
-Eden looked at his own cuffs. Both shut. He pulled the coat over them and went on.
+Eden looked at his own cuffs. Both were shut tight. He pulled the coat over them and went on into the dark tunnel.
 
 The sergeant came up beside him. "That boy is sixteen," he said.
 

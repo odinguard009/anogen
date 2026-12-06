@@ -214,9 +214,9 @@ Eden read it and read it again. The record said the brother had been found at a 
 
 It said the case was closed.
 
-He read the first page. The Pale date. The place. The names.
+He turned to page three.
 
-Then he saw the mark at the bottom of page three.
+At the bottom of the page was a mark.
 
 It was his own confirm mark. A small bent line, like a check with the tail turned. He had used it since his first year in the Vigil. He never marked a page without seeing the grey himself.
 

@@ -469,6 +469,13 @@
       "owns": "who knows what since which chapter",
       "not_here": "hidden truths -> input/bible/secrets.md",
       "title": "Knowledge"
+    },
+    {
+      "path": "input/bible/appearance.md",
+      "kind": "BIBLE",
+      "owns": "physical appearance anchors for recurring characters (50 most frequent)",
+      "not_here": "personality/backstory -> input/bible/characters.md",
+      "title": "Appearance anchors"
     }
   ]
 }

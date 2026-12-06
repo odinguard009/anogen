@@ -59,7 +59,7 @@ She laughed under her breath and pulled the coat tighter. Eden watched the band 
 
 She looked at him. Her mouth moved, almost a smile.
 
-Below, Rowan and Clara were dancing again. The Ball had not stopped for the terrorists. It had only paused. Rowan had his hand on Clara's waist and was stepping on her feet in a clumsy, happy rhythm. Clara laughed every time. Seraphine was drinking something red and watching them with her chin in her hand.
+Below, Rowan and Clara were dancing again. The Ball had not stopped for the terrorists. It had only paused. Rowan had his hand on Clara's waist and was stepping on her feet in a clumsy, happy rhythm. Clara, small with a dark braid, laughed every time. Seraphine, pale-gold hair tied with a red ribbon, was drinking something red and watching them with her chin in her hand.
 
 Felix, dark-haired and lean, was beside Seraphine, holding a plate of cake. He ate it slowly and looked at the dancers with the expression of a man who had survived a war and was now watching a much smaller one.
 

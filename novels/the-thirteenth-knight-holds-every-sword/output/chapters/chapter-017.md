@@ -4,11 +4,11 @@
 
 The second duel began at the same yard, one hour later.
 
-The crowd was bigger now. Word had gone through the school that the prince had asked again. Students filled the wall and the steps. Some had brought bread. Rowan was there with Clara. Felix stood near the gate with his arms crossed.
+The crowd was bigger now. Word had gone through the school that the prince had asked again. Students filled the wall and the steps. Some had brought bread. Rowan, big-framed and warm-eyed, was there with Clara. Felix stood near the gate with his arms crossed.
 
 Eden took the practice lance from the rack. The same cracked shaft. He had not replaced it. The crack was a fact he knew.
 
-Valerius, neat-haired and rigid-backed, stood north of the line. Eden stood south. The judges took their bench again. Okoru returned to the west wall. This time she did not chew.
+Valerius, neat-haired and rigid-backed, stood north of the line. Eden stood south. The judges took their bench again. Okoru, one-armed and broad, returned to the west wall. This time she did not chew.
 
 The prince's blade was clean. He held it differently now, lower and closer to the body. He had been told to try. He meant it.
 

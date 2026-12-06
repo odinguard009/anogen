@@ -2,7 +2,7 @@
 
 > "A safe is a promise that the past will wait." - Ysolde
 
-Ysolde Lisle worked at midnight with one lamp and a cup of cold tea.
+Ysolde, pale and straight-postured, dark hair pinned tight, Lisle worked at midnight with one lamp and a cup of cold tea.
 
 Her office was small and narrow, tucked under the palace stair. The walls were lined with shelves. Each shelf held files, and each file held a name, and each name was a person who had stopped being able to answer questions. She kept them in order. Someone had to.
 

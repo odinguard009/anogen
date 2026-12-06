@@ -275,7 +275,7 @@ Eden stayed on the wall. Below, the city lights went on in their long orange lin
 
 He sat there until the bell rang for supper. Then he went down.
 
-At supper, Seraphine had already found a new seat beside Felix. She was telling him about the Ball. Felix was holding his fork like a shield.
+At supper, Seraphine had already found a new seat beside Felix. She was telling him about the Ball. Felix, lean with dark messy hair, was holding his fork like a shield.
 
 Lysette sat at the end of the table with a plate of bread and her notebook open. She wrote while she ate. She did not look at anyone. The bread on her plate stayed untouched for a long time.
 

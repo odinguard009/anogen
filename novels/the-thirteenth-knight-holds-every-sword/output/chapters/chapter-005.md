@@ -96,7 +96,7 @@ The doubled core plate held.
 
 "Two minutes," Okoru said.
 
-Rowan and Clara came around the west passage. Rowan carried [Sunward] on his back. Clara ran with [Mora] in one hand. They saw the construct and stopped.
+Rowan and Clara came around the west passage. Rowan carried [Sunward] on his back. Clara, small-built with gentle hands, ran with [Mora] in one hand. They saw the construct and stopped.
 
 "Get back," Lysette said.
 

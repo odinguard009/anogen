@@ -44,7 +44,7 @@ The king arrived at two, and the bellwire sang all the way down the wall. He cam
 
 Eden had seen the king from a distance many times. Up close, he looked like a man who had not slept well. His eyes were tired. His gloves were thin for the weather. The guards behind him carried no drawn weapons, but their hands stayed near their belts.
 
-The secretary carried a folder and a pen. Ysolde carried a second folder and kept it shut.
+The secretary carried a folder and a pen. Ysolde, dark hair pinned back, coat neat, carried a second folder and kept it shut.
 
 Soldiers stood at attention along the wall. Eden stood by the parapet with Lysette on his right. He kept his eyes forward and his face still.
 
@@ -200,7 +200,7 @@ Felix came over, still red. "I sneezed at the king."
 
 "It was! It was kind!" Felix put his hands over his face. "I am going to think about this all winter."
 
-Rowan clapped him on the shoulder. "You will be famous."
+Rowan, big-framed and warm-eyed, clapped him on the shoulder. "You will be famous."
 
 "I do not want to be famous."
 

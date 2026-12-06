@@ -68,7 +68,7 @@ Rowan, broad-shouldered with messy light-brown hair, stepped up, [Oris] raised. 
 
 Lysette took the right with her rifle. Felix took the left with [Nera] and the borrowed shield. Okoru planted her pike at the step where Clara sat with her back to the wall.
 
-Clara's face was pale. Her hand was still pressed to her side.
+Clara, her dark braid down her back,'s face was pale. Her hand was still pressed to her side.
 
 "I can stand," she said.
 

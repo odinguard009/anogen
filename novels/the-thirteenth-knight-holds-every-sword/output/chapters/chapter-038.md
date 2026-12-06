@@ -4,7 +4,7 @@
 
 The night fire was built in the old watchtower yard.
 
-It was Friday, and the wall was quiet, and the squad had three hours off the roster. Rowan had gathered wood from the stores. Clara had brought bread and a pot of something warm. Felix had brought a blanket and his napkin full of jokes. Seraphine had brought her red box, though she did not open it. Lysette had brought her notebook, which she did not open either.
+It was Friday, and the wall was quiet, and the squad had three hours off the roster. Rowan had gathered wood from the stores. Clara had brought bread and a pot of something warm. Felix had brought a blanket and his napkin full of jokes. Seraphine, pale-gold hair tied with a red ribbon, had brought her red box, though she did not open it. Lysette had brought her notebook, which she did not open either.
 
 Eden sat on a stone bench with the fire in front of him. The flames were small and orange. They threw light on the tower wall and the faces of the five people around them.
 

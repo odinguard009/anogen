@@ -28,8 +28,6 @@ Eden counted fast. Twenty. Twenty-five. Thirty. More still coming out of the bar
 
 Forty.
 
-He needed forty alive.
-
 A supply truck stood in the north lane, half-loaded with flour sacks. The driver had run. The engine was still on, idling in a rough cough.
 
 "Felix!" Eden shouted.
@@ -48,11 +46,7 @@ Felix swore, climbed in, and slammed the door. The truck lurched forward.
 
 "It only has fast and bad!"
 
-The truck rolled down the north lane.
-
 Its headlamps cut through smoke. Its shadow stretched long across the yard, black and sharp on the snow.
-
-Husks poured into that lane.
 
 They came at the kitchen step in a grey rush, arms reaching, mouths open without sound.
 
@@ -60,27 +54,15 @@ Eden ran.
 
 He hit the shadow of the moving truck and dropped to one knee.
 
-He opened a black opening in it.
-
-The shadow took the first Husk.
-
-It took the second.
-
-It took the third.
-
 The Husks behind them did not understand. They kept running and vanished into the dark cut in the snow as the truck rolled past.
 
 One Husk slipped on the oil and slammed into the truck's side. It clawed at the metal. Felix yelped and swerved. The truck's rear swung wide.
 
 The shadow swung with it.
 
-Eden moved with the shadow.
-
 He dragged the opening across the yard like a cut through cloth. Two more Husks fell into it. A third leaped and caught the truck bed. Eden rose, ran two steps, and kicked it in the chest. It fell back into the black opening.
 
 A rebel on a truck frame raised a mana-lock rifle. The rifle clicked and fouled in the mana haze. Eden threw a broken pail at his head and kept moving.
-
-The lane cleared.
 
 He cut one last Husk off the truck wheel as it passed.
 
@@ -89,8 +71,6 @@ Another Husk ran at the driver's door. Eden slashed its arm. Felix hit the gas. 
 Eden ran beside the truck for three steps and pulled a wounded cadet out of the lane by his collar.
 
 "Go!" he shouted.
-
-The cadet crawled toward the step.
 
 Felix stared out the truck window.
 

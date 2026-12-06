@@ -2,19 +2,11 @@
 
 > "Oil is for lamps. Keep it away from open flame." - stores notice
 
-The groundskeeper was singing when Eden found him.
-
 Not loud. Just the broken lullaby under his breath, the same wrong note in the same wrong place, while he rolled a barrel toward the cook tents.
 
 Night had settled over the camp, but the yard was still busy. Men carried bread sacks past the tents while conscripts beat frost from the ropes. The mana lamps on the store posts burned low under their iron hoods, and one flickered where the stone inside had cooled unevenly.
 
 Eden stood by the oil racks and watched the man work.
-
-The limp was on the left again.
-
-Yesterday evening it had been on the right.
-
-The groundskeeper felt Eden looking and smiled.
 
 "Evening, cadet," he said.
 
@@ -25,8 +17,6 @@ The groundskeeper felt Eden looking and smiled.
 "Yes."
 
 The old man patted the barrel. "Lamp oil. Kitchen asked for it. Everyone wants light when the dark feels close."
-
-He hummed the lullaby again.
 
 Eden looked at the barrel. At the man's hands. At the way the smile sat on the borrowed face.
 
@@ -206,8 +196,6 @@ A soldier near the stores shouted, "It was him! The groundskeeper!"
 
 Another voice took it up. "He did this!"
 
-
-
 The ground shook from below, not from the fire.
 
 The oil line burned on, bright along the ditch.
@@ -356,9 +344,9 @@ Lysette reloaded, hands quick even with blood on her lip. She fired. Fired. The 
 
 Eden caught the third by the arm, turned it, and threw it back into the pit. He did not look to see if it climbed again. A fourth Husk grabbed the edge. He stomped its fingers and kicked its face back into the dark. Another climbed beside it. Eden drove [Inead] down through its skull. He pulled the blade free and shoved the body back with his boot. He slashed another Husk across the throat as it climbed. Lysette put a round through the next one and kicked a fallen rifle away.
 
-The oil line still burned between the yard and the barracks.
+The oil line still burned between yard and barracks.
 
-Lysette wiped blood from her nose and raised the pistol again.
+Lysette wiped blood from her nose and raised the pistol.
 
 "How many?" she asked.
 
@@ -366,6 +354,6 @@ Eden cut down one more Husk as more grey hands came up.
 
 "Enough," he said.
 
-The camp was burning. The Mawgate tunnel was open. The barracks were on the wrong side of the fire.
+The camp burned. The Mawgate tunnel stayed open. He cut another Husk, kicked it back, and slashed a grey hand off the edge. The barracks were across fire.
 
 And the night had only started.

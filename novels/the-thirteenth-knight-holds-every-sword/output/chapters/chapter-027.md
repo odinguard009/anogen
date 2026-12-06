@@ -124,7 +124,7 @@ He lost that one.
 
 Okoru wrote on her clipboard. She did not look surprised.
 
-Lysette fought next. She used her two pistols, one after the other, and won. Seraphine fought with her submachine gun and won faster. Rowan took a heavy blow on the shield and kept going. Clara healed a bleeding cadet without being asked. Felix shot a target at fifty steps and did not miss.
+Lysette fought next. She used her two pistols, one after the other, and won. Seraphine, red ribbon bright in her pale-gold hair, fought with her submachine gun and won faster. Rowan took a heavy blow on the shield and kept going. Clara, slight and dark-braided, healed a bleeding cadet without being asked. Felix shot a target at fifty steps and did not miss.
 
 By the time the bell rang, Eden's arms were tired and the snow had turned to slush.
 

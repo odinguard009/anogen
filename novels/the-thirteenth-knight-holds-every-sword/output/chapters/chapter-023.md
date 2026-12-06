@@ -10,7 +10,7 @@ The house had three floors, a locked front door, and two guards at the corners. 
 
 Eden had watched the house for two evenings. The guards changed at the second bell and the fifth. The lamp went out at midnight. A woman with a red scarf came out at ten and did not come back.
 
-Ysolde's information had been exact. This was the cell's planning house. The Ball plan was inside.
+Ysolde, dark hair pinned back, coat neat,'s information had been exact. This was the cell's planning house. The Ball plan was inside.
 
 Eden crossed the street.
 
@@ -150,7 +150,7 @@ He checked every window. Locked. He checked the back door. Bolted. He put the pa
 
 The plan was a single page with a map of the east hall. The Ball was drawn in careful lines. Two names were written at the top.
 
-Rowan. Seraphine.
+Rowan, broad-shouldered and sun-brown,. Seraphine, pale-gold hair tied with a red ribbon,.
 
 Under the names were the words *guests to collect*. Under that was a date. Eden read it twice. The date was wrong. It was one day after the Ball.
 

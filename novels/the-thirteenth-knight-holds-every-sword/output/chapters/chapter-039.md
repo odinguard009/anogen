@@ -12,7 +12,7 @@ Rowan, broad-shouldered with messy light-brown hair, came over with a box on his
 
 The stores were cold but not freezing. The door stood open to the yard, and the light came in grey. A supply truck was backed up to the ramp outside. Two soldiers unloaded it and called out numbers.
 
-Felix stacked boxes along the wall. Clara sorted bandages by size. Eden wrote numbers on the board with a stub of chalk.
+Felix, lean and quick-eyed, stacked boxes along the wall. Clara sorted bandages by size. Eden wrote numbers on the board with a stub of chalk.
 
 The chalk broke. He picked up the small piece and kept writing.
 "Why does Lysette hate you?" he asked.

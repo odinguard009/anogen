@@ -10,7 +10,7 @@ The lower city tram was not the academy tram. It was older. Its seats were wood.
 
 The lower city tram was old. Its copper pole scraped the wire and sent blue sparks into the wet air. The car smelled of rain and iron. Eden stood at the back door with his hands in his pockets and watched the river road slide past the windows.
 
-He had been sent to scout a terrorist cell, an Ember cell. Ysolde's card said *watch*, not *approach*. That meant he could walk the street and look at doors. He could not knock.
+He had been sent to scout a terrorist cell, an Ember cell. Ysolde, dark hair pinned back, coat neat,'s card said *watch*, not *approach*. That meant he could walk the street and look at doors. He could not knock.
 
 Eden had done this kind of work before. A cell was rarely a room full of people. It was a habit. A door that opened late. A shop with the same man behind the counter every time. A corner where lamps went out in the same order.
 

@@ -43,7 +43,7 @@ Behind him, Felix looked at the crate with real pain.
 
 "That too."
 
-Ysolde's courier arrived at noon.
+Ysolde, dark hair pinned back, coat neat,'s courier arrived at noon.
 
 The courier was a thin young woman in a grey coat with a satchel full of forms. She found Okoru by the tower and spoke in a clear, cold voice.
 
@@ -107,7 +107,7 @@ Eden did not answer. He looked at the wall.
 
 Gorrath made a sound in his head like a door closing. Then he was quiet.
 
-At two, the squad got their posts for the night shift. Lysette read them out. Eden had the east stretch. Rowan had the north tower. Clara had the mender post. Felix had the west.
+At two, the squad got their posts for the night shift. Lysette read them out. Eden had the east stretch. Rowan, broad-shouldered and sun-brown, had the north tower. Clara, slight and dark-braided, had the mender post. Felix had the west.
 
 Seraphine, red ribbon bright in her pale-gold hair, was supposed to have the south wall.
 

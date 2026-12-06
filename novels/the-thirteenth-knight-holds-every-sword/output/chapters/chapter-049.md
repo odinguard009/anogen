@@ -10,7 +10,7 @@ The camp yard had gone strange around them.
 
 The line still fought behind Eden. He could hear steel, shots, and Husk screams. But in this patch of snow and smoke, people had stopped to watch.
 
-Felix, narrow-shouldered and quick-eyed, stood ten steps away with [Thessa] up. Rowan had Clara behind him. Okoru held the step. Lysette was closer, rifle in both hands, face pale in the firelight.
+Felix, narrow-shouldered and quick-eyed, stood ten steps away with [Thessa] up. Rowan had Clara behind him. Okoru, tall and one-armed with cropped black hair, held the step. Lysette was closer, rifle in both hands, face pale in the firelight.
 
 Too many eyes.
 

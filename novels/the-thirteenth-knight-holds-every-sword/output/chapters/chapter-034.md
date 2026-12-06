@@ -6,7 +6,7 @@ The cistern was under the wall, and the wall was under the sky, and the sky was 
 
 Eden went down the iron ladder first. The shaft was narrow and wet. Water dripped from the stone and ran down his collar. Below, the dark opened into a wide room. The cistern.
 
-The others came after him. Okoru, then Lysette, then Rowan and Clara. Felix stayed at the top of the ladder with his rifle across his back, because someone had to hold the way out.
+The others came after him. Okoru, then Lysette, then Rowan and Clara. Felix, dark-haired and narrow-shouldered, stayed at the top of the ladder with his rifle across his back, because someone had to hold the way out.
 
 The cistern was a circle of black water. Stone steps went down into it from three sides. The ceiling was lost in the dark above. The water was still and deep and it made no sound.
 
@@ -194,7 +194,7 @@ Another tendril caught his boot. He kicked it off. A third came at his head. He 
 
 Rowan threw his shield. It struck the tendril and knocked it aside. The shield clanged on the stone and rolled.
 
-Clara caught it and held it in front of her with both hands.
+Clara, small with a dark braid, caught it and held it in front of her with both hands.
 
 The node pulled at the threads. The opening pulled at the node.
 

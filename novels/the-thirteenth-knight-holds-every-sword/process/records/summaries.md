@@ -212,3 +212,7 @@ hook: reveal | open: why the same firm supplied camp and school; what "one more"
 ## Ch 53 - Normal Days
 Wed 10 Feb to Thu 11 Feb PR 113. School settles into routine after the wall. Felix restarts his joke count, Rowan misses Clara's strain, and Lysette intervenes when Clara overuses healing in practice. Eden and Lysette quietly align on watching the cheap stones while the group keeps up normal class life. Seraphine returns to the circle's orbit, and Lysette tells Eden her mother is coming for a police spring hearing.
 hook: threat | open: Lysette's mother and the hearing; Clara overworking; the cheap stone problem | debts: none | knows: Eden and Lysette both notice Clara hiding strain; Eden learns Lysette's mother is coming to a hearing | first-use: none
+
+## Ch 54 - Iron Budget
+Fri 12 Feb PR 113. In a palace council room, Valerius hears Archduke Halberg and ministers push a war budget swollen by transport lines and cheap stone contracts tied to Lanternhouse. He challenges the vague numbers but gets only smooth deflection. Later he asks Eden why he hides; Eden gives a short true answer about drawing eyes. Valerius leaves more suspicious of Halberg's parade interest and of Eden's calm.
+hook: threat | open: what Halberg plans for Founders' Day; what Lanternhouse is doing with stones; will Valerius keep digging | debts: none | knows: Valerius learns Lanternhouse donors/stone contracts sit in the war budget; Valerius presses Eden about hiding | first-use: none

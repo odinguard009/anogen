@@ -1,12 +1,12 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 73 (Sat 10 to Mon 12 Apr, PR 113 weekend) [arc 2]
+## After ch 74 (Tue 13 to Sun 18 Apr, PR 113 weekend) [arc 2]
 
-- Eden Wren (18): reported warehouse incident to Ysolde; withheld public seam claim, kept evidence problem in mind.
-- Ysolde Lisle (38): filed thin report omitting seam; tracking emergency police rights and king's request for second envelope.
-- Felix Ashgrove (18): present for report.
-- Lysette Hollen (18): target of task-force invitation from mother Captain Elayne Hollen (pending).
-- Open threads: second envelope/proof; seam unnamed; Kell stamp/stones; emergency search rights; Lysette task force.
+- Lysette Hollen (18): received task-force invitation from Captain Elayne Hollen; filed it unanswered; suspects Eden but won't hunt him as easy answer.
+- Captain Elayne Hollen (52): pressing Lysette into task force / House Hollen duty.
+- Eden Wren (18): absent this chapter; still Lysette's unproven shadow suspect.
+- New threat hook: Lanternhouse guard shot from roof, lower lock left whole.
+- Open threads: Lysette task-force decision; seam/stone evidence; Kell plot; king's second envelope.
 
 ## Next
-- Ch 74 per arc-2 outline (Lysette POV). Obey world-lock/canon, N12/N13, no info dump.
+- Ch 75 per arc-2 outline (Eden POV). Obey world-lock/canon, N12/N13, no info dump.

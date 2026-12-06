@@ -333,3 +333,10 @@ hook: reversal | open: Eden vs Valerius duel; masked Wren threat still unresolve
 - Ysolde notes police gained emergency search rights and the king asked again for the second envelope/proof.
 - She files a thin report (unstable stone case, dead runner, Kell mark) to keep the seam fact from moving too early.
 - Ysolde warns that Captain Elayne Hollen asked for Lysette to join a dock/warehouse task force.
+
+## Ch 74 Ten Rules
+- hook: Hald shoots a Lanternhouse guard from a roof and leaves the lock whole.
+- Lysette reads Captain Elayne Hollen's letter pressing her to join a dock/warehouse task force and restore House Hollen's honor.
+- She weighs duty against her suspicion that Eden is the person in the shadows and refuses to turn him into an easy target.
+- Lysette files the invitation without answering and keeps her own rule: do not become Mother's blade.
+- She hears news of a clean roof shot at Lanternhouse with the lock untouched.

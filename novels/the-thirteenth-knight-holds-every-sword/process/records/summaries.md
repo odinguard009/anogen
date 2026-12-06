@@ -382,3 +382,10 @@ hook: reversal | open: Eden vs Valerius duel; masked Wren threat still unresolve
 - That night Eden meets Hald alone on a dock roof and names him aloud as the Seventh Pillar (Eden tells no one).
 - Hald opens as Seventh Pillar and uses [Teth] for the first time: a shot into one shadow and out of another opens a lockbox.
 - By morning fake Vigil-mark calling cards spread through the city.
+
+## Ch 81 Wrong Door
+- hook: The police sweeps the school for the Vigil.
+- Fake Vigil-calling cards spread (lowercase "thirteenth" mistake Felix calls insulting); a Mill Row street grain store burns.
+- Fake black openings (not Eden's) appear; crowd thanks the Thirteenth while real fire still burns.
+- Eden and Felix find fake chalked stone/lantern setup in alley; Eden fails to catch one fake.
+- Eden decides to empty Kell's trucks instead of chasing fakes; police sweep reaches school gate.

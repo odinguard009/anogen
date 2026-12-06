@@ -248,3 +248,11 @@ hook: reversal | open: Eden vs Valerius duel; masked Wren threat still unresolve
 - The judge awards point and match to Eden; crowd and judge call it luck.
 - Ambrose Kell watches from the gallery, marks Eden as worth moving ("one more"), then leaves.
 - Seraphine passes briefly and drops a paper fan on Eden's head; Lysette records the result.
+
+## Ch 62 Gap
+- hook: Captain Hollen asks to see the boy Lysette wrote down.
+- Lysette records Eden Wren's junior-lists win and uses [Witness] to replay the yard.
+- Witness shows the flag shadow, chalk line, and Brenner's mark, but Eden appears as a light-shaped gap where a body should be.
+- Lysette almost writes the gap, then shuts her black book when police knock.
+- Her mother, Captain Hollen of the Crown Police, arrives with a team on Lanternhouse stone-transport/bad-paper business and notices Wren's name on the board.
+- Lysette refuses to write what she cannot prove and only records the official result, but agrees to show her mother Eden tomorrow.

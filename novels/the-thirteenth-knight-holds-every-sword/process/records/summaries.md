@@ -305,3 +305,10 @@ hook: reversal | open: Eden vs Valerius duel; masked Wren threat still unresolve
 - Felix draws a bad map with a cat "guard" on the roof for morale.
 - They spot Lysette with police also mapping the warehouse, creating collision risk.
 - Eden decides to enter before police do, using the side-door shadow rhythm.
+
+## Ch 70 Threshold
+- hook: Lysette's mother leads a police team through the front door.
+- Eden scouts Kell warehouse side door at night and uses the threshold shadow to open [Shadow Step] for the first time.
+- He pulls three unmarked crates through the black opening while a graft-seamed watchman notices and attacks.
+- Eden fights the watchman at the side door, blocks a match/stone risk, shuts the door, and hides the crates in alley shadow.
+- Captain Hollen (Lysette's mother) leads police through the front as the side is also searched, forcing Eden and Felix to stay hidden.

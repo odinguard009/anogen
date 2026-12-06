@@ -228,7 +228,7 @@ Ysolde made a small sound. "Do not encourage him."
 
 The king stood and walked to the window. The palace gardens lay below, grey and orderly. "And the academy master?"
 
-"Halvard Strent?" Eden said.
+"Halvard Strent, neat grey-brown hair and a mild face,?" Eden said.
 
 "Vice-headmaster Strent. You saw him last night."
 

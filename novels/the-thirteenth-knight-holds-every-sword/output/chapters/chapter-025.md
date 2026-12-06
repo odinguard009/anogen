@@ -91,7 +91,7 @@ It crossed the room and struck the terrorist's shoulder. The man spun into the w
 
 Eden was across the room before the lance hit the floor. He caught it and turned.
 
-Ilsabet came off the bandstand.
+Ilsabet came off the bandstand, dark red-brown hair tied back and a hard set to her jaw.
 
 She landed light. Her frost-veined graft shone under the work lamps. She raised one hand and the terrorists stopped.
 

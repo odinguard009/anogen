@@ -4,7 +4,7 @@
 
 The second duel began at the same yard, one hour later.
 
-The crowd was bigger now. Word had gone through the school that the prince had asked again. Students filled the wall and the steps. Some had brought bread. Rowan, big-framed and warm-eyed, was there with Clara. Felix stood near the gate with his arms crossed.
+The crowd was bigger now. Word had gone through the school that the prince had asked again. Students filled the wall and the steps. Some had brought bread. Rowan, big-framed and warm-eyed, was there with Clara, small with a dark braid,. Felix stood near the gate with his arms crossed.
 
 Eden , his dark-eyed gaze flat, took the practice lance from the rack. The same cracked shaft. He had not replaced it. The crack was a fact he knew.
 

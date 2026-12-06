@@ -8,7 +8,7 @@ Eden , tall in his plain coat, sat alone in the train car with his bag on the se
 
 He had not told anyone at the academy where he was going. He had signed out at the gate with the word *family* and nothing else. The gate guard had looked at the form, then at him, then stamped it.
 
-The guard did not ask where. The form had a box for the address and Eden had written the south gate of the academy, which was a lie so small it fit in the box. Nobody at the academy knew where he was going. That was the rule of the house. Only the king and Ysolde knew the Wren family was Argentine, and the household staff kept it like a locked door.
+The guard did not ask where. The form had a box for the address and Eden had written the south gate of the academy, which was a lie so small it fit in the box. Nobody at the academy knew where he was going. That was the rule of the house. Only the king and Ysolde, dark hair pinned back, pale face tired, knew the Wren family was Argentine, and the household staff kept it like a locked door.
 The countryside went past the window: grey fields, brown trees, small houses with smoke. A station came and went. A man with a dog got on and sat at the far end.
 
 Eden watched the fields and slept a little.
@@ -138,7 +138,7 @@ Greta, whom Eden knew as the cook of the house since he was small, came out with
 
 The Duke ate his soup. He talked anyway.
 
-Eden ate quietly. Bertram stood by the door with his hands behind his back. The fire cracked. The house was warm and full of voices.
+Eden ate quietly. Bertram , silver-grey hair combed perfectly, gloves spotless, stood by the door with his hands behind his back. The fire cracked. The house was warm and full of voices.
 
 In the middle of the soup, the front bell rang.
 

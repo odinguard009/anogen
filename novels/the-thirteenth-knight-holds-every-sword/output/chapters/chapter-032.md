@@ -140,7 +140,7 @@ Mirelle sheathed her blades. She looked at the wall above them, at the broken st
 
 She pointed up. Then she stepped into the dark and was gone.
 
-Mirelle looked at him once. Then she stepped back into the dark and was gone.
+Mirelle , long black hair tied low and dark coat still, looked at him once. Then she stepped back into the dark and was gone.
 
 A last Husk climbed out of the gap. Eden and Okoru saw it together. Eden struck it with the lance. It turned. Okoru caught its wrist with her bare hand and bound it to the stone. It pulled. The threads held. Eden put the lance through its chest. It fell.
 

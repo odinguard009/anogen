@@ -96,7 +96,7 @@ He did not look back. He picked up Rowan's trail three streets on, where the boy
 
 Rowan paid. He looked sad about it. Eden watched from the tram shelter and did not interfere. The baker counted the coins twice and put them in a tin under the counter. A tram came and Rowan got on. Eden let it go and took the next one.
 
-That evening, Eden wrote his report to Ysolde.
+That evening, Eden wrote his report to Ysolde, dark hair pinned back and coat neat,.
 
 He wrote that the terrorist had followed Rowan for three streets. He wrote that the Ember had wanted him alive. The words he had overheard in the lane were few, but they were enough. One Ember voice had said *alive*. Another had said *the night of lights*. They had said the boy's name twice.
 
@@ -148,7 +148,7 @@ Lysette, her silver braid slipping over one shoulder, came to the table with her
 
 Lysette sat down. She did not open her book. That was the second unusual thing about the morning.
 
-"Valerius's father," she said. "What does he know?"
+"Valerius, straight-backed with neat pale-gold hair,'s father," she said. "What does he know?"
 
 Eden looked at her.
 

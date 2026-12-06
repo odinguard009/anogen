@@ -92,7 +92,7 @@ For a few, it rang twice.
 
 The assessor wrote each result down without comment.
 
-Clara went before Rowan. She put her hand on the orb gently, as if it might bruise. The orb gave one note, then a softer second note that made the lamp flicker.
+Clara , small with a dark braid, went before Rowan. She put her hand on the orb gently, as if it might bruise. The orb gave one note, then a softer second note that made the lamp flicker.
 
 The assessor marked her page.
 

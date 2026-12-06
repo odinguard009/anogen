@@ -340,7 +340,7 @@ Felix took a sip of his own tea.
 
 "I have sources."
 
-"Rowan read the mail label."
+"Rowan , broad-shouldered and sun-brown, read the mail label."
 
 "Rowan read the mail label."
 
@@ -476,7 +476,7 @@ The tray held the paper. The paper said approved.
 
 That was enough for the office.
 
-By morning, Kell's first stone shipment would be on the academy list.
+By morning, Kell, dark hair slicked back,'s first stone shipment would be on the academy list.
 
 And by morning, the stones would be inside the walls.
 

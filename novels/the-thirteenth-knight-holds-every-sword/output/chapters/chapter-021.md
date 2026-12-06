@@ -208,7 +208,7 @@ Lysette looked at him.
 
 Lysette was quiet for a moment. "That is a lullaby from the east coast. My nurse sang it."
 
-Eden looked at the city again. Halvard Strent had hummed the same four notes in the stairwell. He did not say that either.
+Eden looked at the city again. Halvard Strent , neat grey-brown hair and a mild teacher's face, had hummed the same four notes in the stairwell. He did not say that either.
 
 Eden looked at the locket. It was shut. He could not see what was inside.
 

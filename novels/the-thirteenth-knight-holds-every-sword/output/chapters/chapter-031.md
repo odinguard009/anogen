@@ -70,7 +70,7 @@ He slung a rifle off his shoulder. It was long and dark, with a brass ring on th
 
 "This is a mana-lock rifle. It fires a lead ball with a mana charge. Good against people. Good against thin Hushborn. Not good against a Choir."
 
-He raised his left hand. The air around it shimmered. A thin gold light gathered at his palm and spread up his arm. Eden had seen aura before, in the yard, on Valerius. This was different. It was older and heavier.
+He raised his left hand. The air around it shimmered. A thin gold light gathered at his palm and spread up his arm. Eden had seen aura before, in the yard, on Valerius, straight-backed with neat pale-gold hair,. This was different. It was older and heavier.
 
 The light did not flare. It settled, like a lamp turned low. The sergeant's face changed when it was up. He looked younger and more certain. The veterans on the wall stood straighter, as if the light had reached them too.
 "This is aura," the sergeant said. "Every trained fighter has it. It is not a spell. It is what your body does when your spirit is steady."

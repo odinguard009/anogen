@@ -162,7 +162,7 @@ The armor came off his hand with a hiss of cold air. He turned his palm over. In
 
 He looked at it for a long time.
 
-He had seen that feather before. It was stitched in the corner of his mother's handkerchief. He had given the handkerchief to Lysette on the roof.
+He had seen that feather before. It was stitched in the corner of his mother's handkerchief. He had given the handkerchief to Lysette, silver braid slipping loose, on the roof.
 
 He put the gauntlet back on and laced it. His fingers were stiff with the Chill.
 

@@ -172,7 +172,7 @@ The barracks corridor was worse.
 
 Eden got Clara and Rowan to the kitchen step, then turned back.
 
-The camp had split into pockets. Valerius's soldiers held the south yard. Lysette and Okoru were dragging wounded behind the water trough. Seraphine, pale-gold hair tied with a red ribbon, was on a roof throwing anything she could lift.
+The camp had split into pockets. Valerius's soldiers held the south yard. Lysette and Okoru, tall and one-armed, were dragging wounded behind the water trough. Seraphine, pale-gold hair tied with a red ribbon, was on a roof throwing anything she could lift.
 
 The sound was worse than the sight. Wood breaking. People shouting names. A horse screaming somewhere in the dark.
 

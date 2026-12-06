@@ -4,7 +4,7 @@
 
 Duke Argentine sat in his study with the gang's orders on the desk.
 
-The roadblock men had talked at the mill. They had talked more when Bertram had offered them hot food. One of them had kept a letter in his coat, folded small, with a wax mark on it.
+The roadblock men had talked at the mill. They had talked more when Bertram , silver-grey hair perfect and gloves spotless, had offered them hot food. One of them had kept a letter in his coat, folded small, with a wax mark on it.
 
 The Duke had gone down to the mill himself on Sunday. He had not worn his fine coat. He had worn the old one, the brown one with the patched elbow. The gang men had stood in a row by the flour sacks and looked at the floor.
 
@@ -132,7 +132,7 @@ In the morning he would go to Hallowcrest.
 
 He would find Strent. He would show him the letter. He would ask him who had written a mother into a file that had none.
 
-And if Strent had no answer, the Duke would go to the king.
+And if Strent , neat grey-brown hair and a mild face, had no answer, the Duke would go to the king.
 
 In the morning he would ask Strent about the letter.
 

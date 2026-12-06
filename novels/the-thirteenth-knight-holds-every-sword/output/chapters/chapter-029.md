@@ -244,7 +244,7 @@ Do not fail yours.
 
 He lay in the dark for a while. Then he got up, packed his bag, and went down to the kitchen.
 
-Bertram was there, boots muddy, pouring tea.
+Bertram , immaculate in spotless gloves, was there, boots muddy, pouring tea.
 
 "You are leaving early," Bertram said.
 
@@ -325,7 +325,7 @@ He went in through the south gate and up the stairs to his dormitory, and he was
 
 The dormitory was empty. The other students were still away. His bed was made, the blanket folded, the pillow straight. He set his bag down and sat on the edge of the bed.
 
-On the desk was a note in Lysette's hand.
+On the desk was a note in Lysette, silver-haired and sharp-eyed,'s hand.
 
 *Committee rounds resumed Monday. Attendance warrant outstanding. Bring your timetable.*
 

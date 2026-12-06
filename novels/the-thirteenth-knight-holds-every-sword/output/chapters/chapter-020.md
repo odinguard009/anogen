@@ -98,7 +98,7 @@ Valerius had fought honest duels since he was twelve. He had lost some. He had n
 
 The worst of it was the bell. Eden had timed it. Valerius knew the difference between luck and timing. A fighter who is lucky looks surprised. Eden had not looked surprised. He had looked as if he were checking a sum.
 
-Valerius had wanted to hit him after that. He had wanted to hit him more when Eden had simply taken the bandage and the scolding from Lysette without a word.
+Valerius had wanted to hit him after that. He had wanted to hit him more when Eden had simply taken the bandage and the scolding from Lysette, silver-haired and watchful, without a word.
 
 Merrow's face did not change, but his cane stopped moving. "A school matter."
 

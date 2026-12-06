@@ -56,7 +56,7 @@ She put the list in her pocket with the note about Wendell. The week Liora died.
 
 Ysolde did not believe in that kind of coincidence. She wrote a note in the margin and put the file on the other side of her desk.
 
-The next paper was a letter from Duke Argentine. It was written in the Duke's large, warm hand. He asked about his son. He asked about the academy. He said that Vice-headmaster Halvard Strent had written him a strange line about "the boy's late mother" and that he did not understand it, and would Ysolde please explain.
+The next paper was a letter from Duke Argentine. It was written in the Duke's large, warm hand. He asked about his son. He asked about the academy. He said that Vice-headmaster Halvard Strent , neat grey-brown hair and a mild face, had written him a strange line about "the boy's late mother" and that he did not understand it, and would Ysolde please explain.
 
 Ysolde read the line twice.
 

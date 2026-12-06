@@ -10,7 +10,7 @@ The boy came out of the office with ink on his fingers and the lamp-stone firm's
 
 Eden , tall and straight-backed, watched him pass.
 
-Felix watched Eden watching.
+Felix , lean with dark messy hair, watched Eden watching.
 
 "That is your thinking face," Felix said.
 
@@ -18,13 +18,13 @@ Felix watched Eden watching.
 
 "Yes. Loudly."
 
-They were supposed to be in the yard for drill. Rowan was already there, stretching like the morning belonged to him. Clara sat on the bench with her boots laced and her coat folded beside her.
+They were supposed to be in the yard for drill. Rowan was already there, stretching like the morning belonged to him. Clara , small with a dark braid, sat on the bench with her boots laced and her coat folded beside her.
 
-Lysette was not in the yard.
+Lysette , silver-haired and watchful, was not in the yard.
 
 That was the first useful thing.
 
-Okoru stood by the weapon rack with a practice pike and a look that said she had seen enough mornings to know when one was wrong.
+Okoru , tall and one-armed with cropped black hair, stood by the weapon rack with a practice pike and a look that said she had seen enough mornings to know when one was wrong.
 
 Eden went to her.
 

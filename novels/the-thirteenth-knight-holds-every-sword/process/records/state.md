@@ -1,12 +1,13 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
-## After ch 83 (Tue 8 Jun, PR 113) [arc 2]
+## After ch 84 (Wed 9 Jun, PR 113) [arc 2]
 
-- Eden Wren (18): mapped parade route/chalk boxes 1-12 and banner-shadow options; suspects last truck/false bottom; heard Kell man's "one more".
-- Felix Ashgrove (18): helped scout route, heard late truck.
-- Rowan Tallis (18): present at dinner, offered help.
-- Kell faction: dinner hint "one more" (truck/stone/hidden item).
-- Open threads: emergency powers; fake cards/fake openings; Hald secret; Kell/Volkhovar Founders' road route; which trucks carry stones.
+- Eden Wren (18): received blank form from Ysolde (no advice); received red scarf back from Lysette without words; unresolved.
+- Lysette Hollen (18): returned washed red scarf to Eden without a word.
+- Ysolde Wren (37): gave Eden blank form, refused to direct him.
+- Rowan Tallis (18)/Felix Ashgrove (18): dorm scene; parade prep.
+- Hook: parade in three days.
+- Open threads: emergency powers; fake cards/fake openings; Hald secret; Kell/Volkhovar route; "one more"; which trucks carry stones.
 
 ## Next
-- Ch 84 per arc-2 outline. Obey world-lock/canon, N12/N13, no info dump.
+- Ch 85 per arc-2 outline. Obey world-lock/canon, N12/N13, no info dump.

@@ -403,3 +403,10 @@ hook: reversal | open: Eden vs Valerius duel; masked Wren threat still unresolve
 - Felix hears a late/last truck from the bridge; they suspect a false bottom.
 - Eden eats a free baker's roll in front of the bronze horse (comedy beat) and plans to empty the wrong trucks via banner shadows.
 - At dinner a Kell man says "one more," confirming another hidden piece.
+
+## Ch 84 Blank Form
+- hook: The parade is in three days.
+- Two days before Founders' Day: Rowan over-irons his uniform so stiff he can't sit (comedy).
+- Ysolde gives Eden a blank form and no advice; he cannot fill it beyond the date.
+- Lysette returns Eden's red scarf without a word (E3 beat); Eden cannot answer.
+- Eden keeps form/scarf, sleeps badly with parade and unresolved questions ahead.

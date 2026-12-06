@@ -277,3 +277,10 @@ hook: reversal | open: Eden vs Valerius duel; masked Wren threat still unresolve
 - Eden quietly closes the cracking stone through the barrel shadow; the crowd sees it go dark and blames the Thirteenth.
 - A clean Kell-style card falls from Perrin's pocket; a suspicious guard pockets it as "evidence" and leaves.
 - Rowan and Clara remain strained but share a small practical moment while taking Perrin to the infirmary.
+
+## Ch 66 Wigs
+- hook: A red sniper lens flashes once from a roof window across the street.
+- On semifinal day, Seraphine swaps two judges' wigs as a prank; the judges keep scoring as if nothing happened.
+- The swap makes Seraphine realize her Mischief reach can move more than small joke targets (boards/knife/stone), frightening her.
+- Valerius wins his semifinal cleanly and looks for Eden in the crowd; Eden keeps cover.
+- Eden spots a red lens flash from a dark tea-shop roof window aimed at the yard.

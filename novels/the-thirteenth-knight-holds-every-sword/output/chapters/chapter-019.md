@@ -8,7 +8,7 @@ The east kitchen was older than the dining hall. Its windows were small and high
 
 Six students from other groups were already at the far table. One of them was rolling dough. Another was arguing with Marta about the oven rules. The room smelled of butter and hot iron.
 
-Eden , dark hair shadowing his calm face, came because Rowan had volunteered the whole group. He had done it at breakfast, loudly, before anyone could say no. Lysette had written it down with a face like a closed gate. Clara had said she would come if the club needed a mender. Felix had been dragged in by Seraphine, who held his sleeve in one hand and a red box in the other.
+Eden, dark hair shadowing his calm face, came because Rowan had volunteered the whole group. He had done it at breakfast, loudly, before anyone could say no. Lysette had written it down with a face like a closed gate. Clara had said she would come if the club needed a mender. Felix had been dragged in by Seraphine, who held his sleeve in one hand and a red box in the other.
 
 Eden had not protested. A kitchen was a room with doors and a crowd. He had been in worse. He had also been in better, but the bread at the end was usually good.
 

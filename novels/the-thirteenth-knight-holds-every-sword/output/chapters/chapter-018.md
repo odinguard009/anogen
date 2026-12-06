@@ -12,7 +12,7 @@ On the first day, Eden sat in a tram two seats behind him and read a newspaper. 
 
 Rowan got off at the market stop. He bought a bag of apples. The market was under a long iron roof, and the stalls were loud with prices. A woman sold roasted nuts from a tray. A tram bell rang behind Eden. He used the crowd the way he used a shadow: he kept something noisy between himself and the target.
 
-Eden , tall in his plain coat, got off two stops later and doubled back. The market street was crowded with trucks and people. He folded his newspaper under one arm and walked on the far side of the road. Two stalls and a parked truck stayed between him and the blue coat.
+Eden, tall in his plain coat, got off two stops later and doubled back. The market street was crowded with trucks and people. He folded his newspaper under one arm and walked on the far side of the road. Two stalls and a parked truck stayed between him and the blue coat.
 
 The gate guard had a badge, a logbook, and a lamp on a post. A second guard sat inside the gatehouse with a radio and a list. Two guards were normal for the hour. The first guard checked Rowan's posting ribbon and wrote something else in the log. Rowan waited without complaint. That was unusual for Rowan. He wrote Rowan's name in the logbook. That was the normal check. Eden watched it from across the street. Rowan signed in at four ten. The guard looked at his face and waved him through.
 

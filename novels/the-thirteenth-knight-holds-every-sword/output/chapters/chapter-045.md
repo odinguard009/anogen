@@ -6,7 +6,7 @@ Not loud. Just the broken lullaby under his breath, the same wrong note in the s
 
 Night had settled over the camp, but the yard was still busy. Men carried bread sacks past the tents while conscripts beat frost from the ropes. The mana lamps on the store posts burned low under their iron hoods, and one flickered where the stone inside had cooled unevenly.
 
-Eden , dark-brown hair pushed back from his forehead, stood by the oil racks and watched the man work.
+Eden, dark-brown hair pushed back from his forehead, stood by the oil racks and watched the man work.
 
 "Evening, cadet," he said.
 

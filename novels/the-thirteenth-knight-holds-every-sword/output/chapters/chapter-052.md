@@ -8,7 +8,7 @@ Eden did not see the desk. He saw the boy carrying the folder.
 
 The boy came out of the office with ink on his fingers and the lamp-stone firm's mark on the cover. He walked fast, like someone who had been told not to read what he was holding.
 
-Eden , tall and straight-backed, watched him pass.
+Eden, tall and straight-backed, watched him pass.
 
 Felix , lean with dark messy hair, watched Eden watching.
 

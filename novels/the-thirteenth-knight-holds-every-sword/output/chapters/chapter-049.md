@@ -42,7 +42,7 @@ Nothing in the air changed.
 
 No gold. No mark. No answer.
 
-Eden , dark hair shadowing his calm face, looked at him.
+Eden, dark hair shadowing his calm face, looked at him.
 
 "I do not have that," he said.
 

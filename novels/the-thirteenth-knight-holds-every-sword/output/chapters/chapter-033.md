@@ -15,7 +15,7 @@ The king.
 The bellwire went on ringing, post after post, all along the wall. Soldiers picked up the ring and passed it on. The sound ran east and west like a message written in one long line.
 The king.
 
-Eden , with dark-brown hair and a calm face, put his boots on. He pulled his coat straight. Around him, the soldiers did the same, and the room changed from a rest hall to a line of people who knew how to stand.
+Eden, with dark-brown hair and a calm face, put his boots on. He pulled his coat straight. Around him, the soldiers did the same, and the room changed from a rest hall to a line of people who knew how to stand.
 
 Okoru, one-armed and solidly built, came in at the door. She looked at the squad.
 

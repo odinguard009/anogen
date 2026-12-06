@@ -300,7 +300,7 @@ The yard broke apart.
 
 Rowan built his fort too wide and too low. Felix built a wall in front of himself and forgot to leave room for his feet. Clara made snowballs with the same neat focus she used for bandages, lining them up on the bench. Seraphine moved fast, laughing, ducking behind her broom pile and popping up somewhere else.
 
-Eden , tall and straight-backed, sat on the stores steps and watched.
+Eden, tall and straight-backed, sat on the stores steps and watched.
 
 The camp had been hard all week. Grey dust in the seams of every glove. Night watches. The tunnel under the wall. The conscript's wrist turning bad from one drop. Snow should have felt foolish after that.
 

@@ -8,7 +8,7 @@ Eden had chosen the spot two weeks ago. The bucket was dry. The wall on the nort
 
 He had told no one. Felix had found him anyway.
 
-Eden , tall and straight-backed, sat on an overturned bucket behind the west stable, out of the wind. The stable yard smelled of hay and wet stone. A row of riding machines stood under the shed, their metal legs folded. Beyond the wall, the academy bells were faint.
+Eden, tall and straight-backed, sat on an overturned bucket behind the west stable, out of the wind. The stable yard smelled of hay and wet stone. A row of riding machines stood under the shed, their metal legs folded. Beyond the wall, the academy bells were faint.
 
 Felix, lean with dark messy hair, came around the corner with two buns in his hand.
 

@@ -34,7 +34,7 @@ She was silent. Below, an terrorist struck a hostage with the flat of a blade. T
 
 She looked at him for one more second. Then she pulled her gown up, tied the torn hem, and went back over the roof ridge.
 
-Eden , dark-brown hair pushed back from his forehead, watched her go. Then he looked down again.
+Eden, dark-brown hair pushed back from his forehead, watched her go. Then he looked down again.
 
 The glass lattice threw a shadow on the floor below. Each pane was a square of darkness and light. He counted them. Twelve by twenty. The iron bars crossed in the middle.
 

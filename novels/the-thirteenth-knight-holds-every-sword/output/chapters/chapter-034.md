@@ -4,7 +4,7 @@
 
 The cistern was under the wall, and the wall was under the sky, and the sky was grey with Choir season.
 
-Eden , his school coat buttoned to the throat, went down the iron ladder first. The shaft was narrow and wet. Water dripped from the stone and ran down his collar. Below, the dark opened into a wide room. The cistern.
+Eden, his school coat buttoned to the throat, went down the iron ladder first. The shaft was narrow and wet. Water dripped from the stone and ran down his collar. Below, the dark opened into a wide room. The cistern.
 
 The others came after him. Okoru, then Lysette, then Rowan and Clara. Felix, dark-haired and narrow-shouldered, stayed at the top of the ladder with his rifle across his back, because someone had to hold the way out.
 

@@ -18,7 +18,7 @@ Lysette, silver-haired and straight-backed, was already at the table with a tray
 
 "That is a lie. Show me."
 
-Eden , his school coat buttoned to the throat, put the hand on the table.
+Eden, his school coat buttoned to the throat, put the hand on the table.
 
 Lysette looked at the cut. She did not touch it. "It is clean. That is something."
 

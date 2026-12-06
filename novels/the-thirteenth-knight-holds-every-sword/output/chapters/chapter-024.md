@@ -60,7 +60,7 @@ Eden was already on his feet.
 
 The chandelier moved.
 
-Eden , his school coat buttoned to the throat, put both hands on the rail and swung himself up onto the glass. It bowed under his boots. Below, the iron ring turned on its one chain. Lamps slid and broke against each other. Glass fell in a bright shower.
+Eden, his school coat buttoned to the throat, put both hands on the rail and swung himself up onto the glass. It bowed under his boots. Below, the iron ring turned on its one chain. Lamps slid and broke against each other. Glass fell in a bright shower.
 
 Seraphine, her pale-gold hair tied with a red ribbon, was still under the north edge. Felix, messy dark hair falling over his brow, pulled her arm. She pulled back. She was looking up. Felix pulled again.
 

@@ -66,7 +66,7 @@ Cheap enough to make a city depend on it.
 
 A clerk in white passed them carrying a box to the back room. He moved quickly and did not look at the customers.
 
-Eden , dark-brown hair pushed back from his forehead, watched him go through a side door.
+Eden, dark-brown hair pushed back from his forehead, watched him go through a side door.
 
 The door had a lock, a card reader, and a warning sign.
 

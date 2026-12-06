@@ -14,7 +14,7 @@ Okoru, one-armed and solidly built, stood at the front with a clipboard.
 
 "I am planning."
 
-Eden , his dark-brown hair neat and his coat buttoned, looked at the floor. The entry had no lamps. Light came from narrow slits high in the stone wall, and each slit threw a thin bar across the floor. The bars pointed toward the west passage.
+Eden, his dark-brown hair neat and his coat buttoned, looked at the floor. The entry had no lamps. Light came from narrow slits high in the stone wall, and each slit threw a thin bar across the floor. The bars pointed toward the west passage.
 
 He counted them. Seven.
 

@@ -6,7 +6,7 @@ Morning came in grey.
 
 The fire in the yard had burned down to smoke and black wood. Snow fell through it and melted before it touched the ground.
 
-Eden , dark-brown hair falling over his brow, stood by the kitchen step and counted.
+Eden, dark-brown hair falling over his brow, stood by the kitchen step and counted.
 
 Not aloud.
 

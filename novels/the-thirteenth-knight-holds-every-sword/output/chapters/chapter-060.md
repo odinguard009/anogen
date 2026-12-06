@@ -8,7 +8,7 @@ Hallowcrest's lower arena had been cleaned for it. White chalk lines marked the 
 
 Students filled the stands in noisy rows.
 
-Eden , dark-brown hair falling over his brow, stood with Year Five near the weapons rack and watched the board change.
+Eden, dark-brown hair falling over his brow, stood with Year Five near the weapons rack and watched the board change.
 
 The tournament was supposed to be friendly.
 

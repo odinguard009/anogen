@@ -22,7 +22,7 @@ The first night was quiet. They laid line from the east store to the lower works
 
 "It breathes," he said.
 
-Eden , his dark-brown hair neat and his coat buttoned, put his lamp near the crack. The flame leaned, as if something on the other side had drawn a breath.
+Eden, his dark-brown hair neat and his coat buttoned, put his lamp near the crack. The flame leaned, as if something on the other side had drawn a breath.
 
 They marked the crack with chalk and went around it.
 

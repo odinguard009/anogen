@@ -24,7 +24,7 @@ The note had named the place and the hour. It had not named the victim. Eden had
 
 That was the kind of person a Veil chose. Someone whose absence would be noticed only by the people who loved him.
 
-Eden , with dark-brown hair and a calm face, stepped onto the landing.
+Eden, with dark-brown hair and a calm face, stepped onto the landing.
 
 "Evening," the technician said. His voice was warm and ordinary. "Storm later. Best check the north row."
 

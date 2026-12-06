@@ -50,7 +50,7 @@ Its headlamps cut through smoke. Its shadow stretched long across the yard, blac
 
 They came at the kitchen step in a grey rush, arms reaching, mouths open without sound.
 
-Eden , upright and quiet, dark-brown hair still damp, ran.
+Eden, upright and quiet, dark-brown hair still damp, ran.
 
 He hit the shadow of the moving truck and dropped to one knee.
 

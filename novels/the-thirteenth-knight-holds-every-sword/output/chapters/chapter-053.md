@@ -54,7 +54,7 @@ It made the table feel almost normal.
 
 Almost.
 
-Eden , with dark-brown hair and a calm face, watched Clara's hand when she lifted her cup. The fingers were steady. The bandage under her sleeve was clean now. She moved like someone who had decided pain was not useful.
+Eden, with dark-brown hair and a calm face, watched Clara's hand when she lifted her cup. The fingers were steady. The bandage under her sleeve was clean now. She moved like someone who had decided pain was not useful.
 
 He knew that trick.
 

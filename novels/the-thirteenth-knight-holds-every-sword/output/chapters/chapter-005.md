@@ -4,7 +4,7 @@
 
 The Undercroft, the stone drill hall Eden knew from three years of practice, was cold at eight in the morning.
 
-Eden , dark-brown hair pushed back from his forehead, stood at the south gate with Felix. Stone passages ran left and right of them. The walls were wet, and the lamps were set low so the constructs could not see too far.
+Eden, dark-brown hair pushed back from his forehead, stood at the south gate with Felix. Stone passages ran left and right of them. The walls were wet, and the lamps were set low so the constructs could not see too far.
 
 Felix checked his rifle [Nera], which Eden knew from drill, and put it back in his panther's shadow. "No live rounds in the Undercroft."
 

@@ -72,7 +72,7 @@ The boy looked confused. "Worse than paid?"
 
 "My sister says unpaid work is how they get you."
 
-Eden , his school coat buttoned to the throat, opened one eye. "Your sister is wise."
+Eden, his school coat buttoned to the throat, opened one eye. "Your sister is wise."
 
 "She is seven."
 

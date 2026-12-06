@@ -4,7 +4,7 @@
 
 The courier came at noon with a sealed request form.
 
-Eden , his dark-eyed gaze flat, took it to the small office off the west hall. Ysolde, dark hair pinned back, coat neat, was not there. Her courier was a thin woman in a grey coat with a satchel of papers, and she had been told to expect him.
+Eden, his dark-eyed gaze flat, took it to the small office off the west hall. Ysolde, dark hair pinned back, coat neat, was not there. Her courier was a thin woman in a grey coat with a satchel of papers, and she had been told to expect him.
 
 "You want a Vigil file," the courier said.
 

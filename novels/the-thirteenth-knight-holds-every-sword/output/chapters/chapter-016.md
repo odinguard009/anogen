@@ -18,7 +18,7 @@ That was not a reason. It was a fact with a prince behind it. Eden had looked at
 
 Now, at four, the yard had that fact and nothing else. The wind moved the chalk powder across the stone.
 
-Eden , upright and quiet, dark-brown hair still damp, stood five steps south of the chalk line. Valerius stood five steps north. The judges sat on a raised bench beyond him. Okoru stood at the west wall with her clipboard against her chest. She was chewing something. Eden had seen her chew through three whole duels without tasting any of it.
+Eden, upright and quiet, dark-brown hair still damp, stood five steps south of the chalk line. Valerius stood five steps north. The judges sat on a raised bench beyond him. Okoru stood at the west wall with her clipboard against her chest. She was chewing something. Eden had seen her chew through three whole duels without tasting any of it.
 
 This was the fight card. The yard was a square of worn stone with a chalk line across the middle. Valerius had a blade at his side and a court manner that made the space around him feel arranged. Eden had a practice lance in his hand. The stakes were simple. Eden had to lose without losing badly. The judges' bell was the clock, and it would ring when a point was clear.
 

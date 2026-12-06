@@ -8,7 +8,7 @@ Eden tapped the window edge once.
 
 The clerk reached for the lamp cord.
 
-Eden , upright and quiet, dark-brown hair still damp, came through the window in one quiet drop.
+Eden, upright and quiet, dark-brown hair still damp, came through the window in one quiet drop.
 
 The crate under his boot did not creak. He had checked it before he climbed in.
 

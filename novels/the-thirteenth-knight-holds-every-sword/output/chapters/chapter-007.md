@@ -34,7 +34,7 @@ Rowan looked disappointed. "I want to be friends."
 
 "That is what I mean."
 
-Eden , his dark-eyed gaze flat, kept his eyes half shut. "I have friends."
+Eden, his dark-eyed gaze flat, kept his eyes half shut. "I have friends."
 
 "Felix does not count. He is your shadow."
 

@@ -8,7 +8,7 @@ A stone board floated in the dark. Chalk lines moved across it by themselves, ne
 
 "Again," the voice said.
 
-Eden , tall and straight-backed, looked down.
+Eden, tall and straight-backed, looked down.
 
 In the dream he was holding a sword he did not remember picking up. His hands were older. His shoulders hurt.
 

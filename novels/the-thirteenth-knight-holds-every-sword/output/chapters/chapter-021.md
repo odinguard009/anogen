@@ -12,7 +12,7 @@ Lysette, her silver braid slipping over one shoulder, had gone every year. He ha
 
 Red-and-gold ribbons appeared on the notice boards. A work crew raised a lantern frame over the west hall door. The dining hall served tiny cakes with gold sugar on them, and first-years fought over the ones shaped like stars. Every corridor had a poster with the same gold lantern and the same date.
 
-Eden , his dark-brown hair neat and his coat buttoned, walked through it with his hands in his pockets.
+Eden, his dark-brown hair neat and his coat buttoned, walked through it with his hands in his pockets.
 
 At lunch, Seraphine sat down across from him and put her chin on her hand.
 

@@ -8,7 +8,7 @@ On Wednesday morning the Year Five class stood in two lines under the high mana 
 
 It was a clear glass sphere the size of a man's head, held in a brass ring. A mana lamp burned under it. No wires. No switches. Just stone, glass, and the low hum that came from the lamp.
 
-Eden , his dark-eyed gaze flat, stood in the middle of the line with his hands behind his back.
+Eden, his dark-eyed gaze flat, stood in the middle of the line with his hands behind his back.
 
 He had seen mana orbs before. Hallowcrest used them for rank checks, class placement, and the kind of trouble that came with paperwork.
 

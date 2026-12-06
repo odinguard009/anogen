@@ -104,7 +104,7 @@ Seraphine, her pale-gold hair tied with a red ribbon, put the box down and looke
 
 It was said in a half-joking voice. The kind of voice that let a person be serious and pretend not to be.
 
-Eden , dark-brown hair falling over his brow, looked at her. "Probably."
+Eden, dark-brown hair falling over his brow, looked at her. "Probably."
 
 Seraphine's smile held for one beat. Then it widened. "Probably. That is a new one."
 

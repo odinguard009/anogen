@@ -17,7 +17,7 @@ Felix, lean and quick-eyed, stacked boxes along the wall. Clara sorted bandages 
 The chalk broke. He picked up the small piece and kept writing.
 "Why does Lysette hate you?" he asked.
 
-Eden , dark hair shadowing his calm face, looked at the box. "She does not."
+Eden, dark hair shadowing his calm face, looked at the box. "She does not."
 
 "She does. She gave you the small blanket and the thin coat and the worst post. She wrote three lines about you in her book."
 

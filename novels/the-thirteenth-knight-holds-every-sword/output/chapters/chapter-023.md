@@ -4,7 +4,7 @@
 
 The safehouse was a narrow house on a street that had forgotten its own name.
 
-Eden , with dark-brown hair and a calm face, stood across from it at the third bell, in full **[Umra]**. The black armor covered him from shoulder to heel. The helmet's slit narrowed his world to a thin line. He could feel the Chill already, the cold Eden knew came after wearing [Umra], a cold that sat under the plates and waited.
+Eden, with dark-brown hair and a calm face, stood across from it at the third bell, in full **[Umra]**. The black armor covered him from shoulder to heel. The helmet's slit narrowed his world to a thin line. He could feel the Chill already, the cold Eden knew came after wearing [Umra], a cold that sat under the plates and waited.
 
 The house had three floors, a locked front door, and two guards at the corners. The windows were shuttered. One lamp burned behind the shutters on the second floor.
 

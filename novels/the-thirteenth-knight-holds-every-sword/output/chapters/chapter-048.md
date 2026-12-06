@@ -88,7 +88,7 @@ More came.
 
 The seam kept giving them up.
 
-Eden , tall in his plain coat, looked at the burning supply tent beside the lane. Its canvas had collapsed on one side. Fire climbed the pole. The tent's shadow jumped and stretched across the snow as the flames moved.
+Eden, tall in his plain coat, looked at the burning supply tent beside the lane. Its canvas had collapsed on one side. Fire climbed the pole. The tent's shadow jumped and stretched across the snow as the flames moved.
 
 A moving shadow.
 

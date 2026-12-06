@@ -298,3 +298,10 @@ hook: reversal | open: Eden vs Valerius duel; masked Wren threat still unresolve
 - Eden connects Kell's donations, parade-route measuring, and lamp-stone/card incidents as one plan around Founders' Day.
 - Ysolde gives Eden a Vigil observation order for Kell's warehouse that night.
 - Eden and Felix leave planning to watch the warehouse without telling Rowan/Clara yet.
+
+## Ch 69 Cat
+- hook: A police team is seen at the same street as Kell's warehouse.
+- Eden and Felix scout Kell's warehouse, map lamps/blind corners, and note volatile stones cannot be shot safely.
+- Felix draws a bad map with a cat "guard" on the roof for morale.
+- They spot Lysette with police also mapping the warehouse, creating collision risk.
+- Eden decides to enter before police do, using the side-door shadow rhythm.

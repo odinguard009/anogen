@@ -354,3 +354,10 @@ hook: reversal | open: Eden vs Valerius duel; masked Wren threat still unresolve
 - The captain sells Eden a sat-on loaf as a roof tax; heat makes grey sweat leak from the barge canvas.
 - At night they see crew load/shift cargo: twelve crates and one false bottom in the hold.
 - The barge leaves for Solmarch carrying a rolled Founders' Day parade banner.
+
+## Ch 77 Sleeve Song
+- hook: A stone in the school cellar cracks.
+- Quiet school week: drills, normal routines, and Eden's unease after docks.
+- Seraphine practices Mischief swaps (teachers' hats twice, lunch boxes) and Eden thinks of a hall with many doors.
+- Rowan gets his mended sleeve back from Clara (R1 beat) while Felix's group-sing fails except Rowan.
+- The old iron bell rings for a cracked stone in the school cellar.

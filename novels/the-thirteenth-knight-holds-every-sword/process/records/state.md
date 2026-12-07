@@ -1,11 +1,13 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
+## After ch 1 (Mon 2 Nov, PR 112) [arc 1]
 
-## Before ch 1 (restart 2026-12-07, writing order active)
-
-- Owner order 2026-12-07: chapters 1-86 were archived (output/archive/superseded-2026-12-07/chapters/, with the old summaries, state, debts and threads in .../records/). Rewrite from chapter 1 in chapter order, following docs/rewrite-runbook.md. Archived chapters are reference only (plot beats, good lines); canon is input/bible and the outline, not the old text.
-- Owner gave explicit writing order in this session: produce chapters toward 200/Arc 4 using latest Anogen workflow/inputs/standards. HOLD cleared.
-- Rules for every new chapter: world-lock and canon, N12, N13 (describe a character, object or place once, at its first mention in the novel), `python3 tools/gate.py N` at full strength, then `bk.py`.
+- Eden Wren (18, fifth-year): slept on old observatory roof garden, missed spell grammar; gave Lysette his mother's silver-feather handkerchief.
+- Lysette Hollen (18, fifth-year): found crying on roof garden; took handkerchief to wash; ordered Eden to attend class tomorrow.
+- Rowan Tallis (18): mentioned (gave Lysette burned paper lantern; asked Clara to Ball).
+- Clara Belmont (18): mentioned (invited to Ball by Rowan).
+- Hook: Lysette will make sure Eden attends class tomorrow.
+- Open threads: Eden's war dream; roof garden green out of season; handkerchief with Lysette.
 
 ## Next
-- Ch 1 per outline arc 1.
+- Ch 2 per arc-1 outline. Obey world-lock/canon, N12/N13, no info dump.

@@ -12,6 +12,10 @@ A voice came from somewhere in the building. It was soft and warm.
 
 "Hello, dear," it said. "Your mother rang. Come to the exchange."
 
+"My mother is dead," Eden said.
+
+"Not in this building, dear."
+
 Eden closed the door behind him, slowly, so the latch did not click.
 
 * * *
@@ -22,7 +26,7 @@ The corridor door was behind Eden, two steps back. The lamp hung over the desk i
 
 The thing at the desk was a Veil, and Eden knew the word for it. It wore the night supervisor's grey coat and held a copper bar. Its face was the supervisor's face, with reading glasses pushed up on the forehead.
 
-Its eyes were grey, and they did not blink.
+Its grey eyes never blinked.
 
 A Veil was a thing that wore a face it had stolen. The Thirteenth Vigil hunted them, and Eden was part of the Vigil.
 
@@ -40,7 +44,7 @@ The Veil spoke again. This time it was twenty voices, all dead, all calling his 
 
 "Eden," said a man who sounded like he was drowning.
 
-Eden did not answer. An answer would give it a place to aim.
+Eden kept his mouth shut. An answer would give it a place to aim.
 
 The Veil lifted the copper bar and stepped toward him. Its face smiled.
 
@@ -90,7 +94,7 @@ It came all at once. There was one flash of black light and one hard sound, like
 
 The Veil swung the copper bar with both hands. It struck the armor on his left arm with a clang that rang up the cables.
 
-Eden did not stagger. His left arm went cold. A chill crept from the plates into his fingers, and it stayed there.
+Eden stayed on his feet. His left arm went cold. A chill crept from the plates into his fingers, and it stayed there.
 
 "Hello, dear," said the Veil, and it laughed in ten voices. "Does that hurt?"
 
@@ -118,11 +122,9 @@ Eden thrust the lance low, at its knee. The point struck the grey coat and slid 
 
 It came in again. Eden turned on his heel and drove the shaft into its ribs, and the Veil doubled over and coughed up a voice that was not its own.
 
-It stepped to the side and struck again, low, at the edge of the wings. The bar slid off the plates with a scrape. Sparks ran down the gold grain, and then the wings held.
-
 The Veil drew back two steps. Then it came in from the right, quick and low, with the bar swinging for Eden's knees. Eden shifted the lance across his body and blocked the bar with the shaft. The impact jarred his wrists, and he pushed the Veil's arm wide with a hard twist. It stumbled, and its glasses fell off its nose and cracked on the floor.
 
-The Veil stepped on them without looking down. Its grey eyes followed Eden's every move. It circled left, slow and patient, and the copper bar hummed through the air in a short, sharp arc.
+The Veil stepped on them without looking down. Its grey eyes followed Eden's every move. It circled left, slow and patient, and the copper bar hummed through the air in a short arc.
 
 Eden tapped the ring at the base of the lance once with his thumb.
 
@@ -130,7 +132,7 @@ The wings folded back along the shaft at once. They were a lance again, cold in 
 
 * * *
 
-The Veil did not wait for him to recover.
+The Veil gave him no time to recover.
 
 It ran at him from the side, bar raised high. Eden stepped aside, reached out with his armored left hand and caught the copper bar by its middle. He pulled. The Veil pulled back, and for one breath they both leaned on the bar, neither one giving.
 
@@ -156,7 +158,7 @@ The copper bar came up for the last time.
 
 Eden kicked a coil of cord across the floor. It slid under the Veil's feet, and the Veil stumbled and swung the bar wide. Eden pushed off the wall and lunged, and the lance's point caught the Veil's wrist and knocked the copper bar away.
 
-The Veil did not stop. It stepped in close and swung its free hand at Eden's face. Eden ducked, and the blow hit the wall above him and cracked the plaster. He drove his shoulder into the Veil's chest and shoved it back, hard, until it struck the desk and the lamp rocked on its cord. The Veil slid off the desk edge and fell to one knee, then rose again, slow and patient.
+The Veil came on. It stepped in close and swung its free hand at Eden's face. Eden ducked, and the blow hit the wall above him and cracked the plaster. He drove his shoulder into the Veil's chest and shoved it back, hard, until it struck the desk and the lamp rocked on its cord. The Veil slid off the desk edge and fell to one knee, then rose again, slow and patient.
 
 * * *
 
@@ -204,17 +206,21 @@ Then it was silent.
 
 The room was quiet. The rain went on against the windows.
 
-A shape stood in the doorway. It was made of shadow, with eyes like the ember of a lantern. It did not step into the room.
+A shape stood in the doorway. It was made of shadow, with eyes like the ember of a lantern. It stayed in the doorway.
 
 "Three tones," said Vesk, one of the Twelve Pillars of the Vigil, whom Eden knew well, in a flat, dry voice. "Not four."
 
-Eden did not look at the doorway. He looked at the desk.
+Eden kept his eyes on the desk, not the doorway.
 
 A brass mana orb sat beside the telephone. As the Veil died, the orb gave three tones, one after another. Then a faint fourth came, so faint that only Eden heard it.
 
 "It was a Veil," Eden said.
 
 "It was a Veil," Vesk agreed. "Wearing a dead man's coat and a living woman's name. Clean work. No witness, no noise on the street."
+
+"You heard the fourth tone," Eden said.
+
+"I heard three. You heard four. Write down which of us was wrong."
 
 Its ember eyes stayed on the open black opening in the floor.
 

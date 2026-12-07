@@ -11,5 +11,18 @@
       "pacing_shape": "fast start, slows into consequence",
       "hook_type": "an action shown with no explanation"
     }
+  },
+  {
+    "chapter": 4,
+    "picks": {
+      "opening_type": "aftermath of an event, then back-fill",
+      "scene_shape": "two-person dialogue duel",
+      "tension_type": "physical danger",
+      "emotional_tone": "fear held in check",
+      "comic_device": "literal-minded reply",
+      "conflict_type": "siege or defence of a place",
+      "pacing_shape": "flat surface, tension underneath",
+      "hook_type": "quiet line that changes the stakes"
+    }
   }
 ]

@@ -489,6 +489,13 @@
       "owns": "physical appearance anchors for recurring characters (50 most frequent)",
       "not_here": "personality/backstory -> input/bible/characters.md",
       "title": "Appearance anchors"
+    },
+    {
+      "path": "process/records/plot-audit.md",
+      "kind": "LEDGER",
+      "owns": "one row per chapter line: read, hole, fix, files changed (plot logic audit)",
+      "not_here": "the chapter lines -> input/outline/arc-N.md; the security model -> input/rules/world-lock.md section 21",
+      "title": "Plot audit"
     }
   ]
 }

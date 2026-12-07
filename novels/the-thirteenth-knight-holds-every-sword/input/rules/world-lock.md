@@ -123,7 +123,7 @@ The leak table for Eden's identity is in `process/records/knowledge.md` (read it
 - Solmarch, the palace, and Hallowcrest have real security: gate checks, badges, patrols, guest lists, and guard posts. A breach is never "security did not exist".
 - A breach must use a specific vector: insider, turned/forged badge, copied key, service route, delivery, disguise, or routine gap. Show the normal check and the failure.
 - Eden's lance shield-wings are **defensive only** (block, deflect, brace, cover). They do not slash, stab, or attack.
-- Felix Ashcroft's active weapon is the sniper rifle **[Nera]**. Do not give him a bow/arrows as an active weapon.
+- Felix Ashgrove's active weapon is the sniper rifle **[Nera]**. Do not give him a bow/arrows as an active weapon.
 - Battle scenes must be physically clear (who, where, weapon, distance, result). Use named techniques/moves when established in outline/character kit.
 - No filler prose for word count. Cut vague metaphors and ambiguous descriptions.
 
@@ -215,3 +215,41 @@ Rules: Pillars are Void shadow commanders, not humans. They may command lesser V
 - Per chapter: read outline beat + state/summaries/knowledge/bible/rules -> draft scene-first (2000-2500) -> manual clarity/canon pass -> `check_chapter.py --strict` -> `gate.py` -> update summaries/state -> commit+push chapter+records only.
 - Do not stop between chapters except hard blocker (e.g. GitHub 403) or owner instruction. If context is full, checkpoint and continue.
 - Rewrites preserve plot beats/continuity unless the beat is the bug; fix with minimal ripple.
+## 21. Security model and breach table (plot fix, owner order 2026-12-08: "logis, tidak ada plothole")
+Purpose: every breach in the story must name its vector, the normal check it passed, and the tightening that follows. Applies to all arcs. Canon anchors in sections 4, 4b and 10 still win.
+
+### 21a. The two kinds of enemy
+- **Embers (human).** Ashen Crowns cells: heirs of the conquered houses, grafted soldiers and paid hands. They are publicly known terrorists (plain word "terrorists", N4). The Crown Police may raid them openly on a warrant. Embers use forged badges, copied keys, bought jobs (kitchen hands, suppliers, delivery drivers) and old service routes.
+- **Veils and grafts (not human).** The Tailor, Veils and grafted Crowns wear faces the checks already accepted. A face passes a check that only looks at the face. Veil and graft reports go to sealed Form 13-B; the public never hears of them (world.md public order rule). Only the Vigil works these, in quiet rooms.
+
+### 21b. Hallowcrest (royal academy, capital)
+1. **Gate.** A Royal Guard detachment at the main gate. Visitors and delivery drivers sign the book and get a day badge. Students show the class card (ch 1) to a guard or Committee officer at the gate and at each lesson hall.
+2. **Staff and contractors.** Teachers are vetted through the Crown Register. Canteen staff, kitchen hands, groundskeepers, lamp-house crew and supplier drivers are hired through named suppliers and vetted by the Crown Police at hire, once a year after that.
+3. **Undercroft and drains.** The old Undercroft connects to the lower-city drains. Any breach there is reported to the Crown Police, the drain is sealed with a Crown Police lock, and the key is kept by the school head. Opening the seal needs two signatures (school head and Crown Police sergeant).
+4. **Deaths on school grounds.** A death on school grounds is recorded by the Crown Police (a sergeant signs), with a copy to the school head. The Committee records attendance and witnesses; it does not investigate.
+5. **Royal events (the Ball).** Guests on a printed list, checked at the gate. Bags and coats searched at the door. All kitchen supplies counted and searched on the day. Royal Guard posts on every atrium door, and on the glass roof's service stairs. The Ball is not cancelled because cancelling it in public would tell the Ashen that the school is afraid; the king and Ysolde decide to double the guard and keep it open (log: owner choice).
+
+### 21c. Solmarch (capital)
+1. Crown Police patrols in every district, checkpoints on the river road and at each veinline station.
+2. The Royal Guard guards the palace and the king's events. Count Merrow and the Duke command the Guard; the Duke is the Argentine head of it.
+3. Lower-city raids need a warrant. A warrant needs proof a judge accepts; Ashen safehouses are often in dye-works and tenements where sympathisers hide the entrances. This is why the Vigil moves first in the lower city (Ysolde's order: the Vigil finds proof, then the Crown Police raid).
+4. The Solmarch exchange and telephone lines are watched by the Crown Police. A Veil inside the exchange (ch 3) can read the call list; this is the one leak the Crown Register did not catch.
+
+### 21d. Breach table: arc 1 (each row: vector, normal check, what failed, tightening after)
+| ch | breach | vector | normal check | what failed | tightening after |
+|---|---|---|---|---|---|
+| 7 | Ember card in the lunch line | a canteen hand (supplier's man) | staff vetting at hire | hire through a supplier was not vetted again | supplier struck off; canteen staff vetted yearly (21b.2) |
+| 8 | saboteur in the Undercroft | the old drain from the lower city | Undercroft seal (21b.3) | seal was an old lock with no key-holder | Crown Police lock fitted and two-signature rule set |
+| 11 | Ember in a staff coat watches Rowan | a supplier's coat, copied badge | day badge at the gate | badge was copied from the supplier's list | badge check against the supplier list each morning |
+| 13 | Veil as the lamp technician; a student dies | a Veil wearing a vetted face | staff vetting (passes the face) | a Veil passes any face check (21a) | Vigil takes the job; Crown Police sign the death (21b.4) |
+| 15, 18 | Embers in the lower city, Rowan followed | the lower city | Crown Police patrol | no warrant without proof | Vigil proof first, then raid (21c.3) |
+| 19 | east kitchen explodes five days before the Ball | a kitchen hand's bomb | kitchen count (not yet in force) | supplies were not counted | count and search of kitchen supplies from now on (21b.5) |
+| 22 | dye-works cell | Ember safehouse in tenements | warrant | no proof on the page yet | Vigil finds the proof in ch 22; Crown Police raid after |
+| 23-25 | Ashen seize the atrium at the Ball | kitchen decoy (19) plus the Undercroft drain (8) | gate invitation list, bag search, Royal Guard posts | the second signature on the drain seal was Strent's (vice-head covering for the school head); the decoy pulled the guard | atrium doors held by Guard; roof-glass stairs locked after the Ball |
+| 28 | the Argentine heir is stopped on the pass road | a gang paid from the Tailor's letter route | household escort | Eden stood the escort down to keep his secret; route was known | escort restored; route changed; Duke's order (log) |
+| 36 | Veil in the Wall garrison | a face the garrison trusts | sergeant's face | native Veil mechanism (21a) | Vigil takes it; garrison checks supplies not faces |
+| 40-41 | groundskeeper's boots missing; tunnel mouth found | the Veil controls camp supplies | camp store check | the store check was run by the Veil's man | camp store moved under Crown Police seal; watch set on the tunnel mouth |
+| 45-48 | Mawgate opens under the camp | a Veil's death is the lock | watch on the mouth (41) | watch was the Veil's own groundskeeper | Vigil takes the Veil; watch changed to soldiers from another unit |
+
+### 21e. Name rule
+The world-lock name is **Felix Ashgrove** (characters.md and the chapters). "Felix Ashgrove" in section 10 was a typo and is corrected.

@@ -81,3 +81,9 @@ One `## Ch N - Title` block per chapter, replaced by tools/bk.py.
 - Quiet lunch behind stables: Felix asks why Eden never lets anyone close; Eden gives an honest partial answer (can't explain things).
 - Felix gives his middle name (Perrin) and a bun ("Eaten today?"). Eden gives one safe truth back (mother hummed while fixing his collar).
 - Lysette delivers lunch (E0 flat, tender object) and leaves flustered; Eden eats, feels less empty.
+
+## Ch 13 Lamp-House Rules
+- hook: Lysette says "The Thirteenth Vigil was here. I will find out who opens the doors."
+- Eden (Vigil) ends a Veil wearing the Long Stair lamp technician at the third bell, leaves scene clean.
+- Next morning Committee investigates lamp-house death: Lysette's [Witness] replay shows a black figure and a black gap the size of a door; she reports to Okoru.
+- Plant: washed-out square on wall where duty roster used to hang (missing). Clara/Rowan comedy (ghost rules/shouting).

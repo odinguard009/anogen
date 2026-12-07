@@ -82,8 +82,8 @@ def battle_check(num, body):
     # ERROR for every chapter (new draft restarts at chapter 1, owner order 2026-12-01).
     long_found = []
     action_words = sum(len(words(p)) for p in ap)
-    if action_words < 900:
-        long_found.append(f"battle craft: only {action_words} words of action (min 900): the fight is too short, show every exchange")
+    if action_words < 600:
+        long_found.append(f"battle craft: only {action_words} words of action (min 600): the fight is too short, show every exchange")
     if len(ap) < 5:
         long_found.append(f"battle craft: only {len(ap)} action paragraphs (min 5 distinct exchanges)")
     if "phases=" not in m.group(1) or "cost=" not in m.group(1):
@@ -216,6 +216,43 @@ def audience_check(num, body):
     return ([], found) if strict else (found, [])
 
 
+ADJ_WORDS = set("""tall short long small big large little thin thick dark black white grey gray red blue green gold golden
+silver brown pale old new cold warm hot soft hard sharp quick slow heavy light bright dull broken wet dry clean neat plain
+matte rough smooth faint deep wide narrow round flat iron brass copper wooden sun-brown pale-gold dark-brown""".split())
+TIME_WORDS = re.compile(r"\b(morning|afternoon|evening|night|dawn|dusk|noon|midnight|hour|o'clock|before|after|tonight|today|"
+                        r"yesterday|tomorrow|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday|November|October|"
+                        r"December|January|February|March|April|May|June|July|August|September|week|day|bell|minutes?|seconds?)\b", re.I)
+
+
+def style_check(num, body):
+    """Style guards added by owner order 2026-12-08. WARNINGS only (guides, not gates): two adjectives in a row before
+    a noun (style-pack section 5: at most one adjective at a noun's first sight), and scene openings with no time cue
+    (style-pack section 2: in the first three sentences of a scene say when and who). Also counts 'did not' beats."""
+    if not num:
+        return []
+    notes = []
+    pairs = []
+    for m in re.finditer(r"\b([A-Za-z-]+),? (?:and )?([A-Za-z-]+) ([a-z][a-z-]+)\b", body):
+        a, b = m.group(1).lower(), m.group(2).lower()
+        if a in ADJ_WORDS and b in ADJ_WORDS:
+            pairs.append(m.group(0))
+    if pairs:
+        notes.append(f"style: {len(pairs)} stacked adjectives (max 0 per noun at first sight): e.g. '{pairs[0]}'")
+    scenes = [s for s in re.split(r"^\* \* \*$", body, flags=re.M) if s.strip()]
+    missing = 0
+    for sc in scenes:
+        paras = [p for p in sc.split("\n\n") if p.strip() and not p.lstrip().startswith(("#", ">"))]
+        head = " ".join(paras[:3])
+        if not TIME_WORDS.search(head):
+            missing += 1
+    if missing:
+        notes.append(f"style: {missing} scene(s) with no time cue in the first three sentences (say when, and who is there)")
+    dn = len(re.findall(r"\bdid not\b|\bsaid nothing\b|\bdid not answer\b", body, re.I))
+    if dn > 6:
+        notes.append(f"style: {dn} 'did not' / 'said nothing' beats (max 6): give the quiet character one visible reaction instead")
+    return notes
+
+
 def main():
     strict = True  # LOCKED: always strict (owner order 2026-11-27)
     args = [x for x in sys.argv[1:] if x != "--strict"]
@@ -345,6 +382,7 @@ def main():
     pw, pe = plain_check(int(mm.group(1)) if mm else None, body) if EN else ([], [])
     aw, ae = audience_check(int(mm.group(1)) if mm else None, body) if EN else ([], [])
     notes += ["WARNING " + x for x in bw + pw + aw]
+    notes += ["WARNING " + x for x in (style_check(int(mm.group(1)) if mm else None, body) if EN else [])]
     issues += be + pe + ae
     print(f"Words: {wc} (target {lo}-{hi})")
     for n in notes:

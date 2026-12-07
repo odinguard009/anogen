@@ -47,7 +47,7 @@
   },
   "hold": {
     "active": true,
-    "reason": "ch 1-3 fixed to standard; wait for the next writing order"
+    "reason": "quality pass done; wait for the next writing order"
   },
   "quality_gate": {
     "strict": true,

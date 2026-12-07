@@ -26,13 +26,13 @@ Then a sound came from very close. It was a girl, crying. She was trying hard to
 
 Eden opened his eyes.
 
-The sky was blue. A white cloud moved over it, slowly. He did not turn his head.
+The sky was blue. A white cloud moved over it, slowly. He kept his head still.
 
 Across the yard, a bell rang. It was the end of the first lesson. Feet ran on stone, and doors banged, and then the yard was quiet again.
 
 Someone sat on the stone step near the herb beds. She had silver hair. It was braided once across the top of her head, from one temple to the back. Her face was very pale.
 
-She did not see him. She was looking at her own hands. Eden knew her by sight: Lysette Hollen, a girl from the Committee, who wrote down everything.
+She had not seen him. She was looking at her own hands. Eden knew her by sight: Lysette Hollen, a girl from the Committee, who wrote down everything.
 
 "Stupid," she said. "Stupid, stupid."
 
@@ -40,7 +40,7 @@ She wiped her nose with the back of her wrist. Then she said it again, quieter.
 
 "He gave me a lantern. Made of paper. He burned the edges himself, so it would look old."
 
-Eden said nothing. He had nothing to say about lanterns.
+Eden only looked at her. He had nothing to say about lanterns.
 
 "And then he asked Clara to the Ball. In front of everyone. In the yard, at lunch."
 
@@ -50,9 +50,9 @@ She made a small noise. It was not quite a laugh.
 
 Eden knew Rowan from the training yard. Rowan had sun-brown skin. He wore his school coat like field gear, and he laughed before anyone else could.
 
-Eden did not say that. It was not his business to correct her.
+Eden kept that to himself. It was not his business to correct her.
 
-Eden watched the cloud. The grass smelled of cold water and cut stems. He thought about standing up, and then he did not. Standing up would be worse.
+Eden watched the cloud. The grass smelled of cold water and cut stems. He thought about standing up, and then he stayed down. Standing up would be worse.
 
 * * *
 
@@ -62,7 +62,7 @@ Her hand moved into her coat pocket. It came out with a black notebook and a pen
 
 She turned her head, and she saw him.
 
-She did not scream. She went very still, the way a cat goes still before it moves. Her eyes were blue and violet at the same time, and the lower lids were shadowed, as if she had not slept.
+She made no sound. She went very still, the way a cat goes still before it moves. Her eyes were blue and violet at the same time, and the lower lids were shadowed, as if she had not slept.
 
 Her other hand found a trowel beside the herb bed. She held it with the point down, like a knife.
 
@@ -86,7 +86,7 @@ She looked at him, and he saw her think. Her lips moved, as if she were reading 
 
 "Yes."
 
-She wrote one line in the notebook. She did not look up while she wrote it.
+She wrote one line in the notebook without looking up.
 
 "Yes," she said, to herself. "He was asleep."
 
@@ -94,9 +94,9 @@ She wrote one line in the notebook. She did not look up while she wrote it.
 
 Eden reached into his coat. He took out a white handkerchief, folded in four.
 
-He held it out to her. He did not say anything.
+He held it out to her, and waited.
 
-She did not take it. She looked at the handkerchief, then at his face, then back at the handkerchief. The trowel point did not move.
+Her hand stayed where it was. She looked at the handkerchief, then at his face, then back at the handkerchief. The trowel point stayed where it was.
 
 "I don't need that," she said.
 
@@ -108,7 +108,7 @@ She did not take it. She looked at the handkerchief, then at his face, then back
 
 Her mouth shut tight. He thought she might throw the trowel. Then she put it down on the stone, carefully, with the point away from her.
 
-She took the handkerchief. She did not unfold it. Her thumb found the corner, where a silver feather was stitched into the cotton.
+She took the handkerchief. She kept it folded. Her thumb found the corner, where a silver feather was stitched into the cotton.
 
 "This is silver thread," she said.
 
@@ -150,7 +150,7 @@ She looked at him as if he had said something very strange. Then she opened the 
 
 "Stand up," she said.
 
-He stood. She looked at him from his shoes to his hair. She did not hurry.
+He stood. She looked at him from his shoes to his hair. She took her time.
 
 "You are taller than the list says," she said. "The list says nothing about your height. I will write it down."
 
@@ -226,7 +226,7 @@ Feet sounded on the back stairs. Someone was coming up, slowly, with a heavy ste
 
 "Miss?" a man called. "Is someone up there with you?"
 
-Lysette did not move. She did not look at Eden either. She only lifted her chin a little.
+Lysette froze. Her eyes stayed off Eden. She only lifted her chin a little.
 
 "Nobody," she said, in a clear voice. "Only the telescope, sir."
 
@@ -258,7 +258,7 @@ Eden looked down at his feet. One shoe was untied.
 
 "Yes."
 
-"Yes," she said. She did not smile, but she did not sound angry either. "At least you do not lie about it. That is something."
+"Yes," she said. Her mouth stayed flat, and her voice was not angry either. "At least you do not lie about it. That is something."
 
 "Who signed the paper?"
 
@@ -278,9 +278,9 @@ Lysette shut her eyes for a moment. When she opened them, she looked older than 
 
 "He signed it."
 
-"He did. That is the problem." She almost smiled, then did not. "A blank with a name on it is a hole in my list."
+"He did. That is the problem." She almost smiled, then stopped. "A blank with a name on it is a hole in my list."
 
-Eden thought about that. He did not argue.
+Eden thought about that. He let it go.
 
 "What happens with six?"
 
@@ -310,7 +310,7 @@ She picked up the trowel and put it back beside the herb bed, exactly where it h
 
 Eden bent down and tied his shoe. He did it slowly, with both hands, pulling each loop tight until it held.
 
-Lysette watched him do it. She did not say anything about the shoe.
+Lysette watched him do it. She let the shoe go.
 
 She walked to the roof door. It was iron, painted black, and its brass handle was worn in one spot, where many hands had pushed it open. She stopped there, one hand on the handle. She looked back at him over her shoulder.
 

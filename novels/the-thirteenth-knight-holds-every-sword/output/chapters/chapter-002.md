@@ -2,7 +2,7 @@
 
 > "A timetable is a kindness only when someone else made it." - Hallowcrest hall notice
 
-It was the third of November, before dawn. A grey light came through the dormitory window. Eden lay on his bed in his coat, and he did not sleep well.
+It was the third of November, before dawn. A grey light came through the dormitory window. Eden lay on his bed in his coat, and he barely slept.
 
 The dream was waiting for him.
 
@@ -12,7 +12,7 @@ A voice spoke from the dark. It felt like a blanket on a cold night.
 
 "You are late," the voice said. "You are always late, little one."
 
-Eden did not answer. The voice did not expect him to.
+Eden kept silent. The voice expected no answer.
 
 "I have a door for you," it said. "Locked. Keep it locked. Do not ask me what is behind it."
 
@@ -24,7 +24,7 @@ He opened it. It was empty.
 
 He got up and went to the basin by the window. The water was so cold it made his fingers ache. He washed his face twice, then dried it on the rough towel that the school gave every student each week.
 
-On the wall above the basin hung a small mirror with a crack across one corner. Eden did not look into it for long. He only checked that his hair was not in his eyes. It was not, quite.
+On the wall above the basin hung a small mirror with a crack across one corner. Eden glanced into it once. He only checked that his hair was not in his eyes. It was not, quite.
 
 * * *
 
@@ -70,7 +70,7 @@ She turned and walked down the corridor. Her shoes made sharp sounds on the ston
 
 The long hall smelled of wax and cold tea. It held four hundred students. Its tall windows let the morning light in, in pale bars.
 
-Eden knew Felix Ashgrove, his one friend in the school. He found him at the end of the second row. Felix had hair falling over his brow, and a book open on the bench. He did not look up when Eden sat down.
+Eden knew Felix Ashgrove, his one friend in the school. He found him at the end of the second row. Felix had hair falling over his brow, and a book open on the bench. He kept reading when Eden sat down.
 
 "Eaten today?" Felix asked.
 
@@ -86,7 +86,7 @@ Felix looked up at that. His face stayed still, but one corner of his mouth move
 
 Eden looked at the front of the hall. A woman in a grey coat was writing on the big board. Her chalk squeaked on each line.
 
-This was Professor Brandmeier. She taught Spell Grammar, and every student in the hall knew she was dangerous. She did not shout. She simply asked a question, and then she waited, and waiting was worse than any shout.
+This was Professor Brandmeier. She taught Spell Grammar, and every student in the hall knew she was dangerous. She never shouted. She simply asked a question, and then she waited, and waiting was worse than any shout.
 
 She turned from the board. Her eyes went along the rows and stopped on Eden.
 
@@ -100,7 +100,7 @@ The hall went quiet. Somebody in the back row sniffed. Eden could feel the eyes 
 
 He said the words. He said them slowly, and each one was correct: "Close the wound. Keep the skin."
 
-Brandmeier did not smile. She tapped the chalk once against the board.
+Brandmeier's mouth stayed flat. She tapped the chalk once against the board.
 
 "Six words," she said. "Correct, all six. Who taught you that?"
 
@@ -112,23 +112,23 @@ Brandmeier did not smile. She tapped the chalk once against the board.
 
 "Who gave you the notes?"
 
-Eden did not answer. He looked at the board. Brandmeier waited, and the hall waited with her, and the silence stretched until a boy in the front row coughed.
+Eden looked at the board and kept quiet. Brandmeier waited, and the hall waited with her, and the silence stretched until a boy in the front row coughed.
 
 "Sit down, Wren," Brandmeier said at last. "You are very annoying. I hope you will be a little less annoying tomorrow."
 
-Eden sat. The room did not like him. He could feel it in the air, like cold coming through a wall. Felix turned another page and did not look up.
+Eden sat. The room turned against him. He could feel it in the air, like cold coming through a wall. Felix turned another page without looking up.
 
 * * *
 
 At ten o'clock, the doors at the back of the hall opened, and the rest of the circle came in from the morning drill.
 
-Rowan came first. He was loud, as always, and his shirt was wet at the collar. There were thin marks across his arms where a practice blade had hit him. He grinned at everyone in the room, including the people who did not grin back.
+Rowan came first. He was loud, as always, and his shirt was wet at the collar. There were thin marks across his arms where a practice blade had hit him. He grinned at everyone in the room, including the people who only frowned back.
 
 Clara came behind him. She carried her healer's satchel close to her side. Her dark-brown braid was low at her neck, and a few strands had come loose. Her hands were careful, as always, when she put the satchel on the bench.
 
 Both of them wore a blue ribbon pinned to the collar. It was the Posting ribbon. It meant someone had already picked them for a duty outside the school.
 
-Lysette came in last. She wore a red armband on her left arm, and she walked straight to the teacher's desk with the notebook open in her hand. She did not look at Rowan or Clara. She looked at Eden for one short second, and then she looked away.
+Lysette came in last. She wore a red armband on her left arm, and she walked straight to the teacher's desk with the notebook open in her hand. She ignored Rowan and Clara. She looked at Eden for one short second, and then she looked away.
 
 Rowan saw Eden and sat down beside him with a loud sigh.
 
@@ -136,15 +136,15 @@ Rowan saw Eden and sat down beside him with a loud sigh.
 
 "I was on the roof," Eden said.
 
-"Yes, that is what I heard. Everybody heard." Rowan leaned closer. "Lysette did not tell anyone. But she wrote your name down so hard the paper tore."
+"Yes, that is what I heard. Everybody heard." Rowan leaned closer. "Lysette told no one. But she wrote your name down so hard the paper tore."
 
 Clara sat on Eden's other side. She looked at his face for a moment, the way she looked at anyone who seemed tired.
 
-"You did not sleep," she said quietly.
+"Your sleep was bad," she said quietly.
 
 "I slept."
 
-"You slept badly. I can see it in your hands." She did not say anything else. She opened her book and began to write.
+"You slept badly. I can see it in your hands." She added nothing. She opened her book and began to write.
 
 * * *
 
@@ -152,7 +152,7 @@ The rest of the morning went slowly. Brandmeier asked Rowan the same question ab
 
 "Wrong," said Brandmeier. "But you have a good face for it. Sit down before you frighten the first-years."
 
-Rowan sat, delighted. Clara covered her mouth with one hand. Felix did not look up from his book, but he wrote something in the margin.
+Rowan sat, delighted. Clara covered her mouth with one hand. Felix kept his eyes on his book, but he wrote something in the margin.
 
 When the lesson ended, Clara walked beside Eden down the corridor. She had her satchel over one shoulder and her book under her arm.
 
@@ -162,7 +162,7 @@ When the lesson ended, Clara walked beside Eden down the corridor. She had her s
 
 "That is not the truth. That is the sign." She waited. "Did you sleep up there last night?"
 
-"I slept there the night before," Eden said. "I did not sleep last night."
+"I slept there the night before," Eden said. "I could not sleep last night."
 
 "Because of the dream."
 
@@ -174,7 +174,7 @@ Clara nodded slowly, as if he had confirmed something she already knew. "Do you 
 
 "Then it is not a dream," said Clara. "It is a place. Places do not change much. They wait for you."
 
-Eden did not answer that. Clara did not ask him again.
+Eden let that go. Clara stopped asking.
 
 * * *
 
@@ -188,7 +188,7 @@ He touched his coat pocket. His class card was still there. At four o'clock he h
 
 At the top of the east stairs, where the light was thin and the windows were narrow, a young man stood very still. Two officers in black coats stood with him. They were older, and they had the marks of long service on their faces.
 
-The young man was Crown Prince Valerius Aurenmark, the king's son. Everyone in the school knew that name. His hair was pale-gold. His uniform was polished so bright it hurt to look at it. He did not move as the students passed. The students moved around him, as if he were a pillar.
+The young man was Crown Prince Valerius Aurenmark, the king's son. Everyone in the school knew that name. His hair was pale-gold. His uniform was polished so bright it hurt to look at it. He stood still as the students passed. The students moved around him, as if he were a pillar.
 
 Then he lifted his chin, very slightly. The two officers turned at once and walked down the stairs without a word.
 
@@ -228,7 +228,7 @@ Eden looked down the corridor. The students were already gone, and the stone was
 
 "Everybody saw. Lysette writes it down." Felix almost smiled. "It is a very long list by now."
 
-Lysette came up the stairs a moment later, with the black notebook in her hand. She had seen the whole thing. She did not say anything. She stopped on the step below Eden and opened the notebook.
+Lysette came up the stairs a moment later, with the black notebook in her hand. She had seen the whole thing. She kept quiet. She stopped on the step below Eden and opened the notebook.
 
 She wrote one line.
 

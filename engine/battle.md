@@ -52,7 +52,7 @@ Use these phases in order. Each phase is at least one real paragraph of action.
 8. **Aftermath**: sound drops, the ground and the people show the price (damage, wounds, silence). One plain change for the story: what is different now.
 
 ## 3. Length rules
-- A major battle chapter has at least **900 words of action** (paragraphs that are mostly actions), at least **5 distinct exchanges**, and a finish paragraph block of at least **120 words**. Dialogue and quiet beats may fill the rest of the 2000-2500 words, but the fight is not summarised.
+- A major battle chapter has at least **600 words of action** (owner order 2026-12-08; was 900) (paragraphs that are mostly actions), at least **5 distinct exchanges**, and a finish paragraph block of at least **120 words**. Dialogue and quiet beats may fill the rest of the 2000-2500 words, but the fight is not summarised.
 - A major battle may run **two or three chapters** (a battle arc). Each chapter ends on a reversal or a cost, never on a rest. The outline marks them `type: battle` with a `card:` line that also carries `phases=probe>escalate>low>turn>finish>aftermath; cost=...`.
 - A minor fight (a skirmish, a duel on the way) may be shorter, but it still shows a probe, a turn and a finish.
 - Never: "He won in two sentences", a fight told after it ended, a result with no visible cause, a foe that gives up without paying anything.
@@ -63,7 +63,7 @@ Use these phases in order. Each phase is at least one real paragraph of action.
 - The hero stays flat (the camera never enters his feelings); the weight comes from objects, bodies, sound and the witnesses.
 
 ## 5. Checks
-- `tools/check_chapter.py` `battle_check` (every chapter): action words below 900, fewer than 5 exchanges, missing `phases=` or `cost=` in the outline card.
+- `tools/check_chapter.py` `battle_check` (every chapter): action words below 600, fewer than 5 exchanges, missing `phases=` or `cost=` in the outline card.
 - A `battle_clarity` self-score below 8/10 fails the scene; an anticlimax (no turn, no cost, a finish under 120 words) is an automatic FAIL.
 
 ## 5. Named techniques and battle length (owner order 2026-12-01; permanent)

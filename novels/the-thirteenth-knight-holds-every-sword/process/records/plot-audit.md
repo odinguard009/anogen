@@ -56,3 +56,61 @@ Coverage (numbers): arc 1 = 50 of 50 chapter lines re-read with the Read tool af
 | 50 | yes | none | none | - |
 
 Open items for the owner (canon-level, go to input/proposals.md before any change): Strent's exposure timing (he is exposed at 185 per secrets.md; ch 8 and ch 24 now show he holds the drain seal); the Ball security choice (kept open with doubled guards, world-lock 21b.5).
+
+## Arc 2 (ch 51-100), read on 2026-12-08 (one pass; open items marked)
+Coverage: 50 of 50 lines read and logged. Knowledge check S1/S2: open item for Felix (ch 88 Raiment ring, ch 99 relic) is a hint only and must stay one.
+
+| ch | read | hole | fix | files |
+|---|---|---|---|---|
+| 51 | yes | none | none | - |
+| 52 | yes | none | none | - |
+| 53 | yes | school signed a stone contract with no link to the cellar stone (ch 78) | school head signs; Strent as deputy (plant for 78, 21f) | arc-2 ch 53 |
+| 54 | yes | "which hall the parade will pass" copies Merrow's ch 20 line; parades pass streets | street | arc-2 ch 54 |
+| 55 | yes | none | none | - |
+| 56 | yes | none | none | - |
+| 57 | yes | "first use" of the mana orb repeats ch 3 (world duplicate) | registry assessment; world entry changed to a teacher's public line | arc-2 ch 57 |
+| 58 | yes | none | none | - |
+| 59 | yes | none | none | - |
+| 60 | yes | none | none | - |
+| 61 | yes | none | none | - |
+| 62 | yes | Lysette's mother sees the gap (plant for 82) | none; plant kept | - |
+| 63 | yes | none | none | - |
+| 64 | yes | none | none | - |
+| 65 | yes | none | none | - |
+| 66 | yes | none | none | - |
+| 67 | yes | none | none | - |
+| 68 | yes | none | none | - |
+| 69 | yes | none | none | - |
+| 70 | yes | police warrant on the page has no basis | warrant sworn from the Lanternhouse donor list | arc-2 ch 70 |
+| 71 | yes | none | none | - |
+| 72 | yes | none | none | - |
+| 73 | yes | none | none | - |
+| 74 | yes | none | none | - |
+| 75 | yes | none | none | - |
+| 76 | yes | none | none | - |
+| 77 | yes | none | none | - |
+| 78 | yes | cellar stone with no source | the contract of ch 53 (plant) | arc-2 ch 53 |
+| 79 | yes | none | none | - |
+| 80 | yes | Hald's Pillar identity: Eden tells no one (knowledge S2 holds) | none | - |
+| 81 | yes | none | none | - |
+| 82 | yes | none | none | - |
+| 83 | yes | trucks pass the parade checks with a forged stamp (contradicts 21f) | genuine passes issued to the Lanternhouse as supplier; bracket check misses the false bottom | arc-2 ch 83; world-lock 21g |
+| 84 | yes | none | none | - |
+| 85 | yes | none | none | - |
+| 86 | yes | none | none | - |
+| 87 | yes | none | none | - |
+| 88 | yes | Raiment loan shown to Felix (S2 risk: Felix may only suspect) | open: keep to a name shouted to the armor; no identity; check at the next read | - |
+| 89 | yes | none | none | - |
+| 90 | yes | none | none | - |
+| 91 | yes | none | none | - |
+| 92 | yes | none | none | - |
+| 93 | yes | none | none | - |
+| 94 | yes | emergency powers change a rule without world-lock; a sword drawn with no cause | scope in world-lock 21h; the attack has a cause and an outcome | arc-2 ch 94; world-lock 21h |
+| 95 | yes | none | none | - |
+| 96 | yes | "pays a fine" repeats ch 90 | second fine | arc-2 ch 96 |
+| 97 | yes | none | none | - |
+| 98 | yes | none | none | - |
+| 99 | yes | Felix keeps the relic: knowledge only as a keeper, not as a knower | none; check at the next read | - |
+| 100 | yes | none | none | - |
+
+Open after arc 2: Felix's knowledge at ch 88 and ch 99 (S2) to re-check when the Raiment rules are read in full; ch 80 Hald's identity is known to Eden only.

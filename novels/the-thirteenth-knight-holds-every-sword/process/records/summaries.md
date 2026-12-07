@@ -23,3 +23,10 @@ One `## Ch N - Title` block per chapter, replaced by tools/bk.py.
 - He uses [Umra] armor (first use), [Exa] from shadow with wing cover (first use), and a black opening in switchboard shadow to break the Veil's reach.
 - He draws [Inead] (first use, gold light, hum) for the final cut; dying Veil says "You smell of the deep dark."
 - Vesk confirms three tones not four; Eden finds call list with Rowan circled and receives Ysolde Wren's Form 13-B note.
+
+## Ch 4 Arms Class
+- hook: Lysette says "You are the calmest person I know. I think that's wrong."
+- Lunch: Seraphine teases Eden as "the sleeper" (old-friend tone), steals Felix's bread; Lysette bristles.
+- Arms class (Okoru): Lysette vs Seraphine bout (two short guns vs compact rotary-barrel gun in red hatbox) shows Seraphine closes gap; Rowan (riot shield + short sword) vs Clara ([Mora] close, [Renn] holstered).
+- Eden paired with Rowan and only blocks; stray practice-blade tip hits Lysette's shoulder; Eden's body reacts (cold stomach, two-second count/log) while he is late to ordinary mistakes.
+- Lysette notices the delayed-but-danger-fast reaction; Okoru watches Eden too long.

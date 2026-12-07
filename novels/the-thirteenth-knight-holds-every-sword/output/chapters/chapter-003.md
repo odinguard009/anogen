@@ -162,7 +162,7 @@ The Veil did not stop. It stepped in close and swung its free hand at Eden's fac
 
 Eden threw himself to the right.
 
-The bar struck the wall where he had been. Plaster burst out in a white cloud. He rolled across the cut wire and came up on one knee with the lance in both hands.
+The Veil bent, snatched the copper bar up from the floor, and swung it. The bar struck the wall where he had been. Plaster burst out in a white cloud. He rolled across the cut wire and came up on one knee with the lance in both hands.
 
 The Veil turned toward him. It stepped over the black opening without looking down.
 
@@ -190,7 +190,7 @@ The Veil stopped in the middle of the room, and its face came apart in the light
 
 Gold light opened beside his right hand. It was a line of light, bright enough to hurt. The line became a blade of gold motes that swarmed and turned. The grip was grey. The blade hummed one note in the dark.
 
-Eden stood up and stepped in. The Veil turned toward him, picked the copper bar up from the floor, and swung it down hard and fast. Eden pushed the bar aside with the blade, slid under its arm, and cut once, from the shoulder down to the desk.
+Eden stood up and stepped in. The Veil turned toward him, raised the copper bar, and swung it down hard and fast. Eden pushed the bar aside with the blade, slid under its arm, and cut once, from the shoulder down to the desk.
 
 The gold light went through the Veil like a lamp through glass. Its skin went clear for one breath. Under the glass there was a grey body, dry, like old paper that someone had soaked and dried again.
 

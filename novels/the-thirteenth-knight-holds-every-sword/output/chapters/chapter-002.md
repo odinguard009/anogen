@@ -8,7 +8,7 @@ The dream was waiting for him.
 
 It was the same flat field, but this time there was a board in it. The board was black and as tall as a door. It had white lines across it, and each line had a name. Someone had written his own name at the bottom, in chalk, and then rubbed it out.
 
-A voice spoke from the dark. It was warm and heavy, like a blanket on a cold night.
+A voice spoke from the dark. It felt like a blanket on a cold night.
 
 "You are late," the voice said. "You are always late, little one."
 
@@ -76,7 +76,7 @@ Eden knew Felix Ashgrove, his one friend in the school. He found him at the end 
 
 "Technically," said Eden.
 
-Felix looked up at that. His face stayed dry and flat, but one corner of his mouth moved.
+Felix looked up at that. His face stayed still, but one corner of his mouth moved.
 
 "Technically," Felix repeated. "Good. That is the answer I wanted. Nobody else in this building would say it."
 
@@ -126,7 +126,7 @@ Rowan came first. He was loud, as always, and his shirt was wet at the collar. T
 
 Clara came behind him. She carried her healer's satchel close to her side. Her dark-brown braid was low at her neck, and a few strands had come loose. Her hands were careful, as always, when she put the satchel on the bench.
 
-Both of them wore a small blue ribbon pinned to the collar. It was the Posting ribbon. It meant someone had already picked them for a duty outside the school.
+Both of them wore a blue ribbon pinned to the collar. It was the Posting ribbon. It meant someone had already picked them for a duty outside the school.
 
 Lysette came in last. She wore a red armband on her left arm, and she walked straight to the teacher's desk with the notebook open in her hand. She did not look at Rowan or Clara. She looked at Eden for one short second, and then she looked away.
 

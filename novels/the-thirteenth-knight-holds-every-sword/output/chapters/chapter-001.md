@@ -48,7 +48,7 @@ She made a small noise. It was not quite a laugh.
 
 "Rowan is loud," she said, to nobody. "He is always loud. He thinks loud is the same as kind."
 
-Eden knew Rowan from the training yard. Rowan was tall and broad, with sun-brown skin. He wore his old school coat like field gear, and he laughed before anyone else could.
+Eden knew Rowan from the training yard. Rowan had sun-brown skin. He wore his school coat like field gear, and he laughed before anyone else could.
 
 Eden did not say that. It was not his business to correct her.
 
@@ -312,7 +312,7 @@ Eden bent down and tied his shoe. He did it slowly, with both hands, pulling eac
 
 Lysette watched him do it. She did not say anything about the shoe.
 
-She walked to the roof door. It was iron, painted black, and its brass handle was worn bright in one spot, where many hands had pushed it open. She stopped there, one hand on the handle. She looked back at him over her shoulder.
+She walked to the roof door. It was iron, painted black, and its brass handle was worn in one spot, where many hands had pushed it open. She stopped there, one hand on the handle. She looked back at him over her shoulder.
 
 "Tomorrow you attend class," Lysette said. "I will see to it personally."
 

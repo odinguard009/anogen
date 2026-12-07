@@ -564,7 +564,7 @@ Lysette Hollen's voice cut through the rain.
 
 "Front and side! Move!"
 
-Captain Hollen stepped into the lantern light at the front door, silver hair pinned back, coat dark with rain.
+Commissioner Hollen stepped into the lantern light at the front door, silver hair pinned back, coat dark with rain.
 
 Police boots pounded past the corner.
 
@@ -592,7 +592,7 @@ Inside, the watchman shouted back.
 
 The front door chain rattled.
 
-Captain Hollen's team pushed in from the other side.
+Commissioner Hollen's team pushed in from the other side.
 
 Voices rose in the warehouse.
 

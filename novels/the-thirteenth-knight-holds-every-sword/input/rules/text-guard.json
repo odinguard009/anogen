@@ -1,0 +1,49 @@
+{
+ "_kind": "RULE",
+ "_about": "Machine rules for tools/cast_check.py, rhythm_check.py and calendar_check.py (owner order 2026-12-07 after the audit of chapters 1-80). enforce_from = first chapter where a hit is an ERROR; older chapters only WARN (known debt until rewritten on the owner's order). forbidden = wrong names, titles, weapons, eyes (canon: bible/characters.md, kits.md, appearance.md). characters = N13 describe-once ledger: look terms may appear only in the chapter of first mention, unless the outline line says look-change: id.",
+ "enforce_from": 87,
+ "unknown_min_hits": 2,
+ "known_extra": ["Two", "Pass"],
+ "forbidden": [
+  {"id": "valerius-name", "pattern": "Valerius (Kade|Argent|Argentine)\\b|\\bKade\\b", "ignore_case": false, "why": "he is Crown Prince Valerius Aurenmark"},
+  {"id": "clara-name", "pattern": "\\b(Clara|Miss) Morn\\b|\\bMorn\\b", "ignore_case": false, "why": "she is Clara Belmont"},
+  {"id": "rowan-name", "pattern": "\\bRowan Hale\\b|\\bHale\\b", "ignore_case": false, "why": "he is Rowan Tallis"},
+  {"id": "felix-name", "pattern": "\\bAsh(ford|croft)\\b", "why": "he is Felix Ashgrove"},
+  {"id": "seraphine-title", "pattern": "Crown Princess", "why": "she is Princess Seraphine Aurenmark; the Crown Prince is Valerius"},
+  {"id": "hollen-title", "pattern": "Captain (Lysette |Beatrix )?Hollen\\b", "why": "Lysette is a cadet; her mother is Commissioner Beatrix Hollen (kits.md)"},
+  {"id": "felix-weapon", "pattern": "Felix[^.\\n]{0,60}\\b(bow|crossbow|arrows?)\\b", "why": "Felix carries the mana-lock rifle [Nera], his skill Long Trail curves a rifle slug (kits.md); nobody in this world shoots arrows"},
+  {"id": "eden-eyes", "pattern": "\\bdark-eyed\\b", "why": "Eden's eyes are gold (the Argentine mark); for other people name the colour"},
+  {"id": "place-names", "pattern": "\\b(Estervale|Solmere)\\b", "why": "not in the glossary; the capital is Solmarch"},
+  {"id": "pell-family", "pattern": "\\b(Sgt\\.?|Sergeant|Instructor) Pell\\b", "why": "Pell is Minister Pell; the Year Six student is Pellan"},
+  {"id": "witness", "pattern": "Witness lens", "why": "Lysette's tenet is [Witness]; her signature is [Citation]"},
+  {"id": "spelling", "pattern": "\\bFourty\\b", "why": "forty"},
+  {"id": "curly-apostrophe", "pattern": "’", "why": "use the straight apostrophe like the other chapters"},
+  {"id": "broken-possessive", "pattern": ",\\s*'s\\b", "why": "broken possessive (a tag was inserted before 's)"},
+  {"id": "corentin-alive", "pattern": "Corentin (is|was) (alive|still alive|waiting)", "why": "Corentin became a Veil and was killed by Eden (PR 110)"}
+ ],
+ "characters": [
+  {"id": "eden", "names": "Eden", "look": "black-brown hair|dark hair|gold(?:en)? eyes?|gold-eyed|slim in (?:his|the) coat", "first_max": 3},
+  {"id": "lysette", "names": "Lysette", "look": "silver hair|silver braid|thin braid|blue-violet|gold hoop|washed-out skin|shadowed (?:lower )?lids", "first_max": 3},
+  {"id": "rowan", "names": "Rowan", "look": "light-brown hair|sun-brown(?:ed)?|warm brown eyes|open grin", "first_max": 3},
+  {"id": "clara", "names": "Clara", "look": "low braid|hazel|round (?:soft )?face|warm brown skin", "first_max": 3},
+  {"id": "felix", "names": "Felix", "look": "grey-green eyes|narrow shoulders|dark messy hair|messy dark hair|lean build", "first_max": 3},
+  {"id": "valerius", "names": "Valerius", "look": "pale-gold hair|sharp jaw|blue eyes|polished uniform", "first_max": 3},
+  {"id": "seraphine", "names": "Seraphine", "look": "pale-gold hair|bright eyes|golden hair", "first_max": 3},
+  {"id": "okoru", "names": "Okoru", "look": "cropped black hair|dark skin|scarred (?:brow|knuckles)", "first_max": 3},
+  {"id": "ysolde", "names": "Ysolde", "look": "pinned[- ]back|grey eyes|pale,? tired|neat plain coat", "first_max": 3},
+  {"id": "hildegard", "names": "Hildegard|Ostwald", "look": "iron-grey|clouded eye|half-blind", "first_max": 3},
+  {"id": "aldous", "names": "Aldous", "look": "grey temples|gold eyes", "first_max": 3},
+  {"id": "strent", "names": "Strent", "look": "grey-brown hair|mild (?:brown )?eyes", "first_max": 3},
+  {"id": "kell", "names": "Kell", "look": "slicked[- ]back|clean-shaven", "first_max": 3},
+  {"id": "halberg", "names": "Halberg", "look": "brushed-back|cold pale", "first_max": 3}
+ ],
+ "rhythm": {
+  "enforce_from": 87,
+  "short_para_words": 6,
+  "short_para_ratio_max": 0.55,
+  "min_words_warn": 2050,
+  "loop_ngram": 5,
+  "loop_repeat_max": 3,
+  "tics": {"count": 8, "counted": 4, "obviously": 1, "later": 6, "that's not an answer": 1}
+ }
+}

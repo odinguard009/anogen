@@ -22,7 +22,7 @@ Felix leaned against the post beside Eden, narrow-shouldered and quick-eyed unde
 
 They had heard him practice that speech in his room last night. It had been worse then.
 
-On the far side of the ring, Crown Princess Seraphine Aurenmark sat with her pale-gold hair tied by a red ribbon. A red notebook lay open on her knees. She watched Rowan with bright blue eyes and wrote something down.
+On the far side of the ring, Princess Seraphine Aurenmark, twin of Crown Prince Valerius Aurenmark, sat with a red notebook open on her knees. She watched Rowan and wrote something down, then crossed it out and wrote a shorter line beneath.
 
 Rowan saw her.
 

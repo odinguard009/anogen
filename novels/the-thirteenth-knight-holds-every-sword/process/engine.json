@@ -1,60 +1,60 @@
 {
-  "arcs": {
-    "1": {
-      "start": 1,
-      "end": 50,
-      "name": "The Rooftop",
-      "max": 50,
-      "status": "planned"
-    },
-    "2": {
-      "start": 51,
-      "end": 100,
-      "name": "Lanterns and Ledgers",
-      "max": 50,
-      "status": "planned"
-    },
-    "3": {
-      "start": 101,
-      "end": 150,
-      "name": "",
-      "max": 50,
-      "status": "planned"
-    },
-    "4": {
-      "start": 151,
-      "end": 200,
-      "name": "Argentine",
-      "max": 50,
-      "status": "planned"
-    },
-    "5": {
-      "start": 201,
-      "end": 250,
-      "name": "The Teeth",
-      "max": 50,
-      "status": "planned"
-    }
+ "arcs": {
+  "1": {
+   "start": 1,
+   "end": 50,
+   "name": "The Rooftop",
+   "max": 50,
+   "status": "complete"
   },
-  "batch": {
-    "mode": "n",
-    "target": 50,
-    "arc": null,
-    "max": null,
-    "start_chapter": 1,
-    "status": "running",
-    "stop_reason": ""
+  "2": {
+   "start": 51,
+   "end": 100,
+   "name": "Lanterns and Ledgers",
+   "max": 50,
+   "status": "writing"
   },
-  "hold": {
-    "active": false,
-    "reason": "",
-    "since": ""
+  "3": {
+   "start": 101,
+   "end": 150,
+   "name": "",
+   "max": 50,
+   "status": "planned"
   },
-  "quality_gate": {
-    "strict": true,
-    "min_words": 2000,
-    "max_words": 2500
+  "4": {
+   "start": 151,
+   "end": 200,
+   "name": "Argentine",
+   "max": 50,
+   "status": "planned"
   },
-  "next_chapter": 1,
-  "reason": "clean arc-1 rewrite from ch1 (owner order)"
+  "5": {
+   "start": 201,
+   "end": 250,
+   "name": "The Teeth",
+   "max": 50,
+   "status": "planned"
+  }
+ },
+ "batch": {
+  "mode": "n",
+  "target": 50,
+  "arc": null,
+  "max": null,
+  "start_chapter": 1,
+  "status": "done",
+  "stop_reason": "batch complete (86/50)"
+ },
+ "hold": {
+  "active": false,
+  "reason": "",
+  "since": ""
+ },
+ "quality_gate": {
+  "strict": true,
+  "min_words": 2000,
+  "max_words": 2500
+ },
+ "next_chapter": 87,
+ "reason": "arc 2 in progress (ch 1-86 written, arc 1 complete); no batch running; sync fixed 2026-12-07"
 }

@@ -10,7 +10,7 @@ The house had three floors, a locked front door, and two guards at the corners. 
 
 Eden had watched the house for two evenings. The guards changed at the second bell and the fifth. The lamp went out at midnight. A woman with a red scarf came out at ten and did not come back.
 
-Ysolde, dark hair pinned back, coat neat,'s information had been exact. This was the cell's planning house. The Ball plan was inside.
+Ysolde's information had been exact. This was the cell's planning house. The Ball plan was inside.
 
 Eden crossed the street.
 

@@ -325,7 +325,7 @@ He went in through the south gate and up the stairs to his dormitory, and he was
 
 The dormitory was empty. The other students were still away. His bed was made, the blanket folded, the pillow straight. He set his bag down and sat on the edge of the bed.
 
-On the desk was a note in Lysette, silver-haired and sharp-eyed,'s hand.
+On the desk was a note in Lysette's hand.
 
 *Committee rounds resumed Monday. Attendance warrant outstanding. Bring your timetable.*
 

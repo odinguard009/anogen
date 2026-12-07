@@ -194,7 +194,7 @@ A warning too early became a body.
 
 He looked at the folded paper on the desk.
 
-"Captain Hollen wants the pieces," he said.
+"Commissioner Hollen wants the pieces," he said.
 
 "She wants order," Ysolde said. "Her mother wants the same thing. They do not always mean the same order."
 
@@ -308,7 +308,7 @@ She folded the report.
 
 She did not seal it yet.
 
-"Captain Elayne Hollen, Lysette Hollen's mother, came to see me," she said.
+"Commissioner Beatrix Hollen, Lysette Hollen's mother, came to see me," she said.
 
 Eden looked up.
 
@@ -504,7 +504,7 @@ It meant Lysette would be there.
 
 It also meant her mother would.
 
-Captain Elayne Hollen was not a woman who missed much.
+Commissioner Beatrix Hollen was not a woman who missed much.
 
 She had seen the crowd turn.
 
@@ -666,7 +666,7 @@ Also true.
 
 Eden looked at the stone step.
 
-Captain Elayne Hollen wanted duty.
+Commissioner Beatrix Hollen wanted duty.
 
 She wanted her house clean.
 

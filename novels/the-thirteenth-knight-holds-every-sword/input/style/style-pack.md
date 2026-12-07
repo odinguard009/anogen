@@ -13,7 +13,7 @@ Read this file before any other style file. If another file disagrees with this 
 - Sentences are mostly 6-12 words. Add very short ones (2-5 words) for impact. One longer sentence (up to 20 words) is fine to explain one idea. Never join many ideas with commas to make a giant sentence. Never cut a sentence in the middle.
 - A line of silence or a pause may be "..." on its own line.
 - SCENE SETTING (owner orders 2026-12-01): in the first 3 sentences of every scene say where, when (day or hour), the light or weather, and who is there. Then go to action or dialogue. KEEP the description: the reader must always see the place, the time, the light, the objects and the people (one concrete detail each at first sight: size, material, colour, position). Never cut description to save words and never convert it into a summary. No tour of wonders: one plain detail at a time.
-- PHYSICAL ANCHORS (owner order 2026-12-06): every recurring character keeps a stable look from bible/characters.md and bible/appearance.md (hair, eyes, face, build/proportion, posture, one distinguishing detail). On each chapter appearance give a quick visible cue in motion (hair falling, shoulders straight, scarred hand, braid, coat, height). Do not leave characters as names only. Important scene objects need a concrete material/shape/condition detail.
+- PHYSICAL ANCHORS (owner order 2026-12-07, replaces 2026-12-06): a recurring character, an important object or a place is described ONCE, at its first mention in the novel, from bible/characters.md, bible/appearance.md and bible/kits.md, in motion, 1-2 cues. After that the look is never repeated (no hair/eye/build tag on a name, no epithet, no cue in a dialogue tag). Describe again only when the look changes or a reveal shows a hidden trait for the first time. Never leave a first appearance as a bare name.
 
 ## 3. Feelings and tells
 - Show a feeling with one clear body tell or action: mouth shut, eyes wide, a hand on a sword, a step back, a laugh that stopped. The reader should never have to guess who feels what.
@@ -67,7 +67,7 @@ Read this file before any other style file. If another file disagrees with this 
 - Simple words still win. Describe the look with plain nouns and verbs. Do not stack adjectives. One picture per sentence.
 
 ## 10. Descriptive quality checklist (every chapter; no info dump)
-- Character present = visible cue. When a named recurring character appears, show at least one physical cue from `input/bible/appearance.md` (hair/eyes/face/build/posture/distinguishing detail) through action, not a list.
+- First mention = one visible cue. When a recurring character, object or place appears for the FIRST time in the novel, show 1-2 physical cues from `input/bible/appearance.md` (hair/eyes/face/build/posture/distinguishing detail) through action, not a list. On every later appearance do not describe the look again; use action, voice, gesture and dialogue instead. Re-describe only for a look change or a first-time reveal.
 - Objects/places feel real. Give important objects and rooms one concrete detail (material, condition, sound, smell, temperature, weight, color, wear). Example: "a brass mana lamp, its glass chimney smudged with soot."
 - Subject + action clarity. Avoid vague "it/there" chains. Name who acts, what they touch, and what changes.
 - Sensory spread. Across the chapter include small sensory details (sound, texture, smell, light, temperature) where natural.

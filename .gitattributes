@@ -1,0 +1,5 @@
+# Text files are LF in the repository and in every checkout: the tools split paragraphs on blank lines and the style lock hashes LF text.
+* text=auto eol=lf
+*.epub binary
+*.docx binary
+*.pdf binary

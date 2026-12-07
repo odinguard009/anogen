@@ -26,15 +26,15 @@ It was almost funny.
 
 Not enough to laugh.
 
-The watchman inside the warehouse kept shouting. Boots pounded on stone. A chair fell. Captain Hollen's voice cut through it.
+The watchman inside the warehouse kept shouting. Boots pounded on stone. A chair fell. Commissioner Hollen's voice cut through it.
 
 "City police! Drop the hook!"
 
 The watchman swung the hook at the first officer. The officer dodged and grabbed the man's arm. The watchman pushed him back. A second officer lunged in.
 
-The watchman kicked him. The officer fell against a crate. Captain Hollen stepped through the front door. She struck the hook with her baton.
+The watchman kicked him. The officer fell against a crate. Commissioner Hollen stepped through the front door. She struck the hook with her baton.
 
-The hook fell and slid. The watchman grabbed a crate lid and threw it. Captain Hollen blocked it.
+The hook fell and slid. The watchman grabbed a crate lid and threw it. Commissioner Hollen blocked it.
 
 The lid broke on her arm.
 
@@ -82,13 +82,13 @@ Two police officers pushed in from the front.
 
 One held a lantern. One held a short club.
 
-Behind them came Captain Lysette Hollen, silver hair pinned back, coat dark with rain.
+Behind them came Commissioner Beatrix Hollen, Lysette Hollen's mother, coat dark with rain.
 
 The watchman with the grey seam stood near the fallen hook.
 
 "I didn't open it!" he shouted.
 
-"Then who did?" Captain Hollen said.
+"Then who did?" Commissioner Hollen said.
 
 "The dark!"
 
@@ -106,7 +106,7 @@ The lantern swung. Light hit the stair edge.
 
 It missed Eden's boots by a hand.
 
-Captain Hollen pointed.
+Commissioner Hollen pointed.
 
 "Search the floor. Crates first."
 
@@ -132,13 +132,13 @@ The watchman dodged and grabbed the officer's coat. He pushed the officer into a
 
 The officer fell back and dropped the club. The watchman lunged past him and ran. The first officer grabbed his arm. The watchman turned and hit him.
 
-He pulled free and shoved the officer down. Captain Hollen stepped in and swung her baton. The watchman blocked with his arm and fell back. He kicked a crate toward her.
+He pulled free and shoved the officer down. Commissioner Hollen stepped in and swung her baton. The watchman blocked with his arm and fell back. He kicked a crate toward her.
 
-Captain Hollen jumped aside. The watchman turned and ran for the side door. The second officer jumped up and grabbed his coat. The watchman pulled hard and struck the man's hand.
+Commissioner Hollen jumped aside. The watchman turned and ran for the side door. The second officer jumped up and grabbed his coat. The watchman pulled hard and struck the man's hand.
 
 The officer fell and slid across the floor. The watchman hit the door bar and pushed.
 
-Captain Hollen shouted, "Stop him!"
+Commissioner Hollen shouted, "Stop him!"
 
 Eden moved under the stair.
 
@@ -160,7 +160,7 @@ A clerk came in from the front with a box of papers.
 
 "Captain, the back room is locked," he said.
 
-"Then break it," Captain Hollen said.
+"Then break it," Commissioner Hollen said.
 
 The clerk stepped back. His boot hit the crate the watchman had kicked.
 
@@ -176,7 +176,7 @@ He dropped the papers and fell back. The flash hit his hand.
 
 Smoke curled up.
 
-Captain Hollen grabbed him and pulled him down.
+Commissioner Hollen grabbed him and pulled him down.
 
 "Water!" she shouted.
 
@@ -214,7 +214,7 @@ One sound would bring the lantern back.
 
 The clerk's breathing came rough from the floor.
 
-Captain Hollen spoke low to him.
+Commissioner Hollen spoke low to him.
 
 Eden could not hear the words.
 
@@ -230,7 +230,7 @@ And now the police had seen it too.
 
 The clerk clutched his hand.
 
-Captain Hollen tore cloth and wrapped it.
+Commissioner Hollen tore cloth and wrapped it.
 
 "Don't touch the stones," she snapped.
 
@@ -242,7 +242,7 @@ Outside, Felix saw him burst out.
 
 The watchman ran into the lane.
 
-Felix lifted his bow.
+Felix lifted [Nera].
 
 He had one clean shot.
 
@@ -256,27 +256,27 @@ It held.
 
 It was [Long Trail].
 
-Felix loosed.
+Felix fired.
 
-The arrow flew wide.
+The slug flew wide.
 
 It struck the wall. Then it turned. It slid through the air and followed the Trail around the corner. The watchman heard it and turned.
 
-He dodged left. The arrow turned with him. He jumped over a crate. The arrow dropped and climbed.
+He dodged left. The slug turned with him. He jumped over a crate. The slug dropped and climbed.
 
-The watchman ran harder. He grabbed a door handle and pulled. The arrow caught his leg and drove him into a wooden post. He screamed and fell.
+The watchman ran harder. He grabbed a door handle and pulled. The slug caught his leg and drove him into a wooden post. He screamed and fell.
 
 Felix froze.
 
 "I did not mean the post," he whispered.
 
-The watchman grabbed the shaft and pulled. He kicked at the post.
+The watchman clawed at the line of light that pinned his coat to the post. He kicked at the post.
 
-The arrow held.
+The line held.
 
 He swung at a passing officer. The officer blocked and struck his arm. Another officer ran in and grabbed his shoulder. The watchman pushed him back.
 
-A third officer lunged and caught his legs. The watchman kicked and hit the man's helmet. Captain Hollen ran out and swung her baton. She struck the watchman's wrist.
+A third officer lunged and caught his legs. The watchman kicked and hit the man's helmet. Commissioner Hollen ran out and swung her baton. She struck the watchman's wrist.
 
 He dropped his fist. The officers grabbed him and held him down.
 
@@ -360,13 +360,13 @@ Eden turned and ran to the stair shadow. He slid low and grabbed the floor. Anot
 
 The officer swung a lantern. Eden dodged the glass. The lantern hit the wall and broke. Oil splashed on stone.
 
-Captain Hollen shouted.
+Commissioner Hollen shouted.
 
 "Back! Back!"
 
 The officers jumped away from the oil. Eden used the shout and grabbed one more pouch. He pulled it loose and ran to the dark stair. He slid through the black opening.
 
-Captain Hollen shouted from the front.
+Commissioner Hollen shouted from the front.
 
 "Leave that! Get the runner!" 
 
@@ -376,7 +376,7 @@ He looked once.
 
 The clerk sat on the floor, hand wrapped.
 
-Captain Hollen stood over the broken crate.
+Commissioner Hollen stood over the broken crate.
 
 Her face was hard.
 
@@ -386,7 +386,7 @@ The officer looked around.
 
 "How?"
 
-Captain Hollen stared at the dark under the stair.
+Commissioner Hollen stared at the dark under the stair.
 
 Eden held still.
 
@@ -398,13 +398,13 @@ Then another shout came from outside.
 
 "Captain! The runner has a graft seam!"
 
-Captain Hollen turned. She ran for the door. Eden slid through the black opening.
+Commissioner Hollen turned. She ran for the door. Eden slid through the black opening.
 
 He came out in the alley beside Felix.
 
 Felix was white.
 
-"The arrow turned," Felix said.
+"The slug turned," Felix said.
 
 "I saw."
 
@@ -416,9 +416,9 @@ Eden grabbed the last crate. Felix grabbed the other. They pulled both into the 
 
 Behind them police voices filled the street.
 
-Captain Hollen's voice rose above them.
+Commissioner Hollen's voice rose above them.
 
-"Bring him in. And bring that arrow."
+"Bring him in. And dig that slug out of the post."
 
 Eden and Felix dragged the crates into the dark.
 
@@ -426,13 +426,13 @@ No one saw them.
 
 No one looked.
 
-Behind them, Captain Hollen's team pulled the watchman up by the post. One officer cut the arrow free.
+Behind them, Commissioner Hollen's team pulled the watchman up by the post. One officer cut the line of light free.
 
 Another rolled the man's sleeve back.
 
 Eden saw it from the lane edge.
 
-Under the skin of the runner's arm, where the arrow had torn cloth away, there was no plain wound.
+Under the skin of the runner's arm, where the slug had torn cloth away, there was no plain wound.
 
 There was a grey seam.
 
@@ -446,7 +446,7 @@ Inside the arm.
 
 The lantern light made it look pale and wrong.
 
-Captain Hollen leaned in.
+Commissioner Hollen leaned in.
 
 She said something Eden could not hear.
 
@@ -456,7 +456,7 @@ His head fell to one side.
 
 For a moment no one spoke.
 
-Then Captain Hollen stepped back and gave an order.
+Then Commissioner Hollen stepped back and gave an order.
 
 Two officers lifted the body.
 

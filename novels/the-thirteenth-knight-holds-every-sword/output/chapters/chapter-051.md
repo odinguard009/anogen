@@ -2,7 +2,7 @@
 
 > "A school is a place where people pretend the world outside is smaller." - dorm notice board
 
-The train back to Estervale smelled of wet wool and hot metal.
+The train back to Solmarch smelled of wet wool and hot metal.
 
 Eden, his dark-brown hair neat and his coat buttoned, sat by the window with his bag at his feet and watched the south wall country slide away. The fields were brown after winter. The road beside the rail line was full of lorries and repair crews, their mana lamps still on in the morning fog.
 

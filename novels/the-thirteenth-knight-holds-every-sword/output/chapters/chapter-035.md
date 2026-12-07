@@ -43,7 +43,7 @@ Behind him, Felix looked at the crate with real pain.
 
 "That too."
 
-Ysolde, dark hair pinned back, coat neat,'s courier arrived at noon.
+Ysolde's courier arrived at noon.
 
 The courier was a thin young woman in a grey coat with a satchel full of forms. She found Okoru by the tower and spoke in a clear, cold voice.
 

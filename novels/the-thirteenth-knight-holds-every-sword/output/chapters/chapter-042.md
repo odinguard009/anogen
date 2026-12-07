@@ -34,11 +34,11 @@ It was Eden's voice.
 
 The sergeant made a mark.
 
-"Rowan Hale!"
+"Rowan Tallis!"
 
 "Present," Rowan said from the line.
 
-"Clara Morn!"
+"Clara Belmont!"
 
 "Present."
 

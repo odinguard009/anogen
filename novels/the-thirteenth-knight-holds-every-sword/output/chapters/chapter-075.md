@@ -28,7 +28,7 @@ A lock left whole.
 
 No one saw the shooter.
 
-So Eden came to the one place in Solmere where roofs looked down on everything and no one asked why.
+So Eden came to the one place in Solmarch where roofs looked down on everything and no one asked why.
 
 The docks.
 

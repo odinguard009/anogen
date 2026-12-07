@@ -76,7 +76,7 @@ Pell's mouth opened, then closed.
 
 Halberg saved him.
 
-"Young Kade asks good questions," Halberg said pleasantly. "That is why we invited him."
+"His Highness asks good questions," Halberg said pleasantly. "That is why we invited him."
 
 Valerius did not feel invited.
 

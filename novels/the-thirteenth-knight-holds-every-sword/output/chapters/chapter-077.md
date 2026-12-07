@@ -596,7 +596,7 @@ Dull work.
 
 Footwork. Guard. Turn. Again.
 
-Instructor Pell shouted until his voice went rough.
+Okoru shouted until his voice went rough.
 
 Rowan did well because Rowan always did well when the task was simple.
 

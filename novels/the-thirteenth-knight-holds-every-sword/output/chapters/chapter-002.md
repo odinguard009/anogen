@@ -278,7 +278,7 @@ Felix leaned back in his chair.
 
 Brandmeier heard him.
 
-"Mr. Ashford?"
+"Mr. Ashgrove?"
 
 Felix smiled. "I said thank you for the lesson."
 

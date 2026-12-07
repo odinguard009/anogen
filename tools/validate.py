@@ -144,6 +144,18 @@ def check(lo, hi):
     import setting_audit
     for level, where, msg in setting_audit.check():
         add(level, where, msg)
+    # canon text guards (cast/N13, rhythm/duplicates, calendar/hooks): ERROR only for chapters from the novel's enforce_from; older findings are one INFO line each
+    import cast_check
+    import rhythm_check
+    import calendar_check
+    for label, mod in (("cast_check", cast_check), ("rhythm_check", rhythm_check), ("calendar_check", calendar_check)):
+        res = mod.check(lo, hi)
+        for level, n, msg in res:
+            if level == "ERROR":
+                add("ERROR", f"ch {n}", f"{label}: {msg}")
+        old = sum(1 for r in res if r[0] == "WARNING")
+        if old:
+            add("INFO", label, f"{old} known finding(s) in chapters before enforce_from (python3 tools/{label}.py --summary)")
     known = canon_tokens()
     seen = Counter()
     for n, raw in texts.items():

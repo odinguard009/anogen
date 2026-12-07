@@ -170,7 +170,7 @@ The call list lay under the board. Eden picked it up and read it once.
 
 Five names from Hallowcrest's fifth year.
 
-Rowan, broad-shouldered and sun-brown,'s name was circled twice.
+Rowan's name was circled twice.
 
 A note in the margin was in the hand of Ysolde, whose notes he knew from the Vigil: *Form 13-B*.
 

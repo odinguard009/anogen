@@ -161,7 +161,7 @@ He pulled the lance back.
 
 The east door opened.
 
-Valerius Argent stood in the doorway with a Guard pistol in his hand. His coat was torn. Behind him, guards poured into the hall. Lysette was at the door too, and a police officer with a lantern.
+Crown Prince Valerius Aurenmark stood in the doorway with a Guard pistol in his hand. His coat was torn. Behind him, guards poured into the hall. Lysette was at the door too, and a police officer with a lantern.
 
 Valerius saw Eden. The smoke was thin now. The gold glint had faded. Eden was a dark shape in black armor, with the lance in his hand.
 
@@ -174,7 +174,7 @@ Valerius, neat-haired and rigid-backed, did not lower the pistol.
 
 Eden turned and walked to the roof door. The guards moved aside. No one tried to stop him. The black armor went up the stair, and the smoke closed behind it.
 
-In the hall, Count Merrow stood among the hostages with his cane in one hand. He was not looking at the door. He was looking at the Ostrevaal hanging on the east wall, which had survived the night without a scratch.
+In the hall, Count Merrow stood among the hostages with his cane in one hand. He was not looking at the door. He was looking at the Ostrevaal banner hanging on the east wall, which had survived the night without a scratch.
 
 "Remarkable work," Merrow said to no one.
 

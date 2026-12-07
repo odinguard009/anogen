@@ -12,7 +12,7 @@ Her mother's hand.
 
 Neat. Sharp. No wasted lines.
 
-*Captain Lysette Hollen,*
+*Lysette Maren Hollen,*
 
 *The task force needs a young officer who knows the school routes, the docks, and the warehouse quarter. Your name has been put forward. I expect you to accept.*
 
@@ -20,7 +20,7 @@ Neat. Sharp. No wasted lines.
 
 *Do not make me ask twice.*
 
-*Captain Elayne Hollen*
+*Commissioner Beatrix Hollen*
 
 Lysette folded the letter.
 
@@ -303,7 +303,7 @@ The paper was thick and expensive.
 
 Of course it was.
 
-Captain Elayne Hollen never used cheap paper for orders.
+Commissioner Beatrix Hollen never used cheap paper for orders.
 
 Lysette read the last line again.
 

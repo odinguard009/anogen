@@ -148,7 +148,7 @@ Lysette, her silver braid slipping over one shoulder, came to the table with her
 
 Lysette sat down. She did not open her book. That was the second unusual thing about the morning.
 
-"Valerius, straight-backed with neat pale-gold hair,'s father," she said. "What does he know?"
+"Valerius's father," she said. "What does he know?"
 
 Eden looked at her.
 

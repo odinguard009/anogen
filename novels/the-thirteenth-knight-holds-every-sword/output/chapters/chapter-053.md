@@ -74,7 +74,7 @@ Everyone knew it.
 
 The instructor paired them up anyway.
 
-"Miss Morn," she said. "Demonstration."
+"Miss Belmont," she said. "Demonstration."
 
 Clara stepped forward.
 
@@ -136,7 +136,7 @@ Lysette gave her a look that could have stopped traffic.
 
 Clara closed her mouth.
 
-The instructor sighed. "Miss Morn, sit out the rest."
+The instructor sighed. "Clara Belmont, sit out the rest."
 
 Clara nodded.
 
@@ -366,7 +366,7 @@ He coughed into his sleeve and said, "That does not count."
 
 "It counts," Seraphine said.
 
-"Fourty-nine," Felix muttered.
+"Forty-nine," Felix muttered.
 
 "Fifty," Seraphine corrected.
 

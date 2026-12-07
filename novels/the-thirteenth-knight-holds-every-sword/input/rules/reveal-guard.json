@@ -225,6 +225,16 @@
    "grandfathered": []
   },
   {
+   "id": "void_heir_reading",
+   "secret": "Eden's true reading is [Void Heir]; it is a hidden third line on the register, never said aloud (glossary: never said aloud; reveal ch 175)",
+   "first_allowed": 175,
+   "patterns": [
+    "\\[Void Heir\\]",
+    "\\bVoid Heir\\b"
+   ],
+   "grandfathered": [36, 49]
+  },
+  {
    "id": "kept_weapons",
    "secret": "Five Vault weapons from the Long Day rest in the shadows of Eden's friends by his choice",
    "first_allowed": 786,

@@ -160,7 +160,7 @@ He did not know if that was true.
 
 He said it anyway.
 
-Eden, his dark-eyed gaze flat, stood up and looked back at the barracks.
+Eden, his gaze flat, stood up and looked back at the barracks.
 
 The fire was eating the east wall now.
 

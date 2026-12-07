@@ -72,7 +72,7 @@ Eden spoke one word, quietly.
 
 The shadow under the board rose into a shape the size of a dining table. Then it was a hole, a black opening in the floor with no bottom that Eden could see.
 
-**[Door]** The black opening breathed cold air up into the room.
+**[Vacuss Door]** The black opening breathed cold air up into the room.
 
 The Veil stopped. For the first time, its grey eyes showed something like doubt.
 

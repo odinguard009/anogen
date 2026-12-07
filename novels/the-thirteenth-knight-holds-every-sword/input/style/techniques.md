@@ -243,3 +243,8 @@ FORCED: Seraphine: "I have a joke about a hat!" Felix: "Oh, no." Seraphine: "Why
 NATURAL: Seraphine: "My hat is missing a button." Felix: "It has never had one. That is what you said last year." She put the hat on anyway, a little crooked, and kept walking.
 FORCED: The Duke bellowed a ballad about a nap, and the whole staff applauded, and Greta laughed until she cried.
 NATURAL: The Duke began to sing. Greta put the ladle down on the table, very hard, and the song stopped halfway through a line.
+
+- ch 3 first use [Door]: Eden says one word ("Open.") and the cut-cable shadow under the board becomes a black opening in the floor that breathes cold air. Reader sees: a hole with no bottom.
+- ch 3 first use [Umra]: "Umra," one flash of black light, one hard sound; black plates over arms, chest, legs; gold seams; white thread where the face would be; cloak. Cost: Chill in the left hand (Umra has no Tolls).
+- ch 3 first use [Exa]: the lance rises from his own shadow; two black wings meet in one pointed oval in front of him; one tap on the ring folds them back. Never a shield, never a case.
+- ch 3 first use [Inead]: "Inead" is said; a line of gold light becomes a blade of gold motes; one cut shows the Veil's grey body under its glass skin.

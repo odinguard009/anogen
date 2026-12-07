@@ -43,3 +43,5 @@ Old chapters are archived; these are the traps they fell into. Each is a rule un
 - Golden Lightning / [Gold Bolt]: fast lightning projectile from [Inead]; 2-minute charge after each use; use often when ranged pressure fits.
 - Eden aliases abroad: Black Reaper / Golden Sword.
 - Eden often uses opened Pillars/Void knights for mission obstacles (commander style), not always group fights.
+- ch 3: Vesk (a Pillar, shadow form) and the Vigil know Eden fought the Veil at the Solmarch exchange; Vesk says the mana orb gave three tones, not four. Eden alone heard the faint fourth tone.
+- ch 3: Ysolde Lisle (note signed Y.L.) knows the Vigil acted at the exchange and asks for Form 13-B, sealed. Rowan's name is circled on the call list; Lysette and the Committee do not know this yet on the page.

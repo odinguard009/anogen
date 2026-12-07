@@ -81,7 +81,7 @@ Nobody announces a Veil, a graft or a general in public. The Crown Register writ
 #### Three ways a spirit beast is used (Eidolon-style)
 
 1. **Mount or carry.** The spirit is ridden or carries its knight, Goten-style. Rideable, like a horse or a panther. Some carry gear for their knight (Felix's panther carries his rifle).
-2. **Layer.** The spirit folds over its knight and becomes an extra armor layer, Varikion-style. The layer is put on in one beat, like the armor (bible/equipment.md). Each spirit's layer has its own corak.
+2. **Layer.** The spirit folds over its knight and becomes an extra armor layer, Varikion-style. The layer is put on in one beat, like the armor (bible/equipment.md). Each spirit's layer has its own pattern.
 3. **Transform.** The spirit changes into a vehicle, a weapon, or a tool, in the manner of Final Fantasy Eidolons. A spirit has at most TWO transform modes plus its base animal form.
 
 **When they come.** A spirit is called only when it is needed. It is never always present with its knight, and it never appears only in titan fights. It can come alone (a path heard, a scout run), together with the armor, or in a combined form. The decision is made by the knight in the scene, and the card for the chapter says which.

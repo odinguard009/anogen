@@ -111,8 +111,8 @@ Note: Witness first use moved from planned ch 13 to ch 11 because the outline's 
 - Marksman (Felix's job, rifle [Nera]) | ch 6 and ch 8 | described: yes (scope, bolt feather, one shot per breath) | limit shown: no
 
 #### First uses planned, revision of the archived draft (NOT on the page)
-- **[Sunward]** (Rowan's riot shield, gold sun under the glass) | ch 4 | planned | corak yes, aura yes, storage: sleeve on his back
-- **[Oris]** (Rowan's short sword, gold band warm before his light) | ch 6 | planned | corak yes, aura yes, storage: sheath on the belt
+- **[Sunward]** (Rowan's riot shield, gold sun under the glass) | ch 4 | planned | pattern yes, aura yes, storage: sleeve on his back
+- **[Oris]** (Rowan's short sword, gold band warm before his light) | ch 6 | planned | pattern yes, aura yes, storage: sheath on the belt
 - **[Kest]** (Valerius's greatsword, crown seal on the pommel) | ch 16 | planned | rises out of the drawn line
 - **[Mott]** (Vesk's Ember shadow disguise) | ch 22 | planned | breaks if the real man speaks
 - **[Cold Gust]** (lance through a narrow gap) | ch 22 | planned | aura: a drawn line of cold air

@@ -37,3 +37,9 @@ One `## Ch N - Title` block per chapter, replaced by tools/bk.py.
 - Lysette fights well and long, breaks arms/leg options, uses [Recall Step] (first use) to step into replayed footprints into blind spot.
 - Construct pins Lysette at north wall as oiled false wall timer nears three minutes; Eden uses jammed practice bar and wall timing (no powers) to pull her clear.
 - Jammed joint locks; construct's core dies on Lysette's crack; Okoru finds grey dust and doubts "by feel".
+
+## Ch 6 Quiet Squad
+- hook: the requisition for the construct's core was signed by a master who died last year.
+- Okoru posts Squad Nine (Lysette 4, Rowan 2, Clara 3, Eden 8, Felix 19) as strongest mix on paper; Lysette assigned to supervise Eden; Rowan's bread-name jokes refused.
+- Chapel corridor practice: Rowan's light matches a scraped-face fresco of a lost royal house (plant, unnamed); wilted flowers revive where Clara sits (plant).
+- Eden quietly checks Undercroft construct requisition in records office and finds limiter/core signed off by a master who died last year.

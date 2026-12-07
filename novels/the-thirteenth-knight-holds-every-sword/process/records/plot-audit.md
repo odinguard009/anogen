@@ -114,3 +114,37 @@ Coverage: 50 of 50 lines read and logged. Knowledge check S1/S2: open item for F
 | 100 | yes | none | none | - |
 
 Open after arc 2: Felix's knowledge at ch 88 and ch 99 (S2) to re-check when the Raiment rules are read in full; ch 80 Hald's identity is known to Eden only.
+
+## Arc 3 (ch 101-150), read on 2026-12-08 (one pass)
+Coverage: 50 of 50 lines read and logged. Open for the owner: ch 133 (Belozerov's "a boy whose mother is in no register") is a hint toward S1; ch 109 and 110 (Ishani knows the boy) and ch 115 (Ishani says Liora's name in the dream) are a hint, allowed under S1 only if Ishani knows as Niveth's host (bible/characters.md); the owner should confirm.
+
+| ch | read | hole | fix | files |
+|---|---|---|---|---|
+| 101-104 | yes | none | none | - |
+| 105 | yes | a poison in the palace and a card naming the Thirteenth: a public leak | the card is Ashen propaganda (ch 80 pattern), not a public fact; the public order rule holds | - |
+| 106 | yes | none | none | - |
+| 107-108 | yes | none | none | - |
+| 109-111 | yes | Ishani's knowledge of the boy (open, see above) | owner question | proposals |
+| 112 | yes | none | none | - |
+| 113-114 | yes | none | none | - |
+| 115 | yes | Ishani says Liora's name (open, see above) | owner question | proposals |
+| 116 | yes | badge turned inward is the Assembly guard firm working for Merrow (plant for 137) | none | - |
+| 117 | yes | "pays" line referred to a room that does not exist in ch 117 | corrected in ch 147 | arc-3 ch 147 |
+| 118-119 | yes | none | none | - |
+| 120-121 | yes | none | none | - |
+| 122-123 | yes | none | none | - |
+| 124-127 | yes | none | none | - |
+| 128-130 | yes | none | none | - |
+| 131 | yes | none | none | - |
+| 132 | yes | none | none | - |
+| 133 | yes | hint toward S1 (open) | owner question | proposals |
+| 134-134 | yes | none | none | - |
+| 135 | yes | "second car (ch 116-117)" does not match: ch 116 is the funicular | funicular car (ch 116) | arc-3 ch 135 |
+| 136 | yes | none | none | - |
+| 137 | yes | none | none | - |
+| 138 | yes | "bridle at ch 102" is not a courier | the valet who asked after a boy at rank eight (ch 102) | arc-3 ch 138 |
+| 139 | yes | none | none | - |
+| 140 | yes | Lysette learns the Vigil identity (S2, planned ch 140) | none; S1 stays unknown | - |
+| 141-146 | yes | none | none | - |
+| 147 | yes | "room twelve" pays off a room not in ch 117 | the steward's grey line (ch 117) | arc-3 ch 147 |
+| 148-150 | yes | none | none | - |

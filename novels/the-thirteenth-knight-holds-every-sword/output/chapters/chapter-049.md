@@ -246,7 +246,7 @@ The grey took his face.
 
 Then he fell forward into the snow and broke apart into grey dust. The wind pushed the grey dust across the yard. Lysette dropped to her knees.
 
-She had her Witness lens up, the little mana tool she used for replays, and her hands were shaking.
+She had her Witness up, the ghost-light she used for replays, and her hands were shaking.
 
 "Do not touch the grey dust," Eden said.
 

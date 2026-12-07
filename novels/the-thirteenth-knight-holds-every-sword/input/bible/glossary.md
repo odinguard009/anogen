@@ -8,6 +8,14 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 
 - Abdication
 - Admiral
+- Brenner | chapters 60-62 | upper-year challenger (appearance.md 26)
+- Bren | chapter 77 | a teacher who wears a tall grey hat in the comic beat
+- Dorn | chapters 31-45 | Sergeant Dorn, heavy grey-bearded wall sergeant, twenty years on the wall
+- Halvek | chapter 66 | match judge (pair with Mern), grey wig, black coat
+- Marta | chapter 19 | cooking club president
+- Mern | chapter 66 | match judge (pair with Halvek), grey wig, black coat
+- Pellan | chapters 60-62 | Year Six spear student (appearance.md 27)
+- Voss | chapters 6-8 | Master Voss, a teacher officially dead a year; his signature turns up fresh (not Greta Vos)
 - Aethra
 - Agnete
 - Agnete Rosk

@@ -134,7 +134,7 @@ The door opened.
 
 A woman in a dark police coat stood in the hall. Rain had dampened the shoulders of the coat. Her silver hair was pinned back tight, the same Hollen silver as Lysette's, though cut shorter at the neck. Her blue-violet eyes looked tired and hard at the same time.
 
-Captain Hollen did not smile.
+Commissioner Hollen did not smile.
 
 She never did when she was working.
 
@@ -144,13 +144,13 @@ Lysette stood up at once. Her chair scraped the floor.
 
 "Mother."
 
-Captain Hollen stepped inside and closed the door with care. Two more officers waited in the hall behind her, boots wet, faces plain with road dirt. One held a folded map case under his arm. The other kept one hand near the strap of a leather satchel.
+Commissioner Hollen stepped inside and closed the door with care. Two more officers waited in the hall behind her, boots wet, faces plain with road dirt. One held a folded map case under his arm. The other kept one hand near the strap of a leather satchel.
 
 The room felt smaller with police in it.
 
 Lysette could smell rain on wool from the doorway.
 
-Captain Hollen looked at the desk, the open window, the score boards stacked by the wall.
+Commissioner Hollen looked at the desk, the open window, the score boards stacked by the wall.
 
 "You are still working," she said.
 
@@ -162,7 +162,7 @@ Her mother's eyes went to the black book in Lysette's hands.
 
 Lysette held it tighter.
 
-Captain Hollen took off her gloves finger by finger. Her hands were slender like Lysette's, but rougher at the knuckles.
+Commissioner Hollen took off her gloves finger by finger. Her hands were slender like Lysette's, but rougher at the knuckles.
 
 "The road from Merow was mud," she said. "The wheel broke once. We came in late."
 
@@ -172,7 +172,7 @@ Captain Hollen took off her gloves finger by finger. Her hands were slender like
 
 That was how her mother said things. No extra words. No soft edge.
 
-Captain Hollen looked around the room once more, then back to Lysette.
+Commissioner Hollen looked around the room once more, then back to Lysette.
 
 "The city office asked for our team," she said. "Lanternhouse business. Stone transport. Bad papers."
 
@@ -188,7 +188,7 @@ Lysette knew that tone. It meant the case was already ugly.
 
 It also meant her mother would not leave Hallowcrest quickly.
 
-"False stamps. Missing names. Cargo that moves when no one is looking." Captain Hollen's mouth thinned. "The kind of thing that grows when people call it a mistake."
+"False stamps. Missing names. Cargo that moves when no one is looking." Commissioner Hollen's mouth thinned. "The kind of thing that grows when people call it a mistake."
 
 Lysette thought of Kell's clean shoes. Of the stones in the hidden room. Of Eden standing in a dark hall and saying nothing.
 
@@ -200,7 +200,7 @@ She said none of it.
 
 It was not an answer.
 
-Captain Hollen picked up one of the score boards from the stack. She read the names without hurry.
+Commissioner Hollen picked up one of the score boards from the stack. She read the names without hurry.
 
 "Brenner," she read. "Marek. Pellan. Wren."
 
@@ -208,7 +208,7 @@ Her finger stopped.
 
 Lysette's breath stayed in her chest.
 
-Captain Hollen looked up.
+Commissioner Hollen looked up.
 
 "This one," she said.
 
@@ -240,7 +240,7 @@ She could say *no reason*. She could say *clerical habit*. She could say *you ar
 
 Her mother would not take any of those.
 
-Captain Hollen set the score board down.
+Commissioner Hollen set the score board down.
 
 "Your reports have been strange this term," she said.
 
@@ -254,7 +254,7 @@ Lysette lifted her chin.
 
 "I write what I can prove."
 
-Captain Hollen watched her in silence.
+Commissioner Hollen watched her in silence.
 
 The officers in the hall said nothing. One shifted his map case to the other arm. Rain dripped from his sleeve onto the floorboards.
 
@@ -286,7 +286,7 @@ She closed it again.
 
 "A student," she said.
 
-Captain Hollen's eyes narrowed, just a little.
+Commissioner Hollen's eyes narrowed, just a little.
 
 "That is a file word," she said. "I asked for the boy."
 
@@ -308,7 +308,7 @@ She did not write the gap.
 
 "I can show you," she said.
 
-Captain Hollen nodded once.
+Commissioner Hollen nodded once.
 
 "Tomorrow," she said. "After your classes."
 
@@ -338,7 +338,7 @@ Lysette's throat tightened.
 
 The words came out sharper than she meant. She heard them hang in the small room, too quick, too hard.
 
-Captain Hollen looked at her silver-haired daughter, at the black book, at the stiff shoulders and controlled face.
+Commissioner Hollen looked at her silver-haired daughter, at the black book, at the stiff shoulders and controlled face.
 
 For the first time, something almost soft passed over her expression.
 
@@ -354,7 +354,7 @@ Lysette blinked.
 
 "My father never lied to you."
 
-Captain Hollen's hand paused on the door frame.
+Commissioner Hollen's hand paused on the door frame.
 
 "That," she said, "was the lie he was best at."
 

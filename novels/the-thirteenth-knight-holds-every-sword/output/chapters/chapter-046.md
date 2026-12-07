@@ -294,7 +294,7 @@ Not a camp horn.
 
 A clean cavalry note.
 
-Valerius Kade came through the smoke with Squad One behind him. Ten riders, then foot soldiers, all in dark coats and proper line.
+Crown Prince Valerius Aurenmark came through the smoke with Squad One behind him. Ten riders, then foot soldiers, all in dark coats and proper line.
 
 Valerius saw the burning camp. He saw the broken ground. He saw the Husks.
 

@@ -16,7 +16,7 @@ A sheet covered most of it.
 
 The arm was bare.
 
-Captain Lysette Hollen stood on the other side of the table, silver braid over one shoulder. Her coat was off. Her sleeves were rolled up.
+Lysette Hollen stood on the other side of the table, silver braid over one shoulder. Her coat was off. Her sleeves were rolled up.
 
 A lamp burned above the table.
 

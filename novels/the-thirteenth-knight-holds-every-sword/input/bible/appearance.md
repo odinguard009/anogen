@@ -1,7 +1,7 @@
 # Appearance anchors (50)
 Kind: BIBLE | Owns: stable physical appearance for recurring characters (hair, eyes, face, body proportions, posture, distinguishing marks, usual clothing cues) | Not here: full personality/backstory -> characters.md
 
-Use these cues naturally in scenes (N13). Do not dump as a list in-story. On first chapter appearance give 1-2 quick cues in motion. Keep cues stable across chapters.
+Use these cues ONCE, at the character's first mention in the novel (N13, owner order 2026-12-07): 1-2 quick cues in motion, never a list. After that never repeat them; describe again only for a look change or a first-time reveal. The cues themselves stay fixed (canon).
 
 ## Main cast (school/party)
 1. **Eden Aster Argentine / Eden Wren** (18, M) — Hair: dark black-brown, short-medium, slightly messy. Eyes: gold (Argentine mark; keep unobvious until reveal plan). Face: calm, sharp-jawed, unreadable. Build: tall, looks slim in coat but compact/muscular under clothes; old scars on torso/arms. Posture: upright, economical. Distinct: school coat buttoned, gloves; one glove off only when angry.

@@ -14,7 +14,7 @@ That was the first bad thing.
 
 Eden stood beside Lysette Hollen in the hall, dark-brown hair damp from rain. Felix Ashgrove leaned over the rail and looked down at the stairs.
 
-Captain Elayne Hollen was inside the room with two clerks.
+Commissioner Beatrix Hollen was inside the room with two clerks.
 
 The witness sat on a chair by the wall.
 
@@ -50,7 +50,7 @@ Felix shrugged.
 
 The door opened.
 
-Captain Elayne Hollen stepped out.
+Commissioner Beatrix Hollen stepped out.
 
 Her face was tired and hard.
 
@@ -60,13 +60,13 @@ Lysette closed her notebook a little.
 
 "Nothing?"
 
-"He says he heard the door open," Captain Hollen said. "He says no one came in. He says he saw nothing."
+"He says he heard the door open," Commissioner Hollen said. "He says no one came in. He says he saw nothing."
 
 Felix blinked.
 
 "That's a lot of nothing."
 
-Captain Hollen looked at him.
+Commissioner Hollen looked at him.
 
 Felix looked at the floor.
 
@@ -84,7 +84,7 @@ No thief.
 
 Just a man too scared to speak.
 
-Captain Hollen walked past them.
+Commissioner Hollen walked past them.
 
 "Write it," she told Lysette. "Blank lock. No mark. Witness silent."
 
@@ -188,7 +188,7 @@ Like she was testing the words.
 
 Then she went down.
 
-Captain Hollen's boots went down the stairs.
+Commissioner Hollen's boots went down the stairs.
 
 Lysette looked at Eden.
 

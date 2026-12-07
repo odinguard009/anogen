@@ -1,6 +1,6 @@
 # Chapter 82: Cat in Writing
 
-> "A neat report can hide a missing truth." - Captain Elayne Hollen
+> "A neat report can hide a missing truth." - Commissioner Beatrix Hollen
 
 The police sweep started at dawn.
 
@@ -155,7 +155,7 @@ Lysette stepped in.
 
 The officer turned.
 
-"Captain Hollen's daughter."
+"Commissioner Hollen's daughter."
 
 "Yes."
 
@@ -345,7 +345,7 @@ She did not.
 
 Her mother came across the yard.
 
-Elayne Hollen moved through the police like she had built the place.
+Beatrix Hollen moved through the police like she had built the place.
 
 The officers straightened.
 
@@ -412,7 +412,7 @@ Her mother looked at her.
 
 The yard noise faded around the look.
 
-Captain Hollen had seen Lysette lie as a child.
+Commissioner Hollen had seen Lysette lie as a child.
 Small lies.
 Broken cups.
 Mud on boots.
@@ -563,11 +563,11 @@ Seraphine did not.
 
 The police gathered their papers.
 
-An officer called out to Captain Hollen.
+An officer called out to Commissioner Hollen.
 
 "Captain! The council office sent word."
 
-Captain Hollen stopped.
+Commissioner Hollen stopped.
 
 The officer hurried over.
 

@@ -273,7 +273,7 @@ def build(chapter=None, extra=(), peek=False, part="full", no_tail=False, increm
     if want_s:
         prof, style_omitted = style_for(read(STYLE / "profile.md"), "\n".join(outline_lines(n, 5)), style)
         LAST["style_omitted"] = style_omitted
-        add("Style pack", read(STYLE / "style-pack.md"), 7500)
+        add("Style pack", read(STYLE / "style-pack.md"), 14000)
         add("Style profile", prof, 20000)
         add("Banned phrases", read(STYLE / "banned.md"), 2500)
     if want_d:
@@ -299,22 +299,22 @@ def build(chapter=None, extra=(), peek=False, part="full", no_tail=False, increm
         add("Secrets", sec if len(sec) <= 2500 else "[older entries omitted]\n" + sec[-2500:], 2600, diffable=True)
         kl = read(RECORDS / "knowledge.md").strip()
         if kl:
-            add("Knowledge ledger (owner order 2026-12-01; who may know the protagonist's secrets and when; a chapter must obey it)", kl, 5200, diffable=True)
+            add("Knowledge ledger (owner order 2026-12-01; who may know the protagonist's secrets and when; a chapter must obey it)", kl, 7000, diffable=True)
         wl = read(RULES / "world-lock.md").strip()
         if wl:
-            add("World lock (owner order 2026-12-01; wins over every other story file)", wl, 14000, diffable=True)
+            add("World lock (owner order 2026-12-01; wins over every other story file)", wl, 32000, diffable=True)
         rp = read(MODDIR / "romance" / "romance-plan.md").strip() if module_on("romance") else ""
         add("Romance plan (owner order 2026-11-30; stages per pair; the chapter outline line wins on the beat)", rp, 8200, diffable=True)
         gn = read(MODDIR / "genres" / "genres.md").strip() if module_on("genres") else ""
         add("Genres (owner decision 2026-11-30; binding)", gn, 3400, diffable=True)
     if want_s:
-        add("Characters", read(BIBLE / "characters.md"), 5200)
+        add("Characters", read(BIBLE / "characters.md"), 26000)
     if want_d:
         add("Last summaries", last_summaries(n), 5600)  # raised 2026-11-30: the last summaries of arc 3 need about 5 KB; owner informed
         if not no_tail:
             add("End of previous chapter (continue from here, do not repeat it)", prev_tail(n), 2200)
     if want_s:
-        add("Premise", read(BIBLE / "premise.md"), 2500)
+        add("Premise", read(BIBLE / "premise.md"), 4000)
         seen = {"characters", "premise"}
         LAST["extra_omitted"] = []
         outline5 = "\n".join(outline_lines(n, 5))

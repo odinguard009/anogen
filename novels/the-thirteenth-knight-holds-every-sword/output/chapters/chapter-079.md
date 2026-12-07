@@ -36,7 +36,7 @@ No burn marks.
 
 Just open.
 
-Captain Lysette Hollen stood in front of it with her silver braid over one shoulder and a notebook in hand.
+Cadet Lysette Hollen stood in front of it with her silver braid over one shoulder and a notebook in hand.
 
 She looked calm.
 

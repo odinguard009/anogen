@@ -552,4 +552,4 @@ They walked toward the kitchen yard.
 
 Behind them, the school kept whispering Thirteenth.
 
-Ahead, somewhere in Solmere, Hald had already moved on.
+Ahead, somewhere in Solmarch, Hald had already moved on.

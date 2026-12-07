@@ -22,7 +22,7 @@ She wore a dark green gown and a thin silver chain. Her hair was down. She stopp
 
 "I like technicalities."
 
-She closed the hatch behind her. The wind moved her gown. She walked to the rail and looked down through the glass. Eden saw her find Rowan below. Rowan, tall with messy brown hair, was dancing with Clara. Clara, her dark braid down her back,'s dress was pale yellow. Rowan kept stepping on her feet.
+She closed the hatch behind her. The wind moved her gown. She walked to the rail and looked down through the glass. Eden saw her find Rowan below. Rowan, tall with messy brown hair, was dancing with Clara. Clara's dress was pale yellow. Rowan kept stepping on her feet.
 
 Lysette watched them for a while.
 

@@ -212,9 +212,9 @@ They walked back through the room. The sacs hung and did not move. The grey was 
 
 The sergeant's boot prints.
 
-Vesk’s boot prints.
+Vesk's boot prints.
 
-Eden’s boot prints.
+Eden's boot prints.
 
 And one more.
 

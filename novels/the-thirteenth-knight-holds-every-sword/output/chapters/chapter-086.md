@@ -24,7 +24,7 @@ Eden was already awake.
 
 He sat on the dorm roof edge with his boots on and his coat buttoned.
 
-Below, Solmere was dressing itself.
+Below, Solmarch was dressing itself.
 
 Banners going up.
 Ropes pulled tight.

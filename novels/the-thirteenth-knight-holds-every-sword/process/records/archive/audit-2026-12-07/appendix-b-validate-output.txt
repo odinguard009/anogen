@@ -1,0 +1,260 @@
+WARNING: ch 1: no smile line (feel check)
+WARNING: ch 2: no smile line (feel check)
+WARNING: ch 3: no smile line (feel check)
+WARNING: ch 4: no smile line (feel check)
+WARNING: ch 5: no smile line (feel check)
+WARNING: ch 6: no smile line (feel check)
+WARNING: ch 7: no smile line (feel check)
+WARNING: ch 8: no smile line (feel check)
+WARNING: ch 9: no smile line (feel check)
+WARNING: ch 10: no smile line (feel check)
+WARNING: ch 11: no smile line (feel check)
+WARNING: ch 12: no smile line (feel check)
+WARNING: ch 13: no smile line (feel check)
+WARNING: ch 14: no smile line (feel check)
+WARNING: ch 15: no smile line (feel check)
+WARNING: ch 16: no smile line (feel check)
+WARNING: ch 17: no smile line (feel check)
+WARNING: ch 18: no smile line (feel check)
+WARNING: ch 19: no smile line (feel check)
+WARNING: ch 20: no smile line (feel check)
+WARNING: ch 21: no smile line (feel check)
+WARNING: ch 22: no smile line (feel check)
+WARNING: ch 23: no smile line (feel check)
+WARNING: ch 24: no smile line (feel check)
+WARNING: ch 25: no smile line (feel check)
+WARNING: ch 26: no smile line (feel check)
+WARNING: ch 27: no smile line (feel check)
+WARNING: ch 28: no smile line (feel check)
+WARNING: ch 29: no smile line (feel check)
+WARNING: ch 30: no smile line (feel check)
+WARNING: ch 31: no smile line (feel check)
+WARNING: ch 32: no smile line (feel check)
+WARNING: ch 33: no smile line (feel check)
+WARNING: ch 34: no smile line (feel check)
+WARNING: ch 35: no smile line (feel check)
+WARNING: ch 36: no smile line (feel check)
+WARNING: ch 37: no smile line (feel check)
+WARNING: ch 38: no smile line (feel check)
+WARNING: ch 39: no smile line (feel check)
+WARNING: ch 40: no smile line (feel check)
+WARNING: ch 41: no smile line (feel check)
+WARNING: ch 42: no smile line (feel check)
+WARNING: ch 43: no smile line (feel check)
+WARNING: ch 44: no smile line (feel check)
+WARNING: ch 45: no smile line (feel check)
+WARNING: ch 46: no smile line (feel check)
+WARNING: ch 47: no smile line (feel check)
+WARNING: ch 48: no smile line (feel check)
+WARNING: ch 49: no smile line (feel check)
+WARNING: ch 50: no smile line (feel check)
+WARNING: ch 51: no smile line (feel check)
+WARNING: ch 52: no smile line (feel check)
+WARNING: ch 53: no smile line (feel check)
+WARNING: ch 54: no smile line (feel check)
+WARNING: ch 55: no smile line (feel check)
+WARNING: ch 56: no smile line (feel check)
+WARNING: ch 57: no smile line (feel check)
+WARNING: ch 58: no smile line (feel check)
+WARNING: ch 59: no smile line (feel check)
+WARNING: ch 60: no smile line (feel check)
+WARNING: ch 61: no smile line (feel check)
+WARNING: ch 62: no smile line (feel check)
+WARNING: ch 63: no smile line (feel check)
+WARNING: ch 64: no smile line (feel check)
+WARNING: ch 65: no smile line (feel check)
+WARNING: ch 66: no smile line (feel check)
+WARNING: ch 67: no smile line (feel check)
+WARNING: ch 68: no smile line (feel check)
+WARNING: ch 69: no smile line (feel check)
+WARNING: ch 70: no smile line (feel check)
+WARNING: ch 71: no smile line (feel check)
+WARNING: ch 72: no smile line (feel check)
+WARNING: ch 73: no smile line (feel check)
+WARNING: ch 74: no smile line (feel check)
+WARNING: ch 75: no smile line (feel check)
+WARNING: ch 76: no smile line (feel check)
+WARNING: ch 77: no smile line (feel check)
+WARNING: ch 78: no smile line (feel check)
+WARNING: ch 79: no smile line (feel check)
+WARNING: ch 80: no smile line (feel check)
+WARNING: ch 81: no smile line (feel check)
+WARNING: ch 82: no smile line (feel check)
+WARNING: ch 83: no smile line (feel check)
+WARNING: ch 84: no smile line (feel check)
+WARNING: ch 85: no smile line (feel check)
+WARNING: ch 86: no smile line (feel check)
+WARNING: ch 1-6: six chapters with 0 smile line(s) in total
+WARNING: ch 2-7: six chapters with 0 smile line(s) in total
+WARNING: ch 3-8: six chapters with 0 smile line(s) in total
+WARNING: ch 4-9: six chapters with 0 smile line(s) in total
+WARNING: ch 5-10: six chapters with 0 smile line(s) in total
+WARNING: ch 6-11: six chapters with 0 smile line(s) in total
+WARNING: ch 7-12: six chapters with 0 smile line(s) in total
+WARNING: ch 8-13: six chapters with 0 smile line(s) in total
+WARNING: ch 9-14: six chapters with 0 smile line(s) in total
+WARNING: ch 10-15: six chapters with 0 smile line(s) in total
+WARNING: ch 11-16: six chapters with 0 smile line(s) in total
+WARNING: ch 12-17: six chapters with 0 smile line(s) in total
+WARNING: ch 13-18: six chapters with 0 smile line(s) in total
+WARNING: ch 14-19: six chapters with 0 smile line(s) in total
+WARNING: ch 15-20: six chapters with 0 smile line(s) in total
+WARNING: ch 16-21: six chapters with 0 smile line(s) in total
+WARNING: ch 17-22: six chapters with 0 smile line(s) in total
+WARNING: ch 18-23: six chapters with 0 smile line(s) in total
+WARNING: ch 19-24: six chapters with 0 smile line(s) in total
+WARNING: ch 20-25: six chapters with 0 smile line(s) in total
+WARNING: ch 21-26: six chapters with 0 smile line(s) in total
+WARNING: ch 22-27: six chapters with 0 smile line(s) in total
+WARNING: ch 23-28: six chapters with 0 smile line(s) in total
+WARNING: ch 24-29: six chapters with 0 smile line(s) in total
+WARNING: ch 25-30: six chapters with 0 smile line(s) in total
+WARNING: ch 26-31: six chapters with 0 smile line(s) in total
+WARNING: ch 27-32: six chapters with 0 smile line(s) in total
+WARNING: ch 28-33: six chapters with 0 smile line(s) in total
+WARNING: ch 29-34: six chapters with 0 smile line(s) in total
+WARNING: ch 30-35: six chapters with 0 smile line(s) in total
+WARNING: ch 31-36: six chapters with 0 smile line(s) in total
+WARNING: ch 32-37: six chapters with 0 smile line(s) in total
+WARNING: ch 33-38: six chapters with 0 smile line(s) in total
+WARNING: ch 34-39: six chapters with 0 smile line(s) in total
+WARNING: ch 35-40: six chapters with 0 smile line(s) in total
+WARNING: ch 36-41: six chapters with 0 smile line(s) in total
+WARNING: ch 37-42: six chapters with 0 smile line(s) in total
+WARNING: ch 38-43: six chapters with 0 smile line(s) in total
+WARNING: ch 39-44: six chapters with 0 smile line(s) in total
+WARNING: ch 40-45: six chapters with 0 smile line(s) in total
+WARNING: ch 41-46: six chapters with 0 smile line(s) in total
+WARNING: ch 42-47: six chapters with 0 smile line(s) in total
+WARNING: ch 43-48: six chapters with 0 smile line(s) in total
+WARNING: ch 44-49: six chapters with 0 smile line(s) in total
+WARNING: ch 45-50: six chapters with 0 smile line(s) in total
+WARNING: ch 46-51: six chapters with 0 smile line(s) in total
+WARNING: ch 47-52: six chapters with 0 smile line(s) in total
+WARNING: ch 48-53: six chapters with 0 smile line(s) in total
+WARNING: ch 49-54: six chapters with 0 smile line(s) in total
+WARNING: ch 50-55: six chapters with 0 smile line(s) in total
+WARNING: ch 51-56: six chapters with 0 smile line(s) in total
+WARNING: ch 52-57: six chapters with 0 smile line(s) in total
+WARNING: ch 53-58: six chapters with 0 smile line(s) in total
+WARNING: ch 54-59: six chapters with 0 smile line(s) in total
+WARNING: ch 55-60: six chapters with 0 smile line(s) in total
+WARNING: ch 56-61: six chapters with 0 smile line(s) in total
+WARNING: ch 57-62: six chapters with 0 smile line(s) in total
+WARNING: ch 58-63: six chapters with 0 smile line(s) in total
+WARNING: ch 59-64: six chapters with 0 smile line(s) in total
+WARNING: ch 60-65: six chapters with 0 smile line(s) in total
+WARNING: ch 61-66: six chapters with 0 smile line(s) in total
+WARNING: ch 62-67: six chapters with 0 smile line(s) in total
+WARNING: ch 63-68: six chapters with 0 smile line(s) in total
+WARNING: ch 64-69: six chapters with 0 smile line(s) in total
+WARNING: ch 65-70: six chapters with 0 smile line(s) in total
+WARNING: ch 66-71: six chapters with 0 smile line(s) in total
+WARNING: ch 67-72: six chapters with 0 smile line(s) in total
+WARNING: ch 68-73: six chapters with 0 smile line(s) in total
+WARNING: ch 69-74: six chapters with 0 smile line(s) in total
+WARNING: ch 70-75: six chapters with 0 smile line(s) in total
+WARNING: ch 71-76: six chapters with 0 smile line(s) in total
+WARNING: ch 72-77: six chapters with 0 smile line(s) in total
+WARNING: ch 73-78: six chapters with 0 smile line(s) in total
+WARNING: ch 74-79: six chapters with 0 smile line(s) in total
+WARNING: ch 75-80: six chapters with 0 smile line(s) in total
+WARNING: ch 76-81: six chapters with 0 smile line(s) in total
+WARNING: ch 77-82: six chapters with 0 smile line(s) in total
+WARNING: ch 78-83: six chapters with 0 smile line(s) in total
+WARNING: ch 79-84: six chapters with 0 smile line(s) in total
+WARNING: ch 80-85: six chapters with 0 smile line(s) in total
+WARNING: ch 81-86: six chapters with 0 smile line(s) in total
+WARNING: plan Lysette->Rowan: milestone missing: L0 seed: crush tell present (ch 1-20) (chapters 0-20)
+WARNING: outline ch 391-400: no outline line names both Eden and Lysette in this window
+WARNING: ch 61: summary has no open: question (mystery guard)
+WARNING: ch 62: summary has no open: question (mystery guard)
+WARNING: ch 63: summary has no open: question (mystery guard)
+WARNING: ch 64: summary has no open: question (mystery guard)
+WARNING: ch 65: summary has no open: question (mystery guard)
+WARNING: ch 66: summary has no open: question (mystery guard)
+WARNING: ch 67: summary has no open: question (mystery guard)
+WARNING: ch 68: summary has no open: question (mystery guard)
+WARNING: ch 69: summary has no open: question (mystery guard)
+WARNING: ch 71: summary has no open: question (mystery guard)
+WARNING: ch 72: summary has no open: question (mystery guard)
+WARNING: ch 73: summary has no open: question (mystery guard)
+WARNING: ch 74: summary has no open: question (mystery guard)
+WARNING: ch 75: summary has no open: question (mystery guard)
+WARNING: ch 76: summary has no open: question (mystery guard)
+WARNING: ch 77: summary has no open: question (mystery guard)
+WARNING: ch 78: summary has no open: question (mystery guard)
+WARNING: ch 79: summary has no open: question (mystery guard)
+WARNING: ch 80: summary has no open: question (mystery guard)
+WARNING: ch 81: summary has no open: question (mystery guard)
+WARNING: ch 82: summary has no open: question (mystery guard)
+WARNING: ch 83: summary has no open: question (mystery guard)
+WARNING: ch 84: summary has no open: question (mystery guard)
+WARNING: ch 85: summary has no open: question (mystery guard)
+WARNING: ch 86: summary has no open: question (mystery guard)
+WARNING: ch 1-10: action: 0 chapter(s) carry it; minimum 1 per window
+WARNING: ch 1-10: adventure: 0 chapter(s) carry it; minimum 3 per window
+WARNING: ch 1-10: fantasy: 0 chapter(s) carry it; minimum 5 per window
+WARNING: ch 1-10: shounen: 0 chapter(s) carry it; minimum 2 per window
+WARNING: ch 1-10: comedy: 0 smile line(s) in the window; minimum 6
+WARNING: ch 1-10: horror (battle and ambience): 0 chapter(s); minimum 1 per window
+WARNING: ch 11-20: action: 0 chapter(s) carry it; minimum 1 per window
+WARNING: ch 11-20: adventure: 0 chapter(s) carry it; minimum 3 per window
+WARNING: ch 11-20: fantasy: 0 chapter(s) carry it; minimum 5 per window
+WARNING: ch 11-20: shounen: 0 chapter(s) carry it; minimum 2 per window
+WARNING: ch 11-20: comedy: 0 smile line(s) in the window; minimum 6
+WARNING: ch 11-20: horror (battle and ambience): 0 chapter(s); minimum 1 per window
+WARNING: ch 21-30: action: 0 chapter(s) carry it; minimum 1 per window
+WARNING: ch 21-30: adventure: 0 chapter(s) carry it; minimum 3 per window
+WARNING: ch 21-30: fantasy: 0 chapter(s) carry it; minimum 5 per window
+WARNING: ch 21-30: shounen: 0 chapter(s) carry it; minimum 2 per window
+WARNING: ch 21-30: comedy: 0 smile line(s) in the window; minimum 6
+WARNING: ch 21-30: horror (battle and ambience): 0 chapter(s); minimum 1 per window
+WARNING: ch 31-40: action: 0 chapter(s) carry it; minimum 1 per window
+WARNING: ch 31-40: adventure: 0 chapter(s) carry it; minimum 3 per window
+WARNING: ch 31-40: fantasy: 0 chapter(s) carry it; minimum 5 per window
+WARNING: ch 31-40: shounen: 0 chapter(s) carry it; minimum 2 per window
+WARNING: ch 31-40: comedy: 0 smile line(s) in the window; minimum 6
+WARNING: ch 31-40: horror (battle and ambience): 0 chapter(s); minimum 1 per window
+WARNING: ch 41-50: action: 0 chapter(s) carry it; minimum 1 per window
+WARNING: ch 41-50: adventure: 0 chapter(s) carry it; minimum 3 per window
+WARNING: ch 41-50: fantasy: 0 chapter(s) carry it; minimum 5 per window
+WARNING: ch 41-50: shounen: 0 chapter(s) carry it; minimum 2 per window
+WARNING: ch 41-50: comedy: 0 smile line(s) in the window; minimum 6
+WARNING: ch 41-50: horror (battle and ambience): 0 chapter(s); minimum 1 per window
+WARNING: ch 51-60: action: 0 chapter(s) carry it; minimum 1 per window
+WARNING: ch 51-60: adventure: 0 chapter(s) carry it; minimum 3 per window
+WARNING: ch 51-60: fantasy: 0 chapter(s) carry it; minimum 5 per window
+WARNING: ch 51-60: shounen: 0 chapter(s) carry it; minimum 2 per window
+WARNING: ch 51-60: comedy: 0 smile line(s) in the window; minimum 6
+WARNING: ch 51-60: horror (battle and ambience): 0 chapter(s); minimum 1 per window
+WARNING: ch 61-70: action: 0 chapter(s) carry it; minimum 1 per window
+WARNING: ch 61-70: adventure: 0 chapter(s) carry it; minimum 3 per window
+WARNING: ch 61-70: fantasy: 0 chapter(s) carry it; minimum 5 per window
+WARNING: ch 61-70: shounen: 0 chapter(s) carry it; minimum 2 per window
+WARNING: ch 61-70: comedy: 0 smile line(s) in the window; minimum 6
+WARNING: ch 61-70: horror (battle and ambience): 0 chapter(s); minimum 1 per window
+WARNING: ch 71-80: action: 0 chapter(s) carry it; minimum 1 per window
+WARNING: ch 71-80: adventure: 0 chapter(s) carry it; minimum 3 per window
+WARNING: ch 71-80: fantasy: 0 chapter(s) carry it; minimum 5 per window
+WARNING: ch 71-80: shounen: 0 chapter(s) carry it; minimum 2 per window
+WARNING: ch 71-80: comedy: 0 smile line(s) in the window; minimum 6
+WARNING: ch 71-80: horror (battle and ambience): 0 chapter(s); minimum 1 per window
+ERROR: the-thirteenth-knight-holds-every-sword/input/research: layout: standard folder is missing
+ERROR: the-thirteenth-knight-holds-every-sword/process/drafts: layout: standard folder is missing
+WARNING: names: 'Brenner' appears 12 times in ch 1-86 but is not in the glossary Names list
+WARNING: names: 'Elayne' appears 8 times in ch 1-86 but is not in the glossary Names list
+WARNING: names: 'Dorn' appears 6 times in ch 1-86 but is not in the glossary Names list
+WARNING: names: 'Pellan' appears 5 times in ch 1-86 but is not in the glossary Names list
+WARNING: names: 'Voss' appears 4 times in ch 1-86 but is not in the glossary Names list
+WARNING: names: 'Morn' appears 4 times in ch 1-86 but is not in the glossary Names list
+WARNING: names: 'Mern' appears 4 times in ch 1-86 but is not in the glossary Names list
+WARNING: names: 'Bren' appears 4 times in ch 1-86 but is not in the glossary Names list
+WARNING: names: 'Reach' appears 3 times in ch 1-86 but is not in the glossary Names list
+WARNING: names: 'Grace' appears 3 times in ch 1-86 but is not in the glossary Names list
+WARNING: names: 'Halvek' appears 3 times in ch 1-86 but is not in the glossary Names list
+WARNING: names: 'Solmere' appears 3 times in ch 1-86 but is not in the glossary Names list
+INFO: git: work tree OK
+INFO: backup: remote backup branches: origin/backup/pre-single-agent-opt-20261125
+INFO: context: no context cache (normal outside a batch)
+VALIDATION 1-86: 86 chapters, 2 error(s), 254 warning(s), 3 info

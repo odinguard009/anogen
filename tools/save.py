@@ -8,7 +8,7 @@ import time
 from common import REPO, ROOT
 
 # Stage only the project's own folders and files (never `git add -A`: a stray file would be pushed to a public repo).
-_COMMON = ["docs", "tools", "tests", "roles", ".github", "AGENTS.md", "CLAUDE.md", "readme.md", ".gitignore"]
+_COMMON = ["docs", "tools", "tests", "roles", ".github", "AGENTS.md", "CLAUDE.md", "readme.md", ".gitignore", ".gitattributes"]
 if ROOT == REPO:  # flat layout (tests, scratch copies)
     TRACKED = ["input", "process", "output"] + _COMMON
 else:  # novels/<slug>/ layout: engine files, templates, and ONLY the active novel
@@ -48,7 +48,11 @@ def main():
     ap.add_argument("message")
     ap.add_argument("--no-push", action="store_true")
     ap.add_argument("--trailer", default="")
+    ap.add_argument("--no-ci", action="store_true", help="skip the CI gate; only allowed together with --no-push (a local commit)")
     a = ap.parse_args()
+    if a.no_ci and not a.no_push:
+        print("ERROR: --no-ci is only allowed with --no-push (CI gate, owner order 2026-12-07: never push what GitHub would reject).")
+        sys.exit(1)
 
     if git("rev-parse", "--is-inside-work-tree").returncode != 0:
         print("ERROR: not a git repository; nothing saved.")
@@ -68,6 +72,14 @@ def main():
         except Exception as e:
             print(f"note: memory index not updated ({type(e).__name__})")
     paths = [p for p in TRACKED if (REPO / p).exists()]
+    if not a.no_ci and ROOT != REPO and (REPO / ".github" / "workflows").is_dir():  # CI gate (only where a CI exists): run what the two GitHub workflows run; a red result means nothing is committed or pushed
+        import ci
+        changed = git("status", "--porcelain").stdout
+        heavy = any(x in changed for x in (" tools/", " engine/", " templates/", " tests/", "?? tools/", "?? engine/", "?? templates/"))
+        failed = ci.run_all(full=heavy, only=ROOT.name)
+        if failed:
+            print(f"NOT SAVED: CI would be red ({', '.join(failed)}). Fix the ERROR lines above, then run save.py again.")
+            sys.exit(2)
     r = git("add", "-A", "--", *paths)
     if r.returncode != 0:
         print("ERROR: git add failed:", (r.stdout + r.stderr).strip())

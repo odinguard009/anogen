@@ -1019,6 +1019,65 @@ def intro_tests():
     shutil.rmtree(root, ignore_errors=True)
 
 
+def textguard_tests():
+    """cast_check.py (wrong names, describe-once N13), rhythm_check.py (duplicates, staccato, double ending), calendar_check.py (weekday vs outline)."""
+    root = mkroot(chapters=())
+    rules = {"_kind": "RULE", "enforce_from": 2, "unknown_min_hits": 2, "known_extra": [],
+             "forbidden": [{"id": "wrong-name", "pattern": "Mara Kade", "why": "she is Mara Vell"}],
+             "characters": [{"id": "mara", "names": "Mara", "look": "silver hair|green eyes", "first_max": 2}],
+             "rhythm": {"enforce_from": 2, "short_para_words": 6, "short_para_ratio_max": 0.55, "min_words_warn": 50, "loop_ngram": 5, "loop_repeat_max": 3, "tics": {"obviously": 1}}}
+    write(root / "input/rules/text-guard.json", json.dumps(rules))
+    write(root / "input/outline/arc-1.md", "Ch 1 | date: Mon 4 Jan | goal: a\nCh 2 | date: Tue 5 Jan | goal: b\nCh 3 | date: Wed 6 Jan | goal: c | look-change: mara\n")
+    body = "Mara crossed the yard with her silver hair loose and her green eyes on the gate. She counted the steps to the door and stopped there to wait."
+    def put(n, text):
+        write(root / f"output/chapters/chapter-{n:03d}.md", f"# Chapter {n}: A\n\n" + text + "\n")
+    put(1, body)
+    put(2, "Mara waited by the gate in the cold. She watched the road and said nothing to anyone.\n\nThe road stayed empty until dusk.")
+    c, o = run(root, "cast_check.py", "1-2")
+    check("cast: the first mention may describe the look; a later chapter without the look passes", c == 0 and "0 error(s)" in o, o)
+    put(2, "Mara waited by the gate, her silver hair wet from the rain. She watched the road.\n\nThe road stayed empty until dusk.")
+    c, o = run(root, "cast_check.py", "1-2")
+    check("cast: N13 - a look repeated after its first chapter is an ERROR from enforce_from", c == 1 and "look of mara repeated" in o, o)
+    c, o = run(root, "cast_check.py", "1-1")
+    check("cast: the chapter of first mention is never an N13 error", c == 0, o)
+    put(3, "Mara pulled off the hood and her silver hair fell loose. She walked in.\n\nThe road stayed empty.")
+    c, o = run(root, "cast_check.py", "3-3")
+    check("cast: an outline 'look-change:' line allows the look again", c == 0, o)
+    put(1, "Mara Kade walked in the yard. She waited at the gate.\n\nThe road was empty.")
+    c, o = run(root, "cast_check.py", "1-1")
+    check("cast: a wrong name in a chapter before enforce_from is only a WARNING", c == 0 and "wrong-name" in o and "WARNING" in o, o)
+    put(2, "Mara Kade walked in the yard. She waited at the gate.\n\nThe road was empty.")
+    c, o = run(root, "cast_check.py", "2-2")
+    check("cast: a wrong name from enforce_from is an ERROR", c == 1 and "wrong-name" in o, o)
+    c, o = run(root, "cast_check.py", "1-1", "--enforce")
+    check("cast: --enforce (the gate) makes an old chapter strict too", c == 1, o)
+    # rhythm
+    dup = "The door was shut and nobody came to open it for a long time."
+    put(2, f"{dup}\n\nA second paragraph of plain length here with enough words in it to count.\n\n{dup}\n\nThe road was empty again at the end of the day.")
+    c, o = run(root, "rhythm_check.py", "2-2")
+    check("rhythm: a duplicated paragraph is an ERROR", c == 1 and "duplicate paragraph" in o, o)
+    put(2, "\n\n".join(["Eden ran.", "He fell.", "She won.", "Rain came.", "It stopped.", "Then a longer paragraph followed with plenty of words in it, to end the run."]))
+    c, o = run(root, "rhythm_check.py", "2-2")
+    check("rhythm: staccato (most paragraphs of 6 words or fewer) is an ERROR", c == 1 and "short paragraphs" in o, o)
+    put(2, "A long paragraph with many words in it that tells the whole story of the yard, the gate and the road in plain sentences.\n\nAnother long paragraph about the evening, the lamps, the soup and the cold stones under every boot in the yard.\n\nObviously it was late. Obviously it was cold.")
+    c, o = run(root, "rhythm_check.py", "2-2")
+    check("rhythm: a tic above its limit is an ERROR", c == 1 and "tic: 'obviously'" in o, o)
+    put(2, "She opened the gate and walked into the yard with a lamp in her hand and a plan in her head.\n\nHe waited by the wall and did not say a word to her or to anyone else in the yard that night.")
+    c, o = run(root, "rhythm_check.py", "2-2")
+    check("rhythm: a clean chapter passes", c == 0, o)
+    put(2, "She opened the gate and walked into the yard with a lamp in her hand and a plan in her head.\n\nHe waited by the wall and said nothing, and then he walked out of the yard into the long dark")
+    c, o = run(root, "rhythm_check.py", "2-2")
+    check("rhythm: a chapter that ends mid-sentence is an ERROR", c == 1 and "does not end" in o, o)
+    # calendar
+    put(2, "On Wednesday morning Mara crossed the yard with a lamp in her hand. The gate stood open.\n\nThe road was empty.")
+    c, o = run(root, "calendar_check.py", "2-2")
+    check("calendar: an opening scene on a weekday that is not the outline date is an ERROR", c == 1 and "outline date" in o, o)
+    put(2, "On Tuesday morning Mara crossed the yard with a lamp in her hand. The gate stood open.\n\nThe road was empty.")
+    c, o = run(root, "calendar_check.py", "2-2")
+    check("calendar: the right weekday passes", c == 0, o)
+    shutil.rmtree(root, ignore_errors=True)
+
+
 def docs_tests():
     """docs_check.py: every path in the entry and role docs resolves (owner order 2026-12-01: any AI must be able to follow them)."""
     r = subprocess.run([PY, str(TOOLS / "docs_check.py")], capture_output=True, text=True, cwd=TOOLS.parent)
@@ -1074,7 +1133,7 @@ def setting_audit_tests():
     write(root / "input/bible/bad.md", "The Seal sent a carriage in the 1890s.\n")
     write(root / "roles/x.md", "Use the Crownguard.\n")
     c, o = run(root, "setting_audit.py")
-    check("setting_audit ERROR outside bible too (roles, 1890s, retired names)", c == 1 and "bad.md" in o and "roles/x.md" in o and "1890s" in o, o)
+    check("setting_audit ERROR outside bible too (roles, 1890s, retired names)", c == 1 and "bad.md" in o and "roles/x.md" in o.replace(chr(92), "/") and "1890s" in o, o)
 
 
 def world_lock_tests():
@@ -1292,6 +1351,7 @@ def main():
     layout_tests()
     docs_tests()
     intro_tests()
+    textguard_tests()
     setting_audit_tests()
     debts_parser_test()
     start_tool_test()

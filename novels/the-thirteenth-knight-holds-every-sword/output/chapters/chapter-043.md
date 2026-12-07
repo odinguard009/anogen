@@ -4,7 +4,7 @@
 
 The watch rota went up after supper.
 
-Eden read it on the board by the stores shed while the wind pushed snow across the yard. His name sat beside Clara Morn's and a young wall cadet called Perrin, midnight to the third bell. Lysette had written the list in her square hand. She had underlined the third bell twice.
+Eden read it on the board by the stores shed while the wind pushed snow across the yard. His name sat beside Clara Belmont's and a young wall cadet called Perrin, midnight to the third bell. Lysette had written the list in her square hand. She had underlined the third bell twice.
 
 Rowan, tall and sun-brown with his coat half open, came up behind him, still chewing bread.
 

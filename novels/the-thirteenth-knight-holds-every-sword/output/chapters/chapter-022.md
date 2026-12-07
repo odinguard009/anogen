@@ -8,7 +8,7 @@ Eden, tall and straight-backed, came over the roof at the second bell.
 
 The dye-works had been a working factory until a month ago. Now half its windows were papered over and the other half were dark. A fence ran around the yard, and a gate with a chain. The chain had been cut and tied back. Someone wanted to get in and out fast. Below him, the main floor was a forest of stone vats. Steam rose from three of them. The smell was strong and sharp, like vinegar and old flowers. A gallery ran around the upper floor, with a railing and a row of doors behind it.
 
-The cell was in the back room. Ysolde, pale and straight-postured, dark hair pinned tight,'s information had put eight adults there and four children. The children were refugee Cinders, a word Eden knew for the youngest ash-marked terrorists, who ran messages and slept by the vats. The order was clear. The cell's leaders were to be ended. The children were not to be hurt.
+The cell was in the back room. Ysolde's information had put eight adults there and four children. The children were refugee Cinders, a word Eden knew for the youngest ash-marked terrorists, who ran messages and slept by the vats. The order was clear. The cell's leaders were to be ended. The children were not to be hurt.
 
 Eden lay flat on the roof and counted the guards. Two at the street door. One on the gallery. One by the back room.
 
@@ -178,7 +178,7 @@ The girl took the boy's hand and led the others out. The last child, a small one
 
 Then they were gone.
 
-Vesk checked the room. He opened the side door and looked at the children's corner. A blanket lay on the floor. A cup sat beside it. Vesk picked up the cup and set it down again. Eden wiped the lance and opened the ledger on the floor. The woman's ledger had a page with a list of names. Rowan, his light-brown hair a mess,'s name was on it. Beside it were two words.
+Vesk checked the room. He opened the side door and looked at the children's corner. A blanket lay on the floor. A cup sat beside it. Vesk picked up the cup and set it down again. Eden wiped the lance and opened the ledger on the floor. The woman's ledger had a page with a list of names. Rowan's name was on it. Beside it were two words.
 
 *Night of lights.*
 

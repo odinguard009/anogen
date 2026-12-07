@@ -140,6 +140,12 @@
       "not_here": "the secret itself -> bible/secrets.md"
     },
     {
+      "path": "input/rules/text-guard.json",
+      "kind": "RULE",
+      "owns": "machine rules for cast_check, rhythm_check, calendar_check: wrong names, describe-once ledger, rhythm limits",
+      "not_here": "the canon itself -> bible/; secrets -> rules/reveal-guard.json"
+    },
+    {
       "path": "input/rules/lang-exceptions.json",
       "kind": "RULE",
       "owns": "words and phrases the language-rule check must not flag",

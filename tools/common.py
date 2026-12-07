@@ -105,7 +105,8 @@ def read(path, default=""):
         return default
     if bad:
         print(f"WARNING: {path} is not valid UTF-8 ({bad} lines read as Windows-1252); run python3 tools/save.py to normalize it", file=sys.stderr)
-    return text
+    # A Windows checkout (core.autocrlf) makes every line end CRLF: paragraph splits on a blank line then find nothing and the checks go blind.
+    return text.replace(chr(13) + chr(10), chr(10)) if chr(13) in text else text
 
 
 

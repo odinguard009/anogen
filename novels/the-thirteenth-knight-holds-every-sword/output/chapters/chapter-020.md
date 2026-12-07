@@ -2,7 +2,7 @@
 
 > "A map is an argument. The winner is the one who holds the pointer." - palace aide's note
 
-Valerius Argent stood behind his father's chair in the war council room.
+Crown Prince Valerius Aurenmark stood behind his father's chair in the war council room.
 
 The room was long and high, with a table of dark wood and a map that covered half the wall. Windows ran along one side, and the evening light came through them in long bars. Ministers sat in rows. Generals stood by the map. Clerks wrote in the corners.
 

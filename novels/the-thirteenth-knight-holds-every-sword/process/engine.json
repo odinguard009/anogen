@@ -5,7 +5,7 @@
       "end": 50,
       "name": "The Rooftop",
       "max": 50,
-      "status": "planned"
+      "status": "writing"
     },
     "2": {
       "start": 51,
@@ -46,14 +46,14 @@
     "stop_reason": ""
   },
   "hold": {
-    "active": true,
-    "reason": "Chapters 1-86 archived 2026-12-07 (owner order) so another AI can rewrite from chapter 1. Write nothing until the owner gives an explicit writing order and clears the HOLD."
+    "active": false,
+    "reason": ""
   },
   "quality_gate": {
     "strict": true,
     "min_words": 2000,
     "max_words": 2500
   },
-  "next_chapter": 87,
-  "reason": "arc 2 in progress (ch 1-86 written, arc 1 complete); no batch running; sync fixed 2026-12-07"
+  "next_chapter": 1,
+  "reason": "restart 2026-12-07: rewrite from ch1 by owner order (opencode session)"
 }

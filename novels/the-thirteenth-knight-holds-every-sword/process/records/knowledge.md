@@ -45,3 +45,5 @@ Old chapters are archived; these are the traps they fell into. Each is a rule un
 - Eden often uses opened Pillars/Void knights for mission obstacles (commander style), not always group fights.
 - ch 3: Vesk (a Pillar, shadow form) and the Vigil know Eden fought the Veil at the Solmarch exchange; Vesk says the mana orb gave three tones, not four. Eden alone heard the faint fourth tone.
 - ch 3: Ysolde Lisle (note signed Y.L.) knows the Vigil acted at the exchange and asks for Form 13-B, sealed. Rowan's name is circled on the call list; Lysette and the Committee do not know this yet on the page.
+- ch 40: Ysolde learns the drain seal's second signature was Strent's routine maintenance order and the sergeant's signature is a copy (from the Crown Police inquiry). Eden does not know it before ch 40 on the page.
+- ch 17: Valerius senses Eden is worth watching; he does not know the identity (S1: not allowed before 160; hint only).

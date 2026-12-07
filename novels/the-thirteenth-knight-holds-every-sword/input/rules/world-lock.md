@@ -253,3 +253,9 @@ Purpose: every breach in the story must name its vector, the normal check it pas
 
 ### 21e. Name rule
 The world-lock name is **Felix Ashgrove** (characters.md and the chapters). "Felix Ashgrove" in section 10 was a typo and is corrected.
+
+### 21f. Investigation after the Ball (plot fix, 2026-12-08)
+- The Crown Police inquiry (opened after the Ball; ch 27) finds the copied sergeant's signature and the copied Crown Register stamp. It does not find the reopening's true author on the page.
+- The drain seal's second signature is Strent's own routine maintenance order, signed for the school head as the rules allow (21b.3). The inquiry treats it as clerical. Strent stays in post; his exposure is at ch 185 (P-A1, the owner's choice).
+- Who learns what: Ysolde learns the seal and the copy in ch 40 (the inquiry reaches her desk). Eden does not learn it on the page before 40. Felix, Lysette and the school staff do not learn it (S1 and N3).
+- Route tightened after the Ball: forms are checked against the Crown Register's book, not by stamp only; the shaft post is manned by a sergeant.

@@ -1,7 +1,7 @@
 # Plot audit ledger (owner order 2026-12-08: check every plot line, find plotholes, fix logic)
 Kind: LEDGER | Owns: one row per chapter line: read, hole, fix, files changed | Not here: the chapter lines themselves (arc-N.md), the security model (input/rules/world-lock.md section 21)
 
-Coverage: arc 1 = 50 of 50 lines read (full text for ch 1-3 as written, 7, 8, 13, 15, 18, 19, 22-25, 28, 36, 41, 45, 48; full lines for the rest). Arcs 2-18 = 0 of 785 lines (not yet audited). Arcs 10-18 are block outlines and need expanding first (E7).
+Coverage (numbers): arc 1 = 50 of 50 chapter lines re-read with the Read tool after the first fixes (second pass, 2026-12-08). Arcs 2-18 = 0 of 785 lines (not audited). Bible plot facts (secrets, reveals, timeline, characters, groups) are in scope and not yet audited. Arcs 10-18 are block outlines (expand first, E7).
 
 | ch | read | hole | fix | files |
 |---|---|---|---|---|
@@ -26,7 +26,7 @@ Coverage: arc 1 = 50 of 50 lines read (full text for ch 1-3 as written, 7, 8, 13
 | 21 | yes | none | none | - |
 | 22 | yes | Ember dye-works cell: no police warrant on the page | Vigil finds the proof; warrant after (world-lock 21c.3) | world-lock 21 |
 | 23 | yes | none (Ysolde doubles the Crown Police guard) | none | - |
-| 24 | yes | Ashen seize the atrium inside a guarded royal event | kitchen fire draws the Guard down the east stairs; Ashen come up the service shaft from the drain | arc-1 ch 24 |
+| 24 | yes | Ashen seize the atrium inside a guarded royal event | second kitchen fire (canteen hand hired before the search rule) and a forged relief order pull the shaft constable away; the drain seal reopened on Strent's signature and a forged sergeant's | arc-1 ch 24; world-lock 21d rows 24-25 |
 | 25 | yes | hostage siege: Royal Guard arrives late | Guard already moved to the kitchen fire (ch 24); Crown Police cordon after | arc-1 ch 25 (no edit; consistent with 24) |
 | 26 | yes | none | none | - |
 | 27 | yes | none | none | - |
@@ -43,7 +43,7 @@ Coverage: arc 1 = 50 of 50 lines read (full text for ch 1-3 as written, 7, 8, 13
 | 38 | yes | none | none | - |
 | 39 | yes | none | none | - |
 | 40 | yes | groundskeeper's boots missing from camp stores: the stores are run by the Veil | camp stores under Crown Police seal (world-lock 21d) | world-lock 21 |
-| 41 | yes | tunnel mouth found and nobody seals or watches it | camp orders a soldier watch; roster drawn by the groundskeeper (the Veil, plant for 45) | arc-1 ch 41 |
+| 41 | yes | tunnel mouth found and nobody seals or watches it | Wall Army orders the watch; oil and seal hoods come from the Supply Corps store kept by the contract groundskeeper (the Veil, plant for 45) | arc-1 ch 41 |
 | 42 | yes | none | none | - |
 | 43 | yes | none | none | - |
 | 44 | yes | none | none | - |
@@ -51,6 +51,7 @@ Coverage: arc 1 = 50 of 50 lines read (full text for ch 1-3 as written, 7, 8, 13
 | 46 | yes | none | none | - |
 | 47 | yes | none | none | - |
 | 48 | yes | Strent arrives first at the front, unexplained | came up with the school's inspection party the day before, on the school head's order signed by Strent | arc-1 ch 48 |
+| note | - | first pass errors fixed in the second pass: Merrow named as commander of the Royal Guard (wrong: the Duke heads it, section 4b); Wall jurisdiction given to Crown Police (wrong: Wall Army, Order of the Tower); the ch 24 kitchen fire pulled the whole Guard (wrong: only the shaft constable is relieved); the ch 41 watch roster drawn by a civilian (wrong: the Army sets watches) | fixed in world-lock 21c.2, 21d rows 24-25 and 40-41, arc-1 ch 24 and 41 | world-lock, arc-1 |
 | 49 | yes | none | none | - |
 | 50 | yes | none | none | - |
 

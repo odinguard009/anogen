@@ -30,3 +30,10 @@ One `## Ch N - Title` block per chapter, replaced by tools/bk.py.
 - Arms class (Okoru): Lysette vs Seraphine bout (two short guns vs compact rotary-barrel gun in red hatbox) shows Seraphine closes gap; Rowan (riot shield + short sword) vs Clara ([Mora] close, [Renn] holstered).
 - Eden paired with Rowan and only blocks; stray practice-blade tip hits Lysette's shoulder; Eden's body reacts (cold stomach, two-second count/log) while he is late to ordinary mistakes.
 - Lysette notices the delayed-but-danger-fast reaction; Okoru watches Eden too long.
+
+## Ch 5 Undercroft Drill
+- hook: the cracked core is packed with grey dust.
+- Undercroft drill: rigged construct (limiter cut, doubled core plate) targets Lysette in stone-circle maze; Rowan/Clara held across maze.
+- Lysette fights well and long, breaks arms/leg options, uses [Recall Step] (first use) to step into replayed footprints into blind spot.
+- Construct pins Lysette at north wall as oiled false wall timer nears three minutes; Eden uses jammed practice bar and wall timing (no powers) to pull her clear.
+- Jammed joint locks; construct's core dies on Lysette's crack; Okoru finds grey dust and doubts "by feel".

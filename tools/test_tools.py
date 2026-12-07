@@ -471,6 +471,8 @@ def language_export_tests():
         return r.returncode, r.stdout + r.stderr
     try:
         subprocess.run(["git", "init", "-q"], cwd=repo)
+        subprocess.run(["git", "config", "user.email", "t@t.t"], cwd=repo)
+        subprocess.run(["git", "config", "user.name", "t"], cwd=repo)
         c, o = go("tools/novel.py", "new", "nopex", "--title", "X", "--language", "ja")
         check("language: a non-Latin story language is refused, not passed silently", c != 0 and "not supported" in o, o)
         c, o = go("tools/novel.py", "new", "nolang", "--title", "X")

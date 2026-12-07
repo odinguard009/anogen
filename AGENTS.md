@@ -48,6 +48,7 @@ outline line -> scene card -> draft in `process/drafts/ch-NNN.md` -> four revisi
 - E9. RELEASE: an arc EPUB is built only when its arc is complete (build_epub.py enforces it); a partial EPUB only when the owner asks. Arc and book size limits are in each novel's `input/modules.json` settings and `input/novel.md`.
 - E10. STANDING AUTHORITY: the owner permits any AI operating this repo to read, edit, merge and update ANY file or locked setting to keep the factory consistent, as long as the change is logged (factory changes in `docs/decisions.md`, novel changes in the novel's `process/decisions.md`) and the owner's newest order is kept. Chapters are NOT edited without a writing or rewrite order. Actions needed for the project (repo read/write/push, web access, scripts, publishing the reading page) are pre-authorized. Ask the owner only for decisions that are his (reveals, canon, direction); otherwise pick the quality default and log it. PERMANENT OWNER ORDER (2026-12-01): never ask the owner whether to run a check, a full verification, a fix or a follow-up that the work needs; do it, log it, then report. Do not end a report with an offer or a question about work you could do yourself.
 - E11. CONTENT LIMITS: no sexual content, no ecchi, no harem; no real person or real place names on the page.
+- E12. WRITING STANDARD (owner order 2026-12-08, permanent): `engine/writing-standard.md` is binding for every novel and every AI. It lists the rules, their checks and the rules that are checked by reading only. The owner gave permanent permission to unlock, read and change the locked engine and style files that this standard needs (E10); each change is logged and the engine lock is rehashed with `tools/rehash_lock.py`. Battle minimum: 600 words of action (engine/battle.md).
 - Setting audit: `tools/setting_audit.py` reads every live file against the novel's `input/rules/world-lock.json`; a line may name a retired term only if it says why. The rule is written once, as a machine rule (world-lock.json, input/rules/canon-facts.json, input/rules/reveal-guard.json), then in prose.
 
 ## Commit and push
@@ -55,7 +56,7 @@ outline line -> scene card -> draft in `process/drafts/ch-NNN.md` -> four revisi
 
 ## Another AI
 Quick start for ANY AI (no tool-specific features needed):
-1. Read this file to the end, then `engine/writer-guide.md` (one page).
+1. Read this file to the end, then `engine/writer-guide.md` (one page) and `engine/writing-standard.md` (the permanent writing rules for every novel).
 2. Run `python3 tools/start.py`. It tells you the active novel and the NEXT step. Do only what it says.
 3. Read the active novel's `input/novel.md` and `input/rules/world-lock.md` before judging any text.
 4. Canon is in `input/bible/` (FACT files), outline in `input/outline/`, style in `input/style/style-pack.md` (locked). Words are plain English, level A2 for the story.

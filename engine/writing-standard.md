@@ -1,0 +1,47 @@
+# Writing standard (permanent; for ANY AI and any novel)
+
+Kind: RULE | Owns: the writing rules that apply to every novel in this factory, in one place | Not here: a novel's canon (its input/bible), a novel's own style details (its input/style/style-pack.md)
+
+Owner order 2026-12-08 (permanent, "tidak perlu minta lagi"): these rules are binding for every chapter written or rewritten from now on. Each rule says how it is checked. A rule with "by reading" has no tool; the writer must read the chapter and check it by hand.
+
+## A. Scope and process
+1. **One chapter at a time, in order.** Scene card, draft in `process/drafts/ch-NNN.md`, four revision passes by hand, gate, record. (roles/writer.md)
+2. **Edit by hand only.** Repairs are made with the Edit tool on the draft. Never fix text with a script that cuts, joins or swaps words (AGENTS.md E7). Scripts may count, not write. By reading, plus `tools/gate.py N`.
+3. **Gate before record.** `python3 tools/gate.py N` must print PASS. It promotes the draft to `output/chapters/`. Then `python3 tools/bk.py N SUMMARY STATE --trailer ...` records it. (gate.py, bk.py)
+4. **HOLD is the owner's switch.** Write nothing under HOLD. Only the owner's writing order clears it. (engine_state.py hold)
+5. **Log every owner order and every rule change** in the novel's `process/decisions.md`, or in `docs/decisions.md` for factory changes. (AGENTS.md E10)
+
+## B. Length and shape
+6. **Chapter length:** 2000 to 2500 words (gate). Aim 2100 to 2400. Never padded. (check_chapter.py)
+7. **Battle chapters:** the outline line carries `type: battle`, `card:` (place, foe, stakes, clock, beats, new=one mechanic) and `phases=` and `cost=`. The action in the chapter is at least **600 words**, with at least **5 distinct exchanges**, and the finish paragraph is clear and one picture. (engine/battle.md; check_chapter.py, ERROR)
+8. **Battle beats in order:** bait, enemy ahead, hero turns it, one finishing move, witness reaction. Show the setup. Hide only what it will cost the enemy. (engine/battle.md section 2; by reading)
+9. **One new mechanic per battle**, stated plainly before or at its first use. (engine/battle.md section 3; by reading)
+10. **Fights may have less dialogue** than the usual 25 to 40 percent guide. Other scenes keep the guide. (style-pack section 4; check_chapter shows the share as a warning)
+
+## C. Scene opening and description
+11. **First three sentences of every scene:** say when (day, hour, or a time word) and who is there. Say where too. The place may come through the character's movement (a door, a stair, a cold corridor). Give one light or weather cue only when it matters to what the character does. (style-pack section 2; check_chapter.py warns when no time cue is found)
+12. **One scale cue per chapter:** a distance, a travel time, a crowd or a map (world-lock). (by reading)
+13. **One adjective per noun at first sight.** At a noun's first appearance, use at most one adjective. The rest of the look comes from action or consequence: a singed edge, soot on the hands, a chill in the fingers. Never stack three adjectives ("raven-black, alabaster, gleaming silver"). (style-pack section 5; check_chapter.py warns on stacked adjectives)
+14. **Describe a look once.** A recurring character, object or place gets its look cues at the first mention, then never again except for a look change or a first reveal. (style-pack section 2 and 10; cast_check.py N13 ledger)
+15. **No info dump at a scene's opening.** A character's history comes through dialogue or an event, not as a block of narration. (style-pack section 10; by reading)
+
+## D. Feeling, voice and dialogue
+16. **The flat protagonist shows nothing in narration.** The reader sees what he does and what others see of him. (style-pack section 1; by reading)
+17. **Quiet beats need a visible reaction.** Avoid "did not" and "said nothing" as the whole beat. Give a hand, a step, a look away, or a short line instead. More than six such beats in a chapter gives a warning. (check_chapter.py)
+18. **Explanations are spoken.** Plans, rules and backstory come from characters in short question-and-answer lines, not from narration. (style-pack section 4; by reading)
+19. **Each speaker keeps a habit**, and every line answers the line before it. (style-pack section 4; by reading)
+
+## E. Names and knowledge
+20. **First mention of a name explains it.** The page says what the name is, or who the point-of-view character knows it from. (intro_check.py, a gate step)
+21. **Who may know what, when.** `process/records/knowledge.md` and the novel's canon files decide it. A reveal before its chapter is an error. (reveal_guard.py, cast_check.py)
+22. **At most two new named people per chapter** (style-pack section 5). Not mechanically checked yet: count them by reading and log any deviation in `process/decisions.md`.
+23. **Canon names come from the bible** (glossary and characters). Never invent a canon fact in a chapter: if the outline does not give it, do not add it. (world_check.py, cast_check.py)
+
+## F. Records after a chapter
+24. **Debts and first uses are recorded.** A promise made on the page goes into `process/records/debts.md`. A first use of a power or gear goes into `input/style/techniques.md` (first-use ledger). What a character now knows goes into `process/records/knowledge.md`. (writer role step 7; by reading)
+25. **Summary and state** are written for every chapter in the bk.py format. (roles/writer.md)
+
+## G. Checks that run
+- `tools/gate.py N` (blocking): length, syntax, rewrite guard, reveal guard, cast and N13, intro, battle craft, calendar, rhythm, validate, language rules, AI tells.
+- `tools/check_chapter.py` (warnings): stacked adjectives, time cue in scene openings, 'did not' beats, dialogue share, sentence variety.
+- Rules marked "by reading" have no tool. A clean checker never replaces reading the chapter (writer-guide step 5).

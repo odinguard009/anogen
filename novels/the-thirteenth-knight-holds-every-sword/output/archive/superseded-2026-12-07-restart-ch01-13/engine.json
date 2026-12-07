@@ -1,0 +1,59 @@
+{
+  "arcs": {
+    "1": {
+      "start": 1,
+      "end": 50,
+      "name": "The Rooftop",
+      "max": 50,
+      "status": "writing"
+    },
+    "2": {
+      "start": 51,
+      "end": 100,
+      "name": "Lanterns and Ledgers",
+      "max": 50,
+      "status": "planned"
+    },
+    "3": {
+      "start": 101,
+      "end": 150,
+      "name": "",
+      "max": 50,
+      "status": "planned"
+    },
+    "4": {
+      "start": 151,
+      "end": 200,
+      "name": "Argentine",
+      "max": 50,
+      "status": "planned"
+    },
+    "5": {
+      "start": 201,
+      "end": 250,
+      "name": "The Teeth",
+      "max": 50,
+      "status": "planned"
+    }
+  },
+  "batch": {
+    "mode": "none",
+    "target": 0,
+    "arc": null,
+    "max": null,
+    "start_chapter": null,
+    "status": "idle",
+    "stop_reason": ""
+  },
+  "hold": {
+    "active": false,
+    "reason": ""
+  },
+  "quality_gate": {
+    "strict": true,
+    "min_words": 2000,
+    "max_words": 2500
+  },
+  "next_chapter": 1,
+  "reason": "restart 2026-12-07: rewrite from ch1 by owner order (opencode session)"
+}

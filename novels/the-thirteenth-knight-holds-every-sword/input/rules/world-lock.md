@@ -259,3 +259,13 @@ The world-lock name is **Felix Ashgrove** (characters.md and the chapters). "Fel
 - The drain seal's second signature is Strent's own routine maintenance order, signed for the school head as the rules allow (21b.3). The inquiry treats it as clerical. Strent stays in post; his exposure is at ch 185 (P-A1, the owner's choice).
 - Who learns what: Ysolde learns the seal and the copy in ch 40 (the inquiry reaches her desk). Eden does not learn it on the page before 40. Felix, Lysette and the school staff do not learn it (S1 and N3).
 - Route tightened after the Ball: forms are checked against the Crown Register's book, not by stamp only; the shaft post is manned by a sergeant.
+
+### 21g. Parades, banners and large crowds (plot fix, 2026-12-08)
+- A state event route (Founders' Day) is closed to traffic. Every vehicle needs a route pass signed by the Crown Police and checked at each bracket against the Crown Register's book (21b/21c). Banner brackets are guarded by Crown Police and sworn constables on foot.
+- A pass forged from a copied stamp gets a truck through the first check only. The bracket check compares the load manifest with the pass; a load of stones with a false bottom is the thing it misses, which is why the police lost the trucks (ch 83-88) rather than the route.
+- The Vigil has no public role at a parade. The public blames the Thirteenth Vigil because the crowd sees only light and a falling banner; the police report names the Thirteenth because it is the story the police can tell (ch 90, ch 93).
+
+### 21h. Emergency powers (scope and date, plot fix, 2026-12-08)
+- Signed by the king on 17 June PR 113 (ch 94), after the Founders' Day parade (ch 83-90) and the police report that names the Thirteenth Vigil.
+- Scope: for ninety days, Crown Police may hold and question any person named in a sealed Form 13-B without a warrant, and may search a site where a Veil or graft is reported. Ordinary citizens keep their warrant rights. The power does not apply to Hallowcrest's own students or staff without a Committee notice.
+- The emergency powers override 21c.3 only inside that scope and only for ninety days.

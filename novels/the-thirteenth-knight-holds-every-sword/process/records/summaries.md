@@ -50,3 +50,9 @@ One `## Ch N - Title` block per chapter, replaced by tools/bk.py.
 - Eden uses medical exemption loophole ("doctor said roofs, not beds"); Lysette rejects it.
 - In lunch line, a girl in Ashen red trim slips Eden a black card with pressed ash-rose: "Remember Thornmere"; Eden uses it as bookmark.
 - Seraphine needles Felix on the library stairs; Eden escapes to roof.
+
+## Ch 8 Moonlight Grading
+- hook: Strent says "Wren. A Thornmere name. Your mother must have sung that to you too." Eden never told anyone she sang.
+- Eden and Felix trace grey dust in lamp-less Undercroft workshops; find dead master's signed requisition and drag marks.
+- Saboteur in dark-red trim returns for dust; Felix pins cloth bag with [Nera] (mana-lock, no kill, no proof) but saboteur escapes.
+- On stair, Vice-headmaster Halvard Strent grades by moonlight, hums Eden's mother's lullaby, and links Wren to Thornmere.

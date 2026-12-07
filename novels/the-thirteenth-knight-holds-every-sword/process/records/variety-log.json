@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "chapter": 3,
+    "picks": {
+      "opening_type": "a flat factual thought of the point-of-view character",
+      "scene_shape": "quiet scene that turns sharply",
+      "tension_type": "outmatched opponent",
+      "emotional_tone": "relief with a catch",
+      "comic_device": "banter between allies",
+      "conflict_type": "duel with a technical twist",
+      "pacing_shape": "fast start, slows into consequence",
+      "hook_type": "an action shown with no explanation"
+    }
+  }
+]

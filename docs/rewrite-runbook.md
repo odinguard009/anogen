@@ -6,7 +6,7 @@ For an owner order to rewrite written chapters. Without that order no written ch
 1. `python3 tools/start.py --novel <slug>`: 0 ERROR lines, setting audit PASS. A HOLD or a running batch of another session stops you.
 2. `python3 tools/ci.py` prints GREEN (add `--full` once per session). If it is red, fix that first; never push red.
 3. Read AGENTS.md, `engine/writer-guide.md`, the novel's `input/novel.md`, `input/rules/world-lock.md`, `input/style/style-pack.md`, `input/bible/appearance.md`. Note the describe-once rule (N13): a character, object or place is described once, at its first mention in the novel; never repeated afterwards.
-4. `python3 tools/rewrite_queue.py --write` builds `process/records/rewrite-queue.md` (tier per chapter, in chapter order).
+4. If the written chapters still stand, `python3 tools/rewrite_queue.py --write` builds `process/records/rewrite-queue.md` (tier per chapter, in chapter order). If the owner had them archived (`engine_state.py reset-draft`, they sit in `output/archive/superseded-DATE/chapters/`), there is no queue: you write chapter 1, 2, 3 ... as new chapters; the archived text is reference only (beats and good lines), the bible and the outline are the canon. A HOLD stays until the owner's explicit writing order.
 
 ## For every chapter, in chapter order
 1. `python3 tools/rewrite_cards.py N-N` writes the card (outline line, debts, reveal limits, romance stage). Read it, the outline line, the old chapter and the previous chapter's last page.

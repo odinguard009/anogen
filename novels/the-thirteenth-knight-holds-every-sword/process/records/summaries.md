@@ -56,3 +56,10 @@ One `## Ch N - Title` block per chapter, replaced by tools/bk.py.
 - Eden and Felix trace grey dust in lamp-less Undercroft workshops; find dead master's signed requisition and drag marks.
 - Saboteur in dark-red trim returns for dust; Felix pins cloth bag with [Nera] (mana-lock, no kill, no proof) but saboteur escapes.
 - On stair, Vice-headmaster Halvard Strent grades by moonlight, hums Eden's mother's lullaby, and links Wren to Thornmere.
+
+## Ch 9 Form 13-B
+- hook: "Watch the boy with the light." (new target: Ashen cell in lower city).
+- Palace debrief with Ysolde: 13-B form comedy for "not technically a Veil" construct incident; forty-page report says nothing.
+- King Caelus Aurenmark visits warmly and asks if Eden is eating.
+- Ysolde probes about Strent; Eden lies ("nothing to report") despite lullaby/Thornmere knowledge; Ysolde shows sealed envelope "Orders you haven't earned."
+- Assignment: watch lower-city Ashen cell (tram-yard/service routes), eyes first.

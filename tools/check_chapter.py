@@ -193,7 +193,7 @@ def audience_check(num, body):
     found = []
 
     caps = len(re.findall(r"\bDoors?\b", body))
-    labels = len(re.findall(r"\[Door\]", body))
+    labels = len(re.findall(r"\[(?:Vacuss )?Door\]", body))
     if caps - labels > 0:
         found.append(f"audience: capital Door x{caps - labels} in narration: write 'a black opening' for the power")
 

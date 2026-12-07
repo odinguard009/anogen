@@ -750,6 +750,16 @@ def factory_flow_tests():
         (nov / "process/drafts/ch-002.md").write_text("# Chapter 2: Bad\n\nA short draft.\n", encoding="utf-8")
         c, o = go("tools/gate.py", "2", "--novel", "gamma")
         check("flow: a bad draft is not promoted and leaves no chapter file", c != 0 and "not promoted" in o and not (nov / "output/chapters/chapter-002.md").exists(), o)
+        # the path another AI runs for every chapter of a rewrite: new draft over an existing, already recorded chapter
+        rng2 = random.Random(9)
+        nl = chr(10)
+        talk2 = (nl * 2).join('"' + filler(rng2, 90, names).replace(nl, " ") + '"' for _ in range(7))
+        (nov / "process/drafts/ch-001.md").write_text("# Chapter 1: Iron Gate" + nl * 2 + filler(rng2, 1600, names) + nl * 2 + talk2 + nl, encoding="utf-8")
+        c, o = go("tools/gate.py", "1", "--novel", "gamma")
+        check("rewrite: a completely new draft over an existing chapter passes the gate", c == 0 and "RESULT: PASS" in o, o)
+        c, o = go("tools/bk.py", "1", "sum.md", "st.md", "--trailer", "Co-Authored-By: T <t@t.t>", "--novel", "gamma")
+        summ = (nov / "process/records/summaries.md").read_text(encoding="utf-8")
+        check("rewrite: bk.py on a rewritten chapter keeps ONE summary block", c == 0 and summ.count("## Ch 1 ") == 1, o + summ[-400:])
     finally:
         shutil.rmtree(repo, ignore_errors=True)
 
@@ -1075,6 +1085,8 @@ def textguard_tests():
     put(2, "On Tuesday morning Mara crossed the yard with a lamp in her hand. The gate stood open.\n\nThe road was empty.")
     c, o = run(root, "calendar_check.py", "2-2")
     check("calendar: the right weekday passes", c == 0, o)
+    c, o = run(root, "rewrite_queue.py", "--write")
+    check("rewrite queue: lists the chapters in order and writes the PLAN file", c == 0 and "| Chapter | Tier |" in o and (root / "process/records/rewrite-queue.md").exists(), o)
     shutil.rmtree(root, ignore_errors=True)
 
 
@@ -1130,6 +1142,10 @@ def setting_audit_tests():
     write(root / "input/bible/ok.md", "The police use a truck. Old name Seal is retired -> police.\n")
     c, o = run(root, "setting_audit.py")
     check("setting_audit passes clean files and explained mentions", c == 0 and "0 error(s)" in o, o)
+    write(root / ".claude/worktrees/copy/input/bible/bad.md", "The Seal sent a carriage in the 1890s." + chr(10))
+    c, o = run(root, "setting_audit.py")
+    check("setting_audit ignores dot-folders (a worktree copy under .claude is not live story text)", c == 0 and "0 error(s)" in o, o)
+    shutil.rmtree(root / ".claude", ignore_errors=True)
     write(root / "input/bible/bad.md", "The Seal sent a carriage in the 1890s.\n")
     write(root / "roles/x.md", "Use the Crownguard.\n")
     c, o = run(root, "setting_audit.py")

@@ -13,7 +13,7 @@ from pathlib import Path
 
 from common import REPO, ROOT
 
-DOCS = [REPO / "AGENTS.md", REPO / "CLAUDE.md"] + sorted((REPO / "roles").glob("*.md")) + sorted((REPO / "engine").glob("*.md")) + [REPO / "docs" / "standard.md"]
+DOCS = [REPO / "AGENTS.md", REPO / "CLAUDE.md"] + sorted((REPO / "roles").glob("*.md")) + sorted((REPO / "engine").glob("*.md")) + [REPO / "docs" / "standard.md", REPO / "docs" / "rewrite-runbook.md"]
 FACTORY = ["", "tools", "engine", "roles", "docs", "templates/novel", "tests", ".github/workflows"]
 NOVEL = ["", "input", "process", "output"]
 OLD = re.compile(r"(^|/)(story|ops|out|schedule\.py|chapters)(/|$)")

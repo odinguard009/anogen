@@ -10,4 +10,5 @@ Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situ
 - Open threads: emergency powers; fake cards/fake openings; Hald secret; Kell/Volkhovar route; "one more"; stopped truck/box.
 
 ## Next
-- Ch 87 per arc-2 outline. Obey world-lock/canon, N12/N13, no info dump.
+- Owner order 2026-12-07: chapters 1-86 are rewritten by another AI, in chapter order, following docs/rewrite-runbook.md and process/records/rewrite-queue.md. Written chapters are not patched in any other way.
+- Ch 87 per arc-2 outline only on a writing order. Obey world-lock/canon, N12, N13 (describe once, at first mention), no info dump.

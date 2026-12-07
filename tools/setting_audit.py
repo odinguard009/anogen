@@ -52,7 +52,8 @@ def live_files():
         if not p.is_file() or p.suffix.lower() not in TEXT_EXT:
             continue
         rel = p.relative_to(REPO)
-        if any(part in SKIP_DIRS for part in rel.parts) or p.name in SKIP_NAMES:
+        # dot-folders (.claude/worktrees holds a full second copy of the repo, .serena, .vscode) are tool state, never live story files
+        if any(part in SKIP_DIRS for part in rel.parts) or any(part.startswith(".") for part in rel.parts[:-1]) or p.name in SKIP_NAMES:
             continue
         # other novels are not audited against this novel's lock
         if rel.parts[:1] == ("novels",) and len(rel.parts) > 1 and rel.parts[1] != ROOT.name:

@@ -9,3 +9,10 @@ One `## Ch N - Title` block per chapter, replaced by tools/bk.py.
 - He recognizes Lysette Hollen (committee, fifth-year) and offers his mother's handkerchief (silver feather).
 - Lysette scolds him for missing spell grammar; timetable/numbers exchange; she writes his lateness down.
 - Lysette mentions Rowan Tallis gave her a burned paper lantern and asked Clara to the Ball; she keeps the handkerchief "to wash it".
+
+## Ch 2 Timetable
+- hook: Lysette writes in her black book: "Why does the Prince know him?"
+- Eden dreams of Tutor's board and the Landlord's voice, a locked door with a silver hairpin in its keyhole.
+- Lysette brings Eden a timetable and a spare; he goes to drill and meets Felix Ashgrove ("Eaten today?" / "Technically.").
+- Eden answers Brandmeier's trap question in six correct words; circle lunch shows Rowan/Clara with practice marks and Lysette with red committee band.
+- On stairs, Crown Prince Valerius Aurenmark recognizes Eden; "No/Yes" exchange; "on a timetable" / "Pity."

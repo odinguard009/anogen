@@ -16,5 +16,8 @@ Input: the output of `python3 tools/context_pack.py` (read it once; do not re-re
    Update the ledger files (`process/records/debts.md`, `input/style/techniques.md`, `process/records/knowledge.md`, `input/bible/glossary.md`) only for what that tag line reports; record only what is on the page.
 8. bk.py already validated and pushed; read its last lines.
 
+## Permanent writing standard (owner order 2026-12-08)
+Read `engine/writing-standard.md` before every chapter. It sets the length, the 600-word battle minimum, the one-adjective rule, the time cue in each scene opening, the visible reaction for quiet beats, and the rule that repairs are made by hand with the Edit tool, never by a script that swaps words. Work on `process/drafts/ch-NNN.md` (copy from output for a rewrite), then gate, then record.
+
 ## Style
 The novel's style pack is the one style source and wins over every older file; `engine/writer-guide.md` is the one-page summary for any AI; `engine/plain-reading.md` and `engine/craft-skills.md` apply to every chapter. Tool feedback: syntax checks are ERRORS, the rest are guides.

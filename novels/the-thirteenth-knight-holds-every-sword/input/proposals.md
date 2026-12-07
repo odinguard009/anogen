@@ -44,3 +44,8 @@ P20. REWRITE CH1-140 PLAN (2026-12-06, active planning). Goal: rewrite ch1-140 f
 P21. ORIGIN MYTH (resolved 2026-12-06). Aiwa/Origin Goddess fled another universe from Origin Hushborn, merged with Elysmar (living planet/mind). From her remains came mana veins/life/guardian gods (human-like form chosen for will/hands/tools/language). Guardian gods won first war but were drained; Origin Hushborn wounded south pole and slept. Hundreds of thousands of Elysmar years later Aiwa locked guardian souls and broke their bodies to create first humans of all races; souls reincarnate when Hushborn return. ~600+ years before PR 112 Hushborn stirred and reopened wound; Aiwa had prepared mana/aura/Tenet/spirit. Reveal gradually, no info dump. Must stay consistent with Aiwa/Myrrhen/Ten Sovereigns/host canon.
 
 P22. PILLAR/GENERAL SCHEDULE (resolved 2026-12-06). All 12 Pillars and Eden's generals must be out/opened before chapter 600. Oreth XI opens ch563 (arc 13). Idrun XII opens ch588 (arc 13) and fulfills Last Ending at Throne of Nothing ch760.
+
+## Proposals from the plot audit (2026-12-08; owner decides, nothing here is applied)
+- P-A1. Strent's exposure: secrets.md says Strent is exposed at 185. Arc 1 now has him hold the Undercroft drain's second signature (ch 8, world-lock 21d) and arrive at the front with the inspection party (ch 48). Decide: keep exposure at 185, or move it earlier.
+- P-A2. The Ball: kept open with doubled guards (world-lock 21b.5). Alternative: cancel the Ball publicly and lose the ch 24-25 set piece. Owner's choice.
+- P-A3. Duke's escort: stood down at Eden's request (ch 28). Alternative: the Duke sends it anyway and the gang is beaten off by the escort. Owner's choice.

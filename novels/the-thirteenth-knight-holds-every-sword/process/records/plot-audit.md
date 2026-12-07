@@ -1,0 +1,57 @@
+# Plot audit ledger (owner order 2026-12-08: check every plot line, find plotholes, fix logic)
+Kind: LEDGER | Owns: one row per chapter line: read, hole, fix, files changed | Not here: the chapter lines themselves (arc-N.md), the security model (input/rules/world-lock.md section 21)
+
+Coverage: arc 1 = 50 of 50 lines read (full text for ch 1-3 as written, 7, 8, 13, 15, 18, 19, 22-25, 28, 36, 41, 45, 48; full lines for the rest). Arcs 2-18 = 0 of 785 lines (not yet audited). Arcs 10-18 are block outlines and need expanding first (E7).
+
+| ch | read | hole | fix | files |
+|---|---|---|---|---|
+| 1-3 | yes | none against the security model (ch 1 class card is the gate check) | none | world-lock 21 |
+| 4 | yes | none | none | - |
+| 5 | yes | the rigged construct's core: who rigged it is open (planted to ch 22 and 95) | none; plant kept | - |
+| 6 | yes | none | none | - |
+| 7 | yes | Ember card in the school lunch line: no staff vetting check on canteen suppliers | supplier's canteen hand is the Ember (payoffs ch 19) | arc-1 ch 7 |
+| 8 | yes | Undercroft drain open to the lower city: saboteur comes in | Crown Police seal the drain; Strent signs the second signature (plant for ch 24) | arc-1 ch 8 |
+| 9 | yes | none | none | - |
+| 10 | yes | none | none | - |
+| 11 | yes | Ember in a staff coat inside the school: badge copied | badge checked against supplier list each morning (world-lock 21d) | world-lock 21 |
+| 12 | yes | none | none | - |
+| 13 | yes | student death handled by the Committee | Crown Police sergeant signs the death; Committee only records attendance | arc-1 ch 13 |
+| 14 | yes | none | none | - |
+| 15 | yes | Embers in the lower city with no police presence | Vigil proof first, then Crown Police raid (world-lock 21c) | world-lock 21 |
+| 16 | yes | none | none | - |
+| 17 | yes | none | none | - |
+| 18 | yes | Ball guest list matches the call list from ch 3: the list leaked | reprint under a new code (Ysolde) | arc-1 ch 18 |
+| 19 | yes | kitchen explosion five days before the Ball with no cause | bomb in a flour sack from the supplier whose hand vanished after ch 7 | arc-1 ch 19 |
+| 20 | yes | none | none | - |
+| 21 | yes | none | none | - |
+| 22 | yes | Ember dye-works cell: no police warrant on the page | Vigil finds the proof; warrant after (world-lock 21c.3) | world-lock 21 |
+| 23 | yes | none (Ysolde doubles the Crown Police guard) | none | - |
+| 24 | yes | Ashen seize the atrium inside a guarded royal event | kitchen fire draws the Guard down the east stairs; Ashen come up the service shaft from the drain | arc-1 ch 24 |
+| 25 | yes | hostage siege: Royal Guard arrives late | Guard already moved to the kitchen fire (ch 24); Crown Police cordon after | arc-1 ch 25 (no edit; consistent with 24) |
+| 26 | yes | none | none | - |
+| 27 | yes | none | none | - |
+| 28 | yes | Argentine heir alone; a gang stops the car on the pass road | escort stood down at Eden's request (Duke allowed it) | arc-1 ch 28 |
+| 29 | yes | none | none | - |
+| 30 | yes | gang paid through the car route (who knew the route) | Strent's letter links him (plant for 50, 99, 185) | - |
+| 31 | yes | none | none | - |
+| 32 | yes | none | none | - |
+| 33 | yes | none | none | - |
+| 34 | yes | none | none | - |
+| 35 | yes | none | none | - |
+| 36 | yes | Veil in the garrison (native mechanism: Veils wear trusted faces) | Vigil takes it (world-lock 21a) | world-lock 21 |
+| 37 | yes | none | none | - |
+| 38 | yes | none | none | - |
+| 39 | yes | none | none | - |
+| 40 | yes | groundskeeper's boots missing from camp stores: the stores are run by the Veil | camp stores under Crown Police seal (world-lock 21d) | world-lock 21 |
+| 41 | yes | tunnel mouth found and nobody seals or watches it | camp orders a soldier watch; roster drawn by the groundskeeper (the Veil, plant for 45) | arc-1 ch 41 |
+| 42 | yes | none | none | - |
+| 43 | yes | none | none | - |
+| 44 | yes | none | none | - |
+| 45 | yes | the watch is the Veil's own; Mawgate opens when it dies | Vigil takes the Veil; watch changed to soldiers from another unit | world-lock 21 |
+| 46 | yes | none | none | - |
+| 47 | yes | none | none | - |
+| 48 | yes | Strent arrives first at the front, unexplained | came up with the school's inspection party the day before, on the school head's order signed by Strent | arc-1 ch 48 |
+| 49 | yes | none | none | - |
+| 50 | yes | none | none | - |
+
+Open items for the owner (canon-level, go to input/proposals.md before any change): Strent's exposure timing (he is exposed at 185 per secrets.md; ch 8 and ch 24 now show he holds the drain seal); the Ball security choice (kept open with doubled guards, world-lock 21b.5).

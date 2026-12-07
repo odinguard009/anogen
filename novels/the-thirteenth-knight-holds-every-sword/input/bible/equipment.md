@@ -39,7 +39,7 @@ Kind: FACT | Owns: weapons, armor, objects, daily clothing | Not here: abilities
 
 ### Distinctive gear (owner order 2026-11-29; storage and circle update)
 
-Rule 1 (one detail and pattern): every named weapon and armor belongs to one user and has ONE visible detail that belongs to that user alone, plus the CORAK (bible/equipment.md): base colour or material, one accent pattern, one light or texture. First use: one plain "what you see" sentence during the action, then the name in brackets, then the plain phrase after.
+Rule 1 (one detail and pattern): every named weapon and armor belongs to one user and has ONE visible detail that belongs to that user alone, plus the PATTERN (bible/equipment.md): base colour or material, one accent pattern, one light or texture. First use: one plain "what you see" sentence during the action, then the name in brackets, then the plain phrase after.
 
 Rule 2 (storage belongs to the user; four categories in bible/systems.md: Void, Vault, Stillwater, Tenet or physical): every user keeps their gear in a way that fits who they are. No two users store gear the same way. The storage is shown on the page the first time the gear comes out, and does not change unless the chapter shows why.
 

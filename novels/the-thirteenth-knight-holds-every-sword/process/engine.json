@@ -5,7 +5,7 @@
       "end": 50,
       "name": "The Rooftop",
       "max": 50,
-      "status": "writing"
+      "status": "planned"
     },
     "2": {
       "start": 51,
@@ -46,8 +46,8 @@
     "stop_reason": ""
   },
   "hold": {
-    "active": false,
-    "reason": ""
+    "active": true,
+    "reason": "Restart from zero (owner order 2026-12-07): no chapters; wait for a writing order"
   },
   "quality_gate": {
     "strict": true,

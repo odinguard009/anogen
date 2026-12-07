@@ -515,3 +515,5 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - 2026-12-07 (owner order): the 8 GitHub Releases of the old text and all 16 remote and local git tags (arc-1..5, by-opencode-*) were deleted; the old EPUBs (chapters-1-10 ... 1-70) moved from output/books to output/archive/superseded-2026-12-07/books/. Git history still holds every file.
 
 - 2026-12-07 (owner order): another AI (opencode) cleared the HOLD, wrote ch 1-13, archived them to output/archive/superseded-2026-12-07-restart-ch01-13 and restarted at ch 1 (ch 1 written, ch 2 draft); it also replaced "corak" by "pattern" in bible, style and outline files. Not logged by that AI, logged here. Cleanup: tag by-opencode-ch001-010 deleted (remote and local); stray chapters-1-80.epub moved from output/books to output/archive/superseded-2026-12-07/books/.
+
+- 2026-12-07 (owner order): restart from zero again. The other AI's chapter 1 and the draft ch-002 were archived (output/archive/superseded-2026-12-07-ch1/, reset-draft --confirm), state.md and summaries.md reset, HOLD set. GitHub Releases: 0, tags: 0 (checked). Chapter text from earlier restarts is not canon.

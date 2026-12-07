@@ -75,3 +75,9 @@ One `## Ch N - Title` block per chapter, replaced by tools/bk.py.
 - Squad Nine's first graded Undercroft maze run (Year 5 timed constructs, false walls). Five strong individuals struggle to move as one.
 - Eden reads lamp-shadow direction and cues Lysette; Lysette calls the exit. Group clears constructs through combined moves (Rowan shield, Clara healing, Felix Trail shots, Lysette Witness/replay).
 - Squad Nine places third, close behind Squad One; Eden keeps himself mediocre. The watcher was focused on Rowan (links to circled name pattern).
+
+## Ch 12 Two Lunches
+- hook: Lysette arrives with two lunches and says "Committee efficiency. You skip meals and you skip class. I'm not losing track of you."
+- Quiet lunch behind stables: Felix asks why Eden never lets anyone close; Eden gives an honest partial answer (can't explain things).
+- Felix gives his middle name (Perrin) and a bun ("Eaten today?"). Eden gives one safe truth back (mother hummed while fixing his collar).
+- Lysette delivers lunch (E0 flat, tender object) and leaves flustered; Eden eats, feels less empty.

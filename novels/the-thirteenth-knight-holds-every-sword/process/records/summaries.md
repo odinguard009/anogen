@@ -69,3 +69,9 @@ One `## Ch N - Title` block per chapter, replaced by tools/bk.py.
 - Lysette does Committee rounds; hears Rowan and Clara laughing but realizes she hasn't thought of Rowan for an hour.
 - Reviews Eden Wren's suspiciously clean one-page file and exemption; reads mother's letter about House Hollen shame ("pretend it is not true").
 - Watches Seraphine ask Eden "You'd save me, right?" and Eden answers "Probably."; Seraphine starts a joke count on Felix.
+
+## Ch 11 Third Place
+- hook: A staff-coat figure with dark-red trim watches Rowan from the gallery, then vanishes.
+- Squad Nine's first graded Undercroft maze run (Year 5 timed constructs, false walls). Five strong individuals struggle to move as one.
+- Eden reads lamp-shadow direction and cues Lysette; Lysette calls the exit. Group clears constructs through combined moves (Rowan shield, Clara healing, Felix Trail shots, Lysette Witness/replay).
+- Squad Nine places third, close behind Squad One; Eden keeps himself mediocre. The watcher was focused on Rowan (links to circled name pattern).

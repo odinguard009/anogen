@@ -63,3 +63,9 @@ One `## Ch N - Title` block per chapter, replaced by tools/bk.py.
 - King Caelus Aurenmark visits warmly and asks if Eden is eating.
 - Ysolde probes about Strent; Eden lies ("nothing to report") despite lullaby/Thornmere knowledge; Ysolde shows sealed envelope "Orders you haven't earned."
 - Assignment: watch lower-city Ashen cell (tram-yard/service routes), eyes first.
+
+## Ch 10 Unwashed Cloth
+- hook: Lysette finds Eden's mother's handkerchief still in her pocket (she meant to wash it).
+- Lysette does Committee rounds; hears Rowan and Clara laughing but realizes she hasn't thought of Rowan for an hour.
+- Reviews Eden Wren's suspiciously clean one-page file and exemption; reads mother's letter about House Hollen shame ("pretend it is not true").
+- Watches Seraphine ask Eden "You'd save me, right?" and Eden answers "Probably."; Seraphine starts a joke count on Felix.

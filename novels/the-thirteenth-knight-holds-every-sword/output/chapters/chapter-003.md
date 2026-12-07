@@ -2,11 +2,11 @@
 
 > "The line is quiet when no one is on it. Listen for the one who is." - Solmarch exchange rule, posted by the door
 
-It was Tuesday night, the third of November. Rain ran down the windows of the Solmarch exchange, the telephone office on the hill. The building was dark, except for one lamp.
+It was Tuesday night, the third of November. Rain ran down the windows of the Solmarch exchange, the telephone office on the hill, a twenty-minute walk from the river. The building was dark, except for one lamp.
 
-The lamp hung on a cord above a long wooden desk.
+The lamp hung on a cord above a wooden desk.
 
-Eden stood inside the back door with his hand on the frame. The building was closed. Every line in the city should have been quiet.
+Eden stood inside the back door with his hand on the frame. The building was closed.
 
 A voice came from somewhere in the building. It was soft and warm.
 
@@ -16,11 +16,11 @@ Eden closed the door behind him, slowly, so the latch did not click.
 
 * * *
 
-The switchroom was long and narrow. The switchboard covered the far wall from one corner to the other, a grid of brass sockets and copper cables. Under it, the floor was covered in cut wire.
+The switchroom was long. The switchboard covered the far wall from one corner to the other, a grid of brass sockets and copper cables. Under it, the floor was covered in cut wire.
 
 The corridor door was behind Eden, two steps back. The lamp hung over the desk in the middle of the room.
 
-The thing at the desk was a Veil, and Eden knew the word for it. It wore the night supervisor's grey coat and held a short copper bar. Its face was the supervisor's face, pleasant and tired, with reading glasses pushed up on the forehead.
+The thing at the desk was a Veil, and Eden knew the word for it. It wore the night supervisor's grey coat and held a copper bar. Its face was the supervisor's face, with reading glasses pushed up on the forehead.
 
 Its eyes were grey, and they did not blink.
 
@@ -60,13 +60,13 @@ The Veil dropped its shoulder and lunged. Eden dodged to the left, and the bar m
 
 Eden looked down at the floor.
 
-Under the board, the shadow of the cut cables lay thick and black, like oil in a bowl. It did not move with the lamp. It only waited.
+Under the board, the shadow of the cut cables lay black, like oil in a bowl. It did not move with the lamp. It only waited.
 
 Eden spoke one word, quietly.
 
 "Open."
 
-The shadow under the board rose into a round dark shape, the size of a dining table. Then it was a hole, a black opening in the floor with no bottom that Eden could see.
+The shadow under the board rose into a shape the size of a dining table. Then it was a hole, a black opening in the floor with no bottom that Eden could see.
 
 **[Door]** The black opening breathed cold air up into the room.
 
@@ -86,11 +86,11 @@ Eden moved at the same moment. He was too late by one step.
 
 The word went out of his mouth like a stone into water. Then the armor was on him.
 
-It came all at once. There was one flash of black light and one hard sound, like a door slammed in a stone hall. The black plates locked over his arms, his chest and his legs. A gold line ran along every seam. A thin white thread crossed the place where a face should be. A black cloak dropped onto his shoulders.
+It came all at once. There was one flash of black light and one hard sound, like a door slammed in a stone hall. The black plates locked over his arms, his chest and his legs. A gold line ran along every seam. A white thread crossed the place where a face should be. A black cloak dropped onto his shoulders.
 
 The Veil swung the copper bar with both hands. It struck the armor on his left arm with a clang that rang up the cables.
 
-Eden did not stagger. His left arm went cold. A thin chill crept from the plates into his fingers, and it stayed there.
+Eden did not stagger. His left arm went cold. A chill crept from the plates into his fingers, and it stayed there.
 
 "Hello, dear," said the Veil, and it laughed in ten voices. "Does that hurt?"
 
@@ -102,13 +102,13 @@ It swung again. Eden stepped inside the arc and raised his right hand.
 
 The shadow beside him rose out of the dark.
 
-It came up from his own shadow on the floor, the way water rises through a crack. A long lance came with it. The shaft was matte black, and the iron ring at its base had one thin gold line round its rim.
+It came up from his own shadow on the floor, the way water rises through a crack. A long lance came with it. The shaft was black, and the iron ring at its base had a gold line round its rim.
 
 Eden took the lance in his right hand.
 
 Then the lance opened.
 
-Two tall black wings swung out from the shaft. They were layered black plates with a faint gold grain, and they were taller than he was. They swept forward and met in front of him, one pointed oval from his boots to above his head.
+Two black wings swung out from the shaft. They were layered plates with a gold grain, and they were taller than he was. They swept forward and met in front of him, one pointed oval from his boots to above his head.
 
 The copper bar hit the point where the wings met. The impact ran up the shaft, and the whole shape shook once. The bar bounced off, and the Veil's arm jerked back.
 
@@ -126,7 +126,7 @@ The Veil stepped on them without looking down. Its grey eyes followed Eden's eve
 
 Eden tapped the ring at the base of the lance once with his thumb.
 
-The wings folded back along the shaft at once. They were a lance again, long and plain and cold in his hand.
+The wings folded back along the shaft at once. They were a lance again, cold in his hand.
 
 * * *
 
@@ -168,7 +168,7 @@ The Veil turned toward him. It stepped over the black opening without looking do
 
 Eden looked at the lamp. Then he looked at the cord above it.
 
-He let go of the lance with his right hand. The lance stayed in the air, held by the shadow.
+He let go of the lance with his right hand. The shadow took it back down into the floor.
 
 He reached up and pulled the cord with all his strength.
 
@@ -188,11 +188,11 @@ The Veil stopped in the middle of the room, and its face came apart in the light
 
 **[Inead]** Eden knew the name of the blade from the Vault, and he said it quietly.
 
-Gold light opened beside his right hand. It was a line of light, bright enough to hurt. The line became a blade of tiny gold motes that swarmed and turned. The grip was plain and grey. The blade hummed one note in the dark.
+Gold light opened beside his right hand. It was a line of light, bright enough to hurt. The line became a blade of gold motes that swarmed and turned. The grip was grey. The blade hummed one note in the dark.
 
-Eden stood up and stepped in. The Veil turned toward him, raised its bar, and swung it down hard and fast. Eden pushed the bar aside with the blade, slid under its arm, and cut once, from the shoulder down to the desk.
+Eden stood up and stepped in. The Veil turned toward him, picked the copper bar up from the floor, and swung it down hard and fast. Eden pushed the bar aside with the blade, slid under its arm, and cut once, from the shoulder down to the desk.
 
-The gold light went through the Veil like a lamp through glass. Its skin went clear for one breath. Under the glass there was a grey body, thin and dry, like old paper that someone had soaked and dried again.
+The gold light went through the Veil like a lamp through glass. Its skin went clear for one breath. Under the glass there was a grey body, dry, like old paper that someone had soaked and dried again.
 
 The Veil made a sound like a cable snapping. Its knees folded, and it fell across the desk. The lamp swung once more and went still.
 
@@ -204,25 +204,25 @@ Then it was silent.
 
 The room was quiet. The rain went on against the windows.
 
-A tall shape stood in the doorway. It was made of shadow, with eyes like the ember of a lantern. It did not step into the room.
+A shape stood in the doorway. It was made of shadow, with eyes like the ember of a lantern. It did not step into the room.
 
 "Three tones," said Vesk, one of the Twelve Pillars of the Vigil, whom Eden knew well, in a flat, dry voice. "Not four."
 
 Eden did not look at the doorway. He looked at the desk.
 
-A small brass mana orb sat beside the telephone. As the Veil died, the orb had given three low tones, one after another. A faint fourth had not come. Eden had listened for it. It had not come.
+A brass mana orb sat beside the telephone. As the Veil died, the orb gave three tones, one after another. Then a faint fourth came, so faint that only Eden heard it.
 
 "It was a Veil," Eden said.
 
 "It was a Veil," Vesk agreed. "Wearing a dead man's coat and a living woman's name. Clean work. No witness, no noise on the street."
 
-Its ember eyes moved to the open black opening in the floor. Then they closed it, the way someone closes a book.
+Its ember eyes stayed on the open black opening in the floor.
 
 "You may keep the coat. I do not want it."
 
 Eden tapped the ring on the lance. The gold line on his armor faded. The black plates went back into the shadow the same way they had come, and the cold went with them, slowly, out of his fingers.
 
-The Veil lay across the desk in the lamplight. Its supervisor's face had gone. Only thin grey skin was left.
+The Veil lay across the desk in the lamplight. Its supervisor's face had gone. Only grey skin was left.
 
 Before Eden could move, the last voice came from the grey body. It was very faint.
 
@@ -234,15 +234,15 @@ Then it was silent.
 
 Eden went to the desk.
 
-The telephone's cord was cut. Beside it, the exchange's call list lay open under the lamp. It was a long printed sheet, with names in neat rows and a number beside each one.
+The telephone's cord was cut. Beside it, the exchange's call list lay open under the lamp. It was a printed sheet, with names in neat rows and a number beside each one.
 
 Halfway down, a block of names was printed in bold type. They were all Hallowcrest Year Five families.
 
-One name had a ring drawn round it in pencil. The ring was neat and careful.
+One name had a ring drawn round it in pencil.
 
 The name was Rowan.
 
-Under the list, folded once, lay a short note on heavy paper. A crown was stamped in one corner. It was written in a clean, tired hand.
+Under the list, folded once, lay a note on heavy paper. A crown was stamped in one corner. It was written in a tired hand.
 
 *The Vigil will need Form 13-B for this exchange. Sealed. Filed by morning. No copies. Y.L.*
 

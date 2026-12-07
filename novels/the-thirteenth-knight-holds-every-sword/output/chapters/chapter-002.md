@@ -50,7 +50,7 @@ Eden took it. It had every lesson of the day in neat rows, with times in the lef
 
 "And this one?" He held up the second sheet, which she had not given him yet.
 
-"That is the spare." She put it into his hand without looking at him. "Keep it folded. Do not write on it. Do not fold it in half, because then the ticks fall off." "In case you lose yours in forty minutes."
+"That is the spare." She put it into his hand without looking at him. "In case you lose yours in forty minutes. Keep it folded. Do not write on it."
 
 "I will not lose it in forty minutes."
 
@@ -62,15 +62,15 @@ Eden looked at the second timetable. It was the same as the first one, word for 
 
 "I wrote it," said Lysette. "Twice. That is not the same thing as copying."
 
-She turned and walked down the corridor. Her shoes made quick, sharp sounds on the stone. At the end of the corridor she stopped and looked back.
+She turned and walked down the corridor. Her shoes made sharp sounds on the stone. At the end of the corridor she stopped and looked back.
 
 "Eat something," she said. "Your timetable says breakfast is at seven. You are not on it. You will be on it tomorrow."
 
 * * *
 
-The long hall smelled of wax and cold tea. It held four hundred students, and its windows were tall and clean, and the morning light came through them in long pale bars.
+The long hall smelled of wax and cold tea. It held four hundred students. Its tall windows let the morning light in, in pale bars.
 
-Eden knew Felix Ashgrove, his one friend in the school. He found him at the end of the second row. Felix had a book open on the bench and a long wooden seat beside him. He did not look up when Eden sat down.
+Eden knew Felix Ashgrove, his one friend in the school. He found him at the end of the second row. Felix had hair falling over his brow, and a book open on the bench. He did not look up when Eden sat down.
 
 "Eaten today?" Felix asked.
 
@@ -88,17 +88,17 @@ Eden looked at the front of the hall. A woman in a grey coat was writing on the 
 
 This was Professor Brandmeier. She taught Spell Grammar, and every student in the hall knew she was dangerous. She did not shout. She simply asked a question, and then she waited, and waiting was worse than any shout.
 
-She turned from the board. Her eyes went along the rows, slowly, and stopped on Eden.
+She turned from the board. Her eyes went along the rows and stopped on Eden.
 
 "Mister Wren," she said. "You are awake. How kind of you."
 
 A few students laughed, quietly. Eden kept his hands still on the bench.
 
-"Tell the class," Brandmeier said. "What are the exact words of a black opening? Not the name. The words."
+"Tell the class," Brandmeier said. "What are the exact words of a healing spell for a cut? Not the name. The words."
 
 The hall went quiet. Somebody in the back row sniffed. Eden could feel the eyes on his neck.
 
-He said the words. He said them slowly, and each one was correct: "Open the dark, close it again."
+He said the words. He said them slowly, and each one was correct: "Close the wound. Keep the skin."
 
 Brandmeier did not smile. She tapped the chalk once against the board.
 
@@ -124,7 +124,7 @@ At ten o'clock, the doors at the back of the hall opened, and the rest of the ci
 
 Rowan came first. He was loud, as always, and his shirt was wet at the collar. There were thin marks across his arms where a practice blade had hit him. He grinned at everyone in the room, including the people who did not grin back.
 
-Clara came behind him. She carried her healer's satchel close to her side. Her hair was pinned up after the drill, and a few curls had come loose at her neck. Her hands were careful, as always, when she put the satchel on the bench.
+Clara came behind him. She carried her healer's satchel close to her side. Her dark-brown braid was low at her neck, and a few strands had come loose. Her hands were careful, as always, when she put the satchel on the bench.
 
 Both of them wore a small blue ribbon pinned to the collar. It was the Posting ribbon. It meant someone had already picked them for a duty outside the school.
 
@@ -184,9 +184,11 @@ Eden went last. He wanted to be alone on the stairs, if he could be.
 
 He could not.
 
-At the top of the east stairs, where the light was thin and the windows were narrow, a tall young man stood very still. Two officers in black coats stood with him. They were older, and they had the marks of long service on their faces.
+He touched his coat pocket. His class card was still there. At four o'clock he had to take it to Lysette.
 
-The young man was Crown Prince Valerius Aurenmark, the king's son. Everyone in the school knew that name. His pale-gold hair was neat. His uniform was polished so bright it hurt to look at it. He did not move as the students passed. The students moved around him, as if he were a pillar.
+At the top of the east stairs, where the light was thin and the windows were narrow, a young man stood very still. Two officers in black coats stood with him. They were older, and they had the marks of long service on their faces.
+
+The young man was Crown Prince Valerius Aurenmark, the king's son. Everyone in the school knew that name. His hair was pale-gold. His uniform was polished so bright it hurt to look at it. He did not move as the students passed. The students moved around him, as if he were a pillar.
 
 Then he lifted his chin, very slightly. The two officers turned at once and walked down the stairs without a word.
 

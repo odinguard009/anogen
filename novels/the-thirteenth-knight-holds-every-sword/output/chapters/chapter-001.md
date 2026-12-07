@@ -2,7 +2,9 @@
 
 > "Nobody looks up at a roof. That is why the wise sleep there." - Saying of the Hallowcrest groundskeepers
 
-It was the second of November, a little after nine in the morning. Thin autumn sun lay on the roof of the Old Observatory. Eden lay in the grass, asleep.
+It was the second of November, a little after nine in the morning. Autumn sun lay on the roof of the Old Observatory. Eden lay in the grass, asleep, his dark hair wet with dew.
+
+Years on this side of the country are counted from the Reckoning, the day the Pale, the enemy from the south, reached our land. Everyone knows that date.
 
 He had come up at dawn, by the back stairs, the way he always did. The sign on the roof door said that students were not allowed there. He had walked past it sixty-one mornings in a row. No one had stopped him yet.
 
@@ -16,7 +18,7 @@ No one knew why. Eden had stopped asking.
 
 The dream came back.
 
-It was always the same field. It was flat and grey, and it had no end. Ash fell from a sky the colour of old iron. Thousands of banners stood on poles, and none of them moved.
+It was always the same field. It was a grey field, and it had no end. Ash fell from a sky the colour of old iron. Thousands of banners stood on poles, and none of them moved.
 
 There was no wind. Eden could not breathe. He tried to shout, and no sound came out.
 
@@ -24,11 +26,11 @@ Then a sound came from very close. It was a girl, crying. She was trying hard to
 
 Eden opened his eyes.
 
-The sky was pale blue. A white cloud moved over it, slowly. He did not turn his head.
+The sky was blue. A white cloud moved over it, slowly. He did not turn his head.
 
 Across the yard, a bell rang. It was the end of the first lesson. Feet ran on stone, and doors banged, and then the yard was quiet again.
 
-Someone sat on the stone step near the herb beds. She had long silver hair. It was braided once across the top of her head, from one temple to the back. Her face was very pale.
+Someone sat on the stone step near the herb beds. She had silver hair. It was braided once across the top of her head, from one temple to the back. Her face was very pale.
 
 She did not see him. She was looking at her own hands. Eden knew her by sight: Lysette Hollen, a girl from the Committee, who wrote down everything.
 
@@ -62,7 +64,7 @@ She turned her head, and she saw him.
 
 She did not scream. She went very still, the way a cat goes still before it moves. Her eyes were blue and violet at the same time, and the lower lids were shadowed, as if she had not slept.
 
-Her other hand found a small trowel beside the herb bed. She held it with the point down, like a knife.
+Her other hand found a trowel beside the herb bed. She held it with the point down, like a knife.
 
 "You," she said. "Who are you?"
 
@@ -106,7 +108,7 @@ She did not take it. She looked at the handkerchief, then at his face, then back
 
 Her mouth shut tight. He thought she might throw the trowel. Then she put it down on the stone, carefully, with the point away from her.
 
-She took the handkerchief. She did not unfold it. Her thumb found the corner, where a small silver feather was stitched into the cotton.
+She took the handkerchief. She did not unfold it. Her thumb found the corner, where a silver feather was stitched into the cotton.
 
 "This is silver thread," she said.
 
@@ -164,9 +166,9 @@ She did. Eden looked at the telescope while she wrote. It had a crack down its l
 
 "Nobody came up here to fix it."
 
-A small brown bird landed on the telescope tube. It looked at them both, then hopped along the crack and flew off toward the apple tree.
+A brown bird landed on the telescope tube. It looked at them both, then hopped along the crack and flew off toward the apple tree.
 
-Lysette watched it go. Then she looked at his sleeve. His coat had slipped back, and a thin white line showed across the inside of his wrist.
+Lysette watched it go. Then she looked at his sleeve. His coat had slipped back, and a white line showed across the inside of his wrist.
 
 "What is that?"
 
@@ -196,7 +198,7 @@ She looked at him for a while. Then she wrote one more line.
 
 She sighed through her nose, and it was not a happy sound. "You are the strangest person on the Committee's list."
 
-"Do you know the Ball is on Friday?" she asked.
+"Do you know when the Ball is?" she asked.
 
 "Yes."
 

@@ -50,7 +50,7 @@ Crying. He went still. The crying came again from the other side of the lemon sa
 
 Eden turned his head by inches. A girl sat on the stone step near the planter boxes.
 
-She sat with her knees pulled in and her arms around them. Her dark-blue academy dress was neat except where she had crushed the skirt in her fists. Black hair fell over one shoulder in a loose tie. A red band marked her sleeve.
+She sat with her knees pulled in and her arms around them. Her dark-blue academy dress was neat except where she had crushed the skirt in her fists. Silver hair fell over one shoulder in a loose tie. A red band marked her sleeve.
 
 She was crying into her own knees, quietly, like someone who hated the sound of it.
 

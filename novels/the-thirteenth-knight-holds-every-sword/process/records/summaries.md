@@ -16,3 +16,10 @@ One `## Ch N - Title` block per chapter, replaced by tools/bk.py.
 - Lysette brings Eden a timetable and a spare; he goes to drill and meets Felix Ashgrove ("Eaten today?" / "Technically.").
 - Eden answers Brandmeier's trap question in six correct words; circle lunch shows Rowan/Clara with practice marks and Lysette with red committee band.
 - On stairs, Crown Prince Valerius Aurenmark recognizes Eden; "No/Yes" exchange; "on a timetable" / "Pity."
+
+## Ch 3 Night Exchange
+- hook: Ysolde's note demands Form 13-B; exchange call list names Hallowcrest Year 5 families and Rowan's is circled.
+- Eden infiltrates Solmarch telephone exchange at night to end a Veil wearing the night supervisor.
+- He uses [Umra] armor (first use), [Exa] from shadow with wing cover (first use), and a black opening in switchboard shadow to break the Veil's reach.
+- He draws [Inead] (first use, gold light, hum) for the final cut; dying Veil says "You smell of the deep dark."
+- Vesk confirms three tones not four; Eden finds call list with Rowan circled and receives Ysolde Wren's Form 13-B note.

@@ -43,3 +43,10 @@ One `## Ch N - Title` block per chapter, replaced by tools/bk.py.
 - Okoru posts Squad Nine (Lysette 4, Rowan 2, Clara 3, Eden 8, Felix 19) as strongest mix on paper; Lysette assigned to supervise Eden; Rowan's bread-name jokes refused.
 - Chapel corridor practice: Rowan's light matches a scraped-face fresco of a lost royal house (plant, unnamed); wilted flowers revive where Clara sits (plant).
 - Eden quietly checks Undercroft construct requisition in records office and finds limiter/core signed off by a master who died last year.
+
+## Ch 7 Ash Rose
+- hook: an Ashen-house boy across the hall watches Eden pocket the black card and writes something down.
+- Eden tries to nap through interruptions: Rowan loudly declares friendship, Felix teases, Lysette serves first attendance warrant.
+- Eden uses medical exemption loophole ("doctor said roofs, not beds"); Lysette rejects it.
+- In lunch line, a girl in Ashen red trim slips Eden a black card with pressed ash-rose: "Remember Thornmere"; Eden uses it as bookmark.
+- Seraphine needles Felix on the library stairs; Eden escapes to roof.

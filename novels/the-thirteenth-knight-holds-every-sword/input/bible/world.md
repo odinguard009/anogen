@@ -298,3 +298,8 @@ unused
 Conflict rule: same material, different doctrine. Zerphinia control creates alliances, smuggling, blackmail, and war pressure.
 ### Maw geography note
 - **No sea route into the Maw.** The Maw is surrounded by a land mass with a steep drop into the sea (an ice shelf and dead cliffs). No ship can sail in. Entry is by land only (the southern bridge and the march across the dead land).
+- ch 3: the mana orb gives three low notes and a faint fourth that only Eden seems to hear; Vesk hears three. The four names the Veil called: one girl came back to the gate, three are still out (Vesk, ch 3).
+
+### Academy lake and boathouse (added 2026-12-08, arc 1 replan)
+- The Hallowcrest academy has a lower lake below the observatory hill, reached by the north path. A boathouse stands on its west shore, with a store for the Lantern Ball's paper lanterns and oars.
+- The Lantern Ball custom (ch 1): each pair floats a paper lantern on the lake before the dance, then goes up to the glass atrium.

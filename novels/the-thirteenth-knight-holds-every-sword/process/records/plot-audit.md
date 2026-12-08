@@ -261,3 +261,9 @@ Result for the nine items above: consistent. This is NOT a full arc 2-9 audit. T
 - HOLD (process/engine.json): the owner's call only.
 - History files (plot-audit.md, decisions.md, proposals.md, inbox.md): logs of past states, not canon; not in the bible review.
 - Bible reference hits outside the ch 4-24 gate fields: notes, not gate inputs; re-checked when each arc is written.
+
+## Advisor verdict: arc 1 plot (ch 4-50 outline) for the scope arcs 1-9 (2026-12-08)
+- Scope: arc 1 ch 4-50 against arcs 2-9. Arc 10-18 excluded by owner order.
+- Checks run: novelty for rows 4-44 (all below 0.6); field completeness; run-of-4 hook rule; gate inputs for ch 4-24 (49 entries); item and reference continuity for arcs 2-9; knowledge.md check for Valerius (ch 17 line changed to "You hide something. I will find out what.").
+- Result: approved by advisor consult (E1: advisor consult, not independent review), with the three conditions met: the Valerius knowledge lock, the Piers timing fix in ch 15, and this record.
+- Not in this verdict: chapter writing. HOLD is active; AGENTS.md bars writing until the owner clears HOLD or orders a batch.

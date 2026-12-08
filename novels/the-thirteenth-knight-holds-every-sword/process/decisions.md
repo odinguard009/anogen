@@ -673,3 +673,7 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - Ch 13: Ione overheard a guard (she was not told directly).
 - Ch 14: Ione flinches at Strent's grey coat and says it is not the same man (misdirection, not a plothole). Knowledge: Strent's identity stays hidden until ch 185.
 - Ch 27 witness: payoff in the arc-3 task-force row.
+
+## 2026-12-08 chapter writing is outside the arc-1 plot goal
+- The goal covers the plot (outline). Writing chapters from ch 4 needs HOLD cleared and an explicit writing order (AGENTS.md: "lanjutkan" alone does not clear HOLD). Not done.
+- Ch 17 Valerius line changed to "You hide something. I will find out what." to respect knowledge.md (father line is OWNER DECISION PENDING). Ch 15 Piers moved on the night of 16-17 Nov, matching ch 13.

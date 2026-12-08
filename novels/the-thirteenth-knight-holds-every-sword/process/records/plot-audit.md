@@ -171,3 +171,25 @@ Coverage: 50 of 50 lines read and logged. Fixes: ch 170 (conquest/bargain, owner
 | 189-198 | yes | none | none | - |
 | 199 | yes | why Merrow walks onto the stair alone | the Regency seal note from the Tailor | arc-4 ch 199 |
 | 200 | yes | none | none | - |
+
+## Arc 5 (ch 201-250), read on 2026-12-08 (one pass)
+Coverage: 50 of 50 lines read and logged. Fixes: ch 205 (handkerchief copy changed to the feather stitch in the police sample), ch 214 (garbled cost line; no permanent price kept), ch 223 (Dawnbreak stays in its cloth), ch 230 and 238 (garbled costs fixed), ch 218 (drum code source is off-page Year 1), ch 232 (mortar wax no longer points at Ysolde), ch 238 (Vigil is Eden and twelve Pillars, canon). Open: P-A5-1 to P-A5-4.
+
+| ch | read | hole | fix | files |
+|---|---|---|---|---|
+| 201-204 | yes | none | none | - |
+| 205 | yes | handkerchief copy contradicts ch 1 (the mother's handkerchief) | feather stitch in the police sample | arc-5 ch 205 |
+| 206-213 | yes | none | none | - |
+| 214 | yes | garbled cost; permanent grey colour breaks Unbind rule | cost reworded: one day | arc-5 ch 214 |
+| 215-217 | yes | none | none | - |
+| 218 | yes | "from arc one" but no drum code in arc 1 | off-page Year 1 lesson (P-A5-3) | arc-5 ch 218 |
+| 219-222 | yes | none | none | - |
+| 223 | yes | Dawnbreak used in a fight it was not needed for | Dawnbreak stays in its cloth | arc-5 ch 223 |
+| 224-229 | yes | none | none | - |
+| 230 | yes | garbled cost | reworded | arc-5 ch 230 |
+| 231-235 | yes | the mortar wax hints at Ysolde | police store wax | arc-5 ch 232 |
+| 236-237 | yes | none | none | - |
+| 238 | yes | "thirteen Pillars" contradicts canon (Eden and twelve) | canon wording; garbled cost fixed | arc-5 ch 238 |
+| 239-247 | yes | Frost undefined (P-A5-1) at 248-249 | owner | proposals |
+| 248-249 | yes | Frost; Drowned Bell lore (P-A5-2) | owner | proposals |
+| 250 | yes | none | none | - |

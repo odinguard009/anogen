@@ -267,3 +267,94 @@ Result for the nine items above: consistent. This is NOT a full arc 2-9 audit. T
 - Checks run: novelty for rows 4-44 (all below 0.6); field completeness; run-of-4 hook rule; gate inputs for ch 4-24 (49 entries); item and reference continuity for arcs 2-9; knowledge.md check for Valerius (ch 17 line changed to "You hide something. I will find out what.").
 - Result: approved by advisor consult (E1: advisor consult, not independent review), with the three conditions met: the Valerius knowledge lock, the Piers timing fix in ch 15, and this record.
 - Not in this verdict: chapter writing. HOLD is active; AGENTS.md bars writing until the owner clears HOLD or orders a batch.
+
+## Canon audit ch 1-39 at text level (owner order 2026-12-08; findings only, NO chapter edits yet)
+Scope: all 39 chapter files read line by line against input/bible, input/rules and the outline rows. (Chapter 40 does not exist: the book stands at ch 39.) The earlier rows above ("none") checked the security model and outlines, not the prose: those rows were wrong for the text. HOLD is set until the owner orders the fixes.
+
+### A. Name and role violations (canon source in brackets)
+1. Seraphine "Verne": ch 4 L47, L252; ch 7 L154, L156, L164. Canon: Princess Seraphine Aurenmark [appearance 7].
+2. Rowan "Mercer": ch 6 L59, L111, L228; ch 7 L71; ch 8 L330, L381; ch 18 L16. Canon: Rowan Tallis [appearance 3].
+3. Clara "Halm": ch 6 L59, L116, L228; ch 7 L76. Canon: Clara Belmont [appearance 4].
+4. Felix "Sten" (ch 6 L59, L120, L228); Felix "Perrin Audenne" (ch 13 L338). Canon: Felix Ashgrove [appearance 5]; middle name Perrin is in glossary (given ch 13).
+5. "King Aldric": ch 20 L53, L63, L345, L381. Canon: King Theodric IV [appearance 28]. glossary.md 27-28 lists "Aldric Argentine": owner to say which is meant.
+6. "Duke Edrin": ch 28 L311; ch 29 L42; ch 30 (about 10 lines incl. the Bertram joke L241-L255). Canon: Duke Aldous Argentine [appearance 11]. "Edrin" is not in canon.
+7. "Minister Harrow" (ch 20): collides with canon Desmond Harrow (Ashen cell, appearance 24). "Minister Pellor" (ch 20 L17) and "Master Pell" (ch 17): collide with Minister Pell [appearance 20].
+8. "Bertram" the groundsman (ch 29 L3; ch 30 L95): canon Bertram Quell is the butler [appearance 12].
+9. "School head" for Strent (ch 8 L12, L147-150; ch 9 L405, L515; ch 14 L156; ch 17 L124): canon vice-headmaster [characters 30]; the headmistress is Dame Ostwald.
+10. Okoru: canon Tesfane Okoru, one-armed, F [appearance 8]. Chapters: "big man" + gauntlet + "he" (ch 4, 6, 31, 32, 39); ch 31 L75 "a broad Wall sergeant" is a different-looking Okoru. OWNER DECISION (gender; one arm or two).
+11. Brandmeier: canon Ilse Brandmeier [kits 131, glossary 299]; the owner wrote "Breidmener": keep canon unless the owner orders otherwise. Ch 2 has her as "she" but Eden says "Yes, sir" (L135, L173-L177): fix to "Mistress" (owner point 4).
+12. Hask (ch 36): not in canon (only Haskel in glossary 750). Either register in glossary as a Veil alias or rename.
+13. Sergeant Hobb Renner (ch 17) and the lamp clerk: not in canon: register or rename.
+
+### B. Canon violations in the content (owner points 1-13 mapped to lines)
+- P1 (owner 1) Lysette recognises Eden before he speaks; "You"; knows "sixty-one times": ch 1 L41-L47, L73, L97. Canon: she first notices him in Year 5 [relationships 7; premise 10]. FIX: she sees a boy, learns his name, checks the register after.
+- P2 (owner 2) war dream too short: ch 1 L17-L31 (about 15 lines, no cost). FIX: longer dream with a named loss and a lasting image.
+- P3 (owner 3) Eden's look absent: ch 1 (none), ch 2 (none), ch 3-39 (none as a first-mention look). Canon look [characters 17; appearance 1]: dark black-brown hair, gold eyes, buttoned coat, gloves. Also Felix, Rowan, Valerius in ch 2 (owner 6; see P7).
+- P4 (owner 4) Brandmeier gender: ch 2 L135, L173-L177 ("sir"). See A11.
+- P5 (owner 5) "Six words": ch 2 L165-L167. "I do not know, sir" is five words; "Nine, with the yes" does not count. FIX: make the reference explicit (the count of words in his answer).
+- P6 (owner 6) Felix, Rowan, Valerius look: ch 2 L77, L103-L105, L187-L209. Canon: appearance 3, 5, 6.
+- P7 (owner 7) officer talks with Valerius inside school: ch 2 L187-L193. FIX: a classmate, not an officer.
+- P8 (owner 8) one-night disappearance: ch 3 L7 (Y4 girl, sunset); ch 12 L46-L149 (taken Mon before supper, freed Tue dawn); ch 4 L129-L148 (three Y5 seats empty, "family leave", no mention of nights). Ch 3 and ch 4 name different years. FIX: missing for at least three nights; the one Year 5 list stays.
+- P9 (owner 9) Veil too simple: ch 3 L111-L115, ch 11 L243-L301, ch 36 L197-L305. Canon has tells but no combat form [creatures 312-326]. FIX: a dated owner order for three stages (paper human, split skin and many joints, grey body in Inead light), keeping the tells and public silence.
+- P10 (owner 10) Eden's Veil kills: ch 3 L25 "He had seen four of them". Canon: 31 killed in five years [groups 39]. FIX: the line and one or two earlier fights referenced.
+- P11 (owner 11) Ysolde at scene with orders only: ch 12 L13-L117 (on site) and ch 3 flashback L9-L13. OWNER DECISION: which one to move or cut.
+- P12 (owner 12) Vesk: ch 3 L125-L131 (guard, no armour, not a Pillar); ch 11 L375 ("one of the shadow fighters", fox); ch 12 L9-L10 (fox); ch 22 L317-L359 (no armour); ch 36 L17-L47 (fox; "Call me Lieutenant"). Canon: Pillar X, [Lantern Shade] black Void armour with one slit of light [kits 334, 437]; Pillars always wear black armour with the label [equipment 17].
+- P13 (owner 13) rooftop: ch 1 L7 ("sixty-one mornings"), L95 ("since the first week of term"). Canon: sleeps on the roof since Year 1 [premise 10; characters 17]. FIX: four years; "sixty-one" = this term's Spell Grammar absences.
+- P14 (owner 14, line sweep) found the rest below.
+
+### C. Plot holes and world holes
+- Ball date floats: ch 1 L161 "six weeks" (about 14 Dec); ch 9 L283 "three days" (15 Nov); ch 18 L455 "nine days" on Thu 3 Dec (12 Dec); ch 21 L423 "nine days" on Tue 8 Dec (17 Dec); ch 24 L5 the Ball is 12 Dec. Proposed canon: Sat 12 Dec. Lock it in canon-facts.json.
+- Lantern nine is both Rowan's (ch 6-10) and Piers Lund's line in the register (ch 15 L100-L116). FIX: give Piers another number.
+- Ch 15 L19-L21 "two days ago" for a truck of Mon 16 Nov, told on Tue 24 Nov. FIX: "eight days ago" or the right date.
+- Ch 18 L52-L56 "Valerius had seen them" (the call list): no scene shows it; ch 3 gives the list to Vesk and Ysolde. FIX: add the scene or cut.
+- Ch 19 L107 [Liss] is a thread on Seraphine's wrist; ch 4 L256-L279 [Liss] is a dark red gun. Canon not checked; decide one.
+- Ch 22 L111, L235, L349, L383: Gorrath uses a hammer; canon Gorrath has a great shield [kits 428-429]. FIX: shield.
+- Ch 22 L229 and ch 32 L282-L288: Mirelle opens a black opening (a Door power) that only Eden's Vacuss Door has in canon [kits 419-426]. OWNER DECISION or cut.
+- Ch 28 L45 "followed Ione ... on the road from Silverfell": no canon link. FIX or cut.
+- Ch 31 L369-L371 grey-coat groundskeeper with a humming habit: an unplanned red herring (Strent hums the lullaby, ch 14). Keep or cut.
+- Ch 33 L340-L352 the King: "Did she tell you about the cold?": unplanned hint; knowledge.md says the King knows from 343. OWNER DECISION.
+- Ch 35 L337-L351 Seraphine's "lodge", "nine" vs "eleven men": no canon. OWNER DECISION (canon it or cut).
+- Ch 37 L321-L323: scarf confusion: Eden wears Lysette's scarf (ch 33-35), yet the text says "His scarf" and then "Her scarf". FIX.
+- Ch 39 L243-L263 "one-armed man held the cistern with threads": Eden says "Different man"; canon Okoru is one-armed, so the story would point at him. Decide.
+- Ch 4 L47-L58: Seraphine "dark curls" (L50): canon is pale-gold hair with a red ribbon. FIX.
+
+### D. Meta leaks and prose faults (break the world, must go)
+- "The outline said two students were inside": ch 11 L37 (narrator uses the word outline).
+- "S1 stayed where it was. A hint.": ch 35 L327 (internal knowledge stage label in prose).
+- Ch 19 L7 "volunteered all of us": first person plural inside close third (POV).
+- Ch 5 L494-L498: Eden speaks twice in a row ("I saw a lock" / "This one is new", both Eden).
+- Ch 13 L209 speaker unclear ("Sign," he said).
+- Ch 10 L472 garbled sentence ("...below her own two feet right there now").
+- Ch 23 L415 "whether she liked it or not at all".
+- Ch 25 L470 "Valerius's look had promised that much" (unclear).
+- Ch 37 L43 "She did not look back at him even once after that at all, not once."
+- Ch 38 L349-L353: blank lines and a garbled last paragraph.
+- Ch 33 L380: tone shift at the end.
+- Ch 36-38: owner point 14 wording (no lexicon issue found beyond the above).
+
+### E. Root causes (why the gates passed all of this)
+R1. cast_check.py over ch 1-39: 0 errors, 0 warnings. It does not check canon surnames: the forbidden list (15 patterns) has no cast surname lock; the unknown-name rule (unknown_min_hits 2) reads narration only: names said in dialogue (ch 6 L59 "Rowan Mercer. Clara Halm. Felix Sten.") are never seen.
+R2. No first-mention look rule: N13 counts repeats only; it does not require the first mention to carry a look (ch 1 Eden, ch 2 Felix/Rowan/Valerius).
+R3. No meta-word guard (outline, S1/S2, arc, chapter) and no POV guard (we/us/our in narration).
+R4. No name registry: Pell/Pellor/Harrow/Bertram/Okoru/Edrin collisions are not checked against the cast.
+R5. Bible gaps that steered the writer wrong: Veil combat stage; Pillar presentation (armour, label) only in equipment, not in the outline rows; Ball date not locked; the "hard to notice" mechanic exists as prose only (relationships.md); the four-year roof habit is not written in the outline.
+R6. Prior audit rows (above) said "none" for ch 1-3 because they checked the security model, not prose.
+
+### F. Permanent fixes proposed (NOT applied; apply after the owner's order)
+P-1 text-guard.json: add forbidden patterns for surnames and aliases of the cast (Mercer, Halm, Sten, Audenne, Verne, Aldric, Edrin, Bertram-as-groundsman, Pellor, Master Pell), meta words (outline, S1, S2, S3, chapter-number in prose), and POV words (we, us, our in narration, not dialogue).
+P-2 tools/cast_check.py: (a) scan dialogue for names too; (b) first mention of a cast member must contain at least one look term from characters.md; (c) unknown capitalised name threshold 1 for names next to a cast first name. Factory change: logged in docs/decisions.md; test_tools.py gets fixtures; E7 locks do not cover cast_check.py (check before editing).
+P-3 bible: dated owner order for the three Veil stages (creatures.md); Pillar presentation rule (equipment.md 17 + outline rows); Ball date in canon-facts.json; roof-sleep and hidden-look mechanic in characters.md and knowledge.md.
+P-4 outline arc-1 rows: ch 1-3, 11-12, 22, 32, 36 are rewritten at row level FIRST, then the chapters (a chapter may not contradict its row).
+P-5 glossary: register Hask (or Haskel), Renner, Pellor-role; mark Edrin as retired (world-lock retire list).
+P-6 calendar: calendar_check checks "N days until the Ball" against the chapter date.
+Knock-on: ch 1-3 are the feel reference in the production prompt; changing them changes that reference, so the prompt must be updated with them.
+
+### G. Owner decisions needed (the rest the AI decides and logs)
+Q1 Brandmeier (canon) or Breidmener (owner's spelling)?
+Q2 Okoru: one-armed woman (canon bible) or a man?
+Q3 King Aldric in ch 20 -> King Theodric IV (canon). Is "Aldric Argentine" (glossary) a real person or a mistake?
+Q4 Ball date: Sat 12 Dec (proposal)?
+Q5 Ysolde's scene: cut ch 3 flashback, or move ch 12 on-site orders to a later chapter?
+Q6 Seraphine's "lodge" (ch 35): canon it or cut?
+Q7 Vesk: Pillar in black armour from now on (approve)?
+Q8 Lysette's first recognition in ch 1 (approve the rewrite)?

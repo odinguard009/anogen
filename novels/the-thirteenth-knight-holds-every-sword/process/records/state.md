@@ -1,12 +1,12 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
 
-## After ch 2 (Tue 3 Nov) [arc 1]
-- Eden: has the spare timetable; was told "You will be on it tomorrow" about breakfast; answered Brandmeier with six correct words; Valerius has seen him on the stairs.
-- Lysette: writes the Prince question in her black book; holds the handkerchief (ch 1).
-- Felix: knows Eden's joke; said "Eden is the one with the legal word"; watched the Prince's back.
-- Rowan and Clara: wearing blue Posting ribbons (duty outside school).
-- Open threads: the Prince's interest; the locked door and hairpin dream; the notes Eden read (who gave them).
+## After ch 3 (Tue 3 Nov, night) [arc 1]
+- Eden: left hand numb from Umra's Chill, cleared after armor went back into the shadow; holds the Vigil's secret; has seen Vesk.
+- Vesk (Pillar, shadow, not human): at the exchange door; says the orb had three tones, not four.
+- Ysolde (Y.L.): note asks for Form 13-B, sealed, filed by morning.
+- Rowan: his name is circled on the Year Five call list of Hallowcrest families.
+- Lysette: no scene in ch 3; still holds the handkerchief (ch 1) and wrote the Prince question (ch 2).
 
 ## Next
-- Ch 3 (Tue 3 Nov, night): the first Thirteenth Vigil job at the exchange, a battle chapter (card in outline). Obey engine/battle.md and equipment.md (Umra, Exa, Inead first uses).
+- Ch 4 is not written (owner order: ch 1-3 only). HOLD set after this batch.

@@ -127,3 +127,8 @@ Audit report: novels/the-thirteenth-knight-holds-every-sword/process/records/arc
 - tools/validate.py: story_shape_problems (ERROR when an arc with chapter rows has no `Central theme:` line in its first 15 lines); open-thread warning (WARNING above 3 per arc with rows). Tests added in tools/test_tools.py.
 - Locked files changed (writing-standard, craft-skills, AGENTS.md is not locked): engine/style-lock.sha256 rehashed with tools/rehash_lock.py.
 - Owner rule for the 'open threads' count: counted from process/records/threads.md lines containing "| open". The plant table in arc-1.md is not counted; it lists plants that pay off inside the arc.
+
+## 2026-12-08 canon check with automatic repair (owner order, novel: the-thirteenth-knight-holds-every-sword)
+- AGENTS.md / roles/writer.md: after every chapter the canon check runs (`tools/chapter_canon.py N --fix`, inside `tools/gate.py N`). Known wrong names are repaired automatically from the novel's `canon_fix` list; meta words and narration "we/us/our" block promotion.
+- Conflict noted: engine rules and the rewrite runbook say no script may swap words. The owner's order of 2026-12-08 explicitly asks for automatic repair; the repair is limited to whole-phrase name fixes from a reviewed list and never cuts a sentence. Logged here so the scope stays narrow.
+- tools/chapter_canon.py (new), tools/gate.py (step added), tools/test_tools.py (tests for repair and flags). Engine/locked files are not changed.

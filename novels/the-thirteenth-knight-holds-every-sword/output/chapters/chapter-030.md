@@ -1,6 +1,6 @@
 # Chapter 30: Wrong Name
 
-Duke Edrin read Strent's letter at the kitchen table in his own house.
+Duke Aldous read Strent's letter at the kitchen table in his own house.
 
 He read it once standing up.
 
@@ -8,7 +8,7 @@ Then he sat down and read it again.
 
 The paper was clean. The handwriting was cleaner. Halvard Strent wrote the way careful men wrote when they wanted the page to look harmless.
 
-Duke Edrin had lived too long to trust harmless pages.
+Duke Aldous had lived too long to trust harmless pages.
 
 The letter listed Eden's absences.
 
@@ -38,7 +38,7 @@ The Duke read that line a third time.
 
 The room was quiet. Greta, the cook, had gone to the yard with a basket. The fire ticked in the hearth.
 
-Duke Edrin folded the letter once and laid it flat.
+Duke Aldous folded the letter once and laid it flat.
 
 Late mother.
 
@@ -84,7 +84,7 @@ He had worn it himself at that age.
 
 He had worn it badly.
 
-Duke Edrin tapped the letter against his palm once.
+Duke Aldous tapped the letter against his palm once.
 
 He did not go out.
 
@@ -92,15 +92,15 @@ Not yet.
 
 * * *
 
-Bertram, the groundsman, came in through the back door with mud on his boots.
+Tobin, the groundsman, came in through the back door with mud on his boots.
 
 He had the same mud every winter and the same look on his face, as if the ground had insulted him personally.
 
-"Road's hard," Bertram said.
+"Road's hard," Tobin said.
 
 "Good," the Duke said.
 
-Bertram saw the letter on the table.
+Tobin saw the letter on the table.
 
 His eyes went to it and away.
 
@@ -108,9 +108,9 @@ The groundsman knew when not to ask.
 
 That was one reason the Duke kept him.
 
-"The boy brought a card," Duke Edrin said.
+"The boy brought a card," Duke Aldous said.
 
-Bertram waited.
+Tobin waited.
 
 The Duke took the Ball guest card from his coat pocket.
 
@@ -120,13 +120,13 @@ Eden had given it to him the night before. No speech. Just the card and the hour
 
 The Duke laid it beside Strent's letter.
 
-Bertram leaned in, careful not to touch either.
+Tobin leaned in, careful not to touch either.
 
 "That came from the Ball?" he asked.
 
 "It came from a train."
 
-Bertram frowned at that.
+Tobin frowned at that.
 
 The Duke turned the card over.
 
@@ -146,7 +146,7 @@ The ink line matched.
 
 The same hand had crossed the same name.
 
-Bertram let out a low breath.
+Tobin let out a low breath.
 
 "Same," he said.
 
@@ -170,13 +170,13 @@ He slid the card into the letter fold.
 
 He did not give it back.
 
-Bertram watched the motion.
+Tobin watched the motion.
 
-"The boy?" Bertram asked.
+"The boy?" Tobin asked.
 
 "I'll keep it," the Duke said.
 
-Bertram nodded once.
+Tobin nodded once.
 
 He did not ask why.
 
@@ -184,7 +184,7 @@ The Duke looked at him.
 
 "Say nothing to him."
 
-Bertram's face did not change.
+Tobin's face did not change.
 
 "I say nothing to everyone," he said.
 
@@ -224,21 +224,21 @@ The Duke sat with that thought for a long while until the fire clicked once in t
 
 "Get the car," he said.
 
-Bertram blinked.
+Tobin blinked.
 
 "Now?"
 
 "Yes."
 
-Bertram pulled the folded car list from his pocket. He kept it there like other men kept prayer beads.
+Tobin pulled the folded car list from his pocket. He kept it there like other men kept prayer beads.
 
 He licked his pencil.
 
 The Duke watched him write.
 
-Bertram wrote slowly, tongue pressed to the corner of his mouth.
+Tobin wrote slowly, tongue pressed to the corner of his mouth.
 
-D-U-K-E  E-D-R-E-N.
+D-U-K-E  A-L-D-O-U-S.
 
 He looked up.
 
@@ -246,15 +246,15 @@ He looked up.
 
 The Duke looked down at the page.
 
-Bertram had written *Duk Edrin*.
+Tobin had written *Duke Aldus*.
 
 The Duke stared at it.
 
-Bertram waited.
+Tobin waited.
 
 The Duke took the pencil from his hand, crossed the name out, and wrote it properly.
 
-Bertram squinted.
+Tobin squinted.
 
 "That's what I wrote."
 
@@ -266,13 +266,13 @@ The Duke handed the pencil back.
 
 "I have been insulted by better men," he said.
 
-Bertram considered this.
+Tobin considered this.
 
 "Did they spell it right?"
 
 "Get out."
 
-Bertram grinned and went.
+Tobin grinned and went.
 
 The grin faded from the room as soon as the door shut.
 
@@ -396,7 +396,7 @@ The Duke did not light a lamp.
 
 He sat with the helm in his hands and let the hour pass.
 
-Once he heard Bertram cross the yard outside.
+Once he heard Tobin cross the yard outside.
 
 Once he heard a bird hit the chapel roof and scramble away.
 
@@ -422,11 +422,11 @@ Then he took his hand away and stepped back into the cold passage outside.
 
 * * *
 
-Bertram was in the yard when the Duke came out.
+Tobin was in the yard when the Duke came out.
 
 The car was ready.
 
-Bertram stood beside it with his list in hand and hope in his face.
+Tobin stood beside it with his list in hand and hope in his face.
 
 The Duke stopped on the steps.
 
@@ -462,23 +462,23 @@ If he moved too late, he would be reading another letter.
 
 He came down the steps.
 
-Bertram straightened.
+Tobin straightened.
 
 "Duke?" he said.
 
 The Duke looked at the car.
 
-Then at Bertram.
+Then at Tobin.
 
 "Cancel it," he said.
 
-Bertram blinked.
+Tobin blinked.
 
 "I just got it ready."
 
 "Then you did it fast. Well done. Cancel it."
 
-Bertram looked at the car, then at the Duke, then at the car again.
+Tobin looked at the car, then at the Duke, then at the car again.
 
 "Are we going later?"
 
@@ -492,7 +492,7 @@ Bertram looked at the car, then at the Duke, then at the car again.
 
 The Duke gave him a look.
 
-Bertram folded the list.
+Tobin folded the list.
 
 "Canceling," he said.
 
@@ -528,22 +528,22 @@ Anger was also easy to steer from the outside by other careful men.
 
 The Duke turned back inside.
 
-"Bertram," he called.
+"Tobin," he called.
 
 "What?" came the answer from the yard.
 
 "If anyone asks, I went nowhere."
 
-Bertram paused.
+Tobin paused.
 
 "You do that a lot," he said.
 
 "And keep doing it well."
 
-Bertram muttered something that sounded like respect and sounded like complaint.
+Tobin muttered something that sounded like respect and sounded like complaint.
 
 The Duke went in and shut the door.
 
-He said nothing to Bertram.
+He said nothing to Tobin.
 
 Not yet.

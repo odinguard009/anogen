@@ -3,7 +3,7 @@
 The records room smelled of old paper and lamp oil on Thursday morning.
 
 It was the twenty-sixth of November.
-Eden stood by the wall while Ysolde laid the copied stamp on the table under a lamp.
+Eden stood by the wall while Ysolde laid the copied stamp on the table under a lamp. He kept his hands still.
 
 Lysette Hollen sat across from her with the Crown Register, the record book of official passes, open.
 A police clerk hovered near the door with a box of pass cards.
@@ -121,7 +121,7 @@ The clerk fumbled through the box.
 
 He found the sheet.
 
-"Office of grounds," he said. "School head sign. Police counter-sign."
+"Office of grounds," he said. "Vice-headmaster sign. Police counter-sign."
 
 Lysette's pen stopped.
 
@@ -195,10 +195,10 @@ Ysolde tapped the stamp mark on the card.
 "Who stamped this pass?" she asked.
 
 The clerk looked relieved to have a normal question.
-"Master Pell," he said. "He did south-road passes for years."
+"Master Tennick," he said. "He did south-road passes for years."
 Ysolde's pen paused. Eden looked up.
 
-"Where is Master Pell now?" Ysolde asked.
+"Where is Master Tennick now?" Ysolde asked.
 
 The clerk frowned.
 "Dead," he said. "Last year. Winter fever."
@@ -224,7 +224,7 @@ Eden said it first.
 
 Ysolde looked at the drawer where the file sat.
 
-"A dead Master Pell's stamp," she said.
+"A dead Master Tennick's stamp," she said.
 
 She did not say impossible.
 
@@ -251,7 +251,7 @@ He looked up.
 
 Ysolde shook her head once.
 
-"Not on this alone," she said. "A copied stamp and a dead Master Pell are not a rope. Not yet."
+"Not on this alone," she said. "A copied stamp and a dead Master Tennick are not a rope. Not yet."
 
 Eden knew she was right.
 
@@ -344,7 +344,7 @@ Eden almost looked away. "Sorry," he said.
 
 She held the register tighter.
 
-"A dead Master Pell stamped a live pass," she said. "A missing boy has a neat leave line. The road has his name and no boy."
+"A dead Master Tennick stamped a live pass," she said. "A missing boy has a neat leave line. The road has his name and no boy."
 
 She said it like she was counting stones.
 

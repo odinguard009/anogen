@@ -26,3 +26,8 @@ The novel's style pack is the one style source and wins over every older file; `
 - The scene card has one more line: `theme link:` which beat of the arc's central theme this chapter serves.
 - A side scene that serves no theme beat and pays no thread is cut before drafting.
 - A reader who has not seen these notes must follow the chapter; if a scene needs the author's notes to make sense, rewrite it.
+
+## Canon check after every chapter (owner order 2026-12-08)
+- After each chapter is written, `python3 tools/chapter_canon.py N --fix` runs inside `tools/gate.py N`. It repairs the known wrong names automatically (the list is `canon_fix` in the novel's `input/rules/text-guard.json`), prints each repair, and blocks promotion on any remaining flag: a meta word (outline, S0-S3, owner order, canon) or narration in "we/us/our" (close third person).
+- The automatic repair replaces only the listed phrases. It never cuts a sentence and never changes another word. Every new wrong name found by hand is added to `canon_fix` with its canon source, in the same batch.
+- A repaired chapter is re-read by hand before the gate; the repair does not replace the reading.

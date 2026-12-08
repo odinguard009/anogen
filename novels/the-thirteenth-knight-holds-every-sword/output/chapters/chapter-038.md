@@ -350,8 +350,8 @@ It was heavier than the bucket.
 
 
 
-The cold took the rest of the smoke and left the stones dark behind him. He went in before he could think too much about any of it at all on that very long cold wall night all over again.
+The cold took the rest of the smoke and left the stones dark behind him. He went in before he could think too much about any of it, and the wind did not follow him.
 
 He picked up the dead hat on his way in and set it by the stones so the snow would not bury it.
 
-It was a stupid small thing to do. He did it anyway before going inside for the night alone.
+It was a stupid small thing to do. He did it anyway before going inside for the night alone, and the cold followed him to the door.

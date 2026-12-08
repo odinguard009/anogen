@@ -40,7 +40,7 @@ He left. Lysette lifted the bucket. Water slopped over the side and darkened the
 
 She did not ask. Eden did not offer. The space between them held anyway.
 
-He watched her go to the water line and set the bucket down hard. She did not look back at him even once after that at all, not once.
+He watched her go to the water line and set the bucket down hard. She did not look back at him, not once.
 
 Eden picked up the empty bucket she had left by mistake. He should have called after her. He set it by the post and went the other way.
 
@@ -318,9 +318,9 @@ Lysette stood by the post where he had left her. The bucket was still in her han
 
 That made something in his chest pull tight. She looked at his face. He looked at hers.
 
-Neither spoke. The snow gathered on her shoulders and in the fold of her scarf. His scarf.
+Neither spoke. The snow gathered on her shoulders and in the fold of her grey scarf.
 
-Her scarf. He could say it was nothing. He could say he was tired.
+The blue scarf was around his own neck, not hers. He could say it was nothing. He could say he was tired.
 
 He could ask her what she knew. He could ask for help. He did not ask anyone for anything.
 

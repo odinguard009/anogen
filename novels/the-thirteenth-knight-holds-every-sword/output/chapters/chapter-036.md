@@ -14,7 +14,7 @@ A bell rang somewhere inside. Men crossed the yard with buckets and rifles. A pa
 
 Normal. Almost.
 
-Vesk sat on the low wall by the armory in fox shape, tail wrapped around his paws, watching the yard like he owned it.
+Vesk stood in the shadow of the armory wall in black Void armour, the slit of light in his helm, watching the yard like he owned it.
 
 He should not have been there. He was there anyway.
 
@@ -30,19 +30,19 @@ The sergeant grinned.
 
 "Morning. If the lamp man comes late again, I'm throwing him in the snow."
 
-Two soldiers laughed. Vesk jumped down from the wall and trotted up to him. He sat in front of Hask's boots and looked up.
+Two soldiers laughed. Vesk came down from the wall and stood at Hask's boots. The black helm turned up toward the sergeant.
 
-"Call me Lieutenant," Vesk said.
+Vesk did not speak. Nobody in the yard spoke to him, and that was what the armour was for.
 
-Hask looked down. He blinked. Then he looked at the nearest soldier.
+Hask did not look down. His eyes slid past the armour as if it were a wall.
 
-"Why is a fox talking?" he asked.
+"Did someone say something?" he asked the soldier.
 
-The soldier stared. Vesk's ears flattened.
+The soldier shook his head. The armour did not move.
 
-"I am not a fox," Vesk said.
+"Nothing to see here, sergeant," Vesk said very quietly, and the soldier did not hear him.
 
-Hask rubbed his eyes.
+Hask rubbed his eyes and looked at the gate.
 
 "Long shift," he muttered, and stepped around him.
 
@@ -98,7 +98,7 @@ Felix shifted his weight.
 
 "The wrong thing," Eden said.
 
-That was all he had. Vesk came back to the wall and sat in the shadow. His tail was still now.
+That was all he had. Vesk came back to the wall and sat in the shadow. The armour was still now.
 
 Hask lifted the lamp and set it into the bracket. The mirror caught the light. For a breath the yard flashed white.
 
@@ -194,7 +194,7 @@ Light hit the mirror full and hard. Eden grabbed the mirror edge and turned it. 
 
 His eyes went grey. Grey all through. The smile broke.
 
-The thing wearing Hask moved. It moved fast. It came over the stand with a knife from Hask's belt.
+The thing wearing Hask moved. It moved fast. It came over the stand with a knife from Hask's belt, its shadow lifting off the slush in ribbons and the skin along its jaw split like wet paper.
 
 Eden dropped under the first cut. The blade shaved hair from his temple. He caught the wrist and drove his shoulder into Hask's chest.
 
@@ -296,7 +296,7 @@ The grey-eyed thing lurched toward it. Eden yanked the knife hand sideways and s
 
 He drove his boot into the thing's chest and pushed it back into the light.
 
-The reflected beam pinned its face. Grey. True grey.
+The reflected beam pinned its face. Grey. True grey, and the skin went to glass. Under the coat the body folded wrong, with too many joints, and no eyes at all.
 
 The thing screamed. The sound was not Hask's. The soldiers froze.
 
@@ -326,7 +326,7 @@ A soldier grabbed her arm. Another grabbed Felix. Felix threw both hands up.
 
 "I tripped!" he said. "I fall! That's what I do!"
 
-Nobody listened. Vesk snarled from the wall, fox teeth bare. The soldier holding Eden shoved him to his knees in the slush.
+Nobody listened. Vesk snarled from the wall, the slit of light in his helm blazing. The soldier holding Eden shoved him to his knees in the slush.
 
 Eden kept his hands up. The mirror lay tilted in the slush. The lamp burned on.
 

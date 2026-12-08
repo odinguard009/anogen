@@ -358,11 +358,9 @@ The lake made small sounds against the bank. A rope tapped a boat. A reed bent a
 Seven.
 Eight.
 
-Nine.
+Nine. Ten. Eleven. Twelve. Thirteen. Fourteen. She stopped.
 
-She stopped.
-
-Lantern nine floated near the bank.
+Lantern fourteen floated near the bank.
 A small light burned inside it.
 
 Not bright.
@@ -370,11 +368,11 @@ Just enough to make the paper glow.
 
 Lysette looked at the tag.
 
-The number was nine.
+The number was fourteen.
 
 She looked at the slip in her hand.
 
-The number was nine.
+The number was fourteen.
 
 The absent student's name sat above it.
 
@@ -384,11 +382,11 @@ A mistake.
 
 She checked the tag again.
 
-Nine.
+Fourteen.
 
 She checked the slip.
 
-Nine.
+Fourteen.
 
 No mistake.
 
@@ -468,8 +466,8 @@ She left it there, glowing on the dark water.
 
 When she climbed the path back up, she looked once over her shoulder.
 
-Lantern nine still burned.
-The light looked calm. It should not have looked calm at all in the dark water below her own two feet right there now.
+Lantern fourteen still burned.
+The light looked calm. It should not have looked calm at all, not in dark water this close to her own feet.
 
 The folded slip in her bag felt heavier than paper should.
 

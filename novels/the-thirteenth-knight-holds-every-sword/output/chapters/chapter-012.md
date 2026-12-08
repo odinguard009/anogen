@@ -7,10 +7,10 @@ He had not slept.
 The cold from the night sat in his joints and the cut on his cheek had dried stiff.
 
 Vesk was gone from the doorway.
-The black fox's shadow mark on the boards was gone too.
+The black shadow mark on the boards was gone too.
 Only the lamp above the store door still burned, pale in the morning light.
 
-Ysolde came down the path with two Crown Police officers and a clerk carrying a folder.
+Ysolde came down the path with two Crown Police officers and a clerk carrying a folder. She had come herself because a Committee warrant opened only under the Committee seal, and she was the one who held it.
 Lysette was with them.
 She wore her Committee coat buttoned to the neck and held a paper in both hands like it could run away.
 
@@ -146,7 +146,7 @@ The skin had split and darkened.
 
 Tomas looked at Ione.
 
-"Last night," Ione said. "He tried to pull the window latch."
+"Since the first of November," Ione said. "In a cellar with a grate for a window. Last night he tried to pull the latch."
 
 Clara's jaw tightened.
 

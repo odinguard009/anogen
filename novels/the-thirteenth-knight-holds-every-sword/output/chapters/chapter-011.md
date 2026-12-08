@@ -34,7 +34,7 @@ Wood shifting.
 A foot moved and stopped.
 
 Two people, at least.
-The outline said two students were inside, and the cough made that real.
+The report said two students were inside, and the cough made that real.
 
 He watched the man at the door again.
 
@@ -274,6 +274,7 @@ He pulled the black opening wider in the threshold shadow.
 
 The Veil's lagging shadow slipped more.
 
+Its shadow came off the boards in ribbons. The skin along its jaw split like wet paper, grey underneath, and its fingers folded one joint too many.
 Its movements broke.
 One hand came fast.
 The other came late.
@@ -371,8 +372,8 @@ He looked at the strip of shadow by the wall.
 
 The shadow moved.
 
-A fox's shape rose from it, dark and thin.
-Vesk was one of the shadow fighters Eden could call by name, and he came without sound.
+A shape rose out of it in black Void armour, with one slit of light in the helm.
+Vesk, a Pillar of the Void, came out of the dark without sound.
 He stood by the door with his eyes on the path.
 
 "You are late," Vesk said.
@@ -399,7 +400,7 @@ Vesk looked toward the dark store.
 
 "Until the paper comes," Eden said.
 
-Vesk's tail moved once. "I will watch the door."
+Vesk's helm turned once. "I will watch the door."
 
 Eden nodded.
 

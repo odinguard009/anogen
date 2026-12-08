@@ -2,11 +2,9 @@
 
 The telephone exchange stood on a corner two streets from the academy. It was Tuesday, close to the tenth bell, and one lamp burned above the door. Rain had stopped an hour ago; the street still shone under it. Eden stood in the shadow of a parked truck and counted six windows on the front.
 
-The building was three times the size of the school switchroom. Its cable room ran the length of a market street. The capital had grown around the exchange in rings, and every ring had its own way of being quiet.
+A girl from Year 4 had gone missing from the academy gate at sunset. She had told a friend that her mother had rung the exchange and told her to come. Her mother had been dead for two years. The note had gone to Ysolde, whom Eden knew from his orders, and she had sent him. Three Year 5 students had gone the same way since Friday, one a night. Each had heard a dead relative on a telephone line, and each family had a leave letter by Monday. Ysolde had put the four names on one note: the same exchange, the same kind of voice.
 
-A girl from Year 4 had gone missing from the academy gate at sunset. She had told a friend that her mother had rung the exchange and told her to come. Her mother had been dead for two years. The note had gone to Ysolde, whom Eden knew from his orders, and she had sent him.
-
-"End it silent," Ysolde had said, standing in the lower hall with her gloves on. "No alarm, no crowd, no paper left on the desk."
+"End it silent," Ysolde had said that afternoon in her office, her gloves already on and the lamp turned low. "No alarm, no crowd, no paper left on the desk."
 
 "No paper," Eden had said. The night's report would go into the sealed Form 13-B file, and no one would read it but Ysolde.
 
@@ -22,7 +20,7 @@ The front room was empty at first glance. A switchboard wall filled one side, tw
 
 "Hello, dear," she said. Her voice was warm and kind. It was also three voices at once: a man, a child, and an old woman.
 
-A Veil is a Hushborn that wears a dead person's face. Eden knew the word from his first year. He had seen four of them. He did not look at the face now. He looked at the hands. They were too still.
+A Veil is a Hushborn that wears a dead person's face. Eden knew the word from his first year. In five years of Vigil work he had fought dozens of them, in rooms like this one and worse. He did not look at the face now. He looked at the hands. They were too still.
 
 "The line is closed," she said. "You should not be here."
 
@@ -108,7 +106,7 @@ The Veil's hand went still on the edge of the desk. For the first time, she look
 
 "One," Eden said. "Mine."
 
-The face turned toward him at last. The skin went grey and fell in strips, and the body under it stood up on its own. It was thin, made of wire and grey dust, with the shape of a person folded into it.
+The face turned toward him at last, and the seams of it split like wet paper. Shadow came off the floor in long ribbons and lifted toward the lamp. The fingers gained a joint each and clicked when they moved. The voice came out of the cracked mouth as a chord of every voice it had drunk, and the body under the coat folded itself twice before it stood. It was no longer a woman. It was a thin grey shape of wire and grey dust, with a woman's shape still folded into it.
 
 She hit the board with her open hand. The lights flickered. Eden caught her arm and pushed her against the desk. She swung her other hand. He blocked it with the gold blade and cut the sleeve. The coat tore and hung from one shoulder.
 
@@ -120,9 +118,7 @@ Then the lamp swung alone.
 
 The board kept its hum for a moment after the voices stopped. Eden waited until the hum was gone before he moved. The room had no sound left in it but the cord knocking once against the glass.
 
-Eden stood still and counted. Six windows. Seven cables. One body going grey on the floor. The cold of the black plate had reached his fingers. He let it stay; warmth would come later, and there was no time now.
-
-A door at the end of the room opened. Vesk stepped in with a hand on his own weapon. Vesk was the guard who took the night reports, and Eden knew him by his step on the stairs.
+A door at the end of the room opened. Vesk stepped in, black Void armour from boots to helm, one slit of light in the helm. He had come up the stairs in the shape of the night-report guard and dropped that face at the door. Eden knew him by his step.
 
 "Clean?" Vesk asked.
 
@@ -130,7 +126,7 @@ A door at the end of the room opened. Vesk stepped in with a hand on his own wea
 
 Vesk looked at the switchboard. The mana orb above the desk gave three low notes and a faint fourth that only Eden seemed to hear. Vesk wrote something on his board. He did not ask about the gold light, and he did not look too long at the black plate.
 
-"She called four names tonight," Vesk said. "We have one girl back at the gate and three still out."
+"She called four names tonight," Vesk said. "We have one girl back at the gate. The three from Friday are still out."
 
 "The call list is on the desk."
 
@@ -182,6 +178,6 @@ The sealed note said one line: the secret report form was due, and the number wa
 
 "I saw one name."
 
-Vesk's mouth shut. He wrote again on his board and turned toward the stairs. Eden followed him out into the street, where the truck stood in the same shadow and the lamp over the door still burned. The air smelled of wet stone and hot copper. The wet road held the lamp light in long strips. Eden counted the strips as far as the corner, then stopped counting, because Vesk was watching his hands.
+Vesk's mouth shut. He wrote again on his board and turned toward the stairs. Eden followed him out into the street, where the truck stood in the same shadow and the lamp over the door still burned. The air smelled of wet stone and hot copper. Vesk was watching his hands.
 
 Behind them, the exchange's telephone rang once, with no voice at all.

@@ -343,6 +343,12 @@ def canon_tests():
     check("label() adds calendar weekday", cd.label("16 Nov", 11) == "Mon 16 Nov", cd.label("16 Nov", 11))
     check("planted weekend date (ch 11, Sat 14 Nov) is not exempt", cd.weekend_exempt(11, "Sat 14 Nov") is False)
     check("planted weekend date is reported", any("Sat 14 Nov" in w[2] for w in cd.weekend_warnings()) or cd.weekend_exempt(11, "Sat 14 Nov") is False)
+    import chapter_canon as chc
+    fixed, rep = chc.apply_fixes("Rowan Mercer and Clara Halm.", [{"wrong": "Rowan Mercer", "right": "Rowan Tallis"}, {"wrong": "Clara Halm", "right": "Clara Belmont"}])
+    check("canon repair replaces whole names", fixed == "Rowan Tallis and Clara Belmont.", fixed)
+    check("canon repair reports counts", rep == [("Rowan Mercer", "Rowan Tallis", 1), ("Clara Halm", "Clara Belmont", 1)], str(rep))
+    flags = chc.find_flags('The outline said so.' + chr(10) + chr(10) + 'She said, "we will go," and we went.' + chr(10) + chr(10) + 'We walked on.', {"meta_words": [chr(92) + 'boutline' + chr(92) + 'b'], "pov_words": ["we"]})
+    check("canon flags meta word and narration we, not speech", [f[0] for f in flags] == [1, 3, 5], str(flags))
     retired = [r for r in cc.retired_check() if r[0] == "ERROR"]
     check("no retired text in story or engine", not retired, retired[0][2] if retired else "")
     check("calendar rows match outline", not cd.row_check(), str(cd.row_check()[:1]))

@@ -48,3 +48,7 @@ Full ladder with plants and misdirection: input/outline/reveals.md. Near-term se
 ## Planned misdirection
 
 unused
+
+### Seraphine's lodge (decided 2026-12-08, owner left the choice to the AI)
+- At fifteen Seraphine was held six days at the Saltmoor lodge, a hunting lodge in the north run by an Ashen cell. Eleven men came in with the cell. Nine came into the room where she was kept; two stayed out in the snow and were never identified. She still counts nine, because she only ever saw nine in the room.
+- Known by: Seraphine. Eden hears the number first (ch 35). The reveal (the two outside men were Ashen handlers who later served the Tailor) is held for arc 3; the hint only in arc 1.

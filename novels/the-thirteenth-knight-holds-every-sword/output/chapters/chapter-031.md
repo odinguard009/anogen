@@ -72,7 +72,7 @@ A cadet down the line lifted a hand.
 
 "Does the Choir's silence apply to jokes?"
 
-Okoru, a broad Wall sergeant the cadets clearly knew, looked at him.
+Okoru, the academy arms master posted to the Wall for the winter, looked at him. The cadets clearly knew him.
 
 "Yes," Okoru said. "So I will not hear any."
 
@@ -366,9 +366,9 @@ After watch they were sent for oil, salt, and lamp wicks.
 
 The Supply Corps store sat under the inner stair, low and warm.
 
-A kind groundskeeper in a grey coat ran it.
+A kind groundskeeper in a brown apron ran it.
 
-He had a scar on one knuckle and a humming habit. The tune was wrong from the first note and stayed wrong.
+He had a scar on one knuckle and a habit of whistling to himself. The tune was cheerful and never quite in time.
 
 He looked up when they came in.
 
@@ -392,9 +392,9 @@ The groundskeeper slid one packet across the counter.
 
 "Now no one counts it," he said, and went back to humming.
 
-The tune wandered off and died.
+The whistle wandered off and stopped.
 
-He found it again in a worse place.
+He started it again at the next shelf.
 
 Rowan grinned.
 

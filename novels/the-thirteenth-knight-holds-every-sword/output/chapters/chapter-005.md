@@ -493,9 +493,7 @@ Lysette was waiting on the path.
 
 "You saw something," she said.
 
-"I saw a lock," Eden said.
-
-"This one is new," Eden said.
+"I saw a lock," Eden said. "This one is new."
 
 Lysette looked at the door and wrote one short line.
 

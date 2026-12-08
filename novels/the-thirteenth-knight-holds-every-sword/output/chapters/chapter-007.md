@@ -7,7 +7,7 @@ Slips of paper lay beside it in a neat stack.
 
 Eden stood near the side wall with Felix and said nothing at all.
 Lysette was at the front desk with the register.
-Seraphine sat on the desk edge and swung one foot.
+Seraphine, of the Crown Aurenmark house, sat on the desk edge and swung one foot.
 
 The hat was old and black.
 Someone had tried to clean it for the Ball and only made the brim shine.
@@ -68,12 +68,12 @@ Lysette opened the register.
 
 The room settled down a little around them all.
 
-"Rowan Mercer."
+"Rowan Tallis."
 
 Rowan went up first and reached into the hat with too much force.
 He pulled out a slip, read it, and grinned.
 
-"Clara Halm," he said.
+"Clara Belmont," he said.
 
 Clara's shoulders dropped.
 She took the slip from him and checked the name herself.
@@ -151,7 +151,7 @@ Eden did not answer.
 
 Lysette closed her face and kept reading.
 
-"Seraphine Verne," she said.
+"Seraphine Aurenmark," she said.
 
 Seraphine hopped off the desk and went to the hat.
 

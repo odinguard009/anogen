@@ -3,6 +3,13 @@ Kind: FACT | Owns: registry of names and terms: spelling, one-line meaning, home
 
 
 ## Names
+- Dorran
+- Ardell
+- Tennick
+- Tobin
+- Hobb Renner
+- Hask
+- Saltmoor lodge
 
 Registered names, one per line: `- Name | home file | meaning` (the checker reads the text before the first `|`).
 
@@ -24,8 +31,6 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Akizane Imperial Isles
 - Alaric Dunmore
 - Aldous
-- Aldric
-- Aldric Argentine
 - Ama
 - Ambrose
 - Ambrose Kell

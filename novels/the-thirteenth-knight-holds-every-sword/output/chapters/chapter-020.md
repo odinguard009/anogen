@@ -8,19 +8,19 @@ Valerius stood at the head of the table and listened to men argue.
 
 He had been listening since dawn, and his patience was wearing thin.
 
-Minister Harrow wanted the Ball cancelled. Valerius knew him too well: a man who treated every meeting like a fire and every fire like someone else's fault.
+Minister Dorran wanted the Ball cancelled. Valerius knew him too well: a man who treated every meeting like a fire and every fire like someone else's fault.
 
 He said it for the third time, striking the table with two fingers as if the table had made the mistake.
 
-"Close the doors," Harrow said. "Send the guests home. Put the cadets in their rooms. We can hold a dance after the dead are buried."
+"Close the doors," Dorran said. "Send the guests home. Put the cadets in their rooms. We can hold a dance after the dead are buried."
 
-"No one is buried," said Minister Pellor.
+"No one is buried," said Minister Ardell, whom Valerius knew too well.
 
-"Not yet," Harrow snapped.
+"Not yet," Dorran snapped.
 
 Valerius kept his face still.
 
-He understood the fear under Harrow's anger. A hall full of nobles, students, and officers was a gift to anyone who wanted noise. If something went wrong, the story would run faster than any guard.
+He understood the fear under Dorran's anger. A hall full of nobles, students, and officers was a gift to anyone who wanted noise. If something went wrong, the story would run faster than any guard.
 
 But closing the Ball would also make a story.
 
@@ -30,43 +30,43 @@ Ysolde stood on the far side of the table with her hands behind her back. She lo
 
 "The Ball stays open," Ysolde said.
 
-Harrow turned on her. "On what ground?"
+Dorran turned on her. "On what ground?"
 
 "On my ground," she said. "The academy is under Committee watch. We double the guard. We close the roof access. We search every service path before the doors open. We do not give the city a panic."
 
-"We give them safety," Harrow said.
+"We give them safety," Dorran said.
 
 "You give them a story," Ysolde said. "A story that says we are afraid of our own hall."
 
-Pellor rubbed his forehead. "If there is blood in that hall, no one will care what story we meant to tell."
+Ardell rubbed his forehead. "If there is blood in that hall, no one will care what story we meant to tell."
 
 "Then there will be no blood in that hall," Ysolde said.
 
 She said it like a line item.
 
-Harrow hated that. Valerius could see it. Harrow wanted fear to sound noble when he used it and foolish when someone else refused it.
+Dorran hated that. Valerius could see it. Dorran wanted fear to sound noble when he used it and foolish when someone else refused it.
 
 The room shifted.
 
-Pellor looked at the king.
+Ardell looked at the king.
 
-King Aldric, his father, sat at the side of the table, not at its head. Valerius knew that silence. It meant the king was done letting the room waste itself. He wore plain black, no crown, no chain of office. A cup of tea sat near his hand, untouched.
+King Theodric IV, his father, sat at the side of the table, not at its head. Valerius knew that silence. It meant the king was done letting the room waste itself. He wore plain black, no crown, no chain of office. A cup of tea sat near his hand, untouched.
 
 He had let them speak.
 
-Now he looked at Harrow.
+Now he looked at Dorran.
 
 "The Ball stays open," the king said.
 
-Harrow opened his mouth.
+Dorran opened his mouth.
 
-"And we double the guard," Aldric added.
+"And we double the guard," Theodric added.
 
 The words were quiet.
 
 The argument ended.
 
-Harrow sat back as if his chair had offended him.
+Dorran sat back as if his chair had offended him.
 
 Valerius looked down at the atrium drawing.
 
@@ -118,19 +118,19 @@ Valerius did not look back. "Three."
 
 The builder nodded.
 
-Harrow made a sound through his nose.
+Dorran made a sound through his nose.
 
-"Perhaps we should also ask the enemy to seat themselves politely," Harrow said. "If they come as guests, shall we offer them wine?"
+"Perhaps we should also ask the enemy to seat themselves politely," Dorran said. "If they come as guests, shall we offer them wine?"
 
 Valerius looked at him.
 
 "Can we seat you as a map?" he asked. "You would be easier to read."
 
-Pellor coughed into his hand.
+Ardell coughed into his hand.
 
 Ysolde's mouth did not move, but her eyes did.
 
-Harrow went red.
+Dorran went red.
 
 The king drank his tea at last.
 
@@ -192,9 +192,9 @@ Valerius looked at it and said nothing.
 
 The room was still talking about doors and guest lists. About wine and lamps and where to put the second row of guards.
 
-Harrow was complaining about the cost of extra oil.
+Dorran was complaining about the cost of extra oil.
 
-Pellor was asking whether the academy choir could be moved away from the west doors.
+Ardell was asking whether the academy choir could be moved away from the west doors.
 
 No one else had seen the bend yet.
 
@@ -270,7 +270,7 @@ Lanterns. Hall. Night of lights.
 
 He kept his face still.
 
-"Of course the atrium," Harrow said, annoyed. "Where else would we hang them, in the stables?"
+"Of course the atrium," Dorran said, annoyed. "Where else would we hang them, in the stables?"
 
 No one answered him.
 
@@ -284,13 +284,13 @@ Valerius said nothing.
 
 "The front is far," Merrow went on. "The hall is close. Men die from far things because they were looking at them when the close thing moved."
 
-Harrow frowned. "What far thing?"
+Dorran frowned. "What far thing?"
 
 Merrow's hand rested near the map, not on the bend.
 
 "Winter," he said.
 
-Harrow scoffed.
+Dorran scoffed.
 
 The king said nothing.
 
@@ -320,13 +320,13 @@ Ysolde nodded.
 
 "I want the guest list at the door," she said. "The new one. Not the old copy."
 
-Harrow threw up his hands. "Lists, shafts, drains. We are planning a dance, not a siege."
+Dorran threw up his hands. "Lists, shafts, drains. We are planning a dance, not a siege."
 
 Valerius looked at the minister.
 
 "It is a hall full of people under glass," he said. "If you cannot tell the difference, sit down and keep still."
 
-Harrow sat down.
+Dorran sat down.
 
 The room went quiet for a beat.
 
@@ -342,7 +342,7 @@ The king rose.
 
 The room rose with him.
 
-"We keep the Ball," Aldric said. "We double the guard. We do not frighten the city. We do not make the hall easy."
+"We keep the Ball," Theodric said. "We double the guard. We do not frighten the city. We do not make the hall easy."
 
 He looked at Valerius.
 
@@ -378,7 +378,7 @@ Thirteen.
 
 He had once asked his father why thirteen.
 
-Aldric had said, because that is how many stood.
+Theodric had said, because that is how many stood.
 
 Valerius had not understood then.
 

@@ -321,6 +321,12 @@ It moves through the mana veins in rock. Fast on land, very slow over deep ocean
 #### Veil look and manner (owner order 2026-11-25; use from ch 3)
 A Veil looks right at first and wrong the longer you watch. Skin like paper; one fixed smile; the mouth and voice come one beat late. Its shadow is its true body: flat on the floor when the Veil is calm, but it lags behind the person's movements, and when the Veil feeds or is angry the shadow lifts off the ground in ribbons. Veils take voices as well as shadows: a feeding Veil can speak in a layered chord of the voices it has drunk (the dead say its sentences). Telephone exchanges and lines are its hunting ground: it copies voices from calls and lures the next victim ("Your mother rang. Come to the exchange"). In Inead's gold light the person's skin turns to glass and the true body shows, grey, many-jointed, eyeless. Its death: the voices stop one by one, then grey dust.
 
+#### Veil stages (owner order 2026-12-08: a Veil fights like a monster, not a servant)
+- Stage 1, calm: a person's face, one beat late; the shadow lies flat; the tells above.
+- Stage 2, when it feeds, runs or is cornered: the face holds but splits along the seams like wet paper; the shadow lifts off the floor in ribbons; fingers and jaw gain extra joints that click; the voice comes in a chord. Stage 2 is shown in every Veil fight on the page. It gives the Veil away to anyone who looks at the seams.
+- Stage 3, in Inead's gold light or a full mana lamp: the skin goes to glass and the body shows grey, many-jointed, folded wrong, eyeless. Death: the voices stop one by one, then grey dust.
+- The public never sees stage 2 or 3 (public silence below): the people at the scene see it and are told to write "lawlessness".
+
 #### Public silence (owner order 2026-11-29)
 
 The public knows the Pale, the Wall, the silence and "bad luck". It does NOT know that things wear human faces. Veil and graft reports go into Form 13-B, sealed by the Crown Register and the Crown Police. Open panic would empty the food lines, start a run on the wells, and give the Ashen Crowns proof that the crown hides the Void Host. Newspapers write "lawlessness" (ch 27), never "Veil". A character who says "Veil" in a crowded room creates a problem, not a solution. In a scene, one of the two tells does the work: the middle name a Veil cannot say, or the grey eye in clean light.

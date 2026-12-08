@@ -74,7 +74,7 @@ Eden did not answer. She had written the cup down without knowing why she wrote 
 
 They went down the stairs. The stairwell was cold and the walls were bare stone. On the second floor a window stood open, and the smell of wet grass came in. Outside, the yard ran longer than three city blocks, and the far gate was a small black line in the grey morning. Eden tallied the steps as he went. Sixty-one to the landing, sixty-two to the door. His body kept the number without asking him.
 
-In the yard, Felix waited by the pump with a cup in his hand. Eden knew Felix from their first year; he was thin and quiet, with a rifle he never let out of reach. He held out the cup.
+In the yard, Felix waited by the pump with a cup in his hand. Eden knew Felix from their first year; he was thin and quiet, with a fringe that fell over his brow, grey-green eyes that were always moving, and a rifle he never let out of reach. He held out the cup.
 
 "Eaten today?" he asked.
 
@@ -100,7 +100,7 @@ Felix turned with a slow nod. "Good morning, vice-chair."
 
 "Then you are also early." She walked past them toward the drill yard, and her red band moved once in the grey light.
 
-The drill yard was already loud. Rowan and Clara came off the wet grass in a pair, breathing hard. Both had practice-blade marks on their coats, Rowan on the sleeve and Clara across the front. Each wore a plain cloth ribbon sewn above the badge. Eden knew what the ribbon was without asking: a posting ribbon, given for a summer on the southern wall. Rowan had three postings behind him, same as his year. Clara had three as well.
+The drill yard was already loud. Rowan and Clara came off the wet grass in a pair, breathing hard. Rowan was already grinning before he reached the path. Both had practice-blade marks on their coats, Rowan on the sleeve and Clara across the front. Each wore a plain cloth ribbon sewn above the badge. Eden knew what the ribbon was without asking: a posting ribbon, given for a summer on the southern wall. Rowan had three postings behind him, same as his year. Clara had three as well.
 
 Rowan saw Lysette and grinned. "We are late for nothing."
 
@@ -128,11 +128,11 @@ At nine, the class went in.
 
 The grammar class was held in a long room with tall windows on one side and a mana lamp on each wall. The light was white and flat. Forty students sat in rows. Eden took the third row, by the window, because the seat was empty and because Lysette was standing in the aisle with her pencil out. She watched him sit. She wrote one word and closed the book.
 
-Professor Brandmeier came in at the bell. Eden knew her; the narrow mistress had taught grammar since Eden's first year. She had a thin mouth and a habit of looking at the ceiling when she spoke. She put a page of spells on the front desk.
+Mistress Brandmeier came in at the bell. Eden knew her; the narrow mistress had taught grammar since Eden's first year. She had a thin mouth and a habit of looking at the ceiling when she spoke. She put a page of spells on the front desk.
 
 "Yesterday," she said, "we learned the words for a binding. Today we learn what happens when a student uses the wrong word in front of a master." She looked along the rows. "Wren."
 
-Eden did not stand. "Yes, sir."
+Eden did not stand. "Yes, Mistress."
 
 "You were absent yesterday. And the day before. And the day before that." A few students turned their heads. "Sixty-one times in this class alone. Perhaps you would like to tell us why."
 
@@ -160,21 +160,21 @@ Brandmeier's eyebrows went up. "Then you were not sick."
 
 Eden thought about the question. It had a number in it. He gave the number.
 
-"I do not know, sir."
+"I do not know, Mistress Brandmeier."
 
-"Six words," Brandmeier said. "He gives us six words."
+"Six words," Brandmeier said. "He gives us six words and calls it an answer."
 
-"Nine, with the yes," Eden said.
+"It is the whole answer, Mistress," Eden said.
 
 The laugh came faster this time. It moved up the rows and out of the windows. Eden had not meant to feed it. He saw that now, the way he saw a loose stitch after it pulled. Brandmeier's face had gone red at the edges.
 
-"Very well," the mistress said. "Since you have so much to say, you will stay after the bell and copy the binding table. Twice."
+"Very well," Mistress Brandmeier said. "Since you have so much to say, you will stay after the bell and copy the binding table. Twice."
 
-"Yes, sir."
+"Yes, Mistress."
 
 "And you will write it by hand."
 
-"Yes, sir."
+"Yes, Mistress."
 
 Brandmeier turned back to the page on the desk. The class went on. Eden wrote the binding table in his own book, because it was a rule and he had missed it. His hand made the shapes. His eyes went to the window once, where the roof of the old observatory stood above the yard, small and grey and empty.
 
@@ -184,7 +184,7 @@ At the end of the bell, the room emptied in a rush. Eden put his book in his coa
 
 He stepped into the corridor and stopped.
 
-Eden knew Valerius by sight. The crown prince stood at the top of the stairs with two officers behind him. The officers left when he lifted one hand. They went down without a sound, and the space around him cleared the way water clears a stone. He was tall, and his coat was cut close, and he wore the quiet look of a person who never had to raise his voice.
+Eden knew Valerius by sight. The crown prince stood at the top of the stairs. A fifth-year boy in a clean coat had been talking to him. When Valerius lifted one hand the boy went down the stairs without a sound, and the space around the prince cleared the way water clears a stone. Valerius was tall, with pale-gold hair cut neat and blue eyes that did not blink when he looked at a thing. His coat was cut close, and he wore the quiet look of a person who never had to raise his voice.
 
 "Wren," Valerius said.
 
@@ -212,7 +212,7 @@ Lysette opened the black book on the landing. She wrote one line. Eden did not a
 
 The bell rang again in the long hall. Below them, the yard filled with noise and wet shoes.
 
-"Six words," Lysette said, without looking up. "He counted six words and you gave him nine."
+"Six words," Lysette said, without looking up. "You gave Brandmeier exactly six, and she will remember every one."
 
 "He asked a question."
 

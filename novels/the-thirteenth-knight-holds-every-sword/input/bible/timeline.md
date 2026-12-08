@@ -101,3 +101,9 @@ Arc 1: about one day per chapter in the first half, then week by week on the Wal
 - PR 110: the Thirteenth Vigil executes "traitor" Corentin Hollen (a Veil).
 - PR 112: Year 5 begins 1 Sept. The story opens Monday 2 Nov PR 112, six weeks before the Lantern Ball (Sat 12 Dec). Eden is 18 (born 3 March PR 94). Full day-by-day anchors: the Arc calendar table above.
 - PR 114, 26 June: graduation (ch 200). Eden is 20.
+
+### Arc 1 missing students (decided 2026-12-08)
+- Fri 30 Oct, Sat 31 Oct, Sun 1 Nov: Ione Marsh, Tomas Vell, Piers Lund are taken one a night by a Veil using the exchange line (the dead-parent calls). Family-leave letters dated Mon 2 Nov.
+- Tue 3 Nov night: the exchange call (ch 3) takes a Year 4 girl, who is back at the gate by dawn. The three from Friday are still out.
+- Wed 4 Nov: Lysette sees the three seats empty (ch 4).
+- 1-16 Nov: Ione and Tomas are held in a river cellar. Mon 16 Nov a boy from the year above lures them to the boat-store (ch 11-13). Piers is moved south the same night (ch 13-15).

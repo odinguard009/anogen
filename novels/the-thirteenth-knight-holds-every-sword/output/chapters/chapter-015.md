@@ -16,7 +16,7 @@ She had not let Ysolde lock it away either.
 
 So they were here.
 
-A police lantern truck had passed this way in the night two days ago.
+A police lantern truck had passed this way in the night eight days ago.
 That was what Ione had heard.
 A truck, after the lamp went out.
 
@@ -97,7 +97,7 @@ He kept his eyes on the wire.
 
 Lysette opened the wax wrap and pulled the register out far enough to see the page.
 
-"Lantern nine," she said.
+"Lantern fourteen," she said.
 
 The number sat there in the neat office hand.
 
@@ -179,7 +179,7 @@ The landlord made a face.
 
 Lysette did not smile.
 
-"A truck came through two nights ago," she said. "Late. Police seal."
+"A truck came through on Monday night," she said. "Late. Police seal."
 
 The landlord scratched his jaw.
 

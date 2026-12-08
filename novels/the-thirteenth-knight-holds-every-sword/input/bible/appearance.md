@@ -11,7 +11,7 @@ Use these cues ONCE, at the character's first mention in the novel (N13, owner o
 5. **Felix Ashgrove** (18, M) — Hair: dark messy, falling over brow. Eyes: grey-green, quick. Face: fair, narrow, dry expression. Build: lean, narrow-shouldered. Posture: alert, slightly hunched when thinking. Distinct: rifle case/marksman kit.
 6. **Crown Prince Valerius Aurenmark** (18, M) — Hair: pale-gold, neat. Eyes: blue. Face: sharp jaw, controlled. Build: tall, athletic. Posture: rigid/formal. Distinct: polished uniform, greatsword bearing.
 7. **Princess Seraphine Aurenmark** (18, F) — Hair: pale-gold, often tied with red ribbon. Eyes: bright blue. Face: lively, expressive. Build: slim, light, quick-moving. Posture: restless, animated. Distinct: red ribbon.
-8. **Tesfane Okoru** (adult, F) — Hair: cropped black. Eyes: dark brown. Face: dark skin, scarred brow/knuckles. Build: tall, muscular, one-armed. Posture: balanced, grounded. Distinct: missing one arm.
+8. **Tesfane Okoru** (adult, M) — Hair: cropped black. Eyes: dark brown. Face: dark skin, scarred brow/knuckles. Build: tall, muscular, one-armed. Posture: balanced, grounded. Distinct: missing one arm.
 9. **Ysolde Lisle** (38, F) — Hair: dark, pinned back tight. Eyes: grey. Face: pale, tired, composed. Build: slim, medium height. Posture: straight seated. Distinct: neat plain coat, papers/cards.
 10. **Dame Hildegard Ostwald** (older, F) — Hair: iron-grey, pulled back. Eyes: one clouded/half-blind, one sharp. Face: lined, dry. Build: thin but sturdy. Posture: rigid. Distinct: cane/folded hands, old academy coat.
 

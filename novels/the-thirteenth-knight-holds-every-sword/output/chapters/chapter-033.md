@@ -345,11 +345,11 @@ Eden's grip tightened on the bucket.
 
 "Yes, sir."
 
-The king's voice was quiet. "Did she tell you about the cold?"
+The king's voice was quiet. "That scarf is Lysette Hollen's blue."
 
-The question made no sense. And somehow it did.
+Eden had not expected a king to notice a scarf, or to say so in a quiet voice.
 
-Eden's mouth went dry. "I don't know what you mean, sir," he said.
+Eden's mouth went dry. "It was a gift, sir," he said.
 
 The king looked at him for one more moment. Not angry. Not kind. Measuring.
 
@@ -359,11 +359,11 @@ Eden stood in the yard with the bucket in his hands and the blue scarf around hi
 
 He should have moved. He didn't.
 
-Did she tell you.
+Hollen blue.
 
-She.
+Hollen.
 
-The word sat in him like a stone. Lysette came across the yard a minute later and saw his face.
+The colour sat in him like a stone. Lysette came across the yard a minute later and saw his face.
 
 "What?" she asked.
 
@@ -377,4 +377,4 @@ He pulled Lysette's scarf up over his mouth. The wool was warm. The question was
 
 He stood there until the yard noise came back around him. Then he picked up the bucket and went back to work.
 
-The sand shifted in the bucket as he walked. Ordinary weight. Good. He needed something ordinary to carry just then, right now, too. The work would keep his hands busy while his mind chased the king's question in circles, and that was better than standing still with it all alone.
+The sand shifted in the bucket as he walked. Ordinary weight. Good. He needed something ordinary to carry just then. The work would keep his hands busy while his mind chased the king's question in circles, and that was better than standing still with it all alone.

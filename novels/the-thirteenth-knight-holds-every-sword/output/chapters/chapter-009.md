@@ -280,7 +280,7 @@ Ysolde's mouth went flat.
 
 She closed the register.
 
-"The Ball is in three days," she said.
+"The Ball is a month away," she said.
 
 Eden knew.
 
@@ -402,7 +402,7 @@ She did not need to.
 
 "Yes."
 
-"And a drain-seal form signed by the school head," she said.
+"And a drain-seal form signed by the vice-headmaster," she said.
 
 Eden held her eyes.
 
@@ -512,7 +512,7 @@ Only a list of things that did not fit.
 A dead stamp.
 A grey-stained lanyard.
 A drain seal with one name on it.
-A school head who stayed out of the light.
+A vice-headmaster who stayed out of the light.
 
 The rain kept falling outside against the stone and the dark narrow office window glass.
 

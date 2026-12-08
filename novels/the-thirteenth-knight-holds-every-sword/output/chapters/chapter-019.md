@@ -4,11 +4,11 @@ The kitchen was hotter than the yard on Friday.
 
 It was the fourth of December, and Ball-week had turned the academy into a place that smelled of sugar, starch, and panic. Every hall Eden passed had someone carrying ribbons or chairs or a tray they should not have been carrying. The kitchen was worse. Steam hung under the ceiling. Pots clanged. Someone shouted for more salt. Someone else shouted that there was too much salt already.
 
-Rowan had volunteered all of us.
+Rowan had volunteered the whole cooking club, and Eden with it.
 
 He had said it with a smile, which was how he said most dangerous things.
 
-"The cooking club needs hands," he had told us. "Ball-week bake. Team spirit."
+"The cooking club needs hands," he had told the table. "Ball-week bake. Team spirit."
 
 So now Eden stood in the academy kitchen with flour on his sleeves and a list in his head. He had not come for bread. He had come because Ysolde had given an order after the call-list leak: count every kitchen sack, check every stamp, log every weight. No exceptions.
 
@@ -104,7 +104,7 @@ Felix wiped sweat from his forehead. "Why is flour heavy?"
 
 "Because it is flour," Seraphine said.
 
-She pulled her red thread from her sleeve as she moved around him, the thin mark of **[Liss]** flicking at her wrist. When she swapped sides to grab the next sack, the thread flipped to her other wrist.
+She pulled her red ribbon from her sleeve as she moved around him, flicking at her wrist. When she swapped sides to grab the next sack, the thread flipped to her other wrist.
 
 Felix stared. "Your string moved."
 

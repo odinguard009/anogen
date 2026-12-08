@@ -9,7 +9,7 @@ Eden stood just inside the door with Felix.
 He could smell old paper, dirt, and lamp oil gone stale.
 
 A man sat at the table with papers spread around him.
-Eden knew Halvard Strent as the school head.
+Eden knew Halvard Strent, the vice-headmaster and a teacher of the school, by sight.
 He was marking student work by moonlight, his pen moving in calm lines.
 
 Strent looked up.
@@ -144,10 +144,10 @@ Strent's name.
 The second line was empty.
 
 Two signatures were needed for a drain seal.
-School head and Crown Police.
+Vice-headmaster and Crown Police.
 Only the first was there.
 
-Felix read over his shoulder. "Why does a school head sign drain paper?"
+Felix read over his shoulder. "Why does a vice-headmaster sign drain paper?"
 
 "I do not know," Eden said.
 
@@ -327,7 +327,7 @@ Then he put the lantern slip beside it.
 The sergeant read the name.
 He read it again.
 
-"Rowan Mercer," he said.
+"Rowan Tallis," he said.
 
 "Yes," Eden said.
 
@@ -378,7 +378,7 @@ Eden looked at the locked tray.
 
 "Good," Eden said.
 
-The sergeant rubbed his face. "Lantern nine. Rowan Mercer. That is a student name."
+The sergeant rubbed his face. "Lantern nine. Rowan Tallis. That is a student name."
 
 "Yes," Eden said.
 

@@ -1,6 +1,6 @@
 # Chapter 29: No Current
 
-Eden knew Bertram's boots were muddy at dawn.
+Eden knew Tobin's boots were muddy at dawn.
 
 Eden saw them by the back door when he came down for water. Mud on the stone. A dark line across the mat. The groundsman himself was nowhere in the hall.
 
@@ -33,13 +33,13 @@ He had still known it was hers the first time he touched it.
 
 He stood on the dock and looked down at it. A little water sat in the bottom. A leaf had frozen there.
 
-The rope was old but tied with care. Bertram's knot. Of course.
+The rope was old but tied with care. Tobin's knot. Of course.
 
 The groundsman kept the boat ready as if someone might come down any morning and ask for it.
 
 No one ever did. Until now.
 
-Eden knew Duke Edrin by the sound of his boots before he saw him. The Duke came down the path with two coats over one arm.
+Eden knew Duke Aldous by the sound of his boots before he saw him. The Duke came down the path with two coats over one arm.
 
 He threw one at Eden.
 

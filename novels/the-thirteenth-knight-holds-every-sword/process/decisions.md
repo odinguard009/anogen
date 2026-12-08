@@ -725,3 +725,18 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - Plant table in arc-1.md: 77 rows. Each row is a plant that pays off inside arc 1 or in a named later chapter; the plant table is not the open-thread count. Kept.
 - Arc 1 ending: ch 50 resolves the central question (Eden stays unseen by the academy, Lysette keeps the light evidence; the Mawgate is closed; the third student is found). OK.
 - Arc 2-9 headers already had a central question; the theme line was added. Row-level checks for E13 (theme link per scene) are done by reading in the critic step, not by a tool.
+
+## 2026-12-08 canon audit: decisions and repairs (owner orders: Okoru male; Aldric not the king; Ysolde clarified; lodge left to the AI)
+- Okoru is male (appearance.md 8). Chapter text already reads male; the bible said F: corrected. One-armed stays canon.
+- "Aldric" is not the king. King = Theodric IV (appearance.md 28). The glossary "Aldric" entries removed; ch 20 uses Theodric.
+- Renames (canon collisions): Minister Harrow -> Minister Dorran (ch 20); Minister Pellor -> Minister Ardell (ch 20); Master Pell -> Master Tennick (ch 17); groundsman Bertram -> Tobin (ch 29-30; Bertram Quell stays the butler). Duke Edrin -> Duke Aldous (canon Aldous Argentine).
+- Names repaired automatically (canon_fix in text-guard.json): Verne, Mercer, Halm, Sten, Audenne, King Aldric, Duke Edrin, Minister Harrow, Minister Pellor, Master Pell.
+- Seraphine's lodge (ch 35, decided by the AI): Saltmoor lodge, six days at fifteen; eleven men came, nine in the room (secrets.md).
+- Missing students timeline (decided by the AI): taken one a night Fri 30 Oct - Sun 1 Nov; held in a river cellar; lured to the boat-store Mon 16 Nov; Piers moved south (timeline.md, arc 1 missing students).
+- Ysolde (ch 3 flashback and ch 12 on site): clarified. In ch 3 she gives the order in her office; in ch 12 she comes herself because only the Committee seal opens the warrant.
+- Vesk is Pillar X and appears in [Lantern Shade] armour (ch 3, 11, 12, 22, 36). The fox form and "Call me Lieutenant" are removed.
+- Veil stages (creatures.md): stage 2 (seams split, shadow in ribbons, extra joints) shown in ch 3, 11, 36; stage 3 under gold light.
+- Lantern: Piers' lantern is fourteen (ch 10, 15). Rowan keeps nine.
+- Ball: Sat 12 Dec (ch 24 row). ch 9 "a month away"; ch 21 "four days".
+- Other repairs: "school head" for Strent -> vice-headmaster (ch 8, 9, 14, 17); Brandmeier is "Mistress" (ch 2); the six-word joke defined as "I do not know, Mistress Brandmeier"; Felix, Rowan and Valerius get looks (ch 1-2); Lysette does not know Eden until he gives his name (ch 1); Eden has tended the roof four years (ch 1); Gorrath carries a great shield (ch 22); ch 33 king's line now "Lysette Hollen's blue"; ch 36 Hask's Veil stages; ch 37 scarf clarified; ch 19 POV "us" removed.
+- Repairs are logged by the gate output (FIXED lines) and by this file. Remaining open: Q2-Q6 answered as above; Veil fight in ch 11 at stage 2 only.

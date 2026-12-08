@@ -4,7 +4,7 @@ The atrium plan was still on the Committee table on Thursday morning.
 
 It was the tenth of December. The hall below was full of Ball noise, saws, and shouted orders. Someone was testing lantern chains overhead. Someone else was arguing about flowers.
 
-Eden stood in the doorway and did not go in.
+Eden stood in the doorway and did not go in, not yet.
 
 He had come to read, not to be seen.
 
@@ -412,7 +412,7 @@ Ysolde had told him to stay away.
 
 He understood why.
 
-He was still going anyway, whether she liked it or not at all.
+He was still going anyway, whether she liked it or not.
 
 Not because she was wrong.
 

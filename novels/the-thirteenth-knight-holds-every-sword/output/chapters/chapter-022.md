@@ -108,7 +108,7 @@ No name.
 
 She was waiting.
 
-The children's cellar door sat under the gallery stair. The broad man stood in front of it with his back to the wood and a hammer in both hands. No one else in the Vigil stood like that, as if the floor had been built to hold him.
+The children's cellar door sat under the gallery stair. The broad man stood in front of it with his back to the wood and a great shield braced in both arms. No one else in the Vigil stood like that, as if the floor had been built to hold him.
 
 He did not look at Eden either. He looked at the room the way a wall looked at weather.
 
@@ -232,7 +232,7 @@ The opening closed.
 
 Below, one of the cell men grabbed a fallen axe and charged the cellar door.
 
-The broad man met him with the hammer shaft, not the head. He knocked the axe aside, hooked the man's ankle, and put him flat on the stone.
+The broad man met him with the rim of his shield, not its face. He knocked the axe aside, hooked the man's ankle, and put him flat on the stone.
 
 He still did not leave the cellar door.
 
@@ -314,7 +314,7 @@ For a breath, nobody moved.
 
 Below, the remaining men froze.
 
-The false officer voice was gone now. Vesk stood at the gallery rail in his own shape again, blade in hand, shadow torn away.
+The false officer voice was gone now. Vesk stood at the gallery rail in his own shape again, black Void armour and one slit of light in the helm, a blade in his hand.
 
 The rank and file looked up.
 
@@ -346,7 +346,7 @@ Swords hit stone. A hatchet slid across the ice and spun to a stop.
 
 One tried to run for the cellar.
 
-The broad man did not lift the hammer.
+The broad man did not lift the shield.
 
 He only stepped into the man's path.
 
@@ -356,7 +356,7 @@ He dropped his knife.
 
 Another man looked at the front door.
 
-Vesk was there now, no borrowed face left on him. Just Vesk, wet-haired and tired, with a cut on his cheek and his blade low.
+Vesk was there now, no borrowed face left on him. Just Vesk in his armour, the helm open, wet-haired and tired, with a cut on his cheek and his blade low.
 
 "That door's worse," Vesk said.
 
@@ -380,7 +380,7 @@ One man down by the rack. One by the table. Two disarmed on their knees. No one 
 
 Below, Gorrath still held the children's cellar door.
 
-He did not open it until Vesk gave the all-clear from the stair. Even then he moved the hammer first, body second, making a space with his own frame before he let the door swing.
+He did not open it until Vesk gave the all-clear from the stair. Even then he moved the shield first, body second, making a space with his own frame before he let the door swing.
 
 A woman came out with a child in her arms. Then another. Then a boy holding his sister's sleeve so hard his fingers had gone white.
 

@@ -13,7 +13,7 @@ Paper everywhere.
 
 Ysolde stood over the desk with a pencil behind her ear and no patience in her face.
 
-"Rowan Mercer," she said.
+"Rowan Tallis," she said.
 
 Eden looked up.
 
@@ -53,7 +53,6 @@ She picked up one of the Ball guest lists and held it flat.
 
 Eden remembered it.
 Eleven names.
-Valerius had seen them.
 
 Lysette's hand stilled on the page she was copying.
 
@@ -507,6 +506,6 @@ Eden watched him anyway.
 
 He would keep watching.
 
-Nine days was not much time.
+Nine days was not much time, and Eden knew it.
 
 It was enough for one mistake.

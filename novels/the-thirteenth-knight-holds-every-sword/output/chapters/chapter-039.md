@@ -252,9 +252,9 @@ Bells ringing by themselves. A thing the wall remembered and did not explain.
 
 One-armed. Eden thought of Okoru's iron fingers.
 
-He thought of thread lines snapping out and holding. Different man.
+He thought of thread lines snapping out and holding. The story might have been about him, with the years worn off it.
 
-Different year. The wall kept its stories anyway.
+The wall kept its stories anyway.
 
 He wondered how much of the story was true. He wondered how much had been sanded down by years of telling.
 

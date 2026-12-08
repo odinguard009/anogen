@@ -467,6 +467,6 @@ That, at least, was one thing done right.
 
 The rest would come for him soon enough.
 
-Valerius's look had promised that much.
+Valerius had promised as much with his look.
 
 Eden kept walking through the broken hall and did not look back.

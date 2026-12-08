@@ -324,7 +324,7 @@ Eden waited.
 
 The words sat between them. She did not explain. He did not ask.
 
-S1 stayed where it was. A hint. Nothing more.
+He kept it as a hint and nothing more.
 
 He looked at her.
 

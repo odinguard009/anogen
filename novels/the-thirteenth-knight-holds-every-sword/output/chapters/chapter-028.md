@@ -42,7 +42,7 @@ He did not turn around.
 
 His left hand rested on his knee. The stiffness in the fingers was still there from the cold morning. He curled them once under the cloth and made them work.
 
-The grey coat had followed Ione once before, on the road from Silverfell, the old house. Same color. Same habit of never looking directly.
+The grey coat had the same colour and the same habit of never looking directly as the man who had waited outside the boat-store.
 
 Maybe not the same man.
 
@@ -308,7 +308,7 @@ Just the yard.
 
 The front door opened before he reached it.
 
-Eden knew Duke Edrin at once, the man who had raised him here. The Duke stood there in house clothes and boots, as if he had been on his way out and changed his mind.
+Eden knew Duke Aldous at once, the man who had raised him here. The Duke stood there in house clothes and boots, as if he had been on his way out and changed his mind.
 
 He looked Eden up and down.
 

@@ -153,7 +153,7 @@ Eden saw him and felt the morning tighten.
 
 Strent stepped in when the matron looked up.
 
-"School head," the matron said.
+"Vice-headmaster," the matron said.
 
 It was not a greeting.
 

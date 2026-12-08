@@ -420,7 +420,7 @@ She tucked the locket back inside her cloak.
 
 The ticket list stayed in her hand.
 
-She looked down at the city, at the dark school grounds, at the place where lanterns would hang in nine days.
+She looked down at the city, at the dark school grounds, at the place where lanterns would hang in four days.
 
 Her face changed.
 

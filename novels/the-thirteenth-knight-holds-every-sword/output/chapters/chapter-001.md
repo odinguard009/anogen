@@ -4,7 +4,7 @@
 
 The sign on the roof door was black, with white letters. ROOF CLOSED TO STUDENTS. BY ORDER OF THE DISCIPLINE COMMITTEE.
 
-Eden had slept behind that sign for sixty-one mornings.
+Eden had slept behind that sign for four years. Sixty-one of those mornings had been this term.
 
 It was the second of November, a little after nine in the morning. Thin autumn sun lay on the roof of the Old Observatory, five floors above the yard of Hallowcrest Royal Academy. It was the king's school, where young knights and mages learned their trade, and it had stood on that hill for four hundred years. Past the roof edge the capital ran all the way to the river, so far that the morning train on the veinline looked as small as a pencil.
 
@@ -12,7 +12,7 @@ Nobody else was up there. There was a dwarf apple tree, four herb beds and a bro
 
 Eden lay in that grass behind the telescope, with his coat over his face.
 
-Across the yard, in the long hall with the tall windows, his class had started Spell Grammar, the lesson where students learn the exact words for each spell. His name was on the list. His chair was empty. The school head had signed a paper that said medical exemption, and the paper did not say what kind.
+Across the yard, in the long hall with the tall windows, his class had started Spell Grammar, the lesson where students learn the exact words for each spell. His name was on the list. His chair was empty. The headmistress had signed a paper that said medical exemption, and the paper did not say what kind.
 
 He was asleep, and the dream had come back.
 
@@ -20,7 +20,7 @@ It was always the same field. It was flat and grey, and it had no end. The sky w
 
 Banners hung in the smoke. There were so many that Eden began to count them, because counting was what he did. At four hundred he lost the number. Every banner had a different sign. He knew some from his school books, and some he had never seen. Every banner was torn, and not one of them moved. There was no wind.
 
-There was no air, either. He ran with his mouth open, and nothing came in. His legs were slow. Under his boots the grey earth cracked like dry bread. Beside him, in long rows, people lay with their faces turned to the sky. He could not stop to see if they were alive. He had to reach the nearest banner and pull it down. He did not know why. He only knew that while the banners stood, the field went on.
+There was no air, either. He ran with his mouth open, and nothing came in. His legs were slow. Under his boots the grey earth cracked like dry bread. Beside him, in long rows, people lay with their faces turned to the sky. He could not stop to see if they were alive. Near the front of the field a man knelt with his hands grey to the wrist, pulling a banner down. The banner had a name stitched on it in gold, and the name was his mother's. He had to reach the nearest banner and pull it down. He did not know why. He only knew that while the banners stood, the field went on.
 
 His chest was tight. The smoke came closer.
 
@@ -62,15 +62,19 @@ Then the wall scraped, and a shape went from sitting to a crouch in one move. Ly
 
 She did not lower the trowel. Her eyes were red and her voice was flat. "Come out. Slowly. Hands where I can see them."
 
-Eden sat up. Leaves fell out of his hair. He kept the handkerchief out in his open hand, so there was nothing else in it.
+Eden sat up. Leaves fell out of his dark black-brown hair. His school coat was buttoned to the throat and both his gloves were on. The gold in his eyes was only a shine in the sun, the way it always was in daylight. He kept the handkerchief out in his open hand, so there was nothing else in it.
 
 Lysette stared at him.
 
-"You," she said.
+"Who are you?" she said.
 
 "Good morning."
 
-"It is nine fifty-two." She looked at the small watch on her wrist, as if it might be wrong. "You are on the absence list. Sixty-one times. In Spell Grammar alone."
+"It is nine fifty-two." She looked at the small watch on her wrist, as if it might be wrong. "Name."
+
+"Eden Wren."
+
+She checked the list in her head. It took her one breath. "You are on the absence list. Sixty-one times this term. In Spell Grammar alone."
 
 "I have a paper."
 
@@ -92,9 +96,9 @@ She made a small sound that was nearly a laugh. Then she stopped it, and her fac
 
 "How long have you been coming up here?"
 
-"Since the first week of term."
+"Since my first year. Four years now."
 
-"I water this garden. Every morning at six, for three years." She said it like a charge in court. "I have never seen you."
+"I water this garden. Every morning at six, for three years." She said it like a charge in court. "I have never seen anyone up here."
 
 "I come at nine."
 
@@ -152,7 +156,7 @@ Lysette sat down on the wall again. She sat a long way from him now, with her ha
 
 "Rowan asked Clara to the Lantern Ball this morning," she said. She said it to the herb bed, not to him.
 
-"The tall one who is always hungry."
+"The tall one with the messy hair who is always hungry."
 
 "That is Rowan. Yes." She looked at the herb bed. "He thanked me at breakfast. Twice. He said I was the best friend a person could have."
 
@@ -240,7 +244,7 @@ She wrote it down. Then she read it back, under her breath, as a fact. "Asleep. 
 
 "Sixty-two, with today."
 
-"I will not write it down." She went to the roof door and put her hand on the handle. The black sign hung over her head. "But the school head's paper covers the roof. It does not cover Spell Grammar."
+"I will not write it down." She went to the roof door and put her hand on the handle. The black sign hung over her head. "But the headmistress's paper covers the roof. It does not cover Spell Grammar."
 
 "It does. It says exemption."
 

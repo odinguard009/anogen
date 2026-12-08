@@ -44,10 +44,10 @@ Felix looked at Eden. "She kept it."
 "She did," Eden said.
 
 The door opened before Felix could answer.
-Eden knew Seraphine Verne by sight from the Year 5 halls, though she had never spoken to him much before.
+Eden knew Seraphine Aurenmark, of the Crown Aurenmark house, by sight from the Year 5 halls, though she had never spoken to him much before.
 She came in with two more boxes in her arms.
 She wore her academy coat open, and a red hatbox hung from one hand by its ribbon.
-Her dark curls were still damp from the rain.
+Her pale-gold hair, tied back with a red ribbon, was still damp from the rain.
 
 "Morning, everyone," she said. "I brought more paper. And I brought him."
 
@@ -249,7 +249,7 @@ Felix leaned close to Eden. "If that shield breaks, I am writing it in the book.
 
 "Then I will remember it," Felix said.
 
-Okoru pointed at Seraphine. "Verne."
+Okoru pointed at Seraphine. "Aurenmark."
 
 Seraphine stepped forward.
 The red hatbox sat on the bench behind her.

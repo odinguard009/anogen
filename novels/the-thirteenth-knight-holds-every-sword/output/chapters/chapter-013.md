@@ -4,7 +4,7 @@ Ysolde's office smelled of wet paper and tea on Thursday morning.
 
 It was the nineteenth of November, and the lake mist had followed Eden up the hill.
 His coat was still damp at the hem.
-He stood by the wall while Ione Marsh and Tomas Vell sat in the two chairs in front of the desk.
+He stood by the wall while Ione Marsh and Tomas sat in the two chairs in front of the desk.
 
 A police sergeant stood beside the window with his notebook open.
 He was not the man from the boathouse.
@@ -19,7 +19,7 @@ Lysette stood at the side with a folder pressed to her chest.
 
 Her voice was small but clear.
 
-"Tomas Vell," Tomas said.
+"Tomas," Tomas said.
 
 He looked better than he had on the dock.
 The burn on his wrist was gone.
@@ -43,7 +43,7 @@ Tomas looked at the desk.
 
 Ione spoke first.
 
-"We were by the lower path after class," she said. "The day before. Monday. Someone said there was a lantern check at the store."
+"We were in a cellar by the river from the first of November," she said. "On Monday a boy from the year above came down and said there was a lantern check at the store. They walked us there before supper."
 
 "Who said?" the sergeant asked.
 
@@ -57,7 +57,7 @@ The sergeant wrote that down anyway.
 
 Tomas nodded. He picked at a loose thread on his cuff and then made himself stop.
 
-"We went to look," Tomas said. "The door was open. A man in a guard coat told us to wait inside."
+"They walked us in," Tomas said. "The door was open. A man in a guard coat told us to wait inside."
 
 "Did he give a name?" Ysolde asked.
 
@@ -206,7 +206,7 @@ They did not tell him where the third student was now.
 Ysolde knew that too.
 He could see it in the way she sat still.
 
-"Sign," he said.
+"Sign," the sergeant said.
 
 Ione signed first.
 Her letters shook.
@@ -335,7 +335,7 @@ Eden waited.
 
 Felix tore a piece off his bun.
 
-"Felix Perrin Audenne," he said.
+"Felix Perrin Ashgrove," he said.
 
 The name sat in the sun between them.
 

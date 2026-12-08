@@ -4,7 +4,7 @@
 Usage: gate.py N [--novel SLUG]   (reads process/drafts/ch-NNN.md of the active novel)
        gate.py N --check          (checks chapters/chapter-NNN.md in place; changes nothing)
 Method: the old chapter is kept in memory, the draft is written in its place, the checks run on the chapter file.
-Checks: strict chapter checker (no ISSUE), cast/canon/N13 (cast_check.py), rhythm and duplicates (rhythm_check.py), calendar (calendar_check.py; all three at full strength for the chapter being promoted), rewrite guard, romance check, world check (ERROR), language-rule check (lang_check.py: ERROR; id and en only), AI-tell check (ai_tells.py: ERROR; en only, needs node), reveal guard 1-N,
+Checks: canon check with automatic repair of known wrong names (chapter_canon.py --fix; meta words and POV flags block), strict chapter checker (no ISSUE), cast/canon/N13 (cast_check.py), rhythm and duplicates (rhythm_check.py), calendar (calendar_check.py; all three at full strength for the chapter being promoted), rewrite guard, romance check, world check (ERROR), language-rule check (lang_check.py: ERROR; id and en only), AI-tell check (ai_tells.py: ERROR; en only, needs node), reveal guard 1-N,
 validate N-N (ERROR; includes debts, genre, canon and the setting audit).
 If any check fails the old chapter is written back and nothing changes. Prints one RESULT line.
 """
@@ -62,6 +62,13 @@ def main():
     new = draft.read_text(encoding="utf-8").replace("\r\n", "\n")
     target.write_text(new, encoding="utf-8", newline="\n")
     problems = []
+    # canon check with automatic repair of known wrong names (owner order 2026-12-08): repairs are printed, flags block promotion
+    canon = run(["tools/chapter_canon.py", f"{n}", "--fix"])
+    for line in canon.stdout.splitlines():
+        if line.startswith("ERROR") or line.startswith("FIXED"):
+            print(line)
+    if canon.returncode != 0:
+        problems.append("canon check: " + (canon.stdout.strip().splitlines() or ["failed"])[-2])
     strict = run(["tools/check_chapter.py", str(target), "--strict"]).stdout
     problems += [l for l in strict.splitlines() if "ISSUE" in l]
     import tempfile

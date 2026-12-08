@@ -56,7 +56,7 @@ Felix made a sound through his nose.
 "You made a sound," she said.
 
 Okoru went on reading names.
-"Rowan Mercer. Clara Halm. Felix Sten."
+"Rowan Tallis. Clara Belmont. Felix Ashgrove."
 
 Felix sat up. "I am in the same squad?"
 
@@ -108,16 +108,16 @@ Felix held each finished slip up to the light as if he was looking for treasure.
 
 They reached squad four.
 
-"Rowan Mercer," Lysette read.
+"Rowan Tallis," Lysette read.
 
 Eden found the slip.
 The stamp in the corner was clean.
 
-"Clara Halm."
+"Clara Belmont."
 
 He found the next one.
 
-"Felix Sten."
+"Felix Ashgrove."
 
 Felix took that slip himself. "Good paper," he said.
 
@@ -225,7 +225,7 @@ Okoru's face did not change.
 
 He put a rope coil on the table.
 
-"Mercer, shore count. Halm, lantern carry. Sten, rope. Wren, hook. Hollen, watch and record."
+"Tallis, shore count. Belmont, lantern carry. Ashgrove, rope. Wren, hook. Hollen, watch and record."
 
 Lysette picked up her pencil. "I can do that."
 

@@ -4,6 +4,7 @@ Canon anchors: Thirteenth Vigil = 1 Eden + 12 Pillars (12 total). Eden is reinca
 
 > STATUS (2026-12-01): the blocks below are expanded into chapter lines (section "Chapter lines 251-300") on the owner's order of 2026-12-01; these lines are NEW plan content written by the assistant and need the owner's review. Before a batch reaches ch 251 the Planner (roles/planner.md) re-reads each line against the REAL text of arc 5, once it exists. Never write from a stale line. Style: style-pack.md only.
 
+Central theme: a land is retaken only by people who accept what they cannot undo.
 Central question: can the south be taken back?
 Enemy: the Hierarch of the Ashen Choir; Shah Kaveh's bargaining; Ezharan's supply games.
 RESOLUTION (ch 300): the Crown Well of the Ashen Highlands is retaken; Clara's Veil is caught alive so she can be saved one day; Ilsabet Rorke's Ashen Crowns, spared in ch 25, fight on his side; the Void Host is revealed as Eden's.

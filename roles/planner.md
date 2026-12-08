@@ -24,3 +24,10 @@ Novel-specific planning rules (romance stages, genre windows, reveal ladder) are
 
 ## Genre check (owner order 2026-12-01; only if the novel ordered the `genres` tool in input/modules.json)
 The owner's genres and sub-genres are listed in the novel's `input/modules/genres/genres.json` (add one: `python3 tools/genre_advisor.py add NAME [--parent GENRE] --terms "a,b,c"`; the terms are proxies you choose and tell the owner about). After planning or changing any arc run `python3 tools/genre_advisor.py`: it shows every genre against every arc and warns where a genre is missing from the story plan, an arc plan, or a fully written arc. Fix each warning by planning a scene or thread of that genre in that arc, or correct the terms. It is checked per arc, never per chapter, and never blocks a commit.
+
+## Story shape (E13, engine/writing-standard.md section H)
+Before you write any arc line:
+1. Write one sentence `Central theme: ...` in the arc header. Every line must serve it.
+2. Prune side threads: at most three open side threads per arc. Pay one off or merge it into the main line first.
+3. Give every thread a payoff chapter in the same arc or the next. If none is possible, write the reason in process/decisions.md.
+4. End the arc on a resolution row: the arc's central question is answered in the last line, not only hooked.

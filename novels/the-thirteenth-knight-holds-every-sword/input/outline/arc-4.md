@@ -4,6 +4,7 @@ Canon anchors: Thirteenth Vigil = 1 Eden + 12 Pillars (12 total). Eden is reinca
 
 > STATUS (2026-12-01): CHAPTER LINES (date | goal | conflict | payoff | hook | htype | pov | type | romance | comedy, `card:` for fights). Before a batch reaches ch 151 the Planner (roles/planner.md) re-reads each line against the REAL text of chapters 101-150, once those exist, so names, wounds and promises match what was written. Never write from a stale line (rule E7). Style, length (2000-2500 words) and words: style-pack.md and writer-guide.md only.
 
+Central theme: a man who stops hiding must decide what he owes the people who hid him.
 Central question: who is Eden when he stops hiding?
 Enemy: the Iron Faction (Halberg, with Merrow now his man), the Ashen Crowns, and the Tailor (Strent).
 RESOLUTION (ch 200): Eden has declared himself; the coup is crushed; the Tailor is locked away the way his mother did it; Eden knows the truth about his mother; the Duke is hurt (two fingers) but father and son are closer; graduation is done; Lysette stands beside him again, not yet as a lover. Cost: his anonymity is gone.

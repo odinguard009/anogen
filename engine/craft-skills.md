@@ -42,3 +42,8 @@ Profile: a fiction novelist with 20 years of experience, writing a serial web no
 
 ## Sources (read 2026-11-29; summarized, not copied)
 Craft: Aletay "Craft fundamentals every novelist eventually learns"; Editor World "Fiction Writing: A Complete Guide for Novelists"; Margie Lawson "The Eight Crafts of Writing"; Codartium "Novel Writing Skill Stack"; Andrew Wille "Revising: A Craft Checklist". Editing stages: Page Publishing and Final Boss Editing (developmental, line, copy, proofread). Scene and sequel: Writing Academy and Dabble ("Scene and Sequel"). Serials: PlotWrite "Web Novel Pacing and Cliffhanger Formula"; Wattpad Creators "keys to effective webnovel storytelling". Continuity: StoryHelm "How to Manage Continuity in a Long Fantasy Series"; Skrib "Series Bibles". Graded readers: MaWSIG (IATEFL) "How to write graded readers"; Readers Favorite "Writing Graded Readers"; eslreading.org "Writing a Reader". Not verified: the web pages are secondary advice written by editors and tool vendors, not studies; treat them as craft practice, not proof.
+
+## Critic addendum: story shape (E13)
+Every 10 chapters, the critic answers two more questions in writing, with the chapter numbers:
+1. Does every detour in these 10 chapters serve the arc's central theme or pay a thread? Name any that do not.
+2. Would a reader who has not seen the author's notes follow these 10 chapters without help? Name any gap.

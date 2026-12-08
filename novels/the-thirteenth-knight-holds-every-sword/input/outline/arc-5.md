@@ -4,6 +4,7 @@ Canon anchors: Thirteenth Vigil = 1 Eden + 12 Pillars (12 total). Eden is reinca
 
 > STATUS (2026-12-01): the blocks below are expanded into chapter lines (section "Chapter lines 201-250"). Before a batch reaches ch 201 the Planner (roles/planner.md) re-reads each line against the REAL text of arc 4, once it exists. Never write from a stale line (rule E7). Style: style-pack.md only.
 
+Central theme: a narrow place is held by people who trust each other more than their orders.
 Central question: can they hold the narrowest place on Elysmar?
 Enemy: the Hierarch the Tidewright, who drains the strait to make a land bridge; Choir silence; Mawgates under the Wall.
 RESOLUTION (ch 250): the Teeth hold; Thrennos and the Tidewright fall; Lord Marshal Gideon Valdis is dead and honoured; the kill-order is faced and Eden chooses to serve anyway; Felix's friendship is tested and kept. Cost: rumours of black knights reach every capital.

@@ -50,6 +50,18 @@ def htype_problems(text, name='outline'):
             out.append(f'{name}: ch {n} is the {run}th hook of type {h!r} in a row (max 3): rotate the hook type')
     return out
 
+def story_shape_problems(text, name='outline'):
+    """E13 (engine/writing-standard.md section H): an arc with chapter rows must
+    declare one 'Central theme:' sentence in its first 15 lines."""
+    lines = text.split(chr(10))
+    if not any(re.match(r"Ch \d+ \|", l) for l in lines):
+        return []
+    head = chr(10).join(lines[:15])
+    if not re.search(r"(?m)^Central theme:\s*\S", head):
+        return [f"{name}: missing 'Central theme:' line in the arc header (E13, writing-standard section H)"]
+    return []
+
+
 def check(lo, hi):
     R = []  # (level, where, message)
 
@@ -171,6 +183,17 @@ def check(lo, hi):
     for f in sorted((STORY / 'outline').glob('arc-*.md')):
         for msg in htype_problems(read(f), f.name):
             add('ERROR', 'hooks', msg)
+        for msg in story_shape_problems(read(f), f.name):
+            add('ERROR', 'story shape', msg)
+    # E13: at most three open side threads per arc that has chapter rows (warning only)
+    arcs_with_rows = sum(1 for f in (STORY / 'outline').glob('arc-*.md')
+                         if any(re.match(r"Ch \d+ \|", l) for l in read(f).split(chr(10))))
+    try:
+        open_threads = sum(1 for l in read(RECORDS / 'threads.md').split(chr(10)) if re.search(r"\|\s*open", l, re.I))
+    except Exception:
+        open_threads = 0
+    if arcs_with_rows and open_threads > 3 * arcs_with_rows:
+        add('WARNING', 'story shape', f"{open_threads} open threads for {arcs_with_rows} arc(s); the limit is 3 per arc (E13)")
 
     # arc length and novel total policy (owner order 2026-11-29, novel.md N8)
     try:

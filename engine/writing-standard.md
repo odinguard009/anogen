@@ -45,3 +45,11 @@ Owner order 2026-12-08 (permanent, "tidak perlu minta lagi"): these rules are bi
 - `tools/gate.py N` (blocking): length, syntax, rewrite guard, reveal guard, cast and N13, intro, battle craft, calendar, rhythm, validate, language rules, AI tells.
 - `tools/check_chapter.py` (warnings): stacked adjectives, time cue in scene openings, 'did not' beats, dialogue share, sentence variety.
 - Rules marked "by reading" have no tool. A clean checker never replaces reading the chapter (writer-guide step 5).
+
+## H. Story shape (owner order 2026-12-08; from the manga structure chart)
+26. **One central theme per arc, one sentence, from the first chapter to the last.** It is written in the arc's header as `Central theme: ...`. Every chapter serves it. (validate.py, ERROR when missing; by reading that each chapter serves it)
+27. **Every detour adds to the story.** A side scene touches the central theme, or a named subplot that pays off in its arc or the next. A scene that only fills space is cut. (scene card line "theme link"; by reading; critic every 10 chapters)
+28. **Few open subplots.** At most three open side threads per arc in `process/records/threads.md`. More than that: pay one off, or merge it into the main line first. (validate.py, WARNING above the limit)
+29. **Every thread has a payoff.** A thread has a payoff chapter in its arc or the next. If not, the reason is written in `process/decisions.md`. (validate.py counts open threads; by reading the reason)
+30. **The plot flows.** The hook of one chapter leads to the next chapter's goal. No unexplained jump in time, place or who knows what. (critic every 10 chapters; by reading)
+31. **The ending resolves.** The last row of every arc answers that arc's central question. A hook alone is not an ending. The reader, who has not seen the author's notes, understands the ending. (arc-complete check; by reading)

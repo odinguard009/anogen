@@ -4,6 +4,7 @@ Canon anchors: Vault floors each give rule/cost/reveal. Mother-truth anchor land
 
 > STATUS (2026-12-01): the blocks below are expanded into chapter lines (section "Chapter lines 401-425") on the owner's order of 2026-12-01; these lines are NEW plan content written by the assistant and need the owner's review. Before a batch reaches ch 401 the Planner re-reads each line against the REAL text of arc 8. The Vault is a different kind of story (a place with rules and a price): each floor has one plain rule the reader can say in one sentence (floor 4: take only what you can name the maker of; floor 5: no step is taken twice; floor 6: no shadows, so the Door will not open). Style: style-pack.md only.
 
+Central theme: the dead made Eden, and what he owes them decides what he becomes.
 Central question: what does Eden owe the dead who made him?
 Enemy: the gate itself and Sepiroth's court, who call him an abomination.
 RESOLUTION (ch 425): the Vault's middle floors open; the Dragon is known to be Sepiroth, a Sovereign; the mother truth is confirmed (input/outline/reveals.md). Cost: the first small memories of Lysette go missing.

@@ -8,6 +8,7 @@ Canon anchors: Thirteenth Vigil = 1 Eden + 12 Pillars (12 total). Eden is reinca
 
 
 
+Central theme: a table where everyone is a threat works only if someone chooses to be trusted.
 Central question: can thirteen nations sit at one table while the Hush waits outside? Enemy: the Volkhovar delegation under envoy Belozerov, the Aurelis Inquisitor Theodora, and Merrow's double game. Eden is overpowered; tension comes from the path (a hall full of witnesses, Lysette's suspicion, Rowan's blood) and the price, never from a fake rescue. Labels **[Name]** at first use and whenever said; plain phrase after. Chapter words 2000-2500.
 
 

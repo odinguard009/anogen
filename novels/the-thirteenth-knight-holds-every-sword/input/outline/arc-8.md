@@ -4,6 +4,7 @@ Canon anchors: Sea/air/boarding action must stay physically clear (ship, range, 
 
 > STATUS (2026-12-01): the blocks below are expanded into chapter lines (section "Chapter lines 351-400") on the owner's order of 2026-12-01; these lines are NEW plan content written by the assistant and need the owner's review. Before a batch reaches ch 351 the Planner re-reads each line against the REAL text of arc 7. Style: style-pack.md only.
 
+Central theme: the sea tests what the land has taught, and a fleet holds only if it is one thing.
 Central question: can the sea hold when the land cannot?
 Enemy: the Hush raft-fleets from Ruhnmara; Volkhovar and the Isthmus Company trying to buy or seize Admiral Kirana (host of Thalos); Nihl.
 RESOLUTION (ch 400): the Grey Sea holds; the Ossuary Reef sinks; Felix is found alive; Nihl's mutiny is broken by the Emperor's law (never kill humans); the Dusk Throne is earned. Cost: Eden's hold on the Door is shaken; Felix's shooting shoulder is ruined.

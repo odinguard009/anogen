@@ -21,3 +21,8 @@ Read `engine/writing-standard.md` before every chapter. It sets the length, the 
 
 ## Style
 The novel's style pack is the one style source and wins over every older file; `engine/writer-guide.md` is the one-page summary for any AI; `engine/plain-reading.md` and `engine/craft-skills.md` apply to every chapter. Tool feedback: syntax checks are ERRORS, the rest are guides.
+
+## Story shape (E13, engine/writing-standard.md section H)
+- The scene card has one more line: `theme link:` which beat of the arc's central theme this chapter serves.
+- A side scene that serves no theme beat and pays no thread is cut before drafting.
+- A reader who has not seen these notes must follow the chapter; if a scene needs the author's notes to make sense, rewrite it.

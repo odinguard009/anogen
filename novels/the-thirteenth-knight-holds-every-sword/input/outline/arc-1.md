@@ -2,6 +2,7 @@
 
 Canon anchors: Thirteenth Vigil = 1 Eden + 12 Pillars (12 total). Eden is reincarnation of Emperor Melsche and leader; 12 Pillars obey Eden/Emperor. Unbind = chant+name, per-character base limit, no permanent price, grows by training/use. 1980+mana realism.
 
+Central theme: a boy who must stay unseen learns that hiding costs the people who notice him.
 Central question: can Eden stay unseen once someone insists on seeing him?
 Enemy: an Ashen Crowns cell (Embers, two grafted Crowns) fed by a Veil network; the Hush behind the Wall.
 RESOLUTION (ch 50): the Mawgate nest under the Wall is destroyed and the camp saved; Piers Lund is found alive in a sealed cell (ch 50) (Clara badly wounded, nobody of the group lost); the Ashen cell that hit the Ball is broken, Desmond Harrow dead, Ilsabet Rorke spared and gone; Eden is still officially rank 8 and unseen by the academy, but not by Lysette (her Witness saw white light where he stood) or Felix (who keeps the secret without asking). Eden and Lysette are real friends (roof dance 26, scarf 33); Felix holds his first relic.

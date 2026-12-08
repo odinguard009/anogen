@@ -4,7 +4,7 @@ Canon anchors: Thirteenth Vigil = 1 Eden + 12 Pillars (12 total). Eden is reinca
 
 Central question: can Eden stay unseen once someone insists on seeing him?
 Enemy: an Ashen Crowns cell (Embers, two grafted Crowns) fed by a Veil network; the Hush behind the Wall.
-RESOLUTION (ch 50): the Mawgate nest under the Wall is destroyed and the camp saved (Clara badly wounded, nobody of the group lost); the Ashen cell that hit the Ball is broken, Desmond Harrow dead, Ilsabet Rorke spared and gone; Eden is still officially rank 8 and unseen by the academy, but not by Lysette (her Witness saw white light where he stood) or Felix (who keeps the secret without asking). Eden and Lysette are real friends (roof dance 26, scarf 33); Felix holds his first relic.
+RESOLUTION (ch 50): the Mawgate nest under the Wall is destroyed and the camp saved; Piers Lund is found alive in a sealed cell (ch 50) (Clara badly wounded, nobody of the group lost); the Ashen cell that hit the Ball is broken, Desmond Harrow dead, Ilsabet Rorke spared and gone; Eden is still officially rank 8 and unseen by the academy, but not by Lysette (her Witness saw white light where he stood) or Felix (who keeps the secret without asking). Eden and Lysette are real friends (roof dance 26, scarf 33); Felix holds his first relic.
 HOOK (into arc 2): dying grey, the Crown of Gallowmarch says "The Tailor sends regards to Liora's boy." Someone knows his mother's name. Arc 2 develops this within ch 51-55.
 
 ## Redesign brief v4 (2026-12-08, owner order "penuh": full redesign of arc 1)
@@ -81,7 +81,7 @@ Canon: `bible/equipment.md`, `bible/creatures.md`, `input/style/capitalization.m
 | 49 | Harrow shouts a dare; the boy's knife hand does not move. Harrow has no name-power (Veils and grafted men cannot use middle names). | 8 |
 | 50 | The nest is held by a short line of dark figures while the oil edges close it; Lysette's replay dust hangs still (Flicker). | 10, 8 |
 
-Battle mix: flex 3, 22, 36; puzzle 5, 11, 25, 32, 34; strained 16-17; costly 45-50. Aura: 25 (walk under glass), 49 (the look). Moves debut: Shadow Swing 16, Cold Gust 22, Roof Cut 25, Seam Cut 49.
+Battle mix (current rows): flex 3, 22, 36; puzzle 5, 11, 25, 32, 34; strained 16; costly 45-50; fights in 24 and 49 (see rows). Aura: 25 (walk under glass), 49 (the look).
 Interludes (other POV): 10 Lysette, 20 Valerius, 30 the Duke, 40 Ysolde. Comic chapters: 7, 14, 19, 28, 35, 42. Epigraphs: outline/epigraphs.md (1, 10, 14, 19, 20, 28, 30, 40).
 Sections: the Ladder rungs are in outline/reveals.md (every rung chapter below is fixed there). First uses: input/style/techniques.md.
 

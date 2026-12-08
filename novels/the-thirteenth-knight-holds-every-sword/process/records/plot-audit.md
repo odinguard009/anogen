@@ -221,3 +221,18 @@ Coverage: arc-1 ch 28-50 (rewritten pieces), arc-2 ch 51-100 (references to arc-
 | arc-10 to arc-18 | grep | 0 outline rows | open: cannot check | arc-10..18 |
 
 Open for the owner's order or the Planner: arcs 10-18 are empty outlines; Piers Lund's arc-2 path; the Mawgate network question (arc 1 Southern Wall vs arc 5 east wall).
+
+## Arc 1 redesign vs arcs 10-18 (2026-12-08): block-level check
+
+Method: grep `reveals.md`, `series.md`, `pacing.md`, `threads.md`, `debts.md` and `knowledge.md` for arc-1 chapter numbers. About 62 references to chapters 1-59 exist in those planning files. Arc 10-18 outline files hold 0 rows each, so there is no row-level text to contradict. Each arc-1 plant that a planning file names is listed below; a plant whose payoff chapter is in arcs 10-18 stays open until those outlines are written.
+
+| arc-1 plant | where named | check | status |
+|---|---|---|---|
+| Piers Lund returned (ch 50, arc-2 ch 51) | arc-2 ch 51 | row edited | consistent |
+| Lysette's Witness light replay (ch 50) | arc-2 ch 62 | row kept | consistent |
+| Thessa lent (ch 47) | arc-2 ch 88 | row kept | consistent |
+| Strent first at crisis (ch 48) | reveals.md | row kept | consistent |
+| Ilsabet spared (ch 25) | arc-6 line 9 | row kept | consistent |
+| PR 110 file, missing page (ch 37) | arc-5 (Lysette's replay) | row kept | consistent |
+| Mawgate network (Wall camp and east wall) | arc-5 | one network decided (decisions.md) | consistent |
+| arc-10 to arc-18 payoffs of arc-1 plants | reveals, threads | outlines empty | OPEN until arc 10-18 outlines exist |

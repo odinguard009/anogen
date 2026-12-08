@@ -568,3 +568,7 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - [Name Answer] (Gorrath) is unplaced in arc 1; batch D decides.
 - Ione Marsh and Tomas Vell are among the hostages in ch 25 and sign statements in ch 27.
 - Old stale beats removed: dye-works, war council, invitation week, the safehouse, atrium roof, roof after the Ball jokes.
+
+## 2026-12-08 arc 1 redesign: batch D (partial, ch 28-50)
+- Only targeted edits so far: ch 28 roadblock paid through the car route known only to the Ball's Committee copy (the ch 18 leak); ch 41 Piers Lund's brass button and school-shoe print (the tunnel is warm); ch 50 Piers Lund found alive in the Mawgate cellars.
+- NOT done: the rest of ch 28-50 is still the old rows and needs a full rewrite against a checklist. Piers Lund's thread is not yet in ch 45-49.

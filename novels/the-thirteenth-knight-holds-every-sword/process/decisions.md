@@ -650,3 +650,9 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - The Valerius line "my father knows who you are. so do i." (ch 17): row 17 must carry it; logged as pending the next row edit.
 - Not yet fixed from the review (logged): kits ch 28 entries and the ch 28 "Garr's dent on a gate post" text (Garr is the Duke's axe, so the dent belongs on the axe); techniques lines 74 (Brunn first page ch 22 is correct); ch 46 Okoru's stitch line; ch 4 romance lake hint; the plot-audit history rows that name old chapter numbers (kept as history).
 - Scope note: this pass matched by keyword. It is a triage, not a line-by-line read of all 303 hits. Hits marked "review" in the scan were checked by hand only where the list above names them.
+
+## 2026-12-08 four open fixes closed
+- ch 17: Valerius's line "My father knows who you are. So do I." added (row carries it; knowledge.md and secrets.md point here).
+- ch 28: Garr's coin-sized dent is on the Duke's axe (Garr is the axe, per equipment.md 75 and techniques.md 62).
+- ch 46: Okoru's stitch binds a cut-off student's wound (techniques.md 36).
+- ch 4: the academy lake named once in Seraphine's joke (romance-plan S0 hint).

@@ -1,13 +1,12 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
 
-## After ch 43 (Sat 23 Jan) [arc 1]
-- Eden (Wall camp): on night watch; saw groundskeeper breathe no white breath in cold (Veil clue). Heard Clara confess about Rowan.
-- Clara: healing frostbite cost her more than before; hiding pain.
-- Rowan: oblivious, caring loudly.
-- Felix: walked oil lines alone; returned silent.
-- Groundskeeper: suspected Veil by Eden.
-- Open: prove groundskeeper is Veil before Mawgate opens; Clara's rising cost; Felix's silence.
+## After ch 44 (Sun 24 Jan) [arc 1]
+- Eden (Wall camp): dream-trained with Thessa concept; confirmed warm breath below supply grate (not full proof). Noted Ashen watchers watching Rowan.
+- Felix: used Osk in tunnel; noticed watchers.
+- Lysette: grabbed Eden's sleeve in dark during tunnel scare; suspicious.
+- Rowan/Clara: rattled by Stalker in supply tunnel.
+- Open: prove groundskeeper is Veil before Mawgate opens; someone breathing below; Ashen watchers on Rowan.
 
 ## Next
-- Ch 44 Sun 24 Jan: confirm groundskeeper before acting; dream training; tunnel under supply stores.
+- Ch 45 Tue 26 Jan: prove groundskeeper is a Veil before Mawgate opens; camp attack.

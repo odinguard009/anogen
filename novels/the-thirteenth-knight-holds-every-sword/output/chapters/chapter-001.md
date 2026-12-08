@@ -156,7 +156,7 @@ Lysette sat down on the wall again. She sat a long way from him now, with her ha
 
 "Rowan asked Clara to the Lantern Ball this morning," she said. She said it to the herb bed, not to him.
 
-"The tall one with the messy hair who is always hungry."
+"The tall one with the sun-browned face and the messy hair who is always hungry."
 
 "That is Rowan. Yes." She looked at the herb bed. "He thanked me at breakfast. Twice. He said I was the best friend a person could have."
 

@@ -1,12 +1,12 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
 
-## After ch 15 (Mon 30 Nov) [arc 1]
-- Eden/Lysette: traced south-road grey-dust trail; recorded Piers Lund south-road lead.
-- Landlord (road inn): said "I promised someone" then refused/forgot details.
-- Ysolde: reported police truck found empty at south gate (copied seal), trail cold.
-- Piers Lund (third missing student): still missing; moved south after lamp went out on 16-17 Nov.
-- Open: who took Piers south; landlord's promise; copied seal chain; where Piers is now.
+## After ch 16 (Wed 25 Nov, morning) [arc 1]
+- Eden: confronted by Valerius; admitted entering boat-store before dawn and finding two students; kept Veil/Vesk details hidden.
+- Valerius: posted royal closure order on boathouse/lake; used Injunction once (one breath cost); left guard to hold chalk line.
+- Ysolde/Lysette: present; Committee file remains sealed alongside royal closure.
+- Boathouse: closed under royal seal and chalk line; lock/seal chain under suspicion.
+- Open: third missing student (Piers Lund); copied seal/pass/lock chain; Strent/Thornmere links; Valerius's suspicion.
 
 ## Next
-- Ch 16 Wed 25 Nov: infirmary/grey coat follow-up and next clue (per arc 1 outline).
+- Ch 17 Thu 26 Nov: trace copied seal on route pass (per arc 1 outline).

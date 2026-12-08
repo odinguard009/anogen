@@ -195,7 +195,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Signature.** **[Tamu]** drawn once.
 - **Unbind.** **[Unbind: Orrin]**, first unlock chapter 343. Chant: "Crown by law. Law by will. Orrin." Base limit 7 minutes (grows with training). Conviction: the kill-order is his to refuse. Effect: Tamu leaves its scabbard and cuts any ward the king touches. Visible sign: chant, white crown aura. No permanent price. Plants: 214, 330.
 - **Spirit.** **[Eilen]**, white mechanical stag. Modes: (1) king's mount, slow and grave; (2) crown-layer of antler plate on the helm; (3) long glaive of white light. Sense: a kill-order felt in the wind. Aid: the Paladin ward.
-- **First on page.** ch 9 (the palace debrief; "are you eating?"). Hidden line: the kill-order, ch 214.
+- **First on page.** ch 9 (the Committee office debrief; "are you eating?"). Hidden line: the kill-order, ch 214.
 
 ### Ysolde Lisle
 - **Class and job.** Registered: Star Reader (cards; systems.md section 11 table lists her Star Reader job).

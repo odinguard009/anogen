@@ -631,3 +631,10 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - equipment.md: [Nera] carry-call ch 24 (was 11). kits.md: Witness plant ch 12 (was 13). glossary.md: Perrin given ch 13 (was 12). characters.md: Duke interlude beat no longer cites a roadblock. systems.md: carry-call ch 24. techniques.md: Shadow Swing and [Brunn] first pages ch 22. world-lock 21d row 28: follower on the veinline north (no roadblock).
 - arc-1 header: comic chapters now 7, 14, 19, 35, 42 (ch 28 is quiet); "strained" removed for arc 1 (the ch 16 duel is calm).
 - ch 31 gets the "ground's cold" line (characters.md hint). ch 33 romance tag is none (scarf return is arc 2 ch 84). ch 35 names Felix and Seraphine together. ch 50 label reveal.
+
+## 2026-12-08 full reference scan, arc 2-9 pass (manual)
+- Arc 2-9 outlines: 3 chapter-number hits in the 4-50 range (arc-2 ch 67 Thessa; arc-4 ch 183-185 lullaby at ch 14; arc-6 ch 25 Ilsabet). All consistent with arc-1 rows.
+- Arc-4 line 31 items (feather 23, lullaby 14, second envelope 33 and 73, Liora's boy 50) all consistent with arc-1 rows.
+- Arc-2 ch 51 (Piers, returns) and ch 84 (scarf returned) consistent with arc-1 ch 50 and ch 33.
+- Bible fixes in this pass: ch 4 arms class details; ch 41 Eden's reading blank for one heartbeat; ch 45 Tharn felt, not named; kits ch 9 "Committee office debrief".
+- Not covered by this pass: the bible/records hits that name arc-1 chapters generically (about 300 lines in glossary, kits, equipment, groups, secrets). They are not outline continuity, but each needs a manual check before ch 4 is written. Stated as open; not claimed done.

@@ -82,7 +82,7 @@ Unbind: main people only, first unlock chapters 205-343 per kits.md (owner revis
 - Clara's effect on flowers (lilies lift and open near her, brown edges go green; she does not notice) | Clara | ch 6 | yes | no (range: only plants near her)
 
 
-- Felix's Trail | Felix | ch 11 | yes (thin washed-out line of light in the air showing where boots passed and stone was dragged; fades where tracks are swept) | yes (needs the ground and fresh marks; stops on clean stone)
+- Felix's Trail | Felix | ch 24 | yes (thin washed-out line of light in the air showing where boots passed and stone was dragged; fades where tracks are swept) | yes (needs the ground and fresh marks; stops on clean stone)
 - Lysette's Witness | Lysette | ch 11 | yes (ghost-light replay in the air behind her of what happened minutes ago, faint as moonlight on water; shows where hands were and how far a wall travelled) | yes (needs a still place and a quiet moment; she cannot move while it runs)
 
 
@@ -108,7 +108,7 @@ Note: Witness first use moved from planned ch 13 to ch 12 (the boat-store replay
 - Injunction | ch 16 | described: yes (a drawn line becomes a washed-out wall; each ruling costs a breath) | limit shown: yes
 - Shadow Swing | ch 22 | described: yes (Eden's own pivot step) | limit shown: partly
 - Tamu | ch 33 | described: partly (silver sword by the king's chair, worn hilt) | limit shown: no (not drawn)
-- Marksman (Felix's job, rifle [Nera]) | ch 6 and ch 8 | described: yes (scope, bolt feather, one shot per breath) | limit shown: no
+- Marksman (Felix's job, rifle [Nera]) | ch 8 | described: yes (scope, bolt feather, one shot per breath) | limit shown: no
 
 #### First uses planned, revision of the archived draft (NOT on the page)
 - **[Sunward]** (Rowan's riot shield, gold sun under the glass) | ch 4 | planned | pattern yes, aura yes, storage: sleeve on his back

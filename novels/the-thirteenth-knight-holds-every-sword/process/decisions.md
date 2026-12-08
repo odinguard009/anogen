@@ -666,3 +666,10 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 
 ## 2026-12-08 scope of the bible audit
 - Gate inputs for ch 4-24 (First-on-page and ch N entries in kits, equipment, systems, techniques) were checked. The rest of the bible reference hits are notes, not gate inputs, and are re-checked when each arc is written. Recorded in plot-audit.md, "Out of scope by owner order".
+
+## 2026-12-08 gate-input check (ch 4-24) and final advisor items
+- Gate-input check ran: 49 entries (44 matched). Misses fixed: ch 22 carries Mirelle ([Sile] not yet used) and Gorrath ([Brunn] not until arc 2); Felix's Trail first use moved to ch 24 (the chain's hand); Nera's first use is ch 8. The earlier line "checked" is now true for this run.
+- Ch 8: the clerk is taken into Crown Police custody (not left free).
+- Ch 13: Ione overheard a guard (she was not told directly).
+- Ch 14: Ione flinches at Strent's grey coat and says it is not the same man (misdirection, not a plothole). Knowledge: Strent's identity stays hidden until ch 185.
+- Ch 27 witness: payoff in the arc-3 task-force row.

@@ -70,4 +70,4 @@ Arc 1: Tutor feed at 29, Rowan's question at 39; Felix's middle name is Perrin. 
 - 48: requisition signed by the dead master (ch 6): advanced in arc-1 ch 40 (filed to the dead-stamp file); the answer to 'who stamped it' is open and pays at 110.
 - ch 37 carbon initials: closed in arc-1 ch 40 (match the register's Thursday copy).
 - ch 27 witness who saw the knight before the chandelier fell: OPEN, payoff to be placed in arc 2 (register: arcs 2-9).
-- ch 27 witness (saw the knight before the chandelier fell): registered, payoff OPEN. Candidate home in arcs 2-9: the task force's first witness, who saw a light in a street (arc-3 task force row). Payoff chapter to be written into the arc-3 row before ch 4 is drafted.
+- ch 27 witness (saw the knight before the chandelier fell): registered, payoff OPEN. Payoff: arc-3 task-force row, where the first witness saw a light in a street; the arc-3 row now names the Ball-night witness.

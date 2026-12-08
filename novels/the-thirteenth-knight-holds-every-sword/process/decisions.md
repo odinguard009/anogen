@@ -656,3 +656,10 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - ch 28: Garr's coin-sized dent is on the Duke's axe (Garr is the axe, per equipment.md 75 and techniques.md 62).
 - ch 46: Okoru's stitch binds a cut-off student's wound (techniques.md 36).
 - ch 4: the academy lake named once in Seraphine's joke (romance-plan S0 hint).
+
+## 2026-12-08 advisor round: plothole fixes (ch 8-15, 27)
+- Ch 11 and 12 on one night: ch 11 is the night of Mon 16 to Tue 17 Nov; ch 12 is the dawn bell on Tue 17. Witness replays the same night.
+- Grey coat, decided: the ch 8 stationery clerk is HELD by Felix's shot and taken into Crown Police custody (he is not free to ride the train). Ione's grey-coat man in ch 13 and the ch 28 train follower are a second grey-coat courier on the Ashen route. The groundskeeper (ch 31, 43, 45) is a third figure: a Veil in grey, at the Wall.
+- Piers timing: Ione's ch 13 line now says the third one was moved AFTER the lamp went out (the Ashen reacted to the 17 Nov rescue). Ch 15 states Piers Lund is the one moved south in a Crown Police truck with a copied seal.
+- Thread 48: advanced (ch 40 filed it), not closed; the answer to "who stamped it" pays at 110.
+- Ch 27 witness: registered in process/records/threads.md; payoff home to be written into the arc-3 task-force row.

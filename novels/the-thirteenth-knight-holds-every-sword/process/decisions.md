@@ -686,3 +686,8 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - Labels: all 35 [Label] names used in arc-1 rows are defined in the bible or style. OK.
 - New students Piers Lund, Ione Marsh, Tomas Vell were missing from the bible: entries added (characters.md H3, glossary.md). No collision with existing names (the only "Ione" and "Tomas" hits are in a name-pool list).
 - First-appearance check: all debut abilities appear in their intended chapter, except Thessa and Ithe, which are named earlier only as a dream foreshadow (ch 44) or substring false positive. Piers and Ione are named before ch 41 / ch 11 because they are the students from the call list. These are intended, not holes.
+
+## 2026-12-08 arc 1 to arc 2-9 connection check
+- Verified consistent: Piers returns (arc-2 ch 51); scarf (arc-2 ch 84); Thessa (arc-2 ch 67); Corentin (arc-3 ch 31, 101, 103); second envelope (arc-2 ch 35, 54); Mawgate east-wall mouths (arc-5 ch 57) under the one-network decision; Ilsabet (arc-6 line 9); lullaby (arc-4 lines 31, 34, 72).
+- Gap found and fixed: arc-4 ch 183 pays off "Thornmere" from Strent, but arc 1 never had Strent say it. Ch 14 now has Strent say "Thornmere" once, lightly (set-up for arc-4).
+- Not verified: arc 10-18 (no outlines). Connection to arcs 2-9 is checked at item level, not row by row for every chapter.

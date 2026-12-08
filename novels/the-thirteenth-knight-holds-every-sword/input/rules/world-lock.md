@@ -269,3 +269,14 @@ The world-lock name is **Felix Ashgrove** (characters.md and the chapters). "Fel
 - Signed by the king on 17 June PR 113 (ch 94), after the Founders' Day parade (ch 83-90) and the police report that names the Thirteenth Vigil.
 - Scope: for ninety days, Crown Police may hold and question any person named in a sealed Form 13-B without a warrant, and may search a site where a Veil or graft is reported. Ordinary citizens keep their warrant rights. The power does not apply to Hallowcrest's own students or staff without a Committee notice.
 - The emergency powers override 21c.3 only inside that scope and only for ninety days.
+
+### 10b. Armour before any Hushborn fight (owner order 2026-12-08, permanent canon)
+- Eden puts on his armour (**[Umra]**, or the armour of the fight) before every fight with a Hushborn or a Veil. He does not fight in plain clothes against them.
+- Reasons, both canon: (1) the armour hides his face and his person from a Veil, so a Veil cannot read or name him; (2) the armour takes the Veil's side effects (the cold, the grey breath, the voices) before they reach his body.
+- On the page, the armour comes first: the call and the flash happen before the first Veil or Hushborn is touched. A fight that starts in plain clothes is a rewrite error.
+
+### 10c. Protection against Hushborn and ash blight (owner order 2026-12-08, permanent canon)
+- Every fighter who fights a Hushborn (Husk, Stalker, Choir, Hierarch, Mawgate spawn) wears armour or sealed protective gear: ward-plate gloves, hood and seals (equipment.md). No one fights them in plain cloth, including the Crowns, the Assembly guard and the Wall Army.
+- The disease caused by the grey dust and the Hushborn's touch is named **ash blight** on the page. A cuff or wound touched by a Hushborn's grey, unsealed, begins ash blight; it greys the flesh from the edge inward.
+- Eden's armour is also protection against Veils (10b). Other fighters use sealed gear, not Eden's armour.
+- An unsealed fighter who is touched is pulled back and sealed at once; the story treats the sealing as a plain rule, not a miracle.

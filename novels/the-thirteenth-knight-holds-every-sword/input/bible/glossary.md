@@ -1113,3 +1113,4 @@ Ashfold, Brindlemere, Crowhallow, Duskwater, Embermoor, Fallowreach, Greywatch, 
 unused (retired names are listed with reasons in input/rules/world-lock.json)
 
 - **Zerphinia**: mana-metal refined from mana-vein ore/crystal deposits; used for weapons/armor/artifacts. Import/export tightly controlled. Knight duty arms/armor must be Zerphinia-forged.
+- ash blight: the disease of Hushborn grey dust and touch; unsealed contact greys the flesh from the edge inward (world-lock 10c).

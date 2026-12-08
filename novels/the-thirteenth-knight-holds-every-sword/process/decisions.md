@@ -703,3 +703,18 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - Verified specifically: arc-3 ch 138 (snow question) and ch 140 (Lysette proves it, S2 open); arc-3 ch 150 (second envelope); arc-4 ch 183 (Thornmere, set up in arc-1 ch 14); arc-4 ch 185 (Strent's Tailor reveal after 160); arc-5 ch 228 and 264 (Clara's name crossed out, echo of arc-1 ch 40s); arc-5 ch 231-235 (one Mawgate network); arc-6 ch 300 (identity known after 160, allowed); arc-9 ch 420 (blank card, echo of arc-1 Nyn's card).
 - Flagged, not changed (owner's call or low risk): arc-2 ch 100 repeats arc-1 ch 50's hook ("someone knows his mother's name"); arc-7 ch 318 says Seraphine does not remember her "first laugh with Felix", which should be checked against romance-plan F2 (first laugh after ch 140); arc-6 ch 259 has a grey scarf that arc-6 ch 260 explains as an Ezharan trader's (intended echo).
 - Limit: this was a goal-and-hook read per row, not a line-by-line read of every conflict and payoff field in each row.
+
+## 2026-12-08 fixes from the field-level read
+- Arc-7 ch 318: Seraphine's first-laugh beat now follows romance-plan F2 (first laugh with Felix comes at 147; at 318 she asks for the joke again, and laughs). It no longer denies a laugh that the plan puts later.
+- Arc-2 ch 100: the hook no longer repeats arc-1 ch 50's "someone knows his mother's name". Replaced by a clerk asking Eden to read his own name aloud in court.
+
+## 2026-12-08 field-level continuity read: arc 2 ch 61-100, arcs 3-9 (conflict and payoff fields)
+- Read every row's conflict and payoff fields for arc 2 ch 61-100 and arcs 3-9 (ch 101-425). Checked against the arc-1 end state, the canon files and the knowledge rules (S1 at 160, S2 at 140, S5 Clara, S3 Void Host visibility at 290/340, the one Mawgate network). No direct contradiction left unfixed.
+- Fixes applied in this pass:
+  - arc-7 ch 318: Seraphine's first-laugh beat follows romance-plan F2 (the first laugh is at 147; at 318 she asks for the joke again and laughs).
+  - arc-2 ch 100: hook no longer repeats arc-1 ch 50's hook.
+  - arc-3 ch 113: meta note removed from the conflict field ("arc-1 ch 27 thread" was outline text, not story).
+  - techniques.md: Tamu described as Liora's longsword held by the king, plain hilt and worn grip (matches characters.md, equipment.md and kits.md).
+- Verified by checking, not assumed: Prime Minister Marrick, Hald and the Seventh Pillar are defined in the bible.
+- Intentional echoes (not holes): the grey scarf in arc-6 ch 259 (explained as an Ezharan trader's in ch 260); "someone knows the name" motif; the blank card (arc-1 ch 40 Nyn; arc-9 ch 420).
+- Limit: this is a read by a single reviewer, not an independent review. No automated check exists for event-order collisions per hour.

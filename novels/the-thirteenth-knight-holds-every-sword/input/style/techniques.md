@@ -107,7 +107,7 @@ Note: Witness first use moved from planned ch 13 to ch 12 (the boat-store replay
 - Witness | ch 12 | described: yes (brass lens, three wheels, ghost-light replay) | limit shown: partly (replay only from time of death)
 - Injunction | ch 16 | described: yes (a drawn line becomes a washed-out wall; each ruling costs a breath) | limit shown: yes
 - Shadow Swing | ch 22 | described: yes (Eden's own pivot step) | limit shown: partly
-- Tamu | ch 33 | described: partly (silver sword by the king's chair, worn hilt) | limit shown: no (not drawn)
+- Tamu | ch 33 | described: partly (Liora's longsword by the king's chair; plain hilt, worn grip) | limit shown: no (not drawn)
 - Marksman (Felix's job, rifle [Nera]) | ch 8 | described: yes (scope, bolt feather, one shot per breath) | limit shown: no
 
 #### First uses planned, revision of the archived draft (NOT on the page)
@@ -117,7 +117,7 @@ Note: Witness first use moved from planned ch 13 to ch 12 (the boat-store replay
 - **[Mott]** (Vesk's Ember shadow disguise) | ch 22 | planned | breaks if the real man speaks
 - **[Cold Gust]** (lance through a narrow gap) | ch 22 | planned | aura: a drawn line of cold air
 - **[Name Answer]** (Gorrath's thirteen voices) | ch 22 | planned | aura: the air hums like struck glass
-- **Tamu** (the king's silver sword) | ch 33 | planned | aura: a cold light along the scabbard edge
+- **Tamu** (Liora's longsword, held by the king) | ch 33 | planned | aura: a cold light along the scabbard edge
 - **Umra, Exa, Inead** | ch 3 | written (Inead comes from the Vault; Exa from the shadow; Umra is Door gear)
 
 

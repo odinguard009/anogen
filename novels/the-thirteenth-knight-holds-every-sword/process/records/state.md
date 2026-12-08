@@ -1,12 +1,12 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
 
-## After ch 35 (Mon 11 Jan) [arc 1]
-- Eden/Lysette/Felix/Rowan/Seraphine: at Southern Wall Winter Rotation.
-- Eden: learned Seraphine's Switcheroo; heard lodge/S1 hint and eleven-vs-nine correction.
-- Seraphine: used Switcheroo; left lodge hint.
-- Lysette: wrote Seraphine up for post swap; form shook in her hand.
-- Open: lodge cold hint / eleven men nine came in; Lysette's shaking hand; titan silhouette; Eden shadow lag; Piers search; second envelope.
+## After ch 36 (Wed 13 Jan) [arc 1]
+- Eden/Lysette/Felix: at garrison by gate after Veil incident; Eden bloodied (nose/lip).
+- Hask (sergeant): dead; Veil exposed and killed in true grey.
+- Yard/garrison: whispering "Thirteenth Vigil work. Like the Hollen boy."
+- Lysette: heard veteran's accusation.
+- Open: garrison suspicion/rumor; Piers search; second envelope/cold question; titan silhouette/shadow lag.
 
 ## Next
-- Ch 36 Tue 12 Jan: next arc 1 move (per outline).
+- Ch 37 Thu 14 Jan: next arc 1 move (per outline).

@@ -47,4 +47,4 @@ Old chapters are archived; these are the traps they fell into. Each is a rule un
 - ch 40: Ysolde learns the drain seal's second signature was Strent's routine maintenance order and the sergeant's signature is a copy (from the Crown Police inquiry). Eden does not know it before ch 40 on the page.
 - ch 17: Valerius senses Eden is worth watching; he does not know the identity (S1: not allowed before 160; hint only).
 
-- ch 3: Vesk arrives at the exchange door; Ysolde ordered the night done silently ("End it silent"); Eden is the only one who fought the Veil.
+- ch 3: Vesk arrives at the exchange door; Ysolde ordered the night done silently ("End it silent"); Eden is the only one who fought the Veil.- ch 3 (fixed text): the mana orb gives three low notes and a faint fourth that only Eden hears; Vesk hears three. Four names were called; one girl came back to the gate; three are still out.

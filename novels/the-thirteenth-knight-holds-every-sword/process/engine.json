@@ -46,8 +46,8 @@
     "stop_reason": ""
   },
   "hold": {
-    "active": false,
-    "reason": ""
+    "active": true,
+    "reason": "arc 1 replan paused: needs owner decision on scope"
   },
   "quality_gate": {
     "strict": true,

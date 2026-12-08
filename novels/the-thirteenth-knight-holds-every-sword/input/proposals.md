@@ -49,3 +49,8 @@ P22. PILLAR/GENERAL SCHEDULE (resolved 2026-12-06). All 12 Pillars and Eden's ge
 - P-A1. Strent's exposure: secrets.md says Strent is exposed at 185. Arc 1 now has him hold the Undercroft drain's second signature (ch 8, world-lock 21d) and arrive at the front with the inspection party (ch 48). Decide: keep exposure at 185, or move it earlier.
 - P-A2. The Ball: kept open with doubled guards (world-lock 21b.5). Alternative: cancel the Ball publicly and lose the ch 24-25 set piece. Owner's choice.
 - P-A3. Duke's escort: stood down at Eden's request (ch 28). Alternative: the Duke sends it anyway and the gang is beaten off by the escort. Owner's choice.
+
+## Proposals from the arc 4 audit (2026-12-08; owner decides)
+- P-A4-1. ch 170: the Iron King's Gate bargain reframes "conquest" (the histories still call it conquest). Owner: keep the reframe, or keep plain conquest and cut the bargain line.
+- P-A4-2. ch 185: the Tailor says the gate boy was his own son. This is new canon (no bible file has a son for Strent). Owner: accept, or cut the claim.
+- P-A4-3. ch 182: Liora's sword Tamu is named here for the first time. Owner: confirm the name and its bible entry (glossary to follow).

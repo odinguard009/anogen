@@ -239,9 +239,10 @@ Purpose: every breach in the story must name its vector, the normal check it pas
 | ch | breach | vector | normal check | what failed | tightening after |
 |---|---|---|---|---|---|
 | 7 | Ember card in the lunch line | a canteen hand (supplier's man) | staff vetting at hire | hire through a supplier was not vetted again | supplier struck off; canteen staff vetted yearly (21b.2) |
-| 8 | saboteur in the Undercroft | the old drain from the lower city | Undercroft seal (21b.3) | seal was an old lock with no key-holder | Crown Police lock fitted and two-signature rule set |
+| 8 | Ashen courier in the lantern store | a stationery clerk with a lanyard of Ash | staff vetting at hire | the clerk was hired through a supplier not re-vetted | lantern store register checked by the Committee; supplier vetting yearly (21b.2) |
 | 11 | Ember in a staff coat watches Rowan | a supplier's coat, copied badge | day badge at the gate | badge was copied from the supplier's list | badge check against the supplier list each morning |
-| 13 | Veil as the lamp technician; a student dies | a Veil wearing a vetted face | staff vetting (passes the face) | a Veil passes any face check (21a) | Vigil takes the job; Crown Police sign the death (21b.4) |
+| 13 | two Year 5 students held in the boat-store | a copied Royal Guard stamp and a brass lock fitted wrong for the door | boathouse door check (stamp against the Crown Register) | the stamp was copied; the lock was not the school's | Committee attendance warrant; lock replaced; copied stamp filed under 13-B (21b.4 records only) |
+| 15 | the third student's lantern goes south in a Crown Police truck | a copied Crown Police seal on a route pass | route pass check against the Crown Register (21c) | the seal was copied from an old pass | seal traced in ch 17; route pass voided |
 | 15, 18 | Embers in the lower city, Rowan followed | the lower city | Crown Police patrol | no warrant without proof | Vigil proof first, then raid (21c.3) |
 | 19 | east kitchen explodes five days before the Ball | a kitchen hand's bomb | kitchen count (not yet in force) | supplies were not counted | count and search of kitchen supplies from now on (21b.5) |
 | 22 | dye-works cell | Ember safehouse in tenements | warrant | no proof on the page yet | Vigil finds the proof in ch 22; Crown Police raid after |

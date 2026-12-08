@@ -547,3 +547,14 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - Lantern wire (ch 5 and ch 6) replaces the rigged construct. The ch 5 dust links to the ch 3 exchange floor only, never to later chapters. The boat-store door lock (ch 5) is the plant for the boathouse (ch 11-18).
 - Old ch 4-10 jokes and lines removed (novelty: owner has read the EPUB version).
 - Open cascade (not done in this entry): Gorrath and Mirelle have "first on page ch 8" in kits.md and systems.md (lines 284-285, kits 426/435). Ch 8 now has Felix and the clerk only; their first page must move in batch B or C.
+
+## 2026-12-08 arc 1 redesign: batch B (ch 11-18), revision after advisor review
+- Ch 11-13: no Vigil tool and no Felix on the entry. Eden watches alone (ch 11); the rescue in ch 13 is a Committee attendance warrant with Lysette, and the lock and the copied stamp are the vectors (world-lock 21d row 13). Murk's carry-call moves out of ch 11; its first use is to be placed in batch C.
+- The feather inside the left gauntlet STAYS at ch 23 (original row). Brief v3's move to ch 13 is withdrawn.
+- Lysette's Witness replay (ch 13) shows a door-sized black gap in the boat-store rafters: the S2 plant (140, 36).
+- Timeline: students freed Thu 19 Nov, returned to the infirmary Fri 20 Nov (ch 14), not Mon 23. Strent's line now reads "Two is a number a school can explain. Three is harder."
+- Ch 16: Valerius acts under the Crown Prince's royal closure order, not as the Committee (21b.4). Injunction debuts here (chalk line, breath cost).
+- New names: Ione Marsh and Tomas Vell (Year 5, on the exchange call list). Checked against the bible; no collisions. They are unlabelled (no bold brackets).
+- Recall Step first use moved to ch 5 (lantern swing replay).
+- Open debuts (not yet placed): Shadow Swing (old ch 16) and [Kest] (old ch 16). Batch C must give each a new home before the arc is final.
+- Open: Felix's gauge beat from old ch 11 (chest tight, loose on a rifle shot) is dropped in batch B; restore it in a later Felix scene.

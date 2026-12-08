@@ -607,3 +607,8 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - Earlier commit messages claimed owner beats in ch 19 and ch 22 that were not in the text. Now added: ch 19 (oven blast, [Liss] thread), ch 20 (thirteen Crown Wells, Merrow touches the front), ch 22 (dark figure takes a blade and kneels; Name Answer first use; Gorrath holds the cellar door; Mirelle strikes through a Door).
 - The phantom courier in ch 23 (Name Answer) removed; Name Answer now in ch 22.
 - Still open: kits 426/435, systems 284-285 for Gorrath and Mirelle; techniques entry for Name Answer; header lines (Battle mix, Moves debut, RESOLUTION); arcs 10-18 block-level check.
+
+## 2026-12-08 owner restriction: chapters above 24 change only as much as needed
+- The owner has read through ch 24. From ch 25 on, edits are limited to what the checks require (missing fields, hook labels). No new scene rewrites in 25-50 without a new order.
+- Done in this entry: fields restored for ch 22, 24, 25 (conflict/payoff/hook) and ch 46, 48, 50 (hook). Labels: ch 38 threat; ch 43 reveal.
+- Still open and deliberately not changed now: rows 45-50 remain above the 0.6 similarity to the pre-redesign text (fixed outcomes and owner-ordered set pieces); reveal-rung checks in 25-50 and the arcs 10-18 keyword script are logged as open.

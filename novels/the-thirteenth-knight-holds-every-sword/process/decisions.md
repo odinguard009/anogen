@@ -638,3 +638,9 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - Arc-2 ch 51 (Piers, returns) and ch 84 (scarf returned) consistent with arc-1 ch 50 and ch 33.
 - Bible fixes in this pass: ch 4 arms class details; ch 41 Eden's reading blank for one heartbeat; ch 45 Tharn felt, not named; kits ch 9 "Committee office debrief".
 - Not covered by this pass: the bible/records hits that name arc-1 chapters generically (about 300 lines in glossary, kits, equipment, groups, secrets). They are not outline continuity, but each needs a manual check before ch 4 is written. Stated as open; not claimed done.
+
+## 2026-12-08 grey coat decision (arc 1)
+- The groundskeeper (ch 31, 43, 45) wears a grey coat and is a Veil in the camp. Ione Marsh's "man in a grey coat" (ch 13) and the ch 28 train follower are one stationery-clerk figure, a grey-coat courier the Ashen use between the capital and the Wall; the groundskeeper is a second Veil from the same courier's route. Strent also wears grey: that is misdirection, and `knowledge.md` keeps Strent's identity from everyone before ch 185.
+- Ch 11: the boat-store is guarded by a Pillar's shadow (Vesk) until the warrant; the replacement sergeant's pass goes to Ysolde's sealed file (ch 12).
+- Recall Step (ch 5) now replays the wire-rigger's hand (kits line 37 limit: a man's swing).
+- Mirelle (ch 32) strikes through a Door in the crenel's shadow (systems line 284-285).

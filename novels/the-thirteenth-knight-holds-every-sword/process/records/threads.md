@@ -65,3 +65,8 @@ Arc 1: Tutor feed at 29, Rowan's question at 39; Felix's middle name is Perrin. 
 46. Clara's forty names (cell wall) | 273 | 304, 360 | 480 | ok
 47. Volkhovar mint on the cathedral blades and Frostplate | 313 | 370 | 430 (Volkhovar's moves) and 662 | ok
 48. Lantern wire requisition signed by a master dead a year (ch 6 hook) | 6 | 40 | 110 (owner decides who signed) | open
+
+## Closed 2026-12-08 (arc 1 consistency pass)
+- 48: requisition signed by the dead master (ch 6): closed in arc-1 ch 40 (dead-stamp file).
+- ch 37 carbon initials: closed in arc-1 ch 40 (match the register's Thursday copy).
+- ch 27 witness who saw the knight before the chandelier fell: OPEN, payoff to be placed in arc 2 (register: arcs 2-9).

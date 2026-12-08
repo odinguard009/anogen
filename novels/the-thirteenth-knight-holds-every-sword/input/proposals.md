@@ -60,3 +60,17 @@ P22. PILLAR/GENERAL SCHEDULE (resolved 2026-12-06). All 12 Pillars and Eden's ge
 - P-A5-2. "The Drowned Bell" and Thrennos (ch 244-249) appear once in bible/creatures.md. Owner: confirm the entry matches a bell that rings when a living man stands on the bridge.
 - P-A5-3. Drum code (ch 216-219): the Year 1 Wall lesson is off page. Owner: accept it as off-page history, or add the lesson to arc 1.
 - P-A5-4. ch 225: the police officer's mark is the grey circle, which is the Tailor's sign (ch 181). Owner: decide whether police infiltration is intended.
+
+## Decisions (2026-12-08, the owner gave the AI full story authority; each decision logged here)
+- P-A1 Strent's exposure: kept at ch 185 (pinned anchor). Decided.
+- P-A2 The Ball: kept open with doubled guards (world-lock 21b.5). Decided.
+- P-A3 Duke's escort: stood down at Eden's request (ch 28). Decided.
+- P-A4-1 Conquest: the histories keep the word; the Gate bargain is the truth behind it (ch 170). Decided.
+- P-A4-2 Strent's son: cut. The Tailor paid the gate boy with a Crown Register form (ch 151, 185). Decided.
+- P-A4-3 Tamu: Liora's sword, kept as named (ch 182). Decided; glossary entry to follow.
+- P-A5-1 "Frost": cut. The effect is Chill (the existing cost of Umra and the armour; ch 248-249). Decided.
+- P-A5-2 Drowned Bell: kept as a single creature entry in creatures.md. Decided.
+- P-A5-3 The drum code is a Year 1 Wall lesson off page; no change to arc 1. Decided.
+- P-A5-4 Police officer's ring: a copied Crown Register seal, not the Tailor's grey circle (ch 225). Decided.
+- Ishani's knowledge (ch 109, 110, 115): she is Niveth's host and sees what gods see; a hint only, no identity. Decided.
+- Ch 133 "mother in no register": a hint toward S1 by a foreign envoy, allowed. Decided.

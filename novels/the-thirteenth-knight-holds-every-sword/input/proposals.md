@@ -54,3 +54,9 @@ P22. PILLAR/GENERAL SCHEDULE (resolved 2026-12-06). All 12 Pillars and Eden's ge
 - P-A4-1. ch 170: the Iron King's Gate bargain reframes "conquest" (the histories still call it conquest). Owner: keep the reframe, or keep plain conquest and cut the bargain line.
 - P-A4-2. ch 185: the Tailor says the gate boy was his own son. This is new canon (no bible file has a son for Strent). Owner: accept, or cut the claim.
 - P-A4-3. ch 182: Liora's sword Tamu is named here for the first time. Owner: confirm the name and its bible entry (glossary to follow).
+
+## Proposals from the arc 5 audit (2026-12-08; owner decides)
+- P-A5-1. Eden's power "Frost" (ch 248, 249) is not in bible/systems.md. Owner: define it in systems.md, or name the effect as an existing power.
+- P-A5-2. "The Drowned Bell" and Thrennos (ch 244-249) appear once in bible/creatures.md. Owner: confirm the entry matches a bell that rings when a living man stands on the bridge.
+- P-A5-3. Drum code (ch 216-219): the Year 1 Wall lesson is off page. Owner: accept it as off-page history, or add the lesson to arc 1.
+- P-A5-4. ch 225: the police officer's mark is the grey circle, which is the Tailor's sign (ch 181). Owner: decide whether police infiltration is intended.

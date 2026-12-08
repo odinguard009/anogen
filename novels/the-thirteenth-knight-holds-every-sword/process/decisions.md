@@ -532,3 +532,4 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - 2026-12-08 (goal progress): arc 3 read (50 of 50), pays fixes (ch 135, 138, 147), world column on 50 lines, ledger rows. Open owner questions in proposals: Ishani's knowledge (ch 109, 110, 115) and the 'mother in no register' hint (ch 133).
 - 2026-12-08 (goal progress): arc 4 read (50 of 50), fixes at ch 170, 185, 188, 199, world column on 50 lines, owner proposals P-A4-1..3.
 - 2026-12-08 (goal progress): arc 5 read (50 of 50), fixes at ch 205, 214, 218, 223, 230, 232, 238; world column on 50 lines; owner proposals P-A5-1..4 (Frost power, Drowned Bell, Year 1 drum code, police grey circle).
+- 2026-12-08: the owner gave the AI full story authority (accepts decisions that keep quality and consistency). All open proposals decided in input/proposals.md (Decisions section).

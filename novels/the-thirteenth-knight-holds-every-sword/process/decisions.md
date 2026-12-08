@@ -696,3 +696,10 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - Checked arc-2 ch 51-60 against arc-1 end state: Piers returns (51); Eden back at rank 8 (51, 57); scarf returned in ch 84; Witness light (56); Valerius knows Eden hides (54); Clara's healing cost (53). All consistent.
 - Bible fixes: combat.md Valerius now "rival in arc 1 (ch 16 chalk line; arc-2 Lists duel at ch 60)"; secrets.md Valerius line: chalk line under Injunction (ch 16), suspicion only (ch 17); systems.md Shadow Swing first use ch 22 (not ch 16).
 - Not checked row by row: arc-2 ch 61-100 and arcs 3-9 beyond item level. Stated as a limit, not claimed clean.
+
+## 2026-12-08 row-level continuity read: arc 2 ch 61-100 and arcs 3-9 (goal and hook per row)
+- HOLD cleared by the owner (engine.json hold.active = false).
+- Read every row of arc 2 ch 61-100 and arcs 3-9 (goal and hook). Checked each against the arc-1 end state (Piers, Harrow, Thessa, Witness, Mawgate, scarf, rank 8, Valerius rule) and against the canon files. No direct contradiction found.
+- Verified specifically: arc-3 ch 138 (snow question) and ch 140 (Lysette proves it, S2 open); arc-3 ch 150 (second envelope); arc-4 ch 183 (Thornmere, set up in arc-1 ch 14); arc-4 ch 185 (Strent's Tailor reveal after 160); arc-5 ch 228 and 264 (Clara's name crossed out, echo of arc-1 ch 40s); arc-5 ch 231-235 (one Mawgate network); arc-6 ch 300 (identity known after 160, allowed); arc-9 ch 420 (blank card, echo of arc-1 Nyn's card).
+- Flagged, not changed (owner's call or low risk): arc-2 ch 100 repeats arc-1 ch 50's hook ("someone knows his mother's name"); arc-7 ch 318 says Seraphine does not remember her "first laugh with Felix", which should be checked against romance-plan F2 (first laugh after ch 140); arc-6 ch 259 has a grey scarf that arc-6 ch 260 explains as an Ezharan trader's (intended echo).
+- Limit: this was a goal-and-hook read per row, not a line-by-line read of every conflict and payoff field in each row.

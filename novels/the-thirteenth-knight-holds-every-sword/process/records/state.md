@@ -1,11 +1,12 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
 
-## After ch 30 (Wed 23 Dec) [arc 1]
-- Duke Edrin: holds Strent absence letter + Ball guest card; confirmed card matches Committee copy; suspicious of false "late mother" insertion; cancelled southbound car, delaying move.
-- Eden: at Silverfell (unaware Duke has connected papers fully).
-- Bertram: instructed to say nothing.
-- Open: Strent's motive for "late mother" line; crossed-out Year 5 name; grey-coat employer/net; unknown-knight witness; Wren/Thornmere threat.
+## After ch 31 (Mon 4 Jan) [arc 1]
+- Eden/Lysette/Felix/Rowan: posted to Southern Wall Winter Rotation under Ysolde's order as cover for Piers search; on Wall Army ground.
+- Okoru: Wall sergeant, training cadets.
+- Supply Corps store: run by kind grey-coated groundskeeper (hums out of tune).
+- Threat: Husk probe handled; every bird on battlement fell silent at once (Choir-season danger).
+- Open: find Piers Lund; meaning of bird silence/Choir threat; grey-coated groundskeeper thread; Strent "late mother" line.
 
 ## Next
-- Ch 31 Wed 23 Dec onward: continue arc 1 (per outline).
+- Ch 32 Tue 5 Jan: next arc 1 move (per outline).

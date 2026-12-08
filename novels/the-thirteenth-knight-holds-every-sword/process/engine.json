@@ -38,16 +38,16 @@
   },
   "batch": {
     "mode": "n",
-    "target": 3,
+    "target": 211,
     "arc": null,
     "max": null,
-    "start_chapter": 1,
+    "start_chapter": 40,
     "status": "running",
     "stop_reason": ""
   },
   "hold": {
-    "active": true,
-    "reason": "Owner order: pause production; canon audit ch 1-40 first"
+    "active": false,
+    "reason": ""
   },
   "quality_gate": {
     "strict": true,

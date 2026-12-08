@@ -681,3 +681,8 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 ## 2026-12-08 owner decision: Valerius's father line (ch 17)
 - Owner approved: "tidak apa, saya izinkan. itu maklum karena dia pangeran" (Valerius, as Crown Prince, may suspect Eden's identity).
 - Ch 17 row restored to "My father knows who you are. So do I." Valerius suspects; no confirmation before S1 at 160; never S2 before Lysette's reveal. knowledge.md and secrets.md updated.
+
+## 2026-12-08 collision and hole check (arc 1 ch 4-50)
+- Labels: all 35 [Label] names used in arc-1 rows are defined in the bible or style. OK.
+- New students Piers Lund, Ione Marsh, Tomas Vell were missing from the bible: entries added (characters.md H3, glossary.md). No collision with existing names (the only "Ione" and "Tomas" hits are in a name-pool list).
+- First-appearance check: all debut abilities appear in their intended chapter, except Thessa and Ithe, which are named earlier only as a dream foreshadow (ch 44) or substring false positive. Piers and Ione are named before ch 41 / ch 11 because they are the students from the call list. These are intended, not holes.

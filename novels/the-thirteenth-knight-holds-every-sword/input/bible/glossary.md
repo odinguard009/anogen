@@ -1114,3 +1114,7 @@ unused (retired names are listed with reasons in input/rules/world-lock.json)
 
 - **Zerphinia**: mana-metal refined from mana-vein ore/crystal deposits; used for weapons/armor/artifacts. Import/export tightly controlled. Knight duty arms/armor must be Zerphinia-forged.
 - ash blight: the disease of Hushborn grey dust and touch; unsealed contact greys the flesh from the edge inward (world-lock 10c).
+
+- Piers Lund — Year 5 student, the third name on the exchange call list; held in the Mawgate cellars (arc 1 ch 50), returns in arc 2 ch 51.
+- Ione Marsh — Year 5 student rescued from the academy boat-store (arc 1 ch 11-12); signs a statement in ch 13.
+- Tomas Vell — Year 5 student rescued with Ione (arc 1 ch 12); Clara heals his burn.

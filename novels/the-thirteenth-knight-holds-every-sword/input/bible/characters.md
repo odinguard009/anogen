@@ -141,3 +141,7 @@ Nobody. The Dragon suspects (it kept the Covenant's records). The Tutor knows an
 
 #### Note
 Remove any early mother-truth scenes (old ch 175). Hints only before ch 425.
+### Arc 1 students from the exchange call list (added 2026-12-08)
+- **Piers Lund** (Year 5, Hallowcrest; the third name on the call list, still out after the exchange). Taken south after the 16-17 Nov rescue in a Crown Police truck with a copied seal; found alive in a sealed cell under the Mawgate (arc-1 ch 50); returns in arc-2 ch 51 with the family-leave letter withdrawn and a signed statement. He is never a fighter.
+- **Ione Marsh** (Year 5). Rescued from the boat-store (ch 11-12). Statement signed in ch 13. Overheard a grey-coat man and a guard about the third student. Present among the atrium hostages (ch 25).
+- **Tomas Vell** (Year 5). Rescued with Ione (ch 12); his burn is healed by Clara beyond her standing (ch 12). Present among the atrium hostages (ch 25).

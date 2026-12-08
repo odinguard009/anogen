@@ -626,3 +626,8 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - Rung C1 C restored in ch 36 (Eden's flat count: PR 110 was only him).
 - Similarity for ch 45, 46, 47, 49, 50 stays above 0.6 on purpose: these rows carry owner-ordered text (Mawgate Night set piece, Thessa loan, Harrow's dare, Clara's wound) and fixed outcomes. Rewriting them further would change owner-ordered facts. Accepted, logged.
 - Arc 2-9 continuity: see plot-audit.md, section "row-level continuity", no contradictions at the level of these items.
+
+## 2026-12-08 reference audit (arc 1 vs bible/rules/style): stale chapter numbers fixed
+- equipment.md: [Nera] carry-call ch 24 (was 11). kits.md: Witness plant ch 12 (was 13). glossary.md: Perrin given ch 13 (was 12). characters.md: Duke interlude beat no longer cites a roadblock. systems.md: carry-call ch 24. techniques.md: Shadow Swing and [Brunn] first pages ch 22. world-lock 21d row 28: follower on the veinline north (no roadblock).
+- arc-1 header: comic chapters now 7, 14, 19, 35, 42 (ch 28 is quiet); "strained" removed for arc 1 (the ch 16 duel is calm).
+- ch 31 gets the "ground's cold" line (characters.md hint). ch 33 romance tag is none (scarf return is arc 2 ch 84). ch 35 names Felix and Seraphine together. ch 50 label reveal.

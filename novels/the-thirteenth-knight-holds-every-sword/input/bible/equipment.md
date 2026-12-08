@@ -81,7 +81,7 @@ Realms (bible/systems.md): Exa and Umra come from the Void behind his shadow (Do
 Plain first-use sentences to use on the page:
 - Lysette / **[Rill]** ch 4: "Two short black guns sat in holsters sewn inside her coat. Each had a washed-out grip, and the left grip had one notch cut in it. She drew one in each hand and held them low."
 - Eden / **[Exa]** ch 3: "He said one word, and a black lance rose out of his shadow. He tapped the iron ring on it, and two tall black wings opened from the shaft."
-- Felix / **[Nera]** ch 11 (the carry-call): "He put two fingers on the floor. A dark rifle came up out of the shadow under his hands, with a scope and one grey feather tied to the bolt."
+- Felix / **[Nera]** ch 24 (the carry-call): "He put two fingers on the floor. A dark rifle came up out of the shadow under his hands, with a scope and one grey feather tied to the bolt."
 - Rowan / **[Sunward]** ch 4: "He pulled a flat glass-faced shield off his back. Its steel rim caught the light, and a gold sun was sealed under the glass."
 - Seraphine / **[Liss]** ch 4: "She lifted a compact black submachine gun out of the red hatbox. A red thread was wound round its grip."
 

@@ -627,7 +627,7 @@ A bonded knight may also send a small item through Stillwater without calling th
 - **Aster** is a Vault Raiment (Tolls; the seventh keeps the wearer).
 - **Exa** is Door gear.
 - **Felix's [Nera]** comes up through the carry-call from Stillwater.
-- **Ch 3** ("left the sheath", Inead from the shadow) and **ch 13** (Inead's motes from the shadow) are flagged for the later revision pass. Not edited here.
+- **Ch 3** ("left the sheath", Inead from the shadow) and **ch 11** (Inead's motes from the shadow) are flagged for the later revision pass. Not edited here.
 
 #### Timing of storage (advisor-checked 2026-11-29)
 - **Clara:** she carries [Mora] in her hand until her Green Line (ch 46). Only after that does the staff sink into stone. Chapters 1-45 show her carrying it.

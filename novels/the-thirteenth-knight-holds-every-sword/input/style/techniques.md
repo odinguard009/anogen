@@ -25,7 +25,7 @@ Format: `name | owner | first on page ch N | described: yes/partly/no | limit sh
 
 - Ward-plate | ch 31
 
-- Bellwire and veinline (tech terms, max 2) | ch 27 (veinline to Silverfell), ch 33 (bellwire for the king's visit)
+- Bellwire and veinline (tech terms, max 2) | ch 28 (veinline to Silverfell), ch 33 (bellwire for the king's visit)
 
 - Hand-sign spells inside a Choir's silence | ch 32
 
@@ -86,7 +86,7 @@ Unbind: main people only, first unlock chapters 205-343 per kits.md (owner revis
 - Lysette's Witness | Lysette | ch 11 | yes (ghost-light replay in the air behind her of what happened minutes ago, faint as moonlight on water; shows where hands were and how far a wall travelled) | yes (needs a still place and a quiet moment; she cannot move while it runs)
 
 
-Note: Witness first use moved from planned ch 13 to ch 11 because the outline's graded run calls for it; ch 13 is a later use with a new detail.
+Note: Witness first use moved from planned ch 13 to ch 12 (the boat-store replay at dawn); ch 13 is a later use with a new detail.
 
 #### Arc 1 winter rotation, on the page (ch 31-34)
 
@@ -104,10 +104,10 @@ Note: Witness first use moved from planned ch 13 to ch 11 because the outline's 
 - Rill | ch 4 | described: yes (two short black guns, washed-out grips, notch on left grip) | limit shown: yes (must step back to draw)
 - Wing Catch | ch 5 | described: yes (a wing folds on a blade) | limit shown: yes (only the wing is seen)
 - Sile | not used yet (outline ch 8 line marked)
-- Witness | ch 13 | described: yes (brass lens, three wheels, ghost-light replay) | limit shown: partly (replay only from time of death)
+- Witness | ch 12 | described: yes (brass lens, three wheels, ghost-light replay) | limit shown: partly (replay only from time of death)
 - Injunction | ch 16 | described: yes (a drawn line becomes a washed-out wall; each ruling costs a breath) | limit shown: yes
 - Shadow Swing | ch 22 | described: yes (Eden's own pivot step) | limit shown: partly
-- Tamu | ch 9 | described: partly (silver sword by the king's chair, worn hilt) | limit shown: no (not drawn)
+- Tamu | ch 33 | described: partly (silver sword by the king's chair, worn hilt) | limit shown: no (not drawn)
 - Marksman (Felix's job, rifle [Nera]) | ch 6 and ch 8 | described: yes (scope, bolt feather, one shot per breath) | limit shown: no
 
 #### First uses planned, revision of the archived draft (NOT on the page)
@@ -117,7 +117,7 @@ Note: Witness first use moved from planned ch 13 to ch 11 because the outline's 
 - **[Mott]** (Vesk's Ember shadow disguise) | ch 22 | planned | breaks if the real man speaks
 - **[Cold Gust]** (lance through a narrow gap) | ch 22 | planned | aura: a drawn line of cold air
 - **[Name Answer]** (Gorrath's thirteen voices) | ch 22 | planned | aura: the air hums like struck glass
-- **Tamu** (the king's silver sword) | ch 9 | planned | aura: a cold light along the scabbard edge
+- **Tamu** (the king's silver sword) | ch 33 | planned | aura: a cold light along the scabbard edge
 - **Umra, Exa, Inead** | ch 3 | written (Inead comes from the Vault; Exa from the shadow; Umra is Door gear)
 
 

@@ -644,3 +644,9 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - Ch 11: the boat-store is guarded by a Pillar's shadow (Vesk) until the warrant; the replacement sergeant's pass goes to Ysolde's sealed file (ch 12).
 - Recall Step (ch 5) now replays the wire-rigger's hand (kits line 37 limit: a man's swing).
 - Mirelle (ch 32) strikes through a Door in the crenel's shadow (systems line 284-285).
+
+## 2026-12-08 bible reference audit (manual pass, 303 hits; 154 matched by keyword, 149 reviewed)
+- Fixed: the king's sword and Tamu first page to ch 33 (king at the inspection); Inead's motes to ch 11; the lullaby in the profile to ch 14; Witness first use to ch 12 (boat-store replay); bellwire and veinline to ch 28; creatures Vesk list without ch 23.
+- The Valerius line "my father knows who you are. so do i." (ch 17): row 17 must carry it; logged as pending the next row edit.
+- Not yet fixed from the review (logged): kits ch 28 entries and the ch 28 "Garr's dent on a gate post" text (Garr is the Duke's axe, so the dent belongs on the axe); techniques lines 74 (Brunn first page ch 22 is correct); ch 46 Okoru's stitch line; ch 4 romance lake hint; the plot-audit history rows that name old chapter numbers (kept as history).
+- Scope note: this pass matched by keyword. It is a triage, not a line-by-line read of all 303 hits. Hits marked "review" in the scan were checked by hand only where the list above names them.

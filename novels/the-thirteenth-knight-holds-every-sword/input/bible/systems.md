@@ -256,7 +256,7 @@ The registry cannot read beings it did not birth. Eden sees the Pillars' roles o
 | Person | Attack | Look and body | Effect | Limit or cost | First shown |
 |---|---|---|---|---|---|
 | Eden | [Wing Catch] (technique) | black lance opens its wings mid-thrust | a wing folds on the blade and locks it against the shaft | none | ch 5 |
-| Eden | [Shadow Swing] (technique) | pivot on the front foot | the charge passes; lance butt to a joint | none | ch 16 |
+| Eden | [Shadow Swing] (technique) | pivot on the front foot | the charge passes; lance butt to a joint | none | ch 22 |
 | Eden | [Shadow Reach] (technique; owner order 2026-12-02) | Exa's point is driven into a shadow | the point lengthens through the dark and comes out of any other shadow and strikes there | no limit and no weakness (owner order) | ch 22 |
 | Eden | [Cold Gust] (technique) | lance through a narrow gap in a guard | stops a point at the throat | none | ch 22 |
 | Eden | [Roof Cut] (signature 1) | both wings spread flat overhead like a roof, Inead drawn under it in one motion | ends the fight in one cut | must take the blow on the wings first | ch 25 |

@@ -691,3 +691,8 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - Verified consistent: Piers returns (arc-2 ch 51); scarf (arc-2 ch 84); Thessa (arc-2 ch 67); Corentin (arc-3 ch 31, 101, 103); second envelope (arc-2 ch 35, 54); Mawgate east-wall mouths (arc-5 ch 57) under the one-network decision; Ilsabet (arc-6 line 9); lullaby (arc-4 lines 31, 34, 72).
 - Gap found and fixed: arc-4 ch 183 pays off "Thornmere" from Strent, but arc 1 never had Strent say it. Ch 14 now has Strent say "Thornmere" once, lightly (set-up for arc-4).
 - Not verified: arc 10-18 (no outlines). Connection to arcs 2-9 is checked at item level, not row by row for every chapter.
+
+## 2026-12-08 continuity check: arc 1 end state to arc 2 (ch 51-60) and bible fixes
+- Checked arc-2 ch 51-60 against arc-1 end state: Piers returns (51); Eden back at rank 8 (51, 57); scarf returned in ch 84; Witness light (56); Valerius knows Eden hides (54); Clara's healing cost (53). All consistent.
+- Bible fixes: combat.md Valerius now "rival in arc 1 (ch 16 chalk line; arc-2 Lists duel at ch 60)"; secrets.md Valerius line: chalk line under Injunction (ch 16), suspicion only (ch 17); systems.md Shadow Swing first use ch 22 (not ch 16).
+- Not checked row by row: arc-2 ch 61-100 and arcs 3-9 beyond item level. Stated as a limit, not claimed clean.

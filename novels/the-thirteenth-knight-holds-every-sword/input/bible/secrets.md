@@ -36,7 +36,7 @@ Full ladder with plants and misdirection: input/outline/reveals.md. Near-term se
 - Strent: knows the lullaby and the name Thornmere; meets Eden by moonlight (ch 8, the pencil; lullaby ch 14). Suspects.
 - Ysolde: holds sealed orders for Eden; asks for a one-page report on Strent (ch 9).
 - Lysette: has a clean-file doubt about Eden and her mother's warning about the handkerchief (ch 10).
-- Valerius: knows Eden is hiding strength; saw the lance butt stop a finger from his knee (ch 16). His line "My father knows who you are. So do I." (ch 17) is an open question in process/records/knowledge.md: it must not mean Argentine or Vigil.
+- Valerius: knows Eden is hiding strength; saw the chalk line hold a breath under Injunction (ch 16). His line "My father knows who you are. So do I." (ch 17) is suspicion only (owner decision 2026-12-08) in process/records/knowledge.md: it must not mean Argentine or Vigil.
 - Lysette: sees something open in the kitchen blast and writes "luck" (ch 19). She does not know the trick.
 
 #### Where gear and spirits come from: three layers (bible/systems.md)

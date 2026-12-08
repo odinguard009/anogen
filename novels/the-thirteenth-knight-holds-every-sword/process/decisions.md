@@ -533,3 +533,4 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - 2026-12-08 (goal progress): arc 4 read (50 of 50), fixes at ch 170, 185, 188, 199, world column on 50 lines, owner proposals P-A4-1..3.
 - 2026-12-08 (goal progress): arc 5 read (50 of 50), fixes at ch 205, 214, 218, 223, 230, 232, 238; world column on 50 lines; owner proposals P-A5-1..4 (Frost power, Drowned Bell, Year 1 drum code, police grey circle).
 - 2026-12-08: the owner gave the AI full story authority (accepts decisions that keep quality and consistency). All open proposals decided in input/proposals.md (Decisions section).
+- 2026-12-08 (goal progress, under the owner's standing story authority): arc 6 read (50 of 50), fixes at ch 290 and 299, world column on 50 lines, ledger rows; debt: Inead silent until ch 330 (ch 260).

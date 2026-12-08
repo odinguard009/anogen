@@ -193,3 +193,14 @@ Coverage: 50 of 50 lines read and logged. Fixes: ch 205 (handkerchief copy chang
 | 239-247 | yes | Frost undefined (P-A5-1) at 248-249 | owner | proposals |
 | 248-249 | yes | Frost; Drowned Bell lore (P-A5-2) | owner | proposals |
 | 250 | yes | none | none | - |
+
+## Arc 6 (ch 251-300), read on 2026-12-08 (one pass; the owner gave the AI story authority)
+Coverage: 50 of 50 lines read and logged. Fixes: ch 290 (Void Host seen by the army on the shore only, public order rule; wording no longer addresses the reader; Chill not Frost), ch 299 (Lysandre is the fifth of the Pillars, not "of the thirteen"), ch 300 (world learns who Eden is; the Tribunal is planned in arc 7). Open debts: Inead silent until ch 330 (ch 260) is a debt to pay in arc 9-10; the Void Host visibility is public from ch 300.
+
+| ch | read | hole | fix | files |
+|---|---|---|---|---|
+| 251-289 | yes | none found on the page; costs clean after the earlier pass | none | - |
+| 290 | yes | Void Host seen from both shores breaks the public order rule | seen by the army on the shore | arc-6 ch 290 |
+| 291-298 | yes | none | none | - |
+| 299 | yes | "fifth of the thirteen" contradicts the twelve-Pillar canon | "fifth of the Pillars" | arc-6 ch 299 |
+| 300 | yes | public knowledge of Eden is a planned step (arc 7 tribunal) | none | - |

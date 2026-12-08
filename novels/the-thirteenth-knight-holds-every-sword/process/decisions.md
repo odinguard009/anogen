@@ -718,3 +718,10 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - Verified by checking, not assumed: Prime Minister Marrick, Hald and the Seventh Pillar are defined in the bible.
 - Intentional echoes (not holes): the grey scarf in arc-6 ch 259 (explained as an Ezharan trader's in ch 260); "someone knows the name" motif; the blank card (arc-1 ch 40 Nyn; arc-9 ch 420).
 - Limit: this is a read by a single reviewer, not an independent review. No automated check exists for event-order collisions per hour.
+
+## 2026-12-08 E13 audit of arc 1 (and arcs 2-9 headers)
+- Central theme line added to the headers of arcs 1-9 (one sentence each, derived from each arc's central question).
+- Open threads in process/records/threads.md: 2 (limit: 3 per arc). OK.
+- Plant table in arc-1.md: 77 rows. Each row is a plant that pays off inside arc 1 or in a named later chapter; the plant table is not the open-thread count. Kept.
+- Arc 1 ending: ch 50 resolves the central question (Eden stays unseen by the academy, Lysette keeps the light evidence; the Mawgate is closed; the third student is found). OK.
+- Arc 2-9 headers already had a central question; the theme line was added. Row-level checks for E13 (theme link per scene) are done by reading in the critic step, not by a tool.

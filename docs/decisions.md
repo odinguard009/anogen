@@ -120,3 +120,10 @@ Audit report: novels/the-thirteenth-knight-holds-every-sword/process/records/arc
 ## 2026-12-08 factory: hook rotation rule aligned to validate.py (owner permission, E10)
 - engine/craft-skills.md step text changed from "different from the last 3 chapters" to "not the same four chapters running". Reason: with four hook types the old text forces a fixed period-4 cycle. validate.py already enforces "no run of 4 same types in a row". Locked hashes rehashed with tools/rehash_lock.py (engine/style-lock.sha256).
 - Owner can reverse with a plain order.
+
+## 2026-12-08 E13 story shape (owner order: rules from the manga structure chart, permanent)
+- Added engine/writing-standard.md section H (rules 26-31): one central theme per arc; every detour serves it; at most three open side threads per arc; every thread pays off in its arc or the next (or the reason is logged); the plot flows; every arc ends with a resolution. Added E13 to AGENTS.md.
+- roles/planner.md: write the central theme and prune branches before the arc lines. roles/writer.md: a `theme link:` line in every scene card. engine/craft-skills.md: two critic questions every 10 chapters.
+- tools/validate.py: story_shape_problems (ERROR when an arc with chapter rows has no `Central theme:` line in its first 15 lines); open-thread warning (WARNING above 3 per arc with rows). Tests added in tools/test_tools.py.
+- Locked files changed (writing-standard, craft-skills, AGENTS.md is not locked): engine/style-lock.sha256 rehashed with tools/rehash_lock.py.
+- Owner rule for the 'open threads' count: counted from process/records/threads.md lines containing "| open". The plant table in arc-1.md is not counted; it lists plants that pay off inside the arc.

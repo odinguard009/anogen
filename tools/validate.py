@@ -189,7 +189,7 @@ def check(lo, hi):
     arcs_with_rows = sum(1 for f in (STORY / 'outline').glob('arc-*.md')
                          if any(re.match(r"Ch \d+ \|", l) for l in read(f).split(chr(10))))
     try:
-        open_threads = sum(1 for l in read(RECORDS / 'threads.md').split(chr(10)) if re.search(r"\|\s*open", l, re.I))
+        open_threads = sum(1 for l in read(RECORDS / 'threads.md').split(chr(10)) if re.search(r"\|\s*open\b", l, re.I))
     except Exception:
         open_threads = 0
     if arcs_with_rows and open_threads > 3 * arcs_with_rows:

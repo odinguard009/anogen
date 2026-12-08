@@ -135,7 +135,7 @@ def phase_two_tests():
     # A3: verify_batch never passes on subprocess or git failures
     root = mkroot([1])
     try:
-        write(root / "input/outline/arc-1.md", "Ch 1 | goal: a | conflict: b | payoff: c | hook: d | pov: first | type: quiet\n")
+        write(root / "input/outline/arc-1.md", "Central theme: test theme" + chr(10) + "Ch 1 | goal: a | conflict: b | payoff: c | hook: d | pov: first | type: quiet\n")
         write(root / "process/records/summaries.md", "# S\n\n## Ch 1 - One\nx\n")
         write(root / "process/scores.csv", "chapter,t,s,e,b,v,f\n1,3,3,3,-,3,3\n")
         c, o = run(root, "verify_batch.py", "1")
@@ -221,7 +221,7 @@ def phase_two_tests():
     # P0-6: verify_batch go/no-go, check_chapter --strict
     root = mkroot([1])
     try:
-        write(root / "input/outline/arc-1.md", "Ch 1 | goal: a | conflict: b | payoff: c | hook: d | pov: first | type: quiet\n")
+        write(root / "input/outline/arc-1.md", "Central theme: test theme" + chr(10) + "Ch 1 | goal: a | conflict: b | payoff: c | hook: d | pov: first | type: quiet\n")
         c, o = run(root, "verify_batch.py", "1-2")
         check("verify_batch flags missing chapter, summary", c == 1 and "ch 2: file missing" in o and "no summary" in o, o)
         c, o = run(root, "check_chapter.py", "output/chapters/chapter-001.md", "--strict")
@@ -491,7 +491,7 @@ def language_export_tests():
         talk = "\n\n".join('"' + filler(rng, 90, names, VOCAB_ID, VERBS_ID).replace("\n", " ") + '"' for _ in range(7))
         (repo / "novels/idg/process/drafts").mkdir(parents=True, exist_ok=True)
         (repo / "novels/idg/process/drafts/ch-001.md").write_text("# Bab 1: Pintu Besi\n\n" + filler(rng, 1600, names, VOCAB_ID, VERBS_ID) + "\n\n" + talk + "\n", encoding="utf-8")
-        write(repo / "novels/idg/input/outline/arc-1.md", "Ch 1 | goal: a | conflict: b | payoff: c | hook: d | htype: question | pov: mara | type: quiet\n")
+        write(repo / "novels/idg/input/outline/arc-1.md", "Central theme: test theme" + chr(10) + "Ch 1 | goal: a | conflict: b | payoff: c | hook: d | htype: question | pov: mara | type: quiet\n")
         c, o = go("tools/gate.py", "1", "--novel", "idg")
         check("language: gate passes an Indonesian first chapter end to end", c == 0 and "RESULT: PASS" in o and (repo / "novels/idg/output/chapters/chapter-001.md").exists(), o)
         (repo / "sum.md").write_text("## Ch 1 - Pintu Besi\nMara tiba di gerbang.\nhook: question | open: siapa berbohong | debts: none | knows: nobody | first-use: none\n", encoding="utf-8")
@@ -732,7 +732,7 @@ def factory_flow_tests():
         talk = "\n\n".join('"' + filler(rng, 90, names).replace("\n", " ") + '"' for _ in range(7))
         (nov / "process/drafts").mkdir(parents=True, exist_ok=True)
         (nov / "process/drafts/ch-001.md").write_text("# Chapter 1: Iron Gate\n\n" + filler(rng, 1600, names) + "\n\n" + talk + "\n", encoding="utf-8")
-        write(nov / "input/outline/arc-1.md", "Ch 1 | goal: a | conflict: b | payoff: c | hook: d | htype: question | pov: mara | type: quiet\n")
+        write(nov / "input/outline/arc-1.md", "Central theme: test theme" + chr(10) + "Ch 1 | goal: a | conflict: b | payoff: c | hook: d | htype: question | pov: mara | type: quiet\n")
         c, o = go("tools/gate.py", "1", "--novel", "gamma")
         check("flow: gate passes a brand-new first chapter in a fresh novel", c == 0 and "RESULT: PASS" in o and (nov / "output/chapters/chapter-001.md").exists(), o)
         (repo / "sum.md").write_text("## Ch 1 - Iron Gate\nMara reached the gate.\nhook: question | open: who lied | debts: none | knows: nobody | first-use: none\n", encoding="utf-8")
@@ -746,7 +746,7 @@ def factory_flow_tests():
         c, o = go("tools/genre_advisor.py", "add", "heist", "--terms", "vault,steal,lockpick", "--novel", "gamma")
         c, o = go("tools/genre_advisor.py", "--novel", "gamma")
         check("genre advisor: a named genre missing from story and arc plan is warned, per arc not per chapter", c == 0 and "WARNING: heist: not found" in o and "arc 1 plan has 0" in o, o)
-        write(nov / "input/outline/arc-1.md", "Ch 1 | goal: steal the vault key | conflict: b | payoff: lockpick fails | hook: d | htype: question | pov: mara | type: quiet\nCh 2 | goal: the vault | conflict: b | payoff: c | hook: d | htype: question | pov: mara | type: quiet\n")
+        write(nov / "input/outline/arc-1.md", "Central theme: test theme" + chr(10) + "Ch 1 | goal: steal the vault key | conflict: b | payoff: lockpick fails | hook: d | htype: question | pov: mara | type: quiet\nCh 2 | goal: the vault | conflict: b | payoff: c | hook: d | htype: question | pov: mara | type: quiet\n")
         c, o = go("tools/genre_advisor.py", "--novel", "gamma")
         check("genre advisor: planned genre is accepted", "arc 1 plan" not in o and "GENRE ADVISOR: 1 genre" in o, o)
         (nov / "process/drafts/ch-002.md").write_text("# Chapter 2: Bad\n\nA short draft.\n", encoding="utf-8")
@@ -1039,7 +1039,7 @@ def textguard_tests():
              "characters": [{"id": "mara", "names": "Mara", "look": "silver hair|green eyes", "first_max": 2}],
              "rhythm": {"enforce_from": 2, "short_para_words": 6, "short_para_ratio_max": 0.55, "min_words_warn": 50, "loop_ngram": 5, "loop_repeat_max": 3, "tics": {"obviously": 1}}}
     write(root / "input/rules/text-guard.json", json.dumps(rules))
-    write(root / "input/outline/arc-1.md", "Ch 1 | date: Mon 4 Jan | goal: a\nCh 2 | date: Tue 5 Jan | goal: b\nCh 3 | date: Wed 6 Jan | goal: c | look-change: mara\n")
+    write(root / "input/outline/arc-1.md", "Central theme: test theme" + chr(10) + "Ch 1 | date: Mon 4 Jan | goal: a\nCh 2 | date: Tue 5 Jan | goal: b\nCh 3 | date: Wed 6 Jan | goal: c | look-change: mara\n")
     body = "Mara crossed the yard with her silver hair loose and her green eyes on the gate. She counted the steps to the door and stopped there to wait."
     def put(n, text):
         write(root / f"output/chapters/chapter-{n:03d}.md", f"# Chapter {n}: A\n\n" + text + "\n")
@@ -1449,14 +1449,11 @@ def main():
     import validate as _v
     _ok = chr(10).join(['Ch 1 | goal: a | hook: x | htype: threat | pov: eden', 'Ch 2 | goal: a | hook: x | htype: threat | pov: eden', 'Ch 3 | goal: a | hook: x | htype: threat | pov: eden', 'Ch 4 | goal: a | hook: x | htype: reveal | pov: eden'])
     assert _v.htype_problems(_ok) == [], 'three in a row is allowed'
-    _arc_ok = "Central theme: a quiet boy must stay unseen
-
-Ch 1 | goal: a | conflict: b | payoff: c | hook: d | htype: question | pov: eden | type: quiet"
+    _arc_ok = "Central theme: a quiet boy must stay unseen" + chr(10) + chr(10) + "Ch 1 | goal: a | conflict: b | payoff: c | hook: d | htype: question | pov: eden | type: quiet"
     assert _v.story_shape_problems(_arc_ok) == [], 'arc with a central theme passes'
     _arc_bad = "Ch 1 | goal: a | conflict: b | payoff: c | hook: d | htype: question | pov: eden | type: quiet"
     assert _v.story_shape_problems(_arc_bad) != [], 'arc without a central theme fails (E13)'
-    assert _v.story_shape_problems("# Arc 10 (empty)
-") == [], 'arc with no chapter rows is not checked yet'
+    assert _v.story_shape_problems("# Arc 10 (empty)" + chr(10)) == [], 'arc with no chapter rows is not checked yet'
     _bad = chr(10).join(['Ch %d | goal: a | hook: x | htype: threat | pov: eden' % i for i in range(1, 5)])
     assert any('4th hook' in x for x in _v.htype_problems(_bad)), 'four in a row is an ERROR'
     assert any('not one of' in x for x in _v.htype_problems('Ch 9 | goal: a | hook: x | htype: boom | pov: eden')), 'unknown type is an ERROR'

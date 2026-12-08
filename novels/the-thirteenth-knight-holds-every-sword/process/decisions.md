@@ -586,3 +586,14 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - The arc-1 header said the writer "never uses the same type as the last 3 chapters". validate.py enforces only "no run of 4 same types in a row" and one of four values. Taken literally with four types, the header rule forces a fixed cycle of four and cannot be met while keeping the hooks honest.
 - Decision: the header now states the enforced rule. The owner may tighten it; that is a rule change and should be ordered, not assumed.
 - ch 28 (reveal, Greta's ladle), ch 33 (question, "Did she tell you about the cold?"), ch 34 (reveal, Eden's shadow lags), ch 35 (threat, the form shakes) got hook text that matches their htype. ch 36 stays reveal.
+
+## 2026-12-08 decisions taken under standing authority (no owner question)
+- Mawgate network: the Southern Wall camp mouth and the east-wall mouths (arc 5) are separate mouths of one network under the Wall.
+- Piers Lund: held alive in a sealed cell under the Mawgate; the rescuers wear ward-plate seals (ash blight, world-lock 10c). Ch 41 claims only a warm tunnel and a button; ch 48 is an uncertain voice (Piers or a Veil's copy); ch 50 resolves it. Arc 2 ch 51: he returns, the family-leave letter is withdrawn, he signs a statement.
+- Ch 22 South column: the camp opens at the south gate after the Ball, and the third name is already at the Wall.
+- Debts: the drain seal second signature is seen by Lysette in ch 23 and confirmed by the inquiry in ch 40.
+
+## 2026-12-08 htype rule conflict (OPEN, needs an owner order)
+- engine/craft-skills.md (locked, E7) says the hook type differs from the last 3 chapters. The arc-1 header restored to that wording. validate.py enforces only "no run of 4".
+- With four types, the locked rule forces a period-4 cycle. Current arc-1 hooks do not satisfy it (the greedy search found about 39 changes). Fixing it means rewriting many hooks, or ordering a change to the locked rule.
+- Not changed in this entry. The owner decides which rule stands.

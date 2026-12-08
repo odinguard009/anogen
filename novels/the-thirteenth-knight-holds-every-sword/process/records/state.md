@@ -1,12 +1,11 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
 
-## After ch 8 (Mon 9 Nov, night) [arc 1]
-- Eden: found dead-master lantern-nine copy and Strent-signed family-leave/drain-seal forms; heard Strent mention his mother's pencil habit.
-- Felix: pinned the courier clerk with **[Nera]** and took him to Crown Police custody.
-- Halvard Strent: signed three family-leave forms and a drain-seal form in moonlight; avoided lamps; made the mother-sign remark.
-- Clerk/courier: in Crown Police custody with lantern-nine slip and grey-stained lanyard.
-- Open: Strent's knowledge; drain-seal plan; lantern-nine threat to Rowan; three missing Year 5 students; Thornmere/grey dust links.
+## After ch 9 (Thu 12 Nov, night) [arc 1]
+- Eden: reported to Ysolde; filed Form 13-B in sealed tray; was told to find the three before the Ball.
+- Ysolde: logged courier/wire/store facts; holds old sealed envelope ("Orders you haven't earned"); ordered eyes on Rowan/wire/store.
+- Strent: still unproven suspect in Ysolde's file (signed forms, mother remark).
+- Open: three missing Year 5 students before Ball; Thornmere/lantern-nine threat to Rowan; drain-seal plan; old sealed envelope.
 
 ## Next
-- Ch 9 Thu 12 Nov: Ysolde's night check on lantern register and three absent students; 13-B for courier and wire.
+- Ch 10 Fri 13 Nov: Lysette takes lantern register home; mother's letter; Seraphine asks Eden if he would save her; folded lantern slip.

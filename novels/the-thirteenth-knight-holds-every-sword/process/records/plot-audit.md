@@ -148,3 +148,26 @@ Coverage: 50 of 50 lines read and logged. Open for the owner: ch 133 (Belozerov'
 | 141-146 | yes | none | none | - |
 | 147 | yes | "room twelve" pays off a room not in ch 117 | the steward's grey line (ch 117) | arc-3 ch 147 |
 | 148-150 | yes | none | none | - |
+
+## Arc 4 (ch 151-200), read on 2026-12-08 (one pass)
+Coverage: 50 of 50 lines read and logged. Fixes: ch 170 (conquest/bargain, owner P-A4-1), ch 185 (Strent escapes; warrant follows), ch 188 (lamp writ from the Ministry, clerk from ch 181), ch 199 (Merrow lured by the Regency seal note). Owner items: P-A4-1, P-A4-2, P-A4-3.
+
+| ch | read | hole | fix | files |
+|---|---|---|---|---|
+| 151-155 | yes | none | none | - |
+| 156-160 | yes | none | none | - |
+| 161-164 | yes | none | none | - |
+| 165 | yes | the brass pin matches the cloak pins (plant, Tailor) | none | - |
+| 166-168 | yes | none | none | - |
+| 169 | yes | none | none | - |
+| 170 | yes | "given, not taken" contradicts world.md (conquest) | reframed; owner P-A4-1 | arc-4 ch 170 |
+| 171-180 | yes | none | none | - |
+| 181 | yes | none | none | - |
+| 182 | yes | Tamu new name (owner P-A4-3) | none | proposals |
+| 183-184 | yes | none | none | - |
+| 185 | yes | Strent's escape from the shop is not on the page; Strent's son claim is new canon | escape added; son claim owner P-A4-2 | arc-4 ch 185 |
+| 186-187 | yes | none | none | - |
+| 188 | yes | who cuts the palace lamps (no authority on the page) | Ministry of Mana and Public Works writ with the clerk's hand (ch 181) | arc-4 ch 188 |
+| 189-198 | yes | none | none | - |
+| 199 | yes | why Merrow walks onto the stair alone | the Regency seal note from the Tailor | arc-4 ch 199 |
+| 200 | yes | none | none | - |

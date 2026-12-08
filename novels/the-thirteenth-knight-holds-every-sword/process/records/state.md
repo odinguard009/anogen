@@ -1,13 +1,14 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
 
-## After ch 11 (Tue 17 Nov, dawn) [arc 1]
-- Eden: fought Veil at boathouse boat-store (Chill from Umra, minor hip scrape/cheek cut), left two students in place, reported to Ysolde.
-- Ysolde: received dawn report; preparing next move before rounds change.
-- Vesk: watching boat-store door in shadow.
-- Two Year 5 students (boy/girl): alive inside boat-store, not yet moved.
-- Third missing student: still missing.
-- Open: formal paper/warrant to move students; copied stamp source; third student location; Thornmere/lantern/drain-seal/Strent links.
+## After ch 12 (Tue 17 Nov, morning) [arc 1]
+- Eden: present at boathouse recovery; kept Door use unexplained.
+- Lysette: served attendance warrant; replayed Witness and saw door-sized gap; marked time/place.
+- Ysolde: secured two students (Ione Marsh, Tomas Vell); filed failed guard pass; learned third was moved south before dark on fake transfer paper.
+- Clara: healed Tomas burn beyond standing; paid cost (weakness).
+- Vesk: no longer on door (watch ended at dawn).
+- Third missing student: taken south before dark by man in Crown Police coat with paper.
+- Open: third student location; fake transfer paper source; copied stamp/pass chain; Lysette's suspicion about door-sized gap.
 
 ## Next
-- Ch 12 dawn Tue 17 Nov: Ysolde gets warrant; two students brought out; third taken south in fake Crown Police truck.
+- Ch 13 Wed 18 Nov: search lake road for third; Cedric relay point with money bag; glass bead from Solace chain.

@@ -1,255 +1,187 @@
-# Chapter 3: Night Exchange
+# Chapter 3: Exchange
 
-> "The line is quiet when no one is on it. Listen for the one who is." - Solmarch exchange rule, posted by the door
+The telephone exchange stood on a corner two streets from the academy. It was Tuesday, close to the tenth bell, and one lamp burned above the door. Rain had stopped an hour ago; the street still shone under it. Eden stood in the shadow of a parked truck and counted six windows on the front.
 
-It was Tuesday night, the third of November. Rain ran down the windows of the Solmarch exchange, the telephone office on the hill, a twenty-minute walk from the river. The building was dark, except for one lamp.
+The building was three times the size of the school switchroom. Its cable room ran the length of a market street. The capital had grown around the exchange in rings, and every ring had its own way of being quiet.
 
-The lamp hung on a cord above a wooden desk.
+A girl from Year 4 had gone missing from the academy gate at sunset. She had told a friend that her mother had rung the exchange and told her to come. Her mother had been dead for two years. The note had gone to Ysolde, whom Eden knew from his orders, and she had sent him.
 
-Eden stood inside the back door with his hand on the frame. The building was closed.
+" End it silent," Ysolde had said, standing in the lower hall with her gloves on. " No alarm, no crowd, no paper left on the desk."
 
-A voice came from somewhere in the building. It was soft and warm.
+" No paper," Eden had said.
 
-"Hello, dear," it said. "Your mother rang. Come to the exchange."
+" And no one hears your voice in that room but the thing you came for."
 
-"My mother is dead," Eden said.
+That was why he had come before the bell and parked the truck where its shadow covered the door. The girl at the gate had said the voice on the telephone was her mother's. It had known the name of her old nurse. It had known the colour of a ribbon she had lost. A person could guess a colour. A person could not speak in three voices at once.
 
-"Not in this building, dear."
+Eden knew the word for **[Umra]**. He said it in the dark.
 
-Eden closed the door behind him, slowly, so the latch did not click.
+One flash. One hard sound. Black plate covered him from boots to helm in a single beat. A faint gold line ran along every seam and the edge of the narrow helm; a white thread sat where a face should have been. The air around him went cold and quiet, the way deep shadow goes quiet. He stepped into the doorway.
 
-* * *
+The front room was empty at first glance. A switchboard wall filled one side, twelve steps of copper and glass, with a square shadow on the floor. Two desks stood in front of it. The night supervisor sat behind the second desk in a grey coat, with a badge pinned over her heart. Her hands were folded. They did not move when she spoke.
 
-The switchroom was long. The switchboard covered the far wall from one corner to the other, a grid of brass sockets and copper cables. Under it, the floor was covered in cut wire.
+" Hello, dear," she said. Her voice was warm and kind. It was also three voices at once: a man, a child, and an old woman.
 
-The corridor door was behind Eden, two steps back. The lamp hung over the desk in the middle of the room.
+A Veil is a Hushborn that wears a dead person's face. Eden knew the word from his first year. He had seen four of them. He did not look at the face now. He looked at the hands. They were too still.
 
-The thing at the desk was a Veil, and Eden knew the word for it. It wore the night supervisor's grey coat and held a copper bar. Its face was the supervisor's face, with reading glasses pushed up on the forehead.
+" The line is closed," she said. " You should not be here."
 
-Its grey eyes never blinked.
+" My mother rang," Eden said. " She said to come to the exchange."
 
-A Veil was a thing that wore a face it had stolen. The Thirteenth Vigil hunted them, and Eden was part of the Vigil.
+" Your mother is dead."
 
-The lamp was the clock. If the Veil pulled the cord, the room would go dark, and the voices would come from everywhere at once.
+" Yes."
 
-Eden had to end it before the lamp moved. He had to do it without a sound that could reach the street.
+The woman smiled with a mouth that did not move the skin under her eyes. " Then why did you come?"
 
-* * *
+" To hear the call again."
 
-The Veil spoke again. This time it was twenty voices, all dead, all calling his name in different tones.
+" It was a kind call." She tilted her head. " She said she was cold. She said the Lantern Ball was not the same without you."
 
-"Eden," said a woman.
+Eden had never told anyone about the ball. He counted the cables instead. Seven hung loose from the board. One reached for the lamp cord above the desk.
 
-"Eden," said a boy.
+The telephone on the desk rang. The Veil picked it up and held the receiver out, as if offering it to him.
 
-"Eden," said a man who sounded like he was drowning.
+" Listen," she said.
 
-Eden kept his mouth shut. An answer would give it a place to aim.
+Eden heard a voice he knew. It was a teacher from Hallowcrest, calling for a student by name. Then another voice, a girl laughing. Then a man saying he was on his way. The voices came from the copper, but they were not in the copper. They were in the room, in the corners, moving toward the light.
 
-The Veil lifted the copper bar and stepped toward him. Its face smiled.
+" Your mother rang," the dead voices said together. " Come to the exchange."
 
-"It is only a phone call, dear," it said, in the supervisor's own voice. "Who are you going to tell?"
+" She did not say that," Eden said.
 
-The bar came down fast. Eden stepped left, and it missed his head by a hand's width. It struck the edge of the board and sparks jumped from the brass.
+" Everyone says what you want to hear." The Veil put the receiver down. " Do you want her to say it again?"
 
-The Veil turned toward the sound. Its grey eyes moved to the board, then back to him.
+" No."
 
-Eden backed toward the door. The Veil followed with its even, patient walk. It swung the copper bar again, low, and Eden blocked it with his forearm. The bar knocked his arm aside, and the impact ran into his shoulder.
+" You came all this way."
 
-He kept backing up.
+" I came to end the call."
 
-The Veil dropped its shoulder and lunged. Eden dodged to the left, and the bar missed his ear by a finger's width. He stepped back into a rack of cable reels. The reels rang like bells, and the Veil turned its head at the noise.
+The woman's face changed then. The smile stayed, but the skin around it went the colour of wet paper. Her hand moved under the desk, and the copper bar came up in it, short and heavy.
 
-* * *
+Eden spoke the name of **[Exa]** into his own shadow.
 
-Eden looked down at the floor.
+The black lance rose out of the dark in one beat. It was matte black, about as long as his arm, with a dull grey iron ring at the end and a thin gold line round the rim. He tapped the ring once.
 
-Under the board, the shadow of the cut cables lay black, like oil in a bowl. It did not move with the lamp. It only waited.
+Two tall black wings opened from the shaft. Each was a curved, pointed plate shaped like a leaf, taller than Eden, with a cracked gold grain in the black. They swung forward and met in front of him as one pointed oval, covering him from boots to above his head. The lance shaft rose behind the oval. A hum ran through the plates. It was not a shield. It was a door that could stand.
 
-Eden spoke one word, quietly.
+The Veil drove the bar at the oval. Eden blocked it with the wings. The bar struck the black plates and rang like a bell. He stepped left. She swung again. He stepped right, and the bar hit the desk instead of the plates. Wood cracked. The gold grain caught the lamp light and held it.
 
-"Open."
+She struck the lamp with the bar. The glass rang. Eden knocked the receiver off the hook with the lance butt. Voices poured out of the board and ran around the room. He shut them out with one turn of the wings. The copper bar came down again. He parried it with the shaft and pushed her back a step.
 
-The shadow under the board rose into a shape the size of a dining table. Then it was a hole, a black opening in the floor with no bottom that Eden could see.
+She lunged round the desk. Eden pushed off his back foot and caught the edge of the board with his left hand. The board slid six inches. A stack of cards fell. She grabbed for the lamp cord. Eden pulled it first. The lamp swung, and the cables' shadows slid across the board.
 
-**[Vacuss Door]** The black opening breathed cold air up into the room.
+He cut a **[Vacuss Door]** into the square of shadow on the floor, a black opening. The Veil struck the board with her palm. Eden caught her wrist and pushed it back. The voices snapped off one by one. The girl stopped laughing. The man stopped saying he was on his way. The dead teacher said half a name and went quiet.
 
-The Veil stopped. For the first time, its grey eyes showed something like doubt.
+The Veil kicked the desk over. Eden jumped the fallen wood. She thrust the bar at his throat. He parried with the lance shaft and hit her wrist. The bar dropped and rolled under the switchboard. She ran at the lamp again. He caught her coat with the lance butt and pulled. The cloth tore. She fell against the board and knocked seven plugs loose.
 
-"Oh," it said, in a dozen voices. "Oh, you naughty boy."
+Sparks jumped from the plugs. Eden dodged the first live cable. The second hit the plate and snapped back. She threw a fistful of copper plugs at his face. He blocked three with the wings. One hit his shoulder and fell to the floor. He kicked it away and drove the lance butt into the floor. The shadow under him deepened.
 
-It turned, and it ran for the lamp.
+She drove the bar into the board again. Eden hit the floor and rolled under the desk. The bar struck the copper and threw sparks over him. He kicked out. His boot caught her knee. She fell back against the wall. He jumped up and pushed the desk into her path.
 
-* * *
+Eden pulled the cord a second time. The lamp swung wide. The cables' shadows slid into the opening and took her arms with them. Her hands stopped in the air. The grey coat hung still. She grabbed the cord with both hands. Eden pulled her arm down and shut his grip on her sleeve. The lamp swung again. She swung her fist at his helm. He blocked it with the lance shaft and knocked her hand away. The cord slipped from her fingers. He shut the black opening with a tap of the lance butt, and the voices did not come back.
 
-The Veil reached the desk in two long strides. Its hand closed on the lamp cord.
+Eden tapped the ring. The wings folded flat into the lance.
 
-Eden moved at the same moment. He was too late by one step.
+He called **[Inead]**.
 
-"**[Umra]**," he said.
+A line of gold light opened beside his hand and became a blade of small swarming motes with a plain grey grip. It was the brightest thing in the room against the black plate. It hummed once, low, in the dark.
 
-The word went out of his mouth like a stone into water. Then the armor was on him.
+" You cannot end a call," the Veil said. The three voices were gone now. Only hers was left, and it sounded tired. " Someone always picks up."
 
-It came all at once. There was one flash of black light and one hard sound, like a door slammed in a stone hall. The black plates locked over his arms, his chest and his legs. A gold line ran along every seam. A white thread crossed the place where a face should be. A black cloak dropped onto his shoulders.
+" Not tonight."
 
-The Veil swung the copper bar with both hands. It struck the armor on his left arm with a clang that rang up the cables.
+" The girl is safe," she said. " You can leave her voice here and take yours home."
 
-Eden stayed on his feet. His left arm went cold. A chill crept from the plates into his fingers, and it stayed there.
+" Where is the girl?"
 
-"Hello, dear," said the Veil, and it laughed in ten voices. "Does that hurt?"
+" In the dark, where her mother is."
 
-It swung again. Eden stepped inside the arc and raised his right hand.
+" Her mother is dead."
 
-"**[Exa]**," he said.
+" Then she will be glad to hear it." The face on the grey coat smiled again. " You speak as if a name stops when a person dies."
 
-* * *
+" I speak as if a voice can be copied."
 
-The shadow beside him rose out of the dark.
+The Veil's hand went still on the edge of the desk. For the first time, she looked at him as if he were a person and not a caller. " You have listened to too many dead people."
 
-It came up from his own shadow on the floor, the way water rises through a crack. A long lance came with it. The shaft was black, and the iron ring at its base had a gold line round its rim.
+" One," Eden said. " Mine."
 
-Eden took the lance in his right hand.
+The face turned toward him at last. The skin went grey and fell in strips, and the body under it stood up on its own. It was thin, made of wire and grey dust, with the shape of a person folded into it.
 
-Then the lance opened.
+She hit the board with her open hand. The lights flickered. Eden caught her arm and pushed her against the desk. She swung her other hand. He blocked it with the gold blade and cut the sleeve. The coat tore and hung from one shoulder.
 
-Two black wings swung out from the shaft. They were layered plates with a gold grain, and they were taller than he was. They swept forward and met in front of him, one pointed oval from his boots to above his head.
+Eden cut once. The gold blade went through the grey body and came out the other side. The body fell apart in a heap of wire. Gold light passed through the grey dust. Under the cut, the skin showed as grey dust and old copper wire. The thing that had worn the supervisor's face made a sound like a drawer closing. One last voice came out, small and far away.
 
-The copper bar hit the point where the wings met. The impact ran up the shaft, and the whole shape shook once. The bar bounced off, and the Veil's arm jerked back.
+" You smell of the deep dark."
 
-"Oh, that is not fair," said the Veil, in a child's voice.
+Then the lamp swung alone.
 
-Eden thrust the lance low, at its knee. The point struck the grey coat and slid off the cloth. The Veil stepped back and laughed, and its supervisor's glasses slid down its nose.
+The board kept its hum for a moment after the voices stopped. Eden waited until the hum was gone before he moved. The room had no sound left in it but the cord knocking once against the glass.
 
-It came in again. Eden turned on his heel and drove the shaft into its ribs, and the Veil doubled over and coughed up a voice that was not its own.
+Eden stood still and counted. Six windows. Seven cables. One body going grey on the floor. The cold of the black plate had reached his fingers. He let it stay; warmth would come later, and there was no time now.
 
-The Veil drew back two steps. Then it came in from the right, quick and low, with the bar swinging for Eden's knees. Eden shifted the lance across his body and blocked the bar with the shaft. The impact jarred his wrists, and he pushed the Veil's arm wide with a hard twist. It stumbled, and its glasses fell off its nose and cracked on the floor.
+A door at the end of the room opened. Vesk stepped in with a hand on his own weapon. Vesk was the guard who took the night reports, and Eden knew him by his step on the stairs.
 
-The Veil stepped on them without looking down. Its grey eyes followed Eden's every move. It circled left, slow and patient, and the copper bar hummed through the air in a short arc.
+" Clean?" Vesk asked.
 
-Eden tapped the ring at the base of the lance once with his thumb.
+" Clean," Eden said. " Three tones, not four."
 
-The wings folded back along the shaft at once. They were a lance again, cold in his hand.
+Vesk looked at the switchboard. The mana orb above the desk gave three low notes and a faint fourth that only Eden seemed to hear. Vesk wrote something on his board. He did not ask about the gold light, and he did not look too long at the black plate.
 
-* * *
+" She called four names tonight," Vesk said. " We have one girl back at the gate and three still out."
 
-The Veil gave him no time to recover.
+" The call list is on the desk."
 
-It ran at him from the side, bar raised high. Eden stepped aside, reached out with his armored left hand and caught the copper bar by its middle. He pulled. The Veil pulled back, and for one breath they both leaned on the bar, neither one giving.
+" I will take it."
 
-Then Eden let go. The Veil staggered back with the bar still in its hand, and its own swing struck the switchboard with a crack. A dozen sockets sprayed sparks.
+" Take the note too." Eden pointed with his eyes, not his hand. " It is sealed."
 
-It grabbed the lamp cord and pulled. The cord swung, and the lamp swung above the desk. A yellow circle slid across the walls, the board and the floor. Shadows jumped and fled and came back.
+Vesk picked up the note and read the mark without opening it. " Ysolde," he said. " Then it goes upstairs, not in my file." He put it in his coat. " You were never here."
 
-The voices came from everywhere. They came from the corridor and the stairs. They came from the windows, the glass shelf and the cracked clock on the wall.
+" I was never here."
 
-"Eden," said his own mother, quietly, from the dark behind the board. "Come home."
+Vesk looked at the grey dust on the floor, then at the desk. " She said the deep dark to you?"
 
-Eden stepped toward the board. The Veil stepped with him, and the copper bar cracked against the brass sockets. A cable whipped loose and lashed across his shoulder. He pushed off the board and slid along the wall.
+" She did."
 
-His left hand was numb to the wrist. He kept the lance up. The light kept moving.
+" They all say that at the end." Vesk wrote it down. " The old ones say it when the body goes. I have heard it twice."
 
-The Veil stood in the swinging light, close to him. Its face changed as it moved. It was the supervisor, then a boy, then a woman with a torn collar, then the supervisor again.
+" What does it mean?"
 
-"Stay still, dear," it said. "It will be quicker."
+" Nothing I can put in a report." He shut his board. " If you work out what it means, put it in yours."
 
-The lamp swung down toward the floor. Eden was pinned between the cold wall and the shadow of the cables.
+Eden did not answer. He had heard the phrase in the dream voice once, years ago, and had never written it down. The two sayings sat together in his mind without joining. He let them stay apart.
 
-The copper bar came up for the last time.
+Eden let the black plate go. One beat, and the plates sank back into his shadow. The lance and the gold light went with them. The room was ordinary again: a lamp, a desk, a board of copper, and grey dust on the floor. The cold left his fingers slowly. He kept his hands still while it went.
 
-Eden kicked a coil of cord across the floor. It slid under the Veil's feet, and the Veil stumbled and swung the bar wide. Eden pushed off the wall and lunged, and the lance's point caught the Veil's wrist and knocked the copper bar away.
+The call list lay flat under the receiver. He had read it without touching it. Eleven names from Year 5, written in the supervisor's neat hand. One was circled twice.
 
-The Veil came on. It stepped in close and swung its free hand at Eden's face. Eden ducked, and the blow hit the wall above him and cracked the plaster. He drove his shoulder into the Veil's chest and shoved it back, hard, until it struck the desk and the lamp rocked on its cord. The Veil slid off the desk edge and fell to one knee, then rose again, slow and patient.
+Eden knew the name. Rowan Tallis.
 
-* * *
+Eden took the pencil from the desk and wrote a single number on the margin: the hour of the call. Then he put the pencil back beside the receiver, exactly where it had been. The Vigil left no paper behind.
 
-Eden threw himself to the right.
+The sealed note said one line: the secret report form was due, and the number was 13-B. Eden had read it before he came. He did not need to read it again.
 
-The Veil bent, snatched the copper bar up from the floor, and swung it. The bar struck the wall where he had been. Plaster burst out in a white cloud. He rolled across the cut wire and came up on one knee with the lance in both hands.
+" You saw the list?" Vesk said.
 
-The Veil turned toward him. It stepped over the black opening without looking down.
+" I saw one name."
 
-Eden looked at the lamp. Then he looked at the cord above it.
+" Circled?"
 
-He let go of the lance with his right hand. The shadow took it back down into the floor.
+" Twice."
 
-He reached up and pulled the cord with all his strength.
+" Tallis is in my year," Eden said.
 
-The lamp came down hard on its cord and swung across the room in a wide, fast arc. Its light went over the switchboard, over the cut wire, over the floor.
+" I know." Vesk kept his voice low. " That is why I did not write it in my file."
 
-The shadows of the cables sprang up in long black bars across the wall. They slid. Every bar ran straight toward the black opening in the floor.
+" Who else knows?"
 
-The shadows went into the opening like water into a drain.
+" Nobody. The list goes in the safe at the top of the stairs. You saw one name; I saw a circle." He shut the board under his arm. " You did not see either."
 
-The voices broke apart. One by one, each dead voice lost its place. The woman stopped in the middle of a word. The boy did not finish his name. The man who sounded like he was drowning went under, and did not come back up.
+" I saw one name."
 
-The Veil stopped in the middle of the room, and its face came apart in the light.
+Vesk's mouth shut. He wrote again on his board and turned toward the stairs. Eden followed him out into the street, where the truck stood in the same shadow and the lamp over the door still burned. The air smelled of wet stone and hot copper. The wet road held the lamp light in long strips. Eden counted the strips as far as the corner, then stopped counting, because Vesk was watching his hands.
 
-"No," it said, in every voice at once. "No, no, no."
-
-* * *
-
-**[Inead]** Eden knew the name of the blade from the Vault, and he said it quietly.
-
-Gold light opened beside his right hand. It was a line of light, bright enough to hurt. The line became a blade of gold motes that swarmed and turned. The grip was grey. The blade hummed one note in the dark.
-
-Eden stood up and stepped in. The Veil turned toward him, raised the copper bar, and swung it down hard and fast. Eden pushed the bar aside with the blade, slid under its arm, and cut once, from the shoulder down to the desk.
-
-The gold light went through the Veil like a lamp through glass. Its skin went clear for one breath. Under the glass there was a grey body, dry, like old paper that someone had soaked and dried again.
-
-The Veil made a sound like a cable snapping. Its knees folded, and it fell across the desk. The lamp swung once more and went still.
-
-Eden stepped back from the desk. He pulled the lance from the shadow, and he turned slowly toward the door.
-
-Then it was silent.
-
-* * *
-
-The room was quiet. The rain went on against the windows.
-
-A shape stood in the doorway. It was made of shadow, with eyes like the ember of a lantern. It stayed in the doorway.
-
-"Three tones," said Vesk, one of the Twelve Pillars of the Vigil, whom Eden knew well, in a flat, dry voice. "Not four."
-
-Eden kept his eyes on the desk, not the doorway.
-
-A brass mana orb sat beside the telephone. As the Veil died, the orb gave three tones, one after another. Then a faint fourth came, so faint that only Eden heard it.
-
-"It was a Veil," Eden said.
-
-"It was a Veil," Vesk agreed. "Wearing a dead man's coat and a living woman's name. Clean work. No witness, no noise on the street."
-
-"You heard the fourth tone," Eden said.
-
-"I heard three. You heard four. Write down which of us was wrong."
-
-Its ember eyes stayed on the open black opening in the floor.
-
-"You may keep the coat. I do not want it."
-
-Eden tapped the ring on the lance. The gold line on his armor faded. The black plates went back into the shadow the same way they had come, and the cold went with them, slowly, out of his fingers.
-
-The Veil lay across the desk in the lamplight. Its supervisor's face had gone. Only grey skin was left.
-
-Before Eden could move, the last voice came from the grey body. It was very faint.
-
-"You smell of the deep dark," it said.
-
-Then it was silent.
-
-* * *
-
-Eden went to the desk.
-
-The telephone's cord was cut. Beside it, the exchange's call list lay open under the lamp. It was a printed sheet, with names in neat rows and a number beside each one.
-
-Halfway down, a block of names was printed in bold type. They were all Hallowcrest Year Five families.
-
-One name had a ring drawn round it in pencil.
-
-The name was Rowan.
-
-Under the list, folded once, lay a note on heavy paper. A crown was stamped in one corner. It was written in a tired hand.
-
-*The Vigil will need Form 13-B for this exchange. Sealed. Filed by morning. No copies. Y.L.*
-
-Eden read it twice. Then he folded it back the way it had been, and he turned off the lamp.
+Behind them, the exchange's telephone rang once, with no voice at all.

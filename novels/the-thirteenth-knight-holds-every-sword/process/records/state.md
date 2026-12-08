@@ -1,14 +1,14 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
 
-## After ch 13 (Thu 19 Nov, noon) [arc 1]
-- Eden: heard sealed statements; ate with Felix/Lysette on boathouse wall.
-- Ysolde: has sealed statements (grey coat, police truck, third moved after lamp out); no public copy.
-- Ione Marsh/Tomas Vell: gave signed statements; safe but shaken.
-- Felix: gave middle name Perrin to Eden.
-- Lysette: filed statements; brought Eden/Felix lunches.
-- Third missing student: confirmed moved south after lamp out in police truck.
-- Open: trace truck/pass/seal route; grey-coat man; find third student before Ball.
+## After ch 14 (Fri 20 Nov, morning) [arc 1]
+- Ione Marsh/Tomas Vell: in infirmary, recovering; Ione confirmed boat-store grey-coat man was not Strent.
+- Eden: froze at Liora's lullaby from Strent; told Ysolde Strent knew the song.
+- Ysolde: took wrong family-leave letters into Committee file; kept no public note.
+- Lysette: filed letters/statements; register credits Committee for find.
+- Strent: delivered wrong leave letters, hummed lullaby, named Thornmere, left.
+- Third missing student: still missing, marked "on leave".
+- Open: third student location; Strent's source/intent; other grey-coat man; Thornmere link.
 
 ## Next
-- Ch 14 Fri 20 Nov: R1 appearance map/check; third-year messenger canteen worker late; Seraphine asks Eden if he will save her.
+- Ch 15 Sat 21 Nov: Crown Police route pass for fake transfer; stamp copied from old pass.

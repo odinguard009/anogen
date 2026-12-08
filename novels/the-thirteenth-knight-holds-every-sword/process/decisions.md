@@ -572,3 +572,7 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 ## 2026-12-08 arc 1 redesign: batch D (partial, ch 28-50)
 - Only targeted edits so far: ch 28 roadblock paid through the car route known only to the Ball's Committee copy (the ch 18 leak); ch 41 Piers Lund's brass button and school-shoe print (the tunnel is warm); ch 50 Piers Lund found alive in the Mawgate cellars.
 - NOT done: the rest of ch 28-50 is still the old rows and needs a full rewrite against a checklist. Piers Lund's thread is not yet in ch 45-49.
+
+## 2026-12-08 arc 2 dependency check (partial)
+- Checked arc-2 ch 51, 57, 62, 88, 93 against arc-1 ch 50 end state: Harrow's dying words, Eden back at rank 8, Lysette's Witness gap where Eden stood, Thessa lent in ch 47, and the mana orb tones. All consistent with the current arc-1 plan.
+- Not yet checked: arc-2 ch 52-56, 58-61, 63-87 and the arc 3-18 chains. The check is NOT complete.

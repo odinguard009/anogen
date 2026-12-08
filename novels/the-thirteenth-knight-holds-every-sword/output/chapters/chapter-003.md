@@ -6,11 +6,11 @@ The building was three times the size of the school switchroom. Its cable room r
 
 A girl from Year 4 had gone missing from the academy gate at sunset. She had told a friend that her mother had rung the exchange and told her to come. Her mother had been dead for two years. The note had gone to Ysolde, whom Eden knew from his orders, and she had sent him.
 
-" End it silent," Ysolde had said, standing in the lower hall with her gloves on. " No alarm, no crowd, no paper left on the desk."
+"End it silent," Ysolde had said, standing in the lower hall with her gloves on. "No alarm, no crowd, no paper left on the desk."
 
-" No paper," Eden had said.
+"No paper," Eden had said. The night's report would go into the sealed Form 13-B file, and no one would read it but Ysolde.
 
-" And no one hears your voice in that room but the thing you came for."
+"And no one hears your voice in that room but the thing you came for."
 
 That was why he had come before the bell and parked the truck where its shadow covered the door. The girl at the gate had said the voice on the telephone was her mother's. It had known the name of her old nurse. It had known the colour of a ribbon she had lost. A person could guess a colour. A person could not speak in three voices at once.
 
@@ -20,43 +20,43 @@ One flash. One hard sound. Black plate covered him from boots to helm in a singl
 
 The front room was empty at first glance. A switchboard wall filled one side, twelve steps of copper and glass, with a square shadow on the floor. Two desks stood in front of it. The night supervisor sat behind the second desk in a grey coat, with a badge pinned over her heart. Her hands were folded. They did not move when she spoke.
 
-" Hello, dear," she said. Her voice was warm and kind. It was also three voices at once: a man, a child, and an old woman.
+"Hello, dear," she said. Her voice was warm and kind. It was also three voices at once: a man, a child, and an old woman.
 
 A Veil is a Hushborn that wears a dead person's face. Eden knew the word from his first year. He had seen four of them. He did not look at the face now. He looked at the hands. They were too still.
 
-" The line is closed," she said. " You should not be here."
+"The line is closed," she said. "You should not be here."
 
-" My mother rang," Eden said. " She said to come to the exchange."
+"My mother rang," Eden said. "She said to come to the exchange."
 
-" Your mother is dead."
+"Your mother is dead."
 
-" Yes."
+"Yes."
 
-The woman smiled with a mouth that did not move the skin under her eyes. " Then why did you come?"
+The woman smiled with a mouth that did not move the skin under her eyes. "Then why did you come?"
 
-" To hear the call again."
+"To hear the call again."
 
-" It was a kind call." She tilted her head. " She said she was cold. She said the Lantern Ball was not the same without you."
+"It was a kind call." She tilted her head. "She said she was cold. She said the Lantern Ball was not the same without you."
 
 Eden had never told anyone about the ball. He counted the cables instead. Seven hung loose from the board. One reached for the lamp cord above the desk.
 
 The telephone on the desk rang. The Veil picked it up and held the receiver out, as if offering it to him.
 
-" Listen," she said.
+"Listen," she said.
 
 Eden heard a voice he knew. It was a teacher from Hallowcrest, calling for a student by name. Then another voice, a girl laughing. Then a man saying he was on his way. The voices came from the copper, but they were not in the copper. They were in the room, in the corners, moving toward the light.
 
-" Your mother rang," the dead voices said together. " Come to the exchange."
+"Your mother rang," the dead voices said together. "Come to the exchange."
 
-" She did not say that," Eden said.
+"She did not say that," Eden said.
 
-" Everyone says what you want to hear." The Veil put the receiver down. " Do you want her to say it again?"
+"Everyone says what you want to hear." The Veil put the receiver down. "Do you want her to say it again?"
 
-" No."
+"No."
 
-" You came all this way."
+"You came all this way."
 
-" I came to end the call."
+"I came to end the call."
 
 The woman's face changed then. The smile stayed, but the skin around it went the colour of wet paper. Her hand moved under the desk, and the copper bar came up in it, short and heavy.
 
@@ -72,7 +72,7 @@ She struck the lamp with the bar. The glass rang. Eden knocked the receiver off 
 
 She lunged round the desk. Eden pushed off his back foot and caught the edge of the board with his left hand. The board slid six inches. A stack of cards fell. She grabbed for the lamp cord. Eden pulled it first. The lamp swung, and the cables' shadows slid across the board.
 
-He cut a **[Vacuss Door]** into the square of shadow on the floor, a black opening. The Veil struck the board with her palm. Eden caught her wrist and pushed it back. The voices snapped off one by one. The girl stopped laughing. The man stopped saying he was on his way. The dead teacher said half a name and went quiet.
+He cut a black opening into the square of shadow on the floor: **[Vacuss Door]**. The Veil struck the board with her palm. Eden caught her wrist and pushed it back. The voices snapped off one by one. The girl stopped laughing. The man stopped saying he was on his way. The dead teacher said half a name and went quiet.
 
 The Veil kicked the desk over. Eden jumped the fallen wood. She thrust the bar at his throat. He parried with the lance shaft and hit her wrist. The bar dropped and rolled under the switchboard. She ran at the lamp again. He caught her coat with the lance butt and pulled. The cloth tore. She fell against the board and knocked seven plugs loose.
 
@@ -88,25 +88,25 @@ He called **[Inead]**.
 
 A line of gold light opened beside his hand and became a blade of small swarming motes with a plain grey grip. It was the brightest thing in the room against the black plate. It hummed once, low, in the dark.
 
-" You cannot end a call," the Veil said. The three voices were gone now. Only hers was left, and it sounded tired. " Someone always picks up."
+"You cannot end a call," the Veil said. The three voices were gone now. Only hers was left, and it sounded tired. "Someone always picks up."
 
-" Not tonight."
+"Not tonight."
 
-" The girl is safe," she said. " You can leave her voice here and take yours home."
+"The girl is safe," she said. "You can leave her voice here and take yours home."
 
-" Where is the girl?"
+"Where is the girl?"
 
-" In the dark, where her mother is."
+"In the dark, where her mother is."
 
-" Her mother is dead."
+"Her mother is dead."
 
-" Then she will be glad to hear it." The face on the grey coat smiled again. " You speak as if a name stops when a person dies."
+"Then she will be glad to hear it." The face on the grey coat smiled again. "You speak as if a name stops when a person dies."
 
-" I speak as if a voice can be copied."
+"I speak as if a voice can be copied."
 
-The Veil's hand went still on the edge of the desk. For the first time, she looked at him as if he were a person and not a caller. " You have listened to too many dead people."
+The Veil's hand went still on the edge of the desk. For the first time, she looked at him as if he were a person and not a caller. "You have listened to too many dead people."
 
-" One," Eden said. " Mine."
+"One," Eden said. "Mine."
 
 The face turned toward him at last. The skin went grey and fell in strips, and the body under it stood up on its own. It was thin, made of wire and grey dust, with the shape of a person folded into it.
 
@@ -114,7 +114,7 @@ She hit the board with her open hand. The lights flickered. Eden caught her arm 
 
 Eden cut once. The gold blade went through the grey body and came out the other side. The body fell apart in a heap of wire. Gold light passed through the grey dust. Under the cut, the skin showed as grey dust and old copper wire. The thing that had worn the supervisor's face made a sound like a drawer closing. One last voice came out, small and far away.
 
-" You smell of the deep dark."
+"You smell of the deep dark."
 
 Then the lamp swung alone.
 
@@ -124,33 +124,33 @@ Eden stood still and counted. Six windows. Seven cables. One body going grey on 
 
 A door at the end of the room opened. Vesk stepped in with a hand on his own weapon. Vesk was the guard who took the night reports, and Eden knew him by his step on the stairs.
 
-" Clean?" Vesk asked.
+"Clean?" Vesk asked.
 
-" Clean," Eden said. " Three tones, not four."
+"Clean," Eden said. "Three tones, not four."
 
 Vesk looked at the switchboard. The mana orb above the desk gave three low notes and a faint fourth that only Eden seemed to hear. Vesk wrote something on his board. He did not ask about the gold light, and he did not look too long at the black plate.
 
-" She called four names tonight," Vesk said. " We have one girl back at the gate and three still out."
+"She called four names tonight," Vesk said. "We have one girl back at the gate and three still out."
 
-" The call list is on the desk."
+"The call list is on the desk."
 
-" I will take it."
+"I will take it."
 
-" Take the note too." Eden pointed with his eyes, not his hand. " It is sealed."
+"Take the note too." Eden pointed with his eyes, not his hand. "It is sealed."
 
-Vesk picked up the note and read the mark without opening it. " Ysolde," he said. " Then it goes upstairs, not in my file." He put it in his coat. " You were never here."
+Vesk picked up the note and read the mark without opening it. "Ysolde," he said. "Then it goes upstairs, not in my file." He put it in his coat. "You were never here."
 
-" I was never here."
+"I was never here."
 
-Vesk looked at the grey dust on the floor, then at the desk. " She said the deep dark to you?"
+Vesk looked at the grey dust on the floor, then at the desk. "She said the deep dark to you?"
 
-" She did."
+"She did."
 
-" They all say that at the end." Vesk wrote it down. " The old ones say it when the body goes. I have heard it twice."
+"They all say that at the end." Vesk wrote it down. "The old ones say it when the body goes. I have heard it twice."
 
-" What does it mean?"
+"What does it mean?"
 
-" Nothing I can put in a report." He shut his board. " If you work out what it means, put it in yours."
+"Nothing I can put in a report." He shut his board. "If you work out what it means, put it in yours."
 
 Eden did not answer. He had heard the phrase in the dream voice once, years ago, and had never written it down. The two sayings sat together in his mind without joining. He let them stay apart.
 
@@ -164,23 +164,23 @@ Eden took the pencil from the desk and wrote a single number on the margin: the 
 
 The sealed note said one line: the secret report form was due, and the number was 13-B. Eden had read it before he came. He did not need to read it again.
 
-" You saw the list?" Vesk said.
+"You saw the list?" Vesk said.
 
-" I saw one name."
+"I saw one name."
 
-" Circled?"
+"Circled?"
 
-" Twice."
+"Twice."
 
-" Tallis is in my year," Eden said.
+"Tallis is in my year," Eden said.
 
-" I know." Vesk kept his voice low. " That is why I did not write it in my file."
+"I know." Vesk kept his voice low. "That is why I did not write it in my file."
 
-" Who else knows?"
+"Who else knows?"
 
-" Nobody. The list goes in the safe at the top of the stairs. You saw one name; I saw a circle." He shut the board under his arm. " You did not see either."
+"Nobody. The list goes in the safe at the top of the stairs. You saw one name; I saw a circle." He shut the board under his arm. "You did not see either."
 
-" I saw one name."
+"I saw one name."
 
 Vesk's mouth shut. He wrote again on his board and turned toward the stairs. Eden followed him out into the street, where the truck stood in the same shadow and the lamp over the door still burned. The air smelled of wet stone and hot copper. The wet road held the lamp light in long strips. Eden counted the strips as far as the corner, then stopped counting, because Vesk was watching his hands.
 

@@ -244,7 +244,8 @@ NATURAL: Seraphine: "My hat is missing a button." Felix: "It has never had one. 
 FORCED: The Duke bellowed a ballad about a nap, and the whole staff applauded, and Greta laughed until she cried.
 NATURAL: The Duke began to sing. Greta put the ladle down on the table, very hard, and the song stopped halfway through a line.
 
-- ch 3 first use [Vacuss Door]: Eden says one word ("Open.") and the cut-cable shadow under the board becomes a black opening in the floor that breathes cold air. Reader sees: a hole with no bottom.
-- ch 3 first use [Umra]: "Umra," one flash of black light, one hard sound; black plates over arms, chest, legs; gold seams; white thread where the face would be; cloak. Cost: Chill in the left hand (Umra has no Tolls).
-- ch 3 first use [Exa]: the lance rises from his own shadow; two black wings meet in one pointed oval in front of him; one tap on the ring folds them back. Never a shield, never a case.
-- ch 3 first use [Inead]: "Inead" is said; a line of gold light becomes a blade of gold motes; one cut shows the Veil's grey body under its glass skin.
+
+- ch 3 first use **[Umra]**: "One flash. One hard sound." Black plate covers him from boots to helm in one beat; gold seam; white thread where a face should be; the air goes cold and quiet.
+- ch 3 first use **[Exa]**: Eden speaks the name into his own shadow; the lance rises; the wings meet in front of him as a shield-like door ("It was not a shield. It was a door that could stand.").
+- ch 3 first use **[Inead]**: a gold line opens beside his hand as a blade of small motes; plain grey grip; it hums once.
+- ch 3 first use **[Vacuss Door]**: a black opening cut into the cable shadow on the floor; it breathes cold air up into the room.

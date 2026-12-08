@@ -617,3 +617,6 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - Plant table moved to match rows: Perrin ch 13 (was 12); Lysette's Witness door-gap ch 12 (was 13); thirteen voices ch 22 (was 23); Bertram's boots ch 29 (was 28).
 - Owner beats added into chapter rows (world field): ch 4 Rill; ch 6 Oris band and Mora cap; ch 7 second supplier; ch 8 Form 13-B stamp; ch 11 Nera scope and feather (Murk held to ch 24); ch 16 Kest line; ch 28 Garr dent and bell; ch 29 Bertram boots and mother line; ch 40 Nyn card and Iri orbs; ch 50 dark figures holding the nest.
 - Still open: a full keyword check of owner-table rows 19-50 and the reveal-rung tags (C1/C2/S1/T1-2/E) against rows; arcs 10-18 keyword script.
+
+## 2026-12-08 reveal rungs restored in rows (consistency with arc 2)
+- ch 12 washed-out square (C1/C2 H); ch 21 Hollen name in the register (C1); ch 25 Seraphine's hand stops shaking (S1 E); ch 27 year 110 read twice and the apple tree for eleven seconds (C1/C2 E). These are the rungs arc 2+ reads as set up.

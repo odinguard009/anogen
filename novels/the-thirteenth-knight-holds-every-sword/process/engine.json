@@ -46,8 +46,8 @@
     "stop_reason": ""
   },
   "hold": {
-    "active": true,
-    "reason": "Owner order: pause production; canon audit ch 1-40 first"
+    "active": false,
+    "reason": ""
   },
   "quality_gate": {
     "strict": true,

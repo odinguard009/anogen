@@ -1,11 +1,12 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
 
-## After ch 21 (Tue 8 Dec) [arc 1]
-- Lysette: no escort named; emotionally guarded; revealed locket/Corentin court-dance wound to Eden; decided to attend Ball anyway.
-- Eden: declined Seraphine's escort ask; witnessed Lysette's erased name and roof confession.
-- Seraphine: escort card filed as evidence by Lysette (comic).
-- Open: Ball approaching; Rowan target; leaked guest list/supplier trail; Piers Lund missing; Lysette's family wound (Corentin/Black Thirteen) unresolved.
+## After ch 22 (Wed 9 Dec, night) [arc 1]
+- Eden: wounded lightly (coat cut/burned shoulder feel), recovered enemy plan map.
+- Vesk/Mirelle/Gorrath: supported ice-house raid; children/civilians evacuated from side cellar.
+- Enemy plan: Ball column marks Rowan; south gate camp opens after Ball while Vigil is in atrium; third name already at wall is Piers Lund.
+- Evidence: dying Ember leader showed grey-vein graft; Veil grey dust present.
+- Open: stop Ball-night move on Rowan; south-gate camp plan; find/confirm Piers Lund status; supplier/leak chains.
 
 ## Next
-- Ch 22 Wed 9 Dec: continue pre-Ball thread (per arc 1 outline).
+- Ch 23 Thu 10 Dec: act on recovered plan (per arc 1 outline).

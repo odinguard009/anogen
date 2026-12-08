@@ -581,3 +581,8 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - Reverted the htype-only relabelling of ch 28-50. Changing the htype field without rewriting the hook text is cosmetic and breaks the writer's 100-word rule. The htype rotation for ch 28-50 is NOT fixed. The validator only checks ch 1-3, so it does not catch this.
 - Piers Lund thread: ch 41 (brass button, school-shoe print), ch 48 (a Year 5 voice in the cellars the squad cannot reach), ch 50 (found alive). Ch 49 is not changed.
 - Batch D is not rewritten. Ch 28-50 still hold the old rows; the htype rotation there is wrong; the stale-beat list is not applied. Open: the full rewrite, the arc 2-18 ledger in plot-audit.md, and advisor review of C v2 and D.
+
+## 2026-12-08 htype rule: text vs enforcement
+- The arc-1 header said the writer "never uses the same type as the last 3 chapters". validate.py enforces only "no run of 4 same types in a row" and one of four values. Taken literally with four types, the header rule forces a fixed cycle of four and cannot be met while keeping the hooks honest.
+- Decision: the header now states the enforced rule. The owner may tighten it; that is a rule change and should be ordered, not assumed.
+- ch 28 (reveal, Greta's ladle), ch 33 (question, "Did she tell you about the cold?"), ch 34 (reveal, Eden's shadow lags), ch 35 (threat, the form shakes) got hook text that matches their htype. ch 36 stays reveal.

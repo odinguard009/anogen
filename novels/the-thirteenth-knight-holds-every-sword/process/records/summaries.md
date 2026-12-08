@@ -170,3 +170,7 @@ hook: question | open: is Piers Lund below? school-shoe print deeper; warm Mawga
 ## Ch 42 - Thirteen Tents
 Fri 22 Jan. Lysette runs early roll-call raid; Gorrath/Vesk cover Eden's absence with thirteen "present" voices from tents. Lysette nearly catches trick but is too tired. Snowball war breaks out; Seraphine hits Felix's rifle case and calls it fair. Rowan and Clara share blanket by fire barrel. Lysette asks Eden where he goes at night; Eden says "The roof" (no roof). She lets it go.
 hook: reversal | open: Lysette still suspicious of Eden's nights; tunnel/watch issue unresolved | debts: oil+seal hoods from groundskeeper store (due ch45) | knows: Lysette suspects Eden's night absences; Eden knows Gorrath/Vesk can cover roll call | first-use: none
+
+## Ch 43 - Cold Watch
+Sat 23 Jan. Night watch before storm with Eden, Rowan, Clara, Felix. Clara heals frozen cadet Tomas (frostbite) but hides the greater cost. Rowan fusses (sock "medicine"). Clara admits she knows Rowan won't look at her and says she's fine; Eden says "That's not fine." Felix walks oil lines alone and returns with nothing to say. Eden sees groundskeeper's shadow: no white breath in cold.
+hook: reveal | open: groundskeeper Veil suspicion stronger; Clara healing cost escalating; Felix saw something on oil lines | debts: oil+seal hoods from groundskeeper store (due ch45); Clara cost escalates (planted ch12) | knows: Eden suspects groundskeeper is not normal (no breath); Clara told Eden about Rowan; Felix withholding oil-line info | first-use: none

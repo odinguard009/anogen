@@ -60,7 +60,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Signature.** **[Osk]** (one silent rifle shot down a path he hears; ch 44). The Thessa Rush (ch 47) is a team move, not a label.
 - **Unbind.** **[Unbind: Vant]**, first unlock chapter 238. Chant: "Path seen. Breath still. Vant." Base limit 4 minutes (grows with training). Conviction: he goes where needed and says so. Effect: Trail shows every path through a city/field; Murk and [Nera] act as one. Visible sign: chant, green-eyed stillness. No permanent price. Plants: 150, 220.
 - **Spirit.** **[Murk]**, shadow mechanical panther. Modes: (1) carries [Nera] inside its shadow; (2) low sleek vehicle for night escapes; (3) silent armor layer of dark plate. Sense: the path of a moving figure heard through a wall (the trail). Aid: silence.
-- **First on page.** ch 2 (his "Eaten today?"); [Nera] on his back in ch 8; the panther [Murk] steps out of a wall's shadow in ch 11 (carry-call). Hidden line: Trail depth, ch 238.
+- **First on page.** ch 2 (his "Eaten today?"); [Nera] on his back in ch 8; the panther [Murk] steps out of a shadow under the chandelier in ch 24 (carry-call). Hidden line: Trail depth, ch 238.
 
 ### Clara Belmont
 - **Class and job.** Registered: Mender; Field Healer (systems.md section 11). True reading: same; hidden line wakes ch 480 (Myrrhen).

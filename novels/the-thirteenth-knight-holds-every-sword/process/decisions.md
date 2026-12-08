@@ -558,3 +558,13 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - Recall Step first use moved to ch 5 (lantern swing replay).
 - Open debuts (not yet placed): Shadow Swing (old ch 16) and [Kest] (old ch 16). Batch C must give each a new home before the arc is final.
 - Open: Felix's gauge beat from old ch 11 (chest tight, loose on a rifle shot) is dropped in batch B; restore it in a later Felix scene.
+
+## 2026-12-08 arc 1 redesign: batch C v2 (ch 19-27), advisor review
+- The Ball attack's real purpose is visible: the Ashen plan (ch 22) has two columns. The Ball column is for Rowan. The South column sends the third student, Piers Lund (new name, Year 5, on the call list), to the Wall's south gate after the Ball, while the Vigil is in the atrium. This is the bridge into batch D (the Mawgate).
+- The kitchen count originates from Ysolde's order after the call-list leak (ch 18); world-lock 21d row 19 rewritten to match.
+- Hrak is Ilsabet's graft technique (kits, systems), not a hostage; row 25 fixed.
+- Murk carry-call moves to ch 24 (Felix's one shot cuts the chain; Felix sees the chain, not the Door). kits.md, equipment.md updated.
+- Shadow Swing and Cold Gust and Mott and Shadow Reach first use are in ch 22 (Mott, Cold Gust and Shadow Reach were already in the outline).
+- [Name Answer] (Gorrath) is unplaced in arc 1; batch D decides.
+- Ione Marsh and Tomas Vell are among the hostages in ch 25 and sign statements in ch 27.
+- Old stale beats removed: dye-works, war council, invitation week, the safehouse, atrium roof, roof after the Ball jokes.

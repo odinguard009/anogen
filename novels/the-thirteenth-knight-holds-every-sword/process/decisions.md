@@ -612,3 +612,8 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - The owner has read through ch 24. From ch 25 on, edits are limited to what the checks require (missing fields, hook labels). No new scene rewrites in 25-50 without a new order.
 - Done in this entry: fields restored for ch 22, 24, 25 (conflict/payoff/hook) and ch 46, 48, 50 (hook). Labels: ch 38 threat; ch 43 reveal.
 - Still open and deliberately not changed now: rows 45-50 remain above the 0.6 similarity to the pre-redesign text (fixed outcomes and owner-ordered set pieces); reveal-rung checks in 25-50 and the arcs 10-18 keyword script are logged as open.
+
+## 2026-12-08 consistency pass (owner: full plot responsibility, maximise quality)
+- Plant table moved to match rows: Perrin ch 13 (was 12); Lysette's Witness door-gap ch 12 (was 13); thirteen voices ch 22 (was 23); Bertram's boots ch 29 (was 28).
+- Owner beats added into chapter rows (world field): ch 4 Rill; ch 6 Oris band and Mora cap; ch 7 second supplier; ch 8 Form 13-B stamp; ch 11 Nera scope and feather (Murk held to ch 24); ch 16 Kest line; ch 28 Garr dent and bell; ch 29 Bertram boots and mother line; ch 40 Nyn card and Iri orbs; ch 50 dark figures holding the nest.
+- Still open: a full keyword check of owner-table rows 19-50 and the reveal-rung tags (C1/C2/S1/T1-2/E) against rows; arcs 10-18 keyword script.

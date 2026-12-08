@@ -1,12 +1,13 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
 
-## After ch 16 (Wed 25 Nov, morning) [arc 1]
-- Eden: confronted by Valerius; admitted entering boat-store before dawn and finding two students; kept Veil/Vesk details hidden.
-- Valerius: posted royal closure order on boathouse/lake; used Injunction once (one breath cost); left guard to hold chalk line.
-- Ysolde/Lysette: present; Committee file remains sealed alongside royal closure.
-- Boathouse: closed under royal seal and chalk line; lock/seal chain under suspicion.
-- Open: third missing student (Piers Lund); copied seal/pass/lock chain; Strent/Thornmere links; Valerius's suspicion.
+## After ch 17 (Thu 26 Nov) [arc 1]
+- Ysolde: filed copied stamp under sealed Form 13-B; linked stamp to Renner pass and dead master Pell.
+- Lysette: checked register alone; told Eden leave entry for Piers Lund is not believable.
+- Eden: learned dead master Pell stamped live pass; confronted by Valerius's suspicion on stair.
+- Valerius: signaled he/father suspect Eden's identity (no confirmation).
+- Piers Lund: still missing; register says family leave.
+- Open: who used Pell's stamp; Renner chain; Piers location; Strent/Thornmere links.
 
 ## Next
-- Ch 17 Thu 26 Nov: trace copied seal on route pass (per arc 1 outline).
+- Ch 18 Fri 27 Nov: lower city / relay point follow-up (per arc 1 outline).

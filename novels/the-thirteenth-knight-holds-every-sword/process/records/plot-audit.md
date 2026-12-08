@@ -204,3 +204,20 @@ Coverage: 50 of 50 lines read and logged. Fixes: ch 290 (Void Host seen by the a
 | 291-298 | yes | none | none | - |
 | 299 | yes | "fifth of the thirteen" contradicts the twelve-Pillar canon | "fifth of the Pillars" | arc-6 ch 299 |
 | 300 | yes | public knowledge of Eden is a planned step (arc 7 tribunal) | none | - |
+
+## Arc 1 redesign ↔ arcs 2–9 (2026-12-08): cross-check, partial
+
+Coverage: arc-1 ch 28-50 (rewritten pieces), arc-2 ch 51-100 (references to arc-1 end state), arc-3 to arc-9 (grep for Strent, Liora, Mawgate, Thessa, Piers, Harrow, Hollen, Ilsabet, Ball). **Arcs 10-18: outline files exist but hold 0 rows, so they cannot be checked.** Arc 9 holds 25 rows. The check is NOT complete.
+
+| ch | read | hole | fix | files |
+|---|---|---|---|---|
+| arc-1 ch 28-50 | grep only | ch 28-50 still old rows; rotation and hook matched for 36-50 | rewrite still open | arc-1 |
+| arc-2 ch 51 | yes | Eden back at rank 8, Tailor's words kept out of the report: matches arc-1 ch 50 | none | - |
+| arc-2 ch 57, 62, 88, 93 | yes | mana-orb tones; Lysette's light replay; Thessa lent in ch 47; public blame: all matched | none | - |
+| arc-4 ch 183-185 (lines 31, 34, 72) | yes | Strent's lullaby cited as ch 8; moved to ch 14 in arc 1 | cited as ch 14 (lines 31, 34) | arc-4 |
+| arc-5 (Mawgate east wall, second mouth south, ch 231-235) | yes | Mawgate under the Southern Wall camp (arc 1) and under the east wall (arc 5) both exist | open: decide whether they are one network; log in decisions | arc-5 (open) |
+| arc-6 ch 25 reference (line 9) | yes | Ilsabet spared in ch 25 and fights on Eden's side: matches batch C v2 | none | - |
+| Piers Lund (arc-1 ch 50 found alive) | grep | no mention in arcs 2-9 | open: his return and fate need an arc-2 row | arc-2 (open) |
+| arc-10 to arc-18 | grep | 0 outline rows | open: cannot check | arc-10..18 |
+
+Open for the owner's order or the Planner: arcs 10-18 are empty outlines; Piers Lund's arc-2 path; the Mawgate network question (arc 1 Southern Wall vs arc 5 east wall).

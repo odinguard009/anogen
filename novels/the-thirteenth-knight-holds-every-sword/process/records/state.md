@@ -1,11 +1,12 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
 
-## After ch 9 (Thu 12 Nov, night) [arc 1]
-- Eden: reported to Ysolde; filed Form 13-B in sealed tray; was told to find the three before the Ball.
-- Ysolde: logged courier/wire/store facts; holds old sealed envelope ("Orders you haven't earned"); ordered eyes on Rowan/wire/store.
-- Strent: still unproven suspect in Ysolde's file (signed forms, mother remark).
-- Open: three missing Year 5 students before Ball; Thornmere/lantern-nine threat to Rowan; drain-seal plan; old sealed envelope.
+## After ch 10 (Fri 13 Nov, night) [arc 1]
+- Lysette: confirmed three absences again; found folded/re-folded lantern slip for an absent Year 5 student; saw lantern nine lit on the academy lake.
+- Eden: answered Seraphine's "Would you save me?" with a rope answer; unaware of Lysette's lake discovery.
+- Seraphine: asked Eden the save-me question (S0 tell).
+- Rowan/Clara/Felix: present at notice board scene.
+- Open: who lit lantern nine and why; three missing Year 5 students; Strent/drain-seal/dead-stamp/Thornmere links.
 
 ## Next
-- Ch 10 Fri 13 Nov: Lysette takes lantern register home; mother's letter; Seraphine asks Eden if he would save her; folded lantern slip.
+- Ch 11 night of Mon 16 to Tue 17 Nov: get inside boat-store before sergeant's rounds; Veil in transferred sergeant's face.

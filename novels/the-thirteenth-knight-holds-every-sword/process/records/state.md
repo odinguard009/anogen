@@ -1,12 +1,11 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
 
-## After ch 27 (Fri 18 Dec) [arc 1]
-- Eden: rank 8 confirmed; public reading [Knight]/[Black Lancer]; visited police office (unnamed in unknown-knight file).
-- Valerius: passed Eden twice without speaking, watching.
-- Ione/Tomas: signed Ball statements under seal.
-- Police: opened file on Ball night's unknown knight; witness saw knight before chandelier fell.
-- Open: witness identity; Valerius move; Wren/Thornmere threat; south-gate/column plan; feather in gauntlet.
+## After ch 28 (Sat 19 Dec) [arc 1]
+- Eden: arrived at Silverfell estate alone after evading grey-coat follower at Halewick; kept Ball guest card (Year 5 name crossed out, 09:17).
+- Duke Edrin: aware someone may have followed; waiting to hear Eden's trouble.
+- Grey coat: took wrong west line at Halewick (lost Eden for now).
+- Open: crossed-out Year 5 name; grey-coat employer; unknown-knight witness; Wren/Thornmere threat; south-column/Strent chain; feather in gauntlet.
 
 ## Next
-- Ch 28 Mon 21 Dec: next arc 1 move (per outline).
+- Ch 29 Sun 20 Dec: next arc 1 move (per outline).

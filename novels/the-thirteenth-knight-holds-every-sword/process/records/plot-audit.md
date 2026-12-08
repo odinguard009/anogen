@@ -236,3 +236,21 @@ Method: grep `reveals.md`, `series.md`, `pacing.md`, `threads.md`, `debts.md` an
 | PR 110 file, missing page (ch 37) | arc-5 (Lysette's replay) | row kept | consistent |
 | Mawgate network (Wall camp and east wall) | arc-5 | one network decided (decisions.md) | consistent |
 | arc-10 to arc-18 payoffs of arc-1 plants | reveals, threads | outlines empty | OPEN until arc 10-18 outlines exist |
+
+## Arc 1 redesign vs arcs 2-9 (2026-12-08): row-level continuity (replaces the partial table above)
+
+Scope per owner order: arcs 10-18 excluded; arcs 2-9 checked. Method: every arc-1 end-state item (Piers Lund, Thessa, scarf, Harrow line, Witness light, Strent first, feather, Mawgate network, PR 110 file, Ilsabet) grepped in arcs 2-9, with the arc chapter and the arc-1 row compared.
+
+| item | arc-1 row | arc 2-9 reference | result |
+|---|---|---|---|
+| Piers Lund returns and signs a statement | ch 50 | arc-2 ch 51 world field | consistent |
+| Lysette's Witness light replay | ch 50 | arc-2 ch 62 conflict | consistent |
+| Thessa lent (ch 47) | ch 47 | arc-2 ch 67 (not used; lent in ch 47) | consistent |
+| scarf given (ch 33), returned (arc-2 ch 84) | ch 33 | arc-2 ch 51 note and ch 84 row | consistent |
+| Strent's lullaby at the boathouse | ch 14 | arc-4 lines 31, 34 | fixed to ch 14 |
+| feather inside the gauntlet | ch 23 | arc-4 line 31; arc-5 ch 205 (feather truth) | consistent |
+| Mawgate network (camp mouth plus east-wall mouths) | ch 45-50 | arc-5 ch 231-235, ch 57 | decided: one network (decisions.md); consistent |
+| PR 110 file with the missing page | ch 37 | arc-5 (replay of the grey cloth) | consistent |
+| Ilsabet spared | ch 25 | arc-6 line 9 | consistent |
+
+Result: no contradictions found for arcs 2-9 at the level of these items. Arc 10-18 excluded by owner order.

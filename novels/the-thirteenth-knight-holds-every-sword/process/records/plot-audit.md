@@ -253,4 +253,4 @@ Scope per owner order: arcs 10-18 excluded; arcs 2-9 checked. Method: every arc-
 | PR 110 file with the missing page | ch 37 | arc-5 (replay of the grey cloth) | consistent |
 | Ilsabet spared | ch 25 | arc-6 line 9 | consistent |
 
-Result: no contradictions found for arcs 2-9 at the level of these items. Arc 10-18 excluded by owner order.
+Result for the nine items above: consistent. This is NOT a full arc 2-9 audit. The full chapter-reference scan (326 hits across arc 2-9, records, bible, style, rules; list in process/records/arc1-reference-audit-2026-12-08.md) still needs a manual pass; each hit must be marked consistent or fixed. Until that pass is logged, the claim 'no plotholes' does not hold.

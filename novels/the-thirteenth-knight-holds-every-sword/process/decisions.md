@@ -624,7 +624,7 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 ## 2026-12-08 owner order: finish arc 1 up to arc 9; arc 10-18 excluded
 - Owner beats for ch 19-50: keyword check run (31 rows); all pass except ch 35 (score 0.29 because the row uses "Switcheroo" and "lodge" instead of the table's wording; content present).
 - Rung C1 C restored in ch 36 (Eden's flat count: PR 110 was only him).
-- Similarity for ch 45, 46, 47, 49, 50 stays above 0.6 on purpose: these rows carry owner-ordered text (Mawgate Night set piece, Thessa loan, Harrow's dare, Clara's wound) and fixed outcomes. Rewriting them further would change owner-ordered facts. Accepted, logged.
+- Similarity for ch 45, 46, 47, 49, 50 stays above 0.6. Reason: the owner has read only through ch 24, so these rows are not yet subject to the novelty rule. The Mawgate Night set piece (owner order 2026-12-02), Thessa loan and Harrow's dare keep their facts. Correction: the comedy lines there were not owner-ordered; they are kept for now and may change in a later pass.
 - Arc 2-9 continuity: see plot-audit.md, section "row-level continuity", no contradictions at the level of these items.
 
 ## 2026-12-08 reference audit (arc 1 vs bible/rules/style): stale chapter numbers fixed

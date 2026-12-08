@@ -18,7 +18,7 @@ Owner rule: Eden's identity as an ARGENTINE and as the THIRTEENTH VIGIL is NOT r
 ## Rules for the new draft (from the leak report of the archived old chapters 1-250)
 Old chapters are archived; these are the traps they fell into. Each is a rule until the owner decides otherwise.
 - Nobody says or hints aloud that Eden is the Duke's son (S1) before its reveal chapter. Staff and Felix never say "young master", "your father" or "your household" to Eden in a way a listener could use. Silverfell scenes must keep Felix unaware.
-- Valerius (old ch 17 said "My father knows who you are"): OWNER DECISION PENDING. Until decided, he may only know that Eden hides strength, never S1 or S2.
+- Valerius (ch 17): DECIDED by the owner 2026-12-08. He may say "My father knows who you are. So do I." (suspicion only). He does not confirm S1 before 160, and he never knows S2 before Lysette's reveal.
 - Eden never speaks "the Vigil will attend" or similar in front of others (S2) before Lysette's reveal (planned ch 140). A message to Halberg or any officer goes through a named go-between with a mask, never from Eden's mouth.
 - Nobody after Lysette learns S2 unless the outline says so. Who may know after Lysette (old ch 96, 143): OWNER DECISION PENDING.
 - Eden alone may think about the Vigil and the Argentine line (he knows).

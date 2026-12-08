@@ -677,3 +677,7 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 ## 2026-12-08 chapter writing is outside the arc-1 plot goal
 - The goal covers the plot (outline). Writing chapters from ch 4 needs HOLD cleared and an explicit writing order (AGENTS.md: "lanjutkan" alone does not clear HOLD). Not done.
 - Ch 17 Valerius line changed to "You hide something. I will find out what." to respect knowledge.md (father line is OWNER DECISION PENDING). Ch 15 Piers moved on the night of 16-17 Nov, matching ch 13.
+
+## 2026-12-08 owner decision: Valerius's father line (ch 17)
+- Owner approved: "tidak apa, saya izinkan. itu maklum karena dia pangeran" (Valerius, as Crown Prince, may suspect Eden's identity).
+- Ch 17 row restored to "My father knows who you are. So do I." Valerius suspects; no confirmation before S1 at 160; never S2 before Lysette's reveal. knowledge.md and secrets.md updated.

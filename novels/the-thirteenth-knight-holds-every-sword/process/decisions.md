@@ -663,3 +663,6 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - Piers timing: Ione's ch 13 line now says the third one was moved AFTER the lamp went out (the Ashen reacted to the 17 Nov rescue). Ch 15 states Piers Lund is the one moved south in a Crown Police truck with a copied seal.
 - Thread 48: advanced (ch 40 filed it), not closed; the answer to "who stamped it" pays at 110.
 - Ch 27 witness: registered in process/records/threads.md; payoff home to be written into the arc-3 task-force row.
+
+## 2026-12-08 scope of the bible audit
+- Gate inputs for ch 4-24 (First-on-page and ch N entries in kits, equipment, systems, techniques) were checked. The rest of the bible reference hits are notes, not gate inputs, and are re-checked when each arc is written. Recorded in plot-audit.md, "Out of scope by owner order".

@@ -254,3 +254,10 @@ Scope per owner order: arcs 10-18 excluded; arcs 2-9 checked. Method: every arc-
 | Ilsabet spared | ch 25 | arc-6 line 9 | consistent |
 
 Result for the nine items above: consistent. This is NOT a full arc 2-9 audit. The full chapter-reference scan (326 hits across arc 2-9, records, bible, style, rules; list in process/records/arc1-reference-audit-2026-12-08.md) still needs a manual pass; each hit must be marked consistent or fixed. Until that pass is logged, the claim 'no plotholes' does not hold.
+
+## Out of scope by owner order (recorded once, 2026-12-08)
+- Arc 10-18: excluded by the owner; outlines hold 0 rows.
+- Rows ch 45, 46, 47, 49, 50: kept above the similarity threshold; the owner has read through ch 24 only, so the novelty rule does not apply yet.
+- HOLD (process/engine.json): the owner's call only.
+- History files (plot-audit.md, decisions.md, proposals.md, inbox.md): logs of past states, not canon; not in the bible review.
+- Bible reference hits outside the ch 4-24 gate fields: notes, not gate inputs; re-checked when each arc is written.

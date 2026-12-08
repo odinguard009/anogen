@@ -576,3 +576,8 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 ## 2026-12-08 arc 2 dependency check (partial)
 - Checked arc-2 ch 51, 57, 62, 88, 93 against arc-1 ch 50 end state: Harrow's dying words, Eden back at rank 8, Lysette's Witness gap where Eden stood, Thessa lent in ch 47, and the mana orb tones. All consistent with the current arc-1 plan.
 - Not yet checked: arc-2 ch 52-56, 58-61, 63-87 and the arc 3-18 chains. The check is NOT complete.
+
+## 2026-12-08 batch D: correction after advisor review
+- Reverted the htype-only relabelling of ch 28-50. Changing the htype field without rewriting the hook text is cosmetic and breaks the writer's 100-word rule. The htype rotation for ch 28-50 is NOT fixed. The validator only checks ch 1-3, so it does not catch this.
+- Piers Lund thread: ch 41 (brass button, school-shoe print), ch 48 (a Year 5 voice in the cellars the squad cannot reach), ch 50 (found alive). Ch 49 is not changed.
+- Batch D is not rewritten. Ch 28-50 still hold the old rows; the htype rotation there is wrong; the stale-beat list is not applied. Open: the full rewrite, the arc 2-18 ledger in plot-audit.md, and advisor review of C v2 and D.

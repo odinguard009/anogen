@@ -12,7 +12,7 @@ There are three enemy layers. They work together, but the reader must never mix 
 
 | Figure | Plain sentence at first use | What they put in the way | Limit the heroes use | On page |
 |---|---|---|---|---|
-| Halvard Strent / the Tailor | "A thin man in a grey coat apologised to everyone and kept his hands in the dark." | He is inside the school. He signs orders and knows the roster before the circle does. | He avoids full lamps; his voice and lullaby are a tell; he cannot say a victim's middle name | ch 8, 48, 50; truth ch 185 |
+| Halvard Strent / the Tailor | "A thin man in a grey coat apologised to everyone and kept his hands in the dark." | He is inside the school. He signs orders and knows the roster before the circle does. | He avoids full lamps; his voice and lullaby are a tell; he cannot say a victim's middle name | ch 8, 14, 48, 50; truth ch 185 |
 | Count Lucan Merrow / the Regent | "An old man in a dark coat asked which hall the lanterns hung in, and wrote the answer down." | Law, money and polite orders. Four hundred people become hostages without a public threat. | He needs a public legal reason; he never shows his face in a hall he has seized | ch 20, 25; truth ch 150 |
 | Ilsabet Rorke, Crown of Kaldmark | "A tall woman with a grey arm raised an ice axe; white lines ran under her skin." | A graft that hits harder than a student can block; forty throats at the Ball. | Each use spreads grey up her neck; Eden cuts the wrist and spares her | ch 25 |
 | Desmond Harrow, Crown of Gallowmarch | "A man in a burnt coat swelled his right arm until the seam split." | A crushing grab in the middle of a fire; a knife at a boy's throat. | Each use greys him more; a Door can trap the arm; no seam, no Seam Cut cut | ch 48-50 |

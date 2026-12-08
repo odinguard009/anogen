@@ -148,7 +148,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Signature.** None on page.
 - **Unbind.** (none) — no Unbind is recorded; the Tailor is an enemy with no Unbind on record.
 - **Spirit.** (none). He is not bonded to any spirit.
-- **First on page.** ch 8 (the moonlit lullaby; avoids lamps). Hidden line: the Tailor, reveal ch 185.
+- **First on page.** ch 8 (lamp-less store; pencil line); lullaby first in ch 14. Hidden line: the Tailor, reveal ch 185.
 
 ## Household, state and the knight order masters
 

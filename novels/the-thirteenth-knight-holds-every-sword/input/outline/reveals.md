@@ -49,7 +49,7 @@ NOTE (2026-11-30): the earlier proposal at ch 600 is retired. The engagement (la
 ### Twist ladder, part 1 (ch 1-300 reveals). Extra feeds and dangle checks: process/records/threads.md. Format: twist | plants | misdirection | revealed
 
 1. Corentin Hollen was a Veil, and Eden killed it | plants: 10 (letter), 13 (empty frame), 21 (locket first worn; dance), 27 (locket opened; Eden looks away), 37 (file) | reader assumes the Thirteenth Vigil kills innocents | Thirteenth Vigil link 36; reader 45; Lysette 140
-2. The Tailor knows Eden is "Liora's boy" | plants: 3 ("the deep dark"), 8 (lullaby), 30 | Ashen Crowns seem purely political | ch 50
+2. The Tailor knows Eden is "Liora's boy" | plants: 3 ("the deep dark"), 8 (pencil), 14 (lullaby), 30 | Ashen Crowns seem purely political | ch 50
 3. Grey Grafts are Hush flesh supplied by the Tailor | plants: 22 (grey veins), 61, 80 (graft scar on a Lanternhouse guard) | grafts look like Norhaven arms tech | ch 91
 4. Volkhovar finances the Lanternhouse Compact | plants: 55 (Kell's frost-blue ink), 70, 88 | Norhaven greed | ch 92 (Ysolde reads the ledger to the council; ch 98 the king)
 5. Rowan is the lost heir of Lirenne | plants: 6 (fresco), 44 (Ashen Crowns watch him), 90 (garrison "uncles" refuse to talk about his parents) | Rowan is simply a lucky orphan | ch 107
@@ -60,7 +60,7 @@ NOTE (2026-11-30): the earlier proposal at ch 600 is retired. The engagement (la
 10. The comic Argentine household always knew Eden's Thirteenth Vigil nights and guarded them | plants: 28 (Bertram's boots muddy at dawn), 75 (Greta's ladle stops a knife), 133 (a maid knows a Veil tell) | they are harmless comic servants | ch 163
 11. The Iron King summoned the Emperor; Theodric, Aldous and Liora fought him; the Emperor killed the king | plants: 29 (Tutor's "test of a king"), 86 (Duke's scar), 130 (sealed chapel of Grauvale) | Iron King died of fever; Void Host was his secret order | ch 170
 12. Liora was a Valkyrie; Eden opened the Gate; she sealed him and died of the Rejection | plants: 1 (feather handkerchief), 2 (hairpin door), 28 ("wings"), 47, 120, 150 | she died of illness and Eden froze | ch 175
-13. Vice-headmaster Strent, everyone's favourite teacher, is the Tailor | plants: 8 (no lamps, lullaby), 48 (he arrives first at every crisis), 99, 157 | the groundskeeper Hierarch (ch 45) was "the" Veil; later Merrow | ch 185
+13. Vice-headmaster Strent, everyone's favourite teacher, is the Tailor | plants: 8 (no lamps, pencil), 14 (lullaby), 48 (he arrives first at every crisis), 99, 157 | the groundskeeper Hierarch (ch 45) was "the" Veil; later Merrow | ch 185
 14. Lysette was saved as a baby by Liora's feather; it is why Eden is drawn to her and why his nightmares stop near her | plants: 1 (dream quiets), 26 (roof dance, no dream that night), 108, 178 | plain love at first sight | ch 205 (deeper reason: twist 35)
 15. The king's "second envelope" is a kill-order on Eden | plants: 33, 125, 190 | it is Liora's letter | ch 214
 16. Felix befriended Eden on his father's orders, and stayed by choice | plants: 12, 64 (Fennick salutes Eden oddly), 170 | Felix is just kind | ch 236

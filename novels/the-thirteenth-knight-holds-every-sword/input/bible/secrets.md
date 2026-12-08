@@ -33,7 +33,7 @@ Full ladder with plants and misdirection: input/outline/reveals.md. Near-term se
 - The planet is alive: Aiwa, mother of all (and the registry). Origin myth (hidden deep truth): Aiwa/Origin Goddess came from another universe fleeing Origin Hushborn, merged with Elysmar, birthed guardian gods/life from her remains; guardian gods fought Origin Hushborn, won but drained; Origin Hushborn wounded south pole and slept; Aiwa later locked guardian souls and seeded humanity from their bodies; souls reincarnate when Hushborn return. | known by: nobody fully (Dragon/Tutor suspect fragments) | reveal planned: fragments through arc 11/16/17, explicit ch 770+
 
 #### Who suspects what (PLAN for ch 8-19 of the restart; outline/arc-1.md wins on chapter numbers; the live state is kept in process/records/knowledge.md)
-- Strent: knows the lullaby and the name Thornmere; meets Eden by moonlight (ch 8). Suspects.
+- Strent: knows the lullaby and the name Thornmere; meets Eden by moonlight (ch 8, the pencil; lullaby ch 14). Suspects.
 - Ysolde: holds sealed orders for Eden; asks for a one-page report on Strent (ch 9).
 - Lysette: has a clean-file doubt about Eden and her mother's warning about the handkerchief (ch 10).
 - Valerius: knows Eden is hiding strength; saw the lance butt stop a finger from his knee (ch 16). His line "My father knows who you are. So do I." (ch 17) is an open question in process/records/knowledge.md: it must not mean Argentine or Vigil.

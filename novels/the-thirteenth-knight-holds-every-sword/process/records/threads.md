@@ -64,4 +64,4 @@ Arc 1: Tutor feed at 29, Rowan's question at 39; Felix's middle name is Perrin. 
 45. Felix's ruined shooting shoulder | 397, 400 | 626 holds a pass with his off hand | 650 | ok
 46. Clara's forty names (cell wall) | 273 | 304, 360 | 480 | ok
 47. Volkhovar mint on the cathedral blades and Frostplate | 313 | 370 | 430 (Volkhovar's moves) and 662 | ok
-48. Construct requisition signed by a master dead a year (ch 6 hook) | 6 | 40 | 110 (owner decides who signed) | open
+48. Lantern wire requisition signed by a master dead a year (ch 6 hook) | 6 | 40 | 110 (owner decides who signed) | open

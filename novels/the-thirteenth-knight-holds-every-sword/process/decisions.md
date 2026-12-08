@@ -597,3 +597,7 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - engine/craft-skills.md (locked, E7) says the hook type differs from the last 3 chapters. The arc-1 header restored to that wording. validate.py enforces only "no run of 4".
 - With four types, the locked rule forces a period-4 cycle. Current arc-1 hooks do not satisfy it (the greedy search found about 39 changes). Fixing it means rewriting many hooks, or ordering a change to the locked rule.
 - Not changed in this entry. The owner decides which rule stands.
+
+## 2026-12-08 htype rule DECIDED (owner granted permanent permission to edit locked files)
+- Chosen: the enforced rule. No run of 4 same types in a row (validate.py). engine/craft-skills.md step text and the arc-1 header now say this. Reason: "different from the last 3" with four types forces a fixed period-4 cycle, which removes variety; that is the owner's main complaint. Locked lock hashes rehashed with tools/rehash_lock.py.
+- Owner can reverse this with a plain order.

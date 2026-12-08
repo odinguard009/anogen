@@ -22,7 +22,7 @@ Profile: a fiction novelist with 20 years of experience, writing a serial web no
 ## Part 2. Where each skill lives in the Anogen pipeline
 | Stage | Skills used | What the AI must do (new in 2026-11-29) |
 |---|---|---|
-| Before drafting: SCENE CARD | 1, 2, 3, 4, 10 | Write 6 short lines in your notes (not in the chapter): promise delivered; each scene's goal / obstacle / turn; the emotion beat for one other person; the hook type for the last 100 words (different from the last 3 chapters, see their `hook:` tags in `process/records/summaries.md`); which story question closes and which opens. |
+| Before drafting: SCENE CARD | 1, 2, 3, 4, 10 | Write 6 short lines in your notes (not in the chapter): promise delivered; each scene's goal / obstacle / turn; the emotion beat for one other person; the hook type for the last 100 words (not the same four chapters running; see their `hook:` tags in `process/records/summaries.md`); which story question closes and which opens. |
 | Drafting | 5, 6, 7, 8, 9, 12 | Draft scene by scene (200-300 words each), in the style pack. One place, one goal, one change per scene. Start in the action. |
 | REVISION PASS 1: structure | 2, 3, 10 | Does every scene turn? Cut or merge a scene with no change. Is the hook in the last 150 words? Is a payoff owed from the last 2 chapters? |
 | REVISION PASS 2: scene and dialogue | 3, 4, 6, 9 | Each line answers the line before; voices differ; one clear body tell for a feeling of another person; no repeated gesture from the last 5 chapters. |

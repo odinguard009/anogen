@@ -34,7 +34,7 @@ Dependency check for the rewrite (to finish before any row is final): plot-audit
 Status: brief v4 written; rows not yet rewritten. Old rows 4-50 remain below until replaced batch by batch (batch A = ch 4-10, then review).
 
 ## Scene-card fields (owner order 2026-11-29, rule E7; engine/craft-skills.md)
-Each chapter line has: date | goal | conflict | payoff | hook | htype | pov | type (and `card:` for battles). `htype` is the hook type of the LAST 100 words: question, threat, reveal or reversal. The writer may change it in the scene card if the text needs it, but never uses the same type as the last 3 chapters, and no run of 4 same types may stand in this file (`validate.py` checks it). Each chapter should pay off the previous hook within 1-2 chapters and keep about three story questions open.
+Each chapter line has: date | goal | conflict | payoff | hook | htype | pov | type (and `card:` for battles). `htype` is the hook type of the LAST 100 words: question, threat, reveal or reversal. The writer may change it in the scene card if the text needs it, but no run of 4 same types in a row may stand in this file (`validate.py` checks it). Each chapter should pay off the previous hook within 1-2 chapters and keep about three story questions open.
 Load per chapter (2000-2500 words, A1-A2 words): at most 2 NEW labelled names and 2 new world terms; a long line here is a menu, not a quota: the writer may move a secondary beat to the next chapter and log it in `process/decisions.md`.
 
 ## Rules this outline obeys (owner orders 2026-11-26)

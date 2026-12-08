@@ -601,3 +601,9 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 ## 2026-12-08 htype rule DECIDED (owner granted permanent permission to edit locked files)
 - Chosen: the enforced rule. No run of 4 same types in a row (validate.py). engine/craft-skills.md step text and the arc-1 header now say this. Reason: "different from the last 3" with four types forces a fixed period-4 cycle, which removes variety; that is the owner's main complaint. Locked lock hashes rehashed with tools/rehash_lock.py.
 - Owner can reverse this with a plain order.
+
+## 2026-12-08 batch D correction (advisor review; log corrected)
+- Novelty measured with difflib against cea80c8 (scratchpad/arc1-pre.md). Before this entry rows 31-36, 38, 40, 42-50 were near-identical to the old text (ratio 0.8-1.0). They are now rewritten with new scenes; rows 37, 39, 41 changed (ratio below 0.6).
+- Earlier commit messages claimed owner beats in ch 19 and ch 22 that were not in the text. Now added: ch 19 (oven blast, [Liss] thread), ch 20 (thirteen Crown Wells, Merrow touches the front), ch 22 (dark figure takes a blade and kneels; Name Answer first use; Gorrath holds the cellar door; Mirelle strikes through a Door).
+- The phantom courier in ch 23 (Name Answer) removed; Name Answer now in ch 22.
+- Still open: kits 426/435, systems 284-285 for Gorrath and Mirelle; techniques entry for Name Answer; header lines (Battle mix, Moves debut, RESOLUTION); arcs 10-18 block-level check.

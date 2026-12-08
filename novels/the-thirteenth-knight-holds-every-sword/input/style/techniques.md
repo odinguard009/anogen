@@ -116,7 +116,7 @@ Note: Witness first use moved from planned ch 13 to ch 11 because the outline's 
 - **[Kest]** (Valerius's greatsword, crown seal on the pommel) | ch 16 | planned | rises out of the drawn line
 - **[Mott]** (Vesk's Ember shadow disguise) | ch 22 | planned | breaks if the real man speaks
 - **[Cold Gust]** (lance through a narrow gap) | ch 22 | planned | aura: a drawn line of cold air
-- **[Name Answer]** (Gorrath's thirteen voices) | unplaced in arc 1 (moved from ch 23; batch D decides) | planned | aura: the air hums like struck glass
+- **[Name Answer]** (Gorrath's thirteen voices) | ch 22 | planned | aura: the air hums like struck glass
 - **Tamu** (the king's silver sword) | ch 9 | planned | aura: a cold light along the scabbard edge
 - **Umra, Exa, Inead** | ch 3 | written (Inead comes from the Vault; Exa from the shadow; Umra is Door gear)
 

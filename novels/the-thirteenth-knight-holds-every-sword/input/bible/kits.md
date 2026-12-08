@@ -423,7 +423,7 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 - **Tenet.** Silent blade (proposed: a cut that makes no sound; the Choir's silence).
 - **Skills.** Silent Cut (limit: one cut per breath).
 - **Unbind.** (none). **Spirit.** (none).
-- **First on page.** ch 8 (arc 1; a Pillar from the start; label [Sile] not used yet).
+- **First on page.** ch 22 (arc 1; a Pillar from the start; label [Sile] not used yet).
 
 ### Gorrath, Ninth Pillar (Warden, Bulwark)
 - **Class and job.** None registered. True reading: Warden, Bulwark. Does the voices in Felix's and Eden's stories (Pillar roles, arc 7).
@@ -432,7 +432,7 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 - **Tenet.** Bulwark (holds a gate alone; proposed).
 - **Skills.** Hold (limit: he cannot move while he holds).
 - **Unbind.** (none). **Spirit.** (none).
-- **First on page.** ch 8 (arc 1; holds the passage door; label [Brunn] from arc 2).
+- **First on page.** ch 22 (arc 1; holds the children's cellar door; label [Brunn] from arc 2).
 
 ### Vesk, Tenth Pillar (Scout, Infiltrator)
 - **Class and job.** None registered. True reading: Scout, Infiltrator. Does disguises for Eden's shadow-soldiers (characters.md).

@@ -116,3 +116,7 @@ Audit report: novels/the-thirteenth-knight-holds-every-sword/process/records/arc
 - 2026-12-08 (plot fix, arc 1): world-lock cap in context_pack.py raised 32000 -> 40000 because section 21 (security model and breach table) was added; otherwise the writer context pack truncates world-lock.
 - 2026-12-08 (plot fix, review by advisor): the first plot pass of a novel's arc 1 was checked against its knowledge windows, security model and plant table; fixes are in that novel's process/decisions.md. Factory change: check_chapter.py audience regex accepts the novel's [Vacuss Door]-style labels (engine lock rehashed).
 - 2026-12-08: context_pack_max_chars 125000 -> 135000 in the novel's modules.json: the security model (world-lock section 21) made the writer pack truncate.
+
+## 2026-12-08 factory: hook rotation rule aligned to validate.py (owner permission, E10)
+- engine/craft-skills.md step text changed from "different from the last 3 chapters" to "not the same four chapters running". Reason: with four hook types the old text forces a fixed period-4 cycle. validate.py already enforces "no run of 4 same types in a row". Locked hashes rehashed with tools/rehash_lock.py (engine/style-lock.sha256).
+- Owner can reverse with a plain order.

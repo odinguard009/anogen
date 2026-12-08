@@ -1,13 +1,11 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
 
-## After ch 17 (Thu 26 Nov) [arc 1]
-- Ysolde: filed copied stamp under sealed Form 13-B; linked stamp to Renner pass and dead master Pell.
-- Lysette: checked register alone; told Eden leave entry for Piers Lund is not believable.
-- Eden: learned dead master Pell stamped live pass; confronted by Valerius's suspicion on stair.
-- Valerius: signaled he/father suspect Eden's identity (no confirmation).
-- Piers Lund: still missing; register says family leave.
-- Open: who used Pell's stamp; Renner chain; Piers location; Strent/Thornmere links.
+## After ch 18 (Thu 3 Dec) [arc 1]
+- Eden: watched Rowan for days; noted watchers/gate patterns; reported to Ysolde.
+- Rowan: unaware of danger; target of Embers plan ("alive, on the night of lights").
+- Ysolde/Lysette: confirmed Ball guest list leak from Committee copy (all 11 call-list names present); reprinted recoded list and burned old one.
+- Open: Ball in nine days (night of lights); who leaked list; watcher identities; Piers Lund still missing.
 
 ## Next
-- Ch 18 Fri 27 Nov: lower city / relay point follow-up (per arc 1 outline).
+- Ch 19 Fri 4 Dec: last pre-Ball moves (per arc 1 outline).

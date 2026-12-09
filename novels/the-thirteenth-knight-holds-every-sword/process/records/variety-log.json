@@ -219,5 +219,18 @@
       "pacing_shape": "slow build to a sharp spike",
       "hook_type": "emotional gut-punch"
     }
+  },
+  {
+    "chapter": 68,
+    "picks": {
+      "opening_type": "a rule or form quoted, then broken in the next line",
+      "scene_shape": "two-person dialogue duel",
+      "tension_type": "social exposure",
+      "emotional_tone": "bittersweet gratitude",
+      "comic_device": "a joke that lands on someone other than the main characters",
+      "conflict_type": "no combat: interpersonal conflict",
+      "pacing_shape": "steady climb ending on a drop",
+      "hook_type": "a physical cost that arrives late"
+    }
   }
 ]

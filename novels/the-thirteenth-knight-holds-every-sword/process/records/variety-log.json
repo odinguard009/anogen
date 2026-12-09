@@ -154,5 +154,18 @@
       "pacing_shape": "flat surface, tension underneath",
       "hook_type": "reveal that reframes the chapter"
     }
+  },
+  {
+    "chapter": 63,
+    "picks": {
+      "opening_type": "a sound heard before anything is seen",
+      "scene_shape": "escape or pursuit",
+      "tension_type": "hidden information",
+      "emotional_tone": "a loud character caught quiet and off-key",
+      "comic_device": "a character failing at a small task",
+      "conflict_type": "hunt against a creature",
+      "pacing_shape": "single long scene",
+      "hook_type": "unexpected arrival"
+    }
   }
 ]

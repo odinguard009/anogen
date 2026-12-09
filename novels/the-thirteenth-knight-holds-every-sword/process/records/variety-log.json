@@ -388,5 +388,18 @@
       "pacing_shape": "interrupted scene: cut away at the peak, return later",
       "hook_type": "a countdown number changes"
     }
+  },
+  {
+    "chapter": 81,
+    "picks": {
+      "opening_type": "a sound heard before anything is seen",
+      "scene_shape": "ensemble scene with conflicting goals",
+      "tension_type": "hidden information",
+      "emotional_tone": "dread under ordinary routine",
+      "comic_device": "none this chapter: humor only in narration",
+      "conflict_type": "siege or defence of a place",
+      "pacing_shape": "mosaic of short scenes",
+      "hook_type": "quiet line that changes the stakes"
+    }
   }
 ]

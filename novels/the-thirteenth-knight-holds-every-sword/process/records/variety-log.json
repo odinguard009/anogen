@@ -310,5 +310,18 @@
       "pacing_shape": "interrupted scene: cut away at the peak, return later",
       "hook_type": "danger arrives"
     }
+  },
+  {
+    "chapter": 75,
+    "picks": {
+      "opening_type": "concrete setting detail",
+      "scene_shape": "cold open in action",
+      "tension_type": "promise at risk",
+      "emotional_tone": "fierce resolve",
+      "comic_device": "literal-minded reply",
+      "conflict_type": "no combat: interpersonal conflict",
+      "pacing_shape": "fast start, slows into consequence",
+      "hook_type": "emotional gut-punch"
+    }
   }
 ]

@@ -362,5 +362,18 @@
       "pacing_shape": "slow build to a sharp spike",
       "hook_type": "reversal of fortune"
     }
+  },
+  {
+    "chapter": 79,
+    "picks": {
+      "opening_type": "line of dialogue",
+      "scene_shape": "quiet scene that turns sharply",
+      "tension_type": "a secret one slip from being said aloud",
+      "emotional_tone": "pride that costs something",
+      "comic_device": "banter between allies",
+      "conflict_type": "escape under pressure",
+      "pacing_shape": "single long scene",
+      "hook_type": "decision with a price"
+    }
   }
 ]

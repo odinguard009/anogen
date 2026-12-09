@@ -336,5 +336,31 @@
       "pacing_shape": "two spikes with a breather",
       "hook_type": "a promise or threat"
     }
+  },
+  {
+    "chapter": 77,
+    "picks": {
+      "opening_type": "action already in progress",
+      "scene_shape": "two-person dialogue duel",
+      "tension_type": "ticking clock",
+      "emotional_tone": "irritation that hides worry",
+      "comic_device": "dry self-deprecation",
+      "conflict_type": "losing fight with a costly exit",
+      "pacing_shape": "steady climb ending on a drop",
+      "hook_type": "a physical cost that arrives late"
+    }
+  },
+  {
+    "chapter": 78,
+    "picks": {
+      "opening_type": "the middle of a bet or wager",
+      "scene_shape": "preparation then execution",
+      "tension_type": "social exposure",
+      "emotional_tone": "relief with a catch",
+      "comic_device": "deadpan understatement",
+      "conflict_type": "political maneuver",
+      "pacing_shape": "slow build to a sharp spike",
+      "hook_type": "reversal of fortune"
+    }
   }
 ]

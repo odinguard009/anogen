@@ -86,3 +86,10 @@ Kind: RECORD | Owns: published GitHub releases for this novel run | Not here: ch
 - Tags: `by-opencode-ch001-010`, `-020`, `-030`, `-040`, `-050` (assets replaced with `--clobber`)
 
 - Notes: after rules 40-42 (mana orb cut from ch 3, decoration cut in ch 21/22/36/38/42, bad patches undone in ch 29/37/38/45/46). EPUB via `build_epub.py --range 1-N --force`; DOC is RTF content saved as .doc.
+
+## 2026-12-09 - by-opencode-ch001-060 (cumulative 1-60)
+
+- Tag: y-opencode-ch001-060
+- URL: https://github.com/odinguard009/anogen/releases/tag/by-opencode-ch001-060
+- Scope: cumulative chapters 1-60 (includes newly gated chapters 51-60; gate PASS for each).
+- Assets: chapters-1-60.doc (RTF content saved as .doc), chapters-1-60.epub (build_epub.py --range 1-60 --force).

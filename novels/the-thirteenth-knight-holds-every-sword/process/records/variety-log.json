@@ -193,5 +193,18 @@
       "pacing_shape": "uneven: a racing run-on, then one-line fragments",
       "hook_type": "a promise or threat"
     }
+  },
+  {
+    "chapter": 66,
+    "picks": {
+      "opening_type": "action already in progress",
+      "scene_shape": "cold open in action",
+      "tension_type": "moral dilemma",
+      "emotional_tone": "quiet warmth",
+      "comic_device": "none this chapter",
+      "conflict_type": "battle of wits",
+      "pacing_shape": "interrupted scene: cut away at the peak, return later",
+      "hook_type": "quiet line that changes the stakes"
+    }
   }
 ]

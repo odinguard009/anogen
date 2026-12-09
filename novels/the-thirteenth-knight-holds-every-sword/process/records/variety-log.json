@@ -323,5 +323,18 @@
       "pacing_shape": "fast start, slows into consequence",
       "hook_type": "emotional gut-punch"
     }
+  },
+  {
+    "chapter": 76,
+    "picks": {
+      "opening_type": "a rule or form quoted, then broken in the next line",
+      "scene_shape": "slow reveal in a single location",
+      "tension_type": "an ally about to make an honest mistake",
+      "emotional_tone": "bittersweet gratitude",
+      "comic_device": "a joke that lands on someone other than the main characters",
+      "conflict_type": "battle of wits",
+      "pacing_shape": "two spikes with a breather",
+      "hook_type": "a promise or threat"
+    }
   }
 ]

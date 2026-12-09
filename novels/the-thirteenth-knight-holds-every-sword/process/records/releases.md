@@ -21,7 +21,7 @@ Kind: RECORD | Owns: published GitHub releases for this novel run | Not here: ch
 
 ## 2026-12-08 - by-opencode-ch001-020
 
-- Tag: `by-opencode-ch001-020
+- Tag: `by-opencode-ch001-020`
 
 - Name: The Thirteenth Knight Holds Every Sword - Chapters 1-20 (by opencode)
 
@@ -37,7 +37,7 @@ Kind: RECORD | Owns: published GitHub releases for this novel run | Not here: ch
 
 ## 2026-12-08 - by-opencode-ch001-030
 
-- Tag: `by-opencode-ch001-030
+- Tag: `by-opencode-ch001-030`
 
 - Name: The Thirteenth Knight Holds Every Sword - Chapters 1-30 (by opencode)
 

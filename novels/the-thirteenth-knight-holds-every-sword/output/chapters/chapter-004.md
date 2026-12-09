@@ -2,7 +2,7 @@
 
 The stationery room smelled of ink and dry paper.
 It was Wednesday morning, the fourth of November, and the rain from the night before still hung in the yard air outside the window.
-Eden stood by the long table with a stack of lantern slips in his hands.
+Eden stood by the long table with a stack of Lantern Night slips in his hands.
 Lysette sat at the end of the table with the register open.
 Felix leaned on a shelf and watched the door as if it might bring food.
 

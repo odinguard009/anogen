@@ -284,5 +284,18 @@
       "pacing_shape": "single long scene",
       "hook_type": "unexpected arrival"
     }
+  },
+  {
+    "chapter": 73,
+    "picks": {
+      "opening_type": "mid-argument, no context given",
+      "scene_shape": "quiet scene that turns sharply",
+      "tension_type": "unknown rules of a situation",
+      "emotional_tone": "quiet warmth",
+      "comic_device": "none this chapter: humor only in narration",
+      "conflict_type": "siege or defence of a place",
+      "pacing_shape": "fast dialogue sprint, then one slow paragraph",
+      "hook_type": "a countdown number changes"
+    }
   }
 ]

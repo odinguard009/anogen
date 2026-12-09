@@ -375,5 +375,18 @@
       "pacing_shape": "single long scene",
       "hook_type": "decision with a price"
     }
+  },
+  {
+    "chapter": 80,
+    "picks": {
+      "opening_type": "a countdown or deadline",
+      "scene_shape": "investigation that reveals a wrong assumption",
+      "tension_type": "moral dilemma",
+      "emotional_tone": "bitter irony",
+      "comic_device": "comic timing in the middle of a plan",
+      "conflict_type": "duel with a technical twist",
+      "pacing_shape": "interrupted scene: cut away at the peak, return later",
+      "hook_type": "a countdown number changes"
+    }
   }
 ]

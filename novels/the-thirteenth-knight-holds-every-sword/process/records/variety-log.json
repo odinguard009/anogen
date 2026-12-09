@@ -141,5 +141,18 @@
       "pacing_shape": "slow build to a sharp spike",
       "hook_type": "decision with a price"
     }
+  },
+  {
+    "chapter": 62,
+    "picks": {
+      "opening_type": "a direct question or order",
+      "scene_shape": "journey with one hard interruption",
+      "tension_type": "a secret one slip from being said aloud",
+      "emotional_tone": "fear held in check",
+      "comic_device": "mismatched expectations",
+      "conflict_type": "team fight with roles",
+      "pacing_shape": "flat surface, tension underneath",
+      "hook_type": "reveal that reframes the chapter"
+    }
   }
 ]

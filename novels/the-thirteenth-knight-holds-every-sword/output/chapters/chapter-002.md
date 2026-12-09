@@ -214,8 +214,8 @@ The bell rang again in the long hall. Below them, the yard filled with noise and
 
 "Six words," Lysette said, without looking up. "You gave Brandmeier exactly six, and she will remember every one."
 
-"He asked a question."
+"She asked a question."
 
-"He asked for a reason." She put the pencil in the spine of the book. "You gave him a count." She started down. "Come. You are late for the next thing I am keeping you out of."
+"She asked for a reason." She put the pencil in the spine of the book. "You gave her a count." She started down. "Come. You are late for the next thing I am keeping you out of."
 
 Eden followed. He took the spare timetable from his pocket and checked the room number. Then he put it back, because he had already memorised it.

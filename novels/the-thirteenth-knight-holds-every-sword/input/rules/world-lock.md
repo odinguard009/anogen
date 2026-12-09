@@ -283,3 +283,9 @@ The world-lock name is **Felix Ashgrove** (characters.md and the chapters). "Fel
 - The disease caused by the grey dust and the Hushborn's touch is named **ash blight** on the page. A cuff or wound touched by a Hushborn's grey, unsealed, begins ash blight; it greys the flesh from the edge inward.
 - Eden's armour is also protection against Veils (10b). Other fighters use sealed gear, not Eden's armour.
 - An unsealed fighter who is touched is pulled back and sealed at once; the story treats the sealing as a plain rule, not a miracle.
+
+### 22. English spelling and style preference (owner order 2026-12-09)
+- Use US English by default for prose spelling, punctuation, and common terms (color, gray, center, traveling, honor, practice/license as US usage, double quotes as already used).
+- If a US term conflicts with an existing canon label/name, keep the canon label/name exactly (character names, place names, titles, established in-world terms like "grey dust" remain canon unless explicitly changed by owner).
+- When a term has no clear US equivalent in this world, keep the existing canon term and be consistent.
+- Conversion plan: apply US English to new chapters immediately; convert existing chapters in controlled batches (arc-by-arc) with gate/validate checks and release-note updates, without changing canon names or meaning.

@@ -49,7 +49,7 @@ Felix looked at Eden. "She is building a collection."
 Lysette went back to the desk.
 She tapped the hat with her pencil.
 
-"Lantern pair draw," she said. "The dance is yours to arrange. Your place on the wire is the hat's. When I call your name, you come up. You draw one slip. You do not trade. You do not cry."
+"Ball pair draw," she said. "Asking is a courtesy. The hat decides. When I call your name, you come up. You draw one slip. You do not trade. You do not cry."
 
 Rowan lifted his hand from the middle of the room.
 

@@ -117,7 +117,7 @@ Piers Lund. Year 5. The third one.
 
 Lysette's finger rested beside the lantern mark.
 
-"Why did the lantern for the third name go out?" she asked.
+"Why did the boat-store lamp go out before they moved him?" she asked.
 
 Eden did not answer at once.
 He had seen the boat-store lamp. He had seen the rafter lantern die when the Veil fell.
@@ -145,7 +145,7 @@ He looked up as they passed.
 
 The boy shrugged and went back to his bread.
 
-Eden kept walking.
+Eden kept walking and kept the boy in the corner of his eye.
 
 He looked back once at the broken wheel. Ordinary trouble on an ordinary road. It made the other thing feel colder, because this road knew how to hide bigger trouble in plain sight.
 
@@ -436,7 +436,7 @@ That was one word for it.
 
 Lysette closed the register slowly.
 
-"The lantern went out," she said. "The road went south. The truck went empty. Someone planned all of that."
+"The lamp went out," she said. "The road went south. The truck went empty. Someone planned all of that."
 
 Ysolde did not disagree.
 

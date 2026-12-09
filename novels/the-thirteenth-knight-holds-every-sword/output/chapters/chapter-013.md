@@ -21,7 +21,7 @@ Her voice was small but clear.
 
 "Tomas," Tomas said.
 
-He looked better than he had on the dock.
+He looked better than he had on the dock, after two nights of sleep.
 The burn on his wrist was gone.
 Only the edge of his sleeve was singed.
 
@@ -131,7 +131,7 @@ The sergeant's pen paused.
 
 Ione's hands twisted in her lap.
 
-"After dark," she said. "The lamp went out. The one inside."
+"After dark," she said. "The lamp went out. The one inside. They lit it again after they took him."
 
 She looked at the window as if the dark was still there.
 
@@ -326,7 +326,7 @@ Felix tore his bun in half and looked offended on principle.
 
 "People always say don't ask questions when it was an interesting question," he said.
 
-"You know my name," Felix said.
+Felix wiped his fingers on his sleeve. "You know my name," he said.
 
 Eden looked at him. "Felix," he said.
 

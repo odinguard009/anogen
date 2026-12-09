@@ -1,6 +1,6 @@
 # Chapter 10: Folded Slip
 
-Lysette Hollen's room was at the top of the east stair in House Hollen, her family's town house a tram ride from the academy.
+Lysette Hollen's room was at the top of the east stair in House Hollen, the family's city residence just outside the academy gate.
 It was Friday night, the thirteenth of November, and the desk lamp made a small circle over the lantern register.
 Rain had stopped, but water still ticked from the eaves outside her window.
 

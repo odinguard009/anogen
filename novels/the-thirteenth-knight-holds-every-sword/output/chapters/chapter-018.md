@@ -94,7 +94,7 @@ Eden looked at the two lists.
 
 The same names.
 The same order in three places.
-Too close.
+Too close. The call list was made on the third of November. The Ball list had not existed until the draw on the ninth.
 
 "Leaked," he said.
 
@@ -146,9 +146,9 @@ Her pencil moved.
 
 Ysolde looked at Eden again.
 
-"The Embers, the same terrorists from the lower-city files, want Rowan alive," she said.
+"The Ashen, the same terrorists from the lower-city files, want Rowan alive," she said. "Circled twice on the exchange list. His lantern on a card. Men who mean to kill do not leave cards."
 
-The word Embers was the name people gave those terrorists, and it made the office feel smaller.
+The word Ashen was the name people gave those terrorists, and it made the office feel smaller.
 
 Alive. Not dead.
 
@@ -500,7 +500,7 @@ Outside, Rowan was in the yard again, laughing at something Felix had said.
 
 He noticed a falling leaf. He noticed a loose shoe. He noticed a friend across the yard.
 
-He missed the danger in front of him every single day right there too, still somehow.
+He missed the danger in front of him every single day.
 
 Eden watched him anyway.
 

@@ -2,7 +2,7 @@
 
 The lower lake was black before dawn.
 It was the last hour of Monday night, the sixteenth of November, and cold mist lay over the boathouse boards.
-Eden stood in the reeds with his coat collar up and watched the west shore.
+Eden stood in the reeds with his coat collar up and watched the west shore. Ysolde's order had put him here at the last hour, before the dawn rounds changed.
 
 The boat-store door was shut.
 A lamp burned over it on a short iron arm.
@@ -34,7 +34,7 @@ Wood shifting.
 A foot moved and stopped.
 
 Two people, at least.
-The report said two students were inside, and the cough made that real.
+Ysolde's night order had said two students were held inside and one guard stood at the door. The cough made the order real.
 
 He watched the man at the door again.
 

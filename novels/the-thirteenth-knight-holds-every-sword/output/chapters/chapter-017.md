@@ -169,7 +169,7 @@ The door closed behind her.
 
 Eden stayed with Ysolde and the silent clerk.
 
-The lamp hummed over the table in the quiet records room there softly.
+The lamp hummed over the table.
 
 Ysolde looked at the transfer sheet again.
 
@@ -278,7 +278,7 @@ A shout rose from the hall below.
 
 Eden looked down.
 
-Felix stood between two sergeants with his arms half raised and his bag open on the floor.
+Pass checks had started at every hall door since the closure order. Felix stood between two sergeants with his arms half raised and his bag open on the floor.
 
 "I had it," Felix was saying. "I had it this morning. It was in my pocket. It has legs."
 
@@ -385,7 +385,7 @@ Her face changed.
 
 Eden turned.
 
-Valerius was coming up the stair.
+Valerius was coming up the stair toward the records room.
 
 Two guards followed him at a distance.
 He carried no papers this time.

@@ -10,7 +10,7 @@ Vesk was gone from the doorway.
 The black shadow mark on the boards was gone too.
 Only the lamp above the store door still burned, pale in the morning light.
 
-Ysolde came down the path with two Crown Police officers and a clerk carrying a folder. She had come herself because a Committee warrant opened only under the Committee seal, and she was the one who held it.
+Ysolde came down the path with two Crown Police officers and a clerk carrying a folder. She had come herself because a Committee warrant opened a school room only with a Crown officer's countersign, and the king's secretary outranked every officer on the path.
 Lysette was with them.
 She wore her Committee coat buttoned to the neck and held a paper in both hands like it could run away.
 
@@ -126,7 +126,7 @@ His voice cracked on the second word.
 
 Clara came down the path at a run.
 Her bag bounced against her hip.
-She had probably been woken by the bell and the message at the same time.
+Ysolde had sent for her, and the bell had woken her at the same time.
 
 She saw Tomas's wrist and went straight to him.
 
@@ -146,7 +146,7 @@ The skin had split and darkened.
 
 Tomas looked at Ione.
 
-"Since the first of November," Ione said. "In a cellar with a grate for a window. Last night he tried to pull the latch."
+"Two weeks. Since the weekend of the first," Ione said. "In a cellar with a grate for a window. Last night he tried to pull the latch."
 
 Clara's jaw tightened.
 
@@ -232,8 +232,7 @@ Ysolde pointed to the floor.
 "Show me," she said.
 
 Lysette set her bag down and took out a small glass lens in a brass frame.
-The lens for replaying what a room had seen.
-The Committee used it to replay the last minutes a place had seen.
+The Committee kept it as a focus for her tenet, which replays the last minutes a place has seen.
 
 Lysette knelt by the threshold.
 
@@ -243,6 +242,8 @@ The lake light made the lines under her eyes clearer.
 "I can hold the last minutes of the night," she said. "No more than that."
 
 "Do it," Ysolde said.
+
+A warrant search needed a replay on record. Eden saw her weigh it: the replay would show armor and no face.
 
 Lysette placed the lens on the boards and turned the ring once.
 
@@ -343,13 +344,11 @@ Lysette swallowed. "I can mark the place and time. Not the image. The lens will 
 
 Lysette took her pencil and wrote in the margin of the warrant. She wrote small. Her hand shook once and then steadied.
 
-When she stood, Eden noticed the pale square on the office file board she carried under her arm, where a label had been peeled away and replaced. The same kind of washed-out square had been above Lysette's desk for weeks now, where a house photograph used to hang.
-
 Eden looked past her to the wall behind the store desk. Nothing there but hooks and old rope marks. The room gave him nothing else.
 
 Outside, the older officer called in.
 
-"Matron's here."
+"The school matron is here for the students."
 
 Ysolde stepped out.
 
@@ -382,7 +381,7 @@ Ysolde's face did not change.
 
 Ione shook her head.
 
-"They moved him before dark," she said. "A man in a Crown Police coat came with a paper. He said transfer. He said school office."
+"They moved him that evening, after the lamp went out," she said. "A man in a Crown Police coat came with a paper. He said transfer. He said school office."
 
 Eden felt the morning go colder.
 

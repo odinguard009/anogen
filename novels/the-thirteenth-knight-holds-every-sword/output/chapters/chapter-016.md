@@ -14,6 +14,7 @@ The lake behind them looked ordinary.
 Gray water. Low wind. A few birds on the far bank.
 
 It did not look like a place that needed a prince.
+The boat-store rescue had gone from the matron to the palace in nine days, and the Crown Prince had come to see the door himself.
 
 Eden knew better.
 
@@ -121,7 +122,7 @@ The square guard waited.
 
 Valerius stepped to the chalk line.
 
-The sword at his hip moved with him, plain in its dark sheath. Eden had heard its name once in a guardroom whisper and knew it: Verdict.
+He put out his hand, and a greatsword of washed-out wood with a steel edge rose out of the white mark and stood point-down in the boards. Eden knew its name from a guardroom whisper: **[Kest]**.
 
 "Bring the key," he said.
 
@@ -154,6 +155,7 @@ Not smoke. Not light. A flat gray wall, the height of a man, standing where the 
 It was there. Then it was gone.
 
 Valerius let out one breath.
+He lifted his hand. The sword sank back into the chalk, and the line was only chalk again.
 
 Only one. But Eden saw the cost in it, the small pause, the way his shoulders settled after.
 

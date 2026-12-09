@@ -3,7 +3,7 @@
 The infirmary doors were open to the morning air on Friday.
 
 It was the twentieth of November, and the lake road was still wet from night rain.
-Eden walked fast with Ione Marsh beside him and Clara just behind.
+Eden walked fast with Ione Marsh beside him and Clara just behind. The matron had ordered a day check for both of them.
 Tomas Vell was on Rowan's back, carried by the older student as if this were the most normal thing in the world to him right then and there.
 
 Rowan had insisted.
@@ -52,7 +52,7 @@ Tomas sat up, tried to look dignified, and slid sideways.
 
 His shoulder hit Clara's arm.
 His foot caught the bed frame.
-He went down in a slow, helpless tilt and fainted on Clara's shoes for the second time in two days.
+He went down in a slow, helpless tilt and fainted on Clara's shoes for the second time that week.
 
 Clara closed her eyes.
 
@@ -312,7 +312,7 @@ The hum left the air. The room came back by pieces: bed rail, curtain, the smell
 Eden made his fingers open.
 He had not known they were closed.
 
-"Two are back from leave," he said.
+"Two are back from leave," he said. He said it flat, to see what Strent would do with it.
 
 Ysolde's eyes narrowed.
 

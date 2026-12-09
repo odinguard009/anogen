@@ -304,11 +304,9 @@ The oven door banged.
 
 A blast of hot air and white flour burst out toward Clara's face.
 
-Seraphine moved before anyone spoke.
+Eden moved before anyone spoke.
 
-A red shimmer flashed at her shoulder.
-
-Wings burst from the air behind her, bright and thin, and turned the blast up and away.
+He did not say the name. Two flat black plates stood out of his shadow for one breath, thin as leaves, and the flour hid them. They turned the blast up and away.
 
 Not a wall.
 
@@ -320,17 +318,17 @@ White flour fell like snow.
 
 Clara coughed once.
 
-Seraphine dropped the wings and grabbed the tray with both hands. "Careful," she said.
+The plates sank back into his shadow. Eden caught the tray with both hands. "Careful," he said.
 
-Clara stared at her. "Thank you."
+Clara stared at him. "Thank you."
 
-Seraphine shrugged, but her hand shook a little.
+Eden shrugged, but his hand shook a little.
 
-Eden had seen the wings before, but never this close in a room full of steam and flour. They had not shielded Clara. They had turned the blast aside. A small thing. A hard thing. The kind of control that looked easy only after it was done.
+He had never used the wings in a room this full of people. They had not shielded Clara. They had turned the blast aside. A small thing. A hard thing. Steam and flour had been the only cover he had.
 
-Felix pointed at the air where the wings had been. "That was—"
+Felix pointed at the air where the plates had been. "That was—"
 
-"Useful," Seraphine said.
+"Flour," Eden said.
 
 Felix shut his mouth.
 

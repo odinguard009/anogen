@@ -2,7 +2,7 @@
 
 The Committee hall had been turned into a war room by Monday morning.
 
-It was the seventh of December, and the long table was covered in paper. Guard rosters. Gate plans. Guest lists. A drawing of the academy atrium with red marks at every door. A map of the northern line pinned flat under four brass weights.
+It was the seventh of December, and the long table was covered in paper. Guard rosters. Gate plans. Guest lists. A drawing of the academy atrium with red marks at every door. A map of the northern line, left from the war council that had used the hall at dawn, pinned flat under four brass weights.
 
 Valerius stood at the head of the table and listened to men argue.
 
@@ -14,7 +14,7 @@ He said it for the third time, striking the table with two fingers as if the tab
 
 "Close the doors," Dorran said. "Send the guests home. Put the cadets in their rooms. We can hold a dance after the dead are buried."
 
-"No one is buried," said Minister Ardell, whom Valerius knew too well.
+"No one is buried," said Minister Ardell. Valerius knew him as the thin man who spoke little and meant it.
 
 "Not yet," Dorran snapped.
 
@@ -166,7 +166,7 @@ Of course she did.
 
 Valerius nodded once.
 
-Count Merrow stood near the wall, a little apart from the ministers. Valerius knew him at once, as he always did. He was older than most men in the room, with gray at his temples and a calm that made younger men nervous. He had taught Valerius to read a room before Valerius had learned to read a battlefield.
+Count Merrow stood near the wall, a little apart from the ministers, still in the coat he had worn to the war council. Valerius knew him at once, as he always did. He was older than most men in the room, with gray at his temples and a calm that made younger men nervous. He had taught Valerius to read a room before Valerius had learned to read a battlefield.
 
 Merrow's eyes were on the map.
 

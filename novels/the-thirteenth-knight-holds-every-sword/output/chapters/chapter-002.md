@@ -144,7 +144,7 @@ Brandmeier waited. Her mouth was already preparing the next sentence.
 
 "Were you?"
 
-Lysette stood in the aisle with her pencil out. She would write a lie down twice.
+Lysette sat two rows forward with her pencil out. She would write a lie down twice.
 
 "No."
 

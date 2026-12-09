@@ -115,5 +115,18 @@
       "pacing_shape": "uneven: a racing run-on, then one-line fragments",
       "hook_type": "a promise or threat"
     }
+  },
+  {
+    "chapter": 60,
+    "picks": {
+      "opening_type": "action already in progress",
+      "scene_shape": "slow reveal in a single location",
+      "tension_type": "social exposure",
+      "emotional_tone": "irritation that hides worry",
+      "comic_device": "a running gag, lightly touched",
+      "conflict_type": "losing fight with a costly exit",
+      "pacing_shape": "fast dialogue sprint, then one slow paragraph",
+      "hook_type": "reversal of fortune"
+    }
   }
 ]

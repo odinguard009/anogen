@@ -16,7 +16,7 @@ Eden knew the word for **[Umra]**. He said it in the dark.
 
 One flash. One hard sound. Black plate covered him from boots to helm in a single beat. A faint gold line ran along every seam and the edge of the narrow helm; a white thread sat where a face should have been. The air around him went cold and quiet, the way deep shadow goes quiet. He stepped into the doorway.
 
-The front room was empty at first glance. A switchboard wall filled one side, twelve steps of copper and glass. A mana orb hung in a brass ring above it, the kind Crown buildings keep so a guard can read a stranger. It rings one tone for each step of what a person's tank holds, and it gave its three low notes for Eden as he came in, too soft to carry past the door. Two desks stood in front of it, and a lamp cord hung above the nearer desk. The night supervisor sat behind that desk in a gray coat, with a badge pinned over her heart. Her hands were folded. They did not move when she spoke.
+The front room was empty at first glance. A switchboard wall filled one side, twelve steps of copper and glass. Two desks stood in front of it, and a lamp cord hung above the nearer desk. The night supervisor sat behind that desk in a gray coat, with a badge pinned over her heart. Her hands were folded. They did not move when she spoke.
 
 "Hello, dear," she said. Her voice was warm and kind. It was also three voices at once: a man, a child, and an old woman.
 
@@ -118,9 +118,9 @@ A door at the end of the room opened. Vesk stepped in, black Void armor from boo
 
 "Clean?" Vesk asked.
 
-"Clean," Eden said. "The orb read me at three. It did not hear the fourth."
+"Clean," Eden said.
 
-Vesk looked at the switchboard. The mana orb above the board still held the notes it had rung for Eden: three low tones, and under them a faint fourth that only Eden seemed to hear. He did not ask about the gold light, and he did not look too long at the black plate.
+Vesk looked at the switchboard. He did not ask about the gold light, and he did not look too long at the black plate.
 
 "Four names went missing down this line," Vesk said. "The Year 4 girl is back at the gate, shaking, with no memory of the call. The three from the weekend are still out."
 

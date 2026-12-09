@@ -754,3 +754,7 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 
 ## 2026-12-09 - Pair draw (ch 7): the hat decides, asking is a courtesy
 - Outline ch 7 says the lantern draw sets the Ball pairs and Seraphine rigs it by drawing her own name. Ch 1 has Rowan ask Clara, and the hat then gives him Clara (Felix: "Of course"). Decision: pairs are set by the hat; asking each other is a courtesy the hat may ignore (Lysette says so in ch 7); Rowan and Clara drawing each other is luck that Felix doubts. Slips before the draw (ch 4, 6, 10) are per-student entries with a pre-numbered lantern; the hat sets who shares it. No chapter text beyond that line changed.
+
+## 2026-12-09 - Ch 3 mana orb cut; subtraction pass over ch 1-50
+- The orb in the exchange had no job (Eden already knew the Veil by its hands). Cut from ch 3; the "faint fourth tone" hint is dropped from ch 3 (bible/characters.md, outline arc-1, knowledge, summaries updated). Plant it again only in a scene where an orb is already needed.
+- Ch 1-50 are re-read with the subtraction test (rules 40-42): decoration persons and objects are cut, patches that only added a reason with a new object are undone. Results in process/records/plot-audit.md section K.

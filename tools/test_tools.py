@@ -351,10 +351,31 @@ def canon_tests():
     check("canon flags meta word and narration we, not speech", [f[0] for f in flags] == [1, 3, 5], str(flags))
     import scene_logic_check as slc
     nlc = chr(10)
-    good = nlc.join(["## Scene 1", "- Purpose: evidence", "- Why now: the lamp fell", "- Location and time: dock, dusk", "- Present:", "  - Eden at the crank because duty", "- Props:", "  - wire because it carries the lanterns; it sags", "- Chain: sag -> jam -> crack -> fall", "- Dialogue: Eden orders a stop", "- Close: wire taut -> slack", "- Terms: none: no system word", "- Risk: none seen"])
+    good = nlc.join(["## Scene 1", "- Purpose: evidence", "- Why now: the lamp fell", "- Location and time: dock, dusk", "- Present:", "  - Eden at the crank because duty; without: nobody turns the crank", "- Props:", "  - wire because it carries the lanterns; without: no sag, no fall", "- Chain: sag -> jam -> crack -> fall", "- Dialogue: Eden orders a stop", "- Close: wire taut -> slack", "- Terms: none: no system word", "- Risk: none seen"])
     sc = slc.parse(good)
     check("scene card parses one scene with all fields", len(sc) == 1 and all(f in sc[0] for f in slc.FIELDS), str(sc[0].keys() if sc else sc))
     check("scene card 'because' is read from list items", slc.lead(sc[0]["present"][0]) == "Eden at the crank", str(sc[0]["present"]))
+    import tempfile as _tf
+    _nb = Path(_tf.mkdtemp(prefix="slc-"))
+    (_nb / "cards").mkdir()
+    (_nb / "ch-001.md").write_text("# Chapter 1: T" + nlc + nlc + "Eden turned the crank. The wire sagged, then the wire jammed." + nlc, encoding="utf-8")
+    _old = (slc.DRAFTS, slc.CHAPTERS, slc.card_path)
+    slc.DRAFTS, slc.CHAPTERS, slc.card_path = _nb, _nb, (lambda n: _nb / "cards" / f"ch-{n:03d}-logic.md")
+    try:
+        (_nb / "cards" / "ch-001-logic.md").write_text(good, encoding="utf-8")
+        check("a card with because and without passes the check", not slc.check(1, False), str(slc.check(1, False)))
+        (_nb / "cards" / "ch-001-logic.md").write_text(good.replace("; without: no sag, no fall", ""), encoding="utf-8")
+        check("a prop line without 'without:' is an ERROR", any("without" in e for e in slc.check(1, False)))
+        (_nb / "cards" / "ch-001-logic.md").write_text(good.replace("; without: no sag, no fall", "; without: nothing"), encoding="utf-8")
+        check("'without: nothing' is not a reason", any("without" in e for e in slc.check(1, False)))
+        (_nb / "ch-001.md").write_text("# Chapter 1: T" + nlc + nlc + "Eden turned the crank. The wire sagged." + nlc, encoding="utf-8")
+        (_nb / "cards" / "ch-001-logic.md").write_text(good, encoding="utf-8")
+        check("a prop named once in the chapter is an ERROR", any("only once" in e for e in slc.check(1, False)), str(slc.check(1, False)))
+        (_nb / "cards" / "ch-001-logic.md").write_text(good.replace("no sag, no fall", "no sag, no fall; plant: ch 9"), encoding="utf-8")
+        check("a marked plant may appear once", not any("only once" in e for e in slc.check(1, False)))
+    finally:
+        slc.DRAFTS, slc.CHAPTERS, slc.card_path = _old
+        shutil.rmtree(_nb, ignore_errors=True)
     bad = good.replace("- Chain: sag -> jam -> crack -> fall", "- Chain: it broke")
     check("a chain without arrows is detected", "->" not in " ".join(slc.parse(bad)[0]["chain"]))
     retired = [r for r in cc.retired_check() if r[0] == "ERROR"]

@@ -132,7 +132,7 @@ Elysmar is alive. Its mind is Aiwa, the mother of every living thing on it, incl
 Nobody. The Dragon suspects (it kept the Covenant's records). The Tutor knows and will not say.
 
 #### Reveal rungs (REVISED: mother truth delayed to ~ch 425, 50% of total story)
-- HINT (already on page): ch 1 grass green out of season where he sleeps; ch 3 the mana orb's tones and the faint fourth; the Kindling.
+- HINT (already on page): ch 1 grass green out of season where he sleeps; the Kindling. (The faint fourth orb tone was cut from ch 3 on 2026-12-09: no orb in that scene had a function. Plant it only where an orb is already needed in the scene.)
 - HINT (planned, arc 1): ch 27 the first reading on the page; ch 31 a Wall veteran: "The ground's cold here. Like she turned her back."; ch 41 in the Mawgate tunnel Eden's reading goes blank for a heartbeat; ch 47 Felix: "Something said my name back."; ch 50 dying Harrow: "She stopped reading me."
 - DOUBT: ch 230 the Tutor: "Who do you think writes your name in your head?"
 - EVIDENCE: ch 425 (Arc 9, the short Vault arc) Myrrhen through Clara: "I am not the oldest. I am her eldest." (mother truth revealed here, 50% of total story; aligned with series.md 2026-11-29)

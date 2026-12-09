@@ -94,7 +94,7 @@ Ch 1-3: 2-3 Nov. Ch 4-10: 4-13 Nov. Ch 11-19: 14 Nov to 3 Dec. Ch 20-23: 5-10 De
 |---|---|---|
 | 1 | war dream goes quiet when Lysette cries; the feather handkerchief she keeps "to wash"; roof garden green out of season; Rowan invited Clara to the Ball | 205; 140/175/600; 580; 47 |
 | 2 | locked door with a silver hairpin in the keyhole (Ynde); the Tutor; Valerius: "So you've finally stopped hiding?" | 172-176, 197; 340; S1 |
-| 3 | exchange call list: Year 5 families, Rowan's circled; "you smell of the deep dark"; Inead hums one note; mana orb: three tones and a faint fourth; Umra | 18, 24; 50; 176; 420-425 |
+| 3 | exchange call list: Year 5 families, Rowan's circled; "you smell of the deep dark"; Inead hums one note; Umra | 18, 24; 50; 176; 420-425 |
 | 4 | Seraphine treats Eden as an old friend; Lysette sees he reacts late to everything but danger | S1 (35); 36 |
 | 5 | gray dust in a test lantern's wick, jarred at the lake (graft stuff); who rigged the wire | 22, 95 |
 | 6 | Rowan's light matches the Lirenne fresco; wilted flowers revive where Clara sits; the lantern wire requisition signed by a dead master | 110; 480; 40 |

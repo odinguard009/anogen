@@ -12,7 +12,7 @@ Tue 3 Nov, before six. Eden dreams of a board, a bent silver pin and a locked do
 hook: question | open: why the prince knows him; the bent pin; the roof | debts: the handkerchief (ch 1); the spare timetable | knows: Lysette counts his absences; Felix knows the roof; Valerius sees Eden as someone to watch | first-use: none (no power used)
 
 ## Ch 3 - Exchange
-Tue 3 Nov, night, the telephone exchange two streets from the academy. A girl from Year 4 went missing; her dead mother's voice told her to come. Ysolde: "End it silent... no paper." Eden puts on **[Umra]** before the doorway (the Crown guard-orb at the door gives one tone per step), then speaks **[Exa]** into his shadow and calls **[Inead]**. He cuts a black opening into the cable shadow: **[Vacuss Door]**. The Veil says "You have listened to too many dead people." Eden: "One. Mine." It dies in gray. Vesk arrives at the door; the telephone rings with no voice.
+Tue 3 Nov, night, the telephone exchange two streets from the academy. A girl from Year 4 went missing; her dead mother's voice told her to come. Ysolde: "End it silent... no paper." Eden puts on **[Umra]** before the doorway, then speaks **[Exa]** into his shadow and calls **[Inead]**. He cuts a black opening into the cable shadow: **[Vacuss Door]**. The Veil says "You have listened to too many dead people." Eden: "One. Mine." It dies in gray. Vesk arrives at the door; the telephone rings with no voice.
 hook: reveal | open: who sent the Veil; the girl's rescue; Ysolde's sealed report | debts: the sealed report | knows: Vesk and Ysolde know Eden fought the Veil | first-use: **[Umra]**, **[Exa]**, **[Inead]**, **[Vacuss Door]** (see techniques.md)
 
 ## Ch 4 - Paper Slips

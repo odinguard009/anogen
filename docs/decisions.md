@@ -142,3 +142,10 @@ Audit report: novels/the-thirteenth-knight-holds-every-sword/process/records/arc
 - tools/check_chapter.py: the bare-dust rule accepts "gray dust" as well as "grey dust" and its messages say "gray dust" (owner order 2026-12-09: US English, world-lock section 22). Without this, 18 chapters failed validate after the gray/grey conversion. `rehash_lock.py` run; engine lock updated.
 - tools/context_pack.py: the World lock section cap 40000 -> 44000 (the world lock grew with section 23).
 - Chapter 5 trimmed by hand from 2551 to under 2500 words (a duplicated boat-stand beat and three filler lines cut).
+
+## 2026-12-09 - Subtraction test, rules 40-42 (owner order, after the mana orb in ch 3)
+- The ch 3 mana orb was added only to give a canon hint (the faint fourth tone) a source; it had no job in the scene. Owner: cut it, and find the same fault in every chapter and stop it for good.
+- engine/writing-standard.md section I: rule 40 (a reason to be there is not a function: delete the thing in your head; if the chain, a choice, a clue, a cost or a relationship beat is unchanged, cut it), rule 41 (whatever gets its own sentence or explanation must act or be a named plant; ambient dressing gets a clause at most), rule 42 (a fix may not add a decoration).
+- tools/scene_logic_check.py: every Present and Props card line needs `without: <what is lost>` ("nothing" is an ERROR); a prop named only once in the chapter is an ERROR unless marked `plant: ch N`. Tests added in tools/test_tools.py.
+- tools/decor_scan.py (new, report only): lists once-mentioned props and glossary names as candidates for the subtraction test.
+- Checklist (factory template and the novel), world-lock section 23 and roles/writer.md carry the same three tests.

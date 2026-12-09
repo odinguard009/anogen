@@ -9,9 +9,10 @@ process/records/scene-logic-checklist.md, section A) BEFORE drafting. This tool 
   1. the card exists (required from the chapter number `scene_logic_from` in input/rules/text-guard.json;
      an older chapter is checked only when it has a card),
   2. every scene block has every required field filled (not empty, not "TBD"),
-  3. every "Present" and "Props" line says "because <reason>",
-  4. each present person and each prop named on the card appears in the chapter text
-     (a card that names things the chapter never shows, or a chapter that skips the card, is out of sync).
+  3. every "Present" and "Props" line says "because <reason>" AND "without: <what the scene loses if it is cut>"
+     (rule 40, the subtraction test: a reason to be there is not a function; "without: nothing" is an ERROR),
+  4. each present person and each prop named on the card appears in the chapter text, and a PROP appears at
+     least twice (a prop that is named once did nothing); a deliberate one-mention plant says "plant: ch N".
 It cannot judge whether a reason is good. Reading the chapter with the Beat Justification Test
 (checklist section B) stays mandatory.
 """
@@ -80,10 +81,15 @@ def check(n, enforce):
                 if not re.search(r"\bbecause\b", item, re.I):
                     out.append(f"ERROR ch {n} scene {i}: '{item[:50]}' in {f} has no 'because <reason>'")
                     continue
+                m = re.search(r"\bwithout\s*:\s*(.+)$", item, re.I)
+                if not m or m.group(1).strip().lower().strip(" .") in EMPTY | {"nothing", "none", "no change", "nothing changes"}:
+                    out.append(f"ERROR ch {n} scene {i}: '{lead(item)[:50]}' in {f} has no 'without: <what is lost>' (rule 40: a thing that changes nothing is cut)")
                 name = lead(item).lower()
                 key = name.split()[0] if f == "present" else name
                 if text and key and key not in text:
                     out.append(f"ERROR ch {n} scene {i}: '{lead(item)}' is on the card but never appears in the chapter text")
+                elif f == "props" and text and key and len(re.findall(re.escape(key), text)) < 2 and not re.search(r"\bplant\s*:", item, re.I):
+                    out.append(f"ERROR ch {n} scene {i}: prop '{lead(item)}' appears only once in the chapter: it does nothing; cut it, make it act, or mark 'plant: ch N'")
         chain = " ".join(sc.get("chain", []))
         if chain and "->" not in chain and "→" not in chain and "none" not in chain.lower():
             out.append(f"ERROR ch {n} scene {i}: chain must be written as A -> B -> C -> result (or 'none: <why no mechanism>')")

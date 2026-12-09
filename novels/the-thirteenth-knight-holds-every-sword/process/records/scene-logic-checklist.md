@@ -6,7 +6,7 @@ Use this before drafting and in the four revision passes (owner order 2026-12-09
 Revision passes: Pass 1 logic and cause (B, C), Pass 2 canon and props (D, F), Pass 3 staging and clarity (E), Pass 4 style and proofread.
 
 ## A. Scene Card (one block per scene; save as `process/drafts/cards/ch-NNN-logic.md` BEFORE drafting)
-`python3 tools/scene_logic_check.py N` reads this exact shape. Every field is filled. "Present" and "Props" lines say `because <reason>`. The chain uses `->`.
+`python3 tools/scene_logic_check.py N` reads this exact shape. Every field is filled. "Present" and "Props" lines say `because <reason>; without: <what the scene loses>`. "without: nothing" means cut it (rule 40). The chain uses `->`.
 
 ```md
 ## Scene 1
@@ -14,9 +14,9 @@ Revision passes: Pass 1 logic and cause (B, C), Pass 2 canon and props (D, F), P
 - Why now: the trigger (what in the previous scene or the world makes this happen now)
 - Location and time: where, when
 - Present:
-  - Name at position, facing what, holding what because reason for being here
+  - Name at position, facing what, holding what because reason for being here; without: what breaks in the chain, a choice, a clue or a cost if this person is cut
 - Props:
-  - Object because why it exists in this place (canon or location function); used to do what
+  - Object because why it exists in this place; without: what breaks if it is cut; used to do what (named once only if marked `plant: ch N`)
 - Chain: trigger -> mechanism -> failure or success -> visible result -> consequence (or "none: why no mechanism")
 - Dialogue: who speaks to do what (ask, order, hide, test, calm, bait, bargain)
 - Close: states that change and are closed (door open -> shut, wings open -> folded, wire taut -> slack)
@@ -33,6 +33,10 @@ For each beat, answer:
 5. Why this method/object/word? (canon/practical/social reason)
 6. What changes immediately? (result)
 7. What must the reader understand?
+
+8. Subtraction test (rule 40): delete this person, object or line. Does the chain, a choice, a clue, a cost or a relationship beat change? If not, cut it. "It belongs in this place" is a reason to stand there, not a job.
+9. Attention test (rule 41): does it have its own sentence, description, name or explanation? Then it must act in this scene or be a marked plant. Ambient dressing gets a clause at most.
+10. Patch test (rule 42): the fix for a missing reason may only use things already in the scene. A new object or bystander added to carry a hint is cut.
 
 If any answer is missing: rewrite or cut the beat.
 

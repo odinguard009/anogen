@@ -167,5 +167,18 @@
       "pacing_shape": "single long scene",
       "hook_type": "unexpected arrival"
     }
+  },
+  {
+    "chapter": 64,
+    "picks": {
+      "opening_type": "the middle of a bet or wager",
+      "scene_shape": "ensemble scene with conflicting goals",
+      "tension_type": "outmatched opponent",
+      "emotional_tone": "pride that costs something",
+      "comic_device": "literal-minded reply",
+      "conflict_type": "ambush",
+      "pacing_shape": "mosaic of short scenes",
+      "hook_type": "an action shown with no explanation"
+    }
   }
 ]

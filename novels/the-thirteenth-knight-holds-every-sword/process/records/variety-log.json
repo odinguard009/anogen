@@ -258,5 +258,18 @@
       "pacing_shape": "two spikes with a breather",
       "hook_type": "reveal that reframes the chapter"
     }
+  },
+  {
+    "chapter": 71,
+    "picks": {
+      "opening_type": "a sound heard before anything is seen",
+      "scene_shape": "escape or pursuit",
+      "tension_type": "hidden information",
+      "emotional_tone": "dread under ordinary routine",
+      "comic_device": "a running gag, lightly touched",
+      "conflict_type": "losing fight with a costly exit",
+      "pacing_shape": "mosaic of short scenes",
+      "hook_type": "question left open"
+    }
   }
 ]

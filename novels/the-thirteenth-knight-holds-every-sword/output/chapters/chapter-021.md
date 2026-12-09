@@ -24,7 +24,7 @@ Eden stood by the cabinet with a box of lantern forms. He had come to drop them 
 
 He did not.
 
-The office was full of Ball work. Paper lists on the desk. More lists on the chair. A ribbon sample pinned to the board for no reason Eden could understand. Someone had left a box of place cards open, and the names inside sat in neat stacks like small obedient soldiers.
+The office was full of Ball work. Paper lists on the desk. More lists on the chair. Someone had left a box of place cards open, and the names inside sat in neat stacks like small obedient soldiers.
 
 Lysette had been at it since before breakfast. He could tell from the cup at her elbow. It was cold. She had forgotten it the way she forgot food when paper started piling up.
 

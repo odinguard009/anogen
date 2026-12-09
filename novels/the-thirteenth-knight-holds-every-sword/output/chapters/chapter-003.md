@@ -16,7 +16,7 @@ Eden knew the word for **[Umra]**. He said it in the dark.
 
 One flash. One hard sound. Black plate covered him from boots to helm in a single beat. A faint gold line ran along every seam and the edge of the narrow helm; a white thread sat where a face should have been. The air around him went cold and quiet, the way deep shadow goes quiet. He stepped into the doorway.
 
-The front room was empty at first glance. A switchboard wall filled one side, twelve steps of copper and glass. Two desks stood in front of it, and a lamp cord hung above the nearer desk. The night supervisor sat behind that desk in a gray coat, with a badge pinned over her heart. Her hands were folded. They did not move when she spoke.
+The front room was empty at first glance. A switchboard wall filled one side, twelve steps of copper and glass. Two desks stood in front of it, and a lamp cord hung above the nearer desk. The night supervisor sat behind that desk in a gray coat. Her hands were folded. They did not move when she spoke.
 
 "Hello, dear," she said. Her voice was warm and kind. It was also three voices at once: a man, a child, and an old woman.
 

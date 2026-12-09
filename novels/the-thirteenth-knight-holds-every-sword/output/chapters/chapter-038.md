@@ -28,7 +28,7 @@ It was barely a gesture. A spark jumped anyway.
 
 The kindling caught. So did the brim of Clara's hat.
 
-Clara, who had come up on the ration van to help the cook, was sitting on the crate beside the fire, half asleep with her chin in her collar.
+Clara was sitting on the crate beside the fire, half asleep with her chin in her collar.
 
 The hat went up with a soft whoof. For one second no one moved.
 
@@ -78,7 +78,7 @@ After that the fire held. They sat around it on crates and stones.
 
 Felix passed around a tin of bad nuts. Rowan burned his fingers on a cup and pretended he had not. Clara kept touching the ruined hat like it might forgive her.
 
-Okoru stayed for a while, said nothing useful, and left. Seraphine came late, stole two nuts, and sat with her boots too close to the flames.
+Seraphine came late, stole two nuts, and sat with her boots too close to the flames.
 
 The wall above them was black. The sky above that was blacker.
 
@@ -204,7 +204,7 @@ Only the facts she could prove. No guess.
 
 No name. No blame.
 
-She did not look at Eden while she did it. Eden kept his hands on his knees.
+She did not look at Eden while she did it. Eden kept his hands on his knees and watched her thumb on the rim of the cup, and did not let himself look higher.
 
 The heat from the fire touched his face. The rest of him was cold.
 

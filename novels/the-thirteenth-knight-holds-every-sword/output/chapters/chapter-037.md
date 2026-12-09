@@ -148,7 +148,7 @@ Okoru was in the store room when the courier came back.
 
 The room smelled of paper, lamp oil, and old stone dust. Boxes sat along the wall in bad stacks. The table had one clean square in the middle like it had been saved for trouble.
 
-The courier held a thin file in one hand and Eden's request slip in the other. Ysolde had left the decision with Okoru, the senior officer on the wall. He took one look at the slip and read it aloud.
+The courier held a thin file in one hand and Eden's request slip in the other. Okoru, who kept the store room key, took one look at the slip and read it aloud.
 
 "PR 110."
 

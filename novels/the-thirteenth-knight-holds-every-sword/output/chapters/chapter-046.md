@@ -126,7 +126,7 @@ The clerk moved.
 
 On the far side of the lane, a guard in Kest's colors ran in from the broken tents, one of the line troops Eden knew by the crown seal on their gear. He dragged the point of his greatsword across the stones and left a straight chalk line behind it.
 
-On the other side of that line stood Valerius, who had come up with the evening relief and been caught in the camp when the ground opened. He raised his hand.
+On the other side of that line, Valerius raised his hand.
 
 A wall of frost climbed up from the ground, thin and white, catching the firelight.
 

@@ -2,7 +2,7 @@
 
 The garrison yard smelled of wet hay and lamp oil.
 
-Eden came in from the service road with Lysette, Felix, and a box of repaired buckles that no one needed urgently. Exa stayed in the barracks and Lysette's guns under her coat: cadets on a buckle errand carried boxes, not weapons.
+Eden came in from the service road with Lysette, Felix, and a box of repaired buckles that no one needed urgently.
 
 That was the point.
 
@@ -16,10 +16,6 @@ Normal. Almost.
 
 Vesk stood in the shadow of the armory wall in black Void armor, the slit of light in his helm, watching the yard like he owned it.
 
-He should not have been there. He was there anyway.
-
-He had followed them in from the service road by the gate and no one had stopped him at all on the way in here.
-
 A broad sergeant came out of the armory carrying a signal mirror and a coil of wire.
 
 The soldiers liked him. Eden could see it in the easy way they made room.
@@ -30,21 +26,7 @@ The sergeant grinned.
 
 "Morning. If the lamp man comes late again, I'm throwing him in the snow."
 
-Two soldiers laughed. Vesk came down from the wall and stood at Hask's boots. The black helm turned up toward the sergeant.
-
-Vesk did not speak. Nobody in the yard spoke to him, and that was what the armor was for.
-
-Hask did not look down. His eyes slid past the armor as if it were a wall.
-
-"Did someone say something?" he asked the soldier.
-
-The soldier shook his head. The armor did not move.
-
-"Nothing to see here, sergeant," Vesk said very quietly, and the soldier did not hear him.
-
-Hask rubbed his eyes and looked at the gate.
-
-"Long shift," he muttered, and stepped around him.
+Two soldiers laughed. Hask tucked the mirror under his arm and stepped around the stamping horses toward the gate office.
 
 Felix made a sound into his sleeve. Lysette did not. She was watching Hask.
 

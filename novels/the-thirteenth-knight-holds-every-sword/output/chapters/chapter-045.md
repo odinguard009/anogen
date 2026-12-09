@@ -14,7 +14,7 @@ In the morning he had carried water. At noon he had fixed a tent rope. In the af
 
 No one watched a kind man closely. No one asked why his store keys opened every lock. No one asked why oil and seal hoods came through his hands.
 
-He kept his hand near his coat. The white lamp was inside, a hard mana lamp he had borrowed from the store: after the garrison yard he knew a Veil's eyes went gray only in honest light.
+He kept his hand near his coat. The white lamp was inside. After the garrison yard he knew a Veil's eyes went gray only in honest light.
 
 * * *
 

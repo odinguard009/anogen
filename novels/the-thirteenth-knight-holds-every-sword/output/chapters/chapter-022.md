@@ -5,7 +5,7 @@ The lower-city ice house smelled of wet stone and old blood.
 It was the ninth of December, and the cold in the racks bit through Eden's coat as soon as he stepped inside. Stone shelves ran in rows from the front door to the back wall. Blocks of ice sat under cloth and straw. Meat hooks hung empty above them.
 
 This was not a place that should have held children.
-Vesk's scouts had counted six of them carried in the night before, and the Vigil had its order to take the place before the fourth bell.
+Six children had been carried in the night before.
 
 Vesk's voice came from the gallery above.
 

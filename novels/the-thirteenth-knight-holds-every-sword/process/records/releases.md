@@ -79,3 +79,10 @@ Kind: RECORD | Owns: published GitHub releases for this novel run | Not here: ch
 - Scope: chapters 1-50 after the scene logic audit (every chapter hand-patched where a beat had no reason on the page; `chapter_canon 1-50` = 0 errors; `gate.py N --check` PASS for all 50)
 
 - Notes: EPUBs rebuilt with `build_epub.py --range 1-N --force`; DOC files are RTF content saved as .doc (`export.build_rtf`), as before.
+
+
+## 2026-12-09 - subtraction pass re-upload (all five releases)
+
+- Tags: `by-opencode-ch001-010`, `-020`, `-030`, `-040`, `-050` (assets replaced with `--clobber`)
+
+- Notes: after rules 40-42 (mana orb cut from ch 3, decoration cut in ch 21/22/36/38/42, bad patches undone in ch 29/37/38/45/46). EPUB via `build_epub.py --range 1-N --force`; DOC is RTF content saved as .doc.

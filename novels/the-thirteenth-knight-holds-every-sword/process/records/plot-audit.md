@@ -432,3 +432,12 @@ Method: each chapter read in full against engine/writing-standard.md section I (
 - ch 48: duplicate "the ground answered" line cut.
 - ch 49: Harrow no longer crumbles to dust (he is alive in ch 50, chained, and dies there); literal "\n" text repaired; summary line for ch 49 corrected.
 - ch 50: no change needed.
+
+## K. Subtraction pass (owner order 2026-12-09; rules 40-42)
+- ch 3: mana orb cut (it had no job; the canon hint "faint fourth tone" is dropped from ch 3 and from bible/outline/knowledge/summaries); the supervisor's badge cut.
+- Undone patches that only added a reason with a new or wrong fact: ch 29 (Tutor and Landlord are two beings in the bible: back to the Tutor), ch 38 (Clara at the Wall by ration van: she is a Year 5 cadet), ch 45 (lamp "borrowed from the store": the store is the suspect's), ch 46 (Valerius "with the evening relief": outline and bible have him there already).
+- ch 37: Okoru "senior officer" replaced by a plain fact (he keeps the store room key; ch 31 calls him the arms master).
+- ch 36: Vesk's walk to Hask's boots and the soldier who "did not hear him" cut (no effect on the scene); the line explaining Exa and guns left in barracks cut (no reader asks). The outline keeps Vesk in the yard shadow; he still has no job there (open: give him one when ch 36 is next rewritten).
+- ch 21: ribbon sample "for no reason Eden could understand" cut. ch 38: Okoru "said nothing useful, and left" cut. ch 22: Vesk's scouts and the Vigil order cut to "Six children had been carried in the night before." ch 42: Gorrath explanation shortened to one clause.
+- Kept: Lysette's guns not fired in ch 32 and ch 34 (a reader asks why she does not shoot); the one-arm fixes; the lamp cord in ch 3 (used).
+- `decor_scan.py 1-50`: 176 once-mentioned props reviewed; all but the ribbon and badge are idioms or one-clause dressing.

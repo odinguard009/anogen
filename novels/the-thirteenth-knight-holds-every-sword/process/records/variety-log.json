@@ -63,5 +63,18 @@
       "pacing_shape": "two spikes with a breather",
       "hook_type": "a physical cost that arrives late"
     }
+  },
+  {
+    "chapter": 55,
+    "picks": {
+      "opening_type": "concrete setting detail",
+      "scene_shape": "cold open in action",
+      "tension_type": "an ally about to make an honest mistake",
+      "emotional_tone": "bitter irony",
+      "comic_device": "a character failing at a small task",
+      "conflict_type": "ambush",
+      "pacing_shape": "single long scene",
+      "hook_type": "a countdown number changes"
+    }
   }
 ]

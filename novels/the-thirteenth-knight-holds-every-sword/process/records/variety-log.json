@@ -89,5 +89,18 @@
       "pacing_shape": "fast start, slows into consequence",
       "hook_type": "danger arrives"
     }
+  },
+  {
+    "chapter": 57,
+    "picks": {
+      "opening_type": "the middle of a bet or wager",
+      "scene_shape": "ensemble scene with conflicting goals",
+      "tension_type": "resource shortage",
+      "emotional_tone": "dread under ordinary routine",
+      "comic_device": "literal-minded reply",
+      "conflict_type": "siege or defence of a place",
+      "pacing_shape": "mosaic of short scenes",
+      "hook_type": "emotional gut-punch"
+    }
   }
 ]

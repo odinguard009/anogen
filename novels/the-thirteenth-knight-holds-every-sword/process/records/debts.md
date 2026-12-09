@@ -4,4 +4,4 @@ Kind: LEDGER | Owns: small promises that must be paid | Not here: big threads ->
 - ch 3: Form 13-B must be filed by morning (Ysolde's note); Eden's left hand chill from Umra cleared with the armor.
 - [paid ch 40] Strent's maintenance signature on the drain seal (ch 8 signing, ch 24 reopening): Lysette sees the second signature in ch 23; the inquiry confirms it in ch 40 | planted: ch 8 | due: ch 40
 - [paid ch 40] Forged relief order and forged sergeant's signature after the Ball (ch 24): the inquiry finds the copy (ch 27), Ysolde reads it (ch 40) | planted: ch 24 | due: ch 40
-- [open] Oil and seal hoods from the Wall store, kept by the contract groundskeeper (ch 41): the Veil's lever | planted: ch 41 | due: ch 45
+- [paid ch 45] Oil and seal hoods from the Wall store, kept by the contract groundskeeper (ch 41): the Veil's lever | planted: ch 41 | due: ch 45

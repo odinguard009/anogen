@@ -93,3 +93,9 @@ Kind: RECORD | Owns: published GitHub releases for this novel run | Not here: ch
 - URL: https://github.com/odinguard009/anogen/releases/tag/by-opencode-ch001-060
 - Scope: cumulative chapters 1-60 (includes newly gated chapters 51-60; gate PASS for each).
 - Assets: chapters-1-60.doc (RTF content saved as .doc), chapters-1-60.epub (build_epub.py --range 1-60 --force).
+
+## 2026-12-09 - by-opencode-ch001-070 (cumulative 1-70)
+- Tag: `by-opencode-ch001-070`
+- URL: https://github.com/odinguard009/anogen/releases/tag/by-opencode-ch001-070
+- Scope: cumulative chapters 1-70 (includes newly gated chapters 61-70; gate PASS for each).
+- Assets: chapters-1-70.doc (RTF content saved as .doc), chapters-1-70.epub (build_epub.py --range 1-70 --force).

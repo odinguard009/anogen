@@ -271,5 +271,18 @@
       "pacing_shape": "mosaic of short scenes",
       "hook_type": "question left open"
     }
+  },
+  {
+    "chapter": 72,
+    "picks": {
+      "opening_type": "aftermath of an event, then back-fill",
+      "scene_shape": "preparation then execution",
+      "tension_type": "moral dilemma",
+      "emotional_tone": "pride that costs something",
+      "comic_device": "a character failing at a small task",
+      "conflict_type": "team fight with roles",
+      "pacing_shape": "single long scene",
+      "hook_type": "unexpected arrival"
+    }
   }
 ]

@@ -297,5 +297,18 @@
       "pacing_shape": "fast dialogue sprint, then one slow paragraph",
       "hook_type": "a countdown number changes"
     }
+  },
+  {
+    "chapter": 74,
+    "picks": {
+      "opening_type": "a countdown or deadline",
+      "scene_shape": "ensemble scene with conflicting goals",
+      "tension_type": "outmatched opponent",
+      "emotional_tone": "loneliness",
+      "comic_device": "mismatched expectations",
+      "conflict_type": "ambush",
+      "pacing_shape": "interrupted scene: cut away at the peak, return later",
+      "hook_type": "danger arrives"
+    }
   }
 ]

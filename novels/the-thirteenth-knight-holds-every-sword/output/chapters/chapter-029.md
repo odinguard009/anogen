@@ -451,7 +451,7 @@ That night Eden dreamed of a room with no walls.
 
 A board hung in the dark.
 
-Eden knew the Tutor at once. He sat behind it.
+Eden knew the voice at once, the Landlord of his old dreams. Tonight it had a face, and Eden thought of it as the Tutor. He sat behind the board.
 
 He was made of chalk lines and old paper. His eyes were kind and tired.
 

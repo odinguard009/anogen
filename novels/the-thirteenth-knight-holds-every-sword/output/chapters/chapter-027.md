@@ -2,7 +2,7 @@
 
 The mana press got to the Ball before the truth did.
 
-Eden saw the paper on Monday morning in the mess hall, folded beside a tray of hard rolls and burnt eggs. The front page blamed the Vigil for the lawlessness of the Ball. The headline used the word *lawlessness* twice, as if once had not been enough to make it true.
+Eden saw the paper on Monday morning in the mess hall, folded beside a tray of hard rolls and burnt eggs. The front page blamed the academy for the lawlessness of the Ball. The headline used the word *lawlessness* twice, as if once had not been enough to make it true.
 
 Felix read over a boy's shoulder.
 

@@ -151,7 +151,7 @@ His face changed.
 The crowd was too tight. Seraphine had turned to look at the darkened lamps. A laugh was still on her mouth.
 
 People pushed. Someone grabbed her sleeve and pulled the wrong way.
-Felix shoved through two dancers and pushed a man aside. He lifted his hands.
+The guards at the door had taken his rifle, and it sat in the coat check. Felix shoved through two dancers and pushed a man aside. He lifted his hands.
 
 **[Murk]** answered.
 
@@ -180,7 +180,7 @@ Toward Seraphine.
 
 Eden moved.
 
-He drove his will into the dark under the chandelier. The shadow on the floor stretched.
+The lanterns were dead, but moonlight through the glass still gave the chandelier a shadow on the floor. He drove his will into the dark under it. The shadow on the floor stretched.
 A black opening broke in the chandelier's own shadow.
 The falling iron hit the edge of that dark and vanished into it.
 The chain end swung over an empty floor and struck a pillar.
@@ -222,7 +222,7 @@ Eden kicked the hatch lid into his face. The lid slammed his nose and he fell ba
 Eden drew Exa and cut down as the first man rose again. The man blocked, steel met steel, and sparks jumped off the roof frame.
 Eden pressed in. The man shoved back, boots sliding on wet roof boards.
 
-The second man came around the hatch and lunged for Lysette. Lysette threw the lamp hook.
+The second man came around the hatch and lunged for Lysette. Lysette tore a lantern hook off the frame and threw it.
 It hit him in the shoulder. Not enough. He kept coming.
 Eden left his first man and slammed his shoulder into the second and they hit the roof rail hard.
 The man punched Eden's ribs. Eden took the hit, grabbed his coat, and drove his knee into the man's thigh.
@@ -316,7 +316,7 @@ For a breath.
 
 Then it jumped again.
 
-Eden drove Exa's pommel down on the fingers in the gap.
+Eden drove Exa's butt down on the fingers in the gap.
 
 The hand vanished.
 

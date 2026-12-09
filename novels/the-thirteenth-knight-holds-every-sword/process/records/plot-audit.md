@@ -402,3 +402,13 @@ Method: each chapter read in full against engine/writing-standard.md section I (
 - ch 18: "Embers" was a wrong name for the Ashen; why Ysolde thinks Rowan is wanted alive (circled twice, lantern on a card, men who mean to kill leave no card); why the matching order of two lists is damning (call list 3 Nov, Ball list born at the draw 9 Nov).
 - ch 19: Seraphine's "wings" were not canon (she has illusions, swaps and the red thread): the blast is now turned by Eden's Exa plates hidden in flour, as outline and summary already said; Felix gets "Flour."
 - ch 20: Ardell's introduction; why a war map is on the table (left from the dawn council); Merrow's presence.
+- ch 21: Eden's "Black Thirteen" jab now shows its reason (he tests whether the old story is what hurts her).
+- ch 22: why the ice house is raided (six children carried in the night before); "Embers" corrected to Ashen; Exa carried folded as a plain lance and fights as a lance (butt, not pommel); "she" before Mirelle named; wording cuts for the word and name caps.
+- ch 23: the reopened drain is shown as undoing Ysolde's Monday order; "Door" capital removed.
+- ch 24: why Felix's rifle is not at hand (taken at the door, in the coat check); the chandelier shadow has a light source (moonlight through the glass); Lysette's lamp hook is torn off the frame; "pommel" to lance butt.
+- ch 25: how Eden got from the roof to the lattice and how Lysette reached the hall; stone dust, not "gray dust", for the hanging; lance butt.
+- ch 26: the cloak is Eden's own (not Lysette's); frost, not sun, on the gloves.
+- ch 27: "the Vigil" to "the academy" in the paper's blame (the press blames the school).
+- ch 28: reason for the trip (first morning of the holiday); gray coat passed the seat where the card lay; duplicate Duke line cut.
+- ch 29: the Tutor in the dream tied to the Landlord's voice.
+- ch 30: the closing line no longer says the Duke told Tobin nothing after a whole talk; the card handover dated to the evening he came home.

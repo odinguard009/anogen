@@ -2,7 +2,7 @@
 
 Smoke filled the atrium.
 
-Eden hung from the glass lattice above it and watched the hall through the gray haze.
+Eden hung from the glass lattice above it and watched the hall through the gray haze. He had left Lysette on the roof with the guards and gone down the lattice, the one way into the hall that no terrorist was watching.
 
 Below, about forty hostages sat on the floor in the middle of the room. Coats torn. Hands up. Faces turned toward the stage. No one moving.
 
@@ -100,7 +100,7 @@ Eden ducked the chain, stepped in, and struck the man's throat with his forearm.
 The four doors broke open.
 More terrorists came in.
 
-Eden cut through the first. Steel rang. He parried the second blow, kicked the man in the knee, and slammed Exa's hilt into his jaw.
+Eden cut through the first. Steel rang. He parried the second blow, kicked the man in the knee, and slammed Exa's butt into his jaw.
 A third slashed at his back.
 Eden turned and blocked. The impact numbed his arm.
 He shoved the blade away and drove his shoulder into the attacker.
@@ -377,9 +377,7 @@ He had seen enough.
 
 Merrow rose slowly from beside the column.
 
-He brushed gray dust from his sleeve and looked up at the torn wall hanging.
-
-Eden knew the old Ostrevaal name from lessons, and Merrow clearly knew the work.
+He brushed stone dust from his sleeve and looked up at the torn wall hanging, a piece of old Ostrevaal threadwork that Eden knew only from lessons.
 
 "Shame about the threadwork," Merrow said.
 
@@ -403,7 +401,7 @@ He kept his hand at his side and said nothing about it.
 
 Eden looked for Lysette.
 
-He found her near the side door with a guard's hand on her arm.
+He found her near the side door with a guard's hand on her arm. She had come down the east stair with the guard squad.
 
 Smoke clung to her hair and to her cloak.
 

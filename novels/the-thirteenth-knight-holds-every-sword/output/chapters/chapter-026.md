@@ -412,7 +412,7 @@ He slept without the war dream.
 
 Dawn came cold and pale.
 
-Eden woke with his neck stiff and Lysette's cloak still over his legs. She had put it there sometime before morning.
+Eden woke with his neck stiff and his own cloak over his legs. She had put it there sometime before morning.
 
 The roof was empty.
 
@@ -434,7 +434,7 @@ Eden stood and crossed the roof.
 
 The stone was cold under his boots. The apple tree below was bare and dark, its branches holding a little frost.
 
-The gloves were still warm from the sun.
+The gloves were stiff with frost.
 
 He picked up the left one.
 

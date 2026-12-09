@@ -1,6 +1,6 @@
 # Chapter 28: Wrong Line
 
-The veinline north left at dawn.
+The veinline north left at dawn on the first morning of the holiday. Term was over, and Eden was going home.
 
 Eden took a seat by the window with his bag at his feet and his coat collar up. The car smelled of wet wool and old iron. A conductor checked his ticket, stamped it, and moved on without looking at his face.
 
@@ -182,7 +182,7 @@ It was just room to breathe.
 
 At the next stop, the seat across from him was empty.
 
-A folded card lay on the floor under it.
+A folded card lay on the floor under it. The gray coat had passed that seat once, at the fourth stop, with one hand low.
 
 Eden looked down the car.
 
@@ -418,9 +418,7 @@ The Duke pointed him toward the table.
 
 "You could try," Eden said.
 
-The Duke gave him a look.
-
-The Duke looked at him across the hall.
+The Duke gave him a look across the hall.
 
 "Any trouble?" he asked.
 
@@ -478,4 +476,4 @@ The house was warm. The door was shut.
 
 Behind them, the bright new bell hung by the door, quiet now.
 
-The road outside stayed empty in the winter dark, and for now that was enough for him tonight at least, here at home once again.
+The road outside stayed empty in the winter dark, and for tonight that was enough.

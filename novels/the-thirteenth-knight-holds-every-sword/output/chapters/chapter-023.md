@@ -36,7 +36,7 @@ The drain below the atrium was marked too.
 
 Not sealed.
 
-Reopened.
+Reopened. Ysolde had ordered it closed with iron on Monday.
 
 A second signature sat under the drain note.
 
@@ -442,7 +442,7 @@ Eden looked at him.
 
 "What information?"
 
-Felix lifted his chin. "Ball guard movements. door times. Which sergeant is in charge of the east stair."
+Felix lifted his chin. "Ball guard movements. Times at the doors. Which sergeant is in charge of the east stair."
 
 "And you used a bun."
 

@@ -114,7 +114,7 @@ Tobin waited.
 
 The Duke took the Ball guest card from his coat pocket.
 
-Eden had given it to him the night before. No speech. Just the card and the hour written in pencil on the margin.
+Eden had given it to him the evening he came home. No speech. Just the card and the hour written in pencil on the margin.
 
 09:17.
 
@@ -544,6 +544,4 @@ Tobin muttered something that sounded like respect and sounded like complaint.
 
 The Duke went in and shut the door.
 
-He said nothing to Tobin.
-
-Not yet.
+He would say nothing to Eden either, not until the boy had eaten.

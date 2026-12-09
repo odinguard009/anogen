@@ -5,6 +5,7 @@ The lower-city ice house smelled of wet stone and old blood.
 It was the ninth of December, and the cold in the racks bit through Eden's coat as soon as he stepped inside. Stone shelves ran in rows from the front door to the back wall. Blocks of ice sat under cloth and straw. Meat hooks hung empty above them.
 
 This was not a place that should have held children.
+Vesk's scouts had counted six of them carried in the night before, and the Vigil had its order to take the place before the fourth bell.
 
 Vesk's voice came from the gallery above.
 
@@ -14,7 +15,7 @@ Eden knew that voice. He had heard it in worse places than this.
 
 It was not Vesk's voice.
 
-It wore an officer's shape, borrowed from an Ember terrorist's shadow. Eden had seen the change happen in the alley: Vesk stepping into the man's shadow, the dark seam closing, the borrowed shape settling over him like a coat. **[Mott]**. Eden knew the trick by name: Mott, a shadow disguise that broke if the real man spoke.
+It wore an officer's shape, borrowed from an Ashen terrorist's shadow. Eden had seen the change happen in the alley: Vesk stepping into the man's shadow, the dark seam closing, the borrowed shape settling over him like a coat. **[Mott]**. Eden knew the trick by name: Mott, a shadow disguise that broke if the real man spoke.
 
 The real man was tied in the snow behind the ice house with cloth in his mouth.
 
@@ -22,7 +23,7 @@ So the shadow held.
 
 The false orders carried.
 
-Eden stayed low behind the first rack and counted.
+Eden stayed low behind the first rack and counted. Exa was already in his hand, wings folded, a plain black lance to anyone who looked.
 
 Six men on the floor. Two above. One at the cellar door.
 
@@ -54,7 +55,7 @@ Eden had the floor.
 
 The ice made every step a lie. If he rushed wrong, he would die between hooks and straw.
 
-He kept one hand on the hilt and waited.
+He kept one hand on Exa's shaft and waited.
 
 The guard by the cellar coughed. Another man rubbed his arms and stamped his feet. They were cold, bored, and armed. That was a bad mix.
 
@@ -112,7 +113,7 @@ The children's cellar door sat under the gallery stair. The broad man stood in f
 
 He did not look at Eden either. He looked at the room the way a wall looked at weather.
 
-The first Ember rushed Eden between two racks.
+The first Ashen rushed Eden between two racks.
 
 Eden stepped in on his front foot.
 
@@ -122,11 +123,11 @@ He turned his hip, let the man's line pass his shoulder, and cut back through th
 
 **Shadow Swing**.
 
-The black edge of his blade came around low and fast, close to his own leg, then up through the guard's guard. Steel rang. The man's weapon jumped wide.
+The black edge of the lance head came around low and fast, close to his own leg, then up through the guard's guard. Steel rang. The man's weapon jumped wide.
 
 The man swung again, shorter.
 
-Eden parried, took the inside, and drove him back into the ice rack with his shoulder. A hook fell from above and clanged beside them. Eden shoved the man down and kept moving.
+Eden parried, took the inside, and drove him back into the ice rack with his shoulder. A hook fell from above and clanged beside them. Eden shoved the man down, hooked his ankle with the lance and dropped him flat. Then he kept moving.
 
 A second man came from the right.
 
@@ -144,11 +145,7 @@ Eden dropped the point, drew breath, and thrust.
 
 The lance line shot through the narrow gap between rack and post. It took the second man in the meat of the shoulder and punched him into the straw. The third slipped on ice and went down hard.
 
-Eden pulled back before the third could grab his leg.
-
-The third slashed anyway, wild from the floor. The blade cut straw and missed Eden's boot by a hand.
-
-Eden stamped the man's wrist. The knife skittered under the rack.
+Eden stamped the third man's wrist. The knife skittered under the rack.
 
 He did not stop to finish it. The floor was still moving.
 
@@ -158,7 +155,7 @@ He slid.
 
 The hook came back high.
 
-Eden dropped under it. His shoulder hit a rack post. Pain flashed down his arm. He kept the blade up.
+Eden dropped under it. His shoulder hit a rack post. Pain flashed down his arm. He kept Exa up.
 
 The chain man rushed in to use the weight.
 
@@ -168,7 +165,7 @@ A fourth came straight over the fallen one.
 
 No room. No time.
 
-Eden met him blade to blade. Once. Twice. The third hit jarred Eden's teeth. The man was stronger and had room behind him.
+Eden met him steel to steel. Once. Twice. The third hit jarred Eden's teeth. The man was stronger and had room behind him.
 
 Eden did not.
 
@@ -202,7 +199,7 @@ Bad choice.
 
 Eden ran for the stair.
 
-A man lunged from between the racks to cut him off. Eden dropped low, slid on one knee over the ice, and came up under the man's arm. He struck the pommel into the man's ribs and shoved him into the post.
+A man lunged from between the racks to cut him off. Eden dropped low, slid on one knee over the ice, and came up under the man's arm. He struck the lance butt into the man's ribs and shoved him into the post.
 
 Another blade came down from the stair edge.
 
@@ -236,8 +233,6 @@ The broad man met him with the rim of his shield, not its face. He knocked the a
 
 He still did not leave the cellar door.
 
-Eden did not have time to look at it.
-
 He took the stair three steps at a time.
 
 The officer room was at the top, behind a plank door.
@@ -260,7 +255,7 @@ The leader drove in with his shoulder. Eden hit the table, slipped on papers, an
 
 Eden shoved him off, kicked the table into his knee, and cut for the wrist.
 
-The man jerked back. Eden's blade took cloth, not flesh. Eden drove a boot into his shin and cut again.
+The man jerked back. Exa's edge took cloth, not flesh. Eden drove a boot into his shin and cut again.
 
 The man slashed again. Eden caught the blade on Exa, turned it aside, and drove his knee into the man's thigh.
 
@@ -422,7 +417,7 @@ He was a line in a plan.
 
 Behind him, Vesk came to the door.
 
-She said nothing from the gallery.
+Mirelle said nothing from the gallery.
 
 Gorrath held the children's cellar door until the last child was lifted out.
 

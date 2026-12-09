@@ -342,7 +342,7 @@ The locket lay in her palm, shut.
 
 She said it like she wanted to be angry at them and could not quite manage it.
 
-"The Black Thirteen," Eden said.
+"The Black Thirteen," Eden said. He said it to see whether the old story was what hurt her.
 
 Lysette's hand closed over the locket at once.
 

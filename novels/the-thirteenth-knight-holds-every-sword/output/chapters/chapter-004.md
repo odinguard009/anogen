@@ -87,7 +87,7 @@ Seraphine dropped into the chair beside Felix and pulled the stack of slips towa
 
 Felix looked up. "Did he save it?"
 
-"No," Seraphine said. "The lantern won."
+"No," Seraphine said. "The lake won."
 
 Lysette did not smile. "The lanterns are paper. Each pair sends one across the lake on the wire before the dance. That is all."
 

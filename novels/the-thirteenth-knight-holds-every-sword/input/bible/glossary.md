@@ -5,6 +5,7 @@ Kind: FACT | Owns: registry of names and terms: spelling, one-line meaning, home
 ## Names
 - Ione Marsh — Year 5 student, rescued from the academy boat-store (ch 11-12); signs a statement in ch 13.
 - Tomas Vell — Year 5 student, rescued with Ione (ch 12); Clara heals his burn.
+- Jory — young cadet at the Wall camp (answers roll call in ch 42; frostbitten hands healed by Clara in ch 43).
 - Piers Lund — Year 5 student, the third taken; see the Piers Lund entry below (ch 41-50).
 - Halewick — a rail junction on the line north of the camp (ch 41).
 - The Bathtub — Felix's nickname for the black-water cistern under the Wall (ch 34); the name sticks.

@@ -18,7 +18,7 @@ Vesk was already outside. He stood by the tent rope like a thin patch of dark.
 
 "You counted slowly."
 
-Eden pulled his coat tight. They went down the side path behind the store tents.
+Eden pulled his coat tight. A cadet who reported a warm hole at midnight would be asked what he was doing out of his tent, so he meant to see it first. They went down the side path behind the store tents.
 
 The snow had frozen hard. It broke under his boots with a small sound.
 
@@ -38,7 +38,7 @@ The Wall rose above them like a black cliff. It was far bigger up close than it 
 
 From here the camp behind them felt small. The south wind came off the stone and cut through Eden's coat.
 
-Vesk led him to the place from the night before. A drain line. A crack in the old stone. A patch of ground that had been wrong for days.
+Vesk led him to the place he had found alone on his own rounds. A drain line. A crack in the old stone. A patch of ground that had been wrong for days.
 
 Eden knelt. The snow near the crack was thin. The earth under it was dark and wet.
 

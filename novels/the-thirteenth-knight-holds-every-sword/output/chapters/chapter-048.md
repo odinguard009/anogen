@@ -34,8 +34,6 @@ A scream rose from the center of the camp.
 
 Then the ground moved under Eden's boots.
 
-The ground answered it.
-
 At first it was only a tremor. Then the dirt rose like something breathing under it.
 
 The packed dirt in front of the command tents split open with a sound like wet rope tearing. The crack ran wide. Then wider. Sleepers stumbled out of nearby tents with blankets around their shoulders and no boots on their feet.

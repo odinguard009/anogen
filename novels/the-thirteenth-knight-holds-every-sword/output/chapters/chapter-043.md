@@ -136,9 +136,9 @@ Clara knelt in front of the cadet. Her voice went calm.
 
 "What's your name?" she asked.
 
-"Tomas," the cadet said.
+"Jory," the cadet said.
 
-"All right, Tomas," Clara said. "Look at me."
+"All right, Jory," Clara said. "Look at me."
 
 He looked.
 
@@ -148,9 +148,9 @@ She breathed out once. Then she used her healing.
 
 A soft green light came up from her palms. It was not bright.
 
-It moved over Tomas's fingers like warm water. The white in his skin began to fade.
+It moved over Jory's fingers like warm water. The white in his skin began to fade.
 
-Pink came back slowly. Tomas's shaking eased.
+Pink came back slowly. Jory's shaking eased.
 
 He let out a long breath. "It hurts," he said.
 
@@ -160,7 +160,7 @@ Rowan watched every second.
 
 He looked like he wanted to fight the cold with his bare hands. When the green light faded, Clara's shoulders dropped.
 
-Just a little. Tomas flexed his fingers.
+Just a little. Jory flexed his fingers.
 
 They moved. He laughed once, then cried again.
 
@@ -174,7 +174,7 @@ Her hand went to the crate. Just for a second.
 
 Eden saw her fingers press hard on the wood. Then she took her hand away and tucked it under the blanket.
 
-Rowan was still looking at Tomas. He missed it.
+Rowan was still looking at Jory. He missed it.
 
 Felix did not.
 
@@ -186,11 +186,11 @@ Rowan held it up like a prize. "Medicine," he said.
 
 Clara blinked. "What?"
 
-"For his ears," Rowan said. He crouched by Tomas and started rubbing the cadet's ear with the sock.
+"For his ears," Rowan said. He crouched by Jory and started rubbing the cadet's ear with the sock.
 
 Gently. Badly. Very seriously.
 
-Tomas froze. The two other cadets stared.
+Jory froze. The two other cadets stared.
 
 Felix looked at the sky as if asking for help. "Rowan," Clara said.
 
@@ -200,7 +200,7 @@ Felix looked at the sky as if asking for help. "Rowan," Clara said.
 
 "It is a warm sock," Rowan said. "That is still a sock."
 
-Tomas made a strange sound. It might have been a laugh.
+Jory made a strange sound. It might have been a laugh.
 
 Rowan nodded, proud. "See? Medicine."
 
@@ -212,7 +212,7 @@ Eden looked away so no one would catch him.
 
 * * *
 
-They sent Tomas back to his tent with his friends. Clara wrapped the blanket around herself again.
+They sent Jory back to his tent with his friends. Clara wrapped the blanket around herself again.
 
 Her hands stayed under it. Rowan bounced on his heels.
 
@@ -361,7 +361,7 @@ Clara shook her head.
 
 "They are just sore," she said.
 
-It was the same voice she used with Tomas.
+It was the same voice she used with Jory.
 
 Calm.
 Kind.

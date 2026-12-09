@@ -50,7 +50,7 @@ Lysette was already there, forcing the last civilians through the near door.
 
 "Inside!" she shouted. "Hands off the walls! Keep moving!"
 
-She caught a boy by the back of his coat as he slipped, set him on his feet, and shoved him forward. A woman tried to turn back for a bundle. Lysette took the bundle, threw it inside, and pushed the woman after it."
+She caught a boy by the back of his coat as he slipped, set him on his feet, and shoved him forward. A woman tried to turn back for a bundle. Lysette took the bundle, threw it inside, and pushed the woman after it.
 
 Eden and Rowan carried Clara between them. Her boots scraped the stone. She tried to stand on her own and failed.
 
@@ -60,7 +60,7 @@ Eden and Rowan carried Clara between them. Her boots scraped the stone. She trie
 
 Felix came last, walking backward with **[Nera]** up. He fired short mana-damped shots into the smoke to make the Husks flinch. One gray shape dropped. Another kept coming until Felix put a second shot into its knee.
 
-"door!" he shouted.
+"Bar it!" he shouted.
 
 The corridor swallowed them.
 

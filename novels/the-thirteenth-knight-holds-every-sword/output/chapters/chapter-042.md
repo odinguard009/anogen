@@ -166,7 +166,7 @@ Eden rubbed his face. "She almost opened every tent."
 
 "That was Gorrath too, wasn't it?"
 
-Vesk took another bite. "Gorrath likes tents," he said. "They have corners."
+Vesk took another bite. "I told him to answer for you if you came back late from the tunnel. You did not come back late. He did not get the message." He chewed. "Gorrath likes tents. They have corners."
 
 That was not an answer. It was also an answer.
 

@@ -132,7 +132,7 @@ A Husk rushed them from the left. One dark figure cut it down without turning it
 
 Two more Husks scrambled over the trench edge. Vesk stepped in, caught the first by the neck, and slammed it into the frozen ground. The second swung wild claws. Vesk ducked under the arm, drove a black blade through its chest, and shoved it back into the break.
 
-A third Husk leaped at Eden's back. He spun, caught its arm, and snapped it over his knee. He drove the Husk down face-first, punched the back of its skull, and ran on before the body settled.
+A third Husk leaped at Eden's back. He spun, caught its arm, twisted it, and snapped it over his knee. He hooked its ankle, kicked it flat, and stamped on its neck. He drove the Husk down face-first, punched the back of its skull, and ran on before the body settled.
 
 The soldiers stepped back as the dark figures pressed forward.
 
@@ -240,7 +240,7 @@ For a second there was fear there, and under it something like relief.
 
 The rest broke apart.
 
-His body crumbled into gray dust and fell across the snow.
+His knees gave. Eden kicked the fallen knife away, put a boot on his chest, and pinned him to the snow with the gray still climbing. He did not get up.
 
 The boy crawled away on his hands and knees.
 
@@ -304,12 +304,14 @@ Lysette stared at the empty snow.
 
 Her hands were still shaking. She closed them around the charm and forced them to stop.
 
-Behind her, Harrow's last gray dust slid into the churned ground, and the camp kept burning.
+Behind her, four soldiers dragged Harrow away in chains, and the camp kept burning.
 
-The hostage was alive. The night was not over.\n\nEden turned back toward the yard and started walking. Snow fell into the smoke ahead of him. Somewhere in the camp, people were still shouting for the living and the dead.
+The hostage was alive. The night was not over.
+
+Eden turned back toward the yard and started walking. Snow fell into the smoke ahead of him. Somewhere in the camp, people were still shouting for the living and the dead.
 
 Eden pulled his glove back over his scarred hand and looked toward the burning yard. The Mawgate tunnel mouth was still open. The dead were still coming from the broken ground.
 
-But Harrow was gone. The boy was breathing. That had to matter, even in a night like this.
+But Harrow was down. The boy was breathing. That had to matter, even in a night like this.
 
 He kept walking and did not look back. The snow kept falling behind him. The yard behind him was still burning in the dark. He did not let himself slow down until the smoke swallowed him. Not even then, not for long.

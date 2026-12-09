@@ -14,7 +14,7 @@ In the morning he had carried water. At noon he had fixed a tent rope. In the af
 
 No one watched a kind man closely. No one asked why his store keys opened every lock. No one asked why oil and seal hoods came through his hands.
 
-He kept his hand near his coat. The white lamp was inside.
+He kept his hand near his coat. The white lamp was inside, a hard mana lamp he had borrowed from the store: after the garrison yard he knew a Veil's eyes went gray only in honest light.
 
 * * *
 
@@ -97,7 +97,7 @@ Eden got to his feet. His breath came fast.
 His shoulder hurt.
 
 The Veil stood too.
-It smiled again. "Run," it said. Eden raised his blade. "Make me."
+It smiled again. "Run," it said. Eden raised Exa, wings folded flat. "Make me."
 
 * * *
 

@@ -422,3 +422,13 @@ Method: each chapter read in full against engine/writing-standard.md section I (
 - ch 38: why Clara is at the Wall (came on the ration van); four stray blank lines removed.
 - ch 39: the oil line's reason (light every lamp with one pull); "the king's question about the cold" corrected to the scarf.
 - ch 40: why Ysolde pulls the Wendell file.
+- ch 41: Vesk found the warm place alone first; why Eden goes at night before reporting (a cadet out of his tent at midnight would be asked why).
+- ch 42: why Gorrath answered for Eden at roll call (Vesk told him to cover a late return).
+- ch 43: the frostbitten cadet "Tomas" renamed Jory (Tomas Vell is another student); glossary entry added.
+- ch 44: three stray blank lines removed.
+- ch 45: where the white lamp came from and why it works (honest light, from the garrison yard); Exa named.
+- ch 46: squad number Squad One corrected to Squad Nine (ch 45); why Valerius is in the camp (evening relief).
+- ch 47: stray quote mark; the lowercase "door!" shout rewritten.
+- ch 48: duplicate "the ground answered" line cut.
+- ch 49: Harrow no longer crumbles to dust (he is alive in ch 50, chained, and dies there); literal "\n" text repaired; summary line for ch 49 corrected.
+- ch 50: no change needed.

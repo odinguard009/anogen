@@ -453,8 +453,6 @@ Eden walked behind them.
 
 Lysette came up beside him.
 
-
-
 "You knew that tunnel was bad," she said.
 
 Eden kept his eyes ahead.

@@ -128,5 +128,18 @@
       "pacing_shape": "fast dialogue sprint, then one slow paragraph",
       "hook_type": "reversal of fortune"
     }
+  },
+  {
+    "chapter": 61,
+    "picks": {
+      "opening_type": "a document, notice or letter",
+      "scene_shape": "two-person dialogue duel",
+      "tension_type": "betrayal suspected",
+      "emotional_tone": "awkward tenderness",
+      "comic_device": "deadpan understatement",
+      "conflict_type": "political maneuver",
+      "pacing_shape": "slow build to a sharp spike",
+      "hook_type": "decision with a price"
+    }
   }
 ]

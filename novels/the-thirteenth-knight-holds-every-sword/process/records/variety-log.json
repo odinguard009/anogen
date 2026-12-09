@@ -245,5 +245,18 @@
       "pacing_shape": "flat surface, tension underneath",
       "hook_type": "a small lie gets caught by the wrong person"
     }
+  },
+  {
+    "chapter": 70,
+    "picks": {
+      "opening_type": "a document, notice or letter",
+      "scene_shape": "investigation that reveals a wrong assumption",
+      "tension_type": "ticking clock",
+      "emotional_tone": "fear held in check",
+      "comic_device": "the straight man loses his composure once",
+      "conflict_type": "political maneuver",
+      "pacing_shape": "two spikes with a breather",
+      "hook_type": "reveal that reframes the chapter"
+    }
   }
 ]

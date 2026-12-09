@@ -37,5 +37,18 @@
       "pacing_shape": "uneven: a racing run-on, then one-line fragments",
       "hook_type": "reveal that reframes the chapter"
     }
+  },
+  {
+    "chapter": 52,
+    "picks": {
+      "opening_type": "action already in progress",
+      "scene_shape": "preparation then execution",
+      "tension_type": "moral dilemma",
+      "emotional_tone": "awkward tenderness",
+      "comic_device": "none this chapter: humor only in narration",
+      "conflict_type": "team fight with roles",
+      "pacing_shape": "slow build to a sharp spike",
+      "hook_type": "decision with a price"
+    }
   }
 ]

@@ -50,5 +50,18 @@
       "pacing_shape": "slow build to a sharp spike",
       "hook_type": "decision with a price"
     }
+  },
+  {
+    "chapter": 54,
+    "picks": {
+      "opening_type": "mid-argument, no context given",
+      "scene_shape": "journey with one hard interruption",
+      "tension_type": "promise at risk",
+      "emotional_tone": "embarrassment that turns into courage",
+      "comic_device": "dry self-deprecation",
+      "conflict_type": "trial or exam with rules",
+      "pacing_shape": "two spikes with a breather",
+      "hook_type": "a physical cost that arrives late"
+    }
   }
 ]

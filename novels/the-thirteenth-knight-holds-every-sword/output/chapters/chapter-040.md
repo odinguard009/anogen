@@ -1,4 +1,4 @@
-# Chapter 40: Dead Stamp
+# Chapter 40: Midnight Stamp
 
 Ysolde read Eden's report at midnight.
 

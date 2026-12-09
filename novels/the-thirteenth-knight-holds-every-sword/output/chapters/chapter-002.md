@@ -162,7 +162,7 @@ Eden thought about the question. It had a number in it. He gave the number.
 
 "I do not know, Mistress Brandmeier."
 
-"Six words," Brandmeier said. "He gives us six words and calls it an answer."
+"Six words," Brandmeier said. "She gives us six words and calls it an answer."
 
 "It is the whole answer, Mistress," Eden said.
 

@@ -91,6 +91,16 @@
       "file": "input/bible/secrets.md",
       "what": "Seraphine's lodge: eleven men, nine in the room (decided 2026-12-08)",
       "pattern": "Eleven men came in"
+    },
+    {
+      "file": "input/bible/characters.md",
+      "what": "Vesk obeys Eden only and does not report over Eden",
+      "pattern": "Obeys Eden only"
+    },
+    {
+      "file": "input/bible/glossary.md",
+      "what": "Vacuss Door is the Emperor of Void's overall shadow ability name, not a single move",
+      "pattern": "Vacuss Door = the Emperor of Void's whole shadow ability"
     }
   ],
   "retired": [

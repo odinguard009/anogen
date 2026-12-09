@@ -16,7 +16,7 @@ Eden knew the word for **[Umra]**. He said it in the dark.
 
 One flash. One hard sound. Black plate covered him from boots to helm in a single beat. A faint gold line ran along every seam and the edge of the narrow helm; a white thread sat where a face should have been. The air around him went cold and quiet, the way deep shadow goes quiet. He stepped into the doorway.
 
-The front room was empty at first glance. A switchboard wall filled one side, twelve steps of copper and glass, with a square shadow on the floor. Two desks stood in front of it. The night supervisor sat behind the second desk in a grey coat, with a badge pinned over her heart. Her hands were folded. They did not move when she spoke.
+The front room was empty at first glance. A switchboard wall filled one side, twelve steps of copper and glass. Two desks stood in front of it, and a lamp cord hung above the nearer desk. The night supervisor sat behind that desk in a grey coat, with a badge pinned over her heart. Her hands were folded. They did not move when she spoke.
 
 "Hello, dear," she said. Her voice was warm and kind. It was also three voices at once: a man, a child, and an old woman.
 
@@ -64,21 +64,17 @@ The black lance rose out of the dark in one beat. It was matte black, about as l
 
 Two tall black wings opened from the shaft. Each was a curved, pointed plate shaped like a leaf, taller than Eden, with a cracked gold grain in the black. They swung forward and met in front of him as one pointed oval, covering him from boots to above his head. The lance shaft rose behind the oval. A hum ran through the plates. It was not a shield. It was a door that could stand.
 
-The Veil drove the bar at the oval. Eden blocked it with the wings. The bar struck the black plates and rang like a bell. He stepped left. She swung again. He stepped right, and the bar hit the desk instead of the plates. Wood cracked. The gold grain caught the lamp light and held it.
+The Veil drove the copper bar at the oval. Eden held the wings and took the blow on the black plates. The bar rang like a bell and slid off. He stepped left along the desk. She swung again. He stepped right and let the bar hit the desk edge instead of the plates. Wood cracked. The gold grain caught the lamp light and held it.
 
-She struck the lamp with the bar. The glass rang. Eden knocked the receiver off the hook with the lance butt. Voices poured out of the board and ran around the room. He shut them out with one turn of the wings. The copper bar came down again. He parried it with the shaft and pushed her back a step.
+She lunged around the nearer desk toward the lamp cord. Eden knocked the receiver off the hook with the lance butt. Voices poured out of the board and ran around the room. He turned the wings and shut the sound behind the plates for one breath. Then he shoved the desk into her path. She hit the desk hip-first and stumbled back toward the switchboard.
 
-She lunged round the desk. Eden pushed off his back foot and caught the edge of the board with his left hand. The board slid six inches. A stack of cards fell. She grabbed for the lamp cord. Eden pulled it first. The lamp swung, and the cables' shadows slid across the board.
+The Veil threw a fistful of loose copper plugs at his face. Eden blocked three with the wings. One hit his shoulder plate and fell. She grabbed the bar from the floor and drove it at his throat. He parried with the lance shaft, caught her wrist, and pushed her back against the board. The cord above them swung and threw moving shadows across the floor.
 
-He cut a black opening into the square of shadow on the floor: **[Vacuss Door]**. The Veil struck the board with her palm. Eden caught her wrist and pushed it back. The voices snapped off one by one. The girl stopped laughing. The man stopped saying he was on his way. The dead teacher said half a name and went quiet.
+Eden pulled the cord once. The lamp swung wide, and a square shadow slid under the switchboard. He cut a black opening into that square of shadow on the floor. The Veil struck the board with her free palm. Eden held her wrist and pushed it down. The voices snapped off one by one. The girl stopped laughing. The man stopped saying he was on his way. The dead teacher said half a name and went quiet.
 
-The Veil kicked the desk over. Eden jumped the fallen wood. She thrust the bar at his throat. He parried with the lance shaft and hit her wrist. The bar dropped and rolled under the switchboard. She ran at the lamp again. He caught her coat with the lance butt and pulled. The cloth tore. She fell against the board and knocked seven plugs loose.
+She kicked the nearer desk over. Eden jumped the fallen wood and landed between her and the door. She tore her wrist free, picked up the bar again, and thrust it at his chest. He dropped low and rolled under the thrust. The bar struck copper and threw sparks over the desk. Eden came up behind her, hooked the lance butt around her ankle, and pulled. She fell to one knee.
 
-Sparks jumped from the plugs. Eden dodged the first live cable. The second hit the plate and snapped back. She threw a fistful of copper plugs at his face. He blocked three with the wings. One hit his shoulder and fell to the floor. He kicked it away and drove the lance butt into the floor. The shadow under him deepened.
-
-She drove the bar into the board again. Eden hit the floor and rolled under the desk. The bar struck the copper and threw sparks over him. He kicked out. His boot caught her knee. She fell back against the wall. He jumped up and pushed the desk into her path.
-
-Eden pulled the cord a second time. The lamp swung wide. The cables' shadows slid into the opening and took her arms with them. Her hands stopped in the air. The grey coat hung still. She grabbed the cord with both hands. Eden pulled her arm down and shut his grip on her sleeve. The lamp swung again. She swung her fist at his helm. He blocked it with the lance shaft and knocked her hand away. The cord slipped from her fingers. He shut the black opening with a tap of the lance butt, and the voices did not come back.
+The lamp swung back on its cord. Eden caught the cord, pulled it once more, and the moving shadow crossed the opening again. The shadow took her arms and held them still. She swung her free elbow at his helm. He blocked it with the lance shaft and pinned her sleeve to the board. Then he tapped the lance butt. The black opening shut, and the voices did not come back.
 
 Eden tapped the ring. The wings folded flat into the lance.
 
@@ -124,29 +120,29 @@ A door at the end of the room opened. Vesk stepped in, black Void armour from bo
 
 "Clean," Eden said. "Three tones, not four."
 
-Vesk looked at the switchboard. The mana orb above the desk gave three low notes and a faint fourth that only Eden seemed to hear. Vesk wrote something on his board. He did not ask about the gold light, and he did not look too long at the black plate.
+Vesk looked at the switchboard. The mana orb above the desk gave three low notes and a faint fourth that only Eden seemed to hear. He did not ask about the gold light, and he did not look too long at the black plate.
 
 "She called four names tonight," Vesk said. "We have one girl back at the gate. The three from Friday are still out."
 
-"The call list is on the desk."
+"The call list is on the desk," Eden said. "Take it."
 
-"I will take it."
+Vesk lifted the list and held it where Eden could see it.
 
-"Take the note too." Eden pointed with his eyes, not his hand. "It is sealed."
+"Take the sealed note too," Eden said. "It is for my report."
 
-Vesk picked up the note and read the mark without opening it. "Ysolde," he said. "Then it goes upstairs, not in my file." He put it in his coat. "You were never here."
+Vesk picked up the note and read the mark without opening it. "Ysolde," he said. He passed the note to Eden. "You were never here."
 
-"I was never here."
+"I was never here," Eden said.
 
-Vesk looked at the grey dust on the floor, then at the desk. "She said the deep dark to you?"
+Vesk looked at the grey dust on the floor, then at Eden. "She said the deep dark to you?"
 
 "She did."
 
-"They all say that at the end." Vesk wrote it down. "The old ones say it when the body goes. I have heard it twice."
+"They all say that at the end." Vesk's voice stayed low. "The old ones say it when the body goes. I have heard it twice."
 
 "What does it mean?"
 
-"Nothing I can put in a report." He shut his board. "If you work out what it means, put it in yours."
+"Nothing I can put in your report," Vesk said. "If you work out what it means, tell me."
 
 Eden did not answer. He had heard the phrase in the dream voice once, years ago, and had never written it down. The two sayings sat together in his mind without joining. He let them stay apart.
 
@@ -160,9 +156,9 @@ Eden took the pencil from the desk and wrote a single number on the margin: the 
 
 The sealed note said one line: the secret report form was due, and the number was 13-B. Eden had read it before he came. He did not need to read it again.
 
-"You saw the list?" Vesk said.
+"You saw the list?" Vesk asked.
 
-"I saw one name."
+"I saw one name," Eden said.
 
 "Circled?"
 
@@ -170,14 +166,10 @@ The sealed note said one line: the secret report form was due, and the number wa
 
 "Tallis is in my year," Eden said.
 
-"I know." Vesk kept his voice low. "That is why I did not write it in my file."
+Vesk held still for a moment. "Then keep the name with you."
 
-"Who else knows?"
+"I will," Eden said.
 
-"Nobody. The list goes in the safe at the top of the stairs. You saw one name; I saw a circle." He shut the board under his arm. "You did not see either."
-
-"I saw one name."
-
-Vesk's mouth shut. He wrote again on his board and turned toward the stairs. Eden followed him out into the street, where the truck stood in the same shadow and the lamp over the door still burned. The air smelled of wet stone and hot copper. Vesk was watching his hands.
+Vesk followed him out into the street, where the truck stood in the same shadow and the lamp over the door still burned. The air smelled of wet stone and hot copper. Vesk watched Eden's hands and said nothing more.
 
 Behind them, the exchange's telephone rang once, with no voice at all.

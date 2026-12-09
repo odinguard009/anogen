@@ -5,7 +5,7 @@ Kind: FACT | Owns: fixed profile of each named individual | Not here: current st
 ## Cast list
 
 ### Hidden allies (Void)
-- **Vesk, the Lantern-Eyed** (Pillar X): Void shadow commander/scout, not human. Opened from start. Wears shadows as disguises ([Mott]), uses knives, detects/smells Veils, sarcastic. Commands 1,200 Lantern Watch scouts (canon roster). Works with Eden/Ysolde on covert missions.
+- **Vesk, the Lantern-Eyed** (Pillar X): Void shadow commander/scout, not human. Opened from start. Wears shadows as disguises ([Mott]), uses knives, detects/smells Veils, sarcastic. Commands 1,200 Lantern Watch scouts (canon roster). Obeys Eden only; takes orders from Eden and reports to Eden. May work near Ysolde only when Eden orders or allows it; never reports over Eden or keeps an independent chain to Ysolde.
 - **Gorrath, the Bastion** (Pillar IX): opened from start, shield/bulwark, 3,000 bastion guards.
 - **Mirelle, the Quiet Blade** (Pillar VIII): opened from start, silent blade/duelist, 800 silent blades.
 - Other Pillars per world-lock section 13 / bible/kits.md roster.

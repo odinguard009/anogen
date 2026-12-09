@@ -823,7 +823,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 - Ward = a spell that guards a place, made of words.
 - Ward-plate = steel plate that stops a ball when aura is raised.
 - Mana-lock = the spell in a gun that fires the ball.
-- Vacuss Door = the name people use for Eden's shadow power.
+- Vacuss Door = the Emperor of Void's whole shadow ability (the overall power name), not a single move/jurus name.
 
 #### Attacks and moves
 - [Wing Catch] = lance opens its wings to catch and steer a blade against the shaft.

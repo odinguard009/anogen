@@ -8,7 +8,7 @@ Eden lay on his back against the rail and listened to the music through the glas
 
 He had been ordered away from the Ball. He was not at the Ball. He was on the roof above it, which was a different place.
 
-The chandelier hung fifteen steps below the roof glass, over the hall centre. It was a great iron ring with forty lamps. Two chains held it to the ceiling. Seraphine and Felix stood under its north edge, by the refreshment table. Seraphine wore a red gown and Felix wore a dark coat that did not fit him at the shoulders.
+The chandelier hung fifteen steps below the roof glass, over the hall center. It was a great iron ring with forty lamps. Two chains held it to the ceiling. Seraphine and Felix stood under its north edge, by the refreshment table. Seraphine wore a red gown and Felix wore a dark coat that did not fit him at the shoulders.
 
 Lysette, her silver braid slipping over one shoulder, came up through the roof hatch at half past nine.
 

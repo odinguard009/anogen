@@ -104,7 +104,7 @@ He cut the string.
 
 Inside were socks.
 
-Three pairs. Grey. Thick. The kind meant for cold stone floors and long walks.
+Three pairs. Gray. Thick. The kind meant for cold stone floors and long walks.
 
 A folded letter lay on top.
 
@@ -498,4 +498,4 @@ Nineteen had come and gone without asking him for anything.
 
 The trouble had not.
 
-It waited in crates with clean stamps and grey seams, ready for morning, ready for a school that still thought light was only light.
+It waited in crates with clean stamps and gray seams, ready for morning, ready for a school that still thought light was only light.

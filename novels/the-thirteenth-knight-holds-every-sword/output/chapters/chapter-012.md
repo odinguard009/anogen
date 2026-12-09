@@ -1,6 +1,6 @@
 # Chapter 12: Attendance Warrant
 
-The dawn bell rang over the academy while the lake was still grey.
+The dawn bell rang over the academy while the lake was still gray.
 
 Eden was back at the boathouse before the sound faded.
 He had not slept.
@@ -33,7 +33,7 @@ Ysolde stopped at the edge of the boards.
 Ysolde nodded once.
 
 The two Crown Police officers took their places on either side of the boat-store door.
-One was older, with grey at his beard.
+One was older, with gray at his beard.
 The other was the replacement guard sent for the morning shift.
 
 He had a clean coat and a fresh stamp on his belt.
@@ -219,7 +219,7 @@ Rope coils.
 Two blankets on the floor.
 A bucket.
 
-The grey dust was still there near the threshold.
+The gray dust was still there near the threshold.
 A thin smear on the boards where the Veil had fallen.
 
 Lysette saw it.
@@ -304,9 +304,9 @@ The memory kept going.
 
 The black-armored figure drew a bright line.
 The sergeant's face went clear like glass.
-Grey showed through.
+Gray showed through.
 
-Then grey dust.
+Then gray dust.
 
 The rafter lantern went out.
 
@@ -325,7 +325,7 @@ She did not look at Eden.
 
 Eden said nothing.
 
-The floor boards were just boards now. Damp, dirty, marked by boots and rope. If Lysette had not seen the replay, there would have been nothing left to point at except grey dust and a bad feeling.
+The floor boards were just boards now. Damp, dirty, marked by boots and rope. If Lysette had not seen the replay, there would have been nothing left to point at except gray dust and a bad feeling.
 
 That was the point of the thing. It came, it wore a face, and it left almost nothing behind.
 
@@ -400,7 +400,7 @@ Ione shook her head again. "He kept his cap low. He had the coat. He had the pap
 
 The man at the door.
 
-The one who had worn a sergeant's face and left grey dust on the boards.
+The one who had worn a sergeant's face and left gray dust on the boards.
 
 Ysolde looked at the road beyond the lake.
 

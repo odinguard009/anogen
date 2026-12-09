@@ -41,7 +41,7 @@ PR = Pale Reckoning year (years since the Reckoning, PR 0). BR = years before it
 | 5 The Teeth | 201-250 | July to Dec PR 114 | ~180 | Graduates posted 1 July |
 | 6 Across the Middle Sea | 251-300 | Jan to Aug PR 115 | | |
 | 7 The Void's Son | 301-350 | Sept PR 115 to Mar PR 116 | | |
-| 8 The Grey Sea | 351-400 | Apr to Dec PR 116 | | |
+| 8 The Gray Sea | 351-400 | Apr to Dec PR 116 | | |
 | 9 Heaven Gate: The Vault | 401-425 | PR 117 | | entry 420; Dragon Sepiroth and mother truth 425 |
 | 10 Heaven Gate: The Trial | 426-450 | PR 117 | | trial 441-445; forgetting 420-445; confession 450 |
 | 11 The Skyspine | 451-500 | PR 118 | | Lysette's confession 450 is in arc 10; Eden's confession and first kiss 500 |

@@ -88,7 +88,7 @@ The gold blade came out with a low hum.
 
 The thing came again. Eden cut low. It jumped back faster than the old groundskeeper ever could have moved. It caught a tent pole and swung it like a club. Eden blocked with the flat of the blade. The pole split. The shock ran up his arm.
 
-He stepped inside the next swing and slashed across the thing's chest. The coat opened. No blood. Grey showed through the cut and closed.
+He stepped inside the next swing and slashed across the thing's chest. The coat opened. No blood. Gray showed through the cut and closed.
 
 The Veil caught his sleeve and yanked him forward. Eden went with it instead of fighting the pull. He drove his shoulder into the thing's chest and pushed it toward the burning line.
 
@@ -98,7 +98,7 @@ It did not care.
 
 It slammed both hands into Eden's chest and sent him back over a fallen can. Eden hit the ground, rolled, and got up with oil on his gloves.
 
-The Veil came through the smoke. Eden met it with a cut to the leg. The blade bit. Grey leaked. The thing still came.
+The Veil came through the smoke. Eden met it with a cut to the leg. The blade bit. Gray leaked. The thing still came.
 
 He backed toward the racks. It grabbed a broken board and swung. Eden ducked. The board hit a lamp post and snapped. He cut upward and took two fingers from its hand.
 
@@ -128,7 +128,7 @@ The blade's light hit the thing's face.
 
 For one blink the borrowed skin went thin as glass.
 
-Grey showed under it.
+Gray showed under it.
 
 And Eden was somewhere else.
 
@@ -136,7 +136,7 @@ And Eden was somewhere else.
 
 The court stairs were white stone. Rain had washed them clean and left water in the cuts between the blocks. Two guards stood at the bottom with rifles down. A clerk waited under the arch with a record plate in a tin case.
 
-A man knelt at the top of the stairs with his hands tied behind his back. He had Lysette's eyes. Grey had reached his throat and the skin under his jaw.
+A man knelt at the top of the stairs with his hands tied behind his back. He had Lysette's eyes. Gray had reached his throat and the skin under his jaw.
 
 He looked at Eden.
 
@@ -146,7 +146,7 @@ The clerk opened the tin case.
 
 The man said nothing.
 
-Eden stepped in once. The blade went in once. He held it there until the grey stopped moving.
+Eden stepped in once. The blade went in once. He held it there until the gray stopped moving.
 
 He pulled the blade back and pressed his confirm mark to the record plate. The plate took the mark.
 
@@ -184,7 +184,7 @@ The short heavy slug took the thing in the exact seam her replay had shown.
 
 The Veil split.
 
-Grey dust burst out of the groundskeeper's mouth.
+Gray dust burst out of the groundskeeper's mouth.
 
 The borrowed face collapsed inward.
 
@@ -212,7 +212,7 @@ The living tunnel, a Mawgate, opened under the yard.
 
 The first Husks came up through smoke.
 
-They climbed out of the split earth with grey hands and wrong joints, dragging themselves into the firelight. Behind them came men in torn coats with ash on their cuffs and grafts under their skin.
+They climbed out of the split earth with gray hands and wrong joints, dragging themselves into the firelight. Behind them came men in torn coats with ash on their cuffs and grafts under their skin.
 
 Ashen Crown rebels. Grafted ones.
 
@@ -246,7 +246,7 @@ It was enough.
 
 A Husk lunged from the smoke.
 
-Eden cut it down. The grey body fell into the burning oil and went up fast.
+Eden cut it down. The gray body fell into the burning oil and went up fast.
 
 Three more came behind it.
 
@@ -256,7 +256,7 @@ The grafted rebels moved behind the Husks, using them as cover. One fired a mana
 
 The soldier ducked. The rifle hit the snow beside him.
 
-Eden ran at the rebel before he could draw the knife at his belt. The rebel swung wild. Eden caught his arm and drove him face-first into a post. The man's grey-veined hand scraped at the wood. Eden hit him once behind the ear and let him drop.
+Eden ran at the rebel before he could draw the knife at his belt. The rebel swung wild. Eden caught his arm and drove him face-first into a post. The man's gray-veined hand scraped at the wood. Eden hit him once behind the ear and let him drop.
 
 Another rebel came in with a hatchet. Lysette shot him in the leg. He fell, crawled, and kept crawling toward the barracks.
 
@@ -264,7 +264,7 @@ Another rebel came in with a hatchet. Lysette shot him in the leg. He fell, craw
 
 Eden turned left. A Husk came out of the smoke low, arms too long, fingers split. He stepped aside and cut through its neck.
 
-A second Husk came over the fallen one. Eden kicked it back and stabbed [Inead] through its chest. Grey fluid hit the snow and steamed.
+A second Husk came over the fallen one. Eden kicked it back and stabbed [Inead] through its chest. Gray fluid hit the snow and steamed.
 
 Two more climbed from the split ground. One dragged a broken chain from its wrist. The other had a soldier's coat still hanging from one shoulder.
 
@@ -272,7 +272,7 @@ Lysette fired. The first Husk dropped. She fired again and missed the second whe
 
 Eden moved in.
 
-The chained Husk swung the chain. Eden ducked under it. The links snapped past his ear and struck the tent frame. He came up inside the swing and cut the Husk's arm off at the elbow. It did not stop. It came on with the other hand. Eden stepped back, let it reach, then drove the blade through the grey knot at its chest.
+The chained Husk swung the chain. Eden ducked under it. The links snapped past his ear and struck the tent frame. He came up inside the swing and cut the Husk's arm off at the elbow. It did not stop. It came on with the other hand. Eden stepped back, let it reach, then drove the blade through the gray knot at its chest.
 
 The second Husk grabbed his coat.
 
@@ -306,7 +306,7 @@ Vesk looked at the burning line and at the Husks climbing out of the broken grou
 
 He ran into the smoke.
 
-A grafted rebel came at Eden with a short rifle and no sense. Eden knocked the barrel aside and drove his elbow into the man's throat. The man had grey veins up both arms. He swung anyway.
+A grafted rebel came at Eden with a short rifle and no sense. Eden knocked the barrel aside and drove his elbow into the man's throat. The man had gray veins up both arms. He swung anyway.
 
 Eden kicked his knee and put him down on the frozen ground.
 
@@ -328,7 +328,7 @@ Not yet.
 
 Not with everyone watching.
 
-He pulled Lysette back by the collar as another Husk came through the flame. He caught it on [Inead]'s flat and drove it into the burning tent pole. The grey body shrank from the heat.
+He pulled Lysette back by the collar as another Husk came through the flame. He caught it on [Inead]'s flat and drove it into the burning tent pole. The gray body shrank from the heat.
 
 Two soldiers ran past with a stretcher between them. A third stumbled and went down when a Husk caught his boot. Lysette shot the Husk. Eden grabbed the soldier's coat and hauled him up.
 
@@ -350,10 +350,10 @@ Lysette wiped blood from her nose and raised the pistol.
 
 "How many?" she asked.
 
-Eden cut down one more Husk as more grey hands came up.
+Eden cut down one more Husk as more gray hands came up.
 
 "Enough," he said.
 
-The camp burned. The Mawgate tunnel stayed open. He cut another Husk, kicked it back, and slashed a grey hand off the edge. The barracks were across fire.
+The camp burned. The Mawgate tunnel stayed open. He cut another Husk, kicked it back, and slashed a gray hand off the edge. The barracks were across fire.
 
 And the night had only started.

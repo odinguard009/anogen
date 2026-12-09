@@ -54,7 +54,7 @@ If Rowan rushed, Harrow would cut the boy. If Felix fired, the angle could kill 
 
 Harrow laughed into the smoke.
 
-He sounded tired under the noise. The grey had eaten half his neck now, and every breath looked like work.
+He sounded tired under the noise. The gray had eaten half his neck now, and every breath looked like work.
 
 "Where is he?" Harrow shouted. "The quiet one. The one who keeps showing up where he shouldn't!"
 
@@ -84,7 +84,7 @@ Only fire and snow.
 
 The waiting hurt worse than running.
 
-Eden watched Harrow's shoulders. Watched the knife hand. Watched the grey arm twitch and swell again.
+Eden watched Harrow's shoulders. Watched the knife hand. Watched the gray arm twitch and swell again.
 
 He counted the distance in steps. Ten from the truck frame. Eight from the trench mouth. Too far to cross before the knife moved.
 
@@ -92,7 +92,7 @@ Harrow's grin twitched. The joke had missed him.
 
 "Coward!" he spat.
 
-He looked around the yard again, wild now. The grey had climbed to the corner of his mouth. He was running out of time and he knew it.
+He looked around the yard again, wild now. The gray had climbed to the corner of his mouth. He was running out of time and he knew it.
 
 He pressed the knife harder. The boy cried out.
 
@@ -112,7 +112,7 @@ It was not an answer. It was all he could give her.
 
 Lysette grabbed his sleeve once before he dropped into the trench. Her fingers let go fast, as if she had not meant to do it.
 
-He went low through the trench, past ash and broken rope, until the line of soldiers was between him and Harrow. His shoulder brushed ice. His boots slid once in grey slush and he caught himself with one hand.
+He went low through the trench, past ash and broken rope, until the line of soldiers was between him and Harrow. His shoulder brushed ice. His boots slid once in gray slush and he caught himself with one hand.
 
 A Husk crawled out of the broken trench wall to his right. Eden grabbed its hair, drove its face into the frozen dirt, and held it down until it stopped clawing. He smashed its head once more against the ice for silence. He did not draw light. He did not make noise.
 
@@ -122,7 +122,7 @@ A second Husk lunged from a pile of broken sacks. Eden caught it by the throat, 
 
 A third came crawling over the dead one. Eden kicked it in the face, grabbed its shoulder, and slammed it down into the mud. He drove his fist into its neck, hauled it aside, and kept crawling. Another hand reached from the dark. He caught the wrist, twisted hard, and broke it before the claws found his coat. He shoved the body back hard into the trench and crawled on fast, low.
 
-Dark figures held the lane there, black-armoured shapes in the smoke. No one looked at them long enough to understand them.
+Dark figures held the lane there, black-armored shapes in the smoke. No one looked at them long enough to understand them.
 
 Vesk's lantern-eyed helm turned once toward Eden. No words. Just a nod.
 
@@ -170,7 +170,7 @@ Harrow's arm stopped.
 
 The knife shook once, then held.
 
-His grey arm lashed once in reflex, striking the air beside Eden's head. Eden ducked under it and stepped in closer.
+His gray arm lashed once in reflex, striking the air beside Eden's head. Eden ducked under it and stepped in closer.
 
 The knife hung under the boy's throat, close enough to cut, but it did not move.
 
@@ -180,13 +180,13 @@ The knife dipped a finger's width and stopped again. His whole arm trembled unde
 
 Eden saw the boy's throat move as he swallowed. One wrong twitch would end it. Eden kept his eyes on Harrow and did not let the stillness break.
 
-Harrow's grey arm jerked. Eden shifted his weight forward, ready to grab the wrist if it moved again. His bare hand stayed low at his side, fingers open, waiting. He could have lunged. He did not. He waited one more breath for the arm to lock again.
+Harrow's gray arm jerked. Eden shifted his weight forward, ready to grab the wrist if it moved again. His bare hand stayed low at his side, fingers open, waiting. He could have lunged. He did not. He waited one more breath for the arm to lock again.
 
 Eden stepped in.
 
 He called **[Inead]** into his hand.
 
-The grey grip settled into his palm. The gold light made his bare knuckles shine.
+The gray grip settled into his palm. The gold light made his bare knuckles shine.
 
 Gold light opened in the smoke, bright and thin. The blade of swarming motes hummed once, and every eye in the line turned toward it.
 
@@ -196,7 +196,7 @@ Rowan flinched and raised his shield. Lysette lifted an arm over her eyes. The s
 
 Eden saw the seam.
 
-A thin line ran through Harrow's grey graft where flesh met the swollen mass, lit by the gold glow like a crack in bad metal.
+A thin line ran through Harrow's gray graft where flesh met the swollen mass, lit by the gold glow like a crack in bad metal.
 
 It was thin. It was enough.
 
@@ -216,7 +216,7 @@ The gold blade went where the seam told it to go.
 
 Eden drove his shoulder into Harrow's chest as the blade passed through. He twisted, ripped Inead free, and pulled the boy out of the falling grip.
 
-The blade passed through the grafted shoulder in one clean stroke. Grey dust burst out. Harrow screamed and dropped the knife.
+The blade passed through the grafted shoulder in one clean stroke. Gray dust burst out. Harrow screamed and dropped the knife.
 
 The knife hit the snow point-first and fell over.
 
@@ -224,13 +224,13 @@ Eden caught the conscript boy by the collar and pulled him clear.
 
 He shoved the boy behind him and put his own body between the boy and the falling arm.
 
-The grey arm hit the snow beside them and twitched once.
+The gray arm hit the snow beside them and twitched once.
 
 Eden stomped the wrist flat, then kicked the knife farther across the ice. He drove his heel down again when the fingers spasmed, breaking them against the frozen ground. He crushed the twitching fingers under his boot.
 
 Eden kicked it away before it could reach the boy again.
 
-Harrow staggered back, clutching the place where his arm had been joined. The grey spread fast now, climbing his throat, crawling across his jaw.
+Harrow staggered back, clutching the place where his arm had been joined. The gray spread fast now, climbing his throat, crawling across his jaw.
 
 He looked at Eden through the light.
 
@@ -240,7 +240,7 @@ For a second there was fear there, and under it something like relief.
 
 The rest broke apart.
 
-His body crumbled into grey dust and fell across the snow.
+His body crumbled into gray dust and fell across the snow.
 
 The boy crawled away on his hands and knees.
 
@@ -294,7 +294,7 @@ The figures moved in broken pieces, like memory cut from glass. Lysette searched
 
 Lysette leaned in, searching for the shape inside it.
 
-For one breath, the grey dust hanging in the replay stopped moving.
+For one breath, the gray dust hanging in the replay stopped moving.
 
 It hung there, still as glass.
 
@@ -304,7 +304,7 @@ Lysette stared at the empty snow.
 
 Her hands were still shaking. She closed them around the charm and forced them to stop.
 
-Behind her, Harrow's last grey dust slid into the churned ground, and the camp kept burning.
+Behind her, Harrow's last gray dust slid into the churned ground, and the camp kept burning.
 
 The hostage was alive. The night was not over.\n\nEden turned back toward the yard and started walking. Snow fell into the smoke ahead of him. Somewhere in the camp, people were still shouting for the living and the dead.
 

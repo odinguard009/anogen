@@ -16,17 +16,17 @@ Across the yard, in the long hall with the tall windows, his class had started S
 
 He was asleep, and the dream had come back.
 
-It was always the same field. It was flat and grey, and it had no end. The sky was the colour of rust, and smoke stood in it from the ground to the clouds, in tall columns.
+It was always the same field. It was flat and gray, and it had no end. The sky was the color of rust, and smoke stood in it from the ground to the clouds, in tall columns.
 
 Banners hung in the smoke. There were so many that Eden began to count them, because counting was what he did. At four hundred he lost the number. Every banner had a different sign. He knew some from his school books, and some he had never seen. Every banner was torn, and not one of them moved. There was no wind.
 
-There was no air, either. He ran with his mouth open, and nothing came in. His legs were slow. Under his boots the grey earth cracked like dry bread. Beside him, in long rows, people lay with their faces turned to the sky. He could not stop to see if they were alive. Near the front of the field a man knelt with his hands grey to the wrist, pulling a banner down. The banner had a name stitched on it in gold, and the name was his mother's. He had to reach the nearest banner and pull it down. He did not know why. He only knew that while the banners stood, the field went on.
+There was no air, either. He ran with his mouth open, and nothing came in. His legs were slow. Under his boots the gray earth cracked like dry bread. Beside him, in long rows, people lay with their faces turned to the sky. He could not stop to see if they were alive. Near the front of the field a man knelt with his hands gray to the wrist, pulling a banner down. The banner had a name stitched on it in gold, and the name was his mother's. He had to reach the nearest banner and pull it down. He did not know why. He only knew that while the banners stood, the field went on.
 
 His chest was tight. The smoke came closer.
 
 Then, very far off and very small, a girl began to cry.
 
-The smoke thinned when she cried. The nearest column leaned and broke. The banners went grey, then clear, then gone, one after another, all the way to the edge of the field. Air came in, cool and sweet.
+The smoke thinned when she cried. The nearest column leaned and broke. The banners went gray, then clear, then gone, one after another, all the way to the edge of the field. Air came in, cool and sweet.
 
 At his feet, in the cracked earth, one green blade of grass pushed up.
 
@@ -214,7 +214,7 @@ She opened the black notebook on her knee. She took a pencil from the spine. The
 
 "A report without a date is only a story."
 
-That was the way they counted. The Pale was the grey, dead land that had reached their country one hundred and twelve years ago, and every year since was counted from that day.
+That was the way they counted. The Pale was the gray, dead land that had reached their country one hundred and twelve years ago, and every year since was counted from that day.
 
 Lysette wrote a second line. Eden watched the pencil move. She wrote slowly, and she pressed hard.
 

@@ -18,11 +18,11 @@ Lysette was already pushing the line with her hands and her voice. She dragged a
 
 Rowan held **[Sunward]** over Clara and the smallest boy. Felix crouched by a crate with **[Nera]** braced on his knee, his bad hand tight around the sling and his good eye on the gap.
 
-The grey came from the gap by the water barrels.
+The gray came from the gap by the water barrels.
 
 Husks first. They crawled over the broken wood and the wet stones, thin arms reaching, mouths open. Then men in dark coats came behind them, Ashen Crown terrorists with rifles up and cloth over their mouths. The haze from the burning tents hung low over the yard and made every shape look nearer than it was.
 
-"The grey is coming!" a cadet shouted.
+"The gray is coming!" a cadet shouted.
 
 He stumbled, caught his bread against his chest, and looked at Eden with wide eyes. "Can I keep my bread?"
 
@@ -68,7 +68,7 @@ Good.
 
 He climbed onto the running board, hooked one hand around the mirror frame, and made himself the tallest thing in the lane.
 
-"Here!" he shouted at the grey. "Here!"
+"Here!" he shouted at the gray. "Here!"
 
 The Husks turned.
 
@@ -86,7 +86,7 @@ He lifted sword and shield together.
 
 **[Ithe]**.
 
-Gold burst from the band and flashed out through shield and blade. The Husk at the wheel flew back into two more. The blast knocked the next pair off their feet and threw grey dust across the lane.
+Gold burst from the band and flashed out through shield and blade. The Husk at the wheel flew back into two more. The blast knocked the next pair off their feet and threw gray dust across the lane.
 
 Then the light was gone.
 
@@ -112,7 +112,7 @@ Clara's shoulders shook. She held the line anyway, blood dark on her sleeve wher
 
 Under her knees, for one second, the dead grass turned green.
 
-Then the colour was gone.
+Then the color was gone.
 
 Eden saw it and said nothing.
 

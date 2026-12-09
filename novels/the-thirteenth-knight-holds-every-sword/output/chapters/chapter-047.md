@@ -8,7 +8,7 @@ She dropped to her knees in the smoke and shoved both hands under the fallen wat
 
 The rack shook as another Husk came through the side lane.
 
-Rowan hit it first. He drove **[Sunward]** into its chest and pinned it against the wall long enough for Eden to cut it down. The body fell across the stones in grey pieces.
+Rowan hit it first. He drove **[Sunward]** into its chest and pinned it against the wall long enough for Eden to cut it down. The body fell across the stones in gray pieces.
 
 "Lift," Clara said.
 
@@ -26,7 +26,7 @@ A second Husk lunged from the smoke behind him.
 
 Clara turned into it instead of away.
 
-She shoved the boy farther toward the kitchen step and put herself between him and the grey hands. The claw caught her across the side before Rowan could bring the shield around. It tore cloth and skin. Clara cried out and fell to one knee.
+She shoved the boy farther toward the kitchen step and put herself between him and the gray hands. The claw caught her across the side before Rowan could bring the shield around. It tore cloth and skin. Clara cried out and fell to one knee.
 
 Rowan killed the Husk with one hard thrust of **[Oris]**. He drove the blade in, ripped it free, and dropped beside her with both hands shaking.
 
@@ -36,9 +36,9 @@ Rowan killed the Husk with one hard thrust of **[Oris]**. He drove the blade in,
 
 She was not fine.
 
-The cut ran under her ribs, dark and wet. The edges of it were already turning grey where the Husk's blood had touched her skin.
+The cut ran under her ribs, dark and wet. The edges of it were already turning gray where the Husk's blood had touched her skin.
 
-Eden saw the grey and felt his stomach go tight.
+Eden saw the gray and felt his stomach go tight.
 
 "Barracks corridor," he said. "Now."
 
@@ -58,13 +58,13 @@ Eden and Rowan carried Clara between them. Her boots scraped the stone. She trie
 
 "Stop bleeding," Rowan said.
 
-Felix came last, walking backward with **[Nera]** up. He fired short mana-damped shots into the smoke to make the Husks flinch. One grey shape dropped. Another kept coming until Felix put a second shot into its knee.
+Felix came last, walking backward with **[Nera]** up. He fired short mana-damped shots into the smoke to make the Husks flinch. One gray shape dropped. Another kept coming until Felix put a second shot into its knee.
 
 "door!" he shouted.
 
 The corridor swallowed them.
 
-Behind them, a Husk threw itself at the closing gap. Eden turned and cut its arm off at the elbow. Lysette drove the bar down. The door shut on the grey fingers and crushed them flat.
+Behind them, a Husk threw itself at the closing gap. Eden turned and cut its arm off at the elbow. Lysette drove the bar down. The door shut on the gray fingers and crushed them flat.
 
 The Husk screamed outside.
 
@@ -154,7 +154,7 @@ Felix ran to the far end of the corridor and set his boots wide in front of the 
 
 Eden turned back to Clara.
 
-She had both hands pressed to her side. Green light leaked between her fingers, thin and uneven. The grey at the wound's edges pulled back, then returned, then pulled back again.
+She had both hands pressed to her side. Green light leaked between her fingers, thin and uneven. The gray at the wound's edges pulled back, then returned, then pulled back again.
 
 Rowan knelt beside her. "Tell me what to do."
 
@@ -166,7 +166,7 @@ Rowan knelt beside her. "Tell me what to do."
 
 The green light brightened. Clara's breath shook. Sweat ran down her neck though the corridor was cold.
 
-Her fingers dug into her own coat. The green line under her skin flickered, dimmed, then came back. The grey edge retreated another finger's width.
+Her fingers dug into her own coat. The green line under her skin flickered, dimmed, then came back. The gray edge retreated another finger's width.
 
 Clara's jaw clenched hard enough to make a sound.
 
@@ -234,7 +234,7 @@ The iron door shuddered. Claws scraped across it from the other side. The false 
 
 Felix slammed **[Thessa]** into the gap as the latch bent.
 
-A Husk's arm forced through, grey fingers spread wide. Felix drove the shield edge down on the wrist. Bone cracked. He shoved the arm back, kicked the door shut a hand's width, and threw his shoulder into it.
+A Husk's arm forced through, gray fingers spread wide. Felix drove the shield edge down on the wrist. Bone cracked. He shoved the arm back, kicked the door shut a hand's width, and threw his shoulder into it.
 
 The shield held.
 
@@ -284,7 +284,7 @@ Her mouth moved once when the number came up wrong. Then she counted again and f
 
 Eden crouched beside Clara.
 
-The grey was gone from the wound's edge. The cut remained.
+The gray was gone from the wound's edge. The cut remained.
 
 "She closed it," he said.
 

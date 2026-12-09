@@ -45,7 +45,7 @@ Behind him, Felix looked at the crate with real pain.
 
 Ysolde's courier arrived at noon.
 
-The courier was a thin young woman in a grey coat with a satchel full of forms. She found Okoru by the tower and spoke in a clear, cold voice.
+The courier was a thin young woman in a gray coat with a satchel full of forms. She found Okoru by the tower and spoke in a clear, cold voice.
 
 "The Crown requires Form 13-B for every Husk killed or otherwise disposed of on this stretch of wall. One form per Husk. Countersigned by the commanding officer."
 
@@ -75,7 +75,7 @@ The courier nodded and went on to the next post. Okoru stood with her clipboard 
 
 Eden heard the voice in his head before he finished the thought.
 
-*Nineteen forms. Nineteen. For grey dust.*
+*Nineteen forms. Nineteen. For gray dust.*
 
 Gorrath. One of the Twelve Pillars. His voice was never in Eden's head for long unless he was bored.
 
@@ -279,7 +279,7 @@ Felix laughed a little. It was not a happy laugh. "I read comics."
 
 Seraphine put her hand on Felix's shoulder for one second. Then she took it away.
 
-Seraphine stood up. She brushed the grey dust from her coat.
+Seraphine stood up. She brushed the gray dust from her coat.
 
 "My father did not talk about it," she said. "My mother did not either. The lodge was sold."
 

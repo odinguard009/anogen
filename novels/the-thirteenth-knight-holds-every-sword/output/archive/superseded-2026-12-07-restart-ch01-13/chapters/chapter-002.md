@@ -158,7 +158,7 @@ Lysette sat two rows ahead, back straight, pen ready.
 
 The teacher arrived a moment later.
 
-He was thin, with grey hair oiled flat and a face that looked tired of young people. He set his book down hard.
+He was thin, with gray hair oiled flat and a face that looked tired of young people. He set his book down hard.
 
 "Open to page twelve," he said. "We will continue from yesterday."
 

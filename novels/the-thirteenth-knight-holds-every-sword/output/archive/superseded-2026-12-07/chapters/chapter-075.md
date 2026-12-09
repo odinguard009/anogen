@@ -140,7 +140,7 @@ The brown-coat man stood up.
 
 He turned.
 
-He was older than Eden expected. Grey beard. Tired face. A dock worker, not a soldier.
+He was older than Eden expected. Gray beard. Tired face. A dock worker, not a soldier.
 
 The gun did not fire.
 
@@ -700,7 +700,7 @@ Felix made a face.
 
 But he went quiet.
 
-They watched the barge slide out into the grey water.
+They watched the barge slide out into the gray water.
 
 The clerk on the dock closed his board.
 

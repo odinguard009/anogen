@@ -2,7 +2,7 @@
 
 > "A clean cut is still a cut." - sword drill note
 
-Harrow's grey hand tightened around the boy's throat.
+Harrow's gray hand tightened around the boy's throat.
 
 "Stay back," Harrow, gaunt and scarred, said. "Or I break him."
 
@@ -22,7 +22,7 @@ Harrow smiled at him.
 
 Eden said nothing.
 
-Harrow shook the boy once. The boy choked and clawed at the grey fingers.
+Harrow shook the boy once. The boy choked and clawed at the gray fingers.
 
 "Nothing?" Harrow said. "No black door? No magic hole?"
 
@@ -58,7 +58,7 @@ Harrow tightened his grip. "One more step."
 
 Eden took one more step.
 
-The grey hand twitched.
+The gray hand twitched.
 
 Eden looked at Harrow.
 
@@ -84,7 +84,7 @@ The moment broke.
 
 He shoved the boy sideways and threw the knife at Eden. Eden turned his shoulder. The knife cut across his coat and missed flesh.
 
-Harrow came with the grey arm.
+Harrow came with the gray arm.
 
 Eden drew [Inead].
 
@@ -96,19 +96,19 @@ He took his left glove off with his teeth and dropped it in the snow.
 
 The boy crawled.
 
-Harrow lunged. Eden stepped in and cut the grey wrist. Harrow pulled back, but not fast enough. Gold light ran along the cut. Harrow swung his iron blade. Eden blocked it. The blades rang hard. Harrow drove the grey hand at Eden's face. Eden ducked and slashed Harrow's ribs.
+Harrow lunged. Eden stepped in and cut the gray wrist. Harrow pulled back, but not fast enough. Gold light ran along the cut. Harrow swung his iron blade. Eden blocked it. The blades rang hard. Harrow drove the gray hand at Eden's face. Eden ducked and slashed Harrow's ribs.
 
-Grey blood spilled.
+Gray blood spilled.
 
-Harrow came again before the blood hit the snow. He cut high with the iron blade. Eden parried and stepped back. Harrow swung the grey arm across. Eden dropped under it and cut at Harrow's knee. Harrow jumped back. A Husk ran in from the side. Eden slashed it without looking. The Husk fell between them. Harrow kicked the dead Husk into Eden. Eden shoved it aside and blocked Harrow's next strike. Harrow hammered down with the iron blade. Eden caught it high. The grey arm came in from the left.
+Harrow came again before the blood hit the snow. He cut high with the iron blade. Eden parried and stepped back. Harrow swung the gray arm across. Eden dropped under it and cut at Harrow's knee. Harrow jumped back. A Husk ran in from the side. Eden slashed it without looking. The Husk fell between them. Harrow kicked the dead Husk into Eden. Eden shoved it aside and blocked Harrow's next strike. Harrow hammered down with the iron blade. Eden caught it high. The gray arm came in from the left.
 
-Eden twisted away. The grey fingers scraped his coat.
+Eden twisted away. The gray fingers scraped his coat.
 
 He cut at the fingers. Harrow pulled them back. Eden stepped in and stabbed at Harrow's chest. Harrow knocked the blade wide.
 
 Harrow punched Eden in the face. Eden's head snapped back.
 
-Harrow swung the grey arm again. Eden ducked and cut Harrow's side. Grey blood ran. Harrow grabbed a broken spear from the snow and thrust it at Eden. Eden knocked the spear aside and cut the shaft in two. Harrow threw the broken piece at Eden's face. Eden swatted it away. The grey arm came low. Eden jumped. The arm hit his boot and nearly took his leg out. Eden landed and drove [Inead] into Harrow's shoulder.
+Harrow swung the gray arm again. Eden ducked and cut Harrow's side. Gray blood ran. Harrow grabbed a broken spear from the snow and thrust it at Eden. Eden knocked the spear aside and cut the shaft in two. Harrow threw the broken piece at Eden's face. Eden swatted it away. The gray arm came low. Eden jumped. The arm hit his boot and nearly took his leg out. Eden landed and drove [Inead] into Harrow's shoulder.
 
 Harrow screamed and slammed his forehead into Eden's face.
 
@@ -122,7 +122,7 @@ Eden dropped to one knee and cut upward. The blade opened Harrow's coat and cut 
 
 Harrow stumbled past him.
 
-Eden turned. Harrow turned too, wild now, grey spreading over his shoulder and up his neck. He swung at Eden with everything left. Eden blocked the knife. He blocked the grey arm. He stepped inside and cut Harrow's wrist. The knife fell. Harrow grabbed Eden with both hands and tried to crush him.
+Eden turned. Harrow turned too, wild now, gray spreading over his shoulder and up his neck. He swung at Eden with everything left. Eden blocked the knife. He blocked the gray arm. He stepped inside and cut Harrow's wrist. The knife fell. Harrow grabbed Eden with both hands and tried to crush him.
 
 Eden slammed his head into Harrow's face again.
 
@@ -132,25 +132,25 @@ Eden twisted free and slashed across Harrow's chest.
 
 Harrow stumbled.
 
-He swung the grey arm one last time. Eden caught it on [Inead], pushed it aside, and kicked Harrow back into the snow. The grey hand swept low. Eden jumped over it and landed badly on the broken ice.
+He swung the gray arm one last time. Eden caught it on [Inead], pushed it aside, and kicked Harrow back into the snow. The gray hand swept low. Eden jumped over it and landed badly on the broken ice.
 
 Harrow pressed in.
 
-He swung the knife in fast cuts. Eden blocked one, dodged the second, and caught the third on [Inead]'s flat. The shock ran up his arms. Harrow's grey arm punched into the ground beside Eden's boot. Stone broke. Frozen dirt jumped. Eden slashed at the arm. Harrow yanked it free and swung it up. The back of the grey hand caught Eden in the chest. Eden flew back and hit the snow.
+He swung the knife in fast cuts. Eden blocked one, dodged the second, and caught the third on [Inead]'s flat. The shock ran up his arms. Harrow's gray arm punched into the ground beside Eden's boot. Stone broke. Frozen dirt jumped. Eden slashed at the arm. Harrow yanked it free and swung it up. The back of the gray hand caught Eden in the chest. Eden flew back and hit the snow.
 
 He rolled before Harrow could stomp him.
 
-The grey foot came down where his head had been.
+The gray foot came down where his head had been.
 
 Eden kicked Harrow's ankle. Harrow stumbled. Eden got up and cut across Harrow's thigh. Harrow snarled and grabbed Eden by the shoulder.
 
-The grey fingers dug in.
+The gray fingers dug in.
 
 Eden drove his knee into Harrow's stomach.
 
 Harrow bent, but he did not let go.
 
-Eden cut the grey arm at the elbow. Harrow headbutted him.
+Eden cut the gray arm at the elbow. Harrow headbutted him.
 
 Eden's vision blurred.
 
@@ -158,7 +158,7 @@ He swung anyway. The gold blade caught Harrow across the chest and threw sparks.
 
 Harrow backed away, breathing hard.
 
-The grey was climbing his shoulder now. The graft was eating him.
+The gray was climbing his shoulder now. The graft was eating him.
 
 He looked at his own arm and laughed.
 
@@ -166,7 +166,7 @@ He looked at his own arm and laughed.
 
 He rushed Eden.
 
-Eden sidestepped and cut his back. Harrow turned and swung wild. Eden ducked under the grey arm and stabbed at his side. Harrow caught Eden's wrist.
+Eden sidestepped and cut his back. Harrow turned and swung wild. Eden ducked under the gray arm and stabbed at his side. Harrow caught Eden's wrist.
 
 They struggled close, face to face.
 
@@ -176,7 +176,7 @@ Eden drove his boot into Harrow's knee.
 
 The knee bent.
 
-Harrow roared and grabbed for Eden's neck. Eden caught the grey wrist with his bare left hand.
+Harrow roared and grabbed for Eden's neck. Eden caught the gray wrist with his bare left hand.
 
 The skin on his palm burned cold.
 
@@ -192,7 +192,7 @@ Harrow punched him again.
 
 Eden stepped in closer, took the third hit, and turned the gold blade in his hand. The lantern light from the table caught [Inead] and ran down the edge.
 
-In that light Eden saw it: a thin seam under Harrow's grafted arm, where the grey joined flesh.
+In that light Eden saw it: a thin seam under Harrow's grafted arm, where the gray joined flesh.
 
 He moved.
 
@@ -210,9 +210,9 @@ Harrow staggered back.
 
 He looked down at the wound.
 
-Grey dust was already leaking from it.
+Gray dust was already leaking from it.
 
-He touched it with his human hand and looked at the grey dust on his fingers.
+He touched it with his human hand and looked at the gray dust on his fingers.
 
 The yard seemed to hold its breath.
 
@@ -230,9 +230,9 @@ He looked at Eden, then past him, as if seeing something far away.
 
 "She stopped reading me," he said.
 
-The grey spread up his neck.
+The gray spread up his neck.
 
-He coughed grey dust.
+He coughed gray dust.
 
 "Hunger is a god," he said. "And the Tailor sends regards to Liora's boy."
 
@@ -242,13 +242,13 @@ Eden did not move.
 
 Harrow fell to his knees.
 
-The grey took his face.
+The gray took his face.
 
-Then he fell forward into the snow and broke apart into grey dust. The wind pushed the grey dust across the yard. Lysette dropped to her knees.
+Then he fell forward into the snow and broke apart into gray dust. The wind pushed the gray dust across the yard. Lysette dropped to her knees.
 
 She had her Witness up, the ghost-light she used for replays, and her hands were shaking.
 
-"Do not touch the grey dust," Eden said.
+"Do not touch the gray dust," Eden said.
 
 She did not lower the lens.
 
@@ -260,7 +260,7 @@ It showed white light where Eden stood.
 
 Lysette stared at it.
 
-The grey dust in the replay rose, hung still for one breath, then moved again.
+The gray dust in the replay rose, hung still for one breath, then moved again.
 
 Lysette's mouth opened.
 
@@ -314,13 +314,13 @@ The camp was still broken. It was no longer drowning.
 
 Eden planted [Inead] point-down in the snow for one breath.
 
-His shoulder hurt. His ribs hurt. His left hand burned where he had grabbed the grey arm. He pulled the sword up again.
+His shoulder hurt. His ribs hurt. His left hand burned where he had grabbed the gray arm. He pulled the sword up again.
 
 Felix came to stand beside him.
 
 He did not look at Eden's hand.
 
-He did not look at the place where Harrow had turned to grey dust.
+He did not look at the place where Harrow had turned to gray dust.
 
 He just stood there, shield up, breathing hard.
 
@@ -332,7 +332,7 @@ Eden looked at the dark seam in the stone.
 
 They walked back to the seam together.
 
-The crack in the stone was narrower now, but it still breathed cold grey air. A few Husks dragged themselves at the edge and fell back when soldiers stabbed down from above.
+The crack in the stone was narrower now, but it still breathed cold gray air. A few Husks dragged themselves at the edge and fell back when soldiers stabbed down from above.
 
 Eden looked at the burning tents around the yard. The shadows were still moving.
 

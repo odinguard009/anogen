@@ -48,7 +48,7 @@ Felix swore, climbed in, and slammed the door. The truck lurched forward.
 
 Its headlamps cut through smoke. Its shadow stretched long across the yard, black and sharp on the snow.
 
-They came at the kitchen step in a grey rush, arms reaching, mouths open without sound.
+They came at the kitchen step in a gray rush, arms reaching, mouths open without sound.
 
 Eden, upright and quiet, dark-brown hair still damp, ran.
 
@@ -264,7 +264,7 @@ Clara kicked its head. The grip broke.
 
 A rebel swung a shovel at Eden's back. Lysette shouted. Eden turned and took the hit on his shoulder. He grabbed the shovel shaft, yanked the rebel forward, and cut him down.
 
-The yard was breaking apart. Fire on the left. Grey bodies on the right. Soldiers shouting names.
+The yard was breaking apart. Fire on the left. Gray bodies on the right. Soldiers shouting names.
 
 Seraphine appeared on the barracks roof, of all places, and threw a bucket at a Husk's head.
 
@@ -368,7 +368,7 @@ It dragged a blanket caught on one arm. Fire had burned half its face away.
 
 Eden ran.
 
-He hit it before it reached the line. The impact knocked them both into the snow. The Husk clawed at his throat. Eden got his forearm under its chin and pushed. The grey teeth snapped close to his sleeve.
+He hit it before it reached the line. The impact knocked them both into the snow. The Husk clawed at his throat. Eden got his forearm under its chin and pushed. The gray teeth snapped close to his sleeve.
 
 He punched its jaw. It bit again. He drove his knee into its ribs.
 

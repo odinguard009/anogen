@@ -65,9 +65,9 @@
   },
   "monster_main_name": "Hushborn",
   "banned_monster_names": [
-    "the Grey",
-    "the grey ones",
-    "grey ones",
+    "the Gray",
+    "the gray ones",
+    "gray ones",
     "the Ash",
     "ash creatures"
   ],
@@ -170,7 +170,7 @@
       "Household Office (not a ministry; the king's own)": [
         "Royal Guard"
       ],
-      "Ministry of Defence": [
+      "Ministry of Defense": [
         "Wall Army",
         "Navy",
         "Rangers",
@@ -232,17 +232,17 @@
       ],
       "sea": [
         "Mana Shear",
-        "Grey Tide",
+        "Gray Tide",
         "Undersea Vein Quake"
       ],
       "land": [
         "Pale Dead Zone",
         "Vein Quake",
         "Sinkwell",
-        "Ash/Grey Drift"
+        "Ash/Gray Drift"
       ]
     },
-    "hushborn_sea": "can emerge via coastal/undersea Mawgates or grey tides; deep open water unstable for mass invasion; coasts/straits/harbors vulnerable; tide-adapted sea forms exist",
+    "hushborn_sea": "can emerge via coastal/undersea Mawgates or gray tides; deep open water unstable for mass invasion; coasts/straits/harbors vulnerable; tide-adapted sea forms exist",
     "scene_reasoning_required": [
       "source",
       "limit",

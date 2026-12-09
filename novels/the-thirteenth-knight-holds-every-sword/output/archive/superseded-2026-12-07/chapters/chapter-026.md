@@ -245,12 +245,12 @@ That night he slept without the war dream.
 
 He woke at dawn.
 
-The sky over the east wall was pink and grey. The first tram rang somewhere below. A bird landed on the apple tree and pecked at the bark. Eden watched it for a while. He could not remember the last time he had watched a bird.
+The sky over the east wall was pink and gray. The first tram rang somewhere below. A bird landed on the apple tree and pecked at the bark. Eden watched it for a while. He could not remember the last time he had watched a bird.
 
 He sat up slowly. His coat was still on him. The roof was empty.
 
 Then he saw the gloves.
-The roof was grey and cold. He had slept against the apple tree wrapped in his coat. His neck hurt. He sat up.
+The roof was gray and cold. He had slept against the apple tree wrapped in his coat. His neck hurt. He sat up.
 
 For a second he did not remember where he was. Then he saw the gloves and remembered everything.
 

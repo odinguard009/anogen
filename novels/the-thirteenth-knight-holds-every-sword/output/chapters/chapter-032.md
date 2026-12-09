@@ -66,11 +66,11 @@ They climbed.
 
 * * *
 
-The south face was grey stone and white wind.
+The south face was gray stone and white wind.
 
 Chalk marks ran along the parapet in short broken lines. Old marks. New marks. A code for where the stone had cracked, where the ward posts were weak, where men had fallen before.
 
-Okoru stood at the centre.
+Okoru stood at the center.
 
 Eden took the left.
 
@@ -155,7 +155,7 @@ Another grabbed his leg. Eden stabbed down through its hand and ripped his foot 
 
 The weak stretch was full of hands now.
 
-Grey fingers. Broken nails. Dead weight pulling itself up.
+Gray fingers. Broken nails. Dead weight pulling itself up.
 
 Okoru stepped in. He caught one Husk by the collar and drove his knife into its eye. He kicked it off the wall.
 The next one grabbed his boot. Okoru went to one knee.

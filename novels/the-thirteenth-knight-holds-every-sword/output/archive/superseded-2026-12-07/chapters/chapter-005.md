@@ -12,7 +12,7 @@ Felix checked his rifle [Nera], which Eden knew from drill, and put it back in h
 
 The rule board hung by the gate. It listed three rules. Keep your distance. Stop at the bell. Never touch a limiter. The third line had a fresh scratch under it.
 
-A construct stood in the west passage with a grey sheet over it. The sheet had a tag that read *standard drill*. Eden had read the requisition slip in the academy office yesterday. This one did not match the slip.
+A construct stood in the west passage with a gray sheet over it. The sheet had a tag that read *standard drill*. Eden had read the requisition slip in the academy office yesterday. This one did not match the slip.
 
 This was the fight card. Lysette stood alone in a stone circle at the crossing of four passages. The north wall was behind her, with an oiled false wall above the north passage. Rowan and Clara were west across the maze. Eden and Felix were at the south gate, which meant four passages between him and Lysette. The foe was a drill construct with its limiter cut out and its core plate doubled. If Eden failed, Lysette would be crushed against the north wall. Okoru had given them three minutes. The false wall opened only at three.
 
@@ -30,7 +30,7 @@ Okoru's voice came down the passage. "Begin."
 
 The construct came out of the west passage.
 
-It was tall and square, made of grey metal plates. One red eye sat in its face. Its arms ended in padded blades. It walked with a heavy step that shook grey dust from the ceiling.
+It was tall and square, made of gray metal plates. One red eye sat in its face. Its arms ended in padded blades. It walked with a heavy step that shook gray dust from the ceiling.
 
 Lysette drew [Rill] and [Tesk], the two short pistols she used one after the other.
 
@@ -50,7 +50,7 @@ It swung again. She blocked with her forearm. The blow drove her sideways. She s
 
 It charged. She threw herself aside. It hit the wall. The wall cracked. She rose and shot its ankle. The ankle folded. It dropped to one knee.
 
-The knee bent. The construct fell forward. It caught itself on one hand. Grey dust fell from the ceiling.
+The knee bent. The construct fell forward. It caught itself on one hand. Gray dust fell from the ceiling.
 
 The construct kept coming with the other arm.
 
@@ -197,11 +197,11 @@ Lysette pulled the trigger again. The slug went into the crack. The core plate s
 The construct shuddered.
 
 Its red eye went out.
-The grey dust came out of the crack in a thin line. It fell on the stone and stayed there.
+The gray dust came out of the crack in a thin line. It fell on the stone and stayed there.
 
 Silence.
 
-Okoru, one-armed and solidly built, walked into the circle. She looked at the locked shoulder, the dropped arm, and the grey dust on the floor.
+Okoru, one-armed and solidly built, walked into the circle. She looked at the locked shoulder, the dropped arm, and the gray dust on the floor.
 
 "Not by feel," she said.
 
@@ -217,9 +217,9 @@ Lysette pushed herself off the wall. Her hands shook. Clara came to her with [Mo
 
 "I know," Eden said.
 
-Okoru looked at the cracked core. "Grey dust again. Someone cut the limiter."
+Okoru looked at the cracked core. "Gray dust again. Someone cut the limiter."
 
-Rowan looked at the grey dust. "A free bonus round," he said.
+Rowan looked at the gray dust. "A free bonus round," he said.
 
 "Be quiet," Clara said.
 
@@ -231,7 +231,7 @@ The drill was over. The panel over the crossing stayed shut until Okoru gave the
 
 Felix, dark-haired and lean, came up beside Eden. "You did not stand."
 
-Eden looked at the grey dust on the floor. It was the same grey as the exchange. He said nothing.
+Eden looked at the gray dust on the floor. It was the same gray as the exchange. He said nothing.
 
 Okoru's eyes went from the cracked core to the practice bar, then to Eden. The stare lasted too long.
 
@@ -241,7 +241,7 @@ Lysette rubbed her shoulder and walked past him. "Fifth year," she said. "Roof. 
 
 Eden followed her out of the Undercroft.
 
-Behind them, the grey dust stayed on the stone.
+Behind them, the gray dust stayed on the stone.
 
 It sat in the crack of the core plate where the slug had gone in. Okoru put a paper bag over it. She did not touch it with her hands.
 

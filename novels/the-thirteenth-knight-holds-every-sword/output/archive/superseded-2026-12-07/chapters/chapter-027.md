@@ -94,7 +94,7 @@ Lysette saw it too. She wrote one line in her book and closed it.
 
 Eden watched him go. Then he went to class.
 
-Finals began on Wednesday. The great hall had been cleared of its tables and filled with desks. The windows were grey with snow light. Every student had a number and a seat. The numbers were printed on small cards in a neat hand.
+Finals began on Wednesday. The great hall had been cleared of its tables and filled with desks. The windows were gray with snow light. Every student had a number and a seat. The numbers were printed on small cards in a neat hand.
 
 Eden found his seat. Number forty-one. Near the back, by a window. He put his pencil down and waited for the bell.
 
@@ -114,7 +114,7 @@ Eden finished early. He stacked his papers, left them on the desk, and walked ou
 
 He left before the others. The proctor looked up, and then down.
 
-The practical tests were in the yard on Thursday. Snow had fallen in the night, thin and grey. The yard was cold. Okla - Okoru - stood at the north wall with her clipboard.
+The practical tests were in the yard on Thursday. Snow had fallen in the night, thin and gray. The yard was cold. Okla - Okoru - stood at the north wall with her clipboard.
 
 "Squad Nine," she said. "Wren first."
 

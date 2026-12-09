@@ -93,7 +93,7 @@ But he remembered the weight of the shield.
 
 * * *
 
-Morning came grey and still.
+Morning came gray and still.
 
 The storm still held off.
 
@@ -218,7 +218,7 @@ The light slid over the floor. Over the boxes. Over the dark gap between two cra
 
 Something moved in the gap. Not a rat.
 
-A thin grey shape. Low to the stone.
+A thin gray shape. Low to the stone.
 
 A Stalker, the thin kind he knew from training.
 
@@ -254,17 +254,17 @@ The mana in it dropped low and tight.
 
 The Stalker jerked. It hit the wall and slid down.
 
-Grey dust came off it. Then it stopped moving.
+Gray dust came off it. Then it stopped moving.
 
 The tunnel went quiet around them for a long breath.
 
-The grey dust hung in the lamp light. Eden kept his hand on Rowan's shoulder.
+The gray dust hung in the lamp light. Eden kept his hand on Rowan's shoulder.
 
 Rowan was shaking. "I am fine," Rowan said.
 
 He was not fine. Eden did not argue.
 
-Rowan stared at the grey shape on the floor. "What was that?" he whispered.
+Rowan stared at the gray shape on the floor. "What was that?" he whispered.
 
 Felix opened his eyes. "My shot," he said.
 
@@ -316,7 +316,7 @@ She did not look at him. He did not look at her.
 
 Her fingers stayed on his sleeve for one breath. Two. Then she let go.
 
-No one said anything. Rowan was still staring at the grey dust.
+No one said anything. Rowan was still staring at the gray dust.
 
 Clara was holding the wall. Felix checked the boxes.
 

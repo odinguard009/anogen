@@ -10,7 +10,7 @@ Kind: FACT | Owns: organizations and opposing parties | Not here: single charact
 - **One knight order is secret.** The Thirteenth Vigil works alone, without a state body, under the king's own seal. Few believe it exists; the public treats it as an urban legend ("the Black Thirteen").
 - **Why knights and not only officials:** a knight can hold a gate, arrest a lord, audit a tax office or walk into a Veil's room, and the oath gives the act the king's weight. A clerk cannot.
 - **Entry:** most knights come from Hallowcrest (see world.md, Institutions), where qualified graduates take the oath at graduation. Others rise from the ranks of the state bodies; a knight order may admit a sworn squire when the king signs the writ.
-- Each knight order has one hereditary or appointed master, one motto, one emblem and one livery colour. The duty of each is the reason it exists; if a duty moves to another order, the king's writ says so.
+- Each knight order has one hereditary or appointed master, one motto, one emblem and one livery color. The duty of each is the reason it exists; if a duty moves to another order, the king's writ says so.
 
 ## Groups
 
@@ -26,7 +26,7 @@ Twelve public state bodies, each holding one knight order of about 2,000-6,000 k
 5. **Crown Police** (state body; knight order: **Order of the Balance**; gold). Duty for the Crown: investigation, arrests and prosecution. The courts of the realm try the cases; a knight accused of breaking the oath is tried by the Council of Masters. Internal law, investigation, treason trials. Head of the body (state chain): Commissioner Beatrix Hollen (Lysette's mother); her house still carries the shame of her son Corentin's execution as a traitor. The order's own Master is unnamed until he first appears. Style: truth-wards, binding seals. Rivalry: obsessed with exposing the Thirteenth Vigil.
 6. **Mage Corps** (state body; knight order: **Order of the Deep**; violet). Duty for the Crown: the mana grid. Keeps the Crown Well, licenses mages and checks mana works for safety. Mage corps; guards and studies the Crown Well under Solmarch. Head of the body (state chain): Archmage Cyprian Vey. The order's own Master is unnamed until he first appears. Style: high spellcraft, siege magic.
 7. **Medical Corps** (state body; knight order: **Order of the Lamp**; ivory). Duty for the Crown: public health and battle medicine; hospitals, plague and wound care. Healers, battle medics and wardens of the sick. Head of the body (state chain): Mother Superior Agnete Rosk. The order's own Master is unnamed until he first appears. The Duchess Liora volunteered in its infirmaries (where she saved the infant Lysette, PR 94). Style: healing, sealing, purification.
-8. **Air Cavalry** (state body; knight order: **Order of the Griffon**; storm-grey). Duty for the Crown: military support in the air and rapid response; flight-spirit couriers for the king's writs. Aerial knights contract flight-capable spirits (griffon emblem/common form, not required species) and operate with heavy mana-aircraft support where available. Head of the body (state title): Captain-General of the Air Cavalry. knight order: Order of the Griffon. (owner order 2026-12-06)
+8. **Air Cavalry** (state body; knight order: **Order of the Griffon**; storm-gray). Duty for the Crown: military support in the air and rapid response; flight-spirit couriers for the king's writs. Aerial knights contract flight-capable spirits (griffon emblem/common form, not required species) and operate with heavy mana-aircraft support where available. Head of the body (state title): Captain-General of the Air Cavalry. knight order: Order of the Griffon. (owner order 2026-12-06)
 9. **Supply Corps** (state body; knight order: **Order of the Hearth**; amber). Duty for the Crown: taxation and supply. Collects the grain and mana tithes, runs the roads, the camps and the wells. Logistics, refugee camps, well engineering, roads. Head of the body (state chain): Steward Helene Varga. The order's own Master is unnamed until he first appears. Style: utility magic, fortification wards. Quietly the most important order.
 10. **Training Command** (state body; knight order: **Order of the Bell**; bronze). Duty for the Crown: training of knights and of Hallowcrest; teaches the oath and the Tenet discipline. Academy wardens and instructors; recruit training; guards Hallowcrest. Head of the body (state chain): Headmistress Dame Hildegard Ostwald. The order's own Master is unnamed until he first appears. Tesfane Okoru teaches under it.
 11. **Intelligence Service** (state body; knight order: **Order of the Key**; indigo). Duty for the Crown: foreign intelligence, and the audit of officials for corruption. Its knights may examine any treasury or ministry on the king's writ. Foreign intelligence and diplomacy; spies abroad. Master of the Order of the Key (king's chain; the body's civil director is unnamed): Count Lucan Merrow. Rivalry: jealous of the Thirteenth Vigil. Secret: Merrow is the Regent of the Ashen Crowns (reveal ch 150).
@@ -40,7 +40,7 @@ Twelve public state bodies, each holding one knight order of about 2,000-6,000 k
 - Paperwork: Ysolde requires Form 13-B for every death. Running joke.
 
 #### Ward-plate by order (common armor; titled Raiments are all in the Vault)
-Royal Guard: silver Zerphinia plate, lake-blue enamel, lion-less plain breast (modesty is the house style). Wall Army: heavy red-lacquered Zerphinia plate, tower pauldrons, tall shields. Navy: light blue Zerphinia scale over leather, salt-proof wards. Rangers: green-brown leather and mail, leaf-cut cloaks. Crown Police: gold-trimmed black half-plate, seal-shaped buckles. Mage Corps: violet robes over mail, lantern-staves. Medical Corps: ivory surcoats over light mail, red stitch-crosses. Air Cavalry: storm-grey riding plate, winged helms, griffon harness. Supply Corps: amber-dyed padded coats, tool belts. Training Command: bronze-rimmed breastplates with a small bell at the gorget. Intelligence Service: no armor in public; indigo-lined coats. Engineer Corps: soot-brown heavy plate, rivet patterns, sapper masks. Thirteenth Vigil: Umra (Door-drawn, never issued).
+Royal Guard: silver Zerphinia plate, lake-blue enamel, lion-less plain breast (modesty is the house style). Wall Army: heavy red-lacquered Zerphinia plate, tower pauldrons, tall shields. Navy: light blue Zerphinia scale over leather, salt-proof wards. Rangers: green-brown leather and mail, leaf-cut cloaks. Crown Police: gold-trimmed black half-plate, seal-shaped buckles. Mage Corps: violet robes over mail, lantern-staves. Medical Corps: ivory surcoats over light mail, red stitch-crosses. Air Cavalry: storm-gray riding plate, winged helms, griffon harness. Supply Corps: amber-dyed padded coats, tool belts. Training Command: bronze-rimmed breastplates with a small bell at the gorget. Intelligence Service: no armor in public; indigo-lined coats. Engineer Corps: soot-brown heavy plate, rivet patterns, sapper masks. Thirteenth Vigil: Umra (Door-drawn, never issued).
 
 #### Order identities (name | emblem | motto | livery)
 Written in addition to the catalog above. The name is what people say; the color is only the cloth.
@@ -51,7 +51,7 @@ Written in addition to the catalog above. The name is what people say; the color
 5. Order of the Balance (posted in the Crown Police) | a seal with a balance | "What is sealed is true" | gold
 6. Order of the Deep (posted in the Mage Corps) | a spire over a well | "Learn the deep" | violet
 7. Order of the Lamp (posted in the Medical Corps) | a lamp in an open hand | "No door is shut to the hurt" | ivory
-8. Order of the Griffon (posted in the Air Cavalry) | a griffon in a dive | "First to the field" | storm-grey | note: flight-spirit knights; griffon is emblem/common form
+8. Order of the Griffon (posted in the Air Cavalry) | a griffon in a dive | "First to the field" | storm-gray | note: flight-spirit knights; griffon is emblem/common form
 9. Order of the Hearth (posted in the Supply Corps) | a hearth with a ladle and a trowel | "Roads, roofs and bread" | amber
 10. Order of the Bell (posted in the Training Command) | a small bell | "Ring when the child is safe" | bronze
 11. Order of the Key (posted in the Intelligence Service) | a key within a ring | "Hear all, say one thing" | indigo
@@ -69,16 +69,16 @@ A secret network of heirs, exiles and grieving families of the eleven kingdoms t
 1. Public face: revenge on House Aurenmark; restore the eleven kingdoms. Their grievance is real and partly just.
 2. Their plan: prove the crown summoned the Emperor of Void and that this widened the Wound, turning the people and the Assembly against Aurenmark; seize the "Void Host" the world believes Verandel hides, and use it to break the kingdom.
 3. The Regent's private aim: Count Lucan Merrow, born crown prince of Ostrevaal, wants to become a new Iron King himself, with Rowan (lost heir of Lirenne, whose Dawnbreak can be paraded as a sign) as puppet banner.
-4. Their hidden sponsor: the Tailor (Hush spymaster, wearing Halvard Strent) feeds them Grey Grafts to destabilize Verandel and to force Eden's seal to crack so the Emperor's essence can be taken.
+4. Their hidden sponsor: the Tailor (Hush spymaster, wearing Halvard Strent) feeds them Gray Grafts to destabilize Verandel and to force Eden's seal to crack so the Emperor's essence can be taken.
 
 #### Ranks
 - The Regent: leader, unseen; speaks through a cracked porcelain mask. (Merrow.)
-- The Eleven Crowns: elite, one per fallen kingdom, each with a title ("Crown of Kaldmark"). Each carries a Grey Graft and a true Tenet. Several are honourable people doing terrible things.
+- The Eleven Crowns: elite, one per fallen kingdom, each with a title ("Crown of Kaldmark"). Each carries a Gray Graft and a true Tenet. Several are honorable people doing terrible things.
 - Embers: cell leaders in cities and the army.
 - Cinders: recruits, often poor duchy folk and refugees.
 
 #### Methods
-- Grey Grafts: a sliver of Hush flesh sewn under the skin. Gives a second, borrowed Tenet-like power (the only known exception to one-soul-one-Tenet) at the cost of slow greying; the grafted eventually turn Hushborn. Members do not know where grafts come from until ch 95.
+- Gray Grafts: a sliver of Hush flesh sewn under the skin. Gives a second, borrowed Tenet-like power (the only known exception to one-soul-one-Tenet) at the cost of slow graying; the grafted eventually turn Hushborn. Members do not know where grafts come from until ch 95.
 - Assassinations, kidnappings of conquered-kingdom descendants, sabotage of supply roads, bombings with unstable mana stones, staging fake "Thirteenth Vigil" murders to turn the public against the crown's secret order.
 - Recruitment hook: a black card with a pressed ash-rose and the name of your family's lost kingdom, and one word: "Remember." Sent to anyone with a conquered-kingdom surname.
 
@@ -86,7 +86,7 @@ A secret network of heirs, exiles and grieving families of the eleven kingdoms t
 His mother's cover name Wren belongs to an extinct Thornmere house. In ch 7 a Cinder slips him a recruitment card: "Remember Thornmere." He ignores it; the Ashen Crowns mark him as a possible sympathizer, then as an obstacle when he blunders through their Lantern Ball attack (ch 24-26) while trying to reach the roof.
 
 #### Known Crowns (more can be added)
-- Crown of Kaldmark: Ilsabet Rorke, ice-axe giant of a woman, honourable, first Crown Eden fights (ch 25); he spares her.
+- Crown of Kaldmark: Ilsabet Rorke, ice-axe giant of a woman, honorable, first Crown Eden fights (ch 25); he spares her.
 - Crown of Morvanne: "the Ferryman", a gentle-voiced poisoner.
 - Crown of Thornmere: empty seat; they hope to fill it (with Eden, ironically).
 - Crown of Lirenne: empty; reserved for Rowan.
@@ -115,13 +115,13 @@ Owner order 2026-12-01 (second): the knight orders and the ministries have DIFFE
 | Ministry | Runs (state bodies) | Order posted there |
 |---|---|---|
 | Household Office (the king's own, not a ministry; paid from the Civil List) | Royal Guard | Order of the Throne |
-| Ministry of Defence | Wall Army, Navy, Rangers, Air Cavalry | Order of the Tower, Order of the Gull, Order of the Thorn, Order of the Griffon |
+| Ministry of Defense | Wall Army, Navy, Rangers, Air Cavalry | Order of the Tower, Order of the Gull, Order of the Thorn, Order of the Griffon |
 | Ministry of the Interior and Justice | Crown Police (investigation, arrests, prosecution; the courts of the realm sit on its findings but are not part of it) | Order of the Balance |
 | Ministry of Health | Medical Corps | Order of the Lamp |
 | Ministry of Finance and Supply | Supply Corps (tax, grain and mana tithes, roads, camps, wells) | Order of the Hearth |
 | Ministry of Education | Training Command (the Hallowcrest Royal Academy and the recruit schools) | Order of the Bell |
 | Ministry of Foreign Affairs | Intelligence Service (foreign intelligence and the Assembly delegation staff) | Order of the Key |
-| Ministry of Mana and Public Works | Mage Corps (the Crown Well, mana licences and safety checks), Engineer Corps (walls, tunnels, mana-arms forges) | Order of the Deep, Order of the Anvil |
+| Ministry of Mana and Public Works | Mage Corps (the Crown Well, mana licenses and safety checks), Engineer Corps (walls, tunnels, mana-arms forges) | Order of the Deep, Order of the Anvil |
 | none | none | Thirteenth Vigil (the king's seal only; no body, no ministry, no pay line) |
 - Why the Royal Guard is not under a ministry [design]: the king's own protection must not depend on a cabinet's budget vote. It is paid from the Civil List and answers to the Household Office.
 - Why Training Command is under Education [design]: Hallowcrest is a bond school with civil teachers, a budget and a student register; the Order of the Bell supplies its wardens and teachers of the oath.
@@ -150,7 +150,7 @@ The title says the chain. A Lord Marshal, Admiral, Commissioner, Warden, Archmag
 | Training Command | Headmistress Dame Hildegard Ostwald | Order of the Bell | unnamed |
 | Intelligence Service | a civil director, unnamed | Order of the Key | Count Lucan Merrow (Regent of the Ashen Crowns in secret; his betrayal breaks the king's oath, so the Council of Masters tries him) |
 | Engineer Corps | Forgemaster Piet Okafor-Dunst | Order of the Anvil | unnamed |
-- Many body heads are also knights as persons, and may carry the order's colours; when they act as head they act in the STATE chain. The order's Master has his own chain. A page that shows one of them says which chain he or she stands in ("the Commissioner" = police and the Minister; "the Master of the Balance" = the oath and the king).
+- Many body heads are also knights as persons, and may carry the order's colors; when they act as head they act in the STATE chain. The order's Master has his own chain. A page that shows one of them says which chain he or she stands in ("the Commissioner" = police and the Minister; "the Master of the Balance" = the oath and the king).
 - What this buys the plot: the king can reach any body at once by a direct order to its head or by a writ to its order; the Minister can slow a body but not overrule the king. Where the two chains clash, that is the scene (ch 160: the Commissioner comes to the Council of Masters as head of the police, bringing the police's case).
 - Council of Masters = the masters of the orders and the king's chancellor, plus the head of any body whose case is on the table.
 
@@ -160,7 +160,7 @@ The title says the chain. A Lord Marshal, Admiral, Commissioner, Warden, Archmag
 - **Treason and the oath.** A knight accused of breaking the oath is tried by the Council of Masters. A civil servant accused of the same is tried by the courts.
 - **Budget.** The cabinet drafts, the king signs. A war budget (arc 2, the Iron Faction) is a cabinet matter. The Iron Faction (Archduke Halberg) is a party of nobles and officers who push the cabinet from outside.
 - **Emergency powers.** The cabinet drafts; the king signs (and may sign twice); the Crown Police gain the powers named in the writ for the days named.
-- **The Wall.** The Wall Army belongs to the Defence ministry for supply and pay; the Lord Marshal takes the king's orders on the field. No Minister may give an order on the Wall's front.
+- **The Wall.** The Wall Army belongs to the Defense ministry for supply and pay; the Lord Marshal takes the king's orders on the field. No Minister may give an order on the Wall's front.
 - **Assembly.** The king names the delegate; the cabinet pays for the delegation; the Intelligence Service staffs it.
 
 #### 6. Word rules

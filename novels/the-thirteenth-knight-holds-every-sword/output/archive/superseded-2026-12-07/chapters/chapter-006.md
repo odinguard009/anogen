@@ -110,7 +110,7 @@ Lysette's hand went to her notebook. She did not deny it.
 
 The first practice was in the chapel corridor.
 
-The corridor ran along the north side of the academy. One wall held old frescoes, painted long before Hallowcrest became a knight school. The paint had faded in patches. A line of arched windows let in thin grey light. The floor was stone, worn smooth in the middle where students had walked for years.
+The corridor ran along the north side of the academy. One wall held old frescoes, painted long before Hallowcrest became a knight school. The paint had faded in patches. A line of arched windows let in thin gray light. The floor was stone, worn smooth in the middle where students had walked for years.
 
 There were no lamps in the corridor. The windows were enough on a clear day, and today the sky was pale. The air smelled of old paint and cold stone. Eden could hear the training yard through the windows, faint and far away.
 
@@ -142,7 +142,7 @@ Rowan shrugged. "I do not know. The picture did not say."
 
 Eden looked at the wall. The gold light was gone. The leaves were faded again. Rowan had not named the house. He did not know it.
 
-Clara, small and dark-braided, sat on a stone bench under the next arch. A dead stem lay beside her boot. She had found it on the way in and held it between two fingers. The stem was grey and dry.
+Clara, small and dark-braided, sat on a stone bench under the next arch. A dead stem lay beside her boot. She had found it on the way in and held it between two fingers. The stem was gray and dry.
 
 She touched the stone with [Mora] and left the staff standing by itself.
 

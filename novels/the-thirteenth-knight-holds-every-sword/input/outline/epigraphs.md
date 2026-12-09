@@ -8,7 +8,7 @@ Ch 51 | "Count the lanterns in a city and you will know who is afraid of the dar
 Ch 101 | "Thirteen chairs, one table, and every knife beneath it polished." - Old Assembly jest
 Ch 151 | "A name kept hidden is still a name. It only waits." - Verandel naming rite
 Ch 201 | "The narrowest water holds the widest grief." - Wall Army watch-song
-Ch 251 | "What the grey takes, it does not keep. Go and ask for it back." - Mansakar griot verse
+Ch 251 | "What the gray takes, it does not keep. Go and ask for it back." - Mansakar griot verse
 Ch 301 | "A court can hang a man for being feared. It needs no rope for that." - Inquisitor Theodora, private notes
 Ch 351 | "The deep refuses what the shallows welcome." - Jayavara sailors' proverb
 Ch 401 | "Everything made remembers the hand that made it." - Inscription over a Valkyrie forge

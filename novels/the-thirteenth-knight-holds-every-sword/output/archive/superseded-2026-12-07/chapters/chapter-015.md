@@ -22,7 +22,7 @@ The river road ran along the water with warehouses on one side and narrow houses
 
 He walked east.
 
-The flour bridge smelled of wet grain. Men in grey coats moved sacks from a depot to a waiting truck. A child ran past him with a basket bigger than her body. No one looked at Eden twice. He liked that about the lower city.
+The flour bridge smelled of wet grain. Men in gray coats moved sacks from a depot to a waiting truck. A child ran past him with a basket bigger than her body. No one looked at Eden twice. He liked that about the lower city.
 
 At the second corner, he saw Lysette.
 
@@ -40,7 +40,7 @@ The lane opened into a small square.
 
 A bakery stood on the far side with a green door. The glass in the window was cracked and held by a strip of metal. Bread stacked inside in low rows. The smell of it filled the square.
 
-Children sat on the step. They were small, with ash-grey clothes and oversized coats. Their faces were too thin. One of them had a wooden spoon and was drawing lines in a patch of wet stone.
+Children sat on the step. They were small, with ash-gray clothes and oversized coats. Their faces were too thin. One of them had a wooden spoon and was drawing lines in a patch of wet stone.
 
 Eden had first come here three months ago. He had paid for a loaf and left it on the step. A child had followed him for half a street to ask why. He had said he was not hungry. The child had taken the loaf anyway.
 
@@ -184,7 +184,7 @@ Lysette had seen neither. She was looking at the pavement.
 
 The tram came. They got on.
 
-The conductor wore a grey cap and stamped their tickets without looking up. Eden took a seat by the door. Lysette took the one across from him. The loaf lay on her lap. The river road slid past the windows in the dark.
+The conductor wore a gray cap and stamped their tickets without looking up. Eden took a seat by the door. Lysette took the one across from him. The loaf lay on her lap. The river road slid past the windows in the dark.
 
 At the flour bridge, a man got on with a wet coat and a red thread tied around his wrist. Eden watched him take a seat near the back. The man did not look at anyone. Lysette looked out the window.
 

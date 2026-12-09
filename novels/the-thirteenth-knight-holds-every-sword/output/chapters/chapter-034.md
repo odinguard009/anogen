@@ -370,7 +370,7 @@ He had not known how heavy its absence was until it came back.
 
 At dusk he took the sand bucket to the south parapet. The wind was calmer.
 
-The sky had gone orange and then grey. Lysette came up beside him and leaned on the stone.
+The sky had gone orange and then gray. Lysette came up beside him and leaned on the stone.
 
 For a while neither of them spoke. The wall had enough noise now. They did not need to add to it.
 

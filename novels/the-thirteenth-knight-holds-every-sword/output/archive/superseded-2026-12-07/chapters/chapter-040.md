@@ -56,7 +56,7 @@ She put the list in her pocket with the note about Wendell. The week Liora died.
 
 Ysolde did not believe in that kind of coincidence. She wrote a note in the margin and put the file on the other side of her desk.
 
-The next paper was a letter from Duke Argentine. It was written in the Duke's large, warm hand. He asked about his son. He asked about the academy. He said that Vice-headmaster Halvard Strent, neat grey-brown hair and a mild face, had written him a strange line about "the boy's late mother" and that he did not understand it, and would Ysolde please explain.
+The next paper was a letter from Duke Argentine. It was written in the Duke's large, warm hand. He asked about his son. He asked about the academy. He said that Vice-headmaster Halvard Strent, neat gray-brown hair and a mild face, had written him a strange line about "the boy's late mother" and that he did not understand it, and would Ysolde please explain.
 
 Ysolde read the line twice.
 
@@ -73,7 +73,7 @@ She put the Duke's letter with the physician's file.
 
 Then she stood and went to the safe.
 
-The safe was built into the wall behind a painting of a grey harbor. Ysolde took the painting down, turned the dial three times, and opened the door.
+The safe was built into the wall behind a painting of a gray harbor. Ysolde took the painting down, turned the dial three times, and opened the door.
 
 Inside were two things. The first was a stack of files. The second was a sealed envelope with a wax mark and a name written on it in a hand Ysolde knew very well.
 
@@ -147,7 +147,7 @@ The courier left. The crane clicked once more.
 
 Ysolde looked at the three things on her desk: Eden's report, the physician's file, and the bellwire strip.
 
-She pulled the wool socks out of the bottom drawer. They were grey and thick and a little too big. She wrapped them in brown paper and tied the paper with string. She wrote Eden's name on a label and put the label on the package.
+She pulled the wool socks out of the bottom drawer. They were gray and thick and a little too big. She wrapped them in brown paper and tied the paper with string. She wrote Eden's name on a label and put the label on the package.
 
 Then she added a 13-B form to the package, because the Crown required it, and because Eden would read it and know she was paying attention.
 

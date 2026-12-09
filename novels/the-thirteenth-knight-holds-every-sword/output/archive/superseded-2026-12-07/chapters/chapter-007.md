@@ -206,7 +206,7 @@ Rowan tried to make Eden laugh three times before first bell. Lysette wrote two 
 
 At noon, they went to the lunch line.
 
-Eden took a tray. The line moved slowly past the hot pots. A girl in a grey apron served him soup. Her hand shook once. A boy behind her nudged her with his elbow.
+Eden took a tray. The line moved slowly past the hot pots. A girl in a gray apron served him soup. Her hand shook once. A boy behind her nudged her with his elbow.
 
 The young terrorist waited until Felix turned to ask Lysette a question. That was when the figure moved. No one else saw it. Eden did, because he was looking at the room.
 
@@ -214,13 +214,13 @@ The line smelled of hot metal and soup. A mana stove at the end of the counter g
 
 Then a smaller figure slipped in beside Eden.
 
-Eden knew the word Cinder from the files. It meant a young terrorist in a grey coat. Grey coat. Ash mark on one cheek. No badge. The Cinder moved like someone who had practiced not being seen.
+Eden knew the word Cinder from the files. It meant a young terrorist in a gray coat. Gray coat. Ash mark on one cheek. No badge. The Cinder moved like someone who had practiced not being seen.
 
-The Cinder's coat was the colour of wet ash. The mark on the cheek was fresh. The Cinder did not look at Eden's face, only at his hand.
+The Cinder's coat was the color of wet ash. The mark on the cheek was fresh. The Cinder did not look at Eden's face, only at his hand.
 
 The Cinder put a black card on his tray.
 
-The card was thick and cold. A small pressed flower sat in the middle of it, grey and flat. The ash-rose had been pressed so long that the petals had become part of the paper.
+The card was thick and cold. A small pressed flower sat in the middle of it, gray and flat. The ash-rose had been pressed so long that the petals had become part of the paper.
 
 "Remember Thornmere," the Cinder said.
 

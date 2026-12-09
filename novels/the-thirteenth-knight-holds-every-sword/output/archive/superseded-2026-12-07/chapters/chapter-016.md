@@ -201,4 +201,4 @@ Valerius took it.
 
 Eden picked up his practice lance. The shaft had a crack near the grip. He ran his thumb along it and put the weapon over his shoulder.
 
-On the way out of the yard, he counted the marks in the stone. Two sets of boots. One line of chalk. One finger's width. He kept the count. The line was scuffed where their boots had crossed it. He brushed the grey dust from his sleeve and went inside. The yard gate shut behind him with a sound like the end of a sentence.
+On the way out of the yard, he counted the marks in the stone. Two sets of boots. One line of chalk. One finger's width. He kept the count. The line was scuffed where their boots had crossed it. He brushed the gray dust from his sleeve and went inside. The yard gate shut behind him with a sound like the end of a sentence.

@@ -194,7 +194,7 @@ Eden sat back down on the bed.
 
 The scarf lay across his blanket.
 
-He thought of the dead man's grey dust in the snow. He thought of Ysolde's pen stopping. He thought of Lysette on her knees with the replay in her hands.
+He thought of the dead man's gray dust in the snow. He thought of Ysolde's pen stopping. He thought of Lysette on her knees with the replay in her hands.
 
 Someone knew his mother's name.
 
@@ -274,7 +274,7 @@ Eden looked at the price again.
 
 Cheap mana stones.
 
-A grey line under a tarp.
+A gray line under a tarp.
 
 He kept his face flat.
 
@@ -396,7 +396,7 @@ Eden ate his bread and watched the room.
 
 It was all normal.
 
-That was the strange part. A week ago there had been grey hands in the dark and smoke in the yard. Now there was soup and rain on the windows and Rowan complaining that the bread was hard.
+That was the strange part. A week ago there had been gray hands in the dark and smoke in the yard. Now there was soup and rain on the windows and Rowan complaining that the bread was hard.
 
 Hard bread was easy.
 

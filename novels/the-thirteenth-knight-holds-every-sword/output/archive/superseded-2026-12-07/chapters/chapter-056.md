@@ -24,7 +24,7 @@ The plain sword came out without a sound.
 
 The clerk pulled the cord.
 
-The lamp brightened. Grey seams showed in the stones.
+The lamp brightened. Gray seams showed in the stones.
 
 The clerk froze. A Veil seam marked his throat.
 
@@ -48,7 +48,7 @@ Eden was already there. He caught the clerk's wrist, turned it, and slammed the 
 
 The clerk hissed. His face slipped. Not much. Just enough.
 
-The skin around his eyes loosened like wet paper. Grey dust marked the seam under his jaw. A Veil. "Open it," Eden said.
+The skin around his eyes loosened like wet paper. Gray dust marked the seam under his jaw. A Veil. "Open it," Eden said.
 
 The clerk smiled with the wrong mouth. "You are late," he said. Eden pressed [Inead] to the side of his neck. "Four minutes," Eden said.
 
@@ -62,7 +62,7 @@ The terrorist rolled before Eden could pin him. He came up on one knee and threw
 
 Eden drove an elbow into the side of his head. The man reeled. Eden cut low across his thigh, shallow but fast, and shoved him back into the rack. More cages swung.
 
-One stone fell and cracked on the desk. Grey dust burst across the papers. The terrorist coughed, wiped his face with his sleeve, and rushed again. Eden met him with a boot to the chest.
+One stone fell and cracked on the desk. Gray dust burst across the papers. The terrorist coughed, wiped his face with his sleeve, and rushed again. Eden met him with a boot to the chest.
 
 The terrorist grabbed Eden's ankle. Eden dropped his weight, slammed his free hand down on the man's shoulder, and cut the hand off his boot. The terrorist snarled and rolled away, leaving a smear of blood on the stone floor. He got up slower this time.
 
@@ -88,13 +88,13 @@ Eden knocked the shard away with [Inead]'s flat and drove the sword point into t
 
 The man went limp for a breath, then twitched and tried to rise again. Eden hit him once more across the jaw and shoved him back down. The stone cage broke open when it hit. The lamp stone inside cracked.
 
-Grey dust puffed out. The terrorist coughed and scrambled back on one elbow, one hand over his face. The clerk used the moment. He ripped his hand free from the ledger and yanked the drawer open.
+Gray dust puffed out. The terrorist coughed and scrambled back on one elbow, one hand over his face. The clerk used the moment. He ripped his hand free from the ledger and yanked the drawer open.
 
 A small pistol came up. Eden moved before the barrel found him. He cut the clerk's gun hand at the wrist. The pistol fired into the floorboards.
 
 The shot was loud in the small room. Eden knocked the gun aside with the flat of his blade and grabbed the clerk by the collar. The clerk clawed at Eden's coat and kicked at his knee. Eden blocked the kick with his shin and pinned the clerk's shoulder to the desk.
 
-The Veil tore free with a jerk. Grey dust spilled from its neck seam. It slashed at Eden with broken nails. Eden caught the arm and cut it.
+The Veil tore free with a jerk. Gray dust spilled from its neck seam. It slashed at Eden with broken nails. Eden caught the arm and cut it.
 
 The Veil lunged again, mouth open wrong. Eden drove his boot into its chest and slammed it back into the chair. The Veil grabbed the pistol from the floor. Eden kicked the pistol away.
 
@@ -104,9 +104,9 @@ The Veil kicked again. Eden trapped the leg against the desk. The Veil bit at hi
 
 The Veil thrashed and clawed at the ledger. Eden grabbed its hair, yanked the head back, and cut across its throat. The Veil still twitched. Eden drove [Inead] through the side of its neck.
 
-One stroke. Clean. The Veil's body hit the chair, then slid to the floor. Grey dust leaked from the seam at the throat and gathered in the collar of the school blazer.
+One stroke. Clean. The Veil's body hit the chair, then slid to the floor. Gray dust leaked from the seam at the throat and gathered in the collar of the school blazer.
 
-Eden held his breath and stepped back. The terrorist on the floor blinked through the grey dust and looked at the body. Then he pushed himself up and ran. Eden lunged after him.
+Eden held his breath and stepped back. The terrorist on the floor blinked through the gray dust and looked at the body. Then he pushed himself up and ran. Eden lunged after him.
 
 The terrorist grabbed the desk edge and threw the ledger's ink bottle back over his shoulder. Eden turned his head. The bottle broke on the wall beside him. The terrorist kicked a chair into Eden's path.
 

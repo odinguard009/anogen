@@ -10,7 +10,7 @@ Lysette, her silver braid slipping over one shoulder, was at the far end of the 
 
 Rowan, broad-shouldered with messy light-brown hair, came over with a box on his shoulder. He set it down and wiped his face.
 
-The stores were cold but not freezing. The door stood open to the yard, and the light came in grey. A supply truck was backed up to the ramp outside. Two soldiers unloaded it and called out numbers.
+The stores were cold but not freezing. The door stood open to the yard, and the light came in gray. A supply truck was backed up to the ramp outside. Two soldiers unloaded it and called out numbers.
 
 Felix, lean and quick-eyed, stacked boxes along the wall. Clara sorted bandages by size. Eden wrote numbers on the board with a stub of chalk.
 
@@ -249,6 +249,6 @@ He closed his eyes and slept, and the war dream came, and this time the banners 
 
 He stood on the field. The smoke was thick. The banners were red and black, and they were close enough to read. He could not read them. He reached for one and his hand passed through.
 
-He woke before dawn with his heart high and his mouth dry. The room was grey. Felix was still asleep, his book open on his chest. A bird called outside the window, once, then twice. Eden listened to it until it stopped.
+He woke before dawn with his heart high and his mouth dry. The room was gray. Felix was still asleep, his book open on his chest. A bird called outside the window, once, then twice. Eden listened to it until it stopped.
 
 Eden sat up and put his boots on.

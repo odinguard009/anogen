@@ -10,13 +10,13 @@ A girl from Year 4 had gone missing from the academy gate at sunset. She had tol
 
 "And no one hears your voice in that room but the thing you came for."
 
-That was why he had come before the bell and parked the truck where its shadow covered the door. The girl at the gate had said the voice on the telephone was her mother's. It had known the name of her old nurse. It had known the colour of a ribbon she had lost. A person could guess a colour. A person could not speak in three voices at once.
+That was why he had come before the bell and parked the truck where its shadow covered the door. The girl at the gate had said the voice on the telephone was her mother's. It had known the name of her old nurse. It had known the color of a ribbon she had lost. A person could guess a color. A person could not speak in three voices at once.
 
 Eden knew the word for **[Umra]**. He said it in the dark.
 
 One flash. One hard sound. Black plate covered him from boots to helm in a single beat. A faint gold line ran along every seam and the edge of the narrow helm; a white thread sat where a face should have been. The air around him went cold and quiet, the way deep shadow goes quiet. He stepped into the doorway.
 
-The front room was empty at first glance. A switchboard wall filled one side, twelve steps of copper and glass. Two desks stood in front of it, and a lamp cord hung above the nearer desk. The night supervisor sat behind that desk in a grey coat, with a badge pinned over her heart. Her hands were folded. They did not move when she spoke.
+The front room was empty at first glance. A switchboard wall filled one side, twelve steps of copper and glass. Two desks stood in front of it, and a lamp cord hung above the nearer desk. The night supervisor sat behind that desk in a gray coat, with a badge pinned over her heart. Her hands were folded. They did not move when she spoke.
 
 "Hello, dear," she said. Her voice was warm and kind. It was also three voices at once: a man, a child, and an old woman.
 
@@ -56,11 +56,11 @@ Eden heard a voice he knew. It was a teacher from Hallowcrest, calling for a stu
 
 "I came to end the call."
 
-The woman's face changed then. The smile stayed, but the skin around it went the colour of wet paper. Her hand moved under the desk, and the copper bar came up in it, short and heavy.
+The woman's face changed then. The smile stayed, but the skin around it went the color of wet paper. Her hand moved under the desk, and the copper bar came up in it, short and heavy.
 
 Eden spoke the name of **[Exa]** into his own shadow.
 
-The black lance rose out of the dark in one beat. It was matte black, about as long as his arm, with a dull grey iron ring at the end and a thin gold line round the rim. He tapped the ring once.
+The black lance rose out of the dark in one beat. It was matte black, about as long as his arm, with a dull gray iron ring at the end and a thin gold line round the rim. He tapped the ring once.
 
 Two tall black wings opened from the shaft. Each was a curved, pointed plate shaped like a leaf, taller than Eden, with a cracked gold grain in the black. They swung forward and met in front of him as one pointed oval, covering him from boots to above his head. The lance shaft rose behind the oval. A hum ran through the plates. It was not a shield. It was a door that could stand.
 
@@ -74,13 +74,13 @@ Eden pulled the cord once. The lamp swung wide, and a square shadow slid under t
 
 She kicked the nearer desk over. Eden jumped the fallen wood and landed between her and the door. She tore her wrist free, picked up the bar again, and thrust it at his chest. He dropped low and rolled under the thrust. The bar struck copper and threw sparks over the desk. Eden came up behind her, hooked the lance butt around her ankle, and pulled. She fell to one knee.
 
-The lamp swung back on its cord. Eden caught the cord, pulled it once more, and the moving shadow crossed the opening again. The shadow took her arms and held them still. She swung her free elbow at his helm. He blocked it with the lance shaft and pinned her sleeve to the board. Then he tapped the lance butt. The black opening shut, and the voices did not come back.
+The lamp swung back on its cord. Eden caught the cord, pulled it once more, and the moving shadow crossed the opening again. The shadow took her arms and held them still. She swung her free elbow at his helm. He blocked it with the lance shaft and pinned her sleeve to the board. Then he tapped the lance butt. The shadow opening shut, and the voices did not come back.
 
-Eden tapped the ring. The wings folded flat into the lance.
+Eden tapped the ring. The black wings folded flat into the lance, and Exa was a plain lance in his hand again.
 
 He called **[Inead]**.
 
-A line of gold light opened beside his hand and became a blade of small swarming motes with a plain grey grip. It was the brightest thing in the room against the black plate. It hummed once, low, in the dark.
+A line of gold light opened beside his hand and became a blade of small swarming motes with a plain gray grip. It was the brightest thing in the room against the black plate. It hummed once, low, in the dark.
 
 "You cannot end a call," the Veil said. The three voices were gone now. Only hers was left, and it sounded tired. "Someone always picks up."
 
@@ -94,7 +94,7 @@ A line of gold light opened beside his hand and became a blade of small swarming
 
 "Her mother is dead."
 
-"Then she will be glad to hear it." The face on the grey coat smiled again. "You speak as if a name stops when a person dies."
+"Then she will be glad to hear it." The face on the gray coat smiled again. "You speak as if a name stops when a person dies."
 
 "I speak as if a voice can be copied."
 
@@ -102,11 +102,11 @@ The Veil's hand went still on the edge of the desk. For the first time, she look
 
 "One," Eden said. "Mine."
 
-The face turned toward him at last, and the seams of it split like wet paper. Shadow came off the floor in long ribbons and lifted toward the lamp. The fingers gained a joint each and clicked when they moved. The voice came out of the cracked mouth as a chord of every voice it had drunk, and the body under the coat folded itself twice before it stood. It was no longer a woman. It was a thin grey shape of wire and grey dust, with a woman's shape still folded into it.
+The face turned toward him at last, and the seams of it split like wet paper. Shadow came off the floor in long ribbons and lifted toward the lamp. The fingers gained a joint each and clicked when they moved. The voice came out of the cracked mouth as a chord of every voice it had drunk, and the body under the coat folded itself twice before it stood. It was no longer a woman. It was a thin gray shape of wire and gray dust, with a woman's shape still folded into it.
 
 She hit the board with her open hand. The lights flickered. Eden caught her arm and pushed her against the desk. She swung her other hand. He blocked it with the gold blade and cut the sleeve. The coat tore and hung from one shoulder.
 
-Eden cut once. The gold blade went through the grey body and came out the other side. The body fell apart in a heap of wire. Gold light passed through the grey dust. Under the cut, the skin showed as grey dust and old copper wire. The thing that had worn the supervisor's face made a sound like a drawer closing. One last voice came out, small and far away.
+Eden cut once. The gold blade went through the gray body and came out the other side. The body fell apart in a heap of wire. Gold light passed through the gray dust. Under the cut, the skin showed as gray dust and old copper wire. The thing that had worn the supervisor's face made a sound like a drawer closing. One last voice came out, small and far away.
 
 "You smell of the deep dark."
 
@@ -114,7 +114,7 @@ Then the lamp swung alone.
 
 The board kept its hum for a moment after the voices stopped. Eden waited until the hum was gone before he moved. The room had no sound left in it but the cord knocking once against the glass.
 
-A door at the end of the room opened. Vesk stepped in, black Void armour from boots to helm, one slit of light in the helm. He had come up the stairs in the shape of the night-report guard and dropped that face at the door. Eden knew him by his step.
+A door at the end of the room opened. Vesk stepped in, black Void armor from boots to helm, one slit of light in the helm. He had come up the stairs in the shape of the night-report guard and dropped that face at the door. Eden knew him by his step.
 
 "Clean?" Vesk asked.
 
@@ -134,7 +134,7 @@ Vesk picked up the note and read the mark without opening it. "Ysolde," he said.
 
 "I was never here," Eden said.
 
-Vesk looked at the grey dust on the floor, then at Eden. "She said the deep dark to you?"
+Vesk looked at the gray dust on the floor, then at Eden. "She said the deep dark to you?"
 
 "She did."
 
@@ -146,7 +146,7 @@ Vesk looked at the grey dust on the floor, then at Eden. "She said the deep dark
 
 Eden did not answer. He had heard the phrase in the dream voice once, years ago, and had never written it down. The two sayings sat together in his mind without joining. He let them stay apart.
 
-Eden let the black plate go. One beat, and the plates sank back into his shadow. The lance and the gold light went with them. The room was ordinary again: a lamp, a desk, a board of copper, and grey dust on the floor. The cold left his fingers slowly. He kept his hands still while it went.
+Eden let the black plate go. One beat, and the plates sank back into his shadow. The lance and the gold light went with them. The room was ordinary again: a lamp, a desk, a board of copper, and gray dust on the floor. The cold left his fingers slowly. He kept his hands still while it went.
 
 The call list lay flat under the receiver. He had read it without touching it. Eleven names from Year 5, written in the supervisor's neat hand. One was circled twice.
 

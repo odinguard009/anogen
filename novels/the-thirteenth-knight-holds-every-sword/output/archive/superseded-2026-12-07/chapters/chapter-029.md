@@ -4,7 +4,7 @@
 
 The lake lay north of the house, past the pine road and the low stone wall.
 
-Eden, dark hair shadowing his calm face, walked down to it at nine in the morning with two fishing rods over his shoulder and a tin of bait in his hand. The water was grey and flat. Mist sat on it in long strips. A wooden pier ran out from the shore, old and dark and wet.
+Eden, dark hair shadowing his calm face, walked down to it at nine in the morning with two fishing rods over his shoulder and a tin of bait in his hand. The water was gray and flat. Mist sat on it in long strips. A wooden pier ran out from the shore, old and dark and wet.
 
 The Duke was already on the pier.
 
@@ -109,7 +109,7 @@ Eden took the boot off the line and put it on the pier. The Duke baited his hook
 
 They fished for another hour. The Duke caught a small silver fish and let it go. Eden caught nothing. He did not mind.
 
-They watched the water. The sun moved behind a cloud and the lake went grey again. A heron stood in the reeds on one leg and did not move.
+They watched the water. The sun moved behind a cloud and the lake went gray again. A heron stood in the reeds on one leg and did not move.
 
 "How is school?" the Duke asked.
 
@@ -185,7 +185,7 @@ Eden looked at the water. "I am glad too."
 
 They finished lunch. The Duke lay back on the pier with his hat over his face and went to sleep. Eden sat beside him and watched the lake.
 
-The light changed. The water went from grey to blue and then to gold. Eden looked at his father's sleeping face under the hat. The Duke's mouth was open. He snored a little. One hand still held the rod.
+The light changed. The water went from gray to blue and then to gold. Eden looked at his father's sleeping face under the hat. The Duke's mouth was open. He snored a little. One hand still held the rod.
 
 Eden took the rod gently out of his hand and set it down.
 
@@ -211,7 +211,7 @@ Eden picked up the rods. The Duke took the basket. They walked up the path to th
 
 That night the dream came.
 
-The Tutor's board floated in the dark. A stone piece stood at the centre. It was a king, carved in grey.
+The Tutor's board floated in the dark. A stone piece stood at the center. It was a king, carved in gray.
 
 The Tutor's voice came from everywhere. "I once set a test for a king. He failed it. Do not fail yours."
 
@@ -219,7 +219,7 @@ Eden looked at the piece. Then at the board.
 
 The Tutor moved a new piece.
 
-It was a crown, carved in black. It had no centre. The circle was open on one side, like a ring with a bite taken out of it.
+It was a crown, carved in black. It had no center. The circle was open on one side, like a ring with a bite taken out of it.
 
 Eden had never seen that piece before.
 
@@ -231,7 +231,7 @@ The crown moved one square forward. The king piece did not move.
 
 Eden reached for the crown. His hand passed through it. It was cold, like lake water, and it left a ring of frost on his fingers.
 
-The Tutor spoke again. "A crown with no centre is a question. You may answer it, or you may wear it."
+The Tutor spoke again. "A crown with no center is a question. You may answer it, or you may wear it."
 
 "I do not understand."
 
@@ -313,7 +313,7 @@ In the train, Eden took out a piece of paper and wrote a short letter. It said: 
 
 He folded it and put it in his pocket. He would post it at the station.
 
-Then he looked out of the window at the fields, and the snow, and the vein-steel rails running north to south, and he did not think about the crown with no centre until the capital bell tower came into view.
+Then he looked out of the window at the fields, and the snow, and the vein-steel rails running north to south, and he did not think about the crown with no center until the capital bell tower came into view.
 
 At the station he posted the letter. The guard at the gate took his form.
 
@@ -337,6 +337,6 @@ The ceiling had a crack in it. He had not noticed the crack before. It ran from 
 
 He closed his eyes.
 
-In the morning the crack would still be there. So would the warrant. So would the crown with no centre.
+In the morning the crack would still be there. So would the warrant. So would the crown with no center.
 
 He slept, and did not dream.

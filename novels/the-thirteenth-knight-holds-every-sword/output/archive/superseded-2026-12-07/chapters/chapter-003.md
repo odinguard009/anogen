@@ -126,7 +126,7 @@ Light struck the board. Shapes slid. The cable shadows crossed the wall and ran 
 
 The voices tore apart at the edges.
 
-The grey knot twisted. Eden pushed the lance in. The thing clawed at the shaft. Its nails broke. It struck him in the ribs. He let the blow land and kept the point in the shadow.
+The gray knot twisted. Eden pushed the lance in. The thing clawed at the shaft. Its nails broke. It struck him in the ribs. He let the blow land and kept the point in the shadow.
 
 One stopped. Then three more. The thing in the supervisor's body turned its head the wrong way, and the skin at its neck went flat.
 
@@ -138,31 +138,31 @@ For a blink there were only two shadows in the room. Then the lance point came o
 
 Eden pulled the lance free. The body swung at him. He caught the arm and turned it. The elbow snapped. The thing dropped the bar.
 
-The core showed: a grey knot no bigger than a fist, wrapped in the dead man's skin.
+The core showed: a gray knot no bigger than a fist, wrapped in the dead man's skin.
 
-Eden struck the board with the lance butt. The copper frame rang. He kicked a loose plug aside. The thing swung again. He caught the bar and turned. Its shoulder hit the wall. Grey dust fell from the frame. He drove his fist into its ribs. It coughed out three voices at once. He stepped back. The bar came free. He let it fall. The thing grabbed a cable and pulled. Sparks jumped. Eden cut the cable. The thing fell back.
+Eden struck the board with the lance butt. The copper frame rang. He kicked a loose plug aside. The thing swung again. He caught the bar and turned. Its shoulder hit the wall. Gray dust fell from the frame. He drove his fist into its ribs. It coughed out three voices at once. He stepped back. The bar came free. He let it fall. The thing grabbed a cable and pulled. Sparks jumped. Eden cut the cable. The thing fell back.
 
 Eden drew **[Inead]**, the gold blade he knew from the Vault, the armory where the Vigil kept its weapons.
 
-He stepped left. The thing swung. Eden ducked under the bar and caught its collar. He pulled. The borrowed body came with him. He drove it into the board. The grey knot showed again.
+He stepped left. The thing swung. Eden ducked under the bar and caught its collar. He pulled. The borrowed body came with him. He drove it into the board. The gray knot showed again.
 
-Gold light filled the narrow room. The blade was a line of sun. He cut once, through the grey knot.
+Gold light filled the narrow room. The blade was a line of sun. He cut once, through the gray knot.
 
 The skin turned to glass.
 
-The grey body fell out of it and hit the floor without a sound. The voices stopped one by one. The last one whispered, "You smell of the deep dark."
+The gray body fell out of it and hit the floor without a sound. The voices stopped one by one. The last one whispered, "You smell of the deep dark."
 
 The mana orb on the wall was a plain glass ball on a copper base. It had stayed quiet through the whole fight. Now it gave one tone, then a fourth. Then it was gone.
 
 A boot sounded in the doorway.
 
-Vesk stood there, one of the Twelve Pillars Eden knew from the Vigil. He had a scar through one eyebrow and wore a grey coat with no badge. He had come without a weapon and without a sound. He looked at the floor, then at the board.
+Vesk stood there, one of the Twelve Pillars Eden knew from the Vigil. He had a scar through one eyebrow and wore a gray coat with no badge. He had come without a weapon and without a sound. He looked at the floor, then at the board.
 
 "Three tones," Vesk said. "Not four."
 
 Eden let the armor fade.
 
-He wiped Exa on a cloth, set the phone in its cradle, and opened the logbook to a tired line. He pressed his sleeve to the cut on his hand. There was no grey dust on the floor. The thing had gone like smoke through an open window. The dent in the door frame would need a carpenter. He rubbed it with his sleeve until the wood grain hid it.
+He wiped Exa on a cloth, set the phone in its cradle, and opened the logbook to a tired line. He pressed his sleeve to the cut on his hand. There was no gray dust on the floor. The thing had gone like smoke through an open window. The dent in the door frame would need a carpenter. He rubbed it with his sleeve until the wood grain hid it.
 
 The supervisor's face was still ordinary. The beard was trimmed. A cheap ring sat on one finger. Nothing about him said he had spent the last hour lending his mouth to the dead.
 

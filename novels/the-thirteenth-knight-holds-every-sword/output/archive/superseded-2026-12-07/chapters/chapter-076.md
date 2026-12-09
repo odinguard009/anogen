@@ -38,7 +38,7 @@ Tighter.
 
 That meant someone cared what was under it.
 
-A man in a grey dock coat walked past the card players.
+A man in a gray dock coat walked past the card players.
 
 He did not look at them.
 
@@ -110,7 +110,7 @@ Felix frowned.
 
 "I hate that."
 
-The grey-coat man finished his pipe and walked on.
+The gray-coat man finished his pipe and walked on.
 
 He passed the barge without touching it.
 
@@ -306,9 +306,9 @@ A dark patch spread under it.
 
 Not water.
 
-Grey.
+Gray.
 
-Thin lines of grey sweat leaked through the canvas seam.
+Thin lines of gray sweat leaked through the canvas seam.
 
 Felix saw it too.
 
@@ -322,13 +322,13 @@ He stopped chewing.
 
 "Yes."
 
-The grey sweat ran down the canvas and dried in the heat.
+The gray sweat ran down the canvas and dried in the heat.
 
 No one on the dock noticed.
 
 Or no one wanted to.
 
-The Veil in grey passed again.
+The Veil in gray passed again.
 
 He saw the wet patch.
 
@@ -404,7 +404,7 @@ He waved to two men.
 
 They climbed onto the barge.
 
-The Veil in grey stood by the far post.
+The Veil in gray stood by the far post.
 
 Watching.
 
@@ -528,7 +528,7 @@ Eden nodded.
 
 The barge moved into the fog.
 
-The grey-coat Veil watched it leave.
+The gray-coat Veil watched it leave.
 
 Then he turned and walked away.
 
@@ -544,7 +544,7 @@ Twelve crates.
 
 One false bottom.
 
-Grey sweat.
+Gray sweat.
 
 A parade banner.
 
@@ -618,7 +618,7 @@ The barge was gone now.
 
 Only ripples remained.
 
-Eden could still see the grey sweat on the canvas in his mind.
+Eden could still see the gray sweat on the canvas in his mind.
 
 Twelve crates.
 
@@ -728,7 +728,7 @@ The dock behind them looked normal.
 
 That was the problem.
 
-A barge full of grey-sweating stone had just left for Solmarch under parade colors.
+A barge full of gray-sweating stone had just left for Solmarch under parade colors.
 
 And the city would call it cargo.
 

@@ -251,7 +251,7 @@ Eden was not the one selling stones.
 
 Eden was not the one measuring parade roads.
 
-Eden was not the one leaving grey seams in dead arms.
+Eden was not the one leaving gray seams in dead arms.
 
 She knew that much.
 

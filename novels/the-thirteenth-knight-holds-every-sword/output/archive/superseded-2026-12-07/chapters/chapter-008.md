@@ -6,7 +6,7 @@ The Undercroft workshops had no lamps.
 
 They had been shut for repair since the drill. The electric lines ran along the ceiling in black sleeves, cut and capped. Without the lamps, the rooms were only stone and iron and the thin moonlight from the vents.
 
-Eden and Felix entered from the north stair just after dusk. The sky through the high vents was grey-blue, and the last of the moonlight came down in thin bars. The workshops were a row of stone rooms with iron doors. Tool racks stood against the walls. The floor smelled of oil and cold metal.
+Eden and Felix entered from the north stair just after dusk. The sky through the high vents was gray-blue, and the last of the moonlight came down in thin bars. The workshops were a row of stone rooms with iron doors. Tool racks stood against the walls. The floor smelled of oil and cold metal.
 
 "Why are we here at night?" Felix asked.
 
@@ -20,13 +20,13 @@ Felix, dark-haired and lean, put his boot on a loose stone before it could roll.
 
 Felix had followed Eden into three quiet places since the year began. He never asked where the orders came from. He asked what the plan was, then did his part with the rifle. Eden had learned to keep the plan short.
 
-"The grey dust came from a core plate," Eden said. "The plate came from a workshop."
+"The gray dust came from a core plate," Eden said. "The plate came from a workshop."
 
 "Someone else thought of that."
 
 "Yes."
 
-Felix checked his rifle [Nera], which Eden knew from their drills. The dark steel stock was familiar even in the low light. The brass scope ring ticked once as Felix seated a round. A grey feather was tied to the bolt handle.
+Felix checked his rifle [Nera], which Eden knew from their drills. The dark steel stock was familiar even in the low light. The brass scope ring ticked once as Felix seated a round. A gray feather was tied to the bolt handle.
 
 "One shot," Felix said. "No kill."
 
@@ -48,9 +48,9 @@ Felix stopped behind him. "What?"
 
 Someone had been here recently.
 
-The bench had a clear strip where tools had been lifted. Grey dust sat in the long groove behind it, undisturbed. A clipboard lay at an angle. The top page was a core requisition.
+The bench had a clear strip where tools had been lifted. Gray dust sat in the long groove behind it, undisturbed. A clipboard lay at an angle. The top page was a core requisition.
 
-A bench had been wiped clean, but the wipe had missed the groove along the back edge. Grey dust sat in the groove. A signature on a clipboard read Master Voss. The ink was fresh.
+A bench had been wiped clean, but the wipe had missed the groove along the back edge. Gray dust sat in the groove. A signature on a clipboard read Master Voss. The ink was fresh.
 
 Eden, tall in his plain coat, looked at the date. It was last month. Master Voss had been dead for a year, according to the record in the academy office. A dead man could not sign a fresh page.
 
@@ -66,7 +66,7 @@ Felix saw it too. "Dead man's hand."
 
 "Or someone copying it."
 
-Eden put one finger near the grey dust without touching it. The particles were fine and grey. They did not shine. They looked like the grey dust from the cracked core in the drill.
+Eden put one finger near the gray dust without touching it. The particles were fine and gray. They did not shine. They looked like the gray dust from the cracked core in the drill.
 
 Then he heard a step.
 
@@ -108,11 +108,11 @@ The shot was small in the stone room. A sharp crack, then the slam of the round 
 
 Felix kept the rifle steady. "Do not move."
 
-The figure jerked against the rack. A jar slipped from its hand and hit the floor. Grey dust spread across the stone in a thin fan.
+The figure jerked against the rack. A jar slipped from its hand and hit the floor. Gray dust spread across the stone in a thin fan.
 
 Eden did not move from the wall. He counted the steps between himself and the figure. Four. He counted the shadows in the room. Three. He did not touch the black opening or call any gear. No one had seen him do that before, and tonight was not the night to begin. He kept his hands where they were.
 
-The terrorist pulled again. The cloth tore a little. The jar on the floor waited, untouched, with grey dust spreading out of it.
+The terrorist pulled again. The cloth tore a little. The jar on the floor waited, untouched, with gray dust spreading out of it.
 
 Felix walked closer, rifle still raised. "Hands where I can see them."
 
@@ -126,7 +126,7 @@ He kept the rifle on the cloth, not the body. The round had gone through the sle
 
 "Now we wait for him to stop pulling."
 
-Eden came around the rack. He looked at the jar, then at the grey dust on the floor. He did not pick either up. He took a narrow strip of cloth from his pocket and tied the figure's wrists. The knots were plain and tight.
+Eden came around the rack. He looked at the jar, then at the gray dust on the floor. He did not pick either up. He took a narrow strip of cloth from his pocket and tied the figure's wrists. The knots were plain and tight.
 
 "You are under academy arrest," Felix said.
 
@@ -154,13 +154,13 @@ It was not a lamp. It was the pale wash from a high window, falling on a stack o
 
 Vice-headmaster Halvard Strent, whom Eden knew from assembly, stood on the landing with a stack of papers in one hand.
 
-He was a thin man in a grey coat, with round glasses and a kind face. His sleeves were pushed up to the elbow. Ink covered the fingers of his right hand. He looked apologetic before he spoke, as if he had interrupted someone.
+He was a thin man in a gray coat, with round glasses and a kind face. His sleeves were pushed up to the elbow. Ink covered the fingers of his right hand. He looked apologetic before he spoke, as if he had interrupted someone.
 
-"I am sorry," Strent, neat grey-brown hair and a mild face, said. "I heard a shot. Is everyone all right?"
+"I am sorry," Strent, neat gray-brown hair and a mild face, said. "I heard a shot. Is everyone all right?"
 
 "Yes," Felix said.
 
-Strent looked at the bound figure, then at the rifle, then at the grey dust on Eden's sleeve. His mouth moved, but he did not ask the obvious question.
+Strent looked at the bound figure, then at the rifle, then at the gray dust on Eden's sleeve. His mouth moved, but he did not ask the obvious question.
 
 "Moonlight is enough for me," he said. "The lamps give me headaches. I was grading by the north window."
 
@@ -230,7 +230,7 @@ Felix waited until the steps were gone.
 
 "No."
 
-They took the prisoner to the duty room and left him tied to a chair. Eden set the jar and the clipboard on the desk without touching the grey dust. Felix wrote a short report. He wrote down the shot, the cloth, the jar, and the name on the clipboard. Eden wrote nothing.
+They took the prisoner to the duty room and left him tied to a chair. Eden set the jar and the clipboard on the desk without touching the gray dust. Felix wrote a short report. He wrote down the shot, the cloth, the jar, and the name on the clipboard. Eden wrote nothing.
 
 "Your report is shorter," Felix said.
 

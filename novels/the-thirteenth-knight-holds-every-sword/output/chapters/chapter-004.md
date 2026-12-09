@@ -7,8 +7,9 @@ Lysette sat at the end of the table with the register open.
 Felix leaned on a shelf and watched the door as if it might bring food.
 
 The Committee room was small and warm.
+Lysette had pulled Eden and Felix in before class to help with Lantern Night papers.
 Boxes of paper sat on the shelves up to the ceiling.
-A brass lamp burned over the table, though grey morning light came through the window.
+A brass lamp burned over the table, though gray morning light came through the window.
 
 "Count them," Lysette said.
 
@@ -78,17 +79,17 @@ Eden shifted the box. "She says so."
 "It is the one I have," Eden said.
 
 Seraphine dropped into the chair beside Felix and pulled the stack of slips toward her.
-"Fourteen pairs," she said. "Fourteen lanterns. One lake. It will be very pretty, and at least one boat will go the wrong way."
+"Fourteen pairs," she said. "Fourteen lanterns. One wire over the lake. It will be very pretty, and at least one will go the wrong way."
 
-"There are no boats," Lysette said.
+"There are no boats," Lysette said. "The lanterns run on the wire."
 
-"There are always boats," Seraphine said. "Someone always finds a boat on the academy lake. Last year a boy rowed out to save his own lantern and fell in."
+"Someone will still find a boat," Seraphine said. "Last year a boy rowed out to catch his lantern and fell in."
 
 Felix looked up. "Did he save it?"
 
 "No," Seraphine said. "The lantern won."
 
-Lysette did not smile. "The lanterns are paper. Each pair floats one on the water before the dance. That is all."
+Lysette did not smile. "The lanterns are paper. Each pair sends one across the lake on the wire before the dance. That is all."
 
 "And the register?" Seraphine asked.
 
@@ -109,7 +110,7 @@ Felix watched the pile and said nothing useful.
 
 "Fourteen pairs," Lysette said. "One slip for each pair."
 
-"And each pair gets a lantern," Seraphine said. "They float them on the academy lake before the Ball. It is meant to be sweet."
+"And each pair gets a lantern," Seraphine said. "They send them across the academy lake on the wire before the Ball. It is meant to be sweet."
 
 Felix picked up a slip and held it to the light. "It is meant to be wet."
 
@@ -204,7 +205,7 @@ Eden could not read it from where he stood.
 The arms yard was behind the west hall.
 It was still Wednesday, a little after the third bell, and the stone yard was damp from the morning rain.
 A row of practice posts stood along the wall.
-Students in plain training coats waited in lines while their arms teacher walked the yard with his hands behind his back.
+Students in plain training coats waited in lines for weapon check while their arms teacher walked the yard with his hands behind his back.
 Eden knew Okoru from arms class. He taught the Year 5 lines and he missed nothing.
 
 He was a big man with a calm face and a square jaw.
@@ -261,7 +262,7 @@ She held it up so Okoru could see it.
 "**[Liss]**," Seraphine said.
 
 The gun looked old and cared for.
-Its metal had a dull red shine in the grey light.
+Its metal had a dull red shine in the gray light.
 
 Okoru nodded once. "Back in the box."
 
@@ -276,7 +277,7 @@ She reached to the belt at her side and brought up two short black guns.
 Their grips were washed out from use.
 One grip had a small notch cut into it.
 
-"**[Rill]**," Lysette said.
+"**[Rill]**," Lysette said. She lifted the left gun a little. "**[Tesk]**."
 
 She held the pair low and still, one in each hand.
 She did not point them at anyone.

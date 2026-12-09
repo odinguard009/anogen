@@ -6,7 +6,7 @@ The Choir came in the night and took every sound.
 
 Eden was on the left parapet when it happened. The birds had gone silent at dusk. Then the wind stopped. Then the small sounds of the wall - the boots, the coughs, the rattle of a cup - went out one by one.
 
-Okoru, tall and one-armed with cropped black hair, stood at the centre of the stretch. She raised one hand. Open palm. *Hold.*
+Okoru, tall and one-armed with cropped black hair, stood at the center of the stretch. She raised one hand. Open palm. *Hold.*
 
 Eden raised his own hand. Open palm. *Held.*
 
@@ -18,7 +18,7 @@ Hand signs were all they had.
 
 Then the Husks came up the wall.
 
-The first one reached the parapet on the right. It was grey and thin, with long arms. Rowan stepped in front of Clara and swung [Sunward]. The shield struck the thing in the face. No sound. The Husk fell back.
+The first one reached the parapet on the right. It was gray and thin, with long arms. Rowan stepped in front of Clara and swung [Sunward]. The shield struck the thing in the face. No sound. The Husk fell back.
 
 It caught the parapet with one hand and pulled itself up again. Rowan hit it again. It hung on. Clara touched the stone with her staff. Green light ran under the parapet and the Husk's fingers slipped. It fell into the mist.
 
@@ -42,11 +42,11 @@ Lysette fired past the shield edge. One slug. Two. A Husk fell away from the wal
 
 Eden, tall and straight-backed, turned back to the parapet. A Husk was already over it, low and fast. It hit his legs and brought him down. He hit the stone with his shoulder. The thing clawed at his chest. The black plate held. He caught its wrist and twisted. It bent. He pushed it off and rolled to his feet.
 
-It came at him again. He met it with the lance butt. It staggered. He struck it again. It came apart into grey dust on the stone.
+It came at him again. He met it with the lance butt. It staggered. He struck it again. It came apart into gray dust on the stone.
 
 He looked for the next one. There was none on his side. Rowan was still holding the shield. Lysette was reloading. Clara had her staff on the stone, green light running from it.
 
-Okoru signed from the centre. *Hold. Count.*
+Okoru signed from the center. *Hold. Count.*
 
 Eden counted. The parapet on his stretch. Four Husks down. Two bound. The wall was holding.
 
@@ -98,7 +98,7 @@ The stone under his boots moved.
 
 Not the wall. The stones inside it. A slow, deep movement, like something turning over under the ground.
 
-Eden looked down. The parapet stone was cracked. A grey line ran through it, and the line was moving.
+Eden looked down. The parapet stone was cracked. A gray line ran through it, and the line was moving.
 
 He signed to Okoru. *Under.*
 
@@ -126,9 +126,9 @@ The answer came out of the dark.
 
 A woman in black armor stepped out of the gap. Eden recognized her as Mirelle, a Pillar he had met once in the Vigil halls. Her plates were black like his, but the shape was different, narrower at the shoulder. She had no helmet. Her face was pale and her eyes were bright. She carried two short blades.
 
-She struck the Husks before they could climb. One. Two. Three. Her blades moved in the dark and the grey bodies fell.
+She struck the Husks before they could climb. One. Two. Three. Her blades moved in the dark and the gray bodies fell.
 
-Eden struck beside her. They worked without words. She took the left, he took the right. She cut high, he cut low. The gap filled with grey dust and broken stone.
+Eden struck beside her. They worked without words. She took the left, he took the right. She cut high, he cut low. The gap filled with gray dust and broken stone.
 
 A Husk lunged at Eden. He blocked it with the shaft. Mirelle cut its arm. He finished it. Another came at her. She ducked. He took it in the side with the lance. She cut its neck. They turned together and met the next one.
 
@@ -136,7 +136,7 @@ A Husk climbed out of the gap behind Mirelle. Eden turned. Mirelle did not see i
 
 She looked at him. Then she cut another one. Eden turned and took another. They fought back to back for a count of ten. Then the gap was empty.
 
-Mirelle sheathed her blades. She looked at the wall above them, at the broken stone, at the grey dust on the floor.
+Mirelle sheathed her blades. She looked at the wall above them, at the broken stone, at the gray dust on the floor.
 
 She pointed up. Then she stepped into the dark and was gone.
 

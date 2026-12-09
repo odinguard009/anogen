@@ -2,7 +2,7 @@
 
 Smoke filled the atrium.
 
-Eden hung from the glass lattice above it and watched the hall through the grey haze.
+Eden hung from the glass lattice above it and watched the hall through the gray haze.
 
 Below, about forty hostages sat on the floor in the middle of the room. Coats torn. Hands up. Faces turned toward the stage. No one moving.
 
@@ -14,7 +14,7 @@ Terrorists held the four doors.
 
 On the stage stood Ilsabet Rorke, a name Eden knew from the watch lists, with a frost-veined arm hanging at her side.
 
-The graft on her arm was ugly. Pale skin split by grey lines. Ice clung to the veins at her wrist.
+The graft on her arm was ugly. Pale skin split by gray lines. Ice clung to the veins at her wrist.
 
 The ice-axe in her other hand was [**Hrak**], a grafted weapon Eden knew by name, made for breaking men, not wood.
 
@@ -44,7 +44,7 @@ The smoke made him a dark shape above the lamps. Only the gold glint at his shou
 
 He watched the four doors.
 
-One terrorist at each. Two more near the stage. Ilsabet in the centre with the axe.
+One terrorist at each. Two more near the stage. Ilsabet in the center with the axe.
 
 Too many blades near too many throats.
 
@@ -261,7 +261,7 @@ Eden stood over Ilsabet with the blade at her shoulder.
 
 He could end it.
 
-He looked at the grey arm.
+He looked at the gray arm.
 
 At the veins.
 
@@ -377,17 +377,17 @@ He had seen enough.
 
 Merrow rose slowly from beside the column.
 
-He brushed grey dust from his sleeve and looked up at the torn wall hanging.
+He brushed gray dust from his sleeve and looked up at the torn wall hanging.
 
 Eden knew the old Ostrevaal name from lessons, and Merrow clearly knew the work.
 
 "Shame about the threadwork," Merrow said.
 
-No one answered him at all in the thinning grey smoke.
+No one answered him at all in the thinning gray smoke.
 
 The hall was loud again now. Guards shouting. Names called. Someone crying from relief. Someone calling for water.
 
-The smoke had thinned to a grey film near the high ceiling.
+The smoke had thinned to a gray film near the high ceiling.
 
 The smell of frost and iron stayed in the broken hall around him.
 
@@ -437,7 +437,7 @@ Eden stood alone in the broken hall.
 
 The frost on the stone was already melting.
 
-The grey-veined arm lay still beside the split axe.
+The gray-veined arm lay still beside the split axe.
 
 He had spared her.
 

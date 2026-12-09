@@ -185,7 +185,7 @@ The grain store on Mill Row street had its doors open.
 
 Smoke poured out.
 
-Grey and thick.
+Gray and thick.
 
 A bucket line had formed in the lane.
 Men and women passing water hand to hand.

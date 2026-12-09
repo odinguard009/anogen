@@ -45,7 +45,7 @@ The glass creaked under his boots. A pane broke loose and fell. It struck the fl
 Eden opened a second opening, smaller, in the shadow of a roof beam. He stepped into it and came out on a ledge above the stage.
 It was small. A door for one person. He stepped into it and came out on the floor below, behind a pillar.
 
-The smoke was thin and grey. Broken lamps lay in pieces. The hostages huddled together. A girl in a yellow dress was crying without sound. A boy in a Wall Army cadet coat stared at nothing. Seraphine stood near the north edge with her hands up. Felix, lean with dark messy hair, was beside her.
+The smoke was thin and gray. Broken lamps lay in pieces. The hostages huddled together. A girl in a yellow dress was crying without sound. A boy in a Wall Army cadet coat stared at nothing. Seraphine stood near the north edge with her hands up. Felix, lean with dark messy hair, was beside her.
 
 Eden stayed in the smoke. He was a dark shape. That was all they would see.
 
@@ -67,7 +67,7 @@ Ilsabet's voice came from the bandstand.
 
 Eden did not answer. That was the rule. No name. No face.
 
-Two grafted terrorists came at him with blades. Their necks showed grey veins. Eden drew [Exa]. The lance rose out of his shadow. He tapped the ring. The black wings opened and folded back.
+Two grafted terrorists came at him with blades. Their necks showed gray veins. Eden drew [Exa]. The lance rose out of his shadow. He tapped the ring. The black wings opened and folded back.
 
 The first came in high. Eden slipped the cut and struck his wrist. The blade clattered.
 

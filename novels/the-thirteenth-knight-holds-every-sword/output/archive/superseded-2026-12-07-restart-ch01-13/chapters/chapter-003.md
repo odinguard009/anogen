@@ -66,7 +66,7 @@ The bar swung again. Eden ducked and stepped right. He caught the board edge and
 
 A black lance rose out of his shadow. He knew it as **[Exa]**. He cut the wire with Exa's edge. The wire dropped. The thing came on anyway. The thing rushed him. Eden caught the bar on Exa's shaft and shoved it aside. The bar slammed into the wall. Eden drove the lance butt into the Veil's chest and pushed it back.
 
-The Veil grabbed the shaft. Eden twisted and pulled it free. He slashed low and cut the thing's knee. Grey fluid leaked, then closed. The thing swung again. Eden blocked. The impact shook his arms. He slid back one step and struck the bar away. The Veil lunged. Eden stepped in and hit its shoulder with the shaft. The thing crashed into the board. Plugs burst from their holes. Eden needed somewhere to put the thing's reach, and the board had made one. He opened a black opening in the square of shadow on the left wall. It was a cut in the dark with no light inside. The cable shadows slid toward it.
+The Veil grabbed the shaft. Eden twisted and pulled it free. He slashed low and cut the thing's knee. Gray fluid leaked, then closed. The thing swung again. Eden blocked. The impact shook his arms. He slid back one step and struck the bar away. The Veil lunged. Eden stepped in and hit its shoulder with the shaft. The thing crashed into the board. Plugs burst from their holes. Eden needed somewhere to put the thing's reach, and the board had made one. He opened a black opening in the square of shadow on the left wall. It was a cut in the dark with no light inside. The cable shadows slid toward it.
 
 The Veil saw it.
 
@@ -74,7 +74,7 @@ The thing threw itself at the opening. Its hand came out beside Eden's ear. He k
 
 Eden stepped to the side and caught its shoulder with Exa's shaft. It drove a knee into his thigh. He held the shaft across its chest and pushed it back into the board. The copper frame shook. The thing's fingers found his collar and pulled. Eden hit its wrist, broke the grip, and stepped back into the open floor. The Veil grabbed a loose cable and whipped it at him.
 
-Eden cut it in the air. The cut end struck his helmet and fell. He lunged and stabbed at the thing's arm. The point scraped grey skin. The Veil caught the shaft and pulled him forward.
+Eden cut it in the air. The cut end struck his helmet and fell. He lunged and stabbed at the thing's arm. The point scraped gray skin. The Veil caught the shaft and pulled him forward.
 
 Eden slammed his head into its face. The thing staggered. He kicked its knee and tore Exa free. Eden backed. The bar struck the frame. Wood jumped. He stepped inside the swing and hit the thing's arm with Exa's shaft. The bar flew loose and skidded under the desk. The thing did not follow it. It opened its mouth and let out six voices at once. It drove forward and forced Eden back toward the corridor door. One step. Two. His heel hit the threshold.
 
@@ -98,7 +98,7 @@ Eden rushed in. He struck the thing's chest with Exa's shaft and drove it back i
 
 He drew **[Inead]**, the gold blade he knew by its hum.
 
-Gold light ran down the blade and filled the room. The light turned the Veil's borrowed skin to glass. Under it the grey body showed, wet and wrong.
+Gold light ran down the blade and filled the room. The light turned the Veil's borrowed skin to glass. Under it the gray body showed, wet and wrong.
 
 Inead hummed one note in the dark.
 
@@ -120,7 +120,7 @@ Then the thing spoke with what was left.
 
 "You smell of the deep dark," it said.
 
-The grey body cracked.
+The gray body cracked.
 
 It fell apart on the switchroom floor.
 

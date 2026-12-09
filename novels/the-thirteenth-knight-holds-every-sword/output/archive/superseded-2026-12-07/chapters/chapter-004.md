@@ -114,7 +114,7 @@ The arms hall was a long stone room with a high ceiling. Nora lamps hung in rows
 
 The left square was marked with chalk. The right square was marked with the same chalk, but the line had been walked over so often it was faint. Eden had stood in that square for three years. He knew which floorboard clicked and which one did not.
 
-Master Okoru stood at the front, the arms teacher Eden knew from three years of quiet corrections. She was broad and grey-haired, with a scar on one hand. She did not raise her voice. The room was quiet before she spoke.
+Master Okoru stood at the front, the arms teacher Eden knew from three years of quiet corrections. She was broad and gray-haired, with a scar on one hand. She did not raise her voice. The room was quiet before she spoke.
 
 "Pairs," Okoru said. "By the list."
 

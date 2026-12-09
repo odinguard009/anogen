@@ -106,7 +106,7 @@ Eden picked up the pen.
 
 He wrote the date. He wrote the location. He wrote "construct" and then stopped.
 
-"Classification?" he asked. "Grey dust contact," Ysolde said. "That's not on the list."
+"Classification?" he asked. "Gray dust contact," Ysolde said. "That's not on the list."
 
 "Write it in the margin." Eden wrote it in the margin.
 
@@ -332,7 +332,7 @@ Noise got people killed too.
 
 Eden looked at the Form 13-B.
 
-The margin note about grey dust was already dry.
+The margin note about gray dust was already dry.
 
 He capped the pen.
 

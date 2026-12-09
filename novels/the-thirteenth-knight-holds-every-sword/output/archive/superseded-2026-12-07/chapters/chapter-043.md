@@ -60,7 +60,7 @@ Clara, with her dark braid over one shoulder, took one look and crouched. She pu
 
 Eden watched the yard below, then the dark line of the Pale. The snow had stopped. The clouds had thinned enough to show a few hard stars. Down in the camp the mana lamps burned under iron hoods, each one fed by a small stone that had to be warmed by hand before it would take light. On a clear night the wall was supposed to be beautiful. No one who stood on it at midnight thought that for long.
 
-The wind came up once from the grey land and brought the smell of old ash. Perrin's shoulders tightened.
+The wind came up once from the gray land and brought the smell of old ash. Perrin's shoulders tightened.
 
 "Just wind," Eden said.
 
@@ -242,7 +242,7 @@ The wind moved a loose strand of hair across her cheek. She tucked it back behin
 
 "I'm fine," she said.
 
-Eden looked at the Pale. There was no movement out there tonight. No singing. No grey shapes. Just the dead land and the old cold.
+Eden looked at the Pale. There was no movement out there tonight. No singing. No gray shapes. Just the dead land and the old cold.
 
 "That's not fine," he said.
 

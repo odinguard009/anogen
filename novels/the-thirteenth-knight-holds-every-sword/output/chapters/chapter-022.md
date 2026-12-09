@@ -292,7 +292,7 @@ The man stiffened. The map case fell from his hand.
 
 The first leader turned, wild.
 
-Eden was already there, close enough to smell grey dust on his coat. Grey veins showed under the skin at the man's neck, dark and wrong beneath the collar.
+Eden was already there, close enough to smell gray dust on his coat. Gray veins showed under the skin at the man's neck, dark and wrong beneath the collar.
 
 A graft.
 
@@ -314,7 +314,7 @@ For a breath, nobody moved.
 
 Below, the remaining men froze.
 
-The false officer voice was gone now. Vesk stood at the gallery rail in his own shape again, black Void armour and one slit of light in the helm, a blade in his hand.
+The false officer voice was gone now. Vesk stood at the gallery rail in his own shape again, black Void armor and one slit of light in the helm, a blade in his hand.
 
 The rank and file looked up.
 
@@ -356,7 +356,7 @@ He dropped his knife.
 
 Another man looked at the front door.
 
-Vesk was there now, no borrowed face left on him. Just Vesk in his armour, the helm open, wet-haired and tired, with a cut on his cheek and his blade low.
+Vesk was there now, no borrowed face left on him. Just Vesk in his armor, the helm open, wet-haired and tired, with a cut on his cheek and his blade low.
 
 "That door's worse," Vesk said.
 
@@ -428,7 +428,7 @@ Gorrath held the children's cellar door until the last child was lifted out.
 
 The place smelled of wet stone and old blood.
 
-Now it smelled of grey dust too.
+Now it smelled of gray dust too.
 
 Eden folded the paper and put it inside his coat.
 

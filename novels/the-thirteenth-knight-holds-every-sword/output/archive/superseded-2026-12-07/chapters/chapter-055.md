@@ -108,7 +108,7 @@ The hanging lamp above the stone hummed.
 
 The light shifted.
 
-For one breath, a thin grey seam showed inside the blue stone.
+For one breath, a thin gray seam showed inside the blue stone.
 
 Then the light changed and it was gone.
 
@@ -482,7 +482,7 @@ Lysette turned the card over.
 
 She looked up.
 
-"In the showroom. Blue. Under a lamp. When the light moved, there was a grey seam inside it."
+"In the showroom. Blue. Under a lamp. When the light moved, there was a gray seam inside it."
 
 Okoru's eyes sharpened.
 
@@ -574,7 +574,7 @@ Wren.
 
 He went to class and kept his face empty.
 
-But he could still see the grey seam inside the blue stone.
+But he could still see the gray seam inside the blue stone.
 
 One breath had been enough.
 
@@ -614,7 +614,7 @@ From the street it looked perfect.
 
 Eden knew what he had seen.
 
-A grey seam.
+A gray seam.
 
 One breath.
 

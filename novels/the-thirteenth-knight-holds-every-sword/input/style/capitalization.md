@@ -25,7 +25,7 @@ A class or job reading is bracketed only when it is the registered reading: "his
 
 ## 4. Creature and kind names keep their canon capitals
 
-Veil, Husk, Hushborn, Choir, Stalker, Mawgate, Hierarch, Ashen Crown, Cinder, Ember, Crown, Hush, Thirteenth Vigil, Ashen Crowns. These name a kind. After first use a plain description may be lowercase: "the grey thing", "the grey person", "the silent thing". Do not change "Veil" to "veil" because it is in a sentence.
+Veil, Husk, Hushborn, Choir, Stalker, Mawgate, Hierarch, Ashen Crown, Cinder, Ember, Crown, Hush, Thirteenth Vigil, Ashen Crowns. These name a kind. After first use a plain description may be lowercase: "the gray thing", "the gray person", "the silent thing". Do not change "Veil" to "veil" because it is in a sentence.
 
 ## 5. Door and Gate
 

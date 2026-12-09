@@ -29,7 +29,7 @@ Ysolde looked at the patch, then at him.
 "Report," she said.
 "The courier," Ysolde said.
 
-"Taken by Crown Police," Eden said. "Lantern-nine slip. Grey-stained lanyard."
+"Taken by Crown Police," Eden said. "Lantern-nine slip. Gray-stained lanyard."
 
 Ysolde nodded once.
 "Alive?" she asked.
@@ -48,7 +48,7 @@ The papers inside were already in order.
 
 "The wire test at the lower lake," she said.
 
-"Grey dust in the wick," Eden said. "The pull on the line was wrong."
+"Gray dust in the wick," Eden said. "The pull on the line was wrong."
 
 "Felix saw it?"
 
@@ -67,7 +67,7 @@ She wrote small and fast.
 
 "Good," Ysolde said. The word did not sound warm. It sounded like a box checked on a long list and nothing more than just that.
 
-"And the grey dust?" she asked.
+"And the gray dust?" she asked.
 
 "Lysette jarred it," Eden said.
 
@@ -204,7 +204,7 @@ She wrote the time as close as she could make it.
 
 She did not write Veil.
 She did not write Ashen.
-She did not write grey dust.
+She did not write gray dust.
 
 The lamp light lay on the page.
 The rain kept time on the window.
@@ -299,7 +299,7 @@ No name.
 
 He thought of the boathouse.
 The new lock.
-The grey dust in the jar.
+The gray dust in the jar.
 The three empty seats in the hall.
 
 None of it told him where the three students were now.
@@ -398,7 +398,7 @@ She did not need to.
 
 "Yes."
 
-"And grey dust in a school lantern," she said.
+"And gray dust in a school lantern," she said.
 
 "Yes."
 
@@ -510,7 +510,7 @@ He had no place to look first.
 Only a list of things that did not fit.
 
 A dead stamp.
-A grey-stained lanyard.
+A gray-stained lanyard.
 A drain seal with one name on it.
 A vice-headmaster who stayed out of the light.
 

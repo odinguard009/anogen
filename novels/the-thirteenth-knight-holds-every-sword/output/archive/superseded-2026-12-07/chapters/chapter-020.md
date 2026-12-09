@@ -22,15 +22,15 @@ The pointer moved across the map.
 
 Valerius had studied this map since he was a boy. He knew the coast by its old names and the roads by their numbers. He had drawn copies of it in his tutor's lessons. Merrow had made him draw the northern road three times because he kept putting the river on the wrong side. The front line was a red thread that ran from the south coast up through the plains. It bent around Verandel like a hand around a cup. The general spoke of patrols, supply, and a new push at the river.
 
-Valerius knew the south coast. He had ridden there two summers ago with the Guard. He had seen the black rock at the water line and the grey mist over the shallows. The old sailors had refused to take him further. They had said the sea was not a road there. He had not understood then. He understood a little better now.
+Valerius knew the south coast. He had ridden there two summers ago with the Guard. He had seen the black rock at the water line and the gray mist over the shallows. The old sailors had refused to take him further. They had said the sea was not a road there. He had not understood then. He understood a little better now.
 
 Valerius watched the bend. It was the part no one explained. The red line came up from the south, turned west before Verandel, the capital he knew from every map in the palace, and then turned north again. It left a wide empty pocket around Verandel. No one said why the enemy had not closed it.
 
-A minister in a grey coat stood up. "The enemy is a dog," he said. "He barks at the gate but he does not bite."
+A minister in a gray coat stood up. "The enemy is a dog," he said. "He barks at the gate but he does not bite."
 
 The room stirred. Valerius looked at the map. The map showed the Assembly, the roads, the fort lines, and the towns. It did not show a dog.
 
-A general with a white moustache laughed into his cup. Another wrote something down. The minister in the grey coat looked around for support and found none he could name.
+A general with a white moustache laughed into his cup. Another wrote something down. The minister in the gray coat looked around for support and found none he could name.
 
 "The map has no dog on it," Valerius said.
 
@@ -66,7 +66,7 @@ He looked at his father. The king's face did not change. That was how Valerius k
 
 Valerius moved closer to the window. The glass was cold. Below, in the courtyard, a truck was unloading chairs for the Ball. The two ministers saw him and stopped talking. One of them bowed. The other picked up a paper and pretended to read it. Valerius looked at the paper. It was blank.
 
-Count Merrow, whom Valerius had known as his tutor since he was eight, came to stand beside him. Merrow was tall and grey-haired, with a kind face and a cane he did not need. He had been Valerius's tutor in three subjects and his friend in all of them.
+Count Merrow, whom Valerius had known as his tutor since he was eight, came to stand beside him. Merrow was tall and gray-haired, with a kind face and a cane he did not need. He had been Valerius's tutor in three subjects and his friend in all of them.
 
 "You are staring at the bend," Merrow said.
 
@@ -114,7 +114,7 @@ Merrow's face did not change, but his cane stopped moving. "A school matter."
 
 Merrow smiled. "Every student is not only a student. That is what makes them exhausting."
 
-Valerius turned away from the map. The ministers were gathering their papers. The king was speaking quietly to a general. Outside the tall windows, the palace gardens were going grey.
+Valerius turned away from the map. The ministers were gathering their papers. The king was speaking quietly to a general. Outside the tall windows, the palace gardens were going gray.
 
 "You should worry about the Ball's security instead," Merrow said mildly.
 
@@ -158,7 +158,7 @@ He folded his arms and looked at the bend one more time. Then he went to find th
 
 The corridor outside the council room was cold and long. Portrait frames lined the wall. Valerius passed his grandfather's portrait and did not look at it. The Guard captain had an office at the end of the corridor. Valerius had been there twice.
 
-The captain was a short woman with grey hair and a voice like gravel. She stood when he entered.
+The captain was a short woman with gray hair and a voice like gravel. She stood when he entered.
 
 "Your Highness."
 

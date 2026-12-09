@@ -4,7 +4,7 @@
 
 The courier came at noon with a sealed request form.
 
-Eden, his gaze flat, took it to the small office off the west hall. Ysolde, dark hair pinned back, coat neat, was not there. Her courier was a thin woman in a grey coat with a satchel of papers, and she had been told to expect him.
+Eden, his gaze flat, took it to the small office off the west hall. Ysolde, dark hair pinned back, coat neat, was not there. Her courier was a thin woman in a gray coat with a satchel of papers, and she had been told to expect him.
 
 "You want a Vigil file," the courier said.
 
@@ -218,7 +218,7 @@ He turned to page three.
 
 At the bottom of the page was a mark.
 
-It was his own confirm mark. A small bent line, like a check with the tail turned. He had used it since his first year in the Vigil. He never marked a page without seeing the grey himself.
+It was his own confirm mark. A small bent line, like a check with the tail turned. He had used it since his first year in the Vigil. He never marked a page without seeing the gray himself.
 
 He turned the page over. He read it again.
 
@@ -226,7 +226,7 @@ The mark was his.
 
 He did not remember making it.
 
-He sat with the page in his hands and tried to bring the memory back. A room. Grey. A face. There had been a face. He could not see it. He could remember the grey and the cold and the mark, but not the face.
+He sat with the page in his hands and tried to bring the memory back. A room. Gray. A face. There had been a face. He could not see it. He could remember the gray and the cold and the mark, but not the face.
 
 He read the page a second time.
 

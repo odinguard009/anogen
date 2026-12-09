@@ -12,10 +12,10 @@ There are three enemy layers. They work together, but the reader must never mix 
 
 | Figure | Plain sentence at first use | What they put in the way | Limit the heroes use | On page |
 |---|---|---|---|---|
-| Halvard Strent / the Tailor | "A thin man in a grey coat apologised to everyone and kept his hands in the dark." | He is inside the school. He signs orders and knows the roster before the circle does. | He avoids full lamps; his voice and lullaby are a tell; he cannot say a victim's middle name | ch 8, 14, 48, 50; truth ch 185 |
+| Halvard Strent / the Tailor | "A thin man in a gray coat apologised to everyone and kept his hands in the dark." | He is inside the school. He signs orders and knows the roster before the circle does. | He avoids full lamps; his voice and lullaby are a tell; he cannot say a victim's middle name | ch 8, 14, 48, 50; truth ch 185 |
 | Count Lucan Merrow / the Regent | "An old man in a dark coat asked which hall the lanterns hung in, and wrote the answer down." | Law, money and polite orders. Four hundred people become hostages without a public threat. | He needs a public legal reason; he never shows his face in a hall he has seized | ch 20, 25; truth ch 150 |
-| Ilsabet Rorke, Crown of Kaldmark | "A tall woman with a grey arm raised an ice axe; white lines ran under her skin." | A graft that hits harder than a student can block; forty throats at the Ball. | Each use spreads grey up her neck; Eden cuts the wrist and spares her | ch 25 |
-| Desmond Harrow, Crown of Gallowmarch | "A man in a burnt coat swelled his right arm until the seam split." | A crushing grab in the middle of a fire; a knife at a boy's throat. | Each use greys him more; a Door can trap the arm; no seam, no Seam Cut cut | ch 48-50 |
+| Ilsabet Rorke, Crown of Kaldmark | "A tall woman with a gray arm raised an ice axe; white lines ran under her skin." | A graft that hits harder than a student can block; forty throats at the Ball. | Each use spreads gray up her neck; Eden cuts the wrist and spares her | ch 25 |
+| Desmond Harrow, Crown of Gallowmarch | "A man in a burnt coat swelled his right arm until the seam split." | A crushing grab in the middle of a fire; a knife at a boy's throat. | Each use grays him more; a Door can trap the arm; no seam, no Seam Cut cut | ch 48-50 |
 | The Embers and Cinders | "A black card with a broken crown lay on the lunch tray." | Cells in the lower city, safehouses, grafted soldiers, hostages who must not be hurt. | They need secrecy and a supply of grafts; Vesk wears their shadows and gives false orders | ch 7, 22, 45 |
 | Court figures (Halberg, Belozerov, Dragomira) | One line each in their first scene, never a list | Votes, trade rules and hostage law in later arcs | Each needs the Assembly to stay lawful | arc 3+ |
 
@@ -25,17 +25,17 @@ These are the Hush and its Hushborn. The public does NOT know they wear human fa
 
 | Kind | Plain sentence at first use | Obstacle | Limit |
 |---|---|---|---|
-| Husk | "A grey body pulled itself over the parapet. Lead went in and the flesh closed around it." | Numbers; guns only slow it | Blades with aura, Rowan's light, Inead, deep water |
-| Stalker | "A thin grey shape lay flat on the stone and then stood up behind the sergeant." | Ambush in a dark place | Aura, a closed gorget, light |
+| Husk | "A gray body pulled itself over the parapet. Lead went in and the flesh closed around it." | Numbers; guns only slow it | Blades with aura, Rowan's light, Inead, deep water |
+| Stalker | "A thin gray shape lay flat on the stone and then stood up behind the sergeant." | Ambush in a dark place | Aura, a closed gorget, light |
 | Choir | "The men stopped talking at once; their mouths moved and no sound came." | No spoken orders, no chants, no bells for help | Kill the node and sound returns; hand signs and aura still work |
-| Veil | "A woman smiled one beat too late. Her shadow stayed flat while she turned." | It wears a face the soldiers will defend | It cannot say the victim's middle name; its eyes go grey in clean light for one breath; Inead shows the grey body |
-| Mawgate | "The tunnel floor was warm. Grey things came out of a hole that had not been there at dusk." | It opens under a camp full of sleeping people | Oil lines make hard edges of light and dark; deep water; a short hold by black soldiers |
+| Veil | "A woman smiled one beat too late. Her shadow stayed flat while she turned." | It wears a face the soldiers will defend | It cannot say the victim's middle name; its eyes go gray in clean light for one breath; Inead shows the gray body |
+| Mawgate | "The tunnel floor was warm. Gray things came out of a hole that had not been there at dusk." | It opens under a camp full of sleeping people | Oil lines make hard edges of light and dark; deep water; a short hold by black soldiers |
 
 
 #### Hushborn at sea (owner 2026-12-06)
-- Hushborn can emerge at sea from coastal/undersea Mawgates or ride Grey Tide into straits/harbors. They do not need ships.
+- Hushborn can emerge at sea from coastal/undersea Mawgates or ride Gray Tide into straits/harbors. They do not need ships.
 - Deep open water is not a stable mass-invasion route: pressure and Mana Shear disrupt many Hushborn forms and scatter swarms.
-- Coasts, ports, reefs, straits, and river mouths are vulnerable. Ships can be attacked from below or during Grey Tide.
+- Coasts, ports, reefs, straits, and river mouths are vulnerable. Ships can be attacked from below or during Gray Tide.
 - Sea-form variants exist (Tidewraith/leech/swarm types) that cling to hulls, foul propellers, and climb mooring lines; Choir effects at sea are especially dangerous because sound commands fail.
 - Counters: depth charges, mana nets, hull wards, searchlights/mana lamps, sonar-like mana ping, sealed compartments, and flight-spirit/heavy-aircraft recon when weather allows.
 #### Layer 3: the general-class monsters
@@ -44,10 +44,10 @@ A general-class monster is a **Hierarch**: a Hushborn mind with human-level thou
 
 | General | Plain sentence at first use | Theme and obstacle | How it is met | On page |
 |---|---|---|---|---|
-| **Hierarch Tharn, the Nest-Keeper** | "A grey shape stood on the horizon taller than the clouds, and moved once." | Holds the Mawgate nest under the Wall camp; its living tunnel is its body | Eden does not fight it face to face in arc 1. He holds the nest mouth with a short line of black soldiers and closes it with the oil-line edges. The nest under the Wall was one mouth of its tunnel, which runs under the whole world; the Well's call opens its far end in the Skyspine, and Tharn comes up there. Face to face at last at the Long Day (ch 490-493, arc 11): a long duel, won by closing the nest from inside | silhouette ch 34, hint ch 45, blocked ch 50, duel ch 490-493 |
+| **Hierarch Tharn, the Nest-Keeper** | "A gray shape stood on the horizon taller than the clouds, and moved once." | Holds the Mawgate nest under the Wall camp; its living tunnel is its body | Eden does not fight it face to face in arc 1. He holds the nest mouth with a short line of black soldiers and closes it with the oil-line edges. The nest under the Wall was one mouth of its tunnel, which runs under the whole world; the Well's call opens its far end in the Skyspine, and Tharn comes up there. Face to face at last at the Long Day (ch 490-493, arc 11): a long duel, won by closing the nest from inside | silhouette ch 34, hint ch 45, blocked ch 50, duel ch 490-493 |
 | Hierarch the Tidewright | "The strait began to drain toward a thing in the water." | Drains the sea to make a land bridge | Storm shadow, 10,000 knights, a held breach | ch 201-250 (glimpse ch 34) |
-| Hierarch the Thousand Mouths | "Grey mouths opened along the cliff face and took the sound." | Swallows all sound in a valley | Eden's drum-code and Rowan's sun | ch 496-500 |
-| Hierarch the Ashen Choir | "A grey bell hung in the ash sky and did not swing." | A song that erases a nation's voice | A front, not a duel | ch 251-300 |
+| Hierarch the Thousand Mouths | "Gray mouths opened along the cliff face and took the sound." | Swallows all sound in a valley | Eden's drum-code and Rowan's sun | ch 496-500 |
+| Hierarch the Ashen Choir | "A gray bell hung in the ash sky and did not swing." | A song that erases a nation's voice | A front, not a duel | ch 251-300 |
 | Remaining three Hierarchs | Named only in report, never on page before their arc | One theme each: rust, fear, hunger | Fronts in arc 5+ | report only |
 
 #### Rule for arc 1
@@ -76,7 +76,7 @@ Nobody announces a Veil, a graft or a general in public. The Crown Register writ
 
 **No human shapes.**
 
-**Look and aura of spirits (owner order 2026-11-29).** Each spirit beast looks cool and carries aura: its eyes light, its plates hum, the air bends a little around it when it comes. Its aura is the knight's will made visible. Show it at its call (one flash, one hum) and keep the sign short after. Every spirit beast is an animal. No spirit has a human-shaped form, a centaur form, or any mode with a human torso (owner order 2026-11-29, centaur mode cancelled).
+**Look and aura of spirits (owner order 2026-11-29).** Each spirit beast looks cool and carries aura: its eyes light, its plates hum, the air bends a little around it when it comes. Its aura is the knight's will made visible. Show it at its call (one flash, one hum) and keep the sign short after. Every spirit beast is an animal. No spirit has a human-shaped form, a centaur form, or any mode with a human torso (owner order 2026-11-29, centaur mode canceled).
 
 #### Three ways a spirit beast is used (Eidolon-style)
 
@@ -106,7 +106,7 @@ A bond is a promise between a knight and one fragment of the great spirit. It is
 - **Felix Ashgrove: [Murk]**, shadow mechanical panther. Mode 1: carries the rifle [Nera] inside its shadow; it brings the rifle up when Felix puts two fingers on the floor. Mode 2: a low sleek vehicle for escapes at night. Mode 3: a silent armor layer of dark plate. Sense: the path of a moving figure heard through a wall (the trail). Aid: silence.
 - **Crown Prince Valerius Aurenmark: [Gallow]**, black mechanical wolf. Mode 1: mount, fast on roads. Mode 2: armor layer of black plate over the greatsword arm. Mode 3: a sheath-line that holds [Kest] (the sword goes back into the line). Sense: the weight of a threat in the room. Aid: a ruling that makes a room still.
 - **Princess Seraphine Aurenmark: [Rusk]**, red mechanical fox. Mode 1: carries the red hatbox; the Mischief swap runs through it. Mode 2: small racing vehicle for the streets. Mode 3: a folding carbine (the back-up to [Liss]). Sense: a lie heard in a crowd. Aid: Mischief swap.
-- **Dame Hildegard Ostwald: [Nocte]**, grey mechanical owl. Mode 1: perches on her chair; carries the orbs [Iri] to their wells. Mode 2: a broad wing-layer for flight over the Wall. Mode 3: a lamp of grey light. Sense: a ward felt in a room. Aid: the Sage's ward.
+- **Dame Hildegard Ostwald: [Nocte]**, gray mechanical owl. Mode 1: perches on her chair; carries the orbs [Iri] to their wells. Mode 2: a broad wing-layer for flight over the Wall. Mode 3: a lamp of gray light. Sense: a ward felt in a room. Aid: the Sage's ward.
 - **Tesfane Okoru: [Brann]**, iron mechanical bear. Mode 1: mount, slow, for the wounded. Mode 2: Zerphinia-iron armor layer on the one forearm (the iron fingers of [Tuun]). Mode 3: a sled of iron for pulling the injured out of the Undercroft. Sense: a knot felt in a wound. Aid: Iron Fist.
 - **Duke Aldous Argentine: [Grisk]**, brown mechanical bear. Mode 1: mount, heavy and loud. Mode 2: armor layer on Sevar's chest (the bear head on Sevar). Mode 3: a sledge carrying [Garr]. Sense: a grief heard in a house. Aid: Warrior charge.
 - **King Theodric IV: [Eilen]**, white mechanical stag. Mode 1: the king's mount, slow and grave. Mode 2: a crown-layer of antler plate on the helm. Mode 3: a long glaive of white light. Sense: a kill-order felt in the wind. Aid: Paladin ward.
@@ -123,7 +123,7 @@ Reveal: the beasts are fragments of a spirit that is the planet's mind. Public a
 #### Canon check (owner order 2026-11-29)
 
 - Spirits are never always with their knight and never appear only in titan fights.
-- Every spirit is a magical mechanical animal, never human-shaped. No spirit has a centaur or human-torso mode (cancelled 2026-11-29).
+- Every spirit is a magical mechanical animal, never human-shaped. No spirit has a centaur or human-torso mode (canceled 2026-11-29).
 - Each spirit has a base form plus at most two transform modes. [Corvine] has only its mount form and its armor layer.
 - A spirit's style is set by its knight, not by the spirit alone.
 
@@ -181,7 +181,7 @@ Kept Knights (P10, applied 2026-12-01): the Valkyrie champions of Heaven Gate, t
 #### The hosts
 1. **Eden Aster Argentine** (Verandel, 18). Melsche (by gift, unique) + Sepiroth (Gate, passed from his mother Liora, its previous host, at her death). Vacuss Door and Sepiroth Gate. Toll: the Chill; core drain. Known: see secrets.md. The only person ever to hold two.
 2. **Empress Dragomira** (Volkhovar, 44). Vehra. Power: Loom of Days (sees fate-threads across a city and tugs them: an ambush arrives late, a bridge cracks at the right second). Toll: she ages a season per great pull; looks sixty. Known to her inner court as her "Tenet"; the world calls her the Fate-Empress. Volkhovar's No. 1 rank rests on her and the Ice Legions. Antagonist. Vehra discards her at ch 540 (she dies refusing Vehra's last order: her one free act) and jumps to Valerius (545), whose Verdict resonates with Order.
-3. **Han Shuzhen** (Qianlu, 52), the Jade General. Kaelthos. Power: Living Mountain (raises walls, roads and fortresses from stone in an hour; reshapes a battlefield). Toll: his body turns to stone (left arm already jade-grey). Known worldwide; Qianlu's deterrent. Rival who can genuinely strain Eden (duel ch 125: Eden must open real doors and still only draws). Ally from arc 6, friend by arc 13. Kaelthos speaks through him ch 575.
+3. **Han Shuzhen** (Qianlu, 52), the Jade General. Kaelthos. Power: Living Mountain (raises walls, roads and fortresses from stone in an hour; reshapes a battlefield). Toll: his body turns to stone (left arm already jade-gray). Known worldwide; Qianlu's deterrent. Rival who can genuinely strain Eden (duel ch 125: Eden must open real doors and still only draws). Ally from arc 6, friend by arc 13. Kaelthos speaks through him ch 575.
 4. **Admiral Kirana** (Jayavara, 31). Thalos. Power: Tidecall (currents, storms and the deep's refusal over a sea region). Toll: a day away from salt water and she sickens. Known; Jayavara's front holds because of her. Volkhovar and the Isthmus Company each try to buy or capture her (arc 8). Big-sister ally to Eden and Lysette.
 5. **Ishani** (Saravant, 20), a court astrologer's daughter. Niveth. Power: Sleepwalk (enter and reshape the dreams of everyone sleeping within sight; can put an army to sleep). Toll: she can never sleep or dream herself. Secret; Saravant's Maharaja keeps her as a hidden deterrent. She has wandered into Eden's dream rooms since the Assembly (ch 115). Trickster, ally with a price. Reveal ch 505.
 6. **Rowan Tallis** (Verandel/Lirenne, 18). Ashkar. Dormant as Dawnbreak. Awakened ch 470: Noonbringer (a sun-disc that burns the Pale clean in a valley). Toll: he burns his own warmth and memory of the night. Aurelis wants Ashkar "freed" (Rowan dead near a prepared priest); Eden protects him. Ashkar himself denounces the crusade through Rowan (ch 520).
@@ -204,9 +204,9 @@ Arc 9 Heaven Gate: The Vault and arc 10 Heaven Gate: The Trial (Sepiroth's court
 #### Size classes (Assembly field terms)
 1. **Veil class** (human size): Veils, Stalkers. Fought by: detection (Inead, middle-name oaths), Thirteenth Vigil, Crown Police.
 2. **Husk class** (dog to horse): Husks, small Choirs. Fought by: shield lines, crossbows, Ward-plate teams of five, fire.
-3. **Ravager class** (elephant to house): armoured brutes that smash walls; large Choirs. Fought by: Wall Army barriers of force, Engineer Corps ballistae ("veinspears"), Air Cavalry flight-spirit lance charges at the joints.
+3. **Ravager class** (elephant to house): armored brutes that smash walls; large Choirs. Fought by: Wall Army barriers of force, Engineer Corps ballistae ("veinspears"), Air Cavalry flight-spirit lance charges at the joints.
 4. **Wallbreaker class** (castle size, 30-60 m): siege beasts and living Mawgates. Fought by: mines and counter-tunnels (Engineer Corps), Mage Corps siege spells, concentrated veinspear batteries, commands working together.
-5. **Colossus class** (100-200 m): walking or swimming kaiju-scale bodies that change a battle by existing; they carry Husk swarms on their bodies and silence for kilometres. Fought by: coalitions, terrain (straits, mountains, deep water), god-hosts, Eden.
+5. **Colossus class** (100-200 m): walking or swimming kaiju-scale bodies that change a battle by existing; they carry Husk swarms on their bodies and silence for kilometers. Fought by: coalitions, terrain (straits, mountains, deep water), god-hosts, Eden.
 6. **Titan class** (300 m and more): mountain-walkers, named, each a piece of Kaurveth's body grown independent. Eight are named in the plan (the list below). Fought by: whole fronts.
 7. **Sovereign scale**: Kaurveth's body itself (finale).
 
@@ -222,12 +222,12 @@ Minds: Veils (scouts) < Hierarchs (generals, seven) < Kaurveth. Bodies: Husks < 
 
 #### Named Colossi and Titans (set pieces)
 1. **Thrennos, the Drowned Bell** (Colossus, sea): a bell-shaped shell that rings silence; the Tidewright rides it. The Teeth, ch 244-249. Glimpsed on the horizon during the Winter Rotation, ch 34.
-2. **The Grey Shepherd** (Titan, land): a stooped giant that herds Husk tides with its breath. the Okarune shore of the Teeth, ch 284-290 (the set piece at 288-290).
-3. **Ossuary Reef** (Titan, sea): a living reef of grey bone that moves under the Grey Sea and wrecks fleets. Ch 384-388, with Kirana.
+2. **The Gray Shepherd** (Titan, land): a stooped giant that herds Husk tides with its breath. the Okarune shore of the Teeth, ch 284-290 (the set piece at 288-290).
+3. **Ossuary Reef** (Titan, sea): a living reef of gray bone that moves under the Gray Sea and wrecks fleets. Ch 384-388, with Kirana.
 4. **Ubrak, the Silent Mountain** (Titan, mountain-walker): so large it has weather. Selvara, ch 489-494; the Thousandfold Knight debuts.
 5. **Lament** (Titan, the Choir of Choirs): its song can erase a nation's voice. The pole, ch 594-598.
 5b. **Gravemother** (Titan, sea): a whale-mountain that drinks tides; rises under Jayavara, ch 615-620.
-5c. **Cinderback** (Titan, land): a burning grey ridge that walks across the Endless Grass, ch 628-632.
+5c. **Cinderback** (Titan, land): a burning gray ridge that walks across the Endless Grass, ch 628-632.
 5d. **The Weeping Crown** (Titan, land): carries a ruined city on its back; walks on Norhaven, ch 642-646.
 6. **The Hollow Gate** (Titan that is a living Wound-mouth): ch 782-786, before Kaurveth's body.
 7. **Kaurveth's body** (Sovereign scale): ch 786-790.
@@ -284,13 +284,13 @@ The public knows the Black Thirteen only as a half-believed legend: thirteen bla
 NOTE 2026-11-25: each invader's side effect on the victor and the armor feature that blocks it are in bible/systems.md section 16.
 ### Invaders: the Hushborn (reference)
 
-NAMING (owner order 2026-12-01; input/rules/world-lock.md section 3): the main name is **Hushborn**. The kinds are Husk, Stalker, Choir, Veil, Hierarch, plus the Mawgate (a tunnel, not a creature). The dead land is the Pale. "Grey" is only a colour. A dead Hushborn or a victim becomes grey dust, never ash. In a chapter, say Hushborn first and the kind second.
+NAMING (owner order 2026-12-01; input/rules/world-lock.md section 3): the main name is **Hushborn**. The kinds are Husk, Stalker, Choir, Veil, Hierarch, plus the Mawgate (a tunnel, not a creature). The dead land is the Pale. "Gray" is only a color. A dead Hushborn or a victim becomes gray dust, never ash. In a chapter, say Hushborn first and the kind second.
 
 #### The Hush
-- Beneath the Void lies the Hush: sediment of everything the Void unmade but never finished erasing. Grey, soundless, starving remnants of dead worlds.
+- Beneath the Void lies the Hush: sediment of everything the Void unmade but never finished erasing. Gray, soundless, starving remnants of dead worlds.
 - The Emperor of Void's throne pressed the Hush down. Over aeons he grew weary; his weight thinned. In BR 550 (the Breach) the floor cracked at Elysmar's south pole (the Wound), because Heaven Gate's nearness made Elysmar's sky "thin" there. The Hush rose: the First Breach.
 - PR 93: the Iron King's summoning dragged the Emperor across, through the Hush. The channel tore the Wound wider. Since then the Hush moves several times faster. Okarune and Selvara fell in those 19 years.
-- Hushborn eat mana and sound. Where they feed, land turns grey (the Pale), rivers still, birds drop silent.
+- Hushborn eat mana and sound. Where they feed, land turns gray (the Pale), rivers still, birds drop silent.
 
 #### Why they come
 1. Hunger, and the Rejection: Elysmar's mana unmakes foreign beings. Hushborn survive only by draining land until it can no longer refuse. They must keep eating.
@@ -301,7 +301,7 @@ NAMING (owner order 2026-12-01; input/rules/world-lock.md section 3): the main n
 It moves through the mana veins in rock. Fast on land, very slow over deep ocean. Land bridges and straits are where wars are fought.
 
 #### Hierarchy (size classes and named titans: bible/creatures.md)
-- Husks: dog-to-horse sized, grey, many-jointed, eyeless swarmers.
+- Husks: dog-to-horse sized, gray, many-jointed, eyeless swarmers.
 - Stalkers: tall, thin ambushers that lie flat as a shadow on stone.
 - Choirs: bloated nodes that "sing" silence over a battlefield, killing voice commands and spell chants. Kill the Choir and sound returns in a rush.
 - Mawgates: living tunnels that move Husks under walls.
@@ -310,23 +310,23 @@ It moves through the mana veins in rock. Fast on land, very slow over deep ocean
 - Kaurveth: never seen north of the pole. Secretly the fallen tenth Sovereign, god of Want (bible/creatures.md; reveal ch 440). The Hush is his body; his will is bound in a mortal, Ambrose Kell (reveal ch 560).
 
 #### Veils
-- Drink a person's shadow (mana silhouette) over one night. The victim falls into the Hush, conscious; the body turns to grey dust by dawn.
+- Drink a person's shadow (mana silhouette) over one night. The victim falls into the Hush, conscious; the body turns to gray dust by dawn.
 - The Veil gains face, voice, recent memories, skills, mana signature. Old feelings come through flat (facts of love, not the feeling).
-- Tells: shadow does not move with breath (Vacuss Door senses it at a glance); true grey form in Inead's light; cannot speak the victim's middle name; the eyes go flat grey for ONE breath in clean light (a mana-lamp at full white, a ward-lamp's white light, or Inead's gold light — ordinary sun and fire do not do it); animals that loved the victim avoid it. Say "the eyes went grey", never "ash".
+- Tells: shadow does not move with breath (Vacuss Door senses it at a glance); true gray form in Inead's light; cannot speak the victim's middle name; the eyes go flat gray for ONE breath in clean light (a mana-lamp at full white, a ward-lamp's white light, or Inead's gold light — ordinary sun and fire do not do it); animals that loved the victim avoid it. Say "the eyes went gray", never "ash".
 - Victims stay tethered while their Veil lives. Killing the Veil with an ordinary blade severs them forever. Killing it with a relic while speaking the victim's middle name, from inside the Hush, could pull them back. Eden learns this at ch 105 and realizes he severed Corentin Hollen in PR 110 because he never knew his middle name. Clara Belmont, replaced ch 228 (revealed 262), is kept tethered by imprisoning her Veil alive and pulled back at ch 480. Corentin cannot be saved.
-- Grey Grafts (bible/groups.md) are slivers of Veil flesh; grafted humans slowly become Hushborn.
+- Gray Grafts (bible/groups.md) are slivers of Veil flesh; grafted humans slowly become Hushborn.
 - The Tailor: Kaurveth's spymaster, oldest Veil in Halveren, recorded since PR 40. Wore the Argentine physician Aubrec Wendell to kill Liora (PR 104); now wears vice-headmaster Halvard Strent. Sponsors the Ashen Crowns.
 
 
 #### Veil look and manner (owner order 2026-11-25; use from ch 3)
-A Veil looks right at first and wrong the longer you watch. Skin like paper; one fixed smile; the mouth and voice come one beat late. Its shadow is its true body: flat on the floor when the Veil is calm, but it lags behind the person's movements, and when the Veil feeds or is angry the shadow lifts off the ground in ribbons. Veils take voices as well as shadows: a feeding Veil can speak in a layered chord of the voices it has drunk (the dead say its sentences). Telephone exchanges and lines are its hunting ground: it copies voices from calls and lures the next victim ("Your mother rang. Come to the exchange"). In Inead's gold light the person's skin turns to glass and the true body shows, grey, many-jointed, eyeless. Its death: the voices stop one by one, then grey dust.
+A Veil looks right at first and wrong the longer you watch. Skin like paper; one fixed smile; the mouth and voice come one beat late. Its shadow is its true body: flat on the floor when the Veil is calm, but it lags behind the person's movements, and when the Veil feeds or is angry the shadow lifts off the ground in ribbons. Veils take voices as well as shadows: a feeding Veil can speak in a layered chord of the voices it has drunk (the dead say its sentences). Telephone exchanges and lines are its hunting ground: it copies voices from calls and lures the next victim ("Your mother rang. Come to the exchange"). In Inead's gold light the person's skin turns to glass and the true body shows, gray, many-jointed, eyeless. Its death: the voices stop one by one, then gray dust.
 
 #### Veil stages (owner order 2026-12-08: a Veil fights like a monster, not a servant)
 - Stage 1, calm: a person's face, one beat late; the shadow lies flat; the tells above.
 - Stage 2, when it feeds, runs or is cornered: the face holds but splits along the seams like wet paper; the shadow lifts off the floor in ribbons; fingers and jaw gain extra joints that click; the voice comes in a chord. Stage 2 is shown in every Veil fight on the page. It gives the Veil away to anyone who looks at the seams.
-- Stage 3, in Inead's gold light or a full mana lamp: the skin goes to glass and the body shows grey, many-jointed, folded wrong, eyeless. Death: the voices stop one by one, then grey dust.
+- Stage 3, in Inead's gold light or a full mana lamp: the skin goes to glass and the body shows gray, many-jointed, folded wrong, eyeless. Death: the voices stop one by one, then gray dust.
 - The public never sees stage 2 or 3 (public silence below): the people at the scene see it and are told to write "lawlessness".
 
 #### Public silence (owner order 2026-11-29)
 
-The public knows the Pale, the Wall, the silence and "bad luck". It does NOT know that things wear human faces. Veil and graft reports go into Form 13-B, sealed by the Crown Register and the Crown Police. Open panic would empty the food lines, start a run on the wells, and give the Ashen Crowns proof that the crown hides the Void Host. Newspapers write "lawlessness" (ch 27), never "Veil". A character who says "Veil" in a crowded room creates a problem, not a solution. In a scene, one of the two tells does the work: the middle name a Veil cannot say, or the grey eye in clean light.
+The public knows the Pale, the Wall, the silence and "bad luck". It does NOT know that things wear human faces. Veil and graft reports go into Form 13-B, sealed by the Crown Register and the Crown Police. Open panic would empty the food lines, start a run on the wells, and give the Ashen Crowns proof that the crown hides the Void Host. Newspapers write "lawlessness" (ch 27), never "Veil". A character who says "Veil" in a crowded room creates a problem, not a solution. In a scene, one of the two tells does the work: the middle name a Veil cannot say, or the gray eye in clean light.

@@ -146,7 +146,7 @@ A man stood there now.
 He was not a nurse.
 He was not a guard.
 
-Halvard Strent wore a grey coat and held a folded bundle of papers against his chest.
+Halvard Strent wore a gray coat and held a folded bundle of papers against his chest.
 He stood where the light from the window did not reach his face.
 
 Eden saw him and felt the morning tighten.
@@ -352,7 +352,7 @@ Her face had gone white.
 
 Ysolde stepped closer.
 
-"The man in the grey coat?" Ysolde asked. "The one you heard at the boat-store?"
+"The man in the gray coat?" Ysolde asked. "The one you heard at the boat-store?"
 
 Ione shook her head hard.
 
@@ -370,7 +370,7 @@ She looked at Strent's still hands.
 
 The answer should have helped.
 It did not.
-It only made the room worse. Two men in grey coats. Two different hands in the same dark.
+It only made the room worse. Two men in gray coats. Two different hands in the same dark.
 
 Strent gave Ione a sad little smile.
 
@@ -413,7 +413,7 @@ Then he looked away.
 
 Ysolde said nothing.
 
-Strent adjusted the cuff of his grey coat. He did not look up.
+Strent adjusted the cuff of his gray coat. He did not look up.
 
 "Two is a number a school can explain," he said. "Three is harder."
 

@@ -158,7 +158,7 @@ Inside, something old and cold settled into place.
 
 A school letter about absences.
 
-A Ball card from a grey-coat tail.
+A Ball card from a gray-coat tail.
 
 A Committee copy that should never have left the Committee.
 
@@ -374,7 +374,7 @@ A boy with a dead mother could be guided by the right kind hand.
 
 The Duke checked the lining again.
 
-He thought of the grey coat.
+He thought of the gray coat.
 
 He thought of the crossed-out Year 5 name.
 

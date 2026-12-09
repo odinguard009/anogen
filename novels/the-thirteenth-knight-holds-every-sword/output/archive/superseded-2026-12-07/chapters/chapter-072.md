@@ -20,7 +20,7 @@ Lysette Hollen stood on the other side of the table, silver braid over one shoul
 
 A lamp burned above the table.
 
-Its light made the grey seam stand out.
+Its light made the gray seam stand out.
 
 Eden looked at the seam.
 
@@ -228,7 +228,7 @@ Eden looked at the covered arm.
 
 Dead runner.
 
-Grey seam.
+Gray seam.
 
 Kell's stones.
 

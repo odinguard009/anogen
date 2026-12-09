@@ -22,7 +22,7 @@ A truck, after the lamp went out.
 
 The road had dried in places and not in others. Where the wheels had pressed deepest, the water still sat brown and still. Eden stepped around those ruts and looked at the fence line.
 
-Grey dust did not stay on open road for long.
+Gray dust did not stay on open road for long.
 Rain took it.
 Wind took it.
 Boots took it.
@@ -35,10 +35,10 @@ Eden crouched by the ditch.
 
 Lysette came closer.
 
-A thin line of grey dust lay on the wire that ran along the low road fence.
+A thin line of gray dust lay on the wire that ran along the low road fence.
 It clung to the metal in a faint smear, the way ash clung to a wick.
 
-Veil grey dust.
+Veil gray dust.
 
 Eden did not touch it.
 
@@ -412,11 +412,11 @@ Lysette was there too, the register closed on her lap.
 
 "Inside?" Eden asked.
 
-"Nothing," Ysolde said. "No boy. No rope. No bag. Just the lamp mount and grey dust."
+"Nothing," Ysolde said. "No boy. No rope. No bag. Just the lamp mount and gray dust."
 
 Lysette's fingers pressed into the register cover.
 
-"Grey dust?" she asked.
+"Gray dust?" she asked.
 
 Ysolde nodded.
 
@@ -448,6 +448,6 @@ Planned meant the third student had never been lost by accident.
 
 Eden folded his own copy and put it in his notebook beside the line he had written in his own hand.
 
-The road had still been there in the cold grey morning light outside the south gate still there, empty and silent.
+The road had still been there in the cold gray morning light outside the south gate still there, empty and silent.
 
 Piers Lund was not.

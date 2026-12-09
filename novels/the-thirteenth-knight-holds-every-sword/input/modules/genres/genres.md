@@ -10,7 +10,7 @@ Not every chapter carries every genre. The whole story must keep each genre pres
 - **Adventure**: movement through real places with a goal: roads, trains, quays, tunnels, the funicular, the hill, the old hall. Guard: place and travel cues.
 - **Fantasy**: the world's own rules and objects: mana, Veil, Ember, Hush, the Vault, Gate, the Dragon, Keeping, spirits, relics, Unbind, the Void. Guard: world-term cues.
 - **Comedy**: light beats inside scenes, natural and never forced (input/style/techniques.md, NATURAL HUMOUR). Guard: feel_check.py smile lines (existing).
-- **Horror**: dread, the grey, the grafted, the dead. ONLY in battle chapters and in ambience (narration that sets the scene). Never in dialogue, never in a comic chapter, and never as the chapter's main mood outside battle. Guard: horror cues must not occur in dialogue, and not in comic-typed chapters.
+- **Horror**: dread, the gray, the grafted, the dead. ONLY in battle chapters and in ambience (narration that sets the scene). Never in dialogue, never in a comic chapter, and never as the chapter's main mood outside battle. Guard: horror cues must not occur in dialogue, and not in comic-typed chapters.
 - **Romance**: the pairs and stages in input/modules/romance/romance-plan.md. Guard: romance_check.py (existing).
 - **Mystery**: open questions that the story keeps and pays. Every chapter ends with at least one open question in its summary (open: field), and each arc pays off what it opens. Guard: summaries open-field check.
 - **Shounen**: growth through training, duels, exhibitions, rivals and promises; friendship as the engine (the circle; the lists; Okoru's drill; Han; the exhibition). Guard: growth-cue window.

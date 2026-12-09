@@ -19,7 +19,7 @@ Hint, doubt, evidence, confirm, in order, with gaps; never early. Unbind never a
 #### Dream guardian rungs (Dragon / Sepiroth; owner order 2026-11-30)
 The true identity stays Sepiroth, Dragon of Heaven's Vault (bible/creatures.md, bible/systems.md section 15, twists-2 #22). What is shown on the page is staged:
 - VOICE ONLY (ch 2 to 199): the dream guardian is called 'the Landlord' (Eden's joke, from the rent). It is a deep, bored voice, a warm weight in the dark, a shape too large for the room, the mana orb's faint fourth tone (ch 3). Forbidden on the page before ch 200: the words dragon/dragons, Sepiroth, Sovereign; body words for the creature (tail, foreleg, scale, claw, wing, snout, great head).
-- RUMOUR (ch 200): a character other than Eden says 'dragon' as a rumour or guess. Eden does not confirm.
+- RUMOUR (ch 200): a character other than Eden says 'dragon' as a rumor or guess. Eden does not confirm.
 - NAME (ch 380): the name Sepiroth is heard on the page, still unexplained.
 - CONFIRM (ch 425): the Dragon is shown to be Sepiroth, a Sovereign (arc-9).
 Guards: input/rules/reveal-guard.json entries dragon_word (200), sepiroth_name (380), sepiroth_sovereign (425).
@@ -50,7 +50,7 @@ NOTE (2026-11-30): the earlier proposal at ch 600 is retired. The engagement (la
 
 1. Corentin Hollen was a Veil, and Eden killed it | plants: 10 (letter), 13 (empty frame), 21 (locket first worn; dance), 27 (locket opened; Eden looks away), 37 (file) | reader assumes the Thirteenth Vigil kills innocents | Thirteenth Vigil link 36; reader 45; Lysette 140
 2. The Tailor knows Eden is "Liora's boy" | plants: 3 ("the deep dark"), 8 (pencil), 14 (lullaby), 30 | Ashen Crowns seem purely political | ch 50
-3. Grey Grafts are Hush flesh supplied by the Tailor | plants: 22 (grey veins), 61, 80 (graft scar on a Lanternhouse guard) | grafts look like Norhaven arms tech | ch 91
+3. Gray Grafts are Hush flesh supplied by the Tailor | plants: 22 (gray veins), 61, 80 (graft scar on a Lanternhouse guard) | grafts look like Norhaven arms tech | ch 91
 4. Volkhovar finances the Lanternhouse Compact | plants: 55 (Kell's frost-blue ink), 70, 88 | Norhaven greed | ch 92 (Ysolde reads the ledger to the council; ch 98 the king)
 5. Rowan is the lost heir of Lirenne | plants: 6 (fresco), 44 (Ashen Crowns watch him), 90 (garrison "uncles" refuse to talk about his parents) | Rowan is simply a lucky orphan | ch 107
 6. Seraphine's teasing hides real love | plants: 10, 60, 118 (she keeps the ribbon from the rescue) | she treats everyone this way | ch 145
@@ -79,7 +79,7 @@ NOTE (2026-11-30): the earlier proposal at ch 600 is retired. The engagement (la
 20. Eden is the reincarnation of Emperor Melsche (the Emperor's will/soul reborn as Eden) and the leader the 12 Pillars obey; Thirteenth Vigil = Eden + 12 Pillars. The mystery is when/how Eden accepts this identity, not whether he is unrelated. | plants: 2 (Tutor never names him directly), 111, 230, 300 | readers and Nihl test him | confirm ladder: 340 (Tutor truth), 390/515 (Nihl accepts), 745-760 (final throne beats)
 21. The Tutor's only wish is for Eden to live as Eden | plants: 30 (flinch at "regret"), 220, 333 | Nihl claims the Tutor will take the body | ch 400
 22. The Dragon is Sepiroth, a creator Sovereign, guarding Eden by promise to Liora; the mana orb's faint fourth tone (ch 3) was its voice | plants: 3, 15 ("I promised someone"), 200, 380 | a great beast bound to the Vault | ch 425
-    ON PAGE RULE (2026-11-30): until ch 199 the guardian is only 'the Landlord' (voice, warmth, weight); the word dragon first as a rumour at ch 200; the name Sepiroth at ch 380; Sovereign at ch 425 (input/outline/reveals.md).
+    ON PAGE RULE (2026-11-30): until ch 199 the guardian is only 'the Landlord' (voice, warmth, weight); the word dragon first as a rumor at ch 200; the name Sepiroth at ch 380; Sovereign at ch 425 (input/outline/reveals.md).
 23. Ten Sovereigns exist, sealed in mortal hosts by the Binding of Thrones; Han and Kirana carry gods | plants: 2 (ten squares per board side), 125 (Han: "you carry something old too"), 260, 370 | world-class Tenets | ch 430
 24. Kaurveth, the "monster king", is the tenth Sovereign (Want) | plants: 50 ("hunger rules everything"), 290, 400 | a giant Hushborn | ch 440
 25. Vehra gave the Iron King the Rite through Volkhovar's oracle line | plants: 170 (Rite in Volkhovar script), 300, 360 | the Iron King's scholars found it | ch 455
@@ -115,7 +115,7 @@ Romance-linked small twists: Ishani's naps were always fake, she cannot sleep (p
 - Already dead before the story: Liora (meaning: the root wound), Corentin Hollen (meaning: Lysette's grief and the Thirteenth Vigil's moral cost; cannot be saved).
 
 #### Planned deaths (complete list; add only with a purpose line)
-1. Desmond Harrow, Crown of Gallowmarch (ch 50): grafted enemy dies grey; shows the graft's price and delivers the Tailor's message.
+1. Desmond Harrow, Crown of Gallowmarch (ch 50): grafted enemy dies gray; shows the graft's price and delivers the Tailor's message.
 2. Count Lucan Merrow, the Regent (ch 199): killed by the Tailor's trap to silence him; shows the Hush only uses humans. His grievance stays alive in the Ashen Crowns.
 3. The Tailor (ch 200): Liora's killer, locked forever by Ynde and ended by Inead; closes the mother thread's first circle.
 4. Lord Marshal Gideon Valdis (ch 247): holds the Teeth's inner gate; passes the Wall to Valerius; foreshadowed from ch 211 (his old wound, his letter to his daughter).

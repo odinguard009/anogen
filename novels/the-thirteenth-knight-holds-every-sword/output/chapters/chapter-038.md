@@ -182,7 +182,7 @@ Eden kept still.
 
 If he moved, he was afraid the whole thing would turn toward him and he would have nowhere to put his face.
 
-"He went out on a south-road call," she said. "Three dead before he got there. One after. The report said grey-face work."
+"He went out on a south-road call," she said. "Three dead before he got there. One after. The report said gray-face work."
 
 No one spoke. The fire popped.
 
@@ -210,7 +210,7 @@ The heat from the fire touched his face. The rest of him was cold.
 
 He thought of PR 110. The missing page.
 
-The confirm mark in his own hand. A grey face he could not remember.
+The confirm mark in his own hand. A gray face he could not remember.
 
 He thought of the veteran in the yard. Like the Hollen boy.
 
@@ -222,7 +222,7 @@ He could have said anything. Anything would have been easier than this.
 
 Anything would have also been wrong. Because he knew too much and not enough.
 
-Because PR 110 sat in him like a stone. Because his own stamp mark was on paper tied to a grey face and three dead.
+Because PR 110 sat in him like a stone. Because his own stamp mark was on paper tied to a gray face and three dead.
 
 Because if he spoke, he did not know what would come out. The truth was a shape with missing pieces.
 

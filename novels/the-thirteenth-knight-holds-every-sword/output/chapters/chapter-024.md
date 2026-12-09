@@ -28,7 +28,7 @@ The roof was worse.
 
 It was also better.
 
-Below them the glass held the hall in a pale shine. A chandelier hung from a chain fifteen steps down over the centre of the floor. It turned slowly, throwing little cuts of light across faces and shoulders.
+Below them the glass held the hall in a pale shine. A chandelier hung from a chain fifteen steps down over the center of the floor. It turned slowly, throwing little cuts of light across faces and shoulders.
 
 Lamps below threw its shadow onto the roof glass in long dark spokes.
 

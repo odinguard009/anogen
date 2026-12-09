@@ -84,7 +84,7 @@ One held a lantern. One held a short club.
 
 Behind them came Commissioner Beatrix Hollen, Lysette Hollen's mother, coat dark with rain.
 
-The watchman with the grey seam stood near the fallen hook.
+The watchman with the gray seam stood near the fallen hook.
 
 "I didn't open it!" he shouted.
 
@@ -434,9 +434,9 @@ Eden saw it from the lane edge.
 
 Under the skin of the runner's arm, where the slug had torn cloth away, there was no plain wound.
 
-There was a grey seam.
+There was a gray seam.
 
-The same grey seam.
+The same gray seam.
 
 Not on the wrist this time.
 

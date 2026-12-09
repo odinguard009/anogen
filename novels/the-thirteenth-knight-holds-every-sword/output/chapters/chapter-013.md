@@ -135,13 +135,13 @@ Ione's hands twisted in her lap.
 
 She looked at the window as if the dark was still there.
 
-"I heard the door," she said. "I heard a man in a grey coat tell a guard, 'they moved the third one after the lamp went out, in a police truck.'"
+"I heard the door," she said. "I heard a man in a gray coat tell a guard, 'they moved the third one after the lamp went out, in a police truck.'"
 
 The words landed in the office and stayed.
 
 Eden felt them settle under his ribs.
 
-A grey coat.
+A gray coat.
 A police truck.
 After the lamp went out.
 
@@ -191,7 +191,7 @@ He read the statement back.
 Names.
 Date.
 Boat-store.
-Grey coat.
+Gray coat.
 Crown Police truck.
 Third student moved after the lamp went out.
 
@@ -258,7 +258,7 @@ Ysolde looked at the locked cabinet.
 
 Lysette's hand rested on the cabinet key.
 
-"And the grey coat," she said.
+"And the gray coat," she said.
 
 Ysolde nodded once.
 
@@ -291,7 +291,7 @@ The door was shut again.
 Eden looked at his hands.
 
 He had washed them.
-The grey dust was gone.
+The gray dust was gone.
 The feeling was not.
 
 Felix dropped onto the wall beside him.

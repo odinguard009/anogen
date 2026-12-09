@@ -16,11 +16,11 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Abdication
 - Admiral
 - Brenner | chapters 60-62 | upper-year challenger (appearance.md 26)
-- Bren | chapter 77 | a teacher who wears a tall grey hat in the comic beat
-- Dorn | chapters 31-45 | Sergeant Dorn, heavy grey-bearded wall sergeant, twenty years on the wall
-- Halvek | chapter 66 | match judge (pair with Mern), grey wig, black coat
+- Bren | chapter 77 | a teacher who wears a tall gray hat in the comic beat
+- Dorn | chapters 31-45 | Sergeant Dorn, heavy gray-bearded wall sergeant, twenty years on the wall
+- Halvek | chapter 66 | match judge (pair with Mern), gray wig, black coat
 - Marta | chapter 19 | cooking club president
-- Mern | chapter 66 | match judge (pair with Halvek), grey wig, black coat
+- Mern | chapter 66 | match judge (pair with Halvek), gray wig, black coat
 - Pellan | chapters 60-62 | Year Six spear student (appearance.md 27)
 - Voss | chapters 6-8 | Master Voss, a teacher officially dead a year; his signature turns up fresh (not Greta Vos)
 - Aethra
@@ -251,11 +251,11 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Green Line
 - Greta
 - Greta Vos
-- Grey Graft
-- Grey Grafts
-- Grey Gulf
-- Grey Shepherd
-- Greyborn Carapace
+- Gray Graft
+- Gray Grafts
+- Gray Gulf
+- Gray Shepherd
+- Grayborn Carapace
 - Grimwald
 - Gryle
 - Halberg
@@ -791,13 +791,13 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 - Assembly = the meeting of nations.
 
 #### Places
-- Wall = the long stone wall that holds the Pale back. The Pale is the dead grey land the Hush has eaten.
+- Wall = the long stone wall that holds the Pale back. The Pale is the dead gray land the Hush has eaten.
 - Undercroft = the stone rooms under the school.
 - Observatory = the old tower with the roof garden.
 - Exchange = the telephone exchange (Bell Lane).
 - Atrium = the glass hall where the Ball is held.
 - Silverfell = the palace of the Argentine family, on a lake two days north of the capital. It is a place, not a family name.
-- Mawgate = the hole under the camp where grey things come from.
+- Mawgate = the hole under the camp where gray things come from.
 - Cistern = a deep stone tank of water under the Wall.
 
 #### Power words
@@ -806,18 +806,18 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 - Tenet = a person's signature power (Witness, Trail, Stitch, Verdict).
 - Door = Eden's shadow door; needs a sharp edge of light and dark.
 - Hushborn = the main name of every creature from the Hush (the dimension under the Void). Its kinds:
-- Husk = a grey, mindless Hushborn that swarms.
-- Stalker = a thin grey Hushborn that lies flat and ambushes.
+- Husk = a gray, mindless Hushborn that swarms.
+- Stalker = a thin gray Hushborn that lies flat and ambushes.
 - Choir = a swollen Hushborn that takes all sound from a place.
 - Hierarch = a Hushborn general with a human mind.
 - Mawgate = a living tunnel that lets Hushborn come up under a camp (a place, not a creature).
-- Grey dust = what dead Hushborn and a Veil's victims turn into. Never "ash".
+- Gray dust = what dead Hushborn and a Veil's victims turn into. Never "ash".
 - Ashen Crowns = a human terror group, not monsters.
 - Veil = a Hushborn that drinks a person's shadow and wears their face and voice.
 - Crown = a grafted Ember leader.
 - Ember = a soldier of the Ashen Crowns.
 - Cinder = a new recruit of the Ashen Crowns.
-- Graft = a sliver of grey flesh sewn under the skin.
+- Graft = a sliver of gray flesh sewn under the skin.
 - Umra = the black armor Eden wears; silent and shadow-blended.
 - Sevar = the Duke's silver armor.
 - Ward = a spell that guards a place, made of words.
@@ -845,7 +845,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 - [Dream Ink] = Ishani's drawn lines turn solid.
 - [Thread Line] = Okoru's threads become a cable.
 - [Exa] = black lance that opens tall black wings to protect Eden and folds back into a lance; never a shield.
-- [Inead] = gold sword that shows a Veil's grey body.
+- [Inead] = gold sword that shows a Veil's gray body.
 - [Dawnbreak] = Rowan's gold light that burns Husks.
 - [Witness] = Lysette replays the last minutes of a place as ghost-light.
 - [Trail] = Felix sees the path anything has taken.
@@ -856,8 +856,8 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 - [Seam Cut] = Inead follows a seam its light shows.
 - [Gold Bolt] / Golden Lightning = Inead fires a fast gold lightning projectile at a target; after each use it needs a 2-minute charge before reuse.
 - [Switcheroo] = Seraphine swaps her place with a target.
-- [Grask] = a grafted arm swells grey and grabs.
-- [Hrak] = a grafted arm swells grey and grabs (Ilsabet's).
+- [Grask] = a grafted arm swells gray and grabs.
+- [Hrak] = a grafted arm swells gray and grabs (Ilsabet's).
 - [Name Answer] = Gorrath's thirteen voices from thirteen shadows.
 - [Tavu] = Okoru's threads bind a limb.
 - [Osk] = Felix's one silent rifle shot down a path he hears.
@@ -893,7 +893,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 | group | a team of students, not a weapon; say "Squad Nine, a group of five students (9th squad)" once, then "the group" |
 | a black opening | Eden's "Door": a black gap in a shadow; he taps the dark edge twice to make it |
 | tap | the movement that triggers a power; "knock" is only for a real door |
-| grey dust | what is left when a Veil, Husk or grafted Ember dies |
+| gray dust | what is left when a Veil, Husk or grafted Ember dies |
 | dirt | ordinary dust on a floor |
 | stone dust | powder from broken stone |
 | ash | what is left after a fire; never used for an enemy |
@@ -908,7 +908,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 | Awakening | the plain word for the Unbind state; each person has one named Awakening |
 | Omen | a small sign of an Awakening before the person understands it |
 | Flicker | one heartbeat where a Tenet's limit slips; no name spoken, no full bells |
-| grey eye | a Veil's eyes go grey for one breath in clean light; ordinary sun and fire do not |
+| gray eye | a Veil's eyes go gray for one breath in clean light; ordinary sun and fire do not |
 | clean light | a mana-lamp at full white, a ward-lamp's white light, or Inead's gold light |
 | Hierarch | a general-class Hushborn with a human-level mind and one theme; seven known |
 | Tharn | Hierarch behind the Mawgate nest; felt in ch 34, blocked in ch 50 |
@@ -929,7 +929,7 @@ Named gear, powers, techniques, jobs, classes and moves are always **[Name]** in
 #### Added 2026-12-01 (state and mana engineering; owner order 2026-12-01, second)
 - Knight order = a body of sworn knights who answer to the king. Each has its own name (Order of the Throne, Tower, Gull, Thorn, Balance, Deep, Lamp, Griffon, Hearth, Bell, Key, Anvil) and sits inside one state body.
 - State body = a service of the kingdom (Crown Police, Wall Army, and so on) that answers to a Minister. Its name is never the name of the order inside it.
-- Ministry = a branch of the kingdom's daily business, led by a Minister (Defence; Interior and Justice; Health; Finance and Supply; Education; Foreign Affairs; Mana and Public Works). The Household Office is the king's own and is not a ministry.
+- Ministry = a branch of the kingdom's daily business, led by a Minister (Defense; Interior and Justice; Health; Finance and Supply; Education; Foreign Affairs; Mana and Public Works). The Household Office is the king's own and is not a ministry.
 - Prime Minister = leader of the cabinet, chosen by merit. Now: Ansel Marrick.
 - Merit Roll = the ranked list of those who passed the Long Examination; ministers and the Prime Minister come from it.
 - Merit Board = nine senior civil servants who can remove a minister by a two-thirds vote.
@@ -958,9 +958,9 @@ An early scan of the first draft found the same thing called by two names, and s
 | Other unit | **group** (official name: Squad One) | "the other group" after first use | numbered spear |
 | Job name | **[Black Lancer]** | "a knight with a dark lance" — this is a job, not a group | using it to mean a team |
 | Black knights | **Thirteenth Vigil** | "knights in black armor, nobody knows their names" | "Black Thirteen" except as a rumor, and then explain it |
-| Grey foot soldier | **Husk** | "a dead body moved by grey magic" | Hushborn, Veil |
-| Grey creature (any kind) | **Hushborn** | "a creature from the Hush"; its kinds are Husk, Stalker, Choir, Hierarch and Veil; a grafted person who has fully turned is Hushborn too | using it for one kind only |
-| Face-thief | **Veil** | "a grey creature that drinks a person's shadow and wears his face and voice" | Husk |
+| Gray foot soldier | **Husk** | "a dead body moved by gray magic" | Hushborn, Veil |
+| Gray creature (any kind) | **Hushborn** | "a creature from the Hush"; its kinds are Husk, Stalker, Choir, Hierarch and Veil; a grafted person who has fully turned is Hushborn too | using it for one kind only |
+| Face-thief | **Veil** | "a gray creature that drinks a person's shadow and wears his face and voice" | Husk |
 | Silence creature | **Choir** | "a thing under the wall that takes all sound" | choir (lowercase = singers) |
 | Gate under the camp | **Mawgate** | "a gate under the ground" | Maw Gate |
 | Armor plate | **Ward-plate** | "a Zerphinia plate that turns a bullet aside" | ward plate |
@@ -986,7 +986,7 @@ An early scan of the first draft found the same thing called by two names, and s
 #### 4. Things that must not be mixed
 
 - **Handkerchief** — small white cloth with a silver feather. Given in ch 1, washed and folded by ch 26. Eden keeps it.
-- **Scarf** — grey wool, Lysette's; loaned in ch 33, worn all winter. A different object.
+- **Scarf** — gray wool, Lysette's; loaned in ch 33, worn all winter. A different object.
 - **Rank eight** — write the number as a word ("rank eight"), never "rank 8" in narration.
 - **Corentin Hollen** — Lysette's brother, executed in PR 110 by the Vigil. She does **not** know who did it until ch 140.
 - **Liora** — Eden's mother, dead before the story. The Tailor sends regards in ch 50; the Valkyrie-and-seal truth comes at 175 and the death truth at 425.
@@ -1000,8 +1000,8 @@ The owner cannot follow sentences that use these words without warning. Use the 
 |---|---|---|
 | **door** / **Door** | A real door is "door". Eden's power is a **black opening in a shadow**. | In narration, write "a black opening". Keep **[Door]** only on first use, with: "a black opening in the shadow". Never write "door" alone for the power after that. |
 | **knock** | Ordinary knocking on a door = "knock". Eden's trigger = "tap the shadow twice" or "tap the ring once". | Replace magic "knock" with "tap" in narration. Explain once: "He tapped the dark edge twice. A black opening appeared." Keep the word "knock" only if a character says it as the name of the move. |
-| **ash** | Ash = what is left after a fire. | Never use "ash" for a killed Veil, Husk, or Ember. Use "grey dust" for remains. |
-| **dust** | Ordinary dirt on a floor = "dirt". Powder from stone = "stone dust". Remains of grey things = "grey dust". | Never write bare "dust" for remains. Say which dust it is every time. |
+| **ash** | Ash = what is left after a fire. | Never use "ash" for a killed Veil, Husk, or Ember. Use "gray dust" for remains. |
+| **dust** | Ordinary dirt on a floor = "dirt". Powder from stone = "stone dust". Remains of gray things = "gray dust". | Never write bare "dust" for remains. Say which dust it is every time. |
 
 #### 6c. Power cards — what the reader must SEE
 
@@ -1021,12 +1021,12 @@ Rule: write one plain sentence of what the reader can see at first use. After th
 | Valerius's **aura** | "The snow flattened near his raised arm and the men beside him stepped back." | "his raised arm" | no numbers; show the effect |
 
 | **class / job / gauge** | "The school wrote him down as a knight. Today he worked as a Black Lancer. His chest tightened as the move filled, then went loose when he spent it." | "his class", "his job", "the tight feeling" | not a level or a number; one reading or one gauge line per chapter |
-| **grey eye** (Veil) | "The lamp was turned to full white. For one breath the woman's eyes were flat grey, then they looked normal again." | "the grey eyes" | only in clean light; sun and fire do not do it |
+| **gray eye** (Veil) | "The lamp was turned to full white. For one breath the woman's eyes were flat gray, then they looked normal again." | "the gray eyes" | only in clean light; sun and fire do not do it |
 | **spirit beast** | "The mechanical panther came up out of the shadow, its plates cold and quiet. He gave it a place he remembered; it gave him a path he could hear." | "the panther", "his spirit beast" | called only when needed; a lie or a hurt to an innocent makes it go quiet |
 | **Awakening / [Unbind]** | "A bell rang once, far away. For one breath the rule around him changed." | "his Awakening" | the Full Awakening needs the middle name spoken aloud; Flicker does not |
 | **black soldiers** (Eden) | "Three dark figures stood up out of the shadow. A white thread showed where a face should be. They made no sound." | "the dark figures", "the black soldiers" | never kill humans |
 
-Never describe a power only by mood words such as "cold", "shadow", "thick air", "frosted over". Show the object, the movement, and the result. The 2026-11-29 additions (Exa's wings, job gauge, grey-eye tell, Awakening ladder, legion command, enemy layers, capitalization) are explained in bible/systems.md and input/style/techniques.md; gear in `bible/equipment.md`; enemies in `bible/creatures.md`; letters and grammar in `input/style/capitalization.md`.
+Never describe a power only by mood words such as "cold", "shadow", "thick air", "frosted over". Show the object, the movement, and the result. The 2026-11-29 additions (Exa's wings, job gauge, gray-eye tell, Awakening ladder, legion command, enemy layers, capitalization) are explained in bible/systems.md and input/style/techniques.md; gear in `bible/equipment.md`; enemies in `bible/creatures.md`; letters and grammar in `input/style/capitalization.md`.
 
 #### 6d. Rule for all future chapters
 
@@ -1110,7 +1110,7 @@ Brother Anselm, Sister Clementia, Brother Ignatius, Sister Perpetua, Brother Sev
 Alderic, Brisa, Corwen, Danae, Edrisse, Falk, Gwenna, Haskel, Ione, Jory, Kestrel, Lorne, Maelis, Neve, Oswin
 
 #### Place names (spare)
-Ashfold, Brindlemere, Crowhallow, Duskwater, Embermoor, Fallowreach, Greywatch, Hollin Ford, Ironvale, Larkspur Gate, Marrowdeep, Saltmere
+Ashfold, Brindlemere, Crowhallow, Duskwater, Embermoor, Fallowreach, Graywatch, Hollin Ford, Ironvale, Larkspur Gate, Marrowdeep, Saltmere
 
 
 ## Retired names
@@ -1118,7 +1118,7 @@ Ashfold, Brindlemere, Crowhallow, Duskwater, Embermoor, Fallowreach, Greywatch, 
 unused (retired names are listed with reasons in input/rules/world-lock.json)
 
 - **Zerphinia**: mana-metal refined from mana-vein ore/crystal deposits; used for weapons/armor/artifacts. Import/export tightly controlled. Knight duty arms/armor must be Zerphinia-forged.
-- ash blight: the disease of Hushborn grey dust and touch; unsealed contact greys the flesh from the edge inward (world-lock 10c).
+- ash blight: the disease of Hushborn gray dust and touch; unsealed contact grays the flesh from the edge inward (world-lock 10c).
 
 - Piers Lund — Year 5 student, the third name on the exchange call list; held in the Mawgate cellars (arc 1 ch 50), returns in arc 2 ch 51.
 - Ione Marsh — Year 5 student rescued from the academy boat-store (arc 1 ch 11-12); signs a statement in ch 13.

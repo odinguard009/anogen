@@ -194,7 +194,7 @@ He found Vesk by the horse line and said two words. Vesk looked once toward the 
 
 Before first light, the squad was sent into the supply tunnels under the wall.
 
-Not the grey tunnel. The old service tunnels the garrison used for cables, water pipes, and stores when snow buried the roads above. The walls were brick and stone, sweating in places where warm pipes ran behind them. Mana lights hung in wire cages every twenty paces, dim and yellow. The air tasted of iron and old water. Every few steps the floor hummed where a mana cable ran under the stone.
+Not the gray tunnel. The old service tunnels the garrison used for cables, water pipes, and stores when snow buried the roads above. The walls were brick and stone, sweating in places where warm pipes ran behind them. Mana lights hung in wire cages every twenty paces, dim and yellow. The air tasted of iron and old water. Every few steps the floor hummed where a mana cable ran under the stone.
 
 Sergeant Dorn gave the order at the grate.
 

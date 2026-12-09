@@ -12,7 +12,7 @@ Moonlight came through the narrow vents in pale strips. It was enough to see sha
 
 Felix had a bun in one hand and a bad idea on his face.
 
-"I bet you a bun," he said, "that grey dust tastes like chalk."
+"I bet you a bun," he said, "that gray dust tastes like chalk."
 
 "Don't," Eden said.
 
@@ -20,7 +20,7 @@ Rowan's voice came from the top of the stair. He had followed them halfway befor
 
 "I'll settle it," Rowan said.
 
-He crouched by the step, sniffed once at the grey smear on Eden's glove from yesterday, and sneezed.
+He crouched by the step, sniffed once at the gray smear on Eden's glove from yesterday, and sneezed.
 
 Felix held out his hand. "Bun."
 
@@ -60,7 +60,7 @@ Eden stopped in the second room. "Someone cleaned here," he said. Felix looked a
 
 "Not the bench."
 
-The bench had been wiped, but the wipe had missed the groove along the back edge. Grey dust sat there, undisturbed. A clipboard lay at an angle.
+The bench had been wiped, but the wipe had missed the groove along the back edge. Gray dust sat there, undisturbed. A clipboard lay at an angle.
 
 Eden kept his hands off it and leaned close enough to read.
 
@@ -72,11 +72,11 @@ Felix saw his face. "Dead man's hand?"
 
 "Or someone using it."
 
-Eden looked at the grey dust in the groove. The same grey. Fine as ash. It sat in the seam like it had been waiting to be found.
+Eden looked at the gray dust in the groove. The same gray. Fine as ash. It sat in the seam like it had been waiting to be found.
 
 He took out the strip of cloth he had brought from yesterday and held it near the groove, not touching.
 
-The same grey dust.
+The same gray dust.
 
 Felix leaned in beside him, careful not to touch the bench. "So the construct core came through here."
 
@@ -100,7 +100,7 @@ Something heavy had been moved.
 
 Something had been brought back.
 
-"Whoever came for the grey dust knew where to look," Felix said.
+"Whoever came for the gray dust knew where to look," Felix said.
 
 "Yes."
 
@@ -174,9 +174,9 @@ Felix looked at the pin in the frame. "Clean shot."
 
 Felix shrugged. "Mostly." Eden went to the frame.
 
-The pinned cloth was only a strip from the bag. Grey dust stained the torn edge.
+The pinned cloth was only a strip from the bag. Gray dust stained the torn edge.
 
-Felix looked at the empty dark stair. "At least your grey dust didn't run."
+Felix looked at the empty dark stair. "At least your gray dust didn't run."
 
 "It did." "Yeah," Felix said. "It did."
 
@@ -184,7 +184,7 @@ They took the strip of cloth and nothing else. Eden wrapped it once, put it in h
 
 No proof taken from the room. No sign they had been there except a pin mark in old wood.
 
-Felix rubbed the back of his neck. "So we know someone came back. We know the signature's bad. We know the grey dust is the same."
+Felix rubbed the back of his neck. "So we know someone came back. We know the signature's bad. We know the gray dust is the same."
 
 "We know enough to be careful," Eden said.
 
@@ -290,7 +290,7 @@ They crossed the yard in silence. The academy windows were dark above them. A ni
 
 Eden kept his hand in his pocket around the strip of cloth.
 
-Grey dust from the bench. Grey dust from the construct. A dead man's signature on a requisition sheet. A saboteur in dark-red trim who came back for what was left.
+Gray dust from the bench. Gray dust from the construct. A dead man's signature on a requisition sheet. A saboteur in dark-red trim who came back for what was left.
 
 And Strent on the stairs, grading by moonlight because lamps gave him headaches.
 

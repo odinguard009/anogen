@@ -32,7 +32,7 @@ Kind: FACT | Owns: special rules of the world (magic, technology, law, sport or 
 - Storm Caller: thin armor (dark blue robe), staff, mana core in staff head. Weapon: staff.
 - Summoner: thin armor (purple robe), arcane focus, mana core in focus. Weapon: grimoire.
 - Red Blade: thin armor (red/white), compact mana-lock submachine gun, mana core in the magazine. Weapon: submachine gun [Liss] (owner order 2026-11-29: replaces the rapier). Storage: a red hatbox; the Mischief swap moves it.
-- Mind Eater: thin armor (grey robe), learned spells, mana core in brain-band. Weapon: focus.
+- Mind Eater: thin armor (gray robe), learned spells, mana core in brain-band. Weapon: focus.
 - White Mage: thin armor (white robe), cane, mana core in cane. Weapon: cane. (Not Lysette's job; no current holder.)
 - Inquisitor (Lysette; Knight class): light Crown Police coat with mana-lock plate under the lapels, two short mana-lock pistols [Rill] and [Tesk], mana core in the pistol grips. Weapon: two pistols, one name each.
 - Scholar: thin armor (green robe), book, mana core in book. Weapon: book.
@@ -91,7 +91,7 @@ Outside the stack: gear (relics, Raiments, Ward-plate, guns) and god powers (Doo
 
 #### 1. MANA: the fuel
 Mana is like lamp oil. The core is the tank that holds it.
-Mana rises from the planet's deep core through veins of rock and pools in wells. Every person holds some in a core, a knot behind the breastbone. The mana orb measures only how much the tank holds: the mana orb rings one tone per step, 1 to 7. A big tank lasts longer; it does not hit harder. Mana is spent by every act of power: holding aura, casting a spell, using a Tenet, holding a relic. It comes back with sleep, food and time near a well (a night's sleep refills most of it). Overdraw is mana-wither: hands go cold, hair greys at the temples, the heart slows; bad wither kills.
+Mana rises from the planet's deep core through veins of rock and pools in wells. Every person holds some in a core, a knot behind the breastbone. The mana orb measures only how much the tank holds: the mana orb rings one tone per step, 1 to 7. A big tank lasts longer; it does not hit harder. Mana is spent by every act of power: holding aura, casting a spell, using a Tenet, holding a relic. It comes back with sleep, food and time near a well (a night's sleep refills most of it). Overdraw is mana-wither: hands go cold, hair grays at the temples, the heart slows; bad wither kills.
 - NOT: a rank, a strength score, or a measure of skill.
 
 #### 2. AURA: the body field
@@ -179,7 +179,7 @@ Who wins is never settled by this list. A small tank used well is better than a 
 | Vacuss Door (Eden) | god power, Emperor's gift | the SHADOW LEGIONS: he commands shadow knights, up to millions (section 15); shadow doors are only their exits and his roads | none (owner order 2026-12-02); deep use cools his feelings (the Chill), which is why he chooses restraint |
 | The Chill | cost of the Door | feelings go flat for hours; fingers white and numb | warmth slowly undoes it |
 | Exa (dark lance) | Door gear | the door's frame drawn out: matte black lance, about 1.5 m, cold to touch; one tap on the iron ring opens two tall black wings, each a curved, pointed, leaf-shaped plate taller than Eden with a cracked gold-grained face; they swing forward and meet in front of him as one pointed oval that covers him from boots to above his head, the lance shaft rising behind; one more tap folds them flat into the lance again. NOT a shield in any shape. Ability [Shadow Reach]: the point driven into a shadow lengthens and comes out of any other shadow (no limit, no weakness; owner order 2026-12-02) | none (owner order 2026-12-02); opening takes one beat |
-| Inead (sword) | relic via the Gate | hand-and-a-half sword of gold light made solid (owner order 2026-11-25), plain grey grip; gives off a plain gold light and rings softly when drawn, the loud opposite of Eden's black armor; makes light honest: illusions fail, Veils show grey | none (owner order 2026-12-02) |
+| Inead (sword) | relic via the Gate | hand-and-a-half sword of gold light made solid (owner order 2026-11-25), plain gray grip; gives off a plain gold light and rings softly when drawn, the loud opposite of Eden's black armor; makes light honest: illusions fail, Veils show gray | none (owner order 2026-12-02) |
 | Sepiroth Gate | god power, Valkyrie birthright | summons ANY weapon or relic stored in the Sepiroth Vault (section 15); lends them by middle name | none (owner order 2026-12-02) |
 | Raiments and Tolls | gear | holy armor, each with one power | Tolls add weight; seventh Toll Keeps (Eden: the Emperor surfaces) |
 | Umra | Door gear (the Void) | black plate rising from his shadow, silent, gold seams that flash once | Chill; reads as Thirteenth Vigil (1 Eden + 12 Pillars; Eden reincarnation of Emperor Melsche, leader) to anyone who sees |
@@ -194,12 +194,12 @@ Who wins is never settled by this list. A small tank used well is better than a 
 | Clara's healing | Tenet (unnamed) | closes cuts; wilted things revive near her | she feels each wound she heals |
 
 #### 9. The Hush and its creatures
-- The Hush: a silent grey dimension taking over land from the south pole. It drinks mana. Land it eats turns Pale (grey, dead, cold).
-- Husks: grey beasts. Lead goes in and the grey flesh closes around it like wet clay, so guns only slow them. Aura-pushed blades, spells, Rowan's light, Inead and deep water stop them.
+- The Hush: a silent gray dimension taking over land from the south pole. It drinks mana. Land it eats turns Pale (gray, dead, cold).
+- Husks: gray beasts. Lead goes in and the gray flesh closes around it like wet clay, so guns only slow them. Aura-pushed blades, spells, Rowan's light, Inead and deep water stop them.
 - Choirs: Hushborn that make silence: no voices, no spoken spells. Hand signs and aura still work.
-- Veils: Hushborn wearing a human's face and life. Tells: their shadow does not move with the body; they cannot say the victim's middle name; their eyes go grey for one breath in clean light (a mana-lamp at full white, a ward-lamp's white light, or Inead's gold light); Inead's light shows the grey shape. Ordinary sun and fire do not change the eyes. A blade with aura through the core ends them; they fall to grey dust. The public is never told (public order rule, bible/world.md).
+- Veils: Hushborn wearing a human's face and life. Tells: their shadow does not move with the body; they cannot say the victim's middle name; their eyes go gray for one breath in clean light (a mana-lamp at full white, a ward-lamp's white light, or Inead's gold light); Inead's light shows the gray shape. Ordinary sun and fire do not change the eyes. A blade with aura through the core ends them; they fall to gray dust. The public is never told (public order rule, bible/world.md).
 - Hushborn in general: their cold brings panic. Aura holds it off; civilians break first.
-- Grey Grafts: Hush flesh grafted into a person; borrowed strength and cold, slow turning Hushborn.
+- Gray Grafts: Hush flesh grafted into a person; borrowed strength and cold, slow turning Hushborn.
 
 #### 10. Word rules (one word, one meaning)
 | Word | Means only | Write it as |
@@ -291,8 +291,8 @@ The registry cannot read beings it did not birth. Eden sees the Pillars' roles o
 | Oriane | [Vire] | banner-spear planted, a count | one order reaches every Pillar | a count of ten, no less | ch 412 |
 | Nihl | [Vorn] | Eden's Roof Cut, mirrored and darker | a cut that leaves no shadow | breaks the Emperor's law | ch 398 |
 | Ilsabet Rorke | [Hrak] | ice-axe overhead, frost bursts from the veins | a blow that freezes what it hits | speeds her graft | ch 25 |
-| Desmond Harrow | [Grask] | grafted arm swells grey | a crushing grab | each use greys him more | ch 48 |
-| The Tailor | [Ourl] | grey threads from the fingertips | steals a face or a skill for a minute | fails in honest light | ch 195 |
+| Desmond Harrow | [Grask] | grafted arm swells gray | a crushing grab | each use grays him more | ch 48 |
+| The Tailor | [Ourl] | gray threads from the fingertips | steals a face or a skill for a minute | fails in honest light | ch 195 |
 | Merrow | [Tisk] | hidden stiletto from the sleeve | one quiet stab | only at arm's reach, unseen | ch 150 |
 | Dragomira | [Yrre] | a pull of the hand at nothing | a thread of fate pulls: a bridge cracks at the right time | ages her a season | ch 530 |
 | Belozerov | [Zhar] | cane-sword and a thread | a puppet's hand strikes for him | cuts his own years | ch 693 |
@@ -411,7 +411,7 @@ Owner order 2026-12-01: the Emperor Melsche is the lord above the Pillars. Each 
 - To call a relic, Eden must have met it in the dream Vault and learned its name. Relics have wills. The Dragon opens the gate.
 - Lending: to a person whose middle name he knows, if the relic consents. Ends when he lets go or the borrower betrays the relic's ideal (it returns and burns them). Loans cost him nothing (owner order 2026-12-02).
 - Cost: none (owner order 2026-12-02).
-- Inead, the Honest Blade (daily relic): hand-and-a-half sword of gold light made solid, plain grey grip. It shines bright gold and rings softly when drawn (owner order 2026-11-25: the loud opposite of his dull black armor), and he may draw it whenever he likes: there is no rule limiting when or how often (owner order 2026-12-02 removes the old "last stroke only" rule). It shows what is real in light. Illusions fail, Veils show grey form, mana constructs and Grey Grafts split at their seams. Cheap to hold (it chose him). Public assumes a Tenet-made weapon.
+- Inead, the Honest Blade (daily relic): hand-and-a-half sword of gold light made solid, plain gray grip. It shines bright gold and rings softly when drawn (owner order 2026-11-25: the loud opposite of his dull black armor), and he may draw it whenever he likes: there is no rule limiting when or how often (owner order 2026-12-02 removes the old "last stroke only" rule). It shows what is real in light. Illusions fail, Veils show gray form, mana constructs and Gray Grafts split at their seams. Cheap to hold (it chose him). Public assumes a Tenet-made weapon.
 - Ladder: start, Inead + 6 minor relics. First loan ch 47 (Thessa, round shield, to Felix; law: it always returns to its bearer's arm, which saves Felix at sea, ch 397). Ch 120: twelve relics. Ch 176: seal breaks, 100 relics. Ch 260-330: Inead refuses him after he kills without confirmation. Ch 280: Armory of a Thousand Names (mass loans). Vault floors (ten, one per Sovereign's seal): 1-3 by ch 200, 4-6 ch 420-445, 7-9 by ch 560, 10 ch 590 (see bible/creatures.md). Ch 494: the Long Day, [Vault Rain] (all weapons of the six open floors; section 15n).
 
 ##### 15h. The Dragon Sepiroth
@@ -432,7 +432,7 @@ The Emperor's last echo: a tall man with his face always turned away, at a board
 **Why armor exists.** Invaders (the Hush) hurt even the winner. The kill is not the danger; what comes after is. Armor is built so a knight can fight them and walk away.
 | Invader | Side effect on the victor | What the armor does |
 |---|---|---|
-| Husk blood | grey rot: skin and flesh go numb, cold, then dead | sealed plate, double-sealed cuffs and gloves, ward-glazed seams |
+| Husk blood | gray rot: skin and flesh go numb, cold, then dead | sealed plate, double-sealed cuffs and gloves, ward-glazed seams |
 | Stalker claws | silence venom: voice and mana vanish for hours | closed gorget with a small tuned bell ring that keeps the voice alive |
 | Choir silence | no chants, no spoken orders | bellwire sigils in the plate carry orders by resonance |
 | Veil dust | breathing it fogs memory and name | filter helm with salt-silk; the visor seals before you step in |
@@ -454,7 +454,7 @@ The Emperor's last echo: a tall man with his face always turned away, at a board
 | Assassin/Shadow (licensed/rare) | **[Nightstitch]** | one-beat lock; short burst wear | legality depends on order |
 
 Named personal/relic armors (examples): Eden **[Umra]** / **[Aster]**, Nihl **[Nihra]**, other relic Raiment names per equipment/kits. Inherited family armor must also carry a name and Zerphinia make.
-**Armor-up (owner order 2026-11-29: instant, Garo-style; applies to every Raiment and to Eden's armor).** 1. The call: the name of the armor, spoken or thought. 2. The sign: one flash of its colour and one hard sound; the shadow at his feet deepens for one beat. 3. The armor covers the whole body in that same beat. No plate-by-plate sequence, no order of closing. 4. The pattern shows at once: base colour, one gold or other accent pattern, one light or texture (bible/equipment.md). 5. The clock: Raiments (Aster, Rhael) use Tolls (calm: one toll in ten minutes; hard fight: one a minute; the seventh Keeps the wearer). Door gear (Umra) costs only Chill. 6. The cost lands afterwards.
+**Armor-up (owner order 2026-11-29: instant, Garo-style; applies to every Raiment and to Eden's armor).** 1. The call: the name of the armor, spoken or thought. 2. The sign: one flash of its color and one hard sound; the shadow at his feet deepens for one beat. 3. The armor covers the whole body in that same beat. No plate-by-plate sequence, no order of closing. 4. The pattern shows at once: base color, one gold or other accent pattern, one light or texture (bible/equipment.md). 5. The clock: Raiments (Aster, Rhael) use Tolls (calm: one toll in ten minutes; hard fight: one a minute; the seventh Keeps the wearer). Door gear (Umra) costs only Chill. 6. The cost lands afterwards.
 - Armor-up is a bold label moment: **[Armor name]** at the moment it covers the body (1-2 per chapter at most, with the other labelled attacks).
 - Eden's own armor: Umra (soldier plate drawn from his shadow, silent, costs the Chill) and Aster (his mother's work) are his anti-invader plate; Inead and Exa are his weapons; the army fights beside him.
 - Ward-plate is the common tier (every knight): its seals wear out; each fight against invaders spends seal-charge; an armorer re-seals it. Plot use: an unsealed glove, a cracked seam, a stolen helm filter are the small disasters that make invaders frightening.
@@ -647,14 +647,14 @@ Owner order 2026-12-01 (second): the era is the 1980s; world-building logic must
 #### 1. The one idea
 Mana is the planet's fuel. It rises from the deep core through **veins** of rock and pools at **wells** (systems.md, "MANA: the fuel"). A mana engineer does for mana what a 1980s engineer does for oil, coal and electricity: finds it, moves it, stores it, meters it, and sells it. Everything in this file follows from three facts:
 1. **Mana is local, heavy and dirty near its source.** It is thick at the veins and wells, thin far from them. A device must carry its own charge (mana stone) or sit on a line.
-2. **A strong mana field fouls fine things:** powder (so bullets are mana-lock rounds, not gunpowder), thin etched circuits (so no microchips), photographic film (so photographs are mana-plate prints, grey and slow), and any one-shot explosive not made of mana stone. Slow, heavy, coarse machinery works well.
+2. **A strong mana field fouls fine things:** powder (so bullets are mana-lock rounds, not gunpowder), thin etched circuits (so no microchips), photographic film (so photographs are mana-plate prints, gray and slow), and any one-shot explosive not made of mana stone. Slow, heavy, coarse machinery works well.
 3. **The Hush is the war that eats every budget.** About 30% of the land is already the Pale. States spend on walls, wards and arms before anything else.
 
 #### 2. The grid
 - **Crown Well** (under Solmarch) is the kingdom's main power source; it is guarded by the Mage Corps and the Order of the Deep. Other great wells feed other nations. **Veins** run under the land; **veinline** is the cable and rail laid on a vein (trains run on it; trams run on short spurs).
-- **Mana stone** is the battery and the fuel. It is mined, charged at a well and carried in a casing; a truck engine, a lamp, a pistol grip, an armour core each hold one. A **mana stone charge** is bought like petrol or coal. Overcharged or cracked stone is the only common explosive: the "unstable stones" Kell sells to the Ashen Crowns (arc 2) and the bomb trucks (ch 98) are that.
+- **Mana stone** is the battery and the fuel. It is mined, charged at a well and carried in a casing; a truck engine, a lamp, a pistol grip, an armor core each hold one. A **mana stone charge** is bought like petrol or coal. Overcharged or cracked stone is the only common explosive: the "unstable stones" Kell sells to the Ashen Crowns (arc 2) and the bomb trucks (ch 98) are that.
 - **Mana lamp** replaces the electric lamp; **mana engine** replaces the petrol or diesel engine (heavy, loud, long-lived, slow to start); **mana battery** is a charged stone in a casing.
-- **Licence and safety.** A mage licensed by the Mage Corps may charge stones, inspect works and sign a safety plate. Unlicensed charging is a crime (the Crown Police investigate). The Ministry of Mana and Public Works sets the tariff; the Engineer Corps builds and repairs the lines and the walls.
+- **License and safety.** A mage licensed by the Mage Corps may charge stones, inspect works and sign a safety plate. Unlicensed charging is a crime (the Crown Police investigate). The Ministry of Mana and Public Works sets the tariff; the Engineer Corps builds and repairs the lines and the walls.
 - **Tithe.** The Supply Corps collects the mana tithe with the grain tithe; poor districts pay in charge rather than coin.
 
 #### 3. The 1980s checklist (each item: 1980s version -> Elysmar version, or why it is missing)
@@ -668,16 +668,16 @@ Mana is the planet's fuel. It rises from the deep core through **veins** of rock
 | Rockets, satellites | None | Propellant is powder-like and mana fouls it; no one has a clean fuel. Radio runs on bellwire relays and towers instead of satellites |
 | Telephone and exchange | Telephone exchange and handset; calls run on bellwire | n/a |
 | Telegraph, pager, mail | **Bellwire** is the long wire that carries alarms and news; ordinary post by truck and train | n/a |
-| Radio, television | Radio sets and television sets are in most town homes (small grey screens, aerial on the roof); they run on mana tubes; the signal is short range and clear only near a relay tower, so villages have radio only; near a Choir (it takes all sound) radio and phones go silent | The Choir's silence is why orders in a fight go by **bellwire sigils** on the plate (resonance), not by radio (systems.md section 16) |
+| Radio, television | Radio sets and television sets are in most town homes (small gray screens, aerial on the roof); they run on mana tubes; the signal is short range and clear only near a relay tower, so villages have radio only; near a Choir (it takes all sound) radio and phones go silent | The Choir's silence is why orders in a fight go by **bellwire sigils** on the plate (resonance), not by radio (systems.md section 16) |
 | Tape recorder, record player | Tape recorders, record players on mana motors | n/a |
 | Typewriter, printing press | Typewriters, mana presses, newspapers | n/a |
 | Calculator, computer | Calculators and mechanical-tube accounting machines (the Ministry of Finance and Supply's "ledger engines") | No microchips: a mana field fouls etched circuits, so machines stay at the level of valves, relays and punched tape. No networks, no screens that think |
-| Camera, film | Ordinary cameras and prints in towns (black and white common, colour film rare and costly); newspapers print photographs | Colour film and flash fail within a few hundred paces of a well or vein: mana fogs the emulsion. So the best photographs are taken far from the wells, and a photograph taken in a wellhouse is grey |
+| Camera, film | Ordinary cameras and prints in towns (black and white common, color film rare and costly); newspapers print photographs | Color film and flash fail within a few hundred paces of a well or vein: mana fogs the emulsion. So the best photographs are taken far from the wells, and a photograph taken in a wellhouse is gray |
 | Plastics, light chemistry | Resin, rubber and glass from the veinline towns; steel, concrete, brass | n/a |
 | Nuclear power and weapons | None | The physics was never found, and no one needed it: mana already supplies cheap power, and the worst thing a state can do with a stone is overcharge it |
 | Firearms | Rifles, pistols and submachine guns exist as **mana-lock** weapons (a charged stone fires the slug); short heavy slugs pass aura | See section 4 |
-| Artillery, tanks | Cannon, mana-engine tractors and armoured trucks exist, slow and short ranged | Fouled powder, shell wards, aura: cannon does not decide a battle against Hushborn or knights (systems.md rules of battle 9) |
-| Armour | Plate with a mana core: ward-plate (bible/systems.md section 16) | n/a |
+| Artillery, tanks | Cannon, mana-engine tractors and armored trucks exist, slow and short ranged | Fouled powder, shell wards, aura: cannon does not decide a battle against Hushborn or knights (systems.md rules of battle 9) |
+| Armor | Plate with a mana core: ward-plate (bible/systems.md section 16) | n/a |
 | Medicine | Hospitals, X-ray, surgery, antibiotics, blood banks; healers (Tenets and Medical Corps) cover wounds | A healer's power is rare and tires the healer (Clara); doctors do the work for everyone else |
 | Banks, money, the stock exchange | Banks, bills, shares, the Isthmus Company-style trading firms, futures (arc 7 grain futures) | n/a |
 | Factories and mass production | Mana-driven factories on the veins; assembly lines for trucks, plate and mana lamps | n/a |
@@ -712,14 +712,14 @@ Mana is the planet's fuel. It rises from the deep core through **veins** of rock
 
 #### 6. Tech and the tone of a page
 - A chapter may add at most 2 new tech terms (world-lock section 2). New terms come from this file first.
-- Machines are heavy, loud, humming with mana, smelling of hot brass. Not clean, not silent, not electronic. Telephones have dials and cords; radios have knobs; television is a grey screen in a shop window.
+- Machines are heavy, loud, humming with mana, smelling of hot brass. Not clean, not silent, not electronic. Telephones have dials and cords; radios have knobs; television is a gray screen in a shop window.
 - Never write "computer", "screen", "keyboard", "internet", "phone app", "battery pack", "satellite" or "electricity" (the world-lock audit may flag them; use mana engine, ledger engine, bellwire, mana stone).
 
 
 ## Limits and costs
 
 Every power has a price. Each price is shown on the page in plain words (cold, a nosebleed, a shorter breath, a day of fatigue), never as a number.
-- Mana: spent by every act of power. A big tank lasts longer; it does not hit harder. Empty tank: mana-wither (cold hands, grey hair at the temples, a slow heart).
+- Mana: spent by every act of power. A big tank lasts longer; it does not hit harder. Empty tank: mana-wither (cold hands, gray hair at the temples, a slow heart).
 - Aura: a drain while it is held. Bursts only for civilians and recruits.
 - Tenet: its own price, written in its row of section 8 (for example Witness: headache, then nosebleed).
 - Chill: the cost of the Vacuss Door. It numbs feeling for hours; warmth undoes it slowly.
@@ -739,6 +739,6 @@ There are no levels and no ranks of power in this world. A mana orb shows the si
 - Costs/limits: fatigue, tremor, nosebleed, numbness, core chill/burn, blackout; overdraw can injure or kill.
 - Disasters/constraints:
   - **Air:** mana turbulence/mana disaster destabilizes aircraft under 30 tons.
-  - **Sea:** Mana Shear tears weak mana constructs in deep currents; Grey Tide scrambles mana sense/compass/radio near Pale; Undersea Vein Quake can open faults/Mawgates.
-  - **Land:** Pale Dead Zone (mana-silent), Vein Quake, Sinkwell, Ash/Grey Drift.
+  - **Sea:** Mana Shear tears weak mana constructs in deep currents; Gray Tide scrambles mana sense/compass/radio near Pale; Undersea Vein Quake can open faults/Mawgates.
+  - **Land:** Pale Dead Zone (mana-silent), Vein Quake, Sinkwell, Ash/Gray Drift.
 - Scene rule: every unusual magic/tech outcome states source (core/stone/vein/device), limit (range/time/cost), and local condition (weather/ward/Pale/sea shear/turbulence).

@@ -10,7 +10,7 @@ The city slid away in strips of wall and smoke. Then fields. Then frost on bare 
 
 Eden watched the glass.
 
-On the second stop, a man in a grey coat got on.
+On the second stop, a man in a gray coat got on.
 
 He did not look at Eden.
 
@@ -22,11 +22,11 @@ Eden kept his eyes on the window.
 
 He watched the man's reflection instead.
 
-Grey coat. Plain cap. No bag. Hands empty.
+Gray coat. Plain cap. No bag. Hands empty.
 
 A traveler with no luggage was a strange thing.
 
-At the third stop, the grey coat was still there.
+At the third stop, the gray coat was still there.
 
 He did not get off. He did not buy food from the boy walking the aisle. He did not sleep.
 
@@ -42,7 +42,7 @@ He did not turn around.
 
 His left hand rested on his knee. The stiffness in the fingers was still there from the cold morning. He curled them once under the cloth and made them work.
 
-The grey coat had the same colour and the same habit of never looking directly as the man who had waited outside the boat-store.
+The gray coat had the same color and the same habit of never looking directly as the man who had waited outside the boat-store.
 
 Maybe not the same man.
 
@@ -60,7 +60,7 @@ That was the point.
 
 He watched the reflection in the glass.
 
-The grey coat looked down at his own hands.
+The gray coat looked down at his own hands.
 
 Then up.
 
@@ -74,7 +74,7 @@ Two more.
 
 The train slowed for a farm crossing. A boy on the road waved at the train car. Nobody waved back.
 
-The grey coat shifted in his seat.
+The gray coat shifted in his seat.
 
 Eden shifted too, only a little, like a tired student settling in.
 
@@ -92,7 +92,7 @@ He did not hurry.
 
 He walked to the board, read it once, and turned toward the west line as if that was where he had always meant to go.
 
-The grey coat came off the train behind him.
+The gray coat came off the train behind him.
 
 Eden felt him before he saw him.
 
@@ -104,7 +104,7 @@ The stall woman asked if he wanted tea.
 
 He shook his head.
 
-The grey coat passed close on his left.
+The gray coat passed close on his left.
 
 Close enough to smell smoke on his coat.
 
@@ -118,7 +118,7 @@ Eden waited.
 
 A bell rang for the west line.
 
-The grey coat looked at the board, looked at the gate, and stepped through with three other passengers.
+The gray coat looked at the board, looked at the gate, and stepped through with three other passengers.
 
 He did not look back.
 
@@ -144,13 +144,13 @@ The train pulled out.
 
 Through the window he saw the west line still at its gate.
 
-The grey coat stood in the doorway of that car, looking down at the platform.
+The gray coat stood in the doorway of that car, looking down at the platform.
 
 Looking for a boy who was no longer there.
 
 A porter spoke to him.
 
-The grey coat stepped down and turned in a slow circle.
+The gray coat stepped down and turned in a slow circle.
 
 Too late.
 
@@ -160,7 +160,7 @@ The man got back on the wrong train.
 
 The trains moved in opposite directions.
 
-The grey coat got smaller.
+The gray coat got smaller.
 
 Then he was gone.
 
@@ -186,7 +186,7 @@ A folded card lay on the floor under it.
 
 Eden looked down the car.
 
-No grey coat.
+No gray coat.
 
 No one watching.
 
@@ -242,7 +242,7 @@ He put the card away.
 
 He watched every station.
 
-No grey coat got on.
+No gray coat got on.
 
 When a conductor passed through, Eden asked for the next change and made himself sound bored.
 
@@ -424,7 +424,7 @@ The Duke looked at him across the hall.
 
 "Any trouble?" he asked.
 
-Eden thought of the grey coat.
+Eden thought of the gray coat.
 
 The crossed-out name.
 

@@ -26,7 +26,7 @@ A mana stone sat in an iron bracket on the shelf.
 
 It was cracked.
 
-A grey line moved under its surface.
+A gray line moved under its surface.
 
 Slow.
 
@@ -60,7 +60,7 @@ The grounds man waved his hands.
 
 "It was fine this morning. I came down for oil and it started sweating."
 
-Grey sweat beaded on the stone.
+Gray sweat beaded on the stone.
 
 It dripped onto the shelf.
 
@@ -104,7 +104,7 @@ Good edge.
 
 Good dark.
 
-The grey line in the stone moved again.
+The gray line in the stone moved again.
 
 It crawled toward the wool socks.
 
@@ -122,7 +122,7 @@ Silent.
 
 He held it.
 
-The stone shook in the bracket. Eden pulled harder and stepped closer. The stone slid and scraped the iron bracket. The grey line jumped.
+The stone shook in the bracket. Eden pulled harder and stepped closer. The stone slid and scraped the iron bracket. The gray line jumped.
 
 A spark popped from the crack.
 
@@ -146,7 +146,7 @@ He turned with it and stepped back.
 
 Rowan staggered left and caught his balance.
 
-The grey seam flared.
+The gray seam flared.
 
 Heat hit Eden's face. Eden grabbed Rowan's shoulder and pulled him.
 
@@ -166,7 +166,7 @@ The stone rolled past the shelf.
 
 Felix ran in and kicked a bucket into its path. The bucket hit the stone and turned it. The stone slid toward the barrel. Eden jumped and caught the barrel rim. He pulled the barrel back. The stone struck the floor where the barrel had been. The stone jumped and rolled again. Eden dodged left and grabbed the wall. Felix ran past him and slipped.
 
-Eden caught Felix's arm and pulled him up. Rowan jumped over the stone and grabbed a crate. He pushed the crate into the stone's path. The stone hit the crate and stopped. Eden ran in and kicked the stone. It slid sideways and hit the wall. Grey sweat sprayed and hit the floor. Felix grabbed a rag and threw it over the wet spot.
+Eden caught Felix's arm and pulled him up. Rowan jumped over the stone and grabbed a crate. He pushed the crate into the stone's path. The stone hit the crate and stopped. Eden ran in and kicked the stone. It slid sideways and hit the wall. Gray sweat sprayed and hit the floor. Felix grabbed a rag and threw it over the wet spot.
 
 He stomped on it and pulled it back. The rag smoked. Eden grabbed Felix and shoved him away. Rowan lunged and pulled the smoking rag aside. He threw it into a bucket and kicked the bucket. The stone rolled again toward the socks. Eden jumped and blocked it with his boot. He pushed it back and slid. The stone spun and hit the shelf leg.
 
@@ -182,7 +182,7 @@ The stone rocked back.
 
 Eden dropped down and grabbed it. He pushed with both hands. The stone slid again. Rowan grabbed Eden's collar and pulled him back. Felix kicked the stone hard. The stone tipped over the edge. Eden pulled at the dark. The black opening caught it and dragged it in.
 
-Grey sweat splashed.
+Gray sweat splashed.
 
 Rowan grabbed a mop and shoved it under the stone.
 
@@ -198,7 +198,7 @@ He pulled his hand back and kicked the stone.
 
 The stone rolled toward the shadow.
 
-The grey seam cracked again.
+The gray seam cracked again.
 
 A puff of hot smoke burst out.
 
@@ -352,7 +352,7 @@ The second guard looked around.
 
 He saw the empty bracket.
 
-He saw the grey sweat on the shelf.
+He saw the gray sweat on the shelf.
 
 He saw Eden by the barrel.
 
@@ -444,7 +444,7 @@ He touched the bracket.
 
 Empty.
 
-He touched the grey sweat.
+He touched the gray sweat.
 
 He pulled his hand back.
 
@@ -522,7 +522,7 @@ Hald was still in the city.
 
 The cellar smell still clung to Eden's coat.
 
-Smoke. Grey sweat. Cold.
+Smoke. Gray sweat. Cold.
 
 He looked at his hands.
 

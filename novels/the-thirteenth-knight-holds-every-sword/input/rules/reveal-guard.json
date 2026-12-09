@@ -4,11 +4,11 @@
  "entries": [
   {
    "id": "hush_flesh",
-   "secret": "Grey grafts are Hush flesh from the Tailor",
+   "secret": "Gray grafts are Hush flesh from the Tailor",
    "first_allowed": 91,
    "patterns": [
     "The Hush in the flesh",
-    "grey is flesh",
+    "gray is flesh",
     "living flesh"
    ],
    "grandfathered": []
@@ -145,7 +145,7 @@
   },
   {
    "id": "dragon_word",
-   "secret": "The dream guardian is a dragon (the word itself; rumour from ch 200)",
+   "secret": "The dream guardian is a dragon (the word itself; rumor from ch 200)",
    "first_allowed": 200,
    "patterns": [
     "\\bdragons?\\b"
@@ -215,7 +215,7 @@
   },
   {
    "id": "planet_rejection",
-   "secret": "Ability in people is the planet's reaction against the invasion; the colours of hair and eyes come from it",
+   "secret": "Ability in people is the planet's reaction against the invasion; the colors of hair and eyes come from it",
    "first_allowed": 300,
    "patterns": [
     "planet's reaction",

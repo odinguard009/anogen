@@ -14,7 +14,7 @@ Eden nodded. He had come along the service road from the gate with Vesk at his s
 
 "Garrison. The smell is old, but it is there. It wears someone."
 
-The garrison yard was a square of stone inside a low wall. Soldiers stood in groups by the armory. A supply truck stood by the door with its back gate open. A signal mirror stood on a post at the yard's centre, turned toward the wall. A sergeant stood beside it with his hand on the frame.
+The garrison yard was a square of stone inside a low wall. Soldiers stood in groups by the armory. A supply truck stood by the door with its back gate open. A signal mirror stood on a post at the yard's center, turned toward the wall. A sergeant stood beside it with his hand on the frame.
 
 Eden knew the sergeant by sight. His name was Pell. He had a broad face and a loud laugh, and the soldiers liked him. He had helped Eden once with a stuck locker.
 
@@ -48,7 +48,7 @@ Vesk showed his teeth. "I can keep them looking at anything."
 
 Vesk stepped out of the shadow.
 
-The soldiers saw a thin man in a grey coat with bright eyes. Vesk raised one hand.
+The soldiers saw a thin man in a gray coat with bright eyes. Vesk raised one hand.
 
 "Sergeant," Vesk said. "I have a complaint."
 
@@ -62,7 +62,7 @@ The soldiers looked at the biscuit in Pell's hand. Vesk crossed the yard with a 
 
 The soldiers laughed. Pell laughed. Even the two by the armory turned their heads.
 
-Vesk kept talking. He talked about the biscuit's shape and the biscuit's colour. He talked about the honour of the garrison. A soldier wiped his eyes. Another sat down on a crate to laugh. Pell held his stomach.
+Vesk kept talking. He talked about the biscuit's shape and the biscuit's color. He talked about the honor of the garrison. A soldier wiped his eyes. Another sat down on a crate to laugh. Pell held his stomach.
 
 "Ten years," Pell said. "Ten years and no one has complained about the biscuits."
 
@@ -90,9 +90,9 @@ The soldiers turned.
 
 Pell's face rippled. His broad cheeks thinned. His eyes went wide and dark and wrong. The Veil showed itself in the middle of the garrison yard, in front of the men who liked him.
 
-"It is a trick!" the Veil said in Pell's voice. "That man in the grey coat - "
+"It is a trick!" the Veil said in Pell's voice. "That man in the gray coat - "
 
-Vesk stepped forward. "I am the man in the grey coat. You are the man with two faces."
+Vesk stepped forward. "I am the man in the gray coat. You are the man with two faces."
 
 The soldiers backed away. One dropped his biscuit. Another put his hand on his knife and did not draw it.
 
@@ -152,7 +152,7 @@ The Veil struck again. Eden turned the blow. It kicked at his knee. He jumped. I
 
 It clawed at him. He stepped back. The claws tore his sleeve. He swung the gold blade. It jumped away. He followed it. It grabbed a soldier and threw him. The soldier hit the ground. Eden stopped to pull him up. The Veil ran for the wall.
 
-Eden caught it by the coat. It turned and spat. A grey mist came out of its mouth. Eden raised his arm. The mist hit the gold blade and burned away.
+Eden caught it by the coat. It turned and spat. A gray mist came out of its mouth. Eden raised his arm. The mist hit the gold blade and burned away.
 
 He drove the butt of the blade into its chest. It folded. He struck again. It caught the blade with both hands. The gold burned its fingers. It held on.
 
@@ -174,7 +174,7 @@ Eden tapped the ring of [Exa] with his free hand. A black opening opened in the 
 
 The Veil turned to run the other way.
 
-Vesk was there. The thin figure in grey opened his coat and the shadows around him opened too. The Veil stopped.
+Vesk was there. The thin figure in gray opened his coat and the shadows around him opened too. The Veil stopped.
 
 "It is mine," Vesk said.
 
@@ -182,13 +182,13 @@ Vesk was there. The thin figure in grey opened his coat and the shadows around h
 
 He came up behind the Veil and cut once with the gold blade. The Veil turned to face him. Its borrowed face kept changing - Pell, a woman, a child, Pell again.
 
-It clawed at him. He turned the claws aside with the shaft. It kicked. He took the kick and stepped in. It grabbed his coat and pulled. He drove the butt into its chest. It let go. It reached for the mirror again. He cut the reaching hand with the gold edge. The hand came apart into grey.
+It clawed at him. He turned the claws aside with the shaft. It kicked. He took the kick and stepped in. It grabbed his coat and pulled. He drove the butt into its chest. It let go. It reached for the mirror again. He cut the reaching hand with the gold edge. The hand came apart into gray.
 
 Then the gold light went through it.
 
-It died in true grey.
+It died in true gray.
 
-The body fell. Not a man. A grey shape, thin as paper, that broke into grey dust when it struck the stone. The soldiers watched it with open mouths.
+The body fell. Not a man. A gray shape, thin as paper, that broke into gray dust when it struck the stone. The soldiers watched it with open mouths.
 
 Eden let the gold blade fade. His breath came back all at once.
 
@@ -196,7 +196,7 @@ He checked the yard. Two soldiers were on the ground where they had fallen back.
 
 Eden went to the soldier on the ground and held out his hand. The soldier took it. Eden pulled him up.
 
-The soldier stumbled. Eden caught his arm and steadied him. The man nodded and stepped back, and Eden turned to the yard. The grey dust of the Veil lay on the stone. Vesk kicked it once with the toe of his boot, and it scattered.
+The soldier stumbled. Eden caught his arm and steadied him. The man nodded and stepped back, and Eden turned to the yard. The gray dust of the Veil lay on the stone. Vesk kicked it once with the toe of his boot, and it scattered.
 
 "You all right?" Eden asked.
 
@@ -206,7 +206,7 @@ Eden nodded.
 
 Two soldiers came out of the armory with a crate and set it down by the truck. One of them saluted Pell. Pell saluted back. The soldiers went inside. Pell watched them go with a smile that did not reach his eyes.
 
-Vesk crouched by the grey dust on the stone and sniffed. He stood up.
+Vesk crouched by the gray dust on the stone and sniffed. He stood up.
 
 "The smell stays," he said. "Even after it dies."
 
@@ -214,7 +214,7 @@ Vesk crouched by the grey dust on the stone and sniffed. He stood up.
 
 "The same one. Old. Like a room nobody has opened."
 
-The soldiers were gathering around the grey dust now. One of them, an old veteran with a white beard, pushed through the rest. He looked at the grey dust on the ground, then at Eden, then at Vesk.
+The soldiers were gathering around the gray dust now. One of them, an old veteran with a white beard, pushed through the rest. He looked at the gray dust on the ground, then at Eden, then at Vesk.
 
 "Thirteenth Vigil work," the veteran said. He spat on the ground. "Like the Hollen boy."
 
@@ -248,7 +248,7 @@ Lysette stared at him. "What?"
 
 Eden looked at her. He did not answer. He went past her, through the gate, into the dark.
 
-Vesk followed. At the gate he turned to the soldiers, who were still standing around the grey dust.
+Vesk followed. At the gate he turned to the soldiers, who were still standing around the gray dust.
 
 "You owe me a biscuit," Vesk said.
 

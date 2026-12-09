@@ -335,7 +335,7 @@ Eden stopped.
 For a moment neither of them spoke.
 
 The hall was quiet here.
-Just the window light and grey dust in the air.
+Just the window light and gray dust in the air.
 
 Lysette looked at his coat.
 
@@ -626,7 +626,7 @@ He put it on the bed beside him.
 
 The cloth caught the lamp light.
 
-Red against grey blanket.
+Red against gray blanket.
 
 Rowan saw it.
 

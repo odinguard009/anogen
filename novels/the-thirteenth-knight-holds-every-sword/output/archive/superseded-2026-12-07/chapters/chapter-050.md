@@ -2,7 +2,7 @@
 
 > "Count the living first. Count the dead after." - Wall camp rule
 
-Morning came in grey.
+Morning came in gray.
 
 The fire in the yard had burned down to smoke and black wood. Snow fell through it and melted before it touched the ground.
 
@@ -20,7 +20,7 @@ Clara's eyes were open.
 
 That was the first thing Eden looked for.
 
-Her face was pale and wet with sweat. The bandage at her side was dark, but the grey stain had not spread past the edge Clara had burned clean.
+Her face was pale and wet with sweat. The bandage at her side was dark, but the gray stain had not spread past the edge Clara had burned clean.
 
 She saw him looking.
 
@@ -92,7 +92,7 @@ Eden moved on.
 
 Okoru was helping soldiers lift a beam off a dead Husk. Felix sat on an overturned bucket with [Thessa] across his knees, staring at nothing. Lysette stood near the officers' table with a cup in her hands she had not drunk from.
 
-Master Halvard Strent, with neat grey-brown hair and a mild face, was there too.
+Master Halvard Strent, with neat gray-brown hair and a mild face, was there too.
 
 He looked clean.
 
@@ -144,7 +144,7 @@ The shot cracked through the tunnel and left Eden's ears ringing.
 
 Lysette gave him a look.
 
-Another Husk came fast, scrambling on broken stone. Eden caught it with the lance and pinned it to the wall. Grey dust burst from its chest.
+Another Husk came fast, scrambling on broken stone. Eden caught it with the lance and pinned it to the wall. Gray dust burst from its chest.
 
 He pulled [Exa] free.
 
@@ -236,7 +236,7 @@ It did not feel like enough.
 
 He passed the place where Harrow, gaunt and scarred, had died.
 
-The snow had covered the grey dust, but Eden still knew the spot. A guard had put a stone there so no one would step in it by mistake.
+The snow had covered the gray dust, but Eden still knew the spot. A guard had put a stone there so no one would step in it by mistake.
 
 People walked around the stone without asking why.
 

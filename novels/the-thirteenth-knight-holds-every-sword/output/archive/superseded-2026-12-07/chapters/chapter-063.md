@@ -6,7 +6,7 @@ The senior ring was louder than the junior one.
 
 Eden stood at the chalk line with a wooden sword in his hand, dark-brown hair tied back and plain coat buttoned to the throat. The sun had climbed higher since morning. It lay hot on the sand and made the white line bright.
 
-Judges sat on the north side. Students and townspeople pressed against the rope. The smell of grey dust and sweat hung over the yard. A city clerk held the board.
+Judges sat on the north side. Students and townspeople pressed against the rope. The smell of gray dust and sweat hung over the yard. A city clerk held the board.
 
 "Quarterfinal," the judge called. "Valerius. Wren."
 
@@ -142,7 +142,7 @@ He tapped Valerius's chest with the wooden tip.
 
 It was clean.
 
-The judge missed it in the grey dust and noise.
+The judge missed it in the gray dust and noise.
 
 Valerius did not miss it.
 

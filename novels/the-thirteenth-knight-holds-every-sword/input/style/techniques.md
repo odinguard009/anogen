@@ -56,13 +56,13 @@ Format: `name | owner | first on page ch N | described: yes/partly/no | limit sh
 - **[Oris]** (Rowan's short steel sword, gold band near the grip, warm before his light) | ch 6 | planned | the band makes him easy to see
 - **[Mora]** (Clara's green staff, brass cap worn on one side) | ch 6 | planned | must touch ground
 - Spirit beast: Felix's mechanical panther [Murk] shows the exit in the maze | ch 11 | planned (called alone, one plain line about keeping a promise) | a lie or a hurt breaks the bond
-- **[Nera]** (Felix's mana-lock sniper rifle, dark steel, brass scope ring, grey feather tied to the bolt) | ch 8 (carried on his back); carry-call from Stillwater in ch 11 | planned | needs quiet; one shot per breath
+- **[Nera]** (Felix's mana-lock sniper rifle, dark steel, brass scope ring, gray feather tied to the bolt) | ch 8 (carried on his back); carry-call from Stillwater in ch 11 | planned | needs quiet; one shot per breath
 - **[Kest]** (Valerius's square-guard sword, crown seal on the pommel) | ch 16 | planned | one breath per wall
 - **[Liss]** (Seraphine's compact rotary-barrel submachine gun, red thread round the grip) | ch 4 | planned | lifted from the hatbox by hand; the Mischief swap only after ch 35
 - **[Garr]** (Duke's axe, a round dent the size of a coin) | ch 28 | planned | loud; leaves him open
 - **[Tuun]** (Okoru's iron forearm, claw lines) | ch 32 | planned | one arm, one knot
-- **[Nyn]** (Ysolde's indigo cards, one blank both sides) and **[Iri]** (Hildegard's three grey orbs) | ch 40 | planned | one reading a day / hum stops when sight goes
-- Grey-eye tell on a Veil in clean light | ch 3, 13, 36, 45 | planned | one breath only; sun and fire do not work
+- **[Nyn]** (Ysolde's indigo cards, one blank both sides) and **[Iri]** (Hildegard's three gray orbs) | ch 40 | planned | one reading a day / hum stops when sight goes
+- Gray-eye tell on a Veil in clean light | ch 3, 13, 36, 45 | planned | one breath only; sun and fire do not work
 - Black soldiers used to pin/disarm (not kill) | ch 3, 22, 23, 45-46, 50 | planned | never kill humans
 - Awakening Omen / Flicker beats | ch 28, 35, 39, 46, 49, 50 | planned | no Full Awakening before its canon chapter; see bible/systems.md section 14
 - Hierarch Tharn silhouette / nest hint | ch 34, 45, 50 | planned | never fought face to face in arc 1 |
@@ -100,7 +100,7 @@ Note: Witness first use moved from planned ch 13 to ch 12 (the boat-store replay
 #### First uses planned from the archived first draft (NOT on the page; the new draft restarts at chapter 1)
 - Umra | ch 3 | described: yes (black plate, faint gold seams, white helm thread; armor applies in one beat) | limit shown: yes (cold; needs care)
 - Exa | ch 3 | described: yes (lance; tall black wings open from the shaft) | limit shown: partly
-- Inead | ch 3 | described: yes (gold light, one note, shows grey body) | limit shown: none
+- Inead | ch 3 | described: yes (gold light, one note, shows gray body) | limit shown: none
 - Rill | ch 4 | described: yes (two short black guns, washed-out grips, notch on left grip) | limit shown: yes (must step back to draw)
 - Wing Catch | ch 5 | described: yes (a wing folds on a blade) | limit shown: yes (only the wing is seen)
 - Sile | not used yet (outline ch 8 line marked)
@@ -247,5 +247,5 @@ NATURAL: The Duke began to sing. Greta put the ladle down on the table, very har
 
 - ch 3 first use **[Umra]**: "One flash. One hard sound." Black plate covers him from boots to helm in one beat; gold seam; white thread where a face should be; the air goes cold and quiet.
 - ch 3 first use **[Exa]**: Eden speaks the name into his own shadow; the lance rises; the wings meet in front of him as a shield-like door ("It was not a shield. It was a door that could stand.").
-- ch 3 first use **[Inead]**: a gold line opens beside his hand as a blade of small motes; plain grey grip; it hums once.
+- ch 3 first use **[Inead]**: a gold line opens beside his hand as a blade of small motes; plain gray grip; it hums once.
 - ch 3 first use **[Vacuss Door]**: a black opening cut into the cable shadow on the floor; it breathes cold air up into the room.

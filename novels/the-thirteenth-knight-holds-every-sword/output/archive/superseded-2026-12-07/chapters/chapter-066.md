@@ -18,7 +18,7 @@ He had learned that the hard way.
 
 A clerk rubbed chalk into the ring lines. Two judges sat at the north table with score boards on their knees.
 
-Both wore the same grey court wigs.
+Both wore the same gray court wigs.
 
 Both looked like they had not smiled since winter.
 
@@ -168,7 +168,7 @@ A school banner flapped overhead. The rope line creaked as people leaned on it.
 
 The two judges stood.
 
-They were two match judges named Mern and Halvek. Eden had heard their names all week. Same grey wigs. Same black coats. Same stiff faces.
+They were two match judges named Mern and Halvek. Eden had heard their names all week. Same gray wigs. Same black coats. Same stiff faces.
 
 Mern sat on the left.
 

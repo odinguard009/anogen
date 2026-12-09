@@ -301,7 +301,7 @@ The clerk pointed.
 
 The officer lifted the cover.
 
-A grey cat looked out.
+A gray cat looked out.
 
 It looked offended.
 

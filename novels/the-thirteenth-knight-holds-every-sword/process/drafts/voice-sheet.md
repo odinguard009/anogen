@@ -27,7 +27,7 @@ Source read in full: chapter-001.md, chapter-002.md, chapter-003.md (gated canon
 - Tutor's test line / board logic / locked door with silver hairpin in keyhole (dream).
 - The second envelope / sealed report pressure (Form 13-B context, no paper left).
 - Dead voices / copied voices ("you smell of the deep dark" echo risk, Veil voice theft).
-- Grey dust (Hushborn/Veil remains), never "ash".
+- Gray dust (Hushborn/Veil remains), never "ash".
 - Inead's gold light / hum; Umra's black plate, one flash one hard sound, cold/shadow.
 - Exa wings as defensive cover (not attack), shadow storage.
 - Roof/garden green out of season; handkerchief with silver feather; timetable/counting.

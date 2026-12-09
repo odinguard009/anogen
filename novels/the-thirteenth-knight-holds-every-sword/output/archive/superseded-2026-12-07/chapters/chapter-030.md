@@ -4,17 +4,17 @@
 
 Duke Argentine sat in his study with the gang's orders on the desk.
 
-The roadblock men had talked at the mill. They had talked more when Bertram, silver-grey hair perfect and gloves spotless, had offered them hot food. One of them had kept a letter in his coat, folded small, with a wax mark on it.
+The roadblock men had talked at the mill. They had talked more when Bertram, silver-gray hair perfect and gloves spotless, had offered them hot food. One of them had kept a letter in his coat, folded small, with a wax mark on it.
 
 The Duke had gone down to the mill himself on Sunday. He had not worn his fine coat. He had worn the old one, the brown one with the patched elbow. The gang men had stood in a row by the flour sacks and looked at the floor.
 
 "Who paid you?" he had asked.
 
-"A man in a grey hat," the pipe man had said. "He did not give a name."
+"A man in a gray hat," the pipe man had said. "He did not give a name."
 
 "What did he look like?"
 
-"Tall. Grey hat. Gloves. He knew the car would come."
+"Tall. Gray hat. Gloves. He knew the car would come."
 
 The Duke had looked at the flour sacks for a while. Then he had taken the letter and gone home.
 
@@ -37,7 +37,7 @@ The Duke put the letter down. Someone had known the car route. Someone had known
 
 He picked up the second paper.
 
-The study was warm. A fire burned in the grate. The desk was cluttered with the small papers of a large estate: grain accounts, a letter from a neighbour, a bill for the new bell, a drawing of a dog that a tenant's child had sent him. The Duke moved the dog drawing aside gently and put the academy letter in the middle of the desk.
+The study was warm. A fire burned in the grate. The desk was cluttered with the small papers of a large estate: grain accounts, a letter from a neighbor, a bill for the new bell, a drawing of a dog that a tenant's child had sent him. The Duke moved the dog drawing aside gently and put the academy letter in the middle of the desk.
 
 He read it once. Then he read it again.
 It was an academy letter. The seal was Hallowcrest's. The signature at the bottom was Halvard Strent's.
@@ -98,7 +98,7 @@ Bertram's face did not change. "Yes, my lord."
 
 The Duke got into the car. He looked out of the window once. Then he drove away.
 
-The road south was long. He left at dusk. The snow had stopped and the sky was a hard grey band over the hills. Snow lay on the fields. The car's lamp cut a yellow line through the grey afternoon. The Duke drove past the mill, past the turn for the lake, past the sign that said the capital was fifty miles.
+The road south was long. He left at dusk. The snow had stopped and the sky was a hard gray band over the hills. Snow lay on the fields. The car's lamp cut a yellow line through the gray afternoon. The Duke drove past the mill, past the turn for the lake, past the sign that said the capital was fifty miles.
 
 He drove with the helm beside him on the seat. The road was empty. Once a police car passed him going the other way, its lamp blue in the snow. Once a truck full of timber crawled up the hill ahead and he followed it for a mile.
 
@@ -132,7 +132,7 @@ In the morning he would go to Hallowcrest.
 
 He would find Strent. He would show him the letter. He would ask him who had written a mother into a file that had none.
 
-And if Strent, neat grey-brown hair and a mild face, had no answer, the Duke would go to the king.
+And if Strent, neat gray-brown hair and a mild face, had no answer, the Duke would go to the king.
 
 In the morning he would ask Strent about the letter.
 
@@ -157,7 +157,7 @@ Greta came out with his gloves. She did not say anything. She held them out. The
 
 "Where to, my lord?" the driver asked.
 
-The Duke looked at the grey sky.
+The Duke looked at the gray sky.
 
 "Hallowcrest," he said.
 

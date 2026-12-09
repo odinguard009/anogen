@@ -8,7 +8,7 @@ Valerius stood at the head of the table and listened to men argue.
 
 He had been listening since dawn, and his patience was wearing thin.
 
-Minister Dorran wanted the Ball cancelled. Valerius knew him too well: a man who treated every meeting like a fire and every fire like someone else's fault.
+Minister Dorran wanted the Ball canceled. Valerius knew him too well: a man who treated every meeting like a fire and every fire like someone else's fault.
 
 He said it for the third time, striking the table with two fingers as if the table had made the mistake.
 
@@ -166,7 +166,7 @@ Of course she did.
 
 Valerius nodded once.
 
-Count Merrow stood near the wall, a little apart from the ministers. Valerius knew him at once, as he always did. He was older than most men in the room, with grey at his temples and a calm that made younger men nervous. He had taught Valerius to read a room before Valerius had learned to read a battlefield.
+Count Merrow stood near the wall, a little apart from the ministers. Valerius knew him at once, as he always did. He was older than most men in the room, with gray at his temples and a calm that made younger men nervous. He had taught Valerius to read a room before Valerius had learned to read a battlefield.
 
 Merrow's eyes were on the map.
 
@@ -226,7 +226,7 @@ Weight.
 
 Valerius felt it settle behind his ribs.
 
-There were rumours in the lower reports. Scouts missing. Roads empty where they should not be empty. A name said quietly and then crossed out by men who wanted to sleep at night, a name Valerius knew: the Void Host.
+There were rumors in the lower reports. Scouts missing. Roads empty where they should not be empty. A name said quietly and then crossed out by men who wanted to sleep at night, a name Valerius knew: the Void Host.
 
 No one in this room said it.
 

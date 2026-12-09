@@ -9,10 +9,10 @@
 003.17 logbook last line 22:10 but scene is ~21:00
 003.23 stakes "call list would reach five Hallowcrest families" before he reads list (003.85)
 003.46 wings opened "in its face" = offensive use (world-lock s10: wings defensive only)
-003.72 "Grey dust fell" vs 003.83 "no grey dust on floor"; 003.75 skin turns to glass (Veil canon: grey dust)
+003.72 "Gray dust fell" vs 003.83 "no gray dust on floor"; 003.75 skin turns to glass (Veil canon: gray dust)
 003.73 Inead "from the Vault, the armory where the Vigil kept its weapons" - contradicts canon (Vault=Heaven's Vault via Gate)
 003.78 orb "one tone, then a fourth" vs Vesk 003.81 "Three tones. Not four." contradiction
-003.80 Vesk depicted human: scar, grey coat (canon: Void shadow commander, inhuman, black armor always)
+003.80 Vesk depicted human: scar, gray coat (canon: Void shadow commander, inhuman, black armor always)
 003.83 hides dent by rubbing sleeve (absurd); leaves corpse
 003.87 broken grammar "Rowan, broad-shouldered and sun-brown,'s name" (appearance-tag injection broke sentence)
 003.88 Ysolde's handwriting note on the Veil's own call list: unexplained
@@ -20,7 +20,7 @@
 004.4/004.37 Seraphine "Yesterday you were absent" but ch2 (Tue) he attended; ch4=Wed
 004.28-34 bread dialogue incoherent
 004.57 "Nora lamps" typo for mana lamps
-004.59 Okoru "broad and grey-haired" vs 004.90 "tall one-armed cropped black hair" same chapter
+004.59 Okoru "broad and gray-haired" vs 004.90 "tall one-armed cropped black hair" same chapter
 004.79-80 shield "Seraphine had set on floor" appears from nowhere; fight unclear
 004.99 scratch mentioned before introduced (004.127)
 004.103 typo "Edenlet"
@@ -37,8 +37,8 @@ SYSTEMIC: appearance-tag injection "Name, adj and adj, verb" (N13 mechanical); "
 005.52 "It has two arms down" yet it strikes shield 005.53; arms state contradictory 005.20-.29,.45,.80-.93
 005.76 / 005.9 false wall / greased panel trap logic unclear; who set it?
 005.96-.99 duplicated line "The construct shuddered." / re-fire; padding repetition of bounce lines 005.41-.48
-005.100,.110,.117 construct leaks "grey dust" (grey dust = Hushborn remains only per world-lock s3); 005.117 "same grey as the exchange" contradicts 003.83 "no grey dust"
-005.102 Okoru "solidly built" (3rd description of her: broad grey-haired / tall one-armed / solid)
+005.100,.110,.117 construct leaks "gray dust" (gray dust = Hushborn remains only per world-lock s3); 005.117 "same gray as the exchange" contradicts 003.83 "no gray dust"
+005.102 Okoru "solidly built" (3rd description of her: broad gray-haired / tall one-armed / solid)
 005.119 near-death sabotage, "Again tomorrow": no police/infirmary/lockdown (world-lock s10 real security)
 005.129 "signed for the part and left no name" self-contradiction; threads.md says hook is ch6
 debts.md "[paid ch 5] handkerchief returned" - ch5 has no handkerchief scene (check ch6+)
@@ -47,7 +47,7 @@ debts.md "[paid ch 5] handkerchief returned" - ch5 has no handkerchief scene (ch
 006.4-5 squad lists posted Nov, "board wiped over summer" (term began 1 Sept); 006.88 "known us four days" vs long-time classmates
 006.39-40 Lysette "Five years, same year" / Felix "He never told me" nonsense; 006.24 orphan speech fragment in dialogue
 006.64-70 Rowan "My mother had a picture... at the fort" then "the fort had a picture" (orphan canon)
-006.93 Okoru tall/one-armed/black hair (right) vs ch4 broad grey-haired
+006.93 Okoru tall/one-armed/black hair (right) vs ch4 broad gray-haired
 006.108-116 Okoru knows he checked requisition records; ch5.8 says "yesterday" (before drill) vs ch6 "yesterday" again; 006.156 "hour" vs Felix "ten minutes"
 006.136-139 Okoru "names repeat" / Lysette "my family records do not repeat" non sequitur; Felix calls teacher a liar to her face
 006.158 duplicated sentence "He looked once at the green banner" x2; 006.160 over-long moral ending
@@ -63,14 +63,14 @@ debts.md "[paid ch 5] handkerchief returned" - ch5 has no handkerchief scene (ch
 008.26-27 duplicate bench/clipboard paragraphs; 008.28 ink "fresh" but date "last month"
 008.47/008.53 Felix says "No live rounds in the Undercroft" (005.5) then fires a live round; student "academy arrest"
 008.79-80 Strent "thin, round glasses" vs bible medium build; appearance tag repeated mechanically
-008.106 "ash storms came through Solmarch" - Solmarch far from Pale; 'ash' banned for grey dust (world-lock s3); Eden's mother lived at Silverfell
+008.106 "ash storms came through Solmarch" - Solmarch far from Pale; 'ash' banned for gray dust (world-lock s3); Eden's mother lived at Silverfell
 008.117 captured terrorist tied to a chair in school duty room, no police called
 008.124 "mark seen on a letter Lysette showed him in the hall" - Lysette's letter (ch10) was never shown to anyone: contradiction/dangling
 009.7 "it knew what she wanted" - crane [Sensu] not introduced; 009.30 "clicked again" never clicked before
 009.43,168 Eden "knew King from state dinners" - hidden heir/commoner cover conflict
 009.62-65 nonsense "It does now."
 009.93 Eden "had not known name was circled until Ysolde showed him" vs ch3.87-90 he saw it himself
-009.116 broken dialogue "Halvard Strent, neat grey-brown hair and a mild face,?"
+009.116 broken dialogue "Halvard Strent, neat gray-brown hair and a mild face,?"
 009.159-160 duplicate "Ysolde said"; 009.162 "fifteen... Eighteen" nonsense
 010.39 Lysette recalls "six correct words" (her POV cannot know Eden's thought; he spoke ~40 words in ch2)
 010.47-48 duplicate "put the letter back in her bag"; 010.88-89 duplicate napkin; 010.77-78 duplicate banter
@@ -81,11 +81,11 @@ debts.md "[paid ch 5] handkerchief returned" - ch5 has no handkerchief scene (ch
 011.104-105 exact duplicate line; 011.85-86 duplicate; 011.109-110 duplicate; 011.52 "That is two" vs 3 constructs killed
 011.67 Witness replay "three minutes ago" - kits.md limit: replay at most ONE minute old
 011.121-122 Ember (staff coat+badge) in academy gallery, no vector, Eden does nothing despite watch-order
-011.2-132 whole chapter = 4x same construct-fight loop (block/green light/shoot/grey dust)
+011.2-132 whole chapter = 4x same construct-fight loop (block/green light/shoot/gray dust)
 012.26,012.64 ok; 012.58 "run out of ears" nonsense; 012.81/083 duplicate "came around the corner"
 012.149-151 Felix says "Come on, Perrin" - his own middle name used for Eden/himself, confusing
 012.138 ends on narrated emotion ("He did not mind") - N6
-013.5 "hummed... voice the Veil had copied" nonsense; 013.24-39 beat-for-beat copy of ch3 death sequence (skin to glass, "You smell of the deep dark", Shadow Reach, grey knot fist-size)
+013.5 "hummed... voice the Veil had copied" nonsense; 013.24-39 beat-for-beat copy of ch3 death sequence (skin to glass, "You smell of the deep dark", Shadow Reach, gray knot fist-size)
 013.40 orb "one tone" vs ch3 three/fourth tones - rule never explained
 013.43 "two-minute charge began" but no Golden Lightning fired
 013.49-50 duplicate "Lysette arrived"; 013.76-77 duplicate "shut book"
@@ -108,7 +108,7 @@ debts.md "[paid ch 5] handkerchief returned" - ch5 has no handkerchief scene (ch
 016.12 "This was the fight card." (3rd use); 016.28-31 duel point awarded because a clerk COUGHED (absurd rule)
 016.38/43 vs 016.56 Valerius walls both solid (blade sticks) and non-solid (blade passes through)
 016.51 & 016.65 same "point stopped a finger from the knee" twice; 016.68-69 duplicate "The bell rang."
-016.102 "grey dust from his sleeve" in duel yard (chalk) - grey dust misused
+016.102 "gray dust from his sleeve" in duel yard (chalk) - gray dust misused
 017.4 broken punct "small with a dark braid,." ; 017.5 "dark-eyed gaze" AGAIN (gold eyes canon); 017.6 Okoru "broad"
 017.30/039 duplicate "He let him press again."; 017.42-45 "One finger" x6 padding
 017.31-38 punches/kicks/blood in "Ladder duel is not a brawl" (Okoru 016.15)
@@ -166,7 +166,7 @@ debts.md "[paid ch 5] handkerchief returned" - ch5 has no handkerchief scene (ch
 021.83-99/027.108-124 Lysette's brother alive & "keeps ledgers" (outline wants "came home and could not dance") vs bible: Corentin dead PR110, a Veil, Eden killed it; chapters never reconcile; "Hollen affair PR110" 
 028.8,030.50 Argentine crest on car at public station / police salute crest -> hidden-heir secrecy broken; 
 028.14 roadblock gang w/ trucks+old pistols = "bandits on a road" trope (world-lock s2/s14 flagged), broken pistols gag
-028.48-49 Duke described twice ("whom Eden knew as his father", "grey hair") vs canon dark hair grey temples gold eyes; 028.85 "head taller than tallest man" vs 029.134 Eden "Everyone is taller than you"
+028.48-49 Duke described twice ("whom Eden knew as his father", "gray hair") vs canon dark hair gray temples gold eyes; 028.85 "head taller than tallest man" vs 029.134 Eden "Everyone is taller than you"
 028.97 duplicate "Bertram led them out"; 028.140 "train north station"
 029.84 duplicate food list; 029.148 Greta line tagged "he said"; 029.163 broken tag "Lysette, silver-haired and sharp-eyed,'s hand"
 029.164-165 note refs gloves left Sat 12 Dec; written when? (break)
@@ -259,7 +259,7 @@ SYSTEMIC: broken-possessive tag glitch ("Name, attrs,'s ...") count to be measur
 045.67-78 flashback/vision of Eden killing Lysette's father? "He had Lysette's eyes" - man at court stairs = her brother/father; Eden "confirm mark" = Eden as executioner => contradicts Eden Wren cover/knowledge (secret) AND 037 "Eden cannot remember face"; this is Melsche past-memory leak? unexplained (N3)
 045.82-92 Lysette [Citation] "replay shot" - first showing; check kits.md. "Eden knew it from drill" ok. 045.118 "blood at nose from Citation recoil" ok
 045.100-105 Mawgate opens in camp yard: no outline slot? check arc-2
-045.110 mana-lock rifles "stolen" vs 1980s tech ok; 045.128 same rifle twice; 045.131 "Lysette shot him in leg"/ 045.145 same pattern (formula combat: grey Husk -> cut -> next; ~60 beats of same verb)
+045.110 mana-lock rifles "stolen" vs 1980s tech ok; 045.128 same rifle twice; 045.131 "Lysette shot him in leg"/ 045.145 same pattern (formula combat: gray Husk -> cut -> next; ~60 beats of same verb)
 045.146 "Stay down"; 045.173 long paragraph of 7 kills in a row (N10 battle craft: no consequences)
 045.164-165 "Not yet. Not with everyone watching" = Eden holds back Door; 045.180 chapter ends mid-fight w/o hook-type rotation? ("night had only started")
 ## ch46-50
@@ -267,7 +267,7 @@ SYSTEMIC: broken-possessive tag glitch ("Name, attrs,'s ...") count to be measur
 046.27 tag injected mid-action ("Eden, upright and quiet, dark-brown hair still damp, ran"); 046.57 Rowan tag again; 046.155 Valerius tag
 046.28-32 Door used in front of whole yard via truck shadow, Felix "saw" (046.39) - N hide-Door rule; "He dragged the opening across the yard" = new Door ability (drag) never named; Husks fall into "black opening": destination never explained (048.52, 049.172)
 046.52-66 Rowan [Ithe] shield burst w/ cost "Cold" (same Chill cost as Umra) - check kits.md; 046.65 "said Ithe in my head" unclear
-046.72 Clara [Wyl] "green line through snow" ok? 047.46 Clara heals w/ green but 043.35 tea-coloured light: healer light colour inconsistent (tea vs green)
+046.72 Clara [Wyl] "green line through snow" ok? 047.46 Clara heals w/ green but 043.35 tea-colored light: healer light color inconsistent (tea vs green)
 046.104 Okoru "tall, one-armed ... her iron-capped knuckles": fights one-armed, kick+punch; "she" vs earlier gender conflicts (check)
 046.149-165 Valerius arrives w/ Squad One from "south road" - fine; Valerius "frost" on shield rim (046.151) + 048.29 "frost on officer's sword ... did not look at it" = Valerius has [Umra]-like Chill; unexplained; 046.155 Valerius "straight-backed neat pale-gold hair"
 046.165-167 Felix "Late"/"Also late" joke OK
@@ -287,7 +287,7 @@ SYSTEMIC: broken-possessive tag glitch ("Name, attrs,'s ...") count to be measur
 048.103 "[Grask]" graft name known "from a Vigil report" - Eden knows Vigil reports as cadet (N3 hidden identity)
 048.142-153 Strent at camp: "Master Halvard Strent... list" teachers; 050.48-52 "He looked clean. That was wrong" = hint; but Strent was in Hallowcrest academy (ch30,40); he travelled to wall camp unexplained
 048.175 + 049.50-70 + 049.173: ~100 lines of near-identical "X ducked/ cut / swung" verbs; 049.173 contains repeated sentence "Eden turned, swung once more, and cut down a crawling Husk" and "A Husk climbed up and fell straight through" orphan; N10 battle craft lacks stakes
-049.34-40 Eden's "look" stops Harrow = new unnamed power (presence); Felix sees; 049.47 left glove off w/ teeth then bare hand grabs grey arm: motive absent; 050.217 Lysette asks "Why glove off" - never answered (Eden deflects)
+049.34-40 Eden's "look" stops Harrow = new unnamed power (presence); Felix sees; 049.47 left glove off w/ teeth then bare hand grabs gray arm: motive absent; 050.217 Lysette asks "Why glove off" - never answered (Eden deflects)
 049.98-101 "[Seam Cut]" named, found because "lantern light" - convenient; 049.116 "She stopped reading me" - who? unexplained; 049.119 "the Tailor sends regards to Liora's boy" - NEW name "Tailor" (check outline/bible; N1 one enemy name Hushborn); "Hunger is a god"
 049.125-137 Lysette "Witness lens" (045.87 [Citation]): replay shows "white light" vs Inead gold; Lysette saw Eden = pending thread, but 050 Lysette says nothing; ok but she asks question 050.217
 049.176-179 Felix hides the Door from soldier with "look at the fire" = comic but Door was seen by dozens (048.54-56, 049.174-175) - consequences vanish by 050
@@ -298,13 +298,13 @@ SYSTEMIC: broken-possessive tag glitch ("Name, attrs,'s ...") count to be measur
 ## ch51-53
 051.4 tag injected in setting line ("Eden, his dark-brown hair neat and his coat buttoned"); 051.28 appearance tag inside a REPORT LIST ("Harrow, gaunt and scarred, dead") = mechanical injection into non-prose
 051.100-104 narrated Eden want ("He wanted one person to know") repeats 050.237 near-verbatim - N6 flat-POV violation + duplicate beat across chapters
-051.131-132 "kind of neatness ... same kind of smile" - reference unresolved (who?); 051.139 "A grey line under a tarp" appears BEFORE the clue exists (052.39)
+051.131-132 "kind of neatness ... same kind of smile" - reference unresolved (who?); 051.139 "A gray line under a tarp" appears BEFORE the clue exists (052.39)
 051.231 sentence begins lowercase "sword practice in the wet yard." (script artifact)
 051.125 Lanternhouse firm introduced; check outline arc-2 for ch51-55 beat (verify)
 052.3-5 opening POV slip: "Eden did not see the desk. He saw the boy" (narrator states what POV does not see)
 052.30-33 counting motif (wheels, seconds, crates, men) every scene = tic; 052.177-178 convenient torn slip in public rubbish ("south wall camp crossed out but readable")
 053.185 typo "Fourty-nine" (lang_check missed an English misspelling)
-053.43/046.72/043.35 Clara healing light: tea-colour (043) vs green (046,053): inconsistent
+053.43/046.72/043.35 Clara healing light: tea-color (043) vs green (046,053): inconsistent
 Rowan-blind-to-Clara beat repeated ch42,43,47,50,53 (5x) with same lines ("He will never see it", "so lost in a yard") - redundancy
 ## ch53(end)-55
 053.195 + 053.211 duplicate setting line "At the dorm stairs" (two arrivals at same stairs); 053.293 final sentence is padded/off-style ("Sleep came late, and lightly, and it did not last for very long at all") - breaks the short-sentence style, looks like word-count filler
@@ -315,7 +315,7 @@ Rowan-blind-to-Clara beat repeated ch42,43,47,50,53 (5x) with same lines ("He wi
 054.250 "Ashen Crowns" (plural) vs 044.164 "Ashen Crown rebels", 048.116 "A Crown", 046.121 "Ashen rebels" = 4 names for one faction (N4 plain name / N1)
 054.205-219 Halberg asks parade route (Founders' Day) = setup; Halberg/Lanternhouse/Kell/Tailor links: check bible for Halberg (verify)
 055.72+055.81 duplicate "practiced smile" + tag injection in dialogue tag ("Wren," Kell, dark hair slicked back, smile practiced, said.)
-055.288 Eden "went to class" then 055.294-311 Felix hurries after him OUTSIDE showroom (street, window) = merged duplicate ending: location/time impossible; 055.289-290 and 055.308-311 repeat "grey seam one breath" three times
+055.288 Eden "went to class" then 055.294-311 Felix hurries after him OUTSIDE showroom (street, window) = merged duplicate ending: location/time impossible; 055.289-290 and 055.308-311 repeat "gray seam one breath" three times
 055.106 Kell: "You counted the trucks" - Kell knows Eden's private surveillance (ok, plot) but 055.142-145 writes "Wren" cover name = knowledge leak; fine as thread but not logged in threads.md
 ## ch56-59(part)
 056.3 chapter opens with a summary sentence ("At half past ten on Sunday night, Eden crouched above... A dark-coated terrorist watched") - no scene card; "terrorist" = Earth word (N1/world-lock check) and "Ember man" (056.10,.65) is a 5th name for the faction (Ashen Crown/Crowns/Crown/Ashen rebels/Ember)
@@ -336,7 +336,7 @@ Rowan-blind-to-Clara beat repeated ch42,43,47,50,53 (5x) with same lines ("He wi
 058.172 TAG INJECTED INSIDE DIALOGUE: '"Rowan, broad-shouldered and sun-brown, read the mail label."' then identical line repeated
 058.229-251 omniscient scene (dock clerk, Eden asleep) - breaks N6 close third on flat Eden outside the 8-10 chapter POV rotation; 058.240 possessive glitch "Kell, dark hair slicked back,'s first stone shipment"
 059.44,.55,.120,.190 "Hush" (4x) vs N1 enemy name "Hushborn" only
-059.35 grafted worker has "thin iron lines under skin" vs 048.92 graft = swollen grey flesh [Grask]: two incompatible graft types
+059.35 grafted worker has "thin iron lines under skin" vs 048.92 graft = swollen gray flesh [Grask]: two incompatible graft types
 059.116 Mirelle "Pillar VIII ... Thirteenth Vigil" (verify numbering vs bible); 059.143 "[Murk] was not with him. This was not a place for a panther" - Felix panther companion appears only as negation (never introduced; verify glossary)
 059.145 "[Trail]" is a brass listening piece, vs 044.122-124 Felix uses "Trail" as a spoken skill, and [Osk]: name clash
 059.130-131 "Felix, lean ... lean frame" duplicate descriptor in one paragraph
@@ -359,7 +359,7 @@ CANON OK: Tailor = Halvard Strent (canon) - ch48/50/049.119 hints on plan; Halbe
 061.48-63 + 063.20-273: ~300 one-line paragraphs of alternating "Valerius cut X. Eden Y." = degenerate loop (entire ch63 ~ 85% blow list); N10 battle craft / padding for E4 word floor
 061.99 "Kell was gone from the front rail" vs 061.115 Kell in gallery watching (location contradiction); 061.178-180 weak/padded ending ("wooden blade still hummed")
 062 (Lysette POV): strong chapter; 062.97 Lysette thinks of "the stones in the hidden room" + "Eden in a dark hall" she never witnessed (POV knowledge leak); 062.84 "Merow" new place; 062.176 father mention vs characters.md (verify); 062.21 skill named [Witness] vs 045.87 [Citation] vs 049.125 "Witness lens" (3 names)
-063.5 + 065.4 "grey dust" in school arena smell (Husk dust leitmotif misapplied)
+063.5 + 065.4 "gray dust" in school arena smell (Husk dust leitmotif misapplied)
 063.341-343 garbled: "'A little,' Eden said. / Eden nodded." (speaker/action duplicate)
 063.349-351 chapter ends "Kell: 'Young Tallis, a word.'" -> ch64 opens with NO mention of Kell/Rowan talk: dropped hook (check ch64-65 after)
 064.2 epigraph "- Rowan Tallis" ; 064 strong dialogue chapter (Rowan/Clara fight) ; 064.70-71 duplicate beat; 065.104 burned boy named "Perrin" = 3rd Perrin (043 cadet, 046 laundry boy, 065) 
@@ -371,7 +371,7 @@ CANON OK: Tailor = Halvard Strent (canon) - ch48/50/049.119 hints on plan; Halbe
 067.124 Valerius calls "Edric Wren" (wrong first name; maybe intended? no marker) 
 067.263-267 speaker/pronoun glitch: Felix line -> "Rowan looked at her. The word had come out sharp." ('her' has no referent; Clara?) 
 067.250-255 narrated burden of flat Eden ("clung to his back like wet cloth") N6 violation; 067.309 "Later," Eden said = 8th use of the "Later" tic in 20 chapters
-068.4 "grey Sunday yard": tournament day-names Wed(060)/Sat(061)/Sun(062)/?(063-067)/Sun(068) unresolved (calendar never tracked; no process/records date ledger)
+068.4 "gray Sunday yard": tournament day-names Wed(060)/Sat(061)/Sun(062)/?(063-067)/Sun(068) unresolved (calendar never tracked; no process/records date ledger)
 068.45 "Kell & Sons Trading" = 3rd name for Kell's firm (Lanternhouse 051+, Lanternhouse Compact canon world.md)
 ## ch68(end)-70(part)
 068.320-338 padded closing run: "The rain made the choice for him. Move now." orphan + 10 lines restating "darker/quieter/shadow/enough/had to be" ; 068.168-176 Vigil order opening a "file" - Eden IS the Vigil leader (canon) but receives an observation request signed/stamped as if from outside = role confusion (verify who signs Vigil orders; secrets.md)
@@ -388,7 +388,7 @@ CANON OK: Tailor = Halvard Strent (canon) - ch48/50/049.119 hints on plan; Halbe
 ## ch71-73(part)
 071.43 + 072.10 "Captain LYSETTE Hollen" - student Lysette is given her MOTHER's title (mother = Captain Elayne Hollen, 073.156): identity merge in tag injection
 071.123-134 Felix "lifted his BOW", arrow turns corners, skill [Long Trail]: canon + chapters 36,44,46-50,59 = Felix has a mana-lock RIFLE [Nera], a Ranger (canon: no bow). Contradiction + new skill name ([Long Trail]); arrow "followed the Trail" - also 044.122/059.145 "Trail" 3 meanings
-071.215-223 grey seam "not on the wrist this time. Higher up" contradicts 070.43 (wrist seam) ; 071.227-228 runner dies on camera with no cause (Hollen "said something") ; 071.235 "machine marks" first use (graft = machine) vs 048/059 flesh/iron
+071.215-223 gray seam "not on the wrist this time. Higher up" contradicts 070.43 (wrist seam) ; 071.227-228 runner dies on camera with no cause (Hollen "said something") ; 071.235 "machine marks" first use (graft = machine) vs 048/059 flesh/iron
 071.17-20,.63-70,.139-141,.177-180 four more one-man brawls in 70 lines; 071 (and 070) both titled/structured "Two Raids" but Eden has no objective (theft again 071.28 "I need one more")
 072.246 "keep my name off it" - Lysette obeys mother silently; no consequence tracked
 073.64 "emergency rights signed after the warehouse FIRE" but 071.100 "No fire spread" (no fire occurred)
@@ -405,7 +405,7 @@ CANON OK: Tailor = Halvard Strent (canon) - ch48/50/049.119 hints on plan; Halbe
 075 whole chapter = surveillance with zero action; ~170 lines of "Yes./Maybe./That's not an answer." tic dialogue; 075.16 "Solmere" (city name) vs 051.3 "Estervale" vs academy "Hallowcrest": three city names, none canon-verified; 075.177-284 "Solmarch... That's where the ash is." unexplained (Felix knowledge; 'ash' = Ashen Crown? never set up)
 075.123 "Hald" + feathered hat sniper = new antagonist introduced as comedic image then 080 "Hald opens" (see 076-080)
 ## ch76-77(part)
-076.43-47 "A Veil... Eden had heard the word from Ysolde once. A watcher in plain clothes. A spy with no flag." = WORD CONFLICT: 'Veil' is the grey monster class (030s,036,045,056 Eden kills Veils; world-lock N1 enemy = Hushborn); here "Veil" = plain-clothes spy and Eden claims to know the word only second-hand. Same word, two meanings, one contradicting 45 earlier chapters
+076.43-47 "A Veil... Eden had heard the word from Ysolde once. A watcher in plain clothes. A spy with no flag." = WORD CONFLICT: 'Veil' is the gray monster class (030s,036,045,056 Eden kills Veils; world-lock N1 enemy = Hushborn); here "Veil" = plain-clothes spy and Eden claims to know the word only second-hand. Same word, two meanings, one contradicting 45 earlier chapters
 076.3-440 another surveillance-only chapter: Eden watches, takes no action; 076.226-297 "Twelve crates + false bottom + parade banner" = clue chain explained 4 times (076.272-298, .311-317, .366-367, .437-440) = redundancy/padding
 076.438-440 end padding "Bad cargo. Very bad."
 077 Sleeve Song: warm lull chapter, works; 077.2 epigraph attributed to Eden Wren (in-world quote by protagonist, fine); no defect found beyond 077.249 duplicate "Eden lowered his hand" after 077.228 "put a hand over his face"
@@ -413,7 +413,7 @@ CANON OK: Tailor = Halvard Strent (canon) - ch48/50/049.119 hints on plan; Halbe
 077.300 "Instructor Pell" = 4th Pell (Sgt Pell 036, Minister Pell 054, Pellan 060, Instructor Pell 077): name collision, N4 plain-name distinctness
 077.420-429 ending garbage run: "And it never knocked. / Not here. / Not ever. / Not now." (filler)
 078.92-117 the cracked stone is "swallowed by the opening" THREE times (078.93, 078.110, 078.117) + "stone dropped from the bracket" again at 078.114: duplicated beat from merged drafts (stone already gone, then lifted again)
-078.46-117 Door used in front of Rowan, Felix, grounds man (+ two guards): 078.126 "Where did it go?" 078.185 "He did something" 078.198 "Thirteenth" - public blames/names Thirteenth; yet Door's destination never defined ("Far away. He hoped." 078.231-233): a live, grey-seam stone sent to an unknown place with no follow-up thread
+078.46-117 Door used in front of Rowan, Felix, grounds man (+ two guards): 078.126 "Where did it go?" 078.185 "He did something" 078.198 "Thirteenth" - public blames/names Thirteenth; yet Door's destination never defined ("Far away. He hoped." 078.231-233): a live, gray-seam stone sent to an unknown place with no follow-up thread
 078.130 "The Chill hit" - Door cost named Chill (canon: Umra armor cost) - cost model inconsistent across 040-078
 078.173 [Green Cradle] new Clara skill, "First time" (but 046.72 green line power already; roots new) - verify kits.md; 078.84-90, .113-114 long paragraphs of nonstop 3-4 beat actions (prose mode shift again)
 079.20 "Captain Lysette Hollen" (4th Captain-Lysette error: 071.43, 072.10, 074.8, 079.20)

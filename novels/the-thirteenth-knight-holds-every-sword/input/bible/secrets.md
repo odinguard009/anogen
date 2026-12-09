@@ -12,7 +12,7 @@ Kind: FACT | Owns: hidden truths (what is true but not yet known) | Not here: wh
 Full ladder with plants and misdirection: input/outline/reveals.md. Near-term secrets:
 - Corentin Hollen was a Veil; Eden killed it | known by: Eden (face only), Ysolde | reveal planned: ch 36 (Thirteenth Vigil link), 45 (reader), 140 (Lysette)
 - The Tailor knows Eden is the vessel, waits for the seal to crack | known by: nobody | reveal planned: ch 50 (hint)
-- Grey Grafts are Hush flesh from the Tailor | known by: Merrow | reveal planned: ch 91
+- Gray Grafts are Hush flesh from the Tailor | known by: Merrow | reveal planned: ch 91
 - Volkhovar finances the Lanternhouse Compact | known by: Kell, Belozerov | reveal planned: ch 92 (council), ch 98 (king)
 - Rowan is Lirenne's lost heir | known by: Merrow | reveal planned: ch 107 (the handbill; outline wins)
 - Eden is the Thirteenth Vigil | known by: Eden, king, Ysolde, Duke (household guesses) | reveal planned: ch 140 (Lysette only; see process/records/knowledge.md)
@@ -28,7 +28,7 @@ Full ladder with plants and misdirection: input/outline/reveals.md. Near-term se
 - King's kill-order | known by: king, Ysolde | reveal planned: ch 214
 - The Void Host sleeps in Eden | known by: king, Duke (suspect) | reveal planned: ch 290
 - Eden is the reincarnation of the Emperor Melsche and the rightful leader of Thirteenth Vigil (1 Eden + 12 Pillars). The Pillars obey Eden/Emperor. | known by: Eden (deep instinct), the Tutor, some Void beings | reveal planned: hinted 340, confirmed through arc 16-17 throne/identity beats
-- The dream guardian: on the page it is only 'the Landlord' (a voice, warmth, weight in the dark) until ch 199; the word dragon first appears as a rumour at ch 200; the name Sepiroth at ch 380; the Sovereign reveal at ch 425 (input/outline/reveals.md, dream guardian rungs). True identity stays Sepiroth, Dragon of Heaven's Vault (bible/creatures.md).
+- The dream guardian: on the page it is only 'the Landlord' (a voice, warmth, weight in the dark) until ch 199; the word dragon first appears as a rumor at ch 200; the name Sepiroth at ch 380; the Sovereign reveal at ch 425 (input/outline/reveals.md, dream guardian rungs). True identity stays Sepiroth, Dragon of Heaven's Vault (bible/creatures.md).
 - Gods and hosts (bible/creatures.md): Sepiroth 425, Binding of Thrones 430, Kaurveth 440, Rite 455, Rowan 470, Clara 480, Ishani 505, Dragomira 530, Valerius 545, Kell 560, Lysette 580 | known by: Dragon, Tutor, each host partly | reveal planned: ch 425-580
 - The planet is alive: Aiwa, mother of all (and the registry). Origin myth (hidden deep truth): Aiwa/Origin Goddess came from another universe fleeing Origin Hushborn, merged with Elysmar, birthed guardian gods/life from her remains; guardian gods fought Origin Hushborn, won but drained; Origin Hushborn wounded south pole and slept; Aiwa later locked guardian souls and seeded humanity from their bodies; souls reincarnate when Hushborn return. | known by: nobody fully (Dragon/Tutor suspect fragments) | reveal planned: fragments through arc 11/16/17, explicit ch 770+
 

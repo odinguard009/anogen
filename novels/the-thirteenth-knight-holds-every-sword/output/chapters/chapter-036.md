@@ -1,4 +1,4 @@
-# Chapter 36: Grey Eyes
+# Chapter 36: Gray Eyes
 
 The garrison yard smelled of wet hay and lamp oil.
 
@@ -14,7 +14,7 @@ A bell rang somewhere inside. Men crossed the yard with buckets and rifles. A pa
 
 Normal. Almost.
 
-Vesk stood in the shadow of the armory wall in black Void armour, the slit of light in his helm, watching the yard like he owned it.
+Vesk stood in the shadow of the armory wall in black Void armor, the slit of light in his helm, watching the yard like he owned it.
 
 He should not have been there. He was there anyway.
 
@@ -32,13 +32,13 @@ The sergeant grinned.
 
 Two soldiers laughed. Vesk came down from the wall and stood at Hask's boots. The black helm turned up toward the sergeant.
 
-Vesk did not speak. Nobody in the yard spoke to him, and that was what the armour was for.
+Vesk did not speak. Nobody in the yard spoke to him, and that was what the armor was for.
 
-Hask did not look down. His eyes slid past the armour as if it were a wall.
+Hask did not look down. His eyes slid past the armor as if it were a wall.
 
 "Did someone say something?" he asked the soldier.
 
-The soldier shook his head. The armour did not move.
+The soldier shook his head. The armor did not move.
 
 "Nothing to see here, sergeant," Vesk said very quietly, and the soldier did not hear him.
 
@@ -98,13 +98,13 @@ Felix shifted his weight.
 
 "The wrong thing," Eden said.
 
-That was all he had. Vesk came back to the wall and sat in the shadow. The armour was still now.
+That was all he had. Vesk came back to the wall and sat in the shadow. The armor was still now.
 
 Hask lifted the lamp and set it into the bracket. The mirror caught the light. For a breath the yard flashed white.
 
-Hask turned his face through it. His eyes went grey. Not shadow.
+Hask turned his face through it. His eyes went gray. Not shadow.
 
-Not tired. Grey. Flat and empty like old ash.
+Not tired. Gray. Flat and empty like old ash.
 
 Eden's hand tightened on the box edge. The light moved on. Hask's eyes were brown again.
 
@@ -116,7 +116,7 @@ Eden moved before he could think himself still. He picked up the spare lamp from
 
 Hask turned. Eden lifted the lamp. The light hit Hask's face.
 
-Grey. The smile widened. Hask's hand shot out and grabbed Eden's wrist.
+Gray. The smile widened. Hask's hand shot out and grabbed Eden's wrist.
 
 Hard. The lamp swung. Oil sloshed.
 
@@ -124,7 +124,7 @@ Hard. The lamp swung. Oil sloshed.
 
 His grip tightened. Eden pulled back. Hask pulled harder.
 
-For a second they stood locked over the lamp. The grey flickered in his eyes and vanished as the light shifted. A soldier laughed nearby.
+For a second they stood locked over the lamp. The gray flickered in his eyes and vanished as the light shifted. A soldier laughed nearby.
 
 "Easy, Hask. He's new."
 
@@ -192,7 +192,7 @@ He fell into the lamp stand. The stand shook. The lamp swung.
 
 Light hit the mirror full and hard. Eden grabbed the mirror edge and turned it. The beam caught Hask square in the face.
 
-His eyes went grey. Grey all through. The smile broke.
+His eyes went gray. Gray all through. The smile broke.
 
 The thing wearing Hask moved. It moved fast. It came over the stand with a knife from Hask's belt, its shadow lifting off the slush in ribbons and the skin along its jaw split like wet paper.
 
@@ -252,7 +252,7 @@ Eden held the knife wrist down. He could not let go. He could not draw on that b
 
 He could not do the thing that would end this fast. Eden rolled, caught the falling knife hand, and slammed it into the slush. He kicked hard, twisted free, grabbed the collar, and drove his elbow down. The thing bucked and threw him off. Eden slid, turned, lunged back, and caught the wrist before the blade could cut again.
 
-The grey-eyed thing smiled up at him with Hask's mouth. It shoved up hard.
+The gray-eyed thing smiled up at him with Hask's mouth. It shoved up hard.
 
 Eden slid back through the slush and nearly lost his grip. The knife came free. Hask's body rolled and drove the blade down. Eden caught the wrist again with both hands.
 
@@ -282,7 +282,7 @@ Eden drove a knee up, broke the grip, and slammed both hands into its chest. The
 
 Boots pounded closer. Eden had seconds. He kicked the lamp stand.
 
-The lamp swung again. Light flashed across the mirror. Grey.
+The lamp swung again. Light flashed across the mirror. Gray.
 
 For one breath the face emptied. Eden drew. Not much.
 
@@ -292,17 +292,17 @@ He felt it like a held breath behind the ribs. Not pain. Not power he could name
 
 A wrong stillness. The shadow opened a hand's width. Only a hand's width.
 
-The grey-eyed thing lurched toward it. Eden yanked the knife hand sideways and slammed the wrist into the stand. The blade dropped.
+The gray-eyed thing lurched toward it. Eden yanked the knife hand sideways and slammed the wrist into the stand. The blade dropped.
 
 He drove his boot into the thing's chest and pushed it back into the light.
 
-The reflected beam pinned its face. Grey. True grey, and the skin went to glass. Under the coat the body folded wrong, with too many joints, and no eyes at all.
+The reflected beam pinned its face. Gray. True gray, and the skin went to glass. Under the coat the body folded wrong, with too many joints, and no eyes at all.
 
 The thing screamed. The sound was not Hask's. The soldiers froze.
 
 It lunged once more. Eden slammed the mirror stand down into its shoulder and forced it into the light again. The body jerked once, twice, then collapsed in the slush.
 
-The grey drained out. Only Hask's dead brown eyes remained. The knife lay in the melting snow.
+The gray drained out. Only Hask's dead brown eyes remained. The knife lay in the melting snow.
 
 The yard went quiet.
 

@@ -21,7 +21,7 @@ Kind: LEDGER | Owns: story threads with chapter opened, due arc and status | Not
 9. The kill-order | 33 | 70 Ysolde burns a draft, 110, 160 the king hesitates at the declaration, 190 | 214 | ok (70, 110, 160 added)
 10. Liora's feather and Eden's pull to Lysette | 1 | 26, 54, 90, 108, 150 the dream quiets again, 178 | 205; deeper 580 | ok
 11. Why the front stalls | 20 | 60 Okoru: "they never test the Teeth hard", 100, 140, 180, 215, 240, 270 | 285 | ok
-12. The Void Host is inside Eden | 20 | 66 tavern rumour, 100 Gorrath: "we are many more", 145, 200 Second legion usable, 248 ten thousand rise publicly | 290 | ok
+12. The Void Host is inside Eden | 20 | 66 tavern rumor, 100 Gorrath: "we are many more", 145, 200 Second legion usable, 248 ten thousand rise publicly | 290 | ok
 13. Who is the Tutor / Emperor in Eden | 2 | 29, 60 Tutor names the Iron King, 95, 111, 145, 170 the summoning truth, 205, 230, 260, 300 | 340 (name and gift), 400 (wish) | ok, fed every ~35
 14. Dragon's promise | 15 | 47 refuses to talk about the feather mark, 88, 120, 160, 200, 240, 280, 330, 380 | 425 | ok, a dream beat every ~40
 15. Liora's armor (Aster) | 23 | 47, 120 | 175 | ok

@@ -36,7 +36,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Tenet.** Witness: a ghost-light replay in the air of what happened in a place a few minutes before (Lysette fights the past as well as the present).
 - **Skills.** Replay (show where hands and feet stood; limit: needs a still room, a minute old at most). Pin (a slug where Witness shows the spot; limit: step back to draw). Ledger (count the enemy's steps; limit: only what she has seen). Recall Step (she steps into the footprints of a replayed enemy and comes out in his blind spot, one pace ahead of the real man; limit: needs a replay of that man at most a minute old; first ch 5).
 - **Signature.** **[Citation]** (one short heavy slug on the exact spot a replay showed was hurt; ch 45). Tenet **[Witness]** held one breath longer than the real face (ch 12 plant).
-- **Unbind.** **[Unbind: Auda]**, first unlock chapter 214. Chant: "Witness what was. Witness what stands. Auda." Base limit 3 minutes (grows with training). Conviction: she says what she saw. Effect: Witness replays a whole room, last hour, in full colour; trained use sharpens detail/range. Visible sign: chant, pale aura. No permanent price. Plants: 200, 205.
+- **Unbind.** **[Unbind: Auda]**, first unlock chapter 214. Chant: "Witness what was. Witness what stands. Auda." Base limit 3 minutes (grows with training). Conviction: she says what she saw. Effect: Witness replays a whole room, last hour, in full color; trained use sharpens detail/range. Visible sign: chant, pale aura. No permanent price. Plants: 200, 205.
 - **Spirit.** **[Vesper]**, white mechanical falcon of light. Modes: (1) rides on her shoulder and carries her black book; (2) wing-layer for a short glide; (3) light cannon in the shape of a falcon's beak (Witness aid). Sense: a light seen in the dark. Aid: a light cannon of Witness.
 - **First on page.** ch 1 (roof garden, the handkerchief). Hidden line: Witness depth; ch 580 Unbind line.
 
@@ -54,7 +54,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 ### Felix Ashgrove
 - **Class and job.** Registered: Ranger; Marksman, Tracker (systems.md section 11, updated 2026-12-01). The earlier "Silent Assassin" reading is removed: a sniper rifle does not fit an assassin's class. True reading: same.
 - **Armor.** **[Thornwood]** (proposed): dark-green leather suit with a hood, covers the whole body, applied at once; no plate, no sound.
-- **Weapons.** **[Nera]**: mana-lock sniper rifle, dark steel, brass scope ring, one grey feather tied to the bolt handle. The scope's brass ring ticks like a clock when a trail is warm, and the feather turns to point along the path he hears. Carried inside his panther's shadow. A knife (plain, sheathed, no label). **[Thessa]** (round iron-faced shield, a loan from Eden in ch 47; Eden never carries it himself; Exa is no shield).
+- **Weapons.** **[Nera]**: mana-lock sniper rifle, dark steel, brass scope ring, one gray feather tied to the bolt handle. The scope's brass ring ticks like a clock when a trail is warm, and the feather turns to point along the path he hears. Carried inside his panther's shadow. A knife (plain, sheathed, no label). **[Thessa]** (round iron-faced shield, a loan from Eden in ch 47; Eden never carries it himself; Exa is no shield).
 - **Tenet.** Trail: a thin washed-out line of light showing where boots passed and stone was dragged (fades where tracks are swept).
 - **Skills.** Back-Trail (follow a spell back to its caster; limit: needs a fresh trace). Snare Line (a line of traps on the ground; limit: needs time to set). Thessa Rush (charge behind the round shield; limit: one charge, then he must stop). Long Trail (he lays a Trail on a fleeing man and every shot he fires after it follows that line, around walls and corners, for one minute; limit: needs a fresh trail the man has left; first ch 71).
 - **Signature.** **[Osk]** (one silent rifle shot down a path he hears; ch 44). The Thessa Rush (ch 47) is a team move, not a label.
@@ -76,7 +76,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 ### Valerius Aurenmark
 - **Class and job.** Registered: Knight; Duelist, Commander (systems.md section 11). Hidden line: Vehra's host from ch 545.
 - **Armor.** **[Court Black]** (proposed): black plate covering the whole body, a silver crown seal on the shoulder, applied at once.
-- **Weapons.** **[Kest]**: greatsword in washed-out wood with a steel edge; square guard with a small crown seal on the pommel. Rests point-down in the line he draws on the earth. When he rules, the square guard slides open into a flat black bar that locks across an enemy's blade, and the crown seal on the pommel burns white. Vault relic taken on the Long Day (ch 494) and kept in his shadow, a secret until ch 788 (bible/equipment.md, [Shadow Keep]): **[Plumb Line]**: a steel plumb weight on a long grey cord; swung and held still it draws one straight line on the ground that no Hushborn can cross while he holds the weight.
+- **Weapons.** **[Kest]**: greatsword in washed-out wood with a steel edge; square guard with a small crown seal on the pommel. Rests point-down in the line he draws on the earth. When he rules, the square guard slides open into a flat black bar that locks across an enemy's blade, and the crown seal on the pommel burns white. Vault relic taken on the Long Day (ch 494) and kept in his shadow, a secret until ch 788 (bible/equipment.md, [Shadow Keep]): **[Plumb Line]**: a steel plumb weight on a long gray cord; swung and held still it draws one straight line on the ground that no Hushborn can cross while he holds the weight.
 - **Tenet.** Verdict: a spoken ruling becomes force ("This line is not crossed." becomes a wall). Limit: every ruling costs breath, and he is rigid when a ruling is wrong.
 - **Skills.** Injunction (a barrier of force from a ruling; limit: holds only while he speaks). Sentence of Silence (mutes a Choir for one breath; limit: one breath). Karum Ruling (with the Karum, from ch 247). Writ of Binding (a ruling written in light along his blade; the man he names cannot lift his weapon above the line it draws for three breaths; limit: he must name the man aloud; first ch 63).
 - **Signature.** **[Injunction]**.
@@ -120,12 +120,12 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 ### Hildegard Ostwald
 - **Class and job.** Registered: Sage (proposed; her job is the Training Command's master). True reading: same.
 - **Armor.** **[Cyan Ward]** (proposed): light cyan robe covering the whole body, a ward-thread hem; applied at once.
-- **Weapons.** **[Iri]**: three grey orbs that hum; they rise out of a brass cabinet of three wells and go back in when she closes the door. The orbs hold a ward in a room.
+- **Weapons.** **[Iri]**: three gray orbs that hum; they rise out of a brass cabinet of three wells and go back in when she closes the door. The orbs hold a ward in a room.
 - **Tenet.** The Sage's ward: a room becomes hers for a while (proposed as Tenet; the canon calls it the Sage's ward).
-- **Skills.** Ward (a room holds for an hour; limit: one room at a time). Orb Lamp (a grey light; limit: needs a well). Dry Sentence (the room obeys a rule she states; limit: one rule). The three orbs drift to three corners and the hum between them becomes a wall of grey light; she walks the ward through a room like a lamp.
+- **Skills.** Ward (a room holds for an hour; limit: one room at a time). Orb Lamp (a gray light; limit: needs a well). Dry Sentence (the room obeys a rule she states; limit: one rule). The three orbs drift to three corners and the hum between them becomes a wall of gray light; she walks the ward through a room like a lamp.
 - **Signature.** **[Iri]** in the ward.
-- **Unbind.** **[Unbind: Mirren]**, first unlock chapter 255. Chant: "Rule set. Ward hold. Mirren." Base limit 8 minutes (grows with training). Conviction: the rules she writes are kept. Effect: three orbs hold a ward over a whole district. Visible sign: chant, grey ward-light. No permanent price. Plants: 200, 240.
-- **Spirit.** **[Nocte]**, grey mechanical owl. Modes: (1) perches on her chair and carries the orbs [Iri] to their wells; (2) broad wing-layer for flight over the Wall; (3) lamp of grey light. Sense: a ward felt in a room. Aid: the Sage's ward.
+- **Unbind.** **[Unbind: Mirren]**, first unlock chapter 255. Chant: "Rule set. Ward hold. Mirren." Base limit 8 minutes (grows with training). Conviction: the rules she writes are kept. Effect: three orbs hold a ward over a whole district. Visible sign: chant, gray ward-light. No permanent price. Plants: 200, 240.
+- **Spirit.** **[Nocte]**, gray mechanical owl. Modes: (1) perches on her chair and carries the orbs [Iri] to their wells; (2) broad wing-layer for flight over the Wall; (3) lamp of gray light. Sense: a ward felt in a room. Aid: the Sage's ward.
 - **First on page.** not named in the arc 1 outline (the school head is mentioned only); schedule her first scene before ch 57 (the mana orb assessment). Hidden line: knows only that Eden hides strength (knowledge.md).
 
 ### Ilse Brandmeier
@@ -140,8 +140,8 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **First on page.** ch 2 (Spell Grammar; the comic foil).
 
 ### Halvard Strent (public: vice-headmaster; true: the Tailor)
-- **Class and job.** Public: Scholar (History of the Breach). True reading: unknown; proposed Mind Eater (grey robe, learned spells, mana core in a brain-band) for the Tailor.
-- **Armor.** not a knight (vice-headmaster). Public grey robe; nothing on record under it.
+- **Class and job.** Public: Scholar (History of the Breach). True reading: unknown; proposed Mind Eater (gray robe, learned spells, mana core in a brain-band) for the Tailor.
+- **Armor.** not a knight (vice-headmaster). Public gray robe; nothing on record under it.
 - **Weapons.** None on record. His weapon is the Veil: the Tailor makes Veils (see creatures.md).
 - **Tenet.** None on record. The Tailor's grafts (Hush flesh) are the Hush's gift, not a Tenet.
 - **Skills.** Grafting (the Hush flesh graft; limit: needs a living host; proposed). Voice (a lullaby that carries; limit: he must hum).
@@ -238,7 +238,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Signature.** None on page.
 - **Unbind.** (none).
 - **Spirit.** (none).
-- **First on page.** Arc 5 (ch 246 on; dead at ch 250, honoured).
+- **First on page.** Arc 5 (ch 246 on; dead at ch 250, honored).
 
 ### Admiral Rosalind Mereaux (Navy)
 - **Class and job.** Registered: Storm Caller (proposed; Navy master).
@@ -260,10 +260,10 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 
 ### Archmage Cyprian Vey (Mage Corps)
 - **Class and job.** Registered: Mind Eater (proposed; the Mage Corps master).
-- **Armor.** **[Grey Spire]** (proposed): grey robe covering the whole body, a spire of ward-thread down the back.
+- **Armor.** **[Gray Spire]** (proposed): gray robe covering the whole body, a spire of ward-thread down the back.
 - **Weapons.** A focus (plain); the Crown Well's ward.
 - **Tenet.** The Crown Well (a deep-mana source; limit: only at the Well).
-- **Skills.** Learned spells (his catalogue; limit: every spell is a learned pattern).
+- **Skills.** Learned spells (his catalog; limit: every spell is a learned pattern).
 - **Unbind.** (none). **Spirit.** (none).
 - **First on page.** Mentioned (the Crown Well).
 
@@ -278,7 +278,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 
 ### Matthias Kord (Air Cavalry)
 - **Class and job.** Registered: Knight; Dragon Knight (proposed: flight-spirit aerial lance).
-- **Armor.** **[Storm Grey]** (proposed): medium plate with storm-grey enamel covering the whole body, applied at once in a dive.
+- **Armor.** **[Storm Gray]** (proposed): medium plate with storm-gray enamel covering the whole body, applied at once in a dive.
 - **Weapons.** A lance (Dragon Knight: a lance; the mana core is in the lance tip).
 - **Tenet.** Wind-lance (proposed).
 - **Skills.** Dive (a charge from above; limit: needs height). Flight-Spirit Call (limit: the contracted spirit must be near).
@@ -311,7 +311,7 @@ Rules: no permanent price, no once-only use, no mandatory hollow after-state. Un
 | Person | Awakening | First unlock | Base time limit | Chant (short) | Effect | Plant chapters |
 |---|---|---:|---:|---|---|---|
 | Duke Aldous Argentine | [Unbind: Durn] | 205 | 4 min | "Iron keeps. Iron answers. Durn." | Sevar opens; every knight in a hall is sentenced at once; pressure field widens with training | 150, 190 |
-| Lysette Maren Hollen | [Unbind: Auda] | 214 | 3 min | "Witness what was. Witness what stands. Auda." | Witness replays a whole room (last hour) in full colour; trained use sharpens detail/range | 200, 205 |
+| Lysette Maren Hollen | [Unbind: Auda] | 214 | 3 min | "Witness what was. Witness what stands. Auda." | Witness replays a whole room (last hour) in full color; trained use sharpens detail/range | 200, 205 |
 | King Theodric IV | [Unbind: Orrin] | 345 | 7 min | "Crown by law. Law by will. Orrin." | Tamu leaves its scabbard and cuts any ward; command weight affects nearby oaths/wards | 214, 330 |
 | Clara Belmont | [Unbind: Ressa] | 226 | 5 min | "Green root, hold. Living breath, return. Ressa." | green line across a hundred steps; fallen/near-dead in range can rise/stabilize; training extends range/control | 175, 200 |
 | Rowan Tallis | [Unbind: Tirra] | 230 | 6 min | "Sun rise. Road open. Tirra." | First Light burns a wide valley/field; Hushborn lose ground; training improves focus and reduces friendly glare | 200, 220 |
@@ -347,7 +347,7 @@ Owner order 2026-12-01: each Pillar is a general-class commander with its own ab
 The Emperor name/title is Melsche; Eden is Melsche's reincarnation and the living leader the 12 Pillars obey (creatures.md / world-lock).
 
 ### Set piece: the Door and the Gate together (owner order 2026-12-01)
-At the Grey Shepherd fight (arc 6, block 286-290, chapter 290) Eden opens the Vacuss Door and the Sepiroth Gate in one breath. The shadow army wakes in the Vault's light and each soldier takes one Vault weapon from the Gate. This scene is the first use of both powers together on the page. Label rule: before chapter 380 the Gate is **[Vault Gate]**.
+At the Gray Shepherd fight (arc 6, block 286-290, chapter 290) Eden opens the Vacuss Door and the Sepiroth Gate in one breath. The shadow army wakes in the Vault's light and each soldier takes one Vault weapon from the Gate. This scene is the first use of both powers together on the page. Label rule: before chapter 380 the Gate is **[Vault Gate]**.
 
 ## Pillars, gods, and enemies and allies
 
@@ -572,7 +572,7 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 - **First on page.** Arc 5, ch 244 onward.
 
 ### Ilsabet Rorke (Ashen cell; spared and gone)
-- **Class and job.** None. Ashen Crowns cell member with a grafted grey arm.
+- **Class and job.** None. Ashen Crowns cell member with a grafted gray arm.
 - **Armor.** Thin cloth (proposed).
 - **Weapons.** None on record.
 - **Tenet.** Graft (Hush flesh; not a Tenet).

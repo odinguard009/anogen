@@ -10,7 +10,7 @@ Tuesday 3 Nov PR 112. Eden dreams of the Tutor/Landlord and a locked door with a
 hook: question | open: why Valerius knows Eden; can Eden keep timetable | debts: handkerchief still out; attendance pressure | knows: Lysette/Felix/Rowan/Clara witness Valerius recognition | first-use: none
 
 ## Ch 3 - Night Exchange
-Tue 3 Nov PR 112 (night). Eden carries out his first Thirteenth Vigil job in Solmarch: a Veil wearing the telephone exchange night supervisor lures families with copied voices. In the switchroom Eden dons **[Umra]**, opens a black opening in the board's shadow, uses **[Exa]** wings and **[Shadow Reach]**, and finishes the grey core with **[Inead]** (one gold cut; two-minute recharge). Vesk witnesses three tones, not four. Eden takes the call list naming five Hallowcrest Year 5 families; Rowan's name is circled twice and Ysolde's note says Form 13-B. A live wire cuts Eden's hand.
+Tue 3 Nov PR 112 (night). Eden carries out his first Thirteenth Vigil job in Solmarch: a Veil wearing the telephone exchange night supervisor lures families with copied voices. In the switchroom Eden dons **[Umra]**, opens a black opening in the board's shadow, uses **[Exa]** wings and **[Shadow Reach]**, and finishes the gray core with **[Inead]** (one gold cut; two-minute recharge). Vesk witnesses three tones, not four. Eden takes the call list naming five Hallowcrest Year 5 families; Rowan's name is circled twice and Ysolde's note says Form 13-B. A live wire cuts Eden's hand.
 hook: reveal | open: why are Year 5 families on the call list; what is Form 13-B; what is the fourth tone | debts: cut hand; call list taken; Vigil silence kept | knows: Vesk sees the kill and the missing fourth tone; Eden learns the Veil targeted Year 5 | first-use: Umra, Exa wings, Shadow Reach, Inead, black opening
 
 ## Ch 4 - Arms Class
@@ -18,8 +18,8 @@ Wed 4 Nov PR 112. At lunch Seraphine Aurenmark teases Eden as "the sleeper" and 
 hook: question | open: why is Eden half a second late; why does Okoru stare | debts: cut hand; Lysette's suspicion | knows: Lysette states Eden is too calm; Okoru sees the near-miss; Seraphine sees Lysette's reaction | first-use: Rill, Tesk, Liss, Sunward, Oris, Mora, Renn
 
 ## Ch 5 - Undercroft Drill
-Thu 5 Nov PR 112. In the Undercroft stone maze a drill construct has its limiter cut and its core plate doubled. Lysette fights it alone in the circle, breaking two arms and using **[Recall Step]** (step into the replayed swing's footprints to reach its blind spot) to hold it three minutes, but her heavy slugs cannot crack the doubled core. Rowan and Clara are across the maze. Eden runs from the south gate with a practice bar, wedges it into the shoulder joint using the wall timing, and jams the arm; Lysette's own earlier crack lets her slug kill the core. Grey dust is in the cracked core. Okoru says "not by feel" and stares. No Eden power shown.
-hook: reveal | open: who cut the limiter; Okoru's doubt; grey dust | debts: none | knows: Okoru doubts it was feel; Lysette says she didn't need help; Eden learns the limiter was cut | first-use: Recall Step
+Thu 5 Nov PR 112. In the Undercroft stone maze a drill construct has its limiter cut and its core plate doubled. Lysette fights it alone in the circle, breaking two arms and using **[Recall Step]** (step into the replayed swing's footprints to reach its blind spot) to hold it three minutes, but her heavy slugs cannot crack the doubled core. Rowan and Clara are across the maze. Eden runs from the south gate with a practice bar, wedges it into the shoulder joint using the wall timing, and jams the arm; Lysette's own earlier crack lets her slug kill the core. Gray dust is in the cracked core. Okoru says "not by feel" and stares. No Eden power shown.
+hook: reveal | open: who cut the limiter; Okoru's doubt; gray dust | debts: none | knows: Okoru doubts it was feel; Lysette says she didn't need help; Eden learns the limiter was cut | first-use: Recall Step
 
 ## Ch 6 - Quiet Squad
 Fri 6 Nov PR 112. Okoru forms Squad Nine as the strongest paper mix: Lysette (4), Rowan (2), Clara (3), Eden (8), Felix (19), with Lysette assigned to supervise Eden. Rowan tries to name the group after bread; Lysette refuses. Eden has been in the same year since the first year but stayed low-profile; Lysette only noticed him this week. In the chapel corridor Rowan's gold light matches a plant on a faded royal-banner fresco (house unnamed); wilted flowers revive near Clara; Rowan is easy to like. Eden quietly checks construct requisitions and finds the doubled core signed by Master Voss, who died last year.
@@ -30,11 +30,11 @@ Mon 9 Nov PR 112. Comic day: Rowan loudly offers friendship, Eden cites the roof
 hook: threat | open: what is Thornmere; why the Ember watches | debts: attendance warrant; card kept | knows: Eden recognizes Cinder and Ember from files; Ember saw the card | first-use: none
 
 ## Ch 8 - Moonlight Grading
-Mon 9 Nov PR 112 (night). Eden and Felix trace grey dust to the unlit Undercroft workshops. An Ember saboteur returns for the dust; Felix pins his coat to a tool rack with one [Nera] shot to cloth, no kill. Eden uses no power and no one sees anything. Vice-headmaster Halvard Strent, grading by moonlight because lamps give him headaches, hums a lullaby Eden's mother sang; Eden stops one foot on the stair for one verse (body data only). Strent says: "Wren. A Thornmere name. Your mother must have sung that to you too." Eden never told anyone she sang.
+Mon 9 Nov PR 112 (night). Eden and Felix trace gray dust to the unlit Undercroft workshops. An Ember saboteur returns for the dust; Felix pins his coat to a tool rack with one [Nera] shot to cloth, no kill. Eden uses no power and no one sees anything. Vice-headmaster Halvard Strent, grading by moonlight because lamps give him headaches, hums a lullaby Eden's mother sang; Eden stops one foot on the stair for one verse (body data only). Strent says: "Wren. A Thornmere name. Your mother must have sung that to you too." Eden never told anyone she sang.
 hook: question | open: how Strent knows the song and Thornmere; what the bent mark means | debts: saboteur tied; jar and clipboard taken; no proof of kill | knows: Strent knows Thornmere name and lullaby; Eden sees bent mark under Voss signature | first-use: none
 
 ## Ch 9 - Form 13-B
-Thu 12 Nov PR 112. Monthly palace debrief with Ysolde Lisle and King Theodric. Eden files a forty-page report that says nothing; Form 13-B for a construct "not technically a Veil" produces three copies. The exchange call list shows five fifth-year families, Rowan circled twice. Strent is reported as nothing to report, though Ysolde pushes. The king asks twice if Eden is eating. Ysolde slides an old sealed envelope out of sight: "Orders you haven't earned." New target: an Ember cell in the lower city moving grey dust; card says "watch the boy with the light" (Rowan).
+Thu 12 Nov PR 112. Monthly palace debrief with Ysolde Lisle and King Theodric. Eden files a forty-page report that says nothing; Form 13-B for a construct "not technically a Veil" produces three copies. The exchange call list shows five fifth-year families, Rowan circled twice. Strent is reported as nothing to report, though Ysolde pushes. The king asks twice if Eden is eating. Ysolde slides an old sealed envelope out of sight: "Orders you haven't earned." New target: an Ember cell in the lower city moving gray dust; card says "watch the boy with the light" (Rowan).
 hook: threat | open: why watch Rowan; what are the unearned orders; lower-city dust | debts: watch order; card kept | knows: Ysolde and king know Rowan is the light boy; Eden learns of Ember cell and watch order | first-use: none
 
 ## Ch 10 - Unwashed Cloth
@@ -86,7 +86,7 @@ Mon 7 Dec PR 112. Ball-invitation week. Seraphine invites Eden "as a joke, mostl
 hook: reversal | open: what the locket holds; what happened to her brother at court; why she goes | debts: none | knows: Lysette learns Eden's mother sang the lullaby; Eden learns the locket/legend connection | first-use: locket
 
 ## Ch 22 - Dye-Works
-Tue 8 Dec PR 112 (night). Vigil raid on the Ember cell in the lower-city dye-works before the Ball. Vesk wears an Ember guard's shadow with **[Mott]** and gives false orders; the disguise breaks when the real guard speaks. Eden ends the leaders one by one using Exa through shadows (**[Cold Gust]** through a vat gap, **[Shadow Reach]** across the room), sparing four refugee children who leave through the street door. A dying leader's graft shows grey veins: "You're late. The Crown already has the hall." The ledger names Rowan: "night of lights."
+Tue 8 Dec PR 112 (night). Vigil raid on the Ember cell in the lower-city dye-works before the Ball. Vesk wears an Ember guard's shadow with **[Mott]** and gives false orders; the disguise breaks when the real guard speaks. Eden ends the leaders one by one using Exa through shadows (**[Cold Gust]** through a vat gap, **[Shadow Reach]** across the room), sparing four refugee children who leave through the street door. A dying leader's graft shows gray veins: "You're late. The Crown already has the hall." The ledger names Rowan: "night of lights."
 hook: reveal | open: what the Crown has planned for the hall; who grafted the Embers | debts: ledger taken | knows: Eden learns the graft and the Crown connection; Vesk sees the cell | first-use: Mott, Cold Gust, Shadow Reach
 
 ## Ch 23 - Name Answer
@@ -114,15 +114,15 @@ Sat 19 Dec PR 112. Eden goes home alone for the holiday weekend and tells nobody
 hook: question | open: what the Duke almost said about Liora; what the bell did | debts: none | knows: Eden sees the near-reveal; Bertram says nothing | first-use: none
 
 ## Ch 29 - Father's Lake
-Mon 21 Dec PR 112. Eden and the Duke spend a morning fishing on the lake, alone. The Duke tries to talk about Liora and cannot finish; Eden does not ask him to. They sit in silence, which is love. The Duke catches a boot and insists it was a very big fish. At night the Tutor's dream: "I once set a test for a king. He failed it. Do not fail yours." The Tutor moves a new piece: a crown with no centre. Eden returns to the capital and finds Lysette's note about the warrant and the gloves.
-hook: question | open: what the crown with no centre means; what the Duke cannot say about Liora | debts: attendance warrant | knows: Eden sees his father's near-reveal; the Tutor has a new piece | first-use: none
+Mon 21 Dec PR 112. Eden and the Duke spend a morning fishing on the lake, alone. The Duke tries to talk about Liora and cannot finish; Eden does not ask him to. They sit in silence, which is love. The Duke catches a boot and insists it was a very big fish. At night the Tutor's dream: "I once set a test for a king. He failed it. Do not fail yours." The Tutor moves a new piece: a crown with no center. Eden returns to the capital and finds Lysette's note about the warrant and the gloves.
+hook: question | open: what the crown with no center means; what the Duke cannot say about Liora | debts: attendance warrant | knows: Eden sees his father's near-reveal; the Tutor has a new piece | first-use: none
 
 ## Ch 30 - Fifth Lamp
 Wed 23 Dec PR 112. Duke Argentine POV after Eden returns to school. The roadblock gang's orders were paid by someone who knew the car route; the letter misspells his name. An academy letter about Eden's absences is signed by Halvard Strent and mentions "the boy's late mother" though the Wren file lists none. The Duke "checks the fit" of his old helm in the chapel for an hour while only humming is heard; Bertram waits outside. The fifth chapel lamp goes out by itself. The Duke takes the car to the capital, telling Bertram to send word to the king if he is not back by Friday. Hook: he will go to Hallowcrest and ask Strent.
 hook: reveal | open: who paid the gang; who wrote the mother into the file; what the Duke will do | debts: none | knows: Duke learns the letter names a mother; Bertram reads the lamp as an omen | first-use: none
 
 ## Ch 31 - Winter Rotation
-Mon 4 Jan PR 113. Winter Rotation on the southern wall in Choir season: cold, grey dust, live Hushborn beyond the parapet. The squad is posted as its own unit for the first time. Wall sergeant Dorn demonstrates why guns alone fail: a mana-lock rifle misfires inside his raised aura, and a pistol ball slides off his Ward-plate shoulder. A Husk probe is handled by two real soldiers (lead sinks into grey flesh; aura blades finish it). The stores are run by a kind old school groundskeeper who hums the lullaby out of tune. An old soldier: "The ground's cold here. Like she turned her back." Hook: every bird on the battlement goes silent at once - a Choir.
+Mon 4 Jan PR 113. Winter Rotation on the southern wall in Choir season: cold, gray dust, live Hushborn beyond the parapet. The squad is posted as its own unit for the first time. Wall sergeant Dorn demonstrates why guns alone fail: a mana-lock rifle misfires inside his raised aura, and a pistol ball slides off his Ward-plate shoulder. A Husk probe is handled by two real soldiers (lead sinks into gray flesh; aura blades finish it). The stores are run by a kind old school groundskeeper who hums the lullaby out of tune. An old soldier: "The ground's cold here. Like she turned her back." Hook: every bird on the battlement goes silent at once - a Choir.
 hook: threat | open: what the Choir will do; who the humming groundskeeper is | debts: none | knows: the squad sees why guns fail alone; Eden hears the off-key lullaby | first-use: aura, the mana-lock rifle, Ward-plate
 
 ## Ch 32 - Two Silences
@@ -130,7 +130,7 @@ Tue 5 Jan PR 113. A Choir takes all sound from the wall. No spoken orders; hand 
 hook: reveal | open: what is under the wall; what the Choir wants | debts: none | knows: squad learns to trust hand signs; Eden sees Mirelle | first-use: Tavu
 
 ## Ch 33 - Royal Inspection
-Thu 7 Jan PR 113. Rest after the Choir and a royal inspection. The bellwire clatters the king's arrival. Eden must not be recognized. Lysette is cold toward him and gives him her red scarf "so I'm not stuck with your paperwork"; he wears it all winter. Eden overhears the king ask Ysolde for "the second envelope." Felix sneezes in front of the king and the king says it was the grey dust. Passing Eden, the king says only: "Cadet Wren. Your mother would have hated the cold." His mother's name is not in the Wren file.
+Thu 7 Jan PR 113. Rest after the Choir and a royal inspection. The bellwire clatters the king's arrival. Eden must not be recognized. Lysette is cold toward him and gives him her red scarf "so I'm not stuck with your paperwork"; he wears it all winter. Eden overhears the king ask Ysolde for "the second envelope." Felix sneezes in front of the king and the king says it was the gray dust. Passing Eden, the king says only: "Cadet Wren. Your mother would have hated the cold." His mother's name is not in the Wren file.
 hook: reveal | open: what is the second envelope; how the king knew Eden's mother | debts: the scarf | knows: Eden learns the king knew his mother; Lysette notices the king singled him out | first-use: none
 
 ## Ch 34 - Cistern
@@ -142,7 +142,7 @@ Mon 11 Jan PR 113. Comic. Wall rations week: frozen bread, a ration lottery, Yso
 hook: reversal | open: what happened at the northern lodge; why Lysette's hand shook | debts: none | knows: Eden knows the lodge record; Seraphine learns he knows; Lysette saw the swap | first-use: Switcheroo
 
 ## Ch 36 - Mirror Light
-Wed 13 Jan PR 113. Vesk smells a Veil in the garrison; it wears sergeant Pell, whom the soldiers like and would defend. Eden cannot be seen using Inead, so Vesk distracts the yard with a biscuit complaint while Eden angles [Inead]'s gold light off the signal mirror into the Veil's shadow, exposing it. A hard fight follows; its hand comes apart grey; it dies in true grey. On the armory duty roster Eden's line reads **[Void Heir]** and shifts as he draws on the Door; he had held his breath. Vesk says the Veil smell stays after death. A veteran spits: "Thirteenth Vigil work. Like the Hollen boy." Lysette hears. Eden tells her flatly: "PR 110 was only him." Hook: how Eden knows the Hollen affair.
+Wed 13 Jan PR 113. Vesk smells a Veil in the garrison; it wears sergeant Pell, whom the soldiers like and would defend. Eden cannot be seen using Inead, so Vesk distracts the yard with a biscuit complaint while Eden angles [Inead]'s gold light off the signal mirror into the Veil's shadow, exposing it. A hard fight follows; its hand comes apart gray; it dies in true gray. On the armory duty roster Eden's line reads **[Void Heir]** and shifts as he draws on the Door; he had held his breath. Vesk says the Veil smell stays after death. A veteran spits: "Thirteenth Vigil work. Like the Hollen boy." Lysette hears. Eden tells her flatly: "PR 110 was only him." Hook: how Eden knows the Hollen affair.
 hook: reveal | open: what is the Hollen affair of PR 110; how Eden knows; why Lysette heard | debts: none | knows: Lysette hears the Vigil link; Eden knows more than he says | first-use: mirror-light tactic
 
 ## Ch 37 - Confirm Mark
@@ -162,7 +162,7 @@ Mon 18 Jan PR 113 (midnight). Ysolde POV. She reads Eden's short report on the P
 hook: threat | open: what happened to Wendell; what is in the second envelope; why the groundskeeper's boots are missing | debts: socks | knows: Ysolde connects Strent's lullaby to Liora; the Duke's suspicion is confirmed | first-use: none
 
 ## Ch 41 - Under The Camp
-Tue 19-Thu 21 Jan PR 113. Three nights scouting the Mawgate route with Vesk. Eden sleeps in camp by day under Lysette's eyes and hunts under the wall by night. He maps the living tunnel's mouth beneath the camp and lays oil lines days ahead. Signs of grafted humans in the tunnel (twenty-three scratch marks). Eden and camp guards wear sealed ward-plate gloves and hoods; a conscript's unsealed cuff rots grey from one drop of Husk blood (why armor seals exist). Deep in the grey his reading card goes blank for one heartbeat, as though someone looked away. Vesk snores so loudly the camp dog moves to another tent. Hook: a hobnailed groundskeeper's boot print in the grey tunnel.
+Tue 19-Thu 21 Jan PR 113. Three nights scouting the Mawgate route with Vesk. Eden sleeps in camp by day under Lysette's eyes and hunts under the wall by night. He maps the living tunnel's mouth beneath the camp and lays oil lines days ahead. Signs of grafted humans in the tunnel (twenty-three scratch marks). Eden and camp guards wear sealed ward-plate gloves and hoods; a conscript's unsealed cuff rots gray from one drop of Husk blood (why armor seals exist). Deep in the gray his reading card goes blank for one heartbeat, as though someone looked away. Vesk snores so loudly the camp dog moves to another tent. Hook: a hobnailed groundskeeper's boot print in the gray tunnel.
 hook: question | open: is the groundskeeper involved; what looked away from the reading | debts: none | knows: Eden sees grafted traffic and the boot print | first-use: sealed ward-plate gear
 
 ## Ch 42 - Roll Call
@@ -186,16 +186,16 @@ Wed 27 Jan PR 113. During the Mawgate breach, Eden uses a moving supply truck's 
 hook: threat | open: can Clara save the conscript boy; will Felix confront Eden; can the camp hold the breach | debts: Felix sees Eden's black opening | knows: Felix sees Eden's door; Valerius arrives to the burning camp; squad sees Ithe and Wyl | first-use: Ithe, Wyl
 
 ## Ch 47 - Three Knocks
-Wed 27 Jan PR 113. Clara jumps the fire line to save a conscript boy, takes a Husk rake across her side, and forces enough healing to stop the grey from taking the arm before collapsing into Rowan. Eden returns to the burning barracks for the people still inside. With no way to hold the door and reach Perrin at once, Eden teaches Felix the three-knock loan and Felix receives **[Thessa]**, hearing the shield answer his name. Felix goes into the smoke, shields Perrin and another cadet out, and kills the Husks in the corridor with [Nera] and the borrowed shield. He gives Eden back the question but keeps the shield for now and asks only what to do.
-hook: threat | open: can Clara survive the grey wound; how long Felix can hold Thessa; who is still trapped; can the camp hold the breach | debts: Thessa loaned to Felix | knows: Felix hears Thessa answer his name and sees Eden knows the shield; Rowan and Eden know Clara's wound is grey-touched | first-use: Thessa (Felix use)
+Wed 27 Jan PR 113. Clara jumps the fire line to save a conscript boy, takes a Husk rake across her side, and forces enough healing to stop the gray from taking the arm before collapsing into Rowan. Eden returns to the burning barracks for the people still inside. With no way to hold the door and reach Perrin at once, Eden teaches Felix the three-knock loan and Felix receives **[Thessa]**, hearing the shield answer his name. Felix goes into the smoke, shields Perrin and another cadet out, and kills the Husks in the corridor with [Nera] and the borrowed shield. He gives Eden back the question but keeps the shield for now and asks only what to do.
+hook: threat | open: can Clara survive the gray wound; how long Felix can hold Thessa; who is still trapped; can the camp hold the breach | debts: Thessa loaned to Felix | knows: Felix hears Thessa answer his name and sees Eden knows the shield; Rowan and Eden know Clara's wound is gray-touched | first-use: Thessa (Felix use)
 
 ## Ch 48 - Night Seam
-Thu 28 Jan PR 113. At midnight the camp floor splits open and six hundred Husks pour up into four thousand sleepers; the whole camp forms one broken line in fire and snow. Eden holds the circle's east lane, using burning tent shadows as hidden black openings to drop Husks out of the line while the squad and soldiers fight to hold the step. Desmond Harrow, a grafted Ashen Crown, kills with **[Grask]** and hunts "the Wren boy" as the grey spreads on his own arm. Eden fights Harrow through the burning yard while Master Halvard Strent calmly directs soldiers as if on schedule. Harrow ends the exchange by taking a conscript boy by the throat in plain view.
+Thu 28 Jan PR 113. At midnight the camp floor splits open and six hundred Husks pour up into four thousand sleepers; the whole camp forms one broken line in fire and snow. Eden holds the circle's east lane, using burning tent shadows as hidden black openings to drop Husks out of the line while the squad and soldiers fight to hold the step. Desmond Harrow, a grafted Ashen Crown, kills with **[Grask]** and hunts "the Wren boy" as the gray spreads on his own arm. Eden fights Harrow through the burning yard while Master Halvard Strent calmly directs soldiers as if on schedule. Harrow ends the exchange by taking a conscript boy by the throat in plain view.
 hook: threat | open: can Eden save the hostage without exposing himself; what Strent is doing; can the line hold; Harrow's knife at the boy | debts: none | knows: Eden sees Strent directing calmly during the breach; Harrow names Eden as the door-walker | first-use: Grask
 
 ## Ch 49 - White Line
-Thu 28 Jan PR 113. Harrow holds the conscript boy hostage and dares Eden to wake as [Void Heir]; nothing answers. Eden steps in with only a look that stops the knife for a breath, then draws [Inead], takes off his left glove, and fights Harrow through smoke and snow. In lantern light he sees the seam under the graft and drives **[Seam Cut]** into it. Harrow dies in grey dust, saying the mother stopped reading him and sending the Tailor's regards to "Liora's boy". Lysette's Witness replay shows white light where Eden stood and the grey dust hangs still for one breath; she says nothing. The squad closes the line and quiets the seam.
-hook: reveal | open: what Lysette will do about the replay; what Harrow meant by Liora's boy; is the Mawgate truly closed; Clara's grey wound | debts: Felix shields Eden from attention | knows: Felix saw Eden stop the knife and keeps silent; Lysette saw white light in replay; Eden hears Harrow name Liora's boy | first-use: Seam Cut
+Thu 28 Jan PR 113. Harrow holds the conscript boy hostage and dares Eden to wake as [Void Heir]; nothing answers. Eden steps in with only a look that stops the knife for a breath, then draws [Inead], takes off his left glove, and fights Harrow through smoke and snow. In lantern light he sees the seam under the graft and drives **[Seam Cut]** into it. Harrow dies in gray dust, saying the mother stopped reading him and sending the Tailor's regards to "Liora's boy". Lysette's Witness replay shows white light where Eden stood and the gray dust hangs still for one breath; she says nothing. The squad closes the line and quiets the seam.
+hook: reveal | open: what Lysette will do about the replay; what Harrow meant by Liora's boy; is the Mawgate truly closed; Clara's gray wound | debts: Felix shields Eden from attention | knows: Felix saw Eden stop the knife and keeps silent; Lysette saw white light in replay; Eden hears Harrow name Liora's boy | first-use: Seam Cut
 
 ## Ch 50 - Count
 Fri 29 Jan PR 113. Morning after the Mawgate breach, Eden counts the living: Clara, Perrin, the conscript boy, and the squad all survived, though the camp took heavy losses. With Vesk, Lysette, Felix, and warded soldiers, Eden goes back into the tunnel and helps close the Mawgate mouth with mana charges. The camp count is recorded and the groundskeeper Veil is blamed as mastermind. Felix gives Eden bread, admits he saw Harrow's hand stop, and says he does not need answers to hold a line. Lysette asks why Eden took his glove off and leaves when he asks if it looked like light; Eden is left afraid of being seen and unable to ignore Harrow's words about Liora's boy.
@@ -206,7 +206,7 @@ Mon 8 Feb PR 113. The squad returns to Estervale after the wall. Eden reports Ha
 hook: question | open: who is behind the cheap stone offer; will Lysette speak about the replay; what Tailor meant by Liora's boy | debts: none | knows: Ysolde hears Harrow's message; Lysette links the stone-offer stamp to camp supply slips | first-use: none
 
 ## Ch 52 - Cheap Stone
-Tue 9 Feb PR 113. Eden watches a lamp-stone delivery truck enter the academy and sees a grey seam under the tarp; Okoru warns cheap stones crack and burn. Rowan gets the delivery log, and Eden, Felix, and Okoru find grey dust left by the unloaded crates. A leaflet cadet repeats the firm's line, "always wants one more." Eden and Felix trace the dock office and recover a torn slip showing the same firm sent stones to the south wall camp; Lysette takes the slip and adds it to her notes.
+Tue 9 Feb PR 113. Eden watches a lamp-stone delivery truck enter the academy and sees a gray seam under the tarp; Okoru warns cheap stones crack and burn. Rowan gets the delivery log, and Eden, Felix, and Okoru find gray dust left by the unloaded crates. A leaflet cadet repeats the firm's line, "always wants one more." Eden and Felix trace the dock office and recover a torn slip showing the same firm sent stones to the south wall camp; Lysette takes the slip and adds it to her notes.
 hook: reveal | open: why the same firm supplied camp and school; what "one more" means; are the stones unstable | debts: none | knows: Lysette confirms the stamp matches camp supply slips; Eden and Felix find the south wall camp line on the slip | first-use: none
 
 ## Ch 53 - Normal Days
@@ -218,11 +218,11 @@ Fri 12 Feb PR 113. In a palace council room, Valerius hears Archduke Halberg and
 hook: threat | open: what Halberg plans for Founders' Day; what Lanternhouse is doing with stones; will Valerius keep digging | debts: none | knows: Valerius learns Lanternhouse donors/stone contracts sit in the war budget; Valerius presses Eden about hiding | first-use: none
 
 ## Ch 55 - Bright Room
-Sat 13 Feb PR 113. Eden and Felix visit the Lanternhouse showroom to compare suppliers. Kell charms customers with cheap bright stones, but Eden sees a grey seam inside a display stone for one breath. Kell offers Eden a job and says he always wants one more; Eden refuses in six words. Kell writes Wren on a card before they leave. Back at school, Lysette records the signs and warns Eden not to go back.
-hook: reveal | open: how Kell knows Eden's name; how deep the stone problem goes; what Lanternhouse is really selling | debts: none | knows: Kell knows Eden's name; Eden/Felix/Lysette/Okoru know the showroom stone showed a grey seam | first-use: none
+Sat 13 Feb PR 113. Eden and Felix visit the Lanternhouse showroom to compare suppliers. Kell charms customers with cheap bright stones, but Eden sees a gray seam inside a display stone for one breath. Kell offers Eden a job and says he always wants one more; Eden refuses in six words. Kell writes Wren on a card before they leave. Back at school, Lysette records the signs and warns Eden not to go back.
+hook: reveal | open: how Kell knows Eden's name; how deep the stone problem goes; what Lanternhouse is really selling | debts: none | knows: Kell knows Eden's name; Eden/Felix/Lysette/Okoru know the showroom stone showed a gray seam | first-use: none
 
 ## Ch 56 - Four Minutes
-Sun 14 Feb PR 113. On a covert Vigil job in the lamp-house district, Eden enters a back room where a Veil night clerk in a school blazer sells grey-seamed stones to an Ember terrorist. After a close fight, Eden kills the Veil, Vesk disables the terrorist, and Eden takes the ledger. The ledger shows a Rowan entry dated to the Silver Lists opening night; the watch bell gives three tones, not four.
+Sun 14 Feb PR 113. On a covert Vigil job in the lamp-house district, Eden enters a back room where a Veil night clerk in a school blazer sells gray-seamed stones to an Ember terrorist. After a close fight, Eden kills the Veil, Vesk disables the terrorist, and Eden takes the ledger. The ledger shows a Rowan entry dated to the Silver Lists opening night; the watch bell gives three tones, not four.
 hook: question | open: why Rowan's name is in the ledger; what the Silver Lists date means; who marked the half-sun line | debts: none | knows: Eden and Vesk recover the ledger; Rowan name tied to Silver Lists opening date | first-use: none
 
 ## Ch 57 - Four Notes
@@ -234,7 +234,7 @@ Wed 3 Mar PR 113. Eden turns nineteen quietly. Felix gives him a pie with a Veil
 hook: threat | open: Kell's stones entering academy supply; who will notice the seam | debts: none | knows: Eden shares a partial truth with Lysette; Kell shipment reaches docks | first-use: none
 
 ## Ch 59 - False Bottom
-Thu 4 Mar PR 113. Eden, Vesk, and Mirelle watch a Lanternhouse barge at the docks and confirm grey-seamed stones, a grafted dock worker, and Hush smell. Felix uses [Trail] to detect a false bottom in the front crate stack; Eden marks the route and crate. At school, the Silver Lists tournament board includes a masked "Wren" entry, tying back to the ledger date.
+Thu 4 Mar PR 113. Eden, Vesk, and Mirelle watch a Lanternhouse barge at the docks and confirm gray-seamed stones, a grafted dock worker, and Hush smell. Felix uses [Trail] to detect a false bottom in the front crate stack; Eden marks the route and crate. At school, the Silver Lists tournament board includes a masked "Wren" entry, tying back to the ledger date.
 hook: question | open: who entered masked Wren; what is hidden in false bottom; Hush link to stones | debts: none | knows: Eden team confirms bad stones/false bottom/Hush trace; masked Wren appears on tournament list | first-use: [Trail]
 
 ## Ch 60 - Banner Shadows
@@ -314,11 +314,11 @@ hook: reversal | open: Eden vs Valerius duel; masked Wren threat still unresolve
 - Captain Hollen (Lysette's mother) leads police through the front as the side is also searched, forcing Eden and Felix to stay hidden.
 
 ## Ch 71 Two Raids
-- hook: A dead runner/watchman is found with a grey seam inside his arm.
+- hook: A dead runner/watchman is found with a gray seam inside his arm.
 - Police raid Kell warehouse from front while Eden/Felix hide in alley with stolen crates.
 - Eden slips back inside through [Shadow Step] threshold, hides under cellar stair as police search, and avoids the bursting crate that burns a clerk's hand.
 - Felix uses [Long Trail] (first use) to mark the fleeing watchman; the arrow follows around the corner and pins him.
-- Eden steals more evidence and escapes unseen; the captured watchman dies and reveals a grey seam inside his arm.
+- Eden steals more evidence and escapes unseen; the captured watchman dies and reveals a gray seam inside his arm.
 
 ## Ch 72 Cold Seam
 - hook: Kell's stamp is on the crate.
@@ -351,7 +351,7 @@ hook: reversal | open: Eden vs Valerius duel; masked Wren threat still unresolve
 ## Ch 76 Sat-On Bread
 - hook: The barge carries a parade banner.
 - Eden and Felix watch the Solmarch barge at the docks and spot a Veil watcher among the workers.
-- The captain sells Eden a sat-on loaf as a roof tax; heat makes grey sweat leak from the barge canvas.
+- The captain sells Eden a sat-on loaf as a roof tax; heat makes gray sweat leak from the barge canvas.
 - At night they see crew load/shift cargo: twelve crates and one false bottom in the hold.
 - The barge leaves for Solmarch carrying a rolled Founders' Day parade banner.
 
@@ -364,7 +364,7 @@ hook: reversal | open: Eden vs Valerius duel; masked Wren threat still unresolve
 
 ## Ch 78 Empty Bracket
 - hook: Hald opens a Lanternhouse safe with one shot.
-- A cracked mana stone in the school cellar sweats grey and threatens to ignite near wool socks.
+- A cracked mana stone in the school cellar sweats gray and threatens to ignite near wool socks.
 - Eden, Rowan, and Felix struggle to control the stone; Eden uses [Shadow Step] through a barrel shadow to remove it.
 - A guard falls on the stairs; Clara uses [Green Cradle] (first use) to cradle and stabilize him for healing.
 - The school blames the Thirteenth after the grounds man finds an empty bracket; news arrives of a Lanternhouse safe opened by one shot.

@@ -11,7 +11,7 @@ He did it slowly. He did it like the line mattered more than the door.
 Two more guards held the rope line that kept students back from the yard. Another stood by the posted notice board with a hammer and nails in his belt.
 
 The lake behind them looked ordinary.
-Grey water. Low wind. A few birds on the far bank.
+Gray water. Low wind. A few birds on the far bank.
 
 It did not look like a place that needed a prince.
 
@@ -95,7 +95,7 @@ By tomorrow it would have a hero in it.
 Eden hated that part most.
 
 He had seen what stories left out.
-They left out the grey dust. They left out the child's cough in the dark. They left out the waiting in the cold.
+They left out the gray dust. They left out the child's cough in the dark. They left out the waiting in the cold.
 
 Eden watched the students behind the rope.
 Some looked annoyed.
@@ -145,11 +145,11 @@ The words were quiet.
 
 The air changed.
 
-A grey wall of air stood on the chalk for one breath.
+A gray wall of air stood on the chalk for one breath.
 
 Eden saw it.
 
-Not smoke. Not light. A flat grey wall, the height of a man, standing where the chalk was.
+Not smoke. Not light. A flat gray wall, the height of a man, standing where the chalk was.
 
 It was there. Then it was gone.
 
@@ -207,7 +207,7 @@ Eden did not move.
 
 Eden looked past him at the chalk line.
 
-He could still see where the grey wall had stood.
+He could still see where the gray wall had stood.
 
 He could still hear the one breath.
 
@@ -280,7 +280,7 @@ He was counting something.
 
 Eden thought of the threshold.
 The black opening.
-The Veil turning to grey dust.
+The Veil turning to gray dust.
 
 He thought of the shadow watcher in the dark.
 
@@ -387,7 +387,7 @@ It was only chalk.
 
 Eden knew better now.
 
-He looked at the place where the grey wall had stood.
+He looked at the place where the gray wall had stood.
 
 A breath.
 A line.
@@ -425,7 +425,7 @@ Ysolde gave her a look.
 
 Lysette nodded.
 
-"For one breath," she said. "Grey. Flat. Right on the line."
+"For one breath," she said. "Gray. Flat. Right on the line."
 
 She said it like a report.
 Even so, her hand tightened on the folder.

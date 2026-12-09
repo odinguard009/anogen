@@ -23,15 +23,15 @@ Marked [owner] = Odin said it. Marked [design] = the AI proposed it to fit an ow
 - **The Hush** is the place: the starving dimension below the Void that the invasion comes from.
 - **Hushborn** is the main name of every creature that comes out of the Hush. Say "Hushborn" first, then the kind.
 - The kinds, each with ONE fixed word:
-  - **Husk**: a grey, mindless swarmer, the size of a dog or a horse.
-  - **Stalker**: a thin grey ambusher that lies flat on stone.
+  - **Husk**: a gray, mindless swarmer, the size of a dog or a horse.
+  - **Stalker**: a thin gray ambusher that lies flat on stone.
   - **Choir**: a swollen one that takes all sound from a place.
   - **Veil**: a Hushborn that drinks a person's shadow and wears their face and voice. Sentence at first use: "A Veil is a Hushborn that wears a dead person's face."
   - **Hierarch**: a Hushborn general with a human mind.
   - **Mawgate**: not a creature but a living tunnel that lets Hushborn come up under a camp.
-- **The Pale** is the dead grey land that the Hush has eaten (about 30% now). It is a place, never a creature.
-- **Grey dust** is what a dead Hushborn or a Veil's victim turns into. Never write "ash" for it.
-- "Grey" is only a colour word. It is never the name of a monster, a land or a person.
+- **The Pale** is the dead gray land that the Hush has eaten (about 30% now). It is a place, never a creature.
+- **Gray dust** is what a dead Hushborn or a Veil's victim turns into. Never write "ash" for it.
+- "Gray" is only a color word. It is never the name of a monster, a land or a person.
 - **Ashen Crowns** is a HUMAN terror group. The word "ash" means nothing else in the story.
 - Plain sentence at first use of every kind: what you see, in one sentence (see bible/creatures.md).
 
@@ -66,10 +66,10 @@ The old fantasy name (left) is retired. Use the plain name (right). The reader s
 | Knight order | Posted in (state body) | Ministry (or Household Office) |
 |---|---|---|
 | Order of the Throne | Royal Guard | Household Office (the king's own, not a ministry) |
-| Order of the Tower | Wall Army | Ministry of Defence |
-| Order of the Gull | Navy | Ministry of Defence |
-| Order of the Thorn | Rangers | Ministry of Defence |
-| Order of the Griffon | Air Cavalry | Ministry of Defence (flight-spirit knights; griffon is emblem/common form, not required species) |
+| Order of the Tower | Wall Army | Ministry of Defense |
+| Order of the Gull | Navy | Ministry of Defense |
+| Order of the Thorn | Rangers | Ministry of Defense |
+| Order of the Griffon | Air Cavalry | Ministry of Defense (flight-spirit knights; griffon is emblem/common form, not required species) |
 | Order of the Balance | Crown Police | Ministry of the Interior and Justice |
 | Order of the Lamp | Medical Corps | Ministry of Health |
 | Order of the Hearth | Supply Corps | Ministry of Finance and Supply |
@@ -84,8 +84,8 @@ The old fantasy name (left) is retired. Use the plain name (right). The reader s
 
 ## 5. Places and houses [owner]
 - Planet Elysmar > continent Halveren > kingdom **Verandel** > capital **Solmarch** > districts (Crown Quarter, Bell Lane) > the Hallowcrest Royal Academy.
-- **Solmarch is inside Verandel, far from the southern border wall.** It is not on the Greyland edge. The Pale and the Southern Wall are far south; pressure reaches the capital through reports, refugees, politics, troops, and supply, not by physical proximity.
-- **Silverfell** is a PLACE: the grey-stone palace on a lake two days north of Solmarch, where the Argentine family lives. It is never a family name and never replaces the family name.
+- **Solmarch is inside Verandel, far from the southern border wall.** It is not on the Grayland edge. The Pale and the Southern Wall are far south; pressure reaches the capital through reports, refugees, politics, troops, and supply, not by physical proximity.
+- **Silverfell** is a PLACE: the gray-stone palace on a lake two days north of Solmarch, where the Argentine family lives. It is never a family name and never replaces the family name.
 - **Argentine** is ONLY the family: Duke Aldous Argentine, Eden Aster Argentine. Write "Duke Argentine" or "the Duke", never "Duke of Silverfell".
 - First use of a place in a chapter: its kind in plain words ("the palace of Silverfell", "the kingdom of Verandel").
 
@@ -113,7 +113,7 @@ Narration uses the plain word everyone knows. A story label is only a NAME, said
 | Hushborn general | general | Hierarch |
 | living tunnel | tunnel | Mawgate |
 | the dream voice | the voice | the Landlord (Eden's joke name; say "the voice Eden calls the Landlord" first) |
-| the dead grey land | the Pale (explain once: the dead grey land) | |
+| the dead gray land | the Pale (explain once: the dead gray land) | |
 | secret report form | secret report | Form 13-B |
 | a student team | group | Squad Nine |
 `tools/world_check.py` (key `plain_first` in world-lock.json) reports a chapter that uses a label more often than its plain word (ERROR from ch 251). Add a row here AND in the json whenever a new label appears; the glossary stays in step.
@@ -163,7 +163,7 @@ Rules: Pillars are Void shadow commanders, not humans. They may command lesser V
 
 ## 15. Solar system and world frame [owner direction 2026-12-06]
 - **1 sun** (name: **Solis**).
-- **2 moons**: **Aurel** (pale silver, larger) and **Nox** (smaller, darker grey).
+- **2 moons**: **Aurel** (pale silver, larger) and **Nox** (smaller, darker gray).
 - **7 planets orbit Solis** including Elysmar. Proposed names (design): **Cinderis**, **Verran**, **Elysmar**, **Kharos**, **Thalme**, **Orvane**, **Yser**.
 - Use sparingly in-story; only when natural (calendar, navigation, myth, astronomy class).
 
@@ -178,9 +178,9 @@ Rules: Pillars are Void shadow commanders, not humans. They may command lesser V
 - **Daily-life rule:** magic is not casual spell spam. Civilian mana use is mostly device-based and regulated (licenses/permits for weapons, flight, high-output cores, restricted zones).
 - **Overuse/cost:** active mana use causes fatigue, tremor, nosebleed, numbness, core chill/burn, or blackout. Pushing past safe limit risks injury/death.
 - **Air mana disaster:** mana turbulence/mana disaster destabilizes aircraft under 30 tons (section 2).
-- **Sea mana disasters:** *Mana Shear* (deep-sea mana currents tear weak mana constructs), *Grey Tide* (Pale-adjacent fog that scrambles mana sense/compass/radio), *Undersea Vein Quake* (opens faults/Mawgates near shelves and straits).
-- **Land mana disasters:** *Pale Dead Zone* (mana-silent grey land; devices weaken/fail), *Vein Quake*, *Sinkwell* (collapsed mana well), *Ash/Grey Drift* (Hush-tainted dust from south).
-- **Hushborn at sea:** they can emerge from coastal/undersea Mawgates or follow grey tides into shallows. Deep open water is not a stable mass-invasion route (pressure + mana shear disrupt many forms), but coasts, straits, harbors, and ships are vulnerable. Tide-adapted Hushborn exist (sea-form variants) and attack hulls/ports.
+- **Sea mana disasters:** *Mana Shear* (deep-sea mana currents tear weak mana constructs), *Gray Tide* (Pale-adjacent fog that scrambles mana sense/compass/radio), *Undersea Vein Quake* (opens faults/Mawgates near shelves and straits).
+- **Land mana disasters:** *Pale Dead Zone* (mana-silent gray land; devices weaken/fail), *Vein Quake*, *Sinkwell* (collapsed mana well), *Ash/Gray Drift* (Hush-tainted dust from south).
+- **Hushborn at sea:** they can emerge from coastal/undersea Mawgates or follow gray tides into shallows. Deep open water is not a stable mass-invasion route (pressure + mana shear disrupt many forms), but coasts, straits, harbors, and ships are vulnerable. Tide-adapted Hushborn exist (sea-form variants) and attack hulls/ports.
 - **Reasoning rule for scenes:** every unusual magic/tech outcome needs a source (core, mana stone, vein, device), a limit (range/time/cost), and a local condition (weather, ward, Pale, sea shear, turbulence).
 
 ## 18. Language and culture (owner 2026-12-06)
@@ -227,7 +227,7 @@ Purpose: every breach in the story must name its vector, the normal check it pas
 2. **Staff and contractors.** Teachers are vetted through the Crown Register. Canteen staff, kitchen hands, groundskeepers, lamp-house crew and supplier drivers are hired through named suppliers and vetted by the Crown Police at hire, once a year after that.
 3. **Undercroft and drains.** The old Undercroft connects to the lower-city drains. Any breach there is reported to the Crown Police, the drain is sealed with a Crown Police lock, and the key is kept by the school head. Opening the seal needs two signatures: the school head (or the vice-head signing for him) and a Crown Police sergeant. The seal is checked against the Crown Register's copy each time.
 4. **Deaths on school grounds.** A death on school grounds is recorded by the Crown Police (a sergeant signs), with a copy to the school head. The Committee records attendance and witnesses; it does not investigate.
-5. **Royal events (the Ball).** Guests on a printed list, checked at the gate. Bags and coats searched at the door. All kitchen supplies counted and searched on the day. Royal Guard posts on every atrium door. The service shaft to the glass roof has a Crown Police constable on it, relieved only by a written order that the Crown Register checks by stamp. The Ball is not cancelled because cancelling it in public would tell the Ashen that the school is afraid; the king and Ysolde decide to double the guard and keep it open (log: owner choice).
+5. **Royal events (the Ball).** Guests on a printed list, checked at the gate. Bags and coats searched at the door. All kitchen supplies counted and searched on the day. Royal Guard posts on every atrium door. The service shaft to the glass roof has a Crown Police constable on it, relieved only by a written order that the Crown Register checks by stamp. The Ball is not canceled because canceling it in public would tell the Ashen that the school is afraid; the king and Ysolde decide to double the guard and keep it open (log: owner choice).
 
 ### 21c. Solmarch (capital)
 1. Crown Police patrols in every district, checkpoints on the river road and at each veinline station.
@@ -249,7 +249,7 @@ Purpose: every breach in the story must name its vector, the normal check it pas
 | 24 | service shaft up from the drain | the drain seal reopened on Strent's routine second signature and a forged relief order for the shaft constable | drain seal two-signature rule (21b.3); shaft constable order checked by stamp (21b.5) | the order's stamp was copied; the second signature was routine | the shaft is held by a constable in the crowd; seal re-checked after the Ball |
 | 25 | atrium siege, Ilsabet Rorke | a grafted Crown of Kaldmark and grafted Embers inside the Ball | Royal Guard posts on every atrium door (21b.5) | the posts were pulled to the kitchen fire by the forged order | posts restored; the Ball goes on under a double guard |
 | 24-25 | Ashen seize the atrium at the Ball | a second kitchen fire set by a canteen hand hired before the search rule (the first bomb was ch 19); a forged relief order, stamped from a copied Crown Register form, pulls the shaft constable away; the drain seal is reopened on Strent's signature (vice-head for the school head) and a forged sergeant's | gate invitation list, bag search, Royal Guard posts, the shaft constable | the forged order passed the stamp check because the copy was a true form; the drain seal's second signature was forged | forms are numbered and checked by the Crown Register's book, not by stamp only; shaft post manned by a sergeant from then on |
-| 28 | a grey-coat passenger follows the Argentine heir on the veinline north | a Ball guest card with a Year 5 name crossed out (the ch 18 leak) | household escort | Eden stood the escort down to keep his secret; the Committee copy listed the route | Eden loses the follower at Halewick; route changed; escort restored; Duke's order (log) |
+| 28 | a gray-coat passenger follows the Argentine heir on the veinline north | a Ball guest card with a Year 5 name crossed out (the ch 18 leak) | household escort | Eden stood the escort down to keep his secret; the Committee copy listed the route | Eden loses the follower at Halewick; route changed; escort restored; Duke's order (log) |
 | 36 | Veil in the Wall garrison | a face the garrison trusts | sergeant's face | native Veil mechanism (21a) | Vigil takes it; garrison checks supplies not faces |
 | 40-41 | groundskeeper's boots missing; tunnel mouth found | the Veil holds the Supply Corps store at the Wall camp (a contract groundskeeper keeps it) | Wall Army store check | the store was kept by the Veil's man | store moved under the camp commander's seal; soldiers from another unit issue the watch oil and seal hoods; the Wall is Wall Army ground (Order of the Tower), not Crown Police ground |
 | 45-48 | Mawgate opens under the camp | a Veil's death is the lock | watch on the mouth (41) | watch was the Veil's own groundskeeper | Vigil takes the Veil; watch changed to soldiers from another unit |
@@ -273,19 +273,19 @@ The world-lock name is **Felix Ashgrove** (characters.md and the chapters). "Fel
 - Scope: for ninety days, Crown Police may hold and question any person named in a sealed Form 13-B without a warrant, and may search a site where a Veil or graft is reported. Ordinary citizens keep their warrant rights. The power does not apply to Hallowcrest's own students or staff without a Committee notice.
 - The emergency powers override 21c.3 only inside that scope and only for ninety days.
 
-### 10b. Armour before any Hushborn fight (owner order 2026-12-08, permanent canon)
-- Eden puts on his armour (**[Umra]**, or the armour of the fight) before every fight with a Hushborn or a Veil. He does not fight in plain clothes against them.
-- Reasons, both canon: (1) the armour hides his face and his person from a Veil, so a Veil cannot read or name him; (2) the armour takes the Veil's side effects (the cold, the grey breath, the voices) before they reach his body.
-- On the page, the armour comes first: the call and the flash happen before the first Veil or Hushborn is touched. A fight that starts in plain clothes is a rewrite error.
+### 10b. Armor before any Hushborn fight (owner order 2026-12-08, permanent canon)
+- Eden puts on his armor (**[Umra]**, or the armor of the fight) before every fight with a Hushborn or a Veil. He does not fight in plain clothes against them.
+- Reasons, both canon: (1) the armor hides his face and his person from a Veil, so a Veil cannot read or name him; (2) the armor takes the Veil's side effects (the cold, the gray breath, the voices) before they reach his body.
+- On the page, the armor comes first: the call and the flash happen before the first Veil or Hushborn is touched. A fight that starts in plain clothes is a rewrite error.
 
 ### 10c. Protection against Hushborn and ash blight (owner order 2026-12-08, permanent canon)
-- Every fighter who fights a Hushborn (Husk, Stalker, Choir, Hierarch, Mawgate spawn) wears armour or sealed protective gear: ward-plate gloves, hood and seals (equipment.md). No one fights them in plain cloth, including the Crowns, the Assembly guard and the Wall Army.
-- The disease caused by the grey dust and the Hushborn's touch is named **ash blight** on the page. A cuff or wound touched by a Hushborn's grey, unsealed, begins ash blight; it greys the flesh from the edge inward.
-- Eden's armour is also protection against Veils (10b). Other fighters use sealed gear, not Eden's armour.
+- Every fighter who fights a Hushborn (Husk, Stalker, Choir, Hierarch, Mawgate spawn) wears armor or sealed protective gear: ward-plate gloves, hood and seals (equipment.md). No one fights them in plain cloth, including the Crowns, the Assembly guard and the Wall Army.
+- The disease caused by the gray dust and the Hushborn's touch is named **ash blight** on the page. A cuff or wound touched by a Hushborn's gray, unsealed, begins ash blight; it grays the flesh from the edge inward.
+- Eden's armor is also protection against Veils (10b). Other fighters use sealed gear, not Eden's armor.
 - An unsealed fighter who is touched is pulled back and sealed at once; the story treats the sealing as a plain rule, not a miracle.
 
 ### 22. English spelling and style preference (owner order 2026-12-09)
-- Use US English by default for prose spelling, punctuation, and common terms (color, gray, center, traveling, honor, practice/license as US usage, double quotes as already used).
-- If a US term conflicts with an existing canon label/name, keep the canon label/name exactly (character names, place names, titles, established in-world terms like "grey dust" remain canon unless explicitly changed by owner).
-- When a term has no clear US equivalent in this world, keep the existing canon term and be consistent.
-- Conversion plan: apply US English to new chapters immediately; convert existing chapters in controlled batches (arc-by-arc) with gate/validate checks and release-note updates, without changing canon names or meaning.
+- Use US English by default for prose spelling, punctuation, and common terms (color, gray, center, traveling, honor, defense, practice as US usage, double quotes as already used).
+- Convert existing and new novel prose to US English consistently, including formerly UK spellings (grey -> gray, colour -> color, armour -> armor, centre -> center, cancelled -> canceled).
+- If a US term conflicts with a proper name/title that must remain unchanged, keep that proper name/title exact; otherwise prefer US spelling.
+- After conversion, run validation/gates on affected chapters and rebuild/re-upload corrected release assets with a correction note.

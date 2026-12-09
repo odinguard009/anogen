@@ -66,4 +66,4 @@ The old chapters 1-250 are archived and are not canon; only chapter 1 exists as 
 ## Outline rule for arcs 4-18 (block outlines)
 Every block of five chapters carries one romance stage for each active pair in the block ("romance: E3 (Eden-Lysette, scarf)") and one comedy beat, so the plan survives the expansion into chapter lines.
 
-Plan notes carried over: (1) the Lysette passage at ch 119 must not enter Eden's feelings (RR7): the camera shows her hand move to her coat and he does not explain it; (2) in ch 10 Lysette's irritation is at the rumour about the lake, not at Seraphine or Eden, so it does not read as jealousy over Eden (L0).
+Plan notes carried over: (1) the Lysette passage at ch 119 must not enter Eden's feelings (RR7): the camera shows her hand move to her coat and he does not explain it; (2) in ch 10 Lysette's irritation is at the rumor about the lake, not at Seraphine or Eden, so it does not read as jealousy over Eden (L0).

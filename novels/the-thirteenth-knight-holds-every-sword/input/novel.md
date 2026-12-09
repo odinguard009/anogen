@@ -24,7 +24,7 @@ Comparisons only when easy (A2) and visible, at most 10% of the sentences of a c
 Close third person with Eden flat: the camera never enters his feelings; others show feelings with clear tells; a short plain narrator remark is allowed. Name labels **[Name]** at first use and when spoken. Dates and graduation (chapter 200) follow `input/bible/timeline.md`, which wins. A chapter from another character's view about once every 8-10 chapters.
 
 ## N7. Audience and reading level (owner order 2026-11-28; old S20 and S23)
-Minimum reader age 15; most readers are not native English speakers. CEFR A1-A2 (B1 is too hard). The common word (group, not lance; tap, not knock for the power; a black opening, not Door; grey dust, not ash), no idiom that needs explaining, one plain "what you see" sentence at first use of every power. The style pack `input/style/style-pack.md` is the one style source and is hash-locked.
+Minimum reader age 15; most readers are not native English speakers. CEFR A1-A2 (B1 is too hard). The common word (group, not lance; tap, not knock for the power; a black opening, not Door; gray dust, not ash), no idiom that needs explaining, one plain "what you see" sentence at first use of every power. The style pack `input/style/style-pack.md` is the one style source and is hash-locked.
 
 ## N8. Arc and book size (owner order 2026-11-29; old S21)
 Arcs are 25-50 chapters (hard cap 60); the book is 600-1000 chapters; current plan: `input/outline/series.md`, 18 arcs / 835 chapters. Trim a dragging arc, restructure or insert at natural anchors, keep the total in range.

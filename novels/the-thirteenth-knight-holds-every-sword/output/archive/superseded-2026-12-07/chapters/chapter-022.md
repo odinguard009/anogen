@@ -58,7 +58,7 @@ It came out of the shadow behind the woman's shoulder.
 
 One clean thrust. She fell forward on the ledger. Eden pulled the lance back and the opening closed.
 
-The sound brought the second leader running. He was a tall man with a grey graft on his neck. He carried a rifle and a lamp. He swung the lamp at Eden. Eden ducked. The lamp struck a vat and broke. Oil spread across the floor and caught light.
+The sound brought the second leader running. He was a tall man with a gray graft on his neck. He carried a rifle and a lamp. He swung the lamp at Eden. Eden ducked. The lamp struck a vat and broke. Oil spread across the floor and caught light.
 
 Flame ran along the wet stone. Eden stepped out of it and drove the lance butt into the man's stomach. The man bent. Eden grabbed the rifle and turned it. The man held on. They wrestled. The man bit Eden's hand. Eden let go with one hand and punched him. The man fell back and brought the rifle up.
 
@@ -69,7 +69,7 @@ The man grabbed Eden's coat and pulled him close. Eden hit him with the butt. Th
 Then the man laughed.
 
 
-The second leader saw the body. He was a tall man with a grey graft on his neck. He shouted and grabbed a rifle.
+The second leader saw the body. He was a tall man with a gray graft on his neck. He shouted and grabbed a rifle.
 
 He fired at the gallery. The shot rang. Eden dropped behind the rail. The man fired again. The bullet struck the post by Eden's head. Eden rolled to the next post and came up on one knee.
 
@@ -97,7 +97,7 @@ The point took the man in the chest and held him against the stone.
 
 **[Cold Gust]**.
 
-The lance grew cold in Eden's hand. Frost ran down the shaft. The man's knife fell. He looked at Eden with grey eyes, and his neck showed grey veins under the skin.
+The lance grew cold in Eden's hand. Frost ran down the shaft. The man's knife fell. He looked at Eden with gray eyes, and his neck showed gray veins under the skin.
 
 The veins moved under the skin like slow worms. Eden had seen the mark of the Hushborn before, on a wall in the old records. It had been drawn in ink, and the ink had looked dead next to this.
 
@@ -107,7 +107,7 @@ The veins moved under the skin like slow worms. Eden had seen the mark of the Hu
 
 Then he died.
 
-Eden pulled the lance free. He looked at the grey veins. He knew that grey. He had smelled the grey dust from the exchange and the Undercroft. It was the same.
+Eden pulled the lance free. He looked at the gray veins. He knew that gray. He had smelled the gray dust from the exchange and the Undercroft. It was the same.
 
 Vesk came down from the gallery.
 
@@ -115,7 +115,7 @@ Vesk came down from the gallery.
 
 Eden found them in the side room. Two men and a woman. They had gathered the children behind them. One of the men held a short blade. The other had a pistol.
 
-The children were small. One was a girl of maybe nine in a grey coat. She held a boy's hand.
+The children were small. One was a girl of maybe nine in a gray coat. She held a boy's hand.
 
 "Stay behind us," the woman said to the children.
 
@@ -186,13 +186,13 @@ Eden closed the ledger and put it in his coat.
 
 Vesk looked at the dead men.
 
-"The graft is the same," Vesk said. "Grey veins."
+"The graft is the same," Vesk said. "Gray veins."
 
 "Yes."
 
 "Someone is feeding them."
 
-Eden looked at the grey veins on the tall man's neck. The cell had been armed with more than rifles. Someone had given them something that came from the Hushborn, the enemy that lived beyond the Maw.
+Eden looked at the gray veins on the tall man's neck. The cell had been armed with more than rifles. Someone had given them something that came from the Hushborn, the enemy that lived beyond the Maw.
 
 "We go," he said.
 

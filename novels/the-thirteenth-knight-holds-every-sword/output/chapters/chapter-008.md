@@ -227,7 +227,7 @@ Eden pressed down.
 The clerk's hands came up. "Don't. Don't. I only carry papers."
 Eden looked at his neck.
 
-A grey-stained lanyard hung under the coat.
+A gray-stained lanyard hung under the coat.
 The cloth around it was rubbed dark, as if dirty hands had held it too often.
 
 Felix stood in the doorway, rifle still up. His chest rose once, hard. Then it went still again.
@@ -295,7 +295,7 @@ But his hand stayed tight for one more breath.
 
 Eden looked down at the clerk.
 
-The grey-stained lanyard lay against the man's throat.
+The gray-stained lanyard lay against the man's throat.
 
 "Lantern nine," Eden said.
 
@@ -331,7 +331,7 @@ He read it again.
 
 "Yes," Eden said.
 
-The sergeant looked at the clerk's grey-stained lanyard.
+The sergeant looked at the clerk's gray-stained lanyard.
 His mouth tightened.
 
 "Where did you get this?" he asked.

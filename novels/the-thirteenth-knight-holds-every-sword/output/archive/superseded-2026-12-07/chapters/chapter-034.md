@@ -2,7 +2,7 @@
 
 > "The water keeps what the wall drops." - cistern inscription
 
-The cistern was under the wall, and the wall was under the sky, and the sky was grey with Choir season.
+The cistern was under the wall, and the wall was under the sky, and the sky was gray with Choir season.
 
 Eden, his school coat buttoned to the throat, went down the iron ladder first. The shaft was narrow and wet. Water dripped from the stone and ran down his collar. Below, the dark opened into a wide room. The cistern.
 
@@ -18,7 +18,7 @@ Eden had heard the Choir at the wall. The silence had pressed on his ears. Down 
 
 The Choir node.
 
-It was not a body. It was a thing the size of a small room, round and soft, with long grey tendrils that spread into the water. It breathed slowly. Each breath pushed the water out in a ring.
+It was not a body. It was a thing the size of a small room, round and soft, with long gray tendrils that spread into the water. It breathed slowly. Each breath pushed the water out in a ring.
 
 No one spoke. They could not. The silence lay over the cistern like a lid.
 
@@ -44,7 +44,7 @@ A tendril wrapped around his leg. He stabbed down and cut it free.
 
 The node swung two more at him. He blocked one with the shaft and ducked the other. The second tendril smashed a chunk off the step.
 
-Eden lunged and drove Exa into the node's side. Grey fluid spilled into the water.
+Eden lunged and drove Exa into the node's side. Gray fluid spilled into the water.
 
 The node pushed more of itself out of the water.
 
@@ -52,7 +52,7 @@ A tendril lashed at Lysette. She stepped back and fired. The shot tore through i
 
 Another came at Rowan. He caught it on the shield and shoved it down.
 
-Lysette fired again. The slug hit and sank into the grey flesh.
+Lysette fired again. The slug hit and sank into the gray flesh.
 
 "That did nothing," she said.
 
@@ -72,7 +72,7 @@ Okoru threw a thread. It caught the tendril and cut it. Eden fell free.
 
 He crossed the step and drove the lance into the node's side. It was soft, like striking a wet sack. The lance went in and stuck. The node screamed without sound. The water rose.
 
-Eden pulled the lance out. Grey fluid came with it. He struck again. The node sagged.
+Eden pulled the lance out. Gray fluid came with it. He struck again. The node sagged.
 
 A tendril caught his neck. He choked. He got his fingers under it and pulled. It burned cold. Lysette shot it. It let go.
 
@@ -88,7 +88,7 @@ A tendril came at Clara from the side. Rowan swung the shield and knocked it awa
 
 Lysette fired at the node. One slug. Two. The node shuddered in the water. She reloaded fast and fired again.
 
-The node answered with a sweep of grey tendrils across the steps. The water heaved. The stone under Eden's boots went slick.
+The node answered with a sweep of gray tendrils across the steps. The water heaved. The stone under Eden's boots went slick.
 
 "Back," Okoru said.
 
@@ -128,7 +128,7 @@ The node turned toward them.
 
 It threw a tendril across the steps. Rowan blocked it with the shield. The impact drove him back a step. Clara grabbed his coat.
 
-Another tendril came from below. Lysette fired into it. Grey fluid burst and fell into the water.
+Another tendril came from below. Lysette fired into it. Gray fluid burst and fell into the water.
 
 Okoru's threads tightened around its side. A tendril snapped. Another broke.
 
@@ -160,7 +160,7 @@ Rowan stepped to the edge of the stone with his shield raised.
 
 "What?" Clara said.
 
-Rowan did not answer. Gold light poured out from his hand and spread across the cistern. For one breath the whole room was bright as noon. Every stone, every drip, every grey scale of the thing in the water showed clear.
+Rowan did not answer. Gold light poured out from his hand and spread across the cistern. For one breath the whole room was bright as noon. Every stone, every drip, every gray scale of the thing in the water showed clear.
 
 Eden knew the name from drills. **[Dawnbreak]**.
 
@@ -204,7 +204,7 @@ The node swung a tendril at Lysette. She dropped flat and the tendril hit the wa
 
 Rowan grabbed the tendril with both hands and held it long enough for Clara to get back.
 
-Okoru's threads cut into the node's flesh. More grey fluid poured into the water.
+Okoru's threads cut into the node's flesh. More gray fluid poured into the water.
 
 Eden slammed the lance butt into a tendril near his knee. It recoiled. He stomped the end into the stone.
 
@@ -212,7 +212,7 @@ Another tendril came. Eden cut it. Another. He cut that too.
 
 Lysette fired twice. Rowan blocked a strike. Clara pulled Okoru back from the edge.
 
-Eden drove Exa into the node's flesh and ripped it free. The node jerked. He slashed again. Grey fluid splashed his boots.
+Eden drove Exa into the node's flesh and ripped it free. The node jerked. He slashed again. Gray fluid splashed his boots.
 
 A tendril whipped past his face. He caught it and cut it down. He kicked the stump into the water and stepped back into place fast.
 
@@ -292,7 +292,7 @@ Eden watched the bread sink. Then he pulled his coat straight.
 
 They climbed the ladder in silence. Eden went last. The wet stone was cold under his gloves.
 
-The wall above was quiet. At dusk they came out onto the battlement. The wind had stopped. The sky was grey and red at the edge.
+The wall above was quiet. At dusk they came out onto the battlement. The wind had stopped. The sky was gray and red at the edge.
 
 Eden's hands were still numb from the chill. He kept them in his coat pockets.
 

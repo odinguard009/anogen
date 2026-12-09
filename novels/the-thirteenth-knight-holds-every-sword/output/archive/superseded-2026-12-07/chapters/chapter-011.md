@@ -72,9 +72,9 @@ A third one came through the side passage. It struck at Rowan. He blocked. The b
 
 The construct turned toward her. Felix fired into its knee. The leg gave. Lysette stepped in and shot the core. Rowan hit it with the shield. It crashed into the wall.
 
-Eden pulled Clara clear. Grey dust fell from the ceiling onto the floor.
+Eden pulled Clara clear. Gray dust fell from the ceiling onto the floor.
 
-It was a standard drill model. Grey plates. Padded blade. Red eye. It swung at Rowan.
+It was a standard drill model. Gray plates. Padded blade. Red eye. It swung at Rowan.
 
 Rowan raised [Sunward]. The blade struck the shield and rang. Rowan pushed. The construct slid back two steps. It swung again. Rowan blocked. The impact drove his boot into the floor.
 
@@ -86,7 +86,7 @@ It struck with its other arm. Rowan caught the blow on the shield. He pushed up.
 
 The construct lunged. Eden stepped aside. It hit the wall. Stone broke. Clara pulled Rowan clear. Lysette fired again. The slug went into the core seam. The red eye went out.
 
-Grey dust fell on the stone.
+Gray dust fell on the stone.
 
 Another construct came from the north. Rowan turned. Its blade struck [Sunward]. He pushed. It slid. He kicked its knee. The joint bent. Clara touched its ankle with [Mora]. Green light held it in place.
 

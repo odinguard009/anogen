@@ -447,7 +447,7 @@ She watched every corner blacken.
 
 The paper curled up.
 
-Not grey dust. Just burnt paper.
+Not gray dust. Just burnt paper.
 
 Eden stood by the door.
 

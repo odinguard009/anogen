@@ -4,7 +4,7 @@ Eden asked for the PR 110 file before he could talk himself out of it.
 
 He wrote the request on a scrap of form paper and gave it to Ysolde's courier at the yard gate.
 
-The morning was grey and wet. The road slush had frozen again at the edges.
+The morning was gray and wet. The road slush had frozen again at the edges.
 
 The courier was a thin man with ink on his fingers and no patience.
 
@@ -188,7 +188,7 @@ Now that it was here, he did not want to touch it. He looked anyway. Eden read t
 
 Only the first page. He made himself stop there.
 
-A grey-face incident near the south road. Three dead. One cadet found at the scene. Witness names crossed out. Confirm mark stamped over the lower corner.
+A gray-face incident near the south road. Three dead. One cadet found at the scene. Witness names crossed out. Confirm mark stamped over the lower corner.
 
 The words were plain. The kind of plain that made room for blood. He read them once.
 
@@ -212,7 +212,7 @@ He could not place it. He tried.
 
 He reached back for the day, the road, the face, the moment his hand had pressed that stamp down.
 
-Nothing came clean. A grey face. Maybe.
+Nothing came clean. A gray face. Maybe.
 
 A road. Maybe. Smoke in the air.
 
@@ -220,11 +220,11 @@ Or rain. Or both. The memory slipped when he touched it.
 
 His own hand. Yes. That was the worst part.
 
-The mark was his. He had confirmed a grey face he could not remember clearly. He stood very still.
+The mark was his. He had confirmed a gray face he could not remember clearly. He stood very still.
 
 The paper did not change. It did not care that he wanted it to. If the mark was his, then he had been there.
 
-If he had been there, then he had seen it. A grey face. Three dead.
+If he had been there, then he had seen it. A gray face. Three dead.
 
 A cadet found at the scene. The words sat on the page and gave him nothing back. No memory.
 
@@ -302,7 +302,7 @@ A soldier carried wood. Two cadets argued over a broom. A horse stamped by the g
 
 Ordinary life. The paper in the room behind him did not belong to ordinary life. His own mark.
 
-A grey face he could not remember. A missing last page. The same clerk's initials.
+A gray face he could not remember. A missing last page. The same clerk's initials.
 
 Copied after it was closed. He wanted to go back in and open the file again. He wanted to read every page.
 
@@ -318,7 +318,7 @@ Lysette stood by the post where he had left her. The bucket was still in her han
 
 That made something in his chest pull tight. She looked at his face. He looked at hers.
 
-Neither spoke. The snow gathered on her shoulders and in the fold of her grey scarf.
+Neither spoke. The snow gathered on her shoulders and in the fold of her gray scarf.
 
 The blue scarf was around his own neck, not hers. He could say it was nothing. He could say he was tired.
 

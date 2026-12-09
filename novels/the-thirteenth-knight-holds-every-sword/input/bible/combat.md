@@ -37,10 +37,10 @@ Theme: mending. Staff [Mora] and compact sidearm [Renn] from the start; later me
 Greataxe [Garr] used one-handed. Loose, sloppy-looking stance until he names a target and a deadline; then very still, very fast, every cut at the hilt or the joint. Rhythm: a long pause and then one sentence. Signatures: Sentence (target and deadline; his blade will not miss before it), Ninth Bell (many targets, one deadline, 193). Weakness: a deadline he cannot meet costs him for days; after 200 he lacks two fingers and must adapt grips. Growth: comic dad (1-190); showpiece (193); fights left-handed-heavy (200+); with Eden back to back (601-650). Spotlight: 193-194; 251 (the tent); 640 holds a pass while Eden fights a titan.
 
 #### King Theodric IV: "the Last to Draw" (Tamu, Oru)
-A plain grey sword that grows heavy for whoever attacks him. Stands still and lets enemies tire. Rhythm: one step for every ten of theirs. Weakness: old injuries, a king's duty not to fight. Spotlight: 343 draws for the first time in over twenty years ([Unbind: Orrin]) and 345 refuses to hand Eden over; 694 stands in Kremhold's gate while Eden goes in.
+A plain gray sword that grows heavy for whoever attacks him. Stands still and lets enemies tire. Rhythm: one step for every ten of theirs. Weakness: old injuries, a king's duty not to fight. Spotlight: 343 draws for the first time in over twenty years ([Unbind: Orrin]) and 345 refuses to hand Eden over; 694 stands in Kremhold's gate while Eden goes in.
 
 #### Dame Hildegard Ostwald: "the Bell Warden"
-Half-blind; fights by sound. The three grey orbs [Iri] hum in the air round her; she hears where the echo bends around bodies. ("Bell Warden" is the students' nickname for her, not a weapon.) Spotlight: 194 holds the academy gate during the coup with first-years behind her.
+Half-blind; fights by sound. The three gray orbs [Iri] hum in the air round her; she hears where the echo bends around bodies. ("Bell Warden" is the students' nickname for her, not a weapon.) Spotlight: 194 holds the academy gate during the coup with first-years behind her.
 
 #### Tesfane Okoru: "One Hand, Many Knots" (Stitch)
 One-armed; Stitch binds wounds, ropes, and enemy limbs. Wrestler's patience. Spotlight: 33 teaches the squad to fight in silence; 296 in his homeland's highlands with Prince Dawit.
@@ -81,7 +81,7 @@ Ice-axe and Gryle; a giant who fights fair. Spotlight: 25 vs Eden (spared); 270-
 Spear-wing and Heaven Gate drills; flawless and joyless. Credible motive: duty to a law older than worlds. Spotlight: 428 her champions; 444 she yields and becomes Lysette's flight teacher.
 
 #### Halvard Strent, the Tailor
-Fights by being someone else: borrowed faces, borrowed skills, grey threads. Spotlight: 195-200.
+Fights by being someone else: borrowed faces, borrowed skills, gray threads. Spotlight: 195-200.
 
 #### Count Lucan Merrow; Archduke Halberg
 Merrow: never fights; a duel-trained diplomat with a hidden stiletto. Halberg: old-school knight, brave, wrong. Both have real grievances or convictions; neither sneers.
@@ -100,6 +100,6 @@ Goal: other main characters get concrete, scene-usable ability/weapon detail (no
 - **Duke Aldous ([Kav])**: heavy axe/armor breaker, terrifying momentum; high damage, slower recovery, collateral risk.
 - **King Theodric ([Tamu])**: royal greatsword authority; cut/command presence. Unbind Orrin (ch345) is exceptional, not routine.
 - **Ysolde ([Nyn])**: star-reading cards for tactical probability clues, not omniscience; one reading costs focus/time.
-- **Hildegard (three grey orbs)**: defensive/observation orbs, control space and warnings; concentration-limited.
+- **Hildegard (three gray orbs)**: defensive/observation orbs, control space and warnings; concentration-limited.
 
 Rule: every major fight gives allies clear tactical contributions (not just Eden). Show limits/costs on page.

@@ -102,11 +102,11 @@ She stopped.
 
 Eden did not speak.
 
-He looked at the fire. He thought about the file. He thought about the confirm mark. He told himself that he always confirmed before he marked. He told himself that he had seen the grey, or he would not have marked it. He told himself that he could not prove it, not even to himself.
+He looked at the fire. He thought about the file. He thought about the confirm mark. He told himself that he always confirmed before he marked. He told himself that he had seen the gray, or he would not have marked it. He told himself that he could not prove it, not even to himself.
 
 The face would not come.
 
-He remembered a room. Grey walls. A chair. He remembered the cold of the armor and the smell of the grey dust. He did not remember the person in the chair. He did not remember if he had spoken. He did not remember if there had been a voice.
+He remembered a room. Gray walls. A chair. He remembered the cold of the armor and the smell of the gray dust. He did not remember the person in the chair. He did not remember if he had spoken. He did not remember if there had been a voice.
 
 That was the worst part. He could remember his own mark, in his own hand, on a page about a man whose sister sat four steps away from him. He could not remember the man.
 

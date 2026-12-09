@@ -1,6 +1,6 @@
 # Chapter 50: Count at Dawn
 
-Dawn came late and grey.
+Dawn came late and gray.
 
 The camp was still standing, but it looked like it had been dragged through a fire and left to think about it. Tents lay in black heaps. The water barrels were split. Smoke came up from the ground in thin ropes where the Mawgate tunnel had opened in the night.
 
@@ -52,7 +52,7 @@ Rowan stood beside her like a badly placed guard post. Clara pretended not to no
 
 Lysette let out a breath through her nose. "Good. Now both of you can help."
 
-The hole in the centre of the camp had been ringed with iron stakes and rope by the time the count reached the living. Engineers poured salt and crushed ward stone into the broken edges. A priest from the medical line read the seal words in a flat voice while soldiers hammered plates down over the dark.
+The hole in the center of the camp had been ringed with iron stakes and rope by the time the count reached the living. Engineers poured salt and crushed ward stone into the broken edges. A priest from the medical line read the seal words in a flat voice while soldiers hammered plates down over the dark.
 
 Each hammer strike made Eden flinch inside. He kept his face still.
 
@@ -78,7 +78,7 @@ The voice had known his name. The real Piers knew his name too. That did not mak
 
 Eden waited for the ground to disagree. It did not.
 
-Okoru came through the smoke with grey dust on his coat and blood on one sleeve that was not his. He looked at the sealed hole, at the line of survivors, at Eden's slate.
+Okoru came through the smoke with gray dust on his coat and blood on one sleeve that was not his. He looked at the sealed hole, at the line of survivors, at Eden's slate.
 
 "Good," Okoru said. "Now go to bed and do not dream of anything."
 
@@ -120,7 +120,7 @@ Something moved inside.
 
 He broke the last seal and pulled the door.
 
-A boy lay on the floor in a torn school coat, thin as rope, grey at the edges of his lips. His eyes opened when the lantern light hit him.
+A boy lay on the floor in a torn school coat, thin as rope, gray at the edges of his lips. His eyes opened when the lantern light hit him.
 
 For a moment he only stared, as if light was something he had forgotten.
 
@@ -130,7 +130,7 @@ The third student from the call list.
 
 Alive.
 
-He was thinner than Eden remembered, and there was a grey line along one wrist where the dark had touched him. But his eyes were his own.
+He was thinner than Eden remembered, and there was a gray line along one wrist where the dark had touched him. But his eyes were his own.
 
 Clara dropped to her knees beside him at once. "Water. Now."
 
@@ -150,7 +150,7 @@ Eden stood in the doorway and felt something in his chest loosen by one painful 
 
 He had been afraid the answer under the hole would be another body.
 
-Piers was alive. Thin, grey at the edges, shaking in the cold air, but alive.
+Piers was alive. Thin, gray at the edges, shaking in the cold air, but alive.
 
 Not everyone was gone.
 
@@ -166,7 +166,7 @@ The living moved more slowly now, as if speed belonged to the night and they had
 
 Squads went tent by tent, lifting canvas, checking boots, calling names. Some came back with survivors. Some came back with nothing but tags.
 
-Harrow lay under a canvas near the command post, what was left of him wrapped in chains and cloth. The grey had eaten most of his shoulder and half his face. He should have been dead already.
+Harrow lay under a canvas near the command post, what was left of him wrapped in chains and cloth. The gray had eaten most of his shoulder and half his face. He should have been dead already.
 
 Two guards stood over him and still looked nervous.
 
@@ -188,7 +188,7 @@ Eden should have kept walking.
 
 Harrow smiled with the side of his mouth that still worked.
 
-Grey dirt clung to his teeth.
+Gray dirt clung to his teeth.
 
 "She stopped reading me," he said. His breath scraped. "Hunger is a god. And the Tailor sends regards to Liora's boy."
 
@@ -208,9 +208,9 @@ The camp noise faded around the words. He heard only his mother's name and the s
 
 Harrow's eyes stayed on him for one more moment, amused and ruined.
 
-Then the grey took the rest of him.
+Then the gray took the rest of him.
 
-The grey crept over his throat and jaw. His chest rose once more and did not rise again.
+The gray crept over his throat and jaw. His chest rose once more and did not rise again.
 
 The body sagged in the chains. The guards flinched and did not look at each other.
 

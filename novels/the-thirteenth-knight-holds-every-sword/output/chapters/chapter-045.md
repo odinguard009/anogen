@@ -26,7 +26,7 @@ He hummed the same old song. Eden took the white lamp from his coat. "Hey," he s
 
 The groundskeeper turned. He smiled. "Cadet Wren," he said. "You should be asleep." Eden lifted the lamp. "Step closer," he said.
 
-Eden clicked the lamp on. White light hit the groundskeeper's face. The right eye turned grey. A Veil.
+Eden clicked the lamp on. White light hit the groundskeeper's face. The right eye turned gray. A Veil.
 
 * * *
 
@@ -38,7 +38,7 @@ A black mouth opened under the camp. Warm air rushed out.
 
 Rot and wet iron. The Veil laughed. "Too late," it said.
 
-Husks came first. Grey bodies on hands and feet. Too many legs. Too many teeth.
+Husks came first. Gray bodies on hands and feet. Too many legs. Too many teeth.
 
 They poured out of the mouth and hit the yard. People screamed.
 
@@ -46,7 +46,7 @@ Tents fell. A fire pit broke. A barrel rolled and burst.
 
 Then men with rifles came up behind the Husks. Ashen Crown raiders.
 
-Black coats. Grey cloth at the arms. They fired into the smoke. The shots went wide.
+Black coats. Gray cloth at the arms. They fired into the smoke. The shots went wide.
 
 The haze from the broken fire pit was thick. Their rifle mouths flashed and coughed.
 
@@ -77,7 +77,7 @@ Too strong for an old groundskeeper. Eden drove his boot into the man's chest.
 The Veil slid back through snow. It came again at once.
 
 Eden cut its sleeve.
-Grey skin showed under the cloth. The Veil laughed. "Good eyes," it said. Eden did not answer.
+Gray skin showed under the cloth. The Veil laughed. "Good eyes," it said. Eden did not answer.
 
 He moved left, toward the oil lines and away from the tents. The Veil followed. It slashed low.
 
@@ -85,7 +85,7 @@ Eden jumped back.
 The claw tore his coat hem. He stepped in and cut across the Veil's ribs.
 
 The blade bit.
-Grey blood came out. The Veil did not stop.
+Gray blood came out. The Veil did not stop.
 
 It hit Eden with its shoulder. Eden fell hard into the snow. His teeth snapped together.
 
@@ -138,7 +138,7 @@ The shot hit a Husk in the chest. It fell. Another came over it.
 
 Felix fired again and the second Husk dropped in the snow.
 
-A third came fast and low. Felix stepped back, but the Husk jumped before he could set his feet. Rowan slammed into it from the side and both of them hit the snow hard. Rowan punched the grey head once, then twice, until the Husk went still and he rolled off breathing hard.
+A third came fast and low. Felix stepped back, but the Husk jumped before he could set his feet. Rowan slammed into it from the side and both of them hit the snow hard. Rowan punched the gray head once, then twice, until the Husk went still and he rolled off breathing hard.
 
 "Too close," he said. "Then shoot sooner," Felix said. "I am trying."
 
@@ -198,7 +198,7 @@ She caught herself on the truck. Her free hand went to her head. "Ow," she said.
 
 * * *
 
-The Veil staggered. Grey blood ran down its arm. The groundskeeper's face slipped. For a blink Eden saw the grey underneath.
+The Veil staggered. Gray blood ran down its arm. The groundskeeper's face slipped. For a blink Eden saw the gray underneath.
 
 The Veil looked at him. "You," it said.
 
@@ -212,7 +212,7 @@ Eden pulled the blade free and cut again. This time the cut opened the neck.
 
 The Veil fell to its knees. It looked up at him with the dead man's stolen face.
 
-Then it turned to grey dust. The grey dust hit the snow and vanished.
+Then it turned to gray dust. The gray dust hit the snow and vanished.
 
 * * *
 
@@ -272,7 +272,7 @@ It hit the man's shoulder. The man spun and fell. A Husk rushed him from the smo
 
 Eden stepped aside and cut its arm. The arm dropped. The Husk kept coming.
 
-Eden drove the blade into its neck. The Husk fell and broke into grey dust. Another ran at Clara. Eden shouted.
+Eden drove the blade into its neck. The Husk fell and broke into gray dust. Another ran at Clara. Eden shouted.
 
 Rowan turned and slammed his shield into it. Clara swung the crate lid in her hand.
 

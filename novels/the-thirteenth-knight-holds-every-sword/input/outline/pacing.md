@@ -62,7 +62,7 @@ Use arc-1 cadence as baseline: quiet->tension->payoff->hook, with 1 light/comic 
 - Arc 5 (201-250, The Teeth): war rotation rhythm. Battle->aftermath->logistics->battle. First titan escalation near arc end. Unbind first unlocks appear as planted milestones, never random.
 - Arc 6 (251-300, Across the Middle Sea): campaign rhythm. Travel + siege + night action; reveal Void Host pressure gradually to 290. Keep squad bonds visible between battles.
 - Arc 7 (301-350, The Void's Son): tribunal/legal-pressure rhythm. Public hearings alternate with covert threat chapters. Evidence first, verdict later; keep Eden overpowered but politically constrained.
-- Arc 8 (351-400, The Grey Sea): naval/air/boarding rhythm. Tight action sequences with brief human resets. Felix lost/found beat gets silence and aftermath space.
+- Arc 8 (351-400, The Gray Sea): naval/air/boarding rhythm. Tight action sequences with brief human resets. Felix lost/found beat gets silence and aftermath space.
 - Arc 9 (401-425, Heaven Gate: The Vault): dungeon-relic rhythm. Each floor gives one rule, one cost, one reveal. End on mother-truth anchor (425).
 - Arc 10 (426-450, Heaven Gate: The Trial): trial/duel rhythm. Set-piece then consequence. Lysette confession (450) after decompression.
 - Arc 11 (451-500, The Skyspine): expedition rhythm. Harsh travel, one wonder per chapter max. Clara pulled back (498-500) gets weight; Eden confession/first kiss at 500.

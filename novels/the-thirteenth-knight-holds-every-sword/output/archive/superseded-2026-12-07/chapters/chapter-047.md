@@ -32,7 +32,7 @@ She threw herself between Rowan and the claws.
 
 The Husk raked across her side and shoulder.
 
-Grey blood smeared the torn cloth.
+Gray blood smeared the torn cloth.
 
 Clara screamed once through her teeth and stayed on her feet long enough to shove Rowan away.
 
@@ -56,11 +56,11 @@ Rowan lifted the boy and shoved him toward the cook. Then he came back to Clara.
 
 Eden reached them through the smoke.
 
-The wound on Clara's side was deep. The edges were already turning grey.
+The wound on Clara's side was deep. The edges were already turning gray.
 
 Husk blood.
 
-Eden knew what that meant. On the wall a single bad cut could be cleaned. A Husk wound was worse. The grey stayed if you gave it time. He had seen a conscript lose a hand to less.
+Eden knew what that meant. On the wall a single bad cut could be cleaned. A Husk wound was worse. The gray stayed if you gave it time. He had seen a conscript lose a hand to less.
 
 Clara knew too.
 
@@ -90,7 +90,7 @@ He moved it.
 
 Clara, slight-built with careful hands, put her own hand over the wound. Green light came, weak and thin.
 
-The grey at the edges slowed.
+The gray at the edges slowed.
 
 It did not stop.
 
@@ -110,7 +110,7 @@ She pushed more light into the wound.
 
 The green deepened.
 
-The grey pulled back by a finger's width.
+The gray pulled back by a finger's width.
 
 Clara's whole body shook. Eden could see the cost in her teeth, in the way her shoulders locked.
 
@@ -126,7 +126,7 @@ Rowan held her shoulders.
 
 Rowan laughed once, broken and wet.
 
-The wound closed enough to stop the worst of it. The skin stayed pale. The grey stain did not fully leave.
+The wound closed enough to stop the worst of it. The skin stayed pale. The gray stain did not fully leave.
 
 Clara slumped against Rowan.
 
@@ -322,7 +322,7 @@ Two more came behind it.
 
 The first one moved fast, low to the ground. Eden caught it with a kick to the face and cut down as it rose.
 
-The second grabbed the door frame to pull itself through. Eden hacked through its wrist. Grey fingers fell on the stone.
+The second grabbed the door frame to pull itself through. Eden hacked through its wrist. Gray fingers fell on the stone.
 
 Eden backed one step into the doorway so they could not come around him. He cut the first Husk across the face. It kept moving. He stabbed it through the chest and shoved it into the second.
 

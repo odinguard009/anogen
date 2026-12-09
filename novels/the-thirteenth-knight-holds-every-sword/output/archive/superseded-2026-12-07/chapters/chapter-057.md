@@ -38,7 +38,7 @@ Rowan nodded as if this was wise.
 
 Lysette, silver braid over her shoulder, stood across the room with the class clerks. She held a clipboard against her chest and watched the assessor set out his papers.
 
-The assessor was a thin man from the city office, grey at the temples, with a clean coat and ink on his fingers. He checked the orb, checked the lamp, and checked the list.
+The assessor was a thin man from the city office, gray at the temples, with a clean coat and ink on his fingers. He checked the orb, checked the lamp, and checked the list.
 
 "Year Five," he said. "When I call your name, step forward. Place one hand on the orb. Do not push mana. Do not hold back. The orb reads what you give it."
 

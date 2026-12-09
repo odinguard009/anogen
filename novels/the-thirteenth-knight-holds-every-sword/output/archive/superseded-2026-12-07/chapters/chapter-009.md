@@ -58,7 +58,7 @@ Ysolde's mouth did not move. She wrote something on her own paper. Eden tried to
 
 The crane clicked again. Ysolde did not look at it. Eden had learned that a click from [Sensu] meant she had recorded something.
 
-A side door opened. King Theodric, whom Eden knew from state dinners, came in without guards. He wore a plain blue coat and no crown. His hair was grey at the temples. He looked at the stack of papers, then at Eden.
+A side door opened. King Theodric, whom Eden knew from state dinners, came in without guards. He wore a plain blue coat and no crown. His hair was gray at the temples. He looked at the stack of papers, then at Eden.
 
 "Is he eating?" the king asked.
 
@@ -226,9 +226,9 @@ He did not say that in the debrief room.
 
 Ysolde made a small sound. "Do not encourage him."
 
-The king stood and walked to the window. The palace gardens lay below, grey and orderly. "And the academy master?"
+The king stood and walked to the window. The palace gardens lay below, gray and orderly. "And the academy master?"
 
-"Halvard Strent, neat grey-brown hair and a mild face,?" Eden said.
+"Halvard Strent, neat gray-brown hair and a mild face,?" Eden said.
 
 "Vice-headmaster Strent. You saw him last night."
 
@@ -282,11 +282,11 @@ The king turned from the window. "There is a new target."
 
 Eden straightened in his chair.
 
-"An Ember cell in the lower city," the king said. "A terrorist group. They have been moving grey dust through the market roads."
+"An Ember cell in the lower city," the king said. "A terrorist group. They have been moving gray dust through the market roads."
 
 Eden knew the lower city from three jobs. Narrow streets. Mana lamps that worked only on some corners. Markets that opened before dawn and closed when the patrols changed.
 
-"How much grey dust?" he asked.
+"How much gray dust?" he asked.
 
 "Enough to fill a jar," Ysolde said. "Enough to leave a trail."
 

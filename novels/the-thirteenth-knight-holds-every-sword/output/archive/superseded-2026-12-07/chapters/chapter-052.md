@@ -54,7 +54,7 @@ A bell rang from the gate.
 
 Not the class bell. The outer bell.
 
-A delivery truck rolled through the school gate with the same lamp-stone mark on its side. Grey canvas covered the back. Two men sat in the front. The driver handed papers to the gate guard and did not smile.
+A delivery truck rolled through the school gate with the same lamp-stone mark on its side. Gray canvas covered the back. Two men sat in the front. The driver handed papers to the gate guard and did not smile.
 
 Eden counted the wheels.
 
@@ -80,7 +80,7 @@ There was a dark line in the stone.
 
 Not dirt. Not a crack from the road.
 
-A grey seam.
+A gray seam.
 
 Felix saw it too.
 
@@ -178,7 +178,7 @@ Rowan recovered at once. "It does matter."
 
 Eden wrote the hour in his notebook.
 
-Second bell. Six wheels. Six crates. Grey line.
+Second bell. Six wheels. Six crates. Gray line.
 
 Not enough.
 
@@ -198,15 +198,15 @@ Felix crouched by the stone floor.
 
 "Look," he said.
 
-A little grey dust had spilled where the crate had stood.
+A little gray dust had spilled where the crate had stood.
 
-Grey dust.
+Gray dust.
 
 Eden knelt beside him.
 
 He touched it with the tip of his pencil, not his hand.
 
-The grey dust was fine. It clung to the wood.
+The gray dust was fine. It clung to the wood.
 
 Okoru came around the corner behind them.
 
@@ -236,7 +236,7 @@ Maybe here.
 
 Footsteps came from the lane entrance.
 
-They moved away from the grey dust.
+They moved away from the gray dust.
 
 A younger cadet passed carrying a stack of leaflets. He was red in the face and trying to hand them to anyone who made the mistake of eye contact.
 
@@ -256,7 +256,7 @@ Rowan made a face. "One more what?"
 
 Felix looked at Eden.
 
-Eden looked at the grey dust on the floor.
+Eden looked at the gray dust on the floor.
 
 No one answered.
 
@@ -502,10 +502,10 @@ The firm had sent stones there before the breach. Maybe by accident. Maybe not.
 
 He turned on his side and looked at the dark window.
 
-Cheap stones. Grey seams. A smiling leaflet.
+Cheap stones. Gray seams. A smiling leaflet.
 
 He did not know the whole shape yet.
 
 But he knew where to start counting.
 
-He would count the trucks. He would count the stones. He would count every place the grey line went before it hurt someone else again here.
+He would count the trucks. He would count the stones. He would count every place the gray line went before it hurt someone else again here.

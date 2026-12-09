@@ -30,7 +30,7 @@ Strent blinked once. "No," he said, and went on pointing.
 
 Eden felt the old wrongness settle in his chest. Calm was useful in a crisis. This calm was too clean.
 
-A scream rose from the centre of the camp.
+A scream rose from the center of the camp.
 
 Then the ground moved under Eden's boots.
 
@@ -44,7 +44,7 @@ The camp floor opened.
 
 Husks came up through it.
 
-Not ten. Not twenty. Hundreds, clawing out of the black break in the earth, grey bodies climbing over grey bodies. The count kept growing. Six hundred at least, maybe more, pouring up among four thousand sleepers.
+Not ten. Not twenty. Hundreds, clawing out of the black break in the earth, gray bodies climbing over gray bodies. The count kept growing. Six hundred at least, maybe more, pouring up among four thousand sleepers.
 
 "Mawgate!" someone shouted.
 
@@ -86,7 +86,7 @@ The shadows moved.
 
 Under the burning canvas, in the black shapes thrown by fire and smoke, dark openings widened. Husks crawled out of them too, not from the ground now but from the shadows themselves.
 
-Eden saw one open under a fallen tent and felt his teeth lock. A Husk dragged itself out, grey dust on its shoulders, and went straight for a sleeping boy who had no boots on.
+Eden saw one open under a fallen tent and felt his teeth lock. A Husk dragged itself out, gray dust on its shoulders, and went straight for a sleeping boy who had no boots on.
 
 Eden ran. He tackled the Husk before it reached the boy, cut it twice, and threw the child toward Lysette.
 
@@ -132,13 +132,13 @@ Lysette looked at the break in the ground, then at Eden. "If it's him—"
 
 Eden forced himself to look away from the dark.
 
-The ground cracked again. More Husks climbed out. They dragged themselves over the edge, grey hands slipping in dirt, mouths opening before their eyes did.
+The ground cracked again. More Husks climbed out. They dragged themselves over the edge, gray hands slipping in dirt, mouths opening before their eyes did.
 
-Through the smoke at the centre of the break, a man walked toward them.
+Through the smoke at the center of the break, a man walked toward them.
 
 Husks moved around him instead of over him. That was the first bad sign.
 
-He had once been broad. Now one side of him sagged, the skin grey and tight over muscle that looked swollen from the inside. His left arm was worse. It hung too long, the fingers thick and dark, the veins black under the skin.
+He had once been broad. Now one side of him sagged, the skin gray and tight over muscle that looked swollen from the inside. His left arm was worse. It hung too long, the fingers thick and dark, the veins black under the skin.
 
 Eden knew Desmond Harrow from the camp lists, an Ashen Crown officer and a hard man, not a thing from the Hush.
 
@@ -150,19 +150,19 @@ Harrow looked at the circle of soldiers and smiled with half his face.
 
 Eden stepped in front of the nearest conscript.
 
-Harrow lifted his grey arm.
+Harrow lifted his gray arm.
 
 The arm swelled.
 
-It thickened with a wet sound, flesh and grafted grey mass stretching together. His fingers lengthened. His shoulder cracked as the limb grew heavier.
+It thickened with a wet sound, flesh and grafted gray mass stretching together. His fingers lengthened. His shoulder cracked as the limb grew heavier.
 
 "Grask!" a soldier shouted.
 
 Eden knew the name from the warning lists.
 
-The swollen arm shot out and grabbed a Kest-line troop by the chest. The man screamed as the grey fingers closed. Harrow threw him into two others and dragged the arm back.
+The swollen arm shot out and grabbed a Kest-line troop by the chest. The man screamed as the gray fingers closed. Harrow threw him into two others and dragged the arm back.
 
-The grey had spread farther up Harrow's neck.
+The gray had spread farther up Harrow's neck.
 
 Each use took more of him.
 
@@ -170,9 +170,9 @@ Each use took more of him.
 
 Harrow laughed. "You can name it if you want. It still takes what it takes."
 
-He swung the grafted arm again. Eden shoved a cadet down and rolled left as the grey fingers tore through the place where the boy's head had been. Stone broke under the impact.
+He swung the grafted arm again. Eden shoved a cadet down and rolled left as the gray fingers tore through the place where the boy's head had been. Stone broke under the impact.
 
-Harrow dragged the arm back. More grey climbed his neck. His breath came rougher, but he smiled wider.
+Harrow dragged the arm back. More gray climbed his neck. His breath came rougher, but he smiled wider.
 
 The graft was eating him while he used it. Eden could see that now. Every swing cost Harrow a little more of the man he had been.
 
@@ -180,7 +180,7 @@ Felix fired at Harrow's shoulder. The shot hit. Harrow staggered one step and lo
 
 "That one stings," he said.
 
-He rolled his shoulder once, as if the bullet were only a bite. Then he charged, swinging the grey arm low. Eden jumped back and slashed at the reaching fingers.
+He rolled his shoulder once, as if the bullet were only a bite. Then he charged, swinging the gray arm low. Eden jumped back and slashed at the reaching fingers.
 
 The Husks rushed in behind him. Eden met the first and split its face. He caught the second by the shoulder, turned it, and threw it into the path of the third.
 
@@ -218,19 +218,19 @@ A teacher near him sobbed. Strent patted his shoulder.
 
 He sounded kind. He sounded like he had done this before.
 
-Harrow's grey arm came down again. This time it caught a burning tent pole and hurled it into the circle. Fire scattered across the stones. Soldiers broke and scrambled back.
+Harrow's gray arm came down again. This time it caught a burning tent pole and hurled it into the circle. Fire scattered across the stones. Soldiers broke and scrambled back.
 
 Eden threw an arm up against the heat and dragged Lysette with him. A burning strip of canvas hit the ground where she had been standing.
 
 A conscript boy stumbled in the gap.
 
-He tried to get up. His boot slipped in grey dust.
+He tried to get up. His boot slipped in gray dust.
 
 Eden lunged for him.
 
 Harrow was faster.
 
-The swollen grey hand seized the boy by the collar and yanked him back against Harrow's chest. Harrow's human hand brought a knife up under the boy's throat.
+The swollen gray hand seized the boy by the collar and yanked him back against Harrow's chest. Harrow's human hand brought a knife up under the boy's throat.
 
 The circle froze.
 
@@ -240,6 +240,6 @@ No one moved. Even the Husks seemed to pause around Harrow, waiting for the next
 
 Eden stopped with his blade low and the fire at his back. He could see the boy's eyes. He could see the knife.
 
-Harrow's smile widened, grey creeping into the corner of his eye. The knife pressed closer to the boy's throat. A thin line of blood ran down the skin.
+Harrow's smile widened, gray creeping into the corner of his eye. The knife pressed closer to the boy's throat. A thin line of blood ran down the skin.
 
-"Now," Harrow said, breathing hard, his grey fingers tightening around the boy's collar, "which one of you is going to be stupid first?"
+"Now," Harrow said, breathing hard, his gray fingers tightening around the boy's collar, "which one of you is going to be stupid first?"

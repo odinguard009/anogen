@@ -146,7 +146,7 @@ Coverage: 50 of 50 lines read and logged. Open for the owner: ch 133 (Belozerov'
 | 139 | yes | none | none | - |
 | 140 | yes | Lysette learns the Vigil identity (S2, planned ch 140) | none; S1 stays unknown | - |
 | 141-146 | yes | none | none | - |
-| 147 | yes | "room twelve" pays off a room not in ch 117 | the steward's grey line (ch 117) | arc-3 ch 147 |
+| 147 | yes | "room twelve" pays off a room not in ch 117 | the steward's gray line (ch 117) | arc-3 ch 147 |
 | 148-150 | yes | none | none | - |
 
 ## Arc 4 (ch 151-200), read on 2026-12-08 (one pass)
@@ -180,7 +180,7 @@ Coverage: 50 of 50 lines read and logged. Fixes: ch 205 (handkerchief copy chang
 | 201-204 | yes | none | none | - |
 | 205 | yes | handkerchief copy contradicts ch 1 (the mother's handkerchief) | feather stitch in the police sample | arc-5 ch 205 |
 | 206-213 | yes | none | none | - |
-| 214 | yes | garbled cost; permanent grey colour breaks Unbind rule | cost reworded: one day | arc-5 ch 214 |
+| 214 | yes | garbled cost; permanent gray color breaks Unbind rule | cost reworded: one day | arc-5 ch 214 |
 | 215-217 | yes | none | none | - |
 | 218 | yes | "from arc one" but no drum code in arc 1 | off-page Year 1 lesson (P-A5-3) | arc-5 ch 218 |
 | 219-222 | yes | none | none | - |
@@ -250,7 +250,7 @@ Scope per owner order: arcs 10-18 excluded; arcs 2-9 checked. Method: every arc-
 | Strent's lullaby at the boathouse | ch 14 | arc-4 lines 31, 34 | fixed to ch 14 |
 | feather inside the gauntlet | ch 23 | arc-4 line 31; arc-5 ch 205 (feather truth) | consistent |
 | Mawgate network (camp mouth plus east-wall mouths) | ch 45-50 | arc-5 ch 231-235, ch 57 | decided: one network (decisions.md); consistent |
-| PR 110 file with the missing page | ch 37 | arc-5 (replay of the grey cloth) | consistent |
+| PR 110 file with the missing page | ch 37 | arc-5 (replay of the gray cloth) | consistent |
 | Ilsabet spared | ch 25 | arc-6 line 9 | consistent |
 
 Result for the nine items above: consistent. This is NOT a full arc 2-9 audit. The full chapter-reference scan (326 hits across arc 2-9, records, bible, style, rules; list in process/records/arc1-reference-audit-2026-12-08.md) still needs a manual pass; each hit must be marked consistent or fixed. Until that pass is logged, the claim 'no plotholes' does not hold.
@@ -295,10 +295,10 @@ Scope: all 39 chapter files read line by line against input/bible, input/rules a
 - P6 (owner 6) Felix, Rowan, Valerius look: ch 2 L77, L103-L105, L187-L209. Canon: appearance 3, 5, 6.
 - P7 (owner 7) officer talks with Valerius inside school: ch 2 L187-L193. FIX: a classmate, not an officer.
 - P8 (owner 8) one-night disappearance: ch 3 L7 (Y4 girl, sunset); ch 12 L46-L149 (taken Mon before supper, freed Tue dawn); ch 4 L129-L148 (three Y5 seats empty, "family leave", no mention of nights). Ch 3 and ch 4 name different years. FIX: missing for at least three nights; the one Year 5 list stays.
-- P9 (owner 9) Veil too simple: ch 3 L111-L115, ch 11 L243-L301, ch 36 L197-L305. Canon has tells but no combat form [creatures 312-326]. FIX: a dated owner order for three stages (paper human, split skin and many joints, grey body in Inead light), keeping the tells and public silence.
+- P9 (owner 9) Veil too simple: ch 3 L111-L115, ch 11 L243-L301, ch 36 L197-L305. Canon has tells but no combat form [creatures 312-326]. FIX: a dated owner order for three stages (paper human, split skin and many joints, gray body in Inead light), keeping the tells and public silence.
 - P10 (owner 10) Eden's Veil kills: ch 3 L25 "He had seen four of them". Canon: 31 killed in five years [groups 39]. FIX: the line and one or two earlier fights referenced.
 - P11 (owner 11) Ysolde at scene with orders only: ch 12 L13-L117 (on site) and ch 3 flashback L9-L13. OWNER DECISION: which one to move or cut.
-- P12 (owner 12) Vesk: ch 3 L125-L131 (guard, no armour, not a Pillar); ch 11 L375 ("one of the shadow fighters", fox); ch 12 L9-L10 (fox); ch 22 L317-L359 (no armour); ch 36 L17-L47 (fox; "Call me Lieutenant"). Canon: Pillar X, [Lantern Shade] black Void armour with one slit of light [kits 334, 437]; Pillars always wear black armour with the label [equipment 17].
+- P12 (owner 12) Vesk: ch 3 L125-L131 (guard, no armor, not a Pillar); ch 11 L375 ("one of the shadow fighters", fox); ch 12 L9-L10 (fox); ch 22 L317-L359 (no armor); ch 36 L17-L47 (fox; "Call me Lieutenant"). Canon: Pillar X, [Lantern Shade] black Void armor with one slit of light [kits 334, 437]; Pillars always wear black armor with the label [equipment 17].
 - P13 (owner 13) rooftop: ch 1 L7 ("sixty-one mornings"), L95 ("since the first week of term"). Canon: sleeps on the roof since Year 1 [premise 10; characters 17]. FIX: four years; "sixty-one" = this term's Spell Grammar absences.
 - P14 (owner 14, line sweep) found the rest below.
 
@@ -311,7 +311,7 @@ Scope: all 39 chapter files read line by line against input/bible, input/rules a
 - Ch 22 L111, L235, L349, L383: Gorrath uses a hammer; canon Gorrath has a great shield [kits 428-429]. FIX: shield.
 - Ch 22 L229 and ch 32 L282-L288: Mirelle opens a black opening (a Door power) that only Eden's Vacuss Door has in canon [kits 419-426]. OWNER DECISION or cut.
 - Ch 28 L45 "followed Ione ... on the road from Silverfell": no canon link. FIX or cut.
-- Ch 31 L369-L371 grey-coat groundskeeper with a humming habit: an unplanned red herring (Strent hums the lullaby, ch 14). Keep or cut.
+- Ch 31 L369-L371 gray-coat groundskeeper with a humming habit: an unplanned red herring (Strent hums the lullaby, ch 14). Keep or cut.
 - Ch 33 L340-L352 the King: "Did she tell you about the cold?": unplanned hint; knowledge.md says the King knows from 343. OWNER DECISION.
 - Ch 35 L337-L351 Seraphine's "lodge", "nine" vs "eleven men": no canon. OWNER DECISION (canon it or cut).
 - Ch 37 L321-L323: scarf confusion: Eden wears Lysette's scarf (ch 33-35), yet the text says "His scarf" and then "Her scarf". FIX.
@@ -337,7 +337,7 @@ R1. cast_check.py over ch 1-39: 0 errors, 0 warnings. It does not check canon su
 R2. No first-mention look rule: N13 counts repeats only; it does not require the first mention to carry a look (ch 1 Eden, ch 2 Felix/Rowan/Valerius).
 R3. No meta-word guard (outline, S1/S2, arc, chapter) and no POV guard (we/us/our in narration).
 R4. No name registry: Pell/Pellor/Harrow/Bertram/Okoru/Edrin collisions are not checked against the cast.
-R5. Bible gaps that steered the writer wrong: Veil combat stage; Pillar presentation (armour, label) only in equipment, not in the outline rows; Ball date not locked; the "hard to notice" mechanic exists as prose only (relationships.md); the four-year roof habit is not written in the outline.
+R5. Bible gaps that steered the writer wrong: Veil combat stage; Pillar presentation (armor, label) only in equipment, not in the outline rows; Ball date not locked; the "hard to notice" mechanic exists as prose only (relationships.md); the four-year roof habit is not written in the outline.
 R6. Prior audit rows (above) said "none" for ch 1-3 because they checked the security model, not prose.
 
 ### F. Permanent fixes proposed (NOT applied; apply after the owner's order)
@@ -356,7 +356,7 @@ Q3 King Aldric in ch 20 -> King Theodric IV (canon). Is "Aldric Argentine" (glos
 Q4 Ball date: Sat 12 Dec (proposal)?
 Q5 Ysolde's scene: cut ch 3 flashback, or move ch 12 on-site orders to a later chapter?
 Q6 Seraphine's "lodge" (ch 35): canon it or cut?
-Q7 Vesk: Pillar in black armour from now on (approve)?
+Q7 Vesk: Pillar in black armor from now on (approve)?
 Q8 Lysette's first recognition in ch 1 (approve the rewrite)?
 
 ### H. Corrections after the advisor review (2026-12-08; these override the lines above where they differ)
@@ -364,16 +364,16 @@ Q8 Lysette's first recognition in ch 1 (approve the rewrite)?
 - Mirelle's blade through a black opening (ch 32 L282-L288): NOT a fault. Row ch 32 prescribes it and Eden opens the door himself (systems.md 394). Dropped from the fix list. Ch 22 L229 ("she stepped through a black opening") is a wording question only.
 - Lantern nine: the double assignment starts in ch 10 (text: the folded slip belongs to an absent student and "lantern nine" floats lit). Rowan has lantern nine in rows ch 6 and text ch 6-9. Row ch 10 gives no number. FIX: ch 10 text; row ch 10 may name the lantern.
 - Ball date: row ch 24 = "Sat 12 Dec". CANON = Sat 12 Dec. Only ch 9 ("three days") and ch 21 ("nine days" from Tue 8 Dec) need fixing. Ch 1 "six weeks" is close (about 5.7 weeks) and stays. Owner question Q4 is resolved by the row.
-- Row-level roots (fix the row before the chapter): row ch 2 says "Eden answers Brandmeier in six correct words" (count never defined: this is the owner's point 5) and "the officers who leave at a nod" (point 7). Row ch 1 says Lysette sits "unaware he is there" (point 1: the text departs from its own row). Row ch 11 says "a Pillar's shadow" (text: "one of the shadow fighters": point 12). Row ch 3: "Garo-style" is written for the armour; no Veil combat stage is in any row (point 9).
+- Row-level roots (fix the row before the chapter): row ch 2 says "Eden answers Brandmeier in six correct words" (count never defined: this is the owner's point 5) and "the officers who leave at a nod" (point 7). Row ch 1 says Lysette sits "unaware he is there" (point 1: the text departs from its own row). Row ch 11 says "a Pillar's shadow" (text: "one of the shadow fighters": point 12). Row ch 3: "Garo-style" is written for the armor; no Veil combat stage is in any row (point 9).
 - Vesk first appearance: kits.md 437 says "ch 3 (arc 1, silent)". The text has him speak at L125-L131 ("Clean?"). Add to point 12.
-- Questions left for the owner (after the corrections): Q2 Okoru (one-armed woman in canon, or a man); Q3 "Aldric" (King Theodric in canon; what is "Aldric Argentine" in the glossary); Q5 Ysolde's scene (ch 3 flashback vs ch 12 on site); Q6 Seraphine's "lodge" (ch 35). Q1 Brandmeier: keep canon unless ordered. Q7 (Vesk armour) and Q8 (Lysette's first look) are answered by owner points 12 and 1.
+- Questions left for the owner (after the corrections): Q2 Okoru (one-armed woman in canon, or a man); Q3 "Aldric" (King Theodric in canon; what is "Aldric Argentine" in the glossary); Q5 Ysolde's scene (ch 3 flashback vs ch 12 on site); Q6 Seraphine's "lodge" (ch 35). Q1 Brandmeier: keep canon unless ordered. Q7 (Vesk armor) and Q8 (Lysette's first look) are answered by owner points 12 and 1.
 - Sequencing of P-1 (cast and meta guards): tools/ci.py does NOT run cast_check. tools/gate.py runs cast_check only for the chapter being promoted (lo..hi = n..n). So new name guards cannot block CI; they bite only the next chapter, and the old chapters are fixed by rewrite order. State this in the proposal.
 - Where the HOLD sits: commit a1375ba is on origin/claude/sync-github-local-repo-20dcab. origin/main is still at 08bcfb8 (no HOLD). Any producer that pulls main will not see the HOLD until the branch is merged to main.
-- Vesk is named "Vesk" in ch 11 L370-L375 without an armour: point 12 applies there too.
+- Vesk is named "Vesk" in ch 11 L370-L375 without an armor: point 12 applies there too.
 
 ### I. Repairs applied (owner orders 2026-12-08: fix all points in the chapters, Okoru male, Aldric not king, Ysolde clarified, lodge decided by the AI, automatic canon check)
 - Applied by `tools/chapter_canon.py --fix` (canon_fix list): Seraphine Aurenmark, Rowan Tallis, Clara Belmont, Felix Ashgrove, Felix Perrin Ashgrove, Duke Aldous, King Theodric IV, Minister Dorran, Minister Ardell, Master Tennick (all wrong forms removed in chapters 1-39).
-- Hand edits by targeted sentence replacement (not whole-scene rewrites; each replacement checked for exactly one match): ch 1 (Lysette does not know Eden until he gives his name; four years of roof; dream line; Eden's look; "headmistress" for the paper); ch 2 (Mistress Brandmeier; six-word joke; Felix and Valerius looks; a fifth-year classmate, not an officer); ch 3 (three Friday students; Vesk in armour; "dozens" of Veils; Veil stage 2 and 3; Ysolde's office, not the lower hall); ch 4 (Seraphine's hair); ch 5 (speaker tag); ch 6-9 (surnames in roll; vice-headmaster; "a month away" for the Ball); ch 10 (lantern fourteen); ch 11 (report, not outline; Vesk armour; Veil stage 2); ch 12 (Ysolde's reason for coming; cellar since 1 Nov; no fox); ch 13 (cellar and walked in; sergeant says "Sign"); ch 14-15 (vice-headmaster; lantern fourteen; truck "eight days ago"); ch 17 (vice-headmaster sign; "He kept his hands still"); ch 18 (no Valerius list line); ch 19 (POV "us"; ribbon not [Liss]); ch 21 (four days); ch 22 (Gorrath's shield; Vesk armour); ch 23, 25, 28, 29 (wording; Tobin; Silverfell line); ch 30 (Tobin; spelling joke "Duke Aldus"); ch 31 (Okoru posted to the Wall; brown apron; no wrong tune); ch 33 (the king's scarf line; Lysette Hollen linked); ch 35 (no knowledge label in prose); ch 36 (Vesk in armour; Hask's Veil stages); ch 37 (scarves); ch 38 (ending); ch 39 (Okoru's story).
+- Hand edits by targeted sentence replacement (not whole-scene rewrites; each replacement checked for exactly one match): ch 1 (Lysette does not know Eden until he gives his name; four years of roof; dream line; Eden's look; "headmistress" for the paper); ch 2 (Mistress Brandmeier; six-word joke; Felix and Valerius looks; a fifth-year classmate, not an officer); ch 3 (three Friday students; Vesk in armor; "dozens" of Veils; Veil stage 2 and 3; Ysolde's office, not the lower hall); ch 4 (Seraphine's hair); ch 5 (speaker tag); ch 6-9 (surnames in roll; vice-headmaster; "a month away" for the Ball); ch 10 (lantern fourteen); ch 11 (report, not outline; Vesk armor; Veil stage 2); ch 12 (Ysolde's reason for coming; cellar since 1 Nov; no fox); ch 13 (cellar and walked in; sergeant says "Sign"); ch 14-15 (vice-headmaster; lantern fourteen; truck "eight days ago"); ch 17 (vice-headmaster sign; "He kept his hands still"); ch 18 (no Valerius list line); ch 19 (POV "us"; ribbon not [Liss]); ch 21 (four days); ch 22 (Gorrath's shield; Vesk armor); ch 23, 25, 28, 29 (wording; Tobin; Silverfell line); ch 30 (Tobin; spelling joke "Duke Aldus"); ch 31 (Okoru posted to the Wall; brown apron; no wrong tune); ch 33 (the king's scarf line; Lysette Hollen linked); ch 35 (no knowledge label in prose); ch 36 (Vesk in armor; Hask's Veil stages); ch 37 (scarves); ch 38 (ending); ch 39 (Okoru's story).
 - Canon additions: creatures.md (Veil stages); secrets.md (Seraphine's lodge); timeline.md (missing students); glossary.md (new names); canon-facts.json (Okoru male; Ball Sat 12 Dec; lodge).
 - Checks after the repairs: chapter_canon 1-39: 0 errors; gate.py --check on every chapter: no ISSUE/ERROR outside the record step; validate: only "not committed" until bk.py records the chapters; test_tools: ALL TESTS PASSED; ci.py: GREEN.
 - NOT done, stated plainly: (1) the full reading of each edited chapter top to bottom after the edits was not repeated; each edit was checked for exact match and the gate ran, but no complete re-read; (2) ch 1 Rowan's look is one cue (messy hair), not the full look; (3) bk.py chapter summaries were not rewritten; (4) the outline rows for ch 12-13 were not changed (the timeline change is in the text and in timeline.md only).

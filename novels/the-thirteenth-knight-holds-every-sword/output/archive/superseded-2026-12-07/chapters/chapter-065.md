@@ -4,7 +4,7 @@
 
 The arena stayed open after the scream.
 
-Eden moved with the crowd, dark-brown hair stuck to his forehead, the cloth still tied around his sore wrist. The smell of burnt cloth and hot stone cut through the grey dust.
+Eden moved with the crowd, dark-brown hair stuck to his forehead, the cloth still tied around his sore wrist. The smell of burnt cloth and hot stone cut through the gray dust.
 
 Clara Belmont was already on her knees beside the burned boy.
 

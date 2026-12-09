@@ -32,11 +32,11 @@ One `## Ch N - Title` block per chapter, replaced by tools/bk.py.
 - Lysette notices the delayed-but-danger-fast reaction; Okoru watches Eden too long.
 
 ## Ch 5 Undercroft Drill
-- hook: the cracked core is packed with grey dust.
+- hook: the cracked core is packed with gray dust.
 - Undercroft drill: rigged construct (limiter cut, doubled core plate) targets Lysette in stone-circle maze; Rowan/Clara held across maze.
 - Lysette fights well and long, breaks arms/leg options, uses [Recall Step] (first use) to step into replayed footprints into blind spot.
 - Construct pins Lysette at north wall as oiled false wall timer nears three minutes; Eden uses jammed practice bar and wall timing (no powers) to pull her clear.
-- Jammed joint locks; construct's core dies on Lysette's crack; Okoru finds grey dust and doubts "by feel".
+- Jammed joint locks; construct's core dies on Lysette's crack; Okoru finds gray dust and doubts "by feel".
 
 ## Ch 6 Quiet Squad
 - hook: the requisition for the construct's core was signed by a master who died last year.
@@ -53,7 +53,7 @@ One `## Ch N - Title` block per chapter, replaced by tools/bk.py.
 
 ## Ch 8 Moonlight Grading
 - hook: Strent says "Wren. A Thornmere name. Your mother must have sung that to you too." Eden never told anyone she sang.
-- Eden and Felix trace grey dust in lamp-less Undercroft workshops; find dead master's signed requisition and drag marks.
+- Eden and Felix trace gray dust in lamp-less Undercroft workshops; find dead master's signed requisition and drag marks.
 - Saboteur in dark-red trim returns for dust; Felix pins cloth bag with [Nera] (mana-lock, no kill, no proof) but saboteur escapes.
 - On stair, Vice-headmaster Halvard Strent grades by moonlight, hums Eden's mother's lullaby, and links Wren to Thornmere.
 

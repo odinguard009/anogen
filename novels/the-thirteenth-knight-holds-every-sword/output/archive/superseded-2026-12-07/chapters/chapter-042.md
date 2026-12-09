@@ -4,11 +4,11 @@
 
 Roll call, the morning name check, was at seven in the camp yard.
 
-Eden was still under the wall when the bell hit the rail. He came up the lower stair with grey dust from the tunnel in his coat seams and the grey smell caught in his throat. The camp above was already moving. Kettles clanged. Boots went over frozen boards. Somewhere near the horse line a man was swearing at a frozen strap.
+Eden was still under the wall when the bell hit the rail. He came up the lower stair with gray dust from the tunnel in his coat seams and the gray smell caught in his throat. The camp above was already moving. Kettles clanged. Boots went over frozen boards. Somewhere near the horse line a man was swearing at a frozen strap.
 
 He had two minutes.
 
-Two minutes was not enough to cross the yard, reach his tent, wash the grey off his hands, and stand where Lysette could count him.
+Two minutes was not enough to cross the yard, reach his tent, wash the gray off his hands, and stand where Lysette could count him.
 
 Gorrath's voice woke in the back of his mind, warm and pleased with itself.
 
@@ -302,7 +302,7 @@ Rowan built his fort too wide and too low. Felix built a wall in front of himsel
 
 Eden, tall and straight-backed, sat on the stores steps and watched.
 
-The camp had been hard all week. Grey dust in the seams of every glove. Night watches. The tunnel under the wall. The conscript's wrist turning bad from one drop. Snow should have felt foolish after that.
+The camp had been hard all week. Gray dust in the seams of every glove. Night watches. The tunnel under the wall. The conscript's wrist turning bad from one drop. Snow should have felt foolish after that.
 
 It did.
 
@@ -376,7 +376,7 @@ The cooks had made bean stew and hard bread. It tasted of smoke and salt and was
 
 Eden took the end of a bench where he could see the yard and the office door.
 
-The tunnel was still under them. The oil line was still there. The hobnailed print in the grey dust had not moved from his mind all day. He held the heat from the cup in his hands and let the camp noise sit over those thoughts.
+The tunnel was still under them. The oil line was still there. The hobnailed print in the gray dust had not moved from his mind all day. He held the heat from the cup in his hands and let the camp noise sit over those thoughts.
 
 Rowan and Clara came over with one blanket between them.
 

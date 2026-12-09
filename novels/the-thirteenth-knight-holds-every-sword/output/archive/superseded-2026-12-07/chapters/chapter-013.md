@@ -68,17 +68,17 @@ Eden put the lance point into the shadow under the lamp bench.
 
 **[Shadow Reach]**.
 
-The point came out behind the thing's neck. The grey core showed for one blink, a knot no bigger than a fist.
+The point came out behind the thing's neck. The gray core showed for one blink, a knot no bigger than a fist.
 
 He drew [Inead].
 
 Gold light touched the copper frame. He cut once.
 
-The skin turned to glass. The grey body fell out and broke on the stone floor. The voices stopped one by one. The last one said, "You smell of the deep dark."
+The skin turned to glass. The gray body fell out and broke on the stone floor. The voices stopped one by one. The last one said, "You smell of the deep dark."
 
 The mana orb on the wall gave one tone. Then it stopped.
 
-The lamp-house smelled of hot copper and grey dust. The technician's face was still tired. In death, the borrowed expression had slipped away, and he looked like the man who had eaten bread at supper.
+The lamp-house smelled of hot copper and gray dust. The technician's face was still tired. In death, the borrowed expression had slipped away, and he looked like the man who had eaten bread at supper.
 
 Eden let the armor fade. He wiped the blade on a cloth. The gold light went out of [Inead] slowly, like a lamp turned down.
 
@@ -86,7 +86,7 @@ Eden lowered the blade. The two-minute charge began. He did not need another sho
 
 He set the technician's body down gently. He screwed the lamp back into its socket. He wiped the floor with a cloth from his pocket. The body would be found in the morning. The lamps would still be burning. No one would know who had walked up the stair.
 
-He took the wrench and put it back on the bench. He checked the floor twice for grey dust. He checked the stair for prints. His boots had left marks on the landing, but students left marks there every day.
+He took the wrench and put it back on the bench. He checked the floor twice for gray dust. He checked the stair for prints. His boots had left marks on the landing, but students left marks there every day.
 
 On the way down, he passed a poster about lamp safety. It showed a technician smiling. Eden had seen the real technician that morning, and the poster belonged to a different world.
 

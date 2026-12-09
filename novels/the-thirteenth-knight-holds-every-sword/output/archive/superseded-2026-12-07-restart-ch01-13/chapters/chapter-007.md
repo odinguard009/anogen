@@ -216,7 +216,7 @@ Then she turned back to the line.
 
 Eden looked down.
 
-The card was black. A pressed ash-rose was sealed under its surface, grey petals flat and perfect. Three words were written beneath it.
+The card was black. A pressed ash-rose was sealed under its surface, gray petals flat and perfect. Three words were written beneath it.
 
 *Remember Thornmere.*
 
@@ -336,7 +336,7 @@ Eden reached the door at the end of the hall and pushed it open.
 
 Cold air came in.
 
-The yard below was grey and ordinary. Students crossed it in pairs. A bell rang somewhere behind him.
+The yard below was gray and ordinary. Students crossed it in pairs. A bell rang somewhere behind him.
 
 The black card sat in his book like it belonged there.
 

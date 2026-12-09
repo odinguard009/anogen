@@ -58,7 +58,7 @@
   {
    "id": "eden-eyes",
    "pattern": "\\bdark-eyed\\b",
-   "why": "Eden's eyes are gold (the Argentine mark); for other people name the colour"
+   "why": "Eden's eyes are gold (the Argentine mark); for other people name the color"
   },
   {
    "id": "place-names",
@@ -124,7 +124,7 @@
   {
    "id": "felix",
    "names": "Felix",
-   "look": "grey-green eyes|narrow shoulders|dark messy hair|messy dark hair|lean build",
+   "look": "gray-green eyes|narrow shoulders|dark messy hair|messy dark hair|lean build",
    "first_max": 3
   },
   {
@@ -148,25 +148,25 @@
   {
    "id": "ysolde",
    "names": "Ysolde",
-   "look": "pinned[- ]back|grey eyes|pale,? tired|neat plain coat",
+   "look": "pinned[- ]back|gray eyes|pale,? tired|neat plain coat",
    "first_max": 3
   },
   {
    "id": "hildegard",
    "names": "Hildegard|Ostwald",
-   "look": "iron-grey|clouded eye|half-blind",
+   "look": "iron-gray|clouded eye|half-blind",
    "first_max": 3
   },
   {
    "id": "aldous",
    "names": "Aldous",
-   "look": "grey temples|gold eyes",
+   "look": "gray temples|gold eyes",
    "first_max": 3
   },
   {
    "id": "strent",
    "names": "Strent",
-   "look": "grey-brown hair|mild (?:brown )?eyes",
+   "look": "gray-brown hair|mild (?:brown )?eyes",
    "first_max": 3
   },
   {

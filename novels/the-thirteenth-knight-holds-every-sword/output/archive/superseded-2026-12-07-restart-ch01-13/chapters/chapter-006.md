@@ -180,7 +180,7 @@ Rowan gave up with dignity, which meant he stopped talking for almost ten second
 
 The first practice was in the chapel corridor.
 
-The corridor ran along the north side of the academy. One wall held old frescoes, painted long before Hallowcrest became a knight school. The paint had faded in patches. A line of arched windows let in thin grey light. The floor was stone, worn smooth in the middle where students had walked for years.
+The corridor ran along the north side of the academy. One wall held old frescoes, painted long before Hallowcrest became a knight school. The paint had faded in patches. A line of arched windows let in thin gray light. The floor was stone, worn smooth in the middle where students had walked for years.
 
 There were no lamps in the corridor. The windows were enough on a clear day, and the sky was pale. The air smelled of old paint and cold stone.
 

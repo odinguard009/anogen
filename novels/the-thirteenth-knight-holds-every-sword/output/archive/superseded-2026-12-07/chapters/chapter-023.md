@@ -122,7 +122,7 @@ The pistol woman looked at the gaps. She could not see a man in any of them. She
 
 The sword fell from the first man's hand.
 
-Then the old man, on the floor, began to laugh. He laughed until he coughed. Eden looked at him. The old man had grey veins at his wrist.
+Then the old man, on the floor, began to laugh. He laughed until he coughed. Eden looked at him. The old man had gray veins at his wrist.
 
 "You are not an army," the old man said.
 
@@ -196,6 +196,6 @@ He nodded once.
 
 Ysolde turned to the officers. "Take the prisoners."
 
-Eden walked out into the street. The sky was grey at the edge. The Chill followed him for a block, then faded into the ordinary cold of morning.
+Eden walked out into the street. The sky was gray at the edge. The Chill followed him for a block, then faded into the ordinary cold of morning.
 
 He stopped at a corner and looked at his left hand. The gauntlet was black again. The feather was inside it, small and silver, and it had been there the whole time.

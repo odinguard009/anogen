@@ -66,7 +66,7 @@ He crouched and watched the door.
 
 He crouched by the door.
 
-Up close the wood smelled of oil and old grey dust.
+Up close the wood smelled of oil and old gray dust.
 
 A crack of light showed at the bottom.
 
@@ -82,7 +82,7 @@ He was broad, coat fell to the elbows.
 
 When he turned, Eden saw his wrist.
 
-A grey seam ran under the skin.
+A gray seam ran under the skin.
 
 Not a scar.
 
@@ -184,7 +184,7 @@ He looked at the empty patch of floor.
 
 He looked at the lamp.
 
-He scratched his wrist where the grey seam ran.
+He scratched his wrist where the gray seam ran.
 
 Eden kept still.
 
@@ -376,7 +376,7 @@ The watchman lunged over him and swung down.
 
 Eden caught the man's wrist.
 
-The grey seam was warm under his fingers.
+The gray seam was warm under his fingers.
 
 Too warm.
 

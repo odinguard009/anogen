@@ -3,9 +3,9 @@ Kind: LEDGER | Owns: who knows what since which chapter | Not here: hidden truth
 Owner rule: Eden's identity as an ARGENTINE and as the THIRTEENTH VIGIL is NOT revealed to anyone, friends included, until the planned reveal chapter. It comes out slowly. Before its chapter, no character outside the "knows" column may say it, act on it, or show that they know it. Hints are allowed (a doubt, a coincidence, a clue the reader sees and the character misreads), never a statement. Every chapter must obey this table. Write or judge a chapter only after reading it. If a chapter needs someone to know sooner, that is an OWNER decision: log the question in input/proposals.md, do not just write it.
 
 ## S1. Eden is the Argentine heir (Duke Aldous Argentine is his father)
-- Cover story (canon, bible/characters.md): in public the Duke has a son raised quietly by tutors in the north, never seen (rumour: sickly, dead or invented). Day to day Eden is **Eden Wren**, a Thornmere-born commoner ward on a royal scholarship. Nobody connects the two.
+- Cover story (canon, bible/characters.md): in public the Duke has a son raised quietly by tutors in the north, never seen (rumor: sickly, dead or invented). Day to day Eden is **Eden Wren**, a Thornmere-born commoner ward on a royal scholarship. Nobody connects the two.
 - KNOWS from ch 1: Eden, Duke Aldous, King Theodric, Ysolde Lisle, the Argentine household staff (Greta Vos, Bertram Quell and the other house staff; they never speak of it outside the house).
-- Reveals (outline wins): 151 a claimant says the house name (rumour); 160 Eden declares himself at the Council of Masters; 166-168 the blood test confirms; 198 Lysette and Eden trade middle names in private.
+- Reveals (outline wins): 151 a claimant says the house name (rumor); 160 Eden declares himself at the Council of Masters; 166-168 the blood test confirms; 198 Lysette and Eden trade middle names in private.
 - NOT allowed to know before ch 160: Felix, Lysette, Rowan, Clara, Valerius, Seraphine, Dame Ostwald, Okoru, Strent, school staff, any student. (Older notes said Ostwald and the twins know; the owner's order of 2026-12-01 overrides them.)
 - Allowed hints before 160: the Duke is kind to him; Eden is quiet in grand rooms; a crest or a house name appears in a scene that Eden watches from outside.
 

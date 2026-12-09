@@ -240,8 +240,8 @@ The sergeant's face went clear like glass.
 
 For one breath Eden saw through it.
 
-Grey skin.
-Grey mouth.
+Gray skin.
+Gray mouth.
 Empty eyes.
 
 A Veil.
@@ -274,7 +274,7 @@ He pulled the black opening wider in the threshold shadow.
 
 The Veil's lagging shadow slipped more.
 
-Its shadow came off the boards in ribbons. The skin along its jaw split like wet paper, grey underneath, and its fingers folded one joint too many.
+Its shadow came off the boards in ribbons. The skin along its jaw split like wet paper, gray underneath, and its fingers folded one joint too many.
 Its movements broke.
 One hand came fast.
 The other came late.
@@ -299,7 +299,7 @@ He cut once.
 The gold line took it through the neck.
 
 The face held for half a breath.
-Then it turned to grey dust.
+Then it turned to gray dust.
 
 The body fell apart on the boards.
 
@@ -352,7 +352,7 @@ No other door.
 One window.
 One rafter lamp, dead.
 
-The grey dust on the boards was already thinning in the damp air.
+The gray dust on the boards was already thinning in the damp air.
 
 He could not take the students out now.
 The quarter-hour rounds would pass this door.
@@ -372,7 +372,7 @@ He looked at the strip of shadow by the wall.
 
 The shadow moved.
 
-A shape rose out of it in black Void armour, with one slit of light in the helm.
+A shape rose out of it in black Void armor, with one slit of light in the helm.
 Vesk, a Pillar of the Void, came out of the dark without sound.
 He stood by the door with his eyes on the path.
 
@@ -380,7 +380,7 @@ He stood by the door with his eyes on the path.
 
 "Sergeant was wrong," Eden said.
 
-Vesk looked at the grey dust on the boards.
+Vesk looked at the gray dust on the boards.
 
 "Veil," he said.
 

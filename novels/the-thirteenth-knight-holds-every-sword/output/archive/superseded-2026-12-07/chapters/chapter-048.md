@@ -6,7 +6,7 @@ The floor opened at midnight.
 
 Eden heard the crack under the shouting first. Not wood. Stone.
 
-The yard stones jumped once under his boots. Then a seam split across the camp floor between the kitchen step and the burning barracks. Grey light came up through it, cold and dirty.
+The yard stones jumped once under his boots. Then a seam split across the camp floor between the kitchen step and the burning barracks. Gray light came up through it, cold and dirty.
 
 A hand came out of the crack.
 
@@ -14,7 +14,7 @@ Then another.
 
 Then too many to count.
 
-Husks pulled themselves up through the broken stone into the camp, grey skin wet with tunnel mud, mouths open without sound. They climbed over each other. They fell. They rose again.
+Husks pulled themselves up through the broken stone into the camp, gray skin wet with tunnel mud, mouths open without sound. They climbed over each other. They fell. They rose again.
 
 Someone rang the bell. Someone else screamed that the bell was no use.
 
@@ -44,7 +44,7 @@ He ran toward the widest break. The yard had become lanes of fire and smoke. Bur
 
 The boy ran. Two more Husks climbed from the crack. Eden took the first in the neck. The second caught his coat. He tore free and drove [Inead] through its chest.
 
-Grey dust burst over his hands.
+Gray dust burst over his hands.
 
 He pulled the blade back and kept moving. The whole camp was trying to make one line. It was not a clean line. It was cooks with cleavers, guards with pikes, teachers with warded coats, cadets with shaking hands. It bent around burning tents and broke where the ground had opened.
 
@@ -164,7 +164,7 @@ Clara flinched and pressed harder to her wound.
 
 Eden moved to the front again.
 
-He cut down one Husk, then another. A third caught his sleeve. He ripped free and stabbed it through the mouth. Grey dust filled his eyes. He blinked it away and blocked the next one with the lance shaft. The Husk bit at the wood. Eden kicked its knee and cut through its neck. Behind him Rowan slammed [Oris] into a Husk's chest. The shield's gold band flashed. Rowan drove forward and crushed the Husk against the tent pole. Felix fired twice. One shot missed in the smoke. The second hit. Lysette stepped over a fallen bucket, aimed, and fired into a Husk climbing over Okoru's pike.
+He cut down one Husk, then another. A third caught his sleeve. He ripped free and stabbed it through the mouth. Gray dust filled his eyes. He blinked it away and blocked the next one with the lance shaft. The Husk bit at the wood. Eden kicked its knee and cut through its neck. Behind him Rowan slammed [Oris] into a Husk's chest. The shield's gold band flashed. Rowan drove forward and crushed the Husk against the tent pole. Felix fired twice. One shot missed in the smoke. The second hit. Lysette stepped over a fallen bucket, aimed, and fired into a Husk climbing over Okoru's pike.
 
 "Left!" she called.
 
@@ -180,9 +180,9 @@ He came from the seam like the others, but he was not a Husk.
 
 He was broad, bald, and smiling.
 
-A grafted arm hung at his right side, swollen and grey under torn cloth. The skin around it looked dead. The fingers were too thick.
+A grafted arm hung at his right side, swollen and gray under torn cloth. The skin around it looked dead. The fingers were too thick.
 
-The man grabbed a running cadet by the neck. The cadet kicked and clawed at the grey hand.
+The man grabbed a running cadet by the neck. The cadet kicked and clawed at the gray hand.
 
 The man lifted him off the ground.
 
@@ -190,7 +190,7 @@ The man lifted him off the ground.
 
 No one answered.
 
-The grey arm swelled.
+The gray arm swelled.
 
 Eden heard the bone before he understood it.
 
@@ -204,9 +204,9 @@ The grafted arm swung.
 
 Eden knew the graft name from a Vigil report. **[Grask]**.
 
-The arm grew wider as it moved, grey flesh splitting at the seams. It caught the teacher around the ribs and crushed. The teacher fell.
+The arm grew wider as it moved, gray flesh splitting at the seams. It caught the teacher around the ribs and crushed. The teacher fell.
 
-The grey on the man's arm spread another inch toward his shoulder.
+The gray on the man's arm spread another inch toward his shoulder.
 
 He looked at it and smiled wider.
 
@@ -236,13 +236,13 @@ Harrow laughed again.
 
 He came fast.
 
-The grey arm came first.
+The gray arm came first.
 
 Eden ducked under it. The grafted hand smashed a tent pole behind him. Wood exploded.
 
 Eden cut at Harrow's side. Harrow, gaunt and scarred, turned and caught [Inead] on a short iron blade in his human hand. The blades rang.
 
-The grey arm came again.
+The gray arm came again.
 
 Eden jumped back. The fingers missed his throat by a hand's width. The smell hit him then.
 
@@ -254,11 +254,11 @@ Harrow grinned.
 
 "You know it," he said.
 
-He swung the grey arm low. Eden vaulted over it and landed in the snow. A Husk lunged from the side. Eden cut it without looking.
+He swung the gray arm low. Eden vaulted over it and landed in the snow. A Husk lunged from the side. Eden cut it without looking.
 
 Harrow used the moment.
 
-The grey arm caught Eden's shoulder and threw him into a burning tent frame. Eden hit hard. Fire jumped up the canvas beside his face.
+The gray arm caught Eden's shoulder and threw him into a burning tent frame. Eden hit hard. Fire jumped up the canvas beside his face.
 
 He rolled away before the frame collapsed.
 
@@ -268,7 +268,7 @@ Harrow was already coming.
 
 Eden got one knee under him and raised [Inead].
 
-The grey hand came down.
+The gray hand came down.
 
 Eden moved left. The hand hit the snow and sank deep into the frozen ground.
 
@@ -282,7 +282,7 @@ Eden stood.
 
 Behind Harrow, through the smoke, he saw Master Halvard Strent.
 
-Strent, with neat grey-brown hair and a mild face, was not fighting.
+Strent, with neat gray-brown hair and a mild face, was not fighting.
 
 He stood by the officers' table with a lamp in one hand and a list in the other, calm as a man taking attendance.
 
@@ -308,7 +308,7 @@ Eden's grip tightened.
 
 Harrow came again.
 
-The grey arm smashed into a barrel. Water burst over the snow.
+The gray arm smashed into a barrel. Water burst over the snow.
 
 Eden stepped in close, inside the arm's reach, and cut across Harrow's ribs. Harrow snarled and drove his knee up.
 
@@ -316,13 +316,13 @@ Eden took it in the thigh and stumbled.
 
 Harrow's human blade came down.
 
-Eden blocked with [Inead]. The force shook his arms. The grey arm grabbed for his head. Eden dropped flat.
+Eden blocked with [Inead]. The force shook his arms. The gray arm grabbed for his head. Eden dropped flat.
 
 The hand closed on empty air above him.
 
-He rolled, came up behind Harrow, and slashed at the grey shoulder. The blade cut.
+He rolled, came up behind Harrow, and slashed at the gray shoulder. The blade cut.
 
-Black-grey blood spilled.
+Black-gray blood spilled.
 
 Harrow roared.
 
@@ -340,15 +340,15 @@ Harrow stood over a fallen conscript boy near the broken seam. The boy could not
 
 Harrow grabbed him by the hair and hauled him up.
 
-The grey hand closed around the boy's throat.
+The gray hand closed around the boy's throat.
 
 Harrow looked at Eden.
 
 "Now," he said.
 
-Eden climbed to his feet and swung [Inead] at Harrow's neck. Harrow blocked with his knife and kicked Eden back. Eden slid in the snow, caught himself, and lunged again. He cut Harrow's shoulder and drove him into a burning tent pole. Harrow struck back with the grey arm. Eden ducked and slashed across Harrow's chest. Harrow grabbed the pole, pulled it loose, and swung it at Eden. Eden cut the pole in half and kicked Harrow in the stomach. Harrow fell back into the snow and rolled to his feet. Eden rushed in and cut at his neck.
+Eden climbed to his feet and swung [Inead] at Harrow's neck. Harrow blocked with his knife and kicked Eden back. Eden slid in the snow, caught himself, and lunged again. He cut Harrow's shoulder and drove him into a burning tent pole. Harrow struck back with the gray arm. Eden ducked and slashed across Harrow's chest. Harrow grabbed the pole, pulled it loose, and swung it at Eden. Eden cut the pole in half and kicked Harrow in the stomach. Harrow fell back into the snow and rolled to his feet. Eden rushed in and cut at his neck.
 
-Harrow caught the blade on his knife and shoved Eden away. Eden stumbled, turned, and blocked the grey arm as it came crashing down again.
+Harrow caught the blade on his knife and shoved Eden away. Eden stumbled, turned, and blocked the gray arm as it came crashing down again.
 
 The fire moved in the smoke around them.
 

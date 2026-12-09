@@ -29,7 +29,7 @@ On CHAPTER NUMBERS, `outline/arc-N.md` wins over the bible (input/style/techniqu
 | 5 | 201-250 | 50 | The Teeth | hold the narrowest place; first titan |
 | 6 | 251-300 | 50 | Across the Middle Sea | take the south back; Void Host revealed (290) |
 | 7 | 301-350 | 50 | The Void's Son | tribunal, faith, embargo |
-| 8 | 351-400 | 50 | The Grey Sea | naval war; Nihl; Felix lost and found |
+| 8 | 351-400 | 50 | The Gray Sea | naval war; Nihl; Felix lost and found |
 | 9 | 401-425 | 25 | Heaven Gate: The Vault | entry, Vault floors 4-6, Dragon revealed, mother truth (425) |
 | 10 | 426-450 | 25 | Heaven Gate: The Trial | ten Sovereigns, trial by relics, confession (450) |
 | 11 | 451-500 | 50 | The Skyspine | dead continent, Wellspring, first green grass |
@@ -58,7 +58,7 @@ Short arcs are deliberate, not filler: 25 chapters each for the two Heaven Gate 
 - Ten gods in mortal hosts; Eden carries Melsche and Sepiroth. 39 twists planted at least 10 chapters ahead.
 - A light comic chapter every 5-8 chapters, never inside a key emotional or tense scene. Short arcs get fewer, not denser, light chapters.
 - Politics: stakes, clock, rule, traps. Human reactions; no slap-face loops.
-- Horror (grey dust, the grafted, the dead, cold) lives only in battle chapters and scene-setting narration, never in dialogue or comic chapters (modules/genres/genres.md).
+- Horror (gray dust, the grafted, the dead, cold) lives only in battle chapters and scene-setting narration, never in dialogue or comic chapters (modules/genres/genres.md).
 - Every arc ends with a Resolution and a Hook; threads fed every <=40 chapters (process/records/threads.md).
 
 ## Four couples (bible/relationships.md; owner order 2026-12-01)
@@ -73,7 +73,7 @@ Short arcs are deliberate, not filler: 25 chapters each for the two Heaven Gate 
 - Arc 3 -> 4: Lysette learns truth (ch140) but rupture follows (141); convoy/Argentine duty pulls Eden south and identity pressure rises.
 - Arc 4 -> 5: public name/contract stabilizes Eden's cover only partly; Wall war makes Hushborn threat immediate.
 - Arc 5 -> 6: Wall defense proves invasion scale; eastern campaign/Thalrassa required to stop source routes.
-- Arc 6 -> 7: Grey Shepherd/host actions create political backlash; Void's Son frame forces tribunal.
+- Arc 6 -> 7: Gray Shepherd/host actions create political backlash; Void's Son frame forces tribunal.
 - Arc 7 -> 8: tribunal clears immediate legal trap but larger war opens; fleet/sea route becomes next front.
 - Arc 8 -> 9: sea victory and relic clues lead to Heaven Gate/Vault.
 - Arc 9 -> 10: Vault gives mother-truth anchor (425) and relic path; Trial tests worthiness/cost.

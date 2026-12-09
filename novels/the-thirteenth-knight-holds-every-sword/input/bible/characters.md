@@ -21,13 +21,13 @@ Kind: FACT | Owns: fixed profile of each named individual | Not here: current st
 - **Felix Ashgrove**, 18, Eden's one close friend, Rangers heir. LOOK: lean build, fair skin, dark messy hair, narrow shoulders, quick watchful eyes; carries rifle case like part of his body. Quiet straight man; "Eaten today?" daily. Befriended Eden on orders, stayed by choice. Loves Seraphine (couple 3). Class: Ranger. Job: Marksman (mana-lock rifle [Nera], owner order 2026-11-29 kept the rifle; 2026-12-01 moved the class from assassin to Ranger so class and weapon agree). Spirit: [Murk], shadow mechanical panther (bible/creatures.md).
 - **Crown Prince Valerius Aurenmark**, 18, Ladder 1, council president. LOOK: tall straight-backed build, pale-gold hair kept neat, sharp jaw, polished uniform, controlled posture. Serious rival (Verdict); hates that Eden hides. Vehra's host from 545. Loves Ishani (couple 2). Job: Duelist, Commander (greatsword [Kest]). Spirit: [Gallow], black mechanical wolf (bible/creatures.md).
 - **Princess Seraphine Aurenmark**, 18, his twin, Ladder 6. LOOK: slim lively build, pale-gold hair often tied with red ribbon, bright eyes, quick smile, restless hands. Playful; crush on Eden since he saved her at 12, refused kindly (142, outline; see input/modules/romance/romance-plan.md); falls for Felix; Assembly Speaker. Job: Red Blade (submachine gun [Liss], owner order 2026-11-29; replaces rapier). Spirit: [Rusk], red mechanical fox (bible/creatures.md).
-- **Dame Hildegard Ostwald**, headmistress. Half-blind, dry; knows only that Eden hides strength; she does not know he is an Argentine or the Thirteenth Vigil (process/records/knowledge.md). Job: Sage (nouliths: the three grey orbs [Iri]). Spirit: [Nocte], grey mechanical owl (bible/creatures.md).
+- **Dame Hildegard Ostwald**, headmistress. Half-blind, dry; knows only that Eden hides strength; she does not know he is an Argentine or the Thirteenth Vigil (process/records/knowledge.md). Job: Sage (nouliths: the three gray orbs [Iri]). Spirit: [Nocte], gray mechanical owl (bible/creatures.md).
 - **Tesfane Okoru**, one-armed instructor; sees through acts. LOOK: tall muscular build, dark skin, cropped black hair, one arm, scarred knuckles, still balanced posture. Job: Iron Fist (fists). Spirit: [Brann], iron mechanical bear (bible/creatures.md).
 - **Duke Aldous Argentine**, 50, father, Argent master. Loud, goofy; overwhelming in Sevar; weeps inside it alone. Job: Warrior (axe). Spirit: [Grisk], brown mechanical bear (bible/creatures.md).
 - **King Theodric IV**, 49. Warm, guilty son of the Iron King; wields Liora's sword Tamu. Holds a kill-order on Eden if the Void wakes. Job: Paladin (Tamu). Spirit: [Eilen], white mechanical stag (bible/creatures.md).
 - **Ysolde Lisle**, 38, king's secretary, Eden's handler. LOOK: slim build, dark hair pinned back, pale tired face, neat plain coat, straight seated posture. Deadpan; keeps Liora's letter. Job: Star Reader (cards). Spirit: [Sensu], silver mechanical crane (bible/creatures.md).
 - **Liora** (dead), mother: Valkyrie, the Dragon's host before Eden, greatest smith ever. Died sealing Eden.
-- **Halvard Strent**, beloved vice-headmaster, avoids lamps. LOOK: medium build, neat grey-brown hair, mild face, careful posture, clean teacher's coat. The Tailor, Liora's killer.
+- **Halvard Strent**, beloved vice-headmaster, avoids lamps. LOOK: medium build, neat gray-brown hair, mild face, careful posture, clean teacher's coat. The Tailor, Liora's killer.
 - **Ishani**, 20, Saravant, sleepless trickster, Niveth's secret host. Job: Summoner (arcane). Spirit: [Thalin], purple mechanical serpent (bible/creatures.md).
 - **The Tutor**: echo/remnant of Emperor Melsche; dream teacher. Eden is Melsche's reincarnation and living leader. A soul of the Void, always in black armor; not living (bible/creatures.md).
 - **Sepiroth**, Dragon of Heaven's Vault ("Landlord"): pompous, fond of Eden.
@@ -40,7 +40,7 @@ Kind: FACT | Owns: fixed profile of each named individual | Not here: current st
 
 ### House Argentine (reference)
 
-Ducal house, hereditary masters of the Order of the Throne (and heads of the Royal Guard), closest to the crown for centuries. Seat: Silverfell, a grey-stone palace on a lake two days north of Solmarch; town house in Solmarch's Crown Quarter. Gold eyes are the mark of the Argentine line (owner order 2026-12-01). Dark hair is common in the line; the gold eyes are the sign that people recognise.
+Ducal house, hereditary masters of the Order of the Throne (and heads of the Royal Guard), closest to the crown for centuries. Seat: Silverfell, a gray-stone palace on a lake two days north of Solmarch; town house in Solmarch's Crown Quarter. Gold eyes are the mark of the Argentine line (owner order 2026-12-01). Dark hair is common in the line; the gold eyes are the sign that people recognise.
 
 #### Comic surface, chilling depth
 The household is loud, warm and ridiculous, and every adult in it could defeat a regiment alone. Comedy and danger are in the same scene: the staff bicker about napkin folds while quietly disposing of six assassins between soup and fish.
@@ -60,7 +60,7 @@ The household is loud, warm and ridiculous, and every adult in it could defeat a
 All of them know Eden is the heir and are sworn to silence; none know the Thirteenth Vigil. Eden can only smile at them; they treasure the smile and pretend it is enough.
 
 #### Eden's hidden existence
-- At Eden's own request (age 13), his existence is hidden until he chooses to declare himself heir. Public story: the Duke has a son raised quietly by tutors in the north, never seen; rumours say sickly, or dead, or invented.
+- At Eden's own request (age 13), his existence is hidden until he chooses to declare himself heir. Public story: the Duke has a son raised quietly by tutors in the north, never seen; rumors say sickly, or dead, or invented.
 - Day-to-day he is Eden Wren, a Thornmere-born commoner ward on a royal scholarship, using his mother's cover surname (see timeline.md: why Wren is safe).
 - He declares himself at ch 160, by his own choice, to shield Rowan and Lysette in open court.
 
@@ -93,7 +93,7 @@ After every battle, alone, the Duke closes himself in Sevar, helm down, and sits
 #### Named works (appearance)
 1. **Aster** (Eden's armor; see bible/equipment.md). Forged before he was born to grow with him; sealed black by her Keeping at her death, so it looks like Umra. Evolves in stages (175, 199, 400, 446, 590, 795). keepsakes hold messages to Eden.
 2. **Sevar** (Duke Aldous's armor). Silver plate, lake-blue enamel, feather veins. Amplifies his Tenet Sentence. Holds keepsakes of her voice for him alone. Showpiece ch 193-194.
-3. **Tamu** and **Oru** (King Theodric's sword and mail). A plain grey sword that grows heavier for whoever attacks its bearer; mail that never rusts. Seen ch 345 when the king refuses to hand Eden over.
+3. **Tamu** and **Oru** (King Theodric's sword and mail). A plain gray sword that grows heavier for whoever attacks its bearer; mail that never rusts. Seen ch 345 when the king refuses to hand Eden over.
 4. **Eyra**: her own Valkyrie plate, forged in Heaven Gate. Found ch 425; worn by Lysette ch 446.
 5. **Inead**: she re-forged its broken blade before Eden was born and asked it to choose her son (reveal ch 176).
 6. **Thessa** and **Ynde**: Vault relics she mended; her feather mark inside (Felix notices it ch 47; nobody thinks about it).
@@ -126,7 +126,7 @@ Elysmar is alive. Its mind is Aiwa, the mother of every living thing on it, incl
 - The Emperor's "nothing" covers Eden. Aiwa cannot read nothing, but she can read its shape. The reading is live: at his Assessment he stood as Eden Wren with only a lance and a sword, so she read "Black Lancer, White Swordsman". When he acts with the Door she names what wraps him: Void Heir.
 - Why "Void Heir": she knows the lid on her Wound (Melsche) is ending inside Eden. Somebody must take over the Ending, or the Hush comes up. The name has two meanings: an heir to the lid, and a foreign body that must be kept apart. Aiwa is not sure which is true.
 - What she wants: to heal. Not a lid for ever, but the Wound closed, so nothing has to be kept out. That is the series ending (795): Lysette's Beginning and Eden's Ending and Keeping close the Wound; Eden gives up the Door; the Rejection lets him stay. His last reading is only his own name.
-- The Pillars and legions have no reading: she does not read what she did not birth. Hushborn lose their reading as they go grey.
+- The Pillars and legions have no reading: she does not read what she did not birth. Hushborn lose their reading as they go gray.
 
 #### Who knows
 Nobody. The Dragon suspects (it kept the Covenant's records). The Tutor knows and will not say.
@@ -143,5 +143,5 @@ Nobody. The Dragon suspects (it kept the Covenant's records). The Tutor knows an
 Remove any early mother-truth scenes (old ch 175). Hints only before ch 425.
 ### Arc 1 students from the exchange call list (added 2026-12-08)
 - **Piers Lund** (Year 5, Hallowcrest; the third name on the call list, still out after the exchange). Taken south after the 16-17 Nov rescue in a Crown Police truck with a copied seal; found alive in a sealed cell under the Mawgate (arc-1 ch 50); returns in arc-2 ch 51 with the family-leave letter withdrawn and a signed statement. He is never a fighter.
-- **Ione Marsh** (Year 5). Rescued from the boat-store (ch 11-12). Statement signed in ch 13. Overheard a grey-coat man and a guard about the third student. Present among the atrium hostages (ch 25).
+- **Ione Marsh** (Year 5). Rescued from the boat-store (ch 11-12). Statement signed in ch 13. Overheard a gray-coat man and a guard about the third student. Present among the atrium hostages (ch 25).
 - **Tomas Vell** (Year 5). Rescued with Ione (ch 12); his burn is healed by Clara beyond her standing (ch 12). Present among the atrium hostages (ch 25).

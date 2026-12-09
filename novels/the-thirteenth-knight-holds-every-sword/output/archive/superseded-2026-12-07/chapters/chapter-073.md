@@ -22,7 +22,7 @@ Eden spoke.
 
 He kept it simple.
 
-Warehouse seven. Three crates moved. Watchman with grey seam at wrist. Police raid from the front. Crate burst. Clerk burned. Runner caught outside. Runner died.
+Warehouse seven. Three crates moved. Watchman with gray seam at wrist. Police raid from the front. Crate burst. Clerk burned. Runner caught outside. Runner died.
 
 He stopped there.
 

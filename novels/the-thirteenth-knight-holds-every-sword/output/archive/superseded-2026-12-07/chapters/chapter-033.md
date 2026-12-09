@@ -76,7 +76,7 @@ Felix went red. "Sorry, Majesty."
 
 The king looked at him for one second. Then he smiled.
 
-"It is the grey dust," the king said. "It gets in everyone."
+"It is the gray dust," the king said. "It gets in everyone."
 
 "Yes, Majesty."
 
@@ -154,11 +154,11 @@ Felix went red again. "It was an accident."
 
 "It was loud."
 
-"It was the grey dust."
+"It was the gray dust."
 
-"There is no grey dust in that corner."
+"There is no gray dust in that corner."
 
-"There was grey dust in my nose."
+"There was gray dust in my nose."
 
 Okoru looked at him for a moment. Then she wrote something on her clipboard and moved on.
 
@@ -194,7 +194,7 @@ Felix came over, still red. "I sneezed at the king."
 
 "Yes."
 
-"And he said it was the grey dust."
+"And he said it was the gray dust."
 
 "That was kind of him."
 

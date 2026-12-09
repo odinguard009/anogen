@@ -363,7 +363,7 @@ Hollen blue.
 
 Hollen.
 
-The colour sat in him like a stone. Lysette came across the yard a minute later and saw his face.
+The color sat in him like a stone. Lysette came across the yard a minute later and saw his face.
 
 "What?" she asked.
 

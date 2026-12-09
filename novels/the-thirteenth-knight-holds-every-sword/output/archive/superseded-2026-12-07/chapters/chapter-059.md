@@ -46,7 +46,7 @@ For a breath the light passed through the crate.
 
 Eden saw the seam.
 
-Grey, thin, running through the stone like a crack in old ice.
+Gray, thin, running through the stone like a crack in old ice.
 
 The worker did not see it.
 
@@ -236,7 +236,7 @@ Mirelle's eyes went to Eden.
 
 "Stones?" she asked.
 
-"Grey seams," Eden said. "A grafted worker. Vesk smelled Hush."
+"Gray seams," Eden said. "A grafted worker. Vesk smelled Hush."
 
 Mirelle looked back toward the barge.
 
@@ -278,7 +278,7 @@ That was worse.
 
 Eden pointed at the barge.
 
-"Lanternhouse," he said. "Six on deck. Eight below. Grey seams."
+"Lanternhouse," he said. "Six on deck. Eight below. Gray seams."
 
 Felix crouched beside the roof edge and opened the case.
 
@@ -378,7 +378,7 @@ Just a rubbed wrist.
 
 Eden remembered the Hush smell.
 
-He remembered the grey seam.
+He remembered the gray seam.
 
 He remembered Kell's smile.
 
@@ -388,7 +388,7 @@ He remembered Kell's smile.
 
 They left the docks before the shift bell.
 
-Eden took the long way back through the fish market road, then up the school hill as the sky turned grey.
+Eden took the long way back through the fish market road, then up the school hill as the sky turned gray.
 
 By the time he reached Hallowcrest, the first bell was ringing.
 

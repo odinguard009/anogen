@@ -128,7 +128,7 @@ Across the yard, two teachers stood by the equipment rack.
 
 Teacher Mott wore a flat black hat.
 
-Teacher Bren wore a tall grey one.
+Teacher Bren wore a tall gray one.
 
 Both were talking.
 
@@ -746,7 +746,7 @@ No masks.
 
 No stones.
 
-No grey seams.
+No gray seams.
 
 Just soup, hard bread, and Rowan smiling at a mended sleeve.
 

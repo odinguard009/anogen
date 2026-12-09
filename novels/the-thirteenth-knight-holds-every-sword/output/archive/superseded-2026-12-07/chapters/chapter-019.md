@@ -1,6 +1,6 @@
 # Chapter 19: Kitchen Explosion
 
-> "A recipe is a plan. A plan that meets a hot stove is a rumour." - cooking club notice
+> "A recipe is a plan. A plan that meets a hot stove is a rumor." - cooking club notice
 
 The cooking club met in the east kitchen on Friday afternoon.
 

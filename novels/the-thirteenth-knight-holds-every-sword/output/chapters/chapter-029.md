@@ -22,7 +22,7 @@ Eden drank the water and felt the cold sit in his chest.
 He had slept in his old room. The bed had been too soft after school cots and roof stone.
 He had still slept. That was new.
 
-The lake lay below the house, grey and still under a low sky. Frost sat on the grass. The old rowboat waited at the small dock, rope looped around the post.
+The lake lay below the house, gray and still under a low sky. Frost sat on the grass. The old rowboat waited at the small dock, rope looped around the post.
 
 His mother Liora's rowboat.
 
@@ -51,7 +51,7 @@ He took the oars. "Come on," he said.
 
 Eden climbed in. The boat rocked. The Duke rowed.
 
-For a while that was enough. The dock slid back. The house rose behind it. The trees on the bank stood black against the grey water.
+For a while that was enough. The dock slid back. The house rose behind it. The trees on the bank stood black against the gray water.
 
 The oars dipped and rose. Water dripped from the blades. It should have been simple.
 
@@ -507,7 +507,7 @@ Not a lancer.
 
 Not a knight.
 
-It was a crown with no centre.
+It was a crown with no center.
 
 An empty ring of gold.
 

@@ -1,13 +1,13 @@
-# Chapter 5: Grey Wick
+# Chapter 5: Gray Wick
 
-The lower lake lay flat under a grey sky.
+The lower lake lay flat under a gray sky.
 It was Thursday morning, the fifth of November, and cold mist hung over the water by the boathouse.
-Eden sat in the rowboat with Felix, both in plain coats.
+Eden sat in the rowboat with Felix under the wire, both in plain coats. They were there to catch the test lantern if it fell into the water.
 A wire ran from the boathouse dock to a post on the far shore.
 A test lantern hung from the wire halfway across the water.
 
 Lysette stood on the dock with a signal bell and a notebook.
-Rowan and Clara waited on the far shore by the post.
+Rowan and Clara waited on the far shore by the crank post that pulled the wire.
 
 "Boat ready," Felix called.
 
@@ -35,7 +35,7 @@ The test lantern slid out over the lake, small and pale against the mist.
 
 Felix watched it go. "If it falls, I lose money."
 
-"I have hope," Felix said.
+"Then hope it stays up," Eden said.
 
 The lantern moved another arm's length.
 
@@ -115,7 +115,7 @@ The sag jumped, stopped, then jumped again.
 It was not the lantern's weight.
 Something on the wire was dragging.
 
-"Rowan, slack it!" Eden called.
+"Rowan, give it slack!" Eden called.
 
 "I can't!" Rowan said. "It is stuck!"
 
@@ -162,7 +162,7 @@ The wire jerked again.
 This time the dock post cracked.
 A thin split opened near the base.
 
-Eden dropped back into the boat. "Rowan. Let the line run. One turn."
+Eden dropped back into the boat seat. "Rowan. Let the line run. One turn."
 
 "It will hit the water," Rowan said.
 
@@ -218,7 +218,7 @@ He grabbed it, looped it over the ring, and jumped out.
 His boots slid on the wet boards.
 He caught himself on the post and ran to the pulley.
 
-Up close the crack was wider than it had looked from the boat.
+Up close the crack in the dock post was wider than it had looked from the boat.
 The wood around the base had started to split outward.
 
 He put both hands on the post and pushed it away from the water.
@@ -255,9 +255,9 @@ Lysette held the rail. "The post is going."
 
 Eden looked at the pulley.
 He looked at the wire.
-He looked at the practice pole leaning by the boathouse wall.
+He looked at the long wooden practice pole leaning by the boathouse wall.
 
-He took the pole.
+He took the pole and carried it to the jammed pulley above the dock post.
 
 "Do not do anything stupid," Lysette said.
 
@@ -326,7 +326,7 @@ The test lantern hung low over the water, swinging.
 
 For a moment no one spoke.
 
-Then Felix said, "I still think it was a flying pig."
+Then Felix said, "It moved like a flying pig on a string."
 
 Rowan sat up. "It looked like one."
 
@@ -368,21 +368,21 @@ She looked at the post. "Someone rigged this wire. His hand was there before min
 
 * * *
 
-They brought the lantern in by hand.
+After the wire was tied down, they brought the fallen lantern in by hand.
 
-Eden untied the boat rope and wrapped it around his wrist.
-Felix took the oars and pushed the boat back from the dock.
-The hull scraped wood, then slid free.
+Eden untied the boat rope from the dock and wrapped it around his wrist.
+Felix took the oars and pushed the boat away from the dock.
+The hull scraped wood, then slid free into open water.
 
-Eden leaned out and caught the hanging wire with both hands.
-He pulled the boat along it, hand over hand.
+Eden leaned out and caught the hanging wire above the water with both hands.
+He pulled the boat along that wire, hand over hand, toward the lantern.
 The wire bit cold into his palms.
 
 Felix kept the boat straight with short strokes.
 Water slapped the side of the hull.
 
-When they reached the lantern, Eden held the wire still.
-Felix reached out and caught the lantern ring.
+When the boat reached the low lantern, Eden held the wire still.
+Felix reached out over the water and caught the lantern ring.
 He missed once, swore under his breath, and caught it on the second try.
 
 "Got it," Felix said.
@@ -395,8 +395,7 @@ Eden loosened the line and let the wire rise.
 
 They rowed back to the dock.
 Felix pulled hard on the oars.
-Eden leaned out and grabbed the dock edge.
-He pulled the boat in.
+Near the dock, Eden leaned out, grabbed the dock edge, and pulled the boat in.
 
 He jumped out first and tied the boat off.
 Then he took the lantern from Felix and set it on the boards.
@@ -414,14 +413,14 @@ Up close, the lantern was worse.
 
 Its paper sides were wet and torn.
 The little flame box inside had gone dark.
-A grey powder sat in the wick bed.
+A gray powder sat in the wick bed.
 
 Lysette crouched by the lantern and held her sleeve over her mouth.
 
 "Do not touch it," Lysette said.
 
-Eden looked at the grey dust in the wick bed.
-He had seen that colour on the exchange floor.
+Eden looked at the gray dust in the wick bed.
+He had seen that color on the exchange floor.
 
 She took a glass jar from her coat pocket.
 She had brought it for ink.
@@ -429,13 +428,13 @@ Now she held it open beside the lantern.
 
 "Use the spoon," she said.
 
-Eden took the little spoon from the jar's string and scraped a thin line of the grey powder into the glass.
+Eden took the little spoon from the jar's string and scraped a thin line of the gray powder into the glass.
 He did it slowly.
 He did not let the spoon touch the paper.
 
 Lysette closed the jar and held it up to the light.
 
-The grey dust sat at the bottom like dead sand.
+The gray dust sat at the bottom like dead sand.
 
 "Who filled this?" Lysette asked.
 
@@ -501,5 +500,5 @@ Lysette looked at the door and wrote one short line.
 
 They walked back up the path toward the school.
 
-The grey dust was in Lysette's jar now.
-It was the same grey he had seen on the floor of the exchange.
+The gray dust was in Lysette's jar now.
+It was the same gray he had seen on the floor of the exchange.

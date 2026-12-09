@@ -18,13 +18,13 @@ There was a door standing in the white floor, far off. It had no wall around it.
 
 The voice made a sound that was almost a laugh. "That is what the last one said."
 
-Smoke moved at the edge of the white floor. Not fire. Just grey moving in from a place with no light. The board stayed still. The man in armor turned his face a little more away.
+Smoke moved at the edge of the white floor. Not fire. Just gray moving in from a place with no light. The board stayed still. The man in armor turned his face a little more away.
 
 "Sleep," said the voice. "That is an order, not advice."
 
 Eden woke with his cheek on the cold roof stone.
 
-It was Tuesday, the third day of the month, just before six. The sky over the capital was the colour of wet paper. The herb beds were dark with water, and the dwarf apple tree had shed two more leaves. A bell rang somewhere below, five floors down, and the sound came up thin.
+It was Tuesday, the third day of the month, just before six. The sky over the capital was the color of wet paper. The herb beds were dark with water, and the dwarf apple tree had shed two more leaves. A bell rang somewhere below, five floors down, and the sound came up thin.
 
 Eden lay still for six breaths. The dream kept its shape for a moment after waking. Ten by ten. A bent pin. A voice that knew the pin. He put the shapes away in the order he kept them, and sat up.
 
@@ -72,9 +72,9 @@ There was a step on the stairs below. A boy in a fourth-year coat came up, saw t
 
 Eden did not answer. She had written the cup down without knowing why she wrote it. He put that with the other shapes from the dream.
 
-They went down the stairs. The stairwell was cold and the walls were bare stone. On the second floor a window stood open, and the smell of wet grass came in. Outside, the yard ran longer than three city blocks, and the far gate was a small black line in the grey morning. Eden tallied the steps as he went. Sixty-one to the landing, sixty-two to the door. His body kept the number without asking him.
+They went down the stairs. The stairwell was cold and the walls were bare stone. On the second floor a window stood open, and the smell of wet grass came in. Outside, the yard ran longer than three city blocks, and the far gate was a small black line in the gray morning. Eden tallied the steps as he went. Sixty-one to the landing, sixty-two to the door. His body kept the number without asking him.
 
-In the yard, Felix waited by the pump with a cup in his hand. Eden knew Felix from their first year; he was thin and quiet, with a fringe that fell over his brow, grey-green eyes that were always moving, and a rifle he never let out of reach. He held out the cup.
+In the yard, Felix waited by the pump with a cup in his hand. Eden knew Felix from their first year; he was thin and quiet, with a fringe that fell over his brow, gray-green eyes that were always moving, and a rifle he never let out of reach. He held out the cup.
 
 "Eaten today?" he asked.
 
@@ -98,7 +98,7 @@ Felix turned with a slow nod. "Good morning, vice-chair."
 
 "It is."
 
-"Then you are also early." She walked past them toward the drill yard, and her red band moved once in the grey light.
+"Then you are also early." She walked past them toward the drill yard, and her red band moved once in the gray light.
 
 The drill yard was already loud. Rowan and Clara came off the wet grass in a pair, breathing hard. Rowan was already grinning before he reached the path. Both had practice-blade marks on their coats, Rowan on the sleeve and Clara across the front. Each wore a plain cloth ribbon sewn above the badge. Eden knew what the ribbon was without asking: a posting ribbon, given for a summer on the southern wall. Rowan had three postings behind him, same as his year. Clara had three as well.
 
@@ -176,7 +176,7 @@ The laugh came faster this time. It moved up the rows and out of the windows. Ed
 
 "Yes, Mistress."
 
-Brandmeier turned back to the page on the desk. The class went on. Eden wrote the binding table in his own book, because it was a rule and he had missed it. His hand made the shapes. His eyes went to the window once, where the roof of the old observatory stood above the yard, small and grey and empty.
+Brandmeier turned back to the page on the desk. The class went on. Eden wrote the binding table in his own book, because it was a rule and he had missed it. His hand made the shapes. His eyes went to the window once, where the roof of the old observatory stood above the yard, small and gray and empty.
 
 Lysette, two rows forward, had not turned around. Her pencil had stopped in the middle of a line.
 

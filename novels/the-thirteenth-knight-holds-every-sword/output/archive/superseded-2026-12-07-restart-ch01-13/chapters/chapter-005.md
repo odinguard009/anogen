@@ -26,7 +26,7 @@ Master Okoru stood above the gate with a timer in her hand.
 
 The construct came out of the east passage.
 
-It was tall and square, built from grey drill plates, with one red eye and padded blade arms. It should have moved at practice speed. It did not. Its step hit stone and shook stone dust from the ceiling.
+It was tall and square, built from gray drill plates, with one red eye and padded blade arms. It should have moved at practice speed. It did not. Its step hit stone and shook stone dust from the ceiling.
 
 Lysette stepped left. The blade came down where she had been and struck sparks from the floor.
 
@@ -130,7 +130,7 @@ The construct charged her with its good arm high.
 
 Lysette held her ground until the last moment. Then she stepped in, not away.
 
-A pale replay of the swing flickered in the air for an instant, thin as grey dust in lamp light. Lysette stepped into the footprints that replay showed, placing her boot where the machine's boot was about to land. She came out in its blind spot.
+A pale replay of the swing flickered in the air for an instant, thin as gray dust in lamp light. Lysette stepped into the footprints that replay showed, placing her boot where the machine's boot was about to land. She came out in its blind spot.
 
 Eden knew the move from training talk. They called it **[Recall Step]**.
 
@@ -288,7 +288,7 @@ The red eye flickered.
 
 The construct shuddered once and went still.
 
-Grey dust leaked from the split in its core.
+Gray dust leaked from the split in its core.
 
 The hall was quiet except for breathing.
 
@@ -318,7 +318,7 @@ Okoru arrived last.
 
 She stepped into the circle and looked at the jammed practice bar and the dead construct.
 
-She crouched by the core and rubbed the grey dust between her thumb and finger.
+She crouched by the core and rubbed the gray dust between her thumb and finger.
 
 "Not by feel," she said.
 
@@ -338,7 +338,7 @@ Okoru held his eyes for a moment.
 
 "Yes."
 
-Okoru looked at the grey dust on her thumb. "Drill over," she said. "Everyone out."
+Okoru looked at the gray dust on her thumb. "Drill over," she said. "Everyone out."
 
 Students began to move.
 
@@ -354,16 +354,16 @@ Clara looked at him. "Wrong side of a closed passage."
 
 Lysette picked up her dropped gun. Her hands had stopped shaking. Her face had not.
 
-She looked at the grey dust on the floor.
+She looked at the gray dust on the floor.
 
 Then she looked at Eden.
 
 She said nothing.
 
-Eden looked at the grey dust too.
+Eden looked at the gray dust too.
 
 Inside a drill core.
 
-He had seen grey dust like that before.
+He had seen gray dust like that before.
 
 He kept his face still and followed.

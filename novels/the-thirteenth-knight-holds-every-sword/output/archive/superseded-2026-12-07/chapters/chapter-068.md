@@ -4,7 +4,7 @@
 
 The office smelled of paper, wax, and old tea.
 
-Eden sat across from Ysolde Lisle with his hands folded on the table, dark-brown hair still damp from rain. The window behind her showed a grey Sunday yard and wet stone paths.
+Eden sat across from Ysolde Lisle with his hands folded on the table, dark-brown hair still damp from rain. The window behind her showed a gray Sunday yard and wet stone paths.
 
 Ysolde's dark hair was pinned back tight. Her coat was neat. The tired lines under her eyes looked deeper than last week.
 
@@ -628,7 +628,7 @@ Eden started across the walkway.
 
 Felix followed.
 
-Behind them, the office window glowed warm in the grey wall.
+Behind them, the office window glowed warm in the gray wall.
 
 Ahead, the city waited.
 

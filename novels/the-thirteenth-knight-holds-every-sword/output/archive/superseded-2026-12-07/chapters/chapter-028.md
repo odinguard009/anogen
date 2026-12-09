@@ -9,11 +9,11 @@ Eden, tall in his plain coat, sat alone in the train car with his bag on the sea
 He had not told anyone at the academy where he was going. He had signed out at the gate with the word *family* and nothing else. The gate guard had looked at the form, then at him, then stamped it.
 
 The guard did not ask where. The form had a box for the address and Eden had written the south gate of the academy, which was a lie so small it fit in the box. Nobody at the academy knew where he was going. That was the rule of the house. Only the king and Ysolde, dark hair pinned back, pale face tired, knew the Wren family was Argentine, and the household staff kept it like a locked door.
-The countryside went past the window: grey fields, brown trees, small houses with smoke. A station came and went. A man with a dog got on and sat at the far end.
+The countryside went past the window: gray fields, brown trees, small houses with smoke. A station came and went. A man with a dog got on and sat at the far end.
 
 Eden watched the fields and slept a little.
 
-The train reached the north station at noon. The station was small and cold. A clock over the ticket window said twelve and a quarter. The snow on the platform had been swept into a grey line. A black car waited outside with an Argentine crest on the door. A driver in a grey coat opened the door.
+The train reached the north station at noon. The station was small and cold. A clock over the ticket window said twelve and a quarter. The snow on the platform had been swept into a gray line. A black car waited outside with an Argentine crest on the door. A driver in a gray coat opened the door.
 
 "Eden," he said.
 
@@ -96,7 +96,7 @@ The front door of the house was tall and dark and warm. Inside, the hall was ful
 
 Duke Argentine, whom Eden knew as his father, stood in the hall with a small brass bell in his hand. He was Eden's father, a warm man with a loud voice, and the duke of the northern house Eden had grown up in.
 
-He was a big man with grey hair and a warm face. He wore a fine coat and slippers.
+He was a big man with gray hair and a warm face. He wore a fine coat and slippers.
 
 "Father."
 
@@ -128,7 +128,7 @@ Lunch was loud.
 
 The dining room was long and warm. The windows looked out on the white hills. A fire burned at one end of the room, and the table had enough chairs for twenty even though only three people sat at it. The Duke sat at the head because he never sat anywhere else.
 
-He liked to talk. He began with the bell, moved to the weather, and then to the price of oil. The new cook got a paragraph. The north road, which was bad, got two. The south road, which was worse, got three. He talked about a neighbour's dog that had learned to sit on command and a cousin who had not.
+He liked to talk. He began with the bell, moved to the weather, and then to the price of oil. The new cook got a paragraph. The north road, which was bad, got two. The south road, which was worse, got three. He talked about a neighbor's dog that had learned to sit on command and a cousin who had not.
 
 Greta, whom Eden knew as the cook of the house since he was small, came out with a pot of soup. She was short and round and sharp.
 
@@ -138,7 +138,7 @@ Greta, whom Eden knew as the cook of the house since he was small, came out with
 
 The Duke ate his soup. He talked anyway.
 
-Eden ate quietly. Bertram, silver-grey hair combed perfectly, gloves spotless, stood by the door with his hands behind his back. The fire cracked. The house was warm and full of voices.
+Eden ate quietly. Bertram, silver-gray hair combed perfectly, gloves spotless, stood by the door with his hands behind his back. The fire cracked. The house was warm and full of voices.
 
 In the middle of the soup, the front bell rang.
 
@@ -256,7 +256,7 @@ He thought about the sentence his father had not finished.
 
 He did not know what the word was. He had many guesses. None of them helped.
 
-In the morning, at dawn, he came down to the kitchen. The house was quiet. The first light was grey in the windows. Bertram's boots stood by the door, muddy again. The old man had been out before the sun.
+In the morning, at dawn, he came down to the kitchen. The house was quiet. The first light was gray in the windows. Bertram's boots stood by the door, muddy again. The old man had been out before the sun.
 
 "Where did you go?" Eden asked.
 

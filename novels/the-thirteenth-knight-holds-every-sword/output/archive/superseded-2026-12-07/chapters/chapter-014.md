@@ -205,7 +205,7 @@ When he woke, the light had changed. The herb bed had been weeded in a neat line
 
 By Thursday, Seraphine's joke count had reached nineteen.
 
-She told Felix the sea had a favourite colour. Felix said the sea did not have favourites. She said that was why it was lonely. Felix wrote *nineteen* on his napkin. Rowan asked if he could have a joke. Seraphine said he was category three and would have to earn it.
+She told Felix the sea had a favourite color. Felix said the sea did not have favourites. She said that was why it was lonely. Felix wrote *nineteen* on his napkin. Rowan asked if he could have a joke. Seraphine said he was category three and would have to earn it.
 
 Lysette sat beside Eden at lunch with two trays.
 

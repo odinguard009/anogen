@@ -66,7 +66,7 @@ In the afternoon they had first aid practice.
 
 It should have been easy.
 
-The class was in the warm room behind the infirmary, where the mana lamps hummed and the beds were always too clean. The instructor, a tired woman with grey hair, showed them how to seal a cut and keep a patient warm.
+The class was in the warm room behind the infirmary, where the mana lamps hummed and the beds were always too clean. The instructor, a tired woman with gray hair, showed them how to seal a cut and keep a patient warm.
 
 Clara, small with a dark braid, was the best in the room.
 
@@ -172,7 +172,7 @@ On the shelf above it sat a row of lamp stones in padded cases. New ones. The ch
 
 He looked at them.
 
-No grey seam on the outside. No crack he could see.
+No gray seam on the outside. No crack he could see.
 
 That meant nothing.
 
@@ -344,7 +344,7 @@ Seraphine touched the ribbon. "It is festive."
 
 "It is red."
 
-"Red is a colour."
+"Red is a color."
 
 Lysette wrote something down.
 

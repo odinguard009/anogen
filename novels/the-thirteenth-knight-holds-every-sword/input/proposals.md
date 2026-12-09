@@ -26,7 +26,7 @@ P12. THE UNBIND CHAPTERS (resolved 2026-12-06). Unbind chapters 205-345 (king mo
 - P15. NAMES AND CHAINS (replaces the first draft, which gave every master two hats). The 13 knight orders have their own names: Order of the Throne (Royal Guard), Tower (Wall Army), Gull (Navy), Thorn (Rangers), Balance (Crown Police), Deep (Mage Corps), Lamp (Medical Corps), Griffon (Air Cavalry), Hearth (Supply Corps), Bell (Training Command), Key (Intelligence Service), Anvil (Engineer Corps); the Thirteenth Vigil stays. The people you already named with state ranks (Lord Marshal Valdis, Admiral Mereaux, Commissioner Hollen, Warden Ashgrove, Archmage Vey, Mother Superior Rosk, Captain-General Kord, Steward Varga, Headmistress Ostwald, Forgemaster Okafor-Dunst) are HEADS OF THE STATE BODIES. The masters of the orders are separate people, unnamed until they appear. Exceptions: Duke Aldous is Master of the Order of the Throne and head of the Royal Guard (it sits in the king's own Household Office, so it has no Minister), and Count Merrow is Master of the Order of the Key. Say "ubah" if you want any other person to hold the master's post.
 - P16. MERIT. Ministers come from the Merit Roll (the Long Examination); the king names the Prime Minister from the top three; the Merit Board of nine can remove a minister by two thirds; the Prime Minister cannot be a knight. The Prime Minister is Ansel Marrick, a calm, exact, proud-of-the-law minister (not a villain). Seven ministries plus the king's own Household Office (the Royal Guard is paid from the Civil List so the king's protection never depends on a cabinet vote).
 - P17. 1980S LOGIC. The era checklist and the reasons for missing items are in bible/systems.md (section Mana engineering): no microchips, rockets, satellites or nuclear power because a mana field fouls powder and fine circuits; guns and cannon do not end the war because of fouled powder, aura, wards, the Pale and the Choir. Veto any row.
-- Plot edits made for this order (all small): ch 94 (the cabinet drafts, the king signs), ch 160 (the Commissioner attends as head of the police), ch 301 (the king's order to the Marshal is a direct order, not through the Defence Minister), ch 306 (the Prime Minister cannot open the harbours; only the king's writ can).
+- Plot edits made for this order (all small): ch 94 (the cabinet drafts, the king signs), ch 160 (the Commissioner attends as head of the police), ch 301 (the king's order to the Marshal is a direct order, not through the Defense Minister), ch 306 (the Prime Minister cannot open the harbours; only the king's writ can).
 
 ## OWNER APPROVAL (2026-12-01): "saya setujui semua proposal" - P1-P17 are approved. They are canon now; no veto is pending. Any later change needs a new owner order.
 
@@ -59,7 +59,7 @@ P22. PILLAR/GENERAL SCHEDULE (resolved 2026-12-06). All 12 Pillars and Eden's ge
 - P-A5-1. Eden's power "Frost" (ch 248, 249) is not in bible/systems.md. Owner: define it in systems.md, or name the effect as an existing power.
 - P-A5-2. "The Drowned Bell" and Thrennos (ch 244-249) appear once in bible/creatures.md. Owner: confirm the entry matches a bell that rings when a living man stands on the bridge.
 - P-A5-3. Drum code (ch 216-219): the Year 1 Wall lesson is off page. Owner: accept it as off-page history, or add the lesson to arc 1.
-- P-A5-4. ch 225: the police officer's mark is the grey circle, which is the Tailor's sign (ch 181). Owner: decide whether police infiltration is intended.
+- P-A5-4. ch 225: the police officer's mark is the gray circle, which is the Tailor's sign (ch 181). Owner: decide whether police infiltration is intended.
 
 ## Decisions (2026-12-08, the owner gave the AI full story authority; each decision logged here)
 - P-A1 Strent's exposure: kept at ch 185 (pinned anchor). Decided.
@@ -68,9 +68,9 @@ P22. PILLAR/GENERAL SCHEDULE (resolved 2026-12-06). All 12 Pillars and Eden's ge
 - P-A4-1 Conquest: the histories keep the word; the Gate bargain is the truth behind it (ch 170). Decided.
 - P-A4-2 Strent's son: cut. The Tailor paid the gate boy with a Crown Register form (ch 151, 185). Decided.
 - P-A4-3 Tamu: Liora's sword, kept as named (ch 182). Decided; glossary entry to follow.
-- P-A5-1 "Frost": cut. The effect is Chill (the existing cost of Umra and the armour; ch 248-249). Decided.
+- P-A5-1 "Frost": cut. The effect is Chill (the existing cost of Umra and the armor; ch 248-249). Decided.
 - P-A5-2 Drowned Bell: kept as a single creature entry in creatures.md. Decided.
 - P-A5-3 The drum code is a Year 1 Wall lesson off page; no change to arc 1. Decided.
-- P-A5-4 Police officer's ring: a copied Crown Register seal, not the Tailor's grey circle (ch 225). Decided.
+- P-A5-4 Police officer's ring: a copied Crown Register seal, not the Tailor's gray circle (ch 225). Decided.
 - Ishani's knowledge (ch 109, 110, 115): she is Niveth's host and sees what gods see; a hint only, no identity. Decided.
 - Ch 133 "mother in no register": a hint toward S1 by a foreign envoy, allowed. Decided.

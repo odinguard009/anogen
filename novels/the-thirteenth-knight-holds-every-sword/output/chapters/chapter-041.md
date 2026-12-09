@@ -88,7 +88,7 @@ They went deeper. The tunnel bent left. Then right. Then down again.
 
 Eden counted his steps. At thirty, the camp noise was gone. At sixty, there was only his breath and Vesk's soft steps. At ninety, the tunnel opened into a low room.
 
-Vesk lifted the lamp cloth a little. The light touched grey stone, grey dirt, and a line of old ward plates along the wall.
+Vesk lifted the lamp cloth a little. The light touched gray stone, gray dirt, and a line of old ward plates along the wall.
 
 Some were cracked. One had been pulled loose and set back badly.
 
@@ -158,7 +158,7 @@ One of them looked up. "Cadet?" he said.
 
 Eden stood straight.
 
-"I found a tunnel mouth under the camp," he said. "Warm air. Grey room. Ward plates. Loose seal hood."
+"I found a tunnel mouth under the camp," he said. "Warm air. Gray room. Ward plates. Loose seal hood."
 
 The soldier put his cup down. "Under this camp?"
 
@@ -222,13 +222,13 @@ That night the tunnel felt warmer. Vesk noticed it too.
 
 He stopped at the bend and lifted his nose. "Bad warm," he said.
 
-The grey room was the same. The ward plates were the same. The loose hood was still there.
+The gray room was the same. The ward plates were the same. The loose hood was still there.
 
 But the floor had a new mark. Eden crouched.
 
 A dark smear ran across the stone. He touched it with the tip of his knife.
 
-The smear clung to the blade. Thick. Black-grey. Husk blood.
+The smear clung to the blade. Thick. Black-gray. Husk blood.
 
 Eden wiped the knife on the stone. The stone hissed. A thin line of smoke rose up.
 
@@ -252,9 +252,9 @@ Eden gave him a look. They moved on.
 
 The deeper tunnel was lower. Eden had to bend his head. His shoulders scraped both sides.
 
-The lamp cloth made the light jump. Grey dirt sat in the cracks.
+The lamp cloth made the light jump. Gray dirt sat in the cracks.
 
-Not ash. Grey dust.
+Not ash. Gray dust.
 
 Eden kept his hand near the wall and counted steps again. Then the strange thing happened.
 
@@ -288,7 +288,7 @@ Someone shouted about water barrels.
 
 The sound came through the stone in dull bumps.
 
-Eden and Vesk were past the grey room now.
+Eden and Vesk were past the gray room now.
 
 The tunnel split in two.
 
@@ -312,9 +312,9 @@ Vesk lifted the lamp.
 
 "Pick it up," Vesk said.
 
-Eden crouched and brushed grey dirt away.
+Eden crouched and brushed gray dirt away.
 
-A brass button lay in the grey dirt.
+A brass button lay in the gray dirt.
 
 It was bent.
 
@@ -370,7 +370,7 @@ Not a boot.
 
 A flat sole with a worn heel.
 
-It sat in a patch of damp grey dirt near the wall.
+It sat in a patch of damp gray dirt near the wall.
 
 The toes pointed deeper into the tunnel.
 
@@ -451,10 +451,10 @@ He took one last look at the print.
 
 It pointed into the dark.
 
-On the way out they passed the grey room again.
+On the way out they passed the gray room again.
 
 The Wall Army watch had left a fresh rope by the plates.
-Two boot marks crossed the grey dirt.
+Two boot marks crossed the gray dirt.
 Soldiers had been here.
 
 Good.

@@ -46,7 +46,7 @@ Eden stayed behind both of them.
 
 He counted the streets. One. Two. At the third lamp, the terrorist crossed to Rowan's side. At the fourth, he crossed back. The man was not good at this. A real tail would not cross so often. This one was nervous, or new, or both. Eden marked him by his boots. Brown leather, city make, one heel worn. In a crowd, boots were more reliable than faces.
 
-The river road narrowed near the old grain depot. The warehouses there were tall and grey. A truck rumbled past and left a smell of oil. Rowan turned a corner and waved at someone.
+The river road narrowed near the old grain depot. The warehouses there were tall and gray. A truck rumbled past and left a smell of oil. Rowan turned a corner and waved at someone.
 
 The terrorist waved back.
 
@@ -78,7 +78,7 @@ The man's shout came through the wall once. Then nothing. Eden put his palm on t
 
 The terrorist was alone in a cellar he did not remember entering. Eden had chosen the cellar two days before. It had one chair, no lamp, and no door on the inside. The walls were stone. The air was dry. A man could shout there for an hour and no one would hear him.
 
-Eden had checked the cellar on Sunday. The rusted grate in the ceiling let in a thin line of grey light. He had left a bottle of water on the chair. He was not cruel. He was careful.
+Eden had checked the cellar on Sunday. The rusted grate in the ceiling let in a thin line of gray light. He had left a bottle of water on the chair. He was not cruel. He was careful.
 
 Eden came out of the shadow on the other side of the wall.
 

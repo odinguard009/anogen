@@ -102,5 +102,18 @@
       "pacing_shape": "mosaic of short scenes",
       "hook_type": "emotional gut-punch"
     }
+  },
+  {
+    "chapter": 59,
+    "picks": {
+      "opening_type": "a rule or form quoted, then broken in the next line",
+      "scene_shape": "negotiation with hidden leverage",
+      "tension_type": "unknown rules of a situation",
+      "emotional_tone": "quiet warmth",
+      "comic_device": "the straight man loses his composure once",
+      "conflict_type": "battle of wits",
+      "pacing_shape": "uneven: a racing run-on, then one-line fragments",
+      "hook_type": "a promise or threat"
+    }
   }
 ]

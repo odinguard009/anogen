@@ -122,7 +122,7 @@ The first Husk came over the weak stretch.
 
 It climbed without breath, fingers digging into frost and stone.
 
-Eden drew his blade and moved. He cut down hard.
+Eden took Exa in both hands, wings folded flat against the shaft, and moved. He cut down hard with the lance head.
 The Husk caught the blow on its forearm. Bone cracked. It kept climbing.
 Eden drove his boot into its face. The Husk fell back.
 
@@ -136,12 +136,12 @@ Eden jumped in and cut through its neck. The head dropped into the white below. 
 
 Two more came up at once.
 Eden took the left one. He chopped at its hands, missed, then cut across its face.
-The Husk still hauled itself over. Eden slammed the pommel into its nose and kicked it back down.
+The Husk still hauled itself over. Eden slammed the lance butt into its nose and kicked it back down.
 The right one got a knee on the stone. Felix rushed it and drove the spear into its chest.
 The spear shaft bent. The Husk grabbed the wood.
 Rowan hit the Husk from the side with a hammer and knocked it loose. The hammer bounced once on the stone. Rowan caught it before it slid off the wall.
 
-Lysette was already moving on the right. She slammed a stone into one Husk's hand, then another.
+Lysette was already moving on the right. Her guns stayed in their holsters: a shot she could not hear would be a shot she could not aim safely past friends. She slammed a stone into one Husk's hand, then another.
 A third grabbed her wrist. Lysette twisted and drove her knife into its knuckles. It let go.
 Two more came up beside it.
 
@@ -283,7 +283,7 @@ A black opening broke in the crenel's shadow beside him.
 
 A blade came through it.
 
-He knew Mirelle's blade by its narrow cut.
+He knew Mirelle's blade by its narrow cut. She had been posted on this wall since the first night, in a soldier's coat.
 
 It cut the Husk across the neck from behind.
 

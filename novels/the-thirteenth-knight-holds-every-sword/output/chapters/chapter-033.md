@@ -46,7 +46,7 @@ The king came with too few guards to be careless. That was the first thing Eden 
 
 A king who needed a crowd would have brought one. This one brought six. Enough to kill trouble. Not enough to look afraid.
 
-Snow had started again. Fine grains of it caught in his cloak and melted there. Ysolde walked half a step behind him in her dark coat.
+He had come to see the Wall after the Choir's night, and a king who wanted to be seen at the broken stretch came on foot. Snow had started again. Fine grains of it caught in his cloak and melted there. Ysolde walked half a step behind him in her dark coat.
 
 She looked like she had not slept. She looked like no one would dare mention it.
 

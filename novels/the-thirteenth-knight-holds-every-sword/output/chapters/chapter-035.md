@@ -340,7 +340,7 @@ She frowned, tired and annoyed at once.
 
 "Nine came in."
 
-"Eleven men," Eden said.
+"The lodge report said eleven men," Eden said.
 
 She looked at him.
 

@@ -72,7 +72,7 @@ A cadet down the line lifted a hand.
 
 "Does the Choir's silence apply to jokes?"
 
-Okoru, the academy arms master posted to the Wall for the winter, looked at him. The cadets clearly knew him.
+Okoru, the one-armed academy arms master posted to the Wall for the winter, looked at him. The cadets clearly knew him.
 
 "Yes," Okoru said. "So I will not hear any."
 
@@ -138,7 +138,7 @@ He tapped his own chest.
 
 "Mana is what you have. The mana orb in you holds it. When I pull it out, that is aura."
 
-He raised his hand.
+He raised his one hand.
 
 Eden felt it before he saw it.
 
@@ -226,7 +226,7 @@ Okoru looked at the cadet.
 
 The cadet made a sound that might have been a laugh.
 
-Okoru took the rifle back.
+Okoru took the rifle back in his one hand and tucked it under his arm.
 
 "Mana-lock rifles foul around strong aura," he said. "Pistols still work if you are close and lucky. Do not be lucky. Be trained."
 

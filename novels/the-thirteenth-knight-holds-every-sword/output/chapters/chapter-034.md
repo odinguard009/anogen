@@ -4,7 +4,7 @@ The cistern sat under the wall like a buried lung.
 
 Eden smelled it before he saw it. Wet stone. Old iron. A cold that came up from below instead of down from the sky.
 
-Okoru led them down the stair with a lamp in one hand and his board in the other.
+Okoru led them down the stair with the lamp hooked on his one hand and his chalk board strapped to his chest.
 
 No one spoke.
 
@@ -74,7 +74,7 @@ Eden felt it in his teeth. In the bruised place behind his eyes. In the thin fea
 
 Felix grabbed the wall. Rowan's lantern shook.
 
-Lysette's hand went to Eden's sleeve and tightened once. Okoru raised his board.
+Lysette's hand went to Eden's sleeve and tightened once. Okoru tapped the board on his chest.
 
 HOLD. Then he pointed at the water.
 
@@ -84,13 +84,13 @@ One step. Another.
 
 It touched Eden's boot. The node was pulling the silence up with it.
 
-Eden understood the clock without anyone saying it. If the node lived, the next silence came. If the next silence came on the wall, men would die with their mouths open and no sound in them.
+Eden understood the clock without anyone saying it. If the node lived, the next silence came.
 
 He looked at Okoru. Okoru looked at the span of black water between the steps and the far stone lip.
 
 Too far to jump. Too dark to trust.
 
-Okoru set the lamp down. He pressed his iron fingers to the wet stone at the edge of the step.
+Okoru unhooked the lamp and set it down. He pressed his iron fingers to the wet stone at the edge of the step.
 
 The fingers opened. Thin threads shot out, pale in the lamp light, and caught the far lip.
 
@@ -180,7 +180,7 @@ Eden did not answer. The node had risen.
 
 Its body pressed up toward the stone lip, mouths wide, the song scraping under Eden's skin.
 
-The water climbed over Eden's boots. Lysette raised her blade.
+The water climbed over Eden's boots. Lysette drew her blade. Her guns stayed under her arms: a shot in a closed stone cistern would have brought the roof down on all of them.
 
 "Back," Okoru said.
 
@@ -200,11 +200,11 @@ Lysette ripped the blade free. The fold snapped back into the water.
 
 Another fold swung low and caught Eden at the shin. He fell hard, rolled, and kicked free before it could pull him in.
 
-Okoru lunged and drove his iron fingers into the fold. He held it down and cut it with his knife.
+Okoru lunged and drove his iron fingers into the fold and pinned it to the stone with a thread. Lysette's blade split it.
 
-The flesh split. Dark water poured out.
+The flesh split. Dark water poured out, and Eden cut the torn edge wider with the lance head, twice.
 
-Eden pushed himself up and swung his blade into the same fold. He cut deep and dragged the blade back.
+Eden pushed himself up and swung his lance into the same fold.
 
 The node thrashed and threw water over all of them. Felix slipped, grabbed the stone edge, and pulled himself back up.
 
@@ -214,9 +214,9 @@ Lysette stepped over him and stabbed down into a mouth that opened at her feet. 
 
 Okoru slammed his boot into another mouth and knocked it under. He grabbed Eden's shoulder and pulled him clear when the water surged.
 
-Eden turned back, cut one more fold, and kicked it down hard into the black water before it could rise again at him from below there. He swung again and drove it back.
+Eden turned back, cut one more fold, and kicked it down hard into the black water. He swung again and drove it back.
 
-Another mouth opened near Felix. Felix stabbed it with his spear and drove the point through soft flesh.
+Another mouth opened near Felix. Felix stabbed it with his spear and drove the point through soft flesh. Eden hacked at the fold above it to keep the jaws from closing on the boy.
 
 The node pulled and twisted. Felix held the shaft, then lost it as the mouth jerked away.
 
@@ -228,7 +228,7 @@ Eden stepped in and cut at the mouth that had taken the spear. He slashed twice 
 
 The node swung another fold across the stone. Lysette ducked under it and stabbed up.
 
-Rowan grabbed a broken stone and threw it hard. It struck the node and slid off.
+Rowan grabbed a broken stone and threw it hard. It struck the node and slid off. Eden ducked a swinging fold, rolled under it, and cut it from below.
 
 Okoru caught Rowan by the coat and pulled him back before a mouth snapped shut where he had stood.
 
@@ -328,9 +328,9 @@ They crossed back over the wet stone in silence for a moment, because silence wa
 
 Eden's legs shook on the steps. The chill stayed in him.
 
-It was not normal cold. It sat deep, behind the ribs, the way bad water sat in a lung.
+It sat deep, behind the ribs, the way bad water sat in a lung.
 
-Lysette saw it. She put his arm over her shoulder without asking.
+Lysette put his arm over her shoulder without asking.
 
 "I can walk," he said.
 
@@ -360,9 +360,9 @@ Even Okoru's mouth moved. Not a smile. Close. They climbed back up the stair.
 
 The wall above felt different when they came out. Not quiet.
 
-Alive. Men were talking. A pot banged. Someone swore at a dropped bucket. Ordinary noise, rough and good.
+Alive. Men were talking. A pot banged. Ordinary noise, rough and good.
 
-Eden stood in the yard and let it hit him. Sound.
+Eden stood in the yard and let it hit him.
 
 He had not known how heavy its absence was until it came back.
 

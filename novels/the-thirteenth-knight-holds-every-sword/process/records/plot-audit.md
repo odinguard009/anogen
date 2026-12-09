@@ -412,3 +412,13 @@ Method: each chapter read in full against engine/writing-standard.md section I (
 - ch 28: reason for the trip (first morning of the holiday); gray coat passed the seat where the card lay; duplicate Duke line cut.
 - ch 29: the Tutor in the dream tied to the Landlord's voice.
 - ch 30: the closing line no longer says the Duke told Tobin nothing after a whole talk; the card handover dated to the evening he came home.
+- ch 31: Okoru shown one-armed (one hand, rifle tucked under his arm).
+- ch 32: Exa fights as a lance (butt, not pommel); why Lysette's guns stay holstered in the silence; why Mirelle is on the wall.
+- ch 33: the king's reason to be at the Wall (after the Choir's night).
+- ch 34: Okoru's lamp/board one-arm violation fixed (lamp hooked, board strapped); Lysette's guns held back in a closed cistern; the fold is pinned by thread and split by Lysette's blade, not cut with a knife in a second hand.
+- ch 35: the "eleven men" figure now has a source (the lodge report).
+- ch 36: why Exa and the guns are not carried to the yard (buckle errand).
+- ch 37: Okoru's one-hand slip fixed; why Okoru decides (senior officer on the wall); "knife grip" to lance grip.
+- ch 38: why Clara is at the Wall (came on the ration van); four stray blank lines removed.
+- ch 39: the oil line's reason (light every lamp with one pull); "the king's question about the cold" corrected to the scarf.
+- ch 40: why Ysolde pulls the Wendell file.

@@ -2,7 +2,7 @@
 
 The garrison yard smelled of wet hay and lamp oil.
 
-Eden came in from the service road with Lysette, Felix, and a box of repaired buckles that no one needed urgently.
+Eden came in from the service road with Lysette, Felix, and a box of repaired buckles that no one needed urgently. Exa stayed in the barracks and Lysette's guns under her coat: cadets on a buckle errand carried boxes, not weapons.
 
 That was the point.
 

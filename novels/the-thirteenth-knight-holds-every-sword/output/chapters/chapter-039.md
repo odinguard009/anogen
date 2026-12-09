@@ -56,7 +56,7 @@ The soldier did not care. The line sat in the dark like it belonged there.
 
 That was the point. If anyone asked, it was for lamps.
 
-If no one asked, it was ready.
+If no one asked, it was ready: one pull would light every lamp on the line at once, and after the cistern he wanted that more than sleep.
 
 * * *
 
@@ -300,7 +300,7 @@ He did not let himself finish that thought. There were too many things in his he
 
 PR 110. The missing page.
 
-Lysette's face by the fire. The king's question about the cold.
+Lysette's face by the fire. The king's question about the scarf.
 
 He put each one in a different corner. It did not help much.
 

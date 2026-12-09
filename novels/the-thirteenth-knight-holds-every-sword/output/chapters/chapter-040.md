@@ -138,7 +138,7 @@ Inside were old files, tied with string.
 
 Names from old winters. Names from old mistakes. Names no one wanted in the morning meeting.
 
-She found the one she wanted by the date.
+She wanted every file with a missing person in it on one desk, now that Strent's neat hand had touched two. She found the one she wanted by the date.
 
 Aubrec Wendell, a physician Ysolde knew from the old records.
 He had served Duchess Liora Argentine, a noble lady and wife of Duke Argentine, names Ysolde knew well.

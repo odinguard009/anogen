@@ -148,13 +148,13 @@ Okoru was in the store room when the courier came back.
 
 The room smelled of paper, lamp oil, and old stone dust. Boxes sat along the wall in bad stacks. The table had one clean square in the middle like it had been saved for trouble.
 
-The courier held a thin file in one hand. Okoru took one look at the request slip in his other hand and read it aloud.
+The courier held a thin file in one hand and Eden's request slip in the other. Ysolde had left the decision with Okoru, the senior officer on the wall. He took one look at the slip and read it aloud.
 
 "PR 110."
 
 He looked at Eden.
 
-"Denied," Okoru said.
+"Denied," Okoru said. "The whole file."
 
 Eden nodded.
 
@@ -206,7 +206,7 @@ The lines in it were his. His confirm mark. Eden stared.
 
 The little break in the lower stroke. The angle on the cross line.
 
-He knew his own hand the way he knew his own knife grip.
+He knew his own hand the way he knew his own lance grip.
 
 He could not place it. He tried.
 

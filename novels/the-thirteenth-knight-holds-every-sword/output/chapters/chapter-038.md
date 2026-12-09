@@ -28,7 +28,7 @@ It was barely a gesture. A spark jumped anyway.
 
 The kindling caught. So did the brim of Clara's hat.
 
-Clara was sitting on the crate beside the fire, half asleep with her chin in her collar.
+Clara, who had come up on the ration van to help the cook, was sitting on the crate beside the fire, half asleep with her chin in her collar.
 
 The hat went up with a soft whoof. For one second no one moved.
 
@@ -345,10 +345,6 @@ He knew that without seeing her. He looked at the dead fire and said nothing.
 There was nothing good to say. So he carried the silence with him.
 
 It was heavier than the bucket.
-
-
-
-
 
 The cold took the rest of the smoke and left the stones dark behind him. He went in before he could think too much about any of it, and the wind did not follow him.
 

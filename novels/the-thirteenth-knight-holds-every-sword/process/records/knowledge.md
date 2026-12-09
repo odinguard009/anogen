@@ -48,3 +48,5 @@ Old chapters are archived; these are the traps they fell into. Each is a rule un
 - ch 17: Valerius senses Eden is worth watching; he does not know the identity (S1: not allowed before 160; hint only).
 
 - ch 3: Vesk arrives at the exchange door; Ysolde ordered the night done silently ("End it silent"); Eden is the only one who fought the Veil.- ch 3 (fixed text): the mana orb gives three low notes and a faint fourth that only Eden hears; Vesk hears three. Four names were called; one girl came back to the gate; three are still out.
+- ch 49-50: Harrow is chained alive after the Seam Cut; his dying words (Liora, the Tailor) reach only Eden. Felix and Lysette see the light and say nothing. Neither learns S1 or S2.
+- ch 31-37: Okoru is one-armed throughout. No change to who knows what.

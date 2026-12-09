@@ -180,5 +180,18 @@
       "pacing_shape": "mosaic of short scenes",
       "hook_type": "an action shown with no explanation"
     }
+  },
+  {
+    "chapter": 65,
+    "picks": {
+      "opening_type": "mid-argument, no context given",
+      "scene_shape": "preparation then execution",
+      "tension_type": "physical danger",
+      "emotional_tone": "bitter irony",
+      "comic_device": "a side character steals the scene",
+      "conflict_type": "duel with a technical twist",
+      "pacing_shape": "uneven: a racing run-on, then one-line fragments",
+      "hook_type": "a promise or threat"
+    }
   }
 ]

@@ -53,3 +53,16 @@ Owner order 2026-12-08 (permanent, "tidak perlu minta lagi"): these rules are bi
 29. **Every thread has a payoff.** A thread has a payoff chapter in its arc or the next. If not, the reason is written in `process/decisions.md`. (validate.py counts open threads; by reading the reason)
 30. **The plot flows.** The hook of one chapter leads to the next chapter's goal. No unexplained jump in time, place or who knows what. (critic every 10 chapters; by reading)
 31. **The ending resolves.** The last row of every arc answers that arc's central question. A hook alone is not an ending. The reader, who has not seen the author's notes, understands the ending. (arc-complete check; by reading)
+
+## I. Scene logic: no detail without a reason (owner order 2026-12-09, permanent)
+32. **Every scene has one clear job.** Plot, character, evidence, risk or cost, relationship, or setup and payoff. Written on the scene logic card. (card check; by reading)
+33. **Every person is in the place for a reason.** A task, a schedule, an order, a habit, or the result of the previous scene. The reason is on the card and, if the reader could ask "why is he here?", on the page. (card "Present ... because"; by reading)
+34. **Staging comes before action.** Before any important action the reader knows who stands where, faces what, how far, and what each hand holds. (by reading, Pass 3)
+35. **Every object has a reason to be there and a reason to be used.** Mana orb, wire, seal, key, gun, lantern, door: it belongs in that place by canon or by the place's function, and it appears on the page because an action needs it. (card "Props ... because"; by reading)
+36. **Every line of dialogue has an intent.** Ask, order, hide, test, calm, bait, bargain. No line exists only so that someone speaks. (card "Dialogue"; by reading)
+37. **Mechanics are written as a chain.** Trigger -> mechanism -> failure or success -> visible result -> consequence. No sudden success or failure without a visible cause. (card "Chain"; by reading, Pass 1)
+38. **Every changed state is closed.** Opened then shut, drawn then stored, wings open then folded, wire taut then slack, armor on then off. (card "Close"; by reading, Pass 2)
+39. **A new system word is explained by action and result, once, at its first use.** No lore block. (card "Terms"; `intro_check.py`; by reading)
+- The **Beat Justification Test** (`process/records/scene-logic-checklist.md` section B) is applied to every beat in Pass 1: who acts, what, on what and where, why now, why this way or tool, what changes, what the reader understands. A missing answer means rewrite or cut.
+- Enforcement: the card is filled BEFORE drafting (`process/drafts/cards/ch-NNN-logic.md`); `tools/scene_logic_check.py` runs inside `tools/gate.py` (the card is required from the chapter number `scene_logic_from` in the novel's `input/rules/text-guard.json`, and any chapter that has a card is checked). The four revision passes are: Pass 1 logic and cause, Pass 2 canon and props, Pass 3 staging and clarity, Pass 4 style and proofread.
+- A bug that repeats goes to `process/records/` and, if a machine can check it, into `input/rules/canon-facts.json`, `input/rules/text-guard.json` or a tool test. Old chapters are audited in batches of five on the owner's order, each failed beat patched by hand.

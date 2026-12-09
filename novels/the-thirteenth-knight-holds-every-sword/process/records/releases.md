@@ -1,0 +1,72 @@
+# Releases
+Kind: RECORD | Owns: published GitHub releases for this novel run | Not here: chapter text -> output/chapters/
+
+
+
+## 2026-12-08 - by-opencode-ch001-010
+
+- Tag: `by-opencode-ch001-010`
+
+- Name: The Thirteenth Knight Holds Every Sword - Chapters 1-10 (by opencode)
+
+- Scope: cumulative chapters 1-10 (Arc 1, chapters 1-10)
+
+- Assets: `chapters-1-10.doc`, `chapters-1-10.epub`
+
+- URL: https://github.com/odinguard009/anogen/releases/tag/by-opencode-ch001-010
+
+- Notes: Fresh prose run by opencode. EPUB built via `build_epub.py --range 1-10 --force`; DOC is RTF content saved as .doc (no LibreOffice/soffice available in environment).
+
+
+
+## 2026-12-08 - by-opencode-ch001-020
+
+- Tag: `by-opencode-ch001-020
+
+- Name: The Thirteenth Knight Holds Every Sword - Chapters 1-20 (by opencode)
+
+- Scope: cumulative chapters 1-20 (Arc 1, chapters 1-20)
+
+- Assets: `chapters-1-20.doc`, `chapters-1-20.epub`
+
+- URL: https://github.com/odinguard009/anogen/releases/tag/by-opencode-ch001-020
+
+- Notes: Fresh prose run by opencode. EPUB built via `build_epub.py --range 1-20 --force`; DOC is RTF content saved as .doc (no LibreOffice/soffice available in environment).
+
+
+
+## 2026-12-08 - by-opencode-ch001-030
+
+- Tag: `by-opencode-ch001-030
+
+- Name: The Thirteenth Knight Holds Every Sword - Chapters 1-30 (by opencode)
+
+- Scope: cumulative chapters 1-30 (Arc 1, chapters 1-30)
+
+- Assets: `chapters-1-30.doc`, `chapters-1-30.epub`
+
+- URL: https://github.com/odinguard009/anogen/releases/tag/by-opencode-ch001-030
+
+- Notes: Fresh prose run by opencode. EPUB built via `build_epub.py --range 1-30 --force`; DOC is RTF content saved as .doc (no LibreOffice/soffice available in environment).
+
+
+
+## 2026-12-08 - by-opencode-ch001-040
+
+- Tag: `by-opencode-ch001-040`
+
+- Name: The Thirteenth Knight Holds Every Sword - Chapters 1-40 (by opencode)
+
+- Scope: cumulative chapters 1-40 (Arc 1, chapters 1-40)
+
+- Assets: `chapters-1-40.doc`, `chapters-1-40.epub`
+
+- URL: https://github.com/odinguard009/anogen/releases/tag/by-opencode-ch001-040
+
+- Notes: Fresh prose run by opencode. EPUB built via `build_epub.py --range 1-40 --force`; DOC is RTF content saved as .doc (no LibreOffice/soffice available in environment).
+
+
+
+- 2026-12-09: Corrected assets rebuilt+re-uploaded for by-opencode-ch001-010/020/030/040/050 after repo fixes (ch2 Brandmeier pronoun; ch3 Exa state clarity; ch4-5 staging/logic clarity + Lysette Rill/Tesk naming; US-English conversion across novel text; world-lock rule update). releases.md now tracked (layout slot added).
+
+- 2026-12-09: by-opencode-ch001-050 https://github.com/odinguard009/anogen/releases/tag/by-opencode-ch001-050 (assets: chapters-1-50.doc, chapters-1-50.epub) cumulative from ch1, Arc 1 complete.

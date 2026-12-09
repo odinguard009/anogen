@@ -24,5 +24,18 @@
       "pacing_shape": "flat surface, tension underneath",
       "hook_type": "quiet line that changes the stakes"
     }
+  },
+  {
+    "chapter": 51,
+    "picks": {
+      "opening_type": "a direct question or order",
+      "scene_shape": "investigation that reveals a wrong assumption",
+      "tension_type": "unknown rules of a situation",
+      "emotional_tone": "a loud character caught quiet and off-key",
+      "comic_device": "comic timing in the middle of a plan",
+      "conflict_type": "losing fight with a costly exit",
+      "pacing_shape": "uneven: a racing run-on, then one-line fragments",
+      "hook_type": "reveal that reframes the chapter"
+    }
   }
 ]

@@ -349,6 +349,14 @@ def canon_tests():
     check("canon repair reports counts", rep == [("Rowan Mercer", "Rowan Tallis", 1), ("Clara Halm", "Clara Belmont", 1)], str(rep))
     flags = chc.find_flags('The outline said so.' + chr(10) + chr(10) + 'She said, "we will go," and we went.' + chr(10) + chr(10) + 'We walked on.', {"meta_words": [chr(92) + 'boutline' + chr(92) + 'b'], "pov_words": ["we"]})
     check("canon flags meta word and narration we, not speech", [f[0] for f in flags] == [1, 3, 5], str(flags))
+    import scene_logic_check as slc
+    nlc = chr(10)
+    good = nlc.join(["## Scene 1", "- Purpose: evidence", "- Why now: the lamp fell", "- Location and time: dock, dusk", "- Present:", "  - Eden at the crank because duty", "- Props:", "  - wire because it carries the lanterns; it sags", "- Chain: sag -> jam -> crack -> fall", "- Dialogue: Eden orders a stop", "- Close: wire taut -> slack", "- Terms: none: no system word", "- Risk: none seen"])
+    sc = slc.parse(good)
+    check("scene card parses one scene with all fields", len(sc) == 1 and all(f in sc[0] for f in slc.FIELDS), str(sc[0].keys() if sc else sc))
+    check("scene card 'because' is read from list items", slc.lead(sc[0]["present"][0]) == "Eden at the crank", str(sc[0]["present"]))
+    bad = good.replace("- Chain: sag -> jam -> crack -> fall", "- Chain: it broke")
+    check("a chain without arrows is detected", "->" not in " ".join(slc.parse(bad)[0]["chain"]))
     retired = [r for r in cc.retired_check() if r[0] == "ERROR"]
     check("no retired text in story or engine", not retired, retired[0][2] if retired else "")
     check("calendar rows match outline", not cd.row_check(), str(cd.row_check()[:1]))
@@ -464,6 +472,14 @@ def novel_tests():
     shutil.rmtree(repo, ignore_errors=True)
 
 
+def write_logic_card(draft_dir, n):
+    """A valid scene logic card for a test chapter (the gate requires one for new novels)."""
+    cd = Path(draft_dir) / "cards"
+    cd.mkdir(parents=True, exist_ok=True)
+    lines = ["## Scene 1", "- Purpose: plot", "- Why now: test trigger", "- Location and time: gate, noon", "- Present: none: test narrator only", "- Props: none: no props", "- Chain: none: no mechanism", "- Dialogue: ask", "- Close: nothing changes", "- Terms: none: no system word", "- Risk: none"]
+    (cd / f"ch-{n:03d}-logic.md").write_text(chr(10).join(lines) + chr(10), encoding="utf-8")
+
+
 def language_export_tests():
     """Story language and output formats are per-novel settings (owner order 2026-12-01)."""
     repo = Path(tempfile.mkdtemp(prefix="anogen-lang-"))
@@ -497,6 +513,7 @@ def language_export_tests():
         talk = "\n\n".join('"' + filler(rng, 90, names, VOCAB_ID, VERBS_ID).replace("\n", " ") + '"' for _ in range(7))
         (repo / "novels/idg/process/drafts").mkdir(parents=True, exist_ok=True)
         (repo / "novels/idg/process/drafts/ch-001.md").write_text("# Bab 1: Pintu Besi\n\n" + filler(rng, 1600, names, VOCAB_ID, VERBS_ID) + "\n\n" + talk + "\n", encoding="utf-8")
+        write_logic_card(repo / "novels/idg/process/drafts", 1)
         write(repo / "novels/idg/input/outline/arc-1.md", "Central theme: test theme" + chr(10) + "Ch 1 | goal: a | conflict: b | payoff: c | hook: d | htype: question | pov: mara | type: quiet\n")
         c, o = go("tools/gate.py", "1", "--novel", "idg")
         check("language: gate passes an Indonesian first chapter end to end", c == 0 and "RESULT: PASS" in o and (repo / "novels/idg/output/chapters/chapter-001.md").exists(), o)
@@ -738,6 +755,7 @@ def factory_flow_tests():
         talk = "\n\n".join('"' + filler(rng, 90, names).replace("\n", " ") + '"' for _ in range(7))
         (nov / "process/drafts").mkdir(parents=True, exist_ok=True)
         (nov / "process/drafts/ch-001.md").write_text("# Chapter 1: Iron Gate\n\n" + filler(rng, 1600, names) + "\n\n" + talk + "\n", encoding="utf-8")
+        write_logic_card(nov / "process/drafts", 1)
         write(nov / "input/outline/arc-1.md", "Central theme: test theme" + chr(10) + "Ch 1 | goal: a | conflict: b | payoff: c | hook: d | htype: question | pov: mara | type: quiet\n")
         c, o = go("tools/gate.py", "1", "--novel", "gamma")
         check("flow: gate passes a brand-new first chapter in a fresh novel", c == 0 and "RESULT: PASS" in o and (nov / "output/chapters/chapter-001.md").exists(), o)
@@ -763,6 +781,7 @@ def factory_flow_tests():
         nl = chr(10)
         talk2 = (nl * 2).join('"' + filler(rng2, 90, names).replace(nl, " ") + '"' for _ in range(7))
         (nov / "process/drafts/ch-001.md").write_text("# Chapter 1: Iron Gate" + nl * 2 + filler(rng2, 1600, names) + nl * 2 + talk2 + nl, encoding="utf-8")
+        write_logic_card(nov / "process/drafts", 1)
         c, o = go("tools/gate.py", "1", "--novel", "gamma")
         check("rewrite: a completely new draft over an existing chapter passes the gate", c == 0 and "RESULT: PASS" in o, o)
         c, o = go("tools/bk.py", "1", "sum.md", "st.md", "--trailer", "Co-Authored-By: T <t@t.t>", "--novel", "gamma")

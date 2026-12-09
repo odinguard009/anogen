@@ -2,6 +2,7 @@
  "_kind": "RULE",
  "_about": "Machine rules for tools/cast_check.py, rhythm_check.py and calendar_check.py. enforce_from = first chapter where a hit is an ERROR (older chapters only WARN). forbidden = wrong names, titles, weapons: [{id, pattern (regex), why}]. characters = N13 describe-once ledger: [{id, names (regex), look (regex of hair/eye/build terms), first_max}]; the look may appear only in the chapter of first mention unless the outline line says look-change: id. known_extra = names that are valid but not in the glossary Names list.",
  "enforce_from": 1,
+ "scene_logic_from": 1,
  "unknown_min_hits": 2,
  "known_extra": [],
  "forbidden": [],

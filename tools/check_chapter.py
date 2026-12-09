@@ -201,12 +201,12 @@ def audience_check(num, body):
     if knock_magic:
         found.append(f"audience: 'knock' used for the power x{knock_magic}: write 'tap the shadow'")
 
-    bare_dust = len(re.findall(r"(?<!grey )(?<!stone )\bdust\b", low))
+    bare_dust = len(re.findall(r"(?<!grey )(?<!gray )(?<!stone )\bdust\b", low))
     if bare_dust:
-        found.append(f"audience: bare 'dust' x{bare_dust}: say grey dust, dirt or stone dust")
+        found.append(f"audience: bare 'dust' x{bare_dust}: say gray dust, dirt or stone dust")
     ash_hits = len(re.findall(r"\bash\b", low))
     if ash_hits and re.search(r"\b(veil|husk|ember|enemy|body)\b[^.!?\n]{0,40}\bash\b", low):
-        found.append("audience: 'ash' used for remains: write grey dust")
+        found.append("audience: 'ash' used for remains: write gray dust")
 
     for m in re.finditer(r"\bLance (Nine|One)\b", body):
         near = body[max(0, m.start() - 90): m.end() + 90].lower()

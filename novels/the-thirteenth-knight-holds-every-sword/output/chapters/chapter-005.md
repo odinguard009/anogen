@@ -85,22 +85,14 @@ Eden grabbed the boat seat and leaned forward.
 Felix braced his feet against the hull.
 The boat swung and hit the dock side.
 
-"Rowan!" she shouted.
+"Rowan!" Lysette shouted.
 
 "I stopped it!" Rowan called from the far shore.
 
-"Then why is it still moving?" she shouted back.
+"Then why is it still moving?" Lysette shouted back.
 
 The wire jerked once.
 The post leaned another finger's width toward the lake.
-
-Eden stepped forward on the boat bench.
-The boat tipped.
-Felix grabbed his coat and pulled him back down.
-
-"Stop moving," Felix said.
-
-Eden pushed Felix's hand off and watched the post.
 
 Eden stood up in the boat.
 The boat rocked under him.
@@ -316,8 +308,6 @@ It stayed still.
 He picked up the fallen signal bell and threw it to Lysette.
 Lysette caught it against her chest.
 Felix pulled the boat rope tighter and tied a second knot.
-He yanked it once again to test it hard.
-The knot held fast.
 
 On the far shore, Rowan fell back on the grass.
 Clara grabbed the crank before it spun.
@@ -405,7 +395,6 @@ Rowan fed the loose line from the far side and tied it to the post.
 He wrapped the rope twice and pulled it tight.
 Clara came around the shore path and met them at the dock.
 She had Rowan's coat over one arm and her own sleeves rolled to the wrist.
-The mist had thinned, but the air was still cold.
 
 Rowan arrived last, out of breath and proud of it.
 
@@ -470,7 +459,6 @@ Felix pointed at Rowan. "He already told one."
 "Not that one," Lysette said.
 
 Clara took the broken lantern by its top ring and carried it away from the water.
-Rowan followed her, still talking about the crank.
 
 Felix went after them.
 

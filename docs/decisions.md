@@ -132,3 +132,13 @@ Audit report: novels/the-thirteenth-knight-holds-every-sword/process/records/arc
 - AGENTS.md / roles/writer.md: after every chapter the canon check runs (`tools/chapter_canon.py N --fix`, inside `tools/gate.py N`). Known wrong names are repaired automatically from the novel's `canon_fix` list; meta words and narration "we/us/our" block promotion.
 - Conflict noted: engine rules and the rewrite runbook say no script may swap words. The owner's order of 2026-12-08 explicitly asks for automatic repair; the repair is limited to whole-phrase name fixes from a reviewed list and never cuts a sentence. Logged here so the scope stays narrow.
 - tools/chapter_canon.py (new), tools/gate.py (step added), tools/test_tools.py (tests for repair and flags). Engine/locked files are not changed.
+
+## 2026-12-09 - Scene logic: no detail without a reason (owner order, permanent)
+- engine/writing-standard.md section I (rules 32-39), roles/writer.md (scene logic card, four passes renamed: logic, canon and props, staging, style), world-lock section 23 (novel and template), process/records/scene-logic-checklist.md (card shape, Beat Justification Test).
+- tools/scene_logic_check.py (new) runs in tools/gate.py: card present from `scene_logic_from` (novel text-guard.json; 51 here, so chapters 1-50 are not blocked), fields filled, "because" on present people and props, named people and props appear in the text. It cannot judge the quality of a reason; reading stays mandatory.
+- Old chapters are audited in batches of five only on the owner's order. Engine locked files (style-pack, writer-guide, craft-skills, check_chapter.py) are not changed.
+
+## 2026-12-09 - check_chapter.py follows US English (owner order, E10/E12)
+- tools/check_chapter.py: the bare-dust rule accepts "gray dust" as well as "grey dust" and its messages say "gray dust" (owner order 2026-12-09: US English, world-lock section 22). Without this, 18 chapters failed validate after the gray/grey conversion. `rehash_lock.py` run; engine lock updated.
+- tools/context_pack.py: the World lock section cap 40000 -> 44000 (the world lock grew with section 23).
+- Chapter 5 trimmed by hand from 2551 to under 2500 words (a duplicated boat-stand beat and three filler lines cut).

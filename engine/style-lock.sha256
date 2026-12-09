@@ -1,4 +1,4 @@
 # Style lock (rule E7; check_chapter.py added 2026-11-29 so the guards cannot be loosened quietly). sha256 of each file with LF line endings. Update ONLY on the owner's explicit order.
 31ef31487e628fa077ac35279586903f9aa9b587c798410fac40be6612bd31d6  engine/writer-guide.md
 581439f2678f8cc01b635938a2e5b889f27f4ea4dd173ddd50110533b08a96f5  engine/craft-skills.md
-8cb0fdc1ab678aee5706538d6db76d490db0c9806a1ec05a2a4fd3b53b27a43b  tools/check_chapter.py
+2545463423069b7bb508fe1e324900e953d51b3ddfb36dadd919fdfb5b3d8c29  tools/check_chapter.py

@@ -9,7 +9,7 @@ Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situ
 - pov: Eden
 - characters_present: [Eden, Lysette, Rowan, Clara, Felix, Okoru, Piers Lund, Harrow (dies), medics/engineers/soldiers]
 - last_events:
-  - ch 49: Eden froze Harrow with aura, used Seam Cut to free hostage; Harrow crumbled; Felix saw and said nothing; Lysette Witness replay showed dust hanging still.
+  - ch 49: Eden froze Harrow with aura, used Seam Cut to free hostage; Harrow fell, graft failing, and was chained alive (dies ch 50); Felix saw and said nothing; Lysette Witness replay showed dust hanging still.
   - ch 50: Dawn count after Mawgate Night. Clara alive. Mawgate tunnel sealed. Piers Lund found alive in sealed chamber and carried up. Harrow's last words named Liora and the Tailor, then he died. Lysette kept replay light patch to herself. Eden asked Lysette small question and held scarf.
 - open_threads: [A1 Veil/uncle cell, missing quartermaster line, Felix saw shadow gap and Seam Cut, Clara wounded/cost, Thessa loan/feather mark, voice said Perrin, Piers recovered, Strent too calm, Lysette replay anomaly, Harrow/Tailor message about Liora]
 - open_debts: [ch 1 handkerchief to wash/return (not due)]

@@ -76,5 +76,18 @@
       "pacing_shape": "single long scene",
       "hook_type": "a countdown number changes"
     }
+  },
+  {
+    "chapter": 56,
+    "picks": {
+      "opening_type": "line of dialogue",
+      "scene_shape": "escape or pursuit",
+      "tension_type": "outmatched opponent",
+      "emotional_tone": "fierce resolve",
+      "comic_device": "physical comedy with no food and no forms",
+      "conflict_type": "no combat: interpersonal conflict",
+      "pacing_shape": "fast start, slows into consequence",
+      "hook_type": "danger arrives"
+    }
   }
 ]

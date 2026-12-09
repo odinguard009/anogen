@@ -10,13 +10,13 @@ A girl from Year 4 had gone missing from the academy gate at sunset. She had tol
 
 "And no one hears your voice in that room but the thing you came for."
 
-That was why he had come before the bell and parked the truck where its shadow covered the door. The girl at the gate had said the voice on the telephone was her mother's. It had known the name of her old nurse. It had known the color of a ribbon she had lost. A person could guess a color. A person could not speak in three voices at once.
+That was why he had come before the tenth bell and parked the Vigil's plain delivery truck where its shadow covered the door. The girl at the gate had said the voice on the telephone was her mother's. It had known the name of her old nurse. It had known the color of a ribbon she had lost. A person could guess a color. A person could not speak in three voices at once.
 
 Eden knew the word for **[Umra]**. He said it in the dark.
 
 One flash. One hard sound. Black plate covered him from boots to helm in a single beat. A faint gold line ran along every seam and the edge of the narrow helm; a white thread sat where a face should have been. The air around him went cold and quiet, the way deep shadow goes quiet. He stepped into the doorway.
 
-The front room was empty at first glance. A switchboard wall filled one side, twelve steps of copper and glass. Two desks stood in front of it, and a lamp cord hung above the nearer desk. The night supervisor sat behind that desk in a gray coat, with a badge pinned over her heart. Her hands were folded. They did not move when she spoke.
+The front room was empty at first glance. A switchboard wall filled one side, twelve steps of copper and glass. A mana orb hung in a brass ring above it, the kind Crown buildings keep so a guard can read a stranger. It rings one tone for each step of what a person's tank holds, and it rang now, for Eden, as he came in. Two desks stood in front of it, and a lamp cord hung above the nearer desk. The night supervisor sat behind that desk in a gray coat, with a badge pinned over her heart. Her hands were folded. They did not move when she spoke.
 
 "Hello, dear," she said. Her voice was warm and kind. It was also three voices at once: a man, a child, and an old woman.
 
@@ -36,7 +36,7 @@ The woman smiled with a mouth that did not move the skin under her eyes. "Then w
 
 "It was a kind call." She tilted her head. "She said she was cold. She said the Lantern Ball was not the same without you."
 
-Eden had never told anyone about the ball. He counted the cables instead. Seven hung loose from the board. One reached for the lamp cord above the desk.
+Eden had never told anyone about the ball. The Veil had pulled it out of his head. He counted the cables instead. Seven hung loose from the board. One reached for the lamp cord above the desk.
 
 The telephone on the desk rang. The Veil picked it up and held the receiver out, as if offering it to him.
 
@@ -70,7 +70,7 @@ She lunged around the nearer desk toward the lamp cord. Eden knocked the receive
 
 The Veil threw a fistful of loose copper plugs at his face. Eden blocked three with the wings. One hit his shoulder plate and fell. She grabbed the bar from the floor and drove it at his throat. He parried with the lance shaft, caught her wrist, and pushed her back against the board. The cord above them swung and threw moving shadows across the floor.
 
-Eden pulled the cord once. The lamp swung wide, and a square shadow slid under the switchboard. He cut a black opening into that square of shadow on the floor. The Veil struck the board with her free palm. Eden held her wrist and pushed it down. The voices snapped off one by one. The girl stopped laughing. The man stopped saying he was on his way. The dead teacher said half a name and went quiet.
+Eden pulled the cord once. He needed a moving shadow to work in, and the room had only one lamp. The lamp swung wide, and a square shadow slid under the switchboard. He cut a black opening into that square of shadow on the floor. The Veil struck the board with her free palm. Eden held her wrist and pushed it down. The voices snapped off one by one. The girl stopped laughing. The man stopped saying he was on his way. The dead teacher said half a name and went quiet.
 
 She kicked the nearer desk over. Eden jumped the fallen wood and landed between her and the door. She tore her wrist free, picked up the bar again, and thrust it at his chest. He dropped low and rolled under the thrust. The bar struck copper and threw sparks over the desk. Eden came up behind her, hooked the lance butt around her ankle, and pulled. She fell to one knee.
 
@@ -114,23 +114,23 @@ Then the lamp swung alone.
 
 The board kept its hum for a moment after the voices stopped. Eden waited until the hum was gone before he moved. The room had no sound left in it but the cord knocking once against the glass.
 
-A door at the end of the room opened. Vesk stepped in, black Void armor from boots to helm, one slit of light in the helm. He had come up the stairs in the shape of the night-report guard and dropped that face at the door. Eden knew him by his step.
+A door at the end of the room opened. Vesk stepped in, black Void armor from boots to helm, one slit of light in the helm. He had held the back stair through the whole fight, as ordered, wearing the shape of the night-report guard, and dropped that face at the door. Eden knew him by his step.
 
 "Clean?" Vesk asked.
 
-"Clean," Eden said. "Three tones, not four."
+"Clean," Eden said. "The orb read me at three. It did not hear the fourth."
 
-Vesk looked at the switchboard. The mana orb above the desk gave three low notes and a faint fourth that only Eden seemed to hear. He did not ask about the gold light, and he did not look too long at the black plate.
+Vesk looked at the switchboard. The mana orb above the board still held the notes it had rung for Eden: three low tones, and under them a faint fourth that only Eden seemed to hear. He did not ask about the gold light, and he did not look too long at the black plate.
 
-"She called four names tonight," Vesk said. "We have one girl back at the gate. The three from Friday are still out."
+"Four names went missing down this line," Vesk said. "The Year 4 girl is back at the gate, shaking, with no memory of the call. The three from the weekend are still out."
 
 "The call list is on the desk," Eden said. "Take it."
 
 Vesk lifted the list and held it where Eden could see it.
 
-"Take the sealed note too," Eden said. "It is for my report."
+"The sealed note stays with me," Eden said. He touched his coat, where Ysolde's note lay. "It goes back to her with my report."
 
-Vesk picked up the note and read the mark without opening it. "Ysolde," he said. He passed the note to Eden. "You were never here."
+Vesk nodded once. "You were never here."
 
 "I was never here," Eden said.
 

@@ -5,7 +5,8 @@ It was Monday night, the ninth of November, and the corridor outside was dark.
 No lamp burned in the room.
 Moonlight came through a high window and lay in pale squares across the table and floor.
 
-Eden stood just inside the door with Felix.
+Eden stood just inside the door with Felix, whose rifle rode on his back as always.
+They had come for the slip box, and Eden wanted to see the store copy of lantern nine.
 He could smell old paper, dirt, and lamp oil gone stale.
 
 A man sat at the table with papers spread around him.
@@ -45,7 +46,7 @@ The names were turned away, but the form shape was the same.
 Three forms.
 Three clean signatures.
 
-The same hand had signed each one in the same neat and very careful way on every single paper form right there too. The ink was still dark on the page in the pale moonlight, as if the forms had been waiting there for a very long time already.
+The same hand had signed each one, neat and very careful. The ink was still dark on the page.
 
 Eden kept his face still.
 
@@ -59,7 +60,7 @@ His pen did not hurry.
 "Committee work," Eden said.
 "Ah," Strent said. "The Ball. Of course." He looked sorry again. "So much trouble for a dance."
 
-Felix's eyes went to the shelf. "We need the slip box."
+Felix's eyes went to the shelf. "We need the slip box. Lysette wants it before first bell."
 
 "Of course," Strent said. "Take it. I am in the way."
 
@@ -67,7 +68,7 @@ He moved his chair a little.
 Not toward the window.
 Away from it.
 
-Eden took the box from the shelf.
+Eden took the box from the shelf, the Committee's blue one that Lysette had signed out that week.
 
 The paper inside was cold and dry under his fingers.
 
@@ -192,9 +193,7 @@ He turned to run.
 
 Felix moved.
 
-He dropped to one knee in the doorway and brought the black rifle up from the shadow at his side.
-The panther was not there.
-Only the shadow moved, and then the rifle was in Felix's hands.
+He dropped to one knee in the doorway, swung the black rifle off his back and brought it up.
 
 "**[Nera]**," Felix said.
 
@@ -204,7 +203,7 @@ His breath slowed.
 
 The clerk grabbed the door frame.
 
-Felix fired once.
+Felix fired once, low and wide. He aimed for the coat, not the man.
 
 The shot cracked through the corridor and rang off the stone walls hard.
 
@@ -283,7 +282,7 @@ No hurry.
 No fear.
 
 Felix lowered **[Nera]**.
-The rifle slid back into the shadow at his side and was gone.
+He slung the rifle back over his shoulder.
 
 "That was a bad shot," Felix said.
 
@@ -305,11 +304,11 @@ He did not joke this time at all, not even once.
 
 * * *
 
-They took the clerk through the side yard to the guard room.
+They took the clerk through the side yard to the guard room, where the Crown Police kept a night sergeant for the school.
 It was still Monday night, and the yard lamps made long shadows on the stone.
 
 Eden kept one hand on the man's sleeve.
-Felix walked behind with **[Nera]** gone and his hands empty.
+Felix walked behind with **[Nera]** slung on his back again.
 
 The clerk stumbled once.
 Eden held him up.
@@ -446,7 +445,7 @@ Felix nodded.
 
 They crossed the yard and went back toward the dorm stairs.
 
-In Eden's pocket, the folded note from the canteen pressed against his book.
+In Eden's coat, the black card from the canteen pressed against his book.
 
 Lantern nine.
 

@@ -7,7 +7,7 @@ Slips of paper lay beside it in a neat stack.
 
 Eden stood near the side wall with Felix and said nothing at all.
 Lysette was at the front desk with the register.
-Seraphine, of the Crown Aurenmark house, sat on the desk edge and swung one foot.
+Seraphine, of the Crown Aurenmark house, had volunteered to watch the hat. She sat on the desk edge and swung one foot.
 
 The hat was old and black.
 Someone had tried to clean it for the Ball and only made the brim shine.
@@ -49,7 +49,7 @@ Felix looked at Eden. "She is building a collection."
 Lysette went back to the desk.
 She tapped the hat with her pencil.
 
-"Ball pair draw," she said. "When I call your name, you come up. You draw one slip. You do not trade. You do not cry."
+"Lantern pair draw," she said. "The dance is yours to arrange. Your place on the wire is the hat's. When I call your name, you come up. You draw one slip. You do not trade. You do not cry."
 
 Rowan lifted his hand from the middle of the room.
 
@@ -230,7 +230,7 @@ Lysette's face stayed still.
 
 She shut the register and tied the string around it.
 
-"Pair list goes on the board after lunch," she said. "If your name is wrong, come to me. If your name is right, also come to me only if there is a real problem."
+"Pair list goes on the board by noon," she said. "If your name is wrong, come to me. If your name is right, also come to me only if there is a real problem."
 
 Rowan raised his hand again. "What is a real problem?"
 
@@ -315,7 +315,7 @@ Felix leaned in. "You got a note."
 
 Eden turned the card over.
 
-Three words were written on the back in neat ink.
+Two words were written on the back in neat ink.
 Eden knew Thornmere only as a place name from old talk.
 
 Remember Thornmere.
@@ -337,6 +337,7 @@ He did not look back.
 Across the hall, near the drink table, a man in a dark coat stood with a cup in his hand.
 He was not in a school coat.
 He was not in a kitchen apron.
+A visitor's tag hung on his lapel.
 
 He looked at Eden.
 
@@ -365,7 +366,7 @@ Felix looked at the card again. "Who gave it to you?"
 Felix looked down the line.
 The workers were already gone into the back hall.
 
-He picked up the card.
+Eden picked up the card.
 
 The pressed rose left a faint dry smell on his fingers.
 The card was too fine for the canteen.

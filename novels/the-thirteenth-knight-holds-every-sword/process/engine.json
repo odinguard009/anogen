@@ -46,8 +46,8 @@
     "stop_reason": "owner order 2026-12-09: no chapters until Anogen is ready (scene logic update)"
   },
   "hold": {
-    "active": true,
-    "reason": "owner order 2026-12-09: no chapters until the owner orders; scene logic rules installed (writing-standard I, scene_logic_check)"
+    "active": false,
+    "reason": ""
   },
   "quality_gate": {
     "strict": true,

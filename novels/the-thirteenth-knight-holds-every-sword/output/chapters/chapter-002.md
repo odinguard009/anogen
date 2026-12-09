@@ -30,7 +30,7 @@ Eden lay still for six breaths. The dream kept its shape for a moment after waki
 
 The roof door opened before he reached it.
 
-Lysette stood on the stairs with a folded paper in one hand and a black notebook in the other. Her coat was buttoned to the throat. A red band was sewn on her sleeve, the mark of the Committee. She had been crying yesterday. Today her eyes were dry and her face was set.
+Lysette stood on the stairs with a folded paper in one hand and a black notebook in the other. She had promised to see to it personally, and six was her watering hour. Her coat was buttoned to the throat. A red band was sewn on her sleeve, the mark of the Committee. She had been crying yesterday. Today her eyes were dry and her face was set.
 
 "You are up," she said.
 
@@ -50,9 +50,9 @@ Eden took it. He read the top line. "This is my timetable."
 
 "It says medical." Her pencil was already out. "A person who spends six hours in a garden is not ill. I wrote that down."
 
-Eden looked at the paper in his hand. She had drawn a small square around the number of the room. The ink was neat. He tallied the squares she had drawn. Four.
+Eden looked at the paper in his hand. She had drawn a small square around the number of the room. The ink was neat. He tallied the squares she had drawn, one for each room before noon. Four.
 
-"You drew a spare," he said.
+"You made more than one," he said.
 
 "I brought a spare." She took another folded paper from her coat and held it out. "In case you lost yours in forty minutes."
 
@@ -74,7 +74,7 @@ Eden did not answer. She had written the cup down without knowing why she wrote 
 
 They went down the stairs. The stairwell was cold and the walls were bare stone. On the second floor a window stood open, and the smell of wet grass came in. Outside, the yard ran longer than three city blocks, and the far gate was a small black line in the gray morning. Eden tallied the steps as he went. Sixty-one to the landing, sixty-two to the door. His body kept the number without asking him.
 
-In the yard, Felix waited by the pump with a cup in his hand. Eden knew Felix from their first year; he was thin and quiet, with a fringe that fell over his brow, gray-green eyes that were always moving, and a rifle he never let out of reach. He held out the cup.
+In the yard, Felix waited by the pump, as he did most mornings, with a cup in his hand. Eden knew Felix from their first year; he was thin and quiet, with a fringe that fell over his brow, gray-green eyes that were always moving, and a rifle he never let out of reach. He held out the cup.
 
 "Eaten today?" he asked.
 
@@ -90,7 +90,7 @@ Felix's face changed, the way it did when a line landed. "Tea," he said. "That c
 
 "I won't tell." He drank, and made a small face at the taste. "But the Committee already knows."
 
-Lysette came down the last steps behind them. "The Committee knows everything."
+Lysette had stopped inside to sign the stair log. Now she came out behind them. "The Committee knows everything."
 
 Felix turned with a slow nod. "Good morning, vice-chair."
 
@@ -98,9 +98,9 @@ Felix turned with a slow nod. "Good morning, vice-chair."
 
 "It is."
 
-"Then you are also early." She walked past them toward the drill yard, and her red band moved once in the gray light.
+"Then you are also early." She walked past them toward the drill yard, where the Committee checked the morning line, and her red band moved once in the gray light.
 
-The drill yard was already loud. Rowan and Clara came off the wet grass in a pair, breathing hard. Rowan was already grinning before he reached the path. Both had practice-blade marks on their coats, Rowan on the sleeve and Clara across the front. Each wore a plain cloth ribbon sewn above the badge. Eden knew what the ribbon was without asking: a posting ribbon, given for a summer on the southern wall. Rowan had three postings behind him, same as his year. Clara had three as well.
+The drill yard was already loud. Rowan and Clara came off the wet grass from morning blade drill, breathing hard. Rowan was already grinning before he reached the path. Both had practice-blade marks on their coats, Rowan on the sleeve and Clara across the front. Each wore a plain cloth ribbon sewn above the badge. Eden knew what the ribbon was without asking: a posting ribbon, given for a summer on the southern wall. Rowan had three postings behind him, same as his year. Clara had three as well.
 
 Rowan saw Lysette and grinned. "We are late for nothing."
 
@@ -144,6 +144,8 @@ Brandmeier waited. Her mouth was already preparing the next sentence.
 
 "Were you?"
 
+Lysette stood in the aisle with her pencil out. She would write a lie down twice.
+
 "No."
 
 A chair shifted. Someone laughed under their breath.
@@ -158,17 +160,17 @@ Brandmeier's eyebrows went up. "Then you were not sick."
 
 "The paper does not say roof." Brandmeier said it sharply, and the room enjoyed it. "Do you know how many students would climb a roof if a paper said medical?"
 
-Eden thought about the question. It had a number in it. He gave the number.
+Eden thought about the question. It had a number in it, and he did not have the number.
 
 "I do not know, Mistress Brandmeier."
 
-"Six words," Brandmeier said. "She gives us six words and calls it an answer."
+"Six words," Brandmeier said. "I do not know, Mistress Brandmeier. Six words for a term of empty chairs, and you call that an answer."
 
 "It is the whole answer, Mistress," Eden said.
 
 The laugh came faster this time. It moved up the rows and out of the windows. Eden had not meant to feed it. He saw that now, the way he saw a loose stitch after it pulled. Brandmeier's face had gone red at the edges.
 
-"Very well," Mistress Brandmeier said. "Since you have so much to say, you will stay after the bell and copy the binding table. Twice."
+"Very well," Mistress Brandmeier said. "Since you have so much to say, you will stay after the last bell of the day and copy the binding table. Twice."
 
 "Yes, Mistress."
 
@@ -184,11 +186,11 @@ At the end of the bell, the room emptied in a rush. Eden put his book in his coa
 
 He stepped into the corridor and stopped.
 
-Eden knew Valerius by sight. The crown prince stood at the top of the stairs. A fifth-year boy in a clean coat had been talking to him. When Valerius lifted one hand the boy went down the stairs without a sound, and the space around the prince cleared the way water clears a stone. Valerius was tall, with pale-gold hair cut neat and blue eyes that did not blink when he looked at a thing. His coat was cut close, and he wore the quiet look of a person who never had to raise his voice.
+Eden knew Valerius by sight. The crown prince stood at the top of the stairs outside the grammar room, as if he had been waiting for someone. A fifth-year boy in a clean coat had been talking to him. When Valerius lifted one hand the boy went down the stairs without a sound, and the space around the prince cleared the way water clears a stone. Valerius was tall, with pale-gold hair cut neat and blue eyes that did not blink when he looked at a thing. His coat was cut close, and he wore the quiet look of a person who never had to raise his voice.
 
 "Wren," Valerius said.
 
-Eden stopped on the step below him. "Sir."
+Eden stopped on the step below him. "Your Highness."
 
 Valerius looked past him, at the empty room, at Lysette coming out with her black book against her coat. Then he looked back.
 
@@ -216,6 +218,6 @@ The bell rang again in the long hall. Below them, the yard filled with noise and
 
 "She asked a question."
 
-"She asked for a reason." She put the pencil in the spine of the book. "You gave her a count." She started down. "Come. You are late for the next thing I am keeping you out of."
+"She asked for a reason." She put the pencil in the spine of the book. "You gave her a shrug." She started down. "Come. You are late for the next thing I am keeping you out of."
 
-Eden followed. He took the spare timetable from his pocket and checked the room number. Then he put it back, because he had already memorised it.
+Eden followed. He took the spare timetable from his pocket and checked the room number. Then he put it back, because he had already memorized it.

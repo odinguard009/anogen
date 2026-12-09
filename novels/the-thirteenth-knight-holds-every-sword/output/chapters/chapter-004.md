@@ -6,7 +6,7 @@ Eden stood by the long table with a stack of Lantern Night slips in his hands.
 Lysette sat at the end of the table with the register open.
 Felix leaned on a shelf and watched the door as if it might bring food.
 
-The Committee room was small and warm.
+The stationery room was the Committee's own, small and warm.
 Lysette had pulled Eden and Felix in before class to help with Lantern Night papers.
 Boxes of paper sat on the shelves up to the ceiling.
 A brass lamp burned over the table, though gray morning light came through the window.
@@ -144,6 +144,8 @@ Eden looked at the note beside the names.
 The handwriting was neat and office-clean.
 Family leave.
 
+"The office filed them Monday," Lysette said. "The register only reached this page today."
+
 "All three?" Seraphine asked.
 
 "All three," Lysette said. "On the same day."
@@ -164,7 +166,7 @@ The words sat on the table with the paper.
 
 Felix opened his mouth and closed it again.
 
-Eden reached for the next box on the shelf behind him.
+The count needed more slips, so Eden reached for the next box on the shelf behind him.
 It was too close to the edge.
 When his fingers touched it, the box slid forward.
 
@@ -205,12 +207,12 @@ Eden could not read it from where he stood.
 The arms yard was behind the west hall.
 It was still Wednesday, a little after the third bell, and the stone yard was damp from the morning rain.
 A row of practice posts stood along the wall.
-Students in plain training coats waited in lines for weapon check while their arms teacher walked the yard with his hands behind his back.
+Students in plain training coats waited in lines for weapon check while their arms teacher walked the yard with his one hand behind his back.
 Eden knew Okoru from arms class. He taught the Year 5 lines and he missed nothing.
 
-He was a big man with a calm face and a square jaw.
-He wore a plain coat with a brass mark at the collar.
-On one gauntlet, three bear-claw lines had been cut into the metal.
+He was a big man with cropped black hair, dark skin and a calm, square face.
+His left sleeve was empty and pinned flat to a plain coat with a brass mark at the collar.
+On his right gauntlet, three bear-claw lines had been cut into the metal.
 He did not look at the lines when he moved.
 
 Eden stood with Felix near the back line.
@@ -253,7 +255,7 @@ Felix leaned close to Eden. "If that shield breaks, I am writing it in the book.
 Okoru pointed at Seraphine. "Aurenmark."
 
 Seraphine stepped forward.
-The red hatbox sat on the bench behind her.
+The red hatbox sat on the bench behind her. It was where she kept the gun, and she took it everywhere.
 She bent, lifted the lid, and took out a dark red gun by the grip.
 
 She did not hurry.
@@ -264,7 +266,7 @@ She held it up so Okoru could see it.
 The gun looked old and cared for.
 Its metal had a dull red shine in the gray light.
 
-Okoru nodded once. "Back in the box."
+Okoru nodded once. "Back in the box. Guns stay boxed off the firing line."
 
 Seraphine smiled. "I only wanted to show it."
 
@@ -273,7 +275,7 @@ Seraphine smiled. "I only wanted to show it."
 She put the gun away and shut the lid with a soft click.
 
 Lysette stepped up next.
-She reached to the belt at her side and brought up two short black guns.
+She opened her coat and drew two short black guns from the holsters sewn under her arms.
 Their grips were washed out from use.
 One grip had a small notch cut into it.
 

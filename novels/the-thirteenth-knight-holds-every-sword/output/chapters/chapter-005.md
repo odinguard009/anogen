@@ -2,7 +2,7 @@
 
 The lower lake lay flat under a gray sky.
 It was Thursday morning, the fifth of November, and cold mist hung over the water by the boathouse.
-Eden sat in the rowboat with Felix under the wire, both in plain coats. They were there to catch the test lantern if it fell into the water.
+Eden sat in the rowboat with Felix under the wire, both in plain coats. The Committee tested the wire before every Ball, and the boat was there to catch the test lantern if it fell.
 A wire ran from the boathouse dock to a post on the far shore.
 A test lantern hung from the wire halfway across the water.
 
@@ -50,8 +50,6 @@ This one shook.
 From the far shore, Rowan's voice came across the water. "I heard that!"
 
 "You were meant to," Felix called back.
-
-Clara said something to Rowan that did not carry.
 
 The lantern moved again.
 Then it dipped.
@@ -302,8 +300,6 @@ Felix tied it off.
 The post creaked, but it held.
 
 Eden stepped back and checked the knot.
-He put his hand on the post.
-It stayed still.
 
 He picked up the fallen signal bell and threw it to Lysette.
 Lysette caught it against her chest.
@@ -352,7 +348,7 @@ She picked that up too.
 
 "**[Recall Step]**," she said. "I step into a mark from before. A hand. A foot. A place. Then I step out."
 
-She looked at the post. "Someone rigged this wire. His hand was there before mine."
+She looked at the post. "The mark I stepped into was a man's. Someone stood there and worked on this wire before we came."
 
 "It costs me a headache," she said. "And the mark must be close."
 
@@ -368,8 +364,6 @@ Eden leaned out and caught the hanging wire above the water with both hands.
 He pulled the boat along that wire, hand over hand, toward the lantern.
 The wire bit cold into his palms.
 
-Felix kept the boat straight with short strokes.
-Water slapped the side of the hull.
 
 When the boat reached the low lantern, Eden held the wire still.
 Felix reached out over the water and caught the lantern ring.
@@ -395,8 +389,6 @@ Rowan fed the loose line from the far side and tied it to the post.
 He wrapped the rope twice and pulled it tight.
 Clara came around the shore path and met them at the dock.
 She had Rowan's coat over one arm and her own sleeves rolled to the wrist.
-
-Rowan arrived last, out of breath and proud of it.
 
 Up close, the lantern was worse.
 
@@ -465,8 +457,8 @@ Felix went after them.
 Eden stayed for one breath longer.
 
 The boathouse stood at the lake edge, dark wood with a low roof and a side door.
-He had passed it before.
-He had not looked at the lock.
+Whoever dragged that wire had needed a way in.
+He had passed this door before and never looked at the lock.
 
 Now he did.
 

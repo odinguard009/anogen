@@ -26,7 +26,7 @@ Felix leaned toward Eden. "This is how he says good morning."
 Okoru heard him.
 He did not look over.
 
-"The lake run is simple," Okoru said. "Five students to a squad. One rope. One lantern. One person on the shore count."
+"The lake run is the Ball drill. It is simple," Okoru said. "Five students to a squad. One rope. One lantern. One person on the shore count."
 
 He laid the roll on the table and flattened it with his hand.
 Names were written in rows.
@@ -111,7 +111,7 @@ They reached squad four.
 "Rowan Tallis," Lysette read.
 
 Eden found the slip.
-The stamp in the corner was clean.
+The stamp in the corner was neat enough that he did not stop on it.
 
 "Clara Belmont."
 
@@ -156,7 +156,7 @@ Her writing was neat.
 
 * * *
 
-The squad tables were set out in the west hall after lunch.
+The squad tables were set out in the west hall before the lunch bell.
 It was still Friday, and the hall smelled of wet coats and chalk.
 Five chairs stood behind each table.
 One table near the middle had only five names on its card and an empty place at the end.
@@ -268,12 +268,12 @@ Her chair stayed beside Clara's.
 
 The chapel corridor was cool after noon.
 It was still Friday, and the lunch bell had just finished ringing.
-Eden walked beside Lysette with the checked slips in a folder.
+Eden walked beside Lysette with the checked slips in a folder, on the way to file them.
 Felix trailed behind them, eating a roll he had stolen from somewhere.
 
-Rowan and Clara came from the other end of the corridor.
+Rowan and Clara came from the other end of the corridor, on their way from the arms yard.
 Rowan had a short practice sword at his belt and a clear shield strapped to his back.
-Clara carried a cloth bag in both hands.
+Clara carried a cloth bag in one hand and her staff in the other.
 
 "Squad four," Rowan said when he saw them. "I heard we got the good one."
 
@@ -388,11 +388,11 @@ Eden opened the folder and checked the squad four slips one last time.
 
 The last slip was Rowan's.
 
-He had seen the stamp before.
-Now he looked at it again.
+He had passed over the stamp before.
+Now he looked at it properly.
 
 The mark was old and blurred at one corner.
-The name under it was not a master's name he knew.
+The name under it belonged to a master from the old staff board in the hall.
 He turned the slip and read the small line at the bottom.
 
 Lantern nine. Wire requisition. Signed.

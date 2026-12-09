@@ -1,6 +1,6 @@
 # Chapter 10: Folded Slip
 
-Lysette Hollen's room was at the top of House Hollen's east stair.
+Lysette Hollen's room was at the top of the east stair in House Hollen, her family's town house a tram ride from the academy.
 It was Friday night, the thirteenth of November, and the desk lamp made a small circle over the lantern register.
 Rain had stopped, but water still ticked from the eaves outside her window.
 
@@ -195,6 +195,7 @@ She shut the register, then opened it again because shutting it felt like hiding
 * * *
 
 She had not planned to go back to the academy.
+She told herself the register belonged in the Committee room.
 
 She went back anyway.
 
@@ -360,7 +361,7 @@ Eight.
 
 Nine. Ten. Eleven. Twelve. Thirteen. Fourteen. She stopped.
 
-Lantern fourteen floated near the bank.
+Lantern fourteen floated near the bank, away from the crates. Someone had set it on the water.
 A small light burned inside it.
 
 Not bright.

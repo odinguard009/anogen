@@ -6,7 +6,7 @@ The sign on the roof door was black, with white letters. ROOF CLOSED TO STUDENTS
 
 Eden had slept behind that sign for four years. Sixty-one of those mornings had been this term.
 
-It was the second of November, a little after nine in the morning. Thin autumn sun lay on the roof of the Old Observatory, five floors above the yard of Hallowcrest Royal Academy. It was the king's school, where young knights and mages learned their trade, and it had stood on that hill for four hundred years. Past the roof edge the capital ran all the way to the river, so far that the morning train on the veinline looked as small as a pencil.
+It was the second of November, a little before ten in the morning. Thin autumn sun lay on the roof of the Old Observatory, five floors above the yard of Hallowcrest Royal Academy. It was the king's school, where young knights and mages learned their trade, and it had stood on that hill for four hundred years. Past the roof edge the capital ran all the way to the river, so far that the morning train on the veinline looked as small as a pencil.
 
 Nobody else was up there. There was a dwarf apple tree, four herb beds and a broken telescope as long as a boat. The grass was green. On every other roof in the city it had gone brown a month ago.
 
@@ -42,7 +42,7 @@ He knew the hair before he saw the face, and so did everyone at Hallowcrest. It 
 
 Her silver hair hung loose to the middle of her back, with one thin braid across the top of her head like a crown. Her skin was very pale, and a small gold ring shone in her left ear. She wore the dark academy coat with the white collar of the Discipline Committee vice-chair. Her shoulders shook. She held the back of her hand against her mouth.
 
-Eden counted. One door, behind her. One roof edge, five floors of air. One of his boots stuck out past the telescope, and she had not looked at it yet.
+Eden counted. One door, behind her. One roof edge, five floors of air. One of his boots stuck out past the telescope, and she had not looked at it yet. A boot found by accident would sound like a trick. A hand held out would sound like a choice.
 
 Lysette had never missed a class in four years, and she wrote up anyone who did. If she turned her head, she would find a boy on a closed roof in the middle of a school morning, and she would find him on the worst day to be found.
 
@@ -56,13 +56,13 @@ Eden took his mother's handkerchief out of his pocket. It was old and soft, and 
 
 Nothing happened for one second.
 
-Then the wall scraped, and a shape went from sitting to a crouch in one move. Lysette had a trowel in her fist. She held it point down along her forearm, the way a soldier holds a knife.
+Then the wall scraped, and a shape went from sitting to a crouch in one move. Lysette had her garden trowel in her fist. She held it point down along her forearm, the way a soldier holds a knife.
 
 "It's clean," said the coat.
 
 She did not lower the trowel. Her eyes were red and her voice was flat. "Come out. Slowly. Hands where I can see them."
 
-Eden sat up. Leaves fell out of his dark black-brown hair. His school coat was buttoned to the throat and both his gloves were on. The gold in his eyes was only a shine in the sun, the way it always was in daylight. He kept the handkerchief out in his open hand, so there was nothing else in it.
+Eden sat up and pulled the coat on. Leaves fell out of his dark black-brown hair. He buttoned the coat to the throat, and both his gloves were on. The gold in his eyes was only a shine in the sun, the way it always was in daylight. He kept the handkerchief out in his open hand, so there was nothing else in it.
 
 Lysette stared at him.
 
@@ -150,7 +150,7 @@ Lysette folded the cloth into a neat square with the feather on top. She did it 
 
 For a while neither of them spoke. A bell rang in the yard, five floors down, and a hundred feet began to move on the stones. Class was ending. A door banged, and someone shouted a name, and far below a girl laughed. None of it came up past the apple tree.
 
-The train on the veinline crossed the river bridge, a long thin line in the sun. It was three miles away, and the bridge was longer than the whole school yard. Eden noticed that his chest was loose and his hands were warm. He noticed it the way he would notice a change in the weather.
+The train on the veinline crossed the river bridge, a long thin line in the sun. Eden noticed that his chest was loose and his hands were warm. He noticed it the way he would notice a change in the weather.
 
 Lysette sat down on the wall again. She sat a long way from him now, with her hands in her lap.
 

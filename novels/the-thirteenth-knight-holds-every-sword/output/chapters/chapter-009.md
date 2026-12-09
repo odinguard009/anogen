@@ -1,9 +1,9 @@
 # Chapter 9: Sealed File
 
-The Committee office was still lit at the ninth bell.
+The Committee office, which Ysolde borrowed when she was in the school, was still lit at the ninth bell.
 It was Thursday night, the twelfth of November, and rain tapped the narrow window in a steady line.
 Eden stood by the desk with his coat still damp at the shoulders.
-Ysolde sat behind the desk with a lamp turned low and a stack of papers in front of her.
+Ysolde sat behind the desk with a lamp turned low and a stack of papers in front of her. She had been south since Monday and had come back that evening, and her note had called him straight here.
 
 Eden knew Ysolde from the Thirteenth Vigil, the secret group that hunted Veils.
 She gave him his night orders and read the reports no one else was meant to see.
@@ -35,7 +35,7 @@ Ysolde nodded once.
 "Alive?" she asked.
 "Alive," Eden said. "Felix pinned his coat to the frame."
 "Felix," Ysolde said.
-"Yes." She did not ask more about that. She only wrote it down.
+"Yes," Eden said. She did not ask more about that. She only wrote it down.
 
 "And the store," she said.
 
@@ -65,7 +65,7 @@ She wrote small and fast.
 
 "Scrapes," Eden said. "The dock post cracked. No one went in the water."
 
-"Good," Ysolde said. The word did not sound warm. It sounded like a box checked on a long list and nothing more than just that.
+"Good," Ysolde said. The word did not sound warm. It sounded like a box checked on a long list.
 
 "And the gray dust?" she asked.
 
@@ -514,7 +514,6 @@ A gray-stained lanyard.
 A drain seal with one name on it.
 A vice-headmaster who stayed out of the light.
 
-The rain kept falling outside against the stone and the dark narrow office window glass.
+The rain kept falling outside against the stone.
 
-Eden pulled his coat tighter and went back into the dark hall.
-The office light stayed there behind him, a thin line under the closed office door.
+Eden pulled his coat tighter and went out into the dark yard.

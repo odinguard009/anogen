@@ -70,3 +70,12 @@ Kind: RECORD | Owns: published GitHub releases for this novel run | Not here: ch
 - 2026-12-09: Corrected assets rebuilt+re-uploaded for by-opencode-ch001-010/020/030/040/050 after repo fixes (ch2 Brandmeier pronoun; ch3 Exa state clarity; ch4-5 staging/logic clarity + Lysette Rill/Tesk naming; US-English conversion across novel text; world-lock rule update). releases.md now tracked (layout slot added).
 
 - 2026-12-09: by-opencode-ch001-050 https://github.com/odinguard009/anogen/releases/tag/by-opencode-ch001-050 (assets: chapters-1-50.doc, chapters-1-50.epub) cumulative from ch1, Arc 1 complete.
+
+
+## 2026-12-09 - scene logic audit re-upload (all five releases)
+
+- Tags: `by-opencode-ch001-010`, `-020`, `-030`, `-040`, `-050` (assets replaced with `--clobber`)
+
+- Scope: chapters 1-50 after the scene logic audit (every chapter hand-patched where a beat had no reason on the page; `chapter_canon 1-50` = 0 errors; `gate.py N --check` PASS for all 50)
+
+- Notes: EPUBs rebuilt with `build_epub.py --range 1-N --force`; DOC files are RTF content saved as .doc (`export.build_rtf`), as before.

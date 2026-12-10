@@ -83,10 +83,9 @@ hook: threat | open: who sent sack five and why; a sack sent to see who would no
 Mon 7 Dec. The Committee hall as a war room. Court ministers want the Ball canceled; Valerius keeps it open and doubles the guard. Two thin lines under the atrium drawing: a service shaft and a reopened drain with a relief order for the constable. Merrow (his old teacher, gray at the temples) asks lightly which hall the lanterns hang in; Valerius answers "the atrium" before he thinks. That night King Theodric, by the fire with his sword across his knees: "Do not answer any question you have not been asked twice."
 hook: question | open: Valerius's answer to Merrow; the king's warning | debts: the atrium shaft and drain | knows: Valerius knows Eden watches Rowan Tallis; the king has heard about the map from Merrow | first-use: none
 
-## Ch 21 - Blank Line
-
-Tue 8 Dec PR 112. The Ball ticket list requires every committee officer to name an escort. Lysette writes Eden's initial then rubs it out, leaving her line blank. Seraphine gives Eden a pink escort card asking him to escort her for band morale; he declines and Lysette files it as evidence. On the roof Lysette admits she has no partner, shows a shut silver locket she wears once a year, says her brother Corentin came home from court and could not dance, closes her hand over the locket when Eden mentions the Black Thirteen, and decides to go to the Ball anyway to prove she doesn't care.
-hook: question | open: Lysette will go to Ball alone/defiant; Eden saw rubbed-out name | debts: what happened to Corentin; what Black Thirteen means to Lysette | knows: Eden saw E/D rub-out and locket reaction; Lysette knows he saw some of it | first-use: none
+## Ch 21 - Escort Lines
+Tue 8 Dec. The Ball ticket list: every officer names an escort. Lysette leaves her line blank, writes Eden's name in pencil and rubs it out. Seraphine asks Eden to escort her "for the band's morale"; her escort card says "Please do not take this seriously." Felix must escort the cook; Rowan has already asked Clara. On the roof at night Lysette has no partner. She shows her brother's silver locket; Corentin came home from court and could not dance. Eden says the name Corentin and she closes her hand on the locket. She says the old family story (the Black Thirteen) and that she will go to the Ball and count the dancers.
+hook: question | open: Lysette going to the Ball; the silver locket; the Black Thirteen story | debts: the blank escort line; Seraphine's card | knows: Eden has seen the name Corentin in the register | first-use: none
 
 ## Ch 22 - Cold Store
 

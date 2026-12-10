@@ -1,548 +1,193 @@
-# Chapter 43: Cold Watch
+# Chapter 43: Night Watch
 
-The storm did not come on Saturday. The sky looked ready for it.
+The storm was coming. Everybody on the Wall could feel it in their teeth.
 
-Low clouds sat over the Wall all day. The wind kept changing its mind.
+Dace, who had not slept properly since the storm warnings came up from the city, put them on the night watch that Saturday, the four of them and two Wall Army men, on the low walk above the lower camp, where the parapet was broad enough to lie behind and the wind came in off the south road like a knife. Dace did not explain why he had chosen the walk. He only said that the storm would strike before midnight and that the men on the walk would need to keep their eyes open and their mouths shut.
 
-By night the cold was sharp enough to hurt teeth. Eden pulled night watch with Rowan, Clara, and Felix.
+"Hold the lamp," Dace told Eden. "Do not light it until I say."
 
-The four of them stood near the water barrels by the north lane. A mana lamp hung from a post and threw a small yellow circle on the snow.
+"Yes, Sergeant."
 
-Beyond the circle, the camp was dark. The watch was simple.
+"And do not fall asleep standing up. You will look like a fool and you will be a fool."
 
-Walk. Look. Listen. Do not fall asleep.
+The Wall Army had posted two extra men at the gate that evening, and the gate lamp had been turned down to a dull red glow, so that nothing on the south road could look in and see who was awake.
 
-Eden had done harder things. He had also slept more than two hours in two days.
+The cold came up through the stone. Eden stamped his boots and felt the blood move in his toes, and he listened to the wind rattle the old shutters on the guard hut behind him.
 
-The cold made that worse.
+Rowan stamped his boots as well, with a great deal more noise.
 
-It sat in his eyes and in his hands. It made every blink feel slow.
+"I hate this," he said.
 
-He rubbed his fingers once and put them back on the barrel. The barrel was colder.
+"You hate standing still," said Felix.
 
-He kept his eyes open by force and watched the dark line of the camp.
-
-Rowan stamped his boots. "I hate this," he said.
-
-"You hate standing still," Felix said.
-
-"That is most of this," Rowan said.
-
-Clara pulled her blanket tighter around her shoulders. She did not say anything.
-
-Her face looked pale in the lamp light. Not sick. Just tired in a way sleep would not fix.
-
-Rowan noticed too. He kept looking at her, then looking away when she looked back.
-
-It was not subtle, but Clara let him do it.
+"That is most of this," said Rowan.
 
 * * *
 
-The first hour passed slowly.
+They watched the south road for two hours. Nothing moved on it. The fields were white and flat under a low sky, and the frozen ruts ran away toward the distant hills like dark stitches in a sheet. At the edge of the fields, a line of bare trees bent slowly in the wind and did not seem to mind.
 
-The wind came in short bursts. It pushed snow across the yard and then stopped.
+Dace came along the walk once, in the middle of the second hour, without a lamp, so that they heard his boots before they saw him. He stopped behind them and stood there for a moment, listening to the wind. Then he went on to the far end of the walk without a word, and the men there straightened their backs as he passed.
 
-Rowan tried to make a game of it. He counted tents. Then he counted buckets. Then he counted how many times Felix blinked.
+Felix had been up and down the oil line twice that evening. He did it alone, with a lantern on a hook and his face turned into his collar, and he came back each time with the same report: the valves were shut, the pipes were cold, nothing was dripping.
 
-Felix stopped blinking on purpose. Rowan got angry at that.
+"Nothing is dripping," he said, for the third time, when he came back from the lower yard and sat on the step beside Eden.
 
-"That is cheating," Rowan said.
+"That is good," said Eden.
 
-"It is a skill," Felix said.
+"That is cheating," said Rowan.
+
+Felix did not seem to hear him. He had gone quiet, and he was turning the tin of biscuits in his hands, round and round, as though there were a word on the lid he had not yet read. When he spoke again it was in a lower voice, meant only for Eden.
+
+"The valves were too easy," he said. "All of them. Shut and tight, and no sign anyone had touched them in days. A pipe that is not being used gets rusty at the joints. Mine did not."
+
+"You checked the joints?"
+
+"I checked everything," said Felix. "I am not as useless as Rowan says."
+
+"It is a skill," said Felix.
 
 "It is creepy."
 
-"Also a skill," Felix said.
+"Also a skill," said Felix, and he took a biscuit from the tin in Rowan's lap without asking.
 
-Eden almost smiled. The sound of them helped. It made the dark feel smaller.
-
-Then the wind came back and the yard went quiet again.
-
-Eden watched the dark past the lamp.
-
-The Wall was a black line behind the camp.
-
-Somewhere under it, the tunnel was warm.
-
-He thought about the oil lines.
-
-He thought about the brass button in his pocket.
-
-He thought about the school-shoe print.
-
-Every time he closed his eyes, he saw the print pointing deeper.
-
-So he stopped closing his eyes.
-
-That made the watch simple and hard at the same time.
-
-"You're doing the face," Rowan said.
-
-Eden looked at him.
+Rowan sighed and looked at Eden. "You're doing the face."
 
 "What face?"
 
 "The face where you are somewhere else," Rowan said.
 
-"I am here," Eden said.
+"I am here," said Eden.
 
-Rowan frowned.
-
-"That is worse."
-
-Clara gave a small laugh.
-
-It came out thin.
-
-Rowan heard it.
-
-He turned to her at once.
-
-"You cold?" he asked.
-
-"I am on night watch in snow," Clara said. "Yes."
-
-That was fair.
-
-Rowan still looked worried.
+"That is worse," said Rowan.
 
 * * *
 
-A shout came from the east side of the yard. "Medic!"
+At ten the storm had still not come. Clara came up the walk instead, with her cane in one hand and a blanket over her shoulders, and she did not stop until she reached the parapet where the lamp was hooked. She had been asleep. Her hair was flattened on one side and her eyes were heavy. She looked, Eden thought, like someone who had not been asleep for very long at all. The wind pulled at the blanket, and she held it closed with one fist.
 
-Rowan was already moving. Eden followed.
+"You cold?" he asked her.
 
-Clara came behind them, holding her blanket with one hand. A young cadet sat on the ground near the latrine path.
+"I am on night watch in snow," said Clara. "Yes." She said it lightly, as if it were a joke she had told before and did not find funny any more.
 
-Two others were crouched beside him. The cadet's hands were bare.
+She sat down on the bench by the guard hut and pulled the blanket round her knees. She did not look at him. She looked at the south road, and her hand went to her side, and stayed there, pressed flat under the wool.
 
-His fingers were white. He was crying and trying not to.
+Eden did not say anything.
 
-"I dropped my gloves," he said. "I only went for a minute."
+At half past ten, a shout came up from the east side of the yard.
 
-"One minute is enough," Felix said.
+"Medic!"
 
-Rowan dropped to his knees. "Let me see," he said.
+Clara was on her feet before the shout had finished. She went down the steps faster than Eden had ever seen her move, using the cane like a stick, and he followed her with the lamp.
 
-The cadet held out his hands. They shook hard.
+The cadet was called Jory. He was sitting on the frozen ground by the east wall with his back against the stones, and his face was white and his lips were blue. He had taken off one glove. The fingers of that hand were the color of old lamp wax, and they did not move when he tried to close them.
 
-Rowan took one look and panicked in his own loud way. "Hot water!" he said. "Blanket! Fire! Soup!"
+"I dropped my gloves," he said, in a small high voice. "I only went for a minute."
 
-"Do not put him in fire," Felix said.
+"One minute is enough," said Felix, kneeling beside him. "Ask the wall."
+
+Rowan dropped to his knees on the other side. "Let me see," he said.
+
+He took one look at the hand and panicked, in his own loud way. "Hot water!" he said. "Blanket! Fire! Soup!"
+
+"Do not put him in fire," said Felix.
 
 "I did not mean in fire!"
 
-Clara knelt in front of the cadet. Her voice went calm.
+Clara knelt down in the snow. She did it slowly and carefully, one knee and then the other, and she put her good hand on the boy's wrist and her other hand, the one that had been pressed to her side on the bench, over his frozen fingers.
 
 "What's your name?" she asked.
 
 "Jory," the cadet said.
 
-"All right, Jory," Clara said. "Look at me."
+"All right, Jory," said Clara. "Look at me."
 
-He looked.
+He looked at her. Her face was very pale in the lamplight. There was sweat at her hairline, though the night was freezing, and her mouth was set in a line that did not move.
 
-Clara took his hands gently. Her fingers were warm from the blanket.
+Eden held the lamp steady. He saw the warmth begin in the cadet's fingers. It was a faint, rosy light under the wax-colored skin, and it spread up from the tips like the first thaw on a window. Jory let out a long breath.
 
-She breathed out once. Then she used her healing.
+"It hurts," he said.
 
-A soft green light came up from her palms. It was not bright.
+"I know," said Clara. "That means it is coming back."
 
-It moved over Jory's fingers like warm water. The white in his skin began to fade.
+It went on for a while. The lamp burned steadily, and the wind rose and fell, and Rowan knelt in the snow holding a folded blanket in both arms and did not say a single word, which was the most frightened Eden had ever seen him. At last Clara sat back on her heels with a small, quiet sigh, and her hands fell into her lap.
 
-Pink came back slowly. Jory's shaking eased.
+"There," she said.
 
-He let out a long breath. "It hurts," he said.
-
-"I know," Clara said. "That means it is coming back."
-
-Rowan watched every second.
-
-He looked like he wanted to fight the cold with his bare hands. When the green light faded, Clara's shoulders dropped.
-
-Just a little. Jory flexed his fingers.
-
-They moved. He laughed once, then cried again.
+Jory flexed his fingers. They moved. They were red and swollen and clumsy, but they moved.
 
 "Thank you," he said. Clara smiled.
 
-"It's all right," she said. She stood up.
+"It's all right," she said. She began to stand up, very slowly, and Eden saw her left hand press against her side again, and this time it did not come away.
 
-The smile stayed on her face too long. She took one step and stopped.
-
-Her hand went to the crate. Just for a second.
-
-Eden saw her fingers press hard on the wood. Then she took her hand away and tucked it under the blanket.
-
-Rowan was still looking at Jory. He missed it.
-
-Felix did not.
+Eden had seen healing before, on the road and in the infirmary, but never like that. The warmth had gone out of Clara's hands and into the boy's, and something else had gone with it. He could not have said what. It was not blood. It was not breath. It was a kind of heaviness, the way a tired horse looks after a long pull up a hill, and it had settled into her shoulders and stayed there.
 
 * * *
 
-Rowan found a dry wool sock from somewhere. Eden did not ask where.
+Rowan had found a sock.
 
-Rowan held it up like a prize. "Medicine," he said.
+He had got it from somewhere in the guard hut, and it was thick and gray and had a hole at the heel, and he was holding it up in front of Jory's nose with an expression of triumph.
+
+"Medicine," he said.
 
 Clara blinked. "What?"
 
-"For his ears," Rowan said. He crouched by Jory and started rubbing the cadet's ear with the sock.
+"For his ears," said Rowan. He crouched beside Jory and started rubbing the cadet's ear with the sock. Jory yelped and tried to pull away. Rowan held on. "It's warm. It's good. It's medicine."
 
-Gently. Badly. Very seriously.
+Felix looked up at the sky as if he were asking for help from someone further up.
 
-Jory froze. The two other cadets stared.
-
-Felix looked at the sky as if asking for help. "Rowan," Clara said.
+"Rowan," said Clara.
 
 "Yes?"
 
 "That is a sock."
 
-"It is a warm sock," Rowan said. "That is still a sock."
+"It is a warm sock," said Rowan, rubbing harder. "That is still a sock."
 
-Jory made a strange sound. It might have been a laugh.
-
-Rowan nodded, proud. "See? Medicine."
-
-Clara pressed her lips together. Then she laughed.
-
-A real one this time. Even Felix's mouth moved.
-
-Eden looked away so no one would catch him.
+Jory started to laugh, and then to cry, and then to laugh again, and Rowan nodded, very proud of himself, and said, "See? Medicine."
 
 * * *
 
-They sent Jory back to his tent with his friends. Clara wrapped the blanket around herself again.
+Later, when the cadet had been taken to the infirmary in a blanket with two men carrying him, and Felix had gone back up to the walk to keep watch, Eden sat on the bench by the guard hut with the lamp on the step beside him. Rowan sat at the other end, with the sock in his lap and his face turned toward the hills.
 
-Her hands stayed under it. Rowan bounced on his heels.
+Clara came down the steps last. She sat between them, carefully, on the end of the bench.
 
-"Good work," he said. "You fixed him fast."
+"Good work," said Eden. "You fixed him fast."
 
-Clara nodded.
+"Yes," she said. The word came out too quickly.
 
-"Yes," she said. The word was too quick.
+"Next time I can help," said Rowan. "I can hold the light. Or the sock. Or both."
 
-Eden saw it. Felix saw it too.
+"Please not both," said Felix, from the top of the steps.
 
-Rowan did not. He was still talking.
-
-"Next time I can help," he said. "I can hold the light. Or the sock. Or both."
-
-"Please not both," Felix said.
-
-Clara smiled again. She sat down on the crate by the water barrel.
-
-The wind hit the yard harder. She pulled the blanket tighter.
-
-Her fingers under the blanket curled. Eden moved closer.
+Rowan laughed, a little too loudly, and then stopped, and looked at Clara with the question on his face. He had been waiting all night to ask it, and now that he had, he looked as though he wished he had not.
 
 "You all right?" he asked.
 
-"Fine," Clara said.
+"Fine," said Clara.
 
-Rowan nodded at once. "See? Fine."
+Rowan nodded at once. "See? Fine." Felix, at the top of the steps, did not say anything, but he looked at Clara's hand on the blanket for a while before he turned back to the south road.
 
-Eden did not look at Rowan. He looked at Clara's hands.
+Clara said nothing. She sat with her hand pressed flat against her side and her eyes on the south road, and for a moment her face was not the face of a healer, or a scout, or a girl who threw nuts at boys. It was the face of someone who was counting something and did not like the total.
 
-She was hiding them. That was the point.
-
-Rowan leaned toward her.
-
-"Did it hurt you?" he asked.
-
-Clara shook her head.
+"Did it hurt you?" Rowan asked.
 
 "No," she said. "I just need to sit."
 
-Rowan crouched in front of her.
+"Like before?" Rowan asked, very softly. "Like on the road?"
 
-"Like before?" he asked. "Like on the road?"
+She turned her head, and looked at him for a while.
 
-That made Clara go still.
+"It is just cold," she said at last.
 
-Eden remembered it too.
+"I can get soup," said Rowan, too quickly. "I can get another blanket. I can get the sock."
 
-On the road she had healed a man and smiled after.
-Then she had sat down hard when she thought no one was looking.
+"Please stop offering the sock," said Clara.
 
-This was the same smile.
-
-Clara pulled the blanket higher.
-
-"It is just cold," she said.
-
-Rowan looked at her hands.
-
-Then at her face.
-
-He did not know what to do with worry.
-So he did too much.
-
-"I can get soup," he said. "I can get another blanket. I can get the sock."
-
-"Please stop offering the sock," Clara said.
-
-Rowan shut his mouth.
-
-He sat down beside her instead.
-
-Close.
-Not touching.
-
-His shoulder stayed near hers like a wall against the wind.
-
-Clara looked at the snow.
+Rowan went quiet. He got up, and fetched a second blanket from the hut, and put it over her shoulders with great care, tucking the edges in round her knees. She let him. She did not say anything, but she put one hand over his, very briefly, where it lay on the wool.
 
 "Thank you," she said.
 
-Rowan nodded.
+Eden looked at the lamp. He did not look away, and he did not speak. He had a feeling, sitting on the cold bench with the storm coming over the hills and the lamp swaying above the step, that she was not fine, and that she knew it, and that the bravest thing anyone could do for her tonight was to let her be wrong about it for one more hour.
 
-He did not know what he had done.
+The wind rose over the south road, and the lamp on the parapet swayed on its hook. Far off, in the dark, a single light went out.
 
-* * *
-
-The watch got quieter after midnight. Rowan walked the lamp circle twice and came back yawning.
-
-Felix checked the line toward the store tents. Eden stayed near the barrel.
-
-Clara sat with her knees up and the blanket over both hands. For a while they just listened to the wind.
-
-Then Clara spoke. "Eden," she said.
-
-He waited. "Do you think Rowan will ever look at me?" she asked.
-
-The question was soft. It still hit hard.
-
-Eden looked at the dark yard. He thought about lying. He did not.
-
-"I don't know," he said. Clara nodded.
-
-She had expected that. "I know he won't," she said.
-
-Eden looked at her. Clara kept her eyes on the lamp.
-
-"He looks at Lysette," she said. "Even when she is angry. Even when she is not looking back."
-
-She gave a small shrug under the blanket.
-
-"It is all right," she said. "I know. I am fine."
-
-Eden watched her hands tighten under the wool.
-
-"No," he said.
-
-Clara turned her head.
-
-"No?"
-
-"That's not fine," Eden said.
-
-The wind pushed snow across the lamp light.
-
-Clara looked down.
-
-For a moment she said nothing.
-
-Then she nodded once.
-
-Not because she agreed.
-
-Because someone had said it out loud.
-
-She moved her fingers under the blanket.
-
-Slowly.
-
-Eden saw the small flinch.
-
-"Your hands," he said.
-
-Clara shook her head.
-
-"They are just sore," she said.
-
-It was the same voice she used with Jory.
-
-Calm.
-Kind.
-Not for herself.
-
-Eden looked at the lamp.
-
-Back on the road her healing had cost her.
-Now it cost her more.
-
-He did not know what to do with that either.
-
-So he said the only true thing.
-
-"Don't hide it from us."
-
-Clara gave him a tired look.
-
-"That is funny," she said. "Coming from you."
-
-Eden had no answer.
-
-* * *
-
-Rowan came back before the silence got too heavy.
-
-He had snow on his shoulders.
-
-"My ears are dead," he said.
-
-"Want the sock?" Felix asked.
-
-Rowan stopped.
-
-He thought about it.
-
-"...Maybe," he said.
-
-Clara laughed into the blanket.
-
-The sound was tired.
-
-But it was real.
-
-Felix looked at the oil line by the store tents.
-
-The dark line ran along the snow where Eden had laid it days ago.
-
-"I'll walk it," Felix said.
-
-"I can come," Rowan said.
-
-"No," Felix said.
-
-He was already moving.
-
-Rowan watched him go.
-
-"Why does he always do that?" he asked.
-
-"Because you talk," Eden said.
-
-Rowan considered this.
-
-"Fair," he said.
-
-* * *
-
-Felix came back ten minutes later.
-
-His coat was dusted with snow.
-
-His face gave nothing away.
-
-"Well?" Eden asked.
-
-Felix looked at the oil line.
-
-Then at the dark behind the store tents.
-
-"Nothing," he said.
-
-He said it too cleanly.
-
-Eden waited.
-
-Felix did not add anything.
-
-He just stood by the barrel and rubbed his hands together.
-
-Snow melted on his sleeve.
-He did not brush it off.
-
-Rowan looked from Felix to Eden.
-
-"Nothing means nothing, right?" he said.
-
-Felix looked at him.
-
-"Go sit down," he said.
-
-Rowan sat down.
-
-That was new.
-
-Eden watched Felix's hands.
-
-They were steady.
-
-His eyes were not.
-
-He had seen something.
-Or he had felt something.
-And he had decided not to put it in words yet.
-
-Rowan yawned.
-
-"Good," he said. "Nothing is good."
-
-Felix did not answer.
-
-Eden looked past him toward the store tents.
-
-The groundskeeper's shed was there.
-
-Dark.
-Still.
-
-The wind moved the snow around it.
-
-A breath should have shown in this cold.
-
-A white puff.
-Then gone.
-
-Eden watched.
-
-The shadow by the shed shifted once.
-
-Then the man breathed out.
-
-Nothing came.
-
-No white breath.
-
-No cloud.
-
-Just the cold and the still shape in the dark.
-
-Eden's hand tightened on the barrel edge.
-
-The lamp flickered.
-
-Rowan rubbed his ears with the sock.
-
-Clara hid her hands under the blanket.
-
-Felix said nothing.
-
-And by the shed, the groundskeeper's shadow stayed still when he breathed out in the cold.
-
-Eden did not move.
-
-He watched for one more breath.
-
-Nothing.
-
-The shape by the shed turned and went inside.
-
-The door shut.
-
-The yard stayed quiet.
-
-Rowan pulled the sock off his ear.
-
-"That helped," he said.
-
-No one answered.
-
-Eden kept looking at the shed.
-
-The storm still had not come.
-
-But something else had.
+Eden did not move to see where it had been.

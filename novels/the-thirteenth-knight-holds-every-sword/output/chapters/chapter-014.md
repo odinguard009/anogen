@@ -70,7 +70,7 @@ He did not look up when Eden came in.
 
 Halvard Strent was humming.
 
-It was a soft, rising tune, the kind of song a mother hums to a child who is not yet asleep. Eden knew it at once, though he had never heard anyone sing it in a school. It was a lullaby from the old river towns. It had been sung in one of the cottages in Liora's village, the summer before everything went wrong.
+It was a soft, rising tune, the kind of song a mother hums to a child who is not yet asleep. Eden knew it at once, though he had never heard anyone sing it in a school. It was a lullaby from the old river towns. It had been sung in one of the cottages in his mother's village, the summer before everything went wrong.
 
 Eden stopped in the doorway.
 

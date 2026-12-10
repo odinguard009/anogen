@@ -10,7 +10,7 @@ Rowan had volunteered the squad. He had done it loudly, in the Committee hall, b
 
 "Then you will be the first to drop a sack on your foot."
 
-Seraphine stood at the far end of the line with a red ribbon in her hair and a red apron over her coat. Her red umbrella, **[Liss]**, leaned against the wall beside the flour store, closed and ready. She had come in person to supervise the sacks, and she had brought Felix there herself, by the collar. He did not look as if he had enjoyed the walk.
+Seraphine stood at the far end of the line with a red ribbon in her hair and a red apron over her coat. Her gun, **[Liss]**, lay in its red hatbox beside the flour store, closed and ready. She had come in person to supervise the sacks, and she had brought Felix there herself, by the collar. He did not look as if he had enjoyed the walk.
 
 "You are my assistant," Seraphine told him. "It means you carry my things and stand where people can see you looking handsome."
 

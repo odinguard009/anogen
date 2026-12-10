@@ -80,7 +80,7 @@ For a moment neither of them spoke. The corridor lights hummed. Somewhere in the
 
 Seraphine found Eden on the stairs before he reached the bottom.
 
-She was wearing her good coat, the one with the silver buttons, and she had the red umbrella in one hand, closed and tapping against her leg like a metronome. Her escort card was in the other hand. Eden could see the card's corner. It had her name in gold, and a line of small black writing under it.
+She was wearing her good coat, the one with the silver buttons, and she had the red hatbox in one hand, closed and tapping against her leg like a metronome. Her escort card was in the other hand. Eden could see the card's corner. It had her name in gold, and a line of small black writing under it.
 
 "Eden," she said brightly. "I need you to escort me on Saturday."
 
@@ -100,7 +100,7 @@ She was wearing her good coat, the one with the silver buttons, and she had the 
 
 "Oh, I have found them," Seraphine said. "They are all waiting in line. You are simply the only one who has not asked me why I want to be seen."
 
-She turned and went back up the stairs before he could answer, her umbrella tapping on every step.
+She turned and went back up the stairs before he could answer, her hatbox tapping on every step.
 
 Eden read the escort card in his mind as she walked away.
 

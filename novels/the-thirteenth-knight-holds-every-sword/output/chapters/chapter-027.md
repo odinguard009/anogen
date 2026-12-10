@@ -1,525 +1,199 @@
-# Chapter 27: Wrong Score
+# Chapter 27: Finals Board
 
-The mana press got to the Ball before the truth did.
+The finals board went up on the Monday after the Ball, pinned to the wall of the east hall under a sheet of gold paper that said RESULTS in black letters.
 
-Eden saw the paper on Monday morning in the mess hall, folded beside a tray of hard rolls and burnt eggs. The front page blamed the academy for the lawlessness of the Ball. The headline used the word *lawlessness* twice, as if once had not been enough to make it true.
+Students crowded in front of it before the bell. They read down the list with their fingers, pressing their noses close to the paper, and then they cheered or groaned or swore, depending on the rank next to their name.
 
-Felix read over a boy's shoulder.
+Eden stood at the back and waited for the crowd to thin, which took longer than he expected, because everyone wanted to read their own name twice.
 
-"That's us," he said. "We are lawless."
+Rowan was already at the top of the board with his arm round Clara, shouting the names of people he had beaten by one place. Felix was near the bottom, grinning, because he had come in exactly where he had predicted, and he had bet on it.
 
-"You weren't even lawless," Rowan said. "You were on the floor."
+Rowan came back through the crowd with his hair standing on end and Clara's scarf wound twice round his neck. "Second in swordplay!" he shouted to nobody in particular. "Second behind a girl who reads faster than she fights!"
 
-Felix touched his chest. "I was lawless from below."
+"Not you," Clara said mildly.
 
-Rowan laughed and stole Felix's roll.
+"I am happy for the girl with the sword," said Rowan, with feeling. "I am happy for everyone."
 
-Felix stole it back.
+"Eight," Felix said, pointing at a line in the middle. "Eight, Eden. Right where a boy who wants to be bored belongs."
 
-The mess hall around them sounded normal. Spoons. Chairs. Boys complaining about eggs. Someone reading scores out loud from another paper.
+"I am rank eight."
 
-It should have felt wrong.
+"You are rank eight, and you wrote the lowest sentence in the whole exam, and you still got eight." Felix shook his head. "It is an injustice. I am going to complain to the Committee."
 
-It did feel wrong.
+"Do not complain to the Committee."
 
-But the room kept moving anyway.
+"I will complain to the register," said Felix, "and she will write it down under *unjust*."
 
-Eden drank his tea and turned the page.
+Eden looked at the list again. His name sat in its neat black type, under a boy from the second year and above a girl who had cried when she read her marks. Eight.
 
-The Hollen affair of PR 110 sat in the lower column with no detail.
+He let out a breath he had not known he was holding.
 
-No names. No place. No cause. Just the year and the words, pressed between ink lines like a stone in bread.
-
-Lysette Hollen's name was not on the page.
-
-Beside it, the sports results said the south team had won by three.
-
-They had won by one.
-
-Felix leaned in. "We did not win by three."
-
-"We won by one," Rowan said.
-
-"I know. I was there."
-
-"You were asleep on the bench."
-
-"I was resting with my eyes closed."
-
-Eden looked at the paper a moment longer than he meant to.
-
-PR 110.
-
-He read the year again.
-
-The words around it gave him nothing. The score beside it gave him a wrong number.
-
-The paper could print both and move on.
-
-He folded it, put it down, and went outside.
-
-The apple tree in the yard was bare. Frost clung to the dark branches. Someone had hung a practice ribbon from one limb and forgotten it there.
-
-Eden stood under the tree and looked up.
-
-He counted eleven seconds in his head before he made himself move.
-
-The yard noise came back in around him. Boots. Voices. A bell. The normal life of a school that had nearly watched forty people die.
-
-He went to class.
+It was a small thing, and it was safe, and he had wanted it for three weeks. He had wanted it more than he would admit, even to Lysette.
 
 * * *
 
-On Tuesday, Valerius passed him in the stone corridor outside the hall office.
+There was a reading on the board too, a short one, pinned to the bottom of the page in a different hand. It was a list of the first readings given to students this term, the ones that marked a name as worth watching.
 
-Eden saw him first.
+*Knight. Black Lancer.*
 
-The black coat. The calm pace. The eyes that missed nothing.
+Two words. Nothing else.
 
-Valerius looked at him.
+Eden stood very still and read them twice.
 
-Eden held the look.
+They were not names. They were the kinds of things the Crown wrote in a school book when it wanted to be sure the students had been counted. He had seen words like them before, in another life, in the margins of a dead man's notes.
 
-For one step he thought Valerius would speak.
+He did not say anything.
 
-He did not.
+Felix leaned over his shoulder. "What does that mean?"
 
-Valerius walked past.
+"Somebody's reading," said Eden.
 
-No word.
+"Whose?"
 
-No stop.
+"Mine," said Eden. "I think."
 
-No sign that a roof had broken, a grafted arm had fallen, or a boy had been spared in smoke.
+Felix frowned, then shrugged. "Well, it is not on your list, so it cannot be a grade. It is probably a joke from the palace."
 
-Eden kept walking.
+"Probably."
 
-His left hand tightened once at his side.
-
-He let it go.
-
-Only after the corridor bent did he breathe out.
+He did not believe it. He turned away from the board before anyone could see his face change, and he folded the knowledge into the back of his mind, next to the other things he had not yet told anyone.
 
 * * *
 
-On Wednesday, the police column came back.
+The reporter was waiting at the school gate after lunch.
 
-Not on the front page this time. Page three. Smaller ink. The same clean voice.
+She was a thin woman in a gray coat with a notebook under one arm and a pen clipped behind her ear. She did not come into the grounds. She stood on the pavement beyond the iron railings, where the cold wind could catch her hair and where the guards could see her hands.
 
-The Hollen affair of PR 110 remained under review. No detail. No names. No comfort.
+"Eden?" she asked.
 
-Eden read it standing by the notice board while other boys argued about patrol duty.
-
-The paper made old things look neat.
-
-Neat was a lie.
-
-He left the paper where it was.
-
-At noon he saw Ione Marsh and Tomas Vell outside the committee office.
-
-Ione stood straight with her hands behind her back. Tomas kept touching the edge of the bandage on his brow and then stopping himself.
-
-A clerk opened the door.
-
-"Names," the clerk said.
-
-They went in.
-
-Eden waited in the hall because no one had told him to wait and no one had told him to leave.
-
-The bench by the wall was empty. He did not sit.
-
-Through the half-open door he heard paper moved. A chair. A seal pressed into wax.
-
-Ione's voice, clear.
-
-Tomas's voice, lower.
-
-A clerk asked a question Eden could not make out.
-
-Silence.
-
-Then Ione again.
-
-When they came out, both of them looked older than they had on Monday.
-
-"It is done," Ione said.
-
-Tomas nodded.
-
-"The paper is in," he said. "Under seal."
-
-He looked at Eden.
-
-"You should have been in there too," he said.
-
-Eden shrugged.
-
-"I wasn't asked."
-
-That was not the same thing as not being seen.
-
-Eden looked at the red wax mark on the clerk's folder as the door closed.
-
-Statements. Names. Times.
-
-A room full of fear turned into lines on paper.
-
-It would help.
-
-It would also become something other people could use.
-
-He hated that both things were true.
-
-Ione saw his face.
-
-"It is still better than silence," she said.
-
-She was right.
-
-He nodded.
-
-Tomas shifted the strap on his bag.
-
-"My mother wants me home for the break," he said. "She saw the paper."
-
-"My aunt saw it too," Ione said. "She asked if the school was made of paper walls."
-
-Tomas gave a tired smile.
-
-"It is a little made of paper walls."
-
-Eden looked back at the sealed door.
-
-Paper walls. Paper files. Paper seals.
-
-And still people had bled on stone.
-
-* * *
-
-On Thursday, Valerius passed him again.
-
-This time it was by the stair to the training yard.
-
-Eden was coming down. Valerius was going up.
-
-Two younger boys saw Valerius and flattened themselves to the wall.
-
-The stair was narrow.
-
-They had to turn their shoulders to pass.
-
-Valerius's eyes went to Eden's face, then to his left hand, then back to his face.
-
-Eden said nothing.
-
-Valerius said nothing.
-
-He went up the stairs.
-
-Eden stood one step below where they had passed and listened to the boots fade.
-
-Twice now.
-
-Not an accident.
-
-Not a greeting either.
-
-A man like Valerius did not waste silence.
-
-He was deciding what kind of thing he had seen.
-
-* * *
-
-Friday morning brought the finals board.
-
-Eden had slept badly and woken early.
-
-The roof was empty now. The hall was cleaned. The broken chain had been taken down. The school had put its face back on.
-
-People still talked in lower voices when they passed the atrium doors.
-
-They still looked up at the ceiling.
-
-He did too.
-
-The whole year crowded into the corridor before the bell finished ringing. Boys pushed. Someone climbed on a bench. Someone else got pulled down by a prefect and climbed back up anyway.
-
-Eden stood at the back.
-
-He did not need the front.
-
-He knew where his name would be.
-
-Felix came in from the side, hair still wet, tie wrong.
-
-"Did they post it?" he asked.
+Eden stopped on the other side of the gate.
 
 "Yes."
 
-"And?"
+"I am from the paper." She did not offer a card. "I'm writing about the Ball."
 
-"You're blocking my view."
+"The Ball was on the night before the bells."
 
-Felix looked at the back of Eden's head. "You are the view."
+"Yes. The one with the chandelier." She held up a folded copy of the paper. On the front page, above the sports results, was a photograph of the atrium, blurred and grainy, with a shape in the top corner that might have been a boy on a roof. The headline said LAWLESSNESS AT THE LANTERN BALL.
 
-Rowan arrived with bread in his mouth and no shame.
+"The paper says the school was attacked," said the woman. "It says a masked knight was seen in the atrium. It says a student fought off a Crown guest and cut a graft off her arm. Did you cut a graft off a woman's arm, Wren?"
 
-"Rank one?" he asked.
+"No."
 
-Felix hit his arm.
+"That is what the Crown said too." She smiled, thin and tired. "Someone did."
 
-Rowan grinned around the bread.
+"Someone did not," said Eden. "A woman with a graft fell over a piano. Her arm was hurt. The physicians took it away for their own reasons."
 
-The crowd shifted.
+"That is a very careful answer."
 
-A boy near the front swore and shoved his friend.
+"It is a true one."
 
-Another boy laughed too loudly and got elbowed for it.
+The reporter looked at him for a while, and her pen did not move. Then she tapped the paper with one finger, very gently.
 
-Eden waited until the gap opened.
+"There is a police column this week," she said. "It names a Hollen affair from a hundred and ten years ago. It does not say what happened. It only says the name, and the year, and that the Crown is reviewing old files. I thought you might know why a family from long ago would be in the same paper as the Ball."
 
-He saw the board.
+Eden kept his face still. His hand had tightened on the gate's cold iron, and he loosened it, one finger at a time.
 
-The names were written in black ink, neat columns, no mercy.
+"I do not know any Hollen affair," he said.
 
-He found Rowan first.
+"You go to school with Lysette Hollen."
 
-Then Ione.
+"I go to school with a great many people."
 
-Then Felix.
+"Yes," the reporter said. "I noticed."
 
-Then himself.
+She looked at the school behind him, at the tall windows and the flags and the boys crossing the yard with their coats open. "It is a good school," she said. "It keeps its children very neat. It makes a paper look untidy by comparison."
 
-Eight.
+"Is that a compliment?"
 
-He let out a breath.
+"It is an observation," said the reporter. "I make a great many of those. My editor says they are the only part of the paper anyone reads." She folded the paper again and put it under her arm. "A witness wrote to us this morning. Anonymous. He says he saw a knight on the atrium stage before the chandelier fell. A boy, in a school coat, with a long black lance and wings that opened like a roof."
 
-Still eight.
+Eden did not look away.
 
-No rise.
+"A witness can be wrong," he said.
 
-No fall.
+"A witness can be wrong," she agreed. "But a police file that says *unknown knight* is a dangerous thing to have sitting in a drawer, Wren. It has a way of finding the person it describes."
 
-After everything, that should have felt small.
+She turned to go. Then she stopped, with her back to him, and said over her shoulder, quite quietly: "Be careful which door you walk through. Somebody told me that last week, and I have been thinking about it ever since."
 
-It did not.
-
-Eight meant he stayed where he was. Eight meant the floor under him had not moved.
-
-For now, that was enough.
-
-A clerk beside the board was reading out year readings for the top file updates, bored and loud.
-
-Names. Classes. Murmurs.
-
-Most boys listened only for their own names and ranks.
-
-Eden listened to all of it and none of it.
-
-Then:
-
-"Eden. [Knight]. [Black Lancer]."
-
-The words hit the corridor and moved on.
-
-Boys around him reacted the way boys always did. A whistle. A mutter. Someone saying it was unfair. Someone saying it was about time.
-
-Eden kept his face still.
-
-He read his own reading in his head.
-
-Not the one the clerk had said.
-
-The one under it.
-
-The one no one in this corridor could see.
-
-He said nothing.
-
-Felix leaned in. "Black Lancer sounds bad."
-
-"It sounds dramatic," Rowan said.
-
-"It sounds like he picks bad horses," Felix said.
-
-"That is not what lancer means."
-
-"It is what it means when I say it."
-
-Rowan looked pleased with this.
-
-Ione appeared beside them, dry-eyed and composed.
-
-"You got yours," Rowan said.
-
-"Yes."
-
-"And?"
-
-"And I have class," Ione said.
-
-She looked at Eden once.
-
-Not at the board.
-
-At him.
-
-Then she went.
-
-Eden looked at the board until the noise became ordinary again.
-
-[Knight]. [Black Lancer].
-
-A public shape for a private thing.
-
-He stepped back from the crowd.
-
-The corridor kept shouting around the paper.
-
-A boy punched the wall in joy. Another boy stood very still and said nothing at all.
-
-Eden knew which one he understood.
+She walked away down the pavement and did not look back.
 
 * * *
 
-The police office was quieter.
+The library was almost empty that evening. A single lamp burned at the long table by the window, and a girl from the second year was asleep with her head on a book about the old canals.
 
-Eden went there after last bell because the clerk at the desk had sent a note with his name on it. No seal. No threat. Just a line: *present for file confirmation*.
+Lysette sat across from Eden with the register open and her pencil moving. She had been writing for an hour. Every few minutes she stopped, looked at the window, and started again.
 
-The room smelled of paper and wet wool.
+"You are counting the reporter," Eden said.
 
-A constable with tired eyes opened a drawer and pulled out a thin file.
+"I am counting the reporter's questions. There were nine. Three about the Ball, four about the Hollen name, and two about you." She did not look up. "The two about you were the dangerous ones."
 
-"Ball night," he said.
+"I answered them."
 
-Eden waited.
+"You answered them the way you answer everything. Exactly, and too little." She turned a page. "The reporter is not the problem. The problem is the file that someone else opened, and the name she read out."
 
-The constable tapped the cover.
+"The Hollen affair."
 
-"Unknown knight," he read. "Atrium incident. Roof entry. Chandelier break. Hostage release."
+"Yes." Lysette's pencil stopped. "My grandfather said it was a story to frighten children. My mother said it was a debt the family had not finished paying. Nobody has ever told me what the debt was, and I have never asked, because asking would make it true."
 
-He said it like a list of broken cups.
+He waited, and she went on writing.
 
-Eden stood with his hands behind his back.
+"It is true now," she said at last. "The Crown has decided to read it out loud."
 
-"You're not named," the constable said.
+Outside the window, the lamps along the lower road came on one by one, all the way to the river.
 
-"Good," Eden said.
+* * *
 
-The constable looked at him over the file.
+Valerius passed him twice that afternoon.
 
-"That was not a question."
+The first time was in the long corridor by the chapel, where the windows let in the thin gray light of late December. The Prince came toward Eden with two guards behind him and a secretary with a stack of papers. He did not slow down. He did not look at Eden at all, but his eyes flicked over Eden's coat, and then over his hands, and then away, as if he were checking a column for an error he had already found.
 
-Eden said nothing.
+The second time was at the foot of the east stairs, an hour later.
 
-The constable turned one page.
+Valerius stopped on the bottom step and looked up. He did not speak. He only lifted one gloved hand a little, the way a man might salute an old acquaintance across a crowded square, and then he went on through the doors and was gone.
 
-The paper made a dry sound.
+Eden stood on the stairs with his hand on the rail.
 
-"The file is open," he said. "It stays open. There is a witness."
+Lysette came down behind him with her notebook and her pencil, and she stopped when she saw his face.
 
-He did not sound excited. He sounded tired. Witnesses made work.
+"What did he say?"
 
-The room seemed to narrow.
+"Nothing."
 
-"A witness," Eden said.
+"Nothing is the thing he is best at," said Lysette quietly. "Write it down, Eden. Every time he looks at you, write down what he did not say."
 
-The constable nodded.
+"I am not going to write that."
 
-"Saw the knight before the chandelier fell."
+"Then I will." She tucked the pencil behind her ear. "The reporter came to see you, did she not?"
 
-Before.
+"How do you know?"
 
-Not after the shot. Not in the smoke.
+"Because you are standing still," said Lysette. "You only do that when you are counting exits, and there is no exit from a reporter."
 
-Before.
+Eden almost laughed.
 
-Eden kept his face clear.
+He did not. He looked at the empty doors where the Prince had gone, and he thought of the witness letter, and of a boy with wings that opened like a roof, and of a police file that found the person it described.
 
-"Did the witness give a name?" he asked.
+"Lysette," he said. "Do you know what a Knight is, on a school reading?"
 
-The constable closed the file.
+She was silent for a moment.
 
-"Not to you."
+"It is a word the Crown uses," she said at last, "when it has decided what you are going to become."
 
-He slid it back into the drawer.
+* * *
 
-The drawer shut.
+That night the lamps in the boys' corridor flickered once and went out, and a voice called down the dark stairs for someone to bring a lamp.
 
-"That's all."
+Eden lay awake on his cot and listened to the building breathe.
 
-Eden stood there one second too long.
+Somewhere far below, in a locked room with a brass lock, a police file sat open on a desk, and somebody was reading the words *unknown knight* by lamplight, with the same slow care that Lysette used for numbers.
 
-"The witness," he said. "Student? Guard?"
+He did not sleep for a long time. He lay with his hands behind his head and counted the seams in the ceiling, row by row, until the numbers began to blur together into a gray web that looked like the forgotten field in the dream.
 
-The constable gave him the tired look again.
+When he did, the dream came back, and the voice was not complaining at all. It sat behind the black-and-white board, very still, with its hands folded on the table.
 
-"That's all," he repeated.
+"Eight," the voice said softly. "A good place to be forgotten."
 
-Eden nodded.
+Eden woke with the words in his mouth, and the cold gray light of morning on the ceiling, and a sense that the forgetting was over.
 
-He left the office.
-
-The corridor outside was dim and ordinary. A boy ran past with a book under his arm. Somewhere above, someone laughed.
-
-Eden stood still for one breath.
-
-A witness had seen him before the chandelier fell.
-
-Before Felix fired.
-
-Before the black opening.
-
-Before the hall broke into panic.
-
-Which meant the witness had been looking at the roof when they should have been looking at the floor.
-
-That was not a normal place to look.
-
-Unless they had known where to look.
-
-Eden went out into the cold.
-
-The first snow of evening had not started yet. The sky had that heavy look.
-
-He walked back toward the yard with his hands in his coat pockets and his collar up.
-
-Students crossed the path in front of him, laughing, arguing, complaining about exams.
-
-A normal Friday.
-
-He envied them for one step and let it pass.
-
-The apple tree stood where it always stood.
-
-Bare branches. Dark trunk. One forgotten ribbon.
-
-Eden looked at it once.
-
-The paper had said PR 110 like a closed thing.
-
-The file had said unknown knight like an empty thing.
-
-Neither one was empty.
-
-He looked away and kept walking.
-
-The yard was almost empty.
-
-A bell rang somewhere behind him.
-
-He put the day in order in his head the way he put papers in order.
-
-Rank eight. Open file. Witness.
-
-Valerius silent.
-
-PR 110 in print again.
-
-None of it was finished. Not even close yet for him now.
-
-The cold bit at his ears and at his nose too.
-
-He kept walking anyway, one step after another, until the yard noise covered the rest.
+The lamp in the corridor came back on with a small hum. Somewhere down the stairs, a door opened and closed, and the building went on with its ordinary night.

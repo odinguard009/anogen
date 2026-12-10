@@ -176,7 +176,7 @@ Two lines were written in neat ink.
 
 Eden felt the old cold again, quick and thin, behind his ribs.
 
-The name Thornmere, a northern town, with a hard winter and an old history. Eden had heard it once in a history lesson and had not thought about it since. Nobody in this canteen had any reason to write it on a card for him, and Eden could not think of one either.
+Thornmere was the town where Eden had been born. He knew the name, and he put it away. Nobody in this canteen had any reason to write it on a card for him, and Eden could not think of one either.
 
 The card had been written for a reason, and he did not yet know what the reason was.
 

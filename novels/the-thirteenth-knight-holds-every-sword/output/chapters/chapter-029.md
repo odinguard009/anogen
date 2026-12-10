@@ -1,538 +1,149 @@
-# Chapter 29: No Current
+# Chapter 29: Lake Day
 
-Eden knew Tobin's boots were muddy at dawn.
+On Monday morning the lake was flat and white with frost, and the old boat was already waiting at the landing stage, as if somebody had been down there since before dawn to make sure it was ready.
 
-Eden saw them by the back door when he came down for water. Mud on the stone. A dark line across the mat. The groundsman himself was nowhere in the hall.
+It was a small rowboat, painted green a long time ago, with one oar split at the tip and wrapped in new cord. Its name was carved into the stern in neat letters, worn smooth by many hands. Eden could not read it from the path. He did not need to.
 
-The boots meant the groundsman had been out before first light.
+The old man stood at the end of the landing stage in a heavy coat and a woolen cap, holding the bow line in one hand. He did not look round when Eden came down the steps.
 
-Again.
+"You are late," he said.
 
-Eden looked at the mud, then at the door. He did not ask.
-At Silverfell, the estate, some questions had no place to land.
+"It is not yet seven."
 
-He took his cup and went out.
+"Then you are early, and I am cold." He tossed the line into the boat. "Get in. Sit in the middle. The boat does not like people who shift their weight about like sacks of flour."
 
-The yard was quiet. The kind of quiet that came after a house woke and before it started speaking.
+Eden got in. The boat rocked, settled, and the cold water slapped against its side. He put both hands on the wet wooden seat and waited until the boat stopped moving under him, the way he had waited on the roof before the lance came up. A lake was not a roof. It did not care whether he was ready.
 
-A groom carried hay to the stable. Smoke rose from the kitchen chimney.
-
-Eden drank the water and felt the cold sit in his chest.
-
-He had slept in his old room. The bed had been too soft after school cots and roof stone.
-He had still slept. That was new.
-
-The lake lay below the house, gray and still under a low sky. Frost sat on the grass. The old rowboat waited at the small dock, rope looped around the post.
-
-His mother Liora's rowboat.
-
-No one said that. Everyone knew.
-
-The paint on the side had faded. The oars were worn smooth where hands had held them. Eden had never seen his mother use it.
-He had still known it was hers the first time he touched it.
-
-He stood on the dock and looked down at it. A little water sat in the bottom. A leaf had frozen there.
-
-The rope was old but tied with care. Tobin's knot. Of course.
-
-The groundsman kept the boat ready as if someone might come down any morning and ask for it.
-
-No one ever did. Until now.
-
-Eden knew Duke Aldous by the sound of his boots before he saw him. The Duke came down the path with two coats over one arm.
-
-He threw one at Eden.
-
-"Put it on," he said.
-
-Eden put it on. The Duke stepped into the boat, untied the rope, and sat down like a man going to war with water.
-
-He took the oars. "Come on," he said.
-
-Eden climbed in. The boat rocked. The Duke rowed.
-
-For a while that was enough. The dock slid back. The house rose behind it. The trees on the bank stood black against the gray water.
-
-The oars dipped and rose. Water dripped from the blades. It should have been simple.
-
-The Duke rowed hard. The boat turned.
-He rowed harder. The boat turned again.
-
-Eden looked at the bank. It had not moved away. It had moved sideways.
-
-He looked at the reed by the dock. They passed it again. That answered that.
-
-"Dad," he said.
-
-"I see it."
-
-"You're rowing in a circle."
-
-The Duke pulled the left oar with offended force.
-
-The boat completed its circle with dignity.
-
-"There is a current," the Duke said.
-
-Eden looked at the lake.
-
-The water was flat enough to hold the sky.
-
-"There is no current," he said.
-
-"There is," the Duke said. "A quiet one. A local one."
-
-"A local current."
-
-"Yes. Under this dock."
-
-The Duke adjusted his grip.
-
-"Are you a boatman now?"
-
-"No."
-
-"Then let the boatman work."
-
-Eden watched him work. The boatman rowed them in a slow circle and arrived back near the same reed.
-The Duke nodded as if this proved his point.
-
-Eden pressed his mouth shut.
-
-It did not help much.
-
-The Duke saw it and pointed an oar at him.
-
-"Do not laugh."
-
-"I didn't."
-"You thought it."
-"Maybe."
-
-"Disrespect," the Duke said. "On my own lake."
-
-"Your own lake is going in circles."
-
-The Duke lifted the oar like he might splash him.
-
-Eden raised both hands.
-
-The Duke put the oar back in the water.
-
-He was trying not to smile too.
-
-Eden saw it and looked away first.
-
-The Duke rowed again.
-
-This time the boat went out.
-
-Not far. Just enough that the dock became a small line behind them and the house sounds fell away.
-
-The cold sat over the water.
-
-It got into Eden's sleeves and stayed there.
-
-The lake made small sounds against the wood. Soft taps. Nothing else.
-
-From here the house looked calmer than it was.
-
-Eden let his hand rest on the side of the boat.
-
-The wood was damp under his fingers.
-
-Liora's rowboat.
-
-He looked at the worn place on the oar handle.
-
-Her hands had been there.
-
-Or maybe not. Maybe he only wanted that to be true.
-
-He looked at the Duke.
-
-The Duke was watching the water ahead like it needed watching.
-
-He rowed with steady pulls.
-
-No wasted motion.
-
-No hurry.
-
-The Duke rowed in silence.
-
-He was good at silence when he chose it.
-
-Eden watched his father's shoulders move.
-
-"Did she like the lake?" Eden asked.
-
-The oars stopped.
-
-Only for a moment.
-
-The water lapped against the boat.
-
-The Duke looked at the far bank.
-
-He did not look at Eden.
-
-"She liked mornings," he said.
-
-That was not an answer.
-
-It was also all he had.
-
-Eden nodded.
-
-He could have asked another question.
-
-He had many.
-
-Where did she sit.
-
-Did she row.
-
-Did she laugh out here.
-
-Did she bring him when he was small.
-
-He kept them inside.
-
-The Duke's hands had tightened on the oars.
-
-Eden knew that look.
-
-Not anger.
-
-Pain held in place by habit.
-
-The Duke took up the oars again.
-
-The boat moved on.
-
-They went out until the house looked small.
-
-The shore was a dark line. The dock was gone behind the reeds.
-
-The Duke looked around once, as if checking the whole lake.
-
-Then he turned the boat.
-
-No word.
-
-He rowed back.
-
-The same rhythm. The same set jaw. The same careful distance in his eyes.
-
-Eden understood.
-
-Some doors in this house did not open because one man refused.
-
-They did not open because the man on the other side of them was gone.
-
-So they sat in the boat she had left behind.
-
-And that was the closest they could get.
-
-When they reached the dock, the Duke tied the rope and stepped out first.
-
-He held the boat steady for Eden.
-
-The wood rocked once under Eden's boot.
-
-Then it was still.
-
-He stepped onto the dock and looked back at the boat.
-
-It sat where it always sat.
-
-Rope on the post.
-
-Water in the bottom.
-
-A thing waiting for a person who would not come.
-
-The Duke did not look back at it.
-
-He walked up the path toward the house.
-
-Eden followed.
-
-Halfway up, he glanced once over his shoulder.
-
-The lake was flat again.
-
-The circle they had made was gone.
+The old man stepped down after him, slowly, with a grunt, and took the oars without asking for help. He pushed off the stage with one foot, and the landing slid away behind them.
 
 * * *
 
-Back at the house, Greta was in the kitchen with flour on her sleeves. Eden had known her cooking since childhood.
+For the first half hour, neither of them spoke.
 
-The warmth hit Eden's face as soon as he stepped in.
+The old man rowed in long, even strokes, his breath steaming in the cold air. He did not hurry. He did not look at the shore or the house on the hill. He looked at the water in front of the bow as if it might change its mind about being a lake.
 
-Bread. Onions. Smoke from the stove.
+Eden sat in the middle of the boat with his hands in his lap and watched the mist lift off the surface.
 
-"Sit," Greta said.
+He counted the strokes of the oars without meaning to. Twelve, then fourteen, then a long pause, then twelve again. The old man's rhythm was not the rhythm of a man who was tired. Eden thought of Lysette's notebook, and how she would have written it down, the number of strokes and the time between them.
 
-They sat.
+It was the rhythm of a man who had done this every morning for years and did not need to think about it. The reeds along the far bank were gray and bent. A heron stood in the shallows, very still, one leg folded up under its body.
 
-Greta ladled soup into bowls.
+"Your mother rowed this boat," the old man said at last, not looking at him.
 
-The Duke rubbed his hands together.
+Eden said nothing.
 
-"Your mother had w-" he said.
+The oars dipped and pulled. The water sighed along the hull.
 
-The ladle dropped.
+"She rowed it every morning in the summer," said the old man. "Round the island and back, before breakfast. She said it kept her hands from shaking." His voice was level and careful. "I told her it would make her shoulders too strong for a lady. She said a lady's shoulders were for carrying her own mistakes, and she was not going to be a lady who could not carry them."
 
-It hit the pot and clanged against the stone.
+The heron lifted its head.
 
-Soup splashed.
+"She was not wrong," Eden said quietly.
 
-Greta grabbed the pot handle too fast.
+The old man stopped rowing.
 
-No one spoke.
+The boat drifted for a moment, turning slowly, until the bow pointed back toward the house on its hill. The old man rested the oars across his knees and looked at the water beside them, and for a while he did not say anything at all.
 
-The Duke stared at the table.
+"No," he said finally. "She was not wrong."
 
-His mouth stayed half open, as if the rest of the word might still come.
-
-It did not.
-
-Greta picked up the ladle with both hands.
-
-She set it down carefully.
-
-"Eat," she said.
-
-Her voice was normal.
-
-Too normal.
-
-Eden looked at his soup.
-
-The steam rose into his face.
-
-He ate.
-
-The Duke ate.
-
-Greta moved around the kitchen and made noise with cups and knives.
-
-The cups were too loud.
-
-The knives were too loud.
-
-The silence under them was louder.
-
-Eden watched the Duke's shoulders.
-
-They stayed square.
-
-That was the only sign.
-
-Greta set bread on the table and did not look at either of them.
-
-"More?" she asked.
-
-"No," the Duke said.
-
-"Yes," Eden said at the same time.
-
-Greta gave him more soup.
-
-He was not hungry.
-
-He ate it anyway.
-
-No one said Liora's name.
-
-The rowboat stayed outside by the lake.
-
-The morning stayed inside the kitchen.
-
-Both were hers.
+He began to row again, slower than before, and Eden noticed that the old man had let the oars dip a little deeper on each stroke, as if he were carrying something across the water that he did not want to spill.
 
 * * *
 
-After midday the Duke found him by the back steps.
+They reached the island at the middle of the lake and drifted in under its willows. The branches hung low over the water, bare and gray, and the old man tied the boat to a stump with two neat turns of rope and sat back with his hands folded in his lap.
 
-He had his coat on again.
+"I cannot talk about her," he said. "Not properly. Not here."
 
-"Walk," he said.
+"You do not have to."
 
-Eden walked with him.
+"I know." He looked at the reeds. "The boat is hers. That is the only part I can manage."
 
-They went down the slope behind the house, past the old fence, past the bare trees. The ground was hard with frost.
+They sat in silence for a while. The willows moved over them. A cold drop of water fell from a branch onto the rim of the boat and ran down the green paint in a thin line, and Eden watched it all the way to the wood.
 
-The Duke did not talk much.
+Eden looked at the boat, at the split oar wrapped in fresh cord, at the faded name in the stern. He thought of the handkerchief in his coat, and of his mother's hands, and of a woman who had rowed round an island before breakfast so that her hands would not shake.
 
-He pointed at a broken post once.
+He did not ask about the name carved in the wood. He could guess.
 
-"Need to fix that," he said.
+"The Tutor used to talk about lakes," the old man said suddenly. "Did you know that?"
 
-Eden nodded.
+Eden went still.
 
-They walked on.
+"Of course you did not know. You were only a child then, and the Tutor did not speak to children. He spoke to kings." The old man's voice was dry, and he did not look at Eden while he spoke. He looked at the rope, and at the wet knot, and at the place where the rope ran into the water and went under. "He told me once that a lake is the only honest thing a man can own, because it shows him his own face every morning and asks him what he means to do with it."
 
-At the lake again, the Duke stopped.
+"What did you say?"
 
-The rowboat sat at the dock below.
+"I said I did not own the lake." The old man's mouth moved, not quite a smile. "He laughed. He said I would learn."
 
-The Duke looked at it for a long time.
+Eden said nothing. The willows creaked in the still air. Somewhere on the far shore a dog barked and was answered by another.
 
-Eden looked too.
+"He set a test for a king once," the old man said, almost to himself. "A long time ago. A king who thought he could hold everything by keeping his hand closed. The Tutor gave him a board and a set of pieces, and told him the rules. The king did not follow them. He lost, and he never forgave the Tutor for it."
 
-The wind moved the rope once.
+"What happened to the king?"
 
-"She would have laughed at my rowing," the Duke said.
+"He lived a long time," the old man said, "and he never once opened his hand."
 
-The words came out rough.
+He stood up, carefully, and the boat rocked under him. He reached for the oars, and then stopped, one hand on the gunwale, and looked at Eden with his clear gray eyes.
 
-Eden waited.
+"Do not fail your test, boy," he said quietly. "Whatever it is. Do not let your hand stay closed."
 
-The Duke shook his head once.
-
-"No current," he said.
-
-Eden looked at him.
-
-The Duke's mouth moved.
-
-Not a smile.
-
-Almost.
-
-"Don't tell anyone," the Duke said.
-
-"I won't."
-
-They stood there until the cold got into their boots.
-
-Then they went back up.
-
-It was not much.
-
-It was a whole day.
-
-At dinner Greta gave them bread and did not drop anything.
-
-The Duke told a story about a guard who had fallen into a feed bucket.
-
-Eden had heard it before.
-
-He listened anyway.
-
-Greta pretended not to listen from the kitchen and laughed at the wrong part.
-
-The Duke pointed at her with his spoon.
-
-"You ruined it," he said.
-
-"You tell it badly," Greta said.
-
-It was small.
-
-It was ordinary.
-
-It helped.
-
-When the house went quiet, he went to his room.
-
-The sheets smelled clean.
-
-The window looked toward the dark line of the lake.
-
-He lay down and watched the ceiling until his eyes closed.
+Eden did not answer. He did not know what the test was, and he suspected that the old man did not fully know either. But he had seen the cloth-covered board in the study once, when the door had been left open for a moment, and he had seen the old man's hand rest on it, very lightly, the way a man touches a grave he has not yet had the courage to visit.
 
 * * *
 
-That night Eden dreamed of a room with no walls.
+They rowed back in silence.
 
-A board hung in the dark.
+The mist had gone now. The lake lay blue and bright under a thin winter sun, and the house on its hill was clear against the sky, every window catching the light. Eden could see the stable roof and the long line of the garden wall and the small stone chapel at the edge of the trees.
 
-Eden knew the Tutor at once. He sat behind it.
+Halfway to the landing, the old man spoke again. He spoke in the same flat voice he had used for the boat, as if the shore were a long way away and the words had only just come to him.
 
-He was made of chalk lines and old paper. His eyes were kind and tired.
+"The groundsman says the new cook is very bad at bread," he said. "He thinks I should dismiss her. I told him that would be unkind, since I have never eaten a loaf she made."
 
-Pieces stood on the board in rows Eden did not know.
+"Do you want me to say something?"
 
-Some were familiar. A sword. A horse. A tower.
+"No." The old man smiled properly for once, a quick flash that changed his whole face. "I want you to eat tea with me in the small room, and tell me what Ashen men do with a boy who has cut a Veil in half."
 
-Others were wrong in ways he could not name.
+Eden stopped rowing.
 
-The Tutor looked at him.
+The boat drifted. The water murmured against the hull.
 
-The chalk lines of his face did not change, but Eden felt the weight of the look.
+The old man did not look up. He only kept rowing, steady and even, as if he had said nothing more important than the weather.
 
-"I once set a test for a king," the Tutor said.
+"Do not look so surprised," he said. "A man who has had a name carved on a stone for ten years notices when the stone has been moved."
 
-The words came clear.
+Eden picked up his oar again, and pulled, and the boat turned toward the landing.
 
-"He failed it."
+* * *
 
-The board seemed to grow darker around the edges.
+At the landing stage, Tobin was waiting with a blanket over his arm and a worried face. The gravel by the stage had been raked smooth that morning, and there were fresh footprints in it, large ones, that went down to the water and came back again. Eden looked at them and then at Tobin, who did not meet his eyes.
 
-Eden stood in the dark and listened.
+"Someone came early," Eden said.
 
-Eden tried to see the king's face.
+"The groundsman," said Tobin shortly. "He always comes early. He does not like boats."
 
-The dream would not give it to him.
+"Did he see us?"
 
-He tried to see the board more clearly.
+"He saw the boat. He did not see who was in it, sir." Tobin shook the blanket out and held it open. "Put this round your shoulders. You are shaking, and the old gentleman will say I let you catch a chill." He took the bow line without a word and tied it off, and then he looked at Eden and let out a small breath of relief, as if he had been waiting a long time for someone to come back in one piece.
 
-The dream gave him only pieces and shadow.
+"Tea in the small room, sir," he said. "The fire's lit."
 
-He saw the edge of a map carved into the board. He saw squares marked and erased.
+The old man climbed out of the boat, slowly, one hand on Tobin's arm. At the top of the steps he stopped and looked back at the lake.
 
-He saw his own hand on the table, smaller than it should have been.
+"Tomorrow we will go to the house in the city," he said. "There is a board in the study. I want to show you something I have kept under a cloth for longer than you have been alive."
 
-"What test?" Eden asked.
+"What is it?"
 
-The Tutor did not answer that.
+"A test." He began to climb. "The Tutor left it with me. He said I would know when to use it."
 
-The silence was not empty.
+"And when is that?"
 
-It felt like a lesson.
+The old man did not answer. He only kept climbing, one step at a time, and at the top of the stairs he paused and looked down at Eden with an expression that was almost tender.
 
-He touched one piece.
+"Now," he said. "Come and eat. I have been told you are very thin for a boy who sleeps on roofs."
 
-"Do not fail yours."
+Eden went up the steps after him. The stone was cold and wet under his shoes, and he counted them, because counting was something he could do with his mind while the rest of him was still on the water.
 
-Eden looked down at the board.
+Behind them, the boat knocked softly against the landing, and the water closed over the place where the oars had been.
 
-The piece under the Tutor's hand was not a sword.
+The fire in the small room was already burning when they came in, and the kettle was singing on the hob. Eden sat down in the chair by the window, where he could see the lake through the glass, flat and gray again now that the sun had gone behind the trees, and he held his cold hands out to the heat until the feeling came back into them.
 
-Not a lancer.
-
-Not a knight.
-
-It was a crown with no center.
-
-An empty ring of gold.
-
-A thing made to hold something that was missing.
-
-Eden opened his mouth.
-
-The Tutor moved the crown one square forward.
-
-Then he was gone.
-
-The board remained.
-
-The empty crown stood on its new square, waiting.
-
-Eden woke with the dark still in the room.
-
-The lake lay outside the window, unseen.
-
-He kept his eyes open until the shape of the ceiling came back.
-
-A test for a king.
-
-An empty crown.
-
-He did not know what to do with either.
-
-So he lay there still and listened to the quiet house around him until morning came at last.
+In the corridor outside, a door closed quietly, and the sound of Tobin's boots went away down the stairs toward the kitchen, where the new cook was no doubt making bread that would never be eaten.

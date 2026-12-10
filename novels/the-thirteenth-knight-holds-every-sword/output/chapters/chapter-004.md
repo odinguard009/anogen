@@ -244,11 +244,11 @@ He wanted more mornings like this. The problem was that normal mornings did not 
 
 Seraphine stepped forward when Okoru called her.
 
-She set the red hatbox on the bench, untied the ribbon, and lifted a red umbrella out with both hands.
+She set the red hatbox on the bench, untied the ribbon, and lifted out a black compact gun with both hands.
 
-"Liss," she said, as if the umbrella needed a name.
+"Liss," she said, as if the gun needed a name.
 
-**[Liss]**, the compact submachine gun, was hidden inside the umbrella's shape only in the way a hatbox could hide anything. She opened it once. The red cloth snapped wide, sharp and clean, and folded back down when she turned her wrist.
+**[Liss]**, the compact submachine gun, had a short cluster of barrels and a red thread wound round its grip. She opened it once. The red cloth snapped wide, sharp and clean, and folded back down when she turned her wrist.
 
 Okoru gave her a small nod. "Control," he said.
 
@@ -260,7 +260,7 @@ Felix stood very straight.
 
 "Again," Okoru said.
 
-Seraphine opened and closed the umbrella twice more, quick and neat. The red cloth flashed and vanished.
+Seraphine checked the gun twice more, quick and neat. The red thread flicked as she turned her wrist.
 
 Eden watched her hands. Smooth. Practiced. No wasted movement.
 

@@ -1,470 +1,203 @@
-# Chapter 25: Roof Cut
+# Chapter 25: Frost Arm
 
-Smoke filled the atrium.
+The atrium was dark except for the moon through the glass, and the hostages sat in the middle of the floor like a flock of birds that had been told not to fly.
 
-Eden hung from the glass lattice above it and watched the hall through the gray haze. He had left Lysette on the roof with the guards and gone down the lattice, the one way into the hall that no terrorist was watching.
+Eden lay on the iron lattice above them, flat against the cold frame, and looked down.
 
-Below, about forty hostages sat on the floor in the middle of the room. Coats torn. Hands up. Faces turned toward the stage. No one moving.
+About forty people. Guests in silk and wool, a few waiters in white jackets, two ministers with their hands tied behind their backs. Their faces were gray in the moonlight, and their eyes went to every door, one after another, the way eyes do when the answer is always no.
 
-Ione Marsh was there.
+He found Ione first. She sat near the edge of the group with her bad ankle stretched out, and a boy beside her with a bandaged hand. Tomas had his good arm around Ione's shoulders. Neither of them moved.
 
-Tomas Vell sat beside her with his jaw clenched and one hand pressed to another boy's shoulder.
+Eden let out a breath he had been holding since the roof.
 
-Terrorists held the four doors.
+On the stage at the far end of the hall, a woman stood by the grand piano with one arm raised. It was not a human arm. It was pale and shining. White lines of frost ran through it from her shoulder to her knuckles. It held an ice axe as long as a man's leg.
 
-On the stage stood Ilsabet Rorke, a name Eden knew from the watch lists, with a frost-veined arm hanging at her side.
+Ilsabet Rorke, a northern noble who had come south with a grudge. Everyone in the school had heard her name, and no one had ever seen her smile.
 
-The graft on her arm was ugly. Pale skin split by gray lines. Ice clung to the veins at her wrist.
+Four Ashen stood at the four doors. Two more stood at the foot of the stage with knives. Lysette was not on the floor. She was at the stair door on the gallery, flat against the wall, with her black notebook held over her mouth so that no one could hear her breathe.
 
-The ice-axe in her other hand was [**Hrak**], a grafted weapon Eden knew by name, made for breaking men, not wood.
+Eden counted them twice, and then once more, just to be sure.
 
-A man near the front sobbed.
+* * *
 
-Ilsabet lifted the axe.
+He came down through the glass lattice the way Vesk had taught him, one bar at a time, the lance held close against his back. The frame was cold. The moon lay on his shoulders like a cloak.
 
-"Quiet," she said.
+He reached the lowest bar above the ice-axe woman's head and stopped.
 
-The hall went quieter.
+Below him, the hostages were still staring at the doors.
 
-Eden counted from the lattice.
+Rorke turned. She did not look up. She simply knew where he was, the way a good fighter knows which way the wind is blowing.
 
-Four doors. Eight armed. Two on the stage.
+"You are early," she said. Her voice was flat and almost bored. "The Ashen wanted the hour before midnight. They always want the hour before midnight."
 
-Hostages in the middle, packed too close to rush.
+"Let them go," said Eden.
 
-If the doors opened wrong, the knives would move first.
+"Let them go?" Rorke lifted the axe an inch. Frost ran off the blade in a thin white mist. "I was going to ask you the same question, boy. Three of my men are dead in your school's kitchen. Forty people are sitting on this floor because your school likes to dance."
 
-If he waited, the smoke would clear and he would lose the only thing he had.
+"They did not ask to dance."
 
-Surprise.
+"No," said Rorke. "They never do."
 
-Eden moved along the lattice.
+She stepped forward, and the floor cracked under her boot.
 
-The smoke made him a dark shape above the lamps. Only the gold glint at his shoulder showed.
+* * *
 
-He watched the four doors.
+Eden dropped from the lattice with the lance in his hands.
 
-One terrorist at each. Two more near the stage. Ilsabet in the center with the axe.
+He landed on the marble with a jolt that ran up to his shoulders. The nearest Ashen turned and raised a blade. Eden did not stop. He drove the lance butt into the man's stomach, and the man folded over and went down among the chairs.
 
-Too many blades near too many throats.
+Somebody in the crowd screamed.
 
-He needed the first seconds.
+Rorke came for him at once.
 
-He dropped.
+The ice axe came down in a long white arc, fast and heavy, and Eden met it with the wings of the lance. The blow rang like a church bell. Frost spread across the black plates and silvered the gold grain. The shock went through his arms and into his teeth.
 
-He hit the floor behind two terrorists at the east door and drove his elbow into the first man's neck.
+He stepped back, and she came after him.
 
-The man folded.
+Her gray arm moved like a machine. The axe came up, sideways, and down again. Eden caught the shaft on the wing, twisted, and slid aside. The axe struck the piano lid and smashed a row of keys into a white and black spray.
 
-The second turned.
+"Keep moving, Wren," Rorke said. "You are good at it."
 
-Eden caught his knife hand, twisted, and slammed him into the door frame. The knife fell. Eden drove a knee into his stomach and dropped him.
+She swung again. The frost arm flared. A burst of cold blew out from the joints, a spray of ice spikes that struck the marble around his boots and cracked it. Eden threw himself sideways, rolled over a chair, and came up on one knee.
 
-The third man at the door lunged with a short spear.
+The second Ashen came at him with a knife. Eden ducked, caught the wrist, and drove the man into a pillar. The knife clattered away.
 
-Eden stepped inside the spear point, grabbed the shaft, and drove his palm into the man's chin.
-He ripped the spear free, spun it once, and struck the man across the legs.
+Rorke was already there. Her axe came low, aimed at his legs.
 
-The man fell.
+Eden lifted the wing and caught it. The impact drove him back across the floor. His heels skidded on the wet marble, and the ice spikes hissed on the stone around him.
 
-Eden threw the spear at the door lock.
+He had no room. The hostages were too close. If he swung wide, he would hit someone.
 
-It jammed.
+He saw Tomas's face at the edge of the crowd, white and terrified, and Ione's hand clutching his sleeve.
 
-One door less.
+Eden took one breath. He caught the next swing on the wing, and the axe skidded off the plate. He struck back once with the lance butt, caught her hip, and pushed her two steps away from the crowd. He slashed at Rorke's knee with the lance, and she twisted away and kicked the lance shaft aside with her boot. He stepped back, struck the frost-veined wrist with the wing, and felt the ice crack under the plates.
 
-A shout went up.
+Rorke pulled the axe free and drove the spiked end toward his chest. He dropped, rolled under it, and came up behind the marble plinth. She turned and hacked at it, and the stone split, and white chunks scattered across the floor.
 
-"On the floor!" someone yelled.
+Rorke struck once more, and he met the blow with the wing and turned it aside. He slashed her wrist and cut the frost-veined glove away.
 
-The hostages dropped lower.
+That was when he stopped moving.
 
-Good.
+Rorke came in.
 
-Ilsabet turned.
+* * *
 
-She saw him.
+Rorke swung again, wide and low, and Eden jumped over the blade, struck the nearest chair aside with his heel, and slammed the lance down on the boards between them.
 
-The frost-veined arm rose.
+Eden caught the broken shaft from the floor, spun, and threw it at the stage lights. Glass burst and the stage went dark for a breath.
 
-[Hrak] came up overhead.
+"**[Roof Cut]**," said Eden.
 
-Eden ran.
+He lifted the lance over his head. Both wings came down flat above him, like a roof, broad and black, sheltering him and the hostages behind him from the frost. The cold broke on the plates and sprayed harmlessly away.
 
-A terrorist rushed him from the left. Eden cut low, blocked the man's blade, and shoved him into a pillar.
-The man swung again. Eden parried, struck his wrist, and drove a fist into his face.
+Under the wings, Eden drew Inead.
 
-Another came from the right with a chain.
-Eden ducked the chain, stepped in, and struck the man's throat with his forearm. He grabbed the chain, yanked, and sent the man stumbling into two more.
+The gold blade came out of the plain gray grip in one motion, and its light spread along the underside of the wings like sunrise under a door.
 
-The four doors broke open.
-More terrorists came in.
+Rorke's axe came down on the roof.
 
-Eden cut through the first. Steel rang. He parried the second blow, kicked the man in the knee, and slammed Exa's butt into his jaw.
-A third slashed at his back.
-Eden turned and blocked. The impact numbed his arm.
-He shoved the blade away and drove his shoulder into the attacker.
-They crashed into a table. Glass broke under them.
-Eden rolled clear and came up on one knee.
-He grabbed a broken table leg and swung it into the next man's head.
-The man dropped. Eden threw the leg aside, kicked another attacker back, struck his jaw, and shoved him down.
+It did not break through. The wings held. Frost cracked and fell in a shower of white, and Eden stepped out from under the edge of the plates and cut.
 
-Two more came at once.
-Eden kicked one in the shin, blocked the other's blade, and slashed across his sleeve.
-The first lunged again. Eden caught him, turned, and threw him into the second.
-They went down hard.
+The blade went through the gray arm at the elbow, clean and quick.
 
-A crossbow bolt snapped past Eden's ear and hit the pillar behind him.
+The arm stopped.
 
-Eden dropped and rolled.
+Rorke staggered. Her face went white, and then gray. The frost in her veins ran backward, away from the wound, like water out of a cracked pipe. The ice axe slipped from her fingers and rang on the marble.
 
-The shooter stood near the north door, cranking for another shot.
+She fell to her knees.
 
-Eden ran at him.
+Eden stood over her with Inead still lit in his hand. He had struck and cut and turned for so long that his arms felt like someone else's. His breath came hard and short. The gold light lay on the broken piano and the spilled keys, and on the forty faces still staring from the middle of the floor.
 
-A man stepped into his path and swung a mace.
+Rorke looked up at him.
 
-Eden slid under the mace, came up close, and drove Exa into the man's leg.
+There was pain in her eyes, and something else. Fury, perhaps. Or something close to respect.
 
-The man fell.
+"Finish it," she said.
 
-Eden kept running.
+Eden lowered the blade.
 
-The crossbowman raised the weapon.
+"No," he said. "Stay where you are."
 
-Eden threw a broken chair.
+Rorke made a sound that was almost a laugh. Her ruined arm lay on the marble between them, gray and dead, its white lines already fading.
 
-It hit the bow.
+Eden looked at the arm. It was not a beast's limb. It was not a monster's. It was a thing that had been put on a woman, and it had stopped moving when he cut it.
 
-The bolt went into the ceiling.
+"That is what you see, Rorke," he said quietly. "Something you were given, and something you can give back."
 
-Eden jumped the fallen mace man, caught the crossbowman by the collar, and slammed him into the door.
+Rorke bowed her head.
 
-He punched him once. Twice.
+The first of the two Ashen threw a knife. Eden ducked and the blade skipped off the lattice above. He caught the thrower's sleeve, pulled him forward, and kicked him into the second man. They went down together across a row of chairs.
 
-The man slid down.
+Rorke came up off the floor with the axe in one hand, and she struck at Eden's ribs. He turned the blow with the wing, pushed off the marble, and slid under her guard. He cut the axe's haft in two with one stroke, and the blade fell away into the frost.
 
-Eden turned back to the hall.
+Her two remaining Ashen came running from the back of the hall, too late. Eden turned the lance so its wings opened wide between them and the stage. The men stopped. They looked at Rorke, on her knees and bleeding. Then they looked at the black wings and the gold light. They dropped their knives one after another onto the floor.
 
-Smoke and screams. Frost on the stone. Shouted orders.
+* * *
 
-The hostages were still on the floor.
+The north doors banged open, and Ysolde came through them with six Crown Police at her back. She did not run. She walked straight down the center of the hall, looking at the floor, the stage, the arm, and the boy with the sword, in that order, and she counted each one out loud under her breath.
 
-Ione had both arms over the younger boys now.
+When she reached the marble where Rorke knelt, she stopped and looked down at the gray arm for a while, and then at Eden.
 
-Tomas was bleeding from the brow but still upright.
+"You will write this down," she said.
 
-Good.
+"Yes, Ysolde."
 
-Eden moved again.
+"Not in your report. In mine." She turned to the police. "Take the woman. Keep the arm. Nobody touches the piano."
 
-A terrorist came out of the smoke with a knife and grabbed at a girl's cloak.
-Eden sprinted. He hit the man from the side, drove him into the floor, and ripped the knife from his hand.
-The man clawed at Eden's face. Eden slammed his forearm down and knocked him out.
-The girl scrambled back to the others.
+Ione got to her feet on one leg, with Tomas's shoulder under her arm, and she looked across the marble at Eden for a while before she said anything at all.
 
-Another man rushed from behind a pillar and swung a broken bottle.
-Eden ducked, caught his arm, and drove a knee into his gut.
-He shoved the man into the pillar and punched him until he dropped.
+"You said you would not come," she said.
 
-Another terrorist near the stage tried to drag himself toward Ilsabet.
+"I did not say that."
 
-Eden stepped on his wrist.
+"You said it to the cellar grate," said Ione. "I heard you."
 
-"No," he said.
+Tomas laughed, shakily, and then held his burned hand against his chest. "You are very rude to the people you rescue," he said.
 
-The man froze.
+"I am very tired," said Eden.
 
-The room was breaking apart now. Not in panic.
+Ione did not smile. She looked at the gray arm on the floor, and then at the dark shape of the lattice overhead, and she said quietly, "They came for us in the cellar too. The big one with the axe. I saw her face through the grate. She was not happy to be there."
 
-In surrender.
+"She is not happy now."
 
-The ones still standing saw the broken axe, the ruined arm, the guards coming in.
+"No," said Ione. "But she is alive."
 
-They dropped steel.
+Lysette came down the gallery stair at a run. She stopped halfway, staring at the bloody marble and the broken piano and the gray arm lying in the moonlight.
 
-One by one.
+"Count," Eden said to her, not looking round.
 
-Ilsabet was moving through the smoke.
+"Forty," she said. Her voice shook, but only a little. "Forty-one with the guard who ran. Ione is alive. Tomas is alive. Nobody is cut."
 
-The axe in her hand burst with frost.
+"Good."
 
-Cold ripped across the floor.
+"Good?" Lysette said, very softly. "You cut her arm off, Eden."
 
-Hostages screamed.
+"I cut it off," he agreed. "She is alive."
 
-Eden jumped back as ice cracked over the stone where he had been.
+* * *
 
-Ilsabet swung again.
+Across the hall, behind a row of gilded chairs, Valerius, the Prince, watched the stage from the shadow of a pillar.
 
-The frost burst from the veins in her arm and raced along the floor in white lines.
+He had come in through the north passage with four guards and a clerk, and he had stopped behind the chairs when the first scream rose. He had seen the dark shape drop from the lattice. He had seen the white frost and the gray arm, and the gold light that came out of a boy's sword.
 
-Eden ran left, slid behind a fallen chair, and came up on the other side.
+He had seen the arm fall, and the woman bow her head, and the boy say something quiet that no one else could hear.
 
-A terrorist grabbed at him.
-Eden cut him down and kept moving.
+He had not moved.
 
-Another came.
-Eden blocked, punched him, and threw him into the man behind him.
+Now he stepped out from the pillar, slowly, and the guards behind him drew their batons and stood still.
 
-Ilsabet lifted [Hrak] and brought it down hard.
+Beside the stage, a tall gray-haired man in a dark coat sat on the floor among the hostages, his hands tied loosely behind him. Count Merrow was looking up at the glass dome with an expression of deep, almost tender admiration.
 
-Eden rolled aside. The axe hit stone and threw ice up in a white burst.
-He came up swinging. Ilsabet blocked with the axe handle and shoved him back.
+"The Ostrevaal painting," he said to no one in particular, and smiled. "They have hung it upside down for thirty years, you know. Nobody ever notices."
 
-Her frost-veined arm swung.
+Valerius did not answer him.
 
-Eden ducked under it. Frost scraped his hair and froze the chair beside him.
+He was looking at the boy with the gold sword, who was helping a sobbing waiter to his feet and speaking to him very gently, as if the boy had been the one in danger.
 
-He struck at her ribs. She twisted away and slashed back.
-Eden blocked the axe, felt the shock tear through his arms, and slid back across the floor.
+Beside the stage, Merrow had stopped smiling. He watched the boy, and then he watched the Prince, and then he folded his hands in his lap as if he had only been counting.
 
-Three more terrorists rushed together.
+Valerius thought of the chalk line, and the breath he had let out after it, and how little it had cost him to say *this line is not crossed*.
 
-The first swung high. Eden blocked and kicked him back.
-The second cut at his side. Eden turned, caught the blade on Exa, and punched the man in the face.
-The third grabbed Eden's coat from behind.
+He thought of the question Merrow had asked him over the map, and of the answer that had come out of his own mouth before he could stop it.
 
-Eden drove his head back into the man's nose and tore free.
-
-All three came again.
-
-Too many.
-
-Eden stepped back and breathed once. He raised both arms.
-
-Both wings snapped flat overhead.
-
-[**Inead**] came into his hands under them in one motion.
-
-**Roof Cut**.
-
-He brought the blade down.
-
-The cut tore through the smoke.
-
-It hit [Hrak] and the frost-veined arm beneath it.
-
-Ice broke under the cut.
-
-The axe split.
-
-Ilsabet fell to her knees.
-
-The arm hung ruined at her side.
-
-The hall stopped around him.
-
-Terrorists at the doors froze.
-
-Eden stood over Ilsabet with the blade at her shoulder.
-
-He could end it.
-
-He looked at the gray arm.
-
-At the veins.
-
-At the ruin in it.
-
-"That is what you see, Rorke," he said.
-
-Then he stepped back.
-
-Alive still.
-
-Eden's chest burned.
-
-His arms shook from the cut.
-
-He kept the blade up anyway.
-
-A terrorist near the west door lifted his hands.
-
-"Name!" he shouted at Eden, voice cracking. "Give me a name for my list!"
-
-Eden looked at him.
-
-"Four grafted men," he said. "Count them yourself."
-
-The man stared.
-
-Guards hit the doors from outside.
-
-The south door buckled. A guard kicked it in and rushed through.
-A terrorist swung at him. The guard blocked, struck his face, and drove him to the floor.
-
-Another terrorist ran for the north side.
-Two guards tackled him into a table.
-
-The terrorists broke.
-
-Some ran. Some dropped their weapons. Some just froze.
-
-The guards took them.
-
-Ione was still on the floor, one arm over Tomas.
-
-Eden reached them.
-
-"Up," he said.
-
-Tomas looked at him, shook, and nodded.
-
-Ione pulled the boy beside her to his feet first.
-
-Of course she did.
-
-"Can you walk?" Eden asked her.
-
-"I can run," Ione said.
-
-"Good. Take them to the side door."
-
-Tomas wiped blood from his brow with the back of his hand.
-
-"You cut the ice," he said.
-
-"Later," Eden said.
-
-He turned back to the hall.
-
-The guards were dragging terrorists down in pairs. Some still fought. Most had stopped.
-
-The smoke was thinning.
-
-The room looked worse in clear air.
-
-Broken chairs. Burn marks. Frost on stone. Blood on the flags.
-
-Forty people breathing hard in the middle of it.
-
-Alive.
-
-Eden made himself count.
-
-Not all forty. He did not have time.
-
-But enough faces.
-
-Enough movement.
-
-Enough proof.
-
-A guard came up to him.
-
-"Sir," the man said, then stopped, unsure what Eden was.
-
-Eden did not help him.
-
-"Get water," Eden said. "Get cloaks. Get the wounded off the stone."
-
-The guard nodded and ran.
-
-Valerius stood at the edge of the hall.
-
-He had not moved during the worst of it.
-
-Now he looked at Ilsabet on the floor, at the ruined arm, at Eden.
-
-His face gave nothing away.
-
-But he had seen the cut.
-
-He had seen Eden spare her.
-
-He had seen enough.
-
-Merrow rose slowly from beside the column.
-
-He brushed stone dust from his sleeve and looked up at the torn wall hanging, a piece of old Ostrevaal threadwork that Eden knew only from lessons.
-
-"Shame about the threadwork," Merrow said.
-
-No one answered him at all in the thinning gray smoke.
-
-The hall was loud again now. Guards shouting. Names called. Someone crying from relief. Someone calling for water.
-
-The smoke had thinned to a gray film near the high ceiling.
-
-The smell of frost and iron stayed in the broken hall around him.
-
-Eden felt the ache in his hands now that the fighting was over.
-
-The left one was worse.
-
-He curled it once and forced the fingers to answer.
-
-They did. Slowly.
-
-He kept his hand at his side and said nothing about it.
-
-Eden looked for Lysette.
-
-He found her near the side door with a guard's hand on her arm. She had come down the east stair with the guard squad.
-
-Smoke clung to her hair and to her cloak.
-
-She had seen too much.
-
-Eden pushed through the hostages.
-
-"Take her out," he told the guard.
-
-Lysette looked at him.
-
-Her eyes were hard.
-
-"I can stay," she said.
-
-"No," Eden said.
-
-The guard pulled her toward the door.
-
-Lysette resisted for one step.
-
-Then she went.
-
-At the threshold she looked back once.
-
-Eden held her look.
-
-Then the smoke shifted and the crowd moved between them.
-
-Eden stood alone in the broken hall.
-
-The frost on the stone was already melting.
-
-The gray-veined arm lay still beside the split axe.
-
-He had spared her.
-
-Valerius had seen.
-
-That would matter later.
-
-For now, the hostages were alive, and the doors were back in human hands.
-
-Eden picked up [Inead] and let the wings fade.
-
-The gold glint went with them.
-
-In the smoke, he was just a tired boy again.
-
-A guard asked him a question he did not hear.
-
-He nodded anyway and walked toward the doors.
-
-Behind him, the hostages were still coming out in a shaken line.
-
-Ione had Tomas by the sleeve.
-
-Lysette was gone.
-
-That, at least, was one thing done right.
-
-The rest would come for him soon enough.
-
-Valerius had promised as much with his look.
-
-Eden kept walking through the broken hall and did not look back.
+Then he looked at the arm on the marble, gray and still, and he understood, for the first time, that the thing he had been afraid of was not the frost. It was the boy's hands, which had not shaken once.

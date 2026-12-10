@@ -1,447 +1,181 @@
 # Chapter 24: Glass Roof
 
-The atrium was full of light when Eden reached the roof.
+The roof above the atrium was the coldest place in the school, and the only place Eden could see the whole hall at once.
 
-It was the twelfth of December, and the Ball had turned the hall below into a moving field of coats, silk, lamps, and noise. Music rose through the glass. Shoes crossed stone in bright circles. From above, the crowd looked like a slow river.
+He had come up the back stair an hour before the first guests arrived. He had walked past two Crown Police at the top, who had looked at his school coat and at the lance on his back and had decided it was not their business. Ysolde had told him to stay away from the atrium. She had not told him to stay away from the sky above it.
 
-Lysette was already there.
+He lay on his stomach behind the rail with the lance across his knees. The stone was wet. Below him the glass dome caught the lamplight and turned it into a pale, trembling lake, full of gowns and coats and the flash of silver trays.
 
-She lay flat near the iron frame with her cloak pulled tight around her. The roof wind pressed her silver hair against her cheek.
+Lysette lay beside him, close enough that their elbows touched. She had her black notebook open on the stone and a pencil in her teeth.
 
-"You're late," she whispered.
+"Forty-one at the tables," she said around the pencil. "Thirty-two guards, counting the four at the doors. Two ministers who will argue about the wine. One Prince who has not looked up since the bell." "Fourteen by the stage. The band is nervous. Rowan is by the fountain with Clara, and he is dancing with his whole body, which means he is happy."
 
-"You said not to come," Eden said.
+"Where is Felix?"
 
-"I said not to come to the Ball."
+"Under the north edge." She took the pencil out of her mouth. "With Seraphine. He is holding a tray of ices and pretending the tray is heavy."
 
-He lowered himself beside her.
+Eden looked down. Felix was there, a small figure in a borrowed jacket, carrying a silver tray with great care. Seraphine walked beside him in red, one hand on his arm, saying something that made him scowl.
 
-"You're on the roof of the Ball," he said.
+Above them, hanging from the ceiling on a steel chain as thick as a man's wrist, the great chandelier turned very slowly in the warm air of the hall.
 
-Lysette did not look at him.
+"That chain," Eden said.
 
-"Different thing," she said.
+"I have been looking at it since eight," said Lysette. "Two links are new. Somebody has polished them so they catch the light."
 
-He had skipped the dancing on purpose. Ysolde's order had given him the excuse. The truth was simpler: a crowded floor was a bad place to watch for knives.
+Eden looked at the two bright links. They shone like teeth in a dark mouth, and he did not like how clean they were.
 
-The roof was worse.
+Lysette wrote something in the notebook. "The chain runs from the roof beam to the center ring," she said. "The beam is over the service shaft. If someone climbs the shaft, they can reach the beam without touching a single guest."
 
-It was also better.
+"Then they do not need the doors."
 
-Below them the glass held the hall in a pale shine. A chandelier hung from a chain fifteen steps down over the center of the floor. It turned slowly, throwing little cuts of light across faces and shoulders.
+"They never needed the doors," she said quietly. "That is what I keep telling Ysolde, and she keeps writing it down and doing nothing."
 
-Lamps below threw its shadow onto the roof glass in long dark spokes.
+Eden said nothing. Below, Rowan laughed at something, loudly, and Clara laughed with him, and for one moment the whole hall sounded like a school dance and nothing else.
 
-Seraphine stood under its north edge in a dark dress, laughing at something Felix had said.
+* * *
 
-Felix stood beside her with his hands in his pockets, trying to look like he belonged there and failing in a useful way.
+The lanterns began to dim at a quarter to eleven.
 
-Eden watched the chain.
+It was not a sudden thing. The paper shades went a little less yellow, then a little less warm, and the dancers below began to look up and laugh, as if the light were a joke someone had played. Then the band played one loud bar and stopped.
 
-Not the dance.
+At the eleventh bell, every lantern in the atrium went out.
 
-The chain.
+The hall gasped. Ladies cried out. Somewhere a glass broke, and a man shouted for his wife.
 
-Every link.
+In the dark, the chandelier began to swing.
 
-Every sway.
+It came slowly at first, a long arc, the way a great weight moves when something has pushed it from above. Then it swung faster. Its crystal drops rang together like bells. The swing carried it out over the north edge of the floor, toward the place where Seraphine stood with her hand on Felix's arm.
 
-The way it moved when the music shook the air.
+Eden was already on his feet.
 
-Lysette followed his eyes.
+"Felix," he said under his breath, and then, louder, to the dark roof wind, "Murk."
 
-"Second kitchen fire was caught," she whispered. "Count caught it."
+He did not look at Lysette. He had already decided what he would tell Ysolde, and the list of things he would not say was longer than the list he would.
 
-"So they changed hands," Eden said.
+* * *
 
-"Yes."
+Felix did not look up. He did not need to.
 
-The shaft.
+He put two fingers flat on the floor beside his boot, the way Eden had seen him do a hundred times in the yard, and a shape rose out of the shadows at his feet. It was long and low, with a sleek back and eyes like cold lamps, and it sat up on its haunches like a cat in a cellar.
 
-The drain.
+**[Murk]**, Felix's shadow panther. It opened its jaws. The rifle came out of its shadow in one smooth motion, and the stock settled into Felix's shoulder as if it had never left.
 
-The roof.
+Seraphine shrieked and dragged Felix back by his jacket.
 
-The forged relief order had pulled the shaft constable away before the Ball opened. Eden had seen that paper with Lysette. A clean order. A missing man.
+The chandelier kept coming.
 
-Now the path was open.
+Felix fired.
 
-Eden looked at the service hatch.
+The shot cracked across the atrium, sharp and clean, and Eden heard the iron ring of the chain. Not the crystal, the chain. The second bright link jumped and sparked, and then it split.
 
-Closed.
+The chandelier stopped dead in the air.
 
-For now.
+For one breath there was no sound at all.
 
-He lay flatter when two guards passed below on the inner walk. The glass took his reflection and broke it into pieces.
+Felix's shoulders went tight under his jacket. His breath came short, the way it did before a shot, and then it loosened all at once, as the shot went out of him.
 
-Lysette did not move at all.
+The chandelier's loose end swung sideways, out over the empty floor where Seraphine had been standing one heartbeat before. The crystal drops rang and fell, and nobody stood beneath them.
 
-She watched the hall the way she watched exam papers.
+Felix sat down on the marble, hard, and laughed in a high, unsteady way. The tray of ices slid off his knees and broke across the floor in a spray of sugar and glass.
 
-Counting.
+"I hit it," he said. "I hit the chain. Lysette, I hit a moving chain in the dark."
 
-Always counting.
+"I saw," said Lysette, very softly, beside Eden.
 
-"You should be downstairs," he said.
+Eden did not answer. He was looking at the beam above the hall, where the shaft came up through the roof frame.
 
-"So should you."
+He had seen something move there. A shape, dark against dark, and the faint click of a hatch.
 
-"I can fight from here."
+He did not wait to be sure.
 
-Lysette gave him a side look.
+"**[Exa]**," he said, and the lance came up out of his shadow with its wings folded.
 
-"You can fall from here too," she said.
+He stepped to the rail and dropped his hand into the shadow of the roof beam, where the chain met the wood. The black ran under his palm like water. He pressed. The shadow opened into a round black mouth in the middle of the beam's dark. The chain's broken end slid into it and disappeared.
 
-Eden looked down through the glass at the moving crowd.
+Below, the chandelier's last drops fell on the empty floor, and the crash of crystal was the loudest thing in the building.
 
-Rowan was there somewhere in the press. He had seen him earlier near the punch table, laughing, alive, too easy to find.
+* * *
 
-That was the point.
+The hatch at the top of the shaft lifted.
 
-The plan had wanted him visible.
+A man climbed out onto the beam with a knife in his teeth and a coil of rope over his shoulder. Another came behind him. They were dressed in the black coats of Ashen, with gray scarves knotted tight at their throats.
 
-The eleventh bell rang.
+The first one saw Eden and froze.
 
-The lanterns died. Not all at once. One by one.
+Then he saw the lance, and the wings folded at its head, and his mouth opened around the knife.
 
-The hall below shifted in the dark. Voices rose in confusion. Someone laughed too loud. Someone else swore.
+"Thornmere boy," the man said, low and hoarse, as if the name were a password. "Wren. Ashen want you alive."
 
-Lysette's lips moved.
+Lysette's pencil stopped above the page.
 
-Eden glanced at her.
+She had heard it. Eden saw it in her face, in the way her breath caught and her eyes came up from the notebook.
 
-She was counting.
+"Wren," she said. Her voice was very quiet. "Thornmere. He said Thornmere."
 
-One. Two. Three.
+Eden did not look at her. He did not dare.
 
-She did not say the count out loud.
+"Get back in the shaft," he said to the man on the beam.
 
-She just kept it.
+The Ashen laughed. "There is no shaft for you now."
 
-He looked back down.
+The second man had come up behind him, and his blade was already moving toward the back of Eden's neck.
 
-The chandelier moved. At first it was only a sway. Then the chain above it jerked.
-Hard. The metal groaned.
+Eden turned on one heel. The lance swung with its wings open. It caught the blade in the gap between the two wings and wrenched it aside, and the man stumbled on the wet beam.
 
-Eden saw the line jump through the shadow on the glass.
+The man recovered and came in low, shoulder first, trying to drive Eden back over the rail. Eden stepped sideways, caught the man's collar, and pulled him past, so that the man's own weight carried him against the roof frame. The beam shook. A slate slid off the edge and vanished into the dark over the hall.
 
-The chandelier swung toward the north edge. Toward Seraphine.
-It came back. The chain jerked again. The second swing was wider.
+The man turned and struck again, a short hard cut at the wing joint. The blow rang. Eden slammed the lance shaft down across the man's forearm and struck the knife out of his grip. It skittered along the beam and dropped.
 
-Someone below finally screamed.
+Then the first man came back, knife in hand, and dropped from the beam onto Eden's back. They went down together. Eden rolled, pinned the knife hand under his knee, and drove his elbow into the man's jaw. The man's head snapped sideways and he went limp.
 
-The music broke.
+The second man was up again, swinging a rope like a whip. It cracked across Eden's shoulder and wrapped his wrist. Eden twisted, yanked, and the rope went tight between them. The man lost his balance and slid toward the edge.
 
-"Move," Eden breathed.
+Eden dropped the lance into the shadow of the beam, caught the rope's end, and hauled. The man went over the rail with a shout, and the shout ended in a long clatter of slates somewhere below.
 
-She could not hear him.
+Eden stood up with his shoulder burning and his breath coming hard. He caught the lance from the shadow, struck the beam once with its butt, and the shock ran down through his boots.
 
-Felix saw it.
+The first man was still on the beam. He was crawling toward the hatch on his hands and knees, and he did not look back.
 
-He saw the chain.
+Eden let him go.
 
-Not the crowd. Not the lamps.
+Another head rose through the hatch behind the first, and then a third. Eden kicked the nearest hand off the rim, grabbed the rope they had dropped, and wound it twice round the beam. He pulled hard, and the rope bit into the wood. The man on the hatch slipped, caught himself, and was thrown back down the shaft by his own friends.
 
-The chain.
+The third one swung up a knife and cut at Eden's leg. Eden stepped over the blade, stamped on the wrist, and felt bone give. The knife slid away into the shaft with a clatter.
 
-Eden could almost see it happen in him, the way his attention caught on a line and followed it to the hand that had made it move.
+Felix's voice came from below, shrill and furious. "Do not leave me under the chandelier with a girl in a red dress!"
 
-His face changed.
+"Shut the hatch," Eden called.
 
-The crowd was too tight. Seraphine had turned to look at the darkened lamps. A laugh was still on her mouth.
+"Which one?"
 
-People pushed. Someone grabbed her sleeve and pulled the wrong way.
-The guards at the door had taken his rifle, and it sat in the coat check. Felix shoved through two dancers and pushed a man aside. He lifted his hands.
+"The one with the man in it."
 
-**[Murk]** answered.
+Felix's panther leaped, its claws ringing on the stone steps below the beam, and its jaws closed on the lowest rung of the iron ladder. The ladder shook. A man's shout came up the shaft, and then a thump, and then nothing.
 
-The shadow at his feet rose into his palms and hardened into shape.
+Lysette was already at the hatch. She knelt, took the iron ring in both hands, and dropped the lid with a loud bang. She did not look at Eden while she did it. She only said, very calmly, "Count them."
 
-[**Nera**].
+"Three."
 
-The carry-call came up under his hands in one rough pull. Felix's chest tightened.
-He braced his feet on the stone floor. His shoulders shook.
-The carry-call was still in him. Eden could see it in the way he held himself, too tight, too full.
+"Three," she repeated, and wrote it down.
 
-The chandelier swung closer.
-Second chain link.
-"Down!" Felix shouted.
-No one heard. He aimed anyway.
+The chandelier's broken end creaked above the empty floor. Eden looked at it and did not look away until it had stopped moving altogether.
 
-Felix fired. The shot cracked through the music and the shouting.
-The chain link burst. Sparks jumped. The chain whipped.
-Felix's chest went loose on the shot. He bent over once, breath torn out of him, hands still half raised.
+The first man on the beam dropped his rope and ran.
 
-The chandelier dropped.
+Eden did not follow him. He had seen what he needed: a hatch, a rope, and a name he had not been told by anyone he trusted.
 
-Straight down.
+He turned back to the rail.
 
-Toward Seraphine.
+Lysette was standing now, her notebook pressed flat against her coat, staring down at the empty floor where the chandelier had fallen. Her face was very white.
 
-Eden moved.
+"Who told them that name?" she asked.
 
-The lanterns were dead, but moonlight through the glass still gave the chandelier a shadow on the floor. He drove his will into the dark under it. The shadow on the floor stretched.
-A black opening broke in the chandelier's own shadow.
-The falling iron hit the edge of that dark and vanished into it.
-The chain end swung over an empty floor and struck a pillar.
+The hatch below them rattled once and fell still. Somewhere in the stairwell, boots were coming up fast, and a voice Eden knew was shouting for the Committee's clerk to bring a lamp.
 
-Glass shards rained down. People screamed. Seraphine stood frozen with both hands up, untouched.
+"I do not know," said Eden.
 
-Felix stared at the hanging chain. He saw the broken link. He saw the empty floor. He did not see the black opening.
+It was the only true answer he had, and it was not enough.
 
-He looked at his own hands like they had done more than they should.
+Ysolde's voice came up the stair before she did, sharp and cold. She gave orders in the flat tone she used for filing. Eden heard the word *shaft* and then the word *now*.
 
-Below him, guards pushed into the crowd.
-
-Someone lifted Seraphine by the arm and pulled her back from the falling glass.
-
-Felix stayed where he was, bent over, one hand on his chest.
-
-He had made the shot.
-
-He had not seen where the iron went.
-
-That would bother him later.
-
-Eden kept his eyes on the hatch.
-
-Lysette grabbed Eden's sleeve.
-
-"Up," she said.
-
-The service hatch banged.
-
-Metal scraped.
-
-Eden rolled to his feet and put himself between Lysette and the hatch.
-
-The hatch flew open. A man in dark clothes climbed out fast, blade in hand. Another behind him. Terrorists.
-
-The first man saw Eden and snarled.
-Eden kicked the hatch lid into his face. The lid slammed his nose and he fell back into the second man.
-Eden drew Exa and cut down as the first man rose again. The man blocked, steel met steel, and sparks jumped off the roof frame.
-Eden pressed in. The man shoved back, boots sliding on wet roof boards.
-
-The second man came around the hatch and lunged for Lysette. Lysette tore a lantern hook off the frame and threw it.
-It hit him in the shoulder. Not enough. He kept coming.
-Eden left his first man and slammed his shoulder into the second and they hit the roof rail hard.
-The man punched Eden's ribs. Eden took the hit, grabbed his coat, and drove his knee into the man's thigh.
-The man swung a short knife. Eden caught the wrist, twisted, and cut across his arm. The man dropped the blade.
-
-Eden shoved him back, kicked his chest, and slammed him down onto the boards.
-The man tried to rise. Eden struck his jaw and pinned him with a knee.
-He grabbed for Eden's belt. Eden caught his hand, twisted it, and drove the man's head against the boards.
-Eden hit him again and kept him down.
-The man rolled and kicked. Eden blocked the kick and slammed his elbow down.
-
-The first one came again. He swung wild and Eden ducked under it. The blade cut wind over his hair.
-Eden caught his wrist, yanked him forward, and threw him hard onto the roof boards. The man rolled.
-
-A third hand came up through the hatch.
-
-Eden stomped on the fingers.
-
-A yell came from below.
-
-Another man pushed up through the hatch anyway, shoulder first.
-
-Eden kicked him in the face.
-
-The man dropped back.
-
-The first attacker got to his knees and came at Eden low.
-
-Eden stepped aside, drove an elbow into the back of his neck, and shoved him face-down on the boards.
-
-The man twisted and slashed back with a hidden knife. Eden jumped clear and the blade scraped roof stone.
-Lysette slammed the hatch lid down on the knife hand. The knife rang. The man screamed.
-Eden kicked the blade away and pinned the man's arm with his boot.
-
-The pinned man bucked and tried to throw him off. Eden dropped his weight, punched him once in the side, and wrenched the arm higher behind his back.
-"Stay down," Eden said. The man spat at the boards.
-
-The hatch lifted again under Lysette's hook.
-
-This time the man from below got his head and one shoulder through. He swung a hook blade at Lysette.
-Eden lunged and caught the man's wrist mid-swing. They struggled over the hatch edge.
-The man's strength came from below. Eden's footing was bad on the wet boards.
-Lysette grabbed the man's hair and yanked his head sideways. Eden drove his fist into the man's ear.
-The man slipped back through the gap and the hatch slammed down again.
-Eden dropped to one knee, caught the lid, and pushed it shut as another hand struck from below.
-He struck the hand with the rope coil and slammed the lid again.
-
-The man on the boards spat blood and looked toward the hall below.
-
-"Get the Thornmere boy, Wren!" he shouted.
-
-The name cut through the wind.
-
-Lysette went still.
-
-Eden grabbed the man by the collar.
-
-"Who?" he said.
-
-The man only smiled, bloody and pleased.
-
-Eden hit him once.
-
-The smile broke.
-
-"Who sent you?" Eden said.
-
-The man coughed blood and laughed.
-
-Below the hatch, someone banged the metal from underneath.
-
-Another climb.
-
-Lysette dropped to one knee and dragged the lamp hook across the hatch ring.
-
-"Help me," she said.
-
-Eden slammed his boot onto the lid as it jumped.
-
-The hatch rattled.
-
-A blade poked through the gap.
-
-Eden kicked the blade back.
-
-Lysette shoved the hook through the ring and twisted.
-
-The hatch held.
-
-For a breath.
-
-Then it jumped again.
-
-Eden drove Exa's butt down on the fingers in the gap.
-
-The hand vanished.
-
-A voice below cursed.
-
-Lysette looked at the hook. It was bending.
-
-"Not enough," she said.
-
-Eden looked around the roof.
-
-Rope coil by the rail.
-
-He ran for it, slid on the wet boards, caught the coil, and came back.
-
-A man below shoved the hatch hard enough to lift Lysette's hook.
-
-Eden dropped his weight on the lid.
-
-"Now," he said.
-
-Lysette threaded the rope through the ring and around the iron frame.
-
-Her hands moved fast.
-
-The hatch jumped again.
-
-Eden punched down through the half gap and felt his knuckles hit teeth.
-
-The hatch fell shut.
-
-Lysette pulled the rope tight and knotted it.
-
-Once.
-
-Twice.
-
-The knot was ugly.
-
-It held.
-
-They both sat back, breathing hard.
-
-The roof wind cut at Eden's sweat.
-
-Below, guards were shouting. The music had broken into noise. Whistles blew in the hall.
-
-Eden crawled to the roof edge and looked through the glass.
-
-The chandelier chain hung broken over an empty patch of floor.
-
-No body.
-
-No blood under it.
-
-Seraphine was on the far side now with guards around her.
-
-Felix sat on the floor, pale, one hand still pressed to his chest.
-
-Alive.
-
-Eden let out a breath he had not meant to hold.
-
-Lysette knelt beside him.
-
-She was shaking.
-
-Not from cold.
-
-Eden looked at her.
-
-"Lysette," he said.
-
-She did not answer.
-
-She had heard it.
-
-The Thornmere boy.
-
-Wren.
-
-The words sat between them on the roof.
-
-The hatch thumped once under the rope.
-
-Then again.
-
-Then went still.
-
-Guards reached the roof from the east stair at last.
-
-Two of them pulled the terrorists up by the arms. One kicked the loose blade away.
-
-Eden stayed where he was.
-
-Lysette was still looking down through the glass.
-
-"Wren," she said.
-
-The name sounded wrong in her mouth.
-
-Like it had hurt on the way out.
-
-Eden looked at the hall below.
-
-The broken chain swung gently over the empty floor.
-
-Felix was being helped up.
-
-Seraphine was alive.
-
-The crowd was noise and fear and broken glass.
-
-And somewhere in it, someone had wanted the Thornmere boy.
-
-Eden felt the feather in his gauntlet press against his skin.
-
-He did not take the glove off.
-
-Not here.
-
-Not with that name still in the air and the roof boards still warm from the fight.
-
-"Come on," he said.
-
-Lysette nodded once.
-
-But her eyes stayed on the crowd below for one more breath, as if she could find him by force of will alone there.
+Below them, the band began to play again, badly, and the lights came back on, one lantern at a time, from the back of the hall to the front.

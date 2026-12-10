@@ -90,11 +90,11 @@ Then he turned, walked along the planks to the boathouse door, and stepped insid
 
 * * *
 
-The boat-store was dark, as it always was. The rafter lantern had been taken down, and the place smelled of wet rope and tar. Two guards stood by the door. The nearer one, a square-shouldered guard, held a shield whose rim glowed faintly. It was his guard spirit, called **[Kest]**, a stone that answers a shield, and he did not lower it.
+The boat-store was dark, as it always was. The rafter lantern had been taken down, and the place smelled of wet rope and tar. Two guards stood by the door. The nearer one, a square-shouldered guard, held a shield whose rim glowed faintly, and he did not lower it.
 
 Valerius knelt on the boards.
 
-He drew a single white line across the floor, from one wall to the other, in one long steady stroke. He did not hurry. The chalk made a sound like a small pen on paper.
+He drew his sword and dragged its point across the boards, from one wall to the other, along the chalk mark he had made first. He did not hurry. The steel made a long dry scrape, like a pen on paper.
 
 When he stood up, the line was as straight as a rule.
 

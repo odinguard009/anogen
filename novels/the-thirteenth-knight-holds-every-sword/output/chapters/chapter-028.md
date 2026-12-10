@@ -1,479 +1,151 @@
-# Chapter 28: Wrong Line
+# Chapter 28: Gray Coat
 
-The veinline north left at dawn on the first morning of the holiday. Term was over, and Eden was going home.
+The veinline north left the capital at six in the morning, when the platform was still wet and the sky over the river was the color of old dishwater.
 
-Eden took a seat by the window with his bag at his feet and his coat collar up. The car smelled of wet wool and old iron. A conductor checked his ticket, stamped it, and moved on without looking at his face.
+Eden had a ticket for the second car. The ticket was stamped with a date and a seat number, and nothing else, which was exactly how he liked it. He had a small case, a school coat, and a black notebook in his inside pocket with the sealed copy board pressed flat between its pages. He had told Ysolde he would be home for the holiday, and she had looked at him over her folder for some time before she signed the leave. He had told Lysette nothing, which she had noticed, and written down in her own black book before he reached the stairs, in the small neat hand that meant she was worried and would not say so.
 
-Good.
+The train pulled out with a long sigh of steam. Eden watched the platform slide away and then turned his face to the window, where the city gave way to gray fields and bare hedges.
 
-The city slid away in strips of wall and smoke. Then fields. Then frost on bare hedges.
+He did not look for the man in the gray coat, not yet. He had a feeling that when he did look, the man would already be looking back. He had seen him already.
 
-Eden watched the glass.
+For the first hour the train ran through flat fields under a low sky. Eden thought about Ysolde's words in the office, *you will not see another one alone*, and about Vesk's shadow at the boathouse wall. He thought about the chalk line and the gray dust on the boards, and the copy board in his coat, and the sealed envelope in Ysolde's drawer, and he could not make them lie down in any order that made sense. He thought about the three empty seats, and the leave forms, and the boy with the upside-down book who waved back at strangers.
 
-On the second stop, a man in a gray coat got on.
+None of it made a neat shape yet. It was like a register with the columns printed and the numbers still missing.
 
-He did not look at Eden.
+He took out the copy board and turned it over in his fingers. The bevel on its edge was the same as the stamp on Master Hemsley's dead slip. Somebody had cut it carefully, and then used it many times, and then left it hanging in a lantern frame above a boat-store where children were kept in the dark.
 
-He sat two rows back on the other side.
+Eden put it back between the pages of his notebook and closed the cover. Across the aisle, the farmer woke with a snort, looked at the sky, and went back to sleep.
 
-That was all.
+The gray coat had been on the platform before Eden arrived. He stood near the ticket hall with a newspaper folded under one arm and did not read it. He was not tall. He had a soft face and a hat pulled low, and when Eden passed him, the man's eyes went to Eden's case and then to his hands, the way the sergeant's had gone at the boathouse.
 
-Eden kept his eyes on the window.
-
-He watched the man's reflection instead.
-
-Gray coat. Plain cap. No bag. Hands empty.
-
-A traveler with no luggage was a strange thing.
-
-At the third stop, the gray coat was still there.
-
-He did not get off. He did not buy food from the boy walking the aisle. He did not sleep.
-
-At the fourth, he moved one row closer when a woman with baskets took his old seat.
-
-The move was smooth. Casual.
-
-Badly casual.
-
-Eden read the station names as they passed.
-
-He did not turn around.
-
-His left hand rested on his knee. The stiffness in the fingers was still there from the cold morning. He curled them once under the cloth and made them work.
-
-The gray coat had the same color and the same habit of never looking directly as the man who had waited outside the boat-store.
-
-Maybe not the same man.
-
-Maybe did not matter.
-
-The line bent north toward Halewick junction. The wheels rattled over a crossing and settled again.
-
-Eden let his shoulder rest against the window and breathed slow.
-
-He could get off at Halewick.
-
-Everyone changed at Halewick.
-
-That was the point.
-
-He watched the reflection in the glass.
-
-The gray coat looked down at his own hands.
-
-Then up.
-
-Then at the back of Eden's head.
-
-Eden kept his face still.
-
-He counted stations.
-
-Two more.
-
-The train slowed for a farm crossing. A boy on the road waved at the train car. Nobody waved back.
-
-The gray coat shifted in his seat.
-
-Eden shifted too, only a little, like a tired student settling in.
-
-One more station.
-
-Halewick came into view as a low roofline and a line of smoke.
-
-The junction station was crowded with Saturday travelers, porters, and boys carrying boxes too big for them. Steam hung under the roof. Voices bounced off the boards.
-
-Eden stepped down with the crowd.
-
-He let two men pass in front of him. He let a woman with a child pass on his left. He made himself into another body in the flow.
-
-He did not hurry.
-
-He walked to the board, read it once, and turned toward the west line as if that was where he had always meant to go.
-
-The gray coat came off the train behind him.
-
-Eden felt him before he saw him.
-
-He stopped at a tea stall and counted coins he did not need to count.
-
-Copper. Copper. Silver. Copper.
-
-The stall woman asked if he wanted tea.
-
-He shook his head.
-
-The gray coat passed close on his left.
-
-Close enough to smell smoke on his coat.
-
-Close enough for Eden to see the worn seam at his cuff.
-
-The man bought no tea.
-
-He drifted toward the west line gate.
-
-Eden waited.
-
-A bell rang for the west line.
-
-The gray coat looked at the board, looked at the gate, and stepped through with three other passengers.
-
-He did not look back.
-
-He did not need to.
-
-He thought Eden was in front of him.
-
-Eden picked up his bag.
-
-He walked the other way.
-
-The north line was on the far platform, smaller and quieter. The sign was half-faded. A porter yawned beside it.
-
-Eden showed his ticket.
-
-The porter waved him through.
-
-He boarded.
-
-He took a seat on the side away from the platform.
-
-The train pulled out.
-
-Through the window he saw the west line still at its gate.
-
-The gray coat stood in the doorway of that car, looking down at the platform.
-
-Looking for a boy who was no longer there.
-
-A porter spoke to him.
-
-The gray coat stepped down and turned in a slow circle.
-
-Too late.
-
-The west line bell rang again.
-
-The man got back on the wrong train.
-
-The trains moved in opposite directions.
-
-The gray coat got smaller.
-
-Then he was gone.
-
-Eden sat back.
-
-His hand stayed on his bag until the junction disappeared behind winter fields.
-
-He did not feel clever.
-
-He felt tired.
-
-He had changed trains and bought himself distance.
-
-That was all.
-
-Distance was not safety.
-
-It was just room to breathe.
-
-At the next stop, the seat across from him was empty.
-
-A folded card lay on the floor under it. The gray coat had passed that seat once, at the fourth stop, with one hand low.
-
-Eden looked down the car.
-
-No gray coat.
-
-No one watching.
-
-He bent and picked the card up.
-
-It was a Ball guest card.
-
-Thick paper. Silver edge. The kind of thing that should have been taken back at the door.
-
-A Year 5 name had been crossed out in black ink.
-
-The line was hard enough to tear the paper.
-
-Under the name, smaller, someone had written a table number.
-
-Eden turned the card over.
-
-Blank.
-
-He held it up to the light from the window.
-
-Still blank.
-
-That did not make it harmless.
-
-He thought of the committee copy. The Ball list that had moved in clean paper before the Ball had moved in blood.
-
-A crossed-out name could mean a guest removed.
-
-It could also mean a place made empty on purpose.
-
-He took out his pencil.
-
-On the margin he wrote the hour.
-
-09:17.
-
-He put the card in the inside pocket of his coat and kept his hand there for a while.
-
-The paper sat against his chest like a cold coin.
-
-The train carried him north.
-
-Fields gave way to woods. Woods gave way to bare hills.
-
-Eden took the card out once and looked at it again.
-
-The crossed-out name was still crossed out.
-
-The black ink had not changed its mind.
-
-He put the card away.
-
-He watched every station.
-
-No gray coat got on.
-
-When a conductor passed through, Eden asked for the next change and made himself sound bored.
-
-The conductor told him.
-
-Eden thanked him and looked back out the window.
-
-Only when the hills turned familiar did he let his shoulders drop a little.
-
-Not all the way.
-
-Just enough to breathe.
+Ione had said a man in a gray coat had spoken in the yard. Tomas had said it was the same color as the coat on the infirmary chair. Eden did not think either of them was wrong.
 
 * * *
 
-The gate at the Silverfell estate, his home, looked the same.
+He changed trains at Halewick junction, a wind-battered station with one long platform and a cafe that sold weak tea.
 
-Old stone. Iron bars. The road from the station rising up through bare trees.
+The gray coat changed too.
 
-Eden stepped down from the hired car and shouldered his bag.
+Eden saw him come down the steps from the north car, hat low, paper under his arm. The man went into the cafe and came out again with a cup he did not drink. He stood on the platform and waited. When the southbound train arrived, the gray coat stepped toward it.
 
-The driver touched his cap and turned the car around.
+Eden walked the other way.
 
-No escort had met him at the station.
+He went to the far end of the platform, where the northbound line for the house called Silverfell ran through a cutting between two stone walls. He stood behind a pillar with his case at his feet, the way a student stands when he has been told to wait and has decided to wait badly, and he watched.
 
-He had asked for none.
+The gray coat boarded the southbound train. The doors closed. The train pulled out, slowly, back the way they had come.
 
-No roadblock on the way up. No men waiting in the trees. Just cold road and the sound of the car wheels behind him.
+Then the gray coat's head turned, just once, toward the north platform. He had seen Eden go. He had not been fast enough to stop it.
 
-He had watched the trees anyway.
+Eden waited until the southbound train was out of sight.
 
-Old habit.
+The northbound train came in with a squeal of brakes. He boarded it and sat down at a window. He did not look back.
 
-New reason.
+* * *
 
-The guard at the gate saw him and straightened.
+The car was almost empty. A farmer slept against his sack of turnips. A woman knitted something gray and long, click by click, and never once looked up. In the seat beside Eden's bag, somebody had left a folded newspaper.
 
-"Eden," he said.
+He picked it up. It was the paper, the same as the one the reporter had carried at the school gate.
 
-Eden nodded.
+He did not read the front page.
 
-The guard had seen him grow up. He opened the gate anyway.
+He turned to the back, where the small notices were printed in tiny type. Under a column of lost dogs and lost rings, somebody had made a neat pencil mark beside one line.
 
-The iron bars moved with a low groan.
+It was a list of Ball guests. Not the full list, only the names of the students who had been sent home early, with their train times beside them. The mark was beside the name of a Year 5 boy from the east wing.
 
-Eden walked through alone.
+Eden looked at the name for a while.
 
-The yard inside smelled of cold stone and woodsmoke. A groom crossed with a bucket. Someone had left practice spears by the wall in a crooked row.
+Then he saw the card.
 
-A dog barked once from the stable and then lost interest.
+It had slid out from the back of the paper and lay half-hidden on the seat. It was a Ball guest card, cream-colored, with a gold border and a number in the corner. Someone had written a name across it in ink, very neatly, and then drawn a single line through the name.
 
-Home.
+The name was the same boy's.
 
-Eden had not known how tight his shoulders were until he saw it.
+Eden picked up the card and turned it over. On the back, in faint pencil, someone had written an hour. Half past nine. And beside it, very small, one word: *Silverfell*.
 
-He stood there for one breath and let the place be what it was.
+He put the card inside his notebook, next to the copy board, and wrote the hour in the margin in his own small square letters.
 
-Stone. Smoke. Winter light on old walls.
+The gray coat had dropped it. Or had meant to.
 
-No bells. No crowd. No glass roof.
+* * *
 
-Just the yard.
+The station at the stop called Silverfell was a single room with a brass bell and a stove, and a bench worn smooth by a century of waiting. The stationmaster had been there thirty years, and he touched his cap to Eden without asking his name.
 
-The front door opened before he reached it.
+"Your car is waiting, young sir," he said. "The gate's been open since noon."
 
-Eden knew Duke Aldous at once, the man who had raised him here. The Duke stood there in house clothes and boots, as if he had been on his way out and changed his mind.
+Outside, the road ran up between tall black trees toward a stone gate with two iron lions on its pillars. Beyond the gate lay the long gravel drive, and the house at the top of it, with its lit windows and its gray slate roof.
 
-He looked Eden up and down.
+Eden walked up the road alone. The car followed at a distance, its headlamps dim in the afternoon light.
 
-Then he looked past him.
+At the gate, a man stood waiting.
 
-At the road.
+He was old, and very upright, in a long dark coat that had been cut for someone else a long time ago. His hair was white and cropped close. In one hand he held a walking stick. In the other, a small silver bell, which he did not ring.
 
-At the empty trees.
+"Did anyone follow you?" he asked.
 
-At the gate.
+Eden stopped on the gravel.
 
-"Did anyone follow you?" the Duke asked.
+The old man's voice was quiet and dry, and it carried in the cold air like a sound from another room.
 
-Eden stopped on the step.
+"A man in a gray coat," said Eden. "On the veinline. I lost him at Halewick."
 
-"No," he said.
+"Did he see you go?"
 
-The Duke held his eyes for one more moment.
+"Yes."
 
-Then he nodded.
+The old man nodded slowly. He did not look surprised. He looked, if anything, very tired.
 
-Behind him, a new brass bell hung beside the front door.
+"Then he will be back," the old man said. "They always come back. It is the thing they are best at." He turned and began to walk up the drive, leaning a little on his stick. "Come along, boy. Tobin has lit the fire in the small room. You will want your tea before you tell me the rest."
 
-It was polished too bright for the old stone around it.
+Eden followed.
 
-Eden looked at it.
+Behind them the car's engine idled at the gate and then turned around, slowly, and went back down the road the way they had come.
 
-The Duke followed his look.
+At the top of the drive, the old man stopped beside the front door and looked back at the gate.
 
-"I bought a bell," he said.
+"Did you bring the card?" he asked, without turning.
 
-"I can see that."
+"Yes."
 
-"For guests."
+"Good." The old man's shoulders moved, just slightly, as if he had been holding something heavy and had put it down. "Show me."
 
-Eden looked at the empty road.
+Eden took the card from his notebook and held it out. The old man took it and read the single line through the name, and then turned it over and read the hour in pencil, and then he looked at the word *Silverfell* for a while, and his face did not change at all.
 
-"What guests?"
+He gave the card back.
 
-The Duke picked up the little hammer and rang the bell once, hard.
+"Keep that," he said. "It is the first honest thing anyone has sent me this year."
 
-The sound jumped through the yard.
+They went into the small room at the side of the house, where a fire had been burning since noon. A kettle hummed on the hob. Tobin came in with an armful of split logs, his coat dusted with bark, and stopped when he saw Eden.
 
-No one came.
+"Young sir," said Tobin, quietly, and then, after a look at the old man's face, he did not say anything else. He put the logs in the basket, poked the fire, and left.
 
-The Duke nodded, satisfied.
+The old man sat down in the chair nearest the flames. He did not take off his coat. He held his cup of tea in both hands and looked into it.
 
-"Exactly," he said.
+"Tell me about the chandelier," he said.
 
-Eden stared at him.
+Eden told him. The lanterns going out at the eleventh bell. The chain swinging toward the girl in red. Felix and the panther, and the rifle cutting the link. The shaft and the hatch, and Ashen with the rope, and the name called across the dark.
 
-The Duke's face stayed serious for half a breath.
+The old man listened without moving. When Eden came to the name, the cup in his hands trembled once, and then was still.
 
-Then he laughed.
+"Thornmere," he said softly. "Yes. They would say that. It is the name they use for the ones they want to frighten."
 
-It was a loud, warm sound. It hit the cold yard and made the groom look over.
+"Do you know why?"
 
-When the Duke laughed, his shoulder moved and the axe on the rack behind him shifted.
+"I know why they want you," said the old man. "Whether you should know is another question, and I am too old to answer it tonight."
 
-The bell rang once.
+He set the cup on the table between them.
 
-A small accidental ring.
+"You did well with the lance," he said. "The wings. The old pattern. You kept your guard low and let the blade come to you." He looked up, and his eyes were gray and very clear. "Who taught you that?"
 
-Eden looked at the axe.
+"A man in the dream," said Eden.
 
-There was a coin-sized dent in the metal near the handle.
+The old man's mouth moved, not quite a smile.
 
-He knew that dent.
+"Then the dream is more useful than most of my teachers," he said. "Drink your tea. The train was cold, and the road is colder, and you have a long week ahead of you before the school opens its doors again."
 
-He knew Garr's work. Years ago the man had made a bad strike, a worse excuse, and a story the Duke still told when he wanted to embarrass his own guards.
+Eden drank his tea slowly, one swallow at a time. It was hot and sweet, and it tasted like a house that had been kept warm for a while.
 
-The Duke saw where he was looking.
+Then he pushed open the great front door, and warm light came out across the gravel, and the cold shadows of the black trees stayed where they were.
 
-"Garr says it gives the axe character," he said.
+Above them, the house settled with a soft creak of timber. Somewhere in the far wing a clock began to strike the hour, and the old man, halfway through the next sip of his tea, stopped and counted the strokes with his lips.
 
-"Garr hit a post."
-
-"Character," the Duke repeated.
-
-He stepped back and pulled the door wider.
-
-"Come in before you freeze."
-
-Eden went inside.
-
-The hall was warm. The old banners hung above the stair. The house smelled of bread and smoke.
-
-It should have felt safe.
-
-It almost did.
-
-The Duke took Eden's bag from his shoulder and set it by the wall.
-
-He did it without asking, the way he had when Eden was smaller and came home with scraped knees and bad excuses.
-
-Some things did not change.
-
-The fire in the hall hearth had burned down to a steady red.
-
-A maid looked in from the side passage, saw Eden, and smiled before she remembered to bow.
-
-Eden nodded back.
-
-The Duke pointed him toward the table.
-
-"Sit," he said. "If you fall over, I am not carrying you."
-
-"You could try," Eden said.
-
-The Duke gave him a look across the hall.
-
-"Any trouble?" he asked.
-
-Eden thought of the gray coat.
-
-The crossed-out name.
-
-The hour written in his own hand.
-
-He thought of the witness in the police file.
-
-"Some," he said.
-
-The Duke nodded once.
-
-He did not push.
-
-He never pushed first. He let the room settle. He let people put their own words in order.
-
-"Eat first," he said. "Then tell me."
-
-Eden nodded.
-
-His stomach answered before he did.
-
-The Duke heard it and smiled, smaller this time.
-
-"Eat," he said again.
-
-The maid brought bread, soup, and a plate of sliced meat.
-
-Eden sat. The chair felt too big and too familiar.
-
-He wrapped his hands around the bowl first.
-
-Heat moved into his fingers slowly.
-
-The Duke sat across from him and did not speak for a while.
-
-He just watched Eden eat.
-
-Not in a hard way.
-
-In the way of someone counting what the road had taken.
-
-Eden ate until the worst edge of hunger was gone.
-
-The soup tasted of salt and onion. The bread was still warm.
-
-He had not known how much he had missed warm bread until that bite.
-
-Only then did he feel how tired he really was.
-
-The house was warm. The door was shut.
-
-Behind them, the bright new bell hung by the door, quiet now.
-
-The road outside stayed empty in the winter dark, and for tonight that was enough.
+Eden sat very still and listened to the house. Outside, the wind moved through the black trees, and the lions on the gate posts stood as they had always stood, watching the road in both directions. It was quiet, and warm, and it did not ask him anything at all, which was more than the school had done in a month.

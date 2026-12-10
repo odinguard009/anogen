@@ -134,7 +134,7 @@ Felix was already moving.
 
 He did not raise his voice. He stepped sideways, one hand on the rifle, and gave a single low word that Eden did not catch. The shadow at Felix's feet rose up off the boards like smoke.
 
-The shadow called **[Nera]** was not a whole animal. Not yet. It was a dark shape with a glint of green eyes, pressed low against Felix's ankles, with a hiss in the air.
+The shadow called **[Murk]** was not a whole animal. Not yet. It was a dark shape with a glint of green eyes, pressed low against Felix's ankles, with a hiss in the air.
 
 The clerk froze.
 

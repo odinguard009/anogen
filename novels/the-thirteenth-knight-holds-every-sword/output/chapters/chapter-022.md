@@ -72,7 +72,7 @@ Eden did not wait for the bolt. He dropped to one knee, planted the lance point 
 
 "**[Cold Gust]**."
 
-The cold came out of the lance in a single hard breath. It was not a wind that blew, but a weight that pressed. The water on the floor turned to a thin white skin in one heartbeat. The crossbow bolt flew wide and struck the stone wall. The four men slid and fell, arms out, and stayed on the frozen floor.
+The cold ran out behind the lance point in a thin line, through the narrow gap. It was not a wind that blew, but a weight that pressed. The water on the floor turned to a thin white skin in one heartbeat. The crossbow bolt flew wide and struck the stone wall. The four men slid and fell, arms out, and stayed on the frozen floor.
 
 The one with the crossbow was still on his feet. He pulled another bolt from his belt and tried to fit it into the groove.
 
@@ -146,7 +146,7 @@ The second man stopped dead, as if he had walked into a wall. His breath went ou
 
 The shadow in the officer room went still.
 
-The man with the papers stood very still too, his knife still in his hand, his face white. Eden spoke the man's name, quietly, across the room. It was the plain use of **[Name Answer]**, the power that makes a person answer what he has been asked, and the man answered before he could stop himself.
+The man with the papers stood very still too, his knife still in his hand, his face white. Eden tapped the ring on his lance. From thirteen shadows along the wall, a voice answered, the **[Name Answer]** of Gorrath's shield, and the man with the papers gave his name before he could stop himself.
 
 "Drop it," Vesk said, in his own voice, which came from behind Eden's shoulder.
 

@@ -1,15 +1,18 @@
 # Chapter 4: Paper Slips
 
-The stationery room smelled of ink and dry paper.
-It was Wednesday morning, the fourth of November, and the rain from the night before still hung in the yard air outside the window.
-Eden stood by the long table with a stack of Lantern Night slips in his hands.
-Lysette sat at the end of the table with the register open.
-Felix leaned on a shelf and watched the door as if it might bring food.
+The Committee stationery room smelled of ink and dry paper.
 
-The stationery room was the Committee's own, small and warm.
-Lysette had pulled Eden and Felix in before class to help with Lantern Night papers.
-Boxes of paper sat on the shelves up to the ceiling.
-A brass lamp burned over the table, though gray morning light came through the window.
+It was a small room with shelves up to the ceiling and one long table in the middle. Gray morning light came through the window and lay across stacks of lantern slips. Lysette sat at the end of the table with the register open. Felix stood by the door as if he had been assigned to guard bread.
+
+Eden stood by the table with a stack of slips in his hands and wanted one simple thing.
+
+Do not stand out.
+
+Two nights ago he had killed a Veil in the Solmarch exchange and walked out before dawn. Nobody in this room knew that. Nobody should.
+
+So today he was just a boy carrying paper.
+
+That was harder than it sounded when Seraphine, a Year 5 student, was in a room.
 
 "Count them," Lysette said.
 
@@ -17,8 +20,7 @@ Eden looked down at the stack. "How many?"
 
 "All of them," she said. "Then count them again."
 
-Felix took a slip from the top of the pile.
-He turned it over and wrote a number on the back.
+Felix took a slip from the top of the pile and turned it over.
 
 "What is that?" Lysette asked.
 
@@ -26,15 +28,17 @@ He turned it over and wrote a number on the back.
 
 Lysette's pencil stopped. "A price for what?"
 
-"The lanterns," Felix said. "I am running a book on which one sinks first."
+"The lanterns." Felix wrote a number on the back. "I am running a book on which one sinks first."
 
-Eden set his stack down and counted the corners. Fourteen slips.
+Eden counted the corners of his stack while they talked. Fourteen slips. Fourteen lanterns. One per pair.
 
-Lysette stood, walked around the table, and took the paper from Felix's hand.
-She read the numbers on the back.
-Her face did not change.
+He wanted the count to stay boring.
 
-"Three to one on the pair from Year 3," she read. "Two to one on the pair with the bad rope."
+Felix made boring difficult.
+
+Lysette stood, walked around the table, and took the paper from his hand. She read the numbers.
+
+"Three to one on the pair from Year 3," she said. "Two to one on the pair with the bad rope."
 
 Felix waited.
 
@@ -45,10 +49,10 @@ Felix looked at Eden. "She kept it."
 "She did," Eden said.
 
 The door opened before Felix could answer.
-Eden knew Seraphine Aurenmark, of the Crown Aurenmark house, by sight from the Year 5 halls, though she had never spoken to him much before.
-She came in with two more boxes in her arms.
-She wore her academy coat open, and a red hatbox hung from one hand by its ribbon.
-Her pale-gold hair, tied back with a red ribbon, was still damp from the rain.
+
+Seraphine came in with two more boxes in her arms. Eden knew Seraphine Aurenmark of the Crown Aurenmark house by sight: pale-gold hair tied back by a red ribbon and a smile that made rooms look at her.
+
+A red hatbox hung from one hand by its ribbon.
 
 "Morning, everyone," she said. "I brought more paper. And I brought him."
 
@@ -56,7 +60,7 @@ She looked at Eden when she said it.
 
 Felix blinked. "Brought who?"
 
-"Eden," Seraphine said. She said it the easy way people said an old name. "We are old friends. He can carry the heavy box."
+"Eden," Seraphine said, easy as an old habit. "We are old friends. He can carry the heavy box."
 
 She put the top box into Eden's arms before he moved.
 
@@ -66,316 +70,306 @@ Eden took it. The box was heavier than it looked.
 
 "I know," Seraphine said. "That is why I gave it to you."
 
-Lysette watched this from the end of the table.
-She did not write anything down.
-Her pencil stayed still above the register.
+Lysette watched from the end of the table.
+
+She did not write anything down. Her pencil stayed still above the register.
+
+That was worse than writing.
+
+Eden could feel her counting him the way she counted slips.
 
 Felix leaned toward Eden and spoke behind his hand. "Old friends?"
 
 Eden shifted the box. "She says so."
 
-"That is not an answer," Felix said.
+"That is the only one I have," Eden said.
 
-"It is the one I have," Eden said.
+Seraphine smiled as if that helped.
 
-Seraphine dropped into the chair beside Felix and pulled the stack of slips toward her.
-"Fourteen pairs," she said. "Fourteen lanterns. One wire over the lake. It will be very pretty, and at least one will go the wrong way."
+It did not.
 
-"There are no boats," Lysette said. "The lanterns run on the wire."
+Eden wanted to ask why she was doing this. He also wanted to keep his mouth shut and survive the morning.
 
-"Someone will still find a boat," Seraphine said. "Last year a boy rowed out to catch his lantern and fell in."
+He chose the second plan.
 
-Felix looked up. "Did he save it?"
+"Put it there," Lysette said, pointing at the shelf beside the table. "Carefully. Those are lantern order slips."
 
-"No," Seraphine said. "The lake won."
+Eden turned toward the shelf.
 
-Lysette did not smile. "The lanterns are paper. Each pair sends one across the lake on the wire before the dance. That is all."
+The shelf was packed too tight. One box near the top had been pushed in crooked, and its corner stuck out over his shoulder.
 
-"And the register?" Seraphine asked.
+He saw it move.
 
-"The register records who came," Lysette said. "Nothing else."
+He did not think first. He just stepped in, lifted one hand, and caught the box before it fell on Seraphine's head.
 
-Seraphine smiled at Eden as if this was a joke they both knew.
-Eden looked at the box in his arms.
+The box hit his palm with a dull thump.
 
-Lysette cleared her throat. "The slips."
+Paper slid inside it but did not spill.
 
-They worked through the count.
-Lysette read each name from the register.
-Seraphine checked the slip.
-Eden moved the counted slips into a neat pile.
-Felix watched the pile and said nothing useful.
+Seraphine looked up at him, surprised. "Oh."
 
-"Why fourteen?" Felix asked.
+Eden slid the box back into place and pushed the crooked corner in.
 
-"Fourteen pairs," Lysette said. "One slip for each pair."
+"Careful," he said.
 
-"And each pair gets a lantern," Seraphine said. "They send them across the academy lake on the wire before the Ball. It is meant to be sweet."
+Felix let out a low whistle. "I would have let it hit me. Free excuse to lie down."
 
-Felix picked up a slip and held it to the light. "It is meant to be wet."
+"You would have cried," Seraphine said.
 
-"Do not hold it like that," Lysette said. "You will bend it."
+"I would have cried with style."
 
-Felix put it down. "I was testing the paper."
+Lysette was not looking at the box.
 
-"You were playing with it," Lysette said.
+She was looking at Eden.
 
-The room settled into the sound of paper and pencil.
+He knew that look. It was the same one she used on wrong numbers.
 
-Lysette turned a page in the register.
-She stopped.
+"You were slow with the joke," she said.
 
-Eden saw her finger hold the line.
+Eden kept his face plain. "Was I?"
 
-"Year 5," Lysette said.
+"And fast with the box."
 
-Seraphine leaned over. "What about it?"
+He picked up the next stack of slips from the table because paper was safer than this conversation.
 
-Lysette read the names under her breath, then read them again.
-She touched the margin with the point of her pencil.
+"Boxes fall," he said.
 
-"Three seats empty," she said.
+It was true. It was also not the whole truth.
 
-Felix looked up. "Empty where?"
+He had moved before he thought because danger had a sound. A chair leg, a wire, a falling box. His body noticed first.
 
-"Here," Lysette said. "In class. In the dorm roll. In the meal count." She turned the register so they could see the marks. "Three names. The school office wrote the same note for each one."
+That was useful in the dark.
 
-Eden looked at the note beside the names.
-The handwriting was neat and office-clean.
-Family leave.
+It was bad in a stationery room.
 
-"The office filed them Monday," Lysette said. "The register only reached this page today."
+Lysette's eyes stayed on him for one more second.
 
-"All three?" Seraphine asked.
+Then she looked down at the register.
 
-"All three," Lysette said. "On the same day."
-
-Felix scratched his neck. "Maybe they all got sick."
-
-"Then the office would write sick," Lysette said. "This says family leave."
-
-Eden said nothing.
-The call list from the exchange came back to him, the neat names and the one circled twice.
-He kept his face still.
-
-Seraphine tapped one slip against the table. "Families do things at the same time."
-
-"Three families," Lysette said. "One day. All on leave." Her voice stayed flat. "I have never believed in coincidence."
-
-The words sat on the table with the paper.
-
-Felix opened his mouth and closed it again.
-
-The count needed more slips, so Eden reached for the next box on the shelf behind him.
-It was too close to the edge.
-When his fingers touched it, the box slid forward.
-
-It tipped.
-
-Eden moved before the thought finished.
-He caught the box with one hand and pulled it back against the shelf.
-The slips inside jumped once and settled.
-
-The room went quiet.
-
-Seraphine's chair creaked. She had half risen, late.
-Felix was still leaning on the shelf where he had been.
-
-Lysette looked at Eden's hand on the box.
-Then she looked at his face.
-
-"You were not looking," she said.
-
-"I was," Eden said.
-
-"Not at the shelf," she said.
-
-Eden put the box down carefully. "It was falling."
-
-Lysette held his eyes for one breath.
-She had seen it. The slow way he answered a joke. The fast way his hand moved when something dropped.
-
-She wrote something in the margin of the register.
-Eden could not read it from where he stood.
-
-"Put the counted slips in the blue box," she said.
-
-"Yes," Eden said.
+"Back to work," she said.
 
 * * *
 
-The arms yard was behind the west hall.
-It was still Wednesday, a little after the third bell, and the stone yard was damp from the morning rain.
-A row of practice posts stood along the wall.
-Students in plain training coats waited in lines for weapon check while their arms teacher walked the yard with his one hand behind his back.
-Eden knew Okoru from arms class. He taught the Year 5 lines and he missed nothing.
+By noon the table was covered in sorted piles.
 
-He was a big man with cropped black hair, dark skin and a calm, square face.
-His left sleeve was empty and pinned flat to a plain coat with a brass mark at the collar.
-On his right gauntlet, three bear-claw lines had been cut into the metal.
-He did not look at the lines when he moved.
+Fourteen lantern slips for the academy lake. One per pair. Lysette checked each slip against the register while Eden moved boxes and Felix made himself useful in the loudest way possible.
 
-Eden stood with Felix near the back line.
-Lysette stood two rows ahead with the other Committee students.
-Seraphine was beside Rowan, talking with her hands.
+Seraphine sat on the edge of a chair and read names over Lysette's shoulder.
 
-Rowan lifted his shield and turned it so the yard light hit the glass.
-The shield was clear and thick, with a gold band set into the rim.
-He held a short sword in his other hand.
+"You should let me row on the lake," Seraphine said. "I look very good in boats."
 
-"**[Sunward]**," Rowan said, pleased with the name.
+"You look very good in trouble," Felix said.
+
+"That too."
+
+She swung one foot and looked at Eden.
+
+"You can row too," she said. "If you fall in, I will point at you."
+
+"That is comfort," Eden said.
+
+"It is attention," Seraphine said. "People pay for that."
+
+Lysette made a small sound that might have been a cough.
+
+Eden went back to the box in front of him.
+
+He liked paper. Paper stayed where you put it. People did not.
+
+Felix picked up a slip and sniffed it. "This one smells like trouble."
+
+"It smells like ink," Lysette said.
+
+"Same thing."
+
+Lysette turned a page in the register.
+
+Her pencil stopped.
+
+Eden saw it because he was watching her hands, not because he meant to.
+
+"Three seats," Lysette said.
+
+Seraphine leaned closer. "Three what?"
+
+"Three empty seats in Year 5," Lysette said. She tapped the page once. "Marked family leave. Same day. Same office hand."
+
+Eden set a box down.
+
+The missing students.
+
+He kept his face still and his voice easy.
+
+"Family leave is normal," he said.
+
+"Three families on one day is not," Lysette said.
+
+Felix frowned. "Maybe they all got sick of us."
+
+"Then the office would write sick," Lysette said. "It wrote leave."
+
+She looked at the names again.
+
+Eden did not lean in. He wanted to. He made himself wait.
+
+"Who signed it?" he asked.
+
+Lysette turned the register so he could see the line, not the whole page.
+
+School office hand. Neat. Clean. No name.
+
+That was useful. It was also bad.
+
+A neat line could hide a lot.
+
+Eden thought of the call list from the exchange. Eleven names. Rowan circled twice. Three still out.
+
+If these three seats were the same three, then the office line was not just office work.
+
+He wanted to say that.
+
+He could not say it without explaining how he knew.
+
+"Can I see the names?" he asked.
+
+Lysette's pencil tapped once on the page. "No."
+
+"That was fast."
+
+"It is a register, not a toy."
+
+Felix leaned in from the side. "I can see them if I stand on my toes."
+
+"You can stand in the hall," Lysette said.
+
+Felix stayed where he was.
+
+Eden looked at the register again when Lysette turned the page.
+
+He could not read the names from where he stood. He could read Lysette's face.
+
+She had found something she did not like.
+
+That made two of them.
+
+Eden carried the next box to the shelf and kept his face bored. Bored was safe. Bored was a kind of armor too, when he used it well.
+
+It was not much, but it was his.
+
+* * *
+
+The afternoon arms class was held in the stone yard behind the hall.
+
+The rain had stopped, but the yard was still damp and the air smelled of wet sand. Eden stood with the other Year 5 students while Master Okoru walked down the line with his hands behind his back.
+
+Okoru was a dark-skinned man with white at his temples and a thick white mustache. His long coat was clean. Brass marks sat on it in a neat row.
+
+He stopped in front of Rowan.
+
+Rowan Tallis grinned like a boy waiting to be praised for breathing.
+
+"Shield," Okoru said.
+
+Rowan lifted his left arm.
+
+A glass shield named **[Sunward]** came up from the band on his wrist and opened in a clear curve. Light slid across **[Sunward]** and broke into soft colors.
+
+"Good," Okoru said. "Blade."
+
+Rowan drew the short blade at his side. The blade was plain and clean.
+
+He looked very pleased with himself.
+
+Clara Wynn stood beside him with a short spear in both hands. She watched Rowan's shield the way some people watched weather.
+
+"Put the light away before you blind the birds," she said.
+
+"I'm giving them hope," Rowan said.
+
+"You are giving them a headache."
+
+Eden almost smiled.
+
+For a moment the yard felt normal. A shield. A spear. A dumb joke. Wet stone under boots.
+
+He wanted more mornings like this.
+
+The problem was that normal mornings did not come with names circled on dead people's lists.
+
+Seraphine stepped forward when Okoru called her.
+
+She set the red hatbox on the bench, untied the ribbon, and lifted a bright red umbrella out with both hands.
+
+"Liss," she said, as if the red umbrella needed a name.
+
+**[Liss]**.
+
+She opened it once. The red cloth snapped wide, clean and sharp, then folded back down when she turned her wrist.
+
+It looked like a joke until you remembered she could hit people with it.
+
+Okoru gave her a small nod.
+
+"Control," he said.
+
+"I always have control," Seraphine said.
+
+Felix, behind Eden, coughed into his hand. It sounded like a laugh.
+
+Okoru's eyes moved to him.
+
+Felix stood very straight.
 
 "Again," Okoru said.
 
-Rowan planted his feet. "Ready."
+Seraphine opened and closed Liss twice more, quick and neat. The red cloth flashed and vanished.
 
-A training ball came off the post on a rope.
-Rowan caught it on the glass shield.
-The shield rang once, bright and clean.
+Eden watched her hands. Smooth. Practiced. No wasted movement.
 
-"Good," Okoru said. "Hold it up. Do not hide behind it."
+Different kind of weapon from Rowan's, but the same lesson.
 
-Rowan grinned. "I was not hiding."
+People here carried dangerous things and called them school equipment.
 
-"You were hiding a little," Clara said from the side line.
+Lysette stood at the edge of the yard with her black notebook under her arm. The red band on her sleeve was bright against the gray stone. Two short black guns sat at her belt, worn smooth at the grips, one with a small notch near the handle.
 
-She sat on the bench with her coat folded beside her.
-Her hands were folded in her lap.
+**[Rill]** and **[Tesk]**, the pair she carried.
 
-Rowan lowered the shield. "It is called resting."
+She looked like she was watching the class.
 
-"It is called hiding," Clara said.
+Eden knew she was watching him.
 
-Felix leaned close to Eden. "If that shield breaks, I am writing it in the book."
+Eden watched Okoru's coat as the master turned away. One brass mark near the collar caught the light. A lion's head.
 
-"The book is gone," Eden said.
+He had seen that mark before.
 
-"Then I will remember it," Felix said.
+He just had not known where to put it.
 
-Okoru pointed at Seraphine. "Aurenmark."
+That bothered him more than he wanted to admit. Little things in this place kept joining other little things.
 
-Seraphine stepped forward.
-The red hatbox sat on the bench behind her. It was where she kept the gun, and she took it everywhere.
-She bent, lifted the lid, and took out a dark red gun by the grip.
+A dead Veil. A neat office line. A brass mark.
 
-She did not hurry.
-She held it up so Okoru could see it.
+If he kept watching, maybe the shape would show itself before someone else got hurt.
 
-"**[Liss]**," Seraphine said.
+The class ended with wooden practice swings and sore shoulders. By the time Okoru dismissed them, the yard was full of noise again.
 
-The gun looked old and cared for.
-Its metal had a dull red shine in the gray light.
+Lysette found Eden by the water barrel.
 
-Okoru nodded once. "Back in the box. Guns stay boxed off the firing line."
+She had the register under her arm and the look of a person who had counted something too many times.
 
-Seraphine smiled. "I only wanted to show it."
+"Three families, one day, all on leave," she said.
 
-"You showed it," Okoru said. "Back in the box."
+She said it like she was putting stones on a table.
 
-She put the gun away and shut the lid with a soft click.
+"I have never believed in coincidence."
 
-Lysette stepped up next.
-She opened her coat and drew two short black guns from the holsters sewn under her arms.
-Their grips were washed out from use.
-One grip had a small notch cut into it.
+Eden took the cup Felix handed him and drank.
 
-"**[Rill]**," Lysette said. She lifted the left gun a little. "**[Tesk]**."
+The water was cold.
 
-She held the pair low and still, one in each hand.
-She did not point them at anyone.
+He thought of the exchange, the dead voices, and Rowan's name circled twice.
 
-Okoru looked at the notch on the left grip. "You marked it."
+He could not tell her any of that.
 
-"Yes," Lysette said. "So I know which one pulls left."
+So he gave her the only true thing he could give.
 
-"Good," Okoru said.
-
-She put the guns back.
-
-The yard went on.
-Students stepped up, showed their gear, and stepped back.
-Okoru gave short orders.
-The rope posts thumped and rang.
-
-Eden watched the line move.
-
-Seraphine looked back from the front row and lifted her hand at him.
-It was a small wave, quick and easy, as if she had done it a hundred times before.
-
-Eden looked at her hand.
-He looked at her face.
-A moment passed before he understood she meant him.
-
-He lifted his hand back.
-
-Felix nudged him. "Did you eat?"
-
-"Yes," Eden said.
-
-Felix narrowed his eyes. "What?"
-
-"Bread," Eden said.
-
-"That was yesterday's bread," Felix said.
-
-"It was still bread," Eden said.
-
-Felix looked offended for a full second.
-Then he laughed under his breath.
-
-A practice ball came loose from the post behind them.
-The rope had slipped the hook.
-It swung fast across the back line toward Felix's shoulder.
-
-Felix was still laughing.
-
-Eden caught the rope.
-He stepped in, pulled the rope down, and let the ball hit the stone at his feet.
-
-The sound was sharp.
-
-Felix stopped laughing. He looked at the ball, then at Eden.
-
-"You saw that?" Felix asked.
-
-"It was coming," Eden said.
-
-Okoru's eyes moved to them.
-He looked at the rope in Eden's hand.
-He looked at Eden's face.
-
-"Put it back," Okoru said.
-
-Eden hooked the rope on the post.
-
-"Yes," he said.
-
-Lysette had turned at the sound.
-From two rows ahead, she watched him set the rope back on the hook.
-
-She did not say anything.
-Her eyes stayed on him as the line moved again.
-
-When class ended, the students broke into groups across the wet yard.
-Rowan lifted his shield onto his shoulder and called to Clara.
-Seraphine swung the red hatbox by its ribbon and said something that made Felix groan.
-
-Lysette came to Eden with the register under her arm.
-
-"You catch things before they fall," she said.
-
-"Sometimes," Eden said.
-
-"That is not normal," she said.
-
-Eden looked at the wet stone, the rope posts, and the students crossing the yard.
-The exchange lamp came back to him, the black opening in the shadow, and the telephone that had rung with no voice.
-
-"Maybe," he said.
-
-Lysette opened the register and looked at the three marked names again.
-Her thumb pressed the page flat.
-
-"Three families, one day, all on leave," she said. "I have never believed in coincidence."
-
-Eden stood beside her in the damp yard and said nothing.
+"Neither have I," he said.

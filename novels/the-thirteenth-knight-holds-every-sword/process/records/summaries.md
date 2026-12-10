@@ -32,9 +32,8 @@ Mon 9 Nov. The east hall lantern draw. Felix sells raffle numbers. Rowan asks Cl
 hook: question | open: who sent the card; the man in the dark coat's notebook; Piers Lund absent | debts: the black card (in Lysette's notebook); the empty desk (ch 6) | knows: Lysette has the card and saw the notebook; Rowan and Clara are a pair | first-use: none
 
 ## Ch 8 - Moonlit Store
-
-Mon 9 Nov PR 112 (night). Eden and Felix search the dark lantern store for the lantern-nine slip copy and find Halvard Strent grading by moonlight with no lamps. Strent has signed three family-leave forms and a drain-seal form; he unnerves Eden by saying he signs in pencil like his mother did. A young Ashen courier clerk returns for the register; Felix pins the clerk's coat to the wall with Nera (cloth, not flesh). Eden finds a gray-stained three-claw Ashen lanyard and a lantern-nine slip on the clerk. Strent watches calmly and warns Eden about seeing patterns.
-hook: question | open: Ashen courier caught with lantern-nine slip; Strent linked by forms and knows Eden's mother's signing habit | debts: Strent's maintenance signature on drain seal (24,40); Strent avoids lamps (50,185) | knows: Eden/Felix know Ashen courier+lantern nine+Strent signatures; Strent saw capture; clerk alive for police | first-use: Nera named in action
+Mon 9 Nov, night. The lantern store behind the west stair, dark, moonlight only. Strent grades papers by moonlight and signs three family-leave forms and a drain-seal form (the head's line signed, the Crown Police line empty). Eden takes the blue slip box and finds lantern nine with a clean, too-clean stamp. A stationery clerk comes for the register; he carries a thin black blade; Felix's shadow [Nera] pins him by the coat. Strent slips out into the dark: "Wren. You sign in pencil, like your mother did." The clerk carries one slip, lantern nine, for Rowan Tallis. Felix lets him go. The clerk's lanyard is gray-stained (an Ashen courier).
+hook: threat | open: who sent the Ashen clerk; the drain seal with an empty police line; Strent's knowledge of Eden's mother | debts: the blue box, the register and the drain-seal form (taken to Ysolde) | knows: Felix saw Eden take the box; Strent heard Eden's name; the clerk saw Felix's shadow | first-use: Nera (Felix's shadow, pinning the clerk)
 
 ## Ch 9 - Sealed File
 

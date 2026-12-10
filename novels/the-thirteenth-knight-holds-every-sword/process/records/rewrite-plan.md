@@ -37,3 +37,11 @@ C. AFTER THE BATCH: update threads.md, knowledge.md, the bible and timeline only
 - Canon: Okoru is one-armed; Exa is a lance with two plated wings, never a shield; Seraphine has illusions, swaps and a red thread, no wings; the Ashen (never "Embers"); King Theodric; Duke Aldous; Lysette Hollen (arc 2 had "Lysette Ward", now in the canon_fix list).
 - Reveal guard: Eden may THINK that he is the Thirteenth Vigil and that his father is a duke; nobody may say it to him or hear him say it (input/rules/reveal-guard.json lists the exact forbidden phrases).
 - Never edit the locked style files, check_chapter.py or style-lock.sha256 without the owner's order; never weaken a check to pass a chapter.
+
+## Known traps (added 2026-12-10, after the ch 26-30 pass)
+- Thornmere: Eden's thoughts may skip a fact, but never deny it. He was born in Thornmere; the public cover is Wren, a Thornmere-born commoner ward.
+- The Duke is loud in company and grieves only alone, inside the helm. Never give him a quiet, dry voice in company. The ch 30 chapel is the one private scene.
+- Silverfell: the Argentine lake palace (glossary). Naming it is allowed; the father link stays hidden until ch 160.
+- Strent is vice-headmaster (bible), not bursar. Halvard Strent is the Tailor (reveal ch 185).
+- Bertram Quell is the butler; Greta Vos is the head maid and bakes the honey-rye bread. Keep Tobin out of the household (he is a glossary name only, not canon in the house).
+- Check the bible's look and voice entries for every character on the card before drafting.

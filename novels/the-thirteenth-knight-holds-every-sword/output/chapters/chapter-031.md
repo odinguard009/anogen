@@ -1,555 +1,167 @@
-# Chapter 31: Cold Ground
+# Chapter 31: Southern Wall
 
-The Southern Wall rose out of the winter plain like a broken tooth.
+The squad reached the Southern Wall on the fourth of January, in a supply truck with its canvas torn and its benches too low for anyone over sixteen.
 
-Eden saw it from the transport car while the road was still dirt and ice. Stone on stone. Towers cut against a white sky. Banners stiff with frost.
+Eden sat at the back with his knees up. Lysette sat across from him with her register open on her lap, and Felix sat beside her, asleep with his mouth open and his hat over his face. The plate team sat in the front, five men in gray, not talking. They had been told the posting was cover. They had not been told what for.
 
-Wall Army ground.
+The truck stopped with a jolt. The canvas lifted, and cold air came in, smelling of wet stone and oil.
 
-That mattered.
+Eden looked out.
 
-Ysolde's posting order had put their squad on this camp as cover for the Piers search. The Wall belonged to the army. The Vigil could not search it openly without turning the whole place into a question.
+The Wall rose ahead of them, a long gray line of stone and iron, higher than the school's roof and twice as thick. Its top was crenelated, and at every crenel a lantern burned, though it was not yet noon. Beyond the Wall the land fell away toward the south in long folds of pale grass, and there was nothing moving on it at all.
 
-So they were here to be boring.
-
-Boring was fine.
-
-Boring meant no one looked too long.
-
-The car stopped at the gate. A soldier checked the order, checked their faces, and waved them through.
-
-Eden stepped down into cold wind.
-
-It cut through his coat at once.
-
-The yard smelled of iron, smoke, and wet stone.
-
-Soldiers moved through it with the tired speed of people who had done this all winter.
-
-Felix pulled his coat tighter.
-
-"Lovely place," Felix said. "I can feel my teeth regretting me."
-
-Lysette said nothing. She was looking up at the wall walk, counting posts.
-
-Rowan came last, grinning at the size of it all.
-
-"Look at that," he said.
-
-"Don't," Eden said.
-
-Rowan looked anyway.
-
-He always did.
+"Out," said the driver. "Walls do not wait for cadets."
 
 * * *
 
-The posting officer gave them bunks and a schedule, then one rule before anything else.
+The order had come in an envelope with no return address, and it said only what was needed.
 
-"Choir season," he said. "You hear silence from the far side, you do not answer it. You do not lean over. You do not get clever."
+*Squad to the Southern Wall, Mon 4 Jan. Post as cover for the Piers search. The wall's ground belongs to the army, so the Vigil does not search it openly. Report to Dace, the garrison's sergeant. Do not ask him questions he has not already answered.*
 
-He said it like a man who had buried someone for getting clever.
+Lysette had read the envelope twice on the train and had said, "She means we are to look for Piers without looking for him."
 
-The room behind him was all stone and paper. A stove burned in the corner. Wet coats hung on hooks and steamed.
+"She means we are to stand in a cold place and count things," Eden had said.
 
-Lysette stepped forward and handed over Ysolde's posting order.
+"Yes," said Lysette. "That is what I said."
 
-The officer read it, stamped it, then passed it to a clerk.
+The garrison had its own barracks, its own stables, and its own way of doing things. Sergeant Dace met them at the gate. He was a short, broad man with a face like an old boot and a voice that did not rise, even when he was pleased.
 
-"Winter rotation," he said. "Wall watch. Supply runs. Stay where you're put."
+"Cadets," he said. "You are the Vigil's children. Welcome. Put your bags in the hut at the end. Do not touch the rifles in the rack. Do not stand under the crenel with the lamp, because the lamp is lit for a reason and you will not like the reason."
 
-"Yes, sir," Eden said.
+"Yes, Sergeant," said Eden.
 
-The officer looked at them a moment longer.
+"You are the one who was on the roof," said Dace, and looked at him with flat, unimpressed eyes. "Good. Then you know what it is to be shot at without warning."
 
-Cadets. Too young for this wall, old enough to be useful.
+"Yes, Sergeant."
 
-He nodded once.
-
-"Good. Boring is good."
-
-A cadet down the line lifted a hand.
-
-"Does the Choir's silence apply to jokes?"
-
-Okoru, the one-armed academy arms master posted to the Wall for the winter, looked at him. The cadets clearly knew him.
-
-"Yes," Okoru said. "So I will not hear any."
-
-The cadet put his hand down.
-
-Felix's mouth twitched.
-
-Eden kept his face still.
-
-The officer went on. Winter rotation. Watch shifts. Where to eat. Where not to stand when the wind changed.
-
-He tapped the map once for each place.
-
-No one joked after that.
-
-Past the parapet, live Hushborn moved in the white waste. The officer said it the way he said *ice*.
-
-A fact.
-
-Not a story.
-
-Eden listened.
-
-He kept his hands in his coat and made himself look like another cadet on another wall.
-
-That was the whole point of this posting.
-
-Be seen on the wall.
-
-Be useful.
-
-Be forgettable.
-
-And if the chance came, find where Piers had gone.
-
-Not as Vigil.
-
-Not openly.
-
-Just as a boy on winter rotation with his eyes open.
-
-Lysette passed him in the corridor after.
-
-She did not speak.
-
-She only touched the folded order in her sleeve once.
-
-Eden understood.
-
-The paper said one thing.
-
-They meant another.
+"Then you will not be shot at without warning here. You will be shot at with warning. It is less pleasant and it is more honest." He turned away. "Supper at six. Bring your own cup."
 
 * * *
 
-Okoru took the new cadets to the range behind the inner yard.
+The first real thing happened on the second day.
 
-The range was stone and sand. Old scars marked the walls.
+Dace took them to the practice range behind the barracks, where a row of iron frames held paper targets, and a long wooden bench held the mana-lock rifles. The rifles were heavy, dark, and cold to the touch. Each one had a small brass gauge set into its stock, a dial with a needle that moved when the rifle was charged.
 
-"Lesson," Okoru said. "Because some of you think mana is a word on a page."
+"Mana-lock," said Dace. "You know what it does?"
 
-He tapped his own chest.
+"It holds a shot," said Felix, still half asleep. "It keeps the aura from taking the ball off course."
 
-"Mana is what you have. The mana orb in you holds it. When I pull it out, that is aura."
+"It does not hold anything," said Dace. "The shot is yours. The rifle only tells the aura where to be." He lifted a rifle from the bench, checked the gauge, and handed it to Eden without looking at him. "Cadet Wren. Raise your aura."
 
-He raised his one hand.
+Eden did not move at once.
 
-Eden felt it before he saw it.
+"Raise it," said Dace. "I am not going to ask twice, and I am not going to shoot you."
 
-A pressure in the air. A weight.
+Eden closed his eyes and drew the aura up from his chest. He felt it come, warm and then cool, the way the lance had felt on the roof. It spread across his shoulders and down his arms like a cloak. He opened his eyes and the gauge needle had moved to the red.
 
-The faint haze around Okoru's shoulders thickened.
+"Good," said Dace. "Now aim at the target and fire. Do not think about the aura. Think about the paper."
 
-"Gauge," Okoru said, pointing at a brass dial on the range post. The needle jumped as the pressure rose. "It tells you how much. It does not tell you if you are stupid."
+Eden aimed. He fired.
 
-He looked at the cadet with the joke.
+The shot went wide, to the left, and struck the iron frame beside the paper with a sharp, ugly crack. A cloud of gray shot out sideways, hit a patch of Eden's aura at his hip, and slid off it like rain off a roof.
 
-"You. Rifle."
+Felix made a noise that was almost a laugh.
 
-The cadet went pale.
+"The rifle is fouled," said Dace, without emotion. "You are holding the aura too close to your body, and the ball is hitting the edge where the mana is thin. You are not wrong. You are just late. Again."
 
-"Sir?"
+They did it again. And again. By the fifth shot, the needle on the gauge had stopped jumping, and the ball flew where he looked. By the seventh, it struck the paper in the middle of the bullseye, and Dace grunted and wrote something in his book.
 
-"Mana-lock rifle," Okoru said. "Pick it up."
+"Better," he said. "Now the other thing."
 
-The cadet picked it up with both hands.
+"What other thing?"
 
-The rifle had a heavy stock and a dull crystal set above the barrel. Not pretty. Made for one job.
+Dace turned, and took a pistol from his belt. It was a short, heavy weapon, with a worn wooden grip and a notch on the left side. He raised it, aimed it at Eden's chest, and fired.
 
-Okoru stood ten paces away and kept his aura up.
+The shot was loud and quick, and the ball came straight at him.
 
-"Fire at my shoulder."
+Eden did not move. He let the aura gather, the way Dace had told him, and the ball struck the top of his left shoulder where a plate was strapped under the coat. There was a short, grinding sound, like a stone on glass. The ball skidded off the plate, bounced once against the edge of the frame behind him, and dropped into the grass.
 
-The cadet stared.
+Lysette, standing at the edge of the range with her register, let out a breath that she had not been meaning to let out.
 
-"Sir?"
+Dace lowered the pistol. He looked at the grass, at the plate, at Eden's shoulder, and then at Eden's face.
 
-"My shoulder."
+"Good," he said. "That is a slide, not a stop. You let the ball slide off the mana and onto the plate, and the plate took the rest. Do you know why that is better than a stop?"
 
-"I can hit you."
+"No, Sergeant."
 
-"That is the lesson," Okoru said.
-
-The cadet swallowed.
-
-He aimed.
-
-The rifle clicked and whined, then fired.
-
-The shot fouled.
-
-It spat light and kicked sideways into the sand, well left of Okoru's aura.
-
-The cadet flinched.
-
-Okoru did not.
-
-"Again," he said.
-
-The cadet fired.
-
-The second shot struck the edge of the aura and broke apart into sparks.
-
-"Again."
-
-The third shot never reached him at all.
-
-Okoru lowered the aura.
-
-"Now pistol," he said.
-
-A soldier tossed the cadet a plain pistol.
-
-The cadet looked sick.
-
-Okoru tapped the plate at his own shoulder.
-
-"Ward-plate," he said. "It holds a ward. It does not make you brave."
-
-He nodded.
-
-The cadet fired.
-
-The pistol ball hit the Ward-plate shoulder and slid off with a scream of metal.
-
-It fell into the sand.
-
-Okoru looked at the cadet.
-
-"Still alive," he said. "Both of us. Good."
-
-The cadet made a sound that might have been a laugh.
-
-Okoru took the rifle back in his one hand and tucked it under his arm.
-
-"Mana-lock rifles foul around strong aura," he said. "Pistols still work if you are close and lucky. Do not be lucky. Be trained."
-
-He handed the rifle to the soldier.
-
-"Next."
-
-Eden watched the line move.
-
-Cadets stepped up, fired, flinched, learned.
-
-The lesson was plain.
-
-Mana was not a story word here. It was pressure. It was weight. It was the thing that made a rifle fail and a plate matter.
-
-He was glad for the plainness.
-
-Plain things were harder to lie about.
-
-Lysette stood beside him with her hands behind her back.
-
-She watched the gauge needle every time it moved.
-
-Felix leaned close.
-
-"I would like to not be shot for education," he whispered.
-
-"Then learn fast," Eden said.
-
-Felix looked at Okoru.
-
-"I am learning fear very fast."
-
-Rowan, somehow, looked delighted.
+"Because a stop breaks the aura, and a broken aura takes an hour to mend. A slide keeps the aura whole, and the next ball does not know it has been waiting." He put the pistol back in his belt. "The mana does the work. The plate does the rest. Do not ever think of it as a shield. Think of it as a road the ball has to use."
 
 * * *
 
-The horn sounded before noon.
+On the third morning, a Husk, a gray beast of the kind the Wall was built to stop, came up the grass.
 
-One short blast.
+It was small, the size of a large dog, a gray thing with too many joints and no visible face. It came out of the long grass a hundred paces south of the Wall, moving in fits and starts, and it stopped at the edge of the old chalk line that the garrison had drawn in the summer, and it sat down.
 
-Not panic.
+It did not come closer. It only sat there, looking at the Wall.
 
-A drill sound would have been two.
+"Probe," said Dace quietly, on the walkway above the gate. "It is testing whether we are awake. Stand still."
 
-Okoru was already moving.
+The soldiers on the wall did not run. They did not shout. Two men on the walkway raised their mana-lock rifles, checked the gauges, and waited. A third man, an old soldier with a grey beard and a bad knee, sat on a stool at the end of the walkway and drank from a tin cup.
 
-"Wall," he said. "Probe."
+"The ground's cold here," the old soldier said, to nobody in particular. "Colder than it should be for January. Like she turned her back on us."
 
-Eden ran with the others up the stone steps.
+Eden did not know who *she* was. He saw Lysette look up from her register at the words, and he saw her write something quick and small in the margin, and then close the book.
 
-The cold bit through his gloves on the rail.
+The Husk stood up. It turned its head toward the gate, though Eden could not see any head at all, and took one step over the chalk line.
 
-At the parapet, soldiers were in place. No shouting. No wasted movement.
+Dace raised a hand.
 
-Past the wall, on the white waste below, three shapes moved through the snow.
+Two shots went out from the walkway. The first struck the Husk's body and the flesh closed around it, the way the flesh did, and it staggered. The second was a clean hit on the place where a face would have been, and the gray thing folded in on itself and lay still in the grass.
 
-Husks. Eden knew the name from training.
+It did not move again.
 
-They were not fast.
-
-They did not need to be fast.
-
-They came on with the dumb patience of things that had forgotten how to stop.
-
-A Wall Army line stepped forward to the outer marks.
-
-"Hold," the line captain called.
-
-The soldiers held.
-
-The first Husk, the kind every cadet knew from training, hit the marked stones.
-
-A mana flare snapped from the ground and threw it back in pieces.
-
-The second Husk kept coming.
-
-Two soldiers took it with spears through the neck and shoulder. They drove it down and pinned it, then cut it apart.
-
-The third turned toward the wall.
-
-Okoru lifted his hand.
-
-The pressure came again.
-
-His aura pushed out over the parapet.
-
-The Husk staggered as if the air had turned thick.
-
-"Now," Okoru said.
-
-A soldier beside him fired a heavy shot into its chest.
-
-The Husk fell.
-
-It twitched once.
-
-A soldier stepped in and put a blade through what was left of its neck.
-
-Then it lay still.
-
-No one cheered.
-
-The soldiers dragged the remains back from the line and burned them in a sand pit.
-
-The smell came up on the wind.
-
-Eden did not look away.
-
-He had seen worse.
-
-That did not make this easy.
-
-The wall had its own rhythm.
-
-Horn. Steps. Orders. Fire.
-
-Then quiet again, as if nothing had climbed out of the snow.
-
-Eden stood at the parapet and watched.
-
-Real soldiers. Real work.
-
-No speeches.
-
-Felix let out a breath beside him.
-
-"I hate it here," he said.
-
-Lysette's eyes stayed on the waste.
-
-"Good," she said. "That means you're paying attention."
+"Probe," said Dace, almost to himself. "They always come with one. Now they know we are awake." He turned away from the parapet. "Cadets, down to the store. The stores need their boxes counted before they freeze."
 
 * * *
 
-After watch they were sent for oil, salt, and lamp wicks.
+The stores were built into the side of the Wall, a long low room with a stone floor and iron racks that went all the way to the roof. The groundskeeper who ran it was a thin, quiet man in a gray coat, with ink on his fingers and a cloth tied round his neck. He was humming as they came in. It was a tune Eden half knew, and it was out of tune in every bar, and he did not seem to notice.
 
-The Supply Corps store sat under the inner stair, low and warm.
+"Cadets," he said, cheerfully. "Boxes are on the left. Lids are on the right. Do not let the lids fall on your toes, because I will have to write a report, and I am tired of writing reports."
 
-A kind groundskeeper in a brown apron ran it.
+"Yes, sir," said Lysette.
 
-He had a scar on one knuckle and a habit of whistling to himself. The tune was cheerful and never quite in time.
+"Good girl." He looked at her over his spectacles, and then at Eden, and then at the register under her arm. His eyes lingered there a moment. "Oh, you have a book. How clever. I used to keep a book." He went back to his humming.
 
-He looked up when they came in.
+They counted the boxes for two hours. Felix tallied them wrong three times and blamed the boxes. Lysette tallied them right every time and did not mention it. Eden tallied with his hands, the way he had learned to do in the plate drills, and he found himself thinking less about the Husk on the chalk line than about the old soldier's words, and about the way Lysette had written them down.
 
-"Cadets," he said. "Cold day."
+*Like she turned her back.*
 
-"Yes, sir," Eden said.
+When they came out into the yard, the sun had gone behind a bank of cloud, and the Wall looked darker than before. The lanterns on the crenels were lit, all of them, though it was still afternoon.
 
-"Not sir. Just keep your feet dry."
+"Lysette," said Eden quietly.
 
-He set out the oil tin, the salt, and a bundle of wicks without being asked.
+"I know," she said. "I wrote it down."
 
-Felix pointed at the shelf behind him.
+"What does it mean?"
 
-"Is that tea?"
-
-"It is if no one counts it," the groundskeeper said.
-
-Felix looked hopeful.
-
-The groundskeeper slid one packet across the counter.
-
-"Now no one counts it," he said, and went back to humming.
-
-The whistle wandered off and stopped.
-
-He started it again at the next shelf.
-
-Rowan grinned.
-
-Eden took the supplies.
-
-"Thank you," he said.
-
-The groundskeeper nodded and waved them out like he had done this a hundred times for boys sent to cold places.
-
-Outside, an old soldier sat on a crate mending a strap.
-
-He watched them pass.
-
-His eyes went to the stones under their boots.
-
-"The ground's cold here," he said.
-
-Eden stopped.
-
-The old soldier pulled the strap tight.
-
-"Like she turned her back," he said.
-
-He said no more.
-
-He bent his head and kept sewing.
-
-Eden walked on.
-
-The words stayed with him.
-
-Not a warning.
-
-Not a prayer.
-
-Just something an old man knew in his hands.
-
-Lysette glanced at him.
-
-"You heard that too," she said.
-
-"Yes."
-
-She looked at the stones, then at the wall.
-
-"Keep it," she said.
-
-Eden did.
+"I do not know yet." She closed the register with a snap, and held it against her chest with both arms. "But somebody on this wall has been counting the same things we have, and they have been counting them for a long time."
 
 * * *
 
-Evening came early on the wall.
+At supper, the old soldier sat down beside Eden with his tin cup and his bad knee, and did not say anything for a while.
 
-The light went thin and blue. The wind got meaner.
+Then he said, without looking up, "You shot well today."
 
-Eden stood his first watch with Lysette two posts down and Felix complaining under his breath to keep himself awake.
+"Thank you."
 
-Below them the camp fires were small and careful.
+"You shot like a boy who has been told he is going to die," said the old soldier. "That is not the same as shooting well, but it is close enough to be useful."
 
-Beyond the wall the white waste stretched out until it stopped looking like land.
+Eden did not answer. He ate his bread, which was hard and cold and tasted of iron, and he watched the lamp on the crenel flicker against the dark.
 
-No movement.
+"My name is Hobb," said the old soldier. "I was on the Wall when the first Husk came over it. I was not much older than you." He drank from his cup. "We have been counting things ever since. Boxes, mostly. Sometimes men."
 
-No sound.
+"Why are you telling me?"
 
-The cold got into Eden's boots and stayed.
+"Because you are the first cadet this year who did not ask me what the lamp was for." Hobb set his cup down on the bench. "The ground is cold here, boy. You can feel it through your boots. It has been cold since the summer, when the Choir went quiet, and it has not warmed up since."
 
-Felix stamped his feet.
+He stood, slowly, and limped away toward the barracks.
 
-"I miss school," he said.
+Lysette came and sat in the place he had left. She put the register on the bench between them and did not open it.
 
-"No you don't," Eden said.
+"He is right," she said quietly. "I have been feeling it too."
 
-"I miss the parts where no one shot at me."
+Eden looked at the lantern. It was burning very steadily, as if it had been lit to stay that way.
 
-"That was last month."
+"Then we should write it down," he said.
 
-"Exactly. A better time."
-
-Eden almost smiled.
-
-The wall stones under his gloves were rough with frost.
-
-He could feel the cold through the leather. His left hand ached first.
-
-He flexed it once and kept looking out.
-
-A row of dark birds sat on the battlement to his right.
-
-Small things. Winter birds. Hunched against the wind.
-
-One picked at the stone.
-
-Another shuffled closer.
-
-Felix followed his look.
-
-"At least they like it here," Felix said.
-
-Then every bird on the battlement went silent at once.
-
-Not one cry.
-
-Not one wing.
-
-They lifted together and were gone.
-
-Felix froze.
-
-Eden did too.
-
-The battlement felt wrong without the small sounds.
-
-No wings.
-
-No scratching claws.
-
-No wind in feathers.
-
-Just the cold.
-
-Lysette was looking at the same empty stone.
-
-Her hand had gone still on the parapet.
-
-Eden leaned forward a little and listened.
-
-Nothing from the waste.
-
-Nothing from the sky.
-
-The silence sat over the wall like a held breath.
-
-Felix swallowed.
-
-"That was all of them," he said.
-
-Eden did not answer.
-
-He was still listening.
-
-Behind them, the camp went on.
-
-A pot clanged. Someone laughed. A boot scraped stone.
-
-Normal sounds.
-
-Too normal.
-
-Eden kept his eyes on the white waste beyond the wall.
-
-If the birds knew something, he wanted to know it before it reached the stones.
-
-The silence did not break.
-
-It stayed.
-
-And the wall felt colder than before, as if something out there in the dark had turned to listen too closely.
+"We are writing it down," said Lysette. "We have been writing it down since the train."

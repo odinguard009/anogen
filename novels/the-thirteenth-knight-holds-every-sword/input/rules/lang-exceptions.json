@@ -1,6 +1,9 @@
 {
- "_kind": "RULE",
- "_about": "Words and phrases that the language-rule check (tools/lang_check.py) must NOT flag in this novel: invented words, spellings the owner chose on purpose, character slang. Lowercase. One list per novel.",
- "allow_words": [],
- "allow_phrases": []
+  "_kind": "RULE",
+  "_about": "Words and phrases that the language-rule check (tools/lang_check.py) must NOT flag in this novel: invented words, spellings the owner chose on purpose, character slang. Lowercase. One list per novel.",
+  "allow_words": [],
+  "allow_phrases": [],
+  "intro_ok": [
+    "Tavu"
+  ]
 }

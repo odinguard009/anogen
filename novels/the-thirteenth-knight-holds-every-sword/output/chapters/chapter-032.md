@@ -1,487 +1,157 @@
-# Chapter 32: Chalk Hold
+# Chapter 32: Silent Face
 
-"Do you hear the bell?" Felix asked.
+On the fifth of January the Choir went silent.
 
-Eden listened.
+It did not happen all at once. It happened the way frost comes over a window, one pane at a time, until the glass is white and nobody remembers when it changed. At dawn the men on the south face could still shout to each other across the walkway. By breakfast they were pointing. By the noon bell, the only sound on the wall was the scrape of boots on stone, and the cold wind pushing at the crenels.
 
-"No," he said.
+Eden stood at the parapet with a chalk stick in one hand and a rifle on his shoulder, and he tried to say something to Lysette, and nothing came out.
 
-Then the Choir took the voices at dawn.
+His throat moved. His mouth made the shape of the word. No sound came.
 
-It was not a sound.
+Lysette looked at him. Then she put her own hand to her throat and shook her head. She tapped her wrist twice, which was the sign they had agreed on in the truck: *count*.
 
-It was the missing of sound.
+He nodded. He lifted his chalk and drew a short line on the stone of the parapet, one stroke, then another.
 
-Eden woke to the bell rope moving and no bell.
+*Two.*
 
-He sat up.
+Lysette drew a line of her own beside his. Then she pointed to the south, to the long grass, where the first gray shape had moved out of the shadow of a ruined post.
 
-Felix was across the room, mouth open, saying something that did not arrive.
-
-Rowan pointed at his own ears and grinned.
-
-Lysette was already on her feet, tying her boots.
-
-No one spoke.
-
-The wall had gone mute.
-
-Eden dressed, buckled his coat, and followed the others into the corridor.
-
-Soldiers moved through the stone halls with chalk boards hung at their belts. Hands made quick signs. Boots scuffed. A cup fell in the mess and broke without a sound.
-
-The silence pressed on Eden's ears.
-
-Not empty.
-
-Full.
-
-Like the air had teeth.
-
-Okoru met them at the south stairs.
-
-He tapped the board on his chest.
-
-SOUTH FACE.
-
-Then he pointed at Eden.
-
-LEFT.
-
-Lysette.
-
-RIGHT.
-
-Felix and Rowan.
-
-MIDDLE.
-
-He made one more sign, two fingers across the chalk line drawn on his own board.
-
-HOLD LINE.
-
-Eden nodded.
-
-They climbed.
+It was not alone.
 
 * * *
 
-The south face was gray stone and white wind.
+The Choir took the voices. That was the first thing the Wall Army had learned about it, and it was the first thing they taught the cadets.
 
-Chalk marks ran along the parapet in short broken lines. Old marks. New marks. A code for where the stone had cracked, where the ward posts were weak, where men had fallen before.
+A Choir did not bite or claw. It did not need to. Where its song reached, a man's mouth moved and nothing came out. Orders were lost. Bells were lost. A cry for help went into the air and stopped there, as if somebody had put a cloth over it. A squad that could not speak could not fight as a squad, and a wall that could not give its orders was only stone.
 
-Okoru stood at the center.
+So the Wall Army spoke with its hands.
 
-Eden took the left.
+Dace had taught it that morning, on the walkway, with his arms folded and his voice perfectly flat. *Fist, the line holds. Open hand, the line moves. Two fingers, gap. Chalk on the stone, which side is weak. Tap the parapet, one tap for each Husk that climbs.*
 
-Lysette took the right.
+"Do you hear the bell?" Felix had asked on the walkway that morning, half joking, and nobody had answered him, because the bell had stopped ringing for the Choir long before.
 
-Felix and Rowan crouched in the middle with a bucket of chalk and a coil of rope.
+Eden had learned the signs in an hour. Lysette had learned it in ten minutes and corrected his spelling of *gap* with a quick mark on his sleeve.
 
-Rowan lifted his hand and made a sign that looked like a wave.
+They moved along the south face in pairs, with a gap of ten paces between each pair so that no two of them could be struck by the same claw. The stone under their boots was colder than the air, and the frost on it did not melt in the sun.
 
-Felix stared at him.
+Felix took the east end, where the stone was newest and the mortar still pale, and he went there with the air of a man who expected to be thanked for it, and Eden took the west, where the old crenels were cracked and the chalk line had worn down to a faint gray smudge.
 
-Then Felix signed back with sharp angry fingers.
+The Husks, the gray beasts that had been crawling up the grass for two days, came up the face there.
 
-Eden did not know every sign, but he knew that one.
+The first Husk was small, the size of a sheep, and it came up the outer wall in a series of quick scuttling jerks, using its joints like ladder rungs. Eden saw it at the same moment he saw the chalk line was too faint. He raised the rifle. He aimed. He fired.
 
-Bad.
+The ball struck the Husk on the shoulder. The flesh closed over the wound. It did not fall. It came on, faster now. Its gray arm stretched up over the parapet and found the edge of the stone.
 
-Rowan's bread sign was a bad wave.
+Eden fired again. The ball went into the gray flesh and the flesh closed over it. He fired a third time. The Husk slid. Its claws caught the crenel, and it hung there, swinging, with one leg still hooked on the lower course.
 
-Rowan grinned and did it again.
+It opened a mouth that had no sound.
 
-Okoru snapped his fingers once.
+A second Husk came over the crenel to Eden's left, low and fast, and it caught his boot with one claw and pulled. He went down on one knee. The stone bit through his trousers. He swung the rifle around by the barrel and drove the butt into the joint of the gray arm. The bone gave with a sickening crack that he heard through his teeth. The claw let go. He kicked out, struck the body square with his heel, and shoved it backward off the walkway. It fell into the outer face, slid, and caught on a ledge three paces down.
 
-Both boys froze.
+He was up before it could climb again. He stepped in, lifted the rifle, and fired twice into the top of the thing as it hauled itself over the lip. The flesh closed. He fired again. The third ball went into the gap the Husk had made with its own weight. The thing shuddered. Its legs gave way, and it dropped out of sight.
 
-The silence made even that small snap feel too loud.
+Felix came sprinting down the east walkway, shouldering past a soldier who had frozen with his rifle raised. He reached the crenel and caught the stone with both hands. He swung his legs up and kicked a third Husk off the parapet with his heel, before it could get its claws on the edge. It turned in the air, struck the grass, and did not get up. Felix landed on his feet, grinning without sound, and then saw Eden's face and stopped grinning.
 
-Eden looked out over the parapet.
+A chalk pot rolled off the parapet beside Lysette and burst on the stone. White chalk powder sprayed across her boots. She did not flinch. She dropped to one knee and took a long stick of chalk from her coat. She drew a hard line across the walkway between herself and the crenel. Anything that crossed it would have to step through her sign.
 
-The white waste below was still.
+Eden stepped over the broken pot, ducked a swinging arm, and slammed the rifle stock into a Husk's knee. He spun, fired once into its open side, and turned back to the crenel. The walkway shook. A heavy Husk came up the outer face in three quick lunges, and its shoulders cracked the top course of stone as it hauled itself through the gap. Okoru was already moving. He ducked under the swinging arm, turned his iron hand, and the thread snapped taut across the Husk's throat. The creature gagged. Okoru pulled back hard, and it lurched, and Eden stepped in and drove the rifle barrel into its eye, and it stopped moving.
 
-Too still.
+* * *
 
-Then the chalk line at the weak stretch shivered.
+Okoru came along the walkway from the east end at a run.
 
-Not from wind.
+He was the Wall Army's medic, a broad man with one arm, the other one a black iron limb that ended in four long fingers. He moved fast on the wet stone, and he did not look at the Husk until he was close enough to touch it.
 
-From below.
+Then he looked.
 
-Eden slammed his palm on the stone.
+He raised the iron hand. From the wrist, a fine gray thread unspooled, thin as a hair and bright as wire. It ran out across the gap between the crenel and the iron fingers. The thread caught the Husk's hooked leg and pulled tight.
 
-Okoru saw it.
+The Husk jerked. It tried to climb. The thread held.
 
-He raised his fist.
+Okoru's lips made the name of his thread power, **[Tavu]**, the medic's thread. Eden saw his lips move, and saw the thread tighten, pulling the gray leg taut against the stone.
 
-Ready.
+Okoru pulled, and his mouth made the name again, **[Tavu]**, without any sound at all.
 
-The first Husk came over the weak stretch.
+The Husk came over the parapet in a single heavy slide, its flesh folding as it came, and landed on the walkway at Eden's feet. It did not stand up. The thread had bound its leg to the stone of the crenel, and it lay on its side and writhed and could not get loose.
 
-It climbed without breath, fingers digging into frost and stone.
+Eden stepped back. He raised the rifle and fired into the Husk's chest twice, then into the place where a face would have been. The gray body went still.
 
-Eden took Exa in both hands, wings folded flat against the shaft, and moved. He cut down hard with the lance head.
-The Husk caught the blow on its forearm. Bone cracked. It kept climbing.
-Eden drove his boot into its face. The Husk fell back.
+A fourth Husk came over the west crenel while the first one was still falling. Eden saw the claw go up and he threw himself sideways, and the claw raked the stone where his head had been. He rolled, came up on his knees, and struck the thing's joint with the rifle barrel. He struck again. He dodged a second claw, grabbed the arm at the wrist, and pulled until the joint popped. He felt the flesh give under the iron, and he kicked the body back over the lip before it could find its footing. Eden lunged for the lip of the wall and caught a handful of gray claw, then let it go.
 
-Another hand grabbed the parapet.
+Okoru lowered the iron hand. The thread slid back into the wrist with a faint, dry whisper.
 
-Another.
+Felix came along the walkway a moment later, hatless, his coat torn at one elbow and a grin on his face that he could not quite keep off. He held up three fingers, then pointed at the east end and made a face of enormous disgust. Eden understood at once. Felix had shot three Husks on the east face. One of them had hung from the crenel by its hair, and Felix had not yet decided whether he was proud or sick. He wrote the word *hat* on the chalk line with a flourish, and then rubbed it out, because Lysette had seen him do it.
 
-Felix swung the chalk bucket and smashed it into the next Husk's fingers. The Husk did not cry out. It only climbed harder.
-Rowan stabbed down with a spear and pinned its shoulder to the stone. The Husk kept moving.
-Eden jumped in and cut through its neck. The head dropped into the white below. The body followed.
+He looked at Eden. He did not speak. He only nodded and turned to the next crenel.
 
-Two more came up at once.
-Eden took the left one. He chopped at its hands, missed, then cut across its face.
-The Husk still hauled itself over. Eden slammed the lance butt into its nose and kicked it back down.
-The right one got a knee on the stone. Felix rushed it and drove the spear into its chest.
-The spear shaft bent. The Husk grabbed the wood.
-Rowan hit the Husk from the side with a hammer and knocked it loose. The hammer bounced once on the stone. Rowan caught it before it slid off the wall.
+* * *
 
-Lysette was already moving on the right. Her guns stayed in their holsters: a shot she could not hear would be a shot she could not aim safely past friends. She slammed a stone into one Husk's hand, then another.
-A third grabbed her wrist. Lysette twisted and drove her knife into its knuckles. It let go.
-Two more came up beside it.
+They had been on the south face for three hours when the shadow moved.
 
-She looked at Eden and made a fast sign.
+It was a crenel shadow, the deep one at the place where the wall jutted out and the lantern on the post above it could not reach. The black of it lay across the walkway like a spilled bucket of ink. Eden had been watching it for a while without knowing why.
 
-More.
+Then the shadow opened.
 
-Eden ran toward the middle. He hit the first Husk with his shoulder and cut across its back.
-The blade scraped bone. He kicked it down before it could turn.
-Another grabbed his leg. Eden stabbed down through its hand and ripped his foot free.
+It did not make a sound. It did not ripple or swell. One moment the black was flat, and the next there was a narrow gap in it, the width of a sword, and a blade came through the gap. The blade was long and light and it moved without any haste, and it stopped a hand's breadth from Eden's face.
 
-The weak stretch was full of hands now.
+He did not step back. He did not dare.
 
-Gray fingers. Broken nails. Dead weight pulling itself up.
+The blade turned slowly and pointed at the parapet beside him.
 
-Okoru stepped in. He caught one Husk by the collar and drove his knife into its eye. He kicked it off the wall.
-The next one grabbed his boot. Okoru went to one knee.
-Eden lunged and cut the Husk's arm off at the wrist. The hand still clung to Okoru's boot.
-Okoru tore it free and threw it over.
+A Husk was climbing there. Its gray arm had found the stone, and its head was rising over the edge, and Eden could see the place where the chalk line had worn away, a smudge the size of a palm.
 
-Three more climbed.
+The blade moved.
 
-The line bent.
+It went into the Husk's throat from below, through the gap in the parapet's shadow, and came out again on the far side of the stone. The Husk fell back down the outer face and did not come up.
 
-Eden slashed one across the face and shoved it back.
+Eden turned.
 
-The next one caught his sleeve.
+The black opening was closing. It did not close the way a door shuts. It thinned, the way a breath thins in cold air, and then there was only the crenel's shadow again, flat and ordinary, with the lantern above it burning steadily.
 
-Eden twisted, cut the fingers away, and slammed his shoulder into it.
+There was no blade in it. There was no one in it.
 
-Felix dropped the rope, grabbed a spear, and stabbed low.
+Mirelle, the quiet blade from the Pillar, was gone.
 
-The spear went through a Husk's cheek and stuck.
+Eden had seen her only twice before, on the train and on the first morning at the gate. He had not spoken to her once. She was the quiet blade from the Pillar, a slim woman with long black hair tied low, who said nothing in any room she entered and who had never, so far as anyone knew, been seen to sleep. She had not said anything now. She had come up out of the dark and struck and gone back into it, and nobody on the south face had looked round once.
 
-Felix yanked it back and fell on his side.
+Except Lysette.
 
-Rowan hauled a Husk up by accident and panicked.
+Lysette was standing at the far end of the walkway with her register open against her chest. She was not looking at the shadow. She was looking at Eden, and she lifted one hand, palm down. She moved it in a short, sharp arc, the way a blade moves to end a fight.
 
-Eden kicked the Husk in the chest and sent it down.
+It was a sign he had never made.
 
-Rowan signed sorry with both hands.
+He had not made it. He had not even thought it. But Lysette answered it anyway, as if he had said it aloud, and her face was very white, and her hand was steady.
 
-Eden signed back.
+Eden lifted his own hand slowly and made the same arc in the cold air.
 
-Focus.
+Lysette nodded once, and wrote something in her register, and closed the book. The page she had written on was the same page as the sign. Eden could see the ink through the cloth cover, the small neat letters of a sentence that began with his name and did not end in a question.
 
-Another Husk came over the chalk line.
+* * *
 
-Eden met it with a hard cut to the neck.
+They counted the Husks that night, in the stone room under the gate. Dace did it himself, with a stick of chalk on a slate, and he did not hurry.
 
-The blade bit deep.
+Twenty-three on the south face. Four on the east, where Felix had shot three of them and had lost his hat in the process. One on the walkway, bound by a thread and then shot in the chest, which Okoru had insisted on counting twice.
 
-He dragged it free and kicked the body aside.
+"Mirelle?" asked Felix, in the quiet voice he used when he was tired.
 
-Two more hands seized the stone.
+"Not on the slate," said Dace.
 
-Lysette ran in from the right and smashed one with the heel of her boot.
+"Where is she?"
 
-The other grabbed her coat.
+"Where she is," said Dace. He wrote a number on the slate and rubbed it out again. "The Choir is quiet, boy. Quiet is not dead. It is moving. It has been moving under this stone since the summer."
 
-Eden caught its wrist and cut.
+"Under it?"
 
-The hand dropped.
+"Under the stone. In the ground." Dace put the chalk down. "They did not come up the face to be counted. They came up to see if we could still hear them."
 
-Lysette pulled back, breathing fast.
+Eden looked at the slate. The numbers were in neat chalk lines, and each one had been counted twice. Lysette had written her own count beside his, in pencil, in the margin of the register, and her figures matched his every time.
 
-For a moment the line held.
+"Can we?" he asked.
 
-Then the weak stretch gave another inch.
+Dace did not look up.
 
-A Husk lunged over and tackled Rowan.
+Dace did not answer. He looked at the window, where the lamp on the crenel burned steady, and then at his own hands, which were not shaking.
 
-Rowan hit the stone hard.
+"Not yet," he said.
 
-The Husk clawed at his face.
-
-Felix drove a spear butt into its ribs.
-
-Eden grabbed the Husk by the hair and hacked down.
-
-The body went limp.
-
-Rowan rolled away and signed thanks with shaking fingers.
-
-No time.
-
-A Husk got over the parapet. It hit the stones and crawled toward Rowan.
-Eden tackled it. They slid across the frost.
-The Husk snapped its teeth at Eden's throat. Eden slammed his forearm into its jaw and drove his blade up under its chin.
-The body went still.
-Another Husk came over behind him. Lysette's boot hit it in the side. She stabbed down with her short blade.
-The Husk grabbed her ankle. Lysette fell.
-Eden spun and cut the Husk's arm. Lysette kicked free and rolled.
-The dead thing lunged again.
-
-Okoru was there.
-
-He grabbed the climbing Husk by the leg as it tried to pull itself over.
-
-The iron fingers he wore, known on the wall as Tuun's fingers, opened.
-
-A thin thread snapped out and wrapped the Husk's leg.
-
-Okoru drove the thread end into the stone.
-
-Eden knew **[Tavu]** from the wall drills.
-
-The thread held.
-
-The Husk jerked once.
-
-It could not climb.
-
-Eden stepped in and cut its head off.
-
-Okoru pulled the thread back with a hard breath.
-
-The effort showed in his shoulders.
-
-The thread needed touch. Close work. Bad work.
-
-But it held.
-
-The weak stretch still crawled.
-
-Eden looked right.
-
-A Husk rose behind Lysette at the crenel.
-
-Too close.
-
-She did not see it.
-
-Eden reached for the shadow in the crenel's stone.
-
-He pushed.
-
-A black opening broke in the crenel's shadow beside him.
-
-A blade came through it.
-
-He knew Mirelle's blade by its narrow cut. She had been posted on this wall since the first night, in a soldier's coat.
-
-It cut the Husk across the neck from behind.
-
-The dead thing fell.
-
-The black opening shut.
-
-No one saw her.
-
-No one saw her go.
-
-Lysette turned at the falling body.
-
-She looked at Eden.
-
-She made a sign.
-
-Eden had not made one.
-
-She answered it anyway.
-
-A small nod.
-
-A shift left.
-
-She understood something he had not said.
-
-Eden's chest tightened.
-
-He lifted his blade and went back in.
-
-More hands came up.
-
-Too many.
-
-Eden's breath burned in his chest.
-
-His shoulders ached.
-
-The cold had made his left hand slow again, and now the grip hurt every time he struck.
-
-Felix was bleeding from the nose.
-
-Rowan's lip was split.
-
-Lysette kept moving, but her steps were shorter.
-
-The line was thinning.
-
-Okoru saw it too.
-
-He pointed at Eden.
-
-Then at the weak stretch.
-
-Hold.
-
-Eden nodded and moved back into the worst of it.
-
-A Husk came up fast and caught the front of his coat. Eden stabbed its arm.
-The cloth tore. He cut again and again until the fingers opened.
-Another Husk climbed over the first body. Eden kicked it in the face.
-It bit at his boot. He stomped down hard. The stone shook under the impact.
-
-The Husks kept coming.
-
-Okoru tied another leg with [Tavu] and held it long enough for Rowan to smash its head with a stone.
-Rowan hit it twice. The stone broke. The Husk dropped.
-Felix stabbed one through the eye and slipped on the frost.
-Eden grabbed him by the coat and yanked him back from the edge.
-A Husk lunged over the gap Felix left. Eden cut it down and shoved the body with his boot.
-Another came right behind it. Eden met it blade first.
-The impact jarred his arms. He pushed forward, forced the Husk back, and slashed across its throat.
-
-Lysette drove two Husks back with quick strikes and a shove of her shoulder.
-One caught her sleeve. She tore free and stabbed into its face.
-The other climbed over the first. Okoru stepped in and kicked it square in the chest. It fell.
-The chalk line snapped under dead fingers.
-Eden dropped to one knee and slashed low. He cut one hand. Then another.
-A third grabbed the broken line. Okoru stamped it into the stone.
-
-Rowan threw the whole rope coil at a climbing face.
-
-It did nothing.
-
-It still made Felix sign something rude.
-
-Eden pulled Rowan back by the collar before a Husk could take his wrist.
-
-He drove his blade into the Husk's mouth and ripped it free.
-
-The Husk fell back.
-
-Eden kicked the next hand off the stone and swung again.
-
-His arm shook.
-
-He swung anyway.
-
-A body slid down the wall and took another with it.
-
-For one breath, there was space.
-
-Eden used it to drag Felix up by the collar.
-
-Felix signed a shaky thanks.
-
-Eden just pointed back to the line.
-
-Felix nodded, lifted the spear, and turned back to the wall.
-
-The next Husk came fast.
-
-Felix stabbed it.
-
-The spear held this time.
-
-Eden stepped in beside him and cut the Husk loose before it could drag the spear down.
-He shoved the dead weight back over the edge and pulled Felix away from the broken stone.
-
-A last Husk dragged itself up by one arm.
-
-Eden stepped on its fingers.
-
-Okoru cut its head free.
-
-The body slid back into the white.
-
-The fight went on until the weak stretch stopped moving.
-
-No more hands.
-
-No more climbing weight.
-
-Only broken bodies below and frost darkened by old black blood.
-
-Eden stood there, blade lowered, breath loud in his own head.
-
-There was still no sound in the world.
-
-Only the ringing in his ears.
-
-Okoru stood over the edge, breathing hard.
-
-He looked left.
-
-Then right.
-
-He made one sign.
-
-Hold.
-
-The face held.
-
-Eden leaned on his blade.
-
-His arms shook.
-
-His left hand would not close all the way.
-
-He forced it open and shut until the fingers answered.
-
-Lysette wiped her cheek with the back of her hand and left a smear of chalk.
-
-Felix sat down hard.
-
-Rowan gave a weak thumbs up.
-
-Okoru did not return it.
-
-He walked the line once, checked the weak stretch, and kicked loose chalk back into place.
-
-A soldier brought fresh boards.
-
-Okoru marked the broken section with three hard lines.
-
-No one needed the words.
-
-The wall had held.
-
-It had nearly not.
-
-He looked past them, down the wall.
-
-The silence was still there.
-
-Not gone.
-
-Not dead.
-
-Moving.
-
-Under the wall.
-
-Eden felt it through the stone.
-
-A pressure sliding below.
-
-The Choir was not finished.
-
-It had only changed where it stood.
+Outside, the lantern on the crenel went on burning. The chalk marks on the parapet were already fading in the wind, one by one, and by the time the watch changed at midnight there was no sign on the south face that any of them had been drawn at all.

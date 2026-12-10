@@ -780,6 +780,9 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Roof Garden
 - Your Majesty
 
+- Dace — sergeant of the Southern Wall garrison, short and broad, flat voice (ch 31).
+- Hobb — old soldier on the Southern Wall, bad knee, tin cup (ch 31).
+
 ## Terms
 
 
@@ -1129,3 +1132,4 @@ unused (retired names are listed with reasons in input/rules/world-lock.json)
 - Piers Lund — Year 5 student, the third name on the exchange call list; held in the Mawgate cellars (arc 1 ch 50), returns in arc 2 ch 51.
 - Ione Marsh — Year 5 student rescued from the academy boat-store (arc 1 ch 11-12); signs a statement in ch 13.
 - Tomas Vell — Year 5 student rescued with Ione (arc 1 ch 12); Clara heals his burn.
+

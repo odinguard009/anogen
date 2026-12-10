@@ -1,349 +1,177 @@
-# Chapter 63: Finger Width
+# Chapter 63: Finger's Width
 
-The bell rang before Eden saw the ring.
-
-It was a hard, clean sound, metal on metal, cutting through morning voices and boot steps. On Tuesday morning, 16 March PR 113, the Hallowcrest senior ring was already packed. Eden came through the press of bodies with Felix at his shoulder, and only when the crowd shifted did he see the chalk line, the judges' table, and the hanging bell swaying above the rope. The senior ring looked bigger than the junior one. The rope was cleaner, the chalk line straighter, and the front row was full of colored coats and school masters.
+The senior ring was the same dirt as the junior ring, Eden thought, only more of it had been stamped flat by more feet, and the chalk line down its middle had been drawn so often it had gone gray.
 
 Felix whistled under his breath. "Fancy."
 
 "It is the same dirt," Eden said.
 
-"Do not ruin it," Felix said.
+"Do not ruin it," said Felix.
 
-Another bell rang.
+Eden stood at the north end of the chalk line with the wooden sword in his hand, and did not look at the crowd.
 
-On the field, a first pair finished their bow. One boy wore House Cress green. The other was a narrow-shouldered junior Eden had seen in drill and never heard speak.
+Lysette had come down to the rope before the match, with the form under her arm and her face closed. She had not asked him anything. She had only put the pen in his hand and waited while he signed his name, and when he gave it back she had looked at the signature for a while, and then at him, and had said nothing at all. He had decided that morning that he would lose this match. He had decided it at the breakfast table, between the bread and the tea, and he had not told anyone, because the decision was not one he wanted to be asked about.
 
-The narrow boy stepped forward, lifted his wooden sword, and bowed.
+Across the chalk, Valerius stood at his mark with his sword held low and his eyes on Eden's face.
 
-He bowed too low.
+* * *
 
-His front foot slipped.
+Rowan had lost his own match in the quarterfinal bracket that morning. He had lost to a boy from the river houses, who had dropped his sword twice. Then the boy hit Rowan so hard on the shoulder that Rowan spun round like a top.
 
-The wooden sword caught under him.
+"Stop," Eden said quietly, when Rowan came back to the rope with his arm hanging.
 
-For one awful moment he tried to save it with dignity.
+"I am trying," said Rowan. He was not trying. He was grinning, and his face was wet, and he kept rubbing his shoulder with his good hand.
 
-Dignity did not help.
+"He fought with courage." Felix dabbed at Rowan's cheek with a cloth.
 
-He went over the sword, hit the dirt on one knee, and had to grab the blade to keep from falling flat on his face.
-
-The crowd made the sound people make when they want to laugh and are trying to decide if they are allowed.
-
-Felix made the decision for them. He bent over and wheezed.
-
-The narrow boy stood up red to the ears, bowed again much smaller, and nearly tripped a second time.
-
-"Stop," Eden said quietly.
-
-"I am trying," Felix said. He was not trying.
-
-The judges called the pair to begin. The narrow boy lost in three touches. He left the ring holding his sword like it had betrayed him personally.
-
-Felix wiped his eyes. "He fought with courage."
-
-"He fought with his shoes," Eden said.
+"He fought with his shoes," said Eden.
 
 Felix grinned. "That too."
 
-The judge at the table lifted his list.
+Rowan laughed, winced, and laughed again.
+
+* * *
+
+The judge came out from the north table with his whistle round his neck and the match sheet in his hand. He was the same thin old man who had called the junior round on Saturday, and he looked at the chalk line as if it had personally offended him.
 
 "Wren, Eden," he called. "Valerius."
 
-The noise changed.
-
-It was not louder. It was tighter.
-
 Felix's grin faded. "Already?"
 
-"Already," Eden said.
+"Already," said Eden.
 
-He handed Felix his coat.
+"Do the boring thing," Felix said, under his breath.
 
-Felix took it and held it with both hands, suddenly quiet.
+"That is the plan," said Eden.
 
-"Do the boring thing," Felix said.
+Valerius shifted his weight from one foot to the other, slowly, the way a man tests a plank before crossing it. Eden watched his feet and his hips and the small tightening at the corner of his mouth. He knew that rhythm now. It was the same one the prince had used in the first round, and he had learned it then.
 
-"That is the plan," Eden said.
+The judge stepped between them, looked at each of them in turn, and raised his voice so that the crowd on the far side of the rope could hear. "Quarterfinal," he said. "Clean touches. Hold on bell. Break on command. You know the rest."
 
-Eden stepped to the rope.
+"I know the rest," said Valerius.
+
+Eden said nothing. He kept his eyes on the prince's hands.
 
 * * *
 
-The senior ring smelled of chalk, dirt, and old rope.
+"Stop hiding," Valerius said, when the judge had stepped back to his table.
 
-A white chalk line ran down the middle. The judges sat north of it behind a narrow table, the hanging bell still above them. Beyond the rope, the crowd pressed in shoulder to shoulder.
+It was not loud. It was meant only for Eden, and for the men at the front of the crowd, who leaned forward to catch it.
 
-Valerius was already inside the ring.
+"I am right here," said Eden.
 
-He wore a plain practice coat with no gold, no white silk, no prince's collar. He still did not look ordinary. He stood with his wooden sword loose at his side, calm in the way a locked door was calm.
+"You are in every room and in none of them." Valerius took a half step forward, and the chalk line lay between them like a drawn knife. "You went to the Assembly with a box. You won at the junior ring by luck. You lost the first round of the tournament to nobody, and then you won the second with the expression turned to the wall."
 
-The judge looked between them.
+"I won the second round with my sword," said Eden.
 
-"Quarterfinal," he said. "Clean touches. Hold on bell. Break on command. You know the rest."
+"You won with the shadow," said Valerius.
 
-Valerius nodded.
+The crowd went quiet.
 
-Eden nodded.
+Valerius lifted his blade. He drew a line in the air above it, slow and deliberate, and where the line passed there was a thin bright gleam, like a ruled stroke of light left on the air for a breath. It was the color of old gold.
 
-The judge raised his hand.
+"**[Writ of Binding]**." Valerius said it quite calmly. "You will not rise above my line today, Wren, for three breaths. I have written it."
 
-Eden looked once at the chalk line.
+The gleam settled on the blade and ran down it, slowly, until it reached the tip.
 
-He looked once at Valerius's feet.
+"Begin," said the judge, and dropped his hand.
 
-He looked once at the bell.
+* * *
 
-Then he made his mind small.
+Valerius came in fast. He struck high, then low, then high again, a rhythm meant to make a man guess, and each stroke left its streak of gold on the air. His blade was the gold of the line, bright and clean, and every stroke left a streak of light across the air that hung for an instant before it faded. Eden met the first blow and the wood rang.
 
-Lose.
+He turned his wrist, caught the second blow with his guard, and stepped aside. He stepped in close, shoved his shoulder into the prince's arm, and twisted until Valerius's sword sagged. The crowd hissed. The wood slid along his blade, and he let it go. It struck the boards beside his foot with a dull thud. Valerius swore under his breath and spun to recover.
 
-Not badly.
+Eden was already moving. He drove forward two quick steps, stopped on the chalk, and swung low at the prince's knee. The blade struck the wooden guard of Valerius's boot with a sharp crack. Valerius hopped back, shaking his foot, and the gold line along his sword shivered like a plucked string. The second came in low, under his guard. He stepped back and it followed, and the boards creaked under them both.
 
-Not so badly it looked fake.
+He could not rise.
 
-Lose by a finger's width.
+It was not a thing he could see. It was a weight at the back of his shoulders, pressing him down, and every time he tried to lift his head above the level of Valerius's blade, his breath caught and the line of light flared on the wood between them and held him there.
 
-The judge's hand dropped.
+Three breaths.
 
-The bell rang.
+He counted them. He let the first go, and took the blow on his forearm, and felt it jar all the way to his teeth. He let the second go. Valerius's blade swept across his chest, and Eden turned with it, and the wood cracked against his ribs.
 
-Valerius moved.
+The third breath.
 
-He came in fast, but not wild. The first cut tested Eden's guard. The second tested his distance. The third came harder, a straight strike toward Eden's chest that would have broken a rib if it had been steel.
+He let it out, and Valerius's blade came up for the touch, and Eden let it come, and a finger's width from his chest the gold line flickered and failed.
 
-Eden caught the third strike on his wooden blade and let the force carry him back one step. Wood cracked against wood and the shock ran through his sore arm. He kept his feet under him and reset the guard before Valerius could take the opening.
+The wooden tip touched him on the collar.
 
-Valerius followed with a fourth cut at Eden's shoulder. Eden lifted his guard and turned it aside, boots sliding on the dirt. The prince's blade scraped down the length of his own and came free for another strike.
+It was a light touch. It was almost gentle.
 
-Valerius did not give him room. He stepped in and drove a fifth blow low at Eden's ribs. Eden dropped his blade and caught it close to the hilt. The impact knocked his hands inward and he had to shove the wooden sword out again before the next hit pinned it there.
+"Touch," said the judge, clearly, and lowered his arm. "Valerius."
 
-The crowd leaned in.
+* * *
 
-Valerius pressed with clean footwork, blade high, shoulders square. Every movement said the same thing: I am better than yesterday. He was.
+Valerius came round in a wide arc, his gold blade screaming through the air, and Eden dropped under it. He rolled onto his shoulder, kicked the prince's back foot out from under him, and rose in one motion. Valerius staggered, caught himself on the chalk line, and turned with his blade raised.
 
-Eden gave ground and kept his guard tight. He made each retreat look like a narrow escape instead of a choice.
+Eden struck. He drove his sword straight at the prince's chest. The gold line flared and bent it aside. The force of it jolted up his arm to the shoulder. He stepped back and circled left. He slid his sword along the prince's guard, pushing the gold down toward the boards. Valerius pivoted, struck at Eden's ribs with the flat, and Eden caught the blow on his forearm and pushed it away.
 
-Valerius cut at Eden's head. Eden ducked under the wooden blade and felt the air move over his hair. He came up into a guard and caught Valerius's wrist in the corner of his eye, checking for the next line.
+Valerius came at him again without a word, a flurry of strokes that cut the air into gold ribbons. Eden blocked the first, caught the second on the edge of his blade, and turned the third away. He stepped back, struck the prince's wrist, and felt the gold line tremble through the wood. The line broke into sparks. Valerius growled, pushed his sword forward, and drove Eden back against the rope.
 
-Valerius swung back before Eden could rise fully. Eden blocked the return strike and staggered one step to the right, boots scraping the chalk. The block saved his head but opened his chest.
+Eden grabbed the rope, dragged himself sideways, and kicked out at the prince's shin. Valerius jerked his leg away. Eden spun, struck the prince's shoulder with his elbow, and threw his full weight into the blow. Valerius staggered, caught the rope, and hung there, breathing hard.
 
-Valerius followed and thrust at Eden's chest. Eden twisted his body and let the point scrape past his sleeve by less than an inch. He tapped the prince's blade away with a small motion, just enough to make the miss look earned.
+Eden got slowly to his feet, one hand on the rope, the other still closed round the hilt of his sword. His collar was damp, and his breath came short. He did not look at the crowd. He looked at the prince's shoulder, where the gold had been, and he counted the breath he had left.
 
-Valerius's eyes narrowed. He pressed in with a short cut to the left shoulder. Eden caught it on the flat of his sword and felt the hit rattle his teeth.
+The prince circled him, slow and watchful now. He feinted high and struck low, and Eden caught the blow on his hilt. He twisted and shoved the gold blade wide. He lunged, pressed, pushed the prince's guard down, and struck once more at the shoulder. The wood thudded against the joint. Valerius grunted and stumbled and recovered, and the gold line along his blade guttered and dimmed.
 
-Valerius changed line at once and struck at Eden's right side. Eden dropped his elbow and blocked late, close enough that the wood thumped against his ribs.
+Valerius stood over him with his blade still raised. His face was white with fury.
 
-He answered with a small counter toward Valerius's wrist. It was a real target and a safe one.
-
-Valerius pulled his hand back and slapped Eden's blade away.
-
-The prince came again, fast. A cut to the thigh. A cut to the chest. A cut to the same shoulder he had already bruised.
-
-Eden blocked the thigh strike. He turned the chest strike aside. The shoulder hit landed and drove him back another step. His arm went dull from the elbow to the wrist.
-
-The crowd made a low sound.
-
-Valerius did not chase the sound. He chased Eden. He stepped in and cut across, forcing Eden to parry high. Then he snapped the blade back the other way. Eden caught that one too, but the second block came late and ugly.
-
-Valerius saw the ugly block and went for the opening. He drove a straight thrust at Eden's chest. Eden twisted, slapped the point aside, and barely got his feet set before the next cut came down.
-
-He feinted high and went low at Eden's knee. Eden dropped his sword and knocked the strike away.
-
-He cut high at Eden's shoulder. Eden met it, held for one hard breath, and slid back over the chalk line.
-
-The judge watched, hand near the bell.
-
-Valerius stepped across the line after him. He struck down at Eden's head. Eden blocked overhead and his knees bent under the weight.
-
-Valerius hooked the wooden blades apart and stabbed for the chest. Eden turned, caught the thrust on the edge of his guard, and shoved it past his ribs.
-
-For a moment they were close enough to see sweat on each other's faces.
-
-Valerius pushed first. Eden let the shove turn him half a step and used the movement to clear the line. Valerius cut at his shoulder again. Eden parried and gave ground toward the rope, making his footwork look a little too slow.
-
-Valerius saw the weakness and took it. He drove a fast strike at Eden's chest, then another at the same place when Eden's guard came back late.
-
-Eden blocked the first and barely turned the second. The second strike still grazed his coat and drew a gasp from the nearest seats.
-
-Good. Let them see that.
-
-Valerius pressed harder, trying to break him open. Eden retreated in short steps, catching each blow, letting the prince believe the gap was closing by force and not by choice.
-
-He was not angry in his face. He was angry in the neatness. Every strike was controlled. Every step was exact. He was trying to beat Eden so cleanly there would be no argument left in the yard.
-
-Eden blocked another hit and felt the shock in his sore arm.
-
-He could end this.
-
-The thought came and went like a bad smell.
-
-He could take Valerius's wrist on the next overreach. He could turn inside the guard. He could put the wooden sword against the prince's chest and make the whole ring go quiet again.
-
-And then what?
-
-Kell in the gallery.
-
-The commissioner in the city.
-
-The masked Wren in the list.
-
-Eyes.
-
-Too many eyes.
-
-Valerius struck at Eden's head again. Eden raised his blade and caught it high, arms shaking from the force.
-
-Valerius shoved the locked blades down and came in close, shoulder to shoulder for a breath.
-
-"Stop hiding," Valerius said.
-
-Eden shoved him off with the flat of his blade.
-
-"I am right here," Eden said.
-
-Valerius's mouth tightened.
-
-He stepped back.
-
-Then he lifted his wooden sword.
-
-The air around the blade changed.
-
-Light gathered along the wood, thin and pale, like chalk drawn in the air. It ran from Valerius's hand to the point and formed words Eden could not read before they burned into the shape of a rule.
-
-Valerius's voice was low.
-
-"**[Writ of Binding]**."
-
-The light snapped down the blade.
-
-Eden tried to swing through it. The motion started. His hands rose. The wooden sword climbed a finger's width and stopped dead.
-
-Valerius saw the stop and moved in without wasting it. He cut once at Eden's left side, not to finish, but to force the dodge. Eden dodged. Valerius cut again at the right, making Eden turn on the spot. The prince was not rushing the point now. He was placing Eden exactly where he wanted him.
-
-Eden moved to lift his sword.
-
-His arms lifted.
-
-The sword did not.
-
-It stopped at the chalk-line height, as if an invisible bar had been laid across the air.
-
-Eden's eyes widened. Valerius saw it and smiled, small and sharp.
-
-Eden pushed against the empty air. Nothing. The wooden sword shook in his hands, but it would not rise above the line.
-
-Valerius stepped in.
-
-He had three breaths.
-
-One. Valerius cut toward Eden's shoulder. Eden twisted away from the strike, blade trapped low, feet moving because feet were all he had.
-
-Two. Valerius reversed and struck for the ribs. Eden dropped under the wooden sword and let it scrape cloth instead of skin.
-
-Three. The pressure vanished.
-
-Eden's sword came free.
-
-Valerius was already there.
-
-Of course he was.
-
-The prince had used the three breaths to place himself where the finish would be easy.
-
-Eden saw the opening Valerius wanted.
-
-He also saw the opening Valerius did not know he was giving.
-
-A small one.
-
-A choice.
-
-Take it, and win.
-
-Miss it, and lose badly.
-
-Or.
-
-Eden stepped in half a beat late.
-
-He made his guard just slow enough.
-
-Valerius drove the wooden sword forward and touched Eden's chest.
-
-A finger's width.
-
-No more.
-
-The bell rang.
-
-The sound hung in the ring. For a moment no one moved. Valerius stood with the point still touching Eden's coat and Eden stood still and let it be true.
-
-The judge stood. "Touch," he said. "Valerius."
-
-The crowd broke into noise. Some cheered. Some clapped. Some just let out breath.
-
-Valerius did not lower his sword. The smile was gone. He looked at the place where his blade touched Eden's coat, a finger's width, then at Eden's eyes. Eden kept his face empty.
-
-Valerius shoved the sword back. "Again," he said.
+"Again," he said.
 
 The judge blinked. "The match is called."
 
-"I said again," Valerius said.
+"I said again," said Valerius.
+
+Valerius came off the rope in a rush, his blade low, and struck at Eden's legs. Eden jumped, landed on the chalk, and threw his sword up to block the next stroke. The wood cracked. He pushed, slid his foot round the prince's ankle, and dropped the prince onto the boards. Valerius rolled and sprang up. He struck again.
 
 The judge's voice hardened. "The match is called, Your Highness."
 
-Valerius stood still, jaw working once. Then he turned away so sharply the rope shook. He did not bow. He did not look at the crowd. He walked off the ring like the dirt had insulted him.
+For a long breath the prince did not move. The crowd had gone silent. Then Valerius lowered his blade, slowly, and the gold line went out of it like a lamp being turned down.
 
-Eden bowed to the judges. His hand was steady. His stomach was not. He had lost by a finger's width, and it felt worse than losing badly.
+"You lost," Felix said, from the rope.
 
-Felix met him at the rope with his coat.
-
-"You lost," Felix said.
-
-"Yes," Eden said.
+"Yes," said Eden.
 
 Felix looked at him, then at the ring, then back at him. "That was very... close," he said.
 
-"Yes," Eden said.
+"Yes," said Eden.
 
-Felix handed him the coat. "You are annoying," he said. It was the kindest thing he could have said in public.
+Eden limped back to the rope, his ribs aching under his shirt. He caught the rope with one hand and steadied himself. He let the breath go out of him in a long rough sigh. Behind him the crowd was still murmuring, a low, angry sound that rose and fell like surf on a shingle beach.
+
+Felix handed him his coat across the rope. "You are annoying," he said. It was the kindest thing he could have said in public.
 
 * * *
 
-Eden took the long way out of the senior ring. He needed air and space, and he needed to not stand where Valerius had almost said the real thing with his face. The crowd had already moved to the next match, voices rising as the bell rang again.
-
-Eden rounded the rope post and stopped.
-
-Rowan was there.
-
-He stood by the water barrels with his wooden sword strapped to his back and a towel around his neck, too pleased with himself for someone sweating that much.
-
-Ambrose Kell stood with him in the same pale gallery coat. A folded sponsorship paper hung from his hand. Two aides waited behind him, quiet and clean.
-
-Rowan saw Eden and lit up.
-
-"Eden!" he said. "Did you see? I won. He hit my shoulder and I hit his chest and then I forgot to breathe, but I won."
+"Eden!" he said. "Did you see? I won. He hit my shoulder and I hit his chest and then I forgot to breathe, but I won." Rowan waved his good arm from the front of the crowd.
 
 "I saw the end," Eden said.
 
-Kell smiled. "Mr. Dawn," he said, as if Rowan were a name in a book. "A strong performance."
+A soft voice came from the side of the rope, pleasant and clear. Kell smiled. "Mr. Dawn," he said, as if Rowan were a name in a book. "A strong performance."
 
 Rowan rubbed the back of his neck. "Thanks. I got lucky."
 
 "No," Kell said. "Luck does not carry itself like that."
 
-Eden stopped a few steps away. Kell did not look at him. That was worse than being looked at.
+He stood beside them in his pale coat, with a folded paper in one hand. He tapped it against his palm, once and then again, and his eyes were on Rowan's face.
 
-Kell tapped the folded sponsorship paper against his palm. "House Asterholt supports promising swords," he said. "And promising names. My house is preparing lamp-stone for the road season. Good light. Safe roads. The right names beside the right lamps."
+"House Asterholt supports promising swords," Kell said. "And promising names. My house is preparing lamp-stone for the road season. Good light. Safe roads. The right names beside the right lamps."
 
 Rowan blinked. "Road season?"
 
 "A sponsorship," Kell said. "Your training fees. Better equipment. A lamp-stone token for travel. Your name on the right list."
 
-Rowan's mouth opened, then closed. He looked at Eden. Eden kept his face still.
+Rowan's mouth opened. Felix, behind him, went still.
 
 Kell smiled and held out the sponsorship paper. "A simple thing," he said. "For a simple answer."
 
-The bell rang again behind them. Rowan looked at the paper, then at Eden, then at the paper.
+Eden watched Rowan's face. He watched the boy's hand lift toward the paper, slowly, the way a man reaches for a warm cup on a cold morning. He watched Clara, at the back of the crowd, lean on her cane and go still.
+
+"Rowan," said Eden quietly.
+
+Rowan stopped with his hand a finger's width from the paper. He looked at Eden. Then he looked at Kell, and at the lamp-stone token printed in gold at the bottom of the page, and his face went uncertain.
+
+"I'll think about it," he said.
+
+Kell's smile did not change at all. "Of course," he said. "Think as long as you like. The firm always wants one more."

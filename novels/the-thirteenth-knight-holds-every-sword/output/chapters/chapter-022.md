@@ -2,429 +2,462 @@
 
 The lower-city ice house smelled of wet stone and old blood.
 
-It was the ninth of December, and the cold in the racks bit through Eden's coat as soon as he stepped inside. Stone shelves ran in rows from the front door to the back wall. Blocks of ice sat under cloth and straw. Meat hooks hung empty above them.
+Eden stood in the service alley with his back to the wall and counted the guards by their breath.
 
-This was not a place that should have held children.
-Six children had been carried in the night before.
+Four on the ground floor.
 
-Vesk's voice came from the gallery above.
+Two on the gallery.
 
-Eden knew that voice. He had heard it in worse places than this.
+One at the officer room door.
 
-"Left rack. Two men. Move now."
+The count mattered. A wrong count meant a blade from the wrong corner. He kept his hand still on the hilt and listened again.
 
-It was not Vesk's voice.
+Cold air leaked through the wall seam. It carried another smell under the ice and blood, dry and bitter. Veil powder. Someone had used it here, or carried it in.
 
-It wore an officer's shape, borrowed from an Ashen terrorist's shadow. Eden had seen the change happen in the alley: Vesk stepping into the man's shadow, the dark seam closing, the borrowed shape settling over him like a coat. **[Mott]**. Eden knew the trick by name: Mott, a shadow disguise that broke if the real man spoke.
+The fourth bell had not rung yet.
 
-The real man was tied in the snow behind the ice house with cloth in his mouth.
+When it rang, the shift would change and Ashen rebels inside would have twice as many eyes for one bad minute.
 
-So the shadow held.
+"Children in the side cellar," Gorrath, the big vigil fighter, said beside him.
 
-The false orders carried.
+His voice was low.
 
-Eden stayed low behind the first rack and counted. Exa was already in his hand, wings folded, a plain black lance to anyone who looked.
+Eden nodded.
 
-Six men on the floor. Two above. One at the cellar door.
+He could hear them if he tried. Not words. Just small sounds, a cough, a foot on stone, someone trying to be quiet and failing.
 
-Small sounds came from behind that door. A breath. Cloth moving.
+"Then we end this before the bell," Eden said.
 
-The fourth bell would bring the shift change. They had to be done before then.
+He looked at the side door. That was the only way to the cellar. If the fight reached it, the children would hear everything. If they ran, they would run into steel.
 
-He waited for Vesk's next false order.
+He hated jobs like this. Too many rooms. Too many people who should not be there.
 
-It came from above, rough and sure.
+Across the alley, Vesk stepped out of the dark.
 
-"Back rack. Check the cellar. The officer wants the count before the bell."
+He was not wearing his own face.
 
-The man at the cellar door started to turn.
+A shadow lay over him like borrowed skin. The face on it belonged to an Ember terrorist officer Eden had seen on a watch list. The coat was wrong at the shoulders, but in dim light it would pass.
 
-The broad man there shifted his weight.
+Vesk wore a shadow disguise tool named **[Mott]**, and it held the borrowed face in place.
 
-Not much. Just enough.
+It would break if the real man spoke. Vesk knew that. He had practiced the voice in the yard once, and Eden had told him to stop because some things sounded too real when Vesk did them.
 
-The guard thought better of it and stayed where he was.
+He touched two fingers to his throat once, then walked to the ice house door.
 
-Eden let out one slow breath.
+Eden watched him go. Every time Vesk used [Mott], Eden felt the same tight pull in his chest. The disguise worked. That was the problem. Things that worked too well made people brave.
+
+Vesk banged on the door.
+
+"Open," he said in the Ember terrorist officer's voice. "Shift count."
+
+The guard inside swore.
+
+"Bells haven't rung."
+
+"Count now," Vesk said. "Or I count you."
+
+A pause. Eden counted his own breaths. One. Two. Three.
+
+The lock turned.
+
+The door opened. Vesk went in.
+
+Eden waited one breath.
+
+Two.
+
+He heard Vesk's boots on stone.
+
+He heard the guard step back.
+
+Then he moved.
+
+He stayed low, blade close, feet quiet on the wet stone. The cold from inside hit him at once.
+
+It smelled like meat, iron, and old smoke.
+
+Rows of stone racks filled the ground floor.
+
+Cold stores sat behind them, doors shut with iron bars.
+
+Hooks hung from chains.
+
+Some still held cloth.
+
+Some held nothing.
+
+A gallery ran above.
+
+The stair to the officer room climbed the far wall.
+
+Eden saw the side cellar door under it.
+
+A wooden bar sat across the door.
+
+From the inside.
 
 Good.
 
-Vesk pulled the cell. A woman Eden knew, Mirelle, held the high ground. The broad man at the door was Gorrath, and Eden knew him by sight.
+Someone in there had sense.
 
-Eden had the floor.
+Vesk was already in the middle of the racks.
 
-The ice made every step a lie. If he rushed wrong, he would die between hooks and straw.
+"All of you," he barked. "Out where I can see you. Now."
 
-He kept one hand on Exa's shaft and waited.
+Ashen rebel terrorist guards came.
 
-The guard by the cellar coughed. Another man rubbed his arms and stamped his feet. They were cold, bored, and armed. That was a bad mix.
+That was the bait.
 
-Vesk gave one more false order.
+They gathered between the racks, angry and half awake, looking at the borrowed face and not at the dark corners.
 
-"Hold. Eyes front."
+Some still had sleep in their eyes.
 
-The men obeyed the borrowed voice.
+Some had knives.
 
-They never looked at the shadow by the post where Eden stood.
+One man had a chain in his hand and no plan for it.
 
-That was their mistake.
+Vesk kept his chin up.
 
-Eden moved when the nearest guard turned his head.
+He let the borrowed face do the work.
 
-Below, the armed cell moved the way the voice told them to.
+"Count," he snapped. "Faster."
 
-"Left rack," one of them hissed.
+One guard pointed his blade at Vesk.
 
-Another man turned the wrong way.
+"You're not..."
 
-"There are four racks," he whispered.
+A dark figure dropped from the gallery. It landed behind the guard, hooked an arm around his neck, and ripped a guard blade from his hand. The guard swung back with his elbow, but the figure twisted away and drove him down to one knee.
 
-"Three," the first snapped.
+The guard froze.
 
-From the dark by the door, one of the Vigil men answered him, dry and quiet.
+The dark figure held the guard blade flat against the stone floor, not at a throat. It was Mirelle, a vigil blade. She did not look up. She did not need to. The point was made.
 
-"Four," he said. "Count the posts if your eyes are broken."
+The room broke.
 
-The guard swore and turned.
+The nearest guard lunged at Eden. He came fast and sloppy, all fear and metal. Eden stepped in on his front foot and turned his body into the cut. The man's blade scraped past Eden's shoulder and sparked off stone.
 
-That was when the room shifted.
+**[Shadow Swing]**. Eden pivoted on his front foot and swung low. His blade carried through the man's guard line and knocked the steel wide. Eden drove his elbow into the man's chest and shoved him back into the rack.
 
-The cell gathered between the racks, just as Vesk had pushed them to do. Boots scraped. Blades came out. Someone coughed in the side cellar behind the lower door.
+A second guard rushed from the right between two racks, too close for a full cut. Eden caught the man's knife wrist with his left hand and slammed it into the rack post. He kicked the man's knee out. The guard dropped, but a third man came behind him with a hook chain swinging for Eden's head.
 
-A child.
+Eden ducked under the chain and felt it tear air above his hair. He snapped his left hand open. **[Cold Gust]**. A hard lance of cold shot through the narrow gap between the racks and hit the chain man in the chest. The cold snapped over his coat and hands, ripped the chain loose, and threw him back into a stack of hooks where he stayed.
 
-Eden felt it in his teeth.
+A fourth guard tried to run for the cellar stair. Eden threw his knife and caught the man in the shoulder. The man screamed and stumbled into the rack, but he still reached for the stair rail. Eden closed the distance, grabbed him by the collar, and drove him down to the stone before he could rise. The man twisted and clawed at Eden's wrist. Eden slammed his head once hard against the stone floor, pulled the knife free, kept his knee on the man's back, and forced the blade from his hand.
 
-A dark figure moved at the top of the stair.
+"Left," Vesk shouted.
 
-He knew the shape before he saw the face. It was her.
+The shadow on his face flickered.
 
-She took a guard's blade from his hand as he passed the gallery rail. There was no struggle to see. One moment the man had steel. The next he was on his knees with his own arm twisted behind him and Mirelle's hand over his mouth.
+Eden saw it.
 
-Mirelle looked down at Eden.
+"Don't talk," Eden said.
 
-No signal.
+Vesk shut his mouth.
 
-No name.
+Good.
 
-She was waiting.
+A guard on the gallery raised a crossbow. Eden looked up. Too far. Too many racks in the way.
 
-The children's cellar door sat under the gallery stair. The broad man stood in front of it with his back to the wood and a great shield braced in both arms. No one else in the Vigil stood like that, as if the floor had been built to hold him.
+The crossbowman braced his feet and aimed down through the racks. Eden shoved a wounded guard aside, stepped into the open lane, and let **[Exa]** flash from his side.
 
-He did not look at Eden either. He looked at the room the way a wall looked at weather.
+**[Shadow Reach]**. The point sank into the shadow under the nearest rack and came out of another shadow across the gallery. It struck the crossbowman in the shoulder and knocked him back from the rail.
 
-The first Ashen rushed Eden between two racks.
+The crossbow clattered on stone. Eden pulled [Exa] back. His arm shook once. He made it stop. No time for that.
 
-Eden stepped in on his front foot.
+The officer room door opened above.
 
-The old habit took him before thought did.
+An Ember terrorist officer looked out.
 
-He turned his hip, let the man's line pass his shoulder, and cut back through the opening.
+He saw his own face standing on the floor below.
 
-**Shadow Swing**.
+The officer's mouth opened.
 
-The black edge of the lance head came around low and fast, close to his own leg, then up through the guard's guard. Steel rang. The man's weapon jumped wide.
+Vesk's borrowed face cracked like dry mud.
 
-The man swung again, shorter.
+Mott broke.
 
-Eden parried, took the inside, and drove him back into the ice rack with his shoulder. A hook fell from above and clanged beside them. Eden shoved the man down, hooked his ankle with the lance and dropped him flat. Then he kept moving.
+The officer stared at Vesk.
 
-A second man came from the right.
+Vesk stared back.
 
-A third from the gap ahead.
+Then Gorrath hit the stair. The big man went up three steps at a time and drove his shoulder into the officer room door. Wood split. Men shouted inside. Gorrath slammed through the broken door, caught the first man by the collar, and hurled him into the table. Something heavy fell.
 
-Too close.
+Eden took the stairs after him.
 
-No room for a full cut.
+The steps were slick.
 
-The racks made the space worse. Ice, wood, hanging hooks, straw underfoot. Every step had something waiting to catch a boot.
+He kept one hand on the wall and the other on his blade.
 
-Eden dropped the point, drew breath, and thrust.
+A man came down at him on the stair. Eden drove his shoulder up into the man's ribs and felt him fold. He grabbed the man's coat and shoved him hard into the wall before climbing on. The officer room was small and hot from a brazier.
 
-**Cold Gust**.
+Papers on the table.
 
-The lance line shot through the narrow gap between rack and post. It took the second man in the meat of the shoulder and punched him into the straw. The third slipped on ice and went down hard.
+A coat on a hook.
 
-Eden stamped the third man's wrist. The knife skittered under the rack.
+Two Ashen rebel terrorists reaching for blades.
 
-He did not stop to finish it. The floor was still moving.
+Gorrath knocked one into the wall with his forearm and pinned him there by the throat. The man clawed at Gorrath's wrist, but Gorrath slammed him into the wall again and took his knife. Eden caught the other man's wrist and slammed the blade down on the table. He wrenched it free when the man kicked the papers loose. The man swung with his free hand, but Eden hit him once in the jaw and took the blade away.
 
-Another terrorist came around the far post with a hook chain in both hands. He swung it low. Eden jumped the chain, felt it kiss air under his boots, and landed on the wrong foot on ice.
+"Done," Gorrath said. Below, the fight was still moving.
 
-He slid.
+Eden went to the rail.
 
-The hook came back high.
+The rank and file were still between the racks, blades up, eyes wild.
 
-Eden dropped under it. His shoulder hit a rack post. Pain flashed down his arm. He kept Exa up.
+Too many. If they kept fighting, someone would run toward the side cellar. Or someone would throw a blade wild. Or fire. The cellar door was too close.
 
-The chain man rushed in to use the weight.
+Eden breathed in.
 
-Eden stepped inside the swing, drove his elbow into the man's throat, and cut across the chain hand. The chain fell. The man went back into the rack and stayed there.
+He let the cold settle.
 
-A fourth came straight over the fallen one.
+Then he spoke from the dark.
 
-No room. No time.
+Not once.
 
-Eden met him steel to steel. Once. Twice. The third hit jarred Eden's teeth. The man was stronger and had room behind him.
+Thirteen times.
 
-Eden did not.
+His voice came from the shadow under the rack.
 
-He gave ground one step, let the man follow, then shifted left where the ice dipped.
+From the shadow under the stair.
 
-The man's boot went out.
+From the shadow behind the cold store door.
 
-Eden caught the opening and drove him face-first into the straw bale.
+From the gallery rail.
 
-Another came at him from behind the rack.
+From the officer room.
 
-Eden turned on the sound, blocked late, and felt the cut glance off his sleeve. He drove his forehead into the man's nose and hit him twice in the ribs.
+From places he was not.
 
-The man folded. Eden punched him, shoved him into the rack, and spun.
+**[Name Answer]**.
 
-A knife flashed from the side. Eden knocked it away with Exa's guard, stepped in, and cut the man's belt so he tripped. He kicked the thrower's knee out. The man went down cursing.
+"Drop it."
 
-The cold store had become noise all at once. Shouts. Steel. A rack tipping. Someone above yelling for the back door.
+The voices said the same words at the same time.
 
-Someone shouted from above.
+The guards froze.
 
-"Now!"
+One looked left.
 
-The false officer's voice cracked with it.
+One looked right.
 
-The shadow held.
+One looked at the ceiling like the stone itself had spoken.
 
-The cell broke toward the sound.
+Their blades hit the floor.
 
-Bad choice.
+One man dropped to his knees.
 
-Eden ran for the stair.
+Another raised his hands and looked around for the voices.
 
-A man lunged from between the racks to cut him off. Eden dropped low, slid on one knee over the ice, and came up under the man's arm. He struck the lance butt into the man's ribs and shoved him into the post.
+He found no one.
 
-Another blade came down from the stair edge.
+That was the point.
 
-Eden caught it on Exa and felt the shock run to his shoulder. The man above leaned into the cut, using height and weight.
+The Ember guard near the center counted the racks with his eyes.
 
-Eden shoved back, boot on the step, teeth clenched.
+"Six... seven..."
 
-He gave one inch.
+"Five," a vigil man said from behind him. "You missed two. We didn't."
 
-Not two.
+The guard shut his mouth.
 
-He twisted his wrist, broke the bind, and kicked the man's knee. The man fell sideways into the rail.
+Gorrath was already off the stair and moving.
 
-Another guard came up the steps behind him. Eden met him head-on, blocked the first cut, and took a fist to the jaw.
+He did not go for the prisoners.
 
-He tasted blood.
+He went to the side cellar door.
 
-Eden answered with a short headbutt and a hard shove. The guard tumbled back down two steps and did not rise.
+He put his back to it and spread his arms wide.
 
-A crossbowman on the gallery saw him and raised the bow.
+A child cried behind the wood.
 
-Mirelle moved first.
+Another voice hushed the child.
 
-She stepped through a black opening in the air beside the rail and came out behind the man as if the space between had lied. The bowstring snapped loose into the ceiling. The man fell across the gallery floor.
+Gorrath's face did not change.
 
-The opening closed.
+He planted his feet like a door frame.
 
-Below, one of the cell men grabbed a fallen axe and charged the cellar door.
+"No one passes," he said.
 
-The broad man met him with the rim of his shield, not its face. He knocked the axe aside, hooked the man's ankle, and put him flat on the stone.
+Mirelle stood below the gallery, blade in hand, looking at the far wall.
 
-He still did not leave the cellar door.
+A dark opening hung there for one breath.
 
-He took the stair three steps at a time.
+Not stone.
 
-The officer room was at the top, behind a plank door.
+Not shadow.
 
-Two leaders waited inside.
+Just a black cut in the air.
 
-One had a map case. The other had a knife and a child's toy bell in his hand.
+Mirelle stepped through it and came out behind the last armed man by the cellar stair. She struck once across his arm and ripped the blade from his grip. Then she drove him face-first into the stone. The man fell and stayed down. The dark opening was gone.
 
-The bell made Eden see red.
+The ice house went quiet.
 
-He went in.
+Only the brazier crackled. Only the children breathed behind the door. Then the fourth bell rang outside. The shift change.
 
-The man with the knife came fast.
+Eden looked at the prisoners on the floor. If they had been one minute later, the door would have opened to twice as many. He let out one slow breath. One minute. That was all it had been.
 
-Eden cut, missed by a finger, and felt the knife scrape his coat.
+Eden went back into the officer room.
 
-The man came again, low and quick. Eden stepped back into the table edge and blocked high. The knife slid off Exa and bit wood.
+The coat on the hook was wet at the hem.
 
-The leader drove in with his shoulder. Eden hit the table, slipped on papers, and barely got his blade between them. The knife tip scratched along Exa's flat and rang by his ear.
+He searched it.
 
-Eden shoved him off, kicked the table into his knee, and cut for the wrist.
+His fingers found paper.
 
-The man jerked back. Exa's edge took cloth, not flesh. Eden drove a boot into his shin and cut again.
+A folded officer plan.
 
-The man slashed again. Eden caught the blade on Exa, turned it aside, and drove his knee into the man's thigh.
+He opened the officer plan on the table.
 
-The leader stumbled into the wall.
+Three columns.
 
-Eden lunged, caught his coat, and slammed him down onto the table.
+Ball.
 
-The man kicked out, catching Eden's hip. Eden rode the hit, pinned the arm, and drove a fist into his jaw. He wrenched the knife hand down and slammed it once against the table edge.
+South.
 
-The second leader grabbed for the map case and the door at once.
+Wall.
 
-The gallery was too tight. Rack below. Rail behind. Two men in front.
-
-He could not cross it in time.
-
-He looked at the shadow under the map table.
-
-Then at the shadow behind the second man by the far wall.
-
-Eden drove Exa's point down.
-
-**Shadow Reach**.
-
-The black point sank into the shadow under the table.
-
-It came out of the shadow behind the far man.
-
-The man stiffened. The map case fell from his hand.
-
-The first leader turned, wild.
-
-Eden was already there, close enough to smell gray dust on his coat. Gray veins showed under the skin at the man's neck, dark and wrong beneath the collar.
-
-A graft.
-
-That was why the room had felt wrong from the first step.
-
-The man spat and swung.
-
-Eden caught the wrist, slammed him into the wall, and ended it.
-
-The knife fell.
-
-The toy bell hit the floor and rang once.
-
-Once was enough.
-
-The sound went through the ice house like a small bell in a church.
-
-For a breath, nobody moved.
-
-Below, the remaining men froze.
-
-The false officer voice was gone now. Vesk stood at the gallery rail in his own shape again, black Void armor and one slit of light in the helm, a blade in his hand.
-
-The rank and file looked up.
-
-They saw Vesk.
-
-They saw Eden.
-
-They saw Mirelle on the rail.
-
-They saw Gorrath below, unmoved before the cellar door.
-
-Then voices came from the dark.
-
-Not one.
-
-Thirteen.
-
-From the racks. From under the stair. From the shadow behind the broken door. From the black corners where no one had been standing a moment before.
-
-**Name Answer**.
-
-"Drop the steel."
-
-The words came together.
-
-The men below broke.
-
-Swords hit stone. A hatchet slid across the ice and spun to a stop.
-
-One tried to run for the cellar.
-
-The broad man did not lift the shield.
-
-He only stepped into the man's path.
-
-The man stopped as if he had hit a wall.
-
-He dropped his knife.
-
-Another man looked at the front door.
-
-Vesk was there now, no borrowed face left on him. Just Vesk in his armor, the helm open, wet-haired and tired, with a cut on his cheek and his blade low.
-
-"That door's worse," Vesk said.
-
-The man believed him.
-
-He knelt.
-
-It was over.
-
-The fourth bell rang somewhere in the city.
-
-Shift change.
-
-Late.
-
-Eden breathed through the burn in his shoulder.
-
-The cut in his coat had not reached skin.
-
-One man down by the rack. One by the table. Two disarmed on their knees. No one left with a blade.
-
-Below, Gorrath still held the children's cellar door.
-
-He did not open it until Vesk gave the all-clear from the stair. Even then he moved the shield first, body second, making a space with his own frame before he let the door swing.
-
-A woman came out with a child in her arms. Then another. Then a boy holding his sister's sleeve so hard his fingers had gone white.
-
-He said nothing.
-
-He just kept the path clear.
-
-Mirelle came down from the gallery and checked the back passage. No one followed her. No one tried.
-
-Eden looked at the two leaders near the stair.
-
-He did not look at them longer than he had to.
-
-He took the map case from the floor.
-
-The paper inside was damp with cold.
-
-The Ball column was on top.
-
-Names. Routes. Times.
-
-One line had been marked harder than the rest.
+The Ball column had one name circled.
 
 Rowan.
 
-He turned the page.
+Eden's stomach went cold.
 
-The south column was worse.
+The South column was worse.
+
+He read it once.
+
+Then again.
 
 The camp opens at the south gate after the Ball, while the Vigil is in the atrium.
 
-He read the last line.
+The third name is already at the Wall.
 
-The third name was already at the wall: Piers Lund.
+Eden read the line a third time.
 
-He was not a name on a missing list anymore.
+It did not get better.
 
-He was a line in a plan.
+The Ball was not the only blade.
 
-Behind him, Vesk came to the door.
+It was the noise.
 
-Mirelle said nothing from the gallery.
+The south gate was the hand under the noise.
 
-Gorrath held the children's cellar door until the last child was lifted out.
+And the Wall was already touched.
 
-The place smelled of wet stone and old blood.
+Vesk came in, face bare now, breathing hard.
 
-Now it smelled of gray dust too.
+"Well?" he asked.
 
-Eden folded the paper and put it inside his coat.
+Eden turned the paper so he could see.
 
-Vesk read the page. His jaw tightened once.
+Vesk's eyes moved down the lines.
+
+He stopped at the third column.
+
+"Piers," he said.
+
+Piers Lund.
+
+The third student.
+
+On the south column.
+
+Eden felt the name sit wrong in his mouth.
+
+A student. A name on a list. A name on a war plan. That was worse.
+
+Eden folded the plan and put it inside his coat.
+
+A sound came from the floor below.
+
+A wet cough.
+
+One rebel from Ashen side was trying to sit up.
+
+Gorrath held him by the collar.
+
+The man's sleeve had torn.
+
+Under it, the graft in his arm was black and swollen.
+
+Gray veins ran from it into his skin.
+
+Not red. Not black like old blood. Gray. Like ash under skin.
+
+The man smiled through blood.
+
+"Too late," he said.
+
+Eden looked at the gray veins.
+
+Then at the plan in his coat.
+
+The Ball.
+
+The south gate.
+
+The Wall.
+
+Too many places. Too little time.
+
+Gorrath came up the stair with the wounded Ember rebel terrorist held by the collar.
+
+The man left blood on the steps.
+
+Gorrath did not look sorry.
+
+He set the man down hard.
+
+"He can walk," Gorrath said.
+
+The man coughed blood and proved him half right.
+
+Mirelle wiped her blade on a dead man's coat and said nothing.
+
+Vesk stood by the table, still pale from the broken disguise.
+
+He rubbed his throat.
+
+"Don't say that worked," he said.
+
+"It worked," Eden said.
+
+Vesk gave him a tired look.
+
+"I hated that."
+
+"Good," Eden said. "Then you won't get proud."
+
+Eden looked at the plan again.
+
+Rowan's name sat in the Ball column like it belonged there.
+
+It did not.
+
+He folded the paper smaller.
+
+"We take this to Ysolde," he said.
+
+No one argued.
+
+The ice house smelled of cold meat and blood.
+
+The children were still alive behind the door.
+
+That was the only good part.
+
+Eden listened for one more cry from the cellar.
+
+He heard none.
+
+Just breathing.
+
+He took that and held onto it.
+
+It would have to be enough for tonight.
+
+The rest was waiting on paper.
+
+And paper was already moving.
+
+Eden folded the plan once more and kept his hand on it as they went back down the cold stone stair together in silence once again.

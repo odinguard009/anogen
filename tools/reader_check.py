@@ -6,8 +6,8 @@
 
 Measures (bands from the owner's two reference novels, input/research of the novel):
   sentence mean (7-13 words), tiny paragraphs of 6 words or fewer (at most 45%), runs of 4+ tiny paragraphs (at most 2),
-  glue words but/so/because/then (at least 5 per 1000 words), thought words in narration (at least 1 per 120 narration
-  words; the references: about 1 per 60), silence lines ("He said nothing.", "Nothing.", "Not a ripple.") (at most 1),
+  glue words but/so/because/then (at least 5 per 1000 words), thought words in narration (at least 1 per 180 narration
+  words; the references: about 1 per 130; ours before 2026-12-10: 1 per 256), silence lines ("He said nothing.", "Nothing.", "Not a ripple.") (at most 1),
   paperwork words (at most 3 per 1000), machine-part kinds per scene (at most 3), one device named with two words in one
   scene (wire/line/rope), direction words (at most 8 per 1000).
 HONEST LIMITS: these are proxies. A thought line is found by words such as wanted, planned, guessed, maybe, good, bad,
@@ -21,8 +21,8 @@ from common import CHAPTERS, DRAFTS, read
 
 GLUE = re.compile(r"\b(but|so|because|then)\b", re.I)
 THOUGHT = re.compile(r"\b(wanted|wants|needed|plan|planned|guess|guessed|probably|maybe|perhaps|thought|wondered|decided|"
-                     r"meant|which meant|good|bad|stupid|annoying|useful|fine|better|worse|clever|odd|wrong|right|liked|"
-                     r"did not like|hoped|knew|understood|realized|if)\b", re.I)
+                     r"meant|hoped|realized|understood|liked|disliked|did not like|stupid|annoying|useful|clever|odd|"
+                     r"good\.|bad sign|filed|noticed)\b", re.I)
 SILENCE = re.compile(r"^(?:(?:He|She|[A-Z][a-z]+|They|No one|Nobody|Neither of them)\s+(?:said nothing|did not (?:answer|speak|move|reply|look))[^.]*\.|"
                      r"Nothing\.|No one spoke\.|Nobody spoke\.|Not [^.]{1,30}\.)$")
 PAPER = re.compile(r"\b(stamps?|forms?|registers?|signatures?|signed|seals?|sealed|files?|filed|cop(?:y|ies)|ledgers?|"
@@ -85,7 +85,7 @@ BANDS = {   # calibrated 2026-12-10 on the two references' ch 101+ (most of thei
     "tiny paragraphs %": (None, 45),
     "runs of 4+ tiny paragraphs": (None, 2),
     "glue per 1000": (5, None),
-    "narration words per thought": (None, 120),
+    "narration words per thought": (None, 180),
     "silence lines": (None, 1),
     "paperwork per 1000": (None, 3),
     "max machine-part kinds in a scene": (None, 3),

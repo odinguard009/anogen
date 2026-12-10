@@ -1,366 +1,198 @@
-# Chapter 62: Light Gap
+# Chapter 62: Witness
 
 "Sit down and look normal," Seraphine said.
 
-Lysette sat down.
+Lysette sat down. She had been standing at the end of the upper bench for ten minutes with her register open against her chest, watching the crowd below her, and she had not once looked normal. She knew that. She could feel it in her shoulders and in her jaw, and in the faint cold ache behind her left eye that had not gone since the morning.
 
-On Sunday morning, 14 March PR 113, the Hallowcrest lists yard was bright with banners and dirt.
+She sat, and opened the register on her knee, and began to write.
 
-Lysette Hollen kept her notebook shut on her knee until she found a place to sit. The Silver Lists tournament had rolled into its second day with the same noise and less patience. Students crowded the stands. A boy below dropped a meat pie and swore at it like the pie had made a choice.
+Her mother had taught her to write in a register when she was seven, in a plain cold room with a window that faced the river. The lessons had never been about the words. They had been about the columns, and the dates, and the way a line of ink could tell a truth without raising its voice. Lysette had loved them, and had never once told anyone why.
 
-Lysette opened her notebook on her knee. The page already held yesterday's scores, neat lines, and one blot where Felix had leaned too close with a cup.
+*Sunday, 14 March. Silver Lists, second day. Upper bench, east side.*
 
-Seraphine sat on Lysette's left, boots planted, eyes moving over the noble seats above the rope. Rowan sat on the step below them with his chin in his hands, watching the crowd as if the crowd might throw a punch. Felix sat on Lysette's right with a pair of dice hidden badly in his palm.
+Felix was on her right, with his elbows on his knees and a small leather cup in his hand. He shook it once, very softly, and a pair of dice rattled inside.
 
-"Why do you have dice?" Lysette asked.
+"Why do you have dice?" Lysette asked, without looking up.
 
-"For luck," Felix said.
+"For luck," said Felix.
 
 "That is not luck," she said. "That is dice."
 
 Felix looked wounded. "They can be both."
 
-He shook the dice once, soft, so the sound would not carry. The boy on the bench below him still heard it and turned his head like a fish smelling bait. Felix smiled his innocent smile, which was never innocent."
+He shook the cup again, softer still, so the sound would not carry. The boy on the bench below him still heard it. He turned round, scowling, and Felix smiled at him with great innocence, and the boy turned back again.
 
-Rowan pointed at the far rope. "That boy in green is about to cry."
+* * *
 
-"He's about to lose," Seraphine said. "Same thing here."
+Rowan pointed at the far rope with a bread roll. "That boy in green is about to cry."
 
-Lysette looked at the field.
+"He's about to lose," said Seraphine. "Same thing here."
 
-Two first-years circled each other with wooden swords. Their guards were too high. Their feet were too loud. The judge looked tired.
+Lysette wrote *green boy, losing* and underlined nothing.
 
-It was all ordinary. That was the problem. Ordinary meant people stopped looking closely.
+Below them the ring was busy. The junior matches ran from the morning bell until the lamps were lit, and the bells of the chapel rang out over the roofs at every change of the round, and the banners hung over the rope in long bright bars, and the crowd moved round the boards like water round a stone. The prince had not yet come down from the gallery.
 
-Lysette wrote: *Second day. Crowd larger. Judges tired.*
+Lysette could see him from where she sat, past the flag and the crowd and the bright hanging banners, a straight figure at the gallery rail, with his hands folded behind him and his eyes on the ring. Everyone in the hall knew that. They were pretending not to look for him.
 
-Seraphine leaned in. "Write that the prince is late."
+"Write that the prince is late."
 
 "Is he?" Lysette asked.
 
-"Yes," Seraphine said. "Which means everyone is pretending not to wait."
+"Yes," said Seraphine. "Which means everyone is pretending not to wait."
 
-Lysette glanced up at the noble seats. Empty place. White cloth. No Valerius. The empty seat mattered more than a full one. People kept looking at it and then looking away.
+Lysette wrote it. Her pencil was steady. Her hand was not, quite, but the pencil did not show it.
 
-She wrote: *Prince absent.*
+The gallery above them was bright with the morning light through the high glass. Somewhere under it a stove ticked, and a cadet sneezed three times in a row, and the rest of the hall laughed at him. A few of the seated guests had brought their own rugs and small cups, and one old lady in a feathered hat was complaining, in a carrying voice, about the draught from the doors. Lysette wrote that down too. It was the kind of thing that a Witness could never see, and that a register could always keep.
 
-Rowan twisted around. "Do we have jobs?"
+* * *
 
-"No," Felix said.
+"Do we have jobs?" Rowan twisted round on the bench, looking from one of them to the next.
 
-"Yes," Seraphine said at the same time.
+"No," said Felix.
+
+"Yes," said Seraphine, at the same time.
 
 Lysette kept her pencil moving. "Rowan watches the crowd. Seraphine watches the noble seats. Felix watches the betting boys."
 
 Felix blinked. "Why do I get the bad one?"
 
-"Because you are already looking at them," Lysette said.
+"Because you are already looking at them," said Lysette.
 
-Felix looked down at the boys passing coins under the bench, then back at Lysette. "...Fair," he said.
+Felix looked down at the boys passing coins under the bench, and then back at Lysette. "...Fair," he said.
 
 Rowan saluted with two fingers. "Crowd watcher."
 
 Seraphine smiled without looking away from the upper seats. "Noble watcher."
 
-Felix shook the dice once in his palm. "Bad one."
+Felix shook the dice once in his palm, very gently, the way a man holds a wounded bird. "Bad one," he said.
 
-Lysette gave him a flat look. He put the dice in his pocket. Then took them out again.
+"Do not write that."
 
-Lysette watched him roll them against the bench, once, twice, under the edge where the judge could not see. The boy beside him groaned and handed over a coin. Felix grinned and scooped the dice up.
-
-Lysette wrote: *Felix cheating at dice.*
-
-Felix leaned over. "Do not write that."
-
-"I already did," Lysette said.
+"I already did," said Lysette.
 
 "It was practice," he said.
 
 "For what?"
 
-"Winning," Felix said.
+"Winning," said Felix.
 
-Seraphine snorted.
-
-Rowan did not turn around. "Two boys by the drink barrel are getting angry."
+Rowan did not turn round. "Two boys by the drink barrel are getting angry."
 
 "Angry how?" Seraphine asked.
 
-"Angry stupid," Rowan said.
+"Angry stupid," said Rowan.
 
-"Let them be stupid somewhere else," Seraphine said.
-
-Rowan kept watching them anyway. That was his job now, and Rowan took strange jobs seriously when no one called them jobs.
-
-The match below ended with a clumsy tap to the shoulder. The crowd clapped anyway. A trumpet sounded wrong and then tried again.
-
-Lysette's pencil stayed steady. Her chest did not.
-
-She had slept badly. Every time she closed her eyes she saw the yard from yesterday: Eden stepping back, the banner shadow moving, Eden stepping in.
-
-It had been one step. One clean touch.
-
-Luck, the judge had said.
-
-Lysette had written *luck* in her notebook. The word still looked wrong. Luck did not move feet sideways in a shadow. Luck did not leave a shape her eyes could not hold.
+"Let them be stupid somewhere else," said Seraphine.
 
 * * *
 
-The yard settled into the long middle of the day.
+Felix passed a fistful of coins down the bench to Rowan, who took them with great dignity and counted them into his palm.
 
-That was the dangerous part. Not the opening. Not the final. The middle, when everyone got used to the noise.
+"Team work," said Felix, handing them over.
 
-Lysette liked the middle. It made patterns easier to see.
+"You stole those," said Seraphine.
 
-Rowan kept counting heads in the crowd and muttering numbers. Seraphine watched the noble seats and named every coat that mattered. Felix lost one coin, won two, and looked offended when a younger boy asked for his dice back.
+"I borrowed them," said Felix.
 
-"Team work," Felix said, handing them over.
-
-"You stole those," Seraphine said.
-
-"I borrowed them," Felix said.
-
-"From his hand," Seraphine said.
+"From his hand," said Seraphine.
 
 Felix considered this. "Fast borrowing."
 
-Lysette almost smiled. The smile did not stay. It was easier to let the yard be loud and simple than to look at the one thing that was not simple.
+Lysette wrote *fast borrowing* and then, very small, *the boy with the coins was not cross about it*. Then she looked up at the ring again, and her pencil stopped.
 
-She looked back to the field.
-
-The next match was older boys. Better feet. Cleaner guards. The kind of match where one mistake mattered.
-
-She should have been watching them. Instead she looked at the place near the north flag pole.
-
-The blue banner hung limp in the still air now. No shadow jumped across the dirt. No judge called Eden's name. No one stood where he had stood.
-
-Lysette's fingers tightened on the pencil.
-
-"Lysette," Seraphine said.
+"Lysette," said Seraphine.
 
 Lysette blinked. "What?"
 
 "You were staring at nothing."
 
-"I was staring at the pole," Lysette said.
+"I was staring at the pole," said Lysette.
 
-"That's worse," Seraphine said.
+"That's worse," said Seraphine.
 
-Rowan glanced back. "Why the pole?"
+Rowan glanced back over his shoulder. "Why the pole?"
 
-Lysette could have said *no reason*. She could have said *thinking*. She could have said *eat your bread and stop asking*.
-
-The words lined up in her mouth. She did not say them.
-
-"I want to check something," she said.
+"I want to check something," said Lysette.
 
 Seraphine's eyes narrowed a little. "Check what?"
 
-Lysette opened her notebook to yesterday's page.
+Lysette did not answer. She was looking at the north flag pole in the corner of the ring,
 
-The note was there in her own hand.
+She had watched Eden fight on Saturday from the far side of the rope, and she had watched him fall, and she had watched the shadow of the banner slide under his foot like a cat under a door. Every part of her had wanted to shout. She had written the hour instead.
 
-*Wren vs upper-year challenger. Pinned at north flag pole. Banner shadow moved. One step. Touch to sleeve. Judge called luck.*
+She was looking at the north flag pole in the corner of the ring, where the red banner hung from its top, and at the brass lamp on its bracket below. She had watched the banner move on Saturday. She had written down the hour. Her Witness had taken the light from the lamp and the shadow of the cloth, and laid them out in pale lines across the page, and in the middle of those lines there had been a gap.
 
-The pencil marks were clean. The facts were clean.
-
-Too clean.
-
-Lysette looked at the empty ring.
-
-She let her breath slow.
-
-Witness was not a spell she liked to use in public. It pulled old moments up over the present like wet paper over ink. It made her eyes sting. It made people ask questions.
-
-But the yard was loud. Everyone was watching the new match.
-
-No one was watching her.
+It was shaped like a person. It was about the height of a boy. It was the place where Eden had stood before the shadow moved.
 
 "Keep watching," Lysette said.
 
 Rowan gave a lazy thumbs up. "Crowd."
 
-Seraphine's voice was softer. "Noble seats."
+"Noble seats," said Seraphine, softer.
 
-Felix said, "Bad one," and shook someone's coin in his fist.
-
-Lysette lowered her eyes to the page. She touched the edge of the paper and made her breathing slow.
-
-The noise of the yard felt far away already.
-
-**[Witness]**.
-
-The yard blurred.
-
-Sound dropped away first. The trumpet went dull. The crowd became a far murmur. The sunlight thinned. Then yesterday came up over today.
-
-The same rope. The same pole. The same dirt.
-
-Eden stood at the north flag pole with his wooden sword up. The upper-year challenger pressed in. The judge lifted his hand.
-
-Lysette held the image and kept it still. Her stomach tightened.
-
-She watched the banner move. She watched the shadow stretch. She watched Eden's feet.
-
-There.
-
-The dark under the banner should have held boots, dirt, weight, a body making a choice.
-
-It did not.
-
-For one thin slice of time there was a light-shaped gap where Eden stood.
-
-Not empty ground. Not shadow.
-
-A gap.
-
-The shape of him was missing from the place he should have been.
-
-Lysette's breath caught. The image slipped. The yard noise rushed back in. The present hit her eyes like sun on water. She gripped the notebook hard.
-
-Her pencil was already moving before she knew she had picked it up.
-
-*Light-shaped gap where—*
-
-She stopped.
-
-The words sat on the page like a shout.
-
-Seraphine was looking at her now.
-
-Not the noble seats.
-
-Her.
-
-"You went pale," Seraphine said.
-
-"I'm fine," Lysette said.
-
-That was too fast.
-
-Seraphine's gaze dropped to the notebook.
-
-Lysette's hand closed over the page.
-
-The pencil left a dark mark under her thumb.
-
-Felix turned too. "Are you sick?"
-
-"No," Lysette said.
-
-Rowan looked back from the crowd. "She looks sick."
-
-"I look normal," Lysette said.
-
-"You look like a person trying to look normal," Seraphine said.
-
-Lysette forced her fingers to loosen.
-
-She looked down at the page.
-
-The words were still there.
-
-*Light-shaped gap where—*
-
-If she finished the line, it became a record.
-
-If it became a record, it could be read.
-
-If it could be read, it could be found.
-
-Lysette shut the notebook.
-
-The sound was small.
-
-It felt loud.
-
-Seraphine watched her hand. "What did you see?"
-
-"Nothing," Lysette said.
-
-Seraphine did not smile. "That's the wrong answer."
-
-Lysette held the notebook against her stomach.
-
-The yard noise went on around them. Cheers. A bell. Someone selling apples. Someone laughing too hard.
-
-Flat surface.
-
-Her heart was not flat.
-
-"Later," Lysette said.
-
-Seraphine held her eyes for one more breath.
-
-Then she looked back to the noble seats.
-
-"Fine," she said. "Later."
-
-Felix leaned in. "Can I still be in the notebook?"
-
-"No," Lysette said.
-
-He looked relieved.
+Felix said, "Bad one," and shook somebody's coin in his fist.
 
 * * *
 
-Near noon the crowd shifted.
+The **[Witness]** was the one thing in the register that she had never shown anyone. It was not a book. It was a small brass ring under her palm, and a thin white line that ran out from it across the page when she pressed. It did not draw pictures. It replayed what had been seen, for a little while, in pale ink, as if the light had remembered its own shape.
 
-It was not the same as a cheer. Cheers rose and fell. This was different. Bodies turned. Voices changed shape. Even Rowan noticed.
+She had used it twice in her life. Once on a dead boy's record, and once on the north stair at the Wall.
 
-He stood up on the bench step. "That's not a match."
+She put her palm on the page now, quite openly, under the cover of the register. She felt the cold brass press against her skin.
 
-Seraphine was already looking. "Gate."
+The line of light ran out. The gap was still there. The banner's shadow curved across the boards, and the flag pole stood up in its corner, and the place where Eden had been was a hollow in the ink, a blank the shape of a boy.
 
-Lysette followed her gaze.
+Lysette's breath caught. She had known it would be there, and it still hit her like cold water. Her hand shook once on the brass, and then it was still again.
 
-At the yard gate, city police in blue-gray coats were coming through the crowd. Not school guards. Not house men.
+"You went pale," said Seraphine, quietly, from the other end of the bench.
 
-City police.
+"I'm fine," said Lysette.
 
-Six of them first. Then two more behind.
+Felix turned too. "Are you sick?"
 
-They moved with the tired, sure pace of people who expected doors to open.
+"No," said Lysette.
 
-The crowd opened.
+Rowan looked back from the crowd. "She looks sick."
 
-A woman walked between them.
+"I look normal," said Lysette.
 
-She wore a plain coat with a chain at the collar. Her dark hair was pinned back tight. She looked at the yard the way Lysette looked at a page: quickly, fully, and without wasting movement.
+"You look like a person trying to look normal," said Seraphine.
 
-Lysette's stomach went cold.
+Lysette took her hand off the brass. Her fingers left a faint pale print on the rim. The line of light died. The page went flat and white under the lamp, and the gap was gone, and only her own neat handwriting was left, with the hour written neatly at the top.
 
-Commissioner Elara Hollen, head of the city police.
+Seraphine watched her hand. "What did you see?"
 
-Her mother.
+"Nothing," said Lysette.
+
+Seraphine did not smile. "That's the wrong answer."
+
+"Later," said Lysette. She did not say it unkindly.
+
+"Fine," said Seraphine, after a long moment. "Later."
+
+Felix leaned in close, with the dice in his fist and his face very serious. He smelled of hot sugar and the cheap soap from the locker room. He had not shaken the cup for a full minute, which for him was a sign of real feeling. "Can I still be in the notebook?"
+
+"Yes," said Lysette.
+
+She shut the register with a snap. She did not write the gap. She had meant to. She had the pen in her hand and the word *Eden* halfway out before she stopped, and she closed the book over it and sat with her palm flat on the cover.
+
+* * *
+
+The bell for the afternoon rounds rang across the hall, and the sound went up into the painted sky and came back down again softened. The crowd surged toward the rope. He stood up on the bench step. "That's not a match." Seraphine was already looking. "Gate." Near the gallery stairs a usher raised his hand, and a door banged open, and a woman in a dark gray coat came in with her hat in her hand and her face closed and careful.
+
+Lysette knew the coat. It was dark gray wool, cut close at the shoulders, with a single silver pin at the collar. She had seen it in the back of a police car on the river road, the week the Ball's guest list had been pinned to the Committee doors. Commissioner Elara Hollen, head of the city police, was her mother.
 
 Felix saw Lysette's face. "Friend of yours?"
-
-Lysette did not answer.
 
 Seraphine's voice came low. "That's the commissioner."
 
 Rowan blinked. "The police one?"
 
-"Yes, Rowan," Seraphine said. "The police one."
+"Yes, Rowan," Seraphine said. "The police one." She said it flatly, the way one might name a weather front.
 
-Commissioner Hollen spoke to one of the officers. The officer nodded and peeled away toward the school office. Two others stayed near the gate. The rest waited behind her.
+Felix stood up so fast he dropped a coin. It rolled under the bench and nobody went after it. Rowan stepped aside. Seraphine stayed seated, but her back went straight.
 
-Her eyes moved over the stands.
-
-Found Lysette.
-
-The look did not change much.
-
-It never did.
-
-Commissioner Hollen walked up the steps.
-
-People moved out of her way without being asked.
-
-Felix stood up so fast he dropped a coin. Rowan stepped aside. Seraphine stayed seated, but her back went straight.
-
-Lysette stood.
+Lysette Hollen stood. Her knees were not quite steady, but she made them hold.
 
 "Mother," she said.
 
@@ -376,40 +208,20 @@ She looked at Lysette's face, then at the notebook in her hands, then back to he
 
 Lysette said nothing.
 
-Hollen's mouth moved, almost a smile. "Your notes are still neat?"
+Hollen's mouth moved, almost a smile. It was the smile of a woman who had been surprised by an answer and liked it anyway. "Your notes are still neat?"
 
-The question was soft.
+The question was soft. It still made Lysette's fingers tighten round the notebook.
 
-It still made Lysette's fingers tighten around the notebook.
-
-"Neat enough," Lysette said.
+"Neat enough," said Lysette. It came out flat and careful, the way she had learned to say things to her mother.
 
 Hollen glanced at the yard. "We arrived this morning. Spring hearing business. I wanted to see the school before the office took me."
 
 "And?" Lysette asked.
 
-Hollen looked back at her.
+Hollen looked back at her. "And I wanted to see you," she said.
 
-"And I wanted to see you," she said.
+The words should have been warm. They were the kind of words a mother says when she has already decided what she will do next. They were warm. That was what made it hard. Lysette felt the shut notebook press against her stomach. The gap was inside it, not written, but there.
 
-The words should have been warm.
-
-They were warm.
-
-That was what made it hard.
-
-Lysette felt the shut notebook press against her stomach.
-
-The gap was inside it.
-
-Not written.
-
-But there.
-
-Hollen's eyes dropped to the notebook again.
-
-Behind her, the two officers at the gate kept their places. One watched the crowd. The other watched the school office road. It looked routine. It looked practiced.
-
-Lysette knew that look. Her mother did not bring people anywhere by accident.
+Behind Hollen, the two officers at the gate kept their places. Their coats were the same gray as the gate posts, and for a moment Lysette could not tell where the stone ended and they began. One watched the crowd. The other watched the school office road. It looked routine. It looked practiced. Lysette knew that look. Her mother did not bring people anywhere by accident.
 
 "May I see your notes?" she asked.

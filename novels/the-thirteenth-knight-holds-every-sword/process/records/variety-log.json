@@ -492,5 +492,18 @@
       "pacing_shape": "interrupted scene: cut away at the peak, return later",
       "hook_type": "danger arrives"
     }
+  },
+  {
+    "chapter": 89,
+    "picks": {
+      "opening_type": "a document, notice or letter",
+      "scene_shape": "slow reveal in a single location",
+      "tension_type": "an ally about to make an honest mistake",
+      "emotional_tone": "bitter irony",
+      "comic_device": "a character failing at a small task",
+      "conflict_type": "hunt against a creature",
+      "pacing_shape": "fast start, slows into consequence",
+      "hook_type": "reveal that reframes the chapter"
+    }
   }
 ]

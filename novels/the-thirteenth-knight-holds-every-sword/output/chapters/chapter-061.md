@@ -1,24 +1,20 @@
-# Chapter 61: Gallery
+# Chapter 61: Flag Shadow
 
-ROUND ONE. Junior List. Yard ring. Wren, Eden vs. upper-year challenger. Judge: yard judge.
+The notice went up on the hall board at dawn on Saturday, under the tournament sheet, and by breakfast every cadet in the school had read it at least twice.
 
-Eden read the notice twice.
+*First round. Junior ring. Wren against an upper-year challenger, Saturday, nine o'clock. Rope, marks, three calls. Judge to rule.*
 
-On Saturday morning, 13 March PR 113, the Hallowcrest lists yard was colder than it looked. Wind snapped the banners over the fence. Students stood in tight groups around the rope, holding bread, cups, and betting slips they pretended were not betting slips.
+"Upper-year challenger," Felix said. He had his hand on the board and was reading it aloud in a low, unhappy voice. "That means older, bigger, and already angry."
 
-Felix leaned over Eden's shoulder.
+Eden folded the notice in half. "It is a name."
 
-"Upper-year challenger," Felix said. "That means older, bigger, and already angry."
+"It is a warning," said Felix.
 
-Eden folded the notice. "It is a name."
+"Sign," said Lysette, holding out the form.
 
-"It is a warning," Felix said.
+* * *
 
-Lysette came up to the bench with the forms board against her chest. She stopped in front of Eden and held out a strip of paper.
-
-"Sign," she said.
-
-Eden took the pen.
+She stood at the bottom of the hall stairs with the register under one arm and her hair tied back tight. She had not looked at him all morning, except once, when he came down for breakfast and she had looked at his sleeve.
 
 "You fought the prince yesterday," Lysette said.
 
@@ -28,33 +24,33 @@ Eden took the pen.
 
 "I am not hurt."
 
-Lysette looked at his sleeve. The cloth was cut where Valerius had touched him.
-
-"You are hurt," she said.
-
-Eden signed the paper.
+"You are hurt," she said. She did not raise her voice. She only pointed with her pen at his left arm, where the sleeve of his practice shirt was torn at the elbow and the cloth was stained a faint brownish red.
 
 "It is a sleeve," he said.
 
-"That is still attached to an arm," Lysette said.
+"That is still attached to an arm," said Lysette.
 
 Felix looked from one of them to the other. "I am going to stand over there."
 
-"Stay," Lysette said.
+He did, by the door.
+
+"Stay," said Lysette, without turning round.
 
 Felix stayed.
 
-Lysette took the signed strip and checked the name on the forms board. Her pen paused over the board.
+* * *
 
-"People are talking," she said.
+"People are talking," Lysette said, when the hall had emptied.
 
-"People talk," Eden said.
+"People talk," said Eden.
 
 "They are talking about you."
 
-Eden waited.
+She had the form open on the stair rail, and she was writing on it, fast, her pen moving in small hard strokes. Her eyes stayed on the page.
 
-Lysette's eyes stayed on the form. "Did you ask for the prince's match?"
+Across the hall, the cadets who had been waiting for the notice to go up stood in a loose knot by the doors, talking in lowered voices and glancing up at the stairs. A boy from the second year laughed too loudly at something, and then looked around to see who had heard him. Nobody had.
+
+"Did you ask for the prince's match?" she said.
 
 "No."
 
@@ -64,376 +60,174 @@ Lysette's eyes stayed on the form. "Did you ask for the prince's match?"
 
 "Then why did you take it?"
 
-Eden looked at the rope gate, then back at her.
+Eden looked at the register under her arm. He thought of the Assembly gallery, and the gray window square, and the way Valerius had said *I challenge* in front of the whole hall as if it had been a sum he had already worked out.
 
-"Because saying no would have been louder," she said.
+"Because saying no would have been louder," he said.
+
+Lysette's pen stopped. She looked up at him for the first time that morning, and her face was still.
 
 "Yes," Eden said.
 
-Lysette's pen tapped once against the board.
+* * *
 
-That was all.
+The junior ring was a square of wooden boards under the east windows,
 
-She reached into her pocket and pulled out a small strip of cloth. She held it out without looking at his face.
+It was smaller than the main hall, and it smelled of wax and sweat and the cold coming off the glass. The boards had been scrubbed that morning, but there was a dark stain near the north corner that no one had quite managed to hide. with a waist-high rope round it and a painted line on the floor for each fighter's mark. A tall iron flag pole stood at the north corner, with a long red banner hanging from it, and beside it a single brass lamp burned on a bracket. A crowd had gathered round the rope, three and four deep, with banners from every house hung over their heads.
 
-"For your hand," she said.
+"For your hand," said Lysette, at the side of the ring, holding out a cloth wrap.
 
 "My hand is fine."
 
 "Your hand is always fine," she said. "Take it."
 
-Eden took the cloth.
+Eden looked at her hand on the cloth and then at her face. She was not smiling, and she was not angry. She had the look of someone who had been up late with a column of figures that would not add up, and had decided to make it add up by force.
 
-It was clean and folded.
+Eden took it. The wrap was warm from her fingers, and he tied it round his knuckles without a word.
 
-Felix stared at the fence like it had become very interesting.
-
-Lysette pulled the forms board back against her chest and stepped back.
-
-"Do not be stupid," she said.
+"Do not be stupid," Lysette said.
 
 "Which kind?" Eden asked.
 
-Her mouth tightened. For a moment she looked like she might say something else.
-
-Then the judge called from the ring.
-
 "Wren. Challenger."
 
-Lysette looked toward the rope.
+She did not answer that. She only turned her face toward the far side of the boards, where the upper-year challenger was stepping out from the rope with his practice sword over his shoulder and a grin on his face.
 
-"That kind," she said.
+"That kind," said Lysette, quietly.
 
-Eden stood.
+Felix leaned close, his breath warm on Eden's neck. "Do you know him?"
 
-He wrapped the cloth once around his left hand and tied it with his teeth and fingers. The cut on his knuckle was small. The cloth made it easy to forget.
+"No," said Eden.
 
-Felix leaned close. "Do you know him?"
+"Good," said Felix. "Then you can hate him without history."
 
-"No," Eden said.
+"That is not helpful," said Eden.
 
-"Good," Felix said. "Then you can hate him without history."
-
-"That is not helpful," Eden said.
-
-"It was not meant to be helpful," Felix said.
-
-Eden picked up the wooden sword from the rack.
-
-The wood was smooth from old hands. The grip was worn down on one side.
-
-He rolled his wrist once.
-
-His arm still hurt from Valerius.
-
-He kept his face plain.
-
-Lysette was still by the bench when he looked back.
-
-She had the forms board up again. She was writing.
-
-She did not look up.
-
-Eden turned toward the rope.
+"It was not meant to be helpful," said Felix.
 
 * * *
 
-The ring was a square of packed dirt inside the ropes. A north flag pole stood near the ring edge with a blue banner hanging from it. An east lamp hung dead in daylight. The crowd pressed close around the rope, faces bright with morning noise.
+The judge was a thin old man with a silver whistle round his neck and a voice like a bell. He walked to the middle of the boards and looked at each of them in turn.
 
-The challenger was already there.
+"First touch to chest or clear stop," he said. "No head. No groin. No heroics."
 
-He was an upper-year student with a broad chest and a cut over one eyebrow. He rolled his wooden sword in his hand like he wanted the crowd to see it.
+The challenger laughed.
 
-Eden stepped in and lifted his own wooden sword.
+The judge did not. He looked at Eden. "You hear me?"
 
-The judge was a thin man with chalk on his cuffs. He stood between them and looked bored in a careful way.
+"Yes," said Eden.
 
-"First touch to chest or clear stop," the judge said. "No head. No groin. No heroics."
+"Good," said the judge. "Three calls." He lifted his hand. "One."
 
-The challenger smiled.
-
-The judge looked at Eden. "You hear me?"
-
-"Yes," Eden said.
-
-"Good," the judge said. "Three calls."
-
-The crowd settled.
-
-"One."
-
-The challenger shifted his feet.
+Eden moved to the north side of the ring, away from the flag pole, and the challenger came in from the other side with his feet light and his grin wide.
 
 "Two."
 
-The banner above the north flag pole snapped in the wind. Its shadow jumped across the dirt.
+ He counted his steps as he moved, and he chose each one carefully, and each one took him back toward the rope.
 
-Eden saw it.
+The challenger struck first, a fast flat blow aimed at the ribs. Eden gave ground. He stepped back, and back again. The rope came up against his shoulder, and the red banner hung directly above him. The shadow of the flag fell across the boards in a long dark bar.
+
+The challenger came in on the first call with his sword low, testing the ground. Eden stepped in to meet him. Their blades met and slid, and the wood screamed. Eden turned his wrist, caught the challenger's shoulder with his own, and pushed. The challenger stumbled back, struck the rope, and swung wide. Eden ducked under the blow and spun. He struck the back of the man's knee with the flat of his sword.
+
+Felix shouted from the rope. Rowan threw his bread into the air and caught it again. Lysette wrote three words fast on the form.
 
 "Three!"
 
-The challenger came in fast. He was bigger than the boy from yesterday and he hit harder too. The first strike came straight down at Eden's head line and Eden got his wooden sword up just in time. Wood cracked against wood and the shock ran up his arms.
+The challenger came on again before the judge could speak, a flurry of quick cuts from high to low. Eden caught the first on his sword. He slid the second off the edge. He turned the third aside with his shoulder. He dropped his weight and pivoted on his back foot. He struck the challenger's wrist with the flat of his blade. The wooden sword flew out of the man's hand and rattled across the boards.
 
-The challenger did not pause. He came again with a straight cut at Eden's chest. Eden caught it on the flat of his wooden sword and slid his feet back. The impact made Eden's shoulders jump. He kept the blade up and let the next step carry him away while the dirt scraped under his boots.
+Eden stepped in close and pushed the challenger's chest back toward the rope. The man grabbed at Eden's collar and pulled. Eden twisted free and knocked the grasping arm down with his elbow. He kicked the fallen sword out of reach.
 
-The challenger pressed after him with another hit, then another. He swung high, then low, then high again. The crowd made a happy sound each time the wood met because they liked the bigger boy winning. It was easy to understand.
-
-Eden blocked the high cut and felt the wood shiver in his hands. He dropped the blade in time for the low one, scraping the strike away by his knee. The third came in before he had fully reset. He caught it late, close to his shoulder, and paid for it with a step back that opened his guard for half a breath.
-
-The challenger saw the opening and stepped in to cut at Eden's shoulder. Eden turned the blow aside and let the wooden blades run past each other. The challenger cut back at his ribs at once. Eden caught it close to the hilt, too close, and the hit scraped skin under the cloth.
-
-The challenger pressed his advantage and drove another strike into Eden's guard. The force bent Eden's knees and sand slid under his boots. He answered with a short shove of the blade to make room, then had to block again as the next cut came in at his chest. The rope crowd noise rose, hungry and simple.
-
-"Press him!" someone shouted.
-
-The challenger pressed.
-
-Eden blocked high. The hit numbed his arm. He blocked low and felt the jar in his wrist. He gave ground again and let the challenger think the ring was already his.
-
-The challenger smiled wider.
-
-He pushed Eden toward the north flag pole with short hard strikes, never giving him a full breath.
-
-Eden gave ground in small pieces. He blocked one strike and let it slide off. He caught the next on the edge and felt his wrist complain. He tried to circle left, away from the pole, but the challenger cut that line off and drove him back again.
-
-The bigger boy was not wild. That made it worse. He used his reach. He used his weight. He made Eden spend effort on every block.
-
-Eden's breath went rough. He ducked a cut and the wind of it brushed his hair. He answered with a quick tap toward the challenger's wrist, light on purpose, just enough to make the bigger boy react.
-
-The challenger knocked it away and laughed through his nose. "That all?" he asked.
-
-Eden did not answer. He stepped right, looking for space, and tried a low cut at the knee. The challenger dropped his blade and blocked it easily. Eden pulled back before the counter could take his shoulder. The counter came anyway, a hard diagonal strike that forced him into another retreat.
-
-The challenger kicked dirt as he moved, not enough to foul, just enough to make Eden's bad foot slide. Eden's heel caught, and he caught himself, but the recovery cost him a step.
-
-The challenger was already there. The next hit came hard at Eden's ribs. Eden turned and took it on the flat and the pain still jumped through his side. He tried to answer with a thrust to the chest, quick and narrow. The challenger slapped it aside and drove him back with two more heavy blows.
-
-Eden blocked the first. The second knocked his guard wide.
-
-He gave another step and felt the pole behind his shoulder.
-
-Bad place. No room left.
-
-The challenger saw it too. He lifted his wooden sword for a clean hit to the chest. He made the move big so the crowd could see it.
-
-Eden raised his blade. The challenger struck down. Eden blocked, but the force drove him back into the pole. The wood in his hands shook and his sore arm burned.
-
-The challenger leaned in with his weight. "Got you," he said.
-
-Eden said nothing. He held the block and let his knees bend a little, like he was slipping.
-
-The challenger pushed harder. The crowd leaned in and the judge lifted his hand, ready to call the stop.
-
-Eden shifted his grip on the cloth-wrapped hand. He needed room.
-
-The challenger gave him none.
-
-The challenger pulled his sword back a little and drove it in again, aiming for Eden's ribs. Eden caught it, barely. The wood rang. His fingers went numb for a breath. The challenger used that breath. He struck at Eden's thigh, then at the chest again, forcing Eden to block with bad arms and worse footing.
-
-Eden took the thigh hit on the flat and felt his leg shake. He brought the sword up late for the chest strike and the two blades locked close to his face.
-
-For a moment they stood there, wood pressed to wood.
-
-The challenger's breath was hot and fast.
-
-Eden could have shoved hard.
-
-He did not.
-
-He let the lock slip a finger's width, as if he were losing it.
-
-The challenger smiled and shoved.
-
-Eden twisted. The wood scraped his side and tore cloth.
-
-Close. Too close.
-
-The crowd shouted and Felix shouted Eden's name. Eden moved his back foot and found only the pole.
-
-The challenger saw that too.
-
-He grinned and swung for the chest with both hands, sure this was the end of the round.
-
-Eden saw the shoulders commit. He saw the hips follow. He saw the line of the wooden sword come in straight and heavy.
-
-The banner above the north flag pole snapped again.
-
-Its shadow stretched across the dirt and touched Eden's feet.
-
-Eden tapped the ground with his heel.
-
-A black opening opened under the banner shadow. It was small and dark, gone in a breath. It moved his feet one step to the side.
-
-Just one.
-
-The challenger's wooden sword hit air where Eden's ribs had been. The big boy's weight went forward and his shoulder passed the place where Eden had stood.
-
-Eden stepped in on the open side. He did not swing hard. He did not show speed. He only turned his wrist and put the wooden blade against the challenger's sleeve, just below the shoulder. Clean.
-
-The ring went quiet. The judge blinked. The challenger looked at his own sleeve.
-
-Eden lowered his sword. The judge's hand hung in the air, then dropped.
-
-"Touch," the judge said. "Wren."
-
-The crowd made a confused sound. It was not a cheer and not a boo, just noise with nowhere to go.
-
-The challenger stepped back, his face red. "That was luck," he said.
-
-Eden breathed once. "Maybe."
-
-The judge wiped his mouth. "Luck," he said, louder. "Point stands."
-
-Felix clapped once from the rope.
-
-Rowan, two benches over, stood up with bread in his hand.
-
-"That's it?" Rowan said. "I am still warming up."
-
-A few people laughed.
-
-The challenger threw his wooden sword into the rack and walked off.
-
-Eden handed his sword to the helper and stepped out of the ring.
-
-His heart was hitting too hard for one touch.
-
-He kept his face flat.
-
-He walked past the rope slowly.
-
-He made himself do it slowly.
-
-The cloth on his hand was still tight. The cut under it stung. That was useful. Small pain made a good face.
-
-Lysette was at the side table with the forms board. She marked something down.
-
-She did not look at him.
-
-Or she looked and looked away before he could catch it.
-
-Eden went to the water barrel.
+The challenger lunged.
 
 * * *
 
-Felix met him there.
+The challenger drove his blade down toward Eden's head. Eden lifted his own sword to meet it, caught the blow, and twisted his body aside. The challenger's sword slid off the wood and struck the boards. The boards split a little under the force.
 
-"That was fast," Felix said.
+Eden did not block it. He let the blade come past his side. His foot slid on the boards, and he went down to one knee. The wooden sword struck the flag pole with a sharp crack and the banner shook.
+
+"Press him!" someone shouted from the crowd.
+
+The challenger came round, quick and sure, and drove his blade down at Eden's head. Eden got his sword up. The wood rang against wood, and the challenger leaned in with his full weight, pressing him back against the iron pole.
+
+"Got you," said the challenger, grinning.
+
+The shadow of the flag had moved. It had slid across the boards as the banner turned in the draft from the doors. Now it lay directly beneath Eden's feet, long and cool. He felt the pull of it. Something in his legs gave way, slightly. His right foot slid a single step sideways into the dark patch.
+
+The challenger's blade went past him, close enough to brush his hair.
+
+Eden came up out of the shadow, sword out, and tapped the challenger once in the middle of the chest.
+
+Eden lifted his sword and let the point fall to the chalk line. He pushed off the boards and ran three steps to the rope. He turned, and the crowd rose to its feet with a roar that shook the rafters.
+
+"Touch," the judge said. "Wren."
+
+The challenger stepped back, his face red and his mouth open. "That was luck," he said.
+
+Eden breathed once. "Maybe," he said.
+
+Felix vaulted the rope in a clumsy, flapping hop. He caught the back of Eden's jacket and pulled him aside before the banner could fall again. Rowan pushed the crowd back with his shoulders and shouted for room. Lysette struck the judge's table with her ruler and called for order. The cadets nearest the rope pulled back with a shuffle of boots.
+
+The challenger went down on one knee, clutching his wrist, and cursed under his breath. Eden stood over him, breathing hard, his sword held low and his eyes on the man's hands. The crowd roared, and somewhere near the rope Rowan was waving his bread like a banner.
+
+The challenger swore and came up off his knee in one rush, his good hand reaching for Eden's throat. Eden met him halfway, struck his arm aside, and threw him bodily toward the flag pole. The man hit the pole with his shoulder, spun, and caught the red banner in his fist. He pulled, and the banner tore loose and fell over both of them.
+
+Eden stepped back, dragged the cloth off his own shoulder, and slashed the challenger's sword out of his grip. It skidded under the rope and into the front row, where a girl shrieked and kicked it away.
+
+The judge wiped his mouth with the back of his hand. "Luck," he said, louder. "Point stands."
+
+* * *
+
+"That's it?" Rowan said. "I am still warming up."
+
+He had come down the hall with bread in his hand, and he had not put it down. He had come down the hall at a run, with his practice jacket open and his face flushed. "I am still warming up."
+
+"That was fast," said Felix, at Eden's side.
 
 "Yes."
 
 "Was that luck?"
 
-Eden took the dipper and drank.
-
-"Sure," he said.
-
-Felix looked at him.
-
-The deadpan sat between them.
+"Sure," said Eden.
 
 Felix nodded. "Great. I love luck. Luck is normal."
 
-Eden gave the dipper back.
+Lysette wrote a single neat tick on the form. Then she looked up across the ring, past the flag pole, to the gallery where the important guests sat in their gray coats, and her pen went still.
 
-He looked up at the gallery above the yard.
+"Is that—" Felix began.
 
-People stood there in better coats, away from the dirt and noise. School donors. City men. House people.
+"Yes," said Eden.
 
-Ambrose Kell stood at the front rail.
+On the gallery rail, a man in a pale coat sat with his hands folded on the wood.
 
-He wore a pale coat and a smile that did not need the sun.
+Beside him sat two men in gray coats, who did not seem interested in the fight at all. They were watching the crowd instead, one face at a time, the way a clerk runs a finger down a list. He did not clap. He did not smile. He was writing something in a small black notebook, slowly, with a neat, deliberate hand, and when he looked up, his eyes went straight across the ring to Eden, and stayed there.
 
-He was not watching the ring.
+Ambrose Kell closed the notebook, gently.
 
-He was watching Eden.
+"You saw him too," said Lysette, quietly beside Eden.
 
-Kell lifted a small card in one hand.
+"Yes," said Eden.
 
-He wrote on it.
+Lysette's voice was low and tight. "You should withdraw," she said.
 
-One line.
+"No," said Eden.
 
-Then he looked down at Eden and tapped the card once with the pen.
+She did not argue. She only looked at the gallery again, at the pale coat and the folded hands, and then she wrote the time on the form, neatly, under the tick.
 
-Eden's stomach went cold.
+Lysette came round the ring and stopped beside them with the form pressed to her chest.
 
-Felix followed his look.
-
-"Is that—" Felix started.
-
-"Yes," Eden said.
-
-Lysette came up beside them. She had the round notice in her hand now, folded tight.
-
-"You saw him too," she said.
-
-It was not a question.
-
-"Yes," Eden said.
-
-Lysette's fingers pressed into the paper.
-
-"You should withdraw," she said.
-
-Eden looked at her.
-
-"From the lists?" he asked.
+"From the lists?" he asked, when she told him.
 
 "From the next round," she said. "Say your arm hurts. Say anything. People already saw enough yesterday."
 
 "And Kell?" Eden asked.
 
-Lysette's jaw moved.
-
 "If he is watching you, then being seen again is bad," she said.
-
-She was right.
-
-That was the bad part.
 
 Felix looked between them. "The masked Wren is still in the list."
 
-Lysette's eyes snapped to him.
+Nobody answered him. The crowd was moving toward the gallery stairs, and the banners were swinging out over the rope.
 
-Felix shut his mouth too late.
+Lysette held out the pen. "Choose," she said.
 
-Eden looked back at the gallery.
-
-Kell was still there.
-
-Smiling.
-
-Writing.
-
-If Eden withdrew, he got quiet.
-
-If he stayed, he stayed close to the masked Wren.
-
-And to Kell.
-
-Lysette held the round notice out to him.
-
-The next name was already on it.
-
-"Choose," she said.
-
-Eden took the notice.
-
-The paper was warm from her hand.
-
-He folded it and put it in his pocket with the cloth.
-
-"I stay," he said.
-
-Lysette did not argue.
-
-She looked once at the gallery.
-
-Then at Eden.
+"I stay," said Eden.
 
 "Then don't miss," she said.
-
-Eden nodded.
-
-Kell's pen moved again above the crowd.

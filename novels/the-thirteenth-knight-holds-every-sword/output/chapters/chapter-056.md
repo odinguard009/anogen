@@ -1,343 +1,183 @@
-# Chapter 56: Three Notes
+# Chapter 56: Night Clerk
 
-"That blazer is nice."
+The lamp-house district smelled of hot oil and wet coal, and the streets were so narrow that the eaves of the houses nearly touched above the cobbles.
 
-Felix whispered it from the dark beside the window. On Sunday night, 14 February PR 113, Eden stayed in the shadow outside the lamp-house back room and watched the desk through the glass. The lamp-house district smelled of oil and hot metal. A mana lamp burned white over the clerk's table, bright enough to show every paper on it.
+Eden walked it on Sunday night, when the lamp-makers had gone home and the streets were nearly empty with his coat buttoned to the throat and Felix two steps behind him, pretending to be a drunk. It was a poor disguise. Felix had tried to walk unsteadily for three streets and had stumbled on the same loose stone twice, and each time he had said a word that the cobbles would not have approved of.
 
-The night clerk sat behind the desk in a school blazer. It was too clean for this room.
+"That blazer is nice." Felix said it under his breath, as they passed a lit window.
 
-Felix crouched under the window frame with his rifle case strap across his chest. Vesk sat on a crate farther back in the alley, one boot up, eating nothing for once. His eyes stayed on the back door.
-
-The clerk was not alone.
-
-An Ashen Crown terrorist, an Ember, stood at the stair with his coat collar up. The terrorist had a thin red line on his wrist where a graft had once been cut in. He kept one hand near the rail and the other near his pocket. On the desk lay a ledger, a stack of stone slips, and two small mana stones wrapped in cloth.
-
-Eden watched the clerk's hands. He watched the terrorist's feet. The night bell would ring in four minutes.
+Eden did not look at the window. He had already seen the man inside: a thin clerk in a navy blazer with brass buttons, bent over a ledger at a desk under a white mana lamp.
 
 "Did he get that blazer at the tailor's sale?" Felix whispered.
 
-Eden did not look at him. "No."
+"No," said Eden.
 
-"It looks like a school one," Felix said.
+"It looks like a school one," said Felix.
 
-"It is," Eden said.
+"It is," said Eden.
 
-Felix went quiet. That was worse than a joke.
+* * *
 
-Eden touched the window edge with one finger.
+The building was a narrow lamp-house on the corner, the kind the city had built for the lamp-makers two generations ago and then forgotten, with a shop at the front and a stair at the back that led to the storerooms. The shop was shut. Its shutters were down and its bolts were drawn, but a thin line of light showed beneath the back door. A card in the window said *Warm Stones, fair prices*, and under it someone had pasted a smaller card with a Lanternhouse seam drawn in the corner.
 
-Tap.
+"Vigil," Eden said, very quietly, when he had reached the alley wall.
 
-The sound was small.
+Felix stopped beside him. He had his rifle in both hands, and his face was pale in the glow from the shop window. He did not ask who. He only checked the rifle on his shoulder, and then the sling under his coat, and then looked up at the back window, where a faint light showed through the blind.
 
-The clerk's head lifted. The terrorist on the stair turned his chin. The clerk reached for the lamp cord above the desk.
+"Left," said Felix. "The window. You want me on the left."
 
-Eden moved.
+"Yes."
 
-He pushed the back window up and went in fast. His boots hit the floor. The room was narrow, full of shelves, lamp parts, and loose paper scraps. The clerk pulled the lamp cord and the white mana lamp swung, throwing light across the clerk's face.
+"Good," said Felix. "I hate the right. It has the drain."
 
-"Vigil," Eden said.
+* * *
 
-The terrorist swore and jumped down two steps. Felix came through the door behind Eden, rifle already in his hands. Vesk stepped in last and kicked the door shut.
+Inside, the storeroom was lined with shelves of stones. They sat in rows, each one wrapped in cloth and labeled in blue ink, and they caught the lamp light and held it so that the whole room seemed to hum faintly, like a hive.
 
-The clerk smiled.
-
-The smile was wrong.
+The clerk sat at a desk in the middle of the room, writing. His face was pale and bored and very neat, with a small mustache and a pair of spectacles pushed up on his forehead. He did not look up when Eden stepped into the light from the window.
 
 "Too late," the clerk said.
 
-His voice sounded like a young office worker. His eyes did not.
+He said it without any interest at all, and went on writing.
 
-Eden opened his hand. Gold light answered.
+Eden drew **[Inead]** from its sheath. The blade came out pale and humming in the lamp light, and the light ran along its edge like water.
 
-**[Inead]** came into his grip, bright and clean in the swinging lamp light. The gold light hit the clerk's face. For one breath, the man's skin looked normal. Then the light showed what was under it.
+"Vigil," said Eden.
 
-Gray.
+"Left!" said Felix, from the doorway, and swung his rifle up.
 
-A gray body in a stolen face.
+The clerk's head turned.
 
-A **[Veil]**.
+Its face did not change. It only tilted, the way a bird tilts to see a worm, and the neat small mustache lifted at one corner in a smile that was not a human smile at all. Under the spectacles, the eyes went gray. It was a **[Veil]**, wearing a clerk's skin like a borrowed coat.
 
-The terrorist saw it too. He pulled a short knife and ran.
+"Name," it said, in the clerk's own voice.
 
-Felix swung his rifle up. "Left!"
+"Vesk!" Felix shouted, without looking away from the desk.
 
-Eden was already moving.
+Somewhere in the shadows at the far end of the room, a voice laughed softly, and Eden knew without turning that Vesk was there, leaning against a shelf with his arms folded, enjoying himself.
 
-The Veil came over the desk. It moved fast, faster than the clerk's thin body should have moved. The desk slammed into Eden's hip. Papers flew and the ledger slid across the wood. Eden cut low, but the Veil jumped back and the gold blade missed its neck by a hand.
+"No," said Vesk.
 
-The Veil landed light on the broken paper and came in again without a sound.
+* * *
 
-Eden stepped to the side and cut at its ribs. The Veil twisted away. The tip of **[Inead]** cut cloth and gray skin. The smell of burned gray flesh filled the room.
+Felix fired again, low, and the second Ember's knife rang on the floor. He had turned and struck the man's wrist with the rifle butt. The man howled and dropped the knife, and Felix kicked it under the shelf and pulled the bolt on his rifle again.
 
-The Veil did not stop.
+The stair door at the back burst open.
 
-It grabbed the edge of the desk and threw it at Eden.
+A man came through it with a knife in one hand and a cloth over his face, and behind him came a second. They were Embers, one cell from the lower town, Eden thought, from the way they moved, quick and wary and used to working in pairs. The first one saw the gray eyes of the clerk and stopped dead.
 
-Eden got his arm up. The desk corner hit his forearm and knocked him back a step. His boot slipped on a stone slip. He caught himself on the shelf.
+"The door!" Felix shouted, and fired.
 
-The Veil was already there.
+The shot went past the first man's ear and cracked into a shelf. Stones tumbled. One of them bounced off the floor and rolled under the desk, glowing faintly.
 
-It drove a fist into Eden's stomach.
+"No," Eden said, sharp and fast, and moved.
 
-Eden folded around the hit. Air left his chest. He turned the fold into a step and cut up. The blade missed the Veil's face by inches.
+He crossed the room in three strides. The clerk came up out of the chair with a movement that was far too smooth for any man's body. It did not walk to Eden. It reached for the lamp cord on the wall and pulled.
 
-The Veil caught Eden by the collar and slammed him into the wall.
+The white light went out, the lamp cord snapping under the Veil's fingers.
 
-The shelf shook.
+For one breath the room was dark, and then the shelves began to glow, one by one, with the faint cold light of the stones, and in that light Eden could see the Veil's shape clearly: tall and stooped, with its neat navy blazer stretched over shoulders that were not shoulders at all, and its hands moving over the cord as if it meant to pull again.
 
-A lamp part fell and hit Eden's shoulder.
+"Three sounds," said Vesk, from the shadows. "Clean."
 
-Eden drove his forehead into the Veil's face.
+"Shut up," said Eden.
 
-The stolen nose broke.
+The Veil came up off the floor on its elbows, then on its feet, and its blazer tore open down the back. Eden blocked its first punch with the flat of his forearm. The bones jarred all the way to his shoulder. He stepped back into the shelves. It followed him. He ducked, slid sideways between two stacks of stone, and kicked the nearest stack over into its path. The stones crashed down and burst.
 
-The Veil jerked back, more angry than hurt.
+He turned Inead in his hand.
 
-Eden used the space. He slashed low, then high. The Veil blocked the first cut with its arm and took the second across the cheek. Gray liquid leaked from the line.
+The Veil snarled without sound and threw itself across the desk. The ledger slid to the floor. Eden stepped over it, struck the Veil's arm aside with Inead, and cut at the joint of its shoulder. The blade bit, the light flared, and the gray flesh split open like a seam under a knife.
 
-It smiled through the clerk's broken face.
+The Veil came round the desk in a rush, its blazer snapping like a sail. Eden ducked under the first swipe, felt the air split above his head, and drove his shoulder into its ribs. It did not give. It swept one long arm back and caught him across the side. He went into a shelf of stones and felt the cloth tear under his palms.
 
-That made it worse.
+He rolled, came up on one knee, and grabbed a loose stone from the floor. He threw it. The stone struck the Veil's temple with a flat crack, and the head snapped sideways, and the gray eyes flared.
 
-The knife came from the side.
+Felix kicked the stair door shut and jammed a chair under its handle. Then he swung the rifle round and fired twice into the shelves behind the Veil. The cloth-wrapped stones burst and scattered across the floor like hail. Two of them slid under the Veil's feet. It stumbled, one foot skidding, and went down on one hip.
 
-Eden turned his shoulder. The terrorist's blade scraped across his coat and cut cloth, not skin. Eden caught the terrorist's wrist before the second cut. The man was stronger than he looked. Eden drove his elbow into the terrorist's chest and shoved him back into the shelf.
+Eden was already moving. He pushed off the broken shelf, crossed the floor in two steps, and slid the last yard on his knees through the scattered stones. The Veil lifted one hand toward him. He caught the wrist and pulled, hard, and felt the bones turn under his grip like wet string.
 
-Felix stepped in and drove the rifle stock into the terrorist's arm. The terrorist hit the shelf hard. Lamp glass broke under his shoulder.
 
-"The door!" Felix shouted.
 
-"No," Eden said.
+The light came down the blade, slow and bright. Eden saw the seam at once. It was the thin gray line across the Veil's throat, where the blazer's collar met the skin, and he did not think about it. He stepped in and cut.
 
-He meant the room door.
+Inead went through the gray line like a knife through wet paper.
 
-Not now.
+The Veil's head came away from its neck in a slow, clean arc. It did not scream. It only folded, quite neatly, at the knees, and the blazer fell in on itself, and what was left of the clerk dissolved into a fine gray dust that drifted across the floor and settled on the shelves like frost.
 
-The Veil rushed him again.
+* * *
 
-Eden raised **[Inead]** and met it head on. The Veil hit the blade with both hands. Gray skin smoked where the gold touched it. The Veil hissed, close enough that Eden could smell old paper and wet dirt on its breath.
+Felix lowered his rifle a little.
 
-He pushed.
+"I hate when they look like people," he said. His voice was thin.
 
-The Veil pushed back.
+"They always do," said Eden.
 
-It was strong. Stronger than Eden's arm. Eden slid one foot back on the floor and felt the broken glass under his boot. He shifted his weight, kept the blade between them, and let the Veil lean in.
+On the stair at the back, the first terrorist was on his knees. Felix had shot him in the leg before he could reach the door, and his cloth had fallen off his face. He was young, with a bloodied lip and a frightened look.
 
-The Veil's mouth opened too wide. "Name," it said in the clerk's voice.
+The second man was already running. Eden heard his boots on the stair, going down fast, and he heard the back door slam.
 
-Eden drove his knee into the desk. The desk jumped and the ledger fell to the floor. The Veil looked down at it for one breath.
+"Let him go," said Eden.
 
-That was enough.
+"He is going to tell someone," said Felix.
 
-Eden dropped under the Veil's hands and cut up.
+"Yes," said Eden. "That is why we let him go."
 
-**[Inead]** took the Veil across the chest. Gold light burned through gray flesh. The Veil screamed, a thin wrong sound, and stumbled back into the shelf.
+Felix kicked the knife out of the first man's hand and checked him, quickly, as the Wall had taught them. The terrorist who had been the second man was gone, and the first one was the only one left to tell the tale. "Alive," Felix said. "Stupid, but alive."
 
-The terrorist grabbed at Felix's rifle.
+"Good," said Eden.
 
-Felix twisted and slammed the barrel down on the man's wrist. The knife fell. The terrorist kicked Felix in the leg and ran for the stair.
+"Sleep," said Vesk, from the shadows, in a voice like cold water. "Both of you. Now."
 
-"Vesk!" Felix shouted.
+Felix looked at the gray dust on the floor. "The blazer was school issue," he said, quite quietly. "I know, because I have one."
 
-Vesk was already there. He put one boot on the stair rail and dropped in front of the terrorist. The terrorist froze.
+* * *
 
-Vesk smiled. "No."
+The ledger was on the desk.
 
-The terrorist swung a wild punch. Vesk caught the arm, turned, and drove the man face-first into the wall. The terrorist slid down and stayed down.
+It was bound in dark green cloth, thick and worn at the corners, and its pages were covered in neat columns of figures in blue ink. Eden picked it up. He could feel the faint warmth in it, the same warmth that had been under the camp. He opened it carefully, one page at a time.
 
-The Veil used the noise.
+Felix came up beside him, breathing hard. "Anything?"
 
-It rushed Eden from the side and hit him shoulder-first. Eden crashed into the desk. Pain shot through his ribs. He kept hold of **[Inead]**. The Veil grabbed his coat and pulled him in, trying to bite at his throat.
+Eden held the ledger so that the light from the window fell across the page. Most of the entries were stone sales, numbers and dates and names of lamp houses across the lower town. Then, halfway down one column, a single line stood apart from the rest. It had been written in a different hand, smaller and tidier, and it was marked with a small rowan leaf in the margin.
 
-Eden slammed the pommel into the Veil's jaw.
-
-The Veil's head snapped back.
-
-Eden kicked its knee.
-
-The knee bent the wrong way.
-
-The Veil did not care.
-
-It came on with the broken knee dragging and swung both hands at Eden's face. Eden ducked under the first hand. The second hand caught his shoulder and threw him into the shelves.
-
-Bottles fell. Metal parts rang on the floor.
-
-Eden rolled away before the Veil's foot came down where his head had been.
-
-He cut across its leg.
-
-The gold blade burned through cloth and gray flesh.
-
-The Veil stumbled.
-
-Eden stood and drove the blade toward its chest.
-
-The Veil caught Eden's wrist with both hands. Its grip was cold and hard. It pushed the blade away inch by inch. Eden's boots slid on broken glass.
-
-Felix fired.
-
-The shot hit the shelf beside the Veil's head and blew wood and glass into the air.
-
-The Veil flinched.
-
-That was all Eden needed.
-
-He tore his wrist free, stepped in, and slashed the Veil across the stomach.
-
-The Veil bent over the cut.
-
-Eden kicked it in the chest.
-
-It fell back over the chair.
-
-It did not stay down.
-
-It came again.
-
-It did not run.
-
-It jumped over the fallen chair and threw itself at Eden. Eden stepped aside. The Veil's shoulder hit the shelf. Glass burst. A mana lamp fell and rolled across the floor, still burning white.
-
-The white light hit the Veil's face.
-
-Gray eyes.
-
-Gray skin.
-
-No mask left.
-
-Eden raised **[Inead]**.
-
-The Veil turned and saw the sword. It tried to run for the window. Eden moved first. He crossed the room in a few quick steps. The Veil reached the window frame. Eden's left hand caught its collar.
-
-The Veil clawed back at him. Its nails scraped Eden's sleeve and caught skin. Eden did not let go. He pulled the Veil off the frame, turned his hip, and slammed it against the wall beside the window.
-
-The Veil hit hard.
-
-It still came up.
-
-It drove a knee toward Eden's stomach. Eden took the hit on his thigh, trapped the Veil's arm against the wall, and shoved the gold blade in close. The Veil twisted. Its free hand went for Eden's eyes.
-
-Eden jerked his head back. The fingers scraped his cheek.
-
-He brought **[Inead]** around and cut through the Veil's shoulder. Gray flesh opened under the gold. The Veil's arm dropped. It tried to bite him.
-
-Eden stepped in, set his foot, and put **[Inead]** through the side of its neck.
-
-One clean cut.
-
-The gold blade burned.
-
-The Veil went stiff. It looked at Eden with the clerk's borrowed face.
-
-Then the face broke.
-
-Gray dust came apart in Eden's hand. The body fell into gray dust on the floor. The gray dust spread over the broken glass and paper.
-
-Then there was no clerk.
-
-Only gray dust.
-
-Eden stood still with the sword in his hand. The room was quiet except for Felix breathing hard.
-
-Felix lowered his rifle a little. "I hate when they look like people," he said.
-
-Vesk looked down at the gray dust. He listened.
-
-He made three low sounds from his throat.
-
-Not four.
-
-"Three sounds," Vesk said. "Clean."
-
-Eden nodded.
-
-He let **[Inead]** fade. The gold light went out. The white mana lamp on the floor still burned.
-
-Felix kicked the terrorist's knife away and checked the man on the floor. "Alive," Felix said. "Stupid, but alive."
-
-"Good," Eden said.
-
-Vesk tied the terrorist's wrists with cord from his belt. The terrorist groaned.
-
-"Sleep," Vesk told him.
-
-He tapped the man's head once against the wall, not hard enough to break anything. The terrorist went quiet.
-
-Felix looked at the gray dust on the floor. "The blazer was school issue," he said.
-
-Eden looked at the torn cloth in the gray dust. He had seen that cloth before. Too many times.
-
-He crouched and picked up the ledger from under the desk. The cover was dirty. The pages were full of numbers, dates, and short names.
-
-Felix came closer. "Anything?"
-
-Eden turned the pages.
-
-Stone counts.
-
-Lamp-house deliveries.
-
-Night sales.
-
-Then a line near the back.
-
-A rowan name.
-
-And a date.
-
-Eden read the date twice.
+"The night the Silver Lists tournament opens," Eden read aloud, slowly. "Twelve stones to the east gallery. Ten to the chapel. One to the Wall office, by hand."
 
 Felix watched his face. "What?"
 
-Eden held the ledger so the white mana lamp light hit the page. "The night the Silver Lists tournament opens," he said.
+Eden turned the page. The next line was blank, except for a date, written in the same neat hand. It was the night of the Silver Lists opening, and the cold lamp-light on the page made the ink look almost silver.
 
-Felix went still.
+"That is the date," Eden said.
 
-Vesk looked over Eden's shoulder.
+"The date of what?" said Felix.
 
-The room smelled like gray dust and oil. Outside, somewhere down the street, the night bell rang.
+"Of the tournament," said Eden. "The whole school will be in the east hall that night. Every student. Every teacher. Half the city."
 
-Four minutes were gone.
-
-Eden closed the ledger.
-
-"We take this to Harman," he said.
-
-Felix looked at the tied terrorist on the floor. "And him?"
-
-"Leave him for the city watch," Vesk said. "He will wake up angry and stupid."
-
-"That is normal for him," Felix said.
-
-Eden looked once more at the gray dust on the floor.
-
-A clerk's room. A school blazer. A ledger with a rowan name.
-
-He put the ledger inside his coat.
-
-"Move," he said.
-
-They went out the back door into the dark alley.
-
-The lamp-house street looked normal.
-
-A delivery truck rolled past at the far end. A woman laughed somewhere above a window. Two men argued about a late bill.
-
-No one saw the gray dust in the back room.
-
-No one saw the date in the ledger.
-
-Eden kept his hand on the book inside his coat.
-
-Felix looked at him. "You think they planned for the tournament?"
+Felix went very still. "You think they planned for the tournament?"
 
 "I think the date is not luck," Eden said.
 
-Vesk walked ahead of them, quiet as always.
+* * *
 
-The street kept moving.
+Eden swept the scattered stones together with his boot and cleared a path to the stair. He pushed the chair away from the door with his shoulder. Felix dragged the first terrorist to his feet and pinned his arms behind his back. He marched him down the steps, while Eden turned on the landing and drove the lamp-house door shut behind them with a heavy kick.
 
-That was the problem.
+Vesk stepped out of the shadow as the door shut and caught the first terrorist's collar before he could struggle. He turned the man, struck him once across the jaw, and let him drop to the stairs. Then he looked up at Eden and laughed, a short, pleased sound, and pulled the cloth from the man's face.
+
+Vesk was waiting in the shadow of the stair when they came down.
+
+He had his arms folded and his head tilted, and he was smiling in the lazy way he had when he thought he was the cleverest thing in a room. Eden could see him more clearly now, in the thin light from the street: a tall, dark figure, stooped a little at the shoulder, with a face that was never quite there when you looked straight at it.
+
+"We take this to Harman," Eden said, holding up the ledger.
+
+Felix looked at the tied Ember on the floor. "And him?"
+
+"Leave him for the city watch," said Vesk. "He will wake up angry and stupid."
+
+"That is normal for him," said Felix.
+
+"That is normal for everyone," said Vesk, and his smile went wider.
+
+Eden tucked the ledger under his coat. The green cloth was warm against his ribs.
+
+"Move," he said, to both of them.
+
+They went out into the alley together. Behind them the lamp-house was dark, and the stones in the storeroom had gone quiet, and in the corner of the shop window, under the card that said *fair prices*, a small pale rowan leaf was pressed flat against the glass where somebody had left it, as if it had been waiting all night to be found.

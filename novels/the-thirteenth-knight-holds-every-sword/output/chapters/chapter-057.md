@@ -1,416 +1,257 @@
-# Chapter 57: Fourth Note
+# Chapter 57: Assessment
+
+The mana orb sat on a brass stand at the end of the registry hall, and it was humming.
+
+Eden could hear it from the door. It was a thin, high sound, like a wineglass rubbed with a wet finger, and it came up through the stone floor and into the soles of his shoes. The line of cadets waiting outside the room stood still, as if they were trying not to disturb it.
 
 "Can you keep it down?" Eden asked it quietly.
 
-On Wednesday morning, 17 February PR 113, the hall outside the assessment room was full of students and noise. Benches lined the wall. A clerk called names from a list. Someone's boot kept tapping the floor.
+The hum did not change.
 
 Felix looked down at his own boot. "It is nervous," he said.
-"Tell it to stop," Eden said.
 
-Felix pressed both hands on his knee. The knee stopped for two breaths. Then it started again.
+"Tell it to stop," said Eden.
 
-Eden sat with his hands on his knees and watched the door. The mana orb assessment was a small thing. Touch the orb. Let the mana move. Take the number. Go back to class.
+"It is not my orb."
 
-It was also not small. A number could pull eyes. Eyes were the problem.
+* * *
 
-Felix leaned toward him. "What are you going to do?"
-"Rank eight," Eden said.
+The registry hall had been built to make people feel small. It had high windows of pale glass, a floor of cold gray tiles, and a row of wooden benches along the walls where the candidates sat in their coats and waited for their names to be called. A clerk in a dark gray gown sat at a desk by the door with a ledger and a pen. She did not look up when the candidates came in, and she did not look up when they went out. Two pillars stood at the far end of the room, and between them, on its stand, the orb sat in a cradle of brass.
+
+It was not the exchange orb. Eden had seen that one once, in the Committee's hall, where it hung above a long table and rang whenever a price moved. Eden had been told that on the first day of term, by a teacher with cold hands. The exchange orb hung in the Committee's hall and read the market's price. This one was older and plainer, and it read a person.
+
+"Hand on the orb," the assessor had said, on the first morning, through the door. "Do not push. Do not pray."
+
+Felix leaned toward him on the bench. His knee bounced up and down, and every time it bounced the bench creaked. "What are you going to do?"
+
+"Rank eight," said Eden.
+
 "How?"
-"Badly," Eden said. Felix nodded like that was a plan.
 
-A boy came out of the room pale and smiling at the same time. "Seven," he told his friends. They clapped him on the shoulder.
+"Badly," said Eden.
 
-Another girl went in after him. She came out looking annoyed. "Six," she said. "The orb hates me."
-"It is glass," Felix said. The girl glared at him and walked away.
+Felix nodded, as if that was a plan.
 
-Felix looked at Eden. "See? I can help."
-"Stop helping," Eden said.
+* * *
+
+A boy came out of the inner room pale and smiling at the same time. He had clearly been told to keep his face still and had failed at it. He held his hand against his chest and walked straight past his friends, looking at nothing.
+
+"Seven," he told them, when they crowded round him. They clapped him on the shoulders and he went red and laughed.
+
+Another girl went in after him. She came out a minute later, scowling. "Six," she said, to nobody in particular. "The orb hates me."
+
+"It is glass," said Felix.
+
+The girl glared at him and walked away.
+
+Felix looked at Eden with a bright face. "See? I can help."
+
+"Stop helping," said Eden.
 
 The clerk opened the door again. "Eden Wren," she called.
 
 Felix gave him a thumbs up. "Relax."
-"That is bad advice," Eden said.
 
-He stood and went in.
+"That is bad advice," said Eden, and stood up.
 
 * * *
 
-The assessment room smelled like chalk and hot metal.
+The inner room was small and cold. It had one window, a desk, two chairs, and the orb on its stand in the middle of the floor, the brass cradle gleaming in the light from the window. The assessor was a tall, stooped man in a black coat, with a long pale face and a neat gray beard. He did not smile. He looked at Eden the way one looks at a column of figures that has come out wrong.
 
-A registry mana orb sat on a metal stand in the middle of the table. It was a dark glass ball, big as a melon, with a brass ring around the base. A small bell hung from the stand beside it.
+"Sit," he said.
 
-The assessor was a thin man with ink on his fingers. He did not smile.
-
-Lysette stood by the side table with a clipboard. She was there to write the hour for the registry record. Her pen was already in her hand.
-
-She looked up when Eden came in. Then she looked down at the paper.
+Eden sat.
 
 "Hand on the orb," the assessor said. "Do not push. Do not pray. Just stand there."
-"Yes, sir," Eden said.
 
-Felix's voice came from the hall through the half-open door. "Be normal!"
+"Yes, sir," said Eden.
 
-The assessor looked toward the door. The clerk shut it.
+Felix's voice came through the half-open door from the hall. "Be normal!"
 
-Eden put his hand on the mana orb. The glass was cool.
+"Relax," the assessor said, not looking up from his papers. He turned a page, as if the page had insulted him.
 
-"Relax," the assessor said.
+"Yes, sir," Eden said again.
 
-Eden relaxed. He let his shoulders drop. He let his breath slow. He let his face go empty.
+The assessor sighed through his nose. "Not that much," he said.
 
-The assessor stared at him. "Not that much," the assessor said.
+Eden realized his shoulders had come up to his ears, and that his jaw was clenched hard enough to hurt. He let his breath out slowly and felt the muscles loosen by a fraction.
 
-Lysette's pen paused.
+"Better," said the assessor. He stood, came round the desk, and stopped beside the brass stand. "Now."
 
-Eden brought his shoulders back up a little. "Better," the assessor said.
+He touched the brass ring under the orb. "Let the mana move."
 
-He touched the brass ring under the orb. "Now," he said. "Let the mana move."
+* * *
 
-Eden let a little move.
+Eden put his hand on the orb.
 
-Only a little.
+The glass was cold, the way a window is cold on a winter night. Then it was not cold. A warmth came up into his palm and spread along his fingers, and the orb's hum rose through the air and filled the room like a bell struck softly in an empty church.
 
-He thought of rank eight. He thought of the number on his file. He thought of staying in the middle where no one looked too long.
+*Ding.*
 
-The orb warmed under his palm.
+A single clear note rang out from the brass ring.
 
-The bell gave one note.
+The assessor's face did not change, but his eyes moved, quickly, from the orb to Eden's hand and back again.
 
-Clear.
+*Ding.*
 
-The sound hung in the small room.
+A second note, a little deeper.
 
-Then a second note.
+*Ding.*
 
-Then a third.
+A third, lower still, and it hung in the air for a long time after it had gone.
 
-Three notes.
-
-The assessor's eyes stayed on the orb.
-
-Eden started to lift his hand.
-
-The bell gave a fourth sound, a faint note.
-
-It was thin as a thread. If Eden had not been touching the orb, he might have missed it.
-
-He did not miss it.
-
-The assessor did not miss it either.
-
-The man's fingers stopped on the brass ring.
-
-The room went quiet.
-
-Lysette's pen did not move.
-
-Eden kept his face still.
-
-The assessor looked at him. "Again," the assessor said.
+The assessor looked at him. "Again," he said.
 
 Eden swallowed. "Sir?"
 
-"The mana," the assessor said. "Do not hold it back. Give me a true reading."
+"The mana," said the assessor. "Do not hold it back. Give me a true reading."
 
-Eden looked at the orb.
-
-A true reading was a bad idea. A true reading was how people got moved from the middle to the top of a list. A true reading was how names got passed around rooms.
-
-He kept his voice flat. "That was my reading," he said.
-
-The assessor watched his face. It was not a friendly look. It was the look of a man who knew when numbers lied.
+"That was my reading," said Eden. He kept his voice flat. He could feel the warmth in his hand, and something under the warmth, faint, like a second heartbeat in a room where only one heart was supposed to beat.
 
 "Your file says rank eight," the assessor said.
-"Yes, sir," Eden said.
 
-The orb was still warm under Eden's hand.
+"Yes, sir," said Eden.
 
 The assessor tapped the brass ring once with his nail. "Three notes," he said.
 
-Eden said nothing.
+"Yes, sir."
 
-The assessor waited.
-
-Eden waited too.
-
-The faint fourth note still seemed to hang in the air, even though it was gone.
-
-"Again," the assessor said. "Hands on. I want to hear it clean."
-
-Eden put his palm back on the glass.
-
-The orb warmed faster this time.
-
-He could feel the mana in his arm, ready to rise if he let it. It would be easy. Too easy. He pressed it down the way he pressed down a breath before a shot.
-
-The bell gave one note.
-
-Then a second.
-
-Then a third.
-
-Eden held the rest back.
-
-His fingers tightened on the glass.
-
-For a moment the fourth note almost came again. He felt it in the metal ring, a small shake under his skin.
-
-He eased his hand away by a finger's width.
-
-The shake stopped.
-
-The assessor leaned in. His eyes went to Eden's hand. Then to the orb. Then to Eden's face.
-
-"You felt that," the assessor said.
-"I felt the glass," Eden said.
-
-It was not a lie. It was not the truth either.
-
-The assessor stared at him for one long breath.
-
-Lysette wrote something on the clipboard. The sound of the pen was small and sharp.
-
-The assessor looked at her. "Time," he said.
-"Nine seventeen," Lysette said.
-
-Her voice was calm.
-
-The assessor nodded and turned back to Eden. "Rank eight," he said again.
-"Yes, sir," Eden said.
-
-The assessor's mouth tightened. He pulled a registry form from the stack and marked it.
-
-Eden could not see what he wrote.
-
-The assessor slid the registry form under the others. "Next," he said.
-
-Eden took his hand off the orb. The glass cooled fast.
-
-He stepped back.
-
-Lysette did not look at him. She was writing the hour in the registry line, her pen moving in neat strokes.
-
-Eden walked out.
+"Three notes is rank eight," the assessor agreed. He looked at his papers, and then back at the orb. "Again," he said. "Hands on. I want to hear it clean."
 
 * * *
 
-Felix stood up the moment the door opened.
+The orb rang three times. Then, faintly, it rang a fourth time.
 
-"Well?" he said.
-"Eight," Eden said.
+It was barely a sound. It was like a finger tapped on the inside of a glass, somewhere far down, under the other three. Eden felt it through his palm rather than heard it, and when it was gone he looked up quickly, sharp and afraid.
 
-Felix let out a breath. "Good. I mean good, right? Eight is good?"
-"It is the same," Eden said.
-"Same is good," Felix said.
+The assessor had not moved. But he was looking at Eden's face with a new and careful attention, the way a man might look at a cracked stone he has just found under a loose board.
 
-He nodded hard, like he could make it true by moving his head enough.
+"You felt that," the assessor said quietly.
 
-Eden looked back at the closed door. The bell sound was still in his ears.
+"I felt the glass," said Eden.
 
-Three notes.
+Through the half-open door, Lysette's voice said, clearly, "Nine seventeen."
 
-And the fourth.
+The assessor glanced at the door. Lysette stood in the hall, just outside the room, with her register open in her hands and her pencil moving. She had come in quietly, as she always did, and she did not look up at the assessor. She only wrote.
 
-Felix followed his look. "What?"
-"Nothing," Eden said.
+"Time," said the assessor, flatly.
 
-They moved down the hall to the water table near the window. Felix poured a cup and handed it to him.
+"Nine seventeen," said Lysette again, and the pencil went on.
 
-Eden drank. The water was cold and tasted like iron.
+The assessor turned back to Eden. "Rank eight," he said again.
 
-Felix leaned on the wall. "Did it hurt?"
-"No," Eden said.
+"Yes, sir," said Eden.
+
+The assessor slid the registry form under the others on the desk, and took up his pen. "Next," he said.
+
+* * *
+
+In the hall, Felix was waiting on the bench with his legs stretched out and his hands behind his head.
+
+"Well?" he said, as Eden came out.
+
+"Eight," said Eden.
+
+Felix let out a breath and sat up. "Good. I mean good, right? Eight is good?"
+
+"It is the same," said Eden.
+
+"Same is good," said Felix.
+
+Lysette came out of the inner room a moment later and closed the door behind her. Her shoes made no sound on the tiles, and she held the register flat against her chest, as though it might spill. She did not look at Eden. She looked at the orb through the glass of the hall window, where its brass stand shone in the morning light, and she wrote something down, quickly, with a small hard frown between her eyes.
+
+Felix followed Eden's look. "What?" He had not seen anything, but he looked anyway, the way he looked at everything when someone else was looking first.
+
+"Nothing," said Eden.
+
+Felix leaned on the wall beside the bench. "Did it hurt?" Felix asked, a little too eagerly.
+
+"No," said Eden.
+
 "Did it do anything weird?"
-"No," Eden said.
+
+"No," said Eden.
 
 Felix narrowed his eyes. "You are doing the short answers thing."
-"I always do that," Eden said.
-"Yes, but this is the extra short kind," Felix said.
 
-Eden put the cup down.
+"I always do that," said Eden.
 
-A group of younger students passed them. One of them looked at Eden, then looked away when Eden looked back.
+"Yes, but this is the extra short kind," said Felix.
 
-Felix saw it. "Famous," he said.
-"Quiet," Eden said.
+Eden did not answer. He was watching Lysette, The light from the high windows lay across her braid and made it look almost white. who had gone back to the bench at the far end of the hall and was sitting with her register on her knees, writing steadily, not looking up. She was writing the hour. He could see her lips moving.
+
+"Famous," said Felix suddenly, looking at a poster on the wall. It showed a stone glowing gold above a city, with the words *Warm Halls for EHome*.
+
+"Quiet," said Eden.
 
 Felix grinned. "That too."
 
-They stood there for a little while. The hall noise moved around them. Names called. Room doors opened and shut. Shoes on stone.
-
-It should have felt normal.
-
-Eden kept hearing that faint fourth note.
-
-He rubbed his thumb over the scar on his left hand.
-
-Felix saw the movement. "You hurt?"
-"No," Eden said.
-"You always say no," Felix said.
-"That is because it is usually no," Eden said.
-
-Felix looked like he wanted to argue with that and could not find the hole in it.
-
-A teacher walked past with a stack of papers. Two boys from another class compared their numbers in loud voices.
-
-"Nine," one said.
-"Nine is nothing," the other said. "My brother got eleven."
-
-Eden looked at the floor.
-
-Rank eight. Same as before. Same place in the middle.
-
-That was good.
-
-He had done the right thing.
-
-Then why did his hand still feel warm?
-
 * * *
 
-Lysette came out of the assessment room with the clipboard against her chest.
+The results board went up at noon, pinned to the wall beside the registry door, where every cadet who had walked past it that morning could stop and read. Nine names were on it in neat black letters, with a rank and a reading beside each one.
 
-She stopped when she saw them.
+Felix found his name at once. "Seven," he said, delighted. "I beat the orb. The orb hates me now."
 
-Felix lifted a hand. "Hi. He is still eight. Very normal. Very boring."
+"It is glass," said Eden.
 
-Lysette looked at Felix. Then at Eden.
+"Shut up," said Felix happily, and then, more quietly, looking at the list, "What is your reading? It doesn't say."
+
+"It says eight," said Eden.
+
+"It says eight," Felix agreed. He looked again, and then back at Eden. "You are not hurt?"
+
+"No," said Eden.
+
+"You always say no," Felix said.
+
+"That is because it is usually no," Eden said.
+
+Felix was silent for a moment. Then he gave the board one long, thoughtful look, and his voice went soft.
+
+"Nine," one said, reading the list aloud.
+
+"Nine is nothing," the other said. "My brother got eleven."
+
+Eden turned away from the board. He had a feeling that the board would be read again tomorrow, and by people who knew what they were looking for. The paper was cold to the touch where somebody had pinned it too close to the window. He did not look at the names. He looked at the brass stand through the hall window, where the orb sat quiet and cold in the sunlight, and he thought about the fourth note, and the glass under his palm, and the second heartbeat in a room where only one heart was meant to beat.
+
+He did not say anything about it. Lysette had already written it down.
+
+Felix found a stool by the wall and lifted one hand in greeting to a passing cadet. "Hi. He is still eight. Very normal. Very boring."
+
+Lysette came down the hall with her clipboard against her chest and stopped in front of them. Her face was calm, but her pencil was moving behind her fingers.
 
 "The registry record is done," she said. "The registry form is filed."
-"Good," Eden said.
 
-Lysette's eyes dropped to the clipboard.
+"Good," said Eden.
 
-For a moment, Eden thought she would say something else.
+She turned the clipboard slightly so that he could not see the page. "I wrote the hour," she said.
 
-About the bell.
-
-About the fourth note.
-
-About the way the assessor's hand had stopped.
-
-She did not.
-
-She turned the clipboard slightly so he could not see the page. "I wrote the hour," she said.
-"Okay," Eden said.
-
-She nodded once.
-
-That should have been the end. It was a small thing. A record. A time. A line on paper.
-
-But she did not look up.
-
-Lysette always looked up when she was done with someone.
-
-This time she kept her eyes on the page and wrote one more line.
-
-The pen moved.
-
-Stopped.
-
-Moved again.
-
-Eden waited.
-
-Felix looked between them.
+"Okay," said Eden.
 
 Lysette closed the pen cap. "Do not be late for class," she said.
-"I won't," Eden said.
 
-She walked past them.
-
-Her steps were even. Her back was straight. The clipboard stayed tight against her chest.
+"I won't," said Eden.
 
 Felix watched her go. "She is in a mood," he said.
 
 Eden looked down the hall where Lysette turned the corner. "No," he said.
 
-He knew what a mood looked like.
-
-This was something else.
-
-This was Lysette choosing a line and keeping it.
-
 Felix bumped his shoulder lightly. "Come on. Same-rank hero. Breakfast."
 
-Eden nodded.
+They walked toward the dining hall together. On the stairs, Felix looked sideways at him. "Did you hear me?" he asked. "Soup. Yes or no."
 
-He went with Felix.
+"No," said Eden.
 
-They took the long stair down because the main hall was crowded.
+"Wrong answer," said Felix.
 
-Felix talked about breakfast the whole way. Eggs. Bread. Maybe soup. Maybe not soup.
+At the door of the hall, Felix pushed half a roll toward him. "For being normal."
 
-Eden let the words pass over him.
-
-On the second landing, a door opened behind them.
-
-Eden looked back.
-
-The assessor stood in the doorway of the assessment room, speaking to the clerk. He held the stack of registry forms in one hand.
-
-As Eden watched, the assessor looked down the hall.
-
-Their eyes met.
-
-The assessor did not smile. He did not call him back.
-
-He only looked at Eden for one short moment, then down at the top form in his hand.
-
-Then he went back inside.
-
-Felix missed all of it.
-
-"Did you hear me?" Felix asked. "Soup. Yes or no."
-
-"No," Eden said.
-
-"Wrong answer," Felix said.
-
-They reached the dining hall.
-
-The room was loud with spoons and chairs and morning talk. The smell of bread and boiled eggs filled the air.
-
-Felix found a table and dropped onto the bench like he had won a race.
-
-Eden sat across from him.
-
-Felix pushed half a roll toward him. "For being normal."
-
-Eden looked at the roll.
-
-"Don't say anything weird," Felix said.
+"Don't say anything weird," said Felix.
 
 Eden took the roll. "Thanks."
 
-Felix smiled, satisfied.
+Across the hall, two boys were comparing their results. "My orb was cold."
 
-Around them, students compared numbers and complaints.
-
-"My orb was cold."
 "Mine made a sound like it was dying."
+
 "My assessor asked me if I was asleep."
-
-Eden broke the roll in half.
-
-The bell in the assessment room had not sounded like it was dying.
-
-It had sounded clear.
-
-Three times.
-
-And once more, so faint it could have been nothing.
-
-He ate the bread.
-
-He kept his face plain.
-
-Across the hall, Lysette sat at another table with her clipboard beside her tray. She was writing something while the food went untouched.
-
-She did not look over.
-
-Eden watched for one breath.
-
-Then he looked down at his plate.
-
-But the sound of the pen stayed with him longer than the bell.

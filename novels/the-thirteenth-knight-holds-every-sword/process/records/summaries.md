@@ -52,9 +52,8 @@ Tue 17 Nov, dawn to morning. The Committee warrant opens the boat-store. A repla
 hook: reveal | open: the black gap (Lysette's replay); the seized pass; Dorn's orders; Ysolde's question about the shadow | debts: Lysette's notebook entry (not yet written); Clara's cost | knows: Lysette saw the black gap; Ysolde knows Eden's "too long shadow" claim; Ione and Tomas know the Veil lied | first-use: Witness (Lysette's replay of the last minutes, blue light)
 
 ## Ch 13 - Two Lunches
-
-Thu 19 Nov PR 112. In Ysolde's office, a police sergeant takes signed statements from Ione Marsh and Tomas Vell: held in a river cellar from 1 Nov, walked to boat-store by a boy from the year above, and Ione heard a gray-coat man say the third student was moved after lamp-out in a police truck. Lysette files the statements under the Committee seal with nothing public. At the boathouse wall Felix shares a bun, gives his middle name Perrin, and accepts Eden's refusal to give his own. Lysette arrives with two lunches and makes Eden eat.
-hook: question | open: third student moved by truck after lamp-out; statements sealed; Felix gave Perrin/Eden withheld his | debts: third missing student still out; police-truck route unknown | knows: Eden/Lysette/Ysolde know truck lead; Felix knows only "third one moved" bad news | first-use: Perrin name
+Thu 19 Nov. Ysolde's office: a police sergeant takes signed statements from Ione and Tomas. Ione: a river cellar under a fish shop from 1 Nov; a boy from the year above with a school scarf led them out. A third student, Piers Lund, was moved after the lamp went out in a police truck on the north road, past the old mill. Lysette keeps the truck out of any record (Committee seal). Ysolde tells Eden that Vesk goes with him on any night near water. At lunch on the boathouse wall Felix gives his middle name, Perrin, and Eden says he cannot give his back. Lysette brings two lunches ("It is a receipt") and tells him: "The truck goes north."
+hook: question | open: Piers on the north road; the boy with the school scarf; Perrin | debts: the north road truck (ch 14, 17); Vesk escort on water nights | knows: Ysolde knows Eden's shadow claim; Lysette knows the truck route; Felix knows Eden has a middle name he will not give | first-use: none
 
 ## Ch 14 - Back From Leave
 

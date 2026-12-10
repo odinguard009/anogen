@@ -12,7 +12,7 @@ If he was slow, a fifth name could join the list.
 
 End it silent, Ysolde had said. No alarm. No crowd. No paper left on the desk.
 
-He was the Thirteenth Vigil. The school knew Eden Wren, the absent boy, not the man who took jobs like this.
+The school knew Eden Wren, the absent boy. It did not know the man who took jobs like this.
 
 He touched the folded note inside his coat. Form 13-B, sealed, for Ysolde only. The report would exist. He would not.
 

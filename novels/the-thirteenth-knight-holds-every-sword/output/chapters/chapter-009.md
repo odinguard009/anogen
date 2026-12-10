@@ -16,7 +16,7 @@ He sat straight and tried to look like a person with nothing extra in his head.
 
 That took work.
 
-Ysolde sat behind the desk in black gloves, a stack of papers in front of her. Eden knew her from the Thirteenth Vigil, the secret group that hunted Veils. She gave him his night orders and read the reports no one else was meant to see.
+Ysolde sat behind the desk in black gloves, a stack of papers in front of her. Eden knew her as the grey-gloved woman who ran the Committee's night desk. She gave him his night orders and read the reports no one else was meant to see.
 
 She finished the line she was reading, set her pen down, and looked up.
 
@@ -432,7 +432,7 @@ Old paper. Old wax. New problem.
 
 He had enough of those.
 
-"Is this about the Vigil?" he asked.
+"Is this about the hunt for Veils?" he asked.
 
 Ysolde's face stayed the same.
 

@@ -1,138 +1,82 @@
-# Chapter 47: Three Knocks
+# Chapter 47: Barracks Corridor
 
-Clara reached the pinned boy before Eden did.
+The barracks corridor was long and narrow, with a row of wooden doors on one side and a row of high windows on the other. It was the only passage between the kitchen and the stores that the fire had not yet reached. Eden ran down it with the shield on his arm and the sword in his hand, and he did not look back.
 
-She dropped to her knees in the smoke and shoved both hands under the fallen water rack. The boy under it was no older than the bread runner, one leg bent wrong, eyes white with panic.
-
-"Don't move," Clara said.
-
-The rack shook as another Husk came through the side lane.
-
-Rowan hit it first. He drove **[Sunward]** into its chest and pinned it against the wall long enough for Eden to cut it down. The body fell across the stones in gray pieces.
-
-"Lift," Clara said.
-
-Rowan hooked his hands under the rack. Eden took the other side. Together they heaved it up.
-
-The boy screamed when his leg came free.
-
-Clara dragged him out by the collar and pulled him behind her. Her hands were slick with mud and blood, but her grip did not slip.
-
-"Go," she told him. "Kitchen step. Now."
-
-He crawled, then found his feet and ran limping into the smoke.
-
-A second Husk lunged from the smoke behind him.
-
-Clara turned into it instead of away.
-
-She shoved the boy farther toward the kitchen step and put herself between him and the gray hands. The claw caught her across the side before Rowan could bring the shield around. It tore cloth and skin. Clara cried out and fell to one knee.
-
-Rowan killed the Husk with one hard thrust of **[Oris]**. He drove the blade in, ripped it free, and dropped beside her with both hands shaking.
-
-"Clara."
-
-"I'm fine," she said.
-
-She was not fine.
-
-The cut ran under her ribs, dark and wet. The edges of it were already turning gray where the Husk's blood had touched her skin.
-
-Eden saw the gray and felt his stomach go tight.
-
-"Barracks corridor," he said. "Now."
-
-The kitchen step was gone. The fire had climbed the wall beside it and the smoke there was too thick. Black water from a broken bucket ran across the stones and turned the ash into slick mud.
-
-The only cover left was the barracks corridor on the west row, a narrow stone passage with one iron door at each end.
-
-Lysette was already there, forcing the last civilians through the near door.
+Behind him the civilians came in through the kitchen door in a crush. He heard them stumble and cry and call out names. He heard Lysette's voice above all of them, sharp and clear.
 
 "Inside!" she shouted. "Hands off the walls! Keep moving!"
 
-She caught a boy by the back of his coat as he slipped, set him on his feet, and shoved him forward. A woman tried to turn back for a bundle. Lysette took the bundle, threw it inside, and pushed the woman after it.
+At the far end of the corridor a door stood open on the yard. Beyond it the north lane was full of smoke, and the gray shapes were coming back out of the dark.
 
-Eden and Rowan carried Clara between them. Her boots scraped the stone. She tried to stand on her own and failed.
+* * *
 
-"Stop helping," she muttered.
+Clara was in the middle of the corridor, leaning on Rowan's arm.
 
-"Stop bleeding," Rowan said.
+She had got up off the truck on her own, and she had walked the length of the kitchen step without help, and now she stood very straight with her cane gone and her face the color of ash. Her left hand was pressed hard against her side. The fingers were stained dark, and a thin wet line ran down through them to the floor.
 
-Felix came last, walking backward with **[Nera]** up. He fired short mana-damped shots into the smoke to make the Husks flinch. One gray shape dropped. Another kept coming until Felix put a second shot into its knee.
+"Don't move," Clara said, when she saw Eden looking.
 
-"Bar it!" he shouted.
+"You are bleeding," said Eden.
 
-The corridor swallowed them.
+"I am standing," said Clara. "That is different."
 
-Behind them, a Husk threw itself at the closing gap. Eden turned and cut its arm off at the elbow. Lysette drove the bar down. The door shut on the gray fingers and crushed them flat.
+"It is the same thing from where I am."
 
-The Husk screamed outside.
+"Go," she told him. "Kitchen step. Now."
 
-Felix put one shot through the crack by the hinge. The screaming stopped.
+"Clara," said Rowan, his voice cracking.
 
-It was dark, narrow, and full of breath. The wounded sat against one wall. The children sat against the other. Someone was crying in the back and trying to swallow it.
+"I'm fine," she said.
 
-The air smelled of wet stone, smoke, and iron.
+Rowan had his arm round her waist, holding her up as though she weighed nothing. Behind him, the cooks were still shouting, and a pot went over with a clatter that made the children scream. His face was grim and set and very young. "Let me take her to the infirmary," he said.
 
-Lysette slammed the near iron door and barred it.
+"Not yet," said Clara. "Lift." She said it to Rowan, and he lifted her hand away from her side with great care, and the edges of the wound came apart under his fingers. The skin around it had gone gray. Not pale, not bruised: gray, the flat dead color Eden had seen on the Husks in the north lane.
 
-A blow hit the metal from outside.
+"Gray," Rowan whispered.
 
-Then another.
+"It is only at the edges," said Clara. "The Husk went through the coat. The coat is wool, and wool is not sealed. It is slow." She drew a breath and it caught halfway. "I can close it. I have closed worse."
 
-The bar jumped in its brackets. Lysette threw her shoulder into the door and braced her boots.
+"Not like this," said Rowan.
 
-"Stay back," she told the nearest children.
+"Like this," said Clara. "Do not argue with me, Rowan. Not now."
 
-The third blow bent the iron inward. Stone dust fell from the hinge pins. Eden stepped to her side, slammed his palm against the bar, and drove his heel into the stone to hold the line.
+Eden looked at the wound more closely, and at the thin green thread that was already trying to climb the edge of it. He had seen gray before, on the road and in the cistern, but never on a living body that was trying to hold on. It made his stomach turn over. He made himself look until it passed, because somebody had to see what was happening, and it was not going to be Rowan.
 
-Another Husk hit the door from outside. The whole frame shuddered.
+"Stop helping," she muttered, when Eden stepped forward to take her other arm.
 
-The bar held, though the metal groaned under the force.
+"Stop bleeding," said Rowan, and his voice was almost a laugh, and almost not.
 
-The far door was still open.
+* * *
 
-Eden could not be in two places.
+"Barracks corridor," Eden said, to the lines of cadets pressing toward him from the kitchen. "Now."
 
-He looked at the open end of the corridor, then at the barred door already shuddering under blows. Husks on one side. Ashen Crown terrorists somewhere in the smoke on the other. If either door broke, the corridor became a trap.
+They came. They came fast and frightened, dragging their bundles and their children, and they poured past him into the corridor until the air was heavy with sweat and smoke and fear.
 
-He could run to the far door and leave the near one to Lysette's bar. He could stay here and hope nothing came through the smoke. He could hear Clara's breathing behind him, thin and uneven. He could hear the children trying not to cry.
+"Bar it!" he shouted. "Bar the kitchen door! Bar the yard!"
 
-Both choices were bad.
+Lysette was already doing it. She had the heavy oak bar from the wall rack, and she dragged it toward its brackets with a grunt that set her teeth. Two cadets helped her. The door shut with a boom. The wood shuddered, and somebody outside began to pound on it with a fist.
 
-He made the one he could live with.
+"Lysette, hold this side," Eden said. "Felix, far door. Rowan, stay with Clara."
 
-"Lysette, hold this side," he said. "Felix, far door. Rowan, stay with Clara."
-
-Lysette gave him a look that said she hated every part of it. Then she nodded once and set her boots against the barred door.
+Felix was standing at the far door with his rifle in one hand and his cap in the other. He looked at the open doorway, at the gray shapes coming in out of the smoke, and at the civilians behind him, who were crying and pushing against the walls.
 
 "Felix," Eden said.
 
-Felix looked at him. His face was pale, but his rifle was steady.
+"What?"
 
 "I need you on the far door."
 
-Felix glanced at the open doorway, then at the civilians behind him. "With what? My good mood?"
+Felix glanced at the children. "With what? My good mood?"
 
-Eden reached into the shadow at his feet.
+"With this."
 
-He did not pull out **[Exa]**. He did not pull out a blade.
+Eden held out the shield.
 
-He called for the round iron-faced shield the Landlord had left in his keeping.
+It was old and battered, with a faded sunburst painted across its face. Its rim was dented in three places. Its center, where the light lived, had gone faint, like the last embers of a fire. The Landlord had called it **[Thessa]**, in the dream, and had said it was a loan. The riot shield at the kitchen door had been **[Sunward]**, and the sword Eden carried was **[Inead]**, and the lance in the yard had been **[Exa]**, and the rifle on the stair was **[Nera]**. **[Oris]** was the light that ran along the sword when Eden called it. None of them had asked for a name.
 
-The shadow deepened under his hand.
+"Take it," said Eden.
 
-**[Thessa]** came up into his hands.
-
-The shield was plain and heavy, iron-faced, scarred around the rim. It looked old in a way school steel never did.
-
-Eden held it for one breath and pushed it into Felix's chest.
-
-"Take it."
-
-Felix grabbed it on instinct. The weight pulled at his bad shoulder and he adjusted his grip with a grunt.
-
-"This is a shield."
+Felix stared at it. "This is a shield."
 
 "Yes."
 
@@ -140,45 +84,35 @@ Felix grabbed it on instinct. The weight pulled at his bad shoulder and he adjus
 
 "Today you do."
 
-Felix looked at the strap, then at the door, then at the people behind them. He slid his arm through and tightened it.
+Felix looked down at the iron face, and then back at Eden, and his mouth worked for a moment as though he had something very rude to say.
 
-Felix looked down at the iron face, then back at Eden. "If I die holding this, I'm haunting you."
+"If I die holding this, I'm haunting you." He said it at last.
 
-"You can complain later," Eden said.
+"You can complain later," said Eden.
 
 "Hold the door first."
 
-Felix tightened the strap once more and nodded.
+Felix took the shield, and the light flared faintly across his face, and he set his feet against the far wall the way a man sets his feet on a rope bridge. He did not look at Eden again. He only looked at the door, and the light stayed where it was.
 
-Felix ran to the far end of the corridor and set his boots wide in front of the open door.
+* * *
 
-Eden turned back to Clara.
+Rowan knelt beside Clara in the corridor. He did not let go of her hand.
 
-She had both hands pressed to her side. Green light leaked between her fingers, thin and uneven. The gray at the wound's edges pulled back, then returned, then pulled back again.
+"Tell me what to do."
 
-Rowan knelt beside her. "Tell me what to do."
-
-"Don't," Clara said through her teeth.
+"Don't," said Clara through her teeth.
 
 "That's not an answer."
 
-"It's the one I have."
+"It's the one I have." She shut her eyes, and her breath went in and out in short, careful bursts. Her hand was pressed over the wound again, firmly, and the gray had begun to crawl slowly up toward her wrist. "Rowan. Look at me."
 
-The green light brightened. Clara's breath shook. Sweat ran down her neck though the corridor was cold.
+He looked at her.
 
-Her fingers dug into her own coat. The green line under her skin flickered, dimmed, then came back. The gray edge retreated another finger's width.
+"Hold my hand," said Clara. "Just hold it. Do not let go. That is what I need from you."
 
-Clara's jaw clenched hard enough to make a sound.
+Rowan held it. His own hand was shaking so badly that his fingers rattled against hers.
 
-The green light went out.
-
-Then she slumped.
-
-Rowan caught her before her head hit the stone.
-
-"I've got you," he said. He said it again, quieter. "I've got you."
-
-Clara's eyes stayed half open. The bleeding had slowed, but her face was white.
+"I've got you," he said. He said it again, more quietly. "I've got you."
 
 "Don't look at me like that," she whispered.
 
@@ -186,122 +120,86 @@ Clara's eyes stayed half open. The bleeding had slowed, but her face was white.
 
 "Like I'm already gone."
 
-Rowan shook his head. "You're not."
+Rowan shook his head hard, once, and his voice went rough. "You're not."
 
-He pulled his cloak tighter around her shoulders and kept one hand pressed near the closed wound, careful not to touch it.
+"No," said Clara, very softly. "Not yet."
 
-At the far door, something knocked.
+Her hand tightened round his. The gray stopped crawling. Eden, watching from the kitchen door, saw the green thread of Clara's power come up through her fingers like a root breaking the surface of the earth, thin and pale and steady. It wrapped itself round the edges of the wound, one turn at a time, and held.
 
-Three hard knocks.
+* * *
 
-Felix froze with the shield up.
+The knocking came at the far door.
 
-The knock came again, slower this time, as if whoever stood outside knew he was listening.
+Three times. Slow and careful, like a man who had been taught to knock politely.
 
-A voice came through the iron.
+Felix stopped with the shield raised. Eden turned his head. The corridor went still. For the space of a breath, nothing in the building moved at all, not the cooks, not the children, not the fire on the far side of the wall.
 
-"Perrin."
+"Perrin," said Felix, quite loudly, to the wood.
 
-Felix went still.
+The knocking stopped.
 
-Eden saw the change in him from across the corridor. Not fear. Something older.
+Then it came again, from the other side of the far door. It was softer this time, and it came from lower down, as if whatever stood there had bent its head to listen.
 
-Felix leaned toward the door.
+"Perrin?" Felix said, and his voice shook.
 
-"Perrin?" he said.
+Three more knocks, very gentle.
 
-The dark behind him moved.
+"Perrin," said Felix, and this time he said it like a question, and then like an answer.
 
-**[Murk]** stepped out of Felix's shadow, low and silent, green eyes fixed on the door. The panther's head turned toward the sound and held there.
+The shield flared. The light ran out across its face and along the iron rim, and the knocking stopped at once. For a moment, behind the wood, something made a small sound that might have been a laugh.
 
-The voice came again.
-
-"Perrin."
-
-Murk's ears flattened. A low sound came from his chest, too deep to be a cat and too quiet to be a growl.
-
-Felix's hand tightened on the shield strap.
-
-For a heartbeat he looked younger than he ever let himself look.
-
-"Something said my name back," he said.
+"Something said my name back," said Felix quietly, to nobody. He was staring at the shield in his hands. In its center, where the sunburst had faded, a small pale mark had appeared. It was shaped like a feather.
 
 "Don't open it," Eden said.
 
-"I wasn't going to."
+"I wasn't going to." Felix did not move. "I don't think I could."
 
-The iron door shuddered. Claws scraped across it from the other side. The false voice broke into a wet snarl.
+Beyond the far window a shape passed, low and gray and watchful. It was **[Murk]**, the shadow beast that kept to Felix's heels. It turned its head and looked at Felix through the glass, and the glass fogged with its breath.
 
-Felix slammed **[Thessa]** into the gap as the latch bent.
+Felix met its eyes. He did not look away. The shield grew warm against his arm, and he did not put it down.
 
-A Husk's arm forced through, gray fingers spread wide. Felix drove the shield edge down on the wrist. Bone cracked. He shoved the arm back, kicked the door shut a hand's width, and threw his shoulder into it.
-
-The shield held.
-
-Felix pushed back hard and drove his boot against the door frame to brace himself.
-
-A second blow hit it. Then a third.
-
-The impacts ran up Felix's arm and into his shoulder. He gritted his teeth and held.
-
-**[Thessa]** did not leave Felix's arm.
-
-When the impact knocked him sideways, the shield dragged him back into place, as if it knew where its owner had put it and meant to stay there.
-
-Felix tried to lower it for a breath and could not. The strap bit and held his arm where the door needed it.
+"It's gone," said Eden, after a moment.
 
 "All right," he muttered. "I get it."
 
-He drove the shield forward again and knocked the next claw back into the smoke.
+* * *
 
-Felix stared at the iron face. A feather mark showed on the inside of the shield, faint in the dark.
+Clara's wound closed at last, slowly, with a sound like wet silk pulled tight. Eden heard Rowan let out a breath he seemed to have been holding for an hour.
 
-He swallowed.
+She did not cry out. She sagged back against the wall with her eyes shut and her face wet with sweat, and Rowan lowered her head into his lap and kept his hand on her hair.
 
-The knocking stopped at last.
+"There," said Clara, faintly. "Now you can let go."
 
-Another scratch came from the wood, weaker this time. Murk hissed once, low and rough.
+"No," said Rowan.
 
-Then the sound moved away down the passage and faded into the smoke.
+"Rowan."
 
-Felix stayed with the shield up until Eden touched his shoulder.
+"No," he said again, and did not move. "I'm staying right here."
 
-"It's gone," Eden said.
+She opened one eye and looked at him. Something in her face changed, very slightly, and she did not argue.
 
-Felix did not lower the shield at once. When he did, his arm was shaking.
+Eden turned back to the corridor. Somewhere at the back of the crowd a child had started to sing, very softly, a song about a lamp that would not go out. Nobody stopped her. An old woman in a red shawl joined in, and then a cook, and then the boy with the bread.
 
-The corridor went quiet except for breathing and Clara's shallow cough.
-
-Rowan still had Clara in his arms. He had not moved.
-
-Lysette barred the near door again and looked down the line of civilians.
+The cadets were all inside now, pressed against the walls with their bundles clutched to their chests. Lysette was still at the kitchen door with her back against the oak bar and her register open in her hands. Her hair hung in wet strands across her cheeks, and she did not push it back. The bar was cold under her palm, and the smoke had begun to seep under the door in thin gray threads that curled round her boots. Her lips were moving.
 
 "Count," she said to herself. "Count again."
 
-She pointed with two fingers as she went. Cook. Clerk. Two stretcher boys. The bread boy. The child with the torn sleeve. The woman with the bundle.
+He could see the numbers, one after another, and he could see the last one she had reached.
 
-Her mouth moved once when the number came up wrong. Then she counted again and found the missing boy under a coat by the wall.
+Forty-four.
 
-Eden crouched beside Clara.
+It was not forty-five. The conscript boy was still out in the north lane, calling for his rifle.
 
-The gray was gone from the wound's edge. The cut remained.
+"She closed it," said Eden, quietly, to Felix, who had turned his head toward the sound of the register.
 
-"She closed it," he said.
+"Don't tell me," Felix said. He lifted the shield a little, so the light touched his face. "Just tell me what to do."
 
-Rowan nodded once. His jaw was tight. He shifted Clara's weight carefully and kept his back to the wall so no one could reach her from behind.
-
-Felix walked back from the far door with **[Thessa]** still strapped to his arm. His breath was hard. He looked at the shield, then at Eden, like he wanted an answer and did not want it at the same time.
-
-"Don't tell me," Felix said. He lifted the shield a little. "Just tell me what to do."
-
-Eden looked at the feather mark inside the iron.
-
-"Keep it until the line closes," he said.
+"Keep it until the line closes," said Eden. He said it quietly, the way Dace had once told him to say a thing that would have to be obeyed.
 
 Felix gave a tired breath that was almost a laugh. "Fine. I'll return it once the Landlord stops calling it a loan."
 
-He stayed by the door anyway.
+Eden looked at the bar, and at Lysette's white hands, and at the feather mark glowing faintly in the shield. He could still hear the faint trace of the child singing somewhere at the back of the crowd. He did not go back for the boy. Not yet.
 
-Eden looked once at the shield on Felix's arm, then at the barred door, then at Clara's pale face. The corridor still held. The line still held. Outside, something dragged across stone and moved away. Inside, the children kept breathing in the dark.
+He stayed where he was, and waited, and listened to the calling.
 
-For now, that was enough to keep them alive in the dark.
+From the north lane, faint through the wood, a boy's voice called for his rifle again. Then it called for his mother. Then it stopped, and there was only the crackle of the fire, and the steady tick of Lysette's pencil counting one more name.

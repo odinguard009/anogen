@@ -1,475 +1,477 @@
 # Chapter 10: Folded Slip
 
-Lysette Hollen's room was at the top of the east stair in House Hollen, the family's city residence just outside the academy gate.
-It was Friday night, the thirteenth of November, and the desk lamp made a small circle over the lantern register.
-Rain had stopped, but water still ticked from the eaves outside her window.
+Lysette Hollen's room sat at the top of the east stair in House Hollen, just outside the academy gate.
 
-Lysette sat with her coat off and her sleeves rolled.
-She had brought the register home in her bag.
-She had told herself it was only to check the numbers.
+It was Friday night, the thirteenth of November. Rain had stopped, but water still ticked from the eaves outside her window. The desk lamp made a small circle of light over the lantern register, a folded letter, and a paper lantern face drawn crooked on it.
 
-Her room was quiet.
-House Hollen below was not.
+Rowan had made that lantern face.
 
-She could hear voices from the lower hall.
-A door shut. Another door. Someone laughed too hard at something not funny.
+Lysette had told him to throw it away.
 
-House Hollen always sounded busy when it wanted to look fine.
+It was still on her shelf.
 
-The numbers were not the problem.
+She sat with the lantern register open and her sleeves rolled, trying to make one simple thing true.
 
-Her mother's letter lay open beside the lamp.
+She wanted to prove the missing students were part of something real before anyone got hurt.
+
+Not a feeling. Not a worry. Proof.
+
+If she brought a feeling to the office, they would smile and tell her to rest.
+
+If she brought proof, they would have to look.
+
+Her mother's letter lay beside the register.
 
 Lysette did not want to read it again.
+
 She read it again.
 
 Remember whose name House Hollen still carries.
 
-The words were neat.
-The hand was neat.
-The message was not.
+The words were neat. The hand was neat. The message was not.
 
 Lysette folded the letter and put it under the register.
 
 The House Hollen name could sit under paper for one night.
 
-She opened the register to Year 5.
+Downstairs, House Hollen sounded busy. A door shut. Another door. Someone laughed too hard at something not funny.
 
-Three names.
-Three marks.
-Family leave.
-
-She ran her finger down the line.
-
-The same note.
-The same day.
-The same clean office hand.
-
-She counted the marks once. Three.
-She counted them again. Three.
-
-The number did not change because she hated it.
-
-She knew each name.
-She knew which row they sat in.
-She knew which one always forgot his pen and which one never looked up when called.
-
-Now there were only neat marks.
-
-Family leave.
-
-As if a family could call all three homes at once and make the same words come out.
-
-Lysette took out the lantern slips from the side pocket of her bag.
-She had copied the pair list before supper.
-She should not have brought the slips too.
-She had brought them anyway.
-
-Fourteen slips. Fourteen lanterns.
-
-She laid them out in a row.
-
-Each one had a pair name.
-Each one had a lantern number.
-
-The absent students' names still sat in the list.
-No one had crossed them out.
-The office had not sorted it.
-The office was very good at not sorting things.
-
-Lysette checked the first three names against the register.
-
-Match.
-Match.
-Match.
-
-She checked the lantern numbers too.
-
-The writing on the slips was neat.
-The writing in the register was neat.
-They should have been the same hand.
-They almost were.
-
-Almost was the kind of word that made her tired.
-
-She rubbed her thumb over the edge of the paper and made herself slow down.
-
-Count first.
-Think later.
-
-Lysette picked up the first slip.
-
-Flat.
-Clean.
-
-The second.
-
-Flat.
-
-The third had a crease.
-
-She stopped.
-
-The crease ran down the middle and then across one corner.
-It had been folded and opened.
-Folded and opened again.
-
-Lysette held it under the lamp.
-
-The paper had softened along the fold.
-Someone had worried it in their hands.
-
-She looked at the name.
-
-Not Rowan.
-Not Eden.
-One of the absent Year 5 students.
-
-The lantern number was written in the corner.
-
-She turned the slip over.
-
-No note. No message. Just the crease.
-
-Lysette sat back.
-
-A slip folded this many times meant someone had looked at it again and again.
-It meant someone had expected a question.
-
-She put the slip beside the others and stood.
-
-Her room was neat because she made it neat. Bed made. Books square. Boots lined up by the wall.
-
-The only wrong thing on the desk was the row of paper. And the letter.
-
-She pulled the letter out again.
-
-The same line waited on the page.
-
-Lysette pressed her lips together.
-
-She knew which name.
-She knew which house.
-She knew what the letter wanted from her.
-
-Be good.
-Be quiet.
-Be useful.
-Do not make the wrong kind of trouble.
-
-Her mother never wrote the words shame or fear.
-She did not need to.
-She put them in the paper anyway.
-
-Lysette looked at the neat line until her eyes burned.
-
-Then she folded the letter and pushed it back under the register.
-
-The paper edge stuck out. She pushed it in again. The edge stayed.
-
-Fine.
-
-She could do the same.
-
-She opened the register again and made herself read every line on the page.
-Not just the three.
-Every line.
-
-If there was one wrong mark, there could be more.
-
-She checked the names.
-She checked the numbers.
-She checked the notes.
-
-The three absences were the only ones marked family leave.
-
-She checked them again anyway.
-
-Still three.
-
-The number was honest.
-Everything around it was not.
-
-She shut the register, then opened it again because shutting it felt like hiding from a page.
-
-* * *
-
-She had not planned to go back to the academy.
-She told herself the register belonged in the Committee room.
-
-She went back anyway.
-
-The halls were mostly empty after supper.
-A few older students crossed the front court with books under their arms.
-The lamps by the doors were on, and the stone still smelled of rain.
-
-Lysette carried the register under one arm.
-
-She saw Eden near the notice board with Felix and Seraphine.
-Felix was talking with his hands.
-Seraphine was laughing.
-Eden stood beside them with his bag on his shoulder.
-
-Lysette slowed.
-
-She should have kept walking.
-
-Seraphine saw her and waved.
-
-"Lysette!" she called. "Tell Felix he cannot sell tickets to a draw that already happened."
-
-"I can sell memories," Felix said.
-"You cannot," Lysette said. Felix pointed at her. "See?"
-
-Seraphine turned to Eden.
-
-The laugh stayed on her face, but her eyes changed.
-"Would you save me?" she asked.
-
-It was too light to be a joke.
-Too quick to be nothing.
-
-Eden looked at her.
-
-Felix looked too.
-
-Lysette held the register tighter.
-
-Eden's answer came after a breath.
-
-"If there was a rope," he said, "I would throw it."
-
-Seraphine blinked.
-"A rope," she said. "Yes," Eden said.
-Felix stared at him. "That is your answer?"
-"It is an answer," Eden said.
-
-Seraphine laughed again.
-The sound was softer this time.
-
-"All right," she said. "A rope."
-
-Lysette watched Eden's face.
-
-He was not making fun.
-He was not playing.
-He had answered the question like a thing to be solved.
-
-If there was a rope.
-Not a poem.
-Not a promise.
-A rope.
-
-Seraphine touched his sleeve for a moment.
-
-"Good to know," she said. She said it lightly. But she did not look away as fast as before.
-
-Then she looked at Lysette.
-
-"You're out late, Committee girl," she said.
-
-"Work," Lysette said.
-
-Seraphine smiled. "It is always work with you."
-
-She left first.
-
-Felix followed her, still arguing about tickets.
-
-Eden stayed.
-
-He looked at the register under Lysette's arm.
-
-"Still checking?" he asked.
-"Yes," Lysette said. He nodded.
-That was all. He went after Felix.
-
-Lysette stood by the notice board for one breath longer.
-
-A rope.
-
-She did not know why the answer stayed in her head.
-
-Maybe because it was stupid. Maybe because it was simple. Maybe because he had said it like a fact and not like a promise.
-
-She looked down at the register in her arms.
-
-The folded slip was still inside.
-
-Work.
-
-She made herself walk.
-
-She did not go home.
-
-The thought came and went once.
-Home meant the letter.
-Home meant her mother's neat hand and the House Hollen name pressed down on her neck.
-
-The lake was easier.
-
-That was a bad thing to think.
-She thought it anyway.
-
-* * *
-
-The academy lake lay below the lower path.
-It was dark now, and the lamps along the bank made thin gold lines on the water.
-
-Lysette should not have gone down there alone.
-
-She went down anyway.
-
-The path down to the lake was dark under the trees.
-Her shoes slipped once on wet stone.
-She caught the rail and kept going.
-
-The boats were tied.
-The dock was empty.
-The wire from the test day had been taken down, but the post still looked wrong where it had cracked.
-
-The lake smelled of mud and cold water. The bank was soft under her shoes. She kept her steps small and quiet and listened for voices in the dark near the quiet lake.
-
-Lysette held the folded slip in her hand.
-
-One lantern.
-
-She could check one lantern.
-If it was nothing, she would go home and be angry at herself. If it was something, she would still be angry.
-At least she would know.
-
-The paper lanterns for practice sat in crates by the bank.
-Most were unlit.
-A few had been left for the lake crew to count.
-
-Lysette walked along the line.
-
-One. Two. Three.
-
-The numbers were written on small tags.
-Some tags were clean.
-Some were smudged from the water.
-
-She checked each one against the list in her head.
-
-Four. Five. Six.
-
-The lake made small sounds against the bank. A rope tapped a boat. A reed bent and came back up.
-
-Seven.
-Eight.
-
-Nine. Ten. Eleven. Twelve. Thirteen. Fourteen. She stopped.
-
-Lantern fourteen floated near the bank, away from the crates. Someone had set it on the water.
-A small light burned inside it.
-
-Not bright.
-Just enough to make the paper glow.
-
-Lysette looked at the tag.
-
-The number was fourteen.
-
-She looked at the slip in her hand.
-
-The number was fourteen.
-
-The absent student's name sat above it.
-
-Her first thought was simple.
-
-A mistake.
-
-She checked the tag again.
-
-Fourteen.
-
-She checked the slip.
-
-Fourteen.
-
-No mistake.
-
-The lantern moved a little on the water.
-
-The light inside it moved with it.
-
-Someone had lit it.
-
-Someone had come down here, found this lantern, and lit this one.
-
-Not any lantern.
-This one.
-
-Lysette looked around the bank.
-
-No one on the dock. No one by the boats. No one on the path behind her.
-Only the lamps, only the water, only the soft tap of the lantern against the reed line.
-She took one step closer to the edge.
-
-The light inside the lantern was small and steady. It had been lit with care.
-
-Her throat felt tight. She made herself breathe.
-
-She could run to the guard room.
-She could wake the lake crew.
-She could drag someone down here and make them see it too.
-
-And then what?
-
-A lit lantern was not a crime.
-A missing student was not an answer.
-A folded slip was only paper.
+House Hollen always sounded fine when it needed to.
 
 Lysette knew better.
 
-Paper was how things started.
+Fine was something House Hollen wore in public. Like gloves.
 
-A stamped form.
-A copied list.
-A slip with a dead master's name.
-A leave note written too neatly.
+Her mother was good at gloves.
 
-She had seen enough paper this week to hate it.
+She was good at letters too. Short ones. Clean ones. The kind that looked polite and felt like a hand on your shoulder pushing down.
 
-The lantern flame moved again.
+Lysette opened the register to Year 5.
 
-It did not go out.
+Three names.
 
-Someone had wanted it to burn.
+Three marks.
 
-She stepped back from the water.
+Family leave, all in the same neat office hand.
 
-The folded slip in her hand felt damp at the edges.
+On the same day.
 
-She had the register. She had the slip. She had the only copy in her bag.
+She counted them once, then again. Three. Still three.
 
-She should take the lantern.
-She should put the light out.
-She should bring the whole thing back to the office and put it on a desk with a note.
+She knew one of the names.
 
-She did not move.
+Not well. He sat two rows back in numbers class and borrowed ink and never gave it back.
 
-If she took it, the person who lit it would know.
-If she left it, the light would keep burning.
+The other two were just faces from hall lines.
 
-A lantern on the water was a sign.
-For who? For the missing student? For the school? For her?
+That did not make it smaller.
 
-Lysette's fingers closed around the folded slip.
+Missing was missing.
 
-The crease pressed into her skin.
-She took one step back from the bank. Then another.
+Clean answer. Wrong answer.
 
-She did not take the lantern.
-She left it there, glowing on the dark water.
+Maybe it was chance. A lazy person would stop there.
 
-When she climbed the path back up, she looked once over her shoulder.
+Lysette wanted to be wrong, because wrong meant the boys were safe somewhere and she was only tired.
 
-Lantern fourteen still burned.
-The light looked calm. It should not have looked calm at all, not in dark water this close to her own feet.
+She read the names again. Nothing in her agreed.
 
-The folded slip in her bag felt heavier than paper should.
+She opened the drawer and took out a pencil, sharpened before she sat down. Small ready things were her habit when worry came.
 
-And the lantern for that missing name was already lit on the lake.
+It did not fix the big thing. It did keep her hands busy.
+
+Busy hands were easier than a busy mind full of bad guesses.
+
+Her fingers were steady on the pencil, but her stomach was tight and cold.
+
+She remembered the hall when the names were called.
+
+The pause.
+
+The way the room had gone quiet in patches.
+
+The way people had said family leave because family leave was easier than missing.
+
+Easy words were dangerous too.
+
+She took out the lantern slips and laid them beside the register.
+
+Fourteen slips for fourteen lanterns.
+
+One for each pair.
+
+She matched names to slips with her finger.
+
+The work was slow.
+
+Good. Slow meant she would not miss anything.
+
+She checked the dates. She checked the handwriting. She checked the little marks in the margin.
+
+Most of it was boring office work.
+
+Boring was good. Boring meant normal.
+
+She wanted normal.
+
+The first two missing names had plain slips. Flat. Unused. No crease except the fold from filing.
+
+The third did not.
+
+Lysette stopped.
+
+She picked it up.
+
+The paper had been folded and opened, folded and opened, so many times that the middle had gone soft.
+
+That was not filing.
+
+That was worry.
+
+Or practice.
+
+Someone had held this slip and expected to be asked about it.
+
+Lysette knew that kind of fold.
+
+She had made it herself on letters she was afraid to send.
+
+She turned it over.
+
+A lantern number was written on the back.
+
+She checked the number in the register.
+
+The lantern was already lit on the lake.
+
+Her stomach went cold.
+
+She checked the line again.
+
+Same number. Same light on the water.
+
+Already lit.
+
+But the student tied to the slip was marked family leave.
+
+That made no sense.
+
+If the student was gone, who had lit the lantern?
+
+A clerk could have done it.
+
+A teacher could have done it.
+
+Anyone with the slip and a match could have done it.
+
+That was the problem. Too many hands.
+
+Lysette sat back in her chair.
+
+She could hear House Hollen below her, laughing and closing doors.
+
+She could hear the water ticking from the eaves.
+
+The room felt too quiet around the paper.
+
+She wanted to call it a filing mistake.
+
+She wanted it to be a clerk with bad habits and a wet sleeve.
+
+Anything small.
+
+Anything that did not end with a lantern on dark water and an empty chair in class.
+
+She glanced at the paper lantern face on the shelf.
+
+Its drawn smile looked back at her.
+
+Rowan had drawn it in class with a stolen pen and too much confidence. Clara had laughed. Eden had said nothing. Felix had tried to give it a name.
+
+Lysette had said it was stupid.
+
+She had also kept it.
+
+"This is not funny," she told it.
+
+The lantern did not agree.
+
+She thought of the corridor that afternoon.
+
+Seraphine had stopped Eden by the stair and smiled in that bright way she used when she wanted the room.
+
+"You'd save me, right?" Seraphine had asked.
+
+Eden had looked at her.
+
+"If you fall in water, hold the rope," he said.
+
+That was it.
+
+No smile. No promise. Just rope.
+
+Lysette had almost laughed then.
+
+Now she did not.
+
+Eden answered the wrong question with the right fact.
+
+He did that a lot.
+
+He was late to class, forgot his books, and looked half asleep in sunlight. Then a box fell and he moved before anyone else.
+
+Lysette did not like puzzles. Eden was becoming one.
+
+Dangerous, maybe. Or just strange.
+
+She had no proof either way, so she wrote only the fact in her notebook.
+
+Eden Wren: slow to jokes. Fast to danger.
+
+She underlined fast once.
+
+Then she hated herself a little for underlining it.
+
+She looked down at the folded slip. Three missing Year 5 boys.
+
+One slip handled too much.
+
+One lamp already burning on the lake.
+
+She had one copy.
+
+Only one.
+
+That mattered.
+
+A copy could be lost. A copy could be taken. A copy could be called a mistake.
+
+But it was still a copy.
+
+She put it back inside the register and closed the cover.
+
+Then she opened it again because closing it felt too much like hiding.
+
+She read the office note beside the names.
+
+Family leave.
+
+No date of return.
+No parent signature on this page.
+Just the office hand.
+
+She looked for a second page.
+
+Nothing.
+
+She looked for a stamp from the gate.
+
+Nothing.
+
+A clean row. A clean lie.
+
+If a family had taken a child home, there would be more.
+
+A note. A bag. A complaint. Something.
+
+There was nothing.
+
+That was the part that made her chest feel tight.
+
+Three boys did not vanish from school with clean paper and no mess.
+
+Not unless someone wanted the paper to be clean.
+
+The thought made her angry.
+
+Anger was useful. Anger was sharp.
+
+She could work with sharp.
+
+Fear just made noise and wasted time she did not have at all right now.
+
+Lysette tapped the pencil once on the desk.
+
+The sound was small in the room.
+
+She thought about leaving the slip on the desk and sleeping.
+
+She also thought about waking up and finding the register moved.
+
+House Hollen had servants. Servants had eyes. Her mother had both.
+
+No.
+
+She could take this to the office in the morning.
+
+She could also take it to Ysolde.
+
+Ysolde scared people. That was useful.
+
+But Ysolde also asked questions Lysette could not answer.
+
+Where did you get this?
+Why do you have the register at home?
+What do you think it means?
+
+Lysette looked down at the slip again.
+
+She thought it meant someone had touched it too many times.
+
+She thought it meant the lantern on the lake was part of it.
+
+She thought it meant the missing boys had not left by family choice.
+
+That was a lot of thinking.
+
+Not enough proof.
+
+She crossed to the window and looked down at the road below.
+
+A lamp burned by the gate.
+
+The road stayed empty under the rain-dark trees.
+
+House Hollen below never fully slept. It never had.
+
+She could go downstairs and tell her mother.
+
+The thought came and went fast.
+
+Her mother would ask for the right kind of proof. The kind that did not shame the house.
+
+Lysette looked at the folded slip on the desk.
+
+This proof was the wrong kind.
+
+It was also the only kind she had.
+
+So she would use it.
+
+She would walk in with the register under her arm and her chin up.
+
+If they smiled at her, she would let them smile.
+
+Then she would put the paper on the desk and make them read it.
+
+Her mother's letter came back to her.
+
+That line about House Hollen.
+
+She pressed her forehead to the cold glass.
+
+The meaning was clear enough.
+
+Be useful. Be clean. Make no trouble.
+
+But three missing boys were exactly that.
+
+Real trouble, not the kind her mother meant.
+
+If she stayed quiet for House Hollen, then that name could rot.
+
+She went back to the desk.
+
+Lysette picked up the folded slip again.
+
+She held it to the lamp.
+
+The crease ran deep.
+
+Dry hands. Slow fingers. Checked more than once.
+
+A clerk maybe.
+Or a student.
+Or someone getting ready for the question.
+
+She held the paper up closer.
+
+No tear. No dirt. No rush in the fold.
+
+Whoever did this had time.
+
+That was worse.
+
+That idea made her skin cold.
+
+She turned the paper and looked at the lantern number again.
+
+A lantern already lit on the lake.
+
+That meant the paper and the water did not match.
+
+Paper said family leave.
+
+Water said someone had been there.
+
+She wrote that down too.
+
+Paper says leave. Lake says lit.
+
+It looked stupid on the page.
+
+It also looked true.
+
+Lysette sat down again.
+
+She was tired.
+
+She wanted sleep.
+
+But sleep would not fix three names.
+
+She put the folded slip in the lantern register, closed it, tied the ribbon around it, and set it by her bag.
+
+Morning.
+
+She would carry it herself.
+
+No clerk. No messenger. No one else touching it first.
+
+If someone asked why she had the register at home, she would say she was checking numbers.
+
+That was true.
+
+It was not the whole truth.
+
+But it would hold.
+
+Lysette was good at answers that held.
+
+She had learned in House Hollen, where every word had weight and every silence did too, even late at night.
+
+She pulled a blank page toward her and wrote the facts in order.
+
+Three names marked family leave.
+All on the same day.
+The same office hand.
+One slip folded many times.
+Lantern already lit.
+
+She read the list.
+
+It was ugly.
+
+It was also real.
+
+For once, she did not want to be right.
+
+She wanted to be the annoying girl with the register and the sharp pencil and the wrong worry.
+
+She could live with that.
+
+She could not live with the other thing.
+
+But the paper did not care what she wanted.
+
+She blew the lamp a little lower.
+
+The paper lantern face on the shelf watched her in the dim light.
+
+Lysette looked back at the paper face.
+
+"Don't tell anyone," she said.
+
+It was a stupid thing to say to paper.
+
+But the room felt less tight after she said it.

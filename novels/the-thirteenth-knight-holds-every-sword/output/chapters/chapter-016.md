@@ -2,34 +2,32 @@
 
 The boathouse yard was full of guards on Wednesday morning.
 
-It was the twenty-fifth of November, and the lake wind came hard off the water.
-Eden stood near the path with his hands in his coat pockets and watched the chalk mark being drawn on the boards.
+It was the twenty-fifth of November, and the lake wind came hard off the water. Eden stood near the path with his hands in his coat pockets and watched Kest, a square-faced royal guard, drag white chalk across the boat-store floor.
 
-A square-faced guard dragged the chalk in a straight line across the boat-store floor.
-He did it slowly. He did it like the line mattered more than the door.
+The guard did it slowly. He did it like the line mattered more than the door.
 
-Two more guards held the rope line that kept students back from the yard. Another stood by the posted notice board with a hammer and nails in his belt.
+Two more guards held a rope that kept students back from the yard. Another stood by the notice board with a hammer and nails in his belt.
 
-The lake behind them looked ordinary.
-Gray water. Low wind. A few birds on the far bank.
+The lake behind them looked ordinary. Gray water. Low wind. A few birds on the far bank.
 
 It did not look like a place that needed a prince.
-The boat-store rescue had gone from the matron to the palace in nine days, and the Crown Prince had come to see the door himself.
 
-Eden knew better.
+The boat-store rescue had climbed from the matron's desk to the palace in nine days. Now Crown Prince Valerius had come to see the door himself.
 
-Prince Valerius stood beside him.
+Eden knew better than to trust ordinary.
 
-The Crown Prince wore a dark coat with the royal seal at the collar.
-No crown. No parade. Just the coat, the seal, and the cold way he looked at the water.
+Valerius stood beside the chalk line in a dark coat with the royal seal at the collar. No crown. No parade. Just the coat, the seal, and the cold way he looked at the water.
 
 Eden had seen him before from a distance.
-Up close, Valerius looked younger than the rumors made him and older than his age at the same time.
 
-Students had gathered behind the rope at the path.
+Up close, the prince looked younger than the rumors made him and older than his age at the same time.
+
+Students had gathered behind the rope.
+
 A few Year 4 boys stood on the bank with towels around their necks, angry in the way only boys denied a swim could be angry.
 
 They had come for cold water and noise.
+
 They had found guards and a prince instead.
 
 One of them raised a hand.
@@ -38,38 +36,52 @@ One of them raised a hand.
 
 He asked it with complete seriousness, as if he had found a hole in the law and was proud of it.
 
-The square guard stared at him.
+**[Kest]** stared at him.
 
 Valerius did not look away from the boathouse.
 
 "No," he said.
+
 The boy nodded, as if this had been a fair legal question.
+
+The boy beside him whispered, "What if the lantern is very big?"
+
+"Then you drown brighter," the first boy said.
+
+Kest made a sound through his nose.
+
+It might have been a laugh.
+
+It might have been pain.
+
+With guards, it was hard to tell.
+
 Eden looked back at the chalk.
 
-The line ran from the door frame to the post.
-A clean white mark on wet wood.
+The line ran from the door frame to the post. A clean white mark on wet wood.
 
-Ysolde stood on the other side of the yard with Lysette and a police officer.
-She held her own papers.
-She did not step forward.
+Ysolde stood on the other side of the yard with Lysette and a Crown Police officer. She held her own papers. She did not step forward.
 
-This was not her order. That was the point.
+This was not her order.
 
-Eden understood it without needing anyone to say it. The Committee could file, seal, and ask. A royal order could close a door in daylight with everyone watching.
+That was the point.
 
-Different kind of power. Different kind of cost.
+The committee could file, seal, and ask. A royal order could close a door in daylight with everyone watching.
 
-Valerius took a folded paper from his coat.
-He broke the seal and held it up so the officer could see.
+Different kind of power.
+
+Different kind of cost.
+
+Valerius took a folded paper from his coat. He broke the seal and held it up so the officer could see.
 
 "Royal closure order," he said. "The lake and the boathouse are closed under my seal."
 
 The officer read it.
 
-He took his time.
-He read the top line, then the bottom, then the seal again.
+He took his time. He read the top line, then the bottom, then the seal again.
 
 Eden watched his eyes move.
+
 Even now, with a prince standing in front of him, the man wanted the paper to be right.
 
 Good.
@@ -78,7 +90,29 @@ Bad paper had caused enough.
 
 The officer nodded once.
 
-"Yes, Your Highness."
+"Yes, Your Highness," the officer said.
+
+He said it like a man glad to hand a problem upward.
+
+Eden did not blame him.
+
+A prince's seal was heavy.
+
+Heavy things were easier to stand behind.
+
+Lysette stepped up beside the officer and read the order too.
+
+Her eyes moved fast.
+
+Eden could almost see her checking the words.
+
+Date. The seal. Name. Place.
+
+She wanted the paper clean.
+
+He wanted the same thing.
+
+A clean paper could still be used as a knife, but at least you knew where the edge was.
 
 Valerius handed the paper back to his guard.
 
@@ -88,366 +122,372 @@ The guard nailed the order to the post beside the door. The sound was sharp in t
 
 Students behind the rope leaned to read the words.
 
-A girl in a blue scarf whispered to her friend. The friend whispered back. The story would be all over the yard by noon at the latest.
+Some of them mouthed the lines.
 
-By supper it would be bigger.
-By tomorrow it would have a hero in it.
+Some just looked at the seal.
 
-Eden hated that part most.
+A seal was easier to read than law. A royal seal on wood did what a school notice never could.
 
-He had seen what stories left out.
-They left out the gray dust. They left out the child's cough in the dark. They left out the waiting in the cold.
+It made people believe the line was real before the line did anything.
 
-Eden watched the students behind the rope.
-Some looked annoyed.
-Some looked curious.
-None of them looked afraid.
+The boys behind the rope went quiet for a moment.
 
-They thought this was about swimming.
+Then one of them whispered to another and got elbowed for it.
 
-Valerius turned toward the boat-store.
+Lysette's face stayed still.
 
-He looked at the broken lock.
+Ysolde's face stayed still.
 
-The lock Eden had seen on the night of the Veil.
+Different stillness.
 
-It had been replaced badly.
-The new metal sat crooked in old wood.
+Ysolde looked like a woman watching a tool she did not own.
 
-Valerius touched the plate with two fingers.
+Lysette looked like a woman watching a rule being born.
 
-"Wrong," he said.
+Valerius stepped to the chalk mark.
 
-The square guard waited.
+Kest moved back.
 
-Valerius stepped to the chalk line.
+The yard went quieter.
 
-He put out his hand, and a greatsword of washed-out wood with a steel edge rose out of the white mark and stood point-down in the boards. Eden knew its name from a guardroom whisper: **[Kest]**.
+Even the lake seemed to hush, which was stupid because lakes did not care about princes.
 
-"Bring the key," he said.
+Eden cared.
 
-A second guard brought it.
+He had seen enough strange things to know when a room was about to change shape.
 
-Valerius did not take it.
+It was not magic in the air.
 
-He looked at the line instead.
+It was people.
 
-The yard had gone very quiet.
+Too still.
 
-Even the lake seemed to hold still.
+Too quiet.
 
-Valerius set his boots square.
+Waiting for a thing they did not have words for.
 
-Then he spoke.
+Lysette stood very straight by Ysolde.
 
-"This line is not crossed."
+Her hands were folded in front of her.
 
-The words were quiet.
+The fold was too neat.
 
-The air changed.
+Eden knew that trick.
 
-A gray wall of air stood on the chalk for one breath.
+If hands were busy being proper, no one looked at the face.
 
-Eden saw it.
+Valerius looked at the white line.
 
-Not smoke. Not light. A flat gray wall, the height of a man, standing where the chalk was.
+"This line is not crossed." he said.
 
-It was there. Then it was gone.
+His voice was not loud.
 
-Valerius let out one breath.
-He lifted his hand. The sword sank back into the chalk, and the line was only chalk again.
+It did not need to be.
 
-Only one. But Eden saw the cost in it, the small pause, the way his shoulders settled after.
+For one breath, a gray wall of air stood on the chalk.
 
-The square guard did not blink.
-He had seen it before.
+It was not smoke. It was not light. It was just there, flat and solid, the height of a man, right where the chalk ran.
 
-The students behind the rope had not.
+Then it was gone.
 
-A few of them went quiet.
+The chalk was still there.
 
-The boy with the towel whispered, "Did the air just stop?" No one answered him. The guard beside him muttered, "Shut up."
-
-Eden kept looking at the chalk.
-
-He had seen swords, fire, and black doors in shadow. This was different. A line on wood. A sentence. A wall made out of air and one breath.
-
-It made the yard feel smaller than it had a moment before, and much quieter too.
-
-Valerius looked at the officer.
-
-"Until the lock is replaced and the seal chain is checked, no one crosses this line," he said. "Not students. Not guards. Not clerks."
-
-"Yes, Your Highness," the officer said.
-
-"If anyone asks why," Valerius said, "tell them the Crown Prince closed his own lake."
-
-The officer blinked.
-
-Valerius gave one short nod.
-
-He was not doing this for them.
-He was doing it because a wrong lock and a missing boy were the kind of thing that grew teeth in the dark.
-
-Valerius nodded.
-
-He turned from the door and walked toward the path.
-
-Toward Eden.
+The air looked normal again.
 
 Eden kept his face still.
 
-Valerius stopped close enough that Eden could see the tired line under his eyes.
+His heart did not.
 
-"You were in the boat-store," Valerius said.
+He had felt the pressure from where he stood, like the world had leaned on that one line and then stepped back.
 
-It was not a question.
+No one behind the rope laughed.
 
-Eden did not move.
+The Year 4 boy with the lantern question lowered his hand.
 
-"My men say the lock is wrong," Valerius said.
+Valerius took one slow breath in.
 
-Eden looked past him at the chalk line.
+The breath cost him.
 
-He could still see where the gray wall had stood.
+Eden saw it in the small pause before the prince spoke again, in the way his shoulders held for a moment too long.
 
-He could still hear the one breath.
+One line.
 
-"Yes," Eden said.
+One breath.
 
-Valerius watched him.
+That was the price.
 
-The wind pulled at his coat.
+A line on wood.
 
-Around them the yard stayed quiet.
-Even the Year 4 boys had stopped talking.
+A wall for one breath.
 
-Valerius waited.
+A prince paying for it with air.
 
-Eden gave him nothing else.
+Eden had seen men pay for power with blood, coin, and other people.
 
-He had learned that much.
+Breath was still payment.
 
-Valerius's eyes dropped to Eden's hands.
+It made the thing feel real.
 
-Then back to his face.
+It also made the prince mortal in a useful way.
 
-"You saw the lock before it was replaced," Valerius said.
+Not weak.
 
-"Yes," Eden said.
+Just not free.
 
-"And you said nothing to my office."
+Every line had a cost.
 
-"I said it to Ysolde," Eden said.
+Eden stored that away.
 
-The answer sounded small.
-It was also the only one he had.
+Valerius looked at the officer.
 
-Valerius looked at him as if weighing the shape of it.
+"If anyone crosses it, send for me," he said.
 
-"Ysolde is not the Crown," he said.
-
-"No," Eden said.
-
-"And this lake is not a Committee room."
-
-"No."
-
-Ysolde did not move behind them.
-
-Valerius looked over at her.
-
-Ysolde met his look.
-
-"The Committee filed it," she said.
-
-"Under seal," Valerius said.
-
-"Yes."
-
-The prince's mouth tightened.
-
-A seal could protect a truth.
-It could also bury one.
-
-Eden saw him understand both at the same time.
-
-Valerius looked back at Eden.
-
-The prince's face gave little away.
-But his eyes were sharp.
-He was counting something.
-
-"Did you cross that line before dawn?" he asked.
-
-Eden thought of the threshold.
-The black opening.
-The Veil turning to gray dust.
-
-He thought of the shadow watcher in the dark.
-
-He thought of Ione and Tomas behind the oars.
-
-"Yes," he said.
-
-Valerius's jaw tightened.
-
-"Alone?"
-
-Eden held his gaze.
-
-"There were two students inside," he said.
-
-That was true.
-
-It was not the whole truth.
-
-Valerius did not look satisfied.
-
-"Who else?" he asked.
-
-Eden kept his voice level.
-
-"No one I can name for you here," he said.
-
-The words hung there.
-
-Lysette's eyes moved to him.
-Ysolde's did not.
-
-Valerius studied Eden's face.
-
-"That is not an answer," he said.
-
-"It is the one I have," Eden said.
-
-Valerius watched him for a while.
-
-The square guard stood behind him, chalk still in hand.
-
-Lysette's fingers were white around her folder.
-
-Ysolde said nothing.
-
-Valerius looked toward the boat-store again.
-
-"Two students," he said.
-
-"Yes."
-
-"And the lock was wrong when you found it."
-
-"Yes."
-
-Valerius breathed out through his nose.
-
-It was not quite anger.
-
-It was the sound of a man putting pieces where he did not want them.
-
-"My seal will stay on this door," he said. "The Committee may keep its file. I will keep the lake."
-
-Eden nodded.
-
-Valerius stepped closer by half a pace.
-
-"If you find another wrong lock," he said, "you will not wait for dawn."
-
-Eden looked at him.
-
-The prince's face was hard.
-
-But under it there was something else.
-
-Worry. For the school. For the door. For the line he had drawn and could only hold for one breath.
-
-He was angry because he had come late.
-Eden could see that too.
-
-The prince wanted the world to hold still long enough for law to matter.
-The lake had already shown him it would not.
-
-"Yes," Eden said.
-
-Valerius held his eyes one moment more.
-
-Then he turned away.
-
-"You," he said to the square guard.
-
-The square guard stepped forward.
-
-"Keep the line," Valerius said.
+The officer swallowed.
 
 "Yes, Your Highness."
 
-The guard dragged the chalk once more along the boards, making the white mark brighter.
+Ysolde's face gave nothing away.
 
-The line looked simple.
+She gave Valerius a small nod.
 
-It was only chalk.
+Not thanks.
 
-Eden knew better now.
+Acknowledgment.
 
-He looked at the place where the gray wall had stood.
+A prince had put his own seal on the problem.
 
-A breath.
-A line.
-A lock that had already been wrong once.
+That took it out of her hands and put it under his.
 
-The prince had made a rule out of air and made it hold.
+She would remember that.
 
-That was useful.
+Lysette's eyes were on the chalk.
 
-It was also frightening in a quiet way.
+She was not looking at Valerius.
 
-A man who could close a door with one sentence would expect the world to stay where he put it.
-Eden wondered how often the world had listened.
-He looked at the prince's back as he walked the path. Straight shoulders. Tight steps. A man carrying law like weight.
+She was looking at where the gray wall had been, like she wanted to measure it and put the number in a file.
 
-Ysolde came to stand beside him when Valerius was gone.
+Eden understood the urge.
 
-"Royal closure," she said.
+A thing like that made you want numbers.
 
-"Yes," Eden said.
+How wide.
 
-Lysette looked at the posted order.
+How high.
 
-"He made it law by standing there," she said.
+How long.
 
-"He made it law before standing there," Ysolde said. "The seal did that. Standing there made people believe it."
+How much breath.
 
-Lysette looked at the chalk line.
+Questions were safer than awe.
 
-"The wall was real," she said.
+Awe got people killed.
 
-Ysolde gave her a look.
+He had learned that young.
 
-"You saw it?" she asked.
+He also knew some things broke when you measured them too hard.
 
-Lysette nodded.
+Lysette took one step forward.
 
-"For one breath," she said. "Gray. Flat. Right on the line."
+Ysolde touched her sleeve.
 
-She said it like a report.
-Even so, her hand tightened on the folder.
+Lysette stopped.
 
-Eden watched the lake.
+The touch was small.
 
-The water moved under the wind. The boat-store stayed shut. The chalk line lay white on the boards.
+The message was clear.
 
-The guard stood beside it with his hands behind his back. He looked like a man who would stand there all day if told to.
+Not now.
 
-Two students tried to drift closer.
+Not here.
 
-The guard did not shout.
+Not in front of the prince.
 
-He just looked at them.
+Lysette's fingers curled once at her side.
 
-They drifted back.
+Then she folded them again.
 
-For now, the line was enough to make people stop.
+Eden looked away before the looking became obvious.
 
-Eden was not sure it would be enough for what came next.
+The prince had made a wall out of breath.
 
-The chalk was white. The wood was wet. The lake kept moving. Thin things, all of them, and still the only things standing between a door and the dark.
+Lysette wanted to understand it.
+
+Ysolde wanted to survive the politics around it.
+
+Eden wanted everyone to stop making new kinds of trouble in front of him.
+
+Nobody was getting what they wanted.
+
+Which meant this was a normal day.
+
+Normal was doing a lot of work in that sentence.
+
+The lake wind cut through his coat and made the point again.
+
+Eden kept his hands in his pockets and his face still.
+
+That was all he had right now.
+
+The guard by the post shifted his weight.
+
+The one with the hammer looked at his own hand like he had just remembered he was holding it.
+
+No one said the word for what they had seen.
+
+That was fine.
+
+Eden did not have a good word for it either.
+
+A wall.
+
+A rule.
+
+A breath turned into stone air.
+
+He filed it under dangerous and kept his face plain.
+
+Valerius turned from the line and walked toward the boat-store door.
+
+The guards shifted with him.
+
+Eden followed because Ysolde's look told him to follow.
+
+The posted order flapped once in the wind.
+
+The lake kept moving behind it all.
+
+The wind pushed at the posted paper.
+
+The rope creaked.
+
+A gull cried somewhere over the water and made the whole thing feel less holy. Good. Holy things were hard to question.
+
+The posted royal closure order snapped again.
+
+Two Year 4 boys finally gave up and picked up their towels.
+
+One muttered something about lanterns.
+
+The other muttered something worse.
+
+Kest shot them a look and they went quiet.
+
+Valerius stopped at the door.
+
+Up close, the wood around the lock looked wrong. The scratches were too neat. The metal had been cleaned where it should have been dirty.
+
+Eden saw it at once.
+
+He wished he had not.
+
+Valerius saw it too.
+
+That was worse.
+
+Someone had fixed the lock after the wrong thing happened.
+
+That was old work.
+
+Eden knew old work when he saw it.
+
+Clean metal in a dirty place.
+
+New scratches over old ones.
+
+A story told with tools.
+
+He had seen the same kind of lie on doors in other places.
+
+Back then he had been smaller and the doors had been bigger.
+
+The lie was the same.
+
+Valerius touched the edge of the lock with two fingers.
+
+He did not force it.
+
+He just looked.
+
+The scratch marks ran in one direction.
+
+Then back.
+
+Not a break.
+
+A pick.
+
+Someone had worked the lock with care and time.
+
+Eden kept his face empty.
+
+He had picked locks before.
+
+He knew the look.
+
+He also knew how bad it would be if Valerius knew that.
+
+So he kept his shoulders loose.
+
+He kept his eyes on the lock.
+
+He let the prince see a worried student, not a boy counting exits.
+
+The lock was wrong.
+
+The lock was wrong because he had made it wrong.
+
+He had picked it in the dark while rain hit the boards and Vesk watched the door.
+
+No one here knew that.
+
+The lock still knew.
+
+Metal always remembered hands.
+
+Valerius's eyes moved from the lock to Eden's face.
+
+Eden made his face boring.
+
+Boring was safe.
+
+Boring was a boy who had stood in the wrong place at the wrong time and got lucky.
+
+He could do boring.
+
+He hoped he could do boring.
+
+The prince's fingers left the metal.
+
+Then he looked at Eden.
+
+The yard was still behind them.
+
+The chalk line was white on the floor.
+
+The gray wall was gone.
+
+The order was nailed to the post.
+
+Everything looked normal again.
+
+It was not.
+
+"You were in the boat-store," Valerius said.
+
+Eden kept his hands in his pockets.
+
+"Yes," he said.
+
+Valerius's eyes stayed on him.
+
+He did not look angry.
+
+He looked like a man reading a page.
+
+That was worse.
+
+The wind moved off the lake and pushed at Eden's damp coat.
+
+For a moment he waited and said nothing at all to the prince first.
+
+"My men say the lock is wrong," he said.

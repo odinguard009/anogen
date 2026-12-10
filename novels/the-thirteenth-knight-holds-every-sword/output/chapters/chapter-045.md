@@ -1,367 +1,165 @@
-# Chapter 45: Wrong Side
+# Chapter 45: Oil and Fire
 
-Tuesday night came with wind and no snow. The camp was tired after a week of cold.
+The groundskeeper had been humming the same old song for a week, and nobody in the lower camp had ever thought to ask what it was.
 
-Fires burned low. Men talked over stew. Someone laughed near the water barrels.
+Eden thought about that as he walked the north lane on Tuesday evening, with the lamps lit behind him and the snow crunching under his boots. The man was in the yard by the water tank, bent over a bucket. The cloth was tied round his neck and his spectacles were pushed up on his forehead. He was humming, the same tune, in the same flat voice. He had hummed it on the first day at the Wall. He had hummed it on the day the sergeant was pulled off the platform, and now.
 
-Eden stood by the supply shed and watched the groundskeeper.
+"Hey," said Eden.
 
-The man moved between tents with a bucket and a hook. He hummed as he worked. He stopped to help a cadet lift a box. He patted a boy on the shoulder.
+The groundskeeper turned. He smiled. It was a kind, slow smile, and it went all the way up to the spectacles.
 
-Eden had watched him all day.
+"Cadet Wren," he said. "You should be asleep."
 
-In the morning he had carried water. At noon he had fixed a tent rope. In the afternoon he had laughed with the cooks.
+Eden took the white lamp from his coat. It was the one the lab men in the city had sent up with the new seal hoods, and its glass was pale and thick and hummed very faintly in his palm.
 
-No one watched a kind man closely. No one asked why his store keys opened every lock. No one asked why oil and seal hoods came through his hands.
-
-He kept his hand near his coat. The white lamp was inside. After the garrison yard he knew a Veil's eyes went gray only in honest light.
+"Step closer," said Eden.
 
 * * *
 
-He waited until the groundskeeper moved behind the store tents. The oil lines were there, dark lines under thin snow.
+The light fell across the groundskeeper's face, and for one breath nothing happened at all.
 
-Eden followed. The groundskeeper bent by a crate and set the bucket down.
+Then the eyes changed.
 
-He hummed the same old song. Eden took the white lamp from his coat. "Hey," he said.
+They did not go gray all at once. They went like wet ash, a little at a time, from the rims inward, until the whole of each eye was the flat dull color of a stone that has been in the sea too long. The smile stayed where it was. It did not need to move.
 
-The groundskeeper turned. He smiled. "Cadet Wren," he said. "You should be asleep." Eden lifted the lamp. "Step closer," he said.
+"Too late," said the thing wearing the groundskeeper's face.
 
-Eden clicked the lamp on. White light hit the groundskeeper's face. The right eye turned gray. A Veil.
+The voice was soft and pleased, and it came from somewhere a long way down.
 
-* * *
+Eden did not wait. He threw the lamp.
 
-The ground opened. It did not crack first. It just gave way.
+It burst in the air above the water tank, a white flare that lit the yard like noon, and the groundskeeper's body jerked back as though a hand had seized its collar. Its coat split along the shoulder. Gray skin showed through the cloth. The face was still smiling, but the smile had gone slack at one side, like a knot coming loose.
 
-The snow behind the groundskeeper fell in. Then the dirt. Then the stone.
+"Good eyes," it said, very pleasantly. "You always had good eyes."
 
-A black mouth opened under the camp. Warm air rushed out.
+"Stop wearing him," said Eden.
 
-Rot and wet iron. The Veil laughed. "Too late," it said.
+"He was warm," said the Veil. It tilted its head. "They are all warm, before the cold. You know that. You have felt it under the stone."
 
-Husks came first. Gray bodies on hands and feet. Too many legs. Too many teeth.
-
-They poured out of the mouth and hit the yard. People screamed.
-
-Tents fell. A fire pit broke. A barrel rolled and burst.
-
-Then men with rifles came up behind the Husks. Ashen Crown raiders.
-
-Black coats. Gray cloth at the arms. They fired into the smoke. The shots went wide.
-
-The haze from the broken fire pit was thick. Their rifle mouths flashed and coughed.
-
-Eden grabbed a cadet by the collar and threw him toward the west side. "Run!" he said.
-
-The Veil came at him. It moved fast. Its hand caught Eden's coat.
-
-Eden twisted hard and hit the Veil's arm away. The face was still the groundskeeper's face. That made it worse.
-
-The camp had laughed with that face.
-The camp had trusted it.
-
-"Stop wearing him," Eden said. The Veil tilted its head. "He was warm," it said. Eden's stomach went cold. The Veil swung again.
-
-Eden ducked.
-The claw cut air above his head. He kicked the Veil's knee.
-
-It bent.
-It did not fall. Up close he could smell it.
-
-Not sweat.
-Not dirt.
-Rot under clean skin. The Veil grabbed for his throat. Eden caught its wrist.
-
-The grip was strong.
-Too strong for an old groundskeeper. Eden drove his boot into the man's chest.
-
-The Veil slid back through snow. It came again at once.
-
-Eden cut its sleeve.
-Gray skin showed under the cloth. The Veil laughed. "Good eyes," it said. Eden did not answer.
-
-He moved left, toward the oil lines and away from the tents. The Veil followed. It slashed low.
-
-Eden jumped back.
-The claw tore his coat hem. He stepped in and cut across the Veil's ribs.
-
-The blade bit.
-Gray blood came out. The Veil did not stop.
-
-It hit Eden with its shoulder. Eden fell hard into the snow. His teeth snapped together.
-
-The Veil came down on him. Eden rolled. The claw stabbed snow where his neck had been. He kicked up.
-
-His boot hit the Veil's chin. The stolen face snapped back.
-
-Eden got to his feet. His breath came fast.
-His shoulder hurt.
-
-The Veil stood too.
-It smiled again. "Run," it said. Eden raised Exa, wings folded flat. "Make me."
+Eden's stomach went cold. He had felt it under the stone. He had felt it in the tunnel, and in the lower camp, and in the palm of his own hand on the cistern steps. He had not told anyone. He had not needed to. The thing was telling him what he already knew, and telling it to him slowly, so that he would hear every word.
 
 * * *
 
-The yard broke into noise. "North lane!" someone shouted. "Water!" "Where is the sergeant?"
+Then the lane was full of noise.
 
-Lysette's voice cut through it. "Squad Nine! With me!" Eden saw her through smoke.
+It came from everywhere at once. The Veil's body jerked forward and the wooden fence round the water tank cracked, sharp as a bone. The lamps along the walk blew out, one after another, as if a hand were moving down the row. Somewhere behind the huts a cadet screamed, a long thin sound that went up and broke. Smoke came up off the tents by the north lane, where the oil pipes ran under the snow. The smell of burning fat hit the back of Eden's throat.
 
-She had her board in one hand and a pistol in the other.
+"Run!" he said, to the nearest cadet, and grabbed the boy by the collar and threw him toward the west side. The boy went sprawling in the snow, and got up, and ran.
 
-Rowan was behind her with his shield up.
-Clara pulled a boy by the arm.
-Felix had his rifle case open.
+The Veil laughed.
 
-More Husks ran at the north lane.
+"Run," it said again, to all of them, to the whole camp, in that soft pleased voice. "Run and run. The ground is warm."
 
-A truck stood there, stalled across the snow.
-Two soldiers had left it when the ground opened.
+"Run," it said. Eden raised Exa, wings folded flat. "Make me." The lance came up in his hands, long and pale and humming, its wings folded flat along its shaft. The blade caught the light from the fire and threw it back in a thin gold line.
 
-If the Husks got past that truck, they would hit the tents full of sleeping boys. Eden pointed. "North lane!" he shouted. Rowan ran first.
+The Veil smiled, and the smile was almost kind.
 
-A Husk jumped from the side. Rowan caught it on his shield.
+"North lane!" someone shouted. "Water!"
 
-The hit drove him back one step. His boots slid in snow.
+"Where is the sergeant?" someone shouted back. "Where is anybody?"
 
-He shoved hard and the Husk fell. He hit it again with the shield edge. The Husk stayed down.
+Lysette's voice cut through all of it, clear and hard, as a blade goes through silk. "Squad Nine! With me!"
 
-Another Husk came from the left. Rowan turned the shield and caught it. The claws scraped metal.
+Somewhere behind the huts a door was being hammered on from inside. Eden heard the thud of it, and the cry, and the words that came through the wood. "Open it!" someone yelled. "Push!" "Smoke!" Lysette saw it too. Her face went white. Rowan turned. He looked at Eden, and his mouth was open, and no words came out.
 
-Rowan pushed.
-The Husk slipped.
-Rowan drove the shield into it and knocked it flat.
+"Get water!" Lysette shouted over the din. "There is no water line there!" someone shouted back. Rowan looked at Eden.
 
-Clara dragged the boy behind the truck. "Stay down!" she told him.
+Eden saw her then, through the smoke, at the top of the north stair. She had her register under one arm and a rifle in her other hand, and her braid had come loose and was flying behind her, a dark rope. Felix was beside her with his face white and his lips moving. Rowan was pulling a boy out from under a truck. Clara was on her knees behind a water barrel, her cane across her lap, holding a boy's head in both hands and telling him, very calmly, to breathe.
 
-The boy nodded and curled up. Felix took one knee. He fired.
+Eden looked back at the Veil.
 
-The shot hit a Husk in the chest. It fell. Another came over it.
+It was still standing by the water tank, with its coat hanging from one shoulder and its gray skin catching the firelight. It was not looking at him any more. It was looking up the north lane, at the black shapes that had begun to move between the tents.
 
-Felix fired again and the second Husk dropped in the snow.
+"Dark figures," Eden said, through his teeth. "Along the north lane."
 
-A third came fast and low. Felix stepped back, but the Husk jumped before he could set his feet. Rowan slammed into it from the side and both of them hit the snow hard. Rowan punched the gray head once, then twice, until the Husk went still and he rolled off breathing hard.
+"Tall," said Lysette, in the smoke, very steadily. "Black. No faces."
 
-"Too close," he said. "Then shoot sooner," Felix said. "I am trying."
+They came forward in a line, slow and deliberate, like men marching in a dream. There were eight of them, then twelve, then more. They did not carry weapons. They did not need to. Where they walked, the snow went dark and the lamps died, and the air grew thick and cold and tasted of rot.
 
-Two more Husks ran in from the lane. Eden met the first, cut across its chest, then cut again and let it fall. The second jumped for Clara. Clara dropped flat and Rowan knocked it back with his shield. Felix shot its leg and Eden finished it.
-
-More shouting came from the west. A terrorist fired from behind a tent. Rowan ducked over Clara and the boy.
-
-Felix aimed and fired back. The terrorist fell behind the tent line.
-
-Another terrorist rushed with a knife. Eden blocked the arm, punched the man's jaw, and kicked his knee out. Eden took the knife as he fell. A Husk lunged from the left and Eden cut it down. He kicked a second back, cut a third through the shoulder, then drove another into the snow and broke its arm under his boot.
-
-He grabbed a fallen torch from the snow and threw it at the next Husk. The fire caught its rags. Eden dodged another lunge and broke free.
-
-"Move!" Eden shouted.
-
-They ran for the next cover. A Husk leaped over a fallen barrel and Eden swung and cut it down. Rowan hit another with his shield and Felix shot a third through the chest.
-
-Eden reached the truck first. He slammed his shoulder into the side and climbed half over the hood.
-
-The Husk pack turned toward the sound. Claws scraped stone.
-
-Eden looked at the shadow under the truck. It was dark and wide. He reached for it.
-
-The black gap widened under the Husk pack. It was not a real door, only a black opening in the shadow.
-
-The first Husk hit it and fell through. The second fell after it, then the third. The dark took them down without sound, and the north lane went empty for one breath.
-
-Felix stopped behind a crate and stared at the shadow, then at Eden.
-
-He knew that dark. Eden did not look back.
+"Move!" Eden shouted. "North lane! Clear it!"
 
 * * *
 
-Lysette reached him. Her eyes were hard.
+The fight broke into pieces after that.
 
-The Veil stood five steps away in the smoke. It smiled with the groundskeeper's mouth.
+Eden drove Exa into the first black figure. It did not fall. It bent round the lance as if the lance were made of water. He wrenched the shaft free and swung it across. The blade cut through the dark body with a sound like a wet rag tearing. The thing came apart into smoke that smelled of pitch.
 
-Lysette lifted her pistol. The Veil moved. She fired. The shot missed by a hand.
+A third figure came out of the dark behind the tank. Eden turned, dodged its reaching arm, and struck low with the butt of the lance. The shaft hit the thing's knee and it buckled. He stepped in and kicked it square in the chest. It slid backward across the ice, knocked into a stack of crates, and tipped them over on top of itself.
 
-The Veil laughed. Lysette did not.
+Lysette pulled the squad back under the lee of the truck. Clara grabbed the cadet nearest her by the belt and hauled him behind the barrel. Rowan threw himself flat on the snow and rolled. He came up with his light blazing from his palm, and the glare flung three black shapes sideways into the wall of the stores.
 
-She narrowed her eyes. She used **[Citation]**, a skill Eden knew.
+"Felix!" he yelled.
 
-Her eyes locked on the Veil. The world around it seemed to slow in her head.
+Felix had moved to the stair rail, and he was hanging over it with one arm, sighting down the lane. He pushed the rifle stock into his shoulder, held his breath, and squeezed. The shot cracked and a figure at the far end of the lane jerked and went down. He reloaded in one smooth motion, slid down two steps on his heels, and fired again.
 
-She saw the last few moves again. The step. The turn. The place where Eden had cut its arm.
+"Too close!" Felix shouted back from the top of the stair. He had his rifle to his shoulder, and his finger on the trigger, and he was aiming down the lane with his jaw set hard. "Then shoot sooner," he said, to nobody.
 
-A faint mark showed that place to her. She fired one short heavy shot. The shot hit the marked spot.
+"I am trying," said Eden, and he turned, and the second figure came at him out of the smoke.
 
-The cost hit her at once. Pain stabbed behind her eyes.
+It hit him in the chest. He went back into the water tank and the cold of the water hit him hard as a fist. He came up choking. Something was pulling at his coat, cold and strong. He twisted, kicked, and felt his boot strike a body that gave like wet paper.
 
-The skill was short. The range was short. But it was enough.
+Felix fired.
 
-The Veil screamed. Lysette swayed.
+The shot went down the lane in a thin dark line. The figure at the end of it simply stopped, and then it caught and pulled itself apart. It hung in the air, shivering, and then it sagged and was gone.
 
-She caught herself on the truck. Her free hand went to her head. "Ow," she said.
+"Move!" shouted Eden again, to the whole squad, and the squad moved.
 
-* * *
+They came out from the huts in a stream, rifles high, coughing and cursing. Eden pushed the last cadet through the gap in the fence and turned to cover them. The lance swept a wide arc across the ice and knocked a black shape off its feet. Lysette was at the front, pulling Clara by the arm, and Clara's cane went skidding across the snow as she was dragged along. Rowan came behind them, carrying a boy over one shoulder and yelling at the top of his lungs. Felix ran last, sliding on the ice, firing as he ran.
 
-The Veil staggered. Gray blood ran down its arm. The groundskeeper's face slipped. For a blink Eden saw the gray underneath.
+"Go!" Eden shouted. Lysette turned and looked at him over her shoulder. Her face was white and blank with shock, and she nodded once and went on.
 
-The Veil looked at him. "You," it said.
+A shot went into the snow by Felix's boot.
 
-The smoke thinned. The white lamp lay broken in the snow.
-
-Eden stepped in. The Veil swung.
-
-Eden ducked under the arm and drove his blade into the marked shoulder. The Veil shrieked.
-
-Eden pulled the blade free and cut again. This time the cut opened the neck.
-
-The Veil fell to its knees. It looked up at him with the dead man's stolen face.
-
-Then it turned to gray dust. The gray dust hit the snow and vanished.
+"Bad night for you," said Felix, through his teeth. He fired back.
 
 * * *
 
-The court stairs were white in the sun. Men in dark coats stood on both sides.
+Lysette stopped beside the truck at the edge of the north lane. She put her register on the tailgate and began, very quickly, to turn its pages.
 
-A man with Lysette's eyes stood at the top of the stairs.
+"**[Citation]**," she said.
 
-He held his hands still. Eden walked up the steps. The man spoke. Eden did not answer. The man moved. Eden moved faster. Steel flashed once.
+Eden did not understand, and then he did.
 
-The man fell back against the wall. Blood ran down the stone step. The man looked up. Eden looked down. He raised his blade.
+She laid her palm flat on the open book. A thin white line of light ran out from under her fingers and across the page. Where it touched the printed lines, the words began to move. He saw a diagram. He saw a shape shaped like a man, marked in pale ink, with a red spot in its left shoulder. He saw the Veil standing by the water tank, and the mark of the spot where its coat had torn.
 
-He made the confirm mark. The mark burned and faded. Eden turned away. Boots sounded behind him.
+"There," said Lysette, and her voice was thin and strained. "The shoulder. The old wound. It has not healed under the gray."
 
-No one called his name. The crowd noise rose and broke.
+She lifted the rifle from the tailgate and fitted a single slug into the breech. It was short and heavy, dark brass, and it had a notch cut into its base. She aimed. Her hands shook badly, and then they were steady.
 
-The white stairs stayed red.
+She fired.
 
-* * *
+The shot cracked across the yard, sharp as a whip. It struck the groundskeeper's shoulder exactly where the red mark had been. The body jerked, turned, and went down on its knees in the snow. Its face was still smiling. Its eyes were gray all the way through.
 
-Eden blinked. Smoke. Snow. Fire. The camp was still burning. Lysette was staring at the place where the Veil had fallen.
+Lysette sagged against the truck. Her hand went to her head. "Ow," she said, very quietly, and pressed her fingers hard against her temple.
 
-Eden's hand tightened on his blade. The ground shook.
+The Veil looked at him across the yard.
 
-A crack ran from the black mouth across the yard. Tents dropped into it.
-
-The tunnel had opened when the Veil died. This was a Mawgate.
-
-"Move!" Eden shouted. Dark figures rose along the north lane. Tall. Black. No faces.
-
-Eden's soldiers. They ran into the Husk pack and held the line.
-
-Husks hit them and broke. More came. The dark figures held.
-
-One of them caught a Husk by the neck and threw it into the black mouth. Another cut two more down with a blade. A third blocked a leaping Husk and crushed it into the snow.
-
-They did not shout. They did not slow.
-
-Eden cut down a Husk that slipped past them. He kicked the body aside. He grabbed a fallen spear and threw it into another.
-
-The spear pinned the Husk to the dirt. He pulled his blade free and turned.
-
-"Go!" Eden shouted at the squad. Lysette grabbed Clara and pulled her.
-
-Rowan ran with a boy under one arm. Felix fired once, then again.
+"You," it said.
 
 * * *
 
-The terrorists kept shooting from the smoke. Their rifles coughed and jammed.
+The lane was clearing. The black shapes were thinning, falling back into the dark between the tents, and the smoke was going up in long gray threads into the cold air. Somewhere down the south road, a bell had started ringing, slow and steady, the sound of the watch being called.
 
-One man slapped his gun and swore. The haze had fouled the powder.
+Eden walked across the yard to the water tank.
 
-A shot went into the snow by Felix's boot. "Bad night for you," Felix said. He fired back.
+The groundskeeper was still kneeling there, in the snow. He did not try to get up. He only looked up at Eden with his gray eyes and his kind slow smile, and then, very slowly, he began to speak.
 
-The terrorist dropped behind a crate. Another terrorist ran at the water barrels. Eden threw a knife.
+"Warm," he said. "Warm under the stone. You are standing on a door, Eden Wren."
 
-It hit the man's shoulder. The man spun and fell. A Husk rushed him from the smoke.
+Eden raised the lance.
 
-Eden stepped aside and cut its arm. The arm dropped. The Husk kept coming.
+"No," said the Veil, quite gently. "I am not the door. I am only the one who looks for it."
 
-Eden drove the blade into its neck. The Husk fell and broke into gray dust. Another ran at Clara. Eden shouted.
+It shuddered. Its gray skin split along the old wound, and the ground beneath it moved, once, like a sleeper turning in a bed.
 
-Rowan turned and slammed his shield into it. Clara swung the crate lid in her hand.
+Eden stepped back, fast.
 
-It hit the Husk's head with a dull crack. The Husk staggered.
+The snow in front of the water tank sank an inch, then two, then began to crack in a long ragged line. Warm air came up through the crack in a rush, carrying the smell of iron and oil and something sweet and rotten. The gray shape of the Veil lay still on the edge of the hole. Its face was turned up to the sky, and its smile was gone.
 
-Rowan shoved it into the fire line. The flames took it.
+Eden turned toward the north lane.
 
-A terrorist stepped out of the smoke.
-He raised a rifle.
-Felix shot him first.
-The rifle fell.
+Above the crack, the smoke was thinning, and in the fading light he could see the long low roofs of the barracks, on the far side of the fire. They were not where they had been that morning. They were on the wrong side of the flames, and the flames were moving, very slowly, toward the stores.
 
-Two Husks rushed together.
-Rowan blocked one with his shield.
-Eden cut the other across the legs.
-It fell.
-Eden stabbed it.
-Rowan drove his shield edge into the first Husk.
-He hit it again.
-The Husk stopped moving.
+Somebody was shouting his name from the far end of the yard.
 
-Lysette fired at another terrorist.
-She missed.
-She fired again.
-The shot hit his leg.
-He dropped.
-
-Clara pulled a wounded cadet by the coat.
-She dragged him behind the truck.
-A Husk lunged at her.
-Eden ran in and kicked the Husk away.
-He swung his blade and cut its head.
-The body fell in the snow.
-
-Smoke burned his throat.
-He kept moving.
-
-A Husk slammed into him.
-He fell.
-He rolled and kicked it off.
-He stabbed up into its chest.
-He ripped the blade free and stood.
-
-Another terrorist ran past with a torch.
-Eden tripped him.
-The torch skidded away.
-Eden punched him down and kept running. Eden saw his chance. The oil lines.
-
-He had laid them for lamps. He had laid them for this too.
-
-He ran to the line by the store tents.
-
-A fire barrel had fallen near it.
-Coals rolled in the snow.
-
-Eden kicked the coals into the oil. The line caught. Fire ran along the snow.
-
-It hit the second line. The yard lit up in a hard orange rush. Husks screamed.
-
-The terrorists ran back from the heat.
-
-The fire made a wall between the broken mouth and the west tents.
-
-For a moment it worked.
-
-* * *
-
-Then Eden saw the barracks. The long barracks stood past the fire. Past the smoke. Past the black mouth. On the wrong side. People were still inside.
-
-He could hear them pounding on the door. "Open it!" "Push!" "Smoke!" Lysette saw it too. Her face went white. Rowan turned. "No," he said. The fire climbed higher.
-
-The dark figures held the north lane. The Mawgate tunnel kept breathing warm rot into the camp.
-
-Eden stood in the smoke and counted the doors. One barracks.
-Two doors.
-Too far.
-
-The fire line he had laid to save the west tents now cut the yard in half.
-
-He had made a wall. The wall worked. That was the worst part. Lysette coughed beside him. "Get water!" she shouted.
-
-"There is no water line there!" someone shouted back. Rowan looked at Eden.
-
-Clara held the boy's arm and would not let go.
-
-Felix stared at the burning line like he was counting seconds.
-
-Eden looked at the barracks. The people inside were still alive.
-
-They were on the wrong side of the fire.
-
-Eden watched the fire and could not find a way through.
+He did not look back at the crack. He ran.

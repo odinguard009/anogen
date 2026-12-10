@@ -102,7 +102,7 @@ Lysette caught Eden's sleeve on the way out. "That nod was a lie," she said unde
 
 The drain was under the east wing, down two flights of stone stairs that grew colder with every step.
 
-At the bottom was a long cellar like a tunnel, with one oil lamp hanging from a hook in the middle. Under the lamp, set into the floor, was the iron drain cover, as big as a round table. It was not bolted down anymore. The drain cover lay open on its hinge, and cold air came up out of the dark hole beneath it. Two workmen in canvas coats leaned on their shovels beside it.
+At the bottom was a long cellar like a tunnel, with one oil lamp hanging from a hook in the middle. Under the lamp, set into the floor, was the iron drain cover, as big as a truck wheel. It was not bolted down anymore. It lay open on its hinge, and cold air came up out of the dark hole beneath it. Two workmen in canvas coats leaned on their shovels beside it.
 
 And beside them, standing just past the edge of the lamplight, was Halvard Strent.
 

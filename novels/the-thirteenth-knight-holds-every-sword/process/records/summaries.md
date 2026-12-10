@@ -76,14 +76,12 @@ Fri 27 Nov to Tue 1 Dec. The Ball guest list, copied from the Committee copy, ca
 hook: threat | open: the watcher with the upside-down book; the cooking-club girl (cousin to an Ashen?); the night of lights | debts: the leaked list; the note | knows: Ysolde, Eden, Lysette know the note; Clara feels Rowan being watched | first-use: none
 
 ## Ch 19 - Kitchen Count
-
-Fri 4 Dec PR 112. During the Ball-week cooking club bake, Lysette runs Ysolde's kitchen count on every flour sack. Eden tips a too-heavy sack onto the scale and finds the struck-off supplier stamp from the south-road case. A dropped tray spills oven heat; Seraphine's [Liss] thread flips as she moves and **[Exa]** wings turn the blast aside (not a shield). The bad sack is sealed to committee store and logged. Lysette says someone still uses the struck-off supplier and knew they would count.
-hook: threat | open: struck-off supplier sack caught by kitchen count; logged/sealed | debts: who sent sack; who knew count was coming | knows: kitchen group saw bad sack and Exa save | first-use: Exa, Liss (name shown)
+Fri 4 Dec, the old kitchen behind the refectory. Rowan volunteers the squad for the Ball-week bake; Seraphine (red ribbon; her red umbrella [Liss] leans by the flour store) supervises. Lysette runs Ysolde's kitchen count: every sack weighed and stamped in the register. Tomas, sling and all, reads the weights from a stool. Sack five is nine kilos over; Eden tips it onto a second scale. Its stamp is the riverside mill's seal with a soft edge, from the struck-off supplier. Lysette seals it behind the Committee door. At ten Seraphine knocks a bread tray toward the oven; Eden calls **[Exa]** and its wings turn the heat up and out. Rowan's brick bread. Lysette: someone still uses the struck-off supplier and knew they would count.
+hook: threat | open: who sent sack five and why; a sack sent to see who would notice the weight | debts: sealed sack in the Committee store | knows: squad and Lysette know the struck-off stamp | first-use: Liss (shown as Seraphine's red umbrella); Exa (heat turned by its wings)
 
 ## Ch 20 - Map Room
-
-Mon 7 Dec PR 112. In the committee hall, ministers (Dorran, Ardell) argue to cancel the Ball; King Theodric IV and Ysolde keep it open and double the guard. Valerius orders the service shaft and drain secured with iron and guards after seeing the atrium plan. He sees the war map bend around Verandel and thirteen Crown Wells while avoiding the Void Host name. Count Merrow asks which hall the Ball's lanterns hang in; Valerius answers "the atrium" before thinking, and Merrow tells him to worry about the close hall, not the far front.
-hook: reveal | open: Ball stays open/double guard; shaft/drain secured; Merrow probes lantern hall | debts: who is Merrow serving; Ball threat still active | knows: Valerius notices Merrow's pause/question; others do not | first-use: none
+Mon 7 Dec. The Committee hall as a war room. Court ministers want the Ball canceled; Valerius keeps it open and doubles the guard to 412 men. Two thin lines under the atrium drawing: a service shaft and a reopened drain, a relief order for the constable. Merrow (his old teacher, gray at the temples) asks lightly "which hall do the lanterns hang in?" Valerius answers "the atrium" before he thinks. That night, King Theodric by the fire with his sword: "Do not answer any question you have not been asked twice."
+hook: question | open: Valerius's answer to Merrow; the king's warning | debts: the atrium shaft and drain | knows: Valerius knows Eden watches Rowan Tallis (from Ysolde); the king has heard from Merrow about the map | first-use: none
 
 ## Ch 21 - Blank Line
 

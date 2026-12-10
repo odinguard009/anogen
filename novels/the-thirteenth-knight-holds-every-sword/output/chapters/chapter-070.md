@@ -1,324 +1,70 @@
 # Chapter 70: Warrant
 
-ORDER. Preliminary inspection. Kell warehouse. Lamp-stone storage. Route records. Do not enter without witness.
+The warehouse door was not locked. It stood a hand's width open, and a thin band of yellow lamplight came out through the gap and lay across the cobbles like a dropped ribbon. Eden stopped at the edge of the street lamp's circle and looked at it for a long time, the way he had once looked at a stone before deciding whether it would crack.
 
-Eden folded the paper once and put it back inside his coat.
+Felix leaned close. "Who oiled it?" His breath was warm against Eden's ear.
 
-On Saturday night, 3 April PR 113, the warehouse district was quieter than it had any right to be. The rain had dried into dark patches on the stone. The lamps along the service lane burned low. Somewhere far off, a wheel squeaked and then stopped.
+"Nobody," Eden whispered. "It was never locked."
 
-Felix crouched beside Eden at the corner of Kell's warehouse. He had the bad warehouse map in one hand and a look on his face that said he wanted to speak.
+"That's worse."
 
-Eden pointed at the side door.
+"Yes."
 
-Felix leaned close. "Who oiled it?"
+The yard inside was walled on three sides, and the roof of the warehouse hung over it like the lid of a box. Rain had begun to fall, very lightly, and the drops ticked on the iron gate. Crates were stacked against the far wall, twenty or thirty of them, each one stamped with the same small lamp seal. A single yard lamp hung from an iron bracket above the gate, and it made a hard, bright square on the floor and left everything else in a thick, soft dark. Eden could see the edge of the square very clearly. He could see the threshold, too, where the stone step met the cobbles, and the shadow that lay along it.
 
-"Nobody," Eden whispered.
-
-Felix looked offended by the answer.
-
-The side door was old wood with an iron ring and a narrow threshold stone worn smooth by years of boots. A yard lamp burned inside, visible through the crack at the bottom. The light made a thin line across the threshold.
-
-A dark line sat under the door itself.
-
-Eden watched that line.
-
-Good.
-
-He had mapped the lamps and blind corners. He had told Ysolde they would only look.
-
-Looking from the lane was not enough.
-
-The yard lamp inside flickered. Once. Twice. A ticking clock, if a lamp could be one.
-
-Eden touched Felix's sleeve.
+Three crates sat on the threshold itself, stacked just inside the light. They were the ones he had to move.
 
 "One look," he breathed.
 
-Felix nodded.
+He had come to the street that night with Felix at his left and Ysolde's last note folded in his pocket, and for the first hour they had done nothing but watch. Two men had walked the wall with their collars up. A truck had rolled past the end of the street, empty and loud, and had not come back. A dog had come and gone. A lamp in an upper window had burned low, then been turned up again, and each time Eden had counted the seconds between the changes. Felix had counted too, under his breath, until Eden told him to stop.
 
-Eden lifted the iron ring.
+Eden crouched low behind the lamp post and studied the shadow along the step. It was thin and sharp, and it had a clean line where it met the light. That was the edge. He had drawn it on a lunch menu and checked it against the lamps, and now the real thing lay in front of him and did not need a pencil at all.
 
-The door moved.
+* * *
 
-It opened with a long, tired squeak.
+Eden had counted the crates twice from the lamp post, once with his eyes and once with his fingers held out in the dark. and both times the number had come out the same. Thirty-one stood against the far wall, and three sat on the threshold. He had not come to take the thirty-one. He had come for the three, because those three were the ones that would be moved out of the street before the procession, and because he had decided, somewhere between the records room and the lunch menu, that a stone on a threshold was a stone that could be reached.
 
-Felix froze. Eden froze.
+Ysolde had told them what the crates held. Lamp-stone, sealed and stamped, the kind that burned hot when it cracked. She had said it flatly, as if she had read the number on a form, and then she had looked at Felix and told him not to be brave about it.
 
-Inside the warehouse yard, a man coughed. Boots scraped on stone.
+Felix had not been brave. He had been very quiet for most of the evening, and that was almost worse. When he finally spoke, it was only to ask whether the rain would make the stones heavier, and Eden said no, and was not sure that was true.
 
-Eden eased the door open just enough for one body and slipped through. Felix followed and pulled the door almost shut behind them.
+A man came out of the side door with a lantern in one hand and a long iron bar in the other. He wore a dark coat with a gray seam at the wrist. He walked with the easy stiffness of someone who had done the same round every night for years.
 
-The room beyond the threshold was dark except for one yard lamp hanging from a hook. Crates sat in uneven stacks. The air smelled of oil, stone gray dust, and wet rope.
+"Hey," he said. He lifted the lantern and swung it toward the street. "Who's there?" he shouted.
 
-Three crates stood near the threshold. Close. Too close to ignore.
+Felix froze beside Eden. The rain ran off the brim of his cap and into his eyes, and he did not wipe it away. His hand went to his belt, and then he stopped it, and then he began to shake.
 
-A watchman moved in the far corner with his back to them. He held a small hand lamp and muttered to himself as he checked a lock.
+The watchman took three steps toward the gate. Then he stopped, and turned his head toward the yard lamp, and his lantern light fell across the threshold where the crates sat. He saw the shadow. He frowned. He took a fourth step, and his boot came down on the cobbles with a loud clack.
 
-Eden watched the man's path. Hand lamp to the left. Lock. Crate corner. Side door. Back again. Slow, bored, careful enough to be a problem.
+"Felix," Eden said quietly. "Stay low. Do not move your hands."
 
-Felix touched Eden's wrist and pointed at the three crates.
+"I wasn't going to."
 
-Eden nodded.
+"Good."
 
-The yard lamp above them flickered.
+The watchman dropped the iron bar against his own leg, and the sound rang off the walls like a bell. He lunged for the gate. He slammed it half shut with his shoulder. The yard lamp swayed on its bracket and threw the square of light sideways across the floor.
 
-He waited for the watchman's hand lamp to swing away, then moved. One step. Two. His boot touched grit on the stone floor and made no sound.
+Eden moved.
 
-He crouched beside the nearest crate and put both palms to the boards. The wood was warm from the room. He could feel the faint wrongness inside it, the same bad pressure he had felt at the docks.
+He came out of the dark at a run, low and quick, and he went straight for the threshold. The watchman turned toward him, lifting the lantern. Eden threw himself to the left, and the lantern light caught the edge of his coat and slid off it. He landed on his knees beside the step and put both hands flat on the stone.
 
-Volatile. Not to be hit. Not to be dropped.
+"Now," he said to the shadow.
 
-He slid one hand under the edge and tested the weight. Heavy. He lifted a finger's width and the crate came up, but only barely.
+**[Shadow Step]** took the first crate.
 
-Felix moved in on the other side, knees bent, face tight. Together they shifted the first crate an inch toward the threshold. Eden kept his elbows close and his grip low. Felix pulled when Eden pulled. They set the crate down without a thump.
+The crate tipped where the light ended. Eden caught it with his fingertips and guided it down instead of letting it fall. He felt the weight pull, hard and heavy, and he let the dark take the weight. The shadow opened under his palms like a black door, clean and cold, and the crate slid into it and was gone.
 
-The watchman hummed.
+The watchman shouted. He came at Eden with the bar raised high, and the iron bar whistled down toward his head.
 
-Eden froze and Felix froze beside him.
+Eden rolled. The iron struck the cobbles where his shoulder had been. Sparks sprang up under it. The shock ran up his arm into the bruise. He cried out, quietly, and kept rolling. He came up on one knee beside the shadow, breathing hard, and the cold of the stone came up through his trousers. and caught the watchman's wrist as the bar came round again.
 
-The watchman's hand lamp swung across the yard. The light slid over the top of a stack, over the floor, and stopped short of their boots.
+Felix came out of the dark behind them, low and fast, and kicked the lantern out of the watchman's hand. The lantern hit the cobbles and went out. For one breath the street was full of black, and the only light was the square of yellow from the yard.
 
-Eden stayed bent over the crate, hands still on the wood.
+"Two," Eden said through his teeth. He pushed the watchman's arm away and drove his shoulder into the man's chest. The man stumbled back, and the seam at his wrist caught the light, and Eden saw the stitched gray line very clearly. It was the same seam he had seen on the measurers' coats.
 
-The watchman kicked a crate somewhere in the back, swore at it, and kept walking.
+"Three," said Felix, and he sounded close to crying.
 
-Eden breathed out through his nose and lowered his hands again. He hooked his fingers under the crate lip, set his feet against the floor seam, and pulled. The crate slid another inch. Felix pushed from the far side, palms flat, shoulders tight.
-
-The bottom edge caught on a nail head.
-
-Eden stopped the pull before the crate could tip. He eased the corner up, felt the nail scrape under the wood, and moved the crate past it by a hair. He lowered it slowly until the boards touched stone again.
-
-Felix looked at him with wide eyes.
-
-Eden shook his head.
-
-No noise.
-
-They moved it again. Eden shifted his grip to the left side and dragged. Felix braced his knee and shoved with both hands. The crate scraped, stopped, then moved another inch.
-
-Eden heard the watchman turn.
-
-He flattened one hand on top of the crate and held Felix still.
-
-The hand lamp beam passed behind them.
-
-Eden counted two breaths.
-
-Then he pulled again.
-
-The crate came across the floor in short, ugly drags. His fingers burned. Felix's boot slipped once on gray grit and he caught himself before his knee hit the stone.
-
-The threshold was close now, close enough that Eden could see the thin black line under the door and the pale lamp line just beyond it.
-
-He dropped his eyes to the threshold stone. The threshold shadow was still there, thin and black under the door.
-
-The dark line under the door was sharp. Dark under wood. Pale lamp line beyond it. An edge.
-
-He had been wrong before. He had thought the yard would give him the cleanest line. The cleanest line was under the door itself.
-
-Felix saw where he was looking.
-
-His mouth opened.
-
-Eden shook his head once.
-
-He pressed two fingers to the floor and tested the edge.
-
-The cold answer came back. Yes.
-
-The yard lamp flickered again, weaker.
-
-No time.
-
-Eden mouthed, *Now.*
-
-He and Felix shoved the first crate the last inch onto the threshold stone.
-
-The wood scraped.
-
-The watchman stopped walking.
-
-Eden went still. Felix's grip tightened on the crate.
-
-The yard lamp flickered above them. The watchman's head turned toward the sound, then toward the light, not toward the threshold.
-
-He took one step, then another.
-
-Eden put his hand down to the threshold shadow. He did not force it. He found the seam in that threshold shadow, the place where dark met light, and pressed.
-
-A black opening opened in the threshold shadow.
-
-It was small at first, a cut in the dark.
-
-Then it widened.
-
-Cold breathed up from it.
-
-The first crate tipped at the edge. Eden caught it with his fingertips and guided it down instead of letting it fall. He let the dark take the weight and stepped the crate through. [Shadow Step].
-
-The black opening took the first crate.
-
-Silently.
-
-The watchman moved closer to the hanging lamp.
-
-Felix dragged the second crate across the stone. His boot slipped on gray grit. He caught himself with one hand on the floor and kept the crate moving.
-
-Eden reached back and helped him pull. He got one hand under the corner and lifted while Felix pushed. The crate shifted, bumped his knee, and scraped over the stone. Eden took the weight, turned his body, and dragged it the last span to the threshold.
-
-The second crate hit the threshold.
-
-It rocked.
-
-Eden held it still with both hands, knees braced, breath locked in his chest. If it fell wrong, if it cracked, the whole room would go. He pressed his palm to the wood and steadied the sway.
-
-The watchman raised his hand lamp toward the ceiling hook.
-
-The yard lamp buzzed.
-
-Eden used [Shadow Step] again and fed the second crate into the black opening. The dark took the weight from his hands.
-
-The black opening took the second crate.
-
-The third crate was farther back. Too far.
-
-Felix looked at Eden.
-
-Eden was already moving.
-
-He crossed the narrow strip of dark in three quick steps, hooked both hands under the third crate, and pulled.
-
-It did not move.
-
-He set his feet, lowered his shoulder, and pulled again. The crate scraped across the stone.
-
-The sound was small. It was still too loud.
-
-The watchman turned.
-
-"Hey," he said.
-
-The light from his hand lamp swung toward the threshold.
-
-Eden pulled harder. Felix grabbed the other side and yanked with him. Together they dragged the third crate over the stone, over the gray grit, over the lamp line. Eden's shoulder burned. His boots scraped for grip. Felix's breath came rough beside him, but he kept pulling.
-
-The watchman's boots came fast now.
-
-The hand lamp beam jumped across crates and caught the edge of Eden's sleeve.
-
-Felix pulled again, hard enough that his shoulder hit Eden's.
-
-Eden kept his hands on the wood and did not let the crate bounce. He slid his grip lower, took the weight, and shoved the crate forward. His fingers slipped once on the rough board. He caught the edge again and hauled.
-
-The watchman swung the lamp up.
-
-Light hit Eden's face.
-
-Eden dropped his chin and pulled.
-
-Felix planted both feet and dragged the crate sideways, away from the beam. The wood thumped over a floor board. Eden winced at the sound and yanked again.
-
-The watchman rushed them.
-
-Eden shoved Felix back by the shoulder.
-
-The watchman grabbed for the crate.
-
-Eden slammed his forearm into the man's wrist and knocked the hand lamp aside. The lamp light streaked across the ceiling. The watchman lunged again, fingers scraping wood.
-
-Eden caught the man's sleeve and shoved him off balance.
-
-The watchman came back and drove his shoulder into Eden.
-
-Eden hit the crate stack, caught himself, and shoved the man away.
-
-The watchman grabbed Eden's coat.
-
-Eden twisted, broke the grip, and pushed him back into the crates. The man swung the lamp. Eden ducked and struck the man's arm aside with his elbow.
-
-Felix threw his weight onto the crate and slid it toward the threshold.
-
-Eden hooked the crate corner with both hands and heaved. His boots slipped. He drove his heel into the stone, pulled, and pushed the crate the last handspan. Felix kicked the back edge to keep it moving.
-
-The crate hit the threshold stone.
-
-The black opening widened under it.
-
-The watchman shouted and lunged.
-
-Eden kicked the crate's corner with the side of his boot and drove it into the waiting dark.
-
-The third crate dropped through [Shadow Step].
-
-It was gone.
-
-The hanging yard lamp gave one last hard flicker.
-
-The light went out.
-
-Darkness dropped over the room.
-
-The black opening snapped shut.
-
-Eden grabbed Felix's sleeve and dragged him back against the wall. They stood in the black, breathing through their teeth.
-
-The watchman stumbled.
-
-"Who's there?" he shouted.
-
-His hand lamp swung wild, cutting weak circles through the room. The beam crossed the floor, climbed the wall, and dropped toward the threshold.
-
-Eden pressed Felix harder into the wall.
-
-The beam passed over the threshold.
-
-No crates.
-
-Only empty floor and gray dust marks where the crates had been.
-
-The watchman swore and took a step toward the door.
-
-Eden's hand found the back of Felix's collar.
-
-The watchman took another step. The light hit the watchman's own wrist as he reached for the hanging lamp hook.
-
-For a moment Eden saw it clearly.
-
-A gray seam under the skin. Not a bruise. Not dirt. A graft line.
-
-Felix saw it too. His fingers tightened around the map.
-
-The watchman turned back suddenly and swept the lamp low.
-
-The beam crossed Eden's boots.
-
-Eden did not breathe.
-
-Felix's shoulder shook once against the wall.
-
-The watchman took one more step toward the threshold, close enough now that Eden could hear his breathing. The man nudged the empty gray dust mark with his boot.
-
-He frowned.
-
-Eden shifted his weight slowly, ready to move if the light came up.
-
-The watchman kicked the gray dust once.
-
-He lunged forward and swung the lamp across the threshold.
-
-Eden caught Felix by the coat and pulled him down. The lamp beam cut the air over their heads.
-
-The watchman reached into the dark with his free hand.
-
-Eden drove his elbow into the man's wrist.
-
-The lamp jerked.
-
-Eden shoved the man's arm away, grabbed Felix, and rolled them both along the wall.
-
-The watchman stumbled over the empty gray dust mark, cursed again, and ran toward the back of the yard, shouting for someone who did not answer.
-
-Felix's whisper shook. "You took them."
+Felix's whisper shook, and he pressed his back flat to the lamp post. "You took them."
 
 "Yes," Eden said.
 
@@ -326,92 +72,58 @@ Felix's whisper shook. "You took them."
 
 "Yes."
 
-Felix swallowed hard and stayed on his feet.
+Eden turned back to the threshold. The second crate was already sliding toward the step, pushed by the watchman's boot, and Eden lunged for it. He grabbed the corner and pulled it toward the shadow. He fed it into the black opening, and the dark took it, as it had taken the first.
 
-The watchman's light bobbed farther away.
+The third crate dropped through the shadow with a soft, final thud. Somewhere under the warehouse, a door opened and then closed again.
 
-Eden eased the side door open.
+* * *
 
-The watchman's light swung back toward the threshold.
+The watchman was on his feet again. He drew a short knife from his coat. He came across the yard at a crouch, his eyes fixed on Eden's face.
 
-Eden shoved Felix through the gap first. Felix stumbled into the lane and caught the wall.
+"Stop," Eden said, and the watchman did not stop.
 
-The watchman ran and grabbed for Eden's shoulder.
+He cut at Eden's arm. Eden twisted away and felt the blade slash past his sleeve. He brought his knee up hard and struck the man's leg. The watchman staggered sideways and fell against the crate stack with a grunt. The stack rocked. Two crates slid off the top and dropped onto the cobbles, and their lids split open, and they were empty.
 
-Eden ducked under the hand and hit the doorframe with his palm.
+"Not those," Felix said. "Those are the empty ones."
 
-Eden slipped out after Felix and pulled the iron ring hard. The door slammed into place.
+"I know," Eden said. "Get the lamp."
 
-The watchman hit the other side from inside.
+Felix ran for the lamp bracket. Behind him, the rain came down harder, and the gutters began to run in thin silver lines across the cobbles. He reached it, and his hand closed on the iron, and he swung himself up and kicked the bracket with both boots. The yard lamp wobbled on its hook. It swayed, and its light swung wide across the floor and the walls, and the watchman turned his head to see.
 
-The wood shuddered.
+Eden stepped into the shadow again and reached for the threshold. He pressed his palms flat on the stone. The black opening rose under his hands like water, and it closed over the last of the light, and the yard went dark.
 
-Eden threw his shoulder against it and drove the latch down.
+The door of the warehouse shut with a heavy boom.
 
-The ring jerked in his hand.
+* * *
 
-He yanked it back, braced his boot against the frame, and held the latch with both hands.
-
-Another hit. The door jumped. Eden shoved it shut again.
-
-The latch held.
-
-The yard went quiet.
-
-For one breath, relief hit. Then the front of the warehouse lit up with torches, voices, and boots on stone.
-
-Eden and Felix ran to the corner and looked, boots slipping once on the wet stone before they caught themselves.
-
-The warehouse's front door stood open.
-
-Blue-gray coats filled the street.
-
-Commissioner Lysette Hollen stepped through first with a warrant paper in her hand.
-
-A police team followed her in a clean line.
-
-Felix made a noise.
-
-Hollen lifted the warrant.
+Then there was a new sound in the street. Boots on cobbles, many of them, marching in step. A voice rang out clear and cold.
 
 "By city authority," she said, voice clear in the street, "this warehouse is open for inspection. Lamp-stone storage, route records, donor contracts."
 
-The front door opened wider.
-
-Two officers went in first with lamps raised. A third stayed at the threshold with a notebook. Hollen followed them inside, calm as if the warehouse had been waiting for her.
+Eden looked up, and the rain struck his face, cold and fine, and he blinked it away. At the far end of the street, under the lamps, a line of officers had come round the corner with lanterns raised. Commissioner Elara Hollen walked at their head in a dark gray coat, with a paper in her hand, and the lamplight caught the silver pin at her collar.
 
 Felix grabbed Eden's sleeve. "Do we go?"
 
+"No," Eden said. "We stay low and we watch."
+
+The officers moved up to the front door. A man with a notebook stood at the threshold, and two more went inside with lamps raised. The woman followed them in, and her voice drifted back out through the gap in the door.
+
 Hollen's voice carried from inside. "Check the back. Check the side door. No one touches a cracked stone."
-
-A shout came from inside the warehouse.
-
-Hollen came back to the front door and looked into the dark yard.
-
-Her eyes found Eden at the corner.
-
-The warrant paper did not move in her hand.
-
-But her gaze did.
-
-Eden understood. The crates were gone from the threshold. Hollen knew exactly which street he had been standing on.
 
 Felix whispered, "That's your friend's mother."
 
-Hollen folded the warrant once and handed it to the officer with the notebook.
+Eden did not answer at once. Lysette Hollen had told them once, in the corridor after the bout, that her mother ran the city police and read everything twice. Eden had thought that was a joke. It did not feel like one now.
+
+The woman came back to the front door and looked out into the dark yard. Her face was calm and her eyes were very clear. She turned toward the street and the place where Eden crouched, and for a moment he was certain she could see him.
 
 "Keep the gate," she told her team. "No one leaves with a lamp, a stone, or a paper."
 
-Then she looked at Eden again.
+She folded the warrant once and handed it to the man with the notebook. He read the seal on it with his lips moving, the way a clerk reads a name he has been told to remember. Then she turned away, and the door swung shut behind her with a sound like a closing book.
 
-Not long.
+Felix stayed pressed to the post with his eyes shut, and his lips moved, very quietly, as if he were counting the seconds the way Eden had taught him. Eden let him count. It was the only useful thing either of them could do. The rain kept falling, soft and steady, and it made the whole street smell of wet stone.
 
-Long enough.
+Eden stayed where he was, with his cheek against the cold stone of the lamp post and the rain running down his collar. The crates were gone from the threshold, and the three of them were in the black opening somewhere under the warehouse, and the police had come to the front door as if they had been told exactly where to stand.
 
-Hollen turned away.
+"Eden," Felix whispered. "They knew we were here."
 
-The warrant had come from the donor list.
-
-The same names.
-
-The chapter he thought he was in was not the chapter happening at all.
+"Yes," Eden said. "They knew which street."

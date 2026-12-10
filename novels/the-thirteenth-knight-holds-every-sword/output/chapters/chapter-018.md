@@ -2,510 +2,334 @@
 
 Ysolde gave the order on Friday morning.
 
-It was the twenty-seventh of November, and the Committee office was crowded with lists.
+It was the twenty-seventh of November, and the committee office was crowded with lists.
 
-Ball lists.
-Gate lists.
-Seating lists.
-Lantern lists.
-
-Paper everywhere.
+Ball lists. Gate lists. Seating lists. Lantern lists. Paper everywhere.
 
 Ysolde stood over the desk with a pencil behind her ear and no patience in her face.
 
-"Rowan Tallis," she said.
+"Rowan Tallis," she said. Eden looked up.
 
-Eden looked up.
+Lysette looked up too. Felix, who was not supposed to be in the room, stopped chewing.
 
-Lysette looked up too.
+Ysolde pointed her pencil at Eden. "You watch him," she said.
 
-Felix, who was not supposed to be in the room, stopped chewing.
+Eden waited. "Without Rowan noticing," Ysolde added. Felix swallowed. "That is impossible," he said.
 
-Ysolde pointed her pencil at Eden.
+Ysolde looked at him. Felix sat straighter.
 
-"You watch him," she said.
+"I mean," he said, "good luck." Ysolde turned back to Eden.
 
-Eden waited.
+"Start today," she said. "Why?" Eden asked.
 
-"Without Rowan noticing," Ysolde added.
+Ysolde did not answer at once. She picked up one of the Ball guest lists and held it flat.
 
-Felix swallowed.
+"The call list from the exchange," she said. "The third of November."
 
-"That is impossible," he said.
+Eden remembered it. Eleven names.
 
-Ysolde looked at him.
-
-Felix sat straighter.
-
-"I mean," he said, "good luck."
-
-Ysolde turned back to Eden.
-
-"Start today," she said.
-
-"Why?" Eden asked.
-
-Ysolde did not answer at once.
-
-She picked up one of the Ball guest lists and held it flat.
-
-"The call list from the exchange," she said. "The one from the third of November."
-
-Eden remembered it.
-Eleven names.
-
-Lysette's hand stilled on the page she was copying.
-
-Ysolde set the guest list down beside it.
+Lysette's hand stilled on the page she was copying. Ysolde set the guest list down beside it.
 
 "All eleven names are on the Ball guest list," she said.
 
-She let that sit.
-
 Eden looked at the two sheets.
 
-The exchange call list had been a piece of hidden paper, the kind that should never have touched a public event.
+The exchange call list had been hidden paper. It should never have touched a public event.
 
 Now the same eleven names sat in clean ink among donors, house heads, and academy guests.
 
-It was not bad luck.
+It was not bad luck. It was a hand. Someone had copied from the committee side.
 
-It was a hand.
+"Leaked," Eden said. Ysolde nodded once. "From our copy," she said. Lysette's jaw tightened.
 
-Someone had copied from the Committee's side.
+"Then someone in this building gave it out," she said.
 
-The room went still.
+"Or left it where the wrong eyes could read," Ysolde said.
 
-Felix stopped chewing for real this time.
+Neither answer was good. Ysolde pulled the guest list back.
 
-Lysette leaned in.
+"I am reprinting the Ball guest list under a new code," she said. "The old copy stays with me. The new one goes out late."
 
-She read the names.
+Lysette looked up. "A new code on every copy?"
 
-One by one.
+"Every copy," Ysolde said. "That means the clerk office has to redo the seating cards too."
 
-Her face did not change, but her shoulders did.
+"Yes." Lysette made a face. "That's a lot of cards." "Yes."
 
-"All eleven," she said.
+Felix whistled. "I can help," he said.
 
-"Yes," Ysolde said.
+"No," Ysolde and Lysette said together. Felix put his hands up.
 
-Eden looked at the two lists.
+"Fair," he said. "Will that stop the leak?" Felix asked.
 
-The same names.
-The same order in three places.
-Too close. The call list was made on the third of November. The Ball list had not existed until the draw on the ninth.
+Ysolde looked at him. "It will tell me who moves fast when the paper changes," she said.
 
-"Leaked," he said.
+Felix nodded slowly. "That's scarier," he said.
 
-Ysolde nodded.
+"Yes," Ysolde said. She looked at Eden again.
 
-"From the Committee copy," she said.
+"Rowan," she said. Eden nodded. He already knew the problem. Watching Rowan was easy.
 
-Lysette's fingers pressed into the edge of the desk.
+The hard part was that Rowan noticed everything. He noticed when a first-year looked lost.
 
-"My copy room," she said.
+He noticed when a teacher skipped breakfast. He noticed when a dog limped.
 
-"Yes," Ysolde said.
+He noticed when Felix was sad before Felix said a word.
 
-Lysette looked sick.
+He did not notice danger. Danger could stand right beside him and he would offer it a roll.
 
-Ysolde's voice stayed hard.
+That was not stupidity. It was worse.
 
-"Not your fault," she said. "A fault. Different thing."
+It was a good heart with no guard on it. Eden knew how to watch for knives.
 
-Lysette did not look comforted.
+He did not know how to watch for a person who kept handing knives bread.
 
-Eden could see why.
-It had passed through a room she was responsible for.
-That was enough to land on her shoulders, whether Ysolde wanted it to or not.
-
-Lysette pulled the two lists closer and checked the order again.
-
-"The same ink," she said. "The same spacing. Whoever copied it did not even bother to hide the hand."
-
-"Or they wanted us tired," Ysolde said.
-
-Eden kept his eyes on the lists.
-
-If the call list had leaked into the Ball list, then someone inside the paper chain had moved it.
-
-Someone who could touch a Committee copy.
-
-"Reprint," Ysolde said.
-
-Lysette looked up.
-
-"New code," Ysolde said. "New list. New seating marks. The old one dies."
-
-Lysette nodded.
-
-She pulled a fresh sheet toward her.
-
-Her pencil moved.
-
-Ysolde looked at Eden again.
-
-"The Ashen, the same terrorists from the lower-city files, want Rowan alive," she said. "Circled twice on the exchange list. His lantern on a card. Men who mean to kill do not leave cards."
-
-The word Ashen was the name people gave those terrorists, and it made the office feel smaller.
-
-Alive. Not dead.
-
-Eden understood why that was worse.
-
-Dead was an end. Alive meant they wanted to take him somewhere. Alive meant they needed him for something.
-
-"On the night of lights," Ysolde said.
-
-Felix blinked. "The Ball?" he asked. "Yes," Ysolde said.
-
-Felix looked down at the table.
-
-For once he had no joke ready.
-
-Eden did not either.
-
-The Ball had sounded like noise and lights and bad shoes.
-Now it sounded like a trap with music.
-
-Felix looked at Eden.
-
-Eden looked at the list.
-
-Rowan's name was not on the eleven.
-Rowan's name was in the room anyway, in every sentence.
-
-"Watch him," Ysolde said.
-
-Eden nodded.
+Watching Rowan without Rowan noticing was like trying to hide from a dog that loved everyone.
 
 * * *
 
-Watching Rowan was like trying to watch a dog in a market.
+The problem started at the gate.
 
-He moved.
+Rowan Tallis came out of the morning drill yard with his coat open and his boots untied.
 
-He talked.
+He smiled at the gate guard. He smiled at the stable boy.
 
-He waved.
+He smiled at a girl carrying books and picked up the one she dropped.
 
-He stopped to pet a cat. He stopped to tie a first-year's shoe. He stopped to argue with a vending machine.
+"Morning," he said to all of them.
 
-Eden followed him across the yard at a distance that felt obvious.
+The girl blushed. The stable boy waved. The guard told him to tie his boots.
 
-Rowan turned around twice.
+Rowan thanked him and did not tie his boots.
 
-The first time he smiled at a bird. The second time he waved at Eden. Eden looked at a tree. Rowan kept walking.
+Eden followed ten steps behind with a notebook in his hand and no idea what he was doing.
 
-It went on like that all day.
+Felix walked beside him. "We look normal," Felix whispered.
 
-On Saturday, Rowan spent an hour at the practice field and forgot his water bottle twice.
-Eden picked it up both times from different benches.
+"No, we don't," Eden said. "We look like students."
 
-On Sunday he went to the chapel steps, talked to three different people, and gave half his lunch to a younger student who had dropped his own in the mud.
+"We look like two idiots following a friendly dog."
 
-He noticed the younger student's tears at once. He noticed the cracked step before anyone tripped. He noticed when Felix was trying to steal a dumpling from behind.
+Felix considered this. "Can I be the handsome one?" he asked.
 
-He missed the man by the gate.
+"No." Rowan stopped at the yard bench.
 
-He missed the woman who changed seats when he changed tables.
+Eden and Felix stopped too fast. Rowan turned around.
 
-He did not notice danger.
+Eden looked at the sky. Felix looked at a tree.
 
-That was the problem.
+Rowan smiled at them. "There you are," he said. "I was going to look for you."
 
-Eden tried to stay where he could see Rowan and the road behind him.
+Eden lowered his eyes from the sky. That had not gone well.
 
-It was harder than it sounded.
+"Why?" he asked. Rowan held up a paper bag.
 
-Rowan never stayed in one place.
-He cut through groups.
-He doubled back for forgotten things.
-He said hello to everyone.
+"Rolls," he said. "I got three." Felix forgot the mission at once.
 
-By Monday, Eden knew the back path behind the kitchens, the loose stone near the old wall, and the exact bench where Rowan always stopped to retie his shoe.
+"Bless you," he said. Eden took a roll because refusing would make it worse.
 
-He also knew he was tired.
+The roll was warm. Of course it was. Rowan probably knew the baker by name.
 
-Felix brought him an apple on the chapel steps.
+Rowan sat on the bench and kicked his loose boots against the stone.
 
-"You look like a scarecrow," Felix said.
+He waved at a passing teacher. He waved at a first-year.
 
-"I'm watching," Eden said.
+He waved at a man standing by the lantern post. The man was not a teacher.
 
-"You look like a scarecrow watching," Felix said.
+He was not a student. He wore a plain coat and stood too still.
 
-He sat down beside him.
+Eden saw him at once. Rowan saw him too. Rowan smiled and waved. The man froze.
 
-"Any bad men?" he asked.
+Then, by reflex, he waved back. He caught himself and dropped his hand.
 
-Eden did not answer that.
+He turned and walked away fast. Felix made a sound.
 
-Felix looked at Rowan across the yard.
+"Did that just happen?" he asked. "Yes," Eden said.
 
-Rowan was helping a girl carry a box of lantern glass.
+Rowan came over, cheerful and unaware. "Friendly man," he said. Eden stared at him. Rowan tilted his head.
 
-He was laughing.
+"What?" he asked. "Nothing," Eden said. Felix covered his mouth. Rowan looked from one to the other.
 
-Felix's face changed a little.
+"Did I miss something?" he asked. "Yes," Felix said.
 
-"He really doesn't see it," he said.
+Eden stepped on Felix's foot. Felix coughed.
 
-"No," Eden said.
-
-That was why Ysolde had given the order to Eden.
-
-Not because Eden was good at being invisible.
-
-Because Eden would not get bored.
-
-He had spent years watching rooms before he entered them.
-Watching hands.
-Watching exits.
-Watching where a smile did not reach.
-
-Rowan lived the other way.
-
-He walked into rooms as if every room was glad to have him.
-
-Maybe that was why people liked him.
-
-Maybe that was why someone wanted him alive.
-
-Eden looked at the man by the far wall again.
-
-The man was gone.
-
-That did not make Eden feel better.
-
-It made him look for where the man had gone.
-
-He found him ten minutes later near the stair to the dining hall.
-
-Not looking at Rowan now.
-Looking at the door.
-
-Eden stayed by the pillar and counted exits.
-
-Two.
-Three, if the kitchen window was still unlatched.
-
-He hated that he knew that.
-
-When Rowan came down the stair, laughing with a roll in his mouth, Eden moved first.
-
-He stepped into Rowan's path like it was an accident.
-
-"Hey," Rowan said, smiling around the bread.
-
-"Wrong way," Eden said.
-
-"It is?" Rowan looked behind himself. "I like this way."
-
-"Use the other one."
-
-Rowan shrugged.
-
-"All right," he said.
-
-He turned without asking why.
-
-Eden watched the man by the door.
-
-The man watched Rowan turn away.
-
-Then he left.
-
-Eden stood still for a moment and let the noise of the hall wash back in.
-
-Rowan was already talking to someone else.
-
-He had no idea.
-
-Felix appeared at Eden's shoulder.
-
-"You're bad at this," Felix said.
-
-"You were told to leave," Eden said.
-
-"I left," Felix said. "Then I came back. Different thing."
-
-He fell into step beside Eden and tried to look casual.
-
-He looked like a boy pretending to be a spy in a bad play.
-
-"Stop looking at him," Felix whispered.
-
-"I am not looking at him."
-
-"You are looking at him with your whole head."
-
-Eden looked at the ground.
-
-Felix nodded.
-
-"Better," he said. "Now you look guilty."
-
-Across the yard, a man in a delivery coat leaned against the wall near the gate.
-
-He had been there when Rowan came out of the hall.
-He was still there now.
-
-Watching.
-
-Eden watched him.
-
-The man looked at Rowan.
-
-Rowan looked at the man.
-
-Rowan smiled and waved.
-
-The man froze. Then, by reflex, he waved back.
-He caught himself and dropped his hand. He turned and walked away fast.
-
-Felix made a sound.
-
-"Did that just happen?" he asked.
-
-"Yes," Eden said.
-
-Rowan came over, cheerful and unaware.
-"Friendly man," Rowan said.
-Eden stared at him.
-Rowan tilted his head. "What?" he asked.
-
-"Nothing," Eden said. Felix covered his mouth.
-Rowan looked from one to the other. "Did I miss something?" he asked.
-
-"Yes," Felix said.
-Eden stepped on Felix's foot. Felix coughed. "No," Felix said. "No. Nothing."
-
-Rowan accepted this.
+"No," Felix said. "No. Nothing." Rowan accepted this.
 
 That was the worst part. He accepted almost everything.
-He would take a wave as a wave. A smile as a smile. A stranger near a gate as just another person in the world.
 
-Eden envied that for one second.
-Then he remembered the list. Alive, on the night of lights.
-That was not kindness. That was a plan.
+A wave was a wave. A smile was a smile.
+
+A stranger near a gate was just another person in the world.
+
+Eden envied that for one second. Then he remembered why Ysolde had given the order.
+
+That kind of trust got people hurt.
+
+He wanted to tell Rowan to stop waving at strangers. He could not.
+
+Because then Rowan would ask why.
+
+And then Rowan would look around with those open eyes and smile at the wrong person on purpose to be kind.
+
+Eden rubbed his face. This was impossible.
+
+Felix patted Eden's shoulder. "You can do it," he said. "You're very sneaky."
+
+"Thank you," Eden said. "That wasn't a compliment."
+
+"I know." 
 
 * * *
 
 By Wednesday the pattern was clear enough to make Eden tired.
 
-Rowan noticed kindness.
-He noticed jokes.
-He noticed food, birds, loose laces, and every face that looked sad.
+Rowan noticed kindness. He noticed jokes. He noticed food, birds, loose laces, and every face that looked sad.
 
-He did not notice the people who stayed too long.
-
-Eden started making notes.
+He did not notice the people who stayed too long. Eden made notes.
 
 Gate in the morning. Stairs after lunch. Yard bench. Back path.
 
-The same man twice.
-A woman once.
-A different man on the third day.
+Saturday, the same plain-coat man stood near the gate again.
+
+He did not speak to Rowan. He did not need to.
+
+He just watched.
+
+Sunday, a woman with a blue scarf sat on the chapel steps when Rowan passed.
+
+She was reading a book. She did not turn the page.
+
+Monday, a different man took the back path at the same time as Rowan's training.
+
+He walked too slowly. He looked too often. Tuesday, the first man came back. Same boots.
+
+Same place by the lantern post. Rowan noticed him again. Of course he did. Rowan noticed everyone.
+
+He lifted a hand and smiled. The man looked away this time.
+
+No wave. Smart. Eden wrote it all down. The same man twice.
+
+A woman once. A different man on the third day.
 
 Not enough for a clean charge. Enough to keep Eden's shoulders tight.
 
-He brought the notes to Ysolde on Thursday morning.
+He hated this kind of work. Blade work was simple. A man came at you. You moved.
 
-She read them once and did not look surprised.
+A watcher came at you with nothing. No blade. No shout. Just time.
 
-"The same boots?" she asked.
+Time was harder to block. Rowan made it worse by being Rowan.
 
-"Twice," Eden said.
+He helped a gardener carry buckets on Monday. The bucket man was real.
 
-"And the woman?"
+The watching woman on the chapel steps watched him do it.
 
-"South gate. Then the yard."
+He gave half his bread to a younger boy on Tuesday.
 
-Ysolde tapped the table.
+The boy thanked him. The watcher by the post saw the whole thing.
 
-"No badge mistakes I can act on," she said.
+Rowan was building habits in public. Kind habits.
 
-"No," Eden said. "No clean grab." "No."
+Easy habits. The kind that made him easy to find.
 
-She hated it.
-He could hear it in how flat her voice went.
+He brought the notes to Ysolde on Thursday morning. It was the third of December.
 
-"Then we keep him close," she said.
+The office was less crowded now, but the paper was still there. New Ball lists in a fresh stack. Old lists in a locked drawer.
 
-"He doesn't like close," Eden said.
+Ysolde read Eden's notes once. She did not look surprised.
 
-"Most boys do not like living," Ysolde said. "They still do it."
+"The same boots?" she asked. "Twice," Eden said.
 
-* * *
+"The one by the lantern post?" "He waved back."
 
-By Thursday the new guest list was printed.
+Ysolde's pencil stopped. For a moment she looked like she might swear.
 
-Lysette brought the old one to Ysolde's office and burned it in the metal bin herself.
-She watched every corner blacken.
+She did not. "Of course he did," she said.
 
-The paper curled up.
+Eden waited. Ysolde opened the lower drawer and took out a folded note.
 
-Not gray dust. Just burnt paper.
+It was not on committee paper. The ink was darker.
 
-Eden stood by the door.
+The words were short. Eden read them upside down.
 
-"Nine days," Lysette said.
+Rowan Tallis. Keep him alive, on the night of lights. His throat went dry.
 
-Eden looked at her.
+"Embers," Ysolde said. "The terrorists." She did not ask if he knew the name.
 
-"Until the Ball," she said.
+The burn marks and the green thread had already taught them enough about the terrorists.
 
-Nine days. Nine days until lights, music, guests, guards, and a crowd big enough to hide a hand.
+"Alive," Eden said. "Yes." That should have sounded better. It did not.
 
-Ysolde came in with the recoded list.
+Alive for what. Alive for where. Alive in whose hands. The words sat in Eden's head like a hook.
 
-She set it on the desk beside the seating plan.
+Alive was not mercy. Alive was a use. Ysolde folded the note and put it away.
 
-The new marks were clean.
-The code was different.
-The old names were gone from the page.
+"The reprinted guest list went out under a new code," she said. "Three houses asked why. One clerk asked twice. The old list is still missing."
 
-That did not pull them out of the world.
+So the leak was real. The change had touched the web.
 
-It only made the paper harder to read.
+Something in it had moved. Ysolde closed the drawer.
 
-"The gate teams get this copy," Ysolde said. "No one else."
+"People think paper is slow," she said.
 
-Lysette nodded.
+Eden looked at the lists on the desk.
 
-"And the old list?" Eden asked.
+"Paper is fast when it wants to be," he said.
 
-"Gone," Lysette said.
+Ysolde gave him a look. "That is almost wise," she said.
 
-Ysolde looked at Eden.
+"It was an accident." "Most of yours are." 
 
-"Rowan stays alive," she said.
+That was useful. It was also bad.
 
-She did not make it sound easy.
+It meant the people reading the list were close enough to notice a code change.
 
-"If they want him alive on the night of lights," Eden said, "they need him moving." "Yes," Ysolde said. "And close." "Yes."
+Eden looked at the locked drawer. Eleven names from a call list.
 
-Eden thought of the guest list.
-Eleven names from a leaked call.
-A Ball full of lamps and uniforms.
-Rowan smiling at anyone who looked his way.
+Now on a Ball guest list. Now a note about Rowan and the night of lights.
 
-It was a bad room for a mistake.
+The line was getting shorter. "How long?" he asked.
 
-Eden looked at the window.
+Ysolde looked at the wall calendar. "The Ball is in nine days," she said.
 
-Outside, Rowan was in the yard again, laughing at something Felix had said.
+Nine days. Music. Lights. Guards. Guests. A crowd big enough to hide a hand.
 
-He noticed a falling leaf. He noticed a loose shoe. He noticed a friend across the yard.
+And the Embers wanted Rowan alive in that crowd. Alive for the night of lights.
 
-He missed the danger in front of him every single day.
+That was the part Eden could not stop thinking about. Alive was not safe.
 
-Eden watched him anyway.
+Alive was a plan. A plan with Rowan in the middle of it.
 
-He would keep watching.
+And Rowan would probably smile at it. That thought made Eden very tired.
 
-Nine days was not much time, and Eden knew it.
+Eden thought of Rowan waving at the watcher. The watcher waving back.
 
-It was enough for one mistake.
+Rowan smiling like the world was simple. Nine days was not much time.
+
+And Rowan still did not know he was being watched by anyone but his friends.
+
+Eden looked out the office window. In the yard below, Rowan was laughing with two younger students.
+
+He waved at someone else. Of course he did. Eden's hand tightened on the window frame.
+
+"Nine days," he said. Lysette nodded. Neither of them said the rest. Nine days to find a leak.
+
+Nine days to learn what the terrorists wanted.
+
+Nine days to keep Rowan alive without telling Rowan the world was looking at him.
+
+Eden watched Rowan laugh in the yard below.
+
+Rowan looked up, saw him in the window, and waved. Of course he did.
+
+Eden lifted his hand a little. He felt stupid. He also waved back. Lysette saw it.
+
+"Don't," she said. "I know." "You're supposed to watch him, not become him."
+
+Eden dropped his hand. Too late. Below, Rowan grinned wider. Of course he did.
+
+Eden turned away from the window.
+
+Watching him was going to be a very long nine days indeed for him too now.
+
+Eden hated that thought too.

@@ -80,8 +80,8 @@ Fri 4 Dec, the old kitchen behind the refectory. Rowan volunteers the squad for 
 hook: threat | open: who sent sack five and why; a sack sent to see who would notice the weight | debts: sealed sack in the Committee store | knows: squad and Lysette know the struck-off stamp | first-use: Liss (shown as Seraphine's red umbrella); Exa (heat turned by its wings)
 
 ## Ch 20 - Map Room
-Mon 7 Dec. The Committee hall as a war room. Court ministers want the Ball canceled; Valerius keeps it open and doubles the guard to 412 men. Two thin lines under the atrium drawing: a service shaft and a reopened drain, a relief order for the constable. Merrow (his old teacher, gray at the temples) asks lightly "which hall do the lanterns hang in?" Valerius answers "the atrium" before he thinks. That night, King Theodric by the fire with his sword: "Do not answer any question you have not been asked twice."
-hook: question | open: Valerius's answer to Merrow; the king's warning | debts: the atrium shaft and drain | knows: Valerius knows Eden watches Rowan Tallis (from Ysolde); the king has heard from Merrow about the map | first-use: none
+Mon 7 Dec. The Committee hall as a war room. Court ministers want the Ball canceled; Valerius keeps it open and doubles the guard. Two thin lines under the atrium drawing: a service shaft and a reopened drain with a relief order for the constable. Merrow (his old teacher, gray at the temples) asks lightly which hall the lanterns hang in; Valerius answers "the atrium" before he thinks. That night King Theodric, by the fire with his sword across his knees: "Do not answer any question you have not been asked twice."
+hook: question | open: Valerius's answer to Merrow; the king's warning | debts: the atrium shaft and drain | knows: Valerius knows Eden watches Rowan Tallis; the king has heard about the map from Merrow | first-use: none
 
 ## Ch 21 - Blank Line
 

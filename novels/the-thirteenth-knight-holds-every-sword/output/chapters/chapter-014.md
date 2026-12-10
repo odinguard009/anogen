@@ -1,315 +1,241 @@
-# Chapter 14: Back From Leave
+# Chapter 14: Family Leave
 
-The infirmary doors were open to the morning air on Friday.
+On Friday morning the two students came back to school, and the school made a noise about it.
 
-It was the twentieth of November, and the lake road was still wet from night rain. Eden walked fast with Ione Marsh beside him and Clara just behind.
+Rowan carried Tomas up the main steps on his shoulders. He did it slowly and with great care, one step at a time, as if he were carrying a sack of flour that might burst. Tomas sat up there with his bandaged hand held high like a flag and a look of enormous dignity.
 
-The matron had ordered a day check for both students.
+"Rescued!" Rowan shouted at the top step. "The boy is rescued! Make way!"
 
-Tomas Vell was on Rowan's back. Rowan had insisted. He had seen Tomas sway outside the dormitory steps, dropped to one knee, and pulled the boy up before anyone could argue. Now he climbed the last step to the infirmary with Tomas on his back and a look of deep pride on his face.
+Two second-years cheered. A teacher on the landing frowned at them both, then looked at the bandage and decided not to frown.
 
-"Rescue," Rowan said. "It is not a rescue," Clara said.
+Clara came up behind them with Ione's arm across her shoulders. Ione was limping and laughing at the same time, and she stopped laughing only to say, "Put me down, Rowan, you are going to drop him."
 
-"It feels like a rescue," Rowan said.
+"I am not going to drop him. I am a hero."
 
-Tomas's face was pale against Rowan's shoulder.
+"You are tall," Clara said.
 
-"I can walk," Tomas said. "No," Clara and Ione said at the same time.
+"Yes, that is the heroic part."
 
-Rowan grinned like he had won something. He shifted Tomas higher and nearly dropped him.
+Eden walked behind them with his hands in his coat pockets. He did not join the cheering. He watched the stairs, the windows and the landing, and he counted the people standing near the doors. He did not like how many of them were watching the boy on Rowan's shoulders.
 
-"Careful," Clara snapped. "I am careful," Rowan said.
+Felix walked beside him, carrying Ione's bag and humming something under his breath.
 
-He was not careful. He was loud and warm and impossible to stop once he had decided to help.
+"You are doing the face again," Felix said.
 
-Eden had tried to stop him for half the road.
+"What face?"
 
-It had gone badly. "He's light," Rowan had said.
+"The one that counts exits." Felix shrugged the bag higher. "It is a annoying face, and I am glad it is on our side."
 
-Tomas was not light. Rowan just refused to notice.
+* * *
 
-Eden reached the doors first. The infirmary smelled of clean cloth and boiled herbs. White curtains hung between the beds. A matron looked up from her desk with the tired anger of someone who had already seen too much before noon.
+At the top of the steps, Tomas made a small, pleased sound and went limp.
 
-"Names?" she asked. "Ione Marsh. Tomas Vell," Eden said. "Year 5."
+He did not fall. He simply folded forward over Rowan's head and then slid down his back, gracefully, until his legs gave way and his whole weight came down on the nearest person.
 
-The matron stood. "Beds," she said. Rowan carried Tomas in and lowered him onto the nearest bed with great care.
+That was Clara. Her shoes were white. His head landed on them.
 
-Too much care. Tomas sat up, tried to look dignified, and slid sideways.
+"Oh no," Rowan said. "He has fainted again."
 
-His shoulder hit Clara's arm. His foot caught the bed frame.
+"He has fainted on my shoes," Clara said, clearly.
 
-He went down in a slow, helpless tilt and fainted on Clara's shoes for the second time that week.
+"It is because he is so brave."
 
-Clara closed her eyes. Rowan pointed with both hands.
+"It is because he is ill, Rowan. Put him down."
 
-"Rescue," he said again. Nobody corrected him. The whole group was too embarrassed.
+Rowan lowered Tomas carefully onto the top step. Tomas opened one eye and looked up at the sky.
 
-The matron looked at all of them as if she was counting future problems and adding them to a list.
+"Did I do well?" he whispered.
 
-Eden understood the look. Tomas blinked awake after a few seconds. He stared at the ceiling.
+"You were magnificent," Rowan said.
 
-"Did I win?" he asked. "No," Clara said.
+"You fainted on the stairs," Felix said helpfully.
 
-Rowan leaned over the bed. "You did great."
+"I was resting my eyes."
 
-"I fainted," Tomas said. "Bravely," Rowan said.
+Clara, who had been about to say something sharp, looked at Tomas's pale face and laughed instead. It was a short, tired laugh. Eden saw Ione lean against the railing and wipe her eyes with the back of her hand.
 
-Tomas considered this. "All right," he said. Clara made a sound that was almost a laugh and almost a groan.
+No one corrected Rowan's word for it. It was a rescue. It would be a rescue for the rest of the term. Eden decided that was the only good thing that could come out of the morning.
 
-Eden looked at the ceiling for one second and asked it for patience.
+* * *
 
-The ceiling did not answer. The matron muttered something about boys and took Tomas by the shoulders.
+The infirmary was on the second floor, past the chapel corridor, behind a heavy door with a brass plate that said NURSE in plain letters.
 
-Clara helped her lift him onto the bed properly.
+Eden went in first.
 
-Ione stood back, hands clenched at her sides.
+It was a long room with white beds down each wall and tall windows that let in cold light. The air smelled of carbolic and wet wool. Two beds had curtains drawn around them. A kettle sat on a small stove in the corner.
 
-She looked better than yesterday. Still thin. Still watching every door.
+A man sat in a chair beside the window with a stack of papers on his knees.
 
-Eden did not blame her. A closed door was a problem once it had been used against you.
+He did not look up when Eden came in.
 
-He knew that too. Ione sat down when the matron told her to.
+Halvard Strent was humming.
 
-She kept her back straight. Her eyes kept moving.
+It was a soft, rising tune, the kind of song a mother hums to a child who is not yet asleep. Eden knew it at once, though he had never heard anyone sing it in a school. It was a lullaby from the old river towns. It had been sung in one of the cottages in Liora's village, the summer before everything went wrong.
 
-The door. The window. The hall. A room could be safe and still feel like a trap.
+Eden stopped in the doorway.
 
-Eden stood where he could see the door.
+He did not let his face move. He did not let his hands come out of his pockets. He listened for one verse, only one, and the tune went through him like cold water through a cracked pipe.
 
-Old habit. Good habit. Halvard Strent, the vice-headmaster, was already in the infirmary.
+Strent finished the line and smiled to himself.
 
-He stood near the far bed with a folder under his arm and a kind smile ready. Eden had not heard him come in. That was the first bad thing.
+Then he looked up.
 
-"Poor children," Strent said softly. His voice was warm. His gray coat was buttoned neat. He looked at Ione and Tomas the way teachers looked at hurt students when parents were watching.
+"Ah," he said. "The boys. Good morning, Eden. And Rowan, I think, is on the stairs. I can hear him singing about heroes."
 
-"Back from leave at last," he said.
+"He is carrying Tomas," Eden said.
 
-Ione flinched. It was small, a shoulder pull and a step back. Eden saw it. Strent saw it too. He only smiled more gently.
+"So I heard." Strent's eyes moved past him, to the doorway, where Ione's crutch had just come into view. "Oh, and Ione. You poor girl. You look tired."
 
-"It's all right," Strent said. "You're safe now."
+Ione stopped.
 
-Ione's eyes stayed on the gray coat.
+She stood with her hand on the frame and her face went still. She was looking past Strent, at the gray coat hung on the back of his chair.
 
-"Not the same man," she said quietly.
+"That is not the man," she said quietly.
 
-Eden went still. Strent's smile did not move.
+Strent's smile did not move. "I beg your pardon, dear?"
 
-"The man in the cellar?" Eden asked, low.
+"The man in the yard. The one with the gray coat. He was taller." Her voice was steady, but her fingers were white on the frame. "He was younger. This coat is the same color. The man was not you."
 
-Ione shook her head once. "Taller," she whispered. "Younger. Same kind of coat."
+"Of course not," Strent said kindly. "I am a teacher. Teachers do not go into cellars."
 
-Eden kept his face flat. Same kind of coat. Not the same man. That mattered. It also did not make the room feel better.
+"I did not say a cellar."
 
-Strent held up the folder. "Family-leave letters," he said. "Signed for the school head. We were all so worried."
+"No," Strent agreed. "You did not."
 
-He said it as a gift. The matron took the folder and looked tired enough to accept any paper that made her day simpler.
+He set the papers on his knee neatly, one on top of another, and tapped the stack straight.
 
-Lysette came in behind Eden. She still had her committee coat on.
+* * *
 
-She still looked like she had not slept enough.
+The papers were family-leave letters.
 
-Her eyes went to the folder at once.
+Eden could see them from where he stood. Each had the school's red seal in the corner, and a neat signature at the bottom. Each had a name typed above the signature, and a date, and a line that said *for the period of recovery*.
 
-"May I?" she asked. The matron handed it over.
+Two names were typed. One was Ione Marsh. The other was Tomas Vell.
 
-Lysette opened the family-leave letters. Eden watched her face.
+The third letter was not finished. Its name box was blank.
 
-The change was small. A pause. A tighter grip on the paper.
+"Two of you came back," Strent said, almost cheerfully. "That is wonderful news. I have already written your leave letters, you see. All signed. The school will be so pleased to have you back."
 
-She turned one page so Eden could see the name line. Wrong name. Not Ione. Not Tomas. A clean school letter with the wrong child on it.
+"We did not take leave," Ione said. "We were in a cellar."
 
-Lysette closed the folder before the matron could read over her shoulder.
+"Of course you were, dear. That is why it says *recovery*." He lifted the letter with Ione's name and held it out to her. "Take it. You will need it when your parents ask."
 
-"Administrative error," Lysette said. Her voice was smooth.
+Ione did not move to take it.
 
-Her jaw was not. Strent sighed. "The office has had a hard week."
+Eden took it from Strent's hand.
 
-"Yes," Lysette said. "It has." She gave him the smile she used on donors and annoying boys.
+The paper was thick and cool. The ink was dry. The signature was neat, precise, the same hand as the forms he had watched in the lantern store.
 
-It was sharp enough to cut fruit.
+"Two," Strent said pleasantly. "Two is a number a school can explain. Two students lost in the rain. Two students found in a boathouse by a diligent Committee. The register will say so. The Committee will be glad to be credited."
 
-Strent looked pleased anyway at all for today.
+"And the third?" Eden asked.
 
-He either did not see the blade or liked it.
+Strent looked at him over his spectacles. He did not look at the blank name box. He did not look at the window.
 
-Eden could not tell which was worse.
+"On leave," he said.
 
-Lysette flipped to the next page. Another wrong name.
+"Where?"
 
-A date that did not match. A neat signature at the bottom.
+"Somewhere quiet, I hope." He picked up his pen. "The north road is quiet this time of year."
 
-The paper looked proper. That was how bad paper worked.
+Eden kept his face flat. He could feel Ione's breath beside him, short and fast.
 
-It wore good clothes. "Where did these family-leave letters come from?" Lysette asked.
+"Two is a number a school can explain," Strent said again, softly, not looking up from the letter he was signing. "Three is harder, Eden. Three makes people ask about the wrong questions."
 
-The matron shrugged. "Office runner. Before breakfast."
+He signed the blank name box with a neat, unhurried line, and blotted it.
 
-"Who signed for them?" "Strent did." Of course. Lysette looked at the names again.
+Then he folded the letter, slid it under the stack, and began to hum again, quietly, the same rising tune.
 
-"The families didn't sign these," she said.
+"Thornmere," he said, almost to himself, in the voice a grandfather used with a child at bedtime. "Thornmere is cold in winter. No one goes there when the snow comes."
 
-The matron frowned. "It says family leave."
+Eden's hand closed on the leave letter until the paper creaked.
 
-"It says the wrong families," Lysette said.
+Strent did not look up.
 
-The matron opened her mouth, then closed it.
+* * *
 
-She looked at the beds. Two tired students.
+They left the infirmary in silence.
 
-One empty space where a third should have been.
+On the stairs, Ione leaned on her crutch and did not speak for a long time. At the landing she stopped, and her breath came out in a rush.
 
-She picked the easier problem. "Tea first," the matron said. "Paper after."
+"He knew my name before I said it," she said.
 
-Lysette looked like she wanted to fight that.
+"Yes," Eden said.
 
-She didn't. She put the folder under her arm.
+"He knew Tomas would be brave. He knew Rowan would carry him." She shook her head slowly. "I think he knew everything about us, Eden. Everything except the cellar."
 
-Eden watched that. Good. If the paper stayed here, it would turn into table cover.
+"He did not know about the cellar?"
 
-If it stayed with Lysette, it would turn into a blade.
+"He knew about the cellar," Ione said. "He just did not like that I saw him."
 
-He preferred blades. Paper blades were slower.
+Felix came up the stairs behind them, looking worried. "Did he say anything?"
 
-They still cut. He turned to the matron.
+"He said two is a number a school can explain," Eden said.
 
-"Two are back from leave," he said. "The third is on leave still. We should be grateful no worse harm came."
+Felix frowned. "That does not sound like a compliment."
 
-The words came soft. The math was ugly.
+"No," Eden said. "It was not."
 
-Two back. One still out. And he said it as if it were a school note.
+* * *
 
-Like weather. Like a missing umbrella. Eden's hands stayed at his sides. His nails bit into his palms.
+The Committee room had a new line on the register by noon.
 
-He wanted to ask how Strent knew to count three.
+Lysette read it aloud to the empty table, slowly, as if it might change if she said it too quickly. "Three students located. Two returned. Credit to the Committee for diligence in the matter."
 
-He did not. A question could teach the wrong person what you knew.
+She put the pencil down.
 
-And Strent was the wrong person. Eden was almost sure of it.
+"Diligence," Eden said.
 
-Almost was not enough. Not for a man who smiled like that.
+"It is what the register says when it does not know what else to say." She turned the page and did not look at him. "Strent's office sent the credit down this morning. Before the leave letters were filed. Before anyone asked for the third name."
 
-Not for a man who knew too many things.
+"Did you ask for it?"
 
-Strent had the letters. Strent had the count.
+"I asked on Monday," Lysette said. "No one has answered. The third line is blank in the register, and the blank is in the same ink as Strent's signature."
 
-Strent had the tune. And now he had dropped Thornmere like a stone into water.
+Eden looked at the page over her shoulder. The line for Piers Lund had nothing on it at all. Not a date, not a reason, not even a leave stamp. It was the only empty line in an otherwise full column.
 
-Eden watched the ripples in his own head and gave them nothing.
+"Who sent the truck?" he asked.
 
-No face. No question. No hook to grab. He could do that much, at least for now, anyway.
+"I do not know." Lysette closed the register and set both hands on its cover. "Ione heard a guard laugh. Tomas heard a boy with a scarf. The boy with the scarf is not on any roll I can find. He is not in the year above. He is not in any year."
 
-He had practice. Too much practice for a boy his age.
+"Then he is not a boy."
 
-That thought was not useful. He dropped it and looked at Lysette instead, across the room.
+"He is a school scarf," Lysette said dryly. "Which is worse, because there are two hundred of them in the lost-property box."
 
-Strent hummed. It was low. Almost nothing. A little tune under his breath as he straightened the folder on the bed rail.
+She opened the notebook and turned to the back, where a black card lay pressed between two pages. The pressed rose was still there, its petals gone the color of ash.
 
-Eden stopped. His body stopped before his mind did.
+"I kept this," she said. "You remember."
 
-For one breath he could not move his feet.
+"I remember."
 
-The tune went on. Three notes. A pause. Two more.
+"I asked the canteen cook. He does not know the supply man. He says the supply crate came in on Monday from the north road, and the man who brought it wore an apron and a face no one remembers." Her mouth tightened. "Everyone in this building has a face no one remembers, Eden. It is becoming a habit."
 
-His skin went cold. He did not know why.
+Eden did not answer. He was thinking about the leave letter in his pocket, and the signed box, and the hum of a lullaby through a cold window.
 
-He knew why. He did not have room for why.
+"Strent said Thornmere," he said at last.
 
-The tune was old. Old in a way that went under thought.
+Lysette's pencil stopped in the air above the register.
 
-His fingers had gone cold. He curled them once and made them warm again.
+"Did he say it to you?"
 
-The hum ended. Strent patted the rail once.
+"He said it to himself. He said it as if he were telling a child to sleep."
 
-"There," he said, as if he had settled a child.
+"Then he is either careless," she said slowly, "or he wants one person in this building to hear it and wonder why."
 
-Lysette was watching Eden. Eden made himself breathe.
+She did not write it down. Her hand moved, lightly, toward the black card in her notebook, and stayed there.
 
-He made himself blink. He made himself look bored.
+"Do not show Felix," she said. "He will want to make it a game."
 
-It took work. Strent looked down at Tomas, who was half awake now and blinking at the ceiling.
+"I would not."
 
-"Sleep is good," he said kindly. "Even heroes need sleep."
+"I know. That is why I am telling you." She put the register under her arm. "We have a class in ten minutes. Go and be bored. It is good for you."
 
-Rowan brightened. "See? Rescue." Clara stepped on his foot.
+He went.
 
-Rowan yelped. "Sorry," Clara said. "My shoe slipped."
+In his pocket the leave letter sat stiff and cool, with the blank box signed and blotted above a name no one had typed. Eden did not look at it again on the stairs. He did not need to. He could already see the shape of it, the way he had seen the shape of the box in the lantern store.
 
-It did not slip. Eden almost loved her for it.
+The register would say the Committee had found the students.
 
-The matron gave Clara a look. Clara gave the matron her best innocent face.
+It would not say who had written them away, or where the third one had gone.
 
-It was not very good. That was also a little funny.
-
-Strent chuckled. "A lively group," he said.
-
-He picked up a second paper from the matron's desk and glanced at it.
-
-"A flood-risk report for the lower road," he said. "So much water this week. Roads close. Boats move. People get lost."
-
-He said it kindly. It sounded the way people talked about weather.
-
-It also sounded like a reason. A road closed by water.
-
-A boat moved at night. A child gone missing.
-
-All neat. All easy to explain. Eden hated easy explanations. He handed the flood-risk report back.
-
-At the door he paused, as if remembering something small.
-
-"Rest now," he said to Ione, soft as if speaking to a child. "No more dark rooms. No more Thornmere talk."
-
-The word dropped into the room. Thornmere.
-
-Eden kept his face still. Ione frowned. "I didn't say that."
-
-Strent smiled. "Of course not." His smile stayed kind.
-
-His eyes did not. Eden felt the room get colder.
-
-He turned his eyes to the hall.
-
-The way he said it made Eden's skin crawl.
-
-Not loud. Not angry. Just familiar. Too familiar for a name nobody in this room had said.
-
-"Tell the little ones not to worry," he said. "Two is a number a school can explain. Three is harder."
-
-Then he left. The room stayed quiet after him.
-
-The matron went back to her desk. Rowan rubbed his foot. Clara checked Tomas's pulse with two fingers and pretended she had not just attacked Rowan in public.
-
-Ione sat on the edge of the other bed and stared at the door. Lysette leaned close to Eden.
-
-"The register will credit the committee for the find," she said under her breath.
-
-Eden looked at her. "Of course it will," he said.
-
-He had seen this before. Not this room. Not this paper.
-
-The same trick. Do the harm. File the help.
-
-Make the page look clean. Lysette knew that trick too.
-
-That was why she had the folder under her arm now.
-
-She was learning fast. Eden did not know if that made him glad or worried.
-
-Both, probably. Glad because she saw it.
-
-Worried because seeing it put her close to the teeth.
-
-Lysette's mouth tightened. "The letters are wrong," she said. "The names are wrong. The leave is wrong."
-
-"Yes." "And he knew the count." "Yes." Lysette looked down at the folder in her hands.
-
-For a moment she looked tired and young.
-
-Then the look was gone. "Administrative error," she said again, quieter.
-
-This time it sounded like a knife.
-
-Eden watched the infirmary door. The hall outside was empty. Strent was gone.
-
-But the tune was still in Eden's bones.
-
-He did not hum it back. He did not let his face move. But his hands were still cold. And the wrong count was still in the room.
+And somewhere north of the old mill, on a road that did not go to the river, a truck was still moving.

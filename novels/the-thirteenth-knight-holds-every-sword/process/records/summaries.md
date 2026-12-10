@@ -28,9 +28,8 @@ Fri 6 Nov. The Committee room. Okoru forms the lake-run squads: Eden, Lysette (s
 hook: threat | open: who put the dead stamp on lantern nine; the empty sixth desk; the flower near Clara | debts: the dead stamp (ch 17); the empty desk | knows: Lysette and Eden have the dead stamp; Rowan knows he was picked; Felix has heard about the dead master | first-use: Oris (Rowan's gold band), Mora (Clara's cane)
 
 ## Ch 7 - Lucky Draw
-
-Mon 9 Nov PR 112. At the Year 5 lantern-pair draw in the east hall, Eden watches for who is pushing Rowan toward lantern nine. Felix runs a betting book (confiscated by Lysette) while Seraphine rigs attention by drawing her own name and calling it a clerical error. Rowan draws Clara. Three missing Year 5 names are called and marked absent, chilling the room. At lunch, a canteen supplier hand slips Eden a black card under a bread roll: "Remember Thornmere" with lantern nine written on the back. A watcher in a gray coat sees Eden notice and writes something down. Eden keeps the card as a bookmark.
-hook: reveal | open: Ember card links Thornmere and lantern nine; watcher marked Eden; three missing students still absent | debts: Ember card Remember Thornmere (plant ch24), lantern nine pressure on Rowan | knows: Eden knows card+lantern nine+watcher; Felix saw only "bookmark"; others unaware | first-use: none
+Mon 9 Nov. The east hall lantern draw. Felix sells raffle numbers. Rowan asks Clara aloud before the hat decides; the hat gives Clara; Felix: "Of course." Seraphine draws her own slip and writes herself as partner; Lysette calls it a clerical error and redraws. The three Year 5 names are called absent (Lysette Hollen reading; Mallory, Rees, Tomas Vell, and Piers Lund). In the canteen lunch line a supply worker in a brown apron slips Eden a black card with a pressed ash-colored rose: "Remember Thornmere." "Lantern nine." A man in a dark coat writes a line in a notebook and leaves. After lunch Lysette takes the card ("I will keep this"), and says the man at the corner table also had a notebook.
+hook: question | open: who sent the card; the man in the dark coat's notebook; Piers Lund absent | debts: the black card (in Lysette's notebook); the empty desk (ch 6) | knows: Lysette has the card and saw the notebook; Rowan and Clara are a pair | first-use: none
 
 ## Ch 8 - Moonlit Store
 

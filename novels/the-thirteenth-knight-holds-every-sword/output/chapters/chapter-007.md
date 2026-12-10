@@ -1,431 +1,273 @@
 # Chapter 7: Lucky Draw
 
-The east hall was loud before the draw even started.
+On Monday morning the east hall smelled of floor wax and wet coats.
 
-On Monday morning, the ninth of November, Year 5 students crowded between the pushed-back tables with coats half open and breakfast still in their hands. A black hat sat on the front desk like a tired animal. Slips of paper lay beside it in a neat stack.
+Students crowded between the pushed-back tables. Breakfast was still in their hands, and nobody had quite woken up. A black hat sat on the front table, a plain school hat with a torn brim, and a stack of small paper slips sat beside it, one for each pair who would share a lantern on the lake.
 
-Eden stood near the side wall with Felix and watched the room instead of the hat.
+Lysette stood behind the table with the register open and her pencil ready.
 
-He wanted to see who cared too much about lantern nine.
+Felix stood at the side, selling numbers.
 
-That was the only reason he had come early.
+"Raffle," he said to a boy from the second year. "Two copper. You get a number. If your number comes up first, you win a small lantern and my respect."
 
-A public room was good for that. People showed their teeth when they thought they were laughing.
+"What does the respect cost?"
 
-The lantern draw was supposed to be harmless. Pairs, paper, a hat. School fun.
+"Three copper."
 
-After a dead stamp on lantern nine, Eden did not believe in harmless paper anymore.
+The boy paid.
 
-Lysette stood at the front desk with the register. Seraphine, a Year 5 student from the Crown Aurenmark house, sat on the desk edge beside the hat, one foot swinging, looking pleased with the whole room.
+Eden stood near the wall with his hands in his pockets. He had come to watch the draw, and the draw was the easiest place in the school to watch everyone at once. Who looked at the hat. Who looked at the front table. Who looked at Rowan.
 
-Felix held up a scrap of paper. "Two copper on the tall pair from the west hall."
+Rowan was at the front, grinning. He had been waiting for the draw for two days, and it showed.
 
-A boy laughed. "Three on the pair that falls in."
+"Clara," Rowan said, loud enough that the nearest tables turned. "I am asking now. Before the hat decides."
 
-"It is not a race," Lysette said.
+Clara, beside him, went pink to the ears. "You are asking loudly."
 
-"It is a draw," Felix said. "That is close enough."
+"It is a public occasion. People should know."
 
-Eden looked at the little paper in Felix's hand. Names. Numbers. Bad handwriting.
+"People know," Clara said. "The whole hall knows."
 
-"You made another book," Eden said.
+Lysette did not look up from the register. "The hat does not care about your feelings, Rowan. Draw your slip."
 
-"I made a better one."
+"The hat should care about my feelings."
 
-Lysette came through the crowd, took the paper, and read it without changing her face.
+"The hat is paper," Felix said from the side. "Paper cares about nothing. That is why it is fair."
 
-"Two copper on the west hall. Three on the pair that sinks. Five on Seraphine if she cheats."
+Rowan reached into the hat with a big hand and came out with a slip folded twice.
 
-Seraphine smiled. "That one is fair."
+He opened it. His face did something complicated.
 
-Lysette folded the paper and put it in her pocket. "That is also mine."
+"Clara," he read.
 
-Felix looked at Eden. "She is building a collection."
+Clara covered her mouth. Behind her, two girls sighed loudly, as if it had been a matter of national importance.
 
-"She is," Eden said.
+Felix raised his voice. "Of course."
 
-Lysette tapped the hat with her pencil.
+"Of course what?" Rowan asked.
 
-"Ball pair draw," she said. "When I call your name, you come up. You draw one slip. You do not trade. You do not cry."
+"Of course it was Clara. The hat knows who you are."
 
-Rowan lifted his hand from the middle of the room. "What if we want to trade?"
+Rowan looked at his slip again, as if it might change into somebody else's name if he stared long enough. It did not. He looked happy about it anyway.
 
-"Then do not," Lysette said.
+Clara looked happy too, and tried very hard not to show it.
 
-Rowan lowered his hand.
+Eden watched the hat. He had seen how the paper went in and out of it. He had seen Rowan's hand, and it had come out with the right name.
 
-Clara stood beside him with her coat over one arm and looked at the hat, then at Rowan.
-
-Eden watched Rowan too.
-
-If someone wanted Rowan near lantern nine, this was the place to push.
-
-Lysette opened the register.
-
-"Year 5," she said.
-
-The room settled a little.
-
-"Rowan Tallis."
-
-Rowan went up first and reached into the hat with too much force. He pulled out a slip, read it, and grinned.
-
-"Clara Wynn," he said.
-
-Clara took the slip from him and checked the name herself.
-
-"That is done," Lysette said.
-
-Rowan looked back at the room as if he had won a prize fight.
-
-"Of course," Felix muttered.
-
-"Next."
-
-Two boys from the front row came back arguing about who had touched the slip first. Lysette made them stand still, read the names, and sit down.
-
-The hat turned. The slips came out. The noise rose and fell.
-
-A girl from the third row squealed when she got the name she wanted. Two boys groaned like they had been sent to war.
-
-Felix kept score in his head and muttered numbers under his breath.
-
-"You should bet on us," Rowan said as he came back past the wall.
-
-"I do not bet on sure things," Felix said.
-
-"That was a compliment," Rowan said.
-
-"It was bad math," Felix said.
-
-Clara hid a smile behind her coat sleeve.
-
-Rowan looked proud anyway.
-
-Eden let him have it. The day was bad enough already without taking that small thing from him too right now.
-
-Eden stayed by the wall and counted something else.
-
-Who looked at Rowan.
-Who looked at the hat.
-Who looked at Lysette's register when the missing names came up.
-
-Seraphine leaned toward Eden from the desk edge while the line moved.
-
-"You are not drawing?" she asked.
-
-"I am not on the desk," Eden said.
-
-"That was not the question."
-
-He looked at the hat.
-
-He did not trust it.
-
-"Maybe later," he said.
-
-Seraphine smiled as if that meant something else.
-
-Eden let the smile pass.
-
-He had bigger problems than Seraphine's games. At least, he hoped he did.
-
-Lysette called another name.
-
-No one answered.
-
-She called it again.
-
-The room went quiet in patches, then all at once.
-
-"Family leave," someone near the front said.
-
-Lysette's pencil stopped over the register.
-
-She called the second missing name.
-
-No answer.
-
-The third.
-
-No answer.
-
-Three empty seats in Year 5. Three names with no bodies attached to them.
-
-The hall felt too large for a moment.
-
-Eden kept his face still.
-
-He knew where that line led. The exchange. The call list. Three still out.
-
-He wanted to stand up and say the names out loud.
-
-He did not.
-
-A room full of students was not the place to say any of that out loud.
-
-He could feel the answer in his teeth.
-
-Around him, students shifted and whispered. Someone said family leave like it was a joke. Someone else said nothing at all.
-
-Lysette closed the pause with her voice.
-
-"Absent," she said, and wrote it down.
-
-The chalk sounded too loud.
-
-Eden watched the room while her pencil moved.
-
-No one looked surprised enough. No one looked sad enough.
-
-Or maybe he was just tired and mean this morning.
-
-The room breathed again. Not fully.
-
-Seraphine picked up the hat.
-
-"My turn," she said brightly.
-
-"You were not called," Lysette said.
-
-"I am helping."
-
-Seraphine reached into the hat before anyone stopped her and pulled out a slip. She opened it and smiled wider.
-
-"Oh. Me."
-
-She turned the slip so the room could see her own name.
-
-A few students laughed.
-
-Lysette stared at her.
-
-"That is not how the hat works," Lysette said.
-
-"It is a clerical error," Seraphine said.
-
-Felix leaned close to Eden. "She robbed a hat in front of a register."
-
-"Yes," Eden said.
-
-"That is skill."
-
-"That is trouble."
-
-Seraphine tossed the slip back in, drew again with two fingers, and came up with a different name. She read it, made a face, and handed it to Lysette anyway.
-
-Lysette took it like it might bite.
-
-The draw went on.
-
-Eden watched Seraphine's hands, not her smile.
-
-She had moved fast. She had known exactly where to reach. She had made the room laugh at the right moment.
-
-Maybe it was just Seraphine being Seraphine.
-
-Maybe.
-
-But she had put herself between the hat and the room, and she had made everyone laugh while she did it.
-
-Eden did not trust laughs that came that easily.
-
-When the last pair was called, Lysette shut the register with a hard snap.
-
-"Done," she said. "No trading. No crying. No stupid boat races before the wire run."
-
-"That last one felt personal," Rowan said.
-
-"It was," Lysette said.
-
-Felix leaned in toward Eden. "She looked at me when she said that."
-
-"Everyone looked at you when she said that," Eden said.
-
-"Good. I hate being missed."
-
-Still, the slip said her own name and then a different one. No lantern nine. No Rowan.
-
-He filed that away.
-
-Not a clean answer. Just one less thing.
-
-Lysette called the next names. The room moved on.
-
-Eden stayed where he was and kept watching.
-
-It was strange how fast a hall could forget three missing boys when a hat and a joke came back.
+So the hat was honest, at least this time.
 
 * * *
 
-By midday the hall smelled of soup, bread, and wet coats.
+Seraphine came up next.
 
-The lunch line moved slowly past the serving table. Eden stood with Felix, tray in hand, and let the noise wash over him.
+She did not walk to the hat the way the other students did. She walked as if the hat had asked her to come, and as if everyone else should be pleased that she had agreed.
 
-Draw done. Names posted. No lantern nine disaster in public.
+"My turn," she said.
 
-Good.
+She reached into the hat. Her hand moved with a little flourish, and her fingers came out holding a slip.
 
-He still did not feel good.
+She glanced at the slip, then at Lysette.
 
-The line shuffled forward. Trays clattered. Someone dropped a spoon and swore under their breath.
+Lysette was already looking at her.
 
-Normal lunch noise.
+"Put it on the table, please," Lysette said.
 
-Eden tried to let it be normal.
+Seraphine smiled. "It is my pair."
 
-It did not work.
+"Put it on the table."
 
-The canteen workers moved behind the table in brown aprons. Eden had learned to notice aprons now. Canteen staff came from named suppliers. Supplier hands came and went. doors opened for them.
+Seraphine put it on the table, face up. It read *Seraphine* in neat ink, and a line beneath it said *with: Seraphine*.
 
-That was useful. It was also bad.
+The crowd laughed.
 
-Any one of them could carry a note. Or a knife. Or both, if the day was unlucky.
+Lysette did not laugh. She picked up the slip, looked at it for one long second, then put it down beside the hat.
 
-A canteen hand from the supplier team leaned across the table and set a bread roll on Eden's tray.
+"That is a clerical error," she said.
 
-He was young, plain-faced, and wore the same brown apron as the others. Nothing strange except the way he did not look at Eden's face.
+"It is an accident of paper," Seraphine said sweetly.
 
-Eden's shoulders went tight.
+"It is a clerical error," Lysette said, "and I have corrected it, so the hat will decide again."
 
-He kept his hands easy.
+She took the slip back into the hat and shook it once.
 
-"Extra," the man said.
+She did not look at Seraphine when she did it.
 
-Eden looked down.
+Eden noticed that. Lysette only refused to look at people when she was angry with them, or when she could not afford to be seen looking.
 
-A black card sat under the roll.
+Seraphine shrugged, as if she had only been testing the air. Then she turned to Eden.
 
-He did not touch it at once.
+"You should draw," she said.
 
-Felix was busy arguing with the soup ladle.
+"I am not in the hall's draw."
 
-Eden slid the roll aside with his thumb.
+"You are in every draw. Everyone is in every draw." She smiled. "Draw, Eden."
 
-The card was thick and black. A pressed ash-rose was glued to the front. Under it, in pale ink, were two words.
+It was not a request. It was not a threat either. It was a small pressure, the kind people used when they wanted to see what you would do.
 
-Remember Thornmere, a place name he did not know.
+Eden did not move. "I have a sixth desk to worry about," he said.
 
-Eden's stomach went cold.
+Felix laughed. "He has a sixth desk to worry about. I have no idea what that means."
 
-He knew Ember work when he saw it.
+"It means there is an empty chair," Lysette said, without looking up. "Next name."
 
-He also knew a message left in bread was not meant for everyone.
+* * *
 
-He picked the card up.
+The next names were called from the register.
 
-The paper was smooth and expensive. Not school paper.
+"Year 5 students. Lysette Hollen, reading." She looked down the list. "Mallory, Rees, Tomas Vell."
 
-The canteen hand was already moving down the line.
+Nobody answered.
 
-"Hey," Eden said.
+"Absent," Lysette said. She marked the register with a short line.
 
-The man did not turn.
+Then she read the next name, in the same voice. "Lund, Piers."
 
-Eden took one step after him, then stopped.
+Nobody answered that either.
 
-A chase in a lunch line would buy him noise, not answers.
+The hall went quiet. It did not go silent. A boy coughed. A chair creaked somewhere near the wall. But the noise seemed to drop a step all at once.
 
-He watched the man's back until it vanished through the side door.
+Piers Lund had been in Eden's year. Eden had sat two benches from him in arms class for three years. Piers had laughed too loudly and talked with his hands, and once he had given Eden his pencil when Eden had none.
 
-Brown apron. Supplier hand. Fast feet.
+Now there was an empty place where his name had been called.
 
-He would remember that.
+"Absent," Lysette said again, and marked it.
 
-Felix looked over. "What did you get? Is that bread better than my bread?"
+Felix looked at the floor.
 
-"It is bread," Eden said.
+Rowan did not grin at all for the next five seconds.
+
+Eden kept his face still. But he counted the empty seats in the hall without meaning to, the way other people counted stairs. Three names. Three empty chairs. He had already thought of them that way on Wednesday.
+
+The draw went on. Pairs were called. Cheers rose and fell. Felix sold the last raffle numbers at double price.
+
+When the hall emptied toward lunch, Eden was still standing by the wall, with the three empty names still in his head.
+
+* * *
+
+The lunch line in the canteen was long and warm and smelled of boiled cabbage.
+
+Eden stood in it with a metal tray, moving forward one step at a time. Students pushed around him. A girl dropped a spoon and swore under her breath.
+
+A supply worker came out of the kitchen door.
+
+He was a narrow man in a brown apron with flour on the sleeves. He carried a bread crate on one hip and a broom in the other hand, the way a man carried things he did not want to look at too closely. He walked along the line as if he were looking for someone to hand a crate to.
+
+He stopped beside Eden.
+
+He did not look at Eden's face. He looked at the tray.
+
+Then he slipped a small black card onto the tray, between the bread and the cabbage, and kept walking.
+
+Eden did not move.
+
+He looked at the card. It was thick and black, the kind of card the Committee used for private notices. In the middle of it, a rose had been pressed flat, its petals gone the color of ash.
 
 He turned the card over.
 
-On the back, written in dark ink, was a number.
+Two lines were written in neat ink.
 
-Lantern nine.
+"Remember Thornmere."
 
-Eden closed his hand around the card.
+"Lantern nine."
 
-So the draw had not been the only thing happening this morning.
+Eden felt the old cold again, quick and thin, behind his ribs.
 
-He looked across the hall.
+The name Thornmere, a northern town, with a hard winter and an old history. Eden had heard it once in a history lesson and had not thought about it since. Nobody in this canteen had any reason to write it on a card for him, and Eden could not think of one either.
 
-At the far wall, near the tea urn, a man in a gray coat stood with his hands behind his back. He was not in line. He was not eating. He was watching Eden's table.
+The card had been written for a reason, and he did not yet know what the reason was.
 
-When Eden looked at him, the man did not look away.
+Lantern nine was Rowan's slip.
 
-He smiled once, small and sharp.
+He slid the card into his coat pocket, next to the spare timetable. Then he picked up the tray and moved forward in the line.
 
-Then he took out a small notebook and wrote something down.
+He did not look back at the kitchen door.
 
-Eden put the black card in his book and closed it flat.
+He did not need to. He could feel the room behind him, the way you could feel a stove in a cold room.
 
-"What was that?" Felix asked.
+Across the canteen, a man in a dark coat sat at a corner table with a cup of tea in front of him. He had been there when Eden came in. He had not touched the tea.
 
-"A bookmark," Eden said.
+He had a small notebook open on the table.
 
-Felix frowned. "You do not read."
+When Eden glanced his way, the man's pen was already moving. He wrote one short line, closed the notebook, and went back to watching the room.
 
-"I do now."
+Eden sat down at the far end of the bench with his tray and took a bite of cold bread.
 
-Felix stole Eden's bread roll anyway.
+He did not eat much. He kept thinking about the empty chairs in the hall, and about how the card had reached him without a single face he could name.
 
-"Good," he said. "Reading makes you weak."
+Rowan dropped onto the bench beside him, grinning again, with a crooked lantern slip in one hand.
 
-"That is not how reading works," Eden said.
+"Clara and I are a pair," he said through a mouthful of cabbage. "The hat chose it. The hat has excellent taste."
 
-"It is how bread works."
+"Yes," Eden said.
 
-Eden let him.
+The man in the dark coat finished his tea and left.
 
-His mind was on the card in the book, the name on the front, and the number on the back.
+Eden kept chewing and watched him go.
 
-Remember Thornmere.
+The card sat in his pocket, light and sharp against his ribs.
 
-Lantern nine.
+Ash-colored rose. Thornmere. Lantern nine.
 
-Someone wanted him to connect them.
+Someone wanted him to know they knew which lantern was Rowan's.
 
-And someone wanted him to know he had been seen doing it.
+Someone wanted him to be scared by it.
 
-He looked down at the black card once more before closing the book.
+He did not yet know which of those two was the real message. He did know that the man in the dark coat had written something down, and that writing things down was Lysette's habit, and Eden did not like the idea of two people in this school doing it about him.
 
-A warning could also be a hook.
+* * *
 
-He would carry it anyway.
+Lysette found him on the back steps after lunch. She did not sit down. She stood one step above him, with the register under one arm and her pencil behind her ear.
 
-If it was a warning, he needed it.
+"What is in your pocket?" she asked.
 
-If it was bait, he needed to know that too.
+Eden kept his hand still. He could feel the edge of the black card against his ribs.
 
-Either way, lantern nine had just followed him into lunch.
+"A notice," he said. "A canteen notice."
 
-The worst part was simple.
+"Canteen notices do not come in black."
 
-Someone else had known he would pick it up.
+"This one did."
 
-That meant they were not guessing about him.
+She looked at him for a while. "Show me."
 
-They were watching.
+He took the card out and held it up between two fingers, the rose facing her.
 
-Eden hated being watched almost as much as he hated being late.
+Lysette did not reach for it. She read the two lines from where she stood, her lips moving slightly.
 
-And he was very good at noticing when it happened.
+"Lantern nine," she said quietly.
 
-He ate nothing.
+"Yes."
 
-Felix noticed that too.
+"Thornmere," she said, the way she read a register line.
 
-"You look like you saw a ghost," Felix said.
+"Yes."
 
-"I saw lunch," Eden said.
+Her jaw tightened. "Did you know the man who gave it to you?"
 
-"Same thing." 
+"No," Eden said. That was true. "He brought a crate. He did not look at me."
 
-Felix grinned and went back to eating.
+"He did not look at anyone," Lysette said. "That is what makes it useful."
 
-Eden kept his eyes on the room.
+She held out her hand. Eden hesitated, then gave her the card.
 
-Somewhere in this school, someone had sent him a black card and a number.
+Lysette turned it over, held it up to the light, and looked at the pressed rose for a long time. Then she tucked the card into the notebook, between two pages marked in her own neat hand.
 
-That meant they knew where to find him.
+"I will keep this," she said. "Do not take it back from me."
 
-Worse, it meant they wanted him to know they knew.
+"I was not going to."
+
+"You were thinking about it." She closed the notebook. "You always think about things you are not allowed to keep."
+
+Eden did not answer. She was right, and she knew it, which made it worse.
+
+"Rowan is with Clara," she said after a moment, more quietly. "The hat decided. Felix says that is fair."
+
+"Felix says a lot of things."
+
+"Felix is usually right about the things he should not be right about." She turned to go, then stopped. "The man at the corner table had a notebook too."
+
+Eden looked up.
+
+"I saw it," Lysette said. "I do not know who he is. But I know what he writes in."
+
+She went back up the steps, and the door closed behind her with a small, careful click.

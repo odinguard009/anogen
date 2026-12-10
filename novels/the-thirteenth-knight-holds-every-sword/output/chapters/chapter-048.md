@@ -1,243 +1,157 @@
 # Chapter 48: Mawgate Night
 
-By midnight the camp had stopped pretending it was only a raid.
+By midnight the lower camp was burning on one side and sleeping on the other, and nobody in it could tell which was which.
 
-The barracks corridor held, but the yard outside had gone wrong in every direction. Tents burned in rows. Smoke lay over the lanes like a low ceiling. Men shouted names that did not answer. Somewhere beyond the medical line a bell rang and rang and no one had hands free to stop it.
+Eden stood on the rise above the north lane with the shield on his arm and the lance in his hand. The tents below him had caught fire in a line, one after another, and the flames threw long orange shadows across the snow. Beyond the fire the gray shapes moved in the dark, slow and patient, as if they had all the time in the world.
 
-Eden came out of the corridor with Felix at his shoulder and Rowan carrying Clara between two medics. Clara's head hung against Rowan's arm, her face pale under the smoke.
+"Halvard Strent is here," said Lysette.
 
-Lysette stayed behind long enough to count the civilians one last time, then came after them with ash in her hair and a split lip she had not had before.
-
-"Halvard Strent is here," she said.
+She had come up the rise behind him with her register under her arm and her face gray with smoke. She was not looking at the fire. She was looking at the far end of the camp, where a group of men in school coats had gathered round a wooden table by the water barrels.
 
 Eden looked at her. "Here?"
 
 "Inspection party. He came up from the school before the gate went." Her mouth tightened. "He's with the teachers by the north stores. Telling everyone where to stand."
 
-Of course he was.
+* * *
 
-They crossed the yard through smoke and broken rope. Wounded cadets limped past them. A pair of teachers dragged a water bucket between them and dropped it when a tent pole fell nearby.
+Strent stood at the table with a list in one hand and a pencil in the other. He was a neat, gray-haired man with a mild face and a calm voice, and he was pointing, very precisely, at a map of the camp that had been pinned to the table with four stones.
 
-Strent stood beside the water barrels in a clean coat, lantern light on his mild face, pointing teachers into lines as if this were a fire drill.
+"You there," he said to a young teacher. "You there, take the younger boys to the west wall. No, not that wall. The west wall. If the attack is moving east, we do not stand east. Thank you."
 
-"You there, take the younger boys to the west wall. No, not that wall. The west wall. If the attack is moving east, we do not stand east. Thank you."
+The young teacher stared at him. "Master Strent, is the attack on the schedule?"
 
-He said it gently, as if panic were bad manners.
+Strent blinked once, very slowly, as if the question had been asked in a language he had almost forgotten.
 
-A young teacher stared at him. "Master Strent, is the attack on the schedule?"
-
-Strent blinked once. "No," he said, and went on pointing.
-
-Eden felt the old wrongness settle in his chest. Calm was useful in a crisis. This calm was too clean.
-
-A scream rose from the center of the camp.
-
-Then the ground moved under Eden's boots.
-
-At first it was only a tremor. Then the dirt rose like something breathing under it.
-
-The packed dirt in front of the command tents split open with a sound like wet rope tearing. The crack ran wide. Then wider. Sleepers stumbled out of nearby tents with blankets around their shoulders and no boots on their feet.
-
-The camp floor opened.
-
-Husks came up through it.
-
-Not ten. Not twenty. Hundreds, clawing out of the black break in the earth, gray bodies climbing over gray bodies. The count kept growing. Six hundred at least, maybe more, pouring up among four thousand sleepers.
+"No," he said, and went on pointing.
 
 "Mawgate!" someone shouted.
 
-The word broke the yard in half.
+The word went down the lane like a spark in dry grass. A cadet near the kitchen steps dropped his bundle and ran, and his bundle split open on the snow, spilling bread across the slush. Men turned. Cadets dropped to their knees. A woman began to scream a name over and over. The gray shapes at the end of the lane lifted their heads all together, the way a flock of birds lifts when a stone is thrown.
 
-Eden grabbed Lysette's arm and pulled her behind a barrel as the first wave rushed the lanes. A Husk hit the barrel from the other side hard enough to rattle it. Eden rose, cut its hand off, and kicked it back into the break. Another climbed over the barrel top. He drove his blade up through its jaw and shoved the body aside.
+Felix was at the top of the rise, lying flat behind a stack of sandbags with his rifle to his shoulder. His face was white in the firelight, and his eyes were very wide.
 
-Felix dropped to one knee and fired into the mass, each mana-damped shot picking one Husk and dropping it into the bodies behind.
+"Don't waste rounds," said Eden.
 
-"Don't waste rounds," Eden said.
+"I'm not wasting," said Felix. "There's just too many of them."
 
-"I'm not wasting," Felix said. "There's just too many of them."
+* * *
 
-He fired again. A Husk fell. Another climbed over it. Felix shifted left, braced against the barrel, and fired again. He dropped one more with a shot to the chest, then swung the rifle stock into a Husk that got too close.
+Rowan came running back from the medical line with **[Sunward]** up. He had a look on his face that Eden had not seen before.
 
-The shot hit the climbing Husk in the shoulder. It kept coming. Felix swore, worked the bolt, and put the next round through its head.
+"Clara's inside! The medics have her!"
 
-Rowan came running back from the medical line with **[Sunward]** up. "Clara's inside! The medics have her!"
+"Good," said Eden. "Hold the lane."
 
-"Good," Eden said. "Hold the lane."
+"I am holding it!"
 
-He looked once at the medical line to be sure Rowan was telling the truth. Then he turned back to the break.
+"Hold it harder." Eden turned back to the fire. "Shadows!" he shouted. "Watch the shadows!"
 
-The lane was all they had. If the Husks reached the sleeping rows, the camp would become meat and panic. Every second the circle held was another second for people to run.
+It was the only warning he could give. The burning tents threw their light out across the yard. Every one of them made a shadow, and every shadow was long and black and moving. Some of them moved the wrong way. Some of them stopped in the middle of the snow and did not match the men who cast them.
 
-Soldiers and cadets formed a rough circle around the break. It was ugly and too thin, but it held for a breath.
-
-Eden cut down the first Husk that climbed over the barrel. He stepped left, blocked a second with his forearm, and drove his blade through its neck. The body dropped at his feet.
-
-Rowan slammed another back with his shield and crushed its chest against the barrel rim. He punched the rim forward again and knocked a second Husk down. A Kest-line troop drove a spear through a third and had to kick the body off the point.
-
-Two more came at once. Eden ducked under the first claw, cut low, and took the Husk's legs out. Lysette stabbed the second through the eye with the broken end of a tent pole.
-
-Then the burning tents began to fall.
-
-Canvas collapsed into fire. Poles snapped. Heat rolled across the stones.
-
-The shadows moved.
-
-Under the burning canvas, in the black shapes thrown by fire and smoke, dark openings widened. Husks crawled out of them too, not from the ground now but from the shadows themselves.
-
-Eden saw one open under a fallen tent and felt his teeth lock. A Husk dragged itself out, gray dust on its shoulders, and went straight for a sleeping boy who had no boots on.
-
-Eden ran. He tackled the Husk before it reached the boy, cut it twice, and threw the child toward Lysette.
-
-"Shadows!" he shouted. "Watch the shadows!"
-
-Felix looked at him once, quick and sharp. He had seen that trick before.
-
-A child's voice rose from below the broken ground.
-
-"Help! Please! It's dark!"
-
-The cry came again, thinner this time, from somewhere under the broken stone.
-
-"Help me!" the child called. "It's Piers! I'm here!"
-
-Eden's grip tightened on his blade.
-
-Piers Lund. The name hit like a stone in the chest.
-
-It could be real. It could be bait. Either way, it pulled at the chest.
-
-The voice was thin, young, and close enough to hear between screams.
+"Help! Please! It's dark!" a voice called, from somewhere under the snow.
 
 Eden went still.
 
-He knew that voice. Or he knew the shape of it. Piers Lund had been on the call list in the exchange, one of the missing students.
+It was a child's voice. It was thin and high and frightened. It came up through the ground at the edge of the lane, from a place where there was no house and no tent. There was only a black crack in the earth that had opened in the snow at the foot of the rise.
 
-It could be him.
+"Help me!" the child called. "It's Piers! I'm here!"
 
-It could also be a Veil wearing a dead child's sound.
+Lysette, at the top of the rise, had gone very still beside him. Her register was open against her chest, and every word she wrote made her hand shake a little less. She had her register open, and her pencil had stopped moving.
 
-"Did you hear that?" Lysette asked.
+"Did you hear that?" Lysette asked, in a low voice.
 
 "Yes."
 
 "Is that a child?"
 
-"I don't know."
+"I don't know." Eden kept his voice flat, the way he had learned to do in the Ward-plate drills.
 
-Lysette looked at the break in the ground, then at Eden. "If it's him—"
+Lysette looked at the crack in the ground, and then at him. "If it's him—"
 
-"If it's him, we can't reach him," Eden said. "And if it isn't, it wants us close."
+"If it's him, we can't reach him," Eden said. He kept his voice flat, the way he had learned to do in the Ward-plate drills. "And if it isn't, it wants us close."
 
-Eden forced himself to look away from the dark.
+"It wants us close," said Lysette, and her pencil began to move again, very fast.
 
-The ground cracked again. More Husks climbed out. They dragged themselves over the edge, gray hands slipping in dirt, mouths opening before their eyes did.
+* * *
 
-Through the smoke at the center of the break, a man walked toward them.
+The first attack came up out of the crack like water through a broken pipe.
 
-Husks moved around him instead of over him. That was the first bad sign.
+It was not Husks. It was men.
 
-He had once been broad. Now one side of him sagged, the skin gray and tight over muscle that looked swollen from the inside. His left arm was worse. It hung too long, the fingers thick and dark, the veins black under the skin.
+They came up in a rush, six or seven at first, and then more, dragging themselves over the lip of the crack and into the snow. They wore burnt coats, black and stinking, and their faces were gray and scarred. One of them had an arm that was swollen to twice its size and was the color of old slate, and its fingers were long and hooked like the claws of a bird.
 
-Eden knew Desmond Harrow from the camp lists, an Ashen Crown officer and a hard man, not a thing from the Hush.
-
-Now the Hush was in him.
-
-Harrow looked at the circle of soldiers and smiled with half his face.
+At the front of them walked a man named Desmond Harrow, a Crown deserter with hard gray eyes and a gaunt face. He did not run. He walked, calmly, with one hand held loosely at his side, and he smiled at the cadets on the rise as if he were pleased to see them.
 
 "Cadets," he said. "Good. I was told there might be officers."
 
-Eden stepped in front of the nearest conscript.
+"Grask!" a soldier shouted, from the far side of the fire.
 
-Harrow lifted his gray arm.
-
-The arm swelled.
-
-It thickened with a wet sound, flesh and grafted gray mass stretching together. His fingers lengthened. His shoulder cracked as the limb grew heavier.
-
-"Grask!" a soldier shouted.
-
-Eden knew the name from the warning lists.
-
-The swollen arm shot out and grabbed a Kest-line troop by the chest. The man screamed as the gray fingers closed. Harrow threw him into two others and dragged the arm back.
-
-The gray had spread farther up Harrow's neck.
-
-Each use took more of him.
+The gray arm came up. The hooked fingers opened, and something that looked like a shadow of a claw shot out across the snow toward the soldier. The man screamed and fell back. The fingers had caught his coat, and the coat was turning gray.
 
 "Stay off his reach!" Eden shouted.
 
-Harrow laughed. "You can name it if you want. It still takes what it takes."
+Harrow said it cheerfully. "You can name it if you want. It still takes what it takes."
 
-He swung the grafted arm again. Eden shoved a cadet down and rolled left as the gray fingers tore through the place where the boy's head had been. Stone broke under the impact.
+"That one stings," he said, and looked down at his own arm with an air of mild regret.
 
-Harrow dragged the arm back. More gray climbed his neck. His breath came rougher, but he smiled wider.
+* * *
 
-The graft was eating him while he used it. Eden could see that now. Every swing cost Harrow a little more of the man he had been.
+The line broke into pieces. The cadets fell back in a ragged knot. The burnt-coat men pushed in after them, shoving and shouting, their boots skidding on the gray slush.
 
-Felix fired at Harrow's shoulder. The shot hit. Harrow staggered one step and looked annoyed.
+Eden ran down the slope to the first of the burning tents and swung the lance across it. He caught a burnt-coat man by the shoulder, spun him round, and kicked him into the snow. Another came at him from the side, and Eden blocked the blow with the shield and struck back with the lance. The blade cut through the tent cloth in a single flick of light. The fire inside it went out in a rush of steam. A burnt-coat man came at him from the side, fast and low. Eden turned on his heel and drove the shield into the man's face.
 
-"That one stings," he said.
-
-He rolled his shoulder once, as if the bullet were only a bite. Then he charged, swinging the gray arm low. Eden jumped back and slashed at the reaching fingers.
-
-The Husks rushed in behind him. Eden met the first and split its face. He caught the second by the shoulder, turned it, and threw it into the path of the third.
-
-They came in a wave, climbing over each other, hands reaching for any gap in the line. Eden stepped forward to meet them. He cut one down, then another, then drove his boot into a third and sent it back into the pit.
-
-Eden met them.
-
-There was no room to think, only room to move.
-
-He cut the first across the face, kicked the second back into the break, and drove his shoulder into a third before it could reach Lysette. She swung a broken tent pole into another Husk's knee and brought it down.
-
-A fourth grabbed Eden's coat. He twisted free, slashed its wrist, and stomped its chest until it stopped moving.
-
-Another Husk leaped from the broken edge of the pit. Eden caught it in mid-air with his blade and threw the weight aside. The Husk hit the dirt and scrambled up again. Rowan finished it with a shield slam.
-
-A soldier fell to Eden's left. A Husk climbed over him. Eden jumped in, hacked the Husk across the shoulder, pulled the soldier back by his belt, and blocked the next claw with his blade. Lysette drove her tent pole into the Husk's throat and shoved it into the pit.
-
-Rowan held the right side with his shield, battering Husks away from the medical lane. He slammed one Husk into a post, punched another with the rim of **[Sunward]**, and drove both back with his shoulder.
-
-A Husk got under his guard and raked his arm. Rowan grunted, knocked it away, and smashed his shield into its face.
+The man went down. Eden stepped over him.
 
 "There are too many!" he shouted.
 
-"Then hold the line!" Eden said.
+"Then hold the line!" Eden said. He did not look round. He could hear the teachers now, calling to the boys, their voices high and frightened. Behind them, from somewhere near the water barrels, another voice rose calm and steady above the screaming.
 
-Strent's voice floated from somewhere behind the water barrels, calm as tea. "Teachers, keep the boys moving. No running. Running makes panic."
+"Teachers, keep the boys moving. No running. Running makes panic."
 
-He stepped over a fallen bucket without looking at it and pointed two more boys toward the wall.
+Rowan came in beside him with the shield. The two of them moved together without speaking, the way they had on the cistern steps. Rowan struck the nearest burnt-coat man across the knees with the shield's rim. The man folded. Rowan stepped over him, pulled a cadet to his feet, and pushed the boy toward the barrels. He turned, struck a second man in the throat with the shield's edge, and dropped to one knee.
 
-A burning tent collapsed behind him. Strent did not even turn.
+Felix fired from the top of the rise, and fired again, and then pulled back behind the sandbags to reload. He ducked a thrown stone, caught his breath, and slid back into place. He did not look pleased. He did not look anything at all except tired.
 
-A teacher near him sobbed. Strent patted his shoulder.
+Eden turned, and saw him standing by the barrels with his list in one hand and a cadet's collar in the other. He held the boy up on his toes and talked to him as gently as a father to a child. He did not raise his voice once. He did not look at the gray arms that were climbing over the barrels behind him.
 
 "Breathe," Strent told him. "Panic makes poor choices."
 
-He sounded kind. He sounded like he had done this before.
+The boy breathed. He did not stop shaking.
 
-Harrow's gray arm came down again. This time it caught a burning tent pole and hurled it into the circle. Fire scattered across the stones. Soldiers broke and scrambled back.
+Eden turned back to the fight. The smoke had got into his eyes, and he blinked it away. Somewhere beyond the fire, a bell began to ring, slow and uneven, as though someone were ringing it with a broken hand. He struck a burnt-coat man on the wrist, knocked the knife from his hand, and kicked it into the crack. The burnt-coat men were coming up over the lip of the crack in a steady stream now. The snow at the edge of the lane had turned gray and slippery under their boots. He swung the lance in a wide arc, cut through a man's belt, and drove him back toward the crack.
 
-Eden threw an arm up against the heat and dragged Lysette with him. A burning strip of canvas hit the ground where she had been standing.
+* * *
 
-A conscript boy stumbled in the gap.
+Harrow was at the back of the crack, where the ground dropped away into darkness. Eden could see the swollen arm from the slope. It was not healthy. The skin on it had split in two places. Something gray and wet was oozing out of the seams, dripping onto the snow in slow drops. He had pushed through his own men to get there, shoving them aside with his good arm. Now he stood very still at the edge, breathing slowly, the way a man breathes before he lifts something heavy.
 
-He tried to get up. His boot slipped in gray dust.
-
-Eden lunged for him.
-
-Harrow was faster.
-
-The swollen gray hand seized the boy by the collar and yanked him back against Harrow's chest. Harrow's human hand brought a knife up under the boy's throat.
-
-The circle froze.
-
-For one awful second, no one even breathed.
-
-No one moved. Even the Husks seemed to pause around Harrow, waiting for the next order or the next smell of fear.
-
-Eden stopped with his blade low and the fire at his back. He could see the boy's eyes. He could see the knife.
-
-Harrow's smile widened, gray creeping into the corner of his eye. The knife pressed closer to the boy's throat. A thin line of blood ran down the skin.
+He had a boy in front of him. It was a conscript, thin and pale and about sixteen, and Harrow had one gray hand clamped on his collar and the other hand, the swollen one, resting on his shoulder. The fingers were curled round the boy's throat. They were not quite touching the skin.
 
 "Now," Harrow said, breathing hard, his gray fingers tightening around the boy's collar, "which one of you is going to be stupid first?"
+
+The whole squad froze.
+
+Felix had his rifle up, and he had already thrown the bolt back twice in his head. He did not fire. Rowan stood with the shield raised, his face like stone. Lysette had her pencil poised above her register, and her hand was shaking so badly that the point skipped across the paper.
+
+"Let him go," said Eden.
+
+Harrow looked at him, and smiled.
+
+"You are Wren," he said. "Yes. You are the one they are looking for in the cellars. I can hear them all the way up here."
+
+Eden said nothing. He was watching the swollen arm. The fingers were moving, very slightly, as if they were thinking.
+
+"Put down the lance, Wren," said Harrow pleasantly, "and I will let this one go. You have my word, which is worth a great deal less than yours, I expect."
+
+The arm twitched. The gray fingers tightened on the conscript's throat. Eden saw the boy's knees buckle. He saw Felix's rifle shift, and he saw Rowan's shield dip, and he saw Lysette lift her head from the register with her eyes wide and dark.
+
+The boy gasped.
+
+"Eden," said Lysette, very quietly, from the rise. "Look at the arm. It is swelling."
+
+It was. The swollen flesh was rising like dough, and the seams in the burnt coat were beginning to split, one after another.
+
+Eden lowered the lance a fraction.
+
+Harrow's smile grew wider. "There," he said. "Good boy."
+
+Then the ground under the crack moved again. Somewhere far below, a child began to cry for help, and every head in the lane turned toward the sound at once.

@@ -24,9 +24,8 @@ Thu 5 Nov, the lower lake at the boathouse. The Committee tests the lantern wire
 hook: threat | open: who the gray-coat worker is; why the boat-store has a new lock | debts: gray dust (ch 3, 22) | knows: Lysette knows Recall Step; Felix and Rowan saw the lantern fall; the Committee will call it a wire fault | first-use: Recall Step (Lysette's footprint power)
 
 ## Ch 6 - Wrong Column
-
-Fri 6 Nov PR 112. In the Committee room, Okoru assigns five-student lake-run squads and leaves a sixth desk empty; Lysette is assigned to supervise Eden's squad four (Eden, Lysette, Rowan, Clara, Felix). While checking slips, Eden finds lantern nine's slip for Rowan carries a dead master Hemsley's stamp, and the wire requisition uses the same dead name. Lysette secures the papers. In the chapel corridor, Rowan notices a fresco of a lost royal house that resembles him while Oris warms on his wrist; a dry flower lifts near Clara as Mora taps. Eden plans to stay close to Rowan and watch the wire.
-hook: reversal | open: dead-master stamp/requisition tied to Rowan's lantern nine; chapel fresco and flower-revive plants | debts: wire requisition signed by dead master (plant), Rowan lantern nine target | knows: Eden/Lysette/Felix/Rowan/Clara know dead stamp on lantern nine slip; Eden privately links to Ember card/wire; others unaware of full plot | first-use: Oris/Mora named in scene
+Fri 6 Nov. The Committee room. Okoru forms the lake-run squads: Eden, Lysette (supervising), Rowan, Clara and Felix in squad four; a sixth desk left empty ("the office gave me five names"). Eden checks the slips and finds one with a dead master's stamp (Master Hemsley, died last year) on Rowan's lantern nine, the same name on the wire requisition. Lysette takes both papers. In the chapel corridor Rowan sees a fresco knight that looks like him; Clara's cane and Rowan's band are quiet; a dry flower in a vase lifts toward Clara. Lysette: "You get to be alive. That is better." Eden plans to stay near Rowan and the wire.
+hook: threat | open: who put the dead stamp on lantern nine; the empty sixth desk; the flower near Clara | debts: the dead stamp (ch 17); the empty desk | knows: Lysette and Eden have the dead stamp; Rowan knows he was picked; Felix has heard about the dead master | first-use: Oris (Rowan's gold band), Mora (Clara's cane)
 
 ## Ch 7 - Lucky Draw
 

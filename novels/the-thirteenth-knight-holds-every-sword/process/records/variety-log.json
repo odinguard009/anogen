@@ -583,5 +583,18 @@
       "pacing_shape": "fast dialogue sprint, then one slow paragraph",
       "hook_type": "question left open"
     }
+  },
+  {
+    "chapter": 96,
+    "picks": {
+      "opening_type": "a flat factual thought of the point-of-view character",
+      "scene_shape": "escape or pursuit",
+      "tension_type": "resource shortage",
+      "emotional_tone": "a loud character caught quiet and off-key",
+      "comic_device": "the straight man loses his composure once",
+      "conflict_type": "ambush",
+      "pacing_shape": "slow build to a sharp spike",
+      "hook_type": "a promise or threat"
+    }
   }
 ]

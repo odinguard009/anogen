@@ -74,3 +74,46 @@ P22. PILLAR/GENERAL SCHEDULE (resolved 2026-12-06). All 12 Pillars and Eden's ge
 - P-A5-4 Police officer's ring: a copied Crown Register seal, not the Tailor's gray circle (ch 225). Decided.
 - Ishani's knowledge (ch 109, 110, 115): she is Niveth's host and sees what gods see; a hint only, no identity. Decided.
 - Ch 133 "mother in no register": a hint toward S1 by a foreign envoy, allowed. Decided.
+
+## Readability study 2026-12-10: why the novel is hard to read (owner: "something is wrong, I cannot say what")
+Compared: ch 1-50 of this novel against ch 1-50 of two owner-supplied references, *The Academy's Weapon Replicator* (AWR) and *Holy Emperor's Grandson is a Necromancer* (HEG, already named in the style pack as the pace and clarity reference). Patterns only (E8); no source text is copied into this novel. Not done: the full `ingest.py` chunk-by-chunk coverage (about 350 chunks); this study measured ch 1-50 of each with a script and read sample scenes (prologue, ch 1 and one middle chapter of each). The numbers are proxies; the owner's reading of a pilot chapter is the real test.
+
+### What the numbers say (ch 1-50 of each)
+| measure | AWR | HEG | this novel |
+|---|---|---|---|
+| Flesch reading ease (higher = easier words) | 75 | 73 | 92 |
+| sentence average, words | 8.5 | 11.2 | 6.6 |
+| sentences of 1-3 words | 20% | 15% | 24% |
+| paragraphs of 6 words or fewer | 35% | 21% | 43% (ch 21-30: 52%) |
+| runs of 4+ tiny paragraphs per chapter | 1.1 | 0.1 | 5.3 |
+| "but" per 1000 words | 4.5 | 3.3 | 0.6 |
+| "so" per 1000 words | 1.9 | 3.3 | 0.4 |
+| narrator questions per 1000 words | 4.0 | 5.4 | 0.1 |
+| narrator exclamations per 1000 words | 1.5 | 4.1 | 0.0 |
+| hero's thoughts/plans in narration | constant (first person) | constant (first person) | almost none |
+| negations ("did not", "not") per 1000 words | 6.3 | 1.5 | 9.2 |
+| "Not X." fragments per 1000 words | 0.1 | 0.0 | 1.4 |
+| "He/She/Eden did not ..." per 1000 words | 0.0 | 0.0 | 2.2 |
+| paperwork words (stamp, form, file, seal, register, signature, copy, report, clerk ...) per 1000 words | 0.8 | 1.0 | 9.3 |
+| dialogue share of words | 18% | 17% | 12% |
+
+### Diagnosis: easy words, hard reading
+1. NO INNER VOICE. Both references let the reader ride inside the hero's head: what he thinks, wants, plans, suspects and finds funny, every few lines. Here the style pack (section 1) forbids narrating Eden's feelings and allows one short narrator remark; the result is a camera with no guide. The reader sees actions and must guess the meaning. This is the main cause. (A flat hero is canon; a flat hero can still THINK on the page: dry, short, practical thoughts.)
+2. NO GLUE BETWEEN FACTS. The words are easier than in both references, but "but", "so" and "because" are 5-8 times rarer and sentences are chopped into fragments and one-line paragraphs. The reader has to rebuild cause and effect alone. The style pack asks for 6-12-word sentences and 15-20-word paragraphs; the chapters undershoot their own rule (6.6 and 10.7), so this is mostly a writing habit, pushed by "one reaction = one paragraph", "short ones for impact" and the battle check (action sentences average 14 words or fewer).
+3. NARRATING WHAT DOES NOT HAPPEN. "He did not answer." "Nobody moved." "Not a ripple. A pressure." These lines are 2-14 times more frequent than in the references. Each one is a beat where nothing changes.
+4. A PAPERWORK PLOT. Conflicts are carried by stamps, signatures, forms, registers and copies (9 times the references' rate). A reader cannot see or feel a signature; the references put conflict in a person doing something to another person.
+5. TOO MANY OPEN QUESTIONS, NO STATED WANT. By ch 20 the reader holds about a dozen mysteries at once (wire, lock, gray dust, lantern nine, folded slip, Piers, copied seal, dead master's stamp, Committee copy, feather, Strent, Ball plan) plus the long threads. The references keep one clear premise and one goal on the page (survive, win, protect) and solve one small problem at a time.
+6. THE WINS ARE HIDDEN. Eden must hide his power, so his victories happen off-stage or in smoke and the narration stays coy ("Eden knew it from his orders"). Canon only forbids CHARACTERS from knowing (knowledge.md: "Eden alone may think about the Vigil and the Argentine line"). The reader may be inside the secret, as in AWR, where the hero explains his scheme to the reader while the others are fooled. That is the fun the references give and this novel withholds.
+7. RULES WRITE THE SENTENCES. 42 writing rules, a 296-line world lock and about 15 gate checks reward defensive sentences: "Eden knew X from Y" first-mention formulas (pushed by intro_check's name cue), scene-setting openers, and "because" reason-lines (including the assistant's own audit patches of 2026-12-09). Each satisfies a check; together they read like a report.
+
+### Permanent fix plan (each step waits for the owner's plain-words order where it touches locked files or canon)
+P13. HOLD NEW CHAPTERS until this is decided. Chapters written now repeat the problem and will need rewriting. Recommendation: yes (hold ch 51+, the prompt for the other AI is updated after the decision).
+P14. VOICE (style pack section 1, locked; needs the owner's order). Replace "His feelings are never narrated" with: Eden's THOUGHTS are on the page in close third person, deadpan and practical (what he notices, what he wants, what he plans, a dry joke), in short plain sentences; his emotions stay understated (he names a fact, not a feeling). Narrator remarks: allowed whenever they help the reader, not "one". Option A (recommended): deadpan close third, no change of person, canon kept. Option B: first person like both references (bigger effect, but a full rewrite of every chapter and every rule that says "close third").
+P15. RHYTHM (style pack section 2 and writer-guide, locked). Keep short paragraphs but join cause and effect: target sentence average 9-12, tiny paragraphs at most 30%, at most one run of 4+ tiny paragraphs per chapter, "Not X." near zero, negation lines only when the absence matters. Raise the battle mean to 16. Add: "Link facts with but, so, because, then when one causes the other."
+P16. A VOICE CHECK (new tool, WARN only, never a fix-by-script): reports sentence mean, tiny-paragraph share and runs, negation rate, "Not X." count, connective rate, inner-thought lines, paperwork-word rate, against the bands above. Warnings guide the hand rewrite; they are not targets to game (lesson of the orb).
+P17. PAPERWORK RULE (writing standard, new rule): a document may start a scene but never carry it; the conflict goes to a person who acts. At most about 3 paperwork words per 1000. Procedures shown once, then summed up in one line.
+P18. ONE WANT, FEW QUESTIONS (planner rule + outline check): every chapter states Eden's want in its first 300 words in his own thought; at most 3 open mysteries active in an arc at one time; each chapter closes one small question. Arc 1 already has the threads; the rewrite merges small clues (wire, lock, slip, stamp, copy) into fewer, bigger ones.
+P19. READER INSIDE THE SECRET (owner decision): from ch 1 the reader knows what Eden is (Vigil, heir) through his own thoughts; characters still do not. Each fight shows one clear win the reader enjoys while the others misread it.
+P20. RULE DIET: relax intro_check's name cue (a new name may be met in action or dialogue without "knew ... from"); soften the scene-setting rule to "the reader knows when and who by the end of the first paragraph"; merge writing-standard section I into one short "reader first" list; and undo the 2026-12-09 reason-lines that read as reports during the rewrite.
+P21. PILOT, THEN REWRITE. Rewrite one middle chapter (proposal: ch 17 or ch 23, both paperwork-heavy and choppy) under P14-P20 and give the owner the before and after. Only after his approval: rewrite ch 1-50 in order (docs/rewrite-runbook.md), rebuild the EPUBs, re-release.
+P22. CHAPTER LENGTH (E4, the owner's rule): the 2000-word floor pushes filler beats (silence lines, restated facts). Option: lower the floor to 1500 (HEG averages about 1900, AWR about 1050) or keep it and fill with inner voice instead of silence. Recommendation: 1600-2500.

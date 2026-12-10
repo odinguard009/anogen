@@ -2,10 +2,10 @@
 
 The records room smelled of old paper and lamp oil on Thursday morning.
 
-It was the twenty-sixth of November.
-Eden stood by the wall while Ysolde laid the copied stamp on the table under a lamp. He kept his hands still.
+It was the twenty-sixth of November. Eden stood by the wall while Ysolde laid the copied stamp on the table under a lamp.
 
-Lysette Hollen sat across from her with the Crown Register, the record book of official passes, open.
+Lysette Hollen sat across from her with the Crown Register open. The Crown Register was the record book of official passes, and it looked heavy enough to hurt someone.
+
 A police clerk hovered near the door with a box of pass cards.
 
 No one else had been let in. The clerk had locked the side door after them.
@@ -14,467 +14,360 @@ Ysolde turned the stamp with the tip of her pen.
 
 The metal was dull. The edges were clean. Too clean for something that should have spent a year in a desk drawer.
 
-Eden leaned in a little. He could see the nick on the left edge, the same kind of flaw that made a mark easy to know.
+Eden leaned in a little. He could see the nick on the left edge.
 
-Easy to copy too, if someone had the right tool.
+The same nick. Easy to know.
 
-"Again," Ysolde said.
+Easy to copy too, if someone had the right tool and bad intentions.
 
-The clerk swallowed and handed Lysette another pass card.
+"Again," Ysolde said. The clerk swallowed and handed Lysette another pass card.
 
-Lysette checked the number.
-Then the name.
-Then the stamp mark pressed into the corner.
+Lysette checked the number. Then the name. Then the stamp mark pressed into the corner.
 
-"No," she said.
-The clerk handed over another. "No."
-Another.
+"No," she said. The clerk handed over another.
+
+"No." Another.
 
 The box was old and the cards inside had softened at the corners. Some names had been crossed out and written again. Some stamps had faded to pale rings.
 
-Lysette did not rush.
+Lysette did not rush. She held each one flat. She looked. She passed it on.
 
-She held each one flat.
-She looked.
-She passed it on.
+Eden had seen her do the same thing with exam papers and patrol lists.
 
-Eden had seen her do the same thing with exam papers and patrol lists. It was the same skill. Quiet attention. No drama.
+It was the same skill. Quiet attention. No drama.
 
 The room stayed still around it. Even the clerk stopped moving his feet.
 
 Ysolde watched in silence, hands flat on the table.
 
-Eden watched the clerk's hands.
-They were shaking now, just a little.
+Eden watched the clerk's hands. They were shaking now, just a little.
+
 He was afraid of being blamed for paper.
 
-That was how paper worked.
-
-It made honest people nervous and dishonest people calm.
-
-The clerk wiped his palm on his coat and reached for the next card.
-
-Lysette checked it without hurry.
-She was good at this. Better than good. She made the room slow down around her.
+That was how paper worked. It made honest people nervous and dishonest people calm.
 
 Lysette rubbed her thumb over the next mark and stopped.
 
-"Here," she said.
+"Here," she said. Ysolde leaned in.
 
-Ysolde leaned in.
+Lysette turned the card so Eden could see. A sergeant's pass. Transferred last spring.
 
-Lysette turned the card so Eden could see.
+Valid in the Crown Register. The stamp in the corner matched.
 
-A sergeant's pass.
-Transferred last spring.
-Valid in the Crown Register.
-
-The stamp in the corner matched.
-
-Not close.
-
-Matched.
-
-Ysolde's face did not change.
-
-"Name," she said.
+Not close. Matched. Ysolde's face did not change. "Name," she said.
 
 Lysette read it.
 
 "Sergeant Hobb Renner," she said. "Transferred from the south road post to academy grounds last spring."
 
-The clerk blinked.
+The clerk blinked. "Renner's pass is good," he said. "It came through proper."
 
-"Renner's pass is good," he said. "It came through proper."
+"I'm sure it did," Ysolde said. The words were mild.
 
-"I'm sure it did," Ysolde said.
+They did not make the room warmer.
 
-She said it without comfort.
+Ysolde pulled a plain folder from the drawer. She slid the copied stamp into a cloth sleeve, then into the folder.
 
-A proper pass could still be in the wrong hands.
-A proper pass could still be used to move a boy south in the dark.
-
-Eden looked at the stamped mark again.
-
-A good copy was worse than a bad one. A bad one got caught. A good one moved through doors and nobody looked twice at all.
-
-She took the copied stamp from the table and held it beside the mark on the card.
-
-The same lines.
-The same broken nick at the left edge.
-
-Eden felt the room go colder.
-
-A copied stamp was bad.
-
-A copied stamp that matched a live pass was worse.
-
-It meant the road from paper to door was still open.
-
-Ysolde picked up the pass card and held it to the light.
-
-The mark did not change.
-
-"Who signed the transfer?" Ysolde asked.
-
-The clerk fumbled through the box.
-
-He found the sheet.
-
-"Office of grounds," he said. "Vice-headmaster sign. Police counter-sign."
-
-Lysette's pen stopped.
-
-Eden saw it.
-
-Ysolde did not look at her.
-
-"File this under seal," Ysolde said.
-
-She slid the copied stamp into an evidence sleeve.
-Then into a file.
-Then into the drawer with the other sealed things.
+She took out a form. Eden saw the heading before she folded it down.
 
 Form 13-B.
 
-The clerk stared.
+Ysolde wrote the number, the date, and Renner's name. Her hand was neat and quick.
 
-"That goes to—"
+"Sealed," she said. The clerk brought the wax.
 
-"It goes where I put it," Ysolde said.
+Ysolde pressed the seal herself. The red wax took the mark with a soft sound.
 
-The clerk shut his mouth.
+She did not hand the folder back.
 
-Lysette closed the register.
+She put it in the locked drawer at her elbow.
 
-"I need to check one thing," she said.
+A copied stamp under Form 13-B seal. Safe. Also hidden.
 
-Ysolde looked at her.
+Eden knew the difference. Safe meant you could find it later.
 
-Lysette held her gaze.
+Hidden meant someone else decided when later was. Eden watched the drawer close. That was good.
 
-"Alone," Lysette said.
+That was also how things vanished. "Do we bring Renner in?" the clerk asked.
 
-Ysolde waited one breath.
+Ysolde looked at him. "Not yet," she said. The clerk's mouth opened. Ysolde's look closed it.
 
-Then she nodded.
+"He is transferred, active, and carrying a valid pass," she said. "If we pull him wrong, we teach him where to look."
 
-"Ten minutes," she said.
+The clerk nodded too fast. Eden stayed quiet.
 
-Lysette took the register and left.
+She was right. A bad move would make the man run.
 
-She walked fast, like she did when she did not want anyone to ask what she was thinking. Eden watched her go and knew better than to follow. The register was heavier in her arms than paper should have been, and he understood why she held it so tight to her chest.
+A bad move would also make the paper cleaner.
 
-The door closed behind her.
+He had seen that before. Lysette looked at the sealed drawer.
 
-Eden stayed with Ysolde and the silent clerk.
+"At least it's filed," she said. Ysolde's eyes stayed on the drawer.
 
-The lamp hummed over the table.
+"Filed is not found," she said. Eden almost smiled.
 
-Ysolde looked at the transfer sheet again.
+That was the truest thing in the room.
 
-"Renner," she said.
+He looked at Renner's name on the copy sheet.
 
-The clerk nodded.
+A sergeant transferred last spring. A valid pass.
 
-"Transferred last spring," he said. "Never any trouble."
+A copied stamp. A clean trail into the school.
 
-Never any trouble.
+It was all too neat. Neat meant someone had time.
 
-Eden looked at the table.
+Time meant planning. And planning meant more than one hand.
 
-The copied stamp sat in its sleeve.
-The pass card sat beside it.
-Two clean things that should not have fit together.
+Men with bad paper did not panic when you shouted.
 
-Trouble did not always come with noise.
-Sometimes it came with a valid pass and a neat stamp.
+They panicked when you looked in the right drawer.
 
-Ysolde tapped the stamp mark on the card.
+Ysolde knew that too. That was why she moved slowly.
 
-"Who stamped this pass?" she asked.
-
-The clerk looked relieved to have a normal question.
-"Master Tennick," he said. "He did south-road passes for years."
-Ysolde's pen paused. Eden looked up.
-
-"Where is Master Tennick now?" Ysolde asked.
-
-The clerk frowned.
-"Dead," he said. "Last year. Winter fever."
-The words sat on the table. Dead last year.
-
-Eden looked at the mark on the card again.
-
-The broken nick at the edge.
-The same nick.
-
-Ysolde's voice stayed flat.
-
-"You're sure," she said.
-The clerk nodded, confused now. "Yes," he said. "Everyone knows. His boy took over the desk."
-Ysolde closed the file. "Thank you," she said.
-It sounded like dismissal. The clerk gathered his box and left quickly.
-
-When the door shut, the room felt too quiet.
-
-Eden said it first.
-
-"Dead man," he said.
-
-Ysolde looked at the drawer where the file sat.
-
-"A dead Master Tennick's stamp," she said.
-
-She did not say impossible.
-
-She did not need to.
-
-The stamp had been in the room. The nick had matched. The dead did not stamp passes.
-
-Someone had.
-
-That meant the copy was not old. It meant someone still had the old mark and knew how to use it.
-A dead hand on live paper.
-
-Eden looked at his own hands on the table edge.
-
-He thought of Piers Lund's name written clean in the register.
-He thought of the south gate.
-He thought of a truck with a copied seal and no boy inside.
-
-Paper moved before people did.
-
-He looked up.
-
-"Can we pull Renner in?" he asked.
-
-Ysolde shook her head once.
-
-"Not on this alone," she said. "A copied stamp and a dead Master Tennick are not a rope. Not yet."
-
-Eden knew she was right.
-
-He hated that she was right.
+Slow was not soft. Slow was careful.
 
 * * *
 
-Lysette found Eden in the stair hall ten minutes later.
+Pass checks had started at every hall door since the closure order.
 
-She had the register hugged to her chest again.
-Her face was composed.
+Eden and Lysette came out of the records room into noise.
 
-Her eyes were not.
+Two sergeants had stopped a line of students by the stair.
 
-"Walk," she said.
+Bags open. Coats turned out. Passes held up.
 
-Eden walked.
+Felix stood between the two sergeants with his arms half raised and his bag open on the floor.
 
-They went down one flight and stopped by the narrow window above the courtyard.
-
-Students crossed below with books and coats and ordinary morning noise.
-
-A shout rose from the hall below.
-
-Eden looked down.
-
-Pass checks had started at every hall door since the closure order. Felix stood between two sergeants with his arms half raised and his bag open on the floor.
+He looked offended by the world.
 
 "I had it," Felix was saying. "I had it this morning. It was in my pocket. It has legs."
 
-One sergeant held Felix's coat.
-The other searched the bag.
+One sergeant held Felix's coat. The other searched the bag.
 
-"No pass," the first sergeant said.
+Books. A spoon. Three crumbs. A wrapped bun.
 
-"It has to be there," Felix said. "Check the bread."
+No pass. Felix saw Eden and Lysette at the top step.
 
-The second sergeant pulled out a bun.
+He looked at them like they were a rescue party.
 
-He looked at it.
+"Eden," he called. "Tell them I exist."
 
-He looked at Felix.
+One sergeant looked up. "Name?" he asked.
 
-"No pass in the bread," he said.
+"Felix Holt," Felix said. "Year 6. Alive. Hungry. Innocent."
 
-"That was my last hope," Felix said.
+The sergeant did not smile. "Pass?" Felix patted his coat. Then his trousers.
 
-Lysette watched from above, unimpressed.
+Then his coat again.
 
-Eden felt something in his chest loosen for one breath.
+Then the air around him, as if the pass might be hiding there.
 
-Felix saw them at the window and waved with both hands.
+Eden came down the steps. "Check his collar," Eden said.
 
-The sergeant caught one arm and lowered it again.
+Felix froze. "My collar?"
 
-"Found it!" Felix shouted.
+"You hide food there," Eden said. "That's different."
 
-Both sergeants looked at him.
+"Is it?"
 
-Felix pulled a folded pass from inside his collar.
+Felix reached into his collar with two fingers and pulled out a folded pass.
 
-The first sergeant took it, checked it, and handed it back without a word.
+He stared at it. The sergeant stared at it.
 
-Felix saluted with the pass.
+Eden stared at the ceiling. Felix held the pass up with both hands.
 
-The sergeant did not salute back. Lysette closed her eyes for one second.
+"Found it!" he said. The sergeant took it, checked it, and handed it back.
 
-Lysette opened the register just enough for herself.
+Felix saluted with the pass. The sergeant looked tired.
+
+"Move along," he said. Felix grabbed his bag and fell into step beside Eden.
+
+"That was humiliating," Felix said. "You saluted him," Eden said.
+
+"I panicked." "You found it in your collar."
+
+"I was keeping it safe." "From yourself?"
+
+Felix thought about that. "Maybe," he said.
+
+He brushed crumbs off his coat like a man restoring his honor.
+
+It did not work. The crumbs won.
+
+He picked up the spoon from the floor and put it in his bag with great care.
+
+"Why do you have a spoon?" Eden asked.
+
+Felix looked offended. "Why don't you?" he said. Eden decided not to answer that.
+
+Lysette walked ahead of them, register folder under her arm, and did not look back.
+
+But Eden saw her shoulder shake once. Just once. Then she was all business again.
+
+* * *
+
+Lysette did not go to class. She went to the east archive room and shut the door.
+
+Eden waited in the hall because she had told him to wait.
+
+He waited badly.
+
+The hall was cold. The bench was hard. Every footstep sounded like trouble.
+
+A clerk passed with a stack of folders and gave him a look.
+
+Eden gave him nothing back.
+
+A pair of first-years ran past, got shouted at, and ran slower.
+
+The hall kept being a hall. That was the strange part.
+
+You could find a dead man's stamp in a file and the world still made you wait on a bench.
+
+He counted floor stones until he lost count.
+
+He counted again. After an hour Lysette opened the door.
+
+"Come in," she said. He went in.
+
+The archive room was narrow and full of shelves. Lysette had the Crown Register open on the desk and a strip of paper beside it.
+
+She looked like she had been angry for a long time and had made it neat.
 
 "I checked the leave entries," she said.
 
-Eden waited.
+Eden looked at the page. "Piers Lund," he said.
 
-"Piers Lund," she said. "Family leave. Approved. Route note attached."
+Lysette nodded. "Family leave," she said. "Approved. Route note attached. All very clean."
 
-She looked at him.
+Eden felt his stomach go tight. "Clean is bad," he said.
 
-"The register says leave," she said.
-The words were clean.
-She shut the register.
-"And I do not believe it," she said.
+"Yes." Lysette tapped the line with her finger.
 
-Eden breathed out slowly.
+"The register says leave," she said. She looked up at him.
 
-He had needed to hear someone say it.
+"I don't believe it." The words were plain.
 
-"Good," he said.
-Lysette gave him a tired look. "Do not say good like Ysolde," she said.
-Eden almost looked away. "Sorry," he said.
+No drama. No shake.
 
-She held the register tighter.
+That made them worse. Eden looked at the entry.
 
-"A dead Master Tennick stamped a live pass," she said. "A missing boy has a neat leave line. The road has his name and no boy."
+Piers Lund. A neat line. A neat reason. A neat lie.
 
-She said it like she was counting stones.
+"Who approved it?" he asked. Lysette turned the register so he could see the lower corner.
 
-"That's not leave," she said.
+A stamp. Not Renner's stamp. Another one. The approving master's mark.
 
-"No," Eden said.
+Eden leaned closer. The name under the stamp was faded, but he could read it.
 
-Lysette nodded once.
+Master Tennick. Lysette's voice was quiet.
 
-She looked down at the students crossing the yard.
+"Master Tennick died last year," she said.
 
-"I wanted the paper to be right," she said.
+He looked at the stamp again. The wax image was clean.
 
-Eden knew what she meant.
+The lines were sharp. A dead man did not stamp passes.
 
-If the paper was right, then the world still made sense.
-If the paper was right, Piers Lund was on leave and some family had taken him home.
+A dead man's stamp could still be used. That was the whole problem.
 
-The paper was neat.
+Someone had taken a dead man's mark and put it on a living lie.
 
-The paper was wrong.
+Eden looked at the date on the leave line.
 
-"I know," Eden said.
+Recent. Clean. Approved by a ghost. The room felt colder.
 
-Lysette's mouth tightened.
+Eden looked at the stamp again. A dead man's mark.
 
-"Do not be kind about it," she said.
+On a live pass. On a missing boy's leave line.
 
-"I'm not," he said.
+"Then who stamped it?" he asked. Lysette closed the register.
 
-She breathed out through her nose.
+"That's the question," she said.
 
-"Good," she said.
+* * *
 
-Then she looked past him.
+They left the archive room with the question still between them.
 
-Her face changed.
+The stair hall was full of students changing classes. Bags, voices, shoes on stone.
 
-Eden turned.
+Eden kept close to the wall. Lysette kept the register tight against her side.
 
-Valerius was coming up the stair toward the records room.
+A group of upper-year boys came down from the west stair.
 
-Two guards followed him at a distance.
-He carried no papers this time.
-Only his coat and the sword at his side.
+Guards behind them. Dark coats. Royal seal. Valerius in the middle.
 
-He saw Eden.
+Eden looked down. He meant to let them pass.
 
-He stopped on the step above.
+Valerius stopped.
 
-Lysette went still.
+The hall noise went on around them, but the space where they stood went thin.
 
-Valerius looked at her.
+"Miss Hollen," Valerius said. Lysette bowed her head.
 
-"Miss Hollen," he said.
+"Your Highness." Valerius's eyes moved to the register in her arms.
 
-Lysette bowed her head. "Your Highness."
+Then to Eden. The stair hall suddenly felt narrow.
 
-Valerius's eyes moved to the register in her arms.
-
-Then to Eden.
-
-The stair hall suddenly felt narrow.
-
-Valerius stepped down one step.
-
-He passed close enough for Eden to smell rain on his coat.
+Valerius stepped down one step. He passed close enough that Eden could smell rain on his coat.
 
 "My father knows who you are," Valerius said.
 
-Eden's hands went cold.
+Eden's hands went cold. He kept his face still.
 
-Valerius kept walking.
+He did not ask what that meant.
 
-"So do I," he said.
+He did not dare. The words were already too much.
 
-His boots went on up the stair.
+If he asked, he would make them bigger.
 
-The guards followed.
+And he was tired of making bad things bigger.
 
-The sound faded.
+Valerius kept walking. "So do I," he said. His boots went on up the stair.
 
-Lysette stared after him.
+The guards followed. The sound faded.
 
-Eden could not move.
+Lysette stared after him. Eden could not move for one breath.
 
-The window light lay on the stone floor. The students below laughed at something. The world kept going on anyway.
+The window light lay on the stone floor. Students below laughed at something. The world kept going.
 
-Lysette looked at Eden.
+Lysette looked at Eden. "What was that?" she asked.
 
-"What was that?" she asked.
+Eden swallowed. He had no answer he could give her.
 
-Eden swallowed.
+"I don't know," he said. It was true.
 
-He did not have an answer he could give.
-
-"I don't know," he said. It was true. And it was not enough.
-
-Lysette did not look away.
+It was not enough. Lysette did not look away.
 
 "He looked at you like a file he had already read," she said.
 
 Eden kept his face still. That was too close.
 
-Below them, Felix got his bag back from the sergeants and bowed like a stage fool.
+Below them, Felix got his bag back from a sergeant and bowed like a stage fool.
 
-One sergeant pointed him down the hall.
+The sergeant pointed him down the hall.
 
-Felix bowed again.
+Felix bowed again. Lysette looked back at the stairs where Valerius had gone.
 
-Lysette shut the register.
-"Dead stamp. Live pass. Wrong leave," she said.
-She made each one a stone.
-"And now that," she added.
+"Dead stamp," she said. "Live pass. Wrong leave."
 
-Eden looked at the empty stair.
-Valerius's words stayed where he had left them.
+She made each one a stone. "And now that."
+
+Eden looked at the empty stair. The prince's words stayed where he had left them.
+
 My father knows who you are. So do I.
 
-Eden felt the cold settle deeper.
-"Go to class," Lysette said.
-It sounded like mercy and an order at the same time.
+Eden felt the cold settle deeper. The register said leave.
 
-Eden nodded.
+The stamp said a dead master. The prince said he knew.
 
-He did not move yet.
-The register said leave. The stamp said dead. The prince said he knew.
+Eden did not know which one scared him most.
 
-Eden stood in the window light and felt all three truths press on the same bruise.
+He looked at Lysette. "The pass was approved," he said.
 
-None of them gave him a clean place to step next.
+"Yes." "By a master who died last year."
 
-So he stood there one breath longer, then made himself move down the hall.
+Lysette held his eyes. "Yes," she said.
+
+The hall noise moved around them. Eden's voice came out low.
+
+"Then who stamped it?" 

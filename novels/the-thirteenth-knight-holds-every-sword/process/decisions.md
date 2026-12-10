@@ -758,3 +758,6 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 ## 2026-12-09 - Ch 3 mana orb cut; subtraction pass over ch 1-50
 - The orb in the exchange had no job (Eden already knew the Veil by its hands). Cut from ch 3; the "faint fourth tone" hint is dropped from ch 3 (bible/characters.md, outline arc-1, knowledge, summaries updated). Plant it again only in a scene where an orb is already needed.
 - Ch 1-50 are re-read with the subtraction test (rules 40-42): decoration persons and objects are cut, patches that only added a reason with a new object are undone. Results in process/records/plot-audit.md section K.
+
+## 2026-12-10 - HOLD after ch 96 (owner order)
+- Owner: "Ya, pasang HOLD". The running batch (target 200, started at ch 51) is stopped at ch 96 and HOLD is set. Reason: the readability study (input/proposals.md P13-P24) shows the voice, the rhythm and the paperwork-driven outline must be fixed, and a pilot chapter approved, before more chapters are written. Only the owner clears the HOLD.

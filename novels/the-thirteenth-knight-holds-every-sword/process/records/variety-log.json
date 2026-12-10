@@ -427,5 +427,18 @@
       "pacing_shape": "steady climb ending on a drop",
       "hook_type": "an action shown with no explanation"
     }
+  },
+  {
+    "chapter": 84,
+    "picks": {
+      "opening_type": "concrete setting detail",
+      "scene_shape": "journey with one hard interruption",
+      "tension_type": "outmatched opponent",
+      "emotional_tone": "restrained grief",
+      "comic_device": "literal-minded reply",
+      "conflict_type": "ambush",
+      "pacing_shape": "uneven: a racing run-on, then one-line fragments",
+      "hook_type": "reversal of fortune"
+    }
   }
 ]

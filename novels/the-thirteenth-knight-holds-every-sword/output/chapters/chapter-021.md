@@ -1,14 +1,16 @@
 # Chapter 21: Blank Line
 
-The Ball ticket list lay on the Committee desk on Tuesday morning.
+The Ball ticket list lay on the committee desk on Tuesday morning.
 
-It was the eighth of December, and the office was colder than the hall outside. Someone had opened the window to clear ink smell and forgotten to close it. Lysette stood over the desk with a pencil in one hand and the list pinned flat under the other.
+It was the eighth of December, and the office was colder than the hall outside. Someone had opened the window to clear ink smell and forgotten to close it.
 
-Every Committee officer had to name an escort.
+Lysette stood over the desk with a pencil in one hand and the list pinned flat under the other.
 
-That was the line at the top, written in Ysolde's hand.
+Every committee officer had to name an escort. That was the line at the top, written in Ysolde's hand.
 
-Lysette hated that line. Eden could tell by the way she held the pencil, as if it had said something rude to her.
+Lysette hated that line.
+
+Eden could tell by the way she held the pencil, as if it had said something rude to her.
 
 Felix leaned in from the side. "Can I put my cat?"
 
@@ -16,426 +18,300 @@ Felix leaned in from the side. "Can I put my cat?"
 
 "I can get one by the Ball."
 
-"No."
+"No." Felix moved away.
 
-Felix moved away.
+Eden stood by the cabinet with a box of lantern forms. He had come to drop them off.
 
-Eden stood by the cabinet with a box of lantern forms. He had come to drop them off. He should have left when Felix did.
+He should have left when Felix did. He did not.
 
-He did not.
+He told himself it was because Ysolde might want the forms counted.
 
-The office was full of Ball work. Paper lists on the desk. More lists on the chair. Someone had left a box of place cards open, and the names inside sat in neat stacks like small obedient soldiers.
+That was not true. He stayed because Lysette looked like she was trying not to break a pencil in half.
 
-Lysette had been at it since before breakfast. He could tell from the cup at her elbow. It was cold. She had forgotten it the way she forgot food when paper started piling up.
+Also because he knew that look. The look people got when a small thing hit a bruise no one could see.
 
-Lysette read down the list.
+A name on a list. A star beside a name.
 
-Ysolde had written a name already. Two captains had written names. Even the old clerk from records had written his wife and drawn a little star beside it, which Lysette stared at for one full second before pretending she had not seen.
+Small things. Sharp edges.
 
-She came to her own line.
+The office was full of Ball work. Paper lists on the desk. More lists on the chair. A box of place cards sat open, the names inside stacked like small obedient soldiers.
 
-Lysette Hollen.
+Lysette had been at it since before breakfast. The cup at her elbow was cold.
 
-The escort line beside it was blank.
+She had forgotten it the way she forgot food when paper started piling up.
 
-Her pencil hovered.
+Lysette read down the Ball ticket list.
 
-Eden watched the point stop above the paper.
+Ysolde had written a name already. Two captains had written names. Even the old clerk from records had written his wife and drawn a little star beside it.
 
-She wrote one letter.
+Lysette stared at the star for one full second.
 
-E.
+Then she pretended she had not seen it. Eden pretended not to see her pretending.
 
-Then a second.
+The office was full of that kind of work.
 
-D.
+Papers. Names. People acting normal around things that were not normal.
 
-The pencil paused.
+Eden was good at that. He hated that he was good at that.
 
-Eden looked down at the lantern forms in his hands.
+She came to her own line. Lysette Hollen. The escort line beside it was blank. Her pencil hovered.
 
-He could hear the pencil moving.
+Eden watched the point stop above the paper. She wrote one letter.
 
-Then he heard the small, quick sound of rubbing.
+E. Then a second. D. The pencil paused. Eden looked down at the lantern forms in his hands.
 
-When he looked up, Lysette was bent over the desk. The side of her hand moved hard over the paper. She rubbed until the letters were gone and the page looked rough.
+He could hear the pencil moving. Then he heard the small, quick sound of rubbing.
 
-She sat back.
+When he looked up, Lysette was bent over the desk. The side of her hand moved hard over the paper.
 
-The line was blank again.
+She rubbed until the letters were gone and the page looked rough.
 
-"Lantern register," she said, too quickly.
+She sat back. The line was blank again.
 
-Eden put the box on the desk.
+"Lantern register," she said, too quickly, and tapped the lantern register box.
 
-Lysette opened it, pulled the top sheet free, and read the names in a clipped voice. "North gate. East stair. Atrium crew. Hollen, Lysette, copy check."
+Eden put the box on the desk. Lysette opened it, pulled the top sheet free, and read the names in a clipped voice.
+
+"North gate. East stair. Atrium crew. Hollen, Lysette, copy check."
 
 She said it once, flat, like any other name on any other line.
 
-Then she pushed the sheet aside.
+Then she pushed the sheet aside. Eden waited. Lysette capped her pencil and uncapped it. The blank line stayed blank.
 
-Eden waited.
+Eden could still see where the letters had been.
 
-Lysette capped her pencil and uncapped it.
+A rough patch in the paper. A ghost of a name.
 
-"That is all," she said.
+He looked away first. The door banged open. Seraphine came in with wind in her hair and an escort card between two fingers.
 
-It was not all.
+She looked pleased with herself. That was never safe.
 
-Before Eden could answer, the office door opened and Seraphine came in with a card in both hands and trouble in her smile.
+"Eden," she said. Eden looked at her.
 
-"Eden," she said.
+"No," he said. She grinned. "I haven't said it yet." "I still know."
 
-Lysette looked up.
+Seraphine put the card on the desk in front of him.
 
-Seraphine held out the card.
+The card was pink. Of course it was pink.
 
-It was pink.
+It said, in neat dark ink: Escort request: Eden.
+Reason: band morale.
+Please do not take this seriously.
 
-It had glitter on it.
+Eden stared at it. Felix came back in at the worst possible time.
 
-No one in the Committee office should have been holding anything with glitter on it.
+He had the biscuit in his mouth again. He read over Eden's shoulder.
 
-"I need an escort," Seraphine said.
+"Oh, this is good," Felix said. "It is not good," Eden said.
 
-Eden looked at the card.
+"It says please do not take this seriously," Felix said. "That's romantic."
 
-Then at her.
+"That is not romantic." Seraphine leaned on the desk.
 
-"For the Ball," she said. "For the band's morale."
+"Come on," she said. "It'll be funny. You stand there looking dark and tragic. I look brilliant. The band gets morale."
 
-Felix, from the doorway, made a noise.
+"You rehearsed that," Eden said. "Of course I rehearsed that."
 
-"The band does not have morale," he said. "The band has drums."
+"Was there a mirror?" "There were three mirrors."
 
-Seraphine ignored him. "It would be funny," she told Eden. "And useful. People behave when I arrive with someone who looks like he bites."
+"You have morale," Eden said. "I need more."
 
-"I do not bite," Eden said.
+"Find someone else." Seraphine pressed a hand to her chest.
 
-"That is what makes it surprising."
+"Rejected," she said. "Yes." "Cold." "Yes." She sighed like an actor on a bad stage.
 
-Lysette's pencil stopped moving.
+"Fine," she said. "I will survive. Somehow."
 
-Eden looked at Seraphine's bright face, the glitter, the hope of chaos.
+Lysette picked up the pink escort card. She read it.
 
-He thought of the crowd. The lights. The noise. Being watched.
+Her face did not move. Then she opened the evidence drawer, placed the card inside, and closed the drawer.
 
-"No," he said.
+Seraphine blinked. "Did you just file that under evidence?"
 
-Seraphine blinked.
+"Yes," Lysette said. "It was a joke."
 
-"No?" she repeated.
+"That is what makes it suspicious." Felix made a choking sound.
 
-"No."
+Seraphine pointed at Lysette. "I like her," she said.
 
-For one second she looked truly disappointed.
+Lysette did not look up. "Go away," she said.
 
-Then she shrugged and turned the card over.
+Seraphine winked at Eden and left. The door swung shut.
 
-"Fine," she said. "I wrote a second line anyway."
+Felix looked at Eden. "You should have said yes," he said.
 
-Eden looked.
+"No." "It would have been funny." "No." Felix shrugged and stole a biscuit from the side table.
 
-On the back, in large neat letters, Seraphine had written: Please do not take this seriously.
+Lysette took the biscuit from his hand without looking.
 
-Felix laughed.
+"Out," she said. Felix left. The room went quiet again. Lysette stared at the list.
 
-Lysette stood up, took the card from Seraphine's hand, and walked to the evidence shelf.
+The pencil sat beside it. She did not pick it up.
 
-"Hey," Seraphine said.
+Eden looked at the place cards. Names. Tables. Pairs.
 
-Lysette opened a folder, slid the card inside, and wrote on the tab.
+The whole Ball was being built out of little lines.
 
-Seraphine leaned over. "Did you just file my heart under evidence?"
+One blank line should not have felt so loud.
 
-"I filed your card under evidence," Lysette said.
+It did. The blank line was still there. Eden looked at the window. Cold air came in through the gap.
 
-"It says please do not take this seriously."
-
-"That is why it is evidence," Lysette said.
-
-Felix laughed harder.
-
-Seraphine looked at Eden. "Your people are cruel."
-
-"Yes," Eden said.
-
-She smiled again, easier now. "Good luck, blank line."
-
-She left before Lysette could throw a pencil at her.
-
-Felix waited until the door shut.
-
-"That was brave," he said.
-
-"Which part?" Eden asked.
-
-"All of it. The glitter. The asking. The card. The part where you said no with your face like that."
-
-Eden looked at him.
-
-Felix raised both hands. "I would have said yes. Then I would have panicked and faked an illness."
-
-"Go away," Lysette said.
-
-Felix went away.
-
-The room felt bigger after he left. Quieter too.
-
-Lysette took the ticket list and put it in the top drawer. Then she took it out again and put it back on the desk.
-
-Eden watched her do it.
-
-She caught him watching.
-
-"Don't," she said.
-
-"I didn't say anything."
-
-"You're saying it with your whole head."
-
-The office settled.
-
-The window still let in cold air.
-
-Lysette sat down and pulled the ticket list back toward herself.
-
-The blank line waited.
-
-She did not write a name.
+He should have gone to class. He stayed.
 
 * * *
 
-Eden found her on the roof after dark.
+The roof was colder after sunset. Eden found Lysette there because he had learned where she went when paper stopped working.
 
-He had not planned to.
+The academy roof was flat stone above the east stair. A low wall ran around it. From there you could see the lake, the lights in the lower town, and the dark shape of the hills.
 
-He had gone up because the lower halls were full of Ball noise and he wanted air that did not smell like polish and flowers. The roof was quiet. The city lights below were small and far.
+Lysette sat on the wall with her coat pulled tight and her hands in her sleeves.
 
-Lysette was there first.
+She did not look surprised to see him. That was annoying.
 
-She sat on the low stone ledge with her cloak wrapped tight and her shoes tucked under her. The ticket list was folded beside her, held down by a stone.
+It meant she had heard his steps.
 
-She looked over when he came through the door.
+"You're bad at sneaking," she said. "I'm not sneaking."
 
-"I am not hiding," she said.
+"You're standing very quietly behind me." Eden came to the wall and leaned on it beside her.
 
-"I didn't say you were."
+The stone was cold under his palms. For a while neither of them spoke.
 
-"You were about to think it."
+The wind moved Lysette's hair across her cheek. She did not fix it.
 
-Eden closed the roof door behind him. The wind pulled at his coat.
+"Did you finish the Ball ticket list?" Eden asked.
 
-"I came for air," he said.
+"Most of it." "Most?" Lysette looked at the town lights. "My line is blank," she said.
 
-Lysette looked back at the city.
+The words came out simple. Not angry. Not sad. Just plain.
 
-"There's not enough of it downstairs," she said.
+Eden looked at the dark hills. "You could put anyone," he said.
 
-He sat on the other end of the ledge.
+"I know." "Felix would go." Lysette gave him a look. "Felix would eat the table."
 
-For a while neither of them spoke.
+"True." The corner of her mouth moved.
 
-The academy bells rang the hour. Somewhere below, music practice started and stopped badly.
+Then it stopped. "I have no partner," she said.
 
-Lysette pulled the folded list from under the stone.
+There it was. No paper around it. No clerk voice. Just the truth.
 
-She smoothed it once with her thumb.
+Eden kept his eyes on the lake. He could have made a joke.
 
-"I have no partner," she said.
+Felix would have. He didn't. The joke would have bounced off her and hit something softer underneath.
 
-The words came out plain.
+He knew that feeling. Someone making light of a thing you were holding with both hands.
 
-Eden looked at her.
+He stayed quiet. He thought of the pencil. E. D.
 
-She did not look back.
+The rubbed-out letters. He had seen them. He wished he had not. Now the rough patch on the paper was in his head too.
 
-"It is not a tragedy," she said. "It is a line on a form."
+He did not say it. Saying it would make it real in the wrong way.
 
-"Then why bring the form to the roof?"
+The wind blew harder. Lysette's hand came out of her sleeve.
 
-Lysette's mouth tightened.
+Something hung from her fingers on a thin chain.
 
-"Because I hate it," she said.
+A silver locket. Small. Old. The metal had been rubbed smooth at the edges.
 
-The wind moved a loose piece of her silver hair across her cheek. She pushed it back with an angry little motion.
+It was shut. Lysette held it in her palm like she was checking its weight.
 
-"Everyone has an answer ready," she said. "A name. A joke. A cousin from town. A plan. I had a pencil."
+"You wear that?" Eden asked. "Once a year," she said.
 
-Eden remembered the rubbed paper.
+He waited. She did not open it. He did not ask her to. Some things stayed shut for a reason.
 
-He said nothing.
+Lysette looked down at the silver locket. "My brother came home from court and could not dance," she said.
 
-The city below them was lit in scattered windows. From up here the Ball felt far away, like something happening to other people. It was easier to breathe when it looked small.
+Eden went still. She said it the same way she said bad numbers.
 
-It would not stay small.
+Flat. Careful. Like if she made it sound normal, it might stay in place.
 
-In a few days the hall would be full of music and silk and officers pretending to relax. Lysette would have to stand in it with her chin up and her list in her hand and make room for everyone else.
+"Corentin?" Eden asked. Lysette's eyes flicked to him.
 
-He had seen her do that.
+Just for a second. "Yes," she said. The name sat between them. The wind pulled at the chain.
 
-He had also seen what it cost her when no one was looking.
+Lysette closed her fingers around the locket. Below them, someone laughed in the yard.
 
-Lysette tapped the folded paper against her knee.
+Music drifted up from a practice room. A violin, badly played.
 
-"Seraphine made it easy," she said. "She can laugh at anything."
+Someone laughed. Someone shouted a name. Normal school sounds. They did not fit.
 
-"She laughs before it hits her," Eden said.
+The roof was another world. Cold stone. Dark sky. No lines to fill.
 
-Lysette looked at him.
+No names to write. No one asking who would stand beside you.
 
-"That is not the same thing," he said.
+No one asking at all. Eden looked at her closed hand.
 
-A corner of her mouth moved. Not a smile. Close.
+He thought about the Black Thirteen, a school ghost story the older students told. Thirteen names. Thirteen shadows. Bad luck if you said them too loudly at night.
 
-"Maybe not," she said.
+A stupid school legend. Kids liked stupid legends. They made dark things feel like stories. Stories had edges.
 
-Lysette reached into her cloak.
+Real things didn't. Except legends had a way of sitting on real graves.
 
-When her hand came out, there was a small silver locket in it.
+"People are talking about the Black Thirteen again," he said.
 
-It was old. The metal had been polished so many times the edges had gone soft. She held it carefully, as if it could bruise.
+It was the wrong thing to say. He knew it as soon as it left his mouth.
 
-She did not open it.
+Lysette's hand closed tighter around the locket. Her knuckles went pale.
 
-Eden had never seen it before.
+She did not look at him. "People talk," she said.
 
-"You wear that?" he asked.
+The words were sharp enough to cut the air.
 
-"Once a year," Lysette said.
+Eden nodded. He let it drop. The roof went quiet again. After a while Lysette breathed out.
 
-Her thumb moved over the shut lid.
+The tightness in her hand eased. The locket stayed shut.
 
-"On the day I need to remember not to be stupid."
-
-The city wind went through the roof stones.
+"I wasn't going to go," she said.
 
 Eden waited.
 
-Lysette's fingers closed around the locket.
+"To the Ball," she said. "It is stupid. Crowded. Loud. Everyone smiles too much."
 
-"My brother came home from court and could not dance," she said.
+"That does sound bad," Eden said. She almost looked at him.
 
-The words were so quiet he almost lost them.
+Then she looked back at the town.
 
-Eden stayed still.
+"But I'm going," she said. Eden watched her profile in the dark.
 
-She looked down at her hand.
+"Why?" Lysette lifted her chin. "To prove I don't care," she said.
 
-"Not would not," she said. "Could not. He stood in the hall with his shoes on and his hands right and everyone smiling, and he could not make his feet move."
+It was a terrible reason. It was also very Lysette.
 
-The silver chain shifted against her knuckles.
+Pride first. Pain nowhere. At least nowhere people could point at it. Eden understood that too.
 
-"He used to be good at it," she said. "He used to laugh when I stepped on him."
+If you named a hurt, people touched it. Sometimes help touched like a bruise.
 
-Eden did not ask his brother's name. She gave him no room for it.
+So he let the silence stay. Silence was kinder than the wrong words.
 
-He did not ask what court.
+It left room for her to keep what was hers.
 
-He knew better than to pull at a thing that was still bleeding.
+And to give it away only if she wanted to.
 
-Lysette opened her hand again.
+Eden knew he was bad at that kind of patience.
 
-The locket lay in her palm, shut.
+But he could try, at least for tonight up here with her beside him now.
 
-"People at school think the old stories are old stories," she said.
+Eden looked at the lake so she would not see his face.
 
-She said it like she wanted to be angry at them and could not quite manage it.
+"All right," he said. The wind moved between them.
 
-"The Black Thirteen," Eden said. He said it to see whether the old story was what hurt her.
+Lysette slid the silver locket back into her sleeve. The chain disappeared.
 
-Lysette's hand closed over the locket at once.
+The roof felt colder without it. Eden wanted to ask about her brother.
 
-The movement was fast.
+What court. What happened. Why he could not dance. He did not ask.
 
-Too fast.
+Some doors stayed closed because opening them hurt. He knew that too.
 
-Her shoulders went tight.
+The roof was not a place for questions like that.
 
-"Do not say that like it's a game," she said.
+It was a place for cold air and silence.
 
-Eden looked at the metal under her fingers.
+That was why she came here. He could understand that.
 
-He had heard the name in old talk and bad jokes. Men said it when they wanted to sound brave. Boys said it when they wanted a story with teeth.
+He had his own places like that. A roof.
 
-Lysette did not sound like either.
+A wall. A road where no one knew his name.
 
-She sounded like someone who had seen what a story cost after people stopped telling it.
+Different places. Same need. Eden stayed beside her until the bell rang below.
 
-Eden looked at the city lights.
-
-"I wasn't."
-
-The wind moved between them.
-
-Lysette breathed once, slowly, and loosened her fingers.
-
-The locket stayed hidden in her hand.
-
-"I know," she said.
-
-She sounded tired.
-
-Below them the bad music practice stopped. A door slammed. Someone laughed in the yard.
-
-The school went on.
-
-Lysette folded the ticket list again.
-
-She looked at the blank line through the paper as if she could see it anyway.
-
-"I hate this," she said.
-
-"I know."
-
-"I hate that they all look at me and see a neat answer."
-
-Eden thought of the way she had rubbed out the pencil marks.
-
-He thought of the card under evidence.
-
-He thought of the locket in her hand.
-
-"I can stand near you," he said.
-
-Lysette turned her head.
-
-"At the Ball," he said. "Not as a line on a form. Just near."
-
-For a moment she looked at him as if he had changed the shape of the roof.
-
-Then she looked away.
-
-"That is worse," she said.
-
-"Why?"
-
-"Because it is kind."
-
-Eden had no answer for that.
-
-Lysette stood.
-
-She tucked the locket back inside her cloak.
-
-The ticket list stayed in her hand.
-
-She looked down at the city, at the dark school grounds, at the place where lanterns would hang in four days.
-
-Her face changed.
-
-Not softer.
-
-Harder.
-
-"I'll go," she said.
-
-Eden looked up.
-
-Lysette lifted the folded list.
-
-"I'll go after all," she said. "To prove I don't care."
-
-She said it like a challenge to the night.
-
-Then she went down the roof stairs and left Eden with the wind.
+The blank line was still blank. But Lysette was going anyway.

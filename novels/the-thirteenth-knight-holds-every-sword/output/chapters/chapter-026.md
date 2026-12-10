@@ -164,7 +164,7 @@ Eden did not wake them. He stood in the doorway for one breath, and then he went
 
 At dawn he went up again.
 
-Lysette's gloves lay on the wall beside the apple tree, both of them, placed side by side the way she placed a register on a table. He picked one up. It was cold.
+Lysette's gloves lay on the wall beside the apple tree, both of them, placed side by side the way she placed a register on a table. He picked one up. It was cold. She had folded them neatly, the way she folded everything, so that the fingers met each other.
 
 Inside the other glove, folded very small and washed clean of every mark, lay his mother's handkerchief, with the silver feather sewn in one corner.
 
@@ -197,5 +197,3 @@ Eden said nothing.
 "That," said Ysolde, "is what worries me."
 
 Eden held it for a long time in the gray light, the way he had held the first handkerchief on the first morning, and then he put it carefully into his coat, over his heart, and did not take it out again all morning.
-
-The morning light came up slowly over the glass dome, and for the first time that week the school below did not look like a trap at all. It only looked like a school, waking up tired.

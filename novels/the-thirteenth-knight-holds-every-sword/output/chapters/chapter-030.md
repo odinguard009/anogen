@@ -1,547 +1,187 @@
-# Chapter 30: Wrong Name
+# Chapter 30: Helm Check
 
-Duke Aldous read Strent's letter at the kitchen table in his own house.
+The chapel at Silverfell was cold in the mornings, and the Duke liked it that way.
 
-He read it once standing up.
+He came in before the household was up, when the east windows were still gray and the stone floor gave back every step. There were twelve pews, all of them polished by generations of backs. There was an altar with a plain cloth. And there was the stand at the side, where the helm sat on a wooden block, its visor closed, its silver plate catching what little light there was.
 
-Then he sat down and read it again.
+Bertram stood at the door. He did not come in. He never came in when the Duke was alone with the helm, and the Duke had never asked him why.
 
-The paper was clean. The handwriting was cleaner. Halvard Strent wrote the way careful men wrote when they wanted the page to look harmless.
+"One hour, Your Grace," Bertram said quietly.
 
-Duke Aldous had lived too long to trust harmless pages.
+"One hour," said the Duke. "Do not let them tell me the bread is burned."
 
-The letter listed Eden's absences.
+"The bread is never burned, Your Grace. It is only late."
 
-Dates. Hours. Missed bells. A missed inspection. One line marked *unaccounted movement* in the same neat hand as the rest.
+The Duke lifted the helm from its block and turned it in his hands. The lining was worn at the crown. The straps had been changed twice, and the last change had been done by someone with careful fingers who did not know the old knot. He put it on, slowly, and then took it off again and looked at the padding.
 
-Strent had put the boy's name at the top and his own title at the bottom.
+It was damp.
 
-Between them sat the sentence that mattered.
+He had told the armorer three times that the padding must be dry before it was fitted. He had told the armorer that a damp lining would rot the stitching, and that rotten stitching was a poor thing to trust with a head. The armorer had nodded each time and gone away and done exactly what he had always done.
 
-*Given the boy's recent instability, and the loss of his late mother, close supervision is advised.*
+The Duke set the helm down on its block and sat on the low stool beside the stand. He put his hands on his knees.
 
-The Duke let the paper rest on the table.
+The boy had walked up the drive yesterday with a school coat on his back and a notebook in his inside pocket. He had said almost nothing on the lake, and nothing at all about the card. The Duke had seen it anyway, the way he saw most things, by sitting very still and letting the room tell him where its weight was.
 
-Absences were not nothing.
+He was not thinking about the card. He was thinking about the boy's hands on the oars, which had been steady, and about the way the boy had looked at the empty boat-store landing and counted the exits before he counted the trees.
 
-He knew that.
+Then he was thinking about the helm again, and about the damp, and the hour went on passing in the cold little room where the only sound was the water dripping from the gutter outside.
 
-He also knew what a neat list could do in the wrong hands.
-
-A list could protect a child.
-
-A list could build a cage around him.
-
-It depended on who was holding the pen.
-
-The Duke read that line a third time.
-
-The room was quiet. Greta, the cook, had gone to the yard with a basket. The fire ticked in the hearth.
-
-Duke Aldous folded the letter once and laid it flat.
-
-Late mother.
-
-He looked at the words until they stopped being words and became a move.
-
-The Wren file listed none.
-
-No mother named. No mother dead. No mother at all.
-
-Just the boy. Just the old papers. Just the gap where a family should have been.
-
-The Duke had read that file enough times to know its empty places.
-
-This was not one of them.
-
-This was an addition.
-
-Strent had reached into that gap and put something there.
-
-A dead mother made a boy easier to explain.
-
-It made grief into a handle.
-
-It made questions sound cruel.
-
-The Duke stood.
-
-He walked to the window and looked down at the yard.
-
-He could see Eden, the boy he had raised, outside by the fence, coat on, hands in his pockets. He stood still the way he did when he was thinking too hard and trying to make it look like nothing.
-
-The Duke watched him.
-
-The boy had come home tired. Thin. Polite in the wrong places.
-
-He had said *some* when asked about trouble.
-
-That meant plenty.
-
-The Duke knew the shape of plenty.
-
-He had worn it himself at that age.
-
-He had worn it badly.
-
-Duke Aldous tapped the letter against his palm once.
-
-He did not go out.
-
-Not yet.
+He sat for the whole of the hour. When Bertram knocked softly at the end of it, the Duke was already on his feet.
 
 * * *
 
-Tobin, the groundsman, came in through the back door with mud on his boots.
+The letter had come with the morning post. Bertram had placed it on the small table in the study, face down, the way he placed things he did not wish to read himself.
 
-He had the same mud every winter and the same look on his face, as if the ground had insulted him personally.
+The Duke turned it over.
 
-"Road's hard," Tobin said.
+The envelope was heavy and cream-colored, with a school seal pressed into the wax. The hand on the front was neat, a clerk's hand, very upright. He broke the seal with his thumb and drew out two sheets of paper, closely written, and sat down in the chair by the window to read them.
 
-"Good," the Duke said.
+It was from Halvard Strent. The Duke knew the name. Strent was the school's bursar, a man who kept the accounts and the copies and who wrote, twice a year, to every house that paid for a place in the school. His letters were always polite. They were always long. They were always accurate.
 
-Tobin saw the letter on the table.
+This one was about absences.
 
-His eyes went to it and away.
+*The boy from the east wing has been absent from his register on several days this term. The school does not wish to make a fuss. His classmates say he went north to see his family. The school would like to know whether the family is in a position to send him back for the holiday term, since the boy's late mother is said to have left a sum for his board, and the sum has not been drawn.*
 
-The groundsman knew when not to ask.
+The Duke read the paragraph twice.
 
-That was one reason the Duke kept him.
+*His late mother.*
 
-"The boy brought a card," Duke Aldous said.
+He put the letter down on his knee and looked at the window. The lake was gray under a low sky, and a single boat was moving slowly across it, too far away to see who sat in it.
 
-Tobin waited.
+Then he picked the letter up again and read the first sheet a third time, slowly, the way he read a battle plan, looking for the place where the ground did not match the map.
 
-The Duke took the Ball guest card from his coat pocket.
+It was there.
 
-Eden had given it to him the evening he came home. No speech. Just the card and the hour written in pencil on the margin.
+The Wren file, which the school kept on every student, listed the boy's parents by name. It listed a father who had never been seen and a mother who had been a smith's apprentice in a Thornmere workshop. It did not list a death. It did not list a sum for board. It did not list a late anything.
 
-09:17.
+The Duke knew that file. He had seen a copy of it once, years ago, on a desk in the city, when someone had been trying very hard to make a boy disappear into the paper. The file had been made thin on purpose. It had been made to look like a file that nobody had ever needed to open.
 
-The Duke laid it beside Strent's letter.
+And Strent, who kept the accounts, had opened it and found a sum.
 
-Tobin leaned in, careful not to touch either.
+The Duke folded the letter along its creases and put it under the desk blotter, face down.
 
-"That came from the Ball?" he asked.
+"Bertram," he said, without raising his voice.
 
-"It came from a train."
+The door opened at once, as if Bertram had been standing outside it the whole time, which he had.
 
-Tobin frowned at that.
+"Your Grace?"
 
-The Duke turned the card over.
+"Who told Strent the boy's mother was dead?"
 
-Silver edge. Thick paper. A Year 5 name crossed out in black ink hard enough to scar the sheet.
+Bertram did not answer at once. His gloves were folded in front of him, and he looked at the wall above the Duke's head as though something were written there that only he could read.
 
-He opened the drawer by the kitchen wall and took out the Committee copy.
+"The school file says nothing, Your Grace," Bertram said at last. "I checked it myself, in the spring. There is no death recorded. There is no sum."
 
-It was not a thing he should have had.
+"Then someone told him."
 
-That had never stopped him from keeping useful papers.
+"Yes, Your Grace."
 
-He placed the copy beside the card.
+"Find out who." The Duke turned back to the window. "Quietly. And find out what sum Strent thinks he has found."
 
-The table number matched.
+"Yes, Your Grace."
 
-The ink line matched.
-
-The same hand had crossed the same name.
-
-Tobin let out a low breath.
-
-"Same," he said.
-
-"Yes."
-
-The Duke's voice stayed calm.
-
-Inside, something old and cold settled into place.
-
-A school letter about absences.
-
-A Ball card from a gray-coat tail.
-
-A Committee copy that should never have left the Committee.
-
-All on his kitchen table.
-
-All touching Eden.
-
-He slid the card into the letter fold.
-
-He did not give it back.
-
-Tobin watched the motion.
-
-"The boy?" Tobin asked.
-
-"I'll keep it," the Duke said.
-
-Tobin nodded once.
-
-He did not ask why.
-
-The Duke looked at him.
-
-"Say nothing to him."
-
-Tobin's face did not change.
-
-"I say nothing to everyone," he said.
-
-"Good habit."
-
-"It's survival."
-
-The Duke almost smiled.
-
-Almost.
-
-He looked down at the two papers together.
-
-The letter from school.
-
-The card from the road.
-
-One said *watch the boy*.
-
-The other proved someone already was.
-
-Different hands.
-
-Same net.
-
-He did not know yet whose.
-
-But he knew the shape of it.
-
-You did not need to pull a net all at once.
-
-You only needed the boy to keep swimming into it.
-
-The Duke sat with that thought for a long while until the fire clicked once in the hearth behind him in the quiet old kitchen room.
+The door closed without a sound.
 
 * * *
 
-"Get the car," he said.
+The boy came to the study at four, when the light was already going out of the lake.
 
-Tobin blinked.
+He knocked once. He did not wait for an answer, and when the Duke said "Come in," he came in and stood just inside the door with his hands at his sides, the way a boy stands when he has been told that he will be punished and has decided not to show it.
 
-"Now?"
+He had the notebook in one hand. He opened it and took out a card.
 
-"Yes."
+The card was pale cream, edged in gold, with a small number printed in one corner. A name ran across its face in ink, and a single pen line crossed the name out. On the back, faint in pencil, there was an hour and a single word.
 
-Tobin pulled the folded car list from his pocket. He kept it there like other men kept prayer beads.
+The boy crossed the room and laid the card on the desk, next to the lamp.
 
-He licked his pencil.
+"I think this belongs to you," he said.
 
-The Duke watched him write.
+The Duke did not touch it at once. He looked at the card, and then at the boy's face, and then back at the card.
 
-Tobin wrote slowly, tongue pressed to the corner of his mouth.
+"I gave it to you," he said.
 
-D-U-K-E  A-L-D-O-U-S.
+"You did."
 
-He looked up.
+"And you have carried it all the way to my house, in a notebook, next to a copy board that you have not shown to anyone."
 
-"Spelled right?"
+The boy's jaw moved, very slightly. "Yes."
 
-The Duke looked down at the page.
+"Why bring it back?"
 
-Tobin had written *Duke Aldus*.
+The boy was quiet for a moment. Then he said, in the same flat voice he had used on the lake, "Because it has a pencil hour on the back, and the hour is when someone was supposed to be on the roof. And because somebody sent it to a train. I do not want to be the one who decides who it is for."
 
-The Duke stared at it.
+The Duke picked up the card.
 
-Tobin waited.
+He turned it over. He read the hour, and the word. He read the struck-out name, and he thought of the boy in the east wing who had gone home early, with his train time written beside his name in a Committee list.
 
-The Duke took the pencil from his hand, crossed the name out, and wrote it properly.
+Then he put the card in his inside pocket, very carefully, against his chest.
 
-Tobin squinted.
+"Thank you," he said.
 
-"That's what I wrote."
+The boy did not move. He seemed to be waiting for something else, and the Duke, who had waited for things all his life, knew better than to give him anything he had not earned.
 
-"It is not."
+"You may go," said the Duke.
 
-"It's close."
+The boy went. At the door he paused, as if he meant to say something more, and then he went out without saying it.
 
-The Duke handed the pencil back.
+The Duke sat with his hand flat over the pocket for a long time after the door had closed.
 
-"I have been insulted by better men," he said.
-
-Tobin considered this.
-
-"Did they spell it right?"
-
-"Get out."
-
-Tobin grinned and went.
-
-The grin faded from the room as soon as the door shut.
-
-The Duke looked at the name on the list.
-
-His own.
-
-Easy to misspell.
-
-Easy to replace.
-
-He should have gone.
-
-Every part of him that had once worn a helm wanted the road.
-
-He could be in the car in ten minutes.
-
-He could be at the school by dark.
-
-He could put the letter in front of Strent and watch the man decide which face to wear.
-
-That was the old way.
-
-The old way had cost him enough.
-
-He stood very still.
-
-Then he went to the chapel.
+He did not tell Bertram about the card. Bertram, who had heard the whole conversation through the wall, did not ask.
 
 * * *
 
-The chapel at Silverfell estate was small and cold.
+Bertram came up the stairs at seven with the car list in one hand and a pen in the other.
 
-Stone walls. A narrow window. A wooden bench worn smooth by men who had prayed badly and waited worse.
+The list was written in his own neat hand, the way he wrote everything, and the Duke, who had stopped reading Bertram's lists years ago because they were always right, read this one because the boy's name was on it.
 
-The Duke's old helm sat on the stand by the wall.
+*Car for the morning road, 7 o'clock. Passengers: Master Wren (school), Argentin (family)*
 
-It had a dent near the left side from a year he did not like to remember.
+The Duke stopped on the stair.
 
-He took it down.
+"Argentin," he said.
 
-The metal was cold through his gloves.
+Bertram looked at the list. His face did not change at all. "Yes, Your Grace."
 
-He set it on the table and looked at it.
+"You have dropped a letter from a name I have carried for fifty years."
 
-He checked the strap.
+"Forgive me, Your Grace. The pen was tired."
 
-He checked the lining.
+"The pen is not tired. You are not tired. You have simply decided that the family name is shorter than it used to be, and you have written the short version on my car list in ink that will not come off." The Duke took the list from him and looked at it for a while. "It is an insult."
 
-He checked the chin piece.
+"Yes, Your Grace."
 
-He checked the strap again.
+"A man who has kept accounts for his whole life should know better."
 
-He did not need the helm.
+"I do, Your Grace."
 
-That was not why he was here.
+The Duke read the list again. The car was to go to the gate at seven. The boy was to be on the road to the school, with his notebook and his train ticket and his small case. The Duke had written the instruction himself, in the study, the night before, and had not thought about it since.
 
-He needed his hands to do something slow.
+He thought about it now.
 
-He needed an hour where no one asked him a question.
+He thought about the card in his pocket, against his chest, and the pencil hour, and the word *Silverfell* written in the same hand as the struck-out name. He thought about Strent's sum, which somebody had found in a file that was meant to be empty, and the late mother who was not on any list.
 
-The letter had asked one anyway.
+He thought about the boy's face at the door, waiting to be given something.
 
-*Late mother.*
+"Cancel the car," said the Duke.
 
-Why put that in a school report?
+Bertram's pen stopped moving. "Cancel it, Your Grace?"
 
-Why write a dead woman into a file that had never named her?
+"For the morning. Cancel it. Tell the gate to stay closed until I say otherwise."
 
-Why now?
+"Yes, Your Grace."
 
-He checked the inside of the helm.
+Bertram took the list back. He drew a single neat line through the car, and then he wrote beside it, in small black letters, the words *Not today*, and he did not look up.
 
-Old leather. Old sweat. Old years.
+The Duke went on up the stairs.
 
-He had worn it when he still believed a hard enough head could keep a house safe.
+At the top, he stopped again, and looked back down at the hall, where the lamps were being lit one by one, all the way to the door.
 
-It had not.
+"Bertram," he said.
 
-The helm had kept his skull whole.
+"Your Grace?"
 
-That was all it had done.
+"Have the boy's coat brushed. He will not want to go on the road in a coat that smells of lake water."
 
-He tightened the strap and loosened it.
+For the first time in the whole of that long day, Bertram was silent for a moment longer than was polite.
 
-A mother in a letter was not comfort.
-
-It was a handle.
-
-Someone wanted Eden to have a story.
-
-A soft one. A sad one. A useful one.
-
-A boy with a dead mother could be moved.
-
-A boy with a dead mother could be pitied.
-
-A boy with a dead mother could be guided by the right kind hand.
-
-The Duke checked the lining again.
-
-He thought of the gray coat.
-
-He thought of the crossed-out Year 5 name.
-
-He thought of the Committee copy on his kitchen table.
-
-He thought of Eden standing by the fence with his hands in his pockets, carrying trouble like it was ordinary.
-
-He had told the boy to eat first.
-
-He had meant it.
-
-Food first. Then words.
-
-It was easier to ask a child to speak than to make the world deserve the answer.
-
-The chapel stayed cold.
-
-The Duke did not light a lamp.
-
-He sat with the helm in his hands and let the hour pass.
-
-Once he heard Tobin cross the yard outside.
-
-Once he heard a bird hit the chapel roof and scramble away.
-
-The rest was stone and time.
-
-When the light through the narrow window shifted, he stood.
-
-He put the helm back on the stand.
-
-The dent caught the pale light.
-
-He left it there.
-
-The hour had not given him peace.
-
-It had given him order.
-
-That would do.
-
-He touched the dent once with two fingers.
-
-Then he took his hand away and stepped back into the cold passage outside.
-
-* * *
-
-Tobin was in the yard when the Duke came out.
-
-The car was ready.
-
-Tobin stood beside it with his list in hand and hope in his face.
-
-The Duke stopped on the steps.
-
-He looked at the road.
-
-He looked at the yard.
-
-He looked at the kitchen window where the letter lay folded beside the card.
-
-The road south was the easy answer.
-
-Go to the school.
-
-Find Strent.
-
-Put the letter on a desk and ask one question at a time.
-
-He could do that.
-
-He was old enough to know how.
-
-That was the problem.
-
-Men like Strent wanted a reaction.
-
-They wanted a duke at the gate. A loud father. A clean reason to say the boy was unstable because the house behind him was unstable too.
-
-Not yet.
-
-If he moved too early, he would teach the wrong people what he knew.
-
-If he moved too late, he would be reading another letter.
-
-He came down the steps.
-
-Tobin straightened.
-
-"Duke?" he said.
-
-The Duke looked at the car.
-
-Then at Tobin.
-
-"Cancel it," he said.
-
-Tobin blinked.
-
-"I just got it ready."
-
-"Then you did it fast. Well done. Cancel it."
-
-Tobin looked at the car, then at the Duke, then at the car again.
-
-"Are we going later?"
-
-"No."
-
-"Are we going tomorrow?"
-
-"Maybe."
-
-"Is that a real maybe?"
-
-The Duke gave him a look.
-
-Tobin folded the list.
-
-"Canceling," he said.
-
-He went back to the car muttering about names and wasted fuel.
-
-The Duke stayed on the steps.
-
-The yard was quiet.
-
-Eden was no longer by the fence.
-
-The Duke looked once toward the lake road, once toward the gate, and once toward the chapel window.
-
-The house looked peaceful from here.
-
-It was not.
-
-Peace was just the shape a place kept while trouble learned the doors.
-
-He put Strent's letter back in his coat.
-
-The card stayed with it.
-
-He would keep both close.
-
-He would ask Eden for the rest after food.
-
-He would not send a car south today with anger doing the driving.
-
-Anger was useful.
-
-Anger was also easy to steer from the outside by other careful men.
-
-The Duke turned back inside.
-
-"Tobin," he called.
-
-"What?" came the answer from the yard.
-
-"If anyone asks, I went nowhere."
-
-Tobin paused.
-
-"You do that a lot," he said.
-
-"And keep doing it well."
-
-Tobin muttered something that sounded like respect and sounded like complaint.
-
-The Duke went in and shut the door.
-
-He would say nothing to Eden either, not until the boy had eaten.
+"Yes, Your Grace," he said.

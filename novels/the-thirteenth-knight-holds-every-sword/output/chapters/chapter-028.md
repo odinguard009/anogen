@@ -78,7 +78,7 @@ Eden walked up the road alone. The car followed at a distance, its headlamps dim
 
 At the gate, a man stood waiting.
 
-He was old, and very upright, in a long dark coat that had been cut for someone else a long time ago. His hair was white and cropped close. In one hand he held a walking stick. In the other, a small silver bell, which he did not ring.
+He was old, and very upright, in a long dark coat that had been cut for someone else a long time ago. The head of his walking stick was silver, and carved into the shape of a crouched lion with its mouth open. His hair was white and cropped close. In one hand he held a walking stick. In the other, a small silver bell, which he did not ring.
 
 "Did anyone follow you?" he asked.
 
@@ -94,7 +94,7 @@ The old man's voice was quiet and dry, and it carried in the cold air like a sou
 
 The old man nodded slowly. He did not look surprised. He looked, if anything, very tired.
 
-"Then he will be back," the old man said. "They always come back. It is the thing they are best at." He turned and began to walk up the drive, leaning a little on his stick. "Come along, boy. Tobin has lit the fire in the small room. You will want your tea before you tell me the rest."
+"Then he will be back," the old man said. "They always come back. It is the thing they are best at." He turned and began to walk up the drive, leaning a little on his stick. "Come along, boy. Bertram has lit the fire in the small room. You will want your tea before you tell me the rest."
 
 Eden followed.
 
@@ -114,9 +114,11 @@ He gave the card back.
 
 "Keep that," he said. "It is the first honest thing anyone has sent me this year."
 
-They went into the small room at the side of the house, where a fire had been burning since noon. A kettle hummed on the hob. Tobin came in with an armful of split logs, his coat dusted with bark, and stopped when he saw Eden.
+Then he pushed open the great front door, and warm light came out across the gravel, and the cold shadows of the black trees stayed where they were.
 
-"Young sir," said Tobin, quietly, and then, after a look at the old man's face, he did not say anything else. He put the logs in the basket, poked the fire, and left.
+They went into the small room at the side of the house, where a fire had been burning since noon. A kettle hummed on the hob. Bertram came in with an armful of split logs, his coat dusted with bark, and stopped when he saw Eden.
+
+"Young sir," said Bertram quietly, and then, after a look at the old man's face, "Your Grace," very low, as if he had not said the words aloud in front of a guest for years. He did not say anything else. He put the logs in the basket, poked the fire, and left. He did not make a sound going out. Eden noticed that the door closed behind him without a click, the way a door closes in a house where every servant has been taught to leave a room as if it were empty.
 
 The old man sat down in the chair nearest the flames. He did not take off his coat. He held his cup of tea in both hands and looked into it.
 
@@ -142,10 +144,4 @@ The old man's mouth moved, not quite a smile.
 
 "Then the dream is more useful than most of my teachers," he said. "Drink your tea. The train was cold, and the road is colder, and you have a long week ahead of you before the school opens its doors again."
 
-Eden drank his tea slowly, one swallow at a time. It was hot and sweet, and it tasted like a house that had been kept warm for a while.
-
-Then he pushed open the great front door, and warm light came out across the gravel, and the cold shadows of the black trees stayed where they were.
-
-Above them, the house settled with a soft creak of timber. Somewhere in the far wing a clock began to strike the hour, and the old man, halfway through the next sip of his tea, stopped and counted the strokes with his lips.
-
-Eden sat very still and listened to the house. Outside, the wind moved through the black trees, and the lions on the gate posts stood as they had always stood, watching the road in both directions. It was quiet, and warm, and it did not ask him anything at all, which was more than the school had done in a month.
+Eden drank his tea slowly, one swallow at a time. The old man watched him over the rim of his own cup and did not say anything else about the card, which Eden decided was the kindest thing he had done all day. It was hot and sweet, and it tasted like a house that had been kept warm for a while.

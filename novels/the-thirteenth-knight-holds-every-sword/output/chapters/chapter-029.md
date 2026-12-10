@@ -16,15 +16,25 @@ Eden got in. The boat rocked, settled, and the cold water slapped against its si
 
 The old man stepped down after him, slowly, with a grunt, and took the oars without asking for help. He pushed off the stage with one foot, and the landing slid away behind them.
 
+The house on the hill grew smaller as they pulled away from the landing. Eden watched its windows until the morning glare caught them and turned them to plates of white light. Behind the house, the glasshouse stood with its roof broken in two places, where winter had come through and no one had mended the glass. The frame still looked strong. The panes did not.
+
+Eden had seen glasshouses before, in the city, where the hot-house men grew grapes for the nobles. None of them had looked like this one. It was too large, and too old, and it sat too close to the water, as if somebody had wanted to be able to put a boat in at the back of it.
+
 * * *
 
 For the first half hour, neither of them spoke.
 
 The old man rowed in long, even strokes, his breath steaming in the cold air. He did not hurry. He did not look at the shore or the house on the hill. He looked at the water in front of the bow as if it might change its mind about being a lake.
 
+When the sun found the water, the lake went from gray to silver in one long stripe, and the stripe moved with them as they rowed. Eden sat in it and tried not to squint. The old man did not squint at all.
+
 Eden sat in the middle of the boat with his hands in his lap and watched the mist lift off the surface.
 
-He counted the strokes of the oars without meaning to. Twelve, then fourteen, then a long pause, then twelve again. The old man's rhythm was not the rhythm of a man who was tired. Eden thought of Lysette's notebook, and how she would have written it down, the number of strokes and the time between them.
+He counted the strokes of the oars without meaning to.
+
+The cold came off the water in a slow breath and found the gaps in his collar, and then it found the gaps in his sleeves, which was worse.
+
+Eden had not dressed for a lake in winter. The old man had, of course. He wore his heavy coat and cap as if he had been born in them, and he did not seem to feel the cold at all. He pulled the coat tighter and tucked his hands under his arms. The wet wood of the seat soaked through his trousers, and he did not care. Twelve, then fourteen, then a long pause, then twelve again. The old man's rhythm was not the rhythm of a man who was tired. Eden thought of Lysette's notebook, and how she would have written it down, the number of strokes and the time between them.
 
 It was the rhythm of a man who had done this every morning for years and did not need to think about it. The reeds along the far bank were gray and bent. A heron stood in the shallows, very still, one leg folded up under its body.
 
@@ -42,7 +52,9 @@ The heron lifted its head.
 
 The old man stopped rowing.
 
-The boat drifted for a moment, turning slowly, until the bow pointed back toward the house on its hill. The old man rested the oars across his knees and looked at the water beside them, and for a while he did not say anything at all.
+The boat drifted for a moment, turning slowly, until the bow pointed back toward the house on its hill.
+
+A flock of small brown birds lifted from the reeds all at once, wheeled over the water, and settled again further out. The old man watched them until they were still, then looked away at the house, as though the birds had told him something he already knew. The old man rested the oars across his knees and looked at the water beside them, and for a while he did not say anything at all. A fish rose under the boat, and a ring spread out from the place where it had been, and the ring touched the hull and was gone.
 
 "No," he said finally. "She was not wrong."
 
@@ -64,29 +76,13 @@ Eden looked at the boat, at the split oar wrapped in fresh cord, at the faded na
 
 He did not ask about the name carved in the wood. He could guess.
 
-"The Tutor used to talk about lakes," the old man said suddenly. "Did you know that?"
+Eden said nothing. The willows creaked in the still air.
 
-Eden went still.
-
-"Of course you did not know. You were only a child then, and the Tutor did not speak to children. He spoke to kings." The old man's voice was dry, and he did not look at Eden while he spoke. He looked at the rope, and at the wet knot, and at the place where the rope ran into the water and went under. "He told me once that a lake is the only honest thing a man can own, because it shows him his own face every morning and asks him what he means to do with it."
-
-"What did you say?"
-
-"I said I did not own the lake." The old man's mouth moved, not quite a smile. "He laughed. He said I would learn."
-
-Eden said nothing. The willows creaked in the still air. Somewhere on the far shore a dog barked and was answered by another.
-
-"He set a test for a king once," the old man said, almost to himself. "A long time ago. A king who thought he could hold everything by keeping his hand closed. The Tutor gave him a board and a set of pieces, and told him the rules. The king did not follow them. He lost, and he never forgave the Tutor for it."
-
-"What happened to the king?"
-
-"He lived a long time," the old man said, "and he never once opened his hand."
+Eden found that he was holding his breath, and he let it out slowly. The old man did not turn round, and he did not hurry. He sat with his back to the house and his face to the island, and the only sound was the drip of water from the oar blades as he lifted them clear of the lake. Somewhere on the far shore a dog barked and was answered by another.
 
 He stood up, carefully, and the boat rocked under him. He reached for the oars, and then stopped, one hand on the gunwale, and looked at Eden with his clear gray eyes.
 
-"Do not fail your test, boy," he said quietly. "Whatever it is. Do not let your hand stay closed."
-
-Eden did not answer. He did not know what the test was, and he suspected that the old man did not fully know either. But he had seen the cloth-covered board in the study once, when the door had been left open for a moment, and he had seen the old man's hand rest on it, very lightly, the way a man touches a grave he has not yet had the courage to visit.
+"Do not let your hand stay closed, boy," he said quietly.
 
 * * *
 
@@ -96,7 +92,7 @@ The mist had gone now. The lake lay blue and bright under a thin winter sun, and
 
 Halfway to the landing, the old man spoke again. He spoke in the same flat voice he had used for the boat, as if the shore were a long way away and the words had only just come to him.
 
-"The groundsman says the new cook is very bad at bread," he said. "He thinks I should dismiss her. I told him that would be unkind, since I have never eaten a loaf she made."
+"Greta has written to say the ducks are eating the herb beds, and that I am to blame for feeding them," he said. "I have told her the ducks are not my responsibility. She has not yet agreed."
 
 "Do you want me to say something?"
 
@@ -106,44 +102,40 @@ Eden stopped rowing.
 
 The boat drifted. The water murmured against the hull.
 
-The old man did not look up. He only kept rowing, steady and even, as if he had said nothing more important than the weather.
+The old man kept his eyes on the oar. He only kept rowing, steady and even, as if he had said nothing more important than the weather.
 
-"Do not look so surprised," he said. "A man who has had a name carved on a stone for ten years notices when the stone has been moved."
+"Do not look so surprised," he said. "A man who has lived on this lake for forty years notices when a boat has been moved from its mooring."
 
 Eden picked up his oar again, and pulled, and the boat turned toward the landing.
 
 * * *
 
-At the landing stage, Tobin was waiting with a blanket over his arm and a worried face. The gravel by the stage had been raked smooth that morning, and there were fresh footprints in it, large ones, that went down to the water and came back again. Eden looked at them and then at Tobin, who did not meet his eyes.
+At the landing stage, Bertram was waiting with a blanket over his arm and a worried face. The gravel by the stage had been raked smooth that morning, and there were fresh footprints in it, large ones, that went down to the water and came back again. Eden looked at them and then at Bertram, who did not meet his eyes.
 
 "Someone came early," Eden said.
 
-"The groundsman," said Tobin shortly. "He always comes early. He does not like boats."
+"The groundsman," said Bertram shortly. "He always comes early. He does not like boats."
 
 "Did he see us?"
 
-"He saw the boat. He did not see who was in it, sir." Tobin shook the blanket out and held it open. "Put this round your shoulders. You are shaking, and the old gentleman will say I let you catch a chill." He took the bow line without a word and tied it off, and then he looked at Eden and let out a small breath of relief, as if he had been waiting a long time for someone to come back in one piece.
+"He saw the boat. He did not see who was in it, sir." Bertram shook the blanket out and held it open. "Put this round your shoulders. You are shaking, and the old gentleman will say I let you catch a chill." He took the bow line without a word and tied it off, and then he looked at Eden and let out a small breath of relief, as if he had been waiting a long time for someone to come back in one piece.
 
-"Tea in the small room, sir," he said. "The fire's lit."
+"Tea in the small room, sir," he said. "The fire's lit." He said it as if the words had been waiting in his mouth since dawn, and he had been very careful not to let them out before the boat was safe on its mooring.
 
-The old man climbed out of the boat, slowly, one hand on Tobin's arm. At the top of the steps he stopped and looked back at the lake.
+The old man climbed out of the boat, slowly, one hand on Bertram's arm. At the top of the steps he stopped and looked back at the lake.
 
 "Tomorrow we will go to the house in the city," he said. "There is a board in the study. I want to show you something I have kept under a cloth for longer than you have been alive."
 
 "What is it?"
 
-"A test." He began to climb. "The Tutor left it with me. He said I would know when to use it."
+"Something I should have shown you years ago." He began to climb.
 
 "And when is that?"
 
-The old man did not answer. He only kept climbing, one step at a time, and at the top of the stairs he paused and looked down at Eden with an expression that was almost tender.
+The old man said nothing. He only kept climbing, one step at a time, and at the top of the stairs he paused and looked down at Eden with an expression that was almost tender.
 
 "Now," he said. "Come and eat. I have been told you are very thin for a boy who sleeps on roofs."
 
 Eden went up the steps after him. The stone was cold and wet under his shoes, and he counted them, because counting was something he could do with his mind while the rest of him was still on the water.
 
 Behind them, the boat knocked softly against the landing, and the water closed over the place where the oars had been.
-
-The fire in the small room was already burning when they came in, and the kettle was singing on the hob. Eden sat down in the chair by the window, where he could see the lake through the glass, flat and gray again now that the sun had gone behind the trees, and he held his cold hands out to the heat until the feeling came back into them.
-
-In the corridor outside, a door closed quietly, and the sound of Tobin's boots went away down the stairs toward the kitchen, where the new cook was no doubt making bread that would never be eaten.

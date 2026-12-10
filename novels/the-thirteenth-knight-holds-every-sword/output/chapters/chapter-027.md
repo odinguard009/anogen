@@ -120,30 +120,6 @@ She walked away down the pavement and did not look back.
 
 * * *
 
-The library was almost empty that evening. A single lamp burned at the long table by the window, and a girl from the second year was asleep with her head on a book about the old canals.
-
-Lysette sat across from Eden with the register open and her pencil moving. She had been writing for an hour. Every few minutes she stopped, looked at the window, and started again.
-
-"You are counting the reporter," Eden said.
-
-"I am counting the reporter's questions. There were nine. Three about the Ball, four about the Hollen name, and two about you." She did not look up. "The two about you were the dangerous ones."
-
-"I answered them."
-
-"You answered them the way you answer everything. Exactly, and too little." She turned a page. "The reporter is not the problem. The problem is the file that someone else opened, and the name she read out."
-
-"The Hollen affair."
-
-"Yes." Lysette's pencil stopped. "My grandfather said it was a story to frighten children. My mother said it was a debt the family had not finished paying. Nobody has ever told me what the debt was, and I have never asked, because asking would make it true."
-
-He waited, and she went on writing.
-
-"It is true now," she said at last. "The Crown has decided to read it out loud."
-
-Outside the window, the lamps along the lower road came on one by one, all the way to the river.
-
-* * *
-
 Valerius passed him twice that afternoon.
 
 The first time was in the long corridor by the chapel, where the windows let in the thin gray light of late December. The Prince came toward Eden with two guards behind him and a secretary with a stack of papers. He did not slow down. He did not look at Eden at all, but his eyes flicked over Eden's coat, and then over his hands, and then away, as if he were checking a column for an error he had already found.
@@ -182,6 +158,30 @@ She was silent for a moment.
 
 * * *
 
+The library was almost empty that evening. A single lamp burned at the long table by the window, and a girl from the second year was asleep with her head on a book about the old canals.
+
+Lysette sat across from Eden with the register open and her pencil moving. She had been writing for an hour. Every few minutes she stopped, looked at the window, and started again.
+
+"You are counting the reporter," Eden said.
+
+"I am counting the reporter's questions. There were nine. Three about the Ball, four about the Hollen name, and two about you." She did not look up. "The two about you were the dangerous ones."
+
+"I answered them."
+
+"You answered them the way you answer everything. Exactly, and too little." She turned a page. "The reporter is not the problem. The problem is the file that someone else opened, and the name she read out."
+
+"The Hollen affair."
+
+"Yes." Lysette's pencil stopped. "My grandfather said it was a story to frighten children. My mother said it was a debt the family had not finished paying. Nobody has ever told me what the debt was, and I have never asked, because asking would make it true."
+
+He waited, and she went on writing.
+
+"It is true now," she said at last. "The Crown has decided to read it out loud."
+
+Outside the window, the lamps along the lower road came on one by one, all the way to the river. A truck rattled over the bridge below, and then there was only the scratch of Lysette's pencil again, steady and careful, writing down what no one had said.
+
+* * *
+
 That night the lamps in the boys' corridor flickered once and went out, and a voice called down the dark stairs for someone to bring a lamp.
 
 Eden lay awake on his cot and listened to the building breathe.
@@ -195,5 +195,3 @@ When he did, the dream came back, and the voice was not complaining at all. It s
 "Eight," the voice said softly. "A good place to be forgotten."
 
 Eden woke with the words in his mouth, and the cold gray light of morning on the ceiling, and a sense that the forgetting was over.
-
-The lamp in the corridor came back on with a small hum. Somewhere down the stairs, a door opened and closed, and the building went on with its ordinary night.

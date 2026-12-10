@@ -1,28 +1,18 @@
-# Chapter 72: Cold Room Light
+# Chapter 72: Thread Not Thread
 
-By the time Eden shut the cold room door, the dead man's boots had already left wet marks across the floor.
+The shed stood behind the old infirmary, where the ivy had grown over the back wall and nobody had swept the step in a year. It had one window, high up and cloudy, and a door that stuck in wet weather. Inside it was cold enough that Eden could see his breath when he spoke. A table stood under a single hanging lamp, and on the table, under a grey sheet, lay the man from the alley.
 
-The marks were his and Felix's. They had dragged the seam-wrist watchman through the service lane before dawn, one arm over each shoulder, his head knocking once against Felix's back when Felix slipped on the stones. Felix had hissed, apologized to nobody, and kept moving. Eden had said nothing. There had been too much to carry and not enough hands.
+The infirmary had been a hospital once, before the city built the new one across the river. Its back wings were empty now, and the porters used them for storage, for old beds, and for the things that nobody wanted to sign for. The shed was the last of the storage. It had been locked for years, until a porter with a bunch of keys and a kind face had let them in for a few coins and asked no questions.
 
-Now it was Tuesday morning, 6 April PR 113, and the room behind the old infirmary shed smelled of stone, vinegar, and old iron. The cold sat in the walls. It made Eden's fingers stiff around the lamp handle.
-
-The body lay on the table under a sheet.
-
-Felix stood on the other side with a paper bag tucked under his arm.
+Eden had carried him there on the Tuesday morning, with Felix holding the lamp and swearing under his breath the whole way. The infirmary porter had looked at them over his glasses and said nothing. Eden had paid him in coins from the bottom of his bag, and the porter had counted them twice, as if the sum might change if he looked away. Then he had gone back to his ledger without another word, and the back gate had creaked shut behind them. The porter had seen worse things come through that back gate.
 
 "You brought food," Eden said.
 
-Felix looked down at the bag as if it had betrayed him. "I forgot it was in my hand."
+Felix looked down at the bag as if it had betrayed him. He had brought two rolls from the bakery on the corner, still warm, and he had carried them the whole length of the school road as though they might escape. "I forgot it was in my hand."
 
 "That is not better."
 
-"I know." Felix set the bag on a stool, missed the stool by half a hand, and watched the bread roll out across the floor.
-
-It stopped against the table leg.
-
-Felix stared at it.
-
-Eden stared at him.
+"I know." Felix set the bag on a stool, missed the stool by half a hand, and watched the bread roll out across the floor. It came to rest against the leg of the table, not far from the sheet.
 
 "I can still do my part," Felix said.
 
@@ -30,25 +20,19 @@ Eden stared at him.
 
 Felix pointed at the lamp. "I touched that already."
 
-Eden looked down.
-
-The lamp was in Felix's hand.
-
-That explained why Eden's fingers were only holding air.
-
-He took the lamp back.
+"Then you have done your part badly."
 
 Felix lifted both hands. "See? Team work."
 
 "Stand there," Eden said.
 
-Felix stood there.
+* * *
 
-The bread lay by the table leg like it had come to pay respects.
+Eden had not slept well since the alley. The rain had stopped sometime after midnight, but the gutters still ran, and every drip sounded like a footstep on the step outside. Each time he closed his eyes he saw the grey band on the dead man's arm, and each time it shifted in the lamp light, as though it were looking back at him. He had told himself that it was only a stitch. It was not only a stitch. He knew that much from the way the lamp moved over it.
+
+The room was quiet except for the drip of water from the gutter outside and the faint whine of the wind under the door. Eden lifted the corner of the sheet with two fingers and let it fall back again. The dead man's face was turned away, and the rain had dried on his cheek in a pale crust.
 
 Felix glanced at the dead man under the sheet and then at the bread. "Do we... offer him one?"
-
-Eden looked at him.
 
 Felix's face went red. "Not like that. I mean. Old people do that. My aunt did that. I panicked."
 
@@ -56,31 +40,13 @@ Felix's face went red. "Not like that. I mean. Old people do that. My aunt did t
 
 "I know he cannot eat bread."
 
-The words came out too loud in the cold room.
-
 Felix winced and lowered his voice. "Sorry."
 
-Eden set the lamp on the hook above the table. The light fell over the sheet and made a pale circle on the stone.
+He stood by the table with his arms folded and his shoulders up around his ears, and for a while neither of them spoke. The lamp swung very slightly on its hook, and the shadows of the bottles on the windowsill slid across the wall and back again.
 
-For a moment he did not pull the sheet back.
-
-He had seen dead men before. He had made some of them dead. That was not the part that made his stomach tighten.
-
-The part was the seam.
-
-He had seen it in the alley by lantern light, for one breath, while Felix stood over the body with his rifle still warm. A gray line under the skin. Wrong in a way Eden did not have words for.
-
-If he was right, it mattered.
-
-If he was wrong, he was about to cut open a dead man's arm in a cold room because his pride wanted a pattern.
+Felix had been quiet for almost a full minute, which was not a thing that had ever happened to Felix before, which was a record for him, and Eden had felt the silence press on his neck the whole time. Then Felix began to pace, three steps to the window and three steps back, with his hands jammed in his pockets and his jaw moving as though he was chewing on the next thing he meant to say.
 
 Felix watched him. "We can still walk out," he said. "Put the sheet back. Take the ledger to Lysette Hollen. Let the police do police things."
-
-Eden kept his eyes on the covered arm.
-
-Hollen had seen him at the warehouse. He had taken the route slips and the ledger from under her raid. Walking into a police room with a dead body and a stolen bundle was not a clean path.
-
-It was also not the worst thing he had done this week.
 
 "The police saw the crates," Eden said. "They did not see this."
 
@@ -88,43 +54,23 @@ Felix looked at the sheet. "Maybe they saw enough."
 
 "Maybe."
 
-The lamp flame clicked softly in the glass.
-
-Eden thought of the grafted docker at the docks. The gray seam in the watchman's wrist. The crate mark he had seen for half a second when they dragged the body out.
-
-Too many pieces.
-
-He could leave them for someone else.
-
-He did not trust someone else.
-
-That was pride, too.
-
-He pulled the sheet back.
-
-The watchman's face was the same as it had been in the alley. Eyes half open. Mouth slack. Dirt on one cheek. He looked younger in the cold room, which made it worse.
-
-Felix made a small sound and looked away.
-
 "Sorry," he said again, quieter.
 
-Eden folded the sheet down to the elbow.
+* * *
 
-The seam was there.
+Eden had seen dead people before, in the lamp-house and in the cold back corridors of the arena, and every time the same small thing had happened. The face went first, then the hands, then the rest. It was the sleeve that stayed with him. in the lamp-house, and he had learned not to look too long at their faces. The arm was harder. It had been a strong arm once, with a working man's shoulder and a callus across the palm. Someone had cared enough about it to bind the wrist with clean linen, and then someone else had torn the linen away to show the seam.
 
-A gray line ran under the skin from wrist to elbow, faint but clear in the lamp light. Not a cut. Not a scar. Not a burn.
+Eden bent low over the dead man's arm. The sleeve had been torn at the cuff, and the skin beneath it was pale and cold. The seam ran along the inside of the forearm, neat and deliberate, the same grey stitch as the measurers' coats and the watchman's wrist.
 
-Felix leaned in despite himself. "It looks like thread."
+Except it was not stitched at all. He saw that now, with the lamp close. The grey line did not sit in the skin the way thread sits in cloth. It lay on top of the skin in a fine, smooth band, like a thread drawn over water, and where the lamp light fell across it the band seemed to shift, very slightly, as if it had a life of its own.
+
+Felix leaned in despite himself, and his breath caught when he saw how close the band came to the edge of the sleeve. "It looks like thread."
 
 "Don't touch it," Eden said.
 
 "I wasn't going to touch it."
 
-Felix's hand stopped in the air.
-
-Eden gave him a look.
-
-Felix pulled the hand back and put it in his pocket.
+Eden moved the lamp an inch to the left, slowly, the way he would move a hand toward a sleeping dog. The grey band moved with it. It slid along the forearm like a shadow following a lamp, and when he stopped, it stopped too, and a thin line of light lay along its edge.
 
 "Team work," Felix muttered.
 
@@ -134,51 +80,23 @@ Felix pulled the hand back and put it in his pocket.
 
 "Watch it anyway."
 
-Felix turned toward the door. He took the job seriously for three breaths, then looked back over his shoulder.
-
-Eden let him.
-
-He took the small knife from his belt and held it over the seam.
-
-The metal caught the lamp light.
-
-He did not cut deep. He only laid the flat of the blade beside the line and pressed lightly, testing the skin the way he would test a bad plank.
-
-The seam did not feel like metal.
-
-He shifted the blade and scraped gently with the side of the small knife.
-
-It did not feel like string either.
-
-String would catch. String would lift. String would give the knife something to fight.
-
-This did nothing.
-
-It sat under the skin like a shadow that had forgotten how to leave.
-
 Felix swallowed. "Well?"
+
+He went to the door and stood with his back against it, staring at the empty yard through the gap, and his breath made small clouds in the cold. He called without turning.
 
 "Not metal," Eden said.
 
 "Good. I hate metal in people."
 
-Eden looked at him.
+"It is not string either."
 
 Felix shrugged. "I hate all things in people. That one just sounded worse."
 
-Eden moved the lamp.
+* * *
 
-He lifted it off the hook and brought it closer to the arm.
+The clock on the wall of the shed had stopped at a quarter past four. Its pendulum hung still behind the glass, and a little rust had gathered on the brass. Nobody had wound it in a long time, and the hands had gone a little crooked with damp. Felix looked at it once and then looked away, as though it was an accusation.
 
-The gray line shifted.
-
-Eden stopped.
-
-He brought the lamp back.
-
-The line shifted again.
-
-It was small. If he had blinked, he might have missed it. But when the light moved, the seam moved with it, sliding under the skin like it was following the lamp.
+Eden moved the lamp again, slowly, and then again, and the grey band slid with it each time. He did not know what it was, and he did not like the fact that he could not say what it was not, either, not with any certainty. He was sure of only three things. It was not metal, because metal did not ripple in the light. It was not string, because string did not follow a lamp. And it had come out of the man's arm in a line as neat as a surgeon's seam, which meant that someone had put it there with care.
 
 Felix leaned so far over the table his nose almost touched the dead man's sleeve. "Did that move?"
 
@@ -188,57 +106,15 @@ Felix leaned so far over the table his nose almost touched the dead man's sleeve
 
 "No."
 
-Felix went very still.
-
-The cold room suddenly felt too quiet.
-
-Eden moved the lamp to the left.
-
-The seam followed.
-
-He moved it to the right.
-
-The seam followed.
-
-He lifted the lamp higher.
-
-The line thinned, then settled when he brought the light back down.
-
-Felix took one step back. His heel hit the stool. The stool squeaked.
-
-He froze, hands up, as if the stool might report him.
-
 "Sorry," he whispered.
 
-Eden did not answer.
-
-He lowered the lamp again and watched the line.
-
-Not metal.
-
-Not string.
-
-Not still.
-
-He wanted to give it a name. Names made things easier to carry.
-
-He did not have a true name for this. Graft was the word they had used at the docks, but that was a guess wearing a coat.
-
-So he kept the fact and left the name alone.
+Eden held the lamp still, and the band stopped moving. Then he lifted it, very gently, and the band slid again, the same way, as if it wanted the light.
 
 "Moves with the lamp," he said.
 
 Felix nodded too fast. "I hate that."
 
-Eden hung the lamp back on the hook.
-
-The seam stayed where it was.
-
-The room did not get warmer.
-
-* * *
-
-Felix rubbed both hands over his face. "So what do we do? We cannot take his arm to Hollen. We cannot take Hollen to his arm. We cannot leave it here because this is a shed behind an infirmary and some old man is going to walk in looking for bandages."
+Felix rubbed both hands over his face. When he took them away his eyes were red and he looked older than he had a week ago. "So what do we do? We cannot take his arm to Hollen. We cannot take Hollen to his arm. We cannot leave it here because this is a shed behind an infirmary and some old man is going to walk in looking for bandages."
 
 "We look at the crate," Eden said.
 
@@ -246,33 +122,21 @@ Felix lowered his hands. "The crate."
 
 "The one we dragged out with him."
 
-Felix looked toward the corner where they had left it under a tarp. The crate was small, dark with rain, and still marked by the broken edge where the watchman had dropped it in the warehouse.
-
 "I told you to leave that," Felix said.
 
 "I did not."
 
-Felix stared at him.
-
-Eden picked up the lamp and carried it to the corner. The light moved across the stone floor, over the bread by the table leg, over the sheeted body, and onto the tarp.
-
-Pride again.
-
-He knew it.
-
-The smart move was to leave the crate shut, copy the mark in his head, and get the body buried under enough lies to buy time. Hollen had already seen his face at the warehouse. If this room was found, there would be no story clever enough to make him look harmless.
-
-He also knew he would have hated himself more for not looking.
-
 "Help me," he said.
+
+* * *
+
+Outside, a bell rang across the infirmary yard for the change of shifts. Footsteps crossed the cobbles, paused, and went on again. Felix froze, then let his breath out in a long, slow stream when the steps faded.
+
+The crate sat on the floor by the wall, split along one side, with the lid propped against it. Eden had carried it from the warehouse in the rain with his bad shoulder screaming at every step, and he had not opened it since. He crouched beside it now, and the cold of the boards came up through his trousers.
 
 Felix came over. "Fine. But if something jumps out, I'm throwing you first."
 
 "Fair."
-
-They took the tarp off together. Felix grabbed one side and pulled too hard. The tarp slid, caught on the crate corner, and nearly took the lamp with it.
-
-Eden stepped back and lifted the lamp clear.
 
 "Slow," he said.
 
@@ -280,102 +144,28 @@ Eden stepped back and lifted the lamp clear.
 
 "You are fast in bad ways."
 
-Felix made a face and tried again. This time he pulled the tarp inch by inch while Eden held the lamp steady over the crate.
-
-The wood was damp. The iron bands were dull. A split ran down one side where it had hit the floor.
-
-Eden set the lamp on a box and crouched.
-
 Felix crouched beside him. "If this is another stone that bites hands, I'm leaving."
+
+Felix crouched close enough that their shoulders touched, and he held his breath as Eden lifted the broken lid and set it aside. Inside, wrapped in oilcloth, lay a bundle of papers and a small, dull stone that did not glow. Eden turned the stone over with one finger. There was a stamp pressed into the base of it, small and sharp and very neat.
 
 "Then leave."
 
-Felix did not leave.
-
-Eden ran his fingers along the lid. No heat. No hum. No wrong pressure like the volatile crates in the warehouse.
-
-He found the latch and opened it.
-
-Felix leaned back anyway.
-
-Inside were straw, oilcloth, and three small lamp-stone cases. Two were empty. One still held a cracked stone wrapped in cloth.
-
-Eden did not touch the stone. A cracked stone was a bad bet in a cold room with one lamp and nowhere to run.
-
-He touched the oilcloth instead.
-
-Under it, stamped into the wood, was a mark.
-
-A house mark.
-
-A merchant mark.
-
-Kell.
-
 Felix saw it at the same time. "That's his."
 
-Eden did not answer.
-
-The lamp light sat on the stamp and made the letters easy to read.
-
-Kell.
-
-Not a rumor.
-
-Not a story passed through a dock.
-
-A stamp on a crate beside a dead man with a seam under his skin.
+Felix did not leave. He leaned in, and his eyes went to the stamp, and he saw it as Eden had. "That's Kell's," he said.
 
 Felix looked from the stamp to the covered body. "So he wasn't just buying bread and being rich."
 
 "No."
 
-Eden stood.
-
-The room felt smaller than before.
-
-He had the ledger. He had the route slips. He had a dead man whose arm moved with lamplight. Now he had Kell's stamp on the crate.
-
-The stamp made the choice uglier. Leave it, and someone else would own the thread. Take it, and every hand on it became his problem.
-
-Too much to carry.
-
-Too much to leave.
-
 Felix wiped his palms on his coat. "What do we do?"
 
-Eden looked at the stamp, at the lamp, at the sheet on the table.
+Eden did not answer at once. He unfolded the top paper with two fingers. It was a route sheet, in a neat clerk's hand, with the warehouse marked in red and three dates written beside it. The second date was the Monday, and the third was the morning after the procession. Under the dates somebody had written a single word in pencil, and then rubbed it out so hard that the paper had torn.
 
-He still did not have a name for the seam.
+Eden did not answer at once. He was looking at the oilcloth, and at the papers beneath it, which were stamped with the same small mark. Then he looked back at the table, at the grey sheet and the thread-like band that moved whenever the lamp did.
 
-He had a name for the crate.
+The door creaked behind them. It was a small, tired sound, and it sent Felix's heart racing through his whole body, Eden could see it in the way he jumped.
 
-As if called by the thought, the floorboard in the hall creaked.
-
-Eden and Felix both went still.
-
-The creak came again.
-
-Closer.
-
-Felix looked at Eden.
-
-Eden pulled the tarp back over the crate and stepped in front of the table.
-
-He moved fast, but not fast enough to look calm.
-
-The latch lifted.
-
-The door opened.
-
-Ysolde stood in the doorway with rain on her shoulders and a key in her hand.
-
-Her eyes went from Eden to Felix to the sheet-covered table.
-
-Then to the bread on the floor.
-
-Then to the crate corner under the tarp.
-
-Then back to Eden.
+The door creaked behind them. Felix spun round, and his hand went to his belt. Ysolde stood in the gap with her coat buttoned to the chin and a folded paper in one gloved hand.
 
 "If you are hiding a body," she said, "you should not hide it this badly."

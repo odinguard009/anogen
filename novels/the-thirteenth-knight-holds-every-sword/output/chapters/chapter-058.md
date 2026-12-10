@@ -1,56 +1,56 @@
-# Chapter 58: Socks
+# Chapter 58: Nineteen
 
-"Happy birthday." Felix said it too loudly for a dorm room.
+"Happy birthday."
 
-On Wednesday morning, 3 March PR 113, Eden sat on the edge of his bed and pulled on one boot. The room was cold. Pale light came through the narrow window and lay across the floorboards in a thin strip.
+Felix said it too loudly for a dorm room, and then looked round to see if anyone had heard him. Nobody had. The room was empty except for the two of them and the cold light coming through the single window, and the sound of somebody's boots going down the corridor outside.
 
-Felix stood in the doorway holding a small pie box like it was a prize. "It is not a big birthday," Eden said.
+He stood in the doorway holding a small pie box like it was a prize he had won at a fair.
 
-"It is a birthday," Felix said. "That is enough. You are nineteen. Old."
+"It is not a big birthday," said Eden, from his bed.
 
-"I'm nineteen," Eden said.
+"It is a birthday," said Felix. "That is enough. You are nineteen. Old."
 
-"Old," Felix repeated.
+"I'm nineteen," said Eden.
 
-Eden pulled on the other boot. There was no party. No bell. No line of people waiting outside the door. That was fine. He had never known what to do with people singing at him before breakfast.
+"Old," Felix repeated, with deep satisfaction, and came in and put the pie box on the table.
 
-A dorm runner came down the hall and stopped at their room. "Wren?" he asked.
+* * *
 
-"Yes," Eden said.
+A dorm runner came down the hall and stopped outside their door. He was a thin boy with a blue armband and a cap pushed back on his head, and he looked as if he would rather be anywhere else on the third day of March.
 
-The runner handed him a brown box and a thin letter. "From the Duke's house."
+"Wren?" he asked.
 
-Felix's eyebrows went up. The runner left before either of them could ask anything else.
+"Yes," said Eden.
 
-Eden sat back on the bed with the box in his lap. Felix leaned in so close his shoulder bumped Eden's. "Open it."
+The runner handed him a brown box and a thin letter sealed with dark green wax. "From the Duke's house." He walked off before anyone could ask him anything else.
 
-Eden cut the string and opened the lid.
+Eden sat back on the bed with the box in his lap. Felix leaned in so close that his shoulder bumped Eden's.
 
-Inside were socks.
+"Open it," Felix said. "Open it. Open it."
 
-Gray socks.
+"I am opening it."
 
-Three pairs.
+"Open it faster."
+
+Eden lifted the lid. Inside, folded neatly on top of a layer of tissue paper, was a pair of thick gray wool socks, with a darned heel and a small brass button sewn at the ankle.
 
 Felix stared at them. "Socks," he said.
 
-"Yes," Eden said.
+"Yes," said Eden.
 
-Felix waited, as if more things might appear under the socks. Nothing did. He picked up one pair and held it up by two fingers like evidence from a crime. "He sent you socks."
+"He sent you socks."
 
-Eden took the letter. The Duke's writing was short and neat.
+Felix waited, as if more things might appear under the socks if he was patient enough. Nothing did. He picked up one pair and held it to the window, turning it over, and then looked at the button for a long time.
 
-Eden. You are nineteen. Wear warm socks. Do not cause trouble. - Father
+"Is it bad?" he asked. "The letter. Is it bad?"
 
-Eden read it once. Then once more.
+"No," said Eden.
 
-Felix watched his face. "Is it bad?"
+He broke the seal and unfolded the single sheet. The handwriting was large and sloping, the kind of hand that had never once been forced to wait for a pen. It said very little. Eden read it through twice, and then folded it up again and put it back in the box.
 
-"No," Eden said.
+Felix looked offended on his behalf. "Socks and do not cause trouble?" he began, reading upside down.
 
-He folded the letter and put it back in the box. Felix looked offended on his behalf. "Socks and do not cause trouble?"
-
-"Yes," Eden said.
+"Yes," said Eden.
 
 "That is it?"
 
@@ -58,326 +58,182 @@ He folded the letter and put it back in the box. Felix looked offended on his be
 
 Felix made a sound through his nose. "I would at least send cake."
 
-"You brought a pie," Eden said.
+"You brought a pie," said Eden.
 
-Felix lifted the box. "Exactly. I am better than a duke."
+Felix lifted the box, very proud. "Exactly. I am better than a duke."
 
-He set the pie on the desk and opened it. The pie was a little crushed on one side. A note sat on top, written in Felix's rough hand.
+* * *
 
-Eden read it.
+The pie was crooked and a little crushed on one side, and the card had been stuck to the lid with a blob of jam. Felix had carried it across the school with both hands and his tongue between his teeth, and he had put a card on top of it, written in his own large round letters.
 
-Do not share it with the lamp-house Veil.
+*Do not share this with the lamp-house Veil.*
 
-He looked at Felix.
+"It is a thoughtful gift." Felix was watching him read it.
 
-Felix grinned. "It is a thoughtful gift."
+"It is a strange gift," said Eden.
 
-"It is a strange gift," Eden said.
+"Strange is memorable," said Felix. He picked up the card and waved it once in the air. "Also practical. If a Veil asks for pie, say no."
 
-"Strange is memorable," Felix said. He picked up the note and waved it once. "Also practical. If a Veil asks for pie, say no."
+"Thank you."
 
-Eden looked at the socks, the short letter, and the crushed pie. Nineteen. The number felt bigger in other people's mouths than it did in his chest.
+"And do not give one to the Duke. He will eat the whole thing and write a ballad about it."
 
-He put the pie note in his pocket so Felix would stop waving it around.
+Eden laughed. He had not expected to. The laugh surprised him more than the pie had. It came out of him quite suddenly, like a cough, and Felix looked so pleased with himself that Eden nearly laughed again.
 
-"Come on," he said.
+Felix cut the pie with a spoon, very badly, and handed him the first slice. Then he sat back on the windowsill and folded his arms.
 
-"Breakfast?" Felix asked.
+"Happy birthday, Wren," he said, and his voice was warmer than before.
 
-"Class," Eden said.
+* * *
+
+They went down to the yard after breakfast. Eden carried the pie box under his arm, and it weighed almost nothing now. The morning was cold and bright, and the frost was melting off the roofs in thin silver lines. A pigeon walked along the gutter above them, pretending it had business there. Somewhere near the gate a small crowd had gathered round a truck of crates, and somebody was shouting about a delivery.
+
+"Breakfast?" Felix asked, halfway across the yard.
+
+"Class," said Eden.
 
 Felix sighed. "Old and boring."
 
-Eden took the socks and put them in the drawer. He kept the letter in his hand for one more moment. His father's words were the same as always. Short. Plain. No room to stand in them for long.
+On the path a thief was waiting for them. Eden had seen him twice that week, near the kitchen door, and had not thought anything of it until now. He was a thin, wiry boy with a shifty smile and a jacket too big for him, and he was leaning against the wall with his hands in his pockets as if he had been there all morning.
 
-Then he put that away too.
+"Happy birthday," he said.
 
-They went down to the wash room with the other boys. The water was cold. Someone complained. Someone else stole someone else's towel and got chased down the hall. Felix told the towel thief happy birthday by mistake and had to explain that it was not his birthday.
+"It is not a happy birthday," said Felix. "It is a boring one."
 
-"It could be," the thief said.
+"It could be," said the thief.
 
-"It is not," Felix said.
+"It is not," said Felix.
 
-"That is what someone whose birthday it is would say," the thief said.
+"That is what someone whose birthday it is would say," said the thief, and grinned.
 
-Eden dried his face and let them talk.
+* * *
 
-In class, no one said anything. That was good. Rowan gave him an extra piece of bread at breakfast and then looked away like it had happened by accident. Clara smiled at him once and did not make it into a thing. Seraphine asked him why he looked older and then answered her own question before he could speak.
+Seraphine was sitting on the low wall by the library steps, swinging her legs and eating an apple. She saw them coming and held up the apple like a toast.
+
+"Nineteen," she said. "Old."
+
+"I said that," said Felix, pointing at her.
 
 "Because you are old now," she said.
 
-Felix pointed at her. "I said that."
+"Then you were right once," said Seraphine. She threw the apple core into the flower bed and jumped down. "Did you get my present? I put it in your coat when you were not looking."
 
-"Then you were right once," Seraphine said.
+Eden checked his coat. In the inside pocket was a tiny paper bird, folded very neatly, with its wings open.
 
-Felix looked wounded.
+"Thank you," he said.
 
-Eden ate the bread.
+"Do not tell Felix. He will want one."
 
-The morning went by in lessons and drills. Swords on wood. Chalk on board. Boots on stone. It was all normal. He liked normal. Normal did not ask questions.
+"I have had one since the Wall," said Felix, offended.
 
-At noon, when the yard bell rang, Felix found him by the stairs.
+"Then you are not special," said Seraphine, and walked off up the steps.
 
-"I have to help Rowan find his lost book," Felix said.
+* * *
+
+Rowan came running round the corner of the library at a full sprint, with his coat flapping and his arms full of books.
+
+"I have to help Rowan find his lost book," Felix said, and went after him without looking back.
 
 "Again?" Eden asked.
 
-"Rowan says it was stolen," Felix said.
+"Rowan says it was stolen," Felix called over his shoulder.
 
 "By who?"
 
-"By the wind," Felix said. "I did not ask more."
+"By the wind," said Felix. "I did not ask more."
 
-He looked at Eden for a second.
+Eden watched them go. The yard was emptying, and the cold was getting into everyone's sleeves. Then he turned, and found that Lysette was standing on the library steps behind him, with her register under her arm and a slate in her hand. She had been there the whole time, quite still, watching the pie box in his arms.
 
-"You all right?" he asked.
+"You all right?" she asked.
 
-It was a simple question. Felix asked simple questions when he meant bigger ones.
+"Yes," said Eden.
 
-"Yes," Eden said.
+She did not believe him. She had not believed him since the Wall, either. He could see it in the set of her mouth. But she only came down the steps, one at a time, and stopped at the bottom in front of him.
 
-Felix nodded, took the answer, and ran off.
+"Eden," she said.
 
-Eden watched him go.
+He stood up a little too fast, and then sat down again on the wall. "Lysette," he said.
 
-Then he took the pie box from under the bench where he had left it and went out into the yard.
+She looked at the crooked pie box. "Felix?" she asked.
 
-* * *
-
-The yard was warm for March.
-
-By afternoon the classes were done and the benches near the wall were full of students. Eden sat with the pie box beside him and ate the one piece Felix had cut before running off.
-
-The pie was too sweet. He ate it anyway.
-
-He watched the yard while he ate. First-years ran past with practice swords. Two older students argued over a map near the gate. A teacher carried a stack of forms and looked tired of paper.
-
-It was the kind of day that made the school feel safe.
-
-Eden knew better than to trust that feeling.
-
-He brushed crumbs from his fingers and looked at the pie box. The crushed side had gotten worse in his bag. It looked sad and honest.
-
-Lysette came across the yard with her notebook under her arm.
-
-She stopped in front of the bench. "Eden," she said.
-
-He stood up a little too fast, then sat down again. "Lysette," he said.
-
-She looked at the pie box. "Felix?" she asked.
-
-"Yes," Eden said.
+"Yes," said Eden.
 
 "That explains the shape," she said.
 
-Eden looked at the crushed side of the pie. "Yes," he said.
-
-Lysette sat on the other end of the bench.
-
-For a moment she said nothing. A group of first-years ran past with practice swords. Someone laughed near the gate. The wind moved the edge of Lysette's notebook paper.
-
-She opened the notebook.
-
-She did not look at the page.
-
-"Can I ask you something?" she said.
-
-Eden's hands went still. "Yes," he said.
-
-She looked at him. Not at his shoulder. Not at the pie. At him.
-
-"When you stand in front of people," she said, "and they all look at you, what do you do?"
-
-Eden waited.
-
-The question was simple.
-
-It was also not the question he had thought she would ask.
-
-He thought about the hall. The orb room. The yard. The way eyes could find him when he wanted to be nobody.
-
-He gave her the true answer.
-
-"I count exits," he said.
-
-Lysette blinked.
-
-Then she looked down at her notebook.
-
-She wrote it.
-
-One line.
-
-Her pen moved once, then stopped.
-
-She did not underline it.
-
-She did not write his name.
-
-She closed the notebook. "That is useful," she said.
-
-"Yes," Eden said.
-
-She stood up.
-
-"Happy birthday," she said.
-
-Eden looked at her. "How did you know?" he asked.
-
-Lysette held the notebook against her side. "I read forms," she said.
-
-Then she walked away across the yard.
-
-Eden sat on the bench.
-
-The pie was still too sweet.
-
-The place beside him felt empty in a way he did not have a word for.
-
-He sat there a little longer than he needed to. The sun moved. The shadow of the wall moved with it. Students came and went.
-
-When he stood up, he picked up the pie box and closed the lid carefully, as if that mattered.
+Eden looked at the crushed side of the pie, where Felix had sat on it on the way across the yard. "Yes," he said.
 
 * * *
 
-In the evening, Eden and Felix went down to the dock road to carry a box for the kitchen.
+Lysette sat down beside him on the wall. The wall was cold, and the stone had kept the night's frost in its cracks. She did not touch him. She put the slate on her knees and looked straight ahead at the library's tall doors.
 
-The river smelled of wet rope and fish. Lanterns burned along the dock. Workers shouted over the sound of crates hitting wood.
+"Can I ask you something?" she said.
 
-Felix walked beside Eden with the empty small trolley between them. "Did she like the pie?" Felix asked.
+Eden's hands went still on the box. "Yes," he said.
 
-"She did not eat it," Eden said.
+She was quiet for a while. Her fingers tapped the slate once, then stopped. A bell rang across the yard for the first lesson. Somebody laughed on the steps. Lysette waited until the sound had died away before she spoke again.
 
-"That means no," Felix said.
+"When you stand in front of people," she said, "and they all look at you, what do you do?"
 
-"It means she did not eat it," Eden said.
+He thought about it honestly. The yard, the Wall, the Assembly gallery with its gray window square, the Lanternhouse showroom under its white lamp. He thought about the faces that turned toward him in every room, and the way his own face went still in answer.
 
-Felix thought about that. "Still no," he said.
+"I count exits," he said.
 
-The road narrowed near the dock office. Hand trucks were not allowed on the planks, so men moved goods by hand and by small trolleys on the stone road. The wheels of their small trolley rattled over the stones.
+Lysette was silent for a moment. Then she opened the slate and wrote something on it with a small grey pencil. He did not try to read it.
 
-A boy ran past carrying a rope coil. Two dock workers argued about where to put a stack of barrels. The evening bell rang somewhere upriver.
+"That is useful," she said.
 
-They reached the dock office.
+"Yes," said Eden.
 
-A dock clerk stood by a board with chalk marks all over it. Behind him, workers rolled mana-stone crates off a barge.
+She closed the slate and stood up, and picked up her register, and for a moment she looked down at him with something in her face that he could not name, and did not want to.
 
-Eden saw the mark on the crate before he saw the clerk's face.
+"Happy birthday," she said.
 
-Lanternhouse.
+Eden looked up at her. "How did you know?" he asked.
 
-The black crate mark was clean and fresh.
+Lysette held the slate against her side. "I read forms," she said, and went back up the steps toward the library, very straight, very quiet.
 
-Felix saw it too. He stopped walking. "That is Kell's," he said.
+* * *
 
-The dock clerk heard him. "First shipment," the clerk said. "Came in this evening. Big one."
+Felix found him at the gate at noon, once the lessons were over, with the empty pie box under his arm and his face full of mischief.
 
-Eden looked at the crates.
+"Did she like the pie?" he asked, falling into step beside Eden.
 
-There were many.
+"She did not eat it," said Eden.
 
-Too many for one school.
+"That means no," said Felix.
 
-Too many for one quiet deal.
+"It means she did not eat it," said Eden.
 
-A worker pried one lid open so the clerk could check the load. The lamplight hit the stones inside.
+Felix thought about this as they walked down the gravel path toward the school road. The gravel crunched under their boots, and somewhere behind them a bell rang the half hour. Then he nudged Eden's arm with his elbow, and grinned, and said, in a voice meant to carry, "Old and boring, that's you. Happy birthday, Wren."
 
-Eden stepped closer.
 
-For a moment he thought he saw a thin line under the pale surface.
 
-He looked again.
+* * *
 
-The worker shifted the lid and the light moved. The stone looked clean.
+The docks were on the river road, a short walk from the showroom, where the cranes stood against the pale sky like the frames of old birds. A barge was tied up at the long quay with its hatch open. Men in gray coats were carrying crates up the ramp two at a time.
 
-Felix leaned in beside him. "What?"
+Felix saw it first. He stopped walking. The pie box banged against his knee and he did not even notice. "That is Kell's," he said.
 
-"Nothing," Eden said.
+The dock clerk heard him. He had heard that name a great many times that week, and he did not seem to think it was anything special. He was a short man with a chalk board under one arm and a pencil behind his ear, and he looked up with a friendly, tired face. "First shipment," the clerk said. "Came in this evening. Big one."
 
-It might have been nothing.
+Eden watched the crates go up the ramp. Each one was stamped with a small gray seam, and the seams were not all the same width. The crates were heavy, and the men carried them with their backs bent and their faces set. They were all the same size, and they all had the small gray seam stamped on their lids.
 
-It might have been the same seam he had seen under Kell's lamp.
+"What?" said Felix, leaning in beside him.
 
-The clerk snapped his board shut. "Keep moving," he told the workers. "Three more loads after this."
+"Nothing," said Eden.
 
-"Three?" Felix said.
+The clerk snapped his board shut. The workers grumbled and lifted another crate between them. "Keep moving," he told the workers. "Three more loads after this."
+
+"Three?" said Felix.
 
 The clerk nodded. "And more next week."
 
-Felix looked at Eden.
+Felix leaned closer to Eden, and his voice dropped. He glanced over his shoulder to be sure the clerk was not listening, and then looked straight back at the crates. "Stone shipment?"
 
-Eden said nothing.
-
-The dock was loud around them, but the words sat heavy anyway.
-
-Three more loads.
-
-Next week.
-
-This was not a small order.
-
-Felix leaned closer to Eden. "Stone shipment?"
-
-"Yes," Eden said.
+"Yes," said Eden.
 
 The clerk tapped the board with his chalk. "Lanternhouse stone shipment," he said. "All signed and paid."
 
-He sounded proud of it.
+Felix shifted the kitchen box in his arms. It was the box with the broken pie, and it had begun to smell faintly of jam. "What do we do?"
 
-Eden looked at the black mark on the crate again. The same clean name. The same clean business.
-
-He thought of the school contract. The side gate. The gray seam under the lamp.
-
-Kell was not just selling to one room now.
-
-He was filling the dock.
-
-A man with a full smile and a white card had written Eden's name down like it was nothing.
-
-Now his stones were everywhere.
-
-Felix shifted the kitchen box in his arms. "What do we do?"
-
-Eden watched a worker roll another crate down the plank.
-
-"Not here," he said.
-
-It was the same answer he had given before.
-
-He hated that.
-
-But the dock was full of eyes.
-
-And Kell's name was on every board.
-
-He touched the pie note in his pocket. The paper was still there, bent from the fold.
-
-Felix had meant it as a joke.
-
-It did not feel like one now.
-
-Not with gray seams.
-
-Not with dates in ledgers.
-
-Not with crates landing in the city like rain.
-
-Eden took the pie note out, looked at Felix's rough writing once, and put it back.
-
-A Veil in a school blazer had died two nights ago.
-
-Kell's stones were still coming.
-
-"Come on," Eden said.
-
-They picked up the kitchen box.
-
-The small trolley wheels rattled over the dock stones as they turned away.
-
-Behind them, the workers kept unloading Kell's crates.
-
-One by one.
-
-The river kept moving.
-
-The crates kept coming.
+"Not here," said Eden. His voice was low and steady, the way it had been on the Wall, when it had mattered most. He turned away from the ramp and the crates and the gray seams. "Come on."

@@ -1,380 +1,179 @@
-# Chapter 33: Extra Pair
+# Chapter 33: Royal Inspection
 
-The bellwire clattered before breakfast. It ran along the wall corridor in a thin iron line, shaking hard enough to rattle the hooks.
+The bellwire rang at the seventh hour on the morning of the seventh of January, a thin high note that ran along the top of the Wall from the gate to the east tower, and every man and cadet on the south face stopped what he was doing.
 
-Eden was halfway through lacing his boot when the sound hit. Felix froze with a piece of bread in his mouth. Rowan looked at the wire.
+"Inspection," said Dace, from the foot of the stair. He did not raise his voice. He never did. "The king comes up the road at nine. He will look at the boots first and the faces second. He will not look at the boots of anyone who is standing still. Stand still."
 
-Lysette was already standing. "Inspection," she said.
+They stood still.
 
-She said it like she had been awake longer than the rest of them.
+Eden stood at the end of the line with his rifle grounded and his boots polished to a shine that had cost him an hour of his sleep. Beside him, Felix was not standing still. Felix was swaying slightly, looking at the sky, and making faint humming noises through his nose.
 
-Maybe she had.
+"Stop that," said Eden under his breath.
 
-Her coat was buttoned to the throat. Her hair was pulled back tight. There was a pale tiredness around her eyes that the cold made sharper.
+"I am not humming," said Felix. "I am breathing in a tune."
 
-Eden noticed all of it and still missed the obvious thing.
+Lysette stood on Eden's other side, with her register buttoned inside her coat and her hands in her sleeves. She had not spoken since the bell. Her lips were pale. Her shoulders were drawn up tight, the way they went when the wind came over the Wall, and she was shivering in short, controlled jerks that she was clearly trying to hide.
 
-The word moved through the barracks faster than the wire. Boots. Coats. Boards. Names.
+Eden noticed it only because he was looking at her, and he looked away quickly, because he did not want her to know he had seen.
 
-A Wall clerk came down the row shouting for lines. Not shouting. His mouth moved. The sound was there, thin and sharp in the cold.
+He had not noticed the cold. He had been thinking about the king.
 
-Choir silence had lifted in the night, but the wall still felt like it was listening. Eden pulled his coat on and stepped into line.
+In the barracks that morning, before the bell, he had lain awake on his cot for an hour with the gray light coming through the shutters. He had heard the men dress around him in silence.
 
-Soldiers straightened. Cadets tried to look older than they were. Then the clerk said the thing no one wanted.
+He had heard the clink of rifles being racked, and somebody's cough. He had heard Felix sigh in his sleep and mutter about a cake. He had gone over the list of things the king might ask, one at a time, the way he went over a line of chalk on a wall, and he had found nothing in the list that frightened him more than the thought of being asked his name.
 
-"The king."
-
-The line changed. Not much. Enough.
-
-Spines went straighter. Hands stopped fidgeting. A man near the door spat into his palm and wiped his boot heel.
-
-Eden kept his face still. A royal inspection. Bad place. Bad timing. He kept his eyes forward and made himself plain.
-
-Around him, cadets checked each other.
-
-Straps. Buttons. Hair.
-
-Rowan tried to flatten his collar.
-
-Felix whispered, "Do I look innocent?"
-
-"No," Rowan whispered back. "Rude."
+He had decided, somewhere around the third hour of lying awake, that he would answer every question with the shortest true word he had.
 
 * * *
 
-The king came with too few guards to be careless. That was the first thing Eden noticed.
+The king came up the road in a black motorcar with gold wheels and four white horses, and the sound of the horses carried all the way to the wall, a steady clatter of hooves on the frozen stone.
 
-A king who needed a crowd would have brought one. This one brought six. Enough to kill trouble. Not enough to look afraid.
+Eden had seen the king only once before, at the palace, from the far end of a long hall.
 
-He had come to see the Wall after the Choir's night, and a king who wanted to be seen at the broken stretch came on foot. Snow had started again. Fine grains of it caught in his cloak and melted there. Ysolde walked half a step behind him in her dark coat.
+He had stood at the back with the other students and kept his face still while the trumpets sounded. He had been sure, the whole time, that the king's eyes were moving along the back row, looking for him. He had been a tall shape in a red coat then, with a face that was hard to remember once it had gone past the lamps. Up close, from the walkway, the king was smaller than Eden had thought. He was a heavy man in a plain gray uniform with a sword at his hip, and when he stepped out of the motorcar he looked up at the Wall with an expression that was almost fond.
 
-She looked like she had not slept. She looked like no one would dare mention it.
+Behind him came Ysolde.
 
-The Wall officers stood straighter than Eden had seen all week. Even Okoru's jaw was set. No one looked at the king's face for long.
+She wore her neat plain coat and her hair pinned back, and she carried a leather case under one arm. Her face was pale and tired. When her eyes passed over the line of cadets, they did not pause on anyone, but they touched the end of the line, and Eden felt them touch him, and then they moved on.
 
-The king moved down the line slowly. He did not smile. He did not frown.
+Behind Ysolde came an aide, a thin young man with a clipboard and a face that had clearly been told to look severe and was trying very hard.
 
-He looked at faces the way a smith looked at cracks. He stopped once to ask a soldier his post, once to touch a cracked strap on a shield, once to look at the frost on the inner gate.
-
-Nothing wasted. Nothing kind.
-
-When he passed Eden, Eden lowered his eyes a fraction. Cadet Wren. Just another name on a winter wall.
-
-He felt the king's gaze pass over him, then move on. His shoulders stayed loose by force.
-
-The king's aide followed with a board and a pen. He checked heads, then boots. He stopped.
-He looked again. The wind moved down the line and made one coat flap. Nobody moved to fix it.
-
-The aide's mouth tightened. "One extra pair," he said.
-
-The officer beside him blinked.
-
-"Sir?"
-
-"Boots," the aide said. "One extra pair."
-
-The line went very still.
-
-Eden felt Felix go rigid beside him.
-
-The aide walked the row.
-
-He looked down.
-
-Boots. Boots. Boots.
-
-He stopped at Felix.
-
-Felix looked straight ahead with the face of a boy who had never done anything wrong in his life.
-
-The aide looked at the bench behind him.
-
-Two spare boots sat there, drying by the stove.
-
-The aide looked back at Felix.
-
-"These yours?"
-
-Felix swallowed.
-
-"Yes, sir."
-
-"Both pairs?"
-
-Felix hesitated.
-
-"One and a half," he said.
-
-The aide stared. Felix's ears went red.
-
-"I've been stealing a sock from every line," he said.
-
-Silence. Then someone down the row made a choking sound and turned it into a cough.
-
-The aide closed his eyes for one second. "Why?"
-
-"My left foot gets colder," Felix said.
-
-The aide looked at him as if he was trying to decide whether this was a crime or a disease. "Return the socks," he said.
-
-"Yes, sir."
-
-"All of them."
-
-Felix nodded. "Even the good one?"
-
-"Especially the good one."
-
-Felix looked wounded. The aide moved on.
-
-Eden kept his face forward. He did not laugh. He wanted to. Lysette's shoulder shook once beside him, and that made it worse.
+"The boots," said the aide, to nobody in particular. "The king likes the boots."
 
 * * *
 
-The inspection ended at the command room. Cadets were dismissed to work.
+The king walked the line slowly, with Dace at his shoulder and the aide a pace behind. He stopped at every cadet. He did not ask for names. He only looked at the boots, nodded, and moved on, and once he laughed at something one of the cadets had polished into a mirror.
 
-The yard broke back into motion. Buckets. Orders. Boots on stone.
+"Very good, boy," the king said. "Your mother would have hated it. She never polished anything in her life."
 
-Felix found Eden by the water barrel. "I am a victim," Felix said.
+The cadet went red to the ears and did not know where to look.
 
-"You stole socks."
+The king came to Felix and stopped.
 
-"For survival."
+Felix did not stand still. He had been swaying more and more as the line moved, and now he swayed a little too far, and his left boot slid a half inch on the stone. The aide's clipboard came up. The aide looked down. He counted, with the pencil moving, and then he looked up again at Felix's feet with the expression of a man who has found something he did not expect.
 
-Rowan clapped him on the back. "You stole my sock."
+"Two pairs," said the aide.
 
-Felix looked offended. "That proves it was a good sock."
+"Pardon?" said Felix.
 
-Eden left them to it and looked for Lysette. She was by the supply wall, stacking folded blankets with another cadet. She moved quickly. Efficient.
+"There are two pairs of boots on your feet, cadet."
 
-But when the wind hit, she tucked her chin down and her shoulders rose once. Eden watched for a second.
+Felix looked down. He looked up. Then he very slowly lifted his right foot, and there, folded neatly under the heel of his polished boot, was a second boot, black and worn and much too large, which he had clearly been wearing as a kind of insurance against the king.
 
-Then a clerk called his name. He was sent with Lysette to carry paper trays to the outer office. Simple work. Boring work. That was the idea.
+"Oh," said Felix. "That is not mine."
 
-The command room door was half open when they passed.
+"Whose is it?"
 
-Warm air came out through the gap.
+"I do not know, sir. I found it under the bench." Felix looked at the ceiling. "It was very cold this morning, sir, and I was afraid of losing the feeling in my feet."
 
-Paper smell. Ink. Wet wool from cloaks drying by the stove.
+The king laughed. It was a big, warm laugh, and it rolled along the walkway and made the men on the crenels look round.
 
-Ysolde's voice came through.
+"Ysolde," the king said, without turning his head. "Count the socks in this boy's pocket. I want to know how many he has taken from the other cadets."
 
-Low.
+"Yes, Majesty," said Ysolde, without expression.
 
-Controlled.
+The king moved on. Felix let out a long breath and very carefully pushed the extra boot back under the bench with his toe.
 
-The king's voice answered.
+* * *
 
-Eden should have kept walking. He slowed.
+Eden was four cadets from the end of the line when the king reached him.
 
-Lysette saw it and gave him a look. He still slowed.
+He did not look up. He kept his eyes on the stone in front of his boots, the way Dace had told them to, and he counted his breaths in the cold air. Ten. Eleven. The king's boots came to a halt in front of him, polished black, with a fine layer of gray dirt over the toes.
 
-"...the second envelope," the king said.
+"Good boots," said the king quietly.
 
-Eden stopped breathing for one beat. Ysolde answered, too quiet to catch every word. Paper. Not here. Later.
+"Thank you, Majesty."
 
-The king said something else. Eden heard only one word.
+"Who polished them?"
 
-Wren.
+"I did, Majesty."
 
-His own false name. Lysette touched his sleeve. Move. He moved.
+"Mm." The king was silent for a moment. "You do not look like a boy who would polish his own boots."
 
-They carried the trays to the outer office table.
+"No, Majesty."
 
-Eden set his down too carefully.
+The king did not move on.
 
-The cups rattled anyway.
+Eden felt the aide shift, very slightly, behind the king's shoulder. He felt Dace, somewhere on the far side of the line, go still in the particular way he went still when something was wrong.
 
-The clerk at the desk did not look up.
+"Cadet Wren," said the king, in a voice so gentle that it might have been talking to a dog. "Is it?"
 
-Lysette took the empty tray from Eden's hands before he could find something else to hold.
+"Yes, Majesty."
 
-"Walk," she said under her breath.
+"Thornmere, I think."
 
-He walked.
+"Yes, Majesty."
 
-They set the trays down in the outer office and left.
+The king nodded slowly, as if he were agreeing with something that had been said a long time ago. "Good," he said. "A quiet place. It was quiet when I was young."
 
-Only when the corridor turned did Eden let out his breath.
+He walked on.
 
-"The second envelope," he said.
+Eden let his breath out at last, and found that his hands were shaking inside his gloves. He did not look up. He did not dare to.
 
-Lysette nodded. "I heard."
+* * *
 
-She said nothing else. Her hands were tucked into her sleeves.
+They were dismissed at noon. The king would take his lunch in the officers' hall, and he would sleep in the guest house beyond the east tower, and by the time the bellwire rang again the squad had been sent back to the barracks to clean their rifles and forget what they had seen.
 
-They stood in the cold corridor while a pair of soldiers passed. Eden waited until the boots were gone.
+Eden was cleaning his rifle in the stone room under the gate when he heard the voices in the passage.
 
-"Ysolde didn't say no," he said.
+He knew one of them at once. It was Ysolde. She was speaking quietly, in the flat voice she used for matters that she did not wish to hear repeated.
 
-"She didn't say yes either."
+"The king asks for the second envelope."
 
-"That's worse."
+A pause. Then the king's voice, unhurried. "Does he?"
 
-Lysette's eyes stayed on the command room door. "That's how it works up here," she said. She hugged her sleeves tighter. Eden noticed that part too. Too late. Again.
+"He asked me in the motorcar, Majesty. He asked whether the second envelope had reached the wall."
 
-Eden looked at her.
+"And has it?"
 
-Really looked.
+"It has not been sent yet." Ysolde's voice dropped. "I have it in my case. It has a number on the seal. Two hundred and fourteen."
 
-Her lips were pale.
+"Two hundred and fourteen," the king repeated softly. "Keep it there. I will tell you when it is time to send it, and you will not send it before, however much the boy asks."
 
-The tips of her fingers, where they showed, were red from cold.
+Eden stopped cleaning the rifle.
 
-The wind had cut through the watch and never really left.
+*The boy.* He did not look up. He did not move. He sat on the bench with the rifle across his knees and the oil cloth in his hand, and he listened to the sound of the two voices fading down the passage, until there was only the drip of water from the gutter outside the window.
 
-She had been cold for hours.
+He did not know what the second envelope was. He did not know what the number meant. But he knew the king had asked about it in a motorcar, and that Ysolde had not yet sent it, and that somebody, somewhere, was waiting for a boy to ask for it.
 
-He had not noticed.
+He wiped the rifle very slowly, from the breech to the muzzle, and did not look at the door.
 
-The thought hit harder than it should have. He had counted hands on the wall, Husk shapes in the snow, birds, steps, posts, exits. He had not counted her.
+* * *
 
-That was stupid. It was also true. On the wall she had stood two posts down and never once said she was cold. Of course she hadn't. She would have called it waste.
+Lysette found him in the yard at dusk.
 
-"You're freezing," he said.
+She was standing by the iron gate, with her coat buttoned to her chin and her register under one arm. The lamp on the crenel above her threw her shadow long across the frozen cobbles. She did not come over. She only waited, very still, until he came to stand beside her, and then she held something out without looking at him.
 
-"I'm fine."
+It was a scarf. It was long and soft and dark, the color of old wine, and it smelled faintly of ink and cold air.
 
-"You're not."
+"Take it," she said.
 
-Lysette gave him her usual look. It was weaker around the edges.
+"Lysette, I cannot."
 
-Eden pulled at his own scarf. It was thin and useless.
+"You can. You are shivering so hard your teeth are going, and you have been standing in that yard for an hour with your collar open like an idiot." She pushed the scarf into his hands. "It is not a gift. It is an arrangement. I am not going to spend the winter stuck with your paperwork, Eden, because you would catch a fever and I would have to write it all down."
 
-Lysette saw the motion. "No," she said.
+He held the scarf in both hands and did not know what to say.
 
-"Take it."
+She had been cold all morning. He had seen her shoulders draw up, and her lips go pale, and he had looked away because he did not want her to know he had seen. He had been thinking about the king and the boots. He had been thinking about boots and envelopes and a number on a seal.
+
+He had not thought about her at all.
+
+"Thank you," he said.
+
+"Do not thank me," said Lysette. "Just wear it." She turned away toward the barracks door, and then stopped, with her back to him, and said over her shoulder in a quieter voice, "He asked you about Thornmere, did he not?"
+
+"Yes."
+
+"And you did not look at him."
 
 "No."
 
-He frowned. Lysette reached into her coat and pulled out her own scarf. It was dark blue, worn soft, and warmer than his.
+"Good." She pulled her coat tighter. "Then he does not know what he saw. Not yet."
 
-She held it out. Eden stared at it.
+She went inside.
 
-"You're the cold one," he said.
+Eden stood alone in the yard with the scarf in his hands, and the cold came up through the cobbles and the lamp on the crenel burned steady above him, and somewhere far off, beyond the east tower, a bell rang once and then fell quiet.
 
-"That's why I'm giving it to you," she said. "If you get sick, I'm stuck with your paperwork."
+He wrapped the scarf twice round his neck. It was warm.
 
-It was such a bad reason. It sounded like her.
-
-Eden took the scarf. His fingers brushed hers. Cold.
-
-He wrapped the scarf around his neck. It smelled faintly of soap and winter air. The warmth hit his skin and made him realize how cold he had been too.
-
-"Now you're colder," he said.
-
-"Now I'm less annoyed," Lysette said.
-
-She turned and walked ahead before he could answer. He saw her tuck her bare hands back into her sleeves. He should have noticed sooner. That bothered him more than the envelope.
-
-Eden stood there for one second with the scarf warm against his throat.
-
-Then he followed.
-
-* * *
-
-He wore it through the rest of the day. And the next. And the one after that.
-
-When the wind came off the waste, he pulled it up over his mouth. When the night watch froze his breath, the wool held the warmth there.
-
-When Felix tried to make a joke about it, Eden looked at him until he stopped. Felix made the joke anyway once, behind a crate. Rowan laughed.
-
-Lysette did not look over. But later Eden saw her glance at the scarf and then look away too fast.
-
-She never asked for it back. He did not offer. The scarf stayed. All winter.
-
-Once, in the second week, he tried to give it back.
-
-They were on the stair between watches. The wind was bad. Her hands were bare again.
-
-He held the scarf out.
-
-Lysette looked at it.
-
-Then at him.
-
-"You're still doing paperwork," she said.
-
-"That's not an answer."
-
-"It's my answer."
-
-She pushed his hand back toward his chest.
-
-"Keep it," she said.
-
-So he did.
-
-* * *
-
-Near dusk, Eden crossed the upper yard with a bucket of sand.
-
-The wind had dropped.
-
-The cold had not.
-
-It sat in the stones and waited.
-
-The king was leaving.
-
-The guards were already at the gate. Ysolde stood with the clerk and the officer.
-
-The king passed the yard on foot.
-
-Eden stopped and lowered his head.
-
-Most men did.
-
-The bucket handle bit into his palm through the glove.
-
-The king walked by. Then he paused.
-
-Eden felt it before he saw it. The king turned his head just enough.
-
-His eyes found Eden. Not the line. Not the yard. Eden.
-
-For a moment no one else seemed to notice. The yard kept moving around them. A soldier carried rope. A clerk shut a board. The gate chain clinked.
-
-The king's attention stayed on Eden.
-
-"Cadet Wren," the king said.
-
-Only to him.
-
-Eden's grip tightened on the bucket.
-
-"Yes, sir."
-
-The king's voice was quiet. "That scarf is Lysette Hollen's blue."
-
-Eden had not expected a king to notice a scarf, or to say so in a quiet voice.
-
-Eden's mouth went dry. "It was a gift, sir," he said.
-
-The king looked at him for one more moment. Not angry. Not kind. Measuring.
-
-Then he walked on. The gate opened. The guards followed. Ysolde did not look back.
-
-Eden stood in the yard with the bucket in his hands and the blue scarf around his neck. The snow touched the wool and melted.
-
-He should have moved. He didn't.
-
-Hollen blue.
-
-Hollen.
-
-The color sat in him like a stone. Lysette came across the yard a minute later and saw his face.
-
-"What?" she asked.
-
-Eden looked at the gate. "Nothing," he said.
-
-It was the wrong answer. It was the only one he had.
-
-The cold was still there. Now it felt like it had a name.
-
-He pulled Lysette's scarf up over his mouth. The wool was warm. The question was not.
-
-He stood there until the yard noise came back around him. Then he picked up the bucket and went back to work.
-
-The sand shifted in the bucket as he walked. Ordinary weight. Good. He needed something ordinary to carry just then. The work would keep his hands busy while his mind chased the king's question in circles, and that was better than standing still with it all alone.
+He did not take it off for the rest of the winter.

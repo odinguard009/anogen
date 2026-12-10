@@ -1,51 +1,54 @@
 # Chapter 6: Wrong Column
 
-The Committee room was open again on Friday morning.
-It was the sixth of November, and pale sun lay across the floorboards in thin strips.
-Eden stood by the long table with the blue box of lantern slips.
-Lysette sat with the register, her pencil already moving.
-Felix had taken the chair nearest the window and put his boots on the rung.
+The Committee room was open again on Friday morning, pale sun lying across the floorboards in thin strips.
 
-"Feet down," Lysette said.
+It was a long room with two tables pushed end to end, paper stacks on every chair, and a wall board full of names in chalk. Eden stood by the nearest table with the blue box of lantern slips. Lysette sat beside him with the register open. Rowan and Clara had taken the bench across from them, still carrying the smell of wet grass from morning drill.
 
-Felix looked at his boots as if they belonged to someone else.
-He put them down.
+Eden wanted one thing before the lake run was locked in.
 
-Okoru came in from the hall with a roll of paper under his arm.
-Eden knew Okoru from arms class.
-He shut the door with his heel and looked over the room once.
+Find the wrong slip.
 
-"Squads for the lake run," Okoru said.
+After the cut wire at the lake, he did not trust clean paper anymore.
+
+Someone had already tried to make an accident look normal. Paper was how normal got written down.
+
+Okoru came in from the hall with a roll of paper under his arm. He was the arms master from class, dark-skinned, white at the temples, with brass marks on his coat and no patience in his face.
+
+He shut the door with his heel.
+
+"Squads for the lake run," he said.
 
 Lysette straightened. "I have the register."
 
-"Good," Okoru said. "Then you can write while I talk."
+"Good," Okoru said. "Then write while I talk."
 
-Felix leaned toward Eden. "This is how he says good morning."
+Felix, in the chair by the window, leaned toward Eden. "This is how he says good morning."
 
 Okoru heard him.
+
 He did not look over.
 
-"The lake run is the Ball drill. It is simple," Okoru said. "Five students to a squad. One rope. One lantern. One person on the shore count."
+"Five students to a squad," Okoru said. "One rope. One lantern. One person on the shore count."
 
-He laid the roll on the table and flattened it with his hand.
-Names were written in rows.
-Some had numbers beside them.
+He flattened the roll on the table. Names sat in rows with rank numbers beside them.
 
-"Eden Wren," Okoru read. "Rank eight. Squad four."
+"Eden Wren," he read. "Rank eight. Squad four."
 
 Lysette's pencil paused.
 
-"Lysette Hollen," Okoru said. "Rank four. Squad four. You supervise."
+"Lysette Hollen. Rank four. Squad four. You supervise."
 
-Lysette's pencil moved again.
-"Supervise who?" she asked.
-
-Okoru tapped the paper. "Squad four."
+Lysette looked at Eden.
 
 Eden looked at the table.
 
-Lysette looked at Eden.
+That was one way to keep him under a lamp.
+
+Lysette would call it supervision. Eden called it bad luck with neat handwriting.
+
+"Supervise who?" Lysette asked.
+
+"Squad four," Okoru said.
 
 Felix made a sound through his nose.
 
@@ -53,384 +56,360 @@ Felix made a sound through his nose.
 
 "I did not say anything," Felix said.
 
-"You made a sound," she said.
+"You made a sound."
 
-Okoru went on reading names.
-"Rowan Tallis. Clara Belmont. Felix Ashgrove."
+Okoru kept reading. "Rowan Tallis. Clara Wynn. Felix Durn."
 
 Felix sat up. "I am in the same squad?"
 
 "You are," Okoru said.
 
-Felix looked pleased for half a breath. "Good. I can watch the rope."
+"Good. I can watch the rope."
 
-"You can carry the rope," Okoru said.
+"You can carry the rope."
 
 Felix sat back.
 
 Okoru rolled the paper up. "The sixth desk stays empty. We are short."
 
-Lysette's pencil stopped again. "Short by one?"
+Lysette's pencil stopped. "Short by one?"
 
-"Short by one," Okoru said. "The office gave me five names."
+"The office gave me five names."
 
-"Which five?" Lysette asked.
+"Which office?" Lysette asked.
 
-"The five I read," Okoru said.
+"The one that gave me five names," Okoru said, and left.
 
-He left before anyone could ask which office.
+The empty chair by the wall stayed empty.
 
-The room stayed quiet after the door shut.
-The empty chair by the wall stayed empty through the whole long count.
-
-Felix looked at the empty chair by the wall.
-"Maybe the sixth person is a ghost," he said.
+Felix looked at it. "Maybe the sixth person is a ghost."
 
 "Do not start," Lysette said.
 
-"I am just saying," Felix said. "An empty chair is how it starts."
+Eden looked at the empty chair too.
 
-Lysette set the register in front of Eden.
-"Check the slips against the names," she said. "I will read. You look."
+A missing sixth name could be nothing. A desk left open by laziness. A bad count.
 
-Eden took the top slip.
+But after three missing students and one cut wire, he did not like empty places.
 
-They worked down the list.
-Lysette read names.
-Eden checked stamps and numbers.
-Felix held each finished slip up to the light as if he was looking for treasure.
+* * *
+
+They worked down the list at the table.
+
+Lysette read names. Eden checked stamps and numbers. Felix held each finished slip up to the light as if treasure might appear through cheap paper.
 
 "That is not helpful," Lysette said.
 
 "It is careful," Felix said.
 
-"It is annoying," she said.
+"It is annoying."
 
-They reached squad four.
+Eden kept his eyes on the paper.
 
-"Rowan Tallis," Lysette read.
+The room was warm, the sun was soft, and everyone around him sounded normal. That was the dangerous part. Bad things liked normal rooms.
+
+He checked the rope line on each slip. He checked the knot mark. He checked the shore count box.
+
+Most of it was fine.
+
+Fine was what made the wrong one hide.
+
+Lysette read the next name. "Second squad, lane three."
+
+"Clear," Eden said.
+
+"Third squad, lane six."
+
+"Clear."
+
+Felix yawned. "If I die of paper, tell my rifle I loved it."
+
+"Your rifle is not here," Clara said from the bench.
+
+"Then tell it anyway."
+
+Lysette ignored both of them.
+
+Eden liked that about her. When she was working, noise slid off her.
+
+He checked another slip. The stamp was fresh. The ink sat right. The signature was messy in a normal way.
+
+He put it in the clear pile.
+
+The next one had a bent corner. He checked it twice anyway.
+
+Nothing.
+
+The one after that had a smear on the rope number. He rubbed it with his thumb. Just ink.
+
+"Anything?" Lysette asked without looking up.
+
+"Not yet."
+
+She nodded once and kept reading names.
+
+That was good. No panic. Just work.
+
+"You are slow," Felix said.
+
+"I am alive," Eden said.
+
+"That is also slow."
+
+Lysette slid another stack toward him. "Less talking. More looking."
+
+Eden took it.
+
+He liked having a job. A job gave his hands something to do while his head counted bad possibilities.
+
+Rowan's name on a bad slip was one bad possibility.
+
+Rowan's name on a bad slip for lantern nine was worse.
+
+He turned the next page in the stack and made himself read every line.
+
+No guessing. No jumping.
+
+Just the next paper.
+
+That was what he told himself.
+
+It worked better than thinking about all the ways a lake full of students could go wrong.
+
+Rowan leaned across from the bench. The gold band on his wrist caught the sun when he moved.
+
+"Can a lantern be named after me?" he asked.
+
+Lysette did not look up. "It can be filed."
+
+She wrote something down.
+
+Felix craned his neck. "You wrote that in the wrong column."
+
+Lysette looked at the page, moved her pencil, and kept writing.
+
+"It is in a column," she said.
+
+Clara sat beside Rowan with her hands folded around a cup. When she shifted, the small brass cap on her cane tapped the floor once.
+
+A dry flower in the window jar beside her bent over the rim, brown and tired.
+
+Eden noticed it because it was near Clara's hand. Then he went back to the slips.
+
+One thing at a time.
+
+He checked the next papers by hand. Stamp. Date. Name. Rope line. Signature.
+
+It was boring work.
+
+Boring work was where bad things liked to hide.
+
+"Squad four," Lysette said. "Rowan Tallis."
 
 Eden found the slip.
-The stamp in the corner was neat enough that he did not stop on it.
 
-"Clara Belmont."
+The stamp looked right at first. Dark red ink. Committee mark in the corner. Clean edge.
 
-He found the next one.
+He almost passed it on.
 
-"Felix Ashgrove."
+Then he looked again.
 
-Felix took that slip himself. "Good paper," he said.
+The date under the stamp was old.
 
-"Give it back," Lysette said.
+Too old.
 
-He gave it back.
+He felt that small click in his head, the one he got when a room stopped lying.
 
-"Eden Wren."
+"Lantern nine," he said.
 
-Eden found his own slip.
-His name looked strange in the office hand.
+Lysette looked up. "What about it?"
 
-Lysette did not read the next name at once.
+"The stamp is wrong."
 
-Eden looked up.
+Felix held the slip to the light. "It looks stamp-shaped to me."
 
-She had turned her chair a little toward the window.
-Rowan and Clara were in the yard below, crossing the wet stone with practice coats over their arms.
-Rowan was talking.
-Clara was laughing into her sleeve.
+Eden turned it so Lysette could see the corner.
 
-Lysette watched them for one breath too long.
+"Master Hemsley," he said. "He died last year."
 
-Then she looked down at the register.
+Lysette went still.
 
-"Lysette Hollen," she said.
+She took the slip from him and read the name under the stamp.
 
-Her voice was the same as before.
+The room noise seemed farther away.
 
-Eden passed her slip across the table.
+Felix stopped playing with the paper.
 
-She took it, checked the line, and wrote the squad number in the margin.
-Her writing was neat.
+Even Rowan sat still, which was rare.
 
-"Done," she said.
+Rowan leaned in. "Is that bad?"
 
-* * *
+"Yes," Lysette said.
 
-The squad tables were set out in the west hall before the lunch bell.
-It was still Friday, and the hall smelled of wet coats and chalk.
-Five chairs stood behind each table.
-One table near the middle had only five names on its card and an empty place at the end.
+She pulled the requisition sheet from under the register. The same dead master's name sat on the wire requisition line.
 
-Eden reached it first.
-He sat on the far side and put the folder down.
+Same hand. Same dead name.
 
-Felix dropped into the chair beside him and looked at the empty place.
-"Ghost chair," he said.
+Eden felt the old cold settle behind his ribs.
 
-"Stop," Eden said.
+Someone had used a dead man's stamp to put Rowan on lantern nine.
 
-Rowan came in loud, with Clara behind him.
-He pulled out two chairs at once and looked around as if the hall belonged to him.
+The same lantern number that had been on the Ember card. The same lake. The same wire.
 
-"Squad four," he said. "The lucky ones."
+Not luck.
 
-"It is a work group," Lysette said behind him.
+He thought through the chain once, fast.
 
-She had come in with her own folder pressed to her chest.
-She looked at the chairs.
-She looked at Eden.
-Then she looked at Rowan and Clara.
+Bad stamp. Bad requisition. Rowan's lane. Lake run.
 
-For a moment Eden thought she would take the chair beside him.
+Someone wanted Rowan close to that wire when it mattered.
 
-Lysette walked around the table and sat beside Clara instead.
-She set her folder down, smoothed her skirt once, and folded her hands.
+He did not know who yet. But he knew this was not sloppy work. It was neat work with a dead name on it.
 
-"Good afternoon," she said to Clara.
+"Who signed this in?" Lysette asked.
 
-Clara smiled. "Good afternoon."
+"No one," Eden said. "That is the problem."
 
-Rowan sat on Clara's other side and leaned back in his chair.
-"See?" he said. "Good group."
+Felix lowered the slip. "So a dead man did our paperwork."
 
-Lysette nodded once. "Very good."
+"No," Eden said. "Someone else did."
 
-Her voice was polite.
-Too polite.
+He wanted to know how many hands had touched this slip before it reached the table. He wanted to know who kept a dead master's stamp.
 
-Eden watched her open her folder to the right page.
-She did not look at Rowan when he spoke.
-She did not look at Eden either.
+He also wanted to hit the table, which would help nothing.
 
-Felix leaned close to Eden. "Why is she sitting over there?"
+So he stood still and let Lysette hold the paper.
 
-"She is supervising," Eden said.
+Lysette slid both papers together and squared the edges with care, as if neat corners could make the thing less ugly.
 
-"She is sitting very straight," Felix said.
+"I am taking these," she said.
 
-"That is also supervising," Eden said.
+"Good," Eden said.
 
-Okoru came down the row of tables and stopped at theirs.
-He looked at the five of them.
-Then he looked at the empty chair.
+He meant it.
 
-"Where is the sixth?" Lysette asked.
+For once, paper was useful.
 
-"There is no sixth," Okoru said. "I told you."
+Felix rubbed the back of his neck. "Do we tell Rowan?"
 
-"You told me we were short," Lysette said. "Not why."
+Rowan pointed at himself. "Tell me what?"
 
-Okoru's face did not change.
-"The office gave me five names. Five names make one squad. That is enough."
+Lysette looked at him.
 
-He put a rope coil on the table.
+"That your lantern slip was signed by a dead man," she said.
 
-"Tallis, shore count. Belmont, lantern carry. Ashgrove, rope. Wren, hook. Hollen, watch and record."
+Rowan blinked. "That sounds bad."
 
-Lysette picked up her pencil. "I can do that."
+"It is bad," Clara said.
 
-"I know," Okoru said.
+Rowan looked at Eden. "Did I do something wrong?"
 
-He moved to the next table.
+"No," Eden said. "You just got picked."
 
-Rowan picked up the rope and put it down again. "I wanted the rope."
+That was the worst part.
 
-"You wanted to fall in the lake," Felix said.
+Rowan nodded slowly, as if that made sense. It did not make sense. He just wanted it to.
 
-"That was one time," Rowan said.
+"Then I will not stand by lantern nine," he said.
 
-"It was last month," Clara said.
+"You will do what Okoru tells you," Lysette said. Then, after a beat, "And I will stand where I can see you."
 
-Rowan pointed at her. "You were not supposed to count."
+Eden was glad she said it.
 
-Clara's mouth twitched. "I count."
-
-Lysette wrote the squad roles in neat lines.
-She did not miss a single letter.
-
-Clara asked her about the shore count.
-Lysette answered at once, still polite, still straight-backed.
-
-Rowan said something about the lake wind.
-Lysette nodded as if wind was a serious school matter.
-
-When she finished, she looked up and found Eden watching her.
-
-"What?" she said.
-
-"Nothing," Eden said.
-
-Lysette looked back down at the page.
-
-Her chair stayed beside Clara's.
+He would be there too. But Lysette did not need to know all the reasons why.
 
 * * *
 
-The chapel corridor was cool after noon.
-It was still Friday, and the lunch bell had just finished ringing.
-Eden walked beside Lysette with the checked slips in a folder, on the way to file them.
-Felix trailed behind them, eating a roll he had stolen from somewhere.
+They left the Committee room together when the bell rang.
 
-Rowan and Clara came from the other end of the corridor, on their way from the arms yard.
-Rowan had a short practice sword at his belt and a clear shield strapped to his back.
-Clara carried a cloth bag in one hand and her staff in the other.
+The chapel corridor was cooler than the hall. Gray light came through high windows and fell across old stone and framed cloth on the walls.
 
-"Squad four," Rowan said when he saw them. "I heard we got the good one."
+The air smelled of old wax and damp stone.
 
-"There is no good one," Lysette said.
+Eden liked corridors like this. You could hear footsteps early.
 
-"The one with me," Rowan said.
+Rowan walked ahead, then slowed.
 
-Felix spoke through bread. "That is the bad one."
+"That one looks like me," he said.
 
-Rowan laughed and bumped Felix's shoulder.
-The gold band on Rowan's wrist caught the light when he moved.
-It warmed under the sun strip from the chapel window.
+He pointed at a worn chapel fresco between two windows. A painted knight stood in gold and blue with a lifted hand. The face was old and cracked, but the line of the shoulders was close enough to make Eden stop.
 
-"**[Oris]** always does that," Rowan said, touching the band with his thumb.
+Clara looked from Rowan to the wall.
 
-Eden saw it because the light changed on the metal.
-Rowan did not seem to notice.
+"It looks like your nose," she said.
 
-Clara stopped near the chapel flowers.
+"My nose is heroic," Rowan said.
 
-A stone bowl sat under the window.
-The flowers in it had gone limp, brown at the edges.
+Felix squinted. "Your nose is a nose."
 
-Clara set her cloth bag down and touched one stem with two fingers.
+Lysette gave the fresco a quick look, then looked at the papers in her hand again.
 
-"Poor things," she said.
+Eden stayed a step behind them.
 
-She stood there only a moment.
-When she picked up her bag again, one flower near her hand had lifted its head.
-The brown edge was still there, but the stem stood straighter than before.
+The gold band on Rowan's wrist warmed under the strip of sun from the window. Eden saw him rub his thumb over Oris, the band spirit, once, without thinking. **[Oris]** stayed quiet.
 
-Eden looked at the flower.
-Then he looked at Clara.
+Clara leaned on her cane while they stood there. The brass cap of Mora, the cane spirit, tapped once on stone. **[Mora]** made no other sound.
 
-Clara had already turned back to Rowan.
+The dry flower in the little chapel vase beside the bench lifted a little on its stem. Not much. Just enough that Eden saw it had not been as dead as it looked.
 
-The brass cap on the end of her staff tapped once against the floor.
-The sound was soft in the corridor.
+He looked at Clara.
 
-"**[Mora]**," Clara said under her breath, as if the staff had asked a question.
+Clara was watching Rowan argue with the wall.
 
-Felix heard it. "Do not point that at my foot."
+Eden said nothing.
 
-"I did not point it," Clara said.
+Some things were not for this corridor.
 
-"It pointed itself," Felix said.
+He had enough secrets of his own.
 
-Clara gave him a look.
+Lysette tucked the slips tighter under her arm.
 
-Rowan leaned toward the chapel wall where an old painting ran above the stone bench.
-It showed a line of knights in pale armor.
-The paint was cracked and dark with age.
+"Squad four stays the same," she said. "The paper does not."
 
-"That one looks like me," Rowan said.
+Rowan looked disappointed and relieved at the same time.
+
+Clara touched his sleeve once, light and quick, as if to make sure he was still there.
+
+Eden saw it and looked away.
+
+Some people got to worry in the open.
+
+Rowan frowned. "Do I still get my lantern?"
+
+"You get to be alive," Lysette said. "That is better."
+
+Felix nodded. "I can put that on a form."
 
 "No," Lysette said.
 
-Rowan pointed at the painted knight in the middle.
-The knight held a shield of gold light.
+They went on toward class.
 
-"The shield," Rowan said.
+Eden walked behind them and thought about the dead stamp.
 
-The painted light on the wall was the same warm gold as the band on Rowan's wrist.
-The same shade.
-The same clean shine on the old stone chapel wall.
+A dead master. A wrong slip. Rowan's name on lantern nine.
 
-Eden looked from the wall to Rowan's wrist.
+The lake run was not just a school drill anymore.
 
-The old painting had no name plate.
-The faces were faded.
-Only the gold shield still looked alive.
+Someone had already touched it.
 
-Rowan dropped his hand. "I am just saying."
+And if Eden was right, they would touch it again.
 
-"You say too much," Lysette said.
+He would have to be close when they did.
 
-Clara stepped closer to the wall. "It is a nice painting."
+That was the plan. Simple. Stay near Rowan. Watch the wire. Watch the hands.
 
-"It is old," Lysette said. She made her voice soft. "But yes. Nice."
+If the stamp was bait, the wire would come next.
 
-Rowan smiled at that.
-Lysette looked at the folder in her hands.
+If the wire came next, he needed to be there before the crowd made everything messy.
 
-Rowan grinned. "Can I name my lantern after me?"
+He just had to make it look like normal school luck.
 
-Lysette opened the folder.
-She took out a slip and her pencil.
+That part was getting old.
 
-"Yes," she said. "I can file it under foolish."
+But he could do old.
 
-She wrote something in the margin.
+He had been doing old for years.
 
-Felix leaned over. "You wrote it in the wrong column."
+Old was better than dead.
 
-Lysette looked down.
-
-She had.
-
-She closed the folder hard.
-
-"Walk," she said.
-
-* * *
-
-They went back to the Committee room to file the slips.
-
-Lysette made Rowan wait in the hall.
-Clara sat on the bench outside with the flower bag.
-Felix took the chair by the window again and forgot about his feet until Lysette looked at him.
-
-Eden opened the folder and checked the squad four slips one last time.
-
-The last slip was Rowan's.
-
-He had passed over the stamp before.
-Now he looked at it properly.
-
-The mark was old and blurred at one corner.
-The name under it belonged to a master from the old staff board in the hall.
-He turned the slip and read the small line at the bottom.
-
-Lantern nine. Wire requisition. Signed.
-
-The date was old.
-The master's name belonged to a man who had been dead for years.
-
-Eden read the line again to be sure.
-
-The stamp did not change.
-
-He held the slip still.
-
-Lysette saw his face first. "What?"
-
-He turned the slip so she could read it.
-
-Lysette read the line once.
-Then she read the stamp.
-
-Her mouth tightened.
-
-"That master is dead," she said.
-
-Felix got up from the chair. "Dead for real?"
-
-"There is only one kind," Lysette said.
-
-She took the slip from Eden and held it flat on the table there with both steady hands.
-Her finger rested under the words lantern nine.
-
-Outside in the hall, Rowan laughed at something Clara said.
-
-Lysette looked toward the door.
-
-Rowan was still laughing in the hall outside.
-He had no idea his name was on it at all.
-
-The slip with the dead master's stamp was for lantern nine.
-
-Rowan's.
+He would take old every day.

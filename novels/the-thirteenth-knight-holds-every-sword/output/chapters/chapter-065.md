@@ -1,26 +1,30 @@
 # Chapter 65: Bread Bag
 
-"Then say it was the Thirteenth, if saying it makes you feel brave," Felix snapped.
+By Thursday morning the story had gone round the whole school three times, and each time it was worse.
+
+The version Felix heard in the dining hall said that a stone had exploded in the arena and burned a junior boy's hand to the bone. The version Rowan heard in the yard said that a Vigil cadet had put his palm on the stone and the stone had died under it. The version Eden heard from the boy's friends on the stairs said that it had been the Thirteenth, that they had seen him standing by the north stands with his hand out, and that everyone knew what the Thirteenth could do with a hand.
+
+"Then say it was the Thirteenth, if saying it makes you feel brave," Felix snapped at the boy on the stairs.
 
 "It was the Thirteenth!" a boy near the rope shouted back. "Who else breaks stones with no hands?"
 
-On Thursday morning, 18 March PR 113, the arena edge still smelled like burned cloth and hot stone. The crowd from the Silver Lists had not gone back to the stands. They had packed around the water barrels instead, loud, angry, and looking for a name to throw.
+Felix went red and opened his mouth, and Eden put a hand on his arm and steered him away down the steps.
 
-The burned boy sat on an upturned crate with his hand wrapped in a wet towel. Clara knelt in front of him, her healer kit open on the dirt. She pulled out a cloth and a small jar, face set in the hard calm she wore when people were being stupid too close to blood.
+* * *
+
+The burned boy sat on a bench in the yard, pale and sweating, with his hand held out in front of him like something that belonged to someone else. Clara knelt beside him on the cold stones, a basin of water at her knee and a roll of clean cloth in her lap.
 
 "Do not move," she told the boy.
 
 "It hurts," the boy said.
 
-"Yes," Clara said. "Burns do that."
+"Yes," said Clara. "Burns do that."
 
-Eden stood just outside the knot of people with Rowan and Felix. Rowan's own left hand was wrapped in a bread bag tied with string. The bag had a printed bakery crest on it and smelled faintly of yesterday's rolls.
-
-Rowan held it up when he saw Eden looking.
+Rowan stood over them with his own hand wrapped in a crumpled paper bag. He had tied the bag round his palm with string, carefully, and he held it up for inspection with the proud air of a man who has just invented a new invention.
 
 "Best bandage I have ever worn," Rowan said.
 
-"It is a bread bag," Eden said.
+"It is a bread bag," said Eden.
 
 "Exactly," Rowan said. "If I get hungry, I know where to start."
 
@@ -30,33 +34,25 @@ Felix stared at him. "That is the worst thing you have said this week."
 
 "That does not help."
 
-The cracked mana-stone lay on the dirt ten paces away, inside a ring of chalk someone had scraped in a hurry. It was the same pale training mana-stone from the day before, the one that should have been drained and safe. A thin split ran through its side. The split glowed faintly, then dimmed, then glowed again.
+* * *
 
-Every time it glowed, the nearest students stepped back.
+The stone was still on the paving slabs by the north stands, black and split across the middle, the way a dropped pot splits on a kitchen floor, with a faint gray smoke rising from the crack. Someone had thrown a bucket of sand over it, and the sand had turned to glass where it touched the heat.
 
-Every time it dimmed, they stepped forward and got brave again.
+"That is a volatile stone," Clara said, without looking up from the burned hand. "If you want to keep your fingers, stop crowding it."
 
-"That is a volatile stone," Clara said without looking up. "If you want to keep your fingers, stop crowding it."
-
-A senior boy pointed at Eden's side of the yard. "The Thirteenth Vigil was standing right there."
+A senior boy at the edge of the crowd pointed across the yard at Eden. "The Thirteenth Vigil was standing right there."
 
 Felix threw both hands up. "So was half the school!"
 
-"Then half the school is cursed," the senior said.
+"Then half the school is cursed," said the senior.
 
 "That is possible," Felix muttered.
 
-Eden said nothing.
-
-The crowd did not need him. It had already found the shape it wanted. A strange stone. A burned hand. No clear culprit. The Vigil was the nearest rumor with teeth.
-
-"The Vigil brings bad luck," someone else said.
+"The Vigil brings bad luck," said someone else, from the back.
 
 "The Vigil brings broken gates," another voice added.
 
-"The Vigil brings ugly boys," Felix said.
-
-That got him three glares and one unwilling laugh.
+"The Vigil brings ugly boys," said Felix, loudly, before he could stop himself.
 
 Clara looked over her shoulder. "Felix."
 
@@ -64,45 +60,31 @@ Clara looked over her shoulder. "Felix."
 
 "Help by shutting up."
 
-Felix shut up.
+* * *
 
-The mana-stone clicked.
+The crack in the stone was still hissing. Somewhere on the far side of the yard a bell was ringing for the next bout, and the sound came thinly through the warm air. It was a small sound, thin and steady, like steam escaping a kettle, and Eden could feel the heat of it on his face from ten steps away.
 
-It was a small sound, dry and sharp.
+He walked round the stone once, Felix trailed after him for two steps, then thought better of it and stopped. slowly, with his hands in his pockets. The stone was cold to look at, but the air around it shimmered faintly, the way air shimmers over a hot road in summer. The crowd parted for him and then closed again behind him, and every eye followed him round.
 
-Clara's head snapped toward it.
+"Back," he said to the boys nearest the stone.
 
-The glow in the split brightened from dull white to hot yellow.
+They did not move. They were watching him.
 
-Eden moved.
+"Clara, keep them back," said Eden.
 
-"Back," he said.
-
-The word came out harder than he meant. It worked anyway. The front row stumbled back a step.
-
-Eden looked at the stone, at the barrels, at the chalk ring, at the crowd. He had one short moment before the heat climbed and someone decided to be brave.
-
-Preparation first.
-
-He grabbed the iron tongs from the water barrel rack. The tongs were meant for lifting hot lamp cages. They were long, ugly, and bent at one tip.
-
-Good enough.
-
-"Clara, keep them back," Eden said.
-
-"I am treating a hand," Clara said.
+"I am treating a hand," said Clara.
 
 "Then treat it farther back."
 
-Clara gave him a look that promised murder later. Then she pulled the burned boy's crate two paces away by one leg.
+Clara sighed, and gathered up her basin and her cloth, and moved the burned boy two steps toward the stairs with her hand under his elbow. The boys by the stone shuffled after them, still staring.
 
-Rowan stood up too, bread-bag hand raised like he was volunteering for something. "What do I do?"
+Rowan stood up, his bread-bag hand raised like a boy volunteering for a sports team. "What do I do?"
 
-"Be large," Eden said.
+"Be large," said Eden.
 
 Rowan blinked. "I can do that."
 
-He spread his arms and stepped into the gap, which made him look like a confused wall. It worked better than it should have.
+He spread his arms and stood in front of the crowd like a wall, and the boys who had been trying to see past him gave up and sat down on the steps.
 
 Felix hovered at Eden's shoulder. "What are you doing?"
 
@@ -116,119 +98,41 @@ Felix hovered at Eden's shoulder. "What are you doing?"
 
 "I need to keep it quiet."
 
-The mana-stone clicked again.
+* * *
 
-The yellow glow climbed.
+He crouched beside the stone and put his palm, bare, a finger's width above the crack.
 
-Eden crouched and slid the tongs toward it. The heat reached his knuckles before the iron touched stone. He set his jaw and clamped the tongs around the cracked side.
+It was hot. He could feel it climbing into the skin of his hand, sharp and dry, like the heat of a stove door. Under the heat was something colder, a thin, bright hum, and under the hum a small dark pull, like a draft coming up through a crack in the floor.
 
-The mana-stone shuddered.
+*Gray.* He knew the feel of it now. He had felt it in the tunnel and at the cistern and under the water tank, and each time it had come with the same faint, sick smell of stone gone soft and sweet.
 
-A line of light crawled along the split in the mana-stone.
+"Put it down!" the senior boy shouted, from the steps.
 
-Eden lifted the mana-stone an inch off the dirt.
+"Excellent idea," Felix called back. "Do that. Put down the exploding rock."
 
-The crowd gasped like he had picked up a live snake.
+"It is not exploding," said Eden.
 
-"Put it down!" the senior boy shouted.
+Rowan flinched beside him. "You said not exploding!"
 
-"Excellent idea," Felix said. "Do that. Put down the exploding rock."
+"I said not yet," said Eden.
 
-"It is not exploding," Eden said.
+He closed his eyes. He drew his hand back a little, and then pushed it forward again, slowly, and let the cold thread of the hum run down his fingers into the crack, gently, the way a man threads a needle.
 
-The mana-stone popped.
+The hissing stopped.
 
-A spark jumped from the crack and scorched the dirt.
+For a while there was no sound at all in the yard. Then the crack in the stone closed, slowly, with a small dry click, and the glass of the sand went dark and dull, and the stone was only stone again, black and cold and ordinary.
 
-Felix yelped and jumped behind Rowan.
+"Move!" someone shouted from the back.
 
-Rowan flinched. "You said not exploding!"
+Eden stood up. His knees were shaking, and his palm was red and tight, as if he had held it to a hot pan.
 
-"I said not yet," Eden said.
+* * *
 
-That was a lie. He did not know if it would explode. He only knew it was getting hotter and the crack was widening.
+"The Thirteenth did it!" Felix shouted, from the middle of the yard. He had his fists clenched and his face pale. "I mean," Felix said, voice too high, "someone did something. Not him. A person. A normal person. With tongs."
 
-He carried it in the tongs toward the water barrels.
-
-The barrel shadow fell across the dirt in a dark strip. It was not much. A line of shade from sun to mud.
-
-It was enough.
-
-Eden set the mana-stone down inside the barrel's shadow.
-
-The mana-stone hissed.
-
-The glow brightened.
-
-"Move!" someone shouted.
-
-The crowd shoved back.
-
-Rowan grabbed Felix by the collar and pulled him with him.
-
-Clara threw one arm over the burned boy.
-
-Eden dropped to one knee beside the barrel. He put his free hand against the dirt.
-
-Close the crack.
-
-Not with force. Force would break it wider.
-
-He found the seam in the shadow where the barrel's edge cut the light.
-
-He tapped it.
-
-A black opening opened under the mana-stone, thin as a knife cut.
-
-The mana-stone dropped a finger's width into it.
-
-Just the crack.
-
-Just the broken line.
-
-The black opening squeezed.
-
-The mana-stone made a sound like a tooth grinding.
-
-Eden held his breath.
-
-The crack narrowed.
-
-The glow flickered.
-
-The mana-stone fought him, hot and mean, trying to split wider.
-
-Eden pushed the shadow shut.
-
-The crack closed.
-
-The glow died.
-
-The mana-stone sat in the dirt, whole, dull, and harmless.
-
-For one breath no one spoke.
-
-Then Felix pointed with both hands.
-
-"The Thirteenth did it!" Felix shouted.
-
-Eden turned his head slowly.
-
-Felix froze.
-
-"I mean," Felix said, voice too high, "someone did something. Not him. A person. A normal person. With tongs."
-
-The senior boy stared at the dull stone.
-
-He looked at Eden, then at the iron tongs.
-
-He looked at the tongs.
-
-He looked at the stone again.
+"He touched it and it died," said a boy by the steps.
 
 "The Thirteenth did it," he said.
-
-The crowd took it up at once.
 
 "The Thirteenth fixed it."
 
@@ -240,49 +144,31 @@ The crowd took it up at once.
 
 "You didn't see anything."
 
-"I saw enough!"
+"I saw enough!" The boy's voice cracked on the last word, and nobody laughed at him.
 
-Eden stood and set the tongs down.
+Felix leaned close to Eden, his face strained. "I helped," he said.
 
-The bitter part was simple.
-
-If the stone had burned the yard, they would have blamed the Thirteenth.
-
-Now that it was safe, they blamed the Thirteenth too.
-
-Felix leaned close. "I helped."
-
-"You shouted," Eden said.
+"You shouted," said Eden.
 
 "Yes," Felix said. "Helping."
 
-Clara came back to the burned boy and caught his wrist before he could poke the stone.
+The burned boy had gone white again on the steps. He was staring at the stone, and his good hand had crept toward it, very slowly, as though he could not help himself.
 
-"Do not touch it," she said.
+"Do not touch it," said Clara sharply, from the far side of the yard.
 
-The boy flinched. "I wasn't."
+The boy flinched back. "I wasn't."
 
-"You were thinking with your fingers," Clara said.
+"You were thinking with your fingers," said Clara.
 
-She unwrapped the wet towel and looked at the burn. The skin across his palm was red and blistering. Bad, but not ruined.
+She knelt again beside him. "I need clean cloth," she said.
 
-"I need clean cloth," Clara said.
+Rowan knelt too, with his bread-bag hand held out for her to see, and nodded seriously. "Best bandage I have ever worn."
 
-Rowan was already there.
-
-He held out his bread bag.
-
-Clara stared at it.
-
-Rowan nodded seriously. "Best bandage I have ever worn."
-
-"It has crumbs in it," Clara said.
+"It has crumbs in it," said Clara.
 
 "Clean crumbs," Rowan said.
 
-Clara closed her eyes for one second.
-
-Then she took the bread bag.
+Clara wrapped the burned hand in the cleaner part of the bread bag and tied it with string from her kit. The boy watched the whole thing with wide, offended eyes.
 
 "Do not tell anyone I used this," she said.
 
@@ -294,93 +180,35 @@ Clara pointed at him with the bread bag. "Yours can be."
 
 Felix stepped back.
 
-Clara wrapped the boy's burned hand in the cleaner part of the bread bag and tied it with string from her kit. The boy watched the whole thing with wide offended eyes.
-
-"Am I going to die?" he asked.
+"Am I going to die?" the boy asked.
 
 "No," Clara said. "You are going to smell like bread."
-
-The boy considered this.
 
 "That is better," he said.
 
 Rowan nodded as if a medical point had been proven.
 
-Clara cut away the burned strip from the boy's sleeve so it would stop sticking to his skin.
+Clara did not laugh. But she tore a fresh strip from her roll of cloth, and wrapped it carefully round the burned boy's palm, and when she was done she looked up across the yard at Eden, quietly and steadily, for a while.
 
-Something fell from the pocket.
+Something small and folded had fallen out of the boy's coat pocket on the stones. It was a card, cream-colored, edged in gold, with a small seam in one corner.
 
-A small Kell card with a lamp seal.
+Eden did not pick it up. He did not need to. He had seen that seam before, on a crate on the quay, and on a card on a showroom wall, and in the collar of a pale coat by the rope.
 
-It hit the dirt and flipped once.
+Felix saw him looking, and went very still.
 
-Eden saw the seal before it settled.
+"Eden," said Felix, quietly. "That is Kell's."
 
-A lamp pressed into dark wax.
-
-Kell.
-
-Clara saw it too.
-
-She went still.
-
-The boy looked down. "That's mine."
-
-Eden picked the card up before the crowd could.
-
-The wax seal was cracked at one edge. The paper smelled of lamp oil and stone dust.
-
-Kell's mark.
-
-That Kell card.
-
-In the pocket of a boy carrying a volatile mana-stone into the arena.
-
-Eden looked at the boy.
-
-The boy looked back, scared and young and suddenly too aware of his own pocket.
+Eden went to the boy. He had to step round a puddle to reach the bench, and the water was warm where the sun had lain on it. He knelt in the dirt beside the bench and kept his voice low.
 
 "Where did you get this?" Eden asked.
-
-The boy swallowed.
-
-His eyes flicked past Eden.
-
-To the yard gate.
-
-To the place where the crowd had been thickest.
-
-To nowhere.
 
 "I found it," he said.
 
 Clara's voice went quiet. "Do not lie."
 
-The boy's burned hand trembled inside the bread bag.
-
-He said nothing.
-
-Eden closed his fingers around the card.
-
-The crowd was still arguing behind them. Thirteenth did it. Thirteenth didn't. Vigil curse. Bad stone. Bad luck.
-
-None of them were looking at the card.
-
-Not yet.
-
-Eden slipped the Kell card into his sleeve.
-
-The boy watched the movement. His eyes were too wide now, the kind of wide that came after pain when fear had room to come in.
-
 "Who gave it to you?" Eden asked again.
 
-The boy shook his head.
-
-Clara pressed the bread bag more firmly around his hand. He hissed.
-
 "Answer him," she said, not unkindly. "Or answer me later. I am worse when I have time."
-
-The boy's mouth opened and closed.
 
 "I said I found it," he whispered.
 
@@ -394,15 +222,9 @@ Felix looked at him. "Why did you pick up a frog?"
 
 "It is to a frog."
 
-Clara shot them both a look.
+The boy's face crumpled. He pressed his good hand to his eyes. "A man said carry the stones," he said. "He said if anyone asked, I was from the yard crew. He said the card would get me through the gate."
 
-The boy flinched at the noise, then looked at Eden's sleeve where the Kell card had gone.
-
-"A man said carry the stones," he said. "He said if anyone asked, I was from the yard crew. He said the card would get me through the gate."
-
-Eden went still.
-
-"Which gate?" he asked.
+"Which gate?" Eden asked.
 
 The boy swallowed. "East. The service one."
 
@@ -410,23 +232,15 @@ The boy swallowed. "East. The service one."
 
 The boy shook his head fast. "He had gloves. He didn't look at me much."
 
-That was nothing.
-
-That was also something.
-
 Felix shifted beside Eden. "So someone gave a kid a bad mana-stone and a Kell card and pointed him at the arena."
 
-"Yes," Eden said.
+"Yes," said Eden.
 
-Felix looked sick. "That is ugly."
-
-It was.
+Felix looked sick. He pressed a hand to his stomach and swallowed twice. "That is ugly."
 
 Clara closed her healer kit and finished the knot on the bread bag. "Can you stand?"
 
-The boy nodded.
-
-She helped him up. He cradled the wrapped hand to his chest like it belonged to someone else.
+"Yes," the boy said.
 
 "Go to the infirmary," Clara said. "Tell them burn, not cut. If they ask who wrapped it, say a healer."
 
@@ -434,36 +248,16 @@ Rowan lifted his bread-bagged hand. "Say a bread bag."
 
 "Do not say a bread bag," Clara said.
 
-The boy nodded again, confused, and stumbled off into the moving crowd.
+"If anyone asks," Eden said to Clara, "you saw nothing."
 
-Eden watched him go.
-
-No one in the crowd had seen the Kell card. They were still busy blaming the Thirteenth for a stone they had all watched break.
-
-"If anyone asks," he said to Clara, "you saw nothing."
-
-Clara looked at the card-shaped lump in his sleeve.
-
-Then at the place the boy had disappeared.
-
-Then at Eden.
+Clara looked at the card-shaped lump in his sleeve. Then at the place the boy had disappeared. Then at Eden.
 
 "I saw a bread bag," she said.
 
 Rowan lifted his unwrapped hand. "A very good one."
 
-Eden looked across the yard.
+Eden looked across the yard, past the stone and the steps and the crowd. The judges were calling the next match. The bell rang. The crowd moved on, already hungry for a cleaner story. Two of the older boys lingered at the edge of the crowd, watching Eden with their arms folded.
 
-The judges were calling the next match.
+Eden kept his voice low, low, so that only Clara could hear him. "If Kell gave him that card," he said, "then this was not an accident."
 
-The bell rang.
-
-The crowd moved on, already hungry for a cleaner story.
-
-Eden kept his voice low.
-
-"If Kell gave him that card," he said, "then this was not an accident."
-
-Clara picked up her kit.
-
-"Then keep it," she said. "And don't be alone when he comes looking for it."
+Clara picked up her kit. She snapped the clasps shut one at a time, the way a woman closes a box she does not want to open again. "Then keep it," she said. "And don't be alone when he comes looking for it."

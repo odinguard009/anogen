@@ -273,7 +273,7 @@ def build(chapter=None, extra=(), peek=False, part="full", no_tail=False, increm
     if want_s:
         prof, style_omitted = style_for(read(STYLE / "profile.md"), "\n".join(outline_lines(n, 5)), style)
         LAST["style_omitted"] = style_omitted
-        add("Style pack", read(STYLE / "style-pack.md"), 14000)
+        add("Style pack", read(STYLE / "style-pack.md"), 16000)
         add("Style profile", prof, 20000)
         add("Banned phrases", read(STYLE / "banned.md"), 2500)
     if want_d:

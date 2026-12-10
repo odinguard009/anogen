@@ -2,7 +2,7 @@
 Kind: RECORD | Owns: the step-by-step plan and status of the Reader-first rewrite of ch 1-96, for any AI | Not here: the reasons -> input/proposals.md; the rules -> input/style/style-pack.md and engine/writing-standard.md section J
 
 ## Why (one paragraph)
-The owner found the novel hard to read and its scenes hard to picture. A study against two reference web novels (input/proposals.md, input/research/reference-patterns-2026-12-10.md) found: the narrator never says what Eden thinks, wants or plans; facts are chopped into fragments without "but / so / because"; conflicts are carried by documents and machines instead of people. The owner chose D1 A (Eden thinks on the page), D2 A (the reader is inside Eden's secret), D3 A (witness scenes at scene breaks), D4 B (length stays 2000-2500), D5 A (repair the outline first), D6 A (rewrite ch 1-96), D7 A (rule diet). He read three pilot chapters and approved: "Sudah enak, lanjut".
+The owner found the novel hard to read and its scenes hard to picture. A study against two reference web novels (input/proposals.md, input/research/reference-patterns-2026-12-10.md) found: the narrator never says what Eden thinks, wants or plans; facts are chopped into fragments without "but / so / because"; conflicts are carried by documents and machines instead of people. The owner chose D1 A (Eden thinks on the page), D2 B (CHANGED 2026-12-10: the reader stays outside Eden's secret until the planned reveals; see style-pack section 1), D3 A (witness scenes at scene breaks), D4 B (length stays 2000-2500), D5 A (repair the outline first), D6 A (rewrite ch 1-96), D7 A (rule diet). He read three pilot chapters and approved: "Sudah enak, lanjut".
 
 ## Status
 - DONE: ch 1 (rewritten and promoted 2026-12-10).

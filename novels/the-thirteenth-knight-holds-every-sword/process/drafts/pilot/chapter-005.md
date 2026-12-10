@@ -6,7 +6,7 @@ It went from a thick post on the boathouse dock to a second post on the far shor
 
 This was the Committee's test for the Ball. In five weeks, fourteen lanterns would ride this wire over the lake, one for each pair of dancers. Today one lantern rode it alone, and the boat sat under it to catch it if it fell.
 
-Eden wanted the test done fast. Then he could go back to the roof and sleep. Two nights ago he had stood in the telephone exchange as the Thirteenth Vigil and cut a Veil in half. Nobody here knew that. He meant to keep it that way, so today he was only a tired boy in a rowboat.
+Eden wanted the test done fast. Then he could go back to the roof and sleep. Two nights ago he had stood in the telephone exchange and cut a Veil in half. Nobody here knew that. He meant to keep it that way, so today he was only a tired boy in a rowboat.
 
 "Eaten today?" Felix asked.
 

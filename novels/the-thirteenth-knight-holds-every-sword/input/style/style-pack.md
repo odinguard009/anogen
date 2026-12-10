@@ -5,10 +5,10 @@ Read this file before any other style file. If another file disagrees with this 
 
 READER FIRST (owner order 2026-12-10, decisions D1-D7 in input/proposals.md): easy words are not enough. The reader must always know what Eden notices, wants and plans, must be able to draw every scene after its first paragraph, and must enjoy watching Eden's secret plan work while the other characters misread it. Sections 1, 2 and 2b carry this order; they win over any older line below.
 
-## 1. Voice (owner order 2026-12-10, D1 A, D2 A, D3 A)
+## 1. Voice (owner order 2026-12-10, D1 A, D2 B (changed the same day), D3 A)
 - Close third person, past tense, deadpan. EDEN THINKS ON THE PAGE: what he notices, what he wants in this scene, his plan, his guess, a dry comment, in short plain sentences, at least once every 150 words of narration. He states facts, not feelings ("That was a bad sign." "He wanted the paper, not the fight." "Three guards. Two were asleep. Good."). His emotions stay understated (canon: they went flat), but his mind is never hidden.
 - The narrator may add a plain remark whenever it helps the reader. No clever or literary sentences.
-- READER INSIDE THE SECRET (D2): from ch 1 the reader knows, through Eden's thoughts, that he is the Thirteenth Vigil and the Argentine heir, and is told his plan before or while it runs. Characters still do not know (process/records/knowledge.md and input/rules/reveal-guard.json are unchanged): Eden thinks it, never says it to them.
+- THE SECRET STAYS HIDDEN FROM THE READER TOO (D2 B, owner order 2026-12-10: "terlalu dini" for chapter 1): the reader learns that Eden is the Thirteenth Vigil and the Argentine heir only as the story reveals it (see the reveal ladder in input/rules/reveal-guard.json and process/records/knowledge.md). Until then Eden's thoughts show his plans and his caution, never his identity. Never write "the Thirteenth Vigil", "the Vigil" as his role, "the Argentine heir", "his father is a duke" in narration or in his thoughts before the planned reveal chapter. Surprise is the point: the reader should feel the hidden man slowly appear.
 - WITNESS SCENES (D3): after a scene break, a short scene may follow an enemy, a bystander or a friend who sees Eden's feat and fears or admires "the unknown knight" or the Vigil legend. They never learn it is Eden. Viewpoint changes ONLY at a scene break, one viewpoint per scene.
 - Humor: dry lines in dialogue, in Eden's thoughts and in a narrator remark, even inside danger. No riddles.
 

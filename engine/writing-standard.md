@@ -72,7 +72,7 @@ Owner order 2026-12-08 (permanent, "tidak perlu minta lagi"): these rules are bi
 
 ## J. Reader first (owner order 2026-12-10; decisions D1-D7, input/proposals.md of the novel; this section wins over older lines in A-D)
 43. **The hero thinks on the page.** What he notices, wants, plans, guesses, and a dry joke, in short plain sentences, about once every 150 words of narration. A flat hero states facts, not feelings, but his mind is never hidden. (`reader_check.py`: thought lines; by reading)
-44. **The reader is inside the secret.** The reader is told the hero's secret and plan before or while it runs; other characters misread it. Characters' knowledge still follows the novel's knowledge ledger. (by reading; reveal_guard)
+44. **The reader learns the secret with the story.** The hero's identity and secret are revealed to the reader only along the planned reveal ladder (reveal_guard). His thoughts show plans and caution, never the hidden identity before its chapter. Other characters misread him as they always do. (by reading; reveal_guard)
 45. **A short line carries something.** A thought, a reaction, a reason or a turn. A silence or absence line at most once per chapter; never four fragments in a row. (`reader_check.py`)
 46. **Glue.** When one fact causes another, join them with but, so, because or then. (`reader_check.py`: connective rate)
 47. **Picture first.** Each scene opens with one image the reader can draw: place + one everyday comparison + where people stand + the one object that matters. (card "Map"; by reading: the 5-second test)

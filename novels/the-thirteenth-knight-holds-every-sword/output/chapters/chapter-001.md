@@ -12,7 +12,7 @@ It was the first day of the school week, a little before ten in the morning. Acr
 
 The illness was sleep. Eden could not do it anywhere else.
 
-He had good reasons to be tired. At night he worked for the king as the Thirteenth Vigil, a masked knight people in the city told stories about and mostly did not believe in. By day he was a quiet scholarship student at Hallowcrest, the king's school of four hundred years. Nobody here knew both halves. Nobody here knew that his real father was a duke, either. Eden liked it that way. People who knew nothing about you asked fewer questions.
+He had good reasons to be tired. He had been out late, and he had work to do tonight too. He did not say what the work was, not even to himself. Hallowcrest was the king's school of four hundred years, and a scholarship student who slept on the roof was the kind of boy nobody asked about. Eden liked it that way. People who knew nothing about you asked fewer questions.
 
 He was asleep, and the dream came back.
 

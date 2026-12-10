@@ -518,5 +518,18 @@
       "pacing_shape": "mosaic of short scenes",
       "hook_type": "quiet line that changes the stakes"
     }
+  },
+  {
+    "chapter": 91,
+    "picks": {
+      "opening_type": "the middle of a bet or wager",
+      "scene_shape": "quiet scene that turns sharply",
+      "tension_type": "hidden information",
+      "emotional_tone": "pride that costs something",
+      "comic_device": "mismatched expectations",
+      "conflict_type": "duel with a technical twist",
+      "pacing_shape": "flat surface, tension underneath",
+      "hook_type": "reversal of fortune"
+    }
   }
 ]

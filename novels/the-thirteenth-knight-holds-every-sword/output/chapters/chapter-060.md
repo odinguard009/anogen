@@ -1,34 +1,36 @@
-# Chapter 60: Wrong Man
+# Chapter 60: Silver Lists
 
-Rowan was still shouting when Eden reached the rope.
+The tournament opened on a Wednesday morning in the second week of March, in the east hall, under a ceiling painted with a blue sky and a great gold sun.
 
-"Move your feet!" Rowan yelled, at himself, at the other boy, at the air. On Wednesday morning, 10 March PR 113, the Hallowcrest lists yard was already loud. Banners hung over the fence in school colors. Students crowded the ropes. The Silver Lists tournament had opened with noise, dirt, and Rowan Dawn shouting while he won.
+Rowan was the first to fight. He had been waiting for it for a week, and it showed. He came out onto the wooden floor in his practice jacket with his hair tied back and his shoulders rolling, and he stamped his feet on the boards as if they had insulted him.
 
-Eden stood at the rope with Felix and watched Rowan drive his wooden sword into another boy's guard. The boy staggered back. Rowan grinned wide enough to look foolish and dangerous at the same time.
+"Move your feet!" Rowan yelled, at himself, at the other boy, at the air.
+
+The other boy had not yet moved. He was too busy looking at the crowd.
+
+The marshal lifted his red flag. "Begin!"
+
+Rowan went in like a gust of wind. His practice sword came down in a flat, loud crack on the other boy's shield, and the shield rang, and the other boy went back two steps with a look of mild surprise. Rowan spun, struck again, and the other boy's shield tipped sideways. A third blow, and the boy sat down heavily on the floor.
+
+"Point!" shouted the marshal.
 
 "Yes!" Rowan shouted. "Did you see that?"
 
 "Everyone saw that," Seraphine called from the side table.
 
-She sat beside Lysette with a cup in her hand and her boots up on the bench rail until Lysette pushed them down without looking.
+* * *
 
-Lysette was writing names on the tournament forms, her pen moving fast. "Feet off," she said.
+Lysette sat at the same side table, with the tournament forms spread out in front of her, a pen in her hand, and a tin of ink at her elbow. She was writing names in small neat capitals, and every few seconds she stopped, looked up at the floor, and wrote again.
 
-Seraphine put her feet down. "The form says no feet on the table. It does not say no joy."
+"Feet off," she said, without looking up.
+
+Seraphine put her feet down from the table. "The form says no feet on the table. It does not say no joy."
 
 "The form says feet off," Lysette said.
 
-Rowan's opponent tried one more swing. Rowan blocked it, slipped inside, and tapped the boy's chest with the wooden blade.
+"Point!" the marshal called again, and a cheer went up from the far benches, where the cadets from the upper years had gathered with their jackets open.
 
-The yard bell rang.
-
-"Point!" the marshal called.
-
-Rowan threw both arms up. The crowd cheered.
-
-Rowan bowed to the left, to the right, and almost to Felix.
-
-Felix clapped anyway. "He is going to bow to a horse next."
+Felix clapped anyway, loud and slow. He clapped with his whole arm, as if the boy had won a war, and two of the cadets beside him copied him. "He is going to bow to a horse next."
 
 "If there is a horse, I will bow to it!" Rowan shouted.
 
@@ -36,209 +38,105 @@ Seraphine leaned toward Lysette. "Write that down. Historic moment."
 
 Lysette kept writing. "I am writing his score."
 
-"Write the horse too," Seraphine said.
+"Write the horse too," said Seraphine.
 
-"No."
+"No," said Lysette.
 
-Eden watched Rowan laugh in the middle of the yard. Loud. Bright. Easy to see. People liked that. He looked away from the cheering and found Lysette at the table.
+* * *
 
-She was still writing, head down, one hand holding the forms flat against the wind. A banner shadow moved over her page. She shifted the paper without looking up.
+The second round was slower and quieter. Felix sat on the bench with his legs out and a cup of tea balanced on one knee, and he watched the boys circle each other on the floor with the air of a man at a funeral.
 
-Seraphine saw Eden look.
+"You're next," Felix said, nudging Eden with his elbow.
 
-Her smile changed. Not big. Just enough.
-
-Eden looked back at the yard.
-
-Felix nudged him. "You're next."
-
-"I know," Eden said.
+"I know," said Eden.
 
 "Do the thing," Felix said.
 
 "What thing?"
 
-"The thing where you win and look bored," Felix said.
+"The thing where you win and look bored," said Felix.
 
-"That is not a thing," Eden said.
+"That is not a thing," said Eden.
 
-"It is your thing," Felix said.
+"It is your thing," said Felix.
 
-The marshal called Eden's name.
+Eden did not answer. He was watching the crowd. He did not like crowds. He liked the edges of them, where a man could see the faces that were not looking at the fight. It stood round the edge of the floor three deep, with the banners hanging over their heads from the iron rafters. Each house had its own banner, and each banner threw a long shadow across the boards in the morning sun, and the shadows moved slowly as the banners stirred in the draft from the doors.
 
-The crowd noise dropped a little. Not because Eden was exciting. Because no one knew what to do with him.
+Felix leaned over the rope beside the bench. "Remember the thing."
 
-He stepped over the rope.
+"Not a thing," said Eden.
 
-Eden rolled his shoulder once. The morning had been fine when he was only watching. Now the yard felt smaller.
+"Remember it anyway," said Felix.
 
-Felix leaned over the rope. "Remember the thing."
+Seraphine called out from the side table, "If you lose, I will be kind."
 
-"Not a thing," Eden said.
+"No you won't," said Felix.
 
-"Remember it anyway," Felix said.
+"I will be kind in a loud way," said Seraphine.
 
-Seraphine called, "If you lose, I will be kind."
-
-"No you won't," Felix said.
-
-"I will be kind in a loud way," Seraphine said.
-
-Lysette dipped her pen in ink and looked up at the rope. "Eden Wren. House Marrowen, Tomas Reed."
-
-The taller boy gave her a small nod.
-
-Eden gave none.
-
-He watched the boy's feet instead.
-
-The boots were good boots. Clean. Newer than Eden's. The boy stood like someone who had been told he was good at this.
-
-That could be useful.
-
-Or it could be heavy.
-
-The crowd shifted around the rope. Rowan cupped his hands around his mouth.
-
-"Don't die!" he shouted.
-
-"It is wood," Lysette said.
-
-"Wood hurts!" Rowan said.
-
-"Then do not get hit," Seraphine said.
-
-Rowan looked offended by the logic.
-
-Eden took his place in the sand.
+Lysette dipped her pen in the ink and looked up at the rope. "Eden Wren. House Marrowen, Tomas Reed."
 
 * * *
 
-The other boy was from House Marrowen. He was taller than Eden, broad in the shoulders, and already smiling like the match was done.
+Tomas was a tall, quick boy with a long reach and a sour look. He stepped onto the floor and bounced once on his toes, and the crowd went quiet to watch him.
 
-He lifted his wooden sword. Eden lifted his.
+Eden walked out onto the boards with his wooden practice sword in his hand and his jacket buttoned to the throat. The wood was smooth and light, and the handle had been bound with fresh tape that morning.
 
-The marshal dropped his hand. "Begin!"
+"Don't die!" Rowan shouted.
 
-The boy came fast.
+"It is wood," said Lysette, not looking up.
 
-Wood hit wood. Again. Again. The crowd liked the sound.
+"Wood hurts!" said Rowan.
 
-Eden gave ground. One step. Two. The boy pressed harder, swinging for Eden's shoulder, then his side, then his shoulder again.
+"Then do not get hit," said Seraphine.
 
-Felix shouted, "Eden!"
+The marshal dropped his flag. The flag hung still for a moment before it fell. "Begin!"
 
-Seraphine said, "He is thinking."
+Tomas came in fast, high and hard, with his whole weight behind the blade, and his blade whistled toward Eden's shoulder. Eden did not move at once. He let the blade come, and watched it, and then stepped aside by a half pace, so that it passed his ear with a soft hiss.
 
-Rowan shouted, "Hit him!"
+"Eden!" Felix shouted.
 
-Lysette said, "Stop shouting over the forms."
+"He is thinking."
 
-The boy swung at Eden's head.
+"Hit him!" Rowan shouted.
 
-Eden blocked. The hit rang up his arm and made his fingers tighten.
+"Stop shouting over the forms."
 
-The boy smiled wider. He thought Eden was late.
+Tomas came in again. Eden turned on his heel, slid his sword along the other blade, and rolled his wrist. The wooden blades clacked and separated. Tomas stumbled a step, caught himself, and came round with a wide angry swing.
 
-Eden was late on purpose. He was watching the banner above the fence. The wind pushed it. The banner shadow slid across the dirt. It moved before the boy moved.
+Eden was not there. The blade had gone through the place where he had stood a moment before. He had stepped back, and to the left, into the shade of the banner from Marrowen. For one breath, his shadow stayed on the boards while he moved, a little behind him, as if it were tired. The crowd did not notice. Tomas did not notice.
 
-Every time the boy shifted his weight, the shadow gave him away. Left foot. Shoulder. Swing.
-
-Eden blocked before the blade came. The boy's smile twitched.
-
-He tried again, faster this time. He cut low, then high, then low again. Eden stepped back, back, and to the side. His boot slid in the dirt. The crowd made a confused sound. The boy turned, angry now.
-
-"Fight me!" he said.
-
-"I am," Eden said.
-
-The boy rushed.
-
-The banner shadow jumped.
-
-Eden saw the swing coming before the boy's shoulder finished the turn. He stepped in under the blow. He tapped the wooden sword against the boy's wrist.
-
-The boy pulled back fast and swung again, wild.
-
-Eden let it pass his ear.
-
-He could feel the wind of it.
-
-The crowd gasped.
-
-Felix made a sound that was almost a word.
-
-Eden did not look at Felix.
-
-He watched the shadow.
-
-The boy planted his feet too hard.
-
-That was the mistake.
-
-Eden moved once.
-
-He tapped the boy's ribs.
-
-Then his chest.
-
-Three clean touches.
-
-The marshal's bell rang.
+Eden tapped him once, lightly, on the point of the shoulder.
 
 "Point. Match."
 
-It got quiet for one breath.
-
-Then the crowd clapped. Not wild. Just surprised.
-
-Felix whistled. "Boring and scary. He did it."
-
-Rowan laughed. "He did the thing!"
-
-Seraphine looked at Eden.
-
-Eden's eyes went past the crowd, past Felix, past Rowan.
-
-To the table.
-
-Lysette was writing the score. She had looked up for the last touch. Only for a moment.
-
-Eden looked at her.
-
-Seraphine saw it.
-
-She leaned her chin on her hand. Her smile came back, smaller and sharper.
-
-Lysette looked down at the form again. "Next match," she said.
-
-Eden handed his wooden sword back to the marshal.
-
-His arm hurt where the first hit had landed. He kept his face plain.
-
 * * *
 
-By noon the yard was hotter and louder.
+Felix whistled through his teeth. He had been holding the breath since the second match. "Boring and scary. He did it."
 
-Rowan had won again and was telling everyone he had always been good at tournaments. Seraphine had made three jokes about his hair and one about the marshal's bell. Lysette had gone through half a stack of forms.
+Rowan laughed loudly from the back. He slapped the bench beside him twice, very pleased. "He did the thing!"
 
-Eden stood by the water barrel and tried to stay out of the way.
+Lysette looked down at the form again and wrote a single neat tick. Her hand was steady, and her face gave nothing away. "Next match," she said.
 
-That lasted until Valerius arrived.
-
-The crowd noticed him before Eden did. Voices changed. People stood straighter. Someone said the prince's name.
-
-Valerius came through the rope gate in a white coat with gold at the collar. He looked annoyed, which meant he looked normal.
-
-He stopped in front of Eden.
+They fought four more matches that morning. The light through the high windows moved slowly across the floor as the morning went on. Eden won two of them quickly, and the third one slowly, with the forms getting thinner under Lysette's pen, and in the fourth, against a girl from the second year with a fierce grin and a tricky left hand, he was tapped twice and lost the first point and then won the next three without once looking at the crowd.
 
 Felix whispered, "Oh no."
 
-Valerius looked at Eden's wooden sword. Then at Eden.
+"What?" said Eden.
 
-"You won," Valerius said.
+"Look up," said Felix.
 
-"Yes," Eden said.
+Eden looked up. At the far end of the hall, under the great sun painted on the ceiling. The prince was standing beside the window, with his hands folded behind his back and his eyes on the floor.
+
+* * *
+
+Valerius came down the hall slowly, and the crowd parted for him without being asked. The benches creaked as people shifted to give him room, and a girl at the end of the front row lowered her eyes when he passed.
+
+He stopped at the edge of the boards and looked at the score sheet on the side table. Then he looked at Lysette, and she met his eyes without flinching, and he smiled very faintly, as if she had given him an answer he had expected.
+
+"You won," Valerius said, to Eden.
+
+"Yes," said Eden.
 
 "Against Marrowen."
 
@@ -246,125 +144,49 @@ Valerius looked at Eden's wooden sword. Then at Eden.
 
 Valerius's eyes narrowed. "That was ugly," he said.
 
-Felix opened his mouth.
+"Yes," said Eden.
 
-Eden said, "Yes."
+"You hide in every room," said Valerius quietly, so that only the front benches could hear him. "Not this one."
 
-Valerius looked like he hated that answer.
+Eden did not answer.
 
-The crowd laughed.
+Valerius turned, and looked out across the crowd, and his voice rose just enough to carry to the back of the hall. "I challenge Eden Wren," he said. "Here. Now. Before the whole school."
 
-Valerius turned his head slightly. The laugh died.
-
-He looked back at Eden. "You hide in every room," Valerius said. "Not this one."
-
-Eden said nothing.
-
-Valerius picked up a wooden sword from the rack. He held it out, not to Eden, but to the marshal.
-
-"I challenge Eden Wren," he said.
-
-The yard went loud.
+The hall went dead silent.
 
 Felix grabbed Eden's sleeve. "Why?"
 
-Seraphine sat up straighter.
+Rowan said, "Yes!" and then, after a moment, "Wait, no. Maybe yes."
 
-Lysette's pen stopped.
+"the tournament," said Valerius. "Now."
 
-Rowan said, "Yes!" and then, "Wait, no. Maybe yes."
+Eden looked at him for a long time. The banners stirred in the draft from the doors, and the shadows slid across the boards. He thought of the gallery, and the gray window square, and the box he had carried to the hall with his hands steady and his face blank.
 
-Valerius did not look at any of them. He looked only at Eden.
+"Fine," he said at last.
 
-"Silver Lists," Valerius said. "Now."
+"Good," said Valerius.
 
-The marshal looked trapped. The crowd looked happy.
+* * *
 
-Eden looked at the prince. He could say no. He could make a small bow and step back and let the noise pass over him. He could be nobody.
+The marshal ran in from the side door, red-faced and breathing hard. "Stop! Stop! Proper start!" "Stop! Stop! Proper start!"
 
-Valerius waited.
-
-The white coat. The gold collar. The prince everyone was supposed to cheer for.
-
-The crowd started cheering.
-
-For Valerius.
-
-Of course.
-
-Eden took the wooden sword from the rack.
-
-"Fine," he said.
-
-The cheer got louder.
-
-Valerius's mouth twitched. Not a smile. Something sharper.
-
-"Good," he said.
-
-Eden stepped onto the sand.
-
-Valerius did not wait for the marshal.
-
-He came in fast, wooden sword high, testing the distance with one sharp step.
-
-Eden stepped back.
-
-Wood struck wood.
-
-The hit was clean and hard.
-
-Valerius moved again at once, no smile now, only focus. He pressed Eden toward the rope with quick cuts.
-
-Eden blocked. Blocked. Slid back.
-
-The crowd roared. Rowan shouted his name. Felix shouted something else.
-
-Eden heard none of it clearly. He watched Valerius's shoulders, the feet, the banner shadow too.
-
-Valerius cut left. Eden blocked. Valerius changed to the right.
-
-The wooden blade caught Eden's sleeve and stung his arm.
-
-The crowd cheered louder. Valerius pushed in, sure of the end.
-
-Eden let him.
-
-At the last step he turned his wrist, caught the prince's blade on the side, and shoved it away.
-
-Valerius stumbled half a step.
-
-Only half. He caught himself at once. His eyes lifted to Eden's.
-
-For a breath they were close enough that Eden could see the anger in them.
-
-And something else.
-
-Not anger.
-
-Something like a question.
-
-The marshal ran in, red-faced. "Stop! Stop! Proper start!"
-
-The boys stepped apart.
-
-The yard was wild. Valerius's chest rose and fell once. He pointed the wooden sword at Eden.
-
-"Again," he said.
+"Again," Valerius said.
 
 The marshal held up both hands. "My prince, the lines are not set. The forms are not—"
 
-"I do not care about the forms," Valerius said.
+"I do not care about the forms," said Valerius.
 
-Lysette, still at the table, said, "I care about the forms."
+Lysette looked up from her register at last. Her pen had stopped moving. "I care about the forms." She was watching Eden, and then she was watching the prince, and then she looked, very briefly, at Seraphine, who was sitting on the edge of the side table with her hands clasped and her face bright with a wicked, delighted interest.
 
-A few people laughed.
+Seraphine caught her eye. It was a quick look, and it was over at once. She did not say anything. She only smiled, slowly, and tipped her head toward Eden, as if to say that she had seen it too.
 
-Valerius did not look at her. He kept his eyes on Eden.
+Lysette looked away first, and wrote something very quickly on the form.
 
-The marshal looked at Lysette as if asking for help from the only person in the yard who might make this worse in an orderly way.
+The crowd was roaring now, stamping on the galleries and waving their banners, in a confused rising noise, and most of it was cheering for the wrong man. Eden stood in the middle of the boards with his practice sword held loosely at his side, and Valerius stood opposite him with his own blade up and his face quite calm, and neither of them looked at the cheering.
 
-Lysette stood. She picked up one form and walked to the rope.
+"Begin," said Valerius.
+
+Lysette had not moved from the table for an hour. The register lay open at her elbow, and the wind from the doors had lifted one corner of its page twice. and her knuckles were white round the pen, but now she stood, and picked up one of the forms, and walked to the rope.
 
 "If there is a duel," she said, "it goes on the form. Name, name, time, witness. No form, no duel."
 
@@ -374,15 +196,13 @@ Valerius stared at her.
 
 Lysette's pen hovered over the page.
 
-She looked at Eden.
-
-It was the same look as before. Quick. Careful. Gone.
+She looked at Eden. It was the same look as before. Quick. Careful. Gone.
 
 "Name," she said.
 
 "Valerius," the prince said.
 
-"I know your name," Lysette said.
+"I know your name," said Lysette. There was no heat in it. There was only fact.
 
 Felix made a choking sound.
 
@@ -390,124 +210,24 @@ Rowan whispered, "She is brave."
 
 Seraphine whispered, "She is tired."
 
-Lysette wrote. "Eden Wren," she said, and wrote that too.
+Lysette wrote. "Eden," she said, and wrote that too.
 
 The marshal took the chance to breathe. "Back to marks. Three paces. I call the start."
 
-Valerius stepped back to his line.
+Valerius stepped back to his line. Eden went to his, and the boards creaked under each of them.
 
-Eden went to his.
+The boards under his boots were warm now. The sun had climbed above the banners, and sweat ran down his back.
 
-The sand under his boots was warm now. The sun had climbed above the banners. Sweat ran down his back.
+He could still step away. The crowd would boo. Valerius would smile. The moment would pass, and tomorrow there would be another room, another rope, another pair of eyes.
 
-He could still step away.
-
-The crowd would boo. Valerius would smile. The moment would pass.
-
-And tomorrow there would be another room, another rope, another pair of eyes.
-
-Felix stood behind the line with both hands on the rope.
+Felix stood behind the line with both hands on the rope. The rope was warm from the many hands that had held it all morning. His knuckles were white, and he was not pretending otherwise.
 
 "You can still say your arm hurts," Felix said.
 
-"It does hurt," Eden said.
+"It does hurt," said Eden.
 
-"Then say it louder," Felix said.
+"Then say it louder," said Felix.
 
-Eden looked at the prince.
-
-Valerius rolled his wrist once. The wooden sword cut the air in a small circle.
-
-He was good.
-
-Eden had known that since the first step. Fast feet. Good balance. No wasted movement.
-
-The first clash had not been luck.
-
-The crowd liked that too. A prince who could fight was easy to cheer for.
+Eden looked at the prince. The prince's face was calm, and his eyes were not. Valerius rolled his wrist once, slowly and without any show, and the wooden sword cut the air in a small circle. He was good, and he knew it, and the knowledge sat easily on him like a well-fitted coat. Eden had known that since the first step: fast feet, good balance, no wasted movement. The first clash had not been luck. Eden could feel the eyes of the front rows on him, heavy and curious, and he did not look at them.
 
 The marshal raised his hand.
-
-"Marks," he called.
-
-Valerius lifted his sword.
-
-Eden lifted his.
-
-"Begin!"
-
-Valerius came in again.
-
-This time he did not rush straight on.
-
-He tested left.
-
-Tested right.
-
-The wooden blades touched, tapped, pulled away.
-
-Eden gave him nothing.
-
-Valerius's mouth tightened.
-
-He came in harder.
-
-Wood cracked against wood.
-
-Eden felt the hit in his sore arm.
-
-He stepped back.
-
-Valerius followed.
-
-Another cut.
-
-Another.
-
-The prince was trying to make it clean. A fast win. A lesson in front of the school.
-
-Eden blocked high.
-
-Blocked low.
-
-His heel hit the edge of the line.
-
-The crowd saw it.
-
-They shouted.
-
-Valerius saw it too.
-
-He smiled, just a little.
-
-He swung for Eden's shoulder, the same place as before.
-
-Eden dropped under it.
-
-The wooden blade cut air above his head.
-
-Eden came up inside the prince's reach and struck the wooden sword into Valerius's ribs.
-
-A solid hit.
-
-The sound was sharp.
-
-The yard went silent.
-
-Valerius looked down at the place where the sword had touched.
-
-Then up at Eden.
-
-The silence held. No cheer. No laugh.
-
-Just the yard, hot and still, waiting to see what a prince would do when he was hit in front of everyone.
-
-Eden held his guard.
-
-The whole yard was watching now.
-
-That was the reversal.
-
-He had won by being quiet.
-
-Now the quiet was gone.

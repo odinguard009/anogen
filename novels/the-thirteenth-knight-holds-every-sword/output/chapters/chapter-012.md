@@ -3,37 +3,51 @@
 The dawn bell rang over the academy while the lake was still gray.
 
 Eden was back at the boathouse before the sound faded.
-He had not slept.
-The cold from the night sat in his joints and the cut on his cheek had dried stiff.
 
-Vesk was gone from the doorway.
-The black shadow mark on the boards was gone too.
-Only the lamp above the store door still burned, pale in the morning light.
+He had not slept. The cold from the night sat in his joints, and the cut on his cheek had dried stiff.
 
-Ysolde came down the path with two Crown Police officers and a clerk carrying a folder. She had come herself because a Committee warrant opened a school room only with a Crown officer's countersign, and the king's secretary outranked every officer on the path.
-Lysette was with them.
-She wore her Committee coat buttoned to the neck and held a paper in both hands like it could run away.
+Vesk was gone from the doorway. The gray pieces on the boards had been swept into a bucket. Only the lamp above the store door still burned, pale in the morning light.
+
+Ysolde came down the path with two Crown Police officers and a clerk carrying a folder.
+
+Lysette was with them, Committee coat buttoned to the neck, a paper held in both hands like it could run away.
+
+She looked tired. Not messy. Lysette did not do messy in public. But her eyes had the hard look she got when she had not slept and refused to admit it.
 
 The paper was the Committee attendance warrant.
 
-Eden knew the rule.
-A lower-city raid needed a judge's warrant, but the academy kept its own door for missing students.
-A Committee attendance warrant could open a school room when names were gone from the roll.
+A lower-city raid needed a judge's warrant, but the academy kept its own door for missing students. A Committee attendance warrant could open a school room when names were gone from the roll.
 
-The clerk looked nervous anyway. He kept glancing at the water as if the lake itself might object to being part of the morning's work.
+The clerk looked nervous anyway. He kept glancing at the water as if the lake might object.
 
-Eden stepped back from the door and let them take the boards. His legs felt heavy now that the night had ended. The armor was gone, but the places where the Veil had hit him still remembered the blows.
+Eden stepped back from the boards and let them take the space.
+
+His legs felt heavy now that the night had ended. The morning made everything look normal: gray water, wet wood, a school bell. Normal was a lie people liked, so he stood still and let Ysolde do the talking.
+
+That was the safest use of him right now.
+
+If he spoke too much, Lysette would hear the gaps. If he spoke too little, Ysolde would notice the choice. So he gave short answers and kept his face plain.
 
 Ysolde stopped at the edge of the boards.
 
-"Report," she said to Eden.
+"Report," she said.
 
-"The door is shut," Eden said. "No one came out. No one went in."
+"The door stayed shut," Eden said. "No one came out. No one went in."
 
 Ysolde nodded once.
 
+She did not ask how he knew.
+
+Good.
+
+The answer was bad.
+
 The two Crown Police officers took their places on either side of the boat-store door.
-One was older, with gray at his beard.
+
+The older one checked the latch. The younger one kept looking at Lysette's paper, then at Ysolde, then at the water. He wanted someone else to make this his problem.
+
+One was older, with gray in his beard.
+
 The other was the replacement guard sent for the morning shift.
 
 He had a clean coat and a fresh stamp on his belt.
@@ -41,31 +55,28 @@ He had a clean coat and a fresh stamp on his belt.
 Lysette stepped forward.
 
 "Committee attendance warrant," she said.
-Her voice was steady.
-Her hands were not.
+
+Her voice was steady. Her hands were not. Eden noticed the white in her knuckles. She was scared, but she was doing it anyway, which was annoying in a useful way.
 
 The replacement guard looked at the paper.
+
 Then he looked at Ysolde.
 
 "This room was sealed for night rounds," he said.
 
 "It was sealed by a dead stamp," Ysolde said.
 
-The guard's mouth tightened.
-He lifted his own stamp board.
-
-Ysolde held out her hand.
-
-The guard gave it to her.
+The guard's mouth tightened. He lifted his own stamp board. Ysolde held out her hand, and the guard gave it to her.
 
 Ysolde looked at the stamp.
+
 She looked at the pass tucked behind it.
+
 She looked at the copy line on the edge.
 
 Eden watched her eyes.
 
-She did not make a face.
-She did not need to.
+She did not make a face. She did not need to.
 
 "This stamp fails," Ysolde said.
 
@@ -73,338 +84,390 @@ The replacement guard went still. "It came from the office."
 
 "Then the office will answer for it," Ysolde said. "Your pass goes in my file."
 
+Her voice did not rise. It did not need to. The clerk was already writing.
+
 She took the pass from the board and handed it to the clerk.
 
 The clerk slid it into the folder and wrote a line on the cover.
 
-The replacement guard started to speak.
+Eden watched the folder close.
 
-Ysolde looked at him.
+A bad pass in Ysolde's file was not a rescue.
 
-He stopped.
+It was still something.
 
-"Open it," she said.
+Paper could be a weapon when the right person held it.
 
-The older Crown Police officer turned the key.
-The lock clicked.
+The replacement guard started to speak, then thought better of it.
+
+Good choice.
+
+Ysolde turned to the older officer. "Open it."
+
+The officer lifted the bar.
+
 The door swung in.
 
-Damp air came out.
-Rope.
-Wet wood.
-Old oil.
+Damp air came out first: tar, rope, lake water. Then a cough.
 
-And breath.
+Lysette moved past Eden before anyone told her to.
 
-The boy and girl were still behind the stack of oars.
-They blinked at the light.
-The girl's hand was still around the boy's sleeve.
+"Committee," she said into the dark. "You're safe. Come out."
 
-The boy coughed. Lysette made a small sound and caught it.
+For a moment nothing moved. Then a boy stood up from behind an overturned boat, Year 5 coat on, dirty face, eyes too wide.
 
-Eden recognized Ione Marsh and Tomas Vell from the missing roll at once, two Year 5 names he had carried all night.
-He had not let himself say them in the dark.
+Ione Marsh, a missing Year 5 student.
 
-The older officer stepped inside first.
-"Easy," he said. "You're out. Come on."
+Eden knew the name from the list. One of the missing three. Found.
 
-Ione stood up slowly. She pulled Tomas with her. Tomas's legs shook. His school coat was dirty at the hem and there was a dark burn mark along his wrist where rope or wire had rubbed skin raw.
+The word did not feel as good as it should have.
 
-He blinked hard at the light and held on to the door frame as if the morning might tilt under him.
+Another boy tried to stand and grabbed the bench.
 
-Ione looked past the officers to the path, then to the lake, then back to the dark room behind her. She was counting too.
+Tomas Vell, the other missing Year 5 boy, tried to stand and grabbed the bench.
 
-Ysolde stayed at the door and watched the path behind them. She was counting without moving her lips. Eden could tell.
+He made it two steps and stopped, one hand on his side. His coat was torn at the sleeve and there was soot on his neck.
 
-Two students. Only two. No third.
+"I'm fine," Tomas said.
 
-Tomas squinted at the morning.
+He was not fine. He was just young and stubborn. Eden knew that type because he was also that type, which was inconvenient.
 
-"I am fine," he said.
+Lysette moved to Tomas's other side.
 
-His voice cracked on the second word.
+"Your name," she said.
 
-Clara came down the path at a run.
-Her bag bounced against her hip.
-Ysolde had sent for her, and the bell had woken her at the same time.
+"Tomas Vell," he muttered.
 
-She saw Tomas's wrist and went straight to him.
+"Year?"
+
+"Five."
+
+"Can you walk to the path?"
+
+"Yes."
+
+He said it too fast.
+
+Lysette heard that too.
+
+"Then walk slow," she said.
+
+She did not make it kind.
+
+Kind would have embarrassed him.
+
+Practical was better.
+
+Clara came down the path behind them, breath white in the morning air, healer's kit under her arm.
+
+She took one look at Tomas and went to him.
 
 "Sit," she said.
 
-"I am fine," Tomas said again.
+"I can walk," Tomas said.
 
-Clara gave him a look.
+"Sit before you fall on something expensive."
 
-Tomas sat on the edge of the dock board.
+Tomas sat.
 
-Clara took his wrist in both hands.
-The burn was ugly.
-The skin had split and darkened.
+Clara knelt and pulled his burned sleeve back.
 
-"How long?" she asked.
+The skin under it was raw and angry.
 
-Tomas looked at Ione.
+Eden looked away for half a second. He had seen worse. That did not make it easy.
 
-"Two weeks. Since the weekend of the first," Ione said. "In a cellar with a grate for a window. Last night he tried to pull the latch."
+Clara put her hand over the burn.
 
-Clara's jaw tightened.
+She looked calm. Eden knew that look too. It was the look people wore when they were about to spend something they did not have.
 
-She glanced at Ysolde.
+Warm light gathered under her palm.
 
-Ysolde gave a small nod.
+Not bright. Not showy. Just enough.
 
-Clara breathed in and set her thumb above the burn.
+Tomas's shoulders dropped.
 
-Pale light gathered under her fingers.
-It was soft at first.
-Then brighter.
+The red skin eased.
 
-The skin closed.
+Clara's face went pale.
 
-The raw line smoothed.
-The dark mark faded.
+Eden saw it.
 
-Tomas stared at his wrist.
+Lysette saw it too.
 
-Clara kept going.
+"That's enough," Lysette said.
 
-The light held too long.
+Clara shook her head once. "Almost."
 
-Eden saw the change before she spoke.
-The color left Clara's face.
-Her shoulders dropped.
+She held on for one more breath.
 
-She pulled her hands back and swayed.
+Then the light faded.
 
-Lysette caught her by the elbow.
+Tomas blinked at his arm.
 
-"Enough," Lysette said. Clara nodded. She looked annoyed at her own body.
+"It doesn't hurt," he said, surprised.
 
-"I can stand," she said. She stood for one breath.
+"Good," Clara said.
 
-Then Tomas, who had been sitting up straight to prove he was fine, slid sideways off the dock board and fainted on Clara's shoes.
+She tried to stand and swayed.
+
+The color had left her face. Her hand went to the bench and missed it by an inch.
+
+"I've got you," Eden said, and caught her elbow before she tipped.
+
+"Just tired," Clara said, embarrassed.
+
+It was more than tired. He could see it in the way her fingers shook.
+
+Healing beyond your standing always took payment.
+
+Clara had paid.
+
+Lysette watched her with a tight mouth.
+
+She did not scold. That was how Eden knew she was worried.
+
+"Drink water," Lysette said.
+
+Clara gave her a tired look. "You drink water."
+
+"That's not the same thing."
+
+"It is a little the same thing," Eden said.
+
+Both girls looked at him.
+
+He shut up. Right. Not his best moment.
+
+Ysolde's clerk brought blankets.
+
+The older officer walked Ione Marsh out first.
+
+Tomas stood up on his own, proud and shaky.
+
+He took two steps toward Clara.
+
+"I'm really fine now," he said.
+
+Then he fainted on Clara's shoes.
 
 Clara looked down at him.
 
-"Of course," she said.
+Then at Eden.
 
-The older officer bent and checked Tomas's pulse. "Out cold," he said. "Breathing."
+"I fixed the burn," she said.
 
-Ione pressed her hands over her mouth.
-For a moment she looked like she might laugh or cry.
-It came out as neither.
+"I know," Eden said.
 
-Lysette helped Clara step back from Tomas's boots.
+The clerk and the older officer lifted Tomas between them.
 
-"Do not heal past your standing," Lysette said.
+Ione Marsh looked back once at the boat-store, then kept walking.
 
-Clara wiped sweat from her upper lip with the back of her hand.
+Eden did not blame him.
 
-"He was burned," she said.
+Some rooms should be left behind.
 
-"That is not an answer," Lysette said.
+Ione's hands were still shaking.
 
-Clara leaned on the post and said nothing.
+He kept clenching and unclenching them like he did not trust them to stay still.
 
-Ysolde watched all of it. Then she turned back to the boat-store. "Inside," she said.
-Eden followed her in. Lysette came after them. The clerk stayed at the door with the folder hugged to his chest.
+Alive did that to people.
 
-The boards creaked under their weight. Morning light came through the open door in a pale strip and stopped short of the back wall.
+Being almost not alive did worse.
 
-The room looked ordinary in daylight.
+Ysolde spoke to the older officer.
 
-Oars stacked against the wall.
-Rope coils.
-Two blankets on the floor.
-A bucket.
+"Take them to the infirmary. No questions in the hall. No names in front of other students."
 
-The gray dust was still there near the threshold.
-A thin smear on the boards where the Veil had fallen.
+The officer nodded.
 
-Lysette saw it.
+"Yes, ma'am."
 
-She did not ask.
-Not yet.
+Simple.
 
-Ysolde pointed to the floor.
+Clear.
 
-"Show me," she said.
+Ysolde was good at making hard things sound like errands.
 
-Lysette set her bag down and took out a small glass lens in a brass frame.
-The Committee kept it as a focus for her tenet, which replays the last minutes a place has seen.
+Eden watched the two boys go up the path with the officers.
 
-Lysette knelt by the threshold.
+Two out.
 
-She looked tired.
-The lake light made the lines under her eyes clearer.
+One still missing.
 
-"I can hold the last minutes of the night," she said. "No more than that."
+The thought sat heavy in his stomach.
 
-"Do it," Ysolde said.
+He kept it off his face.
 
-A warrant search needed a replay on record. Eden saw her weigh it: the replay would show armor and no face.
+There would be time to count the missing later.
 
-Lysette placed the lens on the boards and turned the ring once.
+Not here. Not in front of Lysette's sharp eyes and sharper questions.
 
-The air above the floor changed.
+Lysette stayed behind.
 
-It did not become a picture.
-It was thinner than that.
-A memory in light, the kind Lysette's Witness tenet could draw back when she had the strength. Eden had seen the tenet used before and knew what it cost.
+She took a small brass frame from her coat pocket.
 
-Eden saw the shape of the room as it had been.
-The rafter lantern lit.
-The two students pressed behind the oars.
-The door shut.
+A Witness frame.
 
-Then the threshold.
+Eden had seen her use it before.
 
-A man in a sergeant's coat stood there.
-The copied stamp board in his hand.
+It replayed the last minutes of a place in thin light and sound, like a memory caught in glass.
 
-Lysette's breath caught.
+It was useful.
 
-The man in the light turned.
-Raised the board.
-Swung.
+It was also dangerous in the wrong hands.
 
-A second figure came in from the dark.
-Black armor.
-A cloak.
-No face clear enough to name.
+Lysette's hands were not wrong.
 
-Eden stood still.
+They were just too sharp.
 
-The memory moved.
+She had a washed-out square on the wall above her desk where another frame used to hang. Eden had noticed it once and filed it away.
 
-The two figures hit the frame.
-Broke apart.
-Hit again.
+Now she held this one like it mattered more than sleep.
 
-Then the black-armored figure opened a hand near the floor.
+"Out," Lysette told the clerk.
 
-At the threshold, where the shadow should have been, the light bent wrong.
+The clerk went.
 
-A black gap opened.
+Ysolde stayed by the door.
 
-It was the size of a door.
+Eden stayed because Lysette did not tell him to leave.
 
-Not a lamp shadow.
-Not a trick of the dark.
+Lysette set the frame on the floor where the gray pieces had been.
 
-A door-sized black gap cut into the place where the floor should have held.
+She turned the small key at the side.
 
-The sergeant's shape stumbled into it and came out wrong.
-His timing broke.
-His hands missed their beat.
+The frame hummed.
 
-Lysette stared.
+Thin light rose from it.
 
-The memory kept going.
+The boat-store floor appeared in the air, pale and shaky.
 
-The black-armored figure drew a bright line.
-The sergeant's face went clear like glass.
-Gray showed through.
+Eden saw the door.
 
-Then gray dust.
+He saw the lamp.
 
-The rafter lantern went out.
+He saw himself.
 
-The memory faded.
+Not clearly.
 
-The room was only a room again.
-No one spoke.
+Just a shape by the threshold, low and fast.
 
-The clerk at the door had stopped writing. His pencil hung above the page and did not come down.
+Then he saw the sergeant-shaped thing lunge.
 
-Lysette stayed on her knees for one breath longer. Then she looked at the floor where the gap had been.
+He saw the shape roll away.
 
-She did not look at Eden.
+He saw the lamp swing.
 
-"Something opened here," she said quietly. "It was not a lamp."
+The image was thin and broken, but the movement was there.
+
+And behind it, on the boards, he saw the dark.
+
+A black gap.
+
+The size of a door.
+
+It hung where no door should be.
+
+The edges were wrong.
+
+Not smoke.
+
+Not shadow from the lamp.
+
+Something missing from the air.
+
+The Witness frame flickered.
+
+The gap held for one breath.
+
+Then the image broke into gray snow.
+
+Lysette's hand stayed on the key.
+
+She did not move.
+
+Eden kept his face still.
+
+Do not explain.
+
+Do not name it.
+
+Do not give her a word she can keep.
+
+Lysette looked at the floor where the gap had been.
+
+Then she looked at Eden.
+
+Her eyes went to his shoulder, then to his face, then back to the floor.
+
+Eden waited.
+
+Ysolde watched them both.
+
+If she understood what Lysette had seen, she gave no sign.
+
+That was the thing about Ysolde.
+
+Her face could hold a whole war and still look like paperwork.
+
+Lysette closed the frame.
+
+The click sounded too loud.
+
+She put it back in her coat with care, as if rough hands might break what it had already shown.
+
+"Something opened here," Lysette said quietly. "It was not a lamp."
 
 Eden said nothing.
 
-The floor boards were just boards now. Damp, dirty, marked by boots and rope. If Lysette had not seen the replay, there would have been nothing left to point at except gray dust and a bad feeling.
+The lake wind moved through the open boat-store door and brought in the smell of wet stone and cold iron.
 
-That was the point of the thing. It came, it wore a face, and it left almost nothing behind.
+Behind Lysette, in the pale morning, the store room looked ordinary again.
 
-Ysolde's eyes moved from the floor to him and back.
+But the floor boards still remembered the shape.
 
-She did not ask the question in front of the clerk.
+And Lysette had seen it too.
 
-She asked a different one.
+That was bad.
 
-"Can you hold that replay?" Ysolde said to Lysette.
+Not because she was wrong.
 
-Lysette swallowed. "I can mark the place and time. Not the image. The lens will not keep it."
+Because she was right.
 
-"Mark it," Ysolde said.
+Lysette picked up the frame and held it against her chest.
 
-Lysette took her pencil and wrote in the margin of the warrant. She wrote small. Her hand shook once and then steadied.
+She did not ask him what the gap was.
 
-Eden looked past her to the wall behind the store desk. Nothing there but hooks and old rope marks. The room gave him nothing else.
+She did not ask if he made it.
 
-Outside, the older officer called in.
+She just looked at the boards one more time, as if she could make them answer by staring hard enough.
 
-"The school matron is here for the students."
+Eden knew that feeling.
 
-Ysolde stepped out.
+He used it on paperwork all the time.
 
-Ione sat on the dock with a blanket around her shoulders.
-Tomas was awake now, pale and embarrassed, with Clara's shoes still too close to his feet.
+It never worked.
 
-"I said I was fine," he muttered.
+"Ysolde," Lysette said.
 
-"You fell on my shoes," Clara said.
+Ysolde looked at her.
 
-"I slipped."
+Lysette held the frame a little tighter.
 
-"You fainted."
+"I want this in your file," she said. "Not the school office."
 
-Tomas looked at the lake.
+Ysolde nodded. "Give it to the clerk."
 
-"I slipped," he said.
+The clerk stepped forward.
 
-Ysolde crouched in front of Ione.
+Lysette handed him the frame like she was handing over a tooth.
 
-"How many were taken?" Ysolde asked.
+The clerk put it in the folder beside the bad pass.
 
-Ione's fingers tightened on the blanket.
+Two pieces of trouble in one place.
 
-"Three," she said.
+Eden liked that better than two pieces of trouble in two places.
 
-Ysolde's face did not change.
+At least Ysolde's file had locks.
 
-"Where is the third?"
-
-Ione shook her head.
-
-"They moved him that evening, after the lamp went out," she said. "A man in a Crown Police coat came with a paper. He said transfer. He said school office."
-
-Eden felt the morning go colder.
-
-Ysolde stood.
-
-"A paper," she said.
-
-"Yes," Ione said. "He had a paper."
-
-The clerk looked down at his folder.
-
-Ysolde asked the next question without raising her voice. "Did you see his face?"
-
-Ione shook her head again. "He kept his cap low. He had the coat. He had the paper. The man at the door let him through."
-
-The man at the door.
-
-The one who had worn a sergeant's face and left gray dust on the boards.
-
-Ysolde looked at the road beyond the lake.
-
-The road south was empty.
-
-No runner. No wheel marks. No fresh tracks on the road at all.
-
-The third student was already gone.
+Real ones, not school locks or desk drawers with weak little keys in them at all.

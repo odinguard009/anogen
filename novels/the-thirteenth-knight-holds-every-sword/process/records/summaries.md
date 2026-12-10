@@ -40,9 +40,8 @@ Thu 12 Nov, night, the Committee office; Fri 13 Nov morning, the stationery room
 hook: question | open: the sealed envelope; the three early-leave requests; who gave the Ashen their list | debts: Form 13-B (ch 3, 17); the black card (Lysette's notebook) | knows: Ysolde knows Eden's report; Lysette knows the early leave; Felix knows Piers owes him a pencil | first-use: none
 
 ## Ch 10 - Folded Slip
-
-Fri 13 Nov PR 112 night. In her room at House Hollen, Lysette compares the lantern register and finds three Year 5 names marked family leave on the same day in the same office hand. One missing student's lantern slip is folded soft from repeated handling, and its number matches a lantern already lit on the lake. Pressured by her mother's letter about the House Hollen name, Lysette chooses evidence over family quiet, writes the facts down, and plans to carry the register herself in the morning.
-hook: question | open: folded slip links missing student to lantern already lit; Lysette holds the only copy | debts: missing three students before Ball (ch9) | knows: Lysette knows register pattern and lit-lantern mismatch; no one else shown | first-use: none
+Fri 13 Nov, night, then Sat morning. Lysette Hollen takes the lantern register home (breaking her rule). Her mother's letter ("Remember whose name the house still carries"). She counts fourteen lantern slips: lantern four has a second pair name in faint pencil, Tomas Vell's. A slip folded so many times it has worn thin. She copies it, folds the copy the same way, and keeps the original in the blue box. At supper Rowan's lantern has a face drawn on it; Felix talks about Piers's pencil; Rowan asks if he can take his lantern home. Lysette decides to take the register and the copy to the night desk in the morning.
+hook: question | open: who folded the slip and why; the lantern-four pencil name; Lysette's mother's pressure | debts: the folded slip (in the blue box); the three missing students | knows: Lysette knows the lantern-four pencil name; Felix knows about Piers's pencil | first-use: none
 
 ## Ch 11 - Boat-Store door
 

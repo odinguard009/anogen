@@ -1,452 +1,477 @@
 # Chapter 8: Moonlit Store
 
-The lantern store sat behind the west stair.
-It was Monday night, the ninth of November, and the corridor outside was dark.
-No lamp burned in the room.
-Moonlight came through a high window and lay in pale squares across the table and floor.
+The lantern store sat behind the west stair, dark as a closed mouth.
 
-Eden stood just inside the door with Felix, whose rifle rode on his back as always.
-They had come for the slip box, and Eden wanted to see the store copy of lantern nine.
-He could smell old paper, dirt, and lamp oil gone stale.
+It was Monday night, the ninth of November, and the corridor outside had gone quiet. No lamp burned in the room. Moonlight came through a high window and lay in pale squares across the table, the floor, and the stacked paper.
+
+Eden stopped just inside the door.
+
+He wanted one thing.
+
+Catch the hand behind the bad slips before the trail went cold.
+
+The dead stamp, the wire, the missing names. Too many pieces were moving for this to be bad luck.
+
+Felix came in behind him with Nera, his rifle, on his back. The room smelled of old paper, dirt, and lamp oil gone stale.
+
+It felt like a place made for secrets.
+
+Moonlight was enough to read by if your eyes were good. It was also enough to hide in if you wanted to.
 
 A man sat at the table with papers spread around him.
-Eden knew Halvard Strent, the vice-headmaster and a teacher of the school, by sight.
-He was marking student work by moonlight, his pen moving in calm lines.
+
+Eden knew him by sight: Halvard Strent, the vice-headmaster, a school teacher with kind eyes and soft hands. Strent was marking student work by moonlight, pen moving in calm lines.
 
 Strent looked up.
 
 "Oh," he said. "Boys. I am sorry. I did not mean to keep the room."
-Felix glanced at Eden. "We can come back," Eden said.
+
+"We can come back," Eden said.
+
+He hoped Strent would say yes.
 
 "No, no," Strent said. "I was only finishing these." He tapped the papers with his pen. "The day gets crowded. The moon is free."
+
 He smiled as if that was a small joke.
 
+Eden gave him a small nod back.
+
+It was easier than saying what he thought.
+
 There were no lamps on the wall.
+
 There were no lamp stubs on the shelf.
 
-Eden looked at the dark corners of the room.
+Eden looked at the dark corners anyway.
 
 Strent followed his eyes. "The lamps bother me when I read," he said. "Too bright. Moonlight is kinder."
 
-Felix shifted his weight. Eden stepped farther in.
+Maybe.
 
-The lantern slips were in a box on the side shelf.
-The register lay beside it.
-A stack of school forms sat near Strent's hand.
+Eden did not like a room where a man chose the dark on purpose.
+
+Felix shifted his weight.
+
+He did not like the dark either. Eden could tell by the way his hand stayed near the rifle strap.
+
+Eden stepped farther in.
+
+The lantern slips were in a blue slip box on the side shelf. The register lay beside it. A stack of school forms sat near Strent's hand.
+
+Eden let his eyes move slowly.
+
+He did not want to stare at the forms. Staring was a kind of shout.
 
 Eden saw the top form.
 
 Family leave.
 
-He saw the next one too. Family leave.
+He saw the next one too.
+
+Family leave.
+
 A third lay under it.
 
 The names were turned away, but the form shape was the same.
 
 Three forms.
-Three clean signatures.
-
-The same hand had signed each one, neat and very careful. The ink was still dark on the page.
 
 Eden kept his face still.
 
+Three missing students. Three family-leave forms.
+
+That fit too well.
+
 Strent turned a page and signed the bottom of a paper.
+
 Then he signed another.
 
 His pen did not hurry.
 
+Eden watched the pen move and made himself breathe slow.
+
+Do not jump. Do not guess. Just watch.
 
 "You are up late," Strent said kindly.
+
 "Committee work," Eden said.
-"Ah," Strent said. "The Ball. Of course." He looked sorry again. "So much trouble for a dance."
+
+"Ah. The Ball." Strent looked sorry again. "So much trouble for a dance."
 
 Felix's eyes went to the shelf. "We need the slip box. Lysette wants it before first bell."
+
+It was a clean excuse.
+
+It was also true.
 
 "Of course," Strent said. "Take it. I am in the way."
 
 He moved his chair a little.
+
 Not toward the window.
+
 Away from it.
 
-Eden took the box from the shelf, the Committee's blue one that Lysette had signed out that week.
+Eden took the blue slip box from the shelf. The paper inside was cold and dry under his fingers.
 
-The paper inside was cold and dry under his fingers.
+He opened it just enough to see the top slips.
+
+Lantern numbers. Names. Dates.
+
+He looked for nine.
+
+The slips were not in order.
+
+Of course they were not.
+
+He thumbed through them fast, eyes on numbers.
+
+Eight. Eleven. Four. Nine.
+
+He stopped.
+
+Lantern nine.
+
+He slid it half out.
+
+The stamp in the corner was clean.
+
+Too clean.
+
+He would need to look at it in better light later. But he had seen enough bad clean paper this week to trust the feeling in his teeth.
+
+He slid the slip back into the box.
+
+No reason to let Strent see which one mattered.
+
+If Strent was part of this, then every look counted and every single word mattered too.
+
+If he was not, Eden still did not like him.
+
+That was honest at least.
+
+"Find it?" Felix asked quietly.
+
+"Maybe," Eden said.
+
+Maybe was safer than yes in this room, with Strent still sitting at the table.
 
 Strent signed one more form.
+
 This one was thicker.
+
 Eden saw the words drain seal at the top before Strent slid another page over it.
 
-"School business," Strent said, as if Eden had asked.
-Eden had not asked. He looked at Strent's hand.
+"School business," Strent said.
 
-Strent signed in neat dark ink.
-Then he set the pen down and folded the thick form.
+Eden had not asked.
 
-"Always forms," he said. "A school runs on paper before it runs on bells."
+A drain seal form was school business.
 
-Felix gave a small laugh that sounded wrong in the dark.
+It was also the kind of business that made doors open at night.
 
-Strent smiled at him.
+He looked at Strent's hand instead.
 
-"Do not let me keep you," Strent said. "The Committee will miss its papers."
+The signature was neat. Careful. The same careful hand he had seen on bad paper before.
 
-Eden held the box. "Yes."
+He did not know yet if it was the same hand.
 
-He set it on the shelf by the door and opened the lid.
+But his gut said yes.
 
-Inside were the lantern slips in tied bundles.
-The top bundle had fresh string.
-The knots were neat.
+He needed proof, not gut.
 
-Felix leaned in. "Which one is nine?"
+So he kept looking.
 
-Eden untied the first bundle.
-He checked the numbers by moonlight.
+Strent capped his pen.
 
-One. Two. Three.
+"Wren," he said without looking up. "You sign in pencil, like your mother did."
 
-The slips were all in order.
-All clean.
-All signed.
-
-He found nine.
-
-Rowan.
-Lantern nine.
-The stamp sat in the corner.
-
-The same dead master's stamp.
-
-Eden turned the slip over.
-The back was blank.
-
-"Same stamp," he said.
-
-Felix looked at it. "So the store copy is bad too."
-
-"Yes," Eden said.
-
-He looked at the shelf behind the box.
-More bundles.
-More paper.
-More forms.
-
-The drain-seal form lay where Strent had left it.
-Its corner stuck out from under a lesson sheet.
-
-Eden pulled it free.
-
-The form was for the lower service drain by the lake road.
-It had two signature lines.
-One line was filled.
-
-Strent's name.
-
-The second line was empty.
-
-Two signatures were needed for a drain seal.
-Vice-headmaster and Crown Police.
-Only the first was there.
-
-Felix read over his shoulder. "Why does a vice-headmaster sign drain paper?"
-
-"I do not know," Eden said.
-
-He put the form back exactly where it had been.
-
-Strent watched them from the table.
-His hands were folded now.
-He looked patient.
-
-"Found what you need?" he asked.
-"Maybe," Eden said. Strent smiled. "Good. I am glad."
-
-He stood and gathered his marked papers into a stack.
-He moved around the table slowly, careful not to step into the strip of light from the hall.
-
-When he reached the far side, he stayed in the dark.
-
-The moonlight touched the table, the papers, and the floor.
-It did not touch him.
-Even when he moved, he kept to the darker side of the room.
-
-Eden noticed it and said nothing at all.
-He did not know why that made his shoulders tight.
-
-Felix watched him too.
-
-The hall outside was still quiet.
-
-Then footsteps came fast in the corridor.
-
-A man in a clerk coat came around the corner and stopped hard when he saw them.
-He had a thin folder under his arm.
-His breath was loud.
-
-The folder said lantern register.
-
-The man looked at Eden.
-Then at the box in Eden's hands.
-Then at the door behind him.
-
-He turned to run.
-
-Felix moved.
-
-He dropped to one knee in the doorway, swung the black rifle off his back and brought it up.
-
-"**[Nera]**," Felix said.
-
-The rifle was long and dark, with a dull scope on top.
-Felix pressed his cheek to it.
-His breath slowed.
-
-The clerk grabbed the door frame.
-
-Felix fired once, low and wide. He aimed for the coat, not the man.
-
-The shot cracked through the corridor and rang off the stone walls hard.
-
-The clerk's coat snapped back against the frame.
-The bolt pinned cloth to wood.
-
-The man screamed and pulled.
-The coat tore.
-He fell on his side, free, but the shot had taken him off his feet.
-
-Eden was already there.
-
-He put one boot on the man's sleeve and took the folder.
-
-The clerk tried to pull his arm free.
-Eden pressed down.
-
-"Stay still," Eden said.
-
-The clerk's hands came up. "Don't. Don't. I only carry papers."
-Eden looked at his neck.
-
-A gray-stained lanyard hung under the coat.
-The cloth around it was rubbed dark, as if dirty hands had held it too often.
-
-Felix stood in the doorway, rifle still up. His chest rose once, hard. Then it went still again.
-"Alive," Felix said. "Alive," Eden said.
-
-The clerk shook on the floor. Eden opened the folder.
-Inside was a lantern slip.
-
-Lantern nine.
-
-The name beside it was Rowan.
-
-Eden closed the folder.
-
-Behind them, Strent's chair scraped softly.
-
-Eden turned.
-
-Strent stood by the table in the moonlight.
-He had not come into the corridor.
-He had not gone to the lamp shelf.
-He looked at Eden and then at the folder.
-
-His face was gentle.
-
-"Wren," he said, without looking up at the rifle or the pinned coat. "You sign in pencil, like your mother did."
-
-Eden stood still.
-
-The corridor seemed too narrow.
+Eden went still.
 
 He had never told anyone how his mother signed anything.
 
-Felix's voice came from behind the rifle. "What did you say?"
+The room felt colder.
 
-Strent blinked, as if he had heard the wrong thing.
-"Only that he is careful," he said. "The careful ones always use pencil."
+"I use what I have," he said.
 
-He gathered his papers.
-He did not step into the light from the corridor window.
-He kept to the moon squares.
+Strent smiled at the paper. "A good habit. Ink is so sure of itself."
 
-"I will call the office," Strent said. "Stay with him, please. I am sorry. This is all very upsetting."
+Felix glanced at Eden.
 
-He left by the far stair.
+Eden kept his face flat.
 
-His footsteps went down and away.
+He wanted to ask how Strent knew that. He wanted to ask it now.
 
-Eden looked at the place where Strent had stood.
+How did a vice-headmaster know how his mother signed?
 
-No lamp.
-No hurry.
-No fear.
+Eden had not said her name in this school.
 
-Felix lowered **[Nera]**.
-He slung the rifle back over his shoulder.
+He did not ask.
 
-"That was a bad shot," Felix said.
+A question could warn a man.
 
-"It hit the coat," Eden said.
+And Eden needed this man unwarned.
 
-"That is what I said," Felix said.
+So he gave Strent nothing.
 
-But his hand stayed tight for one more breath.
+"I should copy better," he said.
 
-Eden looked down at the clerk.
+Strent's smile warmed. "Mothers teach useful things. Sometimes the smallest ones stay." 
 
-The gray-stained lanyard lay against the man's throat.
+Eden's skin went tight.
 
-"Lantern nine," Eden said.
-
-Felix looked at the folder.
-
-He did not joke this time at all, not even once.
+He turned back to the box before his face could do anything stupid.
 
 * * *
 
-They took the clerk through the side yard to the guard room, where the Crown Police kept a night sergeant for the school.
-It was still Monday night, and the yard lamps made long shadows on the stone.
+Footsteps came in the corridor.
 
-Eden kept one hand on the man's sleeve.
-Felix walked behind with **[Nera]** slung on his back again.
+Fast. Light. Trying not to sound fast.
 
-The clerk stumbled once.
-Eden held him up.
+Eden shifted the box in his arms and looked at Felix.
 
-"I carry paper," the clerk said. "That is all."
+Felix had already heard it. His hand went back toward the rifle.
 
-"You carry bad paper," Felix said.
+Eden moved one step to the side, away from the door line.
 
-The guard room door was open.
-A Crown Police sergeant looked up from his desk when they came in.
+If someone came in fast, he wanted room.
 
-Eden put the folder on the desk.
-Then he put the lantern slip beside it.
+The door opened.
 
-The sergeant read the name.
-He read it again.
+A young clerk in a brown coat slipped in and stopped when he saw them.
 
-"Rowan Tallis," he said.
+"Oh," he said. "Sorry. I thought the room was empty."
 
-"Yes," Eden said.
+His eyes went to the register on the shelf.
 
-The sergeant looked at the clerk's gray-stained lanyard.
-His mouth tightened.
+Not to Strent. Not to Eden.
 
-"Where did you get this?" he asked.
+To the register.
 
-The clerk said nothing.
+Eden smiled a little, the tired kind.
 
-The sergeant stood and called two more guards in from the hall.
-"Take him," he said. "No one else talks to him tonight."
+"Late night for everyone," he said.
 
-The guards pulled the clerk up. He looked at Eden once before they turned him around.
-His eyes were wide and angry. Then the door shut.
+The clerk's hand twitched at his side.
 
-The sergeant picked up the slip with two fingers.
-"Dead stamp," he said.
+His eyes flicked once to Strent.
 
-"Yes," Eden said.
+Strent did not look up.
 
-The sergeant looked at Felix. "You shot him?"
+The clerk grabbed the register.
 
-"I shot his coat," Felix said.
+"Hey," Felix said.
 
-The sergeant looked at the torn cloth on the desk.
-He looked at the bolt hole.
+The clerk ran.
 
-"You shot his coat," he said.
+Felix moved first.
 
-"Yes," Felix said.
+He dropped to one knee in the doorway, brought **[Nera]** around, and fired once.
 
-The sergeant sat down hard.
-He pulled a form from the drawer.
+The shot cracked through the stone corridor.
 
-"This room is too small for this kind of night," he said.
+The sound hit the walls and came back hard.
 
-Eden said nothing.
+The clerk slammed into the wall and fell.
 
-The sergeant wrote fast.
-When he finished, he pushed the paper into a tray and locked the tray.
+Eden ran after him, box still in one arm, boots sliding on stone.
 
-"Crown Police custody," he said. "He does not walk out. You two go back."
+The corridor was narrow and dark. The moonlight from the store cut a pale strip across the floor behind them.
 
-Eden looked at the locked tray.
+The clerk ran hard, shoulders up, register hugged to his chest.
 
-"That slip stays with him," the sergeant said. "And with me."
+Eden was already moving.
 
-"Good," Eden said.
+He reached the doorway with his heart hard in his chest.
 
-The sergeant rubbed his face. "Lantern nine. Rowan Tallis. That is a student name."
+The clerk was alive.
 
-"Yes," Eden said.
+He was on the floor, clutching his shoulder, face white with shock. The rifle shot had pinned his coat sleeve to the wall behind him, cloth and leather fixed to stone by a metal bolt.
 
-The sergeant's eyes stayed on the folder.
-He did not ask the next question out loud.
+The clerk stared at the bolt like he could not understand it.
 
-Felix nodded.
+Felix stood over him, **[Nera]** still up.
 
-Eden took one step toward the door, then stopped.
+"Cloth," Felix said. "Not flesh."
 
-"The slip box is still in the lantern store," he said.
+Eden let out one breath.
 
-"I will send someone," the sergeant said.
+Good. A dead clerk would answer nothing.
 
-Eden nodded.
-Outside, the night air was cold.
-Felix walked beside him with his hands in his pockets. For a while neither of them spoke.
+The clerk tried to pull free.
 
-The yard was quiet.
-The lamps hummed.
-Somewhere far off, a tram bell rang once.
+Eden put his boot beside the pinned sleeve.
 
-Felix broke the silence.
+"Don't," he said.
 
-"He said your mother signed in pencil," he said.
+The clerk looked at the boot, then at Felix's rifle.
 
-Eden kept walking.
+He stopped fighting.
 
-"Yes," he said.
+The clerk froze.
 
-"Did she?"
+Strent appeared behind them in the doorway, calm as ever.
 
-Eden looked straight ahead.
+"Goodness," he said softly. "Is he hurt?"
 
-"Yes," he said.
+"Only his coat," Felix said.
 
-Felix waited.
+Eden looked down.
 
-Eden did not say more.
+A gray-stained lanyard had slipped out from under the clerk's collar.
 
-Felix looked at the dark school windows.
-He let out a breath.
+Eden crouched and pulled it free.
 
-"Bad night," he said.
+Three dark claws were stamped into the cloth.
 
-"Yes," Eden said.
+Ashen.
 
-He looked at the dark school windows.
+The same claws from the wire.
 
-Most were black.
-One hall lamp glowed far away.
+So this was not a school clerk with bad timing.
 
-Felix kicked a small stone across the yard.
-It clicked once and stopped.
+Eden's mouth went dry.
 
-"Do we tell Lysette?" he asked.
+He patted the clerk's coat and felt paper inside.
 
-"Yes," Eden said.
+The clerk flinched.
 
-"Tonight?"
+"Easy," Eden said. "I am taking paper, not skin."
 
-"Tomorrow," Eden said. "We bring the paper."
+He pulled it out.
 
-Felix nodded.
-
-They crossed the yard and went back toward the dorm stairs.
-
-In Eden's coat, the black card from the canteen pressed against his book.
+A lantern slip.
 
 Lantern nine.
 
-Now he had seen the name twice.
+The same number again.
+
+Felix let out a breath through his teeth. "He was coming back for the book and carrying that."
+
+"Yes," Eden said.
+
+The clerk looked from Eden to the rifle bolt in his sleeve.
+
+"I was told to take it," he said. "Just take it."
+
+"Who told you?" Eden asked.
+
+The clerk shut his mouth.
+
+Of course.
+
+Eden did not push harder.
+
+A pinned man in a corridor was not going to give a useful name. Not with Strent standing behind them and listening.
+
+Eden stood.
+
+"Keep him here," he told Felix.
+
+Felix nodded. "I can do that."
+
+He sounded calm, but Eden saw the tight set in his jaw.
+
+Felix had made a hard shot in a narrow corridor. He knew it.
+
+Eden knew it too.
+
+If Felix had missed by a hand, they would be carrying a body instead of a clerk.
+
+Strent looked at the gray-stained lanyard in Eden's hand.
+
+"How unpleasant," he said.
+
+His voice was gentle.
+
+His eyes were not on the lanyard.
+
+They were on Eden.
+
+Eden felt that look like a hand on the back of his neck.
+
+Strent had seen the lanyard. He had seen the slip. He had seen Felix shoot.
+
+And he still looked calm.
+
+That was wrong.
+
+A normal teacher would shout. A normal teacher would run for help.
+
+Strent did neither.
+
+He just watched, hands folded, like a man waiting for a lesson to end.
+
+Eden put the slip in his pocket and kept the lanyard in his fist.
+
+"Yes," he said. "Unpleasant."
+
+He thought fast.
+
+The clerk was Ashen. The slip was lantern nine. Strent had signed three family-leave forms and a drain seal form in the dark.
+
+That was enough to carry to Lysette.
+
+It was not enough to accuse a vice-headmaster in a corridor.
+
+Not yet.
+
+"The police can take him," Eden said.
+
+Felix nodded toward the pinned sleeve. "He is not going far."
+
+"I did not plan to," the clerk muttered.
+
+"Good plan," Felix said.
+
+He thought of the drain seal form. The family-leave forms. The dead stamp. The moonlit room with no lamps.
+
+Strent smiled sadly, as if they were all tired boys caught in paperwork.
+
+"Be careful, Wren," he said. "Late nights make people see patterns where there are none."
+
+Eden looked back at him.
+
+"I like patterns," he said.
+
+Strent's smile did not change.
+
+"So did your mother," he said.
+
+Then he turned back to the table and gathered his papers as if the conversation was over.
+
+Eden stood in the doorway with the lanyard in his hand and the wrong kind of cold in his chest.
+
+He had come for a slip.
+
+He was leaving with a name, a stamp, and a man who knew too much.
+
+And the man knew his mother's habit.
+
+That last part sat under Eden's ribs like a stone.
+
+He could carry a fight. He could carry a secret.
+
+This felt different.
+
+This felt personal.
+
+He hated that.
+
+Personal things made people stupid.
+
+He could not afford stupid. Not with Rowan's name on a lantern slip and three students still missing.
+
+He forced the feeling down and looked at what he had.
+
+Facts. Paper. A name. A lanyard.
+
+Facts were safer than feelings.
+
+He could work with facts.
+
+Behind him, Strent's pen started moving again.
+
+Scratch. Scratch. Scratch.
+
+Like nothing had happened at all.

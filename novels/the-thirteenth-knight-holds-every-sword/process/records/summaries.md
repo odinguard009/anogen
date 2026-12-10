@@ -72,9 +72,8 @@ Thu 26 Nov (afternoon into evening). The Register: the sergeant's pass for Tarra
 hook: question | open: why the register says leave; Tarrant's pass stamp; the north road station; Valerius's "my father has opinions" | debts: the sealed file; Felix's lost pass (Felix's name on its back) | knows: Ysolde knows the footprints and the gray line; Valerius knows Eden was in the boat-store | first-use: none
 
 ## Ch 18 - Watching Rowan
-
-Fri 27 Nov to Thu 3 Dec PR 112. Ysolde finds all eleven exchange-call names on the Ball guest list and confirms the leak came from the committee copy; she reprints the guest list under a new code. Eden is ordered to watch Rowan without being noticed. Rowan notices everyone except danger and waves at a watcher, who reflexively waves back. Over days Eden logs watchers and Ysolde shows an Embers note: keep Rowan alive on the night of lights. The Ball is in nine days.
-hook: reversal | open: Ball list leak confirmed and recoded; Embers want Rowan alive on night of lights | debts: who leaked list; why Embers need Rowan alive | knows: Eden/Ysolde/Lysette know leak and Embers note | first-use: none
+Fri 27 Nov to Tue 1 Dec. The Ball guest list, copied from the Committee copy, carries the eleven exchange-call names underlined in red. Ysolde reprints it under a new code and says the leak came from someone who knew which desk was honest. She orders Eden to watch Rowan. Rowan waves at a thin first-year with an upside-down book; the boy waves back and hides his hand. Lysette keeps a count of watchers (a thin boy, a cooking-club girl, a man with a Committee badge he does not have, and Eden). A note with no signature: "Keep the Tallis boy alive on the night of lights. He is worth more breathing." Ysolde: the Ball is in nine days.
+hook: threat | open: the watcher with the upside-down book; the cooking-club girl (cousin to an Ashen?); the night of lights | debts: the leaked list; the note | knows: Ysolde, Eden, Lysette know the note; Clara feels Rowan being watched | first-use: none
 
 ## Ch 19 - Kitchen Count
 

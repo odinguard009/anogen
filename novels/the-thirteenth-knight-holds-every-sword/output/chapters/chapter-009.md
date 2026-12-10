@@ -1,495 +1,211 @@
 # Chapter 9: Sealed File
 
-The Committee office Ysolde borrowed was still lit at the ninth bell.
+That night the Committee office was the only room in the school with its lamp still lit.
 
-Rain tapped the narrow window in a steady line. One desk lamp threw a small circle of light over papers, a pen, and a cold kettle on the side table. The rest of the room stayed dark.
+Rain ticked against the window. One desk lamp made a small yellow circle on the wood, and everything beyond it was dark. Paper lay in two neat piles: the lantern register on the left, Eden's report on the right.
 
-Eden stood by the desk with his coat still damp at the shoulders.
+Eden sat on a hard chair across from Ysolde.
 
-He wanted to get through Ysolde's questions and leave with his secrets still in his own mouth.
+He had been sitting there for almost an hour. She had not raised her voice once. That was how he knew she was angry.
 
-That was harder when the person asking was Ysolde.
+Ysolde ran the Committee's night desk, though the school knew her as neither a clerk nor a secretary. She wore black gloves even indoors. She read every page twice and signed nothing until she was done.
 
-Ysolde did not miss much. She just chose which things to cut open first.
+"Tell me about the courier," she said.
 
-He sat straight and tried to look like a person with nothing extra in his head.
+"He was a stationery clerk," Eden said. "He called the register the vice-headmaster's. He had a gray-stained lanyard. He carried a thin black blade under his sleeve."
 
-That took work.
+"And he was an Ashen courier."
 
-Ysolde sat behind the desk in black gloves, a stack of papers in front of her. Eden knew her as the grey-gloved woman who ran the Committee's night desk. She gave him his night orders and read the reports no one else was meant to see.
+"I think so."
 
-She finished the line she was reading, set her pen down, and looked up.
+"You think so." Ysolde turned a page. "You had him pinned to a doorframe by his coat, in front of the vice-headmaster, and you think so."
 
-"Close the door," she said.
+"Felix had him pinned," Eden said. "I had the box."
 
-Eden closed it. The latch clicked.
-
-"Sit."
-
-He sat.
-
-The chair was cold through his damp coat.
-
-Ysolde looked at the wet patch he left, then at him.
-
-"You're dripping," she said.
-
-"It is raining."
-
-"I noticed. The window also noticed."
-
-Eden looked at the window. Rain ran down the glass in thin lines.
-
-"Report," she said.
-
-"The courier," she added before he could choose the order.
-
-"Taken by Crown Police," Eden said. "Lantern-nine slip. Gray-stained lanyard."
-
-"Alive?"
-
-"Alive. Felix pinned his coat to the frame."
-
-"Felix," Ysolde said.
+"Yes. The blue box." She tapped the report. "It says you took the register from the lantern store. It says you took a drain-seal form with a police line left empty. It says the vice-headmaster watched you do it and let you."
 
 "Yes."
 
-She wrote it down and did not ask more. That was Ysolde. If a useful thing was messy, she filed the useful part first.
+"Why did he let you?"
 
-Eden waited.
+Eden thought about it. The vice-headmaster had let them take the box, or he had wanted the clerk caught. Either way, the choice had been his, and that was the part that bothered Eden most.
 
-He knew this room. Questions came in layers. The first layer was always the one that sounded easy.
+"Because he was ready to leave," Eden said. "He did not want to be there when the clerk got caught."
 
-"And the store," she said.
+Ysolde looked up. Her eyes were gray in the lamplight, and very tired.
 
-"Bad copy of the same slip. Dead master's stamp."
+"And what do you think he was doing in that room?"
 
-"The same stamp as the wire paper?"
+"Signing family-leave forms," Eden said. "Three of them. For the three students who have not come back."
 
-"Yes."
-
-Ysolde opened a thin folder and placed Eden's report beside it. The papers inside were already in order.
-
-"The wire test at the lower lake," she said.
-
-"Gray dust in the wick. The pull on the line was wrong."
-
-"Felix saw it?"
-
-"Yes."
-
-"Lysette?"
-
-"Yes."
-
-Ysolde made a small note.
-
-"Crowd?"
-
-"Enough to be bad. Not enough to panic."
-
-"Good," Ysolde said. "Panic is expensive."
-
-Eden almost said Lysette did not panic.
-
-He kept it to himself.
-
-Eden watched the pen.
-
-He could give facts. Facts were safe.
-
-The trouble was the facts he was not giving.
-
-Strent in the moonlit store. Strent signing family-leave forms. Strent saying his mother's name like a memory.
-
-If Ysolde asked the wrong question, he would have to choose between lying badly and saying too much.
-
-He did not like either choice.
-
-"The three absent students," Ysolde said.
-
-There it was.
-
-"Still missing," Eden said.
-
-"I know," Ysolde said. Her voice stayed level. "I want to know where."
-
-"I don't know."
-
-The answer was true and useless.
-
-He hated that kind of truth.
-
-"You found the wire," Ysolde said. "You found the courier. You found the card. You do not know where three boys are."
-
-When she said it like that, it sounded bad.
-
-"Yes," he said.
-
-"That means the next piece is close," Ysolde said.
-
-"Or we are late."
-
-"Both can be true."
-
-Eden looked at the folder on the desk.
-
-He did not like that answer at all, but it fit too well for comfort.
-
-He also did not have a better one.
-
-It sounded like failure even when it wasn't one yet.
-
-Ysolde looked at him and said nothing.
-
-Rain tapped the window.
-
-Eden kept his hands on his knees.
-
-"Find them before the Ball," Ysolde said. "The Ashen have a lantern lit for each."
-
-The words sat in the room like a weight.
-
-A lantern lit for each.
-
-That sounded like Ember. Pretty words over ugly terrorist work.
-
-Eden thought of the three names in the exchange list. Of the empty chairs in the hall. Of lantern nine coming back again and again.
-
-The same number kept finding him.
-
-He did not believe in that kind of luck.
-
-"I am trying," he said.
-
-"Try harder."
-
-He nodded.
-
-He wanted to say he had been trying since the exchange. Since the call list. Since Rowan's name showed up where it should not.
-
-He wanted to say the school was full of paper and all of it was lying.
-
-But that sounded like an excuse.
-
-Ysolde did not buy excuses.
-
-She bought results.
-
-Sometimes she did not even buy those.
-
-"The canteen staff is still moving in and out?" he asked.
-
-"Yes," Ysolde said. "Named suppliers. New faces every week. Too many doors."
-
-Eden thought of the black card under the bread roll.
-
-"I saw one today," he said.
-
-Ysolde's pen paused. "Saw what?"
-
-"A man who did not want to be looked at."
-
-"That is half the city," Ysolde said.
-
-"He gave me a card."
-
-That got her full attention.
-
-"What card?"
-
-Eden took the black card from his book and put it on the desk.
-
-Ysolde did not touch it at first. She looked at the ash-rose pressed to the front, then turned it over with the tip of her pen.
-
-Remember Thornmere.
-
-Lantern nine.
-
-Her face did not change.
-
-"Ember," she said.
-
-Terrorist work, with a neat name on it.
-
-She said it the way other people said rain.
-
-Eden watched her eyes, not her mouth.
-
-"Do you know the place name?" he asked.
-
-"I know it," Ysolde said.
-
-That was all.
-
-No help. No story.
-
-Just a wall.
-
-Eden knew better than to push.
-
-When Ysolde shut a door, it stayed shut until she opened it.
-
-He put the question in the same place he put all the other locked doors.
-
-The place was getting crowded.
-
-He needed a bigger place for them.
-
-"Yes."
-
-"And he saw you take it."
-
-"Yes. There was another man watching from the wall. He wrote something down."
-
-Ysolde was quiet for a moment.
-
-"So they are not hiding from you," she said.
+"Can you prove that?"
 
 "No."
 
-That was the bad part.
+"Can you prove that the vice-headmaster signed them?"
 
-If they wanted him to see the card, then the card was doing work.
+Eden waited before he answered. "No."
 
-It could be a warning.
+"Then what is in your report that I can use?"
 
-It could be bait.
+Eden looked at the lamp. "Three forms. A drain seal with one line empty. A clerk who wanted the register before the morning bell. And a man who said *sign in pencil, like your mother did.*"
 
-It could be both.
+Ysolde did not react to the last part. She wrote something short in the margin of her copy.
 
-Eden hated both.
-
-"Keep the card," Ysolde said. "Do not show it around."
-
-"I was going to frame it," Eden said.
-
-Ysolde gave him a look.
-
-He picked the card back up and slid it into his book.
-
-"Good," she said. "Be boring with it."
-
-Boring he could do.
-
-Boring was a skill now.
-
-He had practiced it all term, every day, even when it bored him half to death.
-
-Ysolde pulled another paper toward her.
-
-Form 13-B.
-
-The same kind of sealed form that followed his night work. No names in public. No story for strangers.
-
-She wrote in the box for the courier and the wire.
-
-"Form 13-B for the courier and the wire," she said, more to the paper than to him.
-
-Eden said nothing.
-
-He watched her write the numbers and the short lines. Clean. Controlled. No wasted ink.
-
-Ysolde signed it.
-
-Then, quietly, she said, "Sorry."
-
-Eden blinked.
-
-She looked at the form, not at him.
-
-"Not to you," she said. "To the form. It deserved better company."
-
-That was almost a joke.
-
-From Ysolde, that counted as a whole joke.
-
-Eden almost smiled.
-
-He did not.
-
-The room was too tired for smiles.
-
-But the small joke did something anyway. It loosened the air by one inch.
-
-Then Ysolde took the inch back.
-
-Eden looked down so his face would not give him away.
-
-Ysolde set the signed paper aside and folded her hands.
-
-"Halvard Strent," she said.
-
-Eden's shoulders went tight before he could stop them.
-
-He made them loosen.
-
-"Vice-headmaster," Ysolde said. "You were in the store with him."
+"That is not evidence," she said. "That is a feeling in a dark room."
 
 "Yes."
 
-"Did he do anything you need to report?"
+"You have a lot of feelings in dark rooms, Eden."
 
-The question was clean.
+She said it without warmth and without cruelty. It was a fact she had noticed.
 
-It was also a trap.
+* * *
 
-If Eden said too little, he hid something from Ysolde. If he said too much, he gave her Strent before he understood Strent.
+She set the report aside and drew a form from the stack. Its heading was printed in red: a secret report, the kind the Committee filed and seldom opened again.
 
-And he did not understand Strent.
+She wrote on it quickly, in a small clear hand. She described the lantern store, the clerk and the register. She wrote the time. She did not write the vice-headmaster's name, Halvard Strent, on it. She wrote only what the room had shown, and nothing that a room could not prove.
 
-He understood the forms. He understood the dark room. He understood the cold feeling.
+When she had finished, she signed at the bottom.
 
-He understood that Strent knew how his mother signed.
+Then she looked at the form for a while, and her mouth thinned.
 
-That was not the same as proof.
+"I am sorry," she said quietly, to the paper. "You do not deserve to be filed like this."
 
-It was not nothing either.
+Eden blinked.
 
-"No," Eden said. "Nothing to report."
+Ysolde folded the form once, put it in an envelope and sealed it with red wax. She pressed the seal hard, then set the envelope between them.
 
-Ysolde watched him.
+"This form is for things the Committee cannot say out loud," she said. "The courier. The wire. The register. Every page goes into the box, and nobody reads it except me."
 
-Her eyes did not move.
+"Is that a comfort?" Eden asked.
 
-Eden kept his face plain and his breathing normal.
+"It is a procedure." She folded her gloved hands. "Comfort is not something I can issue."
 
-He had lied to worse people than Ysolde.
+She moved a second paper across the desk. It was the list of absent students. Three names had been marked with a neat red line, and beside them, in careful pencil, someone had written: *family leave, same office hand, same day.*
 
-He still did not enjoy lying to Ysolde.
+"Three students," Ysolde said. "One Year 4 girl came back to the gate, and she cannot remember her own call. Three Year 5 students are still out." She named them without expression. "Ione Marsh. Tomas Vell. Piers Lund."
 
-Especially because she was good at leaving room for lies.
+Eden knew the names. One of them had been called out in the Committee room that week, with no answer.
 
-She asked clean questions and waited.
+"The Ball is in three days," Ysolde said. "On the night of the dance the hall will be full of lanterns and noise. If those three are still missing when the music starts, the Committee will have to explain why it let a Veil take them from its own exchange."
 
-Waiting was her worst trick.
+"I know."
 
-He held still.
+"Then find them."
 
-The rain filled the silence.
+The words sat between them like a closed drawer. Eden knew she was not asking for an opinion. She was giving him a deadline with a name attached, and she knew the name would make him move faster than any order could.
 
-At last she nodded once.
+Eden looked up. "I am a student, Ysolde. I have a lantern run on the lake, and a sixth desk to worry about."
 
-"Then we wait," she said.
+"And you have the Crown's warrant," Ysolde said. "Which you do not like, and which you will carry anyway. You will find the three before the Ball and bring them back to this building alive." She paused. "The Ashen have a lantern lit for each of them, Eden. I have seen the list."
 
-Eden let out a breath he had not meant to hold.
+The rain grew louder for a moment, then softened.
 
-Ysolde saw that too. Of course she did.
+Eden said nothing.
 
-She did not comment on it.
+He thought of the three names on the forms. He thought of the girl at the gate, shaking. He thought of a name circled twice on a dead thing's list, and of a lantern-nine slip now sitting in Ysolde's safe.
 
-She reached into the desk drawer and took out an old sealed envelope. The wax was dull and the edges were worn, as if it had waited there for a long time.
+"What if I cannot find them?" he asked.
 
-She slid it across the desk.
+Ysolde's mouth moved, not quite a smile. "Then you will have tried, and I will have filed it, and the Ball will still have happened. That is the usual end to my nights."
 
-Eden did not touch it.
+She opened the lower drawer of the desk. It stuck, then gave with a wooden complaint. She reached in and drew out a long envelope, yellow with age, sealed with dark wax. The wax bore a crest Eden did not recognize, worn so smooth that only its shape remained.
 
-"Orders?" he asked.
+She pushed it toward him with two gloved fingers.
 
-"Orders you haven't earned," Ysolde said.
+Across the front, in faded ink, someone had written one line.
 
-Eden looked at the envelope.
+*Orders you have not earned.*
 
-The wax seal was old, cracked at one edge. Someone had kept it for years.
+Eden did not touch it. He had been taught to leave other people's locked things locked. "What is that?"
 
-His name was not on the outside.
+"Something I was told to give you when you had earned it," Ysolde said. "You have not."
 
-Of course it wasn't.
+"Then why show it to me?"
 
-He wanted to reach for it anyway.
+"Because you should know it exists." She sat back. "And because you are going to spend the next three days wondering what is inside. I would rather you wondered here than in the dark."
 
-Bad idea.
+She turned off the desk lamp.
 
-"Then why show me?" he asked.
+The room fell into shadow. Only the faint gray of the window was left, and Eden could still see the envelope, pale and sealed, between them.
 
-Ysolde leaned back in her chair.
+"Go to bed, Eden," Ysolde said in the dark. "Find the three before the Ball. And do not open anything that is not yours."
 
-"Because you are close to things you do not understand," she said. "And because I need you alive long enough to be useful."
+Eden stood and left the office.
 
-That was warm in the way a knife was warm after work.
+In the corridor the air was cold. He held his coat closed and walked slowly toward the stairs.
 
-"You always know what to say," Eden said.
+Behind him the Committee door clicked shut. He did not hear the lock turn, but he knew Ysolde well enough to know she had checked it twice.
 
-"I know what to write," Ysolde said. "That is different."
+She would not sleep tonight either.
 
-She pushed the envelope one finger farther across the desk.
+Eden walked the length of the corridor without hurrying, and he was glad no one was there to watch him do it. At the top of the stairs he stopped and looked back at the dark window of the office, the one lit corner of the school now gone. He thought about the envelope. Orders he had not earned. He thought about the crest that had been worn smooth, and about who would bother to seal a thing that carefully and then leave it in a drawer.
 
-Not to him. Just farther.
+Someone had wanted it kept. Someone else had wanted it found, or at least had not minded if it was.
 
-"When I decide you have earned it, you will read it," she said.
+He did not know which of those was the answer. He knew only that he had two nights, and that the lake was in them somewhere.
 
-"And if I don't earn it?"
+* * *
 
-"Then it stays in the drawer."
+The next morning the stationery room was empty except for Lysette, who had a page of notes and a cup of tea she had forgotten to drink.
 
-Simple.
+She did not look up when Eden came in. She slid the page across the table toward him.
 
-Ysolde liked simple boxes for dangerous things.
+"Where they sat," she said. "Last term and this term."
 
-Eden looked at the envelope again.
+He read it. Ione Marsh by the second window, row two. Tomas Vell beside a Year 4 boy who never stopped talking. Piers Lund on the bench in arms class, the one beside Eden's own.
 
-Old paper. Old wax. New problem.
+Eden looked at that line a second longer than he meant to.
 
-He had enough of those.
+"Piers gave me a pencil once," he said.
 
-"Is this about the hunt for Veils?" he asked.
+"I know," Lysette said. "I was there. You had no pencil, and he laughed at you for three weeks." She turned her cup a quarter turn on the table. "Read the next part."
 
-Ysolde's face stayed the same.
+The next part was a list of dates. Each of the three had asked to leave early on the same afternoon, the day before the leave forms were written. Each request carried the same office stamp.
 
-"It is about you doing your job."
+"Who signed the early leave?" Eden asked.
 
-Which was not a no.
+"The office," Lysette said. "It always says the office."
 
-Eden let that sit.
+"Did anyone sign it by name?"
 
-Pushing Ysolde was like pushing a wall. The wall did not move. You just hurt your hands and learned nothing useful at all.
+"No." She picked up her tea, found it cold and set it down again. "Someone did not want a name on it. That is the second time this week someone has done that."
 
-"Understood," Eden said.
+Felix came in without knocking, carrying two buns in a paper bag. He had clearly been up early, and he had clearly been thinking about the lake, because his coat was buttoned wrong for the wind outside. He saw the two of them bent over the page and stopped.
 
-Ysolde tapped the Form 13-B folder once.
+"Is that the leave list?" he asked.
 
-"Find the three before the Ball," she said again. "The Ashen already have a lantern lit for each one."
+"Yes," Lysette said.
 
-Eden stood.
+"Piers owes me a pencil back," Felix said quietly, and put one bun down in front of Eden without looking at him.
 
-The envelope stayed on the desk between them.
+Eden picked it up.
 
-He wanted to ask what was inside it.
+Nobody spoke for a while. The only sound was a chair scraping in the corridor.
 
-He wanted to ask why Strent's name made Ysolde's voice change by half a note.
+Then Lysette closed her notebook. "Three students, three leave forms, one office stamp and one dead master on lantern nine," she said. "Ysolde says we have until the dance. I say we have until the lake run, which is sooner."
 
-He wanted to ask too many things.
+"Which lake run?" Felix asked.
 
-Questions were dangerous when you had no room for the answers.
+"The one you are in," Lysette said. "Squad four. With Eden."
 
-He opened the door instead.
+Felix groaned into his bun. "I always knew the lake would be the death of me."
 
-"Eden," Ysolde said.
+Eden looked at the page. He could see the shape of it now, the way he had seen the shape of the box in the lantern store. Three students who had asked to leave the same afternoon. Three forms in one office hand. Three seats that had stayed empty ever since.
 
-He stopped.
+Someone had planned it.
 
-"If the lantern line moves before the Ball, do not be brave alone."
+And if someone had planned it, the three were not lost. They were somewhere, waiting for a call that had not come yet.
 
-"I am not brave," Eden said.
+He folded the page in half and put it inside his coat, next to the black card and the lantern-nine slip.
 
-"Good," she said. "Stay that way."
+"Lysette," he said.
 
-The rain was still falling in the hall window when he stepped out.
+"Mm."
 
-He stood there for a moment and listened to it hit the glass.
+"Who would ask three students to leave early on the same afternoon?"
 
-Three students missing. A lantern line. A card in his book. An envelope in a drawer.
+Lysette looked up. For a moment her face was entirely still, the way it went when she was checking a number she did not want to be right about.
 
-Too many pieces.
-
-He counted them anyway, one by one in his tired, sore head.
-
-Missing students. Ashen courier. Dead stamp. Thornmere card. Strent in the dark.
-
-He needed to line them up before the Ball did it for him.
-
-Behind him, Ysolde turned the lamp down a little lower.
-
-The sealed envelope stayed where it was.
-
-And Eden carried the question with him anyway.
+"Someone who wanted the students to be easy to find," she said. "Or easy to take."

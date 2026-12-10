@@ -570,5 +570,18 @@
       "pacing_shape": "single long scene",
       "hook_type": "an action shown with no explanation"
     }
+  },
+  {
+    "chapter": 95,
+    "picks": {
+      "opening_type": "aftermath of an event, then back-fill",
+      "scene_shape": "two-person dialogue duel",
+      "tension_type": "moral dilemma",
+      "emotional_tone": "embarrassment that turns into courage",
+      "comic_device": "deadpan understatement",
+      "conflict_type": "no combat: interpersonal conflict",
+      "pacing_shape": "fast dialogue sprint, then one slow paragraph",
+      "hook_type": "question left open"
+    }
   }
 ]

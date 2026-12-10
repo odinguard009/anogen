@@ -75,65 +75,120 @@ P22. PILLAR/GENERAL SCHEDULE (resolved 2026-12-06). All 12 Pillars and Eden's ge
 - Ishani's knowledge (ch 109, 110, 115): she is Niveth's host and sees what gods see; a hint only, no identity. Decided.
 - Ch 133 "mother in no register": a hint toward S1 by a foreign envoy, allowed. Decided.
 
-## Readability study 2026-12-10: why the novel is hard to read (owner: "something is wrong, I cannot say what")
-Compared: ch 1-50 of this novel against ch 1-50 of two owner-supplied references, *The Academy's Weapon Replicator* (AWR) and *Holy Emperor's Grandson is a Necromancer* (HEG, already named in the style pack as the pace and clarity reference). Patterns only (E8); no source text is copied into this novel. Not done: the full `ingest.py` chunk-by-chunk coverage (about 350 chunks); this study measured ch 1-50 of each with a script and read sample scenes (prologue, ch 1 and one middle chapter of each). The numbers are proxies; the owner's reading of a pilot chapter is the real test.
+## Readability study and repair plan (2026-12-10; owner: "hard to read, I cannot say why"; "scenes are hard to picture, ch 5 wire vs lantern I did not understand")
+Compared: this novel ch 1-50 (arc 1) and ch 51-96 (arc 2, written by another AI) against ch 1-50 of two owner-supplied references, *The Academy's Weapon Replicator* (AWR) and *Holy Emperor's Grandson is a Necromancer* (HEG; the style pack's own pace reference). Patterns only (E8). Method: a measuring script over all 196 chapters, plus close reading of ch 1, 5, 81, 94 and of a prologue, a first chapter and a middle chapter of each reference. NOT done: the full `ingest.py` chunk-by-chunk reading (about 350 chunks). The numbers are proxies; the owner's reading of the pilot chapters (step 4) is the real test.
 
-### What the numbers say (ch 1-50 of each)
-| measure | AWR | HEG | this novel |
-|---|---|---|---|
-| Flesch reading ease (higher = easier words) | 75 | 73 | 92 |
-| sentence average, words | 8.5 | 11.2 | 6.6 |
-| sentences of 1-3 words | 20% | 15% | 24% |
-| paragraphs of 6 words or fewer | 35% | 21% | 43% (ch 21-30: 52%) |
-| runs of 4+ tiny paragraphs per chapter | 1.1 | 0.1 | 5.3 |
-| "but" per 1000 words | 4.5 | 3.3 | 0.6 |
-| "so" per 1000 words | 1.9 | 3.3 | 0.4 |
-| narrator questions per 1000 words | 4.0 | 5.4 | 0.1 |
-| narrator exclamations per 1000 words | 1.5 | 4.1 | 0.0 |
-| hero's thoughts/plans in narration | constant (first person) | constant (first person) | almost none |
-| negations ("did not", "not") per 1000 words | 6.3 | 1.5 | 9.2 |
-| "Not X." fragments per 1000 words | 0.1 | 0.0 | 1.4 |
-| "He/She/Eden did not ..." per 1000 words | 0.0 | 0.0 | 2.2 |
-| paperwork words (stamp, form, file, seal, register, signature, copy, report, clerk ...) per 1000 words | 0.8 | 1.0 | 9.3 |
-| dialogue share of words | 18% | 17% | 12% |
+### 1. Findings
 
-### Diagnosis: easy words, hard reading
-1. NO INNER VOICE. Both references let the reader ride inside the hero's head: what he thinks, wants, plans, suspects and finds funny, every few lines. Here the style pack (section 1) forbids narrating Eden's feelings and allows one short narrator remark; the result is a camera with no guide. The reader sees actions and must guess the meaning. This is the main cause. (A flat hero is canon; a flat hero can still THINK on the page: dry, short, practical thoughts.)
-2. NO GLUE BETWEEN FACTS. The words are easier than in both references, but "but", "so" and "because" are 5-8 times rarer and sentences are chopped into fragments and one-line paragraphs. The reader has to rebuild cause and effect alone. The style pack asks for 6-12-word sentences and 15-20-word paragraphs; the chapters undershoot their own rule (6.6 and 10.7), so this is mostly a writing habit, pushed by "one reaction = one paragraph", "short ones for impact" and the battle check (action sentences average 14 words or fewer).
-3. NARRATING WHAT DOES NOT HAPPEN. "He did not answer." "Nobody moved." "Not a ripple. A pressure." These lines are 2-14 times more frequent than in the references. Each one is a beat where nothing changes.
-4. A PAPERWORK PLOT. Conflicts are carried by stamps, signatures, forms, registers and copies (9 times the references' rate). A reader cannot see or feel a signature; the references put conflict in a person doing something to another person.
-5. TOO MANY OPEN QUESTIONS, NO STATED WANT. By ch 20 the reader holds about a dozen mysteries at once (wire, lock, gray dust, lantern nine, folded slip, Piers, copied seal, dead master's stamp, Committee copy, feather, Strent, Ball plan) plus the long threads. The references keep one clear premise and one goal on the page (survive, win, protect) and solve one small problem at a time.
-6. THE WINS ARE HIDDEN. Eden must hide his power, so his victories happen off-stage or in smoke and the narration stays coy ("Eden knew it from his orders"). Canon only forbids CHARACTERS from knowing (knowledge.md: "Eden alone may think about the Vigil and the Argentine line"). The reader may be inside the secret, as in AWR, where the hero explains his scheme to the reader while the others are fooled. That is the fun the references give and this novel withholds.
-7. RULES WRITE THE SENTENCES. 42 writing rules, a 296-line world lock and about 15 gate checks reward defensive sentences: "Eden knew X from Y" first-mention formulas (pushed by intro_check's name cue), scene-setting openers, and "because" reason-lines (including the assistant's own audit patches of 2026-12-09). Each satisfies a check; together they read like a report.
+#### 1A. The prose: easy words, hard reading
+| measure | AWR | HEG | ch 1-50 | ch 51-96 | meaning |
+|---|---|---|---|---|---|
+| Flesch reading ease (higher = easier words) | 75 | 73 | 92 | 88 | our WORDS are the easiest of all |
+| sentence average, words | 8.4 | 11.2 | 6.6 | 6.5 | our sentences are chopped |
+| sentences of 1-3 words | 20% | 15% | 24% | 27% | fragments |
+| paragraphs of 6 words or fewer | 35% | 21% | 43% | 48% | the page is a column of scraps |
+| runs of 4+ tiny paragraphs per chapter | 1.1 | 0.1 | 5.3 | 6.2 | "staccato ladders" |
+| "but" / "so" per 1000 words | 7.6 / 3.3 | 4.4 / 3.8 | 1.0 / 0.7 | 0.9 / 0.9 | no glue: the reader must rebuild cause and effect |
+| narrator questions / exclamations per 1000 words | 4.0 / 1.5 | 5.4 / 4.1 | 0.1 / 0.0 | 0.1 / 0.0 | no voice |
+| hero's thoughts, plans, jokes in narration | every few lines | every few lines | almost never | rarely | no guide inside the story |
+| "He/She/Eden did not ..." per 1000 words | 0.1 | 0.0 | 2.4 | 1.3 | narrating what does not happen |
+| "Not ..." one-line paragraphs per chapter | about 0 | about 0 | 1.3 | 1.7 | an AI tic |
+| neighbouring paragraphs with the same opening ("He thought of X." / "He thought of Y.") per chapter | n/a | n/a | 2.2 | 2.8 | list-like rhythm |
+| dialogue share of words | 19% | 17% | 12% | 16% | arc 2 improved |
+| paperwork words (stamp, form, file, seal, register, signature, copy, report, clerk ...) per 1000 words | 0.8 | 1.0 | 9.3 | 8.4 | the plot is carried by documents |
 
-### Permanent fix plan (each step waits for the owner's plain-words order where it touches locked files or canon)
-P13. HOLD NEW CHAPTERS until this is decided. Chapters written now repeat the problem and will need rewriting. Recommendation: yes (hold ch 51+, the prompt for the other AI is updated after the decision).
-P14. VOICE (style pack section 1, locked; needs the owner's order). Replace "His feelings are never narrated" with: Eden's THOUGHTS are on the page in close third person, deadpan and practical (what he notices, what he wants, what he plans, a dry joke), in short plain sentences; his emotions stay understated (he names a fact, not a feeling). Narrator remarks: allowed whenever they help the reader, not "one". Option A (recommended): deadpan close third, no change of person, canon kept. Option B: first person like both references (bigger effect, but a full rewrite of every chapter and every rule that says "close third").
-P15. RHYTHM (style pack section 2 and writer-guide, locked). Keep short paragraphs but join cause and effect: target sentence average 9-12, tiny paragraphs at most 30%, at most one run of 4+ tiny paragraphs per chapter, "Not X." near zero, negation lines only when the absence matters. Raise the battle mean to 16. Add: "Link facts with but, so, because, then when one causes the other."
-P16. A VOICE CHECK (new tool, WARN only, never a fix-by-script): reports sentence mean, tiny-paragraph share and runs, negation rate, "Not X." count, connective rate, inner-thought lines, paperwork-word rate, against the bands above. Warnings guide the hand rewrite; they are not targets to game (lesson of the orb).
-P17. PAPERWORK RULE (writing standard, new rule): a document may start a scene but never carry it; the conflict goes to a person who acts. At most about 3 paperwork words per 1000. Procedures shown once, then summed up in one line.
-P18. ONE WANT, FEW QUESTIONS (planner rule + outline check): every chapter states Eden's want in its first 300 words in his own thought; at most 3 open mysteries active in an arc at one time; each chapter closes one small question. Arc 1 already has the threads; the rewrite merges small clues (wire, lock, slip, stamp, copy) into fewer, bigger ones.
-P19. READER INSIDE THE SECRET (owner decision): from ch 1 the reader knows what Eden is (Vigil, heir) through his own thoughts; characters still do not. Each fight shows one clear win the reader enjoys while the others misread it.
-P20. RULE DIET: relax intro_check's name cue (a new name may be met in action or dialogue without "knew ... from"); soften the scene-setting rule to "the reader knows when and who by the end of the first paragraph"; merge writing-standard section I into one short "reader first" list; and undo the 2026-12-09 reason-lines that read as reports during the rewrite.
-P21. PILOT, THEN REWRITE. Rewrite one middle chapter (proposal: ch 17 or ch 23, both paperwork-heavy and choppy) under P14-P20 and give the owner the before and after. Only after his approval: rewrite ch 1-50 in order (docs/rewrite-runbook.md), rebuild the EPUBs, re-release.
-P22. CHAPTER LENGTH (E4, the owner's rule): the 2000-word floor pushes filler beats (silence lines, restated facts). Option: lower the floor to 1500 (HEG averages about 1900, AWR about 1050) or keep it and fill with inner voice instead of silence. Recommendation: 1600-2500.
+What the references do that we do not: the reader rides inside the hero's head. Every few lines the hero says what he notices, what he wants, what he plans, what he finds stupid or funny, and WHY the next thing matters ("but", "so", "because"). A reader never guesses. Our style pack forbids narrating Eden's feelings and allows one short narrator remark, so the page is a camera without a guide.
 
-### Addendum 2026-12-10: arc 2 (ch 51-96, written by another AI) measured the same way
+#### 1B. Scenes that cannot be pictured (owner's ch 5 complaint)
 | measure | AWR | HEG | ch 1-50 | ch 51-96 |
 |---|---|---|---|---|
-| sentence average, words | 8.4 | 11.2 | 6.6 | 6.5 |
-| sentences of 1-3 words | 20% | 15% | 24% | 27% |
-| paragraphs of 6 words or fewer | 35% | 21% | 43% | 48% |
-| runs of 4+ tiny paragraphs per chapter | 1.1 | 0.1 | 5.3 | 6.2 |
-| dialogue share of words | 19% | 17% | 12% | 16% |
-| narrator questions / exclamations per 1000 words | 4.0 / 1.5 | 5.4 / 4.1 | 0.1 / 0.0 | 0.1 / 0.0 |
-| "Not ..." one-line paragraphs per chapter | about 0 | about 0 | 1.3 | 1.7 |
-| "He/She/Eden did not" per 1000 words | 0.1 | 0.0 | 2.4 | 1.3 |
-| "Eden knew" per 1000 words | 0 | 0 | 0.51 | 0.17 |
-| paperwork words per 1000 words | 0.8 | 1.0 | 9.3 | 8.4 |
-| two neighbouring paragraphs with the same opening ("He thought of X. / He thought of Y.") per chapter | n/a | n/a | 2.2 | 2.8 |
+| kinds of machine parts named per chapter (wire, rope, crank, pulley, post, lock, hatch, chain, hook, lever, wheel, pole, rail, bracket ...) | 0.6 | 1.3 | 6.8 | 7.0 |
+| machine-part mentions per 1000 words | 0.8 | 0.9 | 12.7 | 13.3 |
+| direction words per 1000 words (left, right, behind, above, across, far side ...) | 5.2 | 4.6 | 14.3 | 13.0 |
+Heaviest chapters: 5 (13 kinds, 64 mentions per 1000 words), 83, 88, 12, 89, 24, 15, 3, 11, 70, 16, 76, 78, 20.
 
-Reading (ch 81, ch 94 and the arc 2 outline): arc 2 has more dialogue, fewer "Eden knew" formulas and a few real lines of dry inner voice, so it is better than arc 1 in those points. It is choppier (more fragments, more tiny-paragraph runs, more "Not X." lines, a doubled beat in ch 81), the narrator still never asks or exclaims, and the conflict is still carried by documents. That last part comes from the OUTLINE: arc 2's central theme is economic ("the fear is profitable"), and its chapter lines and titles are paperwork (Warrant, Thin Report, Blank Form, Missing Line, Lowercase T, Dry Ink, Correctly Spelled, Warm Paper, Three Lines). A second writer AI produced the same faults, which shows they come from the factory's rules and outline, not from one writer.
+Ch 5 case study (why the owner could not follow it):
+1. The reader never learns what the thing IS or what it is FOR. A wire across a lake with a paper lantern on it is never pictured as one simple image (for example: "a washing line across the lake, with a paper lamp hanging from it like a sock"), and the reason for the test (the Ball's lantern run on the lake) is one clause.
+2. Three places at once: a boat under the wire, the dock, the far shore. The camera jumps between them line by line, so the reader cannot hold a map.
+3. Too many parts with changing names: wire, line, rope, crank, crank lock, pulley, dock post, signal bell, boat, oars, ring, practice pole, rail. "Wire", "line" and "rope" are used for the same thing.
+4. The cause is never decided on the page. "Something on the wire was dragging" is never shown; the gray dust in the wick has nothing to do with the dragging; jamming the pulley wheel makes the wire go slack (it should do the opposite). A reader cannot picture a machine the writer did not understand.
+5. A new power (Recall Step) appears in the middle of the chaos with no setup, then is explained afterwards in dialogue.
+6. The stakes are unclear: why does a sagging lantern line matter, and to whom?
+The outline itself asked for this ("puzzle: the wire is a rope under tension; Eden uses timing and a jammed pulley"): a physics puzzle that only the planner could see.
 
-P23. OUTLINE REPAIR (planner, before any rewrite): rewrite the chapter lines of arcs 1-4 so each chapter's conflict is a person against a person with a visible, physical stake; documents become the clue that leads to a person, never the scene. Keep the arc themes and canon events; change what is on stage.
-P24. ARC 2 STATUS: ch 51-96 need the same rewrite as ch 1-50 under the new rules. Recommendation: stop the running batch (target 200) at ch 96 or 100, do the pilot (P21), and only then continue arc 2.
+#### 1C. The story
+- No stated want: the reader does not know what Eden wants in a chapter, so nothing pulls the reader forward.
+- Too many open questions at once: by ch 20 about a dozen small mysteries (wire, lock, gray dust, lantern nine, folded slip, copied seal, dead master's stamp, Committee copy, feather, Strent, Piers, the Ball plan) on top of the long threads. The references solve one small problem at a time under one clear premise.
+- Hidden wins: Eden must hide his power from the characters, and the narration hides it from the READER too. Canon allows the reader inside (knowledge.md: "Eden alone may think about the Vigil and the Argentine line"). AWR's fun is exactly that: the hero tells the reader his trick while everyone else is fooled.
+- Arc 2's outline is economic and procedural (central theme "the fear is profitable"; chapter titles such as Warrant, Thin Report, Blank Form, Lowercase T, Dry Ink, Correctly Spelled, Warm Paper, Three Lines). A second writer AI reproduced every fault, so the causes are in the factory (rules and outline), not in one writer.
+
+#### 1D. Factory causes (where each fault comes from)
+| fault | source |
+|---|---|
+| no inner voice | style pack section 1: "His feelings are never narrated"; "may comment in ONE short sentence"; writer-guide rule 5 "no clever lines" |
+| chopped prose | writer-guide 1-2 "one reaction = one paragraph", "add very short ones for impact"; battle check (action sentences average 14 words or fewer); the writers' own habit (they undershoot the pack's 6-12 words) |
+| defensive sentences ("Eden knew X from Y", "because" lines, scene-opening time stamps) | intro_check name cue; style-pack scene-setting rule ("in the first 3 sentences say when and who"); writing-standard section I and the 2026-12-09 audit patches |
+| unpicturable scenes | no "picture first" rule; the scene card asks for positions but not for ONE map, ONE machine, ONE camera; outline lines that are physics puzzles |
+| paperwork plot | outline arcs 1-2 and the thread ledger (clue = document) |
+| filler beats ("He said nothing.") | 2000-word floor (E4) combined with a narrator who may not think |
+
+### 2. What "fixed" means (targets, checked by tools as WARN bands and by the owner's reading)
+- Sentence average 9-12 words; tiny paragraphs (6 words or fewer) at most 30%; at most 1 run of 4+ tiny paragraphs per chapter.
+- "but", "so", "because", "then" together at least 6 per 1000 words, used where one fact causes another.
+- Eden's thought, plan or dry remark at least once every 150-200 words of narration (the references: every 40-80 words).
+- "Not ..." one-line paragraphs at most 1 per chapter; "He did not ..." at most 1 per 1000 words.
+- Paperwork words at most 3 per 1000; machine-part kinds at most 4 per scene; direction words at most 7 per 1000.
+- Every scene passes the 5-second test: a first-time reader can draw the scene (who, where, what thing, what goes wrong) after the first paragraph.
+These are guides for the hand rewrite, never targets to fill by script (lesson of the orb: a check can always be satisfied with filler).
+
+### 3. The plan, step by step
+Step 0 (DONE 2026-12-10): HOLD after ch 96; the batch is stopped (process/decisions.md).
+
+Step 1. OWNER DECISIONS (answer "D1 A" etc.; each has a recommendation)
+- D1 VOICE. A (recommended): deadpan close third person: Eden's thoughts are on the page (short, practical, dry: what he sees, wants, plans, suspects, finds silly); his emotions stay understated (he notes a fact, not a feeling); canon "his feelings went flat" is kept. B: first person like both references (strongest effect; every chapter and every rule that says "close third" changes).
+- D2 READER INSIDE THE SECRET. A (recommended): from ch 1 the reader knows, through Eden's thoughts, that he is the Thirteenth Vigil and the Argentine heir; characters still do not (knowledge.md unchanged). B: keep the reader outside until the reveals.
+- D3 CHAPTER LENGTH (E4). A (recommended): 1600-2500 words, minimum 1600 (HEG about 1900, AWR about 1050). B: keep 2000-2500.
+- D4 SCOPE OF THE REWRITE. A (recommended): rewrite ch 1-96 after the pilot is approved, then finish arc 2 (ch 97-100) under the new rules. B: rewrite only from ch 51. C: keep old chapters, apply the rules from ch 97.
+- D5 OUTLINE. A (recommended): repair the outline lines of arcs 1-4 (step 3) before rewriting; canon events and reveals stay. B: rewrite the prose only.
+- D6 RULE DIET. A (recommended): merge the scattered prose rules into one short "Reader first" section (step 2.4) and relax the checks that force defensive sentences. B: keep all rules and only add new ones.
+- D7 PILOT CHAPTERS. Recommended: ch 5 (staging), ch 23 (paperwork), ch 94 (arc 2).
+
+Step 2. ENGINE AND STYLE CHANGES (locked files: only on the owner's plain-words order, logged, then `rehash_lock.py`)
+2.1 Style pack section 1 (Voice): replace "His feelings are never narrated" with: "Eden's thoughts are on the page in close third person, in short plain sentences: what he notices, what he wants this scene, his plan, a dry comment. He states facts, not feelings ('That was a bad sign.', 'He wanted the paper, not the fight.'). The narrator may add a plain remark whenever it helps the reader." (D1 A).
+2.2 Style pack section 2 (Rhythm): keep short paragraphs; add: "Join a cause and its effect in one sentence with but, so, because, then. A one-line paragraph is for a punch or a turn, at most 3 per scene. Never stack 4 fragments. Never narrate what did not happen unless its absence is the news."
+2.3 New style pack section "Picture first" (the owner's ch 5 complaint):
+  - MAP: every scene opens with one image the reader can draw, from Eden's eyes, in 2-4 sentences: the place in one comparison to an everyday thing, where the people stand, and the ONE object that will matter.
+  - ONE CAMERA: the scene stays with Eden's eyes and ears. Far-away people are heard (a shout) or seen as a shape; the camera does not jump to them.
+  - ONE MACHINE, THREE PARTS: a scene uses at most one device with at most three named parts; each part has one name for the whole chapter (never wire/line/rope for one thing). Before it fails, one sentence says what it is for and how it works in everyday terms.
+  - SAY WHAT HAPPENED: after a fast action, one plain sentence tells the result ("The line had caught on a nail someone had hammered into the post.").
+  - AT MOST THREE PEOPLE ACT in one action beat; the rest wait or watch.
+  - A POWER IS SEEN BEFORE IT SAVES: a new power appears first in a calm moment (or is named by Eden's thought in the same beat), never as an unexplained trick in the middle of chaos.
+2.4 writing-standard: a new short section "Reader first" (about 12 rules: voice, glue, picture first, one camera, one machine, stated want, one small question closed per chapter, person-against-person conflict, paperwork cap, visible win, no defensive sentences, no filler beats). Sections that only repeat it are merged; rules 40-42 (subtraction test) stay.
+2.5 writer-guide: rules 1, 2, 5 and 9 rewritten to match 2.1-2.3; the battle check's 14-word mean raised to 16.
+2.6 Checks: intro_check's name cue relaxed (a new person may be met in action or dialogue; no "knew ... from" formula); the scene-setting rule becomes "by the end of the first paragraph the reader knows when, where and who"; the scene logic card gets three fields: Map (the opening image), Camera (whose eyes), Machine (purpose, max three parts, cause of failure, how it is fixed, and a one-line check that the physics makes sense).
+2.7 New tool reader_check (to be built: a new tools script named reader_check, run as `reader_check N`) (WARN only, a gate report, never a fixer): sentence mean, tiny-paragraph share and runs, connective rate, inner-thought rate, "Not ..." and "did not" lines, repeated paragraph openings, paperwork rate, machine-part kinds per scene, direction-word rate, synonym swaps for one device. Tested in test_tools.py; bands from section 2.
+
+Step 3. OUTLINE REPAIR (planner, arcs 1-4; canon events, reveals and the thread payoffs stay)
+- Each chapter line gets: Eden's want (one sentence), the opponent (a person), the visible stake (who gets hurt or what is lost), the one small question it closes, and the one image of the set piece.
+- Documents become clues that point to a person; the scene is the confrontation with that person.
+- At most 3 small mysteries active at one time in an arc; arc 1's small clues are merged (example: wire, lock, slip, stamp and Committee copy become one trail: one man who rigs, forges and steals, met face to face).
+- Physics puzzles are replaced by plain dangers (ch 5: someone cut the lantern line so it drops burning oil on the boat; Eden must choose between saving the boat and catching the man on the shore).
+- Arc 2's economic theme stays as the background; the foreground becomes people: the smiling arms dealer, the bought officer, the fake Vigil in the crowd.
+
+Step 4. PILOT (no rewrite of the whole book before the owner approves)
+- Rewrite ch 5, ch 23 and ch 94 under steps 2-3 (D7). Deliver each as BEFORE and AFTER side by side (a reading page or a doc), plus the reader_check numbers.
+- The owner reads and says what still feels wrong; the rules are adjusted; repeat until he says "ini enak dibaca".
+
+Step 5. REWRITE (on the owner's rewrite order, docs/rewrite-runbook.md)
+- Ch 1-96 in order, 10 chapters per batch; each chapter: outline line from step 3 -> card with Map/Camera/Machine -> draft -> four passes -> `gate.py` -> reader_check in band -> self-read with the 5-second test.
+- After each batch of 10: the owner spot-reads one chapter; summaries, state, threads, knowledge and the bible are updated for every changed fact; commit and push.
+- Then finish arc 2 (ch 97-100), arc-complete, EPUB, release.
+
+Step 6. AFTER THE REWRITE
+- Rebuild and re-upload every release; update the prompt for any other AI (it must read the new "Reader first" and "Picture first" sections and run reader_check); the HOLD is cleared only by the owner.
+- Keep the reference measurements in this file; run reader_check on every new chapter; a drift of two bands in a row stops the batch for a check by the owner.
+
+### 4. Honest limits
+- The numbers measure symptoms; only the owner's reading proves the cure. The pilot exists for that.
+- Close third person with inner thoughts (D1 A) will move the feel toward the references but not all the way: both references are first person.
+- A tool cannot tell whether a scene can be pictured; the 5-second test is done by reading.

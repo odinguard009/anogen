@@ -1,18 +1,12 @@
 # Chapter 69: Cat Guard
 
+Eden had slept badly, and the dream had been about a lamp that went out one bulb at a time, very politely, while someone counted. The bruise on his shoulder had spread overnight into a hot, heavy weight, and every time he turned onto that side he woke with his breath caught. Vesk had looked at the arm at breakfast and said nothing, which was worse than a comment.
+
+The plan was drawn on the back of a lunch menu, because Felix had said that paper was the only paper in the school that nobody would miss. Ysolde had found the menu in the staff room and said nothing about where it had come from. It was now spread across the library table with a coffee ring in one corner and a rough square drawn in the middle, and Felix was bent over it with the pencil in his teeth.
+
 "Show me the street," Eden said.
 
-Felix turned the paper around.
-
-On Tuesday afternoon, 30 March PR 113, the old shed behind Hallowcrest's training yard smelled of chalk gray dust and damp wood. Rain had come and gone, leaving the windows fogged and the floor marked with muddy boot prints. The Vigil order sat on the crate between them, weighed down by a wrench so it would not curl.
-
-Ysolde stood by the door with her arms folded.
-
-Felix knelt over the crate with a pencil and the serious face of a man drawing war plans.
-
-Eden looked at the paper.
-
-There was a roof. There was a gate. There was a square that might have been the warehouse. There was also a cat.
+Felix took the pencil out of his mouth and drew a line. Then he drew a second line, and a third, and then, with great care, a small round shape on the roof of the square.
 
 The cat sat on the roof with sharp ears and a bigger body than any cat Eden had ever seen. Eden pointed. "What is that?"
 
@@ -22,13 +16,11 @@ The cat sat on the roof with sharp ears and a bigger body than any cat Eden had 
 
 "Yes," Felix said. "A guard cat."
 
-Ysolde leaned over his shoulder. The cat had angry eyebrows.
-
 "It has a sword," Ysolde said.
 
 "It needs a sword," Felix said. "It's on roof duty."
 
-Eden took the pencil from him.
+Eden put his hand flat on the table. The wood was cold under his palm, and his shoulder had stiffened overnight into a hard ache that ran from his neck to his elbow. He ignored it, the way he had been ignoring it since the records room.
 
 "We are not planning a raid around a cat," he said.
 
@@ -38,17 +30,19 @@ Felix looked offended. "Then why is he there?"
 
 "Because he matters."
 
-Ysolde pulled a stool closer with her foot. "Let him draw the cat. Make him draw the doors too."
+Ysolde pulled a stool closer with her foot and sat on it, her knees together and the pencil back behind her ear. "Let him draw the cat. Make him draw the doors too."
 
-Felix took the pencil back. "Thank you. Finally, respect."
+Felix took the pencil back, and he held it up to the light as if the lead might have something to say about it. "Thank you. Finally, respect."
 
-He drew two doors, a yard, and a line of lamps along the street wall. The cat stayed.
+Eden let him have it. There was something steadying in a boy drawing a cat with great seriousness while the rest of the room held its breath, and Eden had decided some time ago that he would take steadiness wherever it came from, even from a cat that did not exist.
 
-Eden let it stay.
-
-The map was bad, but it was enough to think with. Eden turned it so the lane faced the same way as the real street in his mind.
+* * *
 
 "The warehouse is here," Eden said, tapping the square. "Service lane on the east side. Main gate on the south. Lamp posts along the wall. If Kell is moving stones through the east gate, that lane matters. If someone wants to move without being seen, they'll use the dark between those lamps."
+
+Felix was not a good draftsman, but he was a thorough one. He drew the drain grate, the broken step by the service door, and the iron ladder bolted to the north corner, and then he sat back and looked pleased with himself, as if he had solved something. Each cross had a tiny flame on top, and Felix gave one of them a face out of pure spite. "Like this?"
+
+"Like that," said Eden.
 
 Ysolde nodded. "My mother thinks the same. Her people are preparing too."
 
@@ -58,23 +52,19 @@ Felix looked up. "The police?"
 
 "It feels like a ghost story," Felix said. "Every time we find one bad thing, there is an official person also standing in the dark looking at it."
 
-Eden looked at the Vigil order. The words had not changed since the records room. Inspection authority. Kell holdings. Lamp-stone storage. Route records.
-
-Paper words. A real warehouse. Real people.
+Eden had thought the same thing on the east road, when the measurers paced out their line and one of them looked up at the school wall with a little smile, watching the measurers pace out their line. He did not say so. He looked at the drawing instead, at the service lane and the lamp crosses and the narrow strip of black between them, and he tried to picture himself standing in that strip at night with his breath held.
 
 Felix tapped the cat with the pencil. "So we go in, find the bad stones, and leave before anyone sees us."
 
 "No," Eden said.
 
-Felix waited. Eden pointed to the lamps on Felix's bad map.
+"No?"
 
 "We don't touch the stones if they are live," he said. "Volatile stones cannot be fired at. Not with guns. Not with spells. Not with anything stupid. One bad hit and the whole room goes up."
 
-Felix's hand went up.
-
 "Yes," Eden said, "that includes your rifle."
 
-Felix put his hand down. He looked personally insulted by the safety rule.
+Felix opened his mouth to argue, then shut it, because he had seen the crack in the arena stone with his own eyes and had not forgotten the heat.
 
 Ysolde said, "If one cracks in a closed room, you'll burn the room and everyone in it."
 
@@ -86,14 +76,6 @@ Felix looked at the cat drawing. "The cat would get brave."
 
 "The cat is not coming," Eden said.
 
-That settled the cat.
-
-For now.
-
-* * *
-
-Eden pulled the crate closer and turned the map sideways.
-
 "The doors matter," he said.
 
 Felix made a face. "I hate when you say one word like that."
@@ -104,153 +86,71 @@ Ysolde watched him. "So the lamps matter."
 
 "The lamps matter," Eden said.
 
-He took the pencil and marked the street wall.
+* * *
+
+They worked through the afternoon with the window open, and the light moved slowly across the table from the left edge to the right. Eden found that he could think more clearly as it moved. The lines on the menu stopped being pencil and became places, with corners and doors and a particular way the wind came round the barrel.
+
+He began to see the lane the way a man sees a room he has lived in for years. The smell of wet leaves coming in from the yard. Felix drew until his fingers were gray with pencil marks. Ysolde checked each line against the notes she had brought from her mother's office, and twice she made him rub a mark out and start again.
 
 "Lamp here. Lamp here. Dark corner by the service lane. Blind corner behind the rain barrel. If the yard gate is lit from inside, the edge falls under it."
 
-Felix squinted at the marks. "You're drawing like you can already see it."
+Felix squinted at the marks, his nose almost touching the paper. "You're drawing like you can already see it."
 
 "I can see enough," Eden said.
 
-It was not a lie.
-
-It was also not the whole truth.
-
-He had looked at enough yards, enough doors, enough bad corners to know where light liked to sit and where it forgot.
-
-Ysolde set a small lantern on the crate and lit it.
-
-The flame made a hard circle of light on the wood.
-
 "Show me," she said.
 
-Eden looked at the edge where the lantern light met the shed's shadow.
-
-He touched two fingers to the crate.
-
-"Here," he said. "If I need to move, I use an edge like this. Not the middle of the light. Not the middle of the dark. The line."
-
-Felix leaned in too close.
+"Here," he said. He took the pencil and drew a thin line from the nearest lamp to the wall, and then another from the wall to the barrel. "If I need to move, I use an edge like this. Not the middle of the light. Not the middle of the dark. The line."
 
 "Like this?" he asked.
 
-He put his boot on the stool, reached over the lantern, and tried to point at the same line.
-
-The stool tipped. Felix tipped with it. He grabbed the crate, the crate slid, and the wrench fell off the Vigil order.
-
-Felix went down backward with one leg in the air and the pencil still in his hand like he had meant to do it.
-
-The stool hit the floor. Felix hit the stool. The lantern wobbled.
-
-Eden caught the lantern before it fell.
-
-Ysolde did not move.
-
-Felix lay on the floor and stared at the ceiling.
+Ysolde leaned forward and looked. "That's where the lamp shadow stops," she said. "The clean part."
 
 "I found a blind corner," he said.
 
 "You found the floor," Ysolde said.
 
-He sat up and pointed at the mark again. "But I do see it. Bright side, dark side, edge."
+Felix laughed under his breath and kept drawing. He sat up and pointed at the mark again, a little too proudly. "But I do see it. Bright side, dark side, edge."
 
 "Good," Eden said. "Remember it without climbing furniture."
 
 "No promises," Felix said.
 
-Eden put the lantern back on the crate.
+Eden let the silence sit for a moment. Then he picked up the pencil and drew a small figure in the dark strip by the barrel. It was not a good drawing. It was only a shape with a hand held up to the light, but it made the plan real in a way the lines had not.
 
-Felix sat up, rubbed his shoulder, and looked at the map.
-
-"The cat saw that," he said.
+"The cat saw that," Felix said.
 
 "The cat is disappointed," Eden said.
 
-Ysolde took the map and looked at the marks again.
+* * *
 
-"If the police are preparing too," she said, "then the street may not be empty when you go to look."
+"If the police are preparing too," Ysolde said, when the lamps had all been marked, "then the street may not be empty when you go to look."
+
+Lysette Hollen's mother ran the city police, and Eden had seen her dark gray coat on the river road. Whatever her people were doing, they were doing it in the same streets.
 
 "It won't be empty," Eden said. "Kell's people use it. Hollen's people watch it. We just need to see where the lamps are and where the dark sits."
 
-Felix got to his feet and brushed gray dust off his pants. "So we go look."
+Felix got to his feet and brushed gray dust off his pants, and then, after a moment's thought, brushed the seat of his chair as well. "So we go look."
 
-"Tonight," Eden said.
-
-Ysolde's eyes stayed on him.
+"Tonight," Eden said. "Not before the lamps are lit, and not after the last bell."
 
 "Just look," she said.
 
 "Just look," Eden said.
 
-The promise felt thin even as he said it.
-
-He folded the Vigil order and put it inside his coat.
-
-Felix picked up the map.
-
-The cat on the roof stared up at them with angry pencil eyebrows.
-
 "Bring the cat," Felix said.
 
 "No," Eden said.
 
-Felix folded the map anyway.
+The street was quiet when they reached it, and the air smelled of coal smoke and river mud. Somewhere a shutter banged in the wind and then went still. The lamps along the wall were lit, but only the ones on the north side, and their light lay in a pale band over the cobbles. Beyond the lamps the service lane was a strip of black, and the rain barrel sat in it like a squat sentry. Somewhere behind the warehouse a dog barked once and then stopped, as if it had been told.
 
-* * *
+They reached the street in the last of the light, walking in pairs on opposite sides so that no one would think them a group. Felix talked the whole way, and at one point he stopped talking altogether and stood in the middle of the road with his hands on his hips, staring up at the chimney of a dead bakery as though it had insulted him. Ysolde had walked on without waiting.
 
-The warehouse district smelled of wet stone and lamp oil by dusk.
+Eden waited for Felix to catch up. Before that, he had talked in a low, nervous stream about the cat, the lunch menu, and a boy in his year who had once tried to climb the clock tower and fallen into the pigeon loft. Eden let him talk. It helped to hear a voice that was not thinking about the lamps.
 
-Eden and Felix came down the service lane with their hoods up and their hands empty. They did not hurry. Hurrying made people look.
-
-The lane was narrow. Tall brick walls on both sides. Iron doors. Barred windows. A drain running down the middle where rainwater still moved in a thin line.
-
-Eden counted the lamps.
-
-One by the south gate.
-
-One by the corner.
-
-One above a side door.
-
-A fourth broken, dark.
-
-Good.
-
-Dark meant edges.
-
-He touched Felix's sleeve and nodded toward the broken lamp.
-
-Felix nodded back.
-
-They reached the corner and stopped.
-
-Eden held the map low.
-
-Felix's bad drawing was wrong in every way that did not matter. The cat was useless. The walls were crooked. But the lamp marks were close enough.
+Eden crouched behind a stack of empty pallets and watched the lane. The pallets smelled of old wet wood and something sweet that had gone bad a long time ago. He counted the lamps. He counted the windows above them, and the gaps between the windows, and the stretch of wall where the light gave out. He thought of the drawing on the lunch menu, and of the thin line he had drawn from the lamp to the barrel, and he found the line on the wall with his eyes.
 
 "There," Eden whispered.
-
-Kell's warehouse sat behind a black iron gate. The yard inside was lit by two hanging lamps. The service lane on the east side was darker. A rain barrel stood near the side door, just where Felix had drawn a box by accident and Eden had turned into a mark.
-
-Blind corner.
-
-Dark edge.
-
-A place to stand.
-
-Eden felt the plan settle in his body.
-
-He could map this.
-
-He could come back.
-
-He could keep the promise.
-
-For one breath he let himself believe it.
-
-Look only. Mark the lamps. Mark the blind corners. Leave.
-
-That was all.
 
 Felix shifted beside him. "This is the part where we go home and feel smart, right?"
 
@@ -258,121 +158,17 @@ Felix shifted beside him. "This is the part where we go home and feel smart, rig
 
 "Good," Felix whispered. "I like that part."
 
-Eden wanted to like it too.
+A pair of men came down the lane from the east gate, carrying nothing but a lantern between them. One of them wore a dark coat with a gray seam at the collar, and he stopped by the rain barrel and looked back at the wall for a long, careful time before he moved on.
 
-He looked at the yard again. The lamp above the side door threw a pale circle on the stones. The rain barrel cut a dark wedge beside it.
-
-A clean edge.
-
-A path in.
-
-A path out.
-
-His shoulder still ached under his coat from the final. The Vigil order pressed against his ribs when he breathed.
-
-He had promised Ysolde he would only look.
-
-He meant to keep that promise.
-
-He needed to.
-
-If he started taking extra steps tonight, he would not stop at one.
-
-Then a freight hauler came around the far end of the lane.
-
-Not fast. Not loud. Just heavy wheels on wet stone.
-
-Eden pulled Felix back into the shadow by the broken lamp. He pressed his shoulder to the brick and felt the wet cold through his coat.
-
-The freight hauler rolled past them with crates under a tarpaulin. Two men sat on the bench. One man walked beside it with his hand near his coat.
-
-Eden held his breath.
-
-Felix held the map against his chest, fingers tight on the folded paper.
-
-The hauler passed.
-
-The walking man looked once toward the corner where they stood.
-
-Eden did not move.
-
-The man looked away.
-
-The hauler turned toward Kell's gate.
-
-The gate opened.
-
-The hauler went in.
-
-The gate closed.
-
-Eden let his breath out slowly.
-
-Felix's whisper came thin. "I hate freight haulers."
+Eden noted the way the lamp on the north wall flickered when the wind turned, and he put a small mark on the drawing in his head for it. Then he looked at the window again. The lamp steadied. Felix's whisper came thin. "I hate freight haulers."
 
 "That one was bad enough," Eden said.
 
 "I hate all of them," Felix said.
 
-Eden stepped out from the corner.
+Eden did not answer. He was looking at the upper window above the barrel, where a curtain had moved, very slightly, in a room that should have been dark. Then the curtain was still again, and the lantern had gone, and the lane was empty except for the shadows.
 
-That was when he saw them.
-
-Across the lane, half-hidden by a stack of empty pallets, three people stood in plain coats.
-
-Not Kell's men.
-
-No lamps. No house marks.
-
-A woman at the front held a folded paper low at her side. Two men behind her watched the warehouse gate.
-
-The woman turned her head.
-
-Eden knew her face.
-
-Commissioner Lysette Hollen.
-
-Lysette's mother.
-
-She looked at the warehouse.
-
-Then she looked at the corner.
-
-At the shadow.
-
-At Eden.
-
-Her eyes stayed on him for one long moment.
-
-Eden did not run.
-
-Felix shifted beside him.
-
-Hollen's gaze dropped.
-
-She saw the folded edge of the map in Felix's hands.
-
-Her face did not change.
-
-She looked back at Eden.
-
-Then she turned to her men and said something Eden could not hear.
-
-The two men did not move toward him.
-
-They moved toward the warehouse.
-
-Hollen gave Eden one last look.
-
-It was not a warning.
-
-It was not a greeting.
-
-It was the look of someone adding a name to a list.
-
-Felix's fingers tightened around the map.
-
-"She saw us," he whispered.
+Eden kept his eyes on the curtain, and the cold of the stone came up through his coat. "She saw us," he whispered.
 
 "Yes," Eden said.
 
@@ -382,34 +178,4 @@ Felix's fingers tightened around the map.
 
 Felix swallowed. "Do we run?"
 
-Eden watched Hollen's men move along the warehouse wall. They did not point. They did not shout. They were doing the same thing he was.
-
-Looking.
-
-Counting.
-
-Planning.
-
 "No," Eden said. "If we run, we become the story."
-
-Felix hated that answer. Eden could feel it.
-
-But Felix stayed still.
-
-Hollen stepped back into the dark.
-
-The street settled again.
-
-The gate stayed shut.
-
-The hauler was gone.
-
-Only the lamp shadows moved when the flame shook.
-
-Eden backed away from the corner first. Felix followed. They went the same way they had come, slow, hands empty, two boys out too late and nothing more.
-
-At the end of the lane Eden looked once over his shoulder.
-
-The warehouse stood quiet.
-
-The police team was already there.

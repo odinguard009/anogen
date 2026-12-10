@@ -505,5 +505,18 @@
       "pacing_shape": "fast start, slows into consequence",
       "hook_type": "reveal that reframes the chapter"
     }
+  },
+  {
+    "chapter": 90,
+    "picks": {
+      "opening_type": "action already in progress",
+      "scene_shape": "cold open in action",
+      "tension_type": "promise at risk",
+      "emotional_tone": "irritation that hides worry",
+      "comic_device": "the straight man loses his composure once",
+      "conflict_type": "ambush",
+      "pacing_shape": "mosaic of short scenes",
+      "hook_type": "quiet line that changes the stakes"
+    }
   }
 ]

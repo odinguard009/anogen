@@ -1,396 +1,230 @@
 # Chapter 59: False Bottom
 
-The crate sounded wrong when it hit the dock.
+The dock road ran along the river for half a mile, between high brick warehouses and the black water, and every crate on it had a gray seam stamped into its lid.
 
-Eden heard the hollow knock and knew what it meant. It sounded like a false bottom, a hidden space under the real floor where someone could hide things.
-
-On Thursday night, 4 March PR 113, Eden crouched behind a stack of rope crates and watched the barge. The river smelled of mud, oil, and fish. Lanterns swung on hooks above the dock. Men moved crates down a plank with ropes and short shouts.
-
-Felix knelt beside him with his rifle case tight against his leg. Vesk stood behind them in the dark, still as a post.
+Eden stood at the head of the road with his collar up and his hands in his pockets. The cold came off the river in long breaths, and every breath smelled of tar and fish. Felix stood beside him with a chalk board under one arm and a pencil in his teeth, looking at the stacks of stone with the expression of a man doing sums he did not like.
 
 "How many?" Eden asked.
 
-Felix looked at the chalk board by the dock office. "Too many."
-"Count," Eden said.
-Felix squinted. "I am counting."
+Felix took the pencil out of his mouth. He wiped the chalk dirt from his fingers onto his coat, and left a pale streak across the wool. He looked at the board by the dock office, where a clerk had chalked the day's loads in neat white lines. "Too many," he said.
 
-Vesk leaned in close enough that Eden could hear him breathe. "Hush," Vesk said.
+"Count," said Eden.
 
-Eden went still. "Where?" he asked.
+"I am counting."
+
+Vesk leaned in close enough that Eden could feel the cold breath of him at his ear. Nobody else on the road could see him. The dockers passed within a yard of the place where he stood and did not turn their heads.
+
+"Hush," said Vesk.
+
+Eden went still. "Where?" he asked, very quietly.
 
 Vesk's nose moved once, like a dog tasting bad air. "Near the stones," Vesk said. "Old smell. Wet stone and old teeth."
 
 Felix made a face. "Why do you always make it worse?"
-"Because it is worse," Vesk said.
 
-Eden shifted his weight. The rope under his boot was damp and rough. His knees ached from the crouch, but he stayed low.
-
-Below them, the barge rocked against the dock. Water slapped the wood in slow hits.
-
-"How many men?" Felix asked.
-
-"Six on the plank," Eden said. "Two on the barge. One with the board."
-
-"You counted that fast," Felix said.
-
-"I had to," Eden said.
-
-Vesk did not look impressed. Vesk never looked impressed. He watched the dock the way a cat watched a hole.
-
-Eden looked back at the barge. A docker in a brown coat carried a crate past the dock lamp. The lamp light hit his hands.
-
-For one breath Eden saw it.
-
-A dark graft line ran up the inside of the man's wrist, under the skin. Not red like an Ember mark. Dark. Hidden badly.
-
-The docker felt the light and turned his wrist away. Too late.
-
-"I saw it," Eden said.
-"I smelled it," Vesk said.
-Felix shifted his rifle case. "I hate this dock. It always smells like fish, rope, and bad choices."
-
-A foreman shouted, "Left side! Left side, you idiot!" The docker flinched and moved faster.
-
-The crate in his hands rocked.
-
-For a bad moment Eden thought it would fall.
-
-The docker caught it against his knee and staggered on.
-
-Vesk's hand stayed near his knife.
-
-Eden shook his head once.
-
-Not here. Not with this many eyes.
-
-Eden counted the crates as they came off the plank. One. Two. Three. Four.
-
-He kept his voice low. He checked the route board by the office. "Dock four to north store," he said.
-
-Felix looked at the route board too. "And from north store?"
-"City trucks," Eden said.
-Felix gave him a tired look. "You know what I mean."
-
-Vesk watched the docker with the graft. "The unstable stones have better manners than the Vigil's officers."
-
-Felix blinked. "What?"
-"The stones sit where you put them," Vesk said. "Officers do not."
-
-Eden kept counting. Five. Six. Seven.
-
-The docker with the graft set a crate down too hard.
-
-The crate made a wrong sound.
-
-Not stone on wood.
-
-A hollow knock.
-
-Felix heard it too. His head turned. "That one," he said.
-
-Eden nodded.
-
-They waited until the foreman turned away and the workers followed the next load.
-
-Then the foreman came back.
-
-He stopped near the crate stack and shouted at a boy carrying rope.
-
-"Not that rope. The thick one. Are your eyes for sale too?"
-
-The boy dropped the rope, picked up the wrong one, then picked up the right one.
-
-Felix's breath hit Eden's neck.
-
-"Now?" Felix whispered.
-
-"No," Eden said.
-
-The foreman kicked a crate with his boot, checked the chalk mark on it, and walked toward the office.
-
-He stopped again.
-
-Eden's hand went flat against the wet wood.
-
-The foreman looked at the route board, said something Eden could not hear, and finally moved off toward the barge.
-
-"Now," Eden said.
-
-He moved.
-
-He crossed the planks low and fast, counting steps in his head so he would not rush. Felix followed. Vesk came last, eyes on the dock road.
-
-A worker turned his head.
-
-Eden dropped behind a crate.
-
-The worker looked past him at the river, spat into the water, and kept walking.
-
-Eden waited one breath.
-
-Two.
-
-Then he moved again.
-
-The marked crate sat beside two others. Lanternhouse black stamp on the side.
-
-Eden crouched by it and put his hand on the wood.
-
-Cold.
-
-Damp.
-
-Normal from the outside.
-
-He listened.
-
-No boots close.
-
-No shout.
-
-Only water, rope, and men calling numbers.
-
-Felix knelt beside him and set the rifle case down gently. Vesk stayed back by the rope stack, watching the road.
-
-"Fast," Vesk said.
-
-"I know," Eden said.
-
-He looked at the crate stamp again.
-
-Dock four.
-
-North store.
-
-Night run.
-
-The same route from the board.
-
-He pressed the side of the crate and felt the wood.
-
-Solid.
-
-Then he tapped it the way Felix had.
-
-The sound changed near the lower corner.
-
-Hollow.
-
-Felix nodded once. "There."
-
-Felix opened his rifle case. The long rifle lay inside in pieces. Felix took the barrel and the sight block and put them together with quick hands.
-
-"You're going to shoot it?" Vesk asked.
-"No," Felix said. "I am going to listen."
-Vesk stared at him.
-Felix looked embarrassed. "Not with my ears. With the shot-sense."
-
-He settled beside the crate and rested the rifle barrel near the wood. He closed one eye.
-
-**[Trail]** was a gunner skill. It was for long shots and moving targets. Usually.
-
-Felix breathed in. He tapped the barrel once. His face changed.
-
-"There," he said.
-
-Eden leaned in. "Where?"
-Felix pointed at the lower corner of the crate. "A false bottom. A hidden space under the stones."
-"Are you sure?" Eden asked.
-"Yes," Felix said. "It sounds wrong. Like a box inside a box."
-
-Vesk crouched on the other side. "Open it."
-
-Eden took the small pry tool from his coat. He slid it under the corner. The nail gave. He worked the board up slowly. No one shouted.
-
-The top stones lay in straw, pale and clean. Eden moved two aside.
-
-Under them was a thin wood board.
-
-He lifted it.
-
-A hollow space sat under the false bottom.
-
-Empty.
-
-But the shape was clear. Long enough for papers. Or blades. Or coins.
-
-Felix whistled under his breath.
-
-Vesk's face went hard. "Hush smell is stronger here."
-
-Eden looked at the empty space. So the stones were not the only thing moving.
-
-"Count the mark," Eden said.
-
-Felix read the side stamp. "Dock four. North store. Night run."
-
-Eden put the board back. He put the stones back. He pressed the corner down.
-
-"Route is real," he said.
-"And the crate is lying," Felix said.
-
-Vesk stood. "Someone is coming."
-
-Eden heard boots. He slid the pry tool back into his coat. They moved, back behind the rope crates.
-
-A dock worker came over with a lamp in his hand. Not the grafted one. Another man.
-
-He looked at the crate they had touched. He frowned. He kicked the corner once.
-
-The board held.
-
-He shrugged and walked away.
-
-Felix let out a breath. Eden's heart was still hitting hard.
-
-He had counted seven crates on that route. Now he knew seven was not the real number.
-
-He wrote it in his pocket notebook anyway.
-
-Dock four. North store. Seven crates seen. One false bottom.
-
-Vesk looked at the river. "The Hush is close," he said.
-
-Eden looked at the dark barge. "Yes," he said.
-
-They stayed behind the rope crates until the dock road cleared.
-
-A bell rang somewhere in the city.
-
-The workers moved to the next load.
-
-The grafted docker came back.
-
-He lifted another crate with both hands. The dark line on his wrist showed again when his sleeve slipped.
-
-Felix tensed beside Eden.
-
-"Don't," Eden said.
-
-"I wasn't going to," Felix said.
-
-"You were thinking about it," Eden said.
-
-Felix shut his mouth.
-
-Vesk watched the docker the way a blade watched a neck.
-
-"If he is Hush-touched, he is not alone," Vesk said.
-
-Eden kept his eyes on the man's wrist. "That is why we don't touch him."
-
-Felix swallowed. "Good. I did not want to touch him."
-
-The docker set the crate down and looked around the dock.
-
-For a moment his eyes passed over the rope stack.
-
-Eden did not breathe.
-
-The docker spat, rubbed his wrist, and turned away.
-
-Felix let his breath out slowly. "I hate this."
-
-"Write the count," Eden said.
-
-Felix took the notebook from Eden's hand and wrote while Eden watched the dock.
-
-"Seven crates," Felix whispered. "Dock four. North store. Night run. False bottom."
-
-"And the graft," Eden said.
-
-Felix hesitated.
-
-Then he wrote that too.
-
-Eden looked at the barge one more time.
-
-The black Lanternhouse mark looked clean in the lantern light.
-
-Clean was the wrong word for it.
-
-They left the dock one at a time.
-
-Vesk first.
-
-Felix second.
-
-Eden last.
-
-At the end of the dock road, Felix looked back. "We should tell someone."
-
-"We will," Eden said.
-
-"Who?" Felix asked.
-
-Eden thought of the school office. He thought of the contract already signed. He thought of Valerius seeing Kell's name in the donor list.
-
-"Not the wrong person," Eden said.
-
-Felix frowned. "That is not an answer."
-
-"It is tonight's answer," Eden said.
+"Because it is worse," said Vesk.
 
 * * *
 
-Two days later, the smell followed them into the city.
+They walked the road slowly, in the thin morning light, The river slapped against the pilings below the quay, and a gull watched them from the top of a crane with one bright unblinking eye. as if they had nothing better to do than watch the river. Eden counted as they went. He counted the men on the planks and the men on the barge and the man with the board, who stood at the head of the quay and shouted at everyone who came near.
 
-Mirelle was waiting by a tea stall near the lower market, hood up, hands in her sleeves. She looked like she had been there all morning and also like she had never arrived at all.
+"How many men?" Felix asked, under his breath.
 
-Vesk hated that. Felix liked it. Eden did not know what to do with it.
+"Six on the plank," said Eden. "Two on the barge. One with the board."
 
-Mirelle looked at Vesk first. "You smell it too," she said.
+Felix looked up from his chalk. "You counted that fast," Felix said.
 
-Vesk grunted.
+"I had to," said Eden.
 
-Mirelle's eyes moved to Eden. "The Hush is in this city now," she said.
+"I saw it," said Eden, quietly, meaning the crate that had just gone up the ramp on a rope sling, with its seam shining wet in the light.
 
-That was all.
+"I smelled it," said Vesk, from nowhere, very pleased with himself.
 
-She did not say where she had been. She did not say what she had seen. She did not say why her sleeve sat too carefully over her left arm.
+Felix shifted his rifle case under his arm. "I hate this dock. It always smells like fish, rope, and bad choices."
 
-Felix opened his mouth.
+Down on the quay a foreman shouted, "Left side! Left side, you idiot!" and a docker with a crooked back flinched and moved faster, carrying his end of a crate with the care of a man who expected to be punished for it.
 
-Eden shook his head once.
+* * *
 
-Felix closed his mouth.
+The route board stood by the office door, its paint peeling. Eden stopped in front of it and read the chalk lines out loud, slowly, as if he were reading the day's weather. Eden had walked past it twice that morning, and both times had read it without seeming to.
 
-Mirelle turned and walked into the crowd.
+"Dock four to north store," he said.
 
-Vesk watched her go. "I still don't like her."
-"You don't like anyone," Felix said.
+Felix looked at the board too. "And from north store?" He tapped the route board with his pencil.
+
+"City trucks," said Eden.
+
+Felix gave him a tired look. "You know what I mean."
+
+Vesk stood at the edge of the quay, watching the docker with the crooked back. The man had a bandage round his left wrist, pale and damp, and when he lifted a crate, the bandage shifted and showed a thin gray line beneath it, like a crack in old porcelain.
+
+"The unstable stones have better manners than the Vigil's officers."
+
+Felix blinked. "What?"
+
+"The stones sit where you put them," said Vesk. "Officers do not."
+
+* * *
+
+A crate came down the ramp on a rope and landed hard on the quay. The lid cracked. Felix's head turned at once, as if someone had called his name from across the water.
+
+"That one," he said.
+
+"Which?" Eden asked.
+
+"That one. The one that landed wrong."
+
+A docker bent to grab the rope. Above him a second man called down, angry and impatient. "Not that rope. The thick one. Are your eyes for sale too?"
+
+"Now?" Felix whispered.
+
+"No," said Eden.
+
+"Now," said Eden, a moment later, when the crate had been swung round on the sling and the men were turning it toward the north store.
+
+"Fast," said Vesk.
+
+"I know," said Eden.
+
+Felix had already shouldered his rifle He did it slowly, so the sound would not carry, and then lowered it again. He stood quite still on the edge of the quay, with his eyes half closed and his head tilted, the way a man listens for a sound under the floorboards.
+
+"You're going to shoot it?" Vesk asked.
+
+"No," said Felix. "I am going to listen."
+
+"Listen with what?"
+
+Felix looked embarrassed. "Not with my ears. With the shot-sense." He touched his temple. "It is my **[Trail]**. It is a thing I do. Do not ask me to explain it."
+
+"There," said Felix, after a long moment.
+
+"Where?" Eden asked.
+
+Felix pointed at the lower corner of the crate, where the paint had been scraped away. "A false bottom. A hidden space under the stones."
+
+"Are you sure?" Eden asked.
+
+"Yes," said Felix. "It sounds wrong. Like a box inside a box."
+
+Vesk crouched on the other side of the crate, very quickly, with his hands flat on the wood. "Open it," he said.
+
+* * *
+
+They got the crate onto a trestle behind the office, out of sight of the foreman. Eden levered the lid with a crowbar he had borrowed from a docker who had not asked why. The wood gave with a crack and a rush of cold air.
+
+Inside, the stones lay in neat rows, gray and smooth and each one wrapped in cloth. Vesk lifted the top layer with two fingers. Under it, in the lower corner, a panel of thin wood had been fitted into the crate's floor.
+
+"Hush smell is stronger here." Vesk's face had gone hard.
+
+Eden lifted the panel with the tip of the crowbar. Beneath it was a second box, shallow and lined with black cloth, and in the box were three small glass bottles, each one stoppered with wax and full of something that moved very slowly, like oil in a lamp.
+
+"Count the mark," said Eden. He said it quietly, as if the crate were listening.
+
+Felix read the stamp on the side of the crate, leaning close. "Dock four. North store. Night run."
+
+"Route is real," said Eden. He touched the board's paint with one finger, where the chalk had been rubbed away.
+
+"And the crate is lying," said Felix.
+
+Vesk stood up. He was looking past them, over the warehouse roofs, toward the river. "Someone is coming."
+
+Footsteps sounded on the cobbles. Eden put the panel back over the bottles in one quick movement, and set the top layer of stones over it, and stood with his hand on the lid as a man came round the corner of the office with a clipboard under his arm.
+
+It was the foreman. He looked at the broken crate and the crowbar and the two boys standing beside it, and his face went very still.
+
+"What are you doing with my stones?" he asked, quite softly.
+
+"Counting them," said Eden.
+
+The foreman stared at him for a while. Then he looked past Eden at the dark barge tied up at the far end of the quay, and his mouth tightened.
+
+"Go on, then," he said. "Count somewhere else."
+
+* * *
+
+They walked back up the road in silence. The sun had gone behind the warehouses, and the river was the color of old pewter.
+
+Vesk walked beside them, his head turned toward the water. The wind had dropped, and the water lay flat and dark between the piers. "The Hush is close," he said.
+
+Eden looked at the dark barge. "Yes," he said.
+
+Felix had stopped walking. He stood with one foot on the cobbles and one on the edge of the curb, unable to decide which way to go. He was staring at the docker with the bandaged wrist, who had come out of the warehouse door and was sitting on an upturned bucket with his head in his hands.
+
+"Don't," said Eden.
+
+"I wasn't going to," said Felix.
+
+"You were thinking about it," Eden said.
+
+"If he is Hush-touched, he is not alone," Vesk said.
+
+Eden kept his eyes on the man's wrist. The bandage had a faint gray stain at its edge, the size of a thumbprint. "That is why we don't touch him."
+
+Felix swallowed. "Good. I did not want to touch him."
+
+He let his breath out slowly and shook his head. "I hate this," he said.
+
+"Write the count," said Eden.
+
+Felix took out his chalk board and wrote, in his small careful hand, with the cold wind pulling at the paper. "Seven crates," he whispered. "Dock four. North store. Night run. False bottom."
+
+"And the graft," said Eden.
+
+Felix wrote that too. He underlined it twice, and then a third time, until the chalk snapped.
+
+At the end of the dock road, Felix looked back over his shoulder at the quay. "We should tell someone."
+
+"We will," said Eden.
+
+"Who?" Felix asked. He said it as if the answer might be standing behind them on the road.
+
+"Not the wrong person," said Eden.
+
+Felix frowned. "That is not an answer."
+
+"It is tonight's answer," said Eden.
+
+* * *
+
+Mirelle was waiting for them at the corner of the lamp-house street. She stood in the shadow of a doorway with her hands folded in front of her and her long black hair tied low, and she did not move when they came up. She looked at Vesk first.
+
+"You smell it too," she said.
+
+"Everyone smells it," said Vesk, lightly. "Only some of you pretend not to."
+
+Mirelle's eyes moved to Eden. They were dark and very still, and they did not blink.
+
+"The Hush is in this city now," she said.
+
+She said nothing else. She turned away into the dark of the doorway, and for a moment her shape stayed behind in the air like a fading lamp. Then she was gone, as quiet as a closing book.
+
+Vesk watched the empty doorway for a while. The river went on below them, slow and dark, carrying its small cold secrets out toward the sea. "I still don't like her."
+
+"You don't like anyone," said Felix.
+
 "I like bread," Vesk said.
+
+Vesk's remark was not the last of it. Mirelle had not asked about the dock, Felix pointed out on the walk back to the school, and Vesk said that she did not need to. Felix called her creepy. Vesk, picking a crumb off his sleeve, said that she was useful.
+
 "That is not a person," Felix said.
 
 Vesk thought about it. "Good," he said.
 
-Felix looked at Eden. "She did not even ask about the dock."
+"She did not even ask about the dock." Felix looked at Eden.
 
-"She didn't need to," Eden said.
+"She didn't need to," said Eden.
 
-"That is creepy," Felix said.
+"That is creepy," said Felix.
 
 Vesk picked a crumb off his sleeve and ate it. "It is useful."
 
-Eden watched the place where Mirelle had gone.
-
-The market moved around it. People. Baskets. Voices. Normal life.
-
-If the Hush was in the city now, normal life was the best place for it to hide.
-
 * * *
 
-On Tuesday morning, 9 March PR 113, the school posting board was crowded. Students pushed in close to read the fresh papers pinned to the posting board.
-
-Felix shoved in, came back out, and shoved in again.
-
-Eden waited with Vesk by the stone wall.
-
-Felix came out the third time with paper bits on his sleeve and his eyes too wide.
+The entry list came the next morning, pinned to the notice board in the east hall. Felix found Eden before breakfast, with paper bits on his sleeve and his eyes too wide.
 
 "Eden," he said.
 
-"What?" Eden asked.
+"What?" asked Eden.
 
 Felix held up the copied entry list. "Silver Lists tournament," Felix said. "The entry list."
 
@@ -402,13 +236,13 @@ He read down.
 
 Then he saw it.
 
-Masked Wren.
+*Masked Wren.*
 
 The words sat on the page in plain ink.
 
 Eden read them again.
 
-Masked Wren.
+*Masked Wren.*
 
 Felix leaned close. "That is not funny."
 
@@ -417,7 +251,3 @@ Vesk looked at the name. He said nothing.
 Eden folded the sheet once. The paper crackled in his hand.
 
 Someone had put his name in the tournament.
-
-Or used it.
-
-And now everyone would see it.

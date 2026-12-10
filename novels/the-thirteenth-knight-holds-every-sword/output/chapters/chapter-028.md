@@ -1,6 +1,6 @@
 # Chapter 28: Gray Coat
 
-The veinline north left the capital at six in the morning, when the platform was still wet and the sky over the river was the color of old dishwater.
+The veinline north left the capital at nine at night, when the platform was wet and the lamps over the river were already lit. It was a long journey, the whole night and most of the next day, and nobody on it expected to arrive before the afternoon.
 
 Eden had a ticket for the second car. The ticket was stamped with a date and a seat number, and nothing else, which was exactly how he liked it. He had a small case, a school coat, and a black notebook in his inside pocket with the sealed copy board pressed flat between its pages. He had told Ysolde he would be home for the holiday, and she had looked at him over her folder for some time before she signed the leave. He had told Lysette nothing, which she had noticed, and written down in her own black book before he reached the stairs, in the small neat hand that meant she was worried and would not say so.
 
@@ -78,13 +78,13 @@ Eden walked up the road alone. The car followed at a distance, its headlamps dim
 
 At the gate, a man stood waiting.
 
-He was old, and very upright, in a long dark coat that had been cut for someone else a long time ago. The head of his walking stick was silver, and carved into the shape of a crouched lion with its mouth open. His hair was white and cropped close. In one hand he held a walking stick. In the other, a small silver bell, which he did not ring.
+He was a big man, past fifty, broad through the shoulders, in a dark coat that had been tailored for him once and now strained at the seams. His beard was gray-brown and very neatly trimmed, and under heavy brows his eyes were gold. He leaned on a stick with a silver lion for its head.
 
 "Did anyone follow you?" he asked.
 
 Eden stopped on the gravel.
 
-The old man's voice was quiet and dry, and it carried in the cold air like a sound from another room.
+The old man's voice came down the gravel like a bell, big and warm, and it did not bother to lower itself for the gate.
 
 "A man in a gray coat," said Eden. "On the veinline. I lost him at Halewick."
 
@@ -92,9 +92,9 @@ The old man's voice was quiet and dry, and it carried in the cold air like a sou
 
 "Yes."
 
-The old man nodded slowly. He did not look surprised. He looked, if anything, very tired.
+The old man nodded slowly. He did not look surprised. For a moment the big voice went out of his face, and he looked, if anything, very tired.
 
-"Then he will be back," the old man said. "They always come back. It is the thing they are best at." He turned and began to walk up the drive, leaning a little on his stick. "Come along, boy. Bertram has lit the fire in the small room. You will want your tea before you tell me the rest."
+"Then he will be back!" the old man said cheerfully. "They always come back. It is the one thing they are good at." He turned and began to walk up the drive, leaning a little on his stick. "Come along, boy. Bertram has lit the fire in the small room. You will want your tea before you tell me the rest."
 
 Eden followed.
 

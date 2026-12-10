@@ -4,9 +4,9 @@ On Monday morning the lake was flat and white with frost, and the old boat was a
 
 It was a small rowboat, painted green a long time ago, with one oar split at the tip and wrapped in new cord. Its name was carved into the stern in neat letters, worn smooth by many hands. Eden could not read it from the path. He did not need to.
 
-The old man stood at the end of the landing stage in a heavy coat and a woolen cap, holding the bow line in one hand. He did not look round when Eden came down the steps.
+The old man stood at the end of the landing stage in a heavy coat and a woolen cap, holding the bow line in one hand. He was singing. It was a ballad about a boy who napped through a siege, and he sang it at the lake at the top of his lungs, flat on every high note, while the herons lifted off the reeds in protest.
 
-"You are late," he said.
+"You are late!" he boomed, and broke off the song to glare at the sky. "A boy who naps through sieges should be early for boats."
 
 "It is not yet seven."
 
@@ -80,9 +80,9 @@ Eden said nothing. The willows creaked in the still air.
 
 Eden found that he was holding his breath, and he let it out slowly. The old man did not turn round, and he did not hurry. He sat with his back to the house and his face to the island, and the only sound was the drip of water from the oar blades as he lifted them clear of the lake. Somewhere on the far shore a dog barked and was answered by another.
 
-He stood up, carefully, and the boat rocked under him. He reached for the oars, and then stopped, one hand on the gunwale, and looked at Eden with his clear gray eyes.
+He stood up, carefully, and the boat rocked under him. He reached for the oars, and then stopped, one hand on the gunwale, and looked at Eden steadily.
 
-"Do not let your hand stay closed, boy," he said quietly.
+"Eat something, boy," he said. "You look like a coat hanger in a good wind."
 
 * * *
 
@@ -92,11 +92,11 @@ The mist had gone now. The lake lay blue and bright under a thin winter sun, and
 
 Halfway to the landing, the old man spoke again. He spoke in the same flat voice he had used for the boat, as if the shore were a long way away and the words had only just come to him.
 
-"Greta has written to say the ducks are eating the herb beds, and that I am to blame for feeding them," he said. "I have told her the ducks are not my responsibility. She has not yet agreed."
+"Greta has sent a honey-rye loaf down with me," he said. "She says if you do not eat it, she will tell the whole house you are too thin, and then the twins will make a song about it."
 
 "Do you want me to say something?"
 
-"No." The old man smiled properly for once, a quick flash that changed his whole face. "I want you to eat tea with me in the small room, and tell me what Ashen men do with a boy who has cut a Veil in half."
+"No." The old man smiled properly for once, a quick flash that changed his whole face. "I want you to eat tea with me in the small room, and tell me what Ashen men do with a boy who broke a graft's ice-axe with one cut and let the woman keep her arm."
 
 Eden stopped rowing.
 
@@ -124,15 +124,11 @@ At the landing stage, Bertram was waiting with a blanket over his arm and a worr
 
 The old man climbed out of the boat, slowly, one hand on Bertram's arm. At the top of the steps he stopped and looked back at the lake.
 
-"Tomorrow we will go to the house in the city," he said. "There is a board in the study. I want to show you something I have kept under a cloth for longer than you have been alive."
+"Tomorrow you will lose to me at cards, and I will sing while I win," he said, and he laughed, very loud, so that the gull on the landing post flew off.
 
-"What is it?"
+He began to climb, one step at a time, humming the ballad under his breath.
 
-"Something I should have shown you years ago." He began to climb.
-
-"And when is that?"
-
-The old man said nothing. He only kept climbing, one step at a time, and at the top of the stairs he paused and looked down at Eden with an expression that was almost tender.
+He only kept climbing, one step at a time, and at the top of the stairs he paused and looked down at Eden with an expression that was almost tender.
 
 "Now," he said. "Come and eat. I have been told you are very thin for a boy who sleeps on roofs."
 

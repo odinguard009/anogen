@@ -12,21 +12,21 @@ Bertram stood at the door. He did not come in. He never came in when the Duke wa
 
 "The bread is never burned, Your Grace. It is only late."
 
-The Duke lifted the helm from its block and turned it in his hands. The lining was worn at the crown. The straps had been changed twice, and the last change had been done by someone with careful fingers who did not know the old knot. He put it on, slowly, and then took it off again and looked at the padding.
+The Duke lifted the helm from its block and turned it in his hands. The lining was worn at the crown. The straps had been changed twice, and the last change had been done by someone with careful fingers who did not know the old knot. He put it on, slowly, and began to hum, a tune with no words in it. He hummed while he took the helm off again and looked at the lining.
 
-It was damp.
+The padding was dry. He had insisted on that himself, years ago, and the armorer had never once forgotten it.
 
-He had told the armorer three times that the padding must be dry before it was fitted. He had told the armorer that a damp lining would rot the stitching, and that rotten stitching was a poor thing to trust with a head. The armorer had nodded each time and gone away and done exactly what he had always done.
+He ran his thumb along the lining, and then along the seam, and found nothing wrong with either.
 
 The Duke set the helm down on its block and sat on the low stool beside the stand. He put his hands on his knees.
 
-The boy had walked up the drive yesterday with a school coat on his back and a notebook in his inside pocket. He had said almost nothing on the lake, and nothing at all about the card. The Duke had seen it anyway, the way he saw most things, by sitting very still and letting the room tell him where its weight was.
+The boy had come up the drive on Saturday with a school coat on his back and a notebook in his inside pocket. He had said almost nothing on the lake, and nothing at all about the card. The Duke had seen it anyway, the way he saw most things, by sitting very still and letting the room tell him where its weight was.
 
 He was not thinking about the card. He was thinking about the boy's hands on the oars, which had been steady, and about the way the boy had looked at the empty boat-store landing and counted the exits before he counted the trees.
 
-Then he was thinking about the helm again, and about the damp, and the hour went on passing in the cold little room where the only sound was the water dripping from the gutter outside.
+Then he was thinking about the helm again, and the hour went on passing in the cold little room where the only sound was the water dripping from the gutter outside.
 
-He sat for the whole of the hour. When Bertram knocked softly at the end of it, the Duke was already on his feet.
+He sat for the whole of the hour. Outside the door, Bertram heard only the humming, and he did not knock until it had stopped. When he knocked softly at the end of the hour, the Duke was already on his feet.
 
 * * *
 
@@ -36,7 +36,7 @@ The Duke turned it over.
 
 The envelope was heavy and cream-colored, with a school seal pressed into the wax. The hand on the front was neat, a clerk's hand, very upright. He broke the seal with his thumb and drew out two sheets of paper, closely written, and sat down in the chair by the window to read them.
 
-It was from Halvard Strent. The Duke knew the name. Strent was the school's bursar, a man who kept the accounts and the copies and who wrote, twice a year, to every house that paid for a place in the school. His letters were always polite. They were always long. They were always accurate.
+It was from Halvard Strent, vice-headmaster. The Duke knew the name. Strent kept the copies of every report, and he wrote, twice a year, to every house that paid for a place in the school. His letters were always polite. They were always long. They were always accurate.
 
 This one was about absences.
 
@@ -52,7 +52,7 @@ Then he picked the letter up again and read the first sheet a third time, slowly
 
 It was there.
 
-The Wren file, which the school kept on every student, listed the boy's parents by name. It listed a father who had never been seen and a mother who had been a smith's apprentice in a Thornmere workshop. It did not list a death. It did not list a sum for board. It did not list a late anything.
+The Wren file, which the school kept on every student, listed the boy's parents under the cover name Wren. It listed a father as unknown and a mother born in Thornmere. It did not list a death. It did not list a sum for board. It did not list a late anything.
 
 The Duke knew that file. He had seen a copy of it once, years ago, on a desk in the city, when someone had been trying very hard to make a boy disappear into the paper. The file had been made thin on purpose. It had been made to look like a file that nobody had ever needed to open.
 
@@ -134,15 +134,15 @@ Bertram came up the stairs at seven with the car list in one hand and a pen in t
 
 The list was written in his own neat hand, the way he wrote everything, and the Duke, who had stopped reading Bertram's lists years ago because they were always right, read this one because the boy's name was on it.
 
-*Car for the morning road, 7 o'clock. Passengers: Master Wren (school), Argentin (family)*
+*Car for the morning road, 7 o'clock. Passengers: Master Wren (school). Luggage: one case, one helm (Sevarr)*
 
 The Duke stopped on the stair.
 
-"Argentin," he said.
+"Sevarr," he said.
 
 Bertram looked at the list. His face did not change at all. "Yes, Your Grace."
 
-"You have dropped a letter from a name I have carried for fifty years."
+"You have put two r's in my armor. It is Sevar, Bertram. I have carried it into three wars."
 
 "Forgive me, Your Grace. The pen was tired."
 

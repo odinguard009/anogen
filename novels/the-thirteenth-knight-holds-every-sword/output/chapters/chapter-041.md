@@ -1,491 +1,190 @@
 # Chapter 41: Warm Tunnel
 
-The first night began after the camp went quiet. Tuesday night, late.
+The voice came into Eden's head on the first night of the scouting, as it always did, halfway between a whisper and a sigh.
 
-Eden lay on his cot with his boots still on. The tent smelled of wet wool and smoke.
+"You're late," said Vesk.
 
-Rowan snored on the next cot. Lysette's lamp burned through the canvas wall.
+Eden lay on his cot in the lower camp with his eyes open and the blanket pulled up to his chin. The hut smelled of wet wool and oil lamp. Somewhere across the floor a boy was snoring, and somewhere else a dog was barking at nothing.
 
-Her shadow moved once. Then it stayed still.
-
-Eden waited until her light went out. He waited to sixty in his head. Then he got up.
-
-Vesk was already outside. He stood by the tent rope like a thin patch of dark.
-
-"You're late," Vesk said in Eden's head.
-
-"I counted," Eden said.
+"I counted," Eden said silently.
 
 "You counted slowly."
 
-Eden pulled his coat tight. A cadet who reported a warm hole at midnight would be asked what he was doing out of his tent, so he meant to see it first. They went down the side path behind the store tents.
+"The sentries count slowly. I was waiting for the watch to change."
 
-The snow had frozen hard. It broke under his boots with a small sound.
+"No one heard that," said Vesk. He sounded amused.
 
-Eden stopped. Vesk did not.
+"You always say that."
 
-"Nobody heard that," Vesk said.
+"And you are still alive. So I say it again." A pause, dry and brief, like a page turned by a bored reader. "Get up. The mouth is close."
 
-"You always say that," Eden said.
-
-"And you are still alive."
-
-That was not the same thing.
+Eden got up.
 
 * * *
 
-The Wall rose above them like a black cliff. It was far bigger up close than it looked from the yard.
+He had been careful during the day.
 
-From here the camp behind them felt small. The south wind came off the stone and cut through Eden's coat.
+That was the arrangement. He slept in the camp under Lysette's eyes, and he worked the lower trench under Dace's eye, and he ate his bread and drank his tea at the long bench where she could see him from the stove. He did not say much. He did not look at her for longer than it took to say good morning. He had learned, over the past week, that she could read a silence the way she read a register, and that she had been reading his for days and that the one thing she could not bear was a thing that had been hidden from her on purpose.
 
-Vesk led him to the place he had found alone on his own rounds. A drain line. A crack in the old stone. A patch of ground that had been wrong for days.
+So at night he went out, and he did not tell her.
 
-Eden knelt. The snow near the crack was thin. The earth under it was dark and wet.
+It was not a good arrangement. He knew that. He knew also that a lie of silence is still a lie, and that Lysette would count it. But it was the only one he had.
 
-He took off one glove and held his hand above the ground. Warm.
+He went down the slope under the Wall with his boots wrapped in strips of old cloth to muffle the sound, and his rifle slung across his back, and a folded map in his coat that Dace had given him on the first morning. The map showed the south road in faint blue ink, and the Mawgate as a gray square cut into the hill. The square was closer than the ink. Eden had measured it on three nights now, step by step, and each time the distance had been shorter.
 
-Not sun warm. Not fire warm. Warm like breath.
+Vesk walked beside him, or seemed to. Eden could not see him clearly. He could only see the shape of a tall figure at the edge of his sight, as though someone were walking in the shadow of a wall that had no light on the other side.
 
-Vesk crouched beside him. "The mouth is close," Vesk said.
+"Mawgates are warm," Vesk said.
+
+"I know," said Eden.
+
+"Good. Then you can be scared on time."
+
+* * *
+
+The mouth of the tunnel was under the lowest hut of the camp, where the old drain ran into the hill.
+
+Eden found it on the second night. He had been looking for it the way Dace had taught him to look for anything on the Wall: from the outside in, counting the things that did not belong. The clay under the hut was dry and cracked. The stones were stacked in a neat square around a hole that had been filled with rubble and then emptied again by hands that knew what they were doing.
+
+Vesk crouched beside him. Eden could feel him there, the way a man feels the warmth of a stove at his back.
+
+"The mouth is close," said Vesk.
 
 "How close?" Eden asked.
 
 "Close enough to be rude."
 
-Eden looked at him. Vesk pointed with two fingers. "There."
+Eden looked at him. Vesk pointed with two fingers, long and pale in the dark. "There."
 
-The crack widened under a broken stone lip. A narrow tunnel went down.
-
-The air coming out of it smelled old. Stone. Wet iron. Something rotten under it.
+The rubble had been shoved aside at the far end of the hole. Behind it, a black gap ran down into the hill at a slant, wide enough for a man to crawl and too narrow for two men to walk together. Warm air came up out of it. It smelled of iron, and oil, and something sweet and rotten under both.
 
 Eden pulled his glove back on. "We go in," he said.
 
-"Of course we do," Vesk said. "I was hoping for sleep."
-
-He went first.
+"Of course we do," said Vesk. "I was hoping for sleep."
 
 * * *
 
-The tunnel was tight. Eden had to turn his shoulders sideways. The stone scraped his coat.
+The tunnel was gray.
 
-The dark got thick fast. Vesk's lamp stayed covered. Only a thin line of light came through the cloth.
+It was not dark. Eden had expected dark, and dark would have been easier to bear. Instead the walls glowed faintly, a flat pale color like the inside of an old shell, and every stone in them seemed to hold a little light and give it back. He could see his own breath. He could see his boots, and the wrappings on them, and the faint gray grit of the stone on their toes.
 
-It was enough. The tunnel floor sloped down.
+He could not see any lamps. He could not see the far end either. He could not see the far end.
 
-The walls were smooth in some places and broken in others. Old work.
+He moved forward on his hands and knees. The stone was warm under his palms, almost too warm to bear. Somewhere deep ahead, water dripped, slow and steady, like a clock that had been broken and forgotten and was still counting.
 
-Not old like ruins. Old like something had used it many times.
+At the first bend, he stopped.
 
-Eden touched the wall. Warm. He pulled his hand back.
+On the floor of the tunnel, half buried in the gray grit, lay a brass button. It was small and round and tarnished at the edges. Someone had polished the face of it once, and the crest on it was still just readable: a bird with its wings half open above a bar of stripes. It was the crest of a school coat.
 
-"Mawgates are warm," Vesk said.
+Eden picked it up. It was warm too.
 
-"I know," Eden said.
-
-"Good. Then you can be scared on time."
-
-They went deeper. The tunnel bent left. Then right. Then down again.
-
-Eden counted his steps. At thirty, the camp noise was gone. At sixty, there was only his breath and Vesk's soft steps. At ninety, the tunnel opened into a low room.
-
-Vesk lifted the lamp cloth a little. The light touched gray stone, gray dirt, and a line of old ward plates along the wall.
-
-Some were cracked. One had been pulled loose and set back badly.
-
-Eden crouched by it. A hood of thin metal lay beside the plate. A seal hood.
-
-He picked it up. The inside was packed with dark wax.
-
-"Supply Corps store," Vesk said.
-
-"How do you know?" Eden asked.
-
-"I read labels when I steal things."
-
-Eden looked at him. Vesk shrugged.
-
-"It came from a store. The kind with neat stamps."
-
-The contract groundskeeper kept that store.
-
-Eden did not say the name. He did not need to.
-
-He put the hood down carefully.
-
-The oil for the camp lamps came through the same kind of store. So did the seal hoods. All of it passed through the contract groundskeeper's hands.
-
-Eden looked at the hood again. The camp had trusted that man. The tunnel had his supplies in its teeth.
-
-* * *
-
-They found the first watch mark near the ward plates.
-
-A soldier had scratched a line in the stone long ago. It was old and shallow. No fresh marks. No fresh rope. No guard.
-
-The Wall Army had not been here. Eden looked at the tunnel mouth behind them.
-
-If Hushborn came up this way, the camp would wake too late. He stood.
-
-"We report it," he said.
-
-Vesk tilted his head.
-
-"Now?"
-
-"At first light," Eden said. "To the Wall Army post."
-
-"Good," Vesk said. "I like when you choose the boring right thing."
-
-"It is not boring."
-
-"It is a little boring."
-
-Eden turned back to the tunnel.
-
-"One more pass," he said.
-
-Vesk made a sound through his teeth.
-
-"Of course."
-
-* * *
-
-At first light Eden went to the Wall Army post.
-
-The post sat in a low stone room by the north stairs. A kettle hissed on a mana plate. Two soldiers sat at a table with tin cups.
-
-One of them looked up. "Cadet?" he said.
-
-Eden stood straight.
-
-"I found a tunnel mouth under the camp," he said. "Warm air. Gray room. Ward plates. Loose seal hood."
-
-The soldier put his cup down. "Under this camp?"
-
-"Yes," Eden said.
-
-The second soldier stood. He was older, with a scar on his chin.
-
-"Show me on the map," he said. Eden pointed.
-
-The older soldier studied the spot. Then he swore under his breath.
-
-"That's inside our line."
-
-"Yes," Eden said.
-
-The older soldier grabbed his coat.
-
-"I'll take a watch down there now," he said. "Two men. Day and night."
-
-He looked at Eden. "You did right to come at once."
-
-Eden nodded. He did not say he had gone in twice. He did not say he was going back.
-
-"Keep your squad away from that drain line," the soldier said.
-
-"Yes," Eden said.
-
-He left before the man could ask more questions. Outside, the cold hit his face.
-
-The camp was waking up. Cadets carried water buckets. A cook shouted at a boy for dropping bread. Normal sounds.
-
-Eden stood in the snow and listened. Under those sounds was stone. Under the stone was warm air.
-
-He went back to his tent.
-
-* * *
-
-The second night was worse. Wednesday night.
-
-Eden slept through the day in broken pieces. Lysette's shadow crossed his tent twice.
-
-Once to count heads. Once to stop and stand there.
-
-Eden kept his eyes shut. He breathed slow. He made his face empty.
-
-The tent flap moved. "You're drooling," Lysette said.
-
-Eden opened one eye. Lysette stood outside the flap with her board.
-
-"I am asleep," he said.
-
-"You are bad at it."
-
-She looked at him for one more second. Then she walked away. Eden shut his eye again.
-
-His heart was beating too fast. He waited for night.
-
-* * *
-
-That night the tunnel felt warmer. Vesk noticed it too.
-
-He stopped at the bend and lifted his nose. "Bad warm," he said.
-
-The gray room was the same. The ward plates were the same. The loose hood was still there.
-
-But the floor had a new mark. Eden crouched.
-
-A dark smear ran across the stone. He touched it with the tip of his knife.
-
-The smear clung to the blade. Thick. Black-gray. Husk blood.
-
-Eden wiped the knife on the stone. The stone hissed. A thin line of smoke rose up.
-
-He jerked his hand back. Vesk whistled low.
-
-"Unsealed cuff," he said. Eden looked at his sleeve.
-
-The edge of his cuff had brushed the smear. The cloth was already darkening.
-
-He rubbed it with snow from his boot. It helped a little. The cloth still looked wrong.
-
-"Do not tell Lysette," Vesk said.
-
-"Tell her what?" Eden said. "That I went into a warm tunnel under the camp at night?"
-
-"Yes," Vesk said. "Say it like that. She will love it."
-
-Eden gave him a look. They moved on.
-
-* * *
-
-The deeper tunnel was lower. Eden had to bend his head. His shoulders scraped both sides.
-
-The lamp cloth made the light jump. Gray dirt sat in the cracks.
-
-Not ash. Gray dust.
-
-Eden kept his hand near the wall and counted steps again. Then the strange thing happened.
-
-It was small. It lasted one heartbeat.
-
-His reading went blank. Not dark. Not pain. Just blank.
-
-As if someone had looked away. Eden stopped.
-
-He put his hand to the stone. The stone was there. The tunnel was there. Vesk was there.
-
-"What?" Vesk asked. Eden waited.
-
-The blank feeling was gone. "Nothing," he said.
-
-Vesk watched him. In the thin light his eyes caught the lamp and threw it back.
-
-"That was not nothing," Vesk said. Eden did not answer. He went on.
-
-* * *
-
-He saw the button on the third night.
-
-Thursday night.
-
-The camp above them was louder.
-
-A truck rolled in late.
-
-Someone shouted about water barrels.
-
-The sound came through the stone in dull bumps.
-
-Eden and Vesk were past the gray room now.
-
-The tunnel split in two.
-
-The left side went down into black water.
-
-The right side went on.
-
-Warm air came from the right.
-
-They took the right.
-
-Eden's boot hit something small.
-
-It rang once.
-
-A soft metal sound.
-
-He froze.
-
-Vesk lifted the lamp.
-
-"Pick it up," Vesk said.
-
-Eden crouched and brushed gray dirt away.
-
-A brass button lay in the gray dirt.
-
-It was bent.
-
-The back was scratched.
-
-A school crest sat on the front.
-
-Hallowcrest.
-
-Eden turned it in his fingers.
-
-He had seen this kind on Year 5 coats.
-
-The older coats.
-
-The ones with heavier buttons.
-
-Piers Lund's year.
-
-His chest went tight.
-
-He made his face stay still.
-
-"Year 5," Vesk said.
+"Year 5," said Vesk, from somewhere behind him.
 
 "Maybe," Eden said.
 
-Vesk looked at the button.
-
-Then at Eden.
-
-"You are doing the thing," Vesk said.
+"You are doing the thing," said Vesk.
 
 "What thing?"
 
 "The thing where you say maybe and mean yes."
 
-Eden closed his hand around the button.
+"It could be anyone," said Eden.
 
-"It could be anyone," he said.
+"It could," said Vesk. "It could be a small boy with a big coat, or a young one with a lost button, or a dead one who is very tidy. Which do you think?"
 
-"It could," Vesk said.
+Eden looked at the button for a while. He put it in his inside pocket, next to the card with the pencil hour on the back, and he did not answer.
 
-He did not sound convinced.
+"Small," said Vesk, quietly.
 
-* * *
-
-The print was farther in.
-
-A school-shoe print.
-
-Not a boot.
-
-A flat sole with a worn heel.
-
-It sat in a patch of damp gray dirt near the wall.
-
-The toes pointed deeper into the tunnel.
-
-Eden stared at it.
-
-He did not touch it.
-
-Vesk crouched beside him.
-
-"Small," Vesk said.
-
-"Or young," Eden said.
+"Or young," said Eden.
 
 "Or both."
 
-The tunnel breathed warm air over the print.
+* * *
 
-In and out.
+The shoe print was on the second bend.
 
-Slow.
-
-Like a sleeping animal.
-
-Eden felt the skin on his neck rise.
-
-A Mawgate was not just a hole.
-
-It was alive.
-
-And something had walked here.
-
-He thought of the missing groundskeeper's boots.
-
-He thought of the brass button in his hand.
-
-He thought of Piers Lund.
-
-A school-shoe print was not proof.
-
-A button was not proof.
-
-Warm air was not proof.
-
-But the tunnel did not care about proof.
-
-It went deeper.
+It was clear and sharp, pressed into the gray grit by a boot with a worn heel and a cut across the sole. It was a school shoe. Eden knew the shape of it. He had seen a hundred like it on the stairs of the east wing, and he knew that the cut was the kind that was made by a sharp edge on the stair rail at the bottom of the lower landing.
 
 The print went deeper.
 
-"Do we follow?" Vesk asked.
+Eden followed it.
 
-Eden looked into the dark.
+The air changed as he went. It grew thicker and hotter, and the smell of oil became stronger, and then something else. Something that made his throat tighten and his eyes water. Vesk said nothing for a while.
 
-His cuff was still stained.
+At the third bend, the print stopped.
 
-His lamp was low.
+Beside it, in the grit, lay a cuff. It was a boy's cuff, from a shirt that had once been white, and it was torn at the edge and stained a dark rust color that was not yet quite dry. Eden picked it up very carefully, by the corner.
 
-The camp above them was full of sleeping people.
+"Unsealed cuff," said Vesk, beside his shoulder.
 
-"No," he said.
+Eden looked at his sleeve. The cuff on his own shirt was clean. He had put on a fresh one that morning, in the hut, while Lysette was still asleep on the other side of the curtain.
 
-Vesk blinked.
+"Husk blood," Vesk said, in the same quiet voice. "It rots anything it touches that is not sealed. You will find the stain goes all the way through in a day. It makes the wool fall apart."
 
-"No?"
+"Whose blood?"
 
-"Not tonight," Eden said. "We report the mouth. We get a watch. Then we come back."
+"Not a Husk's, I think," said Vesk. "Not yet."
 
-Vesk gave a small nod.
+Eden put the cuff in his pocket with the button.
 
-"Look at you," he said. "Learning."
+* * *
 
-Eden stood up.
+He went on for another hour, and then for part of another, measuring each bend with his feet and each turn with the map in his head. He did not find the end of the tunnel. He found a seal hood, lying in a niche in the wall, the old kind with a leather strap and a brass buckle.
 
-His knees ached from crouching.
-His cuff was still stained dark.
+Its stamp was the same as the stamp on the oil cans in the Supply Corps store, which he had seen on the first morning when the groundskeeper had hummed out of tune. He found a Wall Army ward plate, cracked down the middle, stacked neatly against the stone as if somebody had meant to come back for it. He found a second set of boot prints, large and deep, that went down the tunnel and did not come back up.
 
-He took one last look at the print.
+At last, when his breath had gone thin and the warmth had begun to make him dizzy, he stopped and sat back on his heels.
 
-It pointed into the dark.
+"That is enough," he said aloud.
 
-On the way out they passed the gray room again.
+"It is never enough," said Vesk. "But it is enough for tonight."
 
-The Wall Army watch had left a fresh rope by the plates.
-Two boot marks crossed the gray dirt.
-Soldiers had been here.
+For one heartbeat, Eden's head went blank.
 
-Good.
+It was the strangest feeling he had ever known. It was not fear. It was not pain. It was as if someone very large and very far away had turned their head to look at something else, and for a moment the whole tunnel lost its edges, and the drip of the water went silent, and he could not remember what he had been looking for.
 
-But the rope stopped at the room.
+Then it came back, all at once, and he gasped and nearly fell.
 
-The deeper split was still open.
+"What?" Vesk asked, sharply, for the first time in a long while.
 
-The warm air still came up from the right.
+Eden did not answer. He was looking at the wall, where the gray stone glowed faintly in the dark, and he thought he saw, very far down the tunnel, a single pale shape standing still. It was too far to be anything at all.
 
-Vesk saw him looking.
+"Nothing," he said.
 
-"That is not our problem tonight," Vesk said.
+"That was not nothing," said Vesk. But he did not press it. He only said, very quietly, "Go back now. Go out the way you came. Do not look at the stone on the way."
 
-"It is," Eden said.
+* * *
 
-"Yes," Vesk said. "But not tonight."
+He reported it at first light.
 
-They climbed back into the snow.
+He did it properly. He walked to the Wall Army post at the foot of the south stair in his clean shirt, with the button and the cuff and the seal hood in a canvas bag at his hip, and he stood in front of the duty sergeant and said it plainly, the way Dace had taught them all to speak.
 
-The camp was quiet above them.
-The stars were hard and white.
+"I found a tunnel mouth under the camp," he said. "Warm air. Gray room. Ward plates. Loose seal hood."
 
-Eden put the brass button in his pocket.
+The sergeant put his cup down. "Under this camp?"
 
-A school button.
-A school-shoe print.
-A warm tunnel.
+"Yes," said Eden.
 
-He did not know if Piers Lund was below.
+The sergeant looked at the map he was handed, and his thumb went to the square on the hill, and stopped there.
 
-He knew someone was.
+"That's inside our line," he said.
 
-And the tunnel was warm.
+"Yes."
+
+"I'll take a watch down there now. Two men. Day and night." He looked up sharply. "You did right to come at once, cadet."
+
+"Thank you, Sergeant."
+
+"Keep your squad away from that drain line," the sergeant said. "Do you hear me? Not a boy goes near it. Not one."
+
+"Yes," said Eden.
+
+He turned to go. At the door he hesitated, and then he looked back, and the sergeant was already bent over the map again, with his finger on the gray square and his lips moving, counting something under his breath.
+
+Eden went out into the cold. The sun was coming up over the south road, and the frost on the fields was turning pink. A crow lifted off the wall and flew low across the camp, its shadow sliding over the huts like a dark sheet. He did not look toward the camp. He knew that Lysette would be at the stove, with her register open, and that she would have seen him leave, and that she would be waiting to ask him where he had been.
+
+He had decided, somewhere in the gray tunnel, that he would tell her the truth. He did not know yet which part.
+
+Behind him, the voice in his head gave a short dry laugh, and then was gone.
+

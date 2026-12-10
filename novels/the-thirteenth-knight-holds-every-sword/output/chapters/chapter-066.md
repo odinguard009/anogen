@@ -1,126 +1,56 @@
-# Chapter 66: Clean Win
+# Chapter 66: Mischief
 
-Eden caught Valerius's wooden sword on the flat of his own and shoved it aside.
+The morning had started with a form. It was a cold morning, and the cadets' breath hung in the air outside the hall like little clouds. Lysette had stood at the foot of the stairs at seven, with the semifinal sheet in one hand and her pen in the other, and had made each of them sign it before they could have breakfast. Eden had signed. Rowan had signed with a flourish that tore the paper. Felix had signed and then asked what he had agreed to, and she had told him, and he had signed again, more slowly.
 
-The force ran up his arms. On Sunday morning, 21 March PR 113, the Hallowcrest senior ring was already roaring, and the semifinal had not slowed enough for Eden to think. Valerius came in again at once, boots quick on the chalked dirt, blade moving with clean anger.
+"Who gave you the list?" Eden had asked her, quietly, when the others had gone ahead.
 
-Wood hit wood, again and again.
+"The office," said Lysette. "And the clerk who likes to be asked twice."
 
-Eden gave a half step. Not enough to look weak. Just enough to make the prince work.
+She had not looked at him when she said it. She had looked at the sheet, and the names on it, and the small pencil mark she had made beside his own.
 
-On the rope line, Felix stood with a paper twist in his hand. He tipped one sugared almond into his mouth, chewed, and stared at the ring like the almond had betrayed him.
+"That was my last copper," Felix said to no one.
 
-"That was my last copper," he said to no one.
-
-Seraphine sat beside him on the bench, elbows on her knees, eyes not on the swords.
-
-She was watching the two judges.
-
-The judges sat at the north table with their score slates and their stiff judge hats. One judge was thin and old. The other was red-faced and kept smoothing his hat brim as if the hat had offended him.
-
-Seraphine's fingers moved once.
-
-**[Mischief]**, she had called it before, a little swap trick for moving small things when no one was looking.
-
-It was small. A slip of space. A wrong place made right for the wrong reason.
-
-The thin judge's hat vanished.
-
-The red-faced judge's hat vanished.
-
-They appeared on the opposite heads.
-
-The red-faced judge reached up, felt the thin hat sitting too high on his brow, and froze. The older man's borrowed hat slid down over his ears.
-
-Felix choked on a sugared almond.
-
-Seraphine's face stayed innocent.
-
-The red-faced judge looked at his colleague. The older man looked back. Both touched their borrowed hats at the same time.
-
-The crowd nearest the table began to laugh.
+He sat on the upper step of the north stands, with his breath still tight in his chest, the wind had come round to the north, and it carried the smell of coal smoke down from the chimneys. He sat with his coat collar up and his eyes on the ring, and he did not look at the coin in his hand. He turned it over once, very slowly, the way a man turns a bad card.
 
 "Eyes front," Eden told himself.
 
-Valerius's sword came for his ribs.
+The semifinal bracket had begun at noon on Sunday, and the whole school had come to watch. The day was cold and bright, with a thin sun that did little to warm the benches. The benches were crowded from the rope to the rafters. Rowan had lost in the second round, which he took with great good humour once he had recovered his breath to a girl from the river houses who had hit him on the wrist with a sort of polite despair, and now he sat in the front row beside Clara, scowling at the ring and eating an apple with great vigor.
 
-Eden turned it away.
+Seraphine sat on the other side of Eden with a clipboard in her lap and a stack of cards under her thumb. Her pencil had left smudges on the cards, and she had not noticed. She had been looking at the judges' table for an hour.
 
-Valerius pressed harder. The prince was good today. Not angry in the wild way. Focused. Every cut had a place. Every step closed room.
-
-Eden blocked a high strike, then a low one, then let the third scrape past his shoulder close enough to sell the danger. The scrape pulled at his shirt and left the skin hot.
-
-He could have taken Valerius's wrist. He saw the line. He saw the opening. He let it pass.
-
-Valerius drove him back toward the chalk line, pressing with short hard cuts that gave Eden no room to turn the fight. The crowd rose with the movement, voices climbing every time Eden's boots slid.
-
-"Prince! Prince!"
-
-Felix ate another sugared almond like it had personally wronged him.
-
-Seraphine leaned forward.
-
-The judge hats had been funny.
-
-But the score slate beside the red-faced judge had moved too.
-
-It sat now in front of the thin judge.
-
-The older man looked down at it, confused.
-
-Seraphine's smile faded a little.
-
-She had reached for hats.
-
-She had moved more.
-
-Valerius shifted his weight as if to cut left, then snapped the blade right and slammed into Eden's guard hard enough to rattle his teeth.
-
-The judge lifted a hand, not to end the match, but to warn the crowd back from the rope.
-
-A whistle blew somewhere behind the stands.
-
-"Hold!" a marshal called. "Rope! Hold the rope!"
-
-The crowd had surged too far. Boys pushed. A bench scraped. The rope line bowed inward.
-
-The judge pointed with his slate at the marshals. "Clear that side before someone gets trampled."
-
-Valerius lowered his sword, annoyed.
-
-Eden stepped back, breathing hard.
-
-The whole ring paused on the edge of the next exchange.
+"They are going to be so confused," she said, to herself.
 
 * * *
 
-The marshals pushed the crowd back from the rope.
+The semifinal was Valerius against a second-year from Marrowen, and it did not last long. The second-year was taller than the prince and twice as nervous, and everyone in the stands knew it. The prince came out in a clean white shirt and went through his opponent with a quick, clean series of blows, each one placed exactly where it was needed. The crowd roared on every touch. He did not look up at the stands. He did not need to.
 
-It took longer than it should have. It always did when people wanted to be close to a prince and a mistake.
+"Prince! Prince!" someone shouted from the far side of the rope.
 
-Eden stood at the chalk line and kept his sword low. Valerius stayed in place too, still as a drawn line. Neither of them sat. Sitting would have looked like rest.
+"Hold!" a marshal called. "Rope! Hold the rope!"
 
-Felix came to the rope and held out the paper twist.
+The judge pointed with his slate at the marshals. "Clear that side before someone gets trampled." The marshal nearest the rope nodded and began to push the cadets back.
 
-"Sugared almond?" he said.
+Felix whistled, long and admiring. He had clearly been waiting all week to use the word admiring in a sentence. "Boring and terrible," he said. "He is so good at it."
 
-Eden looked at him.
+Eden said nothing. He was watching Seraphine's hands on the cards. The cards were thin and well used, and the corners had been bent back and forth until they were soft.
 
-Felix shook the twist. Two sugared almonds rattled inside.
+* * *
+
+She had been practicing the **[Mischief]** for a week.
+
+It was not a real thing. Eden knew that, because he had asked Vesk about it the night before, and Vesk had said *Mischief* in the voice of a man who was enjoying a joke he was not going to explain. It was a trick of hands and attention, and of small things moved very quickly: a card switched under a sleeve, a slate shifted an inch on a table, a hat exchanged between two men who were looking the other way.
+
+"Sugared almond?" Felix said, holding out a paper bag without looking at him.
 
 "You lost the bet," Eden said.
 
 "I know," Felix said. "That is why I am eating them."
 
-He put one in his own mouth and held the twist there anyway.
+Felix popped another almond in his mouth and crunched it with an air of deep sorrow.
 
-Seraphine slipped in beside him. Her eyes kept flicking to the judges' table.
+Seraphine leaned across Eden toward the judges' table. Her hand moved very quickly. A slate lifted, turned, and came down again an inch from where it had been. Nobody at the table noticed. Then the judge reached for his pen, and the pen was in the wrong place, and he frowned, very slightly, and looked at the slate instead.
 
-The thin judge was still wearing the wrong hat. The red-faced judge was still holding the wrong slate. They were trying to sort themselves out without admitting it had happened.
-
-Seraphine leaned close to Eden.
-
-"I only meant the hats," she said.
+"I only meant the hats," said Seraphine, pleased.
 
 Eden wiped sweat from his wrist. "You moved the slate."
 
@@ -128,310 +58,99 @@ Eden wiped sweat from his wrist. "You moved the slate."
 
 "Can you move it back?"
 
-Seraphine looked at the table.
-
-The marshals were still shouting. The judges were distracted. The crowd was loud.
-
 "It would be easy," she said.
 
-That was the problem.
-
-Eden watched the table.
-
-If the wrong slate stayed, the thin judge might call the next point from the wrong sheet. He might look foolish. The red-faced judge might blame him. It would be a mess, but a small one.
-
-If Seraphine reached again, in front of this many people, and someone saw the wrong thing move the wrong way...
-
-The hats had looked like a prank.
-
-The slate would look like cheating.
-
-And the crowd already wanted a story.
-
-Thirteenth did it.
-
-He could hear it before anyone said it.
-
-Eden kept his voice low.
-
-"Leave it," he said.
+"Leave it," said Eden.
 
 Seraphine frowned. "They'll be confused."
 
 "Confused is better than caught."
 
+
+
+Vesk was there too, by the side wall, lounging against the stone as if he had been asleep for an hour. He had not spoken since the start of the match, which was, Felix had said, the most alarming thing he had ever seen him do.
+
+"Who is on the roof?" Eden asked him, under the noise.
+
+Vesk shrugged, and the shape of him seemed to shift a little against the wall, the side wall was cold and damp, and a pigeon walked along the coping above him as if it owned the arena. Vesk's shape seemed to shift as if the stone had moved behind him. "He is not the one you should worry about," he said. "He is only the one you can see."
+
+"That is not an answer," said Eden.
+
+"It is the one I have," said Vesk, and smiled in the way that made Felix look away.
+
+Vesk opened one eye. It was a slow, lazy movement, the way a cat opens an eye in a warm window. "Someone who wants to be seen," he said. "That is the first mistake. The second is that he has brought a long gun to a short arena."
 Felix looked between them. "Caught doing what?"
 
 "Nothing," Eden and Seraphine said at the same time.
 
-Felix narrowed his eyes.
+The crowd in the north stands had grown thicker by the time the semifinal was over, and Eden could see the faces up in the rows, bright and hungry, all of them turned toward the prince. A few of them were looking at the chimney stacks on the roof, and some were looking at each other. Nobody was looking at the ring with any real attention. Even the marshals had begun to glance up at the roofline, one after another, and then look quickly away. The mood had changed, quietly, the way a room changes when someone at the back has begun to whisper.
 
-Then he ate another sugared almond. "I hate when you both do that."
+Felix ate another sugared almond, very slowly. "I hate when you both do that." He looked down at the empty bag. "I paid my bet." He ate one more. "I am eating my feelings."
 
-The red-faced judge finally snatched his hat back. The older man grabbed the slate. They muttered at each other, red in the face, trying to recover their dignity.
+* * *
 
-No one looked at Seraphine.
+Valerius won the semifinal in less than ten minutes, The crowd had not expected him to win so quickly, and for a moment the noise seemed to catch in its throat. Valerius won with a touch to the chest and a second touch to the shoulder. "Point. Match. Valerius." The judge called it before the other boy had even finished his breath. The crowd gave him a cheer that rolled round the arena like a wave.
 
-No one looked at Eden.
-
-The mess stayed small.
-
-Seraphine let out a breath.
+Seraphine clapped politely. Then she looked at Eden, and her face was careful.
 
 "That was close," she said.
 
-Eden nodded.
+"It was not close," said Eden.
 
-He watched her hands settle in her lap.
+"Not for him," she said, quietly. "For the judges. You can feel it when they are about to choose wrong."
 
-The trick had looked harmless when it was hats.
+Eden looked at the judges' table. The ink was still wet on the page, and somebody had spilled a drop of tea across the corner of it. The slate had come back an inch, and the judge who had been confused was now writing very firmly on the sheet in front of him.
 
-It had not been harmless.
-
-That was the part she needed to understand.
-
-"Do not do it in a crowd again," he said.
-
-Seraphine's mouth opened, then closed.
-
-She looked at the judges, then at the ring, then at Eden.
+"Do not do it in a crowd again," Eden said.
 
 "All right," she said.
 
-It was not a joke.
+She put her clipboard down on the bench and tapped it once.
 
-That made it easier to trust.
+She had been practising in the dormitory corridor for three nights, Felix said, with a pack of cards and a bowl of buttons, and once she had made a whole row of cadets forget which of them had been sitting on the end of the bench. The housemaster had not been pleased. Seraphine had not been sorry at all. "Still worth a copper," she said.
 
-Felix offered the paper twist again.
+"You did not pay the copper," said Felix, from behind a bag of almonds.
 
-Seraphine took one sugared almond this time.
-
-She bit it in half.
-
-"Still worth a copper," she said.
-
-"You did not pay the copper," Felix said.
-
-"I paid attention," she said.
+"I paid attention," said Seraphine.
 
 Felix stared at her. "That is not money."
 
-"It is for me," Seraphine said.
-
-Eden looked at them for a moment.
-
-The noise of the yard came back around the little space they made. Shouting, boots, rope, heat. For one breath it felt almost normal.
-
-Felix held out the twist to Eden one more time.
-
-Eden took one sugared almond.
-
-It was too sweet.
-
-He ate it anyway.
-
-"Back," the marshal called.
-
-The rope line was set.
-
-The crowd settled.
-
-The judges lifted their hands.
-
-Valerius looked across the ring at Eden.
-
-Eden lifted his sword.
+"It is for me," said Seraphine. She picked up her pencil and wrote something very small in the margin of the sheet.
 
 * * *
 
-The bell rang.
+The second semifinal was not until the afternoon. The benches cleared for lunch, and the crowd filtered out through the north doors into the yard, and for a while Eden stood by the rope and watched the people go.
 
-Valerius came in fast.
+Felix came up beside him, munching. He had a bag of almonds tucked under one arm, and he was holding it like a baby. "Only the hats?" he asked.
 
-He had used the pause well. His breathing was steady again. His eyes were clear. Whatever annoyance he had felt at the delay was gone now, turned into something cleaner.
+"No," said Eden. "Not only the hats."
 
-He tested Eden's guard with two quick strikes.
+He did not explain. He was watching the roofs across the yard, where the slate rose in a steep line above the north stands and the old chimney stacks stood up against the sky. A figure had moved there, a thin shape against the gray, and then it had gone.
 
-Eden blocked both.
-
-Valerius cut low.
-
-Eden caught it.
-
-Valerius shifted and struck high.
-
-Eden gave ground.
-
-The crowd noise rose and fell with each exchange.
-
-Eden could feel the line where he would usually go.
-
-He could step in. He could take the prince's wrist on the next overreach. He could turn the match.
-
-The choice sat there, bright and easy.
-
-Win, and the crowd would roar. Win, and Kell would watch harder. Win, and the wrong people would remember.
-
-Eden let the opening close.
-
-Valerius saw the hesitation and took it for weakness. He pressed in with a hard strike to the shoulder, a fast cut to the side, and a thrust that drove Eden back one step, then another.
-
-Eden parried the shoulder strike. He turned the side cut. He knocked the thrust away by inches. It looked close. It looked like effort.
-
-It was effort. Just not the kind anyone could see.
-
-Valerius came again, breathing through his teeth now, determined to make the win clean. Eden gave him the clean version. He guarded the head. He guarded the ribs. He left the shoulder late by a hair.
-
-Valerius took it.
-
-The wooden sword hit.
-
-Eden let the impact move him.
-
-Valerius showed the same left cut. Eden read it, moved to answer, and Valerius snapped the point right instead. The wooden sword struck Eden's shoulder.
-
-Clean and hard enough.
-
-The judge lifted his hand.
-
-"Point. Match. Valerius."
-
-The cheer hit the ring like rain.
-
-Valerius lowered his sword. He was breathing hard. Sweat darkened his collar. He looked at Eden for one long moment.
-
-Not gloating.
-
-Checking.
-
-Eden bowed his head.
-
-Valerius gave the smallest nod back and turned to the crowd.
-
-Eden stepped off the rope.
-
-His shoulder hurt.
-
-His cover held.
-
-* * *
-
-Felix met him with the paper twist.
-
-"You lost," Felix said.
-
-"Yes."
-
-Felix looked down at the sugared almonds. "I paid my bet."
-
-"I see that."
-
-Felix ate one more. "I am eating my feelings."
-
-Seraphine came up beside them. Her eyes went back to the judges' table.
-
-The thin judge was still holding the wrong hat. The red-faced judge was still reading from the wrong slate.
-
-Seraphine said nothing.
-
-Eden followed her look.
-
-"Only the hats?" he asked.
-
-Seraphine's voice was quiet.
-
-"No," she said. "Not only the hats."
-
-That was all.
-
-It was enough.
-
-* * *
-
-They left the ring by the side path, away from the loudest part of the crowd.
-
-The yard had thinned into pockets of noise. Boys arguing over scores. A girl crying because her brother lost. A master shouting for someone to return a borrowed helmet.
-
-Eden rolled his sore shoulder and looked up.
-
-The school roofs stood above the yard in gray lines and chimney smoke.
-
-A figure lay flat near the east roofline.
-
-Still.
-
-Too still.
-
-A long gun rested along the figure's arms, aimed down toward the moving crowd.
-
-Eden stopped.
+"Back," the marshal called from the far end, and the crowd began to turn toward the ring again.
 
 Felix bumped into him. "Why are we stopping?"
 
-Eden did not point.
+"Do not look fast," Eden said.
 
-He kept his voice low.
-
-"Do not look fast," he said.
-
-Felix looked fast anyway.
-
-His face changed.
-
-Seraphine followed their eyes.
-
-The figure on the roof shifted the long gun by an inch.
-
-Not toward Eden.
-
-Toward the yard.
-
-Toward the place where the winners were walking.
-
-Seraphine's hand found Eden's sleeve.
-
-Her voice came out thin.
+Felix stopped in his tracks. He looked, very slowly, at the north roofline, and then at the ring, and then at Eden.
 
 "That's not a school guard."
 
-No.
+Eden did not answer at once. There was a long dark shape on the roof above the stands, low and flat against the stack, and something came out of it that was longer than any rifle the school had ever issued. It caught the lamplight for a moment, and the light ran along the barrel like water.
 
-It was not.
+"Do we shout?" Felix whispered.
 
-Felix's fingers tightened around the paper twist. The sugared almonds crackled inside it.
-
-"Do we shout?" he whispered.
-
-Eden thought of the crowd below the roof. He thought of the winners walking in a bright line. He thought of a shout turning heads up and making the roof the next place to look.
-
-"Not yet," he said.
+"Not yet," said Eden.
 
 "That's a bad answer," Felix whispered.
 
-"It's the only one I have," Eden said.
+"It's the only one I have," said Eden.
 
-They moved back behind a stone column. Eden kept his eyes on the roofline.
+Seraphine had come up on the other side of him, and her face had gone white under the paint of her cheeks. She swallowed. "If he fires from there, everyone will see the wrong thing first."
 
-The figure shifted once, slow and careful, then stilled again.
+"We find cover," Eden said quietly. "Then we find who he's aiming at."
 
-Seraphine swallowed. "If he fires from there, everyone will see the wrong thing first."
+Eden looked up at the roof once more, at the gray slope and the chimney stacks and the long dark shape that did not move now. He thought of the rifle in the lamplight, and of the way the barrel had caught the light and let it go, and of the man who held it, who was certainly not a school guard and certainly did not care whether anyone saw him. The long gun was still there, a thin dark line against the gray, and it had not moved at all. He counted the chimneys again, and then the windows below them.
 
-Eden knew what she meant.
-
-They would see panic. They would see the fall. They would see the nearest name.
-
-They would see the Thirteenth.
-
-The long gun did not fire.
-
-The figure lay there in the sun like a line waiting to be finished.
-
-Eden kept his voice low.
-
-"We find cover," he said. "Then we find who he's aiming at."
-
-Felix nodded too fast.
-
-Seraphine's hand left Eden's sleeve.
-
-None of them moved like they were running.
+Felix had already started to move, low and quick, toward the nearest pillar. His coat had slipped off one shoulder and he did not stop to fix it. Seraphine went after him without a word. She did not look back at the judges' table, and she did not need to. Eden stayed one breath longer by the north stands, counting the windows along the roofline, and then he followed them both into the shadow of the stone.

@@ -1,353 +1,153 @@
-# Chapter 38: Firelight
+# Chapter 38: Night Fire
 
-They built the fire in the lee of the wall where the wind broke.
+The fire was Rowan's idea, and it began badly.
 
-It took four tries. The wood was damp. The stones were cold. The kindling smoked and quit.
+Dace had made one rule about fires on the Wall, and he had made it on the first day. Fires were allowed in the yard, between the huts, when the lamp watch was changed and the wind was from the north. Never on the walkway. Never near the stores. Never without a bucket of sand beside them. He had said it flatly, the way he said everything, and Rowan had nodded very seriously and said he understood.
 
-Eden crouched with the flint and struck until his fingers hurt. Nothing.
+It was the first fire the squad had been allowed in a week.
 
-Felix fed in another strip of dry bark from his pocket. It smoked and died.
+The sky over the south road had gone the color of pewter by then, and the first stars were coming out above the Wall. The lamps on the crenels were lit, one after another, and their light lay in long yellow bars across the frozen yard. Eden could hear the watch changing somewhere along the walk, the slow tramp of boots and the murmur of names.
 
-"That bark was my friend," Felix said.
+He had found a pile of dry branches behind the barracks and a bundle of old newspapers in a crate by the stores, and he had carried them to the bare patch of ground between the huts with the air of a man who had once been a scout. The squad gathered round him in the cold. Clara came out with a blanket over her shoulders and her cane under one arm, and Felix came out with a face full of suspicion.
 
-"It was useless," Rowan said.
+"Watch this," said Rowan.
 
-"It was still my friend."
+He held up one hand. He made a small sign with his fingers, a curl and a flick, the kind of sign he had learned on the frontier from an old garrison cook. Nothing happened.
 
-Rowan knelt over it with the face of a man solving war.
+He tried again. Nothing.
 
-"Move," Felix said.
+"Oh, I know this one," said Rowan, and waggled his fingers harder. "It is a spark sign. Clara, watch the twig."
 
-"I have it."
+"I am watching the hat," said Clara.
 
-"You have smoke."
+Her hat was on the bench beside her, a red wool cap with a tassel. A small curl of smoke rose from the tassel and then a bright orange flicker ran up the wool, and Clara yelped, snatched the hat up, and beat it against her knee until the flame went out.
 
-Rowan made a hand sign over the sticks. It was not a real sign.
+"That was not the fire," said Felix.
 
-It was barely a gesture. A spark jumped anyway.
-
-The kindling caught. So did the brim of Clara's hat.
-
-Clara was sitting on the crate beside the fire, half asleep with her chin in her collar.
-
-The hat went up with a soft whoof. For one second no one moved.
-
-Then Clara yelped and slapped at her own head. Rowan lunged.
-
-Felix lunged. They knocked into each other and fell over the wood pile.
-
-Clara tore the hat off and threw it into the snow. It hissed.
-
-The fire crackled on, innocent. Clara stared at the hat.
-
-She stared at Rowan. Rowan held up both hands.
-
-"I fixed the fire," he said.
-
-Clara picked up the smoking hat by one edge.
-
-"My hat was not the fire."
-
-"But the fire is fixed," Rowan said.
-
-Clara pointed the burned hat at him.
-
-"Say one more word."
-
-Rowan opened his mouth. Felix grabbed his shoulder.
-
-"Don't," Felix said. "Die with dignity."
-
-Felix was already laughing. He tried to stop and made it worse.
-
-Eden bent over his knees. Rowan looked so offended.
-
-Clara looked so furious. The hat looked dead.
-
-It hit them all at once. Even Lysette laughed.
-
-Not much. A real sound, quick and surprised.
-
-They laughed until their ribs hurt and the cold came back in through the gaps.
-
-Clara put the dead hat on the stone anyway. It sat there like a warning.
+"No," said Rowan. "That was the hat."
 
 * * *
 
-After that the fire held. They sat around it on crates and stones.
+Eden had seen Rowan sign a dozen things that week. He had seen him draw light out of his palm on the cistern steps and fling it across the water. He had seen him sit with the orphan children of the south camp and make them laugh until they cried. Nothing Rowan did was ever small, and nothing he did was ever careless. He had a way of standing in a room that made the walls seem farther away. He had a laugh that could be heard across the yard, and he used it on the sergeants as freely as on the cadets. But fire was different, and Rowan knew it.
 
-Felix passed around a tin of bad nuts. Rowan burned his fingers on a cup and pretended he had not. Clara kept touching the ruined hat like it might forgive her.
+He sat back on his heels now, grinning, and looked at Clara's scorched tassel with real regret.
 
-Seraphine came late, stole two nuts, and sat with her boots too close to the flames.
+"I fixed the fire," he said.
 
-The wall above them was black. The sky above that was blacker.
+"My hat was not the fire," said Clara.
 
-The fire made a small circle of orange and left everything else to the dark.
+"But the fire is fixed," said Rowan. "Look. It is lit."
 
-Someone had brought a blanket. Someone else had brought bad tea. The tea tasted like boiled rope.
+It was. The newspapers had caught at last, and the branches had begun to crack and smoke, and a low yellow flame curled up between them and threw its light across the faces round it. Felix moved to the far side of the circle, away from the smoke, and sat down with his back to a crate.
 
-Felix drank it anyway.
+"Say one more word," he said.
 
-"This is terrible," he said.
+"Don't," said Felix. "Die with dignity."
 
-"Then stop drinking it," Seraphine said.
+* * *
+
+They drank the tea from the big iron pot that Okoru had carried out from the kitchen. It was thin and bitter and had been boiled three times, and it tasted of the pot.
+
+"This is terrible," Eden said, holding the cup up to the light.
+
+"Then stop drinking it," said Seraphine, who had come out late with her coat over her nightshirt and her hair tied in a rough knot.
 
 "No."
 
-She looked at him. He took another sip to prove his point.
+"Good." She dropped down beside him on the frozen ground, close enough that their shoulders touched, and took the cup out of his hand and drank from it herself. "It is terrible," she agreed.
 
-Rowan told a story about a cook in his old village who had burned soup.
+Felix, from his crate, looked at her eyebrows. They were a little shorter on the left side than the right.
 
-No one believed the soup could be burned. Rowan swore it could.
+"My eyebrows survived," Seraphine said, without turning her head.
 
-Clara said the soup sounded better than the nuts. The nuts were very bad.
-
-They ate them anyway. It was that kind of night.
-
-Cold enough to make anything warm feel earned. Clara rubbed her hands and held them out to the flames.
-
-"My eyebrows survived," she said.
-
-"Barely," Felix said.
-
-Rowan looked wounded.
+"Barely," said Felix.
 
 "I said I was sorry."
 
 "You set my hat on fire."
 
-"I also started the fire."
+"I also started the fire," she said.
 
 "That's the same crime."
 
-Clara threw a nut at him. Rowan caught it in his mouth by accident.
+"I hate you," she said, and leaned back on her elbows and looked up at the stars.
 
-He looked shocked by his own success. Clara stared.
-
-"I hate you," she said.
-
-Rowan grinned through the nut. Eden sat with his hands near the fire and let the heat sink into his fingers.
-
-His left hand took longer. It always did now.
-
-He turned it once, slowly, and said nothing. Lysette noticed.
-
-She looked at his hand for half a second. Then she looked back at the fire.
-
-The circle stayed easy for a little while longer. Jokes.
-
-Bad tea. Smoke in the eyes.
-
-For a little while they were just tired people around a fire. Not cadets.
-
-Not names on a board. Not the after part of bad things.
-
-Just there. Eden listened to the crack of wood and the low voices.
-
-For one small stretch of time, no one was bleeding and no one was lying.
-
-It was enough. For a while no one asked for more.
-
-Lysette Hollen sat across from Eden. She had her hands around her cup.
-
-The firelight moved over her face and made her eyes look older. She did not look at him.
-
-She looked at the fire. The wind pushed smoke sideways.
-
-Everyone shifted. No one left.
-
-Felix threw a twig into the fire. Seraphine warmed her hands.
-
-Rowan started to say something and stopped when he saw Lysette's face. Lysette looked at the fire, not at any of them.
-
-"Corentin," she said.
-
-The name changed the circle. Rowan stopped chewing.
-
-Felix went still. Even Seraphine's foot stopped moving.
-
-Lysette kept her eyes on the fire.
-
-"My brother," she said. "Corentin Hollen. Fourth year. Vigil."
-
-Eden knew the name. Everyone around the wall knew the name by now.
-
-Lysette said it anyway. Like facts had to be put down in order.
-
-Like if she got the order right, the rest might hold. She took one breath.
-
-Then another. The fire gave her something to look at while she did it.
-
-Eden kept still.
-
-If he moved, he was afraid the whole thing would turn toward him and he would have nowhere to put his face.
-
-"He went out on a south-road call," she said. "Three dead before he got there. One after. The report said gray-face work."
-
-No one spoke. The fire popped.
-
-Lysette's thumb moved once against the cup.
-
-"He was found near the marker stone," she said. "His blade was still in his hand. His seal was gone."
-
-She said it the way she said watch times. Plain.
-
-Exact. Each fact put down where it belonged.
-
-Eden could hear what it cost her. Not in her voice.
-
-In the control. Every word placed where it would not break.
-
-She stopped there. That was all.
-
-Only the facts she could prove. No guess.
-
-No name. No blame.
-
-She did not look at Eden while she did it. Eden kept his hands on his knees and watched her thumb on the rim of the cup, and did not let himself look higher.
-
-The heat from the fire touched his face. The rest of him was cold.
-
-He thought of PR 110. The missing page.
-
-The confirm mark in his own hand. A gray face he could not remember.
-
-He thought of the veteran in the yard. Like the Hollen boy.
-
-He said nothing. The words sat in his throat and stayed there.
-
-He could have said I'm sorry. He could have said Corentin sounded brave.
-
-He could have said anything. Anything would have been easier than this.
-
-Anything would have also been wrong. Because he knew too much and not enough.
-
-Because PR 110 sat in him like a stone. Because his own stamp mark was on paper tied to a gray face and three dead.
-
-Because if he spoke, he did not know what would come out. The truth was a shape with missing pieces.
-
-Lies were worse. So he gave her silence.
-
-He hoped it looked like respect. He feared it looked like guilt.
-
-Seraphine looked down at the fire. Felix picked at a loose thread on his glove.
-
-Rowan stared into the flames like he could find a better version of the story there.
-
-Clara's fingers tightened once on the burned hat. No one asked a question.
-
-No one said at least. No one tried to make it smaller.
-
-That mattered. No one made Lysette carry more.
-
-No one filled the silence with the wrong thing. The squad let the silence stand.
-
-Eden breathed in smoke. He breathed out.
-
-The silence held. The fire popped again.
-
-A log shifted. Sparks rose and vanished.
-
-Lysette still did not look at him. He was grateful.
-
-He hated that too.
+Felix grinned at her. It was a real grin this time, and it did not hide anything behind it.
 
 * * *
 
-Later the nuts were gone and Clara had fallen asleep against Rowan's shoulder.
+Okoru came out last with the teapot, and sat on an upturned bucket with his iron hand resting on his knee. He said very little. Once, when the talk turned to the south road, he said that there were more markers along it than there were men to read them, and that the old ones had been put up by people who had known the names of everyone who died there.
 
-Rowan sat very still, afraid to move and wake her. Felix mouthed *trapped* at Eden.
+No one asked him how he knew. Clara nodded slowly, as if he had said something she had been waiting to hear for a long time. Rowan, for once, did not say anything clever in answer. He only passed the teapot back to Okoru and sat very still, listening to the fire.
 
-Eden almost smiled. Seraphine threw one last nut into the fire and watched it crack.
+The talk moved slowly, the way a fire does. It went to the cistern, and the node, and whether Rowan's light had really burned the thing or only made it cough. It went to Okoru's thread, and whether a man with one arm could ever hold a line on his own. It went to the courier's forms, and Felix's list of unknown Husks, and the box of buckles Eden had carried back past the stair. Felix read out his list in a serious voice, one word at a time, and when he came to *unknown* for the third time, Rowan laughed so hard that he had to lie down on the frost.
 
-Felix told her that was waste. She told him the nut had volunteered.
+No one said the word *mirror*. No one said *sergeant*. Eden kept his eyes on the fire.
 
-It should have been funny. It was, a little.
+After a while, Lysette spoke.
 
-The laugh did not go far. The fire had burned down to a red heart.
+She had been sitting at the edge of the circle, a little apart, with her register on her knees and her hands folded on top of it. She had not written anything for an hour. The firelight moved on her face, and on the pale braid across the top of her head, and she did not look at anybody when she began.
 
-The circle around it got smaller. People pulled their coats tighter.
+"Corentin," she said.
 
-The cold came back in at the edges. Lysette was still awake.
+The laughter stopped. Felix sat up. Clara's hands tightened on her blanket. Rowan lowered his cup very slowly to the frozen ground.
 
-She watched the embers. The light made her face hard to read.
+"My brother," said Lysette. "Corentin Hollen. Fourth year. Vigil."
 
-When she spoke again, her voice was low.
+No one spoke.
 
-"If I ever find the one who did it," she said, "I won't kill him."
+She did not look at Eden. He could see that she was trying very hard not to look at him, and that the effort had made her back very straight and her voice very level, the way it was when she read out names on the roll.
 
-Eden looked up. Lysette did not look at him.
+"He went out on a south-road call," she said. "Three dead before he got there. One after. The report said gray-face. The report said it twice."
+
+"I'm sorry," Clara said quietly.
+
+"Thank you." Lysette did not move. "He was found near the marker stone at the bend of the road. His blade was still in his hand. His seal was gone."
+
+The fire cracked. A spark went up and died against the dark.
+
+"That is all I can prove," said Lysette. "The stone. The blade. The seal. Those three things are in a file, and the file says what the Committee wanted it to say. Everything else is what I think, and I am not going to say what I think tonight."
+
+No one asked her what she thought. No one asked her anything.
+
+Eden said nothing. He held the cup and watched the steam come off it in the cold. The tea had gone cold. He drank it anyway, because it gave his hands something to do. Across the yard, the last of the lamps went out one by one, and the stars came up thick over the Wall. He thought of the margin of the register in the spring, and the name someone had written there and then crossed out with a neat pencil line. He wondered whether Lysette had seen that line herself, and whether she had known whose name it was. He did not reach out.
+
+He did not say *I am sorry*, because she had not asked him to be sorry, and because he did not know whether he was the reason she was saying any of it. He only sat on the cold ground with the cup in his hands and let the silence stand. It was not an empty silence. It had the shape of a thing held carefully, and no one took it from him.
+
+For a week after that night, it was Eden who looked away first, whenever she looked at him.
+
+* * *
+
+Clara found him by the stove while the others were still arguing about the fire. She sat down on the bench beside him with her cane across her knees and her blanket round her shoulders, and for a while she did not say anything at all.
+
+"She has not cried," Clara said at last. "Not once since the lodge. I do not think she knows how."
+
+"No."
+
+"You do not have to know how either." Clara turned her cup in her hands. "It is the not knowing that makes people go strange. I have seen it in the camp. The ones who cry are easy. The ones who count are the ones you have to watch."
+
+"She counts everything."
+
+"Yes," said Clara. "That is how she is holding on."
+
+She stood up, carefully, using the cane. She touched his shoulder as she passed, the way a nurse touches a bed rail to see whether it is steady. Her hand was cold through his coat.
+
+Later, when the others had gone back to the huts and only the embers were left, Lysette Hollen was still sitting on her side of the circle. Seraphine had gone. Felix had gone, muttering about his hat. Rowan had taken Clara's blanket and then given it back, and then both of them had gone, arguing softly about whether a fire could be fixed.
+
+Eden stood up slowly. His knees were stiff from the cold. He looked at the wall of the hut across the yard, where the frost had made a white pattern on the boards, and then at the path that led to the south gate, which was empty and gray in the dark.
+
+"If I ever find the one who did it," Lysette said, without looking up, "I won't kill him."
+
+He stopped.
 
 "I'll make him tell me why," she said.
 
-The fire cracked. A spark lifted and died.
+Her voice was perfectly calm. She was looking at the last of the embers, and the light from them lay across her face, and her hands were still folded on the register as if she were afraid to open it.
 
-No one answered. Felix looked at the ground.
+Eden did not answer. He thought about the marker stone, and the blade in a dead man's hand, and a seal that had gone missing from the bend of a road in the dark.
 
-Seraphine's jaw tightened. Rowan did not move because of Clara, but his eyes had changed.
+"Good night," she said at last.
 
-Eden looked down first. He did not mean to.
+"Good night," said Eden.
 
-He just did. The next day he did it again.
-
-When Lysette came into the yard, he found a bucket to carry. When she took the post beside him, he checked the line and kept his eyes on the snow.
-
-When she passed him bread, he said thanks and looked at her hands, not her face.
-
-Once she asked him a plain question about the watch. He answered it.
-
-He answered the wall behind her. She noticed.
-
-He saw her notice. That was worse.
-
-It was cowardly. It was also all he had.
-
-And the day after that. For a week he was the one who looked away first.
-
-It became a pattern before he named it. Lysette would look up.
-
-Eden would find the wall, the road, the board, the snow. Anything else.
-
-He told himself it was respect. He told himself it was space.
-
-He knew what it was. Cowardice with good posture.
-
-At the fire that night, no one called it out. The group let him sit there in the smoke and shame and warmth.
-
-Maybe that was mercy. Maybe that was just friendship being tired.
-
-He sat with that and let the fire warm one side of his face.
-
-The other side stayed cold. It felt fair.
-
-The embers sank lower. One by one they got up.
-
-Clara woke enough to curse Rowan for not waking her sooner. Rowan said he had been trapped by duty.
-
-Felix said duty was not the word. Seraphine kicked snow over the edge of the fire pit.
-
-Lysette stood last. She looked at the dark wall, not at Eden.
-
-"Good night," she said.
-
-"Good night," Eden said.
-
-He looked at the ground when he said it. The fire kept its red heart a little longer in the dark for a while.
-
-Then that went too. Eden stayed outside a little longer.
-
-The cold bit through his coat. He let it.
-
-The wall was dark above him. Somewhere behind it, Lysette would be awake too.
-
-He knew that without seeing her. He looked at the dead fire and said nothing.
-
-There was nothing good to say. So he carried the silence with him.
-
-It was heavier than the bucket.
-
-The cold took the rest of the smoke and left the stones dark behind him. He went in before he could think too much about any of it, and the wind did not follow him.
-
-He picked up the dead hat on his way in and set it by the stones so the snow would not bury it.
-
-It was a stupid small thing to do. He did it anyway before going inside for the night alone, and the cold followed him to the door.
+He went to bed. The fire in the yard had gone out, and somebody had kicked the bucket of sand over, and the squad's voices had faded into the huts one by one. He did not dream about the stone, or the blade, or the seal. He dreamed of a fire that would not light, and a girl with a braid across her head who would not turn round, and he woke before dawn with the words still in his mouth, *why*, and the cold on his face.

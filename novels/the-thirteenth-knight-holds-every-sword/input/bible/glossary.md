@@ -317,6 +317,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Inspector Rochefort
 - Iri
 - Iron Faction
+- Civic Peace Circle
 - Iron King
 - Ishani
 - Isolde

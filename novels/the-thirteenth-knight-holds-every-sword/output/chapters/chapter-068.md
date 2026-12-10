@@ -1,40 +1,36 @@
 # Chapter 68: Both Sides
 
+The records room smelled of gray dust and old paper and the lemon oil that the clerk used on the desks every Thursday. Eden had been in it once before, on the day he had come to the school with his new bag and nowhere to sit. It had not changed. The shelves still ran to the ceiling, and the long table under the window still had a crack down one side that someone had mended with glue.
+
 "Records room rule one," Felix read from the sign by the door. "No food, no drinks, no loud talk, no unauthorized copying."
 
-He walked in eating sugared almonds.
+"Which one am I?" Eden asked.
 
-On Thursday morning, 25 March PR 113, the records room behind Hallowcrest's east hall smelled of ink, gray dust, and old paper. The shelves were packed tight with ledger books and tied folders. The clerk at the front desk looked up, saw the almonds, and decided he had already lost this day.
+"Unauthorized," said Felix. "I am a guest of the authorized."
 
-"Those are not food," he told Felix.
+He had a paper bag under his arm. It rustled when he moved, and the clerk at the front desk looked up with a face that said he had already decided what was in it.
 
-"They are almonds," Felix said.
+"Those are not food," Felix told him.
 
-The clerk opened his mouth, closed it, and looked back down at his own papers as if the argument had not happened to him.
+"They are almonds," Felix said, which Eden thought was an unfair thing to say to a clerk, though he did not say so.
 
-Eden followed Felix inside and kept his hands at his sides.
+* * *
 
-Ysolde was already at the back table.
-
-She stood over three open ledgers with her coat sleeves rolled once and a pencil behind her ear. Her ward-pin sat where it always sat, neat and plain. She did not look surprised to see them.
+Ysolde was at the far table with a stack of ledgers in front of her and a pencil behind one ear. She did not look up at once. When she did, her eyes went to the bag, and then to Felix, and then to the door, which was still open.
 
 "You're late," she said.
 
 "We were not invited," Eden said.
 
-"That's why you're late," Ysolde said.
+"That's why you're late," Ysolde said. "Shut the door. The clerk has ears like a hare."
 
-Felix dropped into the chair across from her. An almond fell from the paper twist onto the table.
-
-Ysolde looked at the almond.
-
-Felix looked at the almond.
-
-The clerk made a small sound of pain.
-
-Felix picked the almond up and put it in his mouth.
+Felix shut the door with his heel and sat down before anyone could tell him not to. He set the bag on the table, very carefully, and then he took his hand off it and looked at the ledgers with the air of a man approaching a dog that had once bitten him.
 
 "Now it's not on the table," he said.
+
+"It is on the table," said Ysolde. "It's just not on the ledger."
+
+"That is the most cheerful thing anyone has said to me this week."
 
 Ysolde took the pencil from behind her ear. "Do you want to be useful or decorative?"
 
@@ -42,83 +38,57 @@ Ysolde took the pencil from behind her ear. "Do you want to be useful or decorat
 
 "Sit still," Ysolde said.
 
-Felix sat still for almost one second.
+* * *
 
-Ysolde turned one ledger toward Eden.
+She turned the first ledger round so that it faced Eden. The pages were thick and creamy, and the columns had been ruled in red ink by someone with a steady hand. Each line had a date, a name, a sum, and a short note in a neat script.
 
-"After the Silver Lists tournament, the school office asked for a donation review," she said. "House gifts. Sponsor gifts. Maintenance gifts. Anything with a name attached."
+"After the Silver Lists tournament, the school office asked for a donation review," she said. "House gifts. Sponsor gifts. Maintenance gifts. Anything with a name attached. It was supposed to be routine. Then a clerk in the finance office found three entries that did not match the receipts, and he brought them to my mother, because he did not like the way the numbers looked."
 
-Eden looked at the page.
+"Why your mother?" Eden asked.
 
-He did not touch it.
-
-The columns were clean. Date. Name. Amount. Purpose. Signature.
-
-Ysolde watched him without seeming to watch him.
+"Because she is the one who asks the questions nobody likes answering," said Ysolde. "She is the commissioner's clerk for the north district, and she has a habit of reading everything twice."
 
 "The commissioner's office asked too," she said. "Quietly. My mother likes quiet questions."
 
 Felix leaned over the table. "Is this where we find out the tournament made a profit and bought a new chair?"
 
-Ysolde flipped a page.
-
 Ysolde tapped the profit line in the ledger. "The tournament made a profit," she said.
 
 Felix pointed at her. "I knew it."
 
-He leaned closer, squinting at the numbers as if they might turn into almonds if he stared hard enough.
-
-"That is a lot of cups," he said.
+She turned the page. There were columns of small sums in blue ink, all for cups of tea and lemonade, and a larger column for booth rent. "That is a lot of cups," he said.
 
 "That is a lot of people paying to watch other people hit each other," Ysolde said.
 
 Felix nodded gravely. "A noble tradition."
 
-Ysolde slid her finger off the profit line and turned the page.
-
 "From ticket sales, booth rent, and vendor fees," Ysolde said. "Mostly almonds."
-
-The clerk dropped his pen.
 
 Felix looked back at him. "It was the almonds."
 
-The clerk bent down to get the pen and stayed under the desk a moment too long.
+* * *
 
-Ysolde slid the next ledger over.
+Eden read the page without asking her to explain it. He had learned, in the lamp-house and in the cold stone rooms under the arena, that a page would tell you what it knew if you let it speak. The numbers were plain. Most of them were small and honest, the sort of figures a school made from a fair and a few good cakes. Then one name came up three times, and the sums beside it grew larger each time.
 
-"This one is not funny," she said.
+*Kell.*
 
-Eden looked down.
+"This one is not funny," Ysolde said.
 
-He saw the names before he meant to.
-
-House Asterholt. Kell. Road lamps. Stone transport. Training support. Winter maintenance.
-
-The amounts were not small.
-
-Ysolde tapped one line with the pencil.
+She put her finger on the line. Eden had seen that name before, on a card with a lamp seal, and on a crate stamped with the same mark that had gone into the dock warehouse.
 
 "Kell gave to the school's war-budget fund," she said.
 
 Felix frowned. "The what fund?"
 
-"The war-budget fund," Ysolde said. "Masters and donors who want more field drills, more weapons contracts, and less waiting. People call that donor bloc the Iron Faction, a group that pushes for more war spending."
+"The war-budget fund," Ysolde said. "Masters and donors who want more field drills, more weapons contracts, and less waiting. People call that donor bloc the Iron Faction, a group that pushes for more war spending. It sounds like a name. It is a list of people who want the city to spend money on soldiers."
 
 Felix's mouth stayed open. "That sounds bad."
 
-"It sounds like a name," Ysolde said.
+"It sounds like a name," Ysolde said again, patiently, and turned the next page.
 
-Eden read the next line.
+* * *
 
-Kell again.
-
-Different fund.
-
-Different purpose.
-
-Civic relief. Ward repair. Hospital tents.
-
-Ysolde's pencil moved down the page.
+The second column was harder to read. It had a different heading, written in a tidier hand. The Civic Peace Circle. The sums were smaller and more frequent, and the notes beside them used words like *relief* and *schools* and *water pumps for the lower wards*.
 
 "He also gave to the Civic Peace Circle," she said. "The people who want less war spending and more city relief."
 
@@ -130,37 +100,21 @@ Felix blinked. "He gave to both?"
 
 "No," Ysolde said. "It is expensive."
 
-Eden kept reading.
-
-The numbers lined up in his head before he asked them to. He hated that. It made him look like he was showing off when he was only trying to understand.
-
-Ysolde turned the page.
+Eden looked at the two columns side by side. Both were in the same ink. Both had the same date on the same week, as if a clerk had written them on a single afternoon and then passed the pages across a table to see which way they would fall.
 
 "How much did he give the Iron Faction this term?" she asked.
 
-She was not asking Felix.
-
-Eden looked at the column.
+Eden did not look up at once. He ran his finger down the sums, and then he said the number aloud, because she had asked it aloud and he thought she wanted to hear it said.
 
 "Four thousand eight hundred crowns across three entries," he said. "Two thousand in winter. One thousand six in the next month. One thousand two after the tournament."
 
-Felix stared at him.
-
 Ysolde did not smile. "And the other side?"
-
-Eden's eyes moved down the page.
 
 "Three thousand nine hundred," he said. "Smaller gifts. More often. The last one was the day before the final."
 
-The room went quiet.
-
-Even the clerk stopped pretending to sort papers.
-
-Ysolde rested the pencil on the ledger.
+Felix stared. "You did not even look at the totals."
 
 "You didn't ask for the totals," she said.
-
-Eden looked up.
 
 "It was on the page," he said.
 
@@ -168,21 +122,15 @@ Eden looked up.
 
 Felix looked between them. "I would ask. I would also ask what crowns are."
 
-Ysolde ignored him.
+* * *
+
+Ysolde sat back in her chair. For the first time since they had come in she let her shoulders drop, and she looked tired, the way a person looks when they have read the same column too many times.
 
 "That's why I wanted you to see this," she said to Eden. "Not because you're a hero. Because you read what people put in front of you."
 
-The words were plain.
-
-They still landed somewhere warm and uncomfortable.
-
-Eden looked back at the ledger.
-
 "Why show me?" he asked.
 
-Ysolde's voice stayed level. "Because my mother asked who Kell was buying. I can give her numbers. I can't give her what the numbers mean on the ground."
-
-She nodded at the page.
+Her voice stayed level. "Because my mother asked who Kell was buying. I can give her numbers. I can't give her what the numbers mean on the ground."
 
 "You were there. The stones. The dock route. The crowd. You saw where his money touches people."
 
@@ -192,15 +140,11 @@ Ysolde glanced at him. "You were eating almonds."
 
 Felix lowered his hand. "Still there."
 
-The corner of Ysolde's mouth moved. Not quite a smile.
+* * *
 
-She pulled the third ledger closer.
-
-"The Iron Faction wants the war budget passed before Founders' Day," she said. "They say the border roads need it. They say the school needs it. They say the kingdom needs to look ready."
+"The Iron Faction wants the war budget passed before Founders' Day," she said. "They say the border roads need it. They say the school needs it. They say the kingdom needs to look ready." The Civic Peace Circle wants to delay it, and they have their own list of names. Both lists are on these pages.
 
 "And Kell?" Eden asked.
-
-Ysolde tapped the two donation lines.
 
 "Kell feeds both mouths," she said. "If war comes, he sells stone and lamps. If the fighting stops, he sells repair and lamps. He wins if people are scared. He wins if people are grateful."
 
@@ -220,127 +164,49 @@ Felix looked at the ceiling as if it might have a better answer. "That should be
 
 "It is accounting," Ysolde said.
 
-Eden looked at the neat numbers again.
+Eden turned the page back to the first column and looked at the dates again. Then he found the one thing he had been looking for without knowing it. A small note in the margin, in pencil, not in the clerk's neat script. *Paid before the order. Hold until the inspection.*
 
-It would have been easier if Kell's name only sat on one side.
+"What does that mean?" Felix asked, leaning across.
 
-It didn't.
-
-That was the whole point.
-
-He followed the line of dates with his finger in the air, not touching the page. The gifts came in waves. Before term. Before the winter drills. Before the tournament. After the tournament.
-
-Not random.
-
-Placed.
-
-Ysolde watched his eyes move.
-
-"You see it," she said.
+"You see it," Ysolde said.
 
 Eden did not pretend not to. "He pays before people need to decide."
 
 Ysolde's pencil rested still on the ledger. "And after."
 
-That was worse.
-
-Pay before the choice. Pay after the choice. Make both sides feel remembered.
-
-He thought of Rowan holding the sponsorship paper. The burned boy with the card in his pocket. The men measuring the parade route.
-
-All paid for by someone who knew how to smile in both directions.
+* * *
 
 "Thank you," Eden said.
-
-Ysolde looked at him.
-
-The room felt smaller for a moment.
 
 "For what?" she asked.
 
 "For showing me," Eden said.
 
-Ysolde held his look. Her pencil tapped once against the ledger, then stopped.
-
 "Don't thank me yet," she said. "I may make you regret reading."
 
-It was not unkind.
-
-It was almost tired.
-
-Eden nodded.
-
-* * *
-
-Ysolde closed the ledger with the donation lines and pulled a folded paper from under it.
-
-The paper had a Vigil stamp.
-
-Eden saw the stamp and felt his shoulders tighten.
+The paper came out of the back of the ledger in a plain envelope. Ysolde did not hand it over at once. She held it between two fingers and looked at the seal, a small gray mark pressed into red wax, and the mark was the shape of a shut gate. Eden touched the seal with his thumb. The wax was still faintly warm, as if someone had only just let go of it.
 
 Felix saw it too. "Oh good. Paper with a stamp. That's never bad."
 
-Ysolde unfolded the Vigil order.
-
 "Preliminary order," she said. "Not public. Not final. But it has a seal."
 
-She turned it so Eden could read it.
+"Whose seal?" Eden asked.
 
-The words were plain.
+"The Vigil's," said Ysolde. "A hold on the warehouse by the east road, the one with the white tiles and the crates. An inspection, starting the day after the Founders' Day procession. The order says the building may be closed while the inspection runs."
 
-Inspection authority. Warehouse district. Kell holdings. Lamp-stone storage. Route records.
-
-Eden read the line twice.
-
-Kell's warehouse.
-
-A Vigil order was opening on Kell's warehouse.
-
-Ysolde watched his face.
+Eden read the first line. It was short. The words were plain and cold, the sort of words that meant a door would be shut on a particular day by people who had already decided who would stand outside it.
 
 "The commissioner can push for the inspection," she said. "The school can delay it. The donors can bury it. Everyone can smile while they do it."
 
 "And us?" Felix asked.
 
-Ysolde folded the paper again and held it out.
-
-"You are not supposed to have this," she said.
-
-Eden took it.
-
-The paper was warm from the table and heavier than it should have been.
-
-He read it once more.
-
-Warehouse district. Kell's name. Lamp-stone storage. Route records.
-
-Not a rumor.
-
-A door.
-
-It was the kind of door that looked boring until someone opened it at the wrong time.
-
-Eden thought of the false-bottom crate. The grafted docker. The burned boy at the arena. The men measuring the parade route.
-
-Separate things.
-
-Maybe.
-
-He did not like how often maybe turned into yes.
+Ysolde looked at Eden. "You are not supposed to have this," she said.
 
 "Why give it to me?" he asked.
 
-Ysolde picked up the pencil again.
-
-"Because if I keep it, it becomes my mother's paper," she said. "If you keep it, it becomes a problem you can choose."
-
-That was not a gift.
-
-It was a weight.
+"Because if I keep it, it becomes my mother's paper," she said. "Because if I keep it, it becomes my mother's paper," she said. "If you keep it, it becomes a problem you can choose."
 
 Felix leaned in. "We can just look."
-
-Ysolde looked at him.
 
 "That's how people end up in stories," she said. "The bad kind."
 
@@ -348,39 +214,19 @@ Felix sat back. "I like the good kind."
 
 "There are fewer," Ysolde said.
 
-Eden slid the order into his coat.
+Eden folded the order along its crease and slid it into the inside pocket of his coat, where the card with the lamp seal had sat for two days. "Thank you," he said again, quieter.
 
-"Thank you," he said again, quieter.
+* * *
 
-Ysolde gave him a look that said she had heard him the first time.
-
-Felix stood and grabbed the last almond from the twist.
-
-The clerk finally stood up too, red-faced from under the desk.
+They left the records room one at a time. Felix went first, carrying the almonds like a relic. At the front desk the clerk looked up, and his eyes went to the bag.
 
 "Please take your food out of the records room," he said.
 
-Felix looked at the almond.
+"Leaving," Felix said through a mouthful of almonds.
 
-He looked at the clerk.
-
-Then he put the whole almond in his mouth.
-
-"Leaving," he said through it.
-
-The man made a sound that was probably not in any rule book.
-
-Ysolde looked away first. Eden saw it.
-
-Felix grinned.
-
-Ysolde gathered the ledgers and closed them one by one. The sound was soft, but it felt final.
-
-"Be careful with that paper," she said.
+Ysolde stopped at the door. "Be careful with that paper," she said.
 
 "I will," Eden said.
-
-Ysolde looked like she wanted to say more. Then she didn't. She pushed the ledgers back into line and put her pencil behind her ear.
 
 "Go," she said. "Before the clerk decides to grow a spine."
 
@@ -388,42 +234,20 @@ From the front desk, the clerk said, "I can hear you."
 
 Felix grinned. "Good. That means it works."
 
-Eden almost thanked Ysolde again.
+* * *
 
-He didn't.
+Outside, the afternoon had gone gray. The wind came off the river and pushed at the trees along the east road, and the stakes that the measurers had left in the verge leaned a little, as if they had been listening too.
 
-He could see from her face that the first thank-you had already been enough.
+Eden stopped at the corner by the old lamp post. His shoulder had started to ache under the strap of his bag, a dull hot pain that did not match the cold air. He shifted his weight and winced before he could stop himself.
 
-They went out into the corridor.
+Felix saw it at once. "You're hurt," he said.
 
-The door shut behind them.
+"It's nothing," said Eden.
 
-Eden took two steps before the cost arrived.
+"It's late," he said. He looked at the sky, which was the color of wet slate, and then at Eden. "It's late, and you are holding your arm like an old man carrying a sack of flour."
 
-It came late, like bad news.
-
-His right shoulder, the one Valerius had hit clean in the ring, tightened hard under his coat. The pain ran down to his elbow and made his fingers open before he could stop them.
-
-The folded Vigil order slipped.
-
-Felix caught it before it hit the floor.
-
-He looked at Eden.
-
-"You're hurt," he said.
-
-Eden closed his hand slowly.
-
-"It's late," he said.
-
-"That doesn't make sense," Felix said.
+"That doesn't make sense," Felix said, more quietly.
 
 "It does to my shoulder," Eden said.
 
-Felix held the paper out.
-
-Eden took it with his left hand and tucked it back inside his coat.
-
-The pain stayed.
-
-So did the order.
+They walked on together toward the school gate. Behind them, the road was quiet, and the white stakes stood in a neat line along the verge, straight as a row of teeth, and Eden did not look back at them again.

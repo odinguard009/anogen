@@ -1,54 +1,46 @@
-# Chapter 55: Showroom
+# Chapter 55: Clean Light
 
-The mana lamp over the center table was hot enough to make the sugar on the cake shine.
+The Lanternhouse showroom was bright enough to hurt. Eden had been warned about it.
 
-Felix had the knife in his hand and no control over it.
+It occupied the ground floor of a tall new building on the river road, with polished glass doors and a floor of white tiles that reflected elamp in the room. Along the walls stood rows of brass frames, each one holding a stone that glowed a soft, even gold. There were chairs covered in blue velvet, the kind a family would want for a parlor, and a table set with silver cups, and at the back, a long counter where smiling clerks in blue coats poured tea and handed out small cakes on china plates.
+
+The wind off the river had been cold all the way up the road, and Eden was glad to be inside. Eden stood in the doorway with his hands in his coat pockets and his scarf wound twice round his neck. The scarf was the only thing about him that was not on show. He had come on the Saturday because the school had given the cadets a free afternoon, and because the leaflet in his coat had a date on it that he had decided to keep.
 
 "Hold it still," Eden said.
 
-"I am holding it still," Felix said.
+"I am holding it still," said Felix.
 
-The knife slid sideways through the white cake and took off a thick corner. The corner fell onto the silver tray, crushed the little frosting flower, and left the rest of the cake looking like it had lost an argument.
+He was holding a cake. It was a small pale sponge with a sugar flower on top, and it sat on a china plate in his good hand, and he had been trying for ten minutes to look as though he was not hungry.
 
-On Saturday afternoon, 13 February PR 113, the Lanternhouse showroom in Solmarch smelled of polish, warm stone, and sweet cream. Bright mana lamps hung above glass tables. White cards stood beside each mana stone with neat prices and neater promises.
+* * *
 
-A clerk in a clean vest looked at the cake.
+The clerk who came to meet them was young and neat, with a ready smile and a silver pin in the shape of a lamp on his lapel. He took one look at Felix's plate, and then at the cake, and his smile did not waver at all.
 
-Then he looked at Felix.
+"It is all right," the clerk said, in the voice of someone deciding that it was not.
 
-"It is all right," the clerk said, in the voice of someone deciding it was not.
-
-Felix put the knife down carefully, as if the knife was the problem.
+Felix looked down. The sugar flower had snapped in two. One half was lying on the china, and the other was in his fingers, and he stared at it with the shocked dignity of a man who has been caught doing something he did not intend to do.
 
 "That was harder than it looked," he said.
 
-Eden took the plate from him before he could try again.
-
-Behind the clerk, a chalk board by the door said in red letters: 7 DAYS TO FOUNDERS' DAY.
-
-Eden had seen the same kind of sign in bread shops and boot shops. Count the days, make people hurry, make people buy. Lanternhouse was selling light, but it still used the same trick.
-
 The clerk smiled again. "Welcome to Lanternhouse. First time?"
 
-"Yes," Eden said.
+"Yes," said Eden.
 
 "Please look around. Our stones are clean, safe, and priced for honest homes. The cake is for guests."
 
-Felix looked down at the broken piece on the plate. "I already hurt it."
+Felix looked at the broken piece in his fingers. The cake had cost, Eden guessed, more than the cadets' whole week of bread. "I already hurt it."
 
-"That is fine," the clerk said.
+"That is fine," said the clerk.
 
 "It is not fine," Felix murmured. "It was a nice flower."
 
-Eden handed him the plate.
+"Eat the evidence," Eden said quietly.
 
-"Eat the evidence," Eden said.
+Felix looked at him. "That is smart." He ate the half flower in one bite.
 
-Felix looked at him. "That is smart."
+* * *
 
-He took a bite.
-
-The frosting was too sweet. Felix still nodded like he was judging it fairly.
+They walked along the glowing rows. Every card was printed with the same three words, as if the firm had only ever needed three. The brass frames were arranged in neat lines, each with a small card beneath it, printed in blue ink: *Warm halls. Long life. Fair price.* The light from the stones fell across the tiles in soft gold pools, and somewhere at the back of the room a fountain was playing quietly into a glass basin.
 
 "Do you sell to schools?" Eden asked the clerk.
 
@@ -58,387 +50,175 @@ The clerk's smile brightened. "Of course. Many schools. We keep classrooms warm 
 
 "It does not break," the clerk said.
 
-Felix made a small sound through the cake.
-
-Eden looked at him.
-
-Felix swallowed. "Nothing."
+Felix swallowed. "Nothing," he said, to nobody.
 
 The clerk kept talking. "But if there is any trouble, Lanternhouse replaces it. Fast."
 
 "How fast?" Eden asked.
 
-The clerk lifted his chin. "Same day. We have stock ready."
+The clerk lifted his chin, pleased. "Same day. We have stock ready."
 
-Same day.
+"That is good service," said Eden.
 
-Eden remembered Okoru by the crates.
+"We are a good company." The clerk looked as though he meant it.
 
-Cheap stone costs somewhere else.
+* * *
 
-"That is good service," Eden said.
+Halfway along the second row Felix stopped, and his eyes went past the clerk to a door at the back of the room. Above the door hung a small brass lamp, not lit. It was painted cream, with a small brass plate on it that said *Stores*, and it was slightly open.
 
-The clerk looked pleased to hear it. "We are a good company."
+Felix followed his eyes, and he did not pretend he had not. "Back room," he said under his breath.
 
-Eden moved down the table.
-
-The showroom was busy for an afternoon. A woman in a blue coat tapped a mana stone with one finger and smiled when the lamp above it brightened. Two men argued about delivery prices near the window. A school buyer from another district laughed too loudly and said cheap fuel was cheap fuel.
-
-A boy in a delivery apron carried a crate past them toward the back room. He moved fast and did not look at the customers.
-
-Eden watched the crate.
-
-Not the boy.
-
-The crate.
-
-It had the same Lanternhouse mark he had seen on the truck.
-
-Felix followed his eyes. "Back room," he said under his breath.
-
-"Eat your cake," Eden said.
+"Eat your cake," said Eden.
 
 Felix took another bite. "I am eating. I can eat and look."
 
-"You can barely eat and stand," Eden said.
+"You can barely eat and stand," said Eden.
 
-Felix looked offended, then looked at the cake. "That is fair."
+Felix looked offended, then looked at the cake in his hand. "That is fair."
 
-Eden kept his coat plain and his shoulders loose.
+They went on. The clerk led them toward the far end of the room, talking all the while about the company's history, and the founders, and the great warm halls of the river towns.
 
-He was just another student looking at lights.
+"Why does this place feel like a trap?" Felix asked, softly, at Eden's shoulder.
 
-That was the idea.
-
-Felix leaned in beside him, still holding the cake.
-
-"Why does this place feel like a trap?" Felix asked.
-
-"Because it is clean," Eden said.
+"Because it is clean," said Eden.
 
 Felix frowned. "Clean is bad now?"
 
-"Too clean," Eden said.
+"Too clean," said Eden.
 
-Felix looked around. He lowered his voice. "Like the truck at the side gate clean?"
+Felix looked round at the gleaming floor and the bright gold lamps and the silver cups, and his face changed. He looked, for a moment, like a boy who had just remembered where he had put his bag. He lowered his voice until it was almost nothing at all. "Like the truck at the side gate clean?"
 
-Eden gave him a look.
+"Yes," said Eden.
 
-Felix's eyes widened a little. He shut his mouth and stuffed more cake into it.
+* * *
 
-Good.
+The clerk came back to them with his hands folded. He had a smile that did not reach his eyes, and he kept it on, carefully, as though it had been pinned to his face.
 
-The clerk came back with his hands folded. "Do you have a school contract? We can match any school contract in the city."
+"Do you have a school contract? We can match any school contract in the city."
 
-Eden looked at the display stones. "We are just looking."
+Eden looked at the display stones, one after another, in their brass frames. He read the small cards beneath each one, and found that every card said the same thing in a different font. "We are just looking."
 
 "Looking is how good business starts," the clerk said.
 
-He stepped aside and pointed to the center table.
+He took them to the last frame in the row, where a single stone sat on a black velvet cushion beneath a lamp of white glass. It was larger than the others, and it was not gold. It was pale, nearly clear, and the light from the lamp went into it and did not come out again.
 
-"This one is our best house stone," he said. "Long life. Stable light. Very fair price."
-
-A large mana stone sat under the hot lamp frame. It looked perfect from a distance. Smooth. Pale. Clean.
-
-The kind of stone people wanted to believe in.
+"This one is our best house stone," the clerk said. "Long life. Stable light. Very fair price."
 
 "May I?" Eden asked.
 
 The clerk nodded. "Of course."
 
-Eden did not touch the stone. He bent a little and looked at it under the light.
+Eden leaned over the frame. He did not touch the glass. The frame was cool to the eye, and the brass around it had been polished until it hurt to look at. He looked into the stone, where the lamp light was trapped and turning slowly, and for one breath he saw, far down in the clear heart of it, a thin gray seam, like a crack in ice.
 
-The lamp hummed.
+It was there, and then it was gone.
 
-Felix stood on the other side of the table with the plate in one hand and his fork in the other. He tried to cut another bite while looking at the stone.
-
-The fork scraped.
-
-The bite slid.
-
-Cake fell onto the table.
-
-Felix froze.
-
-The clerk froze.
-
-Eden reached over and picked the fallen piece up with the edge of the plate before it touched the display cloth.
+He straightened up.
 
 "Sorry," Felix said. "Small task. Harder than war."
 
-The clerk made a sound that might have been a laugh if he had been paid less.
+The clerk did not look at Felix. He was looking at Eden.
 
-Eden set the plate down.
+"Show us the light," said Eden.
 
-"Show us the light," he said.
+The clerk's hand moved toward the lamp frame, and stopped. For a moment the smile slipped, slightly, and then it came back.
 
-The clerk seemed glad to do something that was not cake.
+"Beautiful, isn't it? Clean stone gives clean light." He tapped the brass frame with one finger.
 
-He turned the lamp brighter.
-
-The mana stone lit from inside.
-
-White first.
-
-Then warm.
-
-The room reflected in its surface.
-
-For one breath, a thin gray seam showed under the light.
-
-It ran through the mana stone like a crack that did not want to be seen.
-
-Eden kept still.
-
-There.
-
-Felix saw it too. His fork stopped in the air.
-
-His mouth opened.
-
-Eden touched the table once with two fingers.
-
-Felix closed his mouth.
-
-The lamp hummed on.
-
-The light shifted.
-
-The seam vanished.
-
-Felix looked at Eden.
-
-Eden gave the smallest nod.
-
-The clerk tapped the lamp frame. "Beautiful, isn't it? Clean stone gives clean light."
-
-"Yes," Eden said.
-
-He looked at the clerk's hand on the lamp.
+"Yes," said Eden.
 
 "Can you turn it again?" Eden asked.
 
-The clerk hesitated.
+The clerk hesitated. Then he smiled. "Of course."
 
-Just a little.
-
-Then he smiled. "Of course."
-
-He turned the lamp.
-
-The light moved over the stone.
-
-The gray seam appeared again.
-
-One breath.
-
-Gone.
+He turned the lamp. The light swung across the stone, and the stone blazed for a second, bright and white. The seam was not there. Eden looked for it and could not see it.
 
 Felix leaned in before he could stop himself. "That was-"
 
-Eden spoke over him.
+"Bright," said Eden.
 
-"Bright," Eden said.
+"Very bright," Felix said, too loudly.
 
-Felix blinked.
+"Bright is our business." The clerk laughed.
 
-"Very bright," Felix said too loudly.
+* * *
 
-The clerk's smile became careful.
+"Mr. Kell," said a voice from the doorway. The clerk by the lamp stood up very straight. The name belonged to the man who owned the firm, Ambrose Kell.
 
-A voice came from behind them.
+Everyone turned.
 
-"Bright is our business."
+A man was coming down the room from the glass doors, slowly, with a cane in one hand and a plate in the other. He was not old. He was middle-aged, with a soft face and neat gray hair and a dark blue coat with a small gray seam stitched into its collar. He smiled as he came, the same bright smile as the clerk's, but warmer, and his eyes were pale and quick.
 
-Eden turned.
+He stopped in front of Felix and looked at the crumbs on the sugar plate.
 
-A broad man in a dark green coat stood between the cake table and the door. He had a full smile, a clean beard, and the easy way of standing that men used when rooms usually moved around them.
+"Did my cake offend you?" asked Kell, the owner of the firm.
 
-The clerk straightened.
-
-"Mr. Kell," he said.
-
-Ambrose Kell.
-
-Eden knew the name from the donor talk in Valerius's world and from the papers around the school contract. Seeing the man made the name heavier.
-
-Kell looked at Eden first, then Felix, then the broken cake.
-
-His smile widened.
-
-"Did my cake offend you?" Kell asked Felix.
-
-Felix swallowed. "No, sir. I offended it."
-
-Kell laughed.
-
-The laugh was warm and practiced.
+Felix stared at him. He looked at the crumbs. He looked, briefly, at Eden.
 
 "Honest," Kell said. "I like honest."
 
-He stepped closer to the table. The clerk moved back at once. The two men by the window stopped arguing. Even the woman in the blue coat looked over.
+"It was a nice flower," said Felix. "No, sir. I offended it."
 
-The room made space for him.
-
-It felt like an ambush without swords.
-
-Kell picked up the knife Felix had abandoned and cut a clean slice from the damaged cake.
-
-He made it look easy.
-
-Of course he did.
-
-He offered the slice to Eden.
-
-"Guest," Kell said.
-
-Eden did not take it.
-
-Kell's eyes stayed pleasant.
-
-"Careful," he said. "That's good too."
-
-He set the slice down and wiped the knife on a cloth.
-
-"You looked at the stone properly," Kell said. "Most people just look at the shine."
+"Guest," Kell said, and laughed, delighted, and turned to Eden with his eyes shining. "You looked at the stone properly," Kell said. "Most people just look at the shine."
 
 Eden kept his face flat. "It is a stone."
 
-Kell chuckled. "Everything is a stone until it makes money."
-
-He tapped the mana stone with one finger.
+Kell chuckled. "Everything is a stone until it makes money." He turned to Eden. "Careful," he said. "That's good too.
 
 "Lanternhouse keeps this city warm," he said. "Schools, halls, homes, barracks. Everyone wants light. Everyone wants a good price. Everyone wants it now."
 
 Felix said, "The cake is good."
 
-Kell smiled at him. "Then eat more. It is cheaper than mana."
+"Then eat more. It is cheaper than mana."
 
-The clerk laughed too fast.
+"You must be the one who counts," he said. "I always want one more. Tell me, Cadet Wren. Would you like to work for me?"
 
-Kell looked back to Eden.
+Eden looked at him for a long time without speaking. Behind Kell, the clerk stood still by the lamp, with his hands folded and the smile fixed on his face like a pin.
 
-"I need people with good eyes," he said. "People who know when to speak and when not to. The city is growing. My business is growing. I always want one more."
+"No," said Eden.
 
-The words were smooth.
-
-They still made Eden think of the leaflet by the side gate.
-
-He kept his hands at his sides.
-
-Kell went on. "A school boy could do well with me. Errands. Numbers. Deliveries. Quiet work. Better pay than carrying books."
-
-Felix looked at Eden.
-
-Eden could feel the mistake coming before it arrived.
-
-Felix opened his mouth.
-
-He was going to say Eden did not need work. He was going to say Eden was already busy. He was going to say something honest and stupid.
-
-Eden stepped on Felix's foot.
-
-Felix made a small sound.
-
-"Cake went down wrong," Felix said.
-
-Kell's smile twitched.
-
-Eden looked at Kell.
+Kell's eyebrows rose. "No?"
 
 "No," Eden said. "I am not for sale."
 
-Six words.
-
-The room seemed to pause around them.
-
-Felix stared at him.
-
-The clerk stared at the floor.
-
-Kell's smile did not disappear. It changed.
-
-It became thinner. More interested.
-
 "Good," Kell said softly. "Fast answer. I hate wasting time."
 
-He reached into his coat and took out a white calling card.
+Kell smiled wider, as though he had expected exactly that answer. He reached into the pocket of his coat and drew out a small white card and held it up between two fingers. "Then eat more. It is cheaper than mana," he said to Felix, and laughed again.
 
-He placed the card on the table beside the mana stone.
+On the card, in a neat hand, he had already written a single word.
 
-The gold pen in his hand moved once.
+"I need people with good eyes," Kell said. "People who know when to speak and when not to. The city is growing. My business is growing. I always want one more. A school boy could do well with me. Errands. Numbers. Deliveries. Quiet work. Better pay than carrying books."
 
-Eden watched the letters form.
+*Wren.*
 
-Wren.
+Kell looked at the card and then at Eden, and his smile did not change at all.
 
-The name sat on the white card in wet ink.
+"In case you learn to want better things," Kell said, and put the card back in his pocket, gently, the way a man puts away something that he means to come back for. "Keep the name, at least."
 
-Kell turned the card so Eden could read it.
+"We should go," said Eden.
 
-"In case you learn to want better things," Kell said.
-
-Eden did not touch the card.
-
-Felix also did not touch it. For once.
-
-Kell tapped the card once with his finger. "Keep the name, at least."
-
-Eden stepped back from the table.
-
-"We should go," he said.
-
-Felix grabbed the plate, remembered the plate was not his, and put it down again. He missed the edge of the table and had to catch it with both hands.
-
-The cake slid but stayed on.
-
-The clerk winced.
-
-Felix gave him a stiff smile. "I was never here."
+Felix gave him a stiff smile. "Cake went down wrong," he said. "I was never here."
 
 "Please come again," the clerk said, because he had to.
 
-Kell's eyes stayed on Eden.
-
-"Come again," Kell said.
-
-Eden pulled Felix toward the door.
-
-As they passed the chalk board, the clerk hurried over with a cloth. He wiped the red number hard.
-
-7 DAYS TO FOUNDERS' DAY
-
-The cloth left a red smear.
-
-The clerk wrote a new number under it.
-
-6 DAYS TO FOUNDERS' DAY
-
-Felix looked at the board. "Wasn't it seven?"
-
-"Walk," Eden said.
-
-They went out into the street.
-
-The cold air hit Eden's face and cleared the sweet smell from his nose.
-
-Felix wiped frosting from his thumb.
+Outside, the cold air hit Eden's face and cleared the sweet smell from his nose. The street was quieter than the showroom had been, and it smelled of coal and river water, which was almost a relief. Felix wiped frosting from his thumb and looked back at the glass doors.
 
 "I hate that cake," he said.
 
-"You ate it," Eden said.
+"You ate it," said Eden.
 
-"I know," Felix said. "That makes it worse."
+"I know," said Felix. "That makes it worse."
 
-He looked back at the door.
+"Wasn't it seven?" Felix asked, as they walked. He meant the number on the board, which had changed while they were talking: *Six days to Founders' Day*.
 
-"Do you think he saw the seam too?" Felix asked.
+"Walk," said Eden.
 
-"Yes," Eden said.
+Felix looked back at the door once more. "Do you think he saw the seam too?" he asked.
+
+"Yes," said Eden.
 
 Felix waited. "And he still smiled."
 
-"Yes," Eden said.
+"Yes," said Eden.
 
 That was the bad part.
 
@@ -446,34 +226,14 @@ Felix rubbed his foot on the stone step. "Sorry about the plate."
 
 "Sorry about my foot," he added.
 
-"You were going to talk," Eden said.
+"You were going to talk," said Eden.
 
-"I was going to help," Felix said.
+"I was going to help," said Felix.
 
-"I know," Eden said.
+"I know," said Eden.
 
 Felix let out a breath. "Next time I will help quieter."
 
-"Next time don't hold a knife," Eden said.
+"Next time don't hold a knife," said Eden.
 
 Felix looked down at his empty hands. "Also fair."
-
-Eden looked back through the showroom glass.
-
-Inside, the mana stone sat under the lamp, clean and bright.
-
-Kell stood beside the table.
-
-The white card with Wren on it was still there.
-
-A clerk passed behind him and turned the lamp off.
-
-The showroom darkened by one small degree.
-
-Eden turned away.
-
-Now Kell had his name.
-
-Now the countdown on the board was smaller.
-
-And the stone had still looked clean to everyone else.

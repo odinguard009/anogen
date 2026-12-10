@@ -1,52 +1,30 @@
-# Chapter 44: Warm Grate
+# Chapter 44: Dark Supply
 
-Eden woke before dawn on Sunday.
-
-The tent was dark and cold. Rowan snored. Felix breathed slow and quiet.
-
-Eden sat up. For a moment he did not know if he was awake.
-
-The dark felt too clean. Then the floor was not canvas. It was stone.
-
-* * *
-
-The Vault, the place he knew from his dreams, opened around him like a held breath.
-
-Gold light hung in the air. It did not come from a lamp. It came from everywhere.
-
-Rings of old weapons floated in the dark above him. Swords. Spears. Chains. Shields.
-
-The voice Eden called the Landlord stood on a pile of books. He was small and sharp and very pleased with himself.
+The dream began in the Vault, the way it always did, with a long white corridor and a voice at the far end of it.
 
 "You are late," the voice said.
 
-"I was asleep," Eden said.
+"I was asleep," said Eden.
 
 "That is what late means."
 
-Eden rubbed his eyes. The stone under his bare feet was warm.
+Eden walked toward the voice. The corridor did not grow shorter as he walked, and the floor was cold under his bare feet, smooth as polished ice. Somewhere ahead a lamp burned with a flat light, and in its glow he could see the shape of a tall figure leaning on a table.
 
-"Why am I here?" he asked. The voice gave a sharp huff.
+"Why am I here?" he asked.
 
-"Because you keep walking into tunnels like a brave potato," the voice said.
+The voice gave a sharp huff, like a man who had been asked a foolish question by a child. "Because you keep walking into tunnels like a brave potato," it said. "I want you to stop doing that."
 
-Eden waited.
+"I did not choose the tunnel."
 
-The voice made an angry little sound.
-
-"Also," the voice said, "you need a shield."
+"You chose the first step. That was enough." The figure moved, and the lamp caught the edge of a long dark coat. "Also, you need a shield."
 
 "A shield?"
 
 "Yes. A round one. For lending."
 
-The voice snapped. A round shield flew out of the dark.
+On the table lay a shield. It was old and round, the color of dull bronze, with a boss in the center and a rim worn smooth by many hands. Someone had scratched a line of letters on its face, too faint to read, and someone else had mended a crack across its upper curve with a neat bright seam of metal.
 
-It stopped in front of Eden. It was plain metal, dented at the edge. Old scratches crossed the face.
-
-Someone had mended it by hand. The metal there was smoother than the rest.
-
-"Thessa," the voice said.
+"Thessa," said the voice.
 
 Eden looked at the shield. "That's the name?"
 
@@ -54,233 +32,127 @@ Eden looked at the shield. "That's the name?"
 
 "Why?"
 
-The voice lifted. "Out of spite."
+The figure lifted one hand. "Out of spite."
 
-Eden looked at the pile of books. The voice said nothing.
+"Ask another question," said the voice, drily.
 
-"Ask another question," the voice said.
+Eden did not look away from the seam in the metal. "Who mended it?"
 
-"Who mended it?"
+The figure went still.
 
-The voice went still. "No," he said. That was all.
+For a while the corridor was silent. The lamp hissed softly in its glass. Eden could feel the cold coming up through the soles of his feet, and the faint warmth of something under the floor, far below, that had no business being there at all.
 
-Eden touched the shield's edge. It felt warm.
-
-Not tunnel warm. Good warm.
-
-"Remember this," the voice said. "A shield is not for hiding. It is for giving someone one more breath."
-
-The gold light thinned. The books faded.
-
-The voice came from far away.
-
-"Do not die in a stupid tunnel."
-
-Eden wanted to ask one more thing.
-
-The light was already gone.
-
-He woke up with the name still in his mouth.
-
-Thessa.
-
-The tent was dark again.
-The canvas moved in the wind.
-
-His hand was empty.
-
-But he remembered the weight of the shield.
+"No," said the voice at last. That was all.
 
 * * *
 
-Morning came gray and still.
+"Remember this," the voice said, after a while. It had softened. "A shield is not for hiding. It is for giving someone one more breath."
 
-The storm still held off.
+"Lending it."
 
-The camp moved slow and stiff after the long cold night.
+The shield felt different now, lighter in some places and heavier in others, the way a true tool feels when it has been put into the right hand. Eden turned it slowly in his mind. The seam across its curve was bright, and whoever had made it had not tried to hide it. The scratches on its face were letters, and he thought that if he waited long enough, they would spell something he needed to read.
 
-Eden washed his face at the barrel. The water bit his skin.
+"Lending it." The figure set the shield on Eden's arm, and it was heavier than it looked, and warm where the metal met his skin. "Do not die in a stupid tunnel." The voice paused. "Boy. I have seen what the tunnels do to brave potatoes."
 
-He wanted to look at the groundskeeper's shed. He did not.
+Eden woke with the shield still on his arm, in his mind, and the cold of the stone floor under his back. Somewhere beyond the wall, someone was snoring. The lamp had gone out. There was only the dark, and the feeling that the dark had a temperature, and that the temperature was rising.
 
-If the man was a Veil, staring would be stupid. If the man was not, staring would still be stupid.
+* * *
 
-He needed proof. Not a feeling.
-
-No breath in cold. That was close. It was not enough.
-
-After breakfast the squad got pulled for tunnel work.
-
-Not Eden's tunnel.
-The supply tunnels under the camp stores.
-
-A Wall Army sergeant stood by the stair with a lamp.
+Dace sent them into the supply tunnels that morning, after a long talk with the Wall Army captain behind the closed door of the guard hut, four cadets and two of the Wall Army men, to bring up the salt and the oil from the old stores under the south face.
 
 "Four of you," he said. "Bring the boxes up. Stay together. If you hear water, you come back."
 
-Rowan saluted too hard.
+"Yes!" said Rowan, too loudly.
 
-"Yes!"
+"Don't do that," said Eden.
 
-The sergeant looked tired and cold from the night shift.
+"Do what?"
 
-"Don't do that," he said.
+"Shout at a sergeant before the sergeant has finished."
 
-Lysette took the lamp from him.
+Dace looked at Eden for a moment, and then at Rowan, and then he grunted and turned away. "Third tunnel. Left turn. Boxes marked salt and oil." He called it over his shoulder. "Anything else, leave it where it lies."
 
-"Where?" she asked.
+They went down the iron stair at the back of the yard with their lamps lit and their rifles slung. The stair was slick with old frost, and the rail was cold enough to burn through a glove. Eden counted the steps without meaning to. There were thirty-one, and at the last one the air from below came up to meet them, dry and sour and close. The air changed at the bottom. It was the kind of air that makes a man hold his breath without deciding to. It was colder than the yard and drier, and it smelled of stone dust and old oil and something sharper, like the inside of a clock.
 
-"Third tunnel. Left turn. Boxes marked salt and oil."
+Lysette went first. She did not ask anyone to follow her. She simply walked, with her register tucked under one arm and her lamp held out before her, and the others followed her as if she had been leading them all their lives.
 
-Lysette nodded.
+Eden came last.
 
-Eden felt his stomach go tight.
+She had not looked at him since the morning roll call. He had not looked at her. They had passed each other at the stove, at the bench, on the walk to the stores, and each time they had both found something interesting to look at on the other side of the room.
 
-Oil.
+"You went quiet," Felix said, falling into step beside him as the tunnel narrowed.
 
-Of course.
-
-The store above those tunnels fed the camp. Lamps. Nails. Rope. Food. Oil.
-
-If someone wanted to move under the camp, that was the place.
-
-Felix stood beside Eden with his case strap tight across his chest.
-
-He looked at the stair. Then at Eden.
-
-"You went quiet," Felix said.
-
-"I am always quiet," Eden said.
+"I am always quiet," said Eden.
 
 "More than usual."
 
-Eden did not answer.
+Eden said nothing. The lamplight swung ahead of them, along the wet black walls. Felix sighed.
 
-The sergeant waved them on.
-
-"Move," he said. "Before I pick someone else."
-
-Rowan went first. That was bad. Lysette went after him. That was better.
+"Move," Eden said. "Before I pick someone else."
 
 * * *
 
-The stair down was narrow. Stone walls sweated cold water.
+The supply tunnels were long and old and built for handcarts that had long since rotted away. They ran in a straight line under the south face, with side passages every fifty paces, and every passage had a number painted on it in faded red. Some of the numbers had been scratched out. Others had been written over in fresh black ink.
 
-The air smelled like wet rope and old dirt. Cold dirt.
+"Why is it always tunnels?" Rowan whispered, as they came to the third passage.
 
-Eden kept close behind Lysette. Rowan came after him. Clara after Rowan. Felix last.
-
-Their steps made small echoes in the dark. The lamp made their shadows jump on the walls. Eden kept his breathing quiet.
-
-"Why is it always tunnels?" Rowan whispered.
-
-"Because the ground is cheap," Felix said.
+"Because the ground is cheap," said Felix.
 
 "That is not comforting."
 
 "It was not meant to be."
 
-Lysette lifted the lamp.
+They turned left. The boxes were there, stacked against the wall in a neat row, marked in plain white paint: *SALT, SALT, OIL, OIL, SALT.* Rowan went to the first box and lifted the lid.
 
-"Quiet," she said.
+"Quiet," said Lysette.
 
-They went left at the third turn.
+It was not a loud word. It was not even a whisper. But everyone stopped.
 
-The tunnel widened a little.
+Eden listened.
 
-Wood boxes sat against the wall.
+At first there was only the drip of water, and the faint hum of the lamps, and the sound of their own breath. Then, under the floor, very faint and very slow, came a second sound. It was like a breath being drawn, and held, and let out again.
 
-Some were marked with white chalk.
+Someone was breathing below them.
 
-Salt.
-Oil.
-Nails.
+"Rat?" Rowan whispered, and froze with the lid of the box still in his hands.
 
-Eden saw the oil mark and thought of the line under the camp.
+Lysette's hand closed on Eden's sleeve in the dark. Her grip was cold through the wool. She did not look at him. She did not say anything. She only held on, hard, and he did not pull away, and neither of them said a word about it.
 
-He thought of Felix walking it alone.
+The breath came again, below the stone, long and deep and patient.
 
-He looked at Felix.
+Then the floor grate at the end of the passage rattled, once, from the inside.
 
-Felix was looking at the floor.
+"Back!" Lysette said.
 
-* * *
-
-The sound came first. A scrape.
-
-Soft. Then another.
-
-Rowan froze. "Rat?" he whispered.
-
-Lysette did not answer. She lowered the lamp.
-
-The light slid over the floor. Over the boxes. Over the dark gap between two crates.
-
-Something moved in the gap. Not a rat.
-
-A thin gray shape. Low to the stone.
-
-A Stalker, the thin kind he knew from training.
-
-Clara's hand went to her mouth. The shape moved again.
-
-Fast. Lysette grabbed Rowan's coat and yanked him back.
-
-"Back!" she said. The Stalker shot out from the crates.
-
-It went for Rowan's legs. Rowan stumbled.
-
-Eden stepped in front of him. The black shape hit his boot and scraped off.
-
-Rowan fell against the wall. The lamp swung. Shadows jumped.
+The thing came up out of the grate like a bolt from a crossbow. It was low, gray, and quick, a sleek shape with too many legs and a head that opened in three places. It hit the first box and sent salt flying in a white cloud across the stones. It struck at Rowan, who threw himself sideways into the wall with a yell and came up with his rifle in both hands.
 
 "Felix!" Lysette said.
 
-* * *
+Felix was already moving. He went down on one knee in the middle of the passage, still as stone, with his eyes closed and his rifle held low against his hip. His lips moved, very quickly, as if he were counting under his breath.
 
-Felix dropped to one knee. He shut his eyes.
+He opened his eyes.
 
-He held **[Nera]** tight and went still.
+"**[Osk]**," he said softly.
 
-The tunnel noise faded in his head. He listened for the path.
+He fired once. **[Nera]** spoke softly in his hands.
 
-One breath. One line. One shot.
+The shot was muffled, as if the rifle had been wrapped in wool. The ball went down the passage like a thread of smoke and struck the gray thing in the center of its body. It did not bang. It did not flash. It simply stopped the creature where it stood, mid-leap, and the shape slumped sideways across the salt and lay still.
 
-He fired once. The shot was soft.
+Rowan was shaking. He stared at the gray shape on the floor, and his rifle barrel wavered.
 
-Not a boom. A dull push of air.
+"What was that?" he whispered.
 
-The mana in it dropped low and tight.
+Felix sat back on his heels and let out a long breath. His hands were shaking now that the shot was over, and he pressed them flat against his thighs to make them stop. "My shot," he said.
 
-The Stalker jerked. It hit the wall and slid down.
+"It was not a shot," said Rowan. "It was a whisper."
 
-Gray dust came off it. Then it stopped moving.
+"That was my whisper." Felix stood up, unsteadily, and leaned against the wall. "Do not make me do that twice," he said.
 
-The tunnel went quiet around them for a long breath.
+"Once was enough," said Eden.
 
-The gray dust hung in the lamp light. Eden kept his hand on Rowan's shoulder.
+"Once was enough," said Eden.
 
-Rowan was shaking. "I am fine," Rowan said.
-
-He was not fine. Eden did not argue.
-
-Rowan stared at the gray shape on the floor. "What was that?" he whispered.
-
-Felix opened his eyes. "My shot," he said.
-
-Eden knew the name. **[Osk]**, a shot name he knew from training.
-
-A shot Felix made when he closed his eyes and listened. It went where the sound should be. It was quiet. It took all his focus.
-
-Felix stood up slowly. His face was pale.
-
-"Do not make me do that twice," he said.
-
-Clara let out a breath she had been holding. Rowan nodded fast.
-
-"Once was enough," he said. "Once was great. Amazing. I hated it." Felix leaned on the wall.
-
-His eyes were still shut for a moment. Then he opened them.
+"Once was great. Amazing. I hated it." Felix wiped his face with the back of his glove and looked at the floor. "The stone is warm, Eden."
 
 "Next time throw a rock first," he said.
 
@@ -288,174 +160,33 @@ His eyes were still shut for a moment. Then he opened them.
 
 "That was the bad version."
 
-* * *
-
-Lysette went to the Stalker. She did not touch it.
-
-She looked at the place where it had come from. A crack behind the boxes.
-
-Low. Narrow. Warm air moved through it.
-
-Eden felt it on his face. Lysette felt it too.
-
-She looked at Eden.
-
-For a second no one spoke.
-
-Then the lamp flickered.
-
-The dark moved.
-
-Lysette grabbed Eden's sleeve.
-
-Hard.
-
-He went still.
-
-She did not look at him. He did not look at her.
-
-Her fingers stayed on his sleeve for one breath. Two. Then she let go.
-
-No one said anything. Rowan was still staring at the gray dust.
-
-Clara was holding the wall. Felix checked the boxes.
-
-"Oil is here," he said. Lysette nodded once.
+"Oil is here," said the Wall Army man at the back, and set down a box with a grunt. Lysette nodded once.
 
 "Take the marked ones," she said. "Fast."
 
-They moved quick.
+She did not look at Eden while she said it. He did not look at her. They worked in silence, sliding the boxes along the wall, and when the last of the salt was stacked, Lysette counted the boxes twice in a whisper.
 
-No one talked.
+"All here?" Eden asked.
 
-The warm air kept coming through the crack.
+"All here," said Lysette.
 
-It touched Eden's wrist.
-
-He looked at the grate marks in the stone.
-
-Old iron.
-Old scratches.
-
-Someone had used this crack before.
-
-Not rats.
-
-Rats did not move oil boxes.
-
-Eden lifted a salt box and set it near the stair.
-
-His eyes went back to the crack.
-
-The air moved again.
-
-A breath.
-
-Maybe.
-
-He could not prove it.
-
-Lysette saw him looking.
-
-"Don't," she said.
-
-One word.
-
-Enough.
-
-* * *
-
-They carried the boxes up in silence.
-
-The crate wood was rough and cold.
-
-Eden's arms burned by the third box.
-
-Clara carried salt.
-Rowan carried too much and refused help.
-
-Felix took the oil box.
-
-At the top of the stair, the sergeant counted them.
-
-"All here?" he asked.
-
-"All here," Lysette said.
-
-The sergeant looked past her.
-
-His eyes went to the tunnel.
-
-"Anything down there?"
-
-Lysette's face stayed flat.
+"Anything down there?" asked the second Wall Army man, nervously, with his rifle pointed at the grate.
 
 "Rats," she said.
 
-The sergeant grunted.
+"Always rats," said the man, and wiped his forehead with his sleeve.
 
-"Always rats."
-
-He waved them away and turned back to his kettle.
-
-* * *
-
-They walked back across the yard.
-
-The clouds were lower now.
-
-The camp felt tight and crowded with tired people.
-
-Rowan talked too much because he was scared.
-
-Near the cook line he lifted a hand and waved.
-
-Two men by a supply truck waved back.
-
-They were not cadets.
-Not Wall Army either.
-
-One had a city coat.
-The other held a paper and did not look at it.
-
-Their eyes stayed on Rowan.
-
-Eden slowed.
-
-Felix saw it too.
-
-"Friends of yours?" Felix asked.
-
-Rowan turned.
+Felix moved up beside Eden and lowered his voice. "Friends of yours?" he asked, nodding at the grate.
 
 "Who?"
 
-The two men were already looking away.
+"Nobody," said Felix, and then, when he was sure no one else was listening, he gave a sharp little laugh. "Did you see that? Felix went like this and then boom. No, not boom. Soft boom. A quiet boom."
 
-"Nobody," Felix said.
+"Stop saying boom," Felix said, to no one.
 
-But his voice had changed.
+"You knew that tunnel was bad," Lysette said, quietly, behind them.
 
-Eden remembered the road.
-The watchers.
-The wrong smiles.
-
-Ashen watchers did not always wear black.
-Sometimes they looked like men waiting for bread.
-
-"Did you see that? Felix went like this and then boom. No, not boom. Soft boom. A quiet boom."
-
-"Stop saying boom," Felix said.
-
-Clara stayed close to Rowan on the walk back.
-
-Eden walked behind them.
-
-Lysette came up beside him.
-
-"You knew that tunnel was bad," she said.
-
-Eden kept his eyes ahead.
+It was not a question, and Eden did not answer it as one.
 
 "I knew it was a tunnel," he said.
 
@@ -463,132 +194,20 @@ Eden kept his eyes ahead.
 
 "It is the one I have."
 
-Lysette's jaw moved.
+She looked at him then, for the first time since the stair. Her eyes were dark in the lamplight. They were steady, and they did not blink.
 
-She wanted to push.
+"Yours are tied." She nodded at his boots.
 
-He could feel it.
+Eden looked down. One lace had come loose and trailed across the wet floor.
 
-But the yard was full of people.
+"Then I tied them wrong." He said it quietly.
 
-And she had grabbed his sleeve in the dark.
+Eden crouched and put his palm down. The stone under his hand was not cold. It had been waiting for him.
 
-Neither of them said that.
+It was warm. It was not the warmth of a stove, or of a body, or of anything that should have been under a wall in the middle of winter. It was the warmth of a place that was waiting.
 
-She walked ahead.
+"Mawgates are warm," he said, quietly, to nobody.
 
-Eden watched her go.
+Lysette, standing above him in the lamplight, did not ask him what he meant. She only knelt beside him and put her own hand flat on the stone next to his. She held it there and did not take it away.
 
-Her shoulders were tight.
-
-She was angry because she was scared.
-
-He knew that feeling.
-
-He just wore it quieter than she did, most days.
-
-He looked back once at the supply sheds.
-
-The grate sat low in the stone.
-
-From here it looked like nothing.
-
-That was the problem.
-
-Everything dangerous down here looked like nothing at first.
-
-Eden made himself remember that before he moved.
-
-* * *
-
-Near the store sheds, Eden stopped.
-
-"Go on," he said.
-
-Rowan looked back.
-
-"Why?"
-
-"Boot lace," Eden said.
-
-Rowan looked at his boots.
-
-"Yours are tied."
-
-"Then I tied them wrong."
-
-Rowan gave up.
-
-He followed Clara and Felix.
-
-Lysette stayed one second longer.
-
-Then she left too.
-
-Eden crouched by the grate beside the supply store.
-
-The grate was iron.
-Cold on top.
-
-He had come here to confirm it.
-The shed. The groundskeeper. The no-breath shadow.
-
-This was close.
-
-He put his hand near the bars.
-
-Warm air came up through the bars.
-
-Slow.
-
-Soft.
-
-Like breath from below.
-
-He waited.
-
-One count.
-Two.
-Three.
-
-The air came again.
-
-Not from the wind.
-The wind above was cold and empty.
-
-He bent closer.
-
-The dark under the grate was deep.
-
-He could not see a person.
-
-He could not hear words.
-
-But the air moved again.
-
-Warm.
-
-Alive.
-
-Not wind.
-Not steam.
-
-A breath.
-
-Eden stayed still.
-
-The grate bars pressed cold lines into his palm.
-
-Below them the dark breathed.
-
-Someone was down there in the dark below the store.
-
-Eden stood up.
-
-The storm had not broken.
-
-The camp had not broken.
-
-But under the store, below the grate, someone was breathing.
-
-And the tunnel floor was warm.
+The breath came again from below. Slow, deep, patient. Eden thought of the shield on his arm, in the dream, and of the one breath it was meant to give. It seemed to be counting them.

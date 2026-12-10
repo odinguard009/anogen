@@ -64,9 +64,8 @@ Tue 24 Nov. The dream: the Landlord complains about stale bread; when Eden asks 
 hook: question | open: who promised whom; the copied seal at the south gate; the water-country bridge | debts: Piers Lund; the Landlord's promise | knows: Lysette and Eden have the gray-line finding; Vesk knows about the Landlord name (from Eden's dream) | first-use: none
 
 ## Ch 16 - Chalk Line
-
-Wed 25 Nov PR 112. Prince Valerius posts a royal closure order for the lake and boathouse and has Kest draw a chalk line. He declares "This line is not crossed," and a gray wall of air stands on the chalk for one breath, costing him a breath. Students watch (one asks if he can swim holding a lantern). Valerius inspects the boat-store lock, sees it was worked, and tells Eden his men say the lock is wrong.
-hook: reveal | open: royal closure posted; chalk line enforced by breath-cost rule; lock found wrong | debts: Piers still missing; who tampered/used lock still open | knows: Eden secretly picked lock; Valerius suspects lock was wrong | first-use: Injunction line
+Wed 25 Nov. A Crown notice closes the lower lake, the boathouse and the boat-store. Crown Prince Valerius comes to the boathouse, draws a chalk line across the boat-store floor and says "This line is not crossed." A gray weight holds on the chalk for one breath: his power, Injunction, costs one breath per rule. He says his men found the boat-store lock wrong (fresh brass on old wood) and that a second set of small footprints went in and out (Eden's). He lets it go but says Eden did not report it. Ysolde has a letter asking Eden to the palace office at the end of the week, with Vesk. Felix: "A lake does not care what you want." Lysette: Valerius is waiting to see who Eden tells.
+hook: question | open: the palace summons; Valerius knows about the footprints; the lock | debts: Injunction costs; the chalk line | knows: Valerius knows Eden was in the boat-store; Ysolde knows of the summons; Felix knows Eden's middle name | first-use: Injunction (Valerius's rule-power, bold label not used; described plainly), Kest (guard spirit shield)
 
 ## Ch 17 - Dead Stamp
 

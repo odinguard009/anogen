@@ -1,38 +1,28 @@
-# Chapter 42: Thirteen Tents
-
-Friday morning came too bright. The snow in the camp had frozen into a hard white crust.
-
-Eden heard boots outside his tent before he heard the bell. Then he heard Lysette's voice.
+# Chapter 42: Thirteen Present
 
 "Roll call," she said. "Now."
 
-Eden sat up.
+Lysette stood at the end of the lower camp with her register open on one arm and a pencil behind each ear. It was a little before seven. The frost was still white on the tent ropes, and the cooks were still shouting at each other over the kettles. Half the squad was in bed, and the other half was pretending to be.
 
-His eyes felt full of sand. Three nights of tunnels sat in his shoulders and in his neck.
+The bread won the argument with the bell. Everyone who had been trying to sleep came out of their tents with their boots in their hands.
 
-Rowan was already up. He was trying to put his coat on and eat bread at the same time.
+"She is early," Rowan said through a mouthful of bread.
 
-The bread won. "She is early," Rowan said through the food.
-
-"She is always early," Eden said. Rowan looked at him.
+"She is always early," said Eden. Rowan looked at him sideways.
 
 "You look dead."
 
-"Good morning to you too," Eden said.
+"Good morning to you too," said Eden.
 
-* * *
+He had slept for three hours, on top of his blanket, in his coat. The tunnel was still in his head, warm and gray and full of small sounds. He did not say so. He stood beside his tent rope with his bowl in his hands and tried to look like a person who had slept.
 
-Lysette stood in the middle of the tent rows with her board. Her breath made short clouds in the cold.
+"Names," said Lysette.
 
-Cadets came out of tents in coats and boots and bad moods. Lysette did not wait for them to wake up.
-
-"Names," she said. A boy near the front yawned. Lysette looked at him. The yawn stopped.
-
-She went down the line.
+A boy near the front yawned, and the yawn went on a little too long. Lysette looked at him. The yawn stopped.
 
 "Jory."
 
-"Present."
+"Present," said Jory, quickly.
 
 "Marta."
 
@@ -40,489 +30,208 @@ She went down the line.
 
 "Rowan Tallis."
 
-Rowan swallowed bread.
-
-"Present!"
-
-Lysette's pencil tapped the board.
+"Present!" Rowan shouted, and waved his bread in the air, and two people behind him laughed.
 
 "Felix Ashgrove."
 
-From the third tent, Felix's voice came out flat.
-
-"Present."
+"Present," said Felix from the back, yawning himself. He had a bruise on his cheek the color of plums, from the snowball fight of the day before, and he looked as if he would like to be in any other place at all.
 
 "Clara Belmont."
 
-"Present," Clara said, soft and clear.
+"Present," said Clara, soft and clear, from beside the stove.
 
-Lysette kept going.
-
-A few names later, a cadet came out with his shirt on backward.
-
-Lysette did not even look down.
+Lysette marked the register with her pencil, one neat tick at a time, and then she frowned at the page, and then at the tents across the camp, where the flaps were still closed.
 
 "Fix it," she said.
 
-The boy looked at his shirt.
-
-"How did you know?"
-
-"I have eyes," Lysette said.
-
-Rowan whispered, "She has too many eyes."
-
-"Don't whisper," Lysette said.
-
-Rowan shut his mouth.
-
-Eden stood by his tent rope and tried to look like a person who had slept. Then Lysette said, "Eden Wren."
-
-Eden opened his mouth. A voice came from the far end of the row.
-
-"Present."
-
-It was his voice. It came from a different tent.
-
-Lysette's pencil stopped. Eden closed his mouth. Slowly.
-
-Rowan looked left. Then right. Then at Eden.
-
-He leaned in. "Did you just answer from over there?" he whispered.
-
-Eden said nothing. Lysette lifted her eyes from the board.
-
-"Again," she said. "Eden Wren."
-
-This time the answer came from the tent behind her. "Present."
-
-The same voice. Calm. Bored. A little annoyed.
-
-Eden stood very still. Lysette turned.
-
-The cadets turned with her. No one came out of the tent.
-
-Lysette walked to it and pulled the flap open. Empty.
-
-She stepped back. Her eyes narrowed.
-
-"Eden Wren," she said again.
-
-"Present," said a voice from the tent on the left.
-
-Another tent flap moved. No Eden.
-
-Lysette's jaw tightened.
-
-"Present," said another voice, from the far row.
-
-"Present," said another, closer.
-
-"Present."
-
-"Present."
-
-The camp went quiet. Then someone snorted. Then Rowan laughed.
-
-He tried to hide it and failed. Lysette looked at the row of tents as if they had insulted her family.
-
-Thirteen tents. Thirteen answers. One Eden.
-
-She knew the trick. Eden could see it in her face.
-
-She also knew she would have to open every tent, count every body, and stand in the cold while doing it. The wind blew snow off a rope.
-
-Lysette's eye twitched. "Enough," she said.
-
-The voices stopped. She wrote something on her board. Hard.
-
-The pencil did not break. That was worse.
-
-"Everyone to breakfast," she said. "If I hear one more voice from a tent, I will make you all run."
-
-Rowan raised his hand.
-
-"Even if it is his real voice?"
-
-"Especially then," Lysette said.
+Okoru, who had been sitting on the step with his iron hand in his lap and his tea in the other, looked up at the sound of it and shook his head slowly. He did not say anything. He only stood, and walked along the row of tents with his boots crunching in the frost, and tapped each tent pole once with the knuckle of his good hand as he passed. Eden watched him do it and did not know why. When Okoru came back, he sat down again and looked at the register as if it had done something wrong.
 
 * * *
 
-Eden found Vesk behind the supply tent. Vesk sat on a crate and ate an apple.
+The trouble began on the third name.
 
-He looked pleased with himself. "Thirteen?" Eden said.
+"Eden Wren," said Lysette, looking down at the register.
 
-"Fourteen," Vesk said. "One was from the kettle."
+Eden stood up straight. "Present."
 
-Eden stared at him.
+Lysette's pencil did not move. She looked up. "Did you just answer from over there?" she asked.
+
+Eden turned. He was standing exactly where he had been standing for a minute, beside his tent rope, with his bowl in one hand. He had not moved an inch.
+
+"Over where?" he said.
+
+"Over there, behind the stove."
+
+"I am here."
+
+"Then why did I hear you over there?"
+
+He leaned in toward Rowan, and whispered, "Did I just answer from over there?"
+
+"You answered from everywhere," Rowan whispered back, delighted. "It's great."
+
+"Don't whisper," said Lysette. "Again. Eden Wren."
+
+This time the answer came from the tent behind her. It was low and clear and familiar, the voice of a boy who had slept too little and was trying to be polite about it.
+
+"Present."
+
+Lysette did not turn round at once. She stood still with her pencil in her hand, and Eden saw her shoulders go up under her coat, and then come slowly back down.
+
+"Eden Wren," she said again, carefully.
+
+"Present," said a voice from the tent on the left.
+
+"Present," said another voice, from the far row, where there was no one at all.
+
+"Present," said another, closer, from the back of the stove. Eden could not tell, from where he stood, whether the voice had come from the stove or from the air above it, and he suspected that was the point.
+
+"Present," said a fourth, from somewhere near the kettle.
+
+"Present," said a fifth, and then a sixth, and by the time Lysette had turned all the way round, there were voices answering from etent in the lower camp, and eone of them sounded exactly like Eden.
+
+Lysette's eye twitched.
+
+"Enough," she said.
+
+* * *
+
+Nobody in the camp was foolish enough to laugh at her. Several of them were very nearly brave enough to smile.
+
+"Everyone to breakfast," Lysette said, in the voice she used when the thing was not funny and the squad knew it. "If I hear one more voice from a tent, I will make you all run."
+
+"Even if it is his real voice?" asked Rowan innocently.
+
+"Especially then," said Lysette, and walked off toward the kitchen with her register under her arm.
+
+Eden let out his breath.
+
+Beside his cot, a tall figure was sitting on the edge of the bench, eating bread with great enjoyment. He had the look of a man who had been pleased with himself all morning and did not intend to stop. Eden could see him clearly for once, in the thin winter light: a dark, long-limbed shape with a face that was never quite there when you looked straight at it.
+
+"Thirteen?" said Eden under his breath.
+
+"Fourteen," said Vesk. "One was from the kettle."
 
 "The kettle does not talk."
 
 "It did today."
 
-Eden rubbed his face. "She almost opened every tent."
+Eden rubbed his face with both hands. "She almost opened every tent."
 
-"She almost did many things," Vesk said. "Then she chose breakfast."
+"She almost did many things," said Vesk. "Then she chose breakfast."
 
 "That was Gorrath too, wasn't it?"
 
-Vesk took another bite. "I told him to cover your cot. You were already back." He chewed. "Gorrath likes tents. They have corners."
+Vesk took another bite. "I told him to cover your cot. You were already back." He chewed slowly and swallowed. "Gorrath likes tents. They have canvas, and canvas holds voices well. He spread his answer across thirteen shadows and let each one speak once. Nobody counts the shadows. They count the voices, and the voices all said the same thing."
 
-That was not an answer. It was also an answer.
+Eden thought about that. It was not comforting, but it was clever.
 
-Eden looked toward the row of tents. For a moment he thought he saw a shape behind one canvas wall.
+"Tell him thanks," he said.
 
-Wide shoulders. Still as stone.
-
-Then a cadet walked past and the shape was just a pile of packs. Maybe.
-
-With Gorrath, maybe was normal. "Tell him thanks," Eden said.
-
-Vesk shrugged.
-
-"Tell him yourself," he said. "He likes thanks. He keeps them."
+"Tell him yourself," said Vesk. "He likes thanks. He keeps them."
 
 "How does a shadow hold thanks?"
 
-"Badly," Vesk said. "But he tries."
-
-Eden shook his head and went to find bread.
-
-The bread was hard and cold. He ate it anyway. His legs still ached from the tunnel stairs. His eyes wanted sleep more than food.
-
-He sat on a crate and let the noise of camp move around him. For now, that was enough.
+"Badly," said Vesk. "But he tries."
 
 * * *
 
-The snowball war started after breakfast. No one planned it.
+The snowball war started at noon, on the open ground behind the kitchens, and it was Felix who began it.
 
-Or maybe Seraphine planned it. With Seraphine it was hard to tell.
+He had been sitting on a crate with his rifle case across his knees, sulking about the bruise. He had a lump of snow in each hand and he was packing them both carefully, with the faint, dedicated look of a man who had decided that his life was going to be better this afternoon, whatever anyone else thought.
 
-Rowan threw the first one. He said it was an accident.
+Rowan saw him first. Rowan always saw him first.
 
-The snowball hit Felix in the shoulder. Felix looked down at the snow on his coat.
+"Accident," Rowan said, and threw a snowball that hit Felix square on the back of the neck.
 
-Then he looked up at Rowan. "Accident," Rowan said.
+Felix turned around very slowly. "Accident?"
 
-Felix nodded once. He bent down, made a snowball, and packed it carefully.
+"See? Accident!" Rowan grinned, and ducked behind the water barrel.
 
-Then he threw it at Rowan's face. It hit dead center.
+The yard broke into noise at once. Snowballs flew from every corner. A cook came out of the kitchen with a ladle and was struck on the shoulder and went back inside shouting. Clara sat calmly on her upturned bucket and threw her snowballs with a neat, practiced little flick, one at a time, and hit exactly what she aimed at. Felix dived behind a crate and came up with a fistful of snow and his rifle case clutched against his chest like a shield.
 
-Rowan fell over backward into the snow. Clara covered her mouth.
+"Fight back!" Rowan yelled from the ground, where he had been knocked over and was now laughing too hard to get up.
 
-She was too late. The laugh came out.
-
-That was when the camp broke. Cadets came running from three rows of tents.
-
-Some still had bread in their hands. One still had a spoon.
-
-Someone made a snowball too big and dropped it on his own foot. Rowan pointed at him.
-
-"See? Accident!"
-
-Then Rowan got hit in the back of the head.
-
-Cadets grabbed snow. Someone shouted. Someone else screamed and got hit in the ear.
-
-A white ball flew past Eden's head. He stepped aside.
-
-Another one came. He stepped aside again.
-
-"Fight back!" Rowan yelled from the ground.
-
-"I am busy," Eden said.
+"I am busy," said Eden, from behind a stack of firewood.
 
 "Busy doing what?"
 
 "Not getting hit."
 
-Seraphine came around the tent corner like a red ribbon in a storm. Her cheeks were bright, her eyes were bright, and she had three snowballs in her arms.
+Seraphine came round the corner of the kitchen at a run, with her cap pushed back and her hair full of snow. She had two snowballs, one in each hand, and her face was bright and wicked.
 
-"Felix Ashgrove!" she called. Felix turned.
+"Felix Ashgrove!" she called.
 
-"Do not," he said. Seraphine threw.
+Felix turned.
 
-The snowball flew past Felix. It missed his head. It missed his shoulder. It went straight into his open rifle case.
+"Do not," he said.
 
-There was a soft wet sound. Felix looked down into the case.
+Seraphine threw.
 
-Snow sat on the cloth inside it. Seraphine put both hands on her hips.
+The snowball went straight into the open end of his rifle case, which he had been holding up in front of his face, and stuck there, neat and white and perfectly placed.
 
-"Fair hit," she said. Felix closed his eyes for one second.
+Felix looked down at the case, and then at Seraphine. He had clearly expected to win the afternoon, and now he was not sure he had won the morning either.
 
-"That is not how this works," he said.
+"Fair hit," she said.
 
-"It went in," Seraphine said. "It counts."
+"That is not how this works," said Felix.
 
-Rowan got up with snow in his hair. "It counts!" he shouted.
+"It went in," said Seraphine. "It counts."
 
-Felix looked at Eden. Eden looked away.
+"It counts!" shouted Rowan, from the ground, with snow in his hair.
 
-He was not part of this. A snowball hit his shoulder anyway.
+Felix took the case from his face, shook it out, and looked at the damp patch on the front of his coat. "It does not count," he said, with dignity. "It was a rifle case."
 
-Eden looked down at the snow. Then he looked at Rowan.
-
-Rowan pointed at Clara. Clara pointed at Seraphine. Seraphine pointed at Felix.
-
-Felix did not point at anyone. He just threw another snowball.
-
-It hit Rowan in the chest. "Traitor!" Rowan yelled.
-
-"I was aiming for the prince's sister," Felix said.
-
-Seraphine gasped.
-
-"Bad aim!" she said.
-
-"Good aim," Felix said.
-
-She threw two snowballs at once. One missed. One hit his boot.
-
-Felix looked at his boot. "Still not my face," he said.
-
-"I can fix that," Seraphine said. Eden stepped behind a barrel.
-
-A snowball hit the barrel where his head had been. He stayed behind the barrel.
-
-This was better.
+"It was a target," said Seraphine, and bent to make another snowball.
 
 * * *
 
-The war went on until noon.
+Lysette came out of the kitchen in the middle of it. She had her register under one arm and a cup of tea in the other hand, and she stopped at the edge of the yard and looked at the battlefield for a long time.
 
-By then everyone was wet, cold, and laughing.
+Snow was everywhere. It was in the water barrel and the firewood and on the kitchen steps. It was on the cook's ladle and on Clara's hat and in Rowan's collar. Felix had a face full of it and was spitting. Seraphine was laughing so hard she had to hold on to the door.
 
-Rowan had snow down his neck.
+Eden saw Lysette's eyes move across the yard, from face to face, and then stop on him.
 
-Seraphine had lost one boot and found it again.
+"You," she said, clearly.
 
-Felix had cleaned his rifle case twice.
+He ducked behind the stack of firewood. A snowball hit the wood beside his ear and burst into powder.
 
-Clara sat on a crate near the fire barrel with a blanket around her shoulders.
+"Where do you actually go at night?" Lysette said.
 
-Rowan dropped down beside her.
-
-He was still grinning.
-
-"Did you see that throw?" he asked.
-
-"Which one?" Clara said. "The one that hit your face?"
-
-Rowan thought about it.
-
-"Yes," he said.
-
-Clara laughed.
-
-She pulled the blanket wider.
-
-Rowan looked at the blanket.
-
-Then at her.
-
-Clara rolled her eyes.
-
-"Sit," she said.
-
-Rowan sat closer.
-
-She put the blanket over both of them.
-
-It was a small thing.
-
-No one made a speech.
-
-Rowan just sat there, warm and happy, with snow melting in his hair.
-
-Clara looked at the fire barrel.
-
-Her smile stayed.
-
-Eden saw them from across the yard.
-
-Rowan said something with his hands.
-Clara laughed and shook her head.
-Rowan said it again, bigger.
-
-It was stupid.
-
-It was also easy to watch.
-
-Eden looked away first.
-
-He gave them the space.
-
-Lysette was still writing names on her board near the tents.
-She looked down at the page, then at the row of tents, then at the page again.
-
-She knew something was wrong.
-
-She just could not prove which wrong thing it was.
-
-That was the best kind of wrong.
-
-* * *
-
-Lysette found Eden by the water buckets.
-
-The camp had gone quieter.
-
-Most cadets were drying coats and boots.
-
-Lysette held her board under one arm.
-
-She looked tired.
-
-More tired than angry.
-
-That was dangerous in a different way.
-
-"Walk," she said.
-
-Eden walked with her.
-
-They went past the tents.
-
-Past the fire barrel.
-
-Past the place where Rowan had fallen in the snow.
-
-Lysette stopped near the empty side of the camp.
-
-She looked at him.
-
-"Where do you actually go at night?" she said.
-
-Eden kept his face plain.
+He stayed behind the wood. He could feel her eyes on him through it.
 
 "The roof," he said.
 
-Lysette looked up.
+There was a long silence.
 
-There was no roof.
+"There is no roof," said Lysette quietly. "Not on this side of the camp. I have walked round every hut twice this week. There is only the slope, and the drain, and the Wall."
 
-Only tents.
+Eden said nothing.
 
-And snow.
+Lysette looked at him a moment longer, then at the wood, then at the snow melting on her cup. Then she sighed, very deliberately, and turned on her heel and walked back toward the kitchen.
 
-And the Wall far behind them.
+"I am too tired for this," she said, to nobody. "Felix, your rifle case is in the tea."
 
-She looked back at him.
+"It is a fair hit," said Felix, bitterly, from the snow.
 
-Eden waited.
+* * *
 
-For a moment he thought she would push.
+Dinner was thin stew with lumps of old carrot in it, eaten standing up at the kitchen door because the benches were still wet from the snow. Eden ate his bowl and kept his eyes on the bowl. Across the yard, Lysette sat alone on the step with her register on her knees and her tea going cold beside her. She had not come back for a second cup. She had not called the roll again, either, though Eden could feel the question of it hanging over the camp like smoke.
 
-He thought she would shout.
+Rowan came and stood beside him, chewing.
 
-He thought she would open every tent again and count every body by hand.
+"She was not angry," Rowan said.
 
-Lysette blinked slowly.
+"No."
 
-Then she turned away.
+"She was tired."
 
-"I am too tired for this," she said.
+"Yes."
 
-Eden stood in the snow and watched her go.
+"Tired people are the worst," said Rowan, with the wisdom of someone who had been up since five. "They do not shout. They just look at you until you feel like a bad line in a register."
 
-He let out a breath.
+Eden almost laughed. He did not. He finished his stew, and set his bowl on the step beside Lysette's cup, and went off to find a dry shirt.
 
-Not a big one.
+Eden stood up, slowly, from behind the firewood. He was covered in powder from the shoulders down. Clara, watching from her bucket, lifted one hand and waved at him very gently, and then, when Rowan came up behind her and sat down beside her on the bucket without asking, she pulled the blanket off her own shoulders and wrapped it round both of them.
 
-Just enough.
-
-He knew he had been lucky.
-
-Lysette was sharp.
-On a normal day she would have opened every tent.
-She would have counted boots, blankets, and lies.
-
-Today she was tired.
-
-The Wall did that to people.
-
-It made even sharp people choose rest.
-
-Eden felt bad about that.
-
-Only a little.
-
-He still needed the nights.
-
-At least the camp had laughed today.
-
-That mattered too.
-People who laughed were still people.
-They were not just boots in a line and names on a board.
-
-Eden picked up a bucket and carried it toward the fire barrel.
-
-If he looked useful, maybe Lysette would stop looking at him.
-
-It was a weak plan.
-
-It was still a plan.
-
-Rowan waved at him with both arms.
-
-Eden lifted the bucket a little higher and kept walking, without looking back at her at all.
-
-Behind him, Rowan laughed again.
-
-A snowball hit a bucket.
-
-Seraphine shouted, "Fair hit!"
-
-Felix said, "It was a bucket."
-
-And for one cold morning, the camp felt almost normal.
-
-Eden went back to the tents.
-
-Rowan was still telling the story of the roll call to anyone who would listen.
-
-"Thirteen voices!" he said. "From thirteen tents! I heard him in all of them!"
-
-"You heard one voice," Clara said.
-
-"It sounded like many."
-
-"It sounded like trouble," Felix said.
-
-Seraphine kicked snow at him.
-
-He stepped aside.
-
-The snow hit Rowan instead.
-
-Rowan threw his hands up.
-
-"Why is it always me?"
-
-"Big target," Felix said.
-
-Seraphine laughed.
-
-Even Clara laughed.
-
-Eden sat on a crate and watched them.
-
-The camp was still cold.
-The Wall was still there.
-The tunnel was still warm under the stone.
-
-But for a little while the only thing flying was snow.
-
-He took the bread from his pocket and ate it slowly.
-
-Someone shouted his name from the wrong tent again.
-
-Eden did not look.
-
-Lysette did.
-
-She closed her eyes.
-
-"No," she said to no one.
-
-Eden almost smiled.
+Eden did not look away this time. He let them have it.

@@ -453,5 +453,31 @@
       "pacing_shape": "single long scene",
       "hook_type": "question left open"
     }
+  },
+  {
+    "chapter": 86,
+    "picks": {
+      "opening_type": "an odd small observation",
+      "scene_shape": "preparation then execution",
+      "tension_type": "moral dilemma",
+      "emotional_tone": "relief with a catch",
+      "comic_device": "comic timing in the middle of a plan",
+      "conflict_type": "team fight with roles",
+      "pacing_shape": "fast dialogue sprint, then one slow paragraph",
+      "hook_type": "a countdown number changes"
+    }
+  },
+  {
+    "chapter": 87,
+    "picks": {
+      "opening_type": "mid-argument, no context given",
+      "scene_shape": "ensemble scene with conflicting goals",
+      "tension_type": "a secret one slip from being said aloud",
+      "emotional_tone": "loneliness",
+      "comic_device": "dry self-deprecation",
+      "conflict_type": "escape under pressure",
+      "pacing_shape": "two spikes with a breather",
+      "hook_type": "a small lie gets caught by the wrong person"
+    }
   }
 ]

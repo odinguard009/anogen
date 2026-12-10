@@ -1,160 +1,122 @@
 # Chapter 15: South Road
 
-The south road smelled of wet stone and ash on Tuesday morning.
+The south road lay gray under low clouds on Tuesday morning.
 
-It was the twenty-fourth of November.
-Eden walked the verge beside Lysette with his collar up and his eyes on the ditch.
+It was the twenty-fourth of November, and the rain had stopped before dawn. The road still held water in its ruts. Wheel lines cut through the mud and ran south. Eden walked the verge beside Lysette with his collar up and his eyes on the ditch.
 
-The rain had stopped before dawn, but the road still held water in its ruts.
-Wheels had cut through the mud and left dark lines running south.
+Lysette held the lantern register under her arm in a wax wrap. She had not let the clerk keep it. She had not let Ysolde lock it away either.
 
-Lysette held the lantern register under her arm in a wax wrap.
-She had not let the clerk keep it.
-She had not let Ysolde lock it away either.
+"I need to see the road," she had said. So they were here.
 
-"I need to see the road," she had said.
+A police truck had passed this way on the night of the sixteenth. That was what Ione Marsh had heard through the cellar wall. A truck, after the lamp went out.
 
-So they were here.
-
-A police lantern truck had passed this way in the night eight days ago.
-That was what Ione had heard.
-A truck, after the lamp went out.
-
-The road had dried in places and not in others. Where the wheels had pressed deepest, the water still sat brown and still. Eden stepped around those ruts and looked at the fence line.
-
-Gray dust did not stay on open road for long.
-Rain took it.
-Wind took it.
-Boots took it.
-
-If there was still a line on the wire, it meant the road had kept something.
+If the truck was real, the road had to remember something. Roads remembered in bad ways: mud, broken grass, metal, ash.
 
 Eden crouched by the ditch.
 
-"Here," he said.
+"Here," he said. Lysette came closer.
 
-Lysette came closer.
+A thin line of gray dust lay on the wire that ran along the low road fence. It clung to the metal in a faint smear, the way ash clung to a wick.
 
-A thin line of gray dust lay on the wire that ran along the low road fence.
-It clung to the metal in a faint smear, the way ash clung to a wick.
+Veil gray dust. Eden did not touch it. He looked south.
 
-Veil gray dust.
-
-Eden did not touch it.
-
-He looked south.
-
-The wire ran with the road.
-The smear thinned, then showed again where the fence dipped.
+The wire ran with the road. The smear thinned, then showed again where the fence dipped.
 
 "South," he said.
-Lysette looked at the line. Her face stayed calm. Her hand tightened on the register.
-"Not north," she said.
+
+Lysette looked at the line. Her face stayed calm, but her hand tightened on the register. "Not north," she said.
+
 "No."
 
-She looked down the road as if she could make it give the answer back.
-
-The road gave nothing. Only mud, water, and the dark line south.
+She looked down the road as if she could make it give the answer back. The road gave nothing. Only mud, water, and the dark line south.
 
 They followed it for half an hour.
 
 The smear on the wire came and went. At a bend by a dead tree it was thicker, caught in a knot of old grass.
 
-Eden stopped.
-
-Lysette stopped beside him.
+Eden stopped. Lysette stopped beside him.
 
 "That is where something waited," she said.
 
 Eden nodded.
 
-He could see it without seeing it.
-A truck slowing.
-A lamp going out.
-A hand on a boy's shoulder.
+He could see it without seeing it. A truck slowing. A lamp going out. A hand on a boy's shoulder.
 
-The road was empty now. A crow sat on the dead tree and watched them with one black eye, then dropped to the mud and hopped away.
+The road was empty now. A crow sat on the dead tree and watched them with one black eye, then dropped to the mud and hopped away. Eden looked at the ground under the wire. There were wheel marks in the softer edge of the road. Not fresh. Not old enough to be gone.
 
-Eden looked at the ground under the wire.
+Lysette opened the wax wrap and pulled out the lantern register. The pages were damp at the corners. She found the line with her finger.
 
-There were wheel marks in the softer edge of the road. Not fresh. Not old enough to be gone.
+"Piers Lund," she said.
 
-He crouched and put his hand near the mark without touching it.
+The name sat on the page in neat black ink. Year 5. Night duty line. A lamp mark beside it.
 
-"Heavy," he said.
+Piers Lund, the third missing student. Eden looked at the mark. A small line through the lamp box.
 
-Lysette crouched too.
+Out.
 
-"A truck," she said.
+"Why did the lantern for the third name go out?" Lysette asked.
 
-"Or more than one."
+She asked it like the register could answer.
 
-She looked along the bend. The trees here stood close to the road. Anyone waiting would have been hard to see from the north.
+It could not.
 
-That mattered.
+Eden looked at the road again.
 
-He kept his eyes on the wire.
+"Because someone wanted it out," he said.
 
-Lysette opened the wax wrap and pulled the register out far enough to see the page.
+Lysette's mouth tightened.
 
-"Lantern fourteen," she said.
+"That is an answer," she said. "It is not a name."
 
-The number sat there in the neat office hand.
+"No."
 
-The third missing student.
+She wrapped the register again and held it close.
 
-Lysette had not said the name out loud since the infirmary.
+"I keep this," she said.
 
-She said it now.
+Eden did not argue.
 
-"Piers Lund."
+If the register went back to the wrong desk, the line would change. The lamp would have been broken. The boy would have been careless. The truck would become weather.
 
-The name sounded too small for the road.
+He had seen paper do worse magic than any spell.
 
-Eden looked at the register.
+Lysette crouched beside him and touched the wire with one gloved finger.
 
-Piers Lund. Year 5. The third one.
+"Don't," Eden said.
 
-Lysette's finger rested beside the lantern mark.
+She stopped.
 
-"Why did the boat-store lamp go out before they moved him?" she asked.
+"I wasn't going to take it," she said.
 
-Eden did not answer at once.
-He had seen the boat-store lamp. He had seen the rafter lantern die when the Veil fell.
-A lamp could go out because the oil was gone. A lamp could go out because a hand turned it down.
-A lamp could go out because someone wanted dark.
-"I don't know," he said.
-Lysette looked at him.
-"That is not the same as nothing," she said.
-"No," Eden said.
+"Good."
 
-She wrapped the register again.
+She looked at him.
 
-The wind pushed at her coat. For a while they walked without speaking.
+"I was going to feel if it's still loose."
 
-The south road bent past a row of bare trees and a stone marker with its numbers worn off.
-A farm vehicle had broken down near the marker, one wheel in the mud.
-The driver was gone.
-A boy sat on the wall beside it eating bread.
+Eden looked at the gray smear.
 
-He looked up as they passed.
+It sat on the wire like old ash.
 
-"You look lost," he said.
+"Loose means recent," he said.
 
-"We're not," Lysette said.
+"Recent means Monday night can still be true," Lysette said.
 
-The boy shrugged and went back to his bread.
+He nodded.
 
-Eden kept walking and kept the boy in the corner of his eye.
+She tapped the wire once, light.
 
-He looked back once at the broken wheel. Ordinary trouble on an ordinary road. It made the other thing feel colder, because this road knew how to hide bigger trouble in plain sight.
+A little gray dust fell onto the mud.
+
+Lysette did not smile.
+
+But her eyes sharpened.
+
+"Still loose," she said.
 
 * * *
 
-The old road inn sat where the south road met the mill track.
-
-Its sign hung crooked.
-Its yard was empty except for a mule and two buckets.
+The old road inn sat where the south road met the mill track. Its sign hung crooked. Its yard was empty except for a mule and two buckets.
 
 The landlord came out wiping his hands on a cloth.
 
@@ -162,39 +124,27 @@ He was a broad man with a red nose and a voice that had complained for years and
 
 "Road's mud," he said. "Bread's old. Tea's worse. If you're here for comfort, turn around."
 
-Lysette stopped in front of him.
+Lysette stopped in front of him. "We're here for a question," she said.
 
-"We're here for a question," she said.
-
-The landlord looked at her coat.
-Then at Eden.
+The landlord looked at her coat. Then at Eden.
 
 "Committee," he said.
 
 "Yes," Lysette said.
 
-The landlord made a face.
-
-"That means no comfort and still questions," he said.
+The landlord made a face. "That means no comfort and still questions," he said.
 
 Lysette did not smile.
 
 "A truck came through on Monday night," she said. "Late. Police seal."
 
-The landlord scratched his jaw.
-
-"Trucks come through," he said.
+The landlord scratched his jaw. "Trucks come through," he said.
 
 "This one had a lamp," Eden said.
 
-The landlord squinted at him.
+The landlord squinted at him. "All trucks have lamps. That's how trucks work. I should know. I stand here and hate them."
 
-"All trucks have lamps," he said. "That's how trucks work. I should know. I stand here and hate them."
-
-He looked back toward the inn door as he said it.
-
-The look was quick.
-Quick enough to mean something.
+He looked back toward the inn door as he said it. The look was quick. Quick enough to mean something.
 
 Lysette saw it too.
 
@@ -208,107 +158,113 @@ The landlord leaned against the post.
 
 "I always remember bad bread," he said. "It is a gift."
 
-He tried to smile.
+He pointed toward the inn.
 
-It did not hold.
+"That loaf came in hard on the outside and wet in the middle. Wet. In bread. How does a man do that? You need talent. Bad talent, but talent."
 
-Lysette took out the register.
+Lysette stared at him.
 
-She did not open it.
-She held it so he could see the seal.
+The landlord kept going.
 
-"Did the lamp go out?" she asked.
+"And the crust. You could hammer nails with it. I gave a piece to the mule and the mule looked at me like I'd insulted his family."
 
-The landlord opened his mouth.
+Eden almost said something.
 
-Then he stopped.
+He did not.
 
-The yard was quiet.
-The mule stamped once.
+The bread talk was stupid.
 
-The landlord looked at the road.
+But stupid talk made people loose.
 
-His face changed.
+Eden watched his hands.
 
-Not much.
-Just enough.
+The cloth kept twisting.
 
-"I promised someone," he said.
+People talked with their hands when their mouth was trying to lie.
 
-The words came out flat.
+"Was the bread why the lamp went out?" Eden asked.
 
-Lysette went still.
-"Promised who?" she asked.
-The landlord blinked.
+The landlord snorted.
 
-He looked at her as if he had forgotten she was there.
+"Bad bread can ruin a life," he said. "But no. Bread is bread."
 
-"What?" he said.
+He opened his mouth again.
 
-Lysette's voice stayed even.
+"The flour came in wet. The baker says it was dry. I say the baker has eyes for decoration."And the salt..."
 
-"You said you promised someone," she said.
+He frowned at the yard like the salt had personally wronged him.
 
-The landlord frowned.
+"Salt's meant to be salt. Simple thing. You put it in. Food gets better. This salt made the soup taste like a wet coin."
 
-"Did I?" he said.
+Lysette's eye twitched.
 
-Eden watched him.
+Eden kept his face still.
 
-The man was not smiling now.
-He looked tired.
-He looked confused.
-He looked like a door had closed behind his own words.
+The landlord lifted one finger.
 
-"The truck," Lysette said. "The lamp. The road."
+"And another thing..."
 
-The landlord rubbed his forehead.
+He stopped.
 
-"Bread's bad this week," he said. "That I remember. Came in wet. Tastes like old rope."
+His eyes went to the road.
 
-He looked at the bucket in his hand.
+The words died in his mouth.
 
-Then at the mule.
+The yard went quiet. Even the mule stopped chewing. Lysette waited.
 
-Then at Lysette.
+The landlord blinked once.
 
 "What was I saying?" he asked.
 
-"Bread," Eden said.
+Eden felt the change. Not fear on the face. A gap, like a thought had been pulled out by the root.
 
-The landlord nodded. "Right. Bad bread. The worst. Came in soft and sat there like it had given up."
-
-He kept going.
-
-He complained about the flour.
-He complained about the baker.
-He complained about the road mud and the price of salt.
-
-Lysette waited through all of it.
-
-When he stopped for breath, she asked again.
-
-"The truck," she said.
-
-The landlord waved a hand.
-
-"Lots of trucks," he said. "South road. North road. All bad. All loud. You want tea?"
-
-"No," Lysette said.
-
-Eden stepped in before the landlord could bury it under bread again.
-
-"You promised someone," he said.
+"Bad bread," Eden said.
 
 The landlord looked at him.
 
-For a moment Eden thought he would say it again.
+"Right," he said slowly. "Bad bread." He did not sound sure.
 
-The man's eyes flicked to the south road.
+Lysette stepped closer.
 
-His mouth opened.
+"You were talking about the truck," she said.
 
-Then he shut it.
+The landlord frowned.
+
+"Was I?"
+
+"Yes."
+
+He rubbed his forehead.
+
+"Maybe I was," he said. "Maybe I said too much to too many people and now my head's full of mud."
+
+"Who did you say too much to?" Eden asked.
+
+The landlord's eyes moved to the south road again.
+
+For a moment his face changed.
+
+Not annoyed.
+
+Not joking.
+
+Tired.
+
+Scared.
+
+"I promised someone," he said.
+
+The words came out plain.
+
+Then he seemed to hear them.
+
+Lysette went still.
+
+"Promised who?" she asked.
+
+The landlord blinked. His mouth opened. Nothing came.
+
+He looked at Eden. He looked at Lysette. He looked at the road.
 
 "I forgot," he said.
 
@@ -316,9 +272,19 @@ Lysette held his gaze.
 
 "No," she said. "You didn't."
 
-The landlord picked up one of the buckets. "I got work," he said. He walked back into the inn and the door closed.
+The landlord picked up one of the buckets.
 
-Lysette stood in the yard with the register under her arm. The mule chewed. Eden looked at the closed door.
+"I got work," he said.
+
+He walked back into the inn and the door closed.
+
+The latch fell into place.
+
+Lysette stood in the yard with the register under her arm.
+
+The mule chewed again.
+
+Eden looked at the closed door.
 
 "He heard himself," Lysette said.
 
@@ -336,10 +302,9 @@ The road ran on between bare trees.
 
 Eden had no answer.
 
-He took out his notebook.
+He took out his notebook from his coat.
 
-The page was bent from his pocket.
-The pencil was blunt.
+The page was bent from his pocket. The pencil was blunt.
 
 He wrote one line in his own hand.
 
@@ -353,11 +318,15 @@ He wrote one more.
 
 Landlord: I promised someone.
 
-Lysette watched the pencil move.
+Lysette watched the pencil move. Eden closed the notebook and put it back in his coat.
 
 "Good," she said.
 
 It was the same word Ysolde used when she meant a box checked.
+
+Eden did not hate it this time.
+
+A written line was better than a clean road.
 
 They left the inn yard and walked back to the marker.
 
@@ -366,88 +335,127 @@ The wind came colder from the south.
 Lysette stopped once and looked at the road again.
 
 "If the truck kept going," she said, "it passes the south gate."
+
 "Yes," Eden said.
+
 "And if it passed the gate," she said, "someone wrote that down too."
-Eden nodded.
-That was the next paper. The next lie. The next place where a name could be made wrong.
 
-They stood there until the road was empty.
+"Maybe."
 
-Lysette pulled the register out again and looked at the page.
-Piers Lund. The ink had not changed. The road had.
+"Maybe is not enough."
 
-"We can put the road in a report," she said.
+Eden looked at the dark line in the mud.
 
-"Yes," Eden said.
+The road had given them gray dust, wheel marks, and one man too scared to finish his own sentence.
 
-"We can't put him back with a report."
+It was not nothing.
 
-Eden said nothing. She was right.
-He looked south one more time. The trees hid the bend. The bend hid whatever came after it.
+It was also not a boy.
 
-A road could carry anything if the paper on it was good enough.
+"No," he said. "It isn't."
 
-Then they turned back north.
+Lysette tucked the register under her coat.
 
-Behind them, the south road kept its mud and its silence.
+"I hate this road," she said.
+
+Eden looked south.
+
+"It goes somewhere," he said.
+
+"That's what I hate."
 
 * * *
 
-On Monday the thirtieth, Ysolde's message found Eden before first bell.
+On Monday the thirtieth, the south gate clerk sent word up the hill.
 
-The runner handed it over at the stair and was gone before Eden could ask a question.
+Lysette found Eden by the practice yard and held up the note.
 
-Truck found empty at south gate.
-No student.
+"Found it," she said.
+
+They went down together.
+
+The truck sat inside the south gate yard with its wheels muddy and its lamp box open.
+
 No driver.
-Trail cold.
 
-Eden read it twice. The words were short. They did not need to be long.
-He went to Ysolde's office.
+No boy.
 
-She was standing by the window with the same message in her hand.
+No blood on the boards.
 
-Lysette was there too, the register closed on her lap.
-"South gate guard confirms the truck," Ysolde said. "Police seal on the door. Copied, by the look of it. Same bad edge as the pass chain."
+Just an empty bench and a police seal on the side.
 
-"Inside?" Eden asked.
+The gate clerk, a thin man with ink on his fingers, pointed with his pen.
 
-"Nothing," Ysolde said. "No boy. No rope. No bag. Just the lamp mount and gray dust."
+"Came in sometime after dark," he said. "No one saw it stop. Morning shift found it here."
 
-Lysette's fingers pressed into the register cover.
+Lysette looked at the seal. "Copied," she said.
 
-"Gray dust?" she asked.
+The clerk blinked. "It looks right."
 
-Ysolde nodded.
+"Yes," Lysette said. "That's the problem."
 
-Eden looked at the floor. A truck found empty was not an answer. It was a road rubbing out its own tracks.
+Eden climbed up to the lamp box. Cold metal. No oil smell. No wick.
 
-"Any sign which way from the gate?" he asked.
+He looked down at Lysette.
 
-"Too many roads," Ysolde said. "Too many wheels since then. Rain took the rest."
+"Empty," he said.
 
-She set the paper down.
+Lysette's face did not change much. But she closed her hand around the register wrap until the wax crackled.
 
-"We keep the file open," she said.
+The trail did not end here. It just stopped speaking.
 
-Open.
+Eden stepped down from the truck. The south road lay beyond the gate, wet and ordinary.
 
-That was one word for it.
+Somewhere down it, Piers Lund had been moved after the lamp went out on the night of the sixteenth, in a police truck with a copied seal.
 
-Lysette closed the register slowly.
+Eden had the road. He had the gray dust. He had the words. He still did not have the boy.
 
-"The lamp went out," she said. "The road went south. The truck went empty. Someone planned all of that."
+Lysette stood beside him, jaw tight.
 
-Ysolde did not disagree.
+"We write it," she said.
 
-Eden looked at the folded message in his hand.
+"Yes."
 
-Planned was bad.
-Planned meant time.
-Planned meant the third student had never been lost by accident.
+"Not just the truck."
 
-Eden folded his own copy and put it in his notebook beside the line he had written in his own hand.
+Eden nodded.
 
-The road had still been there in the cold gray morning light outside the south gate still there, empty and silent.
+"The road," he said. "The gate. The copied seal. The lamp box."
 
-Piers Lund was not.
+Lysette looked at him.
+
+"And the landlord."
+
+Eden thought of the man's mouth closing around the words.
+
+I promised someone.
+
+"Yes," he said.
+
+The gate clerk cleared his throat.
+
+"Do I write this as found property?" he asked.
+
+Lysette turned her head slowly.
+
+"You write it as a police truck found empty," she said. "Nothing else."
+
+The clerk swallowed.
+
+"Yes, my lady."
+
+Eden looked back at the truck.
+
+A found truck was easy.
+
+A missing boy was not.
+
+That was why people liked trucks.
+
+People could point at a truck and feel done.
+
+Eden could not.
+
+Not while Piers was still somewhere down that road.
+
+Not while the road kept its mouth shut.

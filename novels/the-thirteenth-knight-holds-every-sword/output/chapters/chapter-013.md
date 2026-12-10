@@ -2,28 +2,17 @@
 
 Ysolde's office smelled of wet paper and tea on Thursday morning.
 
-It was the nineteenth of November, and the lake mist had followed Eden up the hill.
-His coat was still damp at the hem.
-He stood by the wall while Ione Marsh and Tomas sat in the two chairs in front of the desk.
+It was the nineteenth of November, and the lake mist had followed Eden up the hill. His coat was still damp at the hem. He stood by the wall while Ione Marsh and Tomas Vell sat in the two chairs in front of the desk.
 
-A police sergeant stood beside the window with his notebook open.
-He was not the man from the boathouse.
-This one was older, with a scar on his chin and a slow way of writing that made every word feel heavier.
-
-Ysolde sat behind the desk.
-Lysette stood at the side with a folder pressed to her chest.
+A police sergeant stood beside the window with his notebook open. He was not the man from the boathouse. This one was older, with a scar on his chin and a slow way of writing that made every word feel heavier. Ysolde sat behind the desk. Lysette stood at the side with a folder pressed to her chest.
 
 "Names first," the sergeant said.
 
-"Ione Marsh," Ione said.
+"Ione Marsh," the girl said.
 
 Her voice was small but clear.
 
-"Tomas," Tomas said.
-
-He looked better than he had on the dock, after two nights of sleep.
-The burn on his wrist was gone.
-Only the edge of his sleeve was singed.
+"Tomas Vell," the boy said. He looked better than he had on the dock. The burn on his wrist was gone. Only the edge of his sleeve was singed.
 
 The sergeant wrote.
 
@@ -31,17 +20,11 @@ The sergeant wrote.
 
 "Five," they both said.
 
-The pen scratched on.
-
-Ysolde watched their faces, not the paper.
+The pen scratched on. Ysolde watched their faces, not the paper.
 
 "Start from the last thing you remember before the boat-store," she said.
 
-Ione looked at Tomas.
-
-Tomas looked at the desk.
-
-Ione spoke first.
+Ione looked at Tomas. Tomas looked at the desk. Then Ione spoke first.
 
 "We were in a cellar by the river from the first of November," she said. "On Monday a boy from the year above came down and said there was a lantern check at the store. They walked us there before supper."
 
@@ -49,9 +32,7 @@ Ione spoke first.
 
 Ione shook her head. "A boy from the year above. I don't know his name. He was just passing it on."
 
-The sergeant wrote that down anyway.
-
-"What time?" he asked.
+The sergeant wrote that down anyway. "What time?" he asked.
 
 "Before supper," Ione said. "The bell had rung, but the hall was still loud."
 
@@ -69,417 +50,436 @@ His fingers curled on his knee.
 
 He said it like he hated the words for being small.
 
-Eden watched the boy's shoulder. It kept lifting, a little jump each time the pen scratched.
+Eden stayed by the wall and kept his hands still.
 
-The room stayed quiet.
+He had seen them in the dark with cloth on their wrists. Now they were in chairs with tea on the desk and a police notebook between them and the night.
 
-Ione went on.
+It should have felt finished.
 
-"He shut the door," she said. "Then he locked it. We heard him talking outside. Not to us."
+It did not.
 
-The sergeant looked up. "To who?"
+The third chair was empty.
 
-"I don't know," Ione said. "Another man. I heard coats. I heard boots."
+Ione swallowed.
 
-She swallowed.
+"There was another one," she said.
 
-"I heard one of them say the lamp was wrong," she said.
+"Another student?" the sergeant asked, and his pen stopped.
 
-Eden looked at Ysolde.
+"Not in the room with us," Ione said. "Before. In the cellar. I heard voices through the wall."
 
-Ysolde did not move.
+Ysolde's eyes stayed on her. "What did you hear?""
 
-The sergeant kept writing.
+Ione looked at her own hands.
 
-"Did you see his face?" he asked.
+"A man in a gray coat," she said. "He was talking to a guard. He said, 'They moved the third one after the lamp went out, in a police truck.'"
 
-Ione shook her head. "Only when he opened the door. He did not look at us long."
+The room went very quiet.
 
-"What did he look like?" the sergeant asked.
+Eden felt the words land in his chest.
 
-Ione stared at her own hands.
-
-"Like a guard," she said. Then her voice went smaller. "I thought he was a guard."
-
-Tomas let out a breath through his nose.
-
-"He had the coat," he said. "He had the stamp. We didn't think."
-
-"You were not meant to think," Ysolde said.
-
-It was not kind.
-It was not cruel either.
-It just took the blame off the table and put it somewhere else where it belonged.
-
-Tomas looked up at her.
-
-The sergeant's pen moved again.
-
-"Did you see the third student?" Ysolde asked.
-
-Ione nodded.
-
-"Yes," she said. "He was there first. He was already in the store when they pushed us in."
-
-Tomas's jaw tightened.
-
-"He was sitting by the oars," Tomas said. "He told us to be quiet."
-
-The sergeant's pen paused.
-
-"And then?" Ysolde asked.
-
-Ione's hands twisted in her lap.
-
-"After dark," she said. "The lamp went out. The one inside. They lit it again after they took him."
-
-She looked at the window as if the dark was still there.
-
-"I heard the door," she said. "I heard a man in a gray coat tell a guard, 'they moved the third one after the lamp went out, in a police truck.'"
-
-The words landed in the office and stayed.
-
-Eden felt them settle under his ribs.
+A Crown Police truck.
 
 A gray coat.
-A police truck.
+
 After the lamp went out.
 
-The sergeant wrote it down.
+That was not a drunk mistake. That was a move.
 
-"Exact words?" he asked.
+The sergeant's face tightened. "Did you see the truck?"
 
-"I think so," Ione said. "I was trying not to breathe."
+"No," Ione said. "I only heard it. The engine. Then the gate."
 
-"Think is not good enough," the sergeant said.
+"Did you see the man in the gray coat?"
 
-Ysolde lifted one hand. "It is enough to write," she said. "Write what she heard."
+"No."
 
-The sergeant's mouth flattened.
-He wrote.
+"Did you hear a name?"
 
-Tomas rubbed his wrist.
+Ione shook her head.
 
-"Did you see the truck?" Ysolde asked him.
+Tomas spoke up. "I heard the truck too. I thought it was morning supply."
 
-"No," Tomas said. "I heard it. The road by the water. Then it was gone."
+He looked sick saying it.
 
-"Did you hear the third student's name?" Ysolde asked.
+Like he had helped by being wrong.
 
-Tomas shook his head.
+Ysolde said, "You were locked in a cellar. You don't owe us guesses."
 
-Ione shook hers too.
+Tomas nodded, but his shoulders stayed tight. The sergeant kept writing. He wrote slower now. Eden watched the pen.
 
-"He told us once," she said. "I can't remember it now. I keep trying and it won't stay."
+A police truck could mean anything.
 
-Her face crumpled.
+It could also mean exactly the wrong thing.
 
-Lysette moved before anyone else did.
-She pulled a handkerchief from her pocket and gave it to Ione.
+If someone had used a real truck, then someone had a real route.
 
-It was clean and folded.
+A route meant stamps. A route meant doors that opened. And paper. Always paper. The third student had not just vanished. Someone had moved him.
 
-Ione held it in both hands.
+Lysette's folder creaked in her hands. She was thinking the same thing. Eden could see it in the way her eyes narrowed. She wanted the route. She wanted the name. She wanted the paper to line up and behave. Eden wanted that too. Paper never wanted what he wanted.
 
-Ysolde waited until the girl could breathe again.
+Ysolde asked a few more questions.
 
-"That is enough," Ysolde said.
+Times. Sounds. The boy from the year above. The guard's coat. The cellar door.
 
-The sergeant turned the page.
+She asked them in the same flat voice.
 
-He read the statement back.
-Names.
-Date.
-Boat-store.
-Gray coat.
-Crown Police truck.
-Third student moved after the lamp went out.
+No rush.
 
-He read it in a flat voice, as if flattening it could make it safer.
+No anger.
 
-Eden listened to each line.
+Just room after room in the dark.
 
-The words were all true and still not enough.
-They told him what had happened.
-They did not tell him where the third student was now.
+The girl answered what she could.
 
-Ysolde knew that too.
-He could see it in the way she sat still.
+The boy answered when she went quiet.
 
-"Sign," the sergeant said.
+Sometimes their answers matched.
 
-Ione signed first.
-Her letters shook.
+Sometimes they did not.
 
-Tomas signed after her.
+Ysolde did not push when they did not.
 
-The sergeant signed his own name.
-Ysolde signed under it.
+She just made a note and moved on.
 
-Then she opened the drawer and took out the Committee seal.
+That was worse than shouting.
 
-She pressed it into the wax at the bottom of the page.
-The mark sank in clean.
+Shouting would have been easier to fight.
 
-"Copies?" the sergeant asked.
+Quiet notes stayed in files and in heads.
 
-"No public copies," Ysolde said.
+When it was done, the sergeant turned the notebook toward them.
 
-The sergeant looked at her. "This is a missing student," he said.
-"This is a Committee matter," Ysolde said. "The file stays sealed."
+"Read it," he said. "If it's wrong, say now."
 
-Lysette took the statements.
-She slid them into the folder and closed it.
+Ione read slowly, lips moving. Tomas leaned in beside her.
 
-She did not write a second sheet.
-She did not make a note for the hall board.
-She did not say the words out loud.
+""It says cellar by the river," Tomas said.
 
-Eden watched her carry the folder to the cabinet.
+"Yes," Ione said. He nodded.
 
-She locked it.
+They both signed the statements.
 
-The click was small.
+The sergeant signed.
 
-It still sounded like a door shutting.
+Ysolde opened the red wax case and pressed the Committee seal into the page. The mark sank in clean. Eden watched the seal cool. It looked official. It looked safe. It was just wax.
 
-Eden stayed by the wall for a moment after the sergeant left.
+Lysette took the statements and slid them into her folder.
 
-The office felt bigger with only Ysolde and Lysette in it.
-Bigger and emptier.
+She wrote a label on the edge. Her writing was neat even when she was angry. She did not write a copy for the hall board. She did not write a notice for the school. Nothing public. Good. The wrong people read notices too. The right people forgot them.
 
-Ysolde looked at the locked cabinet.
+The sergeant left first with his notebook under his arm.
 
-"A Crown Police truck," she said.
+The two of them followed the clerk out to the infirmary stairs.
+
+Tomas paused at the door.
+
+"Is the other one..." He stopped and tried again. "The third one. Did you find him?"
+
+Ysolde's answer came before Eden could breathe.
+
+"Not yet," she said.
+
+Tomas nodded once.
+
+He looked older when he nodded.
+
+Then he left.
+
+The office felt bigger after the door shut.
+
+Ysolde looked at Lysette.
+
+"File the statements," she said.
+
+Lysette nodded.
+
+Ysolde looked at Eden.
+
+"Go eat."
+
+It was not a kind suggestion.
+
+It was an order.
 
 "Yes," Eden said.
 
-"That means paper," Ysolde said. "A road pass. A seal. A route that looked right to someone."
+He left before she could find another use for him, at least.
 
-Lysette's hand rested on the cabinet key.
+The hill down from the office was wet and bright.
 
-"And the gray coat," she said.
+Students crossed the path with books and bread and normal problems.
 
-Ysolde nodded once.
+Eden walked past them and felt like a ghost someone had forgot to bury.
 
-No one said the rest.
+His stomach hurt.
 
-The third student was on the road.
-The road had had hours.
+That was annoying.
 
-Ysolde picked up her pen.
+It meant Ysolde was right.
 
-"Go eat," she said to Eden.
+He went to the boathouse wall.
 
-It was not a kind suggestion.
-It was an order made to look small.
+The lake below was gray and flat.
 
-Eden left.
+A cold wind came off it and made his eyes water.
 
-* * *
+Felix was already there, sitting on the wall with his boots hanging over the edge and a paper bag beside him.
 
-By noon the mist had burned off and the lake wall was warm under the sun.
+He looked up.
 
-Eden sat on the stone with his feet hanging over the water.
-He had not meant to sit there.
-He had just stopped walking.
+"You look like a boiled towel," Felix said.
 
-The boathouse below was quiet now.
-Two officers stood by the path.
-The door was shut again.
+"Good morning to you too," Eden said.
 
-Eden looked at his hands.
+Felix held out the bag.
 
-He had washed them.
-The gray dust was gone.
-The feeling was not.
+"Bun."
 
-Felix dropped onto the wall beside him.
+Eden sat beside him. The stone was cold through his coat.
 
-He had a paper bag in one hand and two buns in the other.
+"What kind?"
 
-"You're hard to find when you're trying to be sad," Felix said.
+"The kind I paid for. Don't make it weird."
 
-"I'm not trying," Eden said.
+Eden took the bun.
 
-Felix held out a bun.
+It was still warm. That helped more than he wanted to admit.
 
-Eden took it.
+Felix tore his own bun in half and ate like he had not seen food in a week.
 
-The bread was still warm from the kitchen and smelled faintly of salt and melted butter.
+Crumbs fell on his coat. He did not care.
 
-Felix bit into his own and talked around it.
+"Did they talk?" Felix asked.
 
-"So," he said. "Bad morning?"
+"Yes."
 
-"Long morning," Eden said.
+"And?"
 
-Felix nodded as if that was the same thing.
+Eden looked at the lake.
 
-He swung his feet above the water and looked down at the boats like he was checking them for trouble.
+He chose the part he could say.
 
-"I asked at the hall," he said. "They said you came up from the lake. Then they said Committee office. Then they said don't ask questions."
+"They heard a truck. After a lamp went out. Someone said the third one was moved."
 
-"That sounds right," Eden said.
+Felix stopped chewing. His face changed. Not much. Just enough.
 
-Felix tore his bun in half and looked offended on principle.
+"That's bad," he said.
 
-"People always say don't ask questions when it was an interesting question," he said.
+"Yes."
 
-Felix wiped his fingers on his sleeve. "You know my name," he said.
+Felix swallowed.
 
-Eden looked at him. "Felix," he said.
-
-"Yes," Felix said. "Good start. Proud of you."
-Eden waited.
-
-Felix tore a piece off his bun.
-
-"Felix Perrin Ashgrove," he said.
-
-The name sat in the sun between them.
-
-Eden said it once in his head.
-
-Perrin.
-
-Felix watched his face.
-
-"Middle name," Felix said. "Family name. Very handsome. You may clap."
-
-Eden did not clap.
-
-"Felix Perrin," he said.
-
-Felix grinned. "See? Sounds like someone who knows where the good bread is."
-
-Eden looked back at the lake.
-
-The grin faded a little.
-
-"You can ask mine," Felix said.
-
-It was not a joke when he said it.
-
-Eden held the bun in both hands.
-
-"I don't have one to give back," he said.
-
-The words came out plain.
-
-Felix blinked. "No middle name?" he asked.
-
-"Not one I can give you," Eden said.
-Felix was quiet for once.
-
-The water tapped the stone below them.
-
-Then Felix nodded.
-
-"All right," he said.
-
-He said it like he was putting something down carefully.
-Eden waited for the next question. It did not come.
-
-Felix bumped his shoulder lightly against Eden's.
-
-"Then I'll keep mine for both of us until you find one," he said.
+"Real bad or normal bad?"
 
 Eden looked at him.
 
-"That is not how names work," he said.
+Felix nodded. "Right. Real bad."
 
-"It is today," Felix said.
+They sat with that for a moment. The wind moved across the water. Somewhere behind them a bell rang for class. Neither of them moved.
 
-He said it with his mouth full, which made it less grand and easier to bear.
+Felix broke the rest of his bun and held half out.
 
-He lifted his bun.
+"Eat," he said. "I'm eating."
 
-"Eaten today?"
+"You're holding. That's different."
 
-Eden looked at the bun in his own hands.
+Eden took a bite.
 
-He had eaten.
-Lysette had made him take bread in the office hall before the statements started.
-He had forgotten until now.
+Warm bread. Salt. Something simple and real for once in that long, bad week for him.
 
-"Yes," he said.
+Felix watched him with fake seriousness.
 
-Felix stopped chewing.
+"See?" Felix said. "Life."
 
-He stared.
+"Don't say life like that."
 
-"Yes?" he said.
+"Like what?"
+
+"Like you found it in a box."
+
+Felix grinned.
+
+Then he said, "Eaten today?"
+
+Eden blinked. It was the same stupid question. The same Felix question. It hit anyway.
 
 "Yes," Eden said.
 
+Felix stared at him. "Yes?"
+
+"Yes."
+
+Felix leaned back like he had been shot.
+
+"Mark the day," he said. "He ate food. On purpose."
+
+"Don't write a report."
+
+"I should. The Committee loves miracles."
+
+Eden snorted before he could stop himself.
+
+Felix looked pleased. He kicked his heels once against the wall.
+
+"My middle name's Perrin, by the way," he said.
+
+Eden looked at him.
+
+"Why are you telling me that?"
+
+Felix shrugged. "You gave me a yes. I panicked."
+
+"That's not how panic works."
+
+"It is for me."
+
+Eden looked down at the bun in his hands.
+
+Perrin.
+
+Felix's middle name, said like it was nothing.
+
+Just a thing you could hand over with bread.
+
+Eden's chest felt tight in a strange way.
+
+He could not give one back.
+
+Not the real one.
+
+Not here.
+
+"My middle name is," he said, and stopped.
+
+Felix waited.
+
+No joke.
+
+No grin.
+
+Just waiting.
+
+Eden let out a breath.
+
+"I can't give you mine," he said. "Not because I don't want to."
+
+Felix nodded once.
+
+"Okay," he said.
+
+That was it.
+
+No push.
+
+No wounded face.
+
+Just okay.
+
+Eden looked back at the lake.
+
+The simple answer made his throat hurt more than a hard one would have.
+
+Felix bumped his shoulder lightly.
+
+"Then keep it," he said. "I'll lend you Perrin when you need one."
+
+"That's not how names work."
+
+"Sure it is. I'm very generous."
+
+Eden shook his head.
+
+He took another bite of bun so he would not have to answer.
+
+The name sat in his head anyway.
+
+Perrin.
+
+A normal name.
+
+A name you could say out loud without the room changing.
+
+He wanted that for a second.
+
+Then he let the want go.
+
+Wanting was easy.
+
+Keeping was the hard part, always.
+
+Footsteps came fast along the path behind them.
+
+Lysette appeared with two paper-wrapped lunches in her arms and annoyance on her face.
+
+"committee efficiency," she said. "You skip meals and you skip class. I'm not losing track of you."
+
+Felix looked at the lunches.
+
+Then at Eden.
+
+Then at the lunches again.
+
+"Two?" he said.
+
+Lysette thrust one at Eden.
+
+"One is his," she said. "The other is because I knew you'd be here stealing food."
+
 Felix put a hand to his chest.
 
-"He ate," Felix told the lake. "Write it down. Tell the bells."
+"I would never steal."
 
-Eden almost smiled.
+"You are literally eating a stolen bun right now," Lysette said.
 
-Almost.
+Felix looked at the bun.
 
-Footsteps came along the wall path behind them.
+Then at her.
 
-Lysette stood there with two wrapped lunches in her arms.
+"Borrowed."
+
+Lysette sat down on Eden's other side and unwrapped her own lunch with sharp, angry movements.
+
+Eden looked at the two lunches.
+
+One for him.
+
+One because Lysette had planned for him.
+
+That meant she had thought about him before lunch.
+
+Not in a big way.
+
+In a practical, annoying, Lysette way.
+
+He did not know what to do with that.
+
+So he held the warm paper and said nothing.
+
+Felix leaned around Eden.
+
+"Did you bring one for me too?"
+
+"No," Lysette said.
+
+Felix nodded sadly. "Committee cruelty."
+
+Lysette ignored him.
 
 She looked at Eden.
-She looked at the bun in his hand.
-She looked at Felix.
-
-Her eyes narrowed.
-
-"Committee efficiency," she said. "You skip meals and you skip class. I'm not losing track of you."
-
-She held out both lunches.
-
-One for Eden.
-One for Felix.
-
-Felix took his with both hands like he had been given a medal.
-
-"I was helping," he said.
-
-"You were eating," Lysette said.
-
-"I can do both."
-
-Lysette sat down on Eden's other side.
-
-She set the second lunch in Eden's lap even though he was already holding bread.
-
-Eden looked at it.
-
-Two lunches.
-One warm bun.
-The lake below.
-
-He did not know what to do with all of it.
-
-So he held the lunch and said nothing.
-
-Lysette looked out at the water.
-
-The wind moved a strand of hair across her face and she pushed it back behind her ear with an annoyed little motion, as if even the wind was wasting her time on purpose this morning.
-
-"I heard the statement," she said.
-
-Eden waited.
-
-"The road part," she said. "A truck is not a ghost. It leaves marks."
-
-Felix looked from her to Eden.
-
-"Are we doing school work or crime work?" he asked.
-
-Lysette gave him a flat look.
 
 "Eat," she said.
 
-This time it sounded less like an order.
+Eden looked at the lake, the bun, and the lunch in his hands.
 
-Eden took a bite of the bun. The salt and butter hit his tongue and he realized how hungry he was.
+"Yes," he said.
 
-Felix saw it and looked pleased with himself, as if he had personally won against hunger.
+Felix made a choking sound.
+
+"Twice in one day," he said. "I'm calling a healer."
+
+Lysette almost smiled.
+
+Almost.
+
+Eden bit into the lunch before either of them could say anything else.

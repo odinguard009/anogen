@@ -1,407 +1,307 @@
 # Chapter 20: Map Room
 
-The Committee hall had been turned into a war room by Monday morning.
+The committee hall had been turned into a war room by Monday morning.
 
-It was the seventh of December, and the long table was covered in paper. Guard rosters. Gate plans. Guest lists. A drawing of the academy atrium with red marks at every door. A map of the northern line, left from the war council that had used the hall at dawn, pinned flat under four brass weights.
+It was the seventh of December, and the long table was covered in paper.
 
-Valerius stood at the head of the table and listened to men argue.
+Guard rosters. Gate plans. Guest lists. A drawing of the academy atrium with red marks at every door.
 
-He had been listening since dawn, and his patience was wearing thin.
+A map of the northern line lay pinned flat under four brass weights, left from the war council that had used the hall at dawn.
 
-Minister Dorran wanted the Ball canceled. Valerius knew him too well: a man who treated every meeting like a fire and every fire like someone else's fault.
+Prince Valerius stood at the head of the table and listened to men argue.
 
-He said it for the third time, striking the table with two fingers as if the table had made the mistake.
+He had been listening since dawn. His patience was wearing thin.
+
+A court minister named Dorran wanted the Ball canceled.
+
+He said it for the third time and struck the table with two fingers, as if the wood had made the mistake.
 
 "Close the doors," Dorran said. "Send the guests home. Put the cadets in their rooms. We can hold a dance after the dead are buried."
 
-"No one is buried," said Minister Ardell. Valerius knew him as the thin man who spoke little and meant it.
+"No one is buried," said Ardell, a court minister.
 
-"Not yet," Dorran snapped.
+"Not yet," Dorran snapped. Valerius kept his face still.
 
-Valerius kept his face still.
+He understood the fear under Dorran's anger.
 
-He understood the fear under Dorran's anger. A hall full of nobles, students, and officers was a gift to anyone who wanted noise. If something went wrong, the story would run faster than any guard.
+A hall full of nobles, students, and officers was a gift to anyone who wanted noise. If something went wrong, the story would run faster than any guard.
 
-But closing the Ball would also make a story.
+Valerius could already see it. The screams.
+
+The rush. The wrong people stepping on the right people.
+
+And then the letters. Letters were worse than screams.
+
+Screams ended. But closing the Ball would also make a story.
 
 The academy flinching. The crown hiding. Every whisper from the lower city turned into proof.
 
-Ysolde stood on the far side of the table with her hands behind her back. She looked like she had not slept much. She also looked like sleep would not have changed her answer.
+Ysolde stood on the far side of the table with her hands behind her back.
 
-"The Ball stays open," Ysolde said.
+She looked like she had not slept much.
 
-Dorran turned on her. "On what ground?"
+She also looked like sleep would not have changed her answer.
 
-"On my ground," she said. "The academy is under Committee watch. We double the guard. We close the roof access. We search every service path before the doors open. We do not give the city a panic."
+"The Ball stays open," Ysolde said. Dorran turned on her.
+
+"On what ground?"
+
+"On my ground," she said. "The academy is under committee watch. We double the guard. We close the roof access. We search every service path before the doors open. We do not give the city a panic."
 
 "We give them safety," Dorran said.
 
 "You give them a story," Ysolde said. "A story that says we are afraid of our own hall."
 
-Ardell rubbed his forehead. "If there is blood in that hall, no one will care what story we meant to tell."
+Ardell rubbed his forehead.
+
+"If there is blood in that hall, no one will care what story we meant to tell."
 
 "Then there will be no blood in that hall," Ysolde said.
 
-She said it like a line item.
+She said it like a line item. Dorran hated that. Valerius could see it.
 
-Dorran hated that. Valerius could see it. Dorran wanted fear to sound noble when he used it and foolish when someone else refused it.
+Dorran wanted fear to sound noble when he used it and foolish when someone else refused it.
 
-The room shifted.
+A younger minister leaned in from Dorran's side.
 
-Ardell looked at the king.
+"And if the enemy comes through the door?" he asked. "Do we seat him as a guest?"
 
-King Theodric IV, his father, sat at the side of the table, not at its head. Valerius knew that silence. It meant the king was done letting the room waste itself. He wore plain black, no crown, no chain of office. A cup of tea sat near his hand, untouched.
+Dorran looked pleased to have help. Valerius looked at the minister.
 
-He had let them speak.
+"Can we seat him as a map?" he asked. "It would be easier to fold."
 
-Now he looked at Dorran.
+The younger minister blinked. Ardell coughed into his hand.
+
+Even Ysolde's mouth moved, just once. Dorran did not laugh. Valerius had not meant it as a joke.
+
+He just wanted the room to stop making noise.
+
+King Theodric IV sat at the side of the table, not at its head.
+
+Valerius knew his father's silence. It meant the room had wasted enough of his time.
+
+The king wore plain black, no crown, no chain of office. A cup of tea sat near his hand, untouched.
+
+He had let them speak. Now he looked at Dorran.
 
 "The Ball stays open," the king said.
 
-Dorran opened his mouth.
+Dorran opened his mouth. "And we double the guard," Theodric added.
 
-"And we double the guard," Theodric added.
+The words were quiet. The argument ended.
 
-The words were quiet.
+Dorran sat back as if his chair had offended him. Valerius looked at his father.
 
-The argument ended.
+The king gave no speech. No comfort. No anger. Just the decision.
 
-Dorran sat back as if his chair had offended him.
+That was his father's way. It made rooms settle.
 
-Valerius looked down at the atrium drawing.
+It also made people afraid to ask the next question. Valerius understood both effects.
 
-The atrium was the heart of the academy: a tall hall of stone and glass, big enough for music to climb and vanish. Lanterns would hang from the iron frame above. Tables below. Guards at the doors. Students in dress coats pretending they were not afraid of exams, war, or each other.
+He used the first when he could. The second he hated.
 
-He could see the paths.
+Fear made men fast. Fast men made bad work. Valerius looked down at the atrium drawing.
 
-Main doors. Side doors. Kitchen corridor. The stair behind the musicians' platform.
+The atrium was the heart of the academy: a tall hall of stone and glass, big enough for music to climb and vanish.
 
-And there.
+Lanterns would hang from the iron frame above. Tables below. Guards at the doors.
 
-A thin line penciled from the lower service passage to the roof frame.
+Students in dress coats pretending they were not afraid of exams, war, or each other.
 
-Valerius touched the paper with one finger.
+He could see the paths. Main doors. Side doors. Kitchen corridor. The stair behind the musicians' platform.
 
-"Service shaft," he said.
+He had walked those paths as a child.
 
-The master builder beside him nodded. "Runs from the service passage under the east stair up to the glass roof. Old repair route. Too narrow for a broad man. Wide enough for trouble."
+Back then the hall had been only music and heat and boring speeches.
 
-Valerius followed the line up.
+Now he saw lines. He saw where a guard would stand.
 
-Glass roof.
+He saw where a guard would be late.
 
-Lantern hooks.
+He saw where a crowd would press if someone screamed. That was the work.
 
-The whole hall below.
+Not glory. Not speeches. Just seeing the bad thing before it happened. And there.
 
-"And this?" he asked.
+A narrow line marked in old ink.
 
-He tapped the lower mark.
+"Service shaft," he said. The builder beside the table leaned in.
 
-"The drain," the builder said. "Under the atrium floor. Old water run. It comes out near the south wall."
+"Old service shaft," the man said. "Runs from the lower hall to the roof frame. For lantern work. It was sealed after the last repair."
 
-Ysolde leaned in.
+"Closed with what?" Valerius asked. The builder hesitated.
 
-"Close the drain," she said.
+"Wood," he said. Valerius looked at him.
 
-"Yes."
+Wood. Not iron. Not stone. Wood. "In winter?" Valerius asked. The builder swallowed.
 
-"Post two at the shaft."
+"It was meant to be temporary." Temporary was how people died.
 
-"Two inside, two below," the builder said.
+Valerius had seen that word on too many reports. Temporary bridge.
 
-"Three below," Valerius said.
+Temporary watch. Temporary seal. The graves were never temporary. Valerius tapped the drawing once.
 
-The builder looked at him.
+"And below?" The builder shifted his papers.
 
-Valerius did not look back. "Three."
+"The drain," he said. "Under the atrium floor. Old water run. It comes out near the south wall."
 
-The builder nodded.
+Ysolde's eyes moved to the drain line.
 
-Dorran made a sound through his nose.
+"Can a man pass through it?" she asked.
 
-"Perhaps we should also ask the enemy to seat themselves politely," Dorran said. "If they come as guests, shall we offer them wine?"
+The builder looked unhappy. "A boy could," he said. "A thin man, maybe. If he hated himself enough."
 
-Valerius looked at him.
+Dorran made a disgusted sound. "That is foul," he said.
 
-"Can we seat you as a map?" he asked. "You would be easier to read."
+"It is a drain," Ysolde said. Valerius almost thanked her.
 
-Ardell coughed into his hand.
+Dorran could spend an hour being offended by the wrong thing.
 
-Ysolde's mouth did not move, but her eyes did.
+Ysolde would cut through it. "Then close it," Ysolde said.
 
-Dorran went red.
+"Close the drain grate," Valerius said. "Not with rope. With iron. Put guards at the south wall outlet and at the service shaft door. I want names on both posts."
 
-The king drank his tea at last.
+The builder nodded fast. He wrote it down.
 
-The builder cleared his throat and went on.
+Valerius watched the pen. A written order was better than a spoken one.
 
-"Kitchen corridor here," he said, tapping the side passage. "Musicians' stair here. Staff door here. If someone comes up from below, the shaft is the cleanest line. If someone comes in with guests, the side door is easier."
+Spoken orders changed in memory. Ink changed less. He had learned that too. The hard way.
 
-"Then both matter," Ysolde said.
+A clean order on paper saved time. Time saved people.
 
-"Both matter," the builder agreed.
+When there was any left. Tonight the Ball felt close.
 
-Valerius studied the drawing until the lines stopped being lines and became movement.
+Too close. The atrium would be full of music and silk and easy targets.
 
-A guest enters. A servant carries a tray. A guard turns his head. A boy in a dress coat laughs too loudly. Music covers a footstep.
+He hated easy targets. Valerius looked at the atrium plan again.
 
-He had stood in enough halls to know how fast order became noise.
+Service shaft to the glass roof. Drain beneath the floor.
 
-"Search the shaft at noon," he said. "Again at dusk. Again before the first lantern is lit."
+A hall built for light also built for entry. He did not like that.
 
-The builder wrote it down.
+A pretty hall was still a building. Buildings had mouths. Shafts. Drains.
 
-"Close the drain grate," Valerius said. "Not with rope. With iron."
+Forgotten doors. He had learned to look for forgotten doors.
 
-"Yes, Your Highness."
+Count Merrow, an old court mentor, stood near the wall, a little apart from the ministers.
 
-"And put the lantern crew on a list. Names. Hands. Faces."
+He had been there through the war council too, still in the same dark coat. Gray at his temples. Hands folded behind his back.
 
-Ysolde gave him a look.
+Merrow had taught Valerius to read a room before Valerius had learned to read a battlefield.
 
-"I already have the list," she said.
+He had also taught him when to be quiet. Merrow was quiet now.
 
-Of course she did.
+His eyes were on the northern war map. Not the atrium drawing.
 
-Valerius nodded once.
+Valerius followed his gaze.
 
-Count Merrow stood near the wall, a little apart from the ministers, still in the coat he had worn to the war council. Valerius knew him at once, as he always did. He was older than most men in the room, with gray at his temples and a calm that made younger men nervous. He had taught Valerius to read a room before Valerius had learned to read a battlefield.
+The map showed the line of forts and roads above the capital. Small red seals marked supply points. Black ink marked the front.
 
-Merrow's eyes were on the map.
+The front bent. It bent around Verandel, a hard hook inward where the line should have held.
 
-Not the atrium drawing.
+Valerius had seen that bend at dawn. He had not liked it then either.
 
-The war map.
+Rumors sat under it in the reports. Scouts missing.
 
-Valerius saw it too.
+Roads empty where they should not be empty. A name said once and then avoided.
 
-The northern line had been marked in dark ink. Forts. Roads. River crossings. The old marks were neat. He knew that map the way other men knew prayers. He had stood over versions of it since he was old enough to be brought into rooms and told to keep quiet.
+The Void Host, an enemy army in the north. No one in this room said it now.
 
-The new mark was not neat.
+Valerius said nothing. The Ball was close.
 
-Someone had drawn a bend around Verandel, the border city Valerius knew from every war briefing since boyhood.
+The bend was far. One problem at a time.
 
-A wide one.
+That was what he told himself. It was also what men told themselves before the far problem arrived early.
 
-Too wide.
+Merrow stepped closer to the table. He did not touch the atrium plan.
 
-It bent away from the city like water moving around a stone.
+He looked at the war map's lower border.
 
-Valerius looked at it and said nothing.
+Thirteen red seals were stamped there in old wax.
 
-The room was still talking about doors and guest lists. About wine and lamps and where to put the second row of guards.
+Thirteen Crown Wells, the old sealed wells of the kingdom. Merrow's hand hovered near the bent front.
 
-Dorran was complaining about the cost of extra oil.
+Then he stopped. His fingers did not touch the map. The pause was small. Valerius saw it anyway.
 
-Ardell was asking whether the academy choir could be moved away from the west doors.
+Merrow's face stayed kind. His hand came back to his side.
 
-No one else had seen the bend yet.
+He turned from the map as if he had only been stretching his eyes.
 
-Or no one wanted to be the first to name it.
+"Your Highness," Merrow said. Valerius looked at him.
 
-Merrow stepped closer to the table.
+Merrow's voice was mild. "Which hall do the Ball's lanterns hang in?" he asked.
 
-He did not point at the bend.
+The question was simple. Too simple. Valerius answered before he thought. "The atrium."
 
-He touched the paper near it, lightly, with one finger.
+Merrow looked at him. The room kept moving around them.
 
-The touch stopped.
+Dorran was complaining to Ardell about guest seating. Ysolde was giving the builder another order.
 
-Valerius watched the finger.
-
-A small pause. A man choosing silence.
-
-Merrow lifted his hand.
-
-The king's eyes moved to the map, then to Merrow, then to Valerius.
-
-A look passed between them.
-
-Not fear.
-
-Not yet.
-
-Weight.
-
-Valerius felt it settle behind his ribs.
-
-There were rumors in the lower reports. Scouts missing. Roads empty where they should not be empty. A name said quietly and then crossed out by men who wanted to sleep at night, a name Valerius knew: the Void Host.
-
-No one in this room said it.
-
-Valerius did not say it either.
-
-Valerius looked back at the atrium plan.
-
-"Lantern hooks are here," the builder said. "And here. The chain runs through the roof frame."
-
-"How many?" Valerius asked.
-
-"Twelve."
-
-Twelve lanterns above a crowd. Twelve chains. Twelve points where fire and glass could become something else if the wrong hand reached them.
-
-He kept the thought off his face.
-
-Merrow spoke for the first time.
-
-His voice was mild.
-
-"Which hall do the Ball's lanterns hang in?" he asked.
-
-Valerius answered before he thought.
-
-"The atrium."
-
-The word landed in the room and stayed there.
-
-Merrow looked at him.
-
-It was not a hard look.
-
-It was worse.
-
-It was patient.
-
-Valerius felt the shape of the question under the question.
-
-Lanterns. Hall. Night of lights.
-
-He kept his face still.
+The king was watching the table. Only Merrow stood still.
 
 "Of course the atrium," Dorran said, annoyed. "Where else would we hang them, in the stables?"
 
-No one answered him.
+Ysolde's eyes flicked to Merrow. She had heard the question too.
 
-Ysolde was watching Merrow.
+She had heard how fast Valerius answered. Valerius kept his face still.
 
-Merrow gave the smallest nod, as if Valerius had passed something and failed something in the same breath.
+He should not have answered that fast. Merrow gave the smallest nod.
+
+It felt like passing something and failing something in the same breath.
 
 "Then worry about the atrium," Merrow said.
 
-Valerius said nothing.
+Valerius held his gaze.
 
 "The front is far," Merrow went on. "The hall is close. Men die from far things because they were looking at them when the close thing moved."
 
-Dorran frowned. "What far thing?"
+Valerius looked back at the atrium drawing. Service shaft. Glass roof. Drain.
 
-Merrow's hand rested near the map, not on the bend.
+Lanterns. He felt the shape of it settle in his mind.
 
-"Winter," he said.
+Close thing. "Yes," he said. Merrow's eyes softened. "Good," he said. "Let older men lose sleep over winter."
 
-Dorran scoffed.
+It was kind advice. It sounded like care.
 
-The king said nothing.
+It also moved Valerius's eyes away from the map. Valerius noticed that.
+
+He did not know what to do with it. Merrow had been kind to him for years.
+
+Kindness could still be a hand on your shoulder turning you.
 
 Valerius knew winter was not what Merrow meant.
 
 He knew because Merrow had taught him the difference between weather and names men used when they were afraid to say the real one.
 
-He looked at the thirteen red seals stamped along the war map's lower border.
+Winter could be planned for. A name could not. Not when no one would say it.
 
-Thirteen Crown Wells, the old sealed wells of the kingdom.
+He looked once more at the thirteen red seals on the map.
 
-Thirteen marks in old red wax.
+Thirteen old wells. A bent front. Too many lines. Too many places for men to disappear.
 
-One for each old line.
+Too many quiet reports. And now this room wanted to argue about chairs.
 
-Merrow's finger had stopped near the one closest to the bent front.
+Valerius kept that thought to himself. He needed the room working, not bleeding.
 
-Valerius felt the chill in his hands.
+So he gave them orders instead. Orders were easier than fear.
 
-He turned back to the atrium plan.
+People could follow orders. Fear just made them loud. Dorran was proof of that.
 
-Close thing first.
+He was still muttering at Ardell about tables and maps and guests again under his breath, still angry about all of it anyway now.
 
-"The shaft gets three below," he said. "The drain is sealed. Roof access locked from noon on Ball day. No one goes up without my seal and Ysolde's count."
+A kind mentor telling him to look at the hall. That was good advice.
 
-Ysolde nodded.
+It was also very exact advice. The wrong person could ask the right question.
 
-"I want the guest list at the door," she said. "The new one. Not the old copy."
+Merrow had asked about lanterns. Not doors. Not guards. Lanterns.
 
-Dorran threw up his hands. "Lists, shafts, drains. We are planning a dance, not a siege."
+Why lanterns? Valerius kept the question off his face. He could ask later. Or he could watch.
 
-Valerius looked at the minister.
+Watching was safer. Watching was also how you learned who had already made a plan.
 
-"It is a hall full of people under glass," he said. "If you cannot tell the difference, sit down and keep still."
+Valerius folded his hands behind his back.
 
-Dorran sat down.
+"Double the guard," he said to the room. "Bar the shaft. Grate the drain. I want the atrium checked before the lanterns go up."
 
-The room went quiet for a beat.
+The orders came out clean. His thoughts did not.
 
-Valerius looked at the plan again. He marked the places in his mind: shaft, drain, roof frame, side door, musicians' stair. If he had to move fast, he would move there first.
-
-Not to the map.
-
-Not to the bend.
-
-To the hall where people would actually be standing when the music started.
-
-The king rose.
-
-The room rose with him.
-
-"We keep the Ball," Theodric said. "We double the guard. We do not frighten the city. We do not make the hall easy."
-
-He looked at Valerius.
-
-"Close thing first," the king said.
-
-Valerius bowed his head.
-
-"Yes, Father."
-
-When the ministers filed out, still muttering, Merrow stayed behind.
-
-He looked once more at the atrium drawing.
-
-Then once at the war map.
-
-His finger did not touch the bend again.
-
-"Patience," he said to Valerius.
-
-"Yes," Valerius said.
-
-Merrow's eyes were kind.
-
-That was what made them hard.
-
-"Watch the hall," he said. "The front will wait its turn."
-
-Valerius looked at the map.
-
-The thirteen red seals along the lower border caught the light. Old marks. Old promises. He had grown up counting them when he was bored in rooms like this.
-
-Thirteen.
-
-He had once asked his father why thirteen.
-
-Theodric had said, because that is how many stood.
-
-Valerius had not understood then.
-
-He understood enough now to know when not to ask again.
-
-The bend around Verandel did not move.
-
-It did not need to.
-
-It was already there.
-
-Valerius gathered the atrium plan, rolled it once, and held it under his hand.
-
-The close thing first.
-
-The hall. The shaft. The drain. The lanterns.
-
-He could do that.
-
-He could put guards in doors and iron on grates and make men follow a list.
-
-The map could wait one more day.
-
-He told himself that as he left the hall.
-
-He did not believe it.
+The atrium was close. And Merrow had asked about its lanterns too quickly.

@@ -1,159 +1,92 @@
-# Chapter 74: Four Days
+# Chapter 74: Task Force
 
-Four days.
+The clock in the records room had been reset before dawn. Lysette Hollen checked it twice, as if the numbers might correct themselves out of shame. Then she turned back to the desk, where the invitation lay under the lamp in its heavy cream envelope, with the Commissioner's seal pressed into the flap.
 
-Lysette Hollen wrote the number at the top of a clean page before she wrote anything else.
+She had read it four times. Each reading brought back a little more of the villa on the river road, with its tall windows and its long dining table, and her mother at the head of it with a pen in her hand and a cold cup of tea at her elbow. Her mother had always believed that a clean ledger was a kind of kindness. Lysette had believed it too, once, before the Committee doors had been pinned with lists nobody wanted to read. She had read it once more after that, slowly, looking for the word that would make the decision for her. The word was not there.
 
-The medicine clock in the records room had been reset before dawn. She checked the medicine clock face twice, as if the numbers might correct themselves out of shame. She had seen the old tag in the waste basket: **SIX DAYS**, crossed out once, hard enough to tear the paper. The new tag hung from the clock face now, neat as if neatness could make it kind.
+In the waste basket beside her chair lay a crumpled slip of paper that she had pulled out of the drawer the night before and then regretted. It said **FOUR DAYS** in her own careful hand, and under it, a line she had written and crossed out and written again: *Do not become her.*
 
-**FOUR DAYS**.
+She picked up her pen. She wrote the heading at the top of a clean sheet. **TASK FORCE: CONDITIONS**
 
-She sat alone with the window shut and the lamp turned low. The records room smelled of paper, gray dust, and the lemon oil the clerks used when they wanted to pretend the old shelves were cared for. Her pen lay beside the folded note from Commissioner Elara Hollen's office. Beside that lay her mother's letter.
+Then she sat still and waited for the first condition to come to her.
 
-The letter was shorter.
+* * *
 
-*Lysette,*
-
-*The Hollen name is already being spoken in rooms where mercy is expensive. Your invitation is not praise. It is duty. If you cannot carry this house's shame with use, do not carry it at all.*
-
-*Mother.*
-
-No greeting had been wasted on affection.
-
-Lysette read it once more, then set it face down. The paper still felt warm from her hand, which was foolish. Paper did not keep heat. People did.
-
-She opened her notebook to a fresh page.
-
-**TASK FORCE: CONDITIONS**
-
-1. No arrests without written cause.
-2. No searches without named place and hour.
-3. No students questioned alone.
-4. No evidence moved without record.
-5. No private reports to private patrons.
-6. No lies entered as facts.
-7. No use of Hollen name as threat.
-8. No celebratory speeches.
-9. Do not be Rowan.
-10. No answer before truth.
-
-She looked at number nine.
-
-She did not cross it out.
-
-The room was too quiet. That was the trouble with mornings before the building woke: every thought sounded like it had a right to stay. She could hear the clock tick. She could hear the pipe in the wall click when the heat shifted. She could hear, if she let herself, the shape of a boy standing where no boy should be and a line of light bending wrong around him.
-
-She had not written that down.
-
-Not in the report. Not in the margin. Not even in the private notebook where she kept things that made her look less certain.
-
-Her mother would call that discipline.
-
-Lysette knew it was also fear.
-
-The task force invitation lay open beside the letter. Temporary duty. Commissioner authority. Immediate access to school records, patrol schedules, and witness statements. A city seal at the bottom. Her mother's handwriting in the corner: *Accept.*
-
-A place at the table.
-
-A place where she would be asked to hunt what she had half seen.
-
-She picked up her pen.
-
-The door opened without a knock.
-
-"You're awake," Seraphine said, as if this was a personal insult.
+"You're awake," Seraphine said from the doorway, as if it were a personal insult.
 
 Lysette capped the pen. "It is morning."
 
 "It's early morning. That's different. Early morning is for bad decisions and bread."
 
-Seraphine came in with two cups and no permission. Rowan followed behind her carrying a folded pastry in a napkin like a fragile diplomatic gift.
-
-"I brought pear bread," Rowan said. "Seraphine said you might be doing something noble and stupid."
+"I brought pear bread," Rowan said, stepping in behind her with a paper bag and a tray of cups. He had the look of someone who had been up for hours and had decided to be cheerful about it. "Seraphine said you might be doing something noble and stupid."
 
 "I said severe," Seraphine corrected. "Noble was your word."
 
-Rowan looked pleased to be accused of generosity.
-
-Lysette looked at the cups. "Those are not from the records room."
+Lysette looked at the cups, and at the pear bread beside the envelope, and at the two women who had come up the stairs before the bell to sit with her. "Those are not from the records room."
 
 "Obviously not," Seraphine said, then caught Lysette's expression and grinned. "Fine. They are from the east kiosk. I smiled. He gave me two. Justice."
 
-Rowan set the pastry on the corner of Lysette's desk, carefully away from the papers. "We heard your mother wrote."
-
-The room became smaller.
-
-Lysette slid the letter under the invitation. Too late.
-
-Seraphine's eyes had already gone to the folded edge. Rowan's had gone to Lysette's face, which was worse.
+Rowan set the pastry on the corner of Lysette's desk, carefully away from the papers. He wiped his fingers on his trousers and looked at the envelope. "We heard your mother wrote."
 
 "Task force?" Seraphine asked.
 
-Lysette should have lied.
-
-"It is an invitation," she said.
+"It is an invitation," Lysette said.
 
 Rowan's whole face lit. "That's excellent."
 
-Seraphine and Lysette both looked at him.
+"It is not excellent," Lysette said.
 
 "It is," Rowan insisted. "Commissioner Hollen asked for you. Your mother asked for you. That means they trust you. You can do good there. You can make sure they do it properly."
-
-There it was: the clean version of the world, held up with both hands.
 
 Seraphine dropped into the chair opposite Lysette and put one cup in front of her. "Or it means they want a Hollen badge on a dirty table."
 
 Rowan frowned. "Why would your mother do that?"
 
-"Because mothers do many things," Seraphine said. "And cities do worse."
+"Because mothers do many things," Seraphine said. Lysette did not reply to that either, because it was true, and because she had been the one to say it first about her own mother in a quieter voice, on another day, in another room. "And cities do worse."
 
-Lysette wrapped her fingers around the cup. The heat helped. She hated that it helped.
+Lysette did not answer. Her brother's name had not been spoken at that table since the Vigil took him, and she had learned not to say it aloud at the table. She turned the cup in its saucer until the handle faced her, then turned it back.
 
-"It is temporary duty," she said. "Four days to answer."
+* * *
 
-Seraphine's gaze flicked to the clock. "Four now?"
+The letter had come with the morning post, under a stack of leave requests and a complaint about the stairs. Lysette had opened it first, because it was in her mother's hand, and she had read it standing up at the post table with her coat still on. in her mother's own neat script. It had not been long.
+
+It said that the city needed people who could read a ledger without flinching. It said that House Hollen had been seen at the Ball, at the Lists, and at the warehouse on the east road, and that a name on a police report was a kind of shame that did not wash out. It said that Lysette could choose. It said that her mother had already chosen for her, and that she was sorry, and that she loved her.
+
+Lysette had read the last line three times. She had folded the page and unfolded it again, and the crease had gone soft from handling. Her mother did not write that line lightly.
+
+"It is temporary duty," she said at last. "Four days to answer."
+
+Seraphine's gaze flicked to the clock on the wall. "Four now?"
 
 "Four now."
 
-Rowan leaned over, saw the list on Lysette's desk, and read upside down with sincere effort.
+Lysette pulled the list back across the desk, and the cold of the morning came in under the door and touched her ankles, and her own heading looked up at her from the top of the sheet. Under it she had written the first few conditions in her small square hand, and she had stopped at the third.
 
-"'No celebratory speeches,'" he read. "Good. I hate those."
+"'No celebratory speeches,'" Rowan read aloud, leaning over her shoulder. "Good. I hate those."
 
 "Keep reading," Seraphine said.
 
-Rowan squinted. "Number nine is do not be Rowan?"
-
-He looked up, wounded in a way that lasted exactly one breath.
-
-Then he nodded. "Reasonable."
-
-Seraphine made a sound that was almost a laugh and almost not.
-
-Lysette pulled the list back. "It is not a joke."
-
-"It is a little a joke," Seraphine said.
+Rowan squinted at the next line. "Number nine is do not be Rowan?"
 
 "It is a control measure."
 
 "That's what jokes are when you make them."
 
-Rowan sat on the edge of the table that was not meant for sitting. Lysette gave the table a look. He shifted to a chair with an apologetic smile.
+Seraphine said it with a shrug.
 
-"You should take it," he said gently. "If someone bad is moving stones and guards and lists, then good people should be close to the search. You're the best record-keeper I know."
+"Number nine is important," Lysette said. "You have a way of standing too near the table and making everyone feel they must explain themselves."
 
-The compliment landed in the wrong place.
+Rowan considered this with his head to one side. Then he nodded. "Reasonable."
 
-Lysette looked down at the invitation's seal.
+Lysette pulled the list back. "It is not a joke."
 
-Good people close to the search.
+"It is a little a joke," said Seraphine.
 
-A neat sentence. A dangerous one.
+* * *
 
-She thought of Eden at the warehouse corner. Of the witness replay that had shown a gap where a body should have been. Of Felix laughing too loudly when he was hiding nerves. Of herself closing the notebook before the ink could become a fact someone else could use.
+Rowan sat down on the arm of the spare chair, which creaked under him, and nobody told him to get up and looked at Lysette with an expression she knew too well. It was the look he gave to dogs in the lane and to any puzzle that had been left on the shelf too long. He was trying to be gentle.
 
-If she joined the task force, she would have authority.
-
-She would also have orders.
+"You should take it," he said. "If someone bad is moving stones and guards and lists, then good people should be close to the search. You're the best record-keeper I know."
 
 "Being close to a search does not mean you control it," Lysette said.
 
@@ -163,19 +96,11 @@ Seraphine tilted her head. "And if she is there, they make her useful."
 
 "I can be useful without being used," Lysette said.
 
-The words sounded better than they felt.
+"Can you?" Seraphine asked quietly. The question sat between them on the desk with the envelope and the pear bread, and nobody picked it up. Seraphine let it lie there for a while, then pushed the cup a finger's width nearer to Lysette, as if that were an answer of its own.
 
-Seraphine watched her over the rim of her cup. "Do you want to go?"
+Lysette did not answer that either. She had learned long ago that silence was a kind of answer, and that her mother used it better than anyone in the city. She watched the steam rise from her untouched cup and fade against the glass of the window. It was the sort of small, ordinary thing she could look at when she did not want to look at anyone's face.
 
-The question was rude in its simplicity.
-
-Lysette looked at the letter again. *Duty.* *Shame.* *Use.*
-
-She thought of her mother's office. The polished desk. The maps with pins. The way Commissioner Hollen could make a room stand straighter by entering it.
-
-She thought of being fifteen in that house and learning which silences were rewarded.
-
-The loneliness of it was not the empty room. It was sitting between people who wanted an answer and knowing the answer would cost her either way.
+Seraphine watched her over the rim of her own cup. "Do you want to go?"
 
 "I want," Lysette said carefully, "to not make a mistake that cannot be unmade."
 
@@ -183,91 +108,39 @@ Seraphine's voice softened. "You still haven't said yes or no."
 
 "I don't have a better answer yet."
 
-Rowan reached for the pastry and pushed it a little closer to her. "Then eat while you think."
+Rowan reached for the pastry, paused, and then pushed it a little closer to her, with the tact of a boy who had been told to be tactful once and had never quite recovered from it, so that it sat beside the envelope like a second offering. "Then eat while you think."
 
 "I am thinking."
 
 "Eat while thinking."
 
-Lysette broke off a piece because refusing would cost more effort than taking it. The pear bread was too sweet. Of course it was. Rowan bought food like he believed sugar solved weather.
-
-Outside the records room, footsteps passed. A door shut. Somewhere below, a bell rang for first hour.
-
-The ordinary sounds made her loneliness sharper. All these people moving through a morning that would ask nothing from them except attendance and ink.
-
-Her mother had asked her for a name she did not have.
-
-Or worse, a name she did.
-
-Lysette picked up the invitation.
-
-The city seal looked back at her: clean, official, impossible to argue with.
-
-She could accept and become the Hollen daughter who did her duty.
-
-She could refuse and become the Hollen daughter who shamed the house twice.
-
-She could answer later and be hunted by the clock.
-
-She dipped her pen.
-
 Rowan sat up. "You're doing it?"
 
-Seraphine's chair scraped. "Lysette."
-
-The pen hovered over the line.
-
-One stroke would make her useful.
-
-One stroke would put her mother's hand on her shoulder from miles away.
-
-One stroke would give her a legal reason to ask questions about Eden Wren.
-
-Her fingers tightened.
-
-The ink gathered at the nib, heavy and ready.
+She broke off a corner of the pear bread and held it, and did not eat it. When she set it down again on the wrong side of the envelope, the pear bread slid against the paper and left a faint sticky mark on the cream. Outside, the bell of the north tower rang the quarter hour. Lysette found herself counting the strokes, one by one, the way she counted the lines of a ledger before she trusted the total. Somewhere below, a motorcar's wheels rattled over the cobbles and stopped at the kitchen door. and the sound came through the glass thin and clear.
 
 * * *
 
-The window latch rattled.
+Then the shouting started. It came in pieces at first, a word and then a gap, and then a second voice cutting across the first, until the whole yard seemed to be talking at once.
 
-Lysette crossed to it first and set her fingers on the window latch before Seraphine could wrench it.
+It came from the yard below, sharp and high, and it went up the wall like a flight of birds. Rowan was on his feet before Lysette had lifted her head. Seraphine's chair scraped back so fast that it rocked on its legs.
 
-All three of them looked up.
+"Lysette," Seraphine said.
 
-The rattle came again, harder, followed by a distant shout from the yard below. Then another. Not school shouting. Not the loose noise of boys late for class.
-
-A bell rang out of sequence.
-
-Seraphine was on her feet first. She crossed to the window and unlatched it. Cold air came in with the smell of wet stone and smoke.
+She was already at the window. Lysette saw her press one hand flat against the glass, and she saw the way the fingers whitened on the pane and lean out, her face narrow and pale in the morning light.
 
 "What is it?" Rowan asked.
 
-Seraphine leaned out. "People running."
+Seraphine leaned out further, and her hair came loose from its pins and blew across her face. "People running."
 
 "That tells us nothing."
 
 "It is very helpful. It tells us to look."
 
-Lysette stood, the invitation still in her hand. The pen mark on the page was only a dot. A mistake small enough to hide.
-
-She joined Seraphine at the window.
-
-In the lower yard a clerk was pointing toward the east roofs. Two students ran past him. A city guard cut across the grass, coat open, one hand on his whistle and the other on nothing.
-
-Rowan squeezed in beside them, too broad for the window and unwilling to accept that.
-
 "Is it a fire?" he asked.
 
-"No smoke," Lysette said.
+"No smoke," Lysette said. She counted the people in the yard without meaning to, the way her mother had taught her to count names on a list, and she lost count at eleven. She had come to the window too. Below them the yard was full of moving figures, and the great iron gate at the east side of the Lanternhouse wall stood open, its lock still hanging in the ring.
 
-Another shout came up from the street beyond the wall.
-
-"Lanternhouse!" someone called. "On the roof!"
-
-Seraphine went still.
-
-Lysette felt the stillness enter her own chest.
+"Lanternhouse!" someone called from the gate. "On the roof!"
 
 A guard below looked up at their window. "Back inside! Lock the wing!"
 
@@ -275,60 +148,26 @@ Rowan blinked. "Lock the wing? We're in the wing."
 
 "Yes," Seraphine said. "Thank you, Rowan."
 
-Lysette's mind moved before fear could make it loud.
+Lysette looked up. On the slate roof of the Lanternhouse, a long dark shape lay flat against the ridge. She saw the glint of something long along its edge, the faint brass of a scope catching the sun, and then the glint was gone, and the shape was gone, and there was only the empty roof and the morning sky.
 
-Lanternhouse meant Kell. Roof meant distance. Distance meant a shot, or a watcher, or both.
+* * *
 
-The outmatched feeling came not from a person in the room but from the city itself: stones, roofs, offices, names. You could write all the rules down and still be late to the moment they broke.
+"Guard down! Lanternhouse guard down! Roof shot!" someone shouted in the yard.
 
-She looked at the invitation on her desk.
+Lysette's hand had closed around the window latch without her meaning it to. She opened it, and the cold air came in.
 
-If she accepted now, she would walk into this with a badge.
+A man below answered, his voice cracking across the yard, and his hand was on the gate as he said it. "Gate lock's still whole!"
 
-If she refused now, she would be outside it when the next paper moved.
+Rowan's face changed, and for a moment he looked much younger than he was. He looked at the roof, and then at the yard, and then at the guard who had gone down near the gate. "Down? From a roof?"
 
-And if she did nothing, the choice would still belong to her mother. That was the worst part. Silence was not empty. It was a place other people filled.
+"Yes," Lysette said.
 
-Seraphine turned from the window. "Lysette."
-
-The shout came again, closer.
-
-"Guard down! Lanternhouse guard down! Roof shot!"
-
-A man below answered, voice cracking across the yard. "Gate lock's still whole!"
-
-Rowan's face changed. "Down? From a roof?"
-
-Lysette took the invitation and folded it once.
-
-Not yes.
-
-Not no.
-
-She opened the lower drawer of the records desk, placed the invitation inside with her mother's letter on top of it, and closed the drawer.
-
-The sound was soft.
-
-It felt final anyway.
-
-Seraphine stared at her. "You didn't answer."
+Seraphine turned from the window and stared at her. "You didn't answer."
 
 "I filed it," Lysette said.
+
+She had not meant to say it aloud. She had put the invitation in the drawer, and the drawer had stuck on its runner, the way it always did in the mornings, while Seraphine was still speaking, and she had shut the drawer with her knee, and she had not looked at the cream envelope since. Now she looked at it, and then at the open drawer, and then at her own hand, which was still gripping the latch.
 
 Rowan looked from the drawer to her face. "Is filing the same as answering?"
 
 "No," Lysette said.
-
-She picked up her list, folded the list smaller, and put it in her pocket.
-
-Outside, boots pounded through the corridor. Someone blew a whistle hard enough to hurt.
-
-Lysette took her pen, capped it, and set it exactly where it belonged.
-
-The clock on the wall kept ticking.
-
-Four days.
-
-The number had not changed.
-
-Everything else had.

@@ -2,402 +2,324 @@
 
 The kitchen was hotter than the yard on Friday.
 
-It was the fourth of December, and Ball-week had turned the academy into a place that smelled of sugar, starch, and panic. Every hall Eden passed had someone carrying ribbons or chairs or a tray they should not have been carrying. The kitchen was worse. Steam hung under the ceiling. Pots clanged. Someone shouted for more salt. Someone else shouted that there was too much salt already.
+It was the fourth of December, and Ball week had turned the academy into a place that smelled of sugar, starch, and panic. Every hall Eden passed had someone carrying ribbons or chairs or a tray they should not have been carrying.
 
-Rowan had volunteered the whole cooking club, and Eden with it.
+The kitchen was worse.
+
+Steam hung under the ceiling. Pots clanged. Someone shouted for more salt. Someone else shouted that there was too much salt already.
+
+Rowan had volunteered the whole cooking club.
 
 He had said it with a smile, which was how he said most dangerous things.
 
-"The cooking club needs hands," he had told the table. "Ball-week bake. Team spirit."
+"The cooking club needs hands," he had told them. "Ball-week bake. Team spirit."
 
-So now Eden stood in the academy kitchen with flour on his sleeves and a list in his head. He had not come for bread. He had come because Ysolde had given an order after the call-list leak: count every kitchen sack, check every stamp, log every weight. No exceptions.
+So now Eden stood in the academy kitchen with flour on his sleeves and a list in his head.
 
-Seraphine came through the door dragging Felix by the wrist.
+He had not come for bread.
 
-"I brought a mule," she said.
+He had come because Ysolde had ordered a kitchen count after the call-list leak. Every sack checked. Every stamp read. Every weight logged.
 
-Felix held up both hands. "I am a person."
+No exceptions. That was the order. After the Ball list leak, no bag came through the kitchen without a count.
 
-"Then carry like one," Seraphine said, and pointed at the flour sacks.
+It sounded boring. Boring was good. Boring meant no one got surprised by flour.
 
-Felix groaned and went to the sacks. He lifted one, discovered the truth about flour, and made a sound like a dying animal.
+Flour was supposed to be the most boring thing in the room.
+
+Today it was not at all. Seraphine came through the door dragging Felix by the wrist.
+
+"I brought a mule," she said. Felix held up both hands.
+
+"I am a person." "Then carry like one," Seraphine said, and pointed at the flour sacks.
+
+Felix groaned and went to the sacks.
+
+He lifted one, discovered the truth about flour, and made a sound like a dying animal.
 
 Tomas Vell was already there.
 
-He had a sack on his shoulder and too much pride in his face. He had been back from the boathouse business for days now, but he still moved like someone trying to prove he was fine. The bandage at his wrist was clean. His jaw was set too hard.
+He had a sack on his shoulder and too much pride in his face. He had been back from the boat-store for days now, but he still moved like someone trying to prove he was fine.
+
+The bandage at his wrist was clean. His jaw was set too hard.
 
 Lysette saw him and pointed at the stool by the wall.
 
-"Sit," she said.
+"Sit," she said. "I can carry it," Tomas said.
 
-"I can carry it," Tomas said.
+"You can sit," Lysette said. Tomas looked at the sack. Then at Lysette. Then at the stool.
 
-"You can sit," Lysette said.
+He sat. Lysette took the sack from him and set it down herself.
 
-Tomas looked at the sack. Then at Lysette. Then at the stool.
+She did not make a speech about it.
 
-He sat.
-
-Lysette took the sack from him and set it down herself. She did not make a speech about it. She just moved the work away from him and went back to the table.
+She just moved the work away from him and went back to the table.
 
 Clara stood by the oven with a tray and a look of deep distrust.
 
 "I can heal burns," she said. "I cannot heal whatever that is."
 
-Rowan looked at the tray.
+Rowan looked at the tray. On it sat his bake.
 
-On it sat his bake. It had come out of the oven shaped like a brick and colored like regret.
+It had come out of the oven shaped like a brick and colored like regret.
 
-"It is bread," Rowan said.
-
-"It is a weapon," Felix said.
+"It is bread," Rowan said. "It is a weapon," Felix said.
 
 Rowan picked it up and knocked it once against the table.
 
-The table made the sound.
+The table made the sound. Clara closed her eyes.
 
-Clara closed her eyes. "Do not serve that to people."
+"Do not serve that to people." Rowan looked wounded.
 
-Rowan looked wounded. "I followed the feeling."
+"I followed the feeling." Seraphine leaned over his shoulder.
 
-Seraphine leaned over his shoulder. "Rowan," she said sweetly, "did you measure anything?"
+"Rowan," she said sweetly, "did you measure anything?"
 
-"Yes," Rowan said.
+"Yes," Rowan said. "With what?" "My heart." Felix put his head down on a flour sack.
 
-"With what?"
+"I miss when food was just food," he said.
 
-"My heart."
+Clara took the tray away from Rowan.
 
-Felix put his head down on a flour sack.
+"Food is still food," she said. "That is not food."
 
-Eden stayed by the scale.
+Rowan looked hurt. Eden stayed by the scale.
 
-Lysette had set it up at the end of the table with the kitchen register open beside it. The book was already marked with columns in her neat hand: stamp, weight, count, time. Ysolde's order had come down after the guest-list leak, and Lysette had turned that order into a desk before anyone could argue with it.
+Lysette had set it up at the end of the table with the kitchen register open beside it. The book was already marked in her neat hand: stamp, weight, number, time.
 
-The kitchen staff had not liked it.
+Ysolde's order had turned into a desk before anyone could argue with it.
 
-One cook kept looking at the scale like it had insulted his family. Another tried to carry two sacks past at once.
+The kitchen staff did not like it.
 
-Lysette lifted her pencil without looking up. "One."
+One cook kept looking at the scale like it had insulted his family.
 
-The cook stopped. Put one sack down. Brought the other.
+Another tried to carry two sacks past at once. Lysette lifted her pencil without looking up.
 
-"Thank you," Lysette said, which somehow sounded worse.
+"One," she said. The cook stopped. He put one sack down. He muttered something.
 
-"Next," she told the room.
+Lysette wrote the number. Eden watched the sacks.
 
-A kitchen worker brought a flour sack to the scale.
+Flour was not just flour. Flour was a way in.
 
-Lysette checked the stamp. Checked the number. Checked the weight.
+A bag came through a door. A bag went to a table.
 
-"Good," she said.
+A bag could carry more than grain. Powder. Metal. Paper.
 
-The worker carried it on.
+Anything small enough to hide in white flour. That was why they were counting.
 
-Another sack.
+Seraphine rolled her shoulders and grabbed a sack from the stack.
 
-"Good."
+"Move, mule," she told Felix. "I am moving," Felix said.
 
-Another.
+He was not moving much. Seraphine hauled her sack to the scale.
 
-Felix wiped sweat from his forehead. "Why is flour heavy?"
+As she turned, the red thread at her wrist caught the light.
 
-"Because it is flour," Seraphine said.
+The thin red thread on **[Liss]**, Seraphine's mail-ward cuff, flipped sides when she swapped hands.
 
-She pulled her red ribbon from her sleeve as she moved around him, flicking at her wrist. When she swapped sides to grab the next sack, the thread flipped to her other wrist.
+Eden saw it. A small thing. A thread moving when the body moved. He looked away before it became staring.
 
-Felix stared. "Your string moved."
+Lysette read the stamp on Seraphine's sack.
 
-"It's a thread," Seraphine said.
+"North mill," she said. She checked the weight.
 
-"It moved."
+The needle settled. "Good." Seraphine dropped the sack on the counted side and went back for another.
 
-"Yes."
+Felix dragged his sack across the floor. The sack left a white trail.
 
-Felix decided not to understand.
+"You're making a road," Eden said. "I'm making an effort," Felix said.
 
-The count went on. Sack after sack. Stamp, number, weight. Most were right. A few were short by a little and Lysette marked them with a small line and a colder look. The cooks muttered. The steam kept rising. Rowan tried to save his bread by cutting it into brave slices.
+"Same thing." "Not the same thing." Felix reached the scale and let the sack fall too hard.
 
-Clara took one slice, tapped it against the board, and handed it back.
+The table jumped. Lysette's pencil jumped with it. She looked at Felix. Felix smiled weakly.
 
-"No," she said.
+"Sorry," he said. Lysette weighed the sack.
 
-"It might be good inside," Rowan offered.
+"North mill," she said. "Good. Don't do that again."
 
-"It might be a rock inside," Clara said.
+"Yes, ma'am." Rowan came over with a bowl and hope.
 
-Tomas watched from the stool, arms folded, trying not to smile and failing a little. Eden saw it and looked away before Tomas could make a joke of it. The boy was back. He was breathing. That was enough for now.
+"Should I add this now?" he asked.
 
-Another sack came to the scale.
+Clara looked into the bowl. "No," she said.
 
-Lysette frowned.
+"You didn't look long." "I looked enough."
 
-"Again," she said.
+Rowan turned to Eden. Eden looked at the bowl.
 
-The worker put it back.
+It was gray. It moved in a way food should not move.
 
-Lysette read the weight.
+"No," Eden said. Rowan sighed and took the bowl back to the counter.
 
-She looked at the register.
+Tomas stood up from the stool. Lysette did not even turn her head.
 
-Then at the sack.
+"Sit," she said. Tomas sat. Eden almost felt sorry for him. Almost.
 
-Eden stepped in.
+The stool was better than another torn wrist. A cook brought the next sack.
 
-He did not say anything.
+Then another. Then another. Lysette checked each stamp. North mill. North mill. North mill.
 
-He tipped the sack onto the scale himself.
+Weight. Number. Time. The rhythm settled. That was when Eden noticed it. One sack in the stack sat wrong.
 
-The needle jumped.
+Not by much. The cloth was tied the same way.
 
-Too heavy.
+The flour on the cloth looked the same. But the bottom corner sagged.
 
-Lysette's eyes narrowed. She turned the sack.
+Too heavy. He watched the cook carry it toward the scale.
 
-The stamp on the cloth was smeared with flour.
+The cook's shoulder dipped. Just a little.
 
-She brushed it once with her hand.
+Eden stepped in. He did not say a word.
 
-The mark under it came clear.
+He took the sack by the seams and tipped it onto the scale himself.
 
-Eden knew it.
+The scale needle jumped. Past the mark.
 
-The struck-off supplier from the mill road. The one Ysolde had barred after the canteen slips.
+Past the second mark. It thudded against the stop.
 
-For a moment no one spoke. The kitchen noise went on around them, pots and voices and heat, but the table where the scale stood felt separate from all of it.
+The kitchen noise went on around them. The needle stayed where it was.
 
-Lysette went very still.
+Lysette looked up. Felix stopped breathing. Even Rowan turned. Lysette came around the table.
 
-"Set it aside," she said.
+She looked at the needle. Then at the sack. Then at the stamp. Her face changed.
 
-Her voice was quiet.
+Not much. Just enough. Eden knew that look. Bad paper.
 
-The kitchen got quieter anyway.
+Bad flour. Same family. Lysette rubbed her thumb over the stamp. The ink was dark.
 
-Felix looked from the sack to Eden. "What?"
+The mark was familiar. A mill name Eden had seen before.
 
-Eden shook his head.
+The struck-off supplier from the south-road case.
 
-Lysette wrote the weight in the register. Then the stamp. Then the time.
+The one that was not supposed to send sacks here anymore.
 
-She did not write a guess.
+Lysette's voice went flat. "Struck-off supplier," she said.
 
-She wrote what was there.
+The words hit Eden like a stone in the gut. He remembered the stamp.
 
-"Committee store," she said to the worker. "Now. No back room. No side door."
+The south-road trail. The name that should have been cut out of every clean list.
 
-The worker nodded too fast.
+The cook went pale. "I just carried it," he said.
 
-He took the sack and left.
+"I know," Lysette said. She did not look at him.
 
-Tomas watched him go from the stool. "Was that bad?"
+She looked at the sack. "Someone still uses the struck-off supplier," she said.
 
-Lysette did not look at him. "Yes," she said.
+Then she looked at Eden. "Someone knew we would count."
 
-Seraphine's smile had gone.
+The words made the room colder. If they knew there would be a count, then they had rushed.
 
-Rowan looked at the oven, then at Lysette. "Bad like fire?"
+If they had rushed, then they had wanted this sack inside before the counting started.
 
-"Bad like planned," Lysette said.
+Eden looked at the stack. How many others?
 
-Eden looked at the door the worker had used.
+His skin went cold. If one bad sack had reached the table, another could have reached a pot.
 
-No back room. No side door. Lysette had said it for a reason. A sack could vanish in a kitchen in one turn if you let it.
+Or a door. Or a hand. Lysette seemed to hear the thought.
 
-He moved to the doorway and watched the hall until the worker came back with empty hands and the Committee store key tag hanging from his finger.
+"Log it," she said to the clerk at the door. "This sack goes to committee store. Sealed. Now."
 
-Lysette saw the tag. She gave one short nod.
+The clerk jumped and ran. Tomas stood again.
 
-Only then did she look down at the register again.
+This time no one told him to sit. He was staring at the sack.
 
-Eden came back to the table.
+"That was in my pile," he said.
 
-"Same supplier?" he asked.
+Eden looked at him. Tomas swallowed.
 
-Lysette kept her voice low. "Same stamp."
+"I carried two from that pile." He looked at his hands like the flour on them had changed.
 
-"The mill road."
+Eden understood. Bad things felt worse when you had touched them.
 
-"Yes."
+Even if you had not known. Especially then.
 
-The struck-off supplier was supposed to be done. Ysolde had cut the name from the canteen chain after the slips. A clean cut on paper.
+Eden wiped his hands on a cloth and looked back at the scale.
 
-Paper again.
+The needle had not moved at all since then either. Felix's mouth opened.
 
-Eden looked at the line Lysette had written. Wrong weight, wrong source, right day. Ball-week. Crowded kitchen. Count ordered by Ysolde because of a leak.
+No joke came out. That was new. A tray crashed behind them. Someone yelled.
 
-Too many things lining up.
+Eden turned. A kitchen boy had slipped by the oven.
 
-"Maybe old stock," Felix said from behind a sack.
+The tray in his hands hit the edge. Hot oil jumped.
 
-Lysette did not even lift her eyes. "Old stock does not gain weight."
+The oven door banged wide. A blast of heat rolled out toward the table.
 
-Felix thought about that. "Maybe wet old stock."
+Toward Clara. Toward the sacks. Toward Lysette. Seraphine moved before Eden could think.
 
-"Then the stamp would not be this one," Lysette said.
+She threw her arm up and snapped her wrist. The red thread flashed.
 
-Felix gave up and went back to carrying.
+**[Exa]**, her red winged harness, flashed out from her side and spread like two wings for one breath.
 
-Tomas shifted on the stool. "I can still carry the good ones."
+Not a shield wall. Not a dome.
 
-"No," Lysette and Seraphine said at the same time.
+Just a hard turn in the air. The heat hit the wings and broke sideways.
 
-Tomas held both hands up.
+The blast went into the stone wall instead of the table.
 
-Eden almost smiled. He didn't.
+Flour puffed up. A pot clanged. Then it was over. The red shape was gone.
 
-The kitchen had gone back to noise, but it was the wrong kind now. People moved too quickly. The cooks talked less. Every sack that came to the table got a look before it got a hand.
+Seraphine stood with her arm still up, breathing hard. Clara blinked through the flour.
 
-Lysette kept counting.
+"Ow," she said, mostly from surprise. Seraphine looked at her.
 
-"Next."
+"Burned?" she asked. Clara checked her own hands.
 
-Stamp. Number. Weight.
+"No." "Good," Seraphine said. "I can block fire. I cannot block you complaining."
 
-"Good."
+Clara coughed out flour. "I can complain very well." Felix pointed at Seraphine. "That was amazing."
 
-"Next."
+"Shut up," Seraphine said. But her ears went a little red.
 
-She made it boring again by force. That was her skill. She could take a thing that wanted to become panic and pin it to a page.
+Rowan clapped once. Then stopped because everyone looked at him.
 
-Eden watched the stamps.
+"Sorry," he said. "It was still amazing."
 
-The next five were clean.
+Clara rubbed flour from her hair. "I hate kitchens," she said.
 
-The sixth was clean.
+"No, you don't," Rowan said. "I do today." 
 
-The seventh had a smear, and his shoulders tightened before Lysette brushed it and the right mark showed.
+Lysette was already back at the table.
 
-"Good," she said.
+She had one hand on the bad sack like it might run.
 
-Eden let his breath out.
+"Nobody touches this," she said. The room listened.
 
-Rowan came over with a tray of cut fruit, as if fruit could fix anything.
+The kitchen boy stammered an apology. The cook stared at the wall where the heat had hit.
 
-"Snack break," he announced.
+Eden looked at the scale needle. Still jammed over the mark.
 
-Clara looked at the tray. "Did you touch this with the bread hands?"
+The bad sack sat there in white flour. Wrong weight. Wrong stamp. Wrong time.
 
-Rowan looked at his hands.
+Lysette wrote in the kitchen register. Stamp. Weight. Number. Time.
 
-He looked at the tray.
+She wrote the struck-off supplier name hard enough to cut the page.
 
-"I can wash the fruit," he said.
+The committee clerk came back with two guards and a seal box.
 
-"No," Clara said, and took the tray from him.
+Lysette pointed. "That one," she said. "Store. Sealed. No one opens it without me."
 
-Seraphine bit the inside of her cheek. Eden could tell because her face went very serious in the way it did when she was trying not to laugh.
+The guards lifted the sack. One of them grunted. Heavy. Eden watched it go.
 
-Rowan sat on the end of the table, harmless and noisy and in the way.
+A sack of flour should not need guards. This one did.
 
-Eden was glad he was there.
+Rowan looked at his brick bread on the counter. Then at the sealed sack.
 
-That was the strange part. Rowan took up space in rooms. He made them feel like rooms people lived in, not just places where bad things happened.
+Then at Eden. "So," he said quietly, "not a normal bake day."
 
-Clara picked up the next tray. "Then move."
+Eden looked at the white flour on the floor, the burn mark on the wall, and Lysette's hard face.
 
-The tray slipped.
+"No," he said. Lysette closed the register.
 
-It hit the oven edge.
+"Check the rest," she said. But her eyes stayed on the door.
 
-The oven door banged.
+Someone had sent the wrong sack. Someone had known the count was coming.
 
-A blast of hot air and white flour burst out toward Clara's face.
+That meant the count was not just a defense. It was a signal.
 
-Eden moved before anyone spoke.
+The leak had moved again. Eden looked at the flour on his sleeves.
 
-He did not say the name. Two flat black plates stood out of his shadow for one breath, thin as leaves, and the flour hid them. They turned the blast up and away.
+He had come here for a boring count.
 
-Not a wall.
+Now he was looking at a door someone else had tried to keep open.
 
-A turn.
-
-The hot air hit the ceiling instead of Clara.
-
-White flour fell like snow.
-
-Clara coughed once.
-
-The plates sank back into his shadow. Eden caught the tray with both hands. "Careful," he said.
-
-Clara stared at him. "Thank you."
-
-Eden shrugged, but his hand shook a little.
-
-He had never used the wings in a room this full of people. They had not shielded Clara. They had turned the blast aside. A small thing. A hard thing. Steam and flour had been the only cover he had.
-
-Felix pointed at the air where the plates had been. "That was—"
-
-"Flour," Eden said.
-
-Felix shut his mouth.
-
-Eden looked at the ceiling.
-
-White flour drifted down over Rowan's brick bread.
-
-Felix sneezed.
-
-No one laughed.
-
-Tomas had half risen from the stool. Lysette pointed at him without looking.
-
-"Sit."
-
-He sat.
-
-Rowan picked flour from his hair and looked at the ruined tray. "My bread broke the oven."
-
-"Your bread did not break the oven," Clara said.
-
-"It helped."
-
-"No."
-
-The room settled back into motion by inches. A cook swore under his breath. Someone opened a window. The worker came back without the sack and would not meet Lysette's eyes.
-
-Eden watched the worker's hands.
-
-No flour on the palms now. He had wiped them clean on the way back.
-
-That meant he had thought about it.
-
-Lysette saw it too. Her pencil paused over the page, then moved on.
-
-She finished the last sacks.
-
-Stamp. Number. Weight.
-
-"Good."
-
-"Good."
-
-"Good."
-
-When the final sack was logged, she drew a line under the column and closed the register harder than needed.
-
-The count was done.
-
-The room was still hot, still loud, still full of Ball-week work. But one line in Lysette's book had changed the shape of all of it.
-
-A struck-off supplier. A wrong weight. A sack that should not have been in this kitchen on this day.
-
-Eden dried his hands on a cloth and waited while Lysette wrapped the register cord around the cover.
-
-"Committee store has the sack?" he asked.
-
-"Yes," she said.
-
-"And the log?"
-
-She tapped the book. "Here."
-
-She looked up at him then.
-
-The flour on her sleeve made her look younger. The look in her eyes did not.
-
-"Someone still uses the struck-off supplier," she said.
-
-Her voice was low.
-
-"Someone knew we would count."
+And someone was still close enough to use a name that should have been dead.

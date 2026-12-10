@@ -776,3 +776,4 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 
 ## 2026-12-10 - D2 changed to B by the owner (reveal order)
 - Owner read chapter 1: "terlalu dini untuk mengungkapkan rahasia Eden"; wants the reader to learn the secret along the story (surprise, not boredom). D2 is now B: the reader stays outside the secret until the planned reveals. style-pack section 1 and writing-standard rule 44 changed. Ch 1 rewritten: the Vigil and the duke lines removed; Eden's thoughts show his caution only. Pilot ch 5 line removed. Still to fix (rewrite queue): ch 3 ("He was the Thirteenth Vigil"), ch 5 (promoted version), ch 9 ("Eden knew her from the Thirteenth Vigil"), and check every rewritten chapter 2-23 for identity hints.
+- 2026-12-10: ch 1-23 reader-first rewrite done; releases 1-10 and 1-20 uploaded; ch 24-96 remain (outline repair first).

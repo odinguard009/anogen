@@ -5,9 +5,11 @@ Kind: RECORD | Owns: the step-by-step plan and status of the Reader-first rewrit
 The owner found the novel hard to read and its scenes hard to picture. A study against two reference web novels (input/proposals.md, input/research/reference-patterns-2026-12-10.md) found: the narrator never says what Eden thinks, wants or plans; facts are chopped into fragments without "but / so / because"; conflicts are carried by documents and machines instead of people. The owner chose D1 A (Eden thinks on the page), D2 B (CHANGED 2026-12-10: the reader stays outside Eden's secret until the planned reveals; see style-pack section 1), D3 A (witness scenes at scene breaks), D4 B (length stays 2000-2500), D5 A (repair the outline first), D6 A (rewrite ch 1-96), D7 A (rule diet). He read three pilot chapters and approved: "Sudah enak, lanjut".
 
 ## Status
-- DONE: ch 1 (rewritten and promoted 2026-12-10).
+- DONE 2026-12-10: ch 1-23 rewritten or promoted under Reader first (ch 1-17 and 18-22 by hand, ch 23 from the approved pilot). Gate PASS, canon 0 error.
+- RELEASED 2026-12-10: by-opencode-ch001-010 and by-opencode-ch001-020 (EPUB + DOC) uploaded with --clobber.
+- NOT DONE: ch 24-96. Outline lines 24-50 and 51-96 still need their repair (step A) before each batch.
 - PILOTS READY (already written to the new rules, owner-approved): process/drafts/pilot/chapter-005.md, chapter-023.md, chapter-094.md. Their outline lines are already repaired. For these three chapters: copy the pilot to process/drafts/ch-NNN.md, re-read it against the card, run the gate, record it.
-- NEXT: ch 2, then 3, 4, 5 (pilot), 6 ... 96 in order.
+- NEXT: ch 24, then 25 ... 96 in order, batch of 10 (repair outline -> card -> draft -> gate -> bk --keep-state -> release every 10 chapters).
 - New chapters 97+ are NOT written until ch 96 is rewritten.
 
 ## Read first (every session)

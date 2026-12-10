@@ -1,417 +1,191 @@
-# Chapter 39: Oil Line
+# Chapter 39: Oil Lines
 
-Sunday made the wall look honest. No inspection. No drill horn. No courier at the gate.
+On Sunday the Wall gave Eden a job that had nothing to do with swords, and he was grateful for it.
 
-Just cold work and men trying to do it with numb hands.
+The job was lamp work. The camp below the south face had been built on a slope of old stone and clay, and the rain had got into the lower huts and rotted their floors. Dace wanted a new oil line laid under the camp, a narrow channel of iron pipe that could carry lamp oil from the stores to the far huts without anyone having to carry it by hand across the frozen yard.
 
-Eden took the oil can from the store and went under the camp walkways where the lamp lines ran.
+"For lamps," Eden told himself, when a soldier passed overhead on the walk and stopped to watch.
 
-The space was low and dirty. Frozen mud. Old straw. Rat tracks. The smell of oil and damp wood.
+It was a good enough reason, and the gate of the Mawgate, an old tunnel under the hill, was a good enough place to think about while he dug. It was also the only thing he could think of to do with his hands, which had been shaking all morning, and his head, which would not stop going back to the stair in the gate house and the courier's book and the gray stamp of his own confirm mark.
 
-He liked it. No one looked at you under a walkway.
+He knelt at the mouth of the drain in the lower yard, with a spade and a coil of pipe beside him, and began to dig.
 
-He could work. He could stay out of Lysette's way.
+The clay was frozen on top and wet below. The shovel rang when it hit the old roots, and the sound carried up the slope to the walk. It came away in heavy wet lumps that smelled of iron and old leaves. Every time the spade struck a stone, the shock went up his arms and into his shoulders, and he let it. It was a clean pain. He could feel exactly where it started and where it stopped.
 
-He had been doing that for a week. It was not a plan.
-
-It was a habit. At breakfast he took the far bench.
-
-On the stairs he let her pass first and waited three steps. In the yard he found work that pointed his back the right way.
-
-Once Felix noticed and opened his mouth. Eden gave him a look.
-
-Felix shut it. That was the closest thing to help either of them managed.
-
-The squad kept moving anyway. Work did not care.
-
-Rope still needed carrying. Lamps still needed oil.
-
-The wall still needed bodies in the right places. So Eden made himself useful and stayed out of the line of her eyes.
-
-He ducked under the first beam and set the can down. The walkway above creaked as someone crossed it.
-
-A boot dropped snow through a gap. It landed beside the can.
-
-Eden moved the can. He found the old bracket by touch first, then by eye.
-
-Rust. Bent nail. A strip of cloth tied where wire should have been.
-
-The whole camp ran on repairs like this. Things half fixed.
-
-Things made to last one more week. He scraped the rust back with his knife.
-
-The sound was small and sharp. He laid the first oil line along the beam, careful and slow.
-
-The line was stiff from cold. He warmed it between his hands and bent it into place.
-
-Clamp. Nail.
-
-Pull. Tie.
-
-The knot held.
-
-"For lamps," he told himself when a soldier passed overhead.
-
-The soldier did not care. The line sat in the dark like it belonged there.
-
-That was the point. If anyone asked, it was for lamps.
-
-If no one asked, it was ready: one pull would light every lamp on the line at once, and after the cistern he wanted that more than sleep.
+Lysette was not in the yard.  She had gone to the stores at first light with her register and a face like a shut door, and she had not come back to the lower huts all morning. Eden had seen her go. He had not gone after her. He had turned his back, and dug harder, and told himself it was because the trench needed finishing.
 
 * * *
 
-Rowan found him anyway. He ducked under the walkway with two cups and hit his head on the beam.
+Rowan came down the slope an hour later, with a flask of tea in one hand and a cloth bag over his shoulder. He had mud on both knees and a grin that had survived two bad nights of sleep.
 
-"Ow," Rowan said.
-
-"You saw the beam."
-
-"I saw it too late."
-
-He handed Eden a cup. Eden took it.
-
-Rowan crouched beside him and watched the oil line.
-
-"Are we doing lamp work?"
+"Are we doing lamp work?" he asked.
 
 "Yes."
 
 "Why down here?"
 
-"Because this is where the lamps are."
+"Because this is where the lamps are," said Eden.
 
-Rowan accepted that. He accepted almost anything.
+Rowan considered this and then sat down on the stone edge of the drain and began to pour the tea into two tin cups. He passed one to Eden without asking whether he wanted it.
 
-For a while they worked in silence. Rowan held the nails.
+"Ow," he said, as he sat, because the stone was cold.
 
-Eden set the line. The cups went cold between them.
+"You saw the beam," said Eden, who had seen him fall into the mud the day before, trying to get out of the way of a swinging lamp bracket.
 
-The work was simple. Clamp. Nail. Pull. Tie.
+"I saw it too late."
 
-Eden's shoulders loosened into it. His mind did too, which was dangerous.
+"That is the same thing."
 
-Under the walkway there was only wood, dirt, oil, and Rowan humming the wrong song.
-
-It was almost peace. Rowan broke it, of course.
-
-"Do you think Clara hates me?" he asked.
-
-Eden looked at him.
+"It is not the same thing at all." Rowan blew on his tea. "Do you think Clara hates me?" he asked.
 
 "No."
 
 "Good. Because she threw a nut at me."
 
-"That's not hate."
+"That is not hate."
 
 "She also said she hated me."
 
 "Still not hate."
 
-Rowan thought about that. Then he nodded.
+"Good," Rowan said again, and seemed to feel better for it. He wiped his mouth with the back of his glove and looked at the spade, and then at Eden, and then he looked away very quickly, the way people do when they have decided not to ask the next question. He drank his tea and looked down the slope at the huts, where the lower roofs sagged under their weight of old snow, and the smoke from the kitchen chimney went straight up in the still air.
 
-"Good," he said again.
+* * *
 
-He handed Eden another nail. The nail was bent.
+They worked the next hour in silence. Eden cut the trench. Rowan carried the pipe, two lengths at a time, and fitted the joints with a wrench that squeaked every time he turned it. Neither of them said anything about the stair, or the sergeant, or the gray thing that had hung from the mirror grating. The pipe clanked. The spade bit into the frozen clay and came up with a crunch.
 
-Eden straightened it against the beam and drove it in. Rowan watched with open admiration, like nail-straightening was a rare art.
+After a while Rowan stopped turning the wrench.
 
-Then Rowan said, "Why does Lysette hate you?" Eden's hand stopped.
+"Why does Lysette hate you?" he asked.
 
-The oil can tipped. He caught it before it spilled.
+Eden's hand stopped on the spade.
+
+He did not look up. He could feel the cold clay on his palms through the leather of his gloves, and the stiff weight of the spade handle, and the steady stare of Rowan's eyes on the side of his face.
 
 "She doesn't," he said.
 
-Rowan frowned. It was a real frown.
+"She does," said Rowan. "She looks at you like you stole her horse."
 
-He was trying.
-
-"She does," he said. "She looks at you like you stole her horse."
-
-Eden kept his eyes on the line.
-
-"She doesn't hate me."
+"She does not hate me."
 
 "Then what?"
 
-Eden pressed the line into the bracket. The metal was cold through his glove.
-
-He thought of the fire. The marker stone.
-
-Corentin's seal gone. His own silence.
+Eden swallowed. He thought of the register on her knee, and the fire in the yard, and the way her hand had tightened on his arm outside the gate house. He thought of the stone at the bend of the south road, and the blade in a dead boy's hand, and the seal that had gone.
 
 "She has a reason to look," he said.
-
-Rowan blinked.
 
 "That's not an answer."
 
 "It's the one I have."
 
-Rowan looked more confused than before. Clara's voice came from the walkway edge.
+Rowan frowned, and turned the wrench a quarter turn, and frowned harder. He did not understand. Eden could see that he did not, and could see him trying, the way a man might try to read a letter in a language he had only half learned.
 
-"Because he is always right," she said.
+"I do not get it," Rowan said at last.
 
-She dropped down beside them with a coil of wick and a wrench.
+"I know."
 
-Rowan looked at her. Then at Eden.
+"Do you want me to ask Clara?"
 
-His face cleared.
+"No."
 
-"Oh," he said. "That's a compliment."
+"She'll know." Rowan's face brightened. "Clara always knows. She knows everything. She knows which of the cooks steal the fat and which of the sergeants cry when no one is looking."
 
-Clara stared at him. Eden closed his eyes for one second.
-
-Clara looked at Eden then. She understood.
-
-Not all of it. Enough.
-
-She looked away first. Not like Eden had been doing.
-
-Like she was giving him room. Rowan was still smiling.
-
-"See?" he said. "I knew it wasn't bad."
-
-Eden tied off the line.
-
-"Sure," he said.
-
-Clara bumped Rowan's shoulder with the wick coil.
-
-"Hand me the nails," she said.
-
-Rowan handed her the whole pouch. She took one nail and gave the pouch back.
-
-"You can keep the rest," she said.
-
-Rowan grinned like he had been promoted. Clara turned back to the bracket and started fitting the wick holder.
-
-Rowan leaned in too close.
-
-"You're doing it wrong," he said.
-
-"I am not."
-
-"It's upside down."
-
-"It's not upside down."
-
-She turned it over. It was upside down.
-
-Rowan opened his mouth. Clara pointed the wrench at him.
-
-"Don't."
-
-Rowan shut his mouth. He was smiling anyway.
-
-They bent over the bracket together, shoulders close, heads nearly touching. Clara said something under her breath.
-
-Rowan laughed. It was easy between them.
-
-No weight. No history.
-
-Eden watched them for a moment. Something easy.
-
-Something young. He went back to the oil line and let them have it.
+"Ask her, then," said Eden, and went back to the trench. He dug for another hour without once looking up at the walk. The frost on the spade handle melted under his palms and ran cold down his wrists.
 
 * * *
 
-Okoru found them there before dusk. He looked at the line, the brackets, the cups, and Rowan's bruised forehead.
+Dinner was bread and thin soup, and the bread had been cut on the Friday and left out. Eden ate at the end of the long bench, where the draft from the door reached him, and he did not look up when the door opened. He knew the step. It was not hers. It was Seraphine's, quick and light, and she came in with a bowl and sat across from him without asking.
 
-"Who hit you?" he asked.
+"You look like someone who has been digging holes," she said.
 
-"The wall," Rowan said.
+"I have."
 
-"The wall won," Okoru said.
+"Good. Holes are honest." She ate a spoonful of soup and made a face. The soup was the color of old pond water. "This is not honest. This is a punishment. Did you know the cook put salt in the bread and sugar in the soup?"
 
-He crouched, checked the line with one hard pull, and nodded. Then he sat on an overturned crate like old men did when a story was coming.
+"No."
 
-Rowan noticed first.
+"No one knows. That is how the Wall stays alive." She looked down the table, at the place where Lysette usually sat, which was empty. "She is not coming to eat."
 
-"Story?" he asked.
+"I know."
 
-Okoru looked at him.
+"Good," said Seraphine, unexpectedly. "Then you can tell me something true, for once. Did the gray face on the gate platform find you, or did you find it?"
 
-"Work," he said.
+He put down his spoon.
 
-Rowan waited. Okoru picked up a nail and rolled it between his fingers.
+"Ah," said Seraphine softly. "That is what I thought." She went back to her soup, and for the rest of the meal she talked about nothing but the cook's fat, the sergeant's new beard, and the terrible state of the lower huts, until Eden almost laughed.
+
+Clara answered that evening, on the stair by the barracks, with a sack of sweet biscuits in her lap and her cane leaning against the wall. Rowan had brought her the question with the air of a man bringing a present, and had sat down next to her to wait for the answer.
+
+"Why does Lysette hate Eden?" Clara repeated, and took a biscuit.
+
+"Yes."
+
+She chewed. She looked out across the yard, where the lamps were being lit along the walk, one after another, and the light was yellow and slow.
+
+"Because he is always right," she said.
+
+Rowan's whole face lit up.
+
+"Oh," he said. "That's a compliment."
+
+"No," said Clara. "It is not a compliment, Rowan."
+
+"It sounds like one."
+
+"It is the most annoying thing in the world," Clara said. "Lysette writes down everything. She keeps a record of who is late and who is lying. When Eden is right, she has to write that down too, and she does not like having to write it. It makes her feel the pen is working against her." She offered him the sack. "So she looks at him as if he owes her money."
+
+"Right," said Rowan slowly. "That makes sense."
+
+"Yes."
+
+"I still think it's a compliment," Rowan said, and took two biscuits.
+
+* * *
+
+Okoru told the story on the Monday night, when the snow had started again outside and the squad had come in from the walk with their boots full of slush, when the squad was tired and the stove was lit and no one had the energy to argue about anything.
+
+He did not tell it to anyone in particular. He sat on the bench by the door with his iron hand in his lap and his good hand round a tin cup, and he spoke to the stove, slowly, as if the words were heavy.
 
 "When I was first posted here," he said, "the old men told one about the cistern."
 
-Eden looked up. Okoru kept his eyes on the nail.
+Felix, who had been lying with his boots on the table, sat up.
 
-"One-armed man," Okoru said. "Held the cistern with threads while every bell on the wall rang by itself."
+"One-armed man," said Okoru. "Held the cistern with threads while every bell on the wall rang by itself. No one rang them. They just rang. Sixty bells, one after another, and none of the men on the walk could move. The bells did not stop until the water went still."
 
-Rowan's mouth opened. Clara's hand stopped on the wrench.
+"Did he live?" Rowan whispered.
 
-Eden said nothing. The old story sat in the oil-smelling dark.
+Okoru said nothing for a while. He drank his tea. The stove ticked.
 
-Threads. Cistern.
-
-Bells ringing by themselves. A thing the wall remembered and did not explain.
-
-One-armed. Eden thought of Okoru's iron fingers.
-
-He thought of thread lines snapping out and holding. The story might have been about him, with the years worn off it.
-
-The wall kept its stories anyway.
-
-He wondered how much of the story was true. He wondered how much had been sanded down by years of telling.
-
-Maybe the man had been one-armed. Maybe the bells had rung.
-
-Maybe people needed one good impossible story when they lived on a wall like this.
-
-Eden looked at the oil line in his hands. Threads. Lines. Things that held when they should not.
-
-The thought stayed with him. Felix would have made a joke.
-
-Felix was not there. Rowan whispered, "Did he live?"
-
-Okoru stood up.
-
-"Drink your tea," he said.
+"Drink your tea," he said at last.
 
 "That means no," Rowan whispered to Clara.
 
 "It means drink your tea," Clara whispered back.
 
-Okoru looked down at the oil line one more time. He tapped the bracket.
-
-"Good work," he said.
-
-Then he walked off before anyone could make it a moment. Rowan stared after him.
-
-"That was almost nice," he said.
-
-"Don't ruin it," Clara said.
-
-Rowan nodded quickly. They went back to work.
-
-The light under the walkway was going blue. Eden's hands were black with oil now.
-
-His knees ached from crouching. The line ran clean from one bracket to the next.
-
-He checked each knot. Pulled each one.
-
-Made sure. If this was going to be more than lamp work later, it had to hold.
-
-He did not let himself finish that thought. There were too many things in his head already.
-
-PR 110. The missing page.
-
-Lysette's face by the fire. The king's question about the scarf.
-
-He put each one in a different corner. It did not help much.
-
-The corners were in the same room.
+Okoru looked at her over the rim of his cup, and his mouth moved, very slightly, in something that was almost a smile.
 
 * * *
 
-They drifted closer over the wrench and the bracket. Rowan said something dumb.
+The next morning Eden went down to the trench alone, before the bell, and found the drain was finished.
 
-Clara laughed under her breath. Eden tied the last knot on the oil line and wiped his hands.
+The last length of pipe had been fitted into the far joint. The clay had been packed back over it. Somebody had already run the oil through, a thin dark line that shone in the gray light, and it had reached the far hut and stopped.
 
-The line ran under the camp now. Ready.
+He crouched at the edge of the trench and looked at it.
 
-He packed the tools back into the box. Clara passed him the wrench.
+*For lamps*, he thought.
 
-Their fingers did not touch. She was careful like that.
+The sun came up slowly over the south road. For a moment its light lay flat across the frozen fields, and the shadow of the Wall stretched long and black across the camp. In the shadow, something moved.
 
-Not afraid. Careful.
+It was too far away to be a man. It was too far away to be anything at all.
 
-Rowan crawled out from under the walkway first and stood up too fast.
+He looked at the Wall's old maps in his head, slowly, one line at a time,, the ones Dace had shown them on the first day, with the south road drawn in faint blue ink and the tunnel marked in a square of gray. The square, the tunnel, an old tunnel gate cut into the hill, was much closer than the map said.
 
-He hit his head on the beam again.
+He could feel it, the way he had felt the node under the cistern water before he saw it. The way a boy feels a cold draft on the stairs, and knows without looking that a door has been left open somewhere above him.
 
-"Again?" Clara said.
+"Vesk," he said quietly, to no one.
 
-"The beam moved."
+There was no answer. There was only the cold, and the sun coming up, and a thin dark line of oil shining in the trench where no one would think to look for it.
 
-"The beam did not move."
+*The tunnel at the tunnel is nearer than the maps say.*
 
-Rowan rubbed his head and grinned at her. Clara shook her head.
-
-She was smiling when she did it. Eden came out after them and brushed dirt from his knees.
-
-The yard was colder now. The light had thinned.
-
-Sunday was wearing down into evening. The supper bell rang somewhere above them.
-
-Rowan perked up at once.
-
-"Food," he said.
-
-"Maybe food," Clara said.
-
-"Food is food."
-
-"That is not always true here."
-
-Rowan considered this.
-
-"Still going," he said.
-
-He went. Clara followed him with the tool box, shaking her head.
-
-Eden watched them cross the yard. Rowan said something and threw his hands up.
-
-Clara bumped his elbow with the box. They looked easy together.
-
-Easy was good. Easy was rare.
-
-Eden let them keep it.
-
-* * *
-
-He came out from under the walkway at dusk. The yard was full of tired movement. Men carrying buckets. A supply car rolling out. Snow starting again.
-
-Eden stood by the post and watched Lysette cross the far side of the yard.
-
-She carried a board under one arm and walked fast. She did not look at him.
-
-He did not make her. That was the deal he had made with himself.
-
-He could keep the distance. He could keep the work.
-
-He could keep her from having to look at him when she did not want to.
-
-It was a small thing. It was also the only thing he could do without making it worse.
-
-He had no right to ask for normal. Not after the file.
-
-Not after the fire. Not after the way her voice had gone flat when she said Corentin's name.
-
-So he stayed where he was. He let the yard carry her past him.
-
-Eden knew the name Mawgate, the old tunnel, from Vigil warnings.
-
-Vesk's voice came into his head, dry and quiet.
-
-*The Mawgate is closer than the Wall's maps say.*
-
-Vesk had used that tunnel name before, and hearing it now made the cold worse. Eden did not turn.
-
-He kept his eyes on the snow. How close, he thought.
-
-Vesk did not answer. The yard noise went on around him.
-
-The oil line waited under the camp. A lamp would burn there soon.
-
-Light where people expected light. And the map in Eden's head changed shape.
-
-Closer meant worse. Closer meant the wall was not the edge everyone thought it was.
-
-Closer meant the old stories and the bad nights and the things under the cistern might all be part of the same shape.
-
-He looked at the dark line under the camp where the oil now ran.
-
-A lamp line. A fuse line, if it had to be.
-
-He rubbed the oil from his fingers onto the snow. It left a black smear.
-
-He would keep working. He would keep his distance.
-
-He would keep the line ready.
-
-For now, that was enough to keep his hands moving and his thoughts in place for one more cold day on the wall ahead of him still.
+He turned and went back up the slope, and did not look behind him.

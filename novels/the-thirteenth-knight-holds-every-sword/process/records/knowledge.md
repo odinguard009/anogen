@@ -50,3 +50,9 @@ Old chapters are archived; these are the traps they fell into. Each is a rule un
 - ch 3: Vesk arrives at the exchange door; Ysolde ordered the night done silently ("End it silent"); Eden is the only one who fought the Veil.- ch 3 (fixed text): no mana orb in the scene (cut 2026-12-09). Four names were called; one girl came back to the gate; three are still out.
 - ch 49-50: Harrow is chained alive after the Seam Cut; his dying words (Liora, the Tailor) reach only Eden. Felix and Lysette see the light and say nothing. Neither learns S1 or S2.
 - ch 31-37: Okoru is one-armed throughout. No change to who knows what.
+
+
+## Reader-first rewrite, ch 1-23 (2026-12-10)
+- Valerius suspects Eden (boot prints, ch 16-17); has not said who he is.
+- Ysolde knows the south road, the footprints, the struck-off stamp, the Ashen arrows.
+- Lysette knows the Witness gap, the south road, Corentin's name (ch 21).

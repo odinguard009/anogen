@@ -6,7 +6,7 @@ Paper covered every table: seating charts, flower orders and lists of lamp men, 
 
 He came in and shut the door with his heel, and the noise of the hall dropped away behind it.
 
-Eden wanted one thing from this morning: to see the plan of the hall without anyone seeing him look at it. Yesterday, in the ice house, he had taken a map case from a dead Ashen leader. One page in it said that something would happen in the south while the Vigil was busy in the atrium. Nobody at school knew he had read that page, because nobody at school knew he had been in the ice house. He meant to keep it that way.
+Eden wanted one thing from this morning: to see the plan of the hall without anyone seeing him look at it. Yesterday, in the ice house, he had taken a sheaf of papers from an Ashen man who tried to hide them in his coat. One page in it said that something would happen in the south while the Vigil was busy in the atrium. Nobody at school knew he had read that page, because nobody at school knew he had been in the ice house. He meant to keep it that way.
 
 "You look tired," Lysette said.
 
@@ -54,13 +54,13 @@ Eden looked at the two dark lines, one going up and one going down.
 
 Lysette nodded. "If you wanted to bring people into a full hall without using the doors," she said, "this is how you would do it."
 
-That was exactly what Eden had been thinking, and it was strange to hear it in her voice. She had found it with a pencil and a drawing. He had found it with a dead man's map case. They had reached the same place from two different roads.
+That was exactly what Eden had been thinking, and it was strange to hear it in her voice. She had found it with a pencil and a drawing. He had found it in a stack of papers from the ice house. They had reached the same place from two different roads.
 
 "Who gains?" he asked.
 
 "Whoever wants the hall in the dark," Lysette said. "Whoever wants a crowd to panic."
 
-Eden thought of the map case again. Rowan's name had been on the first page, marked harder than the others. A crowd that panicked was a crowd where one boy could vanish.
+Eden thought of the papers again. Rowan's name was on the list, circled twice in the same pencil as the call list. A crowd that panicked was a crowd where one boy could vanish.
 
 He did not say that. He could not explain how he knew it.
 
@@ -72,7 +72,7 @@ Ysolde came in with two helpers behind her and a stack of folders under her arm.
 
 "Out," she said to the helpers. They went, because people always did when Ysolde used that voice.
 
-She put the folders down. "You read the ice-house paper," she said to Eden, very quietly. It was not a question. She was one of the four people alive who knew what Eden was, and she had sent him to the ice house herself.
+She put the folders down. "You read the ice-house paper," she said to Eden, very quietly. It was not a question. She was the only person in the school who had ever read Eden's reports before he wrote them, and she had sent him to the ice house herself.
 
 Lysette looked from one to the other. She did not understand the words, and Eden could see her hating that.
 

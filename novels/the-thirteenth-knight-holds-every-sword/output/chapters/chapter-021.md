@@ -12,6 +12,8 @@ Most of the officers had written the names of their cousins, or their school fri
 
 One line was blank.
 
+Beside the sheet, the register lay open at an old page. Eden could see a name written in the margin there, in pencil, and a single line drawn through it.
+
 Lysette's.
 
 Lysette Hollen sat at the far end of the table with a pencil in her hand. The pencil hovered over the escort column, moved an inch, and stopped. Then she wrote something in very small letters and rubbed it out with her thumb.
@@ -150,7 +152,7 @@ It was a locket. Old and worn, its surface rubbed smooth at the edges, with a ti
 
 Lysette's eyes flicked up, sharp.
 
-"You said his name in the register," Eden said. "Once. On the first day, when you were checking the list. You wrote it under the old names and then you crossed it out."
+"You wrote his name in the register," Eden said. "This morning, in the margin of the old page, under the escort column. Corentin Hollen. Then you crossed it out."
 
 "I was tired."
 

@@ -24,7 +24,7 @@ He could already see the headlines. He could see the faces in the crowd, turning
 
 Dorran turned. "Highness, with respect, the threat—"
 
-"The threat is in the atrium already," said Valerius, "or in the lower city, or in a truck on the north road. Closing the doors does not remove it. It only tells the people who want to hurt us exactly which doors to watch."
+"The threat is in the atrium already," said Valerius, "or in the lower city, or in a truck on the south road. Closing the doors does not remove it. It only tells the people who want to hurt us exactly which doors to watch."
 
 Dorran opened his mouth, closed it, and sat back as if his chair had offended him.
 

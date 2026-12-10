@@ -71,3 +71,13 @@ Arc 1: Tutor feed at 29, Rowan's question at 39; Felix's middle name is Perrin. 
 - ch 37 carbon initials: closed in arc-1 ch 40 (match the register's Thursday copy).
 - ch 27 witness who saw the knight before the chandelier fell: OPEN, payoff to be placed in arc 2 (register: arcs 2-9).
 - ch 27 witness (saw the knight before the chandelier fell): registered, payoff OPEN. Payoff: arc-3 task-force row, where the first witness saw a light in a street; the arc-3 row now names the Ball-night witness.
+
+
+## Reader-first rewrite, ch 1-23 (2026-12-10): thread changes
+- Piers Lund (third missing student): last seen moved south in a police truck, ch 13-15. Still unknown at ch 23. Lantern three went out on Monday; nobody checked (ch 15).
+- Valerius's suspicion of Eden: raised ch 16 (footprints, the boat-store lock) and ch 17 ("My father has opinions about you"). Open.
+- Form 13-B sealed file: Ysolde keeps it; the yellow envelope "Orders you have not earned" is still sealed (ch 9).
+- Struck-off supplier sack (ch 19): sealed in the Committee store; the north road lorry and the supplier's soft stamp are the same chain as the dead master's slip (ch 6, 8).
+- Ashen arrows on the marked map run to the atrium (ch 22): the Ball is the target. Ysolde will read the papers before breakfast.
+- Ball guest list code: reprinted by Ysolde (ch 18); the leak is still unidentified.
+- Lysette's locket and the Black Thirteen family story (ch 21): open.

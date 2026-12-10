@@ -107,3 +107,5 @@ Arc 1: about one day per chapter in the first half, then week by week on the Wal
 - Tue 3 Nov night: the exchange call (ch 3) takes a Year 4 girl, who is back at the gate by dawn. The three from Friday are still out.
 - Wed 4 Nov: Lysette sees the three seats empty (ch 4).
 - 1-16 Nov: Ione and Tomas are held in a river cellar. Mon 16 Nov a boy from the year above lures them to the boat-store (ch 11-13). Piers is moved south the same night (ch 13-15).
+
+- Mon 2 Nov ch 1. Tue 3 Nov ch 2-3. Wed 4 Nov ch 4. Thu 5 Nov ch 5 (lake test). Fri 6 Nov ch 6. Mon 9 Nov ch 7-8. Thu 12 Nov ch 9. Fri 13 Nov ch 10. Mon 16 - Tue 17 Nov ch 11-12. Thu 19 Nov ch 13. Fri 20 Nov ch 14. Tue 24 Nov ch 15. Wed 25 Nov ch 16. Thu 26 Nov ch 17. Fri 27 Nov - Tue 1 Dec ch 18. Fri 4 Dec ch 19. Mon 7 Dec ch 20. Tue 8 Dec ch 21. Wed 9 Dec ch 22. Thu 10 Dec ch 23.

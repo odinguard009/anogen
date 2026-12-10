@@ -176,11 +176,11 @@ Eden went to the door. It was not locked. The copy in the dead sergeant's hand h
 
 Inside, the boat-store was dark and smelled of tar and wet rope. The rafters were a black tangle above him. Two shapes lay on a pile of sailcloth at the back. One was sitting up, holding a blanket around his shoulders. The other lay still, with one leg stretched out at a wrong angle.
 
-"You are the boy from the Committee," the sitting one said. He was pale and red-eyed, and his lip was cut. "Tomas Vell. He is Piers's friend. He cannot walk."
+"You are the boy from the Committee," the sitting one said. He was pale and red-eyed, and his lip was cut. "Tomas Vell. He is Piers's friend. She cannot walk."
 
 "Can you walk?" he asked.
 
-"Not without him."
+"Not far. Not with her ankle like that."
 
 "Then wait."
 

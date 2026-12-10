@@ -136,7 +136,7 @@ Strent looked at him over his spectacles. He did not look at the blank name box.
 
 "Where?"
 
-"Somewhere quiet, I hope." He picked up his pen. "The north road is quiet this time of year."
+"Somewhere quiet, I hope." He picked up his pen. "The south road is quiet this time of year."
 
 Eden kept his face flat. He could feel Ione's breath beside him, short and fast.
 
@@ -208,7 +208,7 @@ She opened the notebook and turned to the back, where a black card lay pressed b
 
 "I remember."
 
-"I asked the canteen cook. He does not know the supply man. He says the supply crate came in on Monday from the north road, and the man who brought it wore an apron and a face no one remembers." Her mouth tightened. "Everyone in this building has a face no one remembers, Eden. It is becoming a habit."
+"I asked the canteen cook. He does not know the supply man. He says the supply crate came in on Monday from the south road, and the man who brought it wore an apron and a face no one remembers." Her mouth tightened. "Everyone in this building has a face no one remembers, Eden. It is becoming a habit."
 
 Eden did not answer. He was thinking about the leave letter in his pocket, and the signed box, and the hum of a lullaby through a cold window.
 
@@ -238,4 +238,4 @@ The register would say the Committee had found the students.
 
 It would not say who had written them away, or where the third one had gone.
 
-And somewhere north of the old mill, on a road that did not go to the river, a truck was still moving.
+And somewhere south of the old mill, on a road that did not go to the river, a truck was still moving.

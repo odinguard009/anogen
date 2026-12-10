@@ -152,7 +152,7 @@ Eden looked at her.
 
 "Which supply crate?"
 
-"The north road one," Lysette said. "The one nobody remembers."
+"The south road one," Lysette said. "The one nobody remembers."
 
 Eden took out his own notebook and wrote the girl's name beside his mark. Then he wrote *cousin?* and underlined it.
 

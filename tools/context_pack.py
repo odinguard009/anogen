@@ -299,7 +299,7 @@ def build(chapter=None, extra=(), peek=False, part="full", no_tail=False, increm
         add("Secrets", sec if len(sec) <= 2500 else "[older entries omitted]\n" + sec[-2500:], 2600, diffable=True)
         kl = read(RECORDS / "knowledge.md").strip()
         if kl:
-            add("Knowledge ledger (owner order 2026-12-01; who may know the protagonist's secrets and when; a chapter must obey it)", kl, 7000, diffable=True)
+            add("Knowledge ledger (owner order 2026-12-01; who may know the protagonist's secrets and when; a chapter must obey it)", kl, 8000, diffable=True)
         wl = read(RULES / "world-lock.md").strip()
         if wl:
             add("World lock (owner order 2026-12-01; wins over every other story file)", wl, 44000, diffable=True)

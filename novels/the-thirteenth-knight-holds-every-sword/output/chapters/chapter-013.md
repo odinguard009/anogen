@@ -76,7 +76,7 @@ When the forms were signed, the sergeant took them into the outer room to be sea
 
 Then she spoke, quietly, to no one in particular.
 
-"A third student moved north in a police truck," she said. "On a road that does not go to the river."
+"A third student moved south in a police truck," she said. "On a road that does not go to the river."
 
 "It goes past the old mill," Lysette said.
 
@@ -208,9 +208,9 @@ Felix's mouth fell open in mock astonishment. "Lysette. Did you hear that? He sa
 
 "I heard it," Lysette said. Her ears had gone a deeper red. She picked up her notebook and stood. "Eat faster next time. We have class."
 
-She walked back up the path. At the top she paused, half turned, and said without looking back, "The truck goes north."
+She walked back up the path. At the top she paused, half turned, and said without looking back, "The truck goes south."
 
-Eden heard her steps on the gravel for a while, quick and even, and then he could not hear them any more. The truck goes north. He tried to think what that meant for a boy with a sad face and a school scarf, and he did not like any of the answers he came up with.
+Eden heard her steps on the gravel for a while, quick and even, and then he could not hear them any more. The truck goes south. He tried to think what that meant for a boy with a sad face and a school scarf, and he did not like any of the answers he came up with.
 
 Then she was gone.
 

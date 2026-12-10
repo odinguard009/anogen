@@ -202,6 +202,6 @@ He thought of the lanterns going up over the lake on Saturday, and the glass hal
 
 Vesk did not answer at once.
 
-Then he said, very quietly, "Yes. I saw the north one first."
+Then he said, very quietly, "Yes. I saw the south one first."
 
 They went up the cellar stairs together, carrying the children's blankets, and the cold store lay silent behind them, full of broken shelves and frozen water.

@@ -114,13 +114,17 @@ Felix laughed. "He has a sixth desk to worry about. I have no idea what that mea
 
 The next names were called from the register.
 
-"Year 5 students. Lysette Hollen, reading." She looked down the list. "Mallory, Rees, Tomas Vell."
+"Year 5 students." Lysette looked down the list. "Ione Marsh."
 
 Nobody answered.
 
 "Absent," Lysette said. She marked the register with a short line.
 
-Then she read the next name, in the same voice. "Lund, Piers."
+She read the next name in the same voice. "Tomas Vell."
+
+Nobody answered that either. Lysette marked the register again.
+
+Then she read the last name in the same voice. "Lund, Piers."
 
 Nobody answered that either.
 

@@ -117,3 +117,23 @@ P19. READER INSIDE THE SECRET (owner decision): from ch 1 the reader knows what 
 P20. RULE DIET: relax intro_check's name cue (a new name may be met in action or dialogue without "knew ... from"); soften the scene-setting rule to "the reader knows when and who by the end of the first paragraph"; merge writing-standard section I into one short "reader first" list; and undo the 2026-12-09 reason-lines that read as reports during the rewrite.
 P21. PILOT, THEN REWRITE. Rewrite one middle chapter (proposal: ch 17 or ch 23, both paperwork-heavy and choppy) under P14-P20 and give the owner the before and after. Only after his approval: rewrite ch 1-50 in order (docs/rewrite-runbook.md), rebuild the EPUBs, re-release.
 P22. CHAPTER LENGTH (E4, the owner's rule): the 2000-word floor pushes filler beats (silence lines, restated facts). Option: lower the floor to 1500 (HEG averages about 1900, AWR about 1050) or keep it and fill with inner voice instead of silence. Recommendation: 1600-2500.
+
+### Addendum 2026-12-10: arc 2 (ch 51-96, written by another AI) measured the same way
+| measure | AWR | HEG | ch 1-50 | ch 51-96 |
+|---|---|---|---|---|
+| sentence average, words | 8.4 | 11.2 | 6.6 | 6.5 |
+| sentences of 1-3 words | 20% | 15% | 24% | 27% |
+| paragraphs of 6 words or fewer | 35% | 21% | 43% | 48% |
+| runs of 4+ tiny paragraphs per chapter | 1.1 | 0.1 | 5.3 | 6.2 |
+| dialogue share of words | 19% | 17% | 12% | 16% |
+| narrator questions / exclamations per 1000 words | 4.0 / 1.5 | 5.4 / 4.1 | 0.1 / 0.0 | 0.1 / 0.0 |
+| "Not ..." one-line paragraphs per chapter | about 0 | about 0 | 1.3 | 1.7 |
+| "He/She/Eden did not" per 1000 words | 0.1 | 0.0 | 2.4 | 1.3 |
+| "Eden knew" per 1000 words | 0 | 0 | 0.51 | 0.17 |
+| paperwork words per 1000 words | 0.8 | 1.0 | 9.3 | 8.4 |
+| two neighbouring paragraphs with the same opening ("He thought of X. / He thought of Y.") per chapter | n/a | n/a | 2.2 | 2.8 |
+
+Reading (ch 81, ch 94 and the arc 2 outline): arc 2 has more dialogue, fewer "Eden knew" formulas and a few real lines of dry inner voice, so it is better than arc 1 in those points. It is choppier (more fragments, more tiny-paragraph runs, more "Not X." lines, a doubled beat in ch 81), the narrator still never asks or exclaims, and the conflict is still carried by documents. That last part comes from the OUTLINE: arc 2's central theme is economic ("the fear is profitable"), and its chapter lines and titles are paperwork (Warrant, Thin Report, Blank Form, Missing Line, Lowercase T, Dry Ink, Correctly Spelled, Warm Paper, Three Lines). A second writer AI produced the same faults, which shows they come from the factory's rules and outline, not from one writer.
+
+P23. OUTLINE REPAIR (planner, before any rewrite): rewrite the chapter lines of arcs 1-4 so each chapter's conflict is a person against a person with a visible, physical stake; documents become the clue that leads to a person, never the scene. Keep the arc themes and canon events; change what is on stage.
+P24. ARC 2 STATUS: ch 51-96 need the same rewrite as ch 1-50 under the new rules. Recommendation: stop the running batch (target 200) at ch 96 or 100, do the pilot (P21), and only then continue arc 2.

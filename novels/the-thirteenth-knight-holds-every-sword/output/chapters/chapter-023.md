@@ -1,533 +1,171 @@
 # Chapter 23: Second Signature
 
-The atrium plan was still on the Committee table on Thursday morning.
+On Thursday morning the Committee room looked like a kitchen before a feast.
 
-It was the tenth of December. The hall below was full of Ball noise, saws, and shouted orders. Someone was testing lantern chains overhead. Someone else was arguing about flowers.
+Paper covered every table: seating charts, flower orders and lists of lamp men, so you had to walk sideways between them. In the middle of it all, held flat by an inkpot at each corner, lay the big drawing of the atrium, the glass-roofed hall where the Ball would be held on Saturday. Lysette stood over it with a pencil behind her ear. Nobody else was in the room. That was why she had sent for Eden.
 
-Eden stood in the doorway and did not go in, not yet.
+He came in and shut the door with his heel, and the noise of the hall dropped away behind it.
 
-He had come to read, not to be seen.
+Eden wanted one thing from this morning: to see the plan of the hall without anyone seeing him look at it. Yesterday, in the ice house, he had taken a map case from a dead Ashen leader. One page in it said that something would happen in the south while the Vigil was busy in the atrium. Nobody at school knew he had read that page, because nobody at school knew he had been in the ice house. He meant to keep it that way.
 
-Ysolde was at the far table with two clerks. Lysette stood beside the plan chest with her arms full of paper. The shaft drawing lay open under a weight, half covered by a seating chart.
+"You look tired," Lysette said.
 
-Eden waited until the clerks moved.
+"I'm always tired."
 
-Then he crossed the room.
+"You look more tired." She tapped the drawing. "Come here. I want you to see this before Ysolde comes back."
 
-Lysette saw him and did not speak. She shifted the seating chart by one finger.
+* * *
 
-That was enough.
+The drawing showed the atrium from above, like a cake seen from the top. The dance floor was a big square in the middle. Around it were the doors, the stairs and the walls. Two thin lines had been drawn darker than the rest.
 
-Eden looked down.
+The first line went up. It was the service shaft, a narrow tube behind the east stair that ran from the cellar all the way to the glass roof. Workmen used it to climb up and change the roof lamps.
 
-The atrium service shaft was drawn in pencil on a half-written plan. A thin line ran from the lower passage up behind the east stair to the roof frame. Someone had erased the line once and drawn it again darker.
+The second line went down. It was the drain under the dance floor, a stone tunnel that carried rainwater out to the river.
 
-The lower passage. The shaft. The roof frame.
+"On Monday," Lysette said, "Ysolde ordered the drain closed for the Ball. Iron cover, four bolts. I watched them do it."
 
-The same path the war-room men had named.
+"And now?"
 
-Now it was on paper in front of him, with marks where the marks should not be.
+"Now this." She put her finger on a small note beside the drain. "Reopened yesterday. Flood work."
 
-Eden kept his hands off the page.
-
-He looked without touching.
-
-The drain below the atrium was marked too.
-
-Not sealed.
-
-Reopened. Ysolde had ordered it closed with iron on Monday.
-
-A second signature sat under the drain note.
-
-Eden leaned closer.
-
-The first signature was Ysolde's.
-
-The second was not.
-
-"Constable relief," Lysette said under her breath.
-
-She slid another paper into view.
-
-It was a relief order for the shaft constable. Stamped. Clean. Routine.
-
-Too routine.
-
-Eden read the stamp.
-
-The same office mark he had seen on route papers.
-
-His stomach tightened.
-
-A relief order meant the man on the shaft would not be the man they expected.
-
-A different face at the door.
-
-A different key.
-
-A different set of eyes.
-
-"Who signed?" he asked.
-
-Lysette turned the page so only he could see.
-
-The drain seal reopening carried a second signature in a neat hand.
+Eden looked at the note. It was short and neat, the kind of note people skim and forget. Under it were two names. The first was the clerk of works. The second was written in a careful, even hand.
 
 Halvard Strent.
 
-A routine order.
+"The vice-headmaster put his name to it," Lysette said.
 
-The kind that passed because no one wanted to stop and ask why a routine thing needed doing now.
+Eden knew Strent the way everybody knew him: a mild man in a clean coat who remembered every student's name and smiled at all of them. Eden also knew that Strent never stood in lamplight if he could help it. He had noticed that weeks ago and had not liked it.
 
-Lysette's mouth flattened.
+"And the shaft?" he asked.
 
-"Strent," she said.
+"That's the second thing." She moved her finger up the drawing. "There's always a constable at the bottom of the shaft on a Ball night. This year he's been sent somewhere else. A relief order came through. Somebody else will stand there."
 
-She did not spit the name. She made it worse by saying it normally.
+Eden looked at the two dark lines, one going up and one going down.
 
-Eden looked at the neat hand again.
+"So the hall has a way in from above," he said slowly, "and now a way in from below."
 
-Neat was how bad things got through doors.
+"Yes."
 
-Eden looked at the shaft line again.
+"Because somebody reopened the drain two days before a Ball, in December, when there's no rain."
 
-Drain reopened. Constable relieved. Roof route drawn twice.
+"Yes."
 
-The Ball was not just a hall.
+"And somebody moved the man who guards the shaft, so the shaft is guarded by someone we don't know."
 
-It was a path.
+Lysette nodded. "If you wanted to bring people into a full hall without using the doors," she said, "this is how you would do it."
 
-He thought of the south-column paper from the ice house.
+That was exactly what Eden had been thinking, and it was strange to hear it in her voice. She had found it with a pencil and a drawing. He had found it with a dead man's map case. They had reached the same place from two different roads.
 
-After the Ball, while the Vigil was in the atrium.
+"Who gains?" he asked.
 
-He thought of the shaft up to the glass roof.
+"Whoever wants the hall in the dark," Lysette said. "Whoever wants a crowd to panic."
 
-He thought of the drain below.
+Eden thought of the map case again. Rowan's name had been on the first page, marked harder than the others. A crowd that panicked was a crowd where one boy could vanish.
 
-A hall could be entered from above and below at once.
-
-The thought made the room feel too small.
-
-He forced himself to breathe slowly.
-
-Panic would not help. Panic would make him miss the next line.
-
-He looked at the plan one more time.
-
-Shaft. Drain. Roof frame. Constable relief.
-
-Four small things. Enough to break a crowd open if the wrong hand used them at the right moment.
-
-Lysette saw his face change.
-
-"Do not," she said.
-
-"Do not what?"
-
-"That thing you do. Where your eyes go somewhere else and the room loses you."
-
-Eden blinked.
-
-He had not known he did that.
-
-Lysette slid the paper back under the seating chart.
-
-"I saw it first," she said. "That means I get to say it."
-
-It was a small, fierce thing to say. It helped anyway.
-
-She glanced toward Ysolde's back.
-
-"The seal line," Lysette whispered. "I checked the order chain. The second signature is Strent's. Routine order. Filed clean."
-
-Eden felt the old anger come up and sit behind his teeth.
-
-Strent.
-
-The name had come up before in paper that looked harmless.
-
-Routine order. Relief order. Reopened drain.
-
-All neat.
-
-All wrong.
-
-"Can you hold it?" he asked.
-
-Lysette's jaw tightened.
-
-"I can copy it," she said. "Holding is harder."
-
-She was right.
-
-Paper could be copied.
-
-Paper could also vanish.
-
-"Move," Ysolde said.
-
-Eden looked up.
-
-She was across the room, but she was looking at him.
-
-Not at the paper.
-
-At his face.
-
-He had been standing still too long.
-
-Ysolde crossed to the table.
-
-The clerks drifted away at once.
-
-She looked at the plan, then at Eden.
-
-"You read the ice-house paper," she said.
-
-It was not a question.
-
-Eden said nothing.
-
-Ysolde's eyes stayed on him.
-
-"And now you are reading this one the same way," she said. "Like a man counting doors."
-
-Eden kept his hands at his sides.
-
-Lysette held the papers tighter.
-
-Ysolde lowered her voice.
-
-"You are not going to the Ball," she said.
-
-The words landed clean.
-
-Eden looked at her.
-
-"The plan has Rowan on it," he said.
-
-"I know what the plan has on it."
-
-"Then you know why I should be there."
-
-Ysolde's face did not change.
-
-"I know why you want to be there," she said. "That is different."
-
-"It's not different," Eden said.
-
-"It is." Ysolde tapped the plan with one finger. "You think standing in the room means you can catch it. I think standing in the room means they know where to put you."
-
-Eden said nothing.
-
-That was the problem. She was not wrong.
-
-He thought of the south-column line. After the Ball. While the Vigil was in the atrium.
-
-He thought of the shaft above this room.
-
-He thought of Rowan laughing at a bun.
-
-"If Rowan is there," he said, "I need to be there."
-
-"No," Ysolde said. "You need to be useful. Those are not the same thing."
-
-Lysette looked down at the papers.
-
-She did not take a side out loud.
-
-But she had shown him the second signature.
-
-That was a side.
-
-Lysette looked from Ysolde to Eden.
-
-The hall noise came through the walls. A hammer. A laugh. A chain dropping into place.
-
-Ysolde stepped closer.
-
-"Someone wants you in the wrong place," she said. "I will not help them."
-
-Eden said nothing.
-
-He did not trust his voice.
-
-Ysolde waited for him to argue.
-
-He did not.
-
-He gave her a small nod he did not mean and stepped back from the table.
-
-Lysette's eyes narrowed.
-
-She knew that nod.
-
-Ysolde turned away to dismiss a clerk.
-
-Eden left the room.
-
-His hand was cold inside the glove.
-
-He flexed his fingers as he walked. Once. Twice.
-
-The stiffness was still there.
-
-It had started after the ice house and stayed, small and mean, like a splinter under the skin.
-
-He should have gone to the infirmary.
-
-He did not.
-
-He did not go downstairs.
-
-He went to the roof.
+He did not say that. He could not explain how he knew it.
 
 * * *
 
-The roof wind was hard and clean.
+The door opened.
 
-From up here the atrium glass looked like dark water set into stone. Men moved below it, small as ants, carrying chairs and rope.
+Ysolde came in with two helpers behind her and a stack of folders under her arm. She stopped when she saw Eden. She looked at the drawing, then at Lysette's finger on it, then at Eden's face. She was the king's secretary and the Committee's master, and she read faces the way other people read clocks.
 
-The roof frame stood over the glass in iron ribs. Lantern hooks hung from it, bare for now.
+"Out," she said to the helpers. They went, because people always did when Ysolde used that voice.
 
-He could see the service hatch.
+She put the folders down. "You read the ice-house paper," she said to Eden, very quietly. It was not a question. She was one of the four people alive who knew what Eden was, and she had sent him to the ice house herself.
 
-A square in the roof. A metal ring.
+Lysette looked from one to the other. She did not understand the words, and Eden could see her hating that.
 
-A path down.
+"And now you're reading this one the same way," Ysolde went on. "Like a man counting doors."
 
-Eden looked at it and felt the plan in his pocket turn heavier.
+"Rowan's name is on that page," Eden said.
 
-Drain below. Shaft up. Constable changed.
+"I know what is on that page." Ysolde's voice did not rise. "That's why you are not going to the Ball."
 
-Ysolde was right to be afraid of the wrong place.
+The words landed clean and final, and Eden knew there would be no second version of them.
 
-She was wrong if she thought keeping him away would make the wrong place go away.
+"Someone wants you in that hall," Ysolde said. "Maybe to watch you. Maybe to make you show what you can do in front of six hundred people. I will not help them do it. You stay away from the atrium on Saturday. That's an order."
 
-He flexed his left hand.
+Eden looked at her. She was right about the risk, but she was wrong about the answer. If he stayed away, Rowan would be in that hall without him.
 
-The fingers were slow.
+He nodded anyway. It was a small nod, the kind that meant yes to a person who was not paying close attention.
 
-The cold had been getting into them more often since the ice house. A dull stiffness. A bad little warning.
+Ysolde was paying close attention. Her eyes narrowed. Then someone knocked about the flowers, so she turned away.
 
-He curled the hand and opened it.
+Lysette caught Eden's sleeve on the way out. "That nod was a lie," she said under her breath.
 
-The ring finger lagged.
+"It was a nod."
 
-Eden swore under his breath.
-
-He sat on the low parapet and pulled his left gauntlet off.
-
-The leather was cold against his palm.
-
-He turned it over.
-
-Something pale clung to the inside seam.
-
-Eden froze.
-
-He bent the gauntlet and looked closer.
-
-A tiny feather.
-
-White.
-
-Pressed into the seam as if it had been stamped there.
-
-Not fallen.
-
-Not caught.
-
-Stamped.
-
-He touched it with the tip of one finger.
-
-The feather did not move.
-
-The barbs were perfect. Too perfect. No dirt, no bend from travel, no sign it had drifted in from a bird on the roof.
-
-Someone had put it there.
-
-His throat went dry.
-
-He looked at the roof door.
-
-No one there.
-
-He looked at the hatch.
-
-He looked at the glass below.
-
-He looked back at the feather.
-
-He had checked this gauntlet a hundred times.
-
-It had not been there before.
-
-Which meant before was close.
-
-Last night. This morning. The ice house.
-
-He thought of every hand that had come near him.
-
-He thought of every crowd.
-
-The list got too big too fast.
-
-Eden pulled the gauntlet back on and laced it tight.
-
-The feather stayed inside, hidden against his skin.
-
-He did not know whether that was worse.
-
-He sat with the gauntlet tight on his hand and the roof wind in his hair.
-
-The white feather inside the leather felt heavier than metal.
-
-A mark.
-
-A message.
-
-A joke.
-
-He did not know which.
-
-He only knew it was close.
-
-Close enough to touch his skin.
-
-Eden closed his hand inside the glove.
-
-Slow.
-
-Stiff.
-
-Still his.
-
-He stood up from the parapet and looked down at the atrium one more time.
-
-Ysolde had told him to stay away.
-
-He understood why.
-
-He was still going anyway, whether she liked it or not.
-
-Not because she was wrong.
-
-Because Rowan was in the plan, and Eden had already seen what that meant.
+"It was a lie with your head." She let go. "Come on. I want to see the drain."
 
 * * *
 
-Felix found him at the stair door ten minutes later.
+The drain was under the east wing, down two flights of stone stairs that grew colder with every step.
 
-He had flour on his coat and a bun in his hand.
+At the bottom was a long cellar like a tunnel, with one oil lamp hanging from a hook in the middle. Under the lamp, set into the floor, was the iron drain cover, as big as a round table. It was not bolted down anymore. The drain cover lay open on its hinge, and cold air came up out of the dark hole beneath it. Two workmen in canvas coats leaned on their shovels beside it.
 
-"You're in trouble," Felix said.
+And beside them, standing just past the edge of the lamplight, was Halvard Strent.
 
-"I'm on the roof," Eden said.
+"Lysette," he said, and smiled as if she were the best news of his morning. "And Eden. You two are a long way from breakfast."
 
-"Same thing."
+"Committee check," Lysette said. "The drain was closed on Monday. Now it's open."
 
-Felix held out the bun.
+"Flood work." Strent spread his hands. "The river is high this winter, and an old drain that's closed tight can back up into a cellar. Better to open it before the Ball than to have the dance floor turn into a pond. I signed for it myself." He said it the way a man says the weather is cold. "Routine."
 
-"I tried to bribe a sergeant with this," he said.
+Eden watched him. Strent's coat was clean. His shoes were clean. He stood with his back to the wall, half a step outside the lamp's yellow circle, and his face stayed in the soft shadow there. Every time the lamp swung a little on its hook, Strent moved half a step with it, as if he were keeping time with music nobody else could hear.
 
-Eden looked at him.
+The man was hiding from the light, so Eden filed that beside the other thing he had filed weeks ago.
 
-"For what?"
+"How long will the work take?" Lysette asked.
 
-"Information."
+"Oh, done by Friday," Strent said. "Then we close it again for the Ball. Ysolde will be happy, and you can write it in your book."
 
-"What information?"
+Lysette wrote something in her book. Eden saw that it was not what Strent had said.
 
-Felix lifted his chin. "Ball guard movements. Times at the doors. Which sergeant is in charge of the east stair."
+On the way back up the stairs she waited until they were around the first turn. Then she said, "Their boots were dry."
 
-"And you used a bun."
+"The workmen?"
 
-"It was a good bun."
+"Both of them. Dry boots, clean shovels. If you've been digging out an old drain, you're wet to the knee." She pushed her hair back with the pencil. "Nobody has done any flood work down there."
 
-Eden looked at the bun. It was crushed on one side and still warm.
+So the drain was open, but no one was working on it. The man whose name was on the note smiled and stood out of the light. Eden added it up, and the total was a hole under six hundred dancers with a friendly man standing beside it.
 
-"Did it work?"
+He thought it through on the stairs, step by step, because that was how he kept fear in its box. If the drain stayed open until Saturday, people could come up through the floor. If the shaft guard was a stranger, people could come down from the roof. If both happened at once, the hall would be squeezed from two sides like a nut in a cracker. And Rowan, laughing at some table near the middle, would be the easiest thing in the room to take.
 
-Felix bit the bun.
+"You're doing the thing," Lysette said.
 
-"No," he said through bread. "He took it and said thank you and told me nothing. I think I paid him to ignore me."
+"What thing?"
 
-Eden almost laughed.
+"Where your eyes go somewhere else and the room loses you." She looked at him sideways. "I saw it first. That means I get to say it."
 
-Almost.
+* * *
 
-Felix chewed and looked at him more carefully.
+Eden did not go to class. He went to the roof.
 
-"Ysolde looked angry," he said.
+From the roof of the east wing the atrium glass looked like a frozen pond set into stone. Men moved across the dance floor below it, small as ants, carrying chairs and ropes of paper flowers. The service hatch sat in the roof frame ten steps away from him, a square of iron with a ring on top. A path down. Tomorrow night, and the night after, someone would come up it.
 
-"Ysolde always looks angry."
+He sat on the low wall and pulled off his left glove. His fingers had been stiff since the ice house. The cold there had got into them and stayed.
 
-"Not this kind."
+Something pale was stuck inside the glove's seam.
 
-Eden said nothing.
+He bent closer. It was a tiny white feather, no longer than his fingernail, pressed flat into the leather as if it had been stamped there on purpose. It had not drifted in. Nothing drifts into a seam that neatly. Someone had put it there.
 
-Felix swallowed the rest of the bun.
+Eden turned the glove over in his hands and thought about every person who had stood close to him this week. The list was too long, and that was the worst part of it.
 
-"I saw Lysette after," he said. "She looked like someone had put a stone in her shoe and told her to keep walking."
+He pulled the glove back on, feather and all. If someone wanted him to find it, he would let them think he had not.
 
-That sounded right.
+The roof door banged open behind him.
 
-"She found something," Felix said.
+Felix came out with flour on his coat and a bun in his hand. "You're in trouble," he said.
 
-"Maybe."
+"I'm on the roof."
 
-"That's your maybe voice."
+"Same thing." Felix sat down next to him. "I tried to bribe a sergeant with this. I wanted to know which guards are on the east stair at the Ball."
 
-Eden looked at him.
+"With a bun?"
 
-Felix raised his hands. "Fine. Your normal voice. It is the same as your lying voice. And your sad voice. Very efficient."
+"It's a good bun." Felix looked at it sadly. "He took it, said thank you, and told me nothing. I think I paid him to ignore me."
 
-Despite everything, Eden's mouth moved.
+Eden almost laughed. He did not tell Felix about the drain, or the dry boots, or the feather against his palm. He looked down at the glass and the tiny workmen, and he decided.
 
-Felix pointed at him. "There. Human reaction. I should report this to the Committee."
-
-"Don't."
-
-"Too late. I'm making a file in my head."
-
-Eden looked out over the roof edge.
-
-Below, the atrium waited.
-
-The shaft.
-
-The drain.
-
-The lantern hooks.
-
-The crowd.
-
-The bun had been stupid. The sergeant had been smarter. Ysolde was trying to keep him out of the room.
-
-And someone had put a white feather inside his gauntlet.
-
-"She told you not to go to the Ball, didn't she?" Felix asked.
-
-Eden said nothing.
-
-Felix followed his look.
-
-"Oh," Felix said. "That kind of nothing."
-
-He stopped joking.
-
-For a moment he looked younger. Just a boy on a roof with flour on his coat.
-
-"Eden," he said. "Don't do the thing where you do it alone."
-
-Eden went down the stairs.
-
-He did not answer.
-
-The roof door shut behind him.
-
-The wind kept moving over the glass.
+Ysolde had said stay away from the atrium. She had not said stay away from the roof above it.

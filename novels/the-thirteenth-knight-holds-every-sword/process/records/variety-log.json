@@ -440,5 +440,18 @@
       "pacing_shape": "uneven: a racing run-on, then one-line fragments",
       "hook_type": "reversal of fortune"
     }
+  },
+  {
+    "chapter": 85,
+    "picks": {
+      "opening_type": "aftermath of an event, then back-fill",
+      "scene_shape": "two-person dialogue duel",
+      "tension_type": "unknown rules of a situation",
+      "emotional_tone": "quiet warmth",
+      "comic_device": "mismatched expectations",
+      "conflict_type": "no combat: interpersonal conflict",
+      "pacing_shape": "single long scene",
+      "hook_type": "question left open"
+    }
   }
 ]

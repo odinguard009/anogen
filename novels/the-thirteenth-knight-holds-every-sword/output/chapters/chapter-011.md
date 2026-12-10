@@ -1,53 +1,90 @@
-# Chapter 11: Boat-Store Door
+# Chapter 11: Boat-Store door
 
 The lower lake was black before dawn.
-It was the last hour of Monday night, the sixteenth of November, and cold mist lay over the boathouse boards.
-Eden stood in the reeds with his coat collar up and watched the west shore. Ysolde's order had put him here at the last hour, before the dawn rounds changed.
+
+It was the last hour of Monday night, the sixteenth of November, and cold mist lay over the boathouse boards. Eden stood in the reeds with his coat collar up and watched the west shore. Ysolde's order had put him here before the dawn rounds changed.
+
+Find the place. Count the guard. Bring proof.
+
+Simple words on paper.
+
+Nothing about this felt simple now.
 
 The boat-store door was shut.
+
 A lamp burned over it on a short iron arm.
 
-A man in a sergeant's coat stood under the lamp.
-He held a stamp board against his chest and watched the path.
+A man in a sergeant's coat stood under the lamp. He held a stamp board against his chest and watched the path.
+
+The coat had the right marks.
+
+The board had the right clips.
+
+From far away, he would pass.
+
+That was probably the point.
 
 Eden stayed low in the reeds and let the cold water soak into his boots.
-He did not move yet.
+
+The water was cold enough to hurt.
+
+He let it hurt.
+
+Pain kept him awake.
+
+He had done colder nights.
+
+That did not make this one fun.
 
 He counted the steps from the reeds to the door.
+
 Twelve.
 
+Too many steps in open light.
+
 He counted the shadow under the lamp.
+
 It fell long across the boards and stopped at the threshold.
+
+The light was bad for him.
+
+It was also useful.
+
+It showed him where not to be.
 
 The wire above the dock gave a low hum in the wind.
 
 From inside the boat-store came a cough.
 
 Small.
+
 Quick.
+
 Someone trying to swallow it.
 
 Eden went still.
 
 Another sound came after it.
+
 Wood shifting.
+
 A foot moved and stopped.
 
 Two people, at least.
-Ysolde's night order had said two students were held inside and one guard stood at the door. The cough made the order real.
+
+The cough made the order real.
 
 He watched the man at the door again.
 
 The coat was right.
+
 The stamp board was right.
+
 The way the man stood in the light was right.
 
 That was the problem.
 
-A real guard on a cold night would move.
-He would stamp his feet.
-He would look at the water.
-He would get bored.
+A real guard on a cold night would move. He would stamp his feet. He would look at the water. He would get bored.
 
 This one did not.
 
@@ -56,434 +93,345 @@ He watched the path like a man who had been told one thing and could do only tha
 Eden looked at the shadow.
 
 The lamp made it sharp on the boards.
+
 When the sergeant shifted his weight, his boots moved first.
+
 The shadow followed after.
 
-Not much.
-A breath late.
+Not with him.
 
-Eden felt the cold settle in his hands.
+After.
 
-He moved.
+Eden's mouth went dry.
 
-He kept low along the reeds, then crossed the wet path to the side of the boathouse.
-The boards were slick.
-He put his feet where the water did not shine.
+He had seen dead men move better than that.
 
-A duck sat on the lake wall near the corner post.
-It watched him come.
-Then it waddled once, stopped at Eden's boot, and stared up at him as if it had come to ask for his papers.
-
-Eden looked down at it.
-
-The duck did not move, so he stepped around it.
-
-The sergeant turned his head.
-
-"Stop," the man said.
-
-Eden stopped.
-
-The lamp light hit the man's face.
-It was a proper face.
-A real sergeant's face.
-The kind of face that passed a check at a gate.
-
-The stamp board in his hands looked proper too.
-The red wax mark on it was clean.
-
-Eden kept his hands where the man could see them.
-
-"Night check," he said.
-
-The sergeant lifted the stamp board. "Paper."
-
-"I do not have one," Eden said.
-
-"Then go back," the man said.
-
-He took one step toward Eden.
-
-The shadow lagged again.
-
-Eden saw it clearly this time.
-The boot landed.
-The dark shape on the boards caught up after it.
-
-"Committee business," Eden said.
-
-The sergeant's face did not change.
-
-"No paper," the man said. "No entry."
-
-He took another step.
-
-A louder cough came from inside the boat-store.
-
-The sergeant turned his head toward it fast.
-
-Not worry. Not the look a guard gave when a child was sick. Something else.
-
-Eden moved first.
-
-He reached into his own shadow at his feet and spoke the word.
-
-"**[Umra]**."
-
-The black armor came on in one hard breath.
-Plates locked over him from neck to boot.
-The cloak settled heavy on his shoulders.
-The cold hit his skin and then held.
-
-The sergeant's eyes widened.
-
-He swung the stamp board hard at Eden's head.
-
-Eden ducked under it.
-The board cracked against the boathouse wall and broke in two.
-
-The man did not step back.
-
-He came in with the broken edge.
-
-Eden caught the man's wrist and turned the broken edge away. The wood scraped across his shoulder plate and flew into the reeds.
-
-Eden drove his shoulder into the man's chest. They hit the door frame and the lamp shook above them. The man was strong, stronger than the coat made him look, and he shoved back hard and brought his knee up.
-
-Eden turned his hip. The knee hit armor and slid off with a dull scrape.
-
-The sergeant dropped the broken board and grabbed for Eden's throat with both hands. Eden caught one wrist, but the other hand clamped under his helmet rim and squeezed. The grip was cold and hard. Too hard for a man standing in night air.
-
-He twisted the first arm and slammed the man back against the door. The boards jumped under their feet.
-
-The shadow under the lamp jumped too.
-
-The man's shadow jumped late.
-
-Eden saw it.
-
-The sergeant tore his hand free and punched Eden in the face. Eden took the hit on the helmet and his head rang. He tasted iron where his teeth cut the inside of his cheek. The man hit him again, then again, fast hands with no breath in the throat and no grunt when Eden drove a fist into his ribs.
-
-Eden stepped back one pace to make room and the sergeant followed at once. He grabbed a boat hook from the wall and swung it at Eden's neck.
-
-Eden dropped under the iron point. The hook cut through the air where his head had been and struck the lamp post. The post rang. The man pulled the hook back and swung again, low this time.
-Eden jumped back. The iron point tore through his coat at the hip and scraped the armor under it.
-
-The sergeant did not pause. He reversed the hook and drove the wooden end into Eden's chest. Eden slid on the wet boards and his heel hit the threshold.
-
-The man came after him before he could set his feet. The hook swung down in a hard arc. Eden threw his left arm up and caught the shaft on his vambrace. The blow numbed his forearm. He grabbed the shaft with both hands and shoved it aside. The sergeant leaned in with all his weight and drove Eden back another step.
-
-They struggled over the hook at the doorway. The iron point scraped the stone beside Eden's head. He kicked at the man's knee. The man did not bend. Eden kicked again, harder, and this time the knee shifted. He ripped the hook sideways and slammed the wooden shaft into the man's jaw.
-
-The sergeant's head snapped back. His grip loosened for one breath.
-
-Eden yanked the hook free and threw it behind him into the reeds.
-
-The man came on with bare hands.
-
-He struck Eden's shoulder, then his neck, then the side of his helmet. Each hit landed heavy and fast. Eden blocked one and missed the next. A fist caught him under the ribs where the plates met. Pain flashed up his side. He answered with an elbow to the man's face and felt the nose break under it.
-
-The sergeant did not even blink.
-
-He caught Eden's cloak and pulled him forward. Eden drove his knee into the man's stomach. The body folded a little, then straightened. Eden hit him again in the same place and got the same answer.
-
-Inside the store, the boy coughed again. A child tried to hush it and failed.
-
-The sergeant's eyes flicked to the door.
-
-Eden used the look. He opened his hand in the threshold shadow and a black opening cut into the dark strip under the door.
-
-The sergeant lunged. Eden pulled him by the coat and turned, and the man's own shadow slid under his boots and fell into the black opening.
-
-The sergeant jerked.
-
-His face stayed angry. His body lost half a beat.
-
-He swung wild. The punch came late and the feet came wrong. Eden stepped inside the swing and hit the man's elbow. The arm folded.
-
-The sergeant came again with the other hand. His fingers scraped across Eden's chest plate and searched for a gap, so Eden caught the hand, drove it down, and kicked the man's foot out from under him.
-
-The sergeant fell to one knee on the boards.
-
-He should have stayed down.
-
-He rose anyway.
-
-From inside the store the boy coughed again.
-
-The man at the door jerked his head toward it.
-
-Not worry. Hunger.
-Eden drew on the power inside him, the one he had carried since the awakening. Gold light opened beside his hand.
-
-"**[Inead]**."
-
-The sword came into his grip, bright and plain in the dark.
-
-The sergeant rushed him bare-handed. Eden cut low and forced him back. The man grabbed an oar from the rack beside the door and swung it like a club. Eden blocked high. The oar cracked against the gold blade and split down the middle.
-
-The man kept the broken half and stabbed with the sharp end. Eden twisted away and the wood scraped across his chest plate. He caught the man's wrist, pulled him in, and drove his armored shoulder into the man's face. The sergeant staggered back two steps.
-
-Eden pressed him.
-
-He cut once at the legs. The sergeant jumped back. He cut again at the shoulder. The man blocked with the broken oar and lost half of what remained in his hand.
-
-The sergeant threw the stump at Eden's eyes. Eden knocked it aside and stepped in.
-
-The gold line of **[Inead]** cut across the man's chest.
-
-Not deep. Just enough.
-
-The lamp light hit the cut.
-
-The sergeant's face went clear like glass.
-
-For one breath Eden saw through it.
-
-Gray skin.
-Gray mouth.
-Empty eyes.
-
-A Veil.
-
-The thing wearing the sergeant's face hissed.
-
-It shoved the door open with its back and threw the boat hook at Eden.
-
-Eden knocked it away.
-The hook clattered into the reeds.
-
-The Veil rushed him.
-
-Eden met it at the threshold.
-He caught its arm, turned, and drove his knee into its leg.
-The leg bent the wrong way.
-
-The Veil did not cry out.
-
-It clawed at his helmet.
-
-Eden slammed it against the door frame.
-Wood cracked.
-
-The Veil grabbed his shoulder and tried to drag him inside.
-
-Eden planted his feet.
-
-He pulled the black opening wider in the threshold shadow.
-
-The Veil's lagging shadow slipped more.
-
-Its shadow came off the boards in ribbons. The skin along its jaw split like wet paper, gray underneath, and its fingers folded one joint too many.
-Its movements broke.
-One hand came fast.
-The other came late.
-
-The thing threw its weight forward anyway.
-It had no fear left in it.
-Only the door.
-Only the sound behind the door.
-
-Eden held the line.
-
-The Veil snapped its teeth at his face and missed by a hand's width.
-Its fingers dug for the seam under his jaw plate.
-
-Eden drove his forehead into its nose.
-The face dented and came back into shape.
+No. Not dead.
 
 Wrong.
 
-He cut once.
+A Veil.
 
-The gold line took it through the neck.
+A thing wearing a man's shape and doing a bad job at the edges.
 
-The face held for half a breath.
-Then it turned to gray dust.
+He had no sword. No Felix. No loud plan.
 
-The body fell apart on the boards.
+If he waited, rounds would come and the students would be gone.
 
-The lamp shook.
-The rafter lantern inside the boat-store swung once and went out.
+If he moved wrong, the students would die.
 
-Darkness dropped over the doorway.
+Bad choices before breakfast.
 
-Eden stood still and listened.
+He hated them after breakfast too, but that was less personal.
 
-No running feet.
-No alarm bell.
-No second voice.
+He stepped out of the reeds.
 
-Only the water.
-Only the wire hum.
-Only breathing inside the store.
+A duck walked the lake wall beside him and stopped at his boot, head tilted, as if it held a pass.
 
-He stepped in.
+"Not now," Eden whispered.
 
-The boat-store smelled of rope, wet wood, and old oil.
-Two shapes sat against the back wall behind a stack of oars.
+The duck stayed.
 
-A boy and a girl.
+Eden crossed the boards.
 
-School coats.
-Muddy shoes.
+One step. The boards were slick under his boots.
 
-The girl's hand was over the boy's mouth.
-The boy's eyes were wide.
+Two. Three. He kept his shoulders loose and his hands empty.
 
-Eden lowered the sword.
+Four. Five. The lamp buzzed above the door.
 
-He did not lift his helmet.
+Six. The duck made a soft sound behind him, offended.
 
-"Stay," he said.
+Seven. Eight. He could see the stamp board's edge now, worn wood, old brass clip.
 
-The girl nodded once.
+Nine.
 
-The boy coughed into her sleeve.
+Twelve steps had sounded short from the reeds.
 
-The cough was the one he had heard from outside.
-Small and held back.
-Not sick enough to break him.
-Afraid enough to hurt.
+They did not feel short now.
 
-Eden looked around the room.
+The lamp light hit his face at step ten.
 
-No other door.
-One window.
-One rafter lamp, dead.
+The sergeant turned.
 
-The gray dust on the boards was already thinning in the damp air.
+"Pass," the man said.
 
-He could not take the students out now.
-The quarter-hour rounds would pass this door.
-A guard would see them.
-Questions would come.
-Names would go on paper.
+The voice was flat.
 
-Ysolde needed the paper clean.
+Not tired. Not angry.
 
-Eden stepped back to the threshold.
+Just flat, like words read off a page.
 
-The lamp outside still burned.
+Eden kept his hands where they could be seen.
 
-He looked at the strip of shadow by the wall.
+"I left it in my other coat," he said.
 
-"Vesk," he said.
+The sergeant took one step toward him.
 
-The shadow moved.
+The boots moved.
 
-A shape rose out of it in black Void armor, with one slit of light in the helm.
-Vesk, a Pillar of the Void, came out of the dark without sound.
-He stood by the door with his eyes on the path.
+The shadow lagged behind them, late by a beat, then dragged itself to catch up.
 
-"You are late," Vesk said.
+Eden's stomach tightened.
 
-"Sergeant was wrong," Eden said.
+Close now.
 
-Vesk looked at the gray dust on the boards.
+He could smell wet wool and something old under it, like a cellar left shut too long.
 
-"Veil," he said.
+The sergeant raised the stamp board.
 
-"Yes."
+"Name," it said.
 
-Vesk sniffed once. "Two inside?"
+"Eden Wren," Eden said.
 
-"Two," Eden said.
+He gave the real name because a false one would buy nothing.
 
-"Alive?"
+He looked past the board to the threshold.
 
-"Alive."
+The lamp threw the sergeant's shadow across the door line.
 
-Vesk looked toward the dark store.
+There.
 
-"Then they stay," he said.
+That was the only place he had.
 
-"Until the paper comes," Eden said.
+He could run.
 
-Vesk's helm turned once. "I will watch the door."
+He could try to drag it away from the door.
 
-Eden nodded.
+He could use the threshold and end this fast.
 
-He looked back at the two students.
+Fast was ugly.
 
-"Someone will come at dawn," he said.
+Fast was also the only choice that kept the boys inside alive.
 
-The girl found her voice. "Who?"
+The sergeant stepped in and swung the stamp board up. Eden moved first and dropped low. He drove his shoulder into the man's ribs.
 
-Eden did not answer that.
+The coat felt like wood wrapped in cloth. The sergeant did not grunt or bend. The hit jarred Eden's teeth and he bounced off. He almost fell.
 
-He stepped out into the mist.
+He caught himself on the wet boards and rolled left. The stamp board swung down and cracked the wood where his head had been. Eden came up on one knee by the threshold with his palms stinging.
 
-The black opening closed.
-The armor went back into his shadow.
-The gold sword was gone.
+The sergeant stepped in and kicked at his shoulder. Eden blocked with both arms and slid back across the boards. The kick still knocked the air out of him.
 
-He stood in the reeds until his breathing slowed.
+He grabbed the threshold edge and pulled himself sideways. The stamp board came down again and split the board beside his hand. Eden pushed up and drove his elbow into the Veil's knee.
 
-The lamp burned above the empty threshold.
+The sergeant turned after him, too smooth and too fast. It stepped in again and swung the stamp board. Eden kicked the lamp post base and the iron rang.
 
-The store stayed quiet.
+The lamp swung and light slid across the threshold. The moving light made the shadow jump. Eden slid back on the boards and caught his balance.
 
-* * *
+Eden put his hand on the cold stone by the door and called **[Umra]**. Cold ran through his arm and into his ribs. A black opening opened in the threshold shadow.
 
-The dawn bell had not rung yet when Eden reached the Committee office.
+The sergeant's shadow stretched toward it and lagged. Then it caught and pulled. Eden braced his boots on the boards and held on. His arms shook with the pull.
 
-The hall outside Ysolde's door was pale with early light.
-The rain had gone.
-The stone smelled clean and cold.
+The Veil jerked as if hooked by the feet. The body stepped left while the shadow dragged right. Eden held the black opening and bit down on the cold in his teeth.
 
-Ysolde opened the door before he knocked twice.
+The stamp board clattered on the boards. The sergeant's face twitched with bad control. It lunged.
 
-She was already dressed.
-Her coat was buttoned.
-Her eyes looked like she had not slept.
+Eden threw himself aside. The sergeant's hand hit the door frame and splintered wood. He scrambled up and slipped on the wet boards. He hit one knee and pushed up again.
 
-"Boat-store," she said.
+He caught the door bar and ducked under the next grab. He pushed off the wall and came back in close. His lungs burned, but he kept moving.
 
-"Yes," Eden said.
+The Veil swung again and clipped his shoulder. Eden spun with the hit and cut his elbow across its jaw. He grabbed its coat front and shoved it back one step. The Veil slid but stayed up.
 
-She stepped aside.
+The Veil's fingers scraped his coat and caught his collar. It shoved him back and his boots slid on the wet boards. He went down on one knee at the dock edge with black water behind him.
 
-Eden went in.
+He grabbed the Veil's sleeve and pulled hard. He rolled away from the edge and hit the boards on his side. The Veil's foot struck the place where his knee had been and cracked the wood.
 
-The kettle was on this time.
-The lamp was off.
-Morning did the work.
+The Veil turned and kicked at his ribs. Eden blocked with his arm and felt the impact shake bone. He twisted, grabbed the broken board edge, and swung it into the Veil's knee.
 
-Ysolde shut the door.
+The Veil staggered but did not fall. It grabbed Eden by the coat and pulled him up. Eden slammed his forehead into its face and felt glass crack under the hit.
 
-"Tell me," she said.
+The Veil shoved him away and swung a wild backhand. Eden ducked, caught its arm, and twisted it toward the threshold. The Veil pulled free and drove him into the door frame.
 
-Eden kept it plain.
+Eden hit the frame hard and dropped to one knee. He grabbed the Veil's coat and pulled it off balance. The Veil stumbled and swung again, but Eden rolled under the arm and came up by the shadow line.
 
-"Sergeant at the door," he said. "Copied stamp. His shadow lagged."
+Eden drew back one step and let **[Inead]** wake. The gold line came thin and fast. He cut low across the place where the shadow met the boards.
 
-Ysolde's hand stopped on the back of her chair.
+The line hit. The Veil's face turned to glass. A crack ran from cheek to jaw and gray showed through.
 
-"Veil," she said.
+The body fell hard on the boards and tried to rise once. Then it broke in dull gray pieces. Eden stood over it with his chest burning and cold. He kept his feet ready anyway, just in case it moved again on him right there on the boards.
 
-"Yes."
+The rafter lantern above the door flickered once and went out. He waited one beat for another move. He listened for breath, for cloth, for feet. Nothing moved at all.
 
-"Students?"
+The lake wind pushed at his coat.
 
-"Two," Eden said. "Alive. In the store."
+That was all.
 
-Ysolde let out one breath.
+He took one more breath and made his legs work under him again, one step at a time, then another after that.
 
-"Did you move them?"
+Silence hit the boathouse.
 
-"No."
+Even the wire seemed to hold its breath.
 
-"Good."
+From inside the boat-store came a small cough.
 
-She looked at him harder.
+Then it stopped.
+
+Eden stayed on one knee.
+
+Cold shook through his arms.
+
+Umra always took heat first and manners second.
+
+He forced himself up.
+
+His fingers shook.
+
+He curled them once, hard, until they hurt.
+
+That was better.
+
+The cold from **[Umra]** sat under his skin like winter water.
+
+He breathed in through his nose and out through his teeth.
+
+The dock smelled of wet wood, old lamp oil, and stone dust.
+
+The duck was gone from the lake wall.
+
+Of course it was.
+
+He lifted the bar and opened the door a hand's width.
+
+Two boys sat inside on the floor, tied with cloth, backs to the wall.
+
+Year 5 coats.
+
+Pale faces.
+
+Alive.
+
+One was shaking. The other stared at Eden like he might vanish.
+
+"It's school," Eden said. "Stay still."
+
+The shaking boy tried to stand.
+
+His ankle folded.
+
+He hissed and sat back down.
+
+"Don't," Eden said. "Rounds are close."
+
+The second boy swallowed. "The man outside said we were late for roll."
+
+"That man is done," Eden said.
+
+He looked at the cloth on their wrists.
+
+Knotted tight. Fast work.
+
+He pulled his small knife, cut the cloth, and put the blade away.
+
+"Can you move?" he asked the one with the bad ankle.
+
+"Slow."
+
+"Slow is fine. Slow is alive."
+
+He checked the room fast.
+
+Ropes. Oars. A bucket. No other door.
+
+The rafter above still smoked where the lantern had gone out.
+
+No time to search it now.
+
+He looked out at the dark path.
+
+Moving them now would make noise. Noise would bring rounds. Rounds would bring reports.
+
+He hated leaving them in the dark.
+
+He hated dead boys more.
+
+He put the knife away and made himself think.
+
+If he moved them now, the path would hear them. The bad ankle would slow them. Rounds would see three students on the lake road before dawn and ask the kind of questions that got written down.
+
+If he left them, the door had to be held.
+
+He stepped back out and whistled once, low.
+
+From the reeds by the wall, Vesk, a Pillar X knight in dark armor, came up fast and quiet.
+
+The knight took one look at the gray pieces on the boards and the open door.
+
+"Alive?" Vesk asked.
+
+"Two," Eden said. "One ankle bad. Keep them here until the warrant comes."
+
+Vesk nodded and took the door.
+
+The knight set one hand on the frame and looked down the path, quiet as a wall.
+
+Eden picked up the copied stamp board from the boards.
+
+The stamp was wrong up close. The cut was too clean. No wear on the edge.
+
+The copied stamp was proof.
+
+He tucked it under his coat beside the cold in his ribs.
+
+He wiped lake water from his face with his sleeve and started back toward the school.
+
+The path back felt longer.
+
+Every reed looked like a man.
+
+Every shadow looked late.
+
+He kept his hand near the knife and his eyes on the road.
+
+Once, a shape moved by the water.
+
+He stopped.
+
+A heron lifted off and beat away into the dark.
+
+Eden let out a breath through his teeth.
+
+He was going to hate birds by morning.
+
+Maybe he already did.
+
+The cold still sat in his bones.
+
+At the dawn bell he found Ysolde by the side gate.
+
+She looked him over once.
+
+Wet boots. Mud on his coat. Pale hands.
 
 "Did it say a name?" she asked.
 
 "It said nothing," Eden said. "Its shadow was late."
 
-Ysolde held his eyes for a moment.
+Ysolde's eyes stayed on his face.
 
-Then she nodded.
+"Students?"
 
-"Sit," she said. "I need the rest before the rounds change."
+"Two. Alive. One bad ankle. Vesk has the door."
+
+"The stamp?"
+
+Eden pulled the board out just enough for her to see.
+
+She did not touch it.
+
+"Copied," she said.
+
+"Yes."
+
+Ysolde looked at him for a moment that was not long at all.
+
+"Good," she said.
+
+It did not sound like good.
+
+It sounded like one more thing added to a pile.
+
+Eden nodded and kept the stamp board under his coat.
+
+The lake was gray behind him now.
+
+And the ducks, he decided, were on no one's side.

@@ -1,599 +1,123 @@
-# Chapter 71: Two Searches
+# Chapter 71: Long Trail
 
-The first sound was glass breaking inside the warehouse.
+The warehouse floor was full of police by the time Eden got back inside. They had brought their own lamps, a dozen of them, and the light spilled across the stacked crates and the wet boards in hard white rings. Officers walked in pairs. One of them tapped each crate with a short bar and listened to the sound it made, and another wrote the stamp number down in a small book.
 
-Eden heard it from the lane corner and went still.
+Eden had come back to the warehouse by the drain path, the way the watchman had gone out the night before. The police had arrived at the front while he was still on the wall, and the fog from the river had come up with them, and their lamps had flared across the street like a sudden sunrise. He had watched from the top of the drain for a while, counting heads, and then he had gone down into the wet dark and found the side door with his hands.
 
-On Monday night, 5 April PR 113, Commissioner Lysette Hollen's police team held Kell's front gate.
-
-Eden had the side door.
-
-Felix crouched beside him in the dark, rifle strapped across his back.
+Eden lay flat under the cellar stair. The space there was a wedge of black no wider than his shoulders, and the cold of the stone came through his coat. He had come in through the side door while the front was still open, and he had pulled the old board back into place behind him with two fingers. Felix was somewhere above him, pressed into the corner of the yard. Eden could not see him. He could only hear him breathing.
 
 "Not us," Felix whispered.
 
-"No." "
+"No."
+
+Eden did not look up. He held the dark around him with his palms flat on the boards, and he felt the edge of it under his hands, a thin clean line where the lamplight stopped. It was a small edge, and it was all he had.
 
 * * *
 
 Hollen's voice cut through the front room. "Left side. Records first. No one opens a cracked stone crate."
 
-An officer stepped forward and pulled a box aside.
-
-A second group of boots moved in the yard.
-
-Eden eased the side door open.
-
-Under the cellar stair there was a pocket of dark.
-
-Eden slipped inside first. He kept low, one hand on the wall.
-
-A police officer stepped in front of the stair.
-
-Eden dropped flat.
-
-The officer's lamp swung over the stair rail and moved on.
-
-Eden ran across the open floor, dropped to a crouch, and slid under the cellar stair. His palms hit stone and he dragged himself in.
-
-Felix slid in after him.
-
-Eden grabbed Felix's sleeve and yanked him into the dark. He caught Felix by the shoulder and pulled him under the lowest step.
-
-He clamped a hand over Felix's boot before it scraped.
-
-The officer turned.
-
-"Rats?" the clerk asked.
-
-The officer stepped toward the stair and swung the lamp lower.
-
-The beam hit the gray dust and stopped one hand short of Eden's boot.
-
-Eden slid his foot back and pressed himself flatter against the stone.
-
-The officer stepped closer.
-
-Eden caught Felix's coat and pulled him back another inch.
-
-The officer crouched and swung the lamp under the first step.
-
-Light slid across the floor.
-
-Eden grabbed Felix's wrist and held him still.
-
-The officer knocked the stair post with his boot.
-
-The lamp jumped in his hand.
-
-He caught it and stepped back.
+An officer bent over the nearest stack and ran his fingers along the lid. "Rats?" the clerk asked. He stood in the doorway with a ledger under one arm and a face that had not slept.
 
 Hollen called from the front. "Leave the rats. Bring me the route ledger."
 
-The officer pulled the lamp back.
+The clerk muttered, "Nothing." He turned the page, looked at it, and turned it back. "Nothing here either."
 
-A crate scraped in the back room.
-
-Another officer ran across the floor and kicked a loose box out of his way. The box slid into the wall and fell.
-
-
-
-Eden pushed Felix down.
-
-The clerk stepped onto the first stair.
-
-The wood creaked.
-
-
-
-His boot hung over Eden's shoulder.
-
-Eden grabbed Felix's wrist and pulled him farther under the stair frame.
-
-Felix turned and slid back an inch.
-
-The clerk's boot hit where Felix's knee had been.
-
-The clerk stopped there and held his lamp out.
-
-
-
-The clerk leaned down.
-
-The lamp light hit the cellar floor and caught on a broken chain.
-
-The clerk muttered, "Nothing."
-
-Eden moved first. He caught Felix's sleeve and pulled him sideways along the wall.
-
-A lamp swung back toward them.
-
-Eden grabbed Felix's collar and dragged him behind the thickest post.
-
-The light hit the post and stopped.
-
-* * *
-
-A man in dark work clothes slipped between two crate stacks on the far side of the room. Another followed him.
-
-The second man had a gray seam at his wrist.
-
-The watchman.
-
-The watchman pointed toward the office door. The first man pointed toward the cellar.
+Eden counted the boots, and then he counted them again. Each pair stopped in the same places, by the same stacks, and each officer checked the same stamp number in the same small book. It looked like a search written out by someone who had already known where to look. There were eight pairs on the floor and two more on the stair above the cellar door. He counted the lamps. There were six, and one of them swung in a slow arc at the end of a chain, and its light passed over the cellar stair every third breath. He waited for the light. When it came, he went still. When it passed, he breathed again.
 
 Felix's breath warmed Eden's ear. "They think the police are with us."
 
-The watchman moved at the same time. He ran from behind the crates and grabbed a wooden box near the cellar door.
+"They are with us," Eden whispered. "For tonight."
 
-A police officer saw him.
+"That's the most frightening thing you've said all week."
 
-"Hey!" the officer shouted.
+* * *
 
-The watchman pulled the box toward his chest.
+The clerk walked to the nearest crate and set his ledger on the lid. He lifted the iron bar in his other hand and set it under the edge of the crate. Then he leaned on it.
 
-The officer lunged and caught the watchman's shoulder.
+The lid cracked.
 
-The watchman twisted hard and drove his elbow into the officer's jaw.
+A bright orange seam split through the wood, and a soft hum rose out of it, like a kettle on the verge of boiling. The officer nearest him shouted and jumped back. The clerk did not jump fast enough. The seam flared, and a jet of pale heat blew out of the crate and caught his hand where it rested on the bar.
 
-The officer stumbled but held on and dragged the box back.
-
-The watchman yanked the box left.
-
-The officer slammed him into a crate stack.
-
-A lid slid off and clattered on stone.
-
-The watchman drove his knee into the officer's leg.
-
-The officer grunted and punched the watchman's shoulder.
-
-The box jerked between their hands.
-
-The watchman headbutted him.
-
-The officer reeled and grabbed the box again.
-
-Another man in dark work clothes rushed in, swung a hook at the officer's back, and lunged.
-
-The officer ducked.
-
-The hook struck the crate.
-
-The officer spun and kicked the hook man's knee.
-
-The hook man fell into a stack of tins and went down hard.
-
-The hook man grabbed the officer's belt.
-
-The officer stomped on his hand and broke free.
-
-The hook man lunged again.
-
-Eden shot a hand out and caught the hook man's ankle.
-
-The hook man fell forward onto the stone.
-
-He kicked back wildly.
-
-Eden pulled his hand in.
-
-The watchman tore the box free and ran.
-
-The officer grabbed his coat and hauled him back.
-
-The watchman rammed his heel into the officer's boot.
-
-The officer ripped the coat loose and threw him aside.
-
-The watchman crashed into the cellar rail.
-
-The box hit the floor and broke.
-
-Something inside snapped with a dry crack.
-
-The clerk screamed.
-
-A burst of white-blue light jumped from the broken crate and licked across his hand.
-
-He dropped the lamp.
-
-The lamp hit the step and rolled.
-
-Eden threw an arm in front of Felix and pushed him back as the lamp rolled past the stair opening.
-
-Oil spread.
-
-Flame caught the oil in a thin line.
-
-The clerk fell back, clutching his burned hand.
-
-A second officer dragged the clerk away from the fire.
-
-Hollen threw water over the burning oil and pulled the clerk back by his collar.
+The clerk screamed. He dropped the bar and clutched his hand to his chest. Smoke curled from between his fingers, and the smell of scorched cloth and burned skin filled the room.
 
 "Don't touch it!" Hollen shouted. "Water. No spells. No shots."
 
-The police officer went after the watchman.
+"Hey!" the officer shouted. He jerked back from the crate.
 
-The watchman kicked a chair into the officer's path and sprinted for the back room.
+Two officers ran for the buckets by the door. A third dragged the injured clerk back toward the front room, and the ledger fell from the crate lid and spun across the floor. The orange seam in the crate pulsed once, and then again, and the hum rose higher.
 
-Another officer knocked the chair aside and chased him.
-
-
+Eden's heart slammed against his ribs. Somewhere in the back of his mind a voice that sounded like Ysolde said that the donor list was short and the police list was longer, and that the two would meet at the front door. He counted the seconds. One. Two. He had seen this before, on the arena stone, and he knew how fast the crack would widen once the heat found the air.
 
 Felix grabbed Eden's arm. "Now?"
 
 "Now," Eden said.
 
-Eden slid out from under the stair and pulled Felix by the sleeve.
-
-A police officer ran past with a bucket.
-
-Eden ducked behind a crate stack.
-
-A second officer turned with a lamp.
-
-Eden dropped flat and crawled behind a lower stack.
-
-The lamp beam swept over the crate tops and moved on.
-
-Felix bumped his shoulder.
-
-Eden pushed him left and pulled him down as another man ran by.
-
-An officer swung a lamp toward the sound.
-
-Eden grabbed Felix and dragged him across the floor.
-
-They slid behind another stack.
-
-Eden caught a falling tin before it hit stone and set it down.
-
-The watchman came through the smoke between them and the office.
-
-For one breath they were face to face.
-
-Eden lunged first.
-
-He drove his shoulder into the man's chest and shoved him into a stack of empty boxes. The boxes fell and slid.
-
-The watchman swung the broken box edge at him.
-
-Eden knocked it aside with his forearm.
-
-The wood scraped his skin.
-
-Felix caught the watchman's sleeve.
-
-The watchman ripped free and shoved Felix into Eden.
-
-Eden hit the floor and rolled.
-
-He came up on one knee.
-
-The watchman kicked at his hand.
-
-Eden caught the boot and twisted.
-
-The watchman stumbled into the boxes.
-
-The watchman swung again.
-
-Eden ducked under the blow and drove his shoulder into the man's ribs.
-
-The watchman shoved him off.
-
-Eden fell back and caught himself on one hand.
-
-The watchman lunged.
-
-Felix grabbed a crate lid and threw it at the watchman's legs.
-
-The lid hit the watchman's shins.
-
-
-
-Eden sprang up and shoved the watchman toward the back room.
-
-The watchman hit the doorframe and spun.
-
-He grabbed Eden's coat.
-
-Eden broke the grip and pushed him hard.
-
-
-
-Eden grabbed Felix and dragged him toward the office door.
-
-Eden grabbed the ledger, swept route slips under it, and shoved the bundle into his coat.
-
-A police officer ran past the office door.
-
-Eden dropped flat against the wall.
-
-Then he ran.
-
-He hit the side door shoulder-first.
-
-It stuck.
-
-Felix yanked the ring.
-
-Eden shoved, and the door gave way.
-
-The threshold shadow was still there, thin under the door. Eden grabbed the frame and slid through the threshold shadow.
-
-Felix pulled the door shut behind them.
-
-Eden caught Felix by the sleeve and pulled him around the corner.
-
-A shout rose behind the warehouse.
-
-Eden ran harder.
-
-Felix ran beside him.
-
-They cut across the lane and slipped between two handcarts.
-
-A police officer lunged from a doorway.
-
-Eden shoved the man aside and grabbed Felix's collar.
-
-They ran.
-
-A lamp beam swung over the street behind them.
-
-Eden grabbed Felix and shoved him down behind a barrel.
-
-The officer ran past.
-
-Eden pulled Felix up and ran again.
-
-Eden turned into a narrow side street and swung around the corner post. Felix slipped on wet stone.
-
-Eden caught his coat and hauled him upright.
-
-
-
-The watchman came out of the dark behind them, gray seam at his wrist.
-
-The watchman lunged.
-
-Eden shoved Felix aside and turned.
-
-The watchman grabbed Eden's coat and slammed him into the wall.
-
-Eden drove his elbow into the man's ribs.
-
-The watchman grunted and held on.
-
-Eden hooked his foot behind the man's ankle and pushed.
-
-They fell apart.
-
-The watchman hit the wall, caught himself, and ran.
-
-Eden lunged, grabbed his shoulder, and threw him back into the wall.
-
-The watchman struck Eden's arm, broke free, and ran.
-
-Eden caught his balance and ran after him.
-
-He grabbed the watchman's coat.
-
-The watchman spun and punched Eden's ribs.
-
-Eden grunted, held on, and shoved him into the wall.
-
-The watchman drove his shoulder into Eden and broke free.
-
-Eden stumbled, caught the wall, and ran again.
-
-The watchman cut left through a gap between two sheds.
-
-Eden followed and jumped over a broken crate in the passage.
-
-The watchman swung a board back at him.
-
-Eden ducked.
-
-The board hit the wall and snapped.
-
-Eden grabbed the watchman's shoulder and yanked him sideways.
-
-The watchman spun and punched at Eden's face.
-
-Eden blocked the punch with his forearm and shoved the man into the shed door.
-
-
-
-The watchman kicked Eden's knee.
-
-Eden stumbled.
-
-Felix came in from behind and struck the watchman in the arm with the rifle butt. The watchman spun and shoved him.
-
-The watchman snarled and shoved Felix back.
-
-Felix fell against the wall and kept hold of the rifle.
-
-Eden stepped in and drove his shoulder into the watchman's chest.
-
-The watchman hit the shed door again and dropped to one knee.
-
-He grabbed a stone from the ground and threw it.
-
-Eden knocked it away with his hand.
-
-The watchman scrambled up and ran again.
-
-Eden lunged and caught the back of his coat.
-
-The watchman twisted and slammed an elbow into Eden's cheek.
-
-Eden staggered but held on.
-
-The watchman drove a fist into Eden's stomach.
-
-Eden bent, pulled the man forward, and threw him into the opposite wall.
-
-The watchman bounced off the bricks and swung wild.
-
-Eden ducked and tackled him low.
-
-They hit the ground hard.
-
-The watchman clawed at Eden's face.
-
-Eden caught his wrist and pinned it to the stones.
-
-The watchman kicked free and rolled away.
-
-He jumped up first and ran.
-
-Eden pushed himself up and ran after him.
-
-The watchman grabbed a trash bin and shoved it into Eden's path.
-
-Eden hit it with his hip and kept running.
-
-The watchman swung a fist back over his shoulder.
-
-Eden ducked the fist and grabbed the man's sleeve.
-
-The watchman twisted out of the grip and shoved Eden into the wall.
-
-Eden caught the watchman's coat and pulled him around.
-
-The watchman broke loose and sprinted for the corner.
-
-"He's going," Felix gasped.
-
-Eden ran after him.
-
-The watchman climbed over a low gate.
-
-Eden grabbed the top rail and pulled himself over.
-
-He landed hard and rolled up.
-
-Felix dropped down beside him.
-
-The watchman slipped on the wet lane stones ahead.
-
-He caught himself with one hand and kept running.
-
-Eden pushed harder.
-
-He caught the watchman's coat at the corner.
-
-The watchman spun and swung a wild punch.
-
-Eden blocked it and dropped to one knee on the wet stone.
-
-The watchman kicked at him.
-
-Eden grabbed the kicking leg and shoved it aside.
-
-The watchman tore free and ran again.
-
-Eden jumped up and caught his belt.
-
-The watchman twisted and slammed him into the barrels.
-
-Eden hit hard and grabbed the man's collar.
-
-The watchman punched Eden's shoulder and broke loose.
-
-Eden pushed off the wall and chased him down the lane.
-
-The watchman swung back again.
-
-Eden ducked and shoved him forward.
-
-The watchman caught himself on the wall and pushed off.
-
-Eden grabbed his coat and yanked him around.
-
-The watchman struck Eden's wrist away and ran the last steps toward the corner.
-
-Eden lunged after him and shoved him into the open.
-
-The watchman hit the ground and rolled up.
-
-Eden grabbed his shoulder and drove him into the wall.
-
-The watchman shoved back and ran.
-
-Eden grabbed his sleeve and yanked him back.
-
-The watchman swung an elbow and hit Eden's jaw.
-
-Eden staggered, then lunged and drove the watchman into a stack of barrels.
-
-The barrels rolled and fell.
-
-The watchman kicked Eden's leg and scrambled up.
-
-Eden caught his coat and shoved him toward the open lane.
-
-The watchman broke free and ran.
-
-Felix lifted the rifle and stepped in.
+"He's going," Felix gasped, behind him on the stair.
 
 * * *
 
-The watchman ran down the side street with a scrap of paper in his hand and turned hard at the corner.
+He moved under the cover of the smoke. He came out of the cellar on his belly, low along the boards, and he reached the nearest crate just as the officers came back with the buckets. They were shouting and slipping on the wet floor, and no one was looking at the crates any more. Eden slid his hands under the edge of the broken lid. The heat was enormous. He felt it on his palms like a hot iron.
 
-"That's him," Felix said.
+He did not lift the crate. He could not. He pressed his fingers to the cold line of the floor beneath it. He drew the dark up through the boards, the way he had drawn it up through the threshold the night before. The shadow rose around the crate's edge and folded over the orange seam. The hum dropped. The light went dull.
 
-Felix dropped to one knee and set the rifle against his shoulder.
+**[Long Trail]**
 
-The watchman reached the corner.
+Felix had seen it from the top of the stair, and he was already pointing.
 
-Felix did not aim at the man.
+Felix had seen it from the top of the stair. Eden heard his breath catch. Then Felix was moving, down the steps and along the wall. He was pointing at the far door, where a thin figure in a dark coat was running for the yard.
 
-He turned the barrel past the man and aimed at the wall where brick met wet stone.
-
-His mana moved down the rifle barrel in a thin line.
+"That's him," Felix said. "That's the watchman. The one with the seam."
 
 "Long Trail," he muttered.
 
-The shot cracked.
+He flung out his hand.
 
-The bullet hit the wall.
+A line of pale gray light ran from Felix's fingers across the air and settled on the watchman's back. It clung to the dark coat like a thread of pale smoke in the sun. It bent round the corner of the wall after him, and it pulled tight. Felix ran after it.
 
-It should have stopped there.
+"No," he said. "Not yet. Stay where you are and keep the line on him."
 
-It didn't.
+An officer by the side room turned as Felix ran past him. His hand shot out and grabbed at Felix's coat. Felix twisted free, and the coat tore at the collar with a ripping sound.
 
-A pale mark bent around the corner where the bullet struck.
+Eden came up off the boards in one movement. He slid across the wet floor on his knees and struck the officer's leg with his shoulder. The officer staggered, lost his footing, and fell hard against a crate. The crate rocked and dropped its lid, and a stone clattered out across the boards.
 
-The watchman shouted.
+"Get the stone," Eden said, and he was already on his feet. He kicked the iron bar across the boards, out of the officer's reach. He grabbed the officer's lamp from the floor and threw it, spinning, toward the wall. It shattered. The light went out in a spray of oil and glass.
 
-The sound cut off.
+In the dark, Felix pushed past him toward the yard. Eden turned and shoved the officer back against the stack, hard. He held him there with one forearm across his chest until the man stopped struggling.
 
-Felix lowered the rifle.
+Felix tore out of the side room and across the yard. He slid on the wet stones, caught himself on the gatepost, and kicked the gate wide with his heel. The gray line stretched ahead of him like a taut rope, and he ran along it without looking down.
 
-Eden sprinted around the barrel and turned the corner with Felix behind him.
+Eden followed him. He vaulted a stack of empty pallets, landed hard on his bad shoulder, and gasped, but he kept moving. He pushed through the gate and turned left, past the lamp post, and the cold rain struck his face as he came out into the open street.
 
-Eden grabbed the watchman's arm and pulled him over.
+The watchman reached the yard gate and swung it open. Behind him an officer came out of the side room with a rifle raised, and he shouted for the man to stop. The watchman did not stop. He ran on, toward the street, and the gray line ran on with him.
 
-The watchman did not move.
+The rifle cracked.
 
-Eden pressed two fingers to his throat and pulled his hand back.
+The shot went wide. Felix did not stop to look at the wall. He kept his eyes on the gray line, the way a man keeps his eyes on a rope in a high wind. It hit the wall above the gate and sent chips of brick across the cobbles. The watchman stumbled, caught himself on the gatepost, and kept going. Felix was already at the corner. He rounded it, and the gray line went with him, and Eden heard the second shot, sharper and closer, from somewhere round the wall.
 
-The watchman lay on the stones, the scrap of paper beside his hand.
+Then silence. Felix's breath came in short hard pulls, and his hands shook so badly that he had to press them flat against the wall to make them stop.
 
-Eden pushed the torn sleeve back. A gray seam ran under the skin.
+* * *
 
-A dead graft line.
+He thought about the bundle of papers as he went. Half the route ledger was there, and two pages of donor names written in the same neat hand as Ysolde's pencil marks. One of the names he knew from the Lanternhouse counter. The name was written in the margin, small and careful, as if the clerk who wrote it had not wanted anyone else to read it. He did not say so to Felix. He would say it once he had the rest of it in front of him, in a room with a lamp and a locked door.
 
-Eden picked up the scrap of paper.
+The rain had begun again, thin and cold, running down the back of his neck. He did not stop to wipe it away. The bundle was heavy. The crate he had dragged from the shadow was split along one side, and a bundle of papers had come loose from inside it, tied with string. He had taken the papers and left the stone. He had taken what he could carry without making a sound.
 
-Blank on both sides.
+The yard was empty now. The officers had gone round to the front room, and their voices came back through the open door in short sharp bursts. Felix was standing at the corner of the wall with his hands in his pockets and his head bowed.
 
-He looked at the corner where Felix's [Long Trail] had bent out of sight.
+"He's gone," Felix said quietly. "The watchman. He ran into the alley by the drain and I lost him."
 
-"No," he said.
+Eden stepped past him and looked down the alley. The stones were wet and black under the single lamp at the far end. A shape lay against the wall, half in shadow, one arm bent under its body. The coat had torn open at the cuff.
+
+"Don't look," Felix said.
+
+Eden looked. The dead man's sleeve had pulled up, and the stitched gray seam ran along the inside of his forearm, neat and deliberate, the same stitch as the measurers' coats. The man's eyes were open. His mouth was slack. The rain had found his face and was running down it in thin lines.
+
+"It was not a clean shot," Felix said, very low. "I didn't know it would go that far."
+
+"No," Eden said, and did not say anything else for a while.
+
+Behind them, at the front door of the warehouse, Lysette Hollen's mother gave her orders. Her voice rose above the others. It was calm and clear, and it carried through the rain. "Keep the lamps on the yard," Commissioner Elara Hollen said. "Nothing leaves this building without my seal."
+
+Felix swallowed. "Do we run?"
+
+"No," Eden said. "We wait for the rain to thin, and we walk out the way we came in."

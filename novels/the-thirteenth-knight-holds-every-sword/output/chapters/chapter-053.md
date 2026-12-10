@@ -1,499 +1,211 @@
-# Chapter 53: Jokes
+# Chapter 53: Forty-Nine
 
-"You missed one."
+Felix had told forty-nine jokes since the Wall, and Seraphine had counted every one of them.
 
-On Wednesday morning, 10 February PR 113, Seraphine pointed her wooden practice sword at Felix like a judge. Cold clear air filled the training yard. Eden sat on the bench and tied his boot.
+She counted them aloud, at breakfast, in the same flat voice she used for sword drills. She counted them on the mat in the morning, with her practice blade resting on her shoulder. She counted them in the corridor, on the stairs, and in the queue for the stove, where she stood with her back to the wall and her eyes on Felix's mouth.
+
+"You missed one," she said now, as he came down the dining hall steps with his tray.
 
 Felix looked up. "Missed what?"
 
-"That was joke forty-nine," Seraphine said. "You said it was forty-eight."
+"That was joke forty-nine," said Seraphine. "You said it was forty-eight."
 
 Felix frowned. "No, this morning was forty-eight."
 
-"This is morning," Seraphine said.
+"This is morning," said Seraphine.
 
-"That was also morning," Felix said.
+"That was also morning," said Felix.
 
 Seraphine smiled. "Then say forty-nine."
 
-Eden pulled his knot tight and stood.
+"Why is she counting him?" Rowan asked, from the bench. He had his elbows on the table and a bowl of porridge in front of him, and he was watching the exchange with the solemn interest of a man at a horse race.
 
-Rowan dropped onto the bench beside him, breathing hard from drills. He held a practice shield against his knee.
+"Because she enjoys pain," said Felix.
 
-"Why is she counting him?" Rowan asked.
-
-"Because she enjoys pain," Felix said.
-
-"Because he keeps talking," Seraphine said.
+"Because he keeps talking," said Seraphine.
 
 Felix lifted one finger. "Talking is a gift."
 
-Seraphine tapped her sword against his boot. "Forty-nine."
+"Forty-nine," said Seraphine, and tapped her practice blade against his boot.
 
-Clara came over with two cups of water. She gave one to Rowan and one to Felix.
+* * *
 
-"Drink before you faint," she said.
+The morning drill was on the Wednesday, the first real drill since the Wall, and the sergeant had made it hard on purpose. The morning drill was at the far end of the yard, on a strip of wet mat that the sergeant had rolled out between two stone pillars. Clara stood at the edge of it with a cup of hot tea in her hands and her cane leaning against the pillar. She had come out to watch, because she said she was tired of being told to rest, and because the mat was the only place in the school where people did not look at her strangely.
 
-"I never faint," Rowan said.
+"Drink before you faint," she said, as Rowan came off the mat with a red face and a bruised shoulder.
 
-"You fell on the mat twice," Clara said.
+"I never faint," said Rowan.
 
-"That was the mat," Rowan said.
+"You fell on the mat twice," said Clara.
 
-Seraphine leaned on her practice sword. "Forty-nine jokes since Monday. Forty-seven were about bread."
+"That was the mat," said Rowan.
 
-Felix took the cup. "Bread is a wide subject."
+Seraphine leaned on her practice sword and looked at Felix, who had come out to watch with his tea and his third biscuit. "Forty-nine jokes since the Wall," she said. "Forty-seven were about bread."
 
-"It is bread," Seraphine said.
+Felix took the cup from Clara and sipped it with great dignity. "Bread is a wide subject."
 
-Rowan drank and wiped his mouth with the back of his hand. He looked across the yard.
+"It is bread," said Seraphine.
 
-Two younger students were walking toward the gate. When they saw Rowan, they moved to the side and gave him room.
+* * *
 
-Rowan watched them pass.
+Rowan came off the mat again, slower this time, and the other cadets stepped aside to let him through without looking at him.
 
-"Why do people keep doing that?" he asked.
+Eden saw it from the edge of the yard. He saw the way the line parted round Rowan's shoulders, quick and quiet, like water round a stone. He saw the boy from the second year look up, see Rowan coming, and take two steps to his left without a word.
 
-Clara looked where he was looking.
+Rowan slowed. He looked at the boy's back, puzzled, and then at the next cadet, who was also moving away.
 
-"Doing what?" she asked.
+"Why do people keep doing that?" he asked, walking up to Eden and Clara with his practice shield under one arm.
 
-"Moving away," Rowan said. "Like I am going to hit them."
+"Doing what?" asked Clara.
 
-Eden watched the younger students hurry off.
+"Moving away," said Rowan. "Like I am going to hit them."
 
-He knew the answer. People had heard the Dawn name in too many loud stories.
-
-Clara's fingers tightened around the empty cup.
-
-"They know who your family is," she said.
+Clara set her cup down on the pillar very carefully. "They know who your family is," she said.
 
 Rowan blinked. "My family?"
 
-"Your name," Clara said. "The old one."
-
-Rowan looked more confused than before.
+"Your name," said Clara. "The old one."
 
 "But I am just me," he said.
 
 Clara's mouth softened. "I know."
 
-Rowan sat with that for a moment. Then he shook his head.
-
-"People are strange," he said.
-
-Seraphine pointed at Felix again. "Fifty is coming. I can feel it."
-
-Felix raised his cup. "No. I need food first."
-
-"That is forty-seven and forty-nine," Seraphine said.
-
-Rowan stood and swung his practice shield once. "I can do fifty too."
-
-"Please don't," Felix said.
-
-Rowan grinned. "Joke fifty: Felix's face."
-
-"That is not a joke," Felix said.
-
-Seraphine clapped once. "It is now."
-
-Felix looked at Eden for help.
-
-Eden picked up his practice sword.
-
-"Class," he said.
-
-Rowan stood up fast. "Right. Class."
-
-He still looked back once at the place where the students had stepped aside.
+"People are strange," Rowan said, and rubbed the back of his neck, and looked over at the stone pillars with a faint, troubled frown.
 
 * * *
 
-After class, Eden and Clara carried the practice cups back toward the store room.
+Seraphine pointed her sword at Felix again. "Fifty is coming," she said. "I can feel it."
 
-The hall was busy with students carrying books and coat bags. Rain tapped the high windows.
+Felix raised his cup. "No. I need food first."
 
-Clara held an empty cup in one hand and her bag strap in the other.
+"That is forty-seven and forty-nine," said Seraphine.
+
+Rowan stood up and swung his practice shield once, like a man chopping wood. "I can do fifty too."
+
+"Please don't," said Felix.
+
+Rowan grinned. "Joke fifty. Felix's face."
+
+"That is not a joke," said Felix.
+
+Seraphine clapped once, sharply, the way the sergeant did when he wanted a line to hold. "It is now."
+
+Felix put down his tea and looked at the sky. A gull went over the wall, crying. "Somebody get me a soup," he said. "I have been mocked into a stew."
+
+* * *
+
+The bell for classes rang across the yard. Its sound came back off the stone walls twice, once from each side. The cadets pulled on their coats and gathered their practice gear, and Eden picked up his case from the bench and turned toward the east stairs.
+
+"Class," he said.
+
+Rowan stood up fast. "Right. Class." He nearly knocked the shield over, caught it, and tucked it under his arm as if he had been planning this all along.
+
+Clara did not stand. The bell had rung twice before she moved, and when she did, she moved slowly, and she did not let anyone help her up. She sat on the bench by the pillar with the sun on her face, and she was still holding her cup, and her other hand had moved, without her seeming to notice, to the side of her coat, where the wool was pressed hard against her ribs.
 
 "You can put that down," Eden said.
 
-"It is fine," Clara said.
+"It is fine," said Clara.
 
 "You have been holding it since drills," he said.
 
-Clara looked at the cup as if she had forgotten it.
+"Oh," she said. She looked at the cup in her hands, surprised, as though she had not known she was holding it. She did not put it down.
 
-"Oh," she said. She did not put it down.
+"That happens to you too," she said, after a moment. Her voice was quieter.
 
-They walked past the stairwell and the notice board.
+"Not the same way," said Eden.
 
-A group of younger students passed them. One boy looked at Eden, then looked away fast.
+Clara did not answer that. She only looked at him with the tired patience of someone who had been asked the same question by the whole school, and had decided, quietly, to stop answering it.
 
-Eden kept walking.
+* * *
 
-Clara saw it too.
+On the way across the yard, Felix fell into step beside Eden and lowered his voice. "Forty-nine," he said, sadly. "She is going to make me reach fifty with a soup spoon."
 
-"That happens to you too," she said.
+"Then say fifty," said Eden.
 
-"Not the same way," Eden said.
+"I do not have one ready," said Felix. "That is the tragedy."
 
-Clara nodded, but she did not look sure.
+Eden almost smiled. The yard was bright and cold, and the cadets were laughing at something by the wall, and for a few steps it was simply an ordinary morning at an ordinary school, with bread in the air and a bell ringing somewhere far off.
 
-At the store room door, she set the cups on the shelf. Her hand stayed on the shelf for one breath longer than it needed to.
+The infirmary was at the back of the east wing, past the library and the chapel.  in a long low room with white walls and tall windows. The nurse who ran it was a thin woman with grey hair pinned tight and a voice like a bell. She looked up when Eden came in, and then past him, and then nodded at a cot by the window.
 
-Eden saw that.
+Clara had come with him, one hand on the rail of the stairs the whole way up. She had said she was going to sit with Piers for a while, because he had asked her to, and because the nurse had said she could come if she did not argue.
 
-"Long morning?" he asked.
+Piers was propped up on his pillows, with the window light falling across the blanket, pale and thinner than he had been at the Wall, with a blanket round his shoulders and a cup of soup balanced on his knees. He looked up when they came in, and smiled, a little shyly.
 
-"Just drills," Clara said.
+"Long morning?" Eden asked.
 
-She picked up her bag and moved on before he could ask more.
+"Just drills," said Clara.
 
-They passed the infirmary door on the way back.
-
-A boy sat inside with a bandage around his wrist. The school nurse was tying it off.
-
-Clara slowed.
+Eden looked at the boy in the next cot. He had seen a hundred boys like him on the stairs of the east wing, all of them trying to look older than they were. He was a first-year, with a bandage round one knee and a face that looked as if it had been crying an hour ago.
 
 "Do you know him?" Eden asked.
 
-"First year," Clara said. "He tripped in the yard."
+"First year," said Clara. "He tripped in the yard."
 
-She took one step toward the door.
+"You could have helped," said Eden.
 
-Then she stopped.
-
-The nurse waved the boy out and shut the box on the table.
-
-Clara watched the door close.
-
-"You could have helped," Eden said.
-
-"The nurse did it," Clara said.
+"The nurse did it," said Clara.
 
 "That is not what I asked."
 
-Clara's fingers tightened on her bag strap.
+Clara looked down at the blanket on her own knees. "I helped three people yesterday," she said. "And one the day before."
 
-"I helped three people yesterday," she said. "And one the day before."
+"Three," said Eden.
 
-Eden waited.
-
-"It takes more when I do it fast," Clara said.
-
-She said it like she was talking about carrying water.
+"It takes more when I do it fast," said Clara. "The bandage is nothing. The bone is something."
 
 "How much more?" Eden asked.
 
-Clara shook her head. "Enough."
+She shook her head. "Enough."
 
-She looked at her own hand.
+"Clara."
 
-The skin was normal. The tiredness was not.
-
-"When I do it," she said, "it comes from somewhere."
+"When I do it," she said, very quietly, looking at the window, "it comes from somewhere. I can feel the place it comes from. It is like a well. Each time I draw, I go a little farther down."
 
 "From where?" Eden asked.
 
-Clara gave a small smile that did not hold.
-
 "I will tell you when I know," she said.
 
-That was not an answer.
+Piers, on his pillow, had gone very still. He was watching them both over the rim of his soup cup, and his eyes were gray and careful, and he did not speak.
 
-Eden let it sit.
+* * *
 
-The nurse came out with the box in her arms and nodded at them. Clara nodded back like nothing had happened.
+The school head held the contract meeting in the old committee room on the second floor, a dim paneled chamber with a long table and three tall windows that looked out over the lower town. Eden had been sent to take the minutes, because the clerk had the flu and Ysolde had said he had nothing better to do with his hands.
 
-Then she started walking again.
+He sat at the far end of the table with the book open and a pen in his fingers, the nib dry and ready, and he listened.
 
-Eden walked with her.
+"The Lanternhouse contract," said the head. He was a big soft man with a gold watch chain and an anxious face. "For the cellar stores."
 
-Ahead of them, the office door stood open.
+Halvard Strent sat at his right hand with a folder open in front of him. He had his neat gray hair and his mild face, and he did not look up when the head spoke. He only turned a page, very precisely, and smoothed it flat with one finger.
 
-Voices came from inside.
+"Six months," said Strent. "Half price. Replacement on the same day."
 
-Eden slowed.
+The head tapped the table. "And if a stone fails?"
 
-The school head sat behind the desk. Halvard Strent stood beside him with a neat folder. The office clerk waited with a pen and a stack of papers.
+"The company replaces it the same day," said Strent. "The paper is clean."
 
-"The Lanternhouse contract," the head said. "For the cellar stores."
+A clerk at the side of the room looked down at her notes. "The first delivery came in yesterday morning," she said.
 
-Strent opened the folder. "Six months. Half price. Replacement on the same day."
+"Good," said the head. "We need the price."
 
-The head tapped the desk. "And if a stone fails?"
+"First load goes to the cellar under the east stairs," said the clerk. "Tomorrow morning."
 
-"The company replaces it the same day," Strent said. "The paper is clean."
-
-The clerk looked down at her notes. "The first delivery came in yesterday morning."
-
-Eden kept his face still.
-
-Yesterday morning. Six wheels. A gray seam under the tarp.
-
-The head nodded as if that settled it.
-
-"Good," he said. "We need the price."
-
-"First load goes to the cellar under the east stairs," the clerk said. "Tomorrow morning."
-
-Eden looked at her.
-
-"The same gate as yesterday?" he asked.
+"The same gate as yesterday?" Strent asked, mildly.
 
 The clerk checked her board. "Side gate. Same as before."
 
 Strent closed the folder. "That is settled, then."
 
-The clerk set the paper on the desk and pointed to the line.
+Eden wrote *side gate, same as before* in his neat square hand, and underlined the words *first load*, and then wrote the name of the clerk beside it so the minutes would be exact, and under it, very small, he wrote the time of the truck from the day before. Ten forty-one. He did not look up. He could feel the room's attention shift toward the end of the table where he sat, very lightly, and then move on.
 
-The head took the pen.
+The head signed. Strent signed beneath him, in a small clean hand, as the deputy witness.
 
-He signed.
+"Deputy sign as witness," Strent said pleasantly, and capped his pen.
 
-"Deputy sign as witness," he said.
+Eden looked up at last. Strent's mild gray eyes rested on him for a moment, kind and interested, the way a teacher looks at a boy who has been good with the minutes.
 
-Strent took the pen and signed under the line.
+"You knew they would sign it," Eden said quietly, when the others had begun to stand.
 
-The clerk stamped the corner and slid the contract into a folder.
+Strent smiled. "Everyone signs It was a pleasant, practised smile., Cadet Wren," he said. "It is the only thing that schools are good at." He tapped the folder once with one finger.
 
-Eden felt the thing settle in his stomach.
-
-Done.
-
-Clara had gone still beside him.
-
-"You knew they would sign it," Eden said quietly.
-
-"I hoped they would wait," Clara said.
-
-"Wait for what?" Eden asked.
-
-"For one more day," Clara said. "Or one more question."
-
-She looked at the signed paper on the desk.
-
-Neither of them got that day.
-
-The office clerk gathered the papers and carried them to the shelf.
-
-The head looked up and saw Eden and Clara in the hall.
-
-"Cadets," he said. "Do you need something?"
-
-"No, sir," Eden said.
-
-"Then move along," the head said.
-
-Eden nodded.
-
-He and Clara walked on.
-
-At the turn in the corridor, Clara stopped.
-
-She put one hand against the wall.
-
-Eden stopped too.
-
-"Clara?" he said.
-
-"I'm fine," she said.
-
-She was not breathing hard from walking. It was something else.
-
-Her fingers pressed the wall hard. The cup in her other hand shook once.
-
-Eden had seen that look before. After healing. After she gave too much and tried to smile through it.
-
-"Sit," he said.
-
-"No," Clara said. "If I sit, someone will ask."
-
-"Someone is asking," Eden said.
-
-She gave a small laugh and looked away.
-
-"It is just a long day," she said.
-
-Eden waited.
-
-Clara lowered her hand from the wall.
-
-"Do not tell Rowan," she said.
-
-"Tell him what?"
-
-"That I get tired," she said.
-
-Eden looked at her.
-
-"That is not a crime," he said.
-
-"It is when he starts worrying," Clara said. "He worries loud."
-
-That sounded true.
-
-Eden took the empty cup from her hand.
-
-"I will carry this," he said.
-
-Clara looked at him, then let go.
-
-"Thank you," she said.
-
-They walked the rest of the corridor slowly.
-
-Clara kept her shoulders straight.
-
-Eden kept the cup.
-
-At the next corner, Rowan came out of a classroom with a book under his arm.
-
-He saw Clara's face and stopped.
-
-"Are you sick?" he asked.
-
-"No," Clara said.
-
-Rowan looked at Eden.
-
-Eden gave him the empty cup.
-
-"She says no," Eden said.
-
-Rowan held the cup like it might explain something. "Then why does she look like that?"
-
-Clara took a breath. "Because you ask too many questions."
-
-"I ask a normal number," Rowan said.
-
-"That is not true," Clara said.
-
-Rowan's mouth opened, then closed.
-
-He looked worried now, not loud worried. Just worried.
-
-Clara softened first.
-
-"I'm tired," she said. "That's all."
-
-Rowan nodded slowly. "Okay. Tired is okay."
-
-He handed the cup back to Eden for no reason at all.
-
-Eden took it.
-
-Rowan walked with them for a few steps, then remembered his book and ran back the other way.
-
-Clara watched him go.
-
-"See?" she said. "Loud."
-
-But she was almost smiling.
-
-* * *
-
-Thursday passed in classes and drills.
-
-In the morning, Rowan got praised for a clean block and spent the next hour telling Felix he had always been good at blocks.
-
-Felix told him the wall was also good at blocks.
-
-Seraphine counted that as joke fifty-one.
-
-In the afternoon, Eden saw Clara at the far end of the hall with a stack of clean bandages. She gave them to the nurse, smiled, and went back before anyone could thank her too much.
-
-Rowan waved at her from across the hall.
-
-She waved back.
-
-Then she put her hand in her pocket and kept it there.
-
-The day moved on like that. Normal on the outside.
-
-On Thursday evening, after supper, Eden and Felix sat on the dorm steps.
-
-The rain had stopped. The stones were still wet.
-
-Felix tore a roll in half and gave one piece to Eden.
-
-"Forty-nine," Felix said.
-
-Eden looked at the bread. "You counted the roll?"
-
-"I counted the day," Felix said. "No new joke since class. That means I am saving strength."
-
-"Good," Eden said.
-
-Felix grinned. "You missed me."
-
-Eden took a bite of bread and did not answer.
-
-The dark blue scarf sat warm around his neck. The yard below the steps was full of students going back and forth with wet shoes.
-
-Lysette Hollen came down the steps with her slate tucked under her arm and a folded notice in her hand.
-
-She stopped when she saw them.
-
-Her eyes caught on the dark blue scarf at Eden's neck for a moment, then moved away.
-
-Felix lifted his bread. "You are just in time. I was about to be funny."
-
-"No," Lysette said.
-
-Felix put the bread down. "That was fast."
-
-Lysette looked at Eden.
-
-"My mother is coming to the school," she said.
-
-Eden swallowed the bread.
-
-"When?" he asked.
-
-"Spring hearing," Lysette said. "The police are holding it here next month. She is on the list."
-
-She held up the notice as if to prove she was not guessing.
-
-Felix's grin faded.
-
-"Commissioner Hollen," he said.
-
-Lysette's mouth tightened.
-
-"Do not say it like a ghost story," she said.
-
-"She scares me," Felix said.
-
-"She scares everyone," Lysette said.
-
-That was not a joke.
-
-Lysette looked past them at the wet yard.
-
-"She will ask questions," she said. "She always asks questions."
-
-Eden held the bread in his hand and said nothing.
-
-Lysette's eyes moved to him for one short moment.
-
-Then she looked away.
-
-"I have work," she said.
-
-She went down the steps and crossed the yard with her slate held close and the notice folded under her thumb.
-
-Felix watched her go.
-
-"Well," he said. "That ruins the bread."
-
-Eden looked at the dark yard gate.
-
-He thought of the signed contract.
-
-He thought of the gray seam.
-
-He thought of Lysette's mother asking questions in this school.
-
-He ate the rest of the bread anyway.
+He went out, closing the door gently behind him. The clock on the wall ticked on. The room was very quiet, and the lamp hissed softly above the table. The pen in Eden's hand had left a small dark dot on the page beside the time, and he sat looking at it for a long while before he capped his own pen and stood up.

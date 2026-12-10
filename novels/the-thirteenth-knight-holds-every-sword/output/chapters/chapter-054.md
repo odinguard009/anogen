@@ -1,130 +1,112 @@
-# Chapter 54: Count
+# Chapter 54: Small Number
 
 "It is a small number."
 
-On Friday morning, 12 February PR 113, the budget room in Solmarch hall was already warm from too many coats. Valerius sat at the long table with his gloves off and his pen in hand. The argument had started before he reached his chair, which was bad luck for everyone because he had come in already annoyed and badly prepared for nonsense.
+Across the long table, a minister tapped the open ledger and smiled the tired smile of a man selling bad bread. "A small number, Your Highness. A small number for the safety of the kingdom." The room was full of the Assembly's clerks, their pens scratching, their chairs creaking, and the smell of wet wool from the coats hung along the walls. Through the tall windows the lower town lay gray under a low sky, and the river was high with the thaw.
 
-Across the table, a minister tapped the open ledger and smiled the tired smile of a man selling bad bread. "A small number, Your Highness. A small number for the safety of the kingdom."
+Valerius sat at the end of the table with his hands folded on the blotter and listened. He had come to the Assembly that morning in his plainest coat, and he had asked for the budget book before anyone had thought to offer him a chair. The clerks had been surprised. The minister had been more surprised still, and had spent the first half hour trying to find a polite way to ask why.
 
-Archduke Halberg sat back in his seat. Valerius knew him from too many rooms like this. "Necessary," Halberg said.
+Archduke Halberg sat back in his seat. Valerius knew him from too many rooms like this one: a soft, composed man with a pale face and a clean collar, who never raised his voice and never needed to. He had been talking for ten minutes about necessity. He had said the word eleven times. Valerius had counted.
+
+"Necessary," said Halberg, and folded his hands on his waistcoat.
 
 Valerius looked at the minister. "Count it," he said.
 
 The minister blinked. "Your Highness?"
 
-"The number," Valerius said. "Count it out loud."
+"The number," said Valerius. "Count it out loud."
 
-He was not good at sums before breakfast, or after it. That was why he hated when people played games with them, and why he refused to let this one pass.
+"Your Highness, the full paper is very long," the minister said.
 
-The minister looked at Halberg, then back at Valerius.
+"Then read the long version," said Valerius. "Slowly."
 
-"Your Highness, the full paper is very long," he said.
+The paper was thick and cream-colored, with the Assembly's seal at the top and a long column of figures down the left side. Valerius could read upside down faster than most men could read the right way up. He had learned that in his father's study, long before he had been allowed to sit at a council table, and it had saved him more than once from a sentence he would have had to apologize for later.
 
-"Then read the long version," Valerius said. "Slowly."
+* * *
 
-The minister's smile twitched.
+The minister cleared his throat and bent over the page. His hands were not quite steady, and he pressed one finger to the margin to hold the paper flat.
 
-He cleared his throat and looked down at the page. "Two hundred thousand crowns for wall stores," he read. "One hundred thousand for rifles and shot. Eighty thousand for road repair. Fifty thousand for emergency trucks."
+He read the first line in a voice that wanted to be bored. "Two hundred thousand crowns for wall stores," he read. "One hundred thousand for rifles and shot. Eighty thousand for road repair. Fifty thousand for emergency trucks."
 
-Halberg's finger tapped once on the table.
+"Trucks," said Valerius.
 
-"Trucks," Valerius said.
+The minister stopped. He looked up, and his eyes were confused. "Emergency trucks," he said, as if the word emergency made the money lighter.
 
-"Emergency trucks," the minister said, as if the word emergency made the money lighter.
-
-"Say the rest," Valerius said.
+"Say the rest," said Valerius.
 
 The minister turned the page. His voice got smaller. "Forty thousand for camp tents. Thirty thousand for officers' pay. Twenty thousand for lamps."
 
-He stopped.
+"Go on," said Valerius.
 
-Valerius waited.
-
-"Go on," he said.
-
-The minister looked at the bottom of the page as if help might be written there.
-
-"Five thousand for paper," he said.
+"Five thousand for paper," said the minister, very quickly.
 
 "Paper," Valerius repeated.
 
 "For reports," the minister said.
 
-"Five thousand crowns of reports," Valerius said.
+"Five thousand crowns of reports," said Valerius.
 
 The minister's ears went red. "The south uses a lot of paper."
 
-One of the clerks looked down fast.
+Valerius did not look away. He did not smile. He only waited, with his hands folded and his eyes steady, until the silence became heavier than the question.
 
-Valerius did not. "Keep going."
+"Keep going," he said at last.
 
 The minister swallowed. "Three thousand for flags."
 
-"Flags," Valerius said.
+"Flags," said Valerius.
 
 "Unit flags," the minister said. "For order."
 
-Halberg's chair creaked. "Prince Valerius, we are wasting the room's time."
+Halberg's chair creaked. He did not stand. He only shifted his weight, very slightly, and let his voice fall into the calm register that men use when they are being patient with a child.
+
+"Prince Valerius, we are wasting the room's time."
 
 "No," Valerius said. "We are finding it."
 
-He looked back at the minister.
+* * *
+
+The minister looked down at the total and then, almost against his will, read it aloud.
 
 "Total," he said.
 
-The minister added the numbers with his finger. He added them again.
-
 "Five hundred twenty-eight thousand," he said.
 
-The room went quiet for one breath.
+"Small," said Valerius.
 
-"Small," Valerius said.
+The minister closed the ledger a little, as if the page had grown hot. "In the scale of war, yes."
 
-The minister closed the ledger a little. "In the scale of war, yes."
-
-Valerius leaned forward. "Then count it again."
-
-The minister stared at him.
+Valerius leaned forward. "Then count it again." His voice was not loud. It did not need to be. It carried the length of the table the way a bell carries over water.
 
 "Out loud," Valerius said. "All of it. From the top."
 
-The minister's mouth opened and shut.
-
-Halberg lifted one hand. "Enough. The prince has made his point."
+Halberg lifted one hand from his waistcoat. He did not raise his voice. "Enough. The prince has made his point."
 
 "I have not," Valerius said. "I have made his sum."
 
-A few people around the table looked away. No one laughed. They were all too careful for that.
-
-The minister drew a breath and started again.
-
-"Two hundred thousand for wall stores..."
-
-This time he read faster, like speed could make it smaller.
-
-It did not.
-
-When he reached the end, he looked up with hope.
+The minister began again, slower, with his finger on each line. "Two hundred thousand for wall stores..." He read every figure. He did not skip the flags. When he reached the bottom, his voice had gone thin and he did not look at anyone.
 
 "Done," he said.
 
-"The total," Valerius said.
+"The total," said Valerius.
 
-The minister gave the same total again.
+"Five hundred twenty-eight thousand."
 
 Valerius nodded. "Good. Now say the small part."
 
-The minister stared. "Your Highness?"
+The minister stared at him. "Your Highness?"
 
 "The part you called small," Valerius said. "Point to it."
 
-The minister's finger moved over the page. It did not land.
+For a while nobody moved. The clerks had stopped writing. The river sounded very loud through the open window. Somewhere below, a truck of coal rolled over the cobbles and stopped at the gate, and a man shouted about the brakes. One of the older clerks looked up at Valerius over his spectacles, and for the first time in an hour he did not look away.
 
 Halberg finally sat forward. "Prince Valerius. The wall is thin. The south is not. You may shame a clerk, but you will not shame the numbers."
 
 "I am not shaming the numbers," Valerius said. "I am listening to them."
 
-He looked at the ledger.
+* * *
+
+He turned to the minister again, and his voice was quiet.
 
 "Emergency trucks," he said. "Who builds them?"
 
@@ -132,125 +114,61 @@ The minister blinked at the page. "River yards. Some city shops."
 
 "Which ones?" Valerius asked.
 
-The minister looked to Halberg.
+Halberg's face stayed calm. He smiled a little, in the way one smiles at a dog that has found a shoe. "The names are in the contracts."
 
-Halberg's face stayed calm. "The names are in the contracts."
+"Then I will read the contracts," said Valerius.
 
-"Then I will read the contracts," Valerius said.
+Halberg did not smile now. "The south is eating men," he said. "The budget answers that."
 
-The clerk beside Halberg pulled the contracts closer, slowly, as if the papers had become heavy.
+"The budget answers someone," said Valerius.
 
-One clerk coughed into his sleeve and tried to make it sound like a throat problem. Another clerk stared very hard at his own pen.
+The room went very still. Somewhere in the corridor a door closed. One of the clerks dropped a pen, and it rolled across the floor, and no one bent to pick it up.
 
-Halberg did not smile. "The south is eating men," he said. "The budget answers that."
+"Your Highness?" the minister asked faintly.
 
-"The budget answers someone," Valerius said.
+Valerius looked up from the table. "Nothing," he said.
 
-He held out his hand. The clerk nearest him passed the donor list.
+Halberg watched him. His eyes were pale and interested, and very patient. He had the look of a man who had already written his next letter, and was only waiting for the ink to dry. "Do you object to safety, Prince?" he asked.
 
-Valerius had asked for it before the sitting. He had expected old names and the usual houses, the same proud families paying for the same proud speeches. He read down the page anyway because duty was duty, and because his father would ask him later if he had actually read it.
+"I object to lies," said Valerius.
 
-Iron works. River shipping. Grain. Stone.
+He stood before anyone could speak. He gathered his papers, and tucked them under his arm, and looked down the length of the table at the minister and the ledger and the small neat sum.
 
-He knew some of the names. He knew the faces behind a few of them too.
-
-Men who smiled at court. Men who shook his hand and asked after the king's health. Men who called every cost necessary when it was not their sons on the wall.
-
-Valerius followed the line with his finger.
-
-His father would call this part boring. His father would also be right.
-
-Boring things still mattered. That was the annoying part.
-
-Then he saw it.
-
-Lanternhouse Trading. Ambrose Kell. Valerius knew that name from donor rolls and city talk.
-
-Valerius kept his face still. He read the line again, slower this time, as if the ink might change if he gave it a chance.
-
-Kell's money sat under Halberg's war numbers like a stone under water.
-
-"Your Highness?" the minister asked.
-
-Valerius looked up. "Nothing," he said.
-
-He set the donor list back on the ledger and marked the line with his pen. The mark was small. It was enough.
-
-Halberg watched him. "Do you object to safety, Prince?"
-
-"I object to lies," Valerius said.
-
-The minister's mouth opened.
-
-Valerius stood before he could speak. "We are done," he said. "Bring the true total next time. Not the small one."
-
-He left the table while the room was still finding its breath.
-
-The clerk with the ledger stood too, as if he might call him back. Valerius did not give him the chance. He took the donor list from the table, tucked it under his arm, and walked out.
-
-It was not graceful. It was, at least, clear.
+"We are done," he said. "Bring the true total next time. Not the small one."
 
 * * *
 
-The corridor outside the budget room was cooler.
-
-Valerius walked fast. He wanted air and he wanted the smell of ink off his hands.
-
-He had one more duty before he could leave the hall. A school office file needed his seal for the spring term, and his aide had left it with a runner near the east corridor. It should have been easy. Walk, sign, leave. A prince could do at least that much without making a speech.
-
-He turned the corner with the donor list still under his arm.
-
-A man in a brown coat stepped in from the side passage with a stack of chairs.
-
-Valerius stopped too late.
-
-The man stopped too late too.
-
-They did not crash hard, but it was bad enough. The chair legs knocked Valerius's shoulder. The donor list slipped from under his arm and slid across the floor.
-
-"Sorry, Your Highness," the man said.
-
-Valerius bent down, picked up the list, and felt his face go hot.
-
-It was a stupid thing to be embarrassed by. A chair. A piece of paper. A hallway.
-
-Still, it was annoying to look foolish in front of a man carrying furniture.
+He walked fast down the long gallery toward the east stairs, and a runner in the Assembly livery came round a corner with a stack of files and nearly walked into him.
 
 "Watch where you go," Valerius said.
 
-Then he heard himself and hated the sound of it.
+The runner stopped dead. He was a thin young man with a nervous face, and his files slid in every direction. He went red and bent to gather them. "Sorry, Your Highness," the man said.
 
-The man looked tired, not careless.
+Valerius stopped. He looked at the files. He looked at the young man's hands, which were shaking.
 
-Valerius straightened. "I was walking too fast," he said.
+"I was walking too fast," he said, more quietly.
 
-The man blinked. "Thank you, Your Highness."
+The runner blinked up at him. "Thank you, Your Highness."
 
-Valerius nodded once and kept going.
+"Where are you taking those?"
 
-That was better. Not good. Better.
+"To the east office, sir. The files for the academy budget." The runner picked up the last paper and held it out, stiffly. "There is a box for the north wing as well."
 
-He found the east corridor and the runner at the end of it.
-
-"The file box?" Valerius asked.
+"The file box?" Valerius asked. "Which file box?"
 
 "The cadet has it," the runner said, pointing. "From the academy office. He was told to wait for Your Highness."
 
-Valerius looked where the runner pointed.
+Valerius turned.
 
-A cadet came around the corner with a file box in his arms.
-
-No.
-
-Not just a cadet.
-
-Eden Wren.
-
-Eden stopped when he saw him. He shifted the file box to one side and kept it from bumping the wall.
+Halfway down the gallery, under a tall window that threw a gray square of light across the floor, a boy stood with a cardboard box in his arms. He was in a school coat, with a scarf wound twice round his neck and his hair flat on one side. He looked up when Valerius turned, and his face went very still.
 
 "Your Highness," Eden said.
 
-Valerius looked at him. The box, the plain coat, the quiet face. Always plain. Always easy to miss.
+Valerius walked toward him slowly. The gallery was cold, and the tiles under his shoes were worn into shallow dips where generations of clerks had walked the same path. He did not stop until he was close enough to see the box clearly, and the neat label on its lid, and the small pencil tick beside the number on the label.
+
+"You are late," said Valerius.
+
+"Yes, Your Highness," said Eden.
 
 "Why are you here?" Valerius asked.
 
@@ -258,128 +176,58 @@ Valerius looked at him. The box, the plain coat, the quiet face. Always plain. A
 
 "Of course," Valerius said.
 
-He should have walked past.
+"Why are you carrying an academy box to the Assembly?"
 
-He did not.
+"The office asked me to bring it, sir," Eden said quietly. "They said you would know what was in it."
 
-He had spent the whole morning listening to men lie neatly, and now the one person in the hall who never made a speech was standing there holding a file box like this was all normal.
+Valerius looked at the box for a while. Then he looked at the boy's face, which was calm and careful, and did not show anything at all.
+
+He had seen that face before, across many tables, in many rooms where a great deal of money was counted out loud and nobody told the truth about it. He had sat at the other end of those tables himself, as a boy, with a pencil and a folded napkin, and had learned from his father's advisers that the figures were always the last thing anyone wanted to read.
+
+"I do know," said Valerius at last. "Set it down."
+
+Eden set the box on the floor by the window. He straightened, and waited, with his hands at his sides.
 
 "Why do you hide?" Valerius asked.
 
-Eden's eyes stayed on him.
+"Because it works," he said.
 
-The question hung in the cool corridor. A door shut somewhere behind Valerius. Footsteps passed at the far end.
+"That is not an answer," said Valerius.
 
-Valerius felt heat climb his neck.
+"It is mine," said Eden.
 
-He hated asking like that. It sounded too close to interest.
+"You make people tired," said Valerius.
 
-Eden did not hurry. "Because it works," he said.
+Eden shifted the box in his arms. "Yes," he said.
 
-Valerius waited for more.
+Valerius felt the pull of the question, sharp and sudden, as if someone had tugged a thread in his coat. He only nodded once, and took the box up again, and held it against his chest.
 
-Nothing came.
+"Thank you, Wren," he said. "Go back to the class."
 
-"That is not an answer," Valerius said.
+"Yes, Your Highness," said Eden, and turned, and went away down the gallery without once looking back.
 
-"It is mine," Eden said.
+Valerius stood in the gray light with the box in his arms and his papers under one elbow, and he did not move for a long time.
 
-Valerius hated that.
+Halberg came down the gallery a few minutes later, alone, with his gloves in one hand and a city map folded under his arm. The clerks parted for him without being asked, the way water parts round a stone that has been there a long time. He nodded to the clerk at the door, and the clerk nodded back, and neither of them spoke. He stopped a few paces from Valerius and smiled as if they had never argued at all.
 
-He hated it because it was true.
-
-It was also, annoyingly, an answer.
-
-He looked at Eden's face and found nothing useful there. No pride. No fear. No game. Just the same flat calm.
-
-"You make people tired," Valerius said.
-
-Eden shifted the file box in his arms. "Yes," he said.
-
-Valerius almost laughed.
-
-He did not.
-
-He stepped aside. "Go," he said.
-
-Eden nodded once and walked past him down the corridor with the file box held close.
-
-Valerius watched him go.
-
-Then he looked down at the donor list still in his hand.
-
-Kell's name sat there in clean black ink.
-
-He folded the donor list and put it inside his coat.
-
-He wanted to turn around and ask Eden what he had really seen. He wanted to ask why the south road had his name in it, why a boy with a file box looked more ready for war than half the men in that room.
-
-He asked none of that.
-
-He would say nothing.
-
-Not yet.
-
-* * *
-
-At noon, Valerius reached the hall doorway and saw Halberg waiting by the map stand.
-
-Of course.
-
-Halberg held a rolled paper in one hand. A red ribbon hung loose from it.
-
-"Prince Valerius," Halberg said.
+"Prince Valerius," said Halberg.
 
 Valerius stopped. "Archduke."
 
-Halberg smiled as if they had not just argued. "Busy morning," he said.
+"Busy morning," said Halberg pleasantly. He said it as if the two of them had shared a pleasant breakfast.
 
-"You made it busy," Valerius said.
+"You made it busy," said Valerius.
 
-Halberg let that pass.
+Halberg laughed softly. He unfolded the city map, and held it up to the gray window light, and ran one gloved finger along the line of the river. "The Founders' Day parade," he said. "A fine thing for the city. Good for order. Good for spirit."
 
-He unrolled the paper a little.
+"It is a parade," said Valerius.
 
-A city map lay open under his hand.
+Halberg tapped the city map once with one finger, precisely over the bridge. "Which street will it pass?" he asked.
 
-Valerius saw the route marks before he meant to.
+"Ask the city office," said Valerius. He did not stop walking as he said it.
 
-"The Founders' Day parade," Halberg said. "A fine thing for the city. Good for order. Good for spirit."
+"I am asking you," said Halberg.
 
-Valerius said nothing.
+"And I am walking away," said Valerius, and did.
 
-Halberg tapped the city map once with one finger. "Which street will it pass?" he asked.
-
-The question was light.
-
-Too light.
-
-Valerius looked at the map.
-
-Then at Halberg's face.
-
-"Ask the city office," Valerius said.
-
-"I am asking you," Halberg said.
-
-"And I am walking away," Valerius said.
-
-Halberg's smile did not change. "Of course."
-
-Valerius stepped past him.
-
-He made it to the outer doors before the pain hit.
-
-It came late, behind his eyes, sharp and mean.
-
-The room had been too warm. The voices too loud. The lies too many.
-
-He kept his face still.
-
-He pushed the door open and walked down the steps into the cold air.
-
-Only then did he let out one slow breath.\n\nThe pain stayed behind his eyes, dull now, but still there.\n\nA guard passed him on the steps and saluted.\n\nValerius gave the smallest nod he could manage.\n\nHe stood in the cold a moment longer until he trusted his face again.
-
-He still did not know what Kell was buying.
-
-He knew it was not safety.
+Halberg's smile did not change. "Of course," he said, to the empty gallery behind him, and folded the map very carefully, and went back the way he had come.

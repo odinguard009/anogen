@@ -24,6 +24,7 @@
   "romance"
  ],
  "slots": [
+  "rewrite_plan",
   "creatures",
   "combat",
   "equipment"

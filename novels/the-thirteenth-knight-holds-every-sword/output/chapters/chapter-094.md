@@ -378,7 +378,7 @@ Officers. Two council aides. A palace recorder.
 
 Then:
 
-"Lysette Ward. Awaiting answer."
+"Lysette Hollen. Awaiting answer."
 
 Rowan went still.
 

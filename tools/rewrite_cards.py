@@ -52,8 +52,9 @@ def debt_hit(line, n):
 
 def card(n):
     lines = [f"# Rewrite card: chapter {n}", "", "## Outline line (the plan)", outline_line(n), ""]
-    fix = (OPS / "text-fixes.md").read_text(encoding="utf-8")
-    wk = (OPS / "weekday-text-report.md").read_text(encoding="utf-8")
+    # Both reports are optional (the standard layout has neither); a missing file means "no items".
+    fix = (OPS / "text-fixes.md").read_text(encoding="utf-8") if (OPS / "text-fixes.md").exists() else ""
+    wk = (OPS / "weekday-text-report.md").read_text(encoding="utf-8") if (OPS / "weekday-text-report.md").exists() else ""
     lines += ["## Text fixes (process/text-fixes.md)"] + [f"- {x}" for x in refs(fix, n)] + [""]
     lines += ["## Weekday items (process/weekday-text-report.md)"] + [f"- {x}" for x in refs(wk, n)] + [""]
     deb = (RECORDS / "debts.md").read_text(encoding="utf-8")

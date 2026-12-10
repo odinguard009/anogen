@@ -2,6 +2,8 @@
 """Bookkeeping for one chapter (owner order 2026-11-30: replace, never append).
 
 Usage: bk.py N SUMMARY_FILE STATE_FILE [--trailer TEXT]   (summary block must start with "## Ch N" and carry a `hook:` tag)
+       bk.py N SUMMARY_FILE --keep-state [--trailer TEXT]   (a REWRITE of an old chapter: state.md, the snapshot of the
+       newest chapter, is left as it is)
 - summaries.md: the '## Ch N' block is REPLACED if it exists, otherwise appended in chapter order.
 - state.md: overwritten with STATE_FILE.
 - commit and push through save.py; validate 1-N runs and prints errors.
@@ -30,7 +32,10 @@ def main():
         i = args.index("--trailer")
         trailer = args[i + 1]
         del args[i:i + 2]
-    n, sumf, statef = args[:3]
+    keep_state = "--keep-state" in args
+    args = [a for a in args if a != "--keep-state"]
+    n, sumf = args[:2]
+    statef = None if keep_state else args[2]
     block = Path(sumf).read_text(encoding="utf-8").strip()
     if not block.startswith(f"## Ch {n}"):
         sys.exit(f"summary file must start with '## Ch {n}'")
@@ -41,7 +46,8 @@ def main():
     old = sp.read_text(encoding="utf-8") if sp.exists() else ""
     sp.write_text(replace_summary(old, int(n), block), encoding="utf-8", newline="\n")
     import layout_check
-    (RECORDS / "state.md").write_text(layout_check.with_header(Path(statef).read_text(encoding="utf-8"), "process/records/state.md"), encoding="utf-8", newline="\n")
+    if statef:
+        (RECORDS / "state.md").write_text(layout_check.with_header(Path(statef).read_text(encoding="utf-8"), "process/records/state.md"), encoding="utf-8", newline="\n")
     # E6: validate BEFORE committing; an ERROR stops the save (the files stay written, nothing is committed)
     v = subprocess.run([sys.executable, str(ROOT / "tools" / "validate.py"), f"{n}-{n}"], capture_output=True, text=True, cwd=ROOT)
     errs = [l for l in (v.stdout + v.stderr).splitlines() if "ERROR" in l and "not committed" not in l]
@@ -49,7 +55,7 @@ def main():
         print("NOT SAVED: validate found errors:", *errs[:5], sep="\n  ")
         sys.exit(1)
     title = block.split("\n")[0].replace(f"## Ch {n}", "").strip(" :-")
-    cmd = [sys.executable, str(ROOT / "tools" / "save.py"), f"chapter {n}: {title}"] + (["--trailer", trailer] if trailer else [])
+    cmd = [sys.executable, str(ROOT / "tools" / "save.py"), f"chapter {n}{' (rewrite)' if keep_state else ''}: {title}"] + (["--trailer", trailer] if trailer else [])
     r = subprocess.run(cmd, capture_output=True, text=True, cwd=ROOT)
     print((r.stdout or "")[-200:], (r.stderr or "")[-200:])
     v = subprocess.run([sys.executable, str(ROOT / "tools" / "validate.py"), f"{n}-{n}"], capture_output=True, text=True, cwd=ROOT).stdout

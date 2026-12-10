@@ -2,79 +2,77 @@
 
 > "Nobody looks up at a roof. That is why the wise sleep there." - Saying of the Hallowcrest groundskeepers
 
-The sign on the roof door was black, with white letters. ROOF CLOSED TO STUDENTS. BY ORDER OF THE DISCIPLINE COMMITTEE.
+The roof of the old observatory tower was a small garden five floors up, the size of a classroom.
 
-Eden had slept behind that sign for four years. Sixty-one of those mornings had been this term.
+It had a dwarf apple tree as tall as a door, four herb beds, a low stone wall around the edge, and a broken brass telescope as long as a rowboat lying on its side. The grass was green, which made no sense this late in the autumn, when every other roof in the capital had gone brown a month ago. A black sign on the roof door said that the roof was closed to students, by order of the Discipline Committee.
 
-It was the second of November, a little before ten in the morning. Thin autumn sun lay on the roof of the Old Observatory, five floors above the yard of Hallowcrest Royal Academy. It was the king's school, where young knights and mages learned their trade, and it had stood on that hill for four hundred years. Past the roof edge the capital ran all the way to the river, so far that the morning train on the veinline looked as small as a pencil.
+Eden Wren, a student in his fifth year, lay in the grass behind the telescope with his coat over his face.
 
-Nobody else was up there. There was a dwarf apple tree, four herb beds and a broken telescope as long as a boat. The grass was green. On every other roof in the city it had gone brown a month ago.
+It was the first day of the school week, a little before ten in the morning. Across the yard, in the long hall with the tall windows, his class had started Spell Grammar, the lesson where students learn the exact words for each spell. His chair was empty. The headmistress had signed a paper for him that said medical exemption, and the paper did not say what the illness was.
 
-Eden lay in that grass behind the telescope, with his coat over his face.
+The illness was sleep. Eden could not do it anywhere else.
 
-Across the yard, in the long hall with the tall windows, his class had started Spell Grammar, the lesson where students learn the exact words for each spell. His name was on the list. His chair was empty. The headmistress had signed a paper that said medical exemption, and the paper did not say what kind.
+He had good reasons to be tired. At night he worked for the king as the Thirteenth Vigil, a masked knight people in the city told stories about and mostly did not believe in. By day he was a quiet scholarship student at Hallowcrest, the king's school of four hundred years. Nobody here knew both halves. Nobody here knew that his real father was a duke, either. Eden liked it that way. People who knew nothing about you asked fewer questions.
 
-He was asleep, and the dream had come back.
+He was asleep, and the dream came back.
 
-It was always the same field. It was flat and gray, and it had no end. The sky was the color of rust, and smoke stood in it from the ground to the clouds, in tall columns.
+* * *
 
-Banners hung in the smoke. There were so many that Eden began to count them, because counting was what he did. At four hundred he lost the number. Every banner had a different sign. He knew some from his school books, and some he had never seen. Every banner was torn, and not one of them moved. There was no wind.
+It was always the same field, flat and gray with no end. The sky was the color of rust, and smoke stood in it in tall columns. Banners hung in the smoke, so many that Eden began to count them, because counting was what he did. At four hundred he lost the number. Every banner was torn, and not one of them moved, because there was no wind.
 
-There was no air, either. He ran with his mouth open, and nothing came in. His legs were slow. Under his boots the gray earth cracked like dry bread. Beside him, in long rows, people lay with their faces turned to the sky. He could not stop to see if they were alive. Near the front of the field a man knelt with his hands gray to the wrist, pulling a banner down. The banner had a name stitched on it in gold, and the name was his mother's. He had to reach the nearest banner and pull it down. He did not know why. He only knew that while the banners stood, the field went on.
-
-His chest was tight. The smoke came closer.
+There was no air either. He ran with his mouth open and nothing came in. Beside him, in long rows, people lay with their faces to the sky. He had to reach the nearest banner and pull it down. He did not know why. He only knew that while the banners stood, the field went on.
 
 Then, very far off and very small, a girl began to cry.
 
-The smoke thinned when she cried. The nearest column leaned and broke. The banners went gray, then clear, then gone, one after another, all the way to the edge of the field. Air came in, cool and sweet.
-
-At his feet, in the cracked earth, one green blade of grass pushed up.
+The smoke thinned when she cried. The nearest column leaned and broke, and the banners went gray, then clear, then gone. Air came in, cool and sweet. At his feet one green blade of grass pushed up through the cracked earth.
 
 Eden opened his eyes.
 
-Under the coat it was dark and smelled of wool and old grass. He breathed in, all the way down. It was the first full breath he had taken in three days.
+It was dark under the coat and it smelled of wool and grass. He breathed in all the way down. It was the first full breath he had taken in three days, and he noticed that, the way he would notice a change in the weather.
 
-The crying was real. It came from the other side of the telescope, one step away. Someone sat on the low wall of the herb bed with her back to him, and she was trying not to make a sound.
+The crying was real.
+
+* * *
+
+It came from the other side of the telescope, one step away. Someone sat on the low wall of the herb bed with her back to him, trying not to make a sound.
 
 He lifted the edge of the coat one finger wide.
 
-He knew the hair before he saw the face, and so did everyone at Hallowcrest. It belonged to Lysette Hollen, vice-chair of the Discipline Committee, in his own year. In four years she had written up half the school. He had never spoken to her.
+He knew the hair before he saw the face, and so did everyone at Hallowcrest. Long silver hair to the middle of her back, with one thin braid across the top like a crown. It belonged to Lysette Hollen, vice-chair of the Discipline Committee, in his own year. In four years she had written up half the school. He had never spoken to her.
 
-Her silver hair hung loose to the middle of her back, with one thin braid across the top of her head like a crown. Her skin was very pale, and a small gold ring shone in her left ear. She wore the dark academy coat with the white collar of the Discipline Committee vice-chair. Her shoulders shook. She held the back of her hand against her mouth.
+Her shoulders shook. She held the back of her hand against her mouth.
 
-Eden counted. One door, behind her. One roof edge, five floors of air. One of his boots stuck out past the telescope, and she had not looked at it yet. A boot found by accident would sound like a trick. A hand held out would sound like a choice.
+Eden thought it through, quickly, the way he thought through a room at night. One door, behind her. One roof edge, five floors of air. One of his boots stuck out past the telescope, and she had not seen it yet. If she found the boot by accident, it would look like he had been spying. If he showed himself on purpose, it would look like a choice.
 
-Lysette had never missed a class in four years, and she wrote up anyone who did. If she turned her head, she would find a boy on a closed roof in the middle of a school morning, and she would find him on the worst day to be found.
+He wanted to stay invisible. That was his whole plan for every day. But this girl wrote down everyone who broke a rule, and she was going to see the boot in about ten seconds anyway.
 
-He stayed still for forty breaths.
+So he chose.
 
-The crying did not stop. It was very quiet crying. A person who cries that quietly has done it many times.
-
-A small tin watering can stood by her feet. It was empty, and the soil by the wall was dark and wet. She had watered the herbs hours ago. The crying had come later, by itself.
-
-Eden took his mother's handkerchief out of his pocket. It was old and soft, and a silver feather was sewn in one corner. He pushed his hand out past the telescope, low, and held the handkerchief up by two fingers.
+He took his mother's handkerchief out of his pocket. It was old and soft, and a small silver feather was sewn in one corner. He held it out past the telescope, low, between two fingers.
 
 Nothing happened for one second.
 
-Then the wall scraped, and a shape went from sitting to a crouch in one move. Lysette had her garden trowel in her fist. She held it point down along her forearm, the way a soldier holds a knife.
+Then the wall scraped, and Lysette went from sitting to a crouch in one move, a garden trowel in her fist, point down along her forearm, the way a soldier holds a knife.
 
-"It's clean," said the coat.
+Good reflexes, Eden thought. Better than most of the guards he knew.
 
-She did not lower the trowel. Her eyes were red and her voice was flat. "Come out. Slowly. Hands where I can see them."
+"It's clean," he said from under the coat.
 
-Eden sat up and pulled the coat on. Leaves fell out of his dark black-brown hair. He buttoned the coat to the throat, and both his gloves were on. The gold in his eyes was only a shine in the sun, the way it always was in daylight. He kept the handkerchief out in his open hand, so there was nothing else in it.
+"Come out." Her eyes were red and her voice was flat. "Slowly. Hands where I can see them."
 
-Lysette stared at him.
+* * *
+
+Eden sat up and pulled the coat on. Leaves fell out of his dark hair. He kept the handkerchief out, because putting it away now would look like hiding something.
 
 "Who are you?" she said.
 
 "Good morning."
 
-"It is nine fifty-two." She looked at the small watch on her wrist, as if it might be wrong. "Name."
+"It is nine fifty-two." She checked a small watch on her wrist as if it might be wrong. "Name."
 
 "Eden Wren."
 
-She checked the list in her head. It took her one breath. "You are on the absence list. Sixty-one times this term. In Spell Grammar alone."
+It took her one breath to find him in her head. "You are on the absence list. Sixty-one times this term. In Spell Grammar alone."
 
 "I have a paper."
 
@@ -84,35 +82,27 @@ She checked the list in her head. It took her one breath. "You are on the absenc
 
 "What is the illness?"
 
-"Sleep," said Eden. "I cannot do it anywhere else."
+"Sleep," Eden said. "I cannot do it anywhere else."
 
-That was true. He said it the way he said the time. Lysette looked at him. The trowel came down a little.
+That was true, and he said it the way he said the time. The trowel came down a little.
 
 "That is not written on the paper."
 
 "It is a short paper."
 
-She made a small sound that was nearly a laugh. Then she stopped it, and her face went hard again. Her eyes were still wet.
+She made a small sound that was nearly a laugh, then stopped it, and her face went hard again. She was embarrassed, Eden saw, and angry about being embarrassed. He decided not to look at her wet face. People who are crying hate to be looked at more than they hate to be seen.
 
-"How long have you been coming up here?"
-
-"Since my first year. Four years now."
-
-"I water this garden. Every morning at six, for three years." She said it like a charge in court. "I have never seen anyone up here."
+"I water this garden every morning at six," she said. "For three years. I have never seen anyone up here."
 
 "I come at nine."
 
-"At nine I am in class." She stopped. A small red mark came up on each cheek. "I am always in class."
+"At nine I am in class." A red mark came up on each cheek. "I am always in class."
 
-"Not today," said Eden.
+"Not today," Eden said.
 
 "No." She looked at the empty watering can by the wall. "Not today."
 
-Eden said nothing more. He had learned that this was the best thing to say.
-
-Lysette put the trowel in the pocket of her coat. She did it carefully, as if it could still go off by itself. Then she crossed her arms and lifted her chin.
-
-"I was not crying."
+She put the trowel in her coat pocket carefully, as if it could still go off by itself. Then she crossed her arms. "I was not crying."
 
 "Your face is wet."
 
@@ -120,55 +110,45 @@ Lysette put the trowel in the pocket of her coat. She did it carefully, as if it
 
 "It is November."
 
-"There is pollen in November." Her chin went higher. "On the apple tree."
+"There is pollen in November. On the apple tree."
 
-Eden looked at the apple tree. It was about as tall as a door and had four brown leaves.
+Eden looked at the apple tree. It had four brown leaves.
 
-"Some trees are late," said Lysette.
+"Some trees are late," Lysette said.
 
-"Yes," said Eden.
+"Yes," Eden said, because arguing with her would take longer than agreeing.
 
-He held out the handkerchief again. This time she took it. She pressed it to one eye, then the other, fast, as if someone might be counting. Then she looked down at the corner in her hand. Her fingers stopped.
-
-The silver feather was small, about as long as a thumb. The thread caught the sun.
-
-She did not let go of it.
+He held out the handkerchief again. This time she took it and pressed it to one eye, then the other, fast. Then she looked down at the corner in her hand, and her fingers stopped on the silver feather.
 
 "Where did you get this?"
 
-"It was my mother's."
+"It was my mother's. She made it."
 
-"It is very fine work." Her voice had changed. It was low and careful. "I have not seen a stitch like this."
-
-"She made it."
-
-Lysette folded the cloth into a neat square with the feather on top. She did it slowly, like someone who needed her hands to be busy. "I will wash it."
+"It is very fine work." Her voice had changed. It was low and careful now. She folded the cloth into a neat square with the feather on top. "I will wash it."
 
 "You do not have to."
 
-"It is wet. I will wash it." It was not a request. She put it in her coat, over her heart, and buttoned the pocket.
+"It is wet. I will wash it." It was not a request. She buttoned it into the pocket over her heart.
 
-For a while neither of them spoke. A bell rang in the yard, five floors down, and a hundred feet began to move on the stones. Class was ending. A door banged, and someone shouted a name, and far below a girl laughed. None of it came up past the apple tree.
+Eden let it go. He did not like letting it go. It was one of three things he owned that had been his mother's, and his mother had been dead for ten years. But a girl who washed things before she gave them back was a girl who would give them back.
 
-The train on the veinline crossed the river bridge, a long thin line in the sun. Eden noticed that his chest was loose and his hands were warm. He noticed it the way he would notice a change in the weather.
+* * *
 
-Lysette sat down on the wall again. She sat a long way from him now, with her hands in her lap.
+A bell rang in the yard below and a hundred feet began to move on the stones. Class was ending. None of the noise came up past the apple tree.
+
+Lysette sat on the wall again, a long way from him now.
 
 "Rowan asked Clara to the Lantern Ball this morning," she said. She said it to the herb bed, not to him.
 
-"The tall one with the sun-browned face and the messy hair who is always hungry."
+Eden knew Rowan by sight: the tall boy with the sun-browned face who was always hungry and always kind. He knew Clara too, the healer girl with the warm laugh, though only by sight. And he knew, from the way Lysette said Rowan's name, why she was on a roof at ten in the morning instead of in class.
 
-"That is Rowan. Yes." She looked at the herb bed. "He thanked me at breakfast. Twice. He said I was the best friend a person could have."
+"He thanked me at breakfast," she said. "Twice. He said I was the best friend a person could have."
 
-Her voice went down on the word friend, the way a dial drops when the power goes. Eden filed it.
+Her voice dropped on the word friend, the way a lamp dims when the power goes. Eden filed that away and did not say anything about it.
 
-"The dance is in six weeks," she went on. "Every pair floats a paper lantern on the lake. It is a custom."
+"The dance is in six weeks," she went on. "Every pair floats a paper lantern on the lake. It is a custom. Rowan cannot fold, so I folded his lantern for him. All week. Sixty-four folds. I numbered every one."
 
-"Why a paper lantern?"
-
-"Because it is hard to make and easy to ruin. That is the point." She took a black notebook from her coat and held it without opening it. "Rowan cannot fold. I folded his lantern. All week, after class. Sixty-four folds. I numbered every one on the paper so he could not get it wrong."
-
-Eden thought about this. It was a lot of numbers.
+That was a lot of numbers. Eden thought about what to say to a girl who had folded a lantern for a boy to give to someone else. Most answers would be wrong. He found the only question he actually wanted to know.
 
 "Did it light?" he asked.
 
@@ -176,9 +156,9 @@ Lysette blinked. "What?"
 
 "The lantern. Did it light?"
 
-It was not the question she had expected. She opened her mouth to say something sharp, and nothing sharp came. Her shoulders dropped.
+She opened her mouth to say something sharp, and nothing sharp came. Her shoulders dropped.
 
-"For nine seconds," she said. "I counted. It lifted off his hand, and Clara went quiet, and then the left edge caught. He dropped it in the fountain."
+"For nine seconds. I counted. It lifted off his hand, and Clara went quiet, and then the left edge caught. He dropped it in the fountain."
 
 "Nine seconds is good."
 
@@ -186,70 +166,54 @@ It was not the question she had expected. She opened her mouth to say something 
 
 "Nobody else counts that high."
 
-"I do." She said it very softly. "That is the problem with me."
+"I do," she said softly. "That is the problem with me."
 
-Eden did not answer. He did not know the right line, and he knew he did not know it. He picked a blade of grass and turned it in his fingers.
+"What did Clara say?"
 
-"What did Clara say?" he asked.
+"She laughed so hard she cried. Then she said yes. It was a very good yes." She gave a small, wet breath. "I watched from behind a pillar."
 
-"She laughed so hard she cried. Then she said yes." Lysette gave a small, wet breath. "It was a good yes. It was a very good yes. I stood behind a pillar and watched it."
+"Then the lantern worked," Eden said. "It burned for nine seconds and she said yes. That sounds like it worked."
 
-"Then the lantern worked."
-
-"It burned."
-
-"It worked for nine seconds, and she said yes. It sounds like it worked."
-
-Lysette turned her head and looked at him for the first time without anger. It lasted a moment. She looked like a person who had been given the right change after a long wait.
+Lysette turned her head and looked at him properly for the first time, without anger. She looked like a person who had been handed the right change after a long wait.
 
 "You are a very strange person," she said.
 
 "I have been told."
 
-She opened the black notebook on her knee. She took a pencil from the spine. The first line she wrote was the date, and she wrote it in full, with every word.
+* * *
 
-"Monday, the second of November, the one hundred and twelfth year of the Pale Reckoning," she said, as she wrote.
+She took a black notebook from her coat and opened it on her knee. The first thing she wrote was the date, in full.
+
+"Monday, the second of November, the one hundred and twelfth year of the Pale Reckoning," she said as she wrote.
 
 "You write the whole year."
 
 "A report without a date is only a story."
 
-That was the way they counted. The Pale was the gray, dead land that had reached their country one hundred and twelve years ago, and every year since was counted from that day.
-
-Lysette wrote a second line. Eden watched the pencil move. She wrote slowly, and she pressed hard.
+That was how they counted years. The Pale was the gray, dead land that had reached their country one hundred and twelve years ago, and every year since was counted from that day.
 
 "Were you asleep?" she asked, without looking up.
 
 "Yes."
 
-She wrote it down. Then she read it back, under her breath, as a fact. "Asleep. Yes."
+She wrote it down and read it back under her breath as a fact. "Asleep. Yes."
 
 "That is the whole report?"
 
-"It is a short report." She did not smile, but the corner of her mouth moved. Then she closed the book and stood up. She brushed the grass from her skirt, and while she did it, something in her went back into its place. She was the vice-chair again. Her back was straight and her chin was level.
+"It is a short report." The corner of her mouth moved. Then she closed the book and stood up and brushed the grass from her skirt, and while she did it, something in her went back into its place. She was the vice-chair again.
 
 "I was not here this morning," she said.
 
 "I was asleep."
 
-"You do not know I was here."
-
-"I was asleep," Eden said again.
-
-"Good." She looked at the broken telescope, the apple tree and the green grass, as if she was counting them. Then she looked at him. "Next point. The sign on the door."
-
-"Yes."
-
-"You have broken it sixty-one times."
+"Good." She looked at the telescope, the apple tree and the green grass, as if she were counting them. Then she looked at him. "Next point. The sign on the door. You have broken it sixty-one times."
 
 "Sixty-two, with today."
 
-"I will not write it down." She went to the roof door and put her hand on the handle. The black sign hung over her head. "But the headmistress's paper covers the roof. It does not cover Spell Grammar."
-
-"It does. It says exemption."
-
-"It says medical. A person who sleeps in a garden for six hours is in excellent health." She opened the door. The stairs behind her were cool and dark. "Spell Grammar is at nine. Third row, by the window. I will keep the seat."
+"I will not write it down." She went to the roof door and opened it. The stairs behind her were cool and dark. "But your paper does not cover Spell Grammar. A person who sleeps in a garden for six hours is in excellent health. Spell Grammar is at nine. Third row, by the window. I will keep the seat."
 
 "I do not need the seat."
 
-"Tomorrow you attend class. I will see to it personally."
+So much for being invisible, Eden thought. One morning, and the most careful girl in the school had his name, his face and his mother's handkerchief.
+
+"Tomorrow you attend class," Lysette said. "I will see to it personally."

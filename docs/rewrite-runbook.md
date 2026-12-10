@@ -15,6 +15,11 @@ For an owner order to rewrite written chapters. Without that order no written ch
 4. `python3 tools/gate.py N`. It runs the strict check, the rewrite guard, cast and N13, rhythm and duplicates, calendar, world, language, AI tells, reveal guard and validate, all at full strength on this chapter. Any failure rolls the chapter back; fix the text, not the rule.
 5. `python3 tools/bk.py N SUMMARY STATE` records the chapter and commits (it calls `save.py`, which runs `tools/ci.py` first). Then `python3 tools/rewrite_queue.py --write`.
 
+## Reader-first rewrites (owner order 2026-12-10)
+- A novel under a rewrite plan keeps it in its `process/records/rewrite-plan.md`: outline lines of each batch are repaired first, then the chapters are rewritten in order.
+- Record a rewrite with `python3 tools/bk.py N SUMMARY_FILE --keep-state`: the summary block is replaced, `process/records/state.md` (the snapshot of the newest chapter) is left alone.
+- `python3 tools/reader_check.py N` measures voice, glue, silence lines, paperwork and machines against bands taken from the owner's reference novels (WARN only); fix the text by hand.
+
 ## Rules that save time
 - Quoted dialogue of the old chapter may change in a rewrite; the gate runs the rewrite guard in rewrite mode. Debts planted in the chapter, the outline payoff and the hook must still be carried (the card lists them).
 - A name the glossary lacks is an ERROR in a new chapter: register it in `input/bible/glossary.md` (`- Name | home file | meaning`) or correct the spelling. A wrong name, title, weapon or eye colour is an ERROR: the list is `input/rules/text-guard.json` and the bible wins.

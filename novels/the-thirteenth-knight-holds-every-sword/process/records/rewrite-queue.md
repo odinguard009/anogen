@@ -6,6 +6,74 @@ After each rewritten chapter: `python3 tools/gate.py N`, `bk.py`, then `python3 
 
 | Chapter | Tier | Score | Findings |
 |---|---|---|---|
+| 1 | C | 3 | hook x1 |
+| 2 | C | 3 | hook x1 |
+| 3 | C | 3 | hook x1 |
+| 4 | C | 3 | hook x1 |
+| 6 | C | 1 | floor x1 |
+| 7 | C | 1 | floor x1 |
+| 8 | C | 1 | floor x1 |
+| 9 | C | 1 | floor x1 |
+| 10 | C | 1 | floor x1 |
+| 12 | B | 4 | floor x1, hook x1 |
+| 13 | C | 3 | hook x1 |
+| 14 | C | 1 | floor x1 |
+| 15 | B | 4 | floor x1, hook x1 |
+| 17 | C | 1 | floor x1 |
+| 18 | C | 1 | floor x1 |
+| 19 | C | 1 | floor x1 |
+| 21 | C | 1 | floor x1 |
+| 23 | C | 1 | floor x1 |
+| 26 | C | 1 | floor x1 |
+| 27 | C | 1 | floor x1 |
+| 28 | C | 1 | floor x1 |
+| 29 | C | 1 | floor x1 |
+| 30 | C | 1 | floor x1 |
+| 33 | B | 4 | floor x1, hook x1 |
+| 34 | C | 3 | hook x1 |
+| 35 | C | 1 | floor x1 |
+| 37 | B | 4 | floor x1, hook x1 |
+| 38 | C | 1 | floor x1 |
+| 39 | C | 1 | floor x1 |
+| 40 | C | 3 | hook x1 |
+| 42 | C | 1 | floor x1 |
+| 43 | C | 1 | floor x1 |
+| 44 | C | 1 | floor x1 |
+| 46 | C | 1 | floor x1 |
+| 47 | C | 1 | floor x1 |
+| 49 | C | 3 | hook x1 |
+| 50 | C | 1 | floor x1 |
+| 51 | C | 1 | floor x1 |
+| 52 | C | 1 | floor x1 |
+| 53 | C | 1 | floor x1 |
+| 54 | C | 1 | floor x1 |
+| 57 | C | 1 | floor x1 |
+| 58 | C | 1 | floor x1 |
+| 59 | C | 1 | floor x1 |
+| 62 | B | 4 | floor x1, hook x1 |
+| 64 | C | 1 | floor x1 |
+| 65 | C | 3 | hook x1 |
+| 66 | C | 1 | floor x1 |
+| 67 | C | 1 | floor x1 |
+| 68 | C | 1 | floor x1 |
+| 69 | C | 1 | floor x1 |
+| 72 | C | 1 | floor x1 |
+| 74 | C | 1 | floor x1 |
+| 79 | C | 3 | hook x1 |
+| 80 | C | 1 | floor x1 |
+| 81 | C | 1 | floor x1 |
+| 82 | C | 3 | hook x1 |
+| 83 | C | 1 | floor x1 |
+| 84 | C | 1 | floor x1 |
+| 85 | C | 1 | floor x1 |
+| 86 | C | 1 | floor x1 |
+| 90 | C | 1 | floor x1 |
+| 91 | C | 1 | floor x1 |
+| 92 | C | 1 | floor x1 |
+| 93 | C | 1 | floor x1 |
+| 94 | B | 4 | floor x1, hook x1 |
+| 95 | C | 1 | floor x1 |
+| 96 | C | 1 | floor x1 |
 
-Totals: A 0, B 0, C 0, clean 0.
+Totals: A 0, B 6, C 62, clean 28.
 Details per chapter: `python3 tools/cast_check.py N-N --enforce --all`, `rhythm_check.py N-N --enforce --all`, `calendar_check.py N-N --enforce --all`.

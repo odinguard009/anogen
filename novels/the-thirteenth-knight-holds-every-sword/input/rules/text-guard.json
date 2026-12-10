@@ -199,6 +199,7 @@
   }
  },
  "canon_fix": [
+    {"wrong": "Lysette Ward", "right": "Lysette Hollen", "why": "canon surname (found in ch 94, 2026-12-10)"},
   {
    "wrong": "Seraphine Verne",
    "right": "Seraphine Aurenmark",

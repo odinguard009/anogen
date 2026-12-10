@@ -4,7 +4,7 @@ Kind: RECORD | Owns: one block per written chapter with tags (written by bk.py) 
 One `## Ch N - Title` block per chapter, replaced by tools/bk.py.
 
 ## Ch 1 - Roof Garden
-Mon 2 Nov, a little after nine, the roof of the Old Observatory. Eden has slept behind the roof sign for sixty-one mornings. A war dream (gray field, rust sky, banners) breaks when a girl is crying nearby. Lysette Hollen has been crying over Rowan's paper lantern (he asked Clara to the Lantern Ball). Eden gives her his mother's handkerchief with the silver feather. He asks "Did it light?" She counts his absences and sets the sign to rights: "Tomorrow you attend class. I will see to it personally."
+Mon 2 Nov, a little before ten, the roof garden of the old observatory tower. Eden (Reader-first rewrite: his thoughts on the page; the reader learns he works nights for the king as the Thirteenth Vigil and that his real father is a duke, which nobody at school knows) sleeps behind the closed-roof sign. A war dream (gray field, rust sky, banners) breaks when a girl is crying nearby. Lysette Hollen has been crying over Rowan's paper lantern (he asked Clara to the Lantern Ball). Eden chooses to show himself and holds out his mother's handkerchief with the silver feather. He asks "Did it light?" She writes his answer down as a fact and keeps the handkerchief to wash it: "Tomorrow you attend class. I will see to it personally."
 hook: threat | open: the dream; why the roof garden stays green; the handkerchief | debts: the handkerchief with the silver feather, kept by Lysette | knows: Lysette knows Eden is a roof sleeper who misses class | first-use: none (no power used)
 
 ## Ch 2 - Six Words

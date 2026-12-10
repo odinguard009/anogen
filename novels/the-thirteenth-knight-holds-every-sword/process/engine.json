@@ -46,8 +46,8 @@
     "stop_reason": "HOLD by owner order 2026-12-10 (readability fix first)"
   },
   "hold": {
-    "active": true,
-    "reason": "Owner order 2026-12-10: stop new chapters after ch 96. Readability study (input/proposals.md P13-P24): voice, rhythm and paperwork plot must be fixed and a pilot chapter approved before writing continues."
+    "active": false,
+    "reason": ""
   },
   "quality_gate": {
     "strict": true,

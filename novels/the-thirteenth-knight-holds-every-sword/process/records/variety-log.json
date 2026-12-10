@@ -401,5 +401,18 @@
       "pacing_shape": "mosaic of short scenes",
       "hook_type": "quiet line that changes the stakes"
     }
+  },
+  {
+    "chapter": 82,
+    "picks": {
+      "opening_type": "a document, notice or letter",
+      "scene_shape": "cold open in action",
+      "tension_type": "physical danger",
+      "emotional_tone": "fierce resolve",
+      "comic_device": "a joke that lands on someone other than the main characters",
+      "conflict_type": "battle of wits",
+      "pacing_shape": "flat surface, tension underneath",
+      "hook_type": "unexpected arrival"
+    }
   }
 ]

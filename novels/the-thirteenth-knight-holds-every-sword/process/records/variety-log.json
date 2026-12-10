@@ -414,5 +414,18 @@
       "pacing_shape": "flat surface, tension underneath",
       "hook_type": "unexpected arrival"
     }
+  },
+  {
+    "chapter": 83,
+    "picks": {
+      "opening_type": "a direct question or order",
+      "scene_shape": "escape or pursuit",
+      "tension_type": "promise at risk",
+      "emotional_tone": "fear held in check",
+      "comic_device": "a running gag, lightly touched",
+      "conflict_type": "hunt against a creature",
+      "pacing_shape": "steady climb ending on a drop",
+      "hook_type": "an action shown with no explanation"
+    }
   }
 ]

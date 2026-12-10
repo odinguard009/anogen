@@ -60,9 +60,8 @@ Fri 20 Nov. Rowan carries Tomas up the steps and calls it a rescue; Tomas faints
 hook: threat | open: the third leave box signed blank; Thornmere; the north-road truck; the lost-property scarf | debts: Piers Lund (ch 17, 18); the black card; Ione's identification of the gray-coat man (not Strent) | knows: Strent knows Ione saw him; Lysette and Eden share the Thornmere word | first-use: none
 
 ## Ch 15 - South Road
-
-Tue 24 Nov PR 112. On the south road Eden and Lysette find loose Veil gray dust on the lantern wire and the lantern register shows Piers Lund's lamp marked out. Lysette keeps the register. At the road inn the landlord rambles about bad bread, goes blank mid-complaint, says "I promised someone," then refuses to name who and retreats. Eden writes the south-road line in his own hand. On Mon 30 Nov the police truck is found empty at the south gate with a copied seal and empty lamp box; the trail goes cold.
-hook: threat | open: Piers Lund moved south after lamp-out on 16-17 Nov in police truck with copied seal; landlord promised someone; truck found empty 30 Nov | debts: Piers still missing; who landlord promised unknown | knows: Eden/Lysette know road/gate/copied-seal evidence | first-use: none
+Tue 24 Nov. The dream: the Landlord complains about stale bread; when Eden asks about the third student he goes quiet: "I promised someone." At the boathouse Lysette and Eden find gray wick-powder on the boards in a line from the test post to the boat-store and out the far side toward the south road. The lantern for Piers Lund (lantern three) never lit on Monday; no one checked. The test wire twitches and the lantern dips; Rowan is told not to touch the crank. That evening Vesk meets Eden at the boathouse wall (Ysolde's escort rule): a heavy truck went through the old poplar gate on Monday; the south gate was opened by a copied Crown seal. The water country road and one bridge. Ysolde will not send them until she has a warrant and three men.
+hook: question | open: who promised whom; the copied seal at the south gate; the water-country bridge | debts: Piers Lund; the Landlord's promise | knows: Lysette and Eden have the gray-line finding; Vesk knows about the Landlord name (from Eden's dream) | first-use: none
 
 ## Ch 16 - Chalk Line
 

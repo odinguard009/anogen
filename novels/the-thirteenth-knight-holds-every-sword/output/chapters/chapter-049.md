@@ -1,317 +1,150 @@
-# Chapter 49: White Light
+# Chapter 49: Seam Cut
 
-The snow line held because no one knew what else to do.
+The squad lay in the snow at the top of the rise and watched the knife.
 
-Eden lay behind a fallen truck frame at the edge of the yard with the squad spread out around him. The burning camp was ahead. Harrow stood in the firelight with the conscript boy locked against his chest and a knife under the boy's throat.
+It was a short, ugly blade, with a bone handle wrapped in wire, and Harrow held it against the throat of the conscript boy as easily as a man holds a loaf. The boy was crying without a sound. His eyes were fixed on the edge of the blade, and the blade was very close, and the snow under his boots was turning gray.
 
-Snow blew across the yard and melted before it touched the blood.
+Ten steps. That was all that stood between the squad and the boy. Ten steps of trampled ice and burnt slush, with the crack in the ground behind Harrow and the dark beyond it.
 
-"Back!" Harrow shouted at the circle. "One more step and I open him!"
+"Back!" Harrow shouted at the circle. "One more step and I open him!" The circle of cadets and soldiers at the edge of the lane stopped where it stood.
 
-He dragged the boy backward over the churned ground. The boy's heels left two broken lines in the snow.
+Nobody took the step.
 
-Behind Harrow, the Mawgate tunnel break still smoked. Husks moved at the edge of the firelight, held back by the dark figures and the thin line of soldiers.
-
-The soldiers held. The cadets held. No one moved.
-
-A gust of wind pushed smoke over the line. Eden blinked it out of his eyes and kept watching the knife.
-
-His ribs still hurt from the yard. He kept the pain in its place and did not let it climb into his hands.
-
-Lysette crouched beside Eden with her hands clenched around the Witness charm under her coat. Her eyes were fixed on Harrow's knife.
-
-Every muscle in her face looked tight enough to snap.
+Eden lay on his stomach beside Felix, with the sword **[Inead]** across his arms and the shield, **[Sunward]**, pushed forward into the snow. Felix had **[Nera]** at his shoulder. Rowan lay on Eden's other side, with his light dimmed to a thin pale glow, too faint to be seen from further than the rise. Lysette was three bodies back, on her knees in the snow with her register open on her lap.
 
 "I can replay it," she whispered. "If he moves, I can catch where he came from."
 
 "Not yet," Eden said.
 
-Felix lay on Eden's other side, **[Nera]** braced on a broken stone. His breath was slow, but his finger was tight on the guard.
+"I can take the arm," Felix said. He did not lift his head. "The swollen one. One shot, right through the seam. It would fold like a paper bag."
 
-"I can take the arm," Felix said.
+"And hit the boy," said Eden.
 
-"And hit the boy," Eden said.
+Felix's jaw tightened. "Then give me a better angle," he said.
 
-Felix shifted a finger off the trigger and back again. He hated that the answer was right.
+"There isn't one," said Eden.
 
-"Then give me a better angle," he said.
+* * *
 
-"There isn't one," Eden said.
+Harrow was walking now. He had stopped shouting for the moment and was only breathing, hard and wet, through his teeth. He paced in front of the crack with the boy held out before him like a shield, and his burnt coat swung round his legs, and his swollen arm hung at his side with the fingers still curled. The seams had split further. Gray fluid had soaked through the sleeve and dripped steadily into the snow.
 
-Rowan was farther down the line with **[Sunward]** up, teeth clenched, shaking from cold and strain. A medic had wrapped his cut arm in rough cloth, but blood had already darkened it.
+The snow had begun to fall harder now, big slow flakes that clung to the burnt coats and the cadets' hair and the rim of Eden's shield. Eden wiped his face and felt the cold settle in the cut on his lip. Behind him, the cadets had gone very quiet. Somewhere in the line a boy was counting under his breath, and another was praying.
 
-He still held the shield like he meant to use it.
+Rowan turned from the boy and threw his light out across the snow. It struck the nearest burnt-coat men and knocked them down in a line, and he grabbed a cadet's arm and pulled him up out of the slush before the next wave could reach them.
 
-Blood dripped from his knuckles onto the snow and vanished in the white.
+"Where is he?" Harrow shouted. "The quiet one! The one who keeps showing up where he shouldn't!"
 
-He looked at Eden once, asking without words.
+Nobody answered him.
 
-Eden gave him the smallest shake of his head.
+Harrow shook the boy by the collar, not gently. "Call him! Go on! Maybe he hears you!"
 
-They could not rush this.
+The boy whimpered.
 
-If Rowan rushed, Harrow would cut the boy. If Felix fired, the angle could kill them both. If Lysette stepped out, she would be seen.
+Harrow lifted his head and bellowed, and his voice cracked off the walls of the stores and rolled back across the snow. "Desmond Mercer Harrow!" he shouted, as if he were giving his name to a crowd that had come to kill him. "Desmond Mercer Harrow is waiting for you!"
 
-Harrow laughed into the smoke.
+"Please stop!" a hostage called from the back of the line. It was a woman's voice, high and frightened.
 
-He sounded tired under the noise. The gray had eaten half his neck now, and every breath looked like work.
+"Leave him alone," somebody else cried. "He is only a boy!"
 
-"Where is he?" Harrow shouted. "The quiet one. The one who keeps showing up where he shouldn't!"
+Harrow grinned wider. The grin went all the way up into his eyes, and his eyes were hard gray stones. "I know you're there!" he roared. "Come out, hero! Come out and save him!"
 
-He turned in a slow circle, dragging the boy with him, looking for a hero in the dark.
+Nothing in the air answered him. The smoke drifted, and the snow fell in slow white flakes, and the gray shapes at the far end of the lane stood very still.
 
-The conscript boy whimpered.
 
-He could not have been older than Eden. Maybe younger. His hands were open at his sides, fingers spread, as if stillness might save him.
 
-Harrow shook him. "Call him! Go on! Maybe he hears you!"
-
-He cupped his free hand to his mouth.
-
-"Desmond Mercer Harrow!" he bellowed, shouting his own full name like a challenge.
-
-A hostage behind the line shouted back, "Please stop!"
-
-"Leave him alone," someone in the line cried.
-
-Harrow grinned wider. "I know you're there!" he roared. "Come out, hero! Come out and save him!"
-
-Nothing answered.
-
-No shout. No blade from the dark. No miracle from the sky.
-
-Only fire and snow.
-
-The waiting hurt worse than running.
-
-Eden watched Harrow's shoulders. Watched the knife hand. Watched the gray arm twitch and swell again.
-
-He counted the distance in steps. Ten from the truck frame. Eight from the trench mouth. Too far to cross before the knife moved.
-
-Harrow's grin twitched. The joke had missed him.
-
+Rowan came down the slope at a run, dragging the medical stretcher one-handed, and he dropped it in the snow beside the conscript boy with a thump. He struck the snow with his knee, and the stretcher skidded half a length. He knelt, pressed the boy's collar flat, and held a folded cloth against the thin red line on his throat. He did not say anything clever. He only held on, and the boy stopped crying by degrees.
 "Coward!" he spat.
 
-He looked around the yard again, wild now. The gray had climbed to the corner of his mouth. He was running out of time and he knew it.
+* * *
 
-He pressed the knife harder. The boy cried out.
+Eden stood up.
 
-A thin line of blood appeared on his neck. The boy made a small sound and stopped himself.
-
-Eden moved.
-
-He did not stand up. He did not call his name. He slid back from the truck frame, down into the broken trench behind the line where the smoke was thickest.
+He did it slowly, so the movement would not look like a charge. He set the lance down in the snow beside him. He pulled off his left glove with his teeth and dropped it. The cold bit at once into the open skin of his hand, sharp and clean.
 
 "Stay," he told Lysette.
 
-"What are you doing?"
+She looked up at him, and her face was white. "What are you doing?"
 
-"Staying close."
+"Staying close." Eden said it without turning round.
 
-It was not an answer. It was all he could give her.
+He walked forward. One step. Two. The snow crunched under his boots. Harrow's head turned slowly, and the grin came back, wide and delighted.
 
-Lysette grabbed his sleeve once before he dropped into the trench. Her fingers let go fast, as if she had not meant to do it.
+"There you are," said Harrow softly. "I thought you would be prettier."
 
-He went low through the trench, past ash and broken rope, until the line of soldiers was between him and Harrow. His shoulder brushed ice. His boots slid once in gray slush and he caught himself with one hand.
+Eden kept walking. Five steps. Six.
 
-A Husk crawled out of the broken trench wall to his right. Eden grabbed its hair, drove its face into the frozen dirt, and held it down until it stopped clawing. He smashed its head once more against the ice for silence. He did not draw light. He did not make noise.
+The light came up under his bare hand.
 
-Another shape moved ahead, a wounded Ashen Crown terrorist dragging a rifle. Eden rose just enough to strike the rifle aside with his forearm, hook the man's ankle, and pull him down into the trench. The man hit the mud hard. Eden drove a knee into his back, ripped the rifle away, and threw it into the dark. He left the man there and kept moving.
+It was not bright. It was a thin silver seam, no wider than a hair, running along the back of his fingers and up the inside of his wrist. He could feel it cold against the skin. He could see it, faintly, in the snow at his feet, where its edges threw a thread of shadow across the white.
 
-A second Husk lunged from a pile of broken sacks. Eden caught it by the throat, shoved it against the trench wall, and stabbed his knife hand into the soft seam under its jaw. He lowered the body quietly and crawled over it.
+"Who is that?" Harrow barked, and his grin slipped.
 
-A third came crawling over the dead one. Eden kicked it in the face, grabbed its shoulder, and slammed it down into the mud. He drove his fist into its neck, hauled it aside, and kept crawling. Another hand reached from the dark. He caught the wrist, twisted hard, and broke it before the claws found his coat. He shoved the body back hard into the trench and crawled on fast, low.
+"Let him go," said Eden, quite calmly.
 
-Dark figures held the lane there, black-armored shapes in the smoke. No one looked at them long enough to understand them.
+Harrow laughed. The knife moved, a fraction, toward the boy's throat.
 
-Vesk's lantern-eyed helm turned once toward Eden. No words. Just a nod.
+Eden did not look at the knife. He looked at the seam in the air, the thin silver line that ran from his hand to the swollen gray arm, and he thought of the old shield in the dream and the crack that had been mended with bright metal. He thought of the Landlord's voice saying *a shield is not for hiding*.
 
-That was enough. The dark figures would hold the lane.
+He drew his hand back and cut.
 
-A Husk rushed them from the left. One dark figure cut it down without turning its head. Another kicked the body into the smoke.
+It was not a sword stroke. It was a tug, and a turn, the flat of his hand moving through the air as though it were pulling a cloth across a table. The silver seam came with it. It ran along the line of the swollen arm, from the shoulder to the wrist, and for one heartbeat the arm was lit from inside like a lamp with a crack in its glass.
 
-Two more Husks scrambled over the trench edge. Vesk stepped in, caught the first by the neck, and slammed it into the frozen ground. The second swung wild claws. Vesk ducked under the arm, drove a black blade through its chest, and shoved it back into the break.
+Then the arm came apart along the seam.
 
-A third Husk leaped at Eden's back. He spun, caught its arm, twisted it, and snapped it over his knee. He hooked its ankle, kicked it flat, and stamped on its neck. He drove the Husk down face-first, punched the back of its skull, and ran on before the body settled.
+It did not fall. It opened, neatly, like a book being folded shut. The gray flesh peeled back in two halves. The wet inside was pale and dull. The knife flew out of Harrow's fingers in a spray of gray and clattered across the ice.
 
-The soldiers stepped back as the dark figures pressed forward.
+"**[Seam Cut]**," Eden said softly, to nobody. He had not known the name until he said it.
 
-One soldier started to ask a question and stopped when a black blade tapped the ground beside his boot.
+* * *
 
-The lane opened.
+Two burnt-coat men came out of the smoke behind Harrow, shouting, with knives in their fists. Eden turned and struck the first across the forearm with the sword. The knife went spinning. He pushed the second back with the shield, kicked his shin, and watched him stumble into the ice. Felix shot the third one in the thigh, and it dropped.
 
-Eden rose behind the smoke.
+Harrow did not stay still. He came at Eden with the ruined arm swinging, and the gray fluid flew off it in a wet arc. Eden ducked, pivoted on his heel, and caught the blow on the shield. The shield rang. The sunburst flared across its face, and Harrow's good fist struck the rim and slid off it.
 
-The fire threw his shadow long across the snow.
+He lunged for the knife where it lay on the ice. His fingers closed on the bone handle. Eden stepped in, struck his wrist with the flat of the sword, and kicked the knife away across the snow. It spun, skidded, and stopped at the edge of the crack.
 
-Harrow's head snapped toward it.
+Harrow swung round with his good arm and caught Eden across the jaw. He had turned and pushed off the ice in one movement, and his fist was faster than it looked. The blow knocked him back two steps. He tasted blood. He spat, shook his head, and drove the shield forward into Harrow's chest. The man went down on one knee. Eden kicked the fallen knife one more span across the ice.
 
-Harrow saw the movement and turned his knife arm.
+On the rise, Felix fired.
 
-"Who is that?" he barked.
+The shot went past Eden's ear with a crack like a whip, and struck the knife's bone handle as it lay on the ice. The handle split. The blade skittered into the crack and was gone. Felix worked the bolt, quick and neat. He sighted again on the swollen arm, and pulled his shoulder tight, and did not fire.
 
-Eden pulled off his left glove.
+Harrow screamed.
 
-Cold hit the scarred knuckles at once.
-
-The scar across his knuckles showed pale in the firelight.
-
-He looked at Harrow.
-
-He did not raise his voice. He did not lift his blade. He let the look carry what he would not say.
-
-It was the same cold stillness he used when he wanted fear to stop moving.
-
-Harrow felt it. Eden saw that in the way his shoulders locked.
-
-For one breath the yard went quiet around it.
-
-Harrow's arm stopped.
-
-The knife shook once, then held.
-
-His gray arm lashed once in reflex, striking the air beside Eden's head. Eden ducked under it and stepped in closer.
-
-The knife hung under the boy's throat, close enough to cut, but it did not move.
-
-Harrow's eyes widened. His mouth opened, but the sound came late.
-
-The knife dipped a finger's width and stopped again. His whole arm trembled under the weight of that stillness.
-
-Eden saw the boy's throat move as he swallowed. One wrong twitch would end it. Eden kept his eyes on Harrow and did not let the stillness break.
-
-Harrow's gray arm jerked. Eden shifted his weight forward, ready to grab the wrist if it moved again. His bare hand stayed low at his side, fingers open, waiting. He could have lunged. He did not. He waited one more breath for the arm to lock again.
-
-Eden stepped in.
-
-He called **[Inead]** into his hand.
-
-The gray grip settled into his palm. The gold light made his bare knuckles shine.
-
-Gold light opened in the smoke, bright and thin. The blade of swarming motes hummed once, and every eye in the line turned toward it.
-
-The squad saw only white light.
-
-Rowan flinched and raised his shield. Lysette lifted an arm over her eyes. The soldiers nearest the break stumbled back from the glare. In that white wash, no one could see a face. No one could see a boy.
-
-Eden saw the seam.
-
-A thin line ran through Harrow's gray graft where flesh met the swollen mass, lit by the gold glow like a crack in bad metal.
-
-It was thin. It was enough.
-
-He moved.
-
-Not fast. Fast would have made the knife jump. He walked in, steady and close, counting Harrow's breath.
-
-He stepped over a dead Husk, pushed a fallen shield aside with his foot, and closed the last gap.
-
-**[Seam Cut]**.
-
-Inead followed the seam the light showed.
-
-The cut was quick and exact. No swing. No wasted motion.
-
-The gold blade went where the seam told it to go.
-
-Eden drove his shoulder into Harrow's chest as the blade passed through. He twisted, ripped Inead free, and pulled the boy out of the falling grip.
-
-The blade passed through the grafted shoulder in one clean stroke. Gray dust burst out. Harrow screamed and dropped the knife.
-
-The knife hit the snow point-first and fell over.
-
-Eden caught the conscript boy by the collar and pulled him clear.
-
-He shoved the boy behind him and put his own body between the boy and the falling arm.
-
-The gray arm hit the snow beside them and twitched once.
-
-Eden stomped the wrist flat, then kicked the knife farther across the ice. He drove his heel down again when the fingers spasmed, breaking them against the frozen ground. He crushed the twitching fingers under his boot.
-
-Eden kicked it away before it could reach the boy again.
-
-Harrow staggered back, clutching the place where his arm had been joined. The gray spread fast now, climbing his throat, crawling across his jaw.
-
-He looked at Eden through the light.
-
-For a second there was fear there, and under it something like relief.
+The boy dropped to his knees in the snow, gasping. His hands were raw where the knife had pressed. He kept touching his throat, as though he could not believe it was still there. Eden was already moving. He caught the boy by the collar and hauled him backward across the ice, one step, two. The knife's last spin ended on the far side of the crack, and the snow beneath it sank.
 
 "You..." Harrow choked.
 
-The rest broke apart.
+He stood swaying, staring at the open ruin of his arm. The fluid poured out of it. His face had gone gray to the lips.
 
-His knees gave. Eden kicked the fallen knife away, put a boot on his chest, and pinned him to the snow with the gray still climbing. He did not get up.
+Eden stepped back from the crack, turned round, and struck the next gray shape that crawled over the lip. He kicked at its face and pulled his foot back. He dodged its reaching claw, ducked under its arm, and drove the sword through its chest. It shuddered and slid back down into the dark. He pulled the blade free and turned to the next one, and the next, until the lip of the crack was clear.
 
-The boy crawled away on his hands and knees.
+Eden let go of the boy and pushed him toward the squad. "Go with the boy," he said, to Felix. "Now."
 
-A soldier reached him and dragged him the rest of the way.
+Felix was already up. He came down the slope at a run, with his rifle slung. He grabbed the conscript by the arm. He hauled him back toward the rise, and the boy scrambled after him on his hands and knees, sobbing.
 
-The boy kept looking back at the place where the white light had been.
+"What was that?" Rowan asked, sliding down beside Eden in the snow. He was staring at Eden's bare hand, and his face was pale.
 
-He did not see Eden. He saw only the afterimage burned into the smoke.
+Eden looked down. The seam had gone. His hand was only his hand, red with cold, with nothing on it but the faint white line of an old scar he had not known he had.
 
-For a moment no one spoke.
+"I don't know," he said.
 
-Then the line broke into noise. Soldiers rushed in. Someone dragged the boy back. Someone else shouted for water.
+Harrow was on his knees now, clutching the ruin of his arm. He looked up. His face had changed. The grin was gone, and the eyes were not gray stones any more. They were wet, and frightened, and very young.
 
-Rowan pushed through the line and reached Eden's side too late to help and too early to understand.
+"What did you do?" he whispered.
 
-"What was that?" Rowan asked.
-
-Eden shook his head.
-
-"Go with the boy," he said.
-
-Felix was still behind the stone.
-
-His rifle had not moved. His eyes had.
-
-He had seen the look. He had seen the glove. He had seen the light move like it knew where to go.
-
-He said nothing.
-
-He only lowered his rifle a little and let Eden disappear.
-
-Eden let the gold fade.
-
-He stepped back into the smoke before the soldiers could turn the light into a face.
-
-By the time the nearest soldier looked, there was only smoke and falling snow where he had stood.
-
-Lysette dropped to her knees in the snow.
-
-The snow soaked through her trousers at once. She did not seem to notice.
-
-She pressed the Witness charm to the ground where the white light had been brightest.
+Lysette had come up beside Eden without a sound. Her knees left two dark prints in the snow, and she did not seem to notice them. She was on her knees in the snow with her register open against her chest, and her pencil was moving very fast across the page. She did not look at Harrow. She looked at the place where the seam had cut the air.
 
 "Replay," she whispered.
 
-The charm answered.
+The page began to glow. A thin pale light ran out from under her fingers and across the snow, and the snow itself seemed to hold still for a breath, as if it had been asked a question and did not want to answer it. Flakes hung in the air, unmoving. The smoke stood up in a straight gray pillar, and did not drift.
 
-A pale image rose above the snow: fire, smoke, the line of soldiers, the flash of white.
+For one breath, nothing moved at all.
 
-The figures moved in broken pieces, like memory cut from glass. Lysette searched for the place where Eden had stood.
+Then the page went dark, and Lysette let out a long, shaking sigh, and pressed her hand to her head, and said nothing.
 
-Lysette leaned in, searching for the shape inside it.
+"Lysette?" said Eden.
 
-For one breath, the gray dust hanging in the replay stopped moving.
+"I saw it," she said quietly, with her eyes shut. "I saw where the light came from."
 
-It hung there, still as glass.
-
-Then the image flickered and broke.
-
-Lysette stared at the empty snow.
-
-Her hands were still shaking. She closed them around the charm and forced them to stop.
-
-Behind her, four soldiers dragged Harrow away in chains, and the camp kept burning.
-
-The hostage was alive. The night was not over.
-
-Eden turned back toward the yard and started walking. Snow fell into the smoke ahead of him. Somewhere in the camp, people were still shouting for the living and the dead.
-
-Eden pulled his glove back over his scarred hand and looked toward the burning yard. The Mawgate tunnel mouth was still open. The dead were still coming from the broken ground.
-
-But Harrow was down. The boy was breathing. That had to matter, even in a night like this.
-
-He kept walking and did not look back. The snow kept falling behind him. The yard behind him was still burning in the dark. He did not let himself slow down until the smoke swallowed him. Not even then, not for long.
+She opened her eyes, and looked up at him, and he saw in her face that she did not yet know what she had seen. But she had written it down.

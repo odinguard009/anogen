@@ -3,18 +3,18 @@
 For ANY AI (Claude, GPT, Gemini, DeepSeek, Haiku, small or large). Read this page first, then `input/style/style-pack.md` (the locked style source). If a file disagrees with the style pack, the style pack wins. The owner is not a coder; chat to him in his chat language (engine/owner.json), short. The story is written in the novel's story language (brief.md `story_language`); this guide is written for English, and for another language you apply the same craft principles in that language (the English word lists and checks do not apply).
 
 ## What the owner wants
-A story that is **very easy and fast to read** (A1-A2 English; B1 is already too hard), with the pace of a popular web novel: short paragraphs, clear reactions, no puzzles. Exciting plot, simple language.
+A story that is **very easy and fast to read** (A1-A2 English; B1 is already too hard), with the pace of a popular web novel: short paragraphs, clear reactions, no puzzles. Exciting plot, simple language. READER FIRST (owner order 2026-12-10): easy words are not enough; the reader always knows what the hero notices, wants and plans, can draw each scene after its first paragraph, and enjoys watching the hero's plan work while others misread it (the novel's style pack, sections 1, 2 and 2b).
 
 ## The 10 rules (full text: style-pack.md)
-1. Paragraphs: 1-2 sentences. One reaction = one paragraph.
-2. Sentences: mostly 6-12 words. Add very short ones (2-5 words) for impact. One longer sentence (up to 20 words) may explain one idea.
+1. Paragraphs: 1-2 sentences. One reaction = one paragraph. A short line carries a thought, a reaction, a reason or a turn, never silence; never stack four fragments.
+2. Sentences: mostly 8-12 words. Join a cause and its effect with but, so, because, then. Add very short ones (2-5 words) for impact. One longer sentence (up to 20 words) may explain one idea.
 3. NEVER cut a sentence in the middle. NEVER put a period inside a sentence. Never fix length by splitting with a script.
 4. Everyday words only. Explain a new word in the same sentence. No idioms.
-5. The narrator may add ONE short plain remark ("Nobody believed him."). No clever or poetic lines.
-6. Other people show feelings with clear body tells (mouth shut, hand on sword, a step back). If the novel's novel.md marks the protagonist as flat, never write what he feels; show what he does and what others see.
+5. The hero THINKS on the page in short plain lines (what he notices, wants, plans; a dry joke), and the narrator may add a plain remark whenever it helps. No clever or poetic lines.
+6. Other people show feelings with clear body tells (mouth shut, hand on sword, a step back). If the novel marks the protagonist as flat, he states facts, not feelings, but his thoughts and plans are on the page.
 7. Dialogue: one idea per line, casual, answers the line before it, no riddles. Every chapter has real dialogue.
-8. Open a scene with the situation in 1-2 sentences, then act. End a chapter on an action, an object or a line of dialogue.
-9. Named powers, weapons and jobs: **[Name]** in bold brackets, in narration and in speech. First use: 2-4 plain sentences of what the reader SEES.
+8. PICTURE FIRST: open a scene with one image the reader can draw (place + one everyday comparison + where people stand + the one object that matters), then act. One camera per scene; at most one machine with three named parts, one name each; one sentence after fast action says what happened and why. End a chapter on an action, an object or a line of dialogue.
+9. Named powers, weapons and jobs: **[Name]** in bold brackets, in narration and in speech. First use: 2-4 plain sentences of what the reader SEES. A power's rule is shown just before it saves the day, never as a trick explained afterwards.
 10. 2000-2500 words, no padding. No sex, no ecchi, no harem.
 11. Look and gear: every armor, weapon, power and technique shows its look once at first use in simple words. The novel's style pack lists its own gear rules.
 

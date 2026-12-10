@@ -761,3 +761,8 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 
 ## 2026-12-10 - HOLD after ch 96 (owner order)
 - Owner: "Ya, pasang HOLD". The running batch (target 200, started at ch 51) is stopped at ch 96 and HOLD is set. Reason: the readability study (input/proposals.md P13-P24) shows the voice, the rhythm and the paperwork-driven outline must be fixed, and a pilot chapter approved, before more chapters are written. Only the owner clears the HOLD.
+
+## 2026-12-10 - Readability repair: owner decisions D1-D7 (input/proposals.md)
+- Owner: "D1 A, D2 A, D3 A, D4 B, D5 A, D6 A, D7 A". D1 deadpan close third with Eden's thoughts on the page; D2 the reader is inside Eden's secret (characters are not; knowledge ledger and reveal guard unchanged); D3 witness scenes at scene breaks (they may fear "the unknown knight" or the Vigil legend, never learn it is Eden); D4 chapter length stays 2000-2500; D5 outline repair before the rewrite; D6 rewrite ch 1-96 after the pilot is approved, then ch 97-100; D7 rule diet.
+- Applied (step 2): style pack sections 1, 2, new 2b "Picture first", 3 and a model beat; writer-guide rules 1, 2, 5, 6, 8, 9; check_chapter battle mean 14 -> 16; engine style lock rehashed; writing standard section J "Reader first"; intro_check name cue relaxed; scene logic card fields Want, Map, Camera, Machine; new tool reader_check (WARN bands calibrated on the references); context pack budget 135000 -> 140000 (the style pack grew).
+- Order of work: the outline lines of the three pilot chapters are repaired first and the pilots (ch 5, 23, 94) are written; the full outline repair of arcs 1-4 follows the owner's approval of the pilot, so the rules can still change after his reading. HOLD stays on.

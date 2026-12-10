@@ -8,7 +8,8 @@ The writer fills a logic card per chapter in process/drafts/cards/ch-NNN-logic.m
 process/records/scene-logic-checklist.md, section A) BEFORE drafting. This tool checks that:
   1. the card exists (required from the chapter number `scene_logic_from` in input/rules/text-guard.json;
      an older chapter is checked only when it has a card),
-  2. every scene block has every required field filled (not empty, not "TBD"),
+  2. every scene block has every required field filled (not empty, not "TBD"); since 2026-12-10 (owner, D1-D7) the card also has
+     Want (what the hero wants in the scene), Map (the opening picture), Camera (whose eyes), Machine (the one device, max three parts, or 'none'),
   3. every "Present" and "Props" line says "because <reason>" AND "without: <what the scene loses if it is cut>"
      (rule 40, the subtraction test: a reason to be there is not a function; "without: nothing" is an ERROR),
   4. each present person and each prop named on the card appears in the chapter text, and a PROP appears at
@@ -22,7 +23,7 @@ from pathlib import Path
 
 from common import CHAPTERS, DRAFTS, RULES, load_json, read
 
-FIELDS = ("purpose", "why now", "location and time", "present", "props", "chain", "dialogue", "close", "terms", "risk")
+FIELDS = ("purpose", "want", "why now", "location and time", "map", "camera", "present", "props", "machine", "chain", "dialogue", "close", "terms", "risk")
 EMPTY = {"", "tbd", "todo", "?", "-", "n/a", "..."}
 
 

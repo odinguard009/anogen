@@ -130,7 +130,7 @@ Checked by a WARN-only tool and by reading; never filled by script (lesson of th
 ### 6. The plan
 Step 0 (DONE 2026-12-10): HOLD after ch 96; the batch is stopped.
 
-Step 1. OWNER DECISIONS (answer "D1 A" etc.)
+Step 1. OWNER DECISIONS: ANSWERED 2026-12-10: D1 A, D2 A, D3 A, D4 B (length stays 2000-2500), D5 A, D6 A, D7 A (process/decisions.md).
 - D1 VOICE. A (recommended): deadpan close third person with Eden's thoughts on the page (he notes facts, plans and dry jokes; emotions stay understated, canon "his feelings went flat" kept). B: first person like both references (strongest effect; every chapter and every "close third" rule changes).
 - D2 READER INSIDE THE SECRET. A (recommended): from ch 1 the reader knows, through Eden's thoughts, that he is the Thirteenth Vigil and the Argentine heir, and sees his plans; characters still do not (knowledge.md and reveal_guard unchanged). B: keep the reader outside until the reveals.
 - D3 WITNESS SCENES. A (recommended): short scenes from an enemy's, a bystander's or a friend's viewpoint, only at scene breaks, to show Eden's feats through their eyes; they may fear "the unknown knight" or the Vigil legend but never learn it is Eden. B: Eden's viewpoint only (as now, plus the existing interludes).

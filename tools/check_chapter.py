@@ -67,8 +67,8 @@ def battle_check(num, body):
     sl = [len(words(s)) for p in ap for s in sentences(p)]
     if sl:
         mean = sum(sl) / len(sl)
-        if mean > 14:
-            found.append(f"battle: action sentences average {mean:.1f} words (max 14): one action per short sentence")
+        if mean > 16:
+            found.append(f"battle: action sentences average {mean:.1f} words (max 16, owner order 2026-12-10): one action per sentence, joined to its cause")
         longs = sum(1 for x in sl if x >= 25)
         if longs > 2:
             found.append(f"battle: {longs} action sentences of 25+ words (max 2)")

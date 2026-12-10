@@ -351,7 +351,7 @@ def canon_tests():
     check("canon flags meta word and narration we, not speech", [f[0] for f in flags] == [1, 3, 5], str(flags))
     import scene_logic_check as slc
     nlc = chr(10)
-    good = nlc.join(["## Scene 1", "- Purpose: evidence", "- Why now: the lamp fell", "- Location and time: dock, dusk", "- Present:", "  - Eden at the crank because duty; without: nobody turns the crank", "- Props:", "  - wire because it carries the lanterns; without: no sag, no fall", "- Chain: sag -> jam -> crack -> fall", "- Dialogue: Eden orders a stop", "- Close: wire taut -> slack", "- Terms: none: no system word", "- Risk: none seen"])
+    good = nlc.join(["## Scene 1", "- Purpose: evidence", "- Want: Eden wants the lamp down safely", "- Why now: the lamp fell", "- Location and time: dock, dusk", "- Map: a line across the lake like a washing line", "- Camera: Eden", "- Present:", "  - Eden at the crank because duty; without: nobody turns the crank", "- Props:", "  - wire because it carries the lanterns; without: no sag, no fall", "- Machine: the lantern line (line, post, lamp)", "- Chain: sag -> jam -> crack -> fall", "- Dialogue: Eden orders a stop", "- Close: wire taut -> slack", "- Terms: none: no system word", "- Risk: none seen"])
     sc = slc.parse(good)
     check("scene card parses one scene with all fields", len(sc) == 1 and all(f in sc[0] for f in slc.FIELDS), str(sc[0].keys() if sc else sc))
     check("scene card 'because' is read from list items", slc.lead(sc[0]["present"][0]) == "Eden at the crank", str(sc[0]["present"]))
@@ -493,11 +493,26 @@ def novel_tests():
     shutil.rmtree(repo, ignore_errors=True)
 
 
+def reader_check_tests():
+    """reader_check.py: WARN bands for voice, glue, silence, paperwork and machines (owner order 2026-12-10)."""
+    import reader_check as rc
+    nl = chr(10) * 2
+    good = nl.join(["# Chapter 1: T", "Eden wanted the lamp down before it burned the boat, so he watched the post.",
+                    "The line shook because someone had cut it, but only halfway. Good. He could still save it.",
+                    '"Hold the post," he said.', "Felix held it, then grinned. Maybe this would work."])
+    m = rc.measure(good)
+    check("reader: a voiced, glued passage has thought words and glue", m["glue per 1000"] > 5 and m["narration words per thought"] < 120, str(m))
+    bad = nl.join(["# Chapter 1: T", "The wire shook.", "Not a ripple.", "He said nothing.", "The rope jumped.", "Nothing.", "The line held.", "The stamp was wet."])
+    w = " ".join(rc.warnings(rc.measure(bad)))
+    check("reader: silence lines and fragment stacks are flagged", "silence lines" in w and "tiny paragraphs" in w, w)
+    check("reader: one device named wire, rope and line is flagged", "two ways" in w, w)
+
+
 def write_logic_card(draft_dir, n):
     """A valid scene logic card for a test chapter (the gate requires one for new novels)."""
     cd = Path(draft_dir) / "cards"
     cd.mkdir(parents=True, exist_ok=True)
-    lines = ["## Scene 1", "- Purpose: plot", "- Why now: test trigger", "- Location and time: gate, noon", "- Present: none: test narrator only", "- Props: none: no props", "- Chain: none: no mechanism", "- Dialogue: ask", "- Close: nothing changes", "- Terms: none: no system word", "- Risk: none"]
+    lines = ["## Scene 1", "- Purpose: plot", "- Want: to pass the gate", "- Why now: test trigger", "- Location and time: gate, noon", "- Map: a gate like a door in a fence", "- Camera: narrator", "- Present: none: test narrator only", "- Props: none: no props", "- Machine: none", "- Chain: none: no mechanism", "- Dialogue: ask", "- Close: nothing changes", "- Terms: none: no system word", "- Risk: none"]
     (cd / f"ch-{n:03d}-logic.md").write_text(chr(10).join(lines) + chr(10), encoding="utf-8")
 
 
@@ -1069,7 +1084,7 @@ def intro_tests():
     c, o = put("# Chapter 1: A\n\nBrin sat in Spell Grammar class, the long hall of the school. He read the spell verbs list.\n\n\"Hello,\" said Brin.\n")
     check("intro: a named term and a loose phrase for it is an ERROR", c == 1 and "one thing, one name" in o, o)
     c, o = put("# Chapter 1: A\n\nBrin lay still. He lifted the coat and saw Mara. Mara wiped her face.\n\n\"Hello,\" said Brin.\n")
-    check("intro: a name the page never earned is an ERROR", c == 1 and "'Mara'" in o and "how the point-of-view" in o, o)
+    check("intro: a name the page never earned is an ERROR", c == 1 and "'Mara'" in o and "who this is" in o, o)
     c, o = put("# Chapter 1: A\n\nBrin lay still on the roof of the hall. He lifted the coat. A girl he knew by sight sat there. Mara wiped her face.\n\n\"Hello,\" said Brin.\n")
     check("intro: 'knew by sight' earns the name", c == 0, o)
     c, o = put("# Chapter 1: A\n\nBrin walked across the yard of Hallow. He knew nobody.\n\n\"Hello,\" said Brin.\n")
@@ -1415,6 +1430,7 @@ def main():
     layout_tests()
     docs_tests()
     intro_tests()
+    reader_check_tests()
     textguard_tests()
     setting_audit_tests()
     debts_parser_test()

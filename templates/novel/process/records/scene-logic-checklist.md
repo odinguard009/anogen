@@ -11,12 +11,16 @@ Revision passes: Pass 1 logic and cause (B, C), Pass 2 canon and props (D, F), P
 ```md
 ## Scene 1
 - Purpose: plot | character | evidence | risk | relationship | setup-payoff (say which, in one line)
+- Want: what the hero (or the viewpoint) wants in this scene, in one sentence
 - Why now: the trigger (what in the previous scene or the world makes this happen now)
 - Location and time: where, when
+- Map: the opening picture in one line (place + one everyday comparison + where people stand + the one object that matters)
+- Camera: whose eyes (one viewpoint per scene; a new viewpoint needs a scene break)
 - Present:
   - Name at position, facing what, holding what because reason for being here; without: what breaks in the chain, a choice, a clue or a cost if this person is cut
 - Props:
   - Object because why it exists in this place; without: what breaks if it is cut; used to do what (named once only if marked `plant: ch N`)
+- Machine: the one device and its parts (max three, one name each, purpose and the visible cause of failure), or none
 - Chain: trigger -> mechanism -> failure or success -> visible result -> consequence (or "none: why no mechanism")
 - Dialogue: who speaks to do what (ask, order, hide, test, calm, bait, bargain)
 - Close: states that change and are closed (door open -> shut, wings open -> folded, wire taut -> slack)

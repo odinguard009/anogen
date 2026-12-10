@@ -6,8 +6,8 @@ Three mistakes the owner found in a finished chapter, now caught by the tool:
     The check finds a multi-word capitalised term whose first word also starts a lowercase phrase elsewhere in the chapter.
  2. A PLACE OR GROUP IS NEVER EXPLAINED: the first mention of a capitalised term that is new to the story (not in an earlier
     chapter) must say what it is in the same or the next sentence: a comma, "of", "the ... of", or a kind word (school, city, ...).
- 3. A NAME IS KNOWN BEFORE THE READER MEETS IT: the first mention of a person name that is new to the story must show how it is
-    known: a tag (", the ...", ", a ..."), a word like named/called/knew/known/recognised/everyone, or the name spoken in dialogue.
+ 3. A NAME NEEDS A WHO: the first mention of a person name that is new to the story must say who this is: a role or tag
+    (", the ...", "a boy", "the clerk"), a word like named/called/knew, or the name spoken in dialogue (relaxed 2026-12-10, D7 A).
 Escape for a real exception (a pun, a nickname): add the word or phrase to "intro_ok" in input/rules/lang-exceptions.json.
 Usage: intro_check.py N-M | N     Exit 1 on any ERROR line. Standard library only."""
 import json
@@ -102,11 +102,13 @@ def check(n):
                 out.append(("ERROR", f"ch {n}: first mention of the place '{name}' does not say what it is (kind word or a short gloss in the same or next sentence)"))
             continue
         in_quote = any(pat.search(q) for q in re.findall(r"[\"\u201c][^\"\u201d]+[\"\u201d]", first))
-        cue = re.search(r"\b(named|called|name was|knew|known|recogni[sz]ed|everyone|heard of|famous|reputation)\b", first, re.I)
+        # Owner order 2026-12-10 (D7 A): a new person may be met in action or dialogue. A role or kind word
+        # (", the captain", "the clerk", "a boy") or an apposition is enough; "X knew Y from Z" formulas are no longer required.
+        cue = NAME_CUE.search(first) or re.search(r"\b" + name + r"\s*,\s*(the|a|an|his|her|their)\b", first)
         if in_quote or cue:
             continue
-        out.append(("ERROR", f"ch {n}: first mention of '{name}': the page never says how the point-of-view character knows this name "
-                             "(he knew / recognised / everyone knew / a speaker says it). A role tag alone is not enough"))
+        out.append(("ERROR", f"ch {n}: first mention of '{name}': the reader is not told who this is "
+                             "(give a role or tag, ', the captain', 'a boy', or let a speaker say the name)"))
     return out
 
 

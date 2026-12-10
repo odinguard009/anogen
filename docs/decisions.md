@@ -150,3 +150,7 @@ Audit report: novels/the-thirteenth-knight-holds-every-sword/process/records/arc
 - tools/decor_scan.py (new, report only): lists once-mentioned props and glossary names as candidates for the subtraction test.
 - Checklist (factory template and the novel), world-lock section 23 and roles/writer.md carry the same three tests.
 - tools/new_things.py (new, report only): lists the capitalized words and watch-list props a patch adds to a chapter compared with git HEAD (rule 42). Honest limit: rules 40-42 are enforced by reading; the checks only catch once-named props and missing "without:" lines. The orb would have passed them, which is why the patch-time check exists and why every patch is read against the subtraction test before it is saved.
+
+## 2026-12-10 - Reader first (owner order, decisions D1-D7 of the active novel)
+- engine/writer-guide.md rules 1, 2, 5, 6, 8, 9 (hero thinks on the page, glue words, picture first, rule card before payoff); tools/check_chapter.py battle action mean 14 -> 16; engine/style-lock.sha256 rehashed (owner's plain-words order).
+- engine/writing-standard.md section J "Reader first" (rules 43-52, bands); tools/reader_check.py (new, WARN only; bands calibrated on the owner's two reference novels: 38 of 55 of their chapters pass, 0 of ours); tools/intro_check.py name cue relaxed (a role, tag or speaker is enough); tools/scene_logic_check.py card fields Want, Map, Camera, Machine (template checklist too); tests in tools/test_tools.py.

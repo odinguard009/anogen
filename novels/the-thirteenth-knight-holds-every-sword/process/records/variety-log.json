@@ -479,5 +479,18 @@
       "pacing_shape": "two spikes with a breather",
       "hook_type": "a small lie gets caught by the wrong person"
     }
+  },
+  {
+    "chapter": 88,
+    "picks": {
+      "opening_type": "a countdown or deadline",
+      "scene_shape": "negotiation with hidden leverage",
+      "tension_type": "resource shortage",
+      "emotional_tone": "dread under ordinary routine",
+      "comic_device": "a joke that lands on someone other than the main characters",
+      "conflict_type": "battle of wits",
+      "pacing_shape": "interrupted scene: cut away at the peak, return later",
+      "hook_type": "danger arrives"
+    }
   }
 ]

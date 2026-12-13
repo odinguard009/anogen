@@ -4,6 +4,8 @@ Eden Wren carried the ledger box up the register steps on Thursday morning becau
 
 The registry clerk at the front counter looked up. Then down at the box.
 
+A wobbly stool beside the counter held a box of stamps no one used.
+
 Then at Lysette. "Appointment?" he asked.
 
 Lysette put her notebook on the counter. "No," she said.

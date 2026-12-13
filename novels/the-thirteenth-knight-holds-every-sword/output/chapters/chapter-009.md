@@ -137,6 +137,8 @@ Her voice was not. Ysolde watched her.
 Not kindly.
 Not angrily. Just watching.
 
+Lysette moved a cup toward Eden's sleeve without looking at him.
+
 Eden sat still in his chair. He looked at the table edge.
 
 He looked at the cup. He looked anywhere except at the two of them.
@@ -153,7 +155,9 @@ Furniture did not know about lake stores and gray dust and black lances. "Do you
 
 A corner of Ysolde's mouth moved. Not a smile.
 
-Something drier. "Good," Ysolde said. "We are using honest words now."
+Something drier.
+
+"Good." Ysolde said. "We are using honest words now."
 
 She held out her hand. "Show me."
 

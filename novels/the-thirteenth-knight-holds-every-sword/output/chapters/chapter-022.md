@@ -6,6 +6,8 @@ The sound should have been normal. Tonight it sounded like a clock.
 
 Tolan hated clocks. The lamps along the stone racks made small yellow pools.
 
+A dented bucket of meltwater sat by the rack, catching drips.
+
  
 
  "Truck at dawn," whispered Mera from the gallery above. "We hold until then."

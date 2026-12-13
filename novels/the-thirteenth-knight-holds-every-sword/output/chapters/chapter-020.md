@@ -26,7 +26,9 @@ Little angry circles. He made even fear look tidy.
 
 "People want to feel safe," the prime minister said. "People want to be safe," Ysolde answered.
 
-"Same thing." "No."
+"Same thing."
+
+"No." Ysolde did not look up from the map.
 
 Count Merrow smiled gently. "Perhaps care and calm can live together," he said.
 

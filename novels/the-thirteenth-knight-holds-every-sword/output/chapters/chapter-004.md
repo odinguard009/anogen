@@ -28,7 +28,7 @@ Rowan Tallis lifted his head. "Yes?"
 
 "That pile is upside down."
 
-Rowan looked at the pile. It was upside down. He turned it over.
+Rowan looked at the pile. It was upside down. He turned it over and tipped his stool back on two legs.
 
 "Now it is right side up," he said.
 
@@ -75,6 +75,8 @@ Felix leaned toward the window.
 Felix paused, then nodded like that explained everything. "Maybe the light is too good," he said.
 
 Lysette took his pile and split it in half. "Sit," she said.
+
+Lysette pushed Eden's sleeve away from the ink pot before he sat.
 
 "I am sitting."
 

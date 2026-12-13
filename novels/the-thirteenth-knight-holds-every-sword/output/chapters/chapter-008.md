@@ -258,7 +258,9 @@ She poured water over his hands. The gray dust ran off in dirty lines.
 
 Rowan hissed when the water touched the cut on his shoulder. "Sorry," Clara said.
 
-"It's fine." "It is not fine."
+"It's fine."
+
+"It is not fine!" Clara said.
 
 He let her clean his hands. The water helped.
 

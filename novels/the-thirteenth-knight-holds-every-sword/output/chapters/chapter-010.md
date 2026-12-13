@@ -4,6 +4,8 @@ Lysette Hollen brought the three family-leave letters home on Friday evening and
 
 Lysette locked the study door. She did not want her mother to walk in halfway through.
 
+A plate of bread sat by the lamp, forgotten from supper.
+
 She did not want the maid to see either. The three letters looked harmless under the lamp.
 
 White paper.
@@ -12,7 +14,7 @@ Short lines. All three said the same thing in slightly different words.
 
 Family leave.
 A parent request.
-A student needed at home. Three Year 5 students.
+A student needed at home. Three Year 5 students from the same rank year.
 Three different names.
 Three different families. Lysette put them side by side.
 

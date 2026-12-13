@@ -46,7 +46,7 @@ Her face stayed calm. "Are you all right?" she asked.
 
 Rowan stood very straight. "Yes," he said.
 
-The broom fell over behind him. Clara's mouth twitched.
+The broom fell over behind him. Clara caught Rowan's sleeve before he could trip, and her mouth twitched.
 
 Eden turned a page. He had not read the last one.
 

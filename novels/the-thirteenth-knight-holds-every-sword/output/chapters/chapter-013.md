@@ -2,6 +2,8 @@
 
 Eden Wren sat on a bench outside the infirmary side room on Thursday morning and tried to look like a boy waiting for a friend. The room behind the door held two beds, medicine cups on a tray, a table, and the smell of wet wool. Clara had left the medicine cups ready by the beds. Lysette Hollen stood near the table with her notebook, Ysolde Lisle sat with a pen and a stack of forms, and a crown police sergeant kept looking at the clock like the truth was making him late.
 
+Lysette had left her coat on the bench beside Eden before she went in.
+
 Eden was there because Rowan had asked him to come. That was the reason he gave.
 
 It was also true. Rowan was outside in the hall with Clara, pacing badly.
@@ -175,7 +177,7 @@ Ione shook her head. "I don't know," she said. "They said it like clothes. Like 
 
 The sergeant stood. "That's enough," he said. "This is fear talk. Shock. We can write runaways, suspected foul play, and let the office sort the rest."
 
-"No," Ysolde said. The word was flat.
+"No." Ysolde said. The word was flat.
 
 The sergeant blinked. "No?"
 

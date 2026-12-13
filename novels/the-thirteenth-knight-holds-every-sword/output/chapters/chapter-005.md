@@ -300,7 +300,7 @@ The runner stared at him.
 
 "Are you Eden Wren?"
 
-"No," Felix said. "But I can be disappointed for him."
+"Nope," Felix said. "But I can be disappointed for him."
 
 The runner moved on.
 
@@ -333,6 +333,8 @@ The question was simple.
 It hit too hard.
 
 Lysette looked at his face, at the easy worry in it, at the ink still on his fingers from detention.
+
+She looked away from Rowan before he could notice.
 
 She could tell him.
 

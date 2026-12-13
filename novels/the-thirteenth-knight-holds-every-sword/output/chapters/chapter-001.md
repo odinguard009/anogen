@@ -2,7 +2,7 @@
 
 Tallow Row was a back alley behind a closed pawnshop in the lower city of Solmarch.
 
-It was the night of Sunday, the first of November, and the rain had left the stone wet and black. One mana lamp on a bracket at the alley mouth threw a small circle of white light over the drain, the crates, and the high blind wall at the dead end. The alley was three times as wide as a lane from the old world, and Corby still felt trapped in it.
+It was the night of Sunday, the first of November, and the rain had left the stone wet and black. One mana lamp on a bracket at the alley mouth threw a small circle of white light over the drain, a dented bucket, the crates, and the high blind wall at the dead end. The alley was three times as wide as a lane from the old world, and Corby still felt trapped in it.
 
 Corby was thirty-two, with a thin beard, a cracked tooth, and a knife he liked too much.
 

@@ -1011,7 +1011,7 @@ An early scan of the first draft found the same thing called by two names, and s
 - **Lysette Hollen** — full name Lysette Maren Hollen, rank four, Committee vice-chair.
 - **Rowan Tallis** — loud, open, light in his hands.
 - **Clara Belmont** — healer with a staff; the green line is **[Wyl]**.
-- **Felix Ashgrove** — quiet, asks "Eaten today?"; middle name **Perrin**, given in arc 1.
+- **Felix Ashgrove** — quiet, asks "Eaten today?"; middle name **Perrin**, given to Eden as trust in arc 1 ch 28.
 - **Seraphine Aurenmark** — princess, rank six, swaps places with **[Switcheroo]**.
 - **Valerius Aurenmark** — senior duellist, Squad One.
 - **Halvard Strent** — always give the full name at first use in a chapter; afterwards "Strent".

@@ -108,6 +108,8 @@ def text_problems(name, text):
             out.append(("ERROR", f"{name}:{i}", "unresolved placeholder"))
         if re.search(r"\b835 chapters\b|\b600-1000\b|\b620 chapters\b", line) and not re.search(r"retire|not targets|replaces|old plan", low):
             out.append(("ERROR", f"{name}:{i}", "a retired fixed chapter plan is stated as live"))
+        if re.search(r"as of PR 1(1[3-9]|2\d)|Index revision of PR", line):
+            continue   # a later, dated Index revision may move a ranker (anchors are as of PR 112)
         for who, rank in ANCHORS.items():
             for m in re.finditer(rf"#(\d+)\s+(?:the\s+|Empress\s+|Duke\s+|Marshal\s+)?[A-Za-z ]{{0,20}}{who}", line):
                 if int(m.group(1)) != rank:

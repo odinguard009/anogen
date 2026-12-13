@@ -421,6 +421,7 @@ def rebuild_canon_tests():
     for want in ("Volkhovar", "not extinct", "placeholder", "retired fixed chapter plan", "Dragomira is #1"):
         check(f"text check finds: {want}", want in txt, txt)
     check("a retired plan named as retired is fine", not rc.text_problems("t", "The old 835 chapters plan is retired."))
+    check("a dated later Index revision may move a ranker", not rc.text_problems("t", "Index revision of PR 122: #5 the Black Reaper"))
     check("a ledger age that cannot fit the dates is an ERROR", bool(rc.ledger_problems("| 1 The Rooftop | Nov 112 to Feb 113 | 25 | x |")))
     check("a ledger age that fits passes", not rc.ledger_problems("| 1 The Rooftop | Nov 112 to Feb 113 | 18 | x |"))
     check("the live novel passes the rebuild canon check", not [r for r in rc.run() if r[0] == "ERROR"], str([r for r in rc.run() if r[0] == "ERROR"][:3]))

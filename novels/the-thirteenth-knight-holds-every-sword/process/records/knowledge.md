@@ -9,4 +9,6 @@ Kind: LEDGER | Owns: who knows what since which chapter | Not here: hidden truth
 - Corentin Hollen was a Veil: Eden (face only), Ysolde. Lysette believes her brother was executed as a traitor by the Thirteenth.
 - Strent is the Tailor: nobody.
 - Liora's nature and work: the Duke, the king, Ysolde (part). Eden: no.
+- The PR 106 lodge: Seraphine and Valerius saw a black figure with a gold sword in the dark (they believe the Black Thirteen of the stories) and, afterward, the boy Eden in the snow; they never tied the two together. Valerius knows Eden was there and was not afraid.
+- Felix's middle name (Perrin): Felix; Eden from arc 1 ch 28.
 - Rule (novel.md N3): a chapter that needs someone to know sooner is an owner decision, logged in input/proposals.md first.

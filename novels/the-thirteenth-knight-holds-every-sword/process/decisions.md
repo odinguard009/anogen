@@ -792,3 +792,19 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - New novel plugin process/checks/rebuild_canon.py (runs in validate through canon_check and novel_checks): row card fields, duplicate ids, Eden's age against dates, the timeline ledger ages, the reader secret in Eden-view rows, Volkhovar spelling, "last Aster"/"extinct", placeholders, retired size plans, Warden Index anchors, arc files for the series map, register status words.
 - Engine: arcs and batch reset; arc 1 planned as chapters 1-44. blocked.md updated. Old outlines, old process records and old prose are in output/archive/superseded-2026-12-13-pre-restart/ with migration-map.md.
 - Not changed (locked): style-pack, writer-guide, check_chapter.py, style locks, the E4 word band (owner question R1).
+
+### 2026-12-13: quality gates for the rebuild (master prompt section 9). "Pass" means no known conflict in the tests run; it does not prove no conflict can appear when chapters are written.
+| Gate | Result | Evidence |
+|---|---|---|
+| Full repository tests and validation | pass | `tools/ci.py --full` GREEN (validate, reveal guard, layout, policy, setting audit, docs, context pack, tool tests: ALL TESTS PASSED) |
+| Link and reference integrity | pass | docs_check 0 errors; layout_check 0 errors; series map has an arc file for each arc (rebuild_canon) |
+| Canon consistency (names, ranks, places, equipment, terms) | pass | setting_audit 0 errors; canon_check 0 errors (pins updated and added); rebuild_canon 0 errors (Volkhovar spelling, Aster wording, Index anchors, Rowan's arms pins) |
+| Timeline audit (opening to ending, jumps, travel) | pass for arc 1; WATCH for arcs 2-16 | canon_dates: all 44 arc 1 rows parse and every weekday matches; ledger ages checked against dates (rebuild_canon); longest arc 1 jump is the winter break (eleven days, datelined); arcs 2-16 have dated ranges and skip rules, no chapter dates yet |
+| Vault Card edge-case matrix | pass (design) | systems.md lifecycle table covers make, use, repair, death, missing, false death, theft, destruction, capture, Veil, no heirs, spirit, cross-border, field custody, inheritance; arc 1 uses the Veil case (ch 17) |
+| Hushborn/Veil rules and information flow | pass (design) | creatures.md command and limits; arc 1 Veils need a night, a living victim, show tells, leave ledger lines; no Hushborn knows the Thirteenth's identity in arc 1 |
+| Battle plausibility and resource cost | pass for arc 1 cards | every arc 1 battle row has a card with objective, terrain, clock, phases and cost (rebuild_canon enforces the card) |
+| Character agency and relationship progression | pass (design) | arc 1: Lysette's warrant and Witness win (ch 12, 36), Felix's choice (ch 15, 28), Rowan's line (ch 32), Seraphine's swap (ch 25); romance by arc with independent lives |
+| Arc causality | pass (design) | series.md cause-and-effect chain 1 -> 16; each arc file has an exit |
+| Reveal audit (clues before reveals, no knowledge without a mechanism) | pass after fixes | advisor review found two leaks (the PR 106 lodge memory; a ch 1 forearm bruise unique to Eden) and one missing setup (Felix's middle name); all fixed the same day; reveal-guard eden_thirteenth blocks hidden-gear labels before ch 42 |
+| Chapter 1 to later payoffs | pass | arc-1.md section 3 evidence chain: duty sheet (ch 8, 12, 18, 41-43), staff card (ch 17), Corby (ch 15, 29, arc 2), the Veil's method (ch 3, 6, 13) |
+| Retired files not referenced by production scripts | pass | nothing in tools/ reads output/archive; the calendar plugin wrongly archived in the morning was restored to process/checks/ |

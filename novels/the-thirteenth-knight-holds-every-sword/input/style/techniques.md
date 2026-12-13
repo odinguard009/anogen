@@ -7,119 +7,35 @@ Kind: STYLE | Owns: novel-specific writing techniques (first-use description, hu
 
 ### First-use ledger (rule: style/profile.md FIRST USE; layers: bible/systems.md)
 
-Format: `name | owner | first on page ch N | described: yes/partly/no | limit shown: yes/no`. New draft: starts empty.
-
-
+Format: `name | owner | first on page ch N | described: yes/partly/no | limit shown: yes/no`. Rebuild v5 (owner order 2026-12-13): the chapter numbers below are the new arc 1 (outline/arc-1.md wins). The older ledgers for the archived drafts are retired (output/archive/superseded-2026-12-13-pre-restart/input-snapshot/style/techniques.md).
 
 #### On the page (new draft)
 
 (none yet)
 
-#### Planned first uses (outline chapters)
-
-- Class/job reading (Eden: Knight, Black Lancer) | ch 27 (finals board posts ranks; his own reading in his head)
-
-- Aura as a word and a knight's aura stopping a bullet | ch 31 (Wall drill: a sergeant shows recruits a pistol ball sliding off)
-
-- First gun on the page (mana-lock rifle on the Wall) | ch 31
-
-- Ward-plate | ch 31
-
-- Bellwire and veinline (tech terms, max 2) | ch 28 (veinline to Silverfell), ch 33 (bellwire for the king's visit)
-
-- Hand-sign spells inside a Choir's silence | ch 32
-
-- Seraphine's Mischief | ch 35 (a small swap during the ration lottery)
-
-- Eden's reading as Void Heir (first on page) | ch 36 (Inead and the Door at the garrison Veil)
-
-- Okoru's Stitch | ch 46 (binds a cut-off student's wound and a Husk's leg)
-
-- Clara's Green Line | ch 46
-
-- Thessa (loan to Felix) | ch 47
-
-- Seam Cut | ch 49
-
-- mana orb assessment on page | arc 2 (yearly assessment)
-
-#### Written first uses (new draft, 2026-11-29)
-
-(none yet)
-
-#### Planned first uses added 2026-11-29 (owner order)
-
-- Class and job in plain words, then job gauge | ch 2, 4, 6, 11, 31 | yes (one body-feeling sentence each, see bible/systems.md, job gauge) | yes (not a level or number)
-- Spirit beast: Okoru's brass bear mark on the iron forearm | ch 4 | yes (three claw lines, seen only; the bear is mechanical and not called) | n/a
-- **[Rill]** (Lysette's left short black gun, washed-out grip, one notch on the left grip) | ch 4 | planned | short range; slow to draw; one heavy slug per gun
-- **[Tesk]** (Lysette's right short black gun, washed-out grip, no notch) | ch 4 | planned | the same limit as [Rill]; the two guns are fired one after the other, never together
-- **[Oris]** (Rowan's short steel sword, gold band near the grip, warm before his light) | ch 6 | planned | the band makes him easy to see
-- **[Mora]** (Clara's green staff, brass cap worn on one side) | ch 6 | planned | must touch ground
-- Spirit beast: Felix's mechanical panther [Murk] shows the exit in the maze | ch 11 | planned (called alone, one plain line about keeping a promise) | a lie or a hurt breaks the bond
-- **[Nera]** (Felix's mana-lock sniper rifle, dark steel, brass scope ring, gray feather tied to the bolt) | ch 8 (carried on his back); carry-call from Stillwater in ch 11 | planned | needs quiet; one shot per breath
-- **[Kest]** (Valerius's square-guard sword, crown seal on the pommel) | ch 16 | planned | one breath per wall
-- **[Liss]** (Seraphine's compact rotary-barrel submachine gun, red thread round the grip) | ch 4 | planned | lifted from the hatbox by hand; the Mischief swap only after ch 35
-- **[Garr]** (Duke's axe, a round dent the size of a coin) | ch 28 | planned | loud; leaves him open
-- **[Tuun]** (Okoru's iron forearm, claw lines) | ch 32 | planned | one arm, one knot
-- **[Nyn]** (Ysolde's indigo cards, one blank both sides) and **[Iri]** (Hildegard's three gray orbs) | ch 40 | planned | one reading a day / hum stops when sight goes
-- Gray-eye tell on a Veil in clean light | ch 3, 13, 36, 45 | planned | one breath only; sun and fire do not work
-- Black soldiers used to pin/disarm (not kill) | ch 3, 22, 23, 45-46, 50 | planned | never kill humans
-- Awakening Omen / Flicker beats | ch 28, 35, 39, 46, 49, 50 | planned | no Full Awakening before its canon chapter; see bible/systems.md section 14
-- Hierarch Tharn silhouette / nest hint | ch 34, 45, 50 | planned | never fought face to face in arc 1 |
-
-
+#### Planned first uses, arc 1 (from outline/arc-1.md)
+- Veil stage 2 (face splits, shadow ribbons, extra joints) | the Veil | ch 1 | plain "what you see" sentence | limit: clean light, middle name
+- Armor in one beat (unnamed black plate, gold seam) | the stranger | ch 1 | seen from Corby's view only; never named before ch 42 | limit: a heavy blow cracks a plate
+- A lance driven with aura through a Veil's core | the stranger | ch 1 | one action sentence | limit: must reach the core
+- Mana lamp at the alley mouth; clean light | world | ch 1 | one sentence | limit: ordinary lamps are not full white
+- Academy lance (issued, gray) | Eden | ch 11 | plain | limit: no wings, no tricks
+- [Witness] | Lysette | ch 12 | look, use, effect, limit (headache at half a minute, nosebleed at five) | yes
+- Dawnbreak and [Sunward] / [Oris] (broad shield, long spear) | Rowan | ch 8 | plain | limit: one burst before rest; the band makes him easy to see
+- Form 13-B | world | ch 13 | one sentence | n/a
+- Vault Card (standard tier, call ledger) | world | ch 17 | one plain sentence of what a card is and is not | limit: signature plus seal word; a Veil can copy both
+- [Injunction] | Valerius | ch 16 | plain | limit: one breath per wall
+- [Switcheroo] | Seraphine | ch 25 | plain | limit: honest light shows the swap
+- Shadow soldiers seen from outside | the Thirteenth | ch 22 | plain, unnamed | limit: never kill a human
+- [Tavu] | Okoru | ch 32 | plain | limit: needs touch or a rope
+- Choir silence and silent signals | world | ch 32 | plain | limit: hand signs still work
+- Hierarch silhouette | Tharn | ch 34 | one sentence | n/a
+- Clean-light test (gray eye for one breath) | Lysette | ch 36 | plain | limit: ordinary sun and fire do nothing
+- Relic loan (three taps, own middle name) and [Thessa] | Felix | ch 41 | plain | limit: Thessa returns to its bearer's arm
+- [Umra], [Exa], the Vacuss Door's soldiers in Eden's own view | Eden | ch 42 | full first-use description | limits: systems.md 15k (light, attention, the Chill)
+- A grafted Crown's limit | Harrow | ch 43 | plain | limit: each use grays him more
 
 #### Signature attacks and Unbind (labels: bible/systems.md section 13-14)
-
-On the page: none yet. Planned first appearances of labelled attacks from the outline: [Injunction] ch 16, [Shadow Swing] ch 22, [Mott] ch 22, [Cold Gust] ch 22, [Shadow Reach] ch 22, [Recall Step] ch 5, [Thread Line] ch 34, [Writ of Binding] ch 63, [Long Trail] ch 71, [Green Cradle] ch 78, [Dream Ink] ch 132, [Thread Tie] ch 146, [Dawn Wall] ch 158, [Tilt Charge] ch 255, [Roof Cut] ch 25, [Gold Bolt] ch 203, [Vault Rain] ch 494, [Shadow Keep] ch 495, [Rootspear] ch 494, [Bronze Palm] ch 494, [Plumb Line] ch 494, [Spool Hook] ch 494, [Warden Bell] ch 494, [Hrak] ch 25, [Brunn] ch 22 (label from arc 2).
-
-Planned: [Tavu] ch 32, [Switcheroo] ch 35, [Osk] ch 44, [Citation] ch 45, [Ithe] ch 46, [Wyl] ch 46, [Grask] ch 48, [Seam Cut] ch 49; later ones in bible/systems.md.
-
-Unbind: main people only, first unlock chapters 205-343 per kits.md (owner revision 2026-12-06). Each use requires chant + name invocation; base time limit differs per character; no permanent price; grows stronger with training/use. First on-page unlock is Duke's Durn at ch 205.
-
-
-- Rowan's light (gold glow in his palms, apple-sized, warms the air and pushes shadows; comes with an open look) | Rowan | ch 6 | yes | no (no limit yet)
-- Clara's effect on flowers (lilies lift and open near her, brown edges go green; she does not notice) | Clara | ch 6 | yes | no (range: only plants near her)
-
-
-- Felix's Trail | Felix | ch 24 | yes (thin washed-out line of light in the air showing where boots passed and stone was dragged; fades where tracks are swept) | yes (needs the ground and fresh marks; stops on clean stone)
-- Lysette's Witness | Lysette | ch 11 | yes (ghost-light replay in the air behind her of what happened minutes ago, faint as moonlight on water; shows where hands were and how far a wall travelled) | yes (needs a still place and a quiet moment; she cannot move while it runs)
-
-
-Note: Witness first use moved from planned ch 13 to ch 12 (the boat-store replay at dawn); ch 13 is a later use with a new detail.
-
-#### Arc 1 winter rotation, on the page (ch 31-34)
-
-(none yet)
-
-#### Arc 1 end, on the page (ch 46-50)
-
-(none yet)
-
-
-#### First uses planned from the archived first draft (NOT on the page; the new draft restarts at chapter 1)
-- Umra | ch 3 | described: yes (black plate, faint gold seams, white helm thread; armor applies in one beat) | limit shown: yes (cold; needs care)
-- Exa | ch 3 | described: yes (lance; tall black wings open from the shaft) | limit shown: partly
-- Inead | ch 3 | described: yes (gold light, one note, shows gray body) | limit shown: none
-- Rill | ch 4 | described: yes (two short black guns, washed-out grips, notch on left grip) | limit shown: yes (must step back to draw)
-- Wing Catch | ch 5 | described: yes (a wing folds on a blade) | limit shown: yes (only the wing is seen)
-- Sile | not used yet (outline ch 8 line marked)
-- Witness | ch 12 | described: yes (brass lens, three wheels, ghost-light replay) | limit shown: partly (replay only from time of death)
-- Injunction | ch 16 | described: yes (a drawn line becomes a washed-out wall; each ruling costs a breath) | limit shown: yes
-- Shadow Swing | ch 22 | described: yes (Eden's own pivot step) | limit shown: partly
-- Tamu | ch 33 | described: partly (Liora's longsword by the king's chair; plain hilt, worn grip) | limit shown: no (not drawn)
-- Marksman (Felix's job, rifle [Nera]) | ch 8 | described: yes (scope, bolt feather, one shot per breath) | limit shown: no
-
-#### First uses planned, revision of the archived draft (NOT on the page)
-- **[Sunward]** (Rowan's riot shield, gold sun under the glass) | ch 4 | planned | pattern yes, aura yes, storage: sleeve on his back
-- **[Oris]** (Rowan's short sword, gold band warm before his light) | ch 6 | planned | pattern yes, aura yes, storage: sheath on the belt
-- **[Kest]** (Valerius's greatsword, crown seal on the pommel) | ch 16 | planned | rises out of the drawn line
-- **[Mott]** (Vesk's Ember shadow disguise) | ch 22 | planned | breaks if the real man speaks
-- **[Cold Gust]** (lance through a narrow gap) | ch 22 | planned | aura: a drawn line of cold air
-- **[Name Answer]** (Gorrath's thirteen voices) | ch 22 | planned | aura: the air hums like struck glass
-- **Tamu** (Liora's longsword, held by the king) | ch 33 | planned | aura: a cold light along the scabbard edge
-- **Umra, Exa, Inead** | ch 3 | written (Inead comes from the Vault; Exa from the shadow; Umra is Door gear)
-
+Arc 1 labels on the page in Eden's own view start only at ch 42 (world-lock 24b). Other characters' labels follow the list above. Unbind: main people only, placed by arc and trigger (bible/kits.md); arc 1 has Omens and Flickers only.
 
 ### Intrigue craft: making politics and spycraft exciting (reference)
 
@@ -184,7 +100,7 @@ Note: Witness first use moved from planned ch 13 to ch 12 (the boat-store replay
 
 #### Rhythm
 - A light chapter (type: comic or slice-of-life) every 5-8 chapters, plus small jokes inside serious chapters. Never inside a key emotional or tense scene; a light chapter may follow a heavy one to let the reader breathe.
-- Each 50-chapter arc has 6-8 light chapters; a 25-chapter arc has 3-4. Arc 18 (801-835) is a warm slice-of-life finale trimmed to 35, with four weddings.
+- A long arc has about one light chapter in every five to eight; a short arc has fewer, not denser. Arc 16 (Names Returned) is a warm, mostly quiet aftermath arc with the weddings.
 
 #### Recurring comic engines
 - The Argentine household: the Duke's disguises and ballads, Bertram and the Duke's tea war, Greta's ladle, Pim and Odessa's gossip intelligence.
@@ -192,7 +108,7 @@ Note: Witness first use moved from planned ch 13 to ch 12 (the boat-store replay
 - The Rooftop Garden Club: grows from one member to a ridiculous club (Felix, Seraphine, later Ishani) arguing over tomatoes.
 - Seraphine's mission to make Felix laugh; Felix's literal answers.
 - Ishani's dream pranks on Valerius; his formal complaints and memos.
-- Landlord vs Tutor bickering through Eden (the Landlord is only a voice on the page until ch 199); Gorrath's thirteen voices; Form 13-B; Brandmeier's terror; Han's grandfather jokes; Kirana's sailor bluntness; the cooking club's explosions.
+- Landlord vs Tutor bickering through Eden (the Landlord is only a voice on the page until arc 3); Gorrath's thirteen voices; Form 13-B; Brandmeier's terror; Han's grandfather jokes; Kirana's sailor bluntness; the cooking club's explosions.
 
 #### Planned light chapters (examples; fill the rest by rhythm)
 - Arc 1: 7, 14 (attendance raid), 19 (cooking club), 28 (Silverfell weekend), 35 (Wall rations), 42.
@@ -200,8 +116,8 @@ Note: Witness first use moved from planned ch 13 to ch 12 (the boat-store replay
 - Arc 3: 103 (Year 6 festival), 113, 119 (Ishani vs Valerius memo war), 127, 135, 147.
 - Arc 4: 152, 164 (household after the reveal), 171, 181, 189.
 - Arcs 13-15: see outline/arc-13.md to arc-15.md.
-- Arcs 5-16: field kitchens, ship life, Heaven Gate's bureaucracy of relics, Tawanqar condor flights, the hosts' council dinner (532), a coalition snowball fight at the pole (571).
-- Arc 18: alumni festival (805), the Duke "retires" for one day (810), cooking contest of three nations (818), the Pillars' farewell feast (824), four weddings (828, 830 for two couples, 832), epilogue (835).
+- Arcs 5-16: field kitchens, ship life, Heaven Gate's bureaucracy of relics, Tawanqar condor flights, the hosts' council dinner (arcs 12-14), a coalition snowball fight at the pole (arcs 12-14).
+- Arc 16: an alumni festival, the Duke "retires" for one day, a cooking contest of three nations, the Pillars' farewell feast, the weddings, the rooftop at the end.
 
 #### Study notes from the reference novel (owner upload, 2026-11-30; patterns only, nothing copied)
 - Dry reversal lines that cut an assumption: a short "No, wrong." after a question the reader half-expects to be answered. Use for Felix, Seraphine, Okoru, Merrow.
@@ -245,7 +161,7 @@ FORCED: The Duke bellowed a ballad about a nap, and the whole staff applauded, a
 NATURAL: The Duke began to sing. Greta put the ladle down on the table, very hard, and the song stopped halfway through a line.
 
 
-- ch 3 first use **[Umra]**: "One flash. One hard sound." Black plate covers him from boots to helm in one beat; gold seam; white thread where a face should be; the air goes cold and quiet.
-- ch 3 first use **[Exa]**: Eden speaks the name into his own shadow; the lance rises; the wings meet in front of him as a shield-like door ("It was not a shield. It was a door that could stand.").
-- ch 3 first use **[Inead]**: a gold line opens beside his hand as a blade of small motes; plain gray grip; it hums once.
-- ch 3 first use **[Vacuss Door]**: a black opening cut into the cable shadow on the floor; it breathes cold air up into the room.
+- arc 1 first use **[Umra]**: "One flash. One hard sound." Black plate covers him from boots to helm in one beat; gold seam; white thread where a face should be; the air goes cold and quiet.
+- arc 1 first use **[Exa]**: Eden speaks the name into his own shadow; the lance rises; the wings meet in front of him as a shield-like door ("It was not a shield. It was a door that could stand.").
+- arc 1 first use **[Inead]**: a gold line opens beside his hand as a blade of small motes; plain gray grip; it hums once.
+- arc 1 first use **[Vacuss Door]**: a black opening cut into the cable shadow on the floor; it breathes cold air up into the room.

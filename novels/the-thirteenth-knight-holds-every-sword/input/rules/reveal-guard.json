@@ -3,6 +3,22 @@
  "_about": "Machine-readable reveal ladder (owner order 2026-11-30). Each entry: a secret, first_allowed (the first chapter where its EXPLICIT form may appear; from secrets.md 'reveal planned'), case-insensitive regex patterns for the explicit form (hints are allowed earlier), and grandfathered chapters (WARNING only, a temporary list that must be empty once the chapters are revised). A new match before first_allowed is an ERROR in validate.py. Edit only on the owner's order.",
  "entries": [
   {
+   "id": "eden_thirteenth",
+   "secret": "The reader learns that Eden is the hooded stranger, the Thirteenth, only in arc 1 ch 42 (owner order 2026-12-13; world-lock 24b; novel.md N6). Before it, none of his hidden gear labels may appear.",
+   "first_allowed": 42,
+   "patterns": [
+    "\\bEden\\b[^\\n]{0,60}\\b(was|is) the (Thirteenth|Black Thirteen)\\b",
+    "\\bthe (Thirteenth|Black Thirteen)\\b[^\\n]{0,40}\\b(was|is) Eden\\b",
+    "\\[Umra\\]",
+    "\\[Exa\\]",
+    "\\[Inead\\]",
+    "\\[Vacuss Door\\]",
+    "\\[Vault Gate\\]",
+    "\\bVoid Heir\\b"
+   ],
+   "grandfathered": []
+  },
+  {
    "id": "hush_flesh",
    "secret": "Gray grafts are Hush flesh from the Tailor",
    "first_allowed": 91,
@@ -245,5 +261,6 @@
    ],
    "grandfathered": []
   }
- ]
+ ],
+ "_note_2026_12_13": "Rebuild v5: reveals are placed by arc (input/outline/reveals.md). Arc 1 has chapter numbers (1-44). Every first_allowed above 44 is an interim guard from the retired 835-chapter plan, kept so nothing leaks early; each is re-pinned when its arc gets chapter cards (input/proposals.md R6)."
 }

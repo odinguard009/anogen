@@ -12,11 +12,11 @@ There are three enemy layers. They work together, but the reader must never mix 
 
 | Figure | Plain sentence at first use | What they put in the way | Limit the heroes use | On page |
 |---|---|---|---|---|
-| Halvard Strent / the Tailor | "A thin man in a gray coat apologised to everyone and kept his hands in the dark." | He is inside the school. He signs orders and knows the roster before the circle does. | He avoids full lamps; his voice and lullaby are a tell; he cannot say a victim's middle name | ch 8, 14, 48, 50; truth ch 185 |
-| Count Lucan Merrow / the Regent | "An old man in a dark coat asked which hall the lanterns hung in, and wrote the answer down." | Law, money and polite orders. Four hundred people become hostages without a public threat. | He needs a public legal reason; he never shows his face in a hall he has seized | ch 20, 25; truth ch 150 |
-| Ilsabet Rorke, Crown of Kaldmark | "A tall woman with a gray arm raised an ice axe; white lines ran under her skin." | A graft that hits harder than a student can block; forty throats at the Ball. | Each use spreads gray up her neck; Eden cuts the wrist and spares her | ch 25 |
-| Desmond Harrow, Crown of Gallowmarch | "A man in a burnt coat swelled his right arm until the seam split." | A crushing grab in the middle of a fire; a knife at a boy's throat. | Each use grays him more; a Door can trap the arm; no seam, no Seam Cut cut | ch 48-50 |
-| The Embers and Cinders | "A black card with a broken crown lay on the lunch tray." | Cells in the lower city, safehouses, grafted soldiers, hostages who must not be hurt. | They need secrecy and a supply of grafts; Vesk wears their shadows and gives false orders | ch 7, 22, 45 |
+| Halvard Strent / the Tailor | "A thin man in a gray coat apologised to everyone and kept his hands in the dark." | He is inside the school. He signs orders and knows the roster before the circle does. | He avoids full lamps; his voice and lullaby are a tell; he cannot say a victim's middle name | arc 1 ch 2, 5, 14; truth arc 3 |
+| Count Lucan Merrow / the Regent | "An old man in a dark coat asked which hall the lanterns hung in, and wrote the answer down." | Law, money and polite orders. Four hundred people become hostages without a public threat. | He needs a public legal reason; he never shows his face in a hall he has seized | arc 1 ch 20; truth arc 3 |
+| Ilsabet Rorke, Crown of Kaldmark | "A tall woman with a gray arm raised an ice axe; white lines ran under her skin." | A graft that hits harder than a student can block; forty throats at the Ball. | Each use spreads gray up her neck; the Thirteenth cuts the wrist and spares her | arc 1 ch 24-25 |
+| Desmond Harrow, Crown of Gallowmarch | "A man in a burnt coat swelled his right arm until the seam split." | A crushing grab in the middle of a fire; a knife at a boy's throat. | Each use grays him more; a Door can trap the arm; no seam, no Seam Cut cut | arc 1 ch 41-43 |
+| The Embers and Cinders | "A black card with a broken crown lay on the lunch tray." | Cells in the lower city, safehouses, grafted soldiers, hostages who must not be hurt. | They need secrecy and a supply of grafts; Vesk wears their shadows and gives false orders | arc 1 ch 15, 22 |
 | Court figures (Halberg, Belozerov, Dragomira) | One line each in their first scene, never a list | Votes, trade rules and hostage law in later arcs | Each needs the Assembly to stay lawful | arc 3+ |
 
 #### Layer 2: the monster invader
@@ -44,20 +44,51 @@ A general-class monster is a **Hierarch**: a Hushborn mind with human-level thou
 
 | General | Plain sentence at first use | Theme and obstacle | How it is met | On page |
 |---|---|---|---|---|
-| **Hierarch Tharn, the Nest-Keeper** | "A gray shape stood on the horizon taller than the clouds, and moved once." | Holds the Mawgate nest under the Wall camp; its living tunnel is its body | Eden does not fight it face to face in arc 1. He holds the nest mouth with a short line of black soldiers and closes it with the oil-line edges. The nest under the Wall was one mouth of its tunnel, which runs under the whole world; the Well's call opens its far end in the Skyspine, and Tharn comes up there. Face to face at last at the Long Day (ch 490-493, arc 11): a long duel, won by closing the nest from inside | silhouette ch 34, hint ch 45, blocked ch 50, duel ch 490-493 |
-| Hierarch the Tidewright | "The strait began to drain toward a thing in the water." | Drains the sea to make a land bridge | Storm shadow, 10,000 knights, a held breach | ch 201-250 (glimpse ch 34) |
-| Hierarch the Thousand Mouths | "Gray mouths opened along the cliff face and took the sound." | Swallows all sound in a valley | Eden's drum-code and Rowan's sun | ch 496-500 |
-| Hierarch the Ashen Choir | "A gray bell hung in the ash sky and did not swing." | A song that erases a nation's voice | A front, not a duel | ch 251-300 |
+| **Hierarch Tharn, the Nest-Keeper** | "A gray shape stood on the horizon taller than the clouds, and moved once." | Holds the Mawgate nest under the Wall camp; its living tunnel is its body | Eden does not fight it face to face in arc 1. He holds the nest mouth with a short line of black soldiers and closes it with the oil-line edges (arc 1 ch 42). The nest under the Wall was one mouth of its tunnel, which runs under the whole world. Face to face at last at the Long Day (arc 14): a long duel, won by closing the nest from inside | silhouette arc 1 ch 34; blocked arc 1 ch 42; face to face in arc 14 (the Long Day) |
+| Hierarch the Tidewright | "The strait began to drain toward a thing in the water." | Drains the sea to make a land bridge | Storm shadow, 10,000 knights, a held breach | arc 9 (glimpse arc 1 ch 34) |
+| Hierarch the Thousand Mouths | "Gray mouths opened along the cliff face and took the sound." | Swallows all sound in a valley | Eden's drum-code and Rowan's sun | arc 10 |
+| Hierarch the Ashen Choir | "A gray bell hung in the ash sky and did not swing." | A song that erases a nation's voice | A front, not a duel | arc 10 |
 | Remaining three Hierarchs | Named only in report, never on page before their arc | One theme each: rust, fear, hunger | Fronts in arc 5+ | report only |
 
 #### Rule for arc 1
 
-The circle may lose only to out-of-spec things, traps or a choice. Tharn is out of spec: it is a general, and the students only see its silhouette. Ilsabet and Harrow are grafted Crowns, not ordinary duels. The Veil in the garrison outclasses a senior knight when it drops the face. The students' own wins stay their wins; Eden's hidden help is the thing that closes the nest, not the thing that makes them competent.
+The circle may lose only to out-of-spec things, traps or a choice. Tharn is out of spec: it is a general, and the students only see its silhouette. Ilsabet and Harrow are grafted Crowns, not ordinary duels. A Veil outclasses a senior knight when it drops the face. The students' own wins stay their wins (the boat-store, the cistern Choir, the garrison Veil); the Thirteenth's hidden help closes the nest, and before ch 42 it is never shown from Eden's viewpoint.
 
 #### Public order rule
 
 Nobody announces a Veil, a graft or a general in public. The Crown Register writes Form 13-B, sealed. Newspapers write "lawlessness" and "bad luck". A character who says "Veil" out loud in a crowded room creates a problem, not a solution. This is why Eden works in one quiet room with no witnesses.
 
+
+### Hushborn command and limits (owner order 2026-12-13; ADOPTED; the kinds and the seven Hierarchs stay LOCKED)
+The Hush is not omniscient. It is a predatory system with a command model, and every part of it leaves traces the heroes can find.
+
+| Layer | Role | Controls | Limit |
+|---|---|---|---|
+| Kaurveth | the will and the strategic aim | the hunger, the purpose of the invasion, the claim to the Throne of Nothing | cannot steer every front; bound by his host and the network |
+| Seven Hierarchs | theater commanders | fronts, long plans, deception, adaptation | each has its own theme and dependency; they do not share perfect information and can disagree |
+| Hollow Marshals (PROPOSED; a field title only) | rare local minds below a Hierarch | a cluster of nodes in one campaign zone | need relays and local material; can be cut off or misled |
+| Choirs and Mawgate nodes | communication and movement | silence fields, relay pulses, emergence routes | fixed or slow; visible; vulnerable to isolation and deep water |
+| Veils | intelligence and the human interface | stolen faces, memory, redirected decisions, lost trust | one face at a time; one night to drink a shadow; cannot give a middle name or true feelings |
+| Stalkers and other set forms | tactical tasks | ambush, route cuts, targeted kills | specialization makes a weakness |
+| Husks | swarm and consumption | mass pressure, occupation, attrition | poor judgment alone; beaten by disciplined lines |
+
+**Command and communication rules.**
+1. A Hierarch reads the broad state of its own theater through Mawgate and Choir relays; it cannot see every place at once.
+2. Information moves by relay pulse, scouts and Veils, with delay. A cut relay makes late or contradictory orders and local autonomy.
+3. A Choir silences sound and spoken spellwork inside a field with a radius and a tell (men's mouths move without sound); hand signs, lights, wires and bellwire sigils still work. It does not silence a continent's telephones.
+4. A Mawgate moves Hushborn and carries a relay pulse, but it is not a portal to anywhere: it needs a route, an anchor in the veins, time and a cost; it can be sealed, diverted or isolated, each with a price for nearby veins and towns.
+5. A Veil brings back useful memories, but they are incomplete and its grasp of feeling is poor.
+6. When a node dies, the Hush does not instantly know who did it; it guesses from what survives.
+7. If a Hierarch is removed, its units do not all die; they fall back to the nearest relay's last order and grow clumsy.
+8. The Hush does not attack everything at once because it is short of material, routes, concealment and agreement; it times attacks.
+
+**Veils and the human systems (ADOPTED).** Veils are the Hush's attack on trust: a changed order, a family entered, a search party sent the wrong way, a survivor made to look guilty. A Veil copies a victim's mana signature and recent memories, so it can open a standard Vault Card if it learned the seal word; it cannot pass a middle-name lock, a consent phrase sealed before the attack, or a second officer's check over time (systems.md, "Vault Cards and custody"). Its calls leave ledger lines. In arc 1 this is how the heroes first prove a stolen face (outline/arc-1.md, ch 17).
+
+**Counters, each with a cost (fair play).** Husks: disciplined lines, aura weapons, barriers, controlled retreat, killing the relay. Stalkers: layered watches, sealed armor, light discipline, rear guards. Choirs: visual signals, timed orders, silent drills, attacks on the node. Veils: middle names, sealed consent phrases, clean light, cross-witnessing, controlled access. Mawgates: surveys, fault monitoring, deep water, isolation works, controlled sealing. Hierarchs: find the real dependency; never just a duel. No counter is perfect: tests give false results, signals can be copied, wards fail under overdraw, a sealed route can trap civilians.
+
+**The Pale and material limits.** Hushborn must feed; where they feed, the Pale spreads (dead mana, gray dust, quiet birds, failed devices). Killing a Hushborn does not give back what it ate; the Pale regreens over years, not at a commander's death.
+
+**Checks for every Hushborn scene.** A Veil does not say a true middle name or feel true feelings. The Hush does not know every human act at once. A Mawgate does not open without preparation. A Choir does not silence every device everywhere. A Hierarch is not brilliant and conveniently ignorant at the same time. A destroyed node does not come back without a source, a cost and a delay. Not every missing person can be brought back; death stays real.
 
 ## Spirits
 
@@ -70,7 +101,7 @@ Nobody announces a Veil, a graft or a general in public. The Crown Register writ
 
 #### The great spirit and the beasts
 
-**Great Spirit of Elysmar.** The deep mana veins hold a great spirit (public and Eden's view; its link to the planet's mind is secret until ch 770, bible/characters.md). It wants to help end the invasion. It divided itself into mechanical beast-spirits, and each one bonds with a chosen knight (not all can bond). Bond requires conviction + mana depth (usually 3 tones+).
+**Great Spirit of Elysmar.** The deep mana veins hold a great spirit (public and Eden's view; its link to the planet's mind is secret until arc 15, bible/characters.md). It wants to help end the invasion. It divided itself into mechanical beast-spirits, and each one bonds with a chosen knight (not all can bond). Bond requires conviction + mana depth (usually 3 tones+).
 
 **Every spirit beast is MECHANICAL and MAGICAL, and is an ANIMAL.** It is never human-shaped, and no mode of it is human-shaped. It has a plain animal body built from magical machinery: plate, joints, cables, a glowing core in the chest, and eyes of light. Its nature is shown in its name and its movement, not in speech.
 
@@ -102,7 +133,7 @@ A bond is a promise between a knight and one fragment of the great spirit. It is
 
 - **Eden Aster Argentine: [Corvine]**, black mechanical horse. Two modes only: (1) base form, a rideable mount, black with a faint gold line on the harness, which he calls and rides (Goten-style: it comes when needed, alone or with his armor); (2) armor layer, black barding and plate that folds over his back and shoulders in one beat (Varikion-style). No centaur mode and no weapon mode. When Eden rides it, [Exa] grows into a jousting lance ([Tilt Charge]); that is Exa's own change, not a Corvine mode. Corvine is separate from [Exa]: Exa is Eden's void power, not the horse. Sense: a path heard in the dark. Aid: a short charge that a crowd cannot stop.
 - **Lysette Maren Hollen: [Vesper]**, white mechanical falcon of light. Mode 1: rides on her shoulder; a small carrier for her black book and pencil. Mode 2: wing-layer that makes a short glide. Mode 3: a light cannon in the shape of a falcon's beak (Witness aid). Sense: a light seen in the dark (the Witness plant).
-- **Rowan Tallis: [Helio]**, golden mechanical lion. Mode 1: mount, big and slow, for carrying wounded students. Mode 2: armor layer of gold plate on the chest and shoulders, with a lion-head shield front. Mode 3: a riot shield (the [Sunward] sun glass in its face). Sense: a warm pull toward people who are hungry. Aid: Dawnbreak light.
+- **Rowan Tallis: [Helio]**, golden mechanical lion. Mode 1: mount, big and slow, for carrying wounded students. Mode 2: armor layer of gold plate on the chest and shoulders, with a lion-head shield front. Mode 3: a second broad shield face beside [Sunward] (owner order 2026-12-13). Sense: a warm pull toward people who are hungry. Aid: Dawnbreak light.
 - **Felix Ashgrove: [Murk]**, shadow mechanical panther. Mode 1: carries the rifle [Nera] inside its shadow; it brings the rifle up when Felix puts two fingers on the floor. Mode 2: a low sleek vehicle for escapes at night. Mode 3: a silent armor layer of dark plate. Sense: the path of a moving figure heard through a wall (the trail). Aid: silence.
 - **Crown Prince Valerius Aurenmark: [Gallow]**, black mechanical wolf. Mode 1: mount, fast on roads. Mode 2: armor layer of black plate over the greatsword arm. Mode 3: a sheath-line that holds [Kest] (the sword goes back into the line). Sense: the weight of a threat in the room. Aid: a ruling that makes a room still.
 - **Princess Seraphine Aurenmark: [Rusk]**, red mechanical fox. Mode 1: carries the red hatbox; the Mischief swap runs through it. Mode 2: small racing vehicle for the streets. Mode 3: a folding carbine (the back-up to [Liss]). Sense: a lie heard in a crowd. Aid: Mischief swap.
@@ -118,7 +149,7 @@ Spirit beasts rest in the Stillwater between calls (bible/systems.md). A bonded 
 
 #### Origin plot
 
-Reveal: the beasts are fragments of a spirit that is the planet's mind. Public and Eden: beasts of the deep veins. True link revealed at ch 770 (bible/characters.md). Bonds are introduced in arc 1 (Okoru's brass mark, Felix's panther) and grow through arcs 2 to 18. Mechanical nature is shown early, so the reveal of the great spirit feels earned.
+Reveal: the beasts are fragments of a spirit that is the planet's mind. Public and Eden: beasts of the deep veins. True link revealed in arc 15 (bible/characters.md). Bonds are introduced in arc 1 (Okoru's brass mark, Felix's panther) and grow through arcs 2 to 18. Mechanical nature is shown early, so the reveal of the great spirit feels earned.
 
 #### Canon check (owner order 2026-11-29)
 
@@ -130,19 +161,19 @@ Reveal: the beasts are fragments of a spirit that is the planet's mind. Public a
 
 ## Gods
 
-### The Ten Sovereigns (creator gods; lore reference). Hosts: bible/creatures.md. Reveals from ch 425 on.
+### The Ten Sovereigns (creator gods; lore reference). Hosts: bible/creatures.md. Reveals from arc 12 on.
 
 #### The Tenfold Covenant
 Before worlds, ten Sovereigns stood in the Tenfold Covenant: a tree of ten domains, each a root of reality. Together they made worlds. The Dragon Sepiroth kept the covenant's records and its treasury, which is why the Vault (and Eden's Gate) bear its name.
 
-Names: the Emperor's true name is Melsche. The shadow power is called Vacuss Door on the page; "Vacuss" is the Emperor's own word for it, and mortals who heard it through the Iron King's rite remember only that word (the true name Melsche is revealed at ch 340). Mortals remember none of the rest; the Lumen faith remembers one god (Ashkar).
+Names: the Emperor's true name is Melsche. The shadow power is called Vacuss Door on the page; "Vacuss" is the Emperor's own word for it, and mortals who heard it through the Iron King's rite remember only that word (the true name Melsche is revealed in arc 11). Mortals remember none of the rest; the Lumen faith remembers one god (Ashkar).
 
 #### The Ten (domain; what they made; where body and will are now)
 1. **Melsche, the Emperor of Void** (Eden is his reincarnation; Eden leads Thirteenth Vigil and the 12 Pillars obey Eden/Emperor) (a soul of the Void; always in black armor; lord of the Twelve Pillars). Ending. Made the Void, the boundary that lets things finish. Body: the Void and the Throne of Nothing. Will: never bound; gave itself to unborn Eden (PR 93).
 2. **Sepiroth, the Dragon of Heaven's Vault.** Keeping. Made memory, Heaven Gate and the Vault; Valkyries are its knights. Will: bound to the Vault's gate, which passes down the Valkyrie gatekeepers; Liora held it, then Eden (at her death).
 3. **Myrrhen, the Wellmother.** Flow. Made life-current. Dissolved her body into Elysmar as mana so mortals could make (Tenets). The Rejection is her body's instinct. Will: bound in a mortal line (now Clara Belmont).
 4. **Kaelthos, the Forgefather.** Form. Made matter and bodies. Body: Halveren's Crownspine. Will: Han Shuzhen of Qianlu.
-5. **Vehra, the Weaver.** Order. Made law, time, fate-threads. Designed the Binding. Fears mortals who can rewrite laws (the Lord stage). Will: Empress Dragomira of Volkhovar; jumps to Valerius (ch 545).
+5. **Vehra, the Weaver.** Order. Made law, time, fate-threads. Designed the Binding. Fears mortals who can rewrite laws (the Lord stage). Will: Empress Dragomira of Volkhovar; jumps to Valerius (arc 13).
 6. **Ashkar, the First Flame.** Light. Made sun and sight. Will: Rowan Tallis (Lirenne line). The Luminarch's "Ashkar" oracle is Vehra in disguise.
 7. **Niveth, the Dreamer.** Mind. Made thought and dreams; Eden's dream rooms exist in her domain. Will: Ishani of Saravant.
 8. **Thalos, the Tide.** Sea and weather. Deep water refuses the Hush (why deep sea breaks veins). Will: Admiral Kirana of Jayavara.
@@ -159,12 +190,12 @@ After the Devouring, Melsche wanted the eaten worlds' remnants ended (mercy); Se
 Melsche's weariness thinned the throne (BR 550, the Breach); Kaurveth's body pushed up at the pole, where Heaven Gate's nearness thins the sky. Vehra, through Volkhovar's oracle line, gave the Iron King the Rite (PR 93) to drag Melsche off his throne: with Ending gone and Keeping hidden, she could reweave the world without mortal will.
 
 #### Why the Rejection rejects Valkyries and Void-born
-Mana is Myrrhen's body; it accepts only what she birthed. Valkyries and Void-born are foreign. Eden lives because Void wraps him (absence cannot be refused). At the end Myrrhen accepts him (ch 795).
+Mana is Myrrhen's body; it accepts only what she birthed. Valkyries and Void-born are foreign. Eden lives because Void wraps him (absence cannot be refused). At the end Myrrhen accepts him (arc 16).
 
 #### Vault floors
-Ten floors, one per Sovereign's seal: 1-3 by ch 200, 4-6 at Heaven Gate (420-445), 7-9 by ch 560, 10 (Aurelune's seed, opened with Lysette) ch 590.
-Floor rules (owner order 2026-12-01; each is one sentence the reader can say; arc 9 plays floors 4-6): floor 4, take only what you can name the maker of (unnamed weapons turn on a thief); floor 5, every step is counted and may not be taken twice (a maze of white rooms with servitors that strike the repeated step); floor 6, there are no shadows, so the Door will not open and every lie is seen (guards of light strike what is untrue). The price of entry, paid at the door of the Vault at ch 420: one memory for each floor entered (the Vault takes only what is real). Floors 7-9 and 10 get their rules in the arcs that play them (written when those arcs are expanded).
-Kept Knights (P10, applied 2026-12-01): the Valkyrie champions of Heaven Gate, the Dragon's sworn knights; they appear at ch 428 and nowhere else under that name. In the Void (arc 16) they are called "the Vault's champions in the Void".
+Ten floors, one per Sovereign's seal: 1-3 after the seal's first crack (arc 6), 4-6 in the deep Vault (arc 11), 7-9 in arcs 12-13, 10 (Aurelune's seed, opened with Lysette) in arc 14.
+Floor rules (owner order 2026-12-01; each is one sentence the reader can say; arc 11 plays floors 4-6): floor 4, take only what you can name the maker of (unnamed weapons turn on a thief); floor 5, every step is counted and may not be taken twice (a maze of white rooms with servitors that strike the repeated step); floor 6, there are no shadows, so the Door will not open and every lie is seen (guards of light strike what is untrue). The price of entry, paid at the door of the deep Vault (arc 11): one memory for each floor entered (the Vault takes only what is real). Floors 7-9 and 10 get their rules in the arcs that play them (written when those arcs are expanded).
+Kept Knights (P10, applied 2026-12-01): the Valkyrie champions of Heaven Gate, the Dragon's sworn knights; they appear in arc 11 and nowhere else under that name. In the Void (arc 16) they are called "the Vault's champions in the Void".
 
 
 ## Gods and hosts
@@ -180,15 +211,15 @@ Kept Knights (P10, applied 2026-12-01): the Valkyrie champions of Heaven Gate, t
 
 #### The hosts
 1. **Eden Aster Argentine** (Verandel, 18). Melsche (by gift, unique) + Sepiroth (Gate, passed from his mother Liora, its previous host, at her death). Vacuss Door and Sepiroth Gate. Toll: the Chill; core drain. Known: see secrets.md. The only person ever to hold two.
-2. **Empress Dragomira** (Volkhovar, 44). Vehra. Power: Loom of Days (sees fate-threads across a city and tugs them: an ambush arrives late, a bridge cracks at the right second). Toll: she ages a season per great pull; looks sixty. Known to her inner court as her "Tenet"; the world calls her the Fate-Empress. Volkhovar's No. 1 rank rests on her and the Ice Legions. Antagonist. Vehra discards her at ch 540 (she dies refusing Vehra's last order: her one free act) and jumps to Valerius (545), whose Verdict resonates with Order.
-3. **Han Shuzhen** (Qianlu, 52), the Jade General. Kaelthos. Power: Living Mountain (raises walls, roads and fortresses from stone in an hour; reshapes a battlefield). Toll: his body turns to stone (left arm already jade-gray). Known worldwide; Qianlu's deterrent. Rival who can genuinely strain Eden (duel ch 125: Eden must open real doors and still only draws). Ally from arc 6, friend by arc 13. Kaelthos speaks through him ch 575.
+2. **Empress Dragomira** (Volkhovar, 44). Vehra. Power: Loom of Days (sees fate-threads across a city and tugs them: an ambush arrives late, a bridge cracks at the right second). Toll: she ages a season per great pull; looks sixty. Known to her inner court as her "Tenet"; the world calls her the Fate-Empress. Volkhovar's No. 1 rank rests on her and the Ice Legions. Antagonist. Vehra discards her in arc 13 (she dies refusing Vehra's last order: her one free act) and jumps to Valerius (545), whose Verdict resonates with Order.
+3. **Han Shuzhen** (Qianlu, 52), the Jade General. Kaelthos. Power: Living Mountain (raises walls, roads and fortresses from stone in an hour; reshapes a battlefield). Toll: his body turns to stone (left arm already jade-gray). Known worldwide; Qianlu's deterrent. Rival who can genuinely strain Eden (a duel during the Assembly, arc 3: Eden must open real doors and still only draws). Ally from arc 6, friend by arc 13. Kaelthos speaks through him in a late arc.
 4. **Admiral Kirana** (Jayavara, 31). Thalos. Power: Tidecall (currents, storms and the deep's refusal over a sea region). Toll: a day away from salt water and she sickens. Known; Jayavara's front holds because of her. Volkhovar and the Isthmus Company each try to buy or capture her (arc 8). Big-sister ally to Eden and Lysette.
-5. **Ishani** (Saravant, 20), a court astrologer's daughter. Niveth. Power: Sleepwalk (enter and reshape the dreams of everyone sleeping within sight; can put an army to sleep). Toll: she can never sleep or dream herself. Secret; Saravant's Maharaja keeps her as a hidden deterrent. She has wandered into Eden's dream rooms since the Assembly (ch 115). Trickster, ally with a price. Reveal ch 505.
-6. **Rowan Tallis** (Verandel/Lirenne, 18). Ashkar. Dormant as Dawnbreak. Awakened ch 470: Noonbringer (a sun-disc that burns the Pale clean in a valley). Toll: he burns his own warmth and memory of the night. Aurelis wants Ashkar "freed" (Rowan dead near a prepared priest); Eden protects him. Ashkar himself denounces the crusade through Rowan (ch 520).
-7. **Clara Belmont** (Verandel, 18). Myrrhen. Dormant as her healing Tenet (wilted things revive near her). The Tailor's Veil takes her shadow (ch 228) because Kaurveth wants the Wellmother's will in the Hush. Rescued ch 480; awakened as Wellspring (mends land, wells and bodies; first green grass in the Pale, ch 498). Toll: she feels every wound she heals.
-8. **Ambrose Kell** (Norhaven-born arms dealer, 41). Kaurveth's will. Power never named: whatever he wants, people want to give him. Toll: he can never be satisfied. Hidden even from himself until the Tailor whispers it (arc 2). Antagonist with a pitiable core; revealed ch 560. At the end Kaurveth is given an ending through him; Kell survives, emptied, ordinary, finally content (ch 790).
-9. **Lysette Maren Hollen** (Verandel, 18). Aurelune. Dormant as Witness (Beginning remembers where everything started). Liora saved her as a dying infant because the Dragon told her the child carried the Gardener. Awakens ch 580 as Seedtime (makes a new start possible: grows a beginning where something ended). Toll: whatever begins, she must let go of. Reveal ch 580; with Eden (Ending, Keeping) she closes the Wound (795).
-10. **Valerius Aurenmark** (from ch 545). Vehra, after Dragomira. He fights her will from inside: his Verdict versus her Loom. Strains Eden genuinely (arc 13 duel at the pole's edge). Masters her by ch 600 and binds her to time without power over mortals (793).
+5. **Ishani** (Saravant, 20), a court astrologer's daughter. Niveth. Power: Sleepwalk (enter and reshape the dreams of everyone sleeping within sight; can put an army to sleep). Toll: she can never sleep or dream herself. Secret; Saravant's Maharaja keeps her as a hidden deterrent. She has wandered into Eden's dream rooms since the Assembly (arc 3). Trickster, ally with a price. Reveal arc 12.
+6. **Rowan Tallis** (Verandel/Lirenne, 18). Ashkar. Dormant as Dawnbreak. Awakened in arc 12: Noonbringer (a sun-disc that burns the Pale clean in a valley). Toll: he burns his own warmth and memory of the night. Aurelis wants Ashkar "freed" (Rowan dead near a prepared priest); Eden protects him. Ashkar himself denounces the crusade through Rowan (arc 12).
+7. **Clara Belmont** (Verandel, 18). Myrrhen. Dormant as her healing Tenet (wilted things revive near her). A Veil takes her shadow (arc 8) because Kaurveth wants the Wellmother's will in the Hush. Rescued in arc 12; awakened as Wellspring (mends land, wells and bodies; first green grass in the Pale, arc 12). Toll: she feels every wound she heals.
+8. **Ambrose Kell** (Norhaven-born arms dealer, 41). Kaurveth's will. Power never named: whatever he wants, people want to give him. Toll: he can never be satisfied. Hidden even from himself until the Tailor whispers it (arc 2). Antagonist with a pitiable core; revealed arc 13. At the end Kaurveth is given an ending through him; Kell survives, emptied, ordinary, finally content (arc 15).
+9. **Lysette Maren Hollen** (Verandel, 18). Aurelune. Dormant as Witness (Beginning remembers where everything started). Liora saved her as a dying infant because the Dragon told her the child carried the Gardener. Awakens in arc 14 as Seedtime (makes a new start possible: grows a beginning where something ended). Toll: whatever begins, she must let go of. Reveal arc 14; with Eden (Ending, Keeping) she closes the Wound (795).
+10. **Valerius Aurenmark** (from arc 13). Vehra, after Dragomira. He fights her will from inside: his Verdict versus her Loom. Strains Eden genuinely (arc 13 duel at the pole's edge). Masters her in arc 14 and binds her to time without power over mortals (arc 15).
 
 #### Who knows (at series start)
 Han, Kirana, Dragomira: their powers are world-famous; that gods are inside them, nobody but Dragomira (and she believes Vehra serves her). Ishani: Saravant's Maharaja. Others: nobody.
@@ -221,22 +252,22 @@ Minds: Veils (scouts) < Hierarchs (generals, seven) < Kaurveth. Bodies: Husks < 
 - Rule: never the same method twice (engine/battle.md tricks 51-58).
 
 #### Named Colossi and Titans (set pieces)
-1. **Thrennos, the Drowned Bell** (Colossus, sea): a bell-shaped shell that rings silence; the Tidewright rides it. The Teeth, ch 244-249. Glimpsed on the horizon during the Winter Rotation, ch 34.
-2. **The Gray Shepherd** (Titan, land): a stooped giant that herds Husk tides with its breath. the Okarune shore of the Teeth, ch 284-290 (the set piece at 288-290).
+1. **Thrennos, the Drowned Bell** (Colossus, sea): a bell-shaped shell that rings silence; the Tidewright rides it. A war arc (arc 9). Glimpsed on the horizon during the Winter Rotation (arc 1 ch 34).
+2. **The Gray Shepherd** (Titan, land): a stooped giant that herds Husk tides with its breath. the Okarune shore (arc 10 set piece).
 3. **Ossuary Reef** (Titan, sea): a living reef of gray bone that moves under the Gray Sea and wrecks fleets. Ch 384-388, with Kirana.
-4. **Ubrak, the Silent Mountain** (Titan, mountain-walker): so large it has weather. Selvara, ch 489-494; the Thousandfold Knight debuts.
-5. **Lament** (Titan, the Choir of Choirs): its song can erase a nation's voice. The pole, ch 594-598.
-5b. **Gravemother** (Titan, sea): a whale-mountain that drinks tides; rises under Jayavara, ch 615-620.
-5c. **Cinderback** (Titan, land): a burning gray ridge that walks across the Endless Grass, ch 628-632.
-5d. **The Weeping Crown** (Titan, land): carries a ruined city on its back; walks on Norhaven, ch 642-646.
-6. **The Hollow Gate** (Titan that is a living Wound-mouth): ch 782-786, before Kaurveth's body.
-7. **Kaurveth's body** (Sovereign scale): ch 786-790.
-Colossus skirmishes also at 223 (a Wallbreaker at the Teeth), 296 (Ashen Highlands), 365 (sea), 470 (Skyspine), 566 and 578 (polar fronts).
+4. **Ubrak, the Silent Mountain** (Titan, mountain-walker): so large it has weather. Selvara, the Long Day (arc 14); the Thousandfold Knight debuts.
+5. **Lament** (Titan, the Choir of Choirs): its song can erase a nation's voice. The pole (arc 14).
+5b. **Gravemother** (Titan, sea): a whale-mountain that drinks tides; rises under Jayavara (arc 14).
+5c. **Cinderback** (Titan, land): a burning gray ridge that walks across the Endless Grass (arc 14).
+5d. **The Weeping Crown** (Titan, land): carries a ruined city on its back; walks on Norhaven (arc 14).
+6. **The Hollow Gate** (Titan that is a living Wound-mouth): arc 15, before Kaurveth's body.
+7. **Kaurveth's body** (Sovereign scale): arc 15.
+Colossus skirmishes also in the war arcs (arcs 9-14).
 
 #### Politics of titans
-- Command: the Titan Accord (Assembly, ch 268) fights over who commands joint forces when a titan crosses borders; Volkhovar refuses to put the Ice Legions under anyone.
+- Command: the Titan Accord (Assembly, arc 9) fights over who commands joint forces when a titan crosses borders; Volkhovar refuses to put the Ice Legions under anyone.
 - Cost-sharing: who pays for veinspears and flight-spirit/air support; Ezharan bargains its Sandneck for shared costs (arc 6).
-- Titan-bone trade: Hush flesh from dead giants is worth fortunes (grafts, research). The Lanternhouse and Volkhovar race to buy corpses; Eden burns them, which makes enemies (ch 290, 389).
+- Titan-bone trade: Hush flesh from dead giants is worth fortunes (grafts, research). The Lanternhouse and Volkhovar race to buy corpses; Eden burns them, which makes enemies (war arcs).
 - Blame: nations accuse each other of letting titans pass their coasts toward rivals.
 
 
@@ -267,7 +298,7 @@ The public knows the Black Thirteen only as a half-believed legend: thirteen bla
 
 #### The Ten and the Three
 - **The Twelve Pillars** (owner order 2026-12-01): the strongest and most loyal of the Emperor's subordinates. The full table (number, name, armor, weapon, ability, opening chapter, soldiers added) is in bible/kits.md, section Pillars. They live in Eden's Door and never remove their armor.
-- **Opened at the start:** Vesk (X), Gorrath (IX), Mirelle (VIII). Later openings: Hald (VII) ch 80, Sefa (VI) ch 240, Lysandre (V) ch 300, Kaedros (IV) ch 350, Ombrevar (III) ch 380, Oriane (II) ch 410, Nihl (I) ch 390 as a rival who becomes a test (reveal ch 515).
+- **Opened at the start:** Vesk (X), Gorrath (IX), Mirelle (VIII). Later openings and their planned arcs: bible/kits.md, Pillar table.
 - **Three are not yet opened:** XI, XII and XIII (names in kits.md). They stay in the Void until the Throne of Nothing (arc 16-17).
 - **The Tutor is not one of the Thirteen.** He is Melsche's echo: a soul of the Emperor's own circle, who teaches Eden in the dream. He always wears black armor.
 
@@ -295,7 +326,7 @@ NAMING (owner order 2026-12-01; input/rules/world-lock.md section 3): the main n
 #### Why they come
 1. Hunger, and the Rejection: Elysmar's mana unmakes foreign beings. Hushborn survive only by draining land until it can no longer refuse. They must keep eating.
 2. The throne: Kaurveth, the Starving King, wants to sit on the empty Throne of Nothing. He needs the Crown of Nothing, the Emperor's essence, which now wraps Eden. With it, the Hush would pour into every world.
-3. So they hunt the vessel. Veils are scouts. The front deliberately stalls before Verandel: Kaurveth wants the essence intact, and the Hush fears the Void it was crushed under (reveal ch 230).
+3. So they hunt the vessel. Veils are scouts. The front deliberately stalls before Verandel: Kaurveth wants the essence intact, and the Hush fears the Void it was crushed under (reveal arc 6).
 
 #### Spread
 It moves through the mana veins in rock. Fast on land, very slow over deep ocean. Land bridges and straits are where wars are fought.
@@ -306,19 +337,19 @@ It moves through the mana veins in rock. Fast on land, very slow over deep ocean
 - Choirs: bloated nodes that "sing" silence over a battlefield, killing voice commands and spell chants. Kill the Choir and sound returns in a rush.
 - Mawgates: living tunnels that move Husks under walls.
 - Veils: infiltrators.
-- Hierarchs: generals with human-level minds and a theme borrowed from a dead world. Seven known. General-class monsters and the key enemy figures are in `bible/creatures.md` (owner order 2026-11-29). In arc 1 the general is Tharn, the Nest-Keeper: a silhouette in ch 34, a hint in ch 45, blocked in ch 50; never fought face to face in arc 1.
-- Kaurveth: never seen north of the pole. Secretly the fallen tenth Sovereign, god of Want (bible/creatures.md; reveal ch 440). The Hush is his body; his will is bound in a mortal, Ambrose Kell (reveal ch 560).
+- Hierarchs: generals with human-level minds and a theme borrowed from a dead world. Seven known. General-class monsters and the key enemy figures are in `bible/creatures.md` (owner order 2026-11-29). In arc 1 the general is Tharn, the Nest-Keeper: a silhouette in ch 34 and a blocked nest in ch 42; never fought face to face in arc 1.
+- Kaurveth: never seen north of the pole. Secretly the fallen tenth Sovereign, god of Want (bible/creatures.md; reveal arc 12). The Hush is his body; his will is bound in a mortal, Ambrose Kell (reveal arc 13).
 
 #### Veils
 - Drink a person's shadow (mana silhouette) over one night. The victim falls into the Hush, conscious; the body turns to gray dust by dawn.
 - The Veil gains face, voice, recent memories, skills, mana signature. Old feelings come through flat (facts of love, not the feeling).
 - Tells: shadow does not move with breath (Vacuss Door senses it at a glance); true gray form in Inead's light; cannot speak the victim's middle name; the eyes go flat gray for ONE breath in clean light (a mana-lamp at full white, a ward-lamp's white light, or Inead's gold light — ordinary sun and fire do not do it); animals that loved the victim avoid it. Say "the eyes went gray", never "ash".
-- Victims stay tethered while their Veil lives. Killing the Veil with an ordinary blade severs them forever. Killing it with a relic while speaking the victim's middle name, from inside the Hush, could pull them back. Eden learns this at ch 105 and realizes he severed Corentin Hollen in PR 110 because he never knew his middle name. Clara Belmont, replaced ch 228 (revealed 262), is kept tethered by imprisoning her Veil alive and pulled back at ch 480. Corentin cannot be saved.
+- Victims stay tethered while their Veil lives. Killing the Veil with an ordinary blade severs them forever. Killing it with a relic while speaking the victim's middle name, from inside the Hush, could pull them back. Eden learns this in arc 2 and realizes he severed Corentin Hollen in PR 110, and Pella Dunmore in arc 1, because he never knew their middle names. Clara Belmont, replaced in arc 8, is kept tethered by imprisoning her Veil alive and pulled back in arc 12. Corentin cannot be saved.
 - Gray Grafts (bible/groups.md) are slivers of Veil flesh; grafted humans slowly become Hushborn.
 - The Tailor: Kaurveth's spymaster, oldest Veil in Halveren, recorded since PR 40. Wore the Argentine physician Aubrec Wendell to kill Liora (PR 104); now wears vice-headmaster Halvard Strent. Sponsors the Ashen Crowns.
 
 
-#### Veil look and manner (owner order 2026-11-25; use from ch 3)
+#### Veil look and manner (owner order 2026-11-25; used from arc 1 ch 1)
 A Veil looks right at first and wrong the longer you watch. Skin like paper; one fixed smile; the mouth and voice come one beat late. Its shadow is its true body: flat on the floor when the Veil is calm, but it lags behind the person's movements, and when the Veil feeds or is angry the shadow lifts off the ground in ribbons. Veils take voices as well as shadows: a feeding Veil can speak in a layered chord of the voices it has drunk (the dead say its sentences). Telephone exchanges and lines are its hunting ground: it copies voices from calls and lures the next victim ("Your mother rang. Come to the exchange"). In Inead's gold light the person's skin turns to glass and the true body shows, gray, many-jointed, eyeless. Its death: the voices stop one by one, then gray dust.
 
 #### Veil stages (owner order 2026-12-08: a Veil fights like a monster, not a servant)

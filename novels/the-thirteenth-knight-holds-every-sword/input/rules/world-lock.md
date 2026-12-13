@@ -278,7 +278,7 @@ To promote PROPOSED to ADOPTED, record why the story needs it, where it is first
 | Chapter count | LOCKED | novel.md N8 | No fixed total. The old 600-1000, 620 and 835 plans are not targets. Chapters are added or cut only for cause and pacing. |
 | Arc map | ADOPTED | outline/series.md | Sixteen arcs. The number of arcs is OPEN; an arc may be split or merged when its causal chain needs it. |
 | Old 18-arc plan, arc-2 to arc-18 outlines | RETIRED | output/archive/superseded-2026-12-13-pre-restart/ | Reference only. A useful old event returns only through a new arc beat. |
-| Old prose ch 1-96 | RETIRED | same archive, migration-map.md | Not canon text. Usable scenes are listed in the migration map. |
+| Old prose ch 1-96 | RETIRED | the same archive's migration map | Not canon text. Usable scenes are listed in the migration map. |
 | Eden's age | LOCKED start, ADOPTED end | bible/timeline.md | 18 at the start (born 3 March PR 94); the story ends about PR 128, age about 34 (30-35 allowed). |
 | Visible time | ADOPTED | bible/timeline.md | No unexplained jump over four months. A jump of one to four months needs a dateline and one concrete change. |
 | Ending and Nexus | LOCKED | outline/series.md, arc 16 | Elysmar's conflict is fully resolved first. Then one quiet sign of another world. No portal, no new enemy, no cliffhanger. "Nexus" is a working label only (OPEN). |

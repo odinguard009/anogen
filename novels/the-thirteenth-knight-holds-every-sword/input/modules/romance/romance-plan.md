@@ -1,69 +1,45 @@
-# Romance plan (stages per pair; owner design 2026-11-30)
+# Romance plan (stages per pair; owner design 2026-11-30, rebuilt by arc 2026-12-13)
 Kind: PLAN | Owns: romance stages per pair | Not here: fixed bonds -> bible/relationships.md
-Owner design: Eden cannot feel at the start. Lysette loves Rowan first, unreturned. Seraphine has a crush on Eden first, then moves on. Felix loves Seraphine. Valerius and Ishani are rivals who become partners. Chapter numbers follow the outline (outline wins). Conflicts and the lake schedule are in the sections below.
 
-1. Seraphine -> Eden (unrequited; ends in a gentle refusal)
-- S0 seed (1-12): hidden behind teasing; the lake is a hint (ch 4), a tell (ch 10).
-- S1 notice (13-60): sees Eden look at Lysette (ch 60); steps aside.
-- S2 turn (60-141): laughs more with Felix.
-- S3 refusal (142): confesses her card count; he refuses gently and plainly.
-- S4 (143 on): falls for Felix; stays kind to Eden.
-- Window: 1-142.
+Owner design kept: Eden cannot feel at the start; Lysette loves Rowan first, unreturned; Seraphine has a crush on Eden first, then moves on; Felix loves Seraphine; Valerius and Ishani are rivals who become partners. Owner order 2026-12-13 adds: slow, reciprocal and earned; no stage is due because a quota says so; each person keeps an independent life; confession, then engagement well before the final battle; wedding after the war. Stages are placed by ARC (series.md); chapter numbers exist only in carded arcs (arc 1). The camera never enters Eden's feelings (RR7); his warmth is shown by behavior: he waits, remembers, changes a routine, gives an exact answer instead of an easy one, lets her see a mistake.
 
-2. Lysette -> Rowan (unrequited; she fears new love ends the same)
-- L0 seed (1-20): watches Rowan more than the work needs; notes his mistakes, gently.
-- L1 doubt (20-26): doubts her picture of Rowan.
-- L2 fade by choice (60-100): lets him go on purpose; calls it sense.
-- L3 unhealed (101-127): cannot look at him (ch 119).
-- L4 seen (128): Rowan notices, too late; kind; no words of love.
-- Window: 1-128.
+## 1. Eden and Lysette
+- A Recognition (arcs 1-3, ages 18-20): the rooftop and the handkerchief are their first meeting (arc 1 ch 1); the Ball roof and the dance (ch 26); the scarf at the Wall (ch 33); she keeps the question "Fine?" (ch 44). Arc 2: friends with friction about secrecy. Arc 3: she learns he is the Thirteenth from her own evidence; the rupture (he killed her brother's Veil); the first repair at the graduation ball.
+- B Friendship with friction (arcs 4-6, ages 20-23): duties put them in different places; letters, a returned book, a shared object; they disagree about law, secrecy and risk; she stops treating him as a case; he stops treating her attention as a threat.
+- C Trust under pressure (arcs 7-10, ages 23-27): they hurt each other once through a real disagreement (arc 8) and repair it by changed behavior; she sets a boundary: she cannot build a life with someone who decides everything alone; he answers with sustained action.
+- D Confession (arc 12, age about 29): after the Liora truth (arc 11) and enough ordinary shared life; Lysette says what she wants without asking for an answer; later Eden names what he can honestly offer; first kiss in a quiet scene after a hard but settled talk, never in battle; they become a couple with practical limits.
+- E Engagement (arc 13, age about 30): private; the two plain rings from Liora's forge ("Not yet. For whoever he loves."); they talk about where to live, public attention, duty, and her career staying hers.
+- F Final war and after (arcs 14-16): stable but not frictionless; she decides as much as he does; wedding in arc 16.
 
-3. Felix -> Seraphine (quiet, returned)
-- F0 (1-40): devotion shown by small acts.
-- F1 (40-120): notices her fear and laughter; counts her swaps.
-- F2 first laugh together (after 140; milestone 147): they laugh together, plainly.
-- small moment (148-465): a shared action or object (a held sleeve, a map, a covered car); no declaration. Used in arcs 4 and 5.
-- F3 confession (466): partners; wedding 828.
-- Window: 1-466.
+## 2. Lysette -> Rowan (real, then outgrown)
+- L0 seed (arc 1): she watches Rowan more than the work needs (ch 2, 5, 10).
+- L1 doubt (arc 1): she sees him choose Clara (ch 18, 36).
+- L2 fade (arc 1 ch 39 to arc 2): she sees she loved an image of him, not the man; nobody is humiliated.
+- L3 done (arc 2): friendship without pain. Rowan stays kind and never knows the details; he is not made foolish.
 
-4. Eden -> Lysette (the slow thaw; Eden cannot feel at the start)
-Cause (bible/systems.md section 15): Liora's Keeping seal closes his feelings and that night's memory. It erodes when he chooses again, and when warmth returns; Lysette matters most. Chill cools him for hours. The camera never enters his feelings; the thaw shows only in actions and objects.
-- E0 flat (1-25): counts; one plain line; smiles only at his household.
-- E1 first smile (26): smiles at Lysette once.
-- E2 counting slips (27-84): miscounts near her; nobody says so.
-- E3 the scarf (84): she keeps it on her left side; he does not reach for it.
-- E4 the name (110, 115): a name he does not say.
-- E5 rupture (141): asks if he killed her brother; he answers in one true line.
-- E6 crack (175; ball 198-200): "body data, not named feeling".
-- E7 she keeps a distance and watches (155, 159), E8 she sends or says one line (156, 200), E9 she walks out beside him in silence (198): the arc 4 stage codes, in outline/arc-4.md.
-- "small moment" (141-449): any other beat of this pair, shown as an action or an object (lamp, scarf, tea, a note); no words of love before 450. Used in arcs 4 and 5 instead of a stage code.
-- E10 first kiss (500): owner note 2026-11-30: after the kiss, a few plain words between them (one or two short lines that answer each other).
-- Confessions: Lysette at 450; Eden with his first kiss at 500 (owner decision 2026-11-30). Engagement (lamaran) at 637 (Conflicts, item 1).
+## 3. Seraphine -> Eden (a crush that ends kindly)
+- S0 seed (arc 1): teasing; the Ball escort ask (ch 21); she saw the gold seam (ch 25) and tells no one.
+- S1 notice (arc 2): she sees Eden look at Lysette.
+- S2 turn (arc 2-3): she laughs more with Felix.
+- S3 refusal (arc 3): Eden refuses plainly and gently; she has her own life beyond him.
 
-5. Valerius <-> Ishani (rivals, then partners)
-- V0 meet (131, moved from 115): she sits at the Saravant table; they spar over a memo.
-- V1 banter (132-200). V2 dream war (550-585). V3 partner (830).
+## 4. Felix and Seraphine
+- F0 (arcs 1-2): devotion by small acts (sugared nuts, carrying sacks, covering her back at the Wall).
+- F1 first laugh together (arc 2).
+- F2 lost at sea and found (arc 9).
+- F3 confession (arc 10); partners; wedding (arc 16).
 
-6. Rowan <-> Clara (support, then true love)
-- R0 (1-60). R1 (60-100: the burn and the apology, ch 99). R2 (101-121: "Beside."). R3 (150 on; host grief is later).
+## 5. Rowan and Clara (their own track)
+- R0 (arc 1): the Ball invitation (ch 2), the dance, the honest talk on the storm watch (ch 39); Clara challenges his habit of carrying everyone.
+- R1 (arcs 2-7): steady; she is not only protected.
+- R2 (arc 8): her face is taken; he does not stop looking.
+- R3 (arc 12): she is pulled back; they confess; wedding (arc 16).
 
-Guard: directed crushes count only real tells (crush_tells) inside their windows; partner beats are actions and objects; no declaration before its confession chapter (reveal-guard); no romance in a tense or grief scene; no sexual content (ERROR). Phrase matching is a proxy. The enforced contract is the outline `romance:` stage tag plus the critic.
+## 6. Valerius and Ishani
+- V0 meet (arc 3, the Assembly): rivals over a memo.
+- V1 rivalry with respect (arcs 3-10).
+- V2 partnership (arc 13, when Vehra seeks him).
+- V3 wedding (arc 16).
 
-## Conflicts (owner decisions; the default is recorded here)
-1. Engagement (lamaran) at 637, after both confessions (450, 500), per input/modules/romance/romance-plan.md. The earlier 600 proposal is retired (owner decision 2026-11-30).
-2. Seraphine's refusal: characters.md now says 142 (aligned with the outline).
-3. Valerius-Ishani meet: bible/relationships.md says ch 115; ch 115 is now Eden's dream. Default: ch 131.
-4. Lysette's crush on Rowan: plant L0-L1 in chapters 5-26 (tags in outline/arc-1.md: 6, 10, 19; L1 doubt at 24-25 is still for the Planner).
-
-## Lake schedule (origin of Seraphine's crush: hint first, full story later)
-- ch 4: "You were twelve... you told me something about the water" (hint, in place).
-- ch 10: "you would save me, right?" (tell, in place).
-- Full account: after the refusal at 142, Eden tells her what happened at the lake. Default: ch 143 (owner decision).
-
-## Restart note (2026-12-01)
-The old chapters 1-250 are archived and are not canon; only chapter 1 exists as new text. There is nothing to retrofit. The stage beats live in the outline `romance:` tags of arcs 1-5 (arcs 1-2 carry the tags written on 2026-12-01 for the lines whose beat is already in the outline text; every other line says `romance: none` until the Planner adds a stage). Gaps romance_check.py still reports are plan gaps for the Planner, not text bugs.
-
-## Outline rule for arcs 4-18 (block outlines)
-Every block of five chapters carries one romance stage for each active pair in the block ("romance: E3 (Eden-Lysette, scarf)") and one comedy beat, so the plan survives the expansion into chapter lines.
-
-Plan notes carried over: (1) the Lysette passage at ch 119 must not enter Eden's feelings (RR7): the camera shows her hand move to her coat and he does not explain it; (2) in ch 10 Lysette's irritation is at the rumor about the lake, not at Seraphine or Eden, so it does not read as jealousy over Eden (L0).
+## Rules
+No sexual content (ERROR). No romance beat inside a tense or grief scene; it goes before or after. A couple may be absent because they live elsewhere; on return, show what the distance changed. No confession only because death is near; no jealousy loops after maturity; no misunderstanding fixed by one honest question. Directed crushes count only real tells inside their windows (romance-pairs.json). The `romance:` tag on every outline line names the stage of each active pair.

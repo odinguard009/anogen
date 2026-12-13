@@ -144,7 +144,7 @@ Someone in the back was already trading sweets for a better place.
 
 Eden sat where he could see the stage and the doors. Old habit.
 
-Felix Ardent found Eden in the back row and dropped beside him.
+Felix Ashgrove found Eden in the back row and dropped beside him.
 
 "You look like a man at his own funeral," Felix said. "I look normal," Eden said.
 
@@ -156,7 +156,7 @@ Felix Ardent found Eden in the back row and dropped beside him.
 
 Lysette sat two rows ahead with the committee girls. Her back was straight. Her pen was ready.
 
-Seraphine, a girl from another class, sat near the aisle with two friends. She kept looking toward the stage, then toward Eden, then toward the hat.
+Princess Seraphine Aurenmark, of the Crown Aurenmark family, sat near the aisle with two friends. She kept looking toward the stage, then toward Eden, then toward the hat.
 
 Eden did not like that. The teacher called names.
 
@@ -200,7 +200,7 @@ Felix saw it too. Seraphine's fingers felt along the folded slips, not grabbing,
 
 She pulled one out. The teacher read it.
 
-"Lantern Ball four," he said. "Seraphine Vale and—" Seraphine looked straight at Eden.
+"Ball four," he said. "Seraphine Aurenmark and—" Seraphine looked straight at Eden.
 
 Felix coughed. It was a loud, ugly cough.
 
@@ -236,7 +236,7 @@ Rowan went anyway. He reached into the hat and pulled out a slip with a big grin
 
 The teacher unfolded it.
 
-"Lantern Ball nine," he said. "Rowan Tallis and Clara Wynn. South route. Old well. Boat-store on the lake. West stairs."
+"Ball nine," he said. "Rowan Tallis and Clara Belmont. South route. Old well. Boat-store on the lake. West stairs."
 
 Rowan turned and threw both hands up. "Yes!" he said.
 

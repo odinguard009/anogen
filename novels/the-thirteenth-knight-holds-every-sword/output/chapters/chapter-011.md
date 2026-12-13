@@ -1,6 +1,6 @@
 # Chapter 11: Fine
 
-The arms yard at Hallowcrest was cold on Monday morning, and the frost on the stone lines made every step sound sharper than it should. Eden Wren stood in the second row with an issued academy lance in both hands and tried to look like a student who belonged there. Instructor Okoru walked in front of the class with his hands behind his back, his iron arm dull in the gray light.
+The arms yard at Hallowcrest was cold on Monday morning, and the frost on the stone lines made every step sound sharper than it should. Eden Wren stood in the second row with an issued academy lance in both hands and tried to look like a student who belonged there. Instructor Tesfane Okoru walked in front of the class with his one hand behind his back, the empty sleeve pinned flat.
 
 "Feet," Okoru said. The class moved.
 
@@ -11,7 +11,7 @@ The issued academy lance was heavier than it looked. The shaft was plain wood. T
 Eden held it the way the others held it. Not too good.
 Not too bad. That was the work.
 
-Around him, students breathed out white air and tried to look ready. Rowan was two rows over, too eager. Felix stood beside Eden, loose and easy, like the cold had not been invited to touch him. Valerius Crowe, a Year 5 noble boy, stood in the first row, straight-backed, clean gloves, eyes forward.
+Around him, students breathed out white air and tried to look ready. Rowan was two rows over, too eager. Felix stood beside Eden, loose and easy, like the cold had not been invited to touch him. Crown Prince Valerius Aurenmark stood in the first row, straight-backed, clean gloves, eyes forward.
 
 Of course. Okoru stopped in front of Eden.
 
@@ -38,7 +38,7 @@ Felix leaned in a little. "You look like you're holding a broom," Felix whispere
 
 Felix went still. Eden almost smiled.
 
-Almost. Okoru walked to the rack and tapped one blunt lance head with his iron fingers.
+Almost. Okoru walked to the rack and tapped one blunt lance head with his scarred knuckles.
 
 The sound was clean.
 
@@ -50,7 +50,7 @@ Okoru looked at him. Rowan lowered his hand.
 
 "Good question," Felix murmured. Okoru's eyes moved across the rows.
 
-"Valerius Crowe," he said. Valerius stepped forward.
+"Valerius Aurenmark," he said. Valerius stepped forward.
 
 "Yes, sir." "Good footwork. Bad habit of waiting for praise."
 
@@ -60,7 +60,7 @@ The laughter died on its own. "Eden Wren," Okoru said.
 
 Eden's stomach went tight. "Yes, sir."
 
-"With Crowe." Felix made a soft sound through his teeth.
+"With Aurenmark." Felix made a soft sound through his teeth.
 
 Valerius turned. His face was calm.
 
@@ -129,7 +129,7 @@ Eden waited. He could feel the class watching.
 
 He could feel Valerius watching. He could feel his own heart trying to run ahead of him.
 
-Okoru's iron arm flexed once. "Fine," he said.
+Okoru's hand flexed once. "Fine," he said.
 
 The class flinched. It was not a kind word.
 

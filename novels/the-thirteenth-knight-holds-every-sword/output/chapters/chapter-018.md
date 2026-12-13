@@ -30,7 +30,7 @@ This time he stepped on Felix. "Why are you like this?" Felix asked.
 
 "I am learning," Rowan said. "Learn away from my feet."
 
-Clara Wynn came in with a stack of folded band cloth. She stopped in the doorway.
+Clara Belmont came in with a stack of folded band cloth. She stopped in the doorway.
 
 Rowan froze. Felix looked from Rowan to Clara.
 

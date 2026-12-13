@@ -34,7 +34,7 @@ Rowan looked at the pile. It was upside down. He turned it over.
 
 "That is how piles work," Lysette said.
 
-Felix Ardent sat by the window with his own stack. He counted under his breath, tapped each slip, and moved it to the left.
+Felix Ashgrove sat by the window with his own stack. He counted under his breath, tapped each slip, and moved it to the left.
 
 Then he did the same slip again.
 
@@ -224,7 +224,7 @@ Rowan looked offended.
 
 Lysette turned the slip over.
 
-"Lantern Ball nine," she read. "Rowan Tallis. Clara Wynn."
+"Lantern Ball nine," she read. "Rowan Tallis. Clara Belmont."
 
 Rowan smiled at Clara's name.
 

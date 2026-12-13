@@ -1,6 +1,6 @@
 # Chapter 12: Warrant
 
-Lysette Hollen reached the lake boat-store before the first bell on Tuesday morning with the warrant folded inside her coat and three people behind her. The back path was still wet from night rain, the trees dripped, and the new brass lock on the boat-store door shone like it had no shame. Rowan Tallis carried his school shield on his arm, Clara Wynn held the medicine bag from the infirmary, and Felix stayed back by the trees to watch the road.
+Lysette Hollen reached the lake boat-store before the first bell on Tuesday morning with the warrant folded inside her coat and three people behind her. The back path was still wet from night rain, the trees dripped, and the new brass lock on the boat-store door shone like it had no shame. Rowan Tallis carried his school shield on his arm, Clara Belmont held the medicine bag from the infirmary, and Felix stayed back by the trees to watch the road.
 
 Lysette did not look at the lock for long. She looked at the man standing in front of the door.
 

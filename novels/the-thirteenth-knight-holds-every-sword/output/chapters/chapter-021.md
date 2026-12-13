@@ -10,7 +10,7 @@ Because lists were dangerous. Felix leaned on the chair beside him.
 
 "More than usual." "That's your face."
 
-Felix grinned. Seraphine Vale arrived before Eden could stand up.
+Felix grinned. Princess Seraphine Aurenmark of the Crown Aurenmark family arrived before Eden could stand up.
 
 She came in fast, as she always did, with her hair tied back and two boys behind her carrying a box of band papers.
 
@@ -393,7 +393,11 @@ Still in trouble. He stayed on the roof until the bell rang below.
 
 The sound came up through stone and cold air.
 
-He stood up, brushed his hands on his coat, and took one last look at the yard. If Lysette came looking, she would find him.
+He stood up, brushed his hands on his coat, and took one last look at the yard below.
+
+Light strings were already going up along the paths for the ball.
+
+Too soon, he thought, much too soon already. If Lysette came looking, she would find him.
 
 That should have scared him. It did.
 

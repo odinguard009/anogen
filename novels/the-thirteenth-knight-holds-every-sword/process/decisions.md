@@ -814,3 +814,25 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - B2 (owner-approved, integrated): Normal armor-first rule before Hushborn/Veil combat. Emergency exception allows one brief immediate defensive action before armor activation when no practical time/waiting creates immediate serious harm; activate armor at first practical opening; risk remains real. Updated world-lock.md 10b.
 - Tenet/Unbind (owner order 2026-12-13): no fixed limit for Tenet and Unbind for any character; more use/training makes them stronger (bankai-like growth). Normal fatigue/strain/tactical risk remain; no permanent Unbind price. Updated world-lock.md and bible/systems.md key sections.
 - Note: arc-8/arc-12 had Clara-victim/tether plot refs removed to satisfy B1 + owner Clara constraint; future arc plot details may need owner review when those arcs are planned in detail.
+
+## 2026-12-13 Appearance canon guard (owner correction)
+- Owner reported: Ch1 described Lysette hair as brown; canon is silver hair (Hollen trait, see characters.md).
+- Fix applied: `output/chapters/chapter-001.md` line describing Lysette corrected to silver hair + thin braid (canon-consistent).
+- Scan evidence: searched promoted chapters for hair-color descriptors; only Ch1 had explicit wrong "brown hair" for Lysette. No other explicit Lysette hair-color mismatch found by pattern scan.
+- Prevention: created `process/records/appearance-guard.md`. Before writing first-appearance descriptions and before gate/publish, verify physical descriptors against `input/bible/characters.md`; run quick grep for character name + hair/eye/skin color terms in new chapter.
+
+## 2026-12-13 Appearance/name canon audit (owner-requested pause)
+- Scope: checked promoted chapters 1-22 for character description/name mismatches against `input/bible/characters.md`.
+- Fixed:
+  - Ch1 Lysette: brown hair -> long silver hair, loose, thin braid (canon).
+  - Ch2/4/5/7/15 Felix Ardent -> Felix Ashgrove.
+  - Ch2/4/7/8/12/14 Clara Wynn -> Clara Belmont.
+  - Ch7/16/21 Seraphine Vale -> Seraphine Aurenmark (and first mention clarified as Crown Princess where needed).
+  - Ch11/12/14/16/20/21 Valerius Crowe -> Valerius Aurenmark (and first mentions clarified as Crown Prince where needed).
+  - Ch11/16 Tesfane Okoru: removed invented "iron arm/iron fingers" -> canon one-armed, scarred knuckles/one hand.
+- Verification: grep for `brown hair|Felix Ardent|Clara Wynn|Seraphine Vale|Valerius Crowe|iron arm|iron fingers` in output chapters = 0 matches.
+- Permanent guard implemented:
+  - `tools/appearance_check.py` checks banned wrong names/surnames and Lysette/Okoru appearance mismatches.
+  - `tools/gate.py` now runs `appearance_check.py` as `appearance canon` gate.
+  - `process/records/appearance-guard.md` updated with canonical names + mandatory pre-draft lookup + check command.
+- Remaining validate errors are mostly process-debt (missing summaries/records, uncommitted state), not appearance/name canon mismatches.

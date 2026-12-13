@@ -172,7 +172,7 @@ Lysette reached the desk first.
 
 Eden stopped a step behind her.
 
-Felix Ardent, a boy in Eden's class, arrived from the other side, carrying two bread rolls and wearing his uniform like he had fought it and lost. His rank badge sat crooked on his collar, the same kind of rank badge on uniforms every student wore.
+Felix Ashgrove, a boy in Eden's class, arrived from the other side, carrying two bread rolls and wearing his uniform like he had fought it and lost. His rank badge sat crooked on his collar, the same kind of rank badge on uniforms every student wore.
 
 "You missed breakfast," Felix said to Eden.
 
@@ -312,7 +312,7 @@ Felix grinned.
 
 "Yes."
 
-"Clara Wynn said yes?"
+"Clara Belmont said yes?"
 
 "Yes," Rowan said. "Why do you keep saying her whole name?"
 

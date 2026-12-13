@@ -162,6 +162,12 @@
       "not_here": "the canon itself -> bible/; secrets -> rules/reveal-guard.json"
     },
     {
+      "path": "input/rules/appearance-guard.json",
+      "kind": "RULE",
+      "owns": "banned wrong character names/surnames and appearance mismatches (checked by appearance_check.py)",
+      "not_here": "canon profiles -> input/bible/characters.md"
+    },
+    {
       "path": "input/rules/lang-exceptions.json",
       "kind": "RULE",
       "owns": "words and phrases the language-rule check must not flag",

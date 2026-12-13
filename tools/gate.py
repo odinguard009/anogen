@@ -26,7 +26,7 @@ RECORD_STEP = ("no summary in summaries.md", "not committed")
 
 def extra_gates(n):
     out = []
-    for name, args in (("world", ["tools/world_check.py", f"{n}-{n}"]), ("language rules", ["tools/lang_check.py", f"{n}-{n}"]), ("AI tells", ["tools/ai_tells.py", f"{n}-{n}"]), ("introductions", ["tools/intro_check.py", f"{n}"]), ("cast and N13", ["tools/cast_check.py", f"{n}-{n}", "--enforce"]), ("rhythm and duplicates", ["tools/rhythm_check.py", f"{n}-{n}", "--enforce"]), ("calendar", ["tools/calendar_check.py", f"{n}-{n}", "--enforce"]), ("scene logic", ["tools/scene_logic_check.py", f"{n}-{n}", "--enforce"]), ("reveal", ["tools/reveal_guard.py", f"1-{n}"]),
+    for name, args in (("world", ["tools/world_check.py", f"{n}-{n}"]), ("language rules", ["tools/lang_check.py", f"{n}-{n}"]), ("AI tells", ["tools/ai_tells.py", f"{n}-{n}"]), ("introductions", ["tools/intro_check.py", f"{n}"]), ("cast and N13", ["tools/cast_check.py", f"{n}-{n}", "--enforce"]), ("appearance canon", ["tools/appearance_check.py", f"{n}-{n}"]), ("rhythm and duplicates", ["tools/rhythm_check.py", f"{n}-{n}", "--enforce"]), ("calendar", ["tools/calendar_check.py", f"{n}-{n}", "--enforce"]), ("scene logic", ["tools/scene_logic_check.py", f"{n}-{n}", "--enforce"]), ("reveal", ["tools/reveal_guard.py", f"1-{n}"]),
                        ("validate", ["tools/validate.py", f"{n}-{n}"])):
         r = run(args)
         if r.returncode != 0:

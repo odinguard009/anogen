@@ -248,7 +248,7 @@ Eden lifted the coat one finger wide.
 
 A girl sat on the low wall by the herb bed.
 
-She had brown hair tied back in a plain knot. Her shoulders were tight. One hand pressed a cloth to her face. The other hand held nothing.
+She had long silver hair, loose, with a thin braid across the top of her head. Her shoulders were tight. One hand pressed a cloth to her face. The other hand held nothing.
 
 She was trying not to make a sound.
 

@@ -1,6 +1,6 @@
 # Chapter 14: Shoes
 
-Eden Wren spent Friday afternoon helping move two tired students through Hallowcrest while the school pretended it was a normal visiting day. The infirmary path was full of parents, flowers, clean coats, and questions nobody should answer. Clara Wynn walked ahead with the medicine bag, Rowan Tallis carried Tomas on one side, and Eden kept Ione steady on the other.
+Eden Wren spent Friday afternoon helping move two tired students through Hallowcrest while the school pretended it was a normal visiting day. The infirmary path was full of parents, flowers, clean coats, and questions nobody should answer. Clara Belmont walked ahead with the medicine bag, Rowan Tallis carried Tomas on one side, and Eden kept Ione steady on the other.
 
 It was not a good plan. It was the plan they had.
 

@@ -209,7 +209,7 @@ Clara turned slowly. "Rowan," she said.
 
 Felix wiped flour from his face. "The kitchen is alive," he said. "It tried to eat us."
 
-Seraphine looked at the dead sack. "That was not flour."
+Seraphine looked at the ruined sack. "That was not flour."
 
 "No," Clara said. Eden crouched by the sack.
 
@@ -296,7 +296,7 @@ Rowan saluted with the mop. "Yes, chef."
 
 "Stop." Rowan mopped harder.
 
-Eden took the count board eraser and wiped the numbers. He wrote them again.
+Eden took the count board eraser and wiped the numbers. He marked them again.
 
 Six in.
 One bad.

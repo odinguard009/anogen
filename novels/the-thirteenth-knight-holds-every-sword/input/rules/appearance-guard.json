@@ -1,0 +1,35 @@
+{
+  "banned_names": {
+    "Felix Ardent": "Felix Ashgrove",
+    "Clara Wynn": "Clara Belmont",
+    "Seraphine Vale": "Seraphine Aurenmark",
+    "Valerius Crowe": "Valerius Aurenmark"
+  },
+  "banned_surnames": {
+    "Ardent": "Felix Ashgrove (not Ardent)",
+    "Wynn": "Clara Belmont (not Wynn)",
+    "Crowe": "Valerius Aurenmark (not Crowe)"
+  },
+  "banned_patterns": [
+    {
+      "pattern": "\\bLysette\\b[^\\n]{0,120}\\bbrown hair\\b|\\bbrown hair\\b[^\\n]{0,120}\\bLysette\\b",
+      "message": "Lysette hair must be silver (bible/characters.md)."
+    },
+    {
+      "pattern": "\\bLysette\\b[^\\n]{0,120}\\bblack hair\\b|\\bblack hair\\b[^\\n]{0,120}\\bLysette\\b",
+      "message": "Lysette hair must be silver (bible/characters.md)."
+    },
+    {
+      "pattern": "\\bLysette\\b[^\\n]{0,120}\\bblond(?:e)? hair\\b|\\bblond(?:e)? hair\\b[^\\n]{0,120}\\bLysette\\b",
+      "message": "Lysette hair must be silver (bible/characters.md)."
+    },
+    {
+      "pattern": "\\bOkoru\\b[^\\n]{0,120}\\biron arm\\b|\\biron arm\\b[^\\n]{0,120}\\bOkoru\\b",
+      "message": "Tesfane Okoru is one-armed (no iron arm); canon: one arm, scarred knuckles."
+    },
+    {
+      "pattern": "\\bOkoru\\b[^\\n]{0,120}\\biron fingers\\b|\\biron fingers\\b[^\\n]{0,120}\\bOkoru\\b",
+      "message": "Tesfane Okoru has scarred knuckles, not iron fingers."
+    }
+  ]
+}

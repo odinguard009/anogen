@@ -1,6 +1,6 @@
 # Chapter 20: Guard Plan
 
-Valerius Crowe stood behind his father's chair in the palace council room on Monday morning and tried to look like a prince instead of a tired student. The long table was covered with maps, guard lists, and the prime minister's notes. The king listened with his hands folded, Ysolde Lisle stood by the wall with a black case, and Count Merrow sat two seats down with the calm smile of a man who never had to hurry.
+Crown Prince Valerius Aurenmark stood behind his father's chair in the palace council room on Monday morning and tried to look like a prince instead of a tired student. The long table was covered with maps, guard lists, and the prime minister's notes. The king listened with his hands folded, Ysolde Lisle stood by the wall with a black case, and Count Merrow sat two seats down with the calm smile of a man who never had to hurry.
 
 The ball was three days away. Half the room wanted it dead.
 

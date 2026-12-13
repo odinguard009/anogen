@@ -238,7 +238,7 @@ His voice cracked. He dropped the broken lamp pole and ran.
 
 Rowan did not go to his dorm. He went to the study room by the old chapel.
 
-Clara Wynn was there alone, books open, a pencil behind her ear. She looked up when he stumbled in.
+Clara Belmont was there alone, books open, a pencil behind her ear. She looked up when he stumbled in.
 
 "Rowan?" she said. He shut the door.
 

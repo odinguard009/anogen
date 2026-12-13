@@ -1,6 +1,6 @@
 # Chapter 15: Pin
 
-Felix Ardent went down to the lower city on Tuesday afternoon for an errand his father's office should have given to someone older. The Rangers, the city watch office his father worked for, wanted a sealed packet delivered, signed, and brought back before dark. Felix took the packet, took the stairs two at a time, and told himself he would be back in time for dinner.
+Felix Ashgrove went down to the lower city on Tuesday afternoon for an errand his father's office should have given to someone older. The Rangers, the city watch office his father worked for, wanted a sealed packet delivered, signed, and brought back before dark. Felix took the packet, took the stairs two at a time, and told himself he would be back in time for dinner.
 
 The lower city did not care about his dinner.
 

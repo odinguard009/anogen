@@ -292,7 +292,7 @@ So why did it feel like she had handed something away?
 
 No one answered.
 
-Felix Ardent appeared from nowhere anyway.
+Felix Ashgrove appeared from nowhere anyway.
 
 "That's my sad friend," Felix said. "He is probably on a roof."
 
@@ -304,7 +304,7 @@ The runner stared at him.
 
 The runner moved on.
 
-"Felix Ardent."
+"Felix Ashgrove."
 
 Felix took a folded note and bowed like an actor.
 

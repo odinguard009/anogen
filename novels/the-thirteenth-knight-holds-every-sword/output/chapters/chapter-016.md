@@ -1,6 +1,6 @@
 # Chapter 16: Chalk Line
 
-Valerius Crowe posted the royal order on the Hallowcrest notice board before breakfast and made sure people saw him do it. The paper was dry, clean, and stamped with the crown. It said the lake path, the boat-store, and the lower water steps were closed until further notice by royal authority. Students read it, whispered, and looked at him like that had been the point.
+Crown Prince Valerius Aurenmark posted the royal order on the Hallowcrest notice board before breakfast and made sure people saw him do it. The paper was dry, clean, and stamped with the crown. It said the lake path, the boat-store, and the lower water steps were closed until further notice by royal authority. Students read it, whispered, and looked at him like that had been the point.
 
 It had been. He had stood there long enough for them to see the seal.
 Long enough for them to see his face.
@@ -17,7 +17,7 @@ No maybe. The clerk at the office had asked if he wanted to wait for the Committ
 Valerius had said no. The Committee could count chairs.
 He would close doors. Valerius stepped back from the board.
 
-"That should have happened days ago," he said. Seraphine Vale leaned beside him with an apple in her hand.
+"That should have happened days ago," he said. Seraphine Aurenmark leaned beside him with an apple in her hand.
 
 "You just like putting paper on walls," she said. "It is an order."
 
@@ -37,11 +37,11 @@ Probably not this time. By the arms yard bell, the lake was closed, the order wa
 
 The morning was gray.
 The yard was hard.
-The chalk lines on the stone were fresh. Okoru walked the row with his iron arm behind his back.
+The chalk lines on the stone were fresh. Okoru walked the row with his one hand behind his back.
 
 "Pairs," he said. Valerius already knew where this was going.
 
-He had asked for it. "Valerius Crowe. Eden Wren."
+He had asked for it. "Valerius Aurenmark. Eden Wren."
 
 A few heads turned. Of course they did.
 
@@ -184,7 +184,7 @@ No anger. Just watching.
 
 Valerius's ears warmed. "It is not a trick."
 
-Okoru tapped the stone with his iron arm. The sound rang.
+Okoru tapped the stone with his boot heel. The sound rang.
 
 "Then make it useful," he said. "On a person. In time. Under pressure." Valerius swallowed.
 

@@ -1,0 +1,53 @@
+## Scene 1
+- Purpose: slow reveal setup at barge; ally about to make honest mistake
+- Why now: Sat 24 Apr PR 113, following Solmarch-night barge lead
+- Location and time: dock beside Solmarch-night barge, hot afternoon
+- Present:
+  - Eden because POV tracing barge; without: no investigation.
+  - Felix because count/helper and near-honest mistake; without: no tension/count.
+  - barge captain because controls access and comedy loaf; without: no entry/info.
+- Props:
+  - dock rule because quoted rule broken; without: no opening constraint.
+  - slate because Felix counts crates; without: no count.
+  - loaf because captain sells sat-on loaf (comedy lands on captain/himself); without: no comedy beat.
+- Chain: dock rule quoted then broken -> Eden/Felix approach barge -> captain sells sat-on loaf -> Felix nearly gives real reason (honest mistake) and Eden covers.
+- Dialogue: Eden/Felix/captain.
+- Close: allowed near barge.
+- Terms: Solmarch.
+- Risk: keep Felix naive but not stupid.
+
+## Scene 2
+- Purpose: battle of wits reveal - count crates, find Veil/docker, stones sweat gray
+- Why now: while waiting/loading
+- Location and time: same dock/barge edge
+- Present:
+  - Eden because reads signs and counts; without: no reveal.
+  - Felix because counts crates aloud/marks; without: no twelve-crate payoff.
+  - docker (Veil) because hidden threat among dockers; without: no Veil tension.
+- Props:
+  - crate because payoff count; without: missing contract.
+  - stone because sweat gray in heat; without: world clue missing.
+  - tarp because hides false bottom area; without: no concealment.
+- Chain: watch loading -> stones sweat gray in heat -> Eden spots Veil among dockers by shadow/wrongness -> battle of wits to inspect without alarm -> count twelve crates and find false bottom.
+- Dialogue: short.
+- Close: false bottom found.
+- Terms: Veil.
+- Risk: Veil rule - no ash, turns to gray dust etc only if killed (not killed).
+
+## Scene 3
+- Purpose: hook - parade banner aboard and threat/promise
+- Why now: barge leaves at night
+- Location and time: dock, dusk into night
+- Present:
+  - Eden because sees banner and makes promise; without: no hook.
+  - Felix because confirms banner/count; without: no witness.
+  - barge captain because casts off; without: no departure.
+- Props:
+  - parade banner because reveals Founders' Day link; without: no hook.
+  - rope because barge leaves; without: no departure action.
+  - lamp because night departure detail; without: weak scene anchor.
+- Chain: barge prepares to leave -> Eden sees parade banner aboard -> captain casts off -> Eden makes quiet threat/promise to stop it.
+- Dialogue: Eden/Felix.
+- Close: barge leaves with banner.
+- Terms: Founders' Day.
+- Risk: keep timeline Sat 24 to Thu 29 Apr window.

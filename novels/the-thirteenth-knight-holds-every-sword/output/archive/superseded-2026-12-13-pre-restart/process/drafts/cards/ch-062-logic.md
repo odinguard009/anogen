@@ -1,0 +1,21 @@
+## Scene 1
+- Purpose: character | threat
+- Want: Lysette wants to check the gap in her Witness record before anyone asks to see her notes.
+- Why now: the second day of the Lists brings her mother to the upper bench, and her mother wants the notes.
+- Location and time: the upper bench of the east hall, Sun 14 Mar, morning to afternoon.
+- Map: the upper bench on the east side; the ring below with the north flag pole and brass lamp; the gallery stairs; the gate.
+- Camera: Lysette's eyes on the register, then the empty page.
+- Present:
+  - Lysette with the register, because she keeps the record; without: no gap to find.
+  - Felix with the dice, because he gambles and listens; without: the comic beat.
+  - Seraphine and Rowan on the bench, because they watch the crowd; without: no sense of a crowd.
+  - Commissioner Hollen at the stairs, because she came to see the notes; without: the threat.
+- Props:
+  - Witness because it replays the light; without: no gap.
+  - the notebook because it holds the gap; without: nothing to show her mother.
+- Machine: the Witness (a brass ring and a white line of light).
+- Chain: dice -> the crowd watch -> the pole -> the Witness -> the gap -> the gate -> her mother -> "May I see your notes?"
+- Dialogue: Hollen: "You look tired." Lysette: "I am at a tournament."
+- Close: Lysette does not open the book.
+- Terms: the Witness, the gap, the commissioner.
+- Risk: the reader may not know what the Witness is; the brass ring and the white line explain it.

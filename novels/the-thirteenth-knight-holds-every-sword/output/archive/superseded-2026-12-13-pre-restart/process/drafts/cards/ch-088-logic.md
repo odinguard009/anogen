@@ -1,0 +1,54 @@
+## Scene 1
+- Purpose: stop lamp, handle truck 7-8, negotiation with hidden leverage
+- Why now: Sat 12 Jun PR 113, immediate after ch87 lamp spark
+- Location and time: west street/alley/roof line, morning parade
+- Present:
+  - Eden because POV operator; without: no action.
+  - Felix because spotter/Trail hears false bottom; without: no confirmation.
+  - fake Vigil agent because immediate threat; without: no danger.
+  - truck driver because pigeon comedy; without: outline comedy missing.
+- Props:
+  - lamp because agent reaches for light; without: hook continuation missing.
+  - brass card because fake Vigil identity; without: foe unclear.
+  - shadow because stones removed into darkness; without: method missing.
+- Chain: countdown six trucks/twenty-four minutes -> Eden bluffs/negotiates lamp agent away (hidden leverage: stones already gone) -> truck 7 arrives, Felix Trail hears false bottom by sound -> stones taken in shadow -> pigeon-on-horse comedy.
+- Dialogue: Eden/fake agent/Felix/driver.
+- Close: trucks 7-8 handled, tension rises.
+- Terms: shadow.
+- Risk: keep Eden unseen.
+
+## Scene 2
+- Purpose: rope cut, resource shortage, interrupted peak, Raiment loan
+- Why now: trucks 9-10 and rope cut
+- Location and time: west street roof between banners
+- Present:
+  - Eden because acts; without: no removals.
+  - Felix because receives Rhael loan and helps; without: canon beat missing.
+  - fake Vigil agent because cuts rope; without: outline conflict missing.
+- Props:
+  - banner rope because cut; without: conflict missing.
+  - ring because first Raiment loan ritual uses it; without: world beat missing.
+  - Rhael because first Raiment loan armor; without: world beat missing.
+- Chain: truck 9 emptied -> fake agent cuts banner rope (peak/resource shortage) -> scene cuts away at peak to danger pressure -> return: Eden loans Rhael to Felix via ring ritual (taps three times, own middle name low), tolls clock shown -> trucks 10-11 emptied with reduced shadows.
+- Dialogue: Eden/Felix.
+- Close: one truck left.
+- Terms: Rhael, Tolls.
+- Risk: do not overexplain Vault.
+
+## Scene 3
+- Purpose: last truck payoff and Lysette Witness hook
+- Why now: truck 12 / after stones gone
+- Location and time: west street between two banners
+- Present:
+  - Eden because final opening; without: no payoff.
+  - Felix because support; without: no team.
+  - Lysette because starts Witness replay in street; without: hook missing.
+- Props:
+  - two banners because shadow between them; without: payoff location missing.
+  - lamp because danger/light returns in street; without: tone missing.
+  - citation because Lysette starts Witness replay; without: hook unclear.
+- Chain: last stones go into shadow between two banners -> crowd routine dread -> Lysette starts a Witness replay in the street -> danger arrives.
+- Dialogue: short.
+- Close: danger arrives/question.
+- Terms: Witness.
+- Risk: do not reveal forbidden lore.

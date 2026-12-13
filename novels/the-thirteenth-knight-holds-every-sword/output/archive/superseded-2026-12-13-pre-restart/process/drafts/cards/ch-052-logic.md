@@ -1,0 +1,21 @@
+## Scene 1
+- Purpose: plot | mood
+- Want: Eden wants to know who loaded the stones and why the seam is in them.
+- Why now: the Lanternhouse contract has put a truck at the lower gate at the exact hour he expected.
+- Location and time: the gate road, the lower gate, Tue 9 Feb, from morning until 10:41.
+- Map: the gate post at the far end of the road; the school gate; the ramp to the cellar gate; the market square booth.
+- Camera: Eden's eyes and the page in Felix's hand.
+- Present:
+  - Eden at the gate post, because he counts wheels; without: no count.
+  - Rowan at the far post, because he is the lookout; without: no early warning.
+  - Felix with the page, because he writes the record; without: no proof.
+  - Okoru at the ramp, because he knows the stone; without: no warning about burning.
+- Props:
+  - seam because it shows the crack; without: no sign it is bad.
+  - the leaflet because it is the company's voice; without: no sign of how they recruit.
+- Machine: none.
+- Chain: count the wheels -> the tarp and seam -> the crate slips -> Okoru's warning -> the leaflet.
+- Dialogue: Eden: "Because something is wrong with it." Okoru: "Bad stone can burn a room."
+- Close: Felix writes the line; Eden keeps the leaflet.
+- Terms: the seam; the stone; the Lanternhouse booth.
+- Risk: the reader may not know what a seam means; Okoru's line explains it.

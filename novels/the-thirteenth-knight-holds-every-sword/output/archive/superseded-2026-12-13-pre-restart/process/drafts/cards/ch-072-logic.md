@@ -1,0 +1,22 @@
+## Scene 1
+- Purpose: plot | mystery
+- Want: Eden wants to know what the grey band is and whose stamp is on the crate.
+- Why now: the dead watchman lies under the sheet, and the police will come for the ledger.
+- Location and time: the shed behind the old infirmary; Tue 6 to Fri 9 Apr; lamp light, cold room.
+- Map: the table under the hanging lamp; the sheet; the window; the door; the crate by the wall; the stool with the bread.
+- Camera: Eden's eyes low over the sleeve; then the crate.
+- Present:
+  - Eden at the table, because he studies the band; without: no look at the seam.
+  - Felix at the door, because he keeps watch; without: no warning.
+  - the porter, because he let them in; without: no way into the shed.
+  - Ysolde at the door, because she finds them; without: the last line.
+- Props:
+  - the lamp because it moves the band; without: the band does not move.
+  - the bread because Felix dropped it; without: the comic beat.
+  - the crate because it holds the stone and the papers; without: the stamp.
+- Machine: none.
+- Chain: bread -> the infirmary shed -> the lamp moves the band -> the crate -> Kell's stamp -> Ysolde at the door.
+- Dialogue: Eden: "Moves with the lamp." Felix: "That's Kell's."
+- Close: Ysolde: "If you are hiding a body, you should not hide it this badly."
+- Terms: the seam, the stamp, the shed, the lamp, the route sheet.
+- Risk: the reader may not see why the band matters; Eden says it moves with the lamp.

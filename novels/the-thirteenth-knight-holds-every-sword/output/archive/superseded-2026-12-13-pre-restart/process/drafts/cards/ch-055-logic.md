@@ -1,0 +1,21 @@
+## Scene 1
+- Purpose: plot | mood
+- Want: Eden wants to see the stone's seam under the lamp and to meet the man who sells it.
+- Why now: the notice on the school board has a date on it, and the truck at the side gate came from this firm.
+- Location and time: the Lanternhouse showroom on the river road, Sat 13 Feb, afternoon.
+- Map: a bright showroom of white tiles; brass frames along the walls with gold stones; a back room door slightly open; the lamp frame at the far end.
+- Camera: Eden's eyes, then the stone under the lamp.
+- Present:
+  - Eden at the last frame, because he is the one who looks; without: nobody sees the seam.
+  - Felix with the cake, because he eats and watches; without: no witness for the back room.
+  - the clerk with the pin, because he shows the stone; without: no sale to refuse.
+  - Ambrose Kell, because he owns the firm and makes the offer; without: no motive shown.
+- Props:
+  - the stone because the seam is in it; without: no evidence.
+  - the card because Kell writes Wren on it; without: no reveal of who Kell knows.
+- Machine: the lamp frame (turned to show the stone's light).
+- Chain: showroom -> stone -> seam for one breath -> lamp turned -> Kell -> offer -> card.
+- Dialogue: Kell: "I always want one more." Eden: "No. I am not for sale."
+- Close: Kell puts the card away, saying he means to come back for it.
+- Terms: the seam; the card; Wren.
+- Risk: the reader may not see why the seam matters; the lamp turn makes it plain.

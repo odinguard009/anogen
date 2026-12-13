@@ -1,0 +1,21 @@
+## Scene 1
+- Purpose: character | mood
+- Want: Valerius wants the true total of the war budget read out loud, in front of the Archduke.
+- Why now: the Assembly is voting on the budget in a week and the minister has given a small number.
+- Location and time: the Assembly budget room, then the east gallery, Fri 12 Feb.
+- Map: a long table with the ledger; tall windows over the lower town; the gallery with a gray window square on the floor.
+- Camera: Valerius's eyes on the page and the minister's hands.
+- Present:
+  - Valerius at the table, because he asks for the count; without: no count.
+  - the minister with the ledger, because he reads the sum; without: no figures to check.
+  - Archduke Halberg, because he tries to stop the count; without: no pressure on the number.
+  - Eden with the file box, because the academy office sent it; without: no link to the school.
+- Props:
+  - ledger because it holds the numbers; without: nothing to count.
+  - file box because it is the academy's; without: no reason for Eden to be on the gallery.
+- Machine: none.
+- Chain: small number -> count it out loud -> total -> the trucks and the contracts -> the gallery -> the box -> the parade question.
+- Dialogue: Valerius: "Count it out loud." Halberg: "Enough. The prince has made his point."
+- Close: Halberg asks which street the parade will pass.
+- Terms: the budget; the file box; the parade.
+- Risk: the reader may not know why the total matters; the minister's count makes it plain.

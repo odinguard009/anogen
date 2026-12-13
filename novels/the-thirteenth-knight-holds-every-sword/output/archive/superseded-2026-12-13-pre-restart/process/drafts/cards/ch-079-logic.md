@@ -1,0 +1,52 @@
+## Scene 1
+- Purpose: investigate opened safe and discover Hald took ledger while lock stayed whole; banter/quiet setup turns sharply
+- Why now: Sat 15 May PR 113, after message about Lanternhouse safe
+- Location and time: Lanternhouse office back room, night
+- Present:
+  - Eden because POV investigating safe/ledger; without: no discovery.
+  - Felix because ally banter and lookout; without: no pressure/banter beat.
+  - Kell man because hunter creates escape pressure; without: no conflict turn.
+- Props:
+  - safe because opened target with whole lock; without: no mystery.
+  - note because comedy payoff says Sorry, we are closed; without: comedy missing.
+  - porter's bill because gives last truck route; without: no payoff.
+- Chain: Eden/Felix slip into office -> find safe empty except note and lock whole -> Felix banter while Eden reads porter's bill for last truck route -> Kell's man arrives hunting thief forcing escape.
+- Dialogue: Eden/Felix/Kell man.
+- Close: escape with route clue.
+- Terms: Lanternhouse.
+- Risk: keep secret nearly said, not said.
+
+## Scene 2
+- Purpose: escape under pressure and read route
+- Why now: immediate chase in same location
+- Location and time: office stairs/alley behind Lanternhouse, same night
+- Present:
+  - Eden because escapes and reads route; without: no payoff.
+  - Felix because helps escape and covers; without: Eden caught.
+  - Kell man because pursuit pressure; without: no stakes.
+- Props:
+  - porter's bill because Eden reads last truck route; without: payoff missing.
+  - lamp because reveals bill in alley; without: cannot read route.
+  - ledger page because reveals Volkhovar money hook/decision; without: no hook.
+- Chain: chase through back stairs/alley -> Eden and Felix evade Kell man -> Eden reads porter's bill route under lamp -> finds ledger page naming Volkhovar money and faces costly decision.
+- Dialogue: Eden/Felix.
+- Close: route known, decision with price.
+- Terms: Volkhovar.
+- Risk: do not overexplain.
+
+## Scene 3
+- Purpose: decision with a price hook
+- Why now: after escape
+- Location and time: quiet canal edge, same night
+- Present:
+  - Eden because makes decision; without: no hook.
+  - Felix because forces choice question; without: no price shown.
+- Props:
+  - ledger page because names Volkhovar money; without: no reveal.
+  - porter's bill because route evidence to keep or burn; without: no choice object.
+  - match because price/decision to destroy evidence trail; without: no decision action.
+- Chain: hidden safe -> see Volkhovar name -> Eden decides to burn bill after memorizing route to keep them alive but lose proof.
+- Dialogue: Eden/Felix.
+- Close: bill burned, route kept in head.
+- Terms: Volkhovar money.
+- Risk: make price clear.

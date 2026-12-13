@@ -1,0 +1,19 @@
+## Scene 1
+- Purpose: plot | risk
+- Want: Eden wants to see the chandelier's chain before the eleventh bell, without being seen by Lysette or the guards.
+- Why now: the lanterns over the atrium go out at the eleventh bell; the chain is the one thing the Ashen have to move.
+- Location and time: roof above the atrium glass, Saturday 12 Dec, a little before the eleventh bell.
+- Map: the glass hall like a frozen lake far below; a chandelier on a chain over the middle of the floor; Eden at the rail with the lance across his knees.
+- Camera: Eden's eyes.
+- Present:
+  - Eden at the rail holding the lance Exa, because he must reach the beam's shadow; without: no shadow cut and no stop at the hatch.
+  - Lysette at the rail beside him, because she counts the room from above; without: the reader would not know who keeps the register of the hall.
+  - Felix below under the north edge, because he is watching the chain; without: the chain snap would have no witness on the floor.
+- Props:
+  - chandelier because it hangs over the dancers on a steel chain; without: the chain has nothing to fall on and no swing to stop.
+- Machine: the chandelier chain (one link cut by one shot; the chain end is the visible failure).
+- Chain: lanterns die at the eleventh bell -> the chain swings toward Seraphine -> Felix's rifle cuts the second link -> the chandelier's end swings over an empty floor -> Ashen climb the service shaft.
+- Dialogue: Lysette tells Eden the count; Eden asks for the chain; Felix calls the panther.
+- Close: the chandelier swinging -> stopped; the shaft hatch open -> shut.
+- Terms: Murk (the shadow panther that carries the rifle Nera); Exa (lance).
+- Risk: a reader may not know which shadow is Felix's beast and which is Eden's lance.

@@ -1,0 +1,22 @@
+## Scene 1
+- Purpose: plot | reversal
+- Want: Eden must lose this match to protect his cover; Valerius wants a clear win.
+- Why now: the quarterfinal is the last round before the school sees the rank list.
+- Location and time: the senior ring, the chalk line, Tue 16 Mar, midday.
+- Map: a chalk line down the middle of the ring; judges at the north table; the crowd beyond the rope; Rowan's bench.
+- Camera: Eden's eyes on the prince's hands and shoulder.
+- Present:
+  - Eden at his mark, because he is the one who must lose; without: no finger's-width loss.
+  - Valerius at his line, because he is the winner who sets the pace; without: no test.
+  - the judge at the north table, because he calls the touches; without: no result.
+  - Rowan on the bench, because he lost earlier and cheers; without: the Kell beat.
+  - Kell at the rope, because he offers the sponsorship; without: no lure.
+- Props:
+  - gold line because it holds Eden for three breaths; without: no bind.
+  - paper because it is Kell's offer; without: no hook.
+- Machine: the Writ of Binding (a gold line drawn on the air).
+- Chain: the judge's call -> Valerius's words -> the Writ -> three breaths -> the touch -> the second call refused -> Rowan's sponsorship.
+- Dialogue: Valerius: "You won with your shadow." Judge: "The match is called, Your Highness."
+- Close: Kell: "Think as long as you like. The firm always wants one more."
+- Terms: the Writ, the gold line, the sponsorship.
+- Risk: the reader may not see the three breaths; the count is said aloud.

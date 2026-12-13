@@ -780,3 +780,5 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 
 ## 2026-12-11 surname exemption for Argentine (arc 1 ch 50)
 - Added "Argentine" to input/rules/world-lock.json surname_exempt so the plain-reading check does not force 'Duke Argentine' into ch 50 (a reveal before ch 160, D2 B). Harrow's spoken word "Argentine" is kept because the rewrite guard requires the old line. OWNER DECISION PENDING: keep this hint, or cut the line and reveal nothing.
+
+- 2026-12-13: Owner ordered the old output archived for a fresh start. Moved output chapters, books, reading page and old process records/drafts/cache/checks to output/archive/superseded-2026-12-13-pre-restart/. input/ was not changed. One timeline line (input/bible/timeline.md:59) named a removed checks script; reworded to say so.

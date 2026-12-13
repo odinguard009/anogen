@@ -1,0 +1,35 @@
+## Scene 1
+- Purpose: Kell pays second fine; Eden keeps number
+- Why now: Sat 19 Jun
+- Location and time: Hallowcrest court/payment office, morning
+- Present:
+  - Eden because POV; without: no anchor.
+  - Kell because pays fine; without: goal missing.
+  - clerk because eats pies/comedy; without: comedy missing.
+  - Felix because witness/loud off-key; without: contrast missing.
+- Props:
+  - ten pies because fine payment; without: comedy/contract missing.
+  - the number because Eden keeps it; without: payoff missing.
+  - receipt because number recorded; without: no proof.
+- Chain: flat factual thought opens -> Kell pays second fine in ten pies smiling -> says always wants one more -> Eden keeps fine number with other numbers.
+- Dialogue: clerk/Kell/Felix/Eden.
+- Close: they leave.
+- Terms: none.
+- Risk: keep calm tone.
+
+## Scene 2
+- Purpose: ambush/pursuit escape and hook
+- Why now: after court
+- Location and time: streets back to school
+- Present:
+  - Eden because POV; without: no scene.
+  - Felix because with him; without: no support.
+  - Kell men because ambush; without: conflict missing.
+- Props:
+  - the number because Eden keeps it; without: payoff thread broken.
+  - envelope from Solmarch because hook; without: hook missing.
+- Chain: slow build tail -> ambush/pursuit -> resource shortage/escape -> straight man loses composure once -> back at school letter from Solmarch arrives.
+- Dialogue: Felix/Eden.
+- Close: reveal/promise-threat.
+- Terms: Solmarch.
+- Risk: don't over-escalate.

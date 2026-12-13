@@ -1,0 +1,17 @@
+## Scene 1
+- Purpose: aftermath then write yes/report
+- Why now: Fri 18 Jun after emergency powers signed
+- Location and time: Hallowcrest office room near records, morning
+- Present:
+  - Lysette because POV; without: no chapter.
+  - Eden because writes report with her; without: no duel/payoff.
+  - Ysolde because reads report/comedy; without: comedy missing.
+- Props:
+  - mother's letter because Lysette writes yes; without: goal missing.
+  - report because last report three lines no feeling words; without: goal missing.
+  - drawer because both put unwritten things in same place; without: payoff missing.
+- Chain: aftermath of signing -> Lysette writes mother yes -> dialogue duel with Eden over what to write -> Eden writes three-line report no feeling words -> Ysolde says best one ever read -> both put unwritten things in same place and leave them there -> Assembly's first delegate announced.
+- Dialogue: Lysette/Eden/Ysolde.
+- Close: question left open.
+- Terms: Thirteenth Vigil, Assembly.
+- Risk: keep report three lines; no melodrama.

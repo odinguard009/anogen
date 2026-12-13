@@ -1,0 +1,22 @@
+## Scene 1
+- Purpose: plot | threat
+- Want: Eden wants to see the semifinal through without drawing attention, and then to find the man on the roof.
+- Why now: Valerius is winning and the crowd has begun to turn its heads toward the north roofline.
+- Location and time: the arena and north stands, the roofline above; Sun 21 to Tue 23 Mar.
+- Map: the ring and the north stands; the chimney stacks and the slate roof above; the side wall where Vesk leans; the judges' table.
+- Camera: Eden's eyes, then the roofline.
+- Present:
+  - Eden in the stands, because he watches the ring and the roof; without: no sight of the roof.
+  - Seraphine with the cards, because she moves the slate; without: the Mischief trick.
+  - Felix with the almonds, because he lost the bet; without: the comic thread.
+  - Vesk at the wall, because he knows the roof; without: no warning.
+  - the man on the roof, because he holds the long gun; without: the threat.
+- Props:
+  - the slate because Seraphine moves it; without: no swap to hide.
+  - gun because it is the threat; without: no danger.
+- Machine: the long gun on the roof.
+- Chain: form -> Valerius's win -> the Mischief swap -> the roof -> the gun -> the cover.
+- Dialogue: Vesk: "He is only the one you can see." Eden: "We find cover. Then we find who he's aiming at."
+- Close: Eden follows Felix and Seraphine into the shadow of the stone.
+- Terms: the Mischief, the slate, the roof, the long gun.
+- Risk: the reader may not know the gun is a threat; the marshal's call and Seraphine's line make it plain.

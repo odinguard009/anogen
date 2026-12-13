@@ -1,0 +1,20 @@
+## Scene 1
+- Purpose: character | mood
+- Want: Seraphine wants Felix to reach fifty jokes; Clara wants nobody to notice her hand on her side.
+- Why now: the circle is back together after the Wall and the school has put them on the same drill.
+- Location and time: the yard and mat, the infirmary, the committee room; Wed 10 to Thu 11 Feb.
+- Map: the drill mat between two stone pillars; the east wing; the infirmary at the back; the committee room on the second floor.
+- Camera: Eden's eyes.
+- Present:
+  - Seraphine with her practice blade, because she counts; without: no count.
+  - Clara with the cup and the cane, because she is hiding the cost; without: no cost on the page.
+  - Halvard Strent, because he is the deputy who signs; without: no contract meeting.
+- Props:
+  - cup because Clara keeps holding it; without: the cost has no sign.
+  - pen because Eden leaves a dot on the minutes; without: no mark of his unease.
+- Machine: none.
+- Chain: jokes -> drill -> Rowan's shoves -> the infirmary -> the minutes -> Strent signs.
+- Dialogue: Seraphine: "Forty-nine." Clara: "When I do it, it comes from somewhere." Strent: "Everyone signs, Cadet Wren."
+- Close: the pen dot on the page.
+- Terms: the contract; the deputy witness.
+- Risk: the reader may miss that Clara's cost is growing; the infirmary scene states it.

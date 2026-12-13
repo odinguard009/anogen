@@ -1,0 +1,22 @@
+## Scene 1
+- Purpose: interlude | question
+- Want: Lysette wants to decide the task force question without being used by it.
+- Why now: the invitation gives her four days, and her mother's letter has already made the choice for her.
+- Location and time: the records room, Tue 13 Apr, early morning; then the window over the yard.
+- Map: the desk under the lamp; the window; the chair and spare chair; the drawer; the pear bread; the yard and the Lanternhouse roof.
+- Camera: Lysette's eyes on the envelope; then the roof through the glass.
+- Present:
+  - Lysette at the desk, because she holds the invitation; without: no decision.
+  - Seraphine at the window, because she sees the roof first; without: no warning.
+  - Rowan on the spare chair arm, because he brings the bread and believes in the task force; without: the gentle pressure.
+  - the guard in the yard, because he calls the lock; without: the shout.
+- Props:
+  - the invitation because it is the question; without: no task force.
+  - the pear bread because Rowan brings it; without: no offering.
+  - the drawer because she files the invitation there; without: no answer kept.
+- Machine: none.
+- Chain: invitation -> the letter -> conditions -> the shout -> the roof -> the filed invitation.
+- Dialogue: Lysette: "I filed it." Rowan: "Is filing the same as answering?" Lysette: "No."
+- Close: "No," Lysette said.
+- Terms: the task force, the invitation, the Lanternhouse, the roof shot, the gate lock.
+- Risk: the reader may not see why filing is not answering; Rowan's question makes it plain.

@@ -1,0 +1,57 @@
+## Scene 1
+- Purpose: preparation after crack; set wager/opening and stakes
+- Why now: Sun 9 May PR 113, immediately after cellar stone cracks
+- Location and time: Hallowcrest school cellar, late afternoon
+- Present:
+  - Eden because POV handles stone and plans shadow door; without: no solution.
+  - Felix because witness/helper and wager voice; without: no bet/comic pressure.
+  - Rowan because lifts heavy stone and comedy line; without: no heavy lift beat.
+  - Clara because healer present before wound escalates; without: no Green Cradle setup.
+- Props:
+  - barrel because shadow used for black opening; without: no exit for stone.
+  - stair lamp because light makes shadow edge; without: no door.
+  - crate because gray line runs toward socks; without: no escalation target.
+- Chain: crack found -> Felix wagers Eden cannot move danger quietly -> Eden checks barrel shadow/lamp and plans execution -> gray sweat smell starts toward stair.
+- Dialogue: Eden/Felix/Rowan/Clara.
+- Close: plan set, smell rising.
+- Terms: mana stone.
+- Risk: keep Eden secret.
+
+## Scene 2
+- Purpose: execution/spike - move stone, guard hurt, Green Cradle
+- Why now: smell reaches stair/corridor risk
+- Location and time: same cellar
+- Present:
+  - Eden because makes black opening in barrel shadow; without: stone not contained.
+  - Rowan because lifts stone then asks where to put it down; without: comedy/payoff missing.
+  - Clara because uses Green Cradle on wounded guard; without: no first use.
+  - Felix because watches door/stair for witnesses; without: social exposure risk uncontrolled.
+  - wounded guard because Green Cradle target; without: no healing use.
+- Props:
+  - cracked mana stone because foe with moving gray seam; without: no threat.
+  - barrel because shadow door; without: no containment.
+  - crate because bait/target line toward socks; without: no ahead beat.
+- Chain: gray line runs toward socks -> Rowan lifts heavy stone and asks where to put it down -> stone flare cuts guard -> Eden drops stone through black opening in barrel shadow -> Clara uses Green Cradle on wounded guard -> cellar goes quiet, Eden takes Chill.
+- Dialogue: short urgent.
+- Close: stone gone, guard stabilized.
+- Terms: Green Cradle.
+- Risk: first-use clarity for Green Cradle.
+
+## Scene 3
+- Purpose: aftermath/social exposure and hook
+- Why now: after cellar goes quiet
+- Location and time: cellar/stair/corridor, evening
+- Present:
+  - Eden because POV bears cost and hears hook; without: no aftermath.
+  - Felix because gives deadpan understatement; without: tone beat missing.
+  - grounds man because finds empty bracket; without: no witness consequence.
+  - Rowan because carries rumor/news; without: no political maneuver/social spread.
+- Props:
+  - empty bracket because witness evidence; without: no Thirteenth rumor.
+  - stair lamp because shows empty place; without: no reveal.
+  - message slip because Hald safe-opening hook arrives; without: hook missing.
+- Chain: grounds man finds empty bracket -> school says Thirteenth did it (social exposure/political maneuver) -> Eden feels Chill/cost late relief with catch -> message arrives Hald opened Lanternhouse safe with one shot.
+- Dialogue: Felix/Rowan/Eden/grounds man.
+- Close: hook delivered.
+- Terms: Hald.
+- Risk: do not let witnesses see Eden make door.

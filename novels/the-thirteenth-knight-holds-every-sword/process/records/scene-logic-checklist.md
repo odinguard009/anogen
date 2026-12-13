@@ -11,7 +11,7 @@ Revision passes: Pass 1 logic and cause (B, C), Pass 2 canon and props (D, F), P
 ```md
 ## Scene 1
 - Purpose: plot | character | evidence | risk | relationship | setup-payoff (say which, in one line)
-- Want: what Eden (or the viewpoint) wants in this scene, in one sentence
+- Want: what the hero (or the viewpoint) wants in this scene, in one sentence
 - Why now: the trigger (what in the previous scene or the world makes this happen now)
 - Location and time: where, when
 - Map: the opening picture in one line (place + one everyday comparison + where people stand + the one object that matters)

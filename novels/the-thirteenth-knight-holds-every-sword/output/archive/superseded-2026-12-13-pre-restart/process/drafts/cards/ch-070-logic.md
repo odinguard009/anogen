@@ -1,0 +1,22 @@
+## Scene 1
+- Purpose: plot | battle
+- Want: Eden wants to move the three crates through the threshold shadow without lighting a stone.
+- Why now: the police warrant is coming from the donor list, and the yard lamp is the clock.
+- Location and time: the warehouse threshold, the street lamp square and the yard lamp; Sat 3 Apr, night, light rain.
+- Map: the street lamp circle; the threshold step with its shadow; the three crates; the gate; the crate stack; the yard lamp bracket; the side door.
+- Camera: Eden's eyes low at the threshold; then the wider yard.
+- Present:
+  - Eden at the threshold, because he moves the crates; without: no crate moved.
+  - Felix at the lamp post, because he kicks the lantern and climbs the bracket; without: no light cut.
+  - the watchman with the gray seam at the wrist, because he guards the gate; without: no fight.
+  - Commissioner Elara Hollen at the front, because she sends the warrant; without: no reversal.
+- Props:
+  - the crates because they are the stolen stones; without: no thing to take.
+  - the yard lamp because it sets the edge; without: no shadow.
+  - the iron bar because the watchman hits with it; without: no weapon.
+- Machine: the Shadow Step shadow at the threshold, Eden's own.
+- Chain: probe -> escalate -> low -> turn -> finish -> witness.
+- Dialogue: Felix: "That's your friend's mother." Eden: "Yes, they knew which street."
+- Close: Eden: "They knew which street."
+- Terms: the Shadow Step, the warrant, the threshold, the seal, the yard lamp.
+- Risk: the reader may not see why the shadow matters; Eden's lunch-menu edge makes it plain.

@@ -1,0 +1,23 @@
+## Scene 1
+- Purpose: plot | battle
+- Want: Eden wants to take half the evidence out of the warehouse without being seen, and Felix wants the watchman stopped.
+- Why now: the police search has reached the crates, and the stone in the crate is burning.
+- Location and time: the warehouse floor, the cellar stair, the yard and the alley; Mon 5 Apr, night, rain.
+- Map: the cellar stair; the crate stacks; the side door; the yard gate; the drain alley; the lamp post on the street.
+- Camera: Eden's eyes under the stair, then low along the boards.
+- Present:
+  - Eden under the stair, because he holds the dark; without: no cover.
+  - Felix at the top of the stair, because he lays the Long Trail; without: no chase.
+  - the clerk with the bar, because he cracks the crate; without: the burn.
+  - the watchman with the seam, because he runs; without: the dead man.
+  - Lysette Hollen's mother at the front door, because she orders the search; without: the seal.
+- Props:
+  - the iron bar because the clerk leans on it; without: no crack.
+  - the lamp because Eden throws it; without: no darkness.
+  - the crate because it holds the stone; without: no burn.
+- Machine: Eden's shadow over the crate seam, and Felix's gray Long Trail.
+- Chain: search -> crate cracks -> clerk burned -> shadow over the seam -> Long Trail -> the rifle shot -> the alley -> the seam on the dead man.
+- Dialogue: Felix: "That's him." Eden: "No. Not yet."
+- Close: Eden: "We wait for the rain to thin, and we walk out the way we came in."
+- Terms: the Long Trail, the seam, the search, the crate, the ledger.
+- Risk: the reader may miss why the shot matters; Felix's line says it plainly.

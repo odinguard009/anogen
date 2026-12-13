@@ -1,0 +1,22 @@
+## Scene 1
+- Purpose: plot | reversal
+- Want: Valerius wants a public duel with Eden in front of the whole school.
+- Why now: Eden has just won a match against House Marrowen and the crowd has noticed.
+- Location and time: the east hall, the wooden floor, Wed 10 to Fri 12 Mar, morning.
+- Map: the east hall under a painted sky; the wooden floor with rope and marks; the side table with the forms; the banners on the iron rafters.
+- Camera: Eden's eyes across the rope; the banners' shadows on the boards.
+- Present:
+  - Eden at the mark, because he is the one who fights; without: no duel.
+  - Valerius at his line, because he is the challenger; without: no reversal.
+  - Lysette with the form, because she writes the rules; without: no form to make it official.
+  - Felix at the rope, because he cheers and frets; without: the comic thread.
+  - Rowan and Seraphine on the benches, because they cheer wrong; without: no crowd noise.
+- Props:
+  - the form because it makes a duel official; without: no duel.
+  - the banners because their shadows show Eden's move; without: no clean win.
+- Machine: none.
+- Chain: Rowan's win -> Eden's matches -> Valerius's challenge -> the form -> the marks -> the start.
+- Dialogue: Lysette: "If there is a duel, it goes on the form." Valerius: "Then write it."
+- Close: "Begin," said Valerius.
+- Terms: the form, the rope, the banners.
+- Risk: the reader may not know why a duel matters; Valerius says it is before the whole school.

@@ -1,0 +1,54 @@
+## Scene 1
+- Purpose: fast start from rooftop danger into banner fall
+- Why now: Sat 12 Jun PR 113, immediate after ch88
+- Location and time: west street under third bracket, morning
+- Present:
+  - Eden because POV; without: no set piece.
+  - Felix because ally nearby; without: no team.
+  - Lysette because Witness replay in street; without: hook continuity missing.
+  - Prince Cassian because comedy lands on him; without: outline comedy missing.
+- Props:
+  - banner because falling set piece; without: no plot.
+  - cut rope because causes fall; without: no cause.
+  - citation because Lysette replay; without: continuity broken.
+- Chain: notice/document opening -> brass-card points roof, chaos fast start -> Lysette replay below, dust odd -> cut rope parts and banner drops toward front rows.
+- Dialogue: short shouts.
+- Close: banner falling.
+- Terms: Witness.
+- Risk: do not reveal forbidden lore.
+
+## Scene 2
+- Purpose: Banner Night set piece, ally mistake, creature hunt beat, take banner into shadow
+- Why now: banner already falling
+- Location and time: same west street location
+- Present:
+  - Eden because takes banner into moving shadow; without: no payoff.
+  - Felix because honest mistake/almost exposes; without: tension missing.
+  - parade hound because creature conflict; without: constraint missing.
+- Props:
+  - moving shadow because Eden opens door in it; without: no method.
+  - banner because swallowed by shadow; without: payoff missing.
+  - rope because cut rope still swinging; without: hazard remains.
+- Chain: Felix makes honest mistake (tries to warn/shout) nearly exposing Eden -> Eden hunts down panicked hound away from crowd path while tracking moving shadow -> taps moving shadow and takes falling banner into it -> crowd sees only light.
+- Dialogue: Eden/Felix.
+- Close: banner gone, crowd unhurt.
+- Terms: shadow.
+- Risk: keep Eden unseen.
+
+## Scene 3
+- Purpose: consequence and hook
+- Why now: aftermath
+- Location and time: same street
+- Present:
+  - Eden because witness consequence; without: no POV close.
+  - Lysette because replay dust hangs still again; without: hook missing.
+  - Prince Cassian because banner lands on him/comedy; without: outline comedy missing.
+- Props:
+  - citation because replay still running; without: hook missing.
+  - banner scrap because lands on prince; without: comedy missing.
+  - dust because hangs still again; without: hook missing.
+- Chain: slow consequence/irony -> public blames Thirteenth Vigil -> fallen scrap/banner edge lands on Prince Cassian, he fails at small task? / says color is improvement (comedy) -> dust in Lysette's replay hangs still again.
+- Dialogue: crowd/prince/Lysette.
+- Close: reveal that reframes chapter.
+- Terms: Witness, Thirteenth Vigil.
+- Risk: keep replay anomaly subtle.

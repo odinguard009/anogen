@@ -1,0 +1,52 @@
+## Scene 1
+- Purpose: countdown investigation of witness room lock; wrong assumption revealed
+- Why now: Fri 21 May PR 113, before witness moved
+- Location and time: tenement corridor outside witness room, dusk
+- Present:
+  - Eden because POV investigating and deciding; without: no moral choice.
+  - Lysette because records blank lock fact and applies pressure; without: no witness/record.
+  - witness because locked room stakes; without: no dilemma.
+- Props:
+  - lock because blank/unmarked after Hald opens; without: no evidence.
+  - key because comic timing/polite unlock; without: comedy beat missing.
+  - watch because countdown to patrol; without: no deadline.
+- Chain: countdown to patrol -> Eden/Lysette investigate witness room lock -> assume forced entry but find blank lock -> Hald appears and unlocks with key politely, revealing wrong assumption.
+- Dialogue: Eden/Lysette/Hald/witness.
+- Close: door open, witness still silent.
+- Terms: Hald.
+- Risk: do not expose Eden identity.
+
+## Scene 2
+- Purpose: interrupted duel/technical twist on dock roof; name Hald as Seventh Pillar
+- Why now: that night after room opened
+- Location and time: dock roof, night
+- Present:
+  - Eden because names Hald and faces choice; without: no pillar opening.
+  - Hald because demonstrates [Teth] and accepts name; without: no reveal.
+  - Kell gunman because duel pressure; without: no technical-twist conflict.
+- Props:
+  - rifle because Hald's weapon; without: no shot.
+  - dark seam because [Teth] travels shadow to shadow; without: no technical twist.
+  - lock plate because target opened by shot; without: no proof.
+- Chain: Eden corners Hald on roof -> Kell gunman interrupts (cut at peak) -> return: Hald fires [Teth] into one shadow and out another opening lock plate and disarming threat -> Eden names Hald aloud as Seventh Pillar; Hald opens; Eden tells no one.
+- Dialogue: Eden/Hald.
+- Close: Hald opened/named in secret.
+- Terms: Teth.
+- Risk: keep secret (Eden tells no one).
+
+## Scene 3
+- Purpose: aftermath and hook with countdown number change
+- Why now: after roof
+- Location and time: alley near notice wall, late night
+- Present:
+  - Eden because sees cards and feels cost; without: no POV.
+  - Felix because discovers fake calling cards; without: no hook delivery.
+- Props:
+  - fake cards because Vigil mark appears across city; without: no hook.
+  - patrol notice because countdown number changes; without: hook type missing.
+  - lamp because reveals mark; without: no detail.
+- Chain: Eden returns -> Felix shows fake calling cards with Vigil's mark across city -> patrol notice changes countdown number -> Eden faces moral price.
+- Dialogue: Eden/Felix.
+- Close: countdown changed, fake cards spread.
+- Terms: Vigil mark.
+- Risk: don't confuse fake mark with real.

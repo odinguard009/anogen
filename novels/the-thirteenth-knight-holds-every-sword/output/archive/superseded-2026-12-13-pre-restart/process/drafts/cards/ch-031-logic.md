@@ -1,0 +1,79 @@
+## Scene 1
+- Purpose: plot | mood
+- Want: the squad wants to reach the Southern Wall and be posted there without a fuss.
+- Why now: Ysolde's order puts the squad on the wall as cover for the Piers search.
+- Location and time: the supply truck, then the Wall gate, Mon 4 Jan, before noon.
+- Map: a long gray wall with lanterns on the crenels; pale grass falling away south.
+- Camera: Eden's eyes from the truck.
+- Present:
+  - Eden at the back of the truck, because he is the one who counts exits; without: no one watches the wall.
+  - Lysette with the register, because she writes what is said; without: no record for later.
+  - Felix asleep under his hat, because he is the comic counterweight; without: the squad has no noise.
+- Props:
+  - truck because it carries the squad; without: they cannot arrive.
+- Machine: none.
+- Chain: truck stops -> Eden sees the wall -> the driver says walls do not wait -> Scene 2.
+- Dialogue: driver: "Out. Walls do not wait for cadets."
+- Close: the squad steps down into the cold.
+- Terms: Southern Wall (garrison ground).
+- Risk: the reader may not know why the squad is here; the order line in Scene 2 explains it.
+
+## Scene 2
+- Purpose: plot | threat
+- Want: Eden wants to know what the order is really for.
+- Why now: the envelope says cover for the Piers search.
+- Location and time: the Wall gate and the barracks yard, same day.
+- Map: the gate, Sergeant Dace at the gate, the barracks hut at the end.
+- Camera: Eden's face as the order is read.
+- Present:
+  - Dace at the gate, because he gives the rules; without: no one sets the terms.
+  - Lysette reading the order twice, because she checks every line; without: the cover is not questioned.
+- Props:
+  - envelope because it carries the order; without: no reason for the posting.
+- Machine: none.
+- Chain: envelope read -> Dace gives the rules -> lantern warning -> Scene 3.
+- Dialogue: Dace: "Do not stand under the crenel with the lamp."
+- Close: Dace tells them supper is at six.
+- Terms: the Vigil; the garrison.
+- Risk: none.
+
+## Scene 3
+- Purpose: character | payoff
+- Want: Eden wants to fire the mana-lock rifle without being shot by his own aura.
+- Why now: Dace has decided to test him.
+- Location and time: the practice range, second day.
+- Map: iron frames with paper targets; a bench of rifles with gauges; the pistol on Dace's belt.
+- Camera: the gauge needle, then the ball on the plate.
+- Present:
+  - Dace, who lifts the pistol and fires, because he tests the new cadet; without: no test of the plate.
+  - the gauge, because it shows the charge; without: the aura has no reading.
+- Props:
+  - rifle because Eden fires it; without: no shot.
+  - gauge because the needle shows the charge; without: no sign that the aura is ready.
+  - plate because it takes the slide; without: the ball would break the aura.
+- Machine: the mana-lock rifle (aura charge read on the gauge).
+- Chain: gauge red -> first shot fouls -> seven shots, bullseye -> pistol shot -> ball slides off the plate -> Dace names it.
+- Dialogue: Dace: "That is a slide, not a stop."
+- Close: the ball lies in the grass.
+- Terms: aura, mana, slide.
+- Risk: the reader may read the slide as a stop; Dace says the difference.
+
+## Scene 4
+- Purpose: plot | hook
+- Want: the squad wants to keep the Husk probe from coming over the chalk line.
+- Why now: a Husk sits at the edge of the chalk line and looks at the Wall.
+- Location and time: the walkway above the gate, third morning.
+- Map: the walkway, the chalk line, the grass south.
+- Camera: the Husk from the walkway.
+- Present:
+  - Hobb on his stool, because he says the ground is cold; without: no clue about the Choir.
+  - Dace, because he gives the order to fire; without: no one stops the Husk.
+  - two soldiers with rifles, because they fire on the probe; without: nothing kills it.
+- Props:
+  - cup because Hobb drinks while he talks; without: a plain stool and no detail.
+- Machine: mana-lock rifles.
+- Chain: Husk sits -> Hobb speaks -> Husk steps over the line -> Dace raises a hand -> two shots -> the Husk lies still.
+- Dialogue: Hobb: "The ground's cold here... Like she turned her back on us."
+- Close: Dace orders the boxes counted.
+- Terms: Husk (probe), chalk line.
+- Risk: the cold ground line could confuse readers; Lysette writes it down, which marks it.

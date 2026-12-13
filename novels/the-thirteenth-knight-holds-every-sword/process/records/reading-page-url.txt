@@ -1,0 +1,4 @@
+# Reading page URL
+Kind: RECORD | Owns: the URL of the published reading page | Not here: the page itself
+
+(none yet: the old reading page was archived 2026-12-13)

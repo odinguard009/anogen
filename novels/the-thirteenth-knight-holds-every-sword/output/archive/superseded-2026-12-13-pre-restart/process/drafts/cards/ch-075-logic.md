@@ -1,0 +1,52 @@
+## Scene 1
+- Purpose: cold open action - spot Hald on roof watching docks
+- Why now: Mon 19 Apr PR 113, after roof-shot report
+- Location and time: dockside warehouse roofline, late afternoon
+- Present:
+  - Eden because POV tracking threat; without: no stake.
+  - Felix because keeps count and spots details; without: no count/comedy.
+  - Hald because sniper on roof target of watch; without: no scene objective.
+- Props:
+  - long gun because Hald's threat tool; without: no danger.
+  - hat because disguise/comedy beat; without: comedy missing.
+  - slate because Felix keeps count; without: no count.
+- Chain: Eden/Felix watch roof -> see Hald with long gun and feather hat -> Felix keeps count of movements/boats.
+- Dialogue: Eden/Felix.
+- Close: Hald settles aim.
+- Terms: Hald.
+- Risk: keep distance; no direct fight.
+
+## Scene 2
+- Purpose: interpersonal conflict / promise at risk when Hald aims at wrong man
+- Why now: target appears on docks
+- Location and time: same roofline, minutes later
+- Present:
+  - Eden because decides not to force shot; without: no moral choice.
+  - Felix because challenges/asks literal question; without: no conflict.
+  - porter because gives Hald's name; without: name unknown.
+- Props:
+  - long gun because aimed and not fired; without: no tension.
+  - crate because identifies wrong man/target confusion; without: no wrong-man cue.
+  - coin because Eden pays porter for name; without: no info exchange.
+- Chain: Hald aims at wrong man -> Eden holds Felix back / refuses rash move -> Hald does not fire -> porter names him Hald.
+- Dialogue: Eden/Felix/porter.
+- Close: name learned, shot not taken.
+- Terms: Lanternhouse.
+- Risk: do not reveal Eden identity.
+
+## Scene 3
+- Purpose: consequence and emotional gut-punch hook
+- Why now: after Hald leaves
+- Location and time: dock edge, dusk
+- Present:
+  - Eden because receives gut-punch realization; without: no emotional close.
+  - Felix because reports final count; without: no count payoff.
+- Props:
+  - slate because final count; without: count thread dropped.
+  - rope because marks barge bound for Solmarch; without: hook unclear.
+  - lamp because dusk detail and reveals barge marking; without: no reveal.
+- Chain: Hald packs up -> Felix gives count -> they see barge bound for Solmarch -> Eden feels cost/gut punch.
+- Dialogue: Eden/Felix.
+- Close: barge bound for Solmarch.
+- Terms: Solmarch.
+- Risk: keep hook clear and emotional.

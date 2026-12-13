@@ -1,0 +1,21 @@
+## Scene 1
+- Purpose: character | threat
+- Want: Eden wants Rowan to hear the warning about Clara's cost; Clara wants Rowan to stop being hurt by the turned attention.
+- Why now: Rowan's bout is the third in the junior bracket and the older boys are watching his name.
+- Location and time: the arena north stands and the ring, Wed 17 Mar, morning.
+- Map: the arena ring with sand and boards; the north stands; the front row; the barracks steps.
+- Camera: Eden's eyes; then the red notebook page.
+- Present:
+  - Rowan in the ring, because he fights; without: no bout.
+  - Seraphine with the notebook, because she keeps the record; without: no list of weak spots.
+  - Felix with the coppers, because he bets; without: the comic thread.
+  - Clara at the rail, because she turned the older boys aside; without: no quarrel.
+- Props:
+  - the red notebook because it lists Rowan's weaknesses; without: no record.
+  - the towel because Clara presses it on the cut; without: no tending.
+- Machine: none.
+- Chain: bets -> notebook -> the bout -> the cut -> the quarrel on the path -> the barracks steps -> the notebook's last line.
+- Dialogue: Clara: "I have been doing it since autumn." Rowan: "I can fight."
+- Close: Seraphine writes "Starts to watch."
+- Terms: the bout, the notebook, the older boys.
+- Risk: the reader may not know Clara's turning is a cost; the quarrel states it.

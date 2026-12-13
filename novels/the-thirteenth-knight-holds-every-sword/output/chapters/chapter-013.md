@@ -28,7 +28,7 @@ He could still hear. Ysolde set the statement forms on the table.
 
 "Date you were taken." Ione swallowed.
 
-"Monday night," she said. Tomas nodded.
+"Three nights ago," she said. Tomas nodded.
 
 "Same." The sergeant shifted his weight.
 

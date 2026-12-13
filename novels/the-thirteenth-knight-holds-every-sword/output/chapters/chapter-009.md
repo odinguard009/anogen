@@ -82,7 +82,7 @@ The aide shifted in her seat. Eden stayed still.
 
 Ysolde tapped the page once. "Date," she said.
 
-"Marked Monday," Lysette said. "By whom?"
+"Marked two days ago," Lysette said. "By whom?"
 
 "The office." "Which office?"
 

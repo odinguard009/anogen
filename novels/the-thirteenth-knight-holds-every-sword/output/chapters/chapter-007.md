@@ -30,7 +30,7 @@ Eden looked at the gray sky. "It is morning," he said.
 
 Lysette came closer. She had her notebook under her arm and sleep under her eyes.
 
-"You were awake at dawn on Tuesday," she said. Eden kept his face still.
+"You were awake at dawn on route day," she said. Eden kept his face still.
 
 "How would you know that?" he asked.
 
@@ -136,7 +136,7 @@ The roof stayed cold. The story stayed wrong.
 
 The assembly hall smelled like old dirt, wet coats, and ink.
 
-Students crowded in rows. A teacher stood on the stage with a black hat and slips in one hand and a list in the other. The draw was supposed to be fun. That meant everyone was too loud.
+Students crowded in rows. A teacher stood on the stage with a black hat and slips in one hand and a list in the other. The draw was supposed to be fun for everyone. That meant everyone was too loud.
 
 Boys shouted names before they were called.
 Girls compared routes.
@@ -308,7 +308,7 @@ He watched the teacher fold the remaining slips.
 He watched the committee boy collect the route notes.
 He watched Seraphine leave with her friends, still smiling. The hall emptied around him.
 
-The ball draw was over. The route was set.
+The ball draw was over now. The route was set.
 
 Rowan would walk past the lake on ball night.
 

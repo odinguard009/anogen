@@ -784,8 +784,8 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Dace — sergeant of the Southern Wall garrison, short and broad, flat voice (arc 1).
 - Hobb — old soldier on the Southern Wall, bad knee, tin cup (arc 1).
 - Corby — a lower-city thug who survives the Tallow Row Veil (arc 1 ch 1); later a witness.
-- Nessa Brannick — night operator at the Solmarch telephone exchange; taken by a Veil; her staff card is evidence (arc 1).
-- Pella Dunmore — a Year 4 girl called out by a Veil (arc 1 ch 3); lost.
+- Nessa Brannick - night operator at the Solmarch telephone exchange; a Veil steals her identity and she dies (B1); the Veil using her identity is destroyed; her staff card is evidence (arc 1).
+- Pella Dunmore - a Year 4 girl called out by a Veil (arc 1 ch 3); her identity is stolen and she dies (B1); the Veil wearing her identity is destroyed in ch 8.
 - Arlo Fenn — junior switchboard boy at the exchange (arc 1 ch 6).
 - Bram — contract groundskeeper at the Wall camp, called Old Bram; a Veil (arc 1 ch 31-40).
 - Tolan Cask — an Ember of the Ashen cell in the lower city (arc 1 ch 22).
@@ -831,7 +831,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 - Choir = a swollen Hushborn that takes all sound from a place.
 - Hierarch = a Hushborn general with a human mind.
 - Mawgate = a living tunnel that lets Hushborn come up under a camp (a place, not a creature).
-- Gray dust = what dead Hushborn and a Veil's victims turn into. Never "ash".
+- Gray dust = what dead Hushborn turn into, and what remains of Veil identity-theft work leaves behind. Never "ash".
 - Ashen Crowns = a human terror group, not monsters.
 - Veil = a Hushborn that drinks a person's shadow and wears their face and voice.
 - Crown = a grafted Ember leader.

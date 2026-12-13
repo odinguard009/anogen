@@ -26,11 +26,11 @@ Marked [owner] = Odin said it. Marked [design] = the AI proposed it to fit an ow
   - **Husk**: a gray, mindless swarmer, the size of a dog or a horse.
   - **Stalker**: a thin gray ambusher that lies flat on stone.
   - **Choir**: a swollen one that takes all sound from a place.
-  - **Veil**: a Hushborn that drinks a person's shadow and wears their face and voice. Sentence at first use: "A Veil is a Hushborn that wears a dead person's face."
+  - **Veil**: a Hushborn that steals a living human's face and identity (owner decision B1, 2026-12-13). The target is alive before the theft; the original human dies as a consequence of the identity-taking process; the Veil then uses the stolen identity to infiltrate human society. The target does not survive a completed identity-taking process (no tether, no pull-back). Sentence at first use: "A Veil is a Hushborn that steals a living person's face and name."
   - **Hierarch**: a Hushborn general with a human mind.
   - **Mawgate**: not a creature but a living tunnel that lets Hushborn come up under a camp.
 - **The Pale** is the dead gray land that the Hush has eaten (about 30% now). It is a place, never a creature.
-- **Gray dust** is what a dead Hushborn or a Veil's victim turns into. Never write "ash" for it.
+- **Gray dust** is what a dead Hushborn turns into, and what remains of Veil identity-theft work leaves behind. Never write "ash" for it.
 - "Gray" is only a color word. It is never the name of a monster, a land or a person.
 - **Ashen Crowns** is a HUMAN terror group. The word "ash" means nothing else in the story.
 - Plain sentence at first use of every kind: what you see, in one sentence (see bible/creatures.md).
@@ -242,10 +242,12 @@ The world-lock name is **Felix Ashgrove** (characters.md and the chapters). "Fel
 - Scope: for ninety days, Crown Police may hold and question any person named in a sealed Form 13-B without a warrant, and may search a site where a Veil or graft is reported. Ordinary citizens keep their warrant rights. The power does not apply to Hallowcrest's own students or staff without a Committee notice.
 - The emergency powers override 21c.3 only inside that scope and only for ninety days.
 
-### 10b. Armor before any Hushborn fight (owner order 2026-12-08, permanent canon)
-- Eden puts on his armor (**[Umra]**, or the armor of the fight) before every fight with a Hushborn or a Veil. He does not fight in plain clothes against them.
-- Reasons, both canon: (1) the armor hides his face and his person from a Veil, so a Veil cannot read or name him; (2) the armor takes the Veil's side effects (the cold, the gray breath, the voices) before they reach his body.
-- On the page, the armor comes first: the call and the flash happen before the first Veil or Hushborn is touched. A fight that starts in plain clothes is a rewrite error.
+### 10b. Armor before any Hushborn fight (owner orders 2026-12-08, 2026-12-13; permanent canon)
+- Normal operating standard: Eden puts on his armor (**[Umra]**, or the armor of the fight) before every fight with a Hushborn or a Veil. He does not choose to fight in plain clothes against them.
+- Reasons, both canon: (1) the armor hides his face and his person from a Veil, so a Veil cannot read or name him; (2) the armor takes the Veil's side effects (the cold, the gray breath, the voices) and ash blight exposure before they reach his body.
+- On the page, the armor comes first whenever practical: the call and the flash happen before the first Veil or Hushborn is touched.
+- Emergency exception (owner 2026-12-13): when there is no practical time to activate armor before an immediate defensive action, or waiting would expose Eden or another person to immediate serious harm (sudden attack, ambush, or similar urgency), Eden may perform one brief immediate defensive action before armor activation. The urgency and decision must be clear on the page. He activates armor at the first practical opening. This exception does not make unarmored combat against a Hushborn normal, safe, or preferable. The risk of ash blight remains real during any unprotected exposure. Armor activation is quick; never delay it for drama when there is a reasonable opportunity.
+- For all other fighters, armor or sealed protective gear is still required when fighting Hushborn (section 10c). An unarmored/unprotected fighter touched by Hushborn gray matter or ash follows the ash blight rules: pull back, seal the area immediately, show consequences and treatment; no unexplained miracle or immunity.
 
 ### 10c. Protection against Hushborn and ash blight (owner order 2026-12-08, permanent canon)
 - Every fighter who fights a Hushborn (Husk, Stalker, Choir, Hierarch, Mawgate spawn) wears armor or sealed protective gear: ward-plate gloves, hood and seals (equipment.md). No one fights them in plain cloth, including the Crowns, the Assembly guard and the Wall Army.
@@ -308,7 +310,7 @@ To promote PROPOSED to ADOPTED, record why the story needs it, where it is first
 | Subject | Status | Home | Rule |
 |---|---|---|---|
 | Limits on Eden | LOCKED (owner order 2026-12-13) | bible/systems.md 15k | Every ability has prerequisite, cost, range, counter, failure and aftermath. The 2026-12-02 "no limit" rule is RETIRED; restraint by choice stays. |
-| Unbind | LOCKED | systems.md 14; kits.md table | The one awakening system. First use placed by arc and trigger; chapters 201-350 RETIRED. |
+| Unbind | LOCKED | systems.md 14; kits.md table | The one awakening system; no fixed limit, grows stronger with use/training (owner 2026-12-13). First use placed by arc and trigger; chapters 201-350 RETIRED. |
 | Umra | LOCKED (Liora's work), ADOPTED (detail) | systems.md 15j | Void frame plus Liora's lattice; at his Unbind it becomes [Keeper's Mantle] / [Keeper's Lattice]; protects, never makes him unhurt. |
 | Inead and the Gate | LOCKED (Liora's work, limited), ADOPTED (mechanic) | systems.md 15g | One mechanic through Inead; met, named, accepting relics only; [Vault Conduit] at Evrin; never any Vault Card. |
 | Vault Cards | LOCKED (definition), ADOPTED (mechanism, owner confirm) | systems.md "Vault Cards and custody" | Address and contract, not a container, copier or proof of ownership. |

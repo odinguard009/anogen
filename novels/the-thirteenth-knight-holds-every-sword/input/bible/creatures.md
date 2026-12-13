@@ -341,12 +341,12 @@ It moves through the mana veins in rock. Fast on land, very slow over deep ocean
 - Kaurveth: never seen north of the pole. Secretly the fallen tenth Sovereign, god of Want (bible/creatures.md; reveal arc 12). The Hush is his body; his will is bound in a mortal, Ambrose Kell (reveal arc 13).
 
 #### Veils
-- Drink a person's shadow (mana silhouette) over one night. The victim falls into the Hush, conscious; the body turns to gray dust by dawn.
-- The Veil gains face, voice, recent memories, skills, mana signature. Old feelings come through flat (facts of love, not the feeling).
-- Tells: shadow does not move with breath (Vacuss Door senses it at a glance); true gray form in Inead's light; cannot speak the victim's middle name; the eyes go flat gray for ONE breath in clean light (a mana-lamp at full white, a ward-lamp's white light, or Inead's gold light — ordinary sun and fire do not do it); animals that loved the victim avoid it. Say "the eyes went gray", never "ash".
-- Victims stay tethered while their Veil lives. Killing the Veil with an ordinary blade severs them forever. Killing it with a relic while speaking the victim's middle name, from inside the Hush, could pull them back. Eden learns this in arc 2 and realizes he severed Corentin Hollen in PR 110, and Pella Dunmore in arc 1, because he never knew their middle names. Clara Belmont, replaced in arc 8, is kept tethered by imprisoning her Veil alive and pulled back in arc 12. Corentin cannot be saved.
+- A Veil steals the face and identity of a living human (owner decision B1, 2026-12-13). The target is alive before the theft. The Veil takes the target's face and identity through its Hushborn ability. The original human dies as a consequence of that identity-taking process. The Veil then uses the stolen face and identity to infiltrate human society and pass as that dead person.
+- The Veil gains face, voice, recent memories, skills, and mana signature. Old feelings come through flat (facts of love, not the feeling). The original person's body is lost to the process; what remains of Veil-work turns to gray dust when destroyed.
+- Tells: shadow does not move with breath (Vacuss Door senses it at a glance); true gray form in Inead's light; cannot speak the victim's middle name; the eyes go flat gray for ONE breath in clean light (a mana-lamp at full white, a ward-lamp's white light, or Inead's gold light; ordinary sun and fire do not do it); animals that loved the victim avoid it. Say "the eyes went gray", never "ash".
+- The target does not survive a completed identity-taking process (no tether, no pull-back). Investigation must distinguish the original human, the time/circumstances of disappearance or death, the identity currently used by the Veil, and evidence connecting the Veil to the stolen identity. The tells are not automatically obvious to every character.
 - Gray Grafts (bible/groups.md) are slivers of Veil flesh; grafted humans slowly become Hushborn.
-- The Tailor: Kaurveth's spymaster, oldest Veil in Halveren, recorded since PR 40. Wore the Argentine physician Aubrec Wendell to kill Liora (PR 104); now wears vice-headmaster Halvard Strent. Sponsors the Ashen Crowns.
+- The Tailor: Kaurveth's spymaster, oldest Veil in Halveren, recorded since PR 40. Took the identity of Argentine physician Aubrec Wendell and killed Liora (PR 104); now uses vice-headmaster Halvard Strent's identity. Sponsors the Ashen Crowns.
 
 
 #### Veil look and manner (owner order 2026-11-25; used from arc 1 ch 1)

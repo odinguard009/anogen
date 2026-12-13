@@ -16,7 +16,7 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
   5. A quiet aftermath; Lysette says what she wants without asking for an answer.
   6. Eden's own confession later, in private; they become a couple with honest limits.
 - **Cost and aftermath:** Records that hurt families; Nihl's half lost.
-- **Clues planted and paid:** Pays: Clara's tether; the Tutor's board game. Plants: the Accord's need.
+- **Clues planted and paid:** Pays: the Tutor's board game and B1 identity-theft truth. Plants: the Accord's need. (Clara is not a Veil victim and does not die.)
 - **Quiet-life scenes:** Ordinary life as a couple.
 - **Romance state:** Eden-Lysette confession and first kiss (private, not in battle); Rowan-Clara confess.
 - **Unbinds (kits.md):** None new (training scenes).

@@ -66,7 +66,7 @@ The old twist ladders (by chapter) are archived (output/archive/superseded-2026-
 - Already dead before the story: Liora; Corentin Hollen (cannot be saved).
 
 #### Planned deaths (add only with a purpose line)
-1. Pella Dunmore (arc 1, ch 8; understood in arc 2): a Veil's victim, severed when her Veil is killed by an ordinary blade; the cost of the Vigil's method; its meaning lands when Eden learns the rescue rule.
+1. Pella Dunmore (arc 1, ch 3-8): a Veil steals Pella's identity and Pella dies as a consequence (B1). The Veil wearing her identity is destroyed in the lake store (ch 8). The cost is permanent: identity theft kills the original human.
 2. Desmond Harrow, Crown of Gallowmarch (arc 1, ch 43): the graft's price; delivers the Tailor's message.
 3. Count Lucan Merrow, the Regent (arc 3): silenced by the Tailor's trap; the Hush only uses humans.
 4. The Tailor (arc 3, graduation): Liora's killer, ended by Inead; the mother thread's first circle closes.

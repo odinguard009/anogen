@@ -3,7 +3,7 @@ Kind: PLAN | Owns: rhythm between chapters | Not here: world facts
 
 Ch 1: tense (four men rob a lone girl; Eden sleeps off the night)
 Ch 2: calm (survive an ordinary school day under Lysette's eye)
-Ch 3: tense (Lysette on night-roll duty at the girls' house; a Year 4 girl, Pella Dunmore, takes a call and goes out)
+Ch 3: tense (Lysette on night-roll duty at the girls' house; a Year 4 girl, Pella Dunmore, takes a call and goes out (Veil later steals her identity; B1))
 Ch 4: calm (Eden's detention in the Committee room counting Lantern Ball lantern slips)
 Ch 5: tense (Lysette takes Pella's file and the lantern-nine slip to the Committee)
 Ch 6: tense (Arlo Fenn, a junior switchboard boy at the Solmarch exchange, works the night board under a new night)

@@ -148,8 +148,8 @@ Nobody. The Dragon suspects (it kept the Covenant's records). The Tutor knows an
 - **Piers Lund** (Year 5, Hallowcrest; the third name on the call list). Moved south the night of 16 Nov; kept alive by the Ashen as a "spare face"; found alive at the Wall (arc 1 ch 43). He is never a fighter.
 - **Ione Marsh** (Year 5). Found in the boat-store (ch 12). Statement in ch 13: "a voice like my mother's on the exchange line".
 - **Tomas Vell** (Year 5). Found with Ione (ch 12); faints on Clara's shoes (ch 14).
-- **Pella Dunmore** (Year 4). Called out by a Veil on Tue 3 Nov (ch 3); her Veil is killed in the lake store (ch 8) and she is lost (reveals.md, deaths).
-- **Nessa Brannick** (night operator, Solmarch telephone exchange). Taken by a Veil the night of 30 Oct; the Veil wearing her dies in Tallow Row (ch 1); her staff card is the arc's first card evidence (ch 17).
+- **Pella Dunmore** (Year 4). Called out by a Veil on Tue 3 Nov (ch 3); a Veil steals her identity and Pella dies as a consequence (B1). The Veil wearing her identity is destroyed in the lake store (ch 8) (reveals.md, deaths).
+- **Nessa Brannick** (night operator, Solmarch telephone exchange). A Veil steals her identity the night of 30 Oct and Nessa dies as a consequence (B1); the Veil using her identity dies in Tallow Row (ch 1); her staff card is the arc's first card evidence (ch 17).
 - **Corby** (a lower-city thug, 30s). Survives the alley (ch 1); hunted by Embers; taken to the Crown Police by Felix (ch 15); his statement (ch 29).
 - **Arlo Fenn** (junior switchboard boy at the exchange; ch 6).
 - **Old Bram** (contract groundskeeper at the Wall camp; a Veil; ch 31-40).

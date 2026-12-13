@@ -113,6 +113,6 @@ Arc 1: about one day per chapter in the first half, then week by week on the Wal
 ### Arc 1 missing students (decided 2026-12-08; placed by the rebuild 2026-12-13)
 - Fri 30 Oct, Sat 31 Oct, Sun 1 Nov PR 112: Ione Marsh, Tomas Vell and Piers Lund are called out one a night through the exchange line (a Veil using a mother's voice) and handed to the Ashen cell, which keeps them alive as "spare faces". Family-leave letters dated Mon 2 Nov.
 - Night of Sun 1 Nov: the exchange operator's Veil is killed in Tallow Row (arc 1 ch 1).
-- Tue 3 Nov: the night supervisor's Veil calls Pella Dunmore, a Year 4 girl; she is back at the gate by dawn wearing a Veil (ch 3).
+- Tue 3 Nov: the night supervisor's Veil calls Pella Dunmore, a Year 4 girl; by dawn a Veil wearing Pella Dunmore's stolen identity is back at the gate (B1: Pella dies when her identity is taken) (ch 3).
 - Tue 17 Nov: Ione and Tomas are found alive in the lake boat-store (ch 12). Piers was moved south the night of 16 Nov.
 - Thu 28 Jan PR 113: Piers is found alive at the Wall (ch 43).

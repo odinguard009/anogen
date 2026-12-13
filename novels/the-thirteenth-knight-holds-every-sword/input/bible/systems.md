@@ -63,7 +63,7 @@ This file is the ONE power file: rules for everyone (sections 1-14, 16-19), Eden
 10. The planet is conscious: Aiwa, mother of all beings including the Ten Gods. The registry is her. This is a big secret, revealed much later.
 11. Every power gets a first-use description (look, use, effect, limit). Signature attacks are written **[Name]** when they happen (max 1-2 per chapter). The peak awakening is UNBIND: rare, not a rank, spoken with a chant and an Awakening name (not the middle name; see section 14).
 12. 'Door' and 'Gate' are only names. Eden's real powers: (a) command of shadow knights through his opened Pillars (the Sleeping Legions behind them are the Void Emperor's power), (b) calling relics from the Sepiroth Vault that he has met and that accept him (the Dragon's power). Both have limits and costs (section 15k).
-13. Armor is made against the Invaders (the Hush) so the wearer avoids their side effects: poison blood, silence, memory fog, cold. Armor applies at once, Garo-style, with a time limit (Tolls). See section 16.
+13. Armor is made against the Invaders (the Hush) so the wearer avoids their side effects: poison blood, silence, memory fog, cold. Armor applies at once, Garo-style. Tolls/costs follow Raiment rules (section 16); Tenet/Unbind have no fixed limits (owner 2026-12-13).
 #### Ringkasan untuk Odin
 1. Ada empat lapis, selalu urutannya sama: MANA -> AURA -> TENET -> CLASS/JOB.
 2. MANA = bahan bakar. Disimpan di "inti" di belakang tulang dada. Mana orb hanya mengukur besar tangki, bukan kekuatan, bukan peringkat.
@@ -292,21 +292,21 @@ The registry cannot read beings it did not birth. Eden sees the Pillars' roles o
 | Nihl | [Vorn] | Eden's Roof Cut, mirrored and darker | a cut that leaves no shadow | breaks the Emperor's law | per arc outline |
 | Ilsabet Rorke | [Hrak] | ice-axe overhead, frost bursts from the veins | a blow that freezes what it hits | speeds her graft | per arc outline |
 | Desmond Harrow | [Grask] | grafted arm swells gray | a crushing grab | each use grays him more | per arc outline |
-| The Tailor | [Ourl] | gray threads from the fingertips | steals a face or a skill for a minute | fails in honest light | per arc outline |
+| The Tailor | [Ourl] | gray threads from the fingertips | steals a living person's face/identity or copies a skill for a minute (identity theft kills the original; owner B1 2026-12-13) | fails in honest light | per arc outline |
 | Merrow | [Tisk] | hidden stiletto from the sleeve | one quiet stab | only at arm's reach, unseen | per arc outline |
 | Dragomira | [Yrre] | a pull of the hand at nothing | a thread of fate pulls: a bridge cracks at the right time | ages her a season | per arc outline |
 | Belozerov | [Zhar] | cane-sword and a thread | a puppet's hand strikes for him | cuts his own years | per arc outline |
 
-#### 14. UNBIND: the awakening (bankai-like growth; owner revision 2026-12-06)
+#### 14. UNBIND: the awakening (bankai-like growth; owner revisions 2026-12-06, 2026-12-13)
 Name history: first proposed "Ondra" (with Kaith, Uvar); the owner rejected it as too occult and asked for a plain, strong keyword in the style of TCG keywords (Manifest, Advent). Chosen 2026-11-25: **Unbind** (the act: "Unbind"; the state: "Unbound"; label **[Unbind: Name]**, for example **[Unbind: Evrin]**). The Awakening names (Evrin, Auda, Esk...) are fixed by the owner (2026-12-01, decisions 21); the table is in bible/kits.md.
 
 What it is: a personal peak release where a person's Tenet breaks its usual limit while its Law still holds. It is not a one-time miracle and not a stat rank. It is like a bankai: it grows stronger with training, familiarity, and repeated use. A good matchup or terrain can still beat it.
 
 - TRIGGER / CHANT (owner revision 2026-12-06): every Unbind use is accompanied by a short chant, then the name is spoken. The chant gives aura and marks the release on the page. Format: 1-3 short lines of chant + spoken name/label moment. Each main character has a personal chant (see kits.md). The chant is not a long spell; it is a vow/image in plain words.
 - THE SIGN: when Unbind is invoked, the user's aura becomes visible (shimmer/pressure/light/shadow by character). Bells/air/stillness may appear in strong scenes, but the required on-page sign is the chant + aura + clear change in the Tenet.
-- TIME LIMIT (owner revision 2026-12-06): **different per character**. See kits.md for each character's base limit. Training/use can extend control and efficiency, but each character keeps their own natural limit profile.
+- LIMITS (owner revision 2026-12-13): **no fixed limit for Tenet and Unbind** for any character. No fixed time cap, no fixed use cap, no fixed ceiling. The more often a character uses and trains Tenet/Unbind, the stronger, sharper, and more controlled it becomes (bankai-like growth).
 - COST (owner revision 2026-12-06): **no permanent price to use Unbind**. No "once only" rule. No mandatory hollow 1-3 day after-state and no permanent memory/taste/name-loss cost. Repeated use still causes normal fatigue, mana drain, strain, and tactical risk in the scene.
-- GROWTH: repeated use and training improve control, duration efficiency, precision, and secondary techniques. Early uses are rough/short; trained uses are sharper and stronger.
+- GROWTH: repeated use and training improve strength, control, precision, and secondary techniques. Early uses are rough; trained uses are sharper and stronger.
 - WHAT IT DOES: one clear idea per person (see kits.md): one change in the body, the space, or the weapon.
 - COUNTERS: a Choir's silence can disrupt spoken chant (force alternate silent discipline only for trained users later), waiting it out, terrain mismatch, another Unbind, and breaking focus/conviction.
 - WITH RAIMENTS: Tolls still follow Raiment rules (separately). Unbind itself has no permanent cost.
@@ -318,7 +318,7 @@ What it is: a personal peak release where a person's Tenet breaks its usual limi
 The plain word for the state is **Awakening**. Never use "bankai/domain" words on the page.
 - **Omen**: a small object or body reaction before the power is understood.
 - **Flicker**: the Tenet's limit slips for one heartbeat. No full chant required.
-- **Full Awakening (Unbind)**: chant + name invocation; limit breaks for the character's own time limit. Can be used again; grows with training.
+- **Full Awakening (Unbind)**: chant + name invocation; no fixed limit. Can be used again and grows stronger with training/use (bankai-like).
 Arc 1 gives Omens and Flickers. Full Unbinds appear in their planned arc, when their trigger happens (kits.md), and may recur afterward.
 
 ##### Look and aura
@@ -328,7 +328,7 @@ Arc 1 gives Omens and Flickers. Full Unbinds appear in their planned arc, when t
 The plain word for the state is **Awakening**. This is our own name for the "domain / bankai" slot; never use those words on the page. Every main character gets development through this ladder:
 - **Omen**: a small object or body reaction before the power is understood (a bell rings once, a lamp flickers backward, grass revives). No name spoken, no bells ring from it.
 - **Flicker**: the Tenet's one limit slips for ONE heartbeat. No middle name spoken, no full ring of bells, one small thing paid. The character does not yet know what happened.
-- **Full Awakening (Unbind)**: chant + name invocation; the limit breaks for the character's own base time limit. Can be used again and grows with training/use. No permanent price (normal fatigue only). Label **[Unbind: Name]**.
+- **Full Awakening (Unbind)**: chant + name invocation; no fixed limit. Can be used again and grows stronger with training/use (bankai-like). No permanent price (normal fatigue only). Label **[Unbind: Name]**.
 Arc 1 gives Omens and Flickers to the whole circle; Full Awakenings follow their planned arcs and triggers (kits.md). A Flicker never heals death, never undo the past, and never replaces the later Full Awakening.
 
 Owner order 2026-12-01, revised 2026-12-13: ONLY the main people have an Unbind. Each first use is placed by arc and by the conviction that triggers it; the old chapter window 201-350 is retired. The one table is in bible/kits.md, section "Unbind and the Pillars". The older per-person table that stood here (with non-main names) is withdrawn; its non-main entries (Halberg, Belozerov, Ilsabet Rorke, Kell, Dragomira and the others) have NO Unbind in the story.
@@ -711,7 +711,7 @@ Every power has a price. Each price is shown on the page in plain words (cold, a
 - Chill: the cost of the Vacuss Door. It numbs feeling for hours; warmth undoes it slowly.
 - Tolls: the cost of Raiments. The seventh Toll keeps the wearer.
 - Relic drain: mana each second a relic is held.
-- Unbind: a character-specific time limit (base limit; grows with training), with normal fatigue only and no permanent price.
+- Unbind: no fixed limit for any character; grows stronger with training/use (bankai-like), with normal fatigue/strain only and no permanent price.
 
 
 ## Levels or ranks

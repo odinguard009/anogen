@@ -808,3 +808,10 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 | Reveal audit (clues before reveals, no knowledge without a mechanism) | pass after fixes | advisor review found two leaks (the PR 106 lodge memory; a ch 1 forearm bruise unique to Eden) and one missing setup (Felix's middle name); all fixed the same day; reveal-guard eden_thirteenth blocks hidden-gear labels before ch 42 |
 | Chapter 1 to later payoffs | pass | arc-1.md section 3 evidence chain: duty sheet (ch 8, 12, 18, 41-43), staff card (ch 17), Corby (ch 15, 29, arc 2), the Veil's method (ch 3, 6, 13) |
 | Retired files not referenced by production scripts | pass | nothing in tools/ reads output/archive; the calendar plugin wrongly archived in the morning was restored to process/checks/ |
+
+### 2026-12-13: owner approves all proposals R1-R14; no time limit for Tenet or Unbind
+- Owner order: "saya setujui semua proposal". R1-R14 in input/proposals.md are approved as written (Recommended or ADOPTED option).
+- Owner addition: Tenet and Unbind have NO time limit and NO use cap. Each real use deepens them (bankai-like); the growth shows on the page at arc beats.
+- Applied: kits.md (13 Unbind rows: base limit removed, time limit column = none, rule text); systems.md sections 3 (growth with use), 14 (no time limit, growth ladder), 14 Unbind list and limits summary; world.md (Awakenings line); brief.md (Unbind line).
+- Kept as a cost, not a limit: each Tenet's own price (for example Witness: headache, then nosebleed), the Tenet Law, the Unbind counters (silence, terrain, another Unbind, broken conviction), and normal fatigue. Owner did not say to remove these.
+- Not changed: the per-skill "Limit:" lines in kits.md (for example Auda's Replay needs a room a minute old). Those limit skills, not Tenets or Unbinds. If the owner wants Tenet-level "Limit:" lines removed too, that is a new order.

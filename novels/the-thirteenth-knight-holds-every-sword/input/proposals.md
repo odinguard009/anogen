@@ -179,6 +179,8 @@ Rebuild and re-release all books; update the prompt for other AIs (they must rea
 - A tool cannot tell whether a scene can be pictured; the 5-second test and the owner's reading decide.
 
 ## R. Rebuild v5 (owner order 2026-12-13): items that need the owner, and items kept PROPOSED
+
+OWNER APPROVAL (2026-12-13): "saya setujui semua proposal" - R1-R14 are approved as written in their Recommended or ADOPTED option. Owner addition the same day: NO time limit and no use cap for any Tenet and any Unbind; both grow stronger with each use (bankai-like). Logged in process/decisions.md.
 Register: input/rules/world-lock.md section 24. Each item has a recommendation; the ADOPTED default is already in the files, so production can start without an answer. Answer with "R2 A" etc.
 
 ### R1-R6: owner confirm (ADOPTED defaults in place)

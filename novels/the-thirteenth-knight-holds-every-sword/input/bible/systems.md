@@ -110,6 +110,7 @@ An AURA MOMENT in the story means a person lets their aura out fully, on purpose
 #### 3. TENET: the one unique power
 A Tenet is a person's signature, written in power.
 Everyone gets one Tenet at the Kindling (a fever night, age 12-14). It grows from their deepest conviction or wound. Anatomy: Theme (the idea), Look (how it shows), Law (one rule it never breaks). It deepens only when the owner is tested and chooses the conviction again.
+GROWTH WITH USE (owner order 2026-12-13, like a bankai): every real use deepens the Tenet, so its Look widens and its reach grows. The growth shows on the page at the arc beats in kits.md. The Tenet has no use cap and no time limit.
 Stages of use (descriptive, never a rank; a person can be strong at an early stage and win):
 - It reacts (old word: Spark): it works by itself when the owner is moved.
 - It obeys (Shape): the owner can call it on purpose.
@@ -117,7 +118,7 @@ Stages of use (descriptive, never a rank; a person can be strong at an early sta
 - It spreads (Reach): it changes the space around the owner.
 - It rewrites (Lord): it bends a world rule in a small space. Almost nobody alive.
 Cost: each Tenet has its own price, shown on the page (Witness: headache, then nosebleed).
-- NOT: a level, a job, or something you can train faster by drilling. Drilling refines control only.
+- NOT: a level or a job. Use deepens it; drilling only refines control.
 
 #### 4. CLASS AND JOB: the registered role
 Class is the kind of tool you are. Job is the work you do with it today.
@@ -304,7 +305,7 @@ What it is: a personal peak release where a person's Tenet breaks its usual limi
 
 - TRIGGER / CHANT (owner revision 2026-12-06): every Unbind use is accompanied by a short chant, then the name is spoken. The chant gives aura and marks the release on the page. Format: 1-3 short lines of chant + spoken name/label moment. Each main character has a personal chant (see kits.md). The chant is not a long spell; it is a vow/image in plain words.
 - THE SIGN: when Unbind is invoked, the user's aura becomes visible (shimmer/pressure/light/shadow by character). Bells/air/stillness may appear in strong scenes, but the required on-page sign is the chant + aura + clear change in the Tenet.
-- TIME LIMIT (owner revision 2026-12-06): **different per character**. See kits.md for each character's base limit. Training/use can extend control and efficiency, but each character keeps their own natural limit profile.
+- NO TIME LIMIT (owner order 2026-12-13): no base time limit and no cap on uses. An Unbind holds while the chant, the aura and the conviction hold. Only the scene's own counters stop it (COUNTERS below).
 - COST (owner revision 2026-12-06): **no permanent price to use Unbind**. No "once only" rule. No mandatory hollow 1-3 day after-state and no permanent memory/taste/name-loss cost. Repeated use still causes normal fatigue, mana drain, strain, and tactical risk in the scene.
 - GROWTH: repeated use and training improve control, duration efficiency, precision, and secondary techniques. Early uses are rough/short; trained uses are sharper and stronger.
 - WHAT IT DOES: one clear idea per person (see kits.md): one change in the body, the space, or the weapon.
@@ -318,7 +319,7 @@ What it is: a personal peak release where a person's Tenet breaks its usual limi
 The plain word for the state is **Awakening**. Never use "bankai/domain" words on the page.
 - **Omen**: a small object or body reaction before the power is understood.
 - **Flicker**: the Tenet's limit slips for one heartbeat. No full chant required.
-- **Full Awakening (Unbind)**: chant + name invocation; limit breaks for the character's own time limit. Can be used again; grows with training.
+- **Full Awakening (Unbind)**: chant + name invocation; the limit breaks with no time cap. Can be used again; grows with each use.
 Arc 1 gives Omens and Flickers. Full Unbinds appear in their planned arc, when their trigger happens (kits.md), and may recur afterward.
 
 ##### Look and aura
@@ -328,7 +329,7 @@ Arc 1 gives Omens and Flickers. Full Unbinds appear in their planned arc, when t
 The plain word for the state is **Awakening**. This is our own name for the "domain / bankai" slot; never use those words on the page. Every main character gets development through this ladder:
 - **Omen**: a small object or body reaction before the power is understood (a bell rings once, a lamp flickers backward, grass revives). No name spoken, no bells ring from it.
 - **Flicker**: the Tenet's one limit slips for ONE heartbeat. No middle name spoken, no full ring of bells, one small thing paid. The character does not yet know what happened.
-- **Full Awakening (Unbind)**: chant + name invocation; the limit breaks for the character's own base time limit. Can be used again and grows with training/use. No permanent price (normal fatigue only). Label **[Unbind: Name]**.
+- **Full Awakening (Unbind)**: chant + name invocation; the limit breaks with no time cap. Can be used again and grows with each use. No permanent price (normal fatigue only). Label **[Unbind: Name]**.
 Arc 1 gives Omens and Flickers to the whole circle; Full Awakenings follow their planned arcs and triggers (kits.md). A Flicker never heals death, never undo the past, and never replaces the later Full Awakening.
 
 Owner order 2026-12-01, revised 2026-12-13: ONLY the main people have an Unbind. Each first use is placed by arc and by the conviction that triggers it; the old chapter window 201-350 is retired. The one table is in bible/kits.md, section "Unbind and the Pillars". The older per-person table that stood here (with non-main names) is withdrawn; its non-main entries (Halberg, Belozerov, Ilsabet Rorke, Kell, Dragomira and the others) have NO Unbind in the story.
@@ -711,7 +712,7 @@ Every power has a price. Each price is shown on the page in plain words (cold, a
 - Chill: the cost of the Vacuss Door. It numbs feeling for hours; warmth undoes it slowly.
 - Tolls: the cost of Raiments. The seventh Toll keeps the wearer.
 - Relic drain: mana each second a relic is held.
-- Unbind: a character-specific time limit (base limit; grows with training), with normal fatigue only and no permanent price.
+- Unbind: no time limit and no use cap; it grows with each use, with normal fatigue only and no permanent price.
 
 
 ## Levels or ranks

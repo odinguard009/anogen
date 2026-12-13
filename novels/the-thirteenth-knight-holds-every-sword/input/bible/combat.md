@@ -98,7 +98,7 @@ Goal: other main characters get concrete, scene-usable ability/weapon detail (no
 - **Valerius ([Svelt]/Sevar)**: disciplined duelist-swordsman; Sevar gives clean enhancement (speed/force/precision) with posture/control cost. Excels in formal duels and command presence.
 - **Okoru ([Tuun]/Stitch)**: iron-arm grappler/medic hybrid; can bind, anchor, drag, and stitch wounds. Limited by one arm, touch/range, and pain load.
 - **Duke Aldous ([Kav])**: heavy axe/armor breaker, terrifying momentum; high damage, slower recovery, collateral risk.
-- **King Theodric ([Tamu])**: royal greatsword authority; cut/command presence. Unbind Orrin (ch345) is exceptional, not routine.
+- **King Theodric ([Tamu])**: royal greatsword authority; cut/command presence. Unbind Orrin (arc 14) is exceptional, not routine.
 - **Ysolde ([Nyn])**: star-reading cards for tactical probability clues, not omniscience; one reading costs focus/time.
 - **Hildegard (three gray orbs)**: defensive/observation orbs, control space and warnings; concentration-limited.
 

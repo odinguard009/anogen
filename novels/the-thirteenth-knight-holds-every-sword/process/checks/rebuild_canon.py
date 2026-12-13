@@ -1,0 +1,180 @@
+#!/usr/bin/env python3
+"""Rebuild v5 canon checks (owner order 2026-12-13). Loaded by tools/novel_checks.py through canon_check (validate, CI).
+
+Checks, each a pure function over text so tools/test_tools.py can plant errors:
+  1. duplicate chapter numbers or chapter IDs across the arc outlines;
+  2. carded rows have the required card fields; battle rows have a card;
+  3. Eden's age in a carded row matches the row's date (born 3 March PR 94);
+  4. the age column of the timeline ledger matches each arc's dates;
+  5. the reader secret: no hidden-gear label in a carded row before the reader-reveal chapter;
+  6. forbidden spellings and phrases (Valkhovar, "last Aster", the Aster line called extinct);
+  7. Warden Index anchors: the four owner anchors are stated, and no live file gives an anchor a different number;
+  8. unresolved placeholders (TBD, TODO, FIXME, ???) in live input files;
+  9. retired size plans (835 chapters, 600-1000) only on lines that say they are retired;
+ 10. every arc in the series map has an arc file; the canon register uses only the five status words.
+Usage: canon_dates-style plugin; run() returns (LEVEL, where, message) tuples.
+"""
+import datetime
+import re
+
+from common import STORY, read
+
+BIRTH = datetime.date(94, 3, 3)          # PR 94 (only month/day matter; year arithmetic is in PR years)
+REVEAL_CH = 42                           # outline/arc-1.md section 2
+HIDDEN_LABELS = ("[Umra]", "[Exa]", "[Inead]", "[Vacuss Door]", "[Vault Gate]")
+REQUIRED = ("date:", "id:", "goal:", "conflict:", "payoff:", "hook:", "htype:", "pov:", "type:", "romance:", "comedy:", "world:")
+STATUS = {"LOCKED", "ADOPTED", "PROPOSED", "OPEN", "RETIRED"}
+ANCHORS = {"Dragomira": 1, "Aldous": 3, "Black Reaper": 7, "Krov": 8}
+MON = {m: i + 1 for i, m in enumerate("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split())}
+ROW = re.compile(r"^Ch (\d+) \| (.*)$")
+
+
+def eden_age(pr_year, month, day):
+    age = pr_year - 94
+    if (month, day) < (3, 3):
+        age -= 1
+    return age
+
+
+def arc1_year(month):
+    """Arc 1 runs Nov-Dec PR 112 and Jan-Feb PR 113 (bible/timeline.md)."""
+    return 112 if month in (11, 12) else 113
+
+
+def row_problems(name, text, carded=True):
+    out, seen_n, seen_id = [], {}, {}
+    for line in text.split("\n"):
+        m = ROW.match(line)
+        if not m:
+            continue
+        n, body = int(m.group(1)), m.group(2)
+        if n in seen_n:
+            out.append(("ERROR", name, f"chapter {n} has two rows"))
+        seen_n[n] = True
+        idm = re.search(r"\bid: (\S+?) \|", body + " |")
+        if idm:
+            if idm.group(1) in seen_id:
+                out.append(("ERROR", name, f"chapter id {idm.group(1)} is used twice"))
+            seen_id[idm.group(1)] = n
+        if carded:
+            missing = [f for f in REQUIRED if f not in body]
+            if missing:
+                out.append(("ERROR", name, f"ch {n}: card fields missing: {', '.join(missing)}"))
+            if re.search(r"\| type: battle\b", body) and "card:" not in body:
+                out.append(("ERROR", name, f"ch {n}: battle row without a battle card"))
+            agem = re.search(r"\bage: Eden (\d+)", body)
+            datem = re.search(r"date: [^|]*?(\d{1,2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)", body)
+            if agem and datem:
+                mo = MON[datem.group(2)]
+                want = eden_age(arc1_year(mo), mo, int(datem.group(1)))
+                if int(agem.group(1)) != want:
+                    out.append(("ERROR", name, f"ch {n}: Eden's age {agem.group(1)} does not match the date (should be {want})"))
+            if n < REVEAL_CH and re.search(r"\bpov: [^|]*eden", body):
+                hit = [h for h in HIDDEN_LABELS if h in body]
+                if hit:
+                    out.append(("ERROR", name, f"ch {n}: reader secret broken in an Eden-view row: {', '.join(hit)} before ch {REVEAL_CH}"))
+    return out
+
+
+def ledger_problems(text):
+    """Timeline ledger rows: | k Title | Dates (PR) | Eden | ... ; the age range must fit the dates."""
+    out = []
+    for line in text.split("\n"):
+        m = re.match(r"^\| (\d+) [^|]+\| ([^|]+)\| (\d+)(?:-(\d+))? \|", line)
+        if not m:
+            continue
+        arc, dates, a1, a2 = int(m.group(1)), m.group(2), int(m.group(3)), int(m.group(4) or m.group(3))
+        prs = [int(x) for x in re.findall(r"\b1[12]\d\b", dates)]
+        if not prs:
+            continue
+        lo, hi = min(prs), max(prs)
+        possible = {eden_age(y, mo, 15) for y in range(lo, hi + 1) for mo in range(1, 13)}
+        if a1 not in possible or a2 not in possible:
+            out.append(("ERROR", "bible/timeline.md", f"arc {arc}: Eden's age {a1}-{a2} does not fit the dates {dates.strip()}"))
+    return out
+
+
+def text_problems(name, text):
+    out = []
+    for i, line in enumerate(text.split("\n"), 1):
+        low = line.lower()
+        if "valkhovar" in low and "misspell" not in low and "typo" not in low:
+            out.append(("ERROR", f"{name}:{i}", "misspelling: the empire is Volkhovar"))
+        if re.search(r"\blast aster\b", low) and "never" not in low:
+            out.append(("ERROR", f"{name}:{i}", "the Aster line is dispersed, not extinct (no 'last Aster')"))
+        if re.search(r"\baster (clan|line|house)\b[^.]{0,40}\b(is|was) extinct\b", low):
+            out.append(("ERROR", f"{name}:{i}", "the Aster line is dispersed, not extinct"))
+        if re.search(r"\b(TBD|TODO|FIXME)\b|\?\?\?", line):
+            out.append(("ERROR", f"{name}:{i}", "unresolved placeholder"))
+        if re.search(r"\b835 chapters\b|\b600-1000\b|\b620 chapters\b", line) and not re.search(r"retire|not targets|replaces|old plan", low):
+            out.append(("ERROR", f"{name}:{i}", "a retired fixed chapter plan is stated as live"))
+        for who, rank in ANCHORS.items():
+            for m in re.finditer(rf"#(\d+)\s+(?:the\s+|Empress\s+|Duke\s+|Marshal\s+)?[A-Za-z ]{{0,20}}{who}", line):
+                if int(m.group(1)) != rank:
+                    out.append(("ERROR", f"{name}:{i}", f"Warden Index: {who} is #{rank}, not #{m.group(1)}"))
+    return out
+
+
+def register_problems(text):
+    out = []
+    i = text.find("## 24. Canon Status Register")
+    if i < 0:
+        return [("ERROR", "rules/world-lock.md", "the Canon Status Register (section 24) is missing")]
+    subjects = {}
+    for line in text[i:].split("\n"):
+        cells = [c.strip() for c in line.split("|")]
+        if len(cells) < 5 or cells[1] in ("Subject", "Item", "") or set(cells[1]) <= set("-"):
+            continue
+        words = set(re.findall(r"\b[A-Z]{4,}\b", cells[2]))
+        bad = words - STATUS - {"NOTE"}
+        if words and bad:
+            out.append(("ERROR", "rules/world-lock.md", f"register row '{cells[1][:40]}': unknown status {sorted(bad)}"))
+        if cells[1] in subjects:
+            out.append(("ERROR", "rules/world-lock.md", f"register subject twice: '{cells[1][:40]}'"))
+        subjects[cells[1]] = True
+    return out
+
+
+def series_problems(series, arc_files):
+    out = []
+    arcs = [int(m.group(1)) for m in re.finditer(r"(?m)^\| (\d+) \| [A-Z]", series)]
+    for a in arcs:
+        if a not in arc_files:
+            out.append(("ERROR", "outline/series.md", f"arc {a} has no outline/arc-{a}.md"))
+    return out
+
+
+def anchors_stated(systems):
+    need = "#1 Empress Dragomira of Volkhovar; #3 Duke Aldous Argentine of Verandel; #7 the Black Reaper"
+    ok = need in systems and "#8 Marshal Veyr Krov" in systems
+    return [] if ok else [("ERROR", "bible/systems.md", "the four Warden Index anchors are not stated")]
+
+
+def run():
+    out = []
+    files = sorted((STORY / "outline").glob("arc-*.md"))
+    arc_files = {int(re.search(r"arc-(\d+)", f.name).group(1)) for f in files}
+    for f in files:
+        txt = read(f)
+        carded = bool(re.search(r"(?m)^Ch \d+ \| date: .*\| id: ", txt))
+        out += row_problems(f"outline/{f.name}", txt, carded)
+    out += ledger_problems(read(STORY / "bible" / "timeline.md"))
+    for p in sorted(STORY.rglob("*.md")):
+        rel = p.relative_to(STORY).as_posix()
+        if rel.startswith("sources/") or rel.startswith("research/"):
+            continue
+        out += text_problems(rel, read(p))
+    out += register_problems(read(STORY / "rules" / "world-lock.md"))
+    out += series_problems(read(STORY / "outline" / "series.md"), arc_files)
+    out += anchors_stated(read(STORY / "bible" / "systems.md"))
+    return out
+
+
+if __name__ == "__main__":
+    import sys
+    res = run()
+    for lvl, where, msg in res:
+        print(f"{lvl}: {where}: {msg}")
+    errs = sum(1 for r in res if r[0] == "ERROR")
+    print(f"REBUILD CANON CHECK: {errs} error(s), {len(res) - errs} other")
+    sys.exit(1 if errs else 0)

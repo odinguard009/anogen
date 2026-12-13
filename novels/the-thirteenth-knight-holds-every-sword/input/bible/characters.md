@@ -62,18 +62,18 @@ All of them know Eden is the heir and are sworn to silence; none know the Thirte
 #### Eden's hidden existence
 - At Eden's own request (age 13), his existence is hidden until he chooses to declare himself heir. Public story: the Duke has a son raised quietly by tutors in the north, never seen; rumors say sickly, or dead, or invented.
 - Day-to-day he is Eden Wren, a Thornmere-born commoner ward on a royal scholarship, using his mother's cover surname (see timeline.md: why Wren is safe).
-- He declares himself at ch 160, by his own choice, to shield Rowan and Lysette in open court.
+- He declares himself at graduation (arc 3), by his own choice, to shield Rowan and Lysette in open court.
 
-#### The Duke's showpiece (ch 193-194)
+#### The Duke's showpiece (arc 3 or 4)
 During the graduation coup the Iron Faction's elite and three grafted Crowns storm the palace's west court to reach the king. The Duke arrives late, in slippers, eating. He puts the sandwich down, knocks once on Sevar's case, and the silver closes over him with a loud crack. "Sentence. All of you. Before the ninth bell." Sixty knights and three Crowns fall in the time it takes the bell tower to finish ringing nine; nobody dies; every blade he meets is cut at the hilt. Then he picks the sandwich back up. Witnesses: Valerius (who stops arguing that the Duke is a buffoon), Lysette, Felix. Battle tag: flex, aura.
 
 #### Hidden habit: inside the armor
 After every battle, alone, the Duke closes himself in Sevar, helm down, and sits. Liora folded keepsakes for him into it: her humming, her laugh, once his name. He holds the inside of the left gauntlet, where her feather is stamped, and weeps where no one can see, then comes out loud and cheerful. He spends a keepsake only on the worst nights; he is rationing her.
 - Beat 1, ch 30 (Duke interlude): after the Ball card and Strent's letter scuffle he "checks the fit" of the helm in the chapel and stays an hour. Only humming is heard.
-- Beat 2, ch 164: Pim asks why the helm's padding is always damp. Bertram, polishing it: "Condensation." He says it gently.
-- Beat 3, ch 200: after the coup Eden sees his father walk into the armory and not come out; he almost follows, doesn't.
-- Release, ch 251: on the far side of the Middle Sea, Eden enters his father's tent and finds him in the armor, shoulders shaking. The Duke opens the helm and, without a word, puts it on his son's head. A keepsake plays: "Aldous, you fool. Come home and eat something." Eden laughs, and then cannot stop crying, and does not know which one it is. The Duke holds his gauntlet over Eden's. Neither says anything for a long time. After that, Eden asks "Eaten today?" too.
-- Payoff, ch 795-796: the last keepsakes play through Aster and Sevar at once; father and son hear her together.
+- Beat 2 (arc 3): Pim asks why the helm's padding is always damp. Bertram, polishing it: "Condensation." He says it gently.
+- Beat 3 (graduation, arc 3): after the coup Eden sees his father walk into the armory and not come out; he almost follows, doesn't.
+- Release (arc 6, the Aster branches abroad): Eden enters his father's tent and finds him in the armor, shoulders shaking. The Duke opens the helm and, without a word, puts it on his son's head. A keepsake plays: "Aldous, you fool. Come home and eat something." Eden laughs, and then cannot stop crying, and does not know which one it is. The Duke holds his gauntlet over Eden's. Neither says anything for a long time. After that, Eden asks "Eaten today?" too.
+- Payoff (arc 16): the last keepsakes play through Aster and Sevar at once; father and son hear her together.
 
 
 ### Liora: the Valkyrie smith (reference)

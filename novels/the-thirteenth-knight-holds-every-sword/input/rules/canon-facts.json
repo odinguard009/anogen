@@ -85,7 +85,7 @@
     {
       "file": "input/outline/arc-1.md",
       "what": "the Ball is Sat 12 Dec (arc 1 ch 24 row)",
-      "pattern": "Ch 24 \\| id: A1-24 \\| date: Sat 12 Dec"
+      "pattern": "Ch 24 \\| date: Sat 12 Dec"
     },
     {
       "file": "input/bible/secrets.md",

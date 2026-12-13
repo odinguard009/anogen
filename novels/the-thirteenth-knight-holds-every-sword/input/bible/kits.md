@@ -50,7 +50,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Signature.** **[Ithe]** (a gold burst from the spear band and the shield's sun). Its large form is First Light (Unbind).
 - **Unbind.** **[Unbind: Tirra]**, first unlock: arc 4 (trigger: a retreat; he holds the line for the people behind him instead of chasing a win). Chant: "Sun rise. Road open. Tirra." Base limit 6 minutes (grows with training). Conviction: a kind act outweighs a rule. Effect: First Light burns a wide field and strengthens the shield line; Hushborn lose ground. Visible sign: chant, gold dawn aura. No permanent price. Plants: at least two earlier scenes, set in the arc outlines.
 - **Spirit.** **[Helio]**, golden mechanical lion. Modes: (1) mount, big and slow, carries the wounded; (2) armor layer of gold plate on chest and shoulders with a lion-head shield front; (3) a second shield face beside [Sunward]. Sense: a warm pull toward people who are hungry. Aid: Dawnbreak light.
-- **First on page.** ch 1 (invitation to Clara; outline/arc-1.md). Hidden line: Ashkar (reveal plan).
+- **First on page.** ch 2 (Clara said yes to the Ball; outline/arc-1.md). Hidden line: Ashkar (reveal plan).
 
 ### Felix Ashgrove
 - **Class and job.** Registered: Ranger; Marksman, Tracker (systems.md section 11, updated 2026-12-01). The earlier "Silent Assassin" reading is removed: a sniper rifle does not fit an assassin's class. True reading: same.
@@ -160,7 +160,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Sevar** is the Duke's armor (characters.md, creatures.md). Settled 2026-12-01.
 - **Tenet.** Sentence: when he names a target and a deadline, his blade will not miss before that deadline (characters.md; Sevar amplifies it).
 - **Skills.** Warrior's charge (one charge; limit: he must not stop). Sevar's hush (sentence all who fight him; limit: one hall, one count of nine bells).
-- **Signature.** **[Ninth Bell]** (ch 193; systems.md section 13): he names targets and a deadline, then goes still.
+- **Signature.** **[Ninth Bell]** (a war arc; systems.md section 13): he names targets and a deadline, then goes still.
 - **Unbind.** **[Unbind: Durn]**, first unlock: arc 6 (trigger: he must protect a future he cannot command; authority is not ownership). Chant: "Iron keeps. Iron answers. Durn." Base limit 4 minutes (grows with training). Conviction: he laughs at the end and means it. Effect: Sevar opens fully; every knight in a hall is sentenced at once. Visible sign: chant, lake-blue iron aura. No permanent price. Plants: at least two earlier scenes, set in the arc outlines.
 - **Spirit.** **[Grisk]**, brown mechanical bear. Modes: (1) mount, heavy and loud; (2) armor layer on Sevar's chest (the bear head on Sevar); (3) sledge carrying [Garr]. Sense: a grief heard in a house. Aid: the Warrior's charge.
 - **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1). Hidden line: Sevar (the silver) and the grief he hides (reveal plan).

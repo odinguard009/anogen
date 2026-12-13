@@ -157,3 +157,7 @@ Audit report: novels/the-thirteenth-knight-holds-every-sword/process/records/arc
 - 2026-12-10: tools/bk.py `--keep-state` (a rewrite of an old chapter must not overwrite state.md); tools/rewrite_cards.py tolerates the optional text-fixes / weekday reports being absent; docs/rewrite-runbook.md section on Reader-first rewrites.
 - 2026-12-10: tools/context_pack.py: the Style pack cap 14000 -> 16000 (the reader-first rules made the style pack longer; the pack was truncated and CI went red).
 - 2026-12-10: tools/context_pack.py: Knowledge ledger cap 7000 -> 8000 (the reader-first knowledge notes grew the ledger; CI was red).
+
+## 2026-12-13: novel plugin folder (factory fix, E10)
+- tools/novel_checks.py loaded novel plugins from `novels/<slug>/checks/`, but engine/layout.json only allows `process/checks/*.py`; a plugin could be legal or loaded, not both. The loader now reads `process/checks/` first and still reads the old `checks/` folder. Test: tools/test_tools.py `rebuild_canon_tests` (also exercises the 13th Knight rebuild plugin with planted errors).
+- The 13th Knight's modules.json now sets open bounds for `novel_min_chapters`, `novel_max_chapters`, `arc_min`, `arc_max`, `arc_default_max` (owner order 2026-12-13: no fixed chapter total). The factory defaults in tools/common.py are unchanged for other novels.

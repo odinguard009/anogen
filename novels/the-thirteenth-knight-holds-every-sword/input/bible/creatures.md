@@ -254,7 +254,7 @@ Minds: Veils (scouts) < Hierarchs (generals, seven) < Kaurveth. Bodies: Husks < 
 #### Named Colossi and Titans (set pieces)
 1. **Thrennos, the Drowned Bell** (Colossus, sea): a bell-shaped shell that rings silence; the Tidewright rides it. A war arc (arc 9). Glimpsed on the horizon during the Winter Rotation (arc 1 ch 34).
 2. **The Gray Shepherd** (Titan, land): a stooped giant that herds Husk tides with its breath. the Okarune shore (arc 10 set piece).
-3. **Ossuary Reef** (Titan, sea): a living reef of gray bone that moves under the Gray Sea and wrecks fleets. Ch 384-388, with Kirana.
+3. **Ossuary Reef** (Titan, sea): a living reef of gray bone that moves under the Gray Sea and wrecks fleets. A war arc (arc 9), with Kirana.
 4. **Ubrak, the Silent Mountain** (Titan, mountain-walker): so large it has weather. Selvara, the Long Day (arc 14); the Thousandfold Knight debuts.
 5. **Lament** (Titan, the Choir of Choirs): its song can erase a nation's voice. The pole (arc 14).
 5b. **Gravemother** (Titan, sea): a whale-mountain that drinks tides; rises under Jayavara (arc 14).

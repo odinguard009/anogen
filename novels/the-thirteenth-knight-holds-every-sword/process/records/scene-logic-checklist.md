@@ -75,3 +75,18 @@ No sudden success/failure without visible cause.
 - [ ] Mechanical setup unclear (e.g., wire/pulley/boat positions and cause chain).
 - [ ] Character helps without reason/motivation.
 - [ ] UK/US spelling drift (use US English per world-lock).
+
+## G. Arc gate and scorecards (rebuild v5, owner order 2026-12-13)
+An arc moves from beats (Gate B) to cards (Gate C) and is closed only when this gate passes. Production status words: BIBLE READY, ARC READY, CHAPTER READY, DRAFTED, REVISED, CANON CHECKED.
+- **Gate B (arc beats):** arc question and answer; Eden's objective and misbelief; Lysette's own objective; cast goals and relationship changes; antagonist objective, information, resources and limits; world or institution change; clues planted and paid; cost and aftermath; quiet-life scenes; exit that makes the next arc necessary (outline/arc-N.md).
+- **Gate C (chapter cards):** every outline row has the card fields (`date`, `id`, `goal`, `conflict`, `payoff`, `hook`, `htype`, `pov`, `type`, `romance`, `comedy`, `world`; `card:` for a battle); the logic card (section A) is written before drafting. `process/checks/rebuild_canon.py` checks the row fields.
+- **Arc scorecard (score 0-2 each; pass 16/20, no 0 on 1, 2, 6, 7, 8):** 1 one clear dramatic question; 2 the antagonist has an aim and limits; 3 three characters change differently; 4 the world shown through several social layers; 5 quiet scenes where the time needs them; 6 the climax prepared by evidence and choices; 7 the outcome changes later options; 8 the arc keeps its own promise; 9 the next arc follows by cause; 10 the arc could not be cut without harm.
+- **Before closing an arc:** the timeline reconciles (no unexplained jump over four months); every new mechanic is consistent; no major character vanishes without a reason; the reveal re-read is done (arc 1: ch 42 against ch 1-41); the evidence chain table in the arc file is paid or carried.
+
+## H. Chapter card standard and chapter scorecard (rebuild v5)
+- **The card (row + logic card) answers:** chapter id; date and Eden's age; one viewpoint (a new one needs a scene break); place and travel state; what the viewpoint character wants now; opposition; the turn; the outcome (success, failure, partial, costly); what the character believes or chooses differently after; one lived world detail; canon rules used; what is planted; what is paid off; continuity dependencies; the end hook (a question, a consequence or an emotional beat; not always a cliffhanger).
+- **Battle card:** objective beyond "win"; terrain, light, weather, civilians; starting positions; communication limits; resources (stamina, mana, ammunition, healing, time); tactical phases and reversals; what each side can know; why the winner wins; cost and recovery; what changes after.
+- **Chapter scorecard (0-2 each; pass 15/20, no 0 on causality, agency, rule consistency, continuity):** causality; character agency; emotional clarity; world integration; rule consistency; pacing; dialogue; continuity; consequence; ending.
+- **Red flags (revise):** a rule appears only when the hero needs it; a villain explains the plan while captured; a battle won by an unmentioned ability; a nation shown by one costume or food; every opponent secretly evil; a wound or grief that vanishes; romance moved only by danger or jealousy; a policy change without enforcement or cost; the Hushborn can do anything but choose not to; the last victory fixes every social problem.
+- **Revision order:** causality first, then agency, then rule consistency, then pacing, then prose.
+

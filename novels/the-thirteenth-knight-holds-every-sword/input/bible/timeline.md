@@ -64,7 +64,7 @@ Academy opening and graduation; remembrance day; the first winter ration at the 
 
 #### Weekday rule (owner decision 2026-11-30)
 - School weeks and sittings are Monday to Friday. The only weekend school events are the Lantern Ball (Saturday 12 Dec, PR 112) and Founders' Day (12 June). The holiday (19 Dec to 3 Jan) may fall on any day. Vigil nights off campus and Wall duty may fall on any day (marked `weekend: ok` in the outline). After graduation (arc 4 on) the cast are posted, so any weekday or weekend is allowed.
-- The old canon-dates check (removed in the 2026-12-13 reset) flagged every other weekend date in the outline as WARNING until the outline is re-planned.
+- process/checks/canon_dates.py checks every outline date's weekday against the calendar (ERROR) and flags a weekend date that is not exempt and not marked `weekend: ok` (WARNING).
 
 #### Graduation rule (owner order 2026-11-26; placed by arc 2026-12-13)
 Eden and his circle (Lysette, Rowan, Felix, Clara, Valerius, Seraphine) graduate on 26 June PR 114, at the end of arc 3. Arcs 4-16 are after the academy: knights, postings, war and repair. No academy chapters after arc 3 except flashbacks and visits.

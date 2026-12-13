@@ -1,5 +1,13 @@
 {
-  "arcs": {},
+  "arcs": {
+    "1": {
+      "start": 1,
+      "end": 44,
+      "name": "The Rooftop",
+      "max": 1000,
+      "status": "planned"
+    }
+  },
   "batch": {
     "mode": "none",
     "target": 0,

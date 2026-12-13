@@ -51,7 +51,7 @@ Use these cues ONCE, at the character's first mention in the novel (N13, owner o
 
 ## Academy / city recurring
 37. **Academy assessor (city office)** (adult, M) — Hair: gray at temples. Eyes: sharp gray. Face: thin, ink-stained fingers. Build: thin. Posture: precise. Distinct: clean office coat, record book.
-38. **Dock clerk (lamp-house district)** (adult, M) — Hair: combed flat. Eyes: dull brown. Face: pale, tired. Build: narrow. Posture: desk-hunched. Distinct: ink fingers, sleeves too short (Veil disguise in ch56).
+38. **Dock clerk (lamp-house district)** (adult, M) — Hair: combed flat. Eyes: dull brown. Face: pale, tired. Build: narrow. Posture: desk-hunched. Distinct: ink fingers, sleeves too short (Veil disguise in arc 2).
 39. **Lanternhouse show clerk** (adult, F) — Hair: brown, pinned. Eyes: sales-bright. Face: fixed smile. Build: medium. Posture: polished. Distinct: white coat.
 40. **Dock worker (grafted)** (adult, M) — Hair: dark under cap. Eyes: wary. Face: wind-worn. Build: thick. Posture: labor-stooped. Distinct: metal graft lines under wrist skin.
 41. **Gate/yard captain (Harrow-era guard)** (adult, M) — Hair: gray stubble. Eyes: hard. Face: scarred. Build: broad. Posture: soldier. Distinct: guard cloak/whistle.

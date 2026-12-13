@@ -112,7 +112,7 @@ Lysette breathed out through her nose. "You are impossible," she said.
 
 "Probably." Lysette stood there a moment longer.
 
-"The Lantern Ball draw is this afternoon," she said. "I know."
+"The ball draw is this afternoon," she said. "I know."
 
 "Rowan will do something stupid." "Yes," Eden said.
 
@@ -136,7 +136,7 @@ The roof stayed cold. The story stayed wrong.
 
 The assembly hall smelled like old dirt, wet coats, and ink.
 
-Students crowded in rows. A teacher stood on the stage with a black hat and slips in one hand and a list in the other. The Lantern draw was supposed to be fun. That meant everyone was too loud.
+Students crowded in rows. A teacher stood on the stage with a black hat and slips in one hand and a list in the other. The draw was supposed to be fun. That meant everyone was too loud.
 
 Boys shouted names before they were called.
 Girls compared routes.
@@ -262,7 +262,7 @@ She had heard it too. After the draw, a committee boy ran up to Rowan with a rou
 
 "Rowan Tallis?" he said. "That's me."
 
-"You've been asked to fetch the Lantern Ball lamps from the lake store tonight. They need counting before the walk."
+"You've been asked to fetch the ball lamps from the lake store tonight. They need counting before the walk."
 
 Rowan took the note. "Tonight?" he said.
 
@@ -308,7 +308,7 @@ He watched the teacher fold the remaining slips.
 He watched the committee boy collect the route notes.
 He watched Seraphine leave with her friends, still smiling. The hall emptied around him.
 
-The Lantern Ball draw was over. The route was set.
+The ball draw was over. The route was set.
 
 Rowan would walk past the lake on ball night.
 

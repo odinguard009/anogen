@@ -16,7 +16,7 @@ Kind: FACT | Owns: special rules of the world (magic, technology, law, sport or 
 **Military armor and weapons by job.** Each job has a signature armor set and weapon. Armor is named; weapon is named. They look strong and cool. Armor-up set pieces follow bible/equipment.md rules. The named gear of the main circle and the one visible detail that belongs to each user are in `bible/equipment.md` (owner order 2026-11-29). Era is the 1980s level plus mana engineering in this file and in world.md; "Meridian Age" is only an old name for the era of mana engines, not a claim about technology level.
 
 - Paladin: heavy plate (white/silver), longsword and riot shield, mana core in the chest plate. Weapon: longsword (King Theodric's [Tamu]) and riot shield. (2026-12-01: Rowan's riot baton moved to the Vanguard job below.)
-- Vanguard (Rowan): medium plate (red steel, gold trim at the collar), short sword, riot shield, mana core in the shield boss. Weapon: short sword [Oris] (gold band near the grip) and riot shield [Sunward]. (Rowan).
+- Vanguard (Rowan): medium plate (red steel, gold trim at the collar), long spear and broad shield, mana core in the shield boss. Weapon: long spear [Oris] (gold band below the spearhead) and broad shield [Sunward] (owner order 2026-12-13: replaces the short sword and riot shield). Style: disciplined spear-and-shield line work (the Sunwall Spear Guard drill).
 - Warrior: heavy plate (red/iron), greataxe, mana core in back. Weapon: greataxe.
 - Dark Knight: black heavy plate, greatsword, mana core in helm. Weapon: greatsword.
 - Gunbreaker: medium plate (gunmetal), gunblade, mana core in barrel. Weapon: gunblade.
@@ -39,7 +39,7 @@ Kind: FACT | Owns: special rules of the world (magic, technology, law, sport or 
 - Star Reader: thin armor (indigo robe), cards, mana core in deck. Weapon: cards.
 - Sage: thin armor (cyan robe), nouliths, mana core in floating orbs. Weapon: nouliths.
 
-Eden special: black armor (Umra/Aster), dark lance **[Exa]** that opens two tall black wings to protect him and folds back into a lance (no shield of any kind) + **[Inead]** sword, mana core in the ring at the lance end. Spirit: [Corvine], a black mechanical horse (mount and armor layer; see bible/creatures.md).
+Eden special: black armor (Umra/Aster), dark lance **[Exa]** that opens two tall black wings to protect him and folds back into a lance (no shield of any kind) + **[Inead]** sword, mana core in the ring at the lance end. Spirit: [Corvine], a black mechanical horse (mount and armor layer; see bible/creatures.md). None of this is seen in public before the reveal plan allows (world-lock section 24b); at the academy he carries an issued gray academy lance.
 
 **Scale note.** All weapon lengths and armor weights scale to Elysmar's 3x size; humans are same size, gear is heavier/longer accordingly.
 
@@ -56,13 +56,13 @@ This file is the ONE power file: rules for everyone (sections 1-14, 16-19), Eden
 3. AURA is an invisible pressure field around a trained knight. It turns away fast, light things (bullets) but not slow, heavy ones (crossbow bolts, axes, cannon shot). It also resists the Hush's panic and cold, and others can feel it. Ordinary people have almost none.
 4. TENET is one unique power per person, born from their deepest belief (Lysette's Witness, Valerius's Verdict). It is not a level.
 5. CLASS/JOB is a role the planet 'reads' when a person registers as a knight candidate. Class = kind of fighter; job = the role they work today. A job names trained skills. It is not a level. Only its owner (and a reader) sees the reading; royal records list only the registered job.
-6. Eden is registered as Black Lancer and White Swordsman (lance Exa, sword Inead). As a Black Knight his reading becomes Void Heir.
+6. Eden declares the job Lancer to the Crown Register and drills with an issued academy lance. His true reading (only he sees it) is Black Lancer and White Swordsman (lance Exa, sword Inead); as the Thirteenth it becomes Void Heir.
 7. Spells (ward, bolt, sigil) are learned mana patterns inside a job's skills. Relics and Raiment are borrowed gear with their own will and price (Tolls). Powers of the gods (Door, Gate, Throne) sit outside the stack.
 8. There is no level table. Fights are decided by matchup, ground, preparation, price and cleverness.
 9. Firearms exist, but a mana field ruins powder and triggers and aura turns bullets away, so knights still matter (see bible/systems.md).
 10. The planet is conscious: Aiwa, mother of all beings including the Ten Gods. The registry is her. This is a big secret, revealed much later.
-11. Every power gets a first-use description (look, use, effect, limit). Signature attacks are written **[Name]** when they happen (max 1-2 per chapter). The peak awakening is UNBIND: rare, costly, not a rank (see section 14).
-12. 'Door' and 'Gate' are only names. Eden's real powers: (a) command of millions of shadow knights (the Sleeping Legion, the Void Emperor's power), (b) summoning any weapon in the Vault (the Dragon's power). See section 15.
+11. Every power gets a first-use description (look, use, effect, limit). Signature attacks are written **[Name]** when they happen (max 1-2 per chapter). The peak awakening is UNBIND: rare, not a rank, spoken with a chant and an Awakening name (not the middle name; see section 14).
+12. 'Door' and 'Gate' are only names. Eden's real powers: (a) command of shadow knights through his opened Pillars (the Sleeping Legions behind them are the Void Emperor's power), (b) calling relics from the Sepiroth Vault that he has met and that accept him (the Dragon's power). Both have limits and costs (section 15k).
 13. Armor is made against the Invaders (the Hush) so the wearer avoids their side effects: poison blood, silence, memory fog, cold. Armor applies at once, Garo-style, with a time limit (Tolls). See section 16.
 #### Ringkasan untuk Odin
 1. Ada empat lapis, selalu urutannya sama: MANA -> AURA -> TENET -> CLASS/JOB.
@@ -72,7 +72,7 @@ This file is the ONE power file: rules for everyone (sections 1-14, 16-19), Eden
 5. TENET = satu kekuatan unik per orang, lahir dari keyakinan terdalam (Witness Lysette, Verdict Valerius). Bukan level.
 6. CLASS/JOB = peran yang "dibaca" planet saat orang mendaftar sebagai calon ksatria. Class = jenis petarung; Job = peran yang sedang dijalani. Job memberi nama pada skill yang dilatih. Bukan level.
 7. Bacaan class/job hanya terlihat oleh pemiliknya (dan pembaca). Arsip kerajaan hanya mencatat job yang didaftarkan.
-8. Eden terdaftar sebagai Black Lancer dan White Swordsman (tombak Exa, pedang Inead). Saat menjadi Ksatria Hitam, bacaannya berubah menjadi Void Heir.
+8. Eden mendaftarkan job Lancer di Crown Register dan berlatih dengan tombak akademi. Bacaan aslinya (hanya ia yang melihat): Black Lancer dan White Swordsman (tombak Exa, pedang Inead); sebagai the Thirteenth bacaannya menjadi Void Heir.
 9. Mantra (ward, bolt, sigil) = pola mana yang dipelajari; masuk ke dalam skill sebuah job.
 10. Relik dan Raiment = perlengkapan pinjaman dengan kemauan sendiri dan harga sendiri (Tolls). Kekuatan dewa (Door, Gate, Throne) berada di luar tumpukan.
 11. Tidak ada tabel level. Pertarungan diputuskan oleh pasangan lawan, medan, persiapan, harga, dan kecerdikan.
@@ -81,8 +81,8 @@ This file is the ONE power file: rules for everyone (sections 1-14, 16-19), Eden
 14. Penulis wajib memakai 10 aturan pertarungan dan daftar cek 6 butir di bawah.
 15. Setiap kekuatan yang muncul pertama kali wajib dijelaskan (rupa, cara pakai, efek, batas).
 16. Serangan khas tiap tokoh ditulis sebagai label tebal **[Nama]** saat serangan terjadi (bagian 13). Maksimal 1-2 per bab.
-17. Kebangkitan puncak bernama UNBIND (bagian 14): langka, mahal, bukan peringkat. Dipicu keyakinan yang dipilih lagi dengan harga nyata, lalu menyebut nama tengahnya sendiri dengan keras. Contoh: Eden = Evrin (bab 330, owner order 2026-12-01), Lysette = Auda (bab 214), Valerius = Esk (bab 262). Daftar lengkap: bible/kits.md.
-18. "Door" dan "Gate" hanya nama. Kekuatan Eden yang sebenarnya: (a) memerintah jutaan ksatria bayangan (Legiun Tidur, kekuatan Kaisar Void, mirip pasukan bayangan Solo Leveling), (b) memanggil senjata apa pun di Vault (kekuatan sang Naga). Lihat bagian 15.
+17. Kebangkitan puncak bernama UNBIND (bagian 14): langka, bukan peringkat. Dipicu keyakinan yang dipilih lagi dengan harga nyata, lalu chant pendek dan nama Awakening diucapkan (nama Awakening BUKAN nama tengah; nama tengah tetap rahasia). Contoh: Eden = Evrin, Lysette = Auda, Valerius = Esk. Arc dan pemicu tiap Unbind: bible/kits.md.
+18. "Door" dan "Gate" hanya nama. Kekuatan Eden yang sebenarnya: (a) memerintah ksatria bayangan lewat Pilar yang sudah terbuka (Legiun Tidur di belakangnya), (b) memanggil relik dari Vault Sepiroth yang sudah ia temui dan yang menerimanya. Keduanya punya batas dan harga (bagian 15k).
 19. Armor dibuat untuk melawan Invader (Hush) supaya pemakainya tidak terkena efek sampingnya: darah beracun, bisu, kabut ingatan, dingin. Memakai armor adegan besar seperti Garo: panggil, plat menutup, helm terakhir, ada batas waktu (Tolls). Lihat bagian 16.
 
 #### The stack (one line each)
@@ -176,13 +176,13 @@ Who wins is never settled by this list. A small tank used well is better than a 
 #### 8. Mapping every existing power
 | Power | Layer | What it does | Limit and cost |
 |---|---|---|---|
-| Vacuss Door (Eden) | god power, Emperor's gift | the SHADOW LEGIONS: he commands shadow knights, up to millions (section 15); shadow doors are only their exits and his roads | none (owner order 2026-12-02); deep use cools his feelings (the Chill), which is why he chooses restraint |
+| Vacuss Door (Eden) | god power, Emperor's gift | the SHADOW LEGIONS: he commands shadow knights through his opened Pillars (section 15); shadow doors are only their exits and his roads | needs a shadow for every exit; full clean light leaves no exit; reach grows only as Pillars open; every soldier hurt is felt as cold; deep or long use brings the Chill (section 15k) |
 | The Chill | cost of the Door | feelings go flat for hours; fingers white and numb | warmth slowly undoes it |
-| Exa (dark lance) | Door gear | the door's frame drawn out: matte black lance, about 1.5 m, cold to touch; one tap on the iron ring opens two tall black wings, each a curved, pointed, leaf-shaped plate taller than Eden with a cracked gold-grained face; they swing forward and meet in front of him as one pointed oval that covers him from boots to above his head, the lance shaft rising behind; one more tap folds them flat into the lance again. NOT a shield in any shape. Ability [Shadow Reach]: the point driven into a shadow lengthens and comes out of any other shadow (no limit, no weakness; owner order 2026-12-02) | none (owner order 2026-12-02); opening takes one beat |
-| Inead (sword) | relic via the Gate | hand-and-a-half sword of gold light made solid (owner order 2026-11-25), plain gray grip; gives off a plain gold light and rings softly when drawn, the loud opposite of Eden's black armor; makes light honest: illusions fail, Veils show gray | none (owner order 2026-12-02) |
-| Sepiroth Gate | god power, Valkyrie birthright | summons ANY weapon or relic stored in the Sepiroth Vault (section 15); lends them by middle name | none (owner order 2026-12-02) |
+| Exa (dark lance) | Door gear | the door's frame drawn out: matte black lance, about 1.5 m, cold to touch; one tap on the iron ring opens two tall black wings, each a curved, pointed, leaf-shaped plate taller than Eden with a cracked gold-grained face; they swing forward and meet in front of him as one pointed oval that covers him from boots to above his head, the lance shaft rising behind; one more tap folds them flat into the lance again. NOT a shield in any shape. Ability [Shadow Reach]: the point driven into a shadow lengthens and comes out of another shadow he can see or that a Pillar marks for him | opening or folding takes one beat; while the wings are open the lance cannot thrust; the wings stop a blade or a claw but a heavy blow still drives him back; [Shadow Reach] fails in full clean light and costs a breath of focus (repeated use brings the Chill) |
+| Inead (sword) | relic via the Gate | hand-and-a-half sword of gold light made solid (owner order 2026-11-25), plain gray grip; gives off a plain gold light and rings softly when drawn, the loud opposite of Eden's black armor; makes light honest: illusions fail, Veils show gray. Liora reforged its blade and its interface (section 15g) | its gold light shows everyone where he is, so it ends his cover the moment it is drawn; it can refuse a bad cause; [Gold Bolt] needs a 2-minute charge between shots |
+| Sepiroth Gate | god power, Valkyrie birthright | calls a relic from the Sepiroth Vault through Inead's interface: only a relic he has met in the dream Vault, named and been accepted by (section 15g); lends one by the borrower's middle name | a few relics at a time while the seal holds; a relic may refuse; each loan ties up his focus while it lasts; never reaches private or state Vault Cards |
 | Raiments and Tolls | gear | holy armor, each with one power | Tolls add weight; seventh Toll Keeps (Eden: the Emperor surfaces) |
-| Umra | Door gear (the Void) | black plate rising from his shadow, silent, gold seams that flash once | Chill; reads as Thirteenth Vigil (1 Eden + 12 Pillars; Eden reincarnation of Emperor Melsche, leader) to anyone who sees |
+| Umra | Door gear (the Void frame) with Liora's lattice | black plate rising from his shadow, silent, gold seams that flash once; the gold seams are Liora's Keepforged lattice woven into the Void frame (section 15j) | Chill; it turns claws and blades but heavy blows still bruise and crack it; reads as the Thirteenth to anyone who sees |
 | Aster | Vault Raiment (Tolls; seventh keeps the wearer) | silver line at every joint, covers the body in one beat | Tolls; reads as Thirteenth Vigil to anyone who sees |
 | Twelve Pillars | Door summons | each has own aura, skills and voice | never kill humans (the Emperor's law) |
 | Witness (Lysette) | Tenet | replays a place's last minutes as ghost-light | still place, time; headache at half a minute, nosebleed at five |
@@ -216,13 +216,13 @@ Who wins is never settled by this list. A small tank used well is better than a 
 #### 11. Class and job table (registered / true)
 | Person | Registered (Crown Register) | True reading (only they see) |
 |---|---|---|
-| Eden | Knight: Black Lancer, White Swordsman | as Eden Wren: Knight, Black Lancer; as the Thirteenth Vigil: Void Heir |
-| Lysette | Knight: Inquisitor | same; a hidden line wakes at ch 580 |
-| Rowan | Knight: Vanguard | same; a hidden line wakes at ch 470 |
+| Eden | Knight: Lancer (declared; issued academy lance) | Knight: Black Lancer, White Swordsman; as the Thirteenth: Void Heir |
+| Lysette | Knight: Inquisitor | same; a hidden line wakes late in the story (arc 14, reveal plan) |
+| Rowan | Knight: Vanguard | same; a hidden line wakes in arc 12 (reveal plan) |
 | Felix | Ranger: Marksman, Tracker | same |
 | Valerius | Knight: Duelist, Commander | same |
 | Seraphine | Duelist: Fencer, Trickster | same |
-| Clara | Mender: Field Healer | same; a hidden line wakes at ch 480 |
+| Clara | Mender: Field Healer | same; a hidden line wakes in arc 12 (reveal plan) |
 | Okoru | Knight: Grappler, Instructor | same |
 | Vesk (X) | none (not born of Elysmar) | Eden reads him as Scout, Infiltrator |
 | Gorrath (IX) | none | Warden, Bulwark |
@@ -255,47 +255,47 @@ The registry cannot read beings it did not birth. Eden sees the Pillars' roles o
 
 | Person | Attack | Look and body | Effect | Limit or cost | First shown |
 |---|---|---|---|---|---|
-| Eden | [Wing Catch] (technique) | black lance opens its wings mid-thrust | a wing folds on the blade and locks it against the shaft | none | ch 5 |
-| Eden | [Shadow Swing] (technique) | pivot on the front foot | the charge passes; lance butt to a joint | none | ch 22 |
-| Eden | [Shadow Reach] (technique; owner order 2026-12-02) | Exa's point is driven into a shadow | the point lengthens through the dark and comes out of any other shadow and strikes there | no limit and no weakness (owner order) | ch 22 |
-| Eden | [Cold Gust] (technique) | lance through a narrow gap in a guard | stops a point at the throat | none | ch 22 |
-| Eden | [Roof Cut] (signature 1) | both wings spread flat overhead like a roof, Inead drawn under it in one motion | ends the fight in one cut | must take the blow on the wings first | ch 25 |
-| Eden | [Seam Cut] (signature 2) | Inead follows the seam its light shows | splits grafts, joints, illusions | needs light and a seam | ch 49 |
-| Eden | [Gold Bolt] / Golden Lightning (signature 3; owner direction 2026-12-06) | Inead gathers gold light and fires one fast gold lightning projectile at a target | ends or punches through a Hushborn/Veil on the line; also used as ranged pressure | after each shot needs a 2-minute charge before reuse; Eden uses it often when ranged pressure fits | ch 203 (first named on page; usage should appear regularly) |
-| Eden | [Shadow Swallow] | a door closes on an attack | swallows it, can release it later | Chill | ch 180 |
-| Lysette | [Citation] (legal joke) | one short heavy slug from one of her two guns, placed on the exact spot a replay showed was hurt | drops a bigger fighter | needs a replay first: headache; short range; one shot per gun before the gauge refills | ch 45 |
-| Rowan | [Ithe] | short sword held high, a gold burst from the band near the grip | burns Husks back, throws hard shadows | leaves him cold and easy to see | ch 46 |
-| Eden | [Tilt Charge] (technique; owner order 2026-12-02) | mounted on Corvine, Exa lengthens to about 4 m with a round hand-guard and is couched under his arm | the point drives through everything in the line; humans are unhorsed or disarmed, never killed (the Emperor's law) | none beyond the law | ch 255 |
-| Lysette | [Recall Step] (technique) | she steps into the footprints of a replayed enemy | comes out in his blind spot one pace ahead of the real man | needs a replay a minute old at most | ch 5 |
-| Rowan | [Dawn Wall] (technique) | [Sunward] planted edge-first on stone, its gold sun open like an eye | a door-wide standing wall of warm gold light turns bolts and bullets; Hushborn cannot cross | he stands behind it and holds still | ch 158 |
-| Felix | [Long Trail] (technique) | a Trail laid on a fleeing man | every shot after it follows his path around walls and corners for one minute | needs a fresh trail | ch 71 |
-| Clara | [Green Cradle] (technique) | roots rise from the green print under [Mora] and weave a cradle | holds a wound closed and the body off the ground until she heals | within ten steps, touching ground | ch 78 |
-| Valerius | [Writ of Binding] (technique) | a ruling written in light along [Kest] | the named man cannot lift his weapon above the line for three breaths | he must name the man aloud | ch 63 |
-| Seraphine | [Thread Tie] (technique) | the red thread leaves [Liss]'s grip in one throw | ties a wrist to a door handle, a rail or a boot | one thread, one knot | ch 146 |
-| Ishani | [Dream Ink] (technique) | the stylus draws violet lines in the air | the line turns solid for one minute: rope, bar, ladder | needs a sleeper in sight | ch 132 |
-| Okoru | [Thread Line] (technique) | threads span from the iron fingers | a cable up to twenty steps long carries ten men for a minute | one end stays anchored to his arm | ch 34 |
-| Felix | [Osk] | kneels, eyes shut, one rifle shot down the path he hears | hits around a corner in the dark | one shot, total quiet | ch 44 |
-| Valerius | [Injunction] (legal joke) | sword drags a line; "This line is not crossed." | a washed-out wall rises from the line | one breath per wall | ch 16 |
-| Seraphine | [Switcheroo] (her joke) | a snap of the fingers, a wink | swaps her place with someone within ten steps | small tank; fails in honest light | ch 35 |
-| Clara | [Wyl] | staff touches the ground; a green line runs out | Husks cannot cross the line | she feels each blow on it | ch 46 |
-| Okoru | [Tavu] | one hand flicks; threads of force | binds a limb, a rope, a wound | needs touch or a rope | ch 32 |
-| Duke Aldous | [Ninth Bell] | names targets and a deadline, then goes still | his blade will not miss before the deadline | a missed deadline costs him for days | ch 193 |
-| Vesk | [Mott] | steps into an enemy's shadow and wears it | gives false orders in their voice | breaks if the real one speaks | ch 22 |
-| Gorrath | [Brunn] | tower shield set on stone, body behind it | nothing passes for one push | does not move while holding | ch 22 |
-| Mirelle | [Sile] | a long thin blade up through a small door | one silent killing stroke | only through a door Eden opens | ch 22 |
-| Hald | [Teth] | a shot into one shadow, out of another | hits from the wrong side | counts every shot; needs two shadows | ch 80 |
-| Sefa | [Vaun] | folding chain-compass snaps open | links two far shadows | long setup | ch 242 |
-| Lysandre | [Ama] | hooked staff on Eden's shoulder | lifts the Chill mid-fight | can do it once a day | ch 302 |
-| Kaedros | [Druk] | war hammer, a running jump | breaks a wall section | loud; leaves him open | ch 352 |
-| Ombrevar | [Orm] | one raised hand | a legion turns as one | he cannot fight while he steers | ch 381 |
-| Oriane | [Vire] | banner-spear planted, a count | one order reaches every Pillar | a count of ten, no less | ch 412 |
-| Nihl | [Vorn] | Eden's Roof Cut, mirrored and darker | a cut that leaves no shadow | breaks the Emperor's law | ch 398 |
-| Ilsabet Rorke | [Hrak] | ice-axe overhead, frost bursts from the veins | a blow that freezes what it hits | speeds her graft | ch 25 |
-| Desmond Harrow | [Grask] | grafted arm swells gray | a crushing grab | each use grays him more | ch 48 |
-| The Tailor | [Ourl] | gray threads from the fingertips | steals a face or a skill for a minute | fails in honest light | ch 195 |
-| Merrow | [Tisk] | hidden stiletto from the sleeve | one quiet stab | only at arm's reach, unseen | ch 150 |
-| Dragomira | [Yrre] | a pull of the hand at nothing | a thread of fate pulls: a bridge cracks at the right time | ages her a season | ch 530 |
-| Belozerov | [Zhar] | cane-sword and a thread | a puppet's hand strikes for him | cuts his own years | ch 693 |
+| Eden | [Wing Catch] (technique) | black lance opens its wings mid-thrust | a wing folds on the blade and locks it against the shaft | the wings must already be open; a second attacker is free while the blade is held | per arc outline |
+| Eden | [Shadow Swing] (technique) | pivot on the front foot | the charge passes; lance butt to a joint | needs room to turn; fails on ice, mud or in a packed crowd | per arc outline |
+| Eden | [Shadow Reach] (technique; owner order 2026-12-02) | Exa's point is driven into a shadow | the point lengthens through the dark and comes out of another shadow he can see or that a Pillar marks, and strikes there | full clean light leaves no exit shadow; a breath of focus per use; repeated use brings the Chill (owner order 2026-12-13 replaces the 2026-12-02 no-limit rule) | per arc outline |
+| Eden | [Cold Gust] (technique) | lance through a narrow gap in a guard | stops a point at the throat | needs a gap in the guard; a closed shield line stops it | per arc outline |
+| Eden | [Roof Cut] (signature 1) | both wings spread flat overhead like a roof, Inead drawn under it in one motion | ends the fight in one cut | must take the blow on the wings first | per arc outline |
+| Eden | [Seam Cut] (signature 2) | Inead follows the seam its light shows | splits grafts, joints, illusions | needs light and a seam | per arc outline |
+| Eden | [Gold Bolt] / Golden Lightning (signature 3; owner direction 2026-12-06) | Inead gathers gold light and fires one fast gold lightning projectile at a target | ends or punches through a Hushborn/Veil on the line; also used as ranged pressure | after each shot needs a 2-minute charge before reuse; Eden uses it often when ranged pressure fits | per arc outline |
+| Eden | [Shadow Swallow] | a door closes on an attack | swallows it, can release it later | Chill | per arc outline |
+| Lysette | [Citation] (legal joke) | one short heavy slug from one of her two guns, placed on the exact spot a replay showed was hurt | drops a bigger fighter | needs a replay first: headache; short range; one shot per gun before the gauge refills | per arc outline |
+| Rowan | [Ithe] | long spear raised behind the broad shield, a gold burst from the band below the spearhead | burns Husks back, throws hard shadows | leaves him cold and easy to see | per arc outline |
+| Eden | [Tilt Charge] (technique; owner order 2026-12-02) | mounted on Corvine, Exa lengthens to about 4 m with a round hand-guard and is couched under his arm | the point drives through everything in the line; humans are unhorsed or disarmed, never killed (the Emperor's law) | needs [Corvine] at a full run over open ground; one pass, then a wide turn | per arc outline |
+| Lysette | [Recall Step] (technique) | she steps into the footprints of a replayed enemy | comes out in his blind spot one pace ahead of the real man | needs a replay a minute old at most | per arc outline |
+| Rowan | [Dawn Wall] (technique) | [Sunward] planted edge-first on stone, its gold sun open like an eye | a door-wide standing wall of warm gold light turns bolts and bullets; Hushborn cannot cross | he stands behind it and holds still | per arc outline |
+| Felix | [Long Trail] (technique) | a Trail laid on a fleeing man | every shot after it follows his path around walls and corners for one minute | needs a fresh trail | per arc outline |
+| Clara | [Green Cradle] (technique) | roots rise from the green print under [Mora] and weave a cradle | holds a wound closed and the body off the ground until she heals | within ten steps, touching ground | per arc outline |
+| Valerius | [Writ of Binding] (technique) | a ruling written in light along [Kest] | the named man cannot lift his weapon above the line for three breaths | he must name the man aloud | per arc outline |
+| Seraphine | [Thread Tie] (technique) | the red thread leaves [Liss]'s grip in one throw | ties a wrist to a door handle, a rail or a boot | one thread, one knot | per arc outline |
+| Ishani | [Dream Ink] (technique) | the stylus draws violet lines in the air | the line turns solid for one minute: rope, bar, ladder | needs a sleeper in sight | per arc outline |
+| Okoru | [Thread Line] (technique) | threads span from the iron fingers | a cable up to twenty steps long carries ten men for a minute | one end stays anchored to his arm | per arc outline |
+| Felix | [Osk] | kneels, eyes shut, one rifle shot down the path he hears | hits around a corner in the dark | one shot, total quiet | per arc outline |
+| Valerius | [Injunction] (legal joke) | sword drags a line; "This line is not crossed." | a washed-out wall rises from the line | one breath per wall | per arc outline |
+| Seraphine | [Switcheroo] (her joke) | a snap of the fingers, a wink | swaps her place with someone within ten steps | small tank; fails in honest light | per arc outline |
+| Clara | [Wyl] | staff touches the ground; a green line runs out | Husks cannot cross the line | she feels each blow on it | per arc outline |
+| Okoru | [Tavu] | one hand flicks; threads of force | binds a limb, a rope, a wound | needs touch or a rope | per arc outline |
+| Duke Aldous | [Ninth Bell] | names targets and a deadline, then goes still | his blade will not miss before the deadline | a missed deadline costs him for days | per arc outline |
+| Vesk | [Mott] | steps into an enemy's shadow and wears it | gives false orders in their voice | breaks if the real one speaks | per arc outline |
+| Gorrath | [Brunn] | tower shield set on stone, body behind it | nothing passes for one push | does not move while holding | per arc outline |
+| Mirelle | [Sile] | a long thin blade up through a small door | one silent killing stroke | only through a door Eden opens | per arc outline |
+| Hald | [Teth] | a shot into one shadow, out of another | hits from the wrong side | counts every shot; needs two shadows | per arc outline |
+| Sefa | [Vaun] | folding chain-compass snaps open | links two far shadows | long setup | per arc outline |
+| Lysandre | [Ama] | hooked staff on Eden's shoulder | lifts the Chill mid-fight | can do it once a day | per arc outline |
+| Kaedros | [Druk] | war hammer, a running jump | breaks a wall section | loud; leaves him open | per arc outline |
+| Ombrevar | [Orm] | one raised hand | a legion turns as one | he cannot fight while he steers | per arc outline |
+| Oriane | [Vire] | banner-spear planted, a count | one order reaches every Pillar | a count of ten, no less | per arc outline |
+| Nihl | [Vorn] | Eden's Roof Cut, mirrored and darker | a cut that leaves no shadow | breaks the Emperor's law | per arc outline |
+| Ilsabet Rorke | [Hrak] | ice-axe overhead, frost bursts from the veins | a blow that freezes what it hits | speeds her graft | per arc outline |
+| Desmond Harrow | [Grask] | grafted arm swells gray | a crushing grab | each use grays him more | per arc outline |
+| The Tailor | [Ourl] | gray threads from the fingertips | steals a face or a skill for a minute | fails in honest light | per arc outline |
+| Merrow | [Tisk] | hidden stiletto from the sleeve | one quiet stab | only at arm's reach, unseen | per arc outline |
+| Dragomira | [Yrre] | a pull of the hand at nothing | a thread of fate pulls: a bridge cracks at the right time | ages her a season | per arc outline |
+| Belozerov | [Zhar] | cane-sword and a thread | a puppet's hand strikes for him | cuts his own years | per arc outline |
 
 #### 14. UNBIND: the awakening (bankai-like growth; owner revision 2026-12-06)
 Name history: first proposed "Ondra" (with Kaith, Uvar); the owner rejected it as too occult and asked for a plain, strong keyword in the style of TCG keywords (Manifest, Advent). Chosen 2026-11-25: **Unbind** (the act: "Unbind"; the state: "Unbound"; label **[Unbind: Name]**, for example **[Unbind: Evrin]**). The Awakening names (Evrin, Auda, Esk...) are fixed by the owner (2026-12-01, decisions 21); the table is in bible/kits.md.
@@ -319,7 +319,7 @@ The plain word for the state is **Awakening**. Never use "bankai/domain" words o
 - **Omen**: a small object or body reaction before the power is understood.
 - **Flicker**: the Tenet's limit slips for one heartbeat. No full chant required.
 - **Full Awakening (Unbind)**: chant + name invocation; limit breaks for the character's own time limit. Can be used again; grows with training.
-Arc 1 gives Omens and Flickers. Full Unbinds appear on/after their canon first-unlock chapters (kits.md) and may recur afterward.
+Arc 1 gives Omens and Flickers. Full Unbinds appear in their planned arc, when their trigger happens (kits.md), and may recur afterward.
 
 ##### Look and aura
 
@@ -329,9 +329,9 @@ The plain word for the state is **Awakening**. This is our own name for the "dom
 - **Omen**: a small object or body reaction before the power is understood (a bell rings once, a lamp flickers backward, grass revives). No name spoken, no bells ring from it.
 - **Flicker**: the Tenet's one limit slips for ONE heartbeat. No middle name spoken, no full ring of bells, one small thing paid. The character does not yet know what happened.
 - **Full Awakening (Unbind)**: chant + name invocation; the limit breaks for the character's own base time limit. Can be used again and grows with training/use. No permanent price (normal fatigue only). Label **[Unbind: Name]**.
-Arc 1 gives Omens and Flickers to the whole circle; Full Awakenings stay on their canon dates below. A Flicker never heals death, never undo the past, and never replaces the later Full Awakening.
+Arc 1 gives Omens and Flickers to the whole circle; Full Awakenings follow their planned arcs and triggers (kits.md). A Flicker never heals death, never undo the past, and never replaces the later Full Awakening.
 
-Owner order 2026-12-01 (newest governs): ONLY the main people have an Unbind, each between chapter 201 and chapter 350. The one table is in bible/kits.md, section "Unbind and the Pillars". The older per-person table that stood here (with chapters 141-794 and non-main names) is withdrawn; its non-main entries (Halberg, Belozerov, Ilsabet Rorke, Kell, Dragomira and the others) have NO Unbind in the story.
+Owner order 2026-12-01, revised 2026-12-13: ONLY the main people have an Unbind. Each first use is placed by arc and by the conviction that triggers it; the old chapter window 201-350 is retired. The one table is in bible/kits.md, section "Unbind and the Pillars". The older per-person table that stood here (with non-main names) is withdrawn; its non-main entries (Halberg, Belozerov, Ilsabet Rorke, Kell, Dragomira and the others) have NO Unbind in the story.
 The Tailor, Nihl, the Pillars, Kell and Dragomira have no Unbind (Dragomira's god power is a Throne, not an Unbind).
 
 #### 15. Eden's two real powers (owner order 2026-11-25: "Door" and "Gate" are only NAMES)
@@ -341,11 +341,11 @@ Odin's original plan is the truth. The words Door and Gate stay in the book as n
 - Eden commands shadow knights: black soldiers in plain dark plate with a white thread where a face should be. In the full plan there are nine legions of about a million each (the Sleeping Legions). It is an army that lives in the dark and obeys one man.
 - He calls them out of any shadow, and they go back into shadow when released. They hear his orders as a shared mind: a thought, a short word or a hand sign is enough. He fights as a general first and a duellist second (the brief: "narrates fights like a tactician").
 - Scale on the page (owner order 2026-12-01; the full model is in 15k below): Eden commands his opened Pillars and each Pillar's own subordinates. At the start that is three Pillars (Vesk, Gorrath, Mirelle) and 5,000 subordinates. Every opened Pillar adds its subordinates. The pool behind them is the Emperor's millions.
-- Rules: (1) the knight rises from any shadow and goes back into shadow when released; (2) no mana cost and no waiting time (owner order 2026-12-02); (3) the Emperor's law: they never kill humans (they disarm, drive back, wall off); against Hushborn they kill freely; (4) what hurts them is felt by Eden as cold; (5) deep use brings the Chill; (6) light kills the exit: no shadow edge, no army.
+- Rules: (1) the knight rises from a shadow and goes back into shadow when released; (2) no mana cost, but every soldier held out is a thread of his attention: he steers a few dozen with care or a few hundred as a plain wall, and more only through an opened Pillar that commands them (owner order 2026-12-13 replaces the 2026-12-02 no-limit rule); (3) the Emperor's law: they never kill humans (they disarm, drive back, wall off); against Hushborn they kill freely; (4) what hurts them is felt by Eden as cold; (5) deep or long use brings the Chill; (6) light kills the exit: no shadow, no army.
 - The shadow DOORS seen on the page (dropping a Veil into a cellar, book-sized doors for Mirelle's blade) are the same power seen small: a shadow door is the exit and the road of his army. They are not a separate power.
 **B. The Dragon's power = the Vault (name: Sepiroth Gate).**
-- Eden can summon ANY weapon, armor or relic stored in the Sepiroth Vault: every holy weapon ever made on Elysmar. He calls it into his hand (weapons) or onto his body (Raiments). Inead is one of them.
-- Rules (not limits on his strength; owner order 2026-12-02): he must have met the weapon's will in the dream Vault (that gives him its name), and the weapon may refuse a bad cause. He can lend a relic to a person whose middle name he knows.
+- The Sepiroth Vault holds the holy weapons of Elysmar, pulled in on the Night the Relics Vanished. Eden can call only a relic he has met in the dream Vault, named, and been accepted by. He calls it into his hand (weapons) or onto his body (Raiments). Inead is one of them, and also the interface the call goes through (15g).
+- Rules (owner order 2026-12-13 restores real limits): he must have met the weapon's will in the dream Vault (that gives him its name); the weapon may refuse a bad cause; while Liora's seal holds he keeps only a few relics out at once; he can lend a relic to a person whose middle name he knows, and each loan ties up a share of his focus while it lasts.
 - How it feels in a fight: personal and chosen (the right tool for this enemy), where the Legions are scale and strategy.
 **C. How the two work together:** the army holds the field; the Vault gives him the one right weapon for the enemy in front of him. Neither is a level. Each has a cost, and fights are still decided by matchup and preparation.
 
@@ -360,7 +360,7 @@ Eden is a general first and a duellist second. He calls a few shadow knights out
 | Bait | One figure shows in a lit place and steps back | The enemy commits to an empty shadow | none |
 | Carry | Two figures hold a wounded person up and walk out | Someone gets out without Eden being seen touching them | Holding it long brings the Chill |
 
-Rules: at most ONE new legion move per fight; first use gets a plain "what you see" sentence in the same scene. The soldiers hear a thought, a short word or a hand sign. Deep use brings the Chill. A host of ten thousand from a legion (a legion is about a million) needs nothing but his word. Arc 1 uses: ch 3, 22, 23, 45-46, 50 (plan: outline/arc-1.md).
+Rules: at most ONE new legion move per fight; first use gets a plain "what you see" sentence in the same scene. The soldiers hear a thought, a short word or a hand sign. Deep use brings the Chill. A host larger than a few hundred needs an opened Pillar to command it (15k). Arc 1 uses are set by outline/arc-1.md and, before the reader reveal, are seen only from other viewpoints.
 
 ##### 15c. Why two powers, one soul, one Tenet (from bible/systems.md section 15)
 - Sepiroth Gate is Eden's own: a Valkyrie's birthright (authority over the Vault), inherited from Liora.
@@ -371,60 +371,67 @@ Rules: at most ONE new legion move per fight; first use gets a plain "what you s
 Melsche's essence is the outer layer around Eden's soul. Sepiroth lives behind the Gate, inside him. The two only meet through Eden (bible/creatures.md).
 
 **Why it unlocks slowly.**
-At age 10 Liora's Valkyrie art Keeping sealed his Gate, his Door and his memory of that night. The seal erodes only when his conviction is tested and he chooses again; also when warmth returns (each real feeling loosens it, which is why Lysette matters). Major crack ch 175.
+At age 10 Liora's Valkyrie art Keeping sealed his Gate, his Door and his memory of that night. The seal erodes only when his conviction is tested and he chooses again; also when warmth returns (each real feeling loosens it, which is why Lysette matters). The first major crack comes in arc 6 (Aster in Exile); the seal opens fully at his Unbind, Evrin, in arc 11.
 
 ##### 15d. Vacuss Door in detail (theme: every ending is a way in)
 - He cuts doors into shadows. What sleeps in the Void comes through, or the door's frame becomes a weapon.
-- No rule of edges (owner order 2026-12-02): a door opens in any shadow of any size, and [Shadow Reach] likewise.
-- Dark lance (daily form): the door's frame drawn out as a short black lance (1.5 m, matte, faintly cold). One tap on the iron ring: the wings open as two tall black wings, each a curved, pointed, leaf-shaped plate taller than Eden with a cracked gold-grained face; they swing forward and meet in front of him as one pointed oval that covers him from boots to above his head, the lance shaft rising behind. Another tap: the wings fold flat and it is a lance again. Eden uses no shield of any kind (owner order 2026-12-02: Exa is only a lance that opens wings to protect). At the academy he uses the wings only to protect. Mounted on [Corvine], one tap lengthens and thickens [Exa] to about 4 m: a tapering jousting lance with the iron ring grown into a round black hand-guard in front of the grip, the wings folded inside the shaft, [Shadow Reach] working at full length. Couched under his arm at a run it is [Tilt Charge]. Another tap returns it to 1.5 m.
-- Summons step out of shadows. Soldiers and Pillars cost no mana, and a legion wakes at his word (owner order 2026-12-02).
-- The Emperor's law, kept by the Door: summoned knights never kill humans (they disarm, drive, wall off). Against Hushborn they kill freely. Eden learns why at ch 170.
+- A door opens in any shadow large enough for what must pass through it. In full clean light there is no shadow and no door (owner order 2026-12-13 restores this limit). [Shadow Reach] follows the same rule.
+- Dark lance (daily form): the door's frame drawn out as a short black lance (1.5 m, matte, faintly cold). One tap on the iron ring: the wings open as two tall black wings, each a curved, pointed, leaf-shaped plate taller than Eden with a cracked gold-grained face; they swing forward and meet in front of him as one pointed oval that covers him from boots to above his head, the lance shaft rising behind. Another tap: the wings fold flat and it is a lance again. Eden uses no shield of any kind (owner order 2026-12-02: Exa is only a lance that opens wings to protect). Before the Arc 1 reader reveal he never shows [Exa] at the academy; he drills with an issued academy lance (world-lock section 24b). Mounted on [Corvine], one tap lengthens and thickens [Exa] to about 4 m: a tapering jousting lance with the iron ring grown into a round black hand-guard in front of the grip, the wings folded inside the shaft, [Shadow Reach] working at full length. Couched under his arm at a run it is [Tilt Charge]. Another tap returns it to 1.5 m.
+- Summons step out of shadows. Soldiers and Pillars cost no mana, but his reach is limited by his opened Pillars and his attention (15k). A legion wakes only through the Pillar that commands it.
+- The Emperor's law, kept by the Door: summoned knights never kill humans (they disarm, drive, wall off). Against Hushborn they kill freely. Eden learns why in arc 12 (reveal plan).
 - Cost: the Chill. Deep use cools his feelings for hours. Warmth slowly undoes it.
-- The dream of endless war: the Emperor's memories of aeons of war across worlds, leaking as the seal thins. Suffocating. Quiet only near Lysette (reason ch 205).
-- Later moves: Shadow Step (shadow-to-shadow step in sight, ch 70); Shadow Swallow (close a door on an attack and swallow it, ch 180); Dusk Throne (the Emperor's true form, ch 400).
+- The dream of endless war: the Emperor's memories of aeons of war across worlds, leaking as the seal thins. Suffocating. Quiet only near Lysette (the reason, Liora's feather, is in the reveal plan).
+- Later moves (placed by the arc outlines): Shadow Step (shadow-to-shadow step in sight), Shadow Swallow (close a door on an attack and swallow it; the Chill rises with what it holds), Dusk Throne (the Emperor's true form, late story).
 
 ##### 15e. The Twelve Pillars (owner order 2026-12-01: 12 Pillars, the strongest and most loyal of the Emperor; the full table is in bible/kits.md, section Pillars)
 - X Vesk, the Lantern-Eyed: scout, shadow-disguises, sarcastic. Unlocked.
 - IX Gorrath, the Bastion: giant shield-knight, gentle, bad liar, does all the Thirteenth Vigil "voices". Unlocked.
 - VIII Mirelle, the Quiet Blade: duelist, nearly silent. Unlocked.
-- VII Hald, the Last Archer: opened ch 80. VI Sefa, Cartographer of Doors: ch 240. V Lysandre, the Mender: ch 300. IV Kaedros, the Siegebreaker: ch 350. III Ombrevar, Warden of the Deep Ranks: ch 380. II Oriane, the Herald: ch 410. I Nihl, the First: calls Eden a usurper at ch 390; his betrayal is a test (reveal ch 515). XI, XII and XIII are not named in canon before this order; their names and openings are in kits.md (unopened until the Throne of Nothing, arc 16-17).
+- Planned openings (arc map in outline/series.md; each arc's cards set the chapter): VII Hald, the Last Archer: arc 2. VI Sefa, Cartographer of Doors: arc 4. V Lysandre, the Mender: arc 5. IV Kaedros, the Siegebreaker: arc 6. III Ombrevar, Warden of the Deep Ranks: arc 8. I Nihl, the First: calls Eden a usurper in arc 9; his betrayal is a test, resolved in arc 12. II Oriane, the Herald: arc 10. XI Oreth and XII Idrun: arc 13 and arc 14. All twelve are open before the final campaign (arc 15).
 
-##### 15k. Eden's two powers: limits and costs (owner order 2026-12-02 replaces the 2026-12-01 limits: Eden has no mechanical limits; his restraint is his own choice)
-- **Eden is overpowered by design and responsible with it (owner order 2026-12-02).** Nothing mechanical stops him. He knows what he can do and what he must not, and he holds those lines by choice: the Emperor's law (never kill a human), the Veil-rescue rule, silence and secrecy in the Vigil, no kill without confirmation, rank eight at school. His tension comes from those choices and their price to other people, never from running out of power. Kept on purpose: the Chill (deep use cools his feelings; warmth undoes it), Raiment Tolls, the price of the Vault floors, and no permanent Unbind price (chant + character-specific limit + normal fatigue only).
-- **Vacuss Door** (shadow): Eden commands his opened Pillars and their subordinates (5,000 at the start: Vesk 1,200, Gorrath 3,000, Mirelle 800; the table is in bible/kits.md). Each Pillar adds its own subordinates when opened. No mana cost and no ceiling on how many he calls (owner order 2026-12-02). Eden can also awaken/command Sleeping Legions (Void Host); Nihl may also wake/command legion forces through [Nihra] as established by scene. Every subordinate and Pillar wears black armor, always.
-- **Sepiroth Gate** (Vault): any number of Vault weapons into Eden's hand or onto his body at his word. A Vault weapon in a Void soldier's hand: the soldier holds it while the Gate is open; A relic may refuse a bad cause; a soldier may not use a relic against a human (the Emperor's law).
-- **Both together** (the epic set piece): Eden opens the Door and the Gate in one breath. The shadow army wakes in the Vault's light and takes Vault weapons from the Gate. Scene and chapter are set in bible/kits.md and the arc-6 block 286-290.
+##### 15k. Eden's two powers: limits and costs (owner order 2026-12-13 replaces the 2026-12-02 "no mechanical limits" order)
+Eden is far stronger than anyone his age, and he is responsible with it. His restraint by choice still stands: the Emperor's law (never kill a human), the Veil-rescue rule, silence and secrecy in the Vigil, no kill without confirmation, rank eight at school. But every power also has a real limit, so tension comes from both his choices and the price of each act. Kept on purpose: the Chill, Raiment Tolls, the price of the Vault floors, and no permanent Unbind price.
 
-##### 15n. [Vault Rain] and [Shadow Keep] (owner 2026-12-02; revised 2026-12-06)
-- **First use (must appear before ch 400, arc 8 set piece):** mass Hushborn invasion breaks a defense line; Eden's friends/allies hold the line at terrible odds and no main cast dies. Eden fights a Hushborn general in a long duel and wins. When the line becomes hopeless, Eden arrives riding Corvine and opens the Vault, launching every weapon in it into the Hushborn invasion. Almost all Hushborn die; weapons stick into the ground. Eden speaks one plain sentence telling everyone on the field to take a weapon and kill the remaining Hushborn. After the battle ends, all weapons return to the Vault in a gold line except several weapons used by Eden's friends (main allies) that appear to return but sink into their shadows instead. This is intentional by Eden so they can use those weapons again in worst-case need; the hidden weapons are secret and only discovered by those friends in a dire situation.
-- **Long Day reuse (ch 489-495, arc 11):** same miracle can return at larger scale when the cleansed Crown Well calls every Mawgate.
-- **[Vault Rain]**: opens Vault; every weapon on open floors flies out and falls on Hushborn only (passes through humans).
+| Power | Prerequisite | Cost | Range and scale | Counter | Failure mode | Aftermath |
+|---|---|---|---|---|---|---|
+| Vacuss Door (shadow soldiers) | a shadow for every exit; an opened Pillar for every company beyond a few dozen | no mana; attention (each soldier he steers is a thread of focus); a hurt soldier is felt as cold | at the start: the three opened Pillars and their 5,000 (Vesk 1,200, Gorrath 3,000, Mirelle 800); a few dozen steered closely, a few hundred as a plain wall; more as Pillars open | full clean light (no exit); a Choir stops spoken orders but not his thought; a crowd of innocents limits where he can open | in clean light the soldiers cannot rise; overstretched attention makes the wall slow and blunt | the Chill: feelings flat for hours, fingers white and numb; warmth undoes it slowly |
+| Exa and [Shadow Reach] | the lance in hand; for Reach, a second shadow he can see or that a Pillar marks | a breath of focus per Reach; repeated use adds Chill | Reach: shadows in his sight or marked for him | full clean light; a shield line closing the gap | the wings open or fold in one beat, so a feint can catch the change | bruises when the wings take heavy blows |
+| Umra | his own shadow; he must be conscious | Chill while worn | whole body | heavy blows still bruise and crack it; deep cold and long fights drain him | a cracked plate stays cracked until he rests in shadow | the Chill |
+| Sepiroth Gate through Inead | the relic's name (met in the dream Vault) and its acceptance | each relic out ties up focus; each loan ties up more | while the seal holds: Inead and a few relics at once; after Evrin, [Vault Conduit] (15g) | a relic's refusal; clean light does not stop it, but Inead's light gives him away | a relic that refuses does not come; a borrower who betrays a relic's ideal is burned and the relic returns | spent focus as plain tiredness |
+| [Gold Bolt] | Inead drawn; a clear line | two minutes of charging between shots | a straight line of sight | cover; moving targets at long range | a broken charge fizzles | his position is lit |
+
+Rule for writers: in every fight, name which limit is in play. Eden never "runs out of power"; he runs into a limit he chose to respect or one the scene imposes (light, attention, a relic's will, a Pillar not yet open).
+
+##### 15n. [Vault Rain] and [Shadow Keep] (owner 2026-12-02; revised 2026-12-06 and 2026-12-13)
+- **First use:** the Long Day of arc 14 (The Long Siege): the Hushborn attack on many fronts at once; Eden's friends and allies hold the line at terrible odds and no main character dies. Eden fights a Hushborn general in a long duel and wins. When the line becomes hopeless, Eden arrives riding Corvine and opens the Vault, launching every weapon on the floors he has opened at the Hushborn. Weapons stick into the ground. Eden speaks one plain sentence telling everyone on the field to take a weapon. After the battle all weapons return to the Vault in a gold line, except a few used by his friends, which sink into their shadows by his secret choice.
+- **Why only then:** [Vault Rain] needs [Vault Conduit] (Evrin, arc 11), the open Vault floors and the relics' consent. Before that it is impossible, not merely forbidden.
+- **[Vault Rain]**: opens the Vault; every weapon on the open floors that consents flies out and falls on Hushborn only (passes through humans). Cost: the Chill at its deepest, a day of near-blindness to warmth, and every relic that refused stays home.
 - **One sentence:** Eden speaks one plain sentence; no one is forced; each taker is asked one plain question by the weapon and answers (Armory law).
-- **[Shadow Keep]:** selected friend-held weapons sink into shadows by Eden's secret choice. After Door is given up (795-796) kept weapons remain with holders as Eden's gift.
+- **[Shadow Keep]:** selected friend-held weapons sink into their shadows by Eden's secret choice. After the Door is given up (arc 15) the kept weapons remain with their holders as his gift.
 
 ##### 15f. The Sleeping Legions (the "Void Host" the world fears)
-Owner order 2026-12-01: the Emperor Melsche is the lord above the Pillars. Each Pillar is a general-class commander with its own ability and its own specialist subordinates. The Sleeping Legions are the Emperor's pool: nine legions of about a million black-armored souls, all of knight strength. Eden reaches them only through his opened Pillars (15k). They marched in PR 93 and the world never forgot. The first mass waking of 10,000 comes at ch 248 (the Teeth); the Void Host is revealed in public at ch 290 (set piece, kits.md). More legions wake later (see the ladder).
+Owner order 2026-12-01: the Emperor Melsche is the lord above the Pillars. Each Pillar is a general-class commander with its own ability and its own specialist subordinates. The Sleeping Legions are the Emperor's pool: nine legions of about a million black-armored souls, all of knight strength. Eden reaches them only through his opened Pillars (15k). They marched in PR 93 and the world never forgot. The first mass waking (about 10,000) comes in arc 9 (The Severed Lines); the Void Host is seen in public in arc 10. More legions wake later as Pillars open (outline/series.md).
 
 ##### 15g. Sepiroth Gate in detail (theme: "nothing made is ever lost")
 - Liora was Sepiroth's host and the Vault's gatekeeper before him; Eden had partial access by blood, full at her death (bible/characters.md). Relics trust him because she mended them.
-- The Sepiroth Vault at Heaven Gate holds every holy weapon and treasure ever made on Elysmar; all were pulled in on the Night the Relics Vanished (BR 550, the Breach).
-- To call a relic, Eden must have met it in the dream Vault and learned its name. Relics have wills. The Dragon opens the gate.
-- Lending: to a person whose middle name he knows, if the relic consents. Ends when he lets go or the borrower betrays the relic's ideal (it returns and burns them). Loans cost him nothing (owner order 2026-12-02).
-- Cost: none (owner order 2026-12-02).
-- Inead, the Honest Blade (daily relic): hand-and-a-half sword of gold light made solid, plain gray grip. It shines bright gold and rings softly when drawn (owner order 2026-11-25: the loud opposite of his dull black armor), and he may draw it whenever he likes: there is no rule limiting when or how often (owner order 2026-12-02 removes the old "last stroke only" rule). It shows what is real in light. Illusions fail, Veils show gray form, mana constructs and Gray Grafts split at their seams. Cheap to hold (it chose him). Public assumes a Tenet-made weapon.
-- Ladder: start, Inead + 6 minor relics. First loan ch 47 (Thessa, round shield, to Felix; law: it always returns to its bearer's arm, which saves Felix at sea, ch 397). Ch 120: twelve relics. Ch 176: seal breaks, 100 relics. Ch 260-330: Inead refuses him after he kills without confirmation. Ch 280: Armory of a Thousand Names (mass loans). Vault floors (ten, one per Sovereign's seal): 1-3 by ch 200, 4-6 ch 420-445, 7-9 by ch 560, 10 ch 590 (see bible/creatures.md). Ch 494: the Long Day, [Vault Rain] (all weapons of the six open floors; section 15n).
+- The Sepiroth Vault at Heaven Gate holds the holy weapons and treasures of Elysmar, pulled in on the Night the Relics Vanished (BR 550, the Breach). It is NOT a Vault Card store: no Vault Card, Registry House or state armory reaches it, and the Gate reaches no Vault Card (section "Vault Cards and custody").
+- **One mechanic: the Gate works through Inead.** Liora reforged Inead's broken blade before Eden was born and reworked its grip and interface so it could talk to her son's Gate without opening the whole Vault while he was sealed. So while the seal holds, every relic call passes through Inead: Eden can call only a relic he has met in the dream Vault, named, and been accepted by, and only a few at once. At his Unbind, Evrin (arc 11), the interface opens fully as **[Vault Conduit]**: he can change relics fluidly and choose the right one for a problem.
+- **[Vault Conduit] limits:** it calls only Sepiroth relics he has met, named and been accepted by; a relic may refuse; it does not copy or create; how many he can hold out at once is limited by his focus (more after training, never all of them); it never touches a private, family or state Vault Card or another person's equipment or spirit contract.
+- Lending: to a person whose middle name he knows, if the relic consents. Ends when he lets go or the borrower betrays the relic's ideal (it returns and burns them). Each loan ties up a share of his focus while it lasts.
+- Inead, the Honest Blade (daily relic): hand-and-a-half sword of gold light made solid, plain gray grip. It shines bright gold and rings softly when drawn (owner order 2026-11-25: the loud opposite of his dull black armor). There is no rule about when he may draw it, but its light gives away where he is and who he is. It shows what is real in light. Illusions fail, Veils show gray form, mana constructs and Gray Grafts split at their seams. Cheap to hold (it chose him). Public assumes a Tenet-made weapon.
+- Ladder (tiers of the one mechanic; placed by arc in outline/series.md): sealed start: Inead and six minor relics. First loan in arc 1 or 2 (Thessa, a round shield, to Felix; its law: it always returns to its bearer's arm). After the first crack of the seal (arc 6): about a dozen relics and the Raiment Aster. Deeper Vault and Liora's truth (arc 11): Evrin, [Vault Conduit], the Vault floors open one by one in later arcs. [Vault Rain] needs all of this (15n).
 
 ##### 15h. The Dragon Sepiroth
-Pearl-white, with scales as large as shields and molten-silver eyes. Lord of Heaven Gate; Valkyries are its knights. Secretly Sepiroth, Sovereign of Keeping (bible/creatures.md; reveal ch 425). Ancient enemy of the Emperor (keeping against ending). Sent Liora to glean relics from dying lands; she stayed for love. At her death she bound the Vault's gate to Eden and the Dragon swore to guard him, which means living in one body with its archenemy's essence. Eden calls it "Landlord".
+Pearl-white, with scales as large as shields and molten-silver eyes. Lord of Heaven Gate; Valkyries are its knights. Secretly Sepiroth, Sovereign of Keeping (bible/creatures.md; reveal in arc 12). Ancient enemy of the Emperor (keeping against ending). Sent Liora to glean relics from dying lands; she stayed for love. At her death she bound the Vault's gate to Eden and the Dragon swore to guard him, which means living in one body with its archenemy's essence. Eden calls it "Landlord".
 
 ##### 15i. The Tutor
-The Emperor's last echo: a tall man with his face always turned away, at a board game on a white floor that ends in nothing. Trains Eden. Refuses his name. He wants Eden to live as Eden, not as him (reveal ch 400). He is not training a successor; he is finishing.
+The Emperor's last echo: a tall man with his face always turned away, at a board game on a white floor that ends in nothing. Trains Eden. Refuses his name. He wants Eden to live as Eden, not as him (reveal in arc 12). He is not training a successor; he is finishing.
 
 ##### 15j. Taps, Raiments and Eden's armor (details: bible/equipment.md; tricks: engine/battle.md)
 - The tap: one tap on **[Exa]**'s iron ring switches lance and open wings; three taps and a name open the Gate for a Raiment (holy armor from the Vault). Borrowers answer the third tap with their own middle name. No name uses the word "knock".
-- Umra (Thirteenth Vigil armor) is drawn from his own shadow: no Tolls, costs Chill.
+- Umra (the Thirteenth's armor) is drawn from his own shadow: no Tolls, costs Chill. Its frame is Void plate; its gold seams are a lattice Liora Keepforged into that frame the night she sealed him, so the Void armor would protect a living boy (owner order 2026-12-13: Liora made or reworked Umra). At his Unbind, Evrin, Umra becomes **[Keeper's Mantle]** and opens **[Keeper's Lattice]**: the lattice reads where blows come from, spreads part of their force across the plates and his shadow, and can throw a short guard line over one or two allies he can see or who stand in his shadow. Limits: it does not heal, does not stop the Pale, overloads under many heavy blows from many sides, and deep use deepens the Chill.
 - Raiments toll; the seventh Toll Keeps a wearer forever. Eden cannot be Kept (Void); at his seventh the Emperor's essence surfaces instead.
-- Eden's own armor is Aster, Liora's masterwork, sealed black until ch 175; it evolves in stages and spends her keepsakes (bible/equipment.md, bible/characters.md).
+- Eden's own armor is Aster, Liora's masterwork, sealed black until the seal's first crack (arc 6); it evolves in stages and spends her keepsakes (bible/equipment.md, bible/characters.md).
 
 #### 16. Armor: made to fight the Invaders (owner order 2026-11-25; Garo-style armor scenes)
 **Zerphinia (owner 2026-12-06).** All knightly weapons and armor in Elysmar are forged from **Zerphinia**, a mana-metal refined from mana-vein ore/crystal deposits. It holds enchantment, carries mana flow, and takes ward seals. Mining/refining is licensed; import/export is tightly controlled by crowns, charters, and border customs (smuggling = strategic crime). Every knight in every kingdom/order must bear Zerphinia-forged armor and arms for duty (issued, house-forged, commissioned, or inherited). Inherited family arms/artifacts used by knights are Zerphinia-made or Zerphinia-cored.
@@ -482,7 +489,7 @@ Year 5 top ten (the Ten) = line-knight standard already; the top five are at the
 | Eden (8) | 3 rung (faint 4th hidden) | public: line knight, "average of the Ten". True: far past every row above, hidden on purpose (3 tones shown) | since age 12: Vigil kills |
 So the cast is competent on the page: they read a fight, take cover, work as a team, win ordinary fights alone. The Ladder is the Ten out of about 550, not a joke.
 
-Summers are rear and escort duty behind rows of veterans; nobody in Year 5 has yet held a front battlement in Choir season. That is what the Winter Rotation adds (arc 1, ch 31-50).
+Summers are rear and escort duty behind rows of veterans; nobody in Year 5 has yet held a front battlement in Choir season. That is what the Winter Rotation adds (arc 1, January PR 113).
 
 What outclasses them (so Eden's hidden help still matters and no one is stupid):
 - Veils: aura and speed above a senior knight when they drop the face; they are built to kill knights (bible/creatures.md). A line knight facing a Veil in the open dies.
@@ -497,7 +504,7 @@ Writer reference (owner order 2026-12-01; research notes, not canon, never named
 
 ##### Weapons in hand
 - Left: the dark lance, short (1.5 m), held at the hip, point forward. One tap on the ring opens it into two tall black wings in one beat; another tap folds them back into the lance. No shield.
-- Right: Inead, drawn whenever he chooses (no rule limits it; owner order 2026-12-02): gold light, held low and back, one cut, then gone. Or fired as [Gold Bolt] / Golden Lightning: a fast gold lightning projectile at a target; after each shot it needs a 2-minute charge before reuse. Eden uses [Gold Bolt] often when ranged pressure fits.
+- Right: Inead, drawn whenever he chooses (no rule limits when, but its light gives him away; owner orders 2026-12-02 and 2026-12-13): gold light, held low and back, one cut, then gone. Or fired as [Gold Bolt] / Golden Lightning: a fast gold lightning projectile at a target; after each shot it needs a 2-minute charge before reuse. Eden uses [Gold Bolt] often when ranged pressure fits.
 - He chooses to fight with one hand at a time (his own restraint, not a limit). One hand protects with the wings (the roof); the other strikes (the lamp).
 
 ##### Stance and footwork
@@ -514,64 +521,62 @@ He lowers both weapons and waits. The first exchange he only blocks, watching sh
 ##### Tells
 Slow blink before he finishes. One tap on the ring at the lance end when he decides. "Fine." before going serious. Polite and very quiet, glove off, when he is angry.
 
-##### The moves (named; debut chapters)
-1. Wing Catch: a wing folds on a blade and locks it against the shaft (5).
-2. Shadow Swing: pivot past a charge; lance butt to a joint (16).
-3. Cold Gust: lance through the narrow gap in a guard (22).
-4. Roof Cut: wings flat overhead, Inead under them, one motion (25).
-5. Seam Cut: Inead follows the seam its light reveals (armor joints, grafts, illusions) (49).
-6. Shadow Lock: lance planted; the line holds against a charge (66).
-7. Shadow Swallow: a door closes on an attack and keeps it (180).
-8. Open House: every Pillar, every loan, one coordinated moment (596).
-9. Last Light: with Liora's finished sword, the only move he never repeats (786).
+##### The moves (named; first use is placed by the arc outlines)
+1. Wing Catch: a wing folds on a blade and locks it against the shaft.
+2. Shadow Swing: pivot past a charge; lance butt to a joint.
+3. Cold Gust: lance through the narrow gap in a guard.
+4. Roof Cut: wings flat overhead, Inead under them, one motion.
+5. Seam Cut: Inead follows the seam its light reveals (armor joints, grafts, illusions).
+6. Shadow Lock: lance planted; the line holds against a charge.
+7. Shadow Swallow: a door closes on an attack and keeps it.
+8. Open House: every opened Pillar, every loan, one coordinated moment (final campaign).
+9. Last Light: with Liora's finished sword, the only move he never repeats (final campaign).
+Before the Arc 1 reader reveal, the moves 1-6 appear only as the hooded stranger's, seen by other viewpoints and never named by them (world-lock section 24b).
 
 ##### Style progression (each stage adds variety; engine/battle.md rules still apply)
-- Stage I, Roof and Lamp (1-100): solo, moves 1-6. Pillars only in secret roles: Vesk scouts, Gorrath decoys, Mirelle stands in. First loan to Felix (47).
-- Stage II, Door and Retinue (101-250): Shadow Step (70) and Hald (80) bring range; first open team combos; Shadow Swallow (180); Aster's stages; legion squads; Sefa (240) brings long distance.
-- Stage III, Armory (251-350): relic swapping and lending; the Armory of a Thousand Names (280). Without Inead (260-330) he fights with the lance and borrowed relics, which forces new moves. Lysandre (300), Kaedros (350).
-- Stage IV, Commander (351-450): Ombrevar (380) moves legions; Oriane (410) relays orders; Eden fights at the front and commands at once. Dusk Throne (400). Nihl mirrors his style as a foe.
-- Stage V, Two Sovereigns (451-750; arcs 13-15 add Pillar-led fronts and the Void road): Sepiroth fully his (Gatewing), combos with god-hosts; Nihl joins (515); all ten opened Pillars.
-- Stage VI, Garden (751-800): with Lysette's Seedtime; the last fight returns to the beginning: one lance, one light, nothing wasted.
+- Stage I, Roof and Lamp (arcs 1-3): solo, moves 1-6. Pillars only in secret roles: Vesk scouts, Gorrath decoys, Mirelle stands in. First loan to Felix.
+- Stage II, Door and Retinue (arcs 4-6): Hald brings range; first open team combos; Shadow Step; Sefa brings long distance; the seal's first crack and the Raiment Aster.
+- Stage III, Armory (arcs 7-10): relic swapping and lending; Lysandre and Kaedros; legion companies; the Void Host seen in public.
+- Stage IV, Keeper (arcs 11-13): Evrin, [Keeper's Mantle] and [Vault Conduit]; Ombrevar and Oriane relay orders; Eden fights at the front and commands at once; Nihl mirrors his style, then joins.
+- Stage V, Coalition (arcs 14-15): all twelve Pillars open; the Long Day and [Vault Rain]; the final campaign is won by many hands, not by his power alone.
+- Stage VI, Garden (arc 16): the last fights are small; one lance, one light, nothing wasted.
 
-##### The opened Pillars (X to I by arc 15; XI-XII open arc 13 before chapter 600): how they fight
+##### The opened Pillars (all twelve open before the final campaign; planned arcs in section 15e): how they fight
 - X Vesk, the Lantern-Eyed (start): scout; wears shadows as disguises; knives; sarcastic gossip.
-- IX Gorrath, the Bastion (start): giant with a tower shield; gentle; terrible liar; does the Thirteenth Vigil's voices.
+- IX Gorrath, the Bastion (start): giant with a tower shield; gentle; terrible liar; does the Thirteenth's voices.
 - VIII Mirelle, the Quiet Blade (start): one long thin blade; almost never speaks; strikes in silence.
-- VII Hald, the Last Archer (80): a long mana-lock rifle he calls his bow; shots into one shadow, out of another; grumpy, counts every shot.
-- VI Sefa, the Cartographer of Doors (240): links shadows across distance with a folding chain-compass; chatty scholar.
-- V Lysandre, the Mender (300): hooked staff; heals wounds and the Chill; soft-spoken; lectures Eden about sleep.
-- IV Kaedros, the Siegebreaker (350): war hammer; loud battle-joy; adores walls because he can break them.
-- III Ombrevar, Warden of the Deep Ranks (380): general; terse; moves a legion with small hand signs.
-- II Oriane, the Herald (410): banner-spear; strategist; sardonic noblewoman; first to guess who Eden is.
-- I Nihl, the First (foe 390, ally 515): fights in Eden's own style, mirrored and darker; strongest of the ten.
+- VII Hald, the Last Archer: a long mana-lock rifle he calls his bow; shots into one shadow, out of another; grumpy, counts every shot.
+- VI Sefa, the Cartographer of Doors: links shadows across distance with a folding chain-compass; chatty scholar.
+- V Lysandre, the Mender: hooked staff; heals wounds and the Chill; soft-spoken; lectures Eden about sleep.
+- IV Kaedros, the Siegebreaker: war hammer; loud battle-joy; adores walls because he can break them.
+- III Ombrevar, Warden of the Deep Ranks: general; terse; moves a legion with small hand signs.
+- II Oriane, the Herald: banner-spear; strategist; sardonic noblewoman; first to guess who Eden is.
+- I Nihl, the First (rival, then ally): fights in Eden's own style, mirrored and darker; strongest of the Pillars.
+- XI Oreth and XII Idrun: kits.md.
 
-##### Signature team combos
-- Name Answer: Eden taps the ring, Gorrath's shield answers from another shadow (decoy wall) (23).
-- Lantern and Lamp: Vesk marks a Veil, Inead reveals it (36).
-- Two Silences: Eden and Mirelle strike together inside a Choir's silence (32).
-- Long Door: Hald's shot enters a shadow beside Eden and leaves behind the enemy (84).
-- Map and Step: Sefa links a city's shadows; Eden Shadow Steps across it (242).
-- Warm Hand: Lysandre lifts the Chill mid-battle so Eden can keep fighting (302).
-- Breach and Hold: Kaedros breaks the wall, Eden holds the gap (352).
-- Deep Rank: Ombrevar wheels a legion while Eden is its spearhead (381).
-- Herald's Count: Oriane counts one order to every Pillar at once (412).
-- Mirror: Nihl and Eden back to back, the same style facing outward (548).
-- With allies: Thessa + Felix (47), Karum + Valerius (247), Selu + Rowan (270), Lume + Seraphine (330), Ilune + Lysette (507).
+##### Signature team combos (first use placed by the arc outlines)
+- Name Answer: Eden taps the ring, Gorrath's shield answers from another shadow (decoy wall).
+- Lantern and Lamp: Vesk marks a Veil, Inead reveals it.
+- Two Silences: Eden and Mirelle strike together inside a Choir's silence.
+- Long Door: Hald's shot enters a shadow beside Eden and leaves behind the enemy.
+- Map and Step: Sefa links a city's shadows; Eden Shadow Steps across it.
+- Warm Hand: Lysandre lifts the Chill mid-battle so Eden can keep fighting.
+- Breach and Hold: Kaedros breaks the wall, Eden holds the gap.
+- Deep Rank: Ombrevar wheels a legion while Eden is its spearhead.
+- Herald's Count: Oriane counts one order to every Pillar at once.
+- Mirror: Nihl and Eden back to back, the same style facing outward.
+- With allies: Thessa + Felix, Karum + Valerius, Selu + Rowan, Lume + Seraphine, Ilune + Lysette.
 
-##### Commander set pieces (he commands and fights at once)
-- 290: three legions wake, raw and costly; he learns how hard command is.
-- 398: he commands the First Legion against Nihl's half while duelling Nihl.
-- 435: the Wing Wall: nine hundred Kept Knights break on [Exa]'s wings, no blow returned (owner order 2026-12-02: many epic set pieces, the choice left to the assistant).
-- 489-495: the Long Day (section 15n).
-- 532: the Lake Charge: [Tilt Charge] at the head of two thousand lancers; no man killed.
-- 549: the Black Dawn: Legions 2 to 5 wake (with the First, five million); they guard a crusade camp and kill the Husks in silence.
-- 560: all nine legions and the opened Pillars (twelve total roster; opened by this point per arc plan), thirteen nations watching (Legions 6 to 9 wake here).
-- 578: the Night of Seven Doors: seven fronts in one night.
-- 594: the Lamp March: Legions 6 to 9 across the polar night, paced to the slowest porter.
-- 643: the Shield Field: Gorrath and the Fourth Legion take a Titan's step.
-- 749: the Review of the Nine Legions on the Void Road.
-- 783: the Last Charge on the Hollow Gate: [Gold Bolt] / Golden Lightning held through its 2-minute charge under fire, then fired at the decisive moment.
-- 596: Open House at the pole.
+##### Commander set pieces (he commands and fights at once; placed by arc, outline/series.md)
+- First mass waking (arc 9): a raw, costly command of ten thousand; he learns how hard command is.
+- The Void Host seen in public (arc 10).
+- Against Nihl's half while duelling Nihl (arc 9-12 rivalry).
+- The Wing Wall: a charge breaks on [Exa]'s wings, no blow returned (a war arc).
+- The Lake Charge: [Tilt Charge] at the head of two thousand lancers; no man killed (a war arc).
+- The Long Day and [Vault Rain] (arc 14, section 15n).
+- The Night of Many Doors: several fronts in one night (arc 14).
+- The Last Charge (arc 15): [Gold Bolt] held through its 2-minute charge under fire, then fired at the decisive moment.
+Owner order 2026-12-02 keeps "many epic set pieces"; owner order 2026-12-13 places them by arc and requires that each one is won by planning, allies and cost, not by his power alone.
 
 
 ---
@@ -609,34 +614,15 @@ A bonded knight may also send a small item through Stillwater without calling th
 6. **Look and aura.** Each call shows its look once (style-pack.md section 9). Exa rises black with a gold ring; Inead opens as gold light; Umra's seams flash; a spirit's eyes light on its call.
 
 #### Three layers of truth (keep them apart)
-- **Public:** Raiments and relics are in "the Vault" since the Night the Relics Vanished; a few still answer a named borrower. Spirit beasts are "beasts of the deep mana veins". Eden's wings, jousting lance and gold lightning are his own twin-Tenet's trick.
-- **What Eden believes:** the Door and the Gate are a rare twin-Tenet of his Argentine blood (bible/systems.md section 15). His relics answer him because he learned their names in the dream Vault. Spirit beasts are the same as the public layer. He does not yet know where Aster came from.
-- **True:** the Void is the Emperor's boundary, and its soldiers are souls who stayed (bible/creatures.md) (reveal 340, 425). The Gate is Sepiroth's (reveal 425). Stillwater lies inside the living planet, Aiwa's body, where the planet's mind keeps its spirit fragments (bible/characters.md, reveal 770).
-- Nothing in arc 2 may show the true layer.
+- **Public:** Raiments and relics are in "the Vault" since the Night the Relics Vanished; a few still answer a named borrower. Spirit beasts are "beasts of the deep mana veins". The hooded Thirteenth's black lance and armor are an urban legend.
+- **What Eden believes:** the Door and the Gate are a rare twin-Tenet of his Argentine blood (section 15). His relics answer him because he learned their names in the dream Vault. Spirit beasts are the same as the public layer. He does not yet know how much of his gear is his mother's work.
+- **True:** the Void is the Emperor's boundary, and its soldiers are souls who stayed (bible/creatures.md). The Gate is Sepiroth's, and it works through the interface Liora built into Inead. Stillwater lies inside the living planet, Aiwa's body. Reveal arcs: input/outline/reveals.md.
 
-#### Placement in arc 2 (owner order: add the logic in arc 2)
-- **Ch 57, mana orb assessment:** one public line from a teacher: the Night the Relics Vanished put the holy weapons into the Vault, and a few still answer a named borrower. This debuts "the Vault" as a public word; the mana orb is the chapter's other new term.
-- **Ch 70, Shadow Step (first use):** Eden opens a black gap in the threshold's shadow. The reader sees the door is his own shadow, not a bought thing (Door rule, bible/systems.md section A).
-- **Ch 88, parade roof:** the first RAIMENT loan, Rhael, lent to Felix by the Vault ritual. Felix taps the ring three times and answers with his own middle name, low, to the armor alone. The Tolls clock is shown. Thessa is not used in this scene (Thessa was lent in ch 47).
-- **Ch 60 or 66 (optional):** a Corvine call from Stillwater, only if a beat needs it, logged in decisions.md.
-- Keep to two new terms per chapter. Never a lecture.
+#### Timing of storage
+- Each person's storage (staff in stone, gun in the swap, rifle through the carry-call) appears only after that person's first use of the power that holds it. Before it, the gear is carried by hand. The arc outline marks the first use.
 
-#### Conflicts resolved
-- **Inead** comes from the Vault through the Gate, not from the shadow (Inead refuses at 260-330; that only works as Gate logic).
-- **Umra** is Door gear (Void shape; white thread, no face; gold seams mark a living man). It is NOT a Raiment and has no Tolls. Its cost is Chill.
-- **Aster** is a Vault Raiment (Tolls; the seventh keeps the wearer).
-- **Exa** is Door gear.
-- **Felix's [Nera]** comes up through the carry-call from Stillwater.
-- **Ch 3** ("left the sheath", Inead from the shadow) and **ch 11** (Inead's motes from the shadow) are flagged for the later revision pass. Not edited here.
-
-#### Timing of storage (advisor-checked 2026-11-29)
-- **Clara:** she carries [Mora] in her hand until her Green Line (ch 46). Only after that does the staff sink into stone. Chapters 1-45 show her carrying it.
-- **Seraphine:** in arc 1 she lifts [Liss] out of the red hatbox by hand, in plain sight. The Mischief swap becomes her storage only after Mischief's first use (ch 35), with practice at 60, 66 and 77.
-- **Felix:** [Nera] is carried on his back in arc 1 (ch 8). The carry-call from Stillwater first appears in ch 24, when the panther is introduced.
-- **Valerius:** [Kest] rises out of the line he draws at first use (ch 16), and goes back into it after.
-
-#### The true layer of the feather (reveal ch 175)
-The silver feather stamped inside Eden's gauntlet cuff is the mark of his mother's Keeping. At age 10 Liora's Keeping sealed his Door (bible/systems.md section 15). The feather is the seal's mark, and it sits inside the gauntlet because the Umra plate is Door gear. Eden does not know this until ch 175; in arc 1 and 2 the reader sees only the mark.
+#### The true layer of the feather
+The silver feather stamped inside Eden's gauntlet cuff is the mark of his mother's Keeping. At age 10 Liora's Keeping sealed his Door (section 15). The feather is the seal's mark, and it sits inside the gauntlet because Umra's lattice is her work. Eden does not know this until the Liora reveal (arc 11); before it the reader sees only the mark, and never on Eden before the Arc 1 reader reveal.
 
 
 ### Mana engineering
@@ -652,7 +638,7 @@ Mana is the planet's fuel. It rises from the deep core through **veins** of rock
 
 #### 2. The grid
 - **Crown Well** (under Solmarch) is the kingdom's main power source; it is guarded by the Mage Corps and the Order of the Deep. Other great wells feed other nations. **Veins** run under the land; **veinline** is the cable and rail laid on a vein (trains run on it; trams run on short spurs).
-- **Mana stone** is the battery and the fuel. It is mined, charged at a well and carried in a casing; a truck engine, a lamp, a pistol grip, an armor core each hold one. A **mana stone charge** is bought like petrol or coal. Overcharged or cracked stone is the only common explosive: the "unstable stones" Kell sells to the Ashen Crowns (arc 2) and the bomb trucks (ch 98) are that.
+- **Mana stone** is the battery and the fuel. It is mined, charged at a well and carried in a casing; a truck engine, a lamp, a pistol grip, an armor core each hold one. A **mana stone charge** is bought like petrol or coal. Overcharged or cracked stone is the only common explosive: the "unstable stones" Kell sells to the Ashen Crowns (arc 2) and the bomb trucks of later arcs are that.
 - **Mana lamp** replaces the electric lamp; **mana engine** replaces the petrol or diesel engine (heavy, loud, long-lived, slow to start); **mana battery** is a charged stone in a casing.
 - **License and safety.** A mage licensed by the Mage Corps may charge stones, inspect works and sign a safety plate. Unlicensed charging is a crime (the Crown Police investigate). The Ministry of Mana and Public Works sets the tariff; the Engineer Corps builds and repairs the lines and the walls.
 - **Tithe.** The Supply Corps collects the mana tithe with the grain tithe; poor districts pay in charge rather than coin.
@@ -730,7 +716,48 @@ Every power has a price. Each price is shown on the page in plain words (cold, a
 
 ## Levels or ranks
 
-There are no levels and no ranks of power in this world. A mana orb shows the size of the mana tank only. Standing (section 17) is a description of what a person has done, not a rank. The Ladder (school order, characters.md) is a student's place in the year, not a measure of power. Two people with the same job can fight in opposite ways.
+There are no levels and no ranks of power in this world. A mana orb shows the size of the mana tank only. Standing (section 17) is a description of what a person has done, not a rank. The Ladder (school order, world.md) is a student's place in the year, not a measure of power. Two people with the same job can fight in opposite ways.
+
+### World Warden Index (owner order 2026-12-13; ADOPTED structure, LOCKED anchors)
+- **What it is.** A public list kept by the Assembly of Nations' field office, revised twice a year, that ranks recognized wardens (knights, commanders and independent fighters) by verified high-risk service: field results, leadership, how many people they brought home (successful withdrawals count), reliability under pressure, strategic effect, and how well their reports check out. Newspapers call it "the Top Ten" and "the Top Hundred".
+- **What it is not.** It is not a power level, not a measure of mana, not a military or noble rank, not an order rank, and it never decides a duel. A lower-ranked fighter can win through terrain, preparation, allies, matchup, information or sacrifice. A dramatic duel does not reorder the Index; a revision needs public evidence and time.
+- **Anchors (LOCKED, owner order 2026-12-13):** #1 Empress Dragomira of Volkhovar; #3 Duke Aldous Argentine of Verandel; #7 the Black Reaper (unaffiliated; the public knows only the name, not that it is Eden); #8 Marshal Veyr Krov of Volkhovar. Every other place stays empty until a story needs that person; do not invent the hundred names.
+- **Who disputes it.** Nations argue over it because it shapes assignments, alliances and public fear. Rankers may refuse a role that does not suit them. Most Volkhovar Banner Masters are in the Top Hundred (groups.md); most Verandel order masters are respected but not ranked.
+- **On the page.** Say "the Index" or "the Top Hundred". A character may be wrong about what a number means; the narration never treats a number as a fight result.
+
+### Vault Cards and custody (owner order 2026-12-13; definition LOCKED, mechanism ADOPTED pending owner confirmation)
+A **Vault Card** is an authenticated address and contract. It is not a container, it does not copy anything, and holding it does not prove ownership.
+- **The parts (keep them apart).** (1) The card: a Zerphinia-wire plate the size of a hand, with a charge stone in its frame. (2) The address: the place in one vault house where the item lies. (3) The contract: the registered terms (owner, deputies, what the item is, who may call it, under what words). (4) The item, spirit or tool itself, which never leaves its place except when called or carried. (5) The vault house: a Registry House strongroom cut into rock beside a vein node. The Sepiroth Vault is none of these (section 15g).
+- **How a call works.** The bearer holds the card, the card reads the bearer's mana signature, and the bearer speaks the registered seal word. The vault house releases the item, which travels along the vein line and rises into the bearer's hand or at their feet. It works only inside the same vein network as the vault house, takes from a heartbeat (same district) to a minute (a long line), costs one charge, and carries only what one person can lift. Large things (vehicles, crates of stores) are moved by truck. Big calls are visible to a trained mana sense, and the Hush reads veins, so no field army keeps its stores on cards near the Pale.
+- **Security tiers.** Standard (tools, household goods, a worker's kit): mana signature plus seal word. High (state arms, ward cores, strategic stores): also a sealed consent phrase set before any suspected compromise and a second officer or Registry node to confirm. Legacy (old relic-grade contracts kept by the Aster Keepers): also the bearer's middle name spoken to the card alone.
+- **Who makes and keeps them.** Licensed Registry Houses, mana-artisan guilds, national armory workshops and accredited repairers make, register, inspect and repair standard and high cards. The Mage Corps licenses them in Verandel; other nations have their own bodies. Aster Keepers are needed only for old or unstable legacy contracts and anything that touches Sepiroth's old covenant. No routine card needs an Aster.
+
+#### Lifecycle and edge cases
+| Case | Rule | Failure to avoid |
+|---|---|---|
+| Making and registering | A licensed maker cuts the card, the Registry records the contract and seals the address; a copy of the card's face copies nothing | a forged card that works |
+| Ordinary use | the bearer, mana signature and seal word must all match; deputies use only the permissions written before | a deputy acting as owner |
+| Repair | a cracked card is reissued to the same address after proof of identity; the item never moved | the item breaking with the card |
+| Owner dies (verified) | personal access freezes; the item stays at its address under temporary custody; a will, named heir or appointed custodian may apply; the Registry checks death, identity and contract; an item or spirit may refuse a new bearer; a dispute goes to appeal while it stays sealed | instant transfer to next of kin; the card as loot |
+| Owner missing | status **Missing Custody**: the item stays; no heir can claim; deputies keep only earlier permissions; an emergency custodian may be named for a stated purpose and time, with an audit trail; if the owner returns, rights come back | "missing" treated as "dead" |
+| Owner falsely reported dead | an appeal and identity check reverse the freeze; the audit trail stays | permanent seizure without remedy |
+| Card stolen | holding it gives nothing without the bearer's signature and seal word; the Registry can block it | the thief gets the item |
+| Card destroyed | a new card is issued for the same address after proof; the item is safe | the item destroyed with the card |
+| Owner captured | ownership stays; field custody (below) only under stated authority | capture unlocks everything |
+| Owner replaced by a Veil | a Veil copies the mana signature and may know the seal word from stolen memory, so it CAN open a standard card; it cannot give a middle name or a sealed consent phrase set before the attack, and it fails a second-officer check over time; the Registry's call ledger records every call, so a call after a death or a disappearance is evidence | one test that makes infiltration impossible, or perfect theft |
+| No heirs | a public trustee or the Registry holds it; a relic or spirit may refuse transfer | the state inheriting everything by default |
+| Spirit contract | the spirit's consent counts; a storage right is not a right to command it | a spirit treated as a tool |
+| Cross-border dispute | recognized by treaty or reciprocity; appeals exist; nothing overrides another state's law by magic | one world registry above every nation |
+| Field custody in war | a unit's Field Custodian may open a named cache when the owner is dead, missing or unable, lives depend on it, a second officer or Registry node confirms, and purpose and time are written down; the item returns to sealed custody after | a commander handing private relics to favorites |
+| Inheritance by kind | personal gear to the named heir; a family relic stays with the house; a professional tool to the guild or workshop; a public-service weapon back to the state armory; an item with no named successor stays sealed until a lawful custodian is named | every item becoming public property |
+
+### Why there is no mana bomb (owner order 2026-12-13; principle LOCKED, Vein Recoil ADOPTED, history PROPOSED)
+- **Mana is shaped field energy, not mass.** A big unshaped charge does not make a bigger blast. A strategic pulse needs several high-output sources (Crown Wells or well-grade stones) lined up into one stable pattern and released together. The lining-up is the hard part: every added source multiplies faults and feedback.
+- **Vein Recoil.** When a linked mana system is released above its stable limit, the field snaps back: connected wells lose stability and may stay weak for years; the vein can tear and leave a dead zone or a sinkwell, sometimes the conditions for a Mawgate; and the land loses its resistance to the Hush. A pulse that could flatten a city also wrecks the grid that keeps hospitals, rail, lamps and wards alive, and gives the Hush a fed and open door. Risk rises faster than the number of linked sources.
+- **Why it fails against the Hush.** Hushborn are spread out and move through veins and Mawgates; a pulse kills what it sees, not the network or the Hierarch, and leaves a weakened region behind.
+- **What still exists.** A cracked or overcharged mana stone is a real local bomb (bridges, depots, a building); the Ashen Crowns use them. They are unstable, dangerous to the bomber and found by trained inspectors. Artillery and siege magic are real but not decisive (section 4 of Mana engineering).
+- **Politics (PROPOSED).** A treaty, working name the Well Accord, bans deliberate chaining of several Crown Wells for attack and requires isolation points and inspections; it does not ban ordinary artillery or large defensive works. A historical failed pulse, working name the Sable Basin Recoil, may be its origin. Neither is written as history on the page until promoted in world-lock section 24.
+- **Scene rule.** Every large mana effect states its source, pattern, limit and local condition. A character who proposes chaining wells meets an engineer who explains the cost in plain words.
 
 ### Mana use in daily life and disasters (owner 2026-12-06)
 - Mana is universal, but **active magic is not universal skill**. Most citizens live with mana devices; only trained/licensed people use active spellcraft/knight arts reliably.

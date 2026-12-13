@@ -13,11 +13,11 @@
   "repeat_window": 5,
   "output_dir": "~/Novel Output",
   "plain_language_strict": true,
-  "arc_default_max": 50,
-  "arc_min": 25,
-  "arc_max": 60,
-  "novel_min_chapters": 600,
-  "novel_max_chapters": 1000
+  "arc_default_max": 1000,
+  "arc_min": 1,
+  "arc_max": 1000,
+  "novel_min_chapters": 1,
+  "novel_max_chapters": 100000
  },
  "modules": [
   "genres",
@@ -43,5 +43,6 @@
     "name": "BATTLES AND AURA"
    }
   ]
- }
+ },
+ "_note_2026_12_13": "Owner order 2026-12-13: no fixed chapter total or arc size (novel.md N8). The novel_* and arc_* values are open bounds so no tool enforces the retired 600-1000 / 25-60 plan."
 }

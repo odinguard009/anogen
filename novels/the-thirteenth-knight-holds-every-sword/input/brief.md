@@ -44,3 +44,16 @@ Kind: ORDER | Owns: the owner's original request and size limits, in the owner's
 - Premise / seed idea: Owner's idea, developed in input/bible/premise.md and input/outline/series.md (invaded 3x-Earth world, Hallowcrest academy, secret Thirteenth Vigil).
 - Protagonist name and background: Eden Aster Argentine, 18, public name Eden Wren (mother's cover surname); Year 5 rooftop sleeper, always rank 7-9; hidden Argentine heir; sole member of the Thirteenth Vigil; half-Valkyrie kept alive by the Emperor of Void's essence; holds Vacuss Door and Sepiroth Gate.
 - Core world hook: Elysmar, a planet that is NOT Earth, with land and sea shaped like Earth's, but three times larger; the Hush has eaten 30% from the south pole; the Iron King's summoning of the Emperor of Void still shapes politics; 13 nations fight over the last Crown Wells; the Ashen Crowns wage terror; Veils wear human faces.
+
+## Owner order 2026-12-13: rebuild v5 (supersedes parts of this brief; the text above is kept as the owner's earlier words)
+The owner gave the rebuild package "13th_knight_rebuild_v5" and its master prompt on 2026-12-13 ("poles lagi semua input dan pastikan semua hal di repo siap untuk memulai produksi"). Where it disagrees with the lines above, it wins. The register of every changed fact is `input/rules/world-lock.md` section 24. In short:
+- Size: no fixed chapter total (the 600-1000, 835 and 620 plans are retired). Sixteen arcs; Eden is 18 at the start and about 34 at the end (PR 128).
+- Chapter 1 opens in a back alley: thugs corner a girl who is a Veil ("Hampir saja aku merayakan pesta makan malam"); a hooded stranger with a black lance stops her claw, arms in black armor and kills her; a clue ties her to Arc 1's Hushborn plan; then the rooftop, where Eden and Lysette meet for the first time.
+- The Hushborn are the main enemy of Arc 1; Veils come early. Human crime and the Ashen Crowns are their tools.
+- Eden's powers keep their names and effects, but every ability now has a prerequisite, a cost, a range, a counter, a failure mode and an aftermath. The 2026-12-02 lines above that say "no limit", "no other limit" or "no mechanical limits" are retired.
+- Romance: slow and earned; couple, confession (arc 12) and engagement (arc 13) before the final battle; wedding after the war. Lysette keeps her own work and aims; her first love for Rowan is real and outgrown; Rowan and Clara grow on their own.
+- Rowan fights with the long spear [Oris] and the broad shield [Sunward].
+- The Aster maternal line is dispersed, not extinct. Liora made or reworked [Umra] and [Inead]. Umra evolves at Eden's Unbind; Inead opens a limited Vault Conduit.
+- The set-piece chapter numbers above (48, 89, 148, 192, 248, 290, 345, 388, 412, 489-495, 824 and the others) belong to the retired 835-chapter plan. Set pieces are planned per arc in `input/outline/series.md`.
+- Volkhovar keeps its spelling. Verandel keeps its thirteen knight orders. A public World Warden Index ranks service, not power: #1 Dragomira, #3 Duke Aldous, #7 Black Reaper, #8 Marshal Veyr Krov.
+- No weapon of mass destruction made from mana is practical (Vein Recoil). The ending may hint at other worlds only after Elysmar's war is fully resolved.

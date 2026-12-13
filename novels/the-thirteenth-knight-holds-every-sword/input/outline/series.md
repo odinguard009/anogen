@@ -1,90 +1,51 @@
-# Series roadmap: 18 arcs, 835 chapters (owner order 2026-11-29)
+# Series map: sixteen arcs, no fixed chapter total (rebuild v5, owner order 2026-12-13)
 Kind: PLAN | Owns: map of arcs and the direction of the ending | Not here: per chapter -> outline/arc-1.md and the other arc files
 
-Bounds: MINIMUM 600 chapters, MAXIMUM 1000 chapters. Arcs are NO LONGER fixed at 50. Each arc is planned at 25-50 chapters (`arc_min: 25`, `arc_max: 60` in brief.md). Trim an arc when its beats drag or repeat; give the room to an arc that needs it, or insert a new arc at a natural anchor. Outlines: outline/arc-1.md (full lines), arc-2.md and arc-3.md (compact chapter lines with hook types), arc-4.md to arc-18.md (block outlines of five chapters; the Planner expands each before production reaches it). Dates: bible/timeline.md (wins).
+Chapter policy: no fixed total (novel.md N8). Each arc gets the chapters its causal chain needs; numbers stay provisional until its cards pass the arc gate. Arc 1 has chapter cards; arcs 2-16 have causal beat sheets in `outline/arc-2.md` to `arc-16.md` (Gate B) and get cards before production reaches them. Dates and ages: bible/timeline.md (wins). Register: rules/world-lock.md section 24.
 
-## What changed on 2026-11-29
-- Arc 9 (Heaven Gate, 401-450) was doing two jobs. Split it at the mother-truth anchor: **Arc 9 The Vault (401-425)** and **Arc 10 The Trial (426-450)**. No plot chapter moved.
-- Old arcs 10-17 are renumbered +1 (Skyspine becomes 11, finale becomes 17, epilogue becomes 18). Their chapter numbers stay the same.
-- Old Arc 17 was 50 chapters of slice-of-life with only one fight. Trimmed to **35 chapters (801-835)**. Weddings and epilogue moved inside it: 828 / 830 / 832 / 835.
-- Total 835, inside 600-1000. Restart (2026-12-01): the old chapters 1-250 are archived and are NOT canon; production starts again at chapter 1 on the owner's writing order.
-
-## Precedence of numbers (2026-11-29)
-On CHAPTER NUMBERS, `outline/arc-N.md` wins over the bible (input/style/techniques.md, input/outline/reveals.md). On WHAT HAPPENS, the bible wins. If you find a mismatch, fix the bible line to the outline number and log it in process/decisions.md. Pinned anchors listed below and in series.md always win over both.
-
-## Revision anchors (still pinned)
-- Mother's death reveal: ch 425 (Arc 9, end of the new short arc). Hints only before.
-- Eden x Lysette: Lysette confesses at ch 450; Eden confesses with his first kiss at ch 500; engagement (lamaran) at 637 (owner decisions 2026-11-30). The 600 proposal is retired.
-- Graduation ball closes Arc 4 at ch 200.
-- Invasion age: more than 600 years; scale 3x Earth; population 80% Earth.
-- Battle system: FFXIV-inspired jobs + mana + per-job gauge; spirit contracts; black armor for the 13 Knights and the Tutor; job names unique.
+Spine question: can a world keep the names, debts and duties of its dead and missing without letting the living be owned by their names, while the Hush eats its trust from inside?
 
 ## Arc map
-| # | Chapters | Length | Title | Spine |
-|---|---|---|---|---|
-| 1 | 1-50 | 50 | The Rooftop | school + terror |
-| 2 | 51-100 | 50 | Lanterns and Ledgers | who profits from the fear |
-| 3 | 101-150 | 50 | The Assembly | thirteen nations at one table; Lysette learns the truth (140) |
-| 4 | 151-200 | 50 | Argentine | who Eden is when he stops hiding; graduation (200) |
-| 5 | 201-250 | 50 | The Teeth | hold the narrowest place; first titan |
-| 6 | 251-300 | 50 | Across the Middle Sea | take the south back; Void Host revealed (290) |
-| 7 | 301-350 | 50 | The Void's Son | tribunal, faith, embargo |
-| 8 | 351-400 | 50 | The Gray Sea | naval war; Nihl; Felix lost and found |
-| 9 | 401-425 | 25 | Heaven Gate: The Vault | entry, Vault floors 4-6, Dragon revealed, mother truth (425) |
-| 10 | 426-450 | 25 | Heaven Gate: The Trial | ten Sovereigns, trial by relics, confession (450) |
-| 11 | 451-500 | 50 | The Skyspine | dead continent, Wellspring, first green grass |
-| 12 | 501-550 | 50 | The Ten Thrones | gods in hosts; crusade ends |
-| 13 | 551-600 | 50 | The Pale | seven fronts; pole reached |
-| 14 | 601-650 | 50 | Titanfall | Pillar-led fronts; engagement (637) |
-| 15 | 651-700 | 50 | The Ledger of Souls | who owns a person; Ledger burned (700) |
-| 16 | 701-750 | 50 | The Void Road | the Emperor's court; road to the Throne |
-| 17 | 751-800 | 50 | Eden | finale; Wound closed; the Door given up |
-| 18 | 801-835 | 35 | Names Spoken Openly | trimmed epilogue: festival, four weddings, greening Pale |
+| # | Title | Dates (PR) | Eden | Question | Status |
+|---|---|---|---|---|---|
+| 1 | The Rooftop | Nov 112 - Feb 113 | 18 | Who calls the Year 5 students out, and why their faces? | cards |
+| 2 | The Inheritance Docket | Feb - Aug 113 | 18-19 | Who owns a stolen name, a missing owner's tools, a dead knight's oath? | beats |
+| 3 | Thirteen Votes, One Name | Sep 113 - Jun 114 | 19-20 | What shared check can nations accept without giving up their law? | beats |
+| 4 | The Order of Empty Arms | Jul 114 - Jun 115 | 20-21 | Can a regiment fight when its arms are locked by a disputed death? | beats |
+| 5 | The Eight Banners | Jul 115 - Jun 116 | 21-22 | Is the strongest empire strong when it cannot trust its reports? | beats |
+| 6 | Aster in Exile | Jul 116 - Jun 117 | 22-23 | Is an inheritance a privilege or a duty that can be shared? | beats |
+| 7 | The Quiet Season | Jul 117 - Dec 118 | 23-24 | Do the new rules hold in ordinary life? | beats |
+| 8 | The Borrowed Face Season | 119 | 24-25 | Whom do you believe when any face can lie? | beats |
+| 9 | The Severed Lines | 120 | 25-26 | Can the coalition keep its roads, wells and voices open? | beats |
+| 10 | The Seven Commanders | 121 | 26-27 | What do the Hierarchs each want, and what do they need? | beats |
+| 11 | A Vault That Remembers | 122 | 27-28 | What did Liora make, and what did she want him to choose? | beats |
+| 12 | The Name We Choose | Jan 123 - Mar 124 | 28-30 | Is power you inherit power you must use? | beats |
+| 13 | The Living Accord | Apr 124 - Mar 125 | 30-31 | Can the world build a system that does not need one keeper? | beats |
+| 14 | The Long Siege | Apr 125 - Mar 126 | 31-32 | Can the Accord survive a war fought against it? | beats |
+| 15 | The Last Door | Apr 126 - Mar 127 | 32-33 | Will Eden own the Door forever, or change it so no one has to? | beats |
+| 16 | Names Returned | Apr 127 - Apr 128 | 33-34 | How do the living repair what was saved? | beats |
 
-Short arcs are deliberate, not filler: 25 chapters each for the two Heaven Gate movements (the vault and the trial are different kinds of story), 35 for the epilogue (no second long slice-of-life arc). Future insertions go at arc boundaries (for example between 12 and 13) and must keep the total inside 600-1000.
+## Cause and effect (arc to arc)
+1 -> 2: Harrow's message and the stolen-face card calls in three cities. 2 -> 3: the cases need a shared standard; Assembly. 3 -> 4: a pilot protocol passes; graduation; postings. 4 -> 5: the case file points to Volkhovar's custody doctrine. 5 -> 6: a Banner archive points to Aster repair records. 6 -> 7: the route to the deep Vault needs a Keeper's consent; a quiet year. 7 -> 8: a verified witness vanishes despite the safeguards. 8 -> 9: the Veil attack was a test of response times; infrastructure is next. 9 -> 10: seven attacks follow one pattern. 10 -> 11: only Sepiroth's records explain the network. 11 -> 12: the Vault's records contradict the history of the Wound. 12 -> 13: the truth needs a many-nation agreement, not one hero. 13 -> 14: the Hush attacks the Accord and its roads. 14 -> 15: the way to the Wound opens only if no single authority holds it. 15 -> 16: the war ends; the dead, the missing and the debts remain.
 
-## Endgame canon (locked, 2026-12-06)
-- Eden is reincarnation of Emperor Melsche and leader of Thirteenth Vigil. Thirteenth Vigil = 1 Eden + 12 Pillars = 13. The 12 Pillars obey Eden/Emperor.
-- Twelve Pillars only (no 13th): Vesk X, Gorrath IX, Mirelle VIII, Hald VII, Sefa VI, Lysandre V, Kaedros IV, Ombrevar III, Oriane II, Nihl I, Oreth XI, Idrun XII (Bell-keeper/Last Ending). Oreth opens ch563, Idrun opens ch588 (all 12 Pillars + Eden generals opened before ch600); Idrun fulfills Last Ending at Throne of Nothing ch760.
-- Unbind model: chant + name invocation per use; base limit differs per character; no permanent price/hollow after-state; grows with training/use.
-- Eden public identity remains hidden until planned reveals; Eden does not show Eden-power in front of others before reveal beats (Lysette S2 ch140, public later). Use 1980+mana realism and real security logic.
-- Arc 17 ends with Throne of Nothing / Void closed by Eden's choice and Eden giving up the Door; Arc 18 is decompression/aftermath only (no new apocalypse).
+## Character tracks (detail per arc in the arc files; Unbind arc and trigger: bible/kits.md)
+| Person | Want | Flaw / misbelief | End state (PR 128) |
+|---|---|---|---|
+| Eden | keep people alive unseen | hiding protects people; he must carry it alone | known by his own name; keeps without owning; lives on the rooftop by choice |
+| Lysette | true records and just law | certainty is the same as justice | a judge of evidence who shapes the Accord; Eden's wife by choice |
+| Rowan | protect everyone | he must take every burden himself | commander of a shield line who rotates his tired; Clara's husband |
+| Clara | save every life | she can hold everyone alone | head of a field hospital who trains others to hold the line |
+| Felix | be useful, unseen like Eden | he is only a follower | a Ranger captain who leads searches; Seraphine's husband |
+| Valerius | rule by law | a lawful order is always right | a king who binds himself by law; Ishani's husband |
+| Seraphine | be liked and free | her act is all she is | Assembly Speaker; her jokes tell the truth |
+| Ishani (from arc 3) | sleep and be free of her host | dreams are hers alone | shares dreams by consent; a scholar of the Hush |
+| Okoru, Hildegard, Ysolde, the Duke, the king | duty in their posts | each trusts the post more than the person | each hands a post on to someone trained |
 
-## Rules
-- Time and graduation: all dates in bible/timeline.md (wins). Close third person (profile.md). Labels **[Name]**.
-- Enemy type changes each arc. Eden is overpowered; tension is path and price, never a fake last-second rescue.
-- Battles ~30% flex, 35% puzzle, 25% strained, 10% costly per arc; 2-4 earned aura moments per arc.
-- Every fight debuts a new trick; calm style grows into team command; armor about every 10 chapters; titans in war arcs.
-- Ten gods in mortal hosts; Eden carries Melsche and Sepiroth. 39 twists planted at least 10 chapters ahead.
-- A light comic chapter every 5-8 chapters, never inside a key emotional or tense scene. Short arcs get fewer, not denser, light chapters.
-- Politics: stakes, clock, rule, traps. Human reactions; no slap-face loops.
-- Horror (gray dust, the grafted, the dead, cold) lives only in battle chapters and scene-setting narration, never in dialogue or comic chapters (modules/genres/genres.md).
-- Every arc ends with a Resolution and a Hook; threads fed every <=40 chapters (process/records/threads.md).
+## Romance tracks (rules: bible/relationships.md; stages: modules/romance/romance-plan.md)
+Eden-Lysette: met arc 1, friends with friction arcs 2-6 (rupture in arc 3), trust under pressure arcs 7-10, confession arc 12, engagement arc 13, wedding arc 16. Rowan-Clara: arc 1 Ball, apart in arc 8 (Clara's face taken), back in arc 12, wedding arc 16. Felix-Seraphine: arc 1 slow, lost at sea arc 9, confession arc 10-11, wedding arc 16. Valerius-Ishani: meet arc 3, rivals to partners, wedding arc 16.
 
-## Four couples (bible/relationships.md; owner order 2026-12-01)
-- Eden and Lysette: roof dance (26), rupture (141), names (198), forgetting (420-445), confessions (450 Lysette; 500 Eden with first kiss), engagement (637), wedding (832).
-- Valerius and Ishani: meet (131), clauses (520), dream war (550-585), wedding (830).
-- Felix and Seraphine: first laugh (147), lost at sea (382-397), confession (466), wedding (828).
-- Rowan and Clara: Ball dance (26), the Veil takes Clara (228), pulled back (498-500), confession (500), wedding (830).
-
-## Cause/effect spine (arc to arc)
-- Arc 1 -> 2: lamp-house proof/Veil network exposes Merrow logistics; Solmarch investigation begins.
-- Arc 2 -> 3: graft/finance trail reaches Assembly politics; Merrow becomes a public-system threat.
-- Arc 3 -> 4: Lysette learns truth (ch140) but rupture follows (141); convoy/Argentine duty pulls Eden south and identity pressure rises.
-- Arc 4 -> 5: public name/contract stabilizes Eden's cover only partly; Wall war makes Hushborn threat immediate.
-- Arc 5 -> 6: Wall defense proves invasion scale; eastern campaign/Thalrassa required to stop source routes.
-- Arc 6 -> 7: Gray Shepherd/host actions create political backlash; Void's Son frame forces tribunal.
-- Arc 7 -> 8: tribunal clears immediate legal trap but larger war opens; fleet/sea route becomes next front.
-- Arc 8 -> 9: sea victory and relic clues lead to Heaven Gate/Vault.
-- Arc 9 -> 10: Vault gives mother-truth anchor (425) and relic path; Trial tests worthiness/cost.
-- Arc 10 -> 11: Trial aftermath sends party to Skyspine for origin/forge truths.
-- Arc 11 -> 12: Myrrhen/Aiwa truths and Clara rescue lead to Ten Thrones/god conflict.
-- Arc 12 -> 13: throne conflicts expose 10-front war map; coalition marches to Pale.
-- Arc 13 -> 14: reaching Pale triggers Titanfall escalation and Lament fall.
-- Arc 14 -> 15: after Titanfall, proof war shifts to Ledger of Souls (names/debt system).
-- Arc 15 -> 16: burning Ledger breaks legal chain but not Void source; descent to Void Road/Throne of Nothing.
-- Arc 16 -> 17: final pillars/truths gathered; Eden accepts Emperor-reincarnation duty and closes Void at Throne of Nothing.
-- Arc 17 -> 18: world survives; Eden gives up the Door; aftermath/weddings/greening Pale.
+## Set pieces (one or more per arc; owner order 2026-12-02)
+1 the Ball and the Mawgate Night. 2 the Founders' Day parade. 3 the sealed Assembly hall. 4 the frozen cache. 5 the false-order exercise. 6 the Aster workshop fire. 7 a small flood. 8 the face in the courtroom. 9 the drained strait. 10 the seven-front map. 11 the Vault floors. 12 the Wound's record. 13 the signing under attack. 14 the Long Day and [Vault Rain]. 15 the Last Door. 16 the Pillars' farewell and the weddings.
 
 ## Ending
-Ending, Keeping and Beginning close the Wound; Kaurveth ends through Kell; Valerius binds Vehra; Melsche finishes. Eden gives up the Door, keeps the Gate: a man who is seen; the Pale greens. Epilogue on the roof garden (835).
+The Hush is closed or changed at the Wound so it stops eating Elysmar; Kaurveth ends through his host; the Door is given up and changed so no single person holds it; identity and custody become strong without becoming surveillance; Eden chooses a name and a life. Only after this, a quiet sign that Elysmar is one world among others (arc 16).

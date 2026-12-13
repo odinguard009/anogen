@@ -50,6 +50,7 @@ The owner gave the rebuild package "13th_knight_rebuild_v5" and its master promp
 - Size: no fixed chapter total (the 600-1000, 835 and 620 plans are retired). Sixteen arcs; Eden is 18 at the start and about 34 at the end (PR 128).
 - Chapter 1 opens in a back alley: thugs corner a girl who is a Veil ("Hampir saja aku merayakan pesta makan malam"); a hooded stranger with a black lance stops her claw, arms in black armor and kills her; a clue ties her to Arc 1's Hushborn plan; then the rooftop, where Eden and Lysette meet for the first time.
 - The Hushborn are the main enemy of Arc 1; Veils come early. Human crime and the Ashen Crowns are their tools.
+- The reader learns that the hooded stranger is Eden only at the end of Arc 1 (ch 42), with fair clues before it; so Arc 1 shows Vigil work only from other characters' eyes and uses other viewpoints more often than once every 8-10 chapters.
 - Eden's powers keep their names and effects, but every ability now has a prerequisite, a cost, a range, a counter, a failure mode and an aftermath. The 2026-12-02 lines above that say "no limit", "no other limit" or "no mechanical limits" are retired.
 - Romance: slow and earned; couple, confession (arc 12) and engagement (arc 13) before the final battle; wedding after the war. Lysette keeps her own work and aims; her first love for Rowan is real and outgrown; Rowan and Clara grow on their own.
 - Rowan fights with the long spear [Oris] and the broad shield [Sunward].

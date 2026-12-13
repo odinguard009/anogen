@@ -28,7 +28,7 @@ Kind: ORDER | Owns: the owner's original request and size limits, in the owner's
 - Max 1-2 new world concepts per chapter. Reveal through action and conflict.
 
 ## Battles
-- Unbind uses a chant + name invocation, has a character-specific base time limit, no permanent price, and grows stronger with training/use (bankai-like growth).
+- Unbind uses a chant + name invocation, has no time limit and no use cap, no permanent price, and grows stronger with each use (bankai-like growth). Tenets grow with use too, with no use cap.
 - Detailed, exciting, varied. Different tactic, terrain and stake each time.
 - Eden commands shadow soldiers and gives them clear orders; see bible/systems.md 15b. No human is killed by them.
 - Lysette fights with TWO SHORT GUNS, not batons (owner order 2026-11-29). **[Rill]** places a heavy slug where Witness showed the spot; the gun never decides the fight. Clara carries **[Mora]** staff and **[Renn]** sidearm pistol from the start. Seraphine uses **[Liss]**, a compact rotary-barrel mana-lock SMG (minigun-like).

@@ -836,3 +836,9 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
   - `tools/gate.py` now runs `appearance_check.py` as `appearance canon` gate.
   - `process/records/appearance-guard.md` updated with canonical names + mandatory pre-draft lookup + check command.
 - Remaining validate errors are mostly process-debt (missing summaries/records, uncommitted state), not appearance/name canon mismatches.
+### 2026-12-13: owner approves all proposals R1-R14; no time limit for Tenet or Unbind
+- Owner order: "saya setujui semua proposal". R1-R14 in input/proposals.md are approved as written (Recommended or ADOPTED option).
+- Owner addition: Tenet and Unbind have NO time limit and NO use cap. Each real use deepens them (bankai-like); the growth shows on the page at arc beats.
+- Applied: kits.md (13 Unbind rows: base limit removed, time limit column = none, rule text); systems.md sections 3 (growth with use), 14 (no time limit, growth ladder), 14 Unbind list and limits summary; world.md (Awakenings line); brief.md (Unbind line).
+- Kept as a cost, not a limit: each Tenet's own price (for example Witness: headache, then nosebleed), the Tenet Law, the Unbind counters (silence, terrain, another Unbind, broken conviction), and normal fatigue. Owner did not say to remove these.
+- Not changed: the per-skill "Limit:" lines in kits.md (for example Auda's Replay needs a room a minute old). Those limit skills, not Tenets or Unbinds. If the owner wants Tenet-level "Limit:" lines removed too, that is a new order.

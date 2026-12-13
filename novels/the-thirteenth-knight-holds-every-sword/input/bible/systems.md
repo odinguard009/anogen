@@ -110,6 +110,7 @@ An AURA MOMENT in the story means a person lets their aura out fully, on purpose
 #### 3. TENET: the one unique power
 A Tenet is a person's signature, written in power.
 Everyone gets one Tenet at the Kindling (a fever night, age 12-14). It grows from their deepest conviction or wound. Anatomy: Theme (the idea), Look (how it shows), Law (one rule it never breaks). It deepens only when the owner is tested and chooses the conviction again.
+GROWTH WITH USE (owner order 2026-12-13, like a bankai): every real use deepens the Tenet, so its Look widens and its reach grows. The growth shows on the page at the arc beats in kits.md. The Tenet has no use cap and no time limit.
 Stages of use (descriptive, never a rank; a person can be strong at an early stage and win):
 - It reacts (old word: Spark): it works by itself when the owner is moved.
 - It obeys (Shape): the owner can call it on purpose.
@@ -117,7 +118,7 @@ Stages of use (descriptive, never a rank; a person can be strong at an early sta
 - It spreads (Reach): it changes the space around the owner.
 - It rewrites (Lord): it bends a world rule in a small space. Almost nobody alive.
 Cost: each Tenet has its own price, shown on the page (Witness: headache, then nosebleed).
-- NOT: a level, a job, or something you can train faster by drilling. Drilling refines control only.
+- NOT: a level or a job. Use deepens it; drilling only refines control.
 
 #### 4. CLASS AND JOB: the registered role
 Class is the kind of tool you are. Job is the work you do with it today.

@@ -20,20 +20,21 @@ Narration uses the plain word everyone knows (terrorists, general, tunnel, tourn
 ## N5. Figurative language, dialogue first, scenery kept (owner orders 2026-12-01; old S33)
 Comparisons only when easy (A2) and visible, at most 10% of the sentences of a chapter (assumed meaning; `world_check` counts them). Characters SAY explanations, plans, rules and backstory in dialogue. Place, time, light, objects and bodies are always described in narration and never cut.
 
-## N6. Protagonist and point of view (owner orders 2026-11-26 and 2026-11-29; old S12)
-Close third person with Eden flat: the camera never enters his feelings; others show feelings with clear tells; a short plain narrator remark is allowed. Name labels **[Name]** at first use and when spoken. Dates and graduation (chapter 200) follow `input/bible/timeline.md`, which wins. A chapter from another character's view about once every 8-10 chapters.
+## N6. Protagonist and point of view (owner orders 2026-11-26, 2026-11-29 and 2026-12-13; old S12)
+Close third person with Eden flat: the camera never enters his feelings; others show feelings with clear tells; a short plain narrator remark is allowed. Name labels **[Name]** at first use and when spoken. Dates follow `input/bible/timeline.md`, which wins; graduation is in PR 114 (arc 3-4, not a fixed chapter number). A chapter from another character's view about once every 8-10 chapters.
+Black Thirteen secret (owner order 2026-12-13, world-lock section 24b): until the reader-reveal chapter named in `input/outline/arc-1.md`, the reader does not learn that Eden is the Thirteenth. Eden's viewpoint chapters cut away before any Vigil work; Vigil work is shown only from other viewpoints that never name him; no narration, internal thought, chapter title or label gives him away. Clues are fair and never unique to him. Because of this rule, arc 1 uses other viewpoints more often than once every 8-10 chapters (outline/arc-1.md section 2). `input/rules/reveal-guard.json` (entry `eden_thirteenth`) checks it.
 
 ## N7. Audience and reading level (owner order 2026-11-28; old S20 and S23)
 Minimum reader age 15; most readers are not native English speakers. CEFR A1-A2 (B1 is too hard). The common word (group, not lance; tap, not knock for the power; a black opening, not Door; gray dust, not ash), no idiom that needs explaining, one plain "what you see" sentence at first use of every power. The style pack `input/style/style-pack.md` is the one style source and is hash-locked.
 
-## N8. Arc and book size (owner order 2026-11-29; old S21)
-Arcs are 25-50 chapters (hard cap 60); the book is 600-1000 chapters; current plan: `input/outline/series.md`, 18 arcs / 835 chapters. Trim a dragging arc, restructure or insert at natural anchors, keep the total in range.
+## N8. Arc and book size (owner order 2026-12-13 replaces 2026-11-29; old S21)
+There is no fixed chapter total and no fixed arc size. The old plans (600-1000 chapters, 835, 620; arcs of 25-60) are retired. An arc gets the chapters its causal chain needs; add a chapter when a change has no visible cause, cut one that repeats. Chapter numbers in an arc stay provisional until that arc's chapter cards pass the arc gate (`process/records/scene-logic-checklist.md`, section G). The arc map is `input/outline/series.md` (sixteen arcs; the number of arcs is OPEN). Chapter length per chapter stays the factory band (AGENTS.md E4) until the owner changes it (input/proposals.md R1).
 
 ## N9. Romance and genres (owner decisions 2026-11-30)
 Slow-burn romance, pairs follow the story: four couples (Eden-Lysette, Felix-Seraphine, Valerius-Ishani, Rowan-Clara; owner order 2026-12-01). A fifth pair needs its own stage plan in `input/modules/romance/romance-plan.md` and the owner's order. Every outline block and chapter line carries one romance stage per active pair. All eight genres appear in every window of ten chapters (`input/modules/genres/genres.md`, `input/modules/genres/genre-guard.json`). Horror only for battle and ambience. Run `romance_check.py` after each arc outline.
 
-## N10. Battles in this novel (owner order 2026-12-01)
-Battle scenes follow `engine/battle.md` (section 5: named techniques, battles of two or three chapters) plus this novel's power rules `input/bible/systems.md` (section 15 Eden's two powers, 15k their limits) and every knight's kit in `input/bible/kits.md`. Eden's Door is labelled **[Vacuss Door]** (at most 6 times in a chapter, world-lock label cap); the Gate is labelled **[Vault Gate]** before chapter 380 and **[Sepiroth Gate]** after it.
+## N10. Battles in this novel (owner order 2026-12-01; limits revised 2026-12-13)
+Battle scenes follow `engine/battle.md` (section 5: named techniques, battles of two or three chapters) plus this novel's power rules `input/bible/systems.md` (section 15 Eden's two powers, 15k their limits; every ability has a prerequisite, cost, range, counter, failure mode and aftermath) and every knight's kit in `input/bible/kits.md`. Eden's Door is labelled **[Vacuss Door]** (at most 6 times in a chapter, world-lock label cap); the Gate is labelled **[Vault Gate]** until the arc where the reveal plan lets the name Sepiroth be known, then **[Sepiroth Gate]** (input/outline/reveals.md).
 
 ## N11. Content limits
 No sexual content, no ecchi, no harem. Light comedy never undercuts key scenes.

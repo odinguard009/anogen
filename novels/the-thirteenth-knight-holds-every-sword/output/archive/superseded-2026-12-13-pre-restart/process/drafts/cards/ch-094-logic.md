@@ -1,0 +1,22 @@
+## Scene 1
+- Purpose: emergency powers signed and consequences land
+- Why now: Thu 17 Jun PR 113, draft becomes law
+- Location and time: Hallowcrest palace/council anteroom corridor near signing room, morning
+- Present:
+  - Eden because POV witness nearby; without: no anchor.
+  - Rowan because with Eden/conflict; without: no counter voice.
+  - Committee officer because struck at door; without: inciting danger missing.
+  - attacker because wants Committee's list; without: no physical danger.
+  - Marrick because reads cabinet draft aloud; without: signing unclear.
+  - King Theodric IV because signs; without: payoff missing.
+  - Halberg because budget passes; without: political cost missing.
+- Props:
+  - Committee's list because attacker wants it; without: motive missing.
+  - cabinet draft because read aloud; without: law missing.
+  - pen because runs out of ink and king signs twice; without: comedy missing.
+  - task force list because Lysette's name put on it; without: payoff missing.
+- Chain: sound before seen -> committee officer struck at door/attacker taken/no one hurt -> investigation reveals wrong assumption (not after Eden, after list) -> Marrick reads draft aloud (unmask Vigil without court order) -> pen runs out/king signs twice -> Halberg budget passes same sitting -> Lysette name on task force list awaiting answer -> hook Assembly will meet at Solmarch shown as action.
+- Dialogue: guards/Marrick/king/Halberg/Rowan/Eden.
+- Close: action shown with no explanation.
+- Terms: Thirteenth Vigil, Solmarch.
+- Risk: no "warrant" word; keep Eden rank 8 silent; keep attacker taken no one hurt.

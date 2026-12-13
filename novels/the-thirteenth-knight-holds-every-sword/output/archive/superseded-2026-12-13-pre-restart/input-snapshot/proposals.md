@@ -1,0 +1,179 @@
+# Proposals
+Kind: ORDER | Owns: proposals waiting for the owner's decision (from audits and reference novels); nothing here is canon | Not here: approved content -> its home file
+
+## Audit 2026-12-01: decisions only the owner can make (each has a recommendation; nothing here is canon)
+Format: number, the clash, the options, the recommendation. Answer with "P1 A" etc.
+
+P1. SIGNATURE LABELS. Two sets exist. Set A (older, used in outline arc 1, equipment.md, techniques.md, glossary, systems section 13): Citation (Lysette), Ithe (Rowan), Osk (Felix), Wyl (Clara), Tavu (Okoru), Mott (Vesk), Sile (Mirelle), Brunn (Gorrath), Hrak, Grask and more. Set B (kits.md, "Signature" field): Witness, First Light, Thessa Rush, Green Line, Iron Fist, Face, Hold. Option A: set A is the label on the page; kits keeps its skills but its Signature field points to set A. Option B: set B replaces set A in the outline and bible. Recommendation: A (the arc 1 chapter lines are already built on it; B names are plain words that read better, so B is also fine if you prefer plain English).
+P2. EDEN'S UNBIND [Evrin] (ch 330). Decision 18 removed the Gate's time limit and distance limit, so "the Gate without a time limit" no longer breaks anything. What does Evrin break? Option A: the soldier limit (all shadows he can see, every soldier gets a Vault weapon). Option B: the Chill (no cost for the 1-5 minutes). Recommendation: A (it is already in kits.md as "no limit on soldiers"); the Gate line is removed from the Unbind text.
+P3. (resolved by the audit: the Duke's Tenet is Sentence, characters.md; kits.md now says so.)
+P4. LEGION SIZE. systems.md section 15b says "a full legion (10,000)"; section 15 and 15f say nine legions of about a million each. Option A: a legion is a million; the 10,000 waking at ch 248 is "a host". Option B: one legion is 10,000 and there are many legions. Recommendation: A.
+P5. "Bell ward" was unclear (a ward made with a bell, or the measuring device?). APPLIED as option A: it is now "ward-lamp" (a lamp that shines white) in systems.md, creatures.md and glossary. Say "B" if you want "mana orb light" instead.
+P6. NAMES THE ASSISTANT CHOSE (veto allowed): relic Lume (Seraphine's bow, replaces Vael, which is now her Awakening name); Nihl's label [Vorn] (replaces [Hesk], which is now Okoru's Awakening name); the Engineer Corps master Piet Okafor-Dunst (replaces Brann, which is Okoru's bear spirit).
+P7. THE WORD "ORDER" (command). It also means a knight order (the thirteen orders). Option A: knight orders keep "order" (a capital Order in names such as Wall Army order); commands become "command" or "word" in the story. Option B: leave it (context decides). Recommendation: A for the story text; meta notes keep "owner order".
+P8. CHAPTER 1 (resolved 2026-12-06, owner: perlu). Ch1 and ch1-140 will be rewritten. Fix known stale line ("stood on that hill for two hundred years" -> correct age per canon) during rewrite. Mana orb tone line remains valid.
+P9. CLARA'S UNBIND AT 226 (resolved 2026-12-06, owner: YES). Clara's [Unbind: Ressa] first unlock is ch 226 (chant + 5 min base limit, no permanent price; bankai-like growth), and a Veil replaces her at 228. Canon link: the fatigue/after-strain of Ressa makes Clara vulnerable, and the Veil uses that opening at 228. No permanent Unbind cost; replacement is explained by fatigue + Veil opportunity. Apply in outline rewrite.
+P10. "KEPT KNIGHTS" (undefined term, new 2026-12-01). Arcs 9-10 use it for the Valkyrie champions (428); arc 16 uses it for "the Emperor's former enemies, the Kept Knights of the Void"; no bible file defines it. Option A: Kept Knights = the Valkyrie champions of Heaven Gate only (arc 16 then says "the Vault's champions in the Void"). Option B: one order of knights kept alive by oath on both sides. Say A or B; until then no chapter uses the term.
+P11. THE LAST PILLARS (resolved 2026-12-06). Total Pillars = 12 only. Thirteenth Vigil = 1 Eden + 12 Pillars. Eden is reincarnation of Emperor Melsche and leader; 12 Pillars obey Eden/Emperor. Oreth (XI) opens arc 13 (ch 563). Idrun (XII, Bell-keeper/Last Ending) opens arc 13 (ch 588) and fulfills Last Ending at Throne of Nothing (ch 760). Former separate extra-pillar identity merged into Idrun; do not create a separate extra pillar. Arcs 16-17 aligned.
+P12. THE UNBIND CHAPTERS (resolved 2026-12-06). Unbind chapters 205-345 (king moved to 345 per owner). 343 remains ward setup; 345 is first draw + Unbind Orrin + refusal. Other host chapters remain per outline; rebuild/test-pass still needed during rewrite where scenes are too calm.
+
+## DECIDED AND APPLIED (2026-12-01, under the owner's order to finish the plan to arc 9 and fix everything automatically; the owner may veto any item)
+- P1 = A (set A labels are the on-page signature names). P2 = A (Evrin lifts the soldier limit at 330; before that the limits of systems.md section 15k hold). P4 = A (a legion is about a million; ch 248 wakes ten thousand; ch 290 wakes three hosts of ten thousand, P13). P5: ward-lamp stays. P6: Lume, Vorn, Piet stay. P7 = A for text written from now on. P8: resolved (ch1-140 rewrite). P9: resolved YES (Clara unbind 226 fatigue/opening used by Veil at 228). P10 = A (Kept Knights = the Valkyrie champions of Heaven Gate; arc 16 says "the Vault's champions in the Void"). P11 = revised/resolved (12 Pillars only; Oreth 563, Idrun 588; Idrun fulfills Last Ending 760). P12 = resolved (king Unbind moved to 345; 343 setup). P14 = resolved (Nihl wakes via Nihra; Eden can also awaken/command legions).
+- P13 (new): the bound for ch 290, see process/decisions.md ("arc 6 expanded").
+- P14 (resolved 2026-12-06, owner: keep, clean text): arc 8 ch 394-398, half the First Legion (~half a million) stands on a beach at noon. Mechanism: Nihl woke them through [Nihra]; Eden also has control to awaken/command legions. No Door-limit contradiction (Door has no mechanical limit in 15k).
+
+## NEW ORDER 2026-12-01 (second): state structure and 1980s logic. DECIDED AND APPLIED by the assistant; the owner may veto any item
+- P15. NAMES AND CHAINS (replaces the first draft, which gave every master two hats). The 13 knight orders have their own names: Order of the Throne (Royal Guard), Tower (Wall Army), Gull (Navy), Thorn (Rangers), Balance (Crown Police), Deep (Mage Corps), Lamp (Medical Corps), Griffon (Air Cavalry), Hearth (Supply Corps), Bell (Training Command), Key (Intelligence Service), Anvil (Engineer Corps); the Thirteenth Vigil stays. The people you already named with state ranks (Lord Marshal Valdis, Admiral Mereaux, Commissioner Hollen, Warden Ashgrove, Archmage Vey, Mother Superior Rosk, Captain-General Kord, Steward Varga, Headmistress Ostwald, Forgemaster Okafor-Dunst) are HEADS OF THE STATE BODIES. The masters of the orders are separate people, unnamed until they appear. Exceptions: Duke Aldous is Master of the Order of the Throne and head of the Royal Guard (it sits in the king's own Household Office, so it has no Minister), and Count Merrow is Master of the Order of the Key. Say "ubah" if you want any other person to hold the master's post.
+- P16. MERIT. Ministers come from the Merit Roll (the Long Examination); the king names the Prime Minister from the top three; the Merit Board of nine can remove a minister by two thirds; the Prime Minister cannot be a knight. The Prime Minister is Ansel Marrick, a calm, exact, proud-of-the-law minister (not a villain). Seven ministries plus the king's own Household Office (the Royal Guard is paid from the Civil List so the king's protection never depends on a cabinet vote).
+- P17. 1980S LOGIC. The era checklist and the reasons for missing items are in bible/systems.md (section Mana engineering): no microchips, rockets, satellites or nuclear power because a mana field fouls powder and fine circuits; guns and cannon do not end the war because of fouled powder, aura, wards, the Pale and the Choir. Veto any row.
+- Plot edits made for this order (all small): ch 94 (the cabinet drafts, the king signs), ch 160 (the Commissioner attends as head of the police), ch 301 (the king's order to the Marshal is a direct order, not through the Defense Minister), ch 306 (the Prime Minister cannot open the harbours; only the king's writ can).
+
+## OWNER APPROVAL (2026-12-01): "saya setujui semua proposal" - P1-P17 are approved. They are canon now; no veto is pending. Any later change needs a new owner order.
+
+## NEW ORDER 2026-12-01 (third): culture and politics of the nations follow the 1980 world. APPLIED by the assistant; the owner may veto
+- P18. Every nation except Verandel (already set) now has a 1980-pattern entry in bible/world.md ("The world in 1980 logic"): money, blocs, daily life, and a plot rule. Government forms are unchanged. Mana is treated as the world's oil (price shocks, embargoes, well grabs). Volkhovar leads a command-economy bloc and Norhaven a market bloc; Verandel, Qianlu, Saravant, Skarnheim and the Aurelis See are outside both and courted by both.
+- P19. THE ASSEMBLY COUNT. The old outline had votes of 14-9, 14-10 and 9-24, which cannot happen: only 13 nations hold a Crown Well, one vote each, Tawanqar is a non-voting observer. Fixed to ch 301 "eight to five", ch 341 "seven to six", ch 349 "four for, nine against". Any vote in the story is a count out of 13.
+
+P20. REWRITE CH1-140 PLAN (2026-12-06, active planning). Goal: rewrite ch1-140 for quality/consistency before continuing 143+. Keep plot anchors and reveal ladder timing unless an owner decision changes them.
+- Apply canon locks: Eden reincarnation of Emperor Melsche + leader of Thirteenth Vigil (1 Eden + 12 Pillars); 12 Pillars only; Unbind chant+name, per-character base limit, no permanent price/hollow after-state; Clara has [Renn] from start; Seraphine rotary-barrel [Liss]; Golden Lightning 2-min post-use charge; Eden Year 1 entry/Lysette notices Year 5; 1980+mana realism; Solmarch inside Verandel.
+- Preserve: Lysette S2 reveal ch140, Seraphine lodge confirm ch35, no Eden power shown to others before reveal beats, no main-cast random deaths, no Seraphine pointless cameo.
+- Quality pass each chapter: scene-first, clear physical action (who/where/weapon/distance/result), security logic plausible, natural dialogue, no staccato spam/padding.
+- Process: re-outline only where needed, draft manual pass, run checks, update state/summaries/knowledge, then commit+push per chapter/batch by Odinguard009.
+
+
+P21. ORIGIN MYTH (resolved 2026-12-06). Aiwa/Origin Goddess fled another universe from Origin Hushborn, merged with Elysmar (living planet/mind). From her remains came mana veins/life/guardian gods (human-like form chosen for will/hands/tools/language). Guardian gods won first war but were drained; Origin Hushborn wounded south pole and slept. Hundreds of thousands of Elysmar years later Aiwa locked guardian souls and broke their bodies to create first humans of all races; souls reincarnate when Hushborn return. ~600+ years before PR 112 Hushborn stirred and reopened wound; Aiwa had prepared mana/aura/Tenet/spirit. Reveal gradually, no info dump. Must stay consistent with Aiwa/Myrrhen/Ten Sovereigns/host canon.
+
+P22. PILLAR/GENERAL SCHEDULE (resolved 2026-12-06). All 12 Pillars and Eden's generals must be out/opened before chapter 600. Oreth XI opens ch563 (arc 13). Idrun XII opens ch588 (arc 13) and fulfills Last Ending at Throne of Nothing ch760.
+
+## Proposals from the plot audit (2026-12-08; owner decides, nothing here is applied)
+- P-A1. Strent's exposure: secrets.md says Strent is exposed at 185. Arc 1 now has him hold the Undercroft drain's second signature (ch 8, world-lock 21d) and arrive at the front with the inspection party (ch 48). Decide: keep exposure at 185, or move it earlier.
+- P-A2. The Ball: kept open with doubled guards (world-lock 21b.5). Alternative: cancel the Ball publicly and lose the ch 24-25 set piece. Owner's choice.
+- P-A3. Duke's escort: stood down at Eden's request (ch 28). Alternative: the Duke sends it anyway and the gang is beaten off by the escort. Owner's choice.
+
+## Proposals from the arc 4 audit (2026-12-08; owner decides)
+- P-A4-1. ch 170: the Iron King's Gate bargain reframes "conquest" (the histories still call it conquest). Owner: keep the reframe, or keep plain conquest and cut the bargain line.
+- P-A4-2. ch 185: the Tailor says the gate boy was his own son. This is new canon (no bible file has a son for Strent). Owner: accept, or cut the claim.
+- P-A4-3. ch 182: Liora's sword Tamu is named here for the first time. Owner: confirm the name and its bible entry (glossary to follow).
+
+## Proposals from the arc 5 audit (2026-12-08; owner decides)
+- P-A5-1. Eden's power "Frost" (ch 248, 249) is not in bible/systems.md. Owner: define it in systems.md, or name the effect as an existing power.
+- P-A5-2. "The Drowned Bell" and Thrennos (ch 244-249) appear once in bible/creatures.md. Owner: confirm the entry matches a bell that rings when a living man stands on the bridge.
+- P-A5-3. Drum code (ch 216-219): the Year 1 Wall lesson is off page. Owner: accept it as off-page history, or add the lesson to arc 1.
+- P-A5-4. ch 225: the police officer's mark is the gray circle, which is the Tailor's sign (ch 181). Owner: decide whether police infiltration is intended.
+
+## Decisions (2026-12-08, the owner gave the AI full story authority; each decision logged here)
+- P-A1 Strent's exposure: kept at ch 185 (pinned anchor). Decided.
+- P-A2 The Ball: kept open with doubled guards (world-lock 21b.5). Decided.
+- P-A3 Duke's escort: stood down at Eden's request (ch 28). Decided.
+- P-A4-1 Conquest: the histories keep the word; the Gate bargain is the truth behind it (ch 170). Decided.
+- P-A4-2 Strent's son: cut. The Tailor paid the gate boy with a Crown Register form (ch 151, 185). Decided.
+- P-A4-3 Tamu: Liora's sword, kept as named (ch 182). Decided; glossary entry to follow.
+- P-A5-1 "Frost": cut. The effect is Chill (the existing cost of Umra and the armor; ch 248-249). Decided.
+- P-A5-2 Drowned Bell: kept as a single creature entry in creatures.md. Decided.
+- P-A5-3 The drum code is a Year 1 Wall lesson off page; no change to arc 1. Decided.
+- P-A5-4 Police officer's ring: a copied Crown Register seal, not the Tailor's gray circle (ch 225). Decided.
+- Ishani's knowledge (ch 109, 110, 115): she is Niveth's host and sees what gods see; a hint only, no identity. Decided.
+- Ch 133 "mother in no register": a hint toward S1 by a foreign envoy, allowed. Decided.
+
+## Readability study and repair plan (2026-12-10, polished after reading 55 reference chapters)
+Owner: "hard to read, I cannot say why"; "scenes are hard to picture (ch 5, wire vs lantern)".
+Evidence: (1) a measuring script over this novel's ch 1-96 and ch 1-50 + ch 101+ of two owner-supplied references, *The Academy's Weapon Replicator* (AWR) and *Holy Emperor's Grandson is a Necromancer* (HEG, the style pack's own pace reference); (2) close reading in full of AWR epub ch 101-130 (30 chapters) and HEG epub ch 101-125 (25 files = the novel's own ch 057-069, each in two parts), patterns in input/research/reference-patterns-2026-12-10.md; (3) close reading of this novel's ch 1, 5, 81, 94. NOT done: the `ingest.py` chunk-by-chunk coverage of both whole novels. The numbers are proxies; the owner's reading of the pilot chapters is the real test.
+
+### 1. Diagnosis in three sentences
+The words are EASIER than in both references (Flesch 88-92 vs 70-75), but the reader is left alone: the narrator never says what Eden thinks, wants or plans, and facts are cut into fragments with almost no "but", "so", "because". Conflicts are carried by documents and machines instead of people (paperwork words 8-9 per 1000 vs under 1; machine-part kinds 7 per chapter vs 1), so scenes cannot be pictured and stakes cannot be felt. Eden's wins are hidden from the reader as well as from the characters, so the main pleasure of both references, watching the hero's secret plan work while others misread it, never happens.
+
+### 2. Evidence
+| measure | AWR 101-130 | HEG 101-125 | ours 1-50 | ours 51-96 |
+|---|---|---|---|---|
+| Flesch reading ease (higher = easier words) | 74 | 70 | 92 | 88 |
+| sentence average, words | 8.4 | 11.7 | 6.6 | 6.5 |
+| sentences of 1-3 words | 20% | 12% | 24% | 27% |
+| paragraphs of 6 words or fewer | 36% | 18% | 43% | 48% |
+| runs of 4+ tiny paragraphs per chapter | 1.4 | 0.0 | 5.3 | 6.2 |
+| "but" / "so" per 1000 words | 7.5 / 4.0 | 4.0 / 2.6 | 1.0 / 0.7 | 0.9 / 0.9 |
+| narrator questions / exclamations per 1000 words | 2.2 / 0.8 | 3.9 / 3.2 | 0.1 / 0.0 | 0.1 / 0.0 |
+| hero's thoughts, plans, jokes in narration | every few lines | every few lines | almost never | rarely |
+| "Not ..." one-line paragraphs per chapter | 0 | 0 | 1.3 | 1.7 |
+| "He/She/Eden did not ..." per 1000 words | about 0 | about 0 | 2.4 | 1.3 |
+| dialogue share of words | 21% | 22% | 12% | 16% |
+| paperwork words per 1000 words | 0.3 | 0.6 | 8.7 | 8.2 |
+| machine-part kinds per chapter | 0.7 | 1.0 | 6.8 | 7.0 |
+| direction words per 1000 words | 4.7 | 4.8 | 14.3 | 13.0 |
+Important: AWR is almost as choppy as we are (36% tiny paragraphs) and still easy, because each short line carries a thought, a reaction or a reason. Our short lines carry silence ("He said nothing.", "Not a ripple."). Voice matters more than rhythm.
+
+### 3. What the references do that we do not (from the full reading)
+1. The hero thinks on the page every few lines, with reasons and jokes.
+2. Dramatic irony is the pleasure engine: the reader knows the hero's plan or secret, the characters do not.
+3. Viewpoint changes only at scene breaks, and enemy, bystander or witness scenes show the hero's feat through their fear or awe.
+4. A power or item gets a short rule card right before it pays off; the result is then shown as a picture.
+5. Places, monsters and objects: 2-3 concrete traits, a size, one everyday comparison; machine parts are rare.
+6. One premise, one stated goal; small problems close inside a scene or two; a twist is followed by its reason within a line or two.
+7. Plants are plain and pay off 5-20 chapters later; escalation is a ladder of caused steps.
+8. Information comes from people (debates, interrogations, rumors with a reason), never from paperwork on stage.
+9. Aftermath chapters give a reward, a consequence, a new goal and a new threat.
+10. Side characters with one want and one flaw cause the turns.
+
+### 4. Ch 5 case study (why the owner could not follow it) and its fix
+Faults: the thing (a lantern line across a lake) is never pictured as one image and its purpose (the Ball's lantern run) is one clause; three places at once with the camera hopping line by line; 13 kinds of parts, and "wire", "line", "rope" name one thing; the cause of the drag is never shown and the fix contradicts physics (jamming the pulley makes the line slack); a new power (Recall Step) saves the day with no setup; the stakes are unclear. The outline line itself asked for a physics puzzle.
+Fix pattern (rules 2.3 below): open on one picture from the boat (a washing line across the lake with paper lamps hung like socks, for the Ball's lantern run in five weeks); keep the camera in the boat; one device with three parts (line, post, lamp); show the cause in one plain image (someone has cut half through the line where it meets the post); a plain danger (the lamp's oil will spill burning onto the boat); Lysette's power is seen in a calm beat first or named by her in one line; one sentence after the action says what happened.
+
+### 5. Targets ("fixed" means)
+- Eden's thought, plan or dry remark at least once every 150 words of narration.
+- Short lines carry a thought, a reaction or a turn; a short line of silence or absence ("Nothing.", "Not X.") at most once per chapter.
+- "but", "so", "because", "then" together at least 6 per 1000 words where one fact causes another.
+- Sentence average 8-12 words; tiny paragraphs at most 35%; at most 1 run of 4+ tiny paragraphs per chapter.
+- Dialogue share 18-25% outside fights.
+- Paperwork words at most 3 per 1000; at most one machine with three named parts per scene; direction words at most 7 per 1000.
+- Every scene passes the 5-second test: after the first paragraph a first-time reader can say who, where, what thing matters, what Eden wants.
+Checked by a WARN-only tool and by reading; never filled by script (lesson of the orb).
+
+### 6. The plan
+Step 0 (DONE 2026-12-10): HOLD after ch 96; the batch is stopped.
+
+Step 1. OWNER DECISIONS: ANSWERED 2026-12-10: D1 A, D2 A, D3 A, D4 B (length stays 2000-2500), D5 A, D6 A, D7 A (process/decisions.md).
+- D1 VOICE. A (recommended): deadpan close third person with Eden's thoughts on the page (he notes facts, plans and dry jokes; emotions stay understated, canon "his feelings went flat" kept). B: first person like both references (strongest effect; every chapter and every "close third" rule changes).
+- D2 READER INSIDE THE SECRET. A (recommended): from ch 1 the reader knows, through Eden's thoughts, that he is the Thirteenth Vigil and the Argentine heir, and sees his plans; characters still do not (knowledge.md and reveal_guard unchanged). B: keep the reader outside until the reveals.
+- D3 WITNESS SCENES. A (recommended): short scenes from an enemy's, a bystander's or a friend's viewpoint, only at scene breaks, to show Eden's feats through their eyes; they may fear "the unknown knight" or the Vigil legend but never learn it is Eden. B: Eden's viewpoint only (as now, plus the existing interludes).
+- D4 CHAPTER LENGTH (E4). A (recommended): 1600-2500 words, minimum 1600. B: keep 2000-2500.
+- D5 OUTLINE REPAIR before the rewrite. A (recommended): yes, arcs 1-4. B: prose only.
+- D6 REWRITE SCOPE. A (recommended): ch 1-96 after the pilot is approved, then ch 97-100 under the new rules. B: from ch 51 only. C: keep old chapters, apply from ch 97.
+- D7 RULE DIET. A (recommended): one short "Reader first" section replaces the scattered prose rules; relax intro_check's name cue and the scene-setting rule. B: only add.
+
+Step 2. ENGINE AND STYLE (locked files only on the owner's plain-words order; logged; `rehash_lock.py`)
+2.1 Style pack section 1, Voice: "Eden's thoughts are on the page in close third person, short and plain: what he notices, what he wants this scene, his plan, a dry comment. He states facts, not feelings. The narrator may add a plain remark whenever it helps the reader." (D1)
+2.2 Style pack section 2, Rhythm: "A short line carries a thought, a reaction or a turn, never silence. Join a cause and its effect with but, so, because, then. Never stack four fragments. Narrate what did not happen only when its absence is the news." Battle check: action sentence mean raised from 14 to 16.
+2.3 New style pack section "Picture first": MAP (each scene opens with one image the reader can draw: place + one everyday comparison + where people stand + the one object that matters); ONE CAMERA PER SCENE (viewpoint changes only at a scene break); ONE MACHINE, THREE PARTS, ONE NAME EACH (purpose said before it fails); SAY WHAT HAPPENED (one plain sentence after fast action); AT MOST THREE PEOPLE ACT in one beat; RULE CARD BEFORE PAYOFF (a power or item's rule in 1-3 plain lines just before it saves the day; for Eden this can be his private reading, which only he sees, systems.md).
+2.4 writing-standard: new section "Reader first" with the scene recipes of step 3 and the targets of section 5; sections that repeat it are merged (rules 40-42 stay).
+2.5 Checks: intro_check's name cue relaxed (a new person may be met in action or dialogue); the scene-setting rule becomes "by the end of the first paragraph the reader knows when, where, who"; the scene logic card gets Map, Camera, Machine and Want fields.
+2.6 New WARN-only tool reader_check (a new tools script; report only): the measures of section 5, repeated paragraph openings, synonym swaps for one device; tested in test_tools.py.
+
+Step 3. OUTLINE REPAIR (planner; canon events, reveals and thread payoffs stay)
+Every chapter line gets: Eden's want, the opponent (a person), the visible stake, the one small question it closes, the set-piece image, and which recipe it uses:
+| recipe | replaces |
+|---|---|
+| investigation = two people reasoning aloud with "because", then the culprit met in person | paperwork scenes (stamps, registers, copies) |
+| meeting = a debate, each speaker one position | committee and council scenes |
+| aftermath = reward + consequence + new goal + new threat | drifting chapters |
+| twist + its reason within a line or two | mysteries kept open for dozens of chapters |
+| lesson = demonstration + one rule + one story | Okoru's and the wall's lessons |
+| a side character's one flaw causes the turn | arranged plots |
+| plain plant, payoff 5-20 chapters later | clues the reader cannot hold |
+| witness scene (D3) | hidden wins |
+At most 3 small mysteries active at a time in an arc; arc 1's small clues (wire, lock, slip, stamp, Committee copy) merge into one trail that ends in one person met face to face; physics puzzles become plain dangers; arc 2's economic theme stays as background while the foreground is the dealer, the bought officer, the fake Vigil in the crowd.
+
+Step 4. PILOT (nothing else is rewritten before the owner approves)
+- ch 5: Picture first (map, one camera, one machine, plain danger, power seen before it saves).
+- ch 23: investigation recipe (the drain-seal paperwork becomes two people reasoning and one confrontation).
+- ch 94: voice inside a fight (Eden's thoughts and plan in the brawl, a witness beat).
+Each is delivered BEFORE and AFTER side by side with the reader_check numbers. The owner reads and says what still feels wrong; rules are adjusted; repeat until he says it reads well.
+
+Step 5. REWRITE (on the owner's rewrite order, docs/rewrite-runbook.md)
+ch 1-96 in order, 10 per batch: outline line from step 3 -> card (Map, Camera, Machine, Want) -> draft -> four passes -> `gate.py` -> reader_check in band -> 5-second test by reading. After each batch the owner spot-reads one chapter; summaries, state, threads, knowledge and the bible are updated; commit and push. Then ch 97-100, arc-complete, EPUB, release.
+
+Step 6. AFTER
+Rebuild and re-release all books; update the prompt for other AIs (they must read "Reader first" and "Picture first" and run reader_check); the HOLD is cleared only by the owner; reader_check runs on every new chapter and two bands missed in a row stop the batch for the owner's check.
+
+### 7. Honest limits
+- 55 reference chapters were read in full; the rest of both novels was not. HEG's epub numbering differs from its own chapter numbers (the 25 files are its ch 057-069).
+- Close third person with inner thoughts (D1 A) moves the feel toward the references but not all the way; both are first person.
+- A tool cannot tell whether a scene can be pictured; the 5-second test and the owner's reading decide.

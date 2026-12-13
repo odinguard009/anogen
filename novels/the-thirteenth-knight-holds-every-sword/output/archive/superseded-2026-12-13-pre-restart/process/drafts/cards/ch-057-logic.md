@@ -1,0 +1,21 @@
+## Scene 1
+- Purpose: plot | mood
+- Want: Eden wants a plain rank eight and no notice from the assessor.
+- Why now: the registry assessment is the school's own check on every cadet's mana.
+- Location and time: the registry hall and the inner room, Wed 17 Feb, morning to noon.
+- Map: the hall with pale windows and benches; the inner room with a desk, two chairs and the orb on a brass stand; the results board by the door.
+- Camera: Eden's eyes, then the brass ring under the orb.
+- Present:
+  - Eden at the orb, because the assessor needs a true reading; without: no reading.
+  - the assessor, because he keeps the form; without: no one to hear the fourth note.
+  - Lysette in the hall, because she writes the hour; without: no record of the time.
+  - Felix on the bench, because he is loud; without: the comic beat.
+- Props:
+  - the orb because it reads mana; without: no assessment.
+  - the brass ring because the note comes from it; without: the notes have no source.
+- Machine: the mana orb's three notes and the faint fourth.
+- Chain: bench -> Felix's noise -> the orb -> three notes -> the fourth note -> Lysette's nine seventeen -> rank eight on the board.
+- Dialogue: assessor: "Give me a true reading." Eden: "That was my reading."
+- Close: Eden says nothing about the fourth note; Lysette has written it down.
+- Terms: the orb, the notes, the fourth note.
+- Risk: the reader may miss the fourth note; the assessor's look makes it plain.

@@ -1,0 +1,76 @@
+## Scene 1
+- Purpose: character | mood
+- Want: the Duke wants to finish the helm check in the chapel and be left alone with it for one hour.
+- Why now: the boy has come back from the lake with a card in his coat and the Duke has not decided what to do with it.
+- Location and time: the Silverfell chapel, Wed 23 Dec, early morning, cold light through the east windows.
+- Map: a stone chapel with a row of pews, a stand at the altar with the helm on it, Bertram at the door.
+- Camera: the Duke's hands on the helm.
+- Present:
+  - the Duke at the stand, because he must check the fit of the helm; without: no reason for the hour.
+  - Bertram at the door, because he keeps the house quiet; without: no witness that the hour was kept.
+- Props:
+  - helm because the Duke turns it in his hands; without: there is no object to hold while he thinks.
+- Machine: none.
+- Chain: the Duke holds the helm -> the chapel is quiet -> Bertram says a letter has come -> Scene 2.
+- Dialogue: Bertram: "A letter from the school, Your Grace." The Duke: "Put it on the table."
+- Close: the Duke sets the helm down and sits.
+- Terms: the helm (ducal armor, not named by sword or spirit on the page).
+- Risk: the reader may take the helm for a weapon and miss that it is a keepsake.
+
+## Scene 2
+- Purpose: plot | threat
+- Want: the Duke wants to read Strent's letter without showing its effect on his face.
+- Why now: the letter names the boy's late mother, though the school file on the boy lists no mother at all.
+- Location and time: the small room at Silverfell, the same morning, the fire lit.
+- Map: a writing desk by the window, the lake gray beyond the glass, the card on the desk by the lamp.
+- Camera: the Duke's eyes on the paper.
+- Present:
+  - the Duke at the desk, because he reads the letter; without: no reader of the text.
+  - Bertram by the door, because he brought the letter in; without: no one to ask whether the boy is back.
+- Props:
+  - letter because it names the late mother; without: the file contradiction has no evidence.
+  - card because it matches the Committee copy; without: no link between the card and the Committee.
+- Machine: none.
+- Chain: the letter names the late mother -> the Duke checks the card against the Committee copy -> the numbers match -> the Duke asks for the boy.
+- Dialogue: the Duke: "Who told him she was dead?" Bertram: "The file says nothing, Your Grace."
+- Close: the Duke folds the letter once and puts it under the card.
+- Terms: Strent (school man who writes letters to the Duke's house).
+- Risk: a reader may not know who Strent is; the letter must name him as the school's bursar in one line.
+
+## Scene 3
+- Purpose: character | payoff
+- Want: the Duke wants the boy to take the card back.
+- Why now: the boy has decided the card belongs to someone else.
+- Location and time: the study, the same afternoon, a lamp lit against the gray.
+- Map: a long table, two chairs, the window on the lake, the card on the table between them.
+- Camera: the boy's hands, then the Duke's face.
+- Present:
+  - the boy, who puts the card on the table, because he will not keep it; without: no payoff for the card.
+  - the Duke, who turns the card over and reads the pencil hour and the word on the back, because the hour is the only clue; without: no reaction.
+- Props:
+  - the card because the boy gives it back; without: the payoff has nothing in it.
+- Machine: none.
+- Chain: the boy gives the card -> the Duke reads the hour and the word -> he puts it in his pocket -> he says nothing to Bertram.
+- Dialogue: the boy: "I think this is yours." The Duke: "I think it is someone else's, and I am keeping it for them."
+- Close: the Duke puts the card in his inside pocket and says nothing.
+- Terms: the card (Ball guest card, cream, gold border, struck-out name).
+- Risk: the reader may ask why the boy did not keep it; the boy's reason is in one line.
+
+## Scene 4
+- Purpose: comedy | hook
+- Want: the Duke wants the car at the gate at seven, then changes his mind.
+- Why now: Bertram has written the car list and spelled the family name wrong on it.
+- Location and time: the hall, the same evening.
+- Map: the stairs, the hall table, Bertram with the list.
+- Camera: the list in Bertram's hand, then the Duke's face.
+- Present:
+  - Bertram, because he keeps the car list; without: no one to misspell the name.
+  - the Duke, who asks for the car and then cancels it, because he has decided the boy stays; without: no hook.
+- Props:
+  - list because Bertram has spelled the name wrong on it; without: the joke has no page.
+- Machine: none.
+- Chain: Bertram brings the list -> the Duke sees the spelling -> he asks for the car -> he cancels it -> he climbs the stairs.
+- Dialogue: the Duke: "Argentin, Bertram. You have dropped a letter from a name I have carried for fifty years." Bertram: "Yes, Your Grace."
+- Close: the Duke says to cancel the car, and Bertram writes the cancellation in neat black ink.
+- Terms: the car (for the morning road).
+- Risk: the hook must be clear: the cancelled car means the Duke will not go to the school.

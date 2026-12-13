@@ -1,0 +1,52 @@
+## Scene 1
+- Purpose: cold open action escape after roof spot
+- Why now: immediate after ch89
+- Location and time: west street rooftops/alley, Sat 12 Jun morning
+- Present:
+  - Eden because POV; without: no continuity.
+  - Felix because partner; without: no dialogue/comedy.
+  - watchmen because ambush/pursuit; without: no pressure.
+- Props:
+  - roof tiles because escape route; without: no movement.
+  - hook because watchmen catch ladder; without: no ambush.
+  - chestnuts because Felix pays fine later setup; without: comedy payoff missing.
+- Chain: action in progress escape -> small ambush by watchmen in alley -> get clear.
+- Dialogue: short.
+- Close: they slip away.
+- Terms: Vigil.
+- Risk: keep Eden unseen.
+
+## Scene 2
+- Purpose: aftermath/calm, Kell walks out on fine, police report names Thirteenth
+- Why now: parade aftermath
+- Location and time: parade office/street edge
+- Present:
+  - Eden because observes; without: no POV.
+  - Felix because fined for obstructing procession and pays in chestnuts; without: comedy missing.
+  - clerk because fines Felix; without: comedy missing.
+- Props:
+  - report because names Thirteenth; without: outline conflict missing.
+  - chestnuts because Felix pays fine; without: comedy missing.
+  - fine slip because Kell walks out on fine; without: outline conflict missing.
+- Chain: city quieting, crowd unhurt -> clerk fines Felix for obstructing procession; Felix pays in chestnuts (straight man loses composure once) -> Kell walks out on fine; police claim credit and name Thirteenth in report.
+- Dialogue: clerk/Felix/Eden.
+- Close: parade saved but blamed.
+- Terms: Thirteenth.
+- Risk: keep politics clear.
+
+## Scene 3
+- Purpose: quiet hook
+- Why now: end of day
+- Location and time: quiet street/physician doorway
+- Present:
+  - Eden because hears/sees hook; without: no POV.
+  - Felix because with him; without: no witness.
+  - physician because cuts dead Ember terrorist's arm; without: hook missing.
+- Props:
+  - dead Ember terrorist's arm because hook; without: missing.
+  - knife because physician cuts; without: action missing.
+- Chain: city quiet, crowd unhurt -> pass physician doorway -> physician cuts a dead Ember terrorist's arm -> quiet line changes stakes.
+- Dialogue: physician short line.
+- Close: question hook.
+- Terms: Ember.
+- Risk: no lore dump.

@@ -1,0 +1,22 @@
+## Scene 1
+- Purpose: plot | mystery
+- Want: Eden and Felix want to understand the ledgers without asking for the totals; Ysolde wants her mother to have a reason, not numbers.
+- Why now: the Silver Lists profit has shown Kell's money going to both factions, and the Vigil order has come out of the back of the ledger.
+- Location and time: the records room, Thu 25 Mar, afternoon; then the east road, Sun 28 Mar.
+- Map: the records room table by the window with its glued crack; the front desk; the east road with the stakes; the lamp post at the corner.
+- Camera: Eden's eyes on the page.
+- Present:
+  - Ysolde at the table, because she shows the ledgers; without: no evidence.
+  - Felix at the table, because he asks the questions; without: the comic voice.
+  - the clerk at the front desk, because he guards the room; without: no rule to break.
+  - Eden at the table, because he reads the sums; without: no reader.
+- Props:
+  - the ledger because it holds the sums; without: no evidence.
+  - the seal because it marks the hold; without: no threat.
+  - the almonds because Felix carries them; without: no comic beat.
+- Machine: none.
+- Chain: rule on the sign -> the ledger -> the Kell line -> both columns -> the Vigil order -> the east road.
+- Dialogue: Ysolde: "It sounds like a name." Eden: "He pays before people need to decide."
+- Close: the stakes straight as a row of teeth.
+- Terms: the ledger, the Iron Faction, the Civic Peace Circle, the Vigil order, the warehouse.
+- Risk: the reader may not see why two donations to opposite sides matter; Ysolde's explanation carries it.

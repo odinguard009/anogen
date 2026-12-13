@@ -399,6 +399,34 @@ def canon_tests():
             bad_json.append(jf.name)
     check("no control characters in input/bible/*.json values", not bad_json, ", ".join(bad_json))
 
+def rebuild_canon_tests():
+    """Rebuild v5 (owner order 2026-12-13): the novel plugin loader reads process/checks (the layout-approved folder),
+    and the rebuild canon plugin catches planted errors in ages, the reader secret, spellings, placeholders,
+    retired size plans, Index anchors and the timeline ledger."""
+    sys.path.insert(0, str(TOOLS))
+    import novel_checks as nck
+    dirs = [d.as_posix() for d in nck.plugin_dirs()]
+    check("novel plugins are read from process/checks", any(d.endswith("process/checks") for d in dirs), str(dirs))
+    sys.path.insert(0, str(TOOLS.parent / "novels" / "the-thirteenth-knight-holds-every-sword" / "process" / "checks"))
+    import rebuild_canon as rc
+    row = "Ch 1 | date: Mon 2 Nov | id: X | age: Eden 19 | goal: a | conflict: b | payoff: c | hook: d | htype: question | pov: eden | type: calm | romance: r | comedy: c | world: w | [Exa]"
+    msgs = " ".join(m[2] for m in rc.row_problems("t", row))
+    check("a wrong age for the date is an ERROR", "does not match the date" in msgs, msgs)
+    check("a hidden-gear label before the reader reveal is an ERROR", "reader secret" in msgs, msgs)
+    good = row.replace("age: Eden 19", "age: Eden 18").replace(" | [Exa]", "")
+    check("a correct carded row passes", not rc.row_problems("t", good), str(rc.row_problems("t", good)))
+    check("a missing card field is an ERROR", any("card fields missing" in m[2] for m in rc.row_problems("t", good.replace("| comedy: c ", ""))))
+    check("two rows with one id are an ERROR", any("used twice" in m[2] for m in rc.row_problems("t", good + chr(10) + good.replace("Ch 1 ", "Ch 2 "))))
+    txt = " ".join(m[2] for m in rc.text_problems("t", "Valkhovar sends TBD; the last Aster; 835 chapters; #2 Dragomira"))
+    for want in ("Volkhovar", "not extinct", "placeholder", "retired fixed chapter plan", "Dragomira is #1"):
+        check(f"text check finds: {want}", want in txt, txt)
+    check("a retired plan named as retired is fine", not rc.text_problems("t", "The old 835 chapters plan is retired."))
+    check("a dated later Index revision may move a ranker", not rc.text_problems("t", "Index revision of PR 122: #5 the Black Reaper"))
+    check("a ledger age that cannot fit the dates is an ERROR", bool(rc.ledger_problems("| 1 The Rooftop | Nov 112 to Feb 113 | 25 | x |")))
+    check("a ledger age that fits passes", not rc.ledger_problems("| 1 The Rooftop | Nov 112 to Feb 113 | 18 | x |"))
+    check("the live novel passes the rebuild canon check", not [r for r in rc.run() if r[0] == "ERROR"], str([r for r in rc.run() if r[0] == "ERROR"][:3]))
+
+
 def novel_tests():
     """novels/<slug>/ layout: creation, selection, isolation, one global lock."""
     import hashlib
@@ -1419,6 +1447,7 @@ def main():
     factory_flow_tests()
     language_export_tests()
     canon_tests()
+    rebuild_canon_tests()
     policy_tests()
     policy_adversarial_tests()
     stage2_tests()

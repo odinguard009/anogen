@@ -177,3 +177,24 @@ Rebuild and re-release all books; update the prompt for other AIs (they must rea
 - 55 reference chapters were read in full; the rest of both novels was not. HEG's epub numbering differs from its own chapter numbers (the 25 files are its ch 057-069).
 - Close third person with inner thoughts (D1 A) moves the feel toward the references but not all the way; both are first person.
 - A tool cannot tell whether a scene can be pictured; the 5-second test and the owner's reading decide.
+
+## R. Rebuild v5 (owner order 2026-12-13): items that need the owner, and items kept PROPOSED
+Register: input/rules/world-lock.md section 24. Each item has a recommendation; the ADOPTED default is already in the files, so production can start without an answer. Answer with "R2 A" etc.
+
+### R1-R6: owner confirm (ADOPTED defaults in place)
+R1. CHAPTER LENGTH. The factory band is 2000-2500 words per chapter (AGENTS.md E4, hash-locked checker). The package asks for "no arbitrary word-count quota". Option A (recommended): keep E4 for now; it does not block production. Option B: the owner orders a novel-only band through `chapter_words_min/max` in input/modules.json (for example 1500-3500) and a factory change log.
+R2. READER SECRET. The reader learns Eden is the hooded stranger only at arc 1 ch 42; until then his viewpoint cuts away before Vigil work (novel.md N6). Option A (recommended, ADOPTED): as written. Option B: the reader knows from ch 1 and only the characters are kept in the dark (simpler; weakens the owner's "later reveal").
+R3. EDEN'S SCHOOL JOB. Declared "Lancer" with an issued academy lance, so the registered job "Black Lancer" does not give the secret away. Option A (recommended, ADOPTED). Option B: keep "Black Lancer" in the Crown Register and accept a bigger clue.
+R4. AURELIS'S ARMED WARDENS. Renamed Sanctuary Wardens because "Sunward Guard" collides with Rowan's shield [Sunward]. Option A (recommended, ADOPTED). Option B: keep the old name and rename Rowan's shield.
+R5. VAULT CARD MECHANISM. A card calls an item from a vault house along the vein line, inside one vein network, for one charge, only items one person can lift; standard, high and legacy security tiers; a Veil can open a standard card (systems.md "Vault Cards and custody"). Option A (recommended, ADOPTED). Option B: cards are only legal records and nothing is called at a distance (simpler world, smaller arc 1 evidence).
+R6. CHAPTER NUMBERS IN MACHINE GUARDS. reveal-guard.json, romance-pairs.json (after arc 1) and the confession guards still use the retired plan's numbers as interim guards (they never allow a reveal too early for arc 1). Re-pin each when its arc gets chapter cards. No owner answer needed; listed so it is not forgotten.
+
+### R7-R14: PROPOSED (not facts on the page until promoted in world-lock section 24)
+R7. Volkhovar's Eight Banner names and Masters (White Wolf, Iron Bell, Frost Spear, Glass Well, Black Ledger, Long Road, Last Hearth, Crown Gate; Volska, Krov, Serevin, Belovar, Orsin, Yarev, Dravik, Merek), their sizes and Index places other than Krov's #8. Recommendation: promote when arc 5 is carded.
+R8. The other nations' force names (groups.md "National forces"). Recommendation: promote each when a chapter first needs it.
+R9. The Well Accord (treaty against chaining Crown Wells) and the Sable Basin Recoil (a historical failed pulse). Recommendation: date them when arc 3 or arc 9 is carded.
+R10. Hollow Marshals as a field title for local Hushborn minds. Recommendation: use only if arc 9-10 needs it.
+R11. The Aster line's origin (descendants of earlier Valkyrie gleaners who stayed). Recommendation: confirm at arc 6 cards.
+R12. Names [Keeper's Mantle], [Keeper's Lattice], [Vault Conduit], "Sunwall Spear Guard", [Lane Thrust]. ADOPTED as working names; the owner may rename.
+R13. "Nexus" as the name of the wider worlds. Kept as a working label only (arc 16 hint).
+R14. Exact number of arcs (sixteen) and the end year (PR 128). ADOPTED as the working plan; may change when arcs are carded.

@@ -1,0 +1,21 @@
+## Scene 1
+- Purpose: plot | threat
+- Want: Eden wants the clerk's ledger before the cell can burn it.
+- Why now: the lamp-house's back room is open and a Veil is selling stones to Embers.
+- Location and time: the lamp-house storeroom and shop, Sun 14 Feb, late at night.
+- Map: a storeroom of stone shelves; a desk under a white mana lamp; a stair door at the back; the shop window with its card.
+- Camera: Eden's eyes, then the stone glow on the shelves.
+- Present:
+  - Eden with Inead, because he can see the seam; without: the Veil cannot be told apart from the clerk.
+  - Felix at the door with his rifle, because he covers the stair; without: the Embers come up unseen.
+  - the clerk at the desk, because he is the Veil's disguise; without: no foe to cut.
+  - two Embers on the stair, because they guard the cell; without: no threat from outside.
+- Props:
+  - the lamp cord because the Veil pulls it to go dark; without: no dark and no fight in the dark.
+  - the ledger because it names the date; without: no reason to stay for the count.
+- Machine: the lamp cord and the stone glow.
+- Chain: clerk says "Too late" -> the Embers come -> the lamp goes out -> Inead shows the seam -> one cut -> the Veil dissolves -> the ledger's date.
+- Dialogue: Felix: "Vesk!" Vesk: "No." Vesk: "Three sounds. Clean."
+- Close: the rowan leaf on the shop glass.
+- Terms: Inead, the seam, the Veil, the ledger, the Silver Lists date.
+- Risk: the reader may not know how the Veil differs from a clerk; the seam shows it.

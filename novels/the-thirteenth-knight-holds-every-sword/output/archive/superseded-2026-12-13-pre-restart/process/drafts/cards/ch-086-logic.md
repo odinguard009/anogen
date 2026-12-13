@@ -1,0 +1,37 @@
+## Scene 1
+- Purpose: Founders' Day begins, prep roles on roof, comedy and romance beats
+- Why now: Sat 12 Jun PR 113, parade day
+- Location and time: Hallowcrest dorm/rooftop edge, dawn
+- Present:
+  - Eden because POV waiting with Inead shut; without: no anchor.
+  - Felix because team role/counts swaps; without: F1 beat missing.
+  - Seraphine because swaps and lets Felix count; without: F1 missing.
+  - Rowan because festival coat/button beat; without: R1 missing.
+  - Clara because sews button without being asked; without: R1 missing.
+- Props:
+  - festival coat because Clara sews button; without: R1 missing.
+  - drum because bad tuning/apology comedy; without: comedy missing.
+  - Inead because Eden waits with it shut; without: world rule.
+- Chain: odd observation at dawn -> brass band tunes badly/drummer apologizes -> team prep roles (Felix counts Seraphine swaps aloud, she lets him; Clara sews Rowan's coat button without being asked) -> Eden checks roof route with Inead shut.
+- Dialogue: fast sprint among team.
+- Close: move to roof positions.
+- Terms: Founders' Day.
+- Risk: keep calm before reveal.
+
+## Scene 2
+- Purpose: crowd/banners and fake Vigil appears; countdown changes; truck stops wrong
+- Why now: parade starts
+- Location and time: roof above Founders' Day route, morning
+- Present:
+  - Eden because watches and decides; without: no payoff.
+  - Felix because spotter role; without: no team role.
+  - fake Vigil figure because appears and crowd cheers; without: outline payoff missing.
+- Props:
+  - banners because swing and mark shadows; without: no route context.
+  - chalk because number changes; without: hook type missing.
+  - first truck because stops where no truck should stop; without: outline hook missing.
+- Chain: crowd fills street, banners swing -> fake Vigil figure appears, crowd cheers -> relief with catch -> countdown number changes -> first truck stops where no truck should stop.
+- Dialogue: short.
+- Close: reveal/hook.
+- Terms: Vigil.
+- Risk: keep Eden unseen, Inead shut.

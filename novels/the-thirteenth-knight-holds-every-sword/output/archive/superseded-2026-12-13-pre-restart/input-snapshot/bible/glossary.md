@@ -1,0 +1,1136 @@
+# Glossary
+Kind: FACT | Owns: registry of names and terms: spelling, one-line meaning, home file; retired names | Not here: long explanations -> the home file
+
+
+## Names
+- Ione Marsh — Year 5 student, rescued from the academy boat-store (ch 11-12); signs a statement in ch 13.
+- Tomas Vell — Year 5 student, rescued with Ione (ch 12); Clara heals his burn.
+- Jory — young cadet at the Wall camp (answers roll call in ch 42; frostbitten hands healed by Clara in ch 43).
+- Piers Lund — Year 5 student, the third taken; see the Piers Lund entry below (ch 41-50).
+- Halewick — a rail junction on the line north of the camp (ch 41).
+- The Bathtub — Felix's nickname for the black-water cistern under the Wall (ch 34); the name sticks.
+- Dorran
+- Ardell
+- Tennick
+- Tobin
+- Hobb Renner
+- Hask
+- Saltmoor lodge
+
+Registered names, one per line: `- Name | home file | meaning` (the checker reads the text before the first `|`).
+
+- Abdication
+- Admiral
+- Brenner | chapters 60-62 | upper-year challenger (appearance.md 26)
+- Bren | chapter 77 | a teacher who wears a tall gray hat in the comic beat
+- Dorn | chapters 31-45 | Sergeant Dorn, heavy gray-bearded wall sergeant, twenty years on the wall
+- Halvek | chapter 66 | match judge (pair with Mern), gray wig, black coat
+- Marta | chapter 19 | cooking club president
+- Mern | chapter 66 | match judge (pair with Halvek), gray wig, black coat
+- Pellan | chapters 60-62 | Year Six spear student (appearance.md 27)
+- Voss | chapters 6-8 | Master Voss, a teacher officially dead a year; his signature turns up fresh (not Greta Vos)
+- Aethra
+- Agnete
+- Agnete Rosk
+- Aiwa
+- Akizane
+- Akizane Imperial Isles
+- Alaric Dunmore
+- Aldous
+- Ama
+- Ambrose
+- Ambrose Kell
+- Archduke
+- Archmage
+- Argent Dawn
+- Argentine
+- Arkady
+- Arkady Belozerov
+- Armory of a Thousand Names
+- Ashen Choir
+- Ashen Crowns
+- Ashen Highlands
+- Ashgrove
+- Ashkar
+- Assayer's Scale
+- Aster
+- Aubin
+- Aubrec Wendell
+- Aubrevelle
+- Auda
+- Aurelis
+- Aurelis See
+- Aurelune
+- Aurenmark
+- Awakened
+- Back-Trail
+- Bastien Ardenne
+- Bastion
+- Beatrix
+- Beatrix Hollen
+- Beginning
+- Cathra
+- Ilm
+- mana orb
+- mana orb assessment
+- Bell Lane
+- Bell Warden
+- Mirren
+- Orrin
+- Thalin
+- tones
+- Training Command
+- Belmont
+- Belozerov
+- Bertram
+- Bertram Quell
+- Binding of Thrones
+- Black Lancer
+- Black Thirteen
+- Blue Hour
+- Bodil
+- Brandmeier
+- Brann
+- Piet
+- Piet Okafor-Dunst
+- Breach
+- Brennoch
+- Brisa
+- Brunn
+- Bursar
+- Candlewick
+- Candlewick Lane
+- Captain-General
+- Caradonne
+- Cartographer of Doors
+- Castelreigh
+- Choir
+- Choirs
+- Cinder
+- Cinderback
+- Cinders
+- Intelligence Service
+- Citation
+- Clara
+- Clara Belmont
+- Clement Daubert
+- Code of the Ladder
+- Colossi
+- Colossus
+- Common Tongue (trade/diplomacy lingua franca)
+- Veran (Verandel local language)
+- Aurelian
+- Keshari
+- Hanic
+- Noric
+- Tawaric
+- Selvaran
+- Commonwealth of Brennoch
+- Assembly
+- Assembly Speaker
+- Assembly of Nations
+- Corentin
+- Corentin Hollen
+- Corporal
+- Corran
+- Corwen
+- Court in Session
+- Crossing
+- Crown
+- Crown Prince
+- Crown Quarter
+- Crown Register
+- Crown Well
+- Crown Wells
+- Crown of Gallowmarch
+- Crown of Kaldmark
+- Crown of Lirenne
+- Crown of Morvanne
+- Crown of Nothing
+- Crown of Thornmere
+- Royal Guard
+- Crownspine
+- Curtain Call
+- Cyprian
+- Cyprian Vey
+- Dame Hildegard Ostwald
+- Daubert
+- Dawit
+- Dawn Boy
+- Dawn Hand
+- Dawnbreak
+- December
+- Desmond
+- Desmond Harrow
+- Devouring
+- Dietrich
+- Discipline Committee
+- Shadow Step
+- Shadow Lock
+- Dormant
+- Dragomira
+- Dragon
+- Dragon Sepiroth
+- Dragon of Heaven's Vault
+- Cold Gust
+- Dreamer
+- Drowned Bell
+- Druk
+- Duchess
+- Duck Storm
+- Duke
+- Duke Aldous Argentine
+- Dunmore
+- Durn
+- Duskwater Dyeworks
+- Eden
+- Eden Aster Argentine
+- Eden Wren
+- Keen
+- Edric
+- Eleven Crowns
+- Elysmar
+- Ember
+- Embers
+- Emeric Fauconier
+- Emperor
+- Emperor of Void
+- Empress Dragomira
+- Endless Grass
+- Ennu
+- Enthroned
+- Eschenbach
+- Esk
+- Evrin
+- Exa
+- Eyra
+- Ezharan
+- Fate-Empress
+- Felix
+- Felix Ashgrove
+- Felix Perrin Ashgrove
+- Fennick
+- Fennick Ashgrove
+- Ferryman
+- First Breach
+- First Flame
+- First Legion
+- First Light
+- Firstworks
+- Florian
+- Florian Eschenbach
+- Forgefather
+- Forgemaster
+- Form 13-B
+- Founders
+- Founders' Day
+- Founding Lantern Night
+- Friday
+- Chill
+- Frost Hand
+- Frostplate
+- Frostreach
+- Air Cavalry (flight-spirit knights; heavy mana-aircraft support; no jets/fighters; <30t unsafe)
+- Gallowmarch
+- Garden Club
+- Gardener
+- Gardeners
+- Gardeners' Gate
+- Garr
+- Gatewing
+- Gerulf
+- Gerulf Aurenmark
+- Gideon
+- Gideon Valdis
+- Gisela
+- Gisela Morvaine
+- Glaceren
+- Glasshouse Forge
+- Glassmonger's Lens
+- Gorrath
+- Grady
+- Grady Owen Marsh
+- Grask
+- Grauvale
+- Gravemother
+- Great Gathering
+- Green Line
+- Greta
+- Greta Vos
+- Gray Graft
+- Gray Grafts
+- Gray Gulf
+- Gray Shepherd
+- Grayborn Carapace
+- Grimwald
+- Gryle
+- Halberg
+- Hald
+- Halla
+- Hallowcrest
+- Halvard Strent
+- Halveren
+- Hammond
+- Han
+- Han Shuzhen
+- Harrow
+- Hartenfels
+- Headmistress
+- Supply Corps
+- Heaven Gate
+- Hedwig
+- Helene
+- Helene Varga
+- Herald
+- Hesk
+- Hierarch
+- Hierarchs
+- High Jarl
+- Highness
+- Hildegard
+- Shadow Swing
+- Hob
+- Hollen
+- Hollow Gate
+- Honest Blade
+- House Argentine
+- House Aurenmark
+- House Hollen
+- House Wren
+- Hrak
+- Hush
+- Hushborn
+- Husk
+- Husk class
+- Husks
+- Ice Legions
+- Idris
+- Ilsabet
+- Ilsabet Rorke
+- Ilse Brandmeier
+- Ilune
+- Imbri
+- Inead
+- Injunction
+- Inquiry
+- Inquisitor
+- Inspector Rochefort
+- Iri
+- Iron Faction
+- Civic Peace Circle
+- Iron King
+- Ishani
+- Isolde
+- Isra
+- Isthmus Company
+- Isthmus Line
+- Ithe
+- Jade General
+- Jade Throne
+- January
+- Jarldom of Skarnheim
+- Jayavara
+- Jayavara Maritime League
+- Josselin Vane
+- Crown Police
+- Kaede
+- Kaedros
+- Kaelthos
+- Kaldmark
+- Karum
+- Kaurveth
+- Kaveh
+- Keep
+- Keepforging
+- Keeping
+- Keepsakes
+- Kell
+- Kennel
+- Kept
+- Kept Knight
+- Kept Knights
+- Kesharra
+- Kest
+- Khagan
+- Kindling
+- King
+- King Theodric IV
+- Kingdom of Verandel
+- Kirana
+- Name Answer
+- Kolv
+- Konrad Halberg
+- Kord
+- Kremhold
+- Ladder
+- Lady
+- Commissioner
+- Lament
+- Seam Cut
+- Squad Fourteen
+- Squad Nine
+- Squad One
+- squads
+- Landlord
+- Lantern Ball
+- Lantern Night
+- Lantern Rig
+- Lantern Ward
+- Lantern rigs
+- Lantern-Eyed
+- Lanternhouse
+- Lanternhouse Compact
+- Lanterns and Ledgers
+- Last Archer
+- Last Light
+- Wing Catch
+- Ledger of Souls
+- Ledger of Wrongs
+- Lindqvelle
+- Roof Cut
+- Roof and Lamp
+- Liora
+- Liora Argentine
+- Lirenne
+- Lisle
+- Liss
+- Living Mountain
+- Long Court
+- Long Shadow
+- Long Stair
+- Long Yard
+- Loom of Days
+- Lord
+- Lothar
+- Lothar Pell
+- Lucan
+- Lucan Merrow
+- Lullaby Line
+- Lumen
+- Luminarch
+- Luminarch Severus
+- Lysandre
+- Lysette
+- Lysette Maren Hollen
+- Mansa
+- Mansakar
+- Marchmont
+- Marchmont Squad
+- Maren
+- Margery
+- Marsh
+- Masquerade
+- Master Sorn
+- Mathilde Lindqvelle
+- Matthias
+- Matthias Kord
+- Mavra
+- Mawgate
+- Mawgates
+- Melsche
+- Melsche
+- Vacuss Door
+- Mender
+- Mending
+- Medical Corps
+- Mereaux
+- Meridian Age
+- Merrow
+- Middle Sea
+- Minister
+- Mirelle
+- Mischief
+- Mistress Brisa
+- Mistress Ulrike
+- Monday
+- Moot
+- Mora
+- Morvaine
+- Morvanne
+- Mother Superior
+- Mott
+- Mourning
+- Mr
+- Mutebell
+- Myrrhen
+- Named Raiment
+- Names Spoken Openly
+- Narrow Ice
+- Nell
+- Nera
+- Nest-Keeper
+- Night the Relics Vanished
+- Nihl
+- Nihra
+- Ninth Bell
+- Niveth
+- Noonbringer
+- Norhaven
+- Norhaven Confederation
+- November
+- Nyn
+- Odessa
+- Odile
+- Okafor-Dunst
+- Okarune
+- Okoru
+- Old Biscuit
+- Old Observatory
+- Ombrevar
+- One
+- Open House
+- Council of Masters
+- Orduhan
+- Orduhan Khaganate
+- Oriane
+- Oris
+- Orm
+- Orrel
+- Oru
+- Orun
+- Osk
+- Ossuary Reef
+- Ostermark
+- Ostrevaal
+- Ostwald
+- Ourl
+- PR
+- Pale
+- Pale Raiment
+- Pale Reckoning
+- Paper Door
+- Patient Path
+- Pell
+- Perrin
+- Pillar
+- Pillars
+- Pim
+- Prince
+- Princess
+- Professor
+- Qianlu
+- Qianlu Dynasty
+- Quell
+- Quiet Blade
+- Penwright Lane
+- Raiment
+- Raiments
+- Rajmandala of Saravant
+- Vault Gate
+- Vesper
+- Wall Army
+- Ratu
+- Ravager
+- Ravager class
+- Ravagers
+- Recall Step
+- Rejection
+- Regency Writ
+- Regent
+- Remember
+- Renn
+- Renaud
+- mana orb
+- Ressa
+- Rhael
+- Rill
+- Rinn
+- Rite of the Far Door
+- Rochefort
+- Rooftop Garden
+- Rooftop Garden Club
+- Rorke
+- Rosa
+- Rosalind
+- Rosalind Mereaux
+- Rosk
+- Rowan
+- Rowan Tallis
+- Royal Academy of Hallowcrest
+- Ruhnmara
+- Ruhnmaran Union
+- Ruun
+- Sandneck
+- Sapa
+- Engineer Corps
+- Saravant
+- Saravant delegate
+- Sarnhold
+- Saturday
+- Seedtime
+- Sefa
+- Selu
+- Selvara
+- Sentence
+- Sepiroth
+- Sepiroth Gate
+- Sepiroth Vault
+- September
+- Seraphine
+- Seraphine Aurenmark
+- Sevar
+- Seven Tolls
+- Severus
+- Shahdom of Ezharan
+- Shape
+- Shen Ruolan
+- Shuzhen
+- Siegebreaker
+- Sile
+- Silent Mountain
+- Silver Lists
+- Silverfell
+- Skarnheim
+- Skyspine
+- Skyspine Campaign
+- Sleeping Legions
+- Sleepwalk
+- Sleepwalker
+- Snare Line
+- Solmarch
+- Solmarch Central Telephone Exchange
+- Sorn
+- Sorya
+- Southern Wall
+- Sovereign
+- Sovereign Raiment
+- Sovereigns
+- Spark
+- Spell Grammar
+- Stalker
+- Stalkers
+- Starsteel
+- Starving King
+- Stenn
+- Steward Council
+- Stillwater
+- Stirring
+- Stitch
+- Stonewarden
+- Storems
+- Strategy
+- Strent
+- Sunday
+- Sunward
+- Sunward Gilt
+- Sunward Guard
+- Switcheroo
+- Tailor
+- Tallis
+- Tallow Row
+- Tallow Saint's Flame
+- Tamu
+- Tavu
+- Tawanqar
+- Tawanqar Highland Commonwealth
+- Teeth
+- Ten
+- Twelve Pillars
+- Ten Sovereigns
+- Ten Thrones
+- Tenet
+- Tenets
+- Tenfold Covenant
+- Tesfane Okoru
+- Testimony
+- Teth
+- Thalos
+- Tharn
+- The Bishop
+- Theobald
+- Theodora
+- Theodric
+- Thessa
+- Thirteenth Vigil (1 Eden + 12 Pillars; Eden is reincarnation of Emperor Melsche, leader)
+- Thornmere
+- Rangers
+- Thousand Mouths
+- Thousandfold Knight
+- Thrennos
+- Shadow Swallow
+- Throne
+- Dusk Throne
+- Throne of Nothing
+- Throne-bearer
+- Throne-bearers
+- Thrones
+- Thursday
+- Tide
+- Tidecall
+- Navy
+- Tidewright
+- Tirra
+- Tisk
+- Titan
+- Titan Accord
+- Titanfall
+- Titans
+- Toll
+- Tolls
+- Tortoise
+- Trail
+- Tsukishiro
+- Tsukishiro Kaede
+- Tuesday
+- Tutor
+- Tuun
+- Twentieth Rule
+- Ubrak
+- Ulrike
+- Umra
+- Unbind
+- Uncle
+- Undercroft
+- Vael
+- Lume
+- Valdis
+- Valerius
+- Valerius Aurenmark
+- Valkyrie
+- Valkyrie of Heaven Gate
+- Valkyries
+- Valmoria
+- Vane
+- Vant
+- Varga
+- Vastlund
+- Vault
+- Vaun
+- Vehra
+- Veil
+- Veil class
+- Veils
+- Verandel
+- Verdict
+- Vesha
+- Vesk
+- Veth
+- Vey
+- Vire
+- Void
+- Void Heir
+- Void Host
+- Void Road
+- Void's Son
+- Vorn
+- Volkhovar
+- Volkhovar Empire
+- Vos
+- Wallbreaker
+- Wallbreakers
+- War Minister
+- Ward-plate
+- Warden
+- Warden of the Deep Ranks
+- Wayfinder's Thread
+- Wayra
+- Weaver
+- Wednesday
+- Weeping Crown
+- Well Wars
+- Wellmother
+- Mage Corps
+- Wellspring
+- Wendell
+- White Swordsman
+- Whitewood
+- Wick
+- Wick Street
+- Wide Water
+- Winter Rotation
+- Witness
+- Wound
+- Wren
+- Wyl
+- Year 5
+- Year 6
+- Ynde
+- Yrre
+- Ysolde
+- Ysolde Lisle
+- Ysterholt
+- Zhar
+- bell market
+- bellwire
+- lowchapel
+- mana
+- mana-lock
+- veinline
+- veinspear
+- veinspears
+- Ferrin
+- Haskel
+- Tanmere
+- Madam
+- October
+- BR (years before the Reckoning)
+- Garrow
+- Tomas
+- Harrod
+- Tobin
+- Hobb
+- Ostrey
+- Carver
+- Cadet
+- Grand Avenue
+- Atrium
+- Tanner
+- Dane
+- Majesty (title)
+- Miss (title)
+- Roof Garden
+- Your Majesty
+
+- Dace — sergeant of the Southern Wall garrison, short and broad, flat voice (ch 31).
+- Hobb — old soldier on the Southern Wall, bad knee, tin cup (ch 31).
+
+## Terms
+
+
+### Glossary (plain words for low-level English readers)
+Plain meaning first. Use the short word on the page; the bracketed name is only for the story.
+
+#### People and ranks
+- Ladder = the school's list of the best students in the year (1 is best).
+- Squad = a team of five students. "Squad Nine" means the 9th squad (designation number), not nine members.
+- Committee = the students who check rules, attendance and curfew.
+- Vice-chair = the second in command of the Committee.
+- Prefect = a student who helps the teachers.
+- Cadet = a student on the Wall.
+- Crown Police = the kingdom's police. It investigates crimes, arrests people and handles treason cases.
+- Assembly = the meeting of nations.
+
+#### Places
+- Wall = the long stone wall that holds the Pale back. The Pale is the dead gray land the Hush has eaten.
+- Undercroft = the stone rooms under the school.
+- Observatory = the old tower with the roof garden.
+- Exchange = the telephone exchange (Bell Lane).
+- Atrium = the glass hall where the Ball is held.
+- Silverfell = the palace of the Argentine family, on a lake two days north of the capital. It is a place, not a family name.
+- Mawgate = the hole under the camp where gray things come from.
+- Cistern = a deep stone tank of water under the Wall.
+
+#### Power words
+- Aura = a knight's will made strong enough to stop a bullet; tiring.
+- Mana = the power in a spell.
+- Tenet = a person's signature power (Witness, Trail, Stitch, Verdict).
+- Door = Eden's shadow door; needs a sharp edge of light and dark.
+- Hushborn = the main name of every creature from the Hush (the dimension under the Void). Its kinds:
+- Husk = a gray, mindless Hushborn that swarms.
+- Stalker = a thin gray Hushborn that lies flat and ambushes.
+- Choir = a swollen Hushborn that takes all sound from a place.
+- Hierarch = a Hushborn general with a human mind.
+- Mawgate = a living tunnel that lets Hushborn come up under a camp (a place, not a creature).
+- Gray dust = what dead Hushborn and a Veil's victims turn into. Never "ash".
+- Ashen Crowns = a human terror group, not monsters.
+- Veil = a Hushborn that drinks a person's shadow and wears their face and voice.
+- Crown = a grafted Ember leader.
+- Ember = a soldier of the Ashen Crowns.
+- Cinder = a new recruit of the Ashen Crowns.
+- Graft = a sliver of gray flesh sewn under the skin.
+- Umra = the black armor Eden wears; silent and shadow-blended.
+- Sevar = the Duke's silver armor.
+- Ward = a spell that guards a place, made of words.
+- Ward-plate = steel plate that stops a ball when aura is raised.
+- Mana-lock = the spell in a gun that fires the ball.
+- Vacuss Door = the Emperor of Void's whole shadow ability (the overall power name), not a single move/jurus name.
+
+#### Attacks and moves
+- [Wing Catch] = lance opens its wings to catch and steer a blade against the shaft.
+- [Shadow Reach] = Exa's point goes into one shadow and comes out of any other.
+- [Tilt Charge] = Exa grown to a jousting lance on Corvine, couched under Eden's arm.
+- [Vault Rain] = Eden opens the Vault and every weapon of its open floors flies at the Hushborn; none touches a human (ch 494).
+- [Shadow Keep] = Eden lets five weapons rest in his friends' shadows after the Long Day; secret (ch 495, used 788).
+- [Rootspear] = Lysette's kept relic: a pale ash spear that roots and holds ground.
+- [Bronze Palm] = Clara's kept relic: a bronze glove that heals at once and reaches one pace past her hand.
+- [Plumb Line] = Valerius's kept relic: a plumb weight whose line no Hushborn can cross.
+- [Spool Hook] = Okoru's kept relic: a hooked pole with wire that hauls what it caught.
+- [Warden Bell] = Ishani's kept relic: a silver hand bell that draws a ward ring of ink three paces wide.
+- [Recall Step] = Lysette steps into a replayed enemy's footprints and comes out in his blind spot.
+- [Dawn Wall] = Rowan's wall of gold light from Sunward.
+- [Long Trail] = Felix's shots follow a fleeing man's path.
+- [Green Cradle] = Clara's roots hold a wounded person.
+- [Writ of Binding] = Valerius names a man, he cannot raise his weapon.
+- [Thread Tie] = Seraphine's red thread ties a man to something.
+- [Dream Ink] = Ishani's drawn lines turn solid.
+- [Thread Line] = Okoru's threads become a cable.
+- [Exa] = black lance that opens tall black wings to protect Eden and folds back into a lance; never a shield.
+- [Inead] = gold sword that shows a Veil's gray body.
+- [Dawnbreak] = Rowan's gold light that burns Husks.
+- [Witness] = Lysette replays the last minutes of a place as ghost-light.
+- [Trail] = Felix sees the path anything has taken.
+- [Stitch] = Okoru binds wounds and limbs with threads.
+- [Injunction] = Valerius's sword drags a line that becomes a wall.
+- [Shadow Swing] = Eden's pivot on the front foot.
+- [Roof Cut] = both wings flat overhead, Inead drawn under them in one cut.
+- [Seam Cut] = Inead follows a seam its light shows.
+- [Gold Bolt] / Golden Lightning = Inead fires a fast gold lightning projectile at a target; after each use it needs a 2-minute charge before reuse.
+- [Switcheroo] = Seraphine swaps her place with a target.
+- [Grask] = a grafted arm swells gray and grabs.
+- [Hrak] = a grafted arm swells gray and grabs (Ilsabet's).
+- [Name Answer] = Gorrath's thirteen voices from thirteen shadows.
+- [Tavu] = Okoru's threads bind a limb.
+- [Osk] = Felix's one silent rifle shot down a path he hears.
+- [Citation] = Lysette fires one short heavy slug at the exact spot a replay showed was hurt.
+- [Rill] = Lysette's two short black guns; washed-out grips, one notch on the left; short range. Two guns, not batons.
+- [Ithe] = Rowan's gold burst from his short sword and shield (label set pending, input/proposals.md P1).
+- [Wyl] = Clara's green line Husks cannot cross.
+- [Mott] = Vesk wearing another man's shadow.
+- [Cold Gust] = lance through a narrow gap in a guard.
+
+#### Tech
+- Veinline = the line of mana under the ground that a train runs on.
+- Vein-steel = the rails that carry the veinline.
+- Bellwire = the long wire that carries alarms and news between towns; operators read it at each end, like a telegraph line, and it rings a bell at the end of the line.
+- Mana press = a machine that prints many papers fast (a 1980s rotary press run by a mana engine).
+- Car = a mana-engine car; it runs a day on one charge.
+- Telephone exchange = the building where calls are routed; dial telephones work in towns, and operators still connect long distance calls.
+
+#### Other
+- Thirteenth Vigil = Eden (leader, reincarnation of Emperor Melsche) + 12 Pillars = 13; secret order that kills Veils; a half-believed legend.
+- Ashen Crowns = a network of heirs of conquered kingdoms.
+- Ball = the school dance (Lantern Ball).
+- Rotation = the winter posting on the Southern Wall.
+- Form 13-B = a form for reporting a Veil or a strange thing.
+- Chill = the cold that comes after wearing Umra.
+- Keepsakes = the memories stored in Liora's armor.
+- Unbind = a person's power waking fully; never spoken of before its chapter.
+
+#### Plain-word glossary (owner order 2026-11-28)
+
+| Word | Plain meaning / use |
+|---|---|
+| group | a team of students, not a weapon; say "Squad Nine, a group of five students (9th squad)" once, then "the group" |
+| a black opening | Eden's "Door": a black gap in a shadow; he taps the dark edge twice to make it |
+| tap | the movement that triggers a power; "knock" is only for a real door |
+| gray dust | what is left when a Veil, Husk or grafted Ember dies |
+| dirt | ordinary dust on a floor |
+| stone dust | powder from broken stone |
+| ash | what is left after a fire; never used for an enemy |
+| black plates | Umra, Eden's black armor |
+| gold sword | Inead, the sword of gold light |
+| black lance | Exa, called up out of Eden's shadow; one tap on its ring opens it into two tall black wings; another tap folds them back (never a case, never a shield) |
+| washed-out wall | Valerius's line made real by his spoken sentence; one short breath each |
+| black wings | [Exa] opened out; two tall pointed leaf-shaped wings that close in front of him, shaft rising behind; Exa is never a shield and never the round shield [Thessa] |
+| gauge | the build-and-spend feeling of a job on top of mana; not a level or a number | 
+| class | the kind of fighter the school writes down; one per person |
+| job | the work a person does now; one to three; names their learned skills |
+| Awakening | the plain word for the Unbind state; each person has one named Awakening |
+| Omen | a small sign of an Awakening before the person understands it |
+| Flicker | one heartbeat where a Tenet's limit slips; no name spoken, no full bells |
+| gray eye | a Veil's eyes go gray for one breath in clean light; ordinary sun and fire do not |
+| clean light | a mana-lamp at full white, a ward-lamp's white light, or Inead's gold light |
+| Hierarch | a general-class Hushborn with a human-level mind and one theme; seven known |
+| Tharn | Hierarch behind the Mawgate nest; felt in ch 34, blocked in ch 50 |
+| the Void | the Emperor's boundary behind Vacuss Door, reached from Eden's shadow; holds Door gear and the Void Knights (bible/systems.md) |
+| the Vault | Sepiroth's Gate vault of holy weapons and Raiments; called by the Gate (bible/systems.md) |
+| the Stillwater | where great-spirit beasts rest between calls; called by a bond memory (bible/systems.md) |
+| Void Knight | a soul (never living) of the Emperor of Void's circle or legions; always in black armor with no face; the armor never comes off (bible/creatures.md) |
+| spirit contract | a promise: a memory given, a sense received, broken by a lie or a hurt done to an innocent; the spirit beast is mechanical and called only when needed |
+| spirit form | a spirit beast's base form, mount, armor layer, or transform (vehicle or weapon); the beast is never human-shaped and has no centaur mode |
+
+#### Capital letters (short rule)
+Named gear, powers, techniques, jobs, classes and moves are always **[Name]** in bold brackets, in narration and in dialogue. Common nouns stay lowercase: knight, job, class, gauge, mana, aura, group. Creature kinds keep capitals: Veil, Husk, Hushborn, Choir, Stalker, Mawgate, Hierarch. "Door" alone is never the power; write "a black opening" or Vacuss Door. Tap is the movement; knock is only a real door or [Name Answer]. Full rules: input/style/capitalization.md.
+
+#### Added 2026-11-29 (arc 1 production)
+- Cinder = a thin, hungry Ember runner. Cinders pass cards and leaflets for the Ashen Crowns.
+- Thornmere = an old place name. A black card with a pressed red flower and the words "Remember Thornmere" is a message from the Ashen side.
+
+#### Added 2026-12-01 (state and mana engineering; owner order 2026-12-01, second)
+- Knight order = a body of sworn knights who answer to the king. Each has its own name (Order of the Throne, Tower, Gull, Thorn, Balance, Deep, Lamp, Griffon, Hearth, Bell, Key, Anvil) and sits inside one state body.
+- State body = a service of the kingdom (Crown Police, Wall Army, and so on) that answers to a Minister. Its name is never the name of the order inside it.
+- Ministry = a branch of the kingdom's daily business, led by a Minister (Defense; Interior and Justice; Health; Finance and Supply; Education; Foreign Affairs; Mana and Public Works). The Household Office is the king's own and is not a ministry.
+- Prime Minister = leader of the cabinet, chosen by merit. Now: Ansel Marrick.
+- Merit Roll = the ranked list of those who passed the Long Examination; ministers and the Prime Minister come from it.
+- Merit Board = nine senior civil servants who can remove a minister by a two-thirds vote.
+- Long Examination = the three-day written civil service examination, open to any adult.
+- Civil List = the money that pays the king's household and the Royal Guard.
+- Writ = a sealed written order of the king; a direct order is the king's order given to one person outside the usual line.
+- Council of Masters = the masters of the knight orders sitting under the king. It is not the cabinet.
+- Ledger engine = a tube-and-relay accounting machine; the most a 1980s mana world has for a computer.
+
+
+STATUS 2026-12-01: reference tables for plain words and first use. input/rules/world-lock.md wins on world, era and names; input/style/style-pack.md wins on style (including the figurative-language rule).
+
+### Consistency settings (names, plain words, power cards)
+
+Owner order, 28 Nov 2026. These are reference tables (plain-word map, first-use cards). Chapters are not edited by this file; input/rules/world-lock.md wins over it.
+
+#### 1. Why this file exists
+
+An early scan of the first draft found the same thing called by two names, and special words used before they are explained. The most serious case: **Squad Nine** was read as a numbered spear instead of a group of five students.
+
+#### 2. Canonical names — use only these
+
+| Thing | Canonical word | Meaning, said plainly at first use | Do not use |
+|---|---|---|---|
+| Student unit | **group** (official name: Squad Nine) | first use only: "Squad Nine, a group of five students"; after that "the group" | numbered spear, "lance" in narration |
+| Other unit | **group** (official name: Squad One) | "the other group" after first use | numbered spear |
+| Job name | **[Black Lancer]** | "a knight with a dark lance" — this is a job, not a group | using it to mean a team |
+| Black knights | **Thirteenth Vigil** | "knights in black armor, nobody knows their names" | "Black Thirteen" except as a rumor, and then explain it |
+| Gray foot soldier | **Husk** | "a dead body moved by gray magic" | Hushborn, Veil |
+| Gray creature (any kind) | **Hushborn** | "a creature from the Hush"; its kinds are Husk, Stalker, Choir, Hierarch and Veil; a grafted person who has fully turned is Hushborn too | using it for one kind only |
+| Face-thief | **Veil** | "a gray creature that drinks a person's shadow and wears his face and voice" | Husk |
+| Silence creature | **Choir** | "a thing under the wall that takes all sound" | choir (lowercase = singers) |
+| Gate under the camp | **Mawgate** | "a gate under the ground" | Maw Gate |
+| Armor plate | **Ward-plate** | "a Zerphinia plate that turns a bullet aside" | ward plate |
+| Gun | **mana-lock rifle** | "a gun with a small spell in a glass tube" | rifle (unless a pistol) |
+| Train | **veinline** | "a train on vein-steel rails" | train line (only after first use) |
+| Round shield | **Thessa** | "a round iron shield that comes back to its holder" | round shield (after first use) |
+| Black lance | **Exa** | "he called the lance up out of his shadow; one tap on its ring opens two tall black wings" | spear, any word for a shield, case or sling for Exa |
+| Gold sword | **Inead** | "a sword made of gold light" | blade (only in dialogue) |
+
+#### 3. People — first use must link given name and surname
+
+- **Eden Wren** — the name everyone uses. True name **Eden Aster Argentine** is a secret until ch 160. Never use "Argentine" in narration before then.
+- **Lysette Hollen** — full name Lysette Maren Hollen, rank four, Committee vice-chair.
+- **Rowan Tallis** — loud, open, light in his hands.
+- **Clara Belmont** — healer with a staff; the green line is **[Wyl]**.
+- **Felix Ashgrove** — quiet, asks "Eaten today?"; middle name **Perrin**, given in ch 13.
+- **Seraphine Aurenmark** — princess, rank six, swaps places with **[Switcheroo]**.
+- **Valerius Aurenmark** — senior duellist, Squad One.
+- **Halvard Strent** — always give the full name at first use in a chapter; afterwards "Strent".
+- **Ysolde Lisle**, **Tesfane Okoru**, **Gorrath**, **Vesk**, **Mirelle**.
+- Household: **Duke Aldous Argentine**, **Bertram Quell** (butler), **Greta Vos** (cook).
+
+#### 4. Things that must not be mixed
+
+- **Handkerchief** — small white cloth with a silver feather. Given in ch 1, washed and folded by ch 26. Eden keeps it.
+- **Scarf** — gray wool, Lysette's; loaned in ch 33, worn all winter. A different object.
+- **Rank eight** — write the number as a word ("rank eight"), never "rank 8" in narration.
+- **Corentin Hollen** — Lysette's brother, executed in PR 110 by the Vigil. She does **not** know who did it until ch 140.
+- **Liora** — Eden's mother, dead before the story. The Tailor sends regards in ch 50; the Valkyrie-and-seal truth comes at 175 and the death truth at 425.
+- **Ashen Crowns**: **Cinder** = new recruit, **Ember** = soldier, **Crown** = grafted leader. Use only these three.
+
+#### 6b. Plain-word map for confusing words
+
+The owner cannot follow sentences that use these words without warning. Use the left column meaning everywhere.
+
+| Word problem | Canonical plain use | Rule |
+|---|---|---|
+| **door** / **Door** | A real door is "door". Eden's power is a **black opening in a shadow**. | In narration, write "a black opening". Keep **[Door]** only on first use, with: "a black opening in the shadow". Never write "door" alone for the power after that. |
+| **knock** | Ordinary knocking on a door = "knock". Eden's trigger = "tap the shadow twice" or "tap the ring once". | Replace magic "knock" with "tap" in narration. Explain once: "He tapped the dark edge twice. A black opening appeared." Keep the word "knock" only if a character says it as the name of the move. |
+| **ash** | Ash = what is left after a fire. | Never use "ash" for a killed Veil, Husk, or Ember. Use "gray dust" for remains. |
+| **dust** | Ordinary dirt on a floor = "dirt". Powder from stone = "stone dust". Remains of gray things = "gray dust". | Never write bare "dust" for remains. Say which dust it is every time. |
+
+#### 6c. Power cards — what the reader must SEE
+
+Rule: write one plain sentence of what the reader can see at first use. After that use the plain phrase, not the label. The label is for the ledger, not for every sentence.
+
+| Power | Plain sentence at first use | Plain phrase after that | Cost, said plainly |
+|---|---|---|---|
+| **[Umra]** (Eden) | "Black plates covered his chest and arms, and the helmet had a narrow slit." | "the black plates" | cold, heavy joints |
+| **[Inead]** (Eden) | "A sword made of gold light stood in his hand." | "the gold sword" | none |
+| **[Exa]** (Eden) | "A black lance rose out of his shadow. He tapped the ring at its end. Two tall black wings opened from the shaft." | "the black lance", "the black wings" | none |
+| **[Door]** (Eden) | "He tapped the dark edge twice and a black opening appeared in the shadow." | "a black opening" | needs a sharp edge of light and dark |
+| **[Wing Catch] / [Shadow Swing] / [Cold Gust]** | Show the hand movement and where the point goes; then name it once. | "the wing folded on the blade", "he turned on his front foot", "the point went through the gap" | none |
+| **[Void Heir]** | "Under his name on the register stood a third line he had never seen." | "the third line" | never said aloud |
+| **[Rill]** (Lysette) | "Two short black guns lay in a flat case at her belt. Each had a washed-out grip, and the left grip had one notch. She took one in each hand and held them low." | "her two guns", "one gun" | short range; slow to draw; one slug per gun |
+| Lysette's **[Citation]** | "A ghost-light replay held over the snow showed where the Veil was hurt. She put one short heavy slug on that exact spot." | "the replay", "one shot" | needs a still place; headache; short range |
+| Valerius's **Verdict / [Injunction]** | "He drew a line on the stone and said one sentence. A washed-out wall stood where the line had been." | "the line", "the washed-out wall" | one short breath per wall |
+| Valerius's **aura** | "The snow flattened near his raised arm and the men beside him stepped back." | "his raised arm" | no numbers; show the effect |
+
+| **class / job / gauge** | "The school wrote him down as a knight. Today he worked as a Black Lancer. His chest tightened as the move filled, then went loose when he spent it." | "his class", "his job", "the tight feeling" | not a level or a number; one reading or one gauge line per chapter |
+| **gray eye** (Veil) | "The lamp was turned to full white. For one breath the woman's eyes were flat gray, then they looked normal again." | "the gray eyes" | only in clean light; sun and fire do not do it |
+| **spirit beast** | "The mechanical panther came up out of the shadow, its plates cold and quiet. He gave it a place he remembered; it gave him a path he could hear." | "the panther", "his spirit beast" | called only when needed; a lie or a hurt to an innocent makes it go quiet |
+| **Awakening / [Unbind]** | "A bell rang once, far away. For one breath the rule around him changed." | "his Awakening" | the Full Awakening needs the middle name spoken aloud; Flicker does not |
+| **black soldiers** (Eden) | "Three dark figures stood up out of the shadow. A white thread showed where a face should be. They made no sound." | "the dark figures", "the black soldiers" | never kill humans |
+
+Never describe a power only by mood words such as "cold", "shadow", "thick air", "frosted over". Show the object, the movement, and the result. The 2026-11-29 additions (Exa's wings, job gauge, gray-eye tell, Awakening ladder, legion command, enemy layers, capitalization) are explained in bible/systems.md and input/style/techniques.md; gear in `bible/equipment.md`; enemies in `bible/creatures.md`; letters and grammar in `input/style/capitalization.md`.
+
+#### 6d. Rule for all future chapters
+
+- One thing = one name.
+- Explain the name at first use in one plain sentence.
+- Check `process/records/state.md`, `bible/timeline.md`, `characters.md`, `input/style/techniques.md` and this file before drafting any chapter.
+- If a new name is needed, add it to this file first, then use it in the chapter.
+
+
+### Name pool and naming rules
+
+Naming rules (prose; tools ignore this section):
+- Verandel: given + hidden middle (keeping name, given by the mother at the first-year rite, soul-bound, used in oaths, Tenet registration and relic loans) + house. Public form: given + house ("Eden Wren"). Eden uses his mother's cover surname Wren (extinct Thornmere house; common among refugees). Nobles may add "of House X". Commoners use a place or trade byname as house. Saying someone's middle name aloud without leave is a grave insult; telling yours is deep trust. A Veil cannot speak its victim's middle name.
+- Brennoch: given + secret hearth-name + clan. Skarnheim: given + patronymic (-sen/-dottir) + hidden rune-name. Aurelis clergy: vow name only.
+- Volkhovar: given + patronymic + family; soul-names registered by the state. Orduhan: given + clan; hidden milk-name.
+- Qianlu: family name first, then given; courtesy name among peers; secret infant name. Akizane: family name first; hidden shadow-name.
+- Saravant: given + father's name + house/region; hidden star-name. Ezharan: given + bin/bint + father + tribe; hidden mother-name.
+- Jayavara: often one name plus honorific; hidden weton-name. Norhaven: given + PUBLIC middle + surname.
+- Conquered duchies (old kingdoms of Thornmere, Lirenne, Kaldmark...): Verandel form, but families quietly keep old-kingdom house names and Ashen Crowns use them as recruitment lists.
+- Mansakar: given + lineage praise-name; hidden whisper-name. Tawanqar: given + community name; hidden first-haircut name.
+
+#### Verandel given names
+Alaric, Bastien, Clement, Dietrich, Emeric, Florian, Gisela, Hedwig, Isolde, Josselin, Konrad, Lothar, Mathilde, Odile, Renaud
+Sabine, Theobald, Ulrike, Vivienne, Wendelin, Yvaine, Rosamund, Leopold, Amaury, Brunhild
+
+#### Verandel houses
+Ardenne, Belmont, Castelreigh, Daubert, Eschenbach, Fauconier, Grimwald, Hartenfels, Lindqvelle, Morvaine, Ostermark, Rochefort
+
+#### Verandel middle names
+Aubin, Celestin, Dorian, Evrard, Fiacre, Gildas, Honorine, Ivette, Lucien, Mireille, Perrin, Solange
+
+#### Brennoch
+Aisling, Bran, Cathal, Deirdre, Eamon, Fionnuala, Gareth, Isolt, Kieran, Llinos, Maelon, Orla, Rhodri, Siobra, Tadhg
+
+#### Brennoch clans
+Ardcarrow, Breckinridge, Dunmallow, Kilbrannan, Morlough, Tavish
+
+#### Skarnheim
+Asgeir, Bodil, Eirik, Freyda, Gunnvald, Halla, Ingvar, Jorun, Ketil, Liv, Orm, Ragna, Sigvor, Thorvi, Ulfar
+
+#### Volkhovar
+Arkady, Bogdana, Dobrynya, Yelisaveta, Gavrila, Irinka, Kazimir, Lyudmila, Miroslav, Nadezhda, Oleg, Radomira, Stanimir, Vasilisa, Zlatan, Ostromir, Snezhana
+
+#### Volkhovar families
+Belozerov, Dragunov, Krasnoyar, Morozhin, Sokolvin, Velikoy
+
+#### Qianlu
+Bai Lianshu, Cao Mingyue, Feng Yaoqi, Gao Wenrui, Han Shuzhen, Lu Qingxuan, Mei Hanxiao, Qin Shaoyun, Shen Ruolan, Tang Yizhou
+Wei Chenrou, Xu Jinhai, Yan Moqing, Zhao Linfeng, Zhou Xiaolan, Pei Yunhe, Ren Zhaoxi
+
+#### Akizane
+Asahina Kurei, Fujikawa Mio, Hanazono Seiji, Ishimura Tokiko, Kagenori Ren, Kurosaki Aoi, Minase Haruto, Nagatsuki Sayo
+Oribe Tetsu, Sakuraba Yuzuha, Shirakawa Genji, Takanashi Rinne, Tsukishiro Kaede, Umemiya Daichi, Yasaka Hotaru, Kirishima Sora
+
+#### Saravant
+Aditya, Bhavani, Chandrika, Devarsh, Ishani, Kavindra, Lakshmira, Madhav, Nandini, Pranav, Rukmini, Shaurya, Tarini, Vikramaditya, Yamini, Ambika, Hemant
+
+#### Ezharan
+Arash, Bahira, Darius, Farzaneh, Hamid, Jalila, Kaveh, Laleh, Nasreen, Omid, Parvaneh, Rostam, Shirin, Yasmeen, Zahir, Mehrdad
+
+#### Jayavara
+Ayu, Bayu, Citra, Dharma, Gendhis, Hanggara, Indah, Jaladri, Kirana, Laksmi, Mahesa, Nawang, Pramudya, Sekar, Wira, Sasmita, Larasati
+
+#### Norhaven
+Abigail Rose, Beau Emmett, Caleb Jonah, Dolores Marie, Elias Grant, Fernanda Lucia, Grady Owen, Harriet June, Isaac Wade, Josefina Paz
+Lucas Reed, Maple Iris, Nathaniel Cole, Rosalia Mae, Wyatt Ellis, Hollis Dean, Marisol Faye
+
+#### Orduhan
+Altan, Batu, Chaghan, Erdene, Khulan, Mongke, Narantsetseg, Ogedai, Saran, Temuge
+
+#### Mansakar
+Abena, Dawit, Fanta, Hiruy, Kanku, Makeda, Nana, Sundi, Tewodros, Yaa
+
+#### Tawanqar
+Amaru, Chaska, Illari, Kusi, Mayta, Nina, Pacha, Sayri, Tupaq, Wayra
+
+#### Aurelis vow names
+Brother Anselm, Sister Clementia, Brother Ignatius, Sister Perpetua, Brother Severus, Sister Theodora, Brother Valerian, Sister Honoria
+
+#### Conquered duchies (old-kingdom names)
+Alderic, Brisa, Corwen, Danae, Edrisse, Falk, Gwenna, Haskel, Ione, Jory, Kestrel, Lorne, Maelis, Neve, Oswin
+
+#### Place names (spare)
+Ashfold, Brindlemere, Crowhallow, Duskwater, Embermoor, Fallowreach, Graywatch, Hollin Ford, Ironvale, Larkspur Gate, Marrowdeep, Saltmere
+
+
+## Retired names
+
+unused (retired names are listed with reasons in input/rules/world-lock.json)
+
+- **Zerphinia**: mana-metal refined from mana-vein ore/crystal deposits; used for weapons/armor/artifacts. Import/export tightly controlled. Knight duty arms/armor must be Zerphinia-forged.
+- ash blight: the disease of Hushborn gray dust and touch; unsealed contact grays the flesh from the edge inward (world-lock 10c).
+
+- Piers Lund — Year 5 student, the third name on the exchange call list; held in the Mawgate cellars (arc 1 ch 50), returns in arc 2 ch 51.
+- Ione Marsh — Year 5 student rescued from the academy boat-store (arc 1 ch 11-12); signs a statement in ch 13.
+- Tomas Vell — Year 5 student rescued with Ione (arc 1 ch 12); Clara heals his burn.
+

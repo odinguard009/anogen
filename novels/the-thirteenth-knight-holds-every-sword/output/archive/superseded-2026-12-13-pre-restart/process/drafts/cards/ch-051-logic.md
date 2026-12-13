@@ -1,0 +1,20 @@
+## Scene 1
+- Purpose: plot | mood
+- Want: Eden wants to get back into the school routine without being noticed.
+- Why now: the school has taken the squad back on the first day after the Wall.
+- Location and time: the school gate, the east-wing office, the dining hall, Mon 8 Feb.
+- Map: the gate and clerk's desk; the east wing stairs; the dining hall with long tables; the notice board by the doors.
+- Camera: Eden's eyes.
+- Present:
+  - Eden at the gate, because he signs in; without: no one checks his return.
+  - the clerk with the list, because he ticks names; without: no record of the squad.
+  - Felix with his arm in a sling, because he is the one who notices the smell; without: no comic note.
+- Props:
+  - list because the clerk ticks each name on it; without: nothing proves who came back.
+  - notice because it carries the cheap contract; without: no hook.
+- Machine: none.
+- Chain: gate tick -> office signature -> dining hall -> Ysolde's report -> Lysette's warning -> the notice.
+- Dialogue: clerk: "Back from the Wall. Go on." Felix: "The school smells of wet wool and bread."
+- Close: Eden eats the hard bread roll and does not fix the list.
+- Terms: the Wall report; the contract.
+- Risk: the reader may not know the squad's history; the gate and the office explain it in one line each.

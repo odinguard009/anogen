@@ -1,0 +1,22 @@
+## Scene 1
+- Purpose: character | mood
+- Want: Eden wants the day to pass as an ordinary school day; Felix wants him to eat pie.
+- Why now: it is Eden's nineteenth birthday, and the Duke's house has sent a parcel.
+- Location and time: the dorm room, the yard, the library steps, the docks; Wed 3 Mar, morning to afternoon.
+- Map: the dorm room with one window; the yard with a crate truck; the library steps and wall; the river road docks with cranes and a barge.
+- Camera: Eden's hands on the box, then the crates on the ramp.
+- Present:
+  - Felix with the pie, because he is the one who remembers; without: no birthday.
+  - the runner with the parcel, because he brings the Duke's house word; without: no socks, no letter.
+  - Seraphine with the paper bird, because she gives gifts; without: no small kindness.
+  - Lysette on the library steps, because she asks the question; without: no test of Eden's answer.
+  - the dock clerk, because he names the shipment; without: no link to Kell.
+- Props:
+  - socks because they are the gift; without: nothing to read.
+  - crates because they carry the gray seam; without: no reason to go quiet.
+- Machine: none.
+- Chain: birthday -> parcel -> pie -> thief -> Seraphine -> Lysette's question -> the docks -> the crates.
+- Dialogue: Lysette: "When you stand in front of people... what do you do?" Eden: "I count exits." Dock clerk: "Lanternhouse stone shipment. All signed and paid."
+- Close: "Not here," Eden says, and turns away from the crates.
+- Terms: the Duke's house; the pie; the stone crates.
+- Risk: the reader may miss why the docks matter; the clerk's line names Lanternhouse.

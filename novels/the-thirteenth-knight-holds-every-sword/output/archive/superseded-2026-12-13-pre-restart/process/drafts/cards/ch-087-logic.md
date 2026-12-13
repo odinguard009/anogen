@@ -1,0 +1,54 @@
+## Scene 1
+- Purpose: start operation, first trucks, ensemble tension
+- Why now: Sat 12 Jun PR 113, immediately after ch86
+- Location and time: west street roof/rope line, morning
+- Present:
+  - Eden because POV/operator of black openings; without: no removals.
+  - Felix because spotter/role conflict; without: no timing/team friction.
+  - fake Vigil agent because brass-card pressure and threat; without: no foe.
+  - truck driver because stuck-truck comedy; without: required comedy missing.
+- Props:
+  - banner shadow because openings happen there; without: no method.
+  - brass card because fake agent identity; without: foe unclear.
+  - truck rope because stuck truck/problem; without: no obstacle.
+- Chain: mid-argument on roof -> first truck at dip, Eden uses banner shadow black opening to take stones -> second/third trucks follow under pressure -> stuck truck driver asks Eden if he is a horse while Eden helps from below edge/cover.
+- Dialogue: Eden/Felix/driver.
+- Close: three trucks emptied, pressure rises.
+- Terms: banner shadow.
+- Risk: keep Eden unseen.
+
+## Scene 2
+- Purpose: empty trucks four-six with two spikes and breather
+- Why now: continuing four-minute spacing
+- Location and time: west street, same morning
+- Present:
+  - Eden because makes openings; without: no payoff.
+  - Felix because counts/ warns; without: no clock.
+  - fake Vigil agent because nearly catches secret and forces escape pressure; without: no tension.
+- Props:
+  - banner shadow because truck four/five/six removals; without: no mechanic.
+  - chalk mark because countdown/spacing; without: clock unclear.
+  - crate because stones removed; without: stakes invisible.
+- Chain: truck four taken in banner shadow -> fake agent almost hears/sees (secret slip) -> breather -> trucks five and six taken as openings snap stones away -> crowd cheers false figure while six trucks emptied.
+- Dialogue: Eden/Felix.
+- Close: six trucks empty.
+- Terms: black opening.
+- Risk: no fire in street.
+
+## Scene 3
+- Purpose: cost/hook
+- Why now: after sixth truck
+- Location and time: west street edge/alley mouth
+- Present:
+  - Eden because escapes; without: no close.
+  - Felix because escape partner; without: no ensemble.
+  - fake Vigil agent because reaches for light; without: no hook.
+- Props:
+  - brass card because fake agent blamed Vigil; without: no blame marker.
+  - lamp because agent reaches for light; without: hook missing.
+  - banner shadow because escape route; without: no exit.
+- Chain: fake agents claim Vigil did it -> Eden's small lie caught by wrong person? -> fake agent reaches for lamp/light at stones/truck -> Eden and Felix escape under pressure.
+- Dialogue: Eden/Felix/fake agent.
+- Close: threat hook.
+- Terms: Vigil.
+- Risk: keep hook clear.

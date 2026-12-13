@@ -1,0 +1,34 @@
+## Scene 1
+- Purpose: continue apothecary hook, reveal Hush flesh/moving vein
+- Why now: immediate after ch90
+- Location and time: apothecary lane room, Sat 12 Jun late afternoon
+- Present:
+  - Eden because POV; without: no continuity.
+  - Felix because witness/comedy; without: no bet/mismatch.
+  - physician because cuts arm and refuses to write; without: no reveal.
+- Props:
+  - knife because physician cuts; without: action missing.
+  - dead Ember terrorist's arm because graft/hush flesh reveal; without: plot missing.
+  - lamp because reveals moving vein; without: technical twist missing.
+- Chain: open mid-bet -> quiet cut -> vein moves under lamp/heat (technical twist) -> physician refuses to write what he sees.
+- Dialogue: Eden/Felix/physician.
+- Close: refusal.
+- Terms: Hush.
+- Risk: no lore dump.
+
+## Scene 2
+- Purpose: Vesk brings ledger/document, hook reversal
+- Why now: after apothecary
+- Location and time: alley near apothecary / school route
+- Present:
+  - Eden because receives fact; without: no payoff.
+  - Felix because present; without: no witness.
+  - Vesk because brings document; without: comedy/hook missing.
+- Props:
+  - document because warm from baker's oven and names money; without: comedy/hook missing.
+  - dead Ember terrorist's arm because payoff fact remains; without: no unboxed fact.
+- Chain: Eden keeps fact beside other unboxed facts -> Vesk appears with document warm from baker's oven (mismatched expectations) -> Volkhovar money named in Ysolde's ledger -> reversal of fortune.
+- Dialogue: Vesk/Eden/Felix.
+- Close: reveal/hook.
+- Terms: Volkhovar.
+- Risk: do not overexplain ledger.

@@ -1,0 +1,51 @@
+## Scene 1
+- Purpose: establish two-days-before mood and deliver Rowan comedy + ambush interruption
+- Why now: Wed 9 Jun PR 113, two days before Founders' Day
+- Location and time: Hallowcrest laundry yard / lane to lower gate, morning
+- Present:
+  - Eden because POV carrying route burden; without: no emotional throughline.
+  - Rowan because comedy beat (over-ironed uniform cannot sit down); without: outline comedy missing.
+  - two Kell men because ambush/outmatched pressure; without: no interruption/conflict.
+- Props:
+  - over-ironed uniform because comedy and Rowan stiffness; without: beat missing.
+  - route map because Eden guards it during ambush; without: stakes unclear.
+  - broom because Eden uses it in ambush; without: no concrete defense.
+- Chain: Eden crosses laundry yard with route map -> meets Rowan in over-ironed uniform (literal reply) -> journey to gate interrupted by two Kell men ambush -> Eden fights clear with broom and runs.
+- Dialogue: Eden/Rowan/Kell man.
+- Close: Eden escapes but shaken.
+- Terms: Founders' Day.
+- Risk: keep restrained grief, not melodrama.
+
+## Scene 2
+- Purpose: Ysolde gives blank form and no advice
+- Why now: after escape
+- Location and time: Ysolde's back room, midday
+- Present:
+  - Eden because seeks answer; without: no payoff.
+  - Ysolde because gives blank form/no advice; without: outline beat missing.
+- Props:
+  - blank form because choice/record pressure; without: missing required object.
+  - route map because Eden brings proof/problem; without: no context.
+  - teacup because quiet beat; without: scene too bare.
+- Chain: Eden arrives shaken with route map -> Ysolde gives blank form and no advice -> Eden wants answer about what to become/do -> gets none.
+- Dialogue: Eden/Ysolde.
+- Close: blank form in Eden's hand.
+- Terms: blank form.
+- Risk: no advice from Ysolde.
+
+## Scene 3
+- Purpose: Lysette returns scarf without a word; payoff + hook reversal
+- Why now: evening
+- Location and time: chapel step / street, dusk
+- Present:
+  - Eden because emotional payoff; without: no scene.
+  - Lysette because returns scarf; without: romance beat missing.
+- Props:
+  - scarf because returned without word; without: E3 missing.
+  - blank form because Eden still carries unanswered burden; without: no continuity.
+  - notice board paper because parade timing reversal; without: hook missing.
+- Chain: Eden waits with blank form -> Lysette returns scarf without a word and leaves -> question on step still no answer -> notice reveals parade is in three days/reversal (timing/power shift).
+- Dialogue: minimal (Lysette none).
+- Close: scarf in hand, fortune reversed.
+- Terms: scarf.
+- Risk: keep Lysette wordless.

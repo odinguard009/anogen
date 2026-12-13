@@ -16,7 +16,7 @@ from common import STORY, read
 WD = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
 MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 MI = {m: i + 1 for i, m in enumerate(MON)}
-PRYEAR = {pr: 2026 + pr - 112 for pr in range(112, 126)}  # PR 115 = 2029 ... PR 125 = 2039 (bible/timeline.md)
+PRYEAR = {pr: 2026 + pr - 112 for pr in range(112, 129)}  # PR 115 = 2029 ... PR 128 = 2042 (bible/timeline.md; story ends PR 128, rebuild 2026-12-13)
 TOKEN = re.compile(r"(?:(Mon|Tue|Wed|Thu|Fri|Sat|Sun) )?(\d{1,2})(?: (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec))?")
 LINE = re.compile(r"^(Ch (\d+) \| date: )([^|]+?)(\s*\|.*)$")
 

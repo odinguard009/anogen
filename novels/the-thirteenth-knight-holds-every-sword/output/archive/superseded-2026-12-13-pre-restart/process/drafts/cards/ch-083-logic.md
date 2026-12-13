@@ -1,0 +1,54 @@
+## Scene 1
+- Purpose: map parade route and show pass/false-bottom check
+- Why now: Tue 8 Jun PR 113, two days before sweep fallout deepens
+- Location and time: Founders' Day parade route, morning
+- Present:
+  - Eden because POV mapping banner shadows and route; without: no plan.
+  - Felix because hears last truck from bridge and comic support; without: no truck cue.
+  - baker because comedy beat (free roll eaten before bronze horse); without: outline comedy missing.
+- Props:
+  - route map because Eden marks banner shadows that can hold a door; without: no mapping payoff.
+  - roll because comedy prop; without: beat missing.
+  - bronze horse because location anchor for comedy; without: beat unclear.
+- Chain: direct question/order opens -> Eden/Felix walk route counting trucks/banners -> baker gives Eden free roll, he eats before bronze horse -> Felix hears last truck from bridge.
+- Dialogue: Eden/Felix/baker.
+- Close: move to inspection point.
+- Terms: Founders' Day.
+- Risk: keep calm tone with fear under control.
+
+## Scene 2
+- Purpose: reveal genuine passes and false-bottom blind spot
+- Why now: trucks passing inspection
+- Location and time: route checkpoint by bridge, midday
+- Present:
+  - Eden because observes and maps; without: no discovery.
+  - Felix because listens/reports; without: no bridge cue.
+  - inspector because performs bracket check; without: no mechanic shown.
+  - guard hound because creature conflict/pursuit trigger; without: precheck unmet.
+- Props:
+  - route pass because genuine Lanternhouse/Kell pass; without: no payoff.
+  - crate because false bottom passes weight/blind check; without: no reveal.
+  - banner shadow because Eden maps door options; without: no payoff.
+- Chain: inspector checks paper load against pass but never weighs crates -> false bottom passes -> Eden maps banner shadows -> guard hound catches scent and pursuit starts.
+- Dialogue: inspector/Eden/Felix.
+- Close: escape/pursuit into side streets.
+- Terms: route pass.
+- Risk: show mechanic clearly.
+
+## Scene 3
+- Purpose: escape and end on drop hook
+- Why now: after hound pursuit
+- Location and time: side street / tavern back room, evening
+- Present:
+  - Eden because escapes and hears hook; without: no POV.
+  - Felix because helps escape; without: no support.
+  - Kell because says he wants one more; without: hook missing.
+- Props:
+  - route map because mapped shadows saved; without: loss of progress.
+  - banner sketch because door plan; without: no evidence of work.
+  - dinner door because overhear point; without: no hook delivery.
+- Chain: Eden/Felix evade guard hound through route alleys (hunt/pursuit) -> fear held in check -> they reach tavern back room -> overhear Kell at dinner say he wants one more -> Eden shows action with no explanation (marks map/vanishes plan).
+- Dialogue: Eden/Felix/Kell (overheard).
+- Close: hook action, no explanation.
+- Terms: Kell.
+- Risk: action shown, no explanation.

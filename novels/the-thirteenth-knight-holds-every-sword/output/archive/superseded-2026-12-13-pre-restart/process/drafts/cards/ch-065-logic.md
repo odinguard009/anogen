@@ -1,0 +1,22 @@
+## Scene 1
+- Purpose: plot | threat
+- Want: Eden wants the burned hand treated and the cracked stone quiet before the crowd makes a culprit of the Vigil.
+- Why now: the arena has a volatile stone and a junior boy is burned; the crowd is naming the Thirteenth.
+- Location and time: the arena yard, north stands, Thu 18 Mar, late morning.
+- Map: the paving slabs with the black stone; the basin and cloth on the stones; the steps; the barrels.
+- Camera: Eden's palm above the crack.
+- Present:
+  - Eden at the stone, because he can close the crack; without: no fix.
+  - Clara with the basin, because she treats the burn; without: no care.
+  - Rowan with the bread bag, because he stands as a wall; without: no crowd block.
+  - Felix at the edge, because he shouts; without: the comic thread.
+  - the burned boy, because he holds the card; without: the Kell link.
+- Props:
+  - the stone because it cracks; without: no danger.
+  - the card because it has Kell's seal; without: no thread to Kell.
+- Machine: none.
+- Chain: crowd -> stone -> burn -> Eden's palm -> the crack closes -> the crowd names the Thirteenth -> the card falls -> the questions -> Kell's link.
+- Dialogue: Clara: "Do not lie." Eden: "If Kell gave him that card, then this was not an accident."
+- Close: Clara: "Then keep it. And don't be alone when he comes looking for it."
+- Terms: the stone, the card, the seam, the east gate.
+- Risk: the reader may not see the Kell link; the seal and the question make it plain.

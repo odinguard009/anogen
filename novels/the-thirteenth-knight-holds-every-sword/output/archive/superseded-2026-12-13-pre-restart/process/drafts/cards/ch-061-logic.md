@@ -1,0 +1,22 @@
+## Scene 1
+- Purpose: plot | threat
+- Want: Eden wants to win the first round without being seen to move.
+- Why now: the notice names Eden against an upper-year challenger, and Kell is in the gallery.
+- Location and time: the junior ring under the east windows, Sat 13 Mar, nine o'clock.
+- Map: the wooden ring with the rope and marks; the north flag pole with the red banner and the brass lamp; the crowd beyond the rope; the gallery rail.
+- Camera: Eden's eyes, then the shadow of the banner on the boards.
+- Present:
+  - Eden in the ring, because he fights; without: no round.
+  - the challenger, because he is the test; without: no clash.
+  - the judge with his whistle, because he rules the calls; without: no point.
+  - Lysette at the table, because she keeps the form; without: no record.
+  - Kell on the gallery rail, because he watches; without: no threat.
+- Props:
+  - the red banner because its shadow moves Eden's foot; without: no slip into luck.
+  - the form because it records the point; without: nothing official.
+- Machine: none.
+- Chain: notice -> Lysette's questions -> the ring -> the three calls -> the flag shadow -> the touch -> Kell's notebook.
+- Dialogue: Lysette: "Because saying no would have been louder." Judge: "Luck. Point stands."
+- Close: Kell closes the notebook; Lysette writes the time.
+- Terms: the junior ring, the judge's calls, the flag shadow, the gallery.
+- Risk: the reader may not see the shadow trick; the flag's move is shown twice.

@@ -6,7 +6,7 @@ Use these cues ONCE, at the character's first mention in the novel (N13, owner o
 ## Main cast (school/party)
 1. **Eden Aster Argentine / Eden Wren** (18, M) — Hair: dark black-brown, short-medium, slightly messy. Eyes: gold (Argentine mark; keep unobvious until reveal plan). Face: calm, sharp-jawed, unreadable. Build: tall, looks slim in coat but compact/muscular under clothes; old scars on torso/arms. Posture: upright, economical. Distinct: school coat buttoned, gloves; one glove off only when angry.
 2. **Lysette Maren Hollen** (18, F) — Hair: long silver hair to mid-back, loose, thin braid across crown from left temple to back, loose strand at forehead. Eyes: deep blue-violet, shadowed lower lids. Face: very pale/washed-out skin, small mouth, serious watchful expression. Build: slim, medium-tall, light frame. Posture: upright, controlled. Distinct: small gold hoop in left ear; dark academy coat with white collar; notebook/clipboard.
-3. **Rowan Tallis** (18, M) — Hair: messy light-brown. Eyes: warm brown. Face: sun-browned, open grin. Build: tall, broad-shouldered, strong arms. Posture: open, bouncy. Distinct: worn school coat used like field gear; short sword and shield.
+3. **Rowan Tallis** (18, M) — Hair: messy light-brown. Eyes: warm brown. Face: sun-browned, open grin. Build: tall, broad-shouldered, strong arms. Posture: open, bouncy. Distinct: worn school coat used like field gear; long spear and broad shield (owner order 2026-12-13).
 4. **Clara Belmont** (18, F) — Hair: dark-brown, low braid. Eyes: soft hazel-brown. Face: warm brown skin, round soft features. Build: small, slight, careful hands. Posture: slight forward lean when listening. Distinct: healer satchel/staff.
 5. **Felix Ashgrove** (18, M) — Hair: dark messy, falling over brow. Eyes: gray-green, quick. Face: fair, narrow, dry expression. Build: lean, narrow-shouldered. Posture: alert, slightly hunched when thinking. Distinct: rifle case/marksman kit.
 6. **Crown Prince Valerius Aurenmark** (18, M) — Hair: pale-gold, neat. Eyes: blue. Face: sharp jaw, controlled. Build: tall, athletic. Posture: rigid/formal. Distinct: polished uniform, greatsword bearing.
@@ -51,7 +51,7 @@ Use these cues ONCE, at the character's first mention in the novel (N13, owner o
 
 ## Academy / city recurring
 37. **Academy assessor (city office)** (adult, M) — Hair: gray at temples. Eyes: sharp gray. Face: thin, ink-stained fingers. Build: thin. Posture: precise. Distinct: clean office coat, record book.
-38. **Dock clerk (lamp-house district)** (adult, M) — Hair: combed flat. Eyes: dull brown. Face: pale, tired. Build: narrow. Posture: desk-hunched. Distinct: ink fingers, sleeves too short (Veil disguise in ch56).
+38. **Dock clerk (lamp-house district)** (adult, M) — Hair: combed flat. Eyes: dull brown. Face: pale, tired. Build: narrow. Posture: desk-hunched. Distinct: ink fingers, sleeves too short (Veil disguise in arc 2).
 39. **Lanternhouse show clerk** (adult, F) — Hair: brown, pinned. Eyes: sales-bright. Face: fixed smile. Build: medium. Posture: polished. Distinct: white coat.
 40. **Dock worker (grafted)** (adult, M) — Hair: dark under cap. Eyes: wary. Face: wind-worn. Build: thick. Posture: labor-stooped. Distinct: metal graft lines under wrist skin.
 41. **Gate/yard captain (Harrow-era guard)** (adult, M) — Hair: gray stubble. Eyes: hard. Face: scarred. Build: broad. Posture: soldier. Distinct: guard cloak/whistle.

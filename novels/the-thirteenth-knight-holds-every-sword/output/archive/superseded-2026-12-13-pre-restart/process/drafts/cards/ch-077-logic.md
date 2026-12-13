@@ -1,0 +1,54 @@
+## Scene 1
+- Purpose: open in action during dull drills; set ticking clock and comic beat
+- Why now: Fri 30 Apr PR 113, quiet term week
+- Location and time: Hallowcrest drill yard, morning
+- Present:
+  - Eden because POV carrying worry/irritation; without: no anchor.
+  - Felix because starts singing comedy beat; without: no group song attempt.
+  - Rowan because only one who joins song and receives sleeve later setup; without: no comic payoff.
+  - Seraphine because practicing Mischief hat swap; without: no conflict engine.
+- Props:
+  - practice pad because dull useful drills in progress; without: no action setting.
+  - hat because Mischief swap target; without: no swap.
+  - yard clock because ticking clock to inspection; without: no time pressure.
+- Chain: drills already in progress -> Felix tries to get group to sing, only Rowan joins -> Seraphine starts hat swap practice as bell ticks toward inspection.
+- Dialogue: group/Felix/Rowan/Seraphine/Eden.
+- Close: inspection nearing, swap attempt live.
+- Terms: Mischief.
+- Risk: keep comic light.
+
+## Scene 2
+- Purpose: two-person dialogue duel; losing fight with costly exit
+- Why now: before instructor returns
+- Location and time: yard edge/store shed, same morning
+- Present:
+  - Eden because tries to stop risky swap; without: no duel.
+  - Seraphine because defends/practices swap; without: no opposing force.
+- Props:
+  - hat because swap works twice in a row; without: no payoff.
+  - inspection roster because ticking clock/consequence; without: no stakes.
+  - strap because Eden's costly exit/injury snag; without: no cost.
+- Chain: Eden confronts Seraphine in quick duel of words -> Seraphine swaps hats twice in row -> instructor returns; Eden takes blame/loses argument and makes costly exit carrying gear.
+- Dialogue: Eden/Seraphine.
+- Close: Eden loses, pays cost, thinks of hall with many doors.
+- Terms: Silver Lists.
+- Risk: keep Seraphine sharp not cruel.
+
+## Scene 3
+- Purpose: romance beat and physical-cost hook
+- Why now: after drills, Sat 8 May cellar errand
+- Location and time: school corridor/cellar, late day
+- Present:
+  - Eden because POV and receives late physical cost; without: no hook.
+  - Clara because returns mended sleeve to Rowan; without: no romance beat.
+  - Rowan because gets mended sleeve back; without: no payoff.
+  - Felix because witness/comic callback; without: no tone bridge.
+- Props:
+  - sleeve because Rowan-Clara R1 beat; without: no romance payoff.
+  - crate because errand reason; without: no cellar scene.
+  - crack because threat hook; without: no hook.
+- Chain: Rowan gets mended sleeve from Clara -> group sent to cellar for stores -> stone in school cellar cracks -> Eden catches crate and feels late physical cost in shoulder/hand.
+- Dialogue: Rowan/Clara/Felix/Eden.
+- Close: stone cracked, Eden hurt late.
+- Terms: cellar.
+- Risk: physical cost arrives late, not during main conflict.

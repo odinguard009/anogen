@@ -1,0 +1,46 @@
+# Story brief (LOCKED - owner order 2026-11-27)
+Kind: ORDER | Owns: the owner's original request and size limits, in the owner's words | Not here: new ideas -> inbox.md; settings -> modules.json
+# All settings locked. No rule may be waived without owner approval.
+# WORLD LOCK (owner order 2026-12-01): input/rules/world-lock.md wins over every other story file. Elysmar is not Earth; tech 1980s plus mana engineering; plain Earth names for institutions; chapter titles 1-3 words without The/A/An and never repeated.
+
+## Genre and tone
+- Fantasy world that may imitate and modify ideas from existing works (owner order 2026-11-25).
+- Korean web-novel / Japanese light-novel feel. Language of the story: English.
+- Audience: minimum age 15. Most readers are not native English speakers, including readers with few English resources. Use common words only; see input/style/audience.md and profile.md.
+- Never boring: twists planted early, moments that touch the reader, scenes that are tense and fast.
+
+## Protagonist
+- Eden Aster Argentine (public Eden Wren), Year 5 student / Ladder 8 / Thirteenth Vigil (1 Eden + 12 Pillars; Eden is Emperor Melsche reincarnation/leader). Entered Hallowcrest in Year 1 like other students; knew Felix since Year 1. Lysette only truly noticed him when they shared a class in Year 5.
+- Look: dark black-brown hair, gold eyes (Argentine mark), tall/slim-looking in clothes but compact, muscular, full of old scars. Plain school coat, cuffs buttoned, one glove off only when angry.
+- Close third person, past tense (owner order 2026-11-26; narrator may add one short plain remark, style-pack.md): the camera follows Eden from outside. He is flat: he feels little and late, so the narration shows actions, objects and others' reactions, never his feelings. Fights are shown like a tactician's plan.
+- Nonchalant on the surface, secretly caring, cool, realistic, honest, principled. Uses opened Pillars/Void knights on missions for scouting/clearing obstacles (commander style). Abroad known as Black Reaper / Golden Sword.
+- A chapter from another character's view (Lysette, Valerius, the Duke, Ysolde) about once every 8-10 chapters; they may feel more than Eden does.
+
+## Romance and comedy
+- Pure slow-burn romance. Yearning early, climax later. Complications allowed.
+- No harem. Light comedy that never undercuts key emotional or tense scenes.
+
+## Hard content limits (never break)
+- No sexual content of any kind. No ecchi. No harem.
+
+## World-building rules
+- No info-dump: max 3 consecutive sentences of pure exposition.
+- Max 1-2 new world concepts per chapter. Reveal through action and conflict.
+
+## Battles
+- Unbind uses a chant + name invocation, has a character-specific base time limit, no permanent price, and grows stronger with training/use (bankai-like growth).
+- Detailed, exciting, varied. Different tactic, terrain and stake each time.
+- Eden commands shadow soldiers and gives them clear orders; see bible/systems.md 15b. No human is killed by them.
+- Lysette fights with TWO SHORT GUNS, not batons (owner order 2026-11-29). **[Rill]** places a heavy slug where Witness showed the spot; the gun never decides the fight. Clara carries **[Mora]** staff and **[Renn]** sidearm pistol from the start. Seraphine uses **[Liss]**, a compact rotary-barrel mana-lock SMG (minigun-like).
+- Exa is a lance that opens two tall black wings (curved, pointed, leaf-shaped plates that close in front of him as one pointed oval, the owner's picture) to protect Eden and folds back; Eden uses no shield (owner order 2026-12-02). [Shadow Reach]: Exa's point driven into a shadow comes out of any other shadow, no limit and no weakness. Mounted on Corvine, Exa grows to a jousting lance ([Tilt Charge]). Inead's [Gold Bolt]: five minutes of charging, then gold lightning; no other limit; Eden uses it often. [Roof Cut] is the plain name for the old Lintel.
+- Epic set pieces (owner order 2026-12-02): the story should carry many epic scenes, such as Eden leading the Void legions; the choice of scenes is left to the assistant. Every arc has at least one set piece (owner order 2026-12-02): arc 1 the Mawgate Night (ch 48), arc 2 the Banner Night (89), arc 3 the Eleven Minutes (148), arc 4 the Gold Line (192), arc 5 the First Legion Rises (248), arc 6 the Gray Shepherd (290), arc 7 the King's Refusal (345), arc 8 the Reef Falls (388), arc 9 the Sky of Racks (412), arc 18 the Farewell Feast (824). In arcs 1-4 Eden stays hidden, so the scale comes from the crowd, the clock and the dark and not from his open power. Planned so far: the Long Day (489-495), the Wing Wall 435, the Lake Charge 532, the Black Dawn 549, the Night of Seven Doors 578, the Lamp March 594, the Shield Field 643, the Review of the Nine Legions 749, the Last Charge 783 (input/outline arcs 10-17 and bible/systems.md, Commander set pieces). Every future expansion of arcs 10-18 keeps them and adds more where the arc is quiet.
+- The Long Day (owner order 2026-12-02; placed by the assistant in arc 11, ch 489-495): all Hushborn attack at once; the friends and allies hold the line and no main character dies; Eden duels one Hierarch (Tharn) and wins; when the line is hopeless he rides in on Corvine and opens the Vault ([Vault Rain]); one sentence sends the field to the planted weapons; afterwards every weapon returns to the Vault except five that rest in his friends' shadows ([Shadow Keep], his choice, secret until ch 788). Details: bible/systems.md 15n, bible/equipment.md, outline/reveals.md.
+- Eden is overpowered by design and responsible with it (owner order 2026-12-02): no mechanical limits on his weapons, abilities, soldiers or Gate; he knows his own limits and keeps them by choice (the Emperor's law, the Veil-rescue rule, silence, no kill without confirmation, rank eight). Tension comes from his choices and their price to others, never from running out of power. Kept on purpose: the Chill, Raiment Tolls, the Vault floors' price, no permanent Unbind price (chant + character-specific limit + normal fatigue only).
+- Other fighters' weapons and abilities must match Eden's level of detail: each main fighter has a visible weapon detail and a named ability with a debut chapter (bible/kits.md is the home; owner approved 2026-12-02). Gear: input/bible/equipment.md; enemies: input/bible/creatures.md; letters and grammar: input/style/capitalization.md.
+
+## Premise, protagonist and world (settled)
+- Origin myth (canon 2026-12-06): Aiwa/Origin Goddess fled another universe from Origin Hushborn, merged with Elysmar, birthed guardian gods/life; first war wounded south pole; guardian souls later seeded humanity and reincarnate when Hushborn return. Reveal gradually, no info dump.
+- All 12 Pillars and Eden's generals must be opened/out before chapter 600 (Oreth ch563, Idrun ch588).
+- Premise / seed idea: Owner's idea, developed in input/bible/premise.md and input/outline/series.md (invaded 3x-Earth world, Hallowcrest academy, secret Thirteenth Vigil).
+- Protagonist name and background: Eden Aster Argentine, 18, public name Eden Wren (mother's cover surname); Year 5 rooftop sleeper, always rank 7-9; hidden Argentine heir; sole member of the Thirteenth Vigil; half-Valkyrie kept alive by the Emperor of Void's essence; holds Vacuss Door and Sepiroth Gate.
+- Core world hook: Elysmar, a planet that is NOT Earth, with land and sea shaped like Earth's, but three times larger; the Hush has eaten 30% from the south pole; the Iron King's summoning of the Emperor of Void still shapes politics; 13 nations fight over the last Crown Wells; the Ashen Crowns wage terror; Veils wear human faces.

@@ -3,12 +3,12 @@ Kind: FACT | Owns: registry of names and terms: spelling, one-line meaning, home
 
 
 ## Names
-- Ione Marsh — Year 5 student, rescued from the academy boat-store (ch 11-12); signs a statement in ch 13.
-- Tomas Vell — Year 5 student, rescued with Ione (ch 12); Clara heals his burn.
-- Jory — young cadet at the Wall camp (answers roll call in ch 42; frostbitten hands healed by Clara in ch 43).
-- Piers Lund — Year 5 student, the third taken; see the Piers Lund entry below (ch 41-50).
-- Halewick — a rail junction on the line north of the camp (ch 41).
-- The Bathtub — Felix's nickname for the black-water cistern under the Wall (ch 34); the name sticks.
+- Ione Marsh — Year 5 student, rescued from the academy boat-store (arc 1); signs a statement in arc 1.
+- Tomas Vell — Year 5 student, rescued with Ione (arc 1); Clara heals his burn.
+- Jory — young cadet at the Wall camp (answers roll call in arc 1; frostbitten hands healed by Clara in arc 1).
+- Piers Lund — Year 5 student, the third taken; see the Piers Lund entry below (arc 1).
+- Halewick — a rail junction on the line north of the camp (arc 1).
+- The Bathtub — Felix's nickname for the black-water cistern under the Wall (arc 1); the name sticks.
 - Dorran
 - Ardell
 - Tennick
@@ -21,13 +21,13 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 
 - Abdication
 - Admiral
-- Brenner | chapters 60-62 | upper-year challenger (appearance.md 26)
-- Bren | chapter 77 | a teacher who wears a tall gray hat in the comic beat
+- Brenner | arc 2 | upper-year challenger (appearance.md 26)
+- Bren | arc 2 | a teacher who wears a tall gray hat in the comic beat
 - Dorn | chapters 31-45 | Sergeant Dorn, heavy gray-bearded wall sergeant, twenty years on the wall
-- Halvek | chapter 66 | match judge (pair with Mern), gray wig, black coat
-- Marta | chapter 19 | cooking club president
-- Mern | chapter 66 | match judge (pair with Halvek), gray wig, black coat
-- Pellan | chapters 60-62 | Year Six spear student (appearance.md 27)
+- Halvek | arc 2 | match judge (pair with Mern), gray wig, black coat
+- Marta | arc 1 | cooking club president
+- Mern | arc 2 | match judge (pair with Halvek), gray wig, black coat
+- Pellan | arc 2 | Year Six spear student (appearance.md 27)
 - Voss | chapters 6-8 | Master Voss, a teacher officially dead a year; his signature turns up fresh (not Greta Vos)
 - Aethra
 - Agnete
@@ -317,6 +317,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Inspector Rochefort
 - Iri
 - Iron Faction
+- Civic Peace Circle
 - Iron King
 - Ishani
 - Isolde
@@ -612,7 +613,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Sunday
 - Sunward
 - Sunward Gilt
-- Sunward Guard
+- Sunward Guard (retired name for Aurelis's armed wardens; now Sanctuary Wardens, because [Sunward] is Rowan's shield)
 - Switcheroo
 - Tailor
 - Tallis
@@ -780,8 +781,18 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Roof Garden
 - Your Majesty
 
-- Dace — sergeant of the Southern Wall garrison, short and broad, flat voice (ch 31).
-- Hobb — old soldier on the Southern Wall, bad knee, tin cup (ch 31).
+- Dace — sergeant of the Southern Wall garrison, short and broad, flat voice (arc 1).
+- Hobb — old soldier on the Southern Wall, bad knee, tin cup (arc 1).
+- Corby — a lower-city thug who survives the Tallow Row Veil (arc 1 ch 1); later a witness.
+- Nessa Brannick — night operator at the Solmarch telephone exchange; taken by a Veil; her staff card is evidence (arc 1).
+- Pella Dunmore — a Year 4 girl called out by a Veil (arc 1 ch 3); lost.
+- Arlo Fenn — junior switchboard boy at the exchange (arc 1 ch 6).
+- Bram — contract groundskeeper at the Wall camp, called Old Bram; a Veil (arc 1 ch 31-40).
+- Tolan Cask — an Ember of the Ashen cell in the lower city (arc 1 ch 22).
+- Veyr Krov — Marshal of Volkhovar, World Warden Index #8 (owner order 2026-12-13); Master of the Iron Bell (PROPOSED).
+- Sanctuary Wardens — Aurelis's small armed wardens (owner order 2026-12-13; replaces the retired name Sunward Guard).
+- Eight Banners — Volkhovar's eight imperial knight orders (ADOPTED; the eight names are PROPOSED, bible/groups.md).
+- Aster line — Liora's dispersed maternal line; its specialists are the Keepers (bible/characters.md).
 
 ## Terms
 
@@ -838,8 +849,8 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 - [Wing Catch] = lance opens its wings to catch and steer a blade against the shaft.
 - [Shadow Reach] = Exa's point goes into one shadow and comes out of any other.
 - [Tilt Charge] = Exa grown to a jousting lance on Corvine, couched under Eden's arm.
-- [Vault Rain] = Eden opens the Vault and every weapon of its open floors flies at the Hushborn; none touches a human (ch 494).
-- [Shadow Keep] = Eden lets five weapons rest in his friends' shadows after the Long Day; secret (ch 495, used 788).
+- [Vault Rain] = Eden opens the Vault and every weapon of its open floors flies at the Hushborn; none touches a human (arcs 12-14).
+- [Shadow Keep] = Eden lets five weapons rest in his friends' shadows after the Long Day; secret (arcs 12-14, used 788).
 - [Rootspear] = Lysette's kept relic: a pale ash spear that roots and holds ground.
 - [Bronze Palm] = Clara's kept relic: a bronze glove that heals at once and reaches one pace past her hand.
 - [Plumb Line] = Valerius's kept relic: a plumb weight whose line no Hushborn can cross.
@@ -872,7 +883,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 - [Osk] = Felix's one silent rifle shot down a path he hears.
 - [Citation] = Lysette fires one short heavy slug at the exact spot a replay showed was hurt.
 - [Rill] = Lysette's two short black guns; washed-out grips, one notch on the left; short range. Two guns, not batons.
-- [Ithe] = Rowan's gold burst from his short sword and shield (label set pending, input/proposals.md P1).
+- [Ithe] = Rowan's gold burst from his long spear's band and his shield's sun (owner order 2026-12-13: the long spear replaces the short sword).
 - [Wyl] = Clara's green line Husks cannot cross.
 - [Mott] = Vesk wearing another man's shadow.
 - [Cold Gust] = lance through a narrow gap in a guard.
@@ -920,7 +931,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 | gray eye | a Veil's eyes go gray for one breath in clean light; ordinary sun and fire do not |
 | clean light | a mana-lamp at full white, a ward-lamp's white light, or Inead's gold light |
 | Hierarch | a general-class Hushborn with a human-level mind and one theme; seven known |
-| Tharn | Hierarch behind the Mawgate nest; felt in ch 34, blocked in ch 50 |
+| Tharn | Hierarch behind the Mawgate nest; felt in arc 1, blocked in arc 1 |
 | the Void | the Emperor's boundary behind Vacuss Door, reached from Eden's shadow; holds Door gear and the Void Knights (bible/systems.md) |
 | the Vault | Sepiroth's Gate vault of holy weapons and Raiments; called by the Gate (bible/systems.md) |
 | the Stillwater | where great-spirit beasts rest between calls; called by a bond memory (bible/systems.md) |
@@ -950,6 +961,21 @@ Named gear, powers, techniques, jobs, classes and moves are always **[Name]** in
 
 
 STATUS 2026-12-01: reference tables for plain words and first use. input/rules/world-lock.md wins on world, era and names; input/style/style-pack.md wins on style (including the figurative-language rule).
+
+#### Rebuild v5 terms (owner order 2026-12-13; home files in brackets)
+- Vault Card = a hand-sized Zerphinia-wire card that holds an address and a contract for an item kept in a vault house; not a box, not a copier, not proof of ownership (systems.md).
+- vault house = a Registry House strongroom in rock beside a vein node, where card items really sit (systems.md).
+- Registry House = a licensed office that makes, registers and repairs Vault Cards (systems.md).
+- seal word = the word a card holder says to call an item (systems.md).
+- Missing Custody = the status of a missing owner's card items: kept safe, nobody may claim them (systems.md).
+- Field Custodian = the officer who may open a unit's cache in an emergency, with a second officer and a written reason (systems.md).
+- World Warden Index = the public list of verified high-risk service, "the Top Hundred"; not a power level (systems.md).
+- Vein Recoil = the snap-back when linked mana sources are released above their safe limit (systems.md).
+- [Keeper's Mantle] = Umra after Eden's Unbind; [Keeper's Lattice] = its guard lines (systems.md 15j).
+- [Vault Conduit] = Inead's interface fully opened at Evrin; calls only relics Eden has met and that accept him (systems.md 15g).
+- Sunwall Spear Guard = Rowan's shield-and-spear drill (kits.md).
+- [Lane Thrust] = Rowan's spear thrust through the gap between two shields (kits.md).
+- Keepers = specialists of the Aster line for old legacy contracts (characters.md).
 
 ### Consistency settings (names, plain words, power cards)
 
@@ -981,11 +1007,11 @@ An early scan of the first draft found the same thing called by two names, and s
 
 #### 3. People — first use must link given name and surname
 
-- **Eden Wren** — the name everyone uses. True name **Eden Aster Argentine** is a secret until ch 160. Never use "Argentine" in narration before then.
+- **Eden Wren** — the name everyone uses. True name **Eden Aster Argentine** is a secret until arc 3. Never use "Argentine" in narration before then.
 - **Lysette Hollen** — full name Lysette Maren Hollen, rank four, Committee vice-chair.
 - **Rowan Tallis** — loud, open, light in his hands.
 - **Clara Belmont** — healer with a staff; the green line is **[Wyl]**.
-- **Felix Ashgrove** — quiet, asks "Eaten today?"; middle name **Perrin**, given in ch 13.
+- **Felix Ashgrove** — quiet, asks "Eaten today?"; middle name **Perrin**, given to Eden as trust in arc 1 ch 28.
 - **Seraphine Aurenmark** — princess, rank six, swaps places with **[Switcheroo]**.
 - **Valerius Aurenmark** — senior duellist, Squad One.
 - **Halvard Strent** — always give the full name at first use in a chapter; afterwards "Strent".
@@ -994,11 +1020,11 @@ An early scan of the first draft found the same thing called by two names, and s
 
 #### 4. Things that must not be mixed
 
-- **Handkerchief** — small white cloth with a silver feather. Given in ch 1, washed and folded by ch 26. Eden keeps it.
-- **Scarf** — gray wool, Lysette's; loaned in ch 33, worn all winter. A different object.
+- **Handkerchief** — small white cloth with a silver feather. Given in arc 1, washed and folded by arc 1. Eden keeps it.
+- **Scarf** — gray wool, Lysette's; loaned in arc 1, worn all winter. A different object.
 - **Rank eight** — write the number as a word ("rank eight"), never "rank 8" in narration.
-- **Corentin Hollen** — Lysette's brother, executed in PR 110 by the Vigil. She does **not** know who did it until ch 140.
-- **Liora** — Eden's mother, dead before the story. The Tailor sends regards in ch 50; the Valkyrie-and-seal truth comes at 175 and the death truth at 425.
+- **Corentin Hollen** — Lysette's brother, executed in PR 110 by the Vigil. She does **not** know who did it until arc 3.
+- **Liora** — Eden's mother, dead before the story. The Tailor sends regards in arc 1; the Valkyrie-and-seal truth comes at 175 and the death truth at 425.
 - **Ashen Crowns**: **Cinder** = new recruit, **Ember** = soldier, **Crown** = grafted leader. Use only these three.
 
 #### 6b. Plain-word map for confusing words
@@ -1129,7 +1155,7 @@ unused (retired names are listed with reasons in input/rules/world-lock.json)
 - **Zerphinia**: mana-metal refined from mana-vein ore/crystal deposits; used for weapons/armor/artifacts. Import/export tightly controlled. Knight duty arms/armor must be Zerphinia-forged.
 - ash blight: the disease of Hushborn gray dust and touch; unsealed contact grays the flesh from the edge inward (world-lock 10c).
 
-- Piers Lund — Year 5 student, the third name on the exchange call list; held in the Mawgate cellars (arc 1 ch 50), returns in arc 2 ch 51.
-- Ione Marsh — Year 5 student rescued from the academy boat-store (arc 1 ch 11-12); signs a statement in ch 13.
-- Tomas Vell — Year 5 student rescued with Ione (arc 1 ch 12); Clara heals his burn.
+- Piers Lund — Year 5 student, the third name on the exchange call list; held in the Mawgate cellars (arc 1), returns in arc 2.
+- Ione Marsh — Year 5 student rescued from the academy boat-store (arc 1); signs a statement in arc 1.
+- Tomas Vell — Year 5 student rescued with Ione (arc 1); Clara heals his burn.
 

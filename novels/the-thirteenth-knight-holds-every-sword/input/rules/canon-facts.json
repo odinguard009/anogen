@@ -4,18 +4,18 @@
   "facts": [
     {
       "file": "input/bible/characters.md",
-      "what": "Seraphine refused by Eden at ch 142",
-      "pattern": "refused kindly \\(142"
+      "what": "Seraphine refused by Eden in arc 3",
+      "pattern": "refused kindly \\(arc 3"
     },
     {
       "file": "input/bible/relationships.md",
-      "what": "Valerius-Ishani first meeting at ch 131",
-      "pattern": "meet \\(131"
+      "what": "Valerius-Ishani first meeting in arc 3",
+      "pattern": "meet \\(arc 3\\)"
     },
     {
       "file": "input/bible/relationships.md",
-      "what": "Eden-Lysette rupture at ch 141",
-      "pattern": "rupture \\(141"
+      "what": "Eden-Lysette rupture in arc 3, when she learns he is the Thirteenth",
+      "pattern": "rupture when she learns he is the Thirteenth"
     },
     {
       "file": "input/bible/timeline.md",
@@ -84,7 +84,7 @@
     },
     {
       "file": "input/outline/arc-1.md",
-      "what": "the Ball is Sat 12 Dec (ch 24 row)",
+      "what": "the Ball is Sat 12 Dec (arc 1 ch 24 row)",
       "pattern": "Ch 24 \\| date: Sat 12 Dec"
     },
     {
@@ -101,6 +101,51 @@
       "file": "input/bible/glossary.md",
       "what": "Vacuss Door is the Emperor of Void's overall shadow ability name, not a single move",
       "pattern": "Vacuss Door = the Emperor of Void's whole shadow ability"
+    },
+    {
+      "file": "input/novel.md",
+      "what": "no fixed chapter total (owner order 2026-12-13)",
+      "pattern": "There is no fixed chapter total"
+    },
+    {
+      "file": "input/bible/kits.md",
+      "what": "Rowan's long spear [Oris] (owner order 2026-12-13)",
+      "pattern": "\\*\\*\\[Oris\\]\\*\\*: a long spear"
+    },
+    {
+      "file": "input/bible/kits.md",
+      "what": "Rowan's broad shield [Sunward]",
+      "pattern": "\\*\\*\\[Sunward\\]\\*\\*: a broad shield"
+    },
+    {
+      "file": "input/bible/systems.md",
+      "what": "World Warden Index anchors #1 Dragomira, #3 Aldous, #7 Black Reaper, #8 Veyr Krov",
+      "pattern": "#1 Empress Dragomira of Volkhovar; #3 Duke Aldous Argentine of Verandel; #7 the Black Reaper"
+    },
+    {
+      "file": "input/bible/systems.md",
+      "what": "Vault Card is an address and contract, not a container",
+      "pattern": "A \\*\\*Vault Card\\*\\* is an authenticated address and contract"
+    },
+    {
+      "file": "input/bible/characters.md",
+      "what": "the Aster line is dispersed, not extinct",
+      "pattern": "dispersed, not extinct"
+    },
+    {
+      "file": "input/bible/relationships.md",
+      "what": "the rooftop is Eden and Lysette's first meeting",
+      "pattern": "It is a first meeting, not a reunion"
+    },
+    {
+      "file": "input/outline/arc-1.md",
+      "what": "Chapter 1 opens in the back alley with a Veil (owner order 2026-12-13)",
+      "pattern": "Hampir saja aku merayakan pesta makan malam"
+    },
+    {
+      "file": "input/bible/systems.md",
+      "what": "Vein Recoil explains why there is no mana bomb",
+      "pattern": "\\*\\*Vein Recoil\\.\\*\\*"
     }
   ],
   "retired": [

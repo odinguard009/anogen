@@ -1,0 +1,22 @@
+## Scene 1
+- Purpose: plot | plan
+- Want: Eden wants to see the warehouse lamps and blind corners before anyone moves a stone.
+- Why now: the Vigil hold starts after the procession, and the police are also preparing.
+- Location and time: the library table, then the street by the warehouse at night; Tue 30 Mar to Sat 3 Apr.
+- Map: the lunch-menu plan with lamp crosses; the service lane; the rain barrel; the north lamps; the pallets; the upper window.
+- Camera: Eden's eyes on the plan, then the lane at night.
+- Present:
+  - Eden at the table, because he draws the edges; without: no plan.
+  - Felix at the table, because he draws the cat; without: the comic line.
+  - Ysolde on the stool, because she checks the lines; without: no mother's notes.
+  - the lantern men, because they walk the lane; without: the sign of the police.
+- Props:
+  - the pencil because Felix draws the plan; without: no map.
+  - the lunch menu because it is the plan paper; without: no sheet to read.
+  - the rain barrel because it is the blind corner; without: no hiding place.
+- Machine: none.
+- Chain: plan -> stones cannot be fired at -> light and dark edges -> lamps and blind corners -> the street at night -> the curtain moves.
+- Dialogue: Eden: "If we run, we become the story." Felix: "Do we run?"
+- Close: Eden: "No. If we run, we become the story."
+- Terms: the plan, the lamps, the rain barrel, the service lane, the police.
+- Risk: the reader may miss why the stones cannot be shot; Eden says it plainly at the table.

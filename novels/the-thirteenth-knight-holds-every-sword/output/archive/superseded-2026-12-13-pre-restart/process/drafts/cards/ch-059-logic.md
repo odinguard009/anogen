@@ -1,0 +1,23 @@
+## Scene 1
+- Purpose: plot | threat
+- Want: Eden wants the count of the stone crates and the route they take to the north store.
+- Why now: the Lanternhouse crates are moving at night and the Hush smell is on them.
+- Location and time: the dock road and quay, the route board, the warehouse back; Thu 4 Mar, morning to dusk.
+- Map: a half-mile dock road between warehouses and the river; the quay with planks and a barge; the route board by the office; the trestle behind the office.
+- Camera: Eden's eyes; then the crate's lower corner.
+- Present:
+  - Eden with the count, because he counts men and crates; without: no count and no route.
+  - Felix with the chalk board and the Trail, because he hears the false bottom; without: no proof of the box.
+  - Vesk, who smells the Hush, because he can tell it from the stones; without: no sign of the Hush.
+  - the foreman, because he owns the stones; without: no one to send them away.
+  - Mirelle at the corner, because she warns them; without: the last line of threat.
+- Props:
+  - route board because Eden reads it aloud; without: no route.
+  - bottles because they hold the proof; without: no proof the stones are bad.
+  - the entry list because it names Masked Wren; without: no link to the tournament.
+- Machine: the crowbar on the crate lid.
+- Chain: count -> Hush smell -> the crate lands wrong -> Felix listens -> the false bottom -> bottles -> foreman -> Mirelle.
+- Dialogue: Felix: "It sounds wrong. Like a box inside a box." Vesk: "Hush smell is stronger here."
+- Close: the entry list names "Masked Wren".
+- Terms: the Trail; the Hush; the false bottom; the entry list.
+- Risk: the reader may not know Trail; Felix explains it in one line.

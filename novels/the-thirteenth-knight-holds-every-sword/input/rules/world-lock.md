@@ -99,8 +99,8 @@ The old fantasy name (left) is retired. Use the plain name (right). The reader s
 - One to three words. Never start with "The", "A" or "An". Never repeat a title. Pick a word or phrase that names the chapter (an object, a person, a place, a fact). A title must be safe to print (no real person, no real brand).
 - Enforced by `tools/world_check.py` for every chapter (ERROR). The new draft starts at chapter 1; the old chapters 1-250 are archived and not used.
 
-## 8. Restart [owner order 2026-12-01]
-- Old chapters 1-250 are archived (`archive/superseded-2026-12-01/`) and are not canon text. The new draft starts at chapter 1 under this lock, so no rename pass is needed. HOLD stays on until the owner orders writing.
+## 8. Restart [owner orders 2026-12-01 and 2026-12-13]
+- All earlier prose (old chapters 1-250, the 2026-12-07 restart, and ch 1-96 of the reader-first rewrite) is archived under `output/archive/` and is not canon text. The rebuild of 2026-12-13 (section 24) is the base for chapter 1. Writing starts only on the owner's writing order.
 
 ## 9. Plain word first, label second [owner order 2026-12-01]
 Narration uses the plain word everyone knows. A story label is only a NAME, said once with the plain word beside it, never a replacement. Example: "Four Embers. Two with knives." must read "Four terrorists. Two with knives."
@@ -116,7 +116,7 @@ Narration uses the plain word everyone knows. A story label is only a NAME, said
 | the dead gray land | the Pale (explain once: the dead gray land) | |
 | secret report form | secret report | Form 13-B |
 | a student team | group | Squad Nine |
-`tools/world_check.py` (key `plain_first` in world-lock.json) reports a chapter that uses a label more often than its plain word (ERROR from ch 251). Add a row here AND in the json whenever a new label appears; the glossary stays in step.
+`tools/world_check.py` (key `plain_first` in world-lock.json) reports a chapter that uses a label more often than its plain word (ERROR). Add a row here AND in the json whenever a new label appears; the glossary stays in step.
 The leak table for Eden's identity is in `process/records/knowledge.md` (read it with this file).
 
 ## 10. Security and combat clarity [owner direction 2026-12-06]
@@ -135,24 +135,9 @@ The leak table for Eden's identity is in `process/records/knowledge.md` (read it
 - **Inead / Golden Lightning [owner direction 2026-12-06]:** Eden can fire a lightning projectile from **[Inead]** called **Golden Lightning**. It is a fast ranged shot aimed at a target; after each use it needs a **2-minute charge** before it can be used again. This ability should appear often in suitable fights (not every scene, but regularly when ranged pressure fits).
 
 ## 13. Twelve Pillars (Void commanders) [canon roster; owner direction 2026-12-06: make list explicit]
-The twelve Void commanders are called **Pillars** (plain word in narration: shadow knights/commanders). Opened Pillars serve Eden. Eden is reincarnation of Emperor Melsche and leader of Thirteenth Vigil (1 Eden + 12 Pillars = 13). The 12 Pillars obey Eden/Emperor.
+The twelve Void commanders are called **Pillars** (plain word in narration: shadow knights/commanders). Opened Pillars serve Eden. Eden is reincarnation of Emperor Melsche and leader of Thirteenth Vigil (1 Eden + 12 Pillars = 13). The 12 Pillars obey Eden/Emperor. Roster, subordinates and planned opening arcs: `bible/kits.md`, Pillar table (the one home). Open at the start: X Vesk, IX Gorrath, VIII Mirelle (5,000 subordinates). All twelve open before the final campaign (arc 15).
 
-| No. | Name | Plain role | Open/status | Subordinates (canon proposal) |
-|---|---|---|---|---|
-| X | **Vesk, the Lantern-Eyed** | scout/infiltrator, shadow disguise | opened (start) | 1,200 Lantern Watch scouts |
-| IX | **Gorrath, the Bastion** | warden/bulwark | opened (start) | 3,000 bastion guards |
-| VIII | **Mirelle, the Quiet Blade** | duelist/silent blade | opened (start) | 800 silent blades |
-| VII | **Hald, the Last Archer** | ranger/marksman | opens ch 80 | 1,000 marksmen |
-| VI | **Sefa, Cartographer of Doors** | pathfinder/doorwright | opens ch 240 | 900 road wardens |
-| V | **Lysandre, the Mender** | mender/chill-healer | opens ch 300 | 600 Chill menders |
-| IV | **Kaedros, the Siegebreaker** | breaker | opens ch 350 | 2,500 breakers |
-| III | **Ombrevar, Warden of the Deep Ranks** | commander/general | opens ch 380 | 4,000 deep-rank troops |
-| II | **Oriane, the Herald** | commander/herald | opens ch 410 | 1,500 herald companies |
-| I | **Nihl, the First** | Eden's mirror/void knight | rival ch 390, joins after test ch 515 | 3,000 First Companies |
-| XI | **Oreth, the Gatewarden** | gatewarden | opens ch 563 | 1,200 gate wardens |
-| XII | **Idrun, the Bell-keeper / Last Ending** | bell/last ending | opens ch 588 (arc 13); Last Ending at 760 | 2,700 bell/last-ending troops |
-
-Rules: Pillars are Void shadow commanders, not humans. They may command lesser Void knights. Eden often uses opened Pillars/knights for scouting, blocking routes, securing exits, and clearing obstacles even when he does not fight in a group (Solo Leveling commander style), but show their presence/action clearly and do not let them solve scenes off-page. Vesk is Pillar X (not a human student).
+Rules: Pillars are Void shadow commanders, not humans. They may command lesser Void knights. Eden uses opened Pillars and knights for scouting, blocking routes, securing exits and clearing obstacles, but show their presence and action clearly and do not let them solve scenes off-page. Vesk is Pillar X (not a human student). Before the Arc 1 reader reveal, a Pillar on the page is never tied to Eden (section 24b).
 
 ## 14. Tech consistency (1980 + mana, no mixed-anachronism) [owner direction 2026-12-06]
 - Baseline is 1980 Earth equivalent plus mana engineering. Guns/rifles/pistols/cannons/radios/telephones/cars/trucks/trains exist.
@@ -235,41 +220,25 @@ Purpose: every breach in the story must name its vector, the normal check it pas
 3. Lower-city raids need a warrant. A warrant needs proof a judge accepts; Ashen safehouses are often in dye-works and tenements where sympathisers hide the entrances. This is why the Vigil moves first in the lower city (Ysolde's order: the Vigil finds proof, then the Crown Police raid).
 4. The Solmarch exchange and telephone lines are watched by the Crown Police. A Veil inside the exchange (ch 3) can read the call list; this is the one leak the Crown Register did not catch.
 
-### 21d. Breach table: arc 1 (each row: vector, normal check, what failed, tightening after)
-| ch | breach | vector | normal check | what failed | tightening after |
-|---|---|---|---|---|---|
-| 7 | Ember card in the lunch line | a canteen hand (supplier's man) | staff vetting at hire | hire through a supplier was not vetted again | supplier struck off; canteen staff vetted yearly (21b.2) |
-| 8 | Ashen courier in the lantern store | a stationery clerk with a lanyard of Ash | staff vetting at hire | the clerk was hired through a supplier not re-vetted | lantern store register checked by the Committee; supplier vetting yearly (21b.2) |
-| 11 | Ember in a staff coat watches Rowan | a supplier's coat, copied badge | day badge at the gate | badge was copied from the supplier's list | badge check against the supplier list each morning |
-| 13 | two Year 5 students held in the boat-store | a copied Royal Guard stamp and a brass lock fitted wrong for the door | boathouse door check (stamp against the Crown Register) | the stamp was copied; the lock was not the school's | Committee attendance warrant; lock replaced; copied stamp filed under 13-B (21b.4 records only) |
-| 15 | the third student's lantern goes south in a Crown Police truck | a copied Crown Police seal on a route pass | route pass check against the Crown Register (21c) | the seal was copied from an old pass | seal traced in ch 17; route pass voided |
-| 15, 18 | Embers in the lower city, Rowan followed | the lower city | Crown Police patrol | no warrant without proof | Vigil proof first, then raid (21c.3) |
-| 19 | a struck-off supplier's sack reaches the kitchen | a supplier struck off in ch 7 still stamps sacks | kitchen count, in force from Ysolde's order after the call-list leak (21b.5) | the sack was forged; the count caught it | the count weighs each sack; struck-off stamps are checked yearly |
-| 22 | ice-house cell with the shaft plan | Ember cell in a lower-city ice house | warrant | no proof on the page yet | Vigil finds the plan in ch 22; Crown Police raid after |
-| 24 | service shaft up from the drain | the drain seal reopened on Strent's routine second signature and a forged relief order for the shaft constable | drain seal two-signature rule (21b.3); shaft constable order checked by stamp (21b.5) | the order's stamp was copied; the second signature was routine | the shaft is held by a constable in the crowd; seal re-checked after the Ball |
-| 25 | atrium siege, Ilsabet Rorke | a grafted Crown of Kaldmark and grafted Embers inside the Ball | Royal Guard posts on every atrium door (21b.5) | the posts were pulled to the kitchen fire by the forged order | posts restored; the Ball goes on under a double guard |
-| 24-25 | Ashen seize the atrium at the Ball | a second kitchen fire set by a canteen hand hired before the search rule (the first bomb was ch 19); a forged relief order, stamped from a copied Crown Register form, pulls the shaft constable away; the drain seal is reopened on Strent's signature (vice-head for the school head) and a forged sergeant's | gate invitation list, bag search, Royal Guard posts, the shaft constable | the forged order passed the stamp check because the copy was a true form; the drain seal's second signature was forged | forms are numbered and checked by the Crown Register's book, not by stamp only; shaft post manned by a sergeant from then on |
-| 28 | a gray-coat passenger follows the Argentine heir on the veinline north | a Ball guest card with a Year 5 name crossed out (the ch 18 leak) | household escort | Eden stood the escort down to keep his secret; the Committee copy listed the route | Eden loses the follower at Halewick; route changed; escort restored; Duke's order (log) |
-| 36 | Veil in the Wall garrison | a face the garrison trusts | sergeant's face | native Veil mechanism (21a) | Vigil takes it; garrison checks supplies not faces |
-| 40-41 | groundskeeper's boots missing; tunnel mouth found | the Veil holds the Supply Corps store at the Wall camp (a contract groundskeeper keeps it) | Wall Army store check | the store was kept by the Veil's man | store moved under the camp commander's seal; soldiers from another unit issue the watch oil and seal hoods; the Wall is Wall Army ground (Order of the Tower), not Crown Police ground |
-| 45-48 | Mawgate opens under the camp | a Veil's death is the lock | watch on the mouth (41) | watch was the Veil's own groundskeeper | Vigil takes the Veil; watch changed to soldiers from another unit |
+### 21d. Breach tables (one per arc)
+Each arc file holds its own breach table (vector, normal check, what failed, tightening after) for every security failure it uses: `outline/arc-1.md`, section "Breach table". The old arc 1 table is archived with the old outline (owner order 2026-12-13). A breach must use a vector the normal check could plausibly miss, and the tightening must stay in force in later chapters.
 
 ### 21e. Name rule
 The world-lock name is **Felix Ashgrove** (characters.md and the chapters). "Felix Ashgrove" in section 10 was a typo and is corrected.
 
 ### 21f. Investigation after the Ball (plot fix, 2026-12-08)
 - The Crown Police inquiry (opened after the Ball; ch 27) finds the copied sergeant's signature and the copied Crown Register stamp. It does not find the reopening's true author on the page.
-- The drain seal's second signature is Strent's own routine maintenance order, signed for the school head as the rules allow (21b.3). The inquiry treats it as clerical. Strent stays in post; his exposure is at ch 185 (P-A1, the owner's choice).
+- The drain seal's second signature is Strent's own routine maintenance order, signed for the school head as the rules allow (21b.3). The inquiry treats it as clerical. Strent stays in post; his exposure is in arc 3 (P-A1).
 - Who learns what: Ysolde learns the seal and the copy in ch 40 (the inquiry reaches her desk). Eden does not learn it on the page before 40. Felix, Lysette and the school staff do not learn it (S1 and N3).
 - Route tightened after the Ball: forms are checked against the Crown Register's book, not by stamp only; the shaft post is manned by a sergeant.
 
 ### 21g. Parades, banners and large crowds (plot fix, 2026-12-08)
 - A state event route (Founders' Day) is closed to traffic. Every vehicle needs a route pass signed by the Crown Police and checked at each bracket against the Crown Register's book (21b/21c). Banner brackets are guarded by Crown Police and sworn constables on foot.
-- A pass forged from a copied stamp gets a truck through the first check only. The bracket check compares the load manifest with the pass; a load of stones with a false bottom is the thing it misses, which is why the police lost the trucks (ch 83-88) rather than the route.
-- The Vigil has no public role at a parade. The public blames the Thirteenth Vigil because the crowd sees only light and a falling banner; the police report names the Thirteenth because it is the story the police can tell (ch 90, ch 93).
+- A pass forged from a copied stamp gets a truck through the first check only. The bracket check compares the load manifest with the pass; a load of stones with a false bottom is the thing it misses, which is why the police lose the trucks (arc 2) rather than the route.
+- The Vigil has no public role at a parade. The public blames the Thirteenth Vigil because the crowd sees only light and a falling banner; the police report names the Thirteenth because it is the story the police can tell (arc 2).
 
 ### 21h. Emergency powers (scope and date, plot fix, 2026-12-08)
-- Signed by the king on 17 June PR 113 (ch 94), after the Founders' Day parade (ch 83-90) and the police report that names the Thirteenth Vigil.
+- Signed by the king on 17 June PR 113 (arc 2), after the Founders' Day parade and the police report that names the Thirteenth Vigil.
 - Scope: for ninety days, Crown Police may hold and question any person named in a sealed Form 13-B without a warrant, and may search a site where a Veil or graft is reported. Ordinary citizens keep their warrant rights. The power does not apply to Hallowcrest's own students or staff without a Committee notice.
 - The emergency powers override 21c.3 only inside that scope and only for ninety days.
 
@@ -294,3 +263,71 @@ The world-lock name is **Felix Ashgrove** (characters.md and the chapters). "Fel
 - Every scene has one job; every person is present for a stated reason; the positions of people and objects are clear before an important action; every object (mana orb, wire, seal, lamp, weapon) belongs where it is by canon or by the place's function and is used for an action; every line of dialogue has an intent; every technical event is a chain (trigger, mechanism, failure or success, visible result, consequence); every changed state is closed; a new system word is explained by action and result at first use.
 - Rules 40-42 (owner order 2026-12-09, after the mana-orb case in ch 3): a reason to be in a place is not a function. Every person, creature, object and named term must change the chain, a choice, a clue, a cost or a relationship beat, or it is cut; whatever gets its own sentence must act or be a marked plant; a patch never adds a decoration. The card carries `without:` on every Present and Props line.
 - The full rule list is engine/writing-standard.md section I; the card and the Beat Justification Test are in process/records/scene-logic-checklist.md. The gate runs tools/scene_logic_check.py.
+
+## 24. Canon Status Register (owner order 2026-12-13: rebuild v5 integration; this section is the ONE register)
+Every critical rule has one home; other files point to it. PROPOSED and OPEN items wait in `input/proposals.md` section R; continuity issues are in `process/records/plot-audit.md`, section "Continuity register 2026-12-13".
+
+Status words:
+LOCKED = owner order or stable canon. ADOPTED = working rule of the rebuild (owner may change). PROPOSED = an option, never written as history. OPEN = needs a decision before the chapter that uses it. RETIRED = kept only in `output/archive/`.
+
+To promote PROPOSED to ADOPTED, record why the story needs it, where it is first shown, who knows it, what proves it and what depends on it.
+
+### 24a. Story frame
+| Subject | Status | Home | Rule |
+|---|---|---|---|
+| Chapter count | LOCKED | novel.md N8 | No fixed total. The old 600-1000, 620 and 835 plans are not targets. Chapters are added or cut only for cause and pacing. |
+| Arc map | ADOPTED | outline/series.md | Sixteen arcs. The number of arcs is OPEN; an arc may be split or merged when its causal chain needs it. |
+| Old 18-arc plan, arc-2 to arc-18 outlines | RETIRED | output/archive/superseded-2026-12-13-pre-restart/ | Reference only. A useful old event returns only through a new arc beat. |
+| Old prose ch 1-96 | RETIRED | the same archive's migration map | Not canon text. Usable scenes are listed in the migration map. |
+| Eden's age | LOCKED start, ADOPTED end | bible/timeline.md | 18 at the start (born 3 March PR 94); the story ends about PR 128, age about 34 (30-35 allowed). |
+| Visible time | ADOPTED | bible/timeline.md | No unexplained jump over four months. A jump of one to four months needs a dateline and one concrete change. |
+| Ending and Nexus | LOCKED | outline/series.md, arc 16 | Elysmar's conflict is fully resolved first. Then one quiet sign of another world. No portal, no new enemy, no cliffhanger. "Nexus" is a working label only (OPEN). |
+
+### 24b. Chapter 1 and the Black Thirteen secret
+| Subject | Status | Home | Rule |
+|---|---|---|---|
+| Chapter 1 opening | LOCKED | outline/arc-1.md, Chapter 1 card | Back alley, the girl is a Veil (the owner's line "Hampir saja aku merayakan pesta makan malam" in English), a black lance turns her claw, a concrete clue, then the rooftop. |
+| First meeting of Eden and Lysette | LOCKED | outline/arc-1.md ch 1 | The rooftop and the handkerchief are their first meeting, not a reunion. They shared a school for four years without meeting (relationships.md). |
+| Reader secret: the hooded stranger is Eden | ADOPTED (owner confirm) | novel.md N6; outline/arc-1.md | Hidden from the reader until the Arc 1 reader-reveal chapter; rules in N6. Clues fair, never unique. |
+| Name of the stranger | LOCKED | bible/groups.md | Folk names only: "the Black Thirteen" or "the Thirteenth". Abroad and on the Warden Index: "Black Reaper" (also "Golden Sword"). Do not add "Black Knight" as a name. |
+| Eden's school job | ADOPTED (owner confirm) | bible/kits.md | Declared: Lancer, issued academy lance. True reading hidden. [Exa], [Umra], [Inead] never seen in public before the reveal plan. |
+
+### 24c. People and relationships
+| Subject | Status | Home | Rule |
+|---|---|---|---|
+| Eden and Lysette | LOCKED order, ADOPTED placement | relationships.md | Slow and earned: confession arc 12, engagement arc 13, wedding after the war (arc 16). Lysette keeps her own work and aims. |
+| Lysette's first love for Rowan | LOCKED | relationships.md | Real, then outgrown; Rowan stays kind; no long triangle. |
+| Rowan and Clara | LOCKED | bible/relationships.md | Their bond grows on its own track. Clara challenges Rowan; she is not only protected. |
+| Friends' growth | LOCKED | outline/series.md (character tracks), bible/kits.md | Each friend has goals, choices, wins and failures that are not about Eden. |
+| Commissioner of the Crown Police | LOCKED | bible/groups.md | Beatrix Hollen, Lysette's mother. "Elara Hollen" in archived prose is RETIRED. |
+| Seraphine's kidnapping | LOCKED | bible/timeline.md | PR 106, age 12, Volkhovar's Frost Hand, the Argentine hunting lodge; Eden saves her. The "age fifteen, Saltmoor, Ashen cell" note is RETIRED. |
+| Middle and Awakening names | ADOPTED | glossary.md; systems.md 14 | The middle name is the hidden keeping name (Eden: Aster; Lysette: Maren); the Awakening name (Evrin, Auda...) is a separate word. |
+| The word Aster | ADOPTED | characters.md (Liora) | Eden's keeping name, the armor [Aster] and the Aster line share it; say "the Aster line" for the family. |
+
+### 24d. Powers and equipment
+| Subject | Status | Home | Rule |
+|---|---|---|---|
+| Limits on Eden | LOCKED (owner order 2026-12-13) | bible/systems.md 15k | Every ability has prerequisite, cost, range, counter, failure and aftermath. The 2026-12-02 "no limit" rule is RETIRED; restraint by choice stays. |
+| Unbind | LOCKED | systems.md 14; kits.md table | The one awakening system. First use placed by arc and trigger; chapters 201-350 RETIRED. |
+| Umra | LOCKED (Liora's work), ADOPTED (detail) | systems.md 15j | Void frame plus Liora's lattice; at his Unbind it becomes [Keeper's Mantle] / [Keeper's Lattice]; protects, never makes him unhurt. |
+| Inead and the Gate | LOCKED (Liora's work, limited), ADOPTED (mechanic) | systems.md 15g | One mechanic through Inead; met, named, accepting relics only; [Vault Conduit] at Evrin; never any Vault Card. |
+| Vault Cards | LOCKED (definition), ADOPTED (mechanism, owner confirm) | systems.md "Vault Cards and custody" | Address and contract, not a container, copier or proof of ownership. |
+| Rowan's arms | LOCKED | kits.md | [Oris] long spear, [Sunward] broad shield, formation style; the short sword is RETIRED. |
+| World Warden Index | ADOPTED (structure), LOCKED (anchors) | systems.md "World Warden Index" | Service record, not power: #1 Dragomira, #3 Aldous, #7 Black Reaper, #8 Marshal Veyr Krov. |
+| Mana bomb | LOCKED (impractical), ADOPTED (Vein Recoil) | systems.md "Why there is no mana bomb" | Well Accord and Sable Basin Recoil are PROPOSED. |
+
+### 24e. World and enemies
+| Subject | Status | Home | Rule |
+|---|---|---|---|
+| Arc 1 antagonist | LOCKED | outline/arc-1.md | The Hushborn (a Veil network run by the Tailor) drive Arc 1. Human fraud, the Ashen cell and identity crimes are their tools, never the main enemy. |
+| Hushborn kinds and the seven Hierarchs | LOCKED | bible/creatures.md | Husk, Stalker, Choir, Veil, Mawgate, Hierarch; seven known Hierarchs. No eighth. |
+| Hushborn command | ADOPTED | creatures.md "Hushborn command and limits" | No Hushborn knows everything; relays have delay; "Hollow Marshal" is PROPOSED. |
+| Aster line | LOCKED (dispersed, not extinct), ADOPTED (Keepers), PROPOSED (origin) | characters.md (Liora) | Never "extinct"; licensed makers do routine cards; Keepers keep the old Sepiroth contracts. |
+| Verandel's knight orders | LOCKED | bible/groups.md | Twelve public orders plus the Thirteenth Vigil, two chains. Never moved to Volkhovar. |
+| Volkhovar's forces | LOCKED (Ice Legions, Frost Hand, spelling), ADOPTED (Eight Banners exist), PROPOSED (Banner names, Masters, sizes) | bible/groups.md "National forces" | Spell it Volkhovar. |
+| Other nations' forces | ADOPTED (doctrine), PROPOSED (names) | groups.md "National forces" | No nation copies Verandel. |
+| Aurelis armed wardens | ADOPTED (owner confirm) | world.md | Sanctuary Wardens; "Sunward Guard" RETIRED (Rowan's shield's name). |
+| Non-nations listed as nations in world.md (Aures/Zarqa, Markgard, Kesh, Jayu, Sava/Solhara) | RETIRED | world.md | Lirenne stays a lost Halveren kingdom (Rowan's line); national styles follow the fourteen nations. |
+
+### 24f. Open items that need the owner
+input/proposals.md section R: R1 chapter length band (E4) versus "no word quota"; R2-R5 owner confirms (reader secret, declared job, Sanctuary Wardens, Vault Card mechanism); R6 re-pin chapter numbers in reveal-guard, romance-pairs and canon-facts before each arc's cards. This file is near the 44k writer-pack cap: put detail in home files.

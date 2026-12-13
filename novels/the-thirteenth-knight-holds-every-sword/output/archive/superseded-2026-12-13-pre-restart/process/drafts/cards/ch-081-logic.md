@@ -1,0 +1,55 @@
+## Scene 1
+- Purpose: open on sound and reveal fake calling cards / conflicting goals
+- Why now: Fri 28 May PR 113, fake cards spreading
+- Location and time: market lane near grain store, morning
+- Present:
+  - Eden because POV decides response; without: no choice.
+  - Felix because spots cards and pushes to chase fakes; without: no conflicting goal.
+  - Ysolde because wants quiet containment; without: no opposing plan.
+  - clerk because reports crowd/store panic; without: no ordinary-routine anchor.
+- Props:
+  - fake calling card because lowercase t proves fake; without: no evidence.
+  - grain sack because ordinary market routine; without: no routine grounding.
+  - broom because clerk defends store front; without: no siege/defence beat.
+- Chain: cheering/smoke sound heard before seen -> group finds fake calling card with lowercase t -> Felix wants to hunt fakes, Ysolde wants silence, Eden holds hidden info -> grain store alarm rises.
+- Dialogue: Eden/Felix/Ysolde/clerk.
+- Close: move toward burning grain store.
+- Terms: Thirteenth.
+- Risk: humor only in narration.
+
+## Scene 2
+- Purpose: show black opening not Eden's and crowd thanks Thirteenth
+- Why now: same morning
+- Location and time: grain store yard
+- Present:
+  - Eden because sees false black opening; without: no truth.
+  - Felix because wants to fight/defend; without: conflict.
+  - Ysolde because tries to control scene; without: no restraint.
+  - store hands because defending place from fire/crowd; without: no siege/defence.
+- Props:
+  - fake calling card because left at scene; without: no fake link.
+  - buckets because defence of place; without: no fire response.
+  - grain store door because defended threshold; without: no place to hold.
+- Chain: fire at grain store -> someone opens black opening not Eden's -> crowd thanks Thirteenth -> Eden/Felix/Ysolde help defend/store hands hold grain store door while goals conflict.
+- Dialogue: short urgent.
+- Close: fire contained, wrong thanks stick.
+- Terms: black opening.
+- Risk: do not make Eden claim it.
+
+## Scene 3
+- Purpose: payoff decision and hook
+- Why now: after fire
+- Location and time: alley behind store, noon
+- Present:
+  - Eden because decides to empty Kell trucks; without: no payoff.
+  - Felix because argues for fighting fakes; without: no conflicting goal.
+  - Ysolde because accepts/prices plan; without: no consequence.
+- Props:
+  - fake calling card because kept as evidence; without: no thread.
+  - route bill because target Kell's trucks; without: no plan.
+  - chalk because planning mark; without: no decision anchor.
+- Chain: argue over fakes -> Eden decides to empty Kell's trucks rather than fight fakes -> Ysolde warns cost -> message arrives police sweeps school for Vigil.
+- Dialogue: Eden/Felix/Ysolde.
+- Close: decision made, sweep hook.
+- Terms: Kell.
+- Risk: keep quiet line that changes stakes.

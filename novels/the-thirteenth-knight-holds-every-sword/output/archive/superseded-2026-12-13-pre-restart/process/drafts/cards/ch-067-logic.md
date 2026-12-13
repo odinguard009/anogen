@@ -1,0 +1,22 @@
+## Scene 1
+- Purpose: plot | reversal
+- Want: Valerius wants a rematch in public; Eden refuses and keeps his rank.
+- Why now: the cup is in the sandbag and the crowd is turning on the quiet boy.
+- Location and time: the great hall under the painted sun, Wed 24 Mar, afternoon; then the corridor and the east road.
+- Map: the hall floor with the silver cup; the judges' gold-draped table; the north wall; the corridor; the east gate and the parade road.
+- Camera: Eden's eyes; then the measurers' stakes on the road.
+- Present:
+  - Eden at his mark, because he finishes the final; without: no decision.
+  - Valerius at his line, because he wins and demands the rematch; without: no reversal.
+  - the judge, because he calls the points and asks about the cup; without: no ruling.
+  - Felix at the rope, because he is the comic and frightened friend; without: no voice in the crowd.
+  - the measurers, because they chart the parade road; without: the reveal of Kell's plan.
+- Props:
+  - the silver cup because it is the prize; without: no trophy to lose in the sand.
+  - the stakes because they mark the parade road; without: no sign of the route.
+- Machine: none.
+- Chain: final -> the points -> the cup in the sandbag -> the rematch demand -> Eden's no -> the crowd -> the corridor -> the measurers.
+- Dialogue: Valerius: "Do not be a coward in front of them." Eden: "I lost. You won."
+- Close: the white stakes in the dirt, straight as a row of teeth.
+- Terms: the final, the cup, the sandbag, the parade road, the stakes.
+- Risk: the reader may not see why the parade road matters; Felix's question states it.

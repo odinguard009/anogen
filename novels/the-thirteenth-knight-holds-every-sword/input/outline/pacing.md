@@ -1,75 +1,54 @@
-# Pacing map, arc 1 (ch 1-50). Rewritten 2026-11-26 to match outline/arc-1.md.
+# Pacing map, arc 1 (ch 1-44; rebuild v5, owner order 2026-12-13). Follows outline/arc-1.md (wins on chapter numbers).
 Kind: PLAN | Owns: rhythm between chapters | Not here: world facts
 
-Ch 1: emotional (roof; handkerchief; the odd kind question)
-Ch 2: calm (timetable; Brandmeier; Valerius at the stairs)
-Ch 3: tense (exchange Veil; Umra armor-up; Inead for the last stroke)
-Ch 4: calm (arms class at true standing; cold stomach)
-Ch 5: tense (rigged construct; Lysette holds three minutes; Wing Catch)
-Ch 6: calm (Squad Nine formed; dead master's signature)
-Ch 7: comic (warrant vs roof permit; Ashen card)
-Ch 8: tense (workshop dark; Mirelle's Sile; Strent's lullaby)
-Ch 9: calm (debrief; Form 13-B; the envelope)
-Ch 10: emotional (Lysette POV)
-Ch 11: tense (graded maze; a strong Squad that has never worked as one)
-Ch 12: emotional (Perrin; two lunches)
-Ch 13: tense (lamp-house; Witness replay)
-Ch 14: comic (roof stakeout; herb bed)
-Ch 15: calm (tail; bakery; truce; the Landlord, voice only)
-Ch 16: tense (Ladder duel; Injunction; Shadow Swing)
-Ch 17: tense (lose by a finger; bandage; threat)
-Ch 18: calm (quiet tail; sleeping Ember; call list = guest list; nine days)
-Ch 19: comic (kitchen blast)
-Ch 20: calm (Valerius POV; map bend; Merrow)
-Ch 21: emotional (locket; roof; invitation week)
-Ch 22: tense (dye-works; silent; Mott)
-Ch 23: tense (second safehouse; Name Answer)
-Ch 24: emotional then tense (Ball; roof; lights out)
-Ch 25: tense (atrium; glass walk; Roof Cut)
-Ch 26: emotional (roof dance)
-Ch 27: calm (paper; finals; first readings)
-Ch 28: comic (Silverfell; a roadblock gang)
-Ch 29: emotional (lake; Tutor)
-Ch 30: calm (Duke POV; helm)
-Ch 31: calm (the Wall; the new kit; birds go silent)
-Ch 32: tense (Choir silence; hand signs)
-Ch 33: emotional (inspection; scarf)
-Ch 34: tense (cistern)
-Ch 35: comic then quiet (rations; the lodge story)
-Ch 36: tense (signal mirror; Hollen boy)
-Ch 37: calm (the file)
-Ch 38: emotional (the fire; Corentin)
-Ch 39: calm (Rowan's question; Okoru's story)
-Ch 40: calm (Ysolde POV)
-Ch 41: tense (three nights under the Wall)
-Ch 42: comic (roll call)
-Ch 43: emotional (watch; Clara)
-Ch 44: tense (dark tunnels; Osk)
-Ch 45: tense (groundskeeper; memory; the Mawgate opens)
-Ch 46: tense (the camp burns)
-Ch 47: emotional (the loan; Thessa)
-Ch 48: tense (Harrow)
-Ch 49: tense (the look; Seam Cut)
-Ch 50: emotional (the morning; the hook)
+Ch 1: tense (four men rob a lone girl; Eden sleeps off the night)
+Ch 2: calm (survive an ordinary school day under Lysette's eye)
+Ch 3: tense (Lysette on night-roll duty at the girls' house; a Year 4 girl, Pella Dunmore, takes a call and goes out)
+Ch 4: calm (Eden's detention in the Committee room counting Lantern Ball lantern slips)
+Ch 5: tense (Lysette takes Pella's file and the lantern-nine slip to the Committee)
+Ch 6: tense (Arlo Fenn, a junior switchboard boy at the Solmarch exchange, works the night board under a new night)
+Ch 7: calm (the lantern draw for the Ball)
+Ch 8: tense (Rowan carries the lanterns from the lake store)
+Ch 9: tense (Ysolde Lisle, the king's secretary, visits for Ball security and asks the Committee for the attendance)
+Ch 10: emotional (interlude; Lysette takes the register home)
+Ch 11: calm (arms class with Instructor Okoru)
+Ch 12: tense (open the boat-store under Lysette's attendance warrant before the replacement guard arrives)
+Ch 13: tense (take the two students' statements in Ysolde's presence)
+Ch 14: comic (comic; get Ione and Tomas to the infirmary past the visiting families)
+Ch 15: tense (Felix's errand in the lower city for his father's Rangers office)
+Ch 16: emotional (interlude; Valerius closes the lake by a royal order)
+Ch 17: tense (Lysette checks the missing operator's file at the Crown Register)
+Ch 18: calm (Ball preparation week)
+Ch 19: comic (comic; the cooking club's Ball-week bake for the squad)
+Ch 20: calm (interlude; the Ball security meeting)
+Ch 21: emotional (fill in the Ball ticket list, where every Committee officer names an escort)
+Ch 22: tense (an Ember of the Ashen cell guards the lower-city ice house where the cell keeps its plan)
+Ch 23: tense (Lysette reads the police copy of the ice-house plan)
+Ch 24: tense (Lysette goes up to the roof above the glass atrium for air)
+Ch 25: tense (Valerius and Seraphine inside the atrium keep the hostages alive)
+Ch 26: emotional (be back on the roof before anyone counts heads)
+Ch 27: calm (finals; keep rank 8)
+Ch 28: emotional (winter break in an empty school)
+Ch 29: emotional (Lysette at Crown Police headquarters with her mother)
+Ch 30: emotional (Clara's family clinic in the lower city over the holiday)
+Ch 31: calm (arrive at the Southern Wall camp and stay boring)
+Ch 32: tense (keep the south face in one piece while a Choir takes all sound)
+Ch 33: comic (survive a royal inspection without being recognized)
+Ch 34: tense (end the Choir node in the camp cistern before the next silence)
+Ch 35: comic (comic; ration week)
+Ch 36: tense (Lysette tests a well-liked garrison sergeant who could not say a cadet's full name at roll)
+Ch 37: emotional (a night fire with the squad; just be there)
+Ch 38: tense (find who used the store card)
+Ch 39: emotional (sit the night watch before the storm)
+Ch 40: tense (prove Bram is a Veil before the Choir peak)
+Ch 41: tense (get forty people out of the yard and hold the barracks corridor)
+Ch 42: tense (READER REVEAL. Eden walks into the dark of the north lane alone)
+Ch 43: tense (free Piers without being seen and end Harrow)
+Ch 44: calm (the morning after; count who lived and go home)
 
-
-## Arc 2-18 rhythm map (compact, for rewrite/production planning)
-Use arc-1 cadence as baseline: quiet->tension->payoff->hook, with 1 light/comic beat per 5-8 chapters and no comedy inside key grief/tense reveals. Each arc ends with Resolution + Hook (series.md).
-
-- Arc 2 (51-100, Lanterns and Ledgers): investigation/city politics rhythm. Alternate stakeout/social clue chapters with 1 action burst every 3-4 chapters. Mid-arc reveal pressure (Merrow/finance/grafts), end with Arc 3 hook.
-- Arc 3 (101-150, The Assembly): debate/intrigue rhythm. 2 talk chapters max before an incident. Keep Lysette proof ladder toward 140; rupture at 141 lands as emotional low then silence.
-- Arc 4 (151-200, Argentine): identity/public-cost rhythm. Mix household warmth with political threat. Graduation/coup window (190-199) is sustained tension; 200 resolves with public step forward.
-- Arc 5 (201-250, The Teeth): war rotation rhythm. Battle->aftermath->logistics->battle. First titan escalation near arc end. Unbind first unlocks appear as planted milestones, never random.
-- Arc 6 (251-300, Across the Middle Sea): campaign rhythm. Travel + siege + night action; reveal Void Host pressure gradually to 290. Keep squad bonds visible between battles.
-- Arc 7 (301-350, The Void's Son): tribunal/legal-pressure rhythm. Public hearings alternate with covert threat chapters. Evidence first, verdict later; keep Eden overpowered but politically constrained.
-- Arc 8 (351-400, The Gray Sea): naval/air/boarding rhythm. Tight action sequences with brief human resets. Felix lost/found beat gets silence and aftermath space.
-- Arc 9 (401-425, Heaven Gate: The Vault): dungeon-relic rhythm. Each floor gives one rule, one cost, one reveal. End on mother-truth anchor (425).
-- Arc 10 (426-450, Heaven Gate: The Trial): trial/duel rhythm. Set-piece then consequence. Lysette confession (450) after decompression.
-- Arc 11 (451-500, The Skyspine): expedition rhythm. Harsh travel, one wonder per chapter max. Clara pulled back (498-500) gets weight; Eden confession/first kiss at 500.
-- Arc 12 (501-550, The Ten Thrones): mythic-political rhythm. God-host encounters spaced by human fallout. Avoid lore dumps; show through choice.
-- Arc 13 (551-600, The Pale): seven-front war rhythm. Rotate fronts; keep geography/logistics clear. Pole reached at end.
-- Arc 14 (601-650, Titanfall): disaster-response rhythm. Titan set-pieces separated by rescue/command chapters. Engagement (637) is quiet after survival beat.
-- Arc 15 (651-700, The Ledger of Souls): heist/legal-war rhythm. Infiltration, proof, reversal. Ledger burned (700) as moral/political payoff.
-- Arc 16 (701-750, The Void Road): descent-court rhythm. Strange rules, tests, loyalties. Keep Nihl/Emperor lore consistent with secrets.
-- Arc 17 (751-800, Eden): finale rhythm. Large set-pieces with clear stakes and costs; Wound closed; Eden gives up the Door. No fake rescue.
-- Arc 18 (801-835, Names Spoken Openly): decompression rhythm. Domestic/community scenes, weddings, greening Pale. Low tension, high meaning; epilogue 835.
+## Arcs 2-16 rhythm (planning rule)
+- Each arc follows the cycle in bible/timeline.md: active period, consequence period, ordinary period, pressure period; the cycle is not a formula.
+- A light chapter every 5-8 chapters, never inside a key emotional or tense scene.
+- A quiet chapter is allowed whenever it changes a relationship, a place or a choice; it is not filler.
+- Battles: about two or three chapters per set piece, with an aftermath chapter.
+- Arc 7 (The Quiet Season) and arc 16 (Names Returned) are mostly quiet by design, with anchor scenes each season.

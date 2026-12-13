@@ -1,0 +1,36 @@
+## Scene 1
+- Purpose: cold open in action with sweep notice; Lysette files nothing about Rowan/Seraphine
+- Why now: Sun 6 Jun PR 113, police sweep reaches Hallowcrest
+- Location and time: Hallowcrest admin office, morning
+- Present:
+  - Lysette because POV filing records and choosing omission; without: no payoff.
+  - Rowan because questioned student; without: no sweep pressure.
+  - Seraphine because questioned student; without: no sweep pressure.
+  - officer because conducts sweep; without: no threat.
+  - lamp-house clerk because comedy victim (cat taken, demands in writing); without: no required comedy.
+- Props:
+  - sweep notice because opening document and authority; without: no legal pressure.
+  - notebook because she files nothing about them; without: no omission.
+  - carrier because clerk's cat taken; without: comedy missing.
+- Chain: sweep notice read as officers move in -> Rowan/Seraphine questioned under pressure -> Lysette records other names/details but files nothing about them.
+- Dialogue: officer/Lysette/Rowan/Seraphine/clerk.
+- Close: sweep leaves office but pressure remains.
+- Terms: Hallowcrest.
+- Risk: keep tension under flat procedure.
+
+## Scene 2
+- Purpose: payoff and hook
+- Why now: after questioning, same day
+- Location and time: Lysette home desk, evening
+- Present:
+  - Lysette because reviews notes; without: no choice shown.
+  - Lysette's mother because sees light-shaped gap; without: no payoff.
+- Props:
+  - notebook because gap visible; without: no payoff.
+  - sweep notice because links to emergency powers request; without: no hook setup.
+  - pen because Lysette decides not to fill gap; without: no resolve.
+- Chain: Lysette reviews notes at home -> mother sees light-shaped gap where Rowan/Seraphine should be -> Lysette keeps it blank with fierce resolve -> news arrives police asks for emergency powers.
+- Dialogue: Lysette/mother.
+- Close: gap remains; emergency powers request looms.
+- Terms: emergency powers.
+- Risk: show moral resolve, not speechy.

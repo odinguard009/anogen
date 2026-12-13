@@ -1,0 +1,17 @@
+## Scene 1
+- Purpose: aftermath/back-fill of sweep pressure; Lysette finds Rowan in garden and chooses silence
+- Why now: Thu 10 to Fri 11 Jun PR 113, eve before Founders' Day chaos
+- Location and time: Hallowcrest school garden, late afternoon into dusk
+- Present:
+  - Lysette because POV must decide not to tell Rowan what she has seen; without: no conflict/payoff.
+  - Rowan because he is in garden and target of silence/protection; without: no scene partner.
+  - goose because comic interruption steals Rowan's hat; without: required comedy missing.
+- Props:
+  - Rowan's hat because goose steals it repeatedly; without: comedy beat missing.
+  - notebook because carries what she has seen/omitted; without: no stake.
+  - garden bench because anchors quiet scene; without: setting drifts.
+- Chain: aftermath (Lysette sits on garden bench after hearing pressure, back-fill) -> Rowan arrives -> goose steals Rowan's hat -> two-person dialogue duel with mismatched expectations and unknown rules -> Lysette almost tells what she saw but decides not to -> lets him go without speech -> from garden wall at dawn sees first truck take wrong turning; question left open.
+- Dialogue: Lysette/Rowan.
+- Close: Rowan leaves; Lysette silent; wrong-turning truck question.
+- Terms: Hallowcrest.
+- Risk: keep quiet warmth, no combat.

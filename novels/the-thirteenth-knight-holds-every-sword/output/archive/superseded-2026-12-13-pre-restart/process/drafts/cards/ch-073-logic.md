@@ -1,0 +1,22 @@
+## Scene 1
+- Purpose: plot | question
+- Want: Ysolde wants a thin, signable report; Eden wants the seam recorded and cannot have it.
+- Why now: the police have new rights, the king asks for the second envelope again, and the deadline is down to four days.
+- Location and time: the shed behind the infirmary; Sat 10 to Mon 12 Apr; the lamp, the crate, the stopped clock.
+- Map: the table under the lamp; the crate lid; the stool; the door with its key; the window; the medicine clock on the wall.
+- Camera: Eden's eyes on Ysolde's pen, then the note on the crate lid.
+- Present:
+  - Ysolde at the crate, because she writes the report; without: no report.
+  - Felix on the stool, because he eats the bread and counts on his fingers; without: the comic beat.
+  - Eden at the table, because he gives the facts; without: no facts.
+  - the porter Jory outside, because he is the man who looks for bandages; without: the knock.
+- Props:
+  - the note because it sets the deadline; without: no four days.
+  - the ledger because it is the evidence; without: nothing to report.
+  - the clock because it shows the stopped time; without: the stopped time.
+- Machine: none.
+- Chain: knock -> hide the crate -> report -> the rights -> the second envelope -> four days.
+- Dialogue: Ysolde: "And this time," she said, "they are counting."
+- Close: the drip of the gutter, the note, the counting.
+- Terms: the report, the second envelope, the rights, the seam, the deadline.
+- Risk: the reader may miss why the seam stays out of the report; Ysolde says it is only what can be signed.

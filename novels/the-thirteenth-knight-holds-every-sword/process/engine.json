@@ -2,48 +2,20 @@
   "arcs": {
     "1": {
       "start": 1,
-      "end": 50,
+      "end": 44,
       "name": "The Rooftop",
-      "max": 50,
-      "status": "complete"
-    },
-    "2": {
-      "start": 51,
-      "end": 100,
-      "name": "Lanterns and Ledgers",
-      "max": 50,
-      "status": "planned"
-    },
-    "3": {
-      "start": 101,
-      "end": 150,
-      "name": "",
-      "max": 50,
-      "status": "planned"
-    },
-    "4": {
-      "start": 151,
-      "end": 200,
-      "name": "Argentine",
-      "max": 50,
-      "status": "planned"
-    },
-    "5": {
-      "start": 201,
-      "end": 250,
-      "name": "The Teeth",
-      "max": 50,
+      "max": 1000,
       "status": "planned"
     }
   },
   "batch": {
-    "mode": "n",
-    "target": 200,
+    "mode": "none",
+    "target": 0,
     "arc": null,
     "max": null,
-    "start_chapter": 51,
-    "status": "stopped",
-    "stop_reason": "HOLD by owner order 2026-12-10 (readability fix first)"
+    "start_chapter": null,
+    "status": "idle",
+    "stop_reason": ""
   },
   "hold": {
     "active": false,
@@ -55,5 +27,5 @@
     "max_words": 2500
   },
   "next_chapter": 1,
-  "reason": "fresh start 2026-12-07: archived restart-ch01-13 by owner order; begin new writing from ch1"
+  "reason": "rebuild v5 2026-12-13: old arcs and batch reset; arc 1 is re-planned from outline/arc-1.md; no writing order yet"
 }

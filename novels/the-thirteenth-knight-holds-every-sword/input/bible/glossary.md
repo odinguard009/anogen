@@ -246,6 +246,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Gisela Morvaine
 - Glaceren
 - Glasshouse Forge
+- Saltmill bridge = the bridge two miles north of Silverfell where Liora died holding the injured (PR 104); a fire set by an Ashen cell drew her out.
 - Glassmonger's Lens
 - Gorrath
 - Grady
@@ -1024,7 +1025,7 @@ An early scan of the first draft found the same thing called by two names, and s
 - **Scarf** — gray wool, Lysette's; loaned in arc 1, worn all winter. A different object.
 - **Rank eight** — write the number as a word ("rank eight"), never "rank 8" in narration.
 - **Corentin Hollen** — Lysette's brother, executed in PR 110 by the Vigil. She does **not** know who did it until arc 3.
-- **Liora** — Eden's mother, dead before the story. The Tailor sends regards in arc 1; the Valkyrie-and-seal truth comes at 175 and the death truth at 425.
+- **Liora** — Eden's mother, dead before the story. The Tailor sends regards in arc 1; the Valkyrie-and-seal truth and the death truth are placed by arc (outline/reveals.md).
 - **Ashen Crowns**: **Cinder** = new recruit, **Ember** = soldier, **Crown** = grafted leader. Use only these three.
 
 #### 6b. Plain-word map for confusing words

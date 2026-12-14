@@ -336,4 +336,4 @@ To promote PROPOSED to ADOPTED, record why the story needs it, where it is first
 | Non-nations listed as nations in world.md (Aures/Zarqa, Markgard, Kesh, Jayu, Sava/Solhara) | RETIRED | world.md | Lirenne stays a lost Halveren kingdom (Rowan's line); national styles follow the fourteen nations. |
 
 ### 24f. Open items that need the owner
-input/proposals.md section R: R1 chapter length band (E4) versus "no word quota"; R2-R5 owner confirms (reader secret, declared job, Sanctuary Wardens, Vault Card mechanism); R6 re-pin chapter numbers in reveal-guard, romance-pairs and canon-facts before each arc's cards. This file is near the 44k writer-pack cap: put detail in home files.
+input/proposals.md section R: R1 chapter length band (E4) versus "no word quota"; R2-R5 settled by the Planner 2026-12-15 (reader secret, declared job, Sanctuary Wardens, Vault Card: instant call); R6 re-pin chapter numbers in reveal-guard, romance-pairs and canon-facts before each arc's cards. This file is near the 44k writer-pack cap: put detail in home files.

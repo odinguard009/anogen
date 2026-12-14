@@ -1059,5 +1059,5 @@ NOT DONE (honest):
 ## 2026-12-14 Eden's own Tenet: [Hearth] (owner order)
 - Eden has a real Tenet, [Hearth], dormant and unread because Aiwa cannot read the nothing around him; it is the surprise of the end. Awakens in arc 15 (he changes the Door's condition from ending to choice), used in arc 16 (Pillars' farewell, returned names). Hidden layer: it carries Melsche's memory of Nexus (sequel seed). Door and Gate stay god powers outside the stack; the public belief in a twin-Tenet stays.
 - Replaces the earlier "Eden is the one Unbind-bearer without a Tenet" wording. Files: kits.md, systems.md (rare-Tenet paragraph, 15c), characters.md, secrets.md, glossary.md, arc-15, arc-16, reveals.md, reveal-guard.json (eden_hearth, first_allowed 770 like aiwa_planet).
-- The Tenet's Law, look and price are the Planner's defaults.
+- The Tenet's Law, look and price are the Planner's defaults.- Advisor fixes: Hearth is consistent with AD1 (Eden had the Kindling; Aiwa could not hear it until arc 15). This supersedes the earlier idea that the planet hears nothing and no Tenet forms. Hearth returns names only (creatures.md: what a Hushborn ate is not given back; death stays real).
 

@@ -20,4 +20,5 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
 - **Quiet-life scenes:** The engagement and how they tell friends.
 - **Romance state:** Eden-Lysette engagement; Valerius-Ishani partnership.
 - **Unbinds (kits.md):** None new. Third awakenings: Valerius and Ishani, both in beat 4 (the pilot test; each shown as power used by consent, with the extended chant and the visible sign of systems.md section 14).
+- **Canon update (Planner, 2026-12-15; show on the page, never as a lecture):** A Spinewright guild seat in the Accord's audit; the Mage Corps drafts the card-appeal rules. Third awakenings Valerius and Ishani (see Unbinds line).
 - **Exit (why the next arc follows):** The Hush attacks the Accord and the roads that make it real.

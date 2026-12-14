@@ -47,7 +47,7 @@ Use these phases in order. Each phase is at least one real paragraph of action.
 3. **Escalation**: the enemy shows a second ability and the hero loses ground. A real cost is paid here (a wound, a broken tool, a lost position, a hostage).
 4. **Low point**: the hero is nearly beaten. The reader must see WHY, from rules already shown.
 5. **Turn**: the hero uses a setup the reader SAW earlier (an object, a place, a habit of the enemy). Never a new power from nowhere.
-6. **Finish**: one clear picture. Slow it down: charge, release, impact, in three or four short sentences. Name the technique with its **[Name]** label if it has one.
+6. **Finish**: one clear picture. Slow it down: charge, release, impact, in one connected paragraph of three or four clear sentences (no one-line drip). Name the technique with its **[Name]** label if it has one.
 7. **Witness**: someone sees it and reacts in one line.
 8. **Aftermath**: sound drops, the ground and the people show the price (damage, wounds, silence). One plain change for the story: what is different now.
 

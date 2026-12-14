@@ -21,4 +21,5 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
 - **Quiet-life scenes:** Year 6 classes, Ishani's sleepless nights, the last Lantern Ball skipped by the plot.
 - **Romance state:** Eden-Lysette: truth, rupture, and the first repair at graduation; Valerius-Ishani meet; Rowan-Clara steady.
 - **Unbinds (kits.md):** Lysette (Auda).
+- **Canon update (Planner, 2026-12-15; show on the page, never as a lecture):** The Year 6 spirit contracts at Hallowcrest (Clara's [Thistlehare] and the other main students'; the newcomers bond when each arrives): the knight names the beast with the bond memory and the smith cuts the name in the chest plate. A Verandel Mage Corps delegate. Eden's Argentine name is public by his own choice; the Hush still does not link him to the Thirteenth.
 - **Exit (why the next arc follows):** Cross-border field recovery is authorized under the pilot; the new knights are posted.

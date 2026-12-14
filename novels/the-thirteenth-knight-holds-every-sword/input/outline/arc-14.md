@@ -20,4 +20,5 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
 - **Quiet-life scenes:** A recovery interval that checks ages, wounds and the engagement.
 - **Romance state:** Engaged and working; not frictionless.
 - **Unbinds (kits.md):** The king (Orrin). Third awakenings: Ren and Irina (beat 2, their fronts), Rowan and Clara (beat 4, the Long Day), Seraphine (beat 5, the cost scene), Felix (beat 6, the route to the Wound); each is one change, none is an Unbind.
+- **Canon update (Planner, 2026-12-15; show on the page, never as a lecture):** Cards under the Choir: units draw kit before the hour; the Long Day shows pre-drawn weapons and field forges run by Spinewright journeymen.
 - **Exit (why the next arc follows):** The Door can be reached only if no single authority holds the operation.

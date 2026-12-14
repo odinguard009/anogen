@@ -21,4 +21,5 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
 - **Quiet-life scenes:** Lists training, the roof garden in spring, a summer posting told in passing.
 - **Romance state:** Eden-Lysette friendship with friction; Lysette's love for Rowan fades with kindness; Rowan-Clara steady; Felix-Seraphine first laugh.
 - **Unbinds (kits.md):** None (Omens and Flickers only).
+- **Canon update (Planner, 2026-12-15; show on the page, never as a lecture):** The workshop case in beat 2 is a Spinewright smith (forge-grain on her palms, no lecture). A Docket case turns on a gear name: a dead knight's helm has its name cut inside, and the heirs argue whether the name still binds the helm; the Registry answers that a name on gear is a record, not ownership. A Mage competes in the Silver Lists (staff, named robe, thin aura, a guard beside her).
 - **Exit (why the next arc follows):** Cross-border cards cannot be checked by one kingdom; the Assembly must take the docket.

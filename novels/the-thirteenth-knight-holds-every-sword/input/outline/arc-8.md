@@ -20,4 +20,5 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
 - **Quiet-life scenes:** Rowan's empty kitchen; Lysette and Eden on the roof at night.
 - **Romance state:** Rowan-Clara apart; Eden-Lysette hurt each other once and repair by changed action.
 - **Unbinds (kits.md):** Seraphine (Vael).
+- **Canon update (Planner, 2026-12-15; show on the page, never as a lecture):** A middle-name test is shown as private trust, not a public check. Eden's [Hearth] plant: in a crowd he feels a door-frame of warm light and does not understand it (never named; only he sees it).
 - **Exit (why the next arc follows):** The attack was a test; infrastructure is next.

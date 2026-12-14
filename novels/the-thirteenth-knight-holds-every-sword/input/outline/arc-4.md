@@ -21,4 +21,5 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
 - **Quiet-life scenes:** Leave in Solmarch; the rooftop garden in summer; letters between postings.
 - **Romance state:** Eden-Lysette repair through work; Rowan-Clara grow closer; Felix-Seraphine letters.
 - **Unbinds (kits.md):** Rowan (Tirra), Clara (Ressa).
+- **Canon update (Planner, 2026-12-15; show on the page, never as a lecture):** Cards fail near the Pale (already in beat 3): the unit draws its kit from the field chest before it enters. A Spinewright journeyman repairs plate at the frontier cache. Rowan's and Clara's Unbind scenes each recall their own fever night in one line.
 - **Exit (why the next arc follows):** The case file points to Volkhovar's elite custody doctrine.

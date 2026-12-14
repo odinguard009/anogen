@@ -20,4 +20,5 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
 - **Quiet-life scenes:** Ordinary life as a couple.
 - **Romance state:** Eden-Lysette confession and first kiss (private, not in battle); Rowan-Clara confess.
 - **Unbinds (kits.md):** None new (training scenes).
+- **Canon update (Planner, 2026-12-15; show on the page, never as a lecture):** Reveal (reveal-guard spinewright_kaelthos): the Spinewrights descend from the body of Kaelthos the Forgefather, not from the Crownspine's bone; their elder tells Eden and offers the forge to the Accord. The Tutor's reveal carries the Name Thread's old side without naming Aiwa's secret.
 - **Exit (why the next arc follows):** The truth needs a many-nation agreement, not one hero's decree.

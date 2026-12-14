@@ -26,7 +26,7 @@ Profile: a fiction novelist with 20 years of experience, writing a serial web no
 | Drafting | 5, 6, 7, 8, 9, 12 | Draft scene by scene (200-300 words each), in the style pack. One place, one goal, one change per scene. Start in the action. |
 | REVISION PASS 1: structure | 2, 3, 10 | Does every scene turn? Cut or merge a scene with no change. Is the hook in the last 150 words? Is a payoff owed from the last 2 chapters? |
 | REVISION PASS 2: scene and dialogue | 3, 4, 6, 9 | Each line answers the line before; voices differ; one clear body tell for a feeling of another person; no repeated gesture from the last 5 chapters. |
-| REVISION PASS 3: line | 7, 8, 12 | Plain words; short paragraphs; no cut sentences; cut filler. Run `check_chapter.py --strict`. Fix by hand. |
+| REVISION PASS 3: line | 7, 8, 12 | Plain words; connected paragraphs of 3-5 sentences, no staccato drip (owner order 2026-12-15); no cut sentences; cut filler. Run `check_chapter.py --strict`. Fix by hand. |
 | REVISION PASS 4: proofread and continuity | 11, 13 | Names, dates, powers against `bible/glossary.md`, `bible/timeline.md`, `bible/glossary.md` 6c; read the chapter once from the top as a reader. |
 | Bookkeeping | 11, 15 | Update `process/records/state.md`, `process/records/debts.md`, `input/bible/secrets.md`, `process/records/summaries.md` (with a `hook: question|threat|reveal|reversal` tag and the open questions), `bible/glossary.md`. |
 | Critic (every 10 chapters) | 14, 10, 11 | Score honestly; check hook rotation across the 10 chapters, open-question count, payoffs not delayed over 2 chapters, continuity against the record. |

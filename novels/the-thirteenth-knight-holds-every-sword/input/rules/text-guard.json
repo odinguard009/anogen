@@ -186,7 +186,12 @@
  "rhythm": {
   "enforce_from": 1,
   "short_para_words": 6,
-  "short_para_ratio_max": 0.55,
+  "short_para_ratio_max": 0.4,
+  "single_sentence_narration_max": 0.25,
+  "staccato_words": 5,
+  "staccato_run": 3,
+  "tiny_narration_words": 8,
+  "tiny_narration_run": 3,
   "min_words_warn": 2050,
   "loop_ngram": 5,
   "loop_repeat_max": 3,

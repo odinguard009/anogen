@@ -5,7 +5,7 @@
   reader_check.py N --strict   exit 1 when any band is missed (for a batch stop; never used to fix text by script)
 
 Measures (bands from the owner's two reference novels, input/research of the novel):
-  sentence mean (7-13 words), tiny paragraphs of 6 words or fewer (at most 45%), runs of 4+ tiny paragraphs (at most 2),
+  sentence mean (9-16 words; owner order 2026-12-15), tiny paragraphs of 6 words or fewer (at most 35%), runs of 4+ tiny paragraphs (at most 1),
   glue words but/so/because/then (at least 5 per 1000 words), thought words in narration (at least 1 per 180 narration
   words; the references: about 1 per 130; ours before 2026-12-10: 1 per 256), silence lines ("He said nothing.", "Nothing.", "Not a ripple.") (at most 1),
   paperwork words (at most 3 per 1000), machine-part kinds per scene (at most 3), one device named with two words in one
@@ -81,9 +81,9 @@ def measure(text):
 
 
 BANDS = {   # calibrated 2026-12-10 on the two references' ch 101+ (most of their chapters pass; ours mostly do not)
-    "sentence mean": (7, 13),
-    "tiny paragraphs %": (None, 45),
-    "runs of 4+ tiny paragraphs": (None, 2),
+    "sentence mean": (9, 16),
+    "tiny paragraphs %": (None, 35),
+    "runs of 4+ tiny paragraphs": (None, 1),
     "glue per 1000": (5, None),
     "narration words per thought": (None, 180),
     "silence lines": (None, 1),

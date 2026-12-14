@@ -3,6 +3,8 @@
 
 Usage: rhythm_check.py [A-B] [--novel SLUG] [--summary] [--all]
 Rules come from the "rhythm" block of input/rules/text-guard.json. Chapters >= rhythm.enforce_from: ERROR; older chapters: WARNING.
+  one-sentence      more than single_sentence_narration_max of the narration paragraphs hold a single sentence (owner order 2026-12-15).
+  staccato          staccato_run sentences in a row of staccato_words words or fewer in a paragraph, or tiny_narration_run narration paragraphs in a row of tiny_narration_words words or fewer.
   short paragraphs  more than short_para_ratio_max of the paragraphs have short_para_words words or fewer (staccato drift).
   duplicates        a paragraph or a sentence of 6+ words that appears twice in a chapter (merge artefact, copy-paste loop).
   loops             the same loop_ngram-word run repeated more than loop_repeat_max times (a fight or a beat that circles).
@@ -45,6 +47,33 @@ def check_chapter(n, text, c):
     ratio = short / len(ps)
     if ratio > float(r.get("short_para_ratio_max", 0.55)):
         out.append((f"short paragraphs: {short}/{len(ps)} = {ratio:.0%} have <= {r.get('short_para_words', 6)} words (max {float(r.get('short_para_ratio_max', 0.55)):.0%}); join beats into paragraphs of 2-4 sentences", 0))
+    # staccato, second layer (owner order 2026-12-15): narration must be built from connected paragraphs, not one-line drips
+    narr = [(i, p) for i, p in pn if p[:1] not in "\"“”'‘’-—#" and not p.startswith("* * *")]
+    if len(narr) >= 8:
+        one = [(i, p) for i, p in narr if len([x for x in SENT.split(p) if x.strip()]) <= 1]
+        sr = len(one) / len(narr)
+        lim = float(r.get("single_sentence_narration_max", 0.25))
+        if sr > lim:
+            out.append((f"one-sentence paragraphs: {len(one)}/{len(narr)} = {sr:.0%} of the narration paragraphs hold one sentence (max {lim:.0%}); fold the beats into paragraphs of 3-5 sentences and keep a one-line paragraph only for a real turn", one[0][0]))
+    sw = int(r.get("staccato_words", 5))
+    run_max = int(r.get("staccato_run", 3))
+    hits = []
+    for i, p in narr:
+        run = 0
+        for sent in [x for x in SENT.split(p) if x.strip()]:
+            run = run + 1 if len(sent.split()) <= sw else 0
+            if run >= run_max:
+                hits.append((f"staccato: {run_max} sentences in a row of {sw} words or fewer in one paragraph: '{p[:60]}...'; join them with because, so, as, while or then", i))
+                break
+    pw = int(r.get("tiny_narration_words", 8))
+    prun = 0
+    for i, p in narr:
+        prun = prun + 1 if len(p.split()) <= pw else 0
+        if prun == int(r.get("tiny_narration_run", 3)):
+            hits.append((f"staccato: {prun} narration paragraphs in a row of {pw} words or fewer (ending at paragraph {i}); join the beats", i))
+    out.extend(hits[:4])
+    if len(hits) > 4:
+        out.append((f"staccato: {len(hits) - 4} more places like these; the whole chapter drips, rewrite its paragraphs", hits[4][1]))
     if wc < int(r.get("min_words_warn", 2050)):
         out.append((f"floor: {wc} words (target 2100-2400); the chapter hugs the 2000 floor", -1))
     seen = {}

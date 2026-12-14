@@ -22,4 +22,5 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
 - **Quiet-life scenes:** Most of it.
 - **Romance state:** Weddings.
 - **Unbinds (kits.md):** None. No third awakening: the war ended in arc 15.
+- **Canon update (Planner, 2026-12-15; show on the page, never as a lecture):** [Hearth] returns names the Hush ate to living people who choose to remember (never the dead); the Spinewrights rebuild the Wall; no new enemy, no Unbind.
 - **Exit (why the next arc follows):** The end.

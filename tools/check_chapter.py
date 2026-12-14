@@ -178,7 +178,7 @@ def syntax_check(body, wc):
     paras = [x for x in re.split(r"\n\s*\n", body) if x.strip()]
     big = [len(words(x)) for x in paras if len(words(x)) > 120]
     if big:
-        issues.append(f"{len(big)} paragraph(s) over 120 words (longest {max(big)}): split into short paragraphs of 1-2 sentences")
+        issues.append(f"{len(big)} paragraph(s) over 120 words (longest {max(big)}): split it into paragraphs of 3-5 sentences")
     if wc > 500 and not any(re.search("[\"“]", x) for x in paras):
         issues.append("no dialogue at all: add a real exchange")
     return issues

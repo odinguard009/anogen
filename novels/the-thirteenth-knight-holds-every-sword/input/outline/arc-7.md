@@ -19,4 +19,5 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
 - **Quiet-life scenes:** All of it, with anchor scenes each season (timeline.md rule).
 - **Romance state:** Eden-Lysette: shared routines, a book returned, letters; Rowan-Clara settle.
 - **Unbinds (kits.md):** Ysolde (Cathra).
+- **Canon update (Planner, 2026-12-15; show on the page, never as a lecture):** A Naming Day festival (children named before the town, "Name it or lose it"); a visit to the Spinewright quarter in Solmarch; a Mage opens a school for white-robed menders.
 - **Exit (why the next arc follows):** A verified witness disappears despite the safeguards.

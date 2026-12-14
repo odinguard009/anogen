@@ -15,7 +15,7 @@ Kind: FACT | Owns: places, societies, institutions, daily life | Not here: speci
 
 **Era (owner order 2026-12-01/2026-12-06; see input/rules/world-lock.md section 2/14).** PR 112 has the technology of the 1980s plus mana engineering: cars and buses, trams, trains on veinline rail, telephones, radio, television, typewriters, elevators, concrete and steel buildings, mana lamps, mana batteries, mana engines, rifles/pistols/cannons. No horse-drawn transport as normal, no bandits-on-road fantasy without firearms logic, no muskets, no candles as ordinary light. Melee weapons (swords, spears, lances, shields) remain normal because mana wards can stop bullets, Hushborn/Veil fights often go close, mana-blades cut wards, and soldiers train both. If older-looking gear appears, give a practical reason (mana interference, cost, ritual, silence, ward rules). Elysmar is NOT Earth: Earth names (China, Europe and so on) never appear in a chapter. "Meridian Age" is only an old name for the era of mana engines.
 
-**Mana.** The planet's life-current in rock veins and wells. People hold it in a core; capacity in mana orb tones (1-7). Each person has one Tenet (ability): a theme from their deepest conviction, deepening in Tiers (Spark, Shape, Keen, Reach, Lord) only when that conviction is tested. Overdraw: mana-wither. The Rejection: Elysmar's mana slowly unmakes beings not born of it.
+**Mana.** The planet's life-current in rock veins and wells. People hold it in a core; capacity in mana orb tones (1-7). A kindled person (a minority) has one Tenet (ability): a theme from their deepest conviction, deepening in Tiers (Spark, Shape, Keen, Reach, Lord) only when that conviction is tested. Overdraw: mana-wither. The Rejection: Elysmar's mana slowly unmakes beings not born of it.
 
 **Great Spirit.** The deep mana veins hold a great spirit (public view; the link to the planet's mind is secret until arc 15). It wants to help fight the invasion. It divided into mechanical beast-spirits, which bond with chosen knights (not all can bond). Bond gives sense, aid, and a small skill; the beast is called only when needed (bible/creatures.md). Eden's black mechanical horse [Corvine] is Door gear, not a spirit, and wears black armor matching his (bible/creatures.md).
 
@@ -218,7 +218,7 @@ Eden is far stronger than his age but every power has limits (bible/systems.md 1
 - Purpose: a bond school (study is paid for by years of service). Qualified graduates take the knight's oath to the king at graduation (Year 6, end of term), and so join the Knight Order directly. A graduate who passes the Command year and the Crossing swears the full oath and serves the Crown in one of the knight orders for ten years. A graduate who does not qualify for the oath is released to the state bodies as a soldier or clerk and owes the Crown the same ten years in that body, not in a knight order.
 
 #### Six years; the Twentieth Rule
-- Entry at 14 (after the Kindling at 12-14) with a mana orb test of at least 2 tones.
+- Entry at 14 with a mana orb test of at least 2 tones.
 - Years 1-2 Foundations: mana control, spell grammar, history, riding, arms, languages.
 - Years 3-4 Arms and Tenet: Tenet discipline, duels, Undercroft drills (training maze under the plateau). Year 4: refugee-convoy escorts.
 - Year 5 Field: five-student squads; Winter Rotation on the Southern Wall (live Hushborn, supervised).

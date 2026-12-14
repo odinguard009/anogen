@@ -351,7 +351,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Kesharra
 - Kest
 - Khagan
-- Kindling
+- Kindling: a fever night at age 12-14 that only some children have; the kindled get a Tenet (systems.md section 3). Most never have it.
 - King
 - King Theodric IV
 - Kingdom of Verandel

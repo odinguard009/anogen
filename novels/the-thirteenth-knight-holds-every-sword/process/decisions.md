@@ -1035,3 +1035,7 @@ NOT DONE (honest):
 - MAGE is a class (systems.md section 4): staff, robe, spirit beast; spell patterns and distance, thin aura. Details are the Planner's default.
 - Tenet and Unbind origin is in proposals.md AD1 only, not in the bible. Advisor fixes: Rejection removed from the Hush list; Door gear, Vault pieces and Void armor placed outside the Name Thread; White Mage stays under Mender.
 
+## 2026-12-14 Tenet and Unbind are rare (owner order)
+- Tenet is a special power, not universal; most knights have none. Kindling is a fever night only some children have. Unbind is rarer than Tenet and needs a Tenet. Edited: systems.md (items 4, 5, section 3, section 19 summary), world.md, glossary. Entry to the academy no longer depends on the Kindling.
+- Still open for the owner: the named cast's Tenets stay (the story's exceptions); how many Unbinds exist at once (default: a handful); kits.md lists many Unbinds across arcs, which may be too many for "rarer still" (to review).
+

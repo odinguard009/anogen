@@ -1050,3 +1050,9 @@ NOT DONE (honest):
 ## 2026-12-14 AD1 adopted (owner)
 - Origin of Tenet and Unbind written into the bible: a Tenet is a kindled person's held belief answered by Aiwa; an Unbind is that belief spoken aloud and remembered. The middle name is a separate gift from the Tenet. "Zirkonia" confirmed as Zerphinia. Reveal arc 15 (aiwa_planet guard).
 
+## 2026-12-14 Unbind count (owner delegated)
+- Corrected count: 13 Unbinds in the kits.md table (Eden, Lysette, Rowan, Clara, Felix, Valerius, Seraphine, Ishani, Duke, King, Ysolde, Okoru, Hildegard) plus a staggered ladder for the three newcomers (Ren, Sigrun, Irina). The earlier "27" counted each line twice.
+- KEPT all 13: the table, the Awakening names and the arc cards (arc 7 Cathra, arc 9 Hesk and Mirren) are owner-fixed; cutting them would reopen settled canon. Revised the Planner's rarity default instead: rare across the world, concentrated in the cast by the war.
+- Eden is the named exception: no Tenet, his Unbind comes from the god powers. Every other Unbind-bearer has a Tenet in kits.md (Theodric and Hildegard's are marked proposed).
+- Not verified: kits.md was not read in full, only by search.
+

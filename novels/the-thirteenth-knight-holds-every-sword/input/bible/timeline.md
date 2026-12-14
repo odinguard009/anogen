@@ -4,14 +4,14 @@ Kind: FACT | Owns: calendar rules and fixed dated events | Not here: chapter pla
 Canon note (2026-12-06): Eden is reincarnation of Emperor Melsche and leader of Thirteenth Vigil. Thirteenth Vigil = 1 Eden + 12 Pillars; the 12 Pillars obey Eden/Emperor.
 
 
-### Origin myth (canon 2026-12-06)
-- Ancient: Aiwa (Origin Goddess) fled another universe from Origin Hushborn, chose Elysmar, merged body/consciousness with Elysmar. From her remains/essence came mana veins, life, and guardian gods (human-like form chosen as efficient for will/hand/tool/language/cooperation).
-- First war: guardian gods fought Origin Hushborn that followed Aiwa. They won but were drained. Origin Hushborn wounded Elysmar's south pole and fell asleep in another dimension (root of ancient wound).
-- Hundreds of thousands of Elysmar years later: Aiwa locked guardian-god souls in another dimension to preserve them and broke their bodies to create the first humans of all races on Elysmar. Guardian souls reincarnate when Hushborn recover and invasion begins.
-- ~1000+ years before PR 112 (Breach era): Origin Hushborn stirs and opens the dimension through the old south-pole wound. Aiwa had already prepared humanity with mana, aura, Tenet, and spirit-bond paths.
-- PR 93: summoning widened the wound further (existing canon).
 ## Calendar rules
 
+### Origin myth (revised 2026-12-14; see world-lock section 19)
+- Before Elysmar had its name: Melsche, a god of Nexus, exiled into a void dimension for disturbing Nexus's balance.
+- Aiwa arrives in Elysmar fleeing Ulmereth (the Origin Hushborn that followed her). She finds Melsche's void and makes a covenant with him (secrets.md). She becomes the planet's mind and makes the guardian dragons from her essence.
+- First war: the dragons fight Ulmereth; they win but are drained. Ulmereth wounds the south pole and sleeps in another dimension.
+- During the thousand-year war from BR 1050: fallen generals enter Melsche's Void by the covenant and become the Pillars. Aiwa locks the dragons' souls in another dimension (they reincarnate when Ulmereth returns) and breaks their bodies into the first humans.
+- About 1000+ years before PR 112 (the Breach, BR 1050): Ulmereth stirs and reopens the wound. PR 93: the summoning widens it.
 
 ### Master calendar (owner order 2026-11-26: one clear timeline). THIS FILE WINS over any date in another file.
 

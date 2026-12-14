@@ -3,6 +3,7 @@ Kind: FACT | Owns: hidden truths (what is true but not yet known) | Not here: wh
 
 
 ## Hidden truths
+- COVENANT OF THE LID AND THE HEARTH (owner decided option 1, 2026-12-14; reveal arc 16): Melsche holds the Void as the lid over the Hush's source. Aiwa gives him a mortal hearth, a bloodline that carries his memory of Nexus. In return the Void takes only those who choose to stay (the fallen generals' souls are there by choice), and his help against the Hush is owed. Eden is the hearth Aiwa chose, so the lid needs a living heir: at the end Eden inherits the covenant and passes it to his children (the sequel). Kaurveth: a guardian dragon corrupted by Ulmereth (owner delegated, 2026-12-14). Ulmereth: the Origin Hushborn (name chosen by the owner, 2026-12-14).
 Reveal arcs, plants and mechanisms: input/outline/reveals.md (wins on placement). Guards: rules/reveal-guard.json.
 
 - A middle name links a person to the planet's mind (Aiwa) and gives one planetary power; Veils cannot speak anyone's middle name | known by: the Dragon, the Tutor, the Mother | reveal: hints arcs 1-6, explicit arc 12 (reveal-guard middle_name_planet)

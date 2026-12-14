@@ -39,7 +39,7 @@ Kind: ORDER | Owns: the owner's original request and size limits, in the owner's
 - Other fighters' weapons and abilities must match Eden's level of detail: each main fighter has a visible weapon detail and a named ability with a debut chapter (bible/kits.md is the home; owner approved 2026-12-02). Gear: input/bible/equipment.md; enemies: input/bible/creatures.md; letters and grammar: input/style/capitalization.md.
 
 ## Premise, protagonist and world (settled)
-- Origin myth (canon 2026-12-06): Aiwa/Origin Goddess fled another universe from Origin Hushborn, merged with Elysmar, birthed guardian gods/life; first war wounded south pole; guardian souls later seeded humanity and reincarnate when Hushborn return. Reveal gradually, no info dump.
+- Origin myth (revised 2026-12-14, world-lock section 19): Melsche of Nexus is exiled into the void; Aiwa arrives fleeing Ulmereth, makes a covenant with Melsche, becomes the planet's mind and makes the guardian dragons; first war wounded south pole; guardian souls later seeded humanity and reincarnate when Hushborn return. Reveal gradually, no info dump.
 - All 12 Pillars and Eden's generals open by arc, not by chapter number (kits.md Pillar table; owner order 2026-12-13 replaces the old chapter-600 rule).
 - Premise / seed idea: Owner's idea, developed in input/bible/premise.md and input/outline/series.md (invaded 3x-Earth world, Hallowcrest academy, secret Thirteenth Vigil).
 - Protagonist name and background: Eden Aster Argentine, 18, public name Eden Wren (mother's cover surname); Year 5 rooftop sleeper, always rank 7-9; hidden Argentine heir; sole member of the Thirteenth Vigil; half-Valkyrie kept alive by the Emperor of Void's essence; holds Vacuss Door and Sepiroth Gate.

@@ -110,6 +110,7 @@ RETIRED = [
     (r"chapter 600\b|ch 600\b|ch 563\b|ch 588\b", "retired chapter pins (owner order 2026-12-13)"),
     (r"wendell[^.\n]{0,60}(wears|wore|took the identity)", "Wendell is not a body the Tailor wears (owner order 2026-12-14)"),
     (r"ch(apter)? 30 \(duke interlude\)", "v6 chapter 30 is Clara's (arc 1 v6)"),
+    (r"\\belsmar\\b", "the planet is spelled Elysmar"),
     (r"sunward guard", "Sunward Guard is retired; Sanctuary Wardens (owner order 2026-12-13)"),
     (r"\bBR 550\b|more than 600 years|500-600 years", "the Breach is BR 1050; the invasion is more than 1000 years old (owner order 2026-12-14)"),
     (r"(a|the) veil( of the [a-z ]*cell)? killed liora|veil of the [a-z ]*cell killed her", "Liora was killed by a Hierarch, Vennaq, not a Veil (owner order 2026-12-14)"),

@@ -1,286 +1,286 @@
 {
- "_kind": "RULE",
- "enforce_from": 1,
- "forbidden_words": [
-  "carriages?",
-  "coach(es)?",
-  "wagons?",
-  "carts?",
-  "bandits?",
-  "muskets?",
-  "quills?",
-  "candles?",
-  "candlelight",
-  "gas ?lamps?",
-  "lamplighters?",
-  "horse-drawn",
-  "stagecoach",
-  "China",
-  "Chinese",
-  "Europe",
-  "European",
-  "Africa",
-  "African",
-  "America",
-  "American",
-  "Asia",
-  "Asian",
-  "Earth",
-  "Valkhovar"
- ],
- "forbidden_note": "Era: 1980s level plus mana engineering (world-lock.md section 2). Horses only as animals/riding school/ceremonial or limited rural use; not default transport. No horse-drawn carts/carriages/wagons as normal transport.",
- "allowed_phrases": [
-  "train carriage",
-  "railway carriage",
-  "carriages? of the train",
-  "third carriage",
-  "second carriage",
-  "first carriage",
-  "last carriage"
- ],
- "retired_names": {
-  "Justiciar Seal": "Crown Police",
-  "the Seal": "the police",
-  "Seal": "police",
-  "Crownguard": "Royal Guard",
-  "Rampart Host": "Wall Army",
-  "Tidewatch": "Navy",
-  "Thornwardens": "Rangers",
-  "Wellspire": "Mage Corps",
-  "Mercyhold": "Medical Corps",
-  "Galewing": "Air Cavalry",
-  "Hearthwrights": "Supply Corps",
-  "Bellwardens": "Training Command",
-  "Cipher Court": "Intelligence Service",
-  "Sapper Forge": "Engineer Corps",
-  "Concord": "Assembly",
-  "Duke of Silverfell": "Duke Argentine",
-  "Melchsee": "Melsche",
-  "Melsche Door": "Vacuss Door",
-  "Order Council": "Council of Masters",
-  "Lance": "Squad",
-  "Warrant": "Flicker (Unbind stage)",
-  "Seed": "Omen (Unbind stage)",
-  "Ten Pillars": "Twelve Pillars total only. Use 'opened Pillars' for those currently opened; never add an extra pillar.",
-  "retainer": "Pillar",
-  "Sunward Guard": "Sanctuary Wardens"
- },
- "monster_main_name": "Hushborn",
- "banned_monster_names": [
-  "the Gray",
-  "the gray ones",
-  "gray ones",
-  "the Ash",
-  "ash creatures"
- ],
- "title": {
-  "min_words": 1,
-  "max_words": 3,
-  "banned_first_words": [
-   "the",
-   "a",
-   "an"
+  "_kind": "RULE",
+  "enforce_from": 1,
+  "forbidden_words": [
+    "carriages?",
+    "coach(es)?",
+    "wagons?",
+    "carts?",
+    "bandits?",
+    "muskets?",
+    "quills?",
+    "candles?",
+    "candlelight",
+    "gas ?lamps?",
+    "lamplighters?",
+    "horse-drawn",
+    "stagecoach",
+    "China",
+    "Chinese",
+    "Europe",
+    "European",
+    "Africa",
+    "African",
+    "America",
+    "American",
+    "Asia",
+    "Asian",
+    "Earth",
+    "Valkhovar"
   ],
-  "no_repeat": true
- },
- "figurative": {
-  "max_sentence_share": 0.1,
-  "patterns": [
-   "\\blike an?\\b",
-   "\\bas if\\b",
-   "\\bas though\\b",
-   "\\bas [a-z]+ as\\b"
-  ]
- },
- "plain_first": {
-  "Embers": "terrorists",
-  "Ember": "terrorist",
-  "Crowns": "terror leaders",
-  "Pillars": "shadow knights",
-  "Lanternhouse Compact": "trading company",
-  "Lists": "tournament",
-  "Hierarchs": "generals",
-  "Hierarch": "general",
-  "Mawgates": "tunnels",
-  "Mawgate": "tunnel",
-  "Landlord": "voice"
- },
- "cast": [
-  "Rowan",
-  "Eden",
-  "Lysette",
-  "Felix",
-  "Valerius",
-  "Clara",
-  "Okoru",
-  "Seraphine",
-  "Harman",
-  "Ishani"
- ],
- "surname_exempt": [
-  "Eden",
-  "Okoru",
-  "Argentine"
- ],
- "label_caps": {
-  "Door": 6
- },
- "audit": {
-  "era_numbers_re": "\\b(18\\d0s|19[0-79]0s)\\b",
-  "era_numbers_note": "wrong era number (the world is 1980s plus mana)",
-  "real_world_re": "\\b(China|Chinese|Europe|European|Africa|African|America|American|Asian?)\\b",
-  "real_world_skip": [
-   "Earth",
-   "America",
-   "American",
-   "Asia",
-   "Asian",
-   "Africa",
-   "African",
-   "Europe",
-   "European",
-   "China",
-   "Chinese"
+  "forbidden_note": "Era: 1980s level plus mana engineering (world-lock.md section 2). Horses only as animals/riding school/ceremonial or limited rural use; not default transport. No horse-drawn carts/carriages/wagons as normal transport.",
+  "allowed_phrases": [
+    "train carriage",
+    "railway carriage",
+    "carriages? of the train",
+    "third carriage",
+    "second carriage",
+    "first carriage",
+    "last carriage"
   ],
-  "retired_name_patterns": {
-   "Seal": "\\bSeals?\\b(?! (of|on|that|in|from|with|the) )(?=[^a-z]|$)",
-   "Lance": "\\bLances?\\b(?! ?(Fourteen))",
-   "Warrant": "\\bWarrant\\b(?= stage| of the Unbind)",
-   "Seed": "\\bSeed\\b(?= stage)",
-   "Ten Pillars": "\\b[Tt]en Pillars\\b",
-   "retainer": "\\b[Rr]etainers?\\b"
+  "retired_names": {
+    "Justiciar Seal": "Crown Police",
+    "the Seal": "the police",
+    "Seal": "police",
+    "Crownguard": "Royal Guard",
+    "Rampart Host": "Wall Army",
+    "Tidewatch": "Navy",
+    "Thornwardens": "Rangers",
+    "Wellspire": "Mage Corps",
+    "Mercyhold": "Medical Corps",
+    "Galewing": "Air Cavalry",
+    "Hearthwrights": "Supply Corps",
+    "Bellwardens": "Training Command",
+    "Cipher Court": "Intelligence Service",
+    "Sapper Forge": "Engineer Corps",
+    "Concord": "Assembly",
+    "Duke of Silverfell": "Duke Argentine",
+    "Melchsee": "Melsche",
+    "Melsche Door": "Vacuss Door",
+    "Order Council": "Council of Masters",
+    "Lance": "Squad",
+    "Warrant": "Flicker (Unbind stage)",
+    "Seed": "Omen (Unbind stage)",
+    "Ten Pillars": "Twelve Pillars total only. Use 'opened Pillars' for those currently opened; never add an extra pillar.",
+    "retainer": "Pillar",
+    "Sunward Guard": "Sanctuary Wardens"
   },
-  "mention_ok_extra": "3x Earth|three times Earth|not Earth|NOT Earth|Earth's"
- },
- "state_structure": {
-  "_note": "Owner order 2026-12-01 (second): knight orders and state bodies have different names and separate authority. Prose: world-lock.md section 4b; facts: bible/groups.md, section State and chains.",
-  "orders": {
-   "Order of the Throne": "Royal Guard",
-   "Order of the Tower": "Wall Army",
-   "Order of the Gull": "Navy",
-   "Order of the Thorn": "Rangers",
-   "Order of the Balance": "Crown Police",
-   "Order of the Deep": "Mage Corps",
-   "Order of the Lamp": "Medical Corps",
-   "Order of the Griffon": "Air Cavalry",
-   "Order of the Hearth": "Supply Corps",
-   "Order of the Bell": "Training Command",
-   "Order of the Key": "Intelligence Service",
-   "Order of the Anvil": "Engineer Corps",
-   "Thirteenth Vigil": "none (no state body)"
-  },
-  "ministries": {
-   "Household Office (not a ministry; the king's own)": [
-    "Royal Guard"
-   ],
-   "Ministry of Defense": [
-    "Wall Army",
-    "Navy",
-    "Rangers",
-    "Air Cavalry"
-   ],
-   "Ministry of the Interior and Justice": [
-    "Crown Police"
-   ],
-   "Ministry of Health": [
-    "Medical Corps"
-   ],
-   "Ministry of Finance and Supply": [
-    "Supply Corps"
-   ],
-   "Ministry of Education": [
-    "Training Command"
-   ],
-   "Ministry of Foreign Affairs": [
-    "Intelligence Service"
-   ],
-   "Ministry of Mana and Public Works": [
-    "Mage Corps",
-    "Engineer Corps"
-   ]
-  },
-  "head_of_government": "Prime Minister",
-  "order_chain": "knight order -> Master -> the king (writ)",
-  "state_chain": "state body -> its head -> Minister -> Prime Minister -> the king (oversight, writ, direct order)"
- },
- "flight_rules": {
-  "air_cavalry": "flight-spirit knights (aerial cavalry); griffon is emblem/common spirit form, not required natural species",
-  "aircraft": "heavy mana-aircraft allowed for military/civil transport/recon/logistics",
-  "no_jets_or_fighters": true,
-  "min_safe_tonnage": 30,
-  "under_30_tons": "unsafe due mana turbulence/mana disaster",
-  "limits": [
-   "mana storms",
-   "wards/anti-air interference",
-   "airfield/clearance",
-   "weather",
-   "mana fuel/range"
-  ]
- },
- "mana_rules": {
-  "shared_by_everyone": true,
-  "active_spellcraft": "uncommon/trained/licensed; high-capacity combat users rare",
-  "daily_life": "mostly mana-powered devices, not casual spell spam",
-  "overuse": [
-   "fatigue",
-   "tremor",
-   "nosebleed",
-   "numbness",
-   "core chill/burn",
-   "blackout"
+  "monster_main_name": "Hushborn",
+  "banned_monster_names": [
+    "the Gray",
+    "the gray ones",
+    "gray ones",
+    "the Ash",
+    "ash creatures"
   ],
-  "disasters": {
-   "air": [
-    "mana turbulence/mana disaster (<30t aircraft unsafe)"
-   ],
-   "sea": [
-    "Mana Shear",
-    "Gray Tide",
-    "Undersea Vein Quake"
-   ],
-   "land": [
-    "Pale Dead Zone",
-    "Vein Quake",
-    "Sinkwell",
-    "Ash/Gray Drift"
-   ]
+  "title": {
+    "min_words": 1,
+    "max_words": 3,
+    "banned_first_words": [
+      "the",
+      "a",
+      "an"
+    ],
+    "no_repeat": true
   },
-  "hushborn_sea": "can emerge via coastal/undersea Mawgates or gray tides; deep open water unstable for mass invasion; coasts/straits/harbors vulnerable; tide-adapted sea forms exist",
-  "scene_reasoning_required": [
-   "source",
-   "limit",
-   "local condition"
-  ]
- },
- "language_rules": {
-  "common_tongue": "trade/diplomacy/military lingua franca, learned not universal native",
-  "native_languages": "distinct per nation/region; not uniform",
-  "families": {
-   "Halveren": "Veran, Lirenne dialects, Markish, Valen (related, not identical)",
-   "Kesharra": "Keshari, Jaya, Hanic (distinct)",
-   "Vastlund": "Noric + local dialects",
-   "South": "Okaru, Tawaric, Selvaran, Ruhn",
-   "Aures": "Aurelian"
+  "figurative": {
+    "max_sentence_share": 0.1,
+    "patterns": [
+      "\\blike an?\\b",
+      "\\bas if\\b",
+      "\\bas though\\b",
+      "\\bas [a-z]+ as\\b"
+    ]
   },
-  "scene_rule": "write readable prose; mark language switch only when plot-relevant"
- },
- "origin_myth": {
-  "origin_goddess": "Aiwa (Origin Goddess) fled another universe from Origin Hushborn and merged with Elysmar (living planet mind)",
-  "guardian_gods": "born from Aiwa's remains/essence; human-like form chosen for will/hands/tools/language/cooperation",
-  "first_war": "guardian gods won but were drained; Origin Hushborn wounded south pole and slept (root of Wound)",
-  "humanity": "hundreds of thousands of Elysmar years later Aiwa locked guardian souls and broke bodies to create first humans of all races; souls reincarnate when Hushborn return",
-  "second_invasion": "~1000+ years before PR 112 Hushborn stirred and reopened wound; Aiwa prepared mana/aura/Tenet/spirit; PR 93 summoning widened wound",
-  "reveal": "gradual, no info dump"
- },
- "pillar_schedule_rule": "All 12 Pillars and Eden's generals open before the final campaign (arc 15); planned opening arcs are in bible/kits.md, Pillar table (owner order 2026-12-13 replaces the chapter-600 rule).",
- "zerphinia": {
-  "material": "Zerphinia is mana-metal refined from mana-vein ore/crystal deposits; used for weapons, armor, mana artifacts. Non-metal parts may exist, but combat function/mana conduction relies on Zerphinia.",
-  "trade": "import/export tightly controlled by crowns/charters/border customs; smuggling is major plot lever",
-  "knight_requirement": "every knight in every kingdom/order must bear Zerphinia-forged armor and arms for duty (issued, house-forged, commissioned, or inherited); inherited family arms/artifacts also Zerphinia-made or Zerphinia-cored",
-  "named_armor": "every armor has name/pattern and clear donning-use mode; armor applies in one beat (instant donning/manifest-lock), some burst armors held only briefly by mana/endurance",
-  "relics": "Vault/holy relics may be masterwork Zerphinia/Zerphinia-alloy unless explicitly foreign/otherworld",
-  "nations": "each nation has distinct military doctrine, weapon forms, armor silhouettes, and Zerphinia forging tradition",
-  "cloak_rule": "Eden's armor and all Twelve Pillar armors include a cloak. All master-rank armor sets (master knight/master of any class/order) include a cloak/mantle as part of the named armor."
- },
- "_note_2026_12_13": "Rebuild v5: the register of changed facts is world-lock.md section 24. 'Valkhovar' is a misspelling (owner: the empire is Volkhovar). 'Sunward Guard' is retired because [Sunward] is Rowan's shield."
+  "plain_first": {
+    "Embers": "terrorists",
+    "Ember": "terrorist",
+    "Crowns": "terror leaders",
+    "Pillars": "shadow knights",
+    "Lanternhouse Compact": "trading company",
+    "Lists": "tournament",
+    "Hierarchs": "generals",
+    "Hierarch": "general",
+    "Mawgates": "tunnels",
+    "Mawgate": "tunnel",
+    "Landlord": "voice"
+  },
+  "cast": [
+    "Rowan",
+    "Eden",
+    "Lysette",
+    "Felix",
+    "Valerius",
+    "Clara",
+    "Okoru",
+    "Seraphine",
+    "Harman",
+    "Ishani"
+  ],
+  "surname_exempt": [
+    "Eden",
+    "Okoru",
+    "Argentine"
+  ],
+  "label_caps": {
+    "Door": 6
+  },
+  "audit": {
+    "era_numbers_re": "\\b(18\\d0s|19[0-79]0s)\\b",
+    "era_numbers_note": "wrong era number (the world is 1980s plus mana)",
+    "real_world_re": "\\b(China|Chinese|Europe|European|Africa|African|America|American|Asian?)\\b",
+    "real_world_skip": [
+      "Earth",
+      "America",
+      "American",
+      "Asia",
+      "Asian",
+      "Africa",
+      "African",
+      "Europe",
+      "European",
+      "China",
+      "Chinese"
+    ],
+    "retired_name_patterns": {
+      "Seal": "\\bSeals?\\b(?! (of|on|that|in|from|with|the) )(?=[^a-z]|$)",
+      "Lance": "\\bLances?\\b(?! ?(Fourteen))",
+      "Warrant": "\\bWarrant\\b(?= stage| of the Unbind)",
+      "Seed": "\\bSeed\\b(?= stage)",
+      "Ten Pillars": "\\b[Tt]en Pillars\\b",
+      "retainer": "\\b[Rr]etainers?\\b"
+    },
+    "mention_ok_extra": "3x Earth|three times Earth|not Earth|NOT Earth|Earth's"
+  },
+  "state_structure": {
+    "_note": "Owner order 2026-12-01 (second): knight orders and state bodies have different names and separate authority. Prose: world-lock.md section 4b; facts: bible/groups.md, section State and chains.",
+    "orders": {
+      "Order of the Throne": "Royal Guard",
+      "Order of the Tower": "Wall Army",
+      "Order of the Gull": "Navy",
+      "Order of the Thorn": "Rangers",
+      "Order of the Balance": "Crown Police",
+      "Order of the Deep": "Mage Corps",
+      "Order of the Lamp": "Medical Corps",
+      "Order of the Griffon": "Air Cavalry",
+      "Order of the Hearth": "Supply Corps",
+      "Order of the Bell": "Training Command",
+      "Order of the Key": "Intelligence Service",
+      "Order of the Anvil": "Engineer Corps",
+      "Thirteenth Vigil": "none (no state body)"
+    },
+    "ministries": {
+      "Household Office (not a ministry; the king's own)": [
+        "Royal Guard"
+      ],
+      "Ministry of Defense": [
+        "Wall Army",
+        "Navy",
+        "Rangers",
+        "Air Cavalry"
+      ],
+      "Ministry of the Interior and Justice": [
+        "Crown Police"
+      ],
+      "Ministry of Health": [
+        "Medical Corps"
+      ],
+      "Ministry of Finance and Supply": [
+        "Supply Corps"
+      ],
+      "Ministry of Education": [
+        "Training Command"
+      ],
+      "Ministry of Foreign Affairs": [
+        "Intelligence Service"
+      ],
+      "Ministry of Mana and Public Works": [
+        "Mage Corps",
+        "Engineer Corps"
+      ]
+    },
+    "head_of_government": "Prime Minister",
+    "order_chain": "knight order -> Master -> the king (writ)",
+    "state_chain": "state body -> its head -> Minister -> Prime Minister -> the king (oversight, writ, direct order)"
+  },
+  "flight_rules": {
+    "air_cavalry": "flight-spirit knights (aerial cavalry); griffon is emblem/common spirit form, not required natural species",
+    "aircraft": "heavy mana-aircraft allowed for military/civil transport/recon/logistics",
+    "no_jets_or_fighters": true,
+    "min_safe_tonnage": 30,
+    "under_30_tons": "unsafe due mana turbulence/mana disaster",
+    "limits": [
+      "mana storms",
+      "wards/anti-air interference",
+      "airfield/clearance",
+      "weather",
+      "mana fuel/range"
+    ]
+  },
+  "mana_rules": {
+    "shared_by_everyone": true,
+    "active_spellcraft": "uncommon/trained/licensed; high-capacity combat users rare",
+    "daily_life": "mostly mana-powered devices, not casual spell spam",
+    "overuse": [
+      "fatigue",
+      "tremor",
+      "nosebleed",
+      "numbness",
+      "core chill/burn",
+      "blackout"
+    ],
+    "disasters": {
+      "air": [
+        "mana turbulence/mana disaster (<30t aircraft unsafe)"
+      ],
+      "sea": [
+        "Mana Shear",
+        "Gray Tide",
+        "Undersea Vein Quake"
+      ],
+      "land": [
+        "Pale Dead Zone",
+        "Vein Quake",
+        "Sinkwell",
+        "Ash/Gray Drift"
+      ]
+    },
+    "hushborn_sea": "can emerge via coastal/undersea Mawgates or gray tides; deep open water unstable for mass invasion; coasts/straits/harbors vulnerable; tide-adapted sea forms exist",
+    "scene_reasoning_required": [
+      "source",
+      "limit",
+      "local condition"
+    ]
+  },
+  "language_rules": {
+    "common_tongue": "trade/diplomacy/military lingua franca, learned not universal native",
+    "native_languages": "distinct per nation/region; not uniform",
+    "families": {
+      "Halveren": "Veran, Lirenne dialects, Markish, Valen (related, not identical)",
+      "Kesharra": "Keshari, Jaya, Hanic (distinct)",
+      "Vastlund": "Noric + local dialects",
+      "South": "Okaru, Tawaric, Selvaran, Ruhn",
+      "Aures": "Aurelian"
+    },
+    "scene_rule": "write readable prose; mark language switch only when plot-relevant"
+  },
+  "origin_myth": {
+    "origin_goddess": "Aiwa arrives in Elysmar fleeing Ulmereth (the Origin Hushborn) and becomes the planet's mind; Melsche of Nexus is already in the void (owner order 2026-12-14)",
+    "guardian_gods": "guardian dragons, made from Aiwa's essence (owner order 2026-12-14); only Melsche is human-shaped",
+    "first_war": "dragons won but were drained; Ulmereth wounded the south pole and slept (root of the Wound)",
+    "humanity": "hundreds of thousands of Elysmar years later Aiwa locked guardian souls and broke bodies to create first humans of all races; souls reincarnate when Hushborn return",
+    "second_invasion": "~1000+ years before PR 112 Hushborn stirred and reopened wound; Aiwa prepared mana/aura/Tenet/spirit; PR 93 summoning widened wound",
+    "reveal": "gradual, no info dump"
+  },
+  "pillar_schedule_rule": "All 12 Pillars and Eden's generals open before the final campaign (arc 15); planned opening arcs are in bible/kits.md, Pillar table (owner order 2026-12-13 replaces the chapter-600 rule).",
+  "zerphinia": {
+    "material": "Zerphinia is mana-metal refined from mana-vein ore/crystal deposits; used for weapons, armor, mana artifacts. Non-metal parts may exist, but combat function/mana conduction relies on Zerphinia.",
+    "trade": "import/export tightly controlled by crowns/charters/border customs; smuggling is major plot lever",
+    "knight_requirement": "every knight in every kingdom/order must bear Zerphinia-forged armor and arms for duty (issued, house-forged, commissioned, or inherited); inherited family arms/artifacts also Zerphinia-made or Zerphinia-cored",
+    "named_armor": "every armor has name/pattern and clear donning-use mode; armor applies in one beat (instant donning/manifest-lock), some burst armors held only briefly by mana/endurance",
+    "relics": "Vault/holy relics may be masterwork Zerphinia/Zerphinia-alloy unless explicitly foreign/otherworld",
+    "nations": "each nation has distinct military doctrine, weapon forms, armor silhouettes, and Zerphinia forging tradition",
+    "cloak_rule": "Eden's armor and all Twelve Pillar armors include a cloak. All master-rank armor sets (master knight/master of any class/order) include a cloak/mantle as part of the named armor."
+  },
+  "_note_2026_12_13": "Rebuild v5: the register of changed facts is world-lock.md section 24. 'Valkhovar' is a misspelling (owner: the empire is Volkhovar). 'Sunward Guard' is retired because [Sunward] is Rowan's shield."
 }

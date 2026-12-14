@@ -169,7 +169,7 @@ Before worlds, ten Sovereigns stood in the Tenfold Covenant: a tree of ten domai
 Names: the Emperor's true name is Melsche. The shadow power is called Vacuss Door on the page; "Vacuss" is the Emperor's own word for it, and mortals who heard it through the Iron King's rite remember only that word (the true name Melsche is revealed in arc 11). Mortals remember none of the rest; the Lumen faith remembers one god (Ashkar).
 
 #### The Ten (domain; what they made; where body and will are now)
-1. **Melsche, the Emperor of Void** (Eden is his reincarnation; Eden leads Thirteenth Vigil and the 12 Pillars obey Eden/Emperor) (a soul of the Void; always in black armor; lord of the Twelve Pillars). Ending. Made the Void, the boundary that lets things finish. Body: the Void and the Throne of Nothing. Will: never bound; gave itself to unborn Eden (PR 93).
+1. **Melsche, the Emperor of Void** (Eden is his reincarnation; Eden leads Thirteenth Vigil and the 12 Pillars obey Eden/Emperor) (a soul of the Void; always in black armor; lord of the Twelve Pillars). Ending. The guardians believe he made the Void, the boundary that lets things finish; the truth is in secrets.md (covenant, reveal arc 16). Body: the Void and the Throne of Nothing. Will: never bound; gave itself to unborn Eden (PR 93).
 2. **Sepiroth, the Dragon of Heaven's Vault.** Keeping. Made memory, Heaven Gate and the Vault; Valkyries are its knights. Will: bound to the Vault's gate, which passes down the Valkyrie gatekeepers; Liora held it, then Eden (at her death).
 3. **Myrrhen, the Wellmother.** Flow. Made life-current. Dissolved her body into Elysmar as mana so mortals could make (Tenets). The Rejection is her body's instinct. Will: bound in a mortal line (now Clara Belmont).
 4. **Kaelthos, the Forgefather.** Form. Made matter and bodies. Body: Halveren's Crownspine. Will: Han Shuzhen of Qianlu.
@@ -178,7 +178,7 @@ Names: the Emperor's true name is Melsche. The shadow power is called Vacuss Doo
 7. **Niveth, the Dreamer.** Mind. Made thought and dreams; Eden's dream rooms exist in her domain. Will: Ishani of Saravant.
 8. **Thalos, the Tide.** Sea and weather. Deep water refuses the Hush (why deep sea breaks veins). Will: Admiral Kirana of Jayavara.
 9. **Aurelune, the Gardener.** Beginning. Made the first garden; left a seed "for when an ending and a keeping agree". Will: Lysette Hollen (dormant).
-10. **Kaurveth, the Starving King.** Want. Made desire; his want became hunger and he devoured worlds (the Devouring). Body: imprisoned beneath the Void as the Hush, driven by Hierarchs. Will: bound in a mortal line, now Ambrose Kell. Body and will reunited on the empty throne = every world eaten.
+10. **Kaurveth, the Starving King.** A guardian dragon of Want, corrupted by Ulmereth (owner delegated decision, 2026-12-14): its want became Ulmereth's hunger, and in the Devouring it ate the south lands. Body: sunk beneath the Void as the Hush's core, driven by the Hierarchs. Will: bound in a mortal line, now Ambrose Kell. Body and will reunite on the empty throne = the lands eaten again.
 
 #### The Binding of Thrones (about 3,000 years before the Breach)
 After the Devouring and the long war, Vehra wove a treaty: every god's will is sealed into a mortal soul on Elysmar (the world Myrrhen had made of herself) and passes on the host's death to a resonant mortal. Gods may act only through mortal hands and consent. A god inside a person is a **Throne**; the host is a **Throne-bearer**. Exceptions: Melsche stayed free as the lid over the Hush; Sepiroth was bound to a gate, not a person. Vehra meant the Binding as a leash. She did not foresee mortals mastering their gods.
@@ -337,7 +337,23 @@ It moves through the mana veins in rock. Fast on land, very slow over deep ocean
 - Choirs: bloated nodes that "sing" silence over a battlefield, killing voice commands and spell chants. Kill the Choir and sound returns in a rush.
 - Mawgates: living tunnels that move Husks under walls.
 - Veils: infiltrators.
-- Hierarchs: generals with human-level minds and a theme borrowed from a dead world. Seven known; Vennaq (who killed Liora, PR 104) is unrecorded in the seven until the Duke names it (owner order 2026-12-14). General-class monsters and the key enemy figures are in `bible/creatures.md` (owner order 2026-11-29). In arc 1 the general is Tharn, the Nest-Keeper: a silhouette in ch 34 and a blocked nest in ch 42; never fought face to face in arc 1.
+- Hierarchs: generals with human-level minds, twelve seats (owner order 2026-12-14). Each seat leads its own legion; rank is seat seniority, not power. Hollow Marshals (R10) lead two or more seats' legions together. Only living Hierarchs are named on the page. The seat table (proposals.md Y3; names PROPOSED):
+  | Seat | Hierarch | Legion | Limit | Counter | First on page |
+  |---|---|---|---|---|---|
+  | I | Tharn, the Nest-Keeper | Mawgate nests | needs a nest in reach | close the nest | arc 1 |
+  | II | Vennaq (killed Liora, PR 104) | flood-born Veils of the marshes | needs water to move | drain the marsh | arc 11 |
+  | III | Sorrow-of-Tides | tide-Veils that drown roads | slow on dry land | dry ground | arc 3 |
+  | IV | Oss, the Faceless Hand | Veils that copy a loved face | one face at a time | the middle name | arc 4 |
+  | V | Choir-Commander Ivrann | the Choirs (silence) | sound only | hand signs | arc 6 |
+  | VI | Graft-Lord Dreme | grafts that turn people (graft flesh from the Tailor's Gray Grafts) | needs a living host | cut the graft | arc 7 |
+  | VII | Winter Scold | frost fields | fire burns the frost | fire | arc 8 |
+  | VIII | The Sleepless Tithe | dream-harvesting | needs a sleeper in sight | wake the sleepers | arc 9 |
+  | IX | Stonehollow Maw | walls and bridges | cannot climb | ladders | arc 10 |
+  | X | Debt-Warden Lusk | signed words turned into debts | needs a signed word | the unsigned word | arc 12 |
+  | XI | Shade-Gerent Vasq | shadows that carry Veils | fails in full lamps | a full lamp | arc 13 |
+  | XII | Nightwake Orm (reserve) | takes the field when a line falls | sleeps at dawn | dawn | arc 14 |
+  Veils for each legion are made in the Tailor's Norhaven workshops. The Tailor is a spymaster outside the ranking. S2 holds: no seat knows Eden.
+  In arc 1 the general is Tharn, the Nest-Keeper: a silhouette in ch 34 and a blocked nest in ch 42; never fought face to face in arc 1 (owner order 2026-11-29, restored 2026-12-14).
 - Kaurveth: never seen north of the pole. Secretly the fallen tenth Sovereign, god of Want (bible/creatures.md; reveal arc 12). The Hush is his body; his will is bound in a mortal, Ambrose Kell (reveal arc 13).
 
 #### Veils

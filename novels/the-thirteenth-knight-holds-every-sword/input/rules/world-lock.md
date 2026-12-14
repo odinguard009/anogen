@@ -181,12 +181,15 @@ Rules: Pillars are the souls of fallen generals who could not rest; bound by cov
 - **Narration rule:** write dialogue in readable prose by default. Mark language switch only when plot-relevant (secret, insult, mistranslation, identity, ritual). Do not dump foreign words.
 - **Religion/culture diversity:** nations differ (church-led, ancestor rites, spirit-compact, secular civic, mixed). Shared fear of Hush does not erase political/cultural differences.
 
-## 19. Origin myth (owner 2026-12-06)
-- Aiwa (Origin Goddess) fled another universe from Origin Hushborn, chose Elysmar, merged body/consciousness with Elysmar (planet mind/living planet). From her remains/essence came mana veins, life, and guardian gods.
-- Guardian gods were human-like by Aiwa's design (efficient for will, hands, tools, language, cooperation). They fought Origin Hushborn, won but were drained; Origin Hushborn wounded Elysmar's south pole then slept in another dimension (root of ancient wound).
-- Hundreds of thousands of Elysmar years later, Aiwa locked guardian souls in another dimension and broke their bodies to create the first humans of all races on Elysmar. Guardian souls reincarnate when Hushborn return.
-- ~1000+ years before PR 112, Origin Hushborn stirred and reopened the old wound; Aiwa had already prepared humanity with mana/aura/Tenet/spirit. PR 93 summoning widened the wound.
-- Reveal gradually; no info dump. Keep consistent with Aiwa/Myrrhen/Ten Sovereigns/host canon.
+## 19. Origin myth (owner 2026-12-06, revised 2026-12-14: Ulmereth, Melsche, the dragons)
+- Before Elysmar had its name, Melsche, a god of Nexus, was exiled for disturbing its balance into a void dimension that existed at this place. He is secret until arc 16 (secrets.md; reveal-guard melsche_nexus).
+- Aiwa arrives in Elysmar fleeing Ulmereth, the Origin Hushborn that followed her. She finds the void where Melsche lives and makes a covenant with him (terms: secrets.md; PROPOSED option 1, the Lid and the Hearth). Aiwa becomes the planet's mind; her body is the world.
+- Aiwa makes the guardian gods from her essence. They are DRAGONS, not human-shaped (owner order 2026-12-14). Melsche is counted among them by the guardians, who never asked who he was. Sepiroth, the Dragon of Heaven's Vault, is the best known.
+- First war: the dragons fight Ulmereth. They win but are drained. Ulmereth wounds Elysmar's south pole and sleeps in another dimension (root of the ancient wound).
+- During the thousand-year war from BR 1050, the generals who fall are taken into Melsche's Void by the covenant; their souls are the Pillars, and they cannot rest (owner order 2026-12-14). Aiwa also locks the guardian dragons' souls in another dimension so they reincarnate when Ulmereth returns, and breaks their bodies to make the first humans of all races (existing canon, kept).
+- About 1000+ years before PR 112 (the Breach, BR 1050 by the owner's order), Ulmereth stirs and reopens the old wound. Aiwa had already prepared humanity with mana, aura, Tenet and spirit. PR 93's summoning widened the wound.
+- Reconciliation (owner order 2026-12-14): Myrrhen is a dragon born of Aiwa; she dissolved into Aiwa's veins as the life-current (mana is her flow), so the mana veins are Myrrhen's body and Aiwa's world.
+- Reveal gradually; no info dump. Only Melsche is human-shaped (owner order 2026-12-14; reason in secrets.md).
 
 ## 20. Zerphinia mana-metal and military arms (owner 2026-12-06)
 - **Zerphinia** is the mana-metal used for weapons, armor, and mana-bearing artifacts in Elysmar. It is refined from mana-vein ore/crystal deposits (vein-metal), holds enchantment and mana flow, and is dangerous/costly to mine. Non-metal parts (wood/leather/cloth/glass) may be used for grip, sheath, comfort, or ritual form, but combat armor/weapon function and mana conduction rely on Zerphinia.

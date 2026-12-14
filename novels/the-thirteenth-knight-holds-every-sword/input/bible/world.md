@@ -252,13 +252,14 @@ The Old Observatory's roof garden: grass, a dwarf apple tree, herb beds, a broke
 unused
 
 
-### Origin myth (canon, 2026-12-06)
-- **Origin Goddess (Aiwa).** Aiwa came from another universe fleeing the Origin Hushborn. She chose Elysmar because its environment could support life. She merged her body and consciousness with Elysmar; Elysmar became a living planet and her consciousness became the planet's mind.
-- **Life and guardian gods.** From Aiwa's remains/essence came mana veins, living beings, and the guardian gods. Guardian gods were shaped human-like because Aiwa judged that form efficient for tool use, language, cooperation, and bearing mana/tenet will (in-story: "the form that can carry will and hand alike").
-- **First war.** Aiwa commanded the guardian gods to fight the Origin Hushborn that followed her. The guardian gods won, but their energy was nearly spent. The Origin Hushborn wounded Elysmar at the south pole and fell into sleep in another dimension. That ancient wound became the root of the later Wound.
-- **Long sleep and humanity.** Hundreds of thousands of Elysmar years later (by Elysmar's orbit around Solis), Aiwa ordered the guardian gods to lock their souls in another dimension so they would not die, and broke their bodies to create the first humans of all races on Elysmar. Their souls are meant to reincarnate when Hushborn recover and invasion begins.
-- **Second invasion era.** About 600+ years before PR 112 (Breach era), the Origin Hushborn began to stir and opened the dimension through the old south-pole wound. Aiwa had already prepared humanity with mana, aura, Tenet, and spirit-bond paths to resist Hushborn. The PR 93 summoning widened the wound further.
-- **Consistency rule:** this myth coexists with existing canon (Ten Sovereigns/hosts, Myrrhen as Wellmother aspect of life-current, Melsche/Void, Sepiroth, Aiwa as planet mind). Do not retcon named facts; reveal myth gradually, no info dump.
+### Origin myth (revised 2026-12-14; full version in rules/world-lock.md section 19)
+- **Melsche first.** A god of Nexus, exiled into a void dimension that existed at this place before Elysmar had its name (secret until arc 16).
+- **Aiwa arrives.** Aiwa comes to Elysmar fleeing Ulmereth, the Origin Hushborn that followed her. She finds the void and makes a covenant with Melsche (secrets.md). She becomes the planet's mind; her body is the world.
+- **Guardian dragons.** From Aiwa's essence come the mana veins, life, and the guardian dragons (not human-shaped; owner order 2026-12-14). Sepiroth, the Dragon of Heaven's Vault, is the best known. Melsche is counted among them.
+- **First war.** The dragons fight Ulmereth. They win but are drained. Ulmereth wounds the south pole and sleeps in another dimension; that is the root of the Wound.
+- **Long sleep and humanity.** During the thousand-year war, the fallen generals enter Melsche's Void by the covenant and become the Pillars. Aiwa locks the dragons' souls in another dimension (they reincarnate when Ulmereth returns) and breaks their bodies into the first humans of all races.
+- **Second invasion era.** About 1000+ years before PR 112 (the Breach, BR 1050), Ulmereth stirs and reopens the wound. Aiwa had already prepared humanity with mana, aura, Tenet and spirit-bond paths. PR 93's summoning widens it.
+- **Consistency rule:** the myth coexists with the Ten Sovereigns, hosts, Myrrhen as the life-current, Sepiroth and Aiwa as the planet's mind. Do not retcon named facts; reveal gradually, no info dump.
 
 ### Languages and culture (owner 2026-12-06)
 - No single native world language. Each nation/region has its own language, accent, script habit, and customs.

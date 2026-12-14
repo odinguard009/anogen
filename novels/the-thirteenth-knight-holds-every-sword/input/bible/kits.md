@@ -14,7 +14,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Pillars:** the Twelve Pillars are listed in section "Unbind and the Pillars"; the registry cannot read them (systems.md section 11).
 - **Labels:** every named weapon, ability, skill, Unbind and job is written in bold brackets on the page (**[Name]**). The Sepiroth Gate is labelled **[Vault Gate]** until the reveal plan allows the name Sepiroth (reveal-guard sepiroth_name), then **[Sepiroth Gate]**. The Door is labelled **[Vacuss Door]** (systems.md section 15). Before the Arc 1 reader reveal, no label that belongs only to Eden's hidden gear appears in his viewpoint (world-lock section 24b).
 - **Descriptions:** write a technique as look, body, effect and limit, and one aura sign. A one-line tag is not a description.
-- **(proposed)** marks a field the assistant chose to complete a kit; the owner approves or changes it. **(none)** marks a field canon does not give, with the reason.
+- Every field the assistant chose to complete a kit is adopted canon (Planner, 2026-12-15); the old "(proposed)" marker is retired. **(none)** marks a field canon does not give, with the reason.
 
 ## The circle and the Year 5 squads
 
@@ -325,6 +325,8 @@ Rules (owner order 2026-12-13): no time limit, no cap on uses, no permanent pric
 | Seraphine Aurenmark | [Unbind: Vael Sarrowen] | arc 8 | none | "Smile bright. Truth bite. Vael." | Mischief swaps all in sight; false Seraphines can speak true lines; training improves number/control | an identity crisis; her public act is not the whole person |
 | Ysolde Lisle | [Unbind: Cathra Ivenmere] | arc 7 | none | "Name sealed. Name read. Cathra." | blank card writes a new reading; training improves clarity and reduces backlash fatigue | a registry breach; she chooses to restore a true name over keeping a secret |
 | Eden Aster Argentine | [Unbind: Evrin Veythrun] | arc 11 | none | "Black door, open. Gold gate, answer. Evrin." | soldier limit breaks; Vault weapon can go into every soldier's hand; shadow/gate command scales with training | the Liora truth in the deeper Vault; he chooses what to carry |
+
+Third awakenings of the originals are placed in systems.md section 14 (Planner, 2026-12-15); the newcomers' ladders are in their own lines below.
 
 Rule: every Unbind is planted by an Omen and a Flicker in earlier scenes of its arc (never in the same scene) and the visible sign appears in the scene. Every Unbind scene states: the belief the character starts with, the event that makes it not enough, a choice made without certainty, the chant and name, one clear change, the time limit and risk, and a later training scene that shows the new weakness. The chant is shown on use. Two Unbinds may appear in one chapter only in major war set-pieces (rare).
 

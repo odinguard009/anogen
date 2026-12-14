@@ -20,8 +20,8 @@ import re
 from common import STORY, read
 
 BIRTH = datetime.date(94, 3, 3)          # PR 94 (only month/day matter; year arithmetic is in PR years)
-REVEAL_CH = 42                           # outline/arc-1.md section 2
-HIDDEN_LABELS = ("[Umra]", "[Exa]", "[Inead]", "[Vacuss Door]", "[Vault Gate]")
+REVEAL_CH = 8                            # outline/arc-1.md section 2 (owner order 2026-12-14)
+HIDDEN_LABELS = ("[Exa]", "[Inead]", "[Vacuss Door]", "[Vault Gate]")  # Umra is shown from REVEAL_CH on; the Thirteenth is known to the reader then
 REQUIRED = ("date:", "id:", "goal:", "conflict:", "payoff:", "hook:", "htype:", "pov:", "type:", "romance:", "comedy:", "world:")
 STATUS = {"LOCKED", "ADOPTED", "PROPOSED", "OPEN", "RETIRED"}
 ANCHORS = {"Dragomira": 1, "Aldous": 3, "Black Reaper": 7, "Krov": 8}
@@ -91,6 +91,50 @@ def ledger_problems(text):
         possible = {eden_age(y, mo, 15) for y in range(lo, hi + 1) for mo in range(1, 13)}
         if a1 not in possible or a2 not in possible:
             out.append(("ERROR", "bible/timeline.md", f"arc {arc}: Eden's age {a1}-{a2} does not fit the dates {dates.strip()}"))
+    return out
+
+
+# Retired facts (owner orders 2026-12-13 and 2026-12-14). A live line that states one as true is an ERROR.
+# A line that says it is retired, superseded or negated is allowed. Logs (decisions, proposals, plot audit) and archives are not scanned.
+RETIRED = [
+    (r"strent[^.\n]{0,40}\btailor\b|\btailor\b[^.\n]{0,40}\bstrent\b", "Strent is not the Tailor (owner order 2026-12-14)"),
+    (r"liora's boy", "the Hush does not hunt Liora's boy (owner order 2026-12-14)"),
+    (r"sends regards", "the Tailor sends no regards to Eden's family (owner order 2026-12-14)"),
+    (r"tailor'?s lullaby|the tailor hums", "the Tailor has no lullaby (owner order 2026-12-14)"),
+    (r"thirty-one veils|dozens of veils", "the Thirteenth has killed over two hundred Veils (owner order 2026-12-14)"),
+    (r"piers holt", "Piers Lund, Year 5 (proposals T, R6)"),
+    (r"address and contract", "a Vault Card is a storage key (owner order 2026-12-14)"),
+    (r"mana-keyed|bound to one person", "Vault Card rule: listed holders plus seal word (owner order 2026-12-14)"),
+    (r"city watch office", "the Rangers are scouts (proposals T, R9)"),
+    (r"600 words of action|600 action words|600-word battle", "battle minimum is 500 action words (owner order 2026-12-14)"),
+    (r"chapter 600\b|ch 600\b|ch 563\b|ch 588\b", "retired chapter pins (owner order 2026-12-13)"),
+    (r"wendell[^.\n]{0,60}(wears|wore|took the identity)", "Wendell is not a body the Tailor wears (owner order 2026-12-14)"),
+    (r"ch(apter)? 30 \(duke interlude\)", "v6 chapter 30 is Clara's (arc 1 v6)"),
+    (r"\\belsmar\\b", "the planet is spelled Elysmar"),
+    (r"\[Unbind: (Auda|Tirra|Ressa|Esk|Durn|Vant|Cathra|Vael|Hesk|Mirren|Ilm|Orrin|Evrin)\]", "one-word Unbind names are retired; use the full name (owner order 2026-12-14)"),
+    (r"keeper.s mantle|keeper.s lattice|vault conduit|aultra", "retired generic or unapproved names (owner order 2026-12-14)"),
+    (r"before worlds|pour into every world|devoured worlds|every world eaten|dead world", "Nexus-leak phrasing: the Ten keep the balance of Elysmar (owner order 2026-12-14)"),
+    (r"sunward guard", "Sunward Guard is retired; Sanctuary Wardens (owner order 2026-12-13)"),
+    (r"\bBR 550\b|more than 600 years|500-600 years", "the Breach is BR 1050; the invasion is more than 1000 years old (owner order 2026-12-14)"),
+    (r"(a|the) veil( of the [a-z ]*cell)? killed liora|veil of the [a-z ]*cell killed her", "Liora was killed by a Hierarch, Vennaq, not a Veil (owner order 2026-12-14)"),
+]
+RETIRED_NEG = re.compile(r"\b(retired?|superseded|replaces|no longer|not|never|no|former|old|was|were|negated)\b", re.I)
+RETIRED_EXEMPT = ("output/archive/", "proposals.md", "process/decisions.md", "process/records/plot-audit.md", "process/records/releases.md")
+
+
+def retired_problems(name, text):
+    """A retired fact is an ERROR unless a negation word sits within 40 characters before it in the same line."""
+    out = []
+    if name.startswith(RETIRED_EXEMPT):
+        return out
+    for i, line in enumerate(text.split("\n"), 1):
+        for pat, msg in RETIRED:
+            for m in re.finditer(pat, line, re.I):
+                before = re.split(r"[.;]", line[max(0, m.start() - 40):m.start()])[-1]   # same clause only
+                after = re.split(r"[.;]", line[m.end():m.end() + 40])[0]
+                if RETIRED_NEG.search(m.group(0)) or RETIRED_NEG.search(before) or RETIRED_NEG.search(after):
+                    continue
+                out.append(("ERROR", f"{name}:{i}", "retired fact stated as live: " + msg))
     return out
 
 
@@ -166,6 +210,10 @@ def run():
         if rel.startswith("sources/") or rel.startswith("research/"):
             continue
         out += text_problems(rel, read(p))
+        out += retired_problems(rel, read(p))
+    for p in sorted((STORY.parent / "process" / "records").glob("*.md")):
+        rel = "process/records/" + p.name
+        out += retired_problems(rel, read(p))
     out += register_problems(read(STORY / "rules" / "world-lock.md"))
     out += series_problems(read(STORY / "outline" / "series.md"), arc_files)
     out += anchors_stated(read(STORY / "bible" / "systems.md"))

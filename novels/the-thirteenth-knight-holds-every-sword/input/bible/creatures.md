@@ -40,7 +40,7 @@ These are the Hush and its Hushborn. The public does NOT know they wear human fa
 - Counters: depth charges, mana nets, hull wards, searchlights/mana lamps, sonar-like mana ping, sealed compartments, and flight-spirit/heavy-aircraft recon when weather allows.
 #### Layer 3: the general-class monsters
 
-A general-class monster is a **Hierarch**: a Hushborn mind with human-level thought and one theme borrowed from a dead world. Seven are known. They are not bigger Husks; they plan. Never introduce one without an earlier silhouette, sound or report.
+A general-class monster is a **Hierarch**: a Hushborn mind with human-level thought and one theme of its own. There are twelve seats (the table in this section). They are not bigger Husks; they plan. Never introduce one without an earlier silhouette, sound or report.
 
 | General | Plain sentence at first use | Theme and obstacle | How it is met | On page |
 |---|---|---|---|---|
@@ -103,11 +103,11 @@ The Hush is not omniscient. It is a predatory system with a command model, and e
 
 **Great Spirit of Elysmar.** The deep mana veins hold a great spirit (public and Eden's view; its link to the planet's mind is secret until arc 15, bible/characters.md). It wants to help end the invasion. It divided itself into mechanical beast-spirits, and each one bonds with a chosen knight (not all can bond). Bond requires conviction + mana depth (usually 3 tones+).
 
-**Every spirit beast is MECHANICAL and MAGICAL, and is an ANIMAL.** It is never human-shaped, and no mode of it is human-shaped. It has a plain animal body built from magical machinery: plate, joints, cables, a glowing core in the chest, and eyes of light. Its nature is shown in its name and its movement, not in speech.
+**Every spirit beast is MECHANICAL and MAGICAL, and is a MYTHIC BEAST** (wolf, stag, owl, serpent, fox, panther and others; owner order 2026-12-14). A mechanical Zerphinia body anchors any being that has no flesh in this world. It has a mythic beast's body built from magical machinery: plate, joints, cables, a glowing core in the chest, and eyes of light. Its nature is shown in its name and its movement, not in speech.
 
-**No human shapes.**
+**Human shapes are rare.** At most one spirit in a hundred has a humanoid form, and no Year 6 bond has one. No spirit is a dragon: dragons are the gods' own bodies (owner order 2026-12-14).
 
-**Look and aura of spirits (owner order 2026-11-29).** Each spirit beast looks cool and carries aura: its eyes light, its plates hum, the air bends a little around it when it comes. Its aura is the knight's will made visible. Show it at its call (one flash, one hum) and keep the sign short after. Every spirit beast is an animal. No spirit has a human-shaped form, a centaur form, or any mode with a human torso (owner order 2026-11-29, centaur mode canceled).
+**Look and aura of spirits (owner order 2026-11-29).** Each spirit beast looks cool and carries aura: its eyes light, its plates hum, the air bends a little around it when it comes. Its aura is the knight's will made visible. Show it at its call (one flash, one hum) and keep the sign short after. Every spirit beast is a mythic beast. No spirit has a human-shaped form, a centaur form, or any mode with a human torso (owner order 2026-11-29, centaur mode canceled).
 
 #### Three ways a spirit beast is used (Eidolon-style)
 
@@ -119,7 +119,7 @@ The Hush is not omniscient. It is a predatory system with a command model, and e
 
 **Combat style belongs to the user.** Each spirit's fighting style is shaped by its knight: a spirit fights the way its knight fights (Eden's horse is calm and ends fights in one stroke; Felix's panther moves in silence; Rowan's lion takes blows on its shoulders). The outline and the scene card set this for each chapter.
 
-**Not all knights bond.** Only main knights and some masters. Ordinary soldiers do not.
+**Not all knights bond.** Bonds come from the Year 6 contract at Hallowcrest (arc 3): 91 of the top 100 Year 6 students by rank bond; Eden and the eight others do not. Eden tries to call a spirit at his Lineday and nothing answers: he has no bond, and the academy records him as a student who failed the contract (owner order 2026-12-14). His horse [Corvine] is not a spirit (see the Door gear note). Masters and adults keep their spirits; ordinary soldiers do not bond.
 
 #### The contract (owner order 2026-11-29)
 
@@ -131,7 +131,7 @@ A bond is a promise between a knight and one fragment of the great spirit. It is
 
 #### Per-character spirit beasts (mechanical; name in brackets; modes)
 
-- **Eden Aster Argentine: [Corvine]**, black mechanical horse. Two modes only: (1) base form, a rideable mount, black with a faint gold line on the harness, which he calls and rides (Goten-style: it comes when needed, alone or with his armor); (2) armor layer, black barding and plate that folds over his back and shoulders in one beat (Varikion-style). No centaur mode and no weapon mode. When Eden rides it, [Exa] grows into a jousting lance ([Tilt Charge]); that is Exa's own change, not a Corvine mode. Corvine is separate from [Exa]: Exa is Eden's void power, not the horse. Sense: a path heard in the dark. Aid: a short charge that a crowd cannot stop.
+- **Eden Aster Argentine: [Corvine] (not a spirit; Door gear)**, black mechanical horse that comes up out of his shadow like [Exa] and [Umra]. Two modes only: (1) base form, a rideable mount, black with a faint gold line on the harness, which he calls and rides (Goten-style: it comes when needed, alone or with his armor); (2) armor layer, black barding and plate that folds over his back and shoulders in one beat (Varikion-style). No centaur mode and no weapon mode. When Eden rides it, [Exa] grows into a jousting lance ([Tilt Charge]); that is Exa's own change, not a Corvine mode. Corvine is separate from [Exa]: Exa is Eden's void power, not the horse. Sense: a path heard in the dark. Aid: a short charge that a crowd cannot stop.
 - **Lysette Maren Hollen: [Vesper]**, white mechanical falcon of light. Mode 1: rides on her shoulder; a small carrier for her black book and pencil. Mode 2: wing-layer that makes a short glide. Mode 3: a light cannon in the shape of a falcon's beak (Witness aid). Sense: a light seen in the dark (the Witness plant).
 - **Rowan Tallis: [Helio]**, golden mechanical lion. Mode 1: mount, big and slow, for carrying wounded students. Mode 2: armor layer of gold plate on the chest and shoulders, with a lion-head shield front. Mode 3: a second broad shield face beside [Sunward] (owner order 2026-12-13). Sense: a warm pull toward people who are hungry. Aid: Dawnbreak light.
 - **Felix Ashgrove: [Murk]**, shadow mechanical panther. Mode 1: carries the rifle [Nera] inside its shadow; it brings the rifle up when Felix puts two fingers on the floor. Mode 2: a low sleek vehicle for escapes at night. Mode 3: a silent armor layer of dark plate. Sense: the path of a moving figure heard through a wall (the trail). Aid: silence.
@@ -155,7 +155,7 @@ Reveal: the beasts are fragments of a spirit that is the planet's mind. Public a
 
 - Spirits are never always with their knight and never appear only in titan fights.
 - Every spirit is a magical mechanical animal, never human-shaped. No spirit has a centaur or human-torso mode (canceled 2026-11-29).
-- Each spirit has a base form plus at most two transform modes. [Corvine] has only its mount form and its armor layer.
+- Each spirit has a base form plus at most two transform modes. [Corvine] is Door gear and is not in this rule (it comes from the shadow, not from a bond).
 - A spirit's style is set by its knight, not by the spirit alone.
 
 
@@ -164,12 +164,12 @@ Reveal: the beasts are fragments of a spirit that is the planet's mind. Public a
 ### The Ten Sovereigns (creator gods; lore reference). Hosts: bible/creatures.md. Reveals from arc 12 on.
 
 #### The Tenfold Covenant
-Before worlds, ten Sovereigns stood in the Tenfold Covenant: a tree of ten domains, each a root of reality. Together they made worlds. The Dragon Sepiroth kept the covenant's records and its treasury, which is why the Vault (and Eden's Gate) bear its name.
+Long before Elysmar had its name, ten guardian gods stood in the Tenfold Covenant: a tree of ten domains, each a root of reality. Together they kept the balance of Elysmar. The Dragon Sepiroth kept the covenant's records and its treasury, which is why the Vault (and Eden's Gate) bear its name.
 
 Names: the Emperor's true name is Melsche. The shadow power is called Vacuss Door on the page; "Vacuss" is the Emperor's own word for it, and mortals who heard it through the Iron King's rite remember only that word (the true name Melsche is revealed in arc 11). Mortals remember none of the rest; the Lumen faith remembers one god (Ashkar).
 
 #### The Ten (domain; what they made; where body and will are now)
-1. **Melsche, the Emperor of Void** (Eden is his reincarnation; Eden leads Thirteenth Vigil and the 12 Pillars obey Eden/Emperor) (a soul of the Void; always in black armor; lord of the Twelve Pillars). Ending. Made the Void, the boundary that lets things finish. Body: the Void and the Throne of Nothing. Will: never bound; gave itself to unborn Eden (PR 93).
+1. **Melsche, the Emperor of Void** (Eden is his reincarnation; Eden leads Thirteenth Vigil and the 12 Pillars obey Eden/Emperor) (a soul of the Void; always in black armor; lord of the Twelve Pillars). Ending. The guardians believe he made the Void, the boundary that lets things finish; the truth is in secrets.md (covenant, reveal arc 16). Body: the Void and the Throne of Nothing. Will: never bound; gave itself to unborn Eden (PR 93).
 2. **Sepiroth, the Dragon of Heaven's Vault.** Keeping. Made memory, Heaven Gate and the Vault; Valkyries are its knights. Will: bound to the Vault's gate, which passes down the Valkyrie gatekeepers; Liora held it, then Eden (at her death).
 3. **Myrrhen, the Wellmother.** Flow. Made life-current. Dissolved her body into Elysmar as mana so mortals could make (Tenets). The Rejection is her body's instinct. Will: bound in a mortal line (now Clara Belmont).
 4. **Kaelthos, the Forgefather.** Form. Made matter and bodies. Body: Halveren's Crownspine. Will: Han Shuzhen of Qianlu.
@@ -178,7 +178,7 @@ Names: the Emperor's true name is Melsche. The shadow power is called Vacuss Doo
 7. **Niveth, the Dreamer.** Mind. Made thought and dreams; Eden's dream rooms exist in her domain. Will: Ishani of Saravant.
 8. **Thalos, the Tide.** Sea and weather. Deep water refuses the Hush (why deep sea breaks veins). Will: Admiral Kirana of Jayavara.
 9. **Aurelune, the Gardener.** Beginning. Made the first garden; left a seed "for when an ending and a keeping agree". Will: Lysette Hollen (dormant).
-10. **Kaurveth, the Starving King.** Want. Made desire; his want became hunger and he devoured worlds (the Devouring). Body: imprisoned beneath the Void as the Hush, driven by Hierarchs. Will: bound in a mortal line, now Ambrose Kell. Body and will reunited on the empty throne = every world eaten.
+10. **Kaurveth, the Starving King.** A guardian dragon of Want, corrupted by Ulmereth (owner delegated decision, 2026-12-14): its want became Ulmereth's hunger, and in the Devouring it ate the south lands. Body: sunk beneath the Void as the Hush's core, driven by the Hierarchs. Will: bound in a mortal line, now Ambrose Kell. Body and will reunite on the empty throne = the lands eaten again.
 
 #### The Binding of Thrones (about 3,000 years before the Breach)
 After the Devouring and the long war, Vehra wove a treaty: every god's will is sealed into a mortal soul on Elysmar (the world Myrrhen had made of herself) and passes on the host's death to a resonant mortal. Gods may act only through mortal hands and consent. A god inside a person is a **Throne**; the host is a **Throne-bearer**. Exceptions: Melsche stayed free as the lid over the Hush; Sepiroth was bound to a gate, not a person. Vehra meant the Binding as a leash. She did not foresee mortals mastering their gods.
@@ -187,10 +187,10 @@ After the Devouring and the long war, Vehra wove a treaty: every god's will is s
 After the Devouring, Melsche wanted the eaten worlds' remnants ended (mercy); Sepiroth wanted them kept (memory). War across worlds. They coexist in Eden because they occupy different rooms of him: Melsche's essence is the outer wall that wraps his soul against the Rejection; Sepiroth lives behind the Gate, a door inside. Eden's own soul is the hall between them. They can only reach each other through him (the source of their bickering, and of the dream geography: the Tutor's board at the edge of nothing, the Dragon at the Vault gate).
 
 #### Why the Breach
-Melsche's weariness thinned the throne (BR 550, the Breach); Kaurveth's body pushed up at the pole, where Heaven Gate's nearness thins the sky. Vehra, through Volkhovar's oracle line, gave the Iron King the Rite (PR 93) to drag Melsche off his throne: with Ending gone and Keeping hidden, she could reweave the world without mortal will.
+Melsche's weariness thinned the throne (BR 1050, the Breach); Kaurveth's body pushed up at the pole, where Heaven Gate's nearness thins the sky. Vehra, through Volkhovar's oracle line, gave the Iron King the Rite (PR 93) to drag Melsche off his throne: with Ending gone and Keeping hidden, she could reweave the world without mortal will.
 
-#### Why the Rejection rejects Valkyries and Void-born
-Mana is Myrrhen's body; it accepts only what she birthed. Valkyries and Void-born are foreign. Eden lives because Void wraps him (absence cannot be refused). At the end Myrrhen accepts him (arc 16).
+#### Why the Rejection rejects Valkyries and the bound souls
+Mana is Myrrhen's body; it accepts only what she birthed. Valkyries and the bound souls of fallen generals are foreign. Eden lives because Void wraps him (absence cannot be refused). At the end Myrrhen accepts him (arc 16).
 
 #### Vault floors
 Ten floors, one per Sovereign's seal: 1-3 after the seal's first crack (arc 6), 4-6 in the deep Vault (arc 11), 7-9 in arcs 12-13, 10 (Aurelune's seed, opened with Lysette) in arc 14.
@@ -318,15 +318,15 @@ NOTE 2026-11-25: each invader's side effect on the victor and the armor feature 
 NAMING (owner order 2026-12-01; input/rules/world-lock.md section 3): the main name is **Hushborn**. The kinds are Husk, Stalker, Choir, Veil, Hierarch, plus the Mawgate (a tunnel, not a creature). The dead land is the Pale. "Gray" is only a color. A dead Hushborn or a victim becomes gray dust, never ash. In a chapter, say Hushborn first and the kind second.
 
 #### The Hush
-- Beneath the Void lies the Hush: sediment of everything the Void unmade but never finished erasing. Gray, soundless, starving remnants of dead worlds.
-- The Emperor of Void's throne pressed the Hush down. Over aeons he grew weary; his weight thinned. In BR 550 (the Breach) the floor cracked at Elysmar's south pole (the Wound), because Heaven Gate's nearness made Elysmar's sky "thin" there. The Hush rose: the First Breach.
+- Beneath the Void lies the Hush: sediment of everything the Void unmade but never finished erasing. Gray, soundless, starving remnants of the Hush's world-sediments.
+- The Emperor of Void's throne pressed the Hush down. Over aeons he grew weary; his weight thinned. In BR 1050 (the Breach) the floor cracked at Elysmar's south pole (the Wound), because Heaven Gate's nearness made Elysmar's sky "thin" there. The Hush rose: the First Breach.
 - PR 93: the Iron King's summoning dragged the Emperor across, through the Hush. The channel tore the Wound wider. Since then the Hush moves several times faster. Okarune and Selvara fell in those 19 years.
 - Hushborn eat mana and sound. Where they feed, land turns gray (the Pale), rivers still, birds drop silent.
 
 #### Why they come
 1. Hunger, and the Rejection: Elysmar's mana unmakes foreign beings. Hushborn survive only by draining land until it can no longer refuse. They must keep eating.
-2. The throne: Kaurveth, the Starving King, wants to sit on the empty Throne of Nothing. He needs the Crown of Nothing, the Emperor's essence, which now wraps Eden. With it, the Hush would pour into every world.
-3. So they hunt the vessel. Veils are scouts. The front deliberately stalls before Verandel: Kaurveth wants the essence intact, and the Hush fears the Void it was crushed under (reveal arc 6).
+2. The throne: Kaurveth, the Starving King, wants to sit on the empty Throne of Nothing. He needs the Crown of Nothing, the Emperor's essence, which now wraps Eden. With it, the Hush would pour into the living lands.
+3. So the Hush searches for the vessel of the essence without knowing who or where it is, and hunts the Thirteenth, the killer of its Veils, as a stranger. Veils are scouts. The front deliberately stalls before Verandel: Kaurveth wants the essence intact, and the Hush fears the Void it was crushed under (reveal arc 6).
 
 #### Spread
 It moves through the mana veins in rock. Fast on land, very slow over deep ocean. Land bridges and straits are where wars are fought.
@@ -337,7 +337,23 @@ It moves through the mana veins in rock. Fast on land, very slow over deep ocean
 - Choirs: bloated nodes that "sing" silence over a battlefield, killing voice commands and spell chants. Kill the Choir and sound returns in a rush.
 - Mawgates: living tunnels that move Husks under walls.
 - Veils: infiltrators.
-- Hierarchs: generals with human-level minds and a theme borrowed from a dead world. Seven known. General-class monsters and the key enemy figures are in `bible/creatures.md` (owner order 2026-11-29). In arc 1 the general is Tharn, the Nest-Keeper: a silhouette in ch 34 and a blocked nest in ch 42; never fought face to face in arc 1.
+- Hierarchs: generals with human-level minds, twelve seats (owner order 2026-12-14). Each seat leads its own legion; rank is seat seniority, not power. Hollow Marshals (R10) lead two or more seats' legions together. Only living Hierarchs are named on the page. The seat table (proposals.md Y3; names PROPOSED):
+  | Seat | Hierarch | Legion | Limit | Counter | First on page |
+  |---|---|---|---|---|---|
+  | I | Tharn, the Nest-Keeper | Mawgate nests | needs a nest in reach | close the nest | arc 1 |
+  | II | Vennaq (killed Liora, PR 104) | flood-born Veils of the marshes | needs water to move | drain the marsh | arc 11 |
+  | III | Sorrow-of-Tides | tide-Veils that drown roads | slow on dry land | dry ground | arc 3 |
+  | IV | Oss, the Faceless Hand | Veils that copy a loved face | one face at a time | the middle name | arc 4 |
+  | V | Choir-Commander Ivrann | the Choirs (silence) | sound only | hand signs | arc 6 |
+  | VI | Graft-Lord Dreme | grafts that turn people (graft flesh from the Tailor's Gray Grafts) | needs a living host | cut the graft | arc 7 |
+  | VII | Winter Scold | frost fields | fire burns the frost | fire | arc 8 |
+  | VIII | The Sleepless Tithe | dream-harvesting | needs a sleeper in sight | wake the sleepers | arc 9 |
+  | IX | Stonehollow Maw | walls and bridges | cannot climb | ladders | arc 10 |
+  | X | Debt-Warden Lusk | signed words turned into debts | needs a signed word | the unsigned word | arc 12 |
+  | XI | Shade-Gerent Vasq | shadows that carry Veils | fails in full lamps | a full lamp | arc 13 |
+  | XII | Nightwake Orm (reserve) | takes the field when a line falls | sleeps at dawn | dawn | arc 14 |
+  Veils for each legion are made in the Tailor's Norhaven workshops. The Tailor is a spymaster outside the ranking. S2 holds: no seat knows Eden.
+  In arc 1 the general is Tharn, the Nest-Keeper: a silhouette in ch 34 and a blocked nest in ch 42; never fought face to face in arc 1 (owner order 2026-11-29, restored 2026-12-14).
 - Kaurveth: never seen north of the pole. Secretly the fallen tenth Sovereign, god of Want (bible/creatures.md; reveal arc 12). The Hush is his body; his will is bound in a mortal, Ambrose Kell (reveal arc 13).
 
 #### Veils
@@ -346,7 +362,7 @@ It moves through the mana veins in rock. Fast on land, very slow over deep ocean
 - Tells: shadow does not move with breath (Vacuss Door senses it at a glance); true gray form in Inead's light; cannot speak the victim's middle name; the eyes go flat gray for ONE breath in clean light (a mana-lamp at full white, a ward-lamp's white light, or Inead's gold light; ordinary sun and fire do not do it); animals that loved the victim avoid it. Say "the eyes went gray", never "ash".
 - The target does not survive a completed identity-taking process (no tether, no pull-back). Investigation must distinguish the original human, the time/circumstances of disappearance or death, the identity currently used by the Veil, and evidence connecting the Veil to the stolen identity. The tells are not automatically obvious to every character.
 - Gray Grafts (bible/groups.md) are slivers of Veil flesh; grafted humans slowly become Hushborn.
-- The Tailor: Kaurveth's spymaster, oldest Veil in Halveren, recorded since PR 40. Sits on the Ashen Crowns high council in Norhaven and never enters Solmarch (owner order 2026-12-14). Sent the Solmarch cell to the Saltmill bridge (PR 104); the Veil that killed Liora was his, not his own body. Does not know Eden is alive or who the Thirteenth is; the Hush knows nothing of Eden (owner order 2026-12-14).
+- The Tailor: Kaurveth's spymaster, oldest Veil in Halveren, recorded since PR 40. Sits on the Ashen Crowns high council in Norhaven and stays outside Solmarch in arc 1 (owner order 2026-12-14: outside Solmarch if possible) (owner order 2026-12-14). Sent the Solmarch cell to the Saltmill bridge (PR 104); the Hierarch Vennaq (PROPOSED name), a top Hushborn drawn by the sign of the Emperor of Void, killed Liora at the Saltmill bridge (PR 104); the Duke wounded it badly and it escaped; the revenge is the arc 11 battle with the Duke and Eden. Does not know Eden is alive or who the Thirteenth is; the Hush regards Eden as unrelated to the Black Reaper and the Thirteenth Vigil (owner order 2026-12-14).
 
 
 #### Veil look and manner (owner order 2026-11-25; used from arc 1 ch 1)
@@ -361,3 +377,35 @@ A Veil looks right at first and wrong the longer you watch. Skin like paper; one
 #### Public silence (owner order 2026-11-29)
 
 The public knows the Pale, the Wall, the silence and "bad luck". It does NOT know that things wear human faces. Veil and graft reports go into Form 13-B, sealed by the Crown Register and the Crown Police. Open panic would empty the food lines, start a run on the wells, and give the Ashen Crowns proof that the crown hides the Void Host. Newspapers write "lawlessness" (ch 27), never "Veil". A character who says "Veil" in a crowded room creates a problem, not a solution. In a scene, one of the two tells does the work: the middle name a Veil cannot say, or the gray eye in clean light.
+
+## Mana beasts (owner order 2026-12-14): wild creatures mutated by mana
+Kind: FACT (this section is the catalog; the rule for every mana beast). Names follow the owner's example of field-hunting catalogues. Each name passed the grep check (0 hits before this section).
+**The rule.** Mana veins and wells mutate ordinary beasts. A mana beast is never a monster from another world: it is a creature of Elysmar whose body took in mana. Raw, a mana beast is poisonous to eat: its flesh, blood or gland carries a mana bloom that burns the throat, stops the heart's rhythm, and in strong cases blackens the tongue. Cooked or treated by a licensed apothecary (the Medical Corps's trade, Order of the Lamp) or a Hallowcrest herbalist with a stone-lit still, the same part becomes an elixir, a salve, or a medicine. The treatment is a process with three steps: bleed, bloom-strain, slow-boil. Skipping a step leaves the poison. Only a trained handler may cut one; an untrained hunter who eats one dies (scene rule: show the burning first, then the remedy).
+**Who uses them.** Medical Corps (cures and salves), knight orders (field stamina and fire-proof salves), Ashen cells (poisons from raw bloom, grafted into victims as Gray Grafts' cover), the Pale-clinics (remedies for Pale sickness, arc 12 onward).
+**The catalog.** Name; kind; raw effect; treated form; where it lives; first arc on the page.
+| Name | Kind | Raw (poison) | Treated (use) | Lives | First arc |
+|---|---|---|---|---|---|
+| Glimmerhorn | a stag with a horn of light | the horn's bloom stops a heartbeat for a minute | a horn-essence elixir that steadies a heart in shock | the north forests of Verandel | 4 |
+| Rathvine | a vine beast that climbs and ropes | sap blinds for an hour | the vine's root becomes a salve that closes scars | the marsh edges (Solmarch lowlands) | 2 |
+| Mossfang | a moss-furred wolf | fang venom freezes the blood in the veins | a fang tonic that warms cold wounds | the Crownspine snowfields | 9 |
+| Ashmaw | a fire-breathing lizard | its gut burns the throat black | the ash-gland becomes fire-proofing salve for armor and gloves | the Okarune hills | 14 |
+| Emberlark | a bird that nests in lamp-smoke | its feathers carry a smoke poison | the feathers, boiled, become a sleep draught for the sick | the lower city roofs | 3 |
+| Sunspore | a mushroom colony that grows on light | spores blind | the cap becomes a lamp-oil that lasts a night | the Lumen temples' gardens | 5 |
+| Thornback | a tortoise with spiked shell | the shell's dust cuts the lungs | the shell, ground and pressed, is a plate-salve against the Chill | the Akizane coasts | 11 |
+| Glowtusk | a boar with light-tusks | the tusk bloom burns the skin | the tusk becomes a fever medicine | the Verandel farms | 2 |
+| Sporeskiff | a flat jelly that glides on water | its slime paralyses | the dried jelly is a bandage that stops bleeding | the lake shores (Silverfell lake) | 6 |
+| Driftray | a manta that swims in mana-storms | the barb delivers a numbing bloom | the barb, sharpened, becomes a ward-needle used by Medical Corps | the Middle Sea | 8 |
+| Frostgill | a fish with frost-scales | its scales freeze the throat | the scale-powder is a cold-cure for the Pale-touched | the Narrow Ice | 12 |
+| Bellmoth | a moth with a chime-wing | its dust deafens for days | the wing-scales steady nerves (the calming draught) | the Solmarch bell towers | 3 |
+| Mireback | a turtle-like swamp beast | its musk is nerve-poison | the musk, cut with honey, is a painkiller | the Verandel marshes | 7 |
+| Quillbloom | a bloom that shoots barbs | the barb tips carry a slow poison | the barb-root is a blood-cleanser | the dry hills of Ruhnmara | 10 |
+| Stormtail | a lizard that rides lightning | the tail's charge stops the breath | the tail-gland is a storm-battery seed for lamps | the Jayavara isles | 13 |
+Rules for the catalog: a new mana beast needs a row here (name, raw, treated, habitat, arc) before it appears on the page. No mana beast is a spirit: spirits are bonded beasts from Stillwater (creatures "Spirits and bonds").
+
+### Void Knight roles (owner order 2026-12-14)
+The Void Knights (the Pillars and the soldiers of the Sleeping Legions) do four jobs for Eden:
+1. **Area security.** A cordon of Void Knights holds the approaches to a mission area (combat.md, Eden as commander). The Pillar at the strongest post commands them.
+2. **Information.** Vesk (Pillar X) leads the espionage knights. They enter a person's shadow and hide there, and listen. Only a master-rank fighter notices that a shadow is occupied; everyone else sees nothing. Reports come back through the Void (Eden's shadow), never by letter.
+3. **Veil hunting.** A Veil's shadow lags and does not lie flat (creatures, Veil tells). Void Knights track the lag; a Pillar takes the Veil once it is found. A Veil cannot hide in a shadow a Void Knight is already in.
+4. **Eden's own fights.** Eden fights alone when the cordon cannot hold or the clock is short. He does not wait for the squads.
+Rules: a Void Knight that is seen is a scout, not a secret; a shadow occupied by a knight can be left only when the knight is called back; no Void Knight serves a living person's will without Eden's order.

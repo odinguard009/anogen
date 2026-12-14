@@ -17,7 +17,7 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
   6. Founders' Day parade (12 June): a Veil inside the parade's identity checks; Eden stops it unseen; Lysette's rule catches a second.
   7. Resolution: one case goes to the family, one to the absent owner's earlier instructions; a provisional protocol passes in Verandel with a visible loophole (cross-border cards).
 - **Cost and aftermath:** A clerk's family learns she died in October; Rowan's loss at the Lists is public; Eden's first real fight with Lysette about secrecy (no reveal).
-- **Clues planted and paid:** Plants: the Tailor's lullaby again; Kell's donor lists; Lirenne's crest near Rowan. Pays: Corby's testimony; the arc 1 call list.
+- **Clues planted and paid:** Plants: the Ashen forger's copy of a hand again; Kell's donor lists; Lirenne's crest near Rowan. Pays: Corby's testimony; the arc 1 call list.
 - **Quiet-life scenes:** Lists training, the roof garden in spring, a summer posting told in passing.
 - **Romance state:** Eden-Lysette friendship with friction; Lysette's love for Rowan fades with kindness; Rowan-Clara steady; Felix-Seraphine first laugh.
 - **Unbinds (kits.md):** None (Omens and Flickers only).

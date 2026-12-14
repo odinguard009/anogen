@@ -37,7 +37,7 @@ Theme: mending. Staff [Mora] and compact sidearm [Renn] from the start; later me
 Greataxe [Garr] used one-handed. Loose, sloppy-looking stance until he names a target and a deadline; then very still, very fast, every cut at the hilt or the joint. Rhythm: a long pause and then one sentence. Signatures: Sentence (target and deadline; his blade will not miss before it), Ninth Bell (many targets, one deadline, 193). Weakness: a deadline he cannot meet costs him for days; after 200 he lacks two fingers and must adapt grips. Growth: comic dad (1-190); showpiece (193); fights left-handed-heavy (200+); with Eden back to back (601-650). Spotlight: 193-194; 251 (the tent); 640 holds a pass while Eden fights a titan.
 
 #### King Theodric IV: "the Last to Draw" (Tamu, Oru)
-A plain gray sword that grows heavy for whoever attacks him. Stands still and lets enemies tire. Rhythm: one step for every ten of theirs. Weakness: old injuries, a king's duty not to fight. Spotlight: 343 draws for the first time in over twenty years ([Unbind: Orrin]) and 345 refuses to hand Eden over; 694 stands in Kremhold's gate while Eden goes in.
+A plain gray sword that grows heavy for whoever attacks him. Stands still and lets enemies tire. Rhythm: one step for every ten of theirs. Weakness: old injuries, a king's duty not to fight. Spotlight: 343 draws for the first time in over twenty years ([Unbind: Orrin Caldwyn]) and 345 refuses to hand Eden over; 694 stands in Kremhold's gate while Eden goes in.
 
 #### Dame Hildegard Ostwald: "the Bell Warden"
 Half-blind; fights by sound. The three gray orbs [Iri] hum in the air round her; she hears where the echo bends around bodies. ("Bell Warden" is the students' nickname for her, not a weapon.) Spotlight: 194 holds the academy gate during the coup with first-years behind her.
@@ -103,3 +103,18 @@ Goal: other main characters get concrete, scene-usable ability/weapon detail (no
 - **Hildegard (three gray orbs)**: defensive/observation orbs, control space and warnings; concentration-limited.
 
 Rule: every major fight gives allies clear tactical contributions (not just Eden). Show limits/costs on page.
+
+
+## Eden as commander: squads and Pillars (owner order 2026-12-14)
+On a mission Eden fights as a general first. He sets a cordon before he moves: three posts (one squad each) at the approaches, a Pillar at the strongest post, and a clock (the lamp, the bridge, the tide) that he states aloud. He gives short orders (one word, one hand sign), and the squads fight as one team: the lancer holds the line, the shield takes the blow, the Pillar strikes the commander's target. He takes a fight himself only when the cordon holds and the clock allows it. Cost: the squads take the blows he avoids; a lost post changes the plan. A mission card names the posts, the Pillar, the clock and the order words.
+## Eden and Melsche: chess in dreams (owner order 2026-12-14)
+In the dreams of the Void, Eden and Melsche play chess on a board that is also a battlefield: each piece is a squad, each move a cordon. Melsche never fights him for real; he plays. The games are how Eden learned to read a field, a clock and a flank before he draws. The habit shows on the page as a short line of thought (one move ahead, two posts ahead), never as a list.
+
+### When Eden fights with his army (owner order 2026-12-14; reference: Jinwoo and Ashborn's shadow soldiers in Solo Leveling)
+Eden fights the main threat alone, in front. His soldiers (Void Knights and the Sleeping Legion, called from the Void behind his shadow) fight the rest of the enemy at the same time and protect the people in the mission area. The reference is Jinwoo: his shadows take the footsoldiers and guard the allies while he keeps the strongest enemy for himself.
+Rules for a scene:
+- Eden does not hide in his shadow. He calls Umra up in one beat and stands in the front.
+- He gives orders in short words while he fights; two or three Void Knights hold his flank and watch the nearby shadows.
+- The soldiers do not take his duel. A Pillar (Vesk, Gorrath or Mirelle when opened) commands the soldiers that face the main enemy's lesser units.
+- Cost: Chill for Eden; the soldiers are spent and must return to the Void; a soldier that is broken goes back for good (creatures, Void Knights).
+- The card must name: the main threat (Eden's), the soldiers' task, the people protected, and the clock.

@@ -3,15 +3,17 @@ Kind: FACT | Owns: hidden truths (what is true but not yet known) | Not here: wh
 
 
 ## Hidden truths
+- COVENANT OF THE LID AND THE HEARTH (owner decided option 1, 2026-12-14; reveal arc 16): Melsche holds the Void as the lid over the Hush's source. Aiwa gives him a mortal hearth, a bloodline that carries his memory of Nexus. In return the Void takes only those who choose to stay (the fallen generals' souls are there by choice), and his help against the Hush is owed. Eden is the hearth Aiwa chose, so the lid needs a living heir: at the end Eden inherits the covenant and passes it to his children (the sequel). Kaurveth: a guardian dragon corrupted by Ulmereth (owner delegated, 2026-12-14). Ulmereth: the Origin Hushborn (name chosen by the owner, 2026-12-14).
 Reveal arcs, plants and mechanisms: input/outline/reveals.md (wins on placement). Guards: rules/reveal-guard.json.
 
 - A middle name links a person to the planet's mind (Aiwa) and gives one planetary power; Veils cannot speak anyone's middle name | known by: the Dragon, the Tutor, the Mother | reveal: hints arcs 1-6, explicit arc 12 (reveal-guard middle_name_planet)
-- Eden is the hooded stranger of arc 1 ch 1, the Thirteenth | known by: Eden, the king, Ysolde, the Duke | reveal: the reader in arc 1 ch 42; Felix by choice in arc 1; Lysette in arc 3; the public in arc 16 (reveal-guard eden_thirteenth)
+- Eden is the hooded stranger of arc 1 ch 1, the Thirteenth | known by: Eden, the king, Ysolde, the Duke | reveal: the reader in arc 1 ch 8 (owner order 2026-12-14); Lysette in arc 3; the public in arc 16 (Felix does not learn it from Eden; owner order 2026-12-14: no Felix reveal needed) (reveal-guard eden_thirteenth)
 - A few Vault weapons from the Long Day rest in friends' shadows by Eden's choice ([Shadow Keep]) | known by: Eden | reveal: arc 15 (reveal-guard kept_weapons)
 - Corentin Hollen was a Veil; the Thirteenth killed it | known by: Eden (face only), Ysolde | reveal: arc 3 (Lysette, from the file)
-- The Tailor sits on the Ashen Crowns high council in Norhaven and never enters Solmarch | known by: nobody in Solmarch | reveal: arc 3
-- Aubrec Wendell, the Argentine house physician, was an Ashen Crowns member who turned on his cell and warned the Duke about the Saltmill fire (PR 104) | known by: the Duke | reveal: arc 11
-- The Hush knows nothing of Eden: no Veil knows he is alive or who the Thirteenth is (owner order 2026-12-14) | known by: nobody | reveal: never on the page before arc 11
+- The Tailor sits on the Ashen Crowns high council in Norhaven and stays outside Solmarch in arc 1 (owner order 2026-12-14: outside Solmarch if possible) | known by: nobody in Solmarch | reveal: arc 3
+- Aubrec Wendell, the Argentine house physician, was a loyal Ashen Crowns member until Liora's kindness turned him; he warned the Duke about the Saltmill way-in (PR 104) | known by: the Duke | reveal: arc 11
+- SECRET (owner order 2026-12-14; reveal arc 16): Melsche, the Emperor of Void, is not born on Elysmar. He was a god of Nexus, exiled for disturbing its balance into a void dimension that existed before Elysmar had its name; Aiwa found that void and made a covenant with him; the covenant's terms are PROPOSED in proposals.md section X3(c), pending the owner. Eden inherits it at the end.
+- The Hush regards Eden as unrelated to the Black Reaper and the Thirteenth Vigil (owner order 2026-12-14): no Veil connects Eden to the Black Reaper or the Thirteenth Vigil (owner order 2026-12-14) | known by: nobody | reveal: never on the page before arc 11
 - Gray Grafts are Hush flesh from the Tailor | known by: Merrow | reveal: arc 2
 - Volkhovar finances the Lanternhouse Compact | known by: Kell, Belozerov | reveal: arc 2
 - Rowan is Lirenne's lost heir | known by: Merrow | reveal: arc 3
@@ -31,10 +33,10 @@ Reveal arcs, plants and mechanisms: input/outline/reveals.md (wins on placement)
 
 #### Who suspects what (arc 1; the live state is process/records/knowledge.md)
 - Strent: an honest vice-headmaster; knows nothing of the Hush; his hand is copied on the false call papers by an Ashen forger (reveal arc 2).
-- Ysolde: holds the duty sheet, the operator's card and Lysette's copied slip (arc 1 ch 9, 17).
+- Ysolde: holds the operator's card and Lysette's copied slip (arc 1 ch 9, 17). The duty sheet is in the Committee box from ch 2 (owner order 2026-12-14, R7).
 - Lysette: suspects the handwriting was copied (ch 5); reads Corby's statement (ch 29); holds a Witness replay of white light where Eden stood (ch 44).
 - Valerius: knows Eden hides strength (ch 16); it is suspicion only.
-- Felix: knows Eden is more than he says and chooses not to ask (ch 28, 41-44).
+- Felix: a witness who saw a hood and a black plate at ch 26 and does not know who it was (owner order 2026-12-14) ask (ch 28, 41-44).
 
 #### Where gear and spirits come from: three layers (bible/systems.md)
 - Public: Raiments and relics come from "the Vault"; spirits come from the deep mana veins.

@@ -865,3 +865,84 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - S5: confirmed (Vault Card storage box, Tenet and Unbind with no time limit, battle minimum 500).
 - Reader primer added (owner order 2026-12-14): systems.md section "Reader primer: what the reader must learn before chapter 10". It names the 10 rules the reader must know by chapter 9 (mana, aura, armor and Tolls, Veils, Tenet, class and job, battle distance and clock, first-use rule, Eden's gear, why no mana bomb) and a schedule of which chapter teaches which rule.
 - HOLD stays on: canon reset in progress; arc 1 must be re-carded before any chapter is written. The 9 rows that still need re-carding are listed in the arc-1 header (2, 3, 5, 9, 14, 17, 20, 23, 43).
+
+### 2026-12-14: arc 1 re-carded (v6), owner answers R6-R16 applied
+- input/outline/arc-1.md rebuilt as v6: header and enemy (Tailor in Norhaven, Hush knows nothing of Eden), design, evidence chain, 44 chapter rows, breach table kept, knowledge ledger. Each row names the primer item it teaches (bible/systems.md "Reader primer").
+- Answers applied: R6 Piers Lund (Year 5); R7 duty sheet dropped unsigned in the Committee box (ch 2); R9 Rangers are scouts (ch 15); R11 Pale drains locks (ch 22), no flying gun, real key; R12 black powder shaft, not gas (ch 19, 22, 23); R13 second route is on the police plan; R15 Injunction is a Verdict skill (ch 10, 16); R16 old chapters archived, new chapters written with normal dialogue lines.
+- Witness visible in ch 12 (R14 fixed in the card, not in old text).
+- HOLD stays on. The v6 cards are a plan; no chapter is drafted until the owner orders a writing run. Each card still needs its scene logic card.
+
+### 2026-12-14: full canon sweep (advisor consulted before the sweep and again after it), retired facts guarded
+- Retired facts now guarded by process/checks/rebuild_canon.py (RETIRED list, exempt: proposals, decisions, plot audit, archive) with planted tests in tools/test_tools.py. Covers: Strent as Tailor; Liora's boy; sends regards; Tailor's lullaby; thirty-one or dozens of Veils; Piers Holt; address/contract and mana-keyed/bound-to-one Vault Card wording; city watch office; 600-word battle minimum; chapters 600/563/588 pins; Wendell as a body the Tailor wears; old chapter 30 Duke interlude; Sunward Guard.
+- Fixed: Veil kill count (over two hundred); the Tailor stays outside Solmarch (wording now matches the owner's "kalau bisa"); the Hush regards Eden as unrelated to the Black Reaper and the Thirteenth Vigil (owner's words); groups.md seal line; characters.md Duke scene; creatures.md vessel line and Liora's killer (a Solmarch cell Veil); reveals.md (Strent innocent; Tailor's ending marked OWNER CALL); arc-11 and arc-2 Tailor lines; appearance.md "avoids lamps" removed; secrets.md Ysolde line (duty sheet in the box).
+- Arc 1 v6: Eden's Umra has no Tolls (Tolls teach on other Raiments; primer item 3 amended); ch 2 class and job via Clara's reading; ch 8 Pella's body never found; cracked mana stones replace black powder (systems.md: powder fails near mana); ch 22 Pale patch in the cold store; ch 26 POV Felix (Vigil out of Eden's view); wall-chapter cut-aways (rows 32-34); Lysette knows from ch 42.
+- Process records reset to baseline (state, knowledge, threads, summaries, debts, rewrite plan and queue). The iceman copies are in output/archive/superseded-2026-12-14-ch1-22/process-records/.
+- AGENTS.md item 7 updated (arc 1 re-carded v6).
+- Owner questions open: (1) Wendell: traitor to the Argentine house or inside man for the Ashen? The current text uses the second reading (Ashen member who turned on his cell). (2) Does the Tailor come to Solmarch at graduation (arc 3)? (3) Who killed Liora: a Solmarch cell Veil sent by the Tailor (current text).
+
+### 2026-12-14: owner round 3 (proposals W). Applied: reader reveal at ch 8; Wendell twist; Hierarch Vennaq (PROPOSED name) killed Liora, revenge in arc 11; Tailor enters Solmarch once at arc 3 (delegated); armor plan (Ward-Plate V, Umra, Aster Keeper at arc 14-15). Proposed, not applied: invasion over 1000 years (W6), Pillars as fallen generals (W7), dragon Sovereigns with the Emperor as the only human (W8).
+- Hard-coded reveal chapter moved from 42 to 8: brief, secrets, reveals, techniques, reveal-guard, rebuild_canon (REVEAL_CH and HIDDEN_LABELS), arc-1 section 2, row 8, row 42, ledger.
+- Advisor consulted before this round (the design review). There was no second consult after it; that claim was wrong. The invasion date and Pillar and dragon migrations are for the next round.
+
+### 2026-12-14: round 6 (owner: names to show; masters; circle; Kaurveth; covenant option 1; Ulmereth; twelve seats; dragons)
+- APPLIED (owner-settled): covenant option 1 "the Lid and the Hearth" in secrets.md (reveal arc 16); sequel seed in series.md; Ulmereth as the Origin Hushborn's name; the twelve Hierarch seats in creatures.md (Tharn restored; Choir-Commander Ivrann, not Harrak); Pillars as fallen generals who enter Melsche's Void during the war from BR 1050; guardian gods as dragons, Melsche the only human-shaped one; origin myth rewritten in world-lock 19, timeline and world.md (Aiwa arrives, fleeing Ulmereth, makes the covenant); "Elsymar" typo corrected to Elysmar with a guard.
+- DECIDED FOR THE OWNER (delegated, logged): Kaurveth is a guardian dragon of Want, corrupted by Ulmereth (the Hush is Ulmereth's substance; the seats are Ulmereth's). Aiwa's reading follows the owner's own words: Aiwa arrives, becomes the planet's mind, and makes the dragons. Myrrhen is a dragon born of Aiwa who dissolved into the veins as the life-current.
+- reveal-guard melsche_nexus: first_allowed 16 as an interim placeholder (R6 style), to re-pin when arc 16 is carded.
+- NOT YET APPLIED (waiting for the owner's yes or still to do): the name table and the sharpened surnames (Evrin's second word, the monikers, the armor names); the new circle members; the masters' second awakening from the start (kits column, techniques line); the third awakening for the circle only and the gap arithmetic; the cut of the duplicate Growth ladder in §14; the "Aultra" word still in proposals drafts; a grep for "the Dragon" and the leftover Nexus phrases ("before worlds", "devoured worlds", "every world eaten"); the Tenfold Covenant intro still says "before worlds".
+- Felix: the "Felix by choice" reveal came into canon in the v5 integration commit 1a79f22; whether the owner's package already had it cannot be checked from this repo, so the earlier claim that it was the assistant's own insertion is not verified.
+- Advisor consulted before this round and once more on the batch; fixes applied after the second review.
+
+### 2026-12-14: round 7 answers (owner): 91 bonds; monikers and roots delegated; dragon names and third woman delegated
+- APPLIED: Unbind labels carry full names (kits, arc files, glossary); the second words Serenith, Eldrune, Mirenne, Sallowine and Caldwyn replace the first drafts (Halvenor, Velnaria, Mirvane, Serenthe, Caldrune retired for sense and collisions); roots block in glossary "Names".
+- DECIDED, not yet in canon files: 91 bonds (creatures.md); dragon armor Solacryn and Umbraxis (systems/creatures); Irina Tovar from Okarune (characters, glossary; a people's naming rule first); monikers table (kits column).
+- NOT DONE: spirit rules in creatures.md; masters' column in kits; third awakening definition; the circle ladder with the newcomers; the plot table (Z8); the register line for Hierarchs; the Nexus phrase cleanup; the Rejection section (Void-born).
+- Advisor consulted on the batch; several earlier false "applied" claims in proposals AA were corrected to DECIDED or APPLIED.
+
+### 2026-12-14: round 7 batch (owner: finish the remaining items as one batch)
+APPLIED (verified by grep and by tools/novel_checks.py: 0 errors; setting_audit 0; CI green):
+- Unbind labels with full names; Veythrun, Serenith, Eldrune, Mirenne, Sallowine, Caldwyn, Thorvane, Kessarin, Oeluri, Ivenmere, Sarrowen, Morgaun, Soravine.
+- Moniker table and newcomers (Hiraga Ren, Sigrun Vold, Irina Tovar) in kits.md; Tenet "Stillcut" for Ren.
+- Single growth ladder in systems §14; third awakening (main circle only) defined; masters hold their second awakening from the start (systems §14, techniques.md).
+- Spirit rules in creatures.md: mythic beasts, humanoid forms rare, no dragon spirits; 91 of the top 100 bond; bonds start in Year 6 (arc 3).
+- Hierarch register line (world-lock section 24: ADOPTED); twelve seats in creatures.md.
+- Origin and deep history: world-lock 19, world.md, timeline (before humans: covenant, dragons, Devouring, Breach BR 1050). Pillars as bound souls (world-lock 140, systems 314, creatures Rejection section).
+- Retired names and Nexus phrasing guarded in rebuild_canon.py (tests in tools/test_tools.py cover the earlier guards; the new patterns are checked by novel_checks: 0 errors).
+- Replaced generic names: Keeper's Mantle to Duskwreath, Keeper's Lattice to Halcyon Net, Vault Conduit to Sepiroth Thread (these three are NOT yet in the owner's approved list: decided by the assistant, to be confirmed).
+- Plot table: proposals.md section AB (proposal, not canon); thin arcs 2, 5, 15, 16 each get one beat.
+DECIDED (not yet in canon files):
+- Dragon armor names Solacryn and Umbraxis (creatures/systems not yet edited).
+- Irina Tovar's people and naming rule (world.md: Okarune is a land; the people's rule is not written).
+- Eden's public exclusion: his Ladder rank is NOT a valid cover if rank 8 sits inside the top 100; open for the owner.
+OPEN:
+- Spirits for Clara and the three newcomers; whether Ishani is a Hallowcrest student.
+- Newcomer kits (class, job, armor, weapon, spirit) and glossary roots.
+- Mechanical wording of "Stillcut" and the moniker "The Lantern in Ruin" (collides in theme with Kell's Lanternhouse; owner may rename).
+- Advisor: this batch was reviewed once by the advisor after CI; the follow-up fixes are listed above.
+
+### 2026-12-14: owner answers: Eden's spirit call fails; combined armor for Eden; full polish requested
+APPLIED (CI green; setting_audit 0; novel_checks 0):
+- Eden has no bonded spirit. His Lineday call gets no answer (creatures.md). Corvine is his Door-gear mount that comes from the shadow, not a spirit (creatures, kits, glossary, world, systems).
+- Dual armor for Eden: the Eclipse Sovereign (PROPOSED name; the owner said "pikirkan nama gabungan"), made of Solacryn (Sepiroth) and Umbraxis (Melsche), who make peace for Eden's sake (systems §14 block).
+OPEN (not yet polished; the owner asked for a full polish, which is larger than this batch):
+- Newcomer kits (class, job, armor, weapon, spirit, glossary roots) and their awakening ladders with gap arithmetic.
+- Clara's spirit and whether Ishani is a Hallowcrest student.
+- Solacryn and Umbraxis are proposed names, not yet in the owner's approved list.
+- Several older files still carry pre-round-7 wording (for example the masters' first-unlock lines in kits and the older Unbind rules); a full read is needed.
+
+### 2026-12-14: mana beasts, Eden as commander, chess in dreams (owner order)
+APPLIED (CI green; setting_audit 0; novel_checks 0):
+- creatures.md "Mana beasts": the rule (raw poison; treated form is an elixir, salve or medicine; three steps: bleed, bloom-strain, slow-boil) and a catalog of 15 named beasts with raw effect, treated use, habitat, and first arc. Names are new (grep 0 hits before writing). Rule: a new mana beast needs a row before it appears on the page.
+- combat.md "Eden as commander": cordon of three posts, a Pillar at the strongest post, a clock stated aloud, short orders, squads fight as one team.
+- combat.md "chess in dreams": Eden and Melsche play on a board that is also a battlefield; Melsche never fights him for real (consistent with the existing Melsche sparring entry).
+OPEN:
+- The Pillars' role in cordons is not yet reflected in arc cards; it is for the card writer.
+- Whether any mana beast is used in arc 1 (none yet; the catalog's first arc column is a plan).
+
+### 2026-12-14: Sepiroth teaches Inead; Void Knight roles; Eden fights alone (owner order)
+APPLIED (CI green; setting_audit 0; novel_checks 0):
+- systems.md "Sepiroth's lessons": five lightning techniques of Inead (Gold Bolt, Sky Thread, Ring Storm, Gilt Spark, Vault Lantern), each with its Vault floor and arc; limits (loan from Inead's will; the Gate lends only to a met, accepted relic).
+- creatures.md "Void Knight roles": area security, information (Vesk's espionage knights hide in shadows; only master-rank fighters notice), Veil hunting, Eden's own fights.
+- combat.md "When Eden fights alone".
+OPEN: arc cards do not yet place these lessons; the card writer places them by arc.
+- 2026-12-14 correction: Eden does not hide in his own shadow when he fights alone; he fights in front, calls Umra, and commands Void Knights (two or three) to hold his flank and watch nearby shadows (combat.md, owner order).
+- 2026-12-14 (owner): Eden fights the main threat alone; his Void Knights and Sleeping Legion take the lesser enemies and protect people (Jinwoo's shadow-army model, researched on the Solo Leveling wiki). combat.md 'When Eden fights with his army'.

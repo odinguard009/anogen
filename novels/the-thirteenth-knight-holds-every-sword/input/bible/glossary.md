@@ -795,6 +795,21 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Eight Banners — Volkhovar's eight imperial knight orders (ADOPTED; the eight names are PROPOSED, bible/groups.md).
 - Aster line — Liora's dispersed maternal line; its specialists are the Keepers (bible/characters.md).
 
+### Unbind surnames and their roots (owner order 2026-12-14; roots written 2026-12-14)
+- Veythrun (Evrin) = "veyt": a door shut from inside; "thrun": to cut open. The door Eden cuts.
+- Serenith (Auda) = "seren": calm; "ith": sight. The calm sight that sees what was said.
+- Eldrune (Tirra) = "eld": old; "rune": mark. The old mark that holds the line at dawn.
+- Mirenne (Ressa) = "miren": to bloom. Green life that turns toward the wounded.
+- Thorvane (Esk) = "thor": thorn; "vane": a turning vane. A law that turns back on its maker.
+- Kessarin (Durn) = "kess": weight; "arin": steel. Steel that bears a sentence.
+- Oeluri (Vant) = "oel": path; "uri": fire. The path that burns through the dark.
+- Ivenmere (Cathra) = "iven": iron; "mere": lake. The true name written on iron water.
+- Sarrowen (Vael) = "sarr": sorrow; "owen": mask. A mask that tells the truth in sorrow.
+- Morgaun (Hesk) = "morg": grave; "aun": guard. A guard against the grave.
+- Sallowine (Mirren) = "sallow": pale; "wine": a draught. A pale draught that wards a sleeping city.
+- Soravine (Ilm) = "sor": sleep; "avine": vine. The dream that grows like a vine.
+- Caldwyn (Orrin) = "cald": cold; "wyn": held. An oath held under the cold of the crown.
+
 ## Terms
 
 
@@ -849,7 +864,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 #### Attacks and moves
 - [Wing Catch] = lance opens its wings to catch and steer a blade against the shaft.
 - [Shadow Reach] = Exa's point goes into one shadow and comes out of any other.
-- [Tilt Charge] = Exa grown to a jousting lance on Corvine, couched under Eden's arm.
+- [Tilt Charge] = Exa grown to a jousting lance on Corvine (Door-gear mount), couched under Eden's arm.
 - [Vault Rain] = Eden opens the Vault and every weapon of its open floors flies at the Hushborn; none touches a human (arcs 12-14).
 - [Shadow Keep] = Eden lets five weapons rest in his friends' shadows after the Long Day; secret (arcs 12-14, used 788).
 - [Rootspear] = Lysette's kept relic: a pale ash spear that roots and holds ground.
@@ -972,8 +987,8 @@ STATUS 2026-12-01: reference tables for plain words and first use. input/rules/w
 - Field Custodian = the officer who may open a unit's cache in an emergency, with a second officer and a written reason (systems.md).
 - World Warden Index = the public list of verified high-risk service, "the Top Hundred"; not a power level (systems.md).
 - Vein Recoil = the snap-back when linked mana sources are released above their safe limit (systems.md).
-- [Keeper's Mantle] = Umra after Eden's Unbind; [Keeper's Lattice] = its guard lines (systems.md 15j).
-- [Vault Conduit] = Inead's interface fully opened at Evrin; calls only relics Eden has met and that accept him (systems.md 15g).
+- [Duskwreath] = Umra after Eden's Unbind; [Halcyon Net] = its guard lines (systems.md 15j).
+- [Sepiroth Thread] = Inead's interface fully opened at Evrin; calls only relics Eden has met and that accept him (systems.md 15g).
 - Sunwall Spear Guard = Rowan's shield-and-spear drill (kits.md).
 - [Lane Thrust] = Rowan's spear thrust through the gap between two shields (kits.md).
 - Keepers = specialists of the Aster line for old legacy contracts (characters.md).
@@ -1159,4 +1174,3 @@ unused (retired names are listed with reasons in input/rules/world-lock.json)
 - Piers Lund — Year 5 student, the third name on the exchange call list; held in the Mawgate cellars (arc 1), returns in arc 2.
 - Ione Marsh — Year 5 student rescued from the academy boat-store (arc 1); signs a statement in arc 1.
 - Tomas Vell — Year 5 student rescued with Ione (arc 1); Clara heals his burn.
-

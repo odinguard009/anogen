@@ -49,3 +49,6 @@ Eden-Lysette: met arc 1, friends with friction arcs 2-6 (rupture in arc 3), trus
 
 ## Ending
 The Hush is closed or changed at the Wound so it stops eating Elysmar; Kaurveth ends through his host; the Door is given up and changed so no single person holds it; identity and custody become strong without becoming surveillance; Eden chooses a name and a life. Only after this, a quiet sign that Elysmar is one world among others (arc 16).
+
+## Sequel seed (owner order 2026-12-14)
+- Eden passes the covenant of the lid and the hearth to his children; the sequel opens with the lid and the hearth passed to Eden's children; Melsche's exile to Nexus is the story behind them.

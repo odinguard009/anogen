@@ -7,7 +7,7 @@ Kind: FACT | Owns: places, societies, institutions, daily life | Not here: speci
 
 ### World: Elysmar (compact rules; details are in the other bible files)
 
-**Planet.** Three times Earth's surface; seven continents in Earth's layout mirrored east-west. Halveren (Europe analog) north-center; Kesharra (Asia analog) to its WEST; Vastlund (North America analog) EAST across the Gray Gulf; Okarune (Africa analog) south past the Middle Sea; Selvara (S. America analog) south-east; Ruhnmara (Australia analog) south-west; Glaceren at the south pole. Year: PR (Pale Reckoning) 112, autumn. The invasion has lasted 10 generations, more than 600 years. The world adapted: Crown Wells, knight orders, the Southern Wall, and the Thirteenth Vigil exist to end it.
+**Planet.** Three times Earth's surface; seven continents in Earth's layout mirrored east-west. Halveren (Europe analog) north-center; Kesharra (Asia analog) to its WEST; Vastlund (North America analog) EAST across the Gray Gulf; Okarune (Africa analog) south past the Middle Sea; Selvara (S. America analog) south-east; Ruhnmara (Australia analog) south-west; Glaceren at the south pole. Year: PR (Pale Reckoning) 112, autumn. The invasion has lasted some forty generations, more than 1000 years. The world adapted: Crown Wells, knight orders, the Southern Wall, and the Thirteenth Vigil exist to end it.
 
 **Solar system (owner direction 2026-12-06; use sparingly).** 1 sun: **Solis**. 2 moons: **Aurel** (pale silver, larger) and **Nox** (smaller, darker gray). 7 planets orbit Solis including Elysmar: **Cinderis**, **Verran**, **Elysmar**, **Kharos**, **Thalme**, **Orvane**, **Yser**. Mention only when natural (calendar, navigation, myth, astronomy class).
 
@@ -23,7 +23,7 @@ Kind: FACT | Owns: places, societies, institutions, daily life | Not here: speci
 
 **Other realms.** The Void (nothing between worlds) was ruled by the Emperor of Void. Beneath it the Hush: starving sediment of unmade worlds. Above, Heaven Gate: realm of the Dragon Sepiroth and its Valkyries, keepers of the Sepiroth Vault.
 
-**Invasion.** Began more than 600 years ago at the south pole (the Wound). The Dragon pulled holy weapons into the Vault (Night the Relics Vanished). Hushborn spread through mana veins, turning land gray and silent (the Pale). Now 30% Pale. Deep sea slows them. Front stalls at Verandel's coast; public credits the Southern Wall.
+**Invasion.** Began more than 1000 years ago at the south pole (the Wound). The Dragon pulled holy weapons into the Vault (Night the Relics Vanished). Hushborn spread through mana veins, turning land gray and silent (the Pale). Now 30% Pale. Deep sea slows them. Front stalls at Verandel's coast; public credits the Southern Wall.
 
 **Veils.** Infiltrator Hushborn that drink a person's shadow overnight and wear their face. Tells: a shadow that does not move with the body, a true gray form in clear light, and no victim's middle name.
 
@@ -51,7 +51,7 @@ Kind: FACT | Owns: places, societies, institutions, daily life | Not here: speci
 - **Mana.** Shared power for everyone (bible/systems.md section 18). It is drawn from the planet's veins and held in a core. Most people use mana passively through devices (lamps, stoves, engines, radios, trains, guns, elevators, medical tools). Active spellcraft/knight magic is uncommon and trained; high-capacity combat users are rare. Mana is what loads guns, lights lamps, powers armor and feeds Chill and Tolls.
 - **Job gauge.** On top of shared mana, each job has its own gauge (bible/systems.md section "Job gauge"). It is not a level, a number or a bar. It builds in a different way for each job (a move, a stance, a shot) and is spent on a ready skill. On the page it is a body feeling only: the chest tightens as the gauge fills and goes loose when it is spent. A chapter never states the gauge as a figure.
 - **Aura.** The will made visible. Aura stops ordinary bullets and blades and is tiring; a fast light shot slides off it, a slow heavy slug gets through (Rill).
-- **Spirit beasts.** Every spirit beast is a mechanical magical animal, never human-shaped and with no centaur mode. Eden's [Corvine] has a mount form and an armor layer only. A knight calls it only when needed; it may come alone, with the armor, or in a combined form. Its uses are mount, armor layer, or transform (vehicle or weapon). The fight style belongs to the knight. Canon spirits and their modes are in bible/creatures.md.
+- **Spirit beasts.** Every spirit beast is a mechanical magical animal, never human-shaped and with no centaur mode. Eden's [Corvine] (Door-gear mount, not a spirit) has a mount form and an armor layer only. A knight calls it only when needed; it may come alone, with the armor, or in a combined form. Its uses are mount, armor layer, or transform (vehicle or weapon). The fight style belongs to the knight. Canon spirits and their modes are in bible/creatures.md.
 - **Awakenings (the peak state).** An Awakening is the rare peak state called Unbind on the page: chant + name invocation, aura visible, Tenet limit breaks with no time cap. No permanent price; grows stronger with training/use (bible/systems.md section 14). Arc 1 shows only Omens and Flickers.
 - **Storage of gear.** Four categories: the Void (Eden's Door), the Vault (Gate), the Stillwater (spirit beasts), and the user's own Tenet or plain physical storage (bible/systems.md). Every user keeps gear their own way (bible/equipment.md): Eden's gear lives in his void shadow; Felix's rifle rides inside his panther's shadow; Seraphine's gun lives in a red hatbox.
 
@@ -95,7 +95,7 @@ South of Halveren: Middle Sea, then Okarune. South-west: Ruhnmara. South-east: S
 
 #### Glaceren (Antarctica analog), south pole
 - Ice over black rock. Site of the Emperor's last duel with the Dragon Sepiroth and the First Breach (the Wound).
-- Invasion: 100% since the Breach (BR 550). Nobody has returned from it.
+- Invasion: 100% since the Breach (BR 1050). Nobody has returned from it.
 
 #### Oceans
 - Gray Gulf (Atlantic analog) between Halveren and Vastlund. Middle Sea (Mediterranean analog) between Halveren and Okarune. The Wide Water (Pacific analog) on the far side. The southern seas below about 45 degrees south are Pale (still, gray, silent).
@@ -213,7 +213,7 @@ Eden is far stronger than his age but every power has limits (bible/systems.md 1
 
 #### Basics
 - Terraced plateau above Solmarch, reached by the Long Stair and a vein-stone funicular. Founded BR 288 (about 400 years ago, the year of the first victory over the Hushborn) "to forge the hands that push the gray back". The most famous academy on Elysmar; foreign exchange places are used as a diplomatic tool.
-- Run by Training Command (a state body of the Ministry of Education); the Order of the Bell supplies its wardens and teachers of the oath. Headmistress Dame Hildegard Ostwald (half-blind, dry, Liora's old friend; knows only that Eden hides strength; she does not know he is an Argentine or the Thirteenth Vigil (process/records/knowledge.md)). Vice-headmaster Halvard Strent runs daily life (beloved; the Tailor).
+- Run by Training Command (a state body of the Ministry of Education); the Order of the Bell supplies its wardens and teachers of the oath. Headmistress Dame Hildegard Ostwald (half-blind, dry, Liora's old friend; knows only that Eden hides strength; she does not know he is an Argentine or the Thirteenth Vigil (process/records/knowledge.md)). Vice-headmaster Halvard Strent runs daily life (beloved; innocent, owner order 2026-12-14).
 - Size: about 550 students a year, about 3,300 in all across six years. Students are chosen from the whole kingdom by the mana orb test, not by rank or money alone.
 - Purpose: a bond school (study is paid for by years of service). Qualified graduates take the knight's oath to the king at graduation (Year 6, end of term), and so join the Knight Order directly. A graduate who passes the Command year and the Crossing swears the full oath and serves the Crown in one of the knight orders for ten years. A graduate who does not qualify for the oath is released to the state bodies as a soldier or clerk and owes the Crown the same ten years in that body, not in a knight order.
 
@@ -252,13 +252,14 @@ The Old Observatory's roof garden: grass, a dwarf apple tree, herb beds, a broke
 unused
 
 
-### Origin myth (canon, 2026-12-06)
-- **Origin Goddess (Aiwa).** Aiwa came from another universe fleeing the Origin Hushborn. She chose Elysmar because its environment could support life. She merged her body and consciousness with Elysmar; Elysmar became a living planet and her consciousness became the planet's mind.
-- **Life and guardian gods.** From Aiwa's remains/essence came mana veins, living beings, and the guardian gods. Guardian gods were shaped human-like because Aiwa judged that form efficient for tool use, language, cooperation, and bearing mana/tenet will (in-story: "the form that can carry will and hand alike").
-- **First war.** Aiwa commanded the guardian gods to fight the Origin Hushborn that followed her. The guardian gods won, but their energy was nearly spent. The Origin Hushborn wounded Elysmar at the south pole and fell into sleep in another dimension. That ancient wound became the root of the later Wound.
-- **Long sleep and humanity.** Hundreds of thousands of Elysmar years later (by Elysmar's orbit around Solis), Aiwa ordered the guardian gods to lock their souls in another dimension so they would not die, and broke their bodies to create the first humans of all races on Elysmar. Their souls are meant to reincarnate when Hushborn recover and invasion begins.
-- **Second invasion era.** About 600+ years before PR 112 (Breach era), the Origin Hushborn began to stir and opened the dimension through the old south-pole wound. Aiwa had already prepared humanity with mana, aura, Tenet, and spirit-bond paths to resist Hushborn. The PR 93 summoning widened the wound further.
-- **Consistency rule:** this myth coexists with existing canon (Ten Sovereigns/hosts, Myrrhen as Wellmother aspect of life-current, Melsche/Void, Sepiroth, Aiwa as planet mind). Do not retcon named facts; reveal myth gradually, no info dump.
+### Origin myth (revised 2026-12-14; full version in rules/world-lock.md section 19)
+- **Melsche first.** A god of Nexus, exiled into a void dimension that existed at this place before Elysmar had its name (secret until arc 16).
+- **Aiwa arrives.** Aiwa comes to Elysmar fleeing Ulmereth, the Origin Hushborn that followed her. She finds the void and makes a covenant with Melsche (secrets.md). She becomes the planet's mind; her body is the world.
+- **Guardian dragons.** From Aiwa's essence come the mana veins, life, and the guardian dragons (not human-shaped; owner order 2026-12-14). Sepiroth, the Dragon of Heaven's Vault, is the best known. Melsche is counted among them.
+- **First war.** The dragons fight Ulmereth. They win but are drained. Ulmereth wounds the south pole and sleeps in another dimension; that is the root of the Wound.
+- **Long sleep and humanity.** During the thousand-year war, the fallen generals enter Melsche's Void by the covenant and become the Pillars. Aiwa locks the dragons' souls in another dimension (they reincarnate when Ulmereth returns) and breaks their bodies into the first humans of all races.
+- **Second invasion era.** About 1000+ years before PR 112 (the Breach, BR 1050), Ulmereth stirs and reopens the wound. Aiwa had already prepared humanity with mana, aura, Tenet and spirit-bond paths. PR 93's summoning widens it.
+- **Consistency rule:** the myth coexists with the Ten Sovereigns, hosts, Myrrhen as the life-current, Sepiroth and Aiwa as the planet's mind. Do not retcon named facts; reveal gradually, no info dump.
 
 ### Languages and culture (owner 2026-12-06)
 - No single native world language. Each nation/region has its own language, accent, script habit, and customs.

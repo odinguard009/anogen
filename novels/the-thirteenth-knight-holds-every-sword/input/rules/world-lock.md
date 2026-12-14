@@ -131,13 +131,13 @@ The leak table for Eden's identity is in `process/records/knowledge.md` (read it
 - **LOOK (must appear on-page, not only in bible):** dark black-brown hair; gold eyes (Argentine mark). Body looks slim in clothes because he is tall, but under the coat he is compact, muscular, and full of old scars. Upright posture. Calm face.
 - **Academy entry:** Eden entered Hallowcrest in **Year 1** like other students. He has known **Felix** since Year 1. Lysette only truly noticed his existence when they were in the same class in **Year 5** (he was present before, but unnoticed/low-profile). Do not place his academy entry in Year 5; he entered in Year 1.
 - **Combat use:** Eden does not always fight in a group. On missions he often uses opened **Pillars** and/or Void knights (shadow knights) to clear obstacles, scout, block routes, and secure exits (solo-commander style). Show the summons/troops clearly when used.
-- **Veil record:** Eden has killed dozens of Veils, domestic and foreign. Abroad he is known by aliases such as **Black Reaper** and **Golden Sword** (use as rumors/names in-world, not constant narration labels).
+- **Veil record:** Eden has killed over two hundred Veils in five years, domestic and foreign (owner order 2026-12-14). Abroad he is known by aliases such as **Black Reaper** and **Golden Sword** (use as rumors/names in-world, not constant narration labels).
 - **Inead / Golden Lightning [owner direction 2026-12-06]:** Eden can fire a lightning projectile from **[Inead]** called **Golden Lightning**. It is a fast ranged shot aimed at a target; after each use it needs a **2-minute charge** before it can be used again. This ability should appear often in suitable fights (not every scene, but regularly when ranged pressure fits).
 
 ## 13. Twelve Pillars (Void commanders) [canon roster; owner direction 2026-12-06: make list explicit]
 The twelve Void commanders are called **Pillars** (plain word in narration: shadow knights/commanders). Opened Pillars serve Eden. Eden is reincarnation of Emperor Melsche and leader of Thirteenth Vigil (1 Eden + 12 Pillars = 13). The 12 Pillars obey Eden/Emperor. Roster, subordinates and planned opening arcs: `bible/kits.md`, Pillar table (the one home). Open at the start: X Vesk, IX Gorrath, VIII Mirelle (5,000 subordinates). All twelve open before the final campaign (arc 15).
 
-Rules: Pillars are Void shadow commanders, not humans. They may command lesser Void knights. Eden uses opened Pillars and knights for scouting, blocking routes, securing exits and clearing obstacles, but show their presence and action clearly and do not let them solve scenes off-page. Vesk is Pillar X (not a human student). Before the Arc 1 reader reveal, a Pillar on the page is never tied to Eden (section 24b).
+Rules: Pillars are the souls of fallen generals who could not rest; bound by covenant to the Emperor, they are no longer living (owner order 2026-12-14). They may command lesser Void knights. Eden uses opened Pillars and knights for scouting, blocking routes, securing exits and clearing obstacles, but show their presence and action clearly and do not let them solve scenes off-page. Vesk is Pillar X (not a human student). Before the Arc 1 reader reveal, a Pillar on the page is never tied to Eden (section 24b).
 
 ## 14. Tech consistency (1980 + mana, no mixed-anachronism) [owner direction 2026-12-06]
 - Baseline is 1980 Earth equivalent plus mana engineering. Guns/rifles/pistols/cannons/radios/telephones/cars/trucks/trains exist.
@@ -181,12 +181,15 @@ Rules: Pillars are Void shadow commanders, not humans. They may command lesser V
 - **Narration rule:** write dialogue in readable prose by default. Mark language switch only when plot-relevant (secret, insult, mistranslation, identity, ritual). Do not dump foreign words.
 - **Religion/culture diversity:** nations differ (church-led, ancestor rites, spirit-compact, secular civic, mixed). Shared fear of Hush does not erase political/cultural differences.
 
-## 19. Origin myth (owner 2026-12-06)
-- Aiwa (Origin Goddess) fled another universe from Origin Hushborn, chose Elysmar, merged body/consciousness with Elysmar (planet mind/living planet). From her remains/essence came mana veins, life, and guardian gods.
-- Guardian gods were human-like by Aiwa's design (efficient for will, hands, tools, language, cooperation). They fought Origin Hushborn, won but were drained; Origin Hushborn wounded Elysmar's south pole then slept in another dimension (root of ancient wound).
-- Hundreds of thousands of Elysmar years later, Aiwa locked guardian souls in another dimension and broke their bodies to create the first humans of all races on Elysmar. Guardian souls reincarnate when Hushborn return.
-- ~600+ years before PR 112, Origin Hushborn stirred and reopened the old wound; Aiwa had already prepared humanity with mana/aura/Tenet/spirit. PR 93 summoning widened the wound.
-- Reveal gradually; no info dump. Keep consistent with Aiwa/Myrrhen/Ten Sovereigns/host canon.
+## 19. Origin myth (owner 2026-12-06, revised 2026-12-14: Ulmereth, Melsche, the dragons)
+- Before Elysmar had its name, Melsche, a god of Nexus, was exiled for disturbing its balance into a void dimension that existed at this place. He is secret until arc 16 (secrets.md; reveal-guard melsche_nexus).
+- Aiwa arrives in Elysmar fleeing Ulmereth, the Origin Hushborn that followed her. She finds the void where Melsche lives and makes a covenant with him (terms: secrets.md; PROPOSED option 1, the Lid and the Hearth). Aiwa becomes the planet's mind; her body is the world.
+- Aiwa makes the guardian gods from her essence. They are DRAGONS, not human-shaped (owner order 2026-12-14). Melsche is counted among them by the guardians, who never asked who he was. Sepiroth, the Dragon of Heaven's Vault, is the best known.
+- First war: the dragons fight Ulmereth. They win but are drained. Ulmereth wounds Elysmar's south pole and sleeps in another dimension (root of the ancient wound).
+- During the thousand-year war from BR 1050, the generals who fall are taken into Melsche's Void by the covenant; their souls are the Pillars, and they cannot rest (owner order 2026-12-14). Aiwa also locks the guardian dragons' souls in another dimension so they reincarnate when Ulmereth returns, and breaks their bodies to make the first humans of all races (existing canon, kept).
+- About 1000+ years before PR 112 (the Breach, BR 1050 by the owner's order), Ulmereth stirs and reopens the old wound. Aiwa had already prepared humanity with mana, aura, Tenet and spirit. PR 93's summoning widened the wound.
+- Reconciliation (owner order 2026-12-14): Myrrhen is a dragon born of Aiwa; she dissolved into Aiwa's veins as the life-current (mana is her flow), so the mana veins are Myrrhen's body and Aiwa's world.
+- Reveal gradually; no info dump. Only Melsche is human-shaped (owner order 2026-12-14; reason in secrets.md).
 
 ## 20. Zerphinia mana-metal and military arms (owner 2026-12-06)
 - **Zerphinia** is the mana-metal used for weapons, armor, and mana-bearing artifacts in Elysmar. It is refined from mana-vein ore/crystal deposits (vein-metal), holds enchantment and mana flow, and is dangerous/costly to mine. Non-metal parts (wood/leather/cloth/glass) may be used for grip, sheath, comfort, or ritual form, but combat armor/weapon function and mana conduction rely on Zerphinia.
@@ -311,8 +314,8 @@ To promote PROPOSED to ADOPTED, record why the story needs it, where it is first
 |---|---|---|---|
 | Limits on Eden | LOCKED (owner order 2026-12-13) | bible/systems.md 15k | Every ability has prerequisite, cost, range, counter, failure and aftermath. The 2026-12-02 "no limit" rule is RETIRED; restraint by choice stays. |
 | Unbind | LOCKED | systems.md 14; kits.md table | The one awakening system; no fixed limit, grows stronger with use/training (owner 2026-12-13). First use placed by arc and trigger; chapters 201-350 RETIRED. |
-| Umra | LOCKED (Liora's work), ADOPTED (detail) | systems.md 15j | Void frame plus Liora's lattice; at his Unbind it becomes [Keeper's Mantle] / [Keeper's Lattice]; protects, never makes him unhurt. |
-| Inead and the Gate | LOCKED (Liora's work, limited), ADOPTED (mechanic) | systems.md 15g | One mechanic through Inead; met, named, accepting relics only; [Vault Conduit] at Evrin; never any Vault Card. |
+| Umra | LOCKED (Liora's work), ADOPTED (detail) | systems.md 15j | Void frame plus Liora's lattice; at his Unbind it becomes [Duskwreath] / [Halcyon Net]; protects, never makes him unhurt. |
+| Inead and the Gate | LOCKED (Liora's work, limited), ADOPTED (mechanic) | systems.md 15g | One mechanic through Inead; met, named, accepting relics only; [Sepiroth Thread] at Evrin; never any Vault Card. |
 | Vault Cards | LOCKED (definition, owner order 2026-12-14), ADOPTED (mechanism) | systems.md "Vault Cards and custody" | A storage-box key: listed holders call stored weapons, items and armor; not a copier or proof of ownership; no living or perishable contents. |
 | Rowan's arms | LOCKED | kits.md | [Oris] long spear, [Sunward] broad shield, formation style; the short sword is RETIRED. |
 | World Warden Index | ADOPTED (structure), LOCKED (anchors) | systems.md "World Warden Index" | Service record, not power: #1 Dragomira, #3 Aldous, #7 Black Reaper, #8 Marshal Veyr Krov. |
@@ -321,7 +324,8 @@ To promote PROPOSED to ADOPTED, record why the story needs it, where it is first
 ### 24e. World and enemies
 | Subject | Status | Home | Rule |
 |---|---|---|---|
-| Arc 1 antagonist | LOCKED | outline/arc-1.md | The Hushborn drive Arc 1. The Tailor runs the Veils from Norhaven and never enters Solmarch (owner order 2026-12-14). The Solmarch Ashen cell and the exchange are his tools. The Hush knows nothing of Eden. |
+| Arc 1 antagonist | LOCKED | outline/arc-1.md | The Hushborn drive Arc 1. The Tailor runs the Veils from Norhaven and stays outside Solmarch in arc 1 (owner order 2026-12-14: outside Solmarch if possible) (owner order 2026-12-14). The Solmarch Ashen cell and the exchange are his tools. The Hush regards Eden as unrelated to the Black Reaper and the Thirteenth Vigil (owner order 2026-12-14). |
+| Hierarchs | ADOPTED (owner order 2026-12-14) | bible/creatures.md (twelve seats) | Twelve seats; rank is seat seniority, not power; only living Hierarchs are named on the page; Vennaq is unrecorded until the Duke names it (arc 11). |
 | Hushborn kinds and the seven Hierarchs | LOCKED | bible/creatures.md | Husk, Stalker, Choir, Veil, Mawgate, Hierarch; seven known Hierarchs. No eighth. |
 | Hushborn command | ADOPTED | creatures.md "Hushborn command and limits" | No Hushborn knows everything; relays have delay; "Hollow Marshal" is PROPOSED. |
 | Aster line | LOCKED (dispersed, not extinct), ADOPTED (Keepers), PROPOSED (origin) | characters.md (Liora) | Never "extinct"; licensed makers do routine cards; Keepers keep the old Sepiroth contracts. |

@@ -39,7 +39,7 @@ Kind: ORDER | Owns: the owner's original request and size limits, in the owner's
 - Other fighters' weapons and abilities must match Eden's level of detail: each main fighter has a visible weapon detail and a named ability with a debut chapter (bible/kits.md is the home; owner approved 2026-12-02). Gear: input/bible/equipment.md; enemies: input/bible/creatures.md; letters and grammar: input/style/capitalization.md.
 
 ## Premise, protagonist and world (settled)
-- Origin myth (canon 2026-12-06): Aiwa/Origin Goddess fled another universe from Origin Hushborn, merged with Elysmar, birthed guardian gods/life; first war wounded south pole; guardian souls later seeded humanity and reincarnate when Hushborn return. Reveal gradually, no info dump.
+- Origin myth (revised 2026-12-14, world-lock section 19): Melsche of Nexus is exiled into the void; Aiwa arrives fleeing Ulmereth, makes a covenant with Melsche, becomes the planet's mind and makes the guardian dragons; first war wounded south pole; guardian souls later seeded humanity and reincarnate when Hushborn return. Reveal gradually, no info dump.
 - All 12 Pillars and Eden's generals open by arc, not by chapter number (kits.md Pillar table; owner order 2026-12-13 replaces the old chapter-600 rule).
 - Premise / seed idea: Owner's idea, developed in input/bible/premise.md and input/outline/series.md (invaded 3x-Earth world, Hallowcrest academy, secret Thirteenth Vigil).
 - Protagonist name and background: Eden Aster Argentine, 18, public name Eden Wren (mother's cover surname); Year 5 rooftop sleeper, always rank 7-9; hidden Argentine heir; sole member of the Thirteenth Vigil; half-Valkyrie kept alive by the Emperor of Void's essence; holds Vacuss Door and Sepiroth Gate.
@@ -50,11 +50,11 @@ The owner gave the rebuild package "13th_knight_rebuild_v5" and its master promp
 - Size: no fixed chapter total (the 600-1000, 835 and 620 plans are retired). Sixteen arcs; Eden is 18 at the start and about 34 at the end (PR 128).
 - Chapter 1 opens in a back alley: thugs corner a girl who is a Veil ("Hampir saja aku merayakan pesta makan malam"); a hooded stranger with a black lance stops her claw, arms in black armor and kills her; a clue ties her to Arc 1's Hushborn plan; then the rooftop, where Eden and Lysette meet for the first time.
 - The Hushborn are the main enemy of Arc 1; Veils come early. Human crime and the Ashen Crowns are their tools.
-- The reader learns that the hooded stranger is Eden only at the end of Arc 1 (ch 42), with fair clues before it; so Arc 1 shows Vigil work only from other characters' eyes and uses other viewpoints more often than once every 8-10 chapters.
+- The reader learns that the hooded stranger is Eden in arc 1 ch 8 (owner order 2026-12-14, the reader-reveal chapter; superseding the ch 42 order of 2026-12-13), with fair clues before it. Before ch 8, Vigil work is shown only from other characters' eyes. After ch 8 the reader knows, and the characters still do not.
 - Eden's powers keep their names and effects, but every ability now has a prerequisite, a cost, a range, a counter, a failure mode and an aftermath. The 2026-12-02 lines above that say "no limit", "no other limit" or "no mechanical limits" are retired.
 - Romance: slow and earned; couple, confession (arc 12) and engagement (arc 13) before the final battle; wedding after the war. Lysette keeps her own work and aims; her first love for Rowan is real and outgrown; Rowan and Clara grow on their own.
 - Rowan fights with the long spear [Oris] and the broad shield [Sunward].
-- The Aster maternal line is dispersed, not extinct. Liora made or reworked [Umra] and [Inead]. Umra evolves at Eden's Unbind; Inead opens a limited Vault Conduit.
+- The Aster maternal line is dispersed, not extinct. Liora made or reworked [Umra] and [Inead]. Umra evolves at Eden's Unbind; Inead opens a limited Sepiroth Thread.
 - The set-piece chapter numbers above (48, 89, 148, 192, 248, 290, 345, 388, 412, 489-495, 824 and the others) belong to the retired 835-chapter plan. Set pieces are planned per arc in `input/outline/series.md`.
 - Volkhovar keeps its spelling. Verandel keeps its thirteen knight orders. A public World Warden Index ranks service, not power: #1 Dragomira, #3 Duke Aldous, #7 Black Reaper, #8 Marshal Veyr Krov.
 - No weapon of mass destruction made from mana is practical (Vein Recoil). The ending may hint at other worlds only after Elysmar's war is fully resolved.

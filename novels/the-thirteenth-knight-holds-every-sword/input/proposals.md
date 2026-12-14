@@ -225,3 +225,217 @@ S4. THE CHAPTERS.
 S5. THE 2026-12-14 CANON CHANGES (Vault Card as storage box, Tenet and Unbind with no time limit, battle minimum 500). They are already applied to the bible; the owner confirms or reverts each one.
 
 Not done yet, and not to be done until the owner answers S1-S4: no re-carding, no archive, no engine reset, no canon edit that depends on these answers. Tell the chapter writer (agent "opencode"/iceman) that the HOLD is active before any writing.
+
+## T. Owner answers to the audit items R1-R21 (2026-12-14). Decided; these are canon defaults for the arc 1 re-card
+- R6 (Piers): Piers Lund, Year 5 (ch 2 and the arc-1 hook). Piers Holt is retired; no first-year.
+- R7 (the duty sheet and the guest list): the duty sheet the Thirteenth takes in the alley is not kept by him. He leaves it in the Committee's drop box on the Monday after, unsigned, so the Committee has the eleven names as evidence. Lysette gets the sheet from the box, not from the alley.
+- R13 (the second route): the police copy of the ice-house plan already shows the second route (its red marks). The hooded man reads it in the office and crosses it out. No extra knowledge is needed.
+- R9 (Rangers): forest and frontier scouts, as world-lock section 4 says. Ch 15's "city watch office" line is retired.
+- R11 (ice house powers): the Pale (Hush-touched cold) drains mana from locks and charge stones near the cell's cold store. That is why the mana-lock guns die, and it is the only cause. No object flies, and no lock opens by touch: the office key is a real key the Ashen cell had cut. The graft marks are scar lines, not metal (grafts are Hush flesh).
+- R12 (the "gas"): the shaft carries a sealed charge of black powder (the same sharp powder found in the flour sack at the kitchen, ch 19), not gas and not mana. The no-mana-bomb rule holds (systems.md "Why there is no mana bomb").
+- R15 (Injunction): Injunction is a skill of Valerius's Tenet Verdict. Canon as written in kits.md.
+- R16 (glued paragraphs): not repaired. The old chapters are archived; any new chapter is written fresh with normal dialogue lines.
+- R5, R8, R10, R14, R17-R21: about archived chapters. They are not carried into the new arc 1; the new cards must avoid them.
+
+## U. Owner design round (2026-12-14). PROPOSED unless marked; the owner confirms each item
+U1. EXA IS DOOR GEAR, NOT A VAULT RELIC. The canon already says so: systems.md "Door gear" table (Exa: the door's frame drawn out), equipment.md (Exa and Umra come from the Void behind his shadow; Inead comes from the Vault through the Gate), brief.md. The mistake was in the assistant's message, which wrongly said Exa is connected to the Vault. No canon change is needed. Exa stays hidden until the reader reveal (ch 42 now; see U3).
+U2. TWO ARMORS FOR EDEN (proposed by the owner).
+- Public armor: an academy ward-plate, issued by Hallowcrest and built with order wards: no Tolls, only weight (systems.md 16). It is stored in Eden's student Vault Card locker and called the way every student calls their kit. Its look must not be black and gold. Name: PROPOSED, for the owner to choose.
+- Umra: the Thirteenth's armor, out of his shadow in one beat at a Chill cost, no Tolls.
+- Aster: sealed black until the seal's first crack (arc 6, systems.md 435). It does not appear in arc 1, so it does not compete with the public plate yet.
+- Effect: the public plate teaches the Vault Card and the battle weight; Umra teaches the Chill. The contrast is taught on the page.
+U3. REVEAL OF EDEN AS THE THIRTEENTH, BEFORE CH 20 (owner order). Recommendation: ch 8, final beat. Ch 8 already ends with the stranger leaving the lake store. Add a scene break to Eden alone in the store rafters: the armor comes off, the Chill sits in his fingers, and the reader sees his face. Reasons: by ch 8 the reader has seen Umra in ch 1, 6 and 8, has the primer for aura and armor (ch 6-8), and has the cold clue from ch 1. It is the first moment Eden is alone with his secret. Advisor check: the row 8 POV becomes Rowan with a closing Eden scene; that scene is the first reader-reveal scene. Alternative: ch 12 (the rescue aftermath). Owner decides.
+Changes that follow a reveal at ch 8: novel.md N6 and world-lock 24b; brief.md viewpoint bullet; arc-1.md section 2 and row 42 (the reveal row moves to a later confrontation); knowledge ledger; reveal-guard.json eden_thirteenth first_allowed; rebuild_canon.py REVEAL_CH and HIDDEN_LABELS (add Inead; Umra and Exa stay hidden until the reveal); proposals R2 (superseded by this order). Exa stays hidden until the Exa reveal in arc 1 (ch 42), as the Door gear that shows the Vacuss power.
+U4. PRIMER EXTENSION (owner order: arc 1 must teach the world). The systems primer gets these items, each taught in action: Vault Card in routine (student locker, the camp ration card); mana and aura in drills and fights; the kingdom (king, council, prime minister, Crown Register, Crown Police, Form 13-B); the knight orders (the twelve orders and the secret thirteenth); Hallowcrest under Training Command; the Southern Wall and its orders. Before ch 10: Vault Card, the kingdom and the Crown Register. Ch 11-44: the orders and the Wall. The detail goes in systems.md, not world-lock (45.3k of 48k).
+
+## V. Evolution as a theme (owner idea 2026-12-14; PROPOSED; nothing here is canon until the owner confirms)
+V0. Theme sentence for series.md: "Everyone who grows learns the other side's shape, and everyone who wins learns to change again."
+V1. EXISTING LADDERS (mapped, not invented): Tenet stages (systems.md 3: reacts, obeys, invents, spreads, rewrites); Unbind (systems.md 14: Omen, Flicker, Full Awakening; no time limit, no use cap, grows with use); Umra to [Keeper's Mantle] and [Keeper's Lattice] at Evrin, arc 11 (systems.md 15j, stage IV in the Keeper record); Aster sealed until the seal's first crack, arc 6, then evolves in stages (systems.md 435); Veil stages 1-3 (creatures.md 355); Gray Graft ending in a Hushborn; god-host stages Dormant, Stirring, Awakened, Enthroned (creatures.md 206); the Hierarchs.
+V2. THE ARMOR QUESTION (advisor: the owner must choose). Option A (recommended): Evrin in arc 11 is kept. Umra gains the lattice and becomes [Keeper's Mantle]. The second awakening (arc 14-15) is where Aster and the Mantle fuse into one new armor. Liora made both pieces, so the fusion pays off the mother thread. Option B: Keeper's Mantle is retired and the merge happens at Evrin. A fits the word "second" and keeps arc 11 intact.
+V3. RULE FOR A SECOND AWAKENING (applies to people, not to the enemy).
+- It is a stage, not a cap. The owner's orders still apply: no time limit, no use cap, grows with use.
+- Trigger: the same conviction tested again at a deeper cost, or a new conviction that grows out of the first.
+- One new change for the person; their Law stays.
+- An extended chant and a visible sign, shown on the page the first time.
+- A gap of at least one arc after their first Unbind.
+V4. SECOND AWAKENING TABLE (names PROPOSED; first-unlock arcs from kits.md; gap of at least one arc):
+| Person | First Unbind (arc) | Second awakening (arc) | What changes (one new change; Law stays) |
+|---|---|---|---|
+| Lysette (Auda) | 3 | 9 | Witness reads the last hour of a crowd, not a room; a lie in the room is seen as a broken replay |
+| Rowan (Tirra) | 4 | 10 | First Light holds for a day and keeps the shield line lit |
+| Clara (Ressa) | 4 | 12 | Wellspring: green lines hold the near-dead alive, not only the wounded |
+| Valerius (Esk) | 5 | 13 | Verdict binds the one who rules (his own word holds him to it) |
+| Aldous (Durn) | 6 | 12 | Sevar sentences a whole city's guard for one hour, under his own law |
+| Felix (Vant) | 6 | 13 | Trail shows lives, not tracks: where people will go, not where they walked |
+| Ysolde (Cathra) | 7 | 13 | Blank card writes a true name for a day, with consent only |
+| Seraphine (Vael) | 8 | 14 | Mischief swaps a whole hall; the false Seraphines speak true lines |
+| Okoru (Hesk) | 9 | 11 | Iron arm the length of a gate; holds a route for a whole convoy |
+| Hildegard (Mirren) | 9 | 14 | Three orbs hold a ward over a city, not a district |
+| Ishani (Ilm) | 10 | 13 | Sleepwalk lets the sleepers choose the dream |
+| Eden (Evrin) | 11 | 14-15 | Aster and the Mantle fuse into Aster Keeper (V2 option A) |
+| Orrin (king) | 14 | none before the war; a final-war beat in arc 15 | Tamu's law reaches every oath in the realm, once |
+
+V5. ANTAGONIST EVOLUTION (adaptation, not power; creatures.md "no enemy wins by more power"; Hush and Veils cannot Unbind, systems.md 14 WHO CANNOT). Each arc, the enemy learns from the last one and gains a new tactic or a shifted tell, and the heroes find a counter.
+- Arc 1: Veils learn that a lamp at full white ends a fight; they drink shadows in dark rooms only.
+- Arc 3-4: the Ashen council learns to use relics as lures; Gray Grafts are changed to hide under a face.
+- Arc 6: the Hush learns the Trail (Felix), and the Veils hide their steps in grass and snow.
+- Arc 8-9: Veils copy the sound of a sealed ward; the Hush learns to carry a Veil inside a grafted host.
+- Arc 11 and later: god-hosts move from Dormant to Stirring; the Tailor learns the Keeper's lattice and changes his Veil network.
+- The Tailor and Kell evolve politically (a council seat, a bank, a treaty); each change has a cost the heroes can use.
+V6. THE HUSH STILL DOES NOT LEARN EDEN IS THE THIRTEENTH (S2). Its adaptations are aimed at "the Thirteenth as a stranger" only.
+V7. PLACEMENT. The ladders go in systems.md and the people in kits.md. series.md gets one theme sentence (6.4k of a 9k cap). Nothing goes in world-lock except the register line.
+V8. QUESTIONS THAT GATE THIS (owner): (1) the reveal at ch 8 or ch 12 (U3); (2) the name of the public armor (U2); (3) V2 option A or B; (4) Wendell (the Argentine house's traitor, or a traitor to his own cell); (5) does the Tailor come to Solmarch for graduation; (6) is Liora's killer still a Solmarch cell Veil.
+
+## W. Owner decisions 2026-12-14 (round 3). DECIDED items are applied; PROPOSED items need the owner's confirmation first.
+W1. DECIDED: arc 1 reader reveal at ch 8 (superseding ch 42). Applied: brief.md, secrets.md, reveals.md, techniques.md, reveal-guard.json (first_allowed 8), rebuild_canon.py (REVEAL_CH 8; Umra shown from ch 8; Exa stays hidden until ch 42, HIDDEN_LABELS now Exa, Inead, Vacuss Door, Vault Gate), arc-1 section 2, row 8 (scene 2 is the reveal), row 42 (confrontation). R2 is superseded by this order.
+W2. DECIDED: Eden's armors: Ward-Plate V (public), Umra (Vigil), Aster (sealed until arc 6). Second awakening in arc 14-15 fuses Aster and the Mantle into Aster Keeper. Applied: systems.md (Eden's armor block).
+W3. DECIDED: Wendell is a loyal cell member until Liora's kindness turns him (she treated his sick daughter); he warns the Duke. Applied: timeline PR 104, secrets.
+W4. DECIDED: Liora's killer is the Hierarch Vennaq (PROPOSED name), a top Hushborn drawn by the sign of the Emperor of Void. The Duke drove it back and wounded it; the Mawgate the cell opened is the way in. The revenge is one battle with the Duke and Eden in arc 11. The Hush still does not know Eden (S2). Applied: timeline, creatures, characters, reveals, arc-11 (revenge beat).
+W5. DECIDED (delegated): the Tailor enters Solmarch once, in arc 3, under a face, at the Assembly, and escapes. He cannot die before arc 3. Applied: reveals line 4.
+W6. PROPOSED (owner to confirm the number): the invasion is more than 1000 years old. Breach at about BR 1050 (was BR 550). Pins to move together: canon-facts.json "more than 600 years ago"; world-lock.json second_invasion; world-lock.md line 188; world.md 26 and 260; timeline lines 11, 18, 79; the "500-600 years before PR 0" line. Hallowcrest founded BR 288 stays after the first victory. Not applied yet: it touches the timeline's anchors.
+W7. PROPOSED: the Pillars are the souls of fallen generals who could not rest. Their covenant with the Emperor (made when the Void boundary received them) lets them keep fighting in the Void. Their Unbind rule changes from "Void-born" to "bound souls"; Vesk is a general, not a human, and stays that way; Nihl's origin is to be checked. Nothing is said about other worlds (no Nexus hint before the resolution).
+W8. PROPOSED: all guardian gods are dragons. Sepiroth is already a dragon. Each Sovereign of the Tenfold Covenant takes a dragon form for the world's record (Myrrhen, Kaelthos, Vehra, Ashkar, Niveth, Thalos, Aurelune, Kaurveth). The Emperor Melsche is the only one with a human shape. Two options for why, for the owner and the advisor to choose from:
+  Option 1: Melsche was once human. He chose to become a human general's soul to lead the fallen armies, so the Void's covenant has a human at its head; dragons distrust him for it; Eden inherits the shape.
+  Option 2: Melsche took a human form as a bargain with the fallen generals, so they would accept a commander they could see as one of them. The shape is the price of the covenant, and the dragons see it as a betrayal of their kind.
+  Recommendation: Option 1 (it is simpler and ties the Emperor's human shape to Eden's).
+W9. OPEN (owner): the Thirteenth's Vigil is Eden. The public (arc 16) and the characters learn it at the times set in the existing reveal ladder; the reader now learns it at ch 8.
+
+## X. Cosmology (owner order 2026-12-14, round 4). PROPOSED; three questions to the owner before the migration
+X0. DECIDED (owner): W6 (invasion more than 1000 years old, Breach BR 1050), W7 (Pillars are the souls of fallen generals; covenant with the Emperor), W8's dragons (all guardian gods are dragons). Applied: BR 1050 and "more than 1000 years" across bible, rules and timeline; Pillars in world-lock 140 and systems 14; PR 104 order fixed; S2 sentence added (Vennaq believes the sign was Liora's and died with her).
+X1. DECIDED (owner): Emperor of Void Melsche is not a guardian god. He came from Nexus, was exiled for disturbing its balance into a void dimension that existed before Elysmar had its name. Aiwa found that void and made a covenant with him. He helped Aiwa against the Hushborn; the other guardian gods took him for one of themselves and never asked. He is hidden until the final arc (secrets.md; reveal-guard melsche_nexus, first_allowed 1500 as a placeholder until arc 16 is carded). Eden inherits the covenant at the end, and passes it to his children (sequel).
+X2. NAME OF THE HUSHBORN ORIGIN (PROPOSED): Ulmereth, the First Gray. Alternatives: "the Gray Origin" (plain), "Hollow Mother". Choose one.
+X3. OPEN, THREE QUESTIONS TO THE OWNER (wording fixed 2026-12-14: Aiwa arrives in Elsymar, as the owner wrote):
+  (a) AIWA. Aiwa arrives in Elsymar (owner), finds the void where Melsche is, becomes the world's mind, and makes the guardian dragons. Canon has Myrrhen make Elysmar of herself and Aiwa as the registry-mind that prepared humanity with mana. Recommended reconciliation: Myrrhen is the world's life-current, Aiwa is its mind; both came before the Hush. Confirm?
+  (b) KAURVETH OR ORIGIN. Kaurveth, the Starving King, is one of the Ten (his body imprisoned beneath the Void as the Hush). The Origin must come from outside. Option 1 (recommended): Kaurveth is a guardian dragon who was corrupted by the Origin; the Hush is the Origin's, and Kaurveth is its hunger. Option 2: Kaurveth is the Origin itself, and the Ten are the guardians that bound it. Which?
+  (c) THE COVENANT. Option 1 (recommended), "the Lid and the Hearth": Melsche holds the Void as a lid over the Hush (canon: he is the lid). Aiwa gives him a mortal hearth, a bloodline that carries his memory of Nexus; in return the Void never swallows the dead of Elysmar, and his help against the Hush is owed. Why he gave himself to unborn Eden: Eden is the hearth Aiwa chose, so the lid needs a living heir. Option 2, "the Nexus Debt": the sentence stays; Aiwa offers a road home if Melsche holds the void until a Nexus gate opens. Eden inherits the debt, and the sequel opens the gate.
+X4. The Ten keep their number, and Melsche stays #1 among them. The guardians count him among the Ten, which is the story's hinge. Only his origin is secret: the Ten, the ten Vault floors and his floor all stay as canon.
+X5. PAUSE: do not migrate the Ten's entries or the Pillar entries until (a)-(c) are answered. The dragon form of each guardian waits on (a).
+
+## Y. Drafts for the owner's round 5 (2026-12-14). DRAFT, reviewed by the advisor (fixes applied, not re-consulted). Nothing applied; the owner says yes first.
+Y0. Spelling: "Evran" appears only in the owner's message; canon says Evrin. Owner to confirm.
+Y1. UNBIND NAMES AND MONIKERS. Owner's rules: more than one word; generic names banned; the first activation gives a moniker (English). Format on first activation: "Name Surname, The Moniker"; afterwards the name alone. Each surname is invented and checked: grep across the canon (Serenthe, Halvenor, Mirvane, Thorvane, Kessarin, Oeluri, Ivenmere, Sarrowen, Morgaun, Velnaria, Soravine, Caldrune, Aultra: zero hits). First names are the existing Awakening names (owner's 2026-12-01 table).
+| Person | Full name (first unlock arc) | Moniker |
+|---|---|---|
+| Lysette | Auda Serenthe (3) | The Unsealed Ledger |
+| Rowan | Tirra Halvenor (4) | The First Light Road |
+| Clara | Ressa Mirvane (4) | The Living Root |
+| Valerius | Esk Thorvane (5) | The Verdict That Binds |
+| Aldous | Durn Kessarin (6) | The Sentenced Hall |
+| Felix | Vant Oeluri (6) | The Path Unseen |
+| Ysolde | Cathra Ivenmere (7) | The Question Unanswered |
+| Seraphine | Vael Sarrowen (8) | The Mask That Speaks True |
+| Okoru | Hesk Morgaun (9) | The Gate-Holder |
+| Hildegard | Mirren Velnaria (9) | The Three-Orb Ward |
+| Ishani | Ilm Soravine (10) | The Sleep of Many |
+| King Theodric | Orrin Caldrune (14) | The Oath That Stands |
+| Eden | Evrin Veythrun (11) | The Fang of Void (the first moniker only; Z1 gives the escalation; Y0 spelling settled: Evrin) |
+Reset of the glossary and kits: each row above replaces the Awakening entry in kits.md's Unbind table, and each "Ivenmere", "Sarrowen" etc. is added to the glossary in the same commit.
+Armor and ability names (owner: no generic names): Umra's evolved form (was "Keeper's Mantle") PROPOSED "Vesperal Shroud"; Keeper's Lattice (the reading ability) PROPOSED "Halcyon Net"; Vault Conduit PROPOSED "Sepiroth Thread" (it is Inead's interface); the fused armor (Aster and Umra, arc 15) (fused-armor name open; see Z6). Ward-Plate V stays the public armor.
+Rule for systems §14 "On the page": the first activation shows name and moniker once; the later uses are the name; the chant ends on the name, not the moniker. Clean up §14's two duplicated "Growth ladder" subsections in the same commit.
+
+Y2. EVOLUTION EVERY FIVE ARCS. A STEP is a named change on the page (a Tenet stage advance, an Unbind, a second awakening, a Throne awakening, a gear stage). A SIGN is a small tell between steps (reach, aura, an Omen). Rule checked by arithmetic: from first appearance (a0), each step is at most 5 arcs after the one before it, starting with the first step. Steps are staggered so the circle does not all change in one arc.
+| Character (a0) | Steps (arc, kind) | Max gap |
+|---|---|---|
+| Lysette (1) | 1 Omen; 3 Unbind; 8 Witness reads a crowd; 13 Seedtime (Throne) | 5 |
+| Rowan (1) | 2 Flicker; 4 Unbind; 9 First Light holds a day; 12 Noonbringer (Throne) | 5 |
+| Clara (1) | 3 Flicker; 4 Unbind; 9 green lines hold the near-dead; 12 Wellspring (Throne) | 5 |
+| Valerius (1) | 4 Flicker; 5 Unbind; 10 Verdict binds its ruler; 13 Vehra's Loom (Throne) | 5 |
+| Aldous (2) | 4 Flicker; 6 Unbind; 11 Sevar sentences a city; 15 the Sevar sentence over a realm | 5 |
+| Felix (1) | 4 Flicker; 6 Unbind; 11 Trail shows lives; 15 Trail's final sign | 5 |
+| Ysolde (1) | 3 Flicker; 7 Unbind; 12 Blank card writes a true name for a day | 5 |
+| Seraphine (1) | 4 Flicker; 8 Unbind; 13 Mischief swaps a hall | 5 |
+| Okoru (1) | 5 Flicker; 9 Unbind; 13 the gate-holder holds a convoy | 4 |
+| Hildegard (2) | 6 Flicker; 9 Unbind; 14 three orbs over a city | 5 |
+| Ishani (3) | 7 Flicker; 10 Unbind; 12 Sleepwalk (Throne, revealed); 14 sleepers choose the dream | 4 |
+| Eden (1) | 1 Omen; 1 Flicker; 6 Aster's first crack (a gear stage); 11 Unbind; 15 fusion (armor name open); 16 last step | 5 |
+| Orrin (1) | 5 oath Flicker; 10 oath sign; 14 Unbind | 5 |
+Ysolde's and Seraphine's Throne-free rows end at their last step (a deliberate choice; the owner can add a sign). The elder question (the king, the Duke, Ysolde, Okoru, Hildegard) is open: does the five-arc rule also cover the elders, or only the circle?
+Throne awakenings for the hosts (Rowan, Clara, Ishani, Valerius, Lysette) count as their later steps. Clara's Wellspring is the arc 12 Throne power, so her arc 9 step is a different, smaller power (green lines).
+
+Y3. HIERARCHS: TWELVE SEATS (owner: more than ten; each leads its own legion; the ranking is an idea, not a copy of Espada's mechanics). Seats I–XII mirror the twelve Pillars (fallen generals against the Hush). RANK = seat number, which is seniority: the years a seat has been held; older seats are higher. Rank is not power (canon: no enemy wins by more power). Each seat has a legion specialty, a limit, a counter the heroes can find, and its first arc on the page. A seat opens when its Hierarch dies; the successor is taken from that legion and is adapted to how the last one died (V5). Over 1000 years the seats have turned over many times; only the living Hierarchs are named on the page.
+| Seat | Hierarch (PROPOSED) | Legion specialty | Limit | Counter | First arc on the page |
+|---|---|---|---|---|---|
+| I | Tharn, the Nest-Keeper | Mawgate nests | must be within reach of a nest | close the nest | 1 |
+| II | Vennaq (killed Liora, PR 104; unrecorded until the Duke names it) | flood-born Veils of the marshes | needs water to move | drain the marsh | 11 |
+| III | Sorrow-of-Tides | tide-Veils that drown roads | slow on dry land | dry ground | 3 |
+| IV | Oss, the Faceless Hand | Veils that copy a loved face | one face at a time | the middle name (a Veil cannot say it) | 4 |
+| V | Choir-Commander Ashra | the Choirs (silence) | sound only; hand signs still work | hand signs | 6 |
+| VI | Graft-Lord Dreme | grafts that turn people (graft flesh from the Tailor's Gray Grafts) | needs a living host | cut the graft | 7 |
+| VII | Winter Scold | frost fields | fire burns the frost | fire | 8 |
+| VIII | The Sleepless Tithe | dream-harvesting | needs a sleeper in sight | wake the sleepers | 9 |
+| IX | Stonehollow Maw | walls and bridges | cannot climb | ladders and climbing | 10 |
+| X | Debt-Warden Lusk | signed words turned into debts | needs a signed word | the unsigned word | 12 |
+| XI | Shade-Gerent Vasq | shadows that carry Veils | fails in full lamps | a full lamp | 13 |
+| XII | Nightwake Orm (the reserve seat) | takes the field when a line falls | sleeps at dawn | dawn | 14 |
+Notes. Veils for every legion are made in the Tailor's Norhaven workshops and commanded by the seat. Hollow Marshals (R10) are field commanders who lead two or more seats' legions together. Tharn (I) and Vennaq (II) are the two oldest. The Tailor is a spymaster outside the ranking. S2 holds: no seat knows Eden. The old "Seven known" line in creatures.md is replaced by "twelve seats; only the living Hierarchs are named on the page".
+Y4. OPEN for the owner: Y0 (spelling); the name table (Y1); the ladder (Y2) and whether the elders are covered; the twelve seats (Y3), or another number above ten; X2 (the Origin's name); X3 (a), (b), (c), which are not yet answered. Silence is not a yes.
+
+## Z. Round 7 drafts (2026-12-14). DRAFT, nothing applied. Reviews: advisor reviewed the drafts once (round 7, first consult); a second consult is due after CI. Owner settled: Evrin; the naming scheme; new circle members (two plus one woman); spirits from Year 6; spirits not animal-only; Eden's dragon armor.
+Z0. BONDING COUNT (OPEN, default 91). Owner's words: "ranking 100 besar dari year 6 kecuali Eden dan 8 orang lainnya berhasil". "Kecuali" removes Eden and the 8 from the 100, so 91 bond. The draft uses 91 by default; the owner says 8 or 91.
+Z1. NAMES (owner settled Evrin and the scheme; second words built from the Awakening tongue; each root and meaning in the glossary; monikers escalate for the 1st, 2nd and 3rd awakenings; masters have two).
+- Evrin: second word VEYTHRUN (grep: 0 hits). Root "veyt" = a door shut from inside; "thrun" = to cut open. Full name Evrin Veythrun. Monikers (DRAFT, to be sharpened by the owner): 1st "The Gate-Cutter"; 2nd "The Eclipse Fang"; 3rd to design with the dual armor (Z5). (The owner's example "Evran Aultra, The fang of Void" was only an example and is not used.)
+- Other second words (grep 0 hits; each needs a root and meaning written in the glossary before applying): Serenthe (Auda), Halvenor (Tirra), Mirvane (Ressa), Thorvane (Esk), Kessarin (Durn), Oeluri (Vant), Ivenmere (Cathra), Sarrowen (Vael), Morgaun (Hesk), Velnaria (Mirren), Soravine (Ilm), Caldrune (Orrin). Roots not yet written for these; that is the work of the next step.
+- Monikers: the flat ones (The Three-Orb Ward; The Gate-Holder) are to be sharpened by the owner's choice of a list; no moniker is final.
+- "Aultra" and "Aultra Nimbar" are removed from Y1 and from the armor drafts (open: a name for the fused armor).
+Z2. NEW CIRCLE MEMBERS (owner: two approved plus one woman; the nation must not be Verandel, which covers the circle already).
+- Hiraga Ren, Akizane (the blade school; male). Grep: 0 hits for Hiraga.
+- Sigrun Vold, Skarnheim (shield-warden; female). Grep: 0 hits for Sigrun and Vold.
+- Third woman (PROPOSED: a refugee of fallen Okarune; Okarune is a fallen Verandel-border realm, check before applying). Name pending the grep.
+- Timing: Year 6 begins 1 Sept PR 113, which is arc 3 (timeline.md: arc 3 is 1 Sep 113 to 30 Jun 114, graduation 26 June PR 114). They arrive at the start of arc 3 as exchange students, and graduate in June PR 114 with the circle. Both summonings fall in arc 3.
+- Constraints: no love interest for Eden (E11); the four couples in romance-plan stay; each newcomer gets a kit and a three-step ladder under the five-arc rule (Y2 method).
+Z3. SPIRIT CONTRACTS AT HALLOWCREST (owner order; arc 3, Year 6). The academy calls spirits twice a year, on the two Lineday nights when the moons and the sun line up and the Stillwater gate thins (moon count: world-lock §15 to be checked before any date is written; the master calendar gets the two dates). Bonding: the top 100 of Year 6 by rank, Eden excluded; the count of those who bond is Z0 (default 91, the reading of "kecuali Eden dan 8 orang lainnya": 100 minus Eden minus 8 = 91). Eden's cover is his rank: he keeps to Ladder 8, which is not on the top-100 list (Lysette is Ladder 4 and is eligible; the top-100 cut is to be checked against the Ladder). Corvine stays his own, not a Crown loan.
+Tiers (PROPOSED names): Kindle (one sense, base form only; "Ember" is retired because the Embers are the Ashen fighters), Keel (base form plus one mode), Crest (base form plus two modes: the canon cap). The tier is not a level; it is the kind of bond. Tiers evolve with their owner; each evolution is a SIGN between ladder steps, never an extra step.
+Z4. SPIRIT FORMS (owner order: the animals-only rule is lifted; student bonds begin in arc 3, not arc 2). Spirits are mechanical mythic beasts: wolf, stag, owl, serpent, fox, panther and others. Humanoid forms are rare (at most one in a hundred; never a Year 6 bond). No dragon spirits: dragons are the guardian gods' own bodies (Z5). Unifying rule (advisor): a mechanical Zerphinia body anchors any being that has no flesh in this world; this covers Stillwater spirits and the gods' bodies broken into the first humans.
+Canon lines to change in the same commit as Z4: creatures.md "Not all knights bond. Only main knights and some masters" (becomes: main knights and students who pass the Year 6 contract); "Bonds are introduced in arc 1 (Okoru's brass mark, Felix's panther)" (becomes: bonds start in Year 6, arc 2); "No human shapes" and "Every spirit is … an animal". Grep the arc-1 and arc-2 rows for Murk, Helio, Vesper, Gallow, Rusk, Brann, Grisk, Eilen, Sensu, Thalin, Nocte and remove any spirit use before the Year 6 contract.
+Z5. DRAGON ARMOR OF THE HEIRS (owner order). An heir who has made peace with the guardian god calls it as a mechanical dragon that becomes an armor. Names (PROPOSED, not yet final): Sepiroth's mode "Heaven's Gilt Wyrm" ("Gilt" collides with "Sunward Gilt", so the word is to be checked); Melsche's mode: a name without the covenant's terms (the Lid and the Covenant stay in the secret) PROPOSED "Voidwyrm"; the combined form PROPOSED "Twin Wyrm". Reconciliation rule: Melsche's dragon mode is the guise he wore among the guardians (why they counted him among themselves); his true form stays human. Size: the worn armor folds to the body; the full form stands about twelve metres only at the Enthroned stage (the Throne ladder's last Throne step). A mass weapon is not part of the Throne Toll; no practical mana WMD (systems.md, Vein Recoil).
+Z6. EDEN'S ARMOR LADDER (one table, by arc): Ward-Plate V (public, arc 1) → Umra (Vigil, from the ch 8 reveal) → Aster opens (arc 6, the first crack) → Umra's Mantle form (arc 11; its generic name is banned, so the form needs a new name; "Vesperal Shroud" collides with Lysette's spirit [Vesper] and is withdrawn) → fusion of Aster and the Mantle (arcs 14-15; name still open) → the dual armor with Sepiroth and Melsche (his third awakening, arc 16). Each piece is distinct on the page.
+Z7. DRAGON HOSTS (decided for the owner, to be confirmed): the ten hosts and their dragon story are in creatures.md. Kaurveth stays as canon: his ending comes through Kell in arc 15, and Kell survives (no move into arc 14). Dragomira does not reconcile and dies in arc 13 (Vehra discards her). Valerius and Vehra: Valerius binds Vehra, not reconciles; so no circle member gets god-armor from Vehra. Han, Kirana, Rowan, Clara, Lysette and Ishani: their reconciliation status is to be listed in the next draft (not decided here).
+Z8. PLOT TABLE (owner's main request for the round): the arc-by-arc table (Hierarch seat, human face, circle step, reveal, world element) is the next proposal; it widens only arcs that come out empty. Not drafted in this round.
+Z9. WORKFLOW (advisor): (a) merge #86 as a checkpoint before this migration (owner's yes needed); (b) collapse sections R to Z into one decisions register and archive the superseded drafts; (c) evidence rule: "checked", "consulted", "verified" only with the command or the consult cited; (d) the per-order migration steps (grep map, one commit, guard pattern, register line, CI) go into AGENTS.md; (e) PR #86 CI: checked with `gh run list --branch check/full-repo-2026-12-14`: every commit's runs are success (quality and tests), so the empty result came from a stale query, not a missing workflow. Workflows trigger on pull_request (both files) and on push only to main.
+
+## AA. Owner's answers round 7 (2026-12-14). Labels are DECIDED unless marked APPLIED.
+AA1. DECIDED: 91 bond (100 ranked minus Eden minus 8). NOT YET APPLIED in creatures.md.
+AA2. APPLIED: the Unbind labels in the live files now carry the full names (kits, arc files, glossary). The moniker column is DECIDED, not yet in kits.md.
+AA3. DECIDED: dragon armor names Solacryn (Sepiroth's dragon mode) and Umbraxis (Melsche's dragon mode), combined Solacryn-Umbraxis. NOT YET in systems.md or creatures.md.
+AA4. DECIDED: third woman Irina Tovar, from Okarune (a fallen southern land of the Teeth; check: world.md lists Okarune as a land). NOT YET in characters.md or the glossary. Advisor: the name may read as Volkhovar; it needs a people's naming rule in world.md before it is applied.
+Revised names (advisor's collision and sense checks): Halvenor and Velnaria are retired (Halveren and Veil too close); Mirvane is retired (vane collision with Thorvane); Serenthe's "the" root is retired; Caldrune is retired (rune collision). New second words, all grep-clean: Serenith (Auda), Eldrune (Tirra), Mirenne (Ressa), Sallowine (Mirren), Caldwyn (Orrin); Thorvane, Kessarin, Oeluri, Ivenmere, Sarrowen, Morgaun, Soravine, Veythrun stay.
+Monikers (1st / 2nd / 3rd; masters two; the advisor's collision list applied):
+| Person | Name | Monikers |
+|---|---|---|
+| Lysette | Auda Serenith | The Open Eye / The Sight That Sees / The Truth Unbound |
+| Rowan | Tirra Eldrune | The First Light Road / The Dawn Vanguard / The Sun Unbroken |
+| Clara | Ressa Mirenne | The Living Root / The Verdant Hand / The Green Tide |
+| Valerius | Esk Thorvane | The Verdict That Binds / The Law Sealed in Iron / The Last Word |
+| King Theodric | Orrin Caldwyn | The Oath That Stands / The Crown Unbroken |
+| Duke Aldous | Durn Kessarin | The Sentenced Hall / The Iron Oath |
+| Felix | Vant Oeluri | The Path Unseen / The Hunter's Dusk / The Trail Eternal |
+| Ysolde | Cathra Ivenmere | The Unwritten Name / The Name Restored |
+| Seraphine | Vael Sarrowen | The Mask That Speaks True / The Hall Unsworn / The Mask Unmade |
+| Okoru | Hesk Morgaun | The Iron That Holds / The Iron Mercy |
+| Hildegard | Mirren Sallowine | The Orbs That Hold the City / The Gray Sanctuary |
+| Ishani | Ilm Soravine | The Sleep of Many / The Dream Unbarred / The Waking Sea |
+| Eden | Evrin Veythrun | The Night's Cleaver / The Eclipse Fang / The Crown of Shadow |
+Eden's first moniker is no longer "The Fang of Void" (Y1 is superseded by this table).
+Newcomers (Hiraga Ren, Sigrun Vold, Irina Tovar): no Unbind yet. Each still needs a kit, three awakenings and a five-arc ladder (a0 = 3); not written.
+
+## AB. Owner's main request: the arc-by-arc plot table (round 7, PROPOSED, nothing applied)
+Columns: arc (title); Hierarch seat on the page; the human face of the arc; the circle's step (Y2 ladder); the reveal or hook; the world element taught; THIN flag (no new seat and no new reveal).
+| Arc | Title | Seat on the page | Human face | Circle step | Reveal or hook | World element taught | Flag |
+|---|---|---|---|---|---|---|---|
+| 1 | The Rooftop | I (Tharn, silhouette only) | the Ashen cell; the forger; Veils at the exchange | Omen and Flicker for the circle | reader learns Eden is the Thirteenth (ch 8) | mana, aura, armor, Veils, Vault Card, Crown Register | |
+| 2 | The Inheritance Docket | none yet; a shadow of seat III | Kell's company and the Lanternhouse | Rowan's Flicker; Lysette's Omen to Flicker | Pella's claim and the cards in three cities | kingdom, law of estates, Vault Card claims | THIN: add a seat III sign at the end |
+| 3 | Thirteen Votes, One Name | III (Sorrow-of-Tides) | Merrow (Regent), the Assembly | Unbind: Lysette (3); Newcomers arrive | the Tailor enters Solmarch once, under a face | Assembly, knight orders, Kindle contracts begin (Year 6) | |
+| 4 | The Order of Empty Arms | IV (Oss, faceless) | the knight orders at the Wall | Unbind: Rowan, Clara (4); Eden's Flicker | Oss copies a face inside the Wall | the twelve orders | |
+| 5 | The Eight Banners | none new (IV continues) | Krov and the Banners | Valerius's Flicker | the Banners' oath | national forces | THIN: add Oss's second face |
+| 6 | Aster in Exile | V (Choir-Commander Ivrann) | Aster branches; Durn's authority (Durn's awakening is a showcase, not an unlock) | Unbind: Felix (6); Eden's Aster crack | Aster's first crack | Aster line, Keepers | |
+| 7 | The Quiet Season | VI (Graft-Lord Dreme) | Ysolde's Star Reader cards | Ysolde's awakening is a showcase | the registry breach | grafts; Gray Graft source (Tailor) | |
+| 8 | The Borrowed Face Season | VII (Winter Scold) | Seraphine's swap; the frost fields | Unbind: Seraphine (8) | Veils copy a sealed ward | frost and fire | |
+| 9 | The Severed Lines | VIII (The Sleepless Tithe) | Okoru's convoys; Hildegard's Wardens | Okoru and Hildegard show their awakenings (showcases) | the Tithe takes sleepers | sleep, dream | |
+| 10 | The Twelve Seats | IX (Stonehollow Maw) | Ishani's Saravant court | Unbind: Ishani (10) | seats IX and X named | walls, bridges, Hierarchs | |
+| 11 | A Vault That Remembers | II (Vennaq) | the Liora truth; the Duke | Evrin's Unbind (11) | Liora's killer revealed; the Duke and Eden kill Vennaq | Vault, Inead, the Sepiroth floors | |
+| 12 | The Name We Choose | X (Debt-Warden Lusk) | Clara's Wellspring; Ishani's awakening | Clara's Wellspring (Throne); Ishani Throne | Ishani revealed | contracts, debts | |
+| 13 | The Living Accord | XI (Shade-Gerent Vasq) | Valerius and Vehra | Valerius's Vehra's Loom (Throne); Seraphine's Mischief | Dragomira dies | the Accord | |
+| 14 | The Long Siege | XII (Nightwake Orm, reserve) | Orrin's siege of the Wall | Orrin's awakening is a showcase at the siege; Lysette's Seedtime (Throne) | Kaurveth's body moves | siege craft | |
+| 15 | The Last Door | none new | Kell; the fusion | Eden's fusion (Aster and Umra; armor name open) | Kell's ending | the Last Door | THIN: add a beat in which Orm's reserve line is tested |
+| 16 | Names Returned | none (Ulmereth's last seat) | Ulmereth's end; the covenant | Eden's final step | Melsche's Nexus origin (secret until here) | the covenant passed on | THIN: add a beat where the lid is passed to Eden |
+Notes: arcs 2, 5, 15 and 16 are thin (no fresh element). Owner authorized widening (2026-12-14: widen if too narrow, without bertele-tele); the flag column gives the beat to add in each, to be carded later. The table is a proposal. The beat sheets are not rewritten.

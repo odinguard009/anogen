@@ -11,9 +11,9 @@ Start a sentence with a capital. Use small letters for everything else unless a 
 
 Every named weapon, armor, relic, ability, technique, signature move, job, class, Unbind Awakening and spirit is written **[Name]** in bold square brackets, in narration, in dialogue and in an on-page reading.
 
-**[Inead]**, **[Exa]**, **[Thessa]**, **[Umra]**, **[Wing Catch]**, **[Shadow Reach]**, **[Tilt Charge]**, **[Recall Step]**, **[Dawn Wall]**, **[Long Trail]**, **[Green Cradle]**, **[Writ of Binding]**, **[Thread Tie]**, **[Dream Ink]**, **[Thread Line]**, **[Roof Cut]**, **[Gold Bolt]**, **[Vault Rain]**, **[Shadow Keep]**, **[Rootspear]**, **[Bronze Palm]**, **[Plumb Line]**, **[Spool Hook]**, **[Warden Bell]**, **[Witness]**, **[Black Lancer]**, **[Knight]**, **[Void Heir]**, **[Unbind: Evrin]**, **[Name Answer]**.
+**[Inead]**, **[Exa]**, **[Thessa]**, **[Umra]**, **[Wing Catch]**, **[Shadow Reach]**, **[Tilt Charge]**, **[Recall Step]**, **[Dawn Wall]**, **[Long Trail]**, **[Green Cradle]**, **[Writ of Binding]**, **[Thread Tie]**, **[Dream Ink]**, **[Thread Line]**, **[Roof Cut]**, **[Gold Bolt]**, **[Vault Rain]**, **[Shadow Keep]**, **[Rootspear]**, **[Bronze Palm]**, **[Plumb Line]**, **[Spool Hook]**, **[Warden Bell]**, **[Witness]**, **[Black Lancer]**, **[Knight]**, **[Void Heir]**, **[Unbind: Evrin Veythrun]**, **[Name Answer]**.
 
-Inside the brackets use title case with small words lower: capitalise the first word, the last word, nouns, verbs, adjectives and adverbs. Lowercase articles (a, an, the), short prepositions (at, by, for, in, of, on, to, up) and conjunctions (and, or) unless they are the first or last word. After a colon, start with a capital: **[Unbind: Evrin]**.
+Inside the brackets use title case with small words lower: capitalise the first word, the last word, nouns, verbs, adjectives and adverbs. Lowercase articles (a, an, the), short prepositions (at, by, for, in, of, on, to, up) and conjunctions (and, or) unless they are the first or last word. After a colon, start with a capital: **[Unbind: Evrin Veythrun]**.
 
 Nameless things stay plain: "a sword", "a black lance", "the gold sword", "a shield", "a spell", "a knight". A plain phrase is never a substitute for the label when a character says the name aloud.
 

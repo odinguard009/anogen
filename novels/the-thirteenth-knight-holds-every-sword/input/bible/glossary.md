@@ -351,7 +351,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Kesharra
 - Kest
 - Khagan
-- Kindling
+- Kindling: a fever night at age 12-14 that only some children have; the kindled get a Tenet (systems.md section 3). Most never have it.
 - King
 - King Theodric IV
 - Kingdom of Verandel
@@ -1198,3 +1198,10 @@ unused (retired names are listed with reasons in input/rules/world-lock.json)
 - Piers Lund — Year 5 student, the third name on the exchange call list; held in the Mawgate cellars (arc 1), returns in arc 2.
 - Ione Marsh — Year 5 student rescued from the academy boat-store (arc 1); signs a statement in arc 1.
 - Tomas Vell — Year 5 student rescued with Ione (arc 1); Clara heals his burn.
+- **Name Thread**: the one reason gear and beasts have names. The Hush eats memory and names; what is named and remembered holds. Public: a named piece holds against fog. True (arc 15): Aiwa remembers what is named (systems.md, Summoning logic).
+- **Mage**: a class. Staff or cane (Zerphinia, mana core in it), a named robe head to toe, learned spell patterns, thin aura. Jobs: Stone-charger, Siege Mage, Mind Eater (systems.md, Mages). White Mage sits under Mender.
+- **"Name it or lose it"**: soldiers' saying for the Name Thread.
+- **Spinewrights**: the human forge-people of the Crownspine; only their hands refine true Zerphinia; they cut the names into named gear and forge spirit-beast shells (world.md). Sign: forge-grain on the palms and forearms.
+- **forge-grain**: the brass-like grain in a Spinewright's palms and forearms; warms near Zerphinia.
+- **Forge hall**: the academy class track taught by Spinewright masters (world.md).
+

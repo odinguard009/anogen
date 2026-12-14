@@ -1028,3 +1028,31 @@ NOT DONE (honest):
 - KITS: Ilsabet Rorke restored (Gryle ice-axe, Hrak skill, Crown of Kaldmark); Han's Tenet is stone (Living Mountain), not water; Thrennos rings silence (Seat III drains the strait); Okarune wording now points to world.md and proposals.md O1.
 - GLOSSARY: Husk = gray, many-jointed, eyeless swarming Hushborn; [Rill] in holsters, not a flat case; [Umra] costs Chill only.
 - Owner questions logged in proposals.md section AC (O1-O6).
+
+## 2026-12-14 Name Thread and Mage class (owner order, brainstorm)
+- Bless Core (Embryo-like system) was considered and DROPPED by the owner: three origins stay (forged weapons, forged armor, Stillwater spirit beasts).
+- NAME THREAD adopted (systems.md, Summoning logic): the Hush eats memory and names, so what is named and remembered holds. Weapons are named at the forge, armor is four parts joined head to toe, spirit beasts are named with the bond memory. Public layer is custom; true layer (Aiwa remembers names; Zerphinia is her flesh) stays secret until arc 15. Limits are the Planner's default: no power from a name, a forgotten name goes dull, rename before a witness restores it, a lie stays dull.
+- MAGE is a class (systems.md section 4): staff, robe, spirit beast; spell patterns and distance, thin aura. Details are the Planner's default.
+- Tenet and Unbind origin is in proposals.md AD1 only, not in the bible. Advisor fixes: Rejection removed from the Hush list; Door gear, Vault pieces and Void armor placed outside the Name Thread; White Mage stays under Mender.
+
+## 2026-12-14 Tenet and Unbind are rare (owner order)
+- Tenet is a special power, not universal; most knights have none. Kindling is a fever night only some children have. Unbind is rarer than Tenet and needs a Tenet. Edited: systems.md (items 4, 5, section 3, section 19 summary), world.md, glossary. Entry to the academy no longer depends on the Kindling.
+- Still open for the owner: the named cast's Tenets stay (the story's exceptions); how many Unbinds exist at once (default: a handful); kits.md lists many Unbinds across arcs, which may be too many for "rarer still" (to review).
+- Fallout of the rare-Tenet order: world.md (Years 3-4) and groups.md (Training Command) no longer say every student learns Tenet discipline. Forge-people and academy tracks logged as proposals AE1, AE2 only.
+
+## 2026-12-14 The Spinewrights and academy halls (owner idea; decision delegated to the Planner)
+- ADOPTED: a human forge-people, the Spinewrights, descended from Kaelthos the Forgefather (SECRET until arc 12). Only they refine true Zerphinia, cut names into named gear, and forge spirit-beast shells (answer to the open question: they FORGE the shells in advance; the great spirit's fragment enters at the Year 6 bond; they repair and strengthen afterwards). Not fighters, no special Tenet. Engineer Corps and the Order of the Anvil keep their roles. Name, grain, number (about thirty thousand) are the Planner's defaults. The owner's "Zirkonia" is read as Zerphinia.
+- ADOPTED: academy class halls from Year 3 by declared job, plus a Forge hall; Year 5 squads stay mixed.
+- Files: world.md, creatures.md, systems.md (Name Thread), groups.md, secrets.md, glossary.md.
+
+- Advisor fixes: spirit fragments enter forged shells (one origin); Spinewrights refine true Zerphinia but any master smith may forge it (Liora); true Zerphinia is combat-grade and card wire, everyday devices run on crude vein-alloy; reveal-guard entry spinewright_kaelthos added (first_allowed 300, same as middle_name_planet); halls group declared jobs by kind.
+
+## 2026-12-14 AD1 adopted (owner)
+- Origin of Tenet and Unbind written into the bible: a Tenet is a kindled person's held belief answered by Aiwa; an Unbind is that belief spoken aloud and remembered. The middle name is a separate gift from the Tenet. "Zirkonia" confirmed as Zerphinia. Reveal arc 15 (aiwa_planet guard).
+
+## 2026-12-14 Unbind count (owner delegated)
+- Corrected count: 13 Unbinds in the kits.md table (Eden, Lysette, Rowan, Clara, Felix, Valerius, Seraphine, Ishani, Duke, King, Ysolde, Okoru, Hildegard) plus a staggered ladder for the three newcomers (Ren, Sigrun, Irina). The earlier "27" counted each line twice.
+- KEPT all 13: the table, the Awakening names and the arc cards (arc 7 Cathra, arc 9 Hesk and Mirren) are owner-fixed; cutting them would reopen settled canon. Revised the Planner's rarity default instead: rare across the world, concentrated in the cast by the war.
+- Eden is the named exception: no Tenet, his Unbind comes from the god powers. Every other Unbind-bearer has a Tenet in kits.md (Theodric and Hildegard's are marked proposed).
+- Not verified: kits.md was not read in full, only by search.
+

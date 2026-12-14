@@ -219,6 +219,16 @@
       "grandfathered": []
     },
     {
+      "id": "spinewright_kaelthos",
+      "secret": "The Spinewrights (the Zerphinia smiths) descend from the body of Kaelthos the Forgefather, whose body is the Crownspine",
+      "first_allowed": 300,
+      "patterns": [
+        "(Spinewrights?|forge-people)[^\\n]{0,160}(Kaelthos|Forgefather|descend(ed|ant)s? (of|from) (a|the) (dragon|god))",
+        "(Kaelthos|Forgefather)[^\\n]{0,160}(Spinewrights?|forge-people)"
+      ],
+      "grandfathered": []
+    },
+    {
       "id": "planet_rejection",
       "secret": "Ability in people is the planet's reaction against the invasion; the colors of hair and eyes come from it",
       "first_allowed": 300,

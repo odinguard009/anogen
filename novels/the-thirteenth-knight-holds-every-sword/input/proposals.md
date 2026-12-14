@@ -440,7 +440,7 @@ Columns: arc (title); Hierarch seat on the page; the human face of the arc; the 
 | 16 | Names Returned | none (Ulmereth's last seat) | Ulmereth's end; the covenant | Eden's final step | Melsche's Nexus origin (secret until here) | the covenant passed on | THIN: add a beat where the lid is passed to Eden |
 Notes: arcs 2, 5, 15 and 16 are thin (no fresh element). Owner authorized widening (2026-12-14: widen if too narrow, without bertele-tele); the flag column gives the beat to add in each, to be carded later. The table is a proposal. The beat sheets are not rewritten.
 
-## AC. Items the owner must decide (audit 2026-12-14; nothing applied)
+## AC. Open items from the audit (2026-12-14). RESOLVED by the Planner under the owner's story delegation: O1 keep Okarune and the family-first custom; O2 the Maw is the sunken basin around the Wound (world.md); O3 [Ilune] is a silver hand-mirror relic; O4 no new Regent, a committee in Norhaven plus Ilsabet's remnant; O5 Aethra profile added to combat.md; O6 confirmed as decided
 - O1. Irina Tovar's homeland and naming custom. Canon: the southern land beyond the Teeth fell to the Hush (world.md: Okarune about 97% Pale; only Mansakar's highlands hold). Question: name the fallen nation (or keep "Okarune") and confirm her family-first naming custom (kits.md, the newcomers).
 - O2. "The Maw" is named in world-lock section 17 and world.md (no sea route into it) but nowhere defined. Question: what is it?
 - O3. "Ilune" is a relic loan (systems.md, the allies line; combat.md) with no glossary entry. Question: which relic and whose?

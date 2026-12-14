@@ -65,7 +65,7 @@ The Hush is not omniscient. It is a predatory system with a command model, and e
 |---|---|---|---|
 | Kaurveth | the will and the strategic aim | the hunger, the purpose of the invasion, the claim to the Throne of Nothing | cannot steer every front; bound by his host and the network |
 | Twelve Hierarch seats | theater commanders | fronts, long plans, deception, adaptation | each has its own theme and dependency; they do not share perfect information and can disagree |
-| Hollow Marshals (PROPOSED; a field title only) | rare local minds below a Hierarch | a cluster of nodes in one campaign zone | need relays and local material; can be cut off or misled |
+| Hollow Marshals (a field title only) | rare local minds below a Hierarch | a cluster of nodes in one campaign zone | need relays and local material; can be cut off or misled |
 | Choirs and Mawgate nodes | communication and movement | silence fields, relay pulses, emergence routes | fixed or slow; visible; vulnerable to isolation and deep water |
 | Veils | intelligence and the human interface | stolen faces, memory, redirected decisions, lost trust | one face at a time; one night to drink a shadow; cannot give a middle name or true feelings |
 | Stalkers and other set forms | tactical tasks | ambush, route cuts, targeted kills | specialization makes a weakness |

@@ -22,7 +22,7 @@ Format: `name | owner | first on page ch N | described: yes/partly/no | limit sh
 - [Witness] | Lysette | ch 12 | look, use, effect, limit (headache at half a minute, nosebleed at five) | yes
 - Dawnbreak and [Sunward] / [Oris] (broad shield, long spear) | Rowan | ch 8 | plain | limit: one burst before rest; the band makes him easy to see
 - Form 13-B | world | ch 13 | one sentence | n/a
-- Vault Card (standard tier, call ledger) | world | ch 17 | one plain sentence of what a card is and is not | limit: signature plus seal word; a Veil can copy both
+- Vault Card (standard tier, call ledger) | world | ch 17 | one plain sentence of what a card is and is not | limit: a listed holder plus seal word; a Veil can copy both
 - [Injunction] | Valerius | ch 16 | plain | limit: one breath per wall
 - [Switcheroo] | Seraphine | ch 25 | plain | limit: honest light shows the swap
 - Shadow soldiers seen from outside | the Thirteenth | ch 22 | plain, unnamed | limit: never kill a human

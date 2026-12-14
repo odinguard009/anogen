@@ -25,8 +25,8 @@
       "message": "Lysette hair must be silver (bible/characters.md)."
     },
     {
-      "pattern": "\\bOkoru\\b[^\\n]{0,120}\\biron arm\\b|\\biron arm\\b[^\\n]{0,120}\\bOkoru\\b",
-      "message": "Tesfane Okoru is one-armed (no iron arm); canon: one arm, scarred knuckles."
+      "pattern": "\\bOkoru\\b[^\\n]{0,120}\\b(two|second|both) arms?\\b|\\b(two|second|both) arms?\\b[^\\n]{0,120}\\bOkoru\\b",
+      "message": "Tesfane Okoru has one arm, plated with [Tuun] (bible/characters.md); never a second arm."
     },
     {
       "pattern": "\\bOkoru\\b[^\\n]{0,120}\\biron fingers\\b|\\biron fingers\\b[^\\n]{0,120}\\bOkoru\\b",

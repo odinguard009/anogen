@@ -1046,3 +1046,7 @@ NOT DONE (honest):
 - Files: world.md, creatures.md, systems.md (Name Thread), groups.md, secrets.md, glossary.md.
 
 - Advisor fixes: spirit fragments enter forged shells (one origin); Spinewrights refine true Zerphinia but any master smith may forge it (Liora); true Zerphinia is combat-grade and card wire, everyday devices run on crude vein-alloy; reveal-guard entry spinewright_kaelthos added (first_allowed 300, same as middle_name_planet); halls group declared jobs by kind.
+
+## 2026-12-14 AD1 adopted (owner)
+- Origin of Tenet and Unbind written into the bible: a Tenet is a kindled person's held belief answered by Aiwa; an Unbind is that belief spoken aloud and remembered. The middle name is a separate gift from the Tenet. "Zirkonia" confirmed as Zerphinia. Reveal arc 15 (aiwa_planet guard).
+

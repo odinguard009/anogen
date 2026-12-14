@@ -128,6 +128,7 @@ Elysmar is alive. Its mind is Aiwa, the mother of every living thing on it, incl
 #### How it fits existing canon (no contradiction; a deeper layer)
 - The Ten (bible/creatures.md) believe they made worlds before this one. True: Aiwa dreamed them first, her ten first names. They went out and made other worlds on her pattern, and forgot where they came from.
 - Myrrhen, the Wellmother, is her eldest daughter. She came home and became mana inside her mother. "Mana is Myrrhen's body" stays true: Myrrhen is the life that runs through the present Aiwa.
+- A Tenet is her answer to a belief a kindled person truly holds; an Unbind is that belief spoken aloud and remembered by her (owner order 2026-12-14; systems.md Name Thread). The middle name she gave is a separate gift and not the Tenet.
 - The Rejection is Aiwa's immune reaction: it unmakes what she did not birth (Valkyries, the bound souls of the Void, Hushborn). Myrrhen softens it for those she loves; that is why she can accept Eden at the end (arc 16).
 - The Hush is Kaurveth's body coming up through her Wound at the south pole. The Pale is the dead land around the Wound.
 - The Emperor's "nothing" covers Eden. Aiwa cannot read nothing, but she can read its shape. The reading is live: at his Assessment he stood as Eden Wren with only a lance and a sword, so she read "Black Lancer, White Swordsman". When he acts with the Door she names what wraps him: Void Heir.

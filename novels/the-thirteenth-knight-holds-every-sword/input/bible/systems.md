@@ -123,11 +123,18 @@ Cost: each Tenet has its own price, shown on the page (Witness: headache, then n
 #### 4. CLASS AND JOB: the registered role
 Class is the kind of tool you are. Job is the work you do with it today.
 At the mana orb assessment the year a person turns 14 (and again each year), they lay a palm on the mana orb. The mana orb measures the tank. In the same touch, the planet's registry reads them, and a quiet line appears in their own head: their CLASS and one to three JOBS. Scholars call this the reading and believe it is a law of mana. The truth is in bible/characters.md: the registry is a living mind, Aiwa.
-- CLASS: what kind of fighter or person the planet reads you as. One class. It changes only at a life turn. Examples: Knight, Ranger, Mender, Duelist, Warden, Commander. Rare classes exist that registrars only hear of in stories.
+- CLASS: what kind of fighter or person the planet reads you as. One class. It changes only at a life turn. Examples: Knight, Ranger, Mender, Duelist, Warden, Commander, Mage. Rare classes exist that registrars only hear of in stories.
 - JOB: the role you act in now. One to three. A job names your learned skills (moves, spells, drills) and gives each skill one clear limit. A new skill comes from training plus a real test, never from a number going up.
 - The live reading can change mid-scene when the role changes (Eden is the example).
 - VISIBILITY: only the owner sees their own reading. Other characters see only what the owner declares. The Crown Register, the kingdom's record office, writes down the declared jobs, checked against the mana orb's tones by a Crown Police clerk. The Register is sealed like Tenet records: only the order master or the king's office may open it. Boards post ranks, never jobs. The reader sees a reading only through the POV owner.
 - NOT: levels, stats, a hit-point bar, or a ranking. Two people with the same job can fight in opposite ways.
+
+##### Mages (owner order 2026-12-14; ADOPTED; details are the Planner's default, logged)
+- **Mage is a class**, like Knight or Ranger. Jobs under it: Stone-charger (licensed by the Mage Corps), Siege Mage, White Mage, Mind Eater, and others from the job list. The Crown Register records the declared job the same way it does for knights.
+- **A mage has the same three pieces as a knight, under the Name Thread:** a named staff or cane (Zerphinia, the mana core set in it; this is the weapon), a named robe worn head to toe (hood, collar, sleeves, hem; for example [Ward-Glass Robe], [Spirewoven Robe]), and a spirit beast when bonded.
+- **How a mage fights:** a knight fights with aura and body; a mage fights with learned spell patterns and distance. A spell is a pattern inside a job's skill, with one clear limit (item 7 above). A mage trains patterns instead of years of aura drills, so the mage's aura is thin and slow, heavy things get through it, and the mage needs a guard. Household spells are free; a large spell takes charge from the caster's core (Mana engineering).
+- **Counters:** close the gap, break the focus, outlast the charge. A pattern needs voice or hands and time; a mage hit mid-pattern loses it and pays the mana.
+- **Orders and bodies:** the Mage Corps (state body) and the Order of the Deep (its knight order) are the home of mages; mages serve in every order and legion (Qianlu crossbow-mage legions).
 
 ##### On the page (format)
 One bold-bracket line (for example **[Knight]**), alone, in the owner's head. No numbers, no lists. Only when the reading appears for the first time in the story, or changes. At most once per chapter; most chapters have none.
@@ -591,6 +598,16 @@ Reference: Garo's Makai armor. Makai armor is kept in another realm, called by a
 - The Void behind Vacuss Door is the Emperor's boundary of ending. The registry cannot read beings it did not birth (bible/systems.md, registry line).
 - The Vault was emptied by the Dragon on the Night the Relics Vanished (BR 1050, the Breach), so holy weapons would not be taken by the Hush (bible/systems.md section 15, Sepiroth Gate).
 - Stillwater is the place where spirit beasts rest between calls. The Hush cannot read a sleeping beast.
+
+#### The Name Thread: why gear and beasts have names (owner order 2026-12-14; ADOPTED; the limits are the Planner's default, logged)
+One need, answered three times. The Hush eats memory and names (memory fog, silence, the Rejection's unmaking). What has a name that someone remembers holds. There is no new power and no new system here: it is the reason behind the three old origins.
+- **Public (every knight knows it):** gear that is named and carried through a fight holds against the Hush's fog; nameless gear fogs and fails. So smiths name what they make, knights name their blades, plate and beasts, and the name is kept in a register. Soldiers' saying: "Name it or lose it." A naming is a plain custom: spoken aloud, cut or stamped into the piece, written in a ledger.
+- **Weapons:** forged from Zerphinia. The smith or the house cuts the name at the forge; the first fight the piece survives confirms it.
+- **Armor:** the first armors were made one per Hush effect: ward glass against poison blood, bell metal against silence, the wearer's name and oath cut inside the helm or collar against memory fog, a warm lining against cold. They were then joined head to toe into one named set. Every named armor keeps all four parts (equipment.md).
+- **Spirit beasts:** the mechanical Zerphinia body anchors a being that has no flesh in this world (bible/creatures.md). The memory the knight pays at the bond and the name the knight gives the beast in the same breath are one act: the name keeps the memory from the fog.
+- **Tenet and Unbind (PROPOSED 2026-12-14, awaiting the owner's yes; see input/proposals.md):** the same thread, one level inward. A Tenet is the name a person gives their deepest belief; the Kindling fever is the night the planet hears it and answers. An Unbind is the person speaking that name aloud to the world and paying for it; the Awakening name is a name the person gives themselves, so it is never the middle name (the middle name is the one Aiwa gave; section 14). Public: scholars call the Kindling a law of mana and the Unbind a rare surge. True (SECRET until arc 15): Aiwa hears the belief and answers it, and an Unbind is a belief she now remembers aloud, so the Hush's fog cannot take that person's self. She does not answer a belief the person does not hold.
+- **True layer (SECRET until arc 15):** Zerphinia is vein ore, mana is Myrrhen's body, and Myrrhen runs through Aiwa: the metal is the planet's flesh. Aiwa names her children and remembers what is named; what she remembers, the Hush cannot unmake. The custom began as a smith's guess and worked because she answered. She does not answer a false name or a name with no real memory behind it. Never state this before its arc.
+- **Limits:** a name is no armor and gives no power. A name everyone who knew it has forgotten goes dull; naming it again before a witness restores it. A piece named in a lie (a false oath, a stolen name) stays dull.
 
 #### The three realms, plus two smaller categories
 | Realm | Holds | How it is called | What you see | Clock | Cost | Who can open it |

@@ -1028,3 +1028,10 @@ NOT DONE (honest):
 - KITS: Ilsabet Rorke restored (Gryle ice-axe, Hrak skill, Crown of Kaldmark); Han's Tenet is stone (Living Mountain), not water; Thrennos rings silence (Seat III drains the strait); Okarune wording now points to world.md and proposals.md O1.
 - GLOSSARY: Husk = gray, many-jointed, eyeless swarming Hushborn; [Rill] in holsters, not a flat case; [Umra] costs Chill only.
 - Owner questions logged in proposals.md section AC (O1-O6).
+
+## 2026-12-14 Name Thread and Mage class (owner order, brainstorm)
+- Bless Core (Embryo-like system) was considered and DROPPED by the owner: three origins stay (forged weapons, forged armor, Stillwater spirit beasts).
+- NAME THREAD adopted (systems.md, Summoning logic): the Hush eats memory and names, so what is named and remembered holds. Weapons are named at the forge, armor is four parts joined head to toe, spirit beasts are named with the bond memory. Public layer is custom; true layer (Aiwa remembers names; Zerphinia is her flesh) stays secret until arc 15. Limits are the Planner's default: no power from a name, a forgotten name goes dull, rename before a witness restores it, a lie stays dull.
+- MAGE is a class (systems.md section 4): staff, robe, spirit beast; spell patterns and distance, thin aura. Details are the Planner's default.
+- Tenet and Unbind origin written as PROPOSED only, pending the owner (proposals.md AD1).
+

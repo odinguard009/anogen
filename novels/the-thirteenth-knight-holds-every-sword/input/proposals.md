@@ -447,3 +447,7 @@ Notes: arcs 2, 5, 15 and 16 are thin (no fresh element). Owner authorized wideni
 - O4. The Ashen Crowns Regent after Count Merrow is silenced by the Tailor's trap (arc 3). Question: who leads the Ashen Crowns after arc 3?
 - O5. Valkyrie Marshal Aethra (combat.md) has no profile in characters.md. Question: add her profile, or cut her?
 - O6. Owner-decided this round, to confirm or reverse: Ysolde's age (48, was 38, so she can forge papers as a clerk in PR 86); Merrow silenced in arc 3 (no trial); the Chancellor renamed Grady Owen Corrow (was Marsh, clashing with Ione Marsh); Ilsabet's weapon named [Gryle].
+
+## AD. Tenet and Unbind origin (2026-12-14, awaiting the owner)
+- AD1. Proposal: a Tenet is the name a person gives their deepest belief; the Kindling fever is the night the planet hears it and answers. An Unbind is speaking that name aloud to the world and paying for it; the Awakening name is self-given, never the middle name (which Aiwa gave). Public: law of mana. True (arc 15): Aiwa answers a held belief. Written into systems.md Name Thread as PROPOSED. Question: adopt, change or cut?
+

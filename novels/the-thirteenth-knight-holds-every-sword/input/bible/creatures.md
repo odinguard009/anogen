@@ -127,6 +127,7 @@ A bond is a promise between a knight and one fragment of the great spirit. It is
 - **What the spirit gives:** one sense the knight did not have (a path heard, a light seen in the dark, a wound felt at a distance), plus a small aid in a fight.
 - **What breaks it:** the knight lies about the memory, or uses the gift to hurt an innocent person. The bond goes quiet; the beast does not attack.
 - **What it costs:** when the knight breaks it, the memory is gone for good. A kept bond costs nothing but attention.
+- **The name (owner order 2026-12-14, the Name Thread; systems.md):** the knight names the beast in the same breath as the memory. The name keeps that memory from the Hush's fog, and the mechanical Zerphinia body anchors the beast. A beast whose knight forgets its name does not vanish; it goes dull until it is named again before a witness.
 
 #### Per-character spirit beasts (mechanical; name in brackets; modes)
 

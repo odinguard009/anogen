@@ -119,7 +119,7 @@ The Hush is not omniscient. It is a predatory system with a command model, and e
 
 **Combat style belongs to the user.** Each spirit's fighting style is shaped by its knight: a spirit fights the way its knight fights (Eden's horse is calm and ends fights in one stroke; Felix's panther moves in silence; Rowan's lion takes blows on its shoulders). The outline and the scene card set this for each chapter.
 
-**Not all knights bond.** Bonds come from the Year 6 contract at Hallowcrest (arc 3): 91 of the top 100 Year 6 students by rank bond; Eden and the eight others do not (owner order 2026-12-14). Eden's Corvine is his own, and his cover is his Ladder rank. Masters and adults keep their spirits; ordinary soldiers do not bond.
+**Not all knights bond.** Bonds come from the Year 6 contract at Hallowcrest (arc 3): 91 of the top 100 Year 6 students by rank bond; Eden and the eight others do not. Eden tries to call a spirit at his Lineday and nothing answers: he has no bond, and the academy records him as a student who failed the contract (owner order 2026-12-14). His horse [Corvine] is not a spirit (see the Door gear note). Masters and adults keep their spirits; ordinary soldiers do not bond.
 
 #### The contract (owner order 2026-11-29)
 
@@ -131,7 +131,7 @@ A bond is a promise between a knight and one fragment of the great spirit. It is
 
 #### Per-character spirit beasts (mechanical; name in brackets; modes)
 
-- **Eden Aster Argentine: [Corvine]**, black mechanical horse. Two modes only: (1) base form, a rideable mount, black with a faint gold line on the harness, which he calls and rides (Goten-style: it comes when needed, alone or with his armor); (2) armor layer, black barding and plate that folds over his back and shoulders in one beat (Varikion-style). No centaur mode and no weapon mode. When Eden rides it, [Exa] grows into a jousting lance ([Tilt Charge]); that is Exa's own change, not a Corvine mode. Corvine is separate from [Exa]: Exa is Eden's void power, not the horse. Sense: a path heard in the dark. Aid: a short charge that a crowd cannot stop.
+- **Eden Aster Argentine: [Corvine] (not a spirit; Door gear)**, black mechanical horse that comes up out of his shadow like [Exa] and [Umra]. Two modes only: (1) base form, a rideable mount, black with a faint gold line on the harness, which he calls and rides (Goten-style: it comes when needed, alone or with his armor); (2) armor layer, black barding and plate that folds over his back and shoulders in one beat (Varikion-style). No centaur mode and no weapon mode. When Eden rides it, [Exa] grows into a jousting lance ([Tilt Charge]); that is Exa's own change, not a Corvine mode. Corvine is separate from [Exa]: Exa is Eden's void power, not the horse. Sense: a path heard in the dark. Aid: a short charge that a crowd cannot stop.
 - **Lysette Maren Hollen: [Vesper]**, white mechanical falcon of light. Mode 1: rides on her shoulder; a small carrier for her black book and pencil. Mode 2: wing-layer that makes a short glide. Mode 3: a light cannon in the shape of a falcon's beak (Witness aid). Sense: a light seen in the dark (the Witness plant).
 - **Rowan Tallis: [Helio]**, golden mechanical lion. Mode 1: mount, big and slow, for carrying wounded students. Mode 2: armor layer of gold plate on the chest and shoulders, with a lion-head shield front. Mode 3: a second broad shield face beside [Sunward] (owner order 2026-12-13). Sense: a warm pull toward people who are hungry. Aid: Dawnbreak light.
 - **Felix Ashgrove: [Murk]**, shadow mechanical panther. Mode 1: carries the rifle [Nera] inside its shadow; it brings the rifle up when Felix puts two fingers on the floor. Mode 2: a low sleek vehicle for escapes at night. Mode 3: a silent armor layer of dark plate. Sense: the path of a moving figure heard through a wall (the trail). Aid: silence.
@@ -155,7 +155,7 @@ Reveal: the beasts are fragments of a spirit that is the planet's mind. Public a
 
 - Spirits are never always with their knight and never appear only in titan fights.
 - Every spirit is a magical mechanical animal, never human-shaped. No spirit has a centaur or human-torso mode (canceled 2026-11-29).
-- Each spirit has a base form plus at most two transform modes. [Corvine] has only its mount form and its armor layer.
+- Each spirit has a base form plus at most two transform modes. [Corvine] is Door gear and is not in this rule (it comes from the shadow, not from a bond).
 - A spirit's style is set by its knight, not by the spirit alone.
 
 

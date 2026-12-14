@@ -864,7 +864,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 #### Attacks and moves
 - [Wing Catch] = lance opens its wings to catch and steer a blade against the shaft.
 - [Shadow Reach] = Exa's point goes into one shadow and comes out of any other.
-- [Tilt Charge] = Exa grown to a jousting lance on Corvine, couched under Eden's arm.
+- [Tilt Charge] = Exa grown to a jousting lance on Corvine (Door-gear mount), couched under Eden's arm.
 - [Vault Rain] = Eden opens the Vault and every weapon of its open floors flies at the Hushborn; none touches a human (arcs 12-14).
 - [Shadow Keep] = Eden lets five weapons rest in his friends' shadows after the Long Day; secret (arcs 12-14, used 788).
 - [Rootspear] = Lysette's kept relic: a pale ash spear that roots and holds ground.

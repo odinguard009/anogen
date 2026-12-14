@@ -918,3 +918,13 @@ OPEN:
 - Newcomer kits (class, job, armor, weapon, spirit) and glossary roots.
 - Mechanical wording of "Stillcut" and the moniker "The Lantern in Ruin" (collides in theme with Kell's Lanternhouse; owner may rename).
 - Advisor: this batch was reviewed once by the advisor after CI; the follow-up fixes are listed above.
+
+### 2026-12-14: owner answers: Eden's spirit call fails; combined armor for Eden; full polish requested
+APPLIED (CI green; setting_audit 0; novel_checks 0):
+- Eden has no bonded spirit. His Lineday call gets no answer (creatures.md). Corvine is his Door-gear mount that comes from the shadow, not a spirit (creatures, kits, glossary, world, systems).
+- Dual armor for Eden: the Eclipse Sovereign (PROPOSED name; the owner said "pikirkan nama gabungan"), made of Solacryn (Sepiroth) and Umbraxis (Melsche), who make peace for Eden's sake (systems §14 block).
+OPEN (not yet polished; the owner asked for a full polish, which is larger than this batch):
+- Newcomer kits (class, job, armor, weapon, spirit, glossary roots) and their awakening ladders with gap arithmetic.
+- Clara's spirit and whether Ishani is a Hallowcrest student.
+- Solacryn and Umbraxis are proposed names, not yet in the owner's approved list.
+- Several older files still carry pre-round-7 wording (for example the masters' first-unlock lines in kits and the older Unbind rules); a full read is needed.

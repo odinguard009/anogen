@@ -36,7 +36,7 @@ Twelve public state bodies, each holding one knight order of about 2,000-6,000 k
 - Reality: Eden alone, plus his Pillars and shadow-soldiers posing as masked agents (Gorrath does the voices, Vesk does disguises). Black mask, plain black coat, no insignia.
 - Known only to: Eden, King Theodric, Ysolde Lisle (handler), Duke Aldous.
 - Methods: Ysolde sends sealed tasks; Eden confirms a Veil (shadow tell, then Inead light) before killing. Rule he set himself: no kill without confirmation. Planned: he breaks it once in a war arc under pressure; it haunts him (and Inead refuses him for a time).
-- Count so far: 31 Veils killed in five years. One was the Veil wearing Corentin Hollen (PR 110).
+- Count so far: over 200 Veils killed in five years (owner order 2026-12-14). One was the Veil wearing Corentin Hollen (PR 110).
 - Paperwork: Ysolde requires Form 13-B for every death. Running joke.
 
 #### Ward-plate by order (common armor; titled Raiments are all in the Vault)

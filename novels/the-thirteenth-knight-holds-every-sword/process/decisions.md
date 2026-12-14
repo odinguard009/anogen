@@ -983,3 +983,14 @@ OPEN (not finished this round):
 - Clara's spirit name and kit lines; Ishani's rite text.
 - The older "animal" canon-check lines in creatures (partly fixed) and the Origin-plot bond line.
 - Proposals R-AB archive and a compact decisions list; AGENTS.md update; techniques and romance-pairs resync; widening beats for arcs 2, 5, 15, 16.
+
+### 2026-12-14: armor names for every named fighter, Clara's spirit, full-read pass (partial)
+APPLIED (CI green; novel_checks 0; setting_audit 0):
+- Every named armor in kits.md has its own name, and the coverage clause now reads "head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots)". Names checked by grep (0 hits; Doorwright had 2 and was renamed Gateweave Shroud): Sablerune Coat (Lysette), Crimson Bastion (Rowan), Greenwild Hood (Felix), Mirrorbloom Robe (Clara), Iron Edict Plate (Valerius), Scarlet Mimic (Seraphine), Lullaby Shroud (Ishani), Undercroft Mail (Okoru), Ward-Glass Robe (Hildegard), Sevar (Aldous), Crown Stagplate (Theodric), Starfall Cloak (Ysolde), Scalebright Plate (Beatrix Hollen), Redwall Bastion (Valdis), Tidecore Scale (Mereaux), Greenhedge Mail, Spirewoven Robe, Open Hand Robe, Stormfall Plate, Amberway Robe, Forgebrass Plate, and the twelve Pillar armors (Nihra; Herald Umbra; Tidecore Plate; Breakwall Plate; Frostbloom Mail; Gateweave Shroud; Longshade Plate; Hushless Plate; Gatewall Plate; Nightcloak Shade; Gatewarden Plate; Bellknell Shroud). Newcomers: Kagehira Lamellar (Ren), Runeshield Plate (Sigrun), Ward-Tag Coat (Irina). Eden: Ward-Plate V, Umra, Aster, Eclipse Sovereign.
+- Clara's spirit: [Thistlehare], a mechanical mythic hare of green moss-plate (kits, creatures per-character list).
+- novel.md N8: sixteen arcs adopted (R14), not "OPEN".
+- Earlier in this round: dated order, Wren safety, Exa from ch 8, Vault Beacon, Dusk Sovereign, newcomers' kits, Felix's rifle via the Vault Card locker.
+NOT DONE (honest):
+- A full line-by-line read of every bible file, brief.md, secrets.md, reveals.md, series.md, world-lock.md (47 KB) and the arc 1-16 headers. This pass read novel.md in full and fixed the named defects; the rest was checked by grep sweeps only.
+- Naming rule and people for Okarune beyond the one-line custom in kits.md.
+- Armor names for minor figures without a fight role (Court dress, "None" lines) are left as they are, by design.

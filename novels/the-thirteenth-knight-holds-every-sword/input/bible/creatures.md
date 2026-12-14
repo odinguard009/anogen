@@ -144,6 +144,8 @@ A bond is a promise between a knight and one fragment of the great spirit. It is
 - **Ysolde Lisle: [Sensu]**, silver mechanical crane. Mode 1: sits on her desk; carries the card case. Mode 2: a paper-thin glider for the palace roofs. Mode 3: a card-thrower (the cards [Nyn] fly out in a line). Sense: a name read from far away. Aid: Star Reader reading.
 - **Ishani of Saravant: [Thalin]**, purple mechanical serpent. Mode 1: coils round her arm and wrist when still. Mode 2: a coiling sled for the sleepless nights. Mode 3: scale-layer armor over her shoulders. Sense: a dream heard across a camp. Aid: Summoner circle.
 
+- **Clara Belmont: [Thistlehare]**, a mechanical mythic hare of green moss-plate (Year 6 contract, arc 3). Mode 1: base form, a small hare that carries the healing kit and a green lamp. Mode 2: a light mossy shell over her shoulders that widens her healing reach. Sense: a wound felt through the ground (the green line). Aid: a short green hop that carries her out of a collapsing route.
+
 #### Where spirits rest: the Stillwater
 Spirit beasts rest in the Stillwater between calls (bible/systems.md). A bonded knight calls one by speaking the bond word or touching the bond mark; a rift of light or shadow opens in a circle, and the beast steps through. The memory was paid once, at bonding. The beast stays while the bond holds mana, and goes back when the knight stops the call.
 

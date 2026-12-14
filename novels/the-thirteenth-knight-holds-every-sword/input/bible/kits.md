@@ -31,7 +31,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 
 ### Lysette Maren Hollen
 - **Class and job.** Registered: Knight; Inquisitor (systems.md section 11). True reading: same; a hidden line wakes late in the story (reveal plan).
-- **Armor.** **[Sablerune Coat]** (proposed): black Crown Police armor covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), white-collared plate at the throat, applied at once; the academy coat is the everyday form.
+- **Armor.** **[Sablerune Coat]**: black Crown Police armor covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), white-collared plate at the throat, applied at once; the academy coat is the everyday form.
 - **Weapons.** **[Rill]** (left pistol, washed-out grip, one notch on the left grip). **[Tesk]** (right pistol, washed-out grip, no notch). Each gun has its own name; the two are fired one after the other, never together. Both are short mana-lock pistols that send one heavy slug that passes aura. While a Witness replay runs, the washed-out glass of both grips clouds with ghost-light and the silver wire round each barrel draws a thin line of light to the spot she will hit; each slug leaves a pale trail in the air until it lands. Vault relic taken on the Long Day (arc 14) and kept in her shadow, a secret until arc 16 (bible/equipment.md, [Shadow Keep]): **[Rootspear]**: a pale ash spear a little taller than she is, a seed carved at the tip; planted, it roots and holds the ground against a push; thrown, it grows roots through what it strikes.
 - **Tenet.** Witness: a ghost-light replay in the air of what happened in a place in the last minutes (Lysette fights the past as well as the present).
 - **Skills.** Replay (show where hands and feet stood; limit: needs a still room, a minute old at most). Pin (a slug where Witness shows the spot; limit: step back to draw). Ledger (count the enemy's steps; limit: only what she has seen). Recall Step (she steps into the footprints of a replayed enemy and comes out in his blind spot, one pace ahead of the real man; limit: needs a replay of that man at most a minute old).
@@ -42,10 +42,10 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 
 ### Rowan Tallis
 - **Class and job.** Registered: Knight; Vanguard (systems.md section 11). True reading: same; a hidden line wakes in arc 12 (Ashkar; reveal plan).
-- **Armor.** **[Crimson Bastion]** (proposed): medium red Zerphinia plate covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), gold trim at the collar, applied at once with one flash.
+- **Armor.** **[Crimson Bastion]**: medium red Zerphinia plate covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), gold trim at the collar, applied at once with one flash.
 - **Weapons (owner order 2026-12-13; replaces the short sword).** **[Oris]**: a long spear, a steel head on an ash shaft about as tall as he is plus a hand, with a gold band below the head that warms before his light. **[Sunward]**: a broad shield, thick ward-glass in a steel rim with a gold sun sealed under the glass, wide enough to cover him and half the person beside him; it rides on his back in a sleeve. When [Ithe] is near, the gold sun under the glass opens like an eye.
 - **Style.** The Sunwall Spear Guard drill (ADOPTED name): shield first, spear second. Overlapping shields, measured spear lanes, controlled advance and withdrawal, rotating tired front-rank fighters, covering flanks and the wounded, and short thrusts that stop an enemy without opening the line. He is a line-keeper, not a solo damage dealer; his growth is from a kind boy who rushes to help to a leader who keeps a group alive.
-- **Tenet.** Dawnbreak (dormant Ashkar): gold light in his palms that warms the air and pushes shadows back. Limit: no light in his palms when he is cold or hungry for more than a day (proposed).
+- **Tenet.** Dawnbreak (dormant Ashkar): gold light in his palms that warms the air and pushes shadows back. Limit: no light in his palms when he is cold or hungry for more than a day.
 - **Skills.** First Light (a burst of gold; limit: one burst per fight before he rests). Long Shadow (his light throws hard shadows; limit: only in direct light). Noonbringer (late story: a sun-disc that cleanses a valley). Dawn Wall ([Sunward] planted edge-first on stone throws a standing wall of warm gold light as wide as a door that turns bolts and bullets and that Hushborn cannot cross; limit: he must stand behind it and hold still). Lane Thrust (from behind [Sunward], [Oris] darts through the gap between two shields and back; limit: the gap must be held open by the shield next to his).
 - **Signature.** **[Ithe]** (a gold burst from the spear band and the shield's sun). Its large form is First Light (Unbind).
 - **Unbind.** **[Unbind: Tirra Eldrune]**, first unlock: arc 4 (trigger: a retreat; he holds the line for the people behind him instead of chasing a win). Chant: "Sun rise. Road open. Tirra." No time limit; it grows with each use. Conviction: a kind act outweighs a rule. Effect: First Light burns a wide field and strengthens the shield line; Hushborn lose ground. Visible sign: chant, gold dawn aura. No permanent price. Plants: at least two earlier scenes, set in the arc outlines.
@@ -54,7 +54,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 
 ### Felix Ashgrove
 - **Class and job.** Registered: Ranger; Marksman, Tracker (systems.md section 11, updated 2026-12-01). The earlier "Silent Assassin" reading is removed: a sniper rifle does not fit an assassin's class. True reading: same.
-- **Armor.** **[Greenwild Hood]** (proposed): dark-green leather suit with a hood, covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), applied at once; no plate, no sound.
+- **Armor.** **[Greenwild Hood]**: dark-green leather suit with a hood, covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), applied at once; no plate, no sound.
 - **Weapons.** **[Nera]**: mana-lock sniper rifle, dark steel, brass scope ring, one gray feather tied to the bolt handle. The scope's brass ring ticks like a clock when a trail is warm, and the feather turns to point along the path he hears. Kept in his student Vault Card locker and called to his hand by the card (owner audit 2026-12-14); the panther does not carry it. A knife (plain, sheathed, no label). **[Thessa]** (round iron-faced shield, a loan through the Gate in arc 1 or 2, from a giver Felix cannot see; Eden never carries it himself; Exa is no shield).
 - **Tenet.** Trail: a thin washed-out line of light showing where boots passed and stone was dragged (fades where tracks are swept).
 - **Skills.** Back-Trail (follow a spell back to its caster; limit: needs a fresh trace). Snare Line (a line of traps on the ground; limit: needs time to set). Thessa Rush (charge behind the round shield; limit: one charge, then he must stop). Long Trail (he lays a Trail on a fleeing man and every shot he fires after it follows that line, around walls and corners, for one minute; limit: needs a fresh trail the man has left).
@@ -65,7 +65,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 
 ### Clara Belmont
 - **Class and job.** Registered: Mender; Field Healer (systems.md section 11). True reading: same; a hidden line wakes in arc 12 (Myrrhen; reveal plan).
-- **Armor.** **[Mirrorbloom Robe]** (proposed): light green robe over a mail shirt, covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), applied at once; the hem turns to green leaves when she heals.
+- **Armor.** **[Mirrorbloom Robe]**: light green robe over a mail shirt, covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), applied at once; the hem turns to green leaves when she heals.
 - **Weapons.** **[Mora]**: green-grained wood staff with a brass cap worn on one side. She plants the butt in any stone floor and the staff stands by itself while she heals; it goes back into the stone when she leaves. The green print it leaves in the stone keeps growing for a minute: moss, then shoots, then a few small flowers. **[Renn]**: compact mana-lock sidearm pistol (matte black, green cord wrap) in a hip holster from the start; defensive use when the healing line is threatened. Vault relic taken on the Long Day (arc 14) and kept in her shadow, a secret until arc 16 (bible/equipment.md, [Shadow Keep]): **[Bronze Palm]**: a pale bronze glove, palm open; what the palm covers heals at once and it reaches one pace past her hand; it does not lighten what she feels.
 - **Tenet.** Myrrhen's healing (dormant): wilted things revive near her. Limit: each heal costs her the wound she feels (her weakness in combat.md).
 - **Skills.** Stitchless Heal (close a wound without a scar; limit: she feels the wound for an hour after). Green Line (living ground that Husks cannot cross; limit: only on ground that can grow). Wellspring (late story; a well of green that fills a valley). Green Cradle (roots rise from the green print and weave a cradle round a wounded person, holding the wound closed and the body off the ground until she can heal; limit: she must be within ten steps and touching the ground).
@@ -76,7 +76,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 
 ### Valerius Aurenmark
 - **Class and job.** Registered: Knight; Duelist, Commander (systems.md section 11). Hidden line: Vehra's host in a late arc (reveal plan).
-- **Armor.** **[Iron Edict Plate]** (proposed): black plate covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), a silver crown seal on the shoulder, applied at once.
+- **Armor.** **[Iron Edict Plate]**: black plate covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), a silver crown seal on the shoulder, applied at once.
 - **Weapons.** **[Kest]**: greatsword in washed-out wood with a steel edge; square guard with a small crown seal on the pommel. Rests point-down in the line he draws on the earth. When he rules, the square guard slides open into a flat black bar that locks across an enemy's blade, and the crown seal on the pommel burns white. Vault relic taken on the Long Day (arc 14) and kept in his shadow, a secret until arc 16 (bible/equipment.md, [Shadow Keep]): **[Plumb Line]**: a steel plumb weight on a long gray cord; swung and held still it draws one straight line on the ground that no Hushborn can cross while he holds the weight.
 - **Tenet.** Verdict: a spoken ruling becomes force ("This line is not crossed." becomes a wall). Limit: every ruling costs breath, and he is rigid when a ruling is wrong.
 - **Skills.** Injunction (a barrier of force from a ruling; limit: holds only while he speaks). Sentence of Silence (mutes a Choir for one breath; limit: one breath). Karum Ruling (with the Karum, a later arc). Writ of Binding (a ruling written in light along his blade; the man he names cannot lift his weapon above the line it draws for three breaths; limit: he must name the man aloud).
@@ -87,7 +87,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 
 ### Seraphine Aurenmark
 - **Class and job.** Registered: Duelist; Red Blade (submachine gun [Liss]; the rapier is retired by owner order 2026-11-29), Trickster (systems.md section 11). True reading: same.
-- **Armor.** **[Scarlet Mimic]** (proposed): light red silk and Zerphinia-weave covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), white trim, applied at once in a swirl of silk.
+- **Armor.** **[Scarlet Mimic]**: light red silk and Zerphinia-weave covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), white trim, applied at once in a swirl of silk.
 - **Weapons.** **[Liss]**: compact mana-lock submachine gun with a short rotating barrel cluster (minigun-like), black, with a red thread round the grip; barrels spin up before fire; the thread flips sides when she swaps. She can pull the thread out of the grip and throw it like a line: it ties itself to what it touches. A red lacquered hatbox (storage) with a silk lining.
 - **Tenet.** Mischief: swap herself and a target, or a false Seraphine takes a hit (Curtain Call). Limit: honest light shows the swap.
 - **Skills.** Switcheroo (swap positions; limit: one swap per target). Curtain Call (a false Seraphine takes a blow; limit: only one a fight). Lume Bow (a later arc; a bow of light; Lume is a relic lent to her). Thread Tie (the red thread leaves the grip and ties a man's wrist to a door handle, a rail or his own boot in one throw; limit: one thread, one knot).
@@ -98,7 +98,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 
 ### Ishani of Saravant
 - **Class and job.** Registered: Summoner (arcane). True reading: Niveth's host (Sleepwalker). (systems.md)
-- **Armor.** **[Lullaby Shroud]** (proposed): light purple robe covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), applied at once with a hum from the stone at her collar.
+- **Armor.** **[Lullaby Shroud]**: light purple robe covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), applied at once with a hum from the stone at her collar.
 - **Weapons.** No blade. **[Veth]**: a purple stone with a mark shaped like an eye on a silver chain, worn inside her collar (holds a summoning circle steady). A silver stylus she draws with; it leaves lines of faint violet ink in the air that stay where she draws them. Vault relic taken on the Long Day (arc 14) and kept in her shadow, a secret until arc 16 (bible/equipment.md, [Shadow Keep]): **[Warden Bell]**: a small silver hand bell; one ring draws a ring of her violet ink three paces wide in the air that stands as a ward while she holds the handle.
 - **Tenet.** Niveth (dreams): she puts people to sleep within sight and reshapes dreams. Limit: she cannot sleep herself.
 - **Skills.** Lullaby Line (a row of soldiers asleep standing; limit: sight-line only). Paper Door (a door drawn in a dream that opens for real; limit: needs the sleeper's dream). Duck Storm (comic). Dream Ink (a line she draws in the air turns solid for one minute: a rope, a bar, a ladder; limit: needs a sleeper within sight).
@@ -109,7 +109,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 
 ### Tesfane Okoru
 - **Class and job.** Registered: Knight; Iron Fist (job; thin cloth and Zerphinia gauntlet-armor), Instructor (systems.md section 11).
-- **Armor.** **[Undercroft Mail]** (proposed): cloth and leather covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), Zerphinia-iron on the one arm; applied at once.
+- **Armor.** **[Undercroft Mail]**: cloth and leather covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), Zerphinia-iron on the one arm; applied at once.
 - **Weapons.** **[Tuun]**: iron plates on the one forearm with iron fingers that open when he flexes the wrist. Threads come out of the iron and the fingers stay in the sleeve. The iron fingers click open one by one, each with a thread that glints like wire. Vault relic taken on the Long Day (arc 14) and kept in his shadow, a secret until arc 16 (bible/equipment.md, [Shadow Keep]): **[Spool Hook]**: a hooked iron pole with a reel of fine wire; the hook finds the seam in a body and the wire hauls what it caught.
 - **Tenet.** Stitch (a knot felt in a wound; he sees through acts). Limit: he sees a wound but cannot heal it.
 - **Skills.** Iron Fist (a strike with the iron fingers; limit: one arm only). Undercroft Pull (drag the wounded out of a maze; limit: only with [Brann] pulling). Thread Line (threads from the iron fingers span up to twenty steps and hold as a cable that carries ten men for a minute; limit: one end stays anchored to his arm).
@@ -119,10 +119,10 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1). Hidden line: his Stitch lineage (reveal plan).
 
 ### Hildegard Ostwald
-- **Class and job.** Registered: Sage (proposed; her job is the Training Command's master). True reading: same.
-- **Armor.** **[Ward-Glass Robe]** (proposed): light cyan robe covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), a ward-thread hem; applied at once.
+- **Class and job.** Registered: Sage (her job is the Training Command's master). True reading: same.
+- **Armor.** **[Ward-Glass Robe]**: light cyan robe covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), a ward-thread hem; applied at once.
 - **Weapons.** **[Iri]**: three gray orbs that hum; they rise out of a brass cabinet of three wells and go back in when she closes the door. The orbs hold a ward in a room.
-- **Tenet.** The Sage's ward: a room becomes hers for a while (proposed as Tenet; the canon calls it the Sage's ward).
+- **Tenet.** The Sage's ward: a room becomes hers for a while (the canon calls it the Sage's ward).
 - **Skills.** Ward (a room holds for an hour; limit: one room at a time). Orb Lamp (a gray light; limit: needs a well). Dry Sentence (the room obeys a rule she states; limit: one rule). The three orbs drift to three corners and the hum between them becomes a wall of gray light; she walks the ward through a room like a lamp.
 - **Signature.** **[Iri]** in the ward.
 - **Unbind.** **[Unbind: Mirren Sallowine]**, first unlock: arc 9 (trigger: an evacuation where the rules must protect people, not the school's name). Chant: "Rule set. Ward hold. Mirren." No time limit; it grows with each use. Conviction: the rules she writes are kept. Effect: three orbs hold a ward over a whole district. Visible sign: chant, gray ward-light. No permanent price. Plants: at least two earlier scenes, set in the arc outlines.
@@ -130,10 +130,10 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1). Hidden line: knows only that Eden hides strength (knowledge.md) (reveal plan).
 
 ### Ilse Brandmeier
-- **Class and job.** Registered: Scholar (proposed). True reading: same.
+- **Class and job.** Registered: Scholar. True reading: same.
 - **Armor.** not a knight (teacher). No armor on record.
 - **Weapons.** A book, the Scholar's weapon (plain; no label). It is the grammar book she throws at students.
-- **Tenet.** None recorded. Her strength is the Spell Grammar exam (proposed as no Tenet).
+- **Tenet.** None recorded. Her strength is the Spell Grammar exam.
 - **Skills.** Exam (one question at a time; limit: a student must answer). The grammar book flies back to her hand after a throw and opens mid-air at the page the student must answer. Correction (a sharp word that stops a spell; limit: a spell mid-sentence only).
 - **Signature.** None.
 - **Unbind.** (none) — not a combatant.
@@ -166,19 +166,19 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1). Hidden line: Sevar (the silver) and the grief he hides (reveal plan).
 
 ### Bertram Quell
-- **Class and job.** Registered: Knight; Silent Assassin (proposed; former Argent assassin-knight).
-- **Armor.** **[Shadeweave Suit]** (proposed): dark leather suit with a cowl, covers the whole body, applied at once.
+- **Class and job.** Registered: Knight; Silent Assassin (former Argent assassin-knight).
+- **Armor.** **[Shadeweave Suit]**: dark leather suit with a cowl, covers the whole body, applied at once.
 - **Weapons.** A short sword (plain; no label). A teaspoon for locks (a joke that is also true).
 - **Tenet.** None on record.
 - **Skills.** Silent Pass (walk where no one hears; limit: needs a door to open quietly). Lock (opens any lock with a teaspoon; limit: needs a lock).
 - **Signature.** None on page.
-- **Unbind.** (none) — owner to decide.
+- **Unbind.** (none; decided 2026-12-14).
 - **Spirit.** (none) — no spirit bond on record.
 - **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1).
 
 ### Greta Vos
-- **Class and job.** Registered: Knight; Paladin (proposed; former Argent shield-captain).
-- **Armor.** **[Ladle Mail]** (proposed): mail covering the whole body under a kitchen apron; applied at once under the apron with one clank of the ladle.
+- **Class and job.** Registered: Knight; Paladin (former Argent shield-captain).
+- **Armor.** **[Ladle Mail]**: mail covering the whole body under a kitchen apron; applied at once under the apron with one clank of the ladle.
 - **Weapons.** A shield (plain; no label) and a ladle, which is her kitchen weapon and has no Tenet.
 - **Tenet.** None on record.
 - **Skills.** Shield wall (a row of household servants behind her; limit: she must stand still). Ladle Strike (limit: kitchen only, by her own rule).
@@ -188,10 +188,10 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1).
 
 ### King Theodric IV
-- **Class and job.** Registered: Knight; Paladin (proposed; Paladin is the king's job in systems.md section 11 table: not listed).
-- **Armor.** **[Crown Stagplate]** (proposed): heavy silver plate covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots); the antler crown-layer of [Eilen] folds onto the helm (spirit mode 2).
+- **Class and job.** Registered: Knight; Paladin (Paladin is the king's job in systems.md section 11 table: not listed).
+- **Armor.** **[Crown Stagplate]**: heavy silver plate covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots); the antler crown-layer of [Eilen] folds onto the helm (spirit mode 2).
 - **Weapons.** **[Tamu]**: Liora's longsword; plain hilt, no jewel, a worn grip. Its scabbard stands beside his chair and never leaves the room.
-- **Tenet.** Paladin ward (the spirit's aid): a ward that a kill-order can break (proposed).
+- **Tenet.** Paladin ward (the spirit's aid): a ward that a kill-order can break.
 - **Skills.** Paladin ward (a ward for the hall; limit: one hall). Tamu draw (one draw; limit: the blade never leaves the room).
 - **Signature.** **[Tamu]** drawn once.
 - **Unbind.** **[Unbind: Orrin Caldwyn]**, first unlock: arc 14 (trigger: a lawful order and an easy order differ in a national emergency; he chooses restraint). Chant: "Crown by law. Law by will. Orrin." No time limit; it grows with each use. Conviction: the kill-order is his to refuse. Effect: Tamu leaves its scabbard and cuts any ward the king touches. Visible sign: chant, white crown aura. No permanent price. Plants: at least two earlier scenes, set in the arc outlines.
@@ -200,7 +200,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 
 ### Ysolde Lisle
 - **Class and job.** Registered: Star Reader (cards; systems.md section 11 table lists her Star Reader job).
-- **Armor.** not a knight (secretary, Star Reader). Her indigo robe **[Starfall Cloak]** (proposed) covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots); she wears it at all times.
+- **Armor.** not a knight (secretary, Star Reader). Her indigo robe **[Starfall Cloak]** covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots); she wears it at all times.
 - **Weapons.** **[Nyn]**: indigo card backs; one card is blank on both sides. A flat indigo case in her inside pocket with a silver clasp.
 - **Tenet.** Star reading: she reads a name from far away (her spirit's sense is the same).
 - **Skills.** Card Line (cards fly out in a line; limit: she must lay them on a desk first). Blank Card (the one blank card erases a reading; limit: once).
@@ -210,9 +210,9 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1).
 
 ### Liora (dead)
-- **Class and job.** Registered: Valkyrie; Dragon Knight (proposed; she was the Dragon's host before Eden).
+- **Class and job.** Registered: Valkyrie; Dragon Knight (she was the Dragon's host before Eden).
 - **Armor.** **[Aster]** (her sealed masterwork; a Vault Raiment).
-- **Weapons.** **[Tamu]** (her sword, now the king's); a smith's hammer (proposed; she was the greatest smith).
+- **Weapons.** **[Tamu]** (her sword, now the king's); a smith's hammer (she was the greatest smith).
 - **Works for Eden (owner order 2026-12-13).** She reforged **[Inead]**'s broken blade and its grip and interface so it could talk to her son's Gate without opening the whole Vault (systems.md 15g). She Keepforged the gold lattice inside **[Umra]**'s Void frame the night she sealed him (systems.md 15j). Neither work makes him unbeatable; both give him a chance to survive and to choose. The reveal is staged in arc 11 (input/outline/reveals.md).
 - **Tenet.** Gate (the Vault; she opened and sealed the Gate for her son).
 - **Skills.** Forge (forges a Raiment; past only). Closing (closes a Gate; past only). Keeping (seals; past only).
@@ -221,9 +221,9 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **First on page.** Memory only: the handkerchief with the silver feather (outline/arc-1.md).
 
 ### Commissioner Beatrix Hollen
-- **Class and job.** Registered: Knight; Inquisitor (proposed; Crown Police master).
-- **Armor.** **[Scalebright Plate]** (proposed): Crown Police plate covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots); the balance seal on the chest.
-- **Weapons.** A mana-lock pistol (proposed); no label.
+- **Class and job.** Registered: Knight; Inquisitor (Crown Police master).
+- **Armor.** **[Scalebright Plate]**: Crown Police plate covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots); the balance seal on the chest.
+- **Weapons.** A mana-lock pistol; no label.
 - **Tenet.** None on record.
 - **Skills.** Writ (a spoken writ that holds a suspect; limit: a signed writ only). Interrogation (limit: no torture; the law).
 - **Signature.** None on page.
@@ -232,8 +232,8 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1).
 
 ### Gideon Valdis (Lord Marshal; his death is planned in a war arc)
-- **Class and job.** Registered: General; Warrior (proposed; Wall Army master).
-- **Armor.** **[Redwall Bastion]** (proposed): heavy red-lacquered plate covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), tower pauldrons.
+- **Class and job.** Registered: General; Warrior (Wall Army master).
+- **Armor.** **[Redwall Bastion]**: heavy red-lacquered plate covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), tower pauldrons.
 - **Weapons.** A tall shield (plain). The Wall Army's barriers of force (a Tenet of the order).
 - **Tenet.** Barrier of force (a barrier along the Wall; limit: stands only while he stands).
 - **Skills.** Line Barrier (limit: one line at a time). Command (words the whole line hears; limit: only his voice).
@@ -243,8 +243,8 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1).
 
 ### Admiral Rosalind Mereaux (Navy)
-- **Class and job.** Registered: Storm Caller (proposed; Navy master).
-- **Armor.** **[Tidecore Scale]** (proposed): salt-proof scale armor covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), dark blue.
+- **Class and job.** Registered: Storm Caller (Navy master).
+- **Armor.** **[Tidecore Scale]**: salt-proof scale armor covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), dark blue.
 - **Weapons.** A staff (plain; the Navy's vein-keel ward staff).
 - **Tenet.** Water and wind (the Navy's spells).
 - **Skills.** Tide Ward (limit: near water). Gull Call (limit: needs wind).
@@ -252,17 +252,17 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1).
 
 ### Fennick Ashgrove (Warden; Felix's father)
-- **Class and job.** Registered: Ranger; Tracker, Sharpshooter (proposed; Rangers master).
-- **Armor.** **[Greenhedge Mail]** (proposed): green leather covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), with a hedge-leaf pattern.
-- **Weapons.** A bow (Sharpshooter: the bow is the Ranger's old weapon; proposed).
+- **Class and job.** Registered: Ranger; Tracker, Sharpshooter (Rangers master).
+- **Armor.** **[Greenhedge Mail]**: green leather covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), with a hedge-leaf pattern.
+- **Weapons.** A bow (Sharpshooter: the bow is the Ranger's old weapon).
 - **Tenet.** Traps and camouflage wards (the Rangers' order).
 - **Skills.** Snare Wards (limit: needs time). Still Shot (one shot after stillness; limit: minutes of stillness).
 - **Unbind.** (none). **Spirit.** (none).
 - **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1).
 
 ### Archmage Cyprian Vey (Mage Corps)
-- **Class and job.** Registered: Mind Eater (proposed; the Mage Corps master).
-- **Armor.** **[Spirewoven Robe]** (proposed): gray robe covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), a spire of ward-thread down the back.
+- **Class and job.** Registered: Mind Eater (the Mage Corps master).
+- **Armor.** **[Spirewoven Robe]**: gray robe covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), a spire of ward-thread down the back.
 - **Weapons.** A focus (plain); the Crown Well's ward.
 - **Tenet.** The Crown Well (a deep-mana source; limit: only at the Well).
 - **Skills.** Learned spells (his catalog; limit: every spell is a learned pattern).
@@ -270,37 +270,37 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1).
 
 ### Mother Superior Agnete Rosk (Medical Corps)
-- **Class and job.** Registered: Mender; White Mage (the cane, from the old job list; proposed for this person).
-- **Armor.** **[Open Hand Robe]** (proposed): white robe covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), the lamp of the Medical Corps sewn on the breast.
+- **Class and job.** Registered: Mender; White Mage (the cane, from the old job list).
+- **Armor.** **[Open Hand Robe]**: white robe covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), the lamp of the Medical Corps sewn on the breast.
 - **Weapons.** A cane (White Mage: the cane is her weapon and her staff).
-- **Tenet.** The Medical Corps' healing (proposed as Tenet: the open hand).
+- **Tenet.** The Medical Corps' healing (the open hand).
 - **Skills.** Stitch (heal a wound; limit: needs a clean hand). Lamp (a light for the sick; limit: one room).
 - **Unbind.** (none). **Spirit.** (none).
 - **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1).
 
 ### Matthias Kord (Air Cavalry)
-- **Class and job.** Registered: Knight; Dragon Knight (proposed: flight-spirit aerial lance).
-- **Armor.** **[Stormfall Plate]** (proposed): medium plate with storm-gray enamel covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), applied at once in a dive.
+- **Class and job.** Registered: Knight; Dragon Knight (flight-spirit aerial lance).
+- **Armor.** **[Stormfall Plate]**: medium plate with storm-gray enamel covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), applied at once in a dive.
 - **Weapons.** A lance (Dragon Knight: a lance; the mana core is in the lance tip).
-- **Tenet.** Wind-lance (proposed).
+- **Tenet.** Wind-lance.
 - **Skills.** Dive (a charge from above; limit: needs height). Flight-Spirit Call (limit: the contracted spirit must be near).
 - **Unbind.** (none). **Spirit.** (none).
 - **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1).
 
 ### Helene Varga (Supply Corps)
-- **Class and job.** Registered: Sage (proposed; Supply Corps master; utility magic).
-- **Armor.** **[Amberway Robe]** (proposed): amber-trimmed robe covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), applied at once.
+- **Class and job.** Registered: Sage (Supply Corps master; utility magic).
+- **Armor.** **[Amberway Robe]**: amber-trimmed robe covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), applied at once.
 - **Weapons.** Nouliths (Sage's floating orbs; plain, no label).
-- **Tenet.** Roads and wells (proposed: the supply network of the realm).
+- **Tenet.** Roads and wells (the supply network of the realm).
 - **Skills.** Road Ward (limit: on a road). Well Ward (limit: at a well).
 - **Unbind.** (none). **Spirit.** (none).
 - **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1).
 
 ### Piet Okafor-Dunst (Engineer Corps)
-- **Class and job.** Registered: Machinist (proposed; Engineer Corps master, half Mansakar).
-- **Armor.** **[Forgebrass Plate]** (proposed): medium brass-finished Zerphinia covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), applied at once.
+- **Class and job.** Registered: Machinist (Engineer Corps master, half Mansakar).
+- **Armor.** **[Forgebrass Plate]**: medium brass-finished Zerphinia covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), applied at once.
 - **Weapons.** A rifle (Machinist: the workshop rifle; plain, no label).
-- **Tenet.** Earth spells (the engineer's craft; proposed).
+- **Tenet.** Earth spells (the engineer's craft).
 - **Skills.** Forge Ward (limit: near a forge). Tunnel Lock (limit: needs a tunnel face).
 - **Unbind.** (none). **Spirit.** (none).
 - **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1).
@@ -333,18 +333,18 @@ Owner order 2026-12-01: each Pillar is a general-class commander with its own ab
 
 | No. | Name | Role | Armor | Weapon | Opened (planned arc) | Subordinates (owner confirmed 2026-12-01) |
 |---|---|---|---|---|---|---|
-| X | Vesk, the Lantern-Eyed | Scout, Infiltrator | [Nightcloak Shade] | knife (proposed) | start | 1,200 scouts (Lantern Watch) |
-| IX | Gorrath, the Bastion | Warden, Bulwark | [Gatewall Plate] | great shield (proposed) | start | 3,000 bastion guards |
-| VIII | Mirelle, the Quiet Blade | Duelist, Silent Blade | [Hushless Plate] | thin blade (proposed) | start | 800 silent blades |
+| X | Vesk, the Lantern-Eyed | Scout, Infiltrator | [Nightcloak Shade] | knife | start | 1,200 scouts (Lantern Watch) |
+| IX | Gorrath, the Bastion | Warden, Bulwark | [Gatewall Plate] | great shield | start | 3,000 bastion guards |
+| VIII | Mirelle, the Quiet Blade | Duelist, Silent Blade | [Hushless Plate] | thin blade | start | 800 silent blades |
 | VII | Hald, the Last Archer | Ranger, Archer | [Longshade Plate] | the long rifle he calls his bow | arc 2 | 1,000 marksmen |
 | VI | Sefa, Cartographer of Doors | Pathfinder, Doorwright | [Gateweave Shroud] | a door-map | arc 4 | 900 road wardens |
 | V | Lysandre, the Mender | Mender, Chill-healer | [Frostbloom Mail] | none (the healing hand) | arc 5 | 600 Chill menders |
-| IV | Kaedros, the Siegebreaker | Knight, Breaker | [Breakwall Plate] | hammer (proposed) | arc 6 | 2,500 breakers |
-| III | Ombrevar, Warden of the Deep Ranks | Commander, General | [Tidecore Plate] | greatsword (proposed) | arc 8 | 4,000 deep-rank troops |
-| II | Oriane, the Herald | Commander, Herald | [Herald Umbra] | banner staff (proposed) | arc 10 | 1,500 herald companies |
-| I | Nihl, the First | Void Knight (Eden's mirror) | [Nihra] | Void blade (proposed) | rival in arc 9; joins in arc 12 | 3,000 First Companies |
-| XI | Oreth, the Gatewarden | Warden, Gatewarden (proposed) | [Gatewarden Plate] | gate-bar (proposed) | arc 13 | 1,200 gate wardens |
-| XII | Idrun, the Bell-keeper / Last Ending | Mender/Commander (proposed) | [Bellknell Shroud] | bell-staff / long black blade (proposed) | arc 14; fulfills the Last Ending at the final campaign | 2,700 bell/last-ending troops |
+| IV | Kaedros, the Siegebreaker | Knight, Breaker | [Breakwall Plate] | hammer | arc 6 | 2,500 breakers |
+| III | Ombrevar, Warden of the Deep Ranks | Commander, General | [Tidecore Plate] | greatsword | arc 8 | 4,000 deep-rank troops |
+| II | Oriane, the Herald | Commander, Herald | [Herald Umbra] | banner staff | arc 10 | 1,500 herald companies |
+| I | Nihl, the First | Void Knight (Eden's mirror) | [Nihra] | Void blade | rival in arc 9; joins in arc 12 | 3,000 First Companies |
+| XI | Oreth, the Gatewarden | Warden, Gatewarden | [Gatewarden Plate] | gate-bar | arc 13 | 1,200 gate wardens |
+| XII | Idrun, the Bell-keeper / Last Ending | Mender/Commander | [Bellknell Shroud] | bell-staff / long black blade | arc 14; fulfills the Last Ending at the final campaign | 2,700 bell/last-ending troops |
 
 The Emperor name/title is Melsche; Eden is Melsche's reincarnation and the living leader the 12 Pillars obey (creatures.md / world-lock).
 
@@ -357,43 +357,43 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 
 ### Nihl, First Pillar (Void Knight; Eden's mirror)
 - **Class and job.** None registered. True reading: Void Knight (systems.md).
-- **Armor.** **[Nihra]** (proposed; named in equipment.md): black Zerphinia Void armor with cloak, covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots); never comes off.
-- **Weapons.** A Void blade (proposed; the armor never comes off).
-- **Tenet.** The Void's first gift (proposed).
+- **Armor.** **[Nihra]** (named in equipment.md): black Zerphinia Void armor with cloak, covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots); never comes off.
+- **Weapons.** A Void blade (the armor never comes off).
+- **Tenet.** The Void's first gift.
 - **Skills.** Mirror (copies Eden's stance once; limit: one fight).
 - **Unbind.** (none). **Spirit.** (none).
 - **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1).
 
 ### Oriane, Second Pillar (Commander, Herald)
 - **Class and job.** None registered. True reading: Commander, Herald.
-- **Armor.** **[Herald Umbra]** (proposed): black Zerphinia Void armor with cloak, covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots).
-- **Weapons.** Banner staff (proposed).
-- **Tenet.** Herald's call (proposed).
+- **Armor.** **[Herald Umbra]**: black Zerphinia Void armor with cloak, covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots).
+- **Weapons.** Banner staff.
+- **Tenet.** Herald's call.
 - **Skills.** Call to the ranks (limit: one call per battle).
 - **Unbind.** (none). **Spirit.** (none).
 - **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1).
 
 ### Ombrevar, Third Pillar (Commander, General)
 - **Class and job.** None registered. True reading: Commander, General.
-- **Armor.** **[Tidecore Plate]** (proposed): black Void armor covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots).
-- **Weapons.** Greatsword (proposed).
-- **Tenet.** Command (proposed).
+- **Armor.** **[Tidecore Plate]**: black Void armor covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots).
+- **Weapons.** Greatsword.
+- **Tenet.** Command.
 - **Skills.** Muster (limit: needs an army present).
 - **Unbind.** (none). **Spirit.** (none).
 - **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1).
 
 ### Kaedros, Fourth Pillar (Knight, Breaker)
 - **Class and job.** None registered. True reading: Knight, Breaker.
-- **Armor.** **[Breakwall Plate]** (proposed): black Void armor covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots).
-- **Weapons.** A hammer (proposed).
-- **Tenet.** Breaking (proposed: breaks a ward by touch).
+- **Armor.** **[Breakwall Plate]**: black Void armor covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots).
+- **Weapons.** A hammer.
+- **Tenet.** Breaking (breaks a ward by touch).
 - **Skills.** Breaker's touch (limit: one object at a time).
 - **Unbind.** (none). **Spirit.** (none).
 - **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1).
 
 ### Lysandre, Fifth Pillar (Mender, Chill-healer)
 - **Class and job.** None registered. True reading: Mender, Chill-healer.
-- **Armor.** **[Frostbloom Mail]** (proposed): black Void armor covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots); frost rims the joints.
+- **Armor.** **[Frostbloom Mail]**: black Void armor covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots); frost rims the joints.
 - **Weapons.** None (the healer's hand).
 - **Tenet.** Chill healing (heals wounds and Chill).
 - **Skills.** Chill Mend (limit: costs Chill to the one healed).
@@ -402,7 +402,7 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 
 ### Sefa, Sixth Pillar (Pathfinder, Doorwright)
 - **Class and job.** None registered. True reading: Pathfinder, Doorwright; cartographer of doors.
-- **Armor.** **[Gateweave Shroud]** (proposed): black Void armor covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots); a map of doors etched on the greave.
+- **Armor.** **[Gateweave Shroud]**: black Void armor covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots); a map of doors etched on the greave.
 - **Weapons.** A map (a Void door-map; plain).
 - **Tenet.** Doors (long-range travel between doors).
 - **Skills.** Door Walk (limit: only to a door already seen).
@@ -411,62 +411,62 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 
 ### Hald, Seventh Pillar (Ranger, Archer; the Last Archer)
 - **Class and job.** None registered. True reading: Ranger, Archer.
-- **Armor.** **[Longshade Plate]** (proposed): black Void armor covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots).
+- **Armor.** **[Longshade Plate]**: black Void armor covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots).
 - **Weapons.** A long mana-lock rifle he calls his bow; shots into one shadow, out of another (systems.md section 15 is the Door; Hald's rifle is his own kit).
-- **Tenet.** Shadow shot (proposed: a shot from one shadow to another).
+- **Tenet.** Shadow shot (a shot from one shadow to another).
 - **Skills.** Two Shadows (limit: needs two shadows). Counted Shot (limit: he counts every shot).
 - **Unbind.** (none). **Spirit.** (none).
 - **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1).
 
 ### Mirelle, Eighth Pillar (Duelist, Silent Blade)
 - **Class and job.** None registered. True reading: Duelist, Silent Blade.
-- **Armor.** **[Hushless Plate]** (proposed): black Void armor covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), no sound at the joints.
-- **Weapons.** A thin blade (proposed; the silent blade).
-- **Tenet.** Silent blade (proposed: a cut that makes no sound; the Choir's silence).
+- **Armor.** **[Hushless Plate]**: black Void armor covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), no sound at the joints.
+- **Weapons.** A thin blade (the silent blade).
+- **Tenet.** Silent blade (a cut that makes no sound; the Choir's silence).
 - **Skills.** Silent Cut (limit: one cut per breath).
 - **Unbind.** (none). **Spirit.** (none).
 - **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1).
 
 ### Gorrath, Ninth Pillar (Warden, Bulwark)
 - **Class and job.** None registered. True reading: Warden, Bulwark. Gives the voices in Felix's and Eden's stories (Pillar roles, arc 7).
-- **Armor.** **[Gatewall Plate]** (proposed): black Void armor covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), broad as a gate.
-- **Weapons.** A great shield (proposed; the bulwark).
-- **Tenet.** Bulwark (holds a gate alone; proposed).
+- **Armor.** **[Gatewall Plate]**: black Void armor covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), broad as a gate.
+- **Weapons.** A great shield (the bulwark).
+- **Tenet.** Bulwark (holds a gate alone).
 - **Skills.** Hold (limit: he cannot move while he holds).
 - **Unbind.** (none). **Spirit.** (none).
 - **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1).
 
 ### Vesk, Tenth Pillar (Scout, Infiltrator)
 - **Class and job.** None registered. True reading: Scout, Infiltrator. Does disguises for Eden's shadow-soldiers (characters.md).
-- **Armor.** **[Nightcloak Shade]** (proposed): black Void armor covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), one slit of light in the helm.
-- **Weapons.** A knife (proposed).
-- **Tenet.** Disguise (proposed: a face worn for a day).
+- **Armor.** **[Nightcloak Shade]**: black Void armor covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), one slit of light in the helm.
+- **Weapons.** A knife.
+- **Tenet.** Disguise (a face worn for a day).
 - **Skills.** Face (limit: a face he has seen).
 - **Unbind.** (none). **Spirit.** (none).
 - **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1).
 
 ### Eleventh Pillar, Oreth (opens arc 13; the Gatewarden)
-- **Class and job.** None registered. True reading: Warden, Gatewarden (proposed).
-- **Armor.** **[Gatewarden Plate]** (proposed): black Zerphinia Void armor with cloak, covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots); a bar of Zerphinia-iron across the chest.
-- **Weapons.** A gate-bar (proposed; a heavy black bar).
-- **Tenet.** Gatewarden (proposed): holds a door shut against the Void's own soldiers.
+- **Class and job.** None registered. True reading: Warden, Gatewarden.
+- **Armor.** **[Gatewarden Plate]**: black Zerphinia Void armor with cloak, covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots); a bar of Zerphinia-iron across the chest.
+- **Weapons.** A gate-bar (a heavy black bar).
+- **Tenet.** Gatewarden: holds a door shut against the Void's own soldiers.
 - **Skills.** Bar (holds a door; limit: one door at a time). Lift (opens a door for one soldier; limit: needs a bar in hand).
 - **Unbind.** (none; a Pillar, not a main person).
 - **Spirit.** (none).
 - **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1).
 
 ### Twelfth Pillar, Idrun (opens arc 14; the Bell-keeper / Last Ending)
-- **Class and job.** None registered. True reading: Mender/Commander, Bell-keeper and Last Ending (proposed).
-- **Armor.** **[Bellknell Shroud]** (proposed): black Void armor covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots); a small bell at the throat that does not ring, and a white thread at the helm where a face should be.
-- **Weapons.** A bell-staff and long black blade (proposed).
-- **Tenet.** Bell-keeper / Last Ending (proposed): rings once for every Pillar's opening and closes the Void at the Throne of Nothing.
+- **Class and job.** None registered. True reading: Mender/Commander, Bell-keeper and Last Ending.
+- **Armor.** **[Bellknell Shroud]**: black Void armor covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots); a small bell at the throat that does not ring, and a white thread at the helm where a face should be.
+- **Weapons.** A bell-staff and long black blade.
+- **Tenet.** Bell-keeper / Last Ending: rings once for every Pillar's opening and closes the Void at the Throne of Nothing.
 - **Skills.** Toll (limit: one toll per Pillar). Close (limit: only when the Void is closing).
 - **Unbind.** (none).
 - **Spirit.** (none).
 - **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1).
 
 ### Count Lucan Merrow (Regent; Intelligence Service master)
-- **Class and job.** Registered: none (a count and an envoy). True reading: Scholar (proposed).
+- **Class and job.** Registered: none (a count and an envoy). True reading: Scholar.
 - **Armor.** Court dress (none on record).
 - **Weapons.** None on record.
 - **Tenet.** None on record.
@@ -547,8 +547,8 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 - **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1).
 
 ### Han Shuzhen (Qianlu; host of Kaelthos)
-- **Class and job.** Duelist (proposed; the Qianlu exhibition duel).
-- **Armor.** Thin silk (Duelist, proposed).
+- **Class and job.** Duelist (the Qianlu exhibition duel).
+- **Armor.** Thin silk (Duelist).
 - **Weapons.** A glaive (combat.md; no label).
 - **Tenet.** Kaelthos host (stone: the Living Mountain; a power source, not a kit).
 - **Skills.** Give Ground (a duel tactic; limit: he must have room).
@@ -556,10 +556,10 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 - **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1).
 
 ### Admiral Kirana (Jayavara; host of Thalos)
-- **Class and job.** Storm Caller (proposed; Jayavara's admiral).
-- **Armor.** Thin dark-blue robe (Storm Caller, proposed).
+- **Class and job.** Storm Caller (Jayavara's admiral).
+- **Armor.** Thin dark-blue robe (Storm Caller).
 - **Weapons.** A curved sea-blade (combat.md; no label).
-- **Tenet.** Thalos host (proposed: the sea gift).
+- **Tenet.** Thalos host (the sea gift).
 - **Skills.** Storm Front (forecast and call a storm; limit: over water).
 - **Unbind.** (none). **Spirit.** (none).
 - **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1).
@@ -575,8 +575,8 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 
 ### Ilsabet Rorke (Crown of Kaldmark; spared in arc 1, holds Eden's flank in the war arcs)
 - **Class and job.** None registered. Crown of Kaldmark: an Ashen Crowns elite with a grafted gray arm (groups.md).
-- **Armor.** Thin cloth (proposed).
-- **Weapons.** An ice-axe, named **[Gryle]** (proposed; the axe is her weapon in combat.md).
+- **Armor.** Thin cloth.
+- **Weapons.** An ice-axe, named **[Gryle]** (the axe is her weapon in combat.md).
 - **Tenet.** Graft (Hush flesh; not a Tenet).
 - **Skills.** **[Hrak]** (ice-axe overhead; frost bursts from the veins; a blow that freezes what it hits; speeds her graft; systems.md section 13). Her graft is removed by Clara in arc 12 (combat.md).
 - **Unbind.** (none). **Spirit.** (none).
@@ -601,7 +601,7 @@ Monikers (first activation shows the name and the moniker once; later uses are t
 | Hildegard (master) | Mirren Sallowine | The Orbs That Hold the City / The Gray Sanctuary |
 
 Newcomers to the main circle (arc 3; Year 6 exchange students who arrive at Hallowcrest on 1 Sept PR 113; owner order: join the circle, one of them a woman). Each has a kit (class and job, armor, weapon, spirit, Tenet with its Law), a name, three monikers, and a staggered ladder (no gap longer than five arcs between their steps).
-- **Hiraga Ren** (Akizane, the blade school; male). Class: Duelist; job: Blade of the School. Armor: [Kagehira Lamellar], a light Akizane lamellar plate covering head to toe (helm, cuirass, gauntlets, greaves, boots; no Tolls, only weight). Weapon: a long straight blade [Hollow Edge]. Spirit: none at arrival; the Year 6 contract is his bond (Mythic beast PROPOSED: [Kiyosuru], a mechanical crane). Tenet: Quietsteel (a cut that makes no sound; Law: the cut is only as deep as the truth it carries). Monikers: The Still Edge / The Kneeling Blade / The Blade Unsheathed. Ladder: Flicker arc 4, Unbind (second awakening) arc 7, third awakening arc 14.
+- **Hiraga Ren** (Akizane, the blade school; male). Class: Duelist; job: Blade of the School. Armor: [Kagehira Lamellar], a light Akizane lamellar plate covering head to toe (helm, cuirass, gauntlets, greaves, boots; no Tolls, only weight). Weapon: a long straight blade [Hollow Edge]. Spirit: none at arrival; the Year 6 contract is his bond (Mythic beast: [Kiyosuru], a mechanical crane). Tenet: Quietsteel (a cut that makes no sound; Law: the cut is only as deep as the truth it carries). Monikers: The Still Edge / The Kneeling Blade / The Blade Unsheathed. Ladder: Flicker arc 4, Unbind (second awakening) arc 7, third awakening arc 14.
 - **Sigrun Vold** (Skarnheim, shield-warden; female). Class: Warden; job: Shield of the North. Armor: [Runeshield Plate], a Skarnheim rune-plate covering head to toe (helm, cuirass, gauntlets, greaves, boots; a round shield; no Tolls). Weapon: a short axe. Spirit: none at arrival; the contract is her bond. Tenet: Winter Wall (a barrier that stops a charge; Law: it never moves with its owner). Monikers: The Wall of Winter / The Shield Unbroken / The Frost Oath. Ladder: Flicker arc 6, Unbind (second awakening) arc 9, third awakening arc 15.
-- **Irina Tovar** (Okarune, a refugee from the fallen southern land beyond the Teeth; female). Class: Sentinel; job: Ground-Warden. Armor: [Ward-Tag Coat], a plain leather coat with ward-tags covering head to toe (hood, gorget, gauntlets, greaves, boots; no Tolls). Weapon: a hook-staff. Spirit: none at arrival; the contract is her bond. Tenet: Gravewatch (she feels Pale and dead ground under her feet; Law: she never lies about what the ground says). Monikers: The Watch in Ruin / The Lamp Unlit / The Last Watch. Ladder: Flicker arc 5, Unbind (second awakening) arc 8, third awakening arc 14.
-Irina Tovar comes from the fallen southern land beyond the Teeth (world.md: Okarune is about 97% Pale; only Mansakar's highlands hold). Her family-first naming custom is PROPOSED (proposals.md, owner decision O1).
+- **Irina Tovar** (Kelderan in Okarune, a refugee from the fallen southern land beyond the Teeth; female). Class: Sentinel; job: Ground-Warden. Armor: [Ward-Tag Coat], a plain leather coat with ward-tags covering head to toe (hood, gorget, gauntlets, greaves, boots; no Tolls). Weapon: a hook-staff. Spirit: none at arrival; the contract is her bond. Tenet: Gravewatch (she feels Pale and dead ground under her feet; Law: she never lies about what the ground says). Monikers: The Watch in Ruin / The Lamp Unlit / The Last Watch. Ladder: Flicker arc 5, Unbind (second awakening) arc 8, third awakening arc 14.
+Irina Tovar comes from the fallen southern land beyond the Teeth (world.md: Okarune is about 97% Pale; only Mansakar's highlands hold). Her land is Kelderan, a fallen southern kingdom of Okarune (Planner's decision 2026-12-14); it is not Mansakar and has its own custom: Kelderan names put the family name first, and she gives them in Halveren order on the page.

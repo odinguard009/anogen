@@ -69,7 +69,7 @@ The old twist ladders (by chapter) are archived (output/archive/superseded-2026-
 #### Planned deaths (add only with a purpose line)
 1. Pella Dunmore (arc 1, early): a Veil steals Pella's identity and Pella dies as a consequence (B1). The Veil wearing her identity is destroyed in the lake store. The cost is permanent: identity theft kills the original human.
 2. Desmond Harrow, Crown of Gallowmarch (arc 1, late): the graft's price; delivers the Tailor's message.
-3. Count Lucan Merrow, the Regent (arc 3): silenced by the Tailor's trap; the Hush only uses humans.
+3. Count Lucan Merrow, the Regent (arc 3): killed by the Tailor's trap (no trial); the Hush only uses humans.
 4. The Hierarch Vennaq (PROPOSED), who killed Liora (PR 104): wounded by the Duke, healed over fifteen years, and ended in arc 11 by the Duke and Eden together (owner order 2026-12-14). The mother thread closes with that battle. The Tailor enters Solmarch once, in arc 3, under a face, at the Assembly, and escapes (decided 2026-12-14; owner may overrule).
 5. Lord Marshal Gideon Valdis (arc 4): holds the frontier gate; passes the line to Valerius.
 6. Empress Dragomira (arc 13): Vehra's host; dies refusing Vehra's last order; frees Volkhovar to join the Accord.

@@ -307,7 +307,8 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Ilsabet
 - Ilsabet Rorke
 - Ilse Brandmeier
-- Ilune
+- Kelderan: Irina Tovar's fallen southern kingdom in Okarune beyond the Teeth; names family first.
+- Ilune: a Vault relic, a thin silver hand-mirror that holds Lysette's Witness replay lit longer and steadier (systems.md, the allies line).
 - Imbri
 - Inead
 - Injunction
@@ -829,7 +830,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Vault Beacon = Inead's lightning stored in a Vault item (arc 11).
 - Stillcut is retired; Hiraga Ren's Tenet is Quietsteel (a cut that makes no sound).
 - Gravewatch = Irina Tovar's Tenet (she feels Pale and dead ground).
-- Kiyosuru (Ren's spirit PROPOSED), Winter Wall (Sigrun's Tenet), Watch in Ruin (Irina's first moniker).
+- Kiyosuru (Ren's spirit), Winter Wall (Sigrun's Tenet), Watch in Ruin (Irina's first moniker).
 - Hollow Edge = Ren's long straight blade (kits.md; the Tenet Quietsteel is separate).
 - Armor names for the newcomers: Kagehira Lamellar (Ren), Runeshield Plate (Sigrun), Ward-Tag Coat (Irina).
 - Newcomers: Hiraga Ren (Akizane, male), Sigrun Vold (Skarnheim, female), Irina Tovar (Okarune, female).

@@ -11,7 +11,7 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
 - **Causal beats:**
   1. The plan: roles, reserves, fallbacks, civilian protection.
   2. Kaurveth breaks the plan through central dependency.
-  3. Eden is offered permanent ownership of the Door.
+  3. Eden is offered permanent ownership of the Door. He refuses the Throne; Sepiroth and Melsche make peace for his sake and he wears the [Eclipse Sovereign] (his third awakening, systems.md; costs the Chill and the Throne Toll for both gods) to hold the line while the allies act.
   4. Allies and nations act independently.
   5. Eden gives up the Door and changes its condition. Aiwa reads him inside the Wound and his own Tenet, [Hearth], awakens: the Door's rule changes from ending to choice (kits.md; reveal-guard eden_hearth).
   6. Why the Hush cannot restart next week.
@@ -20,5 +20,5 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
 - **Clues planted and paid:** Pays: every limit set in systems.md 15k.
 - **Quiet-life scenes:** None inside the campaign; the last night before.
 - **Romance state:** Partners under command; she decides as much as he does.
-- **Unbinds (kits.md):** None new.
+- **Unbinds (kits.md):** None new. Third awakening: Eden (Eclipse Sovereign), beat 3. The other circle members' third awakenings are placed when arcs 13-14 are carded.
 - **Exit (why the next arc follows):** The war is over; the living world must be repaired.

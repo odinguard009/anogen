@@ -865,3 +865,9 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - S5: confirmed (Vault Card storage box, Tenet and Unbind with no time limit, battle minimum 500).
 - Reader primer added (owner order 2026-12-14): systems.md section "Reader primer: what the reader must learn before chapter 10". It names the 10 rules the reader must know by chapter 9 (mana, aura, armor and Tolls, Veils, Tenet, class and job, battle distance and clock, first-use rule, Eden's gear, why no mana bomb) and a schedule of which chapter teaches which rule.
 - HOLD stays on: canon reset in progress; arc 1 must be re-carded before any chapter is written. The 9 rows that still need re-carding are listed in the arc-1 header (2, 3, 5, 9, 14, 17, 20, 23, 43).
+
+### 2026-12-14: arc 1 re-carded (v6), owner answers R6-R16 applied
+- input/outline/arc-1.md rebuilt as v6: header and enemy (Tailor in Norhaven, Hush knows nothing of Eden), design, evidence chain, 44 chapter rows, breach table kept, knowledge ledger. Each row names the primer item it teaches (bible/systems.md "Reader primer").
+- Answers applied: R6 Piers Lund (Year 5); R7 duty sheet dropped unsigned in the Committee box (ch 2); R9 Rangers are scouts (ch 15); R11 Pale drains locks (ch 22), no flying gun, real key; R12 black powder shaft, not gas (ch 19, 22, 23); R13 second route is on the police plan; R15 Injunction is a Verdict skill (ch 10, 16); R16 old chapters archived, new chapters written with normal dialogue lines.
+- Witness visible in ch 12 (R14 fixed in the card, not in old text).
+- HOLD stays on. The v6 cards are a plan; no chapter is drafted until the owner orders a writing run. Each card still needs its scene logic card.

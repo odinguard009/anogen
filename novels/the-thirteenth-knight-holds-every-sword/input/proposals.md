@@ -225,3 +225,14 @@ S4. THE CHAPTERS.
 S5. THE 2026-12-14 CANON CHANGES (Vault Card as storage box, Tenet and Unbind with no time limit, battle minimum 500). They are already applied to the bible; the owner confirms or reverts each one.
 
 Not done yet, and not to be done until the owner answers S1-S4: no re-carding, no archive, no engine reset, no canon edit that depends on these answers. Tell the chapter writer (agent "opencode"/iceman) that the HOLD is active before any writing.
+
+## T. Owner answers to the audit items R1-R21 (2026-12-14). Decided; these are canon defaults for the arc 1 re-card
+- R6 (Piers): Piers Lund, Year 5 (ch 2 and the arc-1 hook). Piers Holt is retired; no first-year.
+- R7 (the duty sheet and the guest list): the duty sheet the Thirteenth takes in the alley is not kept by him. He leaves it in the Committee's drop box on the Monday after, unsigned, so the Committee has the eleven names as evidence. Lysette gets the sheet from the box, not from the alley.
+- R13 (the second route): the police copy of the ice-house plan already shows the second route (its red marks). The hooded man reads it in the office and crosses it out. No extra knowledge is needed.
+- R9 (Rangers): forest and frontier scouts, as world-lock section 4 says. Ch 15's "city watch office" line is retired.
+- R11 (ice house powers): the Pale (Hush-touched cold) drains mana from locks and charge stones near the cell's cold store. That is why the mana-lock guns die, and it is the only cause. No object flies, and no lock opens by touch: the office key is a real key the Ashen cell had cut. The graft marks are scar lines, not metal (grafts are Hush flesh).
+- R12 (the "gas"): the shaft carries a sealed charge of black powder (the same sharp powder found in the flour sack at the kitchen, ch 19), not gas and not mana. The no-mana-bomb rule holds (systems.md "Why there is no mana bomb").
+- R15 (Injunction): Injunction is a skill of Valerius's Tenet Verdict. Canon as written in kits.md.
+- R16 (glued paragraphs): not repaired. The old chapters are archived; any new chapter is written fresh with normal dialogue lines.
+- R5, R8, R10, R14, R17-R21: about archived chapters. They are not carried into the new arc 1; the new cards must avoid them.

@@ -98,11 +98,11 @@ After every battle, alone, the Duke closes himself in Sevar, helm down, and sits
 5. **Inead**: a Sepiroth relic; she re-forged its broken blade and reworked its grip and interface before Eden was born, so it could talk to his Gate without opening the whole Vault, and asked it to choose her son (reveal arc 11; systems.md 15g).
 5b. **Umra's lattice**: the night she sealed him she Keepforged a gold lattice into the Void frame of [Umra] so the Void armor would protect a living boy (reveal arc 11; systems.md 15j).
 6. **Thessa** and **Ynde**: Vault relics she mended; her feather mark inside (Felix notices it in arc 1; nobody thinks about it).
-7. **The Glasshouse Forge**: her hidden forge beneath the Silverfell glasshouse where she died. Found in arc 6. Inside: tools still warm with Keeping, an unfinished sword ("Last Light", finished in a late arc), and two plain rings in a box labelled "Not yet. For whoever he loves." Payoff: the engagement (arc 13).
+7. **The Glasshouse Forge**: her hidden forge beneath the Silverfell glasshouse where she sealed Eden. Found in arc 6. Inside: tools still warm with Keeping, an unfinished sword ("Last Light", finished in a late arc), and two plain rings in a box labelled "Not yet. For whoever he loves." Payoff: the engagement (arc 13).
 8. **Letters**: the letter Ysolde keeps (arc 3); the keepsakes inside Aster and Sevar.
 
 #### Her death, reconciled
-She sealed her wings for 21 years to slow the Rejection; hosting Sepiroth and making the Mending's last repairs cost her more. At Eden's 10th birthday-gift night she unsealed her wings to fight the Tailor, sealed Eden (Gate, Door, memory, and Aster), and the Rejection took her. Sepiroth passed to Eden. Sevar was hanging in the glasshouse; the Duke's left gauntlet still holds the last keepsake she made that night.
+She sealed her wings for 21 years to slow the Rejection; hosting Sepiroth and making the Mending's last repairs cost her more. On Eden's 10th birthday-gift night she sealed him in the glasshouse (Gate, Door, memory, and Aster). The Tailor could not enter Silverfell, so he set a fire at the Saltmill bridge and sent for the house physician, Wendell, whose body he wore. Liora unsealed her wings and went out to hold the bridge and the injured people. The Rejection took her as the last Veil broke. Sepiroth passed to Eden at her death. Sevar was hanging in the glasshouse; the Duke's left gauntlet still holds the last keepsake she made that night.
 
 #### Aster's messages (keepsakes; placed by arc in the reveal plan)
 - her humming, the first time the helm opens.

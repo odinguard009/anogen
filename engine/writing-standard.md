@@ -13,7 +13,7 @@ Owner order 2026-12-08 (permanent, "tidak perlu minta lagi"): these rules are bi
 
 ## B. Length and shape
 6. **Chapter length:** 2000 to 2500 words (gate). Aim 2100 to 2400. Never padded. (check_chapter.py)
-7. **Battle chapters:** the outline line carries `type: battle`, `card:` (place, foe, stakes, clock, beats, new=one mechanic) and `phases=` and `cost=`. The action in the chapter is at least **600 words**, with at least **5 distinct exchanges**, and the finish paragraph is clear and one picture. (engine/battle.md; check_chapter.py, ERROR)
+7. **Battle chapters:** the outline line carries `type: battle`, `card:` (place, foe, stakes, clock, beats, new=one mechanic) and `phases=` and `cost=`. The action in the chapter is at least **500 words** (owner order 2026-12-14; no upper limit), with at least **5 distinct exchanges**, and the finish paragraph is clear and one picture. (engine/battle.md; check_chapter.py, ERROR)
 8. **Battle beats in order:** bait, enemy ahead, hero turns it, one finishing move, witness reaction. Show the setup. Hide only what it will cost the enemy. (engine/battle.md section 2; by reading)
 9. **One new mechanic per battle**, stated plainly before or at its first use. (engine/battle.md section 3; by reading)
 10. **Fights may have less dialogue** than the usual 25 to 40 percent guide. Other scenes keep the guide. (style-pack section 4; check_chapter shows the share as a warning)

@@ -124,8 +124,8 @@
     },
     {
       "file": "input/bible/systems.md",
-      "what": "Vault Card is an address and contract, not a container",
-      "pattern": "A \\*\\*Vault Card\\*\\* is an authenticated address and contract"
+      "what": "Vault Card is a storage-box key: listed holders call stored items; not a copier or proof of ownership",
+      "pattern": "A \\*\\*Vault Card\\*\\* is a storage key"
     },
     {
       "file": "input/bible/characters.md",

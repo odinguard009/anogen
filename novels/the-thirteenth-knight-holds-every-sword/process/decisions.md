@@ -1045,3 +1045,4 @@ NOT DONE (honest):
 - ADOPTED: academy class halls from Year 3 by declared job, plus a Forge hall; Year 5 squads stay mixed.
 - Files: world.md, creatures.md, systems.md (Name Thread), groups.md, secrets.md, glossary.md.
 
+- Advisor fixes: spirit fragments enter forged shells (one origin); Spinewrights refine true Zerphinia but any master smith may forge it (Liora); true Zerphinia is combat-grade and card wire, everyday devices run on crude vein-alloy; reveal-guard entry spinewright_kaelthos added (first_allowed 300, same as middle_name_planet); halls group declared jobs by kind.

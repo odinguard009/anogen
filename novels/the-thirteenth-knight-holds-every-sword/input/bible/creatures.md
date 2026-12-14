@@ -100,11 +100,11 @@ The Hush is not omniscient. It is a predatory system with a command model, and e
 
 #### The great spirit and the beasts
 
-**Great Spirit of Elysmar.** The deep mana veins hold a great spirit (public and Eden's view; its link to the planet's mind is secret until arc 15, bible/characters.md). It wants to help end the invasion. It divided itself into mechanical beast-spirits, and each one bonds with a chosen knight (not all can bond). Bond requires conviction + mana depth (usually 3 tones+).
+**Great Spirit of Elysmar.** The deep mana veins hold a great spirit (public and Eden's view; its link to the planet's mind is secret until arc 15, bible/characters.md). It wants to help end the invasion. It divided itself into fragments, and each fragment enters a Zerphinia shell forged for it (see "Who makes the bodies" below) and bonds with a chosen knight (not all can bond). Bond requires conviction + mana depth (usually 3 tones+).
 
 **Every spirit beast is MECHANICAL and MAGICAL, and is a MYTHIC BEAST** (wolf, stag, owl, serpent, fox, panther and others; owner order 2026-12-14). A mechanical Zerphinia body anchors any being that has no flesh in this world. It has a mythic beast's body built from magical machinery: plate, joints, cables, a glowing core in the chest, and eyes of light. Its nature is shown in its name and its movement, not in speech.
 
-**Who makes the bodies (owner delegated 2026-12-14).** Spinewright master smiths forge the Zerphinia shells in advance and keep them at Hallowcrest and the great houses (bible/world.md). At the Year 6 contract a fragment of the great spirit enters the shell that suits the knight; the knight names the beast and the smith cuts the name inside the chest plate. Afterwards the Spinewrights repair and strengthen the body as the bond grows. A shell without a fragment is only metal, and a fragment is not forced into a shell.
+**Who makes the bodies (owner delegated 2026-12-14).** Spinewright master smiths forge the Zerphinia shells in advance and keep them at Hallowcrest and the great houses (bible/world.md). At a bond contract (the Year 6 contract at Hallowcrest, or the contract an order or a house holds for its own knights) a fragment of the great spirit enters the shell that suits the knight; the knight names the beast and the smith cuts the name inside the chest plate. Afterwards the Spinewrights repair and strengthen the body as the bond grows. A shell without a fragment is only metal, and a fragment is not forced into a shell.
 
 **Human shapes are not used in the story.** No spirit bonded in the story has a humanoid form, and no Year 6 bond has one. No spirit is a dragon: dragons are the gods' own bodies (owner order 2026-12-14).
 

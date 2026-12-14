@@ -33,7 +33,7 @@ Twelve public state bodies, each holding one knight order of about 2,000-6,000 k
 12. **Engineer Corps** (state body; knight order: **Order of the Anvil**; umber brown). Duty for the Crown: public works, walls, tunnels and mana-arms forges; the state's engineers. Siege engineers, sappers, mana-arms forges, tunnels under the Wall. Head of the body (state chain): Forgemaster Piet Okafor-Dunst (half Mansakar). The order's own Master is unnamed until he first appears. Style: earth spells, engines.
 
 13. **Thirteenth Vigil** (black). Officially founded PR 107 by royal writ; members unknown; records sealed by the king. Duty: hunt Veils who wear human faces, by any means, including nobles and officers. Executions are announced as "treason". Public belief: a half-believed legend of 13 masked agents ("the Black Thirteen"), assassins above the law, told in taverns and never seen (owner order 2026-11-25: almost no ordinary person has seen the black armor; there are no crowds shouting its name); abroad, many assume it is the remnant of the Void Host. Feared by almost every other order; hated by the Crown Police.
-- Reality: Eden alone, plus his Pillars and shadow-soldiers posing as masked agents (Gorrath does the voices, Vesk does disguises). Black mask, plain black coat, no insignia.
+- Reality: Eden, with his Pillars and shadow-soldiers posing as masked agents (Gorrath does the voices, Vesk does disguises). Black mask, plain black coat, no insignia.
 - Known only to: Eden, King Theodric, Ysolde Lisle (handler), Duke Aldous.
 - Methods: Ysolde sends sealed tasks; Eden confirms a Veil (shadow tell, then Inead light) before killing. Rule he set himself: no kill without confirmation. Planned: he breaks it once in a war arc under pressure; it haunts him (and Inead refuses him for a time).
 - Count so far: over 200 Veils killed in five years (owner order 2026-12-14). One was the Veil wearing Corentin Hollen (PR 110).
@@ -57,7 +57,7 @@ Written in addition to the catalog above. The name is what people say; the color
 11. Order of the Key (posted in the Intelligence Service) | a key within a ring | "Hear all, say one thing" | indigo
 12. Order of the Anvil (posted in the Engineer Corps) | an anvil crossed with a pick | "Under every wall, a way" | umber
 13. Thirteenth Vigil (official name, rumor only; folk names "the Black Thirteen", "the Thirteenth") | an unlit lantern | no motto | black armor only for the legend
-NOTE 2026-12-01 (owner order): fantasy names retired. Crownguard -> Royal Guard, Rampart Host -> Wall Army, Tidewatch -> Navy, Thornwardens -> Rangers, Justiciar Seal -> Crown Police, Wellspire -> Mage Corps, Mercyhold -> Medical Corps, Galewing -> Air Cavalry, Hearthwrights -> Supply Corps, Bellwardens -> Training Command, Cipher Court -> Intelligence Service, Sapper Forge -> Engineer Corps, Concord -> Assembly of Nations. The Thirteenth Vigil keeps its name (secret unit, title of the story). The restart (2026-12-01) writes chapter 1 onward under the plain names, so no rename pass is needed.
+NOTE 2026-12-01 (owner order): fantasy names retired. Crownguard -> Royal Guard, Rampart Host -> Wall Army, Tidewatch -> Navy, Thornwardens -> Rangers, Justiciar Seal -> Crown Police, Wellspire -> Mage Corps, Mercyhold -> Medical Corps, Galewing -> Air Cavalry, Hearthwrights -> Supply Corps, Bellwardens -> Training Command, Cipher Court -> Intelligence Service, Sapper Forge -> Engineer Corps, Concord -> Assembly of Nations. The Thirteenth Vigil keeps its name (secret unit, title of the story). The restart (2026-12-01) writes from the opening onward under the plain names, so no rename pass is needed.
 
 
 ### The Ashen Crowns (antagonist group, reference)
@@ -86,15 +86,15 @@ A secret network of heirs, exiles and grieving families of the eleven kingdoms t
 His mother's cover name Wren belongs to an extinct Thornmere house. In arc 1 an Ember's black card with a broken crown reaches the school; the cell's recruiting list carries the Wren name of Thornmere as a sympathizer only; it never learns that Wren is Eden (owner order 2026-12-14).
 
 #### Known Crowns (more can be added)
-- Crown of Kaldmark: Ilsabet Rorke, ice-axe giant of a woman, honorable, first Crown the Thirteenth fights (arc 1 ch 25); he spares her.
+- Crown of Kaldmark: Ilsabet Rorke, ice-axe giant of a woman, honorable, first Crown the Thirteenth fights (arc 1); he spares her.
 - Crown of Morvanne: "the Ferryman", a gentle-voiced poisoner.
 - Crown of Thornmere: empty seat; they hope to fill it (with Eden, ironically).
 - Crown of Lirenne: empty; reserved for Rowan.
-- Crown of Gallowmarch: Desmond Harrow, grafted fanatic; dies in arc 1 (ch 43) delivering the Tailor's message.
+- Crown of Gallowmarch: Desmond Harrow, grafted fanatic; dies in arc 1 delivering the Tailor's message.
 - Allies of convenience: the Iron Faction and the Lanternhouse Compact (bible/world.md).
 
 #### Reveal ladder
-Arc 1: the black card, the Ball attack (ch 24-26), Harrow's message (ch 43). Arc 2: grafts are Hush flesh. Arc 3: Rowan's lineage; the Regent is Merrow; the sealed hall; Merrow killed by the Tailor's trap. Arc 6: the summoning truth (their accusation is partly right). War arcs: the remnant under Ilsabet Rorke joins the war against the Hush and holds Eden's flank. Their grievance stays real (the Iron King's conquest and the eleven crowns).
+Arc 1: the black card, the Ball attack, Harrow's message. Arc 2: grafts are Hush flesh. Arc 3: Rowan's lineage; the Regent is Merrow; the sealed hall; Merrow killed by the Tailor's trap. Arc 6: the summoning truth (their accusation is partly right). War arcs: the remnant under Ilsabet Rorke joins the war against the Hush and holds Eden's flank. Their grievance stays real (the Iron King's conquest and the eleven crowns).
 
 
 ### State and chains
@@ -148,7 +148,7 @@ The title says the chain. A Lord Marshal, Admiral, Commissioner, Warden, Archmag
 | Air Cavalry | Captain-General Matthias Kord | Order of the Griffon | unnamed |
 | Supply Corps | Steward Helene Varga | Order of the Hearth | unnamed |
 | Training Command | Headmistress Dame Hildegard Ostwald | Order of the Bell | unnamed |
-| Intelligence Service | a civil director, unnamed | Order of the Key | Count Lucan Merrow (Regent of the Ashen Crowns in secret; his betrayal breaks the king's oath, so the Council of Masters tries him) |
+| Intelligence Service | a civil director, unnamed | Order of the Key | Count Lucan Merrow (Regent of the Ashen Crowns in secret; silenced by the Tailor's trap in arc 3, see outline/reveals.md; no trial) |
 | Engineer Corps | Forgemaster Piet Okafor-Dunst | Order of the Anvil | unnamed |
 - Many body heads are also knights as persons, and may carry the order's colors; when they act as head they act in the STATE chain. The order's Master has his own chain. A page that shows one of them says which chain he or she stands in ("the Commissioner" = police and the Minister; "the Master of the Balance" = the oath and the king).
 - What this buys the plot: the king can reach any body at once by a direct order to its head or by a writ to its order; the Minister can slow a body but not overrule the king. Where the two chains clash, that is the scene (arc 3: the Commissioner comes to the Council of Masters as head of the police, bringing the police's case).

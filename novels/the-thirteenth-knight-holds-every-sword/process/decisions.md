@@ -994,3 +994,28 @@ NOT DONE (honest):
 - A full line-by-line read of every bible file, brief.md, secrets.md, reveals.md, series.md, world-lock.md (47 KB) and the arc 1-16 headers. This pass read novel.md in full and fixed the named defects; the rest was checked by grep sweeps only.
 - Naming rule and people for Okarune beyond the one-line custom in kits.md.
 - Armor names for minor figures without a fight role (Court dress, "None" lines) are left as they are, by design.
+
+### 2026-12-14: chapter pins retired from the bible; full bible read (owner order: pins are examples only; read every bible file)
+SOLUTION (applied): chapter numbers are not canon facts. They live only in outline/ (the arc cards) and in the machine rules (reveal-guard.json, the reader-reveal chapter), where a plot change can be made in one place. The bible, brief and glossary now say "the arc card", "the arc 1 card", "early in arc N" or a causal order.
+- Removed: every "(ch N)", "ch N-M", "at N", "chapter N" pin in bible/*.md, brief.md, rules/world-lock.md, outline/series.md, outline/reveals.md (except the reveal-guard machine rule and arc cards). Timeline PR pins kept (PR is the year, not a chapter).
+- Guard added: rebuild_canon.py flags "ch N", "chapter N" and three-digit "at NNN" pins in bible/ and rules/world-lock.md (other folders keep their chapter numbers).
+- Reader-reveal: the bible said "before ch 42" in places; the reveal is the reader-reveal chapter in arc-1.md (ch 8, reveal-guard first_allowed 8). All bible text now points to the arc card.
+READ (bible, file by file; 15 files): premise, relationships, secrets, characters, groups, timeline, creatures, world, combat, equipment, appearance, brief, systems, kits, glossary. Read in full, not by grep.
+FIXED from the read (conflicts found):
+- creatures: "seven Hierarchs" -> twelve seats (the seat table is the one home); Layer-3 table rebuilt to seats (Tidewright = Seat III, Ashen Choir = Seat V; Thousand Mouths removed); Thrennos is a Colossus, not a Hierarch; spirits: humanoid forms are not used in the story (the "one in a hundred" line removed); bonds form at the Year 6 contract (arc 3), not arc 1; Pillars: two open late (XI arc 13, XII arc 14), not "three not yet opened".
+- Felix's rifle: stored in his Vault Card locker and called by the card; the panther does not carry it (creatures, equipment, systems, kits, world agree).
+- Ysolde: age 48 (was 38) so she can be a clerk at PR 86 (timeline).
+- Merrow: silenced by the Tailor's trap in arc 3 (groups.md no longer says he is tried).
+- Eden's powers: Door and Gate are god powers, not Tenets (kits corrected); Corvine is Door gear, not a spirit (world, systems).
+- Okoru's job: Iron Fist (not Grappler); Seraphine's job: Red Blade (rapier retired).
+- Duke Aldous's weapon: [Garr] (combat had [Kav]).
+- Armor renames carried into the Pillar table and the systems class table; Bertram's and Greta's names set; every named armor now has a head-to-toe coverage clause.
+- Gold Bolt charge: 2 minutes everywhere (brief had 5).
+- Unbind: Full Awakening is the second awakening; third awakening is main-circle only; Eclipse Sovereign is the third awakening (arc 16); the Aster Keeper fusion (arcs 14-15) is a Raiment change, not an awakening.
+- Dead references fixed: systems "section 18/19" (none exist), "LOAN vs UNBIND", "Traceveil", "Iron Sleeve", "Red Masque", "Forge Brass" renamed in the systems tables.
+- Stale tags: "PROPOSED" removed from Vennaq (decided: seat II); Ilune, Gryle (stray name removed), Aethra (character with no profile; to add).
+- Glossary: Chancellor renamed Grady Owen Corrow (no clash with Ione Marsh); Round 7 entries; newcomers' names and weapons registered; "seven known" Hierarch count -> twelve seats.
+NOT DONE (honest):
+- rules/world-lock.md (47 KB) and process/records were checked by grep and by the chapter-pin sweep only, not read line by line. The owner asked for the bible file by file; world-lock is the rules file and needs its own pass.
+- Open for the owner: "the Maw" (world-lock section 17 and world.md) is named but not defined anywhere else; "Ilune" (a relic loan in systems.md line 567) has no glossary entry; the Regent's successor after Merrow's death is not decided; Aethra (Valkyrie Marshal) has no profile.
+- The owner's Indonesian opening line "Hampir saja aku merayakan pesta makan malam" is kept as the owner's words in brief.md; the English on the page is in premise.md.

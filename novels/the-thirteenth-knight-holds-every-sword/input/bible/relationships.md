@@ -4,7 +4,7 @@ Kind: FACT | Owns: bonds that exist at the start: family, history, rivalries | N
 
 ## Bonds at start
 - Eden and Felix: met at Hallowcrest in Year 1 and stayed close (Felix is one of the few who treated him normally early).
-- Eden and Lysette: both at Hallowcrest since Year 1, in a year of about 550 students, and they never once spoke. Their first meeting is on the observatory roof on Monday 2 Nov PR 112 (the handkerchief; outline/arc-1.md ch 1). It is a first meeting, not a reunion (owner order 2026-12-13).
+- Eden and Lysette: both at Hallowcrest since Year 1, in a year of about 550 students, and they never once spoke. Their first meeting is on the observatory roof on Monday 2 Nov PR 112 (the handkerchief; outline/arc-1.md). It is a first meeting, not a reunion (owner order 2026-12-13).
 - Squad Nine: 5 students (designation 9th squad) - Eden, Lysette, Rowan, Clara, Felix. Squad One includes Valerius and Seraphine.
 - Vesk: Pillar X (Void shadow commander), covert ally to Eden/Ysolde, not a human classmate. Never tied to Eden on the page before the arc 1 reader reveal.
 
@@ -15,7 +15,7 @@ Kind: FACT | Owns: bonds that exist at the start: family, history, rivalries | N
 - Eden and Lysette (slow, reciprocal, earned; the handkerchief): first meeting on the roof (arc 1); roof dance at the Ball (arc 1); rupture when she learns he is the Thirteenth and that he killed her brother's Veil (arc 3); friends with friction (arcs 4-6); trust under pressure (arcs 7-10); confession and first kiss (arc 12); engagement (arc 13, well before the final battle); wedding (arc 16, after the war).
 - Valerius and Ishani (rivals, then partners): meet (arc 3); partnership (arc 13); wedding (arc 16).
 - Felix and Seraphine (quiet devotion; "Eaten today?"): first laugh (arc 2); lost at sea (arc 9); confession (arc 10); wedding (arc 16).
-- Rowan and Clara (steady and kind; the Lantern Ball invitation, arc 1 ch 2): Ball dance (arc 1); the Veil takes her shadow and the Hush holds her (arc 8); she is pulled back and they confess (arc 12); wedding (arc 16). Lysette's first love for Rowan is real and outgrown by arc 2 (owner order 2026-12-13); Rowan is never cruel or foolish about it.
+- Rowan and Clara (steady and kind; the Lantern Ball invitation, arc 1): Ball dance (arc 1); the Veil takes her shadow and the Hush holds her (arc 8); she is pulled back and they confess (arc 12); wedding (arc 16). Lysette's first love for Rowan is real and outgrown by arc 2 (owner order 2026-12-13); Rowan is never cruel or foolish about it.
 
 #### Rules
 - Pure romance. No sexual content. No ecchi. No harem. Slow and earned (owner order 2026-12-13): the relationship grows through shared experience, disagreement, repair, respect and separate lives; never because a quota says a beat is due.

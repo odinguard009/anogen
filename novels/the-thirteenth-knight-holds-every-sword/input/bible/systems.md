@@ -22,24 +22,24 @@ Kind: FACT | Owns: special rules of the world (magic, technology, law, sport or 
 - Gunbreaker: medium plate (gunmetal), gunblade, mana core in barrel. Weapon: gunblade.
 - Dragon Knight: medium plate (blue/steel), lance, mana core in lance tip. Weapon: lance.
 - Silent Assassin: thin armor (dark leather), short sword, mana core in the hilt. Weapon: short sword. Held by Bertram Quell (former Argent assassin-knight) and by no Year 5 student. (2026-12-01: moved off Felix, whose rifle job is Marksman below.)
-- Marksman (Ranger class; Felix): thin Zerphinia-weave armor under dark-green leather (named pattern **[Traceveil Coat]**), mana-lock sniper rifle [Nera], mana core in the scope ring. Weapon: sniper rifle. Storage: his panther carries it in its shadow.
-- Blade Dancer: thin Zerphinia-weave armor (red silk/Zerphinia, named pattern **[Red Masque]**), katana, mana core in blade. Weapon: katana.
+- Marksman (Ranger class; Felix): thin Zerphinia-weave armor under dark-green leather (named pattern **[Greenwild Hood]**), mana-lock sniper rifle [Nera], mana core in the scope ring. Weapon: sniper rifle. Storage: his Vault Card locker (the card calls it to his hand; the panther does not carry it).
+- Blade Dancer: thin Zerphinia-weave armor (red silk/Zerphinia, named pattern **[Scarlet Mimic]**), katana, mana core in blade. Weapon: katana.
 - Reaper: medium plate (purple), scythe, mana core in blade. Weapon: scythe.
-- Iron Fist: thin cloth/Zerphinia armor (**[Iron Sleeve]**), fists, mana core in knuckles. Weapon: gauntlets.
+- Iron Fist: thin cloth/Zerphinia armor (**[Undercroft Mail]**), fists, mana core in knuckles. Weapon: gauntlets.
 - Sharpshooter: thin armor (green leather), mana bow, mana core in ammo case. Weapon: mana bow.
-- Machinist: medium brass-finished Zerphinia armor (**[Forge Brass]**), gun, mana core in chamber. Weapon: rifle.
+- Machinist: medium brass-finished Zerphinia armor (**[Forgebrass Plate]**), gun, mana core in chamber. Weapon: rifle.
 - Wind Dancer: thin armor (teal silk), chakrams, mana core in rings. Weapon: chakrams.
 - Storm Caller: thin armor (dark blue robe), staff, mana core in staff head. Weapon: staff.
 - Summoner: thin armor (purple robe), arcane focus, mana core in focus. Weapon: grimoire.
 - Red Blade: thin armor (red/white), compact mana-lock submachine gun, mana core in the magazine. Weapon: submachine gun [Liss] (owner order 2026-11-29: replaces the rapier). Storage: a red hatbox; the Mischief swap moves it.
 - Mind Eater: thin armor (gray robe), learned spells, mana core in brain-band. Weapon: focus.
-- White Mage: thin armor (white robe), cane, mana core in cane. Weapon: cane. (Not Lysette's job; no current holder.)
+- White Mage: thin armor (white robe), cane, mana core in cane. Weapon: cane. (Held by Mother Superior Agnete Rosk; kits.md.)
 - Inquisitor (Lysette; Knight class): light Crown Police coat with mana-lock plate under the lapels, two short mana-lock pistols [Rill] and [Tesk], mana core in the pistol grips. Weapon: two pistols, one name each.
 - Scholar: thin armor (green robe), book, mana core in book. Weapon: book.
 - Star Reader: thin armor (indigo robe), cards, mana core in deck. Weapon: cards.
 - Sage: thin armor (cyan robe), nouliths, mana core in floating orbs. Weapon: nouliths.
 
-Eden special: black armor (Umra/Aster), dark lance **[Exa]** that opens two tall black wings to protect him and folds back into a lance (no shield of any kind) + **[Inead]** sword, mana core in the ring at the lance end. Spirit: [Corvine], a black mechanical horse (mount and armor layer; see bible/creatures.md). None of this is seen in public before the reveal plan allows (world-lock section 24b); at the academy he carries an issued gray academy lance.
+Eden special: black armor (Umra/Aster), dark lance **[Exa]** that opens two tall black wings to protect him and folds back into a lance (no shield of any kind) + **[Inead]** sword, mana core in the ring at the lance end. Door gear: [Corvine], a black mechanical horse that is not a spirit (mount and armor layer; see bible/creatures.md). None of this is seen in public before the reveal plan allows (world-lock section 24b); at the academy he carries an issued gray academy lance.
 
 **Scale note.** All weapon lengths and armor weights scale to Elysmar's 3x size; humans are same size, gear is heavier/longer accordingly.
 
@@ -63,7 +63,7 @@ This file is the ONE power file: rules for everyone (sections 1-14, 16-19), Eden
 10. The planet is conscious: Aiwa, mother of all beings including the Ten Gods. The registry is her. This is a big secret, revealed much later.
 11. Every power gets a first-use description (look, use, effect, limit). Signature attacks are written **[Name]** when they happen (max 1-2 per chapter). The peak awakening is UNBIND: rare, not a rank, spoken with a chant and an Awakening name (not the middle name; see section 14).
 12. 'Door' and 'Gate' are only names. Eden's real powers: (a) command of shadow knights through his opened Pillars (the Sleeping Legions behind them are the Void Emperor's power), (b) calling relics from the Sepiroth Vault that he has met and that accept him (the Dragon's power). Both have limits and costs (section 15k).
-13. Armor is made against the Invaders (the Hush) so the wearer avoids their side effects: poison blood, silence, memory fog, cold. Armor applies at once, Garo-style. Tolls/costs follow Raiment rules (section 16); Tenet/Unbind have no fixed limits (owner 2026-12-13).
+13. Armor is made against the Invaders (the Hush) so the wearer avoids their side effects: poison blood, silence, memory fog, cold. Armor applies at once, Garo-style. Tolls/costs follow Raiment rules (section 16); Tenets and Unbind have no fixed numeric limit; each has its own price and failure mode (owner 2026-12-13).
 #### Ringkasan untuk Odin
 1. Ada empat lapis, selalu urutannya sama: MANA -> AURA -> TENET -> CLASS/JOB.
 2. MANA = bahan bakar. Disimpan di "inti" di belakang tulang dada. Mana orb hanya mengukur besar tangki, bukan kekuatan, bukan peringkat.
@@ -222,9 +222,9 @@ Who wins is never settled by this list. A small tank used well is better than a 
 | Rowan | Knight: Vanguard | same; a hidden line wakes in arc 12 (reveal plan) |
 | Felix | Ranger: Marksman, Tracker | same |
 | Valerius | Knight: Duelist, Commander | same |
-| Seraphine | Duelist: Fencer, Trickster | same |
+| Seraphine | Duelist: Red Blade, Trickster | same |
 | Clara | Mender: Field Healer | same; a hidden line wakes in arc 12 (reveal plan) |
-| Okoru | Knight: Grappler, Instructor | same |
+| Okoru | Knight: Iron Fist, Instructor | same |
 | Vesk (X) | none (not born of Elysmar) | Eden reads him as Scout, Infiltrator |
 | Gorrath (IX) | none | Warden, Bulwark |
 | Mirelle (VIII) | none | Duelist, Silent Blade |
@@ -328,7 +328,7 @@ The plain word for the state is **Awakening**. This is our own name for the "dom
 - **Masters (owner order 2026-12-14):** the king, the Duke, Ysolde, Okoru and Hildegard hold their second awakening from the start. Their Unbind is shown on the page at the arc trigger in kits.md (a showcase, not an unlock). Other masters have none.
 Arc 1 gives Omens and Flickers to the whole circle; Full Awakenings follow their planned arcs and triggers (kits.md). A Flicker never heals death, never undo the past, and never replaces the later Full Awakening.
 
-Owner order 2026-12-01, revised 2026-12-13: ONLY the main people have an Unbind. Each first use is placed by arc and by the conviction that triggers it; the old chapter window 201-350 is retired. The one table is in bible/kits.md, section "Unbind and the Pillars". The older per-person table that stood here (with non-main names) is withdrawn; its non-main entries (Halberg, Belozerov, Ilsabet Rorke, Kell, Dragomira and the others) have NO Unbind in the story.
+Owner order 2026-12-01, revised 2026-12-13: ONLY the main people and the five masters in the ladder above have an Unbind. Each first use is placed by arc and by the conviction that triggers it; the old chapter window 201-350 is retired. The one table is in bible/kits.md, section "Unbind and the Pillars". The older per-person table that stood here (with non-main names) is withdrawn; its non-main entries (Halberg, Belozerov, Ilsabet Rorke, Kell, Dragomira and the others) have NO Unbind in the story.
 The Tailor, Nihl, the Pillars, Kell and Dragomira have no Unbind (Dragomira's god power is a Throne, not an Unbind).
 
 #### 15. Eden's two real powers (owner order 2026-11-25: "Door" and "Gate" are only NAMES)
@@ -429,7 +429,7 @@ The Emperor's last echo: a tall man with his face always turned away, at a board
 - Umra (the Thirteenth's armor) is drawn from his own shadow: no Tolls, costs Chill. Its frame is Void plate; its gold seams are a lattice Liora Keepforged into that frame the night she sealed him, so the Void armor would protect a living boy (owner order 2026-12-13: Liora made or reworked Umra). At his Unbind, Evrin, Umra becomes **[Duskwreath]** and opens **[Halcyon Net]**: the lattice reads where blows come from, spreads part of their force across the plates and his shadow, and can throw a short guard line over one or two allies he can see or who stand in his shadow. Limits: it does not heal, does not stop the Pale, overloads under many heavy blows from many sides, and deep use deepens the Chill.
 - Raiments toll; the seventh Toll Keeps a wearer forever. Eden cannot be Kept (Void); at his seventh the Emperor's essence surfaces instead.
 - Eden's own armor is Aster, Liora's masterwork, sealed black until the seal's first crack (arc 6); it evolves in stages and spends her keepsakes (bible/equipment.md, bible/characters.md).
-SECOND AWAKENING (owner decision 2026-12-14, option A): Evrin in arc 11 is kept (Umra gains the lattice and becomes [Duskwreath]). In the second awakening (arc 14-15), Aster and the Mantle fuse into one new armor (name PROPOSED: Aster Keeper). Liora made both pieces, so the fusion closes the mother thread's armor.
+FULL AWAKENING (owner decision 2026-12-14, option A): Evrin in arc 11 is kept (Umra gains the lattice and becomes [Duskwreath]). In arcs 14-15, Aster and the Mantle fuse into one new armor (name PROPOSED: Aster Keeper); this is a Raiment change, not an awakening. Liora made both pieces, so the fusion closes the mother thread's armor.
 PUBLIC ARMOR (owner: a generic name is fine): Ward-Plate V, an academy-issued order plate with built-in wards, no Tolls, stored in Eden's student locker card (systems.md Vault Cards). Not black and not gold.
 
 #### 16. Armor: made to fight the Invaders (owner order 2026-11-25; Garo-style armor scenes)
@@ -451,7 +451,7 @@ PUBLIC ARMOR (owner: a generic name is fine): Ward-Plate V, an academy-issued or
 | Class/role | Armor name/pattern | Wear/use | Note |
 |---|---|---|---|
 | Knight (line) | **[Wardmarch Plate]** | one-beat seal-lock over body; normal duty wear | standard kingdom knight plate |
-| Ranger/Scout | **[Traceveil Coat]** | one-beat light seal; short burst field wear | light Zerphinia weave |
+| Ranger/Scout | **[Greenwild Hood]** | one-beat light seal; short burst field wear | light Zerphinia weave |
 | Mender/Healer | **[Whitebloom Vestment]** | one-beat clasp; worn during triage | cleanable ward lining |
 | Duelist | **[Oathlace]** | one-beat lock; burst wear in duels | slim mobility plate |
 | Warden/Shield | **[Bulwark Mantle]** | one-beat lock; held while guarding | heavy front plate |
@@ -462,7 +462,7 @@ PUBLIC ARMOR (owner: a generic name is fine): Ward-Plate V, an academy-issued or
 Named personal/relic armors (examples): Eden **[Umra]** / **[Aster]**, Nihl **[Nihra]**, other relic Raiment names per equipment/kits. Inherited family armor must also carry a name and Zerphinia make.
 **Armor-up (owner order 2026-11-29: instant, Garo-style; applies to every Raiment and to Eden's armor).** 1. The call: the name of the armor, spoken or thought. 2. The sign: one flash of its color and one hard sound; the shadow at his feet deepens for one beat. 3. The armor covers the whole body in that same beat. No plate-by-plate sequence, no order of closing. 4. The pattern shows at once: base color, one gold or other accent pattern, one light or texture (bible/equipment.md). 5. The clock: Raiments (Aster, Rhael) use Tolls (calm: one toll in ten minutes; hard fight: one a minute; the seventh Keeps the wearer). Door gear (Umra) costs only Chill. 6. The cost lands afterwards.
 - Armor-up is a bold label moment: **[Armor name]** at the moment it covers the body (1-2 per chapter at most, with the other labelled attacks).
-- Eden's own armor: Umra (soldier plate drawn from his shadow, silent, costs the Chill) and Aster (his mother's work) are his anti-invader plate; Inead and Exa are his weapons; the army fights beside him.
+- Eden's own armor: Umra (Void plate drawn from his shadow, silent, costs the Chill) and Aster (his mother's work) are his anti-invader plate; Inead and Exa are his weapons; the army fights beside him.
 - Ward-plate is the common tier (every knight): its seals wear out; each fight against invaders spends seal-charge; an armorer re-seals it. Plot use: an unsealed glove, a cracked seam, a stolen helm filter are the small disasters that make invaders frightening.
 
 
@@ -477,7 +477,7 @@ Standing ladder (informational, never named as a rank on the page):
 - Order master and legends: section 6.
 
 Year 5 top ten (the Ten) = line-knight standard already; the top five are at the senior-knight standard in one respect each:
-| Person | tones | Standing | Real combat history before ch 1 |
+| Person | tones | Standing | Real combat history before arc 1 |
 |---|---|---|---|
 | Valerius (1) | 5 | senior standard: Verdict holds a wall that stops a charge; aura 35 min | three Summer Postings; led a squad in the last one; killed 20+ Husks from rear lines and sorties; has never held a front battlement inside a Choir's silence |
 | Rowan (2) | 5 | senior standard in output: Dawnbreak burns Husks in a ring; aura 25 min, reckless | frontier-fort boy: lived a garrison childhood, stood a gate at 15 beside soldiers; three Summer Postings |
@@ -569,7 +569,7 @@ Before the Arc 1 reader reveal, the moves 1-6 appear only as the hooded stranger
 ##### Commander set pieces (he commands and fights at once; placed by arc, outline/series.md)
 - First mass waking (arc 9): a raw, costly command of ten thousand; he learns how hard command is.
 - The Void Host seen in public (arc 10).
-- Against Nihl's half while duelling Nihl (arc 9-12 rivalry).
+- A duel with Nihl, Eden's mirror (arcs 9-12 rivalry).
 - The Wing Wall: a charge breaks on [Exa]'s wings, no blow returned (a war arc).
 - The Lake Charge: [Tilt Charge] at the head of two thousand lancers; no man killed (a war arc).
 - The Long Day and [Vault Rain] (arc 14, section 15n).
@@ -597,15 +597,15 @@ Reference: Garo's Makai armor. Makai armor is kept in another realm, called by a
 |---|---|---|---|---|---|---|
 | **The Void** (behind Vacuss Door, reached from Eden's shadow) | Door gear: [Exa] (lance and wings), [Umra] (black armor, gold seams). The Void Knights' armor and the Sleeping Legions. | Eden speaks the piece's name in his shadow. A dark shape rises from a shadow big enough to hold it, and sinks back when released. | a dark rise out of the floor, a short hum, the gold seams flash once | no clock; Door gear lasts as long as he wishes | Chill only | Eden (his Door) only |
 | **The Vault** (Sepiroth's Gate) | Holy relics and Raiments: [Inead] (a will of gold light), [Thessa], [Aster], [Rhael], and every relic from the Night the Relics Vanished | Eden calls the relic by the NAME he learned in the dream Vault (bible/systems.md section 15). The Dragon opens the Gate. A borrower taps the ring three times and answers with their OWN middle name, spoken low, to the relic alone; nothing wakes. | Inead opens as a line of gold light beside his hand. Aster covers his body in one beat, with a silver line at each joint. | Raiments (Aster, Rhael): Tolls; the seventh keeps the wearer. Relics (Thessa for a borrower): mana drains each second while held; Inead costs Eden nothing. | Tolls plus the relic's will; a relic can refuse | Eden by the Gate; a borrower by the ring taps and own middle name |
-| **Stillwater** (new; where great-spirit beasts rest between calls) | Spirit beasts (Corvine is Door gear, not listed here): [Vesper], [Helio], [Murk], [Gallow], [Rusk], [Nocte], [Brann], [Grisk], [Eilen], [Sensu], [Thalin] | A bonded knight speaks the bond word or touches the bond mark. A rift of light or shadow opens in a circle, and the beast comes through. | a circle of light or dark, one hum, the beast steps out and the rift closes | the beast stays while the bond holds mana; it goes back when the knight stops the call | the bond's mana (the memory the knight gave was paid ONCE, at bonding) | only bonded knights |
+| **Stillwater** (new; where great-spirit beasts rest between calls) | Spirit beasts (Corvine is Door gear, not listed here): [Vesper], [Helio], [Murk], [Gallow], [Rusk], [Nocte], [Brann], [Grisk], [Eilen], [Sensu], [Thalin], [Thistlehare] | A bonded knight speaks the bond word or touches the bond mark. A rift of light or shadow opens in a circle, and the beast comes through. | a circle of light or dark, one hum, the beast steps out and the rift closes | the beast stays while the bond holds mana; it goes back when the knight stops the call | the bond's mana (the memory the knight gave was paid ONCE, at bonding) | only bonded knights |
 | **Tenet storage** (no realm) | The user's own Tenet holds the gear: Clara's staff in stone, Valerius's [Kest] in the line he draws, Seraphine's [Liss] in the Mischief swap | Normal use of the Tenet (its own one limit applies) | the staff sinks into the floor; the sword goes into the line; the gun goes into the hatbox | the Tenet's limit | the Tenet's limit | the user only |
 | **Physical** (no realm) | Lysette's [Rill] in holsters inside her coat; Rowan's broad shield [Sunward] in a sleeve on his back and the long spear [Oris] in hand or on the same harness; Ysolde's card case; Okoru's iron gauntlet; the Duke's hook; Hildegard's cabinet; Ishani's stone; Theodric's scabbard | Ordinary hands and places | a holster click, a hook, a drawer | none | none | anyone |
 
 #### The carry-call (Stillwater)
-A bonded knight may also send a small item through Stillwater without calling the beast. A touch opens a small rift, and only the carried item comes up; the beast stays where it rests. Felix's [Nera] is drawn this way: he puts two fingers on the floor, and the rifle comes up from his panther's shadow. The panther does not appear.
+A bonded knight may also send a small item through Stillwater without calling the beast. A touch opens a small rift, and only the carried item comes up; the beast stays where it rests. No story example is set yet. (Felix's [Nera] is not a carry-call: it comes from his Vault Card locker, owner audit 2026-12-14; see equipment.md.)
 
 #### Rules that every call follows
-1. **Fit.** A piece fits only its owner. Door gear fits Eden only. A Vault piece takes a borrower only when the borrower taps the ring three times and speaks their own middle name, low, to the piece alone. Nothing wakes, and no bells ring. That is the loan. An Unbind is different: a vow spoken aloud to the world (bible/systems.md, LOAN vs UNBIND).
+1. **Fit.** A piece fits only its owner. Door gear fits Eden only. A Vault piece takes a borrower only when the borrower taps the ring three times and speaks their own middle name, low, to the piece alone. Nothing wakes, and no bells ring. That is the loan. An Unbind is different: a vow spoken aloud to the world (section 14 above).
 2. **Armor applies at once** (bible/equipment.md). The call is one flash and one hard sound; the body is covered in that beat.
 3. **Return.** The piece goes back the same way it came: into the shadow, into the Vault, into Stillwater, or into the Tenet. Physical gear is put down by hand.
 4. **Clocks.** Raiments use Tolls; the seventh keeps the wearer. Relics drain a borrower's mana each second while held; Eden's own use costs nothing. Door gear costs only Chill. Spirits cost the bond's mana. There is no other clock.
@@ -649,7 +649,7 @@ Mana is the planet's fuel. It rises from the deep core through **veins** of rock
 | Street lamps, bulbs | Mana lamps are the ordinary light (the old fuels are gone) | n/a |
 | Cars, buses, trucks | Mana-engine cars, buses and trucks; a full charge lasts a day's drive | n/a |
 | Trains, trams, lifts | Trains on veinline; trams on spurs; elevators in concrete buildings | n/a |
-| Heavy mana-aircraft | Few, mana-fuelled, long-range transport/recon (military/civil pilots; Air Cavalry also uses flight-spirit knights) | Mana turbulence/mana disaster makes aircraft under 30 tons unsafe; heavy craft need airfields, manifests, stable mana weather, and route clearance. | No jets and no fighter-combat aircraft yet; the sky belongs to flight-spirit cavalry and slow heavy mana craft |
+| Heavy mana-aircraft | Few, mana-fuelled, long-range transport/recon (military/civil pilots; Air Cavalry also uses flight-spirit knights) | Mana turbulence/mana disaster makes aircraft under 30 tons unsafe; heavy craft need airfields, manifests, stable mana weather, and route clearance. No jets and no fighter-combat aircraft yet; the sky belongs to flight-spirit cavalry and slow heavy mana craft |
 | Rockets, satellites | None | Propellant is powder-like and mana fouls it; no one has a clean fuel. Radio runs on bellwire relays and towers instead of satellites |
 | Telephone and exchange | Telephone exchange and handset; calls run on bellwire | n/a |
 | Telegraph, pager, mail | **Bellwire** is the long wire that carries alarms and news; ordinary post by truck and train | n/a |
@@ -673,7 +673,7 @@ Mana is the planet's fuel. It rises from the deep core through **veins** of rock
 | Old thing | Why it is still used in PR 112 |
 |---|---|
 | Swords, shields, lances, axes | Aura turns a fast light slug but not a slow heavy blade; a knight's blade works where a rifle does not (systems.md aura rules). Knights carry mana-lock rifles AND blades |
-| Crossbows (Aurelis crossbow-mage legions) | A bolt is slow and heavy and passes aura, and needs no powder, so it works inside a mana field; a mage charges the bolt |
+| Crossbows (Qianlu crossbow-mage legions) | A bolt is slow and heavy and passes aura, and needs no powder, so it works inside a mana field; a mage charges the bolt |
 | Horses, mules, riding peoples (Mansakar, Tawanqar riders) | Where no veinline runs (highlands, steppe) a charge costs more than fodder, and mountain goat tracks stop trucks. Horses are never the army's transport on roads with veinline |
 | Flight-spirit couriers for the king's writs (Air Cavalry) | A writ is a sealed paper that must not be copied; bellwire can be read at every relay and is cut by a Choir. A flight-spirit courier crosses rough ground/Pale edges where no vein road runs, faster than ground convoy and carries the sealed pouch in a knight's hand. | Flight spirits are few and cannot cross a Hush-storm or land in a Choir field; a car can be sent on every road |
 | Siege engines at the Wall | Mana-engine siege tractors and ram-trucks (wheeled, heavy, slow) are the Ashen Crowns' answer to ward walls; the Wall's wards are built to stop them |
@@ -771,23 +771,23 @@ A **Vault Card** is a storage key. It opens a personal or unit storage box in a 
   - **Land:** Pale Dead Zone (mana-silent), Vein Quake, Sinkwell, Ash/Gray Drift.
 - Scene rule: every unusual magic/tech outcome states source (core/stone/vein/device), limit (range/time/cost), and local condition (weather/ward/Pale/sea shear/turbulence).
 
-### Reader primer: what the reader must learn before chapter 10 (owner order 2026-12-14)
-Owner order 2026-12-14: the battle system and mana must be explained to the reader before chapter 10, so the reader understands Elysmar. This file is the plan. The rules themselves live in bible/systems.md; the chapters teach them on the page, in plain English, one rule at a time. The rule for every teaching scene: one new word, one body sign, one limit, one consequence. No info-dump paragraphs; a teacher, a drill, a fight or a shop does the explaining.
+### Reader primer: what the reader must learn before the first full battle (owner order 2026-12-14)
+Owner order 2026-12-14: the battle system and mana must be explained to the reader before the first full battle of arc 1, so the reader understands Elysmar. This file is the plan. The rules themselves live in bible/systems.md; the chapters teach them on the page, in plain English, one rule at a time. The rule for every teaching scene: one new word, one body sign, one limit, one consequence. No info-dump paragraphs; a teacher, a drill, a fight or a shop does the explaining.
 
-#### What the reader must know by the end of chapter 9 (the primer)
+#### What the reader must know by the end of the primer (the arc 1 card sets where)
 1. **Mana** is the planet's energy. Everyone has a tank (the mana orb measures it at 14). Active magic uses it; most people use mana devices (lamps, stoves, rail) without ever casting. Trained people (knights, Mender, Hallowcrest students) can use it in a fight.
 2. **Aura** is the body field: a faint light or pressure around a trained fighter. A blow must first beat the target's aura; armor and wards are aura too. Aura shows on the page as a sign (a hum, a cold pressure, a gold line).
 3. **Armor** covers the whole body at once (Garo-style). It protects against the Hush's poison, silence and memory fog. A Raiment worn by another person has Tolls (a time limit); Umra has no Tolls but costs Chill.
-4. **Veils and Hushborn** (the enemy): a Veil wears a stolen face; it cannot say a true middle name; it is gray dust when killed. The public does not know Veils exist (Form 13-B). The reader must see one Veil fight by ch 6 and understand its tells (late smile, late shadow, flat voice).
-5. **Tenet** is one unique power per person, born from a deep belief. It is not a level. It has a Law (one rule it never breaks) and its own price. The reader meets the first Tenet on the page by ch 5 (Lysette's Witness, shown as a fact in a scene, with its cost: a headache).
+4. **Veils and Hushborn** (the enemy): a Veil wears a stolen face; it cannot say a true middle name; it is gray dust when killed. The public does not know Veils exist (Form 13-B). The reader must see one Veil fight in the arc 1 card, early, and understand its tells (late smile, late shadow, flat voice).
+5. **Tenet** is one unique power per person, born from a deep belief. It is not a level. It has a Law (one rule it never breaks) and its own price. The reader meets the first Tenet on the page in the arc 1 card's early scenes (Lysette's Witness, shown as a fact in a scene, with its cost: a headache).
 6. **Class and job**: a registered reading (the mana orb's line) names a class and one to three jobs. Jobs name skills and each skill has a limit. The reader learns this from the Crown Register scene or a school assessment, not from a list.
 7. **Battle distance and clock** (the working battle system, engine/battle.md and systems.md "Rules"): guns and bolts rule from about fifty steps; spells from about thirty; blades and Tenets mostly inside ten. Each action spends mana. A fight has a clock (a lamp, a bridge, a drain) and a cost. A Tenet bends the fight's rules once, inside its Law.
 8. **The first-use rule**: the first time a power appears, the scene gives its look, how the body uses it, what it does, and its limit (2-4 plain sentences). The reader never has to guess a power.
-9. **Eden's gear and the Thirteenth**: black plate with gold seams; the reader sees armor come on fast (chapter 1) and understands that it is armor, not magic, to the people in the alley.
-10. **Mana does not make a bomb**: a big unshaped charge does not make a bigger blast (systems.md "Why there is no mana bomb"). The reader learns this only when the Ball plan (a shaft under the hall) is explained, by a scholar or a Crown engineer, around chapter 8-9.
+9. **Eden's gear and the Thirteenth**: black plate with gold seams; the reader sees armor come on fast (opening scene) and understands that it is armor, not magic, to the people in the alley.
+10. **Mana does not make a bomb**: a big unshaped charge does not make a bigger blast (systems.md "Why there is no mana bomb"). The reader learns this only when the Ball plan (a shaft under the hall) is explained, by a scholar or a Crown engineer, in arc 1 before the Ball plan is used.
 
-#### The schedule (which chapter teaches what)
-| Ch | Teaches | How (on the page) |
+#### The schedule (the order in which the primer is taught; the arc 1 card places each step in a chapter)
+| Step | Teaches | How (on the page) |
 |---|---|---|
 | 1 | Mana lamps, aura sign, armor coming on, Veil tells, the first fight | the alley: the lamp, the armor, the lance, the Veil's late smile; no names of rules yet |
 | 2 | School life and the mana orb reading (a student's CLASS and job) | the Spell Grammar class; the orb queue at assessment |
@@ -810,7 +810,7 @@ Owner order 2026-12-14: the battle system and mana must be explained to the read
 Status (2026-12-14): the plan is set. The chapters 1-22 that used to carry these rules are archived (output/archive/superseded-2026-12-14-ch1-22). Every chapter of arc 1 is re-carded before writing; each card must name the primer item it teaches.
 
 #### Eden's dual armor: ECLIPSE SOVEREIGN (owner order 2026-12-14; PROPOSED name, owner to confirm)
-When Eden needs the full power, Sepiroth and Melsche make peace for his sake: [Solacryn] (Sepiroth's gilt dragon) and [Umbraxis] (Melsche's dragon mode) fold together around him as one armor, the [Eclipse Sovereign]. Each keeps its own look; the Sovereign shows both on its plate: gilt and void-black, the lid and the sun. Size: a full wing span of about twelve metres at the Enthroned stage, a man-sized armor below it. Limits: it costs the Chill and the Throne Toll for both gods at once; no practical mana weapon comes out of it (Vein Recoil). Eden's third awakening (arc 16) is the first use.
+When Eden needs the full power, Sepiroth and Melsche make peace for his sake: [Solacryn] (Sepiroth's gilt dragon) and [Umbraxis] (Melsche's dragon mode) fold together around him as one armor, the [Eclipse Sovereign]. Each keeps its own look; the Sovereign shows both on its plate: gilt and void-black, the lid and the sun. Size: a full wing span of about twelve metres at the Enthroned stage, a man-sized armor below it. Limits: it costs the Chill and the Throne Toll for both gods at once; no practical mana weapon comes out of it (Vein Recoil). Eden's third awakening (arc 16) is its first use; the Aster Keeper fusion (arcs 14-15) is a Raiment change, not an awakening.
 
 #### Sepiroth's lessons: Inead beyond Gold Bolt (owner order 2026-12-14)
 Sepiroth teaches Eden in the dream Vault, one lesson per floor he is allowed to walk. Inead is a relic that answers to light, and lightning is the light it throws hardest. Gold Bolt is only the first of its lightning:

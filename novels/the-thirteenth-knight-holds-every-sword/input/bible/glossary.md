@@ -23,12 +23,12 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Admiral
 - Brenner | arc 2 | upper-year challenger (appearance.md 26)
 - Bren | arc 2 | a teacher who wears a tall gray hat in the comic beat
-- Dorn | chapters 31-45 | Sergeant Dorn, heavy gray-bearded wall sergeant, twenty years on the wall
+- Dorn | arc 1 card | Sergeant Dorn, heavy gray-bearded wall sergeant, twenty years on the wall
 - Halvek | arc 2 | match judge (pair with Mern), gray wig, black coat
 - Marta | arc 1 | cooking club president
 - Mern | arc 2 | match judge (pair with Halvek), gray wig, black coat
 - Pellan | arc 2 | Year Six spear student (appearance.md 27)
-- Voss | chapters 6-8 | Master Voss, a teacher officially dead a year; his signature turns up fresh (not Greta Vos)
+- Voss | arc 1 card | Master Voss, a teacher officially dead a year; his signature turns up fresh (not Greta Vos)
 - Aethra
 - Agnete
 - Agnete Rosk
@@ -237,7 +237,6 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Gardeners
 - Gardeners' Gate
 - Garr
-- Gatewing
 - Gerulf
 - Gerulf Aurenmark
 - Gideon
@@ -250,7 +249,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Glassmonger's Lens
 - Gorrath
 - Grady
-- Grady Owen Marsh
+- Grady Owen Corrow
 - Grask
 - Grauvale
 - Gravemother
@@ -264,7 +263,6 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Gray Shepherd
 - Grayborn Carapace
 - Grimwald
-- Gryle
 - Halberg
 - Hald
 - Halla
@@ -645,7 +643,6 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Thirteenth Vigil (1 Eden + 12 Pillars; Eden is reincarnation of Emperor Melsche, leader)
 - Thornmere
 - Rangers
-- Thousand Mouths
 - Thousandfold Knight
 - Thrennos
 - Shadow Swallow
@@ -721,6 +718,16 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Wallbreakers
 - War Minister
 - Ward-plate
+- Thistlehare
+- Greenwild Hood
+- Mirrorbloom Robe
+- Scarlet Mimic
+- Aster Keeper
+- Sorrow-of-Tides
+- Hollow Edge
+- Kagehira Lamellar
+- Runeshield Plate
+- Ward-Tag Coat
 - Warden
 - Warden of the Deep Ranks
 - Wayfinder's Thread
@@ -784,12 +791,12 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 
 - Dace — sergeant of the Southern Wall garrison, short and broad, flat voice (arc 1).
 - Hobb — old soldier on the Southern Wall, bad knee, tin cup (arc 1).
-- Corby — a lower-city thug who survives the Tallow Row Veil (arc 1 ch 1); later a witness.
+- Corby — a lower-city thug who survives the Tallow Row Veil (arc 1); later a witness.
 - Nessa Brannick - night operator at the Solmarch telephone exchange; a Veil steals her identity and she dies (B1); the Veil using her identity is destroyed; her staff card is evidence (arc 1).
-- Pella Dunmore - a Year 4 girl called out by a Veil (arc 1 ch 3); her identity is stolen and she dies (B1); the Veil wearing her identity is destroyed in ch 8.
-- Arlo Fenn — junior switchboard boy at the exchange (arc 1 ch 6).
-- Bram — contract groundskeeper at the Wall camp, called Old Bram; a Veil (arc 1 ch 31-40).
-- Tolan Cask — an Ember of the Ashen cell in the lower city (arc 1 ch 22).
+- Pella Dunmore - a Year 4 girl called out by a Veil (arc 1); her identity is stolen and she dies (B1); the Veil wearing her identity is destroyed early in arc 1.
+- Arlo Fenn — junior switchboard boy at the exchange (arc 1).
+- Bram — contract groundskeeper at the Wall camp, called Old Bram; a Veil (arc 1).
+- Tolan Cask — an Ember of the Ashen cell in the lower city (arc 1).
 - Veyr Krov — Marshal of Volkhovar, World Warden Index #8 (owner order 2026-12-13); Master of the Iron Bell (PROPOSED).
 - Sanctuary Wardens — Aurelis's small armed wardens (owner order 2026-12-13; replaces the retired name Sunward Guard).
 - Eight Banners — Volkhovar's eight imperial knight orders (ADOPTED; the eight names are PROPOSED, bible/groups.md).
@@ -812,8 +819,8 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 
 ### Round 7 names (owner order 2026-12-14; roots and meanings)
 - Ulmereth = the Origin Hushborn that followed Aiwa; "Ul" the old grave-sound, "mereth" the mire. The Hush is its substance.
-- Vennaq = the Hierarch (seat II) who killed Liora at the Saltmill bridge (PR 104). Vennaq is unrecorded until the Duke names it (arc 11).
-- Ivrann = Choir-Commander (seat V). Harrak retired (Desmond Harrow). 
+- Vennaq = the Hierarch (seat II) who killed Liora at the Saltmill bridge (PR 104). Eden learns the name in arc 11.
+- Ivrann = Choir-Commander (seat V).
 - Solacryn = Sepiroth's gilt dragon: "sol" sun, "acryn" keeper.
 - Umbraxis = Melsche's dragon mode: "umbr" shadow, "axis" pivot; the lid that turns shadow.
 - Eclipse Sovereign = Eden's dual armor: Solacryn and Umbraxis reconciled for Eden's sake; the eclipse is the sun and the lid together.
@@ -823,6 +830,8 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Stillcut is retired; Hiraga Ren's Tenet is Quietsteel (a cut that makes no sound).
 - Gravewatch = Irina Tovar's Tenet (she feels Pale and dead ground).
 - Kiyosuru (Ren's spirit PROPOSED), Winter Wall (Sigrun's Tenet), Watch in Ruin (Irina's first moniker).
+- Hollow Edge = Ren's long straight blade (kits.md; the Tenet Quietsteel is separate).
+- Armor names for the newcomers: Kagehira Lamellar (Ren), Runeshield Plate (Sigrun), Ward-Tag Coat (Irina).
 - Newcomers: Hiraga Ren (Akizane, male), Sigrun Vold (Skarnheim, female), Irina Tovar (Okarune, female).
 
 ## Terms
@@ -881,7 +890,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 - [Shadow Reach] = Exa's point goes into one shadow and comes out of any other.
 - [Tilt Charge] = Exa grown to a jousting lance on Corvine (Door-gear mount), couched under Eden's arm.
 - [Vault Rain] = Eden opens the Vault and every weapon of its open floors flies at the Hushborn; none touches a human (arcs 12-14).
-- [Shadow Keep] = Eden lets five weapons rest in his friends' shadows after the Long Day; secret (arcs 12-14, used 788).
+- [Shadow Keep] = Eden lets five weapons rest in his friends' shadows after the Long Day; secret (arcs 12-14).
 - [Rootspear] = Lysette's kept relic: a pale ash spear that roots and holds ground.
 - [Bronze Palm] = Clara's kept relic: a bronze glove that heals at once and reaches one pace past her hand.
 - [Plumb Line] = Valerius's kept relic: a plumb weight whose line no Hushborn can cross.
@@ -935,7 +944,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 - Form 13-B = a form for reporting a Veil or a strange thing.
 - Chill = the cold that comes after wearing Umra.
 - Keepsakes = the memories stored in Liora's armor.
-- Unbind = a person's power waking fully; never spoken of before its chapter.
+- Unbind = a person's power waking fully; never spoken of before its arc.
 
 #### Plain-word glossary (owner order 2026-11-28)
 
@@ -961,7 +970,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 | Flicker | one heartbeat where a Tenet's limit slips; no name spoken, no full bells |
 | gray eye | a Veil's eyes go gray for one breath in clean light; ordinary sun and fire do not |
 | clean light | a mana-lamp at full white, a ward-lamp's white light, or Inead's gold light |
-| Hierarch | a general-class Hushborn with a human-level mind and one theme; seven known |
+| Hierarch | a general-class Hushborn with a human-level mind and one theme; twelve seats (seats I-XII) |
 | Tharn | Hierarch behind the Mawgate nest; felt in arc 1, blocked in arc 1 |
 | the Void | the Emperor's boundary behind Vacuss Door, reached from Eden's shadow; holds Door gear and the Void Knights (bible/systems.md) |
 | the Vault | Sepiroth's Gate vault of holy weapons and Raiments; called by the Gate (bible/systems.md) |
@@ -1042,12 +1051,12 @@ An early scan of the first draft found the same thing called by two names, and s
 - **Lysette Hollen** — full name Lysette Maren Hollen, rank four, Committee vice-chair.
 - **Rowan Tallis** — loud, open, light in his hands.
 - **Clara Belmont** — healer with a staff; the green line is **[Wyl]**.
-- **Felix Ashgrove** — quiet, asks "Eaten today?"; middle name **Perrin**, given to Eden as trust in arc 1 ch 28.
+- **Felix Ashgrove** — quiet, asks "Eaten today?"; middle name **Perrin**, given to Eden as trust in arc 1.
 - **Seraphine Aurenmark** — princess, rank six, swaps places with **[Switcheroo]**.
 - **Valerius Aurenmark** — senior duellist, Squad One.
 - **Halvard Strent** — always give the full name at first use in a chapter; afterwards "Strent".
 - **Ysolde Lisle**, **Tesfane Okoru**, **Gorrath**, **Vesk**, **Mirelle**.
-- Household: **Duke Aldous Argentine**, **Bertram Quell** (butler), **Greta Vos** (cook).
+- Household: **Duke Aldous Argentine**, **Bertram Quell** (butler), **Greta Vos** (head maid).
 
 #### 4. Things that must not be mixed
 
@@ -1089,7 +1098,7 @@ Rule: write one plain sentence of what the reader can see at first use. After th
 | **class / job / gauge** | "The school wrote him down as a knight. Today he worked as a Black Lancer. His chest tightened as the move filled, then went loose when he spent it." | "his class", "his job", "the tight feeling" | not a level or a number; one reading or one gauge line per chapter |
 | **gray eye** (Veil) | "The lamp was turned to full white. For one breath the woman's eyes were flat gray, then they looked normal again." | "the gray eyes" | only in clean light; sun and fire do not do it |
 | **spirit beast** | "The mechanical panther came up out of the shadow, its plates cold and quiet. He gave it a place he remembered; it gave him a path he could hear." | "the panther", "his spirit beast" | called only when needed; a lie or a hurt to an innocent makes it go quiet |
-| **Awakening / [Unbind]** | "A bell rang once, far away. For one breath the rule around him changed." | "his Awakening" | the Full Awakening needs the middle name spoken aloud; Flicker does not |
+| **Awakening / [Unbind]** | "A bell rang once, far away. For one breath the rule around him changed." | "his Awakening" | the Full Awakening needs its chant and its Awakening name spoken aloud (never the middle name); a Flicker does not |
 | **black soldiers** (Eden) | "Three dark figures stood up out of the shadow. A white thread showed where a face should be. They made no sound." | "the dark figures", "the black soldiers" | never kill humans |
 
 Never describe a power only by mood words such as "cold", "shadow", "thick air", "frosted over". Show the object, the movement, and the result. The 2026-11-29 additions (Exa's wings, job gauge, gray-eye tell, Awakening ladder, legion command, enemy layers, capitalization) are explained in bible/systems.md and input/style/techniques.md; gear in `bible/equipment.md`; enemies in `bible/creatures.md`; letters and grammar in `input/style/capitalization.md`.

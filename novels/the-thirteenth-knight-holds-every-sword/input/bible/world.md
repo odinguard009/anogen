@@ -17,7 +17,7 @@ Kind: FACT | Owns: places, societies, institutions, daily life | Not here: speci
 
 **Mana.** The planet's life-current in rock veins and wells. People hold it in a core; capacity in mana orb tones (1-7). Each person has one Tenet (ability): a theme from their deepest conviction, deepening in Tiers (Spark, Shape, Keen, Reach, Lord) only when that conviction is tested. Overdraw: mana-wither. The Rejection: Elysmar's mana slowly unmakes beings not born of it.
 
-**Great Spirit.** The deep mana veins hold a great spirit (public view; the link to the planet's mind is secret until arc 15). It wants to help fight the invasion. It divided into mechanical beast-spirits, which bond with chosen knights (not all can bond). Bond gives sense, aid, and a small skill; the beast is called only when needed (bible/creatures.md). Eden's spirit is a black mechanical horse wearing black armor matching his (Garo-style).
+**Great Spirit.** The deep mana veins hold a great spirit (public view; the link to the planet's mind is secret until arc 15). It wants to help fight the invasion. It divided into mechanical beast-spirits, which bond with chosen knights (not all can bond). Bond gives sense, aid, and a small skill; the beast is called only when needed (bible/creatures.md). Eden's black mechanical horse [Corvine] is Door gear, not a spirit, and wears black armor matching his (bible/creatures.md).
 
 **Names.** Verandel: given, hidden middle (soul-bound, used in oaths and relic loans), house. Public form: given + house. Telling your middle name is deep trust. A Veil cannot speak its victim's middle name.
 
@@ -37,7 +37,7 @@ Kind: FACT | Owns: places, societies, institutions, daily life | Not here: speci
 
 **Public order rule (2026-11-29).** The public knows the Pale, the Wall, the silence and "bad luck". It does not know that invaders wear human faces. Veil and graft reports go into sealed Form 13-B. Panic would empty food lines, start a run on the wells and hand the Ashen Crowns proof of the hidden Void Host. Newspapers write "lawlessness", never "Veil". This is why the Vigil works in one quiet room with no witnesses.
 
-**Grand scale without a tour (2026-11-29; relaxed 2026-12-01: one scale cue per chapter is the FLOOR, a second big image is allowed; see world-lock.md section 6).** Elysmar is huge and the invasion is old, but a chapter shows ONE object and ONE reaction: a supply truck taking a minute to pass one gate, a veinline train crossing a continent in a day, a minister stopping his hand on a map, a silhouette on the horizon. Never a list of wonders, never a guidebook paragraph. At most one grand image per chapter, tied to what the character needs. Arc 1 slots: ch 1 (the lower city), ch 20 (the Ball security map), ch 31 (the Southern Wall), ch 34 (Tharn's silhouette).
+**Grand scale without a tour (2026-11-29; relaxed 2026-12-01: one scale cue per chapter is the FLOOR, a second big image is allowed; see world-lock.md section 6).** Elysmar is huge and the invasion is old, but a chapter shows ONE object and ONE reaction: a supply truck taking a minute to pass one gate, a veinline train crossing a continent in a day, a minister stopping his hand on a map, a silhouette on the horizon. Never a list of wonders, never a guidebook paragraph. At most one grand image per chapter, tied to what the character needs. Arc 1 slots (order only; the arc card places them): the lower city, the Ball security map, the Southern Wall, Tharn's silhouette.
 
 #### Places in detail (owner order 2026-12-01: every scene gets the place, time, light, sound and one concrete object)
 - **The Old Observatory roof (Hallowcrest).** A flat roof five floors above the yard. Grass in November, green where it should be brown. A dwarf apple tree with four brown leaves; four herb beds with wet soil; a broken telescope as long as a boat, its tube cracked and green with rust. Iron rail on three sides; the fourth side is the roof door with a black sign: ROOF CLOSED TO STUDENTS. Morning light comes low over the city; the bell of the yard and the veinline train are the only sounds.
@@ -48,12 +48,12 @@ Kind: FACT | Owns: places, societies, institutions, daily life | Not here: speci
 
 #### Battle system: jobs, mana, gauge, spirits and moves (world-bible summary, owner check 2026-11-29)
 - **Jobs.** Every knight and mage has one registered job with a unique name (Silent Assassin, Dragon Knight, Red Blade, Paladin, and the rest in bible/systems.md). A job sets the armor shape, the weapon and where its mana core sits.
-- **Mana.** Shared power for everyone (bible/systems.md section 18). It is drawn from the planet's veins and held in a core. Most people use mana passively through devices (lamps, stoves, engines, radios, trains, guns, elevators, medical tools). Active spellcraft/knight magic is uncommon and trained; high-capacity combat users are rare. Mana is what loads guns, lights lamps, powers armor and feeds Chill and Tolls.
+- **Mana.** Shared power for everyone (bible/systems.md section 1). It is drawn from the planet's veins and held in a core. Most people use mana passively through devices (lamps, stoves, engines, radios, trains, guns, elevators, medical tools). Active spellcraft/knight magic is uncommon and trained; high-capacity combat users are rare. Mana is what loads guns, lights lamps, powers armor and feeds Chill and Tolls.
 - **Job gauge.** On top of shared mana, each job has its own gauge (bible/systems.md section "Job gauge"). It is not a level, a number or a bar. It builds in a different way for each job (a move, a stance, a shot) and is spent on a ready skill. On the page it is a body feeling only: the chest tightens as the gauge fills and goes loose when it is spent. A chapter never states the gauge as a figure.
 - **Aura.** The will made visible. Aura stops ordinary bullets and blades and is tiring; a fast light shot slides off it, a slow heavy slug gets through (Rill).
 - **Spirit beasts.** Every spirit beast is a mechanical magical mythic beast; humanoid forms are rare and no spirit is a dragon (owner order 2026-12-14). Eden's [Corvine] (Door-gear mount, not a spirit) has a mount form and an armor layer only. A knight calls it only when needed; it may come alone, with the armor, or in a combined form. Its uses are mount, armor layer, or transform (vehicle or weapon). The fight style belongs to the knight. Canon spirits and their modes are in bible/creatures.md.
 - **Awakenings (the peak state).** An Awakening is the rare peak state called Unbind on the page: chant + name invocation, aura visible, Tenet limit breaks with no time cap. No permanent price; grows stronger with training/use (bible/systems.md section 14). Arc 1 shows only Omens and Flickers.
-- **Storage of gear.** Four categories: the Void (Eden's Door), the Vault (Gate), the Stillwater (spirit beasts), and the user's own Tenet or plain physical storage (bible/systems.md). Every user keeps gear their own way (bible/equipment.md): Eden's gear lives in his void shadow; Felix's rifle rides inside his panther's shadow; Seraphine's gun lives in a red hatbox.
+- **Storage of gear.** Four categories: the Void (Eden's Door), the Vault (Gate), the Stillwater (spirit beasts), and the user's own Tenet or plain physical storage (bible/systems.md). Every user keeps gear their own way (bible/equipment.md): Eden's gear lives in his void shadow; Felix's rifle is called from his Vault Card locker; Seraphine's gun lives in a red hatbox.
 
 
 ## Places
@@ -139,7 +139,7 @@ Count note: 13 seats with Crown Wells = items 1-12 plus Mansakar. Tawanqar holds
 #### Key figures (schemes in bible/world.md)
 - God-host deterrents (bible/creatures.md): Volkhovar's Fate-Empress Dragomira (Vehra; Index #1; dies in arc 13), Qianlu's Jade General Han Shuzhen (Kaelthos), Jayavara's Admiral Kirana (Thalos), Saravant's hidden Ishani (Niveth). Verandel's deterrent is the rumored Void Host; its real hosts are secret.
 - Volkhovar: spymaster Count Arkady Belozerov (Frost Hand, runs succession hunts).
-- Aurelis: Luminarch Severus; Inquisitor Sister Theodora. Norhaven: Chancellor Grady Owen Marsh; the Isthmus Company.
+- Aurelis: Luminarch Severus; Inquisitor Sister Theodora. Norhaven: Chancellor Grady Owen Corrow; the Isthmus Company.
 - Ezharan: Shah Kaveh. Qianlu: Minister Shen Ruolan. Akizane: duelist Tsukishiro Kaede.
 - Mansakar: Prince Dawit. Tawanqar: condor-rider captain Wayra. Verandel's merchant cartel: the Lanternhouse Compact (Ambrose Kell).
 
@@ -183,9 +183,9 @@ Owner order: culture and politics of the nations follow the 1980 Earth world as 
 - **Ashen Crowns** (bible/groups.md): terror network of the eleven conquered kingdoms. Regent: Count Lucan Merrow. Sponsored secretly by the Tailor, who sits on its high council in Norhaven.
 - **The Iron Faction**: court nobles nostalgic for the Iron King's conquest. Leader: Archduke Konrad Halberg, the king's cousin, charming, patriotic, ruthless. Want: a war king, the Void Host as a weapon, and Valerius replaced by a pliable heir. Ally of convenience with Merrow (the sealed hall, arc 3). Survives disgraced; returns in arc 7 as the tribunal's star witness.
 - **The Lanternhouse Compact**: cartel of Verandel and Norhaven merchant houses that controls processed mana-stone (lanterns, wards, weapons). Front man: Ambrose Kell, smiling arms dealer who sells unstable mana stones to anyone. Secret financier: Volkhovar (reveal arc 2). Want: monopoly on the Crown Wells' output; war is profitable. Kell secretly hosts Kaurveth's will (reveal arc 13).
-- **Volkhovar Empire**: Empress Dragomira (cold, brilliant, devout to "the Weaver of Fate"); spymaster Count Arkady Belozerov (Frost Hand). Want: Verandel weakened, the Void Host's secret, the relics, and a world ledger of souls. Dragomira hosts Vehra (reveal arc 12); dies refusing Vehra's last order (arc 13; 540).
+- **Volkhovar Empire**: Empress Dragomira (cold, brilliant, devout to "the Weaver of Fate"); spymaster Count Arkady Belozerov (Frost Hand). Want: Verandel weakened, the Void Host's secret, the relics, and a world ledger of souls. Dragomira hosts Vehra (reveal arc 12); dies refusing Vehra's last order (arc 13).
 - **Aurelis See**: Luminarch Severus (vow name), sincere zealot; Inquisitor Sister Theodora, kinder and smarter. Want: relics returned to the faith; the "Void's Son" judged. Becomes Ashkar's crusade (arc 12), then an ally.
-- **Norhaven Confederation**: Chancellor Grady Owen Marsh, populist, wants Assembly leadership; the Isthmus Company (corporate faction) grabs liberated Crown Wells (arc 11).
+- **Norhaven Confederation**: Chancellor Grady Owen Corrow, populist, wants Assembly leadership; the Isthmus Company (corporate faction) grabs liberated Crown Wells (arc 11).
 - **Shahdom of Ezharan**: Shah Kaveh, proud and cornered; withholds Sandneck supply to bargain for well rights (arc 6), then keeps his word at great cost.
 - **Qianlu Dynasty**: patient; Minister Shen Ruolan plays all sides; useful neutral.
 - **Akizane, Jayavara, Mansakar, Tawanqar**: allies with prices (arc 6, 8, 11).
@@ -194,7 +194,7 @@ Owner order: culture and politics of the nations follow the 1980 Earth world as 
 Limited Crown Wells; northern nations gain from southern losses; fear of Verandel's Void Host; Volkhovar's ledger ambition; the Aurelis claim on relics; Lanternhouse profit from war; Veils and later Vehra sabotaging treaties.
 
 #### Enemy type per arc (rebuild v5; detail in outline/arc-N.md)
-The Hushborn are the enemy of every arc; the human face of each arc changes. 1 a Veil network and its Ashen cell. 2 identity fraud and the Lanternhouse claim market. 3 the Assembly, the Regent and the Tailor. 4 a frozen regiment and the Iron Faction's officers. 5 a false order inside Volkhovar. 6 fire and pressure on the Aster branches. 7 small failures of new rules. 8 Veils against witnesses. 9 attacks on roads, wells and voices. 10 seven Hierarchs. 11 the deep Vault's tests. 12 the Wound's history and the god-hosts. 13 Kaurveth's host and Vehra. 14 the Long Siege. 15 Kaurveth at the Door. 16 the danger of a new central power.
+The Hushborn are the enemy of every arc; the human face of each arc changes. 1 a Veil network and its Ashen cell. 2 identity fraud and the Lanternhouse claim market. 3 the Assembly, the Regent and the Tailor. 4 a frozen regiment and the Iron Faction's officers. 5 a false order inside Volkhovar. 6 fire and pressure on the Aster branches. 7 small failures of new rules. 8 Veils against witnesses. 9 attacks on roads, wells and voices. 10 the Ashen Choir front (seat V) and the Stonehollow Maw (seat IX). 11 the deep Vault's tests. 12 the Wound's history and the god-hosts. 13 Kaurveth's host and Vehra. 14 the Long Siege. 15 Kaurveth at the Door. 16 the danger of a new central power.
 
 #### Victory rule (every arc)
 Eden is far stronger than his age but every power has limits (bible/systems.md 15k); the reader should trust he will act well, not that he will win alone. Tension comes from the path and the price: what he must reveal, whom he must shield, which rule he must keep, what it costs (power, memory, trust, standing, injury, bonds, principles). He prepares, plans and strains; no fake last-second rescues. Battle mix per arc: outline/series.md, Rules.
@@ -225,7 +225,7 @@ Eden is far stronger than his age but every power has limits (bible/systems.md 1
 - Year 6 Command: lead younger squads, Assembly honor guard, the Crossing (a night on the Teeth beyond the Wall). Graduation at 19-20 (Eden 20); postings the same month to the front or as squire-knights to an order.
 - Failed years are repeated. The Twentieth Rule: no student may remain enrolled past their 20th year (expelled on their 21st birthday). Dropouts usually go to the Wall as common soldiers.
 - Eden: entered PR 108 at 14; now Year 5 at 18; graduates at the end of Year 6 (26 June PR 114, end of arc 3) at 20. Year 5 = arcs 1-2; Year 6 = arc 3. All dates: bible/timeline.md (it wins).
-- Summer Posting (every student, three weeks each July-August before Years 3, 4 and 5, on the Wall or an escort route) plus Year 4 convoy escorts give each Year 5 real combat history before ch 1: standing and numbers in bible/systems.md section 17. Year 5 students are at or above line-knight standard; the Ten are the best 10 of about 550 in the year.
+- Summer Posting (every student, three weeks each July-August before Years 3, 4 and 5, on the Wall or an escort route) plus Year 4 convoy escorts give each Year 5 real combat history before arc 1: standing and numbers in bible/systems.md section 17. Year 5 students are at or above line-knight standard; the Ten are the best 10 of about 550 in the year.
 
 #### Ranks, exams, life
 - The Ladder: public year ranking from semester exams (theory, arms, field marks) and sanctioned duels. Top ten wear a bronze pin ("the Ten"). Year 5 now: 1 Valerius, 2 Rowan, 3 Clara Belmont, 4 Lysette, 6 Seraphine, 8 Eden (always 7-9, never higher). Felix: 19.
@@ -235,7 +235,7 @@ Eden is far stronger than his age but every power has limits (bible/systems.md 1
 - Dorms: stone towers by year; Eden rooms alone (permit). Curfew at the tenth bell.
 
 #### The rooftop
-The Old Observatory's roof garden: grass, a dwarf apple tree, herb beds, a broken telescope. Lysette tends it at dawn and cries there when she must. Eden sleeps there most days under Ostwald's quiet permit (on paper: "medical exemption"). They had never met before that morning (arc 1 ch 1; owner order 2026-12-13: a first meeting).
+The Old Observatory's roof garden: grass, a dwarf apple tree, herb beds, a broken telescope. Lysette tends it at dawn and cries there when she must. Eden sleeps there most days under Ostwald's quiet permit (on paper: "medical exemption"). They had never met before that morning (arc 1; owner order 2026-12-13: a first meeting).
 
 #### Key staff
 - Tesfane Okoru: Arms and Field instructor, Year 5 Squad supervisor; one-armed Mansakar refugee; Tenet Stitch.
@@ -279,7 +279,7 @@ Rebuild v5 (owner order 2026-12-13): the old list here named regions as if they 
 
 ### Maw geography note
 - **No sea route into the Maw.** The Maw is surrounded by a land mass with a steep drop into the sea (an ice shelf and dead cliffs). No ship can sail in. Entry is by land only (the southern bridge and the march across the dead land).
-- The four names the Veils called in the first week of November PR 112: three students are still out and one Year 4 girl came back to the gate wrong (outline/arc-1.md ch 1-3).
+- The four names the Veils called in the first week of November PR 112: three students are still out and one Year 4 girl came back to the gate wrong (outline/arc-1.md, the opening scenes).
 
 ### Academy lake and boathouse (added 2026-12-08, arc 1 replan)
 - The Hallowcrest academy has a lower lake below the observatory hill, reached by the north path. A boathouse stands on its west shore, with a store for the Lantern Ball's paper lanterns and oars.

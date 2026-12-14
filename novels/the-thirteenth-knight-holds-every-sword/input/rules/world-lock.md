@@ -97,10 +97,10 @@ The old fantasy name (left) is retired. Use the plain name (right). The reader s
 
 ## 7. Chapter titles [owner order 2026-12-01]
 - One to three words. Never start with "The", "A" or "An". Never repeat a title. Pick a word or phrase that names the chapter (an object, a person, a place, a fact). A title must be safe to print (no real person, no real brand).
-- Enforced by `tools/world_check.py` for every chapter (ERROR). The new draft starts at chapter 1; the old chapters 1-250 are archived and not used.
+- Enforced by `tools/world_check.py` for every chapter (ERROR). The new draft starts at the opening; the old archived chapters are not used.
 
 ## 8. Restart [owner orders 2026-12-01 and 2026-12-13]
-- All earlier prose (old chapters 1-250, the 2026-12-07 restart, and ch 1-96 of the reader-first rewrite) is archived under `output/archive/` and is not canon text. The rebuild of 2026-12-13 (section 24) is the base for chapter 1. Writing starts only on the owner's writing order.
+- All earlier prose (the old archived chapters, the 2026-12-07 restart, and the reader-first rewrite up to its archived end) is archived under `output/archive/` and is not canon text. The rebuild of 2026-12-13 (section 24) is the base for the opening chapter. Writing starts only on the owner's writing order.
 
 ## 9. Plain word first, label second [owner order 2026-12-01]
 Narration uses the plain word everyone knows. A story label is only a NAME, said once with the plain word beside it, never a replacement. Example: "Four Embers. Two with knives." must read "Four terrorists. Two with knives."
@@ -211,7 +211,7 @@ Purpose: every breach in the story must name its vector, the normal check it pas
 - **Veils and grafts (not human).** The Tailor, Veils and grafted Crowns wear faces the checks already accepted. A face passes a check that only looks at the face. Veil and graft reports go to sealed Form 13-B; the public never hears of them (world.md public order rule). Only the Vigil works these, in quiet rooms.
 
 ### 21b. Hallowcrest (royal academy, capital)
-1. **Gate.** A Royal Guard detachment at the main gate. Visitors and delivery drivers sign the book and get a day badge. Students show the class card (ch 1) to a guard or Committee officer at the gate and at each lesson hall.
+1. **Gate.** A Royal Guard detachment at the main gate. Visitors and delivery drivers sign the book and get a day badge. Students show the class card to a guard or Committee officer at the gate and at each lesson hall.
 2. **Staff and contractors.** Teachers are vetted through the Crown Register. Canteen staff, kitchen hands, groundskeepers, lamp-house crew and supplier drivers are hired through named suppliers and vetted by the Crown Police at hire, once a year after that.
 3. **Undercroft and drains.** The old Undercroft connects to the lower-city drains. Any breach there is reported to the Crown Police, the drain is sealed with a Crown Police lock, and the key is kept by the school head. Opening the seal needs two signatures: the school head (or the vice-head signing for him) and a Crown Police sergeant. The seal is checked against the Crown Register's copy each time.
 4. **Deaths on school grounds.** A death on school grounds is recorded by the Crown Police (a sergeant signs), with a copy to the school head. The Committee records attendance and witnesses; it does not investigate.
@@ -221,7 +221,7 @@ Purpose: every breach in the story must name its vector, the normal check it pas
 1. Crown Police patrols in every district, checkpoints on the river road and at each veinline station.
 2. The Royal Guard guards the palace and the king's events. The Duke Aldous Argentine heads it (Order of the Throne, section 4b). Count Lucan Merrow is Master of the Order of the Key (Intelligence Service); he does not command the Guard.
 3. Lower-city raids need a warrant. A warrant needs proof a judge accepts; Ashen safehouses are often in dye-works and tenements where sympathisers hide the entrances. This is why the Vigil moves first in the lower city (Ysolde's order: the Vigil finds proof, then the Crown Police raid).
-4. The Solmarch exchange and telephone lines are watched by the Crown Police. A Veil inside the exchange (ch 3) can read the call list; this is the one leak the Crown Register did not catch.
+4. The Solmarch exchange and telephone lines are watched by the Crown Police. A Veil inside the exchange can read the call list; this is the one leak the Crown Register did not catch.
 
 ### 21d. Breach tables (one per arc)
 Each arc file holds its own breach table (vector, normal check, what failed, tightening after) for every security failure it uses: `outline/arc-1.md`, section "Breach table". The old arc 1 table is archived with the old outline (owner order 2026-12-13). A breach must use a vector the normal check could plausibly miss, and the tightening must stay in force in later chapters.
@@ -230,9 +230,9 @@ Each arc file holds its own breach table (vector, normal check, what failed, tig
 The world-lock name is **Felix Ashgrove** (characters.md and the chapters). "Felix Ashgrove" in section 10 was a typo and is corrected.
 
 ### 21f. Investigation after the Ball (plot fix, 2026-12-08)
-- The Crown Police inquiry (opened after the Ball; ch 27) finds the copied sergeant's signature and the copied Crown Register stamp. It does not find the reopening's true author on the page.
+- The Crown Police inquiry (opened after the Ball; arc 1 card) finds the copied sergeant's signature and the copied Crown Register stamp. It does not find the reopening's true author on the page.
 - The drain seal's second signature is Strent's own routine maintenance order, signed for the school head as the rules allow (21b.3). Owner order 2026-12-14: Strent is innocent; the signature on the false papers is an Ashen forger's copy of his hand (reveal arc 2).
-- Who learns what: Ysolde learns the seal and the copy in ch 40 (the inquiry reaches her desk). Eden does not learn it on the page before 40. Felix, Lysette and the school staff do not learn it (S1 and N3).
+- Who learns what: Ysolde learns the seal and the copy late in arc 1 (the inquiry reaches her desk). Eden does not learn it on the page before 40. Felix, Lysette and the school staff do not learn it (S1 and N3).
 - Route tightened after the Ball: forms are checked against the Crown Register's book, not by stamp only; the shaft post is manned by a sergeant.
 
 ### 21g. Parades, banners and large crowds (plot fix, 2026-12-08)
@@ -266,7 +266,7 @@ The world-lock name is **Felix Ashgrove** (characters.md and the chapters). "Fel
 
 ## 23. Scene logic and causal clarity (owner order 2026-12-09, permanent)
 - Every scene has one job; every person is present for a stated reason; the positions of people and objects are clear before an important action; every object (mana orb, wire, seal, lamp, weapon) belongs where it is by canon or by the place's function and is used for an action; every line of dialogue has an intent; every technical event is a chain (trigger, mechanism, failure or success, visible result, consequence); every changed state is closed; a new system word is explained by action and result at first use.
-- Rules 40-42 (owner order 2026-12-09, after the mana-orb case in ch 3): a reason to be in a place is not a function. Every person, creature, object and named term must change the chain, a choice, a clue, a cost or a relationship beat, or it is cut; whatever gets its own sentence must act or be a marked plant; a patch never adds a decoration. The card carries `without:` on every Present and Props line.
+- Rules 40-42 (owner order 2026-12-09, after the mana-orb case in arc 1): a reason to be in a place is not a function. Every person, creature, object and named term must change the chain, a choice, a clue, a cost or a relationship beat, or it is cut; whatever gets its own sentence must act or be a marked plant; a patch never adds a decoration. The card carries `without:` on every Present and Props line.
 - The full rule list is engine/writing-standard.md section I; the card and the Beat Justification Test are in process/records/scene-logic-checklist.md. The gate runs tools/scene_logic_check.py.
 
 ## 24. Canon Status Register (owner order 2026-12-13: rebuild v5 integration; this section is the ONE register)
@@ -283,16 +283,16 @@ To promote PROPOSED to ADOPTED, record why the story needs it, where it is first
 | Chapter count | LOCKED | novel.md N8 | No fixed total. The old 600-1000, 620 and 835 plans are not targets. Chapters are added or cut only for cause and pacing. |
 | Arc map | ADOPTED | outline/series.md | Sixteen arcs. The number of arcs is OPEN; an arc may be split or merged when its causal chain needs it. |
 | Old 18-arc plan, arc-2 to arc-18 outlines | RETIRED | output/archive/superseded-2026-12-13-pre-restart/ | Reference only. A useful old event returns only through a new arc beat. |
-| Old prose ch 1-96 | RETIRED | the same archive's migration map | Not canon text. Usable scenes are listed in the migration map. |
+| Old prose (archived) | RETIRED | the same archive's migration map | Not canon text. Usable scenes are listed in the migration map. |
 | Eden's age | LOCKED start, ADOPTED end | bible/timeline.md | 18 at the start (born 3 March PR 94); the story ends about PR 128, age about 34 (30-35 allowed). |
 | Visible time | ADOPTED | bible/timeline.md | No unexplained jump over four months. A jump of one to four months needs a dateline and one concrete change. |
 | Ending and Nexus | LOCKED | outline/series.md, arc 16 | Elysmar's conflict is fully resolved first. Then one quiet sign of another world. No portal, no new enemy, no cliffhanger. "Nexus" is a working label only (OPEN). |
 
-### 24b. Chapter 1 and the Black Thirteen secret
+### 24b. The opening and the Black Thirteen secret
 | Subject | Status | Home | Rule |
 |---|---|---|---|
-| Chapter 1 opening | LOCKED | outline/arc-1.md, Chapter 1 card | Back alley, the girl is a Veil (the owner's line "Hampir saja aku merayakan pesta makan malam" in English), a black lance turns her claw, a concrete clue, then the rooftop. |
-| First meeting of Eden and Lysette | LOCKED | outline/arc-1.md ch 1 | The rooftop and the handkerchief are their first meeting, not a reunion. They shared a school for four years without meeting (relationships.md). |
+| Opening scene | LOCKED | outline/arc-1.md, opening card | Back alley, the girl is a Veil (the owner's line "Hampir saja aku merayakan pesta makan malam" in English), a black lance turns her claw, a concrete clue, then the rooftop. |
+| First meeting of Eden and Lysette | LOCKED | outline/arc-1.md (opening) | The rooftop and the handkerchief are their first meeting, not a reunion. They shared a school for four years without meeting (relationships.md). |
 | Reader secret: the hooded stranger is Eden | ADOPTED (owner confirm) | novel.md N6; outline/arc-1.md | Hidden from the reader until the Arc 1 reader-reveal chapter; rules in N6. Clues fair, never unique. |
 | Name of the stranger | LOCKED | bible/groups.md | Folk names only: "the Black Thirteen" or "the Thirteenth". Abroad and on the Warden Index: "Black Reaper" (also "Golden Sword"). Do not add "Black Knight" as a name. |
 | Eden's school job | ADOPTED (owner confirm) | bible/kits.md | Declared: Lancer, issued academy lance. True reading hidden. [Exa], [Umra], [Inead] never seen in public before the reveal plan. |

@@ -117,6 +117,8 @@ RETIRED = [
     (r"Spotlight: [0-9]", "chapter-number spotlight pins are retired; the arc card sets them (owner order 2026-12-14)"),
     (r"breaks their bodies to make the first humans of all races \(existing canon", "the dated order in world-lock 19 places the first humans; no generals in the same bullet (owner audit 2026-12-14)"),
     (r"Murk[^\n]{0,40}carries \[Nera\]|Murk and \[Nera\] act as one", "the rifle [Nera] is called by the Vault Card locker, not carried by Murk (owner audit 2026-12-14)"),
+    (r"\b(?:ch|chapter)\s?\d{1,4}\b", "chapter numbers are not fixed facts; cite the arc card (owner order 2026-12-14)"),
+    (r"\bat \d{3}\b", "three-digit chapter pins are retired; cite the arc card (owner order 2026-12-14)"),
     (r"sunward guard", "Sunward Guard is retired; Sanctuary Wardens (owner order 2026-12-13)"),
     (r"\bBR 550\b|more than 600 years|500-600 years", "the Breach is BR 1050; the invasion is more than 1000 years old (owner order 2026-12-14)"),
     (r"(a|the) veil( of the [a-z ]*cell)? killed liora|veil of the [a-z ]*cell killed her", "Liora was killed by a Hierarch, Vennaq, not a Veil (owner order 2026-12-14)"),
@@ -130,8 +132,11 @@ def retired_problems(name, text):
     out = []
     if name.startswith(RETIRED_EXEMPT):
         return out
+    pins_checked = name.startswith(("bible/", "rules/world-lock"))   # chapter numbers belong in outline/ arc cards only
     for i, line in enumerate(text.split("\n"), 1):
         for pat, msg in RETIRED:
+            if "chapter" in msg and not pins_checked:
+                continue
             for m in re.finditer(pat, line, re.I):
                 before = re.split(r"[.;]", line[max(0, m.start() - 40):m.start()])[-1]   # same clause only
                 after = re.split(r"[.;]", line[m.end():m.end() + 40])[0]

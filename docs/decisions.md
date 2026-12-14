@@ -163,3 +163,7 @@ Audit report: novels/the-thirteenth-knight-holds-every-sword/process/records/arc
 - The 13th Knight's modules.json now sets open bounds for `novel_min_chapters`, `novel_max_chapters`, `arc_min`, `arc_max`, `arc_default_max` (owner order 2026-12-13: no fixed chapter total). The factory defaults in tools/common.py are unchanged for other novels.
 
 - 2026-12-14: tools/context_pack.py: world-lock cap 44000 -> 48000. The file is 45.3k after the owner's 2026-12-13 canon rebuild, so the writer pack was truncated and CI went red. Chosen over cutting canon (the world lock is the canon register; its detail stays). Total pack cap (novel setting context_pack_max_chars) is unchanged. Also: templates/novel/input/rules/appearance-guard.json added (empty guard) so the template matches engine/layout.json.
+
+## 2026-12-14 Story delegation (owner order, permanent)
+- All story decisions are delegated to the Planner; the owner is a reader and is not asked story questions. AGENTS.md E10 and hard stop (e) carry the note; hold, merge and chapter-writing orders are unchanged.
+

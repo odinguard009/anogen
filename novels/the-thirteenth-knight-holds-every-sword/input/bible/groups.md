@@ -94,7 +94,7 @@ His mother's cover name Wren belongs to an extinct Thornmere house. In arc 1 an 
 - Allies of convenience: the Iron Faction and the Lanternhouse Compact (bible/world.md).
 
 #### Reveal ladder
-Arc 1: the black card, the Ball attack, Harrow's message. Arc 2: grafts are Hush flesh. Arc 3: Rowan's lineage; the Regent is Merrow; the sealed hall; Merrow killed by the Tailor's trap. Arc 6: the summoning truth (their accusation is partly right). War arcs: the remnant under Ilsabet Rorke joins the war against the Hush and holds Eden's flank. Their grievance stays real (the Iron King's conquest and the eleven crowns).
+Arc 1: the black card, the Ball attack, Harrow's message. Arc 2: grafts are Hush flesh. Arc 3: Rowan's lineage; the Regent is Merrow; the sealed hall; Merrow killed by the Tailor's trap. After the Regent falls in arc 3 the Crowns have no new single Regent: the high council in Norhaven (the Tailor sits on it) rules by committee, and the Kaldmark remnant follows Ilsabet Rorke (Planner's decision 2026-12-14). Arc 6: the summoning truth (their accusation is partly right). War arcs: the remnant under Ilsabet Rorke joins the war against the Hush and holds Eden's flank. Their grievance stays real (the Iron King's conquest and the eleven crowns).
 
 
 ### State and chains
@@ -148,7 +148,7 @@ The title says the chain. A Lord Marshal, Admiral, Commissioner, Warden, Archmag
 | Air Cavalry | Captain-General Matthias Kord | Order of the Griffon | unnamed |
 | Supply Corps | Steward Helene Varga | Order of the Hearth | unnamed |
 | Training Command | Headmistress Dame Hildegard Ostwald | Order of the Bell | unnamed |
-| Intelligence Service | a civil director, unnamed | Order of the Key | Count Lucan Merrow (Regent of the Ashen Crowns in secret; silenced by the Tailor's trap in arc 3, see outline/reveals.md; no trial) |
+| Intelligence Service | a civil director, unnamed | Order of the Key | Count Lucan Merrow (Regent of the Ashen Crowns in secret; killed by the Tailor's trap in arc 3, see outline/reveals.md; no trial) |
 | Engineer Corps | Forgemaster Piet Okafor-Dunst | Order of the Anvil | unnamed |
 - Many body heads are also knights as persons, and may carry the order's colors; when they act as head they act in the STATE chain. The order's Master has his own chain. A page that shows one of them says which chain he or she stands in ("the Commissioner" = police and the Minister; "the Master of the Balance" = the oath and the king).
 - What this buys the plot: the king can reach any body at once by a direct order to its head or by a writ to its order; the Minister can slow a body but not overrule the king. Where the two chains clash, that is the scene (arc 3: the Commissioner comes to the Council of Masters as head of the police, bringing the police's case).

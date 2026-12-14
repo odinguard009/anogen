@@ -21,5 +21,5 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
 - **Clues planted and paid:** Pays: the rooftop garden; the handkerchief.
 - **Quiet-life scenes:** Most of it.
 - **Romance state:** Weddings.
-- **Unbinds (kits.md):** None.
+- **Unbinds (kits.md):** None. No third awakening: the war ended in arc 15.
 - **Exit (why the next arc follows):** The end.

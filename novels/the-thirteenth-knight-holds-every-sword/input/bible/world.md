@@ -280,6 +280,7 @@ unused
 Rebuild v5 (owner order 2026-12-13): the old list here named regions as if they were nations (Aures/Zarqa, Markgard, Kesh, Jayu, Sava/Solhara); it is retired. Each nation's forces, doctrine, peacetime duty and weakness are in bible/groups.md, section "National forces". Same material (Zerphinia), different doctrine: Zerphinia control creates alliances, smuggling, blackmail and war pressure. Lirenne is a lost kingdom of Halveren (Rowan's line), now a duchy of Verandel.
 
 ### Maw geography note
+- **What the Maw is (Planner's decision under the owner's delegation, 2026-12-14).** The Maw is the vast sunken basin at the far south where Ulmereth's wound first opened and the Hush came up; it is the land around the Wound, ringed by dead cliffs and an ice shelf. The Mawgates (creatures.md) are its smaller mouths scattered through the world. The Wound itself lies under it.
 - **No sea route into the Maw.** The Maw is surrounded by a land mass with a steep drop into the sea (an ice shelf and dead cliffs). No ship can sail in. Entry is by land only (the southern bridge and the march across the dead land).
 - The four names the Veils called in the first week of November PR 112: three students are still out and one Year 4 girl came back to the gate wrong (outline/arc-1.md, the opening scenes).
 

@@ -437,7 +437,7 @@ The Emperor's last echo: a tall man with his face always turned away, at a board
 - Umra (the Thirteenth's armor) is drawn from his own shadow: no Tolls, costs Chill. Its frame is Void plate; its gold seams are a lattice Liora Keepforged into that frame the night she sealed him, so the Void armor would protect a living boy (owner order 2026-12-13: Liora made or reworked Umra). At his Unbind, Evrin, Umra becomes **[Duskwreath]** and opens **[Halcyon Net]**: the lattice reads where blows come from, spreads part of their force across the plates and his shadow, and can throw a short guard line over one or two allies he can see or who stand in his shadow. Limits: it does not heal, does not stop the Pale, overloads under many heavy blows from many sides, and deep use deepens the Chill.
 - Raiments toll; the seventh Toll Keeps a wearer forever. Eden cannot be Kept (Void); at his seventh the Emperor's essence surfaces instead.
 - Eden's own armor is Aster, Liora's masterwork, sealed black until the seal's first crack (arc 6); it evolves in stages and spends her keepsakes (bible/equipment.md, bible/characters.md).
-FULL AWAKENING (owner decision 2026-12-14, option A): Evrin in arc 11 is kept (Umra gains the lattice and becomes [Duskwreath]). In arcs 14-15, Aster and the Mantle fuse into one new armor (name PROPOSED: Aster Keeper); this is a Raiment change, not an awakening. Liora made both pieces, so the fusion closes the mother thread's armor.
+FULL AWAKENING (owner decision 2026-12-14, option A): Evrin in arc 11 is kept (Umra gains the lattice and becomes [Duskwreath]). In arcs 14-15, Aster and the Mantle fuse into one new armor (name adopted: Aster Keeper); this is a Raiment change, not an awakening. Liora made both pieces, so the fusion closes the mother thread's armor.
 PUBLIC ARMOR (owner: a generic name is fine): Ward-Plate V, an academy-issued order plate with built-in wards, no Tolls, stored in Eden's student locker card (systems.md Vault Cards). Not black and not gold.
 
 #### 16. Armor: made to fight the Invaders (owner order 2026-11-25; Garo-style armor scenes)
@@ -572,7 +572,7 @@ Before the Arc 1 reader reveal, the moves 1-6 appear only as the hooded stranger
 - Deep Rank: Ombrevar wheels a legion while Eden is its spearhead.
 - Herald's Count: Oriane counts one order to every Pillar at once.
 - Mirror: Nihl and Eden back to back, the same style facing outward.
-- With allies: Thessa + Felix, Karum + Valerius, Selu + Rowan, Lume + Seraphine, Ilune + Lysette.
+- With allies: Thessa + Felix, Karum + Valerius, Selu + Rowan, Lume + Seraphine, Ilune + Lysette. [Ilune] is a Vault relic the Gate may lend: a thin silver hand-mirror that holds a replay of Witness lit longer and steadier; it drains the borrower's mana each second while held, and it refuses a borrower who would use it to shame the dead (Planner's decision 2026-12-14).
 
 ##### Commander set pieces (he commands and fights at once; placed by arc, outline/series.md)
 - First mass waking (arc 9): a raw, costly command of ten thousand; he learns how hard command is.
@@ -828,8 +828,8 @@ Owner order 2026-12-14: the battle system and mana must be explained to the read
 
 Status (2026-12-14): the plan is set. The chapters 1-22 that used to carry these rules are archived (output/archive/superseded-2026-12-14-ch1-22). Every chapter of arc 1 is re-carded before writing; each card must name the primer item it teaches.
 
-#### Eden's dual armor: ECLIPSE SOVEREIGN (owner order 2026-12-14; PROPOSED name, owner to confirm)
-When Eden needs the full power, Sepiroth and Melsche make peace for his sake: [Solacryn] (Sepiroth's gilt dragon) and [Umbraxis] (Melsche's dragon mode) fold together around him as one armor, the [Eclipse Sovereign]. Each keeps its own look; the Sovereign shows both on its plate: gilt and void-black, the lid and the sun. Size: a full wing span of about twelve metres at the Enthroned stage, a man-sized armor below it. Limits: it costs the Chill and the Throne Toll for both gods at once; no practical mana weapon comes out of it (Vein Recoil). Eden's third awakening (arc 16) is its first use; the Aster Keeper fusion (arcs 14-15) is a Raiment change, not an awakening.
+#### Eden's dual armor: ECLIPSE SOVEREIGN (owner order 2026-12-14; name adopted by the Planner under the owner's delegation)
+When Eden needs the full power, Sepiroth and Melsche make peace for his sake: [Solacryn] (Sepiroth's gilt dragon) and [Umbraxis] (Melsche's dragon mode) fold together around him as one armor, the [Eclipse Sovereign]. Each keeps its own look; the Sovereign shows both on its plate: gilt and void-black, the lid and the sun. Size: a full wing span of about twelve metres at the Enthroned stage, a man-sized armor below it. Limits: it costs the Chill and the Throne Toll for both gods at once; no practical mana weapon comes out of it (Vein Recoil). Eden's third awakening is its first use, in arc 15 (the war's last fight, beat 3, when Kaurveth offers him the Throne of Nothing): arc 16 has no enemy and no god-scale fight, so the Throne Toll for both gods has no place there. The Aster Keeper fusion (arcs 14-15) is a Raiment change, not an awakening. The Toll it leaves shows him what owning the Door costs; he still gives the Door up by his own choice in beat 5 (the choice is what wakes [Hearth]). The Aster Keeper fusion is the armor he wears until beat 3; the Sovereign then replaces it for that fight.
 
 #### Sepiroth's lessons: Inead beyond Gold Bolt (owner order 2026-12-14)
 Sepiroth teaches Eden in the dream Vault, one lesson per floor he is allowed to walk. Inead is a relic that answers to light, and lightning is the light it throws hardest. Gold Bolt is only the first of its lightning:

@@ -80,7 +80,7 @@ No style; people simply give him what he wants, including openings. Weakness: he
 Ice-axe [Gryle] (her weapon); a giant who fights fair. Spotlight (set by the arc card): vs Eden (spared); holds Eden's flank; Clara removes her graft in arc 12.
 
 #### Valkyrie Marshal Aethra
-Spear-wing and Heaven Gate drills; flawless and joyless. Credible motive: duty to a law older than worlds. Spotlight (set by the arc card): her champions; she yields and becomes Lysette's flight teacher.
+Spear-wing and Heaven Gate drills; flawless and joyless. Credible motive: duty to a law older than worlds. Spotlight (set by the arc card): her champions; she yields and becomes Lysette's flight teacher. Profile (Planner's decision 2026-12-14): the last marshal of Heaven Gate's spear-wing, bound to the Vault's law that nothing leaves it unasked; her motive is duty, not cruelty. She lives in Heaven Gate and never leaves it, because the Rejection unmakes Valkyries on Elysmar; she meets the circle only inside the Vault, reached through the Gate. She faces Eden's side there when relics are taken (the Eyra arc) and yields when Lysette keeps faith with the relic's will; she then teaches Lysette to fly in Eyra's plate, in Heaven Gate. Before that arc she is only a name in Liora's letters. Look: tall, silver-white braid, plain gray Valkyrie plate with one worn gold feather.
 
 #### The Tailor (Norhaven; not on the page before arc 3)
 Fights by being someone else: borrowed faces, borrowed skills, gray threads. Spotlight (set by the arc card).

@@ -946,3 +946,21 @@ APPLIED (CI green; setting_audit 0; novel_checks 0):
 OPEN: arc cards do not yet place these lessons; the card writer places them by arc.
 - 2026-12-14 correction: Eden does not hide in his own shadow when he fights alone; he fights in front, calls Umra, and commands Void Knights (two or three) to hold his flank and watch nearby shadows (combat.md, owner order).
 - 2026-12-14 (owner): Eden fights the main threat alone; his Void Knights and Sleeping Legion take the lesser enemies and protect people (Jinwoo's shadow-army model, researched on the Solo Leveling wiki). combat.md 'When Eden fights with his army'.
+
+### 2026-12-14: audit round (after merge of PR 86; advisor consulted, first audit consult)
+APPLIED (CI green; novel_checks 0; setting_audit 0; reveal_guard 0):
+- One dated order for the deep history (world-lock 19): the first humans come from the dragons' broken bodies long before the Breach; the Pillars come from the war at BR 1050. Timeline and world.md point to it.
+- Garbled and stale cosmology: "Why the Breach" (Ulmereth stirs, Melsche's void holds the lid); gods' arc cluster marked retired; "last war against the Hush"; Hush described as Ulmereth's substance.
+- Chapter-number spotlight pins in combat.md replaced by "set by the arc card" (guard added).
+- Reveal guard: Exa has its own entry (first_allowed 42); eden_thirteenth no longer matches Exa; melsche_nexus interim 1500 (placeholder beyond arc 15; re-pin at arc 16).
+- Combat and creatures: Eden takes the main threat himself while his Void Knights take the rest (the Jinwoo model).
+- brief.md: Shadow Reach limit and no-limit lines marked superseded; the Long Day moved to arc 14 with chapter numbers left to the card.
+- Felix's rifle Nera is called by his Vault Card locker, not carried by the panther (creatures, kits; guard added).
+- Masters' column header: "Shown on page; masters hold it from the start".
+- "Why Wren is safe" written in timeline (Wendell left Silverfell at PR 103; reported routines, not faces).
+- Vault Lantern moved to arc 11 (floors 4-6 open in arc 11).
+OPEN:
+- Clara's spirit; whether Ishani is a Hallowcrest student.
+- Full read of every bible file and every arc header (this round read and fixed the lines the advisor named, plus grep sweeps; not a complete line-by-line read).
+- Newcomer kits (armor, weapon, spirit), glossary roots, and Okarune's people and naming rule.
+- Proposals R-AB archive history file and the compact decisions list (process cleanup, not yet done).

@@ -96,7 +96,7 @@ The Hush is not omniscient. It is a predatory system with a command model, and e
 
 #### Flight-spirit and air rule (owner 2026-12-06)
 - Air Cavalry knights use **flight-capable spirit contracts** (aerial knights). "Griffon" is emblem/common form, not required natural species.
-- Mana-beasts/mounts used by units are managed spirit/mana creatures, not random natural mutations.
+- Mana-beasts used by units are the catalog in this section (wild, mutated by mana); spirits and mounts are bonded or Door gear.
 - Heavy mana-aircraft exist for military/civil transport/recon (>=30 tons stable; <30 tons unsafe from mana turbulence/disaster). No jets/fighter-combat aircraft yet.
 
 #### The great spirit and the beasts
@@ -134,7 +134,7 @@ A bond is a promise between a knight and one fragment of the great spirit. It is
 - **Eden Aster Argentine: [Corvine] (not a spirit; Door gear)**, black mechanical horse that comes up out of his shadow like [Exa] and [Umra]. Two modes only: (1) base form, a rideable mount, black with a faint gold line on the harness, which he calls and rides (Goten-style: it comes when needed, alone or with his armor); (2) armor layer, black barding and plate that folds over his back and shoulders in one beat (Varikion-style). No centaur mode and no weapon mode. When Eden rides it, [Exa] grows into a jousting lance ([Tilt Charge]); that is Exa's own change, not a Corvine mode. Corvine is separate from [Exa]: Exa is Eden's void power, not the horse. Sense: a path heard in the dark. Aid: a short charge that a crowd cannot stop.
 - **Lysette Maren Hollen: [Vesper]**, white mechanical falcon of light. Mode 1: rides on her shoulder; a small carrier for her black book and pencil. Mode 2: wing-layer that makes a short glide. Mode 3: a light cannon in the shape of a falcon's beak (Witness aid). Sense: a light seen in the dark (the Witness plant).
 - **Rowan Tallis: [Helio]**, golden mechanical lion. Mode 1: mount, big and slow, for carrying wounded students. Mode 2: armor layer of gold plate on the chest and shoulders, with a lion-head shield front. Mode 3: a second broad shield face beside [Sunward] (owner order 2026-12-13). Sense: a warm pull toward people who are hungry. Aid: Dawnbreak light.
-- **Felix Ashgrove: [Murk]**, shadow mechanical panther. Mode 1: carries the rifle [Nera] inside its shadow; it brings the rifle up when Felix puts two fingers on the floor. Mode 2: a low sleek vehicle for escapes at night. Mode 3: a silent armor layer of dark plate. Sense: the path of a moving figure heard through a wall (the trail). Aid: silence.
+- **Felix Ashgrove: [Murk]**, shadow mechanical panther. Mode 1: carries nothing; the rifle [Nera] is stored in Felix's student Vault Card locker and called to his hand by the card, not by the panther (owner audit 2026-12-14). Mode 2: a low sleek vehicle for escapes at night. Mode 3: a silent armor layer of dark plate. Sense: the path of a moving figure heard through a wall (the trail). Aid: silence.
 - **Crown Prince Valerius Aurenmark: [Gallow]**, black mechanical wolf. Mode 1: mount, fast on roads. Mode 2: armor layer of black plate over the greatsword arm. Mode 3: a sheath-line that holds [Kest] (the sword goes back into the line). Sense: the weight of a threat in the room. Aid: a ruling that makes a room still.
 - **Princess Seraphine Aurenmark: [Rusk]**, red mechanical fox. Mode 1: carries the red hatbox; the Mischief swap runs through it. Mode 2: small racing vehicle for the streets. Mode 3: a folding carbine (the back-up to [Liss]). Sense: a lie heard in a crowd. Aid: Mischief swap.
 - **Dame Hildegard Ostwald: [Nocte]**, gray mechanical owl. Mode 1: perches on her chair; carries the orbs [Iri] to their wells. Mode 2: a broad wing-layer for flight over the Wall. Mode 3: a lamp of gray light. Sense: a ward felt in a room. Aid: the Sage's ward.
@@ -154,7 +154,7 @@ Reveal: the beasts are fragments of a spirit that is the planet's mind. Public a
 #### Canon check (owner order 2026-11-29)
 
 - Spirits are never always with their knight and never appear only in titan fights.
-- Every spirit is a magical mechanical animal, never human-shaped. No spirit has a centaur or human-torso mode (canceled 2026-11-29).
+- Every spirit is a magical mechanical mythic beast; humanoid forms are rare; no spirit is a dragon (owner order 2026-12-14). No spirit has a centaur or human-torso mode (canceled 2026-11-29).
 - Each spirit has a base form plus at most two transform modes. [Corvine] is Door gear and is not in this rule (it comes from the shadow, not from a bond).
 - A spirit's style is set by its knight, not by the spirit alone.
 
@@ -187,7 +187,7 @@ After the Devouring and the long war, Vehra wove a treaty: every god's will is s
 After the Devouring, Melsche wanted the eaten worlds' remnants ended (mercy); Sepiroth wanted them kept (memory). War across worlds. They coexist in Eden because they occupy different rooms of him: Melsche's essence is the outer wall that wraps his soul against the Rejection; Sepiroth lives behind the Gate, a door inside. Eden's own soul is the hall between them. They can only reach each other through him (the source of their bickering, and of the dream geography: the Tutor's board at the edge of nothing, the Dragon at the Vault gate).
 
 #### Why the Breach
-Melsche's weariness thinned the throne (BR 1050, the Breach); Kaurveth's body pushed up at the pole, where Heaven Gate's nearness thins the sky. Vehra, through Volkhovar's oracle line, gave the Iron King the Rite (PR 93) to drag Melsche off his throne: with Ending gone and Keeping hidden, she could reweave the world without mortal will.
+Ulmereth stirred and tore the old south-pole wound (BR 1050, the Breach); Kaurveth, corrupted by Ulmereth, pushed up at the pole, where Heaven Gate's nearness thins the sky. Melsche's void held the lid. Vehra, through Volkhovar's oracle line, gave the Iron King the Rite (PR 93) to drag Melsche off his throne: with Ending gone and Keeping hidden, she could reweave the world without mortal will.
 
 #### Why the Rejection rejects Valkyries and the bound souls
 Mana is Myrrhen's body; it accepts only what she birthed. Valkyries and the bound souls of fallen generals are foreign. Eden lives because Void wraps him (absence cannot be refused). At the end Myrrhen accepts him (arc 16).
@@ -224,7 +224,7 @@ Kept Knights (P10, applied 2026-12-01): the Valkyrie champions of Heaven Gate, t
 #### Who knows (at series start)
 Han, Kirana, Dragomira: their powers are world-famous; that gods are inside them, nobody but Dragomira (and she believes Vehra serves her). Ishani: Saravant's Maharaja. Others: nobody.
 
-#### The gods' arc cluster
+#### The gods' arc cluster (RETIRED 2026-12-14: the 17-arc plan; arc placement lives in the arc cards)
 Arc 9 Heaven Gate: The Vault and arc 10 Heaven Gate: The Trial (Sepiroth's court, Valkyries; split 2026-11-29); arc 11 (Ashkar and Myrrhen wake); arc 12 The Ten Thrones (hosts gather, succession hunts, Vehra's moves, crusade); arc 15 The Ledger of Souls (Vehra's threads through Volkhovar); arc 16 The Void Road; arc 17 finale (Vehra in Valerius, Kaurveth's body and will).
 
 
@@ -276,7 +276,7 @@ Colossus skirmishes also in the war arcs (arcs 9-14).
 ### The Void Knights (canon, owner order 2026-11-29)
 
 #### What they are
-- The **Twelve Pillars** are the black knights of the Emperor of Void, Melsche (Eden is his reincarnation; 12 Pillars obey Eden/Emperor). They stood with him in the last war across the worlds, before the Void sealed.
+- The **Twelve Pillars** are the black knights of the Emperor of Void, Melsche (Eden is his reincarnation; 12 Pillars obey Eden/Emperor). They stood with him in the last war against the Hush, before the Void sealed.
 - They are **NOT living people**. Each is a SOUL. A soul was either trapped in Melsche's power when the Void closed, or it CHOSE to stay inside the Void and its Door (the Vacuss Door, bible/systems.md section 15) rather than pass on. Nothing that lives can be made a Void Knight; only a soul can stay.
 - **Melsche (Emperor of Void; Eden is his reincarnation and living leader of Thirteenth Vigil), is their lord and is NOT one of the Twelve Pillars** (owner order 2026-12-01; the earlier wording counted him among them). He wears the same black armor as the Pillars. He is the soul that gave itself to unborn Eden (PR 93).
 
@@ -318,7 +318,7 @@ NOTE 2026-11-25: each invader's side effect on the victor and the armor feature 
 NAMING (owner order 2026-12-01; input/rules/world-lock.md section 3): the main name is **Hushborn**. The kinds are Husk, Stalker, Choir, Veil, Hierarch, plus the Mawgate (a tunnel, not a creature). The dead land is the Pale. "Gray" is only a color. A dead Hushborn or a victim becomes gray dust, never ash. In a chapter, say Hushborn first and the kind second.
 
 #### The Hush
-- Beneath the Void lies the Hush: sediment of everything the Void unmade but never finished erasing. Gray, soundless, starving remnants of the Hush's world-sediments.
+- Beneath the Void lies the Hush: the gray, soundless, starving substance of Ulmereth, which the Void has swallowed. Its remnants are the Hushborn.
 - The Emperor of Void's throne pressed the Hush down. Over aeons he grew weary; his weight thinned. In BR 1050 (the Breach) the floor cracked at Elysmar's south pole (the Wound), because Heaven Gate's nearness made Elysmar's sky "thin" there. The Hush rose: the First Breach.
 - PR 93: the Iron King's summoning dragged the Emperor across, through the Hush. The channel tore the Wound wider. Since then the Hush moves several times faster. Okarune and Selvara fell in those 19 years.
 - Hushborn eat mana and sound. Where they feed, land turns gray (the Pale), rivers still, birds drop silent.
@@ -407,5 +407,5 @@ The Void Knights (the Pillars and the soldiers of the Sleeping Legions) do four 
 1. **Area security.** A cordon of Void Knights holds the approaches to a mission area (combat.md, Eden as commander). The Pillar at the strongest post commands them.
 2. **Information.** Vesk (Pillar X) leads the espionage knights. They enter a person's shadow and hide there, and listen. Only a master-rank fighter notices that a shadow is occupied; everyone else sees nothing. Reports come back through the Void (Eden's shadow), never by letter.
 3. **Veil hunting.** A Veil's shadow lags and does not lie flat (creatures, Veil tells). Void Knights track the lag; a Pillar takes the Veil once it is found. A Veil cannot hide in a shadow a Void Knight is already in.
-4. **Eden's own fights.** Eden fights alone when the cordon cannot hold or the clock is short. He does not wait for the squads.
+4. **Eden's own fights.** Eden takes the main threat in front while his Void Knights take the rest (owner order 2026-12-14; combat.md, 'When Eden fights with his army').
 Rules: a Void Knight that is seen is a scout, not a secret; a shadow occupied by a knight can be left only when the knight is called back; no Void Knight serves a living person's will without Eden's order.

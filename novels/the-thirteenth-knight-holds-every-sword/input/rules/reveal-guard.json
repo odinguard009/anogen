@@ -10,7 +10,6 @@
         "\\bEden\\b[^\\n]{0,60}\\b(was|is) the (Thirteenth|Black Thirteen)\\b",
         "\\bthe (Thirteenth|Black Thirteen)\\b[^\\n]{0,40}\\b(was|is) Eden\\b",
         "\\[Umra\\]",
-        "\\[Exa\\]",
         "\\[Inead\\]",
         "\\[Vacuss Door\\]",
         "\\[Vault Gate\\]",
@@ -254,14 +253,24 @@
     {
       "id": "melsche_nexus",
       "secret": "Melsche, the Emperor of Void, came from Nexus and was exiled into the void before Elysmar existed (owner order 2026-12-14; reveal arc 16). Not on the page before the reveal.",
-      "first_allowed": 16,
+      "first_allowed": 1500,
       "patterns": [
         "Nexus[^\\n]{0,120}Melsche",
         "Melsche[^\\n]{0,120}Nexus",
         "exiled from Nexus"
       ],
       "grandfathered": [],
-      "note": "interim: first_allowed is a placeholder (arc 16 is not carded yet); re-pin when arc 16 is carded (R6 style, owner order 2026-12-14)."
+      "note": "interim: 1500 is a placeholder beyond any arc-15 chapter; re-pin when arc 16 is carded (R6 style, owner order 2026-12-14)."
+    },
+    {
+      "id": "exa_first_use",
+      "secret": "Exa (Vacuss Door lance) is first named on the page at ch 42 (owner order 2026-12-14); Umra is shown from ch 8.",
+      "first_allowed": 42,
+      "patterns": [
+        "\\[Exa\\]",
+        "\\bExa\\b"
+      ],
+      "grandfathered": []
     }
   ],
   "_note_2026_12_13": "Rebuild v5: reveals are placed by arc (input/outline/reveals.md). Arc 1 has chapter numbers (1-44). Every first_allowed above 44 is an interim guard from the retired 835-chapter plan, kept so nothing leaks early; each is re-pinned when its arc gets chapter cards (input/proposals.md R6)."

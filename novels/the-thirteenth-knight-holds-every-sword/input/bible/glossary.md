@@ -795,6 +795,21 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Eight Banners — Volkhovar's eight imperial knight orders (ADOPTED; the eight names are PROPOSED, bible/groups.md).
 - Aster line — Liora's dispersed maternal line; its specialists are the Keepers (bible/characters.md).
 
+### Unbind surnames and their roots (owner order 2026-12-14; roots written 2026-12-14)
+- Veythrun (Evrin) = "veyt": a door shut from inside; "thrun": to cut open. The door Eden cuts.
+- Serenith (Auda) = "seren": calm; "ith": sight. The calm sight that sees what was said.
+- Eldrune (Tirra) = "eld": old; "rune": mark. The old mark that holds the line at dawn.
+- Mirenne (Ressa) = "miren": to bloom. Green life that turns toward the wounded.
+- Thorvane (Esk) = "thor": thorn; "vane": a turning vane. A law that turns back on its maker.
+- Kessarin (Durn) = "kess": weight; "arin": steel. Steel that bears a sentence.
+- Oeluri (Vant) = "oel": path; "uri": fire. The path that burns through the dark.
+- Ivenmere (Cathra) = "iven": iron; "mere": lake. The true name written on iron water.
+- Sarrowen (Vael) = "sarr": sorrow; "owen": mask. A mask that tells the truth in sorrow.
+- Morgaun (Hesk) = "morg": grave; "aun": guard. A guard against the grave.
+- Sallowine (Mirren) = "sallow": pale; "wine": a draught. A pale draught that wards a sleeping city.
+- Soravine (Ilm) = "sor": sleep; "avine": vine. The dream that grows like a vine.
+- Caldwyn (Orrin) = "cald": cold; "wyn": held. An oath held under the cold of the crown.
+
 ## Terms
 
 
@@ -1159,4 +1174,3 @@ unused (retired names are listed with reasons in input/rules/world-lock.json)
 - Piers Lund — Year 5 student, the third name on the exchange call list; held in the Mawgate cellars (arc 1), returns in arc 2.
 - Ione Marsh — Year 5 student rescued from the academy boat-store (arc 1); signs a statement in arc 1.
 - Tomas Vell — Year 5 student rescued with Ione (arc 1); Clara heals his burn.
-

@@ -392,3 +392,28 @@ Z6. EDEN'S ARMOR LADDER (one table, by arc): Ward-Plate V (public, arc 1) → Um
 Z7. DRAGON HOSTS (decided for the owner, to be confirmed): the ten hosts and their dragon story are in creatures.md. Kaurveth stays as canon: his ending comes through Kell in arc 15, and Kell survives (no move into arc 14). Dragomira does not reconcile and dies in arc 13 (Vehra discards her). Valerius and Vehra: Valerius binds Vehra, not reconciles; so no circle member gets god-armor from Vehra. Han, Kirana, Rowan, Clara, Lysette and Ishani: their reconciliation status is to be listed in the next draft (not decided here).
 Z8. PLOT TABLE (owner's main request for the round): the arc-by-arc table (Hierarch seat, human face, circle step, reveal, world element) is the next proposal; it widens only arcs that come out empty. Not drafted in this round.
 Z9. WORKFLOW (advisor): (a) merge #86 as a checkpoint before this migration (owner's yes needed); (b) collapse sections R to Z into one decisions register and archive the superseded drafts; (c) evidence rule: "checked", "consulted", "verified" only with the command or the consult cited; (d) the per-order migration steps (grep map, one commit, guard pattern, register line, CI) go into AGENTS.md; (e) PR #86 CI: checked with `gh run list --branch check/full-repo-2026-12-14`: every commit's runs are success (quality and tests), so the empty result came from a stale query, not a missing workflow. Workflows trigger on pull_request (both files) and on push only to main.
+
+## AA. Owner's answers round 7 (2026-12-14). Labels are DECIDED unless marked APPLIED.
+AA1. DECIDED: 91 bond (100 ranked minus Eden minus 8). NOT YET APPLIED in creatures.md.
+AA2. APPLIED: the Unbind labels in the live files now carry the full names (kits, arc files, glossary). The moniker column is DECIDED, not yet in kits.md.
+AA3. DECIDED: dragon armor names Solacryn (Sepiroth's dragon mode) and Umbraxis (Melsche's dragon mode), combined Solacryn-Umbraxis. NOT YET in systems.md or creatures.md.
+AA4. DECIDED: third woman Irina Tovar, from Okarune (a fallen southern land of the Teeth; check: world.md lists Okarune as a land). NOT YET in characters.md or the glossary. Advisor: the name may read as Volkhovar; it needs a people's naming rule in world.md before it is applied.
+Revised names (advisor's collision and sense checks): Halvenor and Velnaria are retired (Halveren and Veil too close); Mirvane is retired (vane collision with Thorvane); Serenthe's "the" root is retired; Caldrune is retired (rune collision). New second words, all grep-clean: Serenith (Auda), Eldrune (Tirra), Mirenne (Ressa), Sallowine (Mirren), Caldwyn (Orrin); Thorvane, Kessarin, Oeluri, Ivenmere, Sarrowen, Morgaun, Soravine, Veythrun stay.
+Monikers (1st / 2nd / 3rd; masters two; the advisor's collision list applied):
+| Person | Name | Monikers |
+|---|---|---|
+| Lysette | Auda Serenith | The Open Eye / The Sight That Sees / The Truth Unbound |
+| Rowan | Tirra Eldrune | The First Light Road / The Dawn Vanguard / The Sun Unbroken |
+| Clara | Ressa Mirenne | The Living Root / The Verdant Hand / The Green Tide |
+| Valerius | Esk Thorvane | The Verdict That Binds / The Law Sealed in Iron / The Last Word |
+| King Theodric | Orrin Caldwyn | The Oath That Stands / The Crown Unbroken |
+| Duke Aldous | Durn Kessarin | The Sentenced Hall / The Iron Oath |
+| Felix | Vant Oeluri | The Path Unseen / The Hunter's Dusk / The Trail Eternal |
+| Ysolde | Cathra Ivenmere | The Unwritten Name / The Name Restored |
+| Seraphine | Vael Sarrowen | The Mask That Speaks True / The Hall Unsworn / The Mask Unmade |
+| Okoru | Hesk Morgaun | The Iron That Holds / The Iron Mercy |
+| Hildegard | Mirren Sallowine | The Orbs That Hold the City / The Gray Sanctuary |
+| Ishani | Ilm Soravine | The Sleep of Many / The Dream Unbarred / The Waking Sea |
+| Eden | Evrin Veythrun | The Night's Cleaver / The Eclipse Fang / The Crown of Shadow |
+Eden's first moniker is no longer "The Fang of Void" (Y1 is superseded by this table).
+Newcomers (Hiraga Ren, Sigrun Vold, Irina Tovar): no Unbind yet. Each still needs a kit, three awakenings and a five-arc ladder (a0 = 3); not written.

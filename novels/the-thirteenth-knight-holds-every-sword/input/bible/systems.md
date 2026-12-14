@@ -248,7 +248,7 @@ The registry cannot read beings it did not birth. Eden sees the Pillars' roles o
 #### 13. Signature attacks and the label
 - A signature attack is a person's rare, decisive move. One per person at first; more unlock later for a story reason (a test, a loan, a new stage).
 - Ordinary technique (named moves such as Wing Catch, Shadow Reach, Shadow Swing, Cold Gust, Shadow Lock, Shadow Step) can carry the label on its first use and when it decides a fight.
-- LABEL FORMAT (owner order 2026-11-26, replaces the old "once, max 2" rule): every NAMED weapon, ability, technique, signature or ultimate move, job and class is written **[Name]** in bold with square brackets, EVERY time it is named in narration or in an on-page reading, not only the first time. Examples: **[Inead]**, **[Exa]**, **[Shadow Reach]**, **[Roof Cut]**, **[Gold Bolt]**, **[Witness]**, **[Black Lancer]**, **[Knight]**, **[Unbind: Evrin]**. Nameless things stay plain ("a sword", "a spell").
+- LABEL FORMAT (owner order 2026-11-26, replaces the old "once, max 2" rule): every NAMED weapon, ability, technique, signature or ultimate move, job and class is written **[Name]** in bold with square brackets, EVERY time it is named in narration or in an on-page reading, not only the first time. Examples: **[Inead]**, **[Exa]**, **[Shadow Reach]**, **[Roof Cut]**, **[Gold Bolt]**, **[Witness]**, **[Black Lancer]**, **[Knight]**, **[Unbind: Evrin Veythrun]**. Nameless things stay plain ("a sword", "a spell").
 - IN SPOKEN DIALOGUE the name is ALSO **[Name]** (owner order 2026-11-26: "benar"): "Draw **[Inead]**," she said. Ordinary nouns ("a knight") stay plain.
 - The class/job reading that appears in Eden's head is the bold bracket too: **[Knight]**, **[Black Lancer]**. The old italic reading is retired.
 - The first use gets the first-use description in the SAME scene (look, body, effect, limit). Later uses: the label plus one fresh detail. The label never replaces description.
@@ -299,7 +299,7 @@ The registry cannot read beings it did not birth. Eden sees the Pillars' roles o
 | Belozerov | [Zhar] | cane-sword and a thread | a puppet's hand strikes for him | cuts his own years | per arc outline |
 
 #### 14. UNBIND: the awakening (bankai-like growth; owner revisions 2026-12-06, 2026-12-13)
-Name history: first proposed "Ondra" (with Kaith, Uvar); the owner rejected it as too occult and asked for a plain, strong keyword in the style of TCG keywords (Manifest, Advent). Chosen 2026-11-25: **Unbind** (the act: "Unbind"; the state: "Unbound"; label **[Unbind: Name]**, for example **[Unbind: Evrin]**). The Awakening names (Evrin, Auda, Esk...) are fixed by the owner (2026-12-01, decisions 21); the table is in bible/kits.md.
+Name history: first proposed "Ondra" (with Kaith, Uvar); the owner rejected it as too occult and asked for a plain, strong keyword in the style of TCG keywords (Manifest, Advent). Chosen 2026-11-25: **Unbind** (the act: "Unbind"; the state: "Unbound"; label **[Unbind: Name]**, for example **[Unbind: Evrin Veythrun]**). The Awakening names (Evrin, Auda, Esk...) are fixed by the owner (2026-12-01, decisions 21); the table is in bible/kits.md.
 
 What it is: a personal peak release where a person's Tenet breaks its usual limit while its Law still holds. It is not a one-time miracle and not a stat rank. It is like a bankai: it grows stronger with training, familiarity, and repeated use. A good matchup or terrain can still beat it.
 

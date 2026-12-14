@@ -103,3 +103,9 @@ Goal: other main characters get concrete, scene-usable ability/weapon detail (no
 - **Hildegard (three gray orbs)**: defensive/observation orbs, control space and warnings; concentration-limited.
 
 Rule: every major fight gives allies clear tactical contributions (not just Eden). Show limits/costs on page.
+
+
+## Eden as commander: squads and Pillars (owner order 2026-12-14)
+On a mission Eden fights as a general first. He sets a cordon before he moves: three posts (one squad each) at the approaches, a Pillar at the strongest post, and a clock (the lamp, the bridge, the tide) that he states aloud. He gives short orders (one word, one hand sign), and the squads fight as one team: the lancer holds the line, the shield takes the blow, the Pillar strikes the commander's target. He takes a fight himself only when the cordon holds and the clock allows it. Cost: the squads take the blows he avoids; a lost post changes the plan. A mission card names the posts, the Pillar, the clock and the order words.
+## Eden and Melsche: chess in dreams (owner order 2026-12-14)
+In the dreams of the Void, Eden and Melsche play chess on a board that is also a battlefield: each piece is a squad, each move a cordon. Melsche never fights him for real; he plays. The games are how Eden learned to read a field, a clock and a flank before he draws. The habit shows on the page as a short line of thought (one move ahead, two posts ahead), never as a list.

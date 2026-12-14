@@ -377,3 +377,27 @@ A Veil looks right at first and wrong the longer you watch. Skin like paper; one
 #### Public silence (owner order 2026-11-29)
 
 The public knows the Pale, the Wall, the silence and "bad luck". It does NOT know that things wear human faces. Veil and graft reports go into Form 13-B, sealed by the Crown Register and the Crown Police. Open panic would empty the food lines, start a run on the wells, and give the Ashen Crowns proof that the crown hides the Void Host. Newspapers write "lawlessness" (ch 27), never "Veil". A character who says "Veil" in a crowded room creates a problem, not a solution. In a scene, one of the two tells does the work: the middle name a Veil cannot say, or the gray eye in clean light.
+
+## Mana beasts (owner order 2026-12-14): wild creatures mutated by mana
+Kind: FACT (this section is the catalog; the rule for every mana beast). Names follow the owner's example of field-hunting catalogues. Each name passed the grep check (0 hits before this section).
+**The rule.** Mana veins and wells mutate ordinary beasts. A mana beast is never a monster from another world: it is a creature of Elysmar whose body took in mana. Raw, a mana beast is poisonous to eat: its flesh, blood or gland carries a mana bloom that burns the throat, stops the heart's rhythm, and in strong cases blackens the tongue. Cooked or treated by a licensed apothecary (the Medical Corps's trade, Order of the Lamp) or a Hallowcrest herbalist with a stone-lit still, the same part becomes an elixir, a salve, or a medicine. The treatment is a process with three steps: bleed, bloom-strain, slow-boil. Skipping a step leaves the poison. Only a trained handler may cut one; an untrained hunter who eats one dies (scene rule: show the burning first, then the remedy).
+**Who uses them.** Medical Corps (cures and salves), knight orders (field stamina and fire-proof salves), Ashen cells (poisons from raw bloom, grafted into victims as Gray Grafts' cover), the Pale-clinics (remedies for Pale sickness, arc 12 onward).
+**The catalog.** Name; kind; raw effect; treated form; where it lives; first arc on the page.
+| Name | Kind | Raw (poison) | Treated (use) | Lives | First arc |
+|---|---|---|---|---|---|
+| Glimmerhorn | a stag with a horn of light | the horn's bloom stops a heartbeat for a minute | a horn-essence elixir that steadies a heart in shock | the north forests of Verandel | 4 |
+| Rathvine | a vine beast that climbs and ropes | sap blinds for an hour | the vine's root becomes a salve that closes scars | the marsh edges (Solmarch lowlands) | 2 |
+| Mossfang | a moss-furred wolf | fang venom freezes the blood in the veins | a fang tonic that warms cold wounds | the Crownspine snowfields | 9 |
+| Ashmaw | a fire-breathing lizard | its gut burns the throat black | the ash-gland becomes fire-proofing salve for armor and gloves | the Okarune hills | 14 |
+| Emberlark | a bird that nests in lamp-smoke | its feathers carry a smoke poison | the feathers, boiled, become a sleep draught for the sick | the lower city roofs | 3 |
+| Sunspore | a mushroom colony that grows on light | spores blind | the cap becomes a lamp-oil that lasts a night | the Lumen temples' gardens | 5 |
+| Thornback | a tortoise with spiked shell | the shell's dust cuts the lungs | the shell, ground and pressed, is a plate-salve against the Chill | the Akizane coasts | 11 |
+| Glowtusk | a boar with light-tusks | the tusk bloom burns the skin | the tusk becomes a fever medicine | the Verandel farms | 2 |
+| Sporeskiff | a flat jelly that glides on water | its slime paralyses | the dried jelly is a bandage that stops bleeding | the lake shores (Silverfell lake) | 6 |
+| Driftray | a manta that swims in mana-storms | the barb delivers a numbing bloom | the barb, sharpened, becomes a ward-needle used by Medical Corps | the Middle Sea | 8 |
+| Frostgill | a fish with frost-scales | its scales freeze the throat | the scale-powder is a cold-cure for the Pale-touched | the Narrow Ice | 12 |
+| Bellmoth | a moth with a chime-wing | its dust deafens for days | the wing-scales steady nerves (the calming draught) | the Solmarch bell towers | 3 |
+| Mireback | a turtle-like swamp beast | its musk is nerve-poison | the musk, cut with honey, is a painkiller | the Verandel marshes | 7 |
+| Quillbloom | a bloom that shoots barbs | the barb tips carry a slow poison | the barb-root is a blood-cleanser | the dry hills of Ruhnmara | 10 |
+| Stormtail | a lizard that rides lightning | the tail's charge stops the breath | the tail-gland is a storm-battery seed for lamps | the Jayavara isles | 13 |
+Rules for the catalog: a new mana beast needs a row here (name, raw, treated, habitat, arc) before it appears on the page. No mana beast is a spirit: spirits are bonded beasts from Stillwater (creatures "Spirits and bonds").

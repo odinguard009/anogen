@@ -928,3 +928,12 @@ OPEN (not yet polished; the owner asked for a full polish, which is larger than 
 - Clara's spirit and whether Ishani is a Hallowcrest student.
 - Solacryn and Umbraxis are proposed names, not yet in the owner's approved list.
 - Several older files still carry pre-round-7 wording (for example the masters' first-unlock lines in kits and the older Unbind rules); a full read is needed.
+
+### 2026-12-14: mana beasts, Eden as commander, chess in dreams (owner order)
+APPLIED (CI green; setting_audit 0; novel_checks 0):
+- creatures.md "Mana beasts": the rule (raw poison; treated form is an elixir, salve or medicine; three steps: bleed, bloom-strain, slow-boil) and a catalog of 15 named beasts with raw effect, treated use, habitat, and first arc. Names are new (grep 0 hits before writing). Rule: a new mana beast needs a row before it appears on the page.
+- combat.md "Eden as commander": cordon of three posts, a Pillar at the strongest post, a clock stated aloud, short orders, squads fight as one team.
+- combat.md "chess in dreams": Eden and Melsche play on a board that is also a battlefield; Melsche never fights him for real (consistent with the existing Melsche sparring entry).
+OPEN:
+- The Pillars' role in cordons is not yet reflected in arc cards; it is for the card writer.
+- Whether any mana beast is used in arc 1 (none yet; the catalog's first arc column is a plan).

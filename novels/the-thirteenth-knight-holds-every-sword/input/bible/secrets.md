@@ -6,7 +6,7 @@ Kind: FACT | Owns: hidden truths (what is true but not yet known) | Not here: wh
 Reveal arcs, plants and mechanisms: input/outline/reveals.md (wins on placement). Guards: rules/reveal-guard.json.
 
 - A middle name links a person to the planet's mind (Aiwa) and gives one planetary power; Veils cannot speak anyone's middle name | known by: the Dragon, the Tutor, the Mother | reveal: hints arcs 1-6, explicit arc 12 (reveal-guard middle_name_planet)
-- Eden is the hooded stranger of arc 1 ch 1, the Thirteenth | known by: Eden, the king, Ysolde, the Duke | reveal: the reader in arc 1 ch 8 (owner order 2026-12-14); Felix by choice in arc 1; Lysette in arc 3; the public in arc 16 (reveal-guard eden_thirteenth)
+- Eden is the hooded stranger of arc 1 ch 1, the Thirteenth | known by: Eden, the king, Ysolde, the Duke | reveal: the reader in arc 1 ch 8 (owner order 2026-12-14); Lysette in arc 3; the public in arc 16 (Felix does not learn it from Eden; owner order 2026-12-14: no Felix reveal needed) (reveal-guard eden_thirteenth)
 - A few Vault weapons from the Long Day rest in friends' shadows by Eden's choice ([Shadow Keep]) | known by: Eden | reveal: arc 15 (reveal-guard kept_weapons)
 - Corentin Hollen was a Veil; the Thirteenth killed it | known by: Eden (face only), Ysolde | reveal: arc 3 (Lysette, from the file)
 - The Tailor sits on the Ashen Crowns high council in Norhaven and stays outside Solmarch in arc 1 (owner order 2026-12-14: outside Solmarch if possible) | known by: nobody in Solmarch | reveal: arc 3
@@ -35,7 +35,7 @@ Reveal arcs, plants and mechanisms: input/outline/reveals.md (wins on placement)
 - Ysolde: holds the operator's card and Lysette's copied slip (arc 1 ch 9, 17). The duty sheet is in the Committee box from ch 2 (owner order 2026-12-14, R7).
 - Lysette: suspects the handwriting was copied (ch 5); reads Corby's statement (ch 29); holds a Witness replay of white light where Eden stood (ch 44).
 - Valerius: knows Eden hides strength (ch 16); it is suspicion only.
-- Felix: knows Eden is more than he says and chooses not to ask (ch 28, 41-44).
+- Felix: a witness who saw a hood and a black plate at ch 26 and does not know who it was (owner order 2026-12-14) ask (ch 28, 41-44).
 
 #### Where gear and spirits come from: three layers (bible/systems.md)
 - Public: Raiments and relics come from "the Vault"; spirits come from the deep mana veins.

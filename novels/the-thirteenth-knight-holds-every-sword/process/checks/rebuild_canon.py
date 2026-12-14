@@ -114,11 +114,17 @@ RETIRED = [
     (r"\[Unbind: (Auda|Tirra|Ressa|Esk|Durn|Vant|Cathra|Vael|Hesk|Mirren|Ilm|Orrin|Evrin)\]", "one-word Unbind names are retired; use the full name (owner order 2026-12-14)"),
     (r"keeper.s mantle|keeper.s lattice|vault conduit|aultra", "retired generic or unapproved names (owner order 2026-12-14)"),
     (r"before worlds|pour into every world|devoured worlds|every world eaten|dead world", "Nexus-leak phrasing: the Ten keep the balance of Elysmar (owner order 2026-12-14)"),
+    (r"Spotlight: [0-9]", "chapter-number spotlight pins are retired; the arc card sets them (owner order 2026-12-14)"),
+    (r"breaks their bodies to make the first humans of all races \(existing canon", "the dated order in world-lock 19 places the first humans; no generals in the same bullet (owner audit 2026-12-14)"),
+    (r"Murk[^\n]{0,40}carries \[Nera\]|Murk and \[Nera\] act as one", "the rifle [Nera] is called by the Vault Card locker, not carried by Murk (owner audit 2026-12-14)"),
+    (r"\b(?:ch|chapter)\s?\d{1,4}\b", "chapter numbers are not fixed facts; cite the arc card (owner order 2026-12-14)"),
+    (r"\bat \d{3}\b", "three-digit chapter pins are retired; cite the arc card (owner order 2026-12-14)"),
     (r"sunward guard", "Sunward Guard is retired; Sanctuary Wardens (owner order 2026-12-13)"),
     (r"\bBR 550\b|more than 600 years|500-600 years", "the Breach is BR 1050; the invasion is more than 1000 years old (owner order 2026-12-14)"),
     (r"(a|the) veil( of the [a-z ]*cell)? killed liora|veil of the [a-z ]*cell killed her", "Liora was killed by a Hierarch, Vennaq, not a Veil (owner order 2026-12-14)"),
 ]
 RETIRED_NEG = re.compile(r"\b(retired?|superseded|replaces|no longer|not|never|no|former|old|was|were|negated)\b", re.I)
+PIN_PATTERNS = (r"\b(?:ch|chapter)\s?\d{1,4}\b", r"\bat \d{3}\b")   # the two chapter-pin rules added 2026-12-14
 RETIRED_EXEMPT = ("output/archive/", "proposals.md", "process/decisions.md", "process/records/plot-audit.md", "process/records/releases.md")
 
 
@@ -127,8 +133,11 @@ def retired_problems(name, text):
     out = []
     if name.startswith(RETIRED_EXEMPT):
         return out
+    pins_checked = name.startswith(("bible/", "rules/world-lock"))   # chapter-number pins are checked only here (owner order 2026-12-14)
     for i, line in enumerate(text.split("\n"), 1):
         for pat, msg in RETIRED:
+            if pat in PIN_PATTERNS and not pins_checked:
+                continue   # outline/ arc cards and the other folders may keep chapter numbers
             for m in re.finditer(pat, line, re.I):
                 before = re.split(r"[.;]", line[max(0, m.start() - 40):m.start()])[-1]   # same clause only
                 after = re.split(r"[.;]", line[m.end():m.end() + 40])[0]

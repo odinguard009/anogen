@@ -439,3 +439,11 @@ Columns: arc (title); Hierarch seat on the page; the human face of the arc; the 
 | 15 | The Last Door | none new | Kell; the fusion | Eden's fusion (Aster and Umra; armor name open) | Kell's ending | the Last Door | THIN: add a beat in which Orm's reserve line is tested |
 | 16 | Names Returned | none (Ulmereth's last seat) | Ulmereth's end; the covenant | Eden's final step | Melsche's Nexus origin (secret until here) | the covenant passed on | THIN: add a beat where the lid is passed to Eden |
 Notes: arcs 2, 5, 15 and 16 are thin (no fresh element). Owner authorized widening (2026-12-14: widen if too narrow, without bertele-tele); the flag column gives the beat to add in each, to be carded later. The table is a proposal. The beat sheets are not rewritten.
+
+## AC. Items the owner must decide (audit 2026-12-14; nothing applied)
+- O1. Irina Tovar's homeland and naming custom. Canon: the southern land beyond the Teeth fell to the Hush (world.md: Okarune about 97% Pale; only Mansakar's highlands hold). Question: name the fallen nation (or keep "Okarune") and confirm her family-first naming custom (kits.md, the newcomers).
+- O2. "The Maw" is named in world-lock section 17 and world.md (no sea route into it) but nowhere defined. Question: what is it?
+- O3. "Ilune" is a relic loan (systems.md, the allies line; combat.md) with no glossary entry. Question: which relic and whose?
+- O4. The Ashen Crowns Regent after Count Merrow is silenced by the Tailor's trap (arc 3). Question: who leads the Ashen Crowns after arc 3?
+- O5. Valkyrie Marshal Aethra (combat.md) has no profile in characters.md. Question: add her profile, or cut her?
+- O6. Owner-decided this round, to confirm or reverse: Ysolde's age (48, was 38, so she can forge papers as a clerk in PR 86); Merrow silenced in arc 3 (no trial); the Chancellor renamed Grady Owen Corrow (was Marsh, clashing with Ione Marsh); Ilsabet's weapon named [Gryle].

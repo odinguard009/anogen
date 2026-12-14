@@ -946,3 +946,85 @@ APPLIED (CI green; setting_audit 0; novel_checks 0):
 OPEN: arc cards do not yet place these lessons; the card writer places them by arc.
 - 2026-12-14 correction: Eden does not hide in his own shadow when he fights alone; he fights in front, calls Umra, and commands Void Knights (two or three) to hold his flank and watch nearby shadows (combat.md, owner order).
 - 2026-12-14 (owner): Eden fights the main threat alone; his Void Knights and Sleeping Legion take the lesser enemies and protect people (Jinwoo's shadow-army model, researched on the Solo Leveling wiki). combat.md 'When Eden fights with his army'.
+
+### 2026-12-14: audit round (after merge of PR 86; advisor consulted, first audit consult)
+APPLIED (CI green; novel_checks 0; setting_audit 0; reveal_guard 0):
+- One dated order for the deep history (world-lock 19): the first humans come from the dragons' broken bodies long before the Breach; the Pillars come from the war at BR 1050. Timeline and world.md point to it.
+- Garbled and stale cosmology: "Why the Breach" (Ulmereth stirs, Melsche's void holds the lid); gods' arc cluster marked retired; "last war against the Hush"; Hush described as Ulmereth's substance.
+- Chapter-number spotlight pins in combat.md replaced by "set by the arc card" (guard added).
+- Reveal guard: Exa has its own entry (first_allowed 42); eden_thirteenth no longer matches Exa; melsche_nexus interim 1500 (placeholder beyond arc 15; re-pin at arc 16).
+- Combat and creatures: Eden takes the main threat himself while his Void Knights take the rest (the Jinwoo model).
+- brief.md: Shadow Reach limit and no-limit lines marked superseded; the Long Day moved to arc 14 with chapter numbers left to the card.
+- Felix's rifle Nera is called by his Vault Card locker, not carried by the panther (creatures, kits; guard added).
+- Masters' column header: "Shown on page; masters hold it from the start".
+- "Why Wren is safe" written in timeline (Wendell left Silverfell at PR 103; reported routines, not faces).
+- Vault Lantern moved to arc 11 (floors 4-6 open in arc 11).
+OPEN:
+- Clara's spirit; whether Ishani is a Hallowcrest student.
+- Full read of every bible file and every arc header (this round read and fixed the lines the advisor named, plus grep sweeps; not a complete line-by-line read).
+- Newcomer kits (armor, weapon, spirit), glossary roots, and Okarune's people and naming rule.
+- Proposals R-AB archive history file and the compact decisions list (process cleanup, not yet done).
+
+### 2026-12-14: audit round, second pass (advisor second audit consult; owner: resolve everything, pentingkan logika)
+APPLIED (CI green; novel_checks 0; setting_audit 0):
+- Spotlight lines in combat.md rebuilt without chapter numbers (the earlier regex had garbled them).
+- Dated order aligned: timeline "Before humans" now follows world-lock 19 (exile, covenant and dragons, first war, Devouring, Binding about BR 4050, first humans, Breach BR 1050).
+- "Why Wren is safe" corrected: Wendell is the house physician until PR 104; his reports are void after his death as a traitor; the heir is raised in the north from PR 107; Eden enters Hallowcrest PR 108 under the forged Thornmere cover.
+- Exa may be named from ch 8 with Umra (logic: after the reader learns who he is, a nameless lance for 34 chapters makes no sense); its full first use stays at ch 42. Guard and techniques updated.
+- Vault Lantern renamed Vault Beacon (collision with Lantern); Eden's third moniker The Dusk Sovereign (The Crown of Shadow collided with Crown of Nothing).
+- Newcomers completed: class, job, armor, weapon, spirit (bond through the Year 6 contract), Tenet, monikers, staggered ladders (Ren 4/7/10/14; Sigrun 6/9/12/15; Irina 5/8/11/14). Ren's Tenet is Quietsteel (Stillcut collided with Silent Cut); Irina's Tenet is Gravewatch (not a healer, so no duplicate of Clara).
+- Glossary "Round 7 names" added (roots and meanings for Ulmereth, Vennaq, Ivrann, Solacryn, Umbraxis, Eclipse Sovereign, Duskwreath, Halcyon Net, Sepiroth Thread, Ward-Plate V, Vault Beacon and the newcomers).
+- Sallowine's root fixed (willow, not pale).
+DECIDED (delegated; logged for the owner's veto):
+- Clara has no spirit in canon; the owner asked for the gap to be filled, so spirit names for her are a PROPOSED name only: none written yet (next pass).
+- Ishani is not a Hallowcrest student; she bonds through Saravant's own rite (Thalin is her spirit, already in canon).
+OPEN (not finished this round):
+- Full line-by-line read of every bible file, brief, novel.md, world-lock, secrets, reveals, series and the arc 1-16 headers. This round read the lines the advisor named and ran grep sweeps; it is not a complete read.
+- Clara's spirit name and kit lines; Ishani's rite text.
+- The older "animal" canon-check lines in creatures (partly fixed) and the Origin-plot bond line.
+- Proposals R-AB archive and a compact decisions list; AGENTS.md update; techniques and romance-pairs resync; widening beats for arcs 2, 5, 15, 16.
+
+### 2026-12-14: armor names for every named fighter, Clara's spirit, full-read pass (partial)
+APPLIED (CI green; novel_checks 0; setting_audit 0):
+- Every named armor in kits.md has its own name, and the coverage clause now reads "head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots)". Names checked by grep (0 hits; Doorwright had 2 and was renamed Gateweave Shroud): Sablerune Coat (Lysette), Crimson Bastion (Rowan), Greenwild Hood (Felix), Mirrorbloom Robe (Clara), Iron Edict Plate (Valerius), Scarlet Mimic (Seraphine), Lullaby Shroud (Ishani), Undercroft Mail (Okoru), Ward-Glass Robe (Hildegard), Sevar (Aldous), Crown Stagplate (Theodric), Starfall Cloak (Ysolde), Scalebright Plate (Beatrix Hollen), Redwall Bastion (Valdis), Tidecore Scale (Mereaux), Greenhedge Mail, Spirewoven Robe, Open Hand Robe, Stormfall Plate, Amberway Robe, Forgebrass Plate, and the twelve Pillar armors (Nihra; Herald Umbra; Tidecore Plate; Breakwall Plate; Frostbloom Mail; Gateweave Shroud; Longshade Plate; Hushless Plate; Gatewall Plate; Nightcloak Shade; Gatewarden Plate; Bellknell Shroud). Newcomers: Kagehira Lamellar (Ren), Runeshield Plate (Sigrun), Ward-Tag Coat (Irina). Eden: Ward-Plate V, Umra, Aster, Eclipse Sovereign.
+- Clara's spirit: [Thistlehare], a mechanical mythic hare of green moss-plate (kits, creatures per-character list).
+- novel.md N8: sixteen arcs adopted (R14), not "OPEN".
+- Earlier in this round: dated order, Wren safety, Exa from ch 8, Vault Beacon, Dusk Sovereign, newcomers' kits, Felix's rifle via the Vault Card locker.
+NOT DONE (honest):
+- A full line-by-line read of every bible file, brief.md, secrets.md, reveals.md, series.md, world-lock.md (47 KB) and the arc 1-16 headers. This pass read novel.md in full and fixed the named defects; the rest was checked by grep sweeps only.
+- Naming rule and people for Okarune beyond the one-line custom in kits.md.
+- Armor names for minor figures without a fight role (Court dress, "None" lines) are left as they are, by design.
+
+### 2026-12-14: chapter pins retired from the bible; full bible read (owner order: pins are examples only; read every bible file)
+SOLUTION (applied): chapter numbers are not canon facts. They live only in outline/ (the arc cards) and in the machine rules (reveal-guard.json, the reader-reveal chapter), where a plot change can be made in one place. The bible, brief and glossary now say "the arc card", "the arc 1 card", "early in arc N" or a causal order.
+- Removed: every "(ch N)", "ch N-M", "at N", "chapter N" pin in bible/*.md, brief.md, rules/world-lock.md, outline/series.md, outline/reveals.md (except the reveal-guard machine rule and arc cards). Timeline PR pins kept (PR is the year, not a chapter).
+- Guard added: rebuild_canon.py flags "ch N", "chapter N" and three-digit "at NNN" pins in bible/ and rules/world-lock.md (other folders keep their chapter numbers).
+- Reader-reveal: the bible said "before ch 42" in places; the reveal is the reader-reveal chapter in arc-1.md (ch 8, reveal-guard first_allowed 8). All bible text now points to the arc card.
+READ (bible, file by file; 15 files): premise, relationships, secrets, characters, groups, timeline, creatures, world, combat, equipment, appearance, brief, systems, kits, glossary. Read in full, not by grep.
+FIXED from the read (conflicts found):
+- creatures: "seven Hierarchs" -> twelve seats (the seat table is the one home); Layer-3 table rebuilt to seats (Tidewright = Seat III, Ashen Choir = Seat V; Thousand Mouths removed); Thrennos is a Colossus, not a Hierarch; spirits: humanoid forms are not used in the story (the "one in a hundred" line removed); bonds form at the Year 6 contract (arc 3), not arc 1; Pillars: two open late (XI arc 13, XII arc 14), not "three not yet opened".
+- Felix's rifle: stored in his Vault Card locker and called by the card; the panther does not carry it (creatures, equipment, systems, kits, world agree).
+- Ysolde: age 48 (was 38) so she can be a clerk at PR 86 (timeline).
+- Merrow: silenced by the Tailor's trap in arc 3 (groups.md no longer says he is tried).
+- Eden's powers: Door and Gate are god powers, not Tenets (kits corrected); Corvine is Door gear, not a spirit (world, systems).
+- Okoru's job: Iron Fist (not Grappler); Seraphine's job: Red Blade (rapier retired).
+- Duke Aldous's weapon: [Garr] (combat had [Kav]).
+- Armor renames carried into the Pillar table and the systems class table; Bertram's and Greta's names set; every named armor now has a head-to-toe coverage clause.
+- Gold Bolt charge: 2 minutes everywhere (brief had 5).
+- Unbind: Full Awakening is the second awakening; third awakening is main-circle only; Eclipse Sovereign is the third awakening (arc 16); the Aster Keeper fusion (arcs 14-15) is a Raiment change, not an awakening.
+- Dead references fixed: systems "section 18/19" (none exist), "LOAN vs UNBIND", "Traceveil", "Iron Sleeve", "Red Masque", "Forge Brass" renamed in the systems tables.
+- Stale tags: "PROPOSED" removed from Vennaq (decided: seat II); Ilune, Gryle (stray name removed), Aethra (character with no profile; to add).
+- Glossary: Chancellor renamed Grady Owen Corrow (no clash with Ione Marsh); Round 7 entries; newcomers' names and weapons registered; "seven known" Hierarch count -> twelve seats.
+NOT DONE (honest):
+- rules/world-lock.md (47 KB) and process/records were checked by grep and by the chapter-pin sweep only, not read line by line. The owner asked for the bible file by file; world-lock is the rules file and needs its own pass.
+- Open for the owner: "the Maw" (world-lock section 17 and world.md) is named but not defined anywhere else; "Ilune" (a relic loan in systems.md line 567) has no glossary entry; the Regent's successor after Merrow's death is not decided; Aethra (Valkyrie Marshal) has no profile.
+- The owner's Indonesian opening line "Hampir saja aku merayakan pesta makan malam" is kept as the owner's words in brief.md; the English on the page is in premise.md.
+
+### 2026-12-14: advisor review of the bible batch (fixes applied)
+- GUARD: the new chapter-pin rule had switched off three older RETIRED entries outside bible/ (their messages mention "chapter"). Now only the two new pin patterns are scoped to bible/ and world-lock (PIN_PATTERNS in rebuild_canon.py). Planted tests added in tools/test_tools.py (pins fire in bible/, not in outline/; older guards still fire in outline/).
+- WORLD-LOCK: "seven Hierarchs" -> twelve seats; Arc 10 renamed "The Twelve Seats" in timeline, series, arc-10 card and reveals.
+- COMBAT: growth ladders restored as arc placements from canon (Auda arc 3, Eyra arc 11, Seedtime arc 14; Ilm arc 10; Ashkar arc 12; Wellspring arc 12; Clara taken arc 8; Vehra arc 13-14; the Long Day arc 14). Placements marked "late arcs" or "war arcs" where canon gives no arc; the arc cards decide.
+- BRIEF: restored the owner's original lines, each with a "Superseded 2026-12-14" note (not rewritten).
+- KITS: Ilsabet Rorke restored (Gryle ice-axe, Hrak skill, Crown of Kaldmark); Han's Tenet is stone (Living Mountain), not water; Thrennos rings silence (Seat III drains the strait); Okarune wording now points to world.md and proposals.md O1.
+- GLOSSARY: Husk = gray, many-jointed, eyeless swarming Hushborn; [Rill] in holsters, not a flat case; [Umra] costs Chill only.
+- Owner questions logged in proposals.md section AC (O1-O6).

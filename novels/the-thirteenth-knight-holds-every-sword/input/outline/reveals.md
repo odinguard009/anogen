@@ -8,13 +8,13 @@ Rebuild v5 (owner order 2026-12-13): reveals are placed by ARC. A chapter number
 ### Reveal ladder by arc (rebuild v5)
 | Secret | Hint | Evidence | Confirm (who learns, how) |
 |---|---|---|---|
-| Eden is the Thirteenth (reader) | arc 1 clues (arc-1.md section 2) | the gold seam, "Fine.", the forearm bruise | arc 1 ch 8 (the reader sees him disarm, alone in the rafters) |
+| Eden is the Thirteenth (reader) | arc 1 clues (arc-1.md section 2) | the gold seam, "Fine.", the forearm bruise | arc 1(the reader sees him disarm, alone in the rafters) |
 | Eden is the Thirteenth (Lysette) | arc 1 Witness light; arc 2 his absences | arc 3: her own evidence from the sealed hall | arc 3: she tells him what she knows; he does not deny it; the rupture |
-| Eden is the Thirteenth (Felix) | arc 1 | arc 1 ch 41-44 | chosen silence in arc 1; Eden tells him in arc 4 |
+| Eden is the Thirteenth (Felix) | arc 1 | arc 1| chosen silence in arc 1; Eden tells him in arc 4 |
 | Eden is an Argentine (reader and friends) | arc 1-2 (the king's look, a gift from home) | arc 3 (a letter Ysolde keeps) | arc 3 graduation, by Eden's own choice, in public |
 | The Black Reaper is Eden (public) | rumors from arc 2 | arc 10 (the Void Host seen) | arc 16 (he chooses to be known) |
 | Corentin was a Veil; Eden killed it | arc 1 (the missing page) | arc 2 (the rescue rule, Pella) | arc 3 (Lysette, from the file) |
-| Strent is innocent; a forger copies his hand (owner order 2026-12-14) | arc 1 (the clerk's hand, ch 5 and 17) | arc 2 | arc 2 |
+| Strent is innocent; a forger copies his hand (owner order 2026-12-14) | arc 1 (the clerk's hand, arc 1 card) | arc 2 | arc 2 |
 | Merrow is the Regent | arc 1 (his note), arc 2 | arc 3 | arc 3 (the sealed hall) |
 | Rowan is Lirenne's lost heir | arc 1 (circled twice) | arc 2 | arc 3 |
 | Liora made Umra's lattice and reforged Inead | arc 1 (feather), arc 6 (maker's mark) | arc 6-10 | arc 11 (the deep Vault; her letter) |
@@ -50,7 +50,7 @@ Confession and first kiss: arc 12 (private, after a hard but settled talk; Lyset
 | 5 | a false order can split an empire | the Banner exercise |
 | 8 | Veils target witnesses and test response times | the courtroom face |
 | 9 | Mawgates, Choirs and Veils work together on infrastructure | seven attacks |
-| 10 | seven Hierarchs, seven different minds and dependencies | the map |
+| 10 | several Hierarch seats, each with a different mind and dependency | the seat map |
 | 12 | the Wound's true history | the Vault's records |
 
 ## Twists
@@ -66,8 +66,8 @@ The old twist ladders (by chapter) are archived (output/archive/superseded-2026-
 - Already dead before the story: Liora; Corentin Hollen (cannot be saved).
 
 #### Planned deaths (add only with a purpose line)
-1. Pella Dunmore (arc 1, ch 3-8): a Veil steals Pella's identity and Pella dies as a consequence (B1). The Veil wearing her identity is destroyed in the lake store (ch 8). The cost is permanent: identity theft kills the original human.
-2. Desmond Harrow, Crown of Gallowmarch (arc 1, ch 43): the graft's price; delivers the Tailor's message.
+1. Pella Dunmore (arc 1, early): a Veil steals Pella's identity and Pella dies as a consequence (B1). The Veil wearing her identity is destroyed in the lake store. The cost is permanent: identity theft kills the original human.
+2. Desmond Harrow, Crown of Gallowmarch (arc 1, late): the graft's price; delivers the Tailor's message.
 3. Count Lucan Merrow, the Regent (arc 3): silenced by the Tailor's trap; the Hush only uses humans.
 4. The Hierarch Vennaq (PROPOSED), who killed Liora (PR 104): wounded by the Duke, healed over fifteen years, and ended in arc 11 by the Duke and Eden together (owner order 2026-12-14). The mother thread closes with that battle. The Tailor enters Solmarch once, in arc 3, under a face, at the Assembly, and escapes (decided 2026-12-14; owner may overrule).
 5. Lord Marshal Gideon Valdis (arc 4): holds the frontier gate; passes the line to Valerius.

@@ -187,7 +187,7 @@ After the Devouring and the long war, Vehra wove a treaty: every god's will is s
 After the Devouring, Melsche wanted the eaten worlds' remnants ended (mercy); Sepiroth wanted them kept (memory). War across worlds. They coexist in Eden because they occupy different rooms of him: Melsche's essence is the outer wall that wraps his soul against the Rejection; Sepiroth lives behind the Gate, a door inside. Eden's own soul is the hall between them. They can only reach each other through him (the source of their bickering, and of the dream geography: the Tutor's board at the edge of nothing, the Dragon at the Vault gate).
 
 #### Why the Breach
-Melsche's weariness thinned the throne (BR 550, the Breach); Kaurveth's body pushed up at the pole, where Heaven Gate's nearness thins the sky. Vehra, through Volkhovar's oracle line, gave the Iron King the Rite (PR 93) to drag Melsche off his throne: with Ending gone and Keeping hidden, she could reweave the world without mortal will.
+Melsche's weariness thinned the throne (BR 1050, the Breach); Kaurveth's body pushed up at the pole, where Heaven Gate's nearness thins the sky. Vehra, through Volkhovar's oracle line, gave the Iron King the Rite (PR 93) to drag Melsche off his throne: with Ending gone and Keeping hidden, she could reweave the world without mortal will.
 
 #### Why the Rejection rejects Valkyries and Void-born
 Mana is Myrrhen's body; it accepts only what she birthed. Valkyries and Void-born are foreign. Eden lives because Void wraps him (absence cannot be refused). At the end Myrrhen accepts him (arc 16).
@@ -319,7 +319,7 @@ NAMING (owner order 2026-12-01; input/rules/world-lock.md section 3): the main n
 
 #### The Hush
 - Beneath the Void lies the Hush: sediment of everything the Void unmade but never finished erasing. Gray, soundless, starving remnants of dead worlds.
-- The Emperor of Void's throne pressed the Hush down. Over aeons he grew weary; his weight thinned. In BR 550 (the Breach) the floor cracked at Elysmar's south pole (the Wound), because Heaven Gate's nearness made Elysmar's sky "thin" there. The Hush rose: the First Breach.
+- The Emperor of Void's throne pressed the Hush down. Over aeons he grew weary; his weight thinned. In BR 1050 (the Breach) the floor cracked at Elysmar's south pole (the Wound), because Heaven Gate's nearness made Elysmar's sky "thin" there. The Hush rose: the First Breach.
 - PR 93: the Iron King's summoning dragged the Emperor across, through the Hush. The channel tore the Wound wider. Since then the Hush moves several times faster. Okarune and Selvara fell in those 19 years.
 - Hushborn eat mana and sound. Where they feed, land turns gray (the Pale), rivers still, birds drop silent.
 
@@ -337,7 +337,7 @@ It moves through the mana veins in rock. Fast on land, very slow over deep ocean
 - Choirs: bloated nodes that "sing" silence over a battlefield, killing voice commands and spell chants. Kill the Choir and sound returns in a rush.
 - Mawgates: living tunnels that move Husks under walls.
 - Veils: infiltrators.
-- Hierarchs: generals with human-level minds and a theme borrowed from a dead world. Seven known. General-class monsters and the key enemy figures are in `bible/creatures.md` (owner order 2026-11-29). In arc 1 the general is Tharn, the Nest-Keeper: a silhouette in ch 34 and a blocked nest in ch 42; never fought face to face in arc 1.
+- Hierarchs: generals with human-level minds and a theme borrowed from a dead world. Seven known; Vennaq (who killed Liora, PR 104) is unrecorded in the seven until the Duke names it (owner order 2026-12-14). General-class monsters and the key enemy figures are in `bible/creatures.md` (owner order 2026-11-29). In arc 1 the general is Tharn, the Nest-Keeper: a silhouette in ch 34 and a blocked nest in ch 42; never fought face to face in arc 1.
 - Kaurveth: never seen north of the pole. Secretly the fallen tenth Sovereign, god of Want (bible/creatures.md; reveal arc 12). The Hush is his body; his will is bound in a mortal, Ambrose Kell (reveal arc 13).
 
 #### Veils

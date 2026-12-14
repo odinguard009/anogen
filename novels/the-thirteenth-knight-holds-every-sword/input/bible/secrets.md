@@ -11,6 +11,7 @@ Reveal arcs, plants and mechanisms: input/outline/reveals.md (wins on placement)
 - Corentin Hollen was a Veil; the Thirteenth killed it | known by: Eden (face only), Ysolde | reveal: arc 3 (Lysette, from the file)
 - The Tailor sits on the Ashen Crowns high council in Norhaven and stays outside Solmarch in arc 1 (owner order 2026-12-14: outside Solmarch if possible) | known by: nobody in Solmarch | reveal: arc 3
 - Aubrec Wendell, the Argentine house physician, was a loyal Ashen Crowns member until Liora's kindness turned him; he warned the Duke about the Saltmill way-in (PR 104) | known by: the Duke | reveal: arc 11
+- SECRET (owner order 2026-12-14; reveal arc 16): Melsche, the Emperor of Void, is not born on Elysmar. He was a god of Nexus, exiled for disturbing its balance into a void dimension that existed before Elysmar had its name; Aiwa found that void and made a covenant with him; the covenant's terms are in secrets (PROPOSED: to be designed with the owner). Eden inherits it at the end.
 - The Hush regards Eden as unrelated to the Black Reaper and the Thirteenth Vigil (owner order 2026-12-14): no Veil connects Eden to the Black Reaper or the Thirteenth Vigil (owner order 2026-12-14) | known by: nobody | reveal: never on the page before arc 11
 - Gray Grafts are Hush flesh from the Tailor | known by: Merrow | reveal: arc 2
 - Volkhovar finances the Lanternhouse Compact | known by: Kell, Belozerov | reveal: arc 2

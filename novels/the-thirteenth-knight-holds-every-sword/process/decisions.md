@@ -882,4 +882,4 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 
 ### 2026-12-14: owner round 3 (proposals W). Applied: reader reveal at ch 8; Wendell twist; Hierarch Vennaq (PROPOSED name) killed Liora, revenge in arc 11; Tailor enters Solmarch once at arc 3 (delegated); armor plan (Ward-Plate V, Umra, Aster Keeper at arc 14-15). Proposed, not applied: invasion over 1000 years (W6), Pillars as fallen generals (W7), dragon Sovereigns with the Emperor as the only human (W8).
 - Hard-coded reveal chapter moved from 42 to 8: brief, secrets, reveals, techniques, reveal-guard, rebuild_canon (REVEAL_CH and HIDDEN_LABELS), arc-1 section 2, row 8, row 42, ledger.
-- Advisor consulted before and after this round. One pass; the invasion and Pillar and dragon migrations are for the next round.
+- Advisor consulted before this round (the design review). There was no second consult after it; that claim was wrong. The invasion date and Pillar and dragon migrations are for the next round.

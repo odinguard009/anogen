@@ -7,7 +7,7 @@ Kind: FACT | Owns: places, societies, institutions, daily life | Not here: speci
 
 ### World: Elysmar (compact rules; details are in the other bible files)
 
-**Planet.** Three times Earth's surface; seven continents in Earth's layout mirrored east-west. Halveren (Europe analog) north-center; Kesharra (Asia analog) to its WEST; Vastlund (North America analog) EAST across the Gray Gulf; Okarune (Africa analog) south past the Middle Sea; Selvara (S. America analog) south-east; Ruhnmara (Australia analog) south-west; Glaceren at the south pole. Year: PR (Pale Reckoning) 112, autumn. The invasion has lasted 10 generations, more than 600 years. The world adapted: Crown Wells, knight orders, the Southern Wall, and the Thirteenth Vigil exist to end it.
+**Planet.** Three times Earth's surface; seven continents in Earth's layout mirrored east-west. Halveren (Europe analog) north-center; Kesharra (Asia analog) to its WEST; Vastlund (North America analog) EAST across the Gray Gulf; Okarune (Africa analog) south past the Middle Sea; Selvara (S. America analog) south-east; Ruhnmara (Australia analog) south-west; Glaceren at the south pole. Year: PR (Pale Reckoning) 112, autumn. The invasion has lasted 10 generations, more than 1000 years. The world adapted: Crown Wells, knight orders, the Southern Wall, and the Thirteenth Vigil exist to end it.
 
 **Solar system (owner direction 2026-12-06; use sparingly).** 1 sun: **Solis**. 2 moons: **Aurel** (pale silver, larger) and **Nox** (smaller, darker gray). 7 planets orbit Solis including Elysmar: **Cinderis**, **Verran**, **Elysmar**, **Kharos**, **Thalme**, **Orvane**, **Yser**. Mention only when natural (calendar, navigation, myth, astronomy class).
 
@@ -23,7 +23,7 @@ Kind: FACT | Owns: places, societies, institutions, daily life | Not here: speci
 
 **Other realms.** The Void (nothing between worlds) was ruled by the Emperor of Void. Beneath it the Hush: starving sediment of unmade worlds. Above, Heaven Gate: realm of the Dragon Sepiroth and its Valkyries, keepers of the Sepiroth Vault.
 
-**Invasion.** Began more than 600 years ago at the south pole (the Wound). The Dragon pulled holy weapons into the Vault (Night the Relics Vanished). Hushborn spread through mana veins, turning land gray and silent (the Pale). Now 30% Pale. Deep sea slows them. Front stalls at Verandel's coast; public credits the Southern Wall.
+**Invasion.** Began more than 1000 years ago at the south pole (the Wound). The Dragon pulled holy weapons into the Vault (Night the Relics Vanished). Hushborn spread through mana veins, turning land gray and silent (the Pale). Now 30% Pale. Deep sea slows them. Front stalls at Verandel's coast; public credits the Southern Wall.
 
 **Veils.** Infiltrator Hushborn that drink a person's shadow overnight and wear their face. Tells: a shadow that does not move with the body, a true gray form in clear light, and no victim's middle name.
 
@@ -95,7 +95,7 @@ South of Halveren: Middle Sea, then Okarune. South-west: Ruhnmara. South-east: S
 
 #### Glaceren (Antarctica analog), south pole
 - Ice over black rock. Site of the Emperor's last duel with the Dragon Sepiroth and the First Breach (the Wound).
-- Invasion: 100% since the Breach (BR 550). Nobody has returned from it.
+- Invasion: 100% since the Breach (BR 1050). Nobody has returned from it.
 
 #### Oceans
 - Gray Gulf (Atlantic analog) between Halveren and Vastlund. Middle Sea (Mediterranean analog) between Halveren and Okarune. The Wide Water (Pacific analog) on the far side. The southern seas below about 45 degrees south are Pale (still, gray, silent).

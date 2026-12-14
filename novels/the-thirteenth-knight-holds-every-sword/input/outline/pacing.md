@@ -42,7 +42,7 @@ Ch 38: tense (find who used the store card)
 Ch 39: emotional (sit the night watch before the storm)
 Ch 40: tense (prove Bram is a Veil before the Choir peak)
 Ch 41: tense (get forty people out of the yard and hold the barracks corridor)
-Ch 42: tense (READER REVEAL. Eden walks into the dark of the north lane alone)
+Ch 42: tense (CONFRONTATION. Eden walks into the dark of the north lane alone; the reader already knows, from ch 8)
 Ch 43: tense (free Piers without being seen and end Harrow)
 Ch 44: calm (the morning after; count who lived and go home)
 

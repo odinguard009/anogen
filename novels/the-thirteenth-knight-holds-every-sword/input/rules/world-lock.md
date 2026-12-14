@@ -137,7 +137,7 @@ The leak table for Eden's identity is in `process/records/knowledge.md` (read it
 ## 13. Twelve Pillars (Void commanders) [canon roster; owner direction 2026-12-06: make list explicit]
 The twelve Void commanders are called **Pillars** (plain word in narration: shadow knights/commanders). Opened Pillars serve Eden. Eden is reincarnation of Emperor Melsche and leader of Thirteenth Vigil (1 Eden + 12 Pillars = 13). The 12 Pillars obey Eden/Emperor. Roster, subordinates and planned opening arcs: `bible/kits.md`, Pillar table (the one home). Open at the start: X Vesk, IX Gorrath, VIII Mirelle (5,000 subordinates). All twelve open before the final campaign (arc 15).
 
-Rules: Pillars are Void shadow commanders, not humans. They may command lesser Void knights. Eden uses opened Pillars and knights for scouting, blocking routes, securing exits and clearing obstacles, but show their presence and action clearly and do not let them solve scenes off-page. Vesk is Pillar X (not a human student). Before the Arc 1 reader reveal, a Pillar on the page is never tied to Eden (section 24b).
+Rules: Pillars are the souls of fallen generals who could not rest; bound by covenant to the Emperor, they are no longer living (owner order 2026-12-14). They may command lesser Void knights. Eden uses opened Pillars and knights for scouting, blocking routes, securing exits and clearing obstacles, but show their presence and action clearly and do not let them solve scenes off-page. Vesk is Pillar X (not a human student). Before the Arc 1 reader reveal, a Pillar on the page is never tied to Eden (section 24b).
 
 ## 14. Tech consistency (1980 + mana, no mixed-anachronism) [owner direction 2026-12-06]
 - Baseline is 1980 Earth equivalent plus mana engineering. Guns/rifles/pistols/cannons/radios/telephones/cars/trucks/trains exist.
@@ -185,7 +185,7 @@ Rules: Pillars are Void shadow commanders, not humans. They may command lesser V
 - Aiwa (Origin Goddess) fled another universe from Origin Hushborn, chose Elysmar, merged body/consciousness with Elysmar (planet mind/living planet). From her remains/essence came mana veins, life, and guardian gods.
 - Guardian gods were human-like by Aiwa's design (efficient for will, hands, tools, language, cooperation). They fought Origin Hushborn, won but were drained; Origin Hushborn wounded Elysmar's south pole then slept in another dimension (root of ancient wound).
 - Hundreds of thousands of Elysmar years later, Aiwa locked guardian souls in another dimension and broke their bodies to create the first humans of all races on Elysmar. Guardian souls reincarnate when Hushborn return.
-- ~600+ years before PR 112, Origin Hushborn stirred and reopened the old wound; Aiwa had already prepared humanity with mana/aura/Tenet/spirit. PR 93 summoning widened the wound.
+- ~1000+ years before PR 112, Origin Hushborn stirred and reopened the old wound; Aiwa had already prepared humanity with mana/aura/Tenet/spirit. PR 93 summoning widened the wound.
 - Reveal gradually; no info dump. Keep consistent with Aiwa/Myrrhen/Ten Sovereigns/host canon.
 
 ## 20. Zerphinia mana-metal and military arms (owner 2026-12-06)

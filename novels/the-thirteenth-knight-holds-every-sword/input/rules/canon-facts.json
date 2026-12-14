@@ -19,7 +19,7 @@
     },
     {
       "file": "input/bible/timeline.md",
-      "what": "PR is years since the Reckoning; the Breach is BR 550",
+      "what": "PR is years since the Reckoning; the Breach is BR 1050",
       "pattern": "years since the Reckoning"
     },
     {
@@ -34,8 +34,8 @@
     },
     {
       "file": "input/bible/world.md",
-      "what": "invasion began more than 600 years ago (the Breach, BR 550)",
-      "pattern": "more than 600 years ago"
+      "what": "invasion began more than 1000 years ago (the Breach, BR 1050)",
+      "pattern": "more than 1000 years ago"
     },
     {
       "file": "input/bible/world.md",

@@ -8,14 +8,14 @@ Canon note (2026-12-06): Eden is reincarnation of Emperor Melsche and leader of 
 - Ancient: Aiwa (Origin Goddess) fled another universe from Origin Hushborn, chose Elysmar, merged body/consciousness with Elysmar. From her remains/essence came mana veins, life, and guardian gods (human-like form chosen as efficient for will/hand/tool/language/cooperation).
 - First war: guardian gods fought Origin Hushborn that followed Aiwa. They won but were drained. Origin Hushborn wounded Elysmar's south pole and fell asleep in another dimension (root of ancient wound).
 - Hundreds of thousands of Elysmar years later: Aiwa locked guardian-god souls in another dimension to preserve them and broke their bodies to create the first humans of all races on Elysmar. Guardian souls reincarnate when Hushborn recover and invasion begins.
-- ~600+ years before PR 112 (Breach era): Origin Hushborn stirs and opens the dimension through the old south-pole wound. Aiwa had already prepared humanity with mana, aura, Tenet, and spirit-bond paths.
+- ~1000+ years before PR 112 (Breach era): Origin Hushborn stirs and opens the dimension through the old south-pole wound. Aiwa had already prepared humanity with mana, aura, Tenet, and spirit-bond paths.
 - PR 93: summoning widened the wound further (existing canon).
 ## Calendar rules
 
 
 ### Master calendar (owner order 2026-11-26: one clear timeline). THIS FILE WINS over any date in another file.
 
-PR = Pale Reckoning year (years since the Reckoning, PR 0). BR = years before it (the Breach is BR 550, more than 600 years ago). Months are the ordinary twelve (the story may say "the second week of November"). Seven-day week. Hours are "bells" (first bell = 6 in the morning). Dates below are fixed anchors; chapters fit between them.
+PR = Pale Reckoning year (years since the Reckoning, PR 0). BR = years before it (the Breach is BR 1050, more than 1000 years ago). Months are the ordinary twelve (the story may say "the second week of November"). Seven-day week. Hours are "bells" (first bell = 6 in the morning). Dates below are fixed anchors; chapters fit between them.
 
 #### School year (Hallowcrest)
 - Autumn term: 1 Sept to 19 Dec. mana orb assessment first week of Sept; a mid-year re-assessment is held in the third week of February for students the assessor flags. Lantern Ball: Saturday 12 Dec PR 112 (Year 5; later years: the second Saturday of December) (the term's last big night). Finals 14-18 Dec.
@@ -76,7 +76,7 @@ Arc 1: about one day per chapter in the first half, then week by week on the Wal
 ## Dated events
 
 
-### Timeline (reference). PR = Pale Reckoning: years since the Reckoning (PR 0, the year the Pale crossed onto human land and the king's council began the count). BR = years before the Reckoning (the Breach is about BR 550, 500-600 years before PR 0). Story opens autumn PR 112.
+### Timeline (reference). PR = Pale Reckoning: years since the Reckoning (PR 0, the year the Pale crossed onto human land and the king's council began the count). BR = years before the Reckoning (the Breach is about BR 1050, 1000-1100 years before PR 0). Story opens autumn PR 112.
 
 #### Before the Breach
 - Before worlds: the Ten Sovereigns of the Sepiroth make worlds together. Kaurveth (Want) devours worlds and is cast beneath the Void; Melsche (Ending) sits on the throne as the lid. Myrrhen dissolves into Elysmar as mana. Melsche and Sepiroth war over the remnants. About 3,000 years before the Breach: Vehra's Binding of Thrones seals the gods' wills into mortal hosts on Elysmar, passing on death; Melsche stays free as the lid; Sepiroth is bound to the Vault's gate (bible/creatures.md, bible/creatures.md).
@@ -84,7 +84,7 @@ Arc 1: about one day per chapter in the first half, then week by week on the Wal
 - Halveren is a patchwork of realms: Verandel (House Aurenmark) and eleven other kingdoms, plus Skarnheim and the Aurelis See. House Argentine has served the Aurenmark crown for centuries.
 
 #### Breach and conquest
-- BR 550 (the Breach): the weary Emperor's throne thins; the Hush cracks Elysmar's pole (the Wound). The Dragon pulls every relic into the Vault (Night the Relics Vanished).
+- BR 1050 (the Breach): the weary Emperor's throne thins; the Hush cracks Elysmar's pole (the Wound). The Dragon pulls every relic into the Vault (Night the Relics Vanished).
 - PR 0 (the Reckoning): the Pale crosses the southern fronts onto human land; the king's council starts the count. Valkyries begin gleaning on the southern fronts.
 - PR 0-61: Glaceren, then Ruhnmara fall (slow era).
 - BR 288: Hallowcrest founded by the then-king, after the first victory over the Hushborn (about 400 years ago).
@@ -101,7 +101,9 @@ Arc 1: about one day per chapter in the first half, then week by week on the Wal
 #### Eden's life
 - PR 99 (5): genius shows: reads adult texts, talks a panicked horse calm, asks why grown-ups lie to be kind.
 - PR 100-104: dreams: a locked door, a faceless man at a board game, endless war.
-- PR 104 (10), Liora's birthday: Eden secretly opens the Sepiroth Gate and draws out a silver hairpin, Ynde, as a gift. The flare of Heaven-light wrapped in Void reaches the Ashen high council in Norhaven, which orders the Solmarch cell to take the essence. The house physician, Aubrec Wendell, was a loyal Ashen Crowns member placed in the Argentine house ten years earlier. Liora's kindness (she treated his sick daughter, owner order 2026-12-14 twist) turns him; he warns the Duke that the cell is preparing a way in at the Saltmill bridge, two miles north, through a prepared Mawgate. Liora first seals Eden in the glasshouse with Keeping (Gate, Door, memory, Aster). Then she goes out to the bridge to hold the injured people. A Hierarch of the Hush, drawn by the sign of the Emperor of Void, comes through the Mawgate from the flooded fields of the Argentine marches. The Duke drives it back with his own blade; it escapes badly wounded. It kills Liora at the bridge when the last Veil breaks (owner order 2026-12-14). She becomes light and feathers on the stones. The next morning Wendell is found dead in a canal, killed by his own cell as a traitor.
+- PR 104 (10), Liora's birthday: Eden secretly opens the Sepiroth Gate and draws out a silver hairpin, Ynde, as a gift. The flare of Heaven-light wrapped in Void is sensed by the Hush. Its sign reaches a Hierarch, Vennaq (PROPOSED name), a top Hushborn that comes north through a prepared Mawgate from the flooded marches of the Argentine lands, drawn by the Emperor of Void's sign. Liora first seals Eden in the glasshouse with Keeping (Gate, Door, memory, Aster). The house physician, Aubrec Wendell, a loyal Ashen Crowns member placed in the house ten years earlier, has been turned by Liora's kindness (she treated his sick daughter); he warns the Duke that the Ashen cell is opening the Saltmill way-in two miles north.
+Liora goes out to the bridge to hold the injured people. Vennaq kills her there when the last Veil breaks. She becomes light and feathers on the stones. The Duke arrives, drives Vennaq back with his own blade, and wounds it badly; it escapes. The next morning Wendell is found dead in a canal, killed by his own cell as a traitor.
+- Why the Hush does not point at the Argentine house (S2, owner order 2026-12-14): Vennaq believes the sign was Liora's own and died with her, because her seal hid Eden; no Veil ever learns Eden is alive or the Thirteenth.
 - Official cause: sudden mana-wither at the Saltmill bridge. Eden remembers the glasshouse, her hand over his eyes, cold, and believes she died that night while he was sealed; he does not know the bridge. His feelings go flat. The Duke keeps the truth because Liora asked him to; he was the one who found her at the bridge.
 - PR 106 (12): Volkhovar's Frost Hand kidnaps Princess Seraphine at the Argentine hunting lodge, where the twins are guests. Eden, twelve, goes in alone, as the Thirteenth would later: Door and Inead, in the dark. What the twins saw (corrected 2026-12-13): in the unlit lodge, a figure in black plate with a gold sword, which they took for the Black Thirteen of the stories; afterward a boy of their age, Eden, found Seraphine in the snow behind the lodge and carried her to the lamps. They never put the two together. Seraphine's crush grows from the boy in the snow; Valerius only knows the boy was there and was not afraid.
 - PR 107 (13): Theodric and Aldous create the Thirteenth Vigil for him. Eden asks that his existence be hidden until he chooses. Public: the heir is raised by tutors in the north.

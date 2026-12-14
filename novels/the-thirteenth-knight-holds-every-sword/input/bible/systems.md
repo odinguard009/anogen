@@ -311,7 +311,7 @@ What it is: a personal peak release where a person's Tenet breaks its usual limi
 - WHAT IT DOES: one clear idea per person (see kits.md): one change in the body, the space, or the weapon.
 - COUNTERS: a Choir's silence can disrupt spoken chant (force alternate silent discipline only for trained users later), waiting it out, terrain mismatch, another Unbind, and breaking focus/conviction.
 - WITH RAIMENTS: Tolls still follow Raiment rules (separately). Unbind itself has no permanent cost.
-- WHO CANNOT: Hushborn and Veils (the planet no longer reads them), Void-born beings (Pillars, Nihl), Valkyries. Grafted people can force a false one: no true aura sign (hint).
+- WHO CANNOT: Hushborn and Veils (the planet no longer reads them), the bound souls of fallen generals (Pillars) and Nihl (see the Pillar entries), Valkyries. Grafted people can force a false one: no true aura sign (hint).
 - RARITY: rare but not one-time. Main named fighters may learn and train it.
 - On the page: bold label **[Unbind: Name]** when it begins; first use gets full first-use description and heavy earlier hints. Show chant on use.
 
@@ -415,7 +415,7 @@ Owner order 2026-12-01: the Emperor Melsche is the lord above the Pillars. Each 
 
 ##### 15g. Sepiroth Gate in detail (theme: "nothing made is ever lost")
 - Liora was Sepiroth's host and the Vault's gatekeeper before him; Eden had partial access by blood, full at her death (bible/characters.md). Relics trust him because she mended them.
-- The Sepiroth Vault at Heaven Gate holds the holy weapons and treasures of Elysmar, pulled in on the Night the Relics Vanished (BR 550, the Breach). It is NOT a Vault Card store: no Vault Card, Registry House or state armory reaches it, and the Gate reaches no Vault Card (section "Vault Cards and custody").
+- The Sepiroth Vault at Heaven Gate holds the holy weapons and treasures of Elysmar, pulled in on the Night the Relics Vanished (BR 1050, the Breach). It is NOT a Vault Card store: no Vault Card, Registry House or state armory reaches it, and the Gate reaches no Vault Card (section "Vault Cards and custody").
 - **One mechanic: the Gate works through Inead.** Liora reforged Inead's broken blade before Eden was born and reworked its grip and interface so it could talk to her son's Gate without opening the whole Vault while he was sealed. So while the seal holds, every relic call passes through Inead: Eden can call only a relic he has met in the dream Vault, named, and been accepted by, and only a few at once. At his Unbind, Evrin (arc 11), the interface opens fully as **[Vault Conduit]**: he can change relics fluidly and choose the right one for a problem.
 - **[Vault Conduit] limits:** it calls only Sepiroth relics he has met, named and been accepted by; a relic may refuse; it does not copy or create; how many he can hold out at once is limited by his focus (more after training, never all of them); it never touches a private, family or state Vault Card or another person's equipment or spirit contract.
 - Lending: to a person whose middle name he knows, if the relic consents. Ends when he lets go or the borrower betrays the relic's ideal (it returns and burns them). Each loan ties up a share of his focus while it lasts.
@@ -593,7 +593,7 @@ Reference: Garo's Makai armor. Makai armor is kept in another realm, called by a
 - The Hush reads the mana veins of the world. It can find anything that lives or moves in them.
 - So the planet's defenders are kept OUT of the veins: in places the Hush cannot read.
 - The Void behind Vacuss Door is the Emperor's boundary of ending. The registry cannot read beings it did not birth (bible/systems.md, registry line).
-- The Vault was emptied by the Dragon on the Night the Relics Vanished (BR 550, the Breach), so holy weapons would not be taken by the Hush (bible/systems.md section 15, Sepiroth Gate).
+- The Vault was emptied by the Dragon on the Night the Relics Vanished (BR 1050, the Breach), so holy weapons would not be taken by the Hush (bible/systems.md section 15, Sepiroth Gate).
 - Stillwater is the place where spirit beasts rest between calls. The Hush cannot read a sleeping beast.
 
 #### The three realms, plus two smaller categories

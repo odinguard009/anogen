@@ -7,7 +7,7 @@ Kind: FACT | Owns: places, societies, institutions, daily life | Not here: speci
 
 ### World: Elysmar (compact rules; details are in the other bible files)
 
-**Planet.** Three times Earth's surface; seven continents in Earth's layout mirrored east-west. Halveren (Europe analog) north-center; Kesharra (Asia analog) to its WEST; Vastlund (North America analog) EAST across the Gray Gulf; Okarune (Africa analog) south past the Middle Sea; Selvara (S. America analog) south-east; Ruhnmara (Australia analog) south-west; Glaceren at the south pole. Year: PR (Pale Reckoning) 112, autumn. The invasion has lasted 10 generations, more than 1000 years. The world adapted: Crown Wells, knight orders, the Southern Wall, and the Thirteenth Vigil exist to end it.
+**Planet.** Three times Earth's surface; seven continents in Earth's layout mirrored east-west. Halveren (Europe analog) north-center; Kesharra (Asia analog) to its WEST; Vastlund (North America analog) EAST across the Gray Gulf; Okarune (Africa analog) south past the Middle Sea; Selvara (S. America analog) south-east; Ruhnmara (Australia analog) south-west; Glaceren at the south pole. Year: PR (Pale Reckoning) 112, autumn. The invasion has lasted some forty generations, more than 1000 years. The world adapted: Crown Wells, knight orders, the Southern Wall, and the Thirteenth Vigil exist to end it.
 
 **Solar system (owner direction 2026-12-06; use sparingly).** 1 sun: **Solis**. 2 moons: **Aurel** (pale silver, larger) and **Nox** (smaller, darker gray). 7 planets orbit Solis including Elysmar: **Cinderis**, **Verran**, **Elysmar**, **Kharos**, **Thalme**, **Orvane**, **Yser**. Mention only when natural (calendar, navigation, myth, astronomy class).
 

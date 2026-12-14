@@ -304,9 +304,68 @@ W9. OPEN (owner): the Thirteenth's Vigil is Eden. The public (arc 16) and the ch
 X0. DECIDED (owner): W6 (invasion more than 1000 years old, Breach BR 1050), W7 (Pillars are the souls of fallen generals; covenant with the Emperor), W8's dragons (all guardian gods are dragons). Applied: BR 1050 and "more than 1000 years" across bible, rules and timeline; Pillars in world-lock 140 and systems 14; PR 104 order fixed; S2 sentence added (Vennaq believes the sign was Liora's and died with her).
 X1. DECIDED (owner): Emperor of Void Melsche is not a guardian god. He came from Nexus, was exiled for disturbing its balance into a void dimension that existed before Elysmar had its name. Aiwa found that void and made a covenant with him. He helped Aiwa against the Hushborn; the other guardian gods took him for one of themselves and never asked. He is hidden until the final arc (secrets.md; reveal-guard melsche_nexus, first_allowed 1500 as a placeholder until arc 16 is carded). Eden inherits the covenant at the end, and passes it to his children (sequel).
 X2. NAME OF THE HUSHBORN ORIGIN (PROPOSED): Ulmereth, the First Gray. Alternatives: "the Gray Origin" (plain), "Hollow Mother". Choose one.
-X3. OPEN, THREE QUESTIONS TO THE OWNER:
-  (a) AIWA. Canon has the Ten stand before worlds and Myrrhen make Elysmar of herself, while elsewhere Aiwa is the planet's registry-mind that prepared humanity with mana. Recommended reconciliation: Aiwa is the planet's body and mind; Myrrhen is its life-current (the flow) and Aiwa is the being whose body is the world. The guardian dragons are Aiwa's children. Confirm?
+X3. OPEN, THREE QUESTIONS TO THE OWNER (wording fixed 2026-12-14: Aiwa arrives in Elsymar, as the owner wrote):
+  (a) AIWA. Aiwa arrives in Elsymar (owner), finds the void where Melsche is, becomes the world's mind, and makes the guardian dragons. Canon has Myrrhen make Elysmar of herself and Aiwa as the registry-mind that prepared humanity with mana. Recommended reconciliation: Myrrhen is the world's life-current, Aiwa is its mind; both came before the Hush. Confirm?
   (b) KAURVETH OR ORIGIN. Kaurveth, the Starving King, is one of the Ten (his body imprisoned beneath the Void as the Hush). The Origin must come from outside. Option 1 (recommended): Kaurveth is a guardian dragon who was corrupted by the Origin; the Hush is the Origin's, and Kaurveth is its hunger. Option 2: Kaurveth is the Origin itself, and the Ten are the guardians that bound it. Which?
   (c) THE COVENANT. Option 1 (recommended), "the Lid and the Hearth": Melsche holds the Void as a lid over the Hush (canon: he is the lid). Aiwa gives him a mortal hearth, a bloodline that carries his memory of Nexus; in return the Void never swallows the dead of Elysmar, and his help against the Hush is owed. Why he gave himself to unborn Eden: Eden is the hearth Aiwa chose, so the lid needs a living heir. Option 2, "the Nexus Debt": the sentence stays; Aiwa offers a road home if Melsche holds the void until a Nexus gate opens. Eden inherits the debt, and the sequel opens the gate.
-X4. The Ten keep their number. Melsche is not one of the Ten in canon; the guardians' mistake (taking him for one of them) is the story's hinge. Ten floors and Melsche's floor are kept by making the floor "the Ninth Sovereign's lid" in a later card.
+X4. The Ten keep their number, and Melsche stays #1 among them. The guardians count him among the Ten, which is the story's hinge. Only his origin is secret: the Ten, the ten Vault floors and his floor all stay as canon.
 X5. PAUSE: do not migrate the Ten's entries or the Pillar entries until (a)-(c) are answered. The dragon form of each guardian waits on (a).
+
+## Y. Drafts for the owner's round 5 (2026-12-14). DRAFT, reviewed by the advisor (fixes applied, not re-consulted). Nothing applied; the owner says yes first.
+Y0. Spelling: "Evran" appears only in the owner's message; canon says Evrin. Owner to confirm.
+Y1. UNBIND NAMES AND MONIKERS. Owner's rules: more than one word; generic names banned; the first activation gives a moniker (English). Format on first activation: "Name Surname, The Moniker"; afterwards the name alone. Each surname is invented and checked: grep across the canon (Serenthe, Halvenor, Mirvane, Thorvane, Kessarin, Oeluri, Ivenmere, Sarrowen, Morgaun, Velnaria, Soravine, Caldrune, Aultra: zero hits). First names are the existing Awakening names (owner's 2026-12-01 table).
+| Person | Full name (first unlock arc) | Moniker |
+|---|---|---|
+| Lysette | Auda Serenthe (3) | The Unsealed Ledger |
+| Rowan | Tirra Halvenor (4) | The First Light Road |
+| Clara | Ressa Mirvane (4) | The Living Root |
+| Valerius | Esk Thorvane (5) | The Verdict That Binds |
+| Aldous | Durn Kessarin (6) | The Sentenced Hall |
+| Felix | Vant Oeluri (6) | The Path Unseen |
+| Ysolde | Cathra Ivenmere (7) | The Question Unanswered |
+| Seraphine | Vael Sarrowen (8) | The Mask That Speaks True |
+| Okoru | Hesk Morgaun (9) | The Gate-Holder |
+| Hildegard | Mirren Velnaria (9) | The Three-Orb Ward |
+| Ishani | Ilm Soravine (10) | The Sleep of Many |
+| King Theodric | Orrin Caldrune (14) | The Oath That Stands |
+| Eden | Evrin Aultra (11) | The Fang of Void (the owner's example; confirm the spelling in Y0) |
+Reset of the glossary and kits: each row above replaces the Awakening entry in kits.md's Unbind table, and each "Ivenmere", "Sarrowen" etc. is added to the glossary in the same commit.
+Armor and ability names (owner: no generic names): Umra's evolved form (was "Keeper's Mantle") PROPOSED "Vesperal Shroud"; Keeper's Lattice (the reading ability) PROPOSED "Halcyon Net"; Vault Conduit PROPOSED "Sepiroth Thread" (it is Inead's interface); the fused armor (Aster and Umra, arc 15) PROPOSED "Aultra Nimbar" (no black or gold required; owner to say). Ward-Plate V stays the public armor.
+Rule for systems §14 "On the page": the first activation shows name and moniker once; the later uses are the name; the chant ends on the name, not the moniker. Clean up §14's two duplicated "Growth ladder" subsections in the same commit.
+
+Y2. EVOLUTION EVERY FIVE ARCS. A STEP is a named change on the page (a Tenet stage advance, an Unbind, a second awakening, a Throne awakening, a gear stage). A SIGN is a small tell between steps (reach, aura, an Omen). Rule checked by arithmetic: from first appearance (a0), each step is at most 5 arcs after the one before it, starting with the first step. Steps are staggered so the circle does not all change in one arc.
+| Character (a0) | Steps (arc, kind) | Max gap |
+|---|---|---|
+| Lysette (1) | 1 Omen; 3 Unbind; 8 Witness reads a crowd; 13 Seedtime (Throne) | 5 |
+| Rowan (1) | 2 Flicker; 4 Unbind; 9 First Light holds a day; 12 Noonbringer (Throne) | 5 |
+| Clara (1) | 3 Flicker; 4 Unbind; 9 green lines hold the near-dead; 12 Wellspring (Throne) | 5 |
+| Valerius (1) | 4 Flicker; 5 Unbind; 10 Verdict binds its ruler; 13 Vehra's Loom (Throne) | 5 |
+| Aldous (2) | 4 Flicker; 6 Unbind; 11 Sevar sentences a city; 15 the Sevar sentence over a realm | 5 |
+| Felix (1) | 4 Flicker; 6 Unbind; 11 Trail shows lives; 15 Trail's final sign | 5 |
+| Ysolde (1) | 3 Flicker; 7 Unbind; 12 Blank card writes a true name for a day | 5 |
+| Seraphine (1) | 4 Flicker; 8 Unbind; 13 Mischief swaps a hall | 5 |
+| Okoru (1) | 5 Flicker; 9 Unbind; 13 the gate-holder holds a convoy | 4 |
+| Hildegard (2) | 6 Flicker; 9 Unbind; 14 three orbs over a city | 5 |
+| Ishani (3) | 7 Flicker; 10 Unbind; 12 Sleepwalk (Throne, revealed); 14 sleepers choose the dream | 4 |
+| Eden (1) | 1 Omen; 1 Flicker; 6 Aster's first crack (a gear stage); 11 Unbind; 15 fusion into Aultra Nimbar; 16 last step | 5 |
+| Orrin (1) | 5 oath Flicker; 10 oath sign; 14 Unbind | 5 |
+Ysolde's and Seraphine's Throne-free rows end at their last step (a deliberate choice; the owner can add a sign). The elder question (the king, the Duke, Ysolde, Okoru, Hildegard) is open: does the five-arc rule also cover the elders, or only the circle?
+Throne awakenings for the hosts (Rowan, Clara, Ishani, Valerius, Lysette) count as their later steps. Clara's Wellspring is the arc 12 Throne power, so her arc 9 step is a different, smaller power (green lines).
+
+Y3. HIERARCHS: TWELVE SEATS (owner: more than ten; each leads its own legion; the ranking is an idea, not a copy of Espada's mechanics). Seats I–XII mirror the twelve Pillars (fallen generals against the Hush). RANK = seat number, which is seniority: the years a seat has been held; older seats are higher. Rank is not power (canon: no enemy wins by more power). Each seat has a legion specialty, a limit, a counter the heroes can find, and its first arc on the page. A seat opens when its Hierarch dies; the successor is taken from that legion and is adapted to how the last one died (V5). Over 1000 years the seats have turned over many times; only the living Hierarchs are named on the page.
+| Seat | Hierarch (PROPOSED) | Legion specialty | Limit | Counter | First arc on the page |
+|---|---|---|---|---|---|
+| I | Tharn, the Nest-Keeper | Mawgate nests | must be within reach of a nest | close the nest | 1 |
+| II | Vennaq (killed Liora, PR 104; unrecorded until the Duke names it) | flood-born Veils of the marshes | needs water to move | drain the marsh | 11 |
+| III | Sorrow-of-Tides | tide-Veils that drown roads | slow on dry land | dry ground | 3 |
+| IV | Oss, the Faceless Hand | Veils that copy a loved face | one face at a time | the middle name (a Veil cannot say it) | 4 |
+| V | Choir-Commander Ashra | the Choirs (silence) | sound only; hand signs still work | hand signs | 6 |
+| VI | Graft-Lord Dreme | grafts that turn people (graft flesh from the Tailor's Gray Grafts) | needs a living host | cut the graft | 7 |
+| VII | Winter Scold | frost fields | fire burns the frost | fire | 8 |
+| VIII | The Sleepless Tithe | dream-harvesting | needs a sleeper in sight | wake the sleepers | 9 |
+| IX | Stonehollow Maw | walls and bridges | cannot climb | ladders and climbing | 10 |
+| X | Debt-Warden Lusk | signed words turned into debts | needs a signed word | the unsigned word | 12 |
+| XI | Shade-Gerent Vasq | shadows that carry Veils | fails in full lamps | a full lamp | 13 |
+| XII | Nightwake Orm (the reserve seat) | takes the field when a line falls | sleeps at dawn | dawn | 14 |
+Notes. Veils for every legion are made in the Tailor's Norhaven workshops and commanded by the seat. Hollow Marshals (R10) are field commanders who lead two or more seats' legions together. Tharn (I) and Vennaq (II) are the two oldest. The Tailor is a spymaster outside the ranking. S2 holds: no seat knows Eden. The old "Seven known" line in creatures.md is replaced by "twelve seats; only the living Hierarchs are named on the page".
+Y4. OPEN for the owner: Y0 (spelling); the name table (Y1); the ladder (Y2) and whether the elders are covered; the twelve seats (Y3), or another number above ten; X2 (the Origin's name); X3 (a), (b), (c), which are not yet answered. Silence is not a yes.

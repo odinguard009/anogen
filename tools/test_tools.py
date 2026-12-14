@@ -426,6 +426,8 @@ def rebuild_canon_tests():
     check("retired: a retired fact that is negated is fine", not rc.retired_problems("t.md", "Strent is not the Tailor (owner order 2026-12-14)."))
     check("retired: thirty-one Veils stated as live is an ERROR", bool(rc.retired_problems("t.md", "The Thirteenth has killed thirty-one Veils.")))
     check("retired: logs are exempt", not rc.retired_problems("proposals.md", "Strent is the Tailor"))
+    check("retired: an unrelated no in an earlier sentence does not hide a live retired fact", bool(rc.retired_problems("t.md", "No one doubts it. Halvard Strent is the Tailor.")))
+    check("retired: negation in the same clause hides it", not rc.retired_problems("t.md", "Halvard Strent is not the Tailor."))
     check("a ledger age that cannot fit the dates is an ERROR", bool(rc.ledger_problems("| 1 The Rooftop | Nov 112 to Feb 113 | 25 | x |")))
     check("a ledger age that fits passes", not rc.ledger_problems("| 1 The Rooftop | Nov 112 to Feb 113 | 18 | x |"))
     check("the live novel passes the rebuild canon check", not [r for r in rc.run() if r[0] == "ERROR"], str([r for r in rc.run() if r[0] == "ERROR"][:3]))

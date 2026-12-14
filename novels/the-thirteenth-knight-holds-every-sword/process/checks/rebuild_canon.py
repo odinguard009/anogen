@@ -112,19 +112,22 @@ RETIRED = [
     (r"ch(apter)? 30 \(duke interlude\)", "v6 chapter 30 is Clara's (arc 1 v6)"),
     (r"sunward guard", "Sunward Guard is retired; Sanctuary Wardens (owner order 2026-12-13)"),
 ]
-RETIRED_SKIP = re.compile(r"retire|superseded|replaces|no longer|\bnot\b|\bnever\b|\bno\b|old |was |former", re.I)
+RETIRED_NEG = re.compile(r"\b(retired?|superseded|replaces|no longer|not|never|no|former|old|was|were|negated)\b", re.I)
 RETIRED_EXEMPT = ("output/archive/", "proposals.md", "process/decisions.md", "process/records/plot-audit.md", "process/records/releases.md")
 
 
 def retired_problems(name, text):
+    """A retired fact is an ERROR unless a negation word sits within 40 characters before it in the same line."""
     out = []
     if name.startswith(RETIRED_EXEMPT):
         return out
     for i, line in enumerate(text.split("\n"), 1):
-        if RETIRED_SKIP.search(line):
-            continue
         for pat, msg in RETIRED:
-            if re.search(pat, line, re.I):
+            for m in re.finditer(pat, line, re.I):
+                before = re.split(r"[.;]", line[max(0, m.start() - 40):m.start()])[-1]   # same clause only
+                after = re.split(r"[.;]", line[m.end():m.end() + 40])[0]
+                if RETIRED_NEG.search(m.group(0)) or RETIRED_NEG.search(before) or RETIRED_NEG.search(after):
+                    continue
                 out.append(("ERROR", f"{name}:{i}", "retired fact stated as live: " + msg))
     return out
 
@@ -201,6 +204,9 @@ def run():
         if rel.startswith("sources/") or rel.startswith("research/"):
             continue
         out += text_problems(rel, read(p))
+        out += retired_problems(rel, read(p))
+    for p in sorted((STORY.parent / "process" / "records").glob("*.md")):
+        rel = "process/records/" + p.name
         out += retired_problems(rel, read(p))
     out += register_problems(read(STORY / "rules" / "world-lock.md"))
     out += series_problems(read(STORY / "outline" / "series.md"), arc_files)

@@ -796,7 +796,7 @@ Owner order 2026-12-14: the battle system and mana must be explained to the read
 | 3 | Veil tells again (late smile, late shadow); the Hush's voice trick | the night roll; the exchange call |
 | 4 | Lantern Ball and the Committee's rules; mana lamps | the detention room; the slips |
 | 5 | Tenet: Lysette's Witness (look, body, cost) | a short Witness use with a headache |
-| 6 | A Veil fight in full: aura, armor time limit, lance reach, a Veil's gray dust | the exchange board fight |
+| 6 | A Veil fight in full: aura, lance reach, a Veil's gray dust | the exchange board fight |
 | 7 | Distance and clock in a school drill; the route as a clock | the draw; the yard drill (Okoru) |
 | 8 | Battle clock and cost: the lake store, a fight with a Veil at arm's reach | the lake store; Rowan's pole fight |
 | 9 | Mana devices and the first mana engineering: the drain, the shaft, why a big charge fails | the discipline room; the Ysolde briefing |

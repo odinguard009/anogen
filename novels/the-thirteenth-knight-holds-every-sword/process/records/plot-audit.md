@@ -96,3 +96,23 @@ This is one pass by one reader. It is findings, not proof that nothing else is w
 | R21 | INFO | ch 1, 3, 6, 8, 12, 15, 22 | Veil fights are clear and carry a cost; the first-use rules hold in most scenes | none |
 
 Story flow (arc-1 cards vs chapters 1-22): the chapters follow the card order (alley, roof, Veil at the exchange, route draw, lake store, Tailor hunt, warrant, ball prep, ice house). The weakest links are R1-R3 and R7 (how the enemy and the hero know things), R16 (the text itself), and R20 (padding). Chapters 23-44 are not written.
+
+## Retired facts table (2026-12-14, one pass; guarded by process/checks/rebuild_canon.py RETIRED list)
+| Old fact | Canon now | Where it was fixed |
+|---|---|---|
+| Strent is the Tailor; Tailor wears Strent | Strent is innocent; a forger copies his hand | bible characters, creatures, kits, secrets, world; outline arc-1, reveals |
+| The Tailor hunts Liora's boy; sends regards | The Hush regards Eden as unrelated to the Black Reaper and the Thirteenth Vigil; the council wants the essence but not who carries it | creatures 329, groups 72, arc-1 header, arc-11, world-lock |
+| Tailor's lullaby / hums | no Tailor lullaby | arc-2 plants, reveals |
+| Wendell is a body the Tailor wears | Wendell is a cell member who turned and warned the Duke | characters 105, timeline PR 104, secrets |
+| 31 or dozens of Veils killed | over two hundred in five years | groups, arc-1, world-lock, characters |
+| Piers Holt (first-year) | Piers Lund, Year 5 | arc-1 row 13 |
+| Vault Card as address and contract; mana-keyed; bound to one person | a storage key; listed holders plus seal word | systems, glossary, world-lock, canon-facts, arc-1 row 17 |
+| Rangers as city watch | scouts (world-lock section 4) | arc-1 row 15 |
+| Gas in the ice-house plan; black powder under the hall | cracked mana stones (systems, what still exists) | arc-1 rows 19, 22, 23 |
+| Umra or Exa named before ch 42 | not named (hidden label) | arc-1 rows 6, 26, 42 |
+| Eden's armor with Tolls | Umra has no Tolls; Raiments do | systems primer item 3, arc-1 rows 6, 37, 42 |
+| 600-word battle minimum | 500 action words, no maximum | engine, tools, AGENTS E12 |
+| Chapter pins 600, 563, 588 | retired (Pillar schedule by arc) | brief, proposals P22 (history) |
+| Duke interlude as ch 30 | ch 30 is Clara's (v6) | characters 72 |
+
+Open (not yet done, honest list): techniques.md first-use ledger and romance-pairs arc-1 milestones are not yet resynced to v6; timeline.md has no "why Wren is safe" section, though characters.md refers to it; world.md:205 "the Tailor stole Clara" is not checked against the Tailor's location; whole-file reads of timeline PR 83-112, series.md and the arc 2/3/6 headers were not done in this pass.

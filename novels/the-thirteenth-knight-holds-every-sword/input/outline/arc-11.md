@@ -4,7 +4,7 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
 - **Dates and ages:** PR 122. Eden 27 to 28.
 - **Arc question:** What did Liora make, and what did she want him to choose?
 - **Answer at the end:** Tools that let him survive and refuse, not a weapon that obeys.
-- **Antagonist objective, information and limits:** The Tailor's council wants the Vault's answer; Kaurveth wants the Emperor's essence intact. The Hush still does not know Eden is the vessel.
+- **Antagonist objective, information and limits:** The Tailor's council wants the Vault's answer; Kaurveth wants the Emperor's essence intact. The The council still does not know who carries the essence.
 - **Eden's objective and misbelief:** Enter the deep Vault; misread his mother's work, then understand it; Evrin.
 - **Lysette's own objective:** Holds the door outside with the squad and the Keeper; her own choice to trust him with the risk.
 - **Cast and relationship work:** A living Keeper's consent; the Landlord as a character.

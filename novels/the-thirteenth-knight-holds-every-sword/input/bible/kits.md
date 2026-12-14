@@ -140,7 +140,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Spirit.** (none) — no spirit bond on record; not a bonded knight.
 - **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1).
 
-### Halvard Strent (vice-headmaster; not the Tailor, owner order 2026-12-14)
+### Halvard Strent (vice-headmaster; innocent, owner order 2026-12-14)
 - **Class and job.** Public: Scholar (History of the Breach). No hidden reading.
 - **Armor.** not a knight (vice-headmaster). Public gray robe; nothing on record under it.
 - **Weapons.** None on record.

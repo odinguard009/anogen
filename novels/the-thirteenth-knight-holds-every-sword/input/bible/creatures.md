@@ -326,7 +326,7 @@ NAMING (owner order 2026-12-01; input/rules/world-lock.md section 3): the main n
 #### Why they come
 1. Hunger, and the Rejection: Elysmar's mana unmakes foreign beings. Hushborn survive only by draining land until it can no longer refuse. They must keep eating.
 2. The throne: Kaurveth, the Starving King, wants to sit on the empty Throne of Nothing. He needs the Crown of Nothing, the Emperor's essence, which now wraps Eden. With it, the Hush would pour into every world.
-3. So the Hush hunts the Thirteenth, the killer of its Veils, not any heir. Veils are scouts. The front deliberately stalls before Verandel: Kaurveth wants the essence intact, and the Hush fears the Void it was crushed under (reveal arc 6).
+3. So the Hush searches for the vessel of the essence without knowing who or where it is, and hunts the Thirteenth, the killer of its Veils, as a stranger. Veils are scouts. The front deliberately stalls before Verandel: Kaurveth wants the essence intact, and the Hush fears the Void it was crushed under (reveal arc 6).
 
 #### Spread
 It moves through the mana veins in rock. Fast on land, very slow over deep ocean. Land bridges and straits are where wars are fought.

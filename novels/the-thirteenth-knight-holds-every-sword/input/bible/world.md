@@ -220,7 +220,7 @@ Eden is far stronger than his age but every power has limits (bible/systems.md 1
 #### Six years; the Twentieth Rule
 - Entry at 14 with a mana orb test of at least 2 tones.
 - Years 1-2 Foundations: mana control, spell grammar, history, riding, arms, languages.
-- Years 3-4 Arms and Tenet: Tenet discipline, duels, Undercroft drills (training maze under the plateau). Year 4: refugee-convoy escorts.
+- Years 3-4 Arms and Tenet: Tenet discipline for the kindled students only (a Tenet is rare, systems.md section 3), aura and job drills for the rest, duels, Undercroft drills (training maze under the plateau). Year 4: refugee-convoy escorts.
 - Year 5 Field: five-student squads; Winter Rotation on the Southern Wall (live Hushborn, supervised).
 - Year 6 Command: lead younger squads, Assembly honor guard, the Crossing (a night on the Teeth beyond the Wall). Graduation at 19-20 (Eden 20); postings the same month to the front or as squire-knights to an order.
 - Failed years are repeated. The Twentieth Rule: no student may remain enrolled past their 20th year (expelled on their 21st birthday). Dropouts usually go to the Wall as common soldiers.

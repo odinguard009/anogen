@@ -1038,4 +1038,5 @@ NOT DONE (honest):
 ## 2026-12-14 Tenet and Unbind are rare (owner order)
 - Tenet is a special power, not universal; most knights have none. Kindling is a fever night only some children have. Unbind is rarer than Tenet and needs a Tenet. Edited: systems.md (items 4, 5, section 3, section 19 summary), world.md, glossary. Entry to the academy no longer depends on the Kindling.
 - Still open for the owner: the named cast's Tenets stay (the story's exceptions); how many Unbinds exist at once (default: a handful); kits.md lists many Unbinds across arcs, which may be too many for "rarer still" (to review).
+- Fallout of the rare-Tenet order: world.md (Years 3-4) and groups.md (Training Command) no longer say every student learns Tenet discipline. Forge-people and academy tracks logged as proposals AE1, AE2 only.
 

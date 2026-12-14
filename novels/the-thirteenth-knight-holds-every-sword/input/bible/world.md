@@ -180,7 +180,7 @@ Owner order: culture and politics of the nations follow the 1980 Earth world as 
 ### Politics and the antagonist ladder (reference)
 
 #### Human antagonists (beyond the Hush)
-- **Ashen Crowns** (bible/groups.md): terror network of the eleven conquered kingdoms. Regent: Count Lucan Merrow. Sponsored secretly by the Tailor.
+- **Ashen Crowns** (bible/groups.md): terror network of the eleven conquered kingdoms. Regent: Count Lucan Merrow. Sponsored secretly by the Tailor, who sits on its high council in Norhaven.
 - **The Iron Faction**: court nobles nostalgic for the Iron King's conquest. Leader: Archduke Konrad Halberg, the king's cousin, charming, patriotic, ruthless. Want: a war king, the Void Host as a weapon, and Valerius replaced by a pliable heir. Ally of convenience with Merrow (the sealed hall, arc 3). Survives disgraced; returns in arc 7 as the tribunal's star witness.
 - **The Lanternhouse Compact**: cartel of Verandel and Norhaven merchant houses that controls processed mana-stone (lanterns, wards, weapons). Front man: Ambrose Kell, smiling arms dealer who sells unstable mana stones to anyone. Secret financier: Volkhovar (reveal arc 2). Want: monopoly on the Crown Wells' output; war is profitable. Kell secretly hosts Kaurveth's will (reveal arc 13).
 - **Volkhovar Empire**: Empress Dragomira (cold, brilliant, devout to "the Weaver of Fate"); spymaster Count Arkady Belozerov (Frost Hand). Want: Verandel weakened, the Void Host's secret, the relics, and a world ledger of souls. Dragomira hosts Vehra (reveal arc 12); dies refusing Vehra's last order (arc 13; 540).
@@ -240,7 +240,7 @@ The Old Observatory's roof garden: grass, a dwarf apple tree, herb beds, a broke
 #### Key staff
 - Tesfane Okoru: Arms and Field instructor, Year 5 Squad supervisor; one-armed Mansakar refugee; Tenet Stitch.
 - Professor Ilse Brandmeier: Spell Grammar, terrifying, comic foil.
-- Halvard Strent: History of the Breach; hums an old lullaby while grading; never stands directly under lamps.
+- Halvard Strent: History of the Breach; a careful, kind teacher with no secret. His hand is copied on the false papers.
 
 #### Year 5 squads
 - Squad Nine: Eden, Felix, Lysette (assigned to "supervise" him), Rowan, Clara Belmont (the girl Rowan invited to the Ball).

@@ -772,3 +772,41 @@ A **Vault Card** is a storage key. It opens a personal or unit storage box in a 
   - **Sea:** Mana Shear tears weak mana constructs in deep currents; Gray Tide scrambles mana sense/compass/radio near Pale; Undersea Vein Quake can open faults/Mawgates.
   - **Land:** Pale Dead Zone (mana-silent), Vein Quake, Sinkwell, Ash/Gray Drift.
 - Scene rule: every unusual magic/tech outcome states source (core/stone/vein/device), limit (range/time/cost), and local condition (weather/ward/Pale/sea shear/turbulence).
+
+### Reader primer: what the reader must learn before chapter 10 (owner order 2026-12-14)
+Owner order 2026-12-14: the battle system and mana must be explained to the reader before chapter 10, so the reader understands Elysmar. This file is the plan. The rules themselves live in bible/systems.md; the chapters teach them on the page, in plain English, one rule at a time. The rule for every teaching scene: one new word, one body sign, one limit, one consequence. No info-dump paragraphs; a teacher, a drill, a fight or a shop does the explaining.
+
+#### What the reader must know by the end of chapter 9 (the primer)
+1. **Mana** is the planet's energy. Everyone has a tank (the mana orb measures it at 14). Active magic uses it; most people use mana devices (lamps, stoves, rail) without ever casting. Trained people (knights, Mender, Hallowcrest students) can use it in a fight.
+2. **Aura** is the body field: a faint light or pressure around a trained fighter. A blow must first beat the target's aura; armor and wards are aura too. Aura shows on the page as a sign (a hum, a cold pressure, a gold line).
+3. **Armor** covers the whole body at once (Garo-style). It protects against the Hush's poison, silence and memory fog. It has a time limit (Tolls): using it costs mana each second; it is not free.
+4. **Veils and Hushborn** (the enemy): a Veil wears a stolen face; it cannot say a true middle name; it is gray dust when killed. The public does not know Veils exist (Form 13-B). The reader must see one Veil fight by ch 6 and understand its tells (late smile, late shadow, flat voice).
+5. **Tenet** is one unique power per person, born from a deep belief. It is not a level. It has a Law (one rule it never breaks) and its own price. The reader meets the first Tenet on the page by ch 5 (Lysette's Witness, shown as a fact in a scene, with its cost: a headache).
+6. **Class and job**: a registered reading (the mana orb's line) names a class and one to three jobs. Jobs name skills and each skill has a limit. The reader learns this from the Crown Register scene or a school assessment, not from a list.
+7. **Battle distance and clock** (the working battle system, engine/battle.md and systems.md "Rules"): guns and bolts rule from about fifty steps; spells from about thirty; blades and Tenets mostly inside ten. Each action spends mana. A fight has a clock (a lamp, a bridge, a drain) and a cost. A Tenet bends the fight's rules once, inside its Law.
+8. **The first-use rule**: the first time a power appears, the scene gives its look, how the body uses it, what it does, and its limit (2-4 plain sentences). The reader never has to guess a power.
+9. **Eden's gear and the Thirteenth**: black plate with gold seams; the reader sees armor come on fast (chapter 1) and understands that it is armor, not magic, to the people in the alley.
+10. **Mana does not make a bomb**: a big unshaped charge does not make a bigger blast (systems.md "Why there is no mana bomb"). The reader learns this only when the Ball plan (a shaft under the hall) is explained, by a scholar or a Crown engineer, around chapter 8-9.
+
+#### The schedule (which chapter teaches what)
+| Ch | Teaches | How (on the page) |
+|---|---|---|
+| 1 | Mana lamps, aura sign, armor coming on, Veil tells, the first fight | the alley: the lamp, the armor, the lance, the Veil's late smile; no names of rules yet |
+| 2 | School life and the mana orb reading (a student's CLASS and job) | the Spell Grammar class; the orb queue at assessment |
+| 3 | Veil tells again (late smile, late shadow); the Hush's voice trick | the night roll; the exchange call |
+| 4 | Lantern Ball and the Committee's rules; mana lamps | the detention room; the slips |
+| 5 | Tenet: Lysette's Witness (look, body, cost) | a short Witness use with a headache |
+| 6 | A Veil fight in full: aura, armor time limit, lance reach, a Veil's gray dust | the exchange board fight |
+| 7 | Distance and clock in a school drill; the route as a clock | the draw; the yard drill (Okoru) |
+| 8 | Battle clock and cost: the lake store, a fight with a Veil at arm's reach | the lake store; Rowan's pole fight |
+| 9 | Mana devices and the first mana engineering: the drain, the shaft, why a big charge fails | the discipline room; the Ysolde briefing |
+| 10 | Tenet Law and price in a second character: Valerius's Tenet is Verdict; Injunction is one of its skills | the first full Tenet fight the reader can follow |
+
+#### Rules for writers (checked by reading, not by a script)
+- Teach one rule per scene. If the scene needs two, the second waits a chapter.
+- Use a word once with its meaning on the page; then use the word.
+- No rule is stated in the narrator's voice before a character meets it.
+- The primer is not a list in the chapter: no bullet points, no glossary inside a story.
+- If a scene shows a power the reader has not learned, the scene must give its first-use description in the same scene.
+
+Status (2026-12-14): the plan is set. The chapters 1-22 that used to carry these rules are archived (output/archive/superseded-2026-12-14-ch1-22). Every chapter of arc 1 is re-carded before writing; each card must name the primer item it teaches.

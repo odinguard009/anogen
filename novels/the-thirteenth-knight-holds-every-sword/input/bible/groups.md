@@ -69,7 +69,7 @@ A secret network of heirs, exiles and grieving families of the eleven kingdoms t
 1. Public face: revenge on House Aurenmark; restore the eleven kingdoms. Their grievance is real and partly just.
 2. Their plan: prove the crown summoned the Emperor of Void and that this widened the Wound, turning the people and the Assembly against Aurenmark; seize the "Void Host" the world believes Verandel hides, and use it to break the kingdom.
 3. The Regent's private aim: Count Lucan Merrow, born crown prince of Ostrevaal, wants to become a new Iron King himself, with Rowan (lost heir of Lirenne, whose Dawnbreak can be paraded as a sign) as puppet banner.
-4. Their hidden sponsor: the Tailor (Hush spymaster, wearing Halvard Strent) feeds them Gray Grafts to destabilize Verandel and to force Eden's seal to crack so the Emperor's essence can be taken.
+4. Their hidden sponsor: the Tailor (Hush spymaster, on the Ashen high council in Norhaven) feeds them Gray Grafts to destabilize Verandel and to force Eden's seal to crack so the Emperor's essence can be taken.
 
 #### Ranks
 - The Regent: leader, unseen; speaks through a cracked porcelain mask. (Merrow.)

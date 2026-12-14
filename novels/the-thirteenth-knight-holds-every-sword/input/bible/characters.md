@@ -27,7 +27,7 @@ Kind: FACT | Owns: fixed profile of each named individual | Not here: current st
 - **King Theodric IV**, 49. Warm, guilty son of the Iron King; wields Liora's sword Tamu. Holds a kill-order on Eden if the Void wakes. Job: Paladin (Tamu). Spirit: [Eilen], white mechanical stag (bible/creatures.md).
 - **Ysolde Lisle**, 38, king's secretary, Eden's handler. LOOK: slim build, dark hair pinned back, pale tired face, neat plain coat, straight seated posture. Deadpan; keeps Liora's letter. Job: Star Reader (cards). Spirit: [Sensu], silver mechanical crane (bible/creatures.md).
 - **Liora** (dead), mother: Valkyrie, the Dragon's host before Eden, greatest smith ever. Died sealing Eden.
-- **Halvard Strent**, beloved vice-headmaster, avoids lamps. LOOK: medium build, neat gray-brown hair, mild face, careful posture, clean teacher's coat. The Tailor, Liora's killer.
+- **Halvard Strent**, beloved vice-headmaster. LOOK: medium build, neat gray-brown hair, mild face, careful posture, clean teacher's coat. Not the Tailor (owner order 2026-12-14); a Solmarch Ashen forger copies his hand on the false papers.
 - **Ishani**, 20, Saravant, sleepless trickster, Niveth's secret host. Job: Summoner (arcane). Spirit: [Thalin], purple mechanical serpent (bible/creatures.md).
 - **The Tutor**: echo/remnant of Emperor Melsche; dream teacher. Eden is Melsche's reincarnation and living leader. A soul of the Void, always in black armor; not living (bible/creatures.md).
 - **Sepiroth**, Dragon of Heaven's Vault ("Landlord"): pompous, fond of Eden.

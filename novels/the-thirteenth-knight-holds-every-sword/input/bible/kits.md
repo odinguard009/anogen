@@ -140,16 +140,16 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Spirit.** (none) — no spirit bond on record; not a bonded knight.
 - **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1).
 
-### Halvard Strent (public: vice-headmaster; true: the Tailor)
-- **Class and job.** Public: Scholar (History of the Breach). True reading: unknown; proposed Mind Eater (gray robe, learned spells, mana core in a brain-band) for the Tailor.
+### Halvard Strent (vice-headmaster; not the Tailor, owner order 2026-12-14)
+- **Class and job.** Public: Scholar (History of the Breach). No hidden reading.
 - **Armor.** not a knight (vice-headmaster). Public gray robe; nothing on record under it.
-- **Weapons.** None on record. His weapon is the Veil: the Tailor makes Veils (see creatures.md).
-- **Tenet.** None on record. The Tailor's grafts (Hush flesh) are the Hush's gift, not a Tenet.
-- **Skills.** Grafting (the Hush flesh graft; limit: needs a living host; proposed). Voice (a lullaby that carries; limit: he must hum).
+- **Weapons.** None on record.
+- **Tenet.** None on record.
+- **Skills.** None on record. The papers that carry his hand were copied by an Ashen forger.
 - **Signature.** None on page.
-- **Unbind.** (none) — no Unbind is recorded; the Tailor is an enemy with no Unbind on record.
+- **Unbind.** (none).
 - **Spirit.** (none). He is not bonded to any spirit.
-- **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1). Hidden line: the Tailor (reveal plan).
+- **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1). He is not the Tailor; no hidden line.
 
 ## Household, state and the knight order masters
 

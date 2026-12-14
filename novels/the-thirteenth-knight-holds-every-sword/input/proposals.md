@@ -200,3 +200,28 @@ R11. The Aster line's origin (descendants of earlier Valkyrie gleaners who staye
 R12. Names [Keeper's Mantle], [Keeper's Lattice], [Vault Conduit], "Sunwall Spear Guard", [Lane Thrust]. ADOPTED as working names; the owner may rename.
 R13. "Nexus" as the name of the wider worlds. Kept as a working label only (arc 16 hint).
 R14. Exact number of arcs (sixteen) and the end year (PR 128). ADOPTED as the working plan; may change when arcs are carded.
+
+## S. World reset decision (2026-12-14, PROPOSED, owner decides; nothing here is canon)
+Context: the owner feels many things must change. The advisor's answer: fix the world first and keep every chapter on HOLD until these are decided. Whether ch 1-22 can be saved depends on S1 and S2.
+Facts counted 2026-12-14: arc-1.md has 44 rows; 7 rows depend on Strent (the Tailor wearing him) inside Hallowcrest; arc-1.md mentions Strent 10 times.
+
+S1. WHERE THE TAILOR OPERATES IN ARC 1 (decides the arc 1 spine).
+- Option A (recommended): outside the school. The Tailor works through a human proxy and Veils at the exchange; he never signs school papers. Arc 1 is re-carded; ch 1-22 need a full rewrite from ch 1 (raw material kept: the alley, the night roll, the exchange fight, the lake store, the warrant rescue, the ice house).
+- Option B: inside as Strent, as the chapters show now. Keeps ch 2, 5, 9, 12, 14, 17, 20 almost as written, but every one of them needs a hand edit, and the Strent paper trail must be explained.
+
+S2. WHAT THE HUSH KNOWS ABOUT EDEN (the owner's surprise element).
+- Option A (recommended): the Hush knows that something is killing Veils in Solmarch, not who. The Tailor's private hunt for "Liora's son" may exist, but he does not know which student, and he never links the boy to the Thirteenth until the reveal (arc 11).
+- Option B: the Hush knows Eden sleeps on the roof from the start (as ch 2-3 show now). The source must be written (for example the Tailor's years as Wendell in Silverfell).
+
+S3. THE SALTMILL CONTRADICTION (created on 2026-12-14 by the assistant).
+Wendell was the Argentine house physician for ten years, but the Saltmill text says the Tailor cannot enter Silverfell.
+- Option A: Wendell was a town physician, called to Silverfell only under escort, so he never lived inside the walls. This gives the lullaby a source (he heard Liora sing in the street), not a house.
+- Option B: the Tailor took Wendell's identity only weeks before PR 104. This removes the ten-year source.
+
+S4. THE CHAPTERS.
+- Option A (recommended): archive ch 1-22 and the partial books (output/books chapters-1-10 and 1-20) to output/archive/, then rewrite from ch 1 with the old text as reference.
+- Option B: keep the chapters and repair only the parts that survive S1-S3. Every chapter still needs a hand edit (R16 glued paragraphs must not be fixed by script).
+
+S5. THE 2026-12-14 CANON CHANGES (Vault Card as storage box, Tenet and Unbind with no time limit, battle minimum 500). They are already applied to the bible; the owner confirms or reverts each one.
+
+Not done yet, and not to be done until the owner answers S1-S4: no re-carding, no archive, no engine reset, no canon edit that depends on these answers. Tell the chapter writer (agent "opencode"/iceman) that the HOLD is active before any writing.

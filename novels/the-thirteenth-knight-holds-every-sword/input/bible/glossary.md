@@ -1025,7 +1025,7 @@ An early scan of the first draft found the same thing called by two names, and s
 - **Scarf** — gray wool, Lysette's; loaned in arc 1, worn all winter. A different object.
 - **Rank eight** — write the number as a word ("rank eight"), never "rank 8" in narration.
 - **Corentin Hollen** — Lysette's brother, executed in PR 110 by the Vigil. She does **not** know who did it until arc 3.
-- **Liora** — Eden's mother, dead before the story. The Tailor sends regards in arc 1; the Valkyrie-and-seal truth and the death truth are placed by arc (outline/reveals.md).
+- **Liora** — Eden's mother, dead before the story. The Tailor sends word from Norhaven in arc 1; the Valkyrie-and-seal truth and the death truth are placed by arc (outline/reveals.md).
 - **Ashen Crowns**: **Cinder** = new recruit, **Ember** = soldier, **Crown** = grafted leader. Use only these three.
 
 #### 6b. Plain-word map for confusing words

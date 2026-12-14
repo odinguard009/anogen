@@ -15,11 +15,11 @@
     "max": null,
     "start_chapter": 1,
     "status": "stopped",
-    "stop_reason": "owner 2026-12-14: audit first; chapter batch stopped"
+    "stop_reason": "owner 2026-12-14: archive and re-card"
   },
   "hold": {
     "active": true,
-    "reason": "owner 2026-12-14: no chapter work (no writing, no rewrite) until the audit decisions are made; chapters 1-22 are under review"
+    "reason": "owner 2026-12-14: canon reset S1-S5 in progress; arc 1 re-card required; chapters 1-22 archived; no chapter work"
   },
   "quality_gate": {
     "strict": true,

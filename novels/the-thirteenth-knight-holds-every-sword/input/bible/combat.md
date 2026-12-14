@@ -80,7 +80,7 @@ Ice-axe and Gryle; a giant who fights fair. Spotlight: 25 vs Eden (spared); 270-
 #### Valkyrie Marshal Aethra
 Spear-wing and Heaven Gate drills; flawless and joyless. Credible motive: duty to a law older than worlds. Spotlight: 428 her champions; 444 she yields and becomes Lysette's flight teacher.
 
-#### Halvard Strent, the Tailor
+#### The Tailor (Norhaven; not on the page before arc 3)
 Fights by being someone else: borrowed faces, borrowed skills, gray threads. Spotlight: 195-200.
 
 #### Count Lucan Merrow; Archduke Halberg

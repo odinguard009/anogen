@@ -228,7 +228,7 @@ The world-lock name is **Felix Ashgrove** (characters.md and the chapters). "Fel
 
 ### 21f. Investigation after the Ball (plot fix, 2026-12-08)
 - The Crown Police inquiry (opened after the Ball; ch 27) finds the copied sergeant's signature and the copied Crown Register stamp. It does not find the reopening's true author on the page.
-- The drain seal's second signature is Strent's own routine maintenance order, signed for the school head as the rules allow (21b.3). The inquiry treats it as clerical. Strent stays in post; his exposure is in arc 3 (P-A1).
+- The drain seal's second signature is Strent's own routine maintenance order, signed for the school head as the rules allow (21b.3). Owner order 2026-12-14: Strent is innocent; the signature on the false papers is an Ashen forger's copy of his hand (reveal arc 2).
 - Who learns what: Ysolde learns the seal and the copy in ch 40 (the inquiry reaches her desk). Eden does not learn it on the page before 40. Felix, Lysette and the school staff do not learn it (S1 and N3).
 - Route tightened after the Ball: forms are checked against the Crown Register's book, not by stamp only; the shaft post is manned by a sergeant.
 
@@ -321,7 +321,7 @@ To promote PROPOSED to ADOPTED, record why the story needs it, where it is first
 ### 24e. World and enemies
 | Subject | Status | Home | Rule |
 |---|---|---|---|
-| Arc 1 antagonist | LOCKED | outline/arc-1.md | The Hushborn (a Veil network run by the Tailor) drive Arc 1. Human fraud, the Ashen cell and identity crimes are their tools, never the main enemy. |
+| Arc 1 antagonist | LOCKED | outline/arc-1.md | The Hushborn drive Arc 1. The Tailor runs the Veils from Norhaven and never enters Solmarch (owner order 2026-12-14). The Solmarch Ashen cell and the exchange are his tools. The Hush knows nothing of Eden. |
 | Hushborn kinds and the seven Hierarchs | LOCKED | bible/creatures.md | Husk, Stalker, Choir, Veil, Mawgate, Hierarch; seven known Hierarchs. No eighth. |
 | Hushborn command | ADOPTED | creatures.md "Hushborn command and limits" | No Hushborn knows everything; relays have delay; "Hollow Marshal" is PROPOSED. |
 | Aster line | LOCKED (dispersed, not extinct), ADOPTED (Keepers), PROPOSED (origin) | characters.md (Liora) | Never "extinct"; licensed makers do routine cards; Keepers keep the old Sepiroth contracts. |

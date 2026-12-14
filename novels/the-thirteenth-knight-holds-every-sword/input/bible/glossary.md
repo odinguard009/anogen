@@ -806,9 +806,24 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Ivenmere (Cathra) = "iven": iron; "mere": lake. The true name written on iron water.
 - Sarrowen (Vael) = "sarr": sorrow; "owen": mask. A mask that tells the truth in sorrow.
 - Morgaun (Hesk) = "morg": grave; "aun": guard. A guard against the grave.
-- Sallowine (Mirren) = "sallow": pale; "wine": a draught. A pale draught that wards a sleeping city.
+- Sallowine (Mirren) = "sallow": willow; "wine": a draught. A willow draught that wards a sleeping city.
 - Soravine (Ilm) = "sor": sleep; "avine": vine. The dream that grows like a vine.
 - Caldwyn (Orrin) = "cald": cold; "wyn": held. An oath held under the cold of the crown.
+
+### Round 7 names (owner order 2026-12-14; roots and meanings)
+- Ulmereth = the Origin Hushborn that followed Aiwa; "Ul" the old grave-sound, "mereth" the mire. The Hush is its substance.
+- Vennaq = the Hierarch (seat II) who killed Liora at the Saltmill bridge (PR 104). Vennaq is unrecorded until the Duke names it (arc 11).
+- Ivrann = Choir-Commander (seat V). Harrak retired (Desmond Harrow). 
+- Solacryn = Sepiroth's gilt dragon: "sol" sun, "acryn" keeper.
+- Umbraxis = Melsche's dragon mode: "umbr" shadow, "axis" pivot; the lid that turns shadow.
+- Eclipse Sovereign = Eden's dual armor: Solacryn and Umbraxis reconciled for Eden's sake; the eclipse is the sun and the lid together.
+- Duskwreath = Umra's Mantle form at Evrin (arc 11). Halcyon Net = Umra's reading-lattice ability (reading where blows come from). Sepiroth Thread = Inead's interface when fully open. (Generic names retired.)
+- Ward-Plate V = Eden's public academy armor (Hallowcrest-issued, built-in wards, no Tolls).
+- Vault Beacon = Inead's lightning stored in a Vault item (arc 11).
+- Stillcut is retired; Hiraga Ren's Tenet is Quietsteel (a cut that makes no sound).
+- Gravewatch = Irina Tovar's Tenet (she feels Pale and dead ground).
+- Kiyosuru (Ren's spirit PROPOSED), Winter Wall (Sigrun's Tenet), Watch in Ruin (Irina's first moniker).
+- Newcomers: Hiraga Ren (Akizane, male), Sigrun Vold (Skarnheim, female), Irina Tovar (Okarune, female).
 
 ## Terms
 

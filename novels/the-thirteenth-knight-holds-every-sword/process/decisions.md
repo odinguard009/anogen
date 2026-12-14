@@ -964,3 +964,22 @@ OPEN:
 - Full read of every bible file and every arc header (this round read and fixed the lines the advisor named, plus grep sweeps; not a complete line-by-line read).
 - Newcomer kits (armor, weapon, spirit), glossary roots, and Okarune's people and naming rule.
 - Proposals R-AB archive history file and the compact decisions list (process cleanup, not yet done).
+
+### 2026-12-14: audit round, second pass (advisor second audit consult; owner: resolve everything, pentingkan logika)
+APPLIED (CI green; novel_checks 0; setting_audit 0):
+- Spotlight lines in combat.md rebuilt without chapter numbers (the earlier regex had garbled them).
+- Dated order aligned: timeline "Before humans" now follows world-lock 19 (exile, covenant and dragons, first war, Devouring, Binding about BR 4050, first humans, Breach BR 1050).
+- "Why Wren is safe" corrected: Wendell is the house physician until PR 104; his reports are void after his death as a traitor; the heir is raised in the north from PR 107; Eden enters Hallowcrest PR 108 under the forged Thornmere cover.
+- Exa may be named from ch 8 with Umra (logic: after the reader learns who he is, a nameless lance for 34 chapters makes no sense); its full first use stays at ch 42. Guard and techniques updated.
+- Vault Lantern renamed Vault Beacon (collision with Lantern); Eden's third moniker The Dusk Sovereign (The Crown of Shadow collided with Crown of Nothing).
+- Newcomers completed: class, job, armor, weapon, spirit (bond through the Year 6 contract), Tenet, monikers, staggered ladders (Ren 4/7/10/14; Sigrun 6/9/12/15; Irina 5/8/11/14). Ren's Tenet is Quietsteel (Stillcut collided with Silent Cut); Irina's Tenet is Gravewatch (not a healer, so no duplicate of Clara).
+- Glossary "Round 7 names" added (roots and meanings for Ulmereth, Vennaq, Ivrann, Solacryn, Umbraxis, Eclipse Sovereign, Duskwreath, Halcyon Net, Sepiroth Thread, Ward-Plate V, Vault Beacon and the newcomers).
+- Sallowine's root fixed (willow, not pale).
+DECIDED (delegated; logged for the owner's veto):
+- Clara has no spirit in canon; the owner asked for the gap to be filled, so spirit names for her are a PROPOSED name only: none written yet (next pass).
+- Ishani is not a Hallowcrest student; she bonds through Saravant's own rite (Thalin is her spirit, already in canon).
+OPEN (not finished this round):
+- Full line-by-line read of every bible file, brief, novel.md, world-lock, secrets, reveals, series and the arc 1-16 headers. This round read the lines the advisor named and ran grep sweeps; it is not a complete read.
+- Clara's spirit name and kit lines; Ishani's rite text.
+- The older "animal" canon-check lines in creatures (partly fixed) and the Origin-plot bond line.
+- Proposals R-AB archive and a compact decisions list; AGENTS.md update; techniques and romance-pairs resync; widening beats for arcs 2, 5, 15, 16.

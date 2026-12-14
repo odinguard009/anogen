@@ -264,8 +264,8 @@
     },
     {
       "id": "exa_first_use",
-      "secret": "Exa (Vacuss Door lance) is first named on the page at ch 42 (owner order 2026-12-14); Umra is shown from ch 8.",
-      "first_allowed": 42,
+      "secret": "Exa (Vacuss Door lance) may be named on the page from ch 8, with Umra, in the reader-reveal scene (owner audit 2026-12-14: 34 chapters of a nameless lance make no sense after the reader knows).",
+      "first_allowed": 8,
       "patterns": [
         "\\[Exa\\]",
         "\\bExa\\b"

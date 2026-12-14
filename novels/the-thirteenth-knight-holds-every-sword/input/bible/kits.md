@@ -592,15 +592,15 @@ Monikers (first activation shows the name and the moniker once; later uses are t
 | Felix | Vant Oeluri | The Path Unseen / The Hunter's Dusk / The Trail Eternal |
 | Seraphine | Vael Sarrowen | The Mask That Speaks True / The Hall Unsworn / The Mask Unmade |
 | Ishani | Ilm Soravine | The Sleep of Many / The Dream Unbarred / The Waking Sea |
-| Eden | Evrin Veythrun | The Night's Cleaver / The Eclipse Fang / The Crown of Shadow |
+| Eden | Evrin Veythrun | The Night's Cleaver / The Eclipse Fang / The Dusk Sovereign |
 | King Theodric (master) | Orrin Caldwyn | The Oath That Stands / The Crown Unbroken |
 | Duke Aldous (master) | Durn Kessarin | The Sentenced Hall / The Iron Oath |
 | Ysolde (master) | Cathra Ivenmere | The Unwritten Name / The Name Restored |
 | Okoru (master) | Hesk Morgaun | The Iron That Holds / The Iron Mercy |
 | Hildegard (master) | Mirren Sallowine | The Orbs That Hold the City / The Gray Sanctuary |
 
-Newcomers to the main circle (arc 3, Year 6 exchange students; owner order: join the circle, one of them a woman; Hiraga Ren from Akizane, Sigrun Vold from Skarnheim, Irina Tovar from Okarune, a land fallen to the Hush). Each has one kit, a Tenet (its Law is one sentence), a name and three monikers, and a ladder: first appearance a0 = 3, Flicker arc 5, Unbind arc 7, second awakening arc 10, third awakening arc 14 (gaps 2, 2, 3, 4: all at most five).
-- **Hiraga Ren** (Akizane, the blade school; male). Tenet: Stillcut (a cut that makes no sound; its Law: the cut is only as deep as the truth it carries). Monikers: The Still Edge / The Kneeling Blade / The Blade Unsheathed.
-- **Sigrun Vold** (Skarnheim, shield-warden; female). Tenet: Winter Wall (a barrier that stops a charge; Law: it never moves with its owner). Monikers: The Wall of Winter / The Shield Unbroken / The Frost Oath.
-- **Irina Tovar** (Okarune, a refugee; female). Tenet: Lantern Mercy (light that closes wounds, its Law: it cannot light what is already dead). Monikers: The Lantern in Ruin / The Mercy Lamp / The Last Lantern.
-Names and roots are to be entered in the glossary in the same commit. Newcomer spirits follow the Year 6 contract rule (creatures.md).
+Newcomers to the main circle (arc 3; Year 6 exchange students who arrive at Hallowcrest on 1 Sept PR 113; owner order: join the circle, one of them a woman). Each has a kit (class and job, armor, weapon, spirit, Tenet with its Law), a name, three monikers, and a staggered ladder (a0 = 3; no gap above five arcs; Y2 method).
+- **Hiraga Ren** (Akizane, the blade school; male). Class: Duelist; job: Blade of the School. Armor: a light Akizane lamellar plate (no Tolls, only weight). Weapon: a long straight blade [Quietsteel]. Spirit: none at arrival; the Year 6 contract is his bond (Mythic beast PROPOSED: [Kiyosuru], a mechanical crane). Tenet: Quietsteel (a cut that makes no sound; Law: the cut is only as deep as the truth it carries). Monikers: The Still Edge / The Kneeling Blade / The Blade Unsheathed. Ladder: Flicker arc 4, Unbind arc 7, second awakening arc 10, third arc 14.
+- **Sigrun Vold** (Skarnheim, shield-warden; female). Class: Warden; job: Shield of the North. Armor: a Skarnheim rune-plate with a round shield (no Tolls). Weapon: a short axe. Spirit: none at arrival; the contract is her bond. Tenet: Winter Wall (a barrier that stops a charge; Law: it never moves with its owner). Monikers: The Wall of Winter / The Shield Unbroken / The Frost Oath. Ladder: Flicker arc 6, Unbind arc 9, second awakening arc 12, third arc 15.
+- **Irina Tovar** (Okarune, a refugee from the fallen southern land beyond the Teeth; female). Class: Sentinel; job: Ground-Warden. Armor: a plain leather coat with ward-tags (no Tolls). Weapon: a hook-staff. Spirit: none at arrival; the contract is her bond. Tenet: Gravewatch (she feels Pale and dead ground under her feet; Law: she never lies about what the ground says). Monikers: The Watch in Ruin / The Lamp Unlit / The Last Watch. Ladder: Flicker arc 5, Unbind arc 8, second awakening arc 11, third arc 14.
+Okarune: a people of the hills beyond the Teeth. Their custom gives family first, and the Verandel record writes her as Irina Tovar; her land fell to the Hush in PR 93-112 (timeline).

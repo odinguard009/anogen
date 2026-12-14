@@ -937,3 +937,10 @@ APPLIED (CI green; setting_audit 0; novel_checks 0):
 OPEN:
 - The Pillars' role in cordons is not yet reflected in arc cards; it is for the card writer.
 - Whether any mana beast is used in arc 1 (none yet; the catalog's first arc column is a plan).
+
+### 2026-12-14: Sepiroth teaches Inead; Void Knight roles; Eden fights alone (owner order)
+APPLIED (CI green; setting_audit 0; novel_checks 0):
+- systems.md "Sepiroth's lessons": five lightning techniques of Inead (Gold Bolt, Sky Thread, Ring Storm, Gilt Spark, Vault Lantern), each with its Vault floor and arc; limits (loan from Inead's will; the Gate lends only to a met, accepted relic).
+- creatures.md "Void Knight roles": area security, information (Vesk's espionage knights hide in shadows; only master-rank fighters notice), Veil hunting, Eden's own fights.
+- combat.md "When Eden fights alone".
+OPEN: arc cards do not yet place these lessons; the card writer places them by arc.

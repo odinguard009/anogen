@@ -401,3 +401,11 @@ Kind: FACT (this section is the catalog; the rule for every mana beast). Names f
 | Quillbloom | a bloom that shoots barbs | the barb tips carry a slow poison | the barb-root is a blood-cleanser | the dry hills of Ruhnmara | 10 |
 | Stormtail | a lizard that rides lightning | the tail's charge stops the breath | the tail-gland is a storm-battery seed for lamps | the Jayavara isles | 13 |
 Rules for the catalog: a new mana beast needs a row here (name, raw, treated, habitat, arc) before it appears on the page. No mana beast is a spirit: spirits are bonded beasts from Stillwater (creatures "Spirits and bonds").
+
+### Void Knight roles (owner order 2026-12-14)
+The Void Knights (the Pillars and the soldiers of the Sleeping Legions) do four jobs for Eden:
+1. **Area security.** A cordon of Void Knights holds the approaches to a mission area (combat.md, Eden as commander). The Pillar at the strongest post commands them.
+2. **Information.** Vesk (Pillar X) leads the espionage knights. They enter a person's shadow and hide there, and listen. Only a master-rank fighter notices that a shadow is occupied; everyone else sees nothing. Reports come back through the Void (Eden's shadow), never by letter.
+3. **Veil hunting.** A Veil's shadow lags and does not lie flat (creatures, Veil tells). Void Knights track the lag; a Pillar takes the Veil once it is found. A Veil cannot hide in a shadow a Void Knight is already in.
+4. **Eden's own fights.** Eden fights alone when the cordon cannot hold or the clock is short. He does not wait for the squads.
+Rules: a Void Knight that is seen is a scout, not a secret; a shadow occupied by a knight can be left only when the knight is called back; no Void Knight serves a living person's will without Eden's order.

@@ -811,3 +811,12 @@ Status (2026-12-14): the plan is set. The chapters 1-22 that used to carry these
 
 #### Eden's dual armor: ECLIPSE SOVEREIGN (owner order 2026-12-14; PROPOSED name, owner to confirm)
 When Eden needs the full power, Sepiroth and Melsche make peace for his sake: [Solacryn] (Sepiroth's gilt dragon) and [Umbraxis] (Melsche's dragon mode) fold together around him as one armor, the [Eclipse Sovereign]. Each keeps its own look; the Sovereign shows both on its plate: gilt and void-black, the lid and the sun. Size: a full wing span of about twelve metres at the Enthroned stage, a man-sized armor below it. Limits: it costs the Chill and the Throne Toll for both gods at once; no practical mana weapon comes out of it (Vein Recoil). Eden's third awakening (arc 16) is the first use.
+
+#### Sepiroth's lessons: Inead beyond Gold Bolt (owner order 2026-12-14)
+Sepiroth teaches Eden in the dream Vault, one lesson per floor he is allowed to walk. Inead is a relic that answers to light, and lightning is the light it throws hardest. Gold Bolt is only the first of its lightning:
+- **[Gold Bolt] / Golden Lightning** (known from arc 1-2 practice): one fast projectile; two minutes of charge; a clear line.
+- **[Sky Thread]** (taught on Vault floor 2, arc 6): the bolt leaves a line of gold light that carries lightning along a wire of light to a second target within a few steps; the line must be unbroken; a rain cuts it.
+- **[Ring Storm]** (taught on Vault floor 5, arc 11): Inead draws a ring of gold lightning around a target and holds it for a breath; anything in the ring is struck. It costs the whole charge; the ring fails if the ground is wet to the edge.
+- **[Gilt Spark]** (taught on Vault floor 3, arc 7): a short, quick lightning that breaks a ward-seal in one touch; it does not hit people. Used against wards and locks, which is why Eden uses it in the Vault and never in a fight.
+- **[Vault Lantern]** (taught on Vault floor 4, arc 9): Eden stores one charge of Inead's lightning in a Vault item (a lantern or a shield) that a trusted person can call; the charge is returned to Inead after the item is spent.
+Limits: every lightning is a loan from Inead's will (systems 15g). Inead gives a charge only when Eden's conviction matches the relic's; a refused charge fizzles. The Gate lends Inead's lightning only to a relic met, named and accepted, and never to a private or state Vault Card.

@@ -1202,6 +1202,7 @@ unused (retired names are listed with reasons in input/rules/world-lock.json)
 - **Mage**: a class. Staff or cane (Zerphinia, mana core in it), a named robe head to toe, learned spell patterns, thin aura. Jobs: Stone-charger, Siege Mage, Mind Eater (systems.md, Mages). White Mage sits under Mender.
 - **"Name it or lose it"**: soldiers' saying for the Name Thread.
 - **Spinewrights**: the human forge-people of the Crownspine; only their hands refine true Zerphinia; they cut the names into named gear and forge spirit-beast shells (world.md). Sign: forge-grain on the palms and forearms.
+- **[Hearth]**: Eden's own Tenet, unread until arc 15: a door-frame of warm light that opens both ways only on another's choice (kits.md). SECRET until arc 15.
 - **forge-grain**: the brass-like grain in a Spinewright's palms and forearms; warms near Zerphinia.
 - **Forge hall**: the academy class track taught by Spinewright masters (world.md).
 

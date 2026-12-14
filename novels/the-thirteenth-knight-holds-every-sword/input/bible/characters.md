@@ -143,7 +143,7 @@ Nobody. The Dragon suspects (it kept the Covenant's records). The Tutor knows an
 - HINT (arc 1): grass green out of season where he sleeps; the Kindling; a Wall veteran: "The ground's cold here. Like she turned her back." Plant an orb tone only where an orb already has a job in the scene.
 - DOUBT (arc 6-10): the Tutor: "Who do you think writes your name in your head?"
 - EVIDENCE (arc 12): Myrrhen through Clara: "I am not the oldest. I am her eldest."
-- CONFIRM (arc 15): Aiwa speaks to Eden inside the Wound.
+- CONFIRM (arc 15): Aiwa speaks to Eden inside the Wound. She reads the shape of what she could not read and answers his own Tenet, [Hearth] (kits.md; owner order 2026-12-14).
 
 ### Arc 1 students from the exchange call list (added 2026-12-08; placed by the rebuild 2026-12-13)
 - **Piers Lund** (Year 5, Hallowcrest; the third name on the call list). Moved south the night of 16 Nov; kept alive by the Ashen as a "spare face"; found alive at the Wall (arc 1). He is never a fighter.

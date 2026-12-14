@@ -1056,3 +1056,8 @@ NOT DONE (honest):
 - Eden is the named exception: no Tenet, his Unbind comes from the god powers. Every other Unbind-bearer has a Tenet in kits.md (Theodric and Hildegard's are marked proposed).
 - Not verified: kits.md was not read in full, only by search.
 
+## 2026-12-14 Eden's own Tenet: [Hearth] (owner order)
+- Eden has a real Tenet, [Hearth], dormant and unread because Aiwa cannot read the nothing around him; it is the surprise of the end. Awakens in arc 15 (he changes the Door's condition from ending to choice), used in arc 16 (Pillars' farewell, returned names). Hidden layer: it carries Melsche's memory of Nexus (sequel seed). Door and Gate stay god powers outside the stack; the public belief in a twin-Tenet stays.
+- Replaces the earlier "Eden is the one Unbind-bearer without a Tenet" wording. Files: kits.md, systems.md (rare-Tenet paragraph, 15c), characters.md, secrets.md, glossary.md, arc-15, arc-16, reveals.md, reveal-guard.json (eden_hearth, first_allowed 770 like aiwa_planet).
+- The Tenet's Law, look and price are the Planner's defaults.
+

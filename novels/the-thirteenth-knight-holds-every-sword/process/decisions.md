@@ -944,3 +944,4 @@ APPLIED (CI green; setting_audit 0; novel_checks 0):
 - creatures.md "Void Knight roles": area security, information (Vesk's espionage knights hide in shadows; only master-rank fighters notice), Veil hunting, Eden's own fights.
 - combat.md "When Eden fights alone".
 OPEN: arc cards do not yet place these lessons; the card writer places them by arc.
+- 2026-12-14 correction: Eden does not hide in his own shadow when he fights alone; he fights in front, calls Umra, and commands Void Knights (two or three) to hold his flank and watch nearby shadows (combat.md, owner order).

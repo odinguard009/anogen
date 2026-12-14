@@ -50,7 +50,7 @@ Confession and first kiss: arc 12 (private, after a hard but settled talk; Lyset
 | 5 | a false order can split an empire | the Banner exercise |
 | 8 | Veils target witnesses and test response times | the courtroom face |
 | 9 | Mawgates, Choirs and Veils work together on infrastructure | seven attacks |
-| 10 | seven Hierarchs, seven different minds and dependencies | the map |
+| 10 | several Hierarch seats, each with a different mind and dependency | the seat map |
 | 12 | the Wound's true history | the Vault's records |
 
 ## Twists

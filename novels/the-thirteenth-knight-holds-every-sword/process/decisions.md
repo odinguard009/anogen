@@ -1019,3 +1019,12 @@ NOT DONE (honest):
 - rules/world-lock.md (47 KB) and process/records were checked by grep and by the chapter-pin sweep only, not read line by line. The owner asked for the bible file by file; world-lock is the rules file and needs its own pass.
 - Open for the owner: "the Maw" (world-lock section 17 and world.md) is named but not defined anywhere else; "Ilune" (a relic loan in systems.md line 567) has no glossary entry; the Regent's successor after Merrow's death is not decided; Aethra (Valkyrie Marshal) has no profile.
 - The owner's Indonesian opening line "Hampir saja aku merayakan pesta makan malam" is kept as the owner's words in brief.md; the English on the page is in premise.md.
+
+### 2026-12-14: advisor review of the bible batch (fixes applied)
+- GUARD: the new chapter-pin rule had switched off three older RETIRED entries outside bible/ (their messages mention "chapter"). Now only the two new pin patterns are scoped to bible/ and world-lock (PIN_PATTERNS in rebuild_canon.py). Planted tests added in tools/test_tools.py (pins fire in bible/, not in outline/; older guards still fire in outline/).
+- WORLD-LOCK: "seven Hierarchs" -> twelve seats; Arc 10 renamed "The Twelve Seats" in timeline, series, arc-10 card and reveals.
+- COMBAT: growth ladders restored as arc placements from canon (Auda arc 3, Eyra arc 11, Seedtime arc 14; Ilm arc 10; Ashkar arc 12; Wellspring arc 12; Clara taken arc 8; Vehra arc 13-14; the Long Day arc 14). Placements marked "late arcs" or "war arcs" where canon gives no arc; the arc cards decide.
+- BRIEF: restored the owner's original lines, each with a "Superseded 2026-12-14" note (not rewritten).
+- KITS: Ilsabet Rorke restored (Gryle ice-axe, Hrak skill, Crown of Kaldmark); Han's Tenet is stone (Living Mountain), not water; Thrennos rings silence (Seat III drains the strait); Okarune wording now points to world.md and proposals.md O1.
+- GLOSSARY: Husk = gray, many-jointed, eyeless swarming Hushborn; [Rill] in holsters, not a flat case; [Umra] costs Chill only.
+- Owner questions logged in proposals.md section AC (O1-O6).

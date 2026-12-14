@@ -1,10 +1,10 @@
-# Arc 10: The Seven Commanders (beat sheet, Gate B; rebuild v5, owner order 2026-12-13)
+# Arc 10: The Twelve Seats (beat sheet, Gate B; rebuild v5, owner order 2026-12-13)
 Status: ARC READY (beats). Chapter cards are written before production reaches this arc; numbers are given then. Register: rules/world-lock.md section 24.
 
 - **Dates and ages:** PR 121. Eden 26 to 27.
 - **Arc question:** What does each Hierarch want, and what does it need?
 - **Answer at the end:** Seven different minds with seven dependencies; none can be beaten by force alone.
-- **Antagonist objective, information and limits:** The seven known Hierarchs (creatures.md) each pursue a different aim with a different information source and relay chain; they disagree.
+- **Antagonist objective, information and limits:** The Hierarch seats in play (creatures.md seat table) each pursue a different aim with a different information source and relay chain; they disagree.
 - **Eden's objective and misbelief:** Map the enemy with others; command and fight at once; the Void Host is seen in public.
 - **Lysette's own objective:** Builds the evidence picture from partial reports.
 - **Cast and relationship work:** Ishani calms a panic by sharing her dream (Ilm); Felix-Seraphine confession; Oriane opens.

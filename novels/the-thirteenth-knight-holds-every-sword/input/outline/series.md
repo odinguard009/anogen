@@ -17,7 +17,7 @@ Spine question: can a world keep the names, debts and duties of its dead and mis
 | 7 | The Quiet Season | Jul 117 - Dec 118 | 23-24 | Do the new rules hold in ordinary life? | beats |
 | 8 | The Borrowed Face Season | 119 | 24-25 | Whom do you believe when any face can lie? | beats |
 | 9 | The Severed Lines | 120 | 25-26 | Can the coalition keep its roads, wells and voices open? | beats |
-| 10 | The Seven Commanders | 121 | 26-27 | What do the Hierarchs each want, and what do they need? | beats |
+| 10 | The Twelve Seats | 121 | 26-27 | What do the Hierarchs each want, and what do they need? | beats |
 | 11 | A Vault That Remembers | 122 | 27-28 | What did Liora make, and what did she want him to choose? | beats |
 | 12 | The Name We Choose | Jan 123 - Mar 124 | 28-30 | Is power you inherit power you must use? | beats |
 | 13 | The Living Accord | Apr 124 - Mar 125 | 30-31 | Can the world build a system that does not need one keeper? | beats |

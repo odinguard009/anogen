@@ -43,7 +43,7 @@ Chapter numbers are given only inside carded arcs (arc 1: outline/arc-1.md). Age
 | 7 The Quiet Season | Jul 117 to Dec 118 | 23-24 | eighteen months with an anchor scene every season |
 | 8 The Borrowed Face Season | Jan to Dec 119 | 24-25 | Clara taken |
 | 9 The Severed Lines | Jan to Dec 120 | 25-26 | the war widens; Felix lost and found |
-| 10 The Seven Commanders | Jan to Dec 121 | 26-27 | the Void Host public |
+| 10 The Twelve Seats | Jan to Dec 121 | 26-27 | the Void Host public |
 | 11 A Vault That Remembers | Jan to Dec 122 | 27-28 | the deep Vault; Evrin |
 | 12 The Name We Choose | Jan 123 to Mar 124 | 28-30 | Clara back; confession late PR 123 (Eden 29) |
 | 13 The Living Accord | Apr 124 to Mar 125 | 30-31 | engagement (Eden 30) |

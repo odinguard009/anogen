@@ -1033,7 +1033,7 @@ An early scan of the first draft found the same thing called by two names, and s
 | Other unit | **group** (official name: Squad One) | "the other group" after first use | numbered spear |
 | Job name | **[Black Lancer]** | "a knight with a dark lance" — this is a job, not a group | using it to mean a team |
 | Black knights | **Thirteenth Vigil** | "knights in black armor, nobody knows their names" | "Black Thirteen" except as a rumor, and then explain it |
-| Gray foot soldier | **Husk** | "a dead body moved by gray magic" | Hushborn, Veil |
+| Gray foot soldier | **Husk** | "a gray, many-jointed, eyeless swarming Hushborn" | Hushborn, Veil |
 | Gray creature (any kind) | **Hushborn** | "a creature from the Hush"; its kinds are Husk, Stalker, Choir, Hierarch and Veil; a grafted person who has fully turned is Hushborn too | using it for one kind only |
 | Face-thief | **Veil** | "a gray creature that drinks a person's shadow and wears his face and voice" | Husk |
 | Silence creature | **Choir** | "a thing under the wall that takes all sound" | choir (lowercase = singers) |
@@ -1084,13 +1084,13 @@ Rule: write one plain sentence of what the reader can see at first use. After th
 
 | Power | Plain sentence at first use | Plain phrase after that | Cost, said plainly |
 |---|---|---|---|
-| **[Umra]** (Eden) | "Black plates covered his chest and arms, and the helmet had a narrow slit." | "the black plates" | cold, heavy joints |
+| **[Umra]** (Eden) | "Black plates covered his chest and arms, and the helmet had a narrow slit." | "the black plates" | cold (Chill only; no Tolls) |
 | **[Inead]** (Eden) | "A sword made of gold light stood in his hand." | "the gold sword" | none |
 | **[Exa]** (Eden) | "A black lance rose out of his shadow. He tapped the ring at its end. Two tall black wings opened from the shaft." | "the black lance", "the black wings" | none |
 | **[Door]** (Eden) | "He tapped the dark edge twice and a black opening appeared in the shadow." | "a black opening" | needs a sharp edge of light and dark |
 | **[Wing Catch] / [Shadow Swing] / [Cold Gust]** | Show the hand movement and where the point goes; then name it once. | "the wing folded on the blade", "he turned on his front foot", "the point went through the gap" | none |
 | **[Void Heir]** | "Under his name on the register stood a third line he had never seen." | "the third line" | never said aloud |
-| **[Rill]** (Lysette) | "Two short black guns lay in a flat case at her belt. Each had a washed-out grip, and the left grip had one notch. She took one in each hand and held them low." | "her two guns", "one gun" | short range; slow to draw; one slug per gun |
+| **[Rill]** (Lysette) | "Two short black guns sat in holsters sewn inside her coat. Each had a washed-out grip, and the left grip had one notch. She drew one in each hand and held them low." | "her two guns", "one gun" | short range; slow to draw; one slug per gun |
 | Lysette's **[Citation]** | "A ghost-light replay held over the snow showed where the Veil was hurt. She put one short heavy slug on that exact spot." | "the replay", "one shot" | needs a still place; headache; short range |
 | Valerius's **Verdict / [Injunction]** | "He drew a line on the stone and said one sentence. A washed-out wall stood where the line had been." | "the line", "the washed-out wall" | one short breath per wall |
 | Valerius's **aura** | "The snow flattened near his raised arm and the men beside him stepped back." | "his raised arm" | no numbers; show the effect |

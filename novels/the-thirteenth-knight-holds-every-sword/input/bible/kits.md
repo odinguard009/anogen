@@ -550,7 +550,7 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 - **Class and job.** Duelist (proposed; the Qianlu exhibition duel).
 - **Armor.** Thin silk (Duelist, proposed).
 - **Weapons.** A glaive (combat.md; no label).
-- **Tenet.** Kaelthos host (proposed: a water-gift; power source).
+- **Tenet.** Kaelthos host (stone: the Living Mountain; a power source, not a kit).
 - **Skills.** Give Ground (a duel tactic; limit: he must have room).
 - **Unbind.** (none). **Spirit.** (none).
 - **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1).
@@ -568,17 +568,17 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 - **Class and job.** None (a Colossus). Kit: enemy power source; Seat III (the Tidewright) rides it.
 - **Armor.** None (Hushborn).
 - **Weapons.** None.
-- **Tenet.** Drowning (its bell-song drains the water around it; the war arc 9 set piece).
+- **Tenet.** None (a Colossus). Its bell rings silence over the sea; Seat III (the Tidewright) rides it and drains the strait (the war arc 9 set piece).
 - **Skills.** Drain (limit: one strait at a time).
 - **Unbind.** (none). **Spirit.** (none).
 - **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1).
 
-### Ilsabet Rorke (Ashen cell; spared and gone)
-- **Class and job.** None. Ashen Crowns cell member with a grafted gray arm.
+### Ilsabet Rorke (Crown of Kaldmark; spared in arc 1, holds Eden's flank in the war arcs)
+- **Class and job.** None registered. Crown of Kaldmark: an Ashen Crowns elite with a grafted gray arm (groups.md).
 - **Armor.** Thin cloth (proposed).
-- **Weapons.** None on record.
+- **Weapons.** An ice-axe, named **[Gryle]** (proposed; the axe is her weapon in combat.md).
 - **Tenet.** Graft (Hush flesh; not a Tenet).
-- **Skills.** None on record.
+- **Skills.** **[Hrak]** (ice-axe overhead; frost bursts from the veins; a blow that freezes what it hits; speeds her graft; systems.md section 13). Her graft is removed by Clara in arc 12 (combat.md).
 - **Unbind.** (none). **Spirit.** (none).
 - **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1).
 
@@ -604,4 +604,4 @@ Newcomers to the main circle (arc 3; Year 6 exchange students who arrive at Hall
 - **Hiraga Ren** (Akizane, the blade school; male). Class: Duelist; job: Blade of the School. Armor: [Kagehira Lamellar], a light Akizane lamellar plate covering head to toe (helm, cuirass, gauntlets, greaves, boots; no Tolls, only weight). Weapon: a long straight blade [Hollow Edge]. Spirit: none at arrival; the Year 6 contract is his bond (Mythic beast PROPOSED: [Kiyosuru], a mechanical crane). Tenet: Quietsteel (a cut that makes no sound; Law: the cut is only as deep as the truth it carries). Monikers: The Still Edge / The Kneeling Blade / The Blade Unsheathed. Ladder: Flicker arc 4, Unbind (second awakening) arc 7, third awakening arc 14.
 - **Sigrun Vold** (Skarnheim, shield-warden; female). Class: Warden; job: Shield of the North. Armor: [Runeshield Plate], a Skarnheim rune-plate covering head to toe (helm, cuirass, gauntlets, greaves, boots; a round shield; no Tolls). Weapon: a short axe. Spirit: none at arrival; the contract is her bond. Tenet: Winter Wall (a barrier that stops a charge; Law: it never moves with its owner). Monikers: The Wall of Winter / The Shield Unbroken / The Frost Oath. Ladder: Flicker arc 6, Unbind (second awakening) arc 9, third awakening arc 15.
 - **Irina Tovar** (Okarune, a refugee from the fallen southern land beyond the Teeth; female). Class: Sentinel; job: Ground-Warden. Armor: [Ward-Tag Coat], a plain leather coat with ward-tags covering head to toe (hood, gorget, gauntlets, greaves, boots; no Tolls). Weapon: a hook-staff. Spirit: none at arrival; the contract is her bond. Tenet: Gravewatch (she feels Pale and dead ground under her feet; Law: she never lies about what the ground says). Monikers: The Watch in Ruin / The Lamp Unlit / The Last Watch. Ladder: Flicker arc 5, Unbind (second awakening) arc 8, third awakening arc 14.
-Okarune: a people of the hills beyond the Teeth. Their custom gives family first, and the Verandel record writes her as Irina Tovar; her land fell to the Hush in PR 93-112 (timeline).
+Irina Tovar comes from the fallen southern land beyond the Teeth (world.md: Okarune is about 97% Pale; only Mansakar's highlands hold). Her family-first naming custom is PROPOSED (proposals.md, owner decision O1).

@@ -298,7 +298,7 @@ Colossus skirmishes also in the war arcs (arcs 9-14).
 The public knows the Black Thirteen only as a half-believed legend: thirteen black knights from the old war who come out of the dark when the Wall is in danger. Nobody can name them. The legend is the first thing a child hears about the Void Knights. Sightings in the lower city are blamed on the Thirteenth Vigil (Eden's secret group).
 
 #### The Ten and the Three
-- **The Twelve Pillars** (owner order 2026-12-01): the strongest and most loyal of the Emperor's subordinates. The full table (number, name, armor, weapon, ability, opening chapter, soldiers added) is in bible/kits.md, section Pillars. They live in Eden's Door and never remove their armor.
+- **The Twelve Pillars** (owner order 2026-12-01): the strongest and most loyal of the Emperor's subordinates. The full table (number, name, armor, weapon, ability, opening arc, soldiers added) is in bible/kits.md, section Pillars. They live in Eden's Door and never remove their armor.
 - **Opened at the start:** Vesk (X), Gorrath (IX), Mirelle (VIII). Later openings and their planned arcs: bible/kits.md, Pillar table.
 - **Two open late:** XI (Oreth, arc 13) and XII (Idrun, arc 14), per the kits.md Pillar table. Their full stories run to the Throne of Nothing (arc 16-17).
 - **The Tutor is not one of the Thirteen.** He is Melsche's echo: a soul of the Emperor's own circle, who teaches Eden in the dream. He always wears black armor.

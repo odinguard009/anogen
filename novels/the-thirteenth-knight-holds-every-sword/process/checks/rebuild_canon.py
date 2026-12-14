@@ -124,6 +124,7 @@ RETIRED = [
     (r"(a|the) veil( of the [a-z ]*cell)? killed liora|veil of the [a-z ]*cell killed her", "Liora was killed by a Hierarch, Vennaq, not a Veil (owner order 2026-12-14)"),
 ]
 RETIRED_NEG = re.compile(r"\b(retired?|superseded|replaces|no longer|not|never|no|former|old|was|were|negated)\b", re.I)
+PIN_PATTERNS = (r"\b(?:ch|chapter)\s?\d{1,4}\b", r"\bat \d{3}\b")   # the two chapter-pin rules added 2026-12-14
 RETIRED_EXEMPT = ("output/archive/", "proposals.md", "process/decisions.md", "process/records/plot-audit.md", "process/records/releases.md")
 
 
@@ -132,11 +133,11 @@ def retired_problems(name, text):
     out = []
     if name.startswith(RETIRED_EXEMPT):
         return out
-    pins_checked = name.startswith(("bible/", "rules/world-lock"))   # chapter numbers belong in outline/ arc cards only
+    pins_checked = name.startswith(("bible/", "rules/world-lock"))   # chapter-number pins are checked only here (owner order 2026-12-14)
     for i, line in enumerate(text.split("\n"), 1):
         for pat, msg in RETIRED:
-            if "chapter" in msg and not pins_checked:
-                continue
+            if pat in PIN_PATTERNS and not pins_checked:
+                continue   # outline/ arc cards and the other folders may keep chapter numbers
             for m in re.finditer(pat, line, re.I):
                 before = re.split(r"[.;]", line[max(0, m.start() - 40):m.start()])[-1]   # same clause only
                 after = re.split(r"[.;]", line[m.end():m.end() + 40])[0]

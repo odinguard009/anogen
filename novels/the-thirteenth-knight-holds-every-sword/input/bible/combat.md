@@ -110,5 +110,11 @@ On a mission Eden fights as a general first. He sets a cordon before he moves: t
 ## Eden and Melsche: chess in dreams (owner order 2026-12-14)
 In the dreams of the Void, Eden and Melsche play chess on a board that is also a battlefield: each piece is a squad, each move a cordon. Melsche never fights him for real; he plays. The games are how Eden learned to read a field, a clock and a flank before he draws. The habit shows on the page as a short line of thought (one move ahead, two posts ahead), never as a list.
 
-### When Eden fights alone (owner order 2026-12-14)
-Eden fights in front, not hidden. He calls Umra up from his shadow in one beat (the gear comes out; he does not hide in it) and takes the Veil or the Hierarch at close range with Exa's reach (Shadow Reach). While he fights, he still commands: he sends two or three Void Knights to hold the flank and to watch the shadows of the people nearby, and he gives them one word at a time. A fight without a squad is still a command: the scene must name which knight holds his flank and which shadow it watches. Cost: Chill, and the strain of Inead's lightning when it is drawn; the squad is absent, so the knights carry its share.
+### When Eden fights with his army (owner order 2026-12-14; reference: Jinwoo and Ashborn's shadow soldiers in Solo Leveling)
+Eden fights the main threat alone, in front. His soldiers (Void Knights and the Sleeping Legion, called from the Void behind his shadow) fight the rest of the enemy at the same time and protect the people in the mission area. The reference is Jinwoo: his shadows take the footsoldiers and guard the allies while he keeps the strongest enemy for himself.
+Rules for a scene:
+- Eden does not hide in his shadow. He calls Umra up in one beat and stands in the front.
+- He gives orders in short words while he fights; two or three Void Knights hold his flank and watch the nearby shadows.
+- The soldiers do not take his duel. A Pillar (Vesk, Gorrath or Mirelle when opened) commands the soldiers that face the main enemy's lesser units.
+- Cost: Chill for Eden; the soldiers are spent and must return to the Void; a soldier that is broken goes back for good (creatures, Void Knights).
+- The card must name: the main threat (Eden's), the soldiers' task, the people protected, and the clock.

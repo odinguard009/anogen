@@ -945,3 +945,4 @@ APPLIED (CI green; setting_audit 0; novel_checks 0):
 - combat.md "When Eden fights alone".
 OPEN: arc cards do not yet place these lessons; the card writer places them by arc.
 - 2026-12-14 correction: Eden does not hide in his own shadow when he fights alone; he fights in front, calls Umra, and commands Void Knights (two or three) to hold his flank and watch nearby shadows (combat.md, owner order).
+- 2026-12-14 (owner): Eden fights the main threat alone; his Void Knights and Sleeping Legion take the lesser enemies and protect people (Jinwoo's shadow-army model, researched on the Solo Leveling wiki). combat.md 'When Eden fights with his army'.

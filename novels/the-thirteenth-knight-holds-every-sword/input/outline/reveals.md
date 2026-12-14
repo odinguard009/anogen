@@ -14,7 +14,7 @@ Rebuild v5 (owner order 2026-12-13): reveals are placed by ARC. A chapter number
 | Eden is an Argentine (reader and friends) | arc 1-2 (the king's look, a gift from home) | arc 3 (a letter Ysolde keeps) | arc 3 graduation, by Eden's own choice, in public |
 | The Black Reaper is Eden (public) | rumors from arc 2 | arc 10 (the Void Host seen) | arc 16 (he chooses to be known) |
 | Corentin was a Veil; Eden killed it | arc 1 (the missing page) | arc 2 (the rescue rule, Pella) | arc 3 (Lysette, from the file) |
-| Strent is the Tailor | arc 1 (lamps, lullaby, handwriting) | arc 2-3 | arc 3 (the Tailor ends at graduation) |
+| Strent is innocent; a forger copies his hand (owner order 2026-12-14) | arc 1 (the clerk's hand, ch 5 and 17) | arc 2 | arc 2 |
 | Merrow is the Regent | arc 1 (his note), arc 2 | arc 3 | arc 3 (the sealed hall) |
 | Rowan is Lirenne's lost heir | arc 1 (circled twice) | arc 2 | arc 3 |
 | Liora made Umra's lattice and reforged Inead | arc 1 (feather), arc 6 (maker's mark) | arc 6-10 | arc 11 (the deep Vault; her letter) |
@@ -69,7 +69,7 @@ The old twist ladders (by chapter) are archived (output/archive/superseded-2026-
 1. Pella Dunmore (arc 1, ch 3-8): a Veil steals Pella's identity and Pella dies as a consequence (B1). The Veil wearing her identity is destroyed in the lake store (ch 8). The cost is permanent: identity theft kills the original human.
 2. Desmond Harrow, Crown of Gallowmarch (arc 1, ch 43): the graft's price; delivers the Tailor's message.
 3. Count Lucan Merrow, the Regent (arc 3): silenced by the Tailor's trap; the Hush only uses humans.
-4. The Tailor (arc 3, graduation): Liora's killer, ended by Inead; the mother thread's first circle closes.
+4. The Tailor (arc 3 or later; OWNER CALL: does he come to Solmarch at graduation?): ordered Liora's death through a Veil of the Solmarch cell (PR 104); if he is ended, Inead ends him; the mother thread's first circle closes.
 5. Lord Marshal Gideon Valdis (arc 4): holds the frontier gate; passes the line to Valerius.
 6. Empress Dragomira (arc 13): Vehra's host; dies refusing Vehra's last order; frees Volkhovar to join the Accord.
 7. Kaurveth (arc 15): given an ending that fulfils his want.

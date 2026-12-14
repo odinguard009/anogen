@@ -28,7 +28,7 @@ Use these cues ONCE, at the character's first mention in the novel (N13, owner o
 18. **King Theodric IV** (49, M) — Hair: dark with gray. Eyes: tired blue. Face: warm, guilt-lined. Build: broad. Posture: heavy-shouldered. Distinct: crown/ring.
 19. **Archduke Halberg** (older, M) — Hair: brushed-back gray. Eyes: cold pale. Face: smooth political smile. Build: medium, soft-handed. Posture: composed. Distinct: expensive dark coat.
 20. **Minister Pell** (adult, M) — Hair: thinning brown. Eyes: nervous dark. Face: pinched. Build: thin. Posture: hunched over papers. Distinct: ink-stained fingers.
-21. **Halvard Strent** (adult, M) — Hair: neat gray-brown. Eyes: mild brown. Face: pleasant teacher mask. Build: medium. Posture: careful. Distinct: clean teacher coat, avoids lamps.
+21. **Halvard Strent** (adult, M) — Hair: neat gray-brown. Eyes: mild brown. Face: pleasant teacher mask. Build: medium. Posture: careful. Distinct: clean teacher coat.
 22. **Count Merrow** (older, M) — Hair: gray. Eyes: pale, calculating. Face: kind mask, thin lips. Build: tall, thin. Posture: cane-supported, elegant. Distinct: cane, polished court clothes.
 
 ## Antagonists / suspects / rivals

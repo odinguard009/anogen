@@ -321,7 +321,7 @@ To promote PROPOSED to ADOPTED, record why the story needs it, where it is first
 ### 24e. World and enemies
 | Subject | Status | Home | Rule |
 |---|---|---|---|
-| Arc 1 antagonist | LOCKED | outline/arc-1.md | The Hushborn drive Arc 1. The Tailor runs the Veils from Norhaven and never enters Solmarch (owner order 2026-12-14). The Solmarch Ashen cell and the exchange are his tools. The Hush knows nothing of Eden. |
+| Arc 1 antagonist | LOCKED | outline/arc-1.md | The Hushborn drive Arc 1. The Tailor runs the Veils from Norhaven and stays outside Solmarch in arc 1 (owner order 2026-12-14: outside Solmarch if possible) (owner order 2026-12-14). The Solmarch Ashen cell and the exchange are his tools. The Hush regards Eden as unrelated to the Black Reaper and the Thirteenth Vigil (owner order 2026-12-14). |
 | Hushborn kinds and the seven Hierarchs | LOCKED | bible/creatures.md | Husk, Stalker, Choir, Veil, Mawgate, Hierarch; seven known Hierarchs. No eighth. |
 | Hushborn command | ADOPTED | creatures.md "Hushborn command and limits" | No Hushborn knows everything; relays have delay; "Hollow Marshal" is PROPOSED. |
 | Aster line | LOCKED (dispersed, not extinct), ADOPTED (Keepers), PROPOSED (origin) | characters.md (Liora) | Never "extinct"; licensed makers do routine cards; Keepers keep the old Sepiroth contracts. |

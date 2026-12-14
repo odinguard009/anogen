@@ -69,7 +69,7 @@ A secret network of heirs, exiles and grieving families of the eleven kingdoms t
 1. Public face: revenge on House Aurenmark; restore the eleven kingdoms. Their grievance is real and partly just.
 2. Their plan: prove the crown summoned the Emperor of Void and that this widened the Wound, turning the people and the Assembly against Aurenmark; seize the "Void Host" the world believes Verandel hides, and use it to break the kingdom.
 3. The Regent's private aim: Count Lucan Merrow, born crown prince of Ostrevaal, wants to become a new Iron King himself, with Rowan (lost heir of Lirenne, whose Dawnbreak can be paraded as a sign) as puppet banner.
-4. Their hidden sponsor: the Tailor (Hush spymaster, on the Ashen high council in Norhaven) feeds them Gray Grafts to destabilize Verandel and to force Eden's seal to crack so the Emperor's essence can be taken.
+4. Their hidden sponsor: the Tailor (Hush spymaster, on the Ashen high council in Norhaven) feeds them Gray Grafts to destabilize Verandel and to hold the Solmarch lanes (owner order 2026-12-14: the Hush regards Eden as unrelated to the Black Reaper and the Thirteenth Vigil).
 
 #### Ranks
 - The Regent: leader, unseen; speaks through a cracked porcelain mask. (Merrow.)
@@ -83,7 +83,7 @@ A secret network of heirs, exiles and grieving families of the eleven kingdoms t
 - Recruitment hook: a black card with a pressed ash-rose and the name of your family's lost kingdom, and one word: "Remember." Sent to anyone with a conquered-kingdom surname.
 
 #### How Eden is involved by accident
-His mother's cover name Wren belongs to an extinct Thornmere house. In arc 1 an Ember's black card with a broken crown reaches the school; the cell marks the Wren name of Thornmere as a possible sympathizer, then as an obstacle after their Lantern Ball attack fails (arc 1 ch 24-26).
+His mother's cover name Wren belongs to an extinct Thornmere house. In arc 1 an Ember's black card with a broken crown reaches the school; the cell's recruiting list carries the Wren name of Thornmere as a sympathizer only; it never learns that Wren is Eden (owner order 2026-12-14).
 
 #### Known Crowns (more can be added)
 - Crown of Kaldmark: Ilsabet Rorke, ice-axe giant of a woman, honorable, first Crown the Thirteenth fights (arc 1 ch 25); he spares her.

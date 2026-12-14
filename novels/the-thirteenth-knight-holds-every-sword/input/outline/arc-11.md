@@ -4,7 +4,7 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
 - **Dates and ages:** PR 122. Eden 27 to 28.
 - **Arc question:** What did Liora make, and what did she want him to choose?
 - **Answer at the end:** Tools that let him survive and refuse, not a weapon that obeys.
-- **Antagonist objective, information and limits:** The Tailor follows Eden toward the deep Vault; Kaurveth wants the Emperor's essence intact.
+- **Antagonist objective, information and limits:** The Tailor's council wants the Vault's answer; Kaurveth wants the Emperor's essence intact. The Hush still does not know Eden is the vessel.
 - **Eden's objective and misbelief:** Enter the deep Vault; misread his mother's work, then understand it; Evrin.
 - **Lysette's own objective:** Holds the door outside with the squad and the Keeper; her own choice to trust him with the risk.
 - **Cast and relationship work:** A living Keeper's consent; the Landlord as a character.
@@ -16,7 +16,7 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
   5. The emotional reveal: Liora reforged Inead and built Umra's lattice; her letter.
   6. Evrin: Umra becomes [Keeper's Mantle]; Inead opens [Vault Conduit] with its limits (systems 15g, 15j).
   7. He leaves with a tool and a duty, not a universal answer.
-- **Cost and aftermath:** A floor's price; the Tailor learns where the Vault answers.
+- **Cost and aftermath:** A floor's price; the Ashen council learns where the Vault answers.
 - **Clues planted and paid:** Pays: the feather, the lullaby, the maker's mark, Thessa's maker. Plants: the Wound's record.
 - **Quiet-life scenes:** A day at Silverfell after; the Duke hears the keepsake.
 - **Romance state:** Eden-Lysette: the last thing between them is his fear, not secrets.

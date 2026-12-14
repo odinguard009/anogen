@@ -326,7 +326,7 @@ NAMING (owner order 2026-12-01; input/rules/world-lock.md section 3): the main n
 #### Why they come
 1. Hunger, and the Rejection: Elysmar's mana unmakes foreign beings. Hushborn survive only by draining land until it can no longer refuse. They must keep eating.
 2. The throne: Kaurveth, the Starving King, wants to sit on the empty Throne of Nothing. He needs the Crown of Nothing, the Emperor's essence, which now wraps Eden. With it, the Hush would pour into every world.
-3. So they hunt the vessel. Veils are scouts. The front deliberately stalls before Verandel: Kaurveth wants the essence intact, and the Hush fears the Void it was crushed under (reveal arc 6).
+3. So the Hush hunts the Thirteenth, the killer of its Veils, not any heir. Veils are scouts. The front deliberately stalls before Verandel: Kaurveth wants the essence intact, and the Hush fears the Void it was crushed under (reveal arc 6).
 
 #### Spread
 It moves through the mana veins in rock. Fast on land, very slow over deep ocean. Land bridges and straits are where wars are fought.
@@ -346,7 +346,7 @@ It moves through the mana veins in rock. Fast on land, very slow over deep ocean
 - Tells: shadow does not move with breath (Vacuss Door senses it at a glance); true gray form in Inead's light; cannot speak the victim's middle name; the eyes go flat gray for ONE breath in clean light (a mana-lamp at full white, a ward-lamp's white light, or Inead's gold light; ordinary sun and fire do not do it); animals that loved the victim avoid it. Say "the eyes went gray", never "ash".
 - The target does not survive a completed identity-taking process (no tether, no pull-back). Investigation must distinguish the original human, the time/circumstances of disappearance or death, the identity currently used by the Veil, and evidence connecting the Veil to the stolen identity. The tells are not automatically obvious to every character.
 - Gray Grafts (bible/groups.md) are slivers of Veil flesh; grafted humans slowly become Hushborn.
-- The Tailor: Kaurveth's spymaster, oldest Veil in Halveren, recorded since PR 40. Sits on the Ashen Crowns high council in Norhaven and never enters Solmarch (owner order 2026-12-14). Sent the Solmarch cell to the Saltmill bridge (PR 104); the Veil that killed Liora was his, not his own body. Does not know Eden is alive or who the Thirteenth is; the Hush knows nothing of Eden (owner order 2026-12-14).
+- The Tailor: Kaurveth's spymaster, oldest Veil in Halveren, recorded since PR 40. Sits on the Ashen Crowns high council in Norhaven and stays outside Solmarch in arc 1 (owner order 2026-12-14: outside Solmarch if possible) (owner order 2026-12-14). Sent the Solmarch cell to the Saltmill bridge (PR 104); a Veil of the Solmarch cell, sent by the Tailor, killed Liora. Does not know Eden is alive or who the Thirteenth is; the Hush regards Eden as unrelated to the Black Reaper and the Thirteenth Vigil (owner order 2026-12-14).
 
 
 #### Veil look and manner (owner order 2026-11-25; used from arc 1 ch 1)

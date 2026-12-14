@@ -94,6 +94,41 @@ def ledger_problems(text):
     return out
 
 
+# Retired facts (owner orders 2026-12-13 and 2026-12-14). A live line that states one as true is an ERROR.
+# A line that says it is retired, superseded or negated is allowed. Logs (decisions, proposals, plot audit) and archives are not scanned.
+RETIRED = [
+    (r"strent[^.\n]{0,40}\btailor\b|\btailor\b[^.\n]{0,40}\bstrent\b", "Strent is not the Tailor (owner order 2026-12-14)"),
+    (r"liora's boy", "the Hush does not hunt Liora's boy (owner order 2026-12-14)"),
+    (r"sends regards", "the Tailor sends no regards to Eden's family (owner order 2026-12-14)"),
+    (r"tailor'?s lullaby|the tailor hums", "the Tailor has no lullaby (owner order 2026-12-14)"),
+    (r"thirty-one veils|dozens of veils", "the Thirteenth has killed over two hundred Veils (owner order 2026-12-14)"),
+    (r"piers holt", "Piers Lund, Year 5 (proposals T, R6)"),
+    (r"address and contract", "a Vault Card is a storage key (owner order 2026-12-14)"),
+    (r"mana-keyed|bound to one person", "Vault Card rule: listed holders plus seal word (owner order 2026-12-14)"),
+    (r"city watch office", "the Rangers are scouts (proposals T, R9)"),
+    (r"600 words of action|600 action words|600-word battle", "battle minimum is 500 action words (owner order 2026-12-14)"),
+    (r"chapter 600\b|ch 600\b|ch 563\b|ch 588\b", "retired chapter pins (owner order 2026-12-13)"),
+    (r"wendell[^.\n]{0,60}(wears|wore|took the identity)", "Wendell is not a body the Tailor wears (owner order 2026-12-14)"),
+    (r"ch(apter)? 30 \(duke interlude\)", "v6 chapter 30 is Clara's (arc 1 v6)"),
+    (r"sunward guard", "Sunward Guard is retired; Sanctuary Wardens (owner order 2026-12-13)"),
+]
+RETIRED_SKIP = re.compile(r"retire|superseded|replaces|no longer|\bnot\b|\bnever\b|\bno\b|old |was |former", re.I)
+RETIRED_EXEMPT = ("output/archive/", "proposals.md", "process/decisions.md", "process/records/plot-audit.md", "process/records/releases.md")
+
+
+def retired_problems(name, text):
+    out = []
+    if name.startswith(RETIRED_EXEMPT):
+        return out
+    for i, line in enumerate(text.split("\n"), 1):
+        if RETIRED_SKIP.search(line):
+            continue
+        for pat, msg in RETIRED:
+            if re.search(pat, line, re.I):
+                out.append(("ERROR", f"{name}:{i}", "retired fact stated as live: " + msg))
+    return out
+
+
 def text_problems(name, text):
     out = []
     for i, line in enumerate(text.split("\n"), 1):
@@ -166,6 +201,7 @@ def run():
         if rel.startswith("sources/") or rel.startswith("research/"):
             continue
         out += text_problems(rel, read(p))
+        out += retired_problems(rel, read(p))
     out += register_problems(read(STORY / "rules" / "world-lock.md"))
     out += series_problems(read(STORY / "outline" / "series.md"), arc_files)
     out += anchors_stated(read(STORY / "bible" / "systems.md"))

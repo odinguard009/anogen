@@ -53,3 +53,4 @@ unused
 - Known by: Seraphine (the count, the black figure, the boy in the snow) and Valerius (that Eden was there). The reveal (the two outside men later served the Tailor) is held for arc 3; arc 1 has only her count.
 - The Spinewrights (the Zerphinia smiths) descend from the body of Kaelthos the Forgefather, whose body is the Crownspine | known by: the Dragon, the Tutor (Han Shuzhen holds the will but does not know) | reveal: arc 12
 - A Tenet is Aiwa's answer to a held belief, and an Unbind is that belief spoken aloud and remembered by her | known by: the Mother, the Dragon | reveal: arc 15 (reveal-guard aiwa_planet)
+- Eden's own Tenet is [Hearth] (a door-frame that opens both ways only on another's choice); it sleeps unread because Aiwa cannot read the "nothing" around him; it carries Melsche's memory of Nexus | known by: nobody before arc 15; Aiwa reads it inside the Wound | reveal: arc 15 (awakens), arc 16 (used); sequel seed (reveal-guard eden_hearth)

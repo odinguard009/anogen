@@ -81,6 +81,16 @@
       "grandfathered": []
     },
     {
+      "id": "eden_hearth",
+      "secret": "Eden has his own Tenet, [Hearth], a door-frame that opens both ways only on another's choice; it sleeps unread because Aiwa cannot read the nothing around him",
+      "first_allowed": 770,
+      "patterns": [
+        "\\[Hearth\\]",
+        "Eden's (own|real|true) Tenet[^\\n]{0,80}Hearth"
+      ],
+      "grandfathered": []
+    },
+    {
       "id": "aiwa_planet",
       "secret": "The planet is alive: Aiwa",
       "first_allowed": 770,

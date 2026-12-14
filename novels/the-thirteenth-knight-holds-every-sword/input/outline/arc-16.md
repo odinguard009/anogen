@@ -12,7 +12,7 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
   1. The dead, the missing, the rescued and the lost, without blurring.
   2. Estates and Vault cases resolved under the Accord.
   3. The Aster branches choose; no hereditary rule.
-  4. The Pillars' farewell.
+  4. The Pillars' farewell, by [Hearth]: each soul that chooses to go home goes; those who choose to stay, stay.
   5. A mundane test of the Accord.
   6. The weddings (Felix-Seraphine, Valerius-Ishani, Rowan-Clara, Eden-Lysette).
   7. The Pale greens slowly.

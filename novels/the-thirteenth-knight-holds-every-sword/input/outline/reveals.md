@@ -24,6 +24,7 @@ Rebuild v5 (owner order 2026-12-13): reveals are placed by ARC. A chapter number
 | Eden is Melsche's reincarnation | arc 6 | arc 11 | arc 12 |
 | Clara replaced by a Veil | arc 7 | arc 8 | arc 8; pulled back arc 12 |
 | Kaurveth's will is in Ambrose Kell | arc 2 (donor lists) | arc 10 | arc 13 |
+| Eden's own Tenet is [Hearth] (unread until the Wound) | none (everyone believes the twin-Tenet) | none | arc 15 (awakens), arc 16 (used) |
 | The planet is alive (Aiwa) | arc 1 (green grass out of season) | arc 12 (Myrrhen through Clara) | arc 15 (inside the Wound) |
 
 ### Dream guardian rungs (Dragon / Sepiroth; owner order 2026-11-30, placed by arc 2026-12-13)

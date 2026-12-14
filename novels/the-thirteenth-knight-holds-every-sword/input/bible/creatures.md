@@ -346,7 +346,7 @@ It moves through the mana veins in rock. Fast on land, very slow over deep ocean
 - Tells: shadow does not move with breath (Vacuss Door senses it at a glance); true gray form in Inead's light; cannot speak the victim's middle name; the eyes go flat gray for ONE breath in clean light (a mana-lamp at full white, a ward-lamp's white light, or Inead's gold light; ordinary sun and fire do not do it); animals that loved the victim avoid it. Say "the eyes went gray", never "ash".
 - The target does not survive a completed identity-taking process (no tether, no pull-back). Investigation must distinguish the original human, the time/circumstances of disappearance or death, the identity currently used by the Veil, and evidence connecting the Veil to the stolen identity. The tells are not automatically obvious to every character.
 - Gray Grafts (bible/groups.md) are slivers of Veil flesh; grafted humans slowly become Hushborn.
-- The Tailor: Kaurveth's spymaster, oldest Veil in Halveren, recorded since PR 40. Took the identity of Argentine physician Aubrec Wendell and killed Liora (PR 104); now uses vice-headmaster Halvard Strent's identity. Sponsors the Ashen Crowns.
+- The Tailor: Kaurveth's spymaster, oldest Veil in Halveren, recorded since PR 40. Took the identity of Argentine physician Aubrec Wendell and killed Liora at the Saltmill bridge (PR 104), after luring her out of Silverfell; he could not enter the palace; now uses vice-headmaster Halvard Strent's identity. Sponsors the Ashen Crowns.
 
 
 #### Veil look and manner (owner order 2026-11-25; used from arc 1 ch 1)

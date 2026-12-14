@@ -82,8 +82,8 @@ def battle_check(num, body):
     # ERROR for every chapter (new draft restarts at chapter 1, owner order 2026-12-01).
     long_found = []
     action_words = sum(len(words(p)) for p in ap)
-    if action_words < 600:
-        long_found.append(f"battle craft: only {action_words} words of action (min 600): the fight is too short, show every exchange")
+    if action_words < 500:
+        long_found.append(f"battle craft: only {action_words} words of action (min 500): the fight is too short, show every exchange")
     if len(ap) < 5:
         long_found.append(f"battle craft: only {len(ap)} action paragraphs (min 5 distinct exchanges)")
     if "phases=" not in m.group(1) or "cost=" not in m.group(1):

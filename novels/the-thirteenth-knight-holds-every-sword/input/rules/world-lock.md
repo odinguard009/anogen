@@ -313,7 +313,7 @@ To promote PROPOSED to ADOPTED, record why the story needs it, where it is first
 | Unbind | LOCKED | systems.md 14; kits.md table | The one awakening system; no fixed limit, grows stronger with use/training (owner 2026-12-13). First use placed by arc and trigger; chapters 201-350 RETIRED. |
 | Umra | LOCKED (Liora's work), ADOPTED (detail) | systems.md 15j | Void frame plus Liora's lattice; at his Unbind it becomes [Keeper's Mantle] / [Keeper's Lattice]; protects, never makes him unhurt. |
 | Inead and the Gate | LOCKED (Liora's work, limited), ADOPTED (mechanic) | systems.md 15g | One mechanic through Inead; met, named, accepting relics only; [Vault Conduit] at Evrin; never any Vault Card. |
-| Vault Cards | LOCKED (definition), ADOPTED (mechanism, owner confirm) | systems.md "Vault Cards and custody" | Address and contract, not a container, copier or proof of ownership. |
+| Vault Cards | LOCKED (definition, owner order 2026-12-14), ADOPTED (mechanism) | systems.md "Vault Cards and custody" | A storage-box key: listed holders call stored weapons, items and armor; not a copier or proof of ownership; no living or perishable contents. |
 | Rowan's arms | LOCKED | kits.md | [Oris] long spear, [Sunward] broad shield, formation style; the short sword is RETIRED. |
 | World Warden Index | ADOPTED (structure), LOCKED (anchors) | systems.md "World Warden Index" | Service record, not power: #1 Dragomira, #3 Aldous, #7 Black Reaper, #8 Marshal Veyr Krov. |
 | Mana bomb | LOCKED (impractical), ADOPTED (Vein Recoil) | systems.md "Why there is no mana bomb" | Well Accord and Sable Basin Recoil are PROPOSED. |

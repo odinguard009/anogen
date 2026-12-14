@@ -963,7 +963,7 @@ Named gear, powers, techniques, jobs, classes and moves are always **[Name]** in
 STATUS 2026-12-01: reference tables for plain words and first use. input/rules/world-lock.md wins on world, era and names; input/style/style-pack.md wins on style (including the figurative-language rule).
 
 #### Rebuild v5 terms (owner order 2026-12-13; home files in brackets)
-- Vault Card = a hand-sized Zerphinia-wire card that holds an address and a contract for an item kept in a vault house; not a box, not a copier, not proof of ownership (systems.md).
+- Vault Card = a hand-sized Zerphinia-wire card that is the key to a storage box: the listed holders call weapons, items and armor stored there straight into their hands; not a copier, not proof of ownership; no living or perishable things in the box (systems.md).
 - vault house = a Registry House strongroom in rock beside a vein node, where card items really sit (systems.md).
 - Registry House = a licensed office that makes, registers and repairs Vault Cards (systems.md).
 - seal word = the word a card holder says to call an item (systems.md).

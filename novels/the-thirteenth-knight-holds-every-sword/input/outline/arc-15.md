@@ -20,5 +20,5 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
 - **Clues planted and paid:** Pays: every limit set in systems.md 15k.
 - **Quiet-life scenes:** None inside the campaign; the last night before.
 - **Romance state:** Partners under command; she decides as much as he does.
-- **Unbinds (kits.md):** None new. Third awakening: Eden (Eclipse Sovereign), beat 3. The other circle members' third awakenings are placed when arcs 13-14 are carded.
+- **Unbinds (kits.md):** None new. Third awakening: Eden (Eclipse Sovereign), beat 3. Also Sigrun and Lysette (both beat 4, allies act independently; Eden has beat 3 alone). With arcs 13 and 14 this places all eleven circle members' third awakenings; arc 16 has none.
 - **Exit (why the next arc follows):** The war is over; the living world must be repaired.

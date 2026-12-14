@@ -19,5 +19,5 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
 - **Clues planted and paid:** Pays: the Ledger of Souls dismantled. Plants: the Long Siege.
 - **Quiet-life scenes:** The engagement and how they tell friends.
 - **Romance state:** Eden-Lysette engagement; Valerius-Ishani partnership.
-- **Unbinds (kits.md):** None new.
+- **Unbinds (kits.md):** None new. Third awakenings: Valerius and Ishani, both in beat 4 (the pilot test; each shown as power used by consent, with the extended chant and the visible sign of systems.md section 14).
 - **Exit (why the next arc follows):** The Hush attacks the Accord and the roads that make it real.

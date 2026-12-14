@@ -36,7 +36,7 @@ Format: `name | owner | first on page ch N | described: yes/partly/no | limit sh
 - A grafted Crown's limit | Harrow | ch 43 | plain | limit: each use grays him more
 
 #### Signature attacks and Unbind (labels: bible/systems.md section 13-14)
-Arc 1 labels in Eden's own view: [Umra] from ch 8 (the reader-reveal scene), [Exa] only at ch 42 (world-lock 24b). Other characters' labels follow the list above. Unbind: main people only, placed by arc and trigger (bible/kits.md); arc 1 has Omens and Flickers only.
+Arc 1 labels in Eden's own view: [Umra] from ch 8 (the reader-reveal scene), [Exa] only at ch 42 (world-lock 24b). Other characters' labels follow the list above. Unbind: main people only, placed by arc and trigger (bible/kits.md); arc 1 has Omens and Flickers for the main circle. The king, the Duke, Ysolde, Okoru and Hildegard hold their second awakening from the start (owner order 2026-12-14).
 
 ### Intrigue craft: making politics and spycraft exciting (reference)
 

@@ -314,8 +314,8 @@ To promote PROPOSED to ADOPTED, record why the story needs it, where it is first
 |---|---|---|---|
 | Limits on Eden | LOCKED (owner order 2026-12-13) | bible/systems.md 15k | Every ability has prerequisite, cost, range, counter, failure and aftermath. The 2026-12-02 "no limit" rule is RETIRED; restraint by choice stays. |
 | Unbind | LOCKED | systems.md 14; kits.md table | The one awakening system; no fixed limit, grows stronger with use/training (owner 2026-12-13). First use placed by arc and trigger; chapters 201-350 RETIRED. |
-| Umra | LOCKED (Liora's work), ADOPTED (detail) | systems.md 15j | Void frame plus Liora's lattice; at his Unbind it becomes [Keeper's Mantle] / [Keeper's Lattice]; protects, never makes him unhurt. |
-| Inead and the Gate | LOCKED (Liora's work, limited), ADOPTED (mechanic) | systems.md 15g | One mechanic through Inead; met, named, accepting relics only; [Vault Conduit] at Evrin; never any Vault Card. |
+| Umra | LOCKED (Liora's work), ADOPTED (detail) | systems.md 15j | Void frame plus Liora's lattice; at his Unbind it becomes [Duskwreath] / [Halcyon Net]; protects, never makes him unhurt. |
+| Inead and the Gate | LOCKED (Liora's work, limited), ADOPTED (mechanic) | systems.md 15g | One mechanic through Inead; met, named, accepting relics only; [Sepiroth Thread] at Evrin; never any Vault Card. |
 | Vault Cards | LOCKED (definition, owner order 2026-12-14), ADOPTED (mechanism) | systems.md "Vault Cards and custody" | A storage-box key: listed holders call stored weapons, items and armor; not a copier or proof of ownership; no living or perishable contents. |
 | Rowan's arms | LOCKED | kits.md | [Oris] long spear, [Sunward] broad shield, formation style; the short sword is RETIRED. |
 | World Warden Index | ADOPTED (structure), LOCKED (anchors) | systems.md "World Warden Index" | Service record, not power: #1 Dragomira, #3 Aldous, #7 Black Reaper, #8 Marshal Veyr Krov. |
@@ -325,6 +325,7 @@ To promote PROPOSED to ADOPTED, record why the story needs it, where it is first
 | Subject | Status | Home | Rule |
 |---|---|---|---|
 | Arc 1 antagonist | LOCKED | outline/arc-1.md | The Hushborn drive Arc 1. The Tailor runs the Veils from Norhaven and stays outside Solmarch in arc 1 (owner order 2026-12-14: outside Solmarch if possible) (owner order 2026-12-14). The Solmarch Ashen cell and the exchange are his tools. The Hush regards Eden as unrelated to the Black Reaper and the Thirteenth Vigil (owner order 2026-12-14). |
+| Hierarchs | ADOPTED (owner order 2026-12-14) | bible/creatures.md (twelve seats) | Twelve seats; rank is seat seniority, not power; only living Hierarchs are named on the page; Vennaq is unrecorded until the Duke names it (arc 11). |
 | Hushborn kinds and the seven Hierarchs | LOCKED | bible/creatures.md | Husk, Stalker, Choir, Veil, Mawgate, Hierarch; seven known Hierarchs. No eighth. |
 | Hushborn command | ADOPTED | creatures.md "Hushborn command and limits" | No Hushborn knows everything; relays have delay; "Hollow Marshal" is PROPOSED. |
 | Aster line | LOCKED (dispersed, not extinct), ADOPTED (Keepers), PROPOSED (origin) | characters.md (Liora) | Never "extinct"; licensed makers do routine cards; Keepers keep the old Sepiroth contracts. |

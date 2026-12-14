@@ -897,3 +897,24 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - DECIDED, not yet in canon files: 91 bonds (creatures.md); dragon armor Solacryn and Umbraxis (systems/creatures); Irina Tovar from Okarune (characters, glossary; a people's naming rule first); monikers table (kits column).
 - NOT DONE: spirit rules in creatures.md; masters' column in kits; third awakening definition; the circle ladder with the newcomers; the plot table (Z8); the register line for Hierarchs; the Nexus phrase cleanup; the Rejection section (Void-born).
 - Advisor consulted on the batch; several earlier false "applied" claims in proposals AA were corrected to DECIDED or APPLIED.
+
+### 2026-12-14: round 7 batch (owner: finish the remaining items as one batch)
+APPLIED (verified by grep and by tools/novel_checks.py: 0 errors; setting_audit 0; CI green):
+- Unbind labels with full names; Veythrun, Serenith, Eldrune, Mirenne, Sallowine, Caldwyn, Thorvane, Kessarin, Oeluri, Ivenmere, Sarrowen, Morgaun, Soravine.
+- Moniker table and newcomers (Hiraga Ren, Sigrun Vold, Irina Tovar) in kits.md; Tenet "Stillcut" for Ren.
+- Single growth ladder in systems §14; third awakening (main circle only) defined; masters hold their second awakening from the start (systems §14, techniques.md).
+- Spirit rules in creatures.md: mythic beasts, humanoid forms rare, no dragon spirits; 91 of the top 100 bond; bonds start in Year 6 (arc 3).
+- Hierarch register line (world-lock section 24: ADOPTED); twelve seats in creatures.md.
+- Origin and deep history: world-lock 19, world.md, timeline (before humans: covenant, dragons, Devouring, Breach BR 1050). Pillars as bound souls (world-lock 140, systems 314, creatures Rejection section).
+- Retired names and Nexus phrasing guarded in rebuild_canon.py (tests in tools/test_tools.py cover the earlier guards; the new patterns are checked by novel_checks: 0 errors).
+- Replaced generic names: Keeper's Mantle to Duskwreath, Keeper's Lattice to Halcyon Net, Vault Conduit to Sepiroth Thread (these three are NOT yet in the owner's approved list: decided by the assistant, to be confirmed).
+- Plot table: proposals.md section AB (proposal, not canon); thin arcs 2, 5, 15, 16 each get one beat.
+DECIDED (not yet in canon files):
+- Dragon armor names Solacryn and Umbraxis (creatures/systems not yet edited).
+- Irina Tovar's people and naming rule (world.md: Okarune is a land; the people's rule is not written).
+- Eden's public exclusion: his Ladder rank is NOT a valid cover if rank 8 sits inside the top 100; open for the owner.
+OPEN:
+- Spirits for Clara and the three newcomers; whether Ishani is a Hallowcrest student.
+- Newcomer kits (class, job, armor, weapon, spirit) and glossary roots.
+- Mechanical wording of "Stillcut" and the moniker "The Lantern in Ruin" (collides in theme with Kell's Lanternhouse; owner may rename).
+- Advisor: this batch was reviewed once by the advisor after CI; the follow-up fixes are listed above.

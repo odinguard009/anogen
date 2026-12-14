@@ -987,8 +987,8 @@ STATUS 2026-12-01: reference tables for plain words and first use. input/rules/w
 - Field Custodian = the officer who may open a unit's cache in an emergency, with a second officer and a written reason (systems.md).
 - World Warden Index = the public list of verified high-risk service, "the Top Hundred"; not a power level (systems.md).
 - Vein Recoil = the snap-back when linked mana sources are released above their safe limit (systems.md).
-- [Keeper's Mantle] = Umra after Eden's Unbind; [Keeper's Lattice] = its guard lines (systems.md 15j).
-- [Vault Conduit] = Inead's interface fully opened at Evrin; calls only relics Eden has met and that accept him (systems.md 15g).
+- [Duskwreath] = Umra after Eden's Unbind; [Halcyon Net] = its guard lines (systems.md 15j).
+- [Sepiroth Thread] = Inead's interface fully opened at Evrin; calls only relics Eden has met and that accept him (systems.md 15g).
 - Sunwall Spear Guard = Rowan's shield-and-spear drill (kits.md).
 - [Lane Thrust] = Rowan's spear thrust through the gap between two shields (kits.md).
 - Keepers = specialists of the Aster line for old legacy contracts (characters.md).

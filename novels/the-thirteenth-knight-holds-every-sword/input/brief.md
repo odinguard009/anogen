@@ -54,7 +54,7 @@ The owner gave the rebuild package "13th_knight_rebuild_v5" and its master promp
 - Eden's powers keep their names and effects, but every ability now has a prerequisite, a cost, a range, a counter, a failure mode and an aftermath. The 2026-12-02 lines above that say "no limit", "no other limit" or "no mechanical limits" are retired.
 - Romance: slow and earned; couple, confession (arc 12) and engagement (arc 13) before the final battle; wedding after the war. Lysette keeps her own work and aims; her first love for Rowan is real and outgrown; Rowan and Clara grow on their own.
 - Rowan fights with the long spear [Oris] and the broad shield [Sunward].
-- The Aster maternal line is dispersed, not extinct. Liora made or reworked [Umra] and [Inead]. Umra evolves at Eden's Unbind; Inead opens a limited Vault Conduit.
+- The Aster maternal line is dispersed, not extinct. Liora made or reworked [Umra] and [Inead]. Umra evolves at Eden's Unbind; Inead opens a limited Sepiroth Thread.
 - The set-piece chapter numbers above (48, 89, 148, 192, 248, 290, 345, 388, 412, 489-495, 824 and the others) belong to the retired 835-chapter plan. Set pieces are planned per arc in `input/outline/series.md`.
 - Volkhovar keeps its spelling. Verandel keeps its thirteen knight orders. A public World Warden Index ranks service, not power: #1 Dragomira, #3 Duke Aldous, #7 Black Reaper, #8 Marshal Veyr Krov.
 - No weapon of mass destruction made from mana is practical (Vein Recoil). The ending may hint at other worlds only after Elysmar's war is fully resolved.

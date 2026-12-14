@@ -417,3 +417,25 @@ Monikers (1st / 2nd / 3rd; masters two; the advisor's collision list applied):
 | Eden | Evrin Veythrun | The Night's Cleaver / The Eclipse Fang / The Crown of Shadow |
 Eden's first moniker is no longer "The Fang of Void" (Y1 is superseded by this table).
 Newcomers (Hiraga Ren, Sigrun Vold, Irina Tovar): no Unbind yet. Each still needs a kit, three awakenings and a five-arc ladder (a0 = 3); not written.
+
+## AB. Owner's main request: the arc-by-arc plot table (round 7, PROPOSED, nothing applied)
+Columns: arc (title); Hierarch seat on the page; the human face of the arc; the circle's step (Y2 ladder); the reveal or hook; the world element taught; THIN flag (no new seat and no new reveal).
+| Arc | Title | Seat on the page | Human face | Circle step | Reveal or hook | World element taught | Flag |
+|---|---|---|---|---|---|---|---|
+| 1 | The Rooftop | I (Tharn, silhouette only) | the Ashen cell; the forger; Veils at the exchange | Omen and Flicker for the circle | reader learns Eden is the Thirteenth (ch 8) | mana, aura, armor, Veils, Vault Card, Crown Register | |
+| 2 | The Inheritance Docket | none yet; a shadow of seat III | Kell's company and the Lanternhouse | Rowan's Flicker; Lysette's Omen to Flicker | Pella's claim and the cards in three cities | kingdom, law of estates, Vault Card claims | THIN: add a seat III sign at the end |
+| 3 | Thirteen Votes, One Name | III (Sorrow-of-Tides) | Merrow (Regent), the Assembly | Unbind: Lysette (3); Newcomers arrive | the Tailor enters Solmarch once, under a face | Assembly, knight orders, Kindle contracts begin (Year 6) | |
+| 4 | The Order of Empty Arms | IV (Oss, faceless) | the knight orders at the Wall | Unbind: Rowan, Clara (4); Eden's Flicker | Oss copies a face inside the Wall | the twelve orders | |
+| 5 | The Eight Banners | none new (IV continues) | Krov and the Banners | Valerius's Flicker | the Banners' oath | national forces | THIN: add Oss's second face |
+| 6 | Aster in Exile | V (Choir-Commander Ivrann) | Aster branches; Durn's authority (Durn's awakening is a showcase, not an unlock) | Unbind: Felix (6); Eden's Aster crack | Aster's first crack | Aster line, Keepers | |
+| 7 | The Quiet Season | VI (Graft-Lord Dreme) | Ysolde's Star Reader cards | Ysolde's awakening is a showcase | the registry breach | grafts; Gray Graft source (Tailor) | |
+| 8 | The Borrowed Face Season | VII (Winter Scold) | Seraphine's swap; the frost fields | Unbind: Seraphine (8) | Veils copy a sealed ward | frost and fire | |
+| 9 | The Severed Lines | VIII (The Sleepless Tithe) | Okoru's convoys; Hildegard's Wardens | Okoru and Hildegard show their awakenings (showcases) | the Tithe takes sleepers | sleep, dream | |
+| 10 | The Twelve Seats | IX (Stonehollow Maw) | Ishani's Saravant court | Unbind: Ishani (10) | seats IX and X named | walls, bridges, Hierarchs | |
+| 11 | A Vault That Remembers | II (Vennaq) | the Liora truth; the Duke | Evrin's Unbind (11) | Liora's killer revealed; the Duke and Eden kill Vennaq | Vault, Inead, the Sepiroth floors | |
+| 12 | The Name We Choose | X (Debt-Warden Lusk) | Clara's Wellspring; Ishani's awakening | Clara's Wellspring (Throne); Ishani Throne | Ishani revealed | contracts, debts | |
+| 13 | The Living Accord | XI (Shade-Gerent Vasq) | Valerius and Vehra | Valerius's Vehra's Loom (Throne); Seraphine's Mischief | Dragomira dies | the Accord | |
+| 14 | The Long Siege | XII (Nightwake Orm, reserve) | Orrin's siege of the Wall | Orrin's awakening is a showcase at the siege; Lysette's Seedtime (Throne) | Kaurveth's body moves | siege craft | |
+| 15 | The Last Door | none new | Kell; the fusion | Eden's fusion (Aster and Umra; armor name open) | Kell's ending | the Last Door | THIN: add a beat in which Orm's reserve line is tested |
+| 16 | Names Returned | none (Ulmereth's last seat) | Ulmereth's end; the covenant | Eden's final step | Melsche's Nexus origin (secret until here) | the covenant passed on | THIN: add a beat where the lid is passed to Eden |
+Notes: arcs 2, 5, 15 and 16 are thin (no fresh element). Owner authorized widening (2026-12-14: widen if too narrow, without bertele-tele); the flag column gives the beat to add in each, to be carded later. The table is a proposal. The beat sheets are not rewritten.

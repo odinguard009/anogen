@@ -40,7 +40,7 @@ These are the Hush and its Hushborn. The public does NOT know they wear human fa
 - Counters: depth charges, mana nets, hull wards, searchlights/mana lamps, sonar-like mana ping, sealed compartments, and flight-spirit/heavy-aircraft recon when weather allows.
 #### Layer 3: the general-class monsters
 
-A general-class monster is a **Hierarch**: a Hushborn mind with human-level thought and one theme borrowed from a dead world. Seven are known. They are not bigger Husks; they plan. Never introduce one without an earlier silhouette, sound or report.
+A general-class monster is a **Hierarch**: a Hushborn mind with human-level thought and one theme of its own. There are twelve seats (the table in this section). They are not bigger Husks; they plan. Never introduce one without an earlier silhouette, sound or report.
 
 | General | Plain sentence at first use | Theme and obstacle | How it is met | On page |
 |---|---|---|---|---|
@@ -103,11 +103,11 @@ The Hush is not omniscient. It is a predatory system with a command model, and e
 
 **Great Spirit of Elysmar.** The deep mana veins hold a great spirit (public and Eden's view; its link to the planet's mind is secret until arc 15, bible/characters.md). It wants to help end the invasion. It divided itself into mechanical beast-spirits, and each one bonds with a chosen knight (not all can bond). Bond requires conviction + mana depth (usually 3 tones+).
 
-**Every spirit beast is MECHANICAL and MAGICAL, and is an ANIMAL.** It is never human-shaped, and no mode of it is human-shaped. It has a plain animal body built from magical machinery: plate, joints, cables, a glowing core in the chest, and eyes of light. Its nature is shown in its name and its movement, not in speech.
+**Every spirit beast is MECHANICAL and MAGICAL, and is a MYTHIC BEAST** (wolf, stag, owl, serpent, fox, panther and others; owner order 2026-12-14). A mechanical Zerphinia body anchors any being that has no flesh in this world. It has a mythic beast's body built from magical machinery: plate, joints, cables, a glowing core in the chest, and eyes of light. Its nature is shown in its name and its movement, not in speech.
 
-**No human shapes.**
+**Human shapes are rare.** At most one spirit in a hundred has a humanoid form, and no Year 6 bond has one. No spirit is a dragon: dragons are the gods' own bodies (owner order 2026-12-14).
 
-**Look and aura of spirits (owner order 2026-11-29).** Each spirit beast looks cool and carries aura: its eyes light, its plates hum, the air bends a little around it when it comes. Its aura is the knight's will made visible. Show it at its call (one flash, one hum) and keep the sign short after. Every spirit beast is an animal. No spirit has a human-shaped form, a centaur form, or any mode with a human torso (owner order 2026-11-29, centaur mode canceled).
+**Look and aura of spirits (owner order 2026-11-29).** Each spirit beast looks cool and carries aura: its eyes light, its plates hum, the air bends a little around it when it comes. Its aura is the knight's will made visible. Show it at its call (one flash, one hum) and keep the sign short after. Every spirit beast is a mythic beast. No spirit has a human-shaped form, a centaur form, or any mode with a human torso (owner order 2026-11-29, centaur mode canceled).
 
 #### Three ways a spirit beast is used (Eidolon-style)
 
@@ -119,7 +119,7 @@ The Hush is not omniscient. It is a predatory system with a command model, and e
 
 **Combat style belongs to the user.** Each spirit's fighting style is shaped by its knight: a spirit fights the way its knight fights (Eden's horse is calm and ends fights in one stroke; Felix's panther moves in silence; Rowan's lion takes blows on its shoulders). The outline and the scene card set this for each chapter.
 
-**Not all knights bond.** Only main knights and some masters. Ordinary soldiers do not.
+**Not all knights bond.** Bonds come from the Year 6 contract at Hallowcrest (arc 3): 91 of the top 100 Year 6 students by rank bond; Eden and the eight others do not (owner order 2026-12-14). Eden's Corvine is his own, and his cover is his Ladder rank. Masters and adults keep their spirits; ordinary soldiers do not bond.
 
 #### The contract (owner order 2026-11-29)
 
@@ -164,7 +164,7 @@ Reveal: the beasts are fragments of a spirit that is the planet's mind. Public a
 ### The Ten Sovereigns (creator gods; lore reference). Hosts: bible/creatures.md. Reveals from arc 12 on.
 
 #### The Tenfold Covenant
-Before worlds, ten Sovereigns stood in the Tenfold Covenant: a tree of ten domains, each a root of reality. Together they made worlds. The Dragon Sepiroth kept the covenant's records and its treasury, which is why the Vault (and Eden's Gate) bear its name.
+Long before Elysmar had its name, ten guardian gods stood in the Tenfold Covenant: a tree of ten domains, each a root of reality. Together they kept the balance of Elysmar. The Dragon Sepiroth kept the covenant's records and its treasury, which is why the Vault (and Eden's Gate) bear its name.
 
 Names: the Emperor's true name is Melsche. The shadow power is called Vacuss Door on the page; "Vacuss" is the Emperor's own word for it, and mortals who heard it through the Iron King's rite remember only that word (the true name Melsche is revealed in arc 11). Mortals remember none of the rest; the Lumen faith remembers one god (Ashkar).
 
@@ -189,8 +189,8 @@ After the Devouring, Melsche wanted the eaten worlds' remnants ended (mercy); Se
 #### Why the Breach
 Melsche's weariness thinned the throne (BR 1050, the Breach); Kaurveth's body pushed up at the pole, where Heaven Gate's nearness thins the sky. Vehra, through Volkhovar's oracle line, gave the Iron King the Rite (PR 93) to drag Melsche off his throne: with Ending gone and Keeping hidden, she could reweave the world without mortal will.
 
-#### Why the Rejection rejects Valkyries and Void-born
-Mana is Myrrhen's body; it accepts only what she birthed. Valkyries and Void-born are foreign. Eden lives because Void wraps him (absence cannot be refused). At the end Myrrhen accepts him (arc 16).
+#### Why the Rejection rejects Valkyries and the bound souls
+Mana is Myrrhen's body; it accepts only what she birthed. Valkyries and the bound souls of fallen generals are foreign. Eden lives because Void wraps him (absence cannot be refused). At the end Myrrhen accepts him (arc 16).
 
 #### Vault floors
 Ten floors, one per Sovereign's seal: 1-3 after the seal's first crack (arc 6), 4-6 in the deep Vault (arc 11), 7-9 in arcs 12-13, 10 (Aurelune's seed, opened with Lysette) in arc 14.
@@ -318,14 +318,14 @@ NOTE 2026-11-25: each invader's side effect on the victor and the armor feature 
 NAMING (owner order 2026-12-01; input/rules/world-lock.md section 3): the main name is **Hushborn**. The kinds are Husk, Stalker, Choir, Veil, Hierarch, plus the Mawgate (a tunnel, not a creature). The dead land is the Pale. "Gray" is only a color. A dead Hushborn or a victim becomes gray dust, never ash. In a chapter, say Hushborn first and the kind second.
 
 #### The Hush
-- Beneath the Void lies the Hush: sediment of everything the Void unmade but never finished erasing. Gray, soundless, starving remnants of dead worlds.
+- Beneath the Void lies the Hush: sediment of everything the Void unmade but never finished erasing. Gray, soundless, starving remnants of the Hush's world-sediments.
 - The Emperor of Void's throne pressed the Hush down. Over aeons he grew weary; his weight thinned. In BR 1050 (the Breach) the floor cracked at Elysmar's south pole (the Wound), because Heaven Gate's nearness made Elysmar's sky "thin" there. The Hush rose: the First Breach.
 - PR 93: the Iron King's summoning dragged the Emperor across, through the Hush. The channel tore the Wound wider. Since then the Hush moves several times faster. Okarune and Selvara fell in those 19 years.
 - Hushborn eat mana and sound. Where they feed, land turns gray (the Pale), rivers still, birds drop silent.
 
 #### Why they come
 1. Hunger, and the Rejection: Elysmar's mana unmakes foreign beings. Hushborn survive only by draining land until it can no longer refuse. They must keep eating.
-2. The throne: Kaurveth, the Starving King, wants to sit on the empty Throne of Nothing. He needs the Crown of Nothing, the Emperor's essence, which now wraps Eden. With it, the Hush would pour into every world.
+2. The throne: Kaurveth, the Starving King, wants to sit on the empty Throne of Nothing. He needs the Crown of Nothing, the Emperor's essence, which now wraps Eden. With it, the Hush would pour into the living lands.
 3. So the Hush searches for the vessel of the essence without knowing who or where it is, and hunts the Thirteenth, the killer of its Veils, as a stranger. Veils are scouts. The front deliberately stalls before Verandel: Kaurveth wants the essence intact, and the Hush fears the Void it was crushed under (reveal arc 6).
 
 #### Spread

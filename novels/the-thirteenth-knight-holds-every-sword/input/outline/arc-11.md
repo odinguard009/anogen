@@ -15,7 +15,7 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
   3. Liora's workshop evidence; he misreads her intention.
   4. A relic refuses him; he respects it.
   5. The emotional reveal: Liora reforged Inead and built Umra's lattice; her letter.
-  6. Evrin: Umra becomes [Keeper's Mantle]; Inead opens [Vault Conduit] with its limits (systems 15g, 15j).
+  6. Evrin: Umra becomes [Duskwreath]; Inead opens [Sepiroth Thread] with its limits (systems 15g, 15j).
   7. He leaves with a tool and a duty, not a universal answer.
 - **Cost and aftermath:** A floor's price; the Ashen council learns where the Vault answers.
 - **Clues planted and paid:** Pays: the feather, the lullaby, the maker's mark, Thessa's maker. Plants: the Wound's record.

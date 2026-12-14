@@ -1040,3 +1040,8 @@ NOT DONE (honest):
 - Still open for the owner: the named cast's Tenets stay (the story's exceptions); how many Unbinds exist at once (default: a handful); kits.md lists many Unbinds across arcs, which may be too many for "rarer still" (to review).
 - Fallout of the rare-Tenet order: world.md (Years 3-4) and groups.md (Training Command) no longer say every student learns Tenet discipline. Forge-people and academy tracks logged as proposals AE1, AE2 only.
 
+## 2026-12-14 The Spinewrights and academy halls (owner idea; decision delegated to the Planner)
+- ADOPTED: a human forge-people, the Spinewrights, descended from Kaelthos the Forgefather (SECRET until arc 12). Only they refine true Zerphinia, cut names into named gear, and forge spirit-beast shells (answer to the open question: they FORGE the shells in advance; the great spirit's fragment enters at the Year 6 bond; they repair and strengthen afterwards). Not fighters, no special Tenet. Engineer Corps and the Order of the Anvil keep their roles. Name, grain, number (about thirty thousand) are the Planner's defaults. The owner's "Zirkonia" is read as Zerphinia.
+- ADOPTED: academy class halls from Year 3 by declared job, plus a Forge hall; Year 5 squads stay mixed.
+- Files: world.md, creatures.md, systems.md (Name Thread), groups.md, secrets.md, glossary.md.
+

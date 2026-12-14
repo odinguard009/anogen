@@ -20,8 +20,8 @@ import re
 from common import STORY, read
 
 BIRTH = datetime.date(94, 3, 3)          # PR 94 (only month/day matter; year arithmetic is in PR years)
-REVEAL_CH = 42                           # outline/arc-1.md section 2
-HIDDEN_LABELS = ("[Umra]", "[Exa]", "[Inead]", "[Vacuss Door]", "[Vault Gate]")
+REVEAL_CH = 8                            # outline/arc-1.md section 2 (owner order 2026-12-14)
+HIDDEN_LABELS = ("[Exa]", "[Inead]", "[Vacuss Door]", "[Vault Gate]")  # Umra is shown from REVEAL_CH on; the Thirteenth is known to the reader then
 REQUIRED = ("date:", "id:", "goal:", "conflict:", "payoff:", "hook:", "htype:", "pov:", "type:", "romance:", "comedy:", "world:")
 STATUS = {"LOCKED", "ADOPTED", "PROPOSED", "OPEN", "RETIRED"}
 ANCHORS = {"Dragomira": 1, "Aldous": 3, "Black Reaper": 7, "Krov": 8}

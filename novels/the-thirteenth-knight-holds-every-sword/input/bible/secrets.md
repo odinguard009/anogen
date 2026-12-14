@@ -6,11 +6,11 @@ Kind: FACT | Owns: hidden truths (what is true but not yet known) | Not here: wh
 Reveal arcs, plants and mechanisms: input/outline/reveals.md (wins on placement). Guards: rules/reveal-guard.json.
 
 - A middle name links a person to the planet's mind (Aiwa) and gives one planetary power; Veils cannot speak anyone's middle name | known by: the Dragon, the Tutor, the Mother | reveal: hints arcs 1-6, explicit arc 12 (reveal-guard middle_name_planet)
-- Eden is the hooded stranger of arc 1 ch 1, the Thirteenth | known by: Eden, the king, Ysolde, the Duke | reveal: the reader in arc 1 ch 42; Felix by choice in arc 1; Lysette in arc 3; the public in arc 16 (reveal-guard eden_thirteenth)
+- Eden is the hooded stranger of arc 1 ch 1, the Thirteenth | known by: Eden, the king, Ysolde, the Duke | reveal: the reader in arc 1 ch 8 (owner order 2026-12-14); Felix by choice in arc 1; Lysette in arc 3; the public in arc 16 (reveal-guard eden_thirteenth)
 - A few Vault weapons from the Long Day rest in friends' shadows by Eden's choice ([Shadow Keep]) | known by: Eden | reveal: arc 15 (reveal-guard kept_weapons)
 - Corentin Hollen was a Veil; the Thirteenth killed it | known by: Eden (face only), Ysolde | reveal: arc 3 (Lysette, from the file)
 - The Tailor sits on the Ashen Crowns high council in Norhaven and stays outside Solmarch in arc 1 (owner order 2026-12-14: outside Solmarch if possible) | known by: nobody in Solmarch | reveal: arc 3
-- Aubrec Wendell, the Argentine house physician, was an Ashen Crowns member who turned on his cell and warned the Duke about the Saltmill fire (PR 104) | known by: the Duke | reveal: arc 11
+- Aubrec Wendell, the Argentine house physician, was a loyal Ashen Crowns member until Liora's kindness turned him; he warned the Duke about the Saltmill way-in (PR 104) | known by: the Duke | reveal: arc 11
 - The Hush regards Eden as unrelated to the Black Reaper and the Thirteenth Vigil (owner order 2026-12-14): no Veil connects Eden to the Black Reaper or the Thirteenth Vigil (owner order 2026-12-14) | known by: nobody | reveal: never on the page before arc 11
 - Gray Grafts are Hush flesh from the Tailor | known by: Merrow | reveal: arc 2
 - Volkhovar finances the Lanternhouse Compact | known by: Kell, Belozerov | reveal: arc 2

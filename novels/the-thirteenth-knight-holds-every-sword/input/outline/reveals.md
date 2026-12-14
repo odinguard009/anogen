@@ -8,7 +8,7 @@ Rebuild v5 (owner order 2026-12-13): reveals are placed by ARC. A chapter number
 ### Reveal ladder by arc (rebuild v5)
 | Secret | Hint | Evidence | Confirm (who learns, how) |
 |---|---|---|---|
-| Eden is the Thirteenth (reader) | arc 1 clues (arc-1.md section 2) | the gold seam, "Fine.", the forearm bruise | arc 1 ch 42 (the reader sees him arm) |
+| Eden is the Thirteenth (reader) | arc 1 clues (arc-1.md section 2) | the gold seam, "Fine.", the forearm bruise | arc 1 ch 8 (the reader sees him disarm, alone in the rafters) |
 | Eden is the Thirteenth (Lysette) | arc 1 Witness light; arc 2 his absences | arc 3: her own evidence from the sealed hall | arc 3: she tells him what she knows; he does not deny it; the rupture |
 | Eden is the Thirteenth (Felix) | arc 1 | arc 1 ch 41-44 | chosen silence in arc 1; Eden tells him in arc 4 |
 | Eden is an Argentine (reader and friends) | arc 1-2 (the king's look, a gift from home) | arc 3 (a letter Ysolde keeps) | arc 3 graduation, by Eden's own choice, in public |
@@ -69,7 +69,7 @@ The old twist ladders (by chapter) are archived (output/archive/superseded-2026-
 1. Pella Dunmore (arc 1, ch 3-8): a Veil steals Pella's identity and Pella dies as a consequence (B1). The Veil wearing her identity is destroyed in the lake store (ch 8). The cost is permanent: identity theft kills the original human.
 2. Desmond Harrow, Crown of Gallowmarch (arc 1, ch 43): the graft's price; delivers the Tailor's message.
 3. Count Lucan Merrow, the Regent (arc 3): silenced by the Tailor's trap; the Hush only uses humans.
-4. The Tailor (arc 3 or later; OWNER CALL: does he come to Solmarch at graduation?): ordered Liora's death through a Veil of the Solmarch cell (PR 104); if he is ended, Inead ends him; the mother thread's first circle closes.
+4. The Hierarch Vennaq (PROPOSED), who killed Liora (PR 104): wounded by the Duke, healed over fifteen years, and ended in arc 11 by the Duke and Eden together (owner order 2026-12-14). The mother thread closes with that battle. The Tailor enters Solmarch once, in arc 3, under a face, at the Assembly, and escapes (decided 2026-12-14; owner may overrule).
 5. Lord Marshal Gideon Valdis (arc 4): holds the frontier gate; passes the line to Valerius.
 6. Empress Dragomira (arc 13): Vehra's host; dies refusing Vehra's last order; frees Volkhovar to join the Accord.
 7. Kaurveth (arc 15): given an ending that fulfils his want.

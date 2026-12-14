@@ -1,4 +1,5 @@
 # Arc 11: A Vault That Remembers (beat sheet, Gate B; rebuild v5, owner order 2026-12-13)
+REVENGE BEAT (owner order 2026-12-14): after Evrin's Unbind and the Liora truth, the Duke and Eden fight the wounded Hierarch Vennaq (PROPOSED name) at the Argentine marches. The Duke's revenge and his son's are one battle; the Hierarch dies by their two blades. Cards: write this as one set piece in arc 11 when the arc is carded.
 Status: ARC READY (beats). Chapter cards are written before production reaches this arc; numbers are given then. Register: rules/world-lock.md section 24.
 
 - **Dates and ages:** PR 122. Eden 27 to 28.

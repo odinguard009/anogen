@@ -258,7 +258,23 @@ V3. RULE FOR A SECOND AWAKENING (applies to people, not to the enemy).
 - One new change for the person; their Law stays.
 - An extended chant and a visible sign, shown on the page the first time.
 - A gap of at least one arc after their first Unbind.
-V4. TABLE, ONE LINE EACH (name PROPOSED; arcs from kits.md first unlocks): Auda (arc 3) second awakening: her Witness reads what is not said; Tirra (arc 4) and Ressa (arc 4): ... ; Esk (arc 5), Durn and Vant (arc 6), Cathra (arc 7), Vael (arc 8), Hesk and Mirren (arc 9), Ilm (arc 10), Evrin (arc 11, plus the fusion arc 14-15), Orrin (arc 14): none, or a beat in the final war (he cannot fit a gap). The full table is in process/drafts for the owner to edit; each line is one new change, not a rank.
+V4. SECOND AWAKENING TABLE (names PROPOSED; first-unlock arcs from kits.md; gap of at least one arc):
+| Person | First Unbind (arc) | Second awakening (arc) | What changes (one new change; Law stays) |
+|---|---|---|---|
+| Lysette (Auda) | 3 | 9 | Witness reads the last hour of a crowd, not a room; a lie in the room is seen as a broken replay |
+| Rowan (Tirra) | 4 | 10 | First Light holds for a day and keeps the shield line lit |
+| Clara (Ressa) | 4 | 12 | Wellspring: green lines hold the near-dead alive, not only the wounded |
+| Valerius (Esk) | 5 | 13 | Verdict binds the one who rules (his own word holds him to it) |
+| Aldous (Durn) | 6 | 12 | Sevar sentences a whole city's guard for one hour, under his own law |
+| Felix (Vant) | 6 | 13 | Trail shows lives, not tracks: where people will go, not where they walked |
+| Ysolde (Cathra) | 7 | 13 | Blank card writes a true name for a day, with consent only |
+| Seraphine (Vael) | 8 | 14 | Mischief swaps a whole hall; the false Seraphines speak true lines |
+| Okoru (Hesk) | 9 | 11 | Iron arm the length of a gate; holds a route for a whole convoy |
+| Hildegard (Mirren) | 9 | 14 | Three orbs hold a ward over a city, not a district |
+| Ishani (Ilm) | 10 | 13 | Sleepwalk lets the sleepers choose the dream |
+| Eden (Evrin) | 11 | 14-15 | Aster and the Mantle fuse into Aster Keeper (V2 option A) |
+| Orrin (king) | 14 | none before the war; a final-war beat in arc 15 | Tamu's law reaches every oath in the realm, once |
+
 V5. ANTAGONIST EVOLUTION (adaptation, not power; creatures.md "no enemy wins by more power"; Hush and Veils cannot Unbind, systems.md 14 WHO CANNOT). Each arc, the enemy learns from the last one and gains a new tactic or a shifted tell, and the heroes find a counter.
 - Arc 1: Veils learn that a lamp at full white ends a fight; they drink shadows in dark rooms only.
 - Arc 3-4: the Ashen council learns to use relics as lures; Gray Grafts are changed to hide under a face.
@@ -269,3 +285,17 @@ V5. ANTAGONIST EVOLUTION (adaptation, not power; creatures.md "no enemy wins by 
 V6. THE HUSH STILL DOES NOT LEARN EDEN IS THE THIRTEENTH (S2). Its adaptations are aimed at "the Thirteenth as a stranger" only.
 V7. PLACEMENT. The ladders go in systems.md and the people in kits.md. series.md gets one theme sentence (6.4k of a 9k cap). Nothing goes in world-lock except the register line.
 V8. QUESTIONS THAT GATE THIS (owner): (1) the reveal at ch 8 or ch 12 (U3); (2) the name of the public armor (U2); (3) V2 option A or B; (4) Wendell (the Argentine house's traitor, or a traitor to his own cell); (5) does the Tailor come to Solmarch for graduation; (6) is Liora's killer still a Solmarch cell Veil.
+
+## W. Owner decisions 2026-12-14 (round 3). DECIDED items are applied; PROPOSED items need the owner's confirmation first.
+W1. DECIDED: arc 1 reader reveal at ch 8 (superseding ch 42). Applied: brief.md, secrets.md, reveals.md, techniques.md, reveal-guard.json (first_allowed 8), rebuild_canon.py (REVEAL_CH 8; Umra shown from ch 8; Exa stays hidden until ch 42, HIDDEN_LABELS now Exa, Inead, Vacuss Door, Vault Gate), arc-1 section 2, row 8 (scene 2 is the reveal), row 42 (confrontation). R2 is superseded by this order.
+W2. DECIDED: Eden's armors: Ward-Plate V (public), Umra (Vigil), Aster (sealed until arc 6). Second awakening in arc 14-15 fuses Aster and the Mantle into Aster Keeper. Applied: systems.md (Eden's armor block).
+W3. DECIDED: Wendell is a loyal cell member until Liora's kindness turns him (she treated his sick daughter); he warns the Duke. Applied: timeline PR 104, secrets.
+W4. DECIDED: Liora's killer is the Hierarch Vennaq (PROPOSED name), a top Hushborn drawn by the sign of the Emperor of Void. The Duke drove it back and wounded it; the Mawgate the cell opened is the way in. The revenge is one battle with the Duke and Eden in arc 11. The Hush still does not know Eden (S2). Applied: timeline, creatures, characters, reveals, arc-11 (revenge beat).
+W5. DECIDED (delegated): the Tailor enters Solmarch once, in arc 3, under a face, at the Assembly, and escapes. He cannot die before arc 3. Applied: reveals line 4.
+W6. PROPOSED (owner to confirm the number): the invasion is more than 1000 years old. Breach at about BR 1050 (was BR 550). Pins to move together: canon-facts.json "more than 600 years ago"; world-lock.json second_invasion; world-lock.md line 188; world.md 26 and 260; timeline lines 11, 18, 79; the "500-600 years before PR 0" line. Hallowcrest founded BR 288 stays after the first victory. Not applied yet: it touches the timeline's anchors.
+W7. PROPOSED: the Pillars are the souls of fallen generals who could not rest. Their covenant with the Emperor (made when the Void boundary received them) lets them keep fighting in the Void. Their Unbind rule changes from "Void-born" to "bound souls"; Vesk is a general, not a human, and stays that way; Nihl's origin is to be checked. Nothing is said about other worlds (no Nexus hint before the resolution).
+W8. PROPOSED: all guardian gods are dragons. Sepiroth is already a dragon. Each Sovereign of the Tenfold Covenant takes a dragon form for the world's record (Myrrhen, Kaelthos, Vehra, Ashkar, Niveth, Thalos, Aurelune, Kaurveth). The Emperor Melsche is the only one with a human shape. Two options for why, for the owner and the advisor to choose from:
+  Option 1: Melsche was once human. He chose to become a human general's soul to lead the fallen armies, so the Void's covenant has a human at its head; dragons distrust him for it; Eden inherits the shape.
+  Option 2: Melsche took a human form as a bargain with the fallen generals, so they would accept a commander they could see as one of them. The shape is the price of the covenant, and the dragons see it as a betrayal of their kind.
+  Recommendation: Option 1 (it is simpler and ties the Emperor's human shape to Eden's).
+W9. OPEN (owner): the Thirteenth's Vigil is Eden. The public (arc 16) and the characters learn it at the times set in the existing reveal ladder; the reader now learns it at ch 8.

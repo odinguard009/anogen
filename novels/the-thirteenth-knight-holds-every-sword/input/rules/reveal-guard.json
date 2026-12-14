@@ -4,8 +4,8 @@
   "entries": [
     {
       "id": "eden_thirteenth",
-      "secret": "The reader learns that Eden is the hooded stranger, the Thirteenth, only in arc 1 ch 42 (owner order 2026-12-13; world-lock 24b; novel.md N6). Before it, none of his hidden gear labels may appear.",
-      "first_allowed": 42,
+      "secret": "The reader learns that Eden is the hooded stranger, the Thirteenth, in arc 1 ch 8 (owner order 2026-12-14, superseding ch 42 of 2026-12-13; world-lock 24b; novel.md N6). Before it, none of his hidden gear labels may appear.",
+      "first_allowed": 8,
       "patterns": [
         "\\bEden\\b[^\\n]{0,60}\\b(was|is) the (Thirteenth|Black Thirteen)\\b",
         "\\bthe (Thirteenth|Black Thirteen)\\b[^\\n]{0,40}\\b(was|is) Eden\\b",

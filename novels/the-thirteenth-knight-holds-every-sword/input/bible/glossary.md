@@ -1199,5 +1199,5 @@ unused (retired names are listed with reasons in input/rules/world-lock.json)
 - Ione Marsh — Year 5 student rescued from the academy boat-store (arc 1); signs a statement in arc 1.
 - Tomas Vell — Year 5 student rescued with Ione (arc 1); Clara heals his burn.
 - **Name Thread**: the one reason gear and beasts have names. The Hush eats memory and names; what is named and remembered holds. Public: a named piece holds against fog. True (arc 15): Aiwa remembers what is named (systems.md, Summoning logic).
-- **Mage**: a class. Staff or cane (Zerphinia, mana core in it), a named robe head to toe, learned spell patterns, thin aura. Jobs: Stone-charger, Siege Mage, White Mage, Mind Eater (systems.md, Mages).
+- **Mage**: a class. Staff or cane (Zerphinia, mana core in it), a named robe head to toe, learned spell patterns, thin aura. Jobs: Stone-charger, Siege Mage, Mind Eater (systems.md, Mages). White Mage sits under Mender.
 - **"Name it or lose it"**: soldiers' saying for the Name Thread.

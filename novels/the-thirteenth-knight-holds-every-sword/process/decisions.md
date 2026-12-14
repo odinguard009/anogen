@@ -1033,5 +1033,5 @@ NOT DONE (honest):
 - Bless Core (Embryo-like system) was considered and DROPPED by the owner: three origins stay (forged weapons, forged armor, Stillwater spirit beasts).
 - NAME THREAD adopted (systems.md, Summoning logic): the Hush eats memory and names, so what is named and remembered holds. Weapons are named at the forge, armor is four parts joined head to toe, spirit beasts are named with the bond memory. Public layer is custom; true layer (Aiwa remembers names; Zerphinia is her flesh) stays secret until arc 15. Limits are the Planner's default: no power from a name, a forgotten name goes dull, rename before a witness restores it, a lie stays dull.
 - MAGE is a class (systems.md section 4): staff, robe, spirit beast; spell patterns and distance, thin aura. Details are the Planner's default.
-- Tenet and Unbind origin written as PROPOSED only, pending the owner (proposals.md AD1).
+- Tenet and Unbind origin is in proposals.md AD1 only, not in the bible. Advisor fixes: Rejection removed from the Hush list; Door gear, Vault pieces and Void armor placed outside the Name Thread; White Mage stays under Mender.
 

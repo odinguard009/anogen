@@ -10,7 +10,8 @@ C:*
 # per-novel local files (not committed): caches, locks, working drafts, generated cards, drop folder
 novels/*/process/cache/*
 !novels/*/process/cache/.gitkeep
-novels/*/process/drafts/cards/
+novels/*/process/drafts/cards/*
+!novels/*/process/drafts/cards/ch-*-logic.md
 novels/*/output/reading-page/index.html
 novels/*/input/research/sources/inbox/
 .lock.guard

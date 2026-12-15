@@ -2,7 +2,7 @@
 
 The parcel came up from the porter's lodge at the second bell, wrapped in brown paper and tied with plain gray string, and it was addressed to Eden in a hand he knew better than his own.
 
-It was his grandmother's hand, or it was the hand of a woman who had learned to write from the same copybook. The loops were careful. The capital E had a small hook at the top, the way Wystan had always made it on the orders he left at the forge. Eden turned the parcel over twice before he opened it. It was the nineteenth birthday, and nobody at Hallowcrest knew it was his birthday except Felix, who had written it on a piece of paper and pinned it to the notice board with a cartoon of a goat.
+It was a woman's hand, or the hand of someone who had learned to write from the same copybook as a woman. The loops were careful. The capital E had a small hook at the top, the way Wystan had always made it on the orders he left at the forge. Eden turned the parcel over twice before he opened it. It was the nineteenth birthday, and nobody at Hallowcrest knew it was his birthday except Felix, who had written it on a piece of paper and pinned it to the notice board with a cartoon of a goat.
 
 Felix was sitting on the window seat in their shared room, with his boots off and his rifle case propped against the wall. He had not said a word since the porter came up the stairs.
 

@@ -12,9 +12,9 @@
   - Eden because the gift is his; without: no secret is kept
   - a Committee clerk because the Committee is listening; without: the corridor is empty
 - Props:
-  - The gift box because it is the cause; without: the quarrel is abstract
-  - The Committee door because it is where she goes next; without: the threat has no path
-  - The Kettlewick mark because the box names its sender; without: the threat is vague
+  - The wolf box because it is the cause; without: the quarrel is abstract
+  - The brass plate because it is where she goes next; without: the threat has no path
+  - The wolf because the box names its sender; without: the threat is vague
 - Machine: secrecy: a gift not logged is a gift hidden
 - Chain: Lysette asks for the box -> Eden refuses -> the clerk waits -> Lysette says she will tell the Committee -> Eden walks out
 - Dialogue: Lysette's ultimatum

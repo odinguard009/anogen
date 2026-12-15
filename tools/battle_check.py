@@ -35,7 +35,7 @@ def check(n):
         open_at = None
         for i, s in enumerate(ss):
             if re.search(r"\bwings?\b", s, re.I) and not OWNER.search(s) and not (i and OWNER.search(ss[i - 1])):
-                if not re.search(r"\b(bat|bird|moth|Committee|Discipline|east|west|north|south|kitchen|old|wrong|left|right)\b.{0,12}\bwing|\bwing\b.{0,12}\b(of the (house|building|school))", s, re.I) and not re.search(r"\b(spirit|falcon|Vesper)\b", s, re.I):
+                if not re.search(r"\b(bat|bird|moth|Committee|Discipline|administration|east|west|north|south|kitchen|old|wrong|left|right)\b.{0,12}\bwing|\bwing\b.{0,12}\b(of the (house|building|school))", s, re.I) and not re.search(r"\b(spirit|falcon|Vesper)\b", s, re.I):
                     out.append(f"W1 ch {n}: wing without its owner (lance/Exa): {s[:70]}")
             if OPEN.search(s) and OWNER.search(" ".join(ss[max(0, i - 1):i + 1])) and not re.search(r"\b(closed|shut|folded)\b", s, re.I):
                 open_at = i
